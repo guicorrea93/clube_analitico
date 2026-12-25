@@ -77,13 +77,13 @@ Gerado por `python coleta/par-3/importar.py`. Pacote em `data/coleta/par-3/pacot
 | 2001 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Independiente de Campo Grande | - |
 | 2002 | 4 | 4 (4) | 13 | 0 | 0 / 0 | Sportivo Trinidense | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2003 | 4 | 6 (6) | 11 | 0 | 0 / 0 | Fernando de la Mora | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2004 | 15 | 167 (167) | 500 | 0 | 0 / 0 | Silvio Pettirossi | RSSSF (para04, Final Ranking) e jogos |
+| 2004 | 15 | 168 (168) | 500 | 0 | 0 / 0 | Silvio Pettirossi | RSSSF (para04, Final Standing) |
 | 2005 | 15 | 210 (210) | 683 | 0 | 0 / 2 | Rubio Ñu | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2006 | 14 | 182 (182) | 546 | 0 | 1 / 2 | Presidente Hayes | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2007 | 13 | 157 (157) | 426 | 0 | 3 / 0 | Sport Colombia | Wikipédia (es) (es_2007) |
+| 2006 | 14 | 182 (182) | 546 | 0 | 0 / 1 | Presidente Hayes | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2007 | 13 | 157 (156) | 426 | 0 | 1 / 0 | Sport Colombia | RSSSF (para07) |
 | 2008 | 12 | 132 (133) | 365 | 0 | 3 / 1 | Atlético Colegiales | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2009 | 11 | 113 (113) | 330 | 0 | 3 / 0 | Sportivo San Lorenzo | Wikipédia (es) (es_2009) |
-| 2010 | 10 | 91 (91) | 254 | 0 | 1 / 2 | River Plate de Asunción | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2009 | 11 | 113 (110) | 330 | 0 | 1 / 0 | Sportivo San Lorenzo | RSSSF (para09) |
+| 2010 | 10 | 91 (90) | 254 | 0 | 0 / 1 | River Plate de Asunción | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2011 | 0 | 0 (0) | 0 | 0 | 0 / 0 | 29 de Setiembre | - |
 | 2012 | 12 | 34 (34) | 89 | 0 | 0 / 0 | 12 de Octubre | Wikipédia (es) (es_2012) |
 | 2013 | 0 | 2 (2) | 2 | 0 | 0 / 0 | Olimpia de Itá | Wikipédia (es) (es_2013) |
@@ -349,10 +349,12 @@ Gerado por `python coleta/par-3/importar.py`. Pacote em `data/coleta/par-3/pacot
 ### 2003
 
 - Jogos parciais: só as semifinais e a final (RSSSF): a fase regular não tem jogos.
+- rebaixados das fontes não reconhecidos como clube desta edição: 12 de Octubre SD (RSSSF para03:1081; 12 de Octubre de Santo Domingo, fora da edição); 3 de Febrero (RSSSF para03:1081; 3 de Febrero de Asunción, fora da edição); General Caballero SF (RSSSF para03:1081; General Caballero de San Felipe, fora da edição); Oriental (RSSSF para03:1081; Club Oriental (Paraguai), fora da edição)
 
 ### 2004
 
 - Jogos parciais: 167 de 210 jogos: a RSSSF pula as rodadas 4 a 9 e dá o Sportivo Ameliano x Deportivo Recoleta da rodada 19 sem placar ("bt"); a classificação é a ordem da "Final Standing" da RSSSF (só os pontos).
+- W.O./pontos para o mandante — Sportivo Ameliano Deportivo Recoleta (2004-09-04)
 
 ### 2005
 
@@ -361,16 +363,18 @@ Gerado por `python coleta/par-3/importar.py`. Pacote em `data/coleta/par-3/pacot
 - tabela publicada x jogos — para05:976: Resistencia tabela [28, 12, 9, 7, 46, 39] jogos [28, 13, 9, 6, 46, 39] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_2005:128: Cerro Corá tabela [28, 15, 6, 7, 62, 46] jogos [28, 14, 6, 8, 62, 46] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_2005:128: Resistencia tabela [28, 12, 9, 7, 46, 39] jogos [28, 13, 9, 6, 46, 39] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- rebaixados: General Caballero de Campo Grande, Sportivo Ameliano (fontes: Wikipédia e RSSSF)
 
 ### 2006
 
 - Sportivo San Lorenzo: as duas tabelas dão 37-27 de gols e os jogos da RSSSF somam 35-25 (dois gols a mais de cada lado em algum jogo, sem nota).
 - tabela publicada x jogos — para06:1130: Sportivo San Lorenzo tabela [26, 12, 9, 5, 37, 27] jogos [26, 12, 9, 5, 35, 25] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — wiki-es_2006:124: Sportivo San Lorenzo tabela [26, 12, 9, 5, 37, 27] jogos [26, 12, 9, 5, 35, 25] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- rebaixados: Cerro Corá, Deportivo Humaitá (fontes: Wikipédia e RSSSF)
 - W.O./pontos para o visitante — Pilcomayo 1-0 Resistencia (2006-07-08): points awarded to Resistencia
 
 ### 2007
 
+- rebaixados: River Plate de Asunción, Sportivo Ameliano (fontes: Wikipédia e RSSSF)
 - abandonado/suspenso, sem valer — Atlético Tembetary Atlético Colegiales (2007-05-02): abandoned at 1-0 in 80'
 
 ### 2008
@@ -380,9 +384,11 @@ Gerado por `python coleta/par-3/importar.py`. Pacote em `data/coleta/par-3/pacot
 - tabela publicada x jogos — wiki-es_2008:120: Atlético Tembetary tabela [22, 5, 9, 9, 26, 30] jogos [22, 5, 9, 8, 26, 30] — a outra tabela publicada (para08) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — wiki-es_2008:120: Pilcomayo tabela [23, 5, 9, 9, 21, 31] jogos [22, 5, 9, 8, 21, 31] — faltam 1 jogo(s) do clube na página
 - corrigido — Club Oriental (Paraguai) x 3 de Febrero de Asunción (2008-08-17): a RSSSF repete o confronto (o jogo de volta com o mandante da ida) e deixa o inverso de fora (3 de Febrero x Oriental na rodada 4 e na 15): na 15 o mandante é o Oriental; 1-1
+- rebaixados: 3 de Febrero de Asunción, Club Oriental (Paraguai) (fontes: Wikipédia e RSSSF)
 
 ### 2009
 
+- rebaixados: Atlántida, Atlético Tembetary (fontes: Wikipédia e RSSSF)
 - abandonado/suspenso, sem valer — Cristóbal Colón de Ñemby Presidente Hayes (2009-08-01): abandoned at 1-0 in 45'
 - abandonado/suspenso, sem valer — Atlético Tembetary 1° de Marzo (FDM) (2009-08-01): abandoned at 0-0 in 45'
 - abandonado/suspenso, sem valer — Pilcomayo Cristóbal Colón de Ñemby (2009-08-08): abandoned at 0-0 in 45'
@@ -391,7 +397,7 @@ Gerado por `python coleta/par-3/importar.py`. Pacote em `data/coleta/par-3/pacot
 
 - Silvio Pettirossi: as duas tabelas dão 23-16 de gols e os jogos somam 24-17 (um gol a mais de cada lado em algum jogo, sem nota).
 - tabela publicada x jogos — para2010:1273: Silvio Pettirossi tabela [18, 6, 9, 3, 23, 16] jogos [18, 6, 9, 3, 24, 17] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — wiki-es_2010:111: Silvio Pettirossi tabela [18, 6, 9, 3, 23, 16] jogos [18, 6, 9, 3, 24, 17] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- rebaixados: Pilcomayo (fontes: Wikipédia e RSSSF)
 - abandonado/suspenso, sem valer — Cristóbal Colón de Ñemby Resistencia (2010-05-16): abandoned at 0-0 in 10' due
 
 ### 2011
@@ -401,10 +407,12 @@ Gerado por `python coleta/par-3/importar.py`. Pacote em `data/coleta/par-3/pacot
 ### 2012
 
 - Jogos parciais: só as rodadas 1 a 4 e 22 da fase regular (30 de 132 jogos; a página não tem as outras), o desempate do último lugar e o repechaje; a classificação é a tabela final da página.
+- rebaixados: 1° de Marzo (FDM) (fontes: Wikipédia)
 
 ### 2013
 
 - Jogos parciais: só o repechaje contra o vice da Primera B Nacional (Ovetense): a fase regular não tem jogos em fonte nenhuma; a classificação é a tabela final da Wikipédia em espanhol.
+- rebaixados: 12 de Octubre de Santo Domingo, General Caballero de Campo Grande (fontes: Wikipédia)
 
 ### 2014
 
@@ -412,11 +420,12 @@ Gerado por `python coleta/par-3/importar.py`. Pacote em `data/coleta/par-3/pacot
 
 ### 2015
 
-- sem ocorrências
+- rebaixados: General Caballero de Campo Grande (fontes: Wikipédia)
 
 ### 2016
 
 - Quatro protestos ganhos no tribunal (nota da tabela da Wikipédia): Benjamín Aceval contra o 29 de Setiembre (rodada 13), Recoleta contra o Oriental (19) e contra o Cerro Corá (18), Capitán Figari contra o Cerro Corá. A tabela fecha com os jogos da página (os placares já vêm como o tribunal deu).
+- rebaixados: Club Oriental (Paraguai) (fontes: Wikipédia)
 
 ### 2017
 
@@ -434,12 +443,14 @@ Gerado por `python coleta/par-3/importar.py`. Pacote em `data/coleta/par-3/pacot
 - tabela publicada x jogos — wiki-es_2017:199: 3 de Noviembre tabela [34, 11, 10, 13, 53, 60] jogos [34, 11, 10, 13, 56, 63] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_2017:199: Sport Colombia tabela [34, 10, 10, 14, 39, 46] jogos [34, 11, 9, 14, 43, 46] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_2017:199: Pilcomayo tabela [34, 10, 9, 15, 45, 55] jogos [34, 10, 10, 14, 48, 57] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- rebaixados: Cerro Corá, Sportivo Limpeño (fontes: Wikipédia)
 
 ### 2018
 
 - Dois protestos ganhos no tribunal mudam os pontos (nota da tabela da Wikipédia), mas a tabela continua contando o placar de campo nas vitórias, empates e derrotas: os jogos ficam com o placar de campo (Colegiales x Capitán Figari, rodada 18; Presidente Hayes x Cristóbal Colón de Ñemby, 17). No segundo, a tabela também tira os três gols do Cristóbal Colón no 3-3: daí os 3 gols de diferença dos dois.
 - tabela publicada x jogos — wiki-es_2018:193: Presidente Hayes tabela [32, 11, 11, 10, 45, 38] jogos [32, 11, 11, 10, 45, 41] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_2018:193: Cristóbal Colón de Ñemby tabela [32, 13, 7, 12, 46, 47] jogos [32, 13, 7, 12, 49, 47] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- rebaixados: Benjamín Aceval, Olimpia de Itá (fontes: Wikipédia)
 
 ### 2019
 
@@ -455,22 +466,25 @@ Gerado por `python coleta/par-3/importar.py`. Pacote em `data/coleta/par-3/pacot
 - tabela publicada x jogos — wiki-es_2019:188: Atlántida tabela [34, 9, 12, 13, 47, 55] jogos [34, 9, 12, 13, 46, 55] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_2019:188: Martín Ledesma tabela [34, 11, 6, 17, 35, 51] jogos [34, 11, 6, 17, 35, 52] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_2019:188: 3 de Noviembre tabela [34, 7, 11, 16, 38, 51] jogos [34, 7, 11, 16, 37, 51] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- rebaixados: Capitán Figari, General Caballero (fontes: Wikipédia)
 
 ### 2021
 
-- sem ocorrências
+- rebaixados: 12 de Octubre de Santo Domingo, Pilcomayo (fontes: Wikipédia)
 
 ### 2022
 
 - a tabela da Wikipédia em espanhol não bate com os resultados da própria página por 1 gol num jogo do Atlético Tembetary contra o General Caballero (a página não diz qual).
 - tabela publicada x jogos — wiki-es_2022:235: Atlético Tembetary tabela [32, 17, 8, 7, 66, 38] jogos [32, 17, 8, 7, 67, 38] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_2022:235: General Caballero tabela [32, 8, 4, 20, 27, 52] jogos [32, 8, 4, 20, 27, 53] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- rebaixados: Fulgencio Yegros, General Caballero (fontes: Wikipédia)
 
 ### 2023
 
 - a tabela da Wikipédia em espanhol não bate com os resultados da própria página por 1 gol num jogo do 3 de Noviembre contra o Sportivo Limpeño (a página não diz qual).
 - tabela publicada x jogos — wiki-es_2023:236: 3 de Noviembre tabela [32, 13, 8, 11, 62, 56] jogos [32, 13, 8, 11, 61, 56] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_2023:236: Sportivo Limpeño tabela [32, 11, 8, 13, 47, 46] jogos [32, 11, 8, 13, 47, 45] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- rebaixados: Deportivo Humaitá, Sportivo Iteño (fontes: Wikipédia)
 
 ### 2024
 
@@ -480,13 +494,16 @@ Gerado por `python coleta/par-3/importar.py`. Pacote em `data/coleta/par-3/pacot
 - tabela publicada x jogos — wiki-es_2024:237: Benjamín Aceval tabela [34, 18, 7, 9, 65, 35] jogos [34, 17, 8, 9, 63, 36] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_2024:237: 3 de Febrero de Asunción tabela [34, 13, 9, 12, 45, 44] jogos [34, 14, 9, 11, 46, 43] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_2024:237: General Díaz tabela [34, 8, 8, 18, 32, 54] jogos [34, 7, 8, 19, 31, 56] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- rebaixados: 12 de Octubre de Santo Domingo, Cristóbal Colón de Ñemby (fontes: Wikipédia)
 
 ### 2025
 
 - corrigido — Benjamín Aceval x 29 de Setiembre (2025-08-31): a página repete o confronto (o jogo de volta com o mandante da ida) e deixa o inverso de fora (29 de Setiembre x Benjamín Aceval na rodada 4 e na 21): na 21 o mandante é o Benjamín Aceval e o 3-0 é dele, como a tabela da página conta
 - corrigido — Atlético Colegiales x 3 de Noviembre (2025-11-08): a página repete o confronto (o jogo de volta com o mandante da ida) e deixa o inverso de fora (3 de Noviembre x Colegiales na rodada 16 e na 33): na 33 o mandante é o Colegiales; 2-2
+- rebaixados: Fulgencio Yegros, General Díaz (fontes: Wikipédia)
 
 ### 2026
 
 - campeão pela Wikipédia em espanhol (a lista da RSSSF vai até 2025)
+- rebaixados: Silvio Pettirossi, Sportivo Limpeño (fontes: Wikipédia)
 

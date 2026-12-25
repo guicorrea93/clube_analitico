@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 ## 1. O que temos
 
 - **Edições:** 109, de 1912 a 2025; 18 sem jogos.
-- **Jogos:** 17315 (17269 com placar); **gols:** 47449; **gols com autor:** 23573 (50%); **cartões:** 21067.
-- **Clubes:** 166; **artilheiros:** 97 edições com artilheiro (101 linhas, com empates).
-- **Classificação final:** 109 edições; **tabelas publicadas guardadas para conferência:** 2552 linhas.
-- **No banco:** sim; **último commit do pacote:** 2c8553c8.
+- **Jogos:** 17339 (17291 com placar); **gols:** 47477; **gols com autor:** 23570 (50%); **cartões:** 21067.
+- **Clubes:** 167; **artilheiros:** 97 edições com artilheiro (101 linhas, com empates).
+- **Classificação final:** 109 edições; **tabelas publicadas guardadas para conferência:** 2579 linhas.
+- **No banco:** sim; **último commit do pacote:** 3a80a2e98.
 - **Observação da competição:** 1ª divisão peruana de 1912 a 2025, um campeão por ano (sem campeonato em 1922-1925 e 1936). 1912-1921: Liga Peruana de Football, só com campeão e vice. Sem jogos em 1970-1974, 1976, 1977 e 1979 (só a tabela final); jogos incompletos em 1926, 1982, 1984, 1986, 1988-1991 e 2003.
 
 ## 2. Edições, fontes e regras
@@ -49,8 +49,8 @@ Fontes dos jogos por edição:
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 52.
-- **Edições com alguma tabela divergente** (38; motivo no relatório, na edição): 1927, 1928, 1929, 1931, 1933, 1934, 1948, 1949, 1950, 1951, 1958, 1959, 1960, 1961, 1963, 1964, 1965, 1966, 1967, 1975, 1978, 1982, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1996, 1999, 2000, 2013, 2021.
+- **Edições em que todas as tabelas fecham com os jogos:** 50.
+- **Edições com alguma tabela divergente** (40; motivo no relatório, na edição): 1927, 1928, 1929, 1931, 1933, 1934, 1948, 1949, 1950, 1951, 1958, 1959, 1960, 1961, 1963, 1964, 1965, 1966, 1967, 1975, 1978, 1981, 1982, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1999, 2000, 2013, 2021.
 - **Edições sem tabela para conferir** (19): 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1926, 1970, 1971, 1972, 1973, 1974, 1976, 1977, 1979.
 - **Edições com menos jogos que o esperado:** 1950 (89 de 90), 1957 (110 de 130), 1958 (110 de 130), 1959 (110 de 130), 1964 (110 de 130), 1965 (110 de 130).
 - **Edições com mais jogos que o esperado** (desempates e jogos fora da tabela publicada): 1935 (9 de 6), 1975 (323 de 322), 2000 (266 de 265), 2004 (366 de 365), 2016 (360 de 359).
@@ -68,8 +68,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1950s | 10 | 960 | 7% | 0% | 9% | 0% | 0% | 0% | 0% | 0.0 |
 | 1960s | 10 | 1266 | 25% | 0% | 32% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 10 | 687 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
-| 1980s | 10 | 3006 | 76% | 0% | 75% | 1% | 0% | 0% | 20% | 0.0 |
-| 1990s | 10 | 2128 | 76% | 0% | 99% | 0% | 0% | 0% | 26% | 0.0 |
+| 1980s | 10 | 3028 | 76% | 0% | 74% | 1% | 0% | 0% | 20% | 0.0 |
+| 1990s | 10 | 2130 | 76% | 0% | 99% | 0% | 0% | 0% | 26% | 0.0 |
 | 2000s | 10 | 2964 | 100% | 47% | 99% | 44% | 43% | 0% | 98% | 1.4 |
 | 2010s | 10 | 3217 | 100% | 100% | 99% | 99% | 91% | 1% | 98% | 2.2 |
 | 2020s | 6 | 1849 | 100% | 100% | 99% | 100% | 100% | 0% | 99% | 5.3 |
@@ -112,7 +112,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1980: 17 clubes
 - 1981 a 1982: 16 clubes
 - 1983: 17 clubes
-- 1984: 15 clubes
+- 1984: 14 clubes
 - 1985: 30 clubes
 - 1986: 18 clubes
 - 1987: 30 clubes
@@ -178,9 +178,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1981: 4 grupos + mata-mata + pontos corridos + desempate
 - 1982: 3 grupos + pontos corridos + 2 grupos + pontos corridos
 - 1983: pontos corridos
-- 1984: 4 grupos + pontos corridos + mata-mata
+- 1984: 4 grupos + pontos corridos
 - 1985: 4 grupos + desempate + mata-mata + pontos corridos
-- 1986: 3 grupos + pontos corridos + mata-mata
+- 1986: pontos corridos + mata-mata + 3 grupos + pontos corridos + mata-mata
 - 1987: 4 grupos + desempate + pontos corridos + desempate + 3 grupos + pontos corridos + mata-mata
 - 1988: 4 grupos + desempate + pontos corridos + 4 grupos + pontos corridos + mata-mata
 - 1989: 2 grupos + 3 grupos + pontos corridos + mata-mata
@@ -232,9 +232,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1981: Regional (grupos, 4 grupos); Semifinal do Regional (mata_mata, ida_volta); Final do Regional (mata_mata, ida_volta); Primeira fase (liga); Desempate do 2º lugar (mata_mata, ida_volta)
 - 1982: Regional (grupos, 3 grupos); Grupo do rebaixamento (liga); Segunda fase (grupos, 2 grupos); Fase final (liga)
 - 1983: Primeira fase (liga); Fase final (liga)
-- 1984: Primeira fase (grupos, 4 grupos); Fase final (liga); Semifinal (mata_mata, jogo_unico)
+- 1984: Primeira fase (grupos, 4 grupos); Fase final (liga)
 - 1985: Regional (grupos, 4 grupos); Desempate do Regional (mata_mata, jogo_unico); Repechaje do Regional (mata_mata, ida_volta); Quartas de final do Regional (mata_mata, jogo_unico); Semifinal do Regional (mata_mata, jogo_unico); Final do Regional (mata_mata, jogo_unico); Primeira fase (liga); Fase final (liga)
-- 1986: Primeira fase (grupos, 3 grupos); Fase final (liga); Final (mata_mata, jogo_unico)
+- 1986: Repechaje (liga); Semifinal do Regional (mata_mata, jogo_unico); Final do Regional (mata_mata, jogo_unico); Primeira fase (grupos, 3 grupos); Fase final (liga); Quartas de final (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
 - 1987: Regional (grupos, 4 grupos); Desempate do 1º lugar (mata_mata, jogo_unico); Fase final do Regional (liga); Desempate do título do Regional (mata_mata, jogo_unico); Primeira fase (grupos, 3 grupos); Fase final (liga); Final (mata_mata, jogo_unico)
 - 1988: Regional (grupos, 4 grupos); Desempate do rebaixamento (mata_mata, jogo_unico); Fase final do Regional (liga); Primeira fase (grupos, 4 grupos); Fase final (liga); Final (mata_mata, jogo_unico)
 - 1989: Regional (grupos, 2 grupos); Primeira fase (grupos, 3 grupos); Fase final (liga); Final (mata_mata, jogo_unico)
@@ -274,8 +274,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
-- RSSSF: 64 edições
-- calculada: 45 edições
+- RSSSF: 65 edições
+- calculada: 44 edições
 
 **Observações das edições:**
 
@@ -683,7 +683,6 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/per-1.md`):
 
-- PE-017 (media) C placares RSSSF x Wikipédia es — 1932, 1933, 1941, 1975, 1981, 1995, 1999, 2000, 2004: Wikipédia es (matriz de resultados da temporada): 0-0; 1-3; 1-1; 0-1; 1-2; 1-2; 2-0; 0-1 e 0-0; 1-1 | SUGESTÃO: conferir numa terceira fonte (jornal, dechalaca, transfermarkt para 2004) antes de trocar; fonte: https://es
 - RC5-133 (media) C datas (ano errado) — 1968: RSSSF peru68 linhas 31-35: 'Championship playoff [Jan 15]' e 'Relegation playoff [Jan 15]' depois da tabela final de uma temporada que acaba em jan/1969 | SUGESTÃO: 1969-01-15 nos 2 jogos; fonte: https://www.rsssf.org/ta
 
 ## 10. Arquivos e comandos

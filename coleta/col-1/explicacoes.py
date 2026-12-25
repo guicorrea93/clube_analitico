@@ -171,3 +171,239 @@ for _t, _x in (
              "erro de digitação provável da tabela; os jogos do Magdalena ficam como a Wikipédia dá"),
 ):
     EXPLICACOES.setdefault(_t, []).append(_x)
+
+
+# revisão de 23/12/2026, item 7: linhas com placar (ou de tabela) que o leitor comum não lê e ficam fora, com o
+# motivo (rsssf_sul.conferir_nao_lidas: o importador para em qualquer outra). Os motivos "FALTA NA COLETA" são
+# jogos da página que ainda não entram: pendência para a próxima rodada
+LINHAS_NAO_LIDAS: dict[str, str] = {
+    # leitor da Wikipédia (item 5 do parecer de 23/12/2026: célula de placar que o leitor não entende para o importador)
+    "wiki-es_1982:1971 '''2 - 0 (2-3)'''":
+        "es_1982:1973 (Finalización, fecha 14 intergrupos, Bucaramanga x Santa Fe): o par (2-3) vem sem marca e sem nota; "
+        "não é o 1º tempo nem pênaltis; fica o 2-0 de antes (a conferir com outra fonte)",
+    "4. Dep. Caldas    26   16    0   10     69.53    32      [Manizales]":
+        "col49:17: tabela com a média (\"69.53\") no lugar dos gols: formato que o leitor não lê; fica fora da "
+        "conferência",
+    "4. Dep. Cali      34   19   10    5     82.46    48      [Cali]":
+        "col51:17: tabela com a média (\"69.53\") no lugar dos gols: formato que o leitor não lê; fica fora da "
+        "conferência",
+    "18. Huracán        34    2    3   27     33:93     9      [Medellín]":
+        "col51:31: V+E+D (2+3+27 = 32) diferente de J (34) na própria página (erro de digitação da RSSSF, sem "
+        "como saber qual número está errado): a linha fica fora da tabela",
+    "4. Pereira       44   18   10   15   94:91   46    [Pereira]":
+        "col59:17: V+E+D (18+10+15 = 43) diferente de J (44) na própria página (erro de digitação da RSSSF, "
+        "sem como saber qual número está errado): a linha fica fora da tabela",
+    "5. Nacional      44   16   10   17   87:87   42    [Medellín]":
+        "col59:18: V+E+D (16+10+17 = 43) diferente de J (44) na própria página (erro de digitação da RSSSF, "
+        "sem como saber qual número está errado): a linha fica fora da tabela",
+    "6. Santa Fe      44   15   12   15   78:68   42    [Bogotá]":
+        "col59:19: V+E+D (15+12+15 = 42) diferente de J (44) na própria página (erro de digitação da RSSSF, "
+        "sem como saber qual número está errado): a linha fica fora da tabela",
+    "14. Deportes Tolima         26       5      10      13     22-44   16":
+        "col73:28: V+E+D (5+10+13 = 28) diferente de J (26) na própria página (erro de digitação da RSSSF, "
+        "sem como saber qual número está errado): a linha fica fora da tabela",
+    "3. Unión Magdalena          21       9       8       6     28-23   24":
+        "col78:48: V+E+D (9+8+6 = 23) diferente de J (21) na própria página (erro de digitação da RSSSF, sem "
+        "como saber qual número está errado): a linha fica fora da tabela",
+    "7. Independiente Santa Fe  26       5      17       3     31-27   27":
+        "col79:21: V+E+D (5+17+3 = 25) diferente de J (26) na própria página (erro de digitação da RSSSF, sem "
+        "como saber qual número está errado): a linha fica fora da tabela",
+    "1. Atlético Junior         26      12      11       5     35-15   35":
+        "col80:15: V+E+D (12+11+5 = 28) diferente de J (26) na própria página (erro de digitação da RSSSF, "
+        "sem como saber qual número está errado): a linha fica fora da tabela",
+    "12. Deportes Tolima         26       4       7      10     26-41   19":
+        "col80:27: V+E+D (4+7+10 = 21) diferente de J (26) na própria página (erro de digitação da RSSSF, sem "
+        "como saber qual número está errado): a linha fica fora da tabela",
+    "7. Atlético Junior         21       2       6      11     12-28   10":
+        "col80:44: V+E+D (2+6+11 = 19) diferente de J (21) na própria página (erro de digitação da RSSSF, sem "
+        "como saber qual número está errado): a linha fica fora da tabela",
+    "1. Deportes Quindío        21       8       9       6     33-31   25":
+        "col81:39: V+E+D (8+9+6 = 23) diferente de J (21) na própria página (erro de digitação da RSSSF, sem "
+        "como saber qual número está errado): a linha fica fora da tabela",
+    "2. Deportes Tolima     14       6       5       2      16-11   18":
+        "col84:27: V+E+D (6+5+2 = 13) diferente de J (14) na própria página (erro de digitação da RSSSF, sem "
+        "como saber qual número está errado): a linha fica fora da tabela",
+    "8. Cúcuta Deportivo     14      2       4       5       11-25    3":
+        "col93:34: V+E+D (2+4+5 = 11) diferente de J (14) na própria página (erro de digitação da RSSSF, sem "
+        "como saber qual número está errado): a linha fica fora da tabela",
+    "3       Alianza Llanos   10   5   2   3   15  15    17    1.0    18.0":
+        "col95:67: tabela com bônus e total decimais e a posição sem ponto: formato que o leitor não lê; fica "
+        "fora da conferência",
+    "2.   Cali       6      2      1      3      6      9      7      4     11":
+        "col96:785: tabela com as colunas \"PTS. BONUS TOTAL\" (bônus inteiro): a linha não é lida; fica fora "
+        "da conferência",
+    "3.   Magdalena  6      3      1      2      7      7     10      0     10":
+        "col96:786: tabela com as colunas \"PTS. BONUS TOTAL\" (bônus inteiro): a linha não é lida; fica fora "
+        "da conferência",
+    "1.   Millonarios 6     4      0      2     11      7     12      0     12":
+        "col96:821: tabela com as colunas \"PTS. BONUS TOTAL\" (bônus inteiro): a linha não é lida; fica fora "
+        "da conferência",
+    "4.   Junior      6     2      1      3      6      8      7      0      7":
+        "col96:824: tabela com as colunas \"PTS. BONUS TOTAL\" (bônus inteiro): a linha não é lida; fica fora "
+        "da conferência",
+    "11.Un. Magdalena          32 11  7 15  35-46  40":
+        "col97:51: V+E+D (11+7+15 = 33) diferente de J (32) na própria página (erro de digitação da RSSSF, "
+        "sem como saber qual número está errado): a linha fica fora da tabela",
+    "1.Once Caldas            36 21  4/6  5  66-34  77  Qualified for Copa Libertadores":
+        "col98:35: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), formato "
+        "que o leitor não lê; a tabela fica fora da conferência",
+    "2.Atl. Nacional          36 17  7/4  8  63-35  69":
+        "col98:36: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), formato "
+        "que o leitor não lê; a tabela fica fora da conferência",
+    "3.Indep. Santa Fé        36 17  6/5  8  48-32  68":
+        "col98:37: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), formato "
+        "que o leitor não lê; a tabela fica fora da conferência",
+    "4.Dep. Indep. Medellín   36 16  4/8  8  51-29  64":
+        "col98:38: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), formato "
+        "que o leitor não lê; a tabela fica fora da conferência",
+    "5.Dep. Cali              36 15  6/4 11  60-49  61":
+        "col98:39: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), formato "
+        "que o leitor não lê; a tabela fica fora da conferência",
+    "6.CD América Cali        36 11 10/5 10  54-39  58":
+        "col98:40: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), formato "
+        "que o leitor não lê; a tabela fica fora da conferência",
+    "7.Atl. Junior            36 11  8/6 11  51-55  55":
+        "col98:41: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), formato "
+        "que o leitor não lê; a tabela fica fora da conferência",
+    "8.Atl. Huila             36 13  4/7 12  54-47  54":
+        "col98:42: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), formato "
+        "que o leitor não lê; a tabela fica fora da conferência",
+    "9.Millonarios            36 11  6/8 11  42-43  53":
+        "col98:43: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), formato "
+        "que o leitor não lê; a tabela fica fora da conferência",
+    "10.Dep. Tolima            36  9 11/2 14  42-51  51":
+        "col98:44: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), formato "
+        "que o leitor não lê; a tabela fica fora da conferência",
+    "11.Dep. Quindío           36 11  4/8 13  43-47  49":
+        "col98:45: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), formato "
+        "que o leitor não lê; a tabela fica fora da conferência",
+    "12.Dep. Tuluá             36 10  5/7 14  42-59  47":
+        "col98:46: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), formato "
+        "que o leitor não lê; a tabela fica fora da conferência",
+    "13.Envigado FC            36 11  4/5 16  40-50  46":
+        "col98:47: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), formato "
+        "que o leitor não lê; a tabela fica fora da conferência",
+    "14.Atl. Bucaramanga       36 10  4/8 14  37-54  46":
+        "col98:48: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), formato "
+        "que o leitor não lê; a tabela fica fora da conferência",
+    "15.Un. Magdalena          36  7  6/3 20  40-72  36":
+        "col98:49: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), formato "
+        "que o leitor não lê; a tabela fica fora da conferência",
+    "16.Dep. Unicosta          36  8  1/4 23  42-79  30":
+        "col98:50: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), formato "
+        "que o leitor não lê; a tabela fica fora da conferência",
+    "1.Indep. Santa Fé         6  4  1/0  1  11- 5  14":
+        "col98:558: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "2.Millonarios             6  2  1/2  1   8- 8  10":
+        "col98:559: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "3.Atl. Huila              6  1  1/2  2  10-11   7":
+        "col98:560: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "4.Dep. Tolima             6  0  2/1  3   5-10   5":
+        "col98:561: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "1.Dep. Quindío            6  3  0/1  2  11-11  10":
+        "col98:564: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "2.Dep. Tuluá              6  3  0/1  2   9- 9  10":
+        "col98:565: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "3.CD América Cali         6  1  3/0  2   5- 5   9":
+        "col98:566: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "4.Dep. Cali               6  2  0/1  3  10-10   7":
+        "col98:567: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "1.Dep. Indep. Medellín    6  3  1/1  1  10- 5  12":
+        "col98:570: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "2.Once Caldas             6  3  1/1  1   6- 5  12":
+        "col98:571: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "3.Atl. Nacional           6  1  2/1  2   7- 8   8":
+        "col98:572: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "4.Envigado FC             6  0  1/2  3   2- 7   4":
+        "col98:573: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "1.Atl. Junior             6  3  2/1  0  16- 9  14":
+        "col98:576: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "2.Atl. Bucaramanga        6  2  2/2  0  10- 6  12":
+        "col98:577: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "3.Dep. Unicosta           6  1  1/2  2  11-11   7":
+        "col98:578: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "4.Un. Magdalena           6  0  1/1  4   8-19   3":
+        "col98:579: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "1.Once Caldas            14  8  4/1  1  27-11  33":
+        "col98:592: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "2.Dep. Cali              14  6  2/3  3  17-12  25":
+        "col98:593: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "3.Dep. Quindío           14  6  4/1  3  25-18  27":
+        "col98:594: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "4.Envigado FC            14  5  3/2  4  14-14  23":
+        "col98:595: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "5.Millonarios            14  5  2/3  4  15-16  22":
+        "col98:596: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "6.Un. Magdalena          14  4  0/3  7  18-24  15":
+        "col98:597: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "7.Atl. Junior            14  1  3/2  8  20-30  11":
+        "col98:598: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "8.Indep. Santa Fé        14  2  1/4  7   8-19  12":
+        "col98:599: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "1.Atl. Nacional          14  8  4/1  1  30-16  33":
+        "col98:602: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "2.Dep. Indep. Medellín   14  7  3/2  2  28-16  29":
+        "col98:603: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "3.Dep. Tuluá             14  4  3/4  3  22-20  22":
+        "col98:604: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "4.Atl. Bucaramanga       14  4  3/3  4  22-21  21":
+        "col98:605: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "5.CD América Cali        14  5  0/4  5  17-20  19":
+        "col98:606: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "6.Dep. Tolima            14  3  4/3  4  15-19  19":
+        "col98:607: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "7.Atl. Huila             14  4  2/1  7  20-21  17":
+        "col98:608: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "8.Dep. Unicosta          14  2  0/1 11  15-36   7":
+        "col98:609: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "3.Dep. Indep. Medellín   50 23  7/10 10  80- 45  93              [79-45]":
+        "col98:805: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "8.Millonarios            50 16  8/11 15  57- 59  75":
+        "col98:810: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "12.Dep. Tuluá             50 14  8/11 17  64- 79  69":
+        "col98:815: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "13.Atl. Bucaramanga       50 14  7/11 18  59- 75  67":
+        "col98:816: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "2.Atl. Junior            50 24 13 15 72-68 79":
+        "col99:747: V+E+D (24+13+15 = 52) diferente de J (50) na própria página (erro de digitação da RSSSF, "
+        "sem como saber qual número está errado): a linha fica fora da tabela",
+    "4.Dep. Indep. Medellín   50 19 19 13 68-58 76":
+        "col99:749: V+E+D (19+19+13 = 51) diferente de J (50) na própria página (erro de digitação da RSSSF, "
+        "sem como saber qual número está errado): a linha fica fora da tabela",
+}

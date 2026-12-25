@@ -2906,7 +2906,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1995-96-0349,1995/96,Clausura,,19,1996-05-11,,Defensores Unidos,Temperley,0,2,,,,,,,RSSSF,rsssf:arg3-96:661,,
 1995-96-0350,1995/96,Clausura,,19,1996-05-11,,Deportivo Armenio,Defensores de Cambaceres,3,2,,,,,,,RSSSF,rsssf:arg3-96:662,,
 1995-96-0351,1995/96,Clausura,,19,1996-05-11,,Talleres de Remedios de Escalada,Defensa y Justicia,0,2,,,,,,,RSSSF,rsssf:arg3-96:663,,
-1995-96-0352,1995/96,Clausura,,19,1996-05-11,,Colegiales,Defensores de Belgrano,0,0,,,,,,,RSSSF,rsssf:arg3-96:664,,Suspended in 19'; later both teams lost points; Colegiales deducted 3 points
+1995-96-0352,1995/96,Clausura,,19,1996-05-11,,Colegiales,Defensores de Belgrano,,,,,awd,,,,RSSSF,rsssf:arg3-96:664,,"derrota dada aos dois clubes, sem vencedor; placar em campo 0-0; Suspended in 19'; later both teams lost points; Colegiales deducted 3 points"
 1995-96-0353,1995/96,Clausura,,19,1996-05-11,,Estudiantes de Buenos Aires,Tristán Suárez,1,0,,,,,,,RSSSF,rsssf:arg3-96:665,,
 1995-96-0354,1995/96,Clausura,,19,1996-05-11,,Argentino de Rosario,Sportivo Dock Sud,2,2,,,,,,,RSSSF,rsssf:arg3-96:666,,
 1995-96-0355,1995/96,Final,,,1996-05-18,,Deportivo Italiano,Almagro,1,1,,,,Estádio do Deportivo Morón,,,RSSSF,rsssf:arg3-96:711,,at Deportivo Morón
@@ -6208,7 +6208,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-06-0229,2005/06,Fase única,B,21,2006-02-11,,Deportivo Armenio,Sarmiento,2,0,,,,,,,RSSSF,rsssf:arg3-06:528,,
 2005-06-0230,2005/06,Fase única,B,21,2006-02-11,,Platense,Brown de Adrogué,5,2,,,,,,,RSSSF,rsssf:arg3-06:529,,
 2005-06-0231,2005/06,Fase única,B,21,2006-02-11,,Defensores de Cambaceres,Atlanta,3,3,,,,,,,RSSSF,rsssf:arg3-06:530,,
-2005-06-0232,2005/06,Fase única,,21,2006-02-11,,San Telmo,Talleres de Remedios de Escalada,,,,,awd,,,,RSSSF,rsssf:arg3-06:532,,"decidido fora de campo; not played, awarded 0-1 against both; não jogado; o tribunal deu derrota aos dois (""awarded 0-1 against both""): a tabela publicada conta derrota para o San Telmo e para o Talleres; jogo interzonal"
+2005-06-0232,2005/06,Fase única,,21,2006-02-11,,San Telmo,Talleres de Remedios de Escalada,,,,,awd,,,,RSSSF,rsssf:arg3-06:532,,"derrota dada aos dois clubes, sem vencedor; not played, awarded 0-1 against both; não jogado; o tribunal deu derrota aos dois (""awarded 0-1 against both""): a tabela publicada conta derrota para o San Telmo e para o Talleres; jogo interzonal"
 2005-06-0233,2005/06,Fase única,A,22,2006-02-18,,Defensores de Belgrano,All Boys,3,1,,,,,,,RSSSF,rsssf:arg3-06:537,,
 2005-06-0234,2005/06,Fase única,A,22,2006-02-18,,Deportivo Italiano,Tristán Suárez,1,2,,,,,,,RSSSF,rsssf:arg3-06:538,,
 2005-06-0235,2005/06,Fase única,A,22,2006-02-18,,Comunicaciones (Argentina),Deportivo Laferrere,0,1,,,,,,,RSSSF,rsssf:arg3-06:539,,
@@ -11128,7 +11128,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2017-18-0003,2017/18,Primeira fase,,1,2017-09-02,,Talleres de Remedios de Escalada,Sacachispas (Argentina),0,1,,,,Talleres,Remedios de Escalada,,RSSSF,rsssf:arg2018:1633,,
 2017-18-0004,2017/18,Primeira fase,,1,2017-09-02,,Tristán Suárez,Fénix (Argentina),2,0,,,,20 de Octubre,Tristán Suárez,,RSSSF,rsssf:arg2018:1634,,
 2017-18-0005,2017/18,Primeira fase,,1,2017-09-03,,Estudiantes de Buenos Aires,UAI Urquiza,0,0,,,,Ciudad de Caseros,Caseros,,RSSSF,rsssf:arg2018:1636,,
-2017-18-0006,2017/18,Primeira fase,,1,2017-09-04,,Atlanta,Colegiales,1,0,,,,León Kolbowski,Villa Crespo,,RSSSF,rsssf:arg2018:1638,,"originally 0-0, awarded on Sep 29"
+2017-18-0006,2017/18,Primeira fase,,1,2017-09-04,,Atlanta,Colegiales,1,0,,,awd,León Kolbowski,Villa Crespo,,RSSSF,rsssf:arg2018:1638,,"placar em campo 0-0; originally 0-0, awarded on Sep 29"
 2017-18-0007,2017/18,Primeira fase,,1,2017-09-26,,San Miguel (Argentina),Villa San Carlos,2,0,,,,Malvinas Argentinas,Los Polvorines,,RSSSF,rsssf:arg2018:1640,,
 2017-18-0008,2017/18,Primeira fase,,1,2017-09-27,,Almirante Brown,Comunicaciones (Argentina),2,2,,,,Malvinas Argentinas,Los Polvorines,,RSSSF,rsssf:arg2018:1642,,
 2017-18-0009,2017/18,Primeira fase,,1,2017-09-27,,Deportivo Español,San Telmo,3,1,,,,España,Parque Avellaneda,,RSSSF,rsssf:arg2018:1643,,
@@ -12050,7 +12050,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2019-20-0222,2019/20,Clausura,,8,2020-03-15,,San Telmo,Tristán Suárez,0,3,,,,Dr. Osvaldo Francisco Baletto,Dock Sud,,RSSSF,rsssf:arg2020:2780,,
 2019-20-0223,2019/20,Clausura,,8,2020-03-15,,Villa San Carlos,Defensores Unidos,2,1,,,,Genacio Sálice,Berisso,,RSSSF,rsssf:arg2020:2781,,
 2019-20-0224,2019/20,Clausura,,8,2020-03-15,,Flandria,Sacachispas (Argentina),2,2,,,,Carlos V,Jáuregui José María,,RSSSF,rsssf:arg2020:2782,,
-2019-20-0225,2019/20,Clausura,,8,2019-11-29,,Sportivo Acassuso,Argentino de Quilmes,1,0,,,,Armenia,Ingeniero Maschwitz,,RSSSF,rsssf:arg2020:2784,,
+2019-20-0225,2019/20,Clausura,,8,2020-11-29,,Sportivo Acassuso,Argentino de Quilmes,1,0,,,,Armenia,Ingeniero Maschwitz,,RSSSF,rsssf:arg2020:2784,,
 2020-0001,2020,Reducido,A,1,2020-12-04,,San Telmo,Deportivo Armenio,0,2,,,,Dr. Osvaldo Francisco Baletto,Dock Sud,,RSSSF,rsssf:arg2020:2890,,
 2020-0002,2020,Reducido,A,1,2020-12-05,,San Miguel (Argentina),Talleres de Remedios de Escalada,0,0,,,,Malvinas Argentinas,Los Polvorines,,RSSSF,rsssf:arg2020:2892,,
 2020-0003,2020,Reducido,A,1,2020-12-06,,Fénix (Argentina),Defensores Unidos,2,0,,,,José Manuel Moreno,Parque San Martín,,RSSSF,rsssf:arg2020:2894,,

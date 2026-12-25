@@ -41,6 +41,8 @@ FASES = [
     (r"(?i)^(First Stage|First Phase|Regular (Season|Stage)|Group Stage|Primera fase)\b", ""),
     (r"(?i)^(Second Stage|Second Phase|Segunda fase)\b", "Segunda fase"),
     (r"(?i)^(Fourth Place Playoff|Playoff First Place Serie [A-Z]|First Phase Playoff|Playoff)\s*:?\s*$", "Desempate da vaga"),
+    # o desempate do título do Apertura ou do Clausura (vaga no playoff de acesso: 2014/15, 2018); antes caía no torneio
+    (r"(?i)^(Apertura|Clausura) Playoff\b", "Desempate da vaga"),
     (r"(?i)^Second Place Playoff", "Desempate do 2º lugar"),
     (r"(?i)^(Liguilla|Championship Group|Final Group|Final Round|Final Stage|Octogonal|Hexagonal|Pentagonal|Cuadrangular)",
      "Fase final"),

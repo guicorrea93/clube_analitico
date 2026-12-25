@@ -9,6 +9,8 @@ from __future__ import annotations
 
 CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str | None, str]] = {   # troca None: a linha toda sai
     ("arg2-01", 911): ("Atlético  Tucumán", "Atlético Tucumán", "espaço duplo no nome (o leitor cortava o visitante)"),
+    ("arg2-01", 294): ("Defensa  y Justicia", "Defensa y Justicia",
+                       "espaço duplo no nome: o mandante virava \"y Justicia\" e a linha não era lida (revisão de 23/12, item 7)"),
     ("arg2-27", 177): ("[Jan 8, 1932]", "[Jan 8, 1928]", "erro de ano da página: o jogo é do fim da temporada de 1927, em 1928 (ARG2-004)"),
     ("arg2-04", 808): ("Huracán  (Buenos Aires)", "Huracán (Buenos Aires)", "espaço duplo no nome"),
     ("arg2-04", 860): ("Huracán  (Buenos Aires)", "Huracán (Buenos Aires)", "espaço duplo no nome"),
@@ -110,3 +112,28 @@ EXPLICACOES["2026"] = [
     "rebaixados (4) pela legenda das tabelas da Wikipédia: Acassuso e San Miguel (Zona A), Nueva Chicago e Güemes (Zona B)",
     "conferir com a RSSSF quando ela publicar a temporada (D-30)",
 ]
+
+
+# revisão de 23/12/2026, item 7: linhas com placar (ou de tabela) que o leitor comum não lê e ficam fora, com o
+# motivo (rsssf_sul.conferir_nao_lidas: o importador para em qualquer outra). Os motivos "FALTA NA COLETA" são
+# jogos da página que ainda não entram: pendência para a próxima rodada
+LINHAS_NAO_LIDAS: dict[str, str] = {
+    "6.Alte. Brown (Arrecifes)     32 14 11  8 44-37 50  Second Promotion Playoff":
+        "arg2-01:1206: V+E+D (14+11+8 = 33) diferente de J (32) na própria página (erro de digitação da "
+        "RSSSF, sem como saber qual número está errado): a linha fica fora da tabela",
+    "7. Sportivo del Norte               18   7   2   8  14  22  17":
+        "arg2-23:40: V+E+D (7+2+8 = 17) diferente de J (18) na própria página (erro de digitação da RSSSF, "
+        "sem como saber qual número está errado): a linha fica fora da tabela",
+    "3. Progresista                      12   6   1   5    5  0  1   6  1  1   15  10  13":
+        "arg2-33:309: tabela com casa e fora: as colunas de casa e de fora não fecham com o total na própria "
+        "página (erro da RSSSF); a linha fica fora",
+    "11. Tiro Federal (Rosario)           40  16   7  17   14  2  4   3  5 12   79  88   39":
+        "arg2-45:32: tabela com casa e fora: as colunas de casa e de fora não fecham com o total na própria "
+        "página (erro da RSSSF); a linha fica fora",
+    "8. Almirante Brown                  38  14  13  10  36  30  55":
+        "arg2012:1154: V+E+D (14+13+10 = 37) diferente de J (38) na própria página (erro de digitação da "
+        "RSSSF, sem como saber qual número está errado): a linha fica fora da tabela",
+    "16. Guillermo Brown (Puerto Madryn)  38   9  11  17  46  63  38  [Relegation playoff; worst average]":
+        "arg2012:1162: V+E+D (9+11+17 = 37) diferente de J (38) na própria página (erro de digitação da "
+        "RSSSF, sem como saber qual número está errado): a linha fica fora da tabela",
+}

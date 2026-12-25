@@ -194,6 +194,11 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
                            "pts": pontos(x[1], x[2], x[3]) + aj.get(c, 0), "ajuste": aj.get(c, 0), "obs": "",
                            "fonte": "calculada (fase alcançada, pontos, saldo, gols pró)"})
         linhas.sort(key=lambda r: (-nivel[r["clube"]], -r["pts"], -(r["gp"] - r["gc"]), -r["gp"], r["clube"]))
+        if e.temporada in D02_FASE_FINAL:   # na fase alcançada, a ordem da tabela publicada da fase final (D-02)
+            sys.path.insert(0, str(AQUI.parent / "comum-sulamerica"))
+            import ordem_final
+            fases_o = ordem_final.ordem_fases(p, p["jogos"], NIVEL_FASE, eh_mata, pv)
+            linhas.sort(key=lambda r: ordem_final.chave(r["clube"], nivel, fases_o, r["pts"], r["gp"] - r["gc"], r["gp"]))
     if pub and not e.sem_jogos:   # clubes com jogos que a tabela usada não tem vêm depois, calculados
         for c in sorted(set(clubes) - {r["clube"] for r in linhas}, key=lambda c: -(calc.get(c, [0] * 6)[1])):
             x = calc.get(c, [0] * 6)
@@ -242,7 +247,13 @@ PONTOS_ES: dict[tuple[str, str], tuple[int, str]] = {
     ("2022", "César Vallejo"): (60, "-3 pontos (Resolución N° 046-CCL-FPF-2022), pela Wikipédia em espanhol"),
 }
 SOMA_ANO = {"2001", "2004", "2005"}
-D02_TABELA_DA_FASE = {"1981", "1983"}   # a tabela com todos os clubes é só da fase regular (D-02, 11/12/2026)
+# ECU3-001 (24/12/2026; lista revisao/ECU3/fase_final_banco_saida.txt): em 1985 a ordem da Liguilla Final é a da tabela
+# publicada dela (peruhist: Universitario 11, UTC 8, Los Espartanos 5, Alianza 3, Mannucci 3, Municipal 3, com o bônus); nos
+# anos de pontos levados (1959, 1969: "accumulated points") a ordem é a dos pontos do ano, como já estava
+D02_FASE_FINAL = {"1985"}
+D02_TABELA_DA_FASE = {"1981", "1983", "1995"}   # a tabela com todos os clubes é só da fase regular (D-02, 11/12/2026)
+# 1995 (24/12/2026): a tabela da 1ª fase (30 J, peru95 linha 16) passou a ser lida inteira pelo leitor comum (saldo "+49"
+# antes dos pontos); sem a trava ela virava a classificação no lugar da calculada (a Liguilla Final soma 44 J)
 
 
 # PE-014: rebaixados pela Wikipédia em espanhol (rebaixados_es.py), só os que jogaram a edição; de 1984 a 1991 (Regionais),
@@ -352,6 +363,8 @@ def gravar(eds: list[dict]) -> None:
                 gm = gv = None
             if x and x.gm_of is not None and (x.gm, x.gv) != (x.gm_of, x.gv_of):
                 obs.append(f"placar em campo {x.gm}-{x.gv}" if x.gm is not None else "decidido fora de campo")
+            if x and getattr(x, "ambos_perdem", False):   # "both awarded 0-3" (PER2-012, PER3-003, 24/12/2026)
+                obs.append("derrota dada aos dois clubes, sem vencedor")
             if j["esp"] == "abd":
                 obs.append(f"abandonado ou suspenso{f' com {x.gm}-{x.gv}' if x and x.gm is not None else ''}; não vale na tabela")
                 gm = gv = None
@@ -453,7 +466,9 @@ def gravar(eds: list[dict]) -> None:
                 L["artilheiros"].append([e.temporada, jog, clube(ctxt, e.ano_inicio) or ctxt, ng, TOPS_FONTE.get(e.temporada, "RSSSF (perutops.html)")])
                 if (ca := clube(ctxt, e.ano_inicio)) in CLUBES:   # clube só da lista de artilheiros também entra no clubes.csv
                     so_tabela[ca][f"rsssf:{ctxt}"].append(e.ano_inicio)
-        elif gols_ed and autor_ed >= 0.95 * gols_ed:
+        # D-75 (16/12/2026; revisão de 23/12, item 8): artilheiro só onde duas fontes se conferem; a contagem dos gols com
+        # autor de uma fonte só não entra mais (desligada aqui)
+        elif False and gols_ed and autor_ed >= 0.95 * gols_ed:
             cont = Counter((r[2], r[1]) for r in L["gols"] if r[0].startswith(eid + "-") and r[5] != "contra")
             if cont:
                 topo = max(cont.values())
@@ -661,6 +676,11 @@ if __name__ == "__main__":
         if t_ in jogou and seguinte[t_] is not None:
             REBAIXADOS[t_] = {c for n in ns if (c := _NOME_ES.get(n) or clube(n, int(t_))) and c in jogou[t_]
                            and (c not in seguinte[t_] or not 1984 <= int(t_) <= 1991)}
+    # revisão de 23/12/2026, item 7: linha com placar (ou de tabela) que o leitor comum não leu para o importador antes de
+    # gravar, salvo as listadas com o motivo em explicacoes.LINHAS_NAO_LIDAS
+    import explicacoes as _expl
+    import rsssf_sul as _rsssf
+    _rsssf.conferir_nao_lidas(getattr(_expl, "LINHAS_NAO_LIDAS", {}))
     gravar(eds)
     relatorio(eds)
     print("pacote gravado em", PACOTE, "e relatório em", RELATORIO)

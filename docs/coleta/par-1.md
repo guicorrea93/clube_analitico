@@ -101,7 +101,7 @@ Gerado por `python coleta/par-1/importar.py`. Pacote em `data/coleta/par-1/pacot
 | 1993 | 12 | 0 (0) | 0 | 0 | 0 / 0 | Olimpia | lista de campeões e vices da RSSSF (parachamp.html) |
 | 1994 | 20 | 0 (0) | 0 | 0 | 0 / 0 | Cerro Porteño | RSSSF (para94) |
 | 1995 | 13 | 0 (0) | 0 | 0 | 0 / 0 | Olimpia | lista de campeões e vices da RSSSF (parachamp.html) |
-| 1996 | 13 | 182 (182) | 519 | 0 | 0 / 0 | Cerro Porteño | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1996 | 13 | 183 (183) | 519 | 0 | 0 / 0 | Cerro Porteño | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1997 | 13 | 190 (190) | 528 | 7 | 0 / 0 | Olimpia | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1998 | 12 | 170 (170) | 472 | 0 | 6 / 4 | Olimpia | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1999 | 11 | 145 (145) | 398 | 12 | 6 / 3 | Olimpia | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
@@ -523,7 +523,7 @@ Gerado por `python coleta/par-1/importar.py`. Pacote em `data/coleta/par-1/pacot
 
 ### 1996
 
-- sem ocorrências
+- W.O./pontos para o mandante — Guaraní de Asunción Sport Colombia (s/d)
 
 ### 1997
 

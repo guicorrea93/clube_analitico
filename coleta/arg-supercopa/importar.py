@@ -18,4 +18,14 @@ _spec.loader.exec_module(supercopas)
 
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
-    supercopas.rodar("arg-supercopa")
+    COPA = supercopas.copa("arg-supercopa")
+    # D-75 (ARGSC-003, 24/12/2026): artilheiro só onde uma 2ª fonte confere a contagem da RSSSF. A página de cada edição na
+    # Wikipédia em espanhol confere os 7 autores de 2013, 2014, 2016 e 2017 (Canteros; Puch; Acosta, Pasquini, Sand;
+    # Martínez, Scocco); as outras edições ficam sem artilheiro
+    COPA.artilheiros_2a_fonte = {t: "a Wikipédia em espanhol (página da edição)" for t in ("2013", "2014", "2016", "2017")}
+    # "88m PK Sand" (arg2016): o "PK" é o pênalti, não parte do nome (ARGSC-001); nas linhas da página, porque os autores
+    # são lidos delas (copa_rsssf._autores_inteiros), não do trecho com as trocas
+    import re
+    _linhas = COPA.linhas
+    COPA.linhas = lambda pagina: tuple(re.sub(r"(\d{1,3}m) PK ([A-ZÀ-Ý][\w'-]+)", r"\1 \2 (pen)", l) for l in _linhas(pagina))
+    supercopas.importar(COPA, supercopas.RAIZ / "docs" / "coleta" / "arg-supercopa.md")

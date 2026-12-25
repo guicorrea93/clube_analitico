@@ -141,3 +141,104 @@ EXPLICACOES: dict[str, list[str]] = {
     "1931": ["a tabela publicada soma pontos de bônus da liga de reservas (um quarto dos pontos dela); a conferência usa só "
              "J V E D GP GC"],
 }
+
+
+# revisão de 23/12/2026, item 7: linhas com placar (ou de tabela) que o leitor comum não lê e ficam fora, com o
+# motivo (rsssf_sul.conferir_nao_lidas: o importador para em qualquer outra). Os motivos "FALTA NA COLETA" são
+# jogos da página que ainda não entram: pendência para a próxima rodada
+LINHAS_NAO_LIDAS: dict[str, str] = {
+    "10. Juan Aurich            44  7 16 22  43-80  37":
+        "peru00:793: V+E+D (7+16+22 = 45) diferente de J (44) na própria página (erro de digitação da RSSSF, "
+        "sem como saber qual número está errado): a linha fica fora da tabela",
+    "1. Universitario de Deportes          10 - 5 - 2 - 0 - 3 - 13 - 10 -  19   8.0    27     [To Semifinals]":
+        "peru81:202: tabela com hífens entre as colunas, que o leitor não lê; fica fora da conferência",
+    "2. Deportivo Municipal (Lima)         10 - 6 - 0 - 1 - 3 - 13 -  8 -  18   7.5    25.5   [To Semifinals]":
+        "peru81:203: tabela com hífens entre as colunas, que o leitor não lê; fica fora da conferência",
+    "5. Hostal Rey             16  3  5  9  16-27  11  [I]":
+        "peru84:372: V+E+D (3+5+9 = 17) diferente de J (16) na própria página (erro de digitação da RSSSF, "
+        "sem como saber qual número está errado): a linha fica fora da tabela",
+    "Sport Boys - Los Espartanos         0-0 / 1-1 (8-7)p          Sport Boys [To Descentralizado]":
+        "peru86:63: FALTA NA COLETA (pendência, a ler numa próxima rodada): ida e volta numa linha (\"A - B   "
+        "x-y / z-w\"), formato que o leitor comum não lê",
+    "Unión Huaral - Unión Minas          4-1 / 0-4 (2-3)p         Unión Minas [To Descentralizado]":
+        "peru86:64: FALTA NA COLETA (pendência, a ler numa próxima rodada): ida e volta numa linha (\"A - B   "
+        "x-y / z-w\"), formato que o leitor comum não lê",
+    "Juventud La Palma - Alfonso Ugarte  1-0 / 0-3 (3-2)p   Juventud La Palma [To Descentralizado]":
+        "peru86:65: FALTA NA COLETA (pendência, a ler numa próxima rodada): ida e volta numa linha (\"A - B   "
+        "x-y / z-w\"), formato que o leitor comum não lê",
+    "Alianza Lima - U.T.C.                        0-0 (4-3)p":
+        "peru86:86: FALTA NA COLETA (pendência, a ler numa próxima rodada): jogo no formato \"A - B   placar\" "
+        "com um espaço só antes do hífen, que o leitor comum não lê",
+    "Atletico Grau      -  0-0 0-0 0-3 1-0 1-2 1-1":
+        "peru88:597: linha de tabela de confrontos, formato que o leitor comum não lê (a conferência dessa "
+        "fase fica sem ela)",
+    "6. Hungaritos Iquitos          12- 9 ( 9-15)  3 3 6 Rel":
+        "peru88:610: tabela no formato \"pontos-contra (gols) V E D\": o leitor não lê; fica fora da "
+        "conferência",
+    "Alipio Ponce       -  1-2 1-0 2-2 0-0 3-0":
+        "peru88:616: linha de tabela de confrontos, formato que o leitor comum não lê (a conferência dessa "
+        "fase fica sem ela)",
+    "Dep.Pucallpa       x   x  0-1  -  0-1 0-1":
+        "peru88:619: FALTA NA COLETA (pendência, a ler numa próxima rodada): jogo no formato \"A - B   placar\" "
+        "com um espaço só antes do hífen, que o leitor comum não lê",
+    "6. Deportivo Pucallpa          10- 2 ( 2-16)  0 2 8 Rel":
+        "peru88:631: tabela no formato \"pontos-contra (gols) V E D\": o leitor não lê; fica fora da "
+        "conferência",
+    "Alfonso Ugarte     -  1-0 0-0 1-1 7-1 0-1":
+        "peru88:636: linha de tabela de confrontos, formato que o leitor comum não lê (a conferência dessa "
+        "fase fica sem ela)",
+    "3. Alianza Naval               10-12 ( 7- 9)  5 2 3 Rel":
+        "peru88:647: tabela no formato \"pontos-contra (gols) V E D\": o leitor não lê; fica fora da "
+        "conferência",
+    "Alianza Lima       -  2-0 3-2 1-1 1-0 0-1":
+        "peru88:657: linha de tabela de confrontos, formato que o leitor comum não lê (a conferência dessa "
+        "fase fica sem ela)",
+    "Sporting Cristal Lima-Universitario Lima 2-1 aet":
+        "peru88:946: resumo do campeão: repete a final da linha 941 (Sporting Cristal 2-1 Universitario, com "
+        "prorrogação), já lida",
+    "2. FBC Melgar           6   3   0   2   1    8    2    11":
+        "peru89:276: V+E+D (3+0+2 = 5) diferente de J (6) na própria página (erro de digitação da RSSSF, sem "
+        "como saber qual número está errado): a linha fica fora da tabela",
+    "3. Coronel Bolognesi    5   1   1   1   2    2    7     6":
+        "peru89:277: V+E+D (1+1+1 = 3) diferente de J (5) na própria página (erro de digitação da RSSSF, sem "
+        "como saber qual número está errado): a linha fica fora da tabela",
+    "Universitario    - Cienciano            2-0 / 1-2             Universitario [To Semifinals]":
+        "peru89:383: FALTA NA COLETA (pendência, a ler numa próxima rodada): ida e volta numa linha (\"A - B   "
+        "x-y / z-w\"), formato que o leitor comum não lê",
+    "Alianza Atlético - Defensor Lima            / 1-2             Defensor Lima [To Semifinals]":
+        "peru89:385: FALTA NA COLETA (pendência, a ler numa próxima rodada): jogo no formato \"A - B   placar\" "
+        "com um espaço só antes do hífen, que o leitor comum não lê",
+    "Union Tarapoto   - Union Huaral             / 0-4             Union Huaral [To Semifinals]":
+        "peru89:386: FALTA NA COLETA (pendência, a ler numa próxima rodada): jogo no formato \"A - B   placar\" "
+        "com um espaço só antes do hífen, que o leitor comum não lê",
+    "Alianza Lima     - Universitario        0-2 / 1-0             Universitario [To Final]":
+        "peru89:390: FALTA NA COLETA (pendência, a ler numa próxima rodada): ida e volta numa linha (\"A - B   "
+        "x-y / z-w\"), formato que o leitor comum não lê",
+    "Defensor Lima - Universitario           1-1 / 1-1 (5-4)p":
+        "peru89:395: FALTA NA COLETA (pendência, a ler numa próxima rodada): ida e volta numa linha (\"A - B   "
+        "x-y / z-w\"), formato que o leitor comum não lê",
+    "FBC Melgar     -Alianza Lima   2-0 / 1-3(4-5)p          FBC Melgar    to Liguilla":
+        "peru90:150: FALTA NA COLETA (pendência, a ler numa próxima rodada): ida e volta numa linha (\"A - B   "
+        "x-y / z-w\"), formato que o leitor comum não lê",
+    "Deportivo Junin-Universitario  1-0 / 1-6                Universitario to Liguilla":
+        "peru90:151: FALTA NA COLETA (pendência, a ler numa próxima rodada): ida e volta numa linha (\"A - B   "
+        "x-y / z-w\"), formato que o leitor comum não lê",
+    "Dep. Hospìtal  -Union Huaral   1-1 / 1-5                Union Huaral  to Liguilla":
+        "peru90:152: FALTA NA COLETA (pendência, a ler numa próxima rodada): ida e volta numa linha (\"A - B   "
+        "x-y / z-w\"), formato que o leitor comum não lê",
+    "Sport Boys     -Sport Pacifico 0-0 / .-.                Sport Boys*   to Liguilla":
+        "peru90:153: FALTA NA COLETA (pendência, a ler numa próxima rodada): ida e volta numa linha (\"A - B   "
+        "x-y / z-w\"), formato que o leitor comum não lê",
+    "Universitario - Union Tarapoto   5-0 / 1-1              Universitario to Liguilla":
+        "peru90:224: FALTA NA COLETA (pendência, a ler numa próxima rodada): ida e volta numa linha (\"A - B   "
+        "x-y / z-w\"), formato que o leitor comum não lê",
+    "A.D. Tarma    - Alianza Lima     0-1 / 0-6              Alianza Lima  to Liguilla":
+        "peru90:225: FALTA NA COLETA (pendência, a ler numa próxima rodada): ida e volta numa linha (\"A - B   "
+        "x-y / z-w\"), formato que o leitor comum não lê",
+    "Union Huaral  - Alianza Atletico 1-1 / 0-1              Alianza Atl.  to Liguilla":
+        "peru90:227: FALTA NA COLETA (pendência, a ler numa próxima rodada): ida e volta numa linha (\"A - B   "
+        "x-y / z-w\"), formato que o leitor comum não lê",
+    "4.Alianza Lima           44 21 15  9  70-38  75":
+        "peru98:721: V+E+D (21+15+9 = 45) diferente de J (44) na própria página (erro de digitação da RSSSF, "
+        "sem como saber qual número está errado): a linha fica fora da tabela",
+}

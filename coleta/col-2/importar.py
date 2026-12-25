@@ -25,12 +25,14 @@ AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI.parent / "comum-sulamerica"))
 sys.path.insert(0, str(AQUI))
 import autores  # noqa: E402
+import ajustes_sul  # noqa: E402
 import ordem_final  # noqa: E402
+import rebaixados_sul  # noqa: E402
 from clubes_col2 import CLUBES, clube  # noqa: E402
 from conferir import conferir_tabelas, eh_mata, preparar, soma  # noqa: E402
-from edicoes import EDICOES, PACOTE, RELATORIO, SLUG, Edicao  # noqa: E402
+from edicoes import EDICOES, PACOTE, RELATORIO, SLUG, Edicao, PASTA_DADOS  # noqa: E402
 from explicacoes import CORRIGE, EXPLICACOES, EXTRAS  # noqa: E402
-from ler_rsssf import campeoes, ranking  # noqa: E402
+from ler_rsssf import campeoes, ranking, fim_padrao, linhas as linhas_rsssf  # noqa: E402
 from rsssf_sul import chave  # noqa: E402
 
 PROMOCAO = "Desempate da promoção (contra a 1ª divisão)"
@@ -139,6 +141,7 @@ def montar(e: Edicao, cps: dict[str, str]) -> dict:
     if not campeao and camp_txt:
         log.append(f"campeão da lista da RSSSF não reconhecido: {camp_txt}")
     final = classificacao(e, p, calc, nivel, campeao, clubes)
+    log += p.pop("log_punicoes", [])   # parecer de 23/12/2026, item 2 (ajustes_sul)
     return {"e": e, "p": p, "difs": difs, "log": log, "clubes": clubes, "campeao": campeao, "camp_txt": camp_txt,
             "final": final, "fases": fases}
 
@@ -182,10 +185,12 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
         # a ordem publicada vale; empates sem número herdam a posição de cima
     else:
         notas = ordem_final.notas_rebaixamento(p)   # "Relegated" das tabelas da página
+        aj_pub = ajustes_sul.da_edicao(e, p, clube, set(clubes), PASTA_DADOS, linhas_rsssf, fim_padrao)
         for c in clubes:
             x = calc.get(c, [0] * 6)
-            linhas.append({"clube": c, "j": x[0], "v": x[1], "e": x[2], "d": x[3], "gp": x[4], "gc": x[5], "pts": x[1] * pv + x[2],
-                           "ajuste": 0, "obs": OBS_CLASSIF.get((e.temporada, c), notas.get(c, "")),
+            aj_c, aj_m = aj_pub.get(c, (0, ""))   # parecer de 23/12/2026, item 2: a punição da tabela publicada (ajustes_sul)
+            linhas.append({"clube": c, "j": x[0], "v": x[1], "e": x[2], "d": x[3], "gp": x[4], "gc": x[5], "pts": x[1] * pv + x[2] + aj_c,
+                           "ajuste": aj_c, "aj_motivo": aj_m, "obs": OBS_CLASSIF.get((e.temporada, c), notas.get(c, "")),
                            "fonte": "calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)"})
         # D-02: fase alcançada; na fase final de liga (quadrangulares, hexagonal), a ordem dela; depois a campanha (CO-002)
         fases = ordem_final.ordem_fases(p, p["jogos"], NIVEL_FASE, eh_mata, pv)
@@ -212,6 +217,7 @@ VICE_DECIDIDO = {"2002": "Alianza Petrolera"}
 OBS_CLASSIF = {("2002", "Deportes Tolima (reservas)"): "finalista da \"Final Second Level\" da RSSSF com o Centauros; como "
                                                       "time reserva não subia, e o vice da Dimayor é o Alianza Petrolera (D-57)"}
 REBAIXADOS: dict[str, set[str]] = {}
+REBAIXADOS_FORA: dict[str, set[str]] = {}   # rebaixados_sul: nas fontes, mas jogam a edição seguinte
 
 
 def situacao(r: dict, campeao: str | None, k: int, temporada: str = "") -> str:
@@ -219,6 +225,8 @@ def situacao(r: dict, campeao: str | None, k: int, temporada: str = "") -> str:
         return "campeao"
     if k == 2 and campeao:
         return "vice"
+    if r["clube"] in REBAIXADOS_FORA.get(temporada, set()):   # parecer de 23/12/2026, item 1: joga a edição seguinte (rebaixados_sul)
+        return ""
     if r["clube"] in REBAIXADOS.get(temporada, set()):   # CO-007: lista da Wikipédia em espanhol
         return "rebaixado"
     # "Relegation Playoff" não é queda (PAR2-003, 11/12/2026): só "Relegated" (o playoff perdido vem numa nota "relegated")
@@ -313,6 +321,8 @@ def gravar(eds: list[dict]) -> None:
                 gm = gv = None
             if x and x.gm_of is not None and (x.gm, x.gv) != (x.gm_of, x.gv_of):
                 obs.append(f"placar em campo {x.gm}-{x.gv}" if x.gm is not None else "decidido fora de campo")
+            if x and getattr(x, "ambos_perdem", False):   # "both awarded 0-3" (PER2-012, PER3-003, 24/12/2026)
+                obs.append("derrota dada aos dois clubes, sem vencedor")
             if j["esp"] == "abd":
                 obs.append(f"abandonado ou suspenso{f' com {x.gm}-{x.gv}' if x and x.gm is not None else ''}; não vale na tabela")
                 gm = gv = None
@@ -387,7 +397,8 @@ def gravar(eds: list[dict]) -> None:
         for r in d["final"]:
             L["classificacao_final"].append([e.temporada, r["pos"], r["clube"], r["j"], r["v"], r["e"], r["d"], r["gp"], r["gc"],
                                              r["pts"], r["ajuste"], situacao(r, d["campeao"], r["pos"], e.temporada), r["fonte"],
-                                             "; ".join(x for x in ("punição/bônus de pontos (tabela publicada)" if r["ajuste"] else "",
+                                             "; ".join(x for x in (((r.get("aj_motivo") or   # ajustes_sul (parecer de 23/12/2026)
+                                                                   "punição/bônus de pontos (tabela publicada)") if r["ajuste"] else ""),
                                                                    BONUS.get(e.temporada, {}).get(r["clube"], ""),
                                                                    OBS_CLASSIF.get((e.temporada, r["clube"]), "")) if x)])
         # tabelas publicadas (as que entraram na conferência)
@@ -417,7 +428,9 @@ def gravar(eds: list[dict]) -> None:
             for jog in nomes:
                 L["artilheiros"].append([e.temporada, jog, _clube_do_autor(jog, autores_ed), ng,
                                          "Wikipédia em espanhol (Categoría Primera A, Títulos por temporada)"])
-        elif gols_ed and autor_ed >= 0.95 * gols_ed:
+        # D-75 (16/12/2026; revisão de 23/12, item 8): artilheiro só onde duas fontes se conferem; a contagem dos gols com
+        # autor de uma fonte só não entra mais (desligada aqui)
+        elif False and gols_ed and autor_ed >= 0.95 * gols_ed:
             cont = Counter((r[2], r[1]) for r in L["gols"] if r[0].startswith(eid + "-") and r[5] != "contra")
             if cont:
                 topo = max(cont.values())
@@ -615,6 +628,18 @@ if __name__ == "__main__":
         d = montar(e, cps)
         eds.append(d)
         print(f"{e.temporada:20s} {len(d['p']['jogos']):4d} jogos  campeão {d['campeao']}  divergências {len(d['difs'])}", flush=True)
+    # parecer de 23/12/2026, item 1: rebaixados pela Wikipédia (ficha "descendidos") e pela RSSSF ("Relegated:", linhas "-.",
+    # regra no texto, nota da tabela), conferidos entre si e com a edição seguinte (rebaixados_sul.py); as divergências vão
+    # para o log de cada edição no relatório
+    _reb = rebaixados_sul.calcular(eds, clube, PASTA_DADOS, linhas_rsssf, fim_padrao)
+    for _t, _cs in _reb.marcar.items():
+        REBAIXADOS.setdefault(_t, set()).update(_cs)
+    REBAIXADOS_FORA.update(_reb.fora)
+    # revisão de 23/12/2026, item 7: linha com placar (ou de tabela) que o leitor comum não leu para o importador antes de
+    # gravar, salvo as listadas com o motivo em explicacoes.LINHAS_NAO_LIDAS
+    import explicacoes as _expl
+    import rsssf_sul as _rsssf
+    _rsssf.conferir_nao_lidas(getattr(_expl, "LINHAS_NAO_LIDAS", {}))
     gravar(eds)
     relatorio(eds)
     print("pacote gravado em", PACOTE, "e relatório em", RELATORIO)

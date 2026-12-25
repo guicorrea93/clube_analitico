@@ -6,9 +6,9 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 
 - **Edições:** 109, de 1933 a 2025; 0 sem jogos.
 - **Jogos:** 22586 (22565 com placar); **gols:** 69175; **gols com autor:** 21336 (31%); **cartões:** 26756.
-- **Clubes:** 53; **artilheiros:** 109 edições com artilheiro (133 linhas, com empates).
-- **Classificação final:** 109 edições; **tabelas publicadas guardadas para conferência:** 2038 linhas.
-- **No banco:** sim; **último commit do pacote:** 8c2778dd.
+- **Clubes:** 53; **artilheiros:** 91 edições com artilheiro (111 linhas, com empates).
+- **Classificação final:** 109 edições; **tabelas publicadas guardadas para conferência:** 2047 linhas.
+- **No banco:** sim; **último commit do pacote:** 3a80a2e98.
 - **Observação da competição:** 1ª divisão chilena de 1933 a 2025: uma edição por torneio que deu título de campeão (Apertura e Clausura em 1997, 2002-2009, 2011, 2012 e 2013/14-2016/17; Transición em 2013 e 2017; "2020" é a temporada 2020/21). Sem a Copa Chile, as liguillas e os jogos de promoção.
 
 ## 2. Edições, fontes e regras
@@ -501,8 +501,10 @@ Registradas em `coleta/chi-1/explicacoes.py`; cada uma também aparece no relat�
 - **chile2020 · 156:** «[Mar 14]» → «[Mar 14, 2020]»: rodadas 1-8 de 2020 jogadas em jan-mar/2020, antes da pausa da pandemia
 - **chile2020 · 159:** «[Mar 15]» → «[Mar 15, 2020]»: rodadas 1-8 de 2020 jogadas em jan-mar/2020, antes da pausa da pandemia
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 27)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 29)
 
+- **1968 · chile68:656:** [descartado] Second Place Playoff, U. Católica bt U. de Chile: vitória sem placar ("bt") num desempate, que o leitor comum passou a ler como W.O. (revisão de 23/12/2026): fica fora, como antes, porque sem placar ela tira do ogol as datas dos outros jogos do mesmo par na edição (outras_fontes); pendência: entrar com o vencedor quando o casamento com o ogol aceitar o 3º jogo
+- **1969 · chile69:133:** [descartado] Fifth Place Playoff, Audax Italiano bt U. Católica: vitória sem placar ("bt") num desempate, que o leitor comum passou a ler como W.O. (revisão de 23/12/2026): fica fora, como antes, porque sem placar ela tira do ogol as datas dos outros jogos do mesmo par na edição (outras_fontes); pendência: entrar com o vencedor quando o casamento com o ogol aceitar o 3º jogo
 - **1986 · ogol:5324357:** [m = Cobreloa, v = San Luis de Quillota] Cobreloa 1-1 San Luis: adversários trocados no ogol na última rodada de 1986 (25/01/1987); com os jogos dos rounds 5/22 e 7/24, os que faltam são o returno do round 17 (Cobreloa x San Luis e Rangers x Cobresal), e a tabela da chilehist decide o placar (Cobreloa 53-28 e Cobresal 53-35 só fecham assim) (CH-014)
 - **1986 · ogol:5324358:** [v = Cobresal] Rangers 0-0 Cobresal: adversários trocados no ogol na última rodada de 1986 (25/01/1987); com os jogos dos rounds 5/22 e 7/24, os que faltam são o returno do round 17 (Cobreloa x San Luis e Rangers x Cobresal), e a tabela da chilehist decide o placar (Cobreloa 53-28 e Cobresal 53-35 só fecham assim) (CH-014)
 - **1968 · chile68:294:** [fase = Desempate do 5º lugar do Provincial, grupo = ] quadrangular do 5º lugar do Provincial ("Fifth Place Playoff:"), não a 1ª fase (CH-022)
@@ -590,8 +592,6 @@ regra. REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, �
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/chi-1.md`):
 
-- CH-007 (alta) A vice / C placar do ogol — 1985: RSSSF chilehist e es.wiki: Everton 19-12-7, 50 pts, vice; San Luis 8-12-18, Arica 7-13-18, O'Higgins 5-11-22 (o relatório da coleta diz 'o ogol traz os mesmos placares: o erro é da tabela', mas o ogol é a própria base de
-- CH-013 (media) C placares do ogol (1984-1995) — 1990; 1991; 1993; 1994; 1995 (e 1985-1995 em geral): Três fontes concordam contra o ogol (base desses anos): tabela da RSSSF chilehist, transfermarkt e, em 1993/1995, es.wiki | SUGESTÃO: 1990 UC 2-1 Everton (22/07), UE 1-1 La Serena (29/09), Huachipato 0-0 Palestino (01/11
 - CH-028 (baixa) C datas e jogos do ogol incompletos — 1951-1957, 1959, 1964, 1967, 1969-1971, 1977, 1982: data/cache/ogol-chi-1/calendario_1977_37074_p1..p3.html: 50 jogos por página, sem p4 (o baixador para quando o ogol não devolve a página) | SUGESTÃO: baixar de novo as páginas que faltam (devagar) e casar as datas; fonte
 
 ## 10. Arquivos e comandos

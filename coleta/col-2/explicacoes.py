@@ -68,3 +68,26 @@ EXPLICACOES: dict[str, list[str]] = {
     "2025-II": ["D-48 (04/12/2026): o Finalización de 2025 é edição à parte; campeão Cúcuta Deportivo (final contra o Real "
                 "Cundinamarca, 3-2 nos pênaltis)."],
 }
+
+
+# revisão de 23/12/2026, item 7: linhas com placar (ou de tabela) que o leitor comum não lê e ficam fora, com o
+# motivo (rsssf_sul.conferir_nao_lidas: o importador para em qualquer outra). Os motivos "FALTA NA COLETA" são
+# jogos da página que ainda não entram: pendência para a próxima rodada
+LINHAS_NAO_LIDAS: dict[str, str] = {
+    "4.Deportivo Rionegro   6  1  0  4   5-12   3":
+        "col00:1657: V+E+D (1+0+4 = 5) diferente de J (6) na própria página (erro de digitação da RSSSF, sem "
+        "como saber qual número está errado): a linha fica fora da tabela",
+    "3       Alianza Llanos   10   5   2   3   15  15    17    1.0    18.0":
+        "col95:67: tabela com bônus e total decimais e a posição sem ponto: formato que o leitor não lê; fica "
+        "fora da conferência",
+    "7.      Bello           14      3       5       5       11      15      14":
+        "col96:1341: V+E+D (3+5+5 = 13) diferente de J (14) na própria página (erro de digitação da RSSSF, "
+        "sem como saber qual número está errado): a linha fica fora da tabela",
+    "5.      Girardot        28      12      8       6       37      33      44":
+        "col96:1364: V+E+D (12+8+6 = 26) diferente de J (28) na própria página (erro de digitação da RSSSF, "
+        "sem como saber qual número está errado): a linha fica fora da tabela",
+    "Cordoba       Unk Cartagena     [draw; reported as 2-1]":
+        "col97:1256: resultado desconhecido na página (\"Unk\"): fica fora",
+    "Pasto         Unk Huila        [draw; reported as 1-0]":
+        "col97:1357: resultado desconhecido na página (\"Unk\"): fica fora",
+}

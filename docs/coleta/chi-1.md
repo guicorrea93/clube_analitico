@@ -149,6 +149,15 @@ Gerado por `python coleta/chi-1/importar.py`. Pacote em `data/coleta/chi-1/pacot
 ### 1937
 
 - tabela publicada x jogos — chile37:159: Universidad de Chile tabela [9, 8, 1, 0, 47, 10] jogos [0, 0, 0, 0, 0, 0] — faltam 9 jogo(s) do clube na página
+- tabela publicada x jogos — chile37:159: Santiago National tabela [9, 7, 0, 2, None, None] jogos [0, 0, 0, 0, 0, 0] — faltam 9 jogo(s) do clube na página
+- tabela publicada x jogos — chile37:159: Universidad Católica tabela [9, 6, 0, 3, None, None] jogos [0, 0, 0, 0, 0, 0] — faltam 9 jogo(s) do clube na página
+- tabela publicada x jogos — chile37:159: Badminton tabela [9, 3, 2, 4, None, None] jogos [10, 0, 2, 8, 27, 45] — a outra tabela publicada (chile37) fecha com os jogos: o erro é desta tabela
+- tabela publicada x jogos — chile37:159: Colo Colo tabela [9, 3, 2, 4, None, None] jogos [10, 7, 3, 0, 39, 19] — a outra tabela publicada (chile37) fecha com os jogos: o erro é desta tabela
+- tabela publicada x jogos — chile37:159: Green Cross de Santiago tabela [9, 3, 2, 4, None, None] jogos [0, 0, 0, 0, 0, 0] — faltam 9 jogo(s) do clube na página
+- tabela publicada x jogos — chile37:159: Magallanes tabela [9, 3, 1, 5, None, None] jogos [10, 5, 2, 3, 32, 28] — a outra tabela publicada (chile37) fecha com os jogos: o erro é desta tabela
+- tabela publicada x jogos — chile37:159: Unión Española tabela [9, 3, 1, 5, None, None] jogos [10, 6, 0, 4, 19, 18] — a outra tabela publicada (chile37) fecha com os jogos: o erro é desta tabela
+- tabela publicada x jogos — chile37:159: Santiago Morning tabela [9, 1, 2, 6, None, None] jogos [10, 4, 1, 5, 27, 31] — a outra tabela publicada (chile37) fecha com os jogos: o erro é desta tabela
+- tabela publicada x jogos — chile37:159: Audax Italiano tabela [9, 0, 1, 8, None, None] jogos [10, 3, 2, 5, 28, 31] — a outra tabela publicada (chile37) fecha com os jogos: o erro é desta tabela
 - W.O./pontos para o mandante — Badminton 3-4 Santiago Wanderers (s/d): (win awarded to Badminton)
 - W.O./pontos para o visitante — Santiago Wanderers 2-1 Magallanes (s/d): (win awarded to Magallanes)
 - W.O./pontos para o visitante — Santiago Wanderers 2-1 Unión Española (s/d): (win awarded to Unión Española)
@@ -504,6 +513,7 @@ Gerado por `python coleta/chi-1/importar.py`. Pacote em `data/coleta/chi-1/pacot
 - corrigido — Deportes La Serena x Rangers de Talca (None): quadrangular do 5º lugar do Provincial ("Fifth Place Playoff:"), não a 1ª fase (CH-022)
 - corrigido — Everton de Viña del Mar x Rangers de Talca (None): quadrangular do 5º lugar do Provincial ("Fifth Place Playoff:"), não a 1ª fase (CH-022)
 - corrigido — Deportes La Serena x Unión La Calera (None): quadrangular do 5º lugar do Provincial ("Fifth Place Playoff:"), não a 1ª fase (CH-022)
+- corrigido — Universidad Católica x Universidad de Chile (None): Second Place Playoff, U. Católica bt U. de Chile: vitória sem placar ("bt") num desempate, que o leitor comum passou a ler como W.O. (revisão de 23/12/2026): fica fora, como antes, porque sem placar ela tira do ogol as datas dos outros jogos do mesmo par na edição (outras_fontes); pendência: entrar com o vencedor quando o casamento com o ogol aceitar o 3º jogo
 - placar diferente no ogol — Universidad Católica x Magallanes (None): RSSSF 0-0, ogol 2-2; fica o da RSSSF
 
 ### 1969
@@ -512,6 +522,7 @@ Gerado por `python coleta/chi-1/importar.py`. Pacote em `data/coleta/chi-1/pacot
 - ogol: 8 jogos casados (edição 36403 do ogol, 11 jogos)
 - tabela publicada x jogos — chile69:297: Deportes La Serena tabela [18, 6, 5, 7, 24, 25] jogos [18, 6, 5, 7, 25, 29] — a outra tabela publicada (chile69) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — chile69:297: Magallanes tabela [18, 5, 5, 8, 27, 34] jogos [18, 5, 5, 8, 26, 30] — a outra tabela publicada (chile69) fecha com os jogos: o erro é desta tabela
+- corrigido — Audax Italiano x Universidad Católica (None): Fifth Place Playoff, Audax Italiano bt U. Católica: vitória sem placar ("bt") num desempate, que o leitor comum passou a ler como W.O. (revisão de 23/12/2026): fica fora, como antes, porque sem placar ela tira do ogol as datas dos outros jogos do mesmo par na edição (outras_fontes); pendência: entrar com o vencedor quando o casamento com o ogol aceitar o 3º jogo
 
 ### 1970
 

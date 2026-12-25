@@ -79,3 +79,105 @@ EXPLICACOES: dict[str, list[str]] = {
              "gols: https://www.statscrew.com/worldfootball/stats/p-hernalui001); a Wikipédia em inglês dá 18 (fonte citada: "
              "Soccerway), que era o número do pacote até 23/12/2026 (VEN1-007)"],
 }
+
+
+# revisão de 23/12/2026, item 7: linhas com placar (ou de tabela) que o leitor comum não lê e ficam fora, com o
+# motivo (rsssf_sul.conferir_nao_lidas: o importador para em qualquer outra). Os motivos "FALTA NA COLETA" são
+# jogos da página que ainda não entram: pendência para a próxima rodada
+LINHAS_NAO_LIDAS: dict[str, str] = {
+    "6.Deportivo Italia FC        34 12 13  8 40-30 50  [Caracas]":
+        "venez08:901: V+E+D (12+13+8 = 33) diferente de J (34) na própria página (erro de digitação da RSSSF, "
+        "sem como saber qual número está errado): a linha fica fora da tabela",
+    "6.Deportivo La Guaira          37  14  9 11  58-38  54        [La Guaira]":
+        "venez2019:800: V+E+D (14+9+11 = 34) diferente de J (37) na própria página (erro de digitação da "
+        "RSSSF, sem como saber qual número está errado): a linha fica fora da tabela",
+    "Deportivo Español   drw Deportivo Venezuela":
+        "venez46:34: empate sem placar na página (\"drw\"): fica fora, como os outros \"drw\" da coleta",
+    "1.Caracas                 10   6  1/0  3 18- 8  20  Winners Copa Venezuela":
+        "venez95:174: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "2.Trujillanos             10   6  0/0  4 13- 9  18":
+        "venez95:175: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "3.Tachira                 10   5  0/1  4 10-12  16":
+        "venez95:176: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "4.Lara                    10   3  3/0  4 10-14  15":
+        "venez95:177: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "5.Minerven                10   3  0/2  5 14-15  11":
+        "venez95:178: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "6.Maritimo                10   2  1/2  5 13-20  10":
+        "venez95:179: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "1.Caracas                  4   3  0/1  0  9- 4  10  Qualified":
+        "venez95:22: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "2.Marinos                  4   1  2/0  1  6- 6   7":
+        "venez95:23: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "3.Anzoategui               4   0  0/1  3  1- 6   1":
+        "venez95:24: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "1.Trujillanos              6   5  0/0  1 21- 8  15  Qualified":
+        "venez95:27: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "2.San Cristobal            6   4  0/0  2 12- 6  12":
+        "venez95:28: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "3.Maracaibo                6   2  1/0  3  4- 9   8":
+        "venez95:29: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "4.Universidad de Los Andes 6   0  0/1  5  5-19   1":
+        "venez95:30: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "1.Minerven                 6   4  0/2  0 13- 3  14  Qualified":
+        "venez95:33: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "2.Monagas                  6   3  2/0  1  4- 2  13":
+        "venez95:34: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "3.Mineros                  6   3  0/0  3  9- 9   9":
+        "venez95:35: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "4.Industriales             6   0  0/0  6  2-14   0":
+        "venez95:36: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "1.Tachira                  6   5  1/0  0 16- 3  17  Qualified":
+        "venez95:39: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "2.El Vigia                 6   1  1/2  2  6-10   7":
+        "venez95:40: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "3.Unicol                   6   2  0/0  4  6-10   6":
+        "venez95:41: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "4.Estudiantes              6   1  1/1  3  3- 8   6":
+        "venez95:42: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "1.Maritimo                 6   4  1/1  0 14- 7  15  Qualified":
+        "venez95:45: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "2.Italia                   6   2  2/1  1 10- 9  11":
+        "venez95:46: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "3.Valencia                 6   0  2/2  2  4- 7   6":
+        "venez95:47: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "4.Dep Tuy                  6   1  0/1  4  8-13   4":
+        "venez95:48: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "1.Lara                     6   3  2/1  0 17- 5  14  Qualified":
+        "venez95:51: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "2.Zamora                   6   4  0/1  1  9- 7  13":
+        "venez95:52: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "3.Llaneros                 6   1  2/1  2 11- 6   8":
+        "venez95:53: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "4.Saman                    6   0  0/1  5  2-21   1":
+        "venez95:54: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+}

@@ -105,7 +105,7 @@ Gerado por `python coleta/uru-3/importar.py`. Pacote em `data/coleta/uru-3/pacot
 | 2001 | 9 | 40 (40) | 119 | 103 | 1 / 0 | La Luz | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2002 | 8 | 41 (41) | 122 | 113 | 2 / 0 | Uruguay Montevideo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2003 | 7 | 39 (39) | 124 | 120 | 1 / 0 | La Luz | RSSSF (uru3-03) |
-| 2004 | 7 | 45 (45) | 134 | 126 | 0 / 2 | Oriental de La Paz | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2004 | 7 | 45 (45) | 134 | 126 | 1 / 1 | Oriental de La Paz | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2005 | 8 | 40 (40) | 133 | 45 | 2 / 0 | Platense de Montevideo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2006 | 9 | 46 (46) | 144 | 127 | 0 / 2 | Boston River | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2007/08 | 7 | 39 (39) | 119 | 114 | 0 / 2 | Oriental de La Paz | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
@@ -115,10 +115,10 @@ Gerado por `python coleta/uru-3/importar.py`. Pacote em `data/coleta/uru-3/pacot
 | 2011/12 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Montevideo City Torque | - |
 | 2012/13 | 4 | 12 (12) | 31 | 0 | 1 / 0 | Canadian | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2013/14 | 11 | 69 (69) | 273 | 267 | 2 / 1 | Villa Española | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2014/15 | 12 | 79 (79) | 235 | 206 | 1 / 2 | Oriental de La Paz | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2014/15 | 12 | 79 (79) | 235 | 206 | 2 / 1 | Oriental de La Paz | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2015/16 | 13 | 90 (90) | 308 | 305 | 3 / 0 | Cerrito | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2017 | 15 | 156 (156) | 441 | 258 | 3 / 0 | Albion de Montevideo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2018 | 16 | 154 (154) | 443 | 429 | 1 / 2 | Bella Vista | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2018 | 16 | 154 (154) | 443 | 429 | 3 / 0 | Bella Vista | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2019 | 17 | 166 (166) | 492 | 477 | 3 / 0 | Rocha FC | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2020 | 18 | 86 (86) | 200 | 197 | 1 / 0 | Uruguay Montevideo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2021 | 21 | 129 (129) | 315 | 304 | 2 / 0 | Miramar Misiones | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
@@ -527,10 +527,6 @@ Gerado por `python coleta/uru-3/importar.py`. Pacote em `data/coleta/uru-3/pacot
 
 ### 2004
 
-- tabela publicada x jogos — uru3-04:19: Mar de Fondo tabela [6, 4, 1, 1, 11, 3] jogos [7, 4, 2, 1, 12, 4] — sobram 1 jogo(s) do clube na página
-- tabela publicada x jogos — uru3-04:19: Oriental de La Paz tabela [6, 4, 1, 1, 10, 5] jogos [7, 4, 2, 1, 11, 6] — sobram 1 jogo(s) do clube na página
-- tabela publicada x jogos — uru3-04:135: Boston River tabela [6, 4, 1, 1, 17, 7] jogos [8, 5, 1, 2, 22, 12] — sobram 2 jogo(s) do clube na página
-- tabela publicada x jogos — uru3-04:135: Oriental de La Paz tabela [6, 4, 1, 1, 13, 8] jogos [8, 5, 1, 2, 18, 13] — sobram 2 jogo(s) do clube na página
 - tabela publicada x jogos — uru3-04:135: Alto Perú tabela [5, 0, 2, 3, 2, 12] jogos [5, 0, 2, 3, 1, 11] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - não jogado — Alto Perú Mar de Fondo (s/d)
 
@@ -603,6 +599,8 @@ Gerado por `python coleta/uru-3/importar.py`. Pacote em `data/coleta/uru-3/pacot
 
 - tabela publicada x jogos — uru2011:1288: Alto Perú tabela [12, 3, 3, 6, 19, 24] jogos [11, 2, 3, 6, 17, 24] — faltam 1 jogo(s) do clube na página
 - tabela publicada x jogos — uru2011:1288: Albion de Montevideo tabela [12, 1, 1, 10, 6, 37] jogos [11, 1, 1, 9, 6, 35] — faltam 1 jogo(s) do clube na página
+- punição: Oriental de La Paz -12 (RSSSF uru2011, linha 1288): os pontos da página são -1 (o sinal de menos se perdeu na leitura)
+- punição: Oriental de La Paz -12 (RSSSF uru2011, linha 1541): os pontos da página são -1 (o sinal de menos se perdeu na leitura)
 - decidido fora de campo — Parque del Plata Mar de Fondo (2010-12-19): awarded 2-0, match not played
 
 ### 2011/12
@@ -620,8 +618,6 @@ Gerado por `python coleta/uru-3/importar.py`. Pacote em `data/coleta/uru-3/pacot
 
 ### 2014/15
 
-- tabela publicada x jogos — uru2015:1474: Basáñez tabela [11, 8, 2, 1, 30, 10] jogos [12, 8, 2, 2, 31, 12] — sobram 1 jogo(s) do clube na página
-- tabela publicada x jogos — uru2015:1474: Oriental de La Paz tabela [11, 8, 2, 1, 27, 10] jogos [12, 9, 2, 1, 29, 11] — sobram 1 jogo(s) do clube na página
 - tabela publicada x jogos — uru2015:1733: Oriental de La Paz tabela [17, 12, 3, 2, 38, 14] jogos [18, 13, 3, 2, 40, 15] — sobram 1 jogo(s) do clube na página
 - tabela publicada x jogos — uru2015:1733: Basáñez tabela [17, 10, 4, 3, 40, 22] jogos [18, 10, 4, 4, 41, 24] — sobram 1 jogo(s) do clube na página
 - decidido fora de campo — Albion de Montevideo Platense de Montevideo (2014-11-20): awarded 3-0
@@ -642,10 +638,6 @@ Gerado por `python coleta/uru-3/importar.py`. Pacote em `data/coleta/uru-3/pacot
 
 ### 2018
 
-- tabela publicada x jogos — uru2018:1935: Bella Vista tabela [7, 4, 3, 0, 11, 6] jogos [8, 4, 4, 0, 12, 7] — sobram 1 jogo(s) do clube na página
-- tabela publicada x jogos — uru2018:1935: Colón de Montevideo tabela [7, 4, 3, 0, 11, 6] jogos [8, 4, 4, 0, 12, 7] — sobram 1 jogo(s) do clube na página
-- tabela publicada x jogos — uru2018:2053: Bella Vista tabela [22, 16, 4, 2, 42, 14] jogos [23, 16, 5, 2, 43, 15] — sobram 1 jogo(s) do clube na página
-- tabela publicada x jogos — uru2018:2053: Colón de Montevideo tabela [22, 15, 6, 1, 43, 20] jogos [23, 15, 7, 1, 44, 21] — sobram 1 jogo(s) do clube na página
 - decidido fora de campo — Los Halcones Huracán Buceo (2018-05-13): awarded 3-0; Huracán Buceo suspended for
 - abandonado/suspenso, sem valer — La Luz Colón de Montevideo (2018-09-22): abandoned at 2-1 in 89'
 - abandonado/suspenso, sem valer — Uruguay Montevideo Huracán de Paso de la Arena (2018-10-21): abandoned at 0-1 in 73' for security reasons

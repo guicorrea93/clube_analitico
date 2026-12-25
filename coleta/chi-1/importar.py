@@ -94,6 +94,11 @@ def acerta_ano(e: Edicao, jogos: list[dict]) -> None:
         cands = [w for y in range(ini.year, fim.year + 1) for w in [_dia(y, mo, di)] if w and ini <= w <= fim]
         if not cands:
             continue
+        # RC5-150 (24/12/2026): o dia da semana escrito na data da página ("[Jun 10, Sun]", Jogo.dia_semana do leitor
+        # comum) decide o ano entre os candidatos
+        dw = getattr(x, "dia_semana", None)
+        if dw is not None and any(w.weekday() == dw for w in cands):
+            cands = [w for w in cands if w.weekday() == dw]
         z = cands[0] if len(cands) == 1 or prev is None else min(cands, key=lambda w: abs((w - prev).days))
         prev = z
         x.data = z.isoformat() + x.data[10:]
@@ -443,6 +448,8 @@ def gravar(eds: list[dict]) -> None:
                 gm = gv = None
             if x and x.gm_of is not None and (x.gm, x.gv) != (x.gm_of, x.gv_of):
                 obs.append(f"placar em campo {x.gm}-{x.gv}" if x.gm is not None else "decidido fora de campo")
+            if x and getattr(x, "ambos_perdem", False):   # "both awarded 0-3" (PER2-012, PER3-003, 24/12/2026)
+                obs.append("derrota dada aos dois clubes, sem vencedor")
             if j["esp"] == "abd":
                 obs.append(f"abandonado ou suspenso{f' com {x.gm}-{x.gv}' if x and x.gm is not None else ''}; não vale na tabela")
                 gm = gv = None
@@ -554,7 +561,9 @@ def gravar(eds: list[dict]) -> None:
             for jog, ctxt, ng in tops:
                 L["artilheiros"].append([e.temporada, jog, clube(ctxt, e.ano_inicio) or ctxt, ng,
                                          TOPS_FONTE.get(e.temporada, "RSSSF (chiletops.html)")])
-        elif gols_ed and autor_ed >= 0.95 * gols_ed:
+        # D-75 (16/12/2026; revisão de 23/12, item 8): artilheiro só onde duas fontes se conferem; a contagem dos gols com
+        # autor de uma fonte só não entra mais (desligada aqui)
+        elif False and gols_ed and autor_ed >= 0.95 * gols_ed:
             cont = Counter((r[2], r[1]) for r in L["gols"] if r[0].startswith(eid + "-") and r[5] != "contra")
             if cont:
                 topo = max(cont.values())
@@ -747,6 +756,11 @@ if __name__ == "__main__":
         d = montar(e, cps)
         eds.append(d)
         print(f"{e.temporada:20s} {len(d['p']['jogos']):4d} jogos  campeão {d['campeao']}  divergências {len(d['difs'])}", flush=True)
+    # revisão de 23/12/2026, item 7: linha com placar (ou de tabela) que o leitor comum não leu para o importador antes de
+    # gravar, salvo as listadas com o motivo em explicacoes.LINHAS_NAO_LIDAS
+    import explicacoes as _expl
+    import rsssf_sul as _rsssf
+    _rsssf.conferir_nao_lidas(getattr(_expl, "LINHAS_NAO_LIDAS", {}))
     gravar(eds)
     relatorio(eds)
     print("pacote gravado em", PACOTE, "e relatório em", RELATORIO)

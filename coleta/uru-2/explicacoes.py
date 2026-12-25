@@ -37,3 +37,13 @@ EXPLICACOES: dict[str, list[str]] = {
                 "jogos lidos 22-23 (o \"Playoff First Place Serie B\" e o \"First Phase Playoff\" entram como desempate); "
                 "Deportivo Maldonado: 1 gol na tabela da Wikipédia."],
 }
+
+
+# revisão de 23/12/2026, item 7: linhas com placar (ou de tabela) que o leitor comum não lê e ficam fora, com o
+# motivo (rsssf_sul.conferir_nao_lidas: o importador para em qualquer outra). Os motivos "FALTA NA COLETA" são
+# jogos da página que ainda não entram: pendência para a próxima rodada
+LINHAS_NAO_LIDAS: dict[str, str] = {
+    "9.Basañez                24  8  5 13 26-34 29":
+        "uru97:407: V+E+D (8+5+13 = 26) diferente de J (24) na própria página (erro de digitação da RSSSF, "
+        "sem como saber qual número está errado): a linha fica fora da tabela",
+}

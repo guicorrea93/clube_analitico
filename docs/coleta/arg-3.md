@@ -122,7 +122,7 @@ Gerado por `python coleta/arg-3/importar.py`. Pacote em `data/coleta/arg-3/pacot
 | 1992/93 | 18 | 306 (306) | 738 | 0 | 0 / 1 | All Boys | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1993/94 | 18 | 320 (320) | 715 | 0 | 1 / 2 | Chacarita Juniors | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1994/95 | 18 | 321 (321) | 705 | 0 | 1 / 2 | Atlanta | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 1995/96 | 19 | 357 (357) | 916 | 0 | 0 / 3 | Deportivo Italiano | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1995/96 | 19 | 357 (357) | 916 | 0 | 1 / 2 | Deportivo Italiano | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1996/97 | 18 | 320 (320) | 757 | 0 | 6 / 1 | Defensa y Justicia | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1997/98 | 18 | 320 (320) | 824 | 0 | 1 / 2 | El Porvenir | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1998/99 | 18 | 319 (318) | 778 | 0 | 0 / 3 | Argentino de Rosario | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
@@ -556,10 +556,12 @@ Gerado por `python coleta/arg-3/importar.py`. Pacote em `data/coleta/arg-3/pacot
 - tabela publicada x jogos — arg3-87:505: All Boys tabela [34, 9, 13, 12, 39, 42] jogos [34, 9, 14, 11, 39, 41] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — arg3-87:505: Defensores de Belgrano tabela [34, 9, 12, 13, 43, 55] jogos [34, 10, 12, 12, 44, 54] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — arg3-87:505: Berazategui tabela [34, 7, 12, 15, 36, 57] jogos [34, 6, 13, 15, 36, 58] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- rebaixados: Comunicaciones (Argentina), Sportivo Dock Sud (fontes: RSSSF)
 
 ### 1987/88
 
 - corrigido — Deportivo Laferrere x Atlanta (1988-01-23): suspenso aos 55' com 1-1; depois o Laferrere perdeu os pontos (0-1): as tabelas contam a derrota (Atlanta 10-9-11) (ARG3-011)
+- rebaixados: Berazategui (fontes: Wikipédia)
 - decidido fora de campo — Deportivo Laferrere 1-1 Atlanta (1988-01-23): Suspended in 55'; later Deportivo Laferrere lost points (0-1)
 
 ### 1988/89
@@ -567,11 +569,13 @@ Gerado por `python coleta/arg-3/importar.py`. Pacote em `data/coleta/arg-3/pacot
 - tabela publicada x jogos — arg3-89:31: Nueva Chicago tabela [30, 8, 10, 12, 39, 31] jogos [30, 8, 10, 12, 39, 41] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — arg3-89:497: Atlanta tabela [4, 2, 0, 2, 6, 4] jogos [4, 2, 0, 2, 6, 5] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - corrigido — Deportivo Morón x Arsenal de Sarandí (1988-12-17): suspenso aos 83' e não continuado: vale o 3-0, que as tabelas contam (ARG3-012)
+- rebaixados: Argentino de Rosario, Defensores Unidos (fontes: RSSSF)
 
 ### 1989/90
 
 - tabela publicada x jogos — arg3-90:31: Ituzaingó tabela [32, 13, 4, 15, 36, 36] jogos [32, 13, 4, 15, 36, 46] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — arg3-90:31: Argentino de Quilmes tabela [32, 4, 8, 20, 20, 37] jogos [32, 4, 8, 20, 20, 57] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- rebaixados: Argentino de Quilmes, Defensores de Belgrano (fontes: RSSSF)
 - decidido fora de campo — Ituzaingó 0-2 Nueva Chicago (1990-01-20): Later Nueva Chicago lost points; awarded 1-0
 - decidido fora de campo — Chacarita Juniors 1-1 San Miguel (Argentina) (1990-01-27): Suspended in 83'; later Chacarita Juniors lost point, awarded 0-1
 
@@ -580,6 +584,7 @@ Gerado por `python coleta/arg-3/importar.py`. Pacote em `data/coleta/arg-3/pacot
 - tabela publicada x jogos — arg3-91:31: Nueva Chicago tabela [30, 13, 13, 4, 40, 28] jogos [30, 13, 13, 4, 40, 27] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — arg3-91:31: Temperley tabela [30, 11, 7, 12, 28, 34] jogos [30, 11, 7, 12, 26, 32] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — arg3-91:31: Deportivo Merlo tabela [30, 7, 11, 12, 24, 34] jogos [30, 7, 11, 12, 22, 32] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- rebaixados: Berazategui (fontes: Wikipédia)
 
 ### 1991/92
 
@@ -588,6 +593,7 @@ Gerado por `python coleta/arg-3/importar.py`. Pacote em `data/coleta/arg-3/pacot
 ### 1992/93
 
 - tabela publicada x jogos — arg3-93:31: Luján tabela [34, 3, 4, 27, 23, 80] jogos [34, 3, 4, 27, 24, 80] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- rebaixados: Comunicaciones (Argentina), Luján (fontes: RSSSF)
 
 ### 1993/94
 
@@ -598,31 +604,33 @@ Gerado por `python coleta/arg-3/importar.py`. Pacote em `data/coleta/arg-3/pacot
 - tabela publicada x jogos — arg3-94:670: Argentino de Quilmes tabela [34, 11, 12, 11, 41, 39] jogos [34, 11, 12, 11, 41, 38] — a outra tabela publicada (arg3-94) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — arg3-94:670: Argentino de Rosario tabela [34, 8, 13, 13, 31, 47] jogos [34, 8, 14, 12, 31, 46] — a outra tabela publicada (arg3-94) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — arg3-94:670: Colegiales tabela [34, 7, 15, 12, 30, 51] jogos [34, 6, 16, 12, 29, 51] — a outra tabela publicada (arg3-94) fecha com os jogos: o erro é desta tabela
+- rebaixados: Deportivo Merlo, Villa Dálmine (fontes: RSSSF)
 
 ### 1994/95
 
 - tabela publicada x jogos — arg3-95:32: Excursionistas tabela [17, 3, 4, 10, 15, 29] jogos [17, 3, 4, 10, 14, 26] — a outra tabela publicada (arg3-95) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — arg3-95:648: Excursionistas tabela [34, 9, 9, 16, 28, 47] jogos [34, 9, 9, 16, 27, 44] — a outra tabela publicada (arg3-95) fecha com os jogos: o erro é desta tabela
+- rebaixados: Excursionistas, Ituzaingó (fontes: RSSSF)
 
 ### 1995/96
 
-- tabela publicada x jogos — arg3-96:32: Deportivo Italiano tabela [18, 11, 4, 3, 26, 10] jogos [18, 11, 4, 3, 26, 11] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — arg3-96:32: Sarmiento tabela [18, 10, 2, 6, 25, 19] jogos [18, 10, 2, 6, 27, 19] — a diferença vem de El Porvenir x Sarmiento (1995-08-19), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — arg3-96:32: El Porvenir tabela [18, 7, 5, 6, 18, 19] jogos [18, 7, 5, 6, 18, 21] — a diferença vem de El Porvenir x Sarmiento (1995-08-19), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — arg3-96:32: Colegiales tabela [18, 4, 5, 9, 12, 21] jogos [18, 4, 5, 9, 13, 21] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — arg3-96:374: Defensores de Belgrano tabela [18, 3, 10, 5, 17, 23] jogos [18, 3, 11, 4, 17, 23] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — arg3-96:374: Colegiales tabela [18, 2, 3, 13, 15, 53] jogos [18, 2, 4, 12, 15, 53] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — arg3-96:736: Deportivo Italiano tabela [36, 21, 7, 8, 67, 29] jogos [36, 21, 7, 8, 67, 30] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — arg3-96:736: Sarmiento tabela [36, 17, 9, 10, 51, 36] jogos [36, 17, 9, 10, 53, 36] — a diferença vem de El Porvenir x Sarmiento (1995-08-19), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — arg3-96:736: El Porvenir tabela [36, 9, 13, 14, 37, 46] jogos [36, 9, 13, 14, 37, 48] — a diferença vem de El Porvenir x Sarmiento (1995-08-19), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — arg3-96:736: Defensores de Belgrano tabela [36, 8, 15, 13, 37, 50] jogos [36, 8, 16, 12, 37, 50] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — arg3-96:736: Colegiales tabela [36, 6, 8, 22, 27, 74] jogos [36, 6, 9, 21, 28, 74] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- tabela publicada x jogos — arg3-96:32: Deportivo Italiano tabela [18, 11, 4, 3, 26, 10] jogos [18, 11, 4, 3, 26, 11] — a outra tabela publicada (arg3-96) fecha com os jogos: o erro é desta tabela
+- tabela publicada x jogos — arg3-96:32: Sarmiento tabela [18, 10, 2, 6, 25, 19] jogos [18, 10, 2, 6, 27, 19] — a outra tabela publicada (arg3-96) fecha com os jogos: o erro é desta tabela
+- tabela publicada x jogos — arg3-96:32: El Porvenir tabela [18, 7, 5, 6, 18, 19] jogos [18, 7, 5, 6, 18, 21] — a outra tabela publicada (arg3-96) fecha com os jogos: o erro é desta tabela
+- tabela publicada x jogos — arg3-96:32: Colegiales tabela [18, 4, 5, 9, 12, 21] jogos [18, 4, 5, 9, 13, 21] — a outra tabela publicada (arg3-96) fecha com os jogos: o erro é desta tabela
+- tabela publicada x jogos — arg3-96:736: Deportivo Italiano tabela [36, 21, 7, 8, 67, 29] jogos [36, 21, 7, 8, 67, 30] — a outra tabela publicada (arg3-96) fecha com os jogos: o erro é desta tabela
+- tabela publicada x jogos — arg3-96:736: Sarmiento tabela [36, 17, 9, 10, 51, 36] jogos [36, 17, 9, 10, 53, 36] — a outra tabela publicada (arg3-96) fecha com os jogos: o erro é desta tabela
+- tabela publicada x jogos — arg3-96:736: El Porvenir tabela [36, 9, 13, 14, 37, 46] jogos [36, 9, 13, 14, 37, 48] — a outra tabela publicada (arg3-96) fecha com os jogos: o erro é desta tabela
+- tabela publicada x jogos — arg3-96:736: Colegiales tabela [36, 6, 8, 22, 27, 74] jogos [36, 6, 8, 22, 28, 74] — a outra tabela publicada (arg3-96) fecha com os jogos: o erro é desta tabela
+- rebaixados: Defensores de Cambaceres (fontes: Wikipédia)
 - W.O./pontos para o mandante — El Porvenir 1-2 Sarmiento (1995-08-19): Later El Porvenir won points
+- decidido fora de campo — Colegiales Defensores de Belgrano (1996-05-11): placar em campo 0-0; Suspended in 19'; later both teams lost points; Colegiales deducted 3 points
 
 ### 1996/97
 
 - tabela publicada x jogos — arg3-97:896: El Porvenir tabela [34, 14, 14, 6, 38, 31] jogos [34, 14, 14, 6, 39, 31] — a outra tabela publicada (arg3-97) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — arg3-97:896: Tristán Suárez tabela [34, 13, 10, 11, 38, 42] jogos [34, 13, 9, 12, 38, 43] — a outra tabela publicada (arg3-97) fecha com os jogos: o erro é desta tabela
+- rebaixados: Atlético Campana, Ferrocarril Midland (fontes: RSSSF)
 
 ### 1997/98
 
@@ -630,6 +638,7 @@ Gerado por `python coleta/arg-3/importar.py`. Pacote em `data/coleta/arg-3/pacot
 - tabela publicada x jogos — arg3-98:745: Deportivo Laferrere tabela [34, 8, 11, 15, 45, 52] jogos [34, 8, 11, 15, 45, 51] — a outra tabela publicada (arg3-98) fecha com os jogos: o erro é desta tabela
 - corrigido — Deportivo Armenio x San Telmo (1997-10-11): 0-0 na página; o 3-0 é o único placar que fecha as tabelas da RSSSF e da es (ARG3-025)
 - jogos das linhas 815-872 de arg3-98 em 1998 (o leitor punha o ano de início)
+- rebaixados: Colegiales, Defensores Unidos (fontes: RSSSF)
 
 ### 1998/99
 
@@ -645,6 +654,7 @@ Gerado por `python coleta/arg-3/importar.py`. Pacote em `data/coleta/arg-3/pacot
 - tabela publicada x jogos — arg3-99:440: Berazategui tabela [34, 7, 11, 16, 37, 65] jogos [34, 7, 11, 16, 37, 66] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - corrigido — Temperley x Deportivo Laferrere (1998-09-29): o resto do jogo (23') foi em 29/09/1998, a data ao lado do placar na página (ARG3-020)
 - corrigido — Tristán Suárez x Deportivo Laferrere (1998-10-24): abandonado aos 89' com 3-1, "score allowed to stand": vale o 3-1 (as tabelas contam: Tristán Suárez 34 J 51-33) (ARG3-011)
+- rebaixados: Deportivo Laferrere, Sportivo Dock Sud (fontes: Wikipédia)
 - abandonado/suspenso, sem valer — Temperley Deportivo Laferrere (1998-09-26): Abandoned 2-2 at 67' because of rain
 
 ### 1999/00
@@ -658,12 +668,14 @@ Gerado por `python coleta/arg-3/importar.py`. Pacote em `data/coleta/arg-3/pacot
 - tabela publicada x jogos — arg3-00:392: Deportivo Armenio tabela [34, 8, 11, 15, 29, 38] jogos [33, 7, 12, 14, 28, 37] — a diferença vem de Leandro N. Alem x Deportivo Armenio (2000-06-03), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — arg3-00:392: Leandro N. Alem tabela [34, 5, 8, 21, 34, 65] jogos [33, 5, 8, 20, 34, 64] — a diferença vem de Leandro N. Alem x Deportivo Armenio (2000-06-03), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — arg3-00:392: General Lamadrid tabela [34, 2, 9, 23, 26, 69] jogos [34, 2, 9, 23, 28, 71] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- rebaixados: General Lamadrid, Leandro N. Alem (fontes: Wikipédia)
 - decidido fora de campo — Leandro N. Alem Deportivo Armenio (2000-06-03): AFA decided that L.N. Alem lose the match
 
 ### 2000/01
 
 - corrigido — Defensores de Belgrano x Deportivo Morón (2000-08-05): 0-1 na página; o 0-0 é o único placar que fecha as tabelas da RSSSF e da es (ARG3-025)
 - suspenso e não repetido — Almirante Brown 1-0 Deportivo Morón (2000-12-16): fica o placar (abandoned 1-0 at 57' because of incidents awarded 1-0)
+- rebaixados: Berazategui, Colegiales (fontes: Wikipédia)
 - decidido fora de campo — Almirante Brown San Telmo (2001-03-10): Abandoned 0-2 at 45' because of incidents. Awarded 0-2
 - abandonado/suspenso, sem valer — Atlanta Defensores de Belgrano (2001-04-07): Abandoned before beginning because of incidents
 - decidido fora de campo — Temperley Defensores de Belgrano (2001-06-09): Abandoned 0-0 at 45' because of incidents Awarded 0-1
@@ -682,6 +694,7 @@ Gerado por `python coleta/arg-3/importar.py`. Pacote em `data/coleta/arg-3/pacot
 - tabela publicada x jogos — arg3-02:667: San Telmo tabela [42, 11, 14, 17, 41, 51] jogos [42, 11, 14, 17, 41, 49] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — arg3-02:667: Ituzaingó tabela [42, 3, 13, 26, 34, 83] jogos [42, 3, 13, 26, 33, 83] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - corrigido — Sarmiento x Deportivo Italiano (2002-03-02): abandonado aos 83' com 0-5, "score allowed to stand": vale o 0-5 (as tabelas da RSSSF e da Wikipédia es só fecham assim: Sportivo Italiano 42 J 67-46, Sarmiento 42 J 62-72) (mesmo caso do ARG3-011)
+- rebaixados: Deportivo Merlo, Ituzaingó (fontes: Wikipédia)
 - abandonado/suspenso, sem valer — Estudiantes de Buenos Aires Almirante Brown (2001-08-12): Abandoned 1-0 at 45' because of incidents
 - decidido fora de campo — Deportivo Merlo Estudiantes de Buenos Aires (2002-02-22): AFA decision: awarded 0-1
 - abandonado/suspenso, sem valer — Argentino de Rosario Deportivo Morón (2001-12-01): Abandoned 0-0 at 32' because of incidents
@@ -702,6 +715,7 @@ Gerado por `python coleta/arg-3/importar.py`. Pacote em `data/coleta/arg-3/pacot
 - corrigido — Deportivo Laferrere x All Boys (2002-09-15): abandonado aos 90' com 0-1, "score allowed to stand": vale o 0-1 (as tabelas contam: All Boys 22 J no Apertura) (ARG3-011)
 - corrigido — Deportivo Laferrere x All Boys (2003-06-15): jogo do Clausura, não a repetição do abandonado do Apertura (a nota "jogo repetido" sai) (ARG3-011)
 - suspenso e não repetido — Defensores de Cambaceres 0-2 Tigre (2002-11-16): fica o placar (Abandoned 0-2 at 87' because of incidents. Score allowed to stand)
+- rebaixados: Argentino de Rosario, San Miguel (Argentina) (fontes: Wikipédia)
 - abandonado/suspenso, sem valer — Talleres de Remedios de Escalada Temperley (2002-08-18): Abandoned 1-1 at 45' because of rain
 - abandonado/suspenso, sem valer — Deportivo Morón Platense (2002-10-19): Abandoned before beginning because of incidents
 - abandonado/suspenso, sem valer — Defensores de Cambaceres Atlanta (2003-04-05): Abandonded 0-0 at 84' because of incidents
@@ -726,28 +740,34 @@ Gerado por `python coleta/arg-3/importar.py`. Pacote em `data/coleta/arg-3/pacot
 - tabela publicada x jogos — arg3-04:788: Defensores de Cambaceres tabela [42, 11, 11, 20, 45, 63] jogos [42, 11, 11, 20, 45, 64] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — arg3-04:788: Talleres de Remedios de Escalada tabela [42, 9, 11, 22, 43, 76] jogos [42, 9, 11, 22, 42, 76] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — arg3-04:788: Argentino de Quilmes tabela [42, 6, 8, 28, 25, 74] jogos [42, 6, 8, 28, 26, 74] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- punição sem conferir com a linha: Colegiales -9 (RSSSF arg3-04, linha 406: 5V 4E 14 pts, marca «[*]: arg3-04, linha 429: 9 points deducted»): fora do ajuste
+- punição sem conferir com a linha: Colegiales -9 (RSSSF arg3-04, linha 760: 5V 4E 14 pts, marca «[*]: arg3-04, linha 429: 9 points deducted»): fora do ajuste
+- rebaixados: Argentino de Quilmes, Colegiales (fontes: Wikipédia)
 - abandonado/suspenso, sem valer — Deportivo Morón Talleres de Remedios de Escalada (2003-10-28): Abandoned 1-0 at 18' because of a cut light
 
 ### 2004/05
 
 - ARG3-001 (23/12/2026): a página da RSSSF e a Wikipédia es não trazem os jogos do Apertura e do Clausura; as três tabelas da página (Apertura, Clausura e "Total") não eram lidas (a posição vem sem ponto).
 - jogos da fase regular sem fonte (a RSSSF e a Wikipédia es só têm as tabelas do Apertura, do Clausura e a "Total"): a classificação é a tabela "Total" da RSSSF (21 clubes, na ordem dela) com os jogos do Reducido somados (D-02); vice Platense, vencedor do Reducido (a Wikipédia es: subcampeón Platense)
+- rebaixados: Argentino de Rosario (fontes: Wikipédia)
 
 ### 2005/06
 
 - 1ª fase em duas zonas com rodadas interzonais: as tabelas das zonas (11 clubes, 20 jogos entre eles) contam também os 2 jogos interzonais de cada clube; por isso as linhas delas têm 2 jogos a mais que os jogos da zona. A tabela do alto da página (32 jogos) é parcial e fica fora (a final, com os 34, fecha).
 - ARG3-015 (23/12/2026): o grupo de cada jogo da 1ª fase sai da zona dos dois clubes (os títulos "Zone B [Aug 20]", com a data, não eram lidos, e os jogos ficavam no grupo de cima); a 2ª fase (turno único contra os 11 da outra zona) fica sem grupo (antes, toda no grupo B).
 - ARG3-011: San Telmo x Talleres (11/02/2006) não foi jogado e o tribunal deu derrota aos dois ("awarded 0-1 against both"): o jogo fica sem placar, e os números da fase regular na classificação vêm da tabela final publicada (34 jogos, com as duas derrotas), mais os do Reducido.
-- tabela publicada x jogos — arg3-06:558: Talleres de Remedios de Escalada tabela [22, 10, 4, 8, 29, 29] jogos [21, 10, 4, 7, 29, 28] — faltam 1 jogo(s) do clube na página
-- tabela publicada x jogos — arg3-06:571: San Telmo tabela [22, 4, 10, 8, 16, 25] jogos [21, 4, 10, 7, 16, 24] — faltam 1 jogo(s) do clube na página
-- tabela publicada x jogos — arg3-06:796: Talleres de Remedios de Escalada tabela [34, 15, 6, 13, 42, 44] jogos [33, 15, 6, 12, 42, 43] — a diferença vem de San Telmo x Talleres de Remedios de Escalada (2006-02-11), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — arg3-06:796: San Telmo tabela [34, 5, 15, 14, 25, 45] jogos [33, 5, 15, 13, 25, 44] — a diferença vem de San Telmo x Talleres de Remedios de Escalada (2006-02-11), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — arg3-06:558: Talleres de Remedios de Escalada tabela [22, 10, 4, 8, 29, 29] jogos [22, 10, 4, 8, 29, 28] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- tabela publicada x jogos — arg3-06:571: San Telmo tabela [22, 4, 10, 8, 16, 25] jogos [22, 4, 10, 8, 16, 24] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- tabela publicada x jogos — arg3-06:796: Talleres de Remedios de Escalada tabela [34, 15, 6, 13, 42, 44] jogos [34, 15, 6, 13, 42, 43] — a diferença vem de San Telmo x Talleres de Remedios de Escalada (2006-02-11), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — arg3-06:796: San Telmo tabela [34, 5, 15, 14, 25, 45] jogos [34, 5, 15, 14, 25, 44] — a diferença vem de San Telmo x Talleres de Remedios de Escalada (2006-02-11), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - corrigido — San Telmo x Talleres de Remedios de Escalada (2006-02-11): não jogado, derrota para os dois ("awarded 0-1 against both"): sem placar; a tabela publicada conta a derrota dos dois (Talleres 15-6-13 42-44) (ARG3-011)
+- rebaixados: Deportivo Laferrere (fontes: Wikipédia)
 - abandonado/suspenso, sem valer — Talleres de Remedios de Escalada Deportivo Italiano (2005-09-17): abandoned at 0-0 in 21'
 - decidido fora de campo — San Telmo Talleres de Remedios de Escalada (2006-02-11): not played, awarded 0-1 against both
 
 ### 2006/07
 
+- rebaixados: El Porvenir (fontes: Wikipédia)
 - abandonado/suspenso, sem valer — Atlanta Deportivo Español (2006-09-05): at Ferro Carril Oeste, abandoned at
 - decidido fora de campo — Estudiantes de Buenos Aires San Telmo (2006-10-29): awarded 3-0; abandoned at 3-1
 - abandonado/suspenso, sem valer — Defensores de Belgrano Deportivo Español (2007-03-16): abandoned at 1-1 in 62'
@@ -756,33 +776,42 @@ Gerado por `python coleta/arg-3/importar.py`. Pacote em `data/coleta/arg-3/pacot
 
 ### 2007/08
 
+- rebaixados: Defensores de Cambaceres (fontes: Wikipédia)
 - abandonado/suspenso, sem valer — Sarmiento Temperley (2007-11-29): (abandoned at 1-0 in 74')
 
 ### 2008/09
 
+- rebaixados: Talleres de Remedios de Escalada (fontes: Wikipédia)
 - abandonado/suspenso, sem valer — Deportivo Merlo Deportivo Morón (2009-03-16): abandoned at 0-0 in 12'
 
 ### 2009/10
 
+- rebaixados: Central Córdoba de Rosario (fontes: Wikipédia)
 - abandonado/suspenso, sem valer — Sarmiento Defensores de Belgrano (2009-11-24): abandoned at 2-2 in 61'
 
 ### 2010/11
 
-- sem ocorrências
+- rebaixados: Deportivo Español (fontes: Wikipédia)
 
 ### 2011/12
 
 - tabela publicada x jogos — arg2012:1873: General Lamadrid tabela [40, 7, 10, 23, 27, 67] jogos [40, 7, 10, 23, 28, 67] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - corrigido — Nueva Chicago x Sportivo Acassuso (2012-03-14): suspenso aos 45' e completado em 14/03 (a Wikipédia es: fecha 29, Nueva Chicago 2-0 Acassuso, 14/03/2012) (ARG3-012)
+- rebaixados: RSSSF x Wikipédia: Deportivo Italiano só na Wikipédia (lista da Wikipédia (es)); marcado (não joga a edição seguinte)
+- rebaixados: RSSSF x Wikipédia: General Lamadrid só na RSSSF (nota da tabela publicada ("Relegated")); marcado (não joga a edição seguinte)
+- rebaixados das fontes não reconhecidos como clube desta edição: Chacarita Juniors (RSSSF arg2012:2746; Chacarita Juniors, fora da edição)
+- rebaixados: Deportivo Italiano, General Lamadrid (fontes: RSSSF; Wikipédia)
 - W.O./pontos para o visitante — General Lamadrid 1-1 Sarmiento (2012-03-10): [Sarmiento won points 0-1]
 
 ### 2012/13
 
 - a página anual da RSSSF não traz o 3º nível: jogos pela Wikipédia em espanhol
+- rebaixados: Central Córdoba de Rosario, San Telmo (fontes: Wikipédia)
 
 ### 2013/14
 
-- sem ocorrências
+- rebaixados das fontes não reconhecidos como clube desta edição: As Defensores de Belgrano (RSSSF arg2014:2258); As Defensores de Belgrano (RSSSF arg2014:3020)
+- rebaixados: Defensores de Belgrano, Flandria (fontes: RSSSF)
 
 ### 2014 Grupo A
 
@@ -798,24 +827,28 @@ Gerado por `python coleta/arg-3/importar.py`. Pacote em `data/coleta/arg-3/pacot
 - tabela publicada x jogos — arg2015a:1896: Deportivo Morón tabela [4, 2, 1, 1, 5, 6] jogos [1, 1, 0, 0, 2, 0] — a outra tabela publicada (arg2015a) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — arg2015a:1896: Estudiantes de Buenos Aires tabela [2, 1, 0, 1, 3, 3] jogos [1, 1, 0, 0, 2, 0] — a outra tabela publicada (arg2015a) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — arg2015a:1896: Defensores de Belgrano tabela [2, 0, 1, 1, 2, 3] jogos [1, 0, 1, 0, 1, 1] — a outra tabela publicada (arg2015a) fecha com os jogos: o erro é desta tabela
+- rebaixados: Deportivo Italiano, Deportivo Merlo (fontes: RSSSF)
 
 ### 2016
 
-- sem ocorrências
+- rebaixados: Deportivo Armenio (fontes: Wikipédia e RSSSF)
 
 ### 2016/17
 
-- sem ocorrências
+- rebaixados: Excursionistas (fontes: Wikipédia)
 
 ### 2017/18
 
 - tabela publicada x jogos — arg2018:2121: Sacachispas (Argentina) tabela [34, 10, 10, 14, 35, 47] jogos [34, 11, 9, 14, 36, 47] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - corrigido — Deportivo Español x Sacachispas (Argentina) (2017-11-12): abandonado no intervalo com 0-0; o tribunal deu 0-1 contra o Español e 0-0 para o Sacachispas (nota da página, como na arg-2 em 2016/17)
+- rebaixados: Villa San Carlos (fontes: Wikipédia)
+- decidido fora de campo — Atlanta 0-0 Colegiales (2017-09-04): originally 0-0, awarded on Sep 29, León Kolbowski, Villa Crespo, C
 - decidido fora de campo — Deportivo Español 0-1 Sacachispas (Argentina) (2017-11-12): abandoned at 0-0 in 45m+3, awarded on Jan 24
 
 ### 2018/19
 
 - suspenso e não repetido — Sportivo Acassuso 1-0 All Boys (2018-11-06): fica o placar (abandoned at 1-0 in 45m HT, remaining 45 on Nov 28, República de Italia, Ciudad Evita, B)
+- rebaixados: Deportivo Español (fontes: Wikipédia)
 
 ### 2019/20
 
@@ -832,21 +865,24 @@ Gerado por `python coleta/arg-3/importar.py`. Pacote em `data/coleta/arg-3/pacot
 
 ### 2022
 
-- sem ocorrências
+- rebaixados: Justo José de Urquiza (fontes: RSSSF)
 
 ### 2023
 
-- sem ocorrências
+- rebaixados: Ituzaingó (fontes: Wikipédia)
 
 ### 2024
 
 - vice pela lista oficial: Los Andes (a tabela o punha em 4º)
+- rebaixados: Cañuelas (fontes: Wikipédia e RSSSF)
 
 ### 2025
 
 - a lista de campeões da RSSSF vai até 2024: campeão pela página da temporada (o Midland ganhou o Apertura e o Clausura e subiu direto, sem final)
+- rebaixados: Fénix (Argentina), Sacachispas (Argentina) (fontes: RSSSF)
 
 ### 2026
 
 - pela Wikipédia em espanhol (a RSSSF ainda não tem; D-30): campeão Excursionistas; falta a volta da final do reducido (até 19/12/2026)
+- rebaixados: Ituzaingó, UAI Urquiza (fontes: Wikipédia)
 

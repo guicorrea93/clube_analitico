@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 ## 1. O que temos
 
 - **Edições:** 134, de 1906 a 2026 Apertura; 76 sem jogos.
-- **Jogos:** 7823 (7807 com placar); **gols:** 20900; **gols com autor:** 15853 (76%); **cartões:** 14271.
+- **Jogos:** 7824 (7807 com placar); **gols:** 20900; **gols com autor:** 15853 (76%); **cartões:** 14271.
 - **Clubes:** 49; **artilheiros:** 110 edições com artilheiro (140 linhas, com empates).
 - **Classificação final:** 134 edições; **tabelas publicadas guardadas para conferência:** 1517 linhas.
-- **No banco:** sim; **último commit do pacote:** 558f0bc7.
+- **No banco:** sim; **último commit do pacote:** 558f0bc70.
 - **Observação da competição:** 1ª divisão paraguaia de 1906 a 2025: um campeão por ano até 2007 e uma edição por torneio (Apertura e Clausura) de 2008 em diante. Jogos de 1960-1967, 1981 e 1996 em diante; nos outros anos, só o campeão, o vice e a tabela parcial quando há (nenhuma fonte pública tem os jogos).
 
 ## 2. Edições, fontes e regras
@@ -64,7 +64,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 10 | 826 | 100% | 0% | 98% | 30% | 0% | 0% | 0% | 0.0 |
 | 1970s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 10 | 141 | 100% | 0% | 93% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 10 | 687 | 68% | 0% | 94% | 0% | 0% | 0% | 1% | 0.0 |
+| 1990s | 10 | 688 | 68% | 0% | 94% | 0% | 0% | 0% | 1% | 0.0 |
 | 2000s | 12 | 1952 | 97% | 55% | 98% | 56% | 55% | 0% | 95% | 1.8 |
 | 2010s | 20 | 2642 | 100% | 100% | 100% | 100% | 98% | 13% | 99% | 2.3 |
 | 2020s | 13 | 1575 | 100% | 91% | 100% | 87% | 87% | 16% | 99% | 3.0 |

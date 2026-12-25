@@ -26,7 +26,7 @@ Gerado por `python coleta/bol-2/importar.py`. Pacote em `data/coleta/bol-2/pacot
 | 1998 | 18 | 41 (41) | 187 | 1 | 0 / 0 | Unión Central | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1999 | 18 | 42 (42) | 151 | 0 | 0 / 0 | Atlético Pompeya | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2000 | 18 | 42 (42) | 158 | 5 | 0 / 0 | Iberoamericana | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2001 | 18 | 27 (27) | 93 | 0 | 0 / 0 | San José | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2001 | 18 | 27 (27) | 93 | 0 | 1 / 2 | San José | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2002 | 8 | 16 (16) | 47 | 12 | 0 / 0 | Aurora | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2003 | 18 | 70 (70) | 233 | 22 | 3 / 0 | La Paz FC | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2004 | 18 | 62 (62) | 214 | 55 | 3 / 0 | Destroyers | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
@@ -44,13 +44,13 @@ Gerado por `python coleta/bol-2/importar.py`. Pacote em `data/coleta/bol-2/pacot
 | 2016/17 | 14 | 92 (92) | 273 | 0 | 5 / 1 | Aurora | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2017 | 20 | 121 (121) | 484 | 0 | 2 / 1 | Royal Pari | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2018 | 21 | 143 (143) | 514 | 0 | 3 / 1 | Always Ready | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2019 | 21 | 139 (139) | 527 | 0 | 3 / 1 | Palmaflor | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2019 | 21 | 140 (140) | 530 | 0 | 3 / 1 | Palmaflor | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2020 | 29 | 43 (43) | 137 | 0 | 9 / 0 | Real Tomayapo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2021 | 35 | 46 (46) | 150 | 0 | 9 / 0 | Universitario de Vinto | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2022 | 34 | 31 (31) | 95 | 0 | 17 / 0 | Vaca Díez | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2023 | 40 | 223 (223) | 715 | 0 | 17 / 1 | Gualberto Villarroel | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2024 | 64 | 57 (57) | 193 | 0 | 22 / 0 | ABB | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2025 | 23 | 32 (32) | 98 | 0 | 6 / 0 | Real Potosí | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2023 | 40 | 223 (223) | 715 | 0 | 16 / 1 | Gualberto Villarroel | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2024 | 65 | 57 (57) | 193 | 0 | 22 / 0 | ABB | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2025 | 24 | 32 (32) | 98 | 0 | 6 / 0 | Real Potosí | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2026 | 69 | 408 (408) | 1514 | 0 | 33 / 1 | Integración del Norte San Juan | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 
 ## Conferência e correções, edição a edição
@@ -105,7 +105,15 @@ Gerado por `python coleta/bol-2/importar.py`. Pacote em `data/coleta/bol-2/pacot
 
 ### 2001
 
-- sem ocorrências
+- tabela publicada x jogos — bol01:921: Aurora tabela [5, 4, 1, 0, None, None] jogos [1, 1, 0, 0, 3, 1] — faltam 4 jogo(s) do clube na página
+- tabela publicada x jogos — bol01:921: Universitario de Tarija tabela [5, 2, 2, 1, None, None] jogos [1, 1, 0, 0, 1, 0] — faltam 4 jogo(s) do clube na página
+- tabela publicada x jogos — bol01:921: Atlético Independiente de Cochabamba tabela [5, 2, 1, 2, None, None] jogos [1, 1, 0, 0, 2, 0] — faltam 4 jogo(s) do clube na página
+- tabela publicada x jogos — bol01:921: Guaraní de Sucre tabela [5, 2, 0, 3, None, None] jogos [1, 0, 0, 1, 0, 2] — faltam 4 jogo(s) do clube na página
+- tabela publicada x jogos — bol01:921: Fancesa tabela [5, 2, 0, 3, None, None] jogos [1, 0, 0, 1, 0, 1] — faltam 4 jogo(s) do clube na página
+- tabela publicada x jogos — bol01:921: Ciclón tabela [5, 1, 0, 4, None, None] jogos [1, 0, 0, 1, 1, 3] — faltam 4 jogo(s) do clube na página
+- tabela publicada x jogos — bol01:939: San José tabela [5, 4, 1, 0, None, None] jogos [1, 1, 0, 0, 2, 0] — faltam 4 jogo(s) do clube na página
+- tabela publicada x jogos — bol01:939: Ingenieros tabela [5, 3, 1, 1, None, None] jogos [1, 1, 0, 0, 1, 0] — faltam 4 jogo(s) do clube na página
+- tabela publicada x jogos — bol01:939: Litoral de La Paz tabela [5, 3, 0, 2, None, None] jogos [2, 0, 0, 2, 0, 3] — faltam 3 jogo(s) do clube na página
 
 ### 2002
 
@@ -138,7 +146,7 @@ Gerado por `python coleta/bol-2/importar.py`. Pacote em `data/coleta/bol-2/pacot
 ### 2009
 
 - decidido fora de campo — 31 de Octubre Fraternidad Tigres (2009-10-13): awarded 0-3, originally 3-3;
-- decidido fora de campo — Ciclón Guabirá (2009-12-03): awarded to Guabirá;
+- W.O./pontos para o visitante — Ciclón Guabirá (2009-12-03): awarded to Guabirá;
 
 ### 2010
 
@@ -155,15 +163,14 @@ Gerado por `python coleta/bol-2/importar.py`. Pacote em `data/coleta/bol-2/pacot
 - tabela publicada x jogos — bol2013:982: Universitario de Cochabamba tabela [8, 2, 1, 5, 12, 19] jogos [8, 3, 1, 4, 14, 18] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — bol2013:1030: Ciclón tabela [8, 4, 4, 0, 16, 7] jogos [8, 4, 4, 0, 14, 5] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — bol2013:1030: García Agreda tabela [8, 1, 5, 2, 14, 12] jogos [8, 1, 5, 2, 12, 10] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- fases só com a tabela publicada (sem os jogos): Fase final (bol2013:1041): os números delas entram na campanha da classificação
 
 ### 2013/14
 
-- fases só com a tabela publicada (sem os jogos): Fase final (bol2014:908): os números delas entram na campanha da classificação
+- sem ocorrências
 
 ### 2014/15
 
-- fases só com a tabela publicada (sem os jogos): Fase final (bol2015:905): os números delas entram na campanha da classificação
+- sem ocorrências
 
 ### 2015/16
 
@@ -190,8 +197,9 @@ Gerado por `python coleta/bol-2/importar.py`. Pacote em `data/coleta/bol-2/pacot
 
 ### 2019
 
-- tabela publicada x jogos — bol2019:1247: Independiente Petrolero tabela [14, 7, 4, 3, 43, 21] jogos [13, 6, 4, 3, 42, 19] — faltam 1 jogo(s) do clube na página
-- tabela publicada x jogos — bol2019:1247: Deportivo Fortaleza tabela [14, 1, 3, 10, 14, 62] jogos [13, 1, 3, 9, 12, 61] — faltam 1 jogo(s) do clube na página
+- tabela publicada x jogos — bol2019:1247: Independiente Petrolero tabela [14, 7, 4, 3, 43, 21] jogos [14, 7, 4, 3, 45, 19] — a diferença vem de Deportivo Fortaleza x Independiente Petrolero (2019-08-18), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — bol2019:1247: Deportivo Fortaleza tabela [14, 1, 3, 10, 14, 62] jogos [14, 1, 3, 10, 12, 64] — a diferença vem de Deportivo Fortaleza x Independiente Petrolero (2019-08-18), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- decidido fora de campo — Deportivo Fortaleza 2-1 Independiente Petrolero (2019-08-18): o tribunal deu 0-3 (nota da Wikipédia)
 
 ### 2020
 
@@ -209,6 +217,9 @@ Gerado por `python coleta/bol-2/importar.py`. Pacote em `data/coleta/bol-2/pacot
 
 - tabela publicada x jogos — bol2023:1344: Ciudad Nueva Santa Cruz tabela [8, 6, 1, 1, 25, 8] jogos [8, 5, 1, 2, 23, 10] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — bol2023:1344: Torre Fuerte tabela [8, 5, 0, 3, 15, 7] jogos [8, 6, 0, 2, 17, 5] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- tabela publicada x jogos — bol2023:1344: River 66 tabela [8, 1, 2, 5, 9, 22] jogos [7, 1, 1, 5, 7, 20] — faltam 1 jogo(s) do clube na página
+- tabela publicada x jogos — bol2023:1344: Universidad Cruceña tabela [8, 1, 2, 5, 6, 20] jogos [7, 1, 1, 5, 4, 18] — faltam 1 jogo(s) do clube na página
+- punição sem conferir com a linha: Huayna Potosí Palcoco -3 (RSSSF bol2023, linha 1317: 0V 0E 2 pts, marca «[-3]»): fora do ajuste
 
 ### 2024
 

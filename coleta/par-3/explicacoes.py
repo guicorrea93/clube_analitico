@@ -71,3 +71,16 @@ EXPLICACOES: dict[str, list[str]] = {
     "2024": [f"{_W} em 4 clubes (Deportivo Capiatá, River Plate, Benjamín Aceval e 3 de Febrero: 1 ou 2 gols e um resultado). "
              "Sem outra fonte, ficam os jogos da página."],
 }
+
+
+# revisão de 23/12/2026, item 7: linhas com placar (ou de tabela) que o leitor comum não lê e ficam fora, com o
+# motivo (rsssf_sul.conferir_nao_lidas: o importador para em qualquer outra). Os motivos "FALTA NA COLETA" são
+# jogos da página que ainda não entram: pendência para a próxima rodada
+LINHAS_NAO_LIDAS: dict[str, str] = {
+    "6.Atlántida              22  8  5 10  27-38 26  [Barrio Obrero]":
+        "para08:1088: V+E+D (8+5+10 = 23) diferente de J (22) na própria página (erro de digitação da RSSSF, "
+        "sem como saber qual número está errado): a linha fica fora da tabela",
+    "9.Pilcomayo              22  5  9  9  21-31 24  [Mariano Roque Alonso]":
+        "para08:1091: V+E+D (5+9+9 = 23) diferente de J (22) na própria página (erro de digitação da RSSSF, "
+        "sem como saber qual número está errado): a linha fica fora da tabela",
+}

@@ -15,6 +15,30 @@ CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
                       "Deportivo Municipal   4-1   Hijos de Yurimaguas  [aet]", _DATA_CIDADE),
     ("peru98", 921): ("Dec 19  Lima      Deportivo Zúñiga - Virgen de Chapi           3-3  [aet, 5-6 pen]",
                       "Deportivo Zúñiga   3-3   Virgen de Chapi  [aet, 5-6 pen]", _DATA_CIDADE),
+    # revisão de 23/12/2026 (item 7: linhas que o leitor não lia, agora avisadas pelo leitor comum)
+    ("peru99", 1307): ("América Cochahuayco - Deportivo Pesquero    2-2 [aet, 3-4 pen]",
+                       "América Cochahuayco   2-2   Deportivo Pesquero  [aet, 3-4 pen]",
+                       "Promotion Playoff de 1999 no formato \"A - B   placar\" (como o de 1998): vai para o formato do leitor"),
+    ("peru2025", 1598): ("niv. Cesar Vallejo      0-1 Dep. Moquegua", "Cesar Vallejo      0-1 Dep. Moquegua",
+                         "PER2-015: ida do \"Second Place definition\" de 2025 [Nov 9] com \"niv.\" antes do mandante "
+                         "(lixo da página; a volta, Dep. Moquegua 3-2 Cesar Vallejo, está na linha 1601): o jogo entra"),
+    ("peru95", 540): ("22  16   5   2   37-17   50", "22  15   5   2   37-17   50",
+                      "PER2-001: Deportivo Zúñiga com 16+5+2 = 23 jogos em 22 e 16×3+5 = 53 pontos em 50: são 15 vitórias "
+                      "(15+5+2 = 22, 15×3+5 = 50); sem a troca a linha do vice some da tabela"),
+    ("peru08", 1137): ("27  7  5 16  34-41  26", "27  7  5 15  34-41  26",
+                       "América Cochahuayco com 7+5+16 = 28 jogos em 27; os 26 pontos (7×3+5) dão 15 derrotas"),
+    ("peru08", 1400): ("27  7  5 16  34-41  26", "27  7  5 15  34-41  26",
+                       "a mesma linha da tabela repetida na página (América Cochahuayco: 15 derrotas)"),
+    ("peru08", 1140): ("27  4  8 16  16-40  17", "27  3  8 16  16-40  17",
+                       "Universidad Técnica Cajamarca com 4+8+16 = 28 jogos em 27; os 17 pontos (3×3+8) dão 3 vitórias"),
+    ("peru08", 1403): ("27  4  8 16  16-40  17", "27  3  8 16  16-40  17",
+                       "a mesma linha da tabela repetida na página (Universidad Técnica Cajamarca: 3 vitórias)"),
+}
+# linhas com placar (ou de tabela) que o leitor comum não lê e ficam fora, com o motivo (rsssf_sul.conferir_nao_lidas)
+LINHAS_NAO_LIDAS: dict[str, str] = {
+    "5.Atlético Minero (Huarochiri)         22 10  6  7  37-28 35  [*5]":
+        "peru06: V+E+D (10+6+7 = 23) diferente de J (22) e os pontos (35, com a nota [*5]) não dizem qual número está "
+        "errado: a linha fica fora da tabela",
 }
 CORRIGE: dict[tuple[str, str], dict] = {}
 TABELAS_FORA: dict[tuple[str, str], str] = {}
@@ -49,3 +73,13 @@ EXPLICACOES["1986 II"] = EXPLICACOES["1986 I"]
 EXPLICACOES["1987 II"] = EXPLICACOES["1987 I"]
 for _t in ("2000", "2001", "2008", "2011", "2013", "2017", "2019", "2021", "2024", "2025", "2026"):
     EXPLICACOES.setdefault(_t, []).append(_TAB[0].upper() + _TAB[1:] + ".")
+
+
+# revisão de 23/12/2026, item 7: linhas com placar (ou de tabela) que o leitor comum não lê e ficam fora, com o
+# motivo (rsssf_sul.conferir_nao_lidas: o importador para em qualquer outra). Os motivos "FALTA NA COLETA" são
+# jogos da página que ainda não entram: pendência para a próxima rodada
+LINHAS_NAO_LIDAS.update({
+    "5.Atlético Minero (Huarochiri)         22 10  6  7  37-28 35  [*5]":
+        "peru06:901: V+E+D (10+6+7 = 23) diferente de J (22) na própria página (erro de digitação da RSSSF, "
+        "sem como saber qual número está errado): a linha fica fora da tabela",
+})

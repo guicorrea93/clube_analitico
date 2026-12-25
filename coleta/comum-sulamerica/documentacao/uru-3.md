@@ -6,9 +6,9 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 
 - **Edições:** 111, de 1913 a 2026; 82 sem jogos.
 - **Jogos:** 2840 (2789 com placar); **gols:** 8103; **gols com autor:** 7260 (90%); **cartões:** 0.
-- **Clubes:** 71; **artilheiros:** 16 edições com artilheiro (19 linhas, com empates).
+- **Clubes:** 71; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 30 edições; **tabelas publicadas guardadas para conferência:** 693 linhas.
-- **No banco:** sim; **último commit do pacote:** 04970464.
+- **No banco:** sim; **último commit do pacote:** 049704644.
 - **Observação da competição:** 3º nível uruguaio de 1913 a 2026, com o torneio de cada época: División Extra (1913-1941), Divisional Intermedia (1942-1971) e Segunda División Amateur e sucessoras (1972 em diante: Primera C, Liga Metropolitana Amateur, Segunda Divisional B Amateur, Primera Divisional Amateur, Tercera Divisional). Uma edição por título das listas da RSSSF. Jogos de 1996 em diante; antes, só o campeão (1994 com as tabelas). Os torneios do interior (OFI) ficam de fora.
 
 ## 2. Edições, fontes e regras
@@ -42,8 +42,8 @@ Fontes dos jogos por edição: trechos [(página da RSSSF, linha inicial, linha 
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 14.
-- **Edições com alguma tabela divergente** (15; motivo no relatório, na edição): 1996, 1997, 1998, 1999, 2000, 2004, 2006, 2007/08, 2009/10, 2010/11, 2013/14, 2014/15, 2018, 2024, 2025.
+- **Edições em que todas as tabelas fecham com os jogos:** 15.
+- **Edições com alguma tabela divergente** (14; motivo no relatório, na edição): 1996, 1997, 1998, 1999, 2000, 2004, 2006, 2007/08, 2009/10, 2010/11, 2013/14, 2014/15, 2024, 2025.
 - **Edições sem tabela para conferir** (82): 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1926, 1927, 1928, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939, 1940, 1941, 1942, 1943, 1944, 1945, 1946, 1947, 1948, 1949, 1950, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 2011/12.
 - **Edições com menos jogos que o esperado:** 1996 (32 de 40), 1999 (63 de 65).
 - **Edições com mais jogos que o esperado** (desempates e jogos fora da tabela publicada): nenhuma.
@@ -63,7 +63,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1990s | 10 | 197 | 84% | 0% | 100% | 0% | 0% | 0% | 55% | 0.0 |
-| 2000s | 10 | 630 | 99% | 0% | 99% | 0% | 0% | 0% | 88% | 0.0 |
+| 2000s | 10 | 630 | 99% | 0% | 98% | 0% | 0% | 0% | 88% | 0.0 |
 | 2010s | 9 | 870 | 100% | 0% | 99% | 0% | 0% | 0% | 89% | 0.0 |
 | 2020s | 7 | 1143 | 100% | 0% | 98% | 0% | 0% | 0% | 99% | 0.0 |
 
@@ -129,7 +129,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1996 a 2000: pontos corridos
 - 2001: pontos corridos + mata-mata
 - 2002: pontos corridos + desempate
-- 2003 a 2005: pontos corridos
+- 2003: pontos corridos
+- 2004: pontos corridos + desempate
+- 2005: pontos corridos
 - 2006: pontos corridos + desempate
 - 2007/08: pontos corridos
 - 2008/09: pontos corridos + desempate
@@ -137,8 +139,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2011/12: mata-mata
 - 2012/13: pontos corridos
 - 2013/14: pontos corridos + mata-mata
-- 2014/15 a 2017: pontos corridos
-- 2018 a 2019: pontos corridos + mata-mata
+- 2014/15: pontos corridos + desempate
+- 2015/16 a 2017: pontos corridos
+- 2018: pontos corridos + mata-mata + desempate
+- 2019: pontos corridos + mata-mata
 - 2020: 2 grupos + mata-mata
 - 2021: 2 grupos + pontos corridos + desempate
 - 2022: 2 grupos + pontos corridos
@@ -156,7 +160,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2000: Primeira fase (liga); Segunda fase (liga)
 - 2001: Primeira fase (liga); Semifinal (mata_mata, jogo_unico); Final (mata_mata, ida_volta)
 - 2002: Primeira fase (liga); Segunda fase (liga); Desempate do título (mata_mata, jogo_unico)
-- 2004: Apertura (liga); Clausura (liga)
+- 2004: Apertura (liga); Clausura (liga); Desempate da vaga (mata_mata, ida_volta)
 - 2005: Primeira fase (liga); Segunda fase (liga)
 - 2006: Apertura (liga); Clausura (liga); Desempate do título (mata_mata, jogo_unico)
 - 2007/08: Apertura (liga); Clausura (liga)
@@ -164,10 +168,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2009/10: Primeira fase (liga); Clausura (liga); Final (mata_mata, jogo_unico)
 - 2010/11: Apertura (liga); Clausura (liga); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
 - 2013/14: Apertura (liga); Fase final (liga); Semifinal (mata_mata, ida_volta)
-- 2014/15: Apertura (liga); Fase final (liga)
+- 2014/15: Apertura (liga); Fase final (liga); Desempate da vaga (mata_mata, jogo_unico)
 - 2015/16: Apertura (liga); Fase final (liga)
 - 2017: Apertura (liga); Clausura (liga)
-- 2018: Apertura (liga); Clausura (liga); Semifinal (mata_mata, jogo_unico); Final (mata_mata, ida_volta)
+- 2018: Apertura (liga); Clausura (liga); Semifinal (mata_mata, jogo_unico); Final (mata_mata, ida_volta); Desempate da vaga (mata_mata, jogo_unico)
 - 2019: Apertura (liga); Clausura (liga); Semifinal (mata_mata, ida_volta)
 - 2020: Primeira fase (grupos, 2 grupos); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 2021: Primeira fase (grupos, 2 grupos); Segunda fase (liga); Desempate do 2º lugar (mata_mata, jogo_unico)
@@ -439,14 +443,18 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2023 | Colón de Montevideo | Basáñez |
 | 2024 | Artigas de Montevideo | Central Español |
 | 2025 | Paysandú FC | Durazno FC |
-| 2026 | Bella Vista | Deutscher FK |
+| 2026 | Bella Vista | Deportivo Colonia |
 
 **Rebaixados marcados na classificação:** 0 em 0 edições (só onde a tabela publicada marca a queda).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
+- 1998: Platense de Montevideo -2
+- 1999: Platense de Montevideo -5
+- 2002: Platense de Montevideo -3
 - 2003: Albion de Montevideo -3
 - 2003: Alto Perú +3
+- 2010/11: Oriental de La Paz -12
 
 ## 7. Correções e decisões (com o motivo)
 

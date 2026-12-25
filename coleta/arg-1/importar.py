@@ -21,6 +21,7 @@ AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI.parent / "comum-sulamerica"))
 sys.path.insert(0, str(AQUI))
 import autores  # noqa: E402
+import ordem_final  # noqa: E402
 import outras_fontes  # noqa: E402
 from clubes_arg import CLUBES, clube  # noqa: E402
 from conferir import conferir_tabelas, preparar, soma  # noqa: E402
@@ -119,6 +120,11 @@ def acerta_ano(e: Edicao, jogos: list[dict]) -> None:
                 cands.append(w)
         if not cands:
             continue
+        # RC5-150 (24/12/2026): o dia da semana escrito na data da página ("[Jun 10, Sun]", Jogo.dia_semana do leitor
+        # comum) decide o ano entre os candidatos
+        dw = getattr(x, "dia_semana", None)
+        if dw is not None and any(w.weekday() == dw for w in cands):
+            cands = [w for w in cands if w.weekday() == dw]
         z = cands[0] if len(cands) == 1 or prev is None else min(cands, key=lambda w: (abs((w - prev).days), w.weekday() < 5))
         prev = z
         x.data = z.isoformat() + x.data[10:]
@@ -298,7 +304,10 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
                 fonte = "calculada: tabelas publicadas da 1ª fase (com os W.O.) mais os jogos das outras fases"
             linhas.append({"clube": c, "j": x[0], "v": x[1], "e": x[2], "d": x[3], "gp": x[4], "gc": x[5], "pts": pts,
                            "ajuste": 0, "obs": "", "fonte": fonte})
-        linhas.sort(key=lambda r: (-nivel[r["clube"]], -r["pts"], -(r["gp"] - r["gc"]), -r["gp"], r["clube"]))
+        # ECU3-001 (24/12/2026; lista revisao/ECU3/fase_final_banco_saida.txt: 1974 e 1975 Nacional, 1976 Metropolitano): D-02,
+        # na fase alcançada vale a ordem da fase final de liga (a tabela dela); antes, os pontos da campanha toda
+        fases_o = ordem_final.ordem_fases(p, p["jogos"], NIVEL_FASE, lambda f: f in MATA, pv)
+        linhas.sort(key=lambda r: ordem_final.chave(r["clube"], nivel, fases_o, r["pts"], r["gp"] - r["gc"], r["gp"]))
     if campeao and linhas and linhas[0]["clube"] != campeao and any(r["clube"] == campeao for r in linhas):
         c = next(r for r in linhas if r["clube"] == campeao)
         linhas.remove(c)
@@ -419,6 +428,8 @@ def gravar(eds: list[dict]) -> None:
                 gm = gv = None
             if x and x.gm_of is not None and (x.gm, x.gv) != (x.gm_of, x.gv_of):
                 obs.append(f"placar em campo {x.gm}-{x.gv}" if x.gm is not None else "decidido fora de campo")
+            if x and getattr(x, "ambos_perdem", False):   # "both awarded 0-3" (PER2-012, PER3-003, 24/12/2026)
+                obs.append("derrota dada aos dois clubes, sem vencedor")
             if j["esp"] == "abd":
                 obs.append(f"abandonado ou suspenso{f' com {x.gm}-{x.gv}' if x and x.gm is not None else ''}; não vale na tabela")
                 gm = gv = None
@@ -516,7 +527,9 @@ def gravar(eds: list[dict]) -> None:
         if tops:
             for jog, ctxt, ng in tops:
                 L["artilheiros"].append([e.temporada, jog, clube(ctxt, e.ano_inicio) or ctxt, ng, TOPS_FONTE.get(e.temporada, "RSSSF (argtops.html)")])
-        elif gols_ed and autor_ed >= 0.95 * gols_ed:
+        # D-75 (16/12/2026; revisão de 23/12, item 8): artilheiro só onde duas fontes se conferem; a contagem dos gols com
+        # autor de uma fonte só não entra mais (desligada aqui)
+        elif False and gols_ed and autor_ed >= 0.95 * gols_ed:
             cont = Counter((r[2], r[1]) for r in L["gols"] if r[0].startswith(eid + "-") and r[5] != "contra")
             if cont:
                 topo = max(cont.values())
@@ -699,6 +712,11 @@ if __name__ == "__main__":
         eds.append(d)
         print(f"{e.temporada:20s} {len(d['p']['jogos']):4d} jogos  campeão {d['campeao']}  divergências {len(d['difs'])}", flush=True)
     rebaixados_por_temporada(eds)
+    # revisão de 23/12/2026, item 7: linha com placar (ou de tabela) que o leitor comum não leu para o importador antes de
+    # gravar, salvo as listadas com o motivo em explicacoes.LINHAS_NAO_LIDAS
+    import explicacoes as _expl
+    import rsssf_sul as _rsssf
+    _rsssf.conferir_nao_lidas(getattr(_expl, "LINHAS_NAO_LIDAS", {}))
     gravar(eds)
     relatorio(eds)
     print("pacote gravado em", PACOTE, "e relatório em", RELATORIO)

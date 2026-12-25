@@ -121,3 +121,16 @@ EXPLICACOES.update({
     "2023": [_espn("Bolívar 3-1 Royal Pari (11/02/2023; ESPN 3-0)", _NAO_ES)],
     "2024": [_espn("Universitario de Vinto 2-1 Always Ready (06/04/2024; ESPN 1-1)", _NAO_ES)],
 })
+
+
+# revisão de 23/12/2026, item 7: linhas com placar (ou de tabela) que o leitor comum não lê e ficam fora, com o
+# motivo (rsssf_sul.conferir_nao_lidas: o importador para em qualquer outra). Os motivos "FALTA NA COLETA" são
+# jogos da página que ainda não entram: pendência para a próxima rodada
+LINHAS_NAO_LIDAS: dict[str, str] = {
+    "1. J.Wilstermann Cochabamba    24 14  5  6  47-23  33":
+        "?: V+E+D (14+5+6 = 25) diferente de J (24) na própria página (erro de digitação da RSSSF, sem como "
+        "saber qual número está errado): a linha fica fora da tabela",
+    "4. Jorge Wilstermann Cochabamba6  0 2 4 3-8  2":
+        "?: V+E+D (2+4+3 = 9) diferente de J (0) na própria página (erro de digitação da RSSSF, sem como "
+        "saber qual número está errado): a linha fica fora da tabela",
+}

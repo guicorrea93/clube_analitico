@@ -79,7 +79,7 @@ Gerado por `python coleta/bol-1/importar.py`. Pacote em `data/coleta/bol-1/pacot
 | 2005 Apertura | 12 | 102 (102) | 336 | 336 | 3 / 0 | Blooming | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2006 Apertura | 12 | 132 (132) | 406 | 406 | 1 / 0 | Bolívar | RSSSF (bol06) |
 | 2006 Clausura | 12 | 102 (102) | 275 | 275 | 3 / 0 | Jorge Wilstermann | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2007 Apertura | 12 | 132 (132) | 404 | 404 | 1 / 0 | Real Potosí | RSSSF (bol07) |
+| 2007 Apertura | 12 | 132 (132) | 397 | 397 | 0 / 1 | Real Potosí | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2007 Clausura | 12 | 104 (104) | 290 | 290 | 3 / 0 | San José | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2008 Apertura | 12 | 132 (132) | 456 | 456 | 1 / 0 | Universitario de Sucre | RSSSF (bol08) |
 | 2008 Clausura | 12 | 67 (67) | 183 | 183 | 2 / 0 | Aurora | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
@@ -363,11 +363,11 @@ Gerado por `python coleta/bol-1/importar.py`. Pacote em `data/coleta/bol-1/pacot
 
 ### 1999
 
-- tabela publicada x jogos — bol99:19: Real Santa Cruz tabela [22, 9, 4, 9, 35, 49] jogos [21, 8, 4, 9, 32, 44] — a outra tabela publicada (bol99) fecha com os jogos: o erro é desta tabela
-- tabela publicada x jogos — bol99:19: Destroyers tabela [22, 5, 4, 13, 33, 56] jogos [21, 5, 4, 12, 28, 53] — a outra tabela publicada (bol99) fecha com os jogos: o erro é desta tabela
-- tabela publicada x jogos — bol99:832: Real Santa Cruz tabela [34, 14, 5, 15, 47, 62] jogos [33, 13, 5, 15, 44, 57] — a outra tabela publicada (bol99) fecha com os jogos: o erro é desta tabela
-- tabela publicada x jogos — bol99:832: Destroyers tabela [34, 6, 6, 22, 46, 93] jogos [33, 6, 6, 21, 41, 90] — a outra tabela publicada (bol99) fecha com os jogos: o erro é desta tabela
-- decidido fora de campo — Real Santa Cruz Destroyers (1999-04-14): finished 3-5; points awarded to Santa Cruz
+- tabela publicada x jogos — bol99:19: Real Santa Cruz tabela [22, 9, 4, 9, 35, 49] jogos [22, 9, 4, 9, 32, 44] — a outra tabela publicada (bol99) fecha com os jogos: o erro é desta tabela
+- tabela publicada x jogos — bol99:19: Destroyers tabela [22, 5, 4, 13, 33, 56] jogos [22, 5, 4, 13, 28, 53] — a outra tabela publicada (bol99) fecha com os jogos: o erro é desta tabela
+- tabela publicada x jogos — bol99:832: Real Santa Cruz tabela [34, 14, 5, 15, 47, 62] jogos [34, 14, 5, 15, 44, 57] — a outra tabela publicada (bol99) fecha com os jogos: o erro é desta tabela
+- tabela publicada x jogos — bol99:832: Destroyers tabela [34, 6, 6, 22, 46, 93] jogos [34, 6, 6, 22, 41, 90] — a outra tabela publicada (bol99) fecha com os jogos: o erro é desta tabela
+- W.O./pontos para o mandante — Real Santa Cruz Destroyers (1999-04-14): finished 3-5; points awarded to Santa Cruz
 - W.O./pontos para o mandante — Real Santa Cruz 0-0 Bolívar (1999-08-08): awarded to Santa Cruz (originally 0-0)
 - W.O./pontos para o mandante — Guabirá 1-1 The Strongest (1999-08-15): awarded to Gaubira (originally 1-1)
 
@@ -428,6 +428,14 @@ Gerado por `python coleta/bol-1/importar.py`. Pacote em `data/coleta/bol-1/pacot
 ### 2007 Apertura
 
 - ESPN: 132 jogos casados
+- tabela publicada x jogos — bol07:20: Bolívar tabela [22, 10, 4, 8, 32, 37] jogos [22, 11, 4, 7, 32, 37] — a diferença vem de Oriente Petrolero x Bolívar (2007-06-13), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — bol07:20: Oriente Petrolero tabela [22, 10, 7, 5, 33, 30] jogos [22, 9, 7, 6, 33, 30] — a diferença vem de Oriente Petrolero x Bolívar (2007-06-13), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — bol07:20: The Strongest tabela [22, 8, 5, 9, 36, 40] jogos [22, 9, 4, 9, 36, 40] — a diferença vem de San José x The Strongest (2007-05-16), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — bol07:20: San José tabela [22, 8, 4, 10, 36, 35] jogos [22, 8, 3, 11, 36, 35] — a diferença vem de San José x The Strongest (2007-05-16), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- linha lida como jogo e descartada (clube não reconhecido): bol07:35 «Bolívar awarded 3 points and Oriente 0 for Oriente's x win in»
+- linha lida como jogo e descartada (clube não reconhecido): bol07:469 «Bolívar awarded 3 points and Oriente 0 for Oriente's x win in»
+- W.O./pontos para o visitante — San José 2-2 The Strongest (2007-05-16): points awarded to The
+- W.O./pontos para o visitante — Oriente Petrolero 3-0 Bolívar (2007-06-13): points awarded to Bolívar; Martin Adrian Palavicini 24, 65, 72]                Oriente used suspended
 
 ### 2007 Clausura
 

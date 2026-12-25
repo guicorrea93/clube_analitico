@@ -37,3 +37,13 @@ EXPLICACOES: dict[str, list[str]] = {
     "2018": [f"LDU de Portoviejo e Clan Juvenil: {_WIKI}."],
     "2025": [f"Gualaceo: {_WIKI}."],
 }
+
+
+# revisão de 23/12/2026, item 7: linhas com placar (ou de tabela) que o leitor comum não lê e ficam fora, com o
+# motivo (rsssf_sul.conferir_nao_lidas: o importador para em qualquer outra). Os motivos "FALTA NA COLETA" são
+# jogos da página que ainda não entram: pendência para a próxima rodada
+LINHAS_NAO_LIDAS: dict[str, str] = {
+    "7. Deportivo Quevedo      36 14  0 24 72-66 42 [*]":
+        "ecua05:1383: V+E+D (14+0+24 = 38) diferente de J (36) na própria página (erro de digitação da RSSSF, "
+        "sem como saber qual número está errado): a linha fica fora da tabela",
+}

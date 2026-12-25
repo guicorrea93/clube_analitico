@@ -30,7 +30,7 @@ Gerado por `python coleta/ven-3/importar.py`. Pacote em `data/coleta/ven-3/pacot
 | 2006/07 | 17 | 158 (158) | 493 | 0 | 4 / 0 | Zulia FC | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2007/08 | 12 | 172 (172) | 456 | 0 | 4 / 0 | Yaracuyanos | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2008/09 | 16 | 214 (214) | 662 | 0 | 4 / 0 | Unión Atlético San Antonio | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2009/10 | 17 | 167 (167) | 475 | 0 | 8 / 0 | Lotería del Táchira | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2009/10 | 17 | 167 (167) | 478 | 0 | 8 / 0 | Lotería del Táchira | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2010/11 | 18 | 146 (146) | 439 | 0 | 4 / 0 | SC Guaraní (Venezuela) | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2011/12 | 38 | 351 (351) | 1074 | 0 | 4 / 2 | Universidad de Los Andes | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2012/13 | 36 | 195 (195) | 596 | 0 | 3 / 9 | None | - |
@@ -106,6 +106,8 @@ Gerado por `python coleta/ven-3/importar.py`. Pacote em `data/coleta/ven-3/pacot
 
 ### 2008/09
 
+- rebaixado nas fontes (Wikipédia da temporada seguinte (es_2009-10, descendidos); RSSSF (venez09, linha 2209)), mas joga a edição seguinte desta liga: UCV Aragua, não marcado
+- rebaixados: Academia San José, Santa Bárbara FC, Unión Atlético Falcón (fontes: Wikipédia e RSSSF)
 - decidido fora de campo — Unión Atlético Falcón Unión Atlético San Antonio (2008-11-08): awarded 0-3, Falcón dns
 - decidido fora de campo — Unión Atlético San Antonio Unión Atlético Lagunillas (2008-11-15): awarded 3-0, Lagunillas dns
 - decidido fora de campo — Academia Emeritense Unión Atlético Falcón (2008-11-16): awarded 3-0, Falcón dns
@@ -116,11 +118,13 @@ Gerado por `python coleta/ven-3/importar.py`. Pacote em `data/coleta/ven-3/pacot
 
 ### 2009/10
 
-- sem ocorrências
+- rebaixado nas fontes (Wikipédia da temporada seguinte (es_2010-11, descendidos)), mas joga a edição seguinte desta liga: Pellícanos FC, não marcado
+- rebaixados: Atlético Córdoba (Venezuela), Minervén, Orinoco FC, UCV Aragua, Unión Atlético Lagunillas (fontes: Wikipédia)
 
 ### 2010/11
 
-- sem ocorrências
+- rebaixado nas fontes (Wikipédia da temporada seguinte (es_2011-12, descendidos)), mas joga a edição seguinte desta liga: Deportivo Peñarol, não marcado
+- rebaixados: Deportivo Apure, Deportivo Madeirense, Hermandad Gallega, Omega FC, Unión Atlético Maracaibo (reservas) (fontes: Wikipédia)
 
 ### 2011/12
 

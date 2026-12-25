@@ -2746,3 +2746,99 @@ ven-1.
    - os 2 placares de 1977 e 1979 da col-1.
 8. **Próximo:** as pendências pedidas pelo Guilherme estão fechadas (menos as deixadas por escopo). A próxima etapa é a
    ver com ele: 4º nível, letra c ou as copas antigas.
+
+## Recado — parecer de 23/12, parte 1: código comum (os 8 defeitos repetidos) — 24/12/2026
+
+1. **O que foi feito** (parecer da revisão de 23/12, pedido do Guilherme). Primeiro o código comum, como o parecer
+   pede; as decisões D-195 a D-209 e os altos por competição vêm na parte 2. Por item do parecer:
+   - **Item 3, leitor de tabela** (`rsssf_sul.linha_tabela`): feitos PER2-001 (vice de 1995 é o Deportivo Zúñiga; a
+     linha do Zúñiga tinha 16 vitórias, digitação: são 15), PER2-004 ("1O."), ARGCL-003 (colunas de desempate; 2023 com 2
+     grupos). Em parte: PER2-002 e PER2-003 (as tabelas de 1933 e 1930 são lidas inteiras, mas 17 clubes não têm cadastro;
+     a per-2 não usa tabela com buraco, e 1930 e 1933 ficam sem classificação), ECU3-013 (a cidade vai para o campo, o
+     nome ainda a leva). Achado de quebra: o saldo negativo ("-4") virava os pontos (per-1 1995, 9 linhas).
+   - **Item 6, datas**: feitos ARGCL-001 (os 47 jogos de 2020; final em 17/01/2021), RC5-150 (os 148 jogos da arg-1 de
+     1928 e 1930, mais 4 de 1928 que a página escreve em 1929) e RC5-151 (Acassuso x Argentino de Quilmes em 29/11/2020).
+     O dia da semana escrito na página decide o ano. De quebra: Copa Argentina 1969, 82 jogos um ano depois (agora dez/1968
+     a jul/1969, pelos 68 dias da semana). O `testar_carga.py` da América do Sul trava data depois do fim da edição e antes
+     do começo; 5 exceções conferidas na página (arg-1 1922 Amateurs e 1928, arg-2 1928, uru-1 1933, per-1 1934).
+   - **Item 7, placar e W.O.**: feitos PERTI-002 e URUSC-001 ("com prorrogação"; o "aet" cru saiu), VEN3-004 (4-7 com a
+     prorrogação), VEN3-006, ARGCL-002, PER2-006 (20 W.O. de 2012; vice Deportivo Coopsol), PER2-012 e PER3-003 ("both":
+     derrota para os dois, sem placar, contando J+1 e D+1 na campanha), ECU3-010, ECU3-011. Em parte: PER3-002 (ADT 2-0
+     Agomarca voltou; a volta Carlos Stein x Miguel Grau ainda com o placar de campo). O "originally a-b" virava o placar
+     oficial: agora é o de campo. **O importador para** em toda linha com placar ou de tabela que não leu; 403 linhas estão
+     listadas com o motivo (`LINHAS_NAO_LIDAS` nos explicacoes.py; `linhas_nao_lidas` na chi-copa e na ven-copa). Linhas que
+     sumiam caladas e agora entram: col-1 1995/96 (+263 jogos, Copa Mustang II e quadrangular final), per-1 1986, 1988,
+     1989 e 1991 (+25), arg-1 1894 (+5) e 1981 (+2); "bt"/"lt" viram W.O.
+   - **Item 8 (parte)**: D-75 feito (CHISC-001, BOLPO-002, ARGSC-003, ARGTC-005 e nas ligas: saíram 116 artilheiros das
+     ligas e 110 das copas, que vinham de uma fonte só; ficaram os com 2ª fonte declarada). Local nas colunas estádio e
+     cidade: ARGCL-005, ARGSC-002, ARGSI-001, ARGTC-003 (e chi-copa, col-copa, ven-copa).
+   - **Item 4, fases** (`ordem_final.py`): feitos PER2-015 ("Second Place definition"; a linha "niv." virou jogo),
+     CHI2-002, CHI2-003, CHI2-004, CHI2-005 (chi-2 1984-1991 pelas zonas, liguillas e finais; as faixas fixas do edicoes.py
+     saíram), CHI2-007 (Liguilla de Promoción desde 2019 interna da 2ª), CHI2-012 e BOL2-001 (tabela da fase não soma com
+     outra), CHI3-012 e PER2-014 (desempate fora da campanha), ECU3-001 (fase em pontos corridos é liga pela estrutura dos
+     jogos, qualquer que seja o nome; os 4 casos da sugestão saíram iguais), PER3-009. Em parte: URU3-003 (2014/15 pela
+     Tabla Anual; 2023-2025 não mexidos).
+   - **As 67 edições de revisao/ECU3/fase_final_banco_saida.txt**: 26 são da América do Sul. Mudaram 10, por estarem
+     erradas: arg-1 1974 Nacional, 1975 Nacional e 1976 Metropolitano (pela tabela da fase, rg74:479, rg75:665,
+     rg76:798); bol-1 1976 (e, pelo mesmo conserto, 1978 e 1993); ecu-2 2007 (ecua07:1151); per-1 1985 (peruhist:1869);
+     uru-2 1988 (uru88:63); uru-3 2014/15 (uru2015:1721); ven-1 1994/95 (venez95). Certas: arg-2 1948 e 1996/97, bol-1
+     1971, chi-1 1946, 1954 e 1955, ecu-1 1970, 2001 e 2006, per-1 1957, 1959, 1969 e 1995, uru-1 1969 e 1971, uru-2 1992,
+     uru-3 1998. As outras 41 são de outros agentes.
+   - **Item 5, Wikipédia**: as 22 cópias do `wikipedia_jogos.py` viraram um módulo comum
+     (`coleta/comum-sulamerica/wikipedia_jogos_sul.py`; sem os consertos, a saída é idêntica à das cópias, página por
+     página). Feitos CHI3-001 (placar do texto do link, nunca do endereço; 10 placares de 2013/14), CHI2-014 e o resto do
+     CHI3-001 (placar dentro do {{Enlace roto}}: chi-3 2013/14 de 89 para 132 jogos; chi-2 2015/16, 2016/17 e 2018 com +135),
+     CHI3-002 (2013 Transición com 132 jogos), CHI3-010, pênaltis em {{small}} e "0 - 0 (4 - 2)", jogo de mesa como "awd",
+     BOL2-007 (Fortaleza 0-3 Independiente Petrolero, 2019). ECU3-002 em parte: cada jogo guarda o artigo do link e a
+     bandeira; ECU3-003 e ECU3-004 separados (América de Ambato 2017 e 2018; Rocafuerte SC 2012, 2013 e 2018). CHI2-015 em
+     parte (as datas erradas de 1987-1990 e de 2019 vêm da RSSSF).
+   - **Item 1, rebaixados** (`coleta/comum-sulamerica/rebaixados_sul.py`: ficha da Wikipédia e linhas "Relegated:", "-." e
+     regra do texto da RSSSF; quem a fonte dá como rebaixado mas joga a mesma liga na edição seguinte não é marcado e vai
+     para o log): feitos CHI2-008 (os 39, mais 2), VEN2-004 (32), PER2-013 (FC San Marcos 2026 e mais 10), PER3-004.
+     Confirmados: PAR2-002, ARG3-002. Em parte: VEN3-003 (13 em 2008/09 a 2010/11; 2006/07 e 2007/08 só têm a regra por
+     posição) e CHI3-006 (51 de ~60).
+   - **Item 2, punições** (`coleta/comum-sulamerica/ajustes_sul.py`: só marca explícita, "[-N]", "(-N)", nota "N points
+     deducted" e o `ajustar_puntos` da Wikipédia; cada uma conferida com pontos = V x pv + E + ajuste): feitos CHI3-007
+     (2025: Melipilla -54 e San Antonio Unido -52, rebaixados), PER2-007 e PER2-008 (vice de 2011 é o Deportivo Coopsol:
+     o Sport Áncash tem "[-16]", peru2011:910; o vice de 2012 sai Coopsol pela conta, sem forçar), PERTI-001, PAR3-001
+     (2004 pela "Final Standing", -1 e -6). per-2 1993 e 1994 com 2 pontos por vitória. Em parte: CHI2-010 (San Marcos 2021:
+     os 0-3 do tribunal), BOL2-003 (o +2 do Sport Boys e o -3 do Huayna Potosí Palcoco 2023, cuja linha não fecha, de fora).
+2. **Commit:** o deste recado (`Parecer da revisão de 23/12, América do Sul, parte 1: código comum`).
+3. **Teste de carga:** os 52 pacotes passam nos dois testes (o da América do Sul e o comum), rodados pelos agentes depois
+   de cada etapa e por mim numa amostra de cada etapa. A arg-1 segue com as 2 travas do teste comum (1937 e 1939,
+   aceitas em 16/12).
+4. **Pedidos ao banco/painel (agente 1):** recarregar as 24 competições que estão no banco e mudaram: `arg-1`, `arg-2`,
+   `arg-3`, `arg-copa`, `bol-1`, `bol-2`, `chi-1`, `chi-copa`, `col-1`, `col-2`, `col-copa`, `ecu-1`, `ecu-2`, `par-1`,
+   `par-2`, `per-1`, `per-2`, `uru-1`, `uru-2`, `uru-3`, `uru-copa`, `ven-1`, `ven-2` e `ven-copa` (a `ecu-copa` e a
+   `par-copa` não mudaram). Quase todas mudam por causa da D-75, que tira artilheiros. As que mais mudam: `arg-1` (as datas
+   de 1928 e 1930 que estão no ar, RC5-150, e a ordem de 1974 a 1976); `col-1` (+263 jogos em 1995/96); `per-1` (+24
+   jogos); `per-2` (vices de 1995, 2011 e 2012). A per-2 1933 conta 3-2-1 pontos; o banco só guarda `pontos_vitoria`.
+5. **Decisões:** nenhuma nova. Regras usadas, para a revisão conferir:
+   - rebaixado que a fonte dá mas joga a mesma liga na edição seguinte não é marcado (lista no log da edição);
+   - punição só com marca explícita que fecha com a conta de pontos; a que não fecha fica de fora, no log;
+   - tabela com clube sem cadastro não vira classificação (per-2 1930 e 1933).
+6. **O que não deu:**
+   - CHI3-003 e CHI3-004: são tabelas da Wikipédia (`wiki_tabelas.py` da chi-3); ficam para a parte 2.
+   - Cadastro de clubes (identidade, parte 2): os 17 da per-2 1930 e 1933; na ecu-3, Patria de Los Ríos (2025 e 2026),
+     Brasilia de Cotopaxi (2014), La Cantera de Imbabura (2024), Politécnico de Manabí (2023, 2025 e 2026), Deportivo
+     Santo Domingo (2026); a conferir: Deportivo Quevedo, Primero de Mayo (ECU3-023), Alianza de Chimborazo, Titanes de
+     Guanare (ven-2 2025), César Vallejo da per-2 2024 (UCV Moquegua?), Badminton 1971 e Valparaíso Ferroviarios 1963
+     (chi-2), Pellícanos (ven-3 2009/10).
+   - per-1: 17 jogos de ida e volta escritos numa linha só (1984, 1986, 1989 e 1990), listados como "FALTA NA COLETA".
+   - Tabelas em formatos ainda não lidos, listadas: per-3 com pontilhado (54 linhas) e empates divididos "1/1" (par-1,
+     ven-1, col-1; 194 linhas).
+   - 30 divergências RSSSF x Wikipédia nos rebaixados: estão na linha "RSSSF x Wikipédia" dos relatórios de cada liga.
+   - "bt"/"lt" gravados como W.O. sem placar (como a ven-1 já fazia); na verdade é vitória com placar desconhecido.
+7. **Onde a revisão deve olhar primeiro:**
+   - os vices que mudaram: chi-2 1984 (Deportes Concepción), 1985 (Fernández Vial), 1986 (O'Higgins) e 1988 (Unión San
+     Felipe); per-2 1995 (Deportivo Zúñiga), 2011 e 2012 (Deportivo Coopsol); uru-2 1998 (Frontera Rivera, que ganhou a
+     liguilla do 2º acesso, uru98:978); uru-3 2026 (Deportivo Colonia, 2º do Torneo Final, uru2026:2374; toca no URU3-005,
+     ainda aberto). Nenhum campeão mudou;
+   - a col-1 1995/96 com os 263 jogos novos (campeão e vice iguais; a conferência tem mais tabelas divergentes);
+   - a regra de fase em pontos corridos pela estrutura dos jogos (ECU3-001) e as 10 edições do banco que mudaram por ela;
+   - a chi-2 2016/17: com os jogos completos, as tabelas dão 1 gol a menos ao Iberia contra o Santiago Morning;
+   - a col-1 1982, "2 - 0 (2-3)": o jogo ficou 2-0; o que é o "(2-3)"?
+8. **Próximo:** parte 2, as decisões D-195 a D-209 e os altos por competição (chi-2, chi-3, per-2, per-3, ven-3, ecu-3,
+   col-3, par-3, bol-3, arg-copa-liga, supercopas e copas da liga), com o cadastro de clubes da lista do item 6. Depois a
+   parte 3 (médios e baixos, mais ven-2, bol-2, uru-3 e os pequenos da RC6) e a parte 4 (reconferência: CO-015 de 2018,
+   RC5-149, RC5-152, ARG3-020, QU-005, ARG2-012).

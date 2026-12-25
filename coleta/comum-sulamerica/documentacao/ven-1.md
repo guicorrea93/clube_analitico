@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 ## 1. O que temos
 
 - **Edições:** 106, de 1921 a 2025; 25 sem jogos.
-- **Jogos:** 13580 (13528 com placar); **gols:** 34189; **gols com autor:** 6815 (20%); **cartões:** 6748.
+- **Jogos:** 13581 (13528 com placar); **gols:** 34190; **gols com autor:** 6815 (20%); **cartões:** 6748.
 - **Clubes:** 108; **artilheiros:** 69 edições com artilheiro (74 linhas, com empates).
-- **Classificação final:** 106 edições; **tabelas publicadas guardadas para conferência:** 1733 linhas.
-- **No banco:** sim; **último commit do pacote:** 558f0bc7.
+- **Classificação final:** 106 edições; **tabelas publicadas guardadas para conferência:** 1734 linhas.
+- **No banco:** sim; **último commit do pacote:** 3a80a2e98.
 - **Observação da competição:** 1ª divisão venezuelana de 1921 (temporada 1920/21) a 2025, uma edição por título, como na lista de campeões da RSSSF: era amadora (1921-1956; jogos só em parte), profissional em ano fechado (1957-1986), calendário europeu (1986/87 a 2014/15; Apertura e Clausura são fases), Torneo de Adecuación 2015 e Liga FUTVE (2016 em diante). Jogos completos de 1957 em diante, salvo 1993/94 e 1994/95 (fases só com tabelas); sem jogos em 1922, 1924, 1931, 1938, 1939, 1949 e 1950.
 
 ## 2. Edições, fontes e regras
@@ -49,8 +49,8 @@ Fontes dos jogos por edição:
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 48.
-- **Edições com alguma tabela divergente** (23; motivo no relatório, na edição): 1960, 1964, 1973, 1977, 1980, 1982, 1984, 1985, 1986, 1987/88, 1988/89, 1990/91, 1991/92, 1992/93, 1995/96, 1996/97, 1997/98, 1999/00, 2003/04, 2007/08, 2008/09, 2010/11, 2011/12.
+- **Edições em que todas as tabelas fecham com os jogos:** 49.
+- **Edições com alguma tabela divergente** (22; motivo no relatório, na edição): 1960, 1964, 1973, 1977, 1980, 1982, 1984, 1985, 1986, 1987/88, 1988/89, 1990/91, 1991/92, 1992/93, 1995/96, 1996/97, 1999/00, 2003/04, 2007/08, 2008/09, 2010/11, 2011/12.
 - **Edições sem tabela para conferir** (35): 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939, 1941, 1942, 1943, 1944, 1945, 1946, 1947, 1948, 1949, 1950, 1951, 1952, 1953, 1954, 1993/94, 1994/95.
 - **Edições com menos jogos que o esperado:** 1992/93 (241 de 242), 2011/12 (304 de 306).
 - **Edições com mais jogos que o esperado** (desempates e jogos fora da tabela publicada): 1955 (30 de 28), 1961 (40 de 39), 1962 (62 de 55), 1973 (145 de 144), 1975 (124 de 123), 1983 (90 de 89), 2005/06 (183 de 182), 2008/09 (310 de 308), 2009/10 (309 de 308).
@@ -68,7 +68,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 10 | 828 | 99% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 10 | 1397 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 11 | 1869 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 10 | 2382 | 72% | 0% | 61% | 0% | 0% | 0% | 0% | 0.0 |
+| 1990s | 10 | 2383 | 72% | 0% | 61% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 10 | 2220 | 100% | 58% | 99% | 57% | 52% | 0% | 78% | 1.5 |
 | 2010s | 10 | 3213 | 100% | 99% | 84% | 99% | 92% | 0% | 30% | 1.0 |
 | 2020s | 6 | 1431 | 100% | 99% | 83% | 99% | 99% | 0% | 0% | 0.0 |
@@ -267,8 +267,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
 - calculada: 57 edições
-- lista de campeões da Wikipédia em inglês: 33 edições
-- RSSSF: 16 edições
+- lista de campeões da Wikipédia em inglês: 32 edições
+- RSSSF: 17 edições
 
 **Observações das edições:**
 
@@ -442,8 +442,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1993/94: Minervén +1
 - 1993/94: Deportivo Táchira +1
 - 1994/95: Caracas FC +10
-- 1994/95: Mineros de Guayana +9
 - 1994/95: Trujillanos +8
+- 1994/95: Mineros de Guayana +9
 - 1994/95: El Vigía FC +6
 - 1994/95: Estudiantes de Mérida +4
 - 1994/95: San Cristóbal FC +2
@@ -539,10 +539,6 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - Vice de 1966 e 1975: RSSSF e Wikipédia em inglês divergem; ficou o da RSSSF.
 - Artilheiros de 1974 e depois de 2007/08 só pela Wikipédia em inglês (a lista da RSSSF não tem).
 - VEN1-007 (23/12/2026): Luifer Hernández, artilheiro de 2023, com 17 gols (lista oficial da Liga FUTVE; era 18); os outros anos ficam.
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/ven-1.md`):
-
-- VEN1-007 (baixa) D artilheiro — 1991/92; 1995/96; 2022; 2023: Wikipédia es (Anexo, coluna 'Máximo goleador'): 1991/92 Vogler 25; 1995/96 Dolgetta 24; 2022 Kevin Viveros e Juan Camilo Zapata 18; 2023 Luifer Hernández 17. 15 de 19 anos comparados batem. | SUGESTÃO: 3ª fonte (RSSSF ve
 
 ## 10. Arquivos e comandos
 

@@ -30,11 +30,18 @@ PROMOCAO = wikipedia_jogos.PROMOCAO
 FASES = [
     # chi-2: a promoção contra clubes da 1ª divisão ("Promotion/Relegation Playoff", "Promotion Playoff", "Liguilla de
     # Promoción") é a fase "Desempate da promoção"
-    (r"^(Promotion(/Relegation)? Play-?off|Liguilla (de )?Promoci[oó]n|Promotion Liguilla|Promotion Final)", PROMOCAO),
+    # CHI2-005 (24/12/2026): também a "Promotion/Relegation Liguilla" (1976-1982: 2 clubes da 1ª e 2 da 2ª), que caía na
+    # "Fase única" e punha os clubes da 1ª na classificação da 2ª
+    (r"^(Promotion(/Relegation)? (Play-?off|Liguilla)|Liguilla (de )?Promoci[oó]n|Promotion Liguilla|Promotion Final)", PROMOCAO),
     # chi-2: o grupo do acesso depois da primeira fase (1968) e as etapas de 2009 a 2011 (zonas, depois a etapa nacional)
     (r"^Promotion Group", "Fase final"), (r"^Regional Stage$", ""), (r"^National Stage", "Segunda fase"),
     # campeonatos em duas fases: grupo do título e grupo do rebaixamento depois da fase de todos contra todos
-    (r"^(Relegation (Group|Round|Liguilla)|Liguilla (de |del |por el )?Descenso|Grupo de Descenso)", "Grupo do rebaixamento"),
+    # CHI2-005: 1976, "First Stage" (2 grupos), depois "Promotion Stage" (o grupo do título e do acesso) e "Relegation Stage"
+    (r"^(Relegation (Group|Round|Liguilla|Stage)|Liguilla (de |del |por el )?Descenso|Grupo de Descenso)", "Grupo do rebaixamento"),
+    (r"^Promotion Stage", "Fase final"),
+    # CHI2-003: 1984-1990, as liguillas do acesso de cada zona ("Liguilla Ascenso Norte/Sur") e a final do rebaixamento
+    # (1985: Super Lo Miranda x Deportes Victoria)
+    (r"^Liguilla (Final )?Ascenso", "Fase final"), (r"^Relegation Final", "Desempate do rebaixamento"),
     (r"^(Second Stage|Second Phase)\b", "Segunda fase"),
     (r"^(Third Stage|Third Phase)\b", "Terceira fase"),
     (r"^(Championship (Group|Round|Liguilla)|Liguilla (Final|del Campe[oó]n|de Campeonato|por el T[ií]tulo)|"

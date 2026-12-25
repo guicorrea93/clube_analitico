@@ -127,7 +127,8 @@ CAMPEOES_WIKI = {"2019": "Tigre", "2020": "Boca Juniors", "2021": "Colón", "202
 
 COPA = Copa(slug=SLUG, competicao=COMPETICAO, edicoes=EDICOES, fases=FASES, linhas=linhas, clube=clube, clubes=CLUBES,
             autores=autores, campeoes_wiki=CAMPEOES_WIKI, fonte_pagina="https://www.rsssf.org/tablesa/{pagina}.html",
-            trocas=[(r"^\[(\w{3} \d{1,2}),? (?:Mo|Tu|We|Th|Fr|Sa|Su)\w*\]\s*$", r"[\1]")])   # "[Apr 12, Fri]"
+            # "[Apr 12, Fri]" -> "[Apr 12, Fri]" (o dia da semana fica: o leitor comum acerta o ano por ele; ARGCL-001)
+            trocas=[(r"^\[(\w{3} \d{1,2}),? ((?:Mo|Tu|We|Th|Fr|Sa|Su)\w*)\]\s*$", r"[\1, \2]")])
 
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")

@@ -1,13 +1,13 @@
 id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_visitante,penaltis_mandante,penaltis_visitante,resultado_especial,estadio,cidade,publico,fonte,fonte_id,gols_texto,observacao
-2012-0001,2012,Final,,,2012-11-07,,Boca Juniors,Arsenal de Sarandí,0,0,3,4,,,,,RSSSF,rsssf:arg2012:1136,,at Bicentenario Cat
-2013-0001,2013,Final,,,2014-01-31,,Vélez Sarsfield,Arsenal de Sarandí,1,0,,,,,,,RSSSF,rsssf:arg2013:1443,,at Provincial Juan Gilberto Funes
-2014-0001,2014,Final,,,2015-04-25,,River Plate,Huracán,0,1,,,,,,,RSSSF,rsssf:arg2014:1395,,San Juan del Bicentenario
-2015-0001,2015,Final,,,2016-02-10,,Boca Juniors,San Lorenzo,0,4,,,,,,,RSSSF,rsssf:arg2015a:952,,"(Mario Alberto Kempes, Córdoba, X)"
-2016-0001,2016,Final,,,2017-02-04,,Lanús,River Plate,3,0,,,,,,,RSSSF,rsssf:arg2016:989,,Único Ciudad de La Plata
-2017-0001,2017,Final,,,2018-03-14,,Boca Juniors,River Plate,0,2,,,,,,,RSSSF,rsssf:arg2017:1152,,"Malvinas Argentinas, Mendoza, M"
-2018-0001,2018,Final,,,2019-05-02,,Boca Juniors,Rosario Central,0,0,6,5,,,,,RSSSF,rsssf:arg2018:935,,"Malvinas Argentinas, Mendoza, M"
-2019-0001,2019,Final,,,2021-03-04,,Racing Club,River Plate,0,5,,,,,,,RSSSF,rsssf:arg2019:1185,,"Único Madre de Ciudades, Santiago del Estero, G"
-2022-0001,2022,Final,,,2023-03-01,,Boca Juniors,Patronato,3,0,,,,,,,RSSSF,rsssf:arg2022:1234,,"Único Madre de Ciudades, Santiago del Estero, G"
-2023-0001,2023,Final,,,2024-03-13,,River Plate,Estudiantes,2,1,,,,,,,RSSSF,rsssf:arg2023:1323,,"Mario Alberto Kempes, Córdoba, X"
-2024-0001,2024,Final,,,2025-09-06,,Vélez Sarsfield,Central Córdoba de Santiago del Estero,2,0,,,,,,,RSSSF,rsssf:arg2024:1291,,"Gigante de Arroyito, Rosario, S"
-2025-0001,2025,Final,,,2026-11-12,,Estudiantes,Independiente Rivadavia,3,2,,,,,,,RSSSF,rsssf:arg2025:1024,,"aet, Julio César Villagra, Córdoba, X"
+2012-0001,2012,Final,,,2012-11-07,,Boca Juniors,Arsenal de Sarandí,0,0,3,4,,Bicentenario Cat,,,RSSSF,rsssf:arg2012:1136,,
+2013-0001,2013,Final,,,2014-01-31,,Vélez Sarsfield,Arsenal de Sarandí,1,0,,,,Provincial Juan Gilberto Funes,,,RSSSF,rsssf:arg2013:1443,,
+2014-0001,2014,Final,,,2015-04-25,,River Plate,Huracán,0,1,,,,San Juan del Bicentenario,,,RSSSF,rsssf:arg2014:1395,,
+2015-0001,2015,Final,,,2016-02-10,,Boca Juniors,San Lorenzo,0,4,,,,Mario Alberto Kempes,Córdoba,,RSSSF,rsssf:arg2015a:952,,
+2016-0001,2016,Final,,,2017-02-04,,Lanús,River Plate,3,0,,,,Único Ciudad de La Plata,,,RSSSF,rsssf:arg2016:989,,
+2017-0001,2017,Final,,,2018-03-14,,Boca Juniors,River Plate,0,2,,,,Malvinas Argentinas,Mendoza,,RSSSF,rsssf:arg2017:1152,,
+2018-0001,2018,Final,,,2019-05-02,,Boca Juniors,Rosario Central,0,0,6,5,,Malvinas Argentinas,Mendoza,,RSSSF,rsssf:arg2018:935,,
+2019-0001,2019,Final,,,2021-03-04,,Racing Club,River Plate,0,5,,,,Único Madre de Ciudades,Santiago del Estero,,RSSSF,rsssf:arg2019:1185,,
+2022-0001,2022,Final,,,2023-03-01,,Boca Juniors,Patronato,3,0,,,,Único Madre de Ciudades,Santiago del Estero,,RSSSF,rsssf:arg2022:1234,,
+2023-0001,2023,Final,,,2024-03-13,,River Plate,Estudiantes,2,1,,,,Mario Alberto Kempes,Córdoba,,RSSSF,rsssf:arg2023:1323,,
+2024-0001,2024,Final,,,2025-09-06,,Vélez Sarsfield,Central Córdoba de Santiago del Estero,2,0,,,,Gigante de Arroyito,Rosario,,RSSSF,rsssf:arg2024:1291,,
+2025-0001,2025,Final,,,2026-11-12,,Estudiantes,Independiente Rivadavia,3,2,,,,Julio César Villagra,Córdoba,,RSSSF,rsssf:arg2025:1024,,com prorrogação

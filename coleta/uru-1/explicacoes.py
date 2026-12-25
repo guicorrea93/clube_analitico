@@ -101,3 +101,13 @@ for _t, _txt in (("1933", "Defensor x Bella Vista (es 3-3)"), ("1936", "Bella Vi
                  ("1952", "Danubio 3-1 River Plate (es 5-2)"), ("1954", "Danubio 3-0 Defensor (es 4-2)"),
                  ("1959", "22 jogos, quase todos do Central Español, do Racing e do Fénix (lista em revisao/UY/saida_jogos_es.txt)")):
     EXPLICACOES.setdefault(_t, []).append(f"{_txt}: {_ES}")
+
+
+# revisão de 23/12/2026, item 7: linhas com placar (ou de tabela) que o leitor comum não lê e ficam fora, com o
+# motivo (rsssf_sul.conferir_nao_lidas: o importador para em qualquer outra). Os motivos "FALTA NA COLETA" são
+# jogos da página que ainda não entram: pendência para a próxima rodada
+LINHAS_NAO_LIDAS: dict[str, str] = {
+    "13.CA Atenas (San Carlos)        37   9 10 17  29-56  38.33 [1.33]":
+        "uru2018:961: V+E+D (9+10+17 = 36) diferente de J (37) na própria página (erro de digitação da RSSSF, "
+        "sem como saber qual número está errado): a linha fica fora da tabela",
+}

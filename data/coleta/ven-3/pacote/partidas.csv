@@ -1035,7 +1035,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-10-0164,2009/10,Clausura: Fase final,,1,2010-05-08,,Lotería del Táchira,Minasoro,1,0,,,,,,,RSSSF,rsssf:venez2010:1816,,
 2009-10-0165,2009/10,Clausura: Fase final,,2,2010-05-15,,UA Aragua,Lotería del Táchira,1,1,,,,,,,RSSSF,rsssf:venez2010:1819,,
 2009-10-0166,2009/10,Clausura: Fase final,,3,2010-05-22,,Minasoro,UA Aragua,1,1,,,,,,,RSSSF,rsssf:venez2010:1822,,
-2009-10-0167,2009/10,Final,,,2010-05-28,,Minasoro,Lotería del Táchira,4,4,,,,,,,RSSSF,rsssf:venez2010:1838,,0-3 et
+2009-10-0167,2009/10,Final,,,2010-05-28,,Minasoro,Lotería del Táchira,4,7,,,,,,,RSSSF,rsssf:venez2010:1838,,com prorrogação (4-4 no tempo normal)
 2010-11-0001,2010/11,Clausura,Occidental,,,,Academia Emeritense,Deportivo Lara (reservas),2,2,,,,,,,Wikipédia (es),wikipedia:es_2010-11:597,,
 2010-11-0002,2010/11,Clausura,Occidental,,,,Academia Emeritense,Deportivo Táchira (reservas),3,3,,,,,,,Wikipédia (es),wikipedia:es_2010-11:597,,
 2010-11-0003,2010/11,Clausura,Occidental,,,,Academia Emeritense,Omega FC,2,1,,,,,,,Wikipédia (es),wikipedia:es_2010-11:597,,
@@ -2841,10 +2841,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2023-0002,2023,Quartas de final,,,,,Guárico FC,Minet FC,2,4,,,,,,,RSSSF,rsssf:venez2023:540,,ida e volta numa linha só; mando da volta presumido
 2023-0003,2023,Quartas de final,,,,,Villa Bruzual FC,Valera Country Club,0,1,,,,,,,RSSSF,rsssf:venez2023:541,,ida e volta numa linha só
 2023-0004,2023,Quartas de final,,,,,Valera Country Club,Villa Bruzual FC,0,0,,,,,,,RSSSF,rsssf:venez2023:541,,ida e volta numa linha só; mando da volta presumido
-2023-0005,2023,Quartas de final,,,,,JGD FC,Tumeremo FC,0,0,,,,,,,RSSSF,rsssf:venez2023:542,,Tumetemo on pen; ida e volta numa linha só
-2023-0006,2023,Quartas de final,,,,,Tumeremo FC,JGD FC,2,2,,,,,,,RSSSF,rsssf:venez2023:542,,ida e volta numa linha só; mando da volta presumido
-2023-0007,2023,Quartas de final,,,,,Catia FC,Parcell FC,2,2,,,,,,,RSSSF,rsssf:venez2023:543,,Catia on pen; ida e volta numa linha só
-2023-0008,2023,Quartas de final,,,,,Parcell FC,Catia FC,0,0,,,,,,,RSSSF,rsssf:venez2023:543,,ida e volta numa linha só; mando da volta presumido
+2023-0005,2023,Quartas de final,,,,,JGD FC,Tumeremo FC,0,0,,,,,,,RSSSF,rsssf:venez2023:542,,ida e volta numa linha só
+2023-0006,2023,Quartas de final,,,,,Tumeremo FC,JGD FC,2,2,,,,,,,RSSSF,rsssf:venez2023:542,,ida e volta numa linha só; mando da volta presumido; vencedor nos pênaltis: Tumetemo (a fonte não dá o placar)
+2023-0007,2023,Quartas de final,,,,,Catia FC,Parcell FC,2,2,,,,,,,RSSSF,rsssf:venez2023:543,,ida e volta numa linha só
+2023-0008,2023,Quartas de final,,,,,Parcell FC,Catia FC,0,0,,,,,,,RSSSF,rsssf:venez2023:543,,ida e volta numa linha só; mando da volta presumido; vencedor nos pênaltis: Catia (a fonte não dá o placar)
 2023-0009,2023,Semifinal,,,,,Minet FC,Valera Country Club,4,2,,,,,,,RSSSF,rsssf:venez2023:546,,ida e volta numa linha só
 2023-0010,2023,Semifinal,,,,,Valera Country Club,Minet FC,3,5,,,,,,,RSSSF,rsssf:venez2023:546,,ida e volta numa linha só; mando da volta presumido
 2023-0011,2023,Semifinal,,,,,Tumeremo FC,Catia FC,1,1,,,,,,,RSSSF,rsssf:venez2023:547,,ida e volta numa linha só
@@ -2858,8 +2858,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2024-0006,2024,Quartas de final,,,,,El Guamo FC,EF Jesús Yendis,0,0,,,,,,,RSSSF,rsssf:venez2024:679,,ida e volta numa linha só; mando da volta presumido
 2024-0007,2024,Quartas de final,,,,,Catia FC,Minet FC,0,2,,,,,,,RSSSF,rsssf:venez2024:680,,ida e volta numa linha só
 2024-0008,2024,Quartas de final,,,,,Minet FC,Catia FC,4,0,,,,,,,RSSSF,rsssf:venez2024:680,,ida e volta numa linha só; mando da volta presumido
-2024-0009,2024,Semifinal,,,,,Guárico FC,Funda UAM,0,0,7,6,,,,,RSSSF,rsssf:venez2024:683,,7-6 pen; ida e volta numa linha só
-2024-0010,2024,Semifinal,,,,,Funda UAM,Guárico FC,0,0,,,,,,,RSSSF,rsssf:venez2024:683,,ida e volta numa linha só; mando da volta presumido
+2024-0009,2024,Semifinal,,,,,Guárico FC,Funda UAM,0,0,,,,,,,RSSSF,rsssf:venez2024:683,,ida e volta numa linha só
+2024-0010,2024,Semifinal,,,,,Funda UAM,Guárico FC,0,0,6,7,,,,,RSSSF,rsssf:venez2024:683,,ida e volta numa linha só; mando da volta presumido
 2024-0011,2024,Semifinal,,,,,EF Jesús Yendis,Parcell FC,1,2,,,,,,,RSSSF,rsssf:venez2024:684,,ida e volta numa linha só
 2024-0012,2024,Semifinal,,,,,Parcell FC,EF Jesús Yendis,4,0,,,,,,,RSSSF,rsssf:venez2024:684,,ida e volta numa linha só; mando da volta presumido
 2024-0013,2024,Final,,,2024-11-08,,Guárico FC,Parcell FC,2,1,,,,,,,RSSSF,rsssf:venez2024:689,,

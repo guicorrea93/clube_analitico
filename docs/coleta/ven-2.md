@@ -227,6 +227,9 @@ Gerado por `python coleta/ven-2/importar.py`. Pacote em `data/coleta/ven-2/pacot
 - tabela publicada x jogos — venez08:1752: SD Centro Ítalo tabela [30, 12, 9, 9, 64, 48] jogos [29, 11, 9, 9, 61, 48] — a diferença vem de Caracas FC (reservas) x SD Centro Ítalo (2008-01-20), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — venez08:1752: Minervén tabela [30, 11, 11, 8, 62, 39] jogos [31, 13, 11, 7, 68, 37] — a diferença vem de Minervén x América FC (Venezuela) (2008-01-20), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — venez08:1752: América FC (Venezuela) tabela [16, 0, 1, 15, 8, 55] jogos [17, 0, 1, 16, 8, 58] — a diferença vem de Caracas FC (reservas) x América FC (Venezuela) (2007-11-03), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- rebaixados: RSSSF x Wikipédia: América FC (Venezuela) só na RSSSF (nota da tabela publicada ("Relegated")); marcado (não joga a edição seguinte)
+- rebaixados das fontes não reconhecidos como clube desta edição: América
+- rebaixados: América FC (Venezuela), Atlético Turén (fontes: RSSSF; Wikipédia e RSSSF)
 - decidido fora de campo — América FC (Venezuela) Atlético PDVSA Gas (2007-10-21): in San Tomé; awarded 0-3,
 - abandonado/suspenso, sem valer — Atlético PDVSA Gas Zulia FC (2007-10-27): abandoned at 0-0 in 26'
 - decidido fora de campo — Caracas FC (reservas) América FC (Venezuela) (2007-11-03): awarded 3-0, America dns
@@ -238,10 +241,13 @@ Gerado por `python coleta/ven-2/importar.py`. Pacote em `data/coleta/ven-2/pacot
 
 ### 2008/09
 
-- sem ocorrências
+- rebaixados: Baralt FC, UCLA FC (fontes: Wikipédia e RSSSF)
 
 ### 2009/10
 
+- rebaixado nas fontes (Wikipédia (es_2009-10, "descienden")), mas joga a edição seguinte desta liga: Fundación Cesarger, não marcado
+- rebaixado nas fontes (ficha da Wikipédia (es_2009-10)), mas joga a edição seguinte desta liga: Unión Atlético San Antonio, não marcado
+- rebaixados: Atlético Nacional (Venezuela), Hermandad Gallega (fontes: Wikipédia)
 - decidido fora de campo — Unión Atlético San Antonio Caroní FC (2009-09-26): awarded 0-3, originally 1-0
 - decidido fora de campo — Deportivo San Antonio Unión Atlético Piar (2009-11-07): awarded 3-0, Piar showed
 - decidido fora de campo — Deportivo San Antonio Unión Atlético Maracaibo (2009-11-21): awarded 3-0
@@ -253,6 +259,10 @@ Gerado por `python coleta/ven-2/importar.py`. Pacote em `data/coleta/ven-2/pacot
 
 - A página da RSSSF de 2010/11 só tem o Torneo Apertura (o Clausura e a final ficam só no título): o Clausura e o quadrangular final ("Serie Final", campeão Llaneros de Guanare) vêm da Wikipédia em espanhol. Na matriz do Clausura há jogos sem placar ("PC"), que ficam de fora.
 - Apertura pela RSSSF; Clausura e quadrangular final ("Serie Final") pela Wikipédia em espanhol
+- rebaixado nas fontes (Wikipédia da temporada seguinte (es_2011-12, descendidos)), mas joga a edição seguinte desta liga: Deportivo San Antonio, não marcado
+- rebaixado nas fontes (Wikipédia da temporada seguinte (es_2011-12, descendidos)), mas joga a edição seguinte desta liga: Estrella Roja, não marcado
+- rebaixado nas fontes (Wikipédia (es_2010-11, "descienden")), mas joga a edição seguinte desta liga: UA Aragua, não marcado
+- rebaixados: Unión Atlético Maracaibo, Unión Atlético Piar (fontes: Wikipédia)
 - decidido fora de campo — Unión Atlético Piar Estrella Roja (2010-09-19): awarded 3-0, Estrella Roja dns
 - decidido fora de campo — Tucanes de Amazonas Fundación Cesarger (2010-10-02): awarded 3-0
 - decidido fora de campo — SD Centro Ítalo Unión Atlético Piar (2010-10-15): awarded 3-0, UA Piar dns
@@ -265,6 +275,9 @@ Gerado por `python coleta/ven-2/importar.py`. Pacote em `data/coleta/ven-2/pacot
 - tabela publicada x jogos — wiki-es_2011-12:349: Deportivo Táchira (reservas) tabela [14, 5, 5, 4, 15, 13] jogos [14, 5, 5, 4, 16, 14] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_2011-12:349: Atlético Socopó tabela [14, 0, 1, 13, 8, 36] jogos [13, 0, 1, 12, 7, 33] — faltam 1 jogo(s) do clube na página
 - tabela publicada x jogos — wiki-es_2011-12:487: Arroceros de Calabozo tabela [14, 5, 3, 6, 20, 25] jogos [14, 5, 3, 6, 21, 26] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- rebaixado nas fontes (Wikipédia (es_2011-12, "descienden")), mas joga a edição seguinte desta liga: Arroceros de Calabozo, não marcado
+- rebaixado nas fontes (Wikipédia da temporada seguinte (es_2012-13, descendidos)), mas joga a edição seguinte desta liga: Deportivo Táchira (reservas), não marcado
+- rebaixados: Atlético Socopó, Caroní FC, Deportivo Anzoátegui (reservas), Fundación Cesarger, Minasoro, Real Bolívar, UA Aragua (fontes: Wikipédia)
 
 ### 2012/13
 
@@ -275,6 +288,7 @@ Gerado por `python coleta/ven-2/importar.py`. Pacote em `data/coleta/ven-2/pacot
 - tabela publicada x jogos — wiki-es_2012-13:360: Universidad de Los Andes tabela [18, 4, 6, 8, 23, 31] jogos [18, 4, 6, 8, 23, 32] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_2012-13:549: Tucanes de Amazonas tabela [17, 8, 4, 5, 22, 16] jogos [17, 8, 4, 5, 21, 16] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_2012-13:549: Angostura FC tabela [18, 5, 6, 7, 33, 37] jogos [18, 5, 6, 7, 33, 36] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- rebaixados: Deportivo Táchira (reservas), Estrella Roja, Monagas SC (reservas) (fontes: Wikipédia)
 
 ### 2013/14
 
@@ -283,6 +297,7 @@ Gerado por `python coleta/ven-2/importar.py`. Pacote em `data/coleta/ven-2/pacot
 - tabela publicada x jogos — wiki-es_2013-14:571: Guatire FC tabela [18, 7, 7, 4, 23, 15] jogos [18, 7, 7, 4, 22, 15] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_2013-14:571: Real Anzoátegui tabela [18, 5, 4, 9, 20, 32] jogos [18, 5, 4, 9, 21, 33] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_2013-14:571: Estudiantes de Caroní tabela [18, 5, 3, 10, 22, 39] jogos [18, 5, 3, 10, 21, 38] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- rebaixados: Caracas FC (reservas), Deportivo San Antonio, Estudiantes de Caroní, Real Anzoátegui, Universidad de Los Andes (fontes: Wikipédia)
 
 ### 2014/15
 
@@ -293,17 +308,20 @@ Gerado por `python coleta/ven-2/importar.py`. Pacote em `data/coleta/ven-2/pacot
 - tabela publicada x jogos — wiki-es_2014-15:371: Atlético El Vigía tabela [16, 7, 1, 6, 25, 31] jogos [16, 7, 1, 8, 25, 35] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_2014-15:532: Monagas SC tabela [18, 9, 4, 5, 23, 17] jogos [18, 9, 4, 5, 24, 18] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_2014-15:532: Angostura FC tabela [18, 7, 4, 7, 20, 21] jogos [18, 7, 4, 7, 21, 22] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- rebaixados: Carabobo FC (reservas), Deportivo Anzoátegui (reservas), Unión Lara, Zamora FC (reservas) (fontes: Wikipédia)
 
 ### 2015
 
 - Torneo de Adecuación: a fase de grupos só tem as tabelas na Wikipédia (os números delas entram na campanha); os jogos são os da Serie de Ascenso. A "Permanencia" (playoff com a Segunda B) fica de fora.
 - Torneo de Adecuación: semestre de transição para o calendário anual
 - fases só com a tabela publicada (sem os jogos): Primeira fase Central (wiki-es_2015:279); Primeira fase Occidental (wiki-es_2015:309); Primeira fase Oriental (wiki-es_2015:249): os números delas entram na campanha da classificação
+- rebaixados das fontes não reconhecidos como clube desta edição: Atlético Guanare (Atlético Guanare, fora da edição); Carabobo FC B (Carabobo FC (reservas), fora da edição); Deportivo Táchira B (Deportivo Táchira (reservas), fora da edição); Fundación UDC; Madeira Club Lara; Politáchira FC
 
 ### 2016
 
 - A fase de grupos só tem a tabela na Wikipédia; os jogos são os dos quadrangulares finais e da final.
 - tabela publicada x jogos — wiki-es_2016:976: Atlético El Vigía tabela [6, 3, 2, 1, 8, 3] jogos [6, 3, 2, 1, 8, 6] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- rebaixados das fontes não reconhecidos como clube desta edição: A.C.C.D. Mineros de Guayana "B"; Arroceros de Calabozo (Arroceros de Calabozo, fora da edição); Deportivo La Guaira B (Deportivo La Guaira (reservas), fora da edição); Deportivo La Guaira F.C. "B" (Deportivo La Guaira (reservas), fora da edição); Mineros de Guayana B (Mineros de Guayana (reservas), fora da edição); Policía de Lara (Policía de Lara, fora da edição); Policía de Lara F.C.
 
 ### 2017
 
@@ -323,11 +341,13 @@ Gerado por `python coleta/ven-2/importar.py`. Pacote em `data/coleta/ven-2/pacot
 - tabela publicada x jogos — wiki-es_2017:1934: Chicó de Guayana tabela [6, 4, 0, 2, 12, 6] jogos [6, 4, 0, 2, 12, 7] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_2017:1934: Tucanes de Amazonas tabela [6, 0, 1, 5, 3, 15] jogos [6, 0, 1, 5, 4, 15] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - fases só com a tabela publicada (sem os jogos): Primeira fase Central (wiki-es_2017:490); Primeira fase Occidental (wiki-es_2017:446); Primeira fase Oriental (wiki-es_2017:532): os números delas entram na campanha da classificação
+- rebaixados: Atlético Guanare, Atlético Venezuela (reservas), Caracas FC (reservas), Tucanes de Amazonas, Zamora FC (reservas) (fontes: Wikipédia)
 
 ### 2018
 
 - A Wikipédia só tem as tabelas da fase de grupos e a final (os números das tabelas entram na campanha).
 - fases só com a tabela publicada (sem os jogos): Primeira fase Centro-Occidental (wiki-es_2018:403); Primeira fase Centro-Oriental (wiki-es_2018:452): os números delas entram na campanha da classificação
+- rebaixados: Margarita FC, Unión Atlético Falcón (fontes: Wikipédia)
 
 ### 2019
 
@@ -369,4 +389,5 @@ Gerado por `python coleta/ven-2/importar.py`. Pacote em `data/coleta/ven-2/pacot
 
 - Final Absoluta: Deportivo Lara 1-0 Barquisimeto SC e Barquisimeto SC 1-0 Deportivo Lara (1-1 no agregado); a Wikipédia dá o título ao Barquisimeto SC sem dizer como o empate foi decidido (sem pênaltis nem datas na página): o desempate fica sem registro (3ª fonte em aberto). Os jogos da fase regular vêm sem grupo (a página lista as rodadas dos dois grupos juntas).
 - campeão pela Wikipédia em espanhol (a lista da RSSSF vai até 2024; D-30: a temporada terminou em 06/12/2026)
+- rebaixados das fontes não reconhecidos como clube desta edição: Tercera División de Venezuela
 

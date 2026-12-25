@@ -10,6 +10,8 @@ from __future__ import annotations
 
 EXTRAS: dict[str, list[dict]] = {}
 CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
+    ("bol2025", 1357): ("4.3 der Febrero", "4.3 de Febrero",
+                        "\"3 der Febrero\" (erro de digitação): a linha da tabela não era lida (revisão de 23/12, item 3)"),
     ("bol99", 930): ("Second Leg [Dec 15 or 16]", "Second Leg",
                      "a data da volta da promoção é incerta (15 ou 16/12): fica sem data, e não com a da ida"),
     ("bol01", 979): ("", "Promotion Playoff",

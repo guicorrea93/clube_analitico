@@ -31,7 +31,9 @@ PACOTE = PASTA_DADOS / "pacote"
 RELATORIO = RAIZ / "docs" / "coleta" / f"{SLUG}.md"
 
 # título que encerra o trecho numa página (quando a edição não diz a linha final)
-FIM_PADRAO = r"^(Third (Level|Division)|Tercera|Segunda Divisi[oó]n Profesional|Copa |list of|About this document)"
+# ("Second Level Cup": a copa da 2ª divisão, depois da liga nas páginas de 1984, 1986 e 1990)
+FIM_PADRAO = (r"^(Third (Level|Division)|Tercera|Segunda Divisi[oó]n Profesional|Copa |list of|About this document|"
+              r"Second Level Cup)")
 
 
 @dataclass
@@ -86,8 +88,6 @@ _TRECHOS = {
     1972: ("chile72", 433, 832), 1973: ("chile73", 434, 717), 1974: ("chile74", 1045, 1352), 1975: ("chile75", 583, 937),
     1976: ("chile76", 473, 1039), 1977: ("chile77", 467, 936), 1978: ("chile78", 863, 1416), 1979: ("chile79", 921, 1476),
     1980: ("chile80", 984, 1629), 1981: ("chile81", 892, 1536), 1982: ("chile82", 929, 1571), 1983: ("chile83", 1646, 2378),
-    1987: ("chile87", 92, 163), 1988: ("chile88", 146, 267), 1989: ("chile89", 142, 262), 1990: ("chile90", 283, 398),
-    1991: ("chile91", 742, 838),
     1996: ("chile96", 798, 1177), 1998: ("chile98", 604, 1002), 1999: ("chile99", 730, 1373), 2000: ("chile00", 845, 1321),
     2001: ("chile01", 721, 1208), 2002: ("chile02", 1138, 2204), 2003: ("chile03", 1226, 2141), 2004: ("chile04", 1424, 2372),
     2005: ("chile05", 1409, 2262), 2006: ("chile06", 1360, 2073), 2007: ("chile07", 1479, 2218), 2008: ("chile08", 1447, 2334),
@@ -99,15 +99,33 @@ _RESUMO = {"2012": ("chile2012", 200, 301), "2013/14": ("chile2014", 690, 760), 
            "2018": ("chile2018", 562, 631), "2019": ("chile2019", 610, 664), "2020": ("chile2020", 656, 718),
            "2021": ("chile2021", 687, 746), "2022": ("chile2022", 549, 619), "2023": ("chile2023", 574, 648),
            "2024": ("chile2024", 788, 865), "2025": ("chile2025", 118, 189)}
+def _secao_2a(pagina: str) -> tuple[str, int, int]:
+    """CHI2-003, CHI2-004 (24/12/2026): o trecho da 2ª divisão nas páginas de 1984 a 1991 começa no título "Segunda
+    División" e vai até a primeira linha do FIM_PADRAO depois dele, haja jogo ou não (1986 só tem tabelas antes da "Second
+    Level Cup"); antes eram faixas fixas de linhas. Dá as mesmas linhas de antes nas 8 páginas."""
+    import re
+    import sys
+    sys.path.insert(0, str(RAIZ / "coleta" / "comum-sulamerica"))
+    import rsssf_sul
+    ls = rsssf_sul.texto(PASTA_CHI1 / f"{pagina}.html")
+    ini = next(i for i, l in enumerate(ls) if re.match(r"^Segunda Divisi[oó]n\b", l.strip()))
+    fim = next(i for i in range(ini + 1, len(ls)) if re.match(FIM_PADRAO, ls[i].strip(), re.I))
+    return (pagina, ini, fim)
+
+
+_TRECHOS.update({a: _secao_2a(p) for a, p in ((1984, "chilecup84"), (1985, "chilecup85"), (1986, "chilecup86"),
+                                                (1987, "chile87"), (1988, "chile88"), (1989, "chile89"),
+                                                (1990, "chile90"), (1991, "chile91"))})
 _SERIE_B = "a divisão de baixo da liga profissional (RSSSF: só o campeão)"
 _DIVHA = "División de Honor Amateur: liga amadora; o campeão subiu à 1ª divisão em 1945 e em 1949 (RSSSF)"
 EDICOES: list[Edicao] = [
     *[_e(str(a), a, a, [], f"Serie B {a}", obs=_SERIE_B) for a in (1935, 1936, 1937, 1938, 1940, 1941)],
     *[_e(str(a), a, a, [], f"División de Honor Amateur {a}", obs=_DIVHA) for a in (1943, 1944, 1945, 1947, 1948, 1949)],
     *[_e(str(a), a, a, [_TRECHOS[a]], f"{_SD} {a}") for a in range(1952, 1984)],
-    _e("1984", 1984, 1984, [], f"{_SD} 1984", tabelas=[("chilecup84", 112, 160)], obs="só as tabelas (RSSSF)"),
-    _e("1985", 1985, 1985, [], f"{_SD} 1985", tabelas=[("chilecup85", 117, 200)], obs="só as tabelas (RSSSF)"),
-    _e("1986", 1986, 1986, [], f"{_SD} 1986", tabelas=[("chilecup86", 117, 164)], obs="só as tabelas (RSSSF)"),
+    # CHI2-003 (24/12/2026): 1984-1986 com as tabelas das duas zonas e das liguillas e os jogos das finais (antes só as
+    # tabelas, e a classificação era a da Zona Norte)
+    *[_e(str(a), a, a, [_TRECHOS[a]], f"{_SD} {a}", obs="a fase regular e as liguillas só com as tabelas; jogos das "
+         "finais (RSSSF)") for a in range(1984, 1987)],
     *[_e(str(a), a, a, [_TRECHOS[a]], f"{_SD} {a}", obs="a fase regular só com as tabelas; jogos das liguillas (RSSSF)")
       for a in range(1987, 1992)],
     _e("1992", 1992, 1992, [], f"{_SD} 1992", obs=_SO_CAMPEAO),
@@ -131,6 +149,16 @@ EDICOES: list[Edicao] = [
     _e("2026", 2026, 2026, [], "Liga de Ascenso 2026", wiki="2026", campeao_rsssf="Cobreloa",
        obs="campeão pela Wikipédia em espanhol (a lista da RSSSF vai até 2020; D-30: a temporada terminou em 13/12/2026)"),
 ]
+# CHI2-007 (24/12/2026): de 2019 em diante a "Liguilla de Promoción" (o "Promotion Playoff" da RSSSF) é interna da 2ª
+# divisão (do 2º ao 7º da tabela; o vencedor ganha a 2ª vaga): não é a promoção contra a 1ª. A 1ª rodada ("First Round",
+# 2023-2025) vira quartas de final; a final da promoção de 2019 (o 2º da tabela contra o vencedor da liguilla) é a "Final
+# da promoção"
+for _ed, _f in (("2019", [(r"^Promotion Final", "Final da promoção")]),
+                ("2023", [(r"^First Round", "Quartas de final")]), ("2024", [(r"^First Round", "Quartas de final")]),
+                ("2025", [(r"^First Round", "Quartas de final")])):
+    next(x for x in EDICOES if x.temporada == _ed).fases = _f
+# CHI2-003: a final de 1985 escreve "Transandino" (o Trasandino de Los Andes das tabelas)
+next(x for x in EDICOES if x.temporada == "1985").nomes = {"Transandino": "Trasandino"}
 # 2021 a 2024: o campeão da lista da Wikipédia (a lista da RSSSF vai até 2020, com 2021 em branco)
 for _ed, _c in (("2021", "Coquimbo Unido"), ("2022", "Magallanes"), ("2023", "Cobreloa"), ("2024", "Deportes La Serena")):
     next(x for x in EDICOES if x.temporada == _ed).campeao_rsssf = _c

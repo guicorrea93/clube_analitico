@@ -4,7 +4,7 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 1901,0,0,0,0,0,0,campeão Barracas Athletic (RSSSF: Barracas Athletic; Wikipédia: Barracas A.C.)
 1902,0,0,0,0,0,0,campeão Belgrano Athletic (reservas) (RSSSF: Belgrano Athletic II; Wikipédia: Belgrano A.C. II)
 1903,42,42,4,1,153,7,campeão Barracas Athletic (reservas) (RSSSF: Barracas Athletic II; Wikipédia: Barracas A.C. II); divergências explicadas no relatório
-1904,45,45,4,2,128,2,campeão Barracas Athletic (reservas) (RSSSF: Barracas Athletic II; Wikipédia: Barracas A.C. II); divergências explicadas no relatório
+1904,45,45,3,3,128,2,campeão Barracas Athletic (reservas) (RSSSF: Barracas Athletic II; Wikipédia: Barracas A.C. II); divergências explicadas no relatório
 1905,50,50,5,1,154,6,campeão América (Argentina) (RSSSF: América; Wikipédia: América); divergências explicadas no relatório
 1906,0,0,0,0,0,0,campeão Estudiantes de Buenos Aires (reservas) (RSSSF: Estudiantes II; Wikipédia: Estudiantes (BA))
 1907,0,0,0,0,0,0,"campeão Nacional de Buenos Aires (RSSSF: Nacional ""A"" (Buenos Aires); Wikipédia: Nacional (Floresta))"
@@ -57,7 +57,7 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 1942,272,272,0,1,1017,3,campeão Rosario Central (RSSSF: Rosario Central; Wikipédia: Rosario Central); divergências explicadas no relatório
 1943,308,306,0,1,1150,0,campeão Vélez Sarsfield (RSSSF: Vélez Sarsfield; Wikipédia: Vélez Sarsfield); divergências explicadas no relatório
 1944,420,420,0,1,1761,0,campeão Gimnasia La Plata (RSSSF: Gimnasia y Esgrima La Plata; Wikipédia: Gimnasia y Esgrima (LP)); divergências explicadas no relatório
-1945,420,420,0,2,1759,0,campeão Tigre (RSSSF: Tigre; Wikipédia: Tigre); divergências explicadas no relatório
+1945,420,420,0,2,1752,0,campeão Tigre (RSSSF: Tigre; Wikipédia: Tigre); divergências explicadas no relatório
 1946,420,420,1,0,1811,0,campeão Banfield (RSSSF: Banfield; Wikipédia: Banfield)
 1947,380,380,0,1,1481,0,campeão Gimnasia La Plata (RSSSF: Gimnasia y Esgrima La Plata; Wikipédia: Gimnasia y Esgrima (LP)); divergências explicadas no relatório
 1948,297,297,2,2,1112,0,campeão None (RSSSF: ; Wikipédia: (Abandoned because of a players strike)); divergências explicadas no relatório
@@ -89,7 +89,7 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 1974,379,379,7,0,980,0,campeão Temperley (RSSSF: Temperley; Wikipédia: Temperley)
 1975,395,395,1,1,1178,0,campeão Quilmes (RSSSF: Quilmes; Wikipédia: Quilmes); divergências explicadas no relatório
 1976 1º,208,208,2,1,568,0,campeão Platense (RSSSF: Platense; Wikipédia: Platense); divergências explicadas no relatório
-1976 2º,202,202,1,1,612,0,campeão Lanús (RSSSF: Lanús; Wikipédia: Lanús); divergências explicadas no relatório
+1976 2º,202,202,1,1,611,0,campeão Lanús (RSSSF: Lanús; Wikipédia: Lanús); divergências explicadas no relatório
 1977,343,343,0,1,937,0,campeão Estudiantes de Buenos Aires (RSSSF: Atlético Estudiantes; Wikipédia: Estudiantes (BA)); divergências explicadas no relatório
 1978,307,307,0,1,858,0,campeão Ferro Carril Oeste (RSSSF: Ferro Carril Oeste (Buenos Aires); Wikipédia: Ferro Carril Oeste); divergências explicadas no relatório
 1979,306,306,1,0,807,0,campeão Tigre (RSSSF: Tigre; Wikipédia: Tigre)
@@ -111,9 +111,9 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 1995/96,478,478,3,0,1281,0,campeão Huracán de Corrientes (RSSSF: Huracán Corrientes; Wikipédia: Huracán (C))
 1996/97,598,598,6,1,1682,0,campeão Argentinos Juniors (RSSSF: Argentinos Juniors; Wikipédia: Argentinos Juniors); divergências explicadas no relatório
 1997/98,718,718,6,0,2002,0,campeão Talleres (RSSSF: Talleres (Córdoba); Wikipédia: Talleres (C))
-1998/99,570,570,0,2,1494,4,campeão Instituto (RSSSF: Instituto; Wikipédia: Instituto); divergências explicadas no relatório
+1998/99,570,570,0,2,1493,4,campeão Instituto (RSSSF: Instituto; Wikipédia: Instituto); divergências explicadas no relatório
 1999/00,577,577,1,1,1484,1460,campeão Huracán (RSSSF: Huracán (Buenos Aires); Wikipédia: Huracán); divergências explicadas no relatório
-2000/01,459,459,1,2,1139,1106,campeão Banfield (RSSSF: Banfield; Wikipédia: Banfield); divergências explicadas no relatório
+2000/01,460,460,1,2,1143,1110,campeão Banfield (RSSSF: Banfield; Wikipédia: Banfield); divergências explicadas no relatório
 2001/02,486,486,2,3,1323,1293,campeão Olimpo (RSSSF: Olimpo; Wikipédia: Olimpo); divergências explicadas no relatório
 2002/03,386,386,0,3,960,948,campeão Atlético Rafaela (RSSSF: Atlético de Rafaela; Wikipédia: Atlético de Rafaela); divergências explicadas no relatório
 2003/04,389,390,0,3,972,935,campeão Instituto (RSSSF: Instituto; Wikipédia: Instituto (C)); divergências explicadas no relatório

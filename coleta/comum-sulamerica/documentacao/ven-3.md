@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 ## 1. O que temos
 
 - **Edições:** 24, de 1999/00 a 2026; 7 sem jogos.
-- **Jogos:** 2865 (2859 com placar); **gols:** 8665; **gols com autor:** 0 (0%); **cartões:** 0.
+- **Jogos:** 2865 (2859 com placar); **gols:** 8668; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 242; **artilheiros:** 2 edições com artilheiro (2 linhas, com empates).
 - **Classificação final:** 10 edições; **tabelas publicadas guardadas para conferência:** 794 linhas.
-- **No banco:** ainda não; **último commit do pacote:** ba650736.
+- **No banco:** ainda não; **último commit do pacote:** ba6507369.
 - **Observação da competição:** 3º nível venezuelano de cada época, de 1999/00 a 2026: o Torneo Aspirantes (1999/00 a 2005/06), a Segunda División B (2006/07 a 2011/12) e a Tercera División (2012/13 em diante; 2020 a 2022 sem torneio). Uma edição por título da lista da RSSSF (2026 pela Wikipédia). 2004/05 e 2012/13 a 2015 sem campeão único (sobe o 1º de cada grupo). Times reservas dos clubes da 1ª entram como clube à parte ("<clube> (reservas)"). Jogos de 2004/05 em diante (a Tercera de 2012/13 a 2018 com só parte dos jogos dos grupos; 2019, 2023 e 2024 só a fase final); antes, o campeão e o vice.
 
 ## 2. Edições, fontes e regras
@@ -207,7 +207,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2024 | Parcell FC | Guárico FC |
 | 2026 | Academia Deportiva César Maita | Academia HG Sport |
 
-**Rebaixados marcados na classificação:** 0 em 0 edições (só onde a tabela publicada marca a queda).
+**Rebaixados marcados na classificação:** 13 em 3 edições (só onde a tabela publicada marca a queda); quem mais caiu: Academia San José (1), Santa Bárbara FC (1), Unión Atlético Falcón (1), Unión Atlético Lagunillas (1), Orinoco FC (1).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -267,6 +267,26 @@ pacotes e o banco.
 - Tercera de 2019, 2023 e 2024: só a fase nacional (RSSSF); a 1ª fase de ligas estaduais fica de fora.
 - Identidade a conferir: a Unión Deportiva Valera de 1980 (ven-2) junto do Deportivo Valera de 2005-2007; o UD Lara da Tercera junto da Unión Deportiva Lara; os dois Hermandad Gallega (Valencia e Caracas) separados; Orinoco FC e Orinoco SC separados; 2019: campeão Fundación Lara Deportiva (RSSSF) e não a Academia Rey (lista da Wikipédia).
 - 43 clubes sem cidade.
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/ven-3.md`):
+
+- VEN3-001 (alta) A/B campeão sem jogos e fora da classificação (falta a fase do título) — 2005/06: RSSSF venez06, linhas 1292-1512 (texto): 'Torneo de Ascenso y Permanencia' de 2006, com os vencedores dos grupos do Aspirantes e os 6 piores da 2ª divisão: Group 1 (Centro Occidental) 1 Sport Zulia FC 10 j 23 pts, 2 Atlé
+- VEN3-002 (alta) C/A final de 2018 copiada da de 2017 — 2018: RSSSF venez2018, linhas 871-882: a página repete a final de 2017 (erro da página). A lista da RSSSF (venez3champ: '2018 Alianza Monay 2-1 2-1 Ciudad Vinotinto') e a Wikipédia es 'Tercera División de Venezuela 2018' (seçã
+- VEN3-003 (alta) B rebaixados sem marca (REBAIXADOS vazio, VEN2-004 herdado) — 2006/07 a 2010/11: 2008/09: Academia San José, Santa Bárbara FC e UA Falcón (RSSSF venez09: 'Academia San José, UCV Aragua, Santa Bárbara FC, UA Falcón relegated'; Wikipédia es 2009-10, 'Descienden a la Tercera División', com 'UCV Aragua m
+- VEN3-004 (media) C prorrogação fora do placar — 2009/10: RSSSF venez2010 linha 1823: 'Minasoro FC 4-4 Loteria del Táchira [0-3 et]'; Wikipédia es 'Segunda División B de Venezuela 2009-10': 'resultado = 4:7', 'Lotería del Táchira se coronó campeón' | SUGESTÃO: 4-7 (com a prorro
+- VEN3-005 (media) C clube errado nas quartas (erro da RSSSF) — 2024: Wikipédia es 'Tercera División de Venezuela 2024', chave da Ronda Final (linhas 467-470 do texto): Catia F.C 0, 0 x Parcell F.C 2, 4; Parcell vai à semifinal contra o Jesús Yendis. A RSSSF venez2024 escreve 'Catia FC 0-2
+- VEN3-006 (media) C pênaltis não lidos ou no jogo errado — 2023; 2024: RSSSF venez2023: '[Tumetemo on pen]', '[Catia on pen]'; Wikipédia es 2023, chave (linha 375 do texto): Catia 2(3) x Parcell 2(2); RSSSF venez2024: 'Guarico FC 0-0 0-0 Funda UAM [7-6 pen]' (pênaltis depois da volta) | SUG
+- VEN3-007 (media) E campeão de 2019 em cadastro novo (mesmo clube do banco) — 2019: Wikipédia es 'Barquisimeto Sport Club': 'anteriormente conocido como Academia Rey ... el club inició su equipo sénior en 2019, en la Tercera División, compitiendo bajo el nombre de Fundación Lara Deportiva. En su primer 
+- VEN3-008 (media) E refundação juntada ao clube antigo (UD Lara) — 2012/13 a 2018: Wikipédia es 'Unión Deportiva Lara': fundado em 1985 (Unión Española de Lara); 'A mediados de 1996, se traslada la sede a San Cristóbal con el nombre de Club Nacional Táchira'; depois, 'Luego de muchos años, el equipo ..
+- VEN3-009 (media) E clube de 2005 juntado a homônimo extinto (Atlético Zulia) — 2005/06: Wikipédia es 'Atlético Zulia Fútbol Club': 'fue un equipo ... fundado en 1996 ... tras adquirir los derechos del club Unicol FC de Lagunillas'; em 1998/99 'negocia los derechos con Universidad de Los Andes ... dando por 
+- VEN3-010 (media) E clube de 2005 juntado a homônimo de 1980 (Valera) — 2005/06; 2006/07: RSSSF venez06 e venez07 escrevem 'Dep. Valera'/'Dvo. Valera' (Deportivo Valera); a única 'Unión Deportiva Valera' do banco é o vice de 1980 (RSSSF venez2champ; a Wikipédia es e a en dão a UD Lara como vice de 1980, VEN2-
+- VEN3-011 (media) C/B grupos perdidos (leitor da RSSSF) — 2004/05; 2006/07 a 2009/10: RSSSF venez05 linhas 1400-1860 (Central Zone, Western Zone, Eastern Zone, cada uma com 'Group 1' e 'Group 2'; Final Phase com 5 grupos e os 5 vencedores 'Promoted'), venez07 1366-1771, venez08, venez09, venez2010. O padr
+- VEN3-012 (media) B ordem abaixo do pódio (D-02) — 2006/07: RSSSF venez07: o Clausura 2007 (2 grupos de 6, com os 3 primeiros de cada grupo do Apertura e os 6 piores da 2ª) é a fase do título; os 3 últimos de cada grupo do Apertura caem e não jogam o Clausura (só o Gulima voltou,
+- VEN3-013 (media) B edições sem classificação com jogos e tabelas — 2016; 2017; 2018: Wikipédia es 'Tercera División de Venezuela 2016', '2017' e '2018': uma tabela publicada para cada grupo do Apertura e do Clausura (os grupos sem jogos estão em tabelas_publicadas.csv), os quadrangulares com os jogos e a
+- VEN3-014 (baixa) B/C ordem das fases (VEN2-018 herdado) — 2007/08; 2008/09; 2009/10; 2010/11: Datas dos próprios jogos do pacote (varredura: 'fase fora de ordem' nas 4 edições) | SUGESTÃO: ordem pela data do primeiro jogo de cada fase; fonte: data/coleta/ven-3/pacote/partidas.csv ; mexer em: coleta/ven-3/importar
+- VEN3-015 (baixa) D artilheiro com número que não fecha (D-75) — 2006/07: RSSSF venez07: 'Topscorer' do Apertura 2006 Ettari 10 e do Clausura 2007 Ettari 15 (25 na temporada); a Wikipédia es ('Top 5 goleadores', de balonazos.com) dá 16. As duas fontes não se conferem (D-75). O de 2008/09 (Jean
+- VEN3-016 (baixa) E time B em dois cadastros — 2009/10; 2010/11: Wikipédia es 'Segunda División B de Venezuela 2009-10' ('Otros cambios'): 'UCLA FC, quien formó parte de la fusión de los equipos larenses pasó a llamarse Lara FC B'; o clube da fusão de 2009 é o CD Lara (no banco, 'Depo
+- VEN3-017 (baixa) E nome com sufixo de país para separar clubes do mesmo país — 2013/14: O sufixo '(Venezuela)' é a regra para homônimos de países diferentes (o Valencia da Espanha); aqui os dois são de Valencia (Carabobo) e o nome engana quem procura o clube | SUGESTÃO: 'Fundación Valencia FC'; fonte: https
 
 ## 10. Arquivos e comandos
 

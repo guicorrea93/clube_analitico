@@ -773,15 +773,15 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1977-78-0129,1977/78,Quartas de final,,,,,Palestino,Deportes Ovalle,2,1,,,,,,,RSSSF,rsssf:chile78:835,,
 1977-78-0130,1977/78,Quartas de final,,,,,Deportes Ovalle,Palestino,3,3,,,,,,,RSSSF,rsssf:chile78:836,,
 1977-78-0131,1977/78,Quartas de final,,,,,Ñublense,Deportes Concepción,2,0,,,,,,,RSSSF,rsssf:chile78:838,,
-1977-78-0132,1977/78,Quartas de final,,,,,Deportes Concepción,Ñublense,4,0,,,,,,,RSSSF,rsssf:chile78:839,,(aet)
+1977-78-0132,1977/78,Quartas de final,,,,,Deportes Concepción,Ñublense,4,0,,,,,,,RSSSF,rsssf:chile78:839,,com prorrogação
 1977-78-0133,1977/78,Quartas de final,,,,,Colo Colo,Universidad de Chile,0,0,,,,,,,RSSSF,rsssf:chile78:841,,
 1977-78-0134,1977/78,Quartas de final,,,,,Universidad de Chile,Colo Colo,1,3,,,,,,,RSSSF,rsssf:chile78:842,,
 1977-78-0135,1977/78,Quartas de final,,,,,Everton de Viña del Mar,Unión Española,1,0,,,,,,,RSSSF,rsssf:chile78:844,,
-1977-78-0136,1977/78,Quartas de final,,,,,Unión Española,Everton de Viña del Mar,3,1,,,,,,,RSSSF,rsssf:chile78:845,,(aet)
+1977-78-0136,1977/78,Quartas de final,,,,,Unión Española,Everton de Viña del Mar,3,1,,,,,,,RSSSF,rsssf:chile78:845,,com prorrogação
 1977-78-0137,1977/78,Semifinal,,,,,Palestino,Colo Colo,1,0,,,,,,,RSSSF,rsssf:chile78:849,,
 1977-78-0138,1977/78,Semifinal,,,,,Colo Colo,Palestino,1,4,,,,,,,RSSSF,rsssf:chile78:850,,
 1977-78-0139,1977/78,Semifinal,,,,,Deportes Concepción,Unión Española,2,2,,,,,,,RSSSF,rsssf:chile78:852,,
-1977-78-0140,1977/78,Semifinal,,,,,Unión Española,Deportes Concepción,2,1,,,,,,,RSSSF,rsssf:chile78:853,,(aet)
+1977-78-0140,1977/78,Semifinal,,,,,Unión Española,Deportes Concepción,2,1,,,,,,,RSSSF,rsssf:chile78:853,,com prorrogação
 1977-78-0141,1977/78,Final,,,,,Palestino,Unión Española,3,3,,,,,,,RSSSF,rsssf:chile78:857,,
 1977-78-0142,1977/78,Final,,,,,Unión Española,Palestino,0,1,,,,,,,RSSSF,rsssf:chile78:858,,
 1979-0001,1979,Fase de grupos,1,1,,,Palestino,Santiago Wanderers,1,0,,,,,,,RSSSF,rsssf:chile79:49,,
@@ -853,12 +853,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1979-0067,1979,Quartas de final,,,,,Cobreloa,Palestino,3,1,,,,,,,RSSSF,rsssf:chile79:191,,
 1979-0068,1979,Quartas de final,,,,,Palestino,Cobreloa,0,2,,,,,,,RSSSF,rsssf:chile79:192,,
 1979-0069,1979,Quartas de final,,,,,Colo Colo,Deportes Concepción,2,1,,,,,,,RSSSF,rsssf:chile79:194,,
-1979-0070,1979,Quartas de final,,,,,Deportes Concepción,Colo Colo,2,0,,,,,,,RSSSF,rsssf:chile79:195,,(Colo Colo 1-0 in extra time)
+1979-0070,1979,Quartas de final,,,,,Deportes Concepción,Colo Colo,2,0,,,,,,,RSSSF,rsssf:chile79:195,,(Colo Colo 1-0 in extra time); com prorrogação
 1979-0071,1979,Quartas de final,,,,,Unión Española,Universidad Católica,1,1,,,,,,,RSSSF,rsssf:chile79:197,,
 1979-0072,1979,Quartas de final,,,,,Universidad Católica,Unión Española,0,2,,,,,,,RSSSF,rsssf:chile79:198,,
 1979-0073,1979,Quartas de final,,,,,Universidad de Chile,Naval de Talcahuano,0,0,,,,,,,RSSSF,rsssf:chile79:200,,
 1979-0074,1979,Quartas de final,,,,,Naval de Talcahuano,Universidad de Chile,1,4,,,,,,,RSSSF,rsssf:chile79:201,,
-1979-0075,1979,Semifinal,,,,,Cobreloa,Colo Colo,0,0,,,,,,,RSSSF,rsssf:chile79:204,,(Colo Colo 1-0 in extra time)
+1979-0075,1979,Semifinal,,,,,Cobreloa,Colo Colo,0,0,,,,,,,RSSSF,rsssf:chile79:204,,(Colo Colo 1-0 in extra time); com prorrogação
 1979-0076,1979,Semifinal,,,,,Universidad de Chile,Unión Española,2,1,,,,,,,RSSSF,rsssf:chile79:205,,
 1979-0077,1979,Final,,,,,Universidad de Chile,Colo Colo,2,1,,,,,,,RSSSF,rsssf:chile79:208,,
 1980-0001,1980,Fase de grupos,1,1,,,Cobreloa,Deportes Iquique,5,1,,,,,,,RSSSF,rsssf:chile80:52,,
@@ -2450,18 +2450,18 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0048,2000,Fase de grupos,4,6,2000-04-02,,Universidad de Chile,Unión Española,3,1,,,,,,,RSSSF,rsssf:chile00:158,,"10000, Aros"
 2000-0049,2000,Semifinal,,,2000-05-03,,Universidad de Chile,Colo Colo,3,1,,,,,,,RSSSF,rsssf:chile00:196,,
 2000-0050,2000,Semifinal,,,2000-05-04,,Santiago Morning,Cobreloa,4,0,,,,,,,RSSSF,rsssf:chile00:201,,
-2000-0051,2000,Final,,,2000-05-11,,Universidad de Chile,Santiago Morning,2,1,,,,,,,RSSSF,rsssf:chile00:208,,aet
+2000-0051,2000,Final,,,2000-05-11,,Universidad de Chile,Santiago Morning,2,1,,,,,,,RSSSF,rsssf:chile00:208,,com prorrogação (1-1 no tempo normal)
 2008-09-0001,2008/09,Fase preliminar,,,2008-07-05,,Selección de Punta Arenas,Magallanes,1,2,,,,,,,RSSSF,rsssf:chilecup08:20,,
 2008-09-0002,2008/09,Fase preliminar,,,2008-07-09,,Unión Bellavista,Deportivo Ormazábal,4,4,,,,,,,RSSSF,rsssf:chilecup08:22,,
 2008-09-0003,2008/09,Fase preliminar,,,2008-07-09,,Deportes Tocopilla,Municipal Mejillones,2,1,,,,,,,RSSSF,rsssf:chilecup08:23,,
-2008-09-0004,2008/09,Fase preliminar,,,2008-07-09,,Ferroviarios,Deportes Ovalle,3,3,,,,,,,RSSSF,rsssf:chilecup08:24,,in Salamanca
+2008-09-0004,2008/09,Fase preliminar,,,2008-07-09,,Ferroviarios,Deportes Ovalle,3,3,,,,,Salamanca,,RSSSF,rsssf:chilecup08:24,,
 2008-09-0005,2008/09,Fase preliminar,,,2008-07-09,,AGC Provincial,Unión Quilpué,1,2,,,,,,,RSSSF,rsssf:chilecup08:25,,
 2008-09-0006,2008/09,Fase preliminar,,,2008-07-09,,Deportes Barnechea,Provincial Talagante,1,3,,,,,,,RSSSF,rsssf:chilecup08:26,,
 2008-09-0007,2008/09,Fase preliminar,,,2008-07-09,,Trasandino,Deportes Linares,0,1,,,,,,,RSSSF,rsssf:chilecup08:27,,
 2008-09-0008,2008/09,Fase preliminar,,,2008-07-09,,Deportes Santa Cruz,Colchagua,3,0,,,,,,,RSSSF,rsssf:chilecup08:28,,
 2008-09-0009,2008/09,Fase preliminar,,,2008-07-09,,Malleco Unido,Iberia,1,1,,,,,,,RSSSF,rsssf:chilecup08:29,,
 2008-09-0010,2008/09,Fase preliminar,,,2008-07-09,,Naval de Talcahuano,Deportes Valdivia,0,2,,,,,,,RSSSF,rsssf:chilecup08:30,,
-2008-09-0011,2008/09,Fase preliminar,,,2008-07-09,,Unión Temuco,Deportes Temuco,3,0,,,,,,,RSSSF,rsssf:chilecup08:31,,in Lautaro
+2008-09-0011,2008/09,Fase preliminar,,,2008-07-09,,Unión Temuco,Deportes Temuco,3,0,,,,,Lautaro,,RSSSF,rsssf:chilecup08:31,,
 2008-09-0012,2008/09,Fase preliminar,,,2008-07-16,,Magallanes,Selección de Punta Arenas,5,1,,,,,,,RSSSF,rsssf:chilecup08:37,,
 2008-09-0013,2008/09,Fase preliminar,,,2008-07-16,,Deportivo Ormazábal,Unión Bellavista,6,2,,,,,,,RSSSF,rsssf:chilecup08:38,,
 2008-09-0014,2008/09,Fase preliminar,,,2008-07-16,,Municipal Mejillones,Deportes Tocopilla,2,1,4,5,,,,,RSSSF,rsssf:chilecup08:39,,
@@ -2472,11 +2472,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-09-0019,2008/09,Fase preliminar,,,2008-07-16,,Colchagua,Deportes Santa Cruz,4,1,,,,,,,RSSSF,rsssf:chilecup08:44,,
 2008-09-0020,2008/09,Fase preliminar,,,2008-07-16,,Iberia,Malleco Unido,0,2,,,,,,,RSSSF,rsssf:chilecup08:45,,
 2008-09-0021,2008/09,Fase preliminar,,,2008-07-16,,Deportes Valdivia,Naval de Talcahuano,0,0,,,,,,,RSSSF,rsssf:chilecup08:46,,
-2008-09-0022,2008/09,Fase preliminar,,,2008-07-16,,Deportes Temuco,Unión Temuco,2,2,,,,,,,RSSSF,rsssf:chilecup08:47,,in Lautaro
+2008-09-0022,2008/09,Fase preliminar,,,2008-07-16,,Deportes Temuco,Unión Temuco,2,2,,,,,Lautaro,,RSSSF,rsssf:chilecup08:47,,
 2008-09-0023,2008/09,Fase preliminar,,,2008-07-20,,Selección de Puerto Aysén,Selección de Coyhaique,4,1,,,,,,,RSSSF,rsssf:chilecup08:33,,
 2008-09-0024,2008/09,Fase preliminar,,,2008-07-27,,Selección de Coyhaique,Selección de Puerto Aysén,4,2,,,,,,,RSSSF,rsssf:chilecup08:49,,
 2008-09-0025,2008/09,Primeira fase,,,2008-08-13,,Malleco Unido,Lota Schwager,1,1,2,4,,,,,RSSSF,rsssf:chilecup08:53,,
-2008-09-0026,2008/09,Primeira fase,,,2008-08-13,,Unión Temuco,Fernández Vial,2,4,,,,,,,RSSSF,rsssf:chilecup08:55,,in Lautaro
+2008-09-0026,2008/09,Primeira fase,,,2008-08-13,,Unión Temuco,Fernández Vial,2,4,,,,,Lautaro,,RSSSF,rsssf:chilecup08:55,,
 2008-09-0027,2008/09,Primeira fase,,,2008-08-26,,Deportivo Ormazábal,San Marcos de Arica,2,1,,,,,,,RSSSF,rsssf:chilecup08:59,,
 2008-09-0028,2008/09,Primeira fase,,,2008-08-27,,Deportes Tocopilla,Deportes Iquique,1,1,8,7,,,,,RSSSF,rsssf:chilecup08:62,,
 2008-09-0029,2008/09,Primeira fase,,,2008-08-27,,Unión Quilpué,San Luis de Quillota,0,2,,,,,,,RSSSF,rsssf:chilecup08:64,,
@@ -2506,7 +2506,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-09-0053,2008/09,Terceira fase,,,2008-10-16,,Unión Española,Santiago Morning,4,3,,,,,,,RSSSF,rsssf:chilecup08:136,,
 2008-09-0054,2008/09,Terceira fase,,,2008-10-23,,Santiago Wanderers,Audax Italiano,2,2,4,3,,,,,RSSSF,rsssf:chilecup08:140,,
 2008-09-0055,2008/09,Terceira fase,,,2008-10-28,,Deportes Melipilla,Rangers de Talca,2,1,,,,,,,RSSSF,rsssf:chilecup08:144,,
-2008-09-0056,2008/09,Terceira fase,,,2008-10-28,,Huachipato,O'Higgins,2,1,,,,,,,RSSSF,rsssf:chilecup08:146,,in Concepción
+2008-09-0056,2008/09,Terceira fase,,,2008-10-28,,Huachipato,O'Higgins,2,1,,,,,Concepción,,RSSSF,rsssf:chilecup08:146,,
 2008-09-0057,2008/09,Terceira fase,,,2008-10-29,,Cobreloa,Deportes Antofagasta,0,0,5,4,,,,,RSSSF,rsssf:chilecup08:149,,
 2008-09-0058,2008/09,Terceira fase,,,2008-10-29,,Deportes Ovalle,Cobresal,1,1,4,3,,,,,RSSSF,rsssf:chilecup08:150,,
 2008-09-0059,2008/09,Terceira fase,,,2008-10-29,,Provincial Osorno,Universidad de Concepción,1,1,1,4,,,,,RSSSF,rsssf:chilecup08:152,,
@@ -2597,7 +2597,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-0077,2009,Quarta fase,,,2009-08-13,,Fernández Vial,Lota Schwager,1,2,,,,,,,RSSSF,rsssf:chile09:1337,,
 2009-0078,2009,Quarta fase,,,2009-08-13,,Atlético Balmaceda,Deportes Copiapó,0,0,1,3,,,,,RSSSF,rsssf:chile09:1339,,
 2009-0079,2009,Quarta fase,,,2009-08-19,,Colchagua,Unión La Calera,1,1,4,5,,,,,RSSSF,rsssf:chile09:1341,"Guillermo Núñez 62; Joel Estay 90]                              closed doors, 4-5pen",
-2009-0080,2009,Quarta fase,,,2009-08-19,,Luchador de Coñaripe,Deportes Puerto Montt,1,2,,,,,,,RSSSF,rsssf:chile09:1343,,in Villarrica
+2009-0080,2009,Quarta fase,,,2009-08-19,,Luchador de Coñaripe,Deportes Puerto Montt,1,2,,,,,Villarrica,,RSSSF,rsssf:chile09:1343,,
 2009-0081,2009,Quarta fase,,,2009-08-19,,Lord Cochrane de Concepción,San Luis de Quillota,0,0,3,5,,,,,RSSSF,rsssf:chile09:1345,,
 2009-0082,2009,Quarta fase,,,2009-08-19,,Municipal La Pintana,San Marcos de Arica,1,2,,,,,,,RSSSF,rsssf:chile09:1346,,
 2009-0083,2009,Quarta fase,,,2009-08-19,,Provincial Talagante,Deportes Antofagasta,1,1,4,5,,,,,RSSSF,rsssf:chile09:1348,,
@@ -2606,15 +2606,15 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-0086,2009,Quinta fase,,,2009-08-26,,San Marcos de Arica,Deportes Iquique,2,2,5,6,,,,,RSSSF,rsssf:chile09:1358,,
 2009-0087,2009,Quinta fase,,,2009-08-26,,Deportes Antofagasta,Cobreloa,2,1,,,,,,,RSSSF,rsssf:chile09:1360,,
 2009-0088,2009,Quinta fase,,,2009-08-26,,San Luis de Quillota,Universidad de Chile,2,2,5,3,,,,,RSSSF,rsssf:chile09:1362,,
-2009-0089,2009,Quinta fase,,,2009-09-02,,Deportes Copiapó,Cobresal,0,4,,,,,,,RSSSF,rsssf:chile09:1366,,in Chañaral
+2009-0089,2009,Quinta fase,,,2009-09-02,,Deportes Copiapó,Cobresal,0,4,,,,,Chañaral,,RSSSF,rsssf:chile09:1366,,
 2009-0090,2009,Quinta fase,,,2009-09-02,,Coquimbo Unido,Deportes La Serena,1,1,4,3,,,,,RSSSF,rsssf:chile09:1368,,
 2009-0091,2009,Quinta fase,,,2009-09-02,,Deportes Melipilla,Rangers de Talca,2,0,,,,,,,RSSSF,rsssf:chile09:1370,,
 2009-0092,2009,Quinta fase,,,2009-09-02,,Audax Italiano,Santiago Morning,2,3,,,,,,,RSSSF,rsssf:chile09:1372,,
 2009-0093,2009,Quinta fase,,,2009-09-02,,Palestino,Curicó Unido,0,1,,,,,,,RSSSF,rsssf:chile09:1374,,
 2009-0094,2009,Quinta fase,,,2009-09-02,,Unión La Calera,Unión Española,2,5,,,,,,,RSSSF,rsssf:chile09:1376,,
-2009-0095,2009,Quinta fase,,,2009-09-02,,Unión Temuco,Universidad Católica,2,0,,,,,,,RSSSF,rsssf:chile09:1379,,in Temuco
+2009-0095,2009,Quinta fase,,,2009-09-02,,Unión Temuco,Universidad Católica,2,0,,,,,Temuco,,RSSSF,rsssf:chile09:1379,,
 2009-0096,2009,Quinta fase,,,2009-09-02,,Lota Schwager,Huachipato,2,1,,,,,,,RSSSF,rsssf:chile09:1381,,
-2009-0097,2009,Quinta fase,,,2009-09-15,,Deportes Puerto Montt,Universidad de Concepción,0,3,,,,,,,RSSSF,rsssf:chile09:1384,,in Osorno
+2009-0097,2009,Quinta fase,,,2009-09-15,,Deportes Puerto Montt,Universidad de Concepción,0,3,,,,,Osorno,,RSSSF,rsssf:chile09:1384,,
 2009-0098,2009,Quinta fase,,,2009-09-16,,Santiago Wanderers,Everton de Viña del Mar,0,0,5,4,,,,,RSSSF,rsssf:chile09:1387,,
 2009-0099,2009,Quinta fase,,,2009-09-16,,Deportes Temuco,Colo Colo,0,4,,,,,,,RSSSF,rsssf:chile09:1388,,
 2009-0100,2009,Quinta fase,,,2009-09-16,,Provincial Osorno,Ñublense,2,1,,,,,,,RSSSF,rsssf:chile09:1390,,
@@ -2623,7 +2623,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-0103,2009,Oitavas de final,,,2009-10-06,,Coquimbo Unido,Cobresal,1,0,,,,,,,RSSSF,rsssf:chile09:1399,,
 2009-0104,2009,Oitavas de final,,,2009-10-07,,Deportes Antofagasta,Deportes Iquique,0,1,,,,,,,RSSSF,rsssf:chile09:1402,,
 2009-0105,2009,Oitavas de final,,,2009-10-07,,Deportes Melipilla,Curicó Unido,2,4,,,,,,,RSSSF,rsssf:chile09:1404,,
-2009-0106,2009,Oitavas de final,,,2009-10-07,,Lota Schwager,Colo Colo,0,1,,,,,,,RSSSF,rsssf:chile09:1407,,in Concepción
+2009-0106,2009,Oitavas de final,,,2009-10-07,,Lota Schwager,Colo Colo,0,1,,,,,Concepción,,RSSSF,rsssf:chile09:1407,,
 2009-0107,2009,Oitavas de final,,,2009-10-07,,Unión Temuco,Provincial Osorno,2,2,5,4,,,,,RSSSF,rsssf:chile09:1409,,
 2009-0108,2009,Oitavas de final,,,2009-10-13,,Unión San Felipe,Unión Española,1,0,,,,,,,RSSSF,rsssf:chile09:1413,,
 2009-0109,2009,Quartas de final,,,2009-10-21,,Unión San Felipe,Colo Colo,1,1,6,5,,,,,RSSSF,rsssf:chile09:1418,,
@@ -2646,7 +2646,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-0011,2010,Primeira fase preliminar,,,2010-04-03,,Peñalolén,Deportes Cerro Navia,1,0,,,,,,,RSSSF,rsssf:chile2010:1057,,
 2010-0012,2010,Primeira fase preliminar,,,2010-04-03,,Municipal Hijuelas,Real León,3,0,,,,,,,RSSSF,rsssf:chile2010:1058,,
 2010-0013,2010,Primeira fase preliminar,,,2010-04-03,,Lautaro de Buin,Deportes Rengo,2,1,,,,,,,RSSSF,rsssf:chile2010:1059,,
-2010-0014,2010,Primeira fase preliminar,,,2010-04-03,,Deportes Valdivia,Unión Santa María,3,3,,,,,,,RSSSF,rsssf:chile2010:1060,,in Santa Barbara
+2010-0014,2010,Primeira fase preliminar,,,2010-04-03,,Deportes Valdivia,Unión Santa María,3,3,,,,,Santa Barbara,,RSSSF,rsssf:chile2010:1060,,
 2010-0015,2010,Primeira fase preliminar,,,2010-04-03,,General Velásquez,Academia Samuel Reyes,0,3,,,,,,,RSSSF,rsssf:chile2010:1064,,
 2010-0016,2010,Primeira fase preliminar,,,2010-04-04,,Academia Quilpué,Pudahuel Barrancas,2,4,,,,,,,RSSSF,rsssf:chile2010:1062,,
 2010-0017,2010,Primeira fase preliminar,,,2010-04-04,,Ferroviarios,Juventud Puente Alto,2,3,,,,,,,RSSSF,rsssf:chile2010:1066,,
@@ -2656,48 +2656,48 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-0021,2010,Segunda fase preliminar,,,2010-04-10,,Juventud Puente Alto,Provincial Talagante,2,1,,,,,,,RSSSF,rsssf:chile2010:1077,,
 2010-0022,2010,Segunda fase preliminar,,,2010-04-11,,Academia Samuel Reyes,Deportes Rengo,1,4,,,,,,,RSSSF,rsssf:chile2010:1079,,
 2010-0023,2010,Segunda fase preliminar,,,2010-04-17,,Peñalolén,Pudahuel Barrancas,1,4,,,,,,,RSSSF,rsssf:chile2010:1073,,
-2010-0024,2010,Segunda fase preliminar,,,2010-04-17,,Jugendland,Unión Santa María,2,1,,,,,,,RSSSF,rsssf:chile2010:1074,,in Santa Barbara
+2010-0024,2010,Segunda fase preliminar,,,2010-04-17,,Jugendland,Unión Santa María,2,1,,,,,Santa Barbara,,RSSSF,rsssf:chile2010:1074,,
 2010-0025,2010,Segunda fase preliminar,,,2010-04-17,,Municipal Hijuelas,Enfoque,1,1,,,,,,,RSSSF,rsssf:chile2010:1075,,
 2010-0026,2010,Segunda fase preliminar,,,2010-04-18,,Provincial Talagante,Juventud Puente Alto,2,1,5,4,,,,,RSSSF,rsssf:chile2010:1077,,
 2010-0027,2010,Segunda fase preliminar,,,2010-04-18,,Deportes Rengo,Academia Samuel Reyes,5,4,,,,,,,RSSSF,rsssf:chile2010:1079,,
 2010-0028,2010,Primeira fase,,,2010-05-13,,Selección de San Pedro de Atacama,Universidad Católica,0,4,,,,,,,RSSSF,rsssf:chile2010:1090,,
-2010-0029,2010,Primeira fase,,,2010-05-13,,Curicó Unido,Colo Colo,4,2,,,,,,,RSSSF,rsssf:chile2010:1092,,in Santiago
+2010-0029,2010,Primeira fase,,,2010-05-13,,Curicó Unido,Colo Colo,4,2,,,,,Santiago,,RSSSF,rsssf:chile2010:1092,,
 2010-0030,2010,Primeira fase,,,2010-05-14,,General Velásquez de Puchuncaví,Municipal La Pintana,3,1,,,,,,,RSSSF,rsssf:chile2010:1096,,
 2010-0031,2010,Primeira fase,,,2010-05-15,,Colchagua,O'Higgins,0,2,,,,,,,RSSSF,rsssf:chile2010:1098,,
 2010-0032,2010,Primeira fase,,,2010-05-15,,Deportes Temuco,Unión Temuco,2,0,,,,,,,RSSSF,rsssf:chile2010:1100,,
 2010-0033,2010,Primeira fase,,,2010-05-15,,Deportes Tocopilla,Deportes Iquique,2,4,,,,,,,RSSSF,rsssf:chile2010:1102,,
 2010-0034,2010,Primeira fase,,,2010-05-15,,Municipal Mejillones,Deportes Antofagasta,0,1,,,,,,,RSSSF,rsssf:chile2010:1105,,
-2010-0035,2010,Primeira fase,,,2010-05-15,,San Antonio Unido,Palestino,1,2,,,,,,,RSSSF,rsssf:chile2010:1107,,in El Quisco
+2010-0035,2010,Primeira fase,,,2010-05-15,,San Antonio Unido,Palestino,1,2,,,,,El Quisco,,RSSSF,rsssf:chile2010:1107,,
 2010-0036,2010,Primeira fase,,,2010-05-15,,Municipal Hijuelas,Unión La Calera,0,2,,,,,,,RSSSF,rsssf:chile2010:1109,,
 2010-0037,2010,Primeira fase,,,2010-05-15,,Provincial Talagante,Santiago Morning,1,3,,,,,,,RSSSF,rsssf:chile2010:1111,,
 2010-0038,2010,Primeira fase,,,2010-05-15,,Selección de Vallenar,Deportes La Serena,0,12,,,,,,,RSSSF,rsssf:chile2010:1114,,
 2010-0039,2010,Primeira fase,,,2010-05-15,,Municipal Pozo Almonte,San Marcos de Arica,1,2,,,,,,,RSSSF,rsssf:chile2010:1117,,
-2010-0040,2010,Primeira fase,,,2010-05-15,,Lota Schwager,Universidad de Chile,1,2,,,,,,,RSSSF,rsssf:chile2010:1119,,in Talcahuano
+2010-0040,2010,Primeira fase,,,2010-05-15,,Lota Schwager,Universidad de Chile,1,2,,,,,Talcahuano,,RSSSF,rsssf:chile2010:1119,,
 2010-0041,2010,Primeira fase,,,2010-05-16,,Juventud Varsovia,Audax Italiano,0,5,,,,,,,RSSSF,rsssf:chile2010:1122,,at Palestino
 2010-0042,2010,Primeira fase,,,2010-05-16,,Deportivo Paniahue,Rangers de Talca,0,2,,,,,,,RSSSF,rsssf:chile2010:1125,,
-2010-0043,2010,Primeira fase,,,2010-05-16,,Deportes Ovalle,Coquimbo Unido,1,6,,,,,,,RSSSF,rsssf:chile2010:1127,,in La Serena
-2010-0044,2010,Primeira fase,,,2010-05-16,,Deportes Copiapó,Cobresal,1,3,,,,,,,RSSSF,rsssf:chile2010:1130,,in Vallenar
+2010-0043,2010,Primeira fase,,,2010-05-16,,Deportes Ovalle,Coquimbo Unido,1,6,,,,,La Serena,,RSSSF,rsssf:chile2010:1127,,
+2010-0044,2010,Primeira fase,,,2010-05-16,,Deportes Copiapó,Cobresal,1,3,,,,,Vallenar,,RSSSF,rsssf:chile2010:1130,,
 2010-0045,2010,Primeira fase,,,2010-05-16,,Trasandino,Unión San Felipe,1,3,,,,,,,RSSSF,rsssf:chile2010:1132,,
 2010-0046,2010,Primeira fase,,,2010-05-16,,Magallanes,San Luis de Quillota,0,1,,,,,,,RSSSF,rsssf:chile2010:1134,,
 2010-0047,2010,Primeira fase,,,2010-05-16,,Deportes Melipilla,Everton de Viña del Mar,1,1,,,,,,,RSSSF,rsssf:chile2010:1136,,
-2010-0048,2010,Primeira fase,,,2010-05-16,,Deportes Barnechea,Santiago Wanderers,2,1,,,,,,,RSSSF,rsssf:chile2010:1138,,at La Pintana Stadium
+2010-0048,2010,Primeira fase,,,2010-05-16,,Deportes Barnechea,Santiago Wanderers,2,1,,,,La Pintana Stadium,,,RSSSF,rsssf:chile2010:1138,,
 2010-0049,2010,Primeira fase,,,2010-05-16,,Deportes Quilicura,Unión Española,0,4,,,,,,,RSSSF,rsssf:chile2010:1140,,
 2010-0050,2010,Primeira fase,,,2010-05-16,,Deportes Rengo,Cobreloa,1,8,,,,,,,RSSSF,rsssf:chile2010:1142,,
 2010-0051,2010,Primeira fase,,,2010-05-16,,Unión Wanderers,Ñublense,0,4,,,,,,,RSSSF,rsssf:chile2010:1146,,
-2010-0052,2010,Primeira fase,,,2010-05-16,,Iberia,Universidad de Concepción,0,3,,,,,,,RSSSF,rsssf:chile2010:1148,,in Santa Bárbara
-2010-0053,2010,Primeira fase,,,2010-05-16,,Luchador de Coñaripe,Huachipato,1,6,,,,,,,RSSSF,rsssf:chile2010:1150,,in Villarrica
+2010-0052,2010,Primeira fase,,,2010-05-16,,Iberia,Universidad de Concepción,0,3,,,,,Santa Bárbara,,RSSSF,rsssf:chile2010:1148,,
+2010-0053,2010,Primeira fase,,,2010-05-16,,Luchador de Coñaripe,Huachipato,1,6,,,,,Villarrica,,RSSSF,rsssf:chile2010:1150,,
 2010-0054,2010,Primeira fase,,,2010-05-16,,Fernández Vial,Deportes Concepción,0,3,,,,,,,RSSSF,rsssf:chile2010:1153,,
-2010-0055,2010,Primeira fase,,,2010-05-16,,Lord Cochrane de Concepción,Naval de Talcahuano,1,2,,,,,,,RSSSF,rsssf:chile2010:1155,,in Yumbel
+2010-0055,2010,Primeira fase,,,2010-05-16,,Lord Cochrane de Concepción,Naval de Talcahuano,1,2,,,,,Yumbel,,RSSSF,rsssf:chile2010:1155,,
 2010-0056,2010,Primeira fase,,,2010-05-16,,Oscar Bonilla,Deportes Linares,0,1,,,,,,,RSSSF,rsssf:chile2010:1157,,
 2010-0057,2010,Primeira fase,,,2010-05-16,,Lord Cochrane de Aysén,Provincial Osorno,0,6,,,,,,,RSSSF,rsssf:chile2010:1159,,
 2010-0058,2010,Primeira fase,,,2010-05-16,,Arturo Prat de Punta Arenas,Deportes Puerto Montt,0,5,,,,,,,RSSSF,rsssf:chile2010:1162,,
-2010-0059,2010,Primeira fase,,,2010-05-19,,Jugendland,Pudahuel Barrancas,1,1,,,,,,,RSSSF,rsssf:chile2010:1165,,in Talagante
+2010-0059,2010,Primeira fase,,,2010-05-19,,Jugendland,Pudahuel Barrancas,1,1,,,,,Talagante,,RSSSF,rsssf:chile2010:1165,,
 2010-0060,2010,Primeira fase,,,2010-05-19,,Deportes Iquique,Deportes Tocopilla,6,1,,,,,,,RSSSF,rsssf:chile2010:1170,,
 2010-0061,2010,Primeira fase,,,2010-05-20,,Cobresal,Deportes Copiapó,2,1,,,,,,,RSSSF,rsssf:chile2010:1174,"Román Cuello 9, Jean Paul Pineda 16, Miguel Ramírez 61",
 2010-0062,2010,Primeira fase,,,2010-05-20,,Coquimbo Unido,Deportes Ovalle,4,1,,,,,,,RSSSF,rsssf:chile2010:1176,,
 2010-0063,2010,Primeira fase,,,2010-05-20,,Colo Colo,Curicó Unido,5,0,3,4,,,,,RSSSF,rsssf:chile2010:1178,,
 2010-0064,2010,Primeira fase,,,2010-05-20,,O'Higgins,Colchagua,3,2,,,,,,,RSSSF,rsssf:chile2010:1181,,
-2010-0065,2010,Primeira fase,,,2010-05-21,,Santiago Morning,Provincial Talagante,5,3,,,,,,,RSSSF,rsssf:chile2010:1185,"Leonardo Espinoza 17, Michael Ríos 45, 65, Pablo Calandria 73, Miguel Hernández 90; Enzo Aguilera 45, Pedro Espinoza 75, Juan Johns 90+1]        [in Melipilla",in Melipilla
+2010-0065,2010,Primeira fase,,,2010-05-21,,Santiago Morning,Provincial Talagante,5,3,,,,,Melipilla,,RSSSF,rsssf:chile2010:1185,"Leonardo Espinoza 17, Michael Ríos 45, 65, Pablo Calandria 73, Miguel Hernández 90; Enzo Aguilera 45, Pedro Espinoza 75, Juan Johns 90+1]        [in Melipilla",
 2010-0066,2010,Primeira fase,,,2010-05-21,,Palestino,San Antonio Unido,6,0,,,,,,,RSSSF,rsssf:chile2010:1189,,
 2010-0067,2010,Primeira fase,,,2010-05-21,,Huachipato,Luchador de Coñaripe,12,1,,,,,,,RSSSF,rsssf:chile2010:1192,,
 2010-0068,2010,Primeira fase,,,2010-05-21,,Deportes Concepción,Fernández Vial,4,2,,,,,,,RSSSF,rsssf:chile2010:1196,,
@@ -2706,13 +2706,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-0071,2010,Primeira fase,,,2010-05-21,,Deportes Linares,Oscar Bonilla,2,0,,,,,,,RSSSF,rsssf:chile2010:1204,,
 2010-0072,2010,Primeira fase,,,2010-05-22,,Municipal La Pintana,General Velásquez de Puchuncaví,1,0,4,5,,,,,RSSSF,rsssf:chile2010:1207,,
 2010-0073,2010,Primeira fase,,,2010-05-22,,Pudahuel Barrancas,Jugendland,2,2,4,2,,,,,RSSSF,rsssf:chile2010:1208,,
-2010-0074,2010,Primeira fase,,,2010-05-22,,San Luis de Quillota,Magallanes,3,1,,,,,,,RSSSF,rsssf:chile2010:1209,,in Limache
+2010-0074,2010,Primeira fase,,,2010-05-22,,San Luis de Quillota,Magallanes,3,1,,,,,Limache,,RSSSF,rsssf:chile2010:1209,,
 2010-0075,2010,Primeira fase,,,2010-05-22,,Everton de Viña del Mar,Deportes Melipilla,5,1,,,,,,,RSSSF,rsssf:chile2010:1211,,
 2010-0076,2010,Primeira fase,,,2010-05-22,,Unión Española,Deportes Quilicura,4,0,,,,,,,RSSSF,rsssf:chile2010:1214,,
 2010-0077,2010,Primeira fase,,,2010-05-22,,Universidad Católica,Selección de San Pedro de Atacama,10,0,,,,,,,RSSSF,rsssf:chile2010:1217,,
 2010-0078,2010,Primeira fase,,,2010-05-22,,Cobreloa,Deportes Rengo,4,1,,,,,,,RSSSF,rsssf:chile2010:1221,,
-2010-0079,2010,Primeira fase,,,2010-05-22,,Universidad de Concepción,Iberia,4,1,,,,,,,RSSSF,rsssf:chile2010:1224,,in Yumbel
-2010-0080,2010,Primeira fase,,,2010-05-22,,Provincial Osorno,Lord Cochrane de Aysén,8,0,,,,,,,RSSSF,rsssf:chile2010:1227,,in Rio Bueno
+2010-0079,2010,Primeira fase,,,2010-05-22,,Universidad de Concepción,Iberia,4,1,,,,,Yumbel,,RSSSF,rsssf:chile2010:1224,,
+2010-0080,2010,Primeira fase,,,2010-05-22,,Provincial Osorno,Lord Cochrane de Aysén,8,0,,,,,Rio Bueno,,RSSSF,rsssf:chile2010:1227,,
 2010-0081,2010,Primeira fase,,,2010-05-22,,Universidad de Chile,Lota Schwager,2,4,,,,,,,RSSSF,rsssf:chile2010:1230,,at Union Española
 2010-0082,2010,Primeira fase,,,2010-05-23,,San Marcos de Arica,Municipal Pozo Almonte,3,3,,,,,,,RSSSF,rsssf:chile2010:1234,,
 2010-0083,2010,Primeira fase,,,2010-05-23,,Deportes Antofagasta,Municipal Mejillones,2,0,,,,,,,RSSSF,rsssf:chile2010:1237,,
@@ -2720,15 +2720,15 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-0085,2010,Primeira fase,,,2010-05-23,,Unión San Felipe,Trasandino,1,1,,,,,,,RSSSF,rsssf:chile2010:1242,,
 2010-0086,2010,Primeira fase,,,2010-05-23,,Unión La Calera,Municipal Hijuelas,4,0,,,,,,,RSSSF,rsssf:chile2010:1244,,
 2010-0087,2010,Primeira fase,,,2010-05-23,,Santiago Wanderers,Deportes Barnechea,2,1,8,7,,,,,RSSSF,rsssf:chile2010:1246,,
-2010-0088,2010,Primeira fase,,,2010-05-23,,Audax Italiano,Juventud Varsovia,13,0,,,,,,,RSSSF,rsssf:chile2010:1248,,at La Pintana Stadium
+2010-0088,2010,Primeira fase,,,2010-05-23,,Audax Italiano,Juventud Varsovia,13,0,,,,La Pintana Stadium,,,RSSSF,rsssf:chile2010:1248,,
 2010-0089,2010,Primeira fase,,,2010-05-23,,Ñublense,Unión Wanderers,5,0,,,,,,,RSSSF,rsssf:chile2010:1252,,
 2010-0090,2010,Primeira fase,,,2010-05-23,,Deportes Puerto Montt,Arturo Prat de Punta Arenas,5,0,,,,,,,RSSSF,rsssf:chile2010:1255,,
-2010-0091,2010,Primeira fase,,,2010-05-23,,Rangers de Talca,Deportivo Paniahue,7,0,,,,,,,RSSSF,rsssf:chile2010:1258,,in Linares
+2010-0091,2010,Primeira fase,,,2010-05-23,,Rangers de Talca,Deportivo Paniahue,7,0,,,,,Linares,,RSSSF,rsssf:chile2010:1258,,
 2010-0092,2010,Segunda fase,,,2010-05-27,,Unión La Calera,Everton de Viña del Mar,1,1,,,,,,,RSSSF,rsssf:chile2010:1267,,
 2010-0093,2010,Segunda fase,,,2010-05-28,,Rangers de Talca,Curicó Unido,1,1,,,,,,,RSSSF,rsssf:chile2010:1270,,
 2010-0094,2010,Segunda fase,,,2010-05-29,,Coquimbo Unido,Deportes La Serena,2,1,,,,,,,RSSSF,rsssf:chile2010:1273,,
 2010-0095,2010,Segunda fase,,,2010-05-29,,Unión San Felipe,Santiago Wanderers,2,1,,,,,,,RSSSF,rsssf:chile2010:1275,,
-2010-0096,2010,Segunda fase,,,2010-05-29,,Audax Italiano,Cobresal,2,1,,,,,,,RSSSF,rsssf:chile2010:1277,Miguel Orellana 54; Sebastián Pinto 81; Jean Paul Pineda 66,at La Pintana Stadium
+2010-0096,2010,Segunda fase,,,2010-05-29,,Audax Italiano,Cobresal,2,1,,,,La Pintana Stadium,,,RSSSF,rsssf:chile2010:1277,Miguel Orellana 54; Sebastián Pinto 81; Jean Paul Pineda 66,
 2010-0097,2010,Segunda fase,,,2010-05-29,,Pudahuel Barrancas,Unión Española,5,8,,,,,,,RSSSF,rsssf:chile2010:1279,,
 2010-0098,2010,Segunda fase,,,2010-05-29,,Deportes Temuco,Universidad Católica,0,5,,,,,,,RSSSF,rsssf:chile2010:1284,,
 2010-0099,2010,Segunda fase,,,2010-05-29,,Lota Schwager,Huachipato,1,2,,,,,,,RSSSF,rsssf:chile2010:1287,,
@@ -2736,11 +2736,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-0101,2010,Segunda fase,,,2010-05-30,,San Marcos de Arica,Deportes Iquique,5,4,,,,,,,RSSSF,rsssf:chile2010:1292,,
 2010-0102,2010,Segunda fase,,,2010-05-30,,Deportes Antofagasta,Cobreloa,0,0,,,,,,,RSSSF,rsssf:chile2010:1295,,
 2010-0103,2010,Segunda fase,,,2010-05-30,,Deportes Linares,O'Higgins,1,0,,,,,,,RSSSF,rsssf:chile2010:1296,,
-2010-0104,2010,Segunda fase,,,2010-05-30,,Santiago Morning,Palestino,2,6,,,,,,,RSSSF,rsssf:chile2010:1298,,in Melipilla
+2010-0104,2010,Segunda fase,,,2010-05-30,,Santiago Morning,Palestino,2,6,,,,,Melipilla,,RSSSF,rsssf:chile2010:1298,,
 2010-0105,2010,Segunda fase,,,2010-05-30,,General Velásquez de Puchuncaví,San Luis de Quillota,1,2,,,,,,,RSSSF,rsssf:chile2010:1302,,
 2010-0106,2010,Segunda fase,,,2010-05-30,,Deportes Puerto Montt,Provincial Osorno,0,0,,,,,,,RSSSF,rsssf:chile2010:1304,,
 2010-0107,2010,Segunda fase,,,2010-06-01,,Deportes Concepción,Universidad de Concepción,1,0,,,,,,,RSSSF,rsssf:chile2010:1306,,
-2010-0108,2010,Segunda fase,,,2010-06-02,,San Luis de Quillota,General Velásquez de Puchuncaví,4,1,,,,,,,RSSSF,rsssf:chile2010:1311,,in Limache
+2010-0108,2010,Segunda fase,,,2010-06-02,,San Luis de Quillota,General Velásquez de Puchuncaví,4,1,,,,,Limache,,RSSSF,rsssf:chile2010:1311,,
 2010-0109,2010,Segunda fase,,,2010-06-03,,Universidad Católica,Deportes Temuco,5,3,,,,,,,RSSSF,rsssf:chile2010:1314,,
 2010-0110,2010,Segunda fase,,,2010-06-04,,Huachipato,Lota Schwager,2,2,,,,,,,RSSSF,rsssf:chile2010:1318,,
 2010-0111,2010,Segunda fase,,,2010-06-05,,Deportes Iquique,San Marcos de Arica,1,0,4,2,,,,,RSSSF,rsssf:chile2010:1321,,
@@ -2761,10 +2761,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-0126,2010,Oitavas de final,,,2010-09-04,,Deportes Linares,Ñublense,0,4,,,,,,,RSSSF,rsssf:chile2010:1360,,
 2010-0127,2010,Oitavas de final,,,2010-09-05,,Unión La Calera,Santiago Wanderers,1,0,,,,,,,RSSSF,rsssf:chile2010:1364,,
 2010-0128,2010,Oitavas de final,,,2010-09-05,,Deportes Puerto Montt,Universidad Católica,4,2,,,,,,,RSSSF,rsssf:chile2010:1366,,
-2010-0129,2010,Oitavas de final,,,2010-09-08,,Curicó Unido,Audax Italiano,1,0,,,,,,,RSSSF,rsssf:chile2010:1370,,in San Fernando
+2010-0129,2010,Oitavas de final,,,2010-09-08,,Curicó Unido,Audax Italiano,1,0,,,,,San Fernando,,RSSSF,rsssf:chile2010:1370,,
 2010-0130,2010,Oitavas de final,,,2010-09-08,,Deportes Iquique,Cobreloa,2,1,,,,,,,RSSSF,rsssf:chile2010:1372,,
 2010-0131,2010,Oitavas de final,,,2010-09-08,,Deportes Concepción,Huachipato,1,1,4,1,,,,,RSSSF,rsssf:chile2010:1374,,
-2010-0132,2010,Quartas de final,,,2010-10-07,,Curicó Unido,Palestino,0,2,,,,,,,RSSSF,rsssf:chile2010:1379,,in San Fernando
+2010-0132,2010,Quartas de final,,,2010-10-07,,Curicó Unido,Palestino,0,2,,,,,San Fernando,,RSSSF,rsssf:chile2010:1379,,
 2010-0133,2010,Quartas de final,,,2010-10-07,,Deportes Iquique,Ñublense,2,0,,,,,,,RSSSF,rsssf:chile2010:1381,,
 2010-0134,2010,Quartas de final,,,2010-10-07,,Deportes Concepción,Unión La Calera,3,1,,,,,,,RSSSF,rsssf:chile2010:1383,,
 2010-0135,2010,Quartas de final,,,2010-10-11,,Deportes Puerto Montt,Unión Española,2,1,,,,,,,RSSSF,rsssf:chile2010:1386,,
@@ -2777,7 +2777,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2011-0004,2011,Fase preliminar,,,2011-05-11,,Enfoque,Deportes Rengo,2,1,,,,,,,RSSSF,rsssf:chile2011:727,,
 2011-0005,2011,Fase preliminar,,,2011-05-11,,Academia Quilpué,Defensor de Casablanca,0,0,,,,,,,RSSSF,rsssf:chile2011:728,,
 2011-0006,2011,Fase preliminar,,,2011-05-11,,Ferroviarios,Deportes Cerro Navia,1,2,,,,,,,RSSSF,rsssf:chile2011:729,,
-2011-0007,2011,Fase preliminar,,,2011-05-11,,Jugendland,Lautaro de Buin,2,0,,,,,,,RSSSF,rsssf:chile2011:730,,in Pudahuel
+2011-0007,2011,Fase preliminar,,,2011-05-11,,Jugendland,Lautaro de Buin,2,0,,,,,Pudahuel,,RSSSF,rsssf:chile2011:730,,
 2011-0008,2011,Fase preliminar,,,2011-05-11,,Peñalolén,Luis Matte Larraín,1,1,,,,,,,RSSSF,rsssf:chile2011:731,,
 2011-0009,2011,Fase preliminar,,,2011-05-18,,Deportes Santa Cruz,General Velásquez,3,1,,,,,,,RSSSF,rsssf:chile2011:734,,
 2011-0010,2011,Fase preliminar,,,2011-05-18,,Deportivo Purranque,Deportes Valdivia,1,1,2,4,,,,,RSSSF,rsssf:chile2011:735,,
@@ -2793,7 +2793,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2011-0020,2011,Primeira fase preliminar,,,2011-05-18,,Deportes Ovalle,Trasandino,2,0,,,,,,,RSSSF,rsssf:chile2011:755,,
 2011-0021,2011,Primeira fase preliminar,,,2011-05-18,,Deportes Barnechea,Deportes Quilicura,1,0,,,,,,,RSSSF,rsssf:chile2011:756,,
 2011-0022,2011,Primeira fase preliminar,,,2011-05-18,,Iberia,Unión Santa María,0,1,,,,,,,RSSSF,rsssf:chile2011:757,,
-2011-0023,2011,Primeira fase preliminar,,,2011-05-18,,Fernández Vial,Deportes Temuco,1,1,,,,,,,RSSSF,rsssf:chile2011:758,,in San Pedro de la Paz
+2011-0023,2011,Primeira fase preliminar,,,2011-05-18,,Fernández Vial,Deportes Temuco,1,1,,,,,San Pedro de la Paz,,RSSSF,rsssf:chile2011:758,,
 2011-0024,2011,Primeira fase preliminar,,,2011-05-25,,Municipal La Pintana,Colchagua,4,4,,,,,,,RSSSF,rsssf:chile2011:760,,
 2011-0025,2011,Primeira fase preliminar,,,2011-05-25,,Unión Wanderers,Provincial Osorno,2,0,,,,,,,RSSSF,rsssf:chile2011:761,,
 2011-0026,2011,Primeira fase preliminar,,,2011-05-25,,Deportes Valdivia,Deportes Linares,1,2,,,,,,,RSSSF,rsssf:chile2011:762,,
@@ -2818,60 +2818,60 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2011-0045,2011,Segunda fase preliminar,,,2011-06-08,,Juventud Hospital,Deportes Copiapó,0,1,,,,,,,RSSSF,rsssf:chile2011:798,,
 2011-0046,2011,Segunda fase preliminar,,,2011-06-08,,Deportes Ovalle,Coquimbo Unido,0,3,,,,,,,RSSSF,rsssf:chile2011:800,,
 2011-0047,2011,Segunda fase preliminar,,,2011-06-08,,Atlético Balmaceda,San Luis de Quillota,0,3,,,,,,,RSSSF,rsssf:chile2011:802,,
-2011-0048,2011,Segunda fase preliminar,,,2011-06-08,,San Antonio Unido,Everton de Viña del Mar,0,1,,,,,,,RSSSF,rsssf:chile2011:804,,in El Quisco
+2011-0048,2011,Segunda fase preliminar,,,2011-06-08,,San Antonio Unido,Everton de Viña del Mar,0,1,,,,,El Quisco,,RSSSF,rsssf:chile2011:804,,
 2011-0049,2011,Segunda fase preliminar,,,2011-06-08,,Peñalolén,Municipal La Pintana,0,1,,,,,,,RSSSF,rsssf:chile2011:806,,
 2011-0050,2011,Segunda fase preliminar,,,2011-06-08,,Pudahuel Barrancas,Rangers de Talca,1,2,,,,,,,RSSSF,rsssf:chile2011:808,,
 2011-0051,2011,Segunda fase preliminar,,,2011-06-08,,Deportes Barnechea,Magallanes,0,0,,,,,,,RSSSF,rsssf:chile2011:810,,
 2011-0052,2011,Segunda fase preliminar,,,2011-06-08,,Lautaro de Buin,Curicó Unido,2,3,,,,,,,RSSSF,rsssf:chile2011:811,,
-2011-0053,2011,Segunda fase preliminar,,,2011-06-08,,Enfoque,Iberia,0,1,,,,,,,RSSSF,rsssf:chile2011:814,,in Machalí
+2011-0053,2011,Segunda fase preliminar,,,2011-06-08,,Enfoque,Iberia,0,1,,,,,Machalí,,RSSSF,rsssf:chile2011:814,,
 2011-0054,2011,Segunda fase preliminar,,,2011-06-08,,Deportivo Paniahue,Lota Schwager,0,2,,,,,,,RSSSF,rsssf:chile2011:816,,
-2011-0055,2011,Segunda fase preliminar,,,2011-06-08,,Favorita,Deportes Temuco,0,2,,,,,,,RSSSF,rsssf:chile2011:818,,in Molina
+2011-0055,2011,Segunda fase preliminar,,,2011-06-08,,Favorita,Deportes Temuco,0,2,,,,,Molina,,RSSSF,rsssf:chile2011:818,,
 2011-0056,2011,Segunda fase preliminar,,,2011-06-08,,Deportes Linares,Naval de Talcahuano,4,4,,,,,,,RSSSF,rsssf:chile2011:820,,
-2011-0057,2011,Segunda fase preliminar,,,2011-06-08,,Estrella del Mar,Deportes Concepción,0,6,,,,,,,RSSSF,rsssf:chile2011:824,,in Coronel
+2011-0057,2011,Segunda fase preliminar,,,2011-06-08,,Estrella del Mar,Deportes Concepción,0,6,,,,,Coronel,,RSSSF,rsssf:chile2011:824,,
 2011-0058,2011,Segunda fase preliminar,,,2011-06-08,,Dante,Unión Temuco,0,2,,,,,,,RSSSF,rsssf:chile2011:826,,
 2011-0059,2011,Segunda fase preliminar,,,2011-06-08,,José Miguel Carrera,Deportes Puerto Montt,1,1,,,,,,,RSSSF,rsssf:chile2011:828,,
-2011-0060,2011,Segunda fase preliminar,,,2011-06-09,,Deportivo Quesos Kumey,Provincial Osorno,3,1,,,,,,,RSSSF,rsssf:chile2011:831,,in Purranque
+2011-0060,2011,Segunda fase preliminar,,,2011-06-09,,Deportivo Quesos Kumey,Provincial Osorno,3,1,,,,,Purranque,,RSSSF,rsssf:chile2011:831,,
 2011-0061,2011,Segunda fase preliminar,,,2011-06-15,,San Marcos de Arica,Municipal Pozo Almonte,4,0,,,,,,,RSSSF,rsssf:chile2011:835,,
 2011-0062,2011,Segunda fase preliminar,,,2011-06-15,,Deportes Antofagasta,Municipal Mejillones,3,2,4,5,,,,,RSSSF,rsssf:chile2011:837,,
-2011-0063,2011,Segunda fase preliminar,,,2011-06-15,,Deportes Copiapó,Juventud Hospital,5,0,,,,,,,RSSSF,rsssf:chile2011:840,,in Tierra Amarilla
+2011-0063,2011,Segunda fase preliminar,,,2011-06-15,,Deportes Copiapó,Juventud Hospital,5,0,,,,,Tierra Amarilla,,RSSSF,rsssf:chile2011:840,,
 2011-0064,2011,Segunda fase preliminar,,,2011-06-15,,Coquimbo Unido,Deportes Ovalle,1,0,,,,,,,RSSSF,rsssf:chile2011:843,,
 2011-0065,2011,Segunda fase preliminar,,,2011-06-15,,San Luis de Quillota,Atlético Balmaceda,3,1,,,,,,,RSSSF,rsssf:chile2011:845,,
 2011-0066,2011,Segunda fase preliminar,,,2011-06-15,,Everton de Viña del Mar,San Antonio Unido,3,0,,,,,,,RSSSF,rsssf:chile2011:847,"Marcos Pirchio 38, 66, Raul Gutierrez 43; Brayam Castillo 89",
 2011-0067,2011,Segunda fase preliminar,,,2011-06-15,,Municipal La Pintana,Peñalolén,6,1,,,,,,,RSSSF,rsssf:chile2011:849,,
-2011-0068,2011,Segunda fase preliminar,,,2011-06-15,,Rangers de Talca,Pudahuel Barrancas,4,0,,,,,,,RSSSF,rsssf:chile2011:852,,in San Javier
+2011-0068,2011,Segunda fase preliminar,,,2011-06-15,,Rangers de Talca,Pudahuel Barrancas,4,0,,,,,San Javier,,RSSSF,rsssf:chile2011:852,,
 2011-0069,2011,Segunda fase preliminar,,,2011-06-15,,Magallanes,Deportes Barnechea,1,1,5,4,,,,,RSSSF,rsssf:chile2011:855,,
 2011-0070,2011,Segunda fase preliminar,,,2011-06-15,,Curicó Unido,Lautaro de Buin,7,0,,,,,,,RSSSF,rsssf:chile2011:857,,
 2011-0071,2011,Segunda fase preliminar,,,2011-06-15,,Iberia,Enfoque,3,4,2,3,,,,,RSSSF,rsssf:chile2011:860,,
 2011-0072,2011,Segunda fase preliminar,,,2011-06-15,,Lota Schwager,Deportivo Paniahue,0,0,,,,,,,RSSSF,rsssf:chile2011:862,,
-2011-0073,2011,Segunda fase preliminar,,,2011-06-15,,Deportes Temuco,Favorita,5,2,,,,,,,RSSSF,rsssf:chile2011:863,,at Pueblo Nuevo Stadium
+2011-0073,2011,Segunda fase preliminar,,,2011-06-15,,Deportes Temuco,Favorita,5,2,,,,Pueblo Nuevo Stadium,,,RSSSF,rsssf:chile2011:863,,
 2011-0074,2011,Segunda fase preliminar,,,2011-06-15,,Naval de Talcahuano,Deportes Linares,3,1,,,,,,,RSSSF,rsssf:chile2011:866,,at Huachipato
 2011-0075,2011,Segunda fase preliminar,,,2011-06-15,,Deportes Concepción,Estrella del Mar,4,0,,,,,,,RSSSF,rsssf:chile2011:868,,
-2011-0076,2011,Segunda fase preliminar,,,2011-06-15,,Unión Temuco,Dante,7,0,,,,,,,RSSSF,rsssf:chile2011:870,,in Angol
+2011-0076,2011,Segunda fase preliminar,,,2011-06-15,,Unión Temuco,Dante,7,0,,,,,Angol,,RSSSF,rsssf:chile2011:870,,
 2011-0077,2011,Segunda fase preliminar,,,2011-06-15,,Deportes Puerto Montt,José Miguel Carrera,1,0,,,,,,,RSSSF,rsssf:chile2011:873,,
 2011-0078,2011,Segunda fase preliminar,,,2011-06-15,,Provincial Osorno,Deportivo Quesos Kumey,2,0,4,5,,,,,RSSSF,rsssf:chile2011:875,,
 2011-0079,2011,Fase de pontos,,1,2011-06-19,,Deportes La Serena,Cobresal,2,0,,,,,,,RSSSF,rsssf:chile2011:882,,
 2011-0080,2011,Fase de pontos,,1,2011-06-19,,Audax Italiano,Palestino,4,1,,,,,,,RSSSF,rsssf:chile2011:884,,
 2011-0081,2011,Fase de pontos,,1,2011-06-19,,Deportes Iquique,Cobreloa,1,0,,,,,,,RSSSF,rsssf:chile2011:886,,
-2011-0082,2011,Fase de pontos,,1,2011-06-22,,Rangers de Talca,Curicó Unido,0,1,,,,,,,RSSSF,rsssf:chile2011:889,,in San Javier
+2011-0082,2011,Fase de pontos,,1,2011-06-22,,Rangers de Talca,Curicó Unido,0,1,,,,,San Javier,,RSSSF,rsssf:chile2011:889,,
 2011-0083,2011,Fase de pontos,,1,2011-06-22,,Santiago Wanderers,Unión La Calera,3,1,,,,,,,RSSSF,rsssf:chile2011:891,,
 2011-0084,2011,Fase de pontos,,1,2011-06-22,,Universidad de Concepción,Huachipato,2,1,,,,,,,RSSSF,rsssf:chile2011:894,,
 2011-0085,2011,Fase de pontos,,1,2011-06-22,,Deportes Temuco,Unión Temuco,0,0,,,,,,,RSSSF,rsssf:chile2011:896,,
 2011-0086,2011,Fase de pontos,,1,2011-06-22,,Municipal Mejillones,San Marcos de Arica,1,0,,,,,,,RSSSF,rsssf:chile2011:897,,
-2011-0087,2011,Fase de pontos,,1,2011-06-22,,Deportivo Quesos Kumey,Deportes Puerto Montt,0,1,,,,,,,RSSSF,rsssf:chile2011:899,,in Purranque
+2011-0087,2011,Fase de pontos,,1,2011-06-22,,Deportivo Quesos Kumey,Deportes Puerto Montt,0,1,,,,,Purranque,,RSSSF,rsssf:chile2011:899,,
 2011-0088,2011,Fase de pontos,,1,2011-06-22,,Municipal La Pintana,Unión Española,0,3,,,,,,,RSSSF,rsssf:chile2011:901,,
-2011-0089,2011,Fase de pontos,,1,2011-06-22,,Deportes Copiapó,Coquimbo Unido,1,0,,,,,,,RSSSF,rsssf:chile2011:903,,in Tierra Amarilla
+2011-0089,2011,Fase de pontos,,1,2011-06-22,,Deportes Copiapó,Coquimbo Unido,1,0,,,,,Tierra Amarilla,,RSSSF,rsssf:chile2011:903,,
 2011-0090,2011,Fase de pontos,,1,2011-06-23,,Santiago Morning,Unión San Felipe,1,0,,,,,,,RSSSF,rsssf:chile2011:906,,
 2011-0091,2011,Fase de pontos,,2,2011-06-25,,Cobresal,Deportes La Serena,1,0,,,,,,,RSSSF,rsssf:chile2011:920,,
 2011-0092,2011,Fase de pontos,,2,2011-06-25,,Colo Colo,Universidad Católica,0,3,,,,,,,RSSSF,rsssf:chile2011:922,,
 2011-0093,2011,Fase de pontos,,2,2011-06-26,,Cobreloa,Deportes Iquique,0,2,,,,,,,RSSSF,rsssf:chile2011:925,,
-2011-0094,2011,Fase de pontos,,2,2011-06-26,,Unión La Calera,Santiago Wanderers,1,0,,,,,,,RSSSF,rsssf:chile2011:927,,in Quillota
+2011-0094,2011,Fase de pontos,,2,2011-06-26,,Unión La Calera,Santiago Wanderers,1,0,,,,,Quillota,,RSSSF,rsssf:chile2011:927,,
 2011-0095,2011,Fase de pontos,,2,2011-06-27,,Palestino,Santiago Morning,1,2,,,,,,,RSSSF,rsssf:chile2011:930,,
-2011-0096,2011,Fase de pontos,,2,2011-06-27,,Unión San Felipe,Universidad de Chile,0,1,,,,,,,RSSSF,rsssf:chile2011:932,,in Quillota
+2011-0096,2011,Fase de pontos,,2,2011-06-27,,Unión San Felipe,Universidad de Chile,0,1,,,,,Quillota,,RSSSF,rsssf:chile2011:932,,
 2011-0097,2011,Fase de pontos,,2,2011-06-29,,San Marcos de Arica,Municipal Mejillones,2,1,,,,,,,RSSSF,rsssf:chile2011:935,,
 2011-0098,2011,Fase de pontos,,2,2011-06-29,,San Luis de Quillota,Everton de Viña del Mar,1,1,,,,,,,RSSSF,rsssf:chile2011:937,,
 2011-0099,2011,Fase de pontos,,2,2011-06-29,,Ñublense,Naval de Talcahuano,1,0,,,,,,,RSSSF,rsssf:chile2011:939,,
 2011-0100,2011,Fase de pontos,,2,2011-06-29,,Lota Schwager,Deportes Concepción,2,2,,,,,,,RSSSF,rsssf:chile2011:941,,
-2011-0101,2011,Fase de pontos,,2,2011-06-29,,Unión Temuco,Deportivo Quesos Kumey,5,1,,,,,,,RSSSF,rsssf:chile2011:944,,in Angol
+2011-0101,2011,Fase de pontos,,2,2011-06-29,,Unión Temuco,Deportivo Quesos Kumey,5,1,,,,,Angol,,RSSSF,rsssf:chile2011:944,,
 2011-0102,2011,Fase de pontos,,2,2011-06-29,,Deportes Puerto Montt,Huachipato,1,2,,,,,,,RSSSF,rsssf:chile2011:947,,
 2011-0103,2011,Fase de pontos,,2,2011-06-30,,Coquimbo Unido,Deportes Copiapó,3,0,,,,,,,RSSSF,rsssf:chile2011:950,"Cristian Muñoz 21, Gonzalo de Porras 36; Juan José Ossandón 63",
 2011-0104,2011,Quartas de final,,,2011-08-31,,Deportes La Serena,Deportes Iquique,2,1,,,,,,,RSSSF,rsssf:chile2011:992,,
@@ -2935,7 +2935,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2012-13-0045,2012/13,Fase de grupos,2,,2012-08-29,,Lota Schwager,Ñublense,1,0,,,,,,,RSSSF,rsssf:chile2013:454,,
 2012-13-0046,2012/13,Fase de grupos,2,,2012-08-29,,Deportes Concepción,Huachipato,0,5,,,,,,,RSSSF,rsssf:chile2013:455,,
 2012-13-0047,2012/13,Fase de grupos,3,,2012-08-29,,Rangers de Talca,San Antonio Unido,3,1,,,,,,,RSSSF,rsssf:chile2013:489,,
-2012-13-0048,2012/13,Fase de grupos,5,,2012-08-29,,Deportes Barnechea,Palestino,2,3,,,,,,,RSSSF,rsssf:chile2013:568,,at La Pintana Stadium
+2012-13-0048,2012/13,Fase de grupos,5,,2012-08-29,,Deportes Barnechea,Palestino,2,3,,,,La Pintana Stadium,,,RSSSF,rsssf:chile2013:568,,
 2012-13-0049,2012/13,Fase de grupos,5,,2012-08-29,,Unión San Felipe,Colo Colo,0,4,,,,,,,RSSSF,rsssf:chile2013:569,,
 2012-13-0050,2012/13,Fase de grupos,7,,2012-08-29,,Deportes La Serena,Trasandino,3,0,,,,,,,RSSSF,rsssf:chile2013:646,,
 2012-13-0051,2012/13,Fase de grupos,3,,2012-09-02,,San Antonio Unido,Colchagua,1,1,,,,,,,RSSSF,rsssf:chile2013:491,,
@@ -2945,7 +2945,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2012-13-0055,2012/13,Fase de grupos,2,,2012-09-05,,Huachipato,Lota Schwager,3,0,,,,,,,RSSSF,rsssf:chile2013:458,,
 2012-13-0056,2012/13,Fase de grupos,3,,2012-09-05,,Colchagua,O'Higgins,0,2,,,,,,,RSSSF,rsssf:chile2013:493,,
 2012-13-0057,2012/13,Fase de grupos,4,,2012-09-05,,Unión Española,Audax Italiano,2,0,,,,,,,RSSSF,rsssf:chile2013:532,,
-2012-13-0058,2012/13,Fase de grupos,4,,2012-09-05,,Magallanes,Universidad Católica,1,0,,,,,,,RSSSF,rsssf:chile2013:533,,at Nacional Stadium
+2012-13-0058,2012/13,Fase de grupos,4,,2012-09-05,,Magallanes,Universidad Católica,1,0,,,,Nacional Stadium,,,RSSSF,rsssf:chile2013:533,,
 2012-13-0059,2012/13,Fase de grupos,6,,2012-09-05,,Santiago Morning,Unión La Calera,2,1,,,,,,,RSSSF,rsssf:chile2013:610,,
 2012-13-0060,2012/13,Fase de grupos,7,,2012-09-05,,Coquimbo Unido,Trasandino,1,1,,,,,,,RSSSF,rsssf:chile2013:648,,
 2012-13-0061,2012/13,Fase de grupos,8,,2012-09-05,,San Marcos de Arica,Deportes Antofagasta,2,2,,,,,,,RSSSF,rsssf:chile2013:686,,
@@ -2960,17 +2960,17 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2012-13-0070,2012/13,Fase de grupos,5,,2012-09-12,,Palestino,Deportes Barnechea,2,4,,,,,,,RSSSF,rsssf:chile2013:573,,
 2012-13-0071,2012/13,Fase de grupos,6,,2012-09-12,,Universidad de Chile,Santiago Morning,3,3,,,,,,,RSSSF,rsssf:chile2013:614,,at Union Española
 2012-13-0072,2012/13,Fase de grupos,7,,2012-09-12,,Cobresal,Coquimbo Unido,2,1,,,,,,,RSSSF,rsssf:chile2013:652,,
-2012-13-0073,2012/13,Fase de grupos,8,,2012-09-12,,Deportes Antofagasta,Deportes Iquique,4,1,,,,,,,RSSSF,rsssf:chile2013:690,,at Juan Lopez Stadium
+2012-13-0073,2012/13,Fase de grupos,8,,2012-09-12,,Deportes Antofagasta,Deportes Iquique,4,1,,,,Juan Lopez Stadium,,,RSSSF,rsssf:chile2013:690,,
 2012-13-0074,2012/13,Fase de grupos,8,,2012-09-12,,San Marcos de Arica,Cobreloa,2,1,,,,,,,RSSSF,rsssf:chile2013:691,,
 2012-13-0075,2012/13,Fase de grupos,3,,2012-09-20,,Rangers de Talca,Colchagua,1,1,,,,,,,RSSSF,rsssf:chile2013:499,,
 2012-13-0076,2012/13,Fase de grupos,3,,2012-09-23,,Colchagua,San Antonio Unido,2,0,,,,,,,RSSSF,rsssf:chile2013:501,,
 2012-13-0077,2012/13,Fase de grupos,1,,2012-09-26,,Unión Temuco,Deportes Puerto Montt,2,1,,,,,,,RSSSF,rsssf:chile2013:426,,
 2012-13-0078,2012/13,Fase de grupos,2,,2012-09-26,,Deportes Concepción,Lota Schwager,1,1,,,,,,,RSSSF,rsssf:chile2013:460,,
 2012-13-0079,2012/13,Fase de grupos,4,,2012-09-26,,Unión Española,Magallanes,4,0,,,,,,,RSSSF,rsssf:chile2013:537,,
-2012-13-0080,2012/13,Fase de grupos,5,,2012-09-26,,Deportes Barnechea,Unión San Felipe,3,3,,,,,,,RSSSF,rsssf:chile2013:575,,at La Pintana Stadium
+2012-13-0080,2012/13,Fase de grupos,5,,2012-09-26,,Deportes Barnechea,Unión San Felipe,3,3,,,,La Pintana Stadium,,,RSSSF,rsssf:chile2013:575,,
 2012-13-0081,2012/13,Fase de grupos,5,,2012-09-26,,Colo Colo,Palestino,3,0,,,,,,,RSSSF,rsssf:chile2013:576,,
 2012-13-0082,2012/13,Fase de grupos,2,,2012-10-03,,Huachipato,Ñublense,3,1,,,,,,,RSSSF,rsssf:chile2013:462,,
-2012-13-0083,2012/13,Fase de grupos,3,,2012-10-03,,San Antonio Unido,O'Higgins,1,2,,,,,,,RSSSF,rsssf:chile2013:503,,in El Quisco
+2012-13-0083,2012/13,Fase de grupos,3,,2012-10-03,,San Antonio Unido,O'Higgins,1,2,,,,,El Quisco,,RSSSF,rsssf:chile2013:503,,
 2012-13-0084,2012/13,Fase de grupos,4,,2012-10-03,,Magallanes,Audax Italiano,2,2,,,,,,,RSSSF,rsssf:chile2013:539,,
 2012-13-0085,2012/13,Fase de grupos,5,,2012-10-03,,Colo Colo,Deportes Barnechea,5,5,,,,,,,RSSSF,rsssf:chile2013:578,,
 2012-13-0086,2012/13,Fase de grupos,6,,2012-10-03,,Unión La Calera,Santiago Morning,1,1,,,,,,,RSSSF,rsssf:chile2013:616,,
@@ -2984,7 +2984,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2012-13-0094,2012/13,Fase de grupos,6,,2012-10-10,,Santiago Morning,Santiago Wanderers,2,0,,,,,,,RSSSF,rsssf:chile2013:618,,
 2012-13-0095,2012/13,Fase de grupos,6,,2012-10-10,,Universidad de Chile,Unión La Calera,1,2,,,,,,,RSSSF,rsssf:chile2013:619,,at Union Española
 2012-13-0096,2012/13,Fase de grupos,7,,2012-10-10,,Trasandino,Deportes La Serena,3,2,,,,,,,RSSSF,rsssf:chile2013:657,,
-2012-13-0097,2012/13,Fase de grupos,8,,2012-10-10,,Deportes Antofagasta,Cobreloa,0,2,,,,,,,RSSSF,rsssf:chile2013:693,,at Juan Lopez Stadium
+2012-13-0097,2012/13,Fase de grupos,8,,2012-10-10,,Deportes Antofagasta,Cobreloa,0,2,,,,Juan Lopez Stadium,,,RSSSF,rsssf:chile2013:693,,
 2012-13-0098,2012/13,Fase de grupos,8,,2012-10-10,,Deportes Iquique,San Marcos de Arica,3,3,,,,,,,RSSSF,rsssf:chile2013:694,,
 2012-13-0099,2012/13,Fase de grupos,4,,2012-10-11,,Audax Italiano,Magallanes,3,3,,,,,,,RSSSF,rsssf:chile2013:541,,
 2012-13-0100,2012/13,Fase de grupos,4,,2012-10-11,,Unión Española,Universidad Católica,6,1,,,,,,,RSSSF,rsssf:chile2013:542,,
@@ -2996,17 +2996,17 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2012-13-0106,2012/13,Fase de grupos,5,,2012-10-14,,Unión San Felipe,Palestino,1,1,,,,,,,RSSSF,rsssf:chile2013:582,,
 2012-13-0107,2012/13,Fase de grupos,5,,2012-10-14,,Deportes Barnechea,Colo Colo,2,1,,,,,,,RSSSF,rsssf:chile2013:583,,at Union Española
 2012-13-0108,2012/13,Fase de grupos,7,,2012-10-14,,Coquimbo Unido,Cobresal,3,2,,,,,,,RSSSF,rsssf:chile2013:659,,
-2012-13-0109,2012/13,Fase de grupos,6,,2012-10-15,,Unión La Calera,Universidad de Chile,0,0,,,,,,,RSSSF,rsssf:chile2013:606,,in Quillota
+2012-13-0109,2012/13,Fase de grupos,6,,2012-10-15,,Unión La Calera,Universidad de Chile,0,0,,,,,Quillota,,RSSSF,rsssf:chile2013:606,,
 2012-13-0110,2012/13,Fase de grupos,1,,2012-10-17,,Unión Temuco,Iberia,5,2,,,,,,,RSSSF,rsssf:chile2013:431,,
 2012-13-0111,2012/13,Fase de grupos,1,,2012-10-17,,Deportes Puerto Montt,Universidad de Concepción,1,1,,,,,,,RSSSF,rsssf:chile2013:432,,
-2012-13-0112,2012/13,Fase de grupos,3,,2012-10-17,,San Antonio Unido,Rangers de Talca,0,2,,,,,,,RSSSF,rsssf:chile2013:509,,in El Quisco
+2012-13-0112,2012/13,Fase de grupos,3,,2012-10-17,,San Antonio Unido,Rangers de Talca,0,2,,,,,El Quisco,,RSSSF,rsssf:chile2013:509,,
 2012-13-0113,2012/13,Fase de grupos,4,,2012-10-17,,Audax Italiano,Unión Española,0,3,,,,,,,RSSSF,rsssf:chile2013:546,,
 2012-13-0114,2012/13,Fase de grupos,4,,2012-10-17,,Universidad Católica,Magallanes,4,1,,,,,,,RSSSF,rsssf:chile2013:547,,
 2012-13-0115,2012/13,Fase de grupos,6,,2012-10-17,,Unión La Calera,Santiago Wanderers,2,1,,,,,,,RSSSF,rsssf:chile2013:623,,
 2012-13-0116,2012/13,Fase de grupos,6,,2012-10-17,,Santiago Morning,Universidad de Chile,0,5,,,,,,,RSSSF,rsssf:chile2013:624,,at Union Española
 2012-13-0117,2012/13,Fase de grupos,7,,2012-10-17,,Cobresal,Deportes La Serena,2,1,,,,,,,RSSSF,rsssf:chile2013:661,,
 2012-13-0118,2012/13,Fase de grupos,7,,2012-10-17,,Trasandino,Coquimbo Unido,2,0,,,,,,,RSSSF,rsssf:chile2013:662,,
-2012-13-0119,2012/13,Fase de grupos,8,,2012-10-17,,Deportes Antofagasta,San Marcos de Arica,1,4,,,,,,,RSSSF,rsssf:chile2013:698,,at Juan Lopez Stadium
+2012-13-0119,2012/13,Fase de grupos,8,,2012-10-17,,Deportes Antofagasta,San Marcos de Arica,1,4,,,,Juan Lopez Stadium,,,RSSSF,rsssf:chile2013:698,,
 2012-13-0120,2012/13,Fase de grupos,8,,2012-10-17,,Deportes Iquique,Cobreloa,2,2,,,,,,,RSSSF,rsssf:chile2013:699,,
 2012-13-0121,2012/13,Fase de grupos,5,,2012-10-18,,Colo Colo,Unión San Felipe,4,0,,,,,,,RSSSF,rsssf:chile2013:585,,
 2012-13-0122,2012/13,Fase de grupos,2,,2012-10-29,,Deportes Concepción,Ñublense,0,2,,,,,,,RSSSF,rsssf:chile2013:467,,
@@ -3037,7 +3037,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2012-13-0147,2012/13,Quartas de final,,,2013-01-29,,Universidad de Chile,Unión Temuco,2,0,,,,,,,RSSSF,rsssf:chile2013:733,,2nd leg at Unión Española
 2012-13-0148,2012/13,Quartas de final,,,2013-01-30,,Universidad Católica,Coquimbo Unido,7,1,,,,,,,RSSSF,rsssf:chile2013:735,,
 2012-13-0149,2012/13,Semifinal,,,2013-03-27,,Unión Española,Universidad de Chile,0,0,,,,,,,RSSSF,rsssf:chile2013:740,,
-2012-13-0150,2012/13,Semifinal,,,2013-03-27,,Cobreloa,Universidad Católica,3,3,,,,,,,RSSSF,rsssf:chile2013:741,,in Iquique
+2012-13-0150,2012/13,Semifinal,,,2013-03-27,,Cobreloa,Universidad Católica,3,3,,,,,Iquique,,RSSSF,rsssf:chile2013:741,,
 2012-13-0151,2012/13,Semifinal,,,2013-04-10,,Universidad Católica,Cobreloa,3,1,,,,,,,RSSSF,rsssf:chile2013:745,,
 2012-13-0152,2012/13,Semifinal,,,2013-04-17,,Universidad de Chile,Unión Española,0,0,5,4,,,,,RSSSF,rsssf:chile2013:747,,
 2012-13-0153,2012/13,Final,,,2013-05-08,,Universidad de Chile,Universidad Católica,2,1,,,,,,,RSSSF,rsssf:chile2013:750,,

@@ -52,3 +52,16 @@ EXPLICACOES: dict[str, list[str]] = {
              "página da temporada; a lista da RSSSF vai até 2024). A mesma lista repete em 2025 o campeão e o vice de 2024 "
              "(Parcell e Guárico): 2025 fica de fora."],
 }
+
+
+# revisão de 23/12/2026, item 7: linhas com placar (ou de tabela) que o leitor comum não lê e ficam fora, com o
+# motivo (rsssf_sul.conferir_nao_lidas: o importador para em qualquer outra). Os motivos "FALTA NA COLETA" são
+# jogos da página que ainda não entram: pendência para a próxima rodada
+LINHAS_NAO_LIDAS: dict[str, str] = {
+    "1.Minasoro FC                  14 10  4  2 28-11 32  [El Callao]":
+        "venez09:1733: V+E+D (10+4+2 = 16) diferente de J (14) na própria página (erro de digitação da RSSSF, "
+        "sem como saber qual número está errado): a linha fica fora da tabela",
+    "4.CHV Aragua                    6   1  1  4   - 3    4":
+        "venez2016:1350: linha de tabela sem as colunas V-E-D (só J, gols e pontos): formato que o leitor não "
+        "lê",
+}

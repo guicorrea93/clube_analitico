@@ -4,7 +4,7 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 
 **Escopo (A, ok do Guilherme, 16/12/2026):** o 2º nível de cada época, de 1935 a 2026. **Edições:** 89: a Serie B de 1935 a 1941 (sem torneio em 1939) e a División de Honor Amateur de 1943 a 1949 (sem torneio em 1946; o campeão subiu em 1945 e em 1949), as duas só com o campeão (lista da RSSSF, `chile2champ.html`); de 1952 em diante, uma por título (lista da RSSSF até 2020; historial da Wikipédia em espanhol de 2021 a 2026, D-30). 1997 teve Apertura e Clausura com campeão; 2013 e 2017, os torneios de Transición. Fora: o "Campeonato de Apertura de la Segunda División" (1969-1990, sem título) e a copa curta de 1983; a "Segunda División Profesional" de 2012 em diante é o 3º nível.
 
-**Edições sem jogos (19):** 1935 a 1949 (só o campeão), 1984 a 1986 e 1993 a 1995 (só as tabelas da RSSSF) e 1992 (só o campeão). De 1987 a 1991, as tabelas e os jogos das liguillas.
+**Edições sem jogos (16):** 1935 a 1949 (só o campeão), 1984 a 1986 e 1993 a 1995 (só as tabelas da RSSSF) e 1992 (só o campeão). De 1987 a 1991, as tabelas e os jogos das liguillas.
 
 **1974:** a lista da RSSSF dá o Everton campeão; a página da temporada da própria RSSSF e a Wikipédia em espanhol (as duas finais) dão o Santiago Morning, com o Everton de vice: fica o Santiago Morning.
 
@@ -50,24 +50,24 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 | 1971 | 14 | 182 (182) | 535 | 0 | 1 / 0 | Naval de Talcahuano | RSSSF (chile71) |
 | 1972 | 15 | 273 (273) | 760 | 0 | 0 / 1 | Palestino | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1973 | 14 | 182 (182) | 487 | 0 | 0 / 1 | Deportes Aviación | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 1974 | 16 | 142 (142) | 404 | 0 | 5 / 0 | Santiago Morning | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1974 | 16 | 143 (143) | 404 | 0 | 5 / 0 | Santiago Morning | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1975 | 16 | 240 (240) | 722 | 0 | 0 / 1 | Universidad Católica | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 1976 | 18 | 286 (286) | 828 | 0 | 0 / 0 | Ñublense | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 1977 | 20 | 312 (312) | 886 | 0 | 0 / 1 | Coquimbo Unido | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 1978 | 21 | 348 (348) | 947 | 0 | 0 / 1 | Santiago Wanderers | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 1979 | 22 | 386 (386) | 1122 | 0 | 0 / 1 | Deportes Iquique | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 1980 | 24 | 468 (468) | 1293 | 0 | 0 / 1 | San Luis de Quillota | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 1981 | 24 | 468 (468) | 1277 | 0 | 0 / 2 | San Marcos de Arica | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 1982 | 24 | 468 (468) | 1178 | 0 | 0 / 1 | Fernández Vial | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1976 | 16 | 286 (286) | 828 | 0 | 3 / 2 | Ñublense | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1977 | 18 | 312 (312) | 886 | 0 | 1 / 1 | Coquimbo Unido | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1978 | 19 | 348 (348) | 947 | 0 | 1 / 1 | Santiago Wanderers | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1979 | 20 | 386 (386) | 1122 | 0 | 1 / 1 | Deportes Iquique | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1980 | 22 | 468 (468) | 1293 | 0 | 1 / 1 | San Luis de Quillota | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1981 | 22 | 468 (468) | 1277 | 0 | 1 / 2 | San Marcos de Arica | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1982 | 22 | 468 (468) | 1178 | 0 | 1 / 1 | Fernández Vial | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1983 | 24 | 408 (408) | 1148 | 0 | 6 / 1 | Cobresal | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 1984 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Unión La Calera | RSSSF (chilecup84) |
-| 1985 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Trasandino | RSSSF (chilecup85) |
-| 1986 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Lota Schwager | RSSSF (chilecup86) |
-| 1987 | 5 | 5 (5) | 15 | 0 | 1 / 0 | Deportes La Serena | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 1988 | 9 | 7 (7) | 19 | 0 | 2 / 0 | Rangers de Talca | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 1989 | 21 | 8 (8) | 28 | 0 | 4 / 0 | Universidad de Chile | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 1990 | 26 | 10 (10) | 27 | 0 | 5 / 0 | Provincial Osorno | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 1991 | 22 | 7 (7) | 18 | 0 | 4 / 0 | Deportes Temuco | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1984 | 18 | 2 (2) | 7 | 0 | 3 / 0 | Unión La Calera | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1985 | 20 | 5 (5) | 11 | 0 | 6 / 0 | Trasandino | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1986 | 24 | 0 (0) | 0 | 0 | 3 / 0 | Lota Schwager | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1987 | 28 | 5 (5) | 15 | 0 | 3 / 0 | Deportes La Serena | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1988 | 24 | 7 (7) | 19 | 0 | 6 / 0 | Rangers de Talca | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1989 | 24 | 8 (8) | 28 | 0 | 6 / 1 | Universidad de Chile | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1990 | 24 | 10 (10) | 27 | 0 | 7 / 0 | Provincial Osorno | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1991 | 20 | 7 (7) | 18 | 0 | 7 / 0 | Deportes Temuco | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1992 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Provincial Osorno | - |
 | 1993 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Rangers de Talca | RSSSF (chile93) |
 | 1994 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Deportes Concepción | RSSSF (chile94) |
@@ -84,19 +84,19 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 | 2004 | 15 | 248 (248) | 704 | 699 | 3 / 3 | Deportes Melipilla | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2005 | 14 | 238 (238) | 613 | 606 | 3 / 2 | Santiago Morning | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2006 | 12 | 204 (204) | 525 | 518 | 3 / 0 | Deportes Melipilla | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2007 | 11 | 226 (226) | 503 | 494 | 2 / 0 | Provincial Osorno | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2007 | 11 | 226 (226) | 503 | 494 | 2 / 0 | Provincial Osorno | RSSSF (chile07) |
 | 2008 | 12 | 270 (270) | 699 | 696 | 1 / 2 | Curicó Unido | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2009 | 14 | 270 (270) | 702 | 699 | 3 / 4 | Unión San Felipe | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2009 | 14 | 272 (272) | 706 | 703 | 3 / 4 | Unión San Felipe | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2010 | 14 | 227 (227) | 569 | 562 | 1 / 2 | Deportes Iquique | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2011 | 14 | 135 (135) | 358 | 321 | 5 / 0 | Deportes Antofagasta | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2012 | 14 | 2 (2) | 6 | 0 | 5 / 0 | San Marcos de Arica | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2013 Transición | 14 | 90 (90) | 219 | 0 | 2 / 0 | Universidad de Concepción | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2013/14 | 14 | 4 (4) | 8 | 0 | 2 / 0 | San Marcos de Arica | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2014/15 | 14 | 266 (266) | 682 | 0 | 1 / 0 | San Luis de Quillota | RSSSF (chile2015) |
-| 2015/16 | 16 | 236 (236) | 624 | 0 | 3 / 0 | Deportes Temuco | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2016/17 | 15 | 190 (190) | 442 | 0 | 0 / 0 | Curicó Unido | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2015/16 | 16 | 254 (254) | 670 | 0 | 3 / 0 | Deportes Temuco | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2016/17 | 15 | 210 (210) | 484 | 0 | 0 / 2 | Curicó Unido | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2017 Transición | 17 | 124 (124) | 319 | 0 | 1 / 0 | Unión La Calera | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2018 | 16 | 151 (151) | 383 | 0 | 0 / 0 | Coquimbo Unido | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2018 | 16 | 248 (248) | 620 | 0 | 1 / 0 | Coquimbo Unido | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2019 | 16 | 221 (221) | 519 | 0 | 1 / 0 | Santiago Wanderers | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2020 | 15 | 217 (217) | 548 | 0 | 1 / 0 | Ñublense | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2021 | 17 | 246 (246) | 603 | 0 | 0 / 2 | Coquimbo Unido | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
@@ -181,11 +181,11 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 
 ### 1954
 
-- sem ocorrências
+- rebaixados: La Cruz FC (fontes: Wikipédia e RSSSF)
 
 ### 1955
 
-- sem ocorrências
+- rebaixados: Santiago National (fontes: Wikipédia e RSSSF)
 
 ### 1956
 
@@ -196,6 +196,7 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 - As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
 - tabela publicada x jogos — chile57:305: Deportes La Serena tabela [27, 15, 6, 6, 57, 31] jogos [27, 15, 6, 6, 56, 30] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — chile57:305: Iberia tabela [27, 8, 6, 13, 36, 49] jogos [27, 8, 6, 13, 35, 48] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- rebaixados: Deportes Linares (fontes: Wikipédia e RSSSF)
 
 ### 1958
 
@@ -212,6 +213,7 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 - As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
 - tabela publicada x jogos — chile60:416: Ñublense tabela [22, 9, 6, 7, 27, 29] jogos [22, 9, 6, 7, 30, 26] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — chile60:416: Universidad Técnica del Estado tabela [22, 5, 4, 13, 26, 47] jogos [22, 5, 4, 13, 23, 50] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- rebaixados: Alianza de Curicó (fontes: Wikipédia e RSSSF)
 
 ### 1961
 
@@ -226,7 +228,9 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 
 ### 1963
 
-- sem ocorrências
+- rebaixados: RSSSF x Wikipédia: Valparaíso Ferroviario só na RSSSF (RSSSF (chile63, linha 707)); marcado (não joga a edição seguinte)
+- rebaixados das fontes não reconhecidos como clube desta edição: Valparaíso Ferroviarios
+- rebaixados: Valparaíso Ferroviario (fontes: RSSSF)
 
 ### 1964
 
@@ -238,22 +242,25 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 
 ### 1966
 
-- sem ocorrências
+- rebaixados: Luis Cruz Martínez, Maestranza Central (fontes: Wikipédia e RSSSF)
 
 ### 1967
 
 - As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
 - tabela publicada x jogos — chile67:438: Deportes Concepción tabela [26, 18, 6, 2, 50, 21] jogos [25, 18, 5, 2, 49, 20] — faltam 1 jogo(s) do clube na página
 - tabela publicada x jogos — chile67:438: Deportes Antofagasta tabela [26, 8, 12, 6, 30, 30] jogos [27, 8, 13, 6, 31, 31] — sobram 1 jogo(s) do clube na página
+- rebaixados: Deportes Ovalle (fontes: Wikipédia e RSSSF)
 
 ### 1968
 
 - As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
 - tabela publicada x jogos — chile68:668: Ñublense tabela [26, 13, 5, 8, 42, 31] jogos [26, 12, 7, 7, 42, 31] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- rebaixado nas fontes (RSSSF (chile68, linha 1125)), mas joga a edição seguinte desta liga: Iberia, não marcado
 
 ### 1969
 
 - De 1969 a 1983 a seção da 2ª divisão da RSSSF abre com o "Campeonato de Apertura" (torneio sem título, com bônus para o Campeonato Oficial): fica de fora; o trecho começa no Campeonato Oficial. Os pontos de bônus estão nas tabelas (o ajuste vai para a classificação).
+- rebaixados: Trasandino (fontes: Wikipédia e RSSSF)
 
 ### 1970
 
@@ -261,10 +268,13 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 - As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
 - tabela publicada x jogos — chile70:916: San Luis de Quillota tabela [26, 13, 6, 7, 49, 29] jogos [26, 14, 6, 6, 52, 29] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — chile70:916: San Antonio Unido tabela [26, 9, 6, 11, 32, 41] jogos [26, 8, 6, 12, 32, 44] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- rebaixados: Municipal de Santiago (fontes: Wikipédia e RSSSF)
 
 ### 1971
 
 - De 1969 a 1983 a seção da 2ª divisão da RSSSF abre com o "Campeonato de Apertura" (torneio sem título, com bônus para o Campeonato Oficial): fica de fora; o trecho começa no Campeonato Oficial. Os pontos de bônus estão nas tabelas (o ajuste vai para a classificação).
+- rebaixado nas fontes (RSSSF (chile71, linha 890)), mas joga a edição seguinte desta liga: Badminton, não marcado
+- rebaixados das fontes não reconhecidos como clube desta edição: Bádminton de Curicó
 
 ### 1972
 
@@ -277,11 +287,14 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 - tabela publicada x jogos — chile73:438: Deportes Aviación tabela [26, 15, 8, 3, 36, 19] jogos [26, 14, 9, 3, 36, 19] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — chile73:438: Santiago Morning tabela [26, 12, 9, 5, 44, 29] jogos [26, 12, 10, 4, 45, 29] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — chile73:438: Deportes Linares tabela [26, 7, 9, 10, 31, 40] jogos [26, 7, 9, 10, 31, 41] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- rebaixados: Colchagua (fontes: Wikipédia e RSSSF)
 
 ### 1974
 
 - A lista de campeões da RSSSF dá o Everton; a página da temporada da própria RSSSF (chile74, "Santiago Morning - Champions" na tabela final) e a Wikipédia em espanhol (as duas finais, com a revista Estadio) dão o Santiago Morning, com o Everton de vice: fica o Santiago Morning.
 - campeão Santiago Morning pela página da temporada da RSSSF (chile74) e pela Wikipédia em espanhol; a lista de campeões da RSSSF dá o Everton, que foi o vice
+- rebaixados: Coquimbo Unido (fontes: Wikipédia e RSSSF)
+- W.O./pontos para o mandante — Malleco Unido Coquimbo Unido (s/d)
 
 ### 1975
 
@@ -293,26 +306,30 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 - tabela publicada x jogos — chile75:587: Iberia tabela [30, 10, 8, 12, 39, 43] jogos [30, 10, 8, 12, 40, 44] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — chile75:587: Deportes Linares tabela [30, 8, 8, 14, 40, 54] jogos [30, 8, 8, 14, 39, 55] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — chile75:587: Independiente de Cauquenes tabela [30, 5, 11, 14, 34, 62] jogos [30, 5, 11, 14, 35, 58] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- rebaixados: Soinca Bata (fontes: Wikipédia e RSSSF)
 
 ### 1976
 
-- sem ocorrências
+- tabela publicada x jogos — chile76:480: Audax Italiano tabela [21, 10, 7, 4, 28, 19] jogos [21, 10, 7, 4, 26, 17] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- tabela publicada x jogos — chile76:480: Ferroviarios tabela [21, 7, 7, 7, 44, 37] jogos [21, 7, 7, 7, 43, 36] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- tabela publicada x jogos — chile76:480: Unión San Felipe tabela [21, 6, 4, 11, 29, 36] jogos [21, 6, 4, 11, 29, 34] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- tabela publicada x jogos — chile76:480: Unión La Calera tabela [21, 3, 7, 11, 26, 41] jogos [21, 3, 7, 11, 24, 41] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- tabela publicada x jogos — chile76:490: Magallanes tabela [21, 7, 11, 3, 30, 22] jogos [21, 7, 11, 3, 30, 21] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- tabela publicada x jogos — chile76:490: Iberia tabela [21, 6, 9, 6, 31, 25] jogos [21, 6, 9, 6, 30, 24] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- tabela publicada x jogos — chile76:490: Independiente de Cauquenes tabela [21, 3, 6, 12, 31, 46] jogos [21, 3, 6, 12, 30, 46] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 
 ### 1977
 
 - As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
 - tabela publicada x jogos — chile77:471: Coquimbo Unido tabela [34, 18, 11, 5, 53, 30] jogos [34, 17, 11, 6, 51, 30] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — chile77:471: Rangers de Talca tabela [34, 18, 8, 8, 54, 37] jogos [34, 19, 8, 7, 54, 35] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — chile77:471: Malleco Unido tabela [34, 15, 13, 6, 45, 30] jogos [35, 15, 13, 7, 45, 33] — sobram 1 jogo(s) do clube na página
-- tabela publicada x jogos — chile77:471: Cobreloa tabela [34, 17, 8, 9, 54, 30] jogos [35, 18, 8, 9, 57, 30] — sobram 1 jogo(s) do clube na página
 - tabela publicada x jogos — chile77:471: San Antonio Unido tabela [34, 10, 9, 15, 56, 67] jogos [34, 10, 9, 15, 56, 65] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — chile77:471: Magallanes tabela [34, 8, 8, 18, 44, 65] jogos [34, 8, 8, 18, 42, 65] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 
 ### 1978
 
 - As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
-- tabela publicada x jogos — chile78:867: Deportes Ovalle tabela [36, 18, 10, 8, 65, 38] jogos [37, 18, 11, 8, 67, 40] — sobram 1 jogo(s) do clube na página
-- tabela publicada x jogos — chile78:867: Magallanes tabela [36, 16, 14, 6, 48, 35] jogos [37, 16, 15, 6, 49, 36] — sobram 1 jogo(s) do clube na página
+- tabela publicada x jogos — chile78:867: Magallanes tabela [36, 16, 14, 6, 48, 35] jogos [36, 16, 14, 6, 47, 34] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — chile78:867: Deportes La Serena tabela [36, 16, 10, 10, 58, 46] jogos [36, 16, 10, 10, 59, 44] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — chile78:867: San Marcos de Arica tabela [36, 13, 9, 14, 45, 45] jogos [36, 13, 9, 14, 44, 45] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — chile78:867: Independiente de Cauquenes tabela [36, 12, 6, 18, 55, 60] jogos [36, 12, 6, 18, 53, 60] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
@@ -322,8 +339,6 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 - De 1969 a 1983 a seção da 2ª divisão da RSSSF abre com o "Campeonato de Apertura" (torneio sem título, com bônus para o Campeonato Oficial): fica de fora; o trecho começa no Campeonato Oficial. Os pontos de bônus estão nas tabelas (o ajuste vai para a classificação).
 - As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
 - tabela publicada x jogos — chile79:925: Deportes Iquique tabela [38, 23, 8, 7, 66, 39] jogos [38, 23, 8, 7, 66, 40] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — chile79:925: San Marcos de Arica tabela [38, 17, 14, 7, 76, 50] jogos [39, 18, 14, 7, 79, 51] — sobram 1 jogo(s) do clube na página
-- tabela publicada x jogos — chile79:925: Independiente de Cauquenes tabela [38, 19, 10, 9, 71, 46] jogos [39, 19, 10, 10, 72, 49] — sobram 1 jogo(s) do clube na página
 - tabela publicada x jogos — chile79:925: San Luis de Quillota tabela [38, 19, 9, 10, 64, 42] jogos [38, 19, 9, 10, 63, 42] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — chile79:925: Unión La Calera tabela [38, 15, 12, 11, 48, 45] jogos [38, 15, 12, 11, 48, 44] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — chile79:925: Malleco Unido tabela [38, 13, 10, 15, 55, 70] jogos [38, 13, 10, 15, 55, 71] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
@@ -336,8 +351,6 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 - De 1969 a 1983 a seção da 2ª divisão da RSSSF abre com o "Campeonato de Apertura" (torneio sem título, com bônus para o Campeonato Oficial): fica de fora; o trecho começa no Campeonato Oficial. Os pontos de bônus estão nas tabelas (o ajuste vai para a classificação).
 - As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
 - tabela publicada x jogos — chile80:988: Ñublense tabela [42, 20, 15, 7, 70, 45] jogos [42, 20, 15, 7, 69, 45] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — chile80:988: Santiago Morning tabela [42, 19, 13, 10, 67, 49] jogos [43, 19, 14, 10, 67, 49] — sobram 1 jogo(s) do clube na página
-- tabela publicada x jogos — chile80:988: Deportes La Serena tabela [42, 15, 19, 8, 57, 45] jogos [43, 15, 20, 8, 57, 45] — sobram 1 jogo(s) do clube na página
 - tabela publicada x jogos — chile80:988: Huachipato tabela [42, 16, 15, 11, 58, 49] jogos [42, 16, 15, 11, 58, 48] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — chile80:988: San Marcos de Arica tabela [42, 18, 11, 13, 64, 60] jogos [42, 18, 11, 13, 64, 61] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — chile80:988: Unión La Calera tabela [42, 14, 14, 14, 53, 61] jogos [42, 14, 14, 14, 54, 61] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
@@ -345,6 +358,7 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 - tabela publicada x jogos — chile80:988: Cobresal tabela [42, 15, 9, 18, 60, 64] jogos [42, 15, 9, 18, 60, 63] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — chile80:988: Independiente de Cauquenes tabela [42, 11, 12, 19, 52, 75] jogos [42, 11, 12, 19, 51, 74] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — chile80:988: Curicó Unido tabela [42, 9, 13, 20, 42, 66] jogos [42, 9, 13, 20, 43, 66] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- rebaixados: Curicó Unido, Independiente de Cauquenes (fontes: Wikipédia e RSSSF)
 
 ### 1981
 
@@ -352,8 +366,6 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 - As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
 - tabela publicada x jogos — chile81:896: San Marcos de Arica tabela [42, 20, 12, 10, 66, 54] jogos [42, 20, 12, 10, 66, 53] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — chile81:896: Rangers de Talca tabela [42, 18, 13, 11, 64, 53] jogos [42, 18, 13, 11, 65, 53] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — chile81:896: Coquimbo Unido tabela [42, 19, 11, 12, 52, 44] jogos [45, 19, 12, 14, 56, 50] — sobram 3 jogo(s) do clube na página
-- tabela publicada x jogos — chile81:896: Deportes Antofagasta tabela [42, 18, 12, 12, 68, 62] jogos [45, 18, 14, 13, 72, 67] — sobram 3 jogo(s) do clube na página
 - tabela publicada x jogos — chile81:896: Deportes Linares tabela [42, 20, 6, 16, 72, 57] jogos [42, 20, 6, 16, 71, 57] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — chile81:896: Trasandino tabela [42, 19, 7, 16, 56, 51] jogos [42, 19, 7, 16, 56, 52] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — chile81:896: Huachipato tabela [42, 16, 11, 15, 70, 59] jogos [42, 16, 11, 15, 71, 59] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
@@ -366,11 +378,10 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 - De 1969 a 1983 a seção da 2ª divisão da RSSSF abre com o "Campeonato de Apertura" (torneio sem título, com bônus para o Campeonato Oficial): fica de fora; o trecho começa no Campeonato Oficial. Os pontos de bônus estão nas tabelas (o ajuste vai para a classificação).
 - As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
 - tabela publicada x jogos — chile82:933: Trasandino tabela [42, 22, 9, 11, 68, 47] jogos [42, 23, 9, 10, 69, 46] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — chile82:933: Cobresal tabela [42, 19, 14, 9, 72, 41] jogos [43, 19, 14, 10, 72, 42] — sobram 1 jogo(s) do clube na página
-- tabela publicada x jogos — chile82:933: Unión La Calera tabela [42, 19, 15, 8, 75, 48] jogos [43, 20, 15, 8, 76, 48] — sobram 1 jogo(s) do clube na página
 - tabela publicada x jogos — chile82:933: San Antonio Unido tabela [42, 19, 14, 9, 48, 29] jogos [42, 18, 14, 10, 47, 30] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — chile82:933: Malleco Unido tabela [42, 8, 10, 24, 32, 63] jogos [42, 8, 10, 24, 32, 62] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — chile82:933: Ferroviarios tabela [42, 11, 4, 27, 53, 84] jogos [42, 11, 4, 27, 52, 84] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- rebaixados: Ferroviarios (fontes: Wikipédia e RSSSF)
 
 ### 1983
 
@@ -384,50 +395,70 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 - tabela publicada x jogos — chile83:2305: Deportes Ovalle tabela [33, 10, 7, 16, 31, 41] jogos [36, 12, 7, 17, 38, 43] — sobram 3 jogo(s) do clube na página
 - tabela publicada x jogos — chile83:2305: Curicó Unido tabela [33, 6, 13, 14, 38, 58] jogos [36, 9, 13, 14, 46, 59] — sobram 3 jogo(s) do clube na página
 - tabela publicada x jogos — chile83:2305: Ñublense tabela [33, 9, 6, 18, 37, 51] jogos [36, 10, 6, 20, 39, 59] — sobram 3 jogo(s) do clube na página
+- rebaixados: RSSSF x Wikipédia: San Antonio Unido só na RSSSF (RSSSF (chile83, linha 2375)); marcado (não joga a edição seguinte)
+- rebaixados: RSSSF x Wikipédia: Ñublense só na RSSSF (RSSSF (chile83, linha 2375)); marcado (não joga a edição seguinte)
+- rebaixados: Colchagua, San Antonio Unido, Santiago Morning, Ñublense (fontes: RSSSF; Wikipédia e RSSSF)
 
 ### 1984
 
 - Só as tabelas da RSSSF (as páginas de 1984 a 1986 são as da Copa Chile; a "Second Level Cup" fica de fora).
-- só as tabelas (RSSSF)
+- a fase regular e as liguillas só com as tabelas; jogos das finais (RSSSF)
+- fases só com a tabela publicada (sem os jogos): Fase final (chilecup84:145); Primeira fase NORTE (chilecup84:119); Primeira fase SUR (chilecup84:130): os números delas entram na campanha da classificação
+- rebaixados: Deportes Laja, General Velásquez, Iván Mayo (fontes: Wikipédia)
 
 ### 1985
 
 - Só as tabelas da RSSSF (as páginas de 1984 a 1986 são as da Copa Chile; a "Second Level Cup" fica de fora).
-- só as tabelas (RSSSF)
+- a fase regular e as liguillas só com as tabelas; jogos das finais (RSSSF)
+- fases só com a tabela publicada (sem os jogos): Fase final A (chilecup85:152); Fase final B (chilecup85:159); Grupo do rebaixamento (chilecup85:166); Primeira fase NORTE (chilecup85:124); Primeira fase NORTE (chilecup85:129); Primeira fase SUR (chilecup85:136): os números delas entram na campanha da classificação
+- rebaixados das fontes não reconhecidos como clube desta edição: Santiago Morning (Santiago Morning, fora da edição)
+- rebaixados: Deportes Victoria, Super Lo Miranda (fontes: Wikipédia)
 
 ### 1986
 
 - Só as tabelas da RSSSF (as páginas de 1984 a 1986 são as da Copa Chile; a "Second Level Cup" fica de fora).
-- só as tabelas (RSSSF)
+- a fase regular e as liguillas só com as tabelas; jogos das finais (RSSSF)
+- fases só com a tabela publicada (sem os jogos): Fase final (chilecup86:156); Fase única NORTE (chilecup86:124); Fase única SUR (chilecup86:138): os números delas entram na campanha da classificação
 
 ### 1987
 
 - A fase regular só com as tabelas da RSSSF (os números delas entram na campanha); os jogos são os das liguillas de acesso e de descenso.
 - a fase regular só com as tabelas; jogos das liguillas (RSSSF)
+- fases só com a tabela publicada (sem os jogos): Primeira fase NORTE (chile87:99); Primeira fase SUR (chile87:115): os números delas entram na campanha da classificação
+- rebaixados: RSSSF x Wikipédia: Soinca Bata só na Wikipédia (ficha da Wikipédia (es_1987)); marcado (não joga a edição seguinte)
+- rebaixados: RSSSF x Wikipédia: Unión Santa Cruz só na RSSSF (nota da tabela publicada ("Relegated")); marcado (não joga a edição seguinte)
+- rebaixados das fontes não reconhecidos como clube desta edição: Deportes Santa Cruz (Deportes Santa Cruz, fora da edição)
+- rebaixados: Deportes Laja, Iván Mayo, Quintero Unido, Soinca Bata, Unión Santa Cruz (fontes: RSSSF; Wikipédia; Wikipédia e RSSSF)
 
 ### 1988
 
 - A fase regular só com as tabelas da RSSSF (os números delas entram na campanha); os jogos são os das liguillas de acesso e de descenso.
 - a fase regular só com as tabelas; jogos das liguillas (RSSSF)
-- fases só com a tabela publicada (sem os jogos): Grupo do rebaixamento (chile88:211): os números delas entram na campanha da classificação
+- fases só com a tabela publicada (sem os jogos): Fase final A (chile88:189); Fase final B (chile88:199); Grupo do rebaixamento (chile88:211); Primeira fase NORTE (chile88:153); Primeira fase SUR (chile88:169): os números delas entram na campanha da classificação
+- rebaixados: Malleco Unido (fontes: Wikipédia)
 
 ### 1989
 
 - A fase regular só com as tabelas da RSSSF (os números delas entram na campanha); os jogos são os das liguillas de acesso e de descenso.
 - a fase regular só com as tabelas; jogos das liguillas (RSSSF)
-- fases só com a tabela publicada (sem os jogos): Grupo do rebaixamento (chile89:190); Grupo do rebaixamento (chile89:199); Grupo do rebaixamento (chile89:208): os números delas entram na campanha da classificação
+- tabela publicada x jogos — chile89:232: Santiago Wanderers tabela [2, 1, 1, 0, 7, 4] jogos [3, 2, 1, 0, 11, 5] — sobram 1 jogo(s) do clube na página
+- tabela publicada x jogos — chile89:232: Unión San Felipe tabela [2, 1, 1, 0, 4, 3] jogos [3, 1, 1, 1, 5, 7] — sobram 1 jogo(s) do clube na página
+- fases só com a tabela publicada (sem os jogos): Grupo do rebaixamento A (chile89:190); Grupo do rebaixamento B (chile89:199); Grupo do rebaixamento C (chile89:208); Primeira fase NORTE (chile89:149); Primeira fase SUR (chile89:163); Primeira fase SUR (chile89:181): os números delas entram na campanha da classificação
+- rebaixados: Unión La Calera (fontes: Wikipédia)
 
 ### 1990
 
 - A fase regular só com as tabelas da RSSSF (os números delas entram na campanha); os jogos são os das liguillas de acesso e de descenso.
 - a fase regular só com as tabelas; jogos das liguillas (RSSSF)
-- fases só com a tabela publicada (sem os jogos): Grupo do rebaixamento (chile90:332); Grupo do rebaixamento (chile90:341); Grupo do rebaixamento (chile90:349); Segunda fase (chile90:323): os números delas entram na campanha da classificação
+- fases só com a tabela publicada (sem os jogos): Fase final A (chile90:323); Fase final B (chile90:341); Grupo do rebaixamento A (chile90:332); Grupo do rebaixamento B (chile90:349); Primeira fase NORTE (chile90:290); Primeira fase SUR (chile90:304): os números delas entram na campanha da classificação
+- rebaixados: Curicó Unido, Deportes Valdivia, General Velásquez, San Luis de Quillota (fontes: Wikipédia)
 
 ### 1991
 
 - A fase regular só com as tabelas da RSSSF (os números delas entram na campanha); os jogos são os das liguillas de acesso e de descenso.
 - a fase regular só com as tabelas; jogos das liguillas (RSSSF)
-- fases só com a tabela publicada (sem os jogos): Grupo do rebaixamento (chile91:791); Segunda fase (chile91:778); Segunda fase (chile91:781): os números delas entram na campanha da classificação
+- fases só com a tabela publicada (sem os jogos): Fase final A (chile91:778); Fase final B (chile91:781); Grupo do rebaixamento (chile91:791); Primeira fase NORTE (chile91:749); Primeira fase NORTE (chile91:752); Primeira fase SUR (chile91:761): os números delas entram na campanha da classificação
+- rebaixados: Cobreandino, Deportes Linares, Deportes Ovalle, Lozapenco, Ñublense (fontes: Wikipédia)
 
 ### 1992
 
@@ -437,20 +468,24 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 ### 1993
 
 - só as tabelas (RSSSF)
+- rebaixados: Magallanes (fontes: Wikipédia)
 
 ### 1994
 
 - só as tabelas (RSSSF)
+- rebaixados: Lota Schwager (fontes: Wikipédia)
 
 ### 1995
 
 - só as tabelas (RSSSF)
+- rebaixados: Unión La Calera (fontes: Wikipédia)
 
 ### 1996
 
 - A Tercera División da página (linha 1177 em diante) fica de fora.
 - As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
 - tabela publicada x jogos — chile96:802: Cobresal tabela [30, 16, 7, 7, 78, 43] jogos [30, 16, 7, 7, 76, 43] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- rebaixados: Colchagua (fontes: Wikipédia e RSSSF)
 
 ### 1997 Apertura
 
@@ -461,21 +496,26 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 
 - As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
 - tabela publicada x jogos — chile97:708: San Marcos de Arica tabela [15, 4, 2, 9, 21, 31] jogos [15, 4, 2, 9, 22, 31] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- rebaixados: Unión Santa Cruz (fontes: Wikipédia)
 
 ### 1998
 
 - A Tercera División da página (linha 1002 em diante) fica de fora.
+- rebaixados das fontes não reconhecidos como clube desta edição: Prov. Osorno (RSSSF chile98:999; Provincial Osorno, fora da edição)
+- rebaixados: Regional Atacama (fontes: Wikipédia e RSSSF)
 
 ### 1999
 
-- sem ocorrências
+- rebaixados: Colchagua (fontes: Wikipédia e RSSSF)
 
 ### 2000
 
 - O "APERTURA" (fase de grupos) e o "NACIONAL" (o campeonato de 30 rodadas) estão juntos na página: o Apertura vira fase ("Apertura").
+- rebaixados: Ñublense (fontes: Wikipédia e RSSSF)
 
 ### 2001
 
+- rebaixados: Deportes Linares (fontes: Wikipédia e RSSSF)
 - decidido fora de campo — Deportes Linares 0-1 Everton de Viña del Mar (2001-09-08): abandoned at 0-1 in 71'; result stood
 
 ### 2002
@@ -485,6 +525,7 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 - tabela publicada x jogos — chile02:1648: Deportes La Serena tabela [14, 4, 5, 5, 21, 23] jogos [15, 4, 5, 6, 22, 25] — a outra tabela publicada (chile02) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — chile02:1825: Magallanes tabela [14, 2, 4, 8, 16, 26] jogos [13, 2, 3, 8, 15, 25] — a outra tabela publicada (chile02) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — chile02:1825: San Marcos de Arica tabela [14, 2, 4, 8, 19, 30] jogos [13, 2, 3, 8, 18, 29] — a outra tabela publicada (chile02) fecha com os jogos: o erro é desta tabela
+- rebaixados: Deportes Iquique (fontes: Wikipédia e RSSSF)
 - abandonado/suspenso, sem valer — San Marcos de Arica Lota Schwager (2002-05-25): abandoned at 0-0 in 44'
 - abandonado/suspenso, sem valer — San Marcos de Arica 1-1 Magallanes (2002-06-08): abandoned at 1-1 in 85';
 
@@ -526,15 +567,20 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 - tabela publicada x jogos — chile05:1646: Fernández Vial tabela [26, 8, 5, 13, 34, 57] jogos [26, 8, 5, 13, 28, 43] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — chile05:1646: Deportes Copiapó tabela [26, 3, 7, 16, 26, 51] jogos [26, 3, 7, 16, 20, 42] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — chile05:1646: Naval de Talcahuano tabela [26, 5, 7, 14, 43, 53] jogos [26, 5, 7, 14, 23, 41] — a diferença vem de Ñublense x Naval de Talcahuano (2005-03-27), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- rebaixados: RSSSF x Wikipédia: Deportes Ovalle só na Wikipédia (ficha da Wikipédia (es_2005)); marcado (não joga a edição seguinte)
+- rebaixados: RSSSF x Wikipédia: Naval de Talcahuano só na Wikipédia (ficha da Wikipédia (es_2005)); marcado (não joga a edição seguinte)
+- rebaixados: RSSSF x Wikipédia: San Marcos de Arica só na Wikipédia (ficha da Wikipédia (es_2005)); marcado (não joga a edição seguinte)
+- rebaixados das fontes não reconhecidos como clube desta edição: Melipilla (RSSSF chile05:2224; Deportes Melipilla, fora da edição)
+- rebaixados: Deportes Ovalle, Naval de Talcahuano, San Marcos de Arica (fontes: Wikipédia)
 - abandonado/suspenso, sem valer — Ñublense 2-3 Naval de Talcahuano (2005-03-27): abandoned at 2-3 in 75';
 
 ### 2006
 
-- sem ocorrências
+- rebaixados: Magallanes (fontes: Wikipédia e RSSSF)
 
 ### 2007
 
-- sem ocorrências
+- rebaixados: Deportes Temuco (fontes: Wikipédia e RSSSF)
 
 ### 2008
 
@@ -543,25 +589,21 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 - tabela publicada x jogos — chile08:1867: Deportes Iquique tabela [22, 9, 5, 8, 23, 23] jogos [24, 10, 5, 9, 26, 26] — a outra tabela publicada (chile08) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — chile08:2272: Coquimbo Unido tabela [44, 20, 11, 13, 66, 51] jogos [46, 21, 11, 14, 69, 54] — sobram 2 jogo(s) do clube na página
 - tabela publicada x jogos — chile08:2272: Deportes Iquique tabela [44, 18, 14, 12, 50, 41] jogos [46, 19, 14, 13, 53, 44] — sobram 2 jogo(s) do clube na página
-- fases só com a tabela publicada (sem os jogos): Primeira fase (chile08:1455): os números delas entram na campanha da classificação
+- rebaixados: Fernández Vial (fontes: Wikipédia e RSSSF)
 
 ### 2009
 
 - Apertura e Clausura com a etapa regional (zonas Norte e Sul) e a nacional: a tabela de cada torneio inteiro é conferida com as duas etapas. as linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
-- tabela publicada x jogos — chile09:1495: San Luis de Quillota tabela [19, 8, 7, 4, 25, 12] jogos [16, 7, 6, 3, 22, 8] — a diferença vem de San Luis de Quillota x Deportes Copiapó (2009-02-07), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — chile09:1495: Coquimbo Unido tabela [19, 7, 5, 7, 21, 20] jogos [18, 7, 5, 6, 21, 18] — faltam 1 jogo(s) do clube na página
-- tabela publicada x jogos — chile09:1495: Naval de Talcahuano tabela [19, 6, 5, 8, 20, 24] jogos [18, 6, 4, 8, 19, 23] — faltam 1 jogo(s) do clube na página
+- tabela publicada x jogos — chile09:1495: San Luis de Quillota tabela [19, 8, 7, 4, 25, 12] jogos [18, 8, 7, 3, 25, 9] — a diferença vem de San Luis de Quillota x Deportes Copiapó (2009-02-07), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — chile09:1495: Deportes Copiapó tabela [19, 4, 5, 10, 12, 24] jogos [18, 3, 5, 10, 9, 24] — a diferença vem de San Luis de Quillota x Deportes Copiapó (2009-02-07), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — chile09:1645: San Luis de Quillota tabela [6, 2, 2, 2, 4, 6] jogos [5, 2, 2, 1, 4, 3] — a outra tabela publicada (chile09) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — chile09:1645: Deportes Copiapó tabela [6, 1, 1, 4, 4, 8] jogos [5, 0, 1, 4, 1, 8] — a outra tabela publicada (chile09) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — chile09:1944: San Luis de Quillota tabela [19, 11, 6, 2, 24, 12] jogos [21, 11, 7, 3, 26, 15] — sobram 2 jogo(s) do clube na página
 - tabela publicada x jogos — chile09:1944: Santiago Wanderers tabela [19, 10, 8, 1, 29, 12] jogos [21, 11, 9, 1, 32, 14] — sobram 2 jogo(s) do clube na página
 - tabela publicada x jogos — chile09:2376: Santiago Wanderers tabela [38, 19, 14, 5, 62, 31] jogos [40, 20, 15, 5, 65, 33] — sobram 2 jogo(s) do clube na página
-- tabela publicada x jogos — chile09:2376: San Luis de Quillota tabela [38, 19, 13, 6, 49, 24] jogos [37, 18, 13, 6, 48, 23] — a diferença vem de San Luis de Quillota x Deportes Copiapó (2009-02-07), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — chile09:2376: Coquimbo Unido tabela [38, 13, 12, 13, 49, 51] jogos [37, 13, 12, 12, 49, 49] — faltam 1 jogo(s) do clube na página
-- tabela publicada x jogos — chile09:2376: Naval de Talcahuano tabela [38, 10, 14, 14, 36, 50] jogos [37, 10, 13, 14, 35, 49] — faltam 1 jogo(s) do clube na página
+- tabela publicada x jogos — chile09:2376: San Luis de Quillota tabela [38, 19, 13, 6, 49, 24] jogos [39, 19, 14, 6, 51, 24] — a diferença vem de San Luis de Quillota x Deportes Copiapó (2009-02-07), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — chile09:2376: Deportes Copiapó tabela [38, 7, 9, 22, 27, 54] jogos [37, 6, 9, 22, 24, 54] — a diferença vem de San Luis de Quillota x Deportes Copiapó (2009-02-07), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- fases só com a tabela publicada (sem os jogos): Primeira fase (chile09:1460): os números delas entram na campanha da classificação
+- rebaixados: Deportes Melipilla (fontes: Wikipédia e RSSSF)
 - decidido fora de campo — San Luis de Quillota Deportes Copiapó (2009-02-07): in Limache; awarded
 
 ### 2010
@@ -571,17 +613,22 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 - tabela publicada x jogos — chile2010:1449: Rangers de Talca tabela [24, 8, 4, 12, 26, 33] jogos [23, 8, 4, 11, 25, 30] — a diferença vem de Rangers de Talca x Unión Temuco (2010-03-28), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — chile2010:2007: Curicó Unido tabela [14, 6, 4, 4, 19, 12] jogos [15, 6, 5, 4, 19, 12] — sobram 1 jogo(s) do clube na página
 - tabela publicada x jogos — chile2010:2007: Unión Temuco tabela [14, 6, 2, 6, 19, 22] jogos [15, 6, 3, 6, 19, 22] — sobram 1 jogo(s) do clube na página
+- rebaixados: Provincial Osorno (fontes: Wikipédia e RSSSF)
 - abandonado/suspenso, sem valer — Rangers de Talca 1-3 Unión Temuco (2010-03-28): abandoned at 1-3 in 79';
 
 ### 2011
 
-- fases só com a tabela publicada (sem os jogos): Clausura (chile2011:1460); Clausura (chile2011:1469); Primeira fase (chile2011:1482): os números delas entram na campanha da classificação
+- fases só com a tabela publicada (sem os jogos): Clausura A (chile2011:1460); Clausura B (chile2011:1469): os números delas entram na campanha da classificação
+- rebaixados: Deportes Copiapó (fontes: Wikipédia e RSSSF)
 
 ### 2012
 
 - A RSSSF e a Wikipédia em espanhol só têm as tabelas e as fases finais da Primera B de 2012.
 - a RSSSF e a Wikipédia só têm as tabelas e as fases finais
-- fases só com a tabela publicada (sem os jogos): Apertura (chile2012:212); Apertura (chile2012:221); Clausura (chile2012:238); Clausura (chile2012:247); Primeira fase (chile2012:262): os números delas entram na campanha da classificação
+- fases só com a tabela publicada (sem os jogos): Apertura A (chile2012:212); Apertura B (chile2012:221); Clausura A (chile2012:238); Clausura B (chile2012:247): os números delas entram na campanha da classificação
+- rebaixados: RSSSF x Wikipédia: Deportes Puerto Montt só na RSSSF (nota da tabela publicada ("Relegated")); marcado (não joga a edição seguinte)
+- rebaixados das fontes não reconhecidos como clube desta edição: D. Puerto Montt
+- rebaixados: Deportes Puerto Montt (fontes: RSSSF)
 
 ### 2013 Transición
 
@@ -591,27 +638,32 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 
 - A RSSSF e a Wikipédia em espanhol só têm as tabelas e a liguilla do 2º acesso.
 - fases só com a tabela publicada (sem os jogos): Apertura (chile2014:697); Clausura (chile2014:716): os números delas entram na campanha da classificação
+- rebaixados: Naval de Talcahuano (fontes: Wikipédia)
 
 ### 2014/15
 
-- sem ocorrências
+- rebaixados: Lota Schwager (fontes: Wikipédia)
 
 ### 2015/16
 
 - Os jogos são os da Wikipédia em espanhol (primeira e segunda rodada e a liguilla pós-temporada); da RSSSF ficam as tabelas e os jogos que a Wikipédia não traz (o mesmo jogo com outro nome de fase sai).
-- fases só com a tabela publicada (sem os jogos): Apertura (chile2016:671); Clausura (chile2016:714); Clausura (chile2016:735): os números delas entram na campanha da classificação
+- rebaixados: RSSSF x Wikipédia: Deportes Concepción só na Wikipédia (ficha da Wikipédia (es_2015-16)); marcado (não joga a edição seguinte)
+- rebaixados: Deportes Barnechea, Deportes Concepción (fontes: Wikipédia; Wikipédia e RSSSF)
 
 ### 2016/17
 
-- sem ocorrências
+- tabela publicada x jogos — chile2017:593: Santiago Morning tabela [28, 12, 6, 10, 36, 30] jogos [28, 12, 6, 10, 36, 29] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- tabela publicada x jogos — chile2017:593: Iberia tabela [28, 7, 7, 14, 41, 51] jogos [28, 7, 7, 14, 40, 51] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- tabela publicada x jogos — wiki-es_2016-17:512: Santiago Morning tabela [28, 12, 6, 10, 36, 30] jogos [28, 12, 6, 10, 36, 29] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- tabela publicada x jogos — wiki-es_2016-17:512: Iberia tabela [28, 7, 7, 14, 41, 51] jogos [28, 7, 7, 14, 40, 51] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 
 ### 2017 Transición
 
-- sem ocorrências
+- rebaixados: Iberia (fontes: Wikipédia e RSSSF)
 
 ### 2018
 
-- sem ocorrências
+- rebaixados: San Marcos de Arica (fontes: Wikipédia e RSSSF)
 
 ### 2019
 
@@ -621,6 +673,7 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 
 - A tabela da Wikipédia em espanhol (linha 2798) vem com vitórias, empates e derrotas zerados: fica fora da conferência; a da RSSSF fecha com os jogos.
 - tabela wiki-es_2020:2798 fora da conferência: tabela da Wikipédia com vitórias, empates e derrotas zerados (a da RSSSF, chile2020, fecha com os jogos)
+- rebaixados: Deportes Valdivia (fontes: Wikipédia e RSSSF)
 
 ### 2021
 
@@ -648,26 +701,30 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 - tabela publicada x jogos — wiki-es_2021:400: Unión San Felipe tabela [30, 10, 6, 14, 34, 40] jogos [30, 9, 6, 15, 32, 43] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_2021:400: Cobreloa tabela [30, 8, 9, 13, 35, 38] jogos [29, 7, 10, 12, 32, 38] — faltam 1 jogo(s) do clube na página
 - tabela publicada x jogos — wiki-es_2021:400: San Marcos de Arica tabela [30, 3, 7, 20, 16, 55] jogos [29, 9, 9, 11, 32, 35] — faltam 1 jogo(s) do clube na página
+- rebaixados: San Marcos de Arica (fontes: Wikipédia e RSSSF)
 
 ### 2022
 
-- sem ocorrências
+- rebaixados: Deportes Melipilla, Fernández Vial (fontes: Wikipédia)
 
 ### 2023
 
-- sem ocorrências
+- rebaixados: Deportes Puerto Montt (fontes: Wikipédia e RSSSF)
 
 ### 2024
 
 - As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
 - tabela publicada x jogos — chile2024:793: Deportes La Serena tabela [30, 21, 7, 2, 42, 15] jogos [30, 21, 7, 2, 43, 16] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — chile2024:793: Santiago Morning tabela [30, 11, 7, 12, 35, 35] jogos [30, 11, 7, 12, 36, 36] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- rebaixados: Deportes Barnechea (fontes: Wikipédia e RSSSF)
 
 ### 2025
 
 - campeão pela Wikipédia em espanhol (a lista da RSSSF vai até 2020)
+- rebaixados: Santiago Morning (fontes: Wikipédia e RSSSF)
 
 ### 2026
 
 - campeão pela Wikipédia em espanhol (a lista da RSSSF vai até 2020; D-30: a temporada terminou em 13/12/2026)
+- rebaixados: Rangers de Talca (fontes: Wikipédia)
 

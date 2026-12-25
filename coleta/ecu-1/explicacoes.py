@@ -93,3 +93,16 @@ EXPLICACOES: dict[str, list[str]] = {
     "1999": ["artilheiro Christian Bottero (Macará) com 25 gols, como a RSSSF e o El Universo (26/12/2002); a Wikipédia em "
              "espanhol dá 24 (EC-014)"],
 }
+
+
+# revisão de 23/12/2026, item 7: linhas com placar (ou de tabela) que o leitor comum não lê e ficam fora, com o
+# motivo (rsssf_sul.conferir_nao_lidas: o importador para em qualquer outra). Os motivos "FALTA NA COLETA" são
+# jogos da página que ainda não entram: pendência para a próxima rodada
+LINHAS_NAO_LIDAS: dict[str, str] = {
+    "2.Universidad Católica 22 19  8  4 25-24 28 [Quito]     Qualified":
+        "ecua73:34: V+E+D (19+8+4 = 31) diferente de J (22) na própria página (erro de digitação da RSSSF, "
+        "sem como saber qual número está errado): a linha fica fora da tabela",
+    "4.Dep. Cuenca          14  6  5  4 14-13 15":
+        "ecua86:269: V+E+D (6+5+4 = 15) diferente de J (14) na própria página (erro de digitação da RSSSF, "
+        "sem como saber qual número está errado): a linha fica fora da tabela",
+}

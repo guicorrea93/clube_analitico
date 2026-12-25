@@ -357,6 +357,87 @@ COPA = Copa(slug=SLUG, competicao=COMPETICAO, edicoes=EDICOES, fases=FASES, linh
             # cobranças de pênaltis da final de 2010 ("1-0 Miguel Ayala;   1-1 Hamilton Ricard;")
             ignorar=[r"^\d{1,2}-\d{1,2}\s+\D+[;,]\s+\d{1,2}-\d{1,2}\s+\D+"])
 
+# revisão de 23/12/2026, item 7: linhas com placar (ou de tabela) que o leitor comum não lê e ficam fora, com o
+# motivo (rsssf_sul.conferir_nao_lidas: o importador para em qualquer outra). Os motivos "FALTA NA COLETA" são
+# jogos da página que ainda não entram: pendência para a próxima rodada
+COPA.linhas_nao_lidas = {
+    "2.Colo Colo            22 13  2  1  6  41-24  28  (Santiago) - Classified":
+        "chile74:488: V+E+D (13+2+1 = 16) diferente de J (22) na própria página (erro de digitação da RSSSF, "
+        "sem como saber qual número está errado): a linha fica fora da tabela",
+    "3.Universidad de Chile 22 12  4  0  6  42-30  26  (Santiago) - Classified":
+        "chile74:489: V+E+D (12+4+0 = 16) diferente de J (22) na própria página (erro de digitação da RSSSF, "
+        "sem como saber qual número está errado): a linha fica fora da tabela",
+    "5.Santiago Morning     22  9  3  3  7  33-30  21  (Santiago)":
+        "chile74:491: V+E+D (9+3+3 = 15) diferente de J (22) na própria página (erro de digitação da RSSSF, "
+        "sem como saber qual número está errado): a linha fica fora da tabela",
+    "6.Magallanes           22  8  4  3  7  36-34  20  (Santiago)":
+        "chile74:492: V+E+D (8+4+3 = 15) diferente de J (22) na própria página (erro de digitação da RSSSF, "
+        "sem como saber qual número está errado): a linha fica fora da tabela",
+    "3.Coquimbo Unido        6  2  1  1  3   9- 9   6":
+        "chile79:30: V+E+D (2+1+1 = 4) diferente de J (6) na própria página (erro de digitação da RSSSF, sem "
+        "como saber qual número está errado): a linha fica fora da tabela",
+    "4.O'Higgins             6  2  0  1  3   6-18   5":
+        "chile79:31: V+E+D (2+0+1 = 3) diferente de J (6) na própria página (erro de digitação da RSSSF, sem "
+        "como saber qual número está errado): a linha fica fora da tabela",
+    "2.NAVAL                 6  3  0  2  1   9- 6   8  - Classified":
+        "chile79:35: V+E+D (3+0+2 = 5) diferente de J (6) na própria página (erro de digitação da RSSSF, sem "
+        "como saber qual número está errado): a linha fica fora da tabela",
+    "3.Green Cross           6  1  0  2  3   8-10   4":
+        "chile79:36: V+E+D (1+0+2 = 3) diferente de J (6) na própria página (erro de digitação da RSSSF, sem "
+        "como saber qual número está errado): a linha fica fora da tabela",
+    "4.Audax Italiano       10  2  1  3  5   9-13   8":
+        "chile79:43: V+E+D (2+1+3 = 6) diferente de J (10) na própria página (erro de digitação da RSSSF, sem "
+        "como saber qual número está errado): a linha fica fora da tabela",
+    "5.Santiago Morning     10  1  1  4  5   6-14   7":
+        "chile79:44: V+E+D (1+1+4 = 6) diferente de J (10) na própria página (erro de digitação da RSSSF, sem "
+        "como saber qual número está errado): a linha fica fora da tabela",
+    "1.O'HIGGINS             8  4  3  3  1  1  18- 8  13  - Classified":
+        "chile80:37: V+E+D (4+3+3 = 10) diferente de J (8) na própria página (erro de digitação da RSSSF, sem "
+        "como saber qual número está errado): a linha fica fora da tabela",
+    "2.MAGALLANES            8  5  1  1  0  2  16-11  12  - Classified":
+        "chile80:38: V+E+D (5+1+1 = 7) diferente de J (8) na própria página (erro de digitação da RSSSF, sem "
+        "como saber qual número está errado): a linha fica fora da tabela",
+    "4.Santiago Wanderers    8  1  1  3  0  4  13-15   6":
+        "chile80:40: V+E+D (1+1+3 = 5) diferente de J (8) na própria página (erro de digitação da RSSSF, sem "
+        "como saber qual número está errado): a linha fica fora da tabela",
+    "5.Audax Italiano        8  1  0  3  1  4   7-13   4":
+        "chile80:41: V+E+D (1+0+3 = 4) diferente de J (8) na própria página (erro de digitação da RSSSF, sem "
+        "como saber qual número está errado): a linha fica fora da tabela",
+    "3.SAN LUIS              8  2  1  4  0  2  15-14   9  - Classified":
+        "chile81:27: V+E+D (2+1+4 = 7) diferente de J (8) na própria página (erro de digitação da RSSSF, sem "
+        "como saber qual número está errado): a linha fica fora da tabela",
+    "4.Iquique               8  3  0  1  0  4  15-17   7":
+        "chile81:28: V+E+D (3+0+1 = 4) diferente de J (8) na própria página (erro de digitação da RSSSF, sem "
+        "como saber qual número está errado): a linha fica fora da tabela",
+    "3.UNIÓN ESPAÑOLA       10  4  0  3  0  3  14-15  11  - Classified":
+        "chile81:34: V+E+D (4+0+3 = 7) diferente de J (10) na própria página (erro de digitação da RSSSF, sem "
+        "como saber qual número está errado): a linha fica fora da tabela",
+    "4.Universidad de Chile 10  3  1  3  0  4  15-16  10":
+        "chile81:35: V+E+D (3+1+3 = 7) diferente de J (10) na própria página (erro de digitação da RSSSF, sem "
+        "como saber qual número está errado): a linha fica fora da tabela",
+    "6.Palestino            10  1  1  2  0  7  10-22   5":
+        "chile81:37: V+E+D (1+1+2 = 4) diferente de J (10) na própria página (erro de digitação da RSSSF, sem "
+        "como saber qual número está errado): a linha fica fora da tabela",
+    "1.IQUIQUE               8  4  2  4  1  0  17- 8  14  - Classified":
+        "chile82:24: V+E+D (4+2+4 = 10) diferente de J (8) na própria página (erro de digitação da RSSSF, sem "
+        "como saber qual número está errado): a linha fica fora da tabela",
+    "1.COLO COLO             3  3  0  0  0  0   6- 1   6  Winners":
+        "chile82:240: linha de tabela sem as colunas V-E-D (só J, gols e pontos): formato que o leitor não lê",
+    "3.Universidad de Chile  3  1  0  0  0  2   2- 5   2":
+        "chile82:242: V+E+D (1+0+0 = 1) diferente de J (3) na própria página (erro de digitação da RSSSF, sem "
+        "como saber qual número está errado): a linha fica fora da tabela",
+    "4.Cobreloa              3  0  0  1  0  2   1- 3   1":
+        "chile82:243: V+E+D (0+0+1 = 1) diferente de J (3) na própria página (erro de digitação da RSSSF, sem "
+        "como saber qual número está errado): a linha fica fora da tabela",
+    "3.ARICA                 8  3  2  4  0  1  18-12  12  - Classified":
+        "chile82:26: V+E+D (3+2+4 = 9) diferente de J (8) na própria página (erro de digitação da RSSSF, sem "
+        "como saber qual número está errado): a linha fica fora da tabela",
+    "4.Atacama               8  2  1  2  1  4  13-19   6":
+        "chile82:27: V+E+D (2+1+2 = 5) diferente de J (8) na própria página (erro de digitação da RSSSF, sem "
+        "como saber qual número está errado): a linha fica fora da tabela",
+}
+
+
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     importar(COPA, RELATORIO)

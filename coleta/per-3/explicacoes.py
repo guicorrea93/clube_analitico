@@ -71,3 +71,186 @@ EXPLICACOES: dict[str, list[str]] = {
              "nome de 2026. O José María Arguedas (junho) e o Corazón de León (agosto) foram excluídos pela LINFA: os jogos "
              "que faltavam saem 0-3 (\"awarded\")."],
 }
+
+
+# revisão de 23/12/2026, item 7: linhas com placar (ou de tabela) que o leitor comum não lê e ficam fora, com o
+# motivo (rsssf_sul.conferir_nao_lidas: o importador para em qualquer outra). Os motivos "FALTA NA COLETA" são
+# jogos da página que ainda não entram: pendência para a próxima rodada
+LINHAS_NAO_LIDAS: dict[str, str] = {
+    "1. Sport Vallejo ............  14  - 6 - 4 - 2 - 0 -  7 -  1   [Qualify to Etapa Nacional]":
+        "copaperu06:133: tabela no formato \"Pts - J - V - E - D - GP - GC\" (Copa Perú, com pontilhado), que o "
+        "leitor não lê; fica fora da conferência",
+    "2. Hospital Pucallpa ........   9  - 6 - 2 - 3 - 1 - 10 -  8   [Qualify to Etapa Nacional]":
+        "copaperu06:162: tabela no formato \"Pts - J - V - E - D - GP - GC\" (Copa Perú, com pontilhado), que o "
+        "leitor não lê; fica fora da conferência",
+    "1. Sport Victoria ...........  21  - 10 - 6 - 3 - 1 - 23 -  7   [Qualify to Etapa Nacional]":
+        "copaperu06:225: tabela no formato \"Pts - J - V - E - D - GP - GC\" (Copa Perú, com pontilhado), que o "
+        "leitor não lê; fica fora da conferência",
+    "2. Sport Huamanga ...........  21  - 10 - 6 - 3 - 1 - 19 - 10   [Qualify to Etapa Nacional]":
+        "copaperu06:226: tabela no formato \"Pts - J - V - E - D - GP - GC\" (Copa Perú, com pontilhado), que o "
+        "leitor não lê; fica fora da conferência",
+    "1. León de Huánuco ..........   9  - 4 - 3 - 0 - 1 -  8 -  4   [Qualify to Etapa Nacional]":
+        "copaperu06:249: tabela no formato \"Pts - J - V - E - D - GP - GC\" (Copa Perú, com pontilhado), que o "
+        "leitor não lê; fica fora da conferência",
+    "1. Senati F.C. ..............  10  - 4 - 3 - 1 - 0 - 15 -  2   [Qualify to Semifinals]":
+        "copaperu06:286: tabela no formato \"Pts - J - V - E - D - GP - GC\" (Copa Perú, com pontilhado), que o "
+        "leitor não lê; fica fora da conferência",
+    "2. Deportivo G.E.R. .........   5  - 4 - 1 - 2 - 1 -  5 -  4   [Qualify to Semifinals]":
+        "copaperu06:287: tabela no formato \"Pts - J - V - E - D - GP - GC\" (Copa Perú, com pontilhado), que o "
+        "leitor não lê; fica fora da conferência",
+    "1. Total Clean ..............  10  - 4 - 3 - 1 - 0 - 13 -  3   [Qualify to Semifinals]":
+        "copaperu06:299: tabela no formato \"Pts - J - V - E - D - GP - GC\" (Copa Perú, com pontilhado), que o "
+        "leitor não lê; fica fora da conferência",
+    "1. Universidad Andina .......  14  - 6 - 4 - 2 - 0 - 18 -  6   [Qualify to Etapa Nacional]":
+        "copaperu06:352: tabela no formato \"Pts - J - V - E - D - GP - GC\" (Copa Perú, com pontilhado), que o "
+        "leitor não lê; fica fora da conferência",
+    "1. Juan Aurich ..............  16  - 6 - 5 - 1 - 0 - 26 -  4   [Qualify to Etapa Nacional]":
+        "copaperu06:58: tabela no formato \"Pts - J - V - E - D - GP - GC\" (Copa Perú, com pontilhado), que o "
+        "leitor não lê; fica fora da conferência",
+    "1. Corazón Micaelino ........  15  - 6 - 5 - 0 - 1 - 12 -  1   [Qualify to Etapa Nacional]":
+        "copaperu06:78: tabela no formato \"Pts - J - V - E - D - GP - GC\" (Copa Perú, com pontilhado), que o "
+        "leitor não lê; fica fora da conferência",
+    "1. Sport Huamanga ...........   9  -  4 - 3 - 0 - 1 -  8 -  3   [Qualify to Etapa Nacional]":
+        "copaperu07:205: tabela no formato \"Pts - J - V - E - D - GP - GC\" (Copa Perú, com pontilhado), que o "
+        "leitor não lê; fica fora da conferência",
+    "1. Sport Victoria ...........  12  -  5 - 4 - 0 - 1 -  9 -  6   [Qualify to Etapa Nacional]":
+        "copaperu07:221: tabela no formato \"Pts - J - V - E - D - GP - GC\" (Copa Perú, com pontilhado), que o "
+        "leitor não lê; fica fora da conferência",
+    "1. Alianza Universidad ......  12  - 4 - 4 - 0 - 0 -  6 -  0   [Qualify to Etapa Nacional]":
+        "copaperu07:259: tabela no formato \"Pts - J - V - E - D - GP - GC\" (Copa Perú, com pontilhado), que o "
+        "leitor não lê; fica fora da conferência",
+    "1. Unión Minas ..............   9  - 4 - 3 - 0 - 1 -  6 -  2   [Qualify to Semifinals]":
+        "copaperu07:285: tabela no formato \"Pts - J - V - E - D - GP - GC\" (Copa Perú, com pontilhado), que o "
+        "leitor não lê; fica fora da conferência",
+    "1. Idunsa ...................  12  - 4 - 4 - 0 - 0 - 15 -  1   [Qualify to Semifinals]":
+        "copaperu07:298: tabela no formato \"Pts - J - V - E - D - GP - GC\" (Copa Perú, com pontilhado), que o "
+        "leitor não lê; fica fora da conferência",
+    "1. Deportivo Garcilaso ......  15  - 6 - 5 - 0 - 1 - 16 -  5   [Qualify to Etapa Nacional]":
+        "copaperu07:335: tabela no formato \"Pts - J - V - E - D - GP - GC\" (Copa Perú, com pontilhado), que o "
+        "leitor não lê; fica fora da conferência",
+    "1. Deportivo Curibamba ......  19  - 8 - 6 - 1 - 1 - 16 -  6   [Qualify to Etapa Nacional]":
+        "copaperu07:363: tabela no formato \"Pts - J - V - E - D - GP - GC\" (Copa Perú, com pontilhado), que o "
+        "leitor não lê; fica fora da conferência",
+    "1. Juan Aurich ..............  14  - 6 - 4 - 2 - 0 - 28 -  6   [Qualify to Etapa Nacional]":
+        "copaperu07:80: tabela no formato \"Pts - J - V - E - D - GP - GC\" (Copa Perú, com pontilhado), que o "
+        "leitor não lê; fica fora da conferência",
+    "1. Defensor Porvenir ........  13  - 6 - 4 - 1 - 1 - 12 -  6   [Qualify to Etapa Nacional]":
+        "copaperu08:120: tabela no formato \"Pts - J - V - E - D - GP - GC\" (Copa Perú, com pontilhado), que o "
+        "leitor não lê; fica fora da conferência",
+    "1. Comerciantes Unidos ......  14  - 6 - 4 - 2 - 0 -  9 -  2   [Qualify to Etapa Nacional, and wins Region II]":
+        "copaperu08:142: tabela no formato \"Pts - J - V - E - D - GP - GC\" (Copa Perú, com pontilhado), que o "
+        "leitor não lê; fica fora da conferência",
+    "2. Tecnológico Campo Verde ..   9  - 6 - 2 - 3 - 1 -  8 -  7   [Qualify to Etapa Nacional]":
+        "copaperu08:171: tabela com hífens entre as colunas, que o leitor não lê; fica fora da conferência",
+    "1. Sport Huamanga ...........  10  - 4 - 3 - 1 - 0 -  6 -  1   [Qualify to Etapa Nacional]":
+        "copaperu08:274: tabela no formato \"Pts - J - V - E - D - GP - GC\" (Copa Perú, com pontilhado), que o "
+        "leitor não lê; fica fora da conferência",
+    "1. Cobresol FC ..............   9  - 4 - 3 - 0 - 1 - 16 -  4   [Qualify to Region VII Semifinals]":
+        "copaperu08:295: tabela no formato \"Pts - J - V - E - D - GP - GC\" (Copa Perú, com pontilhado), que o "
+        "leitor não lê; fica fora da conferência",
+    "1. IDUNSA ...................  10  - 4 - 3 - 1 - 0 - 15 -  3   [Qualify to Region VII Semifinals]":
+        "copaperu08:308: tabela no formato \"Pts - J - V - E - D - GP - GC\" (Copa Perú, com pontilhado), que o "
+        "leitor não lê; fica fora da conferência",
+    "2. Atlético Huracán .........   4  - 4 - 1 - 1 - 2 -  9 - 10   [Qualify to Region VII Semifinals]":
+        "copaperu08:309: tabela no formato \"Pts - J - V - E - D - GP - GC\" (Copa Perú, com pontilhado), que o "
+        "leitor não lê; fica fora da conferência",
+    "1. Policial Santa Rosa ......  13  - 6 - 4 - 1 - 1 - 12 -  6   [Qualify to Etapa Nacional]":
+        "copaperu08:343: tabela no formato \"Pts - J - V - E - D - GP - GC\" (Copa Perú, com pontilhado), que o "
+        "leitor não lê; fica fora da conferência",
+    "1. Diablos Rojos ............  17  - 8 - 5 - 2 - 1 - 15 - 11   [Qualify to Etapa Nacional]":
+        "copaperu08:373: tabela no formato \"Pts - J - V - E - D - GP - GC\" (Copa Perú, com pontilhado), que o "
+        "leitor não lê; fica fora da conferência",
+    "1. Sport Huancayo ................   6 - 3 - 2 - 0 - 1 -  4 -  2   [Promoted to Primera División]":
+        "copaperu08:424: tabela no formato \"Pts - J - V - E - D - GP - GC\" (Copa Perú, com pontilhado), que o "
+        "leitor não lê; fica fora da conferência",
+    "2. Colegio Nacional de Iquitos ...   5 - 3 - 1 - 2 - 0 -  4 -  3   [Promoted to Primera División]":
+        "copaperu08:425: tabela no formato \"Pts - J - V - E - D - GP - GC\" (Copa Perú, com pontilhado), que o "
+        "leitor não lê; fica fora da conferência",
+    "3. Atlético Torino ...............   4 - 3 - 1 - 1 - 1 -  3 -  4   [To 2009 Segunda División]":
+        "copaperu08:426: tabela no formato \"Pts - J - V - E - D - GP - GC\" (Copa Perú, com pontilhado), que o "
+        "leitor não lê; fica fora da conferência",
+    "4. Cobresol F.C. .................   1 - 2 - 0 - 1 - 2 -  4 -  6   [To 2009 Segunda División]":
+        "copaperu08:427: tabela no formato \"Pts - J - V - E - D - GP - GC\" (Copa Perú, com pontilhado), que o "
+        "leitor não lê; fica fora da conferência",
+    "1. Atlético Torino ..........  12  - 5 - 4 - 0 - 1 - 21 -  2   [Qualify to Etapa Nacional]":
+        "copaperu08:65: tabela no formato \"Pts - J - V - E - D - GP - GC\" (Copa Perú, com pontilhado), que o "
+        "leitor não lê; fica fora da conferência",
+    "1. Renovación Pacífico .......  14  - 6 - 4 - 2 - 0 - 14 -  7   [Qualify to Etapa Nacional]":
+        "copaperu08:85: tabela no formato \"Pts - J - V - E - D - GP - GC\" (Copa Perú, com pontilhado), que o "
+        "leitor não lê; fica fora da conferência",
+    "1. Universitario Trujillo .... 18  - 8 - 8 - 0 - 2 - 21 -  5   [Qualified to Etapa Nacional]":
+        "copaperu09:118: tabela no formato \"Pts - J - V - E - D - GP - GC\" (Copa Perú, com pontilhado), que o "
+        "leitor não lê; fica fora da conferência",
+    "1. Tecnológico Campo Verde ..  13  - 6 - 4 - 1 - 1 - 15 - 11   [Qualified to Etapa Nacional]":
+        "copaperu09:175: tabela com hífens entre as colunas, que o leitor não lê; fica fora da conferência",
+    "1. Alianza Universidad ......  10  - 4 - 3 - 1 - 0 -  9 -  4   [Qualified to Etapa Nacional]":
+        "copaperu09:214: tabela no formato \"Pts - J - V - E - D - GP - GC\" (Copa Perú, com pontilhado), que o "
+        "leitor não lê; fica fora da conferência",
+    "1. León de Huánuco ..........  10  - 4 - 3 - 1 - 0 -  7 -  1   [Qualified to Etapa Nacional]":
+        "copaperu09:227: tabela no formato \"Pts - J - V - E - D - GP - GC\" (Copa Perú, com pontilhado), que o "
+        "leitor não lê; fica fora da conferência",
+    "1. Deportivo Municipal ......  10  - 4 - 3 - 1 - 0 - 18 -  3   [Qualified to Etapa Nacional]":
+        "copaperu09:264: tabela no formato \"Pts - J - V - E - D - GP - GC\" (Copa Perú, com pontilhado), que o "
+        "leitor não lê; fica fora da conferência",
+    "2  Olímpico Peruano .........   7  - 4 - 2 - 1 - 1 - 16 -  6":
+        "copaperu09:265: tabela no formato \"Pts - J - V - E - D - GP - GC\" (Copa Perú, com pontilhado), que o "
+        "leitor não lê; fica fora da conferência",
+    "2. San Lino .................   5  - 4 - 1 - 2 - 1 -  3 -  5   [To Semifinal]":
+        "copaperu09:289: tabela no formato \"Pts - J - V - E - D - GP - GC\" (Copa Perú, com pontilhado), que o "
+        "leitor não lê; fica fora da conferência",
+    "1. Unión Minas ..............  12  - 4 - 4 - 0 - 0 - 17 -  3   [To Semifinal]":
+        "copaperu09:301: tabela no formato \"Pts - J - V - E - D - GP - GC\" (Copa Perú, com pontilhado), que o "
+        "leitor não lê; fica fora da conferência",
+    "1. José María Arguedas ......  12  - 5 - 4 - 0 - 1 - 11 -  3   [Qualified to Etapa Nacional]":
+        "copaperu09:339: tabela no formato \"Pts - J - V - E - D - GP - GC\" (Copa Perú, com pontilhado), que o "
+        "leitor não lê; fica fora da conferência",
+    "1. Diablos Rojos ............  10  - 6 - 2 - 1 - 2 - 17 -  9   [Qualified to Etapa Nacional]":
+        "copaperu09:362: tabela no formato \"Pts - J - V - E - D - GP - GC\" (Copa Perú, com pontilhado), que o "
+        "leitor não lê; fica fora da conferência",
+    "1. Defensor San José ........  15  - 6 - 5 - 0 - 1 - 10 -  1   [Qualified to Etapa Nacional]":
+        "copaperu09:55: tabela no formato \"Pts - J - V - E - D - GP - GC\" (Copa Perú, com pontilhado), que o "
+        "leitor não lê; fica fora da conferência",
+    "1. San Francisco de Asís .....  13  - 6 - 4 - 1 - 1 - 11 -  7   [Qualified to Etapa Nacional]":
+        "copaperu09:76: tabela no formato \"Pts - J - V - E - D - GP - GC\" (Copa Perú, com pontilhado), que o "
+        "leitor não lê; fica fora da conferência",
+    "1. Universitario de Trujillo .  9  - 4 - 3 - 0 - 1 -  9 -  2   [To Semfinals]":
+        "peru2011:1019: tabela com hífens entre as colunas, que o leitor não lê; fica fora da conferência",
+    "1. Huallaga FBC ..............  9  - 4 - 3 - 0 - 1 - 11 -  1  [To Semifinals]":
+        "peru2011:1032: tabela no formato \"Pts - J - V - E - D - GP - GC\" (Copa Perú, com pontilhado), que o "
+        "leitor não lê; fica fora da conferência",
+    "2. Universidad Técnica .......  9  - 4 - 3 - 0 - 1 -  7 -  5  [To Semifinals - as best second place team]":
+        "peru2011:1033: tabela no formato \"Pts - J - V - E - D - GP - GC\" (Copa Perú, com pontilhado), que o "
+        "leitor não lê; fica fora da conferência",
+    "1. Univ. Nacional de Ucayali .  7  - 3 - 2 - 1 - 0 - 11 -  4   [To Etapa Nacional]":
+        "peru2011:1060: tabela com hífens entre as colunas, que o leitor não lê; fica fora da conferência",
+    "1. Los Tigres ................  7  - 3 - 2 - 1 - 0 -  9 -  1   [To Etapa Nacional]":
+        "peru2011:1072: tabela no formato \"Pts - J - V - E - D - GP - GC\" (Copa Perú, com pontilhado), que o "
+        "leitor não lê; fica fora da conferência",
+    "1. Alianza Universidad ......  14  - 6 - 4 - 2 - 0 - 13 -  4   [To Etapa Nacional]":
+        "peru2011:1143: tabela no formato \"Pts - J - V - E - D - GP - GC\" (Copa Perú, com pontilhado), que o "
+        "leitor não lê; fica fora da conferência",
+    "1. Sport Victoria ...........  15  - 6 - 5 - 0 - 1 - 17 -  6   [To Etapa Nacional]":
+        "peru2011:1174: tabela no formato \"Pts - J - V - E - D - GP - GC\" (Copa Perú, com pontilhado), que o "
+        "leitor não lê; fica fora da conferência",
+    "1. Defensor Zarumilla .......  13  - 6 - 4 - 1 - 1 - 12 -  4   [To Etapa Nacional]":
+        "peru2011:1194: tabela no formato \"Pts - J - V - E - D - GP - GC\" (Copa Perú, com pontilhado), que o "
+        "leitor não lê; fica fora da conferência",
+    "1. Sportivo Huracán .........  15  - 6 - 5 - 0 - 1 - 23 -  4  [To Semifinals]":
+        "peru2011:1227: tabela no formato \"Pts - J - V - E - D - GP - GC\" (Copa Perú, com pontilhado), que o "
+        "leitor não lê; fica fora da conferência",
+    "2. Unión Minas ..............  12  - 6 - 4 - 0 - 2 -  8 -  6  [To Semifinals]":
+        "peru2011:1228: tabela no formato \"Pts - J - V - E - D - GP - GC\" (Copa Perú, com pontilhado), que o "
+        "leitor não lê; fica fora da conferência",
+    "1. Real Garcilaso ...........  18  - 8 - 6 - 0 - 2 - 30 -  5   [To Etapa Nacional]":
+        "peru2011:1291: tabela no formato \"Pts - J - V - E - D - GP - GC\" (Copa Perú, com pontilhado), que o "
+        "leitor não lê; fica fora da conferência",
+    "1. Franciscano San Román ....  13  - 6 - 4 - 1 - 2 -  7 -  5   [To Etapa Nacional]":
+        "peru2011:1314: tabela no formato \"Pts - J - V - E - D - GP - GC\" (Copa Perú, com pontilhado), que o "
+        "leitor não lê; fica fora da conferência",
+    "33.Unidos por el Progreso (Chachapoyas)  6  2  1  1    6- 6      7       70      0":
+        "peru2015:1636: V+E+D (2+1+1 = 4) diferente de J (6) na própria página (erro de digitação da RSSSF, "
+        "sem como saber qual número está errado): a linha fica fora da tabela",
+    "26. Estudiantil CNI (Iquitos)            6  2  3  0    4- 3    9":
+        "peru2018:1751: V+E+D (2+3+0 = 5) diferente de J (6) na própria página (erro de digitação da RSSSF, "
+        "sem como saber qual número está errado): a linha fica fora da tabela",
+}

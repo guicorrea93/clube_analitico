@@ -17,7 +17,7 @@ Gerado por coleta/comum-sulamerica/copa_rsssf.py (configuração em coleta/ven-c
 | 1943/44 | 13 | Fase de grupos | Loyola | Dos Caminos | Loyola | 0 de 61 |
 | 1945 | 16 | Fase de grupos, Semifinal, Final | Dos Caminos | Deportivo Venezuela | Dos Caminos | 0 de 56 |
 | 1947 | 9 | Fase de grupos, Fase final (pontos corridos) | La Salle | Unión SC | La Salle | 0 de 38 |
-| 1948 | 11 | Fase de grupos, Final | Pampero | La Salle | Pampero | 0 de 47 |
+| 1948 | 12 | Fase de grupos, Final | Pampero | La Salle | Pampero | 0 de 47 |
 | 1949/50 | 0 |  | Deportivo Italia | Centro Atlético | Deportivo Italia | 0 de 0 |
 | 1952 | 10 | Fase de grupos | Universidad Central | Unión SC | Universidad Central | 0 de 39 |
 | 1953 | 17 | Fase de grupos, Semifinal, Final | Deportivo Vasco | Nuevos del Este | Deportivo Vasco | 0 de 58 |
@@ -53,7 +53,7 @@ Gerado por coleta/comum-sulamerica/copa_rsssf.py (configuração em coleta/ven-c
 | 1991 | 14 | Fase de grupos, Quartas de final, Semifinal, Final | Anzoátegui FC (1967) | Caracas FC | Anzoátegui | 0 de 36 |
 | 1992 | 0 |  | Trujillanos | Caracas FC | Trujillanos | 0 de 0 |
 | 1993 | 0 | Fase de grupos, Fase final (pontos corridos) | Caracas FC | Minervén | Caracas | 0 de 0 |
-| 1994 | 61 | Fase de grupos | Caracas FC | Trujillanos | Caracas | 0 de 155 |
+| 1994 | 62 | Fase de grupos | Caracas FC | Trujillanos | Caracas | 0 de 155 |
 | 1995 | 146 | Fase de grupos, Final | Universidad de Los Andes | Caracas FC | Universidad de Los Andes | 0 de 422 |
 | 2007 | 55 | Primeira fase, Segunda fase, Terceira fase, Quartas de final, Semifinal, Final | Aragua FC | Unión Atlético Maracaibo | Aragua | 107 de 150 |
 | 2008 | 62 | Primeira fase, Segunda fase, Terceira fase, Quartas de final, Semifinal, Final | Deportivo Anzoátegui | Estudiantes de Mérida | Deportivo Anzoátegui | 106 de 143 |
@@ -67,7 +67,7 @@ Gerado por coleta/comum-sulamerica/copa_rsssf.py (configuração em coleta/ven-c
 | 2016 | 76 | Primeira fase, Segunda fase, Terceira fase, Quartas de final, Semifinal, Final | Zulia FC | Estudiantes de Caracas SC | Zulia | 0 de 187 |
 | 2017 | 90 | Fase de grupos, Segunda fase, Terceira fase, Oitavas de final, Quartas de final, Semifinal, Final | Mineros de Guayana | Zamora FC | Mineros de Guayana | 0 de 258 |
 | 2018 | 62 | Fase de grupos, Dezesseis-avos de final, Oitavas de final, Quartas de final, Semifinal, Final | Zulia FC | Aragua FC | Zulia | 0 de 141 |
-| 2019 | 74 | Primeira fase, Segunda fase, Oitavas de final, Quartas de final, Semifinal, Final | Zamora FC | Monagas SC | Zamora | 0 de 175 |
+| 2019 | 76 | Primeira fase, Segunda fase, Oitavas de final, Quartas de final, Semifinal, Final | Zamora FC | Monagas SC | Zamora | 0 de 183 |
 | 2024 | 75 | Fase de grupos, Oitavas de final, Quartas de final, Semifinal, Final | Deportivo La Guaira | Metropolitanos | Deportivo La Guaira | 0 de 191 |
 | 2025 | 30 | Fase de grupos, Oitavas de final, Quartas de final, Semifinal, Final | Universidad Central | Carabobo FC | Universidad Central | 0 de 72 |
 
@@ -109,6 +109,6 @@ Gerado por coleta/comum-sulamerica/copa_rsssf.py (configuração em coleta/ven-c
 - 2007: a RSSSF chama de 2007/08 (final em abril de 2008)
 - 2024: das oitavas de final em diante pela RSSSF; fase de grupos (10 grupos de 3) pela Wikipédia em espanhol, sem datas
 
-**Regras do pacote:** W.O. com o placar dado e `resultado_especial` "wo"; pênaltis nos campos de pênaltis (o jogo fica empatado); campeão = vencedor da final (agregado, depois pênaltis), conferido com a Wikipédia; classificação calculada (fase alcançada, pontos, vitórias, saldo, gols pró); artilheiros pela contagem dos gols com autor quando ao menos 95% dos gols têm autor. Sem cartões; público e estádio só nos jogos ligados à ESPN (a RSSSF não traz).
+**Regras do pacote:** W.O. com o placar dado e `resultado_especial` "wo"; pênaltis nos campos de pênaltis (o jogo fica empatado); campeão = vencedor da final (agregado, depois pênaltis), conferido com a Wikipédia; classificação calculada (fase alcançada, pontos, vitórias, saldo, gols pró); artilheiros pela contagem dos gols com autor quando ao menos 95% dos gols têm autor e uma 2ª fonte confere (D-75). Sem cartões; público só nos jogos ligados à ESPN; estádio e cidade da ESPN ou, sem ela, do local que a RSSSF escreve ao lado do jogo; prorrogação na observação ("com prorrogação").
 
 **Datas da Wikipédia em espanhol:** 172 jogos que a RSSSF e a ESPN deixam sem data ganharam a da página da edição na Wikipédia (mesmo mandante, visitante e placar; nota na observação). 3 datas da página ficaram de fora: ano fora da edição ou data fora da ordem das fases (erro de digitação da Wikipédia; RC5-031).

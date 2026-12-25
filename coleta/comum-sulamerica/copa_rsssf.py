@@ -27,6 +27,7 @@ from dataclasses import dataclass, field
 from datetime import date, datetime, timedelta
 from pathlib import Path
 
+import ordem_final
 import rsssf_sul
 
 RAIZ = Path(__file__).resolve().parent.parent.parent
@@ -91,6 +92,10 @@ class Copa:
     fuso: object = None                  # função(datetime UTC) -> datetime local (horário do país)
     espn_corrige: bool = False           # True: nos jogos ligados, o mando e a data da ESPN valem mais que os da fonte
     # (Copa Chile e Colômbia, onde o estádio da ESPN confirma; não na Argentina, com muitos jogos em campo neutro)
+    artilheiros_2a_fonte: dict = field(default_factory=dict)   # temporada -> 2ª fonte que confere os artilheiros da
+    # contagem dos gols com autor (D-75, 16/12/2026: artilheiro só onde duas fontes se conferem; sem ela, nenhum)
+    linhas_nao_lidas: dict = field(default_factory=dict)   # linha da página com placar que o leitor não lê -> motivo
+    # (revisão de 23/12/2026, item 7: o importador para em toda linha com placar não lida que não está aqui)
 
 
 _FIM_ESPN = ("STATUS_FULL_TIME", "STATUS_FINAL", "STATUS_FINAL_AET", "STATUS_FINAL_PEN")
@@ -196,15 +201,84 @@ def _casar_espn(copa: Copa, ed: EdicaoCopa, jogos: list[dict], sem_nome_espn: Co
 
 
 def _wo(x: rsssf_sul.Jogo) -> tuple[int, int, str] | None:
-    """W.O. "[awarded 3-0, Peñarol forfeited]": (gols do mandante, do visitante, observação)."""
+    """W.O. "[awarded 3-0, Peñarol forfeited]": (gols do mandante, do visitante, observação). O placar dado é o que o leitor
+    comum achou (gm_of: "awarded 3-0", "awd [0-3]", "not played, awarded": ARGCL-002, 24/12/2026) ou o da nota."""
     if x.especial not in ("awd", "wo"):
         return None
     m = re.search(r"award(?:ed)?\s+(\d{1,2})\s*-\s*(\d{1,2})", x.nota, re.I)
     quem = re.search(r"(?:^|[,;]\s*)([^,;\[]+?)\s+(?:forfeited|withdrew|did not (?:show|appear|turn up))", x.nota, re.I)
-    if not m:
+    if x.gm_of is not None:
+        gm, gv = x.gm_of, x.gv_of
+    elif m:
+        gm, gv = int(m.group(1)), int(m.group(2))
+    else:
         return None
-    obs = f"W.O.: {quem.group(1).strip()} não compareceu" if quem else f"W.O. (nota da fonte: {x.nota})"
-    return int(m.group(1)), int(m.group(2)), obs
+    if quem:
+        obs = f"W.O.: {quem.group(1).strip()} não compareceu"
+    elif re.search(r"not played", x.nota, re.I):
+        quando = re.search(r"awarded on (\d{4}) (\w{3}) (\d{1,2})", x.nota)
+        obs = "W.O.: jogo não disputado, resultado dado fora de campo" + (
+            f" ({quando.group(3)} {quando.group(2)} {quando.group(1)})" if quando else "")
+    else:
+        obs = f"W.O. (nota da fonte: {x.nota})"
+    return gm, gv, obs
+
+
+# local do jogo nas notas da RSSSF (ARGCL-005, ARGSC-002, ARGSI-001, ARGTC-003, 24/12/2026): "Gigante de Arroyito, Rosario,
+# S" (estádio, cidade e a letra da província), "Hazza bin Zayed, Al Ain, UAE" (país), "(Mario Alberto Kempes, Córdoba, X)",
+# "at Provincial Juan Gilberto Funes", "Único Ciudad de La Plata" (só o estádio), "in Zipaquira" (só a cidade); "aet" e
+# "pso" saem da nota (a prorrogação vai para a observação em português; os pênaltis já estão nas colunas)
+_KW_NOTA = re.compile(r"(?i)\babd\b|abandon|award|suspend|remain|closed doors|postpon|played|replay|annul|stood|originally|"
+                      r"progressed|deducted|points|walk ?over|forfeit|interrupt|continued|\bpen\b|\dpen|\bleg\b|\bor\b|"
+                      r"\bwinners?\b|\bon\b|\?")
+_ESTADIO = re.compile(r"(?i)\b(Estadio|Stadium|Bicentenario|Provincial|Municipal|Monumental|Arena|Coliseo|Centenario|Único|"
+                      r"Unico|Polideportivo)\b")
+
+
+def _local(nota: str) -> tuple[str, str | None, str | None, bool, bool]:
+    """(nota sem o local, sem "aet" e sem "pso"; estádio; cidade; prorrogação; pso) da nota de um jogo da RSSSF."""
+    s = (nota or "").strip()
+    if s.startswith("(") and s.endswith(")"):
+        s = s[1:-1].strip()
+    partes = [x.strip() for x in s.split(",")] if s else []
+    aet = pso = False
+    resto = []
+    for x in partes:
+        xl = x.lower().strip(" .")
+        if xl in ("aet", "a.e.t", "et", "pror", "after extra time"):
+            aet = True
+        elif xl in ("pso", "on pen", "pen"):
+            pso = True
+        else:
+            resto.append(x)
+    estadio = cidade = None
+    if len(resto) >= 3 and re.fullmatch(r"[A-Z]|[A-Z]{3}", resto[-1]) and not _KW_NOTA.search(resto[-3] + " " + resto[-2]) \
+            and not re.search(r"\d", resto[-3] + resto[-2]):
+        estadio, cidade, resto = resto[-3], resto[-2], resto[:-3]
+    elif len(resto) == 1 and (mi := re.fullmatch(r"\(?in ([A-ZÀ-Ý][^,;()\d]+?)\)?", resto[0])):
+        cidade, resto = mi.group(1).strip(), []
+    elif len(resto) == 1 and (ma := re.fullmatch(r"(?:played )?at (.+)", resto[0])) and _ESTADIO.search(ma.group(1)) \
+            and not _KW_NOTA.search(ma.group(1)):
+        estadio, resto = ma.group(1).strip(), []
+    elif len(resto) == 1 and _ESTADIO.search(resto[0]) and not _KW_NOTA.search(resto[0]) and not re.search(r"\d", resto[0]):
+        estadio, resto = resto[0], []
+    if estadio is None and cidade is None and not aet and not pso:
+        return nota or "", None, None, False, False
+    return ", ".join(resto), estadio, cidade, aet, pso
+
+
+def _prorrogacao(x: rsssf_sul.Jogo, aet: bool, sep, gm, gv) -> str:
+    """Observação da prorrogação (PERTI-002, URUSC-001, 24/12/2026): "com prorrogação", com o placar do tempo normal quando
+    a página o dá ("[0-3 et]", já na nota) ou quando todos os gols têm minuto (gols até o 90)."""
+    if not (x.prorrogacao or aet) or x.placar_90:
+        return ""
+    if sep and gm is not None and len(sep[0]) == gm and len(sep[1]) == gv and \
+            all(str(g.get("minuto") or "").isdigit() for g in sep[0] + sep[1]) and \
+            not any(91 <= int(g["minuto"]) <= 99 for g in sep[0] + sep[1]):   # "91": acréscimo ou prorrogação? não se sabe
+        a, b = (sum(1 for g in lado if int(g["minuto"]) <= 90) for lado in sep)
+        if (a, b) != (gm, gv):
+            return f"com prorrogação ({a}-{b} no tempo normal)"
+    return "com prorrogação"
 
 
 def _autores_inteiros(ls: list[str], linha: int) -> str:
@@ -259,6 +333,9 @@ def ler_edicao(copa: Copa, ed: EdicaoCopa) -> tuple[list[rsssf_sul.Jogo], list[r
         fim = len(ls) if fim is None else fim
         # "Cúcuta  o/w Tolima  [awarded 0-3]" (Copa Colombia 2020): o leitor comum só conhece "w/o"; vira "awd"
         trecho = [re.sub(r"(?<=\S)\s+o/w\s+(?=\S)", "  awd ", l) for l in ls[ini:fim]]
+        # ida e volta numa linha com dois espaços antes do visitante ("El Vigía   4-0 2-2  Deportivo JBL", Copa Venezuela
+        # 2019): um espaço só, como o _ida_e_volta espera (antes a linha não era lida)
+        trecho = [re.sub(r"(\s\d{1,2}-\d{1,2} \d{1,2}-\d{1,2})\s{2,}(?=[A-ZÀ-Ý])", r"\1 ", l) for l in trecho]
         for rx, troca in copa.trocas + ed.trocas:
             trecho = [re.sub(rx, troca, l) for l in trecho]
         a0, a1 = ed.anos_leitura or (ed.ano_inicio, ed.ano_fim)
@@ -416,7 +493,9 @@ def importar(copa: Copa, relatorio: Path) -> None:
             grupos = sorted({j["grupo"] for j in js if j["grupo"]} | {t.grupo for t in tabs if (t.fase or padrao) == f and t.grupo})
             pares = Counter(frozenset((j["m"], j["v"])) for j in js) or Counter({frozenset(): 1})
             # fase com tabela publicada é de pontos (grupos); sem tabela, mata-mata, salvo as declaradas na copa
-            liga = f in fase_tab or ed.pontos or f in copa.fases_pontos
+            # ECU3-001 (24/12/2026): também a fase que é de pontos corridos pelos jogos (grupo de 3 ou mais, todos contra
+            # todos), mesmo sem tabela legível nem declaração na copa
+            liga = f in fase_tab or ed.pontos or f in copa.fases_pontos or ordem_final.de_pontos_corridos(js)
             tipo = ("grupos" if len(grupos) >= 2 else "liga") if liga else "mata_mata"
             serie = "pontos_corridos" if liga else ("ida_volta" if max(pares.values()) > 1 else "jogo_unico")
             L["fases"].append([ed.temporada, k, f, tipo, len(grupos) if tipo == "grupos" else None, serie, ""])
@@ -449,8 +528,12 @@ def importar(copa: Copa, relatorio: Path) -> None:
                     for g in gs:
                         L["gols"].append([pid, lado, g["jogador"], g["minuto"], g["acrescimo"], g["tipo"], _fonte(x.texto)[0]])
                         autor_ed += 1
-            obs = [j["obs"]] + ([x.nota] if x.nota and not j["obs"] and not re.search(r"\bpen\b|\dpen", x.nota) else []) + \
-                j.get("obs_espn", [])
+            nota, est_n, cid_n, aet_n, pso_n = _local(x.nota) if not x.texto.startswith("wiki") else (x.nota, None, None,
+                                                                                                    False, False)
+            obs = [j["obs"]] + ([nota] if nota and not j["obs"] and not re.search(r"\bpen\b|\dpen", nota) else []) + \
+                [_prorrogacao(x, aet_n, sep, j["gm"], j["gv"])] + \
+                (["decidido nos pênaltis (a fonte não dá o placar)"] if pso_n and j["pm"] is None and
+                 not re.search(r"\bpen", x.nota or "") else []) + j.get("obs_espn", [])
             # vencedor nos pênaltis sem o placar ("(Colo Colo on pen)", "[U.E. on pen ?]", "(Everton pen)"; CHICOPA-003)
             if j["pm"] is None and (mv := re.search(r"([A-Za-zÀ-ÿ.'’ -]*?[A-Za-zÀ-ÿ.])\s+(?:on\s+)?pen(?:alties)?\b\s*(\?)?",
                                                    x.nota or "")):
@@ -459,7 +542,8 @@ def importar(copa: Copa, relatorio: Path) -> None:
                 obs.append(f"vencedor nos pênaltis: {w_}{' (com dúvida na fonte)' if mv.group(2) else ''}; "
                            f"a fonte não dá o placar")
             fonte, fonte_id = _fonte(x.texto)
-            hora = estadio = cidade = publico = None
+            hora = publico = None
+            estadio, cidade = est_n, cid_n
             if x.texto.startswith("wiki"):   # jogo do extras: o que o leitor da Wikipédia trouxe (atributos opcionais do Jogo)
                 hora, estadio, cidade, publico = (getattr(x, "hora", None), getattr(x, "estadio", None),
                                                   getattr(x, "cidade", None), getattr(x, "publico", None))
@@ -467,7 +551,9 @@ def importar(copa: Copa, relatorio: Path) -> None:
                     estadio, _, cid = x.local.rpartition(", ") if ", " in x.local else (x.local, "", "")
                     cidade = cidade or cid or None
             if j.get("espn"):
-                _, hora, estadio, cidade, publico, eid_espn = j["espn"]
+                _, hora, est_e, cid_e, publico, eid_espn = j["espn"]
+                if est_e or not estadio:   # o estádio da ESPN vale; sem ele, fica o da RSSSF
+                    estadio, cidade = est_e, cid_e or (cidade if not est_e else None)
                 fonte_id += f" espn:{eid_espn}"
             L["partidas"].append([pid, ed.temporada, j["fase"], j["grupo"], x.rodada if j["fase"] in fases_pontos else None, x.data, hora, j["m"], j["v"], j["gm"],
                                   j["gv"], j["pm"], j["pv"], j["esp"], estadio, cidade, publico, fonte, fonte_id,
@@ -558,14 +644,16 @@ def importar(copa: Copa, relatorio: Path) -> None:
                 L["tabelas_publicadas"].append([ed.temporada, t.fase or padrao, t.grupo, r.get("pos"), r.get("nome"), c,
                                                 r.get("j"), r.get("v"), r.get("e"), r.get("d"), r.get("gp"), r.get("gc"), r.get("pts"),
                                                 f"RSSSF ({t.fonte}, linha {t.linha})"])
-        # artilheiros: contagem dos gols com autor (quando quase todos os gols têm autor)
-        if gols_ed and autor_ed >= 0.95 * gols_ed:
+        # artilheiros: contagem dos gols com autor (quando quase todos os gols têm autor), só onde uma 2ª fonte confere
+        # (D-75, 16/12/2026; CHISC-001, BOLPO-002, ARGSC-003, ARGTC-005: sem ela, nenhum)
+        if gols_ed and autor_ed >= 0.95 * gols_ed and ed.temporada in copa.artilheiros_2a_fonte:
             cont = Counter((g[2], g[1]) for g in L["gols"] if g[0].startswith(eid + "-") and g[5] != "contra")
             topo = max(cont.values(), default=0)
             for (jog, c), ng in sorted(cont.items()):
                 if ng == topo:
                     fontes_g = " + ".join(dict.fromkeys(g[6] for g in L["gols"] if g[0].startswith(eid + "-"))) or "RSSSF"
-                    L["artilheiros"].append([ed.temporada, jog, c, ng, f"contagem dos gols com autor ({fontes_g})"])
+                    L["artilheiros"].append([ed.temporada, jog, c, ng, f"contagem dos gols com autor ({fontes_g}), "
+                                             f"conferida com {copa.artilheiros_2a_fonte[ed.temporada]}"])
         wiki = copa.campeoes_wiki.get(ed.temporada)
         wiki_c = copa.clube(wiki, ed.ano_inicio) if wiki else None
         finais = [_fonte(j["x"].texto)[0] for j in jogos if j["fase"] == "Final"]
@@ -613,8 +701,9 @@ def importar(copa: Copa, relatorio: Path) -> None:
     rel += ["", "**Regras do pacote:** W.O. com o placar dado e `resultado_especial` \"wo\"; pênaltis nos campos de pênaltis "
             "(o jogo fica empatado); campeão = vencedor da final (agregado, depois pênaltis), conferido com a Wikipédia; "
             "classificação calculada (fase alcançada, pontos, vitórias, saldo, gols pró); artilheiros pela contagem dos "
-            "gols com autor quando ao menos 95% dos gols têm autor. Sem cartões; público e estádio só nos jogos ligados à "
-            "ESPN (a RSSSF não traz)."]
+            "gols com autor quando ao menos 95% dos gols têm autor e uma 2ª fonte confere (D-75). Sem cartões; público só "
+            "nos jogos ligados à ESPN; estádio e cidade da ESPN ou, sem ela, do local que a RSSSF escreve ao lado do jogo; "
+            "prorrogação na observação (\"com prorrogação\")."]
     if casados_espn:
         rel += ["", f"**ESPN:** jogos ligados a um jogo da ESPN (mesmos clubes, mando e placar; data até 1 dia), de onde vêm "
                 f"hora, estádio, cidade e público; {datas_espn} jogos sem data na RSSSF ou na Wikipédia ganharam a da ESPN"
@@ -635,6 +724,9 @@ def importar(copa: Copa, relatorio: Path) -> None:
     if sem_nome:
         rel += ["", "**Linhas sem clube reconhecido (fora do pacote):**", ""] + [f"- {s}" for s in sem_nome]
     relatorio.write_text("\n".join(rel) + "\n", encoding="utf-8")
+    velhas = rsssf_sul.conferir_nao_lidas(copa.linhas_nao_lidas)
+    if velhas:
+        print(f"  linhas_nao_lidas que não aparecem mais (tirar da lista): {velhas}")
     print(f"{copa.slug}: {len(copa.edicoes)} edições, {len(L['partidas'])} jogos, {len(L['clubes'])} clubes; "
           f"{len(sem_nome)} linhas sem clube")
     for s in sem_nome[:40]:

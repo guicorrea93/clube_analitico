@@ -21,7 +21,7 @@ Gerado por `python coleta/col-2/importar.py`. Pacote em `data/coleta/col-2/pacot
 | 1993 | 14 | 0 (0) | 0 | 0 | 0 / 0 | Cortuluá | RSSSF (col93, Final Ranking) |
 | 1994 | 14 | 0 (0) | 0 | 0 | 0 / 0 | Deportes Tolima | RSSSF (col94, Final Ranking) |
 | 1995 | 14 | 114 (114) | 222 | 0 | 0 / 3 | Atlético Bucaramanga | RSSSF (col95, Final Ranking) e jogos |
-| 1995/96 | 14 | 200 (200) | 462 | 0 | 2 / 5 | Cúcuta Deportivo | RSSSF (col96, Final Ranking) e jogos |
+| 1995/96 | 14 | 201 (201) | 462 | 0 | 3 / 4 | Cúcuta Deportivo | RSSSF (col96, Final Ranking) e jogos |
 | 1996/97 | 16 | 108 (108) | 233 | 0 | 0 / 3 | Unicosta | RSSSF (col97, Final Ranking) e jogos |
 | 1997 | 16 | 30 (30) | 61 | 0 | 0 / 1 | Atlético Huila | RSSSF (col97, Final Ranking) e jogos |
 | 1998 | 16 | 36 (36) | 81 | 0 | 0 / 0 | Deportivo Pasto | RSSSF (col98, Final Ranking) e jogos |
@@ -38,7 +38,7 @@ Gerado por `python coleta/col-2/importar.py`. Pacote em `data/coleta/col-2/pacot
 | 2009 | 18 | 380 (380) | 900 | 0 | 8 / 0 | Cortuluá | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2010 | 18 | 352 (352) | 863 | 0 | 3 / 0 | Águilas Doradas | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2011 | 18 | 356 (356) | 861 | 0 | 1 / 1 | Deportivo Pasto | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2012 | 19 | 379 (379) | 976 | 0 | 4 / 2 | Alianza FC | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2012 | 19 | 380 (380) | 978 | 0 | 5 / 1 | Alianza FC | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2013 | 18 | 380 (380) | 980 | 0 | 4 / 2 | Uniautónoma | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2014 | 18 | 368 (368) | 887 | 0 | 4 / 0 | Jaguares de Córdoba | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2015 | 16 | 282 (282) | 718 | 0 | 2 / 1 | Atlético Bucaramanga | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
@@ -85,14 +85,15 @@ Gerado por `python coleta/col-2/importar.py`. Pacote em `data/coleta/col-2/pacot
 - tabela publicada x jogos — wiki-es_1992:1244: Atlético Buenaventura tabela [12, 4, 5, 3, 16, 17] jogos [10, 3, 3, 4, 14, 18] — faltam 2 jogo(s) do clube na página
 - tabela publicada x jogos — wiki-es_1992:1244: Alianza FC tabela [12, 2, 6, 4, 11, 11] jogos [10, 3, 4, 3, 10, 8] — faltam 2 jogo(s) do clube na página
 - tabela publicada x jogos — wiki-es_1992:1244: Leones FC tabela [12, 0, 5, 7, 8, 20] jogos [10, 1, 6, 3, 11, 14] — faltam 2 jogo(s) do clube na página
+- rebaixados das fontes não reconhecidos como clube desta edição: Real Cartagena (Real Cartagena, fora da edição)
 
 ### 1993
 
-- sem ocorrências
+- rebaixados das fontes não reconhecidos como clube desta edição: Deportes Tolima (Deportes Tolima, fora da edição)
 
 ### 1994
 
-- sem ocorrências
+- rebaixados das fontes não reconhecidos como clube desta edição: Atlético Bucaramanga (Atlético Bucaramanga, fora da edição)
 
 ### 1995
 
@@ -113,6 +114,7 @@ Gerado por `python coleta/col-2/importar.py`. Pacote em `data/coleta/col-2/pacot
 - tabela publicada x jogos — wiki-es_1995:923: El Cóndor tabela [10, 0, 3, 7, 4, 14] jogos [10, 0, 3, 7, 5, 14] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela col95:65 fora da conferência: é a tabela do hexagonal final, quebrada em duas pela linha "3 Alianza Llanos" (sem ponto); a mesma tabela está na página da Wikipédia (wiki-es_1995:923), que entra na conferência
 - tabela col95:68 fora da conferência: segunda metade da tabela do hexagonal final (ver col95:65)
+- rebaixados das fontes não reconhecidos como clube desta edição: Cúcuta Deportivo (Cúcuta Deportivo, fora da edição)
 
 ### 1995/96
 
@@ -133,14 +135,13 @@ Gerado por `python coleta/col-2/importar.py`. Pacote em `data/coleta/col-2/pacot
 - tabela publicada x jogos — col96:1128: Cartago FC tabela [14, 1, 6, 7, 10, 18] jogos [9, 1, 4, 4, 7, 12] — a outra tabela publicada (col96) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — col96:1335: Unicosta tabela [14, 7, 3, 4, 21, 17] jogos [14, 7, 3, 4, 23, 17] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — col96:1335: Alianza Llanos tabela [14, 5, 1, 8, 14, 18] jogos [13, 5, 1, 7, 14, 16] — faltam 1 jogo(s) do clube na página
-- tabela publicada x jogos — col96:1465: Cúcuta Deportivo tabela [6, 4, 2, 0, 10, 5] jogos [5, 4, 1, 0, 10, 5] — faltam 1 jogo(s) do clube na página
-- tabela publicada x jogos — col96:1465: Leones FC tabela [6, 3, 2, 1, 9, 5] jogos [5, 3, 1, 1, 9, 5] — faltam 1 jogo(s) do clube na página
-- tabela publicada x jogos — col96:1497: Cúcuta Deportivo tabela [6, 4, 2, 0, 7, 2] jogos [2, 1, 1, 0, 1, 0] — faltam 4 jogo(s) do clube na página
+- tabela publicada x jogos — col96:1497: Cúcuta Deportivo tabela [6, 4, 2, 0, 7, 2] jogos [2, 1, 1, 0, 1, 0] — a outra tabela publicada (col96) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — col96:1497: Girardot FC tabela [6, 2, 3, 1, 6, 4] jogos [2, 0, 1, 1, 0, 1] — a outra tabela publicada (col96) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — col96:1497: Dimerco Popayán tabela [6, 1, 3, 2, 4, 5] jogos [2, 1, 1, 0, 1, 0] — a outra tabela publicada (col96) fecha com os jogos: o erro é desta tabela
-- tabela publicada x jogos — col96:1497: Leones FC tabela [6, 0, 2, 4, 2, 8] jogos [2, 0, 1, 1, 0, 1] — faltam 4 jogo(s) do clube na página
+- tabela publicada x jogos — col96:1497: Leones FC tabela [6, 0, 2, 4, 2, 8] jogos [2, 0, 1, 1, 0, 1] — a outra tabela publicada (col96) fecha com os jogos: o erro é desta tabela
 - tabela col96:1360 fora da conferência: reclassificação (soma da Copa Concasa I e II, com bônus), não é tabela de uma fase
 - tabela col96:1365 fora da conferência: reclassificação (soma da Copa Concasa I e II, com bônus), não é tabela de uma fase
+- rebaixados das fontes não reconhecidos como clube desta edição: Atlético Huila (Atlético Huila, fora da edição)
 
 ### 1996/97
 
@@ -158,6 +159,7 @@ Gerado por `python coleta/col-2/importar.py`. Pacote em `data/coleta/col-2/pacot
 - tabela publicada x jogos — col97:1512: Lanceros Boyacá tabela [6, 2, 3, 1, 10, 8] jogos [1, 0, 1, 0, 1, 1] — faltam 5 jogo(s) do clube na página
 - tabela publicada x jogos — col97:1512: Atlético Córdoba de Cereté tabela [6, 1, 2, 3, 8, 11] jogos [1, 0, 1, 0, 1, 1] — faltam 5 jogo(s) do clube na página
 - tabela publicada x jogos — col97:1512: Deportivo Pasto tabela [6, 4, 1, 1, 11, 14] jogos [1, 0, 1, 0, 1, 1] — faltam 5 jogo(s) do clube na página
+- rebaixados das fontes não reconhecidos como clube desta edição: Cúcuta Deportivo (Cúcuta Deportivo, fora da edição)
 
 ### 1997
 
@@ -167,10 +169,11 @@ Gerado por `python coleta/col-2/importar.py`. Pacote em `data/coleta/col-2/pacot
 - tabela publicada x jogos — wiki-es_1997:319: Atlético Bello tabela [10, 3, 3, 4, 8, 10] jogos [10, 3, 3, 4, 9, 11] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_1997:319: Girardot FC tabela [10, 2, 4, 4, 9, 11] jogos [10, 2, 4, 4, 10, 14] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_1997:319: Cooperamos Tolima tabela [10, 1, 3, 6, 8, 15] jogos [10, 1, 3, 6, 7, 14] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- rebaixados das fontes não reconhecidos como clube desta edição: Deportivo Pereira (Deportivo Pereira, fora da edição)
 
 ### 1998
 
-- sem ocorrências
+- rebaixados das fontes não reconhecidos como clube desta edição: Deportivo Unicosta (Unicosta, fora da edição)
 
 ### 1999
 
@@ -179,6 +182,7 @@ Gerado por `python coleta/col-2/importar.py`. Pacote em `data/coleta/col-2/pacot
 - tabela publicada x jogos — wiki-es_1999:273: Deportivo Antioquia tabela [6, 4, 0, 2, 10, 5] jogos [5, 3, 0, 2, 8, 5] — a outra tabela publicada (wiki-es_1999) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — wiki-es_1999:273: Atlético Córdoba de Cereté tabela [6, 1, 2, 3, 3, 7] jogos [3, 1, 1, 1, 2, 1] — faltam 3 jogo(s) do clube na página
 - tabela publicada x jogos — wiki-es_1999:273: Girardot FC tabela [6, 1, 1, 4, 3, 7] jogos [5, 1, 0, 4, 3, 7] — faltam 1 jogo(s) do clube na página
+- rebaixados das fontes não reconhecidos como clube desta edição: Unión Magdalena (Unión Magdalena, fora da edição)
 
 ### 2000
 
@@ -194,6 +198,7 @@ Gerado por `python coleta/col-2/importar.py`. Pacote em `data/coleta/col-2/pacot
 ### 2001
 
 - corrigido — Unión Magdalena x Cúcuta Deportivo (2001-05-27): abandonado aos 40' com 2-0 para o Unión Magdalena (5 expulsos do Cúcuta) e dado 2-0 ("apparently awarded 2-0", RSSSF); a tabela da página conta a vitória de 2-0
+- rebaixado nas fontes (nota da tabela publicada ("Relegated")), mas joga a edição seguinte desta liga: Deportivo Antioquia, não marcado
 - decidido fora de campo — Atlético Bello Deportivo Antioquia (2001-04-08): awarded 2-0; originally 0-1, Itagüí failed
 - decidido fora de campo — Unión Magdalena Cúcuta Deportivo (2001-05-27): abandoned after the expulsion of 5 players of
 
@@ -204,18 +209,21 @@ Gerado por `python coleta/col-2/importar.py`. Pacote em `data/coleta/col-2/pacot
 - tabela publicada x jogos — col02:1428: Deportivo Pereira (reservas) tabela [9, 2, 3, 4, 8, 7] jogos [8, 2, 3, 3, 7, 7] — faltam 1 jogo(s) do clube na página
 - tabela publicada x jogos — col02:1428: Escuela Carlos Sarmiento Lora tabela [9, 2, 2, 5, 4, 10] jogos [9, 2, 2, 5, 4, 9] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — col02:1428: Deportivo El Cerrito tabela [8, 1, 2, 5, 6, 14] jogos [9, 1, 2, 6, 6, 14] — sobram 1 jogo(s) do clube na página
+- rebaixados: Real Cartagena (reservas) (fontes: Wikipédia)
 - decidido fora de campo — Junior de Barranquilla (reservas) 2-0 Atlético Bello (2002-04-28): Awarded 2-0 to Junior; originally 1-1
 
 ### 2003
 
 - fase regular pela Wikipédia em espanhol (a página da RSSSF só traz as últimas rodadas)
+- rebaixados das fontes não reconhecidos como clube desta edição: Centauros Villavicencio (Centauros Villavicencio, fora da edição)
 
 ### 2004
 
-- sem ocorrências
+- rebaixados das fontes não reconhecidos como clube desta edição: Cortuluá (Cortuluá, fora da edição)
 
 ### 2005
 
+- rebaixados das fontes não reconhecidos como clube desta edição: Unión Magdalena (Unión Magdalena, fora da edição)
 - decidido fora de campo — Deportivo Antioquia Valledupar FC (2005-03-19): awarded 0-3, originally 0-0;
 - decidido fora de campo — Expreso Rojo Leones FC (2005-03-20): awarded 3-0, originally 0-2;
 - decidido fora de campo — Internacional de Bogotá Centauros Villavicencio (2005-04-02): awarded 0-3, originally 1-0; La
@@ -224,10 +232,11 @@ Gerado por `python coleta/col-2/importar.py`. Pacote em `data/coleta/col-2/pacot
 
 ### 2006
 
-- sem ocorrências
+- rebaixados das fontes não reconhecidos como clube desta edição: Envigado F. C. (Envigado, fora da edição)
 
 ### 2007
 
+- rebaixados das fontes não reconhecidos como clube desta edição: Real Cartagena (Real Cartagena, fora da edição)
 - decidido fora de campo — Expreso Rojo Centauros Villavicencio (2007-02-10): awarded 0-3,
 - decidido fora de campo — Atlético FC de Cali Academia FC (2007-03-31): awarded 0-3
 - decidido fora de campo — Real Santander Atlético FC de Cali (2007-04-21): awarded 3-0
@@ -237,14 +246,15 @@ Gerado por `python coleta/col-2/importar.py`. Pacote em `data/coleta/col-2/pacot
 - Copa Premier I, quadrangulares: diferença de 1 gol entre Leones FC (Deportivo Rionegro) e Valledupar FC num jogo da página da RSSSF.
 - tabela publicada x jogos — col08:1442: Leones FC tabela [6, 3, 2, 1, 10, 5] jogos [6, 3, 2, 1, 11, 6] — a outra tabela publicada (col08) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — col08:1442: Valledupar FC tabela [6, 2, 1, 3, 6, 8] jogos [6, 2, 1, 3, 5, 7] — a outra tabela publicada (col08) fecha com os jogos: o erro é desta tabela
+- rebaixados das fontes não reconhecidos como clube desta edição: Atlético Bucaramanga (Atlético Bucaramanga, fora da edição)
 
 ### 2009
 
-- sem ocorrências
+- rebaixados das fontes não reconhecidos como clube desta edição: Deportivo Pasto (Deportivo Pasto, fora da edição)
 
 ### 2010
 
-- sem ocorrências
+- rebaixados das fontes não reconhecidos como clube desta edição: Cortuluá (Cortuluá, fora da edição)
 
 ### 2011
 
@@ -253,14 +263,21 @@ Gerado por `python coleta/col-2/importar.py`. Pacote em `data/coleta/col-2/pacot
 - tabela publicada x jogos — col2011:235: Academia FC tabela [18, 8, 5, 5, 18, 15] jogos [18, 8, 5, 5, 18, 16] — a outra tabela publicada (col2011) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — col2011:235: Centauros Villavicencio tabela [18, 5, 3, 10, 21, 23] jogos [18, 5, 3, 10, 24, 25] — a outra tabela publicada (col2011) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — col2011:235: Unión Magdalena tabela [18, 4, 4, 10, 22, 36] jogos [18, 4, 4, 10, 24, 38] — a outra tabela publicada (col2011) fecha com os jogos: o erro é desta tabela
+- rebaixados das fontes não reconhecidos como clube desta edição: América de Cali (América de Cali, fora da edição); Deportivo Pereira (Deportivo Pereira, fora da edição)
 
 ### 2012
 
 - Finalización, quadrangular B: falta na Wikipédia um jogo (Alianza Petrolera x Atlético Bucaramanga); a RSSSF só tem as tabelas. Fase regular do Finalización: a tabela da Wikipédia em espanhol não bate com os resultados da própria página (um resultado).
 - tabela publicada x jogos — wiki-es_2012:2394: Unión Magdalena tabela [18, 6, 3, 9, 19, 20] jogos [18, 5, 3, 10, 18, 21] — a outra tabela publicada (wiki-es_2012) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — wiki-es_2012:2394: Real Santander tabela [18, 4, 4, 10, 22, 31] jogos [18, 5, 4, 9, 23, 30] — a outra tabela publicada (wiki-es_2012) fecha com os jogos: o erro é desta tabela
-- tabela publicada x jogos — wiki-es_2012:4270: Alianza FC tabela [6, 5, 0, 1, 15, 6] jogos [5, 4, 0, 1, 13, 6] — faltam 1 jogo(s) do clube na página
-- tabela publicada x jogos — wiki-es_2012:4270: Atlético Bucaramanga tabela [6, 1, 0, 5, 5, 8] jogos [5, 1, 0, 4, 5, 6] — faltam 1 jogo(s) do clube na página
+- rebaixados das fontes não reconhecidos como clube desta edição: Real Cartagena (Real Cartagena, fora da edição)
+- decidido fora de campo — América de Cali 3-0 Deportivo Pereira (s/d): decidido fora de campo (W.O. ou mesa, nota da Wikipédia)
+- decidido fora de campo — Unión Magdalena 3-0 Fortaleza CEIF (2012-05-13): decidido fora de campo (W.O. ou mesa, nota da Wikipédia)
+- decidido fora de campo — Deportivo Pereira 0-3 Bogotá FC (s/d): decidido fora de campo (W.O. ou mesa, nota da Wikipédia)
+- decidido fora de campo — Leones FC 3-0 Deportivo Pereira (s/d): decidido fora de campo (W.O. ou mesa, nota da Wikipédia)
+- decidido fora de campo — Fortaleza CEIF 3-0 Universitario de Popayán (2012-07-21): decidido fora de campo (W.O. ou mesa, nota da Wikipédia)
+- decidido fora de campo — Llaneros FC 0-3 Alianza FC (2012-07-22): decidido fora de campo (W.O. ou mesa, nota da Wikipédia)
+- decidido fora de campo — Atlético Bucaramanga 3-0 Llaneros FC (2012-07-25): decidido fora de campo (W.O. ou mesa, nota da Wikipédia)
 
 ### 2013
 
@@ -270,35 +287,44 @@ Gerado por `python coleta/col-2/importar.py`. Pacote em `data/coleta/col-2/pacot
 - tabela publicada x jogos — wiki-es_2013:194: Deportivo Pereira tabela [18, 7, 2, 9, 28, 29] jogos [18, 7, 2, 9, 29, 28] — a outra tabela publicada (wiki-es_2013) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — wiki-es_2013:1798: Uniautónoma tabela [6, 3, 2, 1, 15, 9] jogos [6, 3, 2, 1, 16, 9] — a outra tabela publicada (wiki-es_2013) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — wiki-es_2013:1798: Valledupar FC tabela [6, 2, 2, 2, 8, 11] jogos [6, 2, 2, 2, 8, 12] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- rebaixados das fontes não reconhecidos como clube desta edição: Cúcuta Deportivo (Cúcuta Deportivo, fora da edição); Deportes Quindío (Deportes Quindío, fora da edição)
 
 ### 2014
 
-- sem ocorrências
+- rebaixados das fontes não reconhecidos como clube desta edição: Fortaleza F. C. (Fortaleza CEIF, fora da edição)
+- decidido fora de campo — Universitario de Popayán 0-3 América de Cali (2014-07-19): decidido fora de campo (W.O. ou mesa, nota da Wikipédia)
 
 ### 2015
 
 - Diferenças de gols em 2 linhas: a tabela da Wikipédia em espanhol não bate com os resultados da própria página.
-- tabela publicada x jogos — wiki-es_2015:287: Atlético Bucaramanga tabela [32, 21, 8, 3, 55, 17] jogos [32, 21, 8, 3, 57, 17] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — wiki-es_2015:287: Valledupar FC tabela [32, 10, 8, 14, 37, 44] jogos [32, 10, 8, 14, 38, 47] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- tabela publicada x jogos — wiki-es_2015:287: Atlético Bucaramanga tabela [32, 21, 8, 3, 55, 17] jogos [32, 21, 8, 3, 57, 17] — a diferença vem de Valledupar FC x Atlético Bucaramanga (2015-10-03), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — wiki-es_2015:287: Valledupar FC tabela [32, 10, 8, 14, 37, 44] jogos [32, 10, 8, 14, 38, 47] — a diferença vem de Valledupar FC x Atlético Bucaramanga (2015-10-03), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- rebaixados das fontes não reconhecidos como clube desta edição: Cúcuta Deportivo (Cúcuta Deportivo, fora da edição); Uniautónoma (Uniautónoma, fora da edição)
+- decidido fora de campo — Universitario de Popayán 3-0 Deportes Quindío (2015-07-12): decidido fora de campo (W.O. ou mesa, nota da Wikipédia)
+- decidido fora de campo — Valledupar FC 0-3 Atlético Bucaramanga (2015-10-03): decidido fora de campo (W.O. ou mesa, nota da Wikipédia)
+- decidido fora de campo — Unión Magdalena 0-3 Leones FC (2015-11-22): decidido fora de campo (W.O. ou mesa, nota da Wikipédia)
 
 ### 2016
 
 - A linha do Universitario de Popayán na tabela da Wikipédia não soma (14+7+10 = 31 para 32 jogos; no quadrangular, 0+3+2 = 5 para 6): o erro é da tabela.
 - tabela publicada x jogos — wiki-es_2016:300: Universitario de Popayán tabela [32, 14, 7, 10, 37, 35] jogos [32, 14, 7, 11, 37, 35] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_2016:2826: Universitario de Popayán tabela [6, 0, 3, 2, 3, 7] jogos [6, 0, 3, 3, 3, 7] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- rebaixados das fontes não reconhecidos como clube desta edição: Boyacá Chicó (Boyacá Chicó, fora da edição); Fortaleza CEIF (Fortaleza CEIF, fora da edição)
 
 ### 2017
 
-- sem ocorrências
+- rebaixados das fontes não reconhecidos como clube desta edição: Cortuluá (Cortuluá, fora da edição); Tigres F. C. (Tigres FC, fora da edição)
 
 ### 2018
 
 - A linha do Barranquilla FC na tabela da Wikipédia dá 9 vitórias e 10 empates com os mesmos gols dos jogos (que dão 8 e 11): o erro é da tabela.
 - tabela publicada x jogos — wiki-es_2018:311: Barranquilla FC tabela [30, 9, 10, 11, 36, 45] jogos [30, 8, 11, 11, 36, 45] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- rebaixados das fontes não reconhecidos como clube desta edição: Boyacá Chicó (Boyacá Chicó, fora da edição); Itagüí Leones (Leones FC, fora da edição)
 
 ### 2019
 
-- sem ocorrências
+- rebaixados das fontes não reconhecidos como clube desta edição: Atlético Huila (Atlético Huila, fora da edição); Unión Magdalena (Unión Magdalena, fora da edição)
+- decidido fora de campo — Deportes Quindío 0-3 Boyacá Chicó (2019-05-26): decidido fora de campo (W.O. ou mesa, nota da Wikipédia)
 
 ### 2020
 
@@ -311,38 +337,48 @@ Gerado por `python coleta/col-2/importar.py`. Pacote em `data/coleta/col-2/pacot
 
 - A Wikipédia dá o título da 2021-I ao Atlético Huila, que ganhou a final extra contra o Deportes Quindío (campeão do torneio); a lista da RSSSF e o escopo dão o título ao Quindío, e a final extra entra como "Desempate do título (final extra)".
 - a final extra (Huila, campeão de 2020, x Quindío, campeão da 2021-I) entra como fase de desempate
+- rebaixados das fontes não reconhecidos como clube desta edição: Boyacá Chicó (Boyacá Chicó, fora da edição)
 
 ### 2021-II
 
-- sem ocorrências
+- rebaixados das fontes não reconhecidos como clube desta edição: Atlético Huila (Atlético Huila, fora da edição); Deportes Quindío (Deportes Quindío, fora da edição)
 
 ### 2022
 
-- sem ocorrências
+- rebaixados das fontes não reconhecidos como clube desta edição: Cortuluá (Cortuluá, fora da edição); Patriotas (Patriotas Boyacá, fora da edição)
+- decidido fora de campo — Valledupar FC 0-3 Leones FC (2022-09-24): decidido fora de campo (W.O. ou mesa, nota da Wikipédia)
 
 ### 2023
 
-- sem ocorrências
+- rebaixados das fontes não reconhecidos como clube desta edição: Atlético Huila (Atlético Huila, fora da edição); Unión Magdalena (Unión Magdalena, fora da edição)
 
 ### 2024
 
-- sem ocorrências
+- rebaixados das fontes não reconhecidos como clube desta edição: Jaguares (Jaguares de Córdoba, fora da edição); Patriotas (Patriotas Boyacá, fora da edição)
+- decidido fora de campo — Deportes Quindío 0-3 Atlético Huila (2024-02-02): decidido fora de campo (W.O. ou mesa, nota da Wikipédia)
+- decidido fora de campo — Real Cartagena 3-0 Atlético FC de Cali (2024-09-11): decidido fora de campo (W.O. ou mesa, nota da Wikipédia)
+- decidido fora de campo — Orsomarso 0-3 Llaneros FC (2024-09-24): decidido fora de campo (W.O. ou mesa, nota da Wikipédia)
 
 ### 2025-I
 
 - D-48 (04/12/2026): 2025 em duas edições, como 2021. A RSSSF (col2champ) dá um título só, do Jaguares, com o Cúcuta Deportivo de vice; a Dimayor e a Wikipédia dão dois campeões: Jaguares no Apertura (0-0 e 3-0 contra o Patriotas Boyacá) e Cúcuta no Finalización (contra o Real Cundinamarca). A grande final não foi jogada.
 - Torneo Apertura (D-48): campeão Jaguares, vice Patriotas Boyacá; a grande final do ano não foi jogada porque os dois campeões subiram pela reclassificação
+- rebaixados das fontes não reconhecidos como clube desta edição: Envigado F. C. (Envigado, fora da edição); Unión Magdalena (Unión Magdalena, fora da edição)
+- decidido fora de campo — Cúcuta Deportivo 0-3 Atlético FC de Cali (2025-04-20): decidido fora de campo (W.O. ou mesa, nota da Wikipédia)
 
 ### 2025-II
 
 - D-48 (04/12/2026): o Finalización de 2025 é edição à parte; campeão Cúcuta Deportivo (final contra o Real Cundinamarca, 3-2 nos pênaltis).
 - Torneo Finalización (D-48): campeão Cúcuta Deportivo, vice Real Cundinamarca; a grande final do ano não foi jogada porque os dois campeões subiram pela reclassificação
+- rebaixados das fontes não reconhecidos como clube desta edição: Envigado F. C. (Envigado, fora da edição); Unión Magdalena (Unión Magdalena, fora da edição)
 
 ### 2026-I
 
 - Torneo Apertura: campeão Envigado, vice Real Cartagena (Wikipédia em espanhol; a lista da RSSSF vai até 2025)
+- rebaixados das fontes não reconhecidos como clube desta edição: Boyacá Chicó (Boyacá Chicó, fora da edição); Jaguares (Jaguares de Córdoba, fora da edição)
 
 ### 2026-II
 
 - Torneo Finalización: campeão Deportes Quindío, vice Boca Juniors de Cali (Wikipédia em espanhol); subiram o Quindío (1º da reclassificação) e o Real Cartagena (repescagem contra o Envigado)
+- rebaixados das fontes não reconhecidos como clube desta edição: Boyacá Chicó (Boyacá Chicó, fora da edição); Jaguares (Jaguares de Córdoba, fora da edição)
 

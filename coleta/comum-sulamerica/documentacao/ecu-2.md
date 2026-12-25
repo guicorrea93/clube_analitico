@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 ## 1. O que temos
 
 - **Edições:** 76, de 1967 Costa a 2026; 44 sem jogos.
-- **Jogos:** 5403 (5399 com placar); **gols:** 13536; **gols com autor:** 0 (0%); **cartões:** 0.
+- **Jogos:** 5415 (5411 com placar); **gols:** 13569; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 88; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 40 edições; **tabelas publicadas guardadas para conferência:** 551 linhas.
-- **No banco:** sim; **último commit do pacote:** 8c2778dd.
+- **No banco:** sim; **último commit do pacote:** 8c2778ddb.
 - **Observação da competição:** 2ª divisão equatoriana de 1967 a 2025, com o torneio de cada época: Segunda División (1967-1970, 1973 e 1983-1988) e Serie B (1971-1972, 1974-1982 e 1989 em diante). Uma edição por título da lista da RSSSF: as etapas com campeão próprio (1972, 1974, 1976-1982, 1989-1992, 2005, 2006) são edições à parte. Jogos de 1971, 1972, 1982 (parcial), 2000, 2002-2010 e 2012-2025; os outros anos com o campeão e o vice (e a tabela, quando há).
 
 ## 2. Edições, fontes e regras
@@ -60,8 +60,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1980s | 14 | 76 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 13 | 0 | — | — | — | — | — | — | — | — |
 | 2000s | 12 | 1680 | 90% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
-| 2010s | 10 | 2279 | 99% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
-| 2020s | 7 | 1190 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 2010s | 10 | 2287 | 99% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 2020s | 7 | 1194 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na América do Sul: nenhuma fonte em lote tem.
 
@@ -352,15 +352,32 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2025 | Guayaquil City | Leones de Atuntaqui |
 | 2026 | Atlético Rojiblanco | Vinotinto |
 
-**Rebaixados marcados na classificação:** 13 em 8 edições (só onde a tabela publicada marca a queda); quem mais caiu: LDU de Portoviejo (1), Esmeraldas Petrolero (1), UD Juvenil (1), Audaz Octubrino (1), Deportivo Saquisilí (1).
+**Rebaixados marcados na classificação:** 41 em 22 edições (só onde a tabela publicada marca a queda); quem mais caiu: LDU de Portoviejo (3), Santa Rita de Vinces (2), Municipal Cañar (2), Imbabura (2), Esmeraldas Petrolero (1).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
 - 1983: Santos de El Guabo -3
 - 1984: Deportivo Cotopaxi +1
+- 2004: Técnico Universitario -6
+- 2004: Universidad Católica de Quito -2
+- 2004: Delfín -1
+- 2004: Audaz Octubrino -1
+- 2004: Deportivo Saquisilí -2
+- 2005 Apertura: Santa Rita de Vinces -3
 - 2006 1ª etapa: Esmeraldas Petrolero -4
 - 2018: LDU de Loja -1
 - 2018: Clan Juvenil -8
+- 2019: Santa Rita de Vinces -1
+- 2019: Gualaceo -1
+- 2019: LDU de Loja -1
+- 2019: Clan Juvenil -12
+- 2022: Olmedo -3
+- 2025: Guayaquil City -3
+- 2025: Vargas Torres -3
+- 2026: Sociedad Deportivo Santo Domingo -3
+- 2026: Gualaceo -6
+- 2026: El Nacional -3
+- 2026: 22 de Julio -6
 
 ## 7. Correções e decisões (com o motivo)
 
@@ -414,7 +431,6 @@ Nome único no mundo (plano de coleta): cidade antes; sem cidade, "(Equador)"; c
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/ecu-2.md`):
 
-- ECU2-005 (media) C placar (amostra) — 2009: Wikipédia es 2009: 2-0. Amostra de 2009: 180 jogos casados, 179 iguais. | SUGESTÃO: conferir numa 3ª fonte (jornal El Universo/El Comercio) antes de mexer; fonte: https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F
 - ECU2-006 (baixa) E cidades — vários: Vários têm artigo na Wikipédia es (Audaz Octubrino: Machala; Chacaritas: Pelileo; Independiente Juniors: Sangolquí; Leones del Norte: Ibarra; Vargas Torres: Esmeraldas; Atlético Vinotinto: Quito). | SUGESTÃO: completar p
 
 ## 10. Arquivos e comandos

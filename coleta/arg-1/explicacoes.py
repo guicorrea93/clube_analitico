@@ -31,6 +31,8 @@ EXTRAS: dict[str, list[dict]] = {
 }
 
 # erros de digitação da página da RSSSF: (página, linha) -> (trecho, troca, motivo)
+_UM_ESPACO = ("arg2017: um espaço só entre o visitante (coluna cheia) e o local do jogo; o jogo entra pela ESPN (\"jogo que só "
+              "a ESPN tem\"): lida da página, a linha duplicaria o jogo")
 CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
     # AR-023: lista de W.O. "computados" depois de uma desistência, sem data na página: herdava a data de cima ("[dates?]" zera)
     ("arg20", 725): ("", "[dates?]", "os 36 W.O. dados ao fim do campeonato (Porteño, Sportivo Barracas...) não têm data na "
@@ -47,6 +49,36 @@ CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
                      "um espaço só entre o visitante e o local do jogo: era lido como 'Gimnasia 1-0 Gimnasia' (AR-016)"),
     ("arg98", 61): ("River Plate   1-3 Rosario", "River Plate   1-3 Rosario Central",
                     "'Rosario' sozinho não era reconhecido e o jogo caía (AR-014)"),
+    # revisão de 23/12/2026, item 7 (linhas que o leitor comum não lia e agora avisa)
+    ("arg03", 1075): ("38 10 10 17 44-57 40", "38 10 10 18 44-57 40",
+                      "Unión com 10+10+17 = 37 jogos em 38; os 40 pontos (10×3+10) dão 18 derrotas"),
+    ("arg91", 32): ("19   7   4   9    4  2  4   3  2  4", "19   7   4   8    4  2  4   3  2  4",
+                    "Talleres com 7+4+9 = 20 jogos em 19; as colunas de casa (4-2-4) e fora (3-2-4) dão 8 derrotas"),
+    ("arg91", 511): ("19   7   4   9    4  2  4   3  2  4", "19   7   4   8    4  2  4   3  2  4",
+                     "a mesma tabela repetida na página (Talleres: 8 derrotas)"),
+}
+# linhas com placar (ou de tabela) que o leitor comum não lê e ficam fora, com o motivo (rsssf_sul.conferir_nao_lidas)
+LINHAS_NAO_LIDAS: dict[str, str] = {
+    "Club Atlético Lanús                    1-0      Club Atlético Tucumán Sociedad C. Ciudad de Lanús - Néstor Díaz "
+    "Pérez, Remedios de Escalada, B": _UM_ESPACO,
+    "Club Atlético Lanús                    1-0      C. de Gimnasia y Esgrima La Plata Ciudad de Lanús - Néstor Díaz "
+    "Pérez, Remedios de Escalada, B": _UM_ESPACO,
+    "Club Atlético Tigre Sociedad C.        0-0      Club Atlético Tucumán Sociedad C. Monumental de Victoria don José "
+    "Dellagiovanna, Victoria, B": _UM_ESPACO,
+    "Club Atlético Tigre Sociedad C.        0-1      C. de Gimnasia y Esgrima La Plata Monumental de Victoria don José "
+    "Dellagiovanna, Victoria, B": _UM_ESPACO,
+    "Comercio FBC                                CA Banfield                            originally 1:1, annulled due to "
+    "championship reorganization. See October 8":
+        "arg13: jogo anulado (1-1) pela reorganização do campeonato; a página não dá placar que valha",
+    "7.Newell’s Old Boys           10    3   1   4     8: 11    7":
+        "arghist (1959): V+E+D (3+1+4 = 8) diferente de J (10) e os pontos (7) não dizem qual número está errado",
+    "19. Union (Santa Fe)                 19   4   5   9    4  1  4   0  5  5   21 28   13":
+        "arg91: V+E+D (4+5+9 = 18) diferente de J (19); casa (4-1-4) e fora (0-5-5) dão 4-6-9 e 14 pontos, a tabela dá 13: "
+        "não se sabe qual número está errado",
+    "2. San Lorenzo de Almagro            3   0   2   0   5:  7    2 (Buenos Aires)":
+        "arghist-ama1920s: V+E+D (0+2+0 = 2) diferente de J (3); os gols (5:7) pedem uma derrota, os pontos (2) não",
+    "2. CA Huracán                        1   0   9   1   0-  2    0 (Relegated)":
+        "arghist-pro2010s: linha quebrada na página (1 jogo, 0-9-1): fica fora da tabela",
 }
 
 # (temporada, "página:linha") -> {campo: valor, "motivo": texto}
@@ -136,3 +168,24 @@ EXPLICACOES["1929"].append("Muitos clubes com 2 jogos em 22/12/1929 e 29/12/1929
                            "antes de cada um, na página); fica a data da fonte (AR-023).")
 EXPLICACOES["1926 Amateurs"].append("14 jogos em 31/10/1926: jogos atrasados de várias rodadas, cada um com a data na página "
                                     "(\"[Oct 31, Sun]\"); fica a data da fonte (AR-023).")
+
+
+# revisão de 23/12/2026, item 7: linhas com placar (ou de tabela) que o leitor comum não lê e ficam fora, com o
+# motivo (rsssf_sul.conferir_nao_lidas: o importador para em qualquer outra). Os motivos "FALTA NA COLETA" são
+# jogos da página que ainda não entram: pendência para a próxima rodada
+LINHAS_NAO_LIDAS.update({
+    "Comercio FBC                                CA Banfield                            originally 1:1, annulled due to championship reorganization. See October 8":
+        "arg13:236: jogo anulado (1-1) pela reorganização do campeonato; a página não dá placar que valha",
+    "7.Newell’s Old Boys           10    3   1   4     8: 11    7":
+        "arg59:434: V+E+D (3+1+4 = 8) diferente de J (10) na própria página (erro de digitação da RSSSF, sem "
+        "como saber qual número está errado): a linha fica fora da tabela",
+    "19. Union (Santa Fe)                 19   4   5   9    4  1  4   0  5  5   21 28   13":
+        "arg91:39: V+E+D (4+5+9 = 18) diferente de J (19) na própria página (erro de digitação da RSSSF, sem "
+        "como saber qual número está errado): a linha fica fora da tabela",
+    "2. San Lorenzo de Almagro            3   0   2   0   5:  7    2 (Buenos Aires)":
+        "arghist-ama1920s:833: V+E+D (0+2+0 = 2) diferente de J (3) na própria página (erro de digitação da "
+        "RSSSF, sem como saber qual número está errado): a linha fica fora da tabela",
+    "2. CA Huracán                        1   0   9   1   0-  2    0 (Relegated)":
+        "arghist-pro2010s:210: V+E+D (0+9+1 = 10) diferente de J (1) na própria página (erro de digitação da "
+        "RSSSF, sem como saber qual número está errado): a linha fica fora da tabela",
+})

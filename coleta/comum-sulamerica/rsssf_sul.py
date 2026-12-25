@@ -16,6 +16,7 @@ from __future__ import annotations
 
 import html
 import re
+import sys
 import unicodedata
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -68,6 +69,9 @@ class Jogo:
     gv_of: int | None = None
     data_volta: str | None = None   # ida e volta na mesma linha com o intervalo num colchete acima ("[May 20-27]"): a volta
     data_intervalo: bool = False    # a data é a de um intervalo ("[May 20-27]", "Round 1 [Aug 15-16]"): aproximada
+    dia_semana: int | None = None   # dia da semana escrito na data da página ("[Jun 10, Sun]" -> 6), 0 = segunda (RC5-150)
+    ambos_perdem: bool = False      # "both awarded 0-3": derrota dada aos dois, sem vencedor (PER2-012, PER3-003, 24/12/2026)
+    placar_90: tuple | None = None  # placar do tempo normal quando a página dá os gols da prorrogação à parte ("4-4 [0-3 et]")
 
 
 @dataclass
@@ -82,28 +86,135 @@ class Tabela:
 # ------------------------------------------------------------------------------------------------ padrões
 
 _PLACAR = r"(?P<gm>\d{1,2})\s*[-:]\s*(?P<gv>\d{1,2})"
-_ESPECIAL = r"(?P<esp>wp\s*[-:]\s*[l1]p|[l1]p\s*[-:]\s*wp|lw\s*[-:]\s*wp|wp\s*[-:]\s*lw|void|frib|w\s*[-:]\s*l|l\s*[-:]\s*w|\+\s*[-:]\s*-|-\s*[-:]\s*\+|w/o|awd\.?|n/p|abd\.?|susp\.?|ann\.?|canc\.?|p\s*[-:]\s*p|\?\s*[-:]\s*\?)"
+_ESPECIAL = r"(?P<esp>wp\s*[-:]\s*[l1]p|[l1]p\s*[-:]\s*wp|lw\s*[-:]\s*wp|wp\s*[-:]\s*lw|void|frib|w\s*[-:]\s*l|l\s*[-:]\s*w|\+\s*[-:]\s*-|-\s*[-:]\s*\+|w/o|awd\.?|nsj|(?-i:bt|lt)|n/p|abd\.?|susp\.?|ann\.?|canc\.?|p\s*[-:]\s*p|\?\s*[-:]\s*\?)"
 # "Atlanta   3-3  San Lorenzo  [at Boca]"; "Racing Club 1:1 Belgrano"; "Estudiantes  wp-lp  Reformer"
-_JOGO = re.compile(rf"^(?P<a>\S.*?)(?:\s+|(?<=\)))(?:(?P<wl1>(?-i:wp|lp))\s+(?=\d))?(?:\[(?P<pk_m>\d{{1,2}})\]\s*)?(?:{_PLACAR}|{_ESPECIAL})(?:\s*\[(?P<pk_v>\d{{1,2}})\])?(?:\s+(?P<wl2>(?-i:wp|lp))\b)?(?P<x>\s*\(?(?:aet|a\.e\.t\.|et|pror\.?)\)?(?:\s*,?\s*(?:PK|pen\.?)\s*\d{{1,2}}\s*[-:]\s*\d{{1,2}})?)?(?:\s+awd\.?\s+(?P<awd_m>\d{{1,2}})\s*[-:]\s*(?P<awd_v>\d{{1,2}}))?(?:\s+(?P<b>\S.*?))?\s*$", re.I)
-_JOGO_FIM = re.compile(r"^(?P<a>[^\d\s\[(].*?)\s{2,}(?:v\s+)?(?P<b>[^\d\s\[(].*?)\s+"
+_JOGO = re.compile(rf"^(?P<a>\S.*?)(?:\s+|(?<=\)))(?:(?P<wl1>(?-i:wp|lp))\s+(?=\d))?(?:\[(?P<pk_m>\d{{1,2}})\]\s*)?(?:{_PLACAR}|{_ESPECIAL})(?:\s*\[(?P<pk_v>\d{{1,2}})\])?(?:\s+(?P<wl2>(?-i:wp|lp))\b)?(?P<x>\s*\(?(?:aet|a\.e\.t\.|et|pror\.?)\)?(?:\s*,?\s*(?:PK|pen\.?)\s*\d{{1,2}}\s*[-:]\s*\d{{1,2}})?)?(?:,?\s+awd\.?\s+(?P<awd_m>\d{{1,2}})\s*[-:]\s*(?P<awd_v>\d{{1,2}}))?(?:\s+(?P<b>\S.*?))?\s*$", re.I)
+_JOGO_FIM = re.compile(r"^(?P<a>[^\d\s\[(].*?)(?:\s{2,}(?:v\s+|-\s+)?|\s+-\s+)(?P<b>[^\d\s\[(-].*?)\s+"
                        r"(?P<p>\d{1,2}\s*[-:]\s*\d{1,2}(?:\s*\(?(?:aet|a\.e\.t\.)\)?)?|(?:w/o|awd\.?|n/p|abd\.?|susp\.?|canc\.?))"
                        r"(?P<resto>\s+[\[(].*)?\s*$", re.I)
 # nome que começa por número só com data ("9 de Octubre", "3 de Febrero", "12 de Octubre")
-_LINHA_TAB = re.compile(r"^\s*(?:(?P<pos>\d{1,3})\s*[\.\)]\s*|(?P<sp>\s*))(?P<nome>(?:\d{1,2} de [A-Z]|[^\d\s\[\(\-=])[^\[]*?)\s+"
+_LINHA_TAB = re.compile(r"^\s*(?:(?P<pos>\d{1,3})\s*[\.\)]\s*|(?P<sp>\s*))(?P<nome>(?:\d{1,2}°? de [A-Z]|[^\d\s\[\(\-=])[^\[]*?)\s+"
                         r"(?P<nums>\d{1,3}(?:\s*[-:]?\s*\d{1,3}){5,16})(?P<resto>\s*(?:\D.*)?)$")
 
 
-def linha_tabela(l: str) -> dict | None:
+def linha_tabela(l: str, cabecalho: str | None = None) -> dict | None:
     """Linha de tabela -> {pos, nome, j, v, e, d, gp, gc, pts, obs}. Aceita 7 números (J V E D GP GC P),
-    8 (com saldo antes dos pontos) e 13 (com campanha em casa e fora). Confere V+E+D = J."""
+    8 (com saldo antes dos pontos) e 13 (com campanha em casa e fora). Confere V+E+D = J. Sem casar nesses formatos, tenta
+    os outros que a revisão de 23/12 achou (_linha_tabela_extra). cabecalho "bonus": a tabela tem o cabeçalho "Pld W D L
+    Pts Bonus Total", sem gols (peru33, PER2-002): os 5 primeiros números são J V E D P, o resto vai para a observação."""
+    if cabecalho == "bonus":
+        return _linha_tabela_extra(l, sem_gols=True)
+    r = _linha_tabela_base(l)
+    return r if r is not None else _linha_tabela_extra(l)
+
+
+_CAB_BONUS = re.compile(r"\bPld\s+W\s+D\s+L\s+Pts\s+Bonus\s+Total\b", re.I)
+
+
+# um número da linha de tabela: gols "50- 20" / "7-2" / "12 - 8", número com decimal ("10.50", bônus) ou negativo ("-3",
+# saldo nas colunas de desempate)
+_TOKEN_TAB = re.compile(r"(?P<g1>\d{1,3})(?:[-:]\s*|\s+[-:]\s+)(?P<g2>\d{1,3})(?![\d.])|(?P<dec>\d{1,3}[.,]\d{1,2})(?!\d)|(?P<int>[-+]?\d{1,4})(?![\d.,-])")
+_LINHA_TAB_EXTRA = re.compile(r"^\s*(?:(?P<pos>\d{1,3})\s*[\.\)]\s*|(?P<pos2>\d{1,3})\s+(?=[^\d\s.(\[-]|\d{1,2}°? de [A-Z])|(?P<sp>\s*))"
+                              r"(?P<nome>(?:\d{1,2}°? de [A-Z]|[^\d\s\[\(\-=])[^\[]*?)"
+                              r"(?P<nums>(?:\s+(?:\d{1,3}(?:[-:]\s*|\s+[-:]\s+)\d{1,3}|\d{1,3}[.,]\d{1,2}|[-+]?\d{1,4})(?![\d.,]|-\d)){5,20})"
+                              r"(?P<resto>\s*(?:[^\d\s-].*)?)$")
+
+
+def _linha_tabela_extra(l: str, sem_gols: bool = False) -> dict | None:
+    """Os formatos de tabela que o leitor não lia (revisão de 23/12/2026, item 3 do parecer):
+    - posição sem ponto (" 1 Consejo Provincial   5  4  1  0   7- 2  13", ECU3-013) e com a letra O ("1O.Meteor", PER2-004);
+    - sem os gols ("19  17  2  0    36", PER2-003): gols vazios;
+    - pontos com bônus decimal ("17  14  3  0    48  10.50  58.50", PER2-002): os pontos são a coluna depois do D; o bônus
+      e o total vão para a observação;
+    - sem os pontos ("22   4   8  10   27-34", PER2-001): pontos vazios;
+    - colunas de desempate depois dos pontos ("26    8  19  925  991", ARGCL-003) e números de 4 algarismos: vão para a
+      observação."""
+    s = re.sub(r"^(\s*\d)[O](?=\s*\.)", r"\g<1>0", l)
+    s = re.sub(r"^(\s*\d{1,3}),(?=\S)", r"\1.", s)   # "10,Ferro Carril Oeste" (arg64)
+    s = re.sub(r"^(\s*\d{1,3})\.-\s*", r"\1. ", s)   # "2.- Tolima" (col96)
+    s = re.sub(r"(\))(?=\d)", r"\1 ", s)
+    s = re.sub(r"\[\*+\d?\]", " ", s)   # "Meteor Sport Club[*]" (peru89): a marca de nota colada ao nome   # "Gimnasia y Esgrima (Buenos Aires)18  11 ..." (arghist): nome colado no número
+    aprox = "~" in s   # "~21:~ 8" (arg1894): gols aproximados
+    s = s.replace("~", " ") if aprox else s
+    if s != l and not sem_gols and (r := _linha_tabela_base(s)) is not None:
+        if aprox:
+            r["obs"] = ("números aproximados na fonte (~); " + r["obs"]).strip("; ")
+        r["formato_extra"] = True
+        return r
+    m = _LINHA_TAB_EXTRA.match(s)
+    if not m:
+        return None
+    toks = list(_TOKEN_TAB.finditer(m.group("nums")))
+    ints: list[int] = []
+    gols = None
+    nome_num = ""
+    resto_toks: list[str] = []
+    for k, t in enumerate(toks):
+        if gols is None and t.group("g1") is not None and len(ints) == 5 and ints[2] + ints[3] + ints[4] == ints[1] \
+                and k == 5 and not sem_gols:   # "Telefunken 20": o 1º número é do nome
+            nome_num = str(ints.pop(0))
+        if gols is None and t.group("g1") is not None and len(ints) == 4:
+            gols = (int(t.group("g1")), int(t.group("g2")))
+            resto_toks = [x.group(0) for x in toks[k + 1:]]
+            break
+        if t.group("int") is None or t.group("int").startswith(("-", "+")) or sem_gols and len(ints) == 5:
+            resto_toks = [x.group(0) for x in toks[k:]]
+            break
+        ints.append(int(t.group("int")))
+    if len(ints) < 4:
+        return None
+    j, v, e, d = ints[:4]
+    if gols is not None:
+        if len(ints) != 4:
+            return None
+        if len(resto_toks) >= 2 and re.fullmatch(r"[-+]\d{1,3}|0", resto_toks[0]) and \
+                int(resto_toks[0]) == gols[0] - gols[1]:
+            resto_toks = resto_toks[1:]   # o saldo ("+49", "-4", "0") antes dos pontos
+        pts = int(resto_toks[0]) if resto_toks and re.fullmatch(r"\d{1,3}", resto_toks[0]) else None
+        extra = resto_toks[1:] if pts is not None else resto_toks
+        gp, gc = gols
+    elif len(ints) == 6 and len(resto_toks) >= 2 and re.fullmatch(r"[-+]?\d{1,3}", resto_toks[0]) and \
+            int(resto_toks[0]) == ints[4] - ints[5] and re.fullmatch(r"\d{1,3}", resto_toks[1]) and not sem_gols:
+        gp, gc, pts = ints[4], ints[5], int(resto_toks[1])   # J V E D GP GC saldo P (o saldo negativo para a leitura de base)
+        extra = resto_toks[2:]
+    else:
+        if len(ints) != 5 or any(x.group("g1") for x in toks) and not sem_gols:   # sem gols: J V E D P (+ bônus decimal)
+            return None
+        pts, gp, gc = ints[4], None, None
+        extra = resto_toks
+        if pts > 3 * j + 20:
+            return None
+    if v + e + d != j or j == 0 and pts:
+        return None
+    nome = (re.sub(r"\s+", " ", m.group("nome")).strip(" .") + " " + nome_num).strip()
+    sigla = re.fullmatch(r"(?:[A-Z]\.){3,}[A-Z]?", nome + ".")
+    if (not re.search(r"[A-Za-zÀ-ÿ]{2}", nome) and not sigla) or re.match(r"^(no|team|pos|round|fecha|group|grupo|zona)\b", nome, re.I):
+        return None
+    resto = (m.group("resto") or "").strip()
+    if extra:
+        mais = f"bônus {extra[0]}; total {extra[1]}" if sem_gols and len(extra) == 2 else "colunas a mais: " + " ".join(extra)
+        resto = (mais + ("; " + resto if resto else "")).strip()
+    cidade = mc.group(1) if (mc := re.search(r"\(([^)]+)\)", m.group("resto") or "")) else None
+    if cidade and re.search(r"final|round|qualif|promot|releg|champion|play-?off|liguilla|stage|phase|position|group", cidade, re.I):
+        cidade = None
+    if cidade is None and (mc := re.search(r"\s\(([^()]+)\)$", nome)):   # "CSD Paladín "S" (Durán)": a cidade no nome
+        cidade = mc.group(1)
+    pos = m.group("pos") or m.group("pos2")
+    if aprox:
+        resto = ("números aproximados na fonte (~); " + resto).strip("; ")
+    return {"pos": int(pos) if pos else None, "nome": nome, "cidade": cidade, "j": j, "v": v, "e": e, "d": d,
+            "gp": gp, "gc": gc, "pts": pts, "obs": resto, "formato_extra": True}
+
+
+def _linha_tabela_base(l: str) -> dict | None:
     m = _LINHA_TAB.match(l)
     if not m:
         return None
     n = [int(x) for x in re.findall(r"\d+", m.group("nums"))]
     if len(n) == 7:
         j, v, e, d, gp, gc, pts = n
-    elif len(n) == 8 and n[6] == n[4] - n[5]:
-        j, v, e, d, gp, gc, _, pts = n
+    elif len(n) == 8 and (n[6] == n[4] - n[5] or n[6] == n[5] - n[4] and re.search(r"\s-\s?\d", m.group("nums"))):
+        j, v, e, d, gp, gc, _, pts = n   # (saldo negativo "-1": antes caía na regra de baixo e o saldo virava os pontos)
     elif len(n) == 8 and n[1] + n[2] + n[3] == n[0]:
         j, v, e, d, gp, gc, pts = n[:7]   # coluna extra depois dos pontos (média, pontos de promédio)
     elif len(n) == 13 and n[4] + n[7] == n[1]:
@@ -286,8 +397,15 @@ def _jogo(l: str) -> dict | None:
         return None
     if linha_tabela(l):
         return None
+    # placar com a letra O no lugar do zero ("Deportivo Cevallos   1-O Deportivo Patate", ECU3-010, 24/12/2026)
+    s = re.sub(r"(?<=\s\d)-O(?=\s)|(?<=\s\d\d)-O(?=\s)", "-0", s)
+    s = re.sub(r"(?<=\s)O-(?=\d{1,2}(?:\s|$))", "0-", s)
+    s = re.sub(r"\s[´`](?=\s)", " ", s)   # "San Luis       ´    1-1 Naval" (chile09): acento solto entre o clube e o placar
+    s = re.sub(r"(\d{1,2}\s*-\s*\d{1,2})\s*\((\d{1,2})\s*-\s*(\d{1,2})\s*p?\)\s*p?(\s+\S.*?)\s*$", r"\1\4  [\2-\3 pen]", s)
     r = _jogo_base(s)
-    if r is None and (mf := _JOGO_FIM.match(s)):
+    # (dois placares, "U.T.C.  -  Dep. Municipal   2-2, 1-1 (Pen: 5-3)" (peru84): não é um jogo só; fica para a lista de
+    # linhas não lidas)
+    if r is None and (mf := _JOGO_FIM.match(s)) and not re.search(r"\d\s*[-:]\s*\d", mf.group("b")):
         # placar no fim ("Basanez   Rampla Juniors   2-5", "Penarol   v Liverpool   2-0"): volta ao formato de sempre
         r = _jogo_base(f"{mf.group('a')}  {mf.group('p')}  {mf.group('b')}{mf.group('resto') or ''}")
     return r
@@ -305,8 +423,8 @@ def _jogo_base(s: str) -> dict | None:
         data, a = achar_data(md.group(1)), md.group(2)
     a = _limpa_nome(re.split(r"\s{2,}", a.strip())[-1] if re.search(r"\s{2,}", a.strip()) else a)
     b, nota, local = _separa_b(m.group("b"))
-    if a.endswith(":") or "'" in a[-4:]:
-        return None   # "Goal: 0-1 58' Kempes."
+    if a.endswith(":") or re.search(r"\d\s*'", a[-5:]):
+        return None   # "Goal: 0-1 58' Kempes." (mas "Saint Andrew's" é clube: arg1894, 24/12/2026)
     if "," in a or re.match(r"^(then|and|but|the match|match)\b", a, re.I) or a[:1].islower():
         return None
     sigla = lambda x: re.fullmatch(r"(?:[A-Z]\.){2,}[A-Z]?\.?", x.strip())   # "U.T.C.", "A.D.T"
@@ -325,9 +443,9 @@ def _jogo_base(s: str) -> dict | None:
             return None   # amistoso citado na página
         if esp == "void":
             especial = "anulado"
-        elif esp in ("wp-lp", "wp:lp", "w-l", "w:l", "+-", "+:-", "wp-lw", "wp:lw"):
+        elif esp in ("wp-lp", "wp:lp", "w-l", "w:l", "+-", "+:-", "wp-lw", "wp:lw", "bt"):
             especial, gm, gv = "wo_m", None, None
-        elif esp in ("lp-wp", "lp:wp", "l-w", "l:w", "-+", "-:+", "lw-wp", "lw:wp"):
+        elif esp in ("lp-wp", "lp:wp", "l-w", "l:w", "-+", "-:+", "lw-wp", "lw:wp", "lt"):
             especial, gm, gv = "wo_v", None, None
         elif esp.startswith(("abd", "susp")):
             especial = "abd"
@@ -346,8 +464,18 @@ def _jogo_base(s: str) -> dict | None:
         nota = re.sub(r"^pso,?\s*", "", nota)
     if re.search(r"\bannul", nota, re.I):
         especial = especial or "anulado"
+    # "Hijos de Acosvinchos awd Deportivo Coopsol [0-3]": o placar dado só entre colchetes (PER2-006, 24/12/2026)
+    if especial == "awd" and gm is None and (mo := re.fullmatch(r"\s*(\d{1,2})\s*-\s*(\d{1,2})\s*", nota)):
+        nota = f"awarded {mo.group(1)}-{mo.group(2)}"
+    # "Minasoro FC 4-4 Loteria del Táchira [0-3 et]": os gols da prorrogação à parte; o placar final os soma (VEN3-004)
+    p90 = None
+    if gm is not None and (me := re.fullmatch(r"\s*(\d{1,2})\s*-\s*(\d{1,2})\s*(?:a\.?e\.?t\.?|et)\s*", nota, re.I)):
+        p90 = (gm, gv)
+        gm, gv = gm + int(me.group(1)), gv + int(me.group(2))
+        nota = f"com prorrogação ({p90[0]}-{p90[1]} no tempo normal)"
     return {"a": a, "b": b, "gm": gm, "gv": gv, "especial": especial, "nota": nota, "local": local, "data": data,
-            "prorrogacao": bool(m.group("x")) or bool(re.search(r"\baet\b|a\.e\.t|extra time", nota, re.I)), "pen_m": pm, "pen_v": pv}
+            "prorrogacao": bool(m.group("x")) or p90 is not None or bool(re.search(r"\baet\b|a\.e\.t|extra time", nota, re.I)),
+            "pen_m": pm, "pen_v": pv, "placar_90": p90}
 
 
 def _autores(l: str) -> str | None:
@@ -380,10 +508,19 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
     "2017/18" da Copa Argentina foi toda em 2018, e o ano segue a ordem da página. data_por_fase (copas): a fase nova sem
     data no título não herda a data da fase anterior (CHICOPA-002, VENCOPA-001, 04/12/2026; desde 11/12/2026 vale para as
     ligas também, RC5-033: o parâmetro ficou só por compatibilidade)."""
+    so_tabelas = ano_fim is None and fases is None or _chamada_so_tabelas()
     ano_fim = ano_fim or ano_ini
     jogos: list[Jogo] = []
     tabelas: list[Tabela] = []
+    linhas_tab: set[int] = set()            # linhas lidas como linha de tabela
+    tab_nao_lidas: list[tuple[int, str]] = []   # linhas com cara de tabela que não casaram
     secao, fase, grupo = "", "", ""
+    # rodadas depois do título de uma liguilla de promoção (CHI2-004, CHI2-005, 24/12/2026): "Promotion/Relegation
+    # Liguilla" e "Promotion/Relegation Playoff" (chi-2 1976-1991, triangulares e quadrangulares de 3 rodadas): as
+    # rodadas ("Round 1", "Round 2"...) são da liguilla e não voltam à fase de liga. Os outros desempates seguem
+    # como antes (o título de desempate do resumo no topo da página, seguido da "Round 1" da liga: arg-1 1950)
+    liguilla_promocao = False
+    rodadas_desempate: bool | None = None   # None: ainda sem rodada depois do título
     rodada: int | None = None
     data: str | None = None
     ano = ano_ini
@@ -393,8 +530,13 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
     ult_l = -10
     volta: tuple[str, str] | None = None   # (data da ida, data da volta) do último colchete "[May 20-27]" sozinho na linha
     data_int: str | None = None            # a última data lida de um intervalo (os jogos com ela ficam com data_intervalo)
+    viradas = 0                            # copa de dois anos: quantas vezes o ano virou para a frente (dez -> jan)
+    ult_data: str | None = None            # a última data calculada (para o dia da semana errado na página)
+    dows: dict[str, int] = {}              # data -> dia da semana escrito na página
+    cab: str | None = None                 # cabeçalho especial da tabela em vigor ("bonus": peru33)
+    rodape: list[tuple[str, str, Jogo | None]] = []   # notas "[3] Second leg awarded 0-3, ..." (marca, texto, jogo de cima)
 
-    def fixa_data(md: tuple[int, int, int | None]) -> str | None:
+    def fixa_data(md: tuple[int, int, int | None], txt: str = "") -> str | None:
         """Ano de uma data sem ano (ARG2-004, 04/12/2026):
         - ano escrito: vale para os jogos seguintes só se estiver na temporada (de ano_ini a ano_fim + 1); fora dela
           (erro da página, "[Jan 8, 1932]" em 1927) vale só para a própria linha;
@@ -405,8 +547,13 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
           frente (outubro a dezembro seguido de janeiro a março), até ano_fim + 1;
         - temporada de um ano: vira para o ano seguinte quando outubro a dezembro é seguido de janeiro a março com até
           3 meses de distância (fim da temporada no verão; "[Nov 1]" -> "[Mar 12]" é a 2ª zona que começa, não vira); um mês de abril em diante que não continua o anterior volta a ano_ini (a página
-          recomeçou outra zona)."""
-        nonlocal ano, ultimo_mes
+          recomeçou outra zona); na copa, o grupo ou a fase que recomeça em outubro a dezembro logo depois de janeiro a março
+          volta o ano que tinha virado (ARGCL-001: a Copa Maradona lista os grupos um depois do outro, cada um de dezembro a
+          janeiro);
+        - dia da semana escrito ("[Jun 10, Sun]"): quando não bate com o ano calculado e bate com outro ano da temporada
+          (de ano_ini a ano_fim + 1), vale esse ano, para a linha e para as de baixo (RC5-150, 24/12/2026: 148 jogos de 1928
+          e 1930 da arg-1 iam para o ano seguinte). Cada troca fica em DIAS_TROCADOS."""
+        nonlocal ano, ultimo_mes, viradas, ult_data
         mes, dia, a = md
         if a and not ano_ini <= a <= ano_fim + 1:
             ano_linha = a
@@ -418,6 +565,10 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
                     ano = ano_fim
                 elif ultimo_mes is not None and ultimo_mes >= 10 and mes <= 3 and ano < ano_fim + 1:
                     ano += 1
+                    viradas += 1
+                elif ultimo_mes is not None and ultimo_mes <= 3 and mes >= 10 and viradas > 0:
+                    ano -= 1   # ARGCL-001: o grupo de baixo recomeça em dezembro
+                    viradas -= 1
             elif ano_fim > ano_ini:
                 continua = ultimo_mes is not None and 0 <= mes - ultimo_mes <= 2
                 if not (continua and ano in (ano_ini, ano_fim)):
@@ -428,12 +579,47 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
                 ano = ano_ini
             ultimo_mes = mes
             ano_linha = ano
+        import datetime as _dt
+        dow = _dia_semana(txt) if txt else None
+        if dow is not None and not a:
+            try:
+                certo = _dt.date(ano_linha, mes, dia).weekday() == dow
+            except (ValueError, TypeError):
+                certo = False
+            if not certo:
+                cands = []
+                for y in range(ano_ini, ano_fim + 2):
+                    try:
+                        if _dt.date(y, mes, dia).weekday() == dow:
+                            cands.append(y)
+                    except ValueError:
+                        pass
+                if cands:
+                    y = min(cands, key=lambda y: (abs(y - ano_linha), y))
+                    # dia da semana errado na página ("[Nov 7, Mon]" e logo depois "[Nov 7, Tue]", arg2017): só troca o ano
+                    # quando a data calculada não cola na data de cima
+                    perto = True
+                    if ult_data:
+                        try:
+                            u = _dt.date.fromisoformat(ult_data)
+                            # (o dia da semana só é tido por errado quando a data calculada cola na de cima, até 3
+                            # dias, e a do dia da semana não; "[Mar 17, 1929 Sun]" no meio da rodada leva o ano
+                            # adiante e o "[May 5, Sat]" de baixo volta a 1928: aí vale o dia da semana)
+                            perto = not (abs((_dt.date(ano_linha, mes, dia) - u).days) <= 3 < abs((_dt.date(y, mes, dia) - u).days))
+                        except ValueError:
+                            perto = True
+                    if perto:
+                        DIAS_TROCADOS.append((txt.strip(), ano_linha, y))
+                        ano_linha = ano = y
         # data que não existe na página (bol98 "February 29" de 1998): fica sem data, como no leitor do Brasil (RC5-046)
         try:
-            import datetime as _dt
-            return _dt.date(ano_linha, mes, dia).isoformat()
+            iso = _dt.date(ano_linha, mes, dia).isoformat()
         except (ValueError, TypeError):
             return None
+        if dow is not None and _dt.date(ano_linha, mes, dia).weekday() == dow:
+            dows[iso] = dow   # só o dia da semana que bate (o errado da página não vai para o acerta_ano das ligas)
+        ult_data = iso
+        return iso
 
     pular: set[int] = set()   # linhas de continuação dos autores, já juntadas à linha de cima
     for i, l in enumerate(linhas):
@@ -441,22 +627,38 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
             continue
         s = l.strip()
         if not s:
+            if tab is not None:
+                cab = None
             tab = None
             continue
         if ignorar and any(re.search(p, s, re.I) for p in ignorar):
             continue
-        r = linha_tabela(l)
+        if _CAB_BONUS.search(s):   # "Pos Team  Pld  W  D  L  Pts  Bonus  Total" (peru33, PER2-002)
+            cab = "bonus"
+        r = linha_tabela(l, cab)
         if r:
             if tab is None or (tabelas and tabelas[-1] is not tab):
                 tab = Tabela(i, secao, fase, grupo=grupo)
                 tabelas.append(tab)
             tab.linhas.append(r)
+            linhas_tab.add(i)
             continue
         if tab is not None and re.match(r"^[-=_\s]+$", s):
+            linhas_tab.add(i)
             continue   # traço dentro da tabela
         tab = None
         if _SEM_DATA.match(s):   # "[dates?]" (venez45): os jogos de baixo ficam sem data, não com a de cima
             data = None
+            continue
+        # nota de rodapé "[3] Second leg awarded 0-3, ...": vai para o jogo marcado "[3]", não para o jogo de cima (PER3-002,
+        # 24/12/2026); sem jogo com a marca na nota, fica com o de cima só se a linha dele tem a marca "[3]" (antes ia para o
+        # de cima sempre: no peru2019 o "awarded 0-3" do Carlos Stein caía no ADT x Agomarca)
+        if (mr_ := _RODAPE.match(s)):
+            perto = ult_jogo if ult_jogo is not None and (i - ult_l) <= 2 and _NOTA_KW.search(s) and \
+                f"[{mr_.group(1)}]" in (ult_jogo.texto or "") else None
+            rodape.append((mr_.group(1), s, perto))
+            if perto is not None:
+                ult_l = i
             continue
         if ult_jogo is not None and s.startswith("[") and (i - ult_l) <= 2 and not _colchete_de_data(s):
             if _NOTA_KW.search(s):
@@ -477,6 +679,8 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
                 if re.search(rx, s, re.I):
                     if nome_fase == "Desempate do título" and fase.startswith("Desempate") and re.match(r"^(First|Second|Third)? ?(leg|playoff)|^Playoff", s, re.I):
                         break   # "Playoff [Dec 10]" dentro dos desempates do 2º lugar: segue a mesma fase
+                    rodadas_desempate = None
+                    liguilla_promocao = bool(re.search(r"^Promotion/Relegation (Liguilla|Play-?off)\b|^Liguilla (de )?Promoci", s, re.I))
                     if nome_fase != fase:
                         grupo = ""
                         rodada = None   # o mata-mata não herda a rodada da liga (PE-009, 08/12/2026)
@@ -492,27 +696,27 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
                 if s.startswith("["):
                     # colchete sozinho antes de um confronto (Copa Chile 2009: "[May 20-27]" + "A  3-0  0-3  B"): a ida no 1º
                     # dia e a volta no último, qualquer que seja a distância
-                    data = data_int = fixa_data(achar_data(s))
+                    data = data_int = fixa_data(achar_data(s), s)
                     fim = _fim_intervalo(s)
                     dv = fixa_data(fim) if fim and data else None
                     volta = (data, dv) if dv and dv != data else None
                     continue
-                data = data_int = fixa_data(md) if md else None
+                data = data_int = fixa_data(md, s) if md else None
             elif _PERNA.match(s) and "[" not in s:
                 md = achar_data(s)   # "First Leg (May 23)" (arg2-06); "Second Leg" / "Playoff" sem data: sem data
-                data = fixa_data(md) if md else None
+                data = fixa_data(md, s) if md else None
             elif (mt := _DATA_ORDINAL.match(s)) and (mes := _mes(mt.group(2))):   # "9th Feb, 1930 at River Plate" (arg29)
-                data = fixa_data((mes, int(mt.group(1)), int(mt.group(3)) if mt.group(3) else None))
+                data = fixa_data((mes, int(mt.group(1)), int(mt.group(3)) if mt.group(3) else None), s)
                 continue
         if _colchete_de_data(s):   # "[Apr 24, Estadio Centenario]": data dos jogos de baixo (URU2-003)
             ml = _DATA_LOCAL.fullmatch(s.strip())   # "[Cusco, Apr 11]": só a data, sem o local
-            data = fixa_data(achar_data(ml.group(1) if ml else s))   # o ano pode vir depois ("[Jan 16, 1927 Sun]")
+            data = fixa_data(achar_data(ml.group(1) if ml else s), s)   # o ano pode vir depois ("[Jan 16, 1927 Sun]")
             continue
         if len(s) < 100 and not s.startswith(("[", "NB", "(")) and not _jogo(l) and                 (ml := _DATA_LOCAL.search(s)) and (md := achar_data(ml.group(1))):   # "First Leg [Ciudad del Este, Jun 16]"
-            data = fixa_data(md)
+            data = fixa_data(md, ml.group(0))
         if len(s) < 100 and not s.startswith(("[", "NB", "(")) and not _jogo(l) and \
                 (mt := _DATA_TITULO.search(s)) and (md := achar_data(mt.group(0))):
-            data = fixa_data(md)
+            data = fixa_data(md, mt.group(0))
         mg = _GRUPO.match(s)
         if mg:
             grupo = "Interzonal" if mg.group("inter") else mg.group("g").upper()
@@ -528,17 +732,20 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
             if nova:
                 fase = nova
             elif fase.startswith("Desempate"):
-                fase = ""
+                if rodadas_desempate is None:
+                    rodadas_desempate = liguilla_promocao   # ("First Round [Jan 17]" + "Round 2": chile90)
+                if not rodadas_desempate:
+                    fase = ""
             achou, md = intervalo(resto)   # "Round 1 [Aug 31-Sep 21]": sem data (VENCOPA-001)
             md = md if achou else achar_data(resto)
-            data = fixa_data(md) if md else None
+            data = fixa_data(md, resto) if md else None
             if achou:
                 data_int = data
             # "Round 1: 16 Aug  Atlanta 3-3 Boca" (jogo na mesma linha) não acontece; segue
             continue
         if _linha_de_data(s):
             md = achar_data(s)
-            data = fixa_data(md) if md else data
+            data = fixa_data(md, s) if md else data
             continue
         j = _jogo(l)
         if j:
@@ -546,16 +753,34 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
             ult_jogo = Jogo(i, j["a"], j["b"], j["gm"], j["gv"], rodada, d, secao, fase, grupo, j["especial"], j["nota"], j["local"],
                             pen_m=j["pen_m"], pen_v=j["pen_v"], prorrogacao=j["prorrogacao"], texto=s,
                             data_volta=volta[1] if volta and d and volta[0] == d and not j["data"] else None,
-                            data_intervalo=bool(d) and d == data_int and not j["data"])
+                            data_intervalo=bool(d) and d == data_int and not j["data"],
+                            dia_semana=dows.get(d) if d and not j["data"] else None, placar_90=j["placar_90"])
             jogos.append(ult_jogo)
             ult_l = i
             continue
         # outra linha: título de seção (curto) ou texto
+        motivo = _nao_lida(s)
+        if motivo == "linha de tabela não lida":
+            tab_nao_lidas.append((i, s))
+        elif motivo and not so_tabelas:   # linha com placar que o leitor não leu: o importador trata ou lista com o motivo
+            NAO_LIDAS.append((s, motivo))
         if len(s) < 100 and not s.startswith("."):
             secao = s
             if re.search(r"(round|fecha|jornada)\b", s, re.I) is None:
                 rodada = rodada if re.match(r"^\[", s) else rodada
         ult_jogo = None
+    # linha com cara de tabela que não casou, no meio ou na beira de uma tabela lida (a que "para" a tabela: "1O.Meteor",
+    # V+E+D diferente de J); as de um bloco sem nenhuma linha lida (promédio, fair play, tabela de outro formato) não avisam
+    for i, s in tab_nao_lidas:
+        perto = [k for k in range(i - 2, i + 3) if k != i and k in linhas_tab]
+        if perto:
+            NAO_LIDAS.append((s, "linha de tabela não lida"))
+    for marca, txt, perto in rodape:
+        marcados = [j for j in jogos if re.fullmatch(r"\s*\[?" + marca + r"\]?\s*", j.nota or "")]
+        for j in marcados:
+            j.nota = _RODAPE.match(txt).group(2).strip()
+        if not marcados and perto is not None:   # como antes: a nota vai para o jogo de cima
+            perto.nota = (perto.nota + " " + txt.strip("[] ")).strip()
     for j in jogos:
         oficial(j)
     _continuados(jogos)
@@ -587,6 +812,100 @@ _NOTA_KW = re.compile(r"suspend|abandon|award|won the points|annul|not played|re
                       r"interrupt|continued|postponed|finished at|played (at|on)|was given", re.I)
 
 
+_RODAPE = re.compile(r"^\[(\d{1,2})\]\s*([A-Za-z].*)$")
+_DIAS = ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"]
+DIAS_TROCADOS: list[tuple[str, int, int]] = []   # (texto da data, ano calculado, ano pelo dia da semana)
+
+
+def _dia_semana(txt: str) -> int | None:
+    """Dia da semana escrito junto da data ("[Jun 10, Sun]", "[Mar 18 We]", "Sunday, April 5"): 0 = segunda. Só no
+    colchete da data, quando há colchete; a palavra tem de ser o começo do nome do dia (2 letras ou mais) e não um mês."""
+    m = re.search(r"\[([^\]]*)\]?", txt)
+    seg = m.group(1) if m else txt
+    for w in re.findall(r"[A-Za-z]+", seg):
+        wl = w.lower()
+        if len(wl) < 2 or wl in MESES or (len(wl) >= 3 and _mes(wl)):
+            continue
+        achou = [k for k, n in enumerate(_DIAS) if n.startswith(wl)]
+        if len(achou) == 1:
+            return achou[0]
+    return None
+
+
+NAO_LIDAS: list[tuple[str, str]] = []   # (linha, motivo): linhas com placar ou de tabela que ler() não leu
+
+
+_PARECE_PLACAR = re.compile(r"(?<![\d./:'-])(\d{1,2}\s*[-:]\s*(?:\d{1,2}|O(?![A-Za-z]))|O\s*-\s*\d{1,2})(?![\d./:'-])|\s(?:awd|w/o|n/p|abd|bt|lt|drw)\.?\s", re.I)
+_PROSA = re.compile(r"\b(won|beat|beaten|lost|drew|against|after|were|was|is|are|the|and|with|on aggregate|aggregate|"
+                    r"replay(ed)?|scored|leading|led|qualified|promoted|relegated|champions?|winners?|because|due|title|"
+                    r"points?|goals?|minutes?|by|from|for|between|of|to|in|at|played|match(es)?|games?)\b", re.I)
+_TABELA_LIKE = re.compile(r"^\s*\d{1,3}\s*[.)]?\s*[A-Za-zÀ-ÿ\"'].*?(?:\s+\d{1,3}(?:[-:]\s*\d{1,3})?){4,}")
+
+
+def _chamada_so_tabelas() -> bool:
+    """A chamada de ler() só usa as tabelas ("tabelas += rsssf_sul.ler(...)[1]" nos ler_rsssf das ligas): as linhas de
+    jogo não lidas desse trecho não avisam (o trecho dos jogos é outro)."""
+    import linecache
+    try:
+        f = sys._getframe(2)
+    except ValueError:
+        return False
+    return bool(re.search(r"rsssf_sul\.ler\(.*\)\[1\]", linecache.getline(f.f_code.co_filename, f.f_lineno)))
+
+
+def _nao_lida(s: str) -> str:
+    """Motivo, quando a linha que sobrou (não é jogo, tabela, data, rodada nem nota lida) tem cara de jogo ou de linha de
+    tabela: "linha com placar não lida" / "linha de tabela não lida". Vazio para título e texto."""
+    if not s or s.startswith(("[", "(", "NB", "N.B", "Note", "*", "-", "=", "_", "+", ".")) or len(s) > 160:
+        return ""
+    if _TABELA_LIKE.match(s):
+        return "linha de tabela não lida"
+    m = _PARECE_PLACAR.search(s)
+    if not m:
+        return ""
+    antes, depois = s[:m.start()], s[m.end():]
+    if not re.search(r"[A-Za-zÀ-ÿ]{2}", antes):
+        return ""
+    # texto corrido ("Then, Flores Athletic 0:1 ..."), lista de gols com minuto ("Juan Bescos  83m 1-3 (pen)") ou
+    # escalação ("Menseguez 76m)), 10-Manuel Lanzini")
+    if "," in antes or re.search(r"\d\s?m\b|\d'", antes) or re.match(r"^(then|and|but|so|later|also)\b", s, re.I):
+        return ""
+    # sequência de pênaltis ou de gols ("Pablo Lima (saved)  1-1, Julio Mozzo  1-2;", "Colo Colo:  Fernández 1-0, ..."),
+    # escalação ("Liverpool: 23-Oscar Ustari; ...") e frase que começa em minúscula ("awarded 0-2 against them.")
+    if re.search(r"\d\s*-\s*\d+\)?[,;]\s|\(\d{1,2}-\d{1,2}\);?\s*$|\((?:saved|missed|held|wide|post|bar)\)|\btaken\b", s, re.I) or ":" in antes or \
+            s[:1].islower() and (_PROSA.search(s) or "  " not in s):
+        return ""
+    if not re.search(r"[A-Za-zÀ-ÿ]{2}", depois) and not re.search(r"\S\s{2,}\S|[A-Za-zÀ-ÿ.)]\s+[-–]\s+\S", antes.strip()):
+        return ""
+    if _PROSA.search(antes) or len(antes.split()) > 8:
+        return ""
+    return "linha com placar não lida"
+
+
+def conferir_nao_lidas(aceitas: dict[str, str] | None = None, limpar: bool = True) -> list[str]:
+    """Para o importador, no fim (revisão de 23/12/2026, item 7: "o importador deve parar em toda linha com placar que não
+    lê"): as linhas de NAO_LIDAS que não estão em `aceitas` (texto da linha -> motivo, na explicacoes.py da competição).
+    Sobrou alguma: imprime e sai com erro. Devolve as aceitas que não apareceram (lista velha). Com a variável de ambiente
+    RSSSF_NAO_LIDAS=avisar (só para medir, na conferência dos consertos), imprime e segue."""
+    import os
+    aceitas = aceitas or {}
+    vistas = dict.fromkeys(NAO_LIDAS)
+    falta = [(s, m) for s, m in vistas if s not in aceitas]
+    sobra = [s for s in aceitas if s not in {x for x, _ in vistas}]
+    if os.environ.get("RSSSF_NAO_LIDAS") == "avisar":
+        if falta:
+            print(f"LINHAS NÃO LIDAS ({len(falta)}), só aviso (RSSSF_NAO_LIDAS=avisar)")
+        return sobra
+    if limpar:
+        NAO_LIDAS.clear()
+    if falta:
+        print(f"LINHAS NÃO LIDAS ({len(falta)}): leia direito ou liste com o motivo (LINHAS_NAO_LIDAS em explicacoes.py)")
+        for s, m in falta:
+            print(f"  {m}: {s!r}")
+        raise SystemExit(f"{len(falta)} linhas com placar ou de tabela não lidas")
+    return sobra
+
+
 def oficial(j: Jogo) -> None:
     """Placar oficial a partir da nota: "Awarded 2-0", "won the points (0-1)", "awarded 1-0 to X". Na ordem mandante-visitante.
     Sem placar: "awarded wp-lp" e "X lost the points" viram W.O. (vitória sem gols, como a tabela conta);
@@ -595,12 +914,48 @@ def oficial(j: Jogo) -> None:
     if m:
         j.especial = "wo_m" if m.group(1).lower().startswith("wp") else "wo_v"
         return
-    m = re.search(r"(?:awarded|won the points|points? (?:were )?given|result(?:ed)? (?:as|in)|declared)\D{0,30}?\(?(\d{1,2})\s*[-:]\s*(\d{1,2})\)?",
-                  j.nota, re.I)
+    # derrota dada aos dois ("both awarded 0-3", "awarded 0-3 loss to both", "were both awarded a 0-3 loss"): sem vencedor,
+    # sem placar oficial (PER2-012, PER3-003, 24/12/2026)
+    if re.search(r"\bboth\b", j.nota, re.I) and re.search(r"award|\blos[st]\b|\bloss\b", j.nota, re.I):
+        if j.gm is not None:   # o placar de campo vai para a nota: sem placar, a campanha não o conta como jogo jogado
+            j.nota = f"placar em campo {j.gm}-{j.gv}; {j.nota}"
+        j.especial, j.ambos_perdem, j.gm_of, j.gv_of, j.gm, j.gv = "awd", True, None, None, None, None
+        return
+    # "JVC FC awd Paladín 'S' [awarded to Paladín 'S']", "[awarded to Pasto, originally 1-1]": vitória dada sem placar
+    # (ECU3-011, 24/12/2026); o "originally 1-1" é o placar de campo, não o dado (antes virava o placar oficial)
+    m = re.search(r"awarded to\s+([^,;\]\d][^,;\]]*?)\s*(?:[,;]|$)", j.nota, re.I)
+    # (não vale "a penalty awarded to X", "penalty kick was awarded to", "titles were awarded to", "remaining matches were
+    # awarded to", "second leg was awarded to": não é o resultado deste jogo)
+    if m and re.search(r"(penalt|kick|title|remaining|subsequent|leg)\w*\s+(?:\w+\s+){0,2}$", j.nota[:m.start()], re.I):
+        m = None
+    if m and j.gm_of is None and "?" not in m.group(1):   # "awarded to Aviación?" (peru00): a dúvida da página fica
+        quem = set(chave(m.group(1)).split())
+        casa = bool(quem) and quem <= set(chave(j.mandante).split())
+        fora = bool(quem) and quem <= set(chave(j.visitante).split())
+        if casa != fora:
+            j.especial = "wo_m" if casa else "wo_v"
+            return
+    # "Nacional Táchira  3-0  Carabobo FC  [awarded; originally 1-1]": a linha traz o placar dado e a nota o de campo (antes o
+    # "originally 1-1" virava o placar oficial); fica oficial = o da linha, de campo = o "originally"
+    mo = re.search(r"\boriginally\s+(\d{1,2})\s*[-:]\s*(\d{1,2})", j.nota, re.I)
+    if mo and j.gm is not None and re.search(r"award", j.nota, re.I) and \
+            not re.search(r"award(?:ed)?\s*\(?\d{1,2}\s*[-:]\s*\d{1,2}", j.nota, re.I):
+        j.gm_of, j.gv_of = j.gm, j.gv
+        j.gm, j.gv = int(mo.group(1)), int(mo.group(2))
+        j.especial = j.especial or "awd"
+        return
+    m = re.search(r"(?:awarded|won the points|points? (?:were )?given|result(?:ed)? (?:as|in)|declared)"
+                  r"(?:(?!originally)\D){0,30}?\(?(\d{1,2})\s*[-:]\s*(\d{1,2})\)?", j.nota, re.I)
     if m:
         j.gm_of, j.gv_of = int(m.group(1)), int(m.group(2))
         if not j.especial:
             j.especial = "awd"
+        return
+    # "River Plate 0-1 Atlético Tucumán [not played, awarded on 2021 Oct 6]": o placar da linha é o dado, não houve jogo
+    # (ARGCL-002, 24/12/2026)
+    if j.gm is not None and re.search(r"not played", j.nota, re.I) and re.search(r"award", j.nota, re.I):
+        j.gm_of, j.gv_of = j.gm, j.gv
+        j.especial = j.especial or "awd"
         return
     for rx, perdeu in ((r"([A-Z][\w'.() -]{2,40}?)\s+lost the points", True), (r"([A-Z][\w'.() -]{2,40}?)\s+won (?:the )?points", False)):
         m = re.search(rx, j.nota)

@@ -276,17 +276,18 @@ Gerado por `python coleta/uru-2/importar.py`. Pacote em `data/coleta/uru-2/pacot
 
 ### 1942
 
-- sem ocorrências
+- rebaixados: Misiones (fontes: Wikipédia e RSSSF)
 
 ### 1943
 
 - Progreso e Fénix: diferença de 1 gol num jogo entre os dois clubes: placar da página x tabela da página (a RSSSF não diz qual vale).
 - tabela publicada x jogos — uru43:179: Progreso tabela [14, 9, 4, 1, 33, 12] jogos [14, 9, 4, 1, 33, 13] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — uru43:179: Fénix tabela [14, 3, 1, 10, 12, 33] jogos [14, 3, 1, 10, 13, 33] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- rebaixados: Wilson (fontes: Wikipédia e RSSSF)
 
 ### 1944
 
-- sem ocorrências
+- rebaixados: Colón de Montevideo (fontes: Wikipédia e RSSSF)
 
 ### 1945
 
@@ -295,15 +296,16 @@ Gerado por `python coleta/uru-2/importar.py`. Pacote em `data/coleta/uru-2/pacot
 - tabela publicada x jogos — uru45:180: Bella Vista tabela [14, 6, 5, 3, 23, 16] jogos [13, 6, 5, 2, 23, 14] — a diferença vem de Progreso x Bella Vista (s/d), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — uru45:180: San Carlos de Montevideo tabela [14, 0, 3, 11, 15, 46] jogos [13, 0, 3, 10, 13, 43] — faltam 1 jogo(s) do clube na página
 - linha lida como jogo e descartada (clube não reconhecido): uru45:239 «CARLOS x Progreso»
+- rebaixados: San Carlos de Montevideo (fontes: Wikipédia e RSSSF)
 - decidido fora de campo — Progreso Bella Vista (s/d): dns
 
 ### 1946
 
-- sem ocorrências
+- rebaixados: Fénix (fontes: Wikipédia e RSSSF)
 
 ### 1947
 
-- sem ocorrências
+- rebaixados: Olivol (fontes: Wikipédia e RSSSF)
 
 ### 1948
 
@@ -311,35 +313,36 @@ Gerado por `python coleta/uru-2/importar.py`. Pacote em `data/coleta/uru-2/pacot
 
 ### 1949
 
-- sem ocorrências
+- rebaixados: Bahía de Montevideo (fontes: Wikipédia e RSSSF)
 
 ### 1950
 
-- sem ocorrências
+- rebaixados: Canillitas (fontes: Wikipédia e RSSSF)
 
 ### 1951
 
-- sem ocorrências
+- rebaixados: Uruguay Montevideo (fontes: Wikipédia e RSSSF)
 
 ### 1952
 
-- sem ocorrências
+- rebaixados: Artigas de Montevideo (fontes: Wikipédia e RSSSF)
 
 ### 1953
 
 - Vice Progreso, 2º do triangular de desempate (Miramar 3, Progreso 2, Sud América 1; os três empataram com 18 na fase de pontos), pela RSSSF; a Wikipédia em espanhol (temporada e lista "Títulos de Liga por año") dá o Sud América em 2º. Até a revisão de 03/12 o vice era o Sud América, sem o desempate (RC5-035, 11/12/2026).
+- rebaixados: Mar de Fondo (fontes: Wikipédia e RSSSF)
 
 ### 1954
 
-- sem ocorrências
+- rebaixados: Cerrito (fontes: Wikipédia e RSSSF)
 
 ### 1955
 
-- sem ocorrências
+- rebaixados: Progreso (fontes: Wikipédia e RSSSF)
 
 ### 1956
 
-- sem ocorrências
+- rebaixados: Uruguay Montevideo (fontes: RSSSF)
 
 ### 1957
 
@@ -377,7 +380,7 @@ Gerado por `python coleta/uru-2/importar.py`. Pacote em `data/coleta/uru-2/pacot
 
 ### 1965
 
-- sem ocorrências
+- rebaixados: Misiones (fontes: RSSSF)
 
 ### 1966
 
@@ -393,7 +396,7 @@ Gerado por `python coleta/uru-2/importar.py`. Pacote em `data/coleta/uru-2/pacot
 
 ### 1969
 
-- sem ocorrências
+- rebaixados: Alto Perú (fontes: RSSSF)
 
 ### 1970
 
@@ -460,6 +463,7 @@ Gerado por `python coleta/uru-2/importar.py`. Pacote em `data/coleta/uru-2/pacot
 - River Plate e Racing: diferença de 1 gol num jogo entre os dois clubes: placar da página x tabela da página (a RSSSF não diz qual vale).
 - tabela publicada x jogos — uru84:64: River Plate de Montevideo tabela [18, 12, 4, 2, 38, 13] jogos [18, 12, 4, 2, 37, 13] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — uru84:64: Racing de Montevideo tabela [18, 3, 9, 6, 14, 21] jogos [18, 3, 9, 6, 14, 20] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- rebaixados: Villa Española (fontes: RSSSF)
 
 ### 1985
 
@@ -469,14 +473,15 @@ Gerado por `python coleta/uru-2/importar.py`. Pacote em `data/coleta/uru-2/pacot
 
 - Villa Teresa: a tabela da fase final conta 21 jogos e os jogos lidos dão 22 (o desempate pelo 4º lugar, "Fourth Place Playoff", entra como fase de desempate).
 - tabela publicada x jogos — uru86:54: Villa Teresa tabela [21, 7, 8, 6, 19, 19] jogos [22, 8, 8, 6, 21, 20] — sobram 1 jogo(s) do clube na página
+- rebaixados: Huracán de Paso de la Arena (fontes: RSSSF)
 
 ### 1987
 
-- sem ocorrências
+- rebaixados: Oriental de La Paz (fontes: RSSSF)
 
 ### 1988
 
-- sem ocorrências
+- rebaixados: Villa Teresa (fontes: RSSSF)
 
 ### 1989
 
@@ -484,7 +489,7 @@ Gerado por `python coleta/uru-2/importar.py`. Pacote em `data/coleta/uru-2/pacot
 
 ### 1990
 
-- sem ocorrências
+- rebaixados: Fénix (fontes: RSSSF)
 
 ### 1991
 
@@ -495,6 +500,7 @@ Gerado por `python coleta/uru-2/importar.py`. Pacote em `data/coleta/uru-2/pacot
 - Rampla Juniors e Villa Teresa: diferença de 1 gol num jogo entre os dois clubes: placar da página x tabela da página (a RSSSF não diz qual vale).
 - tabela publicada x jogos — uru92:71: Rampla Juniors tabela [22, 11, 6, 5, 28, 19] jogos [22, 11, 6, 5, 28, 18] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — uru92:71: Villa Teresa tabela [22, 4, 3, 15, 14, 25] jogos [22, 4, 3, 15, 13, 25] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- rebaixados: Villa Teresa (fontes: RSSSF)
 - W.O./pontos para o visitante — Villa Teresa Huracán Buceo (s/d)
 - W.O./pontos para o visitante — Basáñez Cerrito (s/d)
 - W.O./pontos para o mandante — Huracán de Paso de la Arena Basáñez (s/d)
@@ -506,11 +512,12 @@ Gerado por `python coleta/uru-2/importar.py`. Pacote em `data/coleta/uru-2/pacot
 
 ### 1993
 
-- sem ocorrências
+- rebaixados: Huracán de Paso de la Arena (fontes: RSSSF)
 
 ### 1994
 
 - linha lida como jogo e descartada (clube não reconhecido): uru94:420 «Cerrito x 2-1 Juventud»
+- rebaixados: Sportivo Italiano de Montevideo (fontes: RSSSF)
 
 ### 1995
 
@@ -519,6 +526,7 @@ Gerado por `python coleta/uru-2/importar.py`. Pacote em `data/coleta/uru-2/pacot
 - tabela publicada x jogos — uru95:452: Platense de Montevideo tabela [24, 5, 6, 13, 23, 37] jogos [24, 5, 7, 12, 23, 37] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_1995:41: Rentistas tabela [24, 15, 5, 4, 31, 18] jogos [24, 14, 6, 4, 31, 18] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_1995:41: Platense de Montevideo tabela [24, 5, 6, 13, 23, 37] jogos [24, 5, 7, 12, 23, 37] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- rebaixados: El Tanque Sisley, La Luz, Uruguay Montevideo (fontes: RSSSF)
 - W.O./pontos para o mandante — Cerrito Bella Vista (s/d)
 - W.O./pontos para o visitante — Bella Vista La Luz (s/d)
 - W.O./pontos para o mandante — Colón de Montevideo Bella Vista (s/d)
@@ -529,6 +537,7 @@ Gerado por `python coleta/uru-2/importar.py`. Pacote em `data/coleta/uru-2/pacot
 
 ### 1996
 
+- rebaixados: Cerrito, Platense de Montevideo (fontes: RSSSF)
 - W.O./pontos para o visitante — Cerrito Progreso (s/d)
 - W.O./pontos para o mandante — Bella Vista Cerrito (s/d)
 - W.O./pontos para o visitante — Cerrito Miramar Misiones (s/d)
@@ -626,7 +635,7 @@ Gerado por `python coleta/uru-2/importar.py`. Pacote em `data/coleta/uru-2/pacot
 
 ### 2014/15
 
-- sem ocorrências
+- rebaixados: Cerrito (fontes: RSSSF)
 
 ### 2015/16
 
@@ -634,6 +643,7 @@ Gerado por `python coleta/uru-2/importar.py`. Pacote em `data/coleta/uru-2/pacot
 - tabela publicada x jogos — uru2016:1003: Rampla Juniors tabela [20, 14, 2, 4, 36, 19] jogos [22, 15, 3, 4, 43, 25] — sobram 2 jogo(s) do clube na página
 - tabela publicada x jogos — uru2016:1003: Cerro Largo tabela [21, 10, 4, 7, 35, 28] jogos [23, 10, 5, 8, 41, 35] — sobram 2 jogo(s) do clube na página
 - tabela publicada x jogos — wiki-es_2015-16:1751: Deportivo Maldonado tabela [14, 4, 2, 8, 12, 19] jogos [14, 4, 2, 8, 12, 18] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- rebaixados: Rocha FC (fontes: RSSSF)
 
 ### 2016
 
@@ -643,6 +653,10 @@ Gerado por `python coleta/uru-2/importar.py`. Pacote em `data/coleta/uru-2/pacot
 
 - tabela publicada x jogos — wiki-es_2017:1802: Cerro Largo tabela [28, 11, 9, 8, 30, 26] jogos [28, 11, 9, 8, 30, 27] — a outra tabela publicada (uru2017) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — wiki-es_2017:1802: Canadian tabela [28, 6, 10, 12, 28, 36] jogos [28, 6, 10, 12, 29, 36] — a outra tabela publicada (uru2017) fecha com os jogos: o erro é desta tabela
+- rebaixados: RSSSF x Wikipédia: Canadian só na RSSSF (RSSSF (uru2017, linha 1681)); marcado (não joga a edição seguinte)
+- rebaixados: RSSSF x Wikipédia: Huracán de Paso de la Arena só na RSSSF (RSSSF (uru2017, linha 1681)); marcado (não joga a edição seguinte)
+- rebaixado nas fontes (ficha da Wikipédia (es_2017)), mas joga a edição seguinte desta liga: Villa Española, não marcado
+- rebaixados: Canadian, Huracán de Paso de la Arena (fontes: RSSSF)
 - W.O./pontos para o visitante — Canadian 1-1 Cerro Largo (2017-05-27): awarded 1-1 win to Cerro Largo as suspended coach
 
 ### 2018
@@ -650,21 +664,24 @@ Gerado por `python coleta/uru-2/importar.py`. Pacote em `data/coleta/uru-2/pacot
 - tabela publicada x jogos — wiki-es_2018:274: Tacuarembó tabela [26, 9, 8, 9, 32, 28] jogos [26, 9, 8, 9, 33, 32] — a outra tabela publicada (uru2018) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — wiki-es_2018:274: Central Español tabela [26, 8, 8, 10, 29, 30] jogos [26, 8, 8, 10, 30, 31] — a outra tabela publicada (uru2018) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — wiki-es_2018:274: Oriental de La Paz tabela [26, 5, 8, 13, 26, 39] jogos [26, 5, 8, 13, 29, 39] — a outra tabela publicada (uru2018) fecha com os jogos: o erro é desta tabela
+- rebaixados: Miramar Misiones, Oriental de La Paz (fontes: RSSSF)
 - W.O./pontos para o visitante — Oriental de La Paz 3-3 Tacuarembó (2018-07-28): awarded 3-3 win to Tacuarembó; goals stood
 - abandonado/suspenso, sem valer — Albion de Montevideo Tacuarembó (2018-08-24): abandoned at 0-0 in 35' due to unplayable pitch
 - abandonado/suspenso, sem valer — Cerro Largo Tacuarembó (2018-09-29): abandoned at 0-0 in 39' due to lightning
 
 ### 2019
 
+- rebaixados: Bella Vista (fontes: RSSSF)
 - abandonado/suspenso, sem valer — Montevideo City Torque Central Español (2019-10-12): abandoned at 1-1 in 37' due to thunderstorm
 
 ### 2020
 
 - temporada esticada até 2021 pela pandemia
+- rebaixados: Tacuarembó (fontes: RSSSF)
 
 ### 2021
 
-- sem ocorrências
+- rebaixados: Rocha FC (fontes: RSSSF)
 
 ### 2022
 
@@ -673,11 +690,12 @@ Gerado por `python coleta/uru-2/importar.py`. Pacote em `data/coleta/uru-2/pacot
 
 ### 2023
 
+- rebaixados: Bella Vista, Potencia (fontes: RSSSF)
 - abandonado/suspenso, sem valer — Rampla Juniors Progreso (2023-03-26): abandoned at 1-1 at half-time due to
 
 ### 2024
 
-- sem ocorrências
+- rebaixados: Cooper, Sud América (fontes: RSSSF)
 
 ### 2025
 

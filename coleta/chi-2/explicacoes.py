@@ -60,3 +60,41 @@ for _t in ("1952", "1957", "1958", "1960", "1961", "1967", "1968", "1970", "1972
            "1980", "1981", "1982", "1983", "1996", "1997 Apertura", "1997 Clausura", "2002", "2003", "2004", "2005", "2008",
            "2010", "2024"):
     EXPLICACOES.setdefault(_t, []).append(_TAB[0].upper() + _TAB[1:] + ".")
+
+
+# revisão de 23/12/2026, item 7: linhas com placar (ou de tabela) que o leitor comum não lê e ficam fora, com o
+# motivo (rsssf_sul.conferir_nao_lidas: o importador para em qualquer outra). Os motivos "FALTA NA COLETA" são
+# jogos da página que ainda não entram: pendência para a próxima rodada
+LINHAS_NAO_LIDAS: dict[str, str] = {
+    "3.Deportes Ovalle            6   2  3  2  10-10   8":
+        "chile05:1422: V+E+D (2+3+2 = 7) diferente de J (6) na própria página (erro de digitação da RSSSF, "
+        "sem como saber qual número está errado): a linha fica fora da tabela",
+    "3.Trasandino           14  7  2  6  26-20  16  (Los Andes) - Classified":
+        "chile74:1054: V+E+D (7+2+6 = 15) diferente de J (14) na própria página (erro de digitação da RSSSF, "
+        "sem como saber qual número está errado): a linha fica fora da tabela",
+    "3.Ñublense             14  5  6  4  14-13  16  (Chillán) - Classified":
+        "chile74:1064: V+E+D (5+6+4 = 15) diferente de J (14) na própria página (erro de digitação da RSSSF, "
+        "sem como saber qual número está errado): a linha fica fora da tabela",
+    "19.Malleco Unido        42 12  9 20  49-69  0  33  (Angol)":
+        "chile81:914: V+E+D (12+9+20 = 41) diferente de J (42) na própria página (erro de digitação da RSSSF, "
+        "sem como saber qual número está errado): a linha fica fora da tabela",
+    "6.Regional Atacama      10           12-16  31  [24]":
+        "chile89:186: linha de tabela sem as colunas V-E-D (só J, gols e pontos): formato que o leitor não lê",
+    "2.Regional Atacama      18           30-22  22":
+        "chile91:750: linha de tabela sem as colunas V-E-D (só J, gols e pontos): formato que o leitor não lê",
+    "3.Deportes Iquique      18           34-30  22":
+        "chile91:751: linha de tabela sem as colunas V-E-D (só J, gols e pontos): formato que o leitor não lê",
+    "3.Soinca Bata           18           21-14  22  Promotion Playoff":
+        "chile91:780: linha de tabela sem as colunas V-E-D (só J, gols e pontos): formato que o leitor não lê",
+    "7.Antofagasta               28 12  9  9 36-34 48  [ 5]":
+        "chile99:1016: V+E+D (12+9+9 = 30) diferente de J (28) na própria página (erro de digitação da RSSSF, "
+        "sem como saber qual número está errado): a linha fica fora da tabela",
+}
+
+# CHI2-003 (24/12/2026): com 1984-1986 lidos como trechos (as duas zonas, as liguillas e as finais), a tabela da Zona Norte
+# de 1985 entra no leitor
+LINHAS_NAO_LIDAS.update({
+    "5.Santiago Wanderers     18           23-19  18  Qualified":
+        "chilecup85:128: a página não traz V, E e D do Santiago Wanderers na Zona Norte de 1985 (só J 18, gols 23-19 e 18 "
+        "pontos; sem como saber a divisão): a linha fica fora da tabela; o clube entra pela Liguilla Ascenso Norte",
+})

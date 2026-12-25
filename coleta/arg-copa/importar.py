@@ -89,7 +89,7 @@ def _ate(pagina: str, fim: str) -> tuple[str, int, int]:
 
 def _partes_69() -> list[tuple[str, int, int]]:
     """1969 em trechos: cada região volta a dezembro (a página não está em ordem de data) e o leitor só vira o ano para
-    a frente; lidas em separado, dezembro fica em 1969 e janeiro em 1970."""
+    a frente; lidas em separado, dezembro fica em 1968 e janeiro a julho em 1969 (anos_leitura da edição)."""
     _, _, fim = _ate("argcup69", "Atlanta, as runner-up")
     ls = linhas("argcup69")
     cortes = [0] + [next(i for i, l in enumerate(ls) if l.strip() == t) for t in ("Region B:", "Region C:", "Region D:", "Group A:")]
@@ -100,7 +100,9 @@ _SO_FINAL = "só a fase final (dos 32-avos em diante); as fases regionais e prel
 _REGIOES_69 = [(r"^Argentina - Copa", "A"), (r"^Region B:", "B"), (r"^Region C:", "C"), (r"^Region D:", "D")] + [
     (rf"^Group {g}:", g) for g in "ABCDEFGH"]
 EDICOES = [
-    EdicaoCopa("1969", 1969, 1970, "Copa Argentina 1969", _partes_69(), fases=F_1969,
+    # anos_leitura (24/12/2026, item 6 da revisão de 23/12): os 68 dias da semana da página ("[Dec 15, Sun]", "[Feb 6, Thu]")
+    # só batem com dezembro de 1968 e janeiro a julho de 1969; antes tudo ia um ano depois (dez/1969 a jul/1970)
+    EdicaoCopa("1969", 1969, 1970, "Copa Argentina 1969", _partes_69(), fases=F_1969, anos_leitura=(1968, 1969),
                regioes=_REGIOES_69, fim_regiao=r"^Quarter-finals", fase_padrao="Fase regional",
                obs="vaga na Recopa Sudamericana 1970; sem os três clubes da Libertadores de 1969 (Estudiantes, River Plate e "
                    "Vélez Sarsfield); fase regional do interior (regiões A a D) e segunda fase em chaves A a H, todas em mata-mata"),

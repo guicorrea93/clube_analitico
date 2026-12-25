@@ -42,7 +42,10 @@ FASES = [
     (r"^((Apertura|Clausura) Playoff|Championship [Pp]layoffs?|Definition Playoff|First place playoff|"
      r"Regional Championship (playoff|Match)|Playoff Regional Final|Extra match|Desempate|"
      r"(Apertura|Clausura) (Championship Playoff|Final)|Phase \d Final)", "Desempate do título"),
-    (r"^(Second [Pp]lace [Pp]layoffs?|National Second Place Playoffs|Third Place)", "Desempate do 2º lugar"),
+    # PER2-015 (24/12/2026): "Second Place definition" (o vencedor do 3º lugar contra o vice da final: 2025, 2026) é o
+    # desempate do 2º lugar; "Third Place" (os perdedores das semifinais: 2018, 2025, 2026) é a disputa do 3º lugar
+    (r"^(Second [Pp]lace [Pp]layoffs?|National Second Place Playoffs|Second Place definition)", "Desempate do 2º lugar"),
+    (r"^Third Place", "Disputa do 3º lugar"),
     (r"^(Relegation [Pp]lay-?offs?)", "Desempate do rebaixamento"),
     (r"^(Repechaje|Repesca|Qualification Playoffs)", "Repechaje"),
 ]

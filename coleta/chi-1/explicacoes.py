@@ -31,7 +31,12 @@ _OBS_WIKI = "o ogol traz "
 _CH014 = ("adversários trocados no ogol na última rodada de 1986 (25/01/1987); com os jogos dos rounds 5/22 e 7/24, os que "
           "faltam são o returno do round 17 (Cobreloa x San Luis e Rangers x Cobresal), e a tabela da chilehist decide o "
           "placar (Cobreloa 53-28 e Cobresal 53-35 só fecham assim) (CH-014)")
+_BT = ("vitória sem placar (\"bt\") num desempate, que o leitor comum passou a ler como W.O. (revisão de 23/12/2026): fica fora, "
+       "como antes, porque sem placar ela tira do ogol as datas dos outros jogos do mesmo par na edição (outras_fontes); "
+       "pendência: entrar com o vencedor quando o casamento com o ogol aceitar o 3º jogo")
 CORRIGE: dict[tuple[str, str], dict] = {
+    ("1968", "chile68:656"): {"descartar": True, "motivo": "Second Place Playoff, U. Católica bt U. de Chile: " + _BT},
+    ("1969", "chile69:133"): {"descartar": True, "motivo": "Fifth Place Playoff, Audax Italiano bt U. Católica: " + _BT},
     ("1986", "ogol:5324357"): {"m": "Cobreloa", "v": "San Luis de Quillota", "motivo": "Cobreloa 1-1 San Luis: " + _CH014},
     ("1986", "ogol:5324358"): {"v": "Cobresal", "motivo": "Rangers 0-0 Cobresal: " + _CH014},
     **{("1968", f"chile68:{n}"): {"fase": "Desempate do 5º lugar do Provincial", "grupo": "",
@@ -146,4 +151,17 @@ EXPLICACOES: dict[str, list[str]] = {
        for a in ("1951", "1952", "1953", "1954", "1955", "1956", "1957", "1959", "1967", "1969", "1970")},
     "1999": ["o octogonal final (\"Championship Playoff\") somou aos clubes um quarto dos pontos e todos os gols da 1ª fase: "
              "a tabela publicada mostra esses gols acumulados. Vitórias, empates e derrotas fecham com os jogos"],
+}
+
+
+# revisão de 23/12/2026, item 7: linhas com placar (ou de tabela) que o leitor comum não lê e ficam fora, com o
+# motivo (rsssf_sul.conferir_nao_lidas: o importador para em qualquer outra). Os motivos "FALTA NA COLETA" são
+# jogos da página que ainda não entram: pendência para a próxima rodada
+LINHAS_NAO_LIDAS: dict[str, str] = {
+    "4.Ñublense                   18   3  7  7  21-29  17":
+        "chile08:698: V+E+D (3+7+7 = 17) diferente de J (18) na própria página (erro de digitação da RSSSF, "
+        "sem como saber qual número está errado): a linha fica fora da tabela",
+    "2.Universidad de Chile 34 16 12  4  38-21  1  45":
+        "chile80:245: V+E+D (16+12+4 = 32) diferente de J (34) na própria página (erro de digitação da RSSSF, "
+        "sem como saber qual número está errado): a linha fica fora da tabela",
 }

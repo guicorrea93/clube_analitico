@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 ## 1. O que temos
 
 - **Edições:** 197, de 1891 a 2026 Apertura; 1 sem jogos.
-- **Jogos:** 43691 (43001 com placar); **gols:** 121786; **gols com autor:** 37014 (30%); **cartões:** 41343.
-- **Clubes:** 173; **artilheiros:** 194 edições com artilheiro (233 linhas, com empates).
-- **Classificação final:** 197 edições; **tabelas publicadas guardadas para conferência:** 4453 linhas.
-- **No banco:** sim; **último commit do pacote:** 8c2778dd.
+- **Jogos:** 43698 (43004 com placar); **gols:** 121807; **gols com autor:** 37013 (30%); **cartões:** 41343.
+- **Clubes:** 173; **artilheiros:** 191 edições com artilheiro (230 linhas, com empates).
+- **Classificação final:** 197 edições; **tabelas publicadas guardadas para conferência:** 4437 linhas.
+- **No banco:** sim; **último commit do pacote:** 3a80a2e98.
 - **Observação da competição:** 1ª divisão argentina de 1891 a 2025: uma edição por torneio que deu título de campeão (ligas rivais de 1912-1914, 1919-1926 e 1931-1934; Copa de Honor, Campeonato e Copa de Oro em 1936; Metropolitano e Nacional de 1967 a 1985; Apertura e Clausura de 1991/92 a 2013/14 e em 2025). Sem as copas da liga (2019-2024), a Copa Campeonato 2013/14, os torneios de reclassificação e as liguillas, que não davam o título.
 
 ## 2. Edições, fontes e regras
@@ -46,9 +46,9 @@ Cada edição diz onde estão os jogos: [(página da RSSSF, linha inicial, linha
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 143.
-- **Edições com alguma tabela divergente** (50; motivo no relatório, na edição): 1908, 1909, 1910, 1912 Federación, 1913 Asociación, 1913 Federación, 1915, 1919 Amateurs, 1921 Amateurs, 1922 Asociación, 1922 Amateurs, 1923 Amateurs, 1924 Asociación, 1924 Amateurs, 1925 Asociación, 1926 Asociación, 1926 Amateurs, 1927, 1928, 1929, 1930, 1931 Liga, 1932 Asociación, 1934 Liga, 1934 Asociación, 1965, 1968 Metropolitano, 1970 Nacional, 1971 Nacional, 1972 Nacional, 1974 Metropolitano, 1982 Nacional, 1984 Metropolitano, 1984 Nacional, 1986/87, 1988/89, 1989/90, 1990/91, 1992/93 Clausura, 1995/96 Clausura, 1996/97 Apertura, 1996/97 Clausura, 1997/98 Apertura, 1998/99 Apertura, 1998/99 Clausura, 1999/00 Apertura, 2000/01 Apertura, 2001/02 Apertura, 2004/05 Clausura, 2016.
-- **Edições sem tabela para conferir** (4): 1894, 1895, 1923 Asociación, 1936 Copa de Oro.
+- **Edições em que todas as tabelas fecham com os jogos:** 146.
+- **Edições com alguma tabela divergente** (48; motivo no relatório, na edição): 1908, 1909, 1910, 1912 Federación, 1913 Asociación, 1915, 1919 Amateurs, 1921 Amateurs, 1922 Asociación, 1922 Amateurs, 1923 Amateurs, 1924 Asociación, 1924 Amateurs, 1925 Asociación, 1926 Asociación, 1926 Amateurs, 1927, 1928, 1929, 1930, 1931 Liga, 1932 Asociación, 1934 Liga, 1934 Asociación, 1965, 1968 Metropolitano, 1970 Nacional, 1971 Nacional, 1972 Nacional, 1974 Metropolitano, 1982 Nacional, 1984 Metropolitano, 1984 Nacional, 1986/87, 1988/89, 1989/90, 1990/91, 1992/93 Clausura, 1995/96 Clausura, 1996/97 Apertura, 1996/97 Clausura, 1998/99 Apertura, 1998/99 Clausura, 1999/00 Apertura, 2000/01 Apertura, 2001/02 Apertura, 2004/05 Clausura, 2016.
+- **Edições sem tabela para conferir** (3): 1895, 1923 Asociación, 1936 Copa de Oro.
 - **Edições com menos jogos que o esperado:** 1906 (51 de 52), 1913 Asociación (138 de 139), 2016 (242 de 483).
 - **Edições com mais jogos que o esperado** (desempates e jogos fora da tabela publicada): 1893 (23 de 20), 1905 (43 de 42), 1907 (111 de 110), 1912 Asociación (31 de 29), 1915 (302 de 301), 1917 (211 de 210), 1918 (191 de 190), 1922 Amateurs (427 de 420), 1924 Amateurs (282 de 276), 1925 Asociación (237 de 235), 1925 Amateurs (301 de 300), 1927 (564 de 563), 1928 (631 de 630), 1930 (633 de 630), 1931 Liga (311 de 306), 1932 Liga (311 de 307), 1932 Asociación (276 de 275), 1933 Liga (307 de 306), 1939 (309 de 308), 1941 (241 de 240), 1955 (243 de 240), 1965 (306 de 305), 1977 Metropolitano (513 de 507), 1986/87 (382 de 381), 1995/96 Clausura (191 de 190), 1999/00 Clausura (191 de 190), 2000/01 Apertura (194 de 190), 2001/02 Apertura (191 de 190), 2001/02 Clausura (191 de 190), 2002/03 Apertura (192 de 190), 2002/03 Clausura (191 de 190), 2003/04 Apertura (191 de 190), 2004/05 Clausura (191 de 190), 2005/06 Clausura (191 de 190), 2006/07 Apertura (194 de 191), 2006/07 Clausura (192 de 190), 2007/08 Apertura (191 de 190), 2007/08 Clausura (191 de 190), 2008/09 Apertura (194 de 193), 2008/09 Clausura (191 de 190), 2009/10 Clausura (194 de 190), 2010/11 Clausura (192 de 190), 2012/13 Inicial (191 de 190), 2012/13 Final (192 de 190).
 
@@ -58,7 +58,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 | Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1890s | 8 | 220 | 100% | 0% | 9% | 11% | 0% | 0% | 2% | 0.0 |
+| 1890s | 8 | 225 | 100% | 0% | 9% | 12% | 0% | 0% | 2% | 0.0 |
 | 1900s | 10 | 491 | 98% | 0% | 18% | 9% | 0% | 0% | 2% | 0.0 |
 | 1910s | 14 | 1670 | 100% | 0% | 41% | 9% | 0% | 0% | 1% | 0.0 |
 | 1920s | 17 | 5141 | 99% | 0% | 93% | 12% | 0% | 0% | 20% | 0.0 |
@@ -67,7 +67,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1950s | 10 | 2510 | 100% | 0% | 100% | 7% | 0% | 0% | 0% | 0.0 |
 | 1960s | 13 | 2934 | 100% | 0% | 100% | 8% | 0% | 0% | 9% | 0.0 |
 | 1970s | 20 | 5593 | 100% | 0% | 99% | 15% | 0% | 0% | 34% | 0.0 |
-| 1980s | 16 | 4713 | 100% | 0% | 99% | 25% | 0% | 0% | 0% | 0.0 |
+| 1980s | 16 | 4715 | 100% | 0% | 99% | 25% | 0% | 0% | 0% | 0.0 |
 | 1990s | 19 | 3804 | 100% | 0% | 100% | 17% | 0% | 0% | 32% | 0.0 |
 | 2000s | 20 | 3829 | 100% | 79% | 100% | 50% | 50% | 12% | 99% | 2.8 |
 | 2010s | 16 | 3837 | 100% | 98% | 100% | 91% | 91% | 0% | 100% | 5.3 |
@@ -482,8 +482,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
-- RSSSF: 132 edições
-- calculada: 64 edições
+- RSSSF: 134 edições
+- calculada: 62 edições
 - calculada: tabelas publicadas da 1ª fase: 1 edições
 
 **Observações das edições:**
@@ -770,7 +770,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/arg-1/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 10)
+### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 13)
 
 - **arg20 · 725:** «» → «[dates?]»: os 36 W.O. dados ao fim do campeonato (Porteño, Sportivo Barracas...) não têm data na página; herdavam 09/01/1921
 - **arg1907 · 126:** «» → «[dates?]»: "Barracas Athletic forfeited the championship. So, the following scorers were computed": os 10 W.O. não têm data; herdavam 09/07/1907
@@ -782,6 +782,9 @@ Registradas em `coleta/arg-1/explicacoes.py`; cada uma também aparece no relat�
 - **arg66 · 396:** «0 6 Racing» → «0:6 Racing»: placar sem os dois-pontos ('0 6'); 0-6 fecha com a tabela publicada
 - **arg49 · 246:** «Estudiantes de La Plata Gimnasia» → «Estudiantes de La Plata  Gimnasia»: um espaço só entre o visitante e o local do jogo: era lido como 'Gimnasia 1-0 Gimnasia' (AR-016)
 - **arg98 · 61:** «River Plate   1-3 Rosario» → «River Plate   1-3 Rosario Central»: 'Rosario' sozinho não era reconhecido e o jogo caía (AR-014)
+- **arg03 · 1075:** «38 10 10 17 44-57 40» → «38 10 10 18 44-57 40»: Unión com 10+10+17 = 37 jogos em 38; os 40 pontos (10×3+10) dão 18 derrotas
+- **arg91 · 32:** «19   7   4   9    4  2  4   3  2  4» → «19   7   4   8    4  2  4   3  2  4»: Talleres com 7+4+9 = 20 jogos em 19; as colunas de casa (4-2-4) e fora (3-2-4) dão 8 derrotas
+- **arg91 · 511:** «19   7   4   9    4  2  4   3  2  4» → «19   7   4   8    4  2  4   3  2  4»: a mesma tabela repetida na página (Talleres: 8 derrotas)
 
 ### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 14)
 
@@ -864,7 +867,7 @@ coluna, como "Estudiantes de La Plata Atlanta, Buenos Aires") não atrapalha: a 
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/arg-1.md`):
 
-- QU-005 (baixa) C datas — 1937; 1945; 1954; 1977 Metropolitano; 1977 Nacional; 1985/86; 1986/87; 1988/89; 1989/90; 1990/91; 1996/97 Clausura; 1997/98 Apertura; 2002/03 Clausura; 2010/11 Clausura: historiadeboca: 29/07/1945, 03/10/1945, 18/10/1954, 19/08/1977; as de 1 dia (1985/86 a 2010/11) podem ser fuso horário. Lista: revisao/QU/sim_ano_saida.txt (seção final). | SUGESTÃO: só as de mais de 1 dia (1945, 1954, 1
+- RC5-150 (media) C datas (ano errado) — 1928; 1930: RSSSF arg28 e arg30 (data/coleta/arg-1/rsssf/): '[Jun 10, Sun]', '[Jun 17, Sun]' ... e '[Apr 13, Sun]', '[Apr 20, Sun]': 10/06/1928 e 13/04/1930 são domingo (10/06/1929 e 13/04/1931 são segunda); as rodadas vêm em ordem 
 
 ## 10. Arquivos e comandos
 

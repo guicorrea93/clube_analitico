@@ -1145,9 +1145,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1996-0177,1996,Segunda fase do Clausura,B,3,,,Sol de América,Guaraní de Asunción,2,2,3,4,,,,,RSSSF,rsssf:para96:358,,(3-4 pen)
 1996-0178,1996,Segunda fase do Clausura,B,3,,,Cerro Porteño,Presidente Hayes,1,1,1,1,,,,,RSSSF,rsssf:para96:359,,(1-1 pen)
 1996-0179,1996,Semifinal do Clausura,,,,,Cerro Porteño,Olimpia,3,0,,,,,,,RSSSF,rsssf:para96:381,,
-1996-0180,1996,Final do Clausura,,,,,Guaraní de Asunción,Cerro Porteño,0,1,,,,,,,RSSSF,rsssf:para96:385,,
-1996-0181,1996,Final,,,,,Guaraní de Asunción,Cerro Porteño,2,1,,,,,,,RSSSF,rsssf:para96:388,,
-1996-0182,1996,Final,,,,,Cerro Porteño,Guaraní de Asunción,5,1,,,,,,,RSSSF,rsssf:para96:389,,
+1996-0180,1996,Semifinal do Clausura,,,,,Guaraní de Asunción,Sport Colombia,,,,,wo,,,,RSSSF,rsssf:para96:382,,W.O.: vitória do Guaraní de Asunción (a tabela conta a vitória sem gols)
+1996-0181,1996,Final do Clausura,,,,,Guaraní de Asunción,Cerro Porteño,0,1,,,,,,,RSSSF,rsssf:para96:385,,
+1996-0182,1996,Final,,,,,Guaraní de Asunción,Cerro Porteño,2,1,,,,,,,RSSSF,rsssf:para96:388,,
+1996-0183,1996,Final,,,,,Cerro Porteño,Guaraní de Asunción,5,1,,,,,,,RSSSF,rsssf:para96:389,,
 1997-0001,1997,Apertura,,1,1997-02-22,,Cerro Porteño,Olimpia,1,3,,,,,,,RSSSF,rsssf:para97:33,,
 1997-0002,1997,Apertura,,1,1997-02-22,,Presidente Hayes,Sport Colombia,2,2,,,,,,,RSSSF,rsssf:para97:34,,Hayes on pen
 1997-0003,1997,Apertura,,1,1997-02-22,,Atlético Tembetary,Sportivo Luqueño,2,1,,,,,,,RSSSF,rsssf:para97:35,,
@@ -2571,7 +2572,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0165,2005,Clausura,,15,2005-11-20,16:30,12 de Octubre,Nacional de Asunción,2,4,,,,Estadio Juan Canuto Pettengil,Itauguá,,RSSSF,rsssf:para05:563 espn:190731,,
 2005-0166,2005,Clausura,,15,2005-11-20,18:10,Libertad,Olimpia,1,1,,,,Estadio Defensores del Chaco,Asunción,,RSSSF,rsssf:para05:565 espn:190730,,
 2005-0167,2005,Clausura,,16,2005-11-26,17:00,Tacuary,Guaraní de Asunción,1,0,,,,Estadio Roberto Béttega,Asunción,,RSSSF,rsssf:para05:570 espn:190735,,
-2005-0168,2005,Clausura,,16,2005-11-26,18:00,General Caballero,Libertad,,,,,awd,Estadio Roberto Béttega,Asunción,,RSSSF,rsssf:para05:572 espn:190738,"Robson 29, Fernando Oliveira 41; Rodrigo López 75","pontos para o Libertad (decisão fora de campo); placar em campo 2-1; decidido fora de campo; awarded to Libertad; originally 2-1, Gral. Caballero used suspended player"
+2005-0168,2005,Clausura,,16,2005-11-26,18:00,General Caballero,Libertad,,,,,awd,Estadio Roberto Béttega,Asunción,,RSSSF,rsssf:para05:572 espn:190738,"Robson 29, Fernando Oliveira 41; Rodrigo López 75","pontos para o Libertad (decisão fora de campo); placar em campo 2-1; awarded to Libertad; originally 2-1, Gral. Caballero used suspended player"
 2005-0169,2005,Clausura,,16,2005-11-26,20:00,Olimpia,12 de Octubre,3,1,,,,Estadio Ciudad del Este,Ciudad del Este,,RSSSF,rsssf:para05:574 espn:190737,,
 2005-0170,2005,Clausura,,16,2005-11-27,16:30,Sportivo Luqueño,3 de Febrero,1,1,,,,Estadio Feliciano Cáceres,Luque,,RSSSF,rsssf:para05:577 espn:190734,,
 2005-0171,2005,Clausura,,16,2005-11-27,18:10,Nacional de Asunción,Cerro Porteño,0,1,,,,Estadio Arsenio Erico,,,RSSSF,rsssf:para05:579 espn:190736,,

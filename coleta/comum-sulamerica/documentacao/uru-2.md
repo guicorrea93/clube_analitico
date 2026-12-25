@@ -6,9 +6,9 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 
 - **Edições:** 119, de 1903 a 2025; 67 sem jogos.
 - **Jogos:** 6108 (6064 com placar); **gols:** 15608; **gols com autor:** 7607 (49%); **cartões:** 0.
-- **Clubes:** 69; **artilheiros:** 17 edições com artilheiro (21 linhas, com empates).
+- **Clubes:** 69; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 57 edições; **tabelas publicadas guardadas para conferência:** 798 linhas.
-- **No banco:** sim; **último commit do pacote:** ae42712e.
+- **No banco:** sim; **último commit do pacote:** ae42712e3.
 - **Observação da competição:** 2ª divisão uruguaia de 1903 a 2025, com o torneio de cada época: Segunda División (1903-1914, com times reservas), Divisional Intermedia (1915-1931 e 1936-1941), Primera División da Liga Uruguaya de Football Amateur (1932-1934) e Primera "B" / Segunda División Profesional (1942 em diante). Antes de 1942 só o campeão; de 1942 em diante, jogos de 1942-1956, 1960, 1965, 1969, 1970, 1983-1998, 2005, 2006 e 2009/10-2025; os outros anos com o campeão (e a tabela, quando há).
 
 ## 2. Edições, fontes e regras
@@ -411,7 +411,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1995 | Huracán Buceo | Racing de Montevideo |
 | 1996 | Rentistas | Racing de Montevideo |
 | 1997 | Bella Vista | Villa Española |
-| 1998 | Cerro | Progreso |
+| 1998 | Cerro | Frontera Rivera |
 | 1999 | Juventud de Las Piedras | Villa Española |
 | 2000 | Montevideo Wanderers | Central Español |
 | 2001 | Villa Española | Progreso |
@@ -441,12 +441,13 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2024 | Plaza Colonia | Montevideo City Torque |
 | 2025 | Albion de Montevideo | Central Español |
 
-**Rebaixados marcados na classificação:** 37 em 33 edições (só onde a tabela publicada marca a queda); quem mais caiu: Uruguay Montevideo (3), Misiones (2), Fénix (2), Mar de Fondo (2), Cerrito (2).
+**Rebaixados marcados na classificação:** 45 em 38 edições (só onde a tabela publicada marca a queda); quem mais caiu: Uruguay Montevideo (3), Cerrito (3), Bella Vista (3), Huracán de Paso de la Arena (3), Misiones (2).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
 - 1947: Sud América -6
 - 1996: Miramar Misiones +1
+- 2022: Central Español -3
 
 ## 7. Correções e decisões (com o motivo)
 

@@ -43,7 +43,7 @@ Gerado por `python coleta/col-1/importar.py`. Pacote em `data/coleta/col-1/pacot
 | 1972 | 14 | 376 (376) | 845 | 0 | 1 / 2 | Millonarios | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1973 | 14 | 344 (344) | 840 | 0 | 0 / 3 | Atlético Nacional | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1974 | 14 | 361 (361) | 832 | 0 | 1 / 3 | Deportivo Cali | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 1975 | 14 | 358 (358) | 873 | 0 | 1 / 0 | Independiente Santa Fe | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1975 | 14 | 358 (358) | 873 | 0 | 1 / 3 | Independiente Santa Fe | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1976 | 14 | 361 (361) | 933 | 0 | 4 / 0 | Atlético Nacional | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1977 | 14 | 359 (359) | 896 | 0 | 0 / 4 | Junior de Barranquilla | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1978 | 14 | 365 (365) | 974 | 0 | 4 / 3 | Millonarios | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
@@ -58,13 +58,13 @@ Gerado por `python coleta/col-1/importar.py`. Pacote em `data/coleta/col-1/pacot
 | 1987 | 14 | 0 (0) | 0 | 0 | 0 / 0 | Millonarios | RSSSF (col87) |
 | 1988 | 15 | 222 (222) | 515 | 0 | 5 / 5 | Millonarios | RSSSF (soma das tabelas de cada fase: col88:18, col88:26, col88:34, col88:45, col88:51, col88:57, col88:63, col88:69, col88:78, col88:111) |
 | 1989 | 15 | 242 (242) | 544 | 0 | 0 / 0 | None | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 1990 | 15 | 335 (335) | 752 | 0 | 1 / 5 | América de Cali | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1990 | 15 | 336 (336) | 753 | 0 | 1 / 5 | América de Cali | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1991 | 15 | 0 (0) | 0 | 0 | 0 / 0 | Atlético Nacional | RSSSF (col91) |
 | 1992 | 16 | 0 (0) | 0 | 0 | 0 / 0 | América de Cali | RSSSF (col92) |
 | 1993 | 16 | 0 (0) | 0 | 0 | 0 / 0 | Junior de Barranquilla | RSSSF (col93) |
 | 1994 | 16 | 0 (0) | 0 | 0 | 0 / 0 | Atlético Nacional | RSSSF (col94) |
 | 1995 | 16 | 0 (0) | 0 | 0 | 0 / 0 | Junior de Barranquilla | RSSSF (col95) |
-| 1995/96 | 16 | 200 (200) | 527 | 0 | 5 / 4 | Deportivo Cali | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1995/96 | 16 | 463 (464) | 1234 | 0 | 7 / 6 | Deportivo Cali | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1996/97 | 16 | 380 (380) | 948 | 0 | 4 / 0 | América de Cali | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1998 | 16 | 426 (426) | 1159 | 80 | 0 / 0 | Deportivo Cali | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1999 | 16 | 380 (380) | 997 | 1 | 5 / 2 | Atlético Nacional | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
@@ -424,6 +424,7 @@ Gerado por `python coleta/col-1/importar.py`. Pacote em `data/coleta/col-1/pacot
 - tabela publicada x jogos — col70:40: Independiente Santa Fe tabela [26, 9, 11, 6, 46, 31] jogos [26, 9, 12, 5, 46, 31] — a tabela não fecha consigo mesma (gols pró somam 482 e gols contra 478; vitórias somam 126 e derrotas 127; empates somam 111, ímpar): há erro de digitação nela, e esta é uma das linhas que não batem com os jogos
 - tabela publicada x jogos — col70:40: América de Cali tabela [26, 9, 11, 6, 36, 29] jogos [26, 9, 11, 6, 36, 28] — a diferença é a do Unión Magdalena ao contrário: cabe num placar diferente de um jogo entre os dois (na fonte dos jogos: América de Cali 4-1 Unión Magdalena, Unión Magdalena 2-1 América de Cali, América de Cali 1-1 Unión Magdalena, Unión Magdalena 2-1 América de Cali); a página não diz qual, e nenhuma 2ª fonte dos jogos confirma outro placar
 - tabela publicada x jogos — col70:40: Deportivo Pereira tabela [26, 8, 4, 14, 32, 48] jogos [26, 8, 4, 14, 32, 52] — a tabela não fecha consigo mesma (gols pró somam 482 e gols contra 478; vitórias somam 126 e derrotas 127; empates somam 111, ímpar): há erro de digitação nela, e esta é uma das linhas que não batem com os jogos
+- decidido fora de campo — Independiente Medellín 0-1 Unión Magdalena (s/d): decidido fora de campo (W.O. ou mesa, nota da Wikipédia)
 
 ### 1971
 
@@ -487,6 +488,34 @@ Gerado por `python coleta/col-1/importar.py`. Pacote em `data/coleta/col-1/pacot
 
 ### 1975
 
+- tabela publicada x jogos — col75:15: Millonarios tabela [13, 6, 4, 3, 19, 14] jogos [21, 9, 7, 5, 25, 20] — a tabela não fecha consigo mesma (gols pró somam 179 e gols contra 284; vitórias somam 42 e derrotas 90): há erro de digitação nela, e esta é uma das linhas que não batem com os jogos
+- tabela publicada x jogos — col75:15: Deportivo Cali tabela [13, 6, 3, 4, 17, 13] jogos [21, 7, 7, 7, 33, 33] — a tabela não fecha consigo mesma (gols pró somam 179 e gols contra 284; vitórias somam 42 e derrotas 90): há erro de digitação nela, e esta é uma das linhas que não batem com os jogos
+- tabela publicada x jogos — col75:15: Independiente Santa Fe tabela [13, 3, 7, 3, 11, 12] jogos [21, 10, 6, 5, 28, 18] — a tabela não fecha consigo mesma (gols pró somam 179 e gols contra 284; vitórias somam 42 e derrotas 90): há erro de digitação nela, e esta é uma das linhas que não batem com os jogos
+- tabela publicada x jogos — col75:15: Junior de Barranquilla tabela [13, 3, 5, 5, 13, 17] jogos [21, 6, 10, 5, 27, 25] — a tabela não fecha consigo mesma (gols pró somam 179 e gols contra 284; vitórias somam 42 e derrotas 90): há erro de digitação nela, e esta é uma das linhas que não batem com os jogos
+- tabela publicada x jogos — col75:15: Independiente Medellín tabela [13, 4, 6, 3, 16, 18] jogos [21, 6, 8, 7, 22, 26] — a tabela não fecha consigo mesma (gols pró somam 179 e gols contra 284; vitórias somam 42 e derrotas 90): há erro de digitação nela, e esta é uma das linhas que não batem com os jogos
+- tabela publicada x jogos — col75:15: Unión Magdalena tabela [13, 3, 5, 5, 13, 21] jogos [21, 2, 9, 10, 17, 33] — a tabela não fecha consigo mesma (gols pró somam 179 e gols contra 284; vitórias somam 42 e derrotas 90): há erro de digitação nela, e esta é uma das linhas que não batem com os jogos
+- tabela publicada x jogos — col75:15: Deportivo Pereira tabela [13, 5, 2, 6, 20, 23] jogos [21, 6, 7, 8, 23, 28] — a tabela não fecha consigo mesma (gols pró somam 179 e gols contra 284; vitórias somam 42 e derrotas 90): há erro de digitação nela, e esta é uma das linhas que não batem com os jogos
+- tabela publicada x jogos — col75:15: Deportes Quindío tabela [13, 4, 2, 7, 12, 18] jogos [21, 9, 5, 7, 18, 16] — a tabela não fecha consigo mesma (gols pró somam 179 e gols contra 284; vitórias somam 42 e derrotas 90): há erro de digitação nela, e esta é uma das linhas que não batem com os jogos
+- tabela publicada x jogos — col75:15: Atlético Bucaramanga tabela [13, 3, 2, 8, 15, 25] jogos [21, 10, 6, 5, 34, 22] — a tabela não fecha consigo mesma (gols pró somam 179 e gols contra 284; vitórias somam 42 e derrotas 90): há erro de digitação nela, e esta é uma das linhas que não batem com os jogos
+- tabela publicada x jogos — col75:15: Deportes Tolima tabela [13, 1, 4, 8, 11, 24] jogos [21, 3, 7, 11, 21, 29] — a tabela não fecha consigo mesma (gols pró somam 179 e gols contra 284; vitórias somam 42 e derrotas 90): há erro de digitação nela, e esta é uma das linhas que não batem com os jogos
+- tabela publicada x jogos — col75:15: América de Cali tabela [13, 2, 1, 10, 11, 23] jogos [21, 10, 5, 6, 30, 25] — a tabela não fecha consigo mesma (gols pró somam 179 e gols contra 284; vitórias somam 42 e derrotas 90): há erro de digitação nela, e esta é uma das linhas que não batem com os jogos
+- tabela publicada x jogos — col75:15: Atlético Nacional tabela [13, 2, 4, 7, 9, 19] jogos [21, 6, 10, 5, 18, 13] — a tabela não fecha consigo mesma (gols pró somam 179 e gols contra 284; vitórias somam 42 e derrotas 90): há erro de digitação nela, e esta é uma das linhas que não batem com os jogos
+- tabela publicada x jogos — col75:15: Once Caldas tabela [13, 0, 2, 11, 9, 31] jogos [21, 5, 5, 11, 18, 33] — a tabela não fecha consigo mesma (gols pró somam 179 e gols contra 284; vitórias somam 42 e derrotas 90): há erro de digitação nela, e esta é uma das linhas que não batem com os jogos
+- tabela publicada x jogos — col75:15: Cúcuta Deportivo tabela [13, 0, 3, 10, 3, 26] jogos [21, 10, 4, 7, 29, 22] — a tabela não fecha consigo mesma (gols pró somam 179 e gols contra 284; vitórias somam 42 e derrotas 90): há erro de digitação nela, e esta é uma das linhas que não batem com os jogos
+- tabela publicada x jogos — col75:39: Independiente Santa Fe tabela [11, 2, 5, 4, 8, 14] jogos [12, 4, 5, 3, 16, 10] — sobram 1 jogo(s) do clube na página
+- tabela publicada x jogos — col75:39: Millonarios tabela [11, 4, 3, 4, 15, 17] jogos [12, 7, 2, 3, 18, 9] — sobram 1 jogo(s) do clube na página
+- tabela publicada x jogos — col75:39: Junior de Barranquilla tabela [11, 2, 5, 4, 10, 16] jogos [12, 4, 4, 4, 10, 11] — sobram 1 jogo(s) do clube na página
+- tabela publicada x jogos — col75:39: Deportivo Cali tabela [11, 2, 6, 3, 13, 16] jogos [12, 5, 4, 3, 16, 14] — sobram 1 jogo(s) do clube na página
+- tabela publicada x jogos — col75:39: Independiente Medellín tabela [11, 3, 2, 6, 8, 14] jogos [12, 3, 3, 6, 14, 21] — sobram 1 jogo(s) do clube na página
+- tabela publicada x jogos — col75:39: Deportivo Pereira tabela [11, 2, 2, 7, 7, 19] jogos [12, 3, 4, 5, 16, 20] — sobram 1 jogo(s) do clube na página
+- tabela publicada x jogos — col75:39: Unión Magdalena tabela [11, 1, 6, 4, 9, 19] jogos [12, 3, 4, 5, 10, 15] — sobram 1 jogo(s) do clube na página
+- tabela publicada x jogos — col75:52: Atlético Bucaramanga tabela [10, 3, 2, 5, 15, 17] jogos [12, 6, 2, 4, 14, 12] — a outra tabela publicada (col75) fecha com os jogos: o erro é desta tabela
+- tabela publicada x jogos — col75:52: América de Cali tabela [10, 2, 4, 4, 13, 18] jogos [12, 7, 2, 3, 20, 14] — sobram 2 jogo(s) do clube na página
+- tabela publicada x jogos — col75:52: Cúcuta Deportivo tabela [10, 2, 1, 7, 5, 16] jogos [12, 6, 2, 4, 17, 10] — sobram 2 jogo(s) do clube na página
+- tabela publicada x jogos — col75:52: Deportes Quindío tabela [10, 2, 3, 5, 6, 10] jogos [12, 6, 1, 5, 12, 12] — sobram 2 jogo(s) do clube na página
+- tabela publicada x jogos — col75:52: Atlético Nacional tabela [10, 1, 7, 2, 4, 6] jogos [12, 4, 4, 4, 11, 8] — sobram 2 jogo(s) do clube na página
+- tabela publicada x jogos — col75:52: Once Caldas tabela [10, 1, 0, 9, 3, 23] jogos [12, 3, 2, 7, 13, 23] — sobram 2 jogo(s) do clube na página
+- tabela publicada x jogos — col75:52: Deportes Tolima tabela [10, 0, 2, 8, 6, 18] jogos [12, 2, 3, 7, 10, 18] — sobram 2 jogo(s) do clube na página
 - linha lida como jogo e descartada (clube não reconhecido): wiki-es_1975:598 «Cúcuta x Deportivo»
 
 ### 1976
@@ -547,15 +576,16 @@ Gerado por `python coleta/col-1/importar.py`. Pacote em `data/coleta/col-1/pacot
 - tabela publicada x jogos — col79:39: Unión Magdalena tabela [21, 10, 4, 7, 24, 20] jogos [21, 10, 5, 6, 24, 20] — a tabela não fecha consigo mesma (vitórias somam 99 e derrotas 102; empates somam 93, ímpar): há erro de digitação nela, e esta é uma das linhas que não batem com os jogos
 - tabela publicada x jogos — col79:39: Atlético Nacional tabela [21, 5, 13, 3, 26, 22] jogos [21, 5, 13, 3, 26, 23] — a diferença é a do América de Cali ao contrário: cabe num placar diferente de um jogo entre os dois (na fonte dos jogos: América de Cali 2-0 Atlético Nacional (1979-04-22), Atlético Nacional 2-1 América de Cali, América de Cali 3-1 Atlético Nacional (1979-08-26), América de Cali 0-0 Atlético Nacional (1979-11-04), Atlético Nacional 4-2 América de Cali (1979-11-25)); a página não diz qual, e nenhuma 2ª fonte dos jogos confirma outro placar
 - tabela publicada x jogos — col79:39: Deportes Quindío tabela [21, 7, 8, 6, 26, 21] jogos [21, 8, 7, 6, 27, 22] — a diferença é a do Deportes Tolima ao contrário: cabe num placar diferente de um jogo entre os dois (na fonte dos jogos: Deportes Quindío 0-0 Deportes Tolima (1979-03-28), Deportes Tolima 0-0 Deportes Quindío, Deportes Tolima 1-2 Deportes Quindío (1979-08-19), Deportes Quindío 2-1 Deportes Tolima (1979-10-28)); a página não diz qual, e nenhuma 2ª fonte dos jogos confirma outro placar
-- tabela publicada x jogos — col79:39: Junior de Barranquilla tabela [21, 7, 8, 6, 25, 24] jogos [21, 6, 8, 7, 25, 27] — a tabela não fecha consigo mesma (vitórias somam 99 e derrotas 102; empates somam 93, ímpar): há erro de digitação nela, e esta é uma das linhas que não batem com os jogos
+- tabela publicada x jogos — col79:39: Junior de Barranquilla tabela [21, 7, 8, 6, 25, 24] jogos [21, 6, 8, 7, 25, 27] — a diferença vem de Junior de Barranquilla x Atlético Bucaramanga (s/d), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — col79:39: Millonarios tabela [21, 7, 7, 7, 36, 29] jogos [21, 8, 7, 6, 38, 26] — a tabela não fecha consigo mesma (vitórias somam 99 e derrotas 102; empates somam 93, ímpar): há erro de digitação nela, e esta é uma das linhas que não batem com os jogos
 - tabela publicada x jogos — col79:39: Independiente Santa Fe tabela [21, 7, 7, 7, 35, 33] jogos [21, 7, 8, 6, 32, 28] — a tabela não fecha consigo mesma (vitórias somam 99 e derrotas 102; empates somam 93, ímpar): há erro de digitação nela, e esta é uma das linhas que não batem com os jogos
-- tabela publicada x jogos — col79:39: Atlético Bucaramanga tabela [21, 7, 5, 9, 26, 36] jogos [21, 7, 5, 9, 27, 36] — a diferença é a do Atlético Nacional ao contrário: cabe num placar diferente de um jogo entre os dois (na fonte dos jogos: Atlético Nacional 1-0 Atlético Bucaramanga (1979-02-28), Atlético Bucaramanga 1-0 Atlético Nacional (1979-05-06), Atlético Nacional 2-0 Atlético Bucaramanga (1979-07-29), Atlético Bucaramanga 0-2 Atlético Nacional (1979-10-14)); a página não diz qual, e nenhuma 2ª fonte dos jogos confirma outro placar
+- tabela publicada x jogos — col79:39: Atlético Bucaramanga tabela [21, 7, 5, 9, 26, 36] jogos [21, 7, 5, 9, 27, 36] — a diferença vem de Junior de Barranquilla x Atlético Bucaramanga (s/d), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — col79:39: Once Caldas tabela [21, 7, 4, 10, 34, 28] jogos [21, 7, 4, 10, 34, 30] — a tabela não fecha consigo mesma (vitórias somam 99 e derrotas 102; empates somam 93, ímpar): há erro de digitação nela, e esta é uma das linhas que não batem com os jogos
 - tabela publicada x jogos — col79:39: Deportes Tolima tabela [21, 3, 7, 11, 16, 37] jogos [21, 3, 6, 12, 17, 38] — a diferença é a do Deportes Quindío ao contrário: cabe num placar diferente de um jogo entre os dois (na fonte dos jogos: Deportes Quindío 0-0 Deportes Tolima (1979-03-28), Deportes Tolima 0-0 Deportes Quindío, Deportes Tolima 1-2 Deportes Quindío (1979-08-19), Deportes Quindío 2-1 Deportes Tolima (1979-10-28)); a página não diz qual, e nenhuma 2ª fonte dos jogos confirma outro placar
 - corrigido — América de Cali x Deportivo Cali (1979-06-28): final do Apertura (julho), não decide o título do ano: nível 0 (CO-014)
 - corrigido — Deportivo Cali x América de Cali (1979-07-01): final do Apertura (julho), não decide o título do ano: nível 0 (CO-014)
 - corrigido — Deportivo Cali x Unión Magdalena (1979-11-07): quadrangular semifinal B, 2ª rodada (07/11): a Wikipédia em espanhol dá Cali 1-1 Magdalena; a RSSSF (col79:67) dá 0-0, e a tabela do grupo na RSSSF (col79:103) só fecha com o 0-0 (Magdalena 5-2, Cali 5-4) (CO-015)
+- decidido fora de campo — Junior de Barranquilla 1-0 Atlético Bucaramanga (s/d): decidido fora de campo (W.O. ou mesa, nota da Wikipédia)
 
 ### 1980
 
@@ -583,6 +613,7 @@ Gerado por `python coleta/col-1/importar.py`. Pacote em `data/coleta/col-1/pacot
 - tabela publicada x jogos — col80:90: Atlético Nacional tabela [6, 0, 4, 2, 9, 11] jogos [6, 1, 3, 2, 9, 12] — mesmo número de jogos; a diferença não cabe num jogo só com outro clube da tabela: mais de um placar diferente nos jogos do clube ou erro da tabela (a página não diz qual)
 - corrigido — Junior de Barranquilla x Deportivo Cali (1980-07-16): final do Apertura (julho), não decide o título do ano: nível 0 (CO-014)
 - corrigido — Deportivo Cali x Junior de Barranquilla (1980-07-20): final do Apertura (julho), não decide o título do ano: nível 0 (CO-014)
+- decidido fora de campo — Deportes Tolima 0-1 Atlético Nacional (1980-10-30): decidido fora de campo (W.O. ou mesa, nota da Wikipédia)
 
 ### 1981
 
@@ -595,14 +626,15 @@ Gerado por `python coleta/col-1/importar.py`. Pacote em `data/coleta/col-1/pacot
 - tabela publicada x jogos — col81:63: Junior de Barranquilla tabela [6, 4, 1, 1, 11, 9] jogos [6, 0, 3, 3, 2, 7] — mesmo número de jogos; a diferença não cabe num jogo só com outro clube da tabela: mais de um placar diferente nos jogos do clube ou erro da tabela (a página não diz qual)
 - tabela publicada x jogos — col81:63: Millonarios tabela [6, 1, 1, 4, 5, 12] jogos [6, 4, 1, 1, 11, 6] — mesmo número de jogos; a diferença não cabe num jogo só com outro clube da tabela: mais de um placar diferente nos jogos do clube ou erro da tabela (a página não diz qual)
 - tabela publicada x jogos — col81:63: Unión Magdalena tabela [6, 1, 1, 4, 3, 9] jogos [6, 1, 1, 4, 4, 9] — mesmo número de jogos; a diferença não cabe num jogo só com outro clube da tabela: mais de um placar diferente nos jogos do clube ou erro da tabela (a página não diz qual)
-- tabela publicada x jogos — col81:70: Deportes Tolima tabela [6, 2, 4, 0, 6, 4] jogos [6, 1, 1, 4, 3, 7] — mesmo número de jogos; a diferença não cabe num jogo só com outro clube da tabela: mais de um placar diferente nos jogos do clube ou erro da tabela (a página não diz qual)
+- tabela publicada x jogos — col81:70: Deportes Tolima tabela [6, 2, 4, 0, 6, 4] jogos [6, 1, 1, 4, 3, 7] — a diferença vem de Deportes Tolima x Deportes Quindío (s/d), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — col81:70: Atlético Nacional tabela [6, 2, 3, 1, 8, 4] jogos [6, 3, 1, 2, 7, 6] — mesmo número de jogos; a diferença não cabe num jogo só com outro clube da tabela: mais de um placar diferente nos jogos do clube ou erro da tabela (a página não diz qual)
 - tabela publicada x jogos — col81:70: Deportivo Cali tabela [6, 2, 2, 2, 10, 9] jogos [6, 4, 0, 2, 10, 4] — mesmo número de jogos; a diferença não cabe num jogo só com outro clube da tabela: mais de um placar diferente nos jogos do clube ou erro da tabela (a página não diz qual)
-- tabela publicada x jogos — col81:70: Deportes Quindío tabela [6, 0, 3, 3, 3, 10] jogos [6, 2, 2, 2, 3, 6] — mesmo número de jogos; a diferença não cabe num jogo só com outro clube da tabela: mais de um placar diferente nos jogos do clube ou erro da tabela (a página não diz qual)
+- tabela publicada x jogos — col81:70: Deportes Quindío tabela [6, 0, 3, 3, 3, 10] jogos [6, 2, 2, 2, 3, 6] — a diferença vem de Deportes Tolima x Deportes Quindío (s/d), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — col81:80: Atlético Nacional tabela [6, 3, 2, 1, 7, 6] jogos [6, 4, 1, 1, 9, 5] — mesmo número de jogos; a diferença não cabe num jogo só com outro clube da tabela: mais de um placar diferente nos jogos do clube ou erro da tabela (a página não diz qual)
 - tabela publicada x jogos — col81:80: Deportes Tolima tabela [6, 2, 2, 2, 10, 9] jogos [6, 2, 1, 3, 4, 5] — mesmo número de jogos; a diferença não cabe num jogo só com outro clube da tabela: mais de um placar diferente nos jogos do clube ou erro da tabela (a página não diz qual)
 - tabela publicada x jogos — col81:80: América de Cali tabela [6, 1, 3, 2, 6, 8] jogos [6, 3, 2, 1, 5, 2] — mesmo número de jogos; a diferença não cabe num jogo só com outro clube da tabela: mais de um placar diferente nos jogos do clube ou erro da tabela (a página não diz qual)
 - tabela publicada x jogos — col81:80: Junior de Barranquilla tabela [6, 1, 3, 2, 10, 10] jogos [6, 0, 2, 4, 3, 9] — mesmo número de jogos; a diferença não cabe num jogo só com outro clube da tabela: mais de um placar diferente nos jogos do clube ou erro da tabela (a página não diz qual)
+- decidido fora de campo — Deportes Tolima 0-2 Deportes Quindío (s/d): decidido fora de campo (W.O. ou mesa, nota da Wikipédia)
 
 ### 1982
 
@@ -617,6 +649,7 @@ Gerado por `python coleta/col-1/importar.py`. Pacote em `data/coleta/col-1/pacot
 - tabela publicada x jogos — col82:62: Independiente Medellín tabela [14, 4, 3, 7, 13, 18] jogos [14, 5, 3, 6, 16, 16] — a diferença é a do Millonarios ao contrário: cabe num placar diferente de um jogo entre os dois (na fonte dos jogos: Independiente Medellín 2-1 Millonarios (1982-03-17), Millonarios 3-1 Independiente Medellín (1982-05-12), Independiente Medellín 0-0 Millonarios, Independiente Medellín 3-1 Millonarios, Millonarios 2-0 Independiente Medellín); a página não diz qual, e nenhuma 2ª fonte dos jogos confirma outro placar
 - corrigido — Deportivo Cali x América de Cali (1982-07-18): final do Apertura (julho), não decide o título do ano: nível 0 (CO-014)
 - corrigido — América de Cali x Deportivo Cali (1982-07-20): final do Apertura (julho), não decide o título do ano: nível 0 (CO-014)
+- decidido fora de campo — Independiente Medellín 2-0 Atlético Nacional (1982-05-02): decidido fora de campo (W.O. ou mesa, nota da Wikipédia)
 
 ### 1983
 
@@ -633,12 +666,14 @@ Gerado por `python coleta/col-1/importar.py`. Pacote em `data/coleta/col-1/pacot
 - tabela publicada x jogos — col83:46: Independiente Santa Fe tabela [26, 14, 4, 8, 54, 36] jogos [26, 14, 5, 7, 53, 33] — mesmo número de jogos; a diferença não cabe num jogo só com outro clube da tabela: mais de um placar diferente nos jogos do clube ou erro da tabela (a página não diz qual)
 - tabela publicada x jogos — col83:46: Independiente Medellín tabela [26, 7, 14, 5, 29, 28] jogos [26, 6, 15, 5, 27, 27] — mesmo número de jogos; a diferença não cabe num jogo só com outro clube da tabela: mais de um placar diferente nos jogos do clube ou erro da tabela (a página não diz qual)
 - tabela publicada x jogos — col83:46: Deportivo Pereira tabela [26, 11, 4, 11, 35, 39] jogos [26, 10, 4, 12, 34, 39] — mesmo número de jogos; a diferença não cabe num jogo só com outro clube da tabela: mais de um placar diferente nos jogos do clube ou erro da tabela (a página não diz qual)
-- tabela publicada x jogos — col83:46: Deportivo Cali tabela [26, 10, 5, 11, 29, 30] jogos [26, 10, 5, 11, 29, 29] — a diferença é a do Deportes Quindío ao contrário: cabe num placar diferente de um jogo entre os dois (na fonte dos jogos: Deportes Quindío 1-0 Deportivo Cali, Deportivo Cali 1-0 Deportes Quindío); a página não diz qual, e nenhuma 2ª fonte dos jogos confirma outro placar
+- tabela publicada x jogos — col83:46: Deportivo Cali tabela [26, 10, 5, 11, 29, 30] jogos [26, 10, 5, 11, 29, 29] — a diferença vem de Deportes Quindío x Deportivo Cali (s/d), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — col83:46: Unión Magdalena tabela [26, 8, 8, 10, 24, 29] jogos [26, 8, 7, 11, 23, 30] — mesmo número de jogos; a diferença não cabe num jogo só com outro clube da tabela: mais de um placar diferente nos jogos do clube ou erro da tabela (a página não diz qual)
 - tabela publicada x jogos — col83:46: Once Caldas tabela [26, 5, 14, 7, 28, 31] jogos [26, 7, 13, 6, 28, 28] — mesmo número de jogos; a diferença não cabe num jogo só com outro clube da tabela: mais de um placar diferente nos jogos do clube ou erro da tabela (a página não diz qual)
-- tabela publicada x jogos — col83:46: Deportes Quindío tabela [26, 4, 5, 17, 16, 42] jogos [26, 4, 5, 17, 15, 42] — a diferença é a do Deportivo Cali ao contrário: cabe num placar diferente de um jogo entre os dois (na fonte dos jogos: Deportes Quindío 1-0 Deportivo Cali, Deportivo Cali 1-0 Deportes Quindío); a página não diz qual, e nenhuma 2ª fonte dos jogos confirma outro placar
+- tabela publicada x jogos — col83:46: Deportes Quindío tabela [26, 4, 5, 17, 16, 42] jogos [26, 4, 5, 17, 15, 42] — a diferença vem de Deportes Quindío x Deportivo Cali (s/d), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — col83:78: América de Cali tabela [14, 7, 5, 2, 23, 15] jogos [14, 6, 6, 2, 21, 14] — a diferença é a do Independiente Medellín ao contrário: cabe num placar diferente de um jogo entre os dois (na fonte dos jogos: América de Cali 5-2 Independiente Medellín, Independiente Medellín 1-0 América de Cali, América de Cali 1-0 Independiente Medellín, Independiente Medellín 0-0 América de Cali); a página não diz qual, e nenhuma 2ª fonte dos jogos confirma outro placar
 - tabela publicada x jogos — col83:78: Independiente Medellín tabela [14, 1, 5, 8, 8, 16] jogos [14, 1, 6, 7, 7, 14] — a diferença é a do América de Cali ao contrário: cabe num placar diferente de um jogo entre os dois (na fonte dos jogos: América de Cali 5-2 Independiente Medellín, Independiente Medellín 1-0 América de Cali, América de Cali 1-0 Independiente Medellín, Independiente Medellín 0-0 América de Cali); a página não diz qual, e nenhuma 2ª fonte dos jogos confirma outro placar
+- decidido fora de campo — Deportes Quindío 1-0 Deportivo Cali (s/d): decidido fora de campo (W.O. ou mesa, nota da Wikipédia)
+- decidido fora de campo — Deportivo Cali 0-2 Millonarios (s/d): decidido fora de campo (W.O. ou mesa, nota da Wikipédia)
 
 ### 1984
 
@@ -743,8 +778,6 @@ Gerado por `python coleta/col-1/importar.py`. Pacote em `data/coleta/col-1/pacot
 - tabela publicada x jogos — col90:17: Deportivo Cali tabela [12, 3, 6, 3, 17, 13] jogos [12, 3, 6, 3, 14, 13] — a diferença é a do Once Caldas ao contrário: cabe num placar diferente de um jogo entre os dois (na fonte dos jogos: Once Caldas 2-1 Deportivo Cali (1990-04-15), Deportivo Cali 3-2 Once Caldas (1990-05-02), Deportivo Cali 2-2 Once Caldas (1990-08-19), Once Caldas 0-1 Deportivo Cali (1990-10-07)); a página não diz qual, e nenhuma 2ª fonte dos jogos confirma outro placar
 - tabela publicada x jogos — col90:17: Deportes Tolima tabela [12, 2, 6, 4, 10, 14] jogos [12, 2, 7, 3, 9, 12] — a diferença é a do Independiente Santa Fe ao contrário: cabe num placar diferente de um jogo entre os dois (na fonte dos jogos: Independiente Santa Fe 1-1 Deportes Tolima (1990-04-18), Deportes Tolima 1-1 Independiente Santa Fe (1990-04-27), Independiente Santa Fe 3-1 Deportes Tolima (1990-08-29), Deportes Tolima 1-2 Independiente Santa Fe (1990-10-17)); a página não diz qual, e nenhuma 2ª fonte dos jogos confirma outro placar
 - tabela publicada x jogos — col90:17: Once Caldas tabela [12, 4, 1, 7, 13, 24] jogos [12, 4, 1, 7, 13, 21] — a diferença é a do Deportivo Cali ao contrário: cabe num placar diferente de um jogo entre os dois (na fonte dos jogos: Once Caldas 2-1 Deportivo Cali (1990-04-15), Deportivo Cali 3-2 Once Caldas (1990-05-02), Deportivo Cali 2-2 Once Caldas (1990-08-19), Once Caldas 0-1 Deportivo Cali (1990-10-07)); a página não diz qual, e nenhuma 2ª fonte dos jogos confirma outro placar
-- tabela publicada x jogos — col90:17: Deportivo Pereira tabela [12, 3, 3, 6, 8, 15] jogos [11, 2, 3, 6, 7, 15] — falta um jogo contra o Cúcuta Deportivo (a diferença dos dois é a mesma ao contrário): pela tabela, o Deportivo Pereira fez 1 e levou 0; nenhuma fonte traz o jogo, que fica de fora
-- tabela publicada x jogos — col90:17: Cúcuta Deportivo tabela [12, 0, 6, 6, 6, 14] jogos [11, 0, 6, 5, 6, 13] — falta um jogo contra o Deportivo Pereira (a diferença dos dois é a mesma ao contrário): pela tabela, o Cúcuta Deportivo fez 0 e levou 1; nenhuma fonte traz o jogo, que fica de fora
 - tabela publicada x jogos — col90:36: Independiente Medellín tabela [28, 14, 10, 4, 36, 22] jogos [28, 15, 9, 4, 38, 23] — a tabela não fecha consigo mesma (gols pró somam 463 e gols contra 473): há erro de digitação nela, e esta é uma das linhas que não batem com os jogos
 - tabela publicada x jogos — col90:36: Deportivo Cali tabela [28, 11, 12, 5, 29, 29] jogos [28, 11, 12, 5, 30, 20] — a tabela não fecha consigo mesma (gols pró somam 463 e gols contra 473): há erro de digitação nela, e esta é uma das linhas que não batem com os jogos
 - tabela publicada x jogos — col90:36: Atlético Nacional tabela [28, 11, 10, 7, 36, 26] jogos [28, 11, 9, 8, 36, 27] — a tabela não fecha consigo mesma (gols pró somam 463 e gols contra 473): há erro de digitação nela, e esta é uma das linhas que não batem com os jogos
@@ -756,9 +789,7 @@ Gerado por `python coleta/col-1/importar.py`. Pacote em `data/coleta/col-1/pacot
 - tabela publicada x jogos — col90:55: Deportivo Cali tabela [40, 14, 18, 8, 46, 42] jogos [40, 14, 18, 8, 44, 33] — a tabela não fecha consigo mesma (gols pró somam 666 e gols contra 677): há erro de digitação nela, e esta é uma das linhas que não batem com os jogos
 - tabela publicada x jogos — col90:55: Independiente Santa Fe tabela [40, 15, 15, 10, 52, 46] jogos [40, 14, 16, 10, 51, 46] — a diferença é a do Deportes Tolima ao contrário: cabe num placar diferente de um jogo entre os dois (na fonte dos jogos: Independiente Santa Fe 1-1 Deportes Tolima (1990-04-18), Deportes Tolima 1-1 Independiente Santa Fe (1990-04-27), Independiente Santa Fe 3-1 Deportes Tolima (1990-08-29), Deportes Tolima 1-2 Independiente Santa Fe (1990-10-17)); a página não diz qual, e nenhuma 2ª fonte dos jogos confirma outro placar
 - tabela publicada x jogos — col90:55: Once Caldas tabela [40, 15, 13, 12, 44, 51] jogos [40, 15, 13, 12, 44, 48] — a tabela não fecha consigo mesma (gols pró somam 666 e gols contra 677): há erro de digitação nela, e esta é uma das linhas que não batem com os jogos
-- tabela publicada x jogos — col90:55: Deportivo Pereira tabela [40, 13, 13, 14, 38, 45] jogos [39, 12, 13, 14, 37, 45] — falta um jogo contra o Cúcuta Deportivo (a diferença dos dois é a mesma ao contrário): pela tabela, o Deportivo Pereira fez 1 e levou 0; nenhuma fonte traz o jogo, que fica de fora
 - tabela publicada x jogos — col90:55: Deportes Tolima tabela [40, 10, 13, 17, 31, 48] jogos [40, 10, 14, 16, 31, 47] — a diferença é a do Independiente Santa Fe ao contrário: cabe num placar diferente de um jogo entre os dois (na fonte dos jogos: Independiente Santa Fe 1-1 Deportes Tolima (1990-04-18), Deportes Tolima 1-1 Independiente Santa Fe (1990-04-27), Independiente Santa Fe 3-1 Deportes Tolima (1990-08-29), Deportes Tolima 1-2 Independiente Santa Fe (1990-10-17)); a página não diz qual, e nenhuma 2ª fonte dos jogos confirma outro placar
-- tabela publicada x jogos — col90:55: Cúcuta Deportivo tabela [40, 6, 12, 22, 22, 59] jogos [39, 6, 12, 21, 22, 58] — falta um jogo contra o Deportivo Pereira (a diferença dos dois é a mesma ao contrário): pela tabela, o Cúcuta Deportivo fez 0 e levou 1; nenhuma fonte traz o jogo, que fica de fora
 - tabela publicada x jogos — col90:83: América de Cali tabela [6, 3, 1, 2, 9, 4] jogos [6, 3, 1, 2, 8, 4] — a diferença é a do Deportivo Cali ao contrário: cabe num placar diferente de um jogo entre os dois (na fonte dos jogos: Deportivo Cali 0-2 América de Cali (1990-04-08), América de Cali 0-0 Deportivo Cali (1990-04-29), América de Cali 0-0 Deportivo Cali (1990-09-05), Deportivo Cali 2-2 América de Cali (1990-10-24), América de Cali 3-0 Deportivo Cali (1990-11-07), Deportivo Cali 2-0 América de Cali (1990-11-21)); a página não diz qual, e nenhuma 2ª fonte dos jogos confirma outro placar
 - tabela publicada x jogos — col90:83: Deportivo Cali tabela [6, 3, 0, 3, 9, 12] jogos [6, 3, 0, 3, 9, 11] — a diferença é a do América de Cali ao contrário: cabe num placar diferente de um jogo entre os dois (na fonte dos jogos: Deportivo Cali 0-2 América de Cali (1990-04-08), América de Cali 0-0 Deportivo Cali (1990-04-29), América de Cali 0-0 Deportivo Cali (1990-09-05), Deportivo Cali 2-2 América de Cali (1990-10-24), América de Cali 3-0 Deportivo Cali (1990-11-07), Deportivo Cali 2-0 América de Cali (1990-11-21)); a página não diz qual, e nenhuma 2ª fonte dos jogos confirma outro placar
 - tabela publicada x jogos — col90:97: Atlético Nacional tabela [6, 3, 1, 2, 7, 3] jogos [6, 3, 1, 2, 7, 4] — a outra tabela publicada (col90) fecha com os jogos: o erro é desta tabela
@@ -788,6 +819,22 @@ Gerado por `python coleta/col-1/importar.py`. Pacote em `data/coleta/col-1/pacot
 ### 1995/96
 
 - CO-022: as tabelas dos grupos A e B da Copa Mustang I (col96:324 e :337) contam 18 jogos por clube; os jogos da página dão 19 (as 18 fechas e a fecha 18 de bônus, "bonus round, returns Fecha 17", col96:309), e tirar a fecha de bônus não fecha as tabelas: a página não diz que jogo cada tabela deixa de fora
+- tabela publicada x jogos — col96:167: Deportivo Cali tabela [16, 10, 3, 3, 33, 17] jogos [14, 9, 3, 2, 32, 16] — faltam 2 jogo(s) do clube na página
+- tabela publicada x jogos — col96:167: Deportes Tolima tabela [16, 8, 4, 4, 18, 19] jogos [14, 6, 4, 4, 14, 18] — faltam 2 jogo(s) do clube na página
+- tabela publicada x jogos — col96:167: Millonarios tabela [16, 6, 6, 4, 21, 16] jogos [14, 5, 5, 4, 18, 14] — faltam 2 jogo(s) do clube na página
+- tabela publicada x jogos — col96:167: Unión Magdalena tabela [16, 7, 3, 6, 20, 19] jogos [14, 6, 2, 6, 17, 18] — faltam 2 jogo(s) do clube na página
+- tabela publicada x jogos — col96:167: Once Caldas tabela [16, 5, 7, 4, 22, 17] jogos [14, 5, 6, 3, 20, 13] — faltam 2 jogo(s) do clube na página
+- tabela publicada x jogos — col96:167: Deportes Quindío tabela [16, 6, 3, 7, 23, 25] jogos [14, 5, 2, 7, 21, 24] — faltam 2 jogo(s) do clube na página
+- tabela publicada x jogos — col96:167: Atlético Bucaramanga tabela [16, 5, 4, 7, 17, 20] jogos [14, 4, 3, 7, 14, 20] — faltam 2 jogo(s) do clube na página
+- tabela publicada x jogos — col96:167: Independiente Medellín tabela [16, 2, 3, 11, 15, 30] jogos [14, 2, 3, 9, 14, 27] — faltam 2 jogo(s) do clube na página
+- tabela publicada x jogos — col96:288: Atlético Nacional tabela [16, 9, 4, 3, 26, 19] jogos [14, 7, 4, 3, 23, 18] — faltam 2 jogo(s) do clube na página
+- tabela publicada x jogos — col96:288: América de Cali tabela [16, 7, 5, 4, 34, 20] jogos [14, 6, 5, 3, 33, 19] — faltam 2 jogo(s) do clube na página
+- tabela publicada x jogos — col96:288: Junior de Barranquilla tabela [16, 6, 4, 6, 22, 25] jogos [14, 6, 3, 5, 21, 22] — faltam 2 jogo(s) do clube na página
+- tabela publicada x jogos — col96:288: Atlético Huila tabela [16, 5, 6, 5, 27, 30] jogos [14, 5, 6, 3, 26, 26] — faltam 2 jogo(s) do clube na página
+- tabela publicada x jogos — col96:288: Envigado tabela [16, 4, 6, 6, 16, 18] jogos [14, 4, 5, 5, 16, 15] — faltam 2 jogo(s) do clube na página
+- tabela publicada x jogos — col96:288: Independiente Santa Fe tabela [16, 4, 5, 7, 21, 24] jogos [14, 4, 4, 6, 19, 21] — faltam 2 jogo(s) do clube na página
+- tabela publicada x jogos — col96:288: Deportivo Pereira tabela [16, 3, 8, 5, 19, 23] jogos [14, 2, 7, 5, 15, 21] — faltam 2 jogo(s) do clube na página
+- tabela publicada x jogos — col96:288: Cortuluá tabela [16, 2, 7, 7, 15, 27] jogos [14, 2, 6, 6, 14, 25] — faltam 2 jogo(s) do clube na página
 - tabela publicada x jogos — col96:324: Deportivo Cali tabela [18, 11, 4, 3, 37, 20] jogos [19, 12, 4, 3, 38, 20] — sobram 1 jogo(s) do clube na página
 - tabela publicada x jogos — col96:324: Deportes Tolima tabela [18, 8, 5, 5, 22, 24] jogos [19, 9, 5, 5, 25, 25] — sobram 1 jogo(s) do clube na página
 - tabela publicada x jogos — col96:324: Unión Magdalena tabela [18, 8, 3, 7, 21, 20] jogos [19, 8, 4, 7, 22, 21] — sobram 1 jogo(s) do clube na página
@@ -804,13 +851,26 @@ Gerado por `python coleta/col-1/importar.py`. Pacote em `data/coleta/col-1/pacot
 - tabela publicada x jogos — col96:337: Envigado tabela [18, 5, 7, 6, 19, 19] jogos [19, 5, 8, 6, 19, 19] — sobram 1 jogo(s) do clube na página
 - tabela publicada x jogos — col96:337: Deportivo Pereira tabela [18, 3, 9, 6, 19, 24] jogos [19, 4, 9, 6, 23, 26] — sobram 1 jogo(s) do clube na página
 - tabela publicada x jogos — col96:337: Cortuluá tabela [18, 2, 9, 7, 17, 29] jogos [19, 2, 10, 7, 18, 30] — sobram 1 jogo(s) do clube na página
-- tabela publicada x jogos — col96:931: Millonarios tabela [6, 4, 0, 2, 11, 6] jogos [6, 4, 0, 2, 11, 7] — mesmo número de jogos; a diferença não cabe num jogo só com outro clube da tabela: mais de um placar diferente nos jogos do clube ou erro da tabela (a página não diz qual)
-- tabela publicada x jogos — col96:931: Atlético Nacional tabela [6, 1, 2, 3, 6, 10] jogos [6, 2, 2, 2, 5, 7] — a outra tabela publicada (col96) fecha com os jogos: o erro é desta tabela
-- tabela publicada x jogos — col96:931: América de Cali tabela [6, 1, 2, 3, 4, 9] jogos [6, 3, 2, 1, 6, 2] — a outra tabela publicada (col96) fecha com os jogos: o erro é desta tabela
-- tabela publicada x jogos — col96:967: Independiente Santa Fe tabela [6, 4, 2, 0, 11, 4] jogos [6, 3, 2, 1, 9, 6] — a outra tabela publicada (col96) fecha com os jogos: o erro é desta tabela
-- tabela publicada x jogos — col96:967: Envigado tabela [6, 3, 2, 1, 6, 3] jogos [6, 2, 2, 2, 6, 6] — a outra tabela publicada (col96) fecha com os jogos: o erro é desta tabela
-- tabela publicada x jogos — col96:967: Cortuluá tabela [6, 1, 3, 2, 6, 8] jogos [8, 1, 5, 2, 10, 12] — a outra tabela publicada (col96) fecha com os jogos: o erro é desta tabela
-- tabela publicada x jogos — col96:967: Independiente Medellín tabela [6, 0, 1, 5, 5, 13] jogos [4, 0, 3, 1, 6, 7] — a outra tabela publicada (col96) fecha com os jogos: o erro é desta tabela
+- tabela publicada x jogos — col96:360: Deportes Tolima tabela [30, 10, 14, 6, 38, 34] jogos [30, 10, 13, 7, 38, 35] — a diferença é a do Cortuluá ao contrário: cabe num placar diferente de um jogo entre os dois (na fonte dos jogos: Deportes Tolima 1-0 Cortuluá (1996-01-28), Cortuluá 2-1 Deportes Tolima (1996-03-24)); a página não diz qual, e nenhuma 2ª fonte dos jogos confirma outro placar
+- tabela publicada x jogos — col96:360: Envigado tabela [30, 10, 10, 10, 33, 33] jogos [29, 9, 10, 10, 32, 33] — faltam 1 jogo(s) do clube na página
+- tabela publicada x jogos — col96:360: Cortuluá tabela [30, 10, 9, 11, 35, 43] jogos [30, 11, 8, 11, 36, 43] — a diferença é a do Deportes Tolima ao contrário: cabe num placar diferente de um jogo entre os dois (na fonte dos jogos: Deportes Tolima 1-0 Cortuluá (1996-01-28), Cortuluá 2-1 Deportes Tolima (1996-03-24)); a página não diz qual, e nenhuma 2ª fonte dos jogos confirma outro placar
+- tabela publicada x jogos — col96:360: Atlético Bucaramanga tabela [30, 6, 13, 11, 26, 41] jogos [29, 6, 12, 11, 26, 41] — faltam 1 jogo(s) do clube na página
+- tabela publicada x jogos — col96:360: Independiente Santa Fe tabela [30, 8, 7, 15, 43, 53] jogos [30, 8, 8, 14, 43, 52] — mesmo número de jogos; a diferença não cabe num jogo só com outro clube da tabela: mais de um placar diferente nos jogos do clube ou erro da tabela (a página não diz qual)
+- tabela publicada x jogos — col96:723: Deportivo Cali tabela [48, 29, 13, 6, 104, 50] jogos [49, 30, 13, 6, 105, 50] — sobram 1 jogo(s) do clube na página
+- tabela publicada x jogos — col96:723: América de Cali tabela [48, 23, 16, 9, 89, 54] jogos [49, 23, 16, 10, 89, 55] — sobram 1 jogo(s) do clube na página
+- tabela publicada x jogos — col96:723: Atlético Nacional tabela [48, 24, 10, 14, 83, 57] jogos [49, 25, 10, 14, 84, 57] — sobram 1 jogo(s) do clube na página
+- tabela publicada x jogos — col96:723: Deportes Tolima tabela [48, 18, 19, 11, 60, 58] jogos [49, 19, 18, 12, 63, 60] — sobram 1 jogo(s) do clube na página
+- tabela publicada x jogos — col96:723: Millonarios tabela [48, 20, 10, 18, 70, 59] jogos [49, 20, 11, 18, 71, 60] — sobram 1 jogo(s) do clube na página
+- tabela publicada x jogos — col96:723: Once Caldas tabela [48, 17, 16, 15, 66, 60] jogos [49, 17, 16, 16, 68, 64] — sobram 1 jogo(s) do clube na página
+- tabela publicada x jogos — col96:723: Unión Magdalena tabela [48, 17, 14, 17, 55, 63] jogos [49, 17, 15, 17, 56, 64] — sobram 1 jogo(s) do clube na página
+- tabela publicada x jogos — col96:723: Junior de Barranquilla tabela [48, 17, 13, 18, 73, 63] jogos [49, 17, 14, 18, 74, 64] — sobram 1 jogo(s) do clube na página
+- tabela publicada x jogos — col96:723: Envigado tabela [48, 15, 17, 16, 52, 52] jogos [48, 14, 18, 16, 51, 52] — mesmo número de jogos; a diferença não cabe num jogo só com outro clube da tabela: mais de um placar diferente nos jogos do clube ou erro da tabela (a página não diz qual)
+- tabela publicada x jogos — col96:723: Deportivo Pereira tabela [48, 12, 19, 17, 53, 63] jogos [49, 13, 19, 17, 57, 65] — sobram 1 jogo(s) do clube na página
+- tabela publicada x jogos — col96:723: Cortuluá tabela [48, 12, 18, 18, 52, 72] jogos [49, 13, 18, 18, 54, 73] — sobram 1 jogo(s) do clube na página
+- tabela publicada x jogos — col96:723: Deportes Quindío tabela [48, 14, 10, 24, 63, 87] jogos [49, 14, 11, 24, 64, 88] — sobram 1 jogo(s) do clube na página
+- tabela publicada x jogos — col96:723: Atlético Huila tabela [48, 12, 16, 20, 62, 98] jogos [49, 12, 16, 21, 63, 101] — sobram 1 jogo(s) do clube na página
+- tabela publicada x jogos — col96:723: Independiente Santa Fe tabela [48, 14, 12, 22, 71, 80] jogos [49, 14, 14, 21, 72, 80] — sobram 1 jogo(s) do clube na página
+- tabela publicada x jogos — col96:723: Independiente Medellín tabela [48, 12, 11, 25, 43, 63] jogos [49, 12, 11, 26, 43, 64] — sobram 1 jogo(s) do clube na página
 - jogo repetido na página (mesmo placar e data) — América de Cali x Deportivo Cali (col96:225): fica de fora
 - jogo repetido na página (mesmo placar e data) — Atlético Nacional x Independiente Medellín (col96:226): fica de fora
 - jogo repetido na página (mesmo placar e data) — Millonarios x Independiente Santa Fe (col96:227): fica de fora
@@ -819,6 +879,7 @@ Gerado por `python coleta/col-1/importar.py`. Pacote em `data/coleta/col-1/pacot
 - jogo repetido na página (mesmo placar e data) — Once Caldas x Deportivo Pereira (col96:230): fica de fora
 - jogo repetido na página (mesmo placar e data) — Atlético Bucaramanga x Envigado (col96:231): fica de fora
 - jogo repetido na página (mesmo placar e data) — Cortuluá x Deportes Quindío (col96:232): fica de fora
+- linha lida como jogo e descartada (clube não reconhecido): col96:555 «ATLTICO BUCARAMANGA x ENVIGADO F.C»
 
 ### 1996/97
 
@@ -937,6 +998,7 @@ Gerado por `python coleta/col-1/importar.py`. Pacote em `data/coleta/col-1/pacot
 
 - jogos da Wikipédia em espanhol: a página da RSSSF só traz os mata-matas
 - ESPN: 176 jogos casados
+- decidido fora de campo — Atlético Nacional 0-3 Real Cartagena (2011-05-01): decidido fora de campo (W.O. ou mesa, nota da Wikipédia)
 
 ### 2011 Finalización
 
@@ -1067,9 +1129,11 @@ Gerado por `python coleta/col-1/importar.py`. Pacote em `data/coleta/col-1/pacot
 
 - jogos da Wikipédia em espanhol: a página da RSSSF só traz as tabelas
 - ESPN: 225 jogos casados
+- decidido fora de campo — Unión Magdalena 0-3 Once Caldas (2025-05-04): decidido fora de campo (W.O. ou mesa, nota da Wikipédia)
 
 ### 2025 Finalización
 
 - jogos da Wikipédia em espanhol: a página da RSSSF só traz as tabelas
 - ESPN: 226 jogos casados
+- decidido fora de campo — Atlético Nacional 0-3 Atlético Bucaramanga (2025-09-13): decidido fora de campo (W.O. ou mesa, nota da Wikipédia)
 

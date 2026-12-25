@@ -56,8 +56,16 @@ class Edicao:
 
     @property
     def pontos_vitoria(self) -> int:
-        """2 pontos até 1992; 3 a partir de 1993 (como na 1ª divisão)."""
-        return 3 if self.ano_inicio >= 1993 else 2
+        """2 pontos até 1994; 3 a partir de 1995 (parecer de 23/12/2026, item 8: as tabelas da RSSSF de 1993 e 1994 fecham com
+        2 por vitória; a de 1995 com 3). 1933: 3 por vitória, com 2 pelo empate e 1 pela derrota (pontos_jogo; PER2-002)."""
+        if self.ano_inicio == 1933:
+            return 3
+        return 3 if self.ano_inicio >= 1995 else 2
+
+    @property
+    def pontos_jogo(self) -> tuple[int, int, int]:
+        """Pontos por vitória, empate e derrota: 3-2-1 na Intermedia de 1933 (peru33, PER2-002); senão pv-1-0."""
+        return (3, 2, 1) if self.ano_inicio == 1933 else (self.pontos_vitoria, 1, 0)
 
     @property
     def sem_jogos(self) -> bool:
@@ -85,6 +93,9 @@ _TRECHOS = {
     2022: ("peru2022", 1125, 1525), 2023: ("peru2023", 1118, 1549), 2024: ("peru2024", 961, 1583),
     2025: ("peru2025", 1122, 1608), 2026: ("peru2026", 1202, 1752),
 }
+# PER2-015 (24/12/2026): em 2025 a "Second Stage" tem dois grupos do título ("Championship Group A/B") e o do
+# rebaixamento; os jogos dos três vêm juntos depois da tabela do "Relegation Group" (importar.fase_pela_tabela)
+_FASES_ED = {"2025": [(r"^Championship Group", "Segunda fase")]}
 _TABELAS = {1930: ("peru30", 146, 186), 1933: ("peru33", 154, 192), 1983: ("peru83", 492, 521), 1993: ("peru93", 544, 580),
             1994: ("peru94", 522, 555), 1995: ("peru95", 534, 572), 1996: ("peru96", 386, 414), 1997: ("peru97", 399, 425)}
 
@@ -119,4 +130,6 @@ EDICOES: list[Edicao] = [
     *[_ed(a, f"Liga2 {a}") for a in range(2019, 2027)],
 ]
 assert len(EDICOES) == 103, len(EDICOES)
+for _x in EDICOES:
+    _x.fases = _FASES_ED.get(_x.temporada, _x.fases)
 # (chave_wiki "-": os anos com dois campeões não usam a ficha da Wikipédia, que dá um campeão só e o outro de vice)

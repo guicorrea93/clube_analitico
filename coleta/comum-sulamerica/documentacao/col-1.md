@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 ## 1. O que temos
 
 - **Edições:** 101, de 1948 a 2025 Finalización; 6 sem jogos.
-- **Jogos:** 23544 (23532 com placar); **gols:** 62826; **gols com autor:** 22905 (36%); **cartões:** 40533.
+- **Jogos:** 23808 (23796 com placar); **gols:** 63534; **gols com autor:** 22905 (36%); **cartões:** 40533.
 - **Clubes:** 42; **artilheiros:** 100 edições com artilheiro (123 linhas, com empates).
-- **Classificação final:** 101 edições; **tabelas publicadas guardadas para conferência:** 2345 linhas.
-- **No banco:** sim; **último commit do pacote:** 8c2778dd.
+- **Classificação final:** 101 edições; **tabelas publicadas guardadas para conferência:** 2422 linhas.
+- **No banco:** sim; **último commit do pacote:** 3a80a2e98.
 - **Observação da competição:** 1ª divisão colombiana de 1948 a 2025: um campeão por ano até 2001 (1989 sem campeão; 1995/96 e 1996/97 no calendário europeu) e uma edição por torneio (Apertura e Finalización) de 2002 em diante. Jogos de 1948-1986, 1988-1990 e 1995/96 em diante; 1987 e 1991-1995 só com a tabela final e o campeão.
 
 ## 2. Edições, fontes e regras
@@ -44,10 +44,10 @@ Fontes dos jogos por edição:
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 54.
-- **Edições com alguma tabela divergente** (39; motivo no relatório, na edição): 1948, 1949, 1950, 1951, 1952, 1954, 1956, 1957, 1958, 1959, 1960, 1962, 1963, 1964, 1965, 1966, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1988, 1990, 1995/96, 1999, 2003 Apertura, 2012 Finalización.
+- **Edições em que todas as tabelas fecham com os jogos:** 53.
+- **Edições com alguma tabela divergente** (40; motivo no relatório, na edição): 1948, 1949, 1950, 1951, 1952, 1954, 1956, 1957, 1958, 1959, 1960, 1962, 1963, 1964, 1965, 1966, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1988, 1990, 1995/96, 1999, 2003 Apertura, 2012 Finalización.
 - **Edições sem tabela para conferir** (8): 1987, 1989, 1991, 1992, 1993, 1994, 1995, 1998.
-- **Edições com menos jogos que o esperado:** 1952 (209 de 210), 1964 (311 de 312).
+- **Edições com menos jogos que o esperado:** 1952 (209 de 210), 1964 (311 de 312), 1995/96 (463 de 464).
 - **Edições com mais jogos que o esperado** (desempates e jogos fora da tabela publicada): 2007 Finalización (189 de 188), 2009 Apertura (189 de 188), 2009 Finalización (189 de 188), 2010 Finalización (189 de 188).
 
 ## 4. Cobertura de cada campo, por década
@@ -61,7 +61,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 10 | 3196 | 87% | 0% | 88% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 10 | 3646 | 22% | 0% | 42% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 10 | 2584 | 20% | 0% | 71% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 10 | 1721 | 92% | 0% | 96% | 0% | 0% | 0% | 2% | 0.0 |
+| 1990s | 10 | 1985 | 92% | 0% | 85% | 0% | 0% | 0% | 2% | 0.0 |
 | 2000s | 18 | 3825 | 100% | 44% | 99% | 44% | 44% | 0% | 99% | 1.2 |
 | 2010s | 20 | 3969 | 100% | 97% | 94% | 97% | 97% | 50% | 87% | 5.6 |
 | 2020s | 11 | 2413 | 100% | 100% | 96% | 100% | 100% | 70% | 99% | 5.7 |
@@ -175,7 +175,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1988: pontos corridos
 - 1989 a 1990: pontos corridos + 2 grupos + pontos corridos
 - 1991 a 1995: sem jogos (só a tabela final)
-- 1995/96: pontos corridos + 4 grupos
+- 1995/96: pontos corridos + 4 grupos + pontos corridos
 - 1996/97: pontos corridos + 2 grupos + pontos corridos
 - 1998: pontos corridos + 2 grupos + mata-mata
 - 1999: pontos corridos + mata-mata + 2 grupos + mata-mata
@@ -217,7 +217,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1988: Apertura (liga); Finalización (liga); Octogonal final (liga)
 - 1989: Apertura (liga); Finalización (liga); Quadrangulares semifinais (grupos, 2 grupos); Repescagem dos quadrangulares (liga)
 - 1990: Apertura (liga); Finalización (liga); Quadrangulares semifinais (grupos, 2 grupos); Quadrangular final (liga)
-- 1995/96: Copa Mustang I (liga); Quadrangulares semifinais (grupos, 4 grupos)
+- 1995/96: Copa Mustang I (liga); Copa Mustang II (liga); Quadrangulares semifinais (grupos, 4 grupos); Quadrangular final (liga)
 - 1996/97: Copa Mustang I (liga); Copa Mustang II (grupos, 2 grupos); Quadrangular final (liga)
 - 1998: Primeira fase (liga); Segunda fase (grupos, 2 grupos); Octogonal final (grupos, 2 grupos); Final (mata_mata, ida_volta)
 - 1999: Apertura (liga); Finalización (liga); Final do Finalización (mata_mata, ida_volta); Quadrangulares semifinais (grupos, 2 grupos); Final (mata_mata, ida_volta)
@@ -616,7 +616,6 @@ regra. REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, �
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/col-1.md`):
 
-- CO-004 (alta) C jogos — 1955, 1958, 1959, 1960, 1961, 1963, 1966: RSSSF 'Final Table' de cada ano (1960: 12 clubes x 44 jogos; Wikipédia es 1960 tem 'Tercera vuelta' e 'Cuarta vuelta'; 1963: 52 fechas, 312 jogos) | SUGESTÃO: ler as 4 voltas e as listas 'Fecha N' da Wikipédia es (1963: 
 - CO-015 (media) C placares — 1948, 1949, 1974, 1977, 1979, 2001 e jogos 2005-2018 com a ESPN: RSSSF Cross-Table col48/col49 (fonte independente da Wikipédia, base da coleta nesses anos), jogos das fases finais col74-col79, Wikipédia es 2001, ESPN | SUGESTÃO: corrigir 1948-1949 pela tabela de confrontos da RSSSF (
 - CO-016 (media) B ajustes de pontos — 1983 a 1999 (fases finais) e 1995: RSSSF 'Bonus Table' em col83-col88, col93, col94; '[BP: 1.5]' em col98; 'Top-4 of Apertura and Finalizacion obtain bonus points' em col90-col92; col95 '11.Deportivo Tulua ... [2 pts deducted]' | SUGESTÃO: bônus em ajuste
 - CO-020 (baixa) C cobertura de datas — 1952-1963, 1968-1988: Wikipédia es: 'Fecha 1 — 1 de marzo de 1964', 'Fecha 1 septiembre 14' (1957), 'Fecha 1 (Marzo 5)' (1989); contagem por ano em revisao/CO/saida_cobertura_datas.txt | SUGESTÃO: ler a data do título da rodada nos formatos '

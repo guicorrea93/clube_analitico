@@ -97,3 +97,262 @@ REBAIXADOS: dict[int, tuple[list[str], str]] = {
     2024: (["Sol de América", "Tacuary"], "para2024:851"),
     2025: (["General Caballero JLM", "Atlético Tembetary"], "para2025:858"),
 }
+
+
+# revisão de 23/12/2026, item 7: linhas com placar (ou de tabela) que o leitor comum não lê e ficam fora, com o
+# motivo (rsssf_sul.conferir_nao_lidas: o importador para em qualquer outra). Os motivos "FALTA NA COLETA" são
+# jogos da página que ainda não entram: pendência para a próxima rodada
+LINHAS_NAO_LIDAS: dict[str, str] = {
+    "1.Libertad            12  8  1/1  2  16-14  27":
+        "para96:119: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "2.Olimpia             12  9  0/0  3  29-15  27":
+        "para96:120: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "3.Guaraní             12  7  2/1  2  30-16  26":
+        "para96:121: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "4.Cerro Porteño       12  5  2/2  3  25-14  21":
+        "para96:122: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "5.Sportivo Luqueño    12  6  0/3  3  27-21  21":
+        "para96:123: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "6.Atlético Tembetary  12  5  2/1  4  20-23  20":
+        "para96:124: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "7.Atlético Colegiales 12  4  3/2  3  15-16  20":
+        "para96:125: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "8.Sol de América      12  4  2/2  4  16-16  18":
+        "para96:126: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "9.Nacional            12  3  1/3  5  16-21  14":
+        "para96:127: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "10.Presidente Hayes    12  3  1/2  6  14-24  13":
+        "para96:128: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "11.Sport Colombia      12  2  2/1  7  16-23  11":
+        "para96:129: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "12.Humaitá             12  1  3/1  7  13-24  10":
+        "para96:130: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "13.San Lorenzo         12  1  1/1  9  13-23   6":
+        "para96:131: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "1.Olimpia              3  1  2/0  0   8- 2   9,5  (2,5)":
+        "para96:162: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "2.Guaraní              3  2  0/1  0   9- 2   9    (2)":
+        "para96:163: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "3.Tembetary            3  0  1/0  2   3-13   2,5  (0,5)":
+        "para96:165: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "4.Sol de América       3  0  0/2  1   3- 6   2    (0)":
+        "para96:166: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "1.Cerro Porteño        3  3  0/0  0   5- 1  10,5  (1,5)":
+        "para96:177: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "2.Sportivo Luqueño     3  2  0/0  1   6- 5   7    (1)":
+        "para96:178: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "3.Libertad             3  1  0/0  2   5- 5   6    (3)":
+        "para96:180: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "4.Atlético Colegiales  3  0  0/0  3   5-10   0    (0)":
+        "para96:181: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "1.Olimpia             12  9  3/0  0  34-12   33":
+        "para96:316: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "2.Guaraní             12  8  2/2  0  26-13   30":
+        "para96:317: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "3.Cerro Porteño       12  7  1/2  2  15- 4   25":
+        "para96:318: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "4.Sport Colombia      12  4  5/1  2  15-12   23":
+        "para96:319: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "5.Sol de América      12  5  1/2  4  15-11   19":
+        "para96:320: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "6.Libertad            12  4  3/1  4  12-16   19":
+        "para96:321: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "7.Atlético Colegiales 12  4  2/2  4  14-14   18":
+        "para96:322: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "8.Presidente Hayes    12  3  3/3  3  10-10   18":
+        "para96:323: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "9.Atlético Tembetary  12  2  2/4  4   9-13   14":
+        "para96:325: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "10.Nacional            12  1  2/3  6  13-15   10":
+        "para96:326: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "11.Sportivo Luqueño    12  3  0/1  8  13-24   10":
+        "para96:327: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "12.San Lorenzo         12  2  2/0  8  11-26   10":
+        "para96:328: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "13.Humaitá             12  0  0/5  7  12-29    5   Relegated":
+        "para96:329: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "1.Olimpia              3  2  0/0  1   9- 4   9    (3)":
+        "para96:365: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "2.Sport Colombia       3  2  0/0  1   2- 1   7,5  (1,5)":
+        "para96:366: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "3.Libertad             3  2  0/0  1   7- 5   6,5  (0,5)":
+        "para96:368: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "4.Atlético Colegiales  3  0  0/0  3   2-10   0    (0)":
+        "para96:369: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "1.Guaraní              3  1  2/0  0   5- 4   9,5  (2,5)":
+        "para96:373: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "2.Cerro Porteño        3  0  2/1  0   5- 5   7    (2)":
+        "para96:374: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "3.Presidente Hayes     3  1  0/1  1   4- 4   4    (0)":
+        "para96:376: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "4.Sol de América       3  0  0/2  1   6- 7   3    (1)":
+        "para96:377: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "1.Olimpia                12  7  4/0  1  22- 7  29":
+        "para97:17: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "1.Olimpia                 3  2  0/0  1   5- 2   9    (3   BP)":
+        "para97:177: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "2.Sportivo Luqueño        3  2  0/0  1   7- 5   6":
+        "para97:178: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "3.Libertad                3  1  0/0  2   5- 9   4,5  (1,5 BP)":
+        "para97:179: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "2.Cerro Porteño          12  7  1/0  4  23-15  23":
+        "para97:18: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "4.Guaraní                 3  1  0/0  2   2- 3   3,5  (0,5 BP)":
+        "para97:180: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "1.Cerro Porteño           3  2  1/0  0   7- 4  10,5  (2,5 BP)":
+        "para97:184: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "2.Sol de América          3  1  1/0  1   4- 4   7    (2   BP)":
+        "para97:185: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "3.San Lorenzo             3  1  0/1  1   4- 4   5    (1   BP)":
+        "para97:186: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "4.Presidente Hayes        3  0  0/1  2   1- 4   1":
+        "para97:187: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "3.Sol de América         12  6  0/2  4  11- 8  20":
+        "para97:19: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "4.Libertad               12  5  0/5  2  17-13  20":
+        "para97:20: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "5.San Lorenzo            12  5  1/2  4  15-17  19":
+        "para97:21: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "6.Guaraní                12  5  1/2  4  18-15  19":
+        "para97:22: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "7.Presidente Hayes       12  4  3/0  5  13-17  18":
+        "para97:23: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "8.Sportivo Luqueño       12  5  0/1  6  15-22  16":
+        "para97:24: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "1.Cerro Corá             12  8  1/2  1  22-11  28":
+        "para97:243: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "2.Guaraní                12  6  1/4  1  22-16  24":
+        "para97:244: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "3.San Lorenzo            12  5  2/1  4  13-10  20":
+        "para97:245: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "4.Sportivo Luqueño       12  4  3/2  3  18-16  20":
+        "para97:246: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "5.Olimpia                12  4  4/0  4  18-16  20":
+        "para97:247: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "6.Atlético Colegiales    12  4  3/2  3  18-18  20":
+        "para97:248: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "7.Cerro Porteño          12  4  1/4  3  15-13  18":
+        "para97:249: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "8.Nacional               12  4  1/2  5  14-23  16  [*]":
+        "para97:250: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "9.Atlético Tembetary     12  4  1/2  5  31-27  16  [*]":
+        "para97:252: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "10.Sport Colombia         12  3  1/3  5  20-19  14":
+        "para97:253: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "11.Presidente Hayes       12  3  2/1  6  13-18  14":
+        "para97:254: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "12.Sol de América         12  3  1/1  7  11-15  12":
+        "para97:255: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "13.Libertad               12  2  3/0  7   8-21  12":
+        "para97:256: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "9.Nacional               12  3  2/3  4  16-21  16":
+        "para97:26: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "10.Sport Colombia         12  2  3/3  4  17-15  15":
+        "para97:27: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "11.Atlético Tembetary     12  4  1/1  6  14-16  15":
+        "para97:28: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "12.Atlético Colegiales    12  3  2/0  7   9-15  13":
+        "para97:29: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "13.Cerro Corá             12  2  2/1  7  15-24  11":
+        "para97:30: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "1.Sportivo Luqueño        3  3  0/0  0   9- 3  10,5  (1,5 BP)":
+        "para97:411: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "2.Guaraní                 3  1  1/0  1   5- 6   7,5  (2,5 BP)":
+        "para97:412: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "3.Nacional                3  1  0/1  1   7- 7   4    (0   BP)":
+        "para97:413: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "4.Cerro Porteño           3  0  0/0  3   6-11   0    (0   BP)":
+        "para97:414: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "1.Olimpia                 3  2  0/1  0   6- 2   8    (1   BP)":
+        "para97:418: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "2.Cerro Corá              3  1  1/0  1   4- 3   8    (3   BP)":
+        "para97:419: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "3.San Lorenzo             3  1  0/1  1   2- 4   6    (2   BP)":
+        "para97:420: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+    "4.Atlético Colegiales     3  0  1/0  2   1- 4   2,5  (0,5 BP)":
+        "para97:421: tabela com os empates divididos (\"1/1\": empates com vitória/derrota nos pênaltis), "
+        "formato que o leitor não lê; a tabela fica fora da conferência",
+}

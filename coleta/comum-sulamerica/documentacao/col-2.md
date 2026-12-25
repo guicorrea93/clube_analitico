@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 ## 1. O que temos
 
 - **Edições:** 40, de 1991 a 2026-II; 2 sem jogos.
-- **Jogos:** 8552 (8552 com placar); **gols:** 20151; **gols com autor:** 614 (3%); **cartões:** 0.
-- **Clubes:** 91; **artilheiros:** 1 edições com artilheiro (1 linhas, com empates).
+- **Jogos:** 8554 (8554 com placar); **gols:** 20153; **gols com autor:** 614 (3%); **cartões:** 0.
+- **Clubes:** 91; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 40 edições; **tabelas publicadas guardadas para conferência:** 1057 linhas.
-- **No banco:** sim; **último commit do pacote:** 8c2778dd.
+- **No banco:** sim; **último commit do pacote:** 8c2778ddb.
 - **Observação da competição:** Categoría Primera B, 2ª divisão colombiana, de 1991 (a primeira temporada) a 2025: uma edição por título da lista de campeões da RSSSF. 1995/96 e 1996/97 no calendário europeu, com o Torneo Adecuación de 1997 à parte; 2021 e 2025 com dois torneios (I e II). Em 2002 a Primera B foi jogada junto com o Torneo Nacional de Reservas: os times reservas dos clubes da 1ª entram como clube à parte ("<clube> (reservas)"). Jogos completos de 1995/96, 2000, 2001 e 2003 a 2025; parciais nos outros anos; 1993 e 1994 só com a ordem final.
 
 ## 2. Edições, fontes e regras
@@ -54,9 +54,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 | Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1990s | 10 | 777 | 44% | 0% | 49% | 0% | 0% | 0% | 0% | 0.0 |
+| 1990s | 10 | 778 | 44% | 0% | 49% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 10 | 2581 | 100% | 0% | 99% | 0% | 0% | 0% | 10% | 0.0 |
-| 2010s | 10 | 3245 | 100% | 0% | 89% | 3% | 0% | 0% | 0% | 0.0 |
+| 2010s | 10 | 3246 | 100% | 0% | 89% | 3% | 0% | 0% | 0% | 0.0 |
 | 2020s | 10 | 1949 | 100% | 0% | 82% | 2% | 0% | 0% | 0% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na América do Sul: nenhuma fonte em lote tem.
@@ -267,7 +267,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2026-I | Envigado | Real Cartagena |
 | 2026-II | Deportes Quindío | Boca Juniors de Cali (refundado) |
 
-**Rebaixados marcados na classificação:** 4 em 4 edições (só onde a tabela publicada marca a queda); quem mais caiu: River Plate de Buga (1), Alianza Llanos (1), Real Floridablanca (1), Deportivo Antioquia (1).
+**Rebaixados marcados na classificação:** 4 em 4 edições (só onde a tabela publicada marca a queda); quem mais caiu: River Plate de Buga (1), Alianza Llanos (1), Real Floridablanca (1), Real Cartagena (reservas) (1).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 

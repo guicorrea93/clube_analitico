@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 ## 1. O que temos
 
 - **Edições:** 143, de 1899 a 2026; 28 sem jogos.
-- **Jogos:** 39167 (38811 com placar); **gols:** 108995; **gols com autor:** 25654 (24%); **cartões:** 45734.
-- **Clubes:** 207; **artilheiros:** 24 edições com artilheiro (26 linhas, com empates).
-- **Classificação final:** 115 edições; **tabelas publicadas guardadas para conferência:** 2946 linhas.
-- **No banco:** sim; **último commit do pacote:** ae42712e.
+- **Jogos:** 39168 (38809 com placar); **gols:** 108990; **gols com autor:** 25658 (24%); **cartões:** 45734.
+- **Clubes:** 207; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
+- **Classificação final:** 115 edições; **tabelas publicadas guardadas para conferência:** 2950 linhas.
+- **No banco:** sim; **último commit do pacote:** 3a80a2e98.
 - **Observação da competição:** 2ª divisão argentina de 1899 a 2026 (2026 pela Wikipédia em espanhol, D-30), com o nome de cada época: Segunda División (1899-1910), Intermedia (1911-1926), Primera División B (1927-1932), Segunda División (1933-1948), Primera B (1949-1985), Nacional B (1986/87-1995/96), Primera B Nacional (1996/97-2018/19) e Primera Nacional (2019/20 em diante). Uma edição por título (lista de campeões da RSSSF): ligas rivais em 1912-1914, 1919-1926 e 1934; dois campeonatos em 1976; duas zonas em 2014. Times reservas campeões ou participantes entram como clube à parte ("<clube> (reservas)"). A AFA conta a história da Primera Nacional desde 1986/87; a Primera B antiga seguiu como Primera B Metropolitana (hoje a 3ª divisão).
 
 ## 2. Edições, fontes e regras
@@ -76,7 +76,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 11 | 3260 | 100% | 0% | 100% | 2% | 0% | 0% | 0% | 0.0 |
 | 1980s | 10 | 4680 | 100% | 0% | 97% | 1% | 0% | 0% | 0% | 0.0 |
 | 1990s | 10 | 5339 | 100% | 0% | 96% | 0% | 0% | 0% | 11% | 0.0 |
-| 2000s | 10 | 4053 | 97% | 19% | 97% | 23% | 22% | 0% | 83% | 1.1 |
+| 2000s | 10 | 4054 | 97% | 19% | 97% | 23% | 22% | 0% | 83% | 1.1 |
 | 2010s | 12 | 3997 | 100% | 93% | 99% | 94% | 92% | 0% | 95% | 5.1 |
 | 2020s | 7 | 4119 | 100% | 97% | 97% | 97% | 97% | 0% | 99% | 5.1 |
 
@@ -627,10 +627,31 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2025 | Gimnasia de Mendoza | Deportivo Madryn |
 | 2026 | Godoy Cruz | Tristán Suárez |
 
-**Rebaixados marcados na classificação:** 114 em 52 edições (só onde a tabela publicada marca a queda); quem mais caiu: Defensores de Belgrano (5), Talleres de Remedios de Escalada (4), Sarmiento (4), Nueva Chicago (3), Argentino de Quilmes (3).
+**Rebaixados marcados na classificação:** 117 em 54 edições (só onde a tabela publicada marca a queda); quem mais caiu: Defensores de Belgrano (5), Talleres de Remedios de Escalada (4), Sarmiento (4), Nueva Chicago (3), Argentino de Quilmes (3).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
+- 1936: Argentino de Quilmes -2
+- 1942: Sportivo Alsina -10
+- 1962: Newell's Old Boys -2
+- 1965: Central Córdoba de Rosario -10
+- 1971: Nueva Chicago -14
+- 1973: Los Andes -16
+- 1975: Tigre -6
+- 1975: Sportivo Dock Sud -2
+- 1988/89: Douglas Haig -2
+- 1988/89: Chacarita Juniors -3
+- 1989/90: Central Córdoba de Santiago del Estero -2
+- 1990/91: Atlanta -8
+- 1994/95: Unión -2
+- 1995/96: Atlético Tucumán -3
+- 1996/97: Atlético Rafaela -3
+- 1996/97: San Martín de San Juan -4
+- 1998/99: Deportivo Morón -5
+- 1999/00: Banfield -3
+- 1999/00: Cipolletti -3
+- 2001/02: Quilmes -3
+- 2006/07: Talleres -2
 - 2007/08: Almagro -3
 - 2007/08: Almirante Brown -18
 - 2007/08: Nueva Chicago -18
@@ -639,9 +660,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/arg-2/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 18)
+### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 19)
 
 - **arg2-01 · 911:** «Atlético  Tucumán» → «Atlético Tucumán»: espaço duplo no nome (o leitor cortava o visitante)
+- **arg2-01 · 294:** «Defensa  y Justicia» → «Defensa y Justicia»: espaço duplo no nome: o mandante virava "y Justicia" e a linha não era lida (revisão de 23/12, item 7)
 - **arg2-27 · 177:** «[Jan 8, 1932]» → «[Jan 8, 1928]»: erro de ano da página: o jogo é do fim da temporada de 1927, em 1928 (ARG2-004)
 - **arg2-04 · 808:** «Huracán  (Buenos Aires)» → «Huracán (Buenos Aires)»: espaço duplo no nome
 - **arg2-04 · 860:** «Huracán  (Buenos Aires)» → «Huracán (Buenos Aires)»: espaço duplo no nome
@@ -739,7 +761,7 @@ Identidades decididas (com o motivo):
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/arg-2.md`):
 
 - ARG2-012 (media) C placares e datas (amostra) — 1938, 1945, 1955, 1965, 1970, 1975, 1985, 1990/91, 2005/06, 2015, 2023: Wikipédia es (temporadas) x RSSSF (base do pacote); a es cita a RSSSF em parte, então não decide sozinha. | SUGESTÃO: conferir as 30 linhas numa 3ª fonte (jornais El Gráfico/Clarín, BDFA) antes de mexer; lista em revisao
-- ARG2-013 (baixa) A edição que falta — 2026: Wikipédia es 'Primera B Nacional': 2026 campeão Godoy Cruz, vice Tristán Suárez; a arg-1 já tem 2026. | SUGESTÃO: incluir 2026 (D-01: o que já terminou entra); fonte: https://es.wikipedia.org/wiki/Primera_B_Nacional#Camp
+- RC5-149 (baixa) C observação de jogo suspenso — 2026: ESPN (data/coleta/arg-2/espn/arg.2_2026.json): Güemes x Tristán Suárez 'STATUS_ABANDONED' e Madryn x Maipú 'STATUS_SUSPENDED'; Wikipédia es (data/coleta/arg-2/wikipedia/es_2026.txt): Madryn-Maipú 'Suspendido a los 36 min
 
 ## 10. Arquivos e comandos
 

@@ -4,11 +4,11 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 
 ## 1. O que temos
 
-- **Edições:** 89, de 1935 a 2026; 19 sem jogos.
-- **Jogos:** 14187 (14181 com placar); **gols:** 39538; **gols com autor:** 6407 (16%); **cartões:** 0.
-- **Clubes:** 80; **artilheiros:** 10 edições com artilheiro (11 linhas, com empates).
-- **Classificação final:** 76 edições; **tabelas publicadas guardadas para conferência:** 1416 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 2c8553c8.
+- **Edições:** 89, de 1935 a 2026; 17 sem jogos.
+- **Jogos:** 14332 (14325 com placar); **gols:** 39885; **gols com autor:** 6411 (16%); **cartões:** 0.
+- **Clubes:** 80; **artilheiros:** 1 edições com artilheiro (1 linhas, com empates).
+- **Classificação final:** 76 edições; **tabelas publicadas guardadas para conferência:** 1743 linhas.
+- **No banco:** ainda não; **último commit do pacote:** 2c8553c87.
 - **Observação da competição:** 2ª divisão chilena de 1935 a 2026, com o torneio de cada época: Serie B (1935-1941, a divisão de baixo da liga profissional), División de Honor Amateur (1943-1949), Segunda División (1952-1995), Primera B (1996-2024) e Liga de Ascenso (2025 em diante). Uma edição por título da lista de campeões (RSSSF até 2020, Wikipédia em espanhol de 2021 em diante); 1997 com Apertura e Clausura e os torneios de Transición de 2013 e 2017 à parte. Jogos de 1952 a 1983 e de 1996 a 2026 (2012 e 2013/14 só as fases finais); de 1984 a 1995, as tabelas e as liguillas; antes de 1952, só o campeão.
 
 ## 2. Edições, fontes e regras
@@ -47,9 +47,9 @@ Fontes dos jogos por edição:
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 37.
-- **Edições com alguma tabela divergente** (30; motivo no relatório, na edição): 1952, 1957, 1958, 1960, 1961, 1967, 1968, 1970, 1972, 1973, 1975, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1996, 1997 Apertura, 1997 Clausura, 2002, 2003, 2004, 2005, 2008, 2009, 2010, 2021, 2024.
-- **Edições sem tabela para conferir** (22): 1935, 1936, 1937, 1938, 1940, 1941, 1943, 1944, 1945, 1947, 1948, 1949, 1976, 1984, 1985, 1986, 1992, 1993, 1994, 1995, 2016/17, 2018.
+- **Edições em que todas as tabelas fecham com os jogos:** 40.
+- **Edições com alguma tabela divergente** (33; motivo no relatório, na edição): 1952, 1957, 1958, 1960, 1961, 1967, 1968, 1970, 1972, 1973, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1989, 1996, 1997 Apertura, 1997 Clausura, 2002, 2003, 2004, 2005, 2008, 2009, 2010, 2016/17, 2021, 2024.
+- **Edições sem tabela para conferir** (16): 1935, 1936, 1937, 1938, 1940, 1941, 1943, 1944, 1945, 1947, 1948, 1949, 1992, 1993, 1994, 1995.
 - **Edições com menos jogos que o esperado:** nenhuma.
 - **Edições com mais jogos que o esperado** (desempates e jogos fora da tabela publicada): nenhuma.
 
@@ -63,11 +63,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1940s | 8 | 0 | — | — | — | — | — | — | — | — |
 | 1950s | 8 | 810 | 0% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 1960s | 10 | 1918 | 0% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
-| 1970s | 10 | 2536 | 0% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
-| 1980s | 10 | 1832 | 1% | 0% | 99% | 0% | 0% | 0% | 0% | 0.0 |
+| 1970s | 10 | 2537 | 0% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 1980s | 10 | 1839 | 1% | 0% | 99% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 11 | 1055 | 75% | 0% | 98% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 10 | 2658 | 100% | 0% | 99% | 1% | 0% | 0% | 77% | 0.0 |
-| 2010s | 11 | 1646 | 84% | 0% | 97% | 2% | 0% | 0% | 21% | 0.0 |
+| 2000s | 10 | 2660 | 100% | 0% | 99% | 1% | 0% | 0% | 77% | 0.0 |
+| 2010s | 11 | 1781 | 85% | 0% | 97% | 2% | 0% | 0% | 20% | 0.0 |
 | 2020s | 7 | 1732 | 100% | 0% | 97% | 0% | 0% | 0% | 0% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na América do Sul: nenhuma fonte em lote tem.
@@ -89,20 +89,18 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1967 a 1971: 14 clubes
 - 1972: 15 clubes
 - 1973: 14 clubes
-- 1974 a 1975: 16 clubes
-- 1976: 18 clubes
-- 1977: 20 clubes
-- 1978: 21 clubes
-- 1979: 22 clubes
-- 1980 a 1983: 24 clubes
-- 1984: 9 clubes
-- 1985: 10 clubes
-- 1986: 12 clubes
-- 1987: 5 clubes
-- 1988: 9 clubes
-- 1989: 21 clubes
-- 1990: 26 clubes
-- 1991: 22 clubes
+- 1974 a 1976: 16 clubes
+- 1977: 18 clubes
+- 1978: 19 clubes
+- 1979: 20 clubes
+- 1980 a 1982: 22 clubes
+- 1983: 24 clubes
+- 1984: 18 clubes
+- 1985: 20 clubes
+- 1986: 24 clubes
+- 1987: 28 clubes
+- 1988 a 1990: 24 clubes
+- 1991: 20 clubes
 - 1992:  clubes
 - 1993 a 1998: 16 clubes
 - 1999: 15 clubes
@@ -149,14 +147,19 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1956 a 1957: pontos corridos + mata-mata
 - 1958 a 1969: pontos corridos
 - 1970: pontos corridos + desempate
-- 1971 a 1982: pontos corridos
+- 1971 a 1973: pontos corridos
+- 1974: pontos corridos + desempate
+- 1975: pontos corridos
+- 1976 a 1982: pontos corridos + desempate
 - 1983: pontos corridos + 2 grupos + pontos corridos
-- 1984 a 1986: sem jogos (só a tabela final)
-- 1987: pontos corridos + mata-mata + desempate
-- 1988: pontos corridos + desempate
-- 1989: pontos corridos + mata-mata + desempate
-- 1990: pontos corridos + desempate
-- 1991: pontos corridos + mata-mata
+- 1984: mata-mata
+- 1985: mata-mata + desempate
+- 1986: mata-mata
+- 1987: mata-mata + desempate
+- 1988: desempate
+- 1989: mata-mata + desempate
+- 1990: desempate
+- 1991: mata-mata + desempate
 - 1992 a 1995: sem jogos (só a tabela final)
 - 1996 a 1997 Apertura: pontos corridos + desempate
 - 1997 Clausura: pontos corridos
@@ -177,11 +180,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2014/15: pontos corridos
 - 2015/16: pontos corridos + mata-mata
 - 2016/17: pontos corridos
-- 2017 Transición a 2018: pontos corridos + mata-mata
-- 2019: pontos corridos + mata-mata + desempate
-- 2020 a 2022: pontos corridos + mata-mata
-- 2023 a 2025: pontos corridos + mata-mata + desempate
-- 2026: pontos corridos + mata-mata
+- 2017 Transición a 2026: pontos corridos + mata-mata
 
 **Fases e grupos de cada edição com mais de uma fase:**
 
@@ -190,13 +189,21 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1957: Primeira fase (liga); Final (mata_mata, jogo_unico)
 - 1968: Primeira fase (liga); Grupo do rebaixamento (liga); Fase final (liga)
 - 1970: Primeira fase (liga); Desempate do rebaixamento (mata_mata, jogo_unico)
-- 1974: Primeira fase (liga); Segunda fase (liga)
+- 1974: Primeira fase (liga); Segunda fase (liga); Desempate do rebaixamento (mata_mata, jogo_unico)
+- 1976: Primeira fase (liga); Grupo do rebaixamento (liga); Fase final (liga); Desempate da promoção (contra a 1ª divisão) (mata_mata, jogo_unico)
+- 1977: Primeira fase (liga); Desempate da promoção (contra a 1ª divisão) (mata_mata, jogo_unico)
+- 1978: Primeira fase (liga); Desempate da promoção (contra a 1ª divisão) (mata_mata, jogo_unico)
+- 1979: Primeira fase (liga); Desempate da promoção (contra a 1ª divisão) (mata_mata, jogo_unico)
+- 1980: Primeira fase (liga); Desempate da promoção (contra a 1ª divisão) (mata_mata, jogo_unico)
+- 1981: Primeira fase (liga); Desempate da promoção (contra a 1ª divisão) (mata_mata, jogo_unico)
+- 1982: Primeira fase (liga); Desempate da promoção (contra a 1ª divisão) (mata_mata, jogo_unico)
 - 1983: Primeira fase (liga); Grupo do rebaixamento (liga); Segunda fase (grupos, 2 grupos); Fase final (liga)
-- 1987: Primeira fase (liga); Final (mata_mata, jogo_unico); Desempate do rebaixamento (mata_mata, jogo_unico)
-- 1988: Primeira fase (liga); Desempate do título (mata_mata, ida_volta); Desempate do rebaixamento (mata_mata, ida_volta)
-- 1989: Primeira fase (liga); Final (mata_mata, jogo_unico); Desempate do título (mata_mata, jogo_unico); Desempate do rebaixamento (mata_mata, ida_volta)
-- 1990: Primeira fase (liga); Desempate do título (mata_mata, ida_volta); Desempate da promoção (contra a 1ª divisão) (mata_mata, jogo_unico); Desempate do rebaixamento (mata_mata, ida_volta)
-- 1991: Primeira fase (liga); Final (mata_mata, jogo_unico)
+- 1985: Final (mata_mata, ida_volta); Desempate do rebaixamento (mata_mata, ida_volta)
+- 1987: Final (mata_mata, jogo_unico); Desempate da promoção (contra a 1ª divisão) (mata_mata, jogo_unico); Desempate do rebaixamento (mata_mata, jogo_unico)
+- 1988: Desempate do título (mata_mata, ida_volta); Desempate da promoção (contra a 1ª divisão) (mata_mata, jogo_unico); Desempate do rebaixamento (mata_mata, ida_volta)
+- 1989: Final (mata_mata, jogo_unico); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta); Desempate do rebaixamento (mata_mata, ida_volta)
+- 1990: Desempate do título (mata_mata, ida_volta); Desempate da promoção (contra a 1ª divisão) (mata_mata, jogo_unico); Desempate do rebaixamento (mata_mata, ida_volta)
+- 1991: Final (mata_mata, jogo_unico); Desempate da promoção (contra a 1ª divisão) (mata_mata, jogo_unico)
 - 1996: Primeira fase (liga); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta)
 - 1997 Apertura: Primeira fase (liga); Desempate do título (mata_mata, ida_volta)
 - 1998: Primeira fase (liga); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta)
@@ -218,19 +225,19 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2015/16: Primeira fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 2017 Transición: Primeira fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 2018: Primeira fase (liga); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
-- 2019: Primeira fase (liga); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico); Desempate da promoção (contra a 1ª divisão) (mata_mata, jogo_unico)
+- 2019: Primeira fase (liga); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico); Final da promoção (mata_mata, jogo_unico)
 - 2020: Primeira fase (liga); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, jogo_unico)
 - 2021: Primeira fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 2022: Primeira fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
-- 2023: Primeira fase (liga); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta)
-- 2024: Primeira fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta)
-- 2025: Primeira fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta)
+- 2023: Primeira fase (liga); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2024: Primeira fase (liga); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
+- 2025: Primeira fase (liga); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 2026: Primeira fase (liga); Final (mata_mata, jogo_unico)
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
-- calculada: 57 edições
-- RSSSF: 19 edições
+- calculada: 59 edições
+- RSSSF: 17 edições
 
 **Observações das edições:**
 
@@ -247,9 +254,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1948: División de Honor Amateur: liga amadora; o campeão subiu à 1ª divisão em 1945 e em 1949 (RSSSF)
 - 1949: División de Honor Amateur: liga amadora; o campeão subiu à 1ª divisão em 1945 e em 1949 (RSSSF)
 - 1974: campeão Santiago Morning pela página da temporada da RSSSF (chile74) e pela Wikipédia em espanhol; a lista de campeões da RSSSF dá o Everton, que foi o vice
-- 1984: só as tabelas (RSSSF)
-- 1985: só as tabelas (RSSSF)
-- 1986: só as tabelas (RSSSF)
+- 1984: a fase regular e as liguillas só com as tabelas; jogos das finais (RSSSF)
+- 1985: a fase regular e as liguillas só com as tabelas; jogos das finais (RSSSF)
+- 1986: a fase regular e as liguillas só com as tabelas; jogos das finais (RSSSF)
 - 1987: a fase regular só com as tabelas; jogos das liguillas (RSSSF)
 - 1988: a fase regular só com as tabelas; jogos das liguillas (RSSSF)
 - 1989: a fase regular só com as tabelas; jogos das liguillas (RSSSF)
@@ -361,11 +368,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1981 | San Marcos de Arica | Santiago Morning |
 | 1982 | Fernández Vial | Everton de Viña del Mar |
 | 1983 | Cobresal | San Luis de Quillota |
-| 1984 | Unión La Calera | Unión Santa Cruz |
-| 1985 | Trasandino | Lota Schwager |
-| 1986 | Lota Schwager | Cobreandino |
+| 1984 | Unión La Calera | Deportes Concepción |
+| 1985 | Trasandino | Fernández Vial |
+| 1986 | Lota Schwager | O'Higgins |
 | 1987 | Deportes La Serena | Deportes Valdivia |
-| 1988 | Rangers de Talca | Cobreandino |
+| 1988 | Rangers de Talca | Unión San Felipe |
 | 1989 | Universidad de Chile | Palestino |
 | 1990 | Provincial Osorno | Coquimbo Unido |
 | 1991 | Deportes Temuco | Huachipato |
@@ -407,16 +414,50 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2025 | Universidad de Concepción | Deportes Copiapó |
 | 2026 | Cobreloa | San Luis de Quillota |
 
-**Rebaixados marcados na classificação:** 41 em 35 edições (só onde a tabela publicada marca a queda); quem mais caiu: Colchagua (4), Deportes Linares (2), Ñublense (2), Santiago Morning (2), Deportes Puerto Montt (2).
+**Rebaixados marcados na classificação:** 75 em 52 edições (só onde a tabela publicada marca a queda); quem mais caiu: Colchagua (4), Deportes Linares (3), Deportes Ovalle (3), Ñublense (3), San Marcos de Arica (3).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
 - 1965: Universidad Técnica del Estado +10
-- 1986: O'Higgins +2
-- 1986: Coquimbo Unido +1
-- 1986: Santiago Wanderers +1
+- 1990: Ñublense -8
+- 1990: Lozapenco -3
+- 1991: Ñublense -3
 - 1993: Magallanes -4
+- 1996: Cobresal -3
+- 2002: Everton de Viña del Mar -1
+- 2002: O'Higgins -9
+- 2002: Deportes Antofagasta -3
+- 2002: Fernández Vial -3
+- 2003: Provincial Osorno -3
+- 2003: Deportes Copiapó -3
+- 2003: Fernández Vial -6
+- 2003: Naval de Talcahuano -3
+- 2003: San Marcos de Arica -3
+- 2003: Deportes Ovalle -6
+- 2004: Deportes Antofagasta -3
+- 2004: Deportes Ovalle -9
+- 2004: San Luis de Quillota -6
+- 2004: Lota Schwager -6
+- 2005: Deportes Ovalle -4
+- 2005: Deportes Copiapó -3
+- 2005: Naval de Talcahuano -23
+- 2006: Lota Schwager -1
+- 2006: Deportes Temuco -3
+- 2007: Rangers de Talca -3
+- 2007: Deportes Copiapó -5
+- 2007: Fernández Vial -3
+- 2009: Deportes Concepción -6
+- 2009: Deportes Melipilla -21
+- 2009: Lota Schwager -3
 - 2014/15: Curicó Unido -1
+- 2016/17: Deportes Puerto Montt -3
+- 2016/17: Unión La Calera -3
+- 2021: San Marcos de Arica -1
+- 2021: Cobreloa -1
+- 2024: Curicó Unido -9
+- 2024: Deportes Barnechea -45
+- 2025: Santiago Morning -9
+- 2026: Curicó Unido -3
 
 ## 7. Correções e decisões (com o motivo)
 
@@ -516,8 +557,8 @@ Nome único no mundo (plano de coleta): cidade antes; sem cidade, "(Chile)"; con
 
 ## 8. O que não deu para coletar
 
-- **Edições sem jogos (19):** 1935 a 1949 (só o campeão), 1984 a 1986 e 1993 a 1995 (só as tabelas da RSSSF) e 1992 (só o campeão). De 1987 a 1991, as tabelas e os jogos das liguillas.
-- **Edições sem jogos** (19): 1935, 1936, 1937, 1938, 1940, 1941, 1943, 1944, 1945, 1947, 1948, 1949, 1984, 1985, 1986, 1992, 1993, 1994, 1995.
+- **Edições sem jogos (16):** 1935 a 1949 (só o campeão), 1984 a 1986 e 1993 a 1995 (só as tabelas da RSSSF) e 1992 (só o campeão). De 1987 a 1991, as tabelas e os jogos das liguillas.
+- **Edições sem jogos** (17): 1935, 1936, 1937, 1938, 1940, 1941, 1943, 1944, 1945, 1947, 1948, 1949, 1986, 1992, 1993, 1994, 1995.
 - **Décadas com menos da metade dos gols com autor:** 1950s, 1960s, 1970s, 1980s, 1990s, 2010s, 2020s.
 - **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1950s, 1960s, 1970s, 1980s, 1990s, 2000s, 2010s, 2020s.
 - Árbitro e estatísticas de jogo: nenhuma fonte em lote.
@@ -528,6 +569,35 @@ Nome único no mundo (plano de coleta): cidade antes; sem cidade, "(Chile)"; con
 - Sem jogos: 1935-1949 (Serie B e DIVHA, só o campeão), 1984-1986 e 1993-1995 (só as tabelas da RSSSF) e 1992 (só o campeão). Jogos parciais: 1987-1991 (só as liguillas), 2012 e 2013/14 (só as fases finais), 2018 (143 dos 240 jogos da fase regular na Wikipédia). Fonte que resolveria: o ogol (zerozero) para 1984-1995 e 2012-2014, não baixado.
 - Artilheiros só onde a ficha da Wikipédia traz (11 edições); as listas "Topscorers" da RSSSF não entraram.
 - Sem autores dos gols nas edições da Wikipédia (2012 em diante); a ESPN não entra.
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/chi-2.md`):
+
+- CHI2-001 (alta) A campeão (identidade) — 1954: As três listas dão O'Higgins Braden (en, pt, es), com artigo próprio; o O'Higgins nasceu da fusão do América com o O'Higgins Braden e conta 1 título da 2ª divisão (1964) e 10 temporadas na 1ªB, sem 1954 (es, Palmarés e '
+- CHI2-002 (alta) A vice — 1984; 1985; 1986; 1988: 1984 Deportes Concepción (perdeu a final para o La Calera: 3-0 e 2-2); 1985 Fernández Vial (perdeu a final de 3 jogos para o Trasandino); 1986 O'Higgins (o clube também conta o vice de 1986; na Liguilla Final da RSSSF em
+- CHI2-003 (alta) B classificação — 1984; 1985; 1986: RSSSF: Zona Norte e Zona Sur (9+9, 10+10, 12+12 clubes), as liguillas de ascenso/descenso e os jogos da final (1984 La Calera 3-0 e 2-2 Concepción; 1985 Fernández Vial 0-2, Trasandino 0-1, Trasandino 1-0 [Nov 17/24/26]; 
+- CHI2-004 (alta) B classificação — 1987; 1988: RSSSF chile87: Zona Norte e Zona Sur com 14 clubes cada ('Final', 'Promotion Playoff', 'Relegation Playoff', 'Relegated'); chile88 ('Segunda División 1988/89'): 2 zonas de 12, Liguilla Ascenso Norte e Sur, Descenso Norte
+- CHI2-005 (alta) B classificação (D-02) — 1976-1982: RSSSF chile76-82: 'Promotion/Relegation Liguilla' à parte (ex. 1976: Huachipato fica, Audax sobe, Trasandino fica, Rangers cai; 'Relegated: None' na 2ª); 1976 'First Stage', 'Promotion Stage', 'Relegation Stage' | SUGEST
+- CHI2-006 (media) B classificação (promoção) — 1989; 1990; 1991; 2017 Transición; 2021: RSSSF chile89-91: 'Promotion/Relegation Playoff' (1989: 'Santiago Wanderers promoted, Unión San Felipe relegated'); es 2017 Transición: 'Liguilla de Promoción' (semifinal San Marcos x La Calera, final La Calera x Wandere
+- CHI2-007 (media) B fases (D-02) — 2019; 2023; 2024; 2025: es (seções 'Liguilla de Promoción') e o transfermarkt ('Liguilla de Promoción Primera B', CL2P) dão uma liguilla interna da 2ª divisão | SUGESTÃO: fase 'Liguilla: primeira fase' (2023-2025, nível 2 ou 3) e 'Final da prom
+- CHI2-008 (alta) B rebaixados (faltam) — 1970; 1974; 1984; 1985; 1987; 1988; 1989; 1990; 1991; 1993; 1994; 1995; 1997 Clausura; 2005; 2010; 2013/14; 2014/15; 2015/16; 2017 Transición; 2018; 2020; 2022; 2026: Campo 'descendidos' das fichas da Wikipédia es de cada temporada (a coleta leu só campeão, vice e goleador), as linhas 'Relegated: ...' do fim da seção da RSSSF (1970 'Relegated: Municipal', 1974 'Relegated: Coquimbo Uni
+- CHI2-009 (media) B rebaixados (a mais) — 1968; 1976; 1977; 1980; 1987: RSSSF chile68: 'Iberia-Puente Alto were relegated but later readmitted'; os outros caem DA 1ª (a marca é da chi-1) | SUGESTÃO: tirar a marca de 1968 (readmitido, observação) e sair com os clubes da 1ª pelos CHI2-004/005;
+- CHI2-010 (alta) B punições (ajuste de pontos) — 2009; 2021; 2024; 2025; 2026; 2002; 2004; 2006; 2007; 1991; 1996: Tabelas da RSSSF no próprio pacote (tabelas_publicadas.csv: pontos abaixo de pv*V+E; lista em revisao/CHI2/ajustes_saida.txt) e notas das tabelas da es ('Se le descontaron ... puntos'; 2021: 'San Marcos de Arica fue sanc
+- CHI2-011 (media) B bônus de pontos — 1979-1983: RSSSF chile79-83 (tabelas do Campeonato Oficial com o bônus; 1983 'Coquimbo Unido 1 bonus point') | SUGESTÃO: ajuste = bônus da tabela, como no CH-005 da chi-1; mexer em: coleta/chi-2/importar.py (classificacao) e ler_rs
+- CHI2-012 (alta) B classificação (soma em dobro) — 2008; 2009; 2011; 2012; 2015/16: As tabelas 'Apertura', 'Clausura' e 'Primeira fase' (anual) da RSSSF entram como 'fase só com tabela' e somam com os jogos das mesmas fases (o defeito do BOL2-001) | SUGESTÃO: não somar tabela de fase que já tem jogos; 2
+- CHI2-013 (media) B classificação (D-02) — 1989; 1990; 1991: RSSSF chile89-91: tabelas da fase regular (2 zonas de 12) e das liguillas, com os pontos da 1ª fase levados ('points regular phase carried over') | SUGESTÃO: números = tabela da fase regular + liguilla (D-02: a campanha 
+- CHI2-014 (alta) C jogos (faltam) — 2015/16; 2016/17; 2018: Os placares estão dentro de {{Enlace roto|1=[url N - N]|...}} e o leitor não os lê (lista em revisao/CHI2/es_linhas_placar_saida.txt) | SUGESTÃO: aceitar o placar dentro de {{Enlace roto}} (e de link) na célula do result
+- CHI2-015 (media) C datas (ano) e temporada que cruza o ano — 1987; 1988; 1989; 1990; 2019; 2020; 2021: RSSSF: 'Segunda División 1988/89', '1989/90', '1990/91' (playoffs em jan/fev do ano seguinte); es 2019 (foto 'Deportes La Serena v Deportes Temuco 20200124'), transfermarkt CL2P (2019: 11-13/01/2020; 2020: 20-21/01/2021)
+- CHI2-016 (media) C jogos de mesa (W.O./tribunal) — 2021; 2023; 2024: Notas da es ('El encuentro originalmente terminó con un empate 0-0...', 'Cancelado... Barnechea es perdedor por 3 - 0', 'sancionado con un marcador de 0-3'); transfermarkt 2021 San Marcos 2:1 Barnechea | SUGESTÃO: D-59: 
+- CHI2-017 (baixa) C placares (a conferir) — 2023; 2024: transfermarkt: Puerto Montt 1:2 Cobreloa e San Luis 0:3 Temuco (07/03/2023); La Serena 1:0 Santiago Morning (01/08/2024). Fora isso, 1.918 de 1.923 placares de 2019 a 2026 iguais | SUGESTÃO: 3ª fonte (ANFP, campeonatochi
+- CHI2-018 (media) D artilheiros (D-75) — 1975; 2002-2010: Lista 'Goleadores por torneo' da es e 'Topscorers' da RSSSF: 1975 Fonseca (Trasandino) 24; 2005 Paredes 25 (RSSSF 25); 2008 Estay 27; 2009 Vildozo 27 (RSSSF 26, ano todo); 2010 Ariel Pereyra (La Calera) 19 (RSSSF: Pereyr
+- CHI2-019 (media) A edições antes de 1952 — 1942; 1943; 1946; 1949; 1950; 1951: es e en: Serie B até 1943 (1942 Green Cross 'B', 1943 Colo-Colo 'B'); de 1943 a 1951 a 'División de Ascenso' (1946 Fortín Mapocho; 1949 Copal y Flecha; 1950-51 Cuarta Zona), e a DIVHA só de 1949 a 1953 (1949 Ferroviarios
+- CHI2-020 (baixa) A vices antes de 1952 — 1935-1949: es e en: 1935 Carlos Walker, 1936 Ferroviarios, 1937 Santiago National, 1938 Santiago National, 1940 Colo-Colo 'B', 1941 Maestranza Central, 1943 Metropolitano, 1944 Iberia, 1949 Maestranza Central; 1947 sem vice nas dua
+- CHI2-021 (media) E clube (identidade) — 1983-1987; 1992-1997; 2019-2026: es 'Club de Deportes Santa Cruz': fundado em 1913 como Unión Comercio, 'se cambia el nombre a Club Unión Santa Cruz (2 de marzo de 1983)', 'En el año 1998 regresa a la Tercera División con el nombre de Deportes Santa Cru
+- CHI2-022 (baixa) E clubes (cadastro) — -: RSSSF chile83 (Tercera): 'Iván Mayo (Villa Alemana) - Promoted'; PN4-016 ('Metropolitana de Santiago' em todos); es 1970-1972: 'Bádminton de Curicó' (mesmo artigo do Badminton), RSSSF chile68 'Iberia-Puente Alto (Puente 
+- CHI2-023 (baixa) D autores (lixo) — 2002-2010: Linhas de autores da RSSSF com erro de digitação ('pe', ']', '}') que o leitor não limpa | SUGESTÃO: nome sem o resto, minuto e tipo (pênalti) lidos; 'result stood' vai para a observação do jogo; mexer em: coleta/chi-2/a
+- CHI2-024 (baixa) C datas e fases (2002) — 2002: RSSSF chile02: '[Oct 16 - with professional teams]' e '[Oct 23 - with professional teams]' (cabeçalho de data com texto, não lido); 'Sixth Place Playoff [Sep 15 in Viña del Mar; played with youth teams]' | SUGESTÃO: data
+- CHI2-025 (baixa) C datas e pênaltis — 2014/15; 2017 Transición: es 2014-15 remete ao 'Anexo: ... Resultados' com as datas; es 2017 Transición: '0 - 1 {{small|(4:5 [[Tiros desde el punto penal|p.]])}}' | SUGESTÃO: datas do anexo da es; pênaltis 4-5; mexer em: coleta/chi-2/wikipedia_jo
+- CHI2-026 (baixa) C fases (nomes) — 2015/16: es 2015-16: 'Liguilla Postemporada de la Primera Rueda' (Everton), da Segunda Rueda (Puerto Montt) e a 'Final de la Liguilla por el 2º Ascenso' | SUGESTÃO: 'Apertura: Semifinal/Final', 'Clausura: Semifinal/Final' e 'Fina
 
 ## 10. Arquivos e comandos
 

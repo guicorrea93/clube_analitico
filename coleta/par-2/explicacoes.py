@@ -196,3 +196,16 @@ EXPLICACOES: dict[str, list[str]] = {
              "(PAR2-010)."],
     "2025": [f"Sportivo Carapeguá: {_W}."],
 }
+
+
+# revisão de 23/12/2026, item 7: linhas com placar (ou de tabela) que o leitor comum não lê e ficam fora, com o
+# motivo (rsssf_sul.conferir_nao_lidas: o importador para em qualquer outra). Os motivos "FALTA NA COLETA" são
+# jogos da página que ainda não entram: pendência para a próxima rodada
+LINHAS_NAO_LIDAS: dict[str, str] = {
+    "Iteno       drw Nacional":
+        "para00:597: empate sem placar na página (\"drw\"): fica fora, como os outros \"drw\" da coleta",
+    "P Hayes     drw 12 Octubre":
+        "para00:598: empate sem placar na página (\"drw\"): fica fora, como os outros \"drw\" da coleta",
+    "Tacuary     drw Resistencia":
+        "para00:602: empate sem placar na página (\"drw\"): fica fora, como os outros \"drw\" da coleta",
+}

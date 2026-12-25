@@ -1717,891 +1717,895 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-01-0106,Tigre,Barclay,,,normal,RSSSF
 2000-01-0106,Arsenal de Sarandí,Mannara,,,normal,RSSSF
 2000-01-0106,Arsenal de Sarandí,Campodónico,,,normal,RSSSF
-2000-01-0107,Quilmes,Domínguez,,,normal,RSSSF
-2000-01-0107,Quilmes,Domínguez,,,normal,RSSSF
-2000-01-0107,Quilmes,Sá,,,normal,RSSSF
-2000-01-0108,Ferro Carril Oeste,Meijide,,,penalti,RSSSF
-2000-01-0108,Ferro Carril Oeste,Tula,,,normal,RSSSF
-2000-01-0108,Defensa y Justicia,Grioni,,,normal,RSSSF
-2000-01-0108,Defensa y Justicia,Genero,,,normal,RSSSF
-2000-01-0108,Defensa y Justicia,Genero,,,normal,RSSSF
-2000-01-0109,Quilmes,Sá,,,normal,RSSSF
-2000-01-0109,Quilmes,Bordi,,,normal,RSSSF
-2000-01-0109,Quilmes,Bordi,,,normal,RSSSF
-2000-01-0109,Tigre,Laspada,,,penalti,RSSSF
-2000-01-0111,Platense,Rodríguez,,,normal,RSSSF
-2000-01-0111,Banfield,Krikorián,,,contra,RSSSF
-2000-01-0111,Banfield,Forestello,,,normal,RSSSF
-2000-01-0112,Nueva Chicago,Jesús,,,normal,RSSSF
-2000-01-0112,Nueva Chicago,C. Gómez,,,normal,RSSSF
-2000-01-0112,San Miguel (Argentina),Correa,,,normal,RSSSF
-2000-01-0113,All Boys,Diz,,,normal,RSSSF
-2000-01-0114,All Boys,Virardi,,,normal,RSSSF
+2000-01-0107,Nueva Chicago,Manrique,,,normal,RSSSF
+2000-01-0107,Nueva Chicago,Jesús,,,normal,RSSSF
+2000-01-0107,Nueva Chicago,Jesús,,,normal,RSSSF
+2000-01-0107,Nueva Chicago,Jesús,,,normal,RSSSF
+2000-01-0108,Quilmes,Domínguez,,,normal,RSSSF
+2000-01-0108,Quilmes,Domínguez,,,normal,RSSSF
+2000-01-0108,Quilmes,Sá,,,normal,RSSSF
+2000-01-0109,Ferro Carril Oeste,Meijide,,,penalti,RSSSF
+2000-01-0109,Ferro Carril Oeste,Tula,,,normal,RSSSF
+2000-01-0109,Defensa y Justicia,Grioni,,,normal,RSSSF
+2000-01-0109,Defensa y Justicia,Genero,,,normal,RSSSF
+2000-01-0109,Defensa y Justicia,Genero,,,normal,RSSSF
+2000-01-0110,Quilmes,Sá,,,normal,RSSSF
+2000-01-0110,Quilmes,Bordi,,,normal,RSSSF
+2000-01-0110,Quilmes,Bordi,,,normal,RSSSF
+2000-01-0110,Tigre,Laspada,,,penalti,RSSSF
+2000-01-0112,Platense,Rodríguez,,,normal,RSSSF
+2000-01-0112,Banfield,Krikorián,,,contra,RSSSF
+2000-01-0112,Banfield,Forestello,,,normal,RSSSF
+2000-01-0113,Nueva Chicago,Jesús,,,normal,RSSSF
+2000-01-0113,Nueva Chicago,C. Gómez,,,normal,RSSSF
+2000-01-0113,San Miguel (Argentina),Correa,,,normal,RSSSF
 2000-01-0114,All Boys,Diz,,,normal,RSSSF
-2000-01-0114,All Boys,Pizzela,,,normal,RSSSF
-2000-01-0114,El Porvenir,Amadei,,,normal,RSSSF
-2000-01-0114,El Porvenir,Amadei,,,normal,RSSSF
-2000-01-0114,El Porvenir,Aróstegui,,,normal,RSSSF
-2000-01-0115,Defensa y Justicia,Sánchez,,,normal,RSSSF
-2000-01-0115,Estudiantes de Buenos Aires,Rossi,,,normal,RSSSF
-2000-01-0116,San Miguel (Argentina),Giménez,,,normal,RSSSF
-2000-01-0116,San Miguel (Argentina),Giménez,,,normal,RSSSF
-2000-01-0117,Tigre,Frangipane,,,normal,RSSSF
-2000-01-0117,Nueva Chicago,C. Gómez,,,normal,RSSSF
-2000-01-0118,Arsenal de Sarandí,Mannara,,,normal,RSSSF
-2000-01-0118,Arsenal de Sarandí,Esmerado,,,normal,RSSSF
-2000-01-0118,Quilmes,Alayes,,,normal,RSSSF
-2000-01-0119,Platense,Rodríguez,,,normal,RSSSF
-2000-01-0119,Platense,Formidábile,,,normal,RSSSF
-2000-01-0121,Defensa y Justicia,Rodríguez,,,normal,RSSSF
-2000-01-0122,Estudiantes de Buenos Aires,González,,,normal,RSSSF
-2000-01-0122,San Miguel (Argentina),Rodas,,,normal,RSSSF
-2000-01-0123,Banfield,Leeb,,,normal,RSSSF
-2000-01-0123,Banfield,González,,,normal,RSSSF
-2000-01-0123,Banfield,Forestello,,,normal,RSSSF
-2000-01-0123,Central Córdoba de Rosario,Aira,,,penalti,RSSSF
-2000-01-0124,Nueva Chicago,Martens,,,normal,RSSSF
-2000-01-0124,Nueva Chicago,C. Gómez,,,normal,RSSSF
-2000-01-0124,Arsenal de Sarandí,González,,,normal,RSSSF
-2000-01-0124,Arsenal de Sarandí,Morales,,,normal,RSSSF
-2000-01-0124,Arsenal de Sarandí,Campodónico,,,normal,RSSSF
-2000-01-0126,All Boys,Yáñez,,,penalti,RSSSF
-2000-01-0127,Banfield,Sánchez,,,normal,RSSSF
-2000-01-0127,Banfield,Sánchez,,,normal,RSSSF
-2000-01-0127,Banfield,Leeb,,,normal,RSSSF
-2000-01-0127,Banfield,Leeb,,,normal,RSSSF
-2000-01-0128,Defensa y Justicia,Cuartas,,,normal,RSSSF
-2000-01-0128,Defensa y Justicia,Sánchez,,,normal,RSSSF
-2000-01-0128,Platense,Hirsig,,,normal,RSSSF
-2000-01-0129,San Miguel (Argentina),Correa,,,normal,RSSSF
-2000-01-0129,El Porvenir,Lago Estalote,,,normal,RSSSF
-2000-01-0130,Arsenal de Sarandí,Campodónico,,,normal,RSSSF
-2000-01-0130,Arsenal de Sarandí,P. González,,,normal,RSSSF
-2000-01-0130,Arsenal de Sarandí,Palavecino,,,normal,RSSSF
-2000-01-0130,Arsenal de Sarandí,R. Mannara,,,normal,RSSSF
-2000-01-0130,Ferro Carril Oeste,Velázquez,,,normal,RSSSF
-2000-01-0131,Quilmes,Bordi,,,normal,RSSSF
-2000-01-0131,Quilmes,Bordi,,,normal,RSSSF
-2000-01-0131,Quilmes,Rodríguez,,,normal,RSSSF
-2000-01-0131,Nueva Chicago,O. Gómez,,,penalti,RSSSF
-2000-01-0132,Tigre,Barclay,,,normal,RSSSF
-2000-01-0132,Estudiantes de Buenos Aires,Agostena,,,normal,RSSSF
-2000-01-0133,Central Córdoba de Rosario,Jeandet,,,normal,RSSSF
-2000-01-0133,All Boys,Yáñez,,,normal,RSSSF
-2000-01-0134,Estudiantes de Buenos Aires,Goroso,,,normal,RSSSF
-2000-01-0134,Estudiantes de Buenos Aires,Goroso,,,normal,RSSSF
-2000-01-0134,Estudiantes de Buenos Aires,Goroso,,,normal,RSSSF
-2000-01-0134,Estudiantes de Buenos Aires,Garay,,,normal,RSSSF
-2000-01-0134,Arsenal de Sarandí,Marangoni,,,normal,RSSSF
-2000-01-0134,Arsenal de Sarandí,Campodónico,,,penalti,RSSSF
-2000-01-0135,Tigre,Ávila,,,normal,RSSSF
-2000-01-0136,Platense,Santo,,,normal,RSSSF
-2000-01-0136,Platense,Leva,,,penalti,RSSSF
-2000-01-0136,Platense,Verón,,,penalti,RSSSF
-2000-01-0136,San Miguel (Argentina),Delfino,,,normal,RSSSF
-2000-01-0136,San Miguel (Argentina),Rodas,,,normal,RSSSF
-2000-01-0136,San Miguel (Argentina),Zaragoza,,,normal,RSSSF
-2000-01-0137,Banfield,Leeb,,,normal,RSSSF
-2000-01-0137,Defensa y Justicia,Cuartas,,,normal,RSSSF
-2000-01-0138,Ferro Carril Oeste,Costas,,,normal,RSSSF
-2000-01-0138,Quilmes,Clementz,,,normal,RSSSF
-2000-01-0138,Quilmes,Sá,,,normal,RSSSF
-2000-01-0139,Defensa y Justicia,Género,,,normal,RSSSF
-2000-01-0139,Central Córdoba de Rosario,Celebroni,,,normal,RSSSF
-2000-01-0139,Central Córdoba de Rosario,Pochettino,,,normal,RSSSF
-2000-01-0140,San Miguel (Argentina),F. Fernández,,,normal,RSSSF
-2000-01-0140,San Miguel (Argentina),F. Fernández,,,normal,RSSSF
-2000-01-0140,Banfield,Rodas,,,contra,RSSSF
-2000-01-0140,Banfield,Del Río,,,normal,RSSSF
-2000-01-0140,Banfield,Del Río,,,normal,RSSSF
-2000-01-0140,Banfield,Leeb,,,normal,RSSSF
-2000-01-0140,Banfield,Leeb,,,normal,RSSSF
-2000-01-0141,Tigre,Frangipane,,,penalti,RSSSF
-2000-01-0141,Platense,F. Rodríguez,,,normal,RSSSF
-2000-01-0143,Quilmes,Pagés,,,normal,RSSSF
-2000-01-0143,Quilmes,Pagés,,,normal,RSSSF
-2000-01-0143,Quilmes,A. Rodríguez,,,normal,RSSSF
-2000-01-0143,Quilmes,A. Rodríguez,,,normal,RSSSF
-2000-01-0143,Quilmes,Giampietri,,,normal,RSSSF
-2000-01-0144,Nueva Chicago,Martens,,,normal,RSSSF
-2000-01-0144,Nueva Chicago,Jesús,,,normal,RSSSF
-2000-01-0144,Nueva Chicago,Manrique,,,normal,RSSSF
-2000-01-0145,Platense,Verón,,,penalti,RSSSF
-2000-01-0145,Arsenal de Sarandí,Esmerado,,,normal,RSSSF
-2000-01-0145,Arsenal de Sarandí,Morales,,,normal,RSSSF
-2000-01-0146,Estudiantes de Buenos Aires,Meske,,,normal,RSSSF
-2000-01-0146,Estudiantes de Buenos Aires,Nicastro,,,normal,RSSSF
-2000-01-0146,Nueva Chicago,Herbella,,,normal,RSSSF
-2000-01-0146,Nueva Chicago,Manrique,,,normal,RSSSF
-2000-01-0147,El Porvenir,Estanciero,,,normal,RSSSF
-2000-01-0147,Quilmes,Corti,,,normal,RSSSF
-2000-01-0148,Central Córdoba de Rosario,Santa Cruz,,,normal,RSSSF
-2000-01-0148,Central Córdoba de Rosario,Fórmica,,,normal,RSSSF
-2000-01-0148,San Miguel (Argentina),Correa,,,normal,RSSSF
-2000-01-0149,All Boys,Yáñez,,,penalti,RSSSF
-2000-01-0150,Banfield,Leeb,,,normal,RSSSF
-2000-01-0151,All Boys,Yáñez,,,penalti,RSSSF
-2000-01-0152,Central Córdoba de Rosario,Jeandet,,,normal,RSSSF
-2000-01-0154,Ferro Carril Oeste,Costas,,,normal,RSSSF
-2000-01-0154,Ferro Carril Oeste,Costas,,,normal,RSSSF
-2000-01-0154,Ferro Carril Oeste,Costas,,,normal,RSSSF
-2000-01-0155,Arsenal de Sarandí,Campodónico,,,penalti,RSSSF
-2000-01-0155,Banfield,Sánchez,,,normal,RSSSF
-2000-01-0155,Banfield,Sánchez,,,normal,RSSSF
-2000-01-0156,Quilmes,Parra,,,normal,RSSSF
-2000-01-0156,Quilmes,Bordi,,,normal,RSSSF
-2000-01-0156,Platense,Rodríguez,,,normal,RSSSF
-2000-01-0156,Platense,Leva,,,normal,RSSSF
-2000-01-0156,Platense,Maisterra,,,normal,RSSSF
-2000-01-0157,Juventud Antoniana,Velarde,,,normal,RSSSF
-2000-01-0158,San Martín de San Juan,Caballero,,,normal,RSSSF
-2000-01-0159,Gimnasia de Concepción del Uruguay,Iglesias,,,normal,RSSSF
-2000-01-0160,Racing de Córdoba,Becerra,,,normal,RSSSF
-2000-01-0161,Cipolletti,Homman,,,normal,RSSSF
-2000-01-0161,Cipolletti,Beltrán,,,contra,RSSSF
-2000-01-0162,Villa Mitre,Gerk,,,normal,RSSSF
-2000-01-0163,Godoy Cruz,Abaurre,,,normal,RSSSF
-2000-01-0163,Godoy Cruz,Cabrera,,,normal,RSSSF
-2000-01-0163,Godoy Cruz,Torresi,,,normal,RSSSF
-2000-01-0164,Instituto,Ríos,,,normal,RSSSF
-2000-01-0164,Instituto,W. Jiménez,,,normal,RSSSF
-2000-01-0164,Instituto,Maldonado,,,normal,RSSSF
-2000-01-0164,Instituto,Maldonado,,,normal,RSSSF
-2000-01-0165,Independiente Rivadavia,Canedo,,,penalti,RSSSF
-2000-01-0165,Independiente Rivadavia,Paratore,,,normal,RSSSF
-2000-01-0165,Independiente Rivadavia,Favre,,,normal,RSSSF
-2000-01-0167,Gimnasia de Jujuy,Cartes,,,normal,RSSSF
-2000-01-0167,Gimnasia de Jujuy,Cartes,,,normal,RSSSF
-2000-01-0167,Gimnasia de Jujuy,Czornomaz,,,normal,RSSSF
-2000-01-0168,San Martín de Mendoza,Videla,,,normal,RSSSF
-2000-01-0168,San Martín de Mendoza,Raggio,,,penalti,RSSSF
-2000-01-0169,San Martín de San Juan,Caballero,,,normal,RSSSF
-2000-01-0169,San Martín de San Juan,Díaz,,,normal,RSSSF
-2000-01-0170,Juventud Antoniana,Alfaro,,,normal,RSSSF
-2000-01-0170,Juventud Antoniana,Hernández,,,normal,RSSSF
-2000-01-0170,Juventud Antoniana,Hernández,,,normal,RSSSF
-2000-01-0170,Godoy Cruz,Oste,,,normal,RSSSF
-2000-01-0171,Olimpo,Del Cero,,,normal,RSSSF
-2000-01-0171,Atlético Rafaela,Cantoro,,,normal,RSSSF
-2000-01-0172,Gimnasia de Concepción del Uruguay,Leguizamón,,,normal,RSSSF
-2000-01-0172,Gimnasia de Concepción del Uruguay,Quiña,,,normal,RSSSF
-2000-01-0172,General Paz Juniors,Cuello,,,normal,RSSSF
-2000-01-0173,Atlético Rafaela,Rosales,,,normal,RSSSF
-2000-01-0173,Atlético Rafaela,García,,,normal,RSSSF
-2000-01-0174,Godoy Cruz,Nicotra,,,normal,RSSSF
-2000-01-0176,General Paz Juniors,Ríos,,,normal,RSSSF
-2000-01-0176,Racing de Córdoba,Becerra,,,normal,RSSSF
-2000-01-0176,Racing de Córdoba,L. Martínez,,,normal,RSSSF
-2000-01-0177,Atlético Tucumán,Ábalos,,,normal,RSSSF
-2000-01-0177,Atlético Tucumán,Ábalos,,,normal,RSSSF
-2000-01-0179,Gimnasia de Jujuy,Herrera,,,normal,RSSSF
-2000-01-0179,Gimnasia de Jujuy,Cartes,,,normal,RSSSF
-2000-01-0180,Villa Mitre,Gerk,,,normal,RSSSF
-2000-01-0180,Villa Mitre,Gerk,,,normal,RSSSF
-2000-01-0180,Villa Mitre,Gerk,,,normal,RSSSF
-2000-01-0181,Instituto,Maldonado,,,normal,RSSSF
-2000-01-0181,Instituto,Miranda,,,normal,RSSSF
-2000-01-0181,Cipolletti,Godoy,,,normal,RSSSF
-2000-01-0181,Cipolletti,Urbano,,,normal,RSSSF
-2000-01-0182,Independiente Rivadavia,Paratore,,,normal,RSSSF
-2000-01-0182,Almirante Brown de Arrecifes,Lescano,,,penalti,RSSSF
-2000-01-0182,Almirante Brown de Arrecifes,Guerra,,,normal,RSSSF
-2000-01-0183,San Martín de San Juan,Marini,,,normal,RSSSF
-2000-01-0183,Atlético Rafaela,Barrientos,,,normal,RSSSF
-2000-01-0184,Gimnasia de Jujuy,Testa,,,normal,RSSSF
-2000-01-0184,Gimnasia de Jujuy,Mencia,,,normal,RSSSF
-2000-01-0185,Atlético Tucumán,Sosa,,,normal,RSSSF
-2000-01-0185,Atlético Tucumán,Ibáñez,,,normal,RSSSF
-2000-01-0187,Gimnasia de Concepción del Uruguay,Colombo,,,normal,RSSSF
-2000-01-0187,Gimnasia de Concepción del Uruguay,Leguizamón,,,normal,RSSSF
-2000-01-0188,Juventud Antoniana,Silva,,,normal,RSSSF
-2000-01-0188,Juventud Antoniana,Silva,,,normal,RSSSF
-2000-01-0189,Almirante Brown de Arrecifes,Testa,,,contra,RSSSF
-2000-01-0189,Almirante Brown de Arrecifes,Castano,,,normal,RSSSF
-2000-01-0189,Almirante Brown de Arrecifes,Porcel,,,normal,RSSSF
-2000-01-0189,Almirante Brown de Arrecifes,Aranzadi,,,normal,RSSSF
-2000-01-0189,Gimnasia de Jujuy,Czornomaz,,,penalti,RSSSF
-2000-01-0189,Gimnasia de Jujuy,Czornomaz,,,normal,RSSSF
-2000-01-0190,Gimnasia de Concepción del Uruguay,Leguizamón,,,normal,RSSSF
-2000-01-0190,Gimnasia de Concepción del Uruguay,Iglesias,,,normal,RSSSF
-2000-01-0190,Gimnasia de Concepción del Uruguay,Grelak,,,penalti,RSSSF
-2000-01-0191,Godoy Cruz,Dillon,,,normal,RSSSF
-2000-01-0191,Godoy Cruz,Oste,,,normal,RSSSF
-2000-01-0191,Racing de Córdoba,Becerra,,,penalti,RSSSF
-2000-01-0193,General Paz Juniors,Ríos,,,normal,RSSSF
-2000-01-0193,Independiente Rivadavia,Ortiz,,,normal,RSSSF
-2000-01-0194,San Martín de Mendoza,Villalba,,,normal,RSSSF
-2000-01-0195,Cipolletti,Cella Ruggeri,,,normal,RSSSF
-2000-01-0195,Cipolletti,Urbano,,,normal,RSSSF
-2000-01-0196,Olimpo,Álvarez,,,normal,RSSSF
-2000-01-0196,Olimpo,Álvarez,,,normal,RSSSF
-2000-01-0196,Olimpo,Cuenca Saldíval,,,penalti,RSSSF
-2000-01-0196,San Martín de San Juan,Marini,,,normal,RSSSF
-2000-01-0197,Independiente Rivadavia,Centeno,,,normal,RSSSF
-2000-01-0197,Independiente Rivadavia,Saccone,,,normal,RSSSF
-2000-01-0197,Independiente Rivadavia,Del Bosco,,,normal,RSSSF
-2000-01-0198,Instituto,Antuña,,,normal,RSSSF
-2000-01-0198,Instituto,Antuña,,,normal,RSSSF
-2000-01-0198,Instituto,Maldonado,,,normal,RSSSF
-2000-01-0198,Almirante Brown de Arrecifes,Guerra,,,normal,RSSSF
-2000-01-0199,Gimnasia de Jujuy,Czornomaz,,,normal,RSSSF
-2000-01-0199,Gimnasia de Jujuy,Czornomaz,,,normal,RSSSF
-2000-01-0199,Gimnasia de Jujuy,Comelles,,,normal,RSSSF
-2000-01-0199,General Paz Juniors,Ríos,,,normal,RSSSF
-2000-01-0200,Villa Mitre,Gerk,,,normal,RSSSF
-2000-01-0200,Villa Mitre,Gerk,,,normal,RSSSF
-2000-01-0200,San Martín de Mendoza,Novarese,,,normal,RSSSF
-2000-01-0201,Atlético Tucumán,Beltrán,,,penalti,RSSSF
-2000-01-0201,Godoy Cruz,Martínez,,,normal,RSSSF
-2000-01-0202,Racing de Córdoba,Salas,,,normal,RSSSF
-2000-01-0202,Racing de Córdoba,Watson,,,normal,RSSSF
-2000-01-0203,Gimnasia de Concepción del Uruguay,Sena,,,normal,RSSSF
-2000-01-0203,Gimnasia de Concepción del Uruguay,Leguizamón,,,normal,RSSSF
-2000-01-0203,Olimpo,Álvarez,,,normal,RSSSF
-2000-01-0204,San Martín de San Juan,Lisi,,,normal,RSSSF
-2000-01-0205,Juventud Antoniana,Saavedra,,,normal,RSSSF
-2000-01-0205,Juventud Antoniana,Silva,,,normal,RSSSF
-2000-01-0206,Almirante Brown de Arrecifes,Lezcano,,,normal,RSSSF
-2000-01-0206,Villa Mitre,Pelanda,,,normal,RSSSF
-2000-01-0207,Atlético Rafaela,Del Bono,,,normal,RSSSF
-2000-01-0207,Atlético Tucumán,Saavedra,,,normal,RSSSF
-2000-01-0207,Atlético Tucumán,Barreto,,,normal,RSSSF
-2000-01-0208,Godoy Cruz,Abaurre,,,normal,RSSSF
-2000-01-0209,San Martín de Tucumán,Corbalán,,,normal,RSSSF
-2000-01-0209,San Martín de Tucumán,López Maradona,,,normal,RSSSF
-2000-01-0209,San Martín de Tucumán,López Maradona,,,normal,RSSSF
-2000-01-0211,Olimpo,Galarza,,,normal,RSSSF
-2000-01-0212,San Martín de Mendoza,Batalla,,,normal,RSSSF
-2000-01-0212,San Martín de Mendoza,Villalba,,,normal,RSSSF
-2000-01-0212,San Martín de Mendoza,Bermegui,,,normal,RSSSF
-2000-01-0212,San Martín de Mendoza,Bermegui,,,normal,RSSSF
-2000-01-0212,Cipolletti,Homman,,,normal,RSSSF
-2000-01-0213,Cipolletti,Parra,,,penalti,RSSSF
-2000-01-0213,Cipolletti,Urbano,,,normal,RSSSF
-2000-01-0213,Almirante Brown de Arrecifes,Castano,,,normal,RSSSF
-2000-01-0213,Almirante Brown de Arrecifes,Guerra,,,normal,RSSSF
-2000-01-0214,General Paz Juniors,Módica,,,normal,RSSSF
-2000-01-0214,General Paz Juniors,Colazo,,,normal,RSSSF
-2000-01-0215,Instituto,Amato,,,normal,RSSSF
-2000-01-0215,Instituto,D. Jiménez,,,normal,RSSSF
-2000-01-0215,San Martín de Tucumán,Comba,,,normal,RSSSF
-2000-01-0216,Godoy Cruz,Oste,,,normal,RSSSF
-2000-01-0217,Independiente Rivadavia,Saccone,,,normal,RSSSF
-2000-01-0217,Independiente Rivadavia,Del Bosco,,,normal,RSSSF
-2000-01-0218,Atlético Tucumán,Beltrán,,,penalti,RSSSF
-2000-01-0218,Olimpo,Spontón,,,normal,RSSSF
-2000-01-0219,Racing de Córdoba,Becerra,,,normal,RSSSF
-2000-01-0219,Racing de Córdoba,Watson,,,normal,RSSSF
-2000-01-0220,Gimnasia de Concepción del Uruguay,Colombo,,,normal,RSSSF
-2000-01-0220,Gimnasia de Concepción del Uruguay,Iglesias,,,normal,RSSSF
-2000-01-0220,Gimnasia de Concepción del Uruguay,Iglesias,,,normal,RSSSF
-2000-01-0220,San Martín de San Juan,Díaz,,,normal,RSSSF
-2000-01-0221,San Martín de San Juan,Godoy,,,normal,RSSSF
-2000-01-0222,Atlético Tucumán,Saavedra,,,normal,RSSSF
-2000-01-0222,Atlético Tucumán,Barreto,,,normal,RSSSF
-2000-01-0222,Atlético Tucumán,Ibáñez,,,normal,RSSSF
-2000-01-0223,Olimpo,M. Álvarez,,,normal,RSSSF
-2000-01-0223,Olimpo,M. Álvarez,,,normal,RSSSF
-2000-01-0226,San Martín de Tucumán,Comba,,,normal,RSSSF
-2000-01-0227,General Paz Juniors,Dertycia,,,normal,RSSSF
-2000-01-0227,Cipolletti,Godoy,,,normal,RSSSF
-2000-01-0229,Racing de Córdoba,Salas,,,normal,RSSSF
-2000-01-0229,Gimnasia de Concepción del Uruguay,Leguizamón,,,normal,RSSSF
-2000-01-0230,Instituto,Amato,,,normal,RSSSF
-2000-01-0230,Instituto,Maldonado,,,normal,RSSSF
-2000-01-0230,Atlético Rafaela,Castro,,,normal,RSSSF
-2000-01-0231,Atlético Tucumán,Colusso,,,normal,RSSSF
-2000-01-0231,Atlético Tucumán,Saavedra,,,normal,RSSSF
-2000-01-0231,San Martín de San Juan,Cativa,,,contra,RSSSF
-2000-01-0232,San Martín de Mendoza,Villalba,,,normal,RSSSF
-2000-01-0232,San Martín de Mendoza,Bermegui,,,normal,RSSSF
-2000-01-0232,General Paz Juniors,Reinoso,,,normal,RSSSF
-2000-01-0233,Cipolletti,Cela Ruggeri,,,normal,RSSSF
-2000-01-0233,San Martín de Tucumán,Katip,,,normal,RSSSF
-2000-01-0234,Villa Mitre,Zwenger,,,normal,RSSSF
-2000-01-0234,Villa Mitre,Ochoa,,,normal,RSSSF
-2000-01-0235,Gimnasia de Jujuy,Piro,,,normal,RSSSF
-2000-01-0235,Gimnasia de Jujuy,Coronel,,,normal,RSSSF
-2000-01-0235,Gimnasia de Jujuy,Czornomaz,,,normal,RSSSF
-2000-01-0236,Independiente Rivadavia,Saccone,,,normal,RSSSF
-2000-01-0236,Independiente Rivadavia,Saccone,,,normal,RSSSF
-2000-01-0236,Independiente Rivadavia,Paratore,,,normal,RSSSF
-2000-01-0236,Independiente Rivadavia,D. Fernández,,,normal,RSSSF
-2000-01-0237,Juventud Antoniana,Contreras,,,normal,RSSSF
-2000-01-0238,Olimpo,M. Álvarez,,,normal,RSSSF
-2000-01-0238,Instituto,Antuña,,,normal,RSSSF
-2000-01-0238,Instituto,Brusco,,,penalti,RSSSF
-2000-01-0239,Atlético Rafaela,C. Torres,,,normal,RSSSF
-2000-01-0239,Atlético Rafaela,C. Torres,,,normal,RSSSF
-2000-01-0239,Atlético Rafaela,Cantoro,,,normal,RSSSF
-2000-01-0239,Villa Mitre,Ruiz Díaz,,,contra,RSSSF
-2000-01-0240,San Martín de Tucumán,Comba,,,penalti,RSSSF
-2000-01-0240,San Martín de Mendoza,Villalba,,,normal,RSSSF
-2000-01-0240,San Martín de Mendoza,Martínez,,,normal,RSSSF
-2000-01-0241,San Martín de San Juan,Marini,,,normal,RSSSF
-2000-01-0242,Godoy Cruz,Oste,,,penalti,RSSSF
-2000-01-0242,Godoy Cruz,Abaurre,,,normal,RSSSF
-2000-01-0242,Cipolletti,Godoy,,,normal,RSSSF
-2000-01-0243,General Paz Juniors,Calabrese,,,normal,RSSSF
-2000-01-0243,Almirante Brown de Arrecifes,Osella,,,normal,RSSSF
-2000-01-0243,Almirante Brown de Arrecifes,Guerra,,,normal,RSSSF
-2000-01-0244,Gimnasia de Concepción del Uruguay,Iglesias,,,normal,RSSSF
-2000-01-0245,Atlético Tucumán,Barreto,,,normal,RSSSF
-2000-01-0245,Racing de Córdoba,Capdevilla,,,normal,RSSSF
-2000-01-0246,Instituto,Jiménez,,,penalti,RSSSF
-2000-01-0246,Instituto,Jiménez,,,normal,RSSSF
-2000-01-0246,Instituto,Antuña,,,normal,RSSSF
-2000-01-0246,Instituto,Amato,,,normal,RSSSF
-2000-01-0246,Instituto,Felicia,,,normal,RSSSF
-2000-01-0246,Instituto,Ríos,,,normal,RSSSF
-2000-01-0246,Juventud Antoniana,Silva,,,normal,RSSSF
-2000-01-0247,Independiente Rivadavia,Del Bosco,,,normal,RSSSF
-2000-01-0247,Gimnasia de Concepción del Uruguay,Noir,,,normal,RSSSF
-2000-01-0248,Almirante Brown de Arrecifes,Guerra,,,normal,RSSSF
-2000-01-0248,Almirante Brown de Arrecifes,Lezcano,,,penalti,RSSSF
-2000-01-0249,Atlético Rafaela,Torres,,,normal,RSSSF
-2000-01-0249,Atlético Rafaela,Del Bono,,,normal,RSSSF
-2000-01-0251,San Martín de Mendoza,Panela,,,normal,RSSSF
-2000-01-0251,San Martín de Mendoza,Bermegui,,,normal,RSSSF
-2000-01-0251,San Martín de Mendoza,Bermegui,,,normal,RSSSF
-2000-01-0251,San Martín de Mendoza,De María,,,normal,RSSSF
-2000-01-0251,Godoy Cruz,Martínez,,,normal,RSSSF
-2000-01-0252,Villa Mitre,del Cero,,,normal,RSSSF
-2000-01-0253,Racing de Córdoba,Capdevilla,,,normal,RSSSF
-2000-01-0253,Racing de Córdoba,Álvarez,,,normal,RSSSF
-2000-01-0253,Independiente Rivadavia,Favre,,,normal,RSSSF
-2000-01-0254,Gimnasia de Jujuy,Biasotto,,,normal,RSSSF
-2000-01-0255,Instituto,Amato,,,normal,RSSSF
-2000-01-0256,Juventud Antoniana,Alfaro,,,normal,RSSSF
-2000-01-0257,Olimpo,Pais,,,normal,RSSSF
-2000-01-0257,Olimpo,Álvarez,,,normal,RSSSF
-2000-01-0258,Atlético Rafaela,Cantoro,,,normal,RSSSF
-2000-01-0258,San Martín de Mendoza,Novarese,,,normal,RSSSF
-2000-01-0259,Godoy Cruz,Abaurre,,,normal,RSSSF
-2000-01-0259,Godoy Cruz,Oldrá,,,normal,RSSSF
-2000-01-0259,Godoy Cruz,Osela,,,contra,RSSSF
-2000-01-0259,Almirante Brown de Arrecifes,Guerra,,,normal,RSSSF
-2000-01-0260,San Martín de Tucumán,Comba,,,penalti,RSSSF
-2000-01-0260,San Martín de Tucumán,Comba,,,normal,RSSSF
-2000-01-0260,San Martín de Tucumán,Ruiz,,,normal,RSSSF
-2000-01-0260,General Paz Juniors,Calabrese,,,normal,RSSSF
-2000-01-0261,General Paz Juniors,Bozzoletti,,,normal,RSSSF
-2000-01-0262,Almirante Brown de Arrecifes,Guerra,,,normal,RSSSF
-2000-01-0262,Almirante Brown de Arrecifes,Guerra,,,normal,RSSSF
-2000-01-0263,San Martín de Mendoza,Bermegui,,,normal,RSSSF
-2000-01-0264,Juventud Antoniana,Silva,,,normal,RSSSF
-2000-01-0265,Villa Mitre,Ochoa,,,normal,RSSSF
-2000-01-0265,Villa Mitre,Severini,,,normal,RSSSF
-2000-01-0266,Instituto,Sánchez,,,normal,RSSSF
-2000-01-0266,Instituto,Sánchez,,,normal,RSSSF
-2000-01-0266,Instituto,D. Jiménez,,,penalti,RSSSF
-2000-01-0266,Instituto,D. Jiménez,,,normal,RSSSF
-2000-01-0267,Gimnasia de Jujuy,Coronel,,,normal,RSSSF
-2000-01-0267,Racing de Córdoba,Bértola,,,normal,RSSSF
-2000-01-0268,Independiente Rivadavia,Favre,,,normal,RSSSF
-2000-01-0268,Independiente Rivadavia,Paratore,,,normal,RSSSF
-2000-01-0268,Independiente Rivadavia,Del Bosco,,,normal,RSSSF
-2000-01-0268,Independiente Rivadavia,Álvarez,,,normal,RSSSF
-2000-01-0269,San Martín de Tucumán,Pereyra,,,normal,RSSSF
-2000-01-0270,Gimnasia de Jujuy,Czornomaz,,,normal,RSSSF
-2000-01-0270,Gimnasia de Jujuy,Coronel,,,normal,RSSSF
-2000-01-0272,Instituto,Amato,,,normal,RSSSF
-2000-01-0272,Instituto,Ríos,,,normal,RSSSF
-2000-01-0274,Villa Mitre,Coronel,,,normal,RSSSF
-2000-01-0276,Olimpo,Cabrera,,,normal,RSSSF
-2000-01-0276,Almirante Brown de Arrecifes,Guerra,,,normal,RSSSF
-2000-01-0276,Almirante Brown de Arrecifes,Castano,,,normal,RSSSF
-2000-01-0277,Almirante Brown de Arrecifes,Orellano,,,normal,RSSSF
-2000-01-0277,Juventud Antoniana,Iturrieta,,,normal,RSSSF
-2000-01-0278,Atlético Rafaela,Torres,,,normal,RSSSF
-2000-01-0279,General Paz Juniors,Ramos,,,contra,RSSSF
-2000-01-0279,General Paz Juniors,Ríos,,,normal,RSSSF
-2000-01-0279,General Paz Juniors,Brandán,,,normal,RSSSF
-2000-01-0279,Olimpo,Pais,,,normal,RSSSF
-2000-01-0280,San Martín de Mendoza,Demaría,,,normal,RSSSF
-2000-01-0281,Cipolletti,Homann,,,normal,RSSSF
-2000-01-0281,Gimnasia de Concepción del Uruguay,Quiña,,,normal,RSSSF
-2000-01-0282,Villa Mitre,Del Cero,,,normal,RSSSF
-2000-01-0282,Villa Mitre,Landeiro,,,normal,RSSSF
-2000-01-0282,Villa Mitre,Zwenger,,,normal,RSSSF
-2000-01-0282,Villa Mitre,Luppino,,,normal,RSSSF
-2000-01-0282,Villa Mitre,Larroque,,,penalti,RSSSF
-2000-01-0282,Racing de Córdoba,Becerra,,,penalti,RSSSF
-2000-01-0283,Instituto,Amato,,,normal,RSSSF
-2000-01-0283,Instituto,Moyano,,,normal,RSSSF
-2000-01-0284,Gimnasia de Jujuy,Comelles,,,normal,RSSSF
-2000-01-0285,Gimnasia de Concepción del Uruguay,Leguizamón,,,normal,RSSSF
-2000-01-0286,Atlético Tucumán,Ibáñez,,,normal,RSSSF
-2000-01-0286,Atlético Tucumán,Coronel,,,contra,RSSSF
-2000-01-0286,Atlético Tucumán,Ábalos,,,normal,RSSSF
-2000-01-0286,Villa Mitre,Zwenger,,,normal,RSSSF
-2000-01-0287,Racing de Córdoba,Becerra,,,normal,RSSSF
-2000-01-0287,Racing de Córdoba,Becerra,,,normal,RSSSF
-2000-01-0287,Racing de Córdoba,Capdevilla,,,normal,RSSSF
-2000-01-0287,Cipolletti,Homann,,,normal,RSSSF
-2000-01-0288,San Martín de San Juan,Marini,,,normal,RSSSF
-2000-01-0288,Almirante Brown de Arrecifes,Guerra,,,normal,RSSSF
-2000-01-0290,Olimpo,Rodríguez,,,normal,RSSSF
-2000-01-0290,Olimpo,Álvarez,,,normal,RSSSF
-2000-01-0290,San Martín de Tucumán,Katip,,,normal,RSSSF
-2000-01-0290,San Martín de Tucumán,Mércuri,,,normal,RSSSF
-2000-01-0291,Independiente Rivadavia,Saccone,,,normal,RSSSF
-2000-01-0291,Instituto,Amato,,,normal,RSSSF
-2000-01-0291,Instituto,Amato,,,normal,RSSSF
-2000-01-0291,Instituto,D. Jiménez,,,normal,RSSSF
-2000-01-0292,Atlético Rafaela,Del Bono,,,normal,RSSSF
-2000-01-0292,Atlético Rafaela,Rosín,,,normal,RSSSF
-2000-01-0292,Atlético Rafaela,Romero,,,penalti,RSSSF
-2000-01-0292,Godoy Cruz,Dillon,,,normal,RSSSF
-2000-01-0292,Godoy Cruz,Dillon,,,normal,RSSSF
-2000-01-0293,Olimpo,Del Orte,,,normal,RSSSF
-2000-01-0293,Olimpo,Cuenca Zaldívar,,,normal,RSSSF
-2000-01-0293,Olimpo,Pais,,,normal,RSSSF
-2000-01-0293,Godoy Cruz,Abaurre,,,normal,RSSSF
-2000-01-0293,Godoy Cruz,Dillon,,,penalti,RSSSF
-2000-01-0294,Juventud Antoniana,Ramasco,,,normal,RSSSF
-2000-01-0294,Juventud Antoniana,Berardi,,,normal,RSSSF
-2000-01-0294,San Martín de Tucumán,Ruiz,,,normal,RSSSF
-2000-01-0295,San Martín de San Juan,Marini,,,normal,RSSSF
-2000-01-0295,San Martín de San Juan,Molina,,,normal,RSSSF
-2000-01-0295,General Paz Juniors,Galarza,,,normal,RSSSF
-2000-01-0295,General Paz Juniors,Reinoso,,,normal,RSSSF
-2000-01-0296,Gimnasia de Concepción del Uruguay,Vendakis,,,normal,RSSSF
-2000-01-0296,Gimnasia de Concepción del Uruguay,Leguizamón,,,normal,RSSSF
-2000-01-0296,Gimnasia de Concepción del Uruguay,Montalbetti,,,normal,RSSSF
-2000-01-0296,Gimnasia de Concepción del Uruguay,Colombo,,,normal,RSSSF
-2000-01-0296,Almirante Brown de Arrecifes,Guerra,,,normal,RSSSF
-2000-01-0297,Racing de Córdoba,Juárez,,,normal,RSSSF
-2000-01-0297,Racing de Córdoba,Juárez,,,normal,RSSSF
-2000-01-0297,Racing de Córdoba,Bértola,,,normal,RSSSF
-2000-01-0297,Racing de Córdoba,Salas,,,normal,RSSSF
-2000-01-0297,San Martín de Mendoza,Fernández,,,normal,RSSSF
-2000-01-0297,San Martín de Mendoza,Velásquez,,,normal,RSSSF
-2000-01-0298,Atlético Tucumán,Rami,,,normal,RSSSF
-2000-01-0298,Atlético Tucumán,Colusso,,,normal,RSSSF
-2000-01-0299,Independiente Rivadavia,Favre,,,normal,RSSSF
-2000-01-0301,Atlético Rafaela,Bonnet,,,normal,RSSSF
-2000-01-0301,Atlético Rafaela,Torres,,,normal,RSSSF
-2000-01-0301,Olimpo,M. Álvarez,,,penalti,RSSSF
-2000-01-0302,Godoy Cruz,Abaurre,,,normal,RSSSF
-2000-01-0302,Godoy Cruz,Oldrá,,,normal,RSSSF
-2000-01-0302,Juventud Antoniana,Saavedra,,,normal,RSSSF
-2000-01-0303,Cipolletti,Parra,,,penalti,RSSSF
-2000-01-0303,Independiente Rivadavia,Favre,,,penalti,RSSSF
-2000-01-0305,Atlético Tucumán,Molina,,,normal,RSSSF
-2000-01-0308,San Martín de San Juan,Laciar,,,normal,RSSSF
-2000-01-0309,Villa Mitre,Larroque,,,penalti,RSSSF
-2000-01-0310,Instituto,D. Jiménez,,,normal,RSSSF
-2000-01-0310,Instituto,D. Jiménez,,,normal,RSSSF
-2000-01-0310,Instituto,Amato,,,normal,RSSSF
-2000-01-0310,Instituto,Amato,,,normal,RSSSF
-2000-01-0310,Instituto,Antuña,,,normal,RSSSF
-2000-01-0310,Instituto,Antuña,,,normal,RSSSF
-2000-01-0310,Instituto,W. Jiménez,,,normal,RSSSF
-2000-01-0311,Atlético Tucumán,Cativa,,,normal,RSSSF
-2000-01-0311,Almirante Brown de Arrecifes,Guerra,,,normal,RSSSF
-2000-01-0311,Almirante Brown de Arrecifes,Colusso,,,normal,RSSSF
-2000-01-0311,Almirante Brown de Arrecifes,Lovera,,,normal,RSSSF
-2000-01-0312,Independiente Rivadavia,Favre,,,penalti,RSSSF
-2000-01-0312,Independiente Rivadavia,Del Bosco,,,normal,RSSSF
-2000-01-0312,San Martín de Mendoza,Batalla,,,normal,RSSSF
-2000-01-0312,San Martín de Mendoza,Bermegui,,,normal,RSSSF
-2000-01-0313,Gimnasia de Concepción del Uruguay,Leguizamón,,,normal,RSSSF
-2000-01-0313,Gimnasia de Concepción del Uruguay,Bernal,,,normal,RSSSF
-2000-01-0315,San Martín de San Juan,Caballero,,,normal,RSSSF
-2000-01-0315,San Martín de San Juan,Laciar,,,normal,RSSSF
-2000-01-0316,Racing de Córdoba,Capdevilla,,,normal,RSSSF
-2000-01-0316,Racing de Córdoba,Watson,,,normal,RSSSF
-2000-01-0317,Gimnasia de Jujuy,Czornomaz,,,normal,RSSSF
-2000-01-0317,Gimnasia de Jujuy,Czornomaz,,,normal,RSSSF
-2000-01-0317,Gimnasia de Jujuy,Sartori,,,normal,RSSSF
-2000-01-0317,Gimnasia de Jujuy,A. González,,,normal,RSSSF
-2000-01-0318,Godoy Cruz,Dillon,,,penalti,RSSSF
-2000-01-0318,Godoy Cruz,Dobrik,,,normal,RSSSF
-2000-01-0318,Gimnasia de Concepción del Uruguay,Iglesias,,,normal,RSSSF
-2000-01-0318,Gimnasia de Concepción del Uruguay,Grelak,,,penalti,RSSSF
-2000-01-0319,Olimpo,Delorte,,,normal,RSSSF
-2000-01-0319,Olimpo,Gil,,,normal,RSSSF
-2000-01-0319,Olimpo,Gilardi,,,normal,RSSSF
-2000-01-0319,Juventud Antoniana,Velarde,,,normal,RSSSF
-2000-01-0319,Juventud Antoniana,Albornoz,,,normal,RSSSF
-2000-01-0320,San Martín de Mendoza,Valdivieso,,,normal,RSSSF
-2000-01-0320,San Martín de Mendoza,Valdivieso,,,normal,RSSSF
-2000-01-0320,San Martín de Mendoza,Raggio,,,normal,RSSSF
-2000-01-0320,Gimnasia de Jujuy,Coronel,,,normal,RSSSF
-2000-01-0320,Gimnasia de Jujuy,Czornomaz,,,normal,RSSSF
-2000-01-0321,General Paz Juniors,Dertycia,,,normal,RSSSF
-2000-01-0321,Atlético Tucumán,Rami,,,normal,RSSSF
-2000-01-0321,Atlético Tucumán,Ábalos,,,normal,RSSSF
-2000-01-0321,Atlético Tucumán,Ábalos,,,normal,RSSSF
-2000-01-0322,San Martín de Tucumán,Pereyra,,,normal,RSSSF
-2000-01-0322,San Martín de Tucumán,Chacana,,,normal,RSSSF
-2000-01-0322,San Martín de Tucumán,Chacana,,,normal,RSSSF
-2000-01-0322,San Martín de Tucumán,Ruiz,,,normal,RSSSF
-2000-01-0322,San Martín de Tucumán,J. Pérez,,,normal,RSSSF
-2000-01-0323,Instituto,D. Jiménez,,,normal,RSSSF
-2000-01-0323,Instituto,D. Jiménez,,,normal,RSSSF
-2000-01-0323,Instituto,Antuña,,,normal,RSSSF
-2000-01-0323,Instituto,Maldonado,,,normal,RSSSF
-2000-01-0324,Almirante Brown de Arrecifes,Guerra,,,normal,RSSSF
-2000-01-0324,Almirante Brown de Arrecifes,Guerra,,,normal,RSSSF
-2000-01-0324,Almirante Brown de Arrecifes,Guerra,,,normal,RSSSF
-2000-01-0324,Independiente Rivadavia,Aranzadi,,,contra,RSSSF
-2000-01-0325,Atlético Rafaela,Romero,,,penalti,RSSSF
-2000-01-0325,Atlético Rafaela,Torres,,,normal,RSSSF
-2000-01-0325,San Martín de San Juan,Artés,,,normal,RSSSF
-2000-01-0325,San Martín de San Juan,Caballero,,,normal,RSSSF
-2000-01-0325,San Martín de San Juan,Gómez,,,normal,RSSSF
-2000-01-0325,San Martín de San Juan,Marini,,,normal,RSSSF
+2000-01-0115,All Boys,Virardi,,,normal,RSSSF
+2000-01-0115,All Boys,Diz,,,normal,RSSSF
+2000-01-0115,All Boys,Pizzela,,,normal,RSSSF
+2000-01-0115,El Porvenir,Amadei,,,normal,RSSSF
+2000-01-0115,El Porvenir,Amadei,,,normal,RSSSF
+2000-01-0115,El Porvenir,Aróstegui,,,normal,RSSSF
+2000-01-0116,Defensa y Justicia,Sánchez,,,normal,RSSSF
+2000-01-0116,Estudiantes de Buenos Aires,Rossi,,,normal,RSSSF
+2000-01-0117,San Miguel (Argentina),Giménez,,,normal,RSSSF
+2000-01-0117,San Miguel (Argentina),Giménez,,,normal,RSSSF
+2000-01-0118,Tigre,Frangipane,,,normal,RSSSF
+2000-01-0118,Nueva Chicago,C. Gómez,,,normal,RSSSF
+2000-01-0119,Arsenal de Sarandí,Mannara,,,normal,RSSSF
+2000-01-0119,Arsenal de Sarandí,Esmerado,,,normal,RSSSF
+2000-01-0119,Quilmes,Alayes,,,normal,RSSSF
+2000-01-0120,Platense,Rodríguez,,,normal,RSSSF
+2000-01-0120,Platense,Formidábile,,,normal,RSSSF
+2000-01-0122,Defensa y Justicia,Rodríguez,,,normal,RSSSF
+2000-01-0123,Estudiantes de Buenos Aires,González,,,normal,RSSSF
+2000-01-0123,San Miguel (Argentina),Rodas,,,normal,RSSSF
+2000-01-0124,Banfield,Leeb,,,normal,RSSSF
+2000-01-0124,Banfield,González,,,normal,RSSSF
+2000-01-0124,Banfield,Forestello,,,normal,RSSSF
+2000-01-0124,Central Córdoba de Rosario,Aira,,,penalti,RSSSF
+2000-01-0125,Nueva Chicago,Martens,,,normal,RSSSF
+2000-01-0125,Nueva Chicago,C. Gómez,,,normal,RSSSF
+2000-01-0125,Arsenal de Sarandí,González,,,normal,RSSSF
+2000-01-0125,Arsenal de Sarandí,Morales,,,normal,RSSSF
+2000-01-0125,Arsenal de Sarandí,Campodónico,,,normal,RSSSF
+2000-01-0127,All Boys,Yáñez,,,penalti,RSSSF
+2000-01-0128,Banfield,Sánchez,,,normal,RSSSF
+2000-01-0128,Banfield,Sánchez,,,normal,RSSSF
+2000-01-0128,Banfield,Leeb,,,normal,RSSSF
+2000-01-0128,Banfield,Leeb,,,normal,RSSSF
+2000-01-0129,Defensa y Justicia,Cuartas,,,normal,RSSSF
+2000-01-0129,Defensa y Justicia,Sánchez,,,normal,RSSSF
+2000-01-0129,Platense,Hirsig,,,normal,RSSSF
+2000-01-0130,San Miguel (Argentina),Correa,,,normal,RSSSF
+2000-01-0130,El Porvenir,Lago Estalote,,,normal,RSSSF
+2000-01-0131,Arsenal de Sarandí,Campodónico,,,normal,RSSSF
+2000-01-0131,Arsenal de Sarandí,P. González,,,normal,RSSSF
+2000-01-0131,Arsenal de Sarandí,Palavecino,,,normal,RSSSF
+2000-01-0131,Arsenal de Sarandí,R. Mannara,,,normal,RSSSF
+2000-01-0131,Ferro Carril Oeste,Velázquez,,,normal,RSSSF
+2000-01-0132,Quilmes,Bordi,,,normal,RSSSF
+2000-01-0132,Quilmes,Bordi,,,normal,RSSSF
+2000-01-0132,Quilmes,Rodríguez,,,normal,RSSSF
+2000-01-0132,Nueva Chicago,O. Gómez,,,penalti,RSSSF
+2000-01-0133,Tigre,Barclay,,,normal,RSSSF
+2000-01-0133,Estudiantes de Buenos Aires,Agostena,,,normal,RSSSF
+2000-01-0134,Central Córdoba de Rosario,Jeandet,,,normal,RSSSF
+2000-01-0134,All Boys,Yáñez,,,normal,RSSSF
+2000-01-0135,Estudiantes de Buenos Aires,Goroso,,,normal,RSSSF
+2000-01-0135,Estudiantes de Buenos Aires,Goroso,,,normal,RSSSF
+2000-01-0135,Estudiantes de Buenos Aires,Goroso,,,normal,RSSSF
+2000-01-0135,Estudiantes de Buenos Aires,Garay,,,normal,RSSSF
+2000-01-0135,Arsenal de Sarandí,Marangoni,,,normal,RSSSF
+2000-01-0135,Arsenal de Sarandí,Campodónico,,,penalti,RSSSF
+2000-01-0136,Tigre,Ávila,,,normal,RSSSF
+2000-01-0137,Platense,Santo,,,normal,RSSSF
+2000-01-0137,Platense,Leva,,,penalti,RSSSF
+2000-01-0137,Platense,Verón,,,penalti,RSSSF
+2000-01-0137,San Miguel (Argentina),Delfino,,,normal,RSSSF
+2000-01-0137,San Miguel (Argentina),Rodas,,,normal,RSSSF
+2000-01-0137,San Miguel (Argentina),Zaragoza,,,normal,RSSSF
+2000-01-0138,Banfield,Leeb,,,normal,RSSSF
+2000-01-0138,Defensa y Justicia,Cuartas,,,normal,RSSSF
+2000-01-0139,Ferro Carril Oeste,Costas,,,normal,RSSSF
+2000-01-0139,Quilmes,Clementz,,,normal,RSSSF
+2000-01-0139,Quilmes,Sá,,,normal,RSSSF
+2000-01-0140,Defensa y Justicia,Género,,,normal,RSSSF
+2000-01-0140,Central Córdoba de Rosario,Celebroni,,,normal,RSSSF
+2000-01-0140,Central Córdoba de Rosario,Pochettino,,,normal,RSSSF
+2000-01-0141,San Miguel (Argentina),F. Fernández,,,normal,RSSSF
+2000-01-0141,San Miguel (Argentina),F. Fernández,,,normal,RSSSF
+2000-01-0141,Banfield,Rodas,,,contra,RSSSF
+2000-01-0141,Banfield,Del Río,,,normal,RSSSF
+2000-01-0141,Banfield,Del Río,,,normal,RSSSF
+2000-01-0141,Banfield,Leeb,,,normal,RSSSF
+2000-01-0141,Banfield,Leeb,,,normal,RSSSF
+2000-01-0142,Tigre,Frangipane,,,penalti,RSSSF
+2000-01-0142,Platense,F. Rodríguez,,,normal,RSSSF
+2000-01-0144,Quilmes,Pagés,,,normal,RSSSF
+2000-01-0144,Quilmes,Pagés,,,normal,RSSSF
+2000-01-0144,Quilmes,A. Rodríguez,,,normal,RSSSF
+2000-01-0144,Quilmes,A. Rodríguez,,,normal,RSSSF
+2000-01-0144,Quilmes,Giampietri,,,normal,RSSSF
+2000-01-0145,Nueva Chicago,Martens,,,normal,RSSSF
+2000-01-0145,Nueva Chicago,Jesús,,,normal,RSSSF
+2000-01-0145,Nueva Chicago,Manrique,,,normal,RSSSF
+2000-01-0146,Platense,Verón,,,penalti,RSSSF
+2000-01-0146,Arsenal de Sarandí,Esmerado,,,normal,RSSSF
+2000-01-0146,Arsenal de Sarandí,Morales,,,normal,RSSSF
+2000-01-0147,Estudiantes de Buenos Aires,Meske,,,normal,RSSSF
+2000-01-0147,Estudiantes de Buenos Aires,Nicastro,,,normal,RSSSF
+2000-01-0147,Nueva Chicago,Herbella,,,normal,RSSSF
+2000-01-0147,Nueva Chicago,Manrique,,,normal,RSSSF
+2000-01-0148,El Porvenir,Estanciero,,,normal,RSSSF
+2000-01-0148,Quilmes,Corti,,,normal,RSSSF
+2000-01-0149,Central Córdoba de Rosario,Santa Cruz,,,normal,RSSSF
+2000-01-0149,Central Córdoba de Rosario,Fórmica,,,normal,RSSSF
+2000-01-0149,San Miguel (Argentina),Correa,,,normal,RSSSF
+2000-01-0150,All Boys,Yáñez,,,penalti,RSSSF
+2000-01-0151,Banfield,Leeb,,,normal,RSSSF
+2000-01-0152,All Boys,Yáñez,,,penalti,RSSSF
+2000-01-0153,Central Córdoba de Rosario,Jeandet,,,normal,RSSSF
+2000-01-0155,Ferro Carril Oeste,Costas,,,normal,RSSSF
+2000-01-0155,Ferro Carril Oeste,Costas,,,normal,RSSSF
+2000-01-0155,Ferro Carril Oeste,Costas,,,normal,RSSSF
+2000-01-0156,Arsenal de Sarandí,Campodónico,,,penalti,RSSSF
+2000-01-0156,Banfield,Sánchez,,,normal,RSSSF
+2000-01-0156,Banfield,Sánchez,,,normal,RSSSF
+2000-01-0157,Quilmes,Parra,,,normal,RSSSF
+2000-01-0157,Quilmes,Bordi,,,normal,RSSSF
+2000-01-0157,Platense,Rodríguez,,,normal,RSSSF
+2000-01-0157,Platense,Leva,,,normal,RSSSF
+2000-01-0157,Platense,Maisterra,,,normal,RSSSF
+2000-01-0158,Juventud Antoniana,Velarde,,,normal,RSSSF
+2000-01-0159,San Martín de San Juan,Caballero,,,normal,RSSSF
+2000-01-0160,Gimnasia de Concepción del Uruguay,Iglesias,,,normal,RSSSF
+2000-01-0161,Racing de Córdoba,Becerra,,,normal,RSSSF
+2000-01-0162,Cipolletti,Homman,,,normal,RSSSF
+2000-01-0162,Cipolletti,Beltrán,,,contra,RSSSF
+2000-01-0163,Villa Mitre,Gerk,,,normal,RSSSF
+2000-01-0164,Godoy Cruz,Abaurre,,,normal,RSSSF
+2000-01-0164,Godoy Cruz,Cabrera,,,normal,RSSSF
+2000-01-0164,Godoy Cruz,Torresi,,,normal,RSSSF
+2000-01-0165,Instituto,Ríos,,,normal,RSSSF
+2000-01-0165,Instituto,W. Jiménez,,,normal,RSSSF
+2000-01-0165,Instituto,Maldonado,,,normal,RSSSF
+2000-01-0165,Instituto,Maldonado,,,normal,RSSSF
+2000-01-0166,Independiente Rivadavia,Canedo,,,penalti,RSSSF
+2000-01-0166,Independiente Rivadavia,Paratore,,,normal,RSSSF
+2000-01-0166,Independiente Rivadavia,Favre,,,normal,RSSSF
+2000-01-0168,Gimnasia de Jujuy,Cartes,,,normal,RSSSF
+2000-01-0168,Gimnasia de Jujuy,Cartes,,,normal,RSSSF
+2000-01-0168,Gimnasia de Jujuy,Czornomaz,,,normal,RSSSF
+2000-01-0169,San Martín de Mendoza,Videla,,,normal,RSSSF
+2000-01-0169,San Martín de Mendoza,Raggio,,,penalti,RSSSF
+2000-01-0170,San Martín de San Juan,Caballero,,,normal,RSSSF
+2000-01-0170,San Martín de San Juan,Díaz,,,normal,RSSSF
+2000-01-0171,Juventud Antoniana,Alfaro,,,normal,RSSSF
+2000-01-0171,Juventud Antoniana,Hernández,,,normal,RSSSF
+2000-01-0171,Juventud Antoniana,Hernández,,,normal,RSSSF
+2000-01-0171,Godoy Cruz,Oste,,,normal,RSSSF
+2000-01-0172,Olimpo,Del Cero,,,normal,RSSSF
+2000-01-0172,Atlético Rafaela,Cantoro,,,normal,RSSSF
+2000-01-0173,Gimnasia de Concepción del Uruguay,Leguizamón,,,normal,RSSSF
+2000-01-0173,Gimnasia de Concepción del Uruguay,Quiña,,,normal,RSSSF
+2000-01-0173,General Paz Juniors,Cuello,,,normal,RSSSF
+2000-01-0174,Atlético Rafaela,Rosales,,,normal,RSSSF
+2000-01-0174,Atlético Rafaela,García,,,normal,RSSSF
+2000-01-0175,Godoy Cruz,Nicotra,,,normal,RSSSF
+2000-01-0177,General Paz Juniors,Ríos,,,normal,RSSSF
+2000-01-0177,Racing de Córdoba,Becerra,,,normal,RSSSF
+2000-01-0177,Racing de Córdoba,L. Martínez,,,normal,RSSSF
+2000-01-0178,Atlético Tucumán,Ábalos,,,normal,RSSSF
+2000-01-0178,Atlético Tucumán,Ábalos,,,normal,RSSSF
+2000-01-0180,Gimnasia de Jujuy,Herrera,,,normal,RSSSF
+2000-01-0180,Gimnasia de Jujuy,Cartes,,,normal,RSSSF
+2000-01-0181,Villa Mitre,Gerk,,,normal,RSSSF
+2000-01-0181,Villa Mitre,Gerk,,,normal,RSSSF
+2000-01-0181,Villa Mitre,Gerk,,,normal,RSSSF
+2000-01-0182,Instituto,Maldonado,,,normal,RSSSF
+2000-01-0182,Instituto,Miranda,,,normal,RSSSF
+2000-01-0182,Cipolletti,Godoy,,,normal,RSSSF
+2000-01-0182,Cipolletti,Urbano,,,normal,RSSSF
+2000-01-0183,Independiente Rivadavia,Paratore,,,normal,RSSSF
+2000-01-0183,Almirante Brown de Arrecifes,Lescano,,,penalti,RSSSF
+2000-01-0183,Almirante Brown de Arrecifes,Guerra,,,normal,RSSSF
+2000-01-0184,San Martín de San Juan,Marini,,,normal,RSSSF
+2000-01-0184,Atlético Rafaela,Barrientos,,,normal,RSSSF
+2000-01-0185,Gimnasia de Jujuy,Testa,,,normal,RSSSF
+2000-01-0185,Gimnasia de Jujuy,Mencia,,,normal,RSSSF
+2000-01-0186,Atlético Tucumán,Sosa,,,normal,RSSSF
+2000-01-0186,Atlético Tucumán,Ibáñez,,,normal,RSSSF
+2000-01-0188,Gimnasia de Concepción del Uruguay,Colombo,,,normal,RSSSF
+2000-01-0188,Gimnasia de Concepción del Uruguay,Leguizamón,,,normal,RSSSF
+2000-01-0189,Juventud Antoniana,Silva,,,normal,RSSSF
+2000-01-0189,Juventud Antoniana,Silva,,,normal,RSSSF
+2000-01-0190,Almirante Brown de Arrecifes,Testa,,,contra,RSSSF
+2000-01-0190,Almirante Brown de Arrecifes,Castano,,,normal,RSSSF
+2000-01-0190,Almirante Brown de Arrecifes,Porcel,,,normal,RSSSF
+2000-01-0190,Almirante Brown de Arrecifes,Aranzadi,,,normal,RSSSF
+2000-01-0190,Gimnasia de Jujuy,Czornomaz,,,penalti,RSSSF
+2000-01-0190,Gimnasia de Jujuy,Czornomaz,,,normal,RSSSF
+2000-01-0191,Gimnasia de Concepción del Uruguay,Leguizamón,,,normal,RSSSF
+2000-01-0191,Gimnasia de Concepción del Uruguay,Iglesias,,,normal,RSSSF
+2000-01-0191,Gimnasia de Concepción del Uruguay,Grelak,,,penalti,RSSSF
+2000-01-0192,Godoy Cruz,Dillon,,,normal,RSSSF
+2000-01-0192,Godoy Cruz,Oste,,,normal,RSSSF
+2000-01-0192,Racing de Córdoba,Becerra,,,penalti,RSSSF
+2000-01-0194,General Paz Juniors,Ríos,,,normal,RSSSF
+2000-01-0194,Independiente Rivadavia,Ortiz,,,normal,RSSSF
+2000-01-0195,San Martín de Mendoza,Villalba,,,normal,RSSSF
+2000-01-0196,Cipolletti,Cella Ruggeri,,,normal,RSSSF
+2000-01-0196,Cipolletti,Urbano,,,normal,RSSSF
+2000-01-0197,Olimpo,Álvarez,,,normal,RSSSF
+2000-01-0197,Olimpo,Álvarez,,,normal,RSSSF
+2000-01-0197,Olimpo,Cuenca Saldíval,,,penalti,RSSSF
+2000-01-0197,San Martín de San Juan,Marini,,,normal,RSSSF
+2000-01-0198,Independiente Rivadavia,Centeno,,,normal,RSSSF
+2000-01-0198,Independiente Rivadavia,Saccone,,,normal,RSSSF
+2000-01-0198,Independiente Rivadavia,Del Bosco,,,normal,RSSSF
+2000-01-0199,Instituto,Antuña,,,normal,RSSSF
+2000-01-0199,Instituto,Antuña,,,normal,RSSSF
+2000-01-0199,Instituto,Maldonado,,,normal,RSSSF
+2000-01-0199,Almirante Brown de Arrecifes,Guerra,,,normal,RSSSF
+2000-01-0200,Gimnasia de Jujuy,Czornomaz,,,normal,RSSSF
+2000-01-0200,Gimnasia de Jujuy,Czornomaz,,,normal,RSSSF
+2000-01-0200,Gimnasia de Jujuy,Comelles,,,normal,RSSSF
+2000-01-0200,General Paz Juniors,Ríos,,,normal,RSSSF
+2000-01-0201,Villa Mitre,Gerk,,,normal,RSSSF
+2000-01-0201,Villa Mitre,Gerk,,,normal,RSSSF
+2000-01-0201,San Martín de Mendoza,Novarese,,,normal,RSSSF
+2000-01-0202,Atlético Tucumán,Beltrán,,,penalti,RSSSF
+2000-01-0202,Godoy Cruz,Martínez,,,normal,RSSSF
+2000-01-0203,Racing de Córdoba,Salas,,,normal,RSSSF
+2000-01-0203,Racing de Córdoba,Watson,,,normal,RSSSF
+2000-01-0204,Gimnasia de Concepción del Uruguay,Sena,,,normal,RSSSF
+2000-01-0204,Gimnasia de Concepción del Uruguay,Leguizamón,,,normal,RSSSF
+2000-01-0204,Olimpo,Álvarez,,,normal,RSSSF
+2000-01-0205,San Martín de San Juan,Lisi,,,normal,RSSSF
+2000-01-0206,Juventud Antoniana,Saavedra,,,normal,RSSSF
+2000-01-0206,Juventud Antoniana,Silva,,,normal,RSSSF
+2000-01-0207,Almirante Brown de Arrecifes,Lezcano,,,normal,RSSSF
+2000-01-0207,Villa Mitre,Pelanda,,,normal,RSSSF
+2000-01-0208,Atlético Rafaela,Del Bono,,,normal,RSSSF
+2000-01-0208,Atlético Tucumán,Saavedra,,,normal,RSSSF
+2000-01-0208,Atlético Tucumán,Barreto,,,normal,RSSSF
+2000-01-0209,Godoy Cruz,Abaurre,,,normal,RSSSF
+2000-01-0210,San Martín de Tucumán,Corbalán,,,normal,RSSSF
+2000-01-0210,San Martín de Tucumán,López Maradona,,,normal,RSSSF
+2000-01-0210,San Martín de Tucumán,López Maradona,,,normal,RSSSF
+2000-01-0212,Olimpo,Galarza,,,normal,RSSSF
+2000-01-0213,San Martín de Mendoza,Batalla,,,normal,RSSSF
+2000-01-0213,San Martín de Mendoza,Villalba,,,normal,RSSSF
+2000-01-0213,San Martín de Mendoza,Bermegui,,,normal,RSSSF
+2000-01-0213,San Martín de Mendoza,Bermegui,,,normal,RSSSF
+2000-01-0213,Cipolletti,Homman,,,normal,RSSSF
+2000-01-0214,Cipolletti,Parra,,,penalti,RSSSF
+2000-01-0214,Cipolletti,Urbano,,,normal,RSSSF
+2000-01-0214,Almirante Brown de Arrecifes,Castano,,,normal,RSSSF
+2000-01-0214,Almirante Brown de Arrecifes,Guerra,,,normal,RSSSF
+2000-01-0215,General Paz Juniors,Módica,,,normal,RSSSF
+2000-01-0215,General Paz Juniors,Colazo,,,normal,RSSSF
+2000-01-0216,Instituto,Amato,,,normal,RSSSF
+2000-01-0216,Instituto,D. Jiménez,,,normal,RSSSF
+2000-01-0216,San Martín de Tucumán,Comba,,,normal,RSSSF
+2000-01-0217,Godoy Cruz,Oste,,,normal,RSSSF
+2000-01-0218,Independiente Rivadavia,Saccone,,,normal,RSSSF
+2000-01-0218,Independiente Rivadavia,Del Bosco,,,normal,RSSSF
+2000-01-0219,Atlético Tucumán,Beltrán,,,penalti,RSSSF
+2000-01-0219,Olimpo,Spontón,,,normal,RSSSF
+2000-01-0220,Racing de Córdoba,Becerra,,,normal,RSSSF
+2000-01-0220,Racing de Córdoba,Watson,,,normal,RSSSF
+2000-01-0221,Gimnasia de Concepción del Uruguay,Colombo,,,normal,RSSSF
+2000-01-0221,Gimnasia de Concepción del Uruguay,Iglesias,,,normal,RSSSF
+2000-01-0221,Gimnasia de Concepción del Uruguay,Iglesias,,,normal,RSSSF
+2000-01-0221,San Martín de San Juan,Díaz,,,normal,RSSSF
+2000-01-0222,San Martín de San Juan,Godoy,,,normal,RSSSF
+2000-01-0223,Atlético Tucumán,Saavedra,,,normal,RSSSF
+2000-01-0223,Atlético Tucumán,Barreto,,,normal,RSSSF
+2000-01-0223,Atlético Tucumán,Ibáñez,,,normal,RSSSF
+2000-01-0224,Olimpo,M. Álvarez,,,normal,RSSSF
+2000-01-0224,Olimpo,M. Álvarez,,,normal,RSSSF
+2000-01-0227,San Martín de Tucumán,Comba,,,normal,RSSSF
+2000-01-0228,General Paz Juniors,Dertycia,,,normal,RSSSF
+2000-01-0228,Cipolletti,Godoy,,,normal,RSSSF
+2000-01-0230,Racing de Córdoba,Salas,,,normal,RSSSF
+2000-01-0230,Gimnasia de Concepción del Uruguay,Leguizamón,,,normal,RSSSF
+2000-01-0231,Instituto,Amato,,,normal,RSSSF
+2000-01-0231,Instituto,Maldonado,,,normal,RSSSF
+2000-01-0231,Atlético Rafaela,Castro,,,normal,RSSSF
+2000-01-0232,Atlético Tucumán,Colusso,,,normal,RSSSF
+2000-01-0232,Atlético Tucumán,Saavedra,,,normal,RSSSF
+2000-01-0232,San Martín de San Juan,Cativa,,,contra,RSSSF
+2000-01-0233,San Martín de Mendoza,Villalba,,,normal,RSSSF
+2000-01-0233,San Martín de Mendoza,Bermegui,,,normal,RSSSF
+2000-01-0233,General Paz Juniors,Reinoso,,,normal,RSSSF
+2000-01-0234,Cipolletti,Cela Ruggeri,,,normal,RSSSF
+2000-01-0234,San Martín de Tucumán,Katip,,,normal,RSSSF
+2000-01-0235,Villa Mitre,Zwenger,,,normal,RSSSF
+2000-01-0235,Villa Mitre,Ochoa,,,normal,RSSSF
+2000-01-0236,Gimnasia de Jujuy,Piro,,,normal,RSSSF
+2000-01-0236,Gimnasia de Jujuy,Coronel,,,normal,RSSSF
+2000-01-0236,Gimnasia de Jujuy,Czornomaz,,,normal,RSSSF
+2000-01-0237,Independiente Rivadavia,Saccone,,,normal,RSSSF
+2000-01-0237,Independiente Rivadavia,Saccone,,,normal,RSSSF
+2000-01-0237,Independiente Rivadavia,Paratore,,,normal,RSSSF
+2000-01-0237,Independiente Rivadavia,D. Fernández,,,normal,RSSSF
+2000-01-0238,Juventud Antoniana,Contreras,,,normal,RSSSF
+2000-01-0239,Olimpo,M. Álvarez,,,normal,RSSSF
+2000-01-0239,Instituto,Antuña,,,normal,RSSSF
+2000-01-0239,Instituto,Brusco,,,penalti,RSSSF
+2000-01-0240,Atlético Rafaela,C. Torres,,,normal,RSSSF
+2000-01-0240,Atlético Rafaela,C. Torres,,,normal,RSSSF
+2000-01-0240,Atlético Rafaela,Cantoro,,,normal,RSSSF
+2000-01-0240,Villa Mitre,Ruiz Díaz,,,contra,RSSSF
+2000-01-0241,San Martín de Tucumán,Comba,,,penalti,RSSSF
+2000-01-0241,San Martín de Mendoza,Villalba,,,normal,RSSSF
+2000-01-0241,San Martín de Mendoza,Martínez,,,normal,RSSSF
+2000-01-0242,San Martín de San Juan,Marini,,,normal,RSSSF
+2000-01-0243,Godoy Cruz,Oste,,,penalti,RSSSF
+2000-01-0243,Godoy Cruz,Abaurre,,,normal,RSSSF
+2000-01-0243,Cipolletti,Godoy,,,normal,RSSSF
+2000-01-0244,General Paz Juniors,Calabrese,,,normal,RSSSF
+2000-01-0244,Almirante Brown de Arrecifes,Osella,,,normal,RSSSF
+2000-01-0244,Almirante Brown de Arrecifes,Guerra,,,normal,RSSSF
+2000-01-0245,Gimnasia de Concepción del Uruguay,Iglesias,,,normal,RSSSF
+2000-01-0246,Atlético Tucumán,Barreto,,,normal,RSSSF
+2000-01-0246,Racing de Córdoba,Capdevilla,,,normal,RSSSF
+2000-01-0247,Instituto,Jiménez,,,penalti,RSSSF
+2000-01-0247,Instituto,Jiménez,,,normal,RSSSF
+2000-01-0247,Instituto,Antuña,,,normal,RSSSF
+2000-01-0247,Instituto,Amato,,,normal,RSSSF
+2000-01-0247,Instituto,Felicia,,,normal,RSSSF
+2000-01-0247,Instituto,Ríos,,,normal,RSSSF
+2000-01-0247,Juventud Antoniana,Silva,,,normal,RSSSF
+2000-01-0248,Independiente Rivadavia,Del Bosco,,,normal,RSSSF
+2000-01-0248,Gimnasia de Concepción del Uruguay,Noir,,,normal,RSSSF
+2000-01-0249,Almirante Brown de Arrecifes,Guerra,,,normal,RSSSF
+2000-01-0249,Almirante Brown de Arrecifes,Lezcano,,,penalti,RSSSF
+2000-01-0250,Atlético Rafaela,Torres,,,normal,RSSSF
+2000-01-0250,Atlético Rafaela,Del Bono,,,normal,RSSSF
+2000-01-0252,San Martín de Mendoza,Panela,,,normal,RSSSF
+2000-01-0252,San Martín de Mendoza,Bermegui,,,normal,RSSSF
+2000-01-0252,San Martín de Mendoza,Bermegui,,,normal,RSSSF
+2000-01-0252,San Martín de Mendoza,De María,,,normal,RSSSF
+2000-01-0252,Godoy Cruz,Martínez,,,normal,RSSSF
+2000-01-0253,Villa Mitre,del Cero,,,normal,RSSSF
+2000-01-0254,Racing de Córdoba,Capdevilla,,,normal,RSSSF
+2000-01-0254,Racing de Córdoba,Álvarez,,,normal,RSSSF
+2000-01-0254,Independiente Rivadavia,Favre,,,normal,RSSSF
+2000-01-0255,Gimnasia de Jujuy,Biasotto,,,normal,RSSSF
+2000-01-0256,Instituto,Amato,,,normal,RSSSF
+2000-01-0257,Juventud Antoniana,Alfaro,,,normal,RSSSF
+2000-01-0258,Olimpo,Pais,,,normal,RSSSF
+2000-01-0258,Olimpo,Álvarez,,,normal,RSSSF
+2000-01-0259,Atlético Rafaela,Cantoro,,,normal,RSSSF
+2000-01-0259,San Martín de Mendoza,Novarese,,,normal,RSSSF
+2000-01-0260,Godoy Cruz,Abaurre,,,normal,RSSSF
+2000-01-0260,Godoy Cruz,Oldrá,,,normal,RSSSF
+2000-01-0260,Godoy Cruz,Osela,,,contra,RSSSF
+2000-01-0260,Almirante Brown de Arrecifes,Guerra,,,normal,RSSSF
+2000-01-0261,San Martín de Tucumán,Comba,,,penalti,RSSSF
+2000-01-0261,San Martín de Tucumán,Comba,,,normal,RSSSF
+2000-01-0261,San Martín de Tucumán,Ruiz,,,normal,RSSSF
+2000-01-0261,General Paz Juniors,Calabrese,,,normal,RSSSF
+2000-01-0262,General Paz Juniors,Bozzoletti,,,normal,RSSSF
+2000-01-0263,Almirante Brown de Arrecifes,Guerra,,,normal,RSSSF
+2000-01-0263,Almirante Brown de Arrecifes,Guerra,,,normal,RSSSF
+2000-01-0264,San Martín de Mendoza,Bermegui,,,normal,RSSSF
+2000-01-0265,Juventud Antoniana,Silva,,,normal,RSSSF
+2000-01-0266,Villa Mitre,Ochoa,,,normal,RSSSF
+2000-01-0266,Villa Mitre,Severini,,,normal,RSSSF
+2000-01-0267,Instituto,Sánchez,,,normal,RSSSF
+2000-01-0267,Instituto,Sánchez,,,normal,RSSSF
+2000-01-0267,Instituto,D. Jiménez,,,penalti,RSSSF
+2000-01-0267,Instituto,D. Jiménez,,,normal,RSSSF
+2000-01-0268,Gimnasia de Jujuy,Coronel,,,normal,RSSSF
+2000-01-0268,Racing de Córdoba,Bértola,,,normal,RSSSF
+2000-01-0269,Independiente Rivadavia,Favre,,,normal,RSSSF
+2000-01-0269,Independiente Rivadavia,Paratore,,,normal,RSSSF
+2000-01-0269,Independiente Rivadavia,Del Bosco,,,normal,RSSSF
+2000-01-0269,Independiente Rivadavia,Álvarez,,,normal,RSSSF
+2000-01-0270,San Martín de Tucumán,Pereyra,,,normal,RSSSF
+2000-01-0271,Gimnasia de Jujuy,Czornomaz,,,normal,RSSSF
+2000-01-0271,Gimnasia de Jujuy,Coronel,,,normal,RSSSF
+2000-01-0273,Instituto,Amato,,,normal,RSSSF
+2000-01-0273,Instituto,Ríos,,,normal,RSSSF
+2000-01-0275,Villa Mitre,Coronel,,,normal,RSSSF
+2000-01-0277,Olimpo,Cabrera,,,normal,RSSSF
+2000-01-0277,Almirante Brown de Arrecifes,Guerra,,,normal,RSSSF
+2000-01-0277,Almirante Brown de Arrecifes,Castano,,,normal,RSSSF
+2000-01-0278,Almirante Brown de Arrecifes,Orellano,,,normal,RSSSF
+2000-01-0278,Juventud Antoniana,Iturrieta,,,normal,RSSSF
+2000-01-0279,Atlético Rafaela,Torres,,,normal,RSSSF
+2000-01-0280,General Paz Juniors,Ramos,,,contra,RSSSF
+2000-01-0280,General Paz Juniors,Ríos,,,normal,RSSSF
+2000-01-0280,General Paz Juniors,Brandán,,,normal,RSSSF
+2000-01-0280,Olimpo,Pais,,,normal,RSSSF
+2000-01-0281,San Martín de Mendoza,Demaría,,,normal,RSSSF
+2000-01-0282,Cipolletti,Homann,,,normal,RSSSF
+2000-01-0282,Gimnasia de Concepción del Uruguay,Quiña,,,normal,RSSSF
+2000-01-0283,Villa Mitre,Del Cero,,,normal,RSSSF
+2000-01-0283,Villa Mitre,Landeiro,,,normal,RSSSF
+2000-01-0283,Villa Mitre,Zwenger,,,normal,RSSSF
+2000-01-0283,Villa Mitre,Luppino,,,normal,RSSSF
+2000-01-0283,Villa Mitre,Larroque,,,penalti,RSSSF
+2000-01-0283,Racing de Córdoba,Becerra,,,penalti,RSSSF
+2000-01-0284,Instituto,Amato,,,normal,RSSSF
+2000-01-0284,Instituto,Moyano,,,normal,RSSSF
+2000-01-0285,Gimnasia de Jujuy,Comelles,,,normal,RSSSF
+2000-01-0286,Gimnasia de Concepción del Uruguay,Leguizamón,,,normal,RSSSF
+2000-01-0287,Atlético Tucumán,Ibáñez,,,normal,RSSSF
+2000-01-0287,Atlético Tucumán,Coronel,,,contra,RSSSF
+2000-01-0287,Atlético Tucumán,Ábalos,,,normal,RSSSF
+2000-01-0287,Villa Mitre,Zwenger,,,normal,RSSSF
+2000-01-0288,Racing de Córdoba,Becerra,,,normal,RSSSF
+2000-01-0288,Racing de Córdoba,Becerra,,,normal,RSSSF
+2000-01-0288,Racing de Córdoba,Capdevilla,,,normal,RSSSF
+2000-01-0288,Cipolletti,Homann,,,normal,RSSSF
+2000-01-0289,San Martín de San Juan,Marini,,,normal,RSSSF
+2000-01-0289,Almirante Brown de Arrecifes,Guerra,,,normal,RSSSF
+2000-01-0291,Olimpo,Rodríguez,,,normal,RSSSF
+2000-01-0291,Olimpo,Álvarez,,,normal,RSSSF
+2000-01-0291,San Martín de Tucumán,Katip,,,normal,RSSSF
+2000-01-0291,San Martín de Tucumán,Mércuri,,,normal,RSSSF
+2000-01-0292,Independiente Rivadavia,Saccone,,,normal,RSSSF
+2000-01-0292,Instituto,Amato,,,normal,RSSSF
+2000-01-0292,Instituto,Amato,,,normal,RSSSF
+2000-01-0292,Instituto,D. Jiménez,,,normal,RSSSF
+2000-01-0293,Atlético Rafaela,Del Bono,,,normal,RSSSF
+2000-01-0293,Atlético Rafaela,Rosín,,,normal,RSSSF
+2000-01-0293,Atlético Rafaela,Romero,,,penalti,RSSSF
+2000-01-0293,Godoy Cruz,Dillon,,,normal,RSSSF
+2000-01-0293,Godoy Cruz,Dillon,,,normal,RSSSF
+2000-01-0294,Olimpo,Del Orte,,,normal,RSSSF
+2000-01-0294,Olimpo,Cuenca Zaldívar,,,normal,RSSSF
+2000-01-0294,Olimpo,Pais,,,normal,RSSSF
+2000-01-0294,Godoy Cruz,Abaurre,,,normal,RSSSF
+2000-01-0294,Godoy Cruz,Dillon,,,penalti,RSSSF
+2000-01-0295,Juventud Antoniana,Ramasco,,,normal,RSSSF
+2000-01-0295,Juventud Antoniana,Berardi,,,normal,RSSSF
+2000-01-0295,San Martín de Tucumán,Ruiz,,,normal,RSSSF
+2000-01-0296,San Martín de San Juan,Marini,,,normal,RSSSF
+2000-01-0296,San Martín de San Juan,Molina,,,normal,RSSSF
+2000-01-0296,General Paz Juniors,Galarza,,,normal,RSSSF
+2000-01-0296,General Paz Juniors,Reinoso,,,normal,RSSSF
+2000-01-0297,Gimnasia de Concepción del Uruguay,Vendakis,,,normal,RSSSF
+2000-01-0297,Gimnasia de Concepción del Uruguay,Leguizamón,,,normal,RSSSF
+2000-01-0297,Gimnasia de Concepción del Uruguay,Montalbetti,,,normal,RSSSF
+2000-01-0297,Gimnasia de Concepción del Uruguay,Colombo,,,normal,RSSSF
+2000-01-0297,Almirante Brown de Arrecifes,Guerra,,,normal,RSSSF
+2000-01-0298,Racing de Córdoba,Juárez,,,normal,RSSSF
+2000-01-0298,Racing de Córdoba,Juárez,,,normal,RSSSF
+2000-01-0298,Racing de Córdoba,Bértola,,,normal,RSSSF
+2000-01-0298,Racing de Córdoba,Salas,,,normal,RSSSF
+2000-01-0298,San Martín de Mendoza,Fernández,,,normal,RSSSF
+2000-01-0298,San Martín de Mendoza,Velásquez,,,normal,RSSSF
+2000-01-0299,Atlético Tucumán,Rami,,,normal,RSSSF
+2000-01-0299,Atlético Tucumán,Colusso,,,normal,RSSSF
+2000-01-0300,Independiente Rivadavia,Favre,,,normal,RSSSF
+2000-01-0302,Atlético Rafaela,Bonnet,,,normal,RSSSF
+2000-01-0302,Atlético Rafaela,Torres,,,normal,RSSSF
+2000-01-0302,Olimpo,M. Álvarez,,,penalti,RSSSF
+2000-01-0303,Godoy Cruz,Abaurre,,,normal,RSSSF
+2000-01-0303,Godoy Cruz,Oldrá,,,normal,RSSSF
+2000-01-0303,Juventud Antoniana,Saavedra,,,normal,RSSSF
+2000-01-0304,Cipolletti,Parra,,,penalti,RSSSF
+2000-01-0304,Independiente Rivadavia,Favre,,,penalti,RSSSF
+2000-01-0306,Atlético Tucumán,Molina,,,normal,RSSSF
+2000-01-0309,San Martín de San Juan,Laciar,,,normal,RSSSF
+2000-01-0310,Villa Mitre,Larroque,,,penalti,RSSSF
+2000-01-0311,Instituto,D. Jiménez,,,normal,RSSSF
+2000-01-0311,Instituto,D. Jiménez,,,normal,RSSSF
+2000-01-0311,Instituto,Amato,,,normal,RSSSF
+2000-01-0311,Instituto,Amato,,,normal,RSSSF
+2000-01-0311,Instituto,Antuña,,,normal,RSSSF
+2000-01-0311,Instituto,Antuña,,,normal,RSSSF
+2000-01-0311,Instituto,W. Jiménez,,,normal,RSSSF
+2000-01-0312,Atlético Tucumán,Cativa,,,normal,RSSSF
+2000-01-0312,Almirante Brown de Arrecifes,Guerra,,,normal,RSSSF
+2000-01-0312,Almirante Brown de Arrecifes,Colusso,,,normal,RSSSF
+2000-01-0312,Almirante Brown de Arrecifes,Lovera,,,normal,RSSSF
+2000-01-0313,Independiente Rivadavia,Favre,,,penalti,RSSSF
+2000-01-0313,Independiente Rivadavia,Del Bosco,,,normal,RSSSF
+2000-01-0313,San Martín de Mendoza,Batalla,,,normal,RSSSF
+2000-01-0313,San Martín de Mendoza,Bermegui,,,normal,RSSSF
+2000-01-0314,Gimnasia de Concepción del Uruguay,Leguizamón,,,normal,RSSSF
+2000-01-0314,Gimnasia de Concepción del Uruguay,Bernal,,,normal,RSSSF
+2000-01-0316,San Martín de San Juan,Caballero,,,normal,RSSSF
+2000-01-0316,San Martín de San Juan,Laciar,,,normal,RSSSF
+2000-01-0317,Racing de Córdoba,Capdevilla,,,normal,RSSSF
+2000-01-0317,Racing de Córdoba,Watson,,,normal,RSSSF
+2000-01-0318,Gimnasia de Jujuy,Czornomaz,,,normal,RSSSF
+2000-01-0318,Gimnasia de Jujuy,Czornomaz,,,normal,RSSSF
+2000-01-0318,Gimnasia de Jujuy,Sartori,,,normal,RSSSF
+2000-01-0318,Gimnasia de Jujuy,A. González,,,normal,RSSSF
+2000-01-0319,Godoy Cruz,Dillon,,,penalti,RSSSF
+2000-01-0319,Godoy Cruz,Dobrik,,,normal,RSSSF
+2000-01-0319,Gimnasia de Concepción del Uruguay,Iglesias,,,normal,RSSSF
+2000-01-0319,Gimnasia de Concepción del Uruguay,Grelak,,,penalti,RSSSF
+2000-01-0320,Olimpo,Delorte,,,normal,RSSSF
+2000-01-0320,Olimpo,Gil,,,normal,RSSSF
+2000-01-0320,Olimpo,Gilardi,,,normal,RSSSF
+2000-01-0320,Juventud Antoniana,Velarde,,,normal,RSSSF
+2000-01-0320,Juventud Antoniana,Albornoz,,,normal,RSSSF
+2000-01-0321,San Martín de Mendoza,Valdivieso,,,normal,RSSSF
+2000-01-0321,San Martín de Mendoza,Valdivieso,,,normal,RSSSF
+2000-01-0321,San Martín de Mendoza,Raggio,,,normal,RSSSF
+2000-01-0321,Gimnasia de Jujuy,Coronel,,,normal,RSSSF
+2000-01-0321,Gimnasia de Jujuy,Czornomaz,,,normal,RSSSF
+2000-01-0322,General Paz Juniors,Dertycia,,,normal,RSSSF
+2000-01-0322,Atlético Tucumán,Rami,,,normal,RSSSF
+2000-01-0322,Atlético Tucumán,Ábalos,,,normal,RSSSF
+2000-01-0322,Atlético Tucumán,Ábalos,,,normal,RSSSF
+2000-01-0323,San Martín de Tucumán,Pereyra,,,normal,RSSSF
+2000-01-0323,San Martín de Tucumán,Chacana,,,normal,RSSSF
+2000-01-0323,San Martín de Tucumán,Chacana,,,normal,RSSSF
+2000-01-0323,San Martín de Tucumán,Ruiz,,,normal,RSSSF
+2000-01-0323,San Martín de Tucumán,J. Pérez,,,normal,RSSSF
+2000-01-0324,Instituto,D. Jiménez,,,normal,RSSSF
+2000-01-0324,Instituto,D. Jiménez,,,normal,RSSSF
+2000-01-0324,Instituto,Antuña,,,normal,RSSSF
+2000-01-0324,Instituto,Maldonado,,,normal,RSSSF
+2000-01-0325,Almirante Brown de Arrecifes,Guerra,,,normal,RSSSF
+2000-01-0325,Almirante Brown de Arrecifes,Guerra,,,normal,RSSSF
+2000-01-0325,Almirante Brown de Arrecifes,Guerra,,,normal,RSSSF
+2000-01-0325,Independiente Rivadavia,Aranzadi,,,contra,RSSSF
+2000-01-0326,Atlético Rafaela,Romero,,,penalti,RSSSF
+2000-01-0326,Atlético Rafaela,Torres,,,normal,RSSSF
+2000-01-0326,San Martín de San Juan,Artés,,,normal,RSSSF
+2000-01-0326,San Martín de San Juan,Caballero,,,normal,RSSSF
+2000-01-0326,San Martín de San Juan,Gómez,,,normal,RSSSF
 2000-01-0326,San Martín de San Juan,Marini,,,normal,RSSSF
-2000-01-0326,San Martín de San Juan,Marini,,,normal,RSSSF
-2000-01-0326,San Martín de San Juan,Buena,,,normal,RSSSF
-2000-01-0327,Villa Mitre,Gerk,,,normal,RSSSF
-2000-01-0327,Villa Mitre,Larroque,,,penalti,RSSSF
-2000-01-0327,Cipolletti,Martínez,,,normal,RSSSF
-2000-01-0327,Cipolletti,Amorone,,,normal,RSSSF
-2000-01-0328,Instituto,D. Jiménez,,,penalti,RSSSF
-2000-01-0328,Instituto,D. Jiménez,,,normal,RSSSF
-2000-01-0328,Instituto,D. Jiménez,,,normal,RSSSF
-2000-01-0328,San Martín de Mendoza,Bermegui,,,normal,RSSSF
-2000-01-0329,Racing de Córdoba,Gaboardi,,,normal,RSSSF
-2000-01-0330,Atlético Rafaela,Rosín,,,normal,RSSSF
-2000-01-0331,Atlético Tucumán,Rami,,,normal,RSSSF
-2000-01-0331,Atlético Tucumán,Beltrán,,,penalti,RSSSF
-2000-01-0331,San Martín de Tucumán,Ruiz,,,normal,RSSSF
-2000-01-0332,Independiente Rivadavia,Lemes,,,normal,RSSSF
-2000-01-0332,General Paz Juniors,Dertycia,,,normal,RSSSF
-2000-01-0332,General Paz Juniors,Cuello,,,penalti,RSSSF
-2000-01-0333,Almirante Brown de Arrecifes,Castano,,,normal,RSSSF
-2000-01-0334,Almirante Brown de Arrecifes,Lezcano,,,normal,RSSSF
-2000-01-0334,Almirante Brown de Arrecifes,Pizarro,,,normal,RSSSF
+2000-01-0327,San Martín de San Juan,Marini,,,normal,RSSSF
+2000-01-0327,San Martín de San Juan,Marini,,,normal,RSSSF
+2000-01-0327,San Martín de San Juan,Buena,,,normal,RSSSF
+2000-01-0328,Villa Mitre,Gerk,,,normal,RSSSF
+2000-01-0328,Villa Mitre,Larroque,,,penalti,RSSSF
+2000-01-0328,Cipolletti,Martínez,,,normal,RSSSF
+2000-01-0328,Cipolletti,Amorone,,,normal,RSSSF
+2000-01-0329,Instituto,D. Jiménez,,,penalti,RSSSF
+2000-01-0329,Instituto,D. Jiménez,,,normal,RSSSF
+2000-01-0329,Instituto,D. Jiménez,,,normal,RSSSF
+2000-01-0329,San Martín de Mendoza,Bermegui,,,normal,RSSSF
+2000-01-0330,Racing de Córdoba,Gaboardi,,,normal,RSSSF
+2000-01-0331,Atlético Rafaela,Rosín,,,normal,RSSSF
+2000-01-0332,Atlético Tucumán,Rami,,,normal,RSSSF
+2000-01-0332,Atlético Tucumán,Beltrán,,,penalti,RSSSF
+2000-01-0332,San Martín de Tucumán,Ruiz,,,normal,RSSSF
+2000-01-0333,Independiente Rivadavia,Lemes,,,normal,RSSSF
+2000-01-0333,General Paz Juniors,Dertycia,,,normal,RSSSF
+2000-01-0333,General Paz Juniors,Cuello,,,penalti,RSSSF
 2000-01-0334,Almirante Brown de Arrecifes,Castano,,,normal,RSSSF
-2000-01-0334,Instituto,Felicia,,,normal,RSSSF
-2000-01-0334,Instituto,D. Jiménez,,,normal,RSSSF
-2000-01-0335,Olimpo,Delorte,,,normal,RSSSF
-2000-01-0335,Olimpo,Pais,,,normal,RSSSF
-2000-01-0335,Gimnasia de Concepción del Uruguay,Iglesias,,,normal,RSSSF
-2000-01-0335,Gimnasia de Concepción del Uruguay,Leguizamón,,,normal,RSSSF
-2000-01-0336,Atlético Rafaela,Torres,,,normal,RSSSF
-2000-01-0336,Atlético Rafaela,Torres,,,normal,RSSSF
-2000-01-0336,Atlético Rafaela,Semino,,,normal,RSSSF
-2000-01-0336,Racing de Córdoba,Capdevilla,,,normal,RSSSF
-2000-01-0336,Racing de Córdoba,Capdevilla,,,normal,RSSSF
-2000-01-0337,General Paz Juniors,Díaz,,,normal,RSSSF
-2000-01-0339,San Martín de Tucumán,Ortiz,,,penalti,RSSSF
-2000-01-0339,San Martín de Tucumán,Ruiz,,,normal,RSSSF
-2000-01-0340,Juventud Antoniana,Silva,,,penalti,RSSSF
-2000-01-0340,San Martín de San Juan,Marini,,,normal,RSSSF
-2000-01-0340,San Martín de San Juan,Buena,,,normal,RSSSF
-2000-01-0341,San Martín de Mendoza,Bermegui,,,normal,RSSSF
-2000-01-0341,San Martín de Mendoza,Bermegui,,,normal,RSSSF
-2000-01-0341,San Martín de Mendoza,García,,,normal,RSSSF
-2000-01-0341,San Martín de Mendoza,Villalba,,,normal,RSSSF
-2000-01-0341,Villa Mitre,Larroque,,,penalti,RSSSF
-2000-01-0341,Villa Mitre,Gerk,,,normal,RSSSF
-2000-01-0342,Gimnasia de Concepción del Uruguay,Montalbetti,,,normal,RSSSF
-2000-01-0343,Racing de Córdoba,Bértola,,,normal,RSSSF
-2000-01-0344,Gimnasia de Jujuy,Testa,,,normal,RSSSF
-2000-01-0344,Gimnasia de Jujuy,Balvorín,,,normal,RSSSF
-2000-01-0344,San Martín de Tucumán,Contreras,,,normal,RSSSF
-2000-01-0345,Villa Mitre,Severini,,,normal,RSSSF
-2000-01-0345,Villa Mitre,Gerk,,,normal,RSSSF
-2000-01-0345,Almirante Brown de Arrecifes,Lovera,,,normal,RSSSF
-2000-01-0345,Almirante Brown de Arrecifes,Lovera,,,normal,RSSSF
-2000-01-0349,Independiente Rivadavia,Del Bosco,,,normal,RSSSF
-2000-01-0349,Independiente Rivadavia,Favre,,,normal,RSSSF
-2000-01-0349,Godoy Cruz,Abaurre,,,normal,RSSSF
-2000-01-0349,Godoy Cruz,Abaurre,,,normal,RSSSF
-2000-01-0350,Almirante Brown de Arrecifes,Lovera,,,normal,RSSSF
-2000-01-0350,Almirante Brown de Arrecifes,Lovera,,,normal,RSSSF
-2000-01-0350,Almirante Brown de Arrecifes,Lezcano,,,penalti,RSSSF
-2000-01-0350,Almirante Brown de Arrecifes,Martínez,,,normal,RSSSF
-2000-01-0350,Cipolletti,Dupre,,,normal,RSSSF
-2000-01-0351,General Paz Juniors,Colazo,,,normal,RSSSF
-2000-01-0351,General Paz Juniors,Díaz,,,normal,RSSSF
-2000-01-0351,General Paz Juniors,Dertycia,,,normal,RSSSF
-2000-01-0351,Villa Mitre,Minor,,,normal,RSSSF
-2000-01-0351,Villa Mitre,Severini,,,normal,RSSSF
-2000-01-0351,Villa Mitre,Boggio,,,penalti,RSSSF
-2000-01-0351,Villa Mitre,Hidalgo,,,normal,RSSSF
-2000-01-0352,Atlético Rafaela,Torres,,,normal,RSSSF
-2000-01-0352,Independiente Rivadavia,Álvarez,,,normal,RSSSF
-2000-01-0352,Independiente Rivadavia,Del Bosco,,,normal,RSSSF
-2000-01-0353,Olimpo,Delorte,,,normal,RSSSF
-2000-01-0353,Olimpo,Delorte,,,normal,RSSSF
-2000-01-0353,Olimpo,Martínez,,,normal,RSSSF
-2000-01-0353,Atlético Tucumán,Márquez,,,normal,RSSSF
-2000-01-0355,Godoy Cruz,Dillon,,,penalti,RSSSF
-2000-01-0355,Gimnasia de Jujuy,Almaraz,,,normal,RSSSF
-2000-01-0356,Juventud Antoniana,Silva,,,penalti,RSSSF
-2000-01-0356,Juventud Antoniana,Aguirre,,,normal,RSSSF
-2000-01-0356,Racing de Córdoba,Watson,,,normal,RSSSF
-2000-01-0356,Racing de Córdoba,Watson,,,normal,RSSSF
-2000-01-0356,Racing de Córdoba,Salas,,,normal,RSSSF
-2000-01-0357,San Martín de San Juan,Marini,,,penalti,RSSSF
-2000-01-0357,San Martín de San Juan,Marini,,,normal,RSSSF
-2000-01-0357,San Martín de San Juan,Laciar,,,normal,RSSSF
-2000-01-0357,San Martín de San Juan,Cavallero,,,normal,RSSSF
-2000-01-0359,Racing de Córdoba,Watson,,,normal,RSSSF
-2000-01-0359,Racing de Córdoba,Becerra,,,penalti,RSSSF
-2000-01-0359,San Martín de San Juan,Berza,,,normal,RSSSF
-2000-01-0360,Villa Mitre,Salas,,,normal,RSSSF
-2000-01-0360,Villa Mitre,Gerk,,,normal,RSSSF
-2000-01-0360,San Martín de Tucumán,Contreras,,,normal,RSSSF
-2000-01-0361,Gimnasia de Jujuy,Czornomaz,,,penalti,RSSSF
-2000-01-0362,Instituto,Antuña,,,normal,RSSSF
-2000-01-0362,Instituto,Ríos,,,normal,RSSSF
-2000-01-0363,Atlético Tucumán,Márquez,,,normal,RSSSF
-2000-01-0363,Atlético Tucumán,Pavón,,,normal,RSSSF
-2000-01-0363,Atlético Tucumán,Pavón,,,normal,RSSSF
-2000-01-0363,Atlético Tucumán,Rami,,,normal,RSSSF
-2000-01-0363,Juventud Antoniana,Alfaro,,,normal,RSSSF
-2000-01-0364,Cipolletti,Homann,,,normal,RSSSF
-2000-01-0364,Cipolletti,Homann,,,normal,RSSSF
-2000-01-0364,General Paz Juniors,Dertycia,,,normal,RSSSF
-2000-01-0365,Independiente Rivadavia,Favre,,,normal,RSSSF
-2000-01-0365,Independiente Rivadavia,Real,,,normal,RSSSF
-2000-01-0366,San Martín de San Juan,Molina,,,normal,RSSSF
-2000-01-0366,Atlético Tucumán,Ábalos,,,normal,RSSSF
-2000-01-0367,San Martín de Tucumán,Díaz,,,normal,RSSSF
-2000-01-0367,San Martín de Tucumán,Ruiz,,,normal,RSSSF
-2000-01-0367,Cipolletti,Díaz,,,contra,RSSSF
-2000-01-0367,Cipolletti,Amorone,,,normal,RSSSF
-2000-01-0367,Cipolletti,Urbano,,,normal,RSSSF
-2000-01-0368,Godoy Cruz,Dillon,,,normal,RSSSF
-2000-01-0368,Godoy Cruz,Oldrá,,,normal,RSSSF
-2000-01-0368,Godoy Cruz,Abaurre,,,normal,RSSSF
-2000-01-0368,Villa Mitre,Minor,,,normal,RSSSF
-2000-01-0368,Villa Mitre,Severini,,,normal,RSSSF
-2000-01-0369,Juventud Antoniana,Jara,,,normal,RSSSF
-2000-01-0370,General Paz Juniors,Módica,,,normal,RSSSF
-2000-01-0370,General Paz Juniors,Maruán,,,normal,RSSSF
-2000-01-0370,San Martín de Mendoza,Villalba,,,normal,RSSSF
-2000-01-0370,San Martín de Mendoza,Bermegui,,,normal,RSSSF
-2000-01-0371,Gimnasia de Concepción del Uruguay,Leguizamón,,,normal,RSSSF
-2000-01-0371,Gimnasia de Concepción del Uruguay,Casal,,,normal,RSSSF
-2000-01-0371,Racing de Córdoba,Watson,,,normal,RSSSF
-2000-01-0372,Atlético Rafaela,Torres,,,normal,RSSSF
-2000-01-0372,Atlético Rafaela,F. Sánchez,,,normal,RSSSF
-2000-01-0372,Atlético Rafaela,Rosín,,,normal,RSSSF
-2000-01-0372,Instituto,Barrionuevo,,,normal,RSSSF
-2000-01-0372,Instituto,D. Jiménez,,,normal,RSSSF
-2000-01-0372,Instituto,D. Jiménez,,,normal,RSSSF
-2000-01-0372,Instituto,C. Sánchez,,,normal,RSSSF
-2000-01-0372,Instituto,Ríos,,,normal,RSSSF
-2000-01-0373,Olimpo,Pais,,,normal,RSSSF
-2000-01-0373,Gimnasia de Jujuy,Balvorín,,,normal,RSSSF
-2000-01-0373,Gimnasia de Jujuy,Sartori,,,normal,RSSSF
-2000-01-0374,Almirante Brown de Arrecifes,Osella,,,normal,RSSSF
-2000-01-0375,San Martín de Tucumán,Acosta] Score allowed to stand,,,normal,RSSSF
-2000-01-0376,Cipolletti,Urbano,,,penalti,RSSSF
-2000-01-0376,Cipolletti,Urbano,,,normal,RSSSF
-2000-01-0376,Godoy Cruz,Dillon,,,normal,RSSSF
-2000-01-0376,Godoy Cruz,Abaurre,,,normal,RSSSF
-2000-01-0376,Godoy Cruz,Oste,,,normal,RSSSF
-2000-01-0376,Godoy Cruz,Martínez,,,normal,RSSSF
-2000-01-0377,Villa Mitre,Severini,,,normal,RSSSF
-2000-01-0377,Villa Mitre,Luppino,,,normal,RSSSF
-2000-01-0377,Atlético Rafaela,Torres,,,normal,RSSSF
-2000-01-0378,Instituto,Felicia,,,normal,RSSSF
-2000-01-0378,Instituto,Amato,,,normal,RSSSF
-2000-01-0379,Gimnasia de Jujuy,Sartori,,,normal,RSSSF
-2000-01-0379,Gimnasia de Jujuy,Czornomaz,,,normal,RSSSF
-2000-01-0379,Juventud Antoniana,Pérez,,,normal,RSSSF
-2000-01-0380,Atlético Tucumán,Ávalos,,,normal,RSSSF
-2000-01-0380,Gimnasia de Concepción del Uruguay,Grelak,,,normal,RSSSF
-2000-01-0381,Independiente Rivadavia,García,,,normal,RSSSF
-2000-01-0381,San Martín de San Juan,Buena,,,normal,RSSSF
-2000-01-0382,Atlético Rafaela,Torres,,,normal,RSSSF
-2000-01-0382,Atlético Rafaela,Torres,,,normal,RSSSF
-2000-01-0382,Atlético Rafaela,Torres,,,normal,RSSSF
-2000-01-0382,Atlético Rafaela,Rosín,,,normal,RSSSF
-2000-01-0382,Atlético Rafaela,Rosín,,,normal,RSSSF
-2000-01-0382,Atlético Rafaela,Barrientos,,,normal,RSSSF
-2000-01-0382,Atlético Rafaela,Morales,,,contra,RSSSF
-2000-01-0382,Cipolletti,San Martín,,,normal,RSSSF
-2000-01-0383,Gimnasia de Concepción del Uruguay,Grelak,,,penalti,RSSSF
-2000-01-0384,Almirante Brown de Arrecifes,Garate,,,normal,RSSSF
-2000-01-0384,Almirante Brown de Arrecifes,Guerra,,,normal,RSSSF
-2000-01-0386,San Martín de San Juan,Buena,,,normal,RSSSF
-2000-01-0386,Gimnasia de Jujuy,Czornomaz,,,normal,RSSSF
-2000-01-0388,Godoy Cruz,Dillon,,,penalti,RSSSF
-2000-01-0388,San Martín de Mendoza,Arrieta,,,normal,RSSSF
-2000-01-0389,Olimpo,Martínez,,,normal,RSSSF
-2000-01-0390,Atlético Rafaela,Torres,,,normal,RSSSF
-2000-01-0392,Olimpo,Delorte,,,normal,RSSSF
-2000-01-0392,San Martín de Mendoza,Panella,,,normal,RSSSF
-2000-01-0393,Juventud Antoniana,Alfaro,,,normal,RSSSF
-2000-01-0393,Juventud Antoniana,Velarde,,,normal,RSSSF
-2000-01-0393,Juventud Antoniana,Silva,,,normal,RSSSF
-2000-01-0393,Cipolletti,Homann,,,normal,RSSSF
-2000-01-0393,Cipolletti,Urbano,,,normal,RSSSF
-2000-01-0394,San Martín de San Juan,Laciar,,,normal,RSSSF
-2000-01-0394,San Martín de San Juan,Marini,,,normal,RSSSF
-2000-01-0394,Villa Mitre,Severini,,,normal,RSSSF
-2000-01-0395,Racing de Córdoba,Watson,,,normal,RSSSF
-2000-01-0395,Racing de Córdoba,Watson,,,normal,RSSSF
-2000-01-0395,Racing de Córdoba,Sartori,,,contra,RSSSF
-2000-01-0395,Racing de Córdoba,Becerra,,,penalti,RSSSF
-2000-01-0396,Godoy Cruz,Dillon,,,penalti,RSSSF
-2000-01-0396,Godoy Cruz,Almeida,,,normal,RSSSF
-2000-01-0396,Godoy Cruz,Abaurre,,,normal,RSSSF
-2000-01-0396,Godoy Cruz,Oldrá,,,normal,RSSSF
-2000-01-0396,General Paz Juniors,Dertycia,,,penalti,RSSSF
-2000-01-0396,General Paz Juniors,Alarcón,,,normal,RSSSF
-2000-01-0397,Gimnasia de Concepción del Uruguay,Barrionuevo,,,contra,RSSSF
-2000-01-0397,Instituto,Cervera,,,normal,RSSSF
-2000-01-0398,Olimpo,Grecco,,,normal,RSSSF
-2000-01-0398,Olimpo,Álvarez,,,normal,RSSSF
-2000-01-0399,Gimnasia de Jujuy,Cravero,,,normal,RSSSF
-2000-01-0399,Atlético Tucumán,Bustamante,,,normal,RSSSF
-2000-01-0400,Cipolletti,Morales,,,normal,RSSSF
-2000-01-0400,San Martín de San Juan,Gómez,,,normal,RSSSF
-2000-01-0401,Juventud Antoniana,Romay,,,normal,RSSSF
-2000-01-0402,General Paz Juniors,Módica,,,normal,RSSSF
-2000-01-0402,Atlético Rafaela,Barrientos,,,normal,RSSSF
-2000-01-0402,Atlético Rafaela,Rosín,,,normal,RSSSF
-2000-01-0403,San Martín de Tucumán,Contreras,,,normal,RSSSF
-2000-01-0403,San Martín de Tucumán,Ruiz,,,normal,RSSSF
-2000-01-0403,Godoy Cruz,Hormaechea,,,normal,RSSSF
-2000-01-0404,Villa Mitre,Larroque,,,penalti,RSSSF
-2000-01-0404,Gimnasia de Concepción del Uruguay,Monge,,,normal,RSSSF
-2000-01-0404,Gimnasia de Concepción del Uruguay,Bernal,,,normal,RSSSF
-2000-01-0404,Gimnasia de Concepción del Uruguay,Casal,,,normal,RSSSF
-2000-01-0405,Instituto,Antuña,,,normal,RSSSF
-2000-01-0405,Instituto,Amato,,,normal,RSSSF
-2000-01-0405,Instituto,Amato,,,normal,RSSSF
-2000-01-0405,Instituto,Smiegel,,,normal,RSSSF
-2000-01-0406,Gimnasia de Jujuy,Herrera,,,normal,RSSSF
-2000-01-0406,Gimnasia de Concepción del Uruguay,Iglesias,,,normal,RSSSF
-2000-01-0407,Instituto,Jiménez,,,normal,RSSSF
-2000-01-0407,Instituto,Amato,,,normal,RSSSF
-2000-01-0407,San Martín de San Juan,Buena,,,normal,RSSSF
-2000-01-0409,Cipolletti,Urbano,,,normal,RSSSF
-2000-01-0409,Cipolletti,Urbano,,,normal,RSSSF
-2000-01-0409,Olimpo,Delorte,,,normal,RSSSF
-2000-01-0410,San Martín de Mendoza,Panella,,,normal,RSSSF
-2000-01-0410,San Martín de Mendoza,Raggio,,,normal,RSSSF
-2000-01-0410,Atlético Rafaela,Torres,,,normal,RSSSF
-2000-01-0411,Almirante Brown de Arrecifes,Guerra,,,normal,RSSSF
-2000-01-0411,Almirante Brown de Arrecifes,Lezcano,,,penalti,RSSSF
-2000-01-0411,Godoy Cruz,Dillon,,,penalti,RSSSF
-2000-01-0411,Godoy Cruz,Dillon,,,normal,RSSSF
-2000-01-0412,General Paz Juniors,Migliori,,,normal,RSSSF
-2000-01-0412,General Paz Juniors,Ríos,,,normal,RSSSF
-2000-01-0412,General Paz Juniors,Pizarro,,,penalti,RSSSF
-2000-01-0412,San Martín de Tucumán,Ruiz,,,normal,RSSSF
-2000-01-0412,San Martín de Tucumán,Ruiz,,,normal,RSSSF
-2000-01-0413,Independiente Rivadavia,Paratore,,,normal,RSSSF
-2000-01-0413,Independiente Rivadavia,Paratore,,,normal,RSSSF
-2000-01-0413,Independiente Rivadavia,Lemes,,,normal,RSSSF
-2000-01-0415,Atlético Rafaela,Del Bono,,,normal,RSSSF
-2000-01-0415,Atlético Rafaela,Torres,,,normal,RSSSF
-2000-01-0415,Atlético Rafaela,Torres,,,normal,RSSSF
-2000-01-0415,Atlético Rafaela,Godinovic,,,normal,RSSSF
-2000-01-0415,San Martín de Tucumán,César,,,normal,RSSSF
-2000-01-0415,San Martín de Tucumán,Argañaraz,,,normal,RSSSF
-2000-01-0416,Olimpo,Álvarez,,,normal,RSSSF
-2000-01-0416,Olimpo,Pais,,,normal,RSSSF
-2000-01-0416,General Paz Juniors,Elúa,,,normal,RSSSF
-2000-01-0416,General Paz Juniors,Ríos,,,normal,RSSSF
-2000-01-0416,General Paz Juniors,Maruán,,,normal,RSSSF
-2000-01-0417,Atlético Tucumán,San Román,,,normal,RSSSF
-2000-01-0417,Instituto,Felicia,,,normal,RSSSF
-2000-01-0418,San Martín de San Juan,Buena,,,normal,RSSSF
-2000-01-0418,San Martín de Mendoza,Villalba,,,normal,RSSSF
-2000-01-0418,San Martín de Mendoza,Villalba,,,normal,RSSSF
-2000-01-0419,Racing de Córdoba,Capdevilla,,,normal,RSSSF
-2000-01-0419,Racing de Córdoba,Salas,,,normal,RSSSF
-2000-01-0421,Gimnasia de Jujuy,Piro,,,normal,RSSSF
-2000-01-0421,Gimnasia de Jujuy,Saccone,,,normal,RSSSF
-2000-01-0422,Instituto,D. Jiménez,,,penalti,RSSSF
-2000-01-0422,Instituto,D. Jiménez,,,normal,RSSSF
-2000-01-0422,Instituto,Antuña,,,normal,RSSSF
-2000-01-0422,Instituto,W. Jiménez,,,normal,RSSSF
-2000-01-0422,Independiente Rivadavia,Lucero,,,normal,RSSSF
-2000-01-0423,Almirante Brown de Arrecifes,Lezcano,,,normal,RSSSF
-2000-01-0423,San Martín de San Juan,Marini,,,normal,RSSSF
-2000-01-0423,San Martín de San Juan,Berza,,,normal,RSSSF
-2000-01-0424,Villa Mitre,Zwenger,,,normal,RSSSF
-2000-01-0424,Villa Mitre,Pelanda,,,normal,RSSSF
-2000-01-0424,Atlético Tucumán,Osores,,,normal,RSSSF
-2000-01-0425,Godoy Cruz,Martínez,,,normal,RSSSF
-2000-01-0425,Godoy Cruz,Torresi,,,normal,RSSSF
-2000-01-0425,Godoy Cruz,Oste,,,normal,RSSSF
-2000-01-0425,Godoy Cruz,Dillon,,,normal,RSSSF
-2000-01-0425,Atlético Rafaela,Torres,,,normal,RSSSF
-2000-01-0425,Atlético Rafaela,Godinovich,,,normal,RSSSF
-2000-01-0426,San Martín de Tucumán,Acosta,,,normal,RSSSF
-2000-01-0426,San Martín de Tucumán,Acosta,,,normal,RSSSF
-2000-01-0426,San Martín de Tucumán,Pereyra,,,normal,RSSSF
-2000-01-0427,General Paz Juniors,Ríos,,,normal,RSSSF
-2000-01-0427,Juventud Antoniana,Silva,,,normal,RSSSF
-2000-01-0427,Juventud Antoniana,Contreras,,,normal,RSSSF
-2000-01-0428,Cipolletti,Martínez,,,normal,RSSSF
-2000-01-0428,Cipolletti,Urbano,,,penalti,RSSSF
-2000-01-0428,Racing de Córdoba,Leiva,,,normal,RSSSF
-2000-01-0428,Racing de Córdoba,Caminos,,,normal,RSSSF
-2000-01-0429,San Martín de Mendoza,Demaría,,,normal,RSSSF
-2000-01-0429,San Martín de Mendoza,Raggio,,,penalti,RSSSF
-2000-01-0429,San Martín de Mendoza,Córdoba,,,normal,RSSSF
-2000-01-0430,Almirante Brown de Arrecifes,Guerra,,,normal,RSSSF
-2000-01-0431,Central Córdoba de Rosario,Jeandet,,,normal,RSSSF
-2000-01-0431,Central Córdoba de Rosario,Jeandet,,,normal,RSSSF
-2000-01-0431,Central Córdoba de Rosario,Medina,,,normal,RSSSF
-2000-01-0431,Central Córdoba de Rosario,Aira,,,penalti,RSSSF
-2000-01-0432,Platense,Formidábile,,,normal,RSSSF
-2000-01-0433,San Martín de San Juan,Molina,,,normal,RSSSF
-2000-01-0433,San Martín de San Juan,Buena,,,normal,RSSSF
-2000-01-0433,Nueva Chicago,Jesús,,,normal,RSSSF
-2000-01-0433,Nueva Chicago,Barbona,,,normal,RSSSF
-2000-01-0434,Racing de Córdoba,Capdevilla,,,normal,RSSSF
-2000-01-0434,Racing de Córdoba,Rezzónico,,,normal,RSSSF
-2000-01-0434,Central Córdoba de Rosario,Zabala,,,normal,RSSSF
-2000-01-0436,Nueva Chicago,Herbella,,,normal,RSSSF
-2000-01-0438,Gimnasia de Concepción del Uruguay,Bernal,,,normal,RSSSF
-2000-01-0439,Almirante Brown de Arrecifes,Martínez,,,normal,RSSSF
-2000-01-0439,San Martín de Mendoza,Bermegui,,,normal,RSSSF
-2000-01-0440,Central Córdoba de Rosario,Santa Cruz,,,penalti,RSSSF
-2000-01-0440,Instituto,W. Jiménez,,,normal,RSSSF
-2000-01-0440,Instituto,Antuña,,,normal,RSSSF
-2000-01-0440,Instituto,Rimoldi,,,normal,RSSSF
-2000-01-0441,Nueva Chicago,C. Gómez,,,normal,RSSSF
-2000-01-0441,Nueva Chicago,Sánchez,,,normal,RSSSF
-2000-01-0442,Instituto,Amato,,,normal,RSSSF
-2000-01-0442,Instituto,D. Jiménez,,,normal,RSSSF
-2000-01-0442,Instituto,D. Jiménez,,,normal,RSSSF
-2000-01-0442,Central Córdoba de Rosario,Jeandet,,,normal,RSSSF
-2000-01-0444,Nueva Chicago,O. Gómez,,,normal,RSSSF
-2000-01-0445,San Martín de Mendoza,Bermegui,,,normal,RSSSF
-2000-01-0447,Instituto,Amato,,,normal,RSSSF
-2000-01-0447,Instituto,Amato,,,normal,RSSSF
-2000-01-0447,Instituto,Rimoldi,,,normal,RSSSF
-2000-01-0447,San Martín de Mendoza,García Agg: 3-2,,,normal,RSSSF
-2000-01-0448,Nueva Chicago,Manrique,,,normal,RSSSF
-2000-01-0449,Instituto,Felicia,,,normal,RSSSF
-2000-01-0449,Instituto,Brusco,,,penalti,RSSSF
-2000-01-0449,Nueva Chicago,Sánchez,,,normal,RSSSF
-2000-01-0449,Nueva Chicago,O. Gómez,,,normal,RSSSF
-2000-01-0449,Nueva Chicago,O. Gómez,,,normal,RSSSF
-2000-01-0450,Quilmes,Alayes,,,normal,RSSSF
-2000-01-0454,Quilmes,Bordi,,,normal,RSSSF
-2000-01-0455,Banfield,Sanguinetti,,,normal,RSSSF
-2000-01-0455,Banfield,Leeb,,,normal,RSSSF
-2000-01-0455,Instituto,D. Jiménez,,,normal,RSSSF
-2000-01-0455,Instituto,Smigiel,,,normal,RSSSF
-2000-01-0457,Instituto,D. Jiménez,,,normal,RSSSF
-2000-01-0457,Banfield,González,,,normal,RSSSF
-2000-01-0457,Banfield,Sánchez,,,penalti,RSSSF
-2000-01-0458,Banfield,Leeb,,,normal,RSSSF
-2000-01-0458,Banfield,Forestello,,,normal,RSSSF
-2000-01-0458,Quilmes,Clementz,,,normal,RSSSF
-2000-01-0459,Quilmes,Giampietri,,,normal,RSSSF
-2000-01-0459,Quilmes,Giampietri,,,normal,RSSSF
-2000-01-0459,Banfield,Sánchez,,,penalti,RSSSF
+2000-01-0335,Almirante Brown de Arrecifes,Lezcano,,,normal,RSSSF
+2000-01-0335,Almirante Brown de Arrecifes,Pizarro,,,normal,RSSSF
+2000-01-0335,Almirante Brown de Arrecifes,Castano,,,normal,RSSSF
+2000-01-0335,Instituto,Felicia,,,normal,RSSSF
+2000-01-0335,Instituto,D. Jiménez,,,normal,RSSSF
+2000-01-0336,Olimpo,Delorte,,,normal,RSSSF
+2000-01-0336,Olimpo,Pais,,,normal,RSSSF
+2000-01-0336,Gimnasia de Concepción del Uruguay,Iglesias,,,normal,RSSSF
+2000-01-0336,Gimnasia de Concepción del Uruguay,Leguizamón,,,normal,RSSSF
+2000-01-0337,Atlético Rafaela,Torres,,,normal,RSSSF
+2000-01-0337,Atlético Rafaela,Torres,,,normal,RSSSF
+2000-01-0337,Atlético Rafaela,Semino,,,normal,RSSSF
+2000-01-0337,Racing de Córdoba,Capdevilla,,,normal,RSSSF
+2000-01-0337,Racing de Córdoba,Capdevilla,,,normal,RSSSF
+2000-01-0338,General Paz Juniors,Díaz,,,normal,RSSSF
+2000-01-0340,San Martín de Tucumán,Ortiz,,,penalti,RSSSF
+2000-01-0340,San Martín de Tucumán,Ruiz,,,normal,RSSSF
+2000-01-0341,Juventud Antoniana,Silva,,,penalti,RSSSF
+2000-01-0341,San Martín de San Juan,Marini,,,normal,RSSSF
+2000-01-0341,San Martín de San Juan,Buena,,,normal,RSSSF
+2000-01-0342,San Martín de Mendoza,Bermegui,,,normal,RSSSF
+2000-01-0342,San Martín de Mendoza,Bermegui,,,normal,RSSSF
+2000-01-0342,San Martín de Mendoza,García,,,normal,RSSSF
+2000-01-0342,San Martín de Mendoza,Villalba,,,normal,RSSSF
+2000-01-0342,Villa Mitre,Larroque,,,penalti,RSSSF
+2000-01-0342,Villa Mitre,Gerk,,,normal,RSSSF
+2000-01-0343,Gimnasia de Concepción del Uruguay,Montalbetti,,,normal,RSSSF
+2000-01-0344,Racing de Córdoba,Bértola,,,normal,RSSSF
+2000-01-0345,Gimnasia de Jujuy,Testa,,,normal,RSSSF
+2000-01-0345,Gimnasia de Jujuy,Balvorín,,,normal,RSSSF
+2000-01-0345,San Martín de Tucumán,Contreras,,,normal,RSSSF
+2000-01-0346,Villa Mitre,Severini,,,normal,RSSSF
+2000-01-0346,Villa Mitre,Gerk,,,normal,RSSSF
+2000-01-0346,Almirante Brown de Arrecifes,Lovera,,,normal,RSSSF
+2000-01-0346,Almirante Brown de Arrecifes,Lovera,,,normal,RSSSF
+2000-01-0350,Independiente Rivadavia,Del Bosco,,,normal,RSSSF
+2000-01-0350,Independiente Rivadavia,Favre,,,normal,RSSSF
+2000-01-0350,Godoy Cruz,Abaurre,,,normal,RSSSF
+2000-01-0350,Godoy Cruz,Abaurre,,,normal,RSSSF
+2000-01-0351,Almirante Brown de Arrecifes,Lovera,,,normal,RSSSF
+2000-01-0351,Almirante Brown de Arrecifes,Lovera,,,normal,RSSSF
+2000-01-0351,Almirante Brown de Arrecifes,Lezcano,,,penalti,RSSSF
+2000-01-0351,Almirante Brown de Arrecifes,Martínez,,,normal,RSSSF
+2000-01-0351,Cipolletti,Dupre,,,normal,RSSSF
+2000-01-0352,General Paz Juniors,Colazo,,,normal,RSSSF
+2000-01-0352,General Paz Juniors,Díaz,,,normal,RSSSF
+2000-01-0352,General Paz Juniors,Dertycia,,,normal,RSSSF
+2000-01-0352,Villa Mitre,Minor,,,normal,RSSSF
+2000-01-0352,Villa Mitre,Severini,,,normal,RSSSF
+2000-01-0352,Villa Mitre,Boggio,,,penalti,RSSSF
+2000-01-0352,Villa Mitre,Hidalgo,,,normal,RSSSF
+2000-01-0353,Atlético Rafaela,Torres,,,normal,RSSSF
+2000-01-0353,Independiente Rivadavia,Álvarez,,,normal,RSSSF
+2000-01-0353,Independiente Rivadavia,Del Bosco,,,normal,RSSSF
+2000-01-0354,Olimpo,Delorte,,,normal,RSSSF
+2000-01-0354,Olimpo,Delorte,,,normal,RSSSF
+2000-01-0354,Olimpo,Martínez,,,normal,RSSSF
+2000-01-0354,Atlético Tucumán,Márquez,,,normal,RSSSF
+2000-01-0356,Godoy Cruz,Dillon,,,penalti,RSSSF
+2000-01-0356,Gimnasia de Jujuy,Almaraz,,,normal,RSSSF
+2000-01-0357,Juventud Antoniana,Silva,,,penalti,RSSSF
+2000-01-0357,Juventud Antoniana,Aguirre,,,normal,RSSSF
+2000-01-0357,Racing de Córdoba,Watson,,,normal,RSSSF
+2000-01-0357,Racing de Córdoba,Watson,,,normal,RSSSF
+2000-01-0357,Racing de Córdoba,Salas,,,normal,RSSSF
+2000-01-0358,San Martín de San Juan,Marini,,,penalti,RSSSF
+2000-01-0358,San Martín de San Juan,Marini,,,normal,RSSSF
+2000-01-0358,San Martín de San Juan,Laciar,,,normal,RSSSF
+2000-01-0358,San Martín de San Juan,Cavallero,,,normal,RSSSF
+2000-01-0360,Racing de Córdoba,Watson,,,normal,RSSSF
+2000-01-0360,Racing de Córdoba,Becerra,,,penalti,RSSSF
+2000-01-0360,San Martín de San Juan,Berza,,,normal,RSSSF
+2000-01-0361,Villa Mitre,Salas,,,normal,RSSSF
+2000-01-0361,Villa Mitre,Gerk,,,normal,RSSSF
+2000-01-0361,San Martín de Tucumán,Contreras,,,normal,RSSSF
+2000-01-0362,Gimnasia de Jujuy,Czornomaz,,,penalti,RSSSF
+2000-01-0363,Instituto,Antuña,,,normal,RSSSF
+2000-01-0363,Instituto,Ríos,,,normal,RSSSF
+2000-01-0364,Atlético Tucumán,Márquez,,,normal,RSSSF
+2000-01-0364,Atlético Tucumán,Pavón,,,normal,RSSSF
+2000-01-0364,Atlético Tucumán,Pavón,,,normal,RSSSF
+2000-01-0364,Atlético Tucumán,Rami,,,normal,RSSSF
+2000-01-0364,Juventud Antoniana,Alfaro,,,normal,RSSSF
+2000-01-0365,Cipolletti,Homann,,,normal,RSSSF
+2000-01-0365,Cipolletti,Homann,,,normal,RSSSF
+2000-01-0365,General Paz Juniors,Dertycia,,,normal,RSSSF
+2000-01-0366,Independiente Rivadavia,Favre,,,normal,RSSSF
+2000-01-0366,Independiente Rivadavia,Real,,,normal,RSSSF
+2000-01-0367,San Martín de San Juan,Molina,,,normal,RSSSF
+2000-01-0367,Atlético Tucumán,Ábalos,,,normal,RSSSF
+2000-01-0368,San Martín de Tucumán,Díaz,,,normal,RSSSF
+2000-01-0368,San Martín de Tucumán,Ruiz,,,normal,RSSSF
+2000-01-0368,Cipolletti,Díaz,,,contra,RSSSF
+2000-01-0368,Cipolletti,Amorone,,,normal,RSSSF
+2000-01-0368,Cipolletti,Urbano,,,normal,RSSSF
+2000-01-0369,Godoy Cruz,Dillon,,,normal,RSSSF
+2000-01-0369,Godoy Cruz,Oldrá,,,normal,RSSSF
+2000-01-0369,Godoy Cruz,Abaurre,,,normal,RSSSF
+2000-01-0369,Villa Mitre,Minor,,,normal,RSSSF
+2000-01-0369,Villa Mitre,Severini,,,normal,RSSSF
+2000-01-0370,Juventud Antoniana,Jara,,,normal,RSSSF
+2000-01-0371,General Paz Juniors,Módica,,,normal,RSSSF
+2000-01-0371,General Paz Juniors,Maruán,,,normal,RSSSF
+2000-01-0371,San Martín de Mendoza,Villalba,,,normal,RSSSF
+2000-01-0371,San Martín de Mendoza,Bermegui,,,normal,RSSSF
+2000-01-0372,Gimnasia de Concepción del Uruguay,Leguizamón,,,normal,RSSSF
+2000-01-0372,Gimnasia de Concepción del Uruguay,Casal,,,normal,RSSSF
+2000-01-0372,Racing de Córdoba,Watson,,,normal,RSSSF
+2000-01-0373,Atlético Rafaela,Torres,,,normal,RSSSF
+2000-01-0373,Atlético Rafaela,F. Sánchez,,,normal,RSSSF
+2000-01-0373,Atlético Rafaela,Rosín,,,normal,RSSSF
+2000-01-0373,Instituto,Barrionuevo,,,normal,RSSSF
+2000-01-0373,Instituto,D. Jiménez,,,normal,RSSSF
+2000-01-0373,Instituto,D. Jiménez,,,normal,RSSSF
+2000-01-0373,Instituto,C. Sánchez,,,normal,RSSSF
+2000-01-0373,Instituto,Ríos,,,normal,RSSSF
+2000-01-0374,Olimpo,Pais,,,normal,RSSSF
+2000-01-0374,Gimnasia de Jujuy,Balvorín,,,normal,RSSSF
+2000-01-0374,Gimnasia de Jujuy,Sartori,,,normal,RSSSF
+2000-01-0375,Almirante Brown de Arrecifes,Osella,,,normal,RSSSF
+2000-01-0376,San Martín de Tucumán,Acosta] Score allowed to stand,,,normal,RSSSF
+2000-01-0377,Cipolletti,Urbano,,,penalti,RSSSF
+2000-01-0377,Cipolletti,Urbano,,,normal,RSSSF
+2000-01-0377,Godoy Cruz,Dillon,,,normal,RSSSF
+2000-01-0377,Godoy Cruz,Abaurre,,,normal,RSSSF
+2000-01-0377,Godoy Cruz,Oste,,,normal,RSSSF
+2000-01-0377,Godoy Cruz,Martínez,,,normal,RSSSF
+2000-01-0378,Villa Mitre,Severini,,,normal,RSSSF
+2000-01-0378,Villa Mitre,Luppino,,,normal,RSSSF
+2000-01-0378,Atlético Rafaela,Torres,,,normal,RSSSF
+2000-01-0379,Instituto,Felicia,,,normal,RSSSF
+2000-01-0379,Instituto,Amato,,,normal,RSSSF
+2000-01-0380,Gimnasia de Jujuy,Sartori,,,normal,RSSSF
+2000-01-0380,Gimnasia de Jujuy,Czornomaz,,,normal,RSSSF
+2000-01-0380,Juventud Antoniana,Pérez,,,normal,RSSSF
+2000-01-0381,Atlético Tucumán,Ávalos,,,normal,RSSSF
+2000-01-0381,Gimnasia de Concepción del Uruguay,Grelak,,,normal,RSSSF
+2000-01-0382,Independiente Rivadavia,García,,,normal,RSSSF
+2000-01-0382,San Martín de San Juan,Buena,,,normal,RSSSF
+2000-01-0383,Atlético Rafaela,Torres,,,normal,RSSSF
+2000-01-0383,Atlético Rafaela,Torres,,,normal,RSSSF
+2000-01-0383,Atlético Rafaela,Torres,,,normal,RSSSF
+2000-01-0383,Atlético Rafaela,Rosín,,,normal,RSSSF
+2000-01-0383,Atlético Rafaela,Rosín,,,normal,RSSSF
+2000-01-0383,Atlético Rafaela,Barrientos,,,normal,RSSSF
+2000-01-0383,Atlético Rafaela,Morales,,,contra,RSSSF
+2000-01-0383,Cipolletti,San Martín,,,normal,RSSSF
+2000-01-0384,Gimnasia de Concepción del Uruguay,Grelak,,,penalti,RSSSF
+2000-01-0385,Almirante Brown de Arrecifes,Garate,,,normal,RSSSF
+2000-01-0385,Almirante Brown de Arrecifes,Guerra,,,normal,RSSSF
+2000-01-0387,San Martín de San Juan,Buena,,,normal,RSSSF
+2000-01-0387,Gimnasia de Jujuy,Czornomaz,,,normal,RSSSF
+2000-01-0389,Godoy Cruz,Dillon,,,penalti,RSSSF
+2000-01-0389,San Martín de Mendoza,Arrieta,,,normal,RSSSF
+2000-01-0390,Olimpo,Martínez,,,normal,RSSSF
+2000-01-0391,Atlético Rafaela,Torres,,,normal,RSSSF
+2000-01-0393,Olimpo,Delorte,,,normal,RSSSF
+2000-01-0393,San Martín de Mendoza,Panella,,,normal,RSSSF
+2000-01-0394,Juventud Antoniana,Alfaro,,,normal,RSSSF
+2000-01-0394,Juventud Antoniana,Velarde,,,normal,RSSSF
+2000-01-0394,Juventud Antoniana,Silva,,,normal,RSSSF
+2000-01-0394,Cipolletti,Homann,,,normal,RSSSF
+2000-01-0394,Cipolletti,Urbano,,,normal,RSSSF
+2000-01-0395,San Martín de San Juan,Laciar,,,normal,RSSSF
+2000-01-0395,San Martín de San Juan,Marini,,,normal,RSSSF
+2000-01-0395,Villa Mitre,Severini,,,normal,RSSSF
+2000-01-0396,Racing de Córdoba,Watson,,,normal,RSSSF
+2000-01-0396,Racing de Córdoba,Watson,,,normal,RSSSF
+2000-01-0396,Racing de Córdoba,Sartori,,,contra,RSSSF
+2000-01-0396,Racing de Córdoba,Becerra,,,penalti,RSSSF
+2000-01-0397,Godoy Cruz,Dillon,,,penalti,RSSSF
+2000-01-0397,Godoy Cruz,Almeida,,,normal,RSSSF
+2000-01-0397,Godoy Cruz,Abaurre,,,normal,RSSSF
+2000-01-0397,Godoy Cruz,Oldrá,,,normal,RSSSF
+2000-01-0397,General Paz Juniors,Dertycia,,,penalti,RSSSF
+2000-01-0397,General Paz Juniors,Alarcón,,,normal,RSSSF
+2000-01-0398,Gimnasia de Concepción del Uruguay,Barrionuevo,,,contra,RSSSF
+2000-01-0398,Instituto,Cervera,,,normal,RSSSF
+2000-01-0399,Olimpo,Grecco,,,normal,RSSSF
+2000-01-0399,Olimpo,Álvarez,,,normal,RSSSF
+2000-01-0400,Gimnasia de Jujuy,Cravero,,,normal,RSSSF
+2000-01-0400,Atlético Tucumán,Bustamante,,,normal,RSSSF
+2000-01-0401,Cipolletti,Morales,,,normal,RSSSF
+2000-01-0401,San Martín de San Juan,Gómez,,,normal,RSSSF
+2000-01-0402,Juventud Antoniana,Romay,,,normal,RSSSF
+2000-01-0403,General Paz Juniors,Módica,,,normal,RSSSF
+2000-01-0403,Atlético Rafaela,Barrientos,,,normal,RSSSF
+2000-01-0403,Atlético Rafaela,Rosín,,,normal,RSSSF
+2000-01-0404,San Martín de Tucumán,Contreras,,,normal,RSSSF
+2000-01-0404,San Martín de Tucumán,Ruiz,,,normal,RSSSF
+2000-01-0404,Godoy Cruz,Hormaechea,,,normal,RSSSF
+2000-01-0405,Villa Mitre,Larroque,,,penalti,RSSSF
+2000-01-0405,Gimnasia de Concepción del Uruguay,Monge,,,normal,RSSSF
+2000-01-0405,Gimnasia de Concepción del Uruguay,Bernal,,,normal,RSSSF
+2000-01-0405,Gimnasia de Concepción del Uruguay,Casal,,,normal,RSSSF
+2000-01-0406,Instituto,Antuña,,,normal,RSSSF
+2000-01-0406,Instituto,Amato,,,normal,RSSSF
+2000-01-0406,Instituto,Amato,,,normal,RSSSF
+2000-01-0406,Instituto,Smiegel,,,normal,RSSSF
+2000-01-0407,Gimnasia de Jujuy,Herrera,,,normal,RSSSF
+2000-01-0407,Gimnasia de Concepción del Uruguay,Iglesias,,,normal,RSSSF
+2000-01-0408,Instituto,Jiménez,,,normal,RSSSF
+2000-01-0408,Instituto,Amato,,,normal,RSSSF
+2000-01-0408,San Martín de San Juan,Buena,,,normal,RSSSF
+2000-01-0410,Cipolletti,Urbano,,,normal,RSSSF
+2000-01-0410,Cipolletti,Urbano,,,normal,RSSSF
+2000-01-0410,Olimpo,Delorte,,,normal,RSSSF
+2000-01-0411,San Martín de Mendoza,Panella,,,normal,RSSSF
+2000-01-0411,San Martín de Mendoza,Raggio,,,normal,RSSSF
+2000-01-0411,Atlético Rafaela,Torres,,,normal,RSSSF
+2000-01-0412,Almirante Brown de Arrecifes,Guerra,,,normal,RSSSF
+2000-01-0412,Almirante Brown de Arrecifes,Lezcano,,,penalti,RSSSF
+2000-01-0412,Godoy Cruz,Dillon,,,penalti,RSSSF
+2000-01-0412,Godoy Cruz,Dillon,,,normal,RSSSF
+2000-01-0413,General Paz Juniors,Migliori,,,normal,RSSSF
+2000-01-0413,General Paz Juniors,Ríos,,,normal,RSSSF
+2000-01-0413,General Paz Juniors,Pizarro,,,penalti,RSSSF
+2000-01-0413,San Martín de Tucumán,Ruiz,,,normal,RSSSF
+2000-01-0413,San Martín de Tucumán,Ruiz,,,normal,RSSSF
+2000-01-0414,Independiente Rivadavia,Paratore,,,normal,RSSSF
+2000-01-0414,Independiente Rivadavia,Paratore,,,normal,RSSSF
+2000-01-0414,Independiente Rivadavia,Lemes,,,normal,RSSSF
+2000-01-0416,Atlético Rafaela,Del Bono,,,normal,RSSSF
+2000-01-0416,Atlético Rafaela,Torres,,,normal,RSSSF
+2000-01-0416,Atlético Rafaela,Torres,,,normal,RSSSF
+2000-01-0416,Atlético Rafaela,Godinovic,,,normal,RSSSF
+2000-01-0416,San Martín de Tucumán,César,,,normal,RSSSF
+2000-01-0416,San Martín de Tucumán,Argañaraz,,,normal,RSSSF
+2000-01-0417,Olimpo,Álvarez,,,normal,RSSSF
+2000-01-0417,Olimpo,Pais,,,normal,RSSSF
+2000-01-0417,General Paz Juniors,Elúa,,,normal,RSSSF
+2000-01-0417,General Paz Juniors,Ríos,,,normal,RSSSF
+2000-01-0417,General Paz Juniors,Maruán,,,normal,RSSSF
+2000-01-0418,Atlético Tucumán,San Román,,,normal,RSSSF
+2000-01-0418,Instituto,Felicia,,,normal,RSSSF
+2000-01-0419,San Martín de San Juan,Buena,,,normal,RSSSF
+2000-01-0419,San Martín de Mendoza,Villalba,,,normal,RSSSF
+2000-01-0419,San Martín de Mendoza,Villalba,,,normal,RSSSF
+2000-01-0420,Racing de Córdoba,Capdevilla,,,normal,RSSSF
+2000-01-0420,Racing de Córdoba,Salas,,,normal,RSSSF
+2000-01-0422,Gimnasia de Jujuy,Piro,,,normal,RSSSF
+2000-01-0422,Gimnasia de Jujuy,Saccone,,,normal,RSSSF
+2000-01-0423,Instituto,D. Jiménez,,,penalti,RSSSF
+2000-01-0423,Instituto,D. Jiménez,,,normal,RSSSF
+2000-01-0423,Instituto,Antuña,,,normal,RSSSF
+2000-01-0423,Instituto,W. Jiménez,,,normal,RSSSF
+2000-01-0423,Independiente Rivadavia,Lucero,,,normal,RSSSF
+2000-01-0424,Almirante Brown de Arrecifes,Lezcano,,,normal,RSSSF
+2000-01-0424,San Martín de San Juan,Marini,,,normal,RSSSF
+2000-01-0424,San Martín de San Juan,Berza,,,normal,RSSSF
+2000-01-0425,Villa Mitre,Zwenger,,,normal,RSSSF
+2000-01-0425,Villa Mitre,Pelanda,,,normal,RSSSF
+2000-01-0425,Atlético Tucumán,Osores,,,normal,RSSSF
+2000-01-0426,Godoy Cruz,Martínez,,,normal,RSSSF
+2000-01-0426,Godoy Cruz,Torresi,,,normal,RSSSF
+2000-01-0426,Godoy Cruz,Oste,,,normal,RSSSF
+2000-01-0426,Godoy Cruz,Dillon,,,normal,RSSSF
+2000-01-0426,Atlético Rafaela,Torres,,,normal,RSSSF
+2000-01-0426,Atlético Rafaela,Godinovich,,,normal,RSSSF
+2000-01-0427,San Martín de Tucumán,Acosta,,,normal,RSSSF
+2000-01-0427,San Martín de Tucumán,Acosta,,,normal,RSSSF
+2000-01-0427,San Martín de Tucumán,Pereyra,,,normal,RSSSF
+2000-01-0428,General Paz Juniors,Ríos,,,normal,RSSSF
+2000-01-0428,Juventud Antoniana,Silva,,,normal,RSSSF
+2000-01-0428,Juventud Antoniana,Contreras,,,normal,RSSSF
+2000-01-0429,Cipolletti,Martínez,,,normal,RSSSF
+2000-01-0429,Cipolletti,Urbano,,,penalti,RSSSF
+2000-01-0429,Racing de Córdoba,Leiva,,,normal,RSSSF
+2000-01-0429,Racing de Córdoba,Caminos,,,normal,RSSSF
+2000-01-0430,San Martín de Mendoza,Demaría,,,normal,RSSSF
+2000-01-0430,San Martín de Mendoza,Raggio,,,penalti,RSSSF
+2000-01-0430,San Martín de Mendoza,Córdoba,,,normal,RSSSF
+2000-01-0431,Almirante Brown de Arrecifes,Guerra,,,normal,RSSSF
+2000-01-0432,Central Córdoba de Rosario,Jeandet,,,normal,RSSSF
+2000-01-0432,Central Córdoba de Rosario,Jeandet,,,normal,RSSSF
+2000-01-0432,Central Córdoba de Rosario,Medina,,,normal,RSSSF
+2000-01-0432,Central Córdoba de Rosario,Aira,,,penalti,RSSSF
+2000-01-0433,Platense,Formidábile,,,normal,RSSSF
+2000-01-0434,San Martín de San Juan,Molina,,,normal,RSSSF
+2000-01-0434,San Martín de San Juan,Buena,,,normal,RSSSF
+2000-01-0434,Nueva Chicago,Jesús,,,normal,RSSSF
+2000-01-0434,Nueva Chicago,Barbona,,,normal,RSSSF
+2000-01-0435,Racing de Córdoba,Capdevilla,,,normal,RSSSF
+2000-01-0435,Racing de Córdoba,Rezzónico,,,normal,RSSSF
+2000-01-0435,Central Córdoba de Rosario,Zabala,,,normal,RSSSF
+2000-01-0437,Nueva Chicago,Herbella,,,normal,RSSSF
+2000-01-0439,Gimnasia de Concepción del Uruguay,Bernal,,,normal,RSSSF
+2000-01-0440,Almirante Brown de Arrecifes,Martínez,,,normal,RSSSF
+2000-01-0440,San Martín de Mendoza,Bermegui,,,normal,RSSSF
+2000-01-0441,Central Córdoba de Rosario,Santa Cruz,,,penalti,RSSSF
+2000-01-0441,Instituto,W. Jiménez,,,normal,RSSSF
+2000-01-0441,Instituto,Antuña,,,normal,RSSSF
+2000-01-0441,Instituto,Rimoldi,,,normal,RSSSF
+2000-01-0442,Nueva Chicago,C. Gómez,,,normal,RSSSF
+2000-01-0442,Nueva Chicago,Sánchez,,,normal,RSSSF
+2000-01-0443,Instituto,Amato,,,normal,RSSSF
+2000-01-0443,Instituto,D. Jiménez,,,normal,RSSSF
+2000-01-0443,Instituto,D. Jiménez,,,normal,RSSSF
+2000-01-0443,Central Córdoba de Rosario,Jeandet,,,normal,RSSSF
+2000-01-0445,Nueva Chicago,O. Gómez,,,normal,RSSSF
+2000-01-0446,San Martín de Mendoza,Bermegui,,,normal,RSSSF
+2000-01-0448,Instituto,Amato,,,normal,RSSSF
+2000-01-0448,Instituto,Amato,,,normal,RSSSF
+2000-01-0448,Instituto,Rimoldi,,,normal,RSSSF
+2000-01-0448,San Martín de Mendoza,García Agg: 3-2,,,normal,RSSSF
+2000-01-0449,Nueva Chicago,Manrique,,,normal,RSSSF
+2000-01-0450,Instituto,Felicia,,,normal,RSSSF
+2000-01-0450,Instituto,Brusco,,,penalti,RSSSF
+2000-01-0450,Nueva Chicago,Sánchez,,,normal,RSSSF
+2000-01-0450,Nueva Chicago,O. Gómez,,,normal,RSSSF
+2000-01-0450,Nueva Chicago,O. Gómez,,,normal,RSSSF
+2000-01-0451,Quilmes,Alayes,,,normal,RSSSF
+2000-01-0455,Quilmes,Bordi,,,normal,RSSSF
+2000-01-0456,Banfield,Sanguinetti,,,normal,RSSSF
+2000-01-0456,Banfield,Leeb,,,normal,RSSSF
+2000-01-0456,Instituto,D. Jiménez,,,normal,RSSSF
+2000-01-0456,Instituto,Smigiel,,,normal,RSSSF
+2000-01-0458,Instituto,D. Jiménez,,,normal,RSSSF
+2000-01-0458,Banfield,González,,,normal,RSSSF
+2000-01-0458,Banfield,Sánchez,,,penalti,RSSSF
 2000-01-0459,Banfield,Leeb,,,normal,RSSSF
-2000-01-0459,Banfield,Del Río,,,normal,RSSSF
 2000-01-0459,Banfield,Forestello,,,normal,RSSSF
+2000-01-0459,Quilmes,Clementz,,,normal,RSSSF
+2000-01-0460,Quilmes,Giampietri,,,normal,RSSSF
+2000-01-0460,Quilmes,Giampietri,,,normal,RSSSF
+2000-01-0460,Banfield,Sánchez,,,penalti,RSSSF
+2000-01-0460,Banfield,Leeb,,,normal,RSSSF
+2000-01-0460,Banfield,Del Río,,,normal,RSSSF
+2000-01-0460,Banfield,Forestello,,,normal,RSSSF
 2001-02-0002,Almagro,Figueroa,,,normal,RSSSF
 2001-02-0002,Almagro,Acciari,,,normal,RSSSF
 2001-02-0002,Almagro,Watson,,,penalti,RSSSF

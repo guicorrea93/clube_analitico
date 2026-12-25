@@ -98,8 +98,8 @@ Gerado por `python coleta/par-2/importar.py`. Pacote em `data/coleta/par-2/pacot
 | 1997 | 0 | 0 (0) | 0 | 0 | 0 / 0 | 12 de Octubre | - |
 | 1998 | 3 | 4 (4) | 6 | 0 | 0 / 0 | Resistencia | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1999 | 4 | 2 (2) | 9 | 0 | 0 / 0 | Universal de Encarnación | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2000 | 16 | 65 (65) | 227 | 0 | 0 / 0 | Libertad | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2001 | 16 | 142 (142) | 404 | 1 | 2 / 1 | Deportivo Recoleta | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2000 | 16 | 68 (68) | 227 | 0 | 0 / 0 | Libertad | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2001 | 16 | 144 (144) | 404 | 1 | 3 / 0 | Deportivo Recoleta | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2002 | 14 | 190 (190) | 507 | 19 | 3 / 0 | Tacuary | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2003 | 12 | 142 (142) | 370 | 356 | 2 / 1 | Nacional de Asunción | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2004 | 10 | 90 (90) | 238 | 234 | 1 / 0 | 3 de Febrero | RSSSF (para04) |
@@ -467,10 +467,12 @@ Gerado por `python coleta/par-2/importar.py`. Pacote em `data/coleta/par-2/pacot
 ### 1998
 
 - Jogos parciais: só as semifinais e a final (Wikipédia em espanhol); a fase de grupos e as quartas não têm placar em fonte nenhuma, e a semifinal Sport Colombia x Sportivo Iteño está sem placar na página.
+- rebaixados das fontes não reconhecidos como clube desta edição: 8 de Diciembre de Caacupé (8 de Diciembre, fora da edição); Club Social; Deportivo Coronel Oviedo; Olimpia de Itá (Olimpia de Itá, fora da edição)
 
 ### 1999
 
 - Jogos parciais: só a 5ª rodada da liguilla final (dois jogos) e a tabela dela (RSSSF): os grupos e as outras rodadas não têm jogos em fonte nenhuma.
+- rebaixados das fontes não reconhecidos como clube desta edição: Atlético Juventud; General Caballero CG (General Caballero, fora da edição); Sportivo Obrero SJM
 
 ### 2000
 
@@ -481,54 +483,66 @@ Gerado por `python coleta/par-2/importar.py`. Pacote em `data/coleta/par-2/pacot
 - tabela para00:670 fora da conferência: tabela do grupo depois da 7ª rodada (só o 1º turno; a página não traz a do grupo inteiro), sem como conferir
 - tabela wiki-es_2000:185 fora da conferência: tabela do grupo depois da 7ª rodada (só o 1º turno; a página não traz a do grupo inteiro), sem como conferir
 - tabela wiki-es_2000:301 fora da conferência: tabela do grupo depois da 7ª rodada (só o 1º turno; a página não traz a do grupo inteiro), sem como conferir
+- rebaixados: RSSSF x Wikipédia: 12 de Octubre de Santo Domingo só na Wikipédia (ficha da Wikipédia (es_2000)); marcado (não joga a edição seguinte)
+- rebaixados: RSSSF x Wikipédia: Sport Barrio Guaraní só na Wikipédia (ficha da Wikipédia (es_2000)); marcado (não joga a edição seguinte)
+- rebaixados das fontes não reconhecidos como clube desta edição: Sport Barrio Guaraní 12 de Octubre SD (RSSSF para00:751); Universal (RSSSF para00:756; Universal de Encarnación, fora da edição)
+- rebaixados: 12 de Octubre de Santo Domingo, Sport Barrio Guaraní (fontes: Wikipédia)
+- W.O./pontos para o visitante — Cerro Porteño PF River Plate de Asunción (2000-03-19)
+- W.O./pontos para o visitante — Deportivo Recoleta Atlético Tembetary (2000-03-19)
+- W.O./pontos para o visitante — Rubio Ñu 2 de Mayo (2000-03-19)
 
 ### 2001
 
 - 4 clubes com um jogo a menos que a tabela: dois jogos da página não têm placar ("River Plate lt Gen. Caballero", "Rubio Ñu lt 3 de Febrero": só quem perdeu) e ficam fora; as tabelas contam os dois.
-- tabela publicada x jogos — para01:568: 3 de Febrero tabela [14, 5, 5, 4, 24, 22] jogos [13, 4, 5, 4, 24, 22] — faltam 1 jogo(s) do clube na página
-- tabela publicada x jogos — para01:568: River Plate de Asunción tabela [14, 4, 6, 4, 18, 18] jogos [13, 4, 6, 3, 18, 18] — faltam 1 jogo(s) do clube na página
-- tabela publicada x jogos — para01:568: General Caballero tabela [14, 4, 4, 6, 16, 24] jogos [13, 3, 4, 6, 16, 24] — faltam 1 jogo(s) do clube na página
-- tabela publicada x jogos — para01:568: Rubio Ñu tabela [14, 3, 3, 8, 14, 23] jogos [13, 3, 3, 7, 14, 23] — faltam 1 jogo(s) do clube na página
+- rebaixados: Atlético Tembetary, Cerro Porteño PF, Club Oriental (Paraguai), Rubio Ñu (fontes: Wikipédia)
+- W.O./pontos para o visitante — Rubio Ñu 3 de Febrero (2001-05-12)
+- W.O./pontos para o visitante — River Plate de Asunción General Caballero (2001-06-30)
 
 ### 2002
 
-- sem ocorrências
+- rebaixados: 2 de Mayo, Independiente de Campo Grande, Olimpia de Itá, Resistencia (fontes: Wikipédia e RSSSF)
 
 ### 2003
 
 - Deportivo Recoleta: a tabela da RSSSF tem 1 gol a mais para cada lado que os jogos da página.
 - tabela publicada x jogos — para03:609: Deportivo Recoleta tabela [22, 3, 8, 11, 21, 34] jogos [22, 3, 8, 11, 20, 33] — a outra tabela publicada (wiki-es_2003) fecha com os jogos: o erro é desta tabela
+- rebaixados: RSSSF x Wikipédia: Atlético Colegiales só na RSSSF (RSSSF (para03, linha 1048)); marcado (não joga a edição seguinte)
+- rebaixados: Atlético Colegiales, Deportivo Recoleta, Presidente Hayes, Sportivo Trinidense (fontes: RSSSF; Wikipédia e RSSSF)
 
 ### 2004
 
-- sem ocorrências
+- rebaixados: Cerro Corá, Sportivo San Lorenzo (fontes: Wikipédia e RSSSF)
 
 ### 2005
 
+- rebaixados: Pettirossi de Encarnación, River Plate de Asunción (fontes: Wikipédia e RSSSF)
 - abandonado/suspenso, sem valer — 2 de Mayo Sol de América (2005-06-17): abandoned at 1-0 in 52' due to
 
 ### 2006
 
-- sem ocorrências
+- rebaixados: Sport Colombia, Universal de Encarnación (fontes: Wikipédia e RSSSF)
 
 ### 2007
 
-- sem ocorrências
+- rebaixados: Choré Central, Martín Ledesma (fontes: Wikipédia e RSSSF)
 
 ### 2008
 
 - tabela publicada x jogos — wiki-es_2008:109: Rubio Ñu tabela [18, 8, 9, 1, 25, 11] jogos [18, 8, 9, 1, 24, 10] — a outra tabela publicada (para08) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — wiki-es_2008:109: Fernando de la Mora tabela [18, 5, 4, 9, 19, 28] jogos [18, 5, 4, 9, 18, 27] — a outra tabela publicada (para08) fecha com os jogos: o erro é desta tabela
+- rebaixados: Presidente Hayes (fontes: Wikipédia e RSSSF)
 
 ### 2009
 
 - tabela publicada x jogos — wiki-es_2009:179: Atlético Colegiales tabela [22, 10, 5, 7, 28, 20] jogos [22, 10, 5, 7, 29, 20] — a outra tabela publicada (para09) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — wiki-es_2009:179: Independiente de Campo Grande tabela [22, 8, 7, 7, 27, 20] jogos [22, 8, 7, 7, 27, 21] — a outra tabela publicada (para09) fecha com os jogos: o erro é desta tabela
+- rebaixados: Benjamín Aceval, Silvio Pettirossi (fontes: Wikipédia)
 
 ### 2010
 
 - tabela publicada x jogos — wiki-es_2010:286: Deportivo Capiatá tabela [26, 6, 11, 9, 27, 37] jogos [26, 6, 11, 9, 27, 36] — a outra tabela publicada (para2010) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — wiki-es_2010:286: Cerro Corá tabela [26, 6, 9, 11, 28, 31] jogos [26, 6, 9, 11, 27, 31] — a outra tabela publicada (para2010) fecha com os jogos: o erro é desta tabela
+- rebaixados: 2 de Mayo, Cerro Corá (fontes: Wikipédia e RSSSF)
 
 ### 2011
 
@@ -556,6 +570,7 @@ Gerado por `python coleta/par-2/importar.py`. Pacote em `data/coleta/par-2/pacot
 - corrigido — Deportivo Caaguazú x Cerro Porteño PF (2011-07-11): 2011: o Deportivo Caaguazú perdeu os pontos de quatro jogos (um jogador irregular; "ganó uno y empató tres", nota da tabela da Wikipédia em espanhol); os jogos são os das rodadas 12 a 16 em que ele pontuou, a única sequência que fecha com as notas e com os gols da tabela (que zera os gols do Caaguazú nesses jogos); Deportivo Caaguazú 1-1 Cerro Porteño PF (rodada 16)
 - corrigido — Cerro Porteño PF x Deportivo Capiatá (2011-08-07): o Deportivo Capiatá ganhou o protesto do jogo da rodada 19 (nota da tabela da Wikipédia: "tras ganar la protesta de su derrota contra Cerro Porteño PF"); o Soccerway dá vitória do Capiatá (1-2) e só assim fecha a tabela da RSSSF (Capiatá 12-8-6 39-26) (PAR2-009)
 - corrigido — Atlético Colegiales x Fernando de la Mora (2011-09-18): Soccerway (feed da página de resultados): 1-0 (a Wikipédia dá 0-1); fecha as linhas do Colegiales (7-12-7 23-28) e do Fernando de la Mora (7-10-9 28-29) na tabela da RSSSF (PAR2-010)
+- rebaixados: 12 de Octubre, Deportivo Caaguazú (fontes: Wikipédia e RSSSF)
 - W.O./pontos para o mandante — Sport Colombia 1-1 Deportivo Caaguazú (2011-06-05)
 - W.O./pontos para o visitante — Deportivo Caaguazú 1-1 Sportivo Carapeguá (2011-06-12)
 - W.O./pontos para o mandante — River Plate de Asunción 1-2 Deportivo Caaguazú (2011-07-03)
@@ -577,6 +592,7 @@ Gerado por `python coleta/par-2/importar.py`. Pacote em `data/coleta/par-2/pacot
 - corrigido — Deportivo Santaní x 29 de Setiembre (2012-09-29): data do Soccerway (a Wikipédia não dá data na rodada 28) (PAR2-011)
 - corrigido — Deportivo Capiatá x Fernando de la Mora (2012-09-29): data do Soccerway (a Wikipédia não dá data na rodada 28) (PAR2-011)
 - corrigido — Sport Colombia x Paranaense FC (2012-09-29): data do Soccerway (a Wikipédia não dá data na rodada 28) (PAR2-011)
+- rebaixados: 29 de Setiembre, Atlético Colegiales, Sportivo Iteño (fontes: Wikipédia e RSSSF)
 
 ### 2013
 
@@ -587,6 +603,7 @@ Gerado por `python coleta/par-2/importar.py`. Pacote em `data/coleta/par-2/pacot
 - tabela publicada x jogos — wiki-es_2013:264: River Plate de Asunción tabela [30, 6, 15, 9, 31, 40] jogos [29, 5, 14, 10, 28, 39] — faltam 1 jogo(s) do clube na página
 - corrigido — Martín Ledesma x Resistencia (2013-06-09): a página dá Sport Colombia (o Martín Ledesma x Sport Colombia já está na rodada 9 e falta o Martín Ledesma x Resistencia); 3-1 contra o Resistencia fecha as tabelas
 - corrigido — 3 de Febrero x Sportivo Trinidense (2013-10-06): a página dá Fernando de la Mora (o 3 de Febrero x Fernando de la Mora já está na rodada 25 e falta o 3 de Febrero x Sportivo Trinidense); 3-1 contra o Trinidense fecha as tabelas
+- rebaixados: 2 de Mayo, Fernando de la Mora, Martín Ledesma (fontes: Wikipédia e RSSSF)
 
 ### 2014
 
@@ -602,6 +619,7 @@ Gerado por `python coleta/par-2/importar.py`. Pacote em `data/coleta/par-2/pacot
 - corrigido — Cerro Porteño PF x Paranaense FC (2014-09-14): data do Soccerway (14/09/2014; a Wikipédia dá 14/08, um mês antes das rodadas 23 e 25) (PAR2-011)
 - corrigido — Sportivo Trinidense x Sport Colombia (2014-09-14): data do Soccerway (14/09/2014; a Wikipédia dá 14/08, um mês antes das rodadas 23 e 25) (PAR2-011)
 - corrigido — Sportivo Iteño x Independiente de Campo Grande (2014-09-14): data do Soccerway (14/09/2014; a Wikipédia dá 14/08, um mês antes das rodadas 23 e 25) (PAR2-011)
+- rebaixados: Cerro Porteño PF, Olimpia de Itá, Paranaense FC (fontes: Wikipédia e RSSSF)
 
 ### 2015
 
@@ -612,6 +630,7 @@ Gerado por `python coleta/par-2/importar.py`. Pacote em `data/coleta/par-2/pacot
 - corrigido — 3 de Febrero x Fernando de la Mora (2015-08-02): o 3 de Febrero ganhou um protesto contra o Fernando de la Mora (rodada 19): os três pontos são dele (nota da tabela da Wikipédia)
 - corrigido — Fernando de la Mora x Sportivo Iteño (2015-08-08): o Sportivo Iteño ganhou um protesto contra o Fernando de la Mora (rodada 20): os três pontos são dele (nota da tabela da Wikipédia)
 - corrigido — Fernando de la Mora x Sport Colombia (2015-09-26): Soccerway (feed da página de resultados): 2-0 (a página da Wikipédia dá 0-4); o 2-0 fecha as linhas do Fernando de la Mora e do Sport Colombia na tabela da Wikipédia (PAR2-008)
+- rebaixados: 12 de Octubre, Sportivo Carapeguá, Tacuary (fontes: Wikipédia)
 - W.O./pontos para o mandante — 3 de Febrero 0-1 Fernando de la Mora (2015-08-02)
 - W.O./pontos para o visitante — Fernando de la Mora 1-0 Sportivo Iteño (2015-08-08)
 
@@ -623,12 +642,15 @@ Gerado por `python coleta/par-2/importar.py`. Pacote em `data/coleta/par-2/pacot
 - tabela publicada x jogos — para2016:910: Caacupé FBC tabela [30, 10, 10, 10, 44, 42] jogos [30, 11, 9, 10, 44, 42] — a diferença vem de Caacupé FBC x Sport Colombia (2016-09-24), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — para2016:910: Sport Colombia tabela [30, 7, 6, 17, 29, 57] jogos [30, 7, 5, 18, 29, 57] — a diferença vem de Caacupé FBC x Sport Colombia (2016-09-24), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - corrigido — Caacupé FBC x Sport Colombia (2016-09-24): o Caacupé ganhou um protesto contra o Sport Colombia (rodada 29): vitória do Caacupé (nota da tabela da Wikipédia: +2 para ele, -1 para o Sport Colombia)
+- rebaixados: RSSSF x Wikipédia: Cristóbal Colón de Ñemby só na Wikipédia (ficha da Wikipédia (es_2016)); marcado (não joga a edição seguinte)
+- rebaixados: Cristóbal Colón de Ñemby, Sport Colombia, Sportivo San Lorenzo (fontes: Wikipédia; Wikipédia e RSSSF)
 - W.O./pontos para o mandante — Caacupé FBC 2-2 Sport Colombia (2016-09-24)
 
 ### 2017
 
 - A página da Wikipédia só tem as 9 primeiras rodadas; as rodadas 17 a 30 (112 jogos) vêm do Soccerway; faltam as rodadas 10 a 16. A classificação é a tabela final publicada (RSSSF e Wikipédia).
 - Jogos parciais: 184 de 240 jogos: as rodadas 1 a 9 (Wikipédia em espanhol, que para aí) e 17 a 30 (Soccerway); as rodadas 10 a 16 não estão em fonte nenhuma achada (a RSSSF só tem a tabela).
+- rebaixados: 22 de Setiembre de Encarnación, Caacupé FBC, Olimpia de Itá (fontes: Wikipédia)
 
 ### 2018
 
@@ -639,7 +661,8 @@ Gerado por `python coleta/par-2/importar.py`. Pacote em `data/coleta/par-2/pacot
 - tabela publicada x jogos — para2018:1011: Deportivo Caaguazú tabela [30, 7, 12, 11, 32, 44] jogos [30, 7, 12, 11, 32, 46] — a diferença vem de Fulgencio Yegros x Deportivo Caaguazú (2018-05-02), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - corrigido — Resistencia x General Caballero (2018-04-15): W.O. do General Caballero ZC (rodada 5); o 3-0 é o placar dado (nota da tabela da Wikipédia)
 - corrigido — Fulgencio Yegros x Deportivo Caaguazú (2018-05-02): o Deportivo Caaguazú ganhou um protesto contra o Fulgencio Yegros (rodada 8): três pontos para o Caaguazú e os 2 gols do Yegros fora da tabela (nota da Wikipédia)
-- decidido fora de campo — Resistencia 3-0 General Caballero (2018-04-15)
+- rebaixados: General Caballero, Liberación, Martín Ledesma (fontes: Wikipédia e RSSSF)
+- decidido fora de campo — Resistencia 3-0 General Caballero (2018-04-15): decidido fora de campo (W.O. ou mesa, nota da Wikipédia)
 - W.O./pontos para o visitante — Fulgencio Yegros 2-1 Deportivo Caaguazú (2018-05-02)
 
 ### 2019
@@ -653,6 +676,7 @@ Gerado por `python coleta/par-2/importar.py`. Pacote em `data/coleta/par-2/pacot
 - tabela publicada x jogos — para2019:1046: Fulgencio Yegros tabela [30, 4, 12, 14, 25, 45] jogos [30, 4, 12, 14, 25, 43] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - corrigido — Ovetense x Atyrá FC (2019-08-11): o Ovetense ganhou um protesto contra o Atyrá (rodada 16; +2 para ele e -1 para o Atyrá: em campo foi empate); a página dá o 3-0 dado (nota da tabela da Wikipédia)
 - corrigido — R.I. 3 Corrales x Resistencia (2019-08-11): o Resistencia ganhou um protesto contra o R.I. 3 Corrales (rodada 16); a página dá o 3-0 dado (nota da tabela da Wikipédia)
+- rebaixados: Deportivo Caaguazú, Ovetense, R.I. 3 Corrales (fontes: Wikipédia e RSSSF)
 - decidido fora de campo — Ovetense 3-0 Atyrá FC (2019-08-11)
 - decidido fora de campo — R.I. 3 Corrales 0-3 Resistencia (2019-08-11)
 
@@ -661,26 +685,30 @@ Gerado por `python coleta/par-2/importar.py`. Pacote em `data/coleta/par-2/pacot
 - Tacuary e Sportivo Iteño: a tabela da Wikipédia em espanhol não bate com os resultados da própria página (1 gol).
 - tabela publicada x jogos — wiki-es_2021:227: Tacuary tabela [34, 16, 9, 9, 54, 44] jogos [34, 16, 9, 9, 55, 44] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_2021:227: Sportivo Iteño tabela [34, 8, 15, 11, 26, 39] jogos [34, 8, 15, 11, 26, 40] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- rebaixados: Deportivo Capiatá, Fulgencio Yegros, General Díaz (fontes: Wikipédia)
 
 ### 2022
 
-- sem ocorrências
+- rebaixados: Guaraní de Trinidad, River Plate de Asunción, Sportivo Iteño (fontes: Wikipédia)
 
 ### 2023
 
 - O Sol de América 1-0 Atyrá da rodada 23 fica 2-1 pelo Soccerway: fecha as duas linhas da tabela da Wikipédia (PAR2-010).
 - corrigido — Sol de América x Atyrá FC (2023-08-23): Soccerway (feed da página de resultados): 2-1 (a Wikipédia dá 1-0); fecha as linhas do Sol de América (46-25) e do Atyrá (32-58) na tabela da Wikipédia (PAR2-010)
+- rebaixados: 12 de Octubre, 24 de Setiembre de Valle Pucú, Atyrá FC (fontes: Wikipédia)
 
 ### 2024
 
-- sem ocorrências
+- rebaixados: 3 de Febrero, Atlético Colegiales, Martín Ledesma (fontes: Wikipédia)
 
 ### 2025
 
 - Sportivo Carapeguá: a tabela da Wikipédia em espanhol não bate com os resultados da própria página (1 gol).
 - tabela publicada x jogos — wiki-es_2025:269: Sportivo Carapeguá tabela [30, 7, 13, 10, 39, 45] jogos [30, 7, 13, 10, 39, 46] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- rebaixados: Guaraní de Fram, Pastoreo, River Plate de Asunción (fontes: Wikipédia)
 
 ### 2026
 
 - campeão pela Wikipédia em espanhol (a lista da RSSSF vai até 2025)
+- rebaixados: 3 de Noviembre, Fernando de la Mora, Tacuary (fontes: Wikipédia)
 

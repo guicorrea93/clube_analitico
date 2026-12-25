@@ -244,6 +244,20 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
             linhas.append({"clube": c, "j": x[0], "v": x[1], "e": x[2], "d": x[3], "gp": x[4], "gc": x[5],
                            "pts": pontos(x[1], x[2], x[3]), "ajuste": None, "obs": "", "pos": pos,
                            "fonte": "calculada (clube com jogos fora da tabela da fonte; fase alcançada e campanha)"})
+    # ECU3-001 (24/12/2026; lista revisao/ECU3/fase_final_banco_saida.txt, bol-1 1976): edição incompleta (a 1ª fase só
+    # com as tabelas dos grupos) com a fase final de liga em jogos: os clubes dela vêm primeiro, na ordem da D-02 (campeão,
+    # vice, a tabela da fase final), e depois os outros, na ordem de antes; antes a tabela do grupo A ia em cima e os
+    # clubes da fase final que não estavam nela iam para o fim
+    if (e.sem_jogos or e.incompleta) and linhas and any(nivel[r["clube"]] > 0 for r in linhas):
+        fases_o = ordem_final.ordem_fases(p, p["jogos"], NIVEL_FASE, eh_mata, pv)
+        if fases_o:
+            topo = [r for r in linhas[:2] if r["clube"] in (campeao, vice)]
+            fin = sorted((r for r in linhas if r not in topo and nivel[r["clube"]] > 0),
+                         key=lambda r: ordem_final.chave(r["clube"], nivel, fases_o, r["pts"] or 0,
+                                                         (r["gp"] or 0) - (r["gc"] or 0), r["gp"] or 0))
+            linhas = topo + fin + [r for r in linhas if r not in topo and r not in fin]
+            for k, r in enumerate(linhas, 1):
+                r["pos"] = k
     return linhas
 
 
@@ -363,6 +377,8 @@ def gravar(eds: list[dict]) -> None:
                 gm = gv = None
             if x and x.gm_of is not None and (x.gm, x.gv) != (x.gm_of, x.gv_of):
                 obs.append(f"placar em campo {x.gm}-{x.gv}" if x.gm is not None else "decidido fora de campo")
+            if x and getattr(x, "ambos_perdem", False):   # "both awarded 0-3" (PER2-012, PER3-003, 24/12/2026)
+                obs.append("derrota dada aos dois clubes, sem vencedor")
             if j["esp"] == "abd":
                 obs.append(f"abandonado ou suspenso{f' com {x.gm}-{x.gv}' if x and x.gm is not None else ''}; não vale na tabela")
                 gm = gv = None
@@ -466,7 +482,9 @@ def gravar(eds: list[dict]) -> None:
                 L["artilheiros"].append([e.temporada, jog, clube(ctxt, e.ano_inicio) or ctxt, ng, TOPS_FONTE[e.temporada]])
                 if (ca := clube(ctxt, e.ano_inicio)) in CLUBES:   # clube só da lista de artilheiros também entra no clubes.csv
                     so_tabela[ca][f"rsssf:{ctxt}"].append(e.ano_inicio)
-        elif gols_ed and autor_ed >= 0.95 * gols_ed:
+        # D-75 (16/12/2026; revisão de 23/12, item 8): artilheiro só onde duas fontes se conferem; a contagem dos gols com
+        # autor de uma fonte só não entra mais (desligada aqui)
+        elif False and gols_ed and autor_ed >= 0.95 * gols_ed:
             cont = Counter((r[2], r[1]) for r in L["gols"] if r[0].startswith(eid + "-") and r[5] != "contra")
             if cont:
                 topo = max(cont.values())
@@ -674,6 +692,11 @@ if __name__ == "__main__":
         d = montar(e, cps)
         eds.append(d)
         print(f"{e.temporada:20s} {len(d['p']['jogos']):4d} jogos  campeão {d['campeao']}  divergências {len(d['difs'])}", flush=True)
+    # revisão de 23/12/2026, item 7: linha com placar (ou de tabela) que o leitor comum não leu para o importador antes de
+    # gravar, salvo as listadas com o motivo em explicacoes.LINHAS_NAO_LIDAS
+    import explicacoes as _expl
+    import rsssf_sul as _rsssf
+    _rsssf.conferir_nao_lidas(getattr(_expl, "LINHAS_NAO_LIDAS", {}))
     gravar(eds)
     relatorio(eds)
     print("pacote gravado em", PACOTE, "e relatório em", RELATORIO)

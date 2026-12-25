@@ -74,7 +74,7 @@ def tabelas(chave: str) -> list[Tabela]:
                     aj = _int(campos.get(f"ajustar_puntos_{sg}", "0")) or 0
                     t.linhas.append({"pos": pos, "nome": nome, "cidade": None, "j": v + e_ + d, "v": v, "e": e_, "d": d,
                                      "gp": _int(campos.get(f"gf_{sg}", "0")) or 0, "gc": _int(campos.get(f"gc_{sg}", "0")) or 0,
-                                     "pts": v * pv + e_ + aj, "obs": ""})
+                                     "pts": v * pv + e_ + aj, "obs": "", "aj_fonte": aj})   # aj_fonte: o ajustar_puntos (ajustes_sul.py)
                 t.fonte = f"wiki-es_{chave}"
                 saida.append(t)
             i += 1

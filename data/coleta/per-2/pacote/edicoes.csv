@@ -18,7 +18,7 @@ temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,formato,camp
 1930,1930,1930,División Intermedia 1930,,2,sem jogos (só a tabela final),Alianza Frigorífico,,RSSSF,só as tabelas (RSSSF)
 1931,1931,1931,División Intermedia 1931,,2,sem jogos (só a tabela final),Mariscal Sucre,Sport Progreso,,só o campeão e o vice (lista da RSSSF)
 1932,1932,1932,División Intermedia 1932,,2,sem jogos (só a tabela final),Mariscal Sucre,Sport Boys,,só o campeão e o vice (lista da RSSSF)
-1933,1933,1933,División Intermedia 1933,1,2,sem jogos (só a tabela final),Unión Carbone,Sportivo Melgar,RSSSF,só as tabelas (RSSSF)
+1933,1933,1933,División Intermedia 1933,,3,sem jogos (só a tabela final),Unión Carbone,Sportivo Melgar,RSSSF,só as tabelas (RSSSF)
 1934,1934,1934,División Intermedia 1934,,2,sem jogos (só a tabela final),Sport Progreso,Sportivo Melgar,,só o campeão e o vice (lista da RSSSF)
 1936,1936,1936,Primera División B 1936,,2,sem jogos (só a tabela final),Telmo Carbajo,,,só o campeão (lista da RSSSF)
 1939,1939,1939,Primera División B 1939,,2,sem jogos (só a tabela final),Alianza Lima,,,só o campeão (lista da RSSSF)
@@ -68,13 +68,13 @@ temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,formato,camp
 1990,1990,1990,Segunda Profesional 1990,,2,sem jogos (só a tabela final),Hijos de Yurimaguas,Walter Ormeño,,só o campeão e o vice (lista da RSSSF)
 1991,1991,1991,Segunda Profesional 1991,,2,sem jogos (só a tabela final),Enrique Lau Chun,Deportivo Zúñiga,,só o campeão e o vice (lista da RSSSF)
 1992,1992,1992,Segunda Profesional 1992,,2,sem jogos (só a tabela final),Unión Huaral,,,só o campeão e o vice (lista da RSSSF)
-1993,1993,1993,Segunda Profesional 1993,12,3,sem jogos (só a tabela final),Ciclista Lima,Guardia Republicana,RSSSF,só as tabelas (RSSSF)
-1994,1994,1994,Segunda Profesional 1994,12,3,sem jogos (só a tabela final),Unión Huaral,Deportivo Yurimaguas,RSSSF,só as tabelas (RSSSF)
-1995,1995,1995,Segunda Profesional 1995,7,3,sem jogos (só a tabela final),Guardia Republicana,Deportivo Yurimaguas,RSSSF,só as tabelas (RSSSF)
+1993,1993,1993,Segunda Profesional 1993,12,2,sem jogos (só a tabela final),Ciclista Lima,Guardia Republicana,RSSSF,só as tabelas (RSSSF)
+1994,1994,1994,Segunda Profesional 1994,12,2,sem jogos (só a tabela final),Unión Huaral,Deportivo Yurimaguas,RSSSF,só as tabelas (RSSSF)
+1995,1995,1995,Segunda Profesional 1995,12,3,sem jogos (só a tabela final),Guardia Republicana,Deportivo Zúñiga,RSSSF,só as tabelas (RSSSF)
 1996,1996,1996,Segunda Profesional 1996,12,3,sem jogos (só a tabela final),Alcides Vigo,Deportivo Yurimaguas,RSSSF,só as tabelas (RSSSF)
-1997,1997,1997,Segunda Profesional 1997,9,3,sem jogos (só a tabela final),Lawn Tennis,Bella Esperanza,RSSSF,só as tabelas (RSSSF)
+1997,1997,1997,Segunda Profesional 1997,14,3,sem jogos (só a tabela final),Lawn Tennis,Bella Esperanza,RSSSF,só as tabelas (RSSSF)
 1998,1998,1998,Segunda Profesional 1998,11,3,pontos corridos + desempate,Hijos de Yurimaguas,Alcides Vigo,RSSSF,
-1999,1999,1999,Segunda Profesional 1999,12,3,2 grupos,América Cochahuayco,Sporting Cristal (reservas),RSSSF,
+1999,1999,1999,Segunda Profesional 1999,12,3,pontos corridos + desempate,América Cochahuayco,Sporting Cristal (reservas),RSSSF,
 2000,2000,2000,Segunda Profesional 2000,14,3,pontos corridos + desempate,Deportivo Coopsol,Alcides Vigo,RSSSF,
 2001,2001,2001,Segunda Profesional 2001,18,3,pontos corridos + desempate,Alcides Vigo,AELU,RSSSF,
 2002,2002,2002,Segunda Profesional 2002,16,3,pontos corridos,Unión Huaral,Defensor Villa del Mar,RSSSF,
@@ -86,19 +86,19 @@ temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,formato,camp
 2008,2008,2008,Segunda Profesional 2008,11,3,pontos corridos,Total Chalaco,Sport Águila,RSSSF,
 2009,2009,2009,Segunda Profesional 2009,12,3,pontos corridos,Sport Boys,Cobresol,RSSSF,
 2010,2010,2010,Segunda Profesional 2010,10,3,pontos corridos,Cobresol,Sport Áncash,RSSSF,
-2011,2011,2011,Segunda Profesional 2011,10,3,pontos corridos + desempate,José Gálvez,Sport Áncash,RSSSF,
-2012,2012,2012,Segunda Profesional 2012,10,3,pontos corridos,Pacífico FC,Los Caimanes,RSSSF,
+2011,2011,2011,Segunda Profesional 2011,10,3,pontos corridos + desempate,José Gálvez,Deportivo Coopsol,RSSSF,
+2012,2012,2012,Segunda Profesional 2012,10,3,pontos corridos,Pacífico FC,Deportivo Coopsol,RSSSF,
 2013,2013,2013,Segunda Profesional 2013,14,3,pontos corridos,Los Caimanes,Alfonso Ugarte,RSSSF,
 2014,2014,2014,Segunda Profesional 2014,16,3,pontos corridos,Deportivo Municipal,Deportivo Coopsol,RSSSF,
 2015,2015,2015,Segunda Profesional 2015,12,3,pontos corridos,Comerciantes Unidos,Los Caimanes,RSSSF,
 2016,2016,2016,Segunda Profesional 2016,16,3,pontos corridos + mata-mata,Academia Cantolao,Sport Áncash,RSSSF,
 2017,2017,2017,Segunda Profesional 2017,15,3,pontos corridos,Sport Boys,César Vallejo,RSSSF,
-2018,2018,2018,Segunda Profesional 2018,15,3,pontos corridos + mata-mata + desempate,César Vallejo,Carlos Mannucci,RSSSF,
+2018,2018,2018,Segunda Profesional 2018,15,3,pontos corridos + mata-mata,César Vallejo,Carlos Mannucci,RSSSF,
 2019,2019,2019,Liga2 2019,12,3,pontos corridos,Cienciano,Deportivo Coopsol,RSSSF,
 2020,2020,2020,Liga2 2020,10,3,pontos corridos + mata-mata,Alianza Atlético,Juan Aurich,RSSSF,
 2021,2021,2021,Liga2 2021,12,3,pontos corridos,Atlético Grau,Carlos Stein,RSSSF,
 2022,2022,2022,Liga2 2022,13,3,pontos corridos,Cusco FC,Unión Comercio,RSSSF,
 2023,2023,2023,Liga2 2023,14,3,pontos corridos + mata-mata,Comerciantes Unidos,Los Chankas,RSSSF,
-2024,2024,2024,Liga2 2024,16,3,2 grupos + pontos corridos + mata-mata,Alianza Universidad,Juan Pablo II,RSSSF,
-2025,2025,2025,Liga2 2025,15,3,2 grupos + pontos corridos + mata-mata + desempate,FC Cajamarca,Deportivo Moquegua,RSSSF,
-2026,2026,2026,Liga2 2026,18,3,2 grupos + pontos corridos + mata-mata,Universidad San Martín,Carlos Mannucci,RSSSF,
+2024,2024,2024,Liga2 2024,16,3,2 grupos + pontos corridos + 2 grupos + mata-mata,Alianza Universidad,Juan Pablo II,RSSSF,
+2025,2025,2025,Liga2 2025,15,3,2 grupos + pontos corridos + mata-mata + 2 grupos + mata-mata + desempate,FC Cajamarca,Deportivo Moquegua,RSSSF,
+2026,2026,2026,Liga2 2026,18,3,2 grupos + 3 grupos + mata-mata,Universidad San Martín,Carlos Mannucci,RSSSF,

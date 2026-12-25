@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 ## 1. O que temos
 
 - **Edições:** 108, de 1910 a 2026; 79 sem jogos.
-- **Jogos:** 4879 (4868 com placar); **gols:** 12149; **gols com autor:** 1530 (13%); **cartões:** 0.
-- **Clubes:** 78; **artilheiros:** 9 edições com artilheiro (10 linhas, com empates).
+- **Jogos:** 4884 (4868 com placar); **gols:** 12149; **gols com autor:** 1530 (13%); **cartões:** 0.
+- **Clubes:** 78; **artilheiros:** 8 edições com artilheiro (9 linhas, com empates).
 - **Classificação final:** 30 edições; **tabelas publicadas guardadas para conferência:** 678 linhas.
-- **No banco:** sim; **último commit do pacote:** 558f0bc7.
+- **No banco:** sim; **último commit do pacote:** 558f0bc70.
 - **Observação da competição:** 2ª divisão paraguaia de 1910 a 2026, com o torneio de cada época: Segunda División (1910-1917 e 1951-1963), División Intermedia (1918-1950), Primera División de Ascenso (1964-1996, a Primera B da RSSSF) e a División Intermedia de hoje (1997 em diante). Uma edição por título da lista da RSSSF. Jogos de 2000 a 2026 (2017 parcial; 2020 cancelado) e só as fases finais de 1994, 1998 e 1999; os outros anos com o campeão e o vice (e a tabela de 1981).
 
 ## 2. Edições, fontes e regras
@@ -44,8 +44,8 @@ Fontes dos jogos por edição:
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 9.
-- **Edições com alguma tabela divergente** (15; motivo no relatório, na edição): 2001, 2003, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2018, 2019, 2021, 2025.
+- **Edições em que todas as tabelas fecham com os jogos:** 10.
+- **Edições com alguma tabela divergente** (14; motivo no relatório, na edição): 2003, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2018, 2019, 2021, 2025.
 - **Edições sem tabela para conferir** (84): 1910, 1911, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1937, 1938, 1939, 1940, 1941, 1942, 1943, 1944, 1945, 1946, 1948, 1949, 1950, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2017.
 - **Edições com menos jogos que o esperado:** 2013 (239 de 240).
 - **Edições com mais jogos que o esperado** (desempates e jogos fora da tabela publicada): 2005 (93 de 92).
@@ -65,7 +65,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1990s | 10 | 9 | 44% | 0% | 22% | 44% | 0% | 0% | 0% | 0.0 |
-| 2000s | 10 | 1130 | 93% | 0% | 98% | 1% | 0% | 0% | 51% | 0.0 |
+| 2000s | 10 | 1135 | 93% | 0% | 98% | 1% | 0% | 0% | 51% | 0.0 |
 | 2010s | 10 | 2232 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 6 | 1508 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 
@@ -406,7 +406,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2025 | Rubio Ñu | Sportivo San Lorenzo |
 | 2026 | Deportivo Santaní | General Caballero JLM |
 
-**Rebaixados marcados na classificação:** 70 em 26 edições (só onde a tabela publicada marca a queda); quem mais caiu: Martín Ledesma (4), Olimpia de Itá (3), 2 de Mayo (3), River Plate de Asunción (3), 12 de Octubre (3).
+**Rebaixados marcados na classificação:** 71 em 26 edições (só onde a tabela publicada marca a queda); quem mais caiu: Martín Ledesma (4), Olimpia de Itá (3), 2 de Mayo (3), Atlético Colegiales (3), River Plate de Asunción (3).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 

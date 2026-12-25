@@ -42,13 +42,13 @@ Gerado por `python coleta/chi-3/importar.py`. Pacote em `data/coleta/chi-3/pacot
 | 2005 | 31 | 335 (335) | 1157 | 0 | 21 / 0 | Curicó Unido | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2006 | 44 | 556 (556) | 2014 | 1 | 13 / 1 | Deportes Iquique | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2007 | 44 | 604 (604) | 2043 | 5 | 3 / 1 | San Marcos de Arica | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2008 | 38 | 622 (622) | 1973 | 0 | 9 / 2 | Naval de Talcahuano | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2008 | 38 | 622 (622) | 1977 | 0 | 9 / 2 | Naval de Talcahuano | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2009 | 16 | 199 (199) | 590 | 0 | 5 / 0 | Unión Temuco | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2010 | 15 | 178 (178) | 533 | 0 | 5 / 0 | Magallanes | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2011 | 16 | 87 (87) | 277 | 0 | 2 / 0 | Deportes Barnechea | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2012 | 11 | 0 (0) | 0 | 0 | 3 / 0 | Iberia | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2013 Transición | 12 | 129 (132) | 409 | 0 | 0 / 1 | Iberia | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2013/14 | 12 | 89 (89) | 816 | 0 | 0 / 0 | Iberia | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2013 Transición | 12 | 132 (132) | 427 | 0 | 1 / 0 | Iberia | RSSSF (wiki-es_2013-T) |
+| 2013/14 | 12 | 132 (132) | 436 | 0 | 1 / 0 | Iberia | RSSSF (wiki-es_2013-14) |
 | 2014/15 | 12 | 192 (192) | 561 | 0 | 1 / 0 | Deportes Puerto Montt | RSSSF (wiki-es_2014-15) |
 | 2015/16 | 13 | 228 (228) | 645 | 0 | 0 / 0 | Deportes Valdivia | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2016/17 | 12 | 192 (192) | 552 | 0 | 0 / 0 | Deportes Barnechea | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
@@ -87,11 +87,11 @@ Gerado por `python coleta/chi-3/importar.py`. Pacote em `data/coleta/chi-3/pacot
 
 ### 1985 Apertura
 
-- sem ocorrências
+- rebaixados: Deportivo Peumo (fontes: Wikipédia)
 
 ### 1985 Clausura
 
-- sem ocorrências
+- rebaixados: San Antonio Atlético (fontes: Wikipédia)
 
 ### 1986
 
@@ -102,6 +102,7 @@ Gerado por `python coleta/chi-3/importar.py`. Pacote em `data/coleta/chi-3/pacot
 - Sem os jogos nas fontes: a Wikipédia em espanhol (e a RSSSF de 1994 a 1996) só tem as tabelas.
 - sem os jogos nas fontes (a Wikipédia em espanhol só tem as tabelas)
 - fases só com a tabela publicada (sem os jogos): Fase única (wiki-es_1987:245); Fase única Norte (wiki-es_1987:163); Fase única Sur (wiki-es_1987:206): os números delas entram na campanha da classificação
+- rebaixados: Ferroviarios (fontes: Wikipédia)
 
 ### 1988
 
@@ -114,53 +115,65 @@ Gerado por `python coleta/chi-3/importar.py`. Pacote em `data/coleta/chi-3/pacot
 - Sem os jogos nas fontes: a Wikipédia em espanhol (e a RSSSF de 1994 a 1996) só tem as tabelas.
 - sem os jogos nas fontes (a Wikipédia em espanhol só tem as tabelas)
 - fases só com a tabela publicada (sem os jogos): Fase única (wiki-es_1989:315); Fase única Centro (wiki-es_1989:241); Fase única Norte (wiki-es_1989:204); Fase única Sur (wiki-es_1989:280): os números delas entram na campanha da classificação
+- rebaixados das fontes não reconhecidos como clube desta edição: Estudiantes de Quilpué (Estudiantes de Quilpué, fora da edição)
+- rebaixados: Juventud Puente Alto (fontes: Wikipédia)
 
 ### 1990
 
 - Sem os jogos nas fontes: a Wikipédia em espanhol (e a RSSSF de 1994 a 1996) só tem as tabelas.
 - sem os jogos nas fontes (a Wikipédia em espanhol só tem as tabelas)
 - fases só com a tabela publicada (sem os jogos): Fase única (wiki-es_1990:326); Fase única Centro (wiki-es_1990:229); Fase única Centro Sur (wiki-es_1990:261); Fase única Centro Sur (wiki-es_1990:410); Fase única Norte (wiki-es_1990:196); Fase única Norte Centro (wiki-es_1990:380); Fase única Sur (wiki-es_1990:292): os números delas entram na campanha da classificação
+- rebaixados: Juventud O'Higgins (fontes: Wikipédia)
 
 ### 1991
 
 - Sem os jogos nas fontes: a Wikipédia em espanhol (e a RSSSF de 1994 a 1996) só tem as tabelas.
 - sem os jogos nas fontes (a Wikipédia em espanhol só tem as tabelas)
 - fases só com a tabela publicada (sem os jogos): Fase única (wiki-es_1991:240); Fase única (wiki-es_1991:278); Fase única (wiki-es_1991:315); Fase única (wiki-es_1991:352); Fase única Norte (wiki-es_1991:404); Fase única Sur (wiki-es_1991:438): os números delas entram na campanha da classificação
+- rebaixados: Comercio de Llay-Llay, Concón Nacional, Juventud Chépica (fontes: Wikipédia)
 
 ### 1992
 
 - Sem os jogos nas fontes: a Wikipédia em espanhol (e a RSSSF de 1994 a 1996) só tem as tabelas.
 - sem os jogos nas fontes (a Wikipédia em espanhol só tem as tabelas)
 - fases só com a tabela publicada (sem os jogos): Fase única (wiki-es_1992:448); Fase única Centro (wiki-es_1992:263); Fase única Centro - Norte (wiki-es_1992:368); Fase única Centro - Sur (wiki-es_1992:407); Fase única Centro-Norte (wiki-es_1992:228); Fase única Centro-Sur (wiki-es_1992:297); Fase única Sur (wiki-es_1992:332): os números delas entram na campanha da classificação
+- rebaixados: Chiprodal, Juventud Ferro (fontes: Wikipédia)
 
 ### 1993
 
 - Sem os jogos nas fontes: a Wikipédia em espanhol (e a RSSSF de 1994 a 1996) só tem as tabelas.
 - sem os jogos nas fontes (a Wikipédia em espanhol só tem as tabelas)
 - fases só com a tabela publicada (sem os jogos): Fase única (wiki-es_1993:411); Fase única 1 (wiki-es_1993:201); Fase única 2 (wiki-es_1993:234); Fase única 3 (wiki-es_1993:267); Fase única 4 (wiki-es_1993:301); Fase única Norte (wiki-es_1993:335); Fase única Sur (wiki-es_1993:372): os números delas entram na campanha da classificação
+- rebaixados das fontes não reconhecidos como clube desta edição: Tricolor de Paine
+- rebaixados: Deportes Gasco, Lozapenco (fontes: Wikipédia)
 
 ### 1994
 
 - Sem os jogos nas fontes: a Wikipédia em espanhol (e a RSSSF de 1994 a 1996) só tem as tabelas.
 - fases só com a tabela publicada (sem os jogos): Final (chile94:850); Segunda fase (chile94:808); Segunda fase (chile94:820); Segunda fase (chile94:834); Segunda fase (chile94:842): os números delas entram na campanha da classificação
+- rebaixados: Defensor de Casablanca, Juventud O'Higgins (fontes: Wikipédia)
 
 ### 1995
 
 - Sem os jogos nas fontes: a Wikipédia em espanhol (e a RSSSF de 1994 a 1996) só tem as tabelas.
 - fases só com a tabela publicada (sem os jogos): Desempate da promoção (contra a 1ª divisão) (chile95:464); Desempate da promoção (contra a 1ª divisão) (chile95:473); Desempate do rebaixamento (chile95:485); Desempate do rebaixamento (chile95:493); Final (chile95:506); Final (chile95:514): os números delas entram na campanha da classificação
+- rebaixados: Deportes Maipo, Unión Veterana (fontes: Wikipédia e RSSSF)
 
 ### 1996
 
 - Sem os jogos nas fontes: a Wikipédia em espanhol (e a RSSSF de 1994 a 1996) só tem as tabelas.
 - fases só com a tabela publicada (sem os jogos): Fase única (chile96:1184); Fase única (chile96:1200); Fase única (chile96:1215); Final (chile96:1286); Segunda fase (chile96:1234); Segunda fase (chile96:1244); Segunda fase (chile96:1255); Segunda fase (chile96:1263); Segunda fase (chile96:1273); Segunda fase (chile96:1279): os números delas entram na campanha da classificação
+- rebaixados: Deportes La Unión, Deportes Laja, Iván Mayo, Juventud Puente Alto (fontes: Wikipédia)
 
 ### 1997
 
 - Só as séries da primeira fase (ida e volta numa linha só) e a liguilla final (RSSSF); a primeira e a segunda fase só com as tabelas.
+- rebaixados das fontes não reconhecidos como clube desta edição: Juventud O'Higgins (Juventud O'Higgins, fora da edição)
 
 ### 1998
 
 - Só a final (RSSSF): as tabelas da página só dão jogos e pontos.
+- rebaixados das fontes não reconhecidos como clube desta edição: Arturo Prat de Hualañé; Luis Matte Larraín (Luis Matte Larraín, fora da edição)
 
 ### 1999
 
@@ -182,6 +195,8 @@ Gerado por `python coleta/chi-3/importar.py`. Pacote em `data/coleta/chi-3/pacot
 
 ### 2000
 
+- rebaixado nas fontes (ficha da Wikipédia (es_2000)), mas joga a edição seguinte desta liga: Ferroviarios, não marcado
+- rebaixados: Deportes La Ligua (fontes: Wikipédia)
 - abandonado/suspenso, sem valer — Ferroviarios Huachipato (reservas) (2000-05-24): abandoned at 2-1 in 21'
 
 ### 2001
@@ -278,26 +293,29 @@ Gerado por `python coleta/chi-3/importar.py`. Pacote em `data/coleta/chi-3/pacot
 - tabela publicada x jogos — chile08:2349: Iberia tabela [26, 13, 4, 9, 44, 34] jogos [26, 13, 4, 9, 43, 33] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — chile08:2367: Juventud Puente Alto tabela [21, 12, 3, 6, 36, 23] jogos [20, 11, 3, 6, 36, 23] — a diferença vem de Juventud Puente Alto x Graneros Unido (2008-08-24), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — chile08:2367: Municipal Ñuñoa tabela [21, 9, 4, 8, 27, 34] jogos [21, 8, 4, 9, 26, 35] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — chile08:2367: Peñalolén tabela [21, 8, 0, 13, 25, 35] jogos [20, 8, 0, 12, 26, 34] — a diferença vem de Graneros Unido x Peñalolén (2008-08-31), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — chile08:2367: Graneros Unido tabela [21, 5, 2, 14, 31, 50] jogos [19, 5, 2, 12, 31, 50] — a diferença vem de Juventud Puente Alto x Graneros Unido (2008-08-24), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — chile08:2367: Peñalolén tabela [21, 8, 0, 13, 25, 35] jogos [21, 9, 0, 12, 26, 34] — a diferença vem de Graneros Unido x Peñalolén (2008-08-31), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — chile08:2367: Graneros Unido tabela [21, 5, 2, 14, 31, 50] jogos [20, 5, 2, 13, 31, 50] — a diferença vem de Juventud Puente Alto x Graneros Unido (2008-08-24), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- rebaixados: Deportes Quilicura, Deportes Santa Cruz, Ferroviarios, General Velásquez, Juventud Puente Alto, Luis Matte Larraín, Provincial Talagante, Pudahuel Barrancas, Universidad Iberoamericana (fontes: Wikipédia)
 - decidido fora de campo — Deportivo Ormazábal Unión Bellavista (2008-04-26): awarded 0-1, originally 1-0
 - decidido fora de campo — Juventud Puente Alto Graneros Unido (2008-08-24): awarded to J. Puente Alto
-- decidido fora de campo — Graneros Unido Peñalolén (2008-08-31): awarded to Peñalolén
+- W.O./pontos para o visitante — Graneros Unido Peñalolén (2008-08-31): awarded to Peñalolén
 - decidido fora de campo — Universidad Iberoamericana Municipal Ñuñoa (2008-11-15): awarded 1-0, Ñuñoa dns
 - decidido fora de campo — Deportivo Ormazábal Municipal Alto Hospicio (2008-11-29): awarded 1-0
 
 ### 2009
 
 - O "Playoff Tercera A" do começo (clubes da Tercera B pela vaga que sobrou) e o playoff contra a Tercera B do fim são desempates (fora da campanha).
+- rebaixados: Deportes Valdivia, Peñalolén (fontes: Wikipédia e RSSSF)
 - decidido fora de campo — Colchagua Deportes Temuco (2009-04-18): awarded 0-1, abandoned at
 
 ### 2010
 
 - O "Playoff Tercera A" do começo (Provincial Talagante x Deportes Santa Cruz, da Tercera B, pela vaga) é desempate (fora da campanha).
+- rebaixados: Deportes Linares (fontes: Wikipédia)
 
 ### 2011
 
-- sem ocorrências
+- rebaixados: Pudahuel Barrancas (fontes: Wikipédia)
 
 ### 2012
 
@@ -306,12 +324,7 @@ Gerado por `python coleta/chi-3/importar.py`. Pacote em `data/coleta/chi-3/pacot
 
 ### 2013 Transición
 
-- Cinco clubes: a tabela não bate com os jogos da própria página por 1 ou 2 gols ou um resultado (sem nota; sem outra fonte com os jogos); a tabela da página dá um ou dois jogos a mais que a página traz.
-- tabela publicada x jogos — wiki-es_2013-T:381: Audax Italiano (reservas) tabela [22, 13, 3, 6, 51, 34] jogos [21, 13, 3, 5, 48, 30] — faltam 1 jogo(s) do clube na página
-- tabela publicada x jogos — wiki-es_2013-T:381: San Antonio Unido tabela [22, 11, 4, 7, 39, 27] jogos [21, 11, 4, 6, 36, 22] — faltam 1 jogo(s) do clube na página
-- tabela publicada x jogos — wiki-es_2013-T:381: Colo Colo (reservas) tabela [22, 12, 0, 10, 38, 31] jogos [21, 11, 0, 10, 33, 28] — faltam 1 jogo(s) do clube na página
-- tabela publicada x jogos — wiki-es_2013-T:381: Ñublense (reservas) tabela [22, 5, 2, 15, 29, 57] jogos [20, 3, 2, 15, 22, 54] — faltam 2 jogo(s) do clube na página
-- tabela publicada x jogos — wiki-es_2013-T:381: Unión Española (reservas) tabela [22, 3, 5, 14, 24, 54] jogos [21, 3, 5, 13, 24, 51] — faltam 1 jogo(s) do clube na página
+- sem ocorrências
 
 ### 2013/14
 
@@ -321,22 +334,23 @@ Gerado por `python coleta/chi-3/importar.py`. Pacote em `data/coleta/chi-3/pacot
 
 - Deportes Puerto Montt e San Antonio Unido: a seção "Partido decisivo" repetia o jogo da última rodada (sai).
 - corrigido — Deportes Puerto Montt x San Antonio Unido (2015-05-05): a seção "Partido decisivo" repete o jogo da última rodada (Deportes Puerto Montt 4-0 San Antonio Unido, já na rodada 32)
+- rebaixados: Deportivo Maipo Quilicura (fontes: Wikipédia)
 
 ### 2015/16
 
-- sem ocorrências
+- rebaixados: Deportes Linares, Deportes Ovalle, Municipal Mejillones (fontes: Wikipédia)
 
 ### 2016/17
 
-- sem ocorrências
+- rebaixados: Lota Schwager, Trasandino (fontes: Wikipédia)
 
 ### 2017 Transición
 
-- sem ocorrências
+- rebaixados: Provincial Osorno (fontes: Wikipédia)
 
 ### 2018
 
-- sem ocorrências
+- rebaixados: Malleco Unido (fontes: Wikipédia)
 
 ### 2019
 
@@ -344,28 +358,34 @@ Gerado por `python coleta/chi-3/importar.py`. Pacote em `data/coleta/chi-3/pacot
 
 ### 2020
 
-- sem ocorrências
+- rebaixados: Deportes Linares, Deportes Vallenar (fontes: Wikipédia)
 
 ### 2021
 
 - Lautaro de Buin e General Velásquez: a tabela não bate com os jogos da própria página por 1 ou 2 gols ou um resultado (sem nota; sem outra fonte com os jogos).
 - tabela publicada x jogos — wiki-es_2021:335: Lautaro de Buin tabela [22, 9, 5, 8, 32, 30] jogos [22, 9, 5, 8, 30, 28] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_2021:335: General Velásquez tabela [22, 8, 7, 7, 33, 33] jogos [22, 8, 7, 7, 31, 31] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- rebaixados: Colchagua, Deportes Colina (fontes: Wikipédia)
 
 ### 2022
 
 - General Velásquez e Deportes Limache: a tabela não bate com os jogos da própria página por 1 ou 2 gols ou um resultado (sem nota; sem outra fonte com os jogos).
 - tabela publicada x jogos — wiki-es_2022:370: General Velásquez tabela [22, 10, 6, 6, 25, 20] jogos [22, 11, 6, 5, 28, 17] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_2022:370: Deportes Limache tabela [22, 7, 8, 7, 26, 28] jogos [22, 6, 8, 8, 23, 31] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- rebaixados: Independiente de Cauquenes, Rodelindo Román (fontes: Wikipédia)
 
 ### 2023
 
-- sem ocorrências
+- rebaixados: Deportes Valdivia, Iberia (fontes: Wikipédia)
+- decidido fora de campo — General Velásquez 0-3 San Antonio Unido (2023-03-11): decidido fora de campo (W.O. ou mesa, nota da Wikipédia)
+- decidido fora de campo — Deportes Rengo 3-0 Deportes Valdivia (2023-09-02): decidido fora de campo (W.O. ou mesa, nota da Wikipédia)
 
 ### 2024
 
 - Deportes Melipilla: a tabela não bate com os jogos da própria página por 1 ou 2 gols ou um resultado (sem nota; sem outra fonte com os jogos).
 - tabela publicada x jogos — wiki-es_2024:317: Deportes Melipilla tabela [26, 16, 6, 4, 59, 25] jogos [26, 17, 6, 3, 59, 25] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- rebaixados: Fernández Vial, Lautaro de Buin (fontes: Wikipédia)
+- decidido fora de campo — Provincial Ovalle 0-3 Provincial Osorno (2024-03-31): decidido fora de campo (W.O. ou mesa, nota da Wikipédia)
 
 ### 2025
 
@@ -373,9 +393,11 @@ Gerado por `python coleta/chi-3/importar.py`. Pacote em `data/coleta/chi-3/pacot
 - tabela publicada x jogos — wiki-es_2025:324: Provincial Osorno tabela [24, 11, 6, 7, 46, 35] jogos [24, 11, 6, 7, 49, 34] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_2025:324: Trasandino tabela [24, 9, 1, 14, 37, 44] jogos [24, 9, 1, 14, 34, 42] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_2025:324: Deportes Rengo tabela [24, 5, 3, 16, 24, 55] jogos [24, 5, 3, 16, 22, 52] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- rebaixados: Deportes Melipilla, San Antonio Unido (fontes: Wikipédia)
 
 ### 2026
 
 - A página da Liga de Segunda 2026 traz as tabelas das zonas e das liguillas e só os jogos da promoção.
 - a temporada terminou (campeão Trasandino, vice Colchagua; historial e ficha da Wikipédia em espanhol)
+- rebaixados das fontes não reconhecidos como clube desta edição: Real San Joaquín (Real San Joaquín, fora da edição); Santiago City (Santiago City, fora da edição); Santiago Morning (Santiago Morning, fora da edição)
 

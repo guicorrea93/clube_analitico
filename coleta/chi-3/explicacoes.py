@@ -52,10 +52,70 @@ EXPLICACOES: dict[str, list[str]] = {
              "desempate (fora da campanha)."],
     "2012": ["A página da Wikipédia em espanhol traz os jogos numa matriz que o leitor não lê (comentários no meio das "
              "células): ficam as tabelas da Fase Nacional e dos pentagonais."],
-    "2013 Transición": ["Cinco clubes: " + _G + "; a tabela da página dá um ou dois jogos a mais que a página traz."],
+    # 2013 Transición: a explicação de antes ("a tabela da página dá um ou dois jogos a mais que a página traz") saiu em 24/12/2026
+    # (CHI3-002): os 3 jogos que faltavam estavam dentro de {{Enlace roto}} e o leitor comum (wikipedia_jogos_sul) os lê;
+    # as 5 tabelas fecham
     "2014/15": ["Deportes Puerto Montt e San Antonio Unido: a seção \"Partido decisivo\" repetia o jogo da última rodada "
                 "(sai)."],
     "2021": ["Lautaro de Buin e General Velásquez: " + _G + "."], "2022": ["General Velásquez e Deportes Limache: " + _G + "."],
     "2024": ["Deportes Melipilla: " + _G + "."], "2025": ["Provincial Osorno, Trasandino e Deportes Rengo: " + _G + "."],
     "2026": ["A página da Liga de Segunda 2026 traz as tabelas das zonas e das liguillas e só os jogos da promoção."],
+}
+
+
+# revisão de 23/12/2026, item 7: linhas com placar (ou de tabela) que o leitor comum não lê e ficam fora, com o
+# motivo (rsssf_sul.conferir_nao_lidas: o importador para em qualquer outra). Os motivos "FALTA NA COLETA" são
+# jogos da página que ainda não entram: pendência para a próxima rodada
+LINHAS_NAO_LIDAS: dict[str, str] = {
+    "8.Iván Mayo            22  9  9  7  23-26  21  (Villa Alemana)":
+        "chile82:1585: V+E+D (9+9+7 = 25) diferente de J (22) na própria página (erro de digitação da RSSSF, "
+        "sem como saber qual número está errado): a linha fica fora da tabela",
+    "8. San Antonio Unido           27      35       -1":
+        "chile98:1014: tabela só com J, pontos e saldo (chile98): formato que o leitor não lê; fica fora da "
+        "conferência",
+    "10. Deportes Maipo              27      27      -29":
+        "chile98:1016: tabela só com J, pontos e saldo (chile98): formato que o leitor não lê; fica fora da "
+        "conferência",
+    "11. Unión Municipal             27      26      -22":
+        "chile98:1017: tabela só com J, pontos e saldo (chile98): formato que o leitor não lê; fica fora da "
+        "conferência",
+    "12. Ferroviarios                27      25      -20":
+        "chile98:1018: tabela só com J, pontos e saldo (chile98): formato que o leitor não lê; fica fora da "
+        "conferência",
+    "13. San Bernardo Unido          27      21      -49":
+        "chile98:1019: tabela só com J, pontos e saldo (chile98): formato que o leitor não lê; fica fora da "
+        "conferência",
+    "14. Malloco Atlético            27       6      -52":
+        "chile98:1020: tabela só com J, pontos e saldo (chile98): formato que o leitor não lê; fica fora da "
+        "conferência",
+    "15. Luis Matte Larraín          27       6      -85":
+        "chile98:1021: tabela só com J, pontos e saldo (chile98): formato que o leitor não lê; fica fora da "
+        "conferência",
+    "9. Constitución                26      25      -19":
+        "chile98:1032: tabela só com J, pontos e saldo (chile98): formato que o leitor não lê; fica fora da "
+        "conferência",
+    "10. Curics Unido                26      24      -25":
+        "chile98:1033: tabela só com J, pontos e saldo (chile98): formato que o leitor não lê; fica fora da "
+        "conferência",
+    "11. Unión Comercial             26      20      -26":
+        "chile98:1034: tabela só com J, pontos e saldo (chile98): formato que o leitor não lê; fica fora da "
+        "conferência",
+    "12. Regional Valdivia           26      19      -43":
+        "chile98:1035: tabela só com J, pontos e saldo (chile98): formato que o leitor não lê; fica fora da "
+        "conferência",
+    "13. Arturo Prat                 26      14      -41":
+        "chile98:1036: tabela só com J, pontos e saldo (chile98): formato que o leitor não lê; fica fora da "
+        "conferência",
+    "14. Juventud 2000               26      14      -48":
+        "chile98:1037: tabela só com J, pontos e saldo (chile98): formato que o leitor não lê; fica fora da "
+        "conferência",
+    "4. Unión La Calera              6       1      -10":
+        "chile98:1047: tabela só com J, pontos e saldo (chile98): formato que o leitor não lê; fica fora da "
+        "conferência",
+    "3. Iberia                       6       7       -4":
+        "chile98:1052: tabela só com J, pontos e saldo (chile98): formato que o leitor não lê; fica fora da "
+        "conferência",
+    "4. Deportes Talcahuano          6       5       -1":
+        "chile98:1053: tabela só com J, pontos e saldo (chile98): formato que o leitor não lê; fica fora da "
+        "conferência",
 }

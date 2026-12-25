@@ -25,12 +25,14 @@ AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI.parent / "comum-sulamerica"))
 sys.path.insert(0, str(AQUI))
 import autores  # noqa: E402
+import ajustes_sul  # noqa: E402
 import ordem_final  # noqa: E402
+import rebaixados_sul  # noqa: E402
 from clubes_per2 import CLUBES, clube  # noqa: E402
 from conferir import conferir_tabelas, eh_mata, preparar, soma  # noqa: E402
-from edicoes import EDICOES, PACOTE, RELATORIO, SLUG, Edicao  # noqa: E402
+from edicoes import EDICOES, PACOTE, RELATORIO, SLUG, Edicao, PASTA_DADOS  # noqa: E402
 from explicacoes import CORRIGE, EXPLICACOES, EXTRAS  # noqa: E402
-from ler_rsssf import campeoes, ranking  # noqa: E402
+from ler_rsssf import campeoes, ranking, fim_padrao, linhas as linhas_rsssf  # noqa: E402
 from rsssf_sul import chave  # noqa: E402
 
 PROMOCAO = "Desempate da promoção (contra a 1ª divisão)"
@@ -104,6 +106,90 @@ def acerta_grupos(e: Edicao, p: dict) -> None:
         for j in p["jogos"]:
             if j["fase"] == fase:
                 j["grupo"] = nome[j["m"]] if nome.get(j["m"]) and nome.get(j["m"]) == nome.get(j["v"]) else ""
+    grupos_liguillas(e, p, tabs)
+
+
+# (deixado pela parte 1b do parecer de 23/12/2026) 2024 e 2026: os jogos das liguillas vêm juntos, rodada por rodada, depois
+# das tabelas dos grupos; o leitor só pegava o grupo do último título ("Group No Relegation B" -> "NO", em todos os jogos de
+# 2026; nenhum em 2024). O grupo de cada jogo sai das tabelas da fase (os dois clubes na mesma tabela), com o nome do título
+# "Group X" logo acima de cada uma na página (os "Group No Relegation A/B" de 2026 são os "Grupo Descenso A/B" da Wikipédia em
+# espanhol). Clube que falta na tabela (FC San Marcos 2026, linha "-." que o leitor de tabelas não lê) fica no grupo dos
+# adversários, quando todos são do mesmo grupo.
+GRUPOS_LIGUILLAS = {"2024", "2026"}
+
+
+def grupos_liguillas(e: Edicao, p: dict, tabs: dict) -> None:
+    if e.temporada not in GRUPOS_LIGUILLAS or not tabs.get("Liguillas"):
+        return
+    from ler_rsssf import linhas as _linhas
+    ls = _linhas(e.trechos[0][0])
+    nome: dict[str, str] = {}
+    for tb in p["tabelas"]:
+        if tb["t"].fase != "Liguillas":
+            continue
+        rot = next((m.group(1).strip() for k in range(tb["t"].linha, max(0, tb["t"].linha - 6), -1)
+                    if (m := re.match(r"^\s*Group\s+(.+?)\s*$", ls[k]))), "")
+        rot = re.sub(r"[\"'“”«»]", "", rot).strip(" .:")
+        rot = re.sub(r"(?i)^no relegation\s+", "Descenso ", rot)
+        for r in tb["linhas"]:
+            if r["clube"] and rot:
+                nome.setdefault(r["clube"], rot)
+    if not nome:
+        return
+    js = [j for j in p["jogos"] if j["fase"] == "Liguillas"]
+    for c in {x for j in js for x in (j["m"], j["v"])} - set(nome):
+        adv = {nome.get(j["v"] if j["m"] == c else j["m"]) for j in js if c in (j["m"], j["v"])}
+        if len(adv) == 1 and None not in adv:
+            nome[c] = adv.pop()
+    # os grupos "Descenso" (2026) são o grupo do rebaixamento da fase, como o "Relegation Group" de 2024: fase própria (nível
+    # 0 na ordem da classificação, abaixo dos grupos do título), com o grupo A ou B
+    def fase_grupo(g: str) -> tuple[str, str]:
+        return ("Grupo do rebaixamento", g.split()[-1]) if g.startswith("Descenso") else ("Liguillas", g)
+    for j in js:
+        g = nome[j["m"]] if nome.get(j["m"]) and nome.get(j["m"]) == nome.get(j["v"]) else ""
+        j["fase"], j["grupo"] = fase_grupo(g) if g else ("Liguillas", "")
+    for tb in p["tabelas"]:
+        if tb["t"].fase == "Liguillas" and (gs := {nome.get(r["clube"]) for r in tb["linhas"]} - {None}) and len(gs) == 1:
+            tb["t"].fase, tb["t"].grupo = fase_grupo(gs.pop())
+
+
+# PER2-015 (24/12/2026): edições em que os jogos de grupos diferentes vêm juntos depois da última tabela da fase
+FASE_PELA_TABELA = {"2025"}
+
+
+def fase_pela_tabela(p: dict) -> Counter:
+    """A "Second Stage" de 2025 (Championship Group A e B e Relegation Group) traz os jogos dos três grupos juntos, depois
+    da tabela do Relegation Group: todos ficavam no grupo do rebaixamento. O jogo cujos dois clubes não estão juntos em
+    nenhuma tabela da sua fase, e estão juntos numa tabela só de uma fase sem jogos, vai para essa fase e para o grupo da
+    tabela (A, B na ordem da página)."""
+    fases_j = {j["fase"] for j in p["jogos"]}
+    tabs: dict[str, list[tuple[str, frozenset]]] = defaultdict(list)
+    for tb in p["tabelas"]:
+        cs = frozenset(r["clube"] for r in tb["linhas"] if r["clube"])
+        if cs and all(cs != x for _, x in tabs[tb["t"].fase]):
+            tabs[tb["t"].fase].append((tb["t"].grupo, cs))
+    # as tabelas dos grupos da fase sem jogos e sem rótulo na página ("Championship Group A" lido sem a letra) levam a
+    # letra, A e B na ordem: na classificação, os 1ºs de cada grupo antes dos 2ºs
+    for f, ts in tabs.items():
+        if f not in fases_j and len(ts) >= 2 and not any(g for g, _ in ts):
+            letra = {cs: "ABCDEFGH"[k] for k, (_, cs) in enumerate(ts)}
+            for tb in p["tabelas"]:
+                cs = frozenset(r["clube"] for r in tb["linhas"] if r["clube"])
+                if tb["t"].fase == f and cs in letra:
+                    tb["t"].grupo = letra[cs]
+            tabs[f] = [(letra[cs], cs) for _, cs in ts]
+    movidos: Counter = Counter()
+    for j in p["jogos"]:
+        par = {j["m"], j["v"]}
+        if not tabs.get(j["fase"]) or any(par <= cs for _, cs in tabs[j["fase"]]):
+            continue
+        alvo = [(f, k, g) for f, ts in tabs.items() if f not in fases_j for k, (g, cs) in enumerate(ts) if par <= cs]
+        if len(alvo) != 1:
+            continue
+        f, k, g = alvo[0]
+        movidos[(j["fase"], f)] += 1
+        j["fase"], j["grupo"] = f, g or ("ABCDEFGH"[k] if len(tabs[f]) > 1 else "")
+    return movidos
 
 
 def montar(e: Edicao, cps: dict[str, str]) -> dict:
@@ -115,6 +201,9 @@ def montar(e: Edicao, cps: dict[str, str]) -> dict:
     for j in [j for j in p["jogos"] if not j["m"] or not j["v"]]:
         log.append(f"linha lida como jogo e descartada (clube não reconhecido): {j['j'].texto} «{j['j'].mandante} x {j['j'].visitante}»")
         p["jogos"].remove(j)
+    if e.temporada in FASE_PELA_TABELA:
+        for (de, para), n in sorted(fase_pela_tabela(p).items()):
+            log.append(f"PER2-015: {n} jogos de \"{de}\" vão para \"{para}\" (os dois clubes estão juntos na tabela dessa fase)")
     if not e.sem_jogos:   # ven-2: a tabela de fase sem jogos fica fora da conferência (entra na campanha, abaixo)
         fases_j0 = {j["fase"] for j in p["jogos"]}
         for tb in p["tabelas"]:
@@ -135,17 +224,14 @@ def montar(e: Edicao, cps: dict[str, str]) -> dict:
             log.append(f"clube do Final Ranking não reconhecido na posição {pos}")
     clubes = sorted(set(clubes) | {c for _, c, _ in rk if c})
     p["ranking"] = [(pos, c, nota) for pos, c, nota in rk if c]
-    calc = soma(jogos, set(clubes))
+    # PER2-014 (24/12/2026): os desempates (do rebaixamento, do 2º lugar, do título) ficam fora da campanha (plano de
+    # coleta 2.2), como a promoção contra a 1ª divisão; o vencedor fica acima do perdedor (classificacao)
+    calc = soma([j for j in jogos if not ordem_final.eh_desempate(j["fase"])], set(clubes))
     # ven-2: fases que só têm a tabela publicada (a fase regular de 2015 a 2019, 2024 e 2025, só com as fases finais em
     # jogos): os números dela entram na campanha dos clubes, somados aos jogos das outras fases
     if not e.sem_jogos:
-        fases_j = {j["fase"] for j in jogos}
-        vistas_t: set = set()
-        for tb in p["tabelas"]:
-            ch = (tb["t"].fase, tuple((r["clube"], r["j"], r["pts"]) for r in tb["linhas"]))
-            if tb["t"].fase in fases_j or ch in vistas_t or not all(r["clube"] for r in tb["linhas"]):
-                continue
-            vistas_t.add(ch)
+        # CHI2-012, BOL2-001 (24/12/2026): fora a tabela que fecha com os jogos de outra fase, a do ano e a acumulada
+        for tb in ordem_final.tabelas_so_fase(p, jogos, soma):
             p.setdefault("so_tabela", []).append(tb)
             for r in tb["linhas"]:
                 x = calc.setdefault(r["clube"], [0] * 6)
@@ -167,6 +253,7 @@ def montar(e: Edicao, cps: dict[str, str]) -> dict:
     if not campeao and camp_txt:
         log.append(f"campeão da lista da RSSSF não reconhecido: {camp_txt}")
     final = classificacao(e, p, calc, nivel, campeao, clubes)
+    log += p.pop("log_punicoes", [])   # parecer de 23/12/2026, item 2 (ajustes_sul)
     return {"e": e, "p": p, "difs": difs, "log": log, "clubes": clubes, "campeao": campeao, "camp_txt": camp_txt,
             "final": final, "fases": fases}
 
@@ -196,28 +283,39 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
         pub = next((tb for tb in p["tabelas"] if tb.get("sem_conferencia")), None)
         if pub is None and p["tabelas"]:   # CO-003 (1987, 1991-1995): a maior tabela da página (a da temporada inteira)
             pub = max(p["tabelas"], key=lambda tb: (len(tb["linhas"]), sum(r["j"] or 0 for r in tb["linhas"])))
+        # 1930 e 1933 (PER2-002/003, 24/12/2026): a tabela agora é lida inteira, mas tem clubes sem cadastro na per-2
+        # (clubes_per2.py, identidade): com buracos as posições e o vice sairiam errados; sem todos os clubes, não vale
+        if pub is not None and any(not r["clube"] for r in pub["linhas"]):
+            pub = None
     elif any(nivel[c] > 0 for c in clubes):
         # D-02 (A), CO-002: com fase final, a ordem é a da fase alcançada e, dentro dela, os pontos da campanha toda (números =
         # soma de todos os jogos da edição); campeão e vice da lista em cima. Não a tabela da 1ª fase
         pub = None
     linhas = []
     if pub:
+        pj = e.pontos_jogo   # 1933: 3-2-1 (PER2-002, parecer de 23/12/2026)
         for k, r in enumerate(pub["linhas"], 1):
-            pts_calc = r["v"] * pv + r["e"]
+            pts_calc = r["v"] * pj[0] + r["e"] * pj[1] + (r["d"] or 0) * pj[2]
             linhas.append({"clube": r["clube"], "j": r["j"], "v": r["v"], "e": r["e"], "d": r["d"], "gp": r["gp"], "gc": r["gc"],
-                           "pts": r["pts"], "ajuste": r["pts"] - pts_calc,
-                           "obs": r.get("obs", ""), "fonte": f"RSSSF ({pub['fonte']})"})
+                           # linha sem a coluna de pontos (peru95, América Cochahuayco; PER2-001): pontos e ajuste vazios
+                           "pts": r["pts"], "ajuste": r["pts"] - pts_calc if r["pts"] is not None else None,
+                           "obs": "; ".join(x for x in (r.get("obs", ""), "pontos 3-2-1 (vitória-empate-derrota)" if pj[1] == 2 else "") if x),
+                           "fonte": f"RSSSF ({pub['fonte']})"})
         # a ordem publicada vale; empates sem número herdam a posição de cima
     else:
         notas = ordem_final.notas_rebaixamento(p)   # "Relegated" das tabelas da página
+        aj_pub = ajustes_sul.da_edicao(e, p, clube, set(clubes), PASTA_DADOS, linhas_rsssf, fim_padrao)
         for c in clubes:
             x = calc.get(c, [0] * 6)
-            linhas.append({"clube": c, "j": x[0], "v": x[1], "e": x[2], "d": x[3], "gp": x[4], "gc": x[5], "pts": x[1] * pv + x[2],
-                           "ajuste": 0, "obs": OBS_CLASSIF.get((e.temporada, c), notas.get(c, "")),
+            aj_c, aj_m = aj_pub.get(c, (0, ""))   # parecer de 23/12/2026, item 2: a punição da tabela publicada (ajustes_sul)
+            linhas.append({"clube": c, "j": x[0], "v": x[1], "e": x[2], "d": x[3], "gp": x[4], "gc": x[5], "pts": x[1] * pv + x[2] + aj_c,
+                           "ajuste": aj_c, "aj_motivo": aj_m, "obs": OBS_CLASSIF.get((e.temporada, c), notas.get(c, "")),
                            "fonte": "calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)"})
         # D-02: fase alcançada; na fase final de liga (quadrangulares, hexagonal), a ordem dela; depois a campanha (CO-002)
         fases = ordem_final.ordem_fases(p, p["jogos"], NIVEL_FASE, eh_mata, pv)
         linhas.sort(key=lambda r: ordem_final.chave(r["clube"], nivel, fases, r["pts"], r["gp"] - r["gc"], r["gp"]))
+        # PER2-014, PER2-015: o vencedor de um desempate ou da disputa do 3º lugar fica logo acima do perdedor
+        ordem_final.aplica_desempates(linhas, p["jogos"], lambda f: ordem_final.eh_desempate(f) or f == "Disputa do 3º lugar")
     if campeao and linhas and linhas[0]["clube"] != campeao and any(r["clube"] == campeao for r in linhas):
         c = next(r for r in linhas if r["clube"] == campeao)
         linhas.remove(c)
@@ -234,9 +332,13 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
 
 
 VICES: dict[str, str] = {}
+# PER2-006 (24/12/2026): 2012 com os W.O. lidos ("awd [0-3]", "nsj [3-0]"); a tabela da RSSSF (peru2012) dá o vice ao
+# Deportivo Coopsol (35), e a Wikipédia em inglês (Liga 2, campeões) também. PER2-008 (parecer de 23/12/2026, item 2): com
+# o -4 do Sport Áncash na campanha calculada (ajustes_sul), a conta dá o Coopsol em 2º sozinho (35 x 31): o vice forçado saiu
 VICE_DECIDIDO: dict[str, str] = {}
 OBS_CLASSIF: dict[tuple[str, str], str] = {}
 REBAIXADOS: dict[str, set[str]] = {}
+REBAIXADOS_FORA: dict[str, set[str]] = {}   # rebaixados_sul: nas fontes, mas jogam a edição seguinte
 
 
 def situacao(r: dict, campeao: str | None, k: int, temporada: str = "") -> str:
@@ -244,6 +346,8 @@ def situacao(r: dict, campeao: str | None, k: int, temporada: str = "") -> str:
         return "campeao"
     if k == 2 and campeao:
         return "vice"
+    if r["clube"] in REBAIXADOS_FORA.get(temporada, set()):   # parecer de 23/12/2026, item 1: joga a edição seguinte (rebaixados_sul)
+        return ""
     if r["clube"] in REBAIXADOS.get(temporada, set()):   # CO-007: lista da Wikipédia em espanhol
         return "rebaixado"
     # "Relegation Playoff" não é queda (PAR2-003, 11/12/2026): só "Relegated" (o playoff perdido vem numa nota "relegated")
@@ -339,6 +443,8 @@ def gravar(eds: list[dict]) -> None:
                 gm = gv = None
             if x and x.gm_of is not None and (x.gm, x.gv) != (x.gm_of, x.gv_of):
                 obs.append(f"placar em campo {x.gm}-{x.gv}" if x.gm is not None else "decidido fora de campo")
+            if x and getattr(x, "ambos_perdem", False):   # "both awarded 0-3" (PER2-012, PER3-003, 24/12/2026)
+                obs.append("derrota dada aos dois clubes, sem vencedor")
             if j["esp"] == "abd":
                 obs.append(f"abandonado ou suspenso{f' com {x.gm}-{x.gv}' if x and x.gm is not None else ''}; não vale na tabela")
                 gm = gv = None
@@ -413,7 +519,8 @@ def gravar(eds: list[dict]) -> None:
         for r in d["final"]:
             L["classificacao_final"].append([e.temporada, r["pos"], r["clube"], r["j"], r["v"], r["e"], r["d"], r["gp"], r["gc"],
                                              r["pts"], r["ajuste"], situacao(r, d["campeao"], r["pos"], e.temporada), r["fonte"],
-                                             "; ".join(x for x in ("punição/bônus de pontos (tabela publicada)" if r["ajuste"] else "",
+                                             "; ".join(x for x in (((r.get("aj_motivo") or   # ajustes_sul (parecer de 23/12/2026)
+                                                                   "punição/bônus de pontos (tabela publicada)") if r["ajuste"] else ""),
                                                                    BONUS.get(e.temporada, {}).get(r["clube"], ""),
                                                                    OBS_CLASSIF.get((e.temporada, r["clube"]), "")) if x)])
         # tabelas publicadas (as que entraram na conferência)
@@ -454,7 +561,9 @@ def gravar(eds: list[dict]) -> None:
             for jog in nomes:
                 L["artilheiros"].append([e.temporada, jog, _clube_do_autor(jog, autores_ed), ng,
                                          "Wikipédia em espanhol (Categoría Primera A, Títulos por temporada)"])
-        elif gols_ed and autor_ed >= 0.95 * gols_ed:
+        # D-75 (16/12/2026; revisão de 23/12, item 8): artilheiro só onde duas fontes se conferem; a contagem dos gols com
+        # autor de uma fonte só não entra mais (desligada aqui)
+        elif False and gols_ed and autor_ed >= 0.95 * gols_ed:
             cont = Counter((r[2], r[1]) for r in L["gols"] if r[0].startswith(eid + "-") and r[5] != "contra")
             if cont:
                 topo = max(cont.values())
@@ -668,6 +777,18 @@ if __name__ == "__main__":
         d = montar(e, cps)
         eds.append(d)
         print(f"{e.temporada:20s} {len(d['p']['jogos']):4d} jogos  campeão {d['campeao']}  divergências {len(d['difs'])}", flush=True)
+    # parecer de 23/12/2026, item 1: rebaixados pela Wikipédia (ficha "descendidos") e pela RSSSF ("Relegated:", linhas "-.",
+    # regra no texto, nota da tabela), conferidos entre si e com a edição seguinte (rebaixados_sul.py); as divergências vão
+    # para o log de cada edição no relatório
+    _reb = rebaixados_sul.calcular(eds, clube, PASTA_DADOS, linhas_rsssf, fim_padrao)
+    for _t, _cs in _reb.marcar.items():
+        REBAIXADOS.setdefault(_t, set()).update(_cs)
+    REBAIXADOS_FORA.update(_reb.fora)
+    # revisão de 23/12/2026, item 7: linha com placar (ou de tabela) que o leitor comum não leu para o importador antes de
+    # gravar, salvo as listadas com o motivo em explicacoes.LINHAS_NAO_LIDAS
+    import explicacoes as _expl
+    import rsssf_sul as _rsssf
+    _rsssf.conferir_nao_lidas(getattr(_expl, "LINHAS_NAO_LIDAS", {}))
     gravar(eds)
     relatorio(eds)
     print("pacote gravado em", PACOTE, "e relatório em", RELATORIO)

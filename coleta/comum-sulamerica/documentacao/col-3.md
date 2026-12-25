@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 4 (4 com placar); **gols:** 9; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 35; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 1 edições; **tabelas publicadas guardadas para conferência:** 5 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 30414096.
+- **No banco:** ainda não; **último commit do pacote:** 304140966.
 - **Observação da competição:** Categoría Primera C, 3º nível colombiano: 1991-2010 pela lista da RSSSF (1992, 2002 e 2005 sem torneio na RSSSF; até 2002 o campeão subia à Primera B) e 2021-2026, de volta como torneio nacional amador sem acesso, pela Wikipédia em espanhol. Só o campeão e o vice; jogos só de 2000 e 2007 (parciais).
 
 ## 2. Edições, fontes e regras
@@ -235,6 +235,20 @@ Nome único no mundo (plano de coleta): cidade antes; sem cidade, "(Colômbia)";
 - Divergências com a Wikipédia em espanhol (fica a RSSSF; terceira fonte pedida): campeões em 1992 (Deportes Quindío B), 2002 (Expreso Rojo) e 2005 (La Tebaida FC), anos "not played" na RSSSF; 2000 (El Cerrito FC x Chicó FC).
 - Identidade a conferir: Chicó FC de 2000 = Boyacá Chicó (como na col-2); Corpereira de 1999 = Deportivo Pereira (reservas); Ferroclub = Santa Rosa de Cabal FC e Seguros La Equidad = Internacional de Bogotá (regras da col-2).
 - Fora: os jogos de 2021-2026 (cerca de 200 clubes amadores por ano, na Wikipédia).
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/col-3.md`):
+
+- COL3-001 (alta) A edições (faltando) — 1992; 2002: O Historial da es dá 1992: Deportes Quindío "B" campeão, Ferro Club vice (final em Pereira; El Tiempo de 05/12/1992 e 04/03/1993), e conta que a ficha do Quindío B foi vendida à Fiorentina (El Tiempo, 21/03/1993); 2002: 
+- COL3-002 (media) A edições (faltando) — 2005: O Historial da es dá La Tebaida F.C. campeão e Ipiales F.C. vice (final em Ipiales), com um blog local como fonte (larazonlatebaida.blogspot.com, dez/2005). O La Tebaida FC está no grupo A de 2007 da RSSSF | SUGESTÃO: de
+- COL3-003 (alta) A título (divergência de fontes) — 2000: A página da RSSSF de 2000 foi feita antes do fim (só a 1ª rodada da semifinal) e só acrescenta "Chicó FC (Bogotá) were champions". O Historial da es dá El Cerrito F.C. campeão e Atlético Bucaramanga "B" vice, e diz que o
+- COL3-004 (media) A vice (divergência de fontes) — 1996; 1998; 2000; 2001; 2004: Historial da es: 1996 Milán F.C. do Valle del Cauca; 1998 Junior "B" (Barranquilla); 2000 Atlético Bucaramanga "B"; 2001 Deportivo Pereira "B"; 2004 Escuela Carlos Sarmiento. A RSSSF repete o Real San Jorge em 2000 e 200
+- COL3-005 (media) E clubes (clube errado) — 1991: O Historial da es dá Deportes Dinastía "B" (o time reserva); a RSSSF só diz "Deportivo Dinastia (Riosucio)" | SUGESTÃO: "Deportes Dinastía (reservas)", como os outros times B da coleta; fonte: https://es.wikipedia.org/wi
+- COL3-006 (media) B classificação (tabela não lida) — 2007: A página traz a tabela final do "Championship Playoff" (em Barranquilla): Boca Juniors 3 2-1-0 7, Alianza Llanos 3 1-1-1 4, Once Caldas 3 0-2-1 2, Santa Fe 3 0-2-1 2; e as tabelas dos grupos A (6 clubes) e B (5). São tab
+- COL3-007 (media) B classificação (tabela não lida) — 2003: "División C Final Tournament (in Manizales)": Once Caldas 3 3-0-0 9, Millonarios 3 1-1-1 4, Esc. Carlos Sarmiento 3 0-2-1 2, Expreso Rojo 3 0-1-2 1 (tabela sem gols) | SUGESTÃO: classificação de 2003 com os 4 clubes dess
+- COL3-008 (baixa) A relatório (texto de outra competição) — 1991; 1995; 1997; 1999; 2000; 2008: coleta/col-3/explicacoes.py é cópia do da col-2 (EXPLICACOES, CORRIGE e TABELAS_FORA da 2ª divisão, até com a docstring "col-2"); a Primera C dessas edições não tem jogos | SUGESTÃO: esvaziar EXPLICACOES, CORRIGE e TABEL
+- COL3-009 (baixa) A edições (observação do acesso) — 1991-2002: es: em 1991 o torneio não deu acesso ("no otorgó cupos para subir de categoría. Para 1992 se aprobó el sistema de ascenso"); quando o campeão era um time B, a ficha ia para outro clube: 1992 Quindío B para a Fiorentina, 
+- COL3-010 (baixa) A edições (formato) — 21 edições: SUGESTÃO: formato "só o campeão e o vice"; mexer em: coleta/col-3/edicoes.py (mesmo texto da ecu-3)
+- COL3-011 (baixa) E clubes (identidade a conferir) — 2010; 2026: A es linka artigos diferentes: [[Universidad Autónoma Fútbol Club]] em 2010 e [[Uniautónoma Fútbol Club]] em 2026; o profissional deixou a Dimayor depois de 2015 | SUGESTÃO: conferir a continuidade do clube de 2026 (sem 
 
 ## 10. Arquivos e comandos
 

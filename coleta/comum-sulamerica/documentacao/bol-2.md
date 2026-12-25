@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 ## 1. O que temos
 
 - **Edições:** 38, de 1989 a 2026; 9 sem jogos.
-- **Jogos:** 2485 (2483 com placar); **gols:** 8585; **gols com autor:** 957 (11%); **cartões:** 0.
-- **Clubes:** 220; **artilheiros:** 3 edições com artilheiro (4 linhas, com empates).
-- **Classificação final:** 29 edições; **tabelas publicadas guardadas para conferência:** 800 linhas.
-- **No banco:** sim; **último commit do pacote:** f6d78125.
+- **Jogos:** 2486 (2484 com placar); **gols:** 8588; **gols com autor:** 957 (11%); **cartões:** 0.
+- **Clubes:** 220; **artilheiros:** 1 edições com artilheiro (1 linhas, com empates).
+- **Classificação final:** 29 edições; **tabelas publicadas guardadas para conferência:** 813 linhas.
+- **No banco:** sim; **último commit do pacote:** f6d781254.
 - **Observação da competição:** 2ª divisão boliviana de 1989 a 2026: a Copa Simón Bolívar como torneio de acesso (1989-2010 e de 2016/17 em diante; o campeão sobe à 1ª divisão) e a Nacional B (2011/12 a 2015/16). Antes de 1989 não houve 2º nível nacional. Uma edição por título da lista da RSSSF (2026 pela Wikipédia em espanhol). Jogos da etapa nacional de 1998 em diante (em parte dos anos só as fases finais); 1989-1997 só com o campeão e o vice. As ligas departamentais (Primera A) e a Copa Bolivia ficam de fora.
 
 ## 2. Edições, fontes e regras
@@ -44,8 +44,8 @@ Fontes dos jogos por edição:
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
 - **Edições em que todas as tabelas fecham com os jogos:** 17.
-- **Edições com alguma tabela divergente** (7; motivo no relatório, na edição): 2012/13, 2016/17, 2017, 2018, 2019, 2023, 2026.
-- **Edições sem tabela para conferir** (14): 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002.
+- **Edições com alguma tabela divergente** (8; motivo no relatório, na edição): 2001, 2012/13, 2016/17, 2017, 2018, 2019, 2023, 2026.
+- **Edições sem tabela para conferir** (13): 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2002.
 - **Edições com menos jogos que o esperado:** nenhuma.
 - **Edições com mais jogos que o esperado** (desempates e jogos fora da tabela publicada): nenhuma.
 
@@ -58,7 +58,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1980s | 1 | 0 | — | — | — | — | — | — | — | — |
 | 1990s | 10 | 83 | 96% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 10 | 547 | 93% | 0% | 67% | 0% | 0% | 0% | 41% | 0.0 |
-| 2010s | 10 | 1015 | 99% | 0% | 88% | 10% | 0% | 0% | 5% | 0.0 |
+| 2010s | 10 | 1016 | 99% | 0% | 88% | 10% | 0% | 0% | 5% | 0.0 |
 | 2020s | 7 | 840 | 91% | 0% | 49% | 6% | 0% | 0% | 0% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na América do Sul: nenhuma fonte em lote tem.
@@ -82,8 +82,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2021: 35 clubes
 - 2022: 34 clubes
 - 2023: 40 clubes
-- 2024: 64 clubes
-- 2025: 23 clubes
+- 2024: 65 clubes
+- 2025: 24 clubes
 - 2026: 69 clubes
 
 **Pontos por vitória:**
@@ -100,7 +100,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 - 1989 a 1997: sem jogos (só a tabela final)
 - 1998 a 2000: pontos corridos + mata-mata + desempate
-- 2001: 3 grupos + mata-mata + desempate
+- 2001: 2 grupos + mata-mata + desempate
 - 2002: mata-mata + desempate
 - 2003 a 2005: 3 grupos + mata-mata + desempate
 - 2006: 5 grupos + pontos corridos + desempate
@@ -126,7 +126,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1998: Primeira fase (liga); Segunda fase (liga); Terceira fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta)
 - 1999: Primeira fase (liga); Segunda fase (liga); Terceira fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta)
 - 2000: Primeira fase (liga); Segunda fase (liga); Terceira fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta)
-- 2001: Primeira fase (grupos, 3 grupos); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta)
+- 2001: Primeira fase (grupos, 2 grupos); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta)
 - 2002: Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta)
 - 2003: Primeira fase (grupos, 3 grupos); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta)
 - 2004: Primeira fase (grupos, 3 grupos); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta)
@@ -253,14 +253,15 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
-- nenhum
+- 2012/13: Flamengo de Sucre -3
 
 ## 7. Correções e decisões (com o motivo)
 
 Registradas em `coleta/bol-2/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 5)
+### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 6)
 
+- **bol2025 · 1357:** «4.3 der Febrero» → «4.3 de Febrero»: "3 der Febrero" (erro de digitação): a linha da tabela não era lida (revisão de 23/12, item 3)
 - **bol99 · 930:** «Second Leg [Dec 15 or 16]» → «Second Leg»: a data da volta da promoção é incerta (15 ou 16/12): fica sem data, e não com a da ida
 - **bol01 · 979:** «» → «Promotion Playoff»: a página não põe título antes da promoção contra o Iberoamericana (24/11 e 01/12): sem ele, os dois jogos iam para a Final
 - **bol03 · 1122:** «3.1º de Mayo» → «3.Primero de Mayo»: "3.1º de Mayo": o número do clube grudado na posição partia a tabela do grupo C em duas

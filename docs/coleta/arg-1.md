@@ -16,7 +16,7 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 |---|---|---|---|---|---|---|---|
 | 1891 | 5 | 21 (21) | 106 | 10 | 2 / 0 | Saint Andrew's | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1893 | 5 | 23 (20) | 67 | 0 | 1 / 0 | Lomas Athletic | RSSSF (arg1893) |
-| 1894 | 7 | 31 (31) | 92 | 0 | 0 / 0 | Lomas Athletic | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1894 | 7 | 36 (36) | 112 | 0 | 1 / 0 | Lomas Athletic | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1895 | 6 | 24 (24) | 85 | 0 | 0 / 0 | Lomas Athletic | RSSSF (arg1895) |
 | 1896 | 5 | 20 (20) | 67 | 0 | 1 / 0 | Lomas Academicals | RSSSF (arg1896) |
 | 1897 | 7 | 45 (45) | 215 | 1 | 1 / 0 | Lomas Athletic | RSSSF (arg1897) |
@@ -37,17 +37,17 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 | 1912 Asociación | 6 | 31 (29) | 107 | 3 | 1 / 0 | Quilmes | RSSSF (arg12) |
 | 1912 Federación | 8 | 58 (58) | 187 | 0 | 1 / 1 | Porteño | RSSSF (arg12) |
 | 1913 Asociación | 15 | 138 (139) | 478 | 0 | 3 / 2 | Racing Club | RSSSF (arg13) |
-| 1913 Federación | 10 | 90 (90) | 338 | 0 | 1 / 1 | Estudiantes | RSSSF (arg13) |
-| 1914 Asociación | 14 | 87 (87) | 247 | 54 | 2 / 0 | Racing Club | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1914 Federación | 10 | 77 (77) | 196 | 0 | 2 / 0 | Porteño | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1915 | 25 | 302 (301) | 956 | 1 | 0 / 2 | Racing Club | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1916 | 22 | 231 (231) | 547 | 2 | 2 / 0 | Racing Club | RSSSF (arg16) |
+| 1913 Federación | 10 | 90 (90) | 338 | 0 | 1 / 0 | Estudiantes | RSSSF (arg13) |
+| 1914 Asociación | 14 | 87 (87) | 247 | 54 | 1 / 0 | Racing Club | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1914 Federación | 10 | 77 (77) | 196 | 0 | 1 / 0 | Porteño | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1915 | 25 | 302 (301) | 956 | 1 | 0 / 1 | Racing Club | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1916 | 22 | 231 (231) | 547 | 2 | 1 / 0 | Racing Club | RSSSF (arg16) |
 | 1917 | 21 | 211 (210) | 579 | 0 | 2 / 0 | Racing Club | RSSSF (arg17) |
-| 1918 | 20 | 191 (190) | 488 | 0 | 2 / 0 | Racing Club | RSSSF (arg18) |
+| 1918 | 20 | 191 (190) | 488 | 0 | 1 / 0 | Racing Club | RSSSF (arg18) |
 | 1919 Asociación | 6 | 18 (18) | 55 | 0 | 1 / 0 | Boca Juniors | RSSSF (arg19) |
 | 1919 Amateurs | 14 | 91 (91) | 276 | 3 | 0 / 1 | Racing Club | RSSSF (arg19) |
 | 1920 Asociación | 13 | 153 (153) | 356 | 0 | 1 / 0 | Boca Juniors | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1920 Amateurs | 19 | 306 (306) | 822 | 0 | 1 / 0 | River Plate | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1920 Amateurs | 19 | 306 (306) | 822 | 0 | 1 / 0 | River Plate | RSSSF (arghist-ama1910s) |
 | 1921 Asociación | 11 | 98 (98) | 225 | 114 | 1 / 0 | Huracán | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1921 Amateurs | 21 | 405 (405) | 963 | 413 | 0 / 1 | Racing Club | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1922 Asociación | 17 | 136 (136) | 361 | 93 | 0 / 1 | Huracán | calculada (fase alcançada, pontos, saldo, gols pró) |
@@ -134,10 +134,10 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 | 1979 Nacional | 28 | 211 (211) | 593 | 0 | 11 / 0 | River Plate | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1980 Metropolitano | 19 | 342 (342) | 850 | 0 | 1 / 0 | River Plate | RSSSF (arghist-pro1970s) |
 | 1980 Nacional | 28 | 210 (210) | 615 | 0 | 1 / 0 | Rosario Central | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1981 Metropolitano | 18 | 305 (305) | 785 | 1 | 1 / 0 | Boca Juniors | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1981 Nacional | 28 | 209 (209) | 520 | 0 | 1 / 0 | River Plate | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1981 Metropolitano | 18 | 306 (306) | 787 | 1 | 1 / 0 | Boca Juniors | RSSSF (arghist-pro1980s) |
+| 1981 Nacional | 28 | 210 (210) | 521 | 0 | 1 / 0 | River Plate | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1982 Metropolitano | 19 | 343 (343) | 871 | 0 | 1 / 0 | Estudiantes | RSSSF (arg82) |
-| 1982 Nacional | 32 | 270 (270) | 782 | 0 | 5 / 1 | Ferro Carril Oeste | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1982 Nacional | 32 | 270 (270) | 782 | 0 | 4 / 1 | Ferro Carril Oeste | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1983 Metropolitano | 19 | 342 (342) | 900 | 0 | 1 / 0 | Independiente | RSSSF (arghist-pro1980s) |
 | 1983 Nacional | 32 | 198 (198) | 490 | 0 | 1 / 0 | Estudiantes | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1984 Metropolitano | 19 | 342 (342) | 790 | 0 | 0 / 1 | Argentinos Juniors | calculada (fase alcançada, pontos, saldo, gols pró) |
@@ -147,8 +147,8 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 | 1986/87 | 20 | 382 (381) | 922 | 0 | 0 / 1 | Rosario Central | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1987/88 | 20 | 381 (381) | 870 | 0 | 1 / 0 | Newell's Old Boys | RSSSF (arg88) |
 | 1988/89 | 20 | 380 (380) | 888 | 0 | 0 / 1 | Independiente | RSSSF (arg89) |
-| 1989/90 | 20 | 381 (381) | 802 | 0 | 0 / 2 | River Plate | RSSSF (arg90) |
-| 1990/91 | 20 | 382 (382) | 806 | 804 | 0 / 5 | Newell's Old Boys | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1989/90 | 20 | 381 (381) | 801 | 0 | 0 / 2 | River Plate | RSSSF (arg90) |
+| 1990/91 | 20 | 382 (382) | 805 | 803 | 0 / 4 | Newell's Old Boys | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1991/92 Apertura | 20 | 190 (190) | 366 | 0 | 1 / 0 | River Plate | RSSSF (arg92) |
 | 1991/92 Clausura | 20 | 190 (190) | 371 | 0 | 1 / 0 | Newell's Old Boys | RSSSF (arg92) |
 | 1992/93 Apertura | 20 | 190 (190) | 398 | 0 | 1 / 0 | Boca Juniors | RSSSF (arg93) |
@@ -161,7 +161,7 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 | 1995/96 Clausura | 20 | 191 (190) | 518 | 502 | 0 / 1 | Vélez Sarsfield | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1996/97 Apertura | 20 | 190 (190) | 545 | 136 | 1 / 1 | River Plate | RSSSF (arg97) |
 | 1996/97 Clausura | 20 | 190 (190) | 515 | 0 | 0 / 2 | River Plate | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1997/98 Apertura | 20 | 190 (190) | 574 | 0 | 0 / 1 | River Plate | RSSSF (arg98) |
+| 1997/98 Apertura | 20 | 190 (190) | 574 | 0 | 1 / 0 | River Plate | RSSSF (arg98) |
 | 1997/98 Clausura | 20 | 190 (190) | 541 | 0 | 2 / 0 | Vélez Sarsfield | RSSSF (arg98) |
 | 1998/99 Apertura | 20 | 190 (190) | 569 | 0 | 0 / 1 | Boca Juniors | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1998/99 Clausura | 20 | 190 (190) | 488 | 0 | 0 / 1 | Boca Juniors | calculada (fase alcançada, pontos, saldo, gols pró) |
@@ -445,7 +445,6 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 
 ### 1913 Federación
 
-- tabela publicada x jogos — arghist-ama1910s:272: Sportiva Argentina tabela [18, 0, 2, 16, 15, 52] jogos [18, 0, 2, 16, 15, 51] — a outra tabela publicada (arg13) fecha com os jogos: o erro é desta tabela
 - corrigido — Kimberley de Buenos Aires x Porteño (1913-07-27): Kimberley 3-1 Porteño é o jogo repetido em 15/08 (a nota fala do primeiro, abandonado com 0-0 aos 75' e anulado); vale na tabela
 - W.O./pontos para o visitante — Sportiva Argentina Kimberley de Buenos Aires (1913-09-21): SS Argentina forfeited the match, friendly 0:4, lasted 60m
 - W.O./pontos para o mandante — Argentino de Quilmes Sportiva Argentina (1913-11-09): Sportiva Argentina gave up points on Nov 7
@@ -497,10 +496,6 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 - tabela publicada x jogos — arg15:32: Porteño tabela [24, 17, 2, 5, 58, 28] jogos [24, 16, 2, 6, 58, 28] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — arg15:32: Independiente tabela [24, 11, 5, 8, 42, 23] jogos [24, 12, 5, 7, 42, 23] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — arg15:32: Banfield tabela [24, 9, 3, 12, 36, 46] jogos [24, 10, 4, 10, 36, 46] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — arghist-ama1910s:368: Racing Club tabela [24, 22, 2, 0, 95, 5] jogos [25, 22, 2, 1, 97, 7] — sobram 1 jogo(s) do clube na página
-- tabela publicada x jogos — arghist-ama1910s:368: San Isidro tabela [24, 22, 2, 0, 72, 12] jogos [25, 21, 3, 1, 73, 14] — sobram 1 jogo(s) do clube na página
-- tabela publicada x jogos — arghist-ama1910s:368: Porteño tabela [24, 17, 2, 5, 57, 26] jogos [24, 16, 2, 6, 58, 28] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — arghist-ama1910s:368: Independiente tabela [24, 11, 5, 8, 40, 22] jogos [24, 12, 5, 7, 42, 23] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - anulado — Quilmes 0-4 Estudiantes de Buenos Aires (1915-04-18): annuled; played again Nov 1
 - W.O./pontos para o mandante — Estudiantil Porteño Comercio (1915-10-17)
 - W.O./pontos para o mandante — Argentino de Quilmes Comercio (1915-10-31)
@@ -1584,7 +1579,6 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 
 ### 1974 Nacional
 
-- 3º pela lista oficial: Vélez Sarsfield (a tabela o punha em 4º)
 - abandonado/suspenso, sem valer — Central Norte Boca Juniors (1974-10-27): at Gimnasia y Tiro,
 - abandonado/suspenso, sem valer — Aldosivi Ferro Carril Oeste (1974-10-20): at General San Martín,
 - decidido fora de campo — Aldosivi Ferro Carril Oeste (1974-10-31): awarded 0-2
@@ -1651,11 +1645,11 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 
 ### 1981 Metropolitano
 
-- sem ocorrências
+- decidido fora de campo — Talleres 2-2 Argentinos Juniors (1981-07-09): awarded 0-2
 
 ### 1981 Nacional
 
-- sem ocorrências
+- decidido fora de campo — Instituto 0-0 San Lorenzo (1981-10-11): awarded 0-1
 
 ### 1982 Metropolitano
 
@@ -1716,22 +1710,24 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 - empate decidido nos pênaltis: 2 pontos para o vencedor e 1 para o perdedor; vitória no tempo normal, 3 pontos
 - tabela publicada x jogos — arg89:20: Boca Juniors tabela [38, 20, 9, 9, 56, 38] jogos [38, 20, 9, 9, 55, 38] — a diferença vem de Racing Club x Boca Juniors (1988-12-22), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — arg89:20: Racing Club tabela [38, 13, 16, 9, 47, 41] jogos [38, 13, 16, 9, 47, 40] — a diferença vem de Racing Club x Boca Juniors (1988-12-22), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — arg89:20: Newell's Old Boys tabela [38, 11, 13, 14, 42, 44] jogos [38, 11, 14, 13, 42, 43] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — arg89:20: Rosario Central tabela [38, 10, 16, 12, 49, 55] jogos [38, 10, 17, 11, 49, 54] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- tabela publicada x jogos — arg89:20: Newell's Old Boys tabela [38, 11, 13, 14, 42, 44] jogos [38, 11, 13, 14, 42, 43] — a diferença vem de Newell's Old Boys x Rosario Central (1988-11-27), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — arg89:20: Rosario Central tabela [38, 10, 16, 12, 49, 55] jogos [38, 10, 16, 12, 49, 54] — a diferença vem de Newell's Old Boys x Rosario Central (1988-11-27), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- decidido fora de campo — Newell's Old Boys Rosario Central (1988-11-27): placar em campo 0-0; Suspended in 22'; later both teams lost the points (0-1)
 - W.O./pontos para o visitante — Racing Club 0-0 Boca Juniors (1988-12-22): Suspended in 45'; later Racing Club lost the points (0-1)
 
 ### 1989/90
 
 - ogol: 380 jogos casados (edição 22764 do ogol, 380 jogos)
-- tabela publicada x jogos — arg90:24: Rosario Central tabela [38, 16, 13, 9, 45, 36] jogos [38, 17, 13, 8, 46, 35] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- tabela publicada x jogos — arg90:24: Rosario Central tabela [38, 16, 13, 9, 45, 36] jogos [38, 16, 13, 9, 45, 35] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — arg90:24: Newell's Old Boys tabela [38, 12, 14, 12, 40, 43] jogos [38, 12, 14, 12, 40, 42] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — arg90:345: Independiente tabela [19, 9, 8, 2, 33, 20] jogos [38, 16, 14, 8, 54, 36] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — arg90:345: River Plate tabela [19, 10, 5, 4, 24, 13] jogos [38, 20, 13, 5, 48, 20] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — arg90:345: Deportivo Español tabela [19, 10, 3, 6, 32, 25] jogos [38, 12, 7, 19, 39, 53] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — arg90:345: Rosario Central tabela [19, 8, 7, 4, 26, 21] jogos [38, 17, 13, 8, 46, 35] — sobram 19 jogo(s) do clube na página
+- tabela publicada x jogos — arg90:345: Rosario Central tabela [19, 8, 7, 4, 26, 21] jogos [38, 16, 13, 9, 45, 35] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — arg90:345: Gimnasia La Plata tabela [19, 7, 8, 4, 21, 16] jogos [38, 12, 15, 11, 34, 31] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — arg90:345: Racing Club tabela [19, 6, 10, 3, 27, 25] jogos [38, 11, 17, 10, 34, 34] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — arg90:345: Boca Juniors tabela [19, 4, 12, 3, 27, 24] jogos [38, 11, 21, 6, 49, 35] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — arg90:345: Newell's Old Boys tabela [19, 5, 9, 5, 23, 23] jogos [38, 12, 14, 12, 40, 43] — a diferença vem de Newell's Old Boys x Boca Juniors (1990-04-08), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — arg90:345: Newell's Old Boys tabela [19, 5, 9, 5, 23, 23] jogos [38, 12, 14, 12, 40, 42] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — arg90:345: Unión tabela [19, 4, 11, 4, 28, 29] jogos [38, 10, 16, 12, 40, 43] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — arg90:345: Talleres tabela [19, 4, 10, 5, 24, 25] jogos [38, 12, 14, 12, 45, 46] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — arg90:345: Estudiantes tabela [19, 4, 10, 5, 23, 25] jogos [38, 7, 20, 11, 34, 39] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
@@ -1749,34 +1745,36 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 - data diferente no ogol — Deportivo Mandiyú x Boca Juniors: RSSSF 1990-03-25, ogol 1990-03-18; fica a da RSSSF
 - placar diferente no ogol — Deportivo Mandiyú x Platense (1990-04-08): RSSSF 3-1, ogol 2-1; fica o da RSSSF
 - decidido fora de campo — Newell's Old Boys 1-2 Boca Juniors (1990-04-08): Suspended in 89'; not continued
+- decidido fora de campo — Rosario Central Newell's Old Boys (1990-05-20): placar em campo 1-0; Suspended in 31'; not continued Later, both teams lost the points (0-1)
 
 ### 1990/91
 
 - Apertura 1990 (Newell's) e Clausura 1991 (Boca) eram fases; o título saiu da final entre os dois
 - ogol: 381 jogos casados (edição 58944 do ogol, 190 jogos)
-- tabela publicada x jogos — arg91:20: Newell's Old Boys tabela [19, 11, 6, 2, 30, 13] jogos [10, 4, 4, 2, 12, 9] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — arg91:20: River Plate tabela [19, 11, 4, 4, 29, 13] jogos [10, 6, 1, 3, 18, 8] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — arg91:20: Vélez Sarsfield tabela [19, 8, 8, 3, 27, 18] jogos [10, 4, 5, 1, 15, 12] — faltam 9 jogo(s) do clube na página
-- tabela publicada x jogos — arg91:20: Argentinos Juniors tabela [19, 9, 5, 5, 25, 17] jogos [10, 4, 4, 2, 13, 11] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — arg91:20: Rosario Central tabela [19, 9, 5, 5, 26, 21] jogos [10, 4, 2, 4, 12, 13] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — arg91:20: Ferro Carril Oeste tabela [19, 7, 9, 3, 19, 16] jogos [10, 3, 4, 3, 6, 9] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — arg91:20: Estudiantes tabela [19, 6, 8, 5, 17, 17] jogos [10, 1, 4, 5, 8, 13] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — arg91:20: Boca Juniors tabela [19, 6, 7, 6, 18, 16] jogos [10, 3, 3, 4, 10, 11] — faltam 9 jogo(s) do clube na página
-- tabela publicada x jogos — arg91:20: Huracán tabela [19, 5, 9, 5, 20, 19] jogos [10, 3, 2, 5, 9, 11] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — arg91:20: Independiente tabela [19, 6, 6, 7, 21, 22] jogos [10, 3, 2, 5, 11, 13] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — arg91:20: San Lorenzo tabela [19, 4, 10, 5, 15, 18] jogos [10, 1, 7, 2, 6, 10] — faltam 9 jogo(s) do clube na página
-- tabela publicada x jogos — arg91:33: Racing Club tabela [19, 2, 13, 4, 19, 21] jogos [5, 0, 4, 1, 3, 4] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — arg91:33: Gimnasia La Plata tabela [19, 2, 12, 5, 15, 20] jogos [5, 1, 3, 1, 6, 5] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — arg91:33: Platense tabela [19, 5, 6, 8, 16, 22] jogos [5, 1, 2, 2, 3, 5] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — arg91:33: Chaco For Ever tabela [19, 6, 4, 9, 19, 28] jogos [5, 2, 1, 2, 3, 6] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — arg91:33: Deportivo Mandiyú tabela [19, 4, 7, 8, 17, 21] jogos [5, 2, 1, 2, 6, 5] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — arg91:33: Deportivo Español tabela [19, 4, 6, 9, 18, 24] jogos [5, 2, 3, 0, 9, 5] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — arg91:20: Newell's Old Boys tabela [19, 11, 6, 2, 30, 13] jogos [17, 9, 6, 2, 24, 11] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — arg91:20: River Plate tabela [19, 11, 4, 4, 29, 13] jogos [17, 11, 2, 4, 29, 13] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — arg91:20: Vélez Sarsfield tabela [19, 8, 8, 3, 27, 18] jogos [17, 6, 8, 3, 24, 18] — faltam 2 jogo(s) do clube na página
+- tabela publicada x jogos — arg91:20: Argentinos Juniors tabela [19, 9, 5, 5, 25, 17] jogos [17, 8, 5, 4, 24, 16] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — arg91:20: Rosario Central tabela [19, 9, 5, 5, 26, 21] jogos [17, 8, 5, 4, 24, 19] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — arg91:20: Ferro Carril Oeste tabela [19, 7, 9, 3, 19, 16] jogos [17, 5, 9, 3, 15, 14] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — arg91:20: Estudiantes tabela [19, 6, 8, 5, 17, 17] jogos [17, 4, 8, 5, 15, 17] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — arg91:20: Boca Juniors tabela [19, 6, 7, 6, 18, 16] jogos [17, 4, 7, 6, 13, 14] — a diferença vem de Boca Juniors x San Lorenzo (1990-12-14), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — arg91:20: Huracán tabela [19, 5, 9, 5, 20, 19] jogos [17, 4, 8, 5, 17, 18] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — arg91:20: Independiente tabela [19, 6, 6, 7, 21, 22] jogos [17, 5, 5, 7, 18, 20] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — arg91:20: San Lorenzo tabela [19, 4, 10, 5, 15, 18] jogos [17, 3, 9, 5, 13, 16] — a diferença vem de Boca Juniors x San Lorenzo (1990-12-14), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — arg91:20: Talleres tabela [19, 7, 4, 8, 23, 27] jogos [17, 6, 3, 8, 17, 22] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — arg91:20: Racing Club tabela [19, 2, 13, 4, 19, 21] jogos [17, 1, 12, 4, 13, 18] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — arg91:20: Gimnasia La Plata tabela [19, 2, 12, 5, 15, 20] jogos [17, 2, 11, 4, 12, 16] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — arg91:20: Platense tabela [19, 5, 6, 8, 16, 22] jogos [17, 5, 6, 6, 16, 20] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — arg91:20: Chaco For Ever tabela [19, 6, 4, 9, 19, 28] jogos [17, 4, 4, 9, 14, 26] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — arg91:20: Deportivo Mandiyú tabela [19, 4, 7, 8, 17, 21] jogos [17, 4, 6, 7, 16, 19] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — arg91:20: Deportivo Español tabela [19, 4, 6, 9, 18, 24] jogos [17, 3, 6, 8, 15, 22] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — arg91:40: Lanús tabela [19, 3, 5, 11, 11, 27] jogos [0, 0, 0, 0, 0, 0] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — arg91:544: Platense tabela [19, 5, 9, 5, 11, 16] jogos [19, 4, 10, 5, 10, 16] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — arg91:544: Lanús tabela [19, 5, 8, 6, 15, 16] jogos [19, 5, 9, 5, 15, 15] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — arghist-pro1990s:65: San Lorenzo tabela [19, 4, 10, 5, 15, 18] jogos [19, 5, 10, 4, 16, 17] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- 3º pela lista oficial: River Plate (a tabela o punha em 4º)
-- placar diferente no ogol — Boca Juniors x San Lorenzo (1990-12-14): RSSSF 0-1, ogol 0-0; fica o da RSSSF
+- tabela publicada x jogos — arghist-pro1990s:65: Boca Juniors tabela [19, 6, 7, 6, 18, 16] jogos [19, 6, 7, 6, 18, 15] — a diferença vem de Boca Juniors x San Lorenzo (1990-12-14), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — arghist-pro1990s:65: San Lorenzo tabela [19, 4, 10, 5, 15, 18] jogos [19, 4, 10, 5, 15, 17] — a diferença vem de Boca Juniors x San Lorenzo (1990-12-14), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- decidido fora de campo — Boca Juniors San Lorenzo (1990-12-14): placar em campo 0-1; Suspended in 45'; both teams lost the match
 
 ### 1991/92 Apertura
 
@@ -1922,9 +1920,7 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 ### 1997/98 Apertura
 
 - ogol: 171 jogos casados (edição 5564 do ogol, 190 jogos)
-- tabela publicada x jogos — arg98:16: San Lorenzo tabela [19, 9, 5, 5, 42, 32] jogos [19, 9, 6, 4, 42, 32] — a diferença vem de San Lorenzo x Huracán (1997-12-21), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — arg98:16: Huracán tabela [19, 3, 3, 13, 20, 32] jogos [19, 3, 4, 12, 20, 32] — a diferença vem de San Lorenzo x Huracán (1997-12-21), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- decidido fora de campo — San Lorenzo 0-0 Huracán (1997-12-21): Suspended in 22' due to crowd trouble; awarded 0-0 loss against both
+- decidido fora de campo — San Lorenzo Huracán (1997-12-21): placar em campo 0-0; Suspended in 22' due to crowd trouble; awarded 0-0 loss against both
 
 ### 1997/98 Clausura
 

@@ -282,6 +282,21 @@ def ranking(e: Edicao) -> list[tuple[int, str, str]]:
     return saida
 
 
+def ranking_numeros(e: Edicao) -> dict[str, tuple[int, int, int]]:
+    """PAR3-001 (parecer de 23/12/2026, item 2): {nome: (jogos, pontos, ajuste)} da "Final Standing" (2004: " 2 General Díaz
+    28  53 (-1)"); o "(-n)" é a punição (General Díaz -1, Atlético Colegiales -6)."""
+    if not e.ranking:
+        return {}
+    pagina, ini, fim = e.ranking
+    saida = {}
+    for l in linhas(pagina)[ini:fim]:
+        m = re.match(r"^\s*(\d+)\s+(\S.*?)\s+(\d+)\s+(\d+)\b\s*(.*)$", l)
+        if m:
+            aj = re.search(r"\(\s*-\s*(\d{1,3})\s*\)", m.group(5))
+            saida[m.group(2).strip()] = (int(m.group(3)), int(m.group(4)), -int(aj.group(1)) if aj else 0)
+    return saida
+
+
 _VICE: dict[str, str] = {}
 
 

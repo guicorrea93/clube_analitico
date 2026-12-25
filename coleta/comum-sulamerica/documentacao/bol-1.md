@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 ## 1. O que temos
 
 - **Edições:** 94, de 1950 a 2025; 22 sem jogos.
-- **Jogos:** 8563 (8556 com placar); **gols:** 26434; **gols com autor:** 21225 (80%); **cartões:** 5255.
-- **Clubes:** 77; **artilheiros:** 82 edições com artilheiro (92 linhas, com empates).
+- **Jogos:** 8563 (8554 com placar); **gols:** 26427; **gols com autor:** 21218 (80%); **cartões:** 5255.
+- **Clubes:** 77; **artilheiros:** 81 edições com artilheiro (91 linhas, com empates).
 - **Classificação final:** 94 edições; **tabelas publicadas guardadas para conferência:** 1626 linhas.
-- **No banco:** sim; **último commit do pacote:** 8c2778dd.
+- **No banco:** sim; **último commit do pacote:** 8c2778ddb.
 - **Observação da competição:** 1ª divisão boliviana de 1950 a 2025, uma edição por título: liga de La Paz (1950-1953), Torneo Integrado (1954-1957), Certamen Mixto (1957/58), campeonato nacional (1958-1976, Copa Simón Bolívar a partir de 1960; sem campeonato em 1962) e liga profissional (1977 em diante; Apertura, Clausura e Adecuación dão título de 2003 a 2019 e em 2022). Jogos de 1950, 1953, 1971, 1977 e 1990 em diante (incompletos em 1990-1994); nos outros anos, campeão, vice e a tabela final da RSSSF.
 
 ## 2. Edições, fontes e regras
@@ -52,8 +52,8 @@ Nas edições com jogos incompletos (incompleta), a classificação é a tabela 
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 42.
-- **Edições com alguma tabela divergente** (10; motivo no relatório, na edição): 1950, 1953, 1977, 1995, 1996, 1997, 1998, 1999, 2001, 2002.
+- **Edições em que todas as tabelas fecham com os jogos:** 41.
+- **Edições com alguma tabela divergente** (11; motivo no relatório, na edição): 1950, 1953, 1977, 1995, 1996, 1997, 1998, 1999, 2001, 2002, 2007 Apertura.
 - **Edições sem tabela para conferir** (42): 1951, 1952, 1954, 1955, 1956, 1957, 1957 Mixto, 1958, 1959, 1960, 1961, 1963, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994.
 - **Edições com menos jogos que o esperado:** nenhuma.
 - **Edições com mais jogos que o esperado** (desempates e jogos fora da tabela publicada): 2019 Clausura (182 de 181).
@@ -269,8 +269,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
-- RSSSF: 62 edições
-- calculada: 24 edições
+- RSSSF: 61 edições
+- calculada: 25 edições
 - lista de campeões da Wikipédia em inglês: 6 edições
 - lista de campeões: 2 edições
 
@@ -435,10 +435,6 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1990: Bolívar +2
 - 1990: San José +2
 - 1991: Independiente Petrolero -4
-- 2007 Apertura: Bolívar +3
-- 2007 Apertura: Oriente Petrolero -3
-- 2007 Apertura: The Strongest +2
-- 2007 Apertura: San José -1
 - 2009 Apertura: Universitario de Sucre -3
 - 2010 Clausura: The Strongest -3
 - 2016/17 Clausura: Bolívar +2
@@ -557,7 +553,6 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/bol-1.md`):
 
 - BOL1-010 (media) A vice (critério) — 1981; 1982; 1983; 1984; 1991: Wikipédia es (lista e páginas das temporadas) usa o 'subcampeón' da FBF (2º representante na Libertadores, às vezes por jogo de definição ou pela 1ª fase): 1981 The Strongest, 1982 Blooming, 1983 Blooming ('al ganar la p
-- BOL1-013 (baixa) C placares (ESPN) — 2006-2012 (63 jogos): ESPN (arquivos da coleta, data/coleta/bol-1/espn/) x banco: 4.747 de 4.824 placares iguais (98,4%). Exemplo em que a ESPN e o banco batem e a es erra: La Paz FC 4-2 San José (27/03/2010; es 1-3). | SUGESTÃO: conferir os 
 
 ## 10. Arquivos e comandos
 

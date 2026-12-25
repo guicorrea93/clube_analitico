@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 ## 1. O que temos
 
 - **Edições:** 49, de 1971 a 2026; 24 sem jogos.
-- **Jogos:** 3602 (3564 com placar); **gols:** 11152; **gols com autor:** 0 (0%); **cartões:** 0.
+- **Jogos:** 3606 (3565 com placar); **gols:** 11153; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 350; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
-- **Classificação final:** 25 edições; **tabelas publicadas guardadas para conferência:** 296 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 5bf45d00.
+- **Classificação final:** 25 edições; **tabelas publicadas guardadas para conferência:** 300 linhas.
+- **No banco:** ainda não; **último commit do pacote:** 5bf45d008.
 - **Observação da competição:** 3º nível equatoriano (Segunda Categoría) nos anos em que ele foi o 3º nível: 1971-1972, 1974-1982 e 1989 a 2026 (nos outros anos a Segunda foi o 2º nível e está na 2ª divisão). Uma edição por título da lista da RSSSF (2025 e 2026 pela Wikipédia). Só a etapa nacional (Zonales, Ascenso Nacional e fases finais), sem os campeonatos provinciais. Jogos de 2002-2026 (2011 só a final); os outros anos com o campeão e o vice.
 
 ## 2. Edições, fontes e regras
@@ -42,9 +42,9 @@ Fontes dos jogos por edição:
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 13.
+- **Edições em que todas as tabelas fecham com os jogos:** 14.
 - **Edições com alguma tabela divergente** (4; motivo no relatório, na edição): 2006, 2012, 2014, 2015.
-- **Edições sem tabela para conferir** (32): 1971, 1972, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2007, 2011, 2020, 2021, 2022, 2023, 2024, 2025.
+- **Edições sem tabela para conferir** (31): 1971, 1972, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2011, 2020, 2021, 2022, 2023, 2024, 2025.
 - **Edições com menos jogos que o esperado:** nenhuma.
 - **Edições com mais jogos que o esperado** (desempates e jogos fora da tabela publicada): nenhuma.
 
@@ -57,7 +57,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 8 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 4 | 0 | — | — | — | — | — | — | — | — |
 | 1990s | 10 | 0 | — | — | — | — | — | — | — | — |
-| 2000s | 10 | 684 | 99% | 0% | 94% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 10 | 688 | 99% | 0% | 94% | 0% | 0% | 0% | 0% | 0.0 |
 | 2010s | 10 | 1936 | 99% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 7 | 982 | 31% | 0% | 31% | 0% | 0% | 0% | 0% | 0.0 |
 
@@ -100,7 +100,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1971 a 2001: sem jogos (só a tabela final)
 - 2002: mata-mata + pontos corridos
 - 2003: 4 grupos + mata-mata + pontos corridos
-- 2004: 7 grupos + pontos corridos
+- 2004: 10 grupos + pontos corridos
 - 2005 a 2006: 7 grupos + mata-mata + pontos corridos
 - 2007: 8 grupos + mata-mata + pontos corridos
 - 2008: mata-mata + pontos corridos
@@ -117,7 +117,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 - 2002: Quartas de final (mata_mata, ida_volta); Fase final (liga)
 - 2003: Primeira fase (grupos, 4 grupos); Quartas de final (mata_mata, ida_volta); Fase final (liga)
-- 2004: Primeira fase (grupos, 7 grupos); Fase final (liga)
+- 2004: Primeira fase (grupos, 10 grupos); Fase final (liga)
 - 2005: Primeira fase (grupos, 7 grupos); Quartas de final (mata_mata, ida_volta); Fase final (liga)
 - 2006: Primeira fase (grupos, 7 grupos); Quartas de final (mata_mata, ida_volta); Fase final (liga)
 - 2007: Primeira fase (grupos, 8 grupos); Quartas de final (mata_mata, ida_volta); Fase final (liga)
@@ -282,7 +282,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
-- nenhum
+- 2006: Saragoza -3
+- 2006: 5 de Agosto (Equador) -6
+- 2019: Venecia de Babahoyo -1
 
 ## 7. Correções e decisões (com o motivo)
 
@@ -337,6 +339,33 @@ o banco.
 - Segunda fonte do campeão só de 2011 em diante (ficha da Wikipédia; bate em todos os anos). 2025 e 2026: campeão e vice só pela Wikipédia.
 - Identidade a conferir: "Universidad Técnica de Loja" (2004) e "UTP de Loja" juntos como UT Loja; o Águilas de Sangolquí (2007) junto do de Santo Domingo; "Talleres" de 2011-2017 como o de Santo Domingo (2004); Señor Montúfar (2026) separado do Inter de Quito, que a Wikipédia linka.
 - 138 clubes sem cidade (quase todos com a província, pela bandeira da Wikipédia).
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/ecu-3.md`):
+
+- ECU3-001 (alta) B classificação (D-02) — 2005; 2007; 2009; 2026: Fase final pelos jogos e pela tabela publicada: 2005 Venecia 8 pts, Star Club 4 (RSSSF ecua05); 2007 LDU de Cuenca 3º (es); 2009 UTE 15, Quevedo 13, Panamá 13 (tabela da RSSSF ecua09 e da es 2009); 2026 Insutec 7, 11 de 
+- ECU3-002 (alta) E clubes (homônimos juntados) — 2025; 2026: São dois clubes: [[Club Sport Patria]] (Guayas; grupo A de 2026, campeão; Anaconda em 2025) e [[Club Social, Cultural y Deportivo Patria]] (Los Ríos; grupo C de 2026; Aviced em 2025). A ficha da es dá 48 equipes na etapa
+- ECU3-003 (media) E clubes (homônimos juntados) — 2017; 2018: A es linka [[América Sporting Club|América]] com a bandeira de Tungurahua (es_2017 linha 276; es_2018 linha 1784, com a punição de 1 ponto do "América de Ambato") | SUGESTÃO: América de Ambato (já está no pacote e no ban
+- ECU3-004 (media) E clubes (homônimos juntados) — 2012; 2013; 2018: A es linka [[Rocafuerte Sporting Club]] com a bandeira de Esmeraldas (es_2012:1432; es_2013; es_2018). Em 2014 e 2017 o link é o Rocafuerte Fútbol Club (certo). O pacote já tem o Rocafuerte SC (Esmeraldas) de 2003-2010 |
+- ECU3-005 (media) E clubes (clube errado) — 2023; 2024; 2025; 2026: A es linka [[Club Deportivo Politécnico de Manabí]] com a bandeira de Manabí (es_2023, es_2025, es_2026); o pacote já tem o "Politécnico de Manabí" (Calceta) de 2005-2010 | SUGESTÃO: Politécnico de Manabí em 2023-2026; f
+- ECU3-006 (media) E clubes (homônimos juntados) — 2014: A es_2014 linka [[Club Deportivo Brasilia]] com a bandeira de Cotopaxi (linhas 886 e 960); o de Quinindé é o Club Social, Cultural y Deportivo Brasilia (link de 2018) | SUGESTÃO: clube novo "Brasilia (Cotopaxi)" em 2014;
+- ECU3-007 (media) E clubes (clube errado) — 2026: É o mesmo artigo, [[Club Deportivo Santo Domingo]], que o pacote grava como "Deportivo Santo Domingo" em 2021-2025 (clubes.csv) | SUGESTÃO: Deportivo Santo Domingo em 2026; fonte: https://es.wikipedia.org/wiki/Segunda_Ca
+- ECU3-008 (media) C jogos (clube errado) — 2007: Erro de digitação da página: no Grupo B (Imbabura - Sucumbíos) a rodada 4 só pode ser Valle del Chota x Deportivo Otavalo (os outros dois jogam entre si); a tabela da própria página dá ao Otavalo 5 jogos, 3-4 e 5 pts, e 
+- ECU3-009 (media) C jogos (clube errado) — 2006: Erro de digitação da página ("UTP de Loja 0-2 LDU de Loja"): o Grupo 3D é Tecni Club, LDU de Cuenca, UTP de Loja e Saragoza; na rodada 5 sobra a LDU de Cuenca, e a tabela da página dá a ela 6 jogos, 5-1-0, 22-4 | SUGESTÃ
+- ECU3-010 (media) C jogos (linha perdida) — 2005: A página escreve "Deportivo Cevallos   1-O Deportivo Patate" (letra O no lugar do zero) e o leitor descarta a linha calado; a tabela da página dá ao Cevallos 6 jogos, 4-1-1, 15-8 | SUGESTÃO: Deportivo Cevallos 1-0 Deport
+- ECU3-011 (media) C jogos (W.O. sem vencedor) — 2010: "JVC FC awd Paladín 'S' [awarded to Paladín 'S']"; a tabela da página dá ao Paladín 10 jogos, 8-1-1, 25 pts (conta a vitória dada) | SUGESTÃO: vitória dada ao Paladín S (vencedor no jogo; gols pela regra da coleta para W
+- ECU3-012 (media) C datas (herdada de cabeçalho) — 2003: A página não dá data aos "Known results"; as datas vêm dos cabeçalhos "[Nov 8]" e "[Nov 9]" do playoff da zona anterior. As Zonas 1 e 2 (mesmo formato) ficaram sem data, como deve ser | SUGESTÃO: data vazia nos 8 jogos (
+- ECU3-013 (media) B classificação (conferência das tabelas) — 2005; 2006; 2007; 2010: As tabelas das zonas de 2007 vêm sem o ponto depois da posição (" 1 Consejo Provincial"), e as de 2010 com nome longo e cidade ("CSD Paladín 'S' (Durán)"). Lendo todas (revisao/ECU3/tabelas_rsssf.py), 16 de 30 fecham; da
+- ECU3-014 (media) C jogos (cobertura) — 2011: Na es_2011 os quadros de resultados estão vazios, mas as tabelas das zonas e dos hexagonais estão preenchidas (ex.: linha 142, Mushuc Runa 6-5-1-0 18-2 16) | SUGESTÃO: guardar as tabelas de 2011 e montar a classificação 
+- ECU3-015 (alta) A título (divergência de fontes) — 1977: Historial da es e lista da en: campeão Milagro S.C., vice América de Ambato. A página da temporada (es) cita El Comercio e El Telégrafo de 1977 e dá como ascendidos Milagro, Deportivo Quevedo e Olmedo; pela nota do Histo
+- ECU3-016 (media) A vice (divergência de fontes) — 1975; 1976; 2000; 2001: es (Historial e páginas das temporadas) e en: 1975 Politécnico, 1976 Universidad Técnica de Manabí, 2000 Deportivo Otavalo, 2001 LDU de Loja. Em 2000 e 2001 só o campeão subia (está na ecu-2 seguinte do banco), então o a
+- ECU3-017 (baixa) A vice (vazio) — 1978; 1979; 1980; 1981; 1982: es e en dão, nos 5 anos, um dos dois nomes da RSSSF: 1978 Politécnico, 1979 Politécnico, 1980 San Camilo, 1981 Juventud Italiana, 1982 Politécnico | SUGESTÃO: decisão ECU3-D1 (preencher com o da es e pôr a dúvida da RSSS
+- ECU3-018 (media) A edições (existência) — 1971; 1972; 1974: O Historial da es diz: "Entre 1968 y 1974 solo se disputaron torneos provinciales para determinar los equipos ascendidos". A própria lista da RSSSF traz a NB "between 1968 and 1974 only provincial tournaments to determin
+- ECU3-019 (baixa) B acesso (não marcado) — 2007; 2009: es: ascendidos em 2007 Independiente José Terán, Grecia e LDU de Cuenca; em 2009 UTC, River Plate (EC) e UTE. Os dois 3ºs estão na ecu-2 seguinte do banco (2008 e 2010) | SUGESTÃO: observação "subiu à Serie B" no 3º de 2
+- ECU3-020 (baixa) B rebaixamento (nota) — 2006: "NB: Segundo Hoyos relegated from their district division because of no show in round 6": a queda foi na divisão da associação provincial (punição pelo W.O.); não há rebaixamento da Segunda Categoría | SUGESTÃO: tirar a 
+- ECU3-021 (baixa) A edições (formato) — 1971-2001: Não há tabela dessas edições no pacote nem na fonte | SUGESTÃO: formato "só o campeão e o vice"; mexer em: coleta/ecu-3/edicoes.py (texto do formato; o mesmo texto aparece na col-3)
+- ECU3-022 (baixa) C jogos (sem placar fora) — 2004; 2010: D-36: todo jogo sem placar aparece na aba Jogos, fora dos totais | SUGESTÃO: entrar com o resultado "lt" na observação (vencedores conhecidos: Tungurahua, Huaquillas e Esmeraldas Petrolero) e o de 2010 como não jogado; f
+- ECU3-023 (baixa) E clubes (possível duplicado) — 2012-2025: A es_2022 linka [[Club Deportivo Primero de Mayo (Yantzaza)]] com a bandeira de Zamora Chinchipe; o de 2012-2015 é o "L.D.E. 1.° de Mayo" de Yantzaza | SUGESTÃO: conferir se é o mesmo clube (D-29 a); se for, juntar e pôr
+- ECU3-024 (baixa) B acesso (nota) — 2018: A es_2018 diz que os dois subiram à Serie B 2019 (cita El Comercio de 15/12/2018); a Serie B 2019 do banco (10 clubes) não tem nenhum deles | SUGESTÃO: conferir com a ecu-2 de 2019 (licença da LigaPro?) e pôr a observaçã
 
 ## 10. Arquivos e comandos
 

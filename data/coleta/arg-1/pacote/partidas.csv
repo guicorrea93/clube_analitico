@@ -47,33 +47,38 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1894-0002,1894,Fase única,,,1894-04-22,,Lomas Athletic,Buenos Aires and Rosario Railway,,,,,n/p,,,,RSSSF,rsssf:arg1894:36,,"jogo anulado; 4:1 friendly, official match wp:lp and annulled"
 1894-0003,1894,Fase única,,,1894-04-22,,Retiro Athletic,Flores Athletic,0,8,,,,,,,RSSSF,rsssf:arg1894:37,,
 1894-0004,1894,Fase única,,,1894-04-22,,Rosario Athletic,Lobos Athletic,5,0,,,,,,,RSSSF,rsssf:arg1894:38,,
-1894-0005,1894,Fase única,,,1894-05-03,,Flores Athletic,Saint Andrew's,3,2,,,,,,,RSSSF,rsssf:arg1894:44,,
-1894-0006,1894,Fase única,,,1894-05-03,,Rosario Athletic,Buenos Aires and Rosario Railway,,,,,n/p,,,,RSSSF,rsssf:arg1894:45,,"jogo anulado; wp:lp, annulled"
-1894-0007,1894,Fase única,,,1894-05-06,,Retiro Athletic,Lomas Athletic,,,,,wo,,,,RSSSF,rsssf:arg1894:48,,W.O.: vitória do Lomas Athletic (a tabela conta a vitória sem gols); result not found
-1894-0008,1894,Fase única,,,1894-05-13,,Buenos Aires and Rosario Railway,Saint Andrew's,,,,,n/p,,,,RSSSF,rsssf:arg1894:51,,"jogo anulado; 1:2, annulled"
-1894-0009,1894,Fase única,,,1894-05-13,,Lomas Athletic,Lobos Athletic,6,0,,,,,,,RSSSF,rsssf:arg1894:52,,
-1894-0010,1894,Fase única,,,1894-05-20,,Lomas Athletic,Flores Athletic,6,0,,,,,,,RSSSF,rsssf:arg1894:55,,
-1894-0011,1894,Fase única,,,1894-05-24,,Flores Athletic,Rosario Athletic,3,1,,,,,,,RSSSF,rsssf:arg1894:58,,
-1894-0012,1894,Fase única,,,1894-05-24,,Lobos Athletic,Saint Andrew's,2,0,,,,,,,RSSSF,rsssf:arg1894:59,,
-1894-0013,1894,Fase única,,,1894-05-25,,Retiro Athletic,Buenos Aires and Rosario Railway,,,,,n/p,,,,RSSSF,rsssf:arg1894:62,,"jogo anulado; wp:lp, annulled"
-1894-0014,1894,Fase única,,,1894-05-27,,Buenos Aires and Rosario Railway,Flores Athletic,,,,,n/p,,,,RSSSF,rsssf:arg1894:66,,"jogo anulado; lp:wp, annulled"
-1894-0015,1894,Fase única,,,1894-06-03,,Buenos Aires and Rosario Railway,Lobos Athletic,,,,,n/p,,,,RSSSF,rsssf:arg1894:69,,"jogo anulado; 1:2 friendly, official match lp:wp and annulled"
-1894-0016,1894,Fase única,,,1894-06-03,,Rosario Athletic,Lomas Athletic,1,1,,,,,,,RSSSF,rsssf:arg1894:70,,
-1894-0017,1894,Fase única,,,1894-06-10,,Flores Athletic,Lobos Athletic,6,0,,,,,,,RSSSF,rsssf:arg1894:73,,
-1894-0018,1894,Fase única,,,1894-06-10,,Retiro Athletic,Saint Andrew's,0,1,,,,,,,RSSSF,rsssf:arg1894:74,,
-1894-0019,1894,Fase única,,,1894-06-29,,Rosario Athletic,Retiro Athletic,,,,,wo,,,,RSSSF,rsssf:arg1894:77,,W.O.: vitória do Rosario Athletic (a tabela conta a vitória sem gols); result not found
-1894-0020,1894,Fase única,,,1894-07-01,,Flores Athletic,Retiro Athletic,4,0,,,,,,,RSSSF,rsssf:arg1894:80,,
-1894-0021,1894,Fase única,,,1894-07-08,,Lomas Athletic,Rosario Athletic,2,2,,,,,,,RSSSF,rsssf:arg1894:83,,
-1894-0022,1894,Fase única,,,1894-07-09,,Lobos Athletic,Rosario Athletic,1,2,,,,,,,RSSSF,rsssf:arg1894:86,,
-1894-0023,1894,Fase única,,,1894-07-15,,Lomas Athletic,Retiro Athletic,7,0,,,,,,,RSSSF,rsssf:arg1894:89,,
-1894-0024,1894,Fase única,,,1894-07-22,,Rosario Athletic,Saint Andrew's,,,,,wo,,,,RSSSF,rsssf:arg1894:92,,W.O.: vitória do Rosario Athletic (a tabela conta a vitória sem gols); result not found
-1894-0025,1894,Fase única,,,1894-07-29,,Lobos Athletic,Lomas Athletic,0,2,,,,,,,RSSSF,rsssf:arg1894:95,,
-1894-0026,1894,Fase única,,,1894-08-05,,Lomas Athletic,Saint Andrew's,6,1,,,,,,,RSSSF,rsssf:arg1894:98,,
-1894-0027,1894,Fase única,,,1894-08-05,,Retiro Athletic,Lobos Athletic,1,1,,,,,,,RSSSF,rsssf:arg1894:99,,
-1894-0028,1894,Fase única,,,1894-08-19,,Flores Athletic,Lomas Athletic,0,6,,,,,,,RSSSF,rsssf:arg1894:105,,
-1894-0029,1894,Fase única,,,1894-08-29,,Rosario Athletic,Flores Athletic,3,1,,,,,,,RSSSF,rsssf:arg1894:108,,
-1894-0030,1894,Fase única,,,1894-09-08,,Lobos Athletic,Flores Athletic,,,,,wo,,,,RSSSF,rsssf:arg1894:112,,W.O.: vitória do Lobos Athletic (a tabela conta a vitória sem gols)
-1894-0031,1894,Fase única,,,1894-09-09,,Retiro Athletic,Rosario Athletic,0,5,,,,,,,RSSSF,rsssf:arg1894:116,,
+1894-0005,1894,Fase única,,,1894-04-29,,Saint Andrew's,Retiro Athletic,4,0,,,,,,,RSSSF,rsssf:arg1894:41,,
+1894-0006,1894,Fase única,,,1894-05-03,,Flores Athletic,Saint Andrew's,3,2,,,,,,,RSSSF,rsssf:arg1894:44,,
+1894-0007,1894,Fase única,,,1894-05-03,,Rosario Athletic,Buenos Aires and Rosario Railway,,,,,n/p,,,,RSSSF,rsssf:arg1894:45,,"jogo anulado; wp:lp, annulled"
+1894-0008,1894,Fase única,,,1894-05-06,,Retiro Athletic,Lomas Athletic,,,,,wo,,,,RSSSF,rsssf:arg1894:48,,W.O.: vitória do Lomas Athletic (a tabela conta a vitória sem gols); result not found
+1894-0009,1894,Fase única,,,1894-05-13,,Buenos Aires and Rosario Railway,Saint Andrew's,,,,,n/p,,,,RSSSF,rsssf:arg1894:51,,"jogo anulado; 1:2, annulled"
+1894-0010,1894,Fase única,,,1894-05-13,,Lomas Athletic,Lobos Athletic,6,0,,,,,,,RSSSF,rsssf:arg1894:52,,
+1894-0011,1894,Fase única,,,1894-05-20,,Lomas Athletic,Flores Athletic,6,0,,,,,,,RSSSF,rsssf:arg1894:55,,
+1894-0012,1894,Fase única,,,1894-05-24,,Flores Athletic,Rosario Athletic,3,1,,,,,,,RSSSF,rsssf:arg1894:58,,
+1894-0013,1894,Fase única,,,1894-05-24,,Lobos Athletic,Saint Andrew's,2,0,,,,,,,RSSSF,rsssf:arg1894:59,,
+1894-0014,1894,Fase única,,,1894-05-25,,Retiro Athletic,Buenos Aires and Rosario Railway,,,,,n/p,,,,RSSSF,rsssf:arg1894:62,,"jogo anulado; wp:lp, annulled"
+1894-0015,1894,Fase única,,,1894-05-25,,Saint Andrew's,Rosario Athletic,0,2,,,,Estádio do Lomas Athletic,,,RSSSF,rsssf:arg1894:63,,at Lomas Athletic
+1894-0016,1894,Fase única,,,1894-05-27,,Buenos Aires and Rosario Railway,Flores Athletic,,,,,n/p,,,,RSSSF,rsssf:arg1894:66,,"jogo anulado; lp:wp, annulled"
+1894-0017,1894,Fase única,,,1894-06-03,,Buenos Aires and Rosario Railway,Lobos Athletic,,,,,n/p,,,,RSSSF,rsssf:arg1894:69,,"jogo anulado; 1:2 friendly, official match lp:wp and annulled"
+1894-0018,1894,Fase única,,,1894-06-03,,Rosario Athletic,Lomas Athletic,1,1,,,,,,,RSSSF,rsssf:arg1894:70,,
+1894-0019,1894,Fase única,,,1894-06-10,,Flores Athletic,Lobos Athletic,6,0,,,,,,,RSSSF,rsssf:arg1894:73,,
+1894-0020,1894,Fase única,,,1894-06-10,,Retiro Athletic,Saint Andrew's,0,1,,,,,,,RSSSF,rsssf:arg1894:74,,
+1894-0021,1894,Fase única,,,1894-06-29,,Rosario Athletic,Retiro Athletic,,,,,wo,,,,RSSSF,rsssf:arg1894:77,,W.O.: vitória do Rosario Athletic (a tabela conta a vitória sem gols); result not found
+1894-0022,1894,Fase única,,,1894-07-01,,Flores Athletic,Retiro Athletic,4,0,,,,,,,RSSSF,rsssf:arg1894:80,,
+1894-0023,1894,Fase única,,,1894-07-08,,Lomas Athletic,Rosario Athletic,2,2,,,,,,,RSSSF,rsssf:arg1894:83,,
+1894-0024,1894,Fase única,,,1894-07-09,,Lobos Athletic,Rosario Athletic,1,2,,,,,,,RSSSF,rsssf:arg1894:86,,
+1894-0025,1894,Fase única,,,1894-07-15,,Lomas Athletic,Retiro Athletic,7,0,,,,,,,RSSSF,rsssf:arg1894:89,,
+1894-0026,1894,Fase única,,,1894-07-22,,Rosario Athletic,Saint Andrew's,,,,,wo,,,,RSSSF,rsssf:arg1894:92,,W.O.: vitória do Rosario Athletic (a tabela conta a vitória sem gols); result not found
+1894-0027,1894,Fase única,,,1894-07-29,,Lobos Athletic,Lomas Athletic,0,2,,,,,,,RSSSF,rsssf:arg1894:95,,
+1894-0028,1894,Fase única,,,1894-08-05,,Lomas Athletic,Saint Andrew's,6,1,,,,,,,RSSSF,rsssf:arg1894:98,,
+1894-0029,1894,Fase única,,,1894-08-05,,Retiro Athletic,Lobos Athletic,1,1,,,,,,,RSSSF,rsssf:arg1894:99,,
+1894-0030,1894,Fase única,,,1894-08-15,,Saint Andrew's,Flores Athletic,3,2,,,,Estádio do Lomas Athletic,,,RSSSF,rsssf:arg1894:102,,at Lomas Athletic
+1894-0031,1894,Fase única,,,1894-08-19,,Flores Athletic,Lomas Athletic,0,6,,,,,,,RSSSF,rsssf:arg1894:105,,
+1894-0032,1894,Fase única,,,1894-08-29,,Rosario Athletic,Flores Athletic,3,1,,,,,,,RSSSF,rsssf:arg1894:108,,
+1894-0033,1894,Fase única,,,1894-08-29,,Saint Andrew's,Lobos Athletic,0,7,,,,,,,RSSSF,rsssf:arg1894:109,,
+1894-0034,1894,Fase única,,,1894-09-08,,Lobos Athletic,Flores Athletic,,,,,wo,,,,RSSSF,rsssf:arg1894:112,,W.O.: vitória do Lobos Athletic (a tabela conta a vitória sem gols)
+1894-0035,1894,Fase única,,,1894-09-08,,Saint Andrew's,Lomas Athletic,0,2,,,,,,,RSSSF,rsssf:arg1894:113,,
+1894-0036,1894,Fase única,,,1894-09-09,,Retiro Athletic,Rosario Athletic,0,5,,,,,,,RSSSF,rsssf:arg1894:116,,
 1895-0001,1895,Fase única,,,1895-05-10,,Quilmes Rovers,Alumni,1,3,,,,,,,RSSSF,rsssf:arg1895:31,,
 1895-0002,1895,Fase única,,,1895-05-19,,Retiro Athletic,Lomas Athletic,1,1,,,,,,,RSSSF,rsssf:arg1895:34,,
 1895-0003,1895,Fase única,,,1895-05-23,,Flores Athletic,Quilmes Rovers,4,0,,,,,,,RSSSF,rsssf:arg1895:37,,
@@ -6634,7 +6639,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1928-0033,1928,Fase única,,2,1928-04-29,,Estudiantes de Buenos Aires,Ferro Carril Oeste,2,4,,,,Estádio do Almagro,,,RSSSF,rsssf:arg28:140,,at Almagro
 1928-0034,1928,Fase única,,2,1928-04-29,,Estudiantil Porteño,Excursionistas,0,1,,,,,,,RSSSF,rsssf:arg28:141,,
 1928-0035,1928,Fase única,,2,1928-04-29,,San Fernando,Quilmes,1,1,,,,,,,RSSSF,rsssf:arg28:142,,
-1928-0036,1928,Fase única,,2,1928-03-17,,Boca Juniors,Racing Club,4,1,,,,,,,RSSSF,rsssf:arg28:144,,
+1928-0036,1928,Fase única,,2,1929-03-17,,Boca Juniors,Racing Club,4,1,,,,,,,RSSSF,rsssf:arg28:144,,
 1928-0037,1928,Fase única,,3,1928-05-05,,Huracán,San Fernando,2,0,,,,,,,RSSSF,rsssf:arg28:149,,
 1928-0038,1928,Fase única,,3,1928-05-05,,Racing Club,Estudiantil Porteño,1,0,,,,,,,RSSSF,rsssf:arg28:151,,
 1928-0039,1928,Fase única,,3,1928-05-05,,Excursionistas,Estudiantes de Buenos Aires,1,1,,,,,,,RSSSF,rsssf:arg28:152,,
@@ -6653,87 +6658,87 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1928-0052,1928,Fase única,,3,1929-03-10,,Quilmes,Boca Juniors,0,3,,,,Estádio do Boca Juniors,,,RSSSF,rsssf:arg28:167,,at Boca Juniors
 1928-0053,1928,Fase única,,3,1929-03-17,,Gimnasia La Plata,Sportivo Palermo,3,1,,,,,,,RSSSF,rsssf:arg28:169,,
 1928-0054,1928,Fase única,,3,1929-07-07,,Sportivo Barracas,San Lorenzo,1,1,,,,,,,RSSSF,rsssf:arg28:171,,
-1928-0055,1928,Fase única,,4,1929-06-10,,Argentino de Quilmes,Sportivo Buenos Aires,1,1,,,,,,,RSSSF,rsssf:arg28:176,,
-1928-0056,1928,Fase única,,4,1929-06-10,,Barracas Central,Vélez Sarsfield,1,1,,,,,,,RSSSF,rsssf:arg28:177,,
-1928-0057,1928,Fase única,,4,1929-06-10,,Independiente,Almagro,5,1,,,,,,,RSSSF,rsssf:arg28:178,,
-1928-0058,1928,Fase única,,4,1929-06-10,,Defensores de Belgrano,Sportivo Barracas,0,2,,,,,,,RSSSF,rsssf:arg28:180,,
-1928-0059,1928,Fase única,,4,1929-06-10,,Estudiantes,Banfield,3,1,,,,,,,RSSSF,rsssf:arg28:181,,
-1928-0060,1928,Fase única,,4,1929-06-10,,Argentino del Sud,Chacarita Juniors,1,0,,,,Estádio do Boca Juniors,,,RSSSF,rsssf:arg28:182,,at Boca Juniors
-1928-0061,1928,Fase única,,4,1929-06-10,,Liberal Argentino,Platense,3,2,,,,,,,RSSSF,rsssf:arg28:183,,
-1928-0062,1928,Fase única,,4,1929-06-10,,Porteño,Argentinos Juniors,1,5,,,,,,,RSSSF,rsssf:arg28:184,,
-1928-0063,1928,Fase única,,4,1929-06-10,,Atlanta,San Isidro,3,0,,,,,,,RSSSF,rsssf:arg28:185,,
-1928-0064,1928,Fase única,,4,1929-06-10,,Argentino de Lomas,Gimnasia La Plata,1,2,,,,,,,RSSSF,rsssf:arg28:186,,
-1928-0065,1928,Fase única,,4,1929-06-10,,El Porvenir,Excursionistas,0,0,,,,Estádio do Sportivo Barracas,,,RSSSF,rsssf:arg28:187,,at Sportivo Barracas
-1928-0066,1928,Fase única,,4,1929-06-10,,Estudiantil Porteño,Quilmes,0,1,,,,,,,RSSSF,rsssf:arg28:189,,
+1928-0055,1928,Fase única,,4,1928-06-10,,Argentino de Quilmes,Sportivo Buenos Aires,1,1,,,,,,,RSSSF,rsssf:arg28:176,,
+1928-0056,1928,Fase única,,4,1928-06-10,,Barracas Central,Vélez Sarsfield,1,1,,,,,,,RSSSF,rsssf:arg28:177,,
+1928-0057,1928,Fase única,,4,1928-06-10,,Independiente,Almagro,5,1,,,,,,,RSSSF,rsssf:arg28:178,,
+1928-0058,1928,Fase única,,4,1928-06-10,,Defensores de Belgrano,Sportivo Barracas,0,2,,,,,,,RSSSF,rsssf:arg28:180,,
+1928-0059,1928,Fase única,,4,1928-06-10,,Estudiantes,Banfield,3,1,,,,,,,RSSSF,rsssf:arg28:181,,
+1928-0060,1928,Fase única,,4,1928-06-10,,Argentino del Sud,Chacarita Juniors,1,0,,,,Estádio do Boca Juniors,,,RSSSF,rsssf:arg28:182,,at Boca Juniors
+1928-0061,1928,Fase única,,4,1928-06-10,,Liberal Argentino,Platense,3,2,,,,,,,RSSSF,rsssf:arg28:183,,
+1928-0062,1928,Fase única,,4,1928-06-10,,Porteño,Argentinos Juniors,1,5,,,,,,,RSSSF,rsssf:arg28:184,,
+1928-0063,1928,Fase única,,4,1928-06-10,,Atlanta,San Isidro,3,0,,,,,,,RSSSF,rsssf:arg28:185,,
+1928-0064,1928,Fase única,,4,1928-06-10,,Argentino de Lomas,Gimnasia La Plata,1,2,,,,,,,RSSSF,rsssf:arg28:186,,
+1928-0065,1928,Fase única,,4,1928-06-10,,El Porvenir,Excursionistas,0,0,,,,Estádio do Sportivo Barracas,,,RSSSF,rsssf:arg28:187,,at Sportivo Barracas
+1928-0066,1928,Fase única,,4,1928-06-10,,Estudiantil Porteño,Quilmes,0,1,,,,,,,RSSSF,rsssf:arg28:189,,
 1928-0067,1928,Fase única,,4,1929-03-24,,Tigre,Huracán,0,1,,,,,,,RSSSF,rsssf:arg28:191,,
 1928-0068,1928,Fase única,,4,1929-03-24,,Sportivo Palermo,Ferro Carril Oeste,1,2,,,,,,,RSSSF,rsssf:arg28:193,,
 1928-0069,1928,Fase única,,4,1929-04-07,,Talleres de Remedios de Escalada,Lanús,2,1,,,,,,,RSSSF,rsssf:arg28:195,,
 1928-0070,1928,Fase única,,4,1929-04-07,,Estudiantes de Buenos Aires,Racing Club,1,2,,,,Estádio do Almagro,,,RSSSF,rsssf:arg28:196,,"at Almagro][Suspended at 87; continued on Apr 7, 1929; at Almagro"
 1928-0071,1928,Fase única,,4,1929-04-14,,San Lorenzo,River Plate,1,0,,,,,,,RSSSF,rsssf:arg28:198,,
 1928-0072,1928,Fase única,,4,1929-04-14,,Boca Juniors,San Fernando,2,1,,,,,,,RSSSF,rsssf:arg28:199,,
-1928-0073,1928,Fase única,,5,1929-06-17,,San Fernando,Estudiantil Porteño,1,1,,,,,,,RSSSF,rsssf:arg28:204,,
-1928-0074,1928,Fase única,,5,1929-06-17,,Quilmes,Estudiantes de Buenos Aires,1,2,,,,,,,RSSSF,rsssf:arg28:205,,
-1928-0075,1928,Fase única,,5,1929-06-17,,Racing Club,El Porvenir,1,1,,,,,,,RSSSF,rsssf:arg28:206,,
-1928-0076,1928,Fase única,,5,1929-06-17,,Excursionistas,Sportivo Palermo,1,2,,,,,,,RSSSF,rsssf:arg28:207,,
-1928-0077,1928,Fase única,,5,1929-06-17,,Gimnasia La Plata,Atlanta,1,1,,,,,,,RSSSF,rsssf:arg28:208,,
-1928-0078,1928,Fase única,,5,1929-06-17,,San Isidro,Porteño,5,1,,,,,,,RSSSF,rsssf:arg28:209,,
-1928-0079,1928,Fase única,,5,1929-06-17,,Argentinos Juniors,Talleres de Remedios de Escalada,1,1,,,,,,,RSSSF,rsssf:arg28:210,,
-1928-0080,1928,Fase única,,5,1929-06-17,,Lanús,Liberal Argentino,6,0,,,,Estádio do Talleres de Remedios de Escalada,,,RSSSF,rsssf:arg28:211,,at Talleres RE
-1928-0081,1928,Fase única,,5,1929-06-17,,Platense,Argentino del Sud,1,2,,,,,,,RSSSF,rsssf:arg28:212,,
-1928-0082,1928,Fase única,,5,1929-06-17,,Chacarita Juniors,Estudiantes,1,1,,,,,,,RSSSF,rsssf:arg28:213,,
-1928-0083,1928,Fase única,,5,1929-06-17,,Banfield,San Lorenzo,2,2,,,,Estádio do Huracán,,,RSSSF,rsssf:arg28:214,,at Huracán
-1928-0084,1928,Fase única,,5,1929-06-17,,River Plate,Defensores de Belgrano,2,2,,,,,,,RSSSF,rsssf:arg28:215,,
-1928-0085,1928,Fase única,,5,1929-06-17,,Sportivo Barracas,Independiente,2,1,,,,,,,RSSSF,rsssf:arg28:216,,
-1928-0086,1928,Fase única,,5,1929-06-17,,Almagro,Barracas Central,2,0,,,,,,,RSSSF,rsssf:arg28:217,,
-1928-0087,1928,Fase única,,5,1929-06-17,,Vélez Sarsfield,Argentino de Quilmes,1,1,,,,,,,RSSSF,rsssf:arg28:219,,
-1928-0088,1928,Fase única,,5,1929-06-17,,Sportivo Buenos Aires,Tigre,2,1,,,,,,,RSSSF,rsssf:arg28:220,,
-1928-0089,1928,Fase única,,5,1929-06-17,,Ferro Carril Oeste,Argentino de Lomas,2,3,,,,,,,RSSSF,rsssf:arg28:221,,
+1928-0073,1928,Fase única,,5,1928-06-17,,San Fernando,Estudiantil Porteño,1,1,,,,,,,RSSSF,rsssf:arg28:204,,
+1928-0074,1928,Fase única,,5,1928-06-17,,Quilmes,Estudiantes de Buenos Aires,1,2,,,,,,,RSSSF,rsssf:arg28:205,,
+1928-0075,1928,Fase única,,5,1928-06-17,,Racing Club,El Porvenir,1,1,,,,,,,RSSSF,rsssf:arg28:206,,
+1928-0076,1928,Fase única,,5,1928-06-17,,Excursionistas,Sportivo Palermo,1,2,,,,,,,RSSSF,rsssf:arg28:207,,
+1928-0077,1928,Fase única,,5,1928-06-17,,Gimnasia La Plata,Atlanta,1,1,,,,,,,RSSSF,rsssf:arg28:208,,
+1928-0078,1928,Fase única,,5,1928-06-17,,San Isidro,Porteño,5,1,,,,,,,RSSSF,rsssf:arg28:209,,
+1928-0079,1928,Fase única,,5,1928-06-17,,Argentinos Juniors,Talleres de Remedios de Escalada,1,1,,,,,,,RSSSF,rsssf:arg28:210,,
+1928-0080,1928,Fase única,,5,1928-06-17,,Lanús,Liberal Argentino,6,0,,,,Estádio do Talleres de Remedios de Escalada,,,RSSSF,rsssf:arg28:211,,at Talleres RE
+1928-0081,1928,Fase única,,5,1928-06-17,,Platense,Argentino del Sud,1,2,,,,,,,RSSSF,rsssf:arg28:212,,
+1928-0082,1928,Fase única,,5,1928-06-17,,Chacarita Juniors,Estudiantes,1,1,,,,,,,RSSSF,rsssf:arg28:213,,
+1928-0083,1928,Fase única,,5,1928-06-17,,Banfield,San Lorenzo,2,2,,,,Estádio do Huracán,,,RSSSF,rsssf:arg28:214,,at Huracán
+1928-0084,1928,Fase única,,5,1928-06-17,,River Plate,Defensores de Belgrano,2,2,,,,,,,RSSSF,rsssf:arg28:215,,
+1928-0085,1928,Fase única,,5,1928-06-17,,Sportivo Barracas,Independiente,2,1,,,,,,,RSSSF,rsssf:arg28:216,,
+1928-0086,1928,Fase única,,5,1928-06-17,,Almagro,Barracas Central,2,0,,,,,,,RSSSF,rsssf:arg28:217,,
+1928-0087,1928,Fase única,,5,1928-06-17,,Vélez Sarsfield,Argentino de Quilmes,1,1,,,,,,,RSSSF,rsssf:arg28:219,,
+1928-0088,1928,Fase única,,5,1928-06-17,,Sportivo Buenos Aires,Tigre,2,1,,,,,,,RSSSF,rsssf:arg28:220,,
+1928-0089,1928,Fase única,,5,1928-06-17,,Ferro Carril Oeste,Argentino de Lomas,2,3,,,,,,,RSSSF,rsssf:arg28:221,,
 1928-0090,1928,Fase única,,5,1929-04-28,,Huracán,Boca Juniors,3,1,,,,,,,RSSSF,rsssf:arg28:223,,
-1928-0091,1928,Fase única,,6,1929-06-24,,Sportivo Buenos Aires,Huracán,3,2,,,,,,,RSSSF,rsssf:arg28:230,,
-1928-0092,1928,Fase única,,6,1929-06-24,,Tigre,Vélez Sarsfield,2,0,,,,,,,RSSSF,rsssf:arg28:231,,
-1928-0093,1928,Fase única,,6,1929-06-24,,Argentino de Quilmes,Almagro,3,1,,,,,,,RSSSF,rsssf:arg28:232,,
-1928-0094,1928,Fase única,,6,1929-06-24,,Barracas Central,Sportivo Barracas,0,0,,,,,,,RSSSF,rsssf:arg28:234,,
-1928-0095,1928,Fase única,,6,1929-06-24,,Independiente,River Plate,3,0,,,,,,,RSSSF,rsssf:arg28:235,,
-1928-0096,1928,Fase única,,6,1929-06-24,,Defensores de Belgrano,Banfield,1,1,,,,,,,RSSSF,rsssf:arg28:236,,
-1928-0097,1928,Fase única,,6,1929-06-24,,San Lorenzo,Chacarita Juniors,0,2,,,,Estádio do Ferro Carril Oeste,,,RSSSF,rsssf:arg28:237,,at Ferro Carril Oeste
-1928-0098,1928,Fase única,,6,1929-06-24,,Estudiantes,Platense,2,0,,,,,,,RSSSF,rsssf:arg28:238,,
-1928-0099,1928,Fase única,,6,1929-06-24,,Argentino del Sud,Lanús,1,0,,,,Estádio do River Plate,,,RSSSF,rsssf:arg28:239,,at River Plate
-1928-0100,1928,Fase única,,6,1929-06-24,,Liberal Argentino,Argentinos Juniors,0,1,,,,,,,RSSSF,rsssf:arg28:240,,
-1928-0101,1928,Fase única,,6,1929-06-24,,Talleres de Remedios de Escalada,San Isidro,0,1,,,,,,,RSSSF,rsssf:arg28:241,,
-1928-0102,1928,Fase única,,6,1929-06-24,,Porteño,Gimnasia La Plata,1,4,,,,,,,RSSSF,rsssf:arg28:242,,
-1928-0103,1928,Fase única,,6,1929-06-24,,Atlanta,Ferro Carril Oeste,1,3,,,,,,,RSSSF,rsssf:arg28:243,,
-1928-0104,1928,Fase única,,6,1929-06-24,,Argentino de Lomas,Excursionistas,0,0,,,,,,,RSSSF,rsssf:arg28:244,,
-1928-0105,1928,Fase única,,6,1929-06-24,,El Porvenir,Quilmes,2,3,,,,Estádio do Sportivo Barracas,,,RSSSF,rsssf:arg28:245,,at Sportivo Barracas
-1928-0106,1928,Fase única,,6,1929-06-24,,Estudiantes de Buenos Aires,San Fernando,1,0,,,,Estádio do Almagro,,,RSSSF,rsssf:arg28:246,,at Almagro
+1928-0091,1928,Fase única,,6,1928-06-24,,Sportivo Buenos Aires,Huracán,3,2,,,,,,,RSSSF,rsssf:arg28:230,,
+1928-0092,1928,Fase única,,6,1928-06-24,,Tigre,Vélez Sarsfield,2,0,,,,,,,RSSSF,rsssf:arg28:231,,
+1928-0093,1928,Fase única,,6,1928-06-24,,Argentino de Quilmes,Almagro,3,1,,,,,,,RSSSF,rsssf:arg28:232,,
+1928-0094,1928,Fase única,,6,1928-06-24,,Barracas Central,Sportivo Barracas,0,0,,,,,,,RSSSF,rsssf:arg28:234,,
+1928-0095,1928,Fase única,,6,1928-06-24,,Independiente,River Plate,3,0,,,,,,,RSSSF,rsssf:arg28:235,,
+1928-0096,1928,Fase única,,6,1928-06-24,,Defensores de Belgrano,Banfield,1,1,,,,,,,RSSSF,rsssf:arg28:236,,
+1928-0097,1928,Fase única,,6,1928-06-24,,San Lorenzo,Chacarita Juniors,0,2,,,,Estádio do Ferro Carril Oeste,,,RSSSF,rsssf:arg28:237,,at Ferro Carril Oeste
+1928-0098,1928,Fase única,,6,1928-06-24,,Estudiantes,Platense,2,0,,,,,,,RSSSF,rsssf:arg28:238,,
+1928-0099,1928,Fase única,,6,1928-06-24,,Argentino del Sud,Lanús,1,0,,,,Estádio do River Plate,,,RSSSF,rsssf:arg28:239,,at River Plate
+1928-0100,1928,Fase única,,6,1928-06-24,,Liberal Argentino,Argentinos Juniors,0,1,,,,,,,RSSSF,rsssf:arg28:240,,
+1928-0101,1928,Fase única,,6,1928-06-24,,Talleres de Remedios de Escalada,San Isidro,0,1,,,,,,,RSSSF,rsssf:arg28:241,,
+1928-0102,1928,Fase única,,6,1928-06-24,,Porteño,Gimnasia La Plata,1,4,,,,,,,RSSSF,rsssf:arg28:242,,
+1928-0103,1928,Fase única,,6,1928-06-24,,Atlanta,Ferro Carril Oeste,1,3,,,,,,,RSSSF,rsssf:arg28:243,,
+1928-0104,1928,Fase única,,6,1928-06-24,,Argentino de Lomas,Excursionistas,0,0,,,,,,,RSSSF,rsssf:arg28:244,,
+1928-0105,1928,Fase única,,6,1928-06-24,,El Porvenir,Quilmes,2,3,,,,Estádio do Sportivo Barracas,,,RSSSF,rsssf:arg28:245,,at Sportivo Barracas
+1928-0106,1928,Fase única,,6,1928-06-24,,Estudiantes de Buenos Aires,San Fernando,1,0,,,,Estádio do Almagro,,,RSSSF,rsssf:arg28:246,,at Almagro
 1928-0107,1928,Fase única,,6,1929-03-10,,Sportivo Palermo,Racing Club,1,2,,,,Estádio do River Plate,,,RSSSF,rsssf:arg28:248,,at River Plate
 1928-0108,1928,Fase única,,6,1929-03-24,,Estudiantil Porteño,Boca Juniors,1,0,,,,Estádio do Independiente,,,RSSSF,rsssf:arg28:250,,at Independiente
-1928-0109,1928,Fase única,,7,1929-07-01,,Huracán,Estudiantil Porteño,1,0,,,,,,,RSSSF,rsssf:arg28:255,,
-1928-0110,1928,Fase única,,7,1929-07-01,,Boca Juniors,Estudiantes de Buenos Aires,4,0,,,,,,,RSSSF,rsssf:arg28:257,,
-1928-0111,1928,Fase única,,7,1929-07-01,,Quilmes,Sportivo Palermo,5,0,,,,,,,RSSSF,rsssf:arg28:258,,
-1928-0112,1928,Fase única,,7,1929-07-01,,Racing Club,Argentino de Lomas,2,1,,,,,,,RSSSF,rsssf:arg28:259,,
-1928-0113,1928,Fase única,,7,1929-07-01,,Excursionistas,Atlanta,2,0,,,,,,,RSSSF,rsssf:arg28:260,,
-1928-0114,1928,Fase única,,7,1929-07-01,,Gimnasia La Plata,Talleres de Remedios de Escalada,2,0,,,,,,,RSSSF,rsssf:arg28:261,,
-1928-0115,1928,Fase única,,7,1929-07-01,,Argentinos Juniors,Argentino del Sud,5,1,,,,,,,RSSSF,rsssf:arg28:262,,
-1928-0116,1928,Fase única,,7,1929-07-01,,Lanús,Estudiantes,3,2,,,,Estádio do Talleres de Remedios de Escalada,,,RSSSF,rsssf:arg28:263,,at Talleres RE
-1928-0117,1928,Fase única,,7,1929-07-01,,Chacarita Juniors,Defensores de Belgrano,3,0,,,,,,,RSSSF,rsssf:arg28:264,,
-1928-0118,1928,Fase única,,7,1929-07-01,,Banfield,Independiente,2,0,,,,,,,RSSSF,rsssf:arg28:265,,
-1928-0119,1928,Fase única,,7,1929-07-01,,River Plate,Barracas Central,2,2,,,,,,,RSSSF,rsssf:arg28:266,,
-1928-0120,1928,Fase única,,7,1929-07-01,,Sportivo Barracas,Argentino de Quilmes,1,1,,,,,,,RSSSF,rsssf:arg28:267,,
-1928-0121,1928,Fase única,,7,1929-07-01,,Vélez Sarsfield,Sportivo Buenos Aires,1,3,,,,,,,RSSSF,rsssf:arg28:268,,
+1928-0109,1928,Fase única,,7,1928-07-01,,Huracán,Estudiantil Porteño,1,0,,,,,,,RSSSF,rsssf:arg28:255,,
+1928-0110,1928,Fase única,,7,1928-07-01,,Boca Juniors,Estudiantes de Buenos Aires,4,0,,,,,,,RSSSF,rsssf:arg28:257,,
+1928-0111,1928,Fase única,,7,1928-07-01,,Quilmes,Sportivo Palermo,5,0,,,,,,,RSSSF,rsssf:arg28:258,,
+1928-0112,1928,Fase única,,7,1928-07-01,,Racing Club,Argentino de Lomas,2,1,,,,,,,RSSSF,rsssf:arg28:259,,
+1928-0113,1928,Fase única,,7,1928-07-01,,Excursionistas,Atlanta,2,0,,,,,,,RSSSF,rsssf:arg28:260,,
+1928-0114,1928,Fase única,,7,1928-07-01,,Gimnasia La Plata,Talleres de Remedios de Escalada,2,0,,,,,,,RSSSF,rsssf:arg28:261,,
+1928-0115,1928,Fase única,,7,1928-07-01,,Argentinos Juniors,Argentino del Sud,5,1,,,,,,,RSSSF,rsssf:arg28:262,,
+1928-0116,1928,Fase única,,7,1928-07-01,,Lanús,Estudiantes,3,2,,,,Estádio do Talleres de Remedios de Escalada,,,RSSSF,rsssf:arg28:263,,at Talleres RE
+1928-0117,1928,Fase única,,7,1928-07-01,,Chacarita Juniors,Defensores de Belgrano,3,0,,,,,,,RSSSF,rsssf:arg28:264,,
+1928-0118,1928,Fase única,,7,1928-07-01,,Banfield,Independiente,2,0,,,,,,,RSSSF,rsssf:arg28:265,,
+1928-0119,1928,Fase única,,7,1928-07-01,,River Plate,Barracas Central,2,2,,,,,,,RSSSF,rsssf:arg28:266,,
+1928-0120,1928,Fase única,,7,1928-07-01,,Sportivo Barracas,Argentino de Quilmes,1,1,,,,,,,RSSSF,rsssf:arg28:267,,
+1928-0121,1928,Fase única,,7,1928-07-01,,Vélez Sarsfield,Sportivo Buenos Aires,1,3,,,,,,,RSSSF,rsssf:arg28:268,,
 1928-0122,1928,Fase única,,7,1929-03-10,,Ferro Carril Oeste,Porteño,3,0,,,,,,,RSSSF,rsssf:arg28:270,,
 1928-0123,1928,Fase única,,7,1929-03-10,,Almagro,Tigre,1,3,,,,,,,RSSSF,rsssf:arg28:271,"Vitali; Marinoni, Haedo",
 1928-0124,1928,Fase única,,7,1929-03-10,,San Fernando,El Porvenir,1,1,,,,,,,RSSSF,rsssf:arg28:273,,
 1928-0125,1928,Fase única,,7,1929-03-17,,Platense,San Lorenzo,0,1,,,,,,,RSSSF,rsssf:arg28:275,,
 1928-0126,1928,Fase única,,7,1929-03-24,,San Isidro,Liberal Argentino,1,1,,,,,,,RSSSF,rsssf:arg28:277,,
-1928-0127,1928,Fase única,,8,1929-07-15,,Sportivo Buenos Aires,Almagro,1,1,,,,,,,RSSSF,rsssf:arg28:283,,
-1928-0128,1928,Fase única,,8,1929-07-15,,Tigre,Sportivo Barracas,1,2,,,,,,,RSSSF,rsssf:arg28:285,,
-1928-0129,1928,Fase única,,8,1929-07-15,,Barracas Central,Banfield,1,1,,,,,,,RSSSF,rsssf:arg28:286,,
-1928-0130,1928,Fase única,,8,1929-07-15,,Defensores de Belgrano,Platense,1,0,,,,,,,RSSSF,rsssf:arg28:287,,
-1928-0131,1928,Fase única,,8,1929-07-15,,Estudiantes,Argentinos Juniors,0,2,,,,,,,RSSSF,rsssf:arg28:288,,
-1928-0132,1928,Fase única,,8,1929-07-15,,Porteño,Excursionistas,1,1,,,,,,,RSSSF,rsssf:arg28:290,,
-1928-0133,1928,Fase única,,8,1929-07-15,,Argentino de Lomas,Quilmes,1,2,,,,,,,RSSSF,rsssf:arg28:291,,
-1928-0134,1928,Fase única,,8,1929-07-15,,Sportivo Palermo,San Fernando,0,3,,,,,,,RSSSF,rsssf:arg28:292,,
-1928-0135,1928,Fase única,,8,1929-07-15,,Estudiantes de Buenos Aires,Estudiantil Porteño,2,0,,,,Estádio do Almagro,,,RSSSF,rsssf:arg28:293,,at Almagro
+1928-0127,1928,Fase única,,8,1928-07-15,,Sportivo Buenos Aires,Almagro,1,1,,,,,,,RSSSF,rsssf:arg28:283,,
+1928-0128,1928,Fase única,,8,1928-07-15,,Tigre,Sportivo Barracas,1,2,,,,,,,RSSSF,rsssf:arg28:285,,
+1928-0129,1928,Fase única,,8,1928-07-15,,Barracas Central,Banfield,1,1,,,,,,,RSSSF,rsssf:arg28:286,,
+1928-0130,1928,Fase única,,8,1928-07-15,,Defensores de Belgrano,Platense,1,0,,,,,,,RSSSF,rsssf:arg28:287,,
+1928-0131,1928,Fase única,,8,1928-07-15,,Estudiantes,Argentinos Juniors,0,2,,,,,,,RSSSF,rsssf:arg28:288,,
+1928-0132,1928,Fase única,,8,1928-07-15,,Porteño,Excursionistas,1,1,,,,,,,RSSSF,rsssf:arg28:290,,
+1928-0133,1928,Fase única,,8,1928-07-15,,Argentino de Lomas,Quilmes,1,2,,,,,,,RSSSF,rsssf:arg28:291,,
+1928-0134,1928,Fase única,,8,1928-07-15,,Sportivo Palermo,San Fernando,0,3,,,,,,,RSSSF,rsssf:arg28:292,,
+1928-0135,1928,Fase única,,8,1928-07-15,,Estudiantes de Buenos Aires,Estudiantil Porteño,2,0,,,,Estádio do Almagro,,,RSSSF,rsssf:arg28:293,,at Almagro
 1928-0136,1928,Fase única,,8,1929-03-10,,Liberal Argentino,Gimnasia La Plata,1,0,,,,,,,RSSSF,rsssf:arg28:295,,"Suspended at 53; continued on Mar 10, 1929"
 1928-0137,1928,Fase única,,8,1929-03-10,,Vélez Sarsfield,Huracán,1,4,,,,,,,RSSSF,rsssf:arg28:296,,
 1928-0138,1928,Fase única,,8,1929-03-10,,Independiente,Chacarita Juniors,2,1,,,,,,,RSSSF,rsssf:arg28:298,,
@@ -6743,42 +6748,42 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1928-0142,1928,Fase única,,8,1929-03-24,,Atlanta,Racing Club,0,1,,,,,,,RSSSF,rsssf:arg28:304,,
 1928-0143,1928,Fase única,,8,1929-03-31,,El Porvenir,Boca Juniors,0,3,,,,Estádio do Sportivo Barracas,,,RSSSF,rsssf:arg28:306,,at Sportivo Barracas
 1928-0144,1928,Fase única,,8,1929-04-07,,Argentino del Sud,San Isidro,2,0,,,,,,,RSSSF,rsssf:arg28:308,,
-1928-0145,1928,Fase única,,9,1929-07-22,,Huracán,Estudiantes de Buenos Aires,3,1,,,,,,,RSSSF,rsssf:arg28:313,,
-1928-0146,1928,Fase única,,9,1929-07-22,,Estudiantil Porteño,El Porvenir,0,0,,,,,,,RSSSF,rsssf:arg28:315,,
-1928-0147,1928,Fase única,,9,1929-07-22,,Boca Juniors,Sportivo Palermo,1,0,,,,,,,RSSSF,rsssf:arg28:316,,
-1928-0148,1928,Fase única,,9,1929-07-22,,San Fernando,Argentino de Lomas,1,1,,,,,,,RSSSF,rsssf:arg28:317,,
-1928-0149,1928,Fase única,,9,1929-07-22,,Quilmes,Atlanta,6,0,,,,,,,RSSSF,rsssf:arg28:318,,Finished at 80
-1928-0150,1928,Fase única,,9,1929-07-22,,Racing Club,Porteño,6,3,,,,,,,RSSSF,rsssf:arg28:319,,
-1928-0151,1928,Fase única,,9,1929-07-22,,Excursionistas,Talleres de Remedios de Escalada,1,2,,,,,,,RSSSF,rsssf:arg28:320,,
-1928-0152,1928,Fase única,,9,1929-07-22,,Ferro Carril Oeste,Liberal Argentino,2,0,,,,,,,RSSSF,rsssf:arg28:321,,
-1928-0153,1928,Fase única,,9,1929-07-22,,Gimnasia La Plata,Argentino del Sud,0,0,,,,,,,RSSSF,rsssf:arg28:322,,
-1928-0154,1928,Fase única,,9,1929-07-22,,San Isidro,Estudiantes,1,3,,,,,,,RSSSF,rsssf:arg28:323,,
-1928-0155,1928,Fase única,,9,1929-07-22,,Argentinos Juniors,San Lorenzo,2,1,,,,,,,RSSSF,rsssf:arg28:324,,
-1928-0156,1928,Fase única,,9,1929-07-22,,Lanús,Defensores de Belgrano,2,1,,,,Estádio do Talleres de Remedios de Escalada,,,RSSSF,rsssf:arg28:325,,at Talleres RE
-1928-0157,1928,Fase única,,9,1929-07-22,,Platense,Independiente,2,2,,,,,,,RSSSF,rsssf:arg28:326,,
-1928-0158,1928,Fase única,,9,1929-07-22,,Chacarita Juniors,Barracas Central,4,1,,,,,,,RSSSF,rsssf:arg28:327,,
-1928-0159,1928,Fase única,,9,1929-07-22,,Banfield,Argentino de Quilmes,2,0,,,,,,,RSSSF,rsssf:arg28:328,,
-1928-0160,1928,Fase única,,9,1929-07-22,,River Plate,Tigre,2,0,,,,,,,RSSSF,rsssf:arg28:329,,
-1928-0161,1928,Fase única,,9,1929-07-22,,Sportivo Barracas,Sportivo Buenos Aires,0,0,,,,,,,RSSSF,rsssf:arg28:330,,
-1928-0162,1928,Fase única,,9,1929-07-22,,Almagro,Vélez Sarsfield,1,2,,,,,,,RSSSF,rsssf:arg28:331,,
-1928-0163,1928,Fase única,,10,1929-07-29,,Almagro,Huracán,1,3,,,,,,,RSSSF,rsssf:arg28:337,,
-1928-0164,1928,Fase única,,10,1929-07-29,,Vélez Sarsfield,Sportivo Barracas,3,1,,,,,,,RSSSF,rsssf:arg28:339,,
-1928-0165,1928,Fase única,,10,1929-07-29,,Sportivo Buenos Aires,River Plate,0,2,,,,,,,RSSSF,rsssf:arg28:340,,
-1928-0166,1928,Fase única,,10,1929-07-29,,Tigre,Banfield,3,2,,,,,,,RSSSF,rsssf:arg28:341,,
-1928-0167,1928,Fase única,,10,1929-07-29,,Argentino de Quilmes,Chacarita Juniors,3,2,,,,,,,RSSSF,rsssf:arg28:342,,
-1928-0168,1928,Fase única,,10,1929-07-29,,Barracas Central,Platense,2,2,,,,,,,RSSSF,rsssf:arg28:343,,
-1928-0169,1928,Fase única,,10,1929-07-29,,Independiente,Lanús,1,1,,,,,,,RSSSF,rsssf:arg28:344,,
-1928-0170,1928,Fase única,,10,1929-07-29,,Defensores de Belgrano,Argentinos Juniors,0,0,,,,,,,RSSSF,rsssf:arg28:345,,
-1928-0171,1928,Fase única,,10,1929-07-29,,San Lorenzo,San Isidro,2,1,,,,Estádio do Ferro Carril Oeste,,,RSSSF,rsssf:arg28:346,,at Ferro Carril Oeste
-1928-0172,1928,Fase única,,10,1929-07-29,,Estudiantes,Gimnasia La Plata,3,0,,,,,,,RSSSF,rsssf:arg28:347,,
-1928-0173,1928,Fase única,,10,1929-07-29,,Argentino del Sud,Ferro Carril Oeste,0,1,,,,,,,RSSSF,rsssf:arg28:348,,
-1928-0174,1928,Fase única,,10,1929-07-29,,Liberal Argentino,Excursionistas,3,2,,,,,,,RSSSF,rsssf:arg28:349,,
-1928-0175,1928,Fase única,,10,1929-07-29,,Talleres de Remedios de Escalada,Racing Club,0,0,,,,,,,RSSSF,rsssf:arg28:350,,
-1928-0176,1928,Fase única,,10,1929-07-29,,Porteño,Quilmes,1,2,,,,,,,RSSSF,rsssf:arg28:351,,
-1928-0177,1928,Fase única,,10,1929-07-29,,Atlanta,San Fernando,0,1,,,,,,,RSSSF,rsssf:arg28:352,,
-1928-0178,1928,Fase única,,10,1929-07-29,,Argentino de Lomas,Boca Juniors,2,1,,,,Estádio do Huracán,,,RSSSF,rsssf:arg28:353,,at Huracán
-1928-0179,1928,Fase única,,10,1929-07-29,,Sportivo Palermo,Estudiantil Porteño,2,2,,,,,,,RSSSF,rsssf:arg28:354,,
-1928-0180,1928,Fase única,,10,1929-07-29,,El Porvenir,Estudiantes de Buenos Aires,2,0,,,,Estádio do Sportivo Barracas,,,RSSSF,rsssf:arg28:355,,at Sportivo Barracas
+1928-0145,1928,Fase única,,9,1928-07-22,,Huracán,Estudiantes de Buenos Aires,3,1,,,,,,,RSSSF,rsssf:arg28:313,,
+1928-0146,1928,Fase única,,9,1928-07-22,,Estudiantil Porteño,El Porvenir,0,0,,,,,,,RSSSF,rsssf:arg28:315,,
+1928-0147,1928,Fase única,,9,1928-07-22,,Boca Juniors,Sportivo Palermo,1,0,,,,,,,RSSSF,rsssf:arg28:316,,
+1928-0148,1928,Fase única,,9,1928-07-22,,San Fernando,Argentino de Lomas,1,1,,,,,,,RSSSF,rsssf:arg28:317,,
+1928-0149,1928,Fase única,,9,1928-07-22,,Quilmes,Atlanta,6,0,,,,,,,RSSSF,rsssf:arg28:318,,Finished at 80
+1928-0150,1928,Fase única,,9,1928-07-22,,Racing Club,Porteño,6,3,,,,,,,RSSSF,rsssf:arg28:319,,
+1928-0151,1928,Fase única,,9,1928-07-22,,Excursionistas,Talleres de Remedios de Escalada,1,2,,,,,,,RSSSF,rsssf:arg28:320,,
+1928-0152,1928,Fase única,,9,1928-07-22,,Ferro Carril Oeste,Liberal Argentino,2,0,,,,,,,RSSSF,rsssf:arg28:321,,
+1928-0153,1928,Fase única,,9,1928-07-22,,Gimnasia La Plata,Argentino del Sud,0,0,,,,,,,RSSSF,rsssf:arg28:322,,
+1928-0154,1928,Fase única,,9,1928-07-22,,San Isidro,Estudiantes,1,3,,,,,,,RSSSF,rsssf:arg28:323,,
+1928-0155,1928,Fase única,,9,1928-07-22,,Argentinos Juniors,San Lorenzo,2,1,,,,,,,RSSSF,rsssf:arg28:324,,
+1928-0156,1928,Fase única,,9,1928-07-22,,Lanús,Defensores de Belgrano,2,1,,,,Estádio do Talleres de Remedios de Escalada,,,RSSSF,rsssf:arg28:325,,at Talleres RE
+1928-0157,1928,Fase única,,9,1928-07-22,,Platense,Independiente,2,2,,,,,,,RSSSF,rsssf:arg28:326,,
+1928-0158,1928,Fase única,,9,1928-07-22,,Chacarita Juniors,Barracas Central,4,1,,,,,,,RSSSF,rsssf:arg28:327,,
+1928-0159,1928,Fase única,,9,1928-07-22,,Banfield,Argentino de Quilmes,2,0,,,,,,,RSSSF,rsssf:arg28:328,,
+1928-0160,1928,Fase única,,9,1928-07-22,,River Plate,Tigre,2,0,,,,,,,RSSSF,rsssf:arg28:329,,
+1928-0161,1928,Fase única,,9,1928-07-22,,Sportivo Barracas,Sportivo Buenos Aires,0,0,,,,,,,RSSSF,rsssf:arg28:330,,
+1928-0162,1928,Fase única,,9,1928-07-22,,Almagro,Vélez Sarsfield,1,2,,,,,,,RSSSF,rsssf:arg28:331,,
+1928-0163,1928,Fase única,,10,1928-07-29,,Almagro,Huracán,1,3,,,,,,,RSSSF,rsssf:arg28:337,,
+1928-0164,1928,Fase única,,10,1928-07-29,,Vélez Sarsfield,Sportivo Barracas,3,1,,,,,,,RSSSF,rsssf:arg28:339,,
+1928-0165,1928,Fase única,,10,1928-07-29,,Sportivo Buenos Aires,River Plate,0,2,,,,,,,RSSSF,rsssf:arg28:340,,
+1928-0166,1928,Fase única,,10,1928-07-29,,Tigre,Banfield,3,2,,,,,,,RSSSF,rsssf:arg28:341,,
+1928-0167,1928,Fase única,,10,1928-07-29,,Argentino de Quilmes,Chacarita Juniors,3,2,,,,,,,RSSSF,rsssf:arg28:342,,
+1928-0168,1928,Fase única,,10,1928-07-29,,Barracas Central,Platense,2,2,,,,,,,RSSSF,rsssf:arg28:343,,
+1928-0169,1928,Fase única,,10,1928-07-29,,Independiente,Lanús,1,1,,,,,,,RSSSF,rsssf:arg28:344,,
+1928-0170,1928,Fase única,,10,1928-07-29,,Defensores de Belgrano,Argentinos Juniors,0,0,,,,,,,RSSSF,rsssf:arg28:345,,
+1928-0171,1928,Fase única,,10,1928-07-29,,San Lorenzo,San Isidro,2,1,,,,Estádio do Ferro Carril Oeste,,,RSSSF,rsssf:arg28:346,,at Ferro Carril Oeste
+1928-0172,1928,Fase única,,10,1928-07-29,,Estudiantes,Gimnasia La Plata,3,0,,,,,,,RSSSF,rsssf:arg28:347,,
+1928-0173,1928,Fase única,,10,1928-07-29,,Argentino del Sud,Ferro Carril Oeste,0,1,,,,,,,RSSSF,rsssf:arg28:348,,
+1928-0174,1928,Fase única,,10,1928-07-29,,Liberal Argentino,Excursionistas,3,2,,,,,,,RSSSF,rsssf:arg28:349,,
+1928-0175,1928,Fase única,,10,1928-07-29,,Talleres de Remedios de Escalada,Racing Club,0,0,,,,,,,RSSSF,rsssf:arg28:350,,
+1928-0176,1928,Fase única,,10,1928-07-29,,Porteño,Quilmes,1,2,,,,,,,RSSSF,rsssf:arg28:351,,
+1928-0177,1928,Fase única,,10,1928-07-29,,Atlanta,San Fernando,0,1,,,,,,,RSSSF,rsssf:arg28:352,,
+1928-0178,1928,Fase única,,10,1928-07-29,,Argentino de Lomas,Boca Juniors,2,1,,,,Estádio do Huracán,,,RSSSF,rsssf:arg28:353,,at Huracán
+1928-0179,1928,Fase única,,10,1928-07-29,,Sportivo Palermo,Estudiantil Porteño,2,2,,,,,,,RSSSF,rsssf:arg28:354,,
+1928-0180,1928,Fase única,,10,1928-07-29,,El Porvenir,Estudiantes de Buenos Aires,2,0,,,,Estádio do Sportivo Barracas,,,RSSSF,rsssf:arg28:355,,at Sportivo Barracas
 1928-0181,1928,Fase única,,11,1928-08-12,,Huracán,El Porvenir,2,0,,,,,,,RSSSF,rsssf:arg28:360,,
 1928-0182,1928,Fase única,,11,1928-08-12,,Estudiantes de Buenos Aires,Sportivo Palermo,1,0,,,,Estádio do Almagro,,,RSSSF,rsssf:arg28:362,,at Almagro
 1928-0183,1928,Fase única,,11,1928-08-12,,Estudiantil Porteño,Argentino de Lomas,1,1,,,,,,,RSSSF,rsssf:arg28:363,,
@@ -6814,7 +6819,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1928-0213,1928,Fase única,,12,1928-08-19,,Atlanta,Estudiantil Porteño,0,0,,,,,,,RSSSF,rsssf:arg28:400,,
 1928-0214,1928,Fase única,,12,1928-08-19,,Argentino de Lomas,Estudiantes de Buenos Aires,4,1,,,,,,,RSSSF,rsssf:arg28:401,,
 1928-0215,1928,Fase única,,12,1928-08-19,,Sportivo Palermo,El Porvenir,2,2,,,,,,,RSSSF,rsssf:arg28:402,,
-1928-0216,1928,Fase única,,12,1928-04-07,,Porteño,Boca Juniors,0,4,,,,Estádio do Sportivo Barracas,,,RSSSF,rsssf:arg28:404,,at Sportivo Barracas
+1928-0216,1928,Fase única,,12,1929-04-07,,Porteño,Boca Juniors,0,4,,,,Estádio do Sportivo Barracas,,,RSSSF,rsssf:arg28:404,,at Sportivo Barracas
 1928-0217,1928,Fase única,,13,1928-08-26,,El Porvenir,Argentino de Lomas,1,1,,,,Estádio do Sportivo Barracas,,,RSSSF,rsssf:arg28:409,,at Sportivo Barracas
 1928-0218,1928,Fase única,,13,1928-08-26,,Estudiantes de Buenos Aires,Atlanta,1,0,,,,Estádio do Almagro,,,RSSSF,rsssf:arg28:410,,at Almagro
 1928-0219,1928,Fase única,,13,1928-08-26,,Estudiantil Porteño,Porteño,4,0,,,,,,,RSSSF,rsssf:arg28:411,,
@@ -6831,8 +6836,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1928-0230,1928,Fase única,,13,1928-08-26,,Chacarita Juniors,Vélez Sarsfield,2,0,,,,,,,RSSSF,rsssf:arg28:422,,
 1928-0231,1928,Fase única,,13,1928-08-26,,Banfield,Almagro,1,1,,,,,,,RSSSF,rsssf:arg28:423,,
 1928-0232,1928,Fase única,,13,1928-08-26,,River Plate,Sportivo Barracas,2,1,,,,,,,RSSSF,rsssf:arg28:425,,
-1928-0233,1928,Fase única,,13,1928-03-31,,Huracán,Sportivo Palermo,1,0,,,,,,,RSSSF,rsssf:arg28:427,,
-1928-0234,1928,Fase única,,13,1928-03-31,,Ferro Carril Oeste,Defensores de Belgrano,1,0,,,,,,,RSSSF,rsssf:arg28:429,,
+1928-0233,1928,Fase única,,13,1929-03-31,,Huracán,Sportivo Palermo,1,0,,,,,,,RSSSF,rsssf:arg28:427,,
+1928-0234,1928,Fase única,,13,1929-03-31,,Ferro Carril Oeste,Defensores de Belgrano,1,0,,,,,,,RSSSF,rsssf:arg28:429,,
 1928-0235,1928,Fase única,,14,1928-09-02,,River Plate,Huracán,0,2,,,,,,,RSSSF,rsssf:arg28:434,,
 1928-0236,1928,Fase única,,14,1928-09-02,,Sportivo Buenos Aires,Lanús,1,0,,,,,,,RSSSF,rsssf:arg28:436,,
 1928-0237,1928,Fase única,,14,1928-09-02,,Barracas Central,Gimnasia La Plata,4,2,,,,,,,RSSSF,rsssf:arg28:437,,
@@ -7575,51 +7580,51 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1930-0052,1930,Fase única,,3,1930-04-06,,Atlanta,Argentino de Lomas,1,1,,,,,,,RSSSF,rsssf:arg30:174,,
 1930-0053,1930,Fase única,,3,1930-04-06,,Platense,Colegiales,2,1,,,,,,,RSSSF,rsssf:arg30:175,,
 1930-0054,1930,Fase única,,3,1930-11-02,,Argentinos Juniors,Boca Juniors,1,1,,,,Estádio do Huracán,,,RSSSF,rsssf:arg30:178,,at Huracán
-1930-0055,1930,Fase única,,4,1931-04-13,,Platense,Barracas Central,2,0,,,,,,,RSSSF,rsssf:arg30:188,,
-1930-0056,1930,Fase única,,4,1931-04-13,,Colegiales,Atlanta,1,1,,,,,,,RSSSF,rsssf:arg30:189,,
-1930-0057,1930,Fase única,,4,1931-04-13,,Argentino de Lomas,Honor y Patria,1,1,,,,,,,RSSSF,rsssf:arg30:190,,
-1930-0058,1930,Fase única,,4,1931-04-13,,Estudiantes,El Porvenir,7,0,,,,,,,RSSSF,rsssf:arg30:191,,
-1930-0059,1930,Fase única,,4,1931-04-13,,Estudiantil Porteño,Huracán,0,1,,,,,,,RSSSF,rsssf:arg30:192,,
-1930-0060,1930,Fase única,,4,1931-04-13,,Banfield,Tigre,1,2,,,,,,,RSSSF,rsssf:arg30:195,,
-1930-0061,1930,Fase única,,4,1931-04-13,,Ferro Carril Oeste,Argentinos Juniors,2,0,,,,,,,RSSSF,rsssf:arg30:196,,
-1930-0062,1930,Fase única,,4,1931-04-13,,Boca Juniors,Quilmes,3,4,,,,,,,RSSSF,rsssf:arg30:197,,
-1930-0063,1930,Fase única,,4,1931-04-13,,Sportivo Buenos Aires,San Isidro,6,0,,,,Estádio do River Plate,,,RSSSF,rsssf:arg30:200,,at River Plate
-1930-0064,1930,Fase única,,4,1931-04-13,,Independiente,Racing Club,3,1,,,,,,,RSSSF,rsssf:arg30:201,,
-1930-0065,1930,Fase única,,4,1931-04-13,,Excursionistas,River Plate,2,3,,,,,,,RSSSF,rsssf:arg30:204,,
-1930-0066,1930,Fase única,,4,1931-04-13,,Argentino de Quilmes,Sportivo Barracas,4,2,,,,,,,RSSSF,rsssf:arg30:207,,
-1930-0067,1930,Fase única,,4,1931-04-13,,Sportivo Palermo,Estudiantes de Buenos Aires,1,1,,,,,,,RSSSF,rsssf:arg30:208,,
-1930-0068,1930,Fase única,,4,1931-04-13,,San Fernando,Talleres de Remedios de Escalada,0,4,,,,,,,RSSSF,rsssf:arg30:209,,
-1930-0069,1930,Fase única,,4,1931-04-13,,San Lorenzo,Vélez Sarsfield,1,1,,,,,,,RSSSF,rsssf:arg30:210,,
-1930-0070,1930,Fase única,,4,1931-04-13,,Lanús,Gimnasia La Plata,2,1,,,,,,,RSSSF,rsssf:arg30:211,,
-1930-0071,1930,Fase única,,4,1931-04-13,,Argentino del Sud,Almagro,2,3,,,,,,,RSSSF,rsssf:arg30:214,,
-1930-0072,1930,Fase única,,4,1931-04-13,,Chacarita Juniors,Defensores de Belgrano,2,0,,,,,,,RSSSF,rsssf:arg30:217,,
-1930-0073,1930,Fase única,,5,1931-04-20,,Barracas Central,Chacarita Juniors,1,0,,,,,,,RSSSF,rsssf:arg30:225,,
-1930-0074,1930,Fase única,,5,1931-04-20,,Defensores de Belgrano,Argentino del Sud,1,1,,,,,,,RSSSF,rsssf:arg30:226,,
-1930-0075,1930,Fase única,,5,1931-04-20,,Almagro,Lanús,0,0,,,,,,,RSSSF,rsssf:arg30:227,,
-1930-0076,1930,Fase única,,5,1931-04-20,,Gimnasia La Plata,San Lorenzo,3,1,,,,,,,RSSSF,rsssf:arg30:228,,
-1930-0077,1930,Fase única,,5,1931-04-20,,Vélez Sarsfield,San Fernando,4,1,,,,,,,RSSSF,rsssf:arg30:231,,
-1930-0078,1930,Fase única,,5,1931-04-20,,Talleres de Remedios de Escalada,Sportivo Palermo,2,1,,,,,,,RSSSF,rsssf:arg30:232,,
-1930-0079,1930,Fase única,,5,1931-04-20,,Estudiantes de Buenos Aires,Argentino de Quilmes,2,2,,,,Estádio do Ferro Carril Oeste,,,RSSSF,rsssf:arg30:233,,at Ferro Carril Oeste
-1930-0080,1930,Fase única,,5,1931-04-20,,Sportivo Barracas,Excursionistas,0,1,,,,,,,RSSSF,rsssf:arg30:234,,
-1930-0081,1930,Fase única,,5,1931-04-20,,River Plate,Independiente,1,1,,,,,,,RSSSF,rsssf:arg30:235,,
-1930-0082,1930,Fase única,,5,1931-04-20,,Racing Club,Sportivo Buenos Aires,1,0,,,,,,,RSSSF,rsssf:arg30:238,,
-1930-0083,1930,Fase única,,5,1931-04-20,,San Isidro,Boca Juniors,0,4,,,,,,,RSSSF,rsssf:arg30:241,,
-1930-0084,1930,Fase única,,5,1931-04-20,,Quilmes,Ferro Carril Oeste,4,1,,,,,,,RSSSF,rsssf:arg30:244,,Finished at 82
-1930-0085,1930,Fase única,,5,1931-04-20,,Argentinos Juniors,Banfield,3,2,,,,,,,RSSSF,rsssf:arg30:245,,
-1930-0086,1930,Fase única,,5,1931-04-20,,Tigre,Estudiantil Porteño,3,1,,,,,,,RSSSF,rsssf:arg30:246,,
-1930-0087,1930,Fase única,,5,1931-04-20,,Huracán,Estudiantes,1,3,,,,,,,RSSSF,rsssf:arg30:247,,
-1930-0088,1930,Fase única,,5,1931-04-20,,El Porvenir,Argentino de Lomas,1,0,,,,Estádio do Lanús,,,RSSSF,rsssf:arg30:250,,at Lanús
-1930-0089,1930,Fase única,,5,1931-04-20,,Honor y Patria,Colegiales,0,0,,,,,,,RSSSF,rsssf:arg30:253,,
-1930-0090,1930,Fase única,,5,1931-04-20,,Atlanta,Platense,1,3,,,,,,,RSSSF,rsssf:arg30:254,,
-1930-0091,1930,Fase única,,6,1931-04-27,,Platense,Honor y Patria,3,1,,,,,,,RSSSF,rsssf:arg30:262,,
-1930-0092,1930,Fase única,,6,1931-04-27,,Argentino de Lomas,Huracán,1,1,,,,,,,RSSSF,rsssf:arg30:263,,
-1930-0093,1930,Fase única,,6,1931-04-27,,Estudiantes,Tigre,2,1,,,,,,,RSSSF,rsssf:arg30:266,,
-1930-0094,1930,Fase única,,6,1931-04-27,,Estudiantil Porteño,Argentinos Juniors,2,1,,,,,,,RSSSF,rsssf:arg30:267,,
-1930-0095,1930,Fase única,,6,1931-04-27,,Banfield,Quilmes,1,3,,,,,,,RSSSF,rsssf:arg30:268,,
-1930-0096,1930,Fase única,,6,1931-04-27,,Ferro Carril Oeste,San Isidro,3,0,,,,,,,RSSSF,rsssf:arg30:269,,
-1930-0097,1930,Fase única,,6,1931-04-27,,Boca Juniors,Racing Club,0,0,,,,,,,RSSSF,rsssf:arg30:270,,
-1930-0098,1930,Fase única,,6,1931-04-27,,Sportivo Palermo,Vélez Sarsfield,3,3,,,,,,,RSSSF,rsssf:arg30:271,,
-1930-0099,1930,Fase única,,6,1931-04-27,,San Fernando,Gimnasia La Plata,2,1,,,,,,,RSSSF,rsssf:arg30:272,,
+1930-0055,1930,Fase única,,4,1930-04-13,,Platense,Barracas Central,2,0,,,,,,,RSSSF,rsssf:arg30:188,,
+1930-0056,1930,Fase única,,4,1930-04-13,,Colegiales,Atlanta,1,1,,,,,,,RSSSF,rsssf:arg30:189,,
+1930-0057,1930,Fase única,,4,1930-04-13,,Argentino de Lomas,Honor y Patria,1,1,,,,,,,RSSSF,rsssf:arg30:190,,
+1930-0058,1930,Fase única,,4,1930-04-13,,Estudiantes,El Porvenir,7,0,,,,,,,RSSSF,rsssf:arg30:191,,
+1930-0059,1930,Fase única,,4,1930-04-13,,Estudiantil Porteño,Huracán,0,1,,,,,,,RSSSF,rsssf:arg30:192,,
+1930-0060,1930,Fase única,,4,1930-04-13,,Banfield,Tigre,1,2,,,,,,,RSSSF,rsssf:arg30:195,,
+1930-0061,1930,Fase única,,4,1930-04-13,,Ferro Carril Oeste,Argentinos Juniors,2,0,,,,,,,RSSSF,rsssf:arg30:196,,
+1930-0062,1930,Fase única,,4,1930-04-13,,Boca Juniors,Quilmes,3,4,,,,,,,RSSSF,rsssf:arg30:197,,
+1930-0063,1930,Fase única,,4,1930-04-13,,Sportivo Buenos Aires,San Isidro,6,0,,,,Estádio do River Plate,,,RSSSF,rsssf:arg30:200,,at River Plate
+1930-0064,1930,Fase única,,4,1930-04-13,,Independiente,Racing Club,3,1,,,,,,,RSSSF,rsssf:arg30:201,,
+1930-0065,1930,Fase única,,4,1930-04-13,,Excursionistas,River Plate,2,3,,,,,,,RSSSF,rsssf:arg30:204,,
+1930-0066,1930,Fase única,,4,1930-04-13,,Argentino de Quilmes,Sportivo Barracas,4,2,,,,,,,RSSSF,rsssf:arg30:207,,
+1930-0067,1930,Fase única,,4,1930-04-13,,Sportivo Palermo,Estudiantes de Buenos Aires,1,1,,,,,,,RSSSF,rsssf:arg30:208,,
+1930-0068,1930,Fase única,,4,1930-04-13,,San Fernando,Talleres de Remedios de Escalada,0,4,,,,,,,RSSSF,rsssf:arg30:209,,
+1930-0069,1930,Fase única,,4,1930-04-13,,San Lorenzo,Vélez Sarsfield,1,1,,,,,,,RSSSF,rsssf:arg30:210,,
+1930-0070,1930,Fase única,,4,1930-04-13,,Lanús,Gimnasia La Plata,2,1,,,,,,,RSSSF,rsssf:arg30:211,,
+1930-0071,1930,Fase única,,4,1930-04-13,,Argentino del Sud,Almagro,2,3,,,,,,,RSSSF,rsssf:arg30:214,,
+1930-0072,1930,Fase única,,4,1930-04-13,,Chacarita Juniors,Defensores de Belgrano,2,0,,,,,,,RSSSF,rsssf:arg30:217,,
+1930-0073,1930,Fase única,,5,1930-04-20,,Barracas Central,Chacarita Juniors,1,0,,,,,,,RSSSF,rsssf:arg30:225,,
+1930-0074,1930,Fase única,,5,1930-04-20,,Defensores de Belgrano,Argentino del Sud,1,1,,,,,,,RSSSF,rsssf:arg30:226,,
+1930-0075,1930,Fase única,,5,1930-04-20,,Almagro,Lanús,0,0,,,,,,,RSSSF,rsssf:arg30:227,,
+1930-0076,1930,Fase única,,5,1930-04-20,,Gimnasia La Plata,San Lorenzo,3,1,,,,,,,RSSSF,rsssf:arg30:228,,
+1930-0077,1930,Fase única,,5,1930-04-20,,Vélez Sarsfield,San Fernando,4,1,,,,,,,RSSSF,rsssf:arg30:231,,
+1930-0078,1930,Fase única,,5,1930-04-20,,Talleres de Remedios de Escalada,Sportivo Palermo,2,1,,,,,,,RSSSF,rsssf:arg30:232,,
+1930-0079,1930,Fase única,,5,1930-04-20,,Estudiantes de Buenos Aires,Argentino de Quilmes,2,2,,,,Estádio do Ferro Carril Oeste,,,RSSSF,rsssf:arg30:233,,at Ferro Carril Oeste
+1930-0080,1930,Fase única,,5,1930-04-20,,Sportivo Barracas,Excursionistas,0,1,,,,,,,RSSSF,rsssf:arg30:234,,
+1930-0081,1930,Fase única,,5,1930-04-20,,River Plate,Independiente,1,1,,,,,,,RSSSF,rsssf:arg30:235,,
+1930-0082,1930,Fase única,,5,1930-04-20,,Racing Club,Sportivo Buenos Aires,1,0,,,,,,,RSSSF,rsssf:arg30:238,,
+1930-0083,1930,Fase única,,5,1930-04-20,,San Isidro,Boca Juniors,0,4,,,,,,,RSSSF,rsssf:arg30:241,,
+1930-0084,1930,Fase única,,5,1930-04-20,,Quilmes,Ferro Carril Oeste,4,1,,,,,,,RSSSF,rsssf:arg30:244,,Finished at 82
+1930-0085,1930,Fase única,,5,1930-04-20,,Argentinos Juniors,Banfield,3,2,,,,,,,RSSSF,rsssf:arg30:245,,
+1930-0086,1930,Fase única,,5,1930-04-20,,Tigre,Estudiantil Porteño,3,1,,,,,,,RSSSF,rsssf:arg30:246,,
+1930-0087,1930,Fase única,,5,1930-04-20,,Huracán,Estudiantes,1,3,,,,,,,RSSSF,rsssf:arg30:247,,
+1930-0088,1930,Fase única,,5,1930-04-20,,El Porvenir,Argentino de Lomas,1,0,,,,Estádio do Lanús,,,RSSSF,rsssf:arg30:250,,at Lanús
+1930-0089,1930,Fase única,,5,1930-04-20,,Honor y Patria,Colegiales,0,0,,,,,,,RSSSF,rsssf:arg30:253,,
+1930-0090,1930,Fase única,,5,1930-04-20,,Atlanta,Platense,1,3,,,,,,,RSSSF,rsssf:arg30:254,,
+1930-0091,1930,Fase única,,6,1930-04-27,,Platense,Honor y Patria,3,1,,,,,,,RSSSF,rsssf:arg30:262,,
+1930-0092,1930,Fase única,,6,1930-04-27,,Argentino de Lomas,Huracán,1,1,,,,,,,RSSSF,rsssf:arg30:263,,
+1930-0093,1930,Fase única,,6,1930-04-27,,Estudiantes,Tigre,2,1,,,,,,,RSSSF,rsssf:arg30:266,,
+1930-0094,1930,Fase única,,6,1930-04-27,,Estudiantil Porteño,Argentinos Juniors,2,1,,,,,,,RSSSF,rsssf:arg30:267,,
+1930-0095,1930,Fase única,,6,1930-04-27,,Banfield,Quilmes,1,3,,,,,,,RSSSF,rsssf:arg30:268,,
+1930-0096,1930,Fase única,,6,1930-04-27,,Ferro Carril Oeste,San Isidro,3,0,,,,,,,RSSSF,rsssf:arg30:269,,
+1930-0097,1930,Fase única,,6,1930-04-27,,Boca Juniors,Racing Club,0,0,,,,,,,RSSSF,rsssf:arg30:270,,
+1930-0098,1930,Fase única,,6,1930-04-27,,Sportivo Palermo,Vélez Sarsfield,3,3,,,,,,,RSSSF,rsssf:arg30:271,,
+1930-0099,1930,Fase única,,6,1930-04-27,,San Fernando,Gimnasia La Plata,2,1,,,,,,,RSSSF,rsssf:arg30:272,,
 1930-0100,1930,Fase única,,6,1930-05-29,,Atlanta,Barracas Central,0,2,,,,,,,RSSSF,rsssf:arg30:277,,
 1930-0101,1930,Fase única,,6,1930-05-29,,Colegiales,El Porvenir,3,1,,,,,,,RSSSF,rsssf:arg30:278,,
 1930-0102,1930,Fase única,,6,1930-05-29,,Sportivo Buenos Aires,River Plate,1,4,,,,Estádio do Sportivo Barracas,,,RSSSF,rsssf:arg30:280,,at Sportivo Barracas
@@ -26085,61 +26090,62 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1981-metropolitano-0248,1981 Metropolitano,Fase única,,2,1981-07-09,,Racing Club,Estudiantes,0,1,,,,Estádio do Independiente,,,RSSSF,rsssf:arg81:366,,
 1981-metropolitano-0249,1981 Metropolitano,Fase única,,2,1981-07-09,,Rosario Central,Colón,1,1,,,,,,,RSSSF,rsssf:arg81:367,,
 1981-metropolitano-0250,1981 Metropolitano,Fase única,,2,1981-07-09,,Sarmiento,Newell's Old Boys,3,2,,,,,,,RSSSF,rsssf:arg81:368,,
-1981-metropolitano-0251,1981 Metropolitano,Fase única,,2,1981-07-09,,Unión,San Lorenzo,2,1,,,,,,,RSSSF,rsssf:arg81:371,,
-1981-metropolitano-0252,1981 Metropolitano,Fase única,,2,1981-07-12,,Argentinos Juniors,Boca Juniors,2,2,,,,Estádio do Vélez Sarsfield,,,RSSSF,rsssf:arg81:375,,
-1981-metropolitano-0253,1981 Metropolitano,Fase única,,2,1981-07-12,,Colón,Racing Club,1,1,,,,,,,RSSSF,rsssf:arg81:376,,
-1981-metropolitano-0254,1981 Metropolitano,Fase única,,2,1981-07-12,,Estudiantes,Talleres,2,1,,,,,,,RSSSF,rsssf:arg81:377,,
-1981-metropolitano-0255,1981 Metropolitano,Fase única,,2,1981-07-12,,Ferro Carril Oeste,Rosario Central,2,0,,,,,,,RSSSF,rsssf:arg81:378,,
-1981-metropolitano-0256,1981 Metropolitano,Fase única,,2,1981-07-12,,Independiente,Sarmiento,1,0,,,,,,,RSSSF,rsssf:arg81:379,,
-1981-metropolitano-0257,1981 Metropolitano,Fase única,,2,1981-07-12,,Instituto,San Lorenzo,6,2,,,,Córdoba,,,RSSSF,rsssf:arg81:380,,
-1981-metropolitano-0258,1981 Metropolitano,Fase única,,2,1981-07-12,,Newell's Old Boys,Unión,2,2,,,,,,,RSSSF,rsssf:arg81:381,,
-1981-metropolitano-0259,1981 Metropolitano,Fase única,,2,1981-07-12,,River Plate,Platense,1,0,,,,,,,RSSSF,rsssf:arg81:382,,
-1981-metropolitano-0260,1981 Metropolitano,Fase única,,2,1981-07-12,,Vélez Sarsfield,Huracán,0,4,,,,,,,RSSSF,rsssf:arg81:383,,
-1981-metropolitano-0261,1981 Metropolitano,Fase única,,2,1981-07-19,,Boca Juniors,Estudiantes,1,0,,,,,,,RSSSF,rsssf:arg81:387,,
-1981-metropolitano-0262,1981 Metropolitano,Fase única,,2,1981-07-19,,Huracán,Argentinos Juniors,1,0,,,,,,,RSSSF,rsssf:arg81:388,,
-1981-metropolitano-0263,1981 Metropolitano,Fase única,,2,1981-07-19,,Platense,Vélez Sarsfield,1,0,,,,,,,RSSSF,rsssf:arg81:389,,
-1981-metropolitano-0264,1981 Metropolitano,Fase única,,2,1981-07-19,,Racing Club,Ferro Carril Oeste,0,1,,,,Estádio do Vélez Sarsfield,,,RSSSF,rsssf:arg81:390,,
-1981-metropolitano-0265,1981 Metropolitano,Fase única,,2,1981-07-19,,Rosario Central,Instituto,2,2,,,,,,,RSSSF,rsssf:arg81:391,,
-1981-metropolitano-0266,1981 Metropolitano,Fase única,,2,1981-07-19,,San Lorenzo,Newell's Old Boys,1,1,,,,Estádio do Ferro Carril Oeste,,,RSSSF,rsssf:arg81:392,,
-1981-metropolitano-0267,1981 Metropolitano,Fase única,,2,1981-07-19,,Sarmiento,River Plate,1,3,,,,,,,RSSSF,rsssf:arg81:393,,
-1981-metropolitano-0268,1981 Metropolitano,Fase única,,2,1981-07-19,,Talleres,Colón,3,0,,,,Córdoba,,,RSSSF,rsssf:arg81:394,,
-1981-metropolitano-0269,1981 Metropolitano,Fase única,,2,1981-07-19,,Unión,Independiente,2,0,,,,,,,RSSSF,rsssf:arg81:395,,
-1981-metropolitano-0270,1981 Metropolitano,Fase única,,2,1981-07-26,,Argentinos Juniors,Platense,3,1,,,,,,,RSSSF,rsssf:arg81:399,,
-1981-metropolitano-0271,1981 Metropolitano,Fase única,,2,1981-07-26,,Colón,Boca Juniors,0,2,,,,,,,RSSSF,rsssf:arg81:400,,
-1981-metropolitano-0272,1981 Metropolitano,Fase única,,2,1981-07-26,,Estudiantes,Huracán,2,1,,,,,,,RSSSF,rsssf:arg81:402,,
-1981-metropolitano-0273,1981 Metropolitano,Fase única,,2,1981-07-26,,Ferro Carril Oeste,Talleres,1,1,,,,,,,RSSSF,rsssf:arg81:403,,
-1981-metropolitano-0274,1981 Metropolitano,Fase única,,2,1981-07-26,,Independiente,San Lorenzo,0,0,,,,,,,RSSSF,rsssf:arg81:404,,
-1981-metropolitano-0275,1981 Metropolitano,Fase única,,2,1981-07-26,,Instituto,Newell's Old Boys,2,1,,,,,,,RSSSF,rsssf:arg81:405,,
-1981-metropolitano-0276,1981 Metropolitano,Fase única,,2,1981-07-26,,River Plate,Unión,1,0,,,,,,,RSSSF,rsssf:arg81:406,,
-1981-metropolitano-0277,1981 Metropolitano,Fase única,,2,1981-07-26,,Rosario Central,Racing Club,1,1,,,,,,,RSSSF,rsssf:arg81:407,,
-1981-metropolitano-0278,1981 Metropolitano,Fase única,,2,1981-07-26,,Vélez Sarsfield,Sarmiento,1,1,,,,,,,RSSSF,rsssf:arg81:408,,
-1981-metropolitano-0279,1981 Metropolitano,Fase única,,2,1981-08-02,,Boca Juniors,Ferro Carril Oeste,1,0,,,,,,,RSSSF,rsssf:arg81:412,,
-1981-metropolitano-0280,1981 Metropolitano,Fase única,,2,1981-08-02,,Huracán,Colón,4,1,,,,,,,RSSSF,rsssf:arg81:413,,
-1981-metropolitano-0281,1981 Metropolitano,Fase única,,2,1981-08-02,,Newell's Old Boys,Independiente,3,0,,,,,,,RSSSF,rsssf:arg81:414,,
-1981-metropolitano-0282,1981 Metropolitano,Fase única,,2,1981-08-02,,Platense,Estudiantes,3,0,,,,,,,RSSSF,rsssf:arg81:415,,
-1981-metropolitano-0283,1981 Metropolitano,Fase única,,2,1981-08-02,,Racing Club,Instituto,3,2,,,,Estádio do Atlanta,,,RSSSF,rsssf:arg81:416,,
-1981-metropolitano-0284,1981 Metropolitano,Fase única,,2,1981-08-02,,San Lorenzo,River Plate,2,1,,,,Estádio do Ferro Carril Oeste,,,RSSSF,rsssf:arg81:417,,
-1981-metropolitano-0285,1981 Metropolitano,Fase única,,2,1981-08-02,,Sarmiento,Argentinos Juniors,4,3,,,,,,,RSSSF,rsssf:arg81:418,,
-1981-metropolitano-0286,1981 Metropolitano,Fase única,,2,1981-08-02,,Talleres,Rosario Central,2,2,,,,Córdoba,,,RSSSF,rsssf:arg81:419,,
-1981-metropolitano-0287,1981 Metropolitano,Fase única,,2,1981-08-02,,Unión,Vélez Sarsfield,1,1,,,,,,,RSSSF,rsssf:arg81:420,,
-1981-metropolitano-0288,1981 Metropolitano,Fase única,,2,1981-08-09,,Argentinos Juniors,Unión,2,1,,,,,,,RSSSF,rsssf:arg81:424,,
-1981-metropolitano-0289,1981 Metropolitano,Fase única,,2,1981-08-09,,Colón,Platense,0,1,,,,,,,RSSSF,rsssf:arg81:425,,
-1981-metropolitano-0290,1981 Metropolitano,Fase única,,2,1981-08-09,,Estudiantes,Sarmiento,0,1,,,,,,,RSSSF,rsssf:arg81:426,,
-1981-metropolitano-0291,1981 Metropolitano,Fase única,,2,1981-08-09,,Ferro Carril Oeste,Huracán,3,3,,,,,,,RSSSF,rsssf:arg81:427,,
-1981-metropolitano-0292,1981 Metropolitano,Fase única,,2,1981-08-09,,Instituto,Independiente,1,2,,,,Córdoba,,,RSSSF,rsssf:arg81:428,,
-1981-metropolitano-0293,1981 Metropolitano,Fase única,,2,1981-08-09,,Racing Club,Talleres,2,0,,,,Estádio do Atlanta,,,RSSSF,rsssf:arg81:429,,
-1981-metropolitano-0294,1981 Metropolitano,Fase única,,2,1981-08-09,,River Plate,Newell's Old Boys,5,2,,,,,,,RSSSF,rsssf:arg81:430,,
-1981-metropolitano-0295,1981 Metropolitano,Fase única,,2,1981-08-09,,Rosario Central,Boca Juniors,1,0,,,,,,,RSSSF,rsssf:arg81:431,,
-1981-metropolitano-0296,1981 Metropolitano,Fase única,,2,1981-08-09,,Vélez Sarsfield,San Lorenzo,0,0,,,,,,,RSSSF,rsssf:arg81:432,,
-1981-metropolitano-0297,1981 Metropolitano,Fase única,,2,1981-08-14,,Unión,Estudiantes,2,0,,,,,,,RSSSF,rsssf:arg81:436,,
-1981-metropolitano-0298,1981 Metropolitano,Fase única,,2,1981-08-15,,Boca Juniors,Racing Club,1,1,,,,,,,RSSSF,rsssf:arg81:438,,
-1981-metropolitano-0299,1981 Metropolitano,Fase única,,2,1981-08-15,,Huracán,Rosario Central,1,0,,,,,,,RSSSF,rsssf:arg81:439,,
-1981-metropolitano-0300,1981 Metropolitano,Fase única,,2,1981-08-15,,Independiente,River Plate,1,1,,,,,,,RSSSF,rsssf:arg81:440,,
-1981-metropolitano-0301,1981 Metropolitano,Fase única,,2,1981-08-15,,Newell's Old Boys,Vélez Sarsfield,3,1,,,,,,,RSSSF,rsssf:arg81:441,,
-1981-metropolitano-0302,1981 Metropolitano,Fase única,,2,1981-08-15,,Platense,Ferro Carril Oeste,0,3,,,,Estádio do Atlanta,,,RSSSF,rsssf:arg81:442,,
-1981-metropolitano-0303,1981 Metropolitano,Fase única,,2,1981-08-15,,San Lorenzo,Argentinos Juniors,0,1,,,,Estádio do Ferro Carril Oeste,,,RSSSF,rsssf:arg81:443,,
-1981-metropolitano-0304,1981 Metropolitano,Fase única,,2,1981-08-15,,Sarmiento,Colón,3,0,,,,,,,RSSSF,rsssf:arg81:444,,
-1981-metropolitano-0305,1981 Metropolitano,Fase única,,2,1981-08-15,,Talleres,Instituto,2,1,,,,Córdoba,,,RSSSF,rsssf:arg81:445,,
+1981-metropolitano-0251,1981 Metropolitano,Fase única,,2,1981-07-09,,Talleres,Argentinos Juniors,0,2,,,awd,Córdoba,,,RSSSF,rsssf:arg81:369,,placar em campo 2-2; awarded 0-2
+1981-metropolitano-0252,1981 Metropolitano,Fase única,,2,1981-07-09,,Unión,San Lorenzo,2,1,,,,,,,RSSSF,rsssf:arg81:371,,
+1981-metropolitano-0253,1981 Metropolitano,Fase única,,2,1981-07-12,,Argentinos Juniors,Boca Juniors,2,2,,,,Estádio do Vélez Sarsfield,,,RSSSF,rsssf:arg81:375,,
+1981-metropolitano-0254,1981 Metropolitano,Fase única,,2,1981-07-12,,Colón,Racing Club,1,1,,,,,,,RSSSF,rsssf:arg81:376,,
+1981-metropolitano-0255,1981 Metropolitano,Fase única,,2,1981-07-12,,Estudiantes,Talleres,2,1,,,,,,,RSSSF,rsssf:arg81:377,,
+1981-metropolitano-0256,1981 Metropolitano,Fase única,,2,1981-07-12,,Ferro Carril Oeste,Rosario Central,2,0,,,,,,,RSSSF,rsssf:arg81:378,,
+1981-metropolitano-0257,1981 Metropolitano,Fase única,,2,1981-07-12,,Independiente,Sarmiento,1,0,,,,,,,RSSSF,rsssf:arg81:379,,
+1981-metropolitano-0258,1981 Metropolitano,Fase única,,2,1981-07-12,,Instituto,San Lorenzo,6,2,,,,Córdoba,,,RSSSF,rsssf:arg81:380,,
+1981-metropolitano-0259,1981 Metropolitano,Fase única,,2,1981-07-12,,Newell's Old Boys,Unión,2,2,,,,,,,RSSSF,rsssf:arg81:381,,
+1981-metropolitano-0260,1981 Metropolitano,Fase única,,2,1981-07-12,,River Plate,Platense,1,0,,,,,,,RSSSF,rsssf:arg81:382,,
+1981-metropolitano-0261,1981 Metropolitano,Fase única,,2,1981-07-12,,Vélez Sarsfield,Huracán,0,4,,,,,,,RSSSF,rsssf:arg81:383,,
+1981-metropolitano-0262,1981 Metropolitano,Fase única,,2,1981-07-19,,Boca Juniors,Estudiantes,1,0,,,,,,,RSSSF,rsssf:arg81:387,,
+1981-metropolitano-0263,1981 Metropolitano,Fase única,,2,1981-07-19,,Huracán,Argentinos Juniors,1,0,,,,,,,RSSSF,rsssf:arg81:388,,
+1981-metropolitano-0264,1981 Metropolitano,Fase única,,2,1981-07-19,,Platense,Vélez Sarsfield,1,0,,,,,,,RSSSF,rsssf:arg81:389,,
+1981-metropolitano-0265,1981 Metropolitano,Fase única,,2,1981-07-19,,Racing Club,Ferro Carril Oeste,0,1,,,,Estádio do Vélez Sarsfield,,,RSSSF,rsssf:arg81:390,,
+1981-metropolitano-0266,1981 Metropolitano,Fase única,,2,1981-07-19,,Rosario Central,Instituto,2,2,,,,,,,RSSSF,rsssf:arg81:391,,
+1981-metropolitano-0267,1981 Metropolitano,Fase única,,2,1981-07-19,,San Lorenzo,Newell's Old Boys,1,1,,,,Estádio do Ferro Carril Oeste,,,RSSSF,rsssf:arg81:392,,
+1981-metropolitano-0268,1981 Metropolitano,Fase única,,2,1981-07-19,,Sarmiento,River Plate,1,3,,,,,,,RSSSF,rsssf:arg81:393,,
+1981-metropolitano-0269,1981 Metropolitano,Fase única,,2,1981-07-19,,Talleres,Colón,3,0,,,,Córdoba,,,RSSSF,rsssf:arg81:394,,
+1981-metropolitano-0270,1981 Metropolitano,Fase única,,2,1981-07-19,,Unión,Independiente,2,0,,,,,,,RSSSF,rsssf:arg81:395,,
+1981-metropolitano-0271,1981 Metropolitano,Fase única,,2,1981-07-26,,Argentinos Juniors,Platense,3,1,,,,,,,RSSSF,rsssf:arg81:399,,
+1981-metropolitano-0272,1981 Metropolitano,Fase única,,2,1981-07-26,,Colón,Boca Juniors,0,2,,,,,,,RSSSF,rsssf:arg81:400,,
+1981-metropolitano-0273,1981 Metropolitano,Fase única,,2,1981-07-26,,Estudiantes,Huracán,2,1,,,,,,,RSSSF,rsssf:arg81:402,,
+1981-metropolitano-0274,1981 Metropolitano,Fase única,,2,1981-07-26,,Ferro Carril Oeste,Talleres,1,1,,,,,,,RSSSF,rsssf:arg81:403,,
+1981-metropolitano-0275,1981 Metropolitano,Fase única,,2,1981-07-26,,Independiente,San Lorenzo,0,0,,,,,,,RSSSF,rsssf:arg81:404,,
+1981-metropolitano-0276,1981 Metropolitano,Fase única,,2,1981-07-26,,Instituto,Newell's Old Boys,2,1,,,,,,,RSSSF,rsssf:arg81:405,,
+1981-metropolitano-0277,1981 Metropolitano,Fase única,,2,1981-07-26,,River Plate,Unión,1,0,,,,,,,RSSSF,rsssf:arg81:406,,
+1981-metropolitano-0278,1981 Metropolitano,Fase única,,2,1981-07-26,,Rosario Central,Racing Club,1,1,,,,,,,RSSSF,rsssf:arg81:407,,
+1981-metropolitano-0279,1981 Metropolitano,Fase única,,2,1981-07-26,,Vélez Sarsfield,Sarmiento,1,1,,,,,,,RSSSF,rsssf:arg81:408,,
+1981-metropolitano-0280,1981 Metropolitano,Fase única,,2,1981-08-02,,Boca Juniors,Ferro Carril Oeste,1,0,,,,,,,RSSSF,rsssf:arg81:412,,
+1981-metropolitano-0281,1981 Metropolitano,Fase única,,2,1981-08-02,,Huracán,Colón,4,1,,,,,,,RSSSF,rsssf:arg81:413,,
+1981-metropolitano-0282,1981 Metropolitano,Fase única,,2,1981-08-02,,Newell's Old Boys,Independiente,3,0,,,,,,,RSSSF,rsssf:arg81:414,,
+1981-metropolitano-0283,1981 Metropolitano,Fase única,,2,1981-08-02,,Platense,Estudiantes,3,0,,,,,,,RSSSF,rsssf:arg81:415,,
+1981-metropolitano-0284,1981 Metropolitano,Fase única,,2,1981-08-02,,Racing Club,Instituto,3,2,,,,Estádio do Atlanta,,,RSSSF,rsssf:arg81:416,,
+1981-metropolitano-0285,1981 Metropolitano,Fase única,,2,1981-08-02,,San Lorenzo,River Plate,2,1,,,,Estádio do Ferro Carril Oeste,,,RSSSF,rsssf:arg81:417,,
+1981-metropolitano-0286,1981 Metropolitano,Fase única,,2,1981-08-02,,Sarmiento,Argentinos Juniors,4,3,,,,,,,RSSSF,rsssf:arg81:418,,
+1981-metropolitano-0287,1981 Metropolitano,Fase única,,2,1981-08-02,,Talleres,Rosario Central,2,2,,,,Córdoba,,,RSSSF,rsssf:arg81:419,,
+1981-metropolitano-0288,1981 Metropolitano,Fase única,,2,1981-08-02,,Unión,Vélez Sarsfield,1,1,,,,,,,RSSSF,rsssf:arg81:420,,
+1981-metropolitano-0289,1981 Metropolitano,Fase única,,2,1981-08-09,,Argentinos Juniors,Unión,2,1,,,,,,,RSSSF,rsssf:arg81:424,,
+1981-metropolitano-0290,1981 Metropolitano,Fase única,,2,1981-08-09,,Colón,Platense,0,1,,,,,,,RSSSF,rsssf:arg81:425,,
+1981-metropolitano-0291,1981 Metropolitano,Fase única,,2,1981-08-09,,Estudiantes,Sarmiento,0,1,,,,,,,RSSSF,rsssf:arg81:426,,
+1981-metropolitano-0292,1981 Metropolitano,Fase única,,2,1981-08-09,,Ferro Carril Oeste,Huracán,3,3,,,,,,,RSSSF,rsssf:arg81:427,,
+1981-metropolitano-0293,1981 Metropolitano,Fase única,,2,1981-08-09,,Instituto,Independiente,1,2,,,,Córdoba,,,RSSSF,rsssf:arg81:428,,
+1981-metropolitano-0294,1981 Metropolitano,Fase única,,2,1981-08-09,,Racing Club,Talleres,2,0,,,,Estádio do Atlanta,,,RSSSF,rsssf:arg81:429,,
+1981-metropolitano-0295,1981 Metropolitano,Fase única,,2,1981-08-09,,River Plate,Newell's Old Boys,5,2,,,,,,,RSSSF,rsssf:arg81:430,,
+1981-metropolitano-0296,1981 Metropolitano,Fase única,,2,1981-08-09,,Rosario Central,Boca Juniors,1,0,,,,,,,RSSSF,rsssf:arg81:431,,
+1981-metropolitano-0297,1981 Metropolitano,Fase única,,2,1981-08-09,,Vélez Sarsfield,San Lorenzo,0,0,,,,,,,RSSSF,rsssf:arg81:432,,
+1981-metropolitano-0298,1981 Metropolitano,Fase única,,2,1981-08-14,,Unión,Estudiantes,2,0,,,,,,,RSSSF,rsssf:arg81:436,,
+1981-metropolitano-0299,1981 Metropolitano,Fase única,,2,1981-08-15,,Boca Juniors,Racing Club,1,1,,,,,,,RSSSF,rsssf:arg81:438,,
+1981-metropolitano-0300,1981 Metropolitano,Fase única,,2,1981-08-15,,Huracán,Rosario Central,1,0,,,,,,,RSSSF,rsssf:arg81:439,,
+1981-metropolitano-0301,1981 Metropolitano,Fase única,,2,1981-08-15,,Independiente,River Plate,1,1,,,,,,,RSSSF,rsssf:arg81:440,,
+1981-metropolitano-0302,1981 Metropolitano,Fase única,,2,1981-08-15,,Newell's Old Boys,Vélez Sarsfield,3,1,,,,,,,RSSSF,rsssf:arg81:441,,
+1981-metropolitano-0303,1981 Metropolitano,Fase única,,2,1981-08-15,,Platense,Ferro Carril Oeste,0,3,,,,Estádio do Atlanta,,,RSSSF,rsssf:arg81:442,,
+1981-metropolitano-0304,1981 Metropolitano,Fase única,,2,1981-08-15,,San Lorenzo,Argentinos Juniors,0,1,,,,Estádio do Ferro Carril Oeste,,,RSSSF,rsssf:arg81:443,,
+1981-metropolitano-0305,1981 Metropolitano,Fase única,,2,1981-08-15,,Sarmiento,Colón,3,0,,,,,,,RSSSF,rsssf:arg81:444,,
+1981-metropolitano-0306,1981 Metropolitano,Fase única,,2,1981-08-15,,Talleres,Instituto,2,1,,,,Córdoba,,,RSSSF,rsssf:arg81:445,,
 1981-nacional-0001,1981 Nacional,Primeira fase,A,1,1981-09-13,,Gimnasia de Jujuy,Belgrano,1,2,,,,23 de Agosto,,,RSSSF,rsssf:arg81:479,,
 1981-nacional-0002,1981 Nacional,Primeira fase,A,1,1981-09-13,,Huracán,Gimnasia de Mendoza,1,0,,,,,,,RSSSF,rsssf:arg81:480,,
 1981-nacional-0003,1981 Nacional,Primeira fase,A,1,1981-09-13,,Rosario Central,Argentinos Juniors,2,2,,,,,,,RSSSF,rsssf:arg81:481,,
@@ -26283,72 +26289,73 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1981-nacional-0141,1981 Nacional,Primeira fase,D,1,1981-10-04,,San Lorenzo,Boca Juniors,0,0,,,,Estádio do Ferro Carril Oeste,,,RSSSF,rsssf:arg81:778,,
 1981-nacional-0142,1981 Nacional,Primeira fase,D,1,1981-10-11,,Atlético Tucumán,Estudiantes,1,0,,,,,,,RSSSF,rsssf:arg81:782,,
 1981-nacional-0143,1981 Nacional,Primeira fase,D,1,1981-10-11,,Boca Juniors,San Lorenzo de Mar del Plata,7,1,,,,,,,RSSSF,rsssf:arg81:783,,
-1981-nacional-0144,1981 Nacional,Primeira fase,D,1,1981-10-14,,Estudiantes,Boca Juniors,1,3,,,,,,,RSSSF,rsssf:arg81:789,,
-1981-nacional-0145,1981 Nacional,Primeira fase,D,1,1981-10-14,,San Lorenzo de Mar del Plata,Instituto,1,4,,,,Mar del Plata,,,RSSSF,rsssf:arg81:790,,
-1981-nacional-0146,1981 Nacional,Primeira fase,D,1,1981-10-14,,Unión,Atlético Tucumán,0,0,,,,,,,RSSSF,rsssf:arg81:791,,
-1981-nacional-0147,1981 Nacional,Primeira fase,D,1,1981-10-18,,Estudiantes,Instituto,2,0,,,,,,,RSSSF,rsssf:arg81:795,,
-1981-nacional-0148,1981 Nacional,Primeira fase,D,1,1981-10-18,,San Lorenzo de Mar del Plata,San Lorenzo,3,2,,,,Mar del Plata,,,RSSSF,rsssf:arg81:796,,
-1981-nacional-0149,1981 Nacional,Primeira fase,D,1,1981-10-18,,Unión,Boca Juniors,0,1,,,,,,,RSSSF,rsssf:arg81:797,,
-1981-nacional-0150,1981 Nacional,Primeira fase,D,1,1981-10-25,,Boca Juniors,Atlético Tucumán,2,1,,,,,,,RSSSF,rsssf:arg81:801,,
-1981-nacional-0151,1981 Nacional,Primeira fase,D,1,1981-10-25,,Instituto,Unión,1,1,,,,Córdoba,,,RSSSF,rsssf:arg81:802,,
-1981-nacional-0152,1981 Nacional,Primeira fase,D,1,1981-10-25,,San Lorenzo,Estudiantes,0,0,,,,Estádio do Ferro Carril Oeste,,,RSSSF,rsssf:arg81:803,,
-1981-nacional-0153,1981 Nacional,Primeira fase,D,1,1981-11-01,,Atlético Tucumán,Instituto,2,0,,,,,,,RSSSF,rsssf:arg81:807,,
-1981-nacional-0154,1981 Nacional,Primeira fase,D,1,1981-11-01,,Estudiantes,San Lorenzo de Mar del Plata,1,1,,,,,,,RSSSF,rsssf:arg81:808,,
-1981-nacional-0155,1981 Nacional,Primeira fase,D,1,1981-11-01,,Unión,San Lorenzo,0,0,,,,,,,RSSSF,rsssf:arg81:809,,
-1981-nacional-0156,1981 Nacional,Primeira fase,D,1,1981-11-08,,Instituto,Boca Juniors,1,4,,,,Córdoba,,,RSSSF,rsssf:arg81:813,,
-1981-nacional-0157,1981 Nacional,Primeira fase,D,1,1981-11-08,,San Lorenzo de Mar del Plata,Unión,1,1,,,,Mar del Plata,,,RSSSF,rsssf:arg81:814,,
-1981-nacional-0158,1981 Nacional,Primeira fase,D,1,1981-11-08,,San Lorenzo,Atlético Tucumán,3,1,,,,Estádio do Ferro Carril Oeste,,,RSSSF,rsssf:arg81:815,,
-1981-nacional-0159,1981 Nacional,Primeira fase,D,1,1981-11-15,,Atlético Tucumán,San Lorenzo de Mar del Plata,3,1,,,,,,,RSSSF,rsssf:arg81:819,,
-1981-nacional-0160,1981 Nacional,Primeira fase,D,1,1981-11-15,,Boca Juniors,San Lorenzo,3,0,,,,,,,RSSSF,rsssf:arg81:820,,
-1981-nacional-0161,1981 Nacional,Primeira fase,D,1,1981-11-15,,Unión,Estudiantes,0,1,,,,,,,RSSSF,rsssf:arg81:821,,
-1981-nacional-0162,1981 Nacional,Primeira fase,D,1,1981-11-22,,Estudiantes,Atlético Tucumán,2,1,,,,,,,RSSSF,rsssf:arg81:825,,
-1981-nacional-0163,1981 Nacional,Primeira fase,D,1,1981-11-22,,San Lorenzo de Mar del Plata,Boca Juniors,0,2,,,,Mar del Plata,,,RSSSF,rsssf:arg81:826,,
-1981-nacional-0164,1981 Nacional,Primeira fase,D,1,1981-11-22,,San Lorenzo,Instituto,1,1,,,,Estádio do Ferro Carril Oeste,,,RSSSF,rsssf:arg81:827,,
-1981-nacional-0165,1981 Nacional,Primeira fase,D,1,1981-11-29,,Atlético Tucumán,Unión,3,2,,,,,,,RSSSF,rsssf:arg81:831,,
-1981-nacional-0166,1981 Nacional,Primeira fase,D,1,1981-11-29,,Boca Juniors,Estudiantes,1,1,,,,,,,RSSSF,rsssf:arg81:832,,
-1981-nacional-0167,1981 Nacional,Primeira fase,D,1,1981-11-29,,Instituto,San Lorenzo de Mar del Plata,0,0,,,,Córdoba,,,RSSSF,rsssf:arg81:833,,
-1981-nacional-0168,1981 Nacional,Primeira fase,,1,1981-09-13,,Independiente,Racing Club,0,0,,,,,,,RSSSF,rsssf:arg81:839,,jogo interzonal
-1981-nacional-0169,1981 Nacional,Primeira fase,,1,1981-09-14,,Atlético Tucumán,San Martín de Tucumán,1,0,,,,,,,RSSSF,rsssf:arg81:841,,jogo interzonal
-1981-nacional-0170,1981 Nacional,Primeira fase,,1,1981-09-20,,Gimnasia de Jujuy,Gimnasia y Tiro,1,0,,,,La Tablada,,,RSSSF,rsssf:arg81:845,,jogo interzonal
-1981-nacional-0171,1981 Nacional,Primeira fase,,1,1981-09-20,,Loma Negra,San Lorenzo de Mar del Plata,1,0,,,,Racing (Olavarría),,,RSSSF,rsssf:arg81:846,,jogo interzonal
-1981-nacional-0172,1981 Nacional,Primeira fase,,1,1981-09-27,,Boca Juniors,River Plate,2,3,,,,,,,RSSSF,rsssf:arg81:850,,jogo interzonal
-1981-nacional-0173,1981 Nacional,Primeira fase,,1,1981-09-27,,Huracán de San Rafael,Gimnasia de Mendoza,1,1,,,,,,,RSSSF,rsssf:arg81:851,,jogo interzonal
-1981-nacional-0174,1981 Nacional,Primeira fase,,1,1981-09-30,,Rosario Central,Newell's Old Boys,3,1,,,,,,,RSSSF,rsssf:arg81:855,,jogo interzonal
-1981-nacional-0175,1981 Nacional,Primeira fase,,1,1981-09-30,,Sarmiento,Estudiantes,0,0,,,,,,,RSSSF,rsssf:arg81:856,,jogo interzonal
-1981-nacional-0176,1981 Nacional,Primeira fase,,1,1981-10-04,,Instituto,Talleres,1,0,,,,,,,RSSSF,rsssf:arg81:860,,jogo interzonal
-1981-nacional-0177,1981 Nacional,Primeira fase,,1,1981-10-04,,Platense,Argentinos Juniors,0,0,,,,,,,RSSSF,rsssf:arg81:861,,jogo interzonal
-1981-nacional-0178,1981 Nacional,Primeira fase,,1,1981-10-10,,Guaraní Antonio Franco,Unión,1,0,,,,,,,RSSSF,rsssf:arg81:865,,jogo interzonal
-1981-nacional-0179,1981 Nacional,Primeira fase,,1,1981-10-11,,Huracán,Vélez Sarsfield,0,1,,,,,,,RSSSF,rsssf:arg81:867,,jogo interzonal
-1981-nacional-0180,1981 Nacional,Primeira fase,,1,1981-10-14,,Racing de Córdoba,Belgrano,0,1,,,,Estádio do Instituto,,,RSSSF,rsssf:arg81:871,,jogo interzonal
-1981-nacional-0181,1981 Nacional,Primeira fase,,1,1981-10-14,,San Lorenzo,Ferro Carril Oeste,1,1,,,,Estádio do Ferro Carril Oeste,,,RSSSF,rsssf:arg81:872,,jogo interzonal
-1981-nacional-0182,1981 Nacional,Primeira fase,,1,1981-10-18,,Racing Club,Independiente,1,2,,,,Estádio do Boca Juniors,,,RSSSF,rsssf:arg81:876,,jogo interzonal
-1981-nacional-0183,1981 Nacional,Primeira fase,,1,1981-10-18,,San Martín de Tucumán,Atlético Tucumán,2,0,,,,,,,RSSSF,rsssf:arg81:877,,jogo interzonal
-1981-nacional-0184,1981 Nacional,Primeira fase,,1,1981-10-25,,Gimnasia y Tiro,Gimnasia de Jujuy,0,0,,,,,,,RSSSF,rsssf:arg81:881,,jogo interzonal
-1981-nacional-0185,1981 Nacional,Primeira fase,,1,1981-10-25,,San Lorenzo de Mar del Plata,Loma Negra,3,1,,,,Mar del Plata,,,RSSSF,rsssf:arg81:882,,jogo interzonal
-1981-nacional-0186,1981 Nacional,Primeira fase,,1,1981-11-01,,Gimnasia de Mendoza,Huracán de San Rafael,1,0,,,,Estádio do Independiente Rivadavia,,,RSSSF,rsssf:arg81:886,,jogo interzonal
-1981-nacional-0187,1981 Nacional,Primeira fase,,1,1981-11-01,,River Plate,Boca Juniors,2,2,,,,,,,RSSSF,rsssf:arg81:887,,jogo interzonal
-1981-nacional-0188,1981 Nacional,Primeira fase,,1,1981-11-08,,Estudiantes,Sarmiento,1,1,,,,,,,RSSSF,rsssf:arg81:891,,jogo interzonal
-1981-nacional-0189,1981 Nacional,Primeira fase,,1,1981-11-08,,Newell's Old Boys,Rosario Central,1,1,,,,,,,RSSSF,rsssf:arg81:892,,jogo interzonal
-1981-nacional-0190,1981 Nacional,Primeira fase,,1,1981-11-15,,Argentinos Juniors,Platense,1,0,,,,,,,RSSSF,rsssf:arg81:896,,jogo interzonal
-1981-nacional-0191,1981 Nacional,Primeira fase,,1,1981-11-15,,Talleres,Instituto,1,2,,,,Córdoba,,,RSSSF,rsssf:arg81:897,,jogo interzonal
-1981-nacional-0192,1981 Nacional,Primeira fase,,1,1981-11-22,,Unión,Guaraní Antonio Franco,2,0,,,,,,,RSSSF,rsssf:arg81:901,,jogo interzonal
-1981-nacional-0193,1981 Nacional,Primeira fase,,1,1981-11-22,,Vélez Sarsfield,Huracán,0,1,,,,,,,RSSSF,rsssf:arg81:902,,jogo interzonal
-1981-nacional-0194,1981 Nacional,Primeira fase,,1,1981-11-29,,Belgrano,Racing de Córdoba,2,3,,,,,,,RSSSF,rsssf:arg81:906,,jogo interzonal
-1981-nacional-0195,1981 Nacional,Primeira fase,,1,1981-11-29,,Ferro Carril Oeste,San Lorenzo,3,1,,,,,,,RSSSF,rsssf:arg81:908,,jogo interzonal
-1981-nacional-0196,1981 Nacional,Quartas de final,,2,1981-12-02,,Boca Juniors,Vélez Sarsfield,2,1,,,,,,,RSSSF,rsssf:arg81:914,,
-1981-nacional-0197,1981 Nacional,Quartas de final,,2,1981-12-02,,Ferro Carril Oeste,Gimnasia de Jujuy,1,0,,,,,,,RSSSF,rsssf:arg81:915,,
-1981-nacional-0198,1981 Nacional,Quartas de final,,2,1981-12-02,,Instituto,Independiente,1,2,,,,Córdoba,,,RSSSF,rsssf:arg81:916,,
-1981-nacional-0199,1981 Nacional,Quartas de final,,2,1981-12-02,,Rosario Central,River Plate,1,2,,,,,,,RSSSF,rsssf:arg81:917,,
-1981-nacional-0200,1981 Nacional,Quartas de final,,2,1981-12-06,,Gimnasia de Jujuy,Ferro Carril Oeste,0,1,,,,23 de Agosto,,,RSSSF,rsssf:arg81:921,,
-1981-nacional-0201,1981 Nacional,Quartas de final,,2,1981-12-06,,Independiente,Instituto,0,0,,,,,,,RSSSF,rsssf:arg81:922,,
-1981-nacional-0202,1981 Nacional,Quartas de final,,2,1981-12-06,,River Plate,Rosario Central,0,0,,,,,,,RSSSF,rsssf:arg81:923,,
-1981-nacional-0203,1981 Nacional,Quartas de final,,2,1981-12-06,,Vélez Sarsfield,Boca Juniors,3,1,,,,,,,RSSSF,rsssf:arg81:924,,
-1981-nacional-0204,1981 Nacional,Semifinal,,3,1981-12-09,,Independiente,River Plate,1,1,,,,,,,RSSSF,rsssf:arg81:930,,
-1981-nacional-0205,1981 Nacional,Semifinal,,3,1981-12-09,,Vélez Sarsfield,Ferro Carril Oeste,1,2,,,,,,,RSSSF,rsssf:arg81:931,,
-1981-nacional-0206,1981 Nacional,Semifinal,,3,1981-12-13,,Ferro Carril Oeste,Vélez Sarsfield,1,1,,,,,,,RSSSF,rsssf:arg81:935,,
-1981-nacional-0207,1981 Nacional,Semifinal,,3,1981-12-13,,River Plate,Independiente,0,0,,,,,,,RSSSF,rsssf:arg81:936,,
-1981-nacional-0208,1981 Nacional,Final,,4,1981-12-16,,River Plate,Ferro Carril Oeste,1,0,,,,,,,RSSSF,rsssf:arg81:942,,
-1981-nacional-0209,1981 Nacional,Final,,4,1981-12-20,,Ferro Carril Oeste,River Plate,0,1,,,,,,,RSSSF,rsssf:arg81:946,,
+1981-nacional-0144,1981 Nacional,Primeira fase,D,1,1981-10-11,,Instituto,San Lorenzo,0,1,,,awd,,,,RSSSF,rsssf:arg81:784,,placar em campo 0-0; awarded 0-1
+1981-nacional-0145,1981 Nacional,Primeira fase,D,1,1981-10-14,,Estudiantes,Boca Juniors,1,3,,,,,,,RSSSF,rsssf:arg81:789,,
+1981-nacional-0146,1981 Nacional,Primeira fase,D,1,1981-10-14,,San Lorenzo de Mar del Plata,Instituto,1,4,,,,Mar del Plata,,,RSSSF,rsssf:arg81:790,,
+1981-nacional-0147,1981 Nacional,Primeira fase,D,1,1981-10-14,,Unión,Atlético Tucumán,0,0,,,,,,,RSSSF,rsssf:arg81:791,,
+1981-nacional-0148,1981 Nacional,Primeira fase,D,1,1981-10-18,,Estudiantes,Instituto,2,0,,,,,,,RSSSF,rsssf:arg81:795,,
+1981-nacional-0149,1981 Nacional,Primeira fase,D,1,1981-10-18,,San Lorenzo de Mar del Plata,San Lorenzo,3,2,,,,Mar del Plata,,,RSSSF,rsssf:arg81:796,,
+1981-nacional-0150,1981 Nacional,Primeira fase,D,1,1981-10-18,,Unión,Boca Juniors,0,1,,,,,,,RSSSF,rsssf:arg81:797,,
+1981-nacional-0151,1981 Nacional,Primeira fase,D,1,1981-10-25,,Boca Juniors,Atlético Tucumán,2,1,,,,,,,RSSSF,rsssf:arg81:801,,
+1981-nacional-0152,1981 Nacional,Primeira fase,D,1,1981-10-25,,Instituto,Unión,1,1,,,,Córdoba,,,RSSSF,rsssf:arg81:802,,
+1981-nacional-0153,1981 Nacional,Primeira fase,D,1,1981-10-25,,San Lorenzo,Estudiantes,0,0,,,,Estádio do Ferro Carril Oeste,,,RSSSF,rsssf:arg81:803,,
+1981-nacional-0154,1981 Nacional,Primeira fase,D,1,1981-11-01,,Atlético Tucumán,Instituto,2,0,,,,,,,RSSSF,rsssf:arg81:807,,
+1981-nacional-0155,1981 Nacional,Primeira fase,D,1,1981-11-01,,Estudiantes,San Lorenzo de Mar del Plata,1,1,,,,,,,RSSSF,rsssf:arg81:808,,
+1981-nacional-0156,1981 Nacional,Primeira fase,D,1,1981-11-01,,Unión,San Lorenzo,0,0,,,,,,,RSSSF,rsssf:arg81:809,,
+1981-nacional-0157,1981 Nacional,Primeira fase,D,1,1981-11-08,,Instituto,Boca Juniors,1,4,,,,Córdoba,,,RSSSF,rsssf:arg81:813,,
+1981-nacional-0158,1981 Nacional,Primeira fase,D,1,1981-11-08,,San Lorenzo de Mar del Plata,Unión,1,1,,,,Mar del Plata,,,RSSSF,rsssf:arg81:814,,
+1981-nacional-0159,1981 Nacional,Primeira fase,D,1,1981-11-08,,San Lorenzo,Atlético Tucumán,3,1,,,,Estádio do Ferro Carril Oeste,,,RSSSF,rsssf:arg81:815,,
+1981-nacional-0160,1981 Nacional,Primeira fase,D,1,1981-11-15,,Atlético Tucumán,San Lorenzo de Mar del Plata,3,1,,,,,,,RSSSF,rsssf:arg81:819,,
+1981-nacional-0161,1981 Nacional,Primeira fase,D,1,1981-11-15,,Boca Juniors,San Lorenzo,3,0,,,,,,,RSSSF,rsssf:arg81:820,,
+1981-nacional-0162,1981 Nacional,Primeira fase,D,1,1981-11-15,,Unión,Estudiantes,0,1,,,,,,,RSSSF,rsssf:arg81:821,,
+1981-nacional-0163,1981 Nacional,Primeira fase,D,1,1981-11-22,,Estudiantes,Atlético Tucumán,2,1,,,,,,,RSSSF,rsssf:arg81:825,,
+1981-nacional-0164,1981 Nacional,Primeira fase,D,1,1981-11-22,,San Lorenzo de Mar del Plata,Boca Juniors,0,2,,,,Mar del Plata,,,RSSSF,rsssf:arg81:826,,
+1981-nacional-0165,1981 Nacional,Primeira fase,D,1,1981-11-22,,San Lorenzo,Instituto,1,1,,,,Estádio do Ferro Carril Oeste,,,RSSSF,rsssf:arg81:827,,
+1981-nacional-0166,1981 Nacional,Primeira fase,D,1,1981-11-29,,Atlético Tucumán,Unión,3,2,,,,,,,RSSSF,rsssf:arg81:831,,
+1981-nacional-0167,1981 Nacional,Primeira fase,D,1,1981-11-29,,Boca Juniors,Estudiantes,1,1,,,,,,,RSSSF,rsssf:arg81:832,,
+1981-nacional-0168,1981 Nacional,Primeira fase,D,1,1981-11-29,,Instituto,San Lorenzo de Mar del Plata,0,0,,,,Córdoba,,,RSSSF,rsssf:arg81:833,,
+1981-nacional-0169,1981 Nacional,Primeira fase,,1,1981-09-13,,Independiente,Racing Club,0,0,,,,,,,RSSSF,rsssf:arg81:839,,jogo interzonal
+1981-nacional-0170,1981 Nacional,Primeira fase,,1,1981-09-14,,Atlético Tucumán,San Martín de Tucumán,1,0,,,,,,,RSSSF,rsssf:arg81:841,,jogo interzonal
+1981-nacional-0171,1981 Nacional,Primeira fase,,1,1981-09-20,,Gimnasia de Jujuy,Gimnasia y Tiro,1,0,,,,La Tablada,,,RSSSF,rsssf:arg81:845,,jogo interzonal
+1981-nacional-0172,1981 Nacional,Primeira fase,,1,1981-09-20,,Loma Negra,San Lorenzo de Mar del Plata,1,0,,,,Racing (Olavarría),,,RSSSF,rsssf:arg81:846,,jogo interzonal
+1981-nacional-0173,1981 Nacional,Primeira fase,,1,1981-09-27,,Boca Juniors,River Plate,2,3,,,,,,,RSSSF,rsssf:arg81:850,,jogo interzonal
+1981-nacional-0174,1981 Nacional,Primeira fase,,1,1981-09-27,,Huracán de San Rafael,Gimnasia de Mendoza,1,1,,,,,,,RSSSF,rsssf:arg81:851,,jogo interzonal
+1981-nacional-0175,1981 Nacional,Primeira fase,,1,1981-09-30,,Rosario Central,Newell's Old Boys,3,1,,,,,,,RSSSF,rsssf:arg81:855,,jogo interzonal
+1981-nacional-0176,1981 Nacional,Primeira fase,,1,1981-09-30,,Sarmiento,Estudiantes,0,0,,,,,,,RSSSF,rsssf:arg81:856,,jogo interzonal
+1981-nacional-0177,1981 Nacional,Primeira fase,,1,1981-10-04,,Instituto,Talleres,1,0,,,,,,,RSSSF,rsssf:arg81:860,,jogo interzonal
+1981-nacional-0178,1981 Nacional,Primeira fase,,1,1981-10-04,,Platense,Argentinos Juniors,0,0,,,,,,,RSSSF,rsssf:arg81:861,,jogo interzonal
+1981-nacional-0179,1981 Nacional,Primeira fase,,1,1981-10-10,,Guaraní Antonio Franco,Unión,1,0,,,,,,,RSSSF,rsssf:arg81:865,,jogo interzonal
+1981-nacional-0180,1981 Nacional,Primeira fase,,1,1981-10-11,,Huracán,Vélez Sarsfield,0,1,,,,,,,RSSSF,rsssf:arg81:867,,jogo interzonal
+1981-nacional-0181,1981 Nacional,Primeira fase,,1,1981-10-14,,Racing de Córdoba,Belgrano,0,1,,,,Estádio do Instituto,,,RSSSF,rsssf:arg81:871,,jogo interzonal
+1981-nacional-0182,1981 Nacional,Primeira fase,,1,1981-10-14,,San Lorenzo,Ferro Carril Oeste,1,1,,,,Estádio do Ferro Carril Oeste,,,RSSSF,rsssf:arg81:872,,jogo interzonal
+1981-nacional-0183,1981 Nacional,Primeira fase,,1,1981-10-18,,Racing Club,Independiente,1,2,,,,Estádio do Boca Juniors,,,RSSSF,rsssf:arg81:876,,jogo interzonal
+1981-nacional-0184,1981 Nacional,Primeira fase,,1,1981-10-18,,San Martín de Tucumán,Atlético Tucumán,2,0,,,,,,,RSSSF,rsssf:arg81:877,,jogo interzonal
+1981-nacional-0185,1981 Nacional,Primeira fase,,1,1981-10-25,,Gimnasia y Tiro,Gimnasia de Jujuy,0,0,,,,,,,RSSSF,rsssf:arg81:881,,jogo interzonal
+1981-nacional-0186,1981 Nacional,Primeira fase,,1,1981-10-25,,San Lorenzo de Mar del Plata,Loma Negra,3,1,,,,Mar del Plata,,,RSSSF,rsssf:arg81:882,,jogo interzonal
+1981-nacional-0187,1981 Nacional,Primeira fase,,1,1981-11-01,,Gimnasia de Mendoza,Huracán de San Rafael,1,0,,,,Estádio do Independiente Rivadavia,,,RSSSF,rsssf:arg81:886,,jogo interzonal
+1981-nacional-0188,1981 Nacional,Primeira fase,,1,1981-11-01,,River Plate,Boca Juniors,2,2,,,,,,,RSSSF,rsssf:arg81:887,,jogo interzonal
+1981-nacional-0189,1981 Nacional,Primeira fase,,1,1981-11-08,,Estudiantes,Sarmiento,1,1,,,,,,,RSSSF,rsssf:arg81:891,,jogo interzonal
+1981-nacional-0190,1981 Nacional,Primeira fase,,1,1981-11-08,,Newell's Old Boys,Rosario Central,1,1,,,,,,,RSSSF,rsssf:arg81:892,,jogo interzonal
+1981-nacional-0191,1981 Nacional,Primeira fase,,1,1981-11-15,,Argentinos Juniors,Platense,1,0,,,,,,,RSSSF,rsssf:arg81:896,,jogo interzonal
+1981-nacional-0192,1981 Nacional,Primeira fase,,1,1981-11-15,,Talleres,Instituto,1,2,,,,Córdoba,,,RSSSF,rsssf:arg81:897,,jogo interzonal
+1981-nacional-0193,1981 Nacional,Primeira fase,,1,1981-11-22,,Unión,Guaraní Antonio Franco,2,0,,,,,,,RSSSF,rsssf:arg81:901,,jogo interzonal
+1981-nacional-0194,1981 Nacional,Primeira fase,,1,1981-11-22,,Vélez Sarsfield,Huracán,0,1,,,,,,,RSSSF,rsssf:arg81:902,,jogo interzonal
+1981-nacional-0195,1981 Nacional,Primeira fase,,1,1981-11-29,,Belgrano,Racing de Córdoba,2,3,,,,,,,RSSSF,rsssf:arg81:906,,jogo interzonal
+1981-nacional-0196,1981 Nacional,Primeira fase,,1,1981-11-29,,Ferro Carril Oeste,San Lorenzo,3,1,,,,,,,RSSSF,rsssf:arg81:908,,jogo interzonal
+1981-nacional-0197,1981 Nacional,Quartas de final,,2,1981-12-02,,Boca Juniors,Vélez Sarsfield,2,1,,,,,,,RSSSF,rsssf:arg81:914,,
+1981-nacional-0198,1981 Nacional,Quartas de final,,2,1981-12-02,,Ferro Carril Oeste,Gimnasia de Jujuy,1,0,,,,,,,RSSSF,rsssf:arg81:915,,
+1981-nacional-0199,1981 Nacional,Quartas de final,,2,1981-12-02,,Instituto,Independiente,1,2,,,,Córdoba,,,RSSSF,rsssf:arg81:916,,
+1981-nacional-0200,1981 Nacional,Quartas de final,,2,1981-12-02,,Rosario Central,River Plate,1,2,,,,,,,RSSSF,rsssf:arg81:917,,
+1981-nacional-0201,1981 Nacional,Quartas de final,,2,1981-12-06,,Gimnasia de Jujuy,Ferro Carril Oeste,0,1,,,,23 de Agosto,,,RSSSF,rsssf:arg81:921,,
+1981-nacional-0202,1981 Nacional,Quartas de final,,2,1981-12-06,,Independiente,Instituto,0,0,,,,,,,RSSSF,rsssf:arg81:922,,
+1981-nacional-0203,1981 Nacional,Quartas de final,,2,1981-12-06,,River Plate,Rosario Central,0,0,,,,,,,RSSSF,rsssf:arg81:923,,
+1981-nacional-0204,1981 Nacional,Quartas de final,,2,1981-12-06,,Vélez Sarsfield,Boca Juniors,3,1,,,,,,,RSSSF,rsssf:arg81:924,,
+1981-nacional-0205,1981 Nacional,Semifinal,,3,1981-12-09,,Independiente,River Plate,1,1,,,,,,,RSSSF,rsssf:arg81:930,,
+1981-nacional-0206,1981 Nacional,Semifinal,,3,1981-12-09,,Vélez Sarsfield,Ferro Carril Oeste,1,2,,,,,,,RSSSF,rsssf:arg81:931,,
+1981-nacional-0207,1981 Nacional,Semifinal,,3,1981-12-13,,Ferro Carril Oeste,Vélez Sarsfield,1,1,,,,,,,RSSSF,rsssf:arg81:935,,
+1981-nacional-0208,1981 Nacional,Semifinal,,3,1981-12-13,,River Plate,Independiente,0,0,,,,,,,RSSSF,rsssf:arg81:936,,
+1981-nacional-0209,1981 Nacional,Final,,4,1981-12-16,,River Plate,Ferro Carril Oeste,1,0,,,,,,,RSSSF,rsssf:arg81:942,,
+1981-nacional-0210,1981 Nacional,Final,,4,1981-12-20,,Ferro Carril Oeste,River Plate,0,1,,,,,,,RSSSF,rsssf:arg81:946,,
 1982-metropolitano-0001,1982 Metropolitano,Fase única,,1,1982-07-18,,River Plate,Argentinos Juniors,2,1,,,,,,,RSSSF,rsssf:arg82:748,,
 1982-metropolitano-0002,1982 Metropolitano,Fase única,,1,1982-07-18,,Racing Club,Newell's Old Boys,0,3,,,,Estádio do Boca Juniors,,,RSSSF,rsssf:arg82:749,,at Boca Juniors
 1982-metropolitano-0003,1982 Metropolitano,Fase única,,1,1982-07-18,,Quilmes,Nueva Chicago,2,1,,,,,,,RSSSF,rsssf:arg82:750,,
@@ -29360,7 +29367,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1988-89-0123,1988/89,Fase única,,13,1988-11-27,,Deportivo Armenio,Argentinos Juniors,1,4,,,,Estádio do Platense,,,RSSSF,rsssf:arg89:258,,at Platense
 1988-89-0124,1988/89,Fase única,,13,1988-11-27,,Racing Club,Deportivo Mandiyú,3,1,,,,,,,RSSSF,rsssf:arg89:259,,
 1988-89-0125,1988/89,Fase única,,13,1988-11-27,,Gimnasia La Plata,Talleres,0,0,4,3,,,,,RSSSF,rsssf:arg89:260,,
-1988-89-0126,1988/89,Fase única,,13,1988-11-27,,Newell's Old Boys,Rosario Central,0,0,,,,,,,RSSSF,rsssf:arg89:261,,Suspended in 22'; later both teams lost the points (0-1)
+1988-89-0126,1988/89,Fase única,,13,1988-11-27,,Newell's Old Boys,Rosario Central,,,,,awd,,,,RSSSF,rsssf:arg89:261,,"derrota dada aos dois clubes, sem vencedor; placar em campo 0-0; Suspended in 22'; later both teams lost the points (0-1)"
 1988-89-0127,1988/89,Fase única,,13,1988-11-27,,Instituto,Estudiantes,0,3,,,,,,,RSSSF,rsssf:arg89:262,,
 1988-89-0128,1988/89,Fase única,,13,1988-11-27,,Ferro Carril Oeste,Independiente,1,2,,,,,,,RSSSF,rsssf:arg89:263,,
 1988-89-0129,1988/89,Fase única,,13,1988-11-27,,Racing de Córdoba,Platense,3,0,,,,,,,RSSSF,rsssf:arg89:264,,
@@ -29990,7 +29997,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1989-90-0373,1989/90,Fase única,,38,1990-05-20,,Gimnasia La Plata,Platense,2,1,,,,,,,RSSSF,rsssf:arg90:632 ogol:1715219,,
 1989-90-0374,1989/90,Fase única,,38,1990-05-20,,Chaco For Ever,Argentinos Juniors,1,1,,,,,,,RSSSF,rsssf:arg90:633 ogol:1715216,,
 1989-90-0375,1989/90,Fase única,,38,1990-05-20,,Racing de Córdoba,Boca Juniors,1,0,,,,,,,RSSSF,rsssf:arg90:634 ogol:1715221,,
-1989-90-0376,1989/90,Fase única,,38,1990-05-20,,Rosario Central,Newell's Old Boys,1,0,,,,,,,RSSSF,rsssf:arg90:635 ogol:1715223,,"Suspended in 31'; not continued Later, both teams lost the points (0-1)"
+1989-90-0376,1989/90,Fase única,,38,1990-05-20,,Rosario Central,Newell's Old Boys,,,,,awd,,,,RSSSF,rsssf:arg90:635 ogol:1715223,,"derrota dada aos dois clubes, sem vencedor; placar em campo 1-0; Suspended in 31'; not continued Later, both teams lost the points (0-1)"
 1989-90-0377,1989/90,Fase única,,38,1990-05-20,,River Plate,Unión,2,2,,,,,,,RSSSF,rsssf:arg90:637 ogol:1715222,,
 1989-90-0378,1989/90,Fase única,,38,1990-05-20,,Deportivo Español,Deportivo Mandiyú,0,0,,,,,,,RSSSF,rsssf:arg90:638 ogol:1715217,,
 1989-90-0379,1989/90,Fase única,,38,1990-05-20,,Vélez Sarsfield,Estudiantes,2,0,,,,,,,RSSSF,rsssf:arg90:639 ogol:1715225,,
@@ -30167,7 +30174,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1990-91-0169,1990/91,Apertura,,17,1990-12-07,,Newell's Old Boys,Boca Juniors,1,0,,,,,,,RSSSF,rsssf:arg91:441 ogol:2844367,,
 1990-91-0170,1990/91,Apertura,,17,1990-12-09,,Huracán,Lanús,0,0,,,,,,,RSSSF,rsssf:arg91:444 ogol:2844372,,
 1990-91-0171,1990/91,Apertura,,18,1990-12-14,,Newell's Old Boys,Estudiantes,2,0,,,,,,,RSSSF,rsssf:arg91:449 ogol:2844379,,
-1990-91-0172,1990/91,Apertura,,18,1990-12-14,,Boca Juniors,San Lorenzo,0,1,,,,,,,RSSSF,rsssf:arg91:451 ogol:2844373,,Suspended in 45'; both teams lost the match
+1990-91-0172,1990/91,Apertura,,18,1990-12-14,,Boca Juniors,San Lorenzo,,,,,awd,,,,RSSSF,rsssf:arg91:451 ogol:2844373,Ferreyra,"derrota dada aos dois clubes, sem vencedor; placar em campo 0-1; Suspended in 45'; both teams lost the match"
 1990-91-0173,1990/91,Apertura,,18,1990-12-14,,Deportivo Mandiyú,Platense,1,2,,,,Estádio do Huracán de Corrientes,,,RSSSF,rsssf:arg91:453 ogol:2844375,,at Huracán Corrientes
 1990-91-0174,1990/91,Apertura,,18,1990-12-14,,Racing Club,Argentinos Juniors,2,2,,,,,,,RSSSF,rsssf:arg91:455 ogol:2844380,,
 1990-91-0175,1990/91,Apertura,,18,1990-12-14,,Talleres,Huracán,1,2,,,,,,,RSSSF,rsssf:arg91:457 ogol:2844381,,
@@ -32841,7 +32848,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-98-apertura-0180,1997/98 Apertura,Fase única,,18,1997-12-15,,Racing Club,Platense,2,1,,,,Estádio do Lanús,,,RSSSF,rsssf:arg98:317 ogol:728743,,at Lanús
 1997-98-apertura-0181,1997/98 Apertura,Fase única,,19,1997-12-19,,Vélez Sarsfield,Gimnasia La Plata,4,1,,,,,,,RSSSF,rsssf:arg98:321 ogol:728750,,
 1997-98-apertura-0182,1997/98 Apertura,Fase única,,19,1997-12-20,,Newell's Old Boys,Racing Club,1,1,,,,,,,RSSSF,rsssf:arg98:323 ogol:728751,,
-1997-98-apertura-0183,1997/98 Apertura,Fase única,,19,1997-12-21,,San Lorenzo,Huracán,0,0,,,awd,,,,RSSSF,rsssf:arg98:325 ogol:728744,,Suspended in 22' due to crowd trouble; awarded 0-0 loss against both
+1997-98-apertura-0183,1997/98 Apertura,Fase única,,19,1997-12-21,,San Lorenzo,Huracán,,,,,awd,,,,RSSSF,rsssf:arg98:325 ogol:728744,,"derrota dada aos dois clubes, sem vencedor; placar em campo 0-0; Suspended in 22' due to crowd trouble; awarded 0-0 loss against both"
 1997-98-apertura-0184,1997/98 Apertura,Fase única,,19,1997-12-21,,Argentinos Juniors,River Plate,1,1,,,,Estádio do Vélez Sarsfield,,,RSSSF,rsssf:arg98:326 ogol:728745,,at Vélez Sarsfield
 1997-98-apertura-0185,1997/98 Apertura,Fase única,,19,1997-12-21,,Boca Juniors,Unión,4,0,,,,,,,RSSSF,rsssf:arg98:327 ogol:728746,,
 1997-98-apertura-0186,1997/98 Apertura,Fase única,,19,1997-12-21,,Independiente,Ferro Carril Oeste,2,0,,,,,,,RSSSF,rsssf:arg98:328 ogol:728747,,
@@ -39613,8 +39620,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2015-0266,2015,Fase única,,18,2015-07-26,18:15,Huracán,Estudiantes,1,0,,,,Tomás Adolfo Ducó,Buenos Aires,,RSSSF,rsssf:arg2015a:452 ogol:4265327 espn:412833,,(Tomás Adolfo Ducó)
 2015-0267,2015,Fase única,,18,2015-07-26,19:45,Lanús,Defensa y Justicia,0,1,,,,Ciudad de Lanús,Buenos Aires,,RSSSF,rsssf:arg2015a:453 ogol:4265325 espn:412832,,
 2015-0268,2015,Fase única,,18,2015-07-26,17:20,Quilmes,Racing Club,2,1,,,,Estadio Centenario Ciudad de Quilmes,"Quilmes, Buenos Aires",,RSSSF,rsssf:arg2015a:454 ogol:4265318 espn:412835,,(Centenario Dr. José Luis Meiszner)
-2015-0269,2015,Fase única,,18,2015-07-27,18:00,Arsenal de Sarandí,Argentinos Juniors,3,2,,,,Julio Humberto Grondona,Buenos Aires,,RSSSF,rsssf:arg2015a:456 espn:412826,,"(Julio Humberto Grondona); jogo adiado: data da ESPN (a página da RSSSF o põe na rodada original, 2015-06-27)"
-2015-0270,2015,Fase única,,18,2015-07-27,15:00,Nueva Chicago,San Martín de San Juan,0,0,,,,República de Mataderos,Buenos Aires,,RSSSF,rsssf:arg2015a:457 espn:412838,,"(República de Mataderos); jogo adiado: data da ESPN (a página da RSSSF o põe na rodada original, 2015-06-27)"
+2015-0269,2015,Fase única,,18,2015-07-27,18:00,Arsenal de Sarandí,Argentinos Juniors,3,2,,,,Julio Humberto Grondona,Buenos Aires,,RSSSF,rsssf:arg2015a:456 espn:412826,,"(Julio Humberto Grondona); jogo adiado: data da ESPN (a página da RSSSF o põe na rodada original, 2016-06-27)"
+2015-0270,2015,Fase única,,18,2015-07-27,15:00,Nueva Chicago,San Martín de San Juan,0,0,,,,República de Mataderos,Buenos Aires,,RSSSF,rsssf:arg2015a:457 espn:412838,,"(República de Mataderos); jogo adiado: data da ESPN (a página da RSSSF o põe na rodada original, 2016-06-27)"
 2015-0271,2015,Fase única,,19,2015-07-31,18:00,Atlético Rafaela,Aldosivi,2,1,,,,Nuevo Monumental,Rafaela,,RSSSF,rsssf:arg2015a:461 ogol:4265333 espn:412811,,(Nuevo Monumental)
 2015-0272,2015,Fase única,,19,2015-07-31,21:10,Temperley,Vélez Sarsfield,2,1,,,,Alfredo Beranger,"Temperley, Pcia. de Buenos Aires",,RSSSF,rsssf:arg2015a:462 ogol:4265334 espn:412825,,(Alfredo Martín Beranger)
 2015-0273,2015,Fase única,,19,2015-08-01,15:30,Argentinos Juniors,Godoy Cruz,0,0,,,,Diego Armando Maradona,Buenos Aires,,RSSSF,rsssf:arg2015a:464 ogol:4265341 espn:412816,,(Diego Armando Maradona)

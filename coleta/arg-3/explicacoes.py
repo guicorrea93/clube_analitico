@@ -136,3 +136,19 @@ EXPLICACOES: dict[str, list[str]] = {
                 "edição 2020. Antes, numa edição de 2019 a 2021, o leitor punha o Clausura (jan-mar/2020) em 2021 e o "
                 "Transición de dezembro de 2020 em 2019."],
 }
+
+
+# revisão de 23/12/2026, item 7: linhas com placar (ou de tabela) que o leitor comum não lê e ficam fora, com o
+# motivo (rsssf_sul.conferir_nao_lidas: o importador para em qualquer outra). Os motivos "FALTA NA COLETA" são
+# jogos da página que ainda não entram: pendência para a próxima rodada
+LINHAS_NAO_LIDAS: dict[str, str] = {
+    "19.Deportivo Español           21  5  5 10 24-32 20":
+        "arg3-04:34: V+E+D (5+5+10 = 20) diferente de J (21) na própria página (erro de digitação da RSSSF, "
+        "sem como saber qual número está errado): a linha fica fora da tabela",
+    "1.Sportivo Italiano                   40  19 19  4  48-30  74  Promoted":
+        "arg3-09:16: V+E+D (19+19+4 = 42) diferente de J (40) na própria página (erro de digitação da RSSSF, "
+        "sem como saber qual número está errado): a linha fica fora da tabela",
+    "3. Nueva Chicago                    30  16  16   4  40  25  36  [Qualified Torneo Zonal Noroeste]":
+        "arg3-88:34: V+E+D (16+16+4 = 36) diferente de J (30) na própria página (erro de digitação da RSSSF, "
+        "sem como saber qual número está errado): a linha fica fora da tabela",
+}

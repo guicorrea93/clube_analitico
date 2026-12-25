@@ -84,21 +84,21 @@ Gerado por `python coleta/per-1/importar.py`. Pacote em `data/coleta/per-1/pacot
 | 1978 | 16 | 364 (364) | 980 | 0 | 2 / 2 | Alianza Lima | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1979 | 16 | 0 (0) | 0 | 0 | 0 / 0 | Sporting Cristal | RSSSF (peruhist:1404+peruhist:1415+peruhist:1385) |
 | 1980 | 17 | 266 (266) | 661 | 655 | 3 / 0 | Sporting Cristal | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1981 | 16 | 307 (307) | 721 | 710 | 5 / 0 | Melgar | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1981 | 16 | 307 (307) | 718 | 707 | 4 / 1 | Melgar | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1982 | 16 | 215 (215) | 445 | 0 | 4 / 3 | Universitario | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1983 | 17 | 287 (287) | 657 | 0 | 2 / 0 | Sporting Cristal | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1984 | 15 | 186 (186) | 413 | 0 | 1 / 5 | Sport Boys | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1984 | 14 | 185 (185) | 410 | 0 | 1 / 5 | Sport Boys | RSSSF (peru84) |
 | 1985 | 30 | 528 (528) | 1199 | 0 | 2 / 4 | Universitario | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1986 | 18 | 106 (106) | 260 | 0 | 1 / 6 | Deportivo San Agustín | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1986 | 18 | 115 (115) | 272 | 0 | 1 / 6 | Deportivo San Agustín | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1987 | 30 | 542 (542) | 1300 | 0 | 4 / 3 | Universitario | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1988 | 37 | 421 (421) | 977 | 0 | 7 / 2 | Sporting Cristal | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1989 | 14 | 148 (148) | 328 | 0 | 3 / 5 | Unión Huaral | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1988 | 37 | 423 (423) | 981 | 0 | 7 / 2 | Sporting Cristal | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1989 | 14 | 160 (160) | 338 | 0 | 3 / 3 | Unión Huaral | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1990 | 13 | 70 (70) | 185 | 0 | 2 / 2 | Universitario | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1991 | 15 | 28 (28) | 75 | 0 | 0 / 3 | Sporting Cristal | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1991 | 15 | 30 (30) | 83 | 0 | 0 / 4 | Sporting Cristal | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1992 | 16 | 240 (240) | 641 | 0 | 0 / 1 | Universitario | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1993 | 16 | 240 (240) | 684 | 0 | 0 / 1 | Universitario | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1994 | 16 | 297 (297) | 836 | 0 | 2 / 1 | Sporting Cristal | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1995 | 16 | 296 (296) | 766 | 80 | 2 / 0 | Sporting Cristal | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1995 | 16 | 296 (296) | 766 | 80 | 1 / 1 | Sporting Cristal | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1996 | 16 | 240 (240) | 636 | 0 | 0 / 1 | Sporting Cristal | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1997 | 14 | 182 (182) | 502 | 0 | 3 / 0 | Alianza Lima | RSSSF (peru97) |
 | 1998 | 12 | 267 (267) | 684 | 664 | 4 / 0 | Universitario | RSSSF (peru98:718+peru98:722) |
@@ -517,6 +517,11 @@ Gerado por `python coleta/per-1/importar.py`. Pacote em `data/coleta/per-1/pacot
 ### 1981
 
 - placar da RSSSF x Wikipédia em espanhol (PE-017): Torino 0-2 Melgar (es 1-2): fica a RSSSF, com a qual as tabelas publicadas fecham
+- tabela publicada x jogos — peru81:372: Alfonso Ugarte tabela [30, 14, 9, 7, 43, 32] jogos [30, 14, 8, 8, 43, 32] — a outra tabela publicada (peru81) fecha com os jogos: o erro é desta tabela
+- tabela publicada x jogos — peru81:372: Sporting Cristal tabela [30, 7, 12, 11, 30, 38] jogos [30, 8, 12, 10, 30, 38] — a diferença vem de Alfonso Ugarte x Sporting Cristal (1981-12-06), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — peru81:372: Atlético Torino tabela [30, 10, 4, 16, 34, 45] jogos [30, 10, 3, 17, 34, 45] — a outra tabela publicada (peru81) fecha com os jogos: o erro é desta tabela
+- W.O./pontos para o visitante — Alfonso Ugarte 1-0 Sporting Cristal (1981-12-06): Awarded, the points were awarded to Sporting Cristal
+- W.O./pontos para o mandante — Alfonso Ugarte 1-1 Atlético Torino (1981-12-27): Awarded, the points were awarded to Alfonso Ugarte
 - decidido fora de campo — Coronel Bolognesi Deportivo Junín (1982-01-31): Awarded 2-0, did not played
 
 ### 1982
@@ -641,9 +646,9 @@ Gerado por `python coleta/per-1/importar.py`. Pacote em `data/coleta/per-1/pacot
 ### 1988
 
 - tabela publicada x jogos — peru88:673: Alianza Lima tabela [3, 3, 0, 0, 6, 0] jogos [0, 0, 0, 0, 0, 0] — a outra tabela publicada (peru88) fecha com os jogos: o erro é desta tabela
-- tabela publicada x jogos — peru88:673: Deportivo Cañaña tabela [3, 2, 0, 1, 3, 3] jogos [0, 0, 0, 0, 0, 0] — a outra tabela publicada (peru88) fecha com os jogos: o erro é desta tabela
-- tabela publicada x jogos — peru88:673: Alfonso Ugarte tabela [3, 1, 0, 2, 1, 3] jogos [0, 0, 0, 0, 0, 0] — a outra tabela publicada (peru88) fecha com os jogos: o erro é desta tabela
-- tabela publicada x jogos — peru88:673: Defensor ANDA tabela [3, 0, 0, 3, 1, 5] jogos [0, 0, 0, 0, 0, 0] — a outra tabela publicada (peru88) fecha com os jogos: o erro é desta tabela
+- tabela publicada x jogos — peru88:673: Deportivo Cañaña tabela [3, 2, 0, 1, 3, 3] jogos [2, 2, 0, 0, 3, 1] — a outra tabela publicada (peru88) fecha com os jogos: o erro é desta tabela
+- tabela publicada x jogos — peru88:673: Alfonso Ugarte tabela [3, 1, 0, 2, 1, 3] jogos [1, 0, 0, 1, 0, 1] — a outra tabela publicada (peru88) fecha com os jogos: o erro é desta tabela
+- tabela publicada x jogos — peru88:673: Defensor ANDA tabela [3, 0, 0, 3, 1, 5] jogos [1, 0, 0, 1, 1, 2] — a outra tabela publicada (peru88) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — peru88:699: Deportivo San Agustín tabela [22, 5, 8, 9, 19, 33] jogos [22, 5, 8, 9, 19, 34] — a outra tabela publicada (peru88) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — peru88:699: Deportivo Municipal tabela [22, 5, 7, 10, 25, 33] jogos [22, 5, 7, 10, 26, 33] — a outra tabela publicada (peru88) fecha com os jogos: o erro é desta tabela
 - corrigido — Deportivo Tintaya x None (1988-10-16): linha da tabela de confrontos do Descentralizado "B" (não é jogo)
@@ -652,6 +657,7 @@ Gerado por `python coleta/per-1/importar.py`. Pacote em `data/coleta/per-1/pacot
 - corrigido — Alfonso Ugarte x Defensor ANDA (None): grupo final do Descentralizado "B" (o vencedor, o Alianza Lima, ia para o grupo final): sem data, como o resto do "B"
 - corrigido — Alianza Lima x Alfonso Ugarte (None): grupo final do Descentralizado "B" (o vencedor, o Alianza Lima, ia para o grupo final): sem data, como o resto do "B"
 - corrigido — Alianza Lima x Defensor ANDA (None): grupo final do Descentralizado "B" (o vencedor, o Alianza Lima, ia para o grupo final): sem data, como o resto do "B"
+- linha lida como jogo e descartada (clube não reconhecido): peru88:665 «2. Guardia Republicana Lima x 5 4 1 Rel»
 
 ### 1989
 
@@ -660,11 +666,12 @@ Gerado por `python coleta/per-1/importar.py`. Pacote em `data/coleta/per-1/pacot
 - tabela publicada x jogos — peru89:19: Unión Huaral tabela [10, 4, 5, 1, 14, 10] jogos [2, 0, 1, 1, 0, 2] — a outra tabela publicada (peru89) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — peru89:19: Defensor Lima tabela [10, 3, 5, 2, 17, 12] jogos [0, 0, 0, 0, 0, 0] — faltam 10 jogo(s) do clube na página
 - tabela publicada x jogos — peru89:19: Universitario tabela [10, 3, 5, 2, 13, 11] jogos [0, 0, 0, 0, 0, 0] — faltam 10 jogo(s) do clube na página
-- tabela publicada x jogos — peru89:25: Internazionale de San Borja tabela [10, 4, 2, 4, 17, 17] jogos [0, 0, 0, 0, 0, 0] — faltam 10 jogo(s) do clube na página
-- tabela publicada x jogos — peru89:25: Deportivo San Agustín tabela [10, 3, 3, 4, 10, 15] jogos [0, 0, 0, 0, 0, 0] — faltam 10 jogo(s) do clube na página
-- tabela publicada x jogos — peru89:25: AELU tabela [10, 2, 2, 6, 10, 21] jogos [0, 0, 0, 0, 0, 0] — faltam 10 jogo(s) do clube na página
-- tabela publicada x jogos — peru89:25: Octavio Espinosa tabela [10, 1, 4, 5, 7, 19] jogos [0, 0, 0, 0, 0, 0] — faltam 10 jogo(s) do clube na página
-- tabela publicada x jogos — peru89:25: Deportivo Municipal tabela [10, 1, 3, 6, 10, 20] jogos [0, 0, 0, 0, 0, 0] — faltam 10 jogo(s) do clube na página
+- tabela publicada x jogos — peru89:19: Meteor Sport Club tabela [10, 4, 3, 3, 10, 10] jogos [0, 0, 0, 0, 0, 0] — faltam 10 jogo(s) do clube na página
+- tabela publicada x jogos — peru89:19: Internazionale de San Borja tabela [10, 4, 2, 4, 17, 17] jogos [0, 0, 0, 0, 0, 0] — faltam 10 jogo(s) do clube na página
+- tabela publicada x jogos — peru89:19: Deportivo San Agustín tabela [10, 3, 3, 4, 10, 15] jogos [0, 0, 0, 0, 0, 0] — faltam 10 jogo(s) do clube na página
+- tabela publicada x jogos — peru89:19: AELU tabela [10, 2, 2, 6, 10, 21] jogos [0, 0, 0, 0, 0, 0] — faltam 10 jogo(s) do clube na página
+- tabela publicada x jogos — peru89:19: Octavio Espinosa tabela [10, 1, 4, 5, 7, 19] jogos [0, 0, 0, 0, 0, 0] — faltam 10 jogo(s) do clube na página
+- tabela publicada x jogos — peru89:19: Deportivo Municipal tabela [10, 1, 3, 6, 10, 20] jogos [0, 0, 0, 0, 0, 0] — faltam 10 jogo(s) do clube na página
 - tabela publicada x jogos — peru89:275: FBC Aurora tabela [6, 2, 4, 0, 0, 5] jogos [0, 0, 0, 0, 0, 0] — a outra tabela publicada (peru89) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — peru89:410: Universitario tabela [10, 7, 2, 1, 24, 10] jogos [0, 0, 0, 0, 0, 0] — faltam 10 jogo(s) do clube na página
 - tabela publicada x jogos — peru89:410: Sporting Cristal tabela [10, 7, 2, 1, 14, 3] jogos [0, 0, 0, 0, 0, 0] — a outra tabela publicada (peru89) fecha com os jogos: o erro é desta tabela
@@ -673,9 +680,10 @@ Gerado por `python coleta/per-1/importar.py`. Pacote em `data/coleta/per-1/pacot
 - tabela publicada x jogos — peru89:410: AELU tabela [10, 5, 1, 4, 14, 14] jogos [0, 0, 0, 0, 0, 0] — faltam 10 jogo(s) do clube na página
 - tabela publicada x jogos — peru89:410: Defensor Lima tabela [10, 3, 3, 4, 14, 14] jogos [0, 0, 0, 0, 0, 0] — faltam 10 jogo(s) do clube na página
 - tabela publicada x jogos — peru89:410: Internazionale de San Borja tabela [10, 2, 4, 4, 8, 14] jogos [0, 0, 0, 0, 0, 0] — faltam 10 jogo(s) do clube na página
-- tabela publicada x jogos — peru89:418: Octavio Espinosa tabela [10, 1, 5, 4, 10, 18] jogos [0, 0, 0, 0, 0, 0] — faltam 10 jogo(s) do clube na página
-- tabela publicada x jogos — peru89:418: Deportivo Municipal tabela [10, 2, 2, 6, 12, 18] jogos [0, 0, 0, 0, 0, 0] — faltam 10 jogo(s) do clube na página
-- tabela publicada x jogos — peru89:418: Deportivo San Agustín tabela [10, 1, 4, 5, 6, 18] jogos [0, 0, 0, 0, 0, 0] — faltam 10 jogo(s) do clube na página
+- tabela publicada x jogos — peru89:410: Meteor Sport Club tabela [10, 2, 3, 5, 6, 10] jogos [0, 0, 0, 0, 0, 0] — faltam 10 jogo(s) do clube na página
+- tabela publicada x jogos — peru89:410: Octavio Espinosa tabela [10, 1, 5, 4, 10, 18] jogos [0, 0, 0, 0, 0, 0] — faltam 10 jogo(s) do clube na página
+- tabela publicada x jogos — peru89:410: Deportivo Municipal tabela [10, 2, 2, 6, 12, 18] jogos [0, 0, 0, 0, 0, 0] — faltam 10 jogo(s) do clube na página
+- tabela publicada x jogos — peru89:410: Deportivo San Agustín tabela [10, 1, 4, 5, 6, 18] jogos [0, 0, 0, 0, 0, 0] — faltam 10 jogo(s) do clube na página
 - decidido fora de campo — Alfonso Ugarte Deportivo Tintaya (1989-03-23): awarded 2-0
 - decidido fora de campo — Diablos Rojos 0-0 Cienciano (1989-04-05): awarded 2-0
 - decidido fora de campo — Deportivo Tintaya Alfonso Ugarte (1989-04-16): awarded 2-0
@@ -695,10 +703,23 @@ Gerado por `python coleta/per-1/importar.py`. Pacote em `data/coleta/per-1/pacot
 - tabela publicada x jogos — peru90:20: Octavio Espinosa tabela [11, 1, 4, 6, 11, 22] jogos [0, 0, 0, 0, 0, 0] — faltam 11 jogo(s) do clube na página
 - tabela publicada x jogos — peru90:20: Meteor Sport Club tabela [11, 1, 3, 7, 7, 14] jogos [0, 0, 0, 0, 0, 0] — faltam 11 jogo(s) do clube na página
 - tabela publicada x jogos — peru90:39: Deportivo Los Ángeles tabela [14, 4, 2, 8, 14, 23] jogos [0, 0, 0, 0, 0, 0] — faltam 14 jogo(s) do clube na página
+- linha lida como jogo e descartada (clube não reconhecido): peru90:226 «- Sport Boys x / 0-1 Sport Boys»
 - decidido fora de campo — Diablos Rojos Atlético Huracán (1990-07-29): awarded 2-0
 
 ### 1991
 
+- tabela publicada x jogos — peru91:19: Sporting Cristal tabela [11, 7, 3, 1, 23, 11] jogos [3, 2, 1, 0, 2, 0] — faltam 8 jogo(s) do clube na página
+- tabela publicada x jogos — peru91:19: Sport Boys tabela [11, 6, 4, 1, 17, 10] jogos [3, 0, 2, 1, 1, 2] — faltam 8 jogo(s) do clube na página
+- tabela publicada x jogos — peru91:19: Alianza Lima tabela [11, 6, 3, 2, 19, 10] jogos [0, 0, 0, 0, 0, 0] — faltam 11 jogo(s) do clube na página
+- tabela publicada x jogos — peru91:19: Universitario tabela [11, 4, 5, 2, 15, 10] jogos [2, 0, 1, 1, 1, 2] — faltam 9 jogo(s) do clube na página
+- tabela publicada x jogos — peru91:19: Defensor Lima tabela [11, 5, 3, 3, 18, 14] jogos [0, 0, 0, 0, 0, 0] — faltam 11 jogo(s) do clube na página
+- tabela publicada x jogos — peru91:19: Deportivo Municipal tabela [11, 4, 3, 4, 13, 12] jogos [0, 0, 0, 0, 0, 0] — faltam 11 jogo(s) do clube na página
+- tabela publicada x jogos — peru91:19: Deportivo San Agustín tabela [11, 4, 3, 4, 11, 14] jogos [0, 0, 0, 0, 0, 0] — faltam 11 jogo(s) do clube na página
+- tabela publicada x jogos — peru91:19: Unión Huaral tabela [11, 4, 2, 5, 13, 16] jogos [0, 0, 0, 0, 0, 0] — faltam 11 jogo(s) do clube na página
+- tabela publicada x jogos — peru91:19: Hijos de Yurimaguas tabela [11, 3, 3, 5, 14, 22] jogos [0, 0, 0, 0, 0, 0] — faltam 11 jogo(s) do clube na página
+- tabela publicada x jogos — peru91:19: Internazionale de San Borja tabela [11, 2, 5, 4, 8, 17] jogos [0, 0, 0, 0, 0, 0] — faltam 11 jogo(s) do clube na página
+- tabela publicada x jogos — peru91:19: AELU tabela [11, 1, 5, 5, 7, 21] jogos [0, 0, 0, 0, 0, 0] — faltam 11 jogo(s) do clube na página
+- tabela publicada x jogos — peru91:19: Octavio Espinosa tabela [11, 1, 3, 7, 5, 29] jogos [0, 0, 0, 0, 0, 0] — faltam 11 jogo(s) do clube na página
 - tabela publicada x jogos — peru91:90: Sport Boys tabela [3, 1, 2, 0, 4, 1] jogos [4, 1, 2, 1, 4, 2] — sobram 1 jogo(s) do clube na página
 - tabela publicada x jogos — peru91:90: Sporting Cristal tabela [3, 1, 2, 0, 2, 1] jogos [4, 2, 2, 0, 3, 1] — sobram 1 jogo(s) do clube na página
 - tabela publicada x jogos — peru91:164: León de Huánuco tabela [10, 7, 2, 1, 33, 10] jogos [0, 0, 0, 0, 0, 0] — faltam 10 jogo(s) do clube na página
@@ -707,8 +728,9 @@ Gerado por `python coleta/per-1/importar.py`. Pacote em `data/coleta/per-1/pacot
 - tabela publicada x jogos — peru91:164: Unión Huayllaspanca tabela [10, 6, 0, 4, 35, 18] jogos [0, 0, 0, 0, 0, 0] — faltam 10 jogo(s) do clube na página
 - tabela publicada x jogos — peru91:164: Alianza Huánuco tabela [10, 1, 1, 8, 16, 36] jogos [0, 0, 0, 0, 0, 0] — faltam 10 jogo(s) do clube na página
 - tabela publicada x jogos — peru91:164: Mina San Vicente tabela [10, 1, 0, 9, 10, 50] jogos [0, 0, 0, 0, 0, 0] — faltam 10 jogo(s) do clube na página
-- tabela publicada x jogos — peru91:201: Sporting Cristal tabela [3, 2, 0, 1, 5, 3] jogos [3, 2, 0, 1, 4, 3] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — peru91:201: Sport Boys tabela [3, 1, 1, 1, 3, 3] jogos [3, 1, 1, 1, 4, 3] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- tabela publicada x jogos — peru91:201: Sporting Cristal tabela [3, 2, 0, 1, 5, 3] jogos [4, 2, 1, 1, 5, 4] — sobram 1 jogo(s) do clube na página
+- tabela publicada x jogos — peru91:201: Universitario tabela [3, 1, 2, 0, 4, 3] jogos [5, 1, 4, 0, 8, 7] — sobram 2 jogo(s) do clube na página
+- tabela publicada x jogos — peru91:201: Sport Boys tabela [3, 1, 1, 1, 3, 3] jogos [4, 1, 2, 1, 7, 6] — sobram 1 jogo(s) do clube na página
 - corrigido — Universitario x None (None): confronto de ida e volta numa linha só: entra como dois jogos (EXTRAS)
 - corrigido — Alianza Lima x None (None): confronto de ida e volta numa linha só: entra como dois jogos (EXTRAS)
 - corrigido — Alianza Atlético x None (1991-11-24): confronto de ida e volta numa linha só: entra como dois jogos (EXTRAS)
@@ -748,6 +770,8 @@ Gerado por `python coleta/per-1/importar.py`. Pacote em `data/coleta/per-1/pacot
 ### 1995
 
 - placar da RSSSF x Wikipédia em espanhol (PE-017): San Agustín 1-1 Alianza Lima, fase final (es 1-2): fica a RSSSF, com a qual as tabelas publicadas fecham
+- tabela publicada x jogos — peru95:416: Alianza Lima tabela [44, 26, 6, 12, 70, 32] jogos [44, 26, 7, 11, 70, 32] — a outra tabela publicada (peru95) fecha com os jogos: o erro é desta tabela
+- tabela publicada x jogos — peru95:416: Universitario tabela [44, 25, 9, 10, 70, 37] jogos [44, 25, 10, 9, 70, 37] — a outra tabela publicada (peru95) fecha com os jogos: o erro é desta tabela
 
 ### 1996
 

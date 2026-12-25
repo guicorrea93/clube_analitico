@@ -44,10 +44,10 @@ Gerado por `python coleta/ecu-3/importar.py`. Pacote em `data/coleta/ecu-3/pacot
 | 2001 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Manta FC | - |
 | 2002 | 6 | 12 (12) | 37 | 0 | 1 / 0 | Deportivo Quevedo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2003 | 30 | 31 (31) | 106 | 0 | 1 / 0 | LDU de Loja | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2004 | 30 | 38 (38) | 94 | 0 | 2 / 0 | Tungurahua SC | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2005 | 30 | 119 (119) | 393 | 0 | 2 / 0 | Deportivo Azogues | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2004 | 30 | 41 (41) | 94 | 0 | 2 / 0 | Tungurahua SC | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2005 | 30 | 120 (120) | 394 | 0 | 2 / 0 | Deportivo Azogues | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2006 | 31 | 120 (120) | 332 | 0 | 1 / 1 | Brasilia (Equador) | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2007 | 34 | 134 (134) | 417 | 0 | 0 / 0 | Independiente del Valle | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2007 | 34 | 134 (134) | 417 | 0 | 1 / 0 | Independiente del Valle | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2008 | 8 | 20 (20) | 54 | 0 | 1 / 0 | Rocafuerte FC | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2009 | 36 | 210 (210) | 653 | 0 | 1 / 0 | UT Cotopaxi | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2010 | 36 | 209 (209) | 688 | 0 | 1 / 0 | Valle del Chota | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
@@ -179,11 +179,15 @@ Gerado por `python coleta/ecu-3/importar.py`. Pacote em `data/coleta/ecu-3/pacot
 
 - Os Zonales só têm alguns resultados (só o grupo 4E completo, com tabela); os playoffs de zona vêm sem placar ("Atl. Universitario lt Tungurahua SC"): ficam de fora.
 - sem os campeonatos provinciais de Guayas e Pichincha que a página traz antes dos Zonales
+- W.O./pontos para o visitante — Atlético Universitario (Riobamba) Tungurahua SC (2004-09-25)
+- W.O./pontos para o visitante — Municipal Cañar Huaquillas (2004-09-25)
 - não jogado — Segundo Hoyos Jácome Atlético Daule (2004-11-06)
+- W.O./pontos para o visitante — Panamá Esmeraldas Petrolero (2004-09-25)
 - não jogado — Imbabura Tungurahua SC (2004-12-22)
 
 ### 2005
 
+- punição sem conferir com a linha: América de Quito -3 (RSSSF ecua05, linha 1485: 4V 1E 13 pts, marca «[-3]»): fora do ajuste
 - não jogado — Flamengo de Latacunga Imbabura (s/d)
 - não jogado — Huracán de Esmeraldas LDU de Quevedo (2005-10-30)
 
@@ -193,6 +197,9 @@ Gerado por `python coleta/ecu-3/importar.py`. Pacote em `data/coleta/ecu-3/pacot
 - tabela publicada x jogos — ecua06:1315: Sociedad Deportivo Santo Domingo tabela [10, 4, 3, 3, 12, 9] jogos [10, 4, 3, 3, 12, 10] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — ecua06:1315: UT Equinoccial tabela [9, 2, 2, 5, 5, 8] jogos [9, 3, 1, 5, 7, 8] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — ecua06:1315: Deportivo Otavalo tabela [9, 3, 5, 1, 11, 10] jogos [9, 3, 4, 2, 11, 11] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- punição: Saragoza -3 (RSSSF ecua06, linha 1483): os pontos da página são -3 (o sinal de menos se perdeu na leitura)
+- punição: 5 de Agosto (Equador) -6 (RSSSF ecua06, linha 1536): os pontos da página são -4 (o sinal de menos se perdeu na leitura)
+- rebaixados: Segundo Hoyos Jácome (fontes: RSSSF)
 - não jogado — UT Equinoccial Deportivo Otavalo (2006-10-29)
 - não jogado — Atlético Universitario (Riobamba) Deportivo Cevallos (2006-10-28)
 - não jogado — Huaquillas Deportivo Biblián (2006-10-28)
@@ -232,7 +239,7 @@ Gerado por `python coleta/ecu-3/importar.py`. Pacote em `data/coleta/ecu-3/pacot
 
 - Falta na página da RSSSF o jogo Gremio x Venecia da 6ª rodada (a linha vem cortada: "necia"); as tabelas dão 9 jogos aos dois.
 - sem a Copa Credife (campeonatos provinciais) que a página traz antes do Zonal de Ascenso
-- decidido fora de campo — JVC FC Paladín S (2010-10-03): awarded to Paladín "S"
+- W.O./pontos para o visitante — JVC FC Paladín S (2010-10-03): awarded to Paladín "S"
 - não jogado — Vinotinto Teodoro Gómez de la Torre (2010-10-03)
 - não jogado — Caribe Junior Juvenil de Esmeraldas (2010-10-03)
 - não jogado — Los Dragones Ciudad de Pedernales (2010-10-03)
@@ -280,6 +287,15 @@ Gerado por `python coleta/ecu-3/importar.py`. Pacote em `data/coleta/ecu-3/pacot
 - Cruz del Vado e Deportivo Sucúa: a tabela da Wikipédia em espanhol não bate com os resultados da própria página por 1 gol (a página não diz qual jogo).
 - tabela publicada x jogos — wiki-es_2015:2495: Cruz del Vado tabela [10, 7, 0, 3, 25, 13] jogos [10, 7, 0, 3, 26, 14] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_2015:2495: Deportivo Sucúa tabela [10, 2, 1, 7, 11, 18] jogos [10, 2, 1, 7, 11, 19] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- decidido fora de campo — San Antonio (Equador) 3-0 Deportivo Oriental (2015-09-05): decidido fora de campo (W.O. ou mesa, nota da Wikipédia)
+- decidido fora de campo — Caribe Junior 0-3 Los Loros (2015-09-13): decidido fora de campo (W.O. ou mesa, nota da Wikipédia)
+- decidido fora de campo — Bolívar (Tungurahua) 0-3 New Star (Equador) (2015-09-06): decidido fora de campo (W.O. ou mesa, nota da Wikipédia)
+- decidido fora de campo — Deportivo Echeandía 3-0 Aeropuerto (Equador) (2015-09-09): decidido fora de campo (W.O. ou mesa, nota da Wikipédia)
+- decidido fora de campo — Universitario (Manabí) 3-0 Club 3E (2015-08-16): decidido fora de campo (W.O. ou mesa, nota da Wikipédia)
+- decidido fora de campo — Atlético Mineiro de Huaquillas 0-3 Municipal Cañar (2015-09-05): decidido fora de campo (W.O. ou mesa, nota da Wikipédia)
+- decidido fora de campo — Ciudadelas del Norte 3-0 LDE Primero de Mayo (2015-09-13): decidido fora de campo (W.O. ou mesa, nota da Wikipédia)
+- decidido fora de campo — LDE Primero de Mayo 3-0 Estudiantes del Cenepa (2015-09-19): decidido fora de campo (W.O. ou mesa, nota da Wikipédia)
+- decidido fora de campo — Pelileo SC 3-0 Italia FC (Equador) (2015-11-08): decidido fora de campo (W.O. ou mesa, nota da Wikipédia)
 
 ### 2016
 

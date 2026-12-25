@@ -52,14 +52,40 @@ def _tabela_jogos(js: list[dict], pv: int) -> dict[str, list[int]]:
 _GRUPOS = ("Quadrangula", "Hexagonal", "Octogonal", "Pentagona", "Triangula", "Liguilla")
 
 
-def ordem_fases(p: dict, jogos: list[dict], nivel_fase: dict[str, int], mata, pv: int = 3) -> dict[str, tuple]:
+def de_pontos_corridos(js: list[dict]) -> bool:
+    """Os jogos da fase são de pontos corridos (liga ou grupos), pela estrutura e não pelo nome: cada grupo com 3 clubes
+    ou mais e pelo menos 80% dos confrontos possíveis jogados (todos contra todos). Um mata-mata (semifinal, 3º lugar e
+    final juntos) não chega lá: 4 clubes e 4 dos 6 confrontos. ECU3-001 (24/12/2026): a "Fase final" disputada em grupo
+    é liga pela D-02, mesmo onde o eh_mata da liga a põe fora das somas da conferência."""
+    grupos: dict[str, set] = defaultdict(set)
+    for j in js:
+        if j.get("m") and j.get("v") and j["m"] != j["v"]:
+            grupos[j.get("grupo") or ""].add(frozenset((j["m"], j["v"])))
+    if not grupos:
+        return False
+    for pares in grupos.values():
+        clubes = {c for par in pares for c in par}
+        n = len(clubes)
+        if n < 3 or len(pares) < 0.8 * n * (n - 1) / 2:
+            return False
+    return True
+
+
+def ordem_fases(p: dict, jogos: list[dict], nivel_fase: dict[str, int], mata, pv: int = 3,
+                fases_tabela: set[str] = frozenset()) -> dict[str, tuple]:
     """{clube: (nível da fase, posição)} na fase de liga mais alta (nível > 0, não mata-mata) que cada clube jogou. A
     posição vem da tabela publicada da fase (ordem oficial, com bônus); sem ela, dos jogos da fase. Com grupos, os 1ºs de
     cada grupo vêm antes dos 2ºs, e entre eles os pontos da fase."""
     # fase de liga: a que não é mata-mata, e também quadrangular, hexagonal... que o eh_mata de algumas ligas (col-1, col-2,
-    # ecu-2, par-1, per-1, uru-2) põe fora das somas da conferência
-    liga = lambda f: not mata(f) or f.startswith(_GRUPOS)
-    fases = {j["fase"] for j in jogos if nivel_fase.get(j["fase"], 0) > 0 and liga(j["fase"])}
+    # ecu-2, par-1, per-1, uru-2) põe fora das somas da conferência; e a que é de pontos corridos pelos jogos ("Fase final"
+    # do ecu-2, ecu-3, par-2, uru-2 e uru-3; ECU3-001), seja qual for o nome
+    por_fase: dict[str, list[dict]] = defaultdict(list)
+    for j in jogos:
+        por_fase[j["fase"]].append(j)
+    liga = lambda f: not mata(f) or f.startswith(_GRUPOS) or de_pontos_corridos(por_fase[f])
+    fases = {f for f in por_fase if nivel_fase.get(f, 0) > 0 and liga(f)}
+    # fases só com a tabela publicada, sem jogos no pacote (chi-2 1984-1990, as liguillas do acesso: CHI2-003)
+    fases |= {f for f in fases_tabela if f and f not in por_fase and nivel_fase.get(f, 0) > 0}
     saida: dict[str, tuple] = {}
     # fases do mesmo nível (2ª e 3ª fase do ecu-1 1986): vale a jogada por último (ordem dos jogos); antes a ordem saía do
     # set e mudava de uma execução para outra (hash dos textos), e com ela a classificação (achado na correção da RC5-023)
@@ -70,7 +96,8 @@ def ordem_fases(p: dict, jogos: list[dict], nivel_fase: dict[str, int], mata, pv
         js = [j for j in jogos if j["fase"] == f]
         grupos: dict[str, list[tuple[str, int, int, int]]] = defaultdict(list)   # grupo -> [(clube, pts, saldo, gp)]
         pubs = [tb for tb in p["tabelas"] if "t" in tb and tb["t"].fase == f and tb.get("ok") is not False]
-        clubes_f = {x for j in js for x in (j["m"], j["v"]) if x}
+        clubes_f = {x for j in js for x in (j["m"], j["v"]) if x} or \
+            {r["clube"] for tb in pubs for r in tb["linhas"] if r.get("clube")}
         vistos: set[str] = set()
         for tb in pubs:
             g = tb["t"].grupo or ""
@@ -92,6 +119,65 @@ def ordem_fases(p: dict, jogos: list[dict], nivel_fase: dict[str, int], mata, pv
             for k, (c, pts, sg, gp) in enumerate(rs):
                 saida[c] = (nivel_fase.get(f, 0), k, -pts, -sg, -gp)
     return saida
+
+
+def eh_desempate(f: str) -> bool:
+    """Desempate (do título, do 2º lugar, do acesso, do rebaixamento, da vaga) e promoção contra a outra divisão: pelo plano
+    de coleta 2.2, fora da campanha da classificação final (CHI3-012, PER2-014)."""
+    return f.split(": ")[-1].startswith("Desempate")
+
+
+def tabelas_so_fase(p: dict, jogos: list[dict], soma) -> list[dict]:
+    """Tabelas publicadas de fases que não têm jogos no pacote, cujos números entram na campanha (ven-2: a fase regular só
+    com a tabela). Ficam de fora (CHI2-012, BOL2-001, 24/12/2026), para não contar os mesmos jogos duas vezes:
+    - a tabela que fecha com os jogos de uma fase da edição, ou com todos eles (o hexagonal da RSSSF chamado "Fase final"
+      e os jogos da Wikipédia como "Hexagonal final"; a tabela do ano, "Overall Table", sem fase);
+    - a tabela de um torneio (Apertura, Clausura) com todos os clubes cujos jogos estão na fase única da Wikipédia (a
+      "Fase única" de 2015/16 da chi-2 tem o Apertura e o Clausura);
+    - a tabela acumulada: os jogos mais as outras tabelas só de fase (a "Tabla Anual" de 2011 e 2012 da chi-2).
+    `soma(jogos, clubes)` é a do conferir da liga: {clube: [J, V, E, D, GP, GC]}."""
+    fases_j = {j["fase"] for j in jogos}
+    vistas: set = set()
+    cands: list[dict] = []
+    for tb in p["tabelas"]:
+        ch = (tb["t"].fase, tuple((r["clube"], r["j"], r["pts"]) for r in tb["linhas"]))
+        if tb["t"].fase in fases_j or ch in vistas or not all(r["clube"] for r in tb["linhas"]):
+            continue
+        vistas.add(ch)
+        cands.append(tb)
+    if not cands:
+        return []
+    regs = [j for j in jogos if not eh_desempate(j["fase"])]
+    todos = {x for j in regs for x in (j["m"], j["v"]) if x}
+    total = soma(regs, todos)
+    por_fase = [soma([j for j in regs if j["fase"] == f], todos) for f in sorted({j["fase"] for j in regs})]
+    unica = soma([j for j in regs if j["fase"] == ""], todos)
+    unica_clubes = {c for c, x in unica.items() if x[0]}
+
+    def fecha(tb: dict, st: dict) -> bool:
+        # J, V, E, D e gols iguais em 75% dos clubes (um gol de erro da página; a final do Apertura de 2008 da chi-2 dentro
+        # da fase "Apertura", com 2 jogos a mais para os finalistas)
+        ls = tb["linhas"]
+        iguais = sum(list(st.get(r["clube"]) or [])[:6] == [r["j"], r["v"], r["e"], r["d"], r["gp"], r["gc"]] for r in ls)
+        return iguais >= 0.75 * len(ls)
+
+    aceitas: list[dict] = []
+    for tb in sorted(cands, key=lambda tb: sum(r["j"] or 0 for r in tb["linhas"])):
+        cl = {r["clube"] for r in tb["linhas"]}
+        if any(fecha(tb, st) for st in (total, *por_fase)):
+            continue
+        if unica_clubes and cl == unica_clubes and all(r["j"] <= unica[r["clube"]][0] for r in tb["linhas"]):
+            continue
+        acum = {c: list(x) for c, x in total.items()}
+        for a in aceitas:
+            for r in a["linhas"]:
+                x = acum.setdefault(r["clube"], [0] * 6)
+                for k, c_ in enumerate(("j", "v", "e", "d", "gp", "gc")):
+                    x[k] += r[c_] or 0
+        if aceitas and fecha(tb, acum):
+            continue
+        aceitas.append(tb)
+    return [tb for tb in cands if any(tb is a for a in aceitas)]
 
 
 def chave(c: str, nivel: dict, fases: dict, pts: int, sg: int, gp: int) -> tuple:

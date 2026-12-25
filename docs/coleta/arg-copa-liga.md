@@ -5,7 +5,7 @@ Gerado por coleta/comum-sulamerica/copa_rsssf.py (configuração em coleta/arg-c
 | Temporada | Jogos | Fases | Campeão | Vice | Wikipédia | Gols com autor |
 |---|---|---|---|---|---|---|
 | 2019 | 49 | Primeira fase, Oitavas de final, Quartas de final, Semifinal, Final | Tigre | Boca Juniors | Tigre | 0 de 112 |
-| 2020 Superliga | 12 | Primeira fase | — | — | — | 0 de 34 |
+| 2020 Superliga | 12 | Primeira fase | — | — | — | 0 de 33 |
 | 2020 | 134 | Primeira fase, Fase de complementação, Final de complementação, Fase do campeão, Final | Boca Juniors | Banfield | Boca Juniors | 0 de 351 |
 | 2021 | 176 | Primeira fase, Quartas de final, Semifinal, Final | Colón | Racing Club | Colón | 0 de 431 |
 | 2022 | 203 | Primeira fase, Quartas de final, Semifinal, Final | Boca Juniors | Tigre | Boca Juniors | 0 de 525 |
@@ -24,4 +24,4 @@ Gerado por coleta/comum-sulamerica/copa_rsssf.py (configuração em coleta/arg-c
 - 2023: dois grupos; o jogo interzonal de cada rodada (o clássico entre clubes de zonas diferentes) fica sem grupo; as tabelas dos grupos da página fecham com os jogos
 - 2024: dois grupos; o jogo interzonal de cada rodada (o clássico entre clubes de zonas diferentes) fica sem grupo; as tabelas dos grupos da página fecham com os jogos
 
-**Regras do pacote:** W.O. com o placar dado e `resultado_especial` "wo"; pênaltis nos campos de pênaltis (o jogo fica empatado); campeão = vencedor da final (agregado, depois pênaltis), conferido com a Wikipédia; classificação calculada (fase alcançada, pontos, vitórias, saldo, gols pró); artilheiros pela contagem dos gols com autor quando ao menos 95% dos gols têm autor. Sem cartões; público e estádio só nos jogos ligados à ESPN (a RSSSF não traz).
+**Regras do pacote:** W.O. com o placar dado e `resultado_especial` "wo"; pênaltis nos campos de pênaltis (o jogo fica empatado); campeão = vencedor da final (agregado, depois pênaltis), conferido com a Wikipédia; classificação calculada (fase alcançada, pontos, vitórias, saldo, gols pró); artilheiros pela contagem dos gols com autor quando ao menos 95% dos gols têm autor e uma 2ª fonte confere (D-75). Sem cartões; público só nos jogos ligados à ESPN; estádio e cidade da ESPN ou, sem ela, do local que a RSSSF escreve ao lado do jogo; prorrogação na observação ("com prorrogação").

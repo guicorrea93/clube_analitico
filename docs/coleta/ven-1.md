@@ -44,7 +44,7 @@ Gerado por `python coleta/ven-1/importar.py`. Pacote em `data/coleta/ven-1/pacot
 | 1944 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Loyola | lista de campeões da Wikipédia em inglês (campeão e vice) |
 | 1945 | 8 | 16 (16) | 54 | 0 | 0 / 0 | Dos Caminos | lista de campeões da Wikipédia em inglês (campeão e vice) |
 | 1946 | 6 | 9 (9) | 27 | 0 | 0 / 0 | Deportivo Español de Caracas | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1947 | 7 | 10 (10) | 46 | 0 | 0 / 0 | Unión SC | lista de campeões da Wikipédia em inglês (campeão e vice) |
+| 1947 | 7 | 10 (10) | 46 | 0 | 0 / 0 | Unión SC | RSSSF (venez47) |
 | 1948 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Loyola | lista de campeões da Wikipédia em inglês (campeão e vice) |
 | 1949 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Dos Caminos | lista de campeões da Wikipédia em inglês (campeão e vice) |
 | 1950 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Unión SC | lista de campeões da Wikipédia em inglês (campeão e vice) |
@@ -92,10 +92,10 @@ Gerado por `python coleta/ven-1/importar.py`. Pacote em `data/coleta/ven-1/pacot
 | 1991/92 | 16 | 240 (240) | 602 | 0 | 0 / 1 | Caracas FC | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1992/93 | 16 | 241 (242) | 664 | 0 | 0 / 1 | CS Marítimo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1993/94 | 16 | 231 (231) | 608 | 0 | 0 / 0 | Caracas FC | RSSSF (venez94) |
-| 1994/95 | 23 | 203 (203) | 548 | 0 | 0 / 0 | Caracas FC | RSSSF (venez95) |
+| 1994/95 | 23 | 204 (204) | 548 | 0 | 0 / 0 | Caracas FC | RSSSF (venez95) |
 | 1995/96 | 18 | 236 (236) | 683 | 0 | 3 / 2 | Minervén | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1996/97 | 12 | 226 (226) | 548 | 9 | 1 / 1 | Caracas FC | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 1997/98 | 12 | 266 (266) | 745 | 1 | 1 / 1 | Atlético Zulia | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1997/98 | 12 | 266 (266) | 746 | 1 | 2 / 0 | Atlético Zulia | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1998/99 | 13 | 224 (224) | 608 | 9 | 2 / 0 | Deportivo Italia | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1999/00 | 12 | 275 (275) | 746 | 0 | 2 / 2 | Deportivo Táchira | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2000/01 | 17 | 204 (204) | 528 | 7 | 3 / 0 | Caracas FC | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
@@ -494,13 +494,14 @@ Gerado por `python coleta/ven-1/importar.py`. Pacote em `data/coleta/ven-1/pacot
 
 ### 1993/94
 
-- decidido fora de campo — CS Marítimo Atlético Zamora (s/d): awarded to Zamora, suspended due to
-- decidido fora de campo — Mineros de Guayana Llaneros de Guanare (s/d): awarded to Mineros, suspended due to
+- W.O./pontos para o visitante — CS Marítimo Atlético Zamora (s/d): awarded to Zamora, suspended due to
+- W.O./pontos para o mandante — Mineros de Guayana Llaneros de Guanare (s/d): awarded to Mineros, suspended due to
 
 ### 1994/95
 
 - 5 jogos do Apertura (Copa Venezuela) estão na página como "drw" (empate sem placar, decidido nos pênaltis) e ficam de fora; "bt" / "lt" (venceu / perdeu sem placar) entram como W.O.
 - W.O./pontos para o mandante — Maracaibo FC San Cristóbal FC (s/d): 1-0 or 2-1
+- W.O./pontos para o visitante — Universidad de Los Andes Trujillanos (s/d): 1-7 or 2-8
 - W.O./pontos para o visitante — Mineros de Guayana Minervén (s/d): 2-4 or 3-5
 - W.O./pontos para o visitante — Industriales del Caroní Monagas SC (s/d): 0-1 or 1-2
 - W.O./pontos para o visitante — Deportivo Italia CS Marítimo (s/d): 1-3 or 0-2
@@ -528,9 +529,7 @@ Gerado por `python coleta/ven-1/importar.py`. Pacote em `data/coleta/ven-1/pacot
 ### 1997/98
 
 - o Atlético Zulia (Maracaibo) é o Unicol (Lagunillas) renomeado, como dizem as páginas da RSSSF de 1995/96 e 1996/97, a Wikipédia em espanhol e a ForoVinotinto (decisão C1 do Guilherme, 24/11/2026); a nota da lista de campeões da RSSSF ("ULA relocated and renamed Atlético Zulia") não se sustenta: a ULA jogou o Torneo de Promoción de 1997; o título do Apertura e o do ano ficam com o Atlético Zulia
-- tabela publicada x jogos — venez98:18: Carabobo FC tabela [22, 8, 7, 7, 26, 25] jogos [22, 8, 8, 6, 27, 23] — a outra tabela publicada (venez98) fecha com os jogos: o erro é desta tabela
-- tabela publicada x jogos — venez98:18: Nacional Táchira tabela [22, 9, 2, 11, 35, 35] jogos [22, 8, 3, 11, 33, 36] — a outra tabela publicada (venez98) fecha com os jogos: o erro é desta tabela
-- decidido fora de campo — Nacional Táchira 3-0 Carabobo FC (1997-08-31): awarded; originally 1-1
+- decidido fora de campo — Nacional Táchira 1-1 Carabobo FC (1997-08-31): awarded; originally 1-1
 
 ### 1998/99
 

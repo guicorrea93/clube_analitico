@@ -17,7 +17,7 @@ temporada,ordem,fase,tipo,num_grupos,formato_serie,criterio
 2000,4,Semifinal,mata_mata,,ida_volta,
 2000,5,Final,mata_mata,,ida_volta,
 2000,6,Desempate da promoção (contra a 1ª divisão),mata_mata,,ida_volta,
-2001,1,Primeira fase,grupos,3,pontos_corridos,
+2001,1,Primeira fase,grupos,2,pontos_corridos,
 2001,2,Quartas de final,mata_mata,,ida_volta,
 2001,3,Semifinal,mata_mata,,ida_volta,
 2001,4,Final,mata_mata,,ida_volta,

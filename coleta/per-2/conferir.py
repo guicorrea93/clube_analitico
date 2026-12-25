@@ -30,7 +30,7 @@ def eh_mata(f: str) -> bool:
     f = f.split(": ", 1)[-1]
     if f.startswith("Finaliza"):
         return False
-    return f.startswith(("Final", "Semifinal", "Desempate", "Oitavas", "Quartas", "Repechaje", "Quadrangula", "Hexagonal",
+    return f.startswith(("Final", "Semifinal", "Desempate", "Disputa", "Oitavas", "Quartas", "Repechaje", "Quadrangula", "Hexagonal",
                          "Octogonal", "Pentagona", "Triangula"))
 
 
@@ -46,6 +46,10 @@ def soma(jogos: list, clubes: set[str]) -> dict[str, list[int]]:
             if gm is None:
                 gm = gv = 0
         elif gm is None:
+            if getattr(j.get("j"), "ambos_perdem", False):   # "both awarded 0-3": derrota para os dois, sem gols (parecer de 23/12/2026)
+                for a in (j["m"], j["v"]):
+                    t[a][0] += 1
+                    t[a][3] += 1
             continue
         else:
             res = (gm > gv) - (gm < gv)

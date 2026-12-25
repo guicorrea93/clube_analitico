@@ -80,12 +80,12 @@ Gerado por `python coleta/ecu-2/importar.py`. Pacote em `data/coleta/ecu-2/pacot
 | 2012 | 12 | 252 (252) | 603 | 0 | 3 / 1 | Universidad Católica de Quito | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2013 | 12 | 264 (264) | 657 | 0 | 0 / 2 | Olmedo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2014 | 12 | 264 (264) | 641 | 0 | 1 / 1 | Aucas | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2015 | 12 | 263 (263) | 658 | 0 | 1 / 1 | Delfín | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2015 | 12 | 264 (264) | 660 | 0 | 1 / 1 | Delfín | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2016 | 12 | 264 (264) | 645 | 0 | 2 / 0 | Macará | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2017 | 12 | 264 (264) | 594 | 0 | 1 / 1 | Técnico Universitario | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2018 | 12 | 264 (264) | 602 | 0 | 2 / 1 | Mushuc Runa | RSSSF (ecua2018) |
-| 2019 | 10 | 179 (179) | 384 | 0 | 0 / 0 | Orense | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2020 | 10 | 86 (86) | 185 | 0 | 0 / 0 | 9 de Octubre | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2019 | 10 | 186 (186) | 404 | 0 | 0 / 0 | Orense | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2020 | 10 | 90 (90) | 196 | 0 | 0 / 0 | 9 de Octubre | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2021 | 10 | 180 (180) | 429 | 0 | 2 / 0 | Cumbayá | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2022 | 10 | 180 (180) | 384 | 0 | 2 / 0 | El Nacional | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2023 | 10 | 180 (180) | 433 | 0 | 2 / 0 | Macará | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
@@ -317,10 +317,12 @@ Gerado por `python coleta/ecu-2/importar.py`. Pacote em `data/coleta/ecu-2/pacot
 - tabela publicada x jogos — ecua02:495: Universidad Católica de Quito tabela [36, 16, 13, 7, 53, 35] jogos [37, 16, 13, 8, 52, 37] — sobram 1 jogo(s) do clube na página
 - tabela publicada x jogos — ecua02:495: Deportivo Saquisilí tabela [36, 13, 9, 14, 52, 56] jogos [35, 13, 9, 13, 52, 53] — faltam 1 jogo(s) do clube na página
 - tabela publicada x jogos — ecua02:495: UD Juvenil tabela [36, 9, 11, 16, 41, 53] jogos [36, 9, 10, 17, 40, 53] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- rebaixados: LDU de Portoviejo (fontes: RSSSF)
 - decidido fora de campo — Esmeraldas Petrolero UD Juvenil (2002-09-21): awarded 0-2 as Esmeraldas are
 
 ### 2003
 
+- rebaixados: Esmeraldas Petrolero, UD Juvenil (fontes: RSSSF)
 - decidido fora de campo — Audaz Octubrino Deportivo Quevedo (2003-07-12): awarded 2-0, match not played
 - não jogado — Universidad Católica de Quito Deportivo Quevedo (2003-11-01)
 - não jogado — Santa Rita de Vinces Macará (2003-11-01)
@@ -328,6 +330,7 @@ Gerado por `python coleta/ecu-2/importar.py`. Pacote em `data/coleta/ecu-2/pacot
 
 ### 2004
 
+- rebaixados: Audaz Octubrino, Deportivo Saquisilí (fontes: RSSSF)
 - decidido fora de campo — Deportivo Saquisilí Audaz Octubrino (2004-11-06): awarded 2-0, Audaz dns
 
 ### 2005 Apertura
@@ -339,6 +342,7 @@ Gerado por `python coleta/ecu-2/importar.py`. Pacote em `data/coleta/ecu-2/pacot
 - Delfín e Santa Rita: um resultado (vitória x empate) diferente entre os jogos e a tabela da página.
 - tabela publicada x jogos — ecua05:1119: Delfín tabela [18, 8, 2, 8, 29, 25] jogos [18, 7, 3, 8, 29, 26] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — ecua05:1119: Santa Rita de Vinces tabela [18, 4, 7, 7, 21, 30] jogos [18, 4, 8, 6, 22, 30] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- rebaixados: Santa Rita de Vinces, Tungurahua SC (fontes: RSSSF)
 
 ### 2006 1ª etapa
 
@@ -350,11 +354,11 @@ Gerado por `python coleta/ecu-2/importar.py`. Pacote em `data/coleta/ecu-2/pacot
 
 ### 2007
 
-- sem ocorrências
+- rebaixados: Delfín (fontes: Wikipédia e RSSSF)
 
 ### 2008
 
-- sem ocorrências
+- rebaixados: Brasilia (Equador), LDU de Cuenca (fontes: Wikipédia e RSSSF)
 
 ### 2009
 
@@ -365,19 +369,24 @@ Gerado por `python coleta/ecu-2/importar.py`. Pacote em `data/coleta/ecu-2/pacot
 - tabela publicada x jogos — wiki-es_2009:743: Grecia de Chone tabela [18, 8, 5, 5, 28, 26] jogos [18, 7, 5, 6, 27, 27] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_2009:743: Rocafuerte FC tabela [18, 6, 5, 7, 21, 20] jogos [18, 7, 5, 6, 21, 18] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_2009:743: Atlético Audaz tabela [18, 6, 4, 8, 17, 237] jogos [18, 6, 4, 8, 17, 27] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- rebaixados: Aucas (fontes: Wikipédia e RSSSF)
 
 ### 2010
 
+- rebaixados: Municipal Cañar, UT Equinoccial (fontes: RSSSF)
 - abandonado/suspenso, sem valer — Municipal Cañar Deportivo Azogues (2010-03-13): abandoned in 79' due to fog
 
 ### 2011
 
 - só as tabelas (RSSSF e Wikipédia em espanhol): nenhuma fonte tem os jogos
+- rebaixados: Atlético Audaz, LDU de Portoviejo (fontes: Wikipédia)
 
 ### 2012
 
 - Espoli, na tabela da 2ª etapa: a tabela da Wikipédia em espanhol não bate com os resultados da própria página (1 gol ou um resultado); a outra tabela da página fecha.
 - tabela publicada x jogos — wiki-es_2012:1911: Espoli tabela [10, 4, 2, 4, 12, 13] jogos [10, 4, 1, 5, 12, 13] — a outra tabela publicada (wiki-es_2012) fecha com os jogos: o erro é desta tabela
+- rebaixados: Rocafuerte FC, Valle del Chota (fontes: Wikipédia)
+- decidido fora de campo — Rocafuerte FC 2-0 Valle del Chota (2012-11-24): decidido fora de campo (W.O. ou mesa, nota da Wikipédia)
 
 ### 2013
 
@@ -385,65 +394,74 @@ Gerado por `python coleta/ecu-2/importar.py`. Pacote em `data/coleta/ecu-2/pacot
 - tabela publicada x jogos — wiki-es_2013:276: UT Cotopaxi tabela [22, 7, 5, 10, 20, 25] jogos [22, 6, 5, 11, 18, 27] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_2013:276: Espoli tabela [22, 7, 4, 11, 22, 26] jogos [22, 8, 4, 10, 24, 24] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_2013:1820: Grecia de Chone tabela [22, 5, 8, 9, 31, 36] jogos [22, 5, 8, 9, 30, 37] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- rebaixados: Ferroviarios de Durán, Grecia de Chone (fontes: Wikipédia)
 
 ### 2014
 
 - Aucas e UT Cotopaxi, na tabela da 2ª etapa: a tabela da Wikipédia em espanhol não bate com os resultados da própria página (1 gol ou um resultado); a outra tabela da página fecha.
 - tabela publicada x jogos — wiki-es_2014:1964: Aucas tabela [22, 12, 7, 3, 32, 17] jogos [22, 12, 7, 3, 32, 18] — a outra tabela publicada (wiki-es_2014) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — wiki-es_2014:1964: UT Cotopaxi tabela [22, 8, 4, 10, 34, 35] jogos [22, 8, 4, 10, 35, 36] — a outra tabela publicada (wiki-es_2014) fecha com os jogos: o erro é desta tabela
+- rebaixados: Municipal Cañar, UT Cotopaxi (fontes: Wikipédia)
 
 ### 2015
 
 - Tabela da 2ª etapa: a tabela da Wikipédia em espanhol não bate com os resultados da própria página (1 gol ou um resultado) (falta um jogo de Gualaceo e Manta FC); a outra tabela da página fecha.
 - tabela publicada x jogos — wiki-es_2015:2119: Fuerza Amarilla tabela [22, 10, 9, 3, 33, 19] jogos [22, 10, 9, 3, 34, 20] — a outra tabela publicada (wiki-es_2015) fecha com os jogos: o erro é desta tabela
-- tabela publicada x jogos — wiki-es_2015:2119: Gualaceo tabela [22, 9, 4, 9, 25, 26] jogos [21, 9, 4, 8, 25, 24] — a outra tabela publicada (wiki-es_2015) fecha com os jogos: o erro é desta tabela
-- tabela publicada x jogos — wiki-es_2015:2119: Manta FC tabela [22, 9, 3, 10, 36, 20] jogos [21, 8, 3, 10, 31, 20] — a outra tabela publicada (wiki-es_2015) fecha com os jogos: o erro é desta tabela
+- tabela publicada x jogos — wiki-es_2015:2119: Manta FC tabela [22, 9, 3, 10, 36, 20] jogos [22, 9, 3, 10, 33, 20] — a outra tabela publicada (wiki-es_2015) fecha com os jogos: o erro é desta tabela
+- rebaixados: Deportivo Azogues, Deportivo Quevedo (fontes: Wikipédia)
 
 ### 2016
 
-- sem ocorrências
+- rebaixados: Deportivo Quito, Espoli (fontes: Wikipédia)
 
 ### 2017
 
 - América de Quito: a tabela da Wikipédia em espanhol não bate com os resultados da própria página (1 gol ou um resultado).
 - tabela publicada x jogos — wiki-es_2017:2036: América de Quito tabela [22, 8, 7, 7, 28, 22] jogos [22, 8, 7, 7, 27, 22] — a outra tabela publicada (wiki-es_2017) fecha com os jogos: o erro é desta tabela
+- rebaixados: Colón de Portoviejo, Imbabura (fontes: Wikipédia)
 
 ### 2018
 
 - LDU de Portoviejo e Clan Juvenil: a tabela da Wikipédia em espanhol não bate com os resultados da própria página (1 gol ou um resultado).
 - tabela publicada x jogos — wiki-es_2018:2022: LDU de Portoviejo tabela [22, 11, 5, 6, 28, 18] jogos [22, 11, 5, 6, 28, 19] — a outra tabela publicada (wiki-es_2018) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — wiki-es_2018:2022: Clan Juvenil tabela [22, 6, 5, 11, 23, 32] jogos [22, 6, 5, 11, 24, 32] — a outra tabela publicada (wiki-es_2018) fecha com os jogos: o erro é desta tabela
+- rebaixado nas fontes (ficha da Wikipédia (es_2018)), mas joga a edição seguinte desta liga: Clan Juvenil, não marcado
+- rebaixado nas fontes (ficha da Wikipédia (es_2018)), mas joga a edição seguinte desta liga: Gualaceo, não marcado
 
 ### 2019
 
-- sem ocorrências
+- rebaixados: Clan Juvenil, LDU de Loja (fontes: Wikipédia)
 
 ### 2020
 
-- sem ocorrências
+- rebaixados: Fuerza Amarilla, Santa Rita de Vinces (fontes: Wikipédia)
 
 ### 2021
 
-- sem ocorrências
+- rebaixados: Atlético Porteño, LDU de Portoviejo (fontes: Wikipédia)
 
 ### 2022
 
-- sem ocorrências
+- rebaixados: Atlético Santo Domingo, Olmedo (fontes: Wikipédia)
+- decidido fora de campo — Libertad de Loja 0-3 América de Quito (2022-05-18): decidido fora de campo (W.O. ou mesa, nota da Wikipédia)
 
 ### 2023
 
-- sem ocorrências
+- rebaixados: América de Quito, Búhos ULVR (fontes: Wikipédia)
 
 ### 2024
 
-- sem ocorrências
+- rebaixado nas fontes (ficha da Wikipédia (es_2024)), mas joga a edição seguinte desta liga: Chacaritas, não marcado
+- rebaixado nas fontes (ficha da Wikipédia (es_2024)), mas joga a edição seguinte desta liga: Vargas Torres, não marcado
+- decidido fora de campo — 9 de Octubre 0-3 Manta FC (2024-03-13): decidido fora de campo (W.O. ou mesa, nota da Wikipédia)
 
 ### 2025
 
 - Gualaceo: a tabela da Wikipédia em espanhol não bate com os resultados da própria página (1 gol ou um resultado).
 - tabela publicada x jogos — wiki-es_2025:1888: Gualaceo tabela [32, 12, 10, 10, 39, 47] jogos [32, 12, 9, 11, 39, 47] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- rebaixados: Chacaritas, Imbabura (fontes: Wikipédia)
 
 ### 2026
 
-- sem ocorrências
+- rebaixados: 22 de Julio, El Nacional (fontes: Wikipédia)
 

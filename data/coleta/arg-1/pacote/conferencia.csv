@@ -1,7 +1,7 @@
 temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols_com_autor,observacao
 1891,21,21,2,0,106,10,campeão Saint Andrew's (RSSSF: Saint Andrew's Athletic Club; Wikipédia: St. Andrew's)
 1893,23,20,1,0,67,0,campeão Lomas Athletic (RSSSF: Lomas Athletic Club; Wikipédia: Lomas AC)
-1894,31,31,0,0,92,0,campeão Lomas Athletic (RSSSF: Lomas Athletic Club; Wikipédia: Lomas AC)
+1894,36,36,1,0,112,0,campeão Lomas Athletic (RSSSF: Lomas Athletic Club; Wikipédia: Lomas AC)
 1895,24,24,0,0,85,0,campeão Lomas Athletic (RSSSF: Lomas Athletic Club; Wikipédia: Lomas AC)
 1896,20,20,1,0,67,0,campeão Lomas Academicals (RSSSF: Lomas Academicals; Wikipédia: Lomas Academy)
 1897,45,45,1,0,215,1,campeão Lomas Athletic (RSSSF: Lomas Athletic Club; Wikipédia: Lomas AC)
@@ -22,13 +22,13 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 1912 Asociación,31,29,1,0,107,3,campeão Quilmes (RSSSF: Quilmes Athletic Club; Wikipédia: Quilmes)
 1912 Federación,58,58,1,1,187,0,campeão Porteño (RSSSF: Club Atlético Porteño; Wikipédia: Porteño); divergências explicadas no relatório
 1913 Asociación,138,139,3,2,478,0,campeão Racing Club (RSSSF: Racing Football Club; Wikipédia: Racing); divergências explicadas no relatório
-1913 Federación,90,90,1,1,338,0,campeão Estudiantes (RSSSF: Club Estudiantes (La Plata); Wikipédia: Estudiantes (LP)); divergências explicadas no relatório
-1914 Asociación,87,87,2,0,247,54,campeão Racing Club (RSSSF: Racing Football Club; Wikipédia: Racing)
-1914 Federación,77,77,2,0,196,0,campeão Porteño (RSSSF: Club Atlético Porteño; Wikipédia: Porteño)
-1915,302,301,0,2,956,1,campeão Racing Club (RSSSF: Racing Club; Wikipédia: Racing); divergências explicadas no relatório
-1916,231,231,2,0,547,2,campeão Racing Club (RSSSF: Racing Club; Wikipédia: Racing)
+1913 Federación,90,90,1,0,338,0,campeão Estudiantes (RSSSF: Club Estudiantes (La Plata); Wikipédia: Estudiantes (LP))
+1914 Asociación,87,87,1,0,247,54,campeão Racing Club (RSSSF: Racing Football Club; Wikipédia: Racing)
+1914 Federación,77,77,1,0,196,0,campeão Porteño (RSSSF: Club Atlético Porteño; Wikipédia: Porteño)
+1915,302,301,0,1,956,1,campeão Racing Club (RSSSF: Racing Club; Wikipédia: Racing); divergências explicadas no relatório
+1916,231,231,1,0,547,2,campeão Racing Club (RSSSF: Racing Club; Wikipédia: Racing)
 1917,211,210,2,0,579,0,campeão Racing Club (RSSSF: Racing Club; Wikipédia: Racing)
-1918,191,190,2,0,488,0,campeão Racing Club (RSSSF: Racing Club; Wikipédia: Racing)
+1918,191,190,1,0,488,0,campeão Racing Club (RSSSF: Racing Club; Wikipédia: Racing)
 1919 Asociación,18,18,1,0,55,0,campeão Boca Juniors (RSSSF: Club Atlético Boca Juniors; Wikipédia: Boca Juniors)
 1919 Amateurs,91,91,0,1,276,3,campeão Racing Club (RSSSF: Racing Club; Wikipédia: Racing); divergências explicadas no relatório
 1920 Asociación,153,153,1,0,356,0,campeão Boca Juniors (RSSSF: Club Atlético Boca Juniors; Wikipédia: Boca Juniors)
@@ -119,10 +119,10 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 1979 Nacional,211,211,11,0,593,0,campeão River Plate (RSSSF: Club Atlético River Plate; Wikipédia: River Plate)
 1980 Metropolitano,342,342,1,0,850,0,campeão River Plate (RSSSF: Club Atlético River Plate; Wikipédia: River Plate)
 1980 Nacional,210,210,1,0,615,0,campeão Rosario Central (RSSSF: Club Atlético Rosario Central; Wikipédia: Rosario Central)
-1981 Metropolitano,305,305,1,0,785,1,campeão Boca Juniors (RSSSF: Club Atlético Boca Juniors; Wikipédia: Boca Juniors)
-1981 Nacional,209,209,1,0,520,0,campeão River Plate (RSSSF: Club Atlético River Plate; Wikipédia: River Plate)
+1981 Metropolitano,306,306,1,0,787,1,campeão Boca Juniors (RSSSF: Club Atlético Boca Juniors; Wikipédia: Boca Juniors)
+1981 Nacional,210,210,1,0,521,0,campeão River Plate (RSSSF: Club Atlético River Plate; Wikipédia: River Plate)
 1982 Metropolitano,343,343,1,0,871,0,campeão Estudiantes (RSSSF: Club Estudiantes de La Plata; Wikipédia: Estudiantes (LP))
-1982 Nacional,270,270,5,1,782,0,campeão Ferro Carril Oeste (RSSSF: Club Ferro Carril Oeste; Wikipédia: Ferro Carril Oeste); divergências explicadas no relatório
+1982 Nacional,270,270,4,1,782,0,campeão Ferro Carril Oeste (RSSSF: Club Ferro Carril Oeste; Wikipédia: Ferro Carril Oeste); divergências explicadas no relatório
 1983 Metropolitano,342,342,1,0,900,0,campeão Independiente (RSSSF: Club Atlético Independiente; Wikipédia: Independiente)
 1983 Nacional,198,198,1,0,490,0,campeão Estudiantes (RSSSF: Club Estudiantes de La Plata; Wikipédia: Estudiantes (LP))
 1984 Metropolitano,342,342,0,1,790,0,campeão Argentinos Juniors (RSSSF: Asociación Atlética Argentinos Juniors; Wikipédia: Argentinos Juniors); divergências explicadas no relatório
@@ -132,8 +132,8 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 1986/87,382,381,0,1,922,0,campeão Rosario Central (RSSSF: Club Atlético Rosario Central; Wikipédia: Rosario Central); divergências explicadas no relatório
 1987/88,381,381,1,0,870,0,campeão Newell's Old Boys (RSSSF: Club Atlético Newell's Old Boys; Wikipédia: Newell's Old Boys)
 1988/89,380,380,0,1,888,0,campeão Independiente (RSSSF: Club Atlético Independiente; Wikipédia: Independiente); divergências explicadas no relatório
-1989/90,381,381,0,2,802,0,campeão River Plate (RSSSF: Club Atlético River Plate; Wikipédia: River Plate); divergências explicadas no relatório
-1990/91,382,382,0,5,806,804,campeão Newell's Old Boys (RSSSF: Club Atlético Newell's Old Boys; Wikipédia: Newell's Old Boys); divergências explicadas no relatório
+1989/90,381,381,0,2,801,0,campeão River Plate (RSSSF: Club Atlético River Plate; Wikipédia: River Plate); divergências explicadas no relatório
+1990/91,382,382,0,4,805,803,campeão Newell's Old Boys (RSSSF: Club Atlético Newell's Old Boys; Wikipédia: Newell's Old Boys); divergências explicadas no relatório
 1991/92 Apertura,190,190,1,0,366,0,campeão River Plate (RSSSF: Club Atlético River Plate; Wikipédia: River Plate)
 1991/92 Clausura,190,190,1,0,371,0,campeão Newell's Old Boys (RSSSF: Club Atlético Newell's Old Boys; Wikipédia: Newell's Old Boys)
 1992/93 Apertura,190,190,1,0,398,0,campeão Boca Juniors (RSSSF: Club Atlético Boca Juniors; Wikipédia: Boca Juniors)
@@ -146,7 +146,7 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 1995/96 Clausura,191,190,0,1,518,502,campeão Vélez Sarsfield (RSSSF: Club Atlético Vélez Sarsfield; Wikipédia: Vélez Sarsfield); divergências explicadas no relatório
 1996/97 Apertura,190,190,1,1,545,136,campeão River Plate (RSSSF: Club Atlético River Plate; Wikipédia: River Plate); divergências explicadas no relatório
 1996/97 Clausura,190,190,0,2,515,0,campeão River Plate (RSSSF: Club Atlético River Plate; Wikipédia: River Plate); divergências explicadas no relatório
-1997/98 Apertura,190,190,0,1,574,0,campeão River Plate (RSSSF: Club Atlético River Plate; Wikipédia: River Plate); divergências explicadas no relatório
+1997/98 Apertura,190,190,1,0,574,0,campeão River Plate (RSSSF: Club Atlético River Plate; Wikipédia: River Plate)
 1997/98 Clausura,190,190,2,0,541,0,campeão Vélez Sarsfield (RSSSF: Club Atlético Vélez Sarsfield; Wikipédia: Vélez Sarsfield)
 1998/99 Apertura,190,190,0,1,569,0,campeão Boca Juniors (RSSSF: Club Atlético Boca Juniors; Wikipédia: Boca Juniors); divergências explicadas no relatório
 1998/99 Clausura,190,190,0,1,488,0,campeão Boca Juniors (RSSSF: Club Atlético Boca Juniors; Wikipédia: Boca Juniors); divergências explicadas no relatório
