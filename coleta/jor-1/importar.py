@@ -8,8 +8,13 @@
   lista ("1980", "1991/92", "2020/21").
 - Jogos: da RSSSF (as rodadas, com a data, de 1998 em diante; a tabela de confrontos, sem a data, de 1980 a 1990;
   fontes.rsssf_jogos); o ogol confere e dá os de 2025/26; sem jogos na RSSSF nem no ogol (2011/12), a matriz de
-  resultados da Wikipédia, sem a data. O desempate do título (1972, 1977, 1996/97, 2011/12) é a fase "Desempate do
-  título".
+  resultados da Wikipédia. O desempate do título (1972, 1977, 1996/97, 2011/12) é a fase "Desempate do título".
+- Soccerway (pendências de fonte, 25/12/2026; com_soccerway): a página de resultados mostra os ~103 últimos jogos de
+  cada temporada. 2010/11: os jogos (a RSSSF só tem a tabela; faltam os primeiros); 2011/12: a data e a rodada dos jogos
+  da matriz da Wikipédia, os 2 jogos que ela não tem e um placar (a tabela da RSSSF fecha com eles); 2012/13: a data das
+  rodadas 14 e 15 (a RSSSF repete o 20/01) e um mando.
+- D-228 (25/12/2026): o jogo com intervalo de datas na RSSSF ("Round 1 [Apr 20-22]", 1998 e 1999) fica sem data, com
+  "data entre ..." na observação; o 1º dia só ordena os jogos (os ids não mudam).
 - Classificação: a tabela final da RSSSF (a da Wikipédia quando a RSSSF não tem a tabela inteira: 1996/97), com o campeão
   em cima.
 - Conferência: a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; RSSSF x ogol nos
@@ -33,7 +38,7 @@ import fontes as F  # noqa: E402
 import parte2  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_jor import CLUBES, clube  # noqa: E402
-from explicacoes import AWD, AWD_SEM_GOLS, JOGO_CORRIGE, TABELA_RSSSF  # noqa: E402
+from explicacoes import AWD, AWD_SEM_GOLS, DATA_SOCCERWAY, JOGO_CORRIGE, REBAIXADO, TABELA_RSSSF  # noqa: E402
 from ler_rsssf import anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -59,6 +64,9 @@ TEXTO_TEMPORADA = {
     "1998": "campeonato abandonado (RSSSF: \"apparently abandoned\"); a tabela no momento do abandono",
     "2001": "a página da RSSSF começa pelo \"League Shield\" de pré-temporada (fica fora); a liga é a \"League "
             "Championship 2001\"",
+    "2010/11": "o Al-Ahli de Amman desistiu no meio da temporada e os jogos dele foram anulados (RSSSF: \"withdrew, all "
+               "matches annulled\"; o Soccerway não os tem); o Kfarsoum e o Al-Hussein de Irbid empataram em 10º e foram à "
+               "repescagem (Kfarsoum 3-1, fora do pacote, como as outras repescagens)",
     "2003/04": "fase preliminar em turno único (10 clubes), depois o grupo do título (os 4 primeiros) e o do rebaixamento "
                "(os 4 últimos; a RSSSF não tem os resultados: \"relegated: Al-Jazeera and Al-Yarmouk\")",
 }
@@ -155,6 +163,10 @@ def edicao(of: dict) -> dict:
     pv = pontos_vitoria(tab) or PONTOS_VITORIA.get(tp)
     r["pv"] = pv
     rj = F.rsssf_jogos(tp)
+    n_entre = sum(1 for j in rj if j.get("entre"))
+    if n_entre:
+        r["obs"].append(f"{n_entre} jogos sem data: a rodada da RSSSF dá só o intervalo de dias (\"Round 1 [Apr 20-22]\"; "
+                        "regra D-228, 25/12/2026: \"data entre ...\" na observação do jogo)")
     extra = [j for j in rj if j["fase"] != "Liga"]
     rj = [j for j in rj if j["fase"] == "Liga"]
     og = F.ogol(tp)
@@ -236,6 +248,7 @@ def edicao(of: dict) -> dict:
     # onde o ogol discorda da RSSSF ou da matriz de resultados da Wikipédia, fica o placar que fecha a tabela da RSSSF
     # (2011 e 2012 não têm os jogos na RSSSF: a matriz de resultados da Wikipédia é a segunda fonte)
     tab0 = {x["clube"]: x for x in tab_liga if x.get("v") is not None and x.get("gp") is not None}
+    liga = com_soccerway(tp, liga, r, tab0)
     wr = F.wiki_resultados(tp)
     # mais de dois jogos por par (1986/87, 1992/93: três e quatro turnos): a matriz da Wikipédia só tem dois; não confere
     n_times = len(tab_liga)
@@ -453,6 +466,155 @@ def edicao(of: dict) -> dict:
     return r
 
 
+def _erros(liga: list[dict], tab0: dict, pv: int) -> int:
+    calc = tabela(liga, pv)
+    return sum(abs(calc[c][k] - x[q]) for c, x in tab0.items()
+               for k, q in (("jogos", "jogos"), ("gols_pro", "gp"), ("gols_contra", "gc"), ("vitorias", "v"), ("empates", "e")))
+
+
+def com_soccerway(tp: str, liga: list[dict], r: dict, tab0: dict) -> list[dict]:
+    """O Soccerway (fontes.soccerway, 2010/11 a 2012/13; pendências de fonte de 25/12/2026) nos jogos da temporada:
+    - sem jogos em outra fonte (2010/11, a RSSSF só tem a tabela): os jogos do Soccerway, com a conferência do que falta
+      contra a tabela da RSSSF;
+    - nos jogos que já existem (RSSSF em 2012/13, matriz da Wikipédia em 2011/12), casados pelo mesmo mando e placar ou
+      pelo mesmo resultado com o mando trocado (o par repetido com o mesmo resultado no Soccerway não casa: não dá para
+      saber qual é qual): a data e a rodada que faltam; a data das rodadas de DATA_SOCCERWAY; o mando do Soccerway onde a
+      RSSSF repete o mando nos dois jogos do par; o placar do Soccerway só quando a tabela da RSSSF fecha com ele; os
+      jogos que faltam na matriz da Wikipédia (2011/12), quando o par não tem os dois jogos."""
+    sw = F.soccerway(tp)
+    if not sw:
+        return liga
+    pv, esp = r["pv"], r["esperados"]
+    if r["fonte_jogos"] == "nenhuma":
+        r["fonte_jogos"] = "Soccerway"
+        for s in sw:
+            s["obs"].append("do Soccerway (a RSSSF só tem a tabela)")
+        r["obs"].append(f"{len(sw)} jogos do Soccerway (a RSSSF só tem a tabela; a página do Soccerway só mostra os últimos "
+                        "jogos da temporada)")
+        if tab0 and pv and esp and len(sw) < esp:
+            calc = tabela(sw, pv)
+            resto = {c: {k: x[q] - calc[c][k] for k, q in (("jogos", "jogos"), ("vitorias", "v"), ("empates", "e"),
+                                                            ("derrotas", "d"), ("gols_pro", "gp"), ("gols_contra", "gc"))}
+                     for c, x in tab0.items()}
+            cabe = all(v >= 0 for x in resto.values() for v in x.values()) and \
+                sum(x["jogos"] for x in resto.values()) == 2 * (esp - len(sw))
+            pares = {(s["mandante"], s["visitante"]) for s in sw}
+            faltam = sorted((a, b) for a in tab0 for b in tab0 if a != b and (a, b) not in pares)
+            r["obs"].append(f"faltam {esp - len(sw)} jogos (os primeiros da temporada, que a página do Soccerway não mostra: "
+                            + ", ".join(f"{a} x {b}" for a, b in faltam) + "); "
+                            + ("o que falta a cada clube na tabela da RSSSF cabe neles (nenhum clube passa da tabela)" if cabe
+                               else "os jogos do Soccerway não cabem na tabela da RSSSF"))
+        return list(sw)
+    regras = DATA_SOCCERWAY.get(tp, {})
+    jl = [j for j in liga if j["fase"] == "Liga"]
+    rep = Counter((s["mandante"], s["visitante"], s["gm"], s["gv"]) for s in sw)
+    ambiguos = [s for s in sw if rep[(s["mandante"], s["visitante"], s["gm"], s["gv"])] > 1]
+    amb = {id(s) for s in ambiguos}
+    casado, usados = {}, set()
+    for passo in ("igual", "mando", "placar"):
+        for s in sw:
+            if id(s) in casado or id(s) in amb:
+                continue
+            if passo == "igual":
+                cand = [j for j in jl if (j["mandante"], j["visitante"], j["gm"], j["gv"]) == (s["mandante"], s["visitante"], s["gm"], s["gv"])]
+            elif passo == "mando":
+                cand = [j for j in jl if (j["mandante"], j["visitante"], j["gm"], j["gv"]) == (s["visitante"], s["mandante"], s["gv"], s["gm"])]
+            else:
+                cand = [j for j in jl if (j["mandante"], j["visitante"]) == (s["mandante"], s["visitante"])]
+            cand = [j for j in cand if id(j) not in usados]
+            if len(cand) == 1:
+                casado[id(s)] = (cand[0], passo)
+                usados.add(id(cand[0]))
+    n_par = Counter(frozenset((j["mandante"], j["visitante"])) for j in jl)
+    mesmo_mando = Counter((j["mandante"], j["visitante"]) for j in jl)
+    ok = dif = d_ig = d_dif = 0
+    for s in sw:
+        if id(s) not in casado:
+            continue
+        j, passo = casado[id(s)]
+        if passo == "placar" and not j.get("awd") and tab0 and pv and r["fonte_jogos"] == "Wikipédia":
+            antes = (j["gm"], j["gv"])
+            e0 = _erros(liga, tab0, pv)
+            j["gm"], j["gv"] = s["gm"], s["gv"]
+            if _erros(liga, tab0, pv) < e0:
+                j["corrigido"] = True
+                j["obs"].append(f"placar do Soccerway ({s['gm']}-{s['gv']}; a matriz da Wikipédia dá {antes[0]}-{antes[1]}): "
+                                "a tabela da RSSSF fecha com ele")
+                r["obs"].append(f"{j['mandante']} x {j['visitante']}: placar do Soccerway ({s['gm']}-{s['gv']}; a matriz da "
+                                f"Wikipédia dá {antes[0]}-{antes[1]}), com o qual a tabela da RSSSF fecha")
+            else:
+                j["gm"], j["gv"] = antes
+        if passo == "placar" and j.get("awd") and (j.get("campo") == (s["gm"], s["gv"])
+                                                    or f"originally {s['gm']}-{s['gv']}" in (j.get("obs_fonte") or "")):
+            ok += 1   # o jogo dado: o Soccerway tem o placar de campo, o mesmo da RSSSF
+            j["obs"].append(f"o Soccerway dá {s['gm']}-{s['gv']}, o placar de campo")
+        elif passo == "placar" and (j["gm"], j["gv"]) != (s["gm"], s["gv"]):
+            dif += 1
+            j["obs"].append(f"o Soccerway dá {s['gm']}-{s['gv']}")
+            r["difs"].append(f"{j['data']} {j['mandante']} {j['gm']}-{j['gv']} {j['visitante']} (Soccerway {s['gm']}-{s['gv']})")
+        else:
+            ok += 1
+        if passo == "mando":
+            if r["fonte_jogos"] == "RSSSF" and mesmo_mando[(j["mandante"], j["visitante"])] == 2:
+                j["obs"].append(f"mando do Soccerway (a RSSSF dá o {j['mandante']} em casa nos dois jogos do par)")
+                r["obs"].append(f"{s['mandante']} x {s['visitante']} ({s['data']}): mando do Soccerway (a RSSSF dá o "
+                                f"{j['mandante']} em casa nos dois jogos)")
+                j.update(mandante=s["mandante"], visitante=s["visitante"], gm=s["gm"], gv=s["gv"])
+            else:
+                j["obs"].append(f"o Soccerway dá o {s['mandante']} em casa ({s['mandante']} {s['gm']}-{s['gv']} {s['visitante']})")
+        if j.get("rodada") is None and s["rodada"]:
+            j["rodada"] = s["rodada"]
+        if j["rodada"] in regras:
+            if j["data"] != s["data"]:
+                j["obs"].append(f"data do Soccerway (a RSSSF dá {j['data']}: {regras[j['rodada']]})")
+                j["data"] = s["data"]
+        elif not j["data"] and s["data"]:
+            j["data"] = s["data"]
+            j["obs"] = [o.replace(" (sem a data)", "") for o in j["obs"]] + ["data do Soccerway"]
+        elif j["data"]:
+            if j["data"] == s["data"]:
+                d_ig += 1
+            else:
+                d_dif += 1
+                j["obs"].append(f"o Soccerway dá {s['data']}")
+    n_regra = sum(1 for j in jl if j["rodada"] in regras and any("data do Soccerway (a RSSSF" in o for o in j["obs"]))
+    if n_regra:
+        rods = " e ".join(str(x) for x in sorted(regras))
+        r["obs"].append(f"rodadas {rods}: {n_regra} jogos com a data do Soccerway ({next(iter(regras.values()))})")
+    for j in jl:   # a rodada da regra sem jogo no Soccerway: sem a data
+        if j["rodada"] in regras and id(j) not in usados and j["data"]:
+            j["obs"].append(f"sem a data ({regras[j['rodada']]})")
+            j["data"] = None
+    # os pares repetidos com o mesmo resultado no Soccerway: a data na observação
+    por_par = defaultdict(list)
+    for s in ambiguos:
+        por_par[(s["mandante"], s["visitante"], s["gm"], s["gv"])].append(s)
+    for (m, v, gm, gv), ss in por_par.items():
+        datas = " e ".join(x["data"] for x in ss)
+        for j in jl:
+            if frozenset((j["mandante"], j["visitante"])) == frozenset((m, v)) and id(j) not in usados:
+                j["obs"] = [o.replace(" (sem a data)", "") for o in j["obs"]]
+                j["obs"].append(f"sem a data: o Soccerway dá os dois jogos do par com o {m} em casa e {gm}-{gv} ({datas}); não "
+                                "dá para saber qual é qual")
+    # jogos que faltam na matriz da Wikipédia (o par sem os dois jogos)
+    if r["fonte_jogos"] == "Wikipédia" and esp:
+        novos = [s for s in sw if id(s) not in casado and id(s) not in amb and n_par[frozenset((s["mandante"], s["visitante"]))] < 2
+                 and not mesmo_mando[(s["mandante"], s["visitante"])]]
+        if novos and len(jl) + len(novos) <= esp:
+            for s in novos:
+                s["obs"].append("a matriz da Wikipédia não tem o jogo: do Soccerway")
+            liga = liga + novos
+            r["obs"].append(f"{len(novos)} jogo(s) que a matriz da Wikipédia não tem, pelo Soccerway: "
+                            + "; ".join(f"{s['mandante']} {s['gm']}-{s['gv']} {s['visitante']} ({s['data']})" for s in novos))
+    com_data = sum(1 for s in sw if id(s) in casado)
+    if r["fonte_jogos"] == "Wikipédia":
+        r["obs"] = [o.replace("), sem a data", "); a data e a rodada pelo Soccerway, onde ele tem o jogo") for o in r["obs"]]
+    r["conf"]["Soccerway"] = (ok, dif)
+    r["obs"].append(f"Soccerway (a página só mostra os {len(sw)} últimos jogos): {com_data} jogos casados"
+                    + (f"; data igual à da RSSSF em {d_ig}, diferente em {d_dif}" if d_ig or d_dif else ""))
+    return liga
+
+
 def autores(j: dict) -> tuple[list[dict], str]:
     if not j["gm"] and not j["gv"]:   # 0-0: o colchete só tem a temperatura ou o pênalti perdido
         return [], ""
@@ -497,6 +659,9 @@ def classificacao(tp: str, of: dict, tab: list, liga: list, pv: int | None, r: d
             obs_linha[x["clube"]] = "participante (a RSSSF só tem a lista dos clubes)"
         elif x.get("pos") is None and r["fonte_tabela"] == "RSSSF":   # "-.": excluído no meio da temporada
             obs_linha[x["clube"]] = "excluído no meio da temporada (RSSSF: sem posição)"
+        if x["clube"] in REBAIXADO.get(tp, {}):
+            caiu = True
+            obs_linha[x["clube"]] = "rebaixado: " + REBAIXADO[tp][x["clube"]]
         sit = "campeao" if camp and x["clube"] == camp else "rebaixado" if caiu else ""
         clf.append({"posicao": i, "clube": x["clube"], "jogos": x["jogos"], "vitorias": x["v"], "empates": x["e"], "derrotas": x["d"],
                     "gols_pro": x["gp"], "gols_contra": x["gc"], "pontos": x["pontos"], "ajuste_pontos": ajuste,
@@ -592,7 +757,9 @@ def main() -> None:
                 if not j.get("vencedor"):
                     obs.append("decidido fora de campo: placar dado" + (f"; {j['campo'][0]}-{j['campo'][1]} em campo" if j.get("campo") else "")
                                + (f" (RSSSF: {j['obs_fonte']})" if j.get("obs_fonte") else ""))
-            pa_l.append({"id": pid, "temporada": tp, "fase": j["fase"], "grupo": j["grupo"], "rodada": j["rodada"], "data": j["data"],
+            # D-228: o jogo com intervalo de datas fica sem data no pacote (o 1º dia só serviu para a ordem e o id)
+            pa_l.append({"id": pid, "temporada": tp, "fase": j["fase"], "grupo": j["grupo"], "rodada": j["rodada"],
+                         "data": None if j.get("entre") else j["data"],
                          "hora": j.get("hora"), "mandante": j["mandante"], "visitante": j["visitante"], "gols_mandante": j["gm"],
                          "gols_visitante": j["gv"], "penaltis_mandante": j["pm"], "penaltis_visitante": j["pv"],
                          "resultado_especial": esp, "estadio": None, "cidade": "", "publico": j.get("publico"),

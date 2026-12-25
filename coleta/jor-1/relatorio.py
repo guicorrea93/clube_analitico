@@ -32,7 +32,9 @@ anos sem liga (1948, 1953, 1957, 1958, 1967 a 1969 e 2019/20).
 confrontos de 1980 a 1990; as rodadas com as datas e os autores de 1998 em diante); ogol (competição "liga-jordania",
 jogos de 2017/18 em diante, `data/coleta/jor-1/ogol/` e `data/cache/ogol-jor-1/`); Wikipédia em inglês (artigos das
 temporadas, com a tabela de 1970 em diante e, em parte, a matriz de resultados; os artigos dos clubes, em
-`data/coleta/jor-1/wikipedia/`).
+`data/coleta/jor-1/wikipedia/`); Soccerway (pendências de fonte de 25/12/2026: a página de resultados de 2010/11, 2011/12
+e 2012/13, que só mostra os ~103 últimos jogos de cada temporada; `coleta/jor-1/soccerway.py`,
+`data/coleta/jor-1/soccerway/` e `data/cache/sw-jor-1/`): {sw_resumo}.
 
 **Clubes:** {n_cl}, todos da Jordânia. Nome na grafia da Wikipédia em inglês, sem "SC"/"FC", com a cidade quando o nome
 é também de um clube de outro país (Al-Faisaly de Amman, Al-Ahli de Amman, Al-Jazeera de Amman, Al-Arabi de Irbid,
@@ -44,14 +46,17 @@ Al-Sarhan, Al-Hussein ≠ Shabab Al-Hussein, Al-Ramtha ≠ Ittihad Al-Ramtha.
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado; jogo abandonado sem placar dado fica de fora. Jogos: a
 RSSSF (as rodadas, com a data, e a tabela de confrontos, sem a data, juntas: o mesmo mando e o mesmo placar é o mesmo
 jogo; o resto da tabela de confrontos entra sem a data); o ogol em 2025/26 e para conferir; a matriz da Wikipédia em
-2011/12 (sem jogos na RSSSF nem no ogol), sem a data. O desempate do título (1972, 1977, 1996/97, 2011/12) na fase
+2011/12 (sem jogos na RSSSF nem no ogol), com a data e a rodada do Soccerway onde ele tem o jogo; o Soccerway em 2010/11
+(a RSSSF só tem a tabela). Intervalo de datas na página (regra D-228, 25/12/2026: "Round 1 [Apr 20-22]", "[Nov 8,9]"):
+o jogo fica sem data, com "data entre ... (a página dá só o intervalo)" na observação ({d228}). O desempate do título (1972, 1977, 1996/97, 2011/12) na fase
 "Desempate do título". Correções com prova em `coleta/jor-1/explicacoes.py`. Classificação: a tabela final da RSSSF (a da
 Wikipédia em 1996/97, quando a RSSSF só tem os pontos), com o campeão em cima; 2003/04 em fases (`parte2.py`). Pontos por
 vitória tirados da tabela. Rebaixado: o marcado na tabela. Artilheiro: a soma dos gols com autor quando ao menos 95% dos
 gols têm autor.
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; os placares da
-RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
+RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia; o Soccerway contra os jogos da RSSSF (2012/13) e da
+matriz da Wikipédia (2011/12), no placar e na data.
 
 **Edições sem jogos:** {sem_jogos}.
 
@@ -71,7 +76,16 @@ def main() -> None:
     por = Counter(p["temporada"] for p in part)
     sem = [e["temporada"] for e in ed if not por[e["temporada"]]]
     tit = Counter(e["campeao"] for e in ed if e["campeao"])
-    out = [CABECALHO.format(n_ed=len(ed), n_cl=len(clubes), n_j=len(part), n_g=len(gols),
+    d228 = Counter(p["temporada"] for p in part if "data entre" in p["observacao"])
+    d228_txt = f"{sum(d228.values())} jogos: " + ", ".join(f"{t} {n}" for t, n in sorted(d228.items())) if d228 else "nenhum jogo"
+    sw_t = Counter(p["temporada"] for p in part if p["fonte"] == "Soccerway")
+    sw_d = Counter(p["temporada"] for p in part if "data do Soccerway" in p["observacao"])
+    sw_resumo = "; ".join(x for x in (
+        f"{sw_t['2010/11']} jogos de 2010/11 (de 110)" if sw_t["2010/11"] else "",
+        f"2011/12, a data de {sw_d['2011/12'] + sw_t['2011/12']} jogos e os {sw_t['2011/12']} que a matriz da Wikipédia não tem"
+        if sw_t["2011/12"] else "",
+        f"2012/13, a data das rodadas 14 e 15 ({sw_d['2012/13']} jogos)" if sw_d["2012/13"] else "") if x)
+    out = [CABECALHO.format(n_ed=len(ed), n_cl=len(clubes), n_j=len(part), n_g=len(gols), d228=d228_txt, sw_resumo=sw_resumo,
                             titulos=", ".join(f"{c} {n}" for c, n in tit.most_common()),
                             sem_jogos=f"{len(sem)} ({', '.join(sem)})").strip(), "",
            "| Temporada | Clubes | Jogos | Gols | c/ autor | Fonte dos jogos | Campeão | Vice |", "|---|---|---|---|---|---|---|---|"]

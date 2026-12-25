@@ -15,7 +15,12 @@ artigos dos clubes na Wikipédia em inglês (data/coleta/jor-1/wikipedia/clubes/
   2009/10, o mesmo artigo); Al-Jalil = Al-Jaleel; Al-Sarhan = "Sama Al-Sarhan" ("also known as Sama Al-Sarhan");
   Shabab Al-Aqaba = "Al-Aqaba" da RSSSF; Al-Fuheis = "Al-Fahis" (2000); Al-Russeifa = "Al-Rusayfi" (1995/96);
 - a confirmar: Shabab Al-Ordon = Al-Qadisiya ("established in 2002, but originated from its club Al-Qadisiyah"; a RSSSF
-  conta os títulos sob um só nome, "Shabab Al-Ordon Al-Qadisiya", e o clube guarda o "Al-Qadisiya" no nome oficial);
+  conta os títulos sob um só nome, "Shabab Al-Ordon Al-Qadisiya", e o clube guarda o "Al-Qadisiya" no nome oficial).
+  Onde se procurou, sem prova da fusão ou da refundação (24 e 25/12/2026; cópias em data/cache/ident-jor-1/ e
+  data/cache/wiki-ar-jor-1/): os artigos en e ar do clube (a ar só dá a fundação em 2002, pelo guia de entidades civis
+  civilsociety-jo.net, organização 444, e diz que o clube vem do Al-Qadisiya); o site oficial (shababalordonclub.com,
+  "نبذة عن النادي" e outras páginas, pelo Wayback: não fala do Al-Qadisiya); os artigos ar das temporadas (copiam a RSSSF); o site da federação (jfa.jo: só as notícias da temporada
+  atual) e o kooora (só a temporada atual na página; as antigas, de 2007/08 em diante, só pelo aplicativo);
 - separados: Moghayer Al-Sarhan ≠ Al-Sarhan (dois artigos); Al-Hussein (Irbid) ≠ Shabab Al-Hussein (Amman) ≠ Al-Sheikh
   Hussein; Al-Ramtha ≠ Ittihad Al-Ramtha; Al-Shabab (1970-1971) ≠ Shabab Al-Hussein ≠ Shabab Al-Ordon.
 """

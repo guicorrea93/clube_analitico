@@ -11,6 +11,8 @@
   com a divergência.
 - TABELA_RSSSF: diferenças entre a tabela da RSSSF e os jogos que ficam (explicadas), por temporada (a chave
   "temporada/assunto" para uma segunda nota).
+- DATA_SOCCERWAY: rodadas da RSSSF com a data errada que ficam com a data do Soccerway; REBAIXADO: rebaixado que a
+  tabela não marca (pendências de fonte, 25/12/2026).
 """
 from __future__ import annotations
 
@@ -24,9 +26,17 @@ AWD: dict = {}
 JOGO_CORRIGE: dict = {}
 AWD_SEM_GOLS: set = set()
 # rodadas da RSSSF com a data repetida de outra (fica sem a data): temporada -> {rodada: motivo}
-SEM_DATA_RODADA = {
-    "2012/13": {15: "a RSSSF dá 20/01/2013 a todos os jogos das rodadas 14 e 15 (cada clube com dois jogos no dia); a 13 é "
-                    "de 15 a 17/01 e a 16 de 07/02: a data repetida é a da 15, que fica sem a data"},
+SEM_DATA_RODADA: dict = {}
+# rodadas da RSSSF com a data errada que ficam com a data do Soccerway (o mesmo mando e o mesmo placar; pendências de
+# fonte, 25/12/2026): temporada -> {rodada: motivo}. Antes a 15 de 2012/13 ficava sem a data (SEM_DATA_RODADA).
+_R14_15 = ("a RSSSF repete \"[Jan 20]\" em cada dia das rodadas 14 e 15 de 2012/13 (cada clube com dois jogos em "
+           "20/01/2013); o Soccerway, que dá a mesma data da RSSSF nos outros 92 jogos com data que as duas têm, põe a 14 "
+           "de 20 a 22/01 e a 15 de 25 a 28/01")
+DATA_SOCCERWAY = {"2012/13": {14: _R14_15, 15: _R14_15}}
+# rebaixado que a tabela não marca (a nota da linha é "Relegation Playoff"): temporada -> {clube: motivo}
+REBAIXADO = {
+    "2010/11": {"Al-Hussein de Irbid": "perdeu a repescagem para o Kfarsoum (3-1, 25/04/2011; RSSSF: \"Hussein relegated\"; "
+                                       "Wikipédia ar: rebaixado)"},
 }
 TABELA_RSSSF: dict = {
     "1984": "os jogos da tabela de confrontos dão ao Al-Nasr 4-9-9, 27-34 e ao Ain Karem 6-7-9, 19-28, e a tabela da RSSSF, "

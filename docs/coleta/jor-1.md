@@ -15,7 +15,9 @@ anos sem liga (1948, 1953, 1957, 1958, 1967 a 1969 e 2019/20).
 confrontos de 1980 a 1990; as rodadas com as datas e os autores de 1998 em diante); ogol (competição "liga-jordania",
 jogos de 2017/18 em diante, `data/coleta/jor-1/ogol/` e `data/cache/ogol-jor-1/`); Wikipédia em inglês (artigos das
 temporadas, com a tabela de 1970 em diante e, em parte, a matriz de resultados; os artigos dos clubes, em
-`data/coleta/jor-1/wikipedia/`).
+`data/coleta/jor-1/wikipedia/`); Soccerway (pendências de fonte de 25/12/2026: a página de resultados de 2010/11, 2011/12
+e 2012/13, que só mostra os ~103 últimos jogos de cada temporada; `coleta/jor-1/soccerway.py`,
+`data/coleta/jor-1/soccerway/` e `data/cache/sw-jor-1/`): 103 jogos de 2010/11 (de 110); 2011/12, a data de 101 jogos e os 2 que a matriz da Wikipédia não tem; 2012/13, a data das rodadas 14 e 15 (11 jogos).
 
 **Clubes:** 40, todos da Jordânia. Nome na grafia da Wikipédia em inglês, sem "SC"/"FC", com a cidade quando o nome
 é também de um clube de outro país (Al-Faisaly de Amman, Al-Ahli de Amman, Al-Jazeera de Amman, Al-Arabi de Irbid,
@@ -27,18 +29,21 @@ Al-Sarhan, Al-Hussein ≠ Shabab Al-Hussein, Al-Ramtha ≠ Ittihad Al-Ramtha.
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado; jogo abandonado sem placar dado fica de fora. Jogos: a
 RSSSF (as rodadas, com a data, e a tabela de confrontos, sem a data, juntas: o mesmo mando e o mesmo placar é o mesmo
 jogo; o resto da tabela de confrontos entra sem a data); o ogol em 2025/26 e para conferir; a matriz da Wikipédia em
-2011/12 (sem jogos na RSSSF nem no ogol), sem a data. O desempate do título (1972, 1977, 1996/97, 2011/12) na fase
+2011/12 (sem jogos na RSSSF nem no ogol), com a data e a rodada do Soccerway onde ele tem o jogo; o Soccerway em 2010/11
+(a RSSSF só tem a tabela). Intervalo de datas na página (regra D-228, 25/12/2026: "Round 1 [Apr 20-22]", "[Nov 8,9]"):
+o jogo fica sem data, com "data entre ... (a página dá só o intervalo)" na observação (89 jogos: 1998 61, 1999 28). O desempate do título (1972, 1977, 1996/97, 2011/12) na fase
 "Desempate do título". Correções com prova em `coleta/jor-1/explicacoes.py`. Classificação: a tabela final da RSSSF (a da
 Wikipédia em 1996/97, quando a RSSSF só tem os pontos), com o campeão em cima; 2003/04 em fases (`parte2.py`). Pontos por
 vitória tirados da tabela. Rebaixado: o marcado na tabela. Artilheiro: a soma dos gols com autor quando ao menos 95% dos
 gols têm autor.
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; os placares da
-RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
+RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia; o Soccerway contra os jogos da RSSSF (2012/13) e da
+matriz da Wikipédia (2011/12), no placar e na data.
 
-**Edições sem jogos:** 34 (1944, 1945, 1946, 1947, 1949, 1950, 1951, 1952, 1954, 1955, 1956, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1970, 1971, 1973, 1974, 1975, 1976, 1978, 1979, 1991/92, 1992/93, 1993/94, 1994/95, 1995/96, 1997, 2010/11).
+**Edições sem jogos:** 33 (1944, 1945, 1946, 1947, 1949, 1950, 1951, 1952, 1954, 1955, 1956, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1970, 1971, 1973, 1974, 1975, 1976, 1978, 1979, 1991/92, 1992/93, 1993/94, 1994/95, 1995/96, 1997).
 
-**Resumo:** 4016 jogos, 1836 gols com autor; sem cartões (nenhuma fonte acessível os tem).
+**Resumo:** 4121 jogos, 1836 gols com autor; sem cartões (nenhuma fonte acessível os tem).
 
 | Temporada | Clubes | Jogos | Gols | c/ autor | Fonte dos jogos | Campeão | Vice |
 |---|---|---|---|---|---|---|---|
@@ -101,8 +106,8 @@ RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 | 2007/08 | 10 | 90 | 267 | 0 | RSSSF | Al-Wehdat | Al-Faisaly de Amman |
 | 2008/09 | 10 | 90 | 242 | 0 | RSSSF | Al-Wehdat | Shabab Al-Ordon |
 | 2009/10 | 12 | 132 | 339 | 0 | RSSSF | Al-Faisaly de Amman | Al-Wehdat |
-| 2010/11 | 10 | 0 | 0 | 0 | nenhuma | Al-Wehdat | Al-Faisaly de Amman |
-| 2011/12 | 12 | 131 | 362 | 0 | Wikipédia | Al-Faisaly de Amman | Al-Ramtha |
+| 2010/11 | 11 | 103 | 271 | 0 | Soccerway | Al-Wehdat | Al-Faisaly de Amman |
+| 2011/12 | 12 | 133 | 370 | 0 | Wikipédia | Al-Faisaly de Amman | Al-Ramtha |
 | 2012/13 | 12 | 132 | 361 | 0 | RSSSF | Shabab Al-Ordon | Al-Wehdat |
 | 2013/14 | 12 | 132 | 335 | 0 | RSSSF | Al-Wehdat | Al-Faisaly de Amman |
 | 2014/15 | 12 | 132 | 261 | 0 | RSSSF | Al-Wehdat | Al-Jazeera de Amman |
@@ -383,6 +388,7 @@ RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - Jogos: RSSSF.
 - campeonato abandonado (RSSSF: "apparently abandoned"); a tabela no momento do abandono.
 - a tabela da RSSSF dá 13 jogos ao Shabab Al-Hussein com 3-4-5 (12); os jogos dão 3-5-5; a Wikipédia, 12 jogos.
+- 61 jogos sem data: a rodada da RSSSF dá só o intervalo de dias ("Round 1 [Apr 20-22]"; regra D-228, 25/12/2026: "data entre ..." na observação do jogo).
 - sem campeão: campeonato abandonado (RSSSF: "apparently abandoned"); a classificação é a tabela no momento do abandono.
 - Shabab Al-Ordon: -2 ponto(s) na tabela (RSSSF; punição ou bônus).
 - Diferenças: tabela, Shabab Al-Hussein: RSSSF {'jogos': 13, 'vitorias': 3, 'empates': 4, 'derrotas': 5, 'gols_pro': 14, 'gols_contra': 22}, jogos {'jogos': 13, 'vitorias': 3, 'empates': 5, 'derrotas': 5, 'gols_pro': 14, 'gols_contra': 22}; tabela RSSSF x Wikipédia, Shabab Al-Hussein: 13 3-4-5 14-22 x 12 3-4-5 14-22.
@@ -391,6 +397,7 @@ RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 
 - Formato: pontos corridos, 12 clubes.
 - Jogos: RSSSF.
+- 28 jogos sem data: a rodada da RSSSF dá só o intervalo de dias ("Round 1 [Apr 20-22]"; regra D-228, 25/12/2026: "data entre ..." na observação do jogo).
 - Diferenças: tabela RSSSF x Wikipédia, Al-Ahli de Amman: 22 11-4-7 54-48 x 22 11-4-7 47-29.
 
 ### 2000
@@ -459,19 +466,30 @@ RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 
 ### 2010/11
 
-- Formato: pontos corridos, 10 clubes (sem jogos: só a tabela final).
-- Jogos: nenhuma.
+- Formato: pontos corridos, 11 clubes (jogos incompletos).
+- Jogos: Soccerway.
+- o Al-Ahli de Amman desistiu no meio da temporada e os jogos dele foram anulados (RSSSF: "withdrew, all matches annulled"; o Soccerway não os tem); o Kfarsoum e o Al-Hussein de Irbid empataram em 10º e foram à repescagem (Kfarsoum 3-1, fora do pacote, como as outras repescagens).
+- 103 jogos do Soccerway (a RSSSF só tem a tabela; a página do Soccerway só mostra os últimos jogos da temporada).
+- faltam 7 jogos (os primeiros da temporada, que a página do Soccerway não mostra: Al-Arabi de Irbid x Shabab Al-Ordon, Al-Baqa'a x Al-Hussein de Irbid, Al-Jazeera de Amman x Al-Baqa'a, Al-Ramtha x Kfarsoum, Al-Yarmouk de Amman x Al-Hussein de Irbid, Mansheyat Bani Hasan x Al-Wehdat, Shabab Al-Ordon x Al-Ramtha); o que falta a cada clube na tabela da RSSSF cabe neles (nenhum clube passa da tabela).
 
 ### 2011/12
 
-- Formato: pontos corridos, 12 clubes, com desempate do título (jogos incompletos).
+- Formato: pontos corridos, 12 clubes, com desempate do título.
 - Jogos: Wikipédia.
-- jogos da matriz de resultados da Wikipédia (a RSSSF e o ogol não têm os jogos), sem a data.
+- jogos da matriz de resultados da Wikipédia (a RSSSF e o ogol não têm os jogos); a data e a rodada pelo Soccerway, onde ele tem o jogo.
+- Shabab Al-Ordon x Al-Jalil: placar do Soccerway (3-1; a matriz da Wikipédia dá 1-1), com o qual a tabela da RSSSF fecha.
+- 2 jogo(s) que a matriz da Wikipédia não tem, pelo Soccerway: Al-Jalil 5-1 Kfarsoum (2011-10-20); Al-Baqa'a 0-0 Al-Yarmouk de Amman (2011-10-20).
+- Soccerway (a página só mostra os 103 últimos jogos): 99 jogos casados.
+- Soccerway: 99 placares iguais, 0 diferentes.
 
 ### 2012/13
 
 - Formato: pontos corridos, 12 clubes.
 - Jogos: RSSSF.
+- Al-Wehdat x Shabab Al-Hussein (2012-11-26): mando do Soccerway (a RSSSF dá o Shabab Al-Hussein em casa nos dois jogos).
+- rodadas 14 e 15: 11 jogos com a data do Soccerway (a RSSSF repete "[Jan 20]" em cada dia das rodadas 14 e 15 de 2012/13 (cada clube com dois jogos em 20/01/2013); o Soccerway, que dá a mesma data da RSSSF nos outros 92 jogos com data que as duas têm, põe a 14 de 20 a 22/01 e a 15 de 25 a 28/01).
+- Soccerway (a página só mostra os 104 últimos jogos): 104 jogos casados; data igual à da RSSSF em 92, diferente em 0.
+- Soccerway: 104 placares iguais, 0 diferentes.
 
 ### 2013/14
 

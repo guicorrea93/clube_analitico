@@ -432,6 +432,7 @@
 "obs": [
 "campeonato abandonado (RSSSF: \"apparently abandoned\"); a tabela no momento do abandono",
 "a tabela da RSSSF dá 13 jogos ao Shabab Al-Hussein com 3-4-5 (12); os jogos dão 3-5-5; a Wikipédia, 12 jogos",
+"61 jogos sem data: a rodada da RSSSF dá só o intervalo de dias (\"Round 1 [Apr 20-22]\"; regra D-228, 25/12/2026: \"data entre ...\" na observação do jogo)",
 "sem campeão: campeonato abandonado (RSSSF: \"apparently abandoned\"); a classificação é a tabela no momento do abandono",
 "Shabab Al-Ordon: -2 ponto(s) na tabela (RSSSF; punição ou bônus)"
 ],
@@ -444,7 +445,9 @@
 "difs": [
 "tabela RSSSF x Wikipédia, Al-Ahli de Amman: 22 11-4-7 54-48 x 22 11-4-7 47-29"
 ],
-"obs": [],
+"obs": [
+"28 jogos sem data: a rodada da RSSSF dá só o intervalo de dias (\"Round 1 [Apr 20-22]\"; regra D-228, 25/12/2026: \"data entre ...\" na observação do jogo)"
+],
 "conf": {},
 "fonte_jogos": "RSSSF",
 "formato": "pontos corridos, 12 clubes"
@@ -558,26 +561,47 @@
 {
 "temporada": "2010/11",
 "difs": [],
-"obs": [],
+"obs": [
+"o Al-Ahli de Amman desistiu no meio da temporada e os jogos dele foram anulados (RSSSF: \"withdrew, all matches annulled\"; o Soccerway não os tem); o Kfarsoum e o Al-Hussein de Irbid empataram em 10º e foram à repescagem (Kfarsoum 3-1, fora do pacote, como as outras repescagens)",
+"103 jogos do Soccerway (a RSSSF só tem a tabela; a página do Soccerway só mostra os últimos jogos da temporada)",
+"faltam 7 jogos (os primeiros da temporada, que a página do Soccerway não mostra: Al-Arabi de Irbid x Shabab Al-Ordon, Al-Baqa'a x Al-Hussein de Irbid, Al-Jazeera de Amman x Al-Baqa'a, Al-Ramtha x Kfarsoum, Al-Yarmouk de Amman x Al-Hussein de Irbid, Mansheyat Bani Hasan x Al-Wehdat, Shabab Al-Ordon x Al-Ramtha); o que falta a cada clube na tabela da RSSSF cabe neles (nenhum clube passa da tabela)"
+],
 "conf": {},
-"fonte_jogos": "nenhuma",
-"formato": "pontos corridos, 10 clubes (sem jogos: só a tabela final)"
+"fonte_jogos": "Soccerway",
+"formato": "pontos corridos, 11 clubes (jogos incompletos)"
 },
 {
 "temporada": "2011/12",
 "difs": [],
 "obs": [
-"jogos da matriz de resultados da Wikipédia (a RSSSF e o ogol não têm os jogos), sem a data"
+"jogos da matriz de resultados da Wikipédia (a RSSSF e o ogol não têm os jogos); a data e a rodada pelo Soccerway, onde ele tem o jogo",
+"Shabab Al-Ordon x Al-Jalil: placar do Soccerway (3-1; a matriz da Wikipédia dá 1-1), com o qual a tabela da RSSSF fecha",
+"2 jogo(s) que a matriz da Wikipédia não tem, pelo Soccerway: Al-Jalil 5-1 Kfarsoum (2011-10-20); Al-Baqa'a 0-0 Al-Yarmouk de Amman (2011-10-20)",
+"Soccerway (a página só mostra os 103 últimos jogos): 99 jogos casados"
 ],
-"conf": {},
+"conf": {
+"Soccerway": [
+99,
+0
+]
+},
 "fonte_jogos": "Wikipédia",
-"formato": "pontos corridos, 12 clubes, com desempate do título (jogos incompletos)"
+"formato": "pontos corridos, 12 clubes, com desempate do título"
 },
 {
 "temporada": "2012/13",
 "difs": [],
-"obs": [],
-"conf": {},
+"obs": [
+"Al-Wehdat x Shabab Al-Hussein (2012-11-26): mando do Soccerway (a RSSSF dá o Shabab Al-Hussein em casa nos dois jogos)",
+"rodadas 14 e 15: 11 jogos com a data do Soccerway (a RSSSF repete \"[Jan 20]\" em cada dia das rodadas 14 e 15 de 2012/13 (cada clube com dois jogos em 20/01/2013); o Soccerway, que dá a mesma data da RSSSF nos outros 92 jogos com data que as duas têm, põe a 14 de 20 a 22/01 e a 15 de 25 a 28/01)",
+"Soccerway (a página só mostra os 104 últimos jogos): 104 jogos casados; data igual à da RSSSF em 92, diferente em 0"
+],
+"conf": {
+"Soccerway": [
+104,
+0
+]
+},
 "fonte_jogos": "RSSSF",
 "formato": "pontos corridos, 12 clubes"
 },

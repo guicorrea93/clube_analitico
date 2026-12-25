@@ -10,7 +10,12 @@ a da lista de campeões da RSSSF ("1980", "1991/92", "2020/21").
   colchetes tiradas da observação;
 - ogol(tp): jogos do calendário do ogol (só algumas temporadas; só a liga; sem os sem placar), com a hora passada para a
   de Amã (_hora);
-- wiki_tabela(tp), wiki_resultados(tp): a tabela e a matriz de resultados do artigo da temporada na Wikipédia (wiki.py).
+- wiki_tabela(tp), wiki_resultados(tp): a tabela e a matriz de resultados do artigo da temporada na Wikipédia (wiki.py);
+- soccerway(tp): os jogos da página de resultados do Soccerway (soccerway.py; 2010/11 a 2012/13, pendências de fonte de
+  25/12/2026).
+
+D-228 (25/12/2026): o jogo sob um cabeçalho com intervalo de datas na RSSSF ("Round 1 [Apr 20-22]", 1998 e 1999) leva
+"entre" (os dois dias) e a nota "data entre ..."; a data do 1º dia fica só por dentro (ordem dos jogos e ids).
 """
 from __future__ import annotations
 
@@ -23,6 +28,7 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI))
 import ler_rsssf  # noqa: E402
+import soccerway as sw  # noqa: E402
 import wiki  # noqa: E402
 from clubes_jor import clube  # noqa: E402
 from explicacoes import OGOL_CORRIGE, SEM_DATA_RODADA  # noqa: E402
@@ -94,7 +100,11 @@ def rsssf_jogos(tp: str, p: dict | None = None, todos: bool = False) -> list[dic
         rod = re.match(r"(?i)round\s+(\d+)", j["secao"])
         desempate = bool(DESEMPATE.match(j["secao"]) or DESEMPATE.match(j["bloco"]))
         pen = re.search(r"(\d+)-(\d+)\s*pen", j["obs"]) if desempate else None
-        saida.append(_novo(m, v, j["gm"], j["gv"], j["data"], "RSSSF", fid, publico=publico,
+        # D-228 (25/12/2026): o jogo da rodada com intervalo de datas ("Round 1 [Apr 20-22]") guarda o 1º dia só para a
+        # ordem dos jogos; o pacote grava a data vazia, com a nota (importar.py)
+        ent = j.get("entre")
+        saida.append(_novo(m, v, j["gm"], j["gv"], j["data"], "RSSSF", fid, publico=publico, entre=ent,
+                           obs=[ler_rsssf.entre(*ent)] if ent else [],
                            rodada=int(rod.group(1)) if rod else None, autores=autores, obs_fonte=j["obs"],
                            secao=j["secao"], bloco=j["bloco"], awd=j.get("awd", False), campo=j.get("campo"),
                            perna=j.get("perna"), fase="Desempate do título" if desempate else "Liga",
@@ -219,6 +229,19 @@ def ogol_sem_placar(tp: str) -> list[dict]:
     """Jogos do calendário do ogol sem placar (ADI adiado, DA decisão administrativa, SUSP suspenso, ANU anulado)."""
     return [dict(o, mandante=_c(o["mandante"], tp), visitante=_c(o["visitante"], tp)) for o in _ogol_bruto(tp)
             if FASE_OGOL.match(o.get("fase") or "") and o.get("gols_mandante") is None]
+
+
+def soccerway(tp: str) -> list[dict]:
+    """Os jogos da liga na página de resultados do Soccerway (soccerway.py: 2010/11, 2011/12 e 2012/13, só os ~103
+    últimos de cada temporada), sem a "Play Out" (repescagem ou desempate do título), com a data de Amã e a rodada."""
+    saida = []
+    for o in sw.jogos(tp):
+        if "play" in o["fase"].lower() or o["gm"] is None:
+            continue
+        rod = re.search(r"(\d+)", o["rodada"] or "")
+        saida.append(_novo(_c(o["mandante"], tp), _c(o["visitante"], tp), o["gm"], o["gv"], o["data"], "Soccerway",
+                           f"soccerway:{o['id']}", rodada=int(rod.group(1)) if rod else None))
+    return saida
 
 
 def wiki_tabela(tp: str) -> list[dict]:
