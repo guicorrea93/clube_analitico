@@ -343,6 +343,10 @@ def _turnos_2012(t: str) -> str:
 
 
 _POR_PAGINA: list[tuple[str, list]] = [
+    # 1974: a "CLASSIFICAÇÃO FINAL" tem a coluna do saldo (SG) antes dos pontos, e o leitor tomava o saldo pelos pontos
+    # (BRDF1-002, revisão de 23/12: a classificação de 1974 é a publicada)
+    ("df1974.htm", [(r"(?m)^([ \t]*\d+[º.][ \t]*\D+?(?:[ \t]+\d+){6})[ \t]+-?\d+([ \t]+\d+)[ \t]*$", r"\1\2",
+                     "coluna do saldo antes dos pontos na classificação final")]),
     ("df2012.htm", [(_turnos_2012, None, "os dois turnos de 2012, com a semifinal, a final e a decisão do 5º lugar (as taças) "
                                          "de cada um")]),
     # 1995: o mesmo clube dos dois lados; o adversário é o que falta (a final do 1º turno é Guará x Gama, e a rodada de

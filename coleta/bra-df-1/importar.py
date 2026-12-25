@@ -1205,6 +1205,19 @@ def classificacao(ano: int, partidas: list[Partida], tabs: list[tuple], ajustes:
         if bate >= 0.9 * len(camp) and (not campeao or topo[0] == campeao) and (not vice or topo[1:] == [vice] or co):
             ordem = list(linhas) + [c for c in ordem if c not in linhas]
             fonte = "RSSSF (classificação geral publicada)"
+    # a classificação final publicada vale com os números dela, quando a federação refez a contagem e os jogos ficam com o
+    # placar de campo (CLASSIFICACAO_PUBLICADA; 1974, BRDF1-002)
+    numeros_pub: dict[str, tuple] = {}
+    if str(ano) in CLASSIFICACAO_PUBLICADA:
+        pub = [(tb, linhas, ni) for tb, linhas, ni in tabs if len(linhas) >= len(camp)]
+        if pub and (not campeao or list(pub[-1][1])[0] == campeao):
+            tb, linhas, ni = pub[-1]
+            pts_pub = {ni[r["nome"]]: r["pts"] for r in tb.linhas if r["nome"] in ni}
+            numeros_pub = {c: (*v, pts_pub[c]) for c, v in linhas.items() if c in pts_pub}
+            ordem = list(linhas) + [c for c in ordem if c not in linhas]
+            fonte = f"RSSSF (classificação final publicada: {CLASSIFICACAO_PUBLICADA[str(ano)]})"
+        else:
+            PARAR.append(f"{ano}: CLASSIFICACAO_PUBLICADA sem a tabela geral que comece pelo campeão")
     # clube com os jogos anulados pela federação depois do campeonato: vai para o fim da classificação (NO_FIM)
     fim = [c for c in ordem if nome(c) in NO_FIM.get(str(ano), {})]
     if fim:
@@ -1212,9 +1225,10 @@ def classificacao(ano: int, partidas: list[Partida], tabs: list[tuple], ajustes:
         log.append(f"{ano}: no fim da classificação: {', '.join(nome(c) for c in fim)} (NO_FIM)")
     saida = []
     for i, c in enumerate(ordem, 1):
-        x = camp[c]
-        saida.append({"pos": i, "clube": c, "j": x[0], "v": x[1], "e": x[2], "d": x[3], "gp": x[4], "gc": x[5], "pts": pts(c),
-                      "ajuste": ajustes.get(c, 0), "fonte": fonte})
+        x = numeros_pub.get(c) or camp[c]
+        saida.append({"pos": i, "clube": c, "j": x[0], "v": x[1], "e": x[2], "d": x[3], "gp": x[4], "gc": x[5],
+                      "pts": x[6] if c in numeros_pub else pts(c), "ajuste": 0 if c in numeros_pub else ajustes.get(c, 0),
+                      "fonte": fonte})
     return saida
 
 
@@ -1324,6 +1338,12 @@ VICES_MANUAIS: dict[str, tuple[str, str]] = {
 }
 # clube que vai para o fim da classificação (jogos anulados pela federação depois do campeonato): temporada -> {nome:
 # motivo}
+# classificação final publicada que vale com os números dela (a federação reverteu resultados e refez a contagem; os jogos
+# ficam com o placar de campo): temporada -> motivo
+CLASSIFICACAO_PUBLICADA: dict[str, str] = {
+    "1974": "a federação reverteu os pontos do CEUB (débito) e dos jogos do Unidos de Sobradinho (desistiu antes do 2º "
+            "turno) e deu aos adversários os do Luziânia (abandonou); os jogos ficam com o placar de campo (BRDF1-002)",
+}
 NO_FIM: dict[str, dict[str, str]] = {
     "1976": {"CEUB": "o CEUB desistiu no 3º turno e a federação anulou todas as suas partidas, com os pontos para os "
                      "adversários (notas da página)"},
@@ -1334,6 +1354,9 @@ SEM_VICE: dict[str, str] = {
 }
 # observação de cada edição (coluna "observacao" de edicoes.csv)
 OBS_EDICAO: dict[str, list[str]] = {
+    "1974": ["classificação pela \"CLASSIFICAÇÃO FINAL\" da página: a federação reverteu os pontos do CEUB (débito) e "
+             "dos jogos do Unidos de Sobradinho (desistiu) e deu aos adversários os do Luziânia (abandonou); os jogos ficam "
+             "com o placar de campo (BRDF1-002)"],
     **{a: [f"jogos do Futebol Nacional (D-60): {m}"] for a, m in __import__("edicoes").FUTEBOL_NACIONAL.items()},
     "1960": ["vice dividido entre Guará e Planalto, os dois com 10 pontos (tabela da página, Futebol Nacional e Wikipédia)"],
     "1964": ["campeonato profissional; o amador do mesmo ano é a edição \"1964 Amador\""],

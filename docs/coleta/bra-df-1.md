@@ -37,7 +37,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1971 | RSSSF | 5 | 20 (0) | 49 | 49 | 1 / 0 | Colombo | RSSSF (classificação geral publicada) |
 | 1972 | RSSSF | 7 | 44 (0) | 117 | 115 | 0 / 0 | Serviço Gráfico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1973 | RSSSF | 10 | 84 (0) | 230 | 230 | 0 / 1 | CEUB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1974 | RSSSF | 7 | 31 (0) | 87 | 87 | 0 / 1 | Taguatinga | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1974 | RSSSF | 7 | 31 (0) | 87 | 87 | 0 / 1 | Taguatinga | RSSSF (classificação final publicada: a federação reverteu os pontos do CEUB (débito) e dos jogos do Unidos de Sobradinho (desistiu antes do 2º turno) e deu aos adversários os do Luziânia (abandonou); os jogos ficam com o placar de campo (BRDF1-002)) |
 | 1975 | RSSSF | 8 | 58 (0) | 175 | 168 | 0 / 1 | Sobradinho | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1976 | RSSSF | 8 | 67 (0) | 173 | 173 | 1 / 0 | Brasília | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1977 | RSSSF | 6 | 36 (0) | 92 | 92 | 1 / 0 | Brasília | RSSSF (classificação geral publicada) |

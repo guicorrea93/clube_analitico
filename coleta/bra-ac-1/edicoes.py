@@ -26,7 +26,11 @@ RELATORIO = RAIZ / "docs" / "coleta" / f"{SLUG}.md"
 DOIS_EM_1962 = ("1962 Territorial", "1962 Estadual")
 TEMPORADAS = [x for a in (1919, 1920, 1921, 1928, 1930, *range(1935, 2027))
               for x in (DOIS_EM_1962 if a == 1962 else (str(a),))]
-NAO_OFICIAIS: dict[str, str] = {}
+# 1919-1946, antes da Federação Acreana de Desportos (1947): edições não oficiais, com jogos e participações e sem título
+# (D-178 B, decisão do Guilherme de 23/12, como a D-10; BRAC1-001): a federação conta os títulos desde 1947 ("Futebol
+# Acreano em Revista", FFAC 2011, pelo Campeões do Futebol); a RSSSF e a Wikipédia contam desde 1919
+NAO_OFICIAIS: dict[str, str] = {t: "antes da Federação Acreana de Desportos (1947); a federação conta os títulos desde "
+                                   "1947 (D-178)" for t in TEMPORADAS if int(t[:4]) <= 1946}
 AMADORA = range(1919, 1989)   # era amadora (o último campeonato amador é o de 1988, pelo Futebol Nacional)
 
 # edições sem jogos: só campeão e vice (escopo de 22/12/2026): sem página da RSSSF e com 0 a 2 jogos em todas as fontes

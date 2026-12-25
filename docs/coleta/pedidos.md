@@ -3737,3 +3737,47 @@ pacotes dos estaduais: o filtro da lista de arquivos não aceitava o "1" de "bra
 
 **Agente 1:** recarregar os 27 estaduais, a Série C, a Série D, a Copa do Brasil e a A2. **Revisão:** os ids acima ficam
 para reconferir.
+
+
+## Parecer da revisão de 23/12 (13 estaduais): os 17 altos — 25/12/2026
+
+Ordem do Guilherme de 25/12: primeiro os 17 altos dos estaduais novos (`docs/revisao/recado-rc6-2026-12-15.md`, seção
+"Agente 2, coleta Brasil (23/12)"), com as decisões D-176 a D-194. Situação de cada um, conferida no pacote:
+
+| id | feito em | como está no pacote |
+|---|---|---|
+| BRPB1-001 | parte 1 (`09984b23`) | PB 1932 vice Internacional (`VICE_PELA_TABELA`; tabela da página e Futebol Nacional) |
+| BRPB1-011 | parte 1 | os 11 W.O. de 1936-1937 com o vencedor certo; 1937 Palmeiras 6º e Pitaguares 7º, como a página |
+| BRRO1-001 | parte 1 | os 8 W.O. "W0-0" de 1992-1996 entram; RO 1996 Ariquemes 4º |
+| BRDF1-001 | parte 1 | os 11 W.O. ("X WO x 0 Y", "won") entram: 1970 1, 1973 6, 1974 1, 1975 1, 1988 2 |
+| BRPI1-009 | parte 2 (`7074a002`) | rebaixados 2016, 2020, 2023, 2024 e 2026 |
+| BRAC1-004 | parte 2 + hoje | rebaixados 2015, 2016, 2024 e 2026; hoje 2018 (São Francisco) e 2019 (São Francisco e Náuas), pela regra da página, como a sugestão (eles jogam o ano seguinte; `mesmo_jogando`) |
+| BRES1-001 | parte 2 | rebaixados 1988, 2008 (com o CTE Colatina), 2018, 2025 e 2026 |
+| BRES1-002 | parte 2 | 1996 sem rebaixado (cancelado) |
+| BRTO1-001 | parte 2 | rebaixados 2009 (os 4 últimos, a página), 2018, 2020 e 2026 |
+| BRAP1-001 | parte 2 | rebaixados 2024 e 2026; 2007 sem (cancelado) |
+| BRMA1-001 | parte 6 (`f416554f`) | MA 1980 vice Maranhão, 3º Moto Club; a fase final à parte |
+| BRRN1-001 | parte 7 (`b1516f86` e `e9559478`) | RN 2002 vice Coríntians-RN |
+| BRPI1-001 | hoje | D-176 A: a lista fica; a divergência do Bola n@ Área e do Campeões do Futebol na observação das 10 edições |
+| BRAC1-001 | hoje | D-178 B: as 17 edições de 1919-1946 do pacote com `oficial` "não" e o aviso na observação (os títulos contam desde 1947) |
+| BRRN1-002 | hoje | D-180 B: 1920 América/ABC, 1921 Centro (Atlético Potiguar)/ABC e 1926 América/ABC co-campeões, sem vice, com nota; 1924 como está |
+| BRRN1-003 | hoje | D-181 B: vice 1998 América-RN e 2000 São Gonçalo-RN, com nota |
+| BRDF1-002 | hoje | 1974 pela "CLASSIFICAÇÃO FINAL" publicada: 1º Pioneira 20, 2º Jaguar 16, 3º CEUB 9, 4º Humaitá 8, 5º Relações Exteriores 7, 6º Unidos 0, 7º Luziânia 0; os jogos com o placar de campo e nota da reversão |
+
+**Também hoje:**
+- **Edição só com pódio e título dividido:** o vice da lista não pode ser um co-campeão. O RN 1926 tinha o ABC campeão e vice.
+  Os vices dados por decisão em título dividido ficam (BA 1938, BA 1999, SP 1973).
+- **DF 1974:** a coluna do saldo (SG) da tabela era lida como os pontos.
+
+**Mudam:** AC, DF, PI, RN; os outros 23 estaduais iguais. Teste de carga OK nos 4.
+
+**Para o Guilherme (regra de 25/12, vice sem decisão):** antes desta regra, as partes 6 e 7 mudaram vices sem decisão D-
+própria, pelos achados da revisão:
+- **título dividido sem vice (D-07; RC5-005/006, BRSE1-003):** SE 1982 (o Confiança sai), CE 1992 (o Guarani de Juazeiro
+  sai) e PR 1980 (o Londrina sai);
+- **pela página:** MA 1980 Maranhão (BRMA1-001), MA 1927 Sampaio Corrêa e 1928 Luso Brasileiro (BRMA1-007), RN 2002
+  Coríntians (BRRN1-001).
+
+Se algum deve voltar, é só dizer.
+
+**Agente 1:** recarregar AC, DF, PI e RN (depois da reconferência). **Revisão:** os 17 ids acima ficam para reconferir.

@@ -98,7 +98,8 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
     import rsssf_ac1
     from edicoes import ano_de as _ano_de, pagina_rsssf as _pagina
     _txt = lambda t: rsssf.texto(_ano_de(t), _pagina(t)) if rsssf_ac1.tem_pagina(t) else ""
-    rebaixamento.calcular(edicoes, _txt, rebaixados_rsssf, nome, log)
+    # 2018 e 2019: os últimos caem pela regra da página, embora joguem o ano seguinte (BRAC1-004, revisão de 23/12)
+    rebaixamento.calcular(edicoes, _txt, rebaixados_rsssf, nome, log, mesmo_jogando=frozenset({"2018", "2019"}))
     for ano, e in edicoes.items():
         ps = e["partidas"]
         pref = "fn" if str(ano) in edicoes_fn.FUTEBOL_NACIONAL else "rsssf"   # D-60: nomes do Futebol Nacional
@@ -202,6 +203,8 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
         fontes = " + ".join(x for x, ok in (("Futebol Nacional" if pref == "fn" else "RSSSF Brasil", bool(e["rs"])), ("ogol", bool(e["og"])),
                                                ("ESPN", any("espn:" in p.fonte_id for p in ps)), ("Wikipédia", bool(e.get("ajustes_wiki")))) if ok)
         obs = list(OBS_EDICAO.get(str(ano), []))
+        if str(ano) in NAO_OFICIAIS:   # edição não oficial (D-178, como a D-10): o aviso na observação
+            obs.insert(0, f"edição não oficial, sem título: {NAO_OFICIAIS[str(ano)]}")
         nome_campeao = nome(campeao) if campeao else ""
         if not ps and str(ano) in PODIO_SEM_JOGOS:   # edição sem jogos em nenhuma fonte: campeão e vice das listas
             cods = [codigo_podio(c) for c in PODIO_SEM_JOGOS[str(ano)] if c]
@@ -210,6 +213,8 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
                 if bruto.startswith("rs:") and not any(not k.startswith("rsssf:" + bruto[3:] + "|") for k in nomes_fonte[c]):
                     nomes_fonte[c][f"rsssf:{bruto[3:]}"].append(ano)
             nome_campeao, vice = nome(cods[0]), (nome(cods[1]) if len(cods) > 1 else "")
+            if vice in CAMPEOES_DIVIDIDOS.get(str(ano), []):   # o co-campeão não é vice (D-07; RN 1926: o ABC
+                vice = ""                                     # era co-campeão e vice; BA 1938 fica com o Galícia)
             fontes, num_clubes = "RSSSF Brasil (lista de campeões) + Wikipédia + Futebol Nacional (resumo da competição)", ""
             obs.insert(0, "edição sem jogos em nenhuma fonte; campeão pelas três listas (RSSSF, Wikipédia e Futebol Nacional); "
                           + ("vice pela Wikipédia e pelo Futebol Nacional" if vice else "vice indefinido (a Wikipédia e o "

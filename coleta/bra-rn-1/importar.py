@@ -1260,7 +1260,12 @@ VICES_RSSSF: dict[str, str] = {}
 CAMPEOES_MANUAIS: dict[str, tuple[str, str]] = {}
 # títulos divididos (D-07): temporada -> clubes campeões; o 1º fica em campeao e o outro na coluna co_campeao de
 # edicoes.csv (formato do agente 1, 23/11)
-CAMPEOES_DIVIDIDOS: dict[str, list[str]] = {"1925": ["Alecrim", "ABC"]}   # escopo (16/12): Alecrim em campo, ABC no tribunal
+CAMPEOES_DIVIDIDOS: dict[str, list[str]] = {
+    "1925": ["Alecrim", "ABC"],   # escopo (16/12): Alecrim em campo, ABC no tribunal
+    # D-180 B (decisão do Guilherme de 23/12; BRRN1-002): títulos divididos com o ABC, como a Wikipédia en, o Bola n@ Área
+    # e o Campeões do Futebol (o ABC fica com 57, a conta das três e da Wikipédia pt); a lista da RSSSF e o Futebol
+    # Nacional dão um campeão só; 1924 fica como está
+    "1920": ["América-RN", "ABC"], "1921": ["Atlético Potiguar", "ABC"], "1926": ["América-RN", "ABC"]}
 # edições sem jogos (edicoes.SEM_JOGOS): temporada -> (campeão, vice), cada um o código do ogol ou "rs:<nome>" (como em
 # NOME_CODIGO; vice vazio: indefinido). Campeão pela lista da RSSSF (rncamp.htm) e pela Wikipédia; vice pela Wikipédia
 # (1922-1935, 1961-1963, 1969 e 1970 saíram em 09/12/2026: jogos do Futebol Nacional, D-60)
@@ -1295,12 +1300,16 @@ VICE_PELA_TABELA: dict[str, str] = {
     **{a: "tabela e as três listas: o mesmo clube (Centro Esportivo Natalense, depois Atlético Potiguar)" for a in ("1919", "1920")},
     "1934": "tabela, RSSSF e Futebol Nacional (América); a Wikipédia dá o Sport Club Natal",
     "1981": "tabela, RSSSF e Futebol Nacional (ABC); a Wikipédia dá o Baraúnas",
-    "2000": "tabela, RSSSF e Futebol Nacional (América); a Wikipédia dá o São Gonçalo",
 }
 VICES_MANUAIS: dict[str, tuple[str, str]] = {
     # o vice da RSSSF e do Futebol Nacional (duas das três listas); a Wikipédia e o 2º da tabela dão outro (escopo de 16/12)
     "1997": ("América-RN", "RSSSF e Futebol Nacional; a Wikipédia e o 2º da tabela dão o Potiguar"),
-    "1998": ("Baraúnas", "RSSSF e Futebol Nacional; a Wikipédia e o 2º da tabela dão o América"),
+    # 1998 e 2000: o ABC ganhou os dois turnos; vice é quem ficou atrás dele na fase decisiva (D-181 B, decisão do
+    # Guilherme de 23/12, pela D-56c; BRRN1-003); a lista da RSSSF e o Futebol Nacional davam o Baraúnas e o América
+    "1998": ("América-RN", "2º da 2ª fase e da \"Combined Table\" da página (37 pts; Baraúnas 30); Bola n@ Área, Campeões "
+                           "do Futebol e Wikipédia (D-181)"),
+    "2000": ("São Gonçalo-RN", "2º do quadrangular final do 2º turno da página (8 pts; América 4º); Bola n@ Área, Campeões do "
+                               "Futebol e Wikipédia (D-181)"),
     # 2002 saiu: a página traz a final (Coríntians 4-4 1-1 América), e o ABC caiu na semifinal; a lista da RSSSF e o
     # Futebol Nacional erram juntos (BRRN1-001, revisão de 23/12, item 8: quando a página traz a final, ela vence as listas)
 }
@@ -1311,7 +1320,17 @@ NO_FIM: dict[str, dict[str, str]] = {}
 SEM_VICE: dict[str, str] = {}
 # observação de cada edição (coluna "observacao" de edicoes.csv)
 OBS_EDICAO: dict[str, list[str]] = {
-    "1921": ["vice dividido entre ABC e América (RSSSF e Futebol Nacional)"],
+    "1920": ["título dividido entre América e ABC (D-180, D-07): Wikipédia en e as listas que dão o ABC 57 títulos; a lista "
+             "da RSSSF e o Futebol Nacional dão só o América"],
+    "1921": ["título dividido entre o Centro Esportivo Natalense (Atlético Potiguar) e o ABC (D-180, D-07): Bola n@ Área, "
+             "Campeões do Futebol e Wikipédia en; a lista da RSSSF e o Futebol Nacional dão só o Centro (e o vice dividido "
+             "entre ABC e América)"],
+    "1926": ["título dividido entre América e ABC (D-180, D-07): Campeões do Futebol e Wikipédia en (\"tie for champion\"); "
+             "a lista da RSSSF e o Futebol Nacional dão o América campeão e o ABC vice"],
+    "1998": ["vice: o América, 2º da fase decisiva (o ABC ganhou os dois turnos; D-181, D-56c); a lista da RSSSF e o "
+             "Futebol Nacional dão o Baraúnas"],
+    "2000": ["vice: o São Gonçalo, 2º do quadrangular final do 2º turno (o ABC ganhou os dois turnos; D-181, D-56c); a "
+             "lista da RSSSF e o Futebol Nacional dão o América"],
     "1924": ["vice indefinido: a RSSSF não dá, o Futebol Nacional dá o América e a Wikipédia o ABC"],
     "1925": ["título dividido entre Alecrim e ABC: o Alecrim ganhou em campo e o ABC no tribunal, e a liga não oficializou "
              "o campeonato (RSSSF; D-07)"],

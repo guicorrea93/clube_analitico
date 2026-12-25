@@ -10,7 +10,7 @@ Para o agente de coleta Brasil (agente 2) que for continuar este trabalho. Leia 
 Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
 Última atualização: 25/12/2026 (revisão de 23/12, item 2: rebaixados pelo texto da página; item 3: punições e bônus
-pelas tabelas publicadas; item 5: datas; item 6: junção com o ogol; item 7: fases e classificação; item 8: vice; item 9: outros; D-228; seção 6, "Rebaixados pelo texto da página",
+pelas tabelas publicadas; item 5: datas; item 6: junção com o ogol; item 7: fases e classificação; item 8: vice; item 9: outros; D-228; os 17 altos; seção 6, "Rebaixados pelo texto da página",
 "Punições e bônus pelas tabelas publicadas", "Datas", "Junção com o ogol", "Fases e classificação", "Vice e linhas que o
 leitor engolia" e "Outros"). Antes: 23/12/2026 (Potiguar, `bra-rn-1`; RC5-100; D-67; CL4-022 e amistosos do Catarinense; RC5-009; Paraibano, `bra-pb-1`; Maranhense, `bra-ma-1`; Sergipano, `bra-se-1`; Sul-Mato-Grossense, `bra-ms-1`; Brasiliense, `bra-df-1`; Roraimense, `bra-rr-1`; Rondoniense, `bra-ro-1`; Acreano, `bra-ac-1`; Piauiense, `bra-pi-1`; Tocantinense, `bra-to-1`; Amapaense, `bra-ap-1`; Capixaba, `bra-es-1`; páginas do Internet Archive conferidas com o site; revisão de 23/12, itens 1 e 4 (linhas não lidas, pênaltis e
 prorrogação; seção 6, "Linhas que o leitor não lê"); seção 3, item 1).
@@ -1193,6 +1193,19 @@ paralelo, um lê o arquivo no meio da gravação do outro (JSONDecodeError).
 - **D-228 (`rsssf.ler`):** intervalo de datas na página ("[Feb 5-7]", "[Mar 31-Apr 2]") deixa o jogo sem data, com
   "data entre 05/02 e 07/02 (a página dá só o intervalo)" na nota. Se o ogol tem o dia, vale o dia do ogol (como em
   todo jogo sem data na página).
+
+**Altos da revisão de 23/12 nos estaduais novos (25/12)**
+- **Decisões aplicadas:** D-176 (PI, divergência das listas na observação de 10 edições das ligas); D-178 (AC 1919-1946
+  não oficiais, `NAO_OFICIAIS` em `edicoes.py`, aviso na observação); D-180 (RN 1920, 1921 e 1926 títulos divididos com o
+  ABC); D-181 (RN vice 1998 América-RN e 2000 São Gonçalo-RN, `VICES_MANUAIS`).
+- **`CLASSIFICACAO_PUBLICADA` (DF):** a classificação final publicada vale com os números dela quando a federação refez a
+  contagem e os jogos ficam com o placar de campo (1974, BRDF1-002). A coluna SG da tabela sai em `_POR_PAGINA`.
+- **`rebaixamento.calcular(..., mesmo_jogando=...)`:** temporadas em que a regra "os N últimos" vale para quem joga a
+  edição seguinte (AC 2018 e 2019, BRAC1-004).
+- **Pódio de edição sem jogos com título dividido:** o vice da lista não pode ser um co-campeão (RN 1926). Título
+  dividido com vice dado por decisão fica (BA 1938 Galícia, BA 1999 Conquista, SP 1973 Palmeiras).
+- **Regra de 25/12:** o que mudar campeão, vice ou títulos sem decisão já dada volta ao Guilherme antes, com as opções e a
+  prova.
 
 ## 7. Decisões do Guilherme já tomadas
 

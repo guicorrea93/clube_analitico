@@ -1122,7 +1122,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2018,1º Turno,1,SC Humaitá,5,0,1,0,0,1,1,3,meio
 2018,1º Turno,1,Vasco da Gama-AC,6,0,1,0,0,1,1,3,meio
 2018,1º Turno,1,Andirá-AC,7,0,1,0,0,1,0,3,meio
-2018,1º Turno,1,São Francisco FC-AC,8,0,1,0,0,1,0,8,meio
+2018,1º Turno,1,São Francisco FC-AC,8,0,1,0,0,1,0,8,rebaixamento
 2018,1º Turno,2,Atlético-AC,1,6,2,2,0,0,10,0,meio
 2018,1º Turno,2,Galvez EC,2,6,2,2,0,0,8,2,meio
 2018,1º Turno,2,Rio Branco-AC,3,6,2,2,0,0,6,0,meio
@@ -1130,7 +1130,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2018,1º Turno,2,Vasco da Gama-AC,5,0,2,0,0,2,1,5,meio
 2018,1º Turno,2,SC Humaitá,6,0,2,0,0,2,1,6,meio
 2018,1º Turno,2,Andirá-AC,7,0,2,0,0,2,1,8,meio
-2018,1º Turno,2,São Francisco FC-AC,8,0,2,0,0,2,1,10,meio
+2018,1º Turno,2,São Francisco FC-AC,8,0,2,0,0,2,1,10,rebaixamento
 2018,1º Turno,3,Atlético-AC,1,9,3,3,0,0,11,0,meio
 2018,1º Turno,3,Plácido de Castro,2,9,3,3,0,0,7,3,meio
 2018,1º Turno,3,Galvez EC,3,6,3,2,0,1,8,3,meio
@@ -1138,7 +1138,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2018,1º Turno,3,SC Humaitá,5,3,3,1,0,2,3,7,meio
 2018,1º Turno,3,Andirá-AC,6,3,3,1,0,2,2,8,meio
 2018,1º Turno,3,Vasco da Gama-AC,7,0,3,0,0,3,2,7,meio
-2018,1º Turno,3,São Francisco FC-AC,8,0,3,0,0,3,1,11,meio
+2018,1º Turno,3,São Francisco FC-AC,8,0,3,0,0,3,1,11,rebaixamento
 2018,1º Turno,4,Plácido de Castro,1,10,4,3,1,0,7,3,meio
 2018,1º Turno,4,Atlético-AC,2,9,4,3,0,1,12,2,meio
 2018,1º Turno,4,Rio Branco-AC,3,9,4,3,0,1,9,3,meio
@@ -1146,7 +1146,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2018,1º Turno,4,SC Humaitá,5,6,4,2,0,2,6,7,meio
 2018,1º Turno,4,Vasco da Gama-AC,6,3,4,1,0,3,5,8,meio
 2018,1º Turno,4,Andirá-AC,7,3,4,1,0,3,3,11,meio
-2018,1º Turno,4,São Francisco FC-AC,8,0,4,0,0,4,1,14,meio
+2018,1º Turno,4,São Francisco FC-AC,8,0,4,0,0,4,1,14,rebaixamento
 2020,2º Turno,1,Andirá-AC,1,3,1,1,0,0,4,2,meio
 2020,2º Turno,1,São Francisco FC-AC,2,3,1,1,0,0,3,1,meio
 2020,2º Turno,1,Rio Branco-AC,3,3,1,1,0,0,2,0,meio

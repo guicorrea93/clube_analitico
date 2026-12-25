@@ -203,6 +203,8 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
             cods = [codigo_podio(c) for c in PODIO_SEM_JOGOS[str(ano)] if c]
             usados.update(cods)
             nome_campeao, vice = nome(cods[0]), (nome(cods[1]) if len(cods) > 1 else "")
+            if vice in CAMPEOES_DIVIDIDOS.get(str(ano), []):   # o co-campeão não é vice (D-07; RN 1926: o ABC
+                vice = ""                                     # era co-campeão e vice; BA 1938 fica com o Galícia)
             fontes, num_clubes = "Wikipédia", ""
             obs.insert(0, "edição sem jogos")
         co_campeao = " / ".join(n for n in CAMPEOES_DIVIDIDOS.get(str(ano), []) if n != nome_campeao)

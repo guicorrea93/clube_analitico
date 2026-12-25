@@ -531,13 +531,12 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - 6 tabelas da página com um jogo por clube (retrato parcial de mata-mata) ficam fora da conferência
 - mando invertido no ogol — RSSSF Atlético-AC 0-1 Rio Branco-AC, ogol Rio Branco-AC 1-0 Atlético-AC (2018-04-01); fica a RSSSF
-- "O pior time no somatório geral é rebaixad" na página, mas São Francisco FC-AC joga a edição seguinte: não marcado
+- rebaixados pela regra escrita na página (os últimos da classificação final): São Francisco FC-AC
 
 ### 2019
 
 - 6 tabelas da página com um jogo por clube (retrato parcial de mata-mata) ficam fora da conferência
-- "Os 2 últimos colocados serão rebaixad" na página, mas São Francisco FC-AC joga a edição seguinte: não marcado
-- "Os 2 últimos colocados serão rebaixad" na página, mas Náuas joga a edição seguinte: não marcado
+- rebaixados pela regra escrita na página (os últimos da classificação final): Náuas, São Francisco FC-AC
 
 ### 2020
 

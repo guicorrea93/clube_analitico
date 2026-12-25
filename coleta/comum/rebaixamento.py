@@ -114,7 +114,9 @@ def _grupos_1a_fase(e: dict) -> dict[str, list[str]]:
     return saida
 
 
-def calcular(edicoes: dict, texto_de, marcas_de, nome, log: list[str]) -> None:
+def calcular(edicoes: dict, texto_de, marcas_de, nome, log: list[str], mesmo_jogando: frozenset = frozenset()) -> None:
+    """mesmo_jogando: temporadas em que a regra "os N últimos" vale também para quem joga a edição seguinte (a revisão
+    pediu, pela página: Acreano 2018 e 2019, BRAC1-004)."""
     temporadas = list(edicoes)
     textos: dict = {}
 
@@ -187,7 +189,7 @@ def calcular(edicoes: dict, texto_de, marcas_de, nome, log: list[str]) -> None:
                     destino = regra
                 prox = _clubes(seguinte) if seguinte is not None else None
                 for c in candidatos:
-                    if prox is not None and c in prox:
+                    if prox is not None and c in prox and str(t) not in mesmo_jogando:
                         log.append(f"{t}: \"{m[0][:50]}\" na página, mas {nome(c)} joga a edição seguinte: não marcado")
                     else:
                         destino.add(c)

@@ -207,6 +207,8 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
                 if bruto.startswith("rs:") and not any(not k.startswith("rsssf:" + bruto[3:] + "|") for k in nomes_fonte[c]):
                     nomes_fonte[c][f"rsssf:{bruto[3:]}"].append(ano)
             nome_campeao, vice = nome(cods[0]), (nome(cods[1]) if len(cods) > 1 else "")
+            if vice in CAMPEOES_DIVIDIDOS.get(str(ano), []):   # o co-campeão não é vice (D-07; RN 1926: o ABC
+                vice = ""                                     # era co-campeão e vice; BA 1938 fica com o Galícia)
             fontes, num_clubes = "RSSSF Brasil (lista de campeões) + Wikipédia + Futebol Nacional (resumo da competição)", ""
             # Amapaense: as de 3 a 9 jogos no Futebol Nacional (edicoes.TRES_A_NOVE) e o 1972 (a RSSSF dá título dividido)
             import importar as _imp

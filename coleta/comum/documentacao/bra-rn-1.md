@@ -197,12 +197,13 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Observações das edições:**
 
-- 1921: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia; vice dividido entre ABC e América (RSSSF e Futebol Nacional)
+- 1920: título dividido entre América e ABC (D-180, D-07): Wikipédia en e as listas que dão o ABC 57 títulos; a lista da RSSSF e o Futebol Nacional dão só o América
+- 1921: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia; título dividido entre o Centro Esportivo Natalense (Atlético Potiguar) e o ABC (D-180, D-07): Bola n@ Área, Campeões do Futebol e Wikipédia en; a lista da RSSSF e o Futebol Nacional dão só o Centro (e o vice dividido entre ABC e América)
 - 1922: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
 - 1923: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
 - 1924: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia; vice indefinido: a RSSSF não dá, o Futebol Nacional dá o América e a Wikipédia o ABC
 - 1925: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia; título dividido entre Alecrim e ABC: o Alecrim ganhou em campo e o ABC no tribunal, e a liga não oficializou o campeonato (RSSSF; D-07)
-- 1926: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
+- 1926: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia; título dividido entre América e ABC (D-180, D-07): Campeões do Futebol e Wikipédia en ("tie for champion"); a lista da RSSSF e o Futebol Nacional dão o América campeão e o ABC vice
 - 1928: a Wikipédia diz que o campeonato não foi concluído; a RSSSF e o Futebol Nacional dão o ABC campeão
 - 1929: a Wikipédia diz que o campeonato não foi concluído; a RSSSF e o Futebol Nacional dão o ABC campeão
 - 1935: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
@@ -213,6 +214,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1941: jogos do Futebol Nacional (D-60): a RSSSF Brasil não tem a página
 - 1945: jogos do Futebol Nacional (D-60): a RSSSF Brasil não tem a página
 - 1946: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
+- 1998: vice: o América, 2º da fase decisiva (o ABC ganhou os dois turnos; D-181, D-56c); a lista da RSSSF e o Futebol Nacional dão o Baraúnas
+- 2000: vice: o São Gonçalo, 2º do quadrangular final do 2º turno (o ABC ganhou os dois turnos; D-181, D-56c); a lista da RSSSF e o Futebol Nacional dão o América
 
 ## 6. Campeões, acessos, rebaixados e punições
 
@@ -268,7 +271,11 @@ Registradas nos módulos de `coleta/bra-rn-1/`; cada uma também aparece no rela
 
 ### Observações das edições (`importar.OBS_EDICAO`)
 
-- **1921:** vice dividido entre ABC e América (RSSSF e Futebol Nacional)
+- **1920:** título dividido entre América e ABC (D-180, D-07): Wikipédia en e as listas que dão o ABC 57 títulos; a lista da RSSSF e o Futebol Nacional dão só o América
+- **1921:** título dividido entre o Centro Esportivo Natalense (Atlético Potiguar) e o ABC (D-180, D-07): Bola n@ Área, Campeões do Futebol e Wikipédia en; a lista da RSSSF e o Futebol Nacional dão só o Centro (e o vice dividido entre ABC e América)
+- **1926:** título dividido entre América e ABC (D-180, D-07): Campeões do Futebol e Wikipédia en ("tie for champion"); a lista da RSSSF e o Futebol Nacional dão o América campeão e o ABC vice
+- **1998:** vice: o América, 2º da fase decisiva (o ABC ganhou os dois turnos; D-181, D-56c); a lista da RSSSF e o Futebol Nacional dão o Baraúnas
+- **2000:** vice: o São Gonçalo, 2º do quadrangular final do 2º turno (o ABC ganhou os dois turnos; D-181, D-56c); a lista da RSSSF e o Futebol Nacional dão o América
 - **1924:** vice indefinido: a RSSSF não dá, o Futebol Nacional dá o América e a Wikipédia o ABC
 - **1925:** título dividido entre Alecrim e ABC: o Alecrim ganhou em campo e o ABC no tribunal, e a liga não oficializou o campeonato (RSSSF; D-07)
 - **1928:** a Wikipédia diz que o campeonato não foi concluído; a RSSSF e o Futebol Nacional dão o ABC campeão
@@ -361,6 +368,9 @@ Registradas nos módulos de `coleta/bra-rn-1/`; cada uma também aparece no rela
 ### Títulos divididos (D-07) (`importar.CAMPEOES_DIVIDIDOS`)
 
 - **1925:** Alecrim / ABC
+- **1920:** América-RN / ABC
+- **1921:** Atlético Potiguar / ABC
+- **1926:** América-RN / ABC
 
 ### Páginas da RSSSF corrigidas na leitura (`rsssf.CORRECOES`, registradas em `coleta/bra-rn-1/rsssf_*.py`)
 

@@ -1338,6 +1338,21 @@ OBS_EDICAO: dict[str, list[str]] = {
              "vice: Fluminense (Wikipédia e a página do Futebol Nacional: final Fluminense 2-2 e 0-2 Piauí, \"Fluminense "
              "vice-campeão\"); o resumo do Futebol Nacional dá o Altos, por erro"],
 }
+# campeões das ligas de 1916-1940 em que outra linhagem de listas, que a coleta não usa (Bola n@ Área, do almanaque, e
+# Campeões do Futebol, pelos sites da FFP), diverge das três da coleta (RSSSF, Wikipédia e Futebol Nacional): fica a das
+# três, com a divergência na observação (D-176 A; BRPI1-001, revisão de 23/12)
+_OUTRA_LINHAGEM = "o Bola n@ Área e o Campeões do Futebol (outra linhagem de listas)"
+for _a, _txt in {"1917 LSP": f"o Campeões do Futebol diz que não houve campeonato em 1917",
+                 "1919 LSP": f"o Campeões do Futebol não tem o campeonato da LSP de 1919",
+                 "1922 LSP": f"{_OUTRA_LINHAGEM} não têm o campeonato da LSP de 1922",
+                 "1926 LPET": f"{_OUTRA_LINHAGEM} dão o Parnahyba campeão",
+                 "1928 LPET": f"{_OUTRA_LINHAGEM} dão o Parnahyba campeão",
+                 "1928 LPST": f"{_OUTRA_LINHAGEM} dão o Artístico campeão",
+                 "1929 LPET": f"{_OUTRA_LINHAGEM} dão o Internacional campeão",
+                 "1929 LPST": f"{_OUTRA_LINHAGEM} dão o Tiradentes campeão",
+                 "1930 LPET": f"{_OUTRA_LINHAGEM} dão o Internacional campeão",
+                 "1930 LPST": f"{_OUTRA_LINHAGEM} dão o Tiradentes campeão"}.items():
+    OBS_EDICAO.setdefault(_a, []).append(f"campeão pelas listas da RSSSF, da Wikipédia e do Futebol Nacional; {_txt} (D-176)")
 for _a, _m in __import__("edicoes").FUTEBOL_NACIONAL.items():
     OBS_EDICAO.setdefault(_a, []).append(f"jogos do Futebol Nacional (D-60): {_m}")
 for _t in __import__("edicoes").LIGAS_TEMPORADAS:   # as ligas de cidade, sempre na frente

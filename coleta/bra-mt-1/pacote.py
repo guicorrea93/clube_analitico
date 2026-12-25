@@ -201,6 +201,8 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
                 if bruto.startswith("rs:") and not any(not k.startswith("rsssf:" + bruto[3:] + "|") for k in nomes_fonte[c]):
                     nomes_fonte[c][f"rsssf:{bruto[3:]}"].append(ano)
             nome_campeao, vice = nome(cods[0]), (nome(cods[1]) if len(cods) > 1 else "")
+            if vice in CAMPEOES_DIVIDIDOS.get(str(ano), []):   # o co-campeão não é vice (D-07; RN 1926: o ABC
+                vice = ""                                     # era co-campeão e vice; BA 1938 fica com o Galícia)
             fontes, num_clubes = "RSSSF Brasil (lista de campeões) + Wikipédia", ""
             obs.insert(0, "edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia")
         # título dividido (D-07): o outro campeão na coluna co_campeao (formato do agente 1, 23/11); depois do pódio das
