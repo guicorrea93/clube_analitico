@@ -37,7 +37,13 @@ temporadas de 1989 em diante, com a tabela e a matriz de resultados, e os artigo
 os jogos de 1987 e 1989 e a tabela de 1987, só onde fecham com a RSSSF (decisão D-98). Da revisão de 16/12/2026: o
 transfermarkt (datas de 15 jogos do ogol e os artilheiros de 2017 a 2022, `data/cache/tmart-mas-1/`), o Soccerway (o
 placar de 2001 e 3 datas de 2017 e 2019, `data/cache/sw-mas-1/`) e a Wikipédia em malaio (artilheiros). A ESPN não tem a
-liga.
+liga. Das pendências de fonte de 25/12/2026 (`coleta/mas-1/extras.py`): o transfermarkt por rodada (`tm_rodadas.py`,
+2016 a 2025/26: autores dos gols e público; `data/coleta/mas-1/transfermarkt/`, páginas em `data/cache/tm-mas-1/`), a
+Wikipédia em malaio (`wiki_ms.py`, `data/coleta/mas-1/wikipedia/ms/`: as caixas de jogo de 2009, 2012, 2016, 2017,
+2024/25 e 2025/26, com autores e público, e as matrizes de resultados de 2011 e 2012) e o Soccerway (`soccerway.py`,
+data e rodada de 2011 e 2012). Com elas entram os 182 jogos de 2011 e os 182 de 2012 (as matrizes da en e da ms, com
+o calendário do transfermarkt e as caixas da ms em 2012 e o Soccerway em 2011), que refazem a tabela da RSSSF nos 14
+clubes (o critério da D-98); 2011 tem 69 jogos sem data (rodadas 1 a 10, sem fonte com a data).
 
 **Clubes:** {n_cl}, com o país (Singapore FA e Lions XII, de Singapura; Brunei FA e DPMM, do Brunei). Nome atual (ou o
 último), sem "FC"; os times estaduais com o nome do estado. Identidade pela regra D-29 a, pelos artigos dos clubes
@@ -51,22 +57,28 @@ Melaka FC ≠ Melaka Telekom, Brunei FA ≠ DPMM, Singapore FA ≠ Lions XII.
 abandonado sem placar dado fica de fora. A liga nunca teve mata-mata: o da página é da Malaysia Cup. Jogos: da RSSSF onde
 o ogol não tem, do ogol nos outros anos; o ogol e a RSSSF são casados pelo par e pela data mais perto; onde o ogol
 discorda da RSSSF ou da matriz da Wikipédia, fica o placar que fecha a tabela da RSSSF; a data da RSSSF entra quando a do
-ogol é a do dia seguinte ou põe um clube em dois jogos no dia. Correções com prova em `coleta/mas-1/explicacoes.py`.
+ogol é a do dia seguinte ou põe um clube em dois jogos no dia. Jogo de rodada com vários dias na RSSSF ("[Apr 5,6]",
+"[Jul 24-26]", "[23/24.03]"; 40 de 1997, 35 de 1998 e 5 de 1999, sem outra fonte com o dia): sem data, com "data entre
+... (a página dá só o intervalo)" na observação (D-228, 25/12/2026; o 1º dia só ordena os jogos, e os ids não mudam).
+Autores dos gols das fontes novas só no jogo de mesmo placar e com os gols somando o placar, lado a lado; o público só
+onde o pacote não tinha. Correções com prova em `coleta/mas-1/explicacoes.py`.
 Classificação: a tabela final da RSSSF; quando ela só tem os pontos, as vitórias, empates, derrotas e gols da
 Wikipédia (1989, 1990 e 1993) ou do arquivo dimos (1987), com os pontos, a ordem e as notas da RSSSF; o campeão e o vice
 em cima. Pontos por vitória tirados da tabela, ou da época quando a tabela não tem vitórias (2 em 1983 e de 1990 a 1992;
 1999: o empate decidido nos pênaltis vale 2 ou 1). Rebaixado: o marcado na tabela da RSSSF e, fora do padrão
 (repescagem, play-off, divisão da liga em 1989, queda que a RSSSF não marca), o que a fonte chama de queda, com o motivo
 na observação (D-18); as saídas sem queda (desistência, licença negada, expulsão) com a nota da fonte. Artilheiro: a soma
-dos gols com autor quando ao menos 95% dos gols têm autor; nas outras temporadas, só onde duas fontes dão o mesmo
-jogador e os mesmos gols (D-75).
+dos gols com autor quando ao menos 95% dos gols têm autor (menos onde há autores das caixas da Wikipédia ms, que dão o
+mesmo jogador com dois nomes); onde duas fontes dão o mesmo jogador e os mesmos gols (D-75), fica o delas.
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; os placares
-do ogol contra os da RSSSF e os que ficam contra a matriz da Wikipédia.
+do ogol contra os da RSSSF e os que ficam contra a matriz da Wikipédia; os do transfermarkt (rodadas e, em 2005, o
+calendário) e os das caixas da Wikipédia ms contra os do pacote.
 
 **Edições sem jogos:** {sem_jogos}.
 
-**Resumo:** {n_j} jogos, {n_g} gols com autor; sem cartões (nenhuma fonte acessível os tem).
+**Resumo:** {n_j} jogos, {n_g} gols com autor; sem cartões (o transfermarkt por rodada só tem as expulsões, sem os
+amarelos) e sem estádio (as caixas da ms escrevem o mesmo estádio de vários jeitos).
 """
 
 

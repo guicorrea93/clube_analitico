@@ -17,6 +17,10 @@
 - GRAFIA_AUTOR: duas grafias do mesmo jogador nos autores da RSSSF: grafia -> (a que fica, motivo).
 - ARTILHEIROS: artilheiros das temporadas sem os autores de todos os gols, onde duas fontes se conferem (D-75).
 - EDICAO_OBS: observação de uma edição (temporada -> texto).
+
+Pendências de fonte de 25/12/2026: as fontes novas (transfermarkt por rodada, Wikipédia ms, Soccerway) entram pelo
+extras.py, com as conferências; aqui ficam só o artilheiro de 2025/26 (duas fontes) e a nota do de 2023. D-228: os jogos
+de rodada com vários dias (1997, 1998 e 1999) ficam sem data (ler_rsssf.intervalo e importar.py).
 """
 from __future__ import annotations
 
@@ -241,9 +245,20 @@ ARTILHEIROS = [
     {"temporada": "2021", "jogador": "Ifedayo Olusegun", "clube": "Selangor", "gols": 26, "fonte": _TM.format(s="2020")},
     {"temporada": "2022", "jogador": "Bergson da Silva", "clube": "Johor Darul Ta'zim", "gols": 29,
      "fonte": _TM.format(s="2021")},
+    # pendências de fonte de 25/12/2026: a soma dos autores do transfermarkt (páginas de rodada, saison_id 2025; os 514
+    # gols com autor, todos os jogos somando o placar) dá "Bérgson" 27, e a Wikipédia ms (Liga Super Malaysia 2025–26,
+    # Penjaring Teratas) dá Bergson 27; o nome é o dos outros anos
+    {"temporada": "2025/26", "jogador": "Bergson da Silva", "clube": "Johor Darul Ta'zim", "gols": 27,
+     "fonte": "soma dos autores do transfermarkt (514 de 514 gols; páginas de rodada, saison_id 2025) e Wikipédia ms (Liga "
+              "Super Malaysia 2025–26, Penjaring Teratas)"},
 ]
 
 EDICAO_OBS = {
+    # pendências de fonte de 25/12/2026: com os autores do transfermarkt (páginas de rodada, saison_id 2022) todos os 625
+    # gols de 2023 têm autor, e a soma (a regra da liga) dá Ayron del Valle 22, como a lista do transfermarkt; a
+    # Wikipédia ms dá 23 (antes o artilheiro ficava de fora, MAS1-021)
+    "2023": "artilheiro pela soma dos autores do transfermarkt (625 de 625 gols, todos os jogos somando o placar): Ayron "
+            "del Valle 22, como a lista do transfermarkt; a Wikipédia ms dá 23",
     # revisão de 16/12/2026 (MAS1-013): a tabela da RSSSF (malay85) termina com "-.Malacca  suspended during season;
     # results annulled"
     "1985": "o Melaka foi suspenso no meio da temporada e os resultados dele foram anulados (RSSSF malay85); a tabela tem "

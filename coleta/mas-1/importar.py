@@ -13,6 +13,11 @@
   em cima. Correções da revisão de 16/12/2026 (MAS1-001 a MAS1-022) em explicacoes.py, com a prova de cada uma.
 - Conferência: a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; RSSSF x ogol
   nos placares; os placares que ficam contra a matriz de resultados da Wikipédia.
+- Pendências de fonte de 25/12/2026 (extras.py): 2011 e 2012 com os jogos das matrizes da Wikipédia en e ms (com o
+  Soccerway, o transfermarkt e as caixas de jogo da ms), que refazem a tabela da RSSSF nos 14 clubes; autores dos gols
+  e público do transfermarkt por rodada (2016 a 2025/26) e das caixas da Wikipédia ms (2009, 2012, 2016); 2005 conferido
+  com o calendário do transfermarkt. D-228: jogo de rodada com vários dias na RSSSF (1997, 1998, 1999) vai sem data, com
+  "data entre ..." na observação; o 1º dia só ordena os jogos (os ids não mudam).
 
 Uso: python coleta/mas-1/importar.py [temporada ...]   (ex.: 1982 2005/06)
 """
@@ -28,6 +33,7 @@ from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI))
+import extras as E  # noqa: E402
 import fontes as F  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_mas import CLUBES, clube  # noqa: E402
@@ -262,8 +268,10 @@ def edicao(of: dict) -> dict:
                     r["obs"].append(f"{len(falta)} jogo(s) sem placar no ogol entraram pela RSSSF")
     elif rj or extra:
         liga, r["fonte_jogos"] = list(rj), "RSSSF"
-    else:
-        liga = []
+    else:   # 2011 e 2012: as matrizes da Wikipédia en e ms, com as outras fontes (extras.jogos_matriz; só se fecham)
+        liga = E.jogos_matriz(tp, tab, pv, r)
+        if liga:
+            r["fonte_jogos"] = "Wikipédia"
     for o in F.ogol_sem_placar(tp):   # "DA" (decisão administrativa) com o placar dado conhecido: entra como awd
         d = AWD.get((tp, o["mandante"], o["visitante"]))
         if d and o["resultado"] == "DA" and not any((j["mandante"], j["visitante"]) == (o["mandante"], o["visitante"])
@@ -373,17 +381,31 @@ def edicao(of: dict) -> dict:
     # placares que ficam x a matriz de resultados da Wikipédia
     wr = F.wiki_resultados(tp)
     if wr and liga:
-        ok = dif = 0
+        ok = dif = outro = 0
+        do_par = defaultdict(list)
+        for j in liga:
+            do_par[frozenset((j["mandante"], j["visitante"]))].append(j)
         for j in liga:
             w = wr.get((j["mandante"], j["visitante"]))
             if w is None or j.get("awd"):
                 continue
             if w == (j["gm"], j["gv"]):
                 ok += 1
-            else:
-                dif += 1
-                r["difs"].append(f"{j['data']} {j['mandante']} {j['gm']}-{j['gv']} {j['visitante']} (Wikipédia {w[0]}-{w[1]})")
+                continue
+            # 3 turnos (2005): a matriz tem uma célula por mando, e a célula pode ser a de outro jogo do par (o 2º jogo
+            # com o mesmo mando ou, trocado de lado, o do mando inverso). Pendência de fonte de 25/12/2026: o
+            # transfermarkt dá os 84 jogos de 2005 iguais aos da RSSSF (data, mando e placar; extras.conferir_tm)
+            par = do_par[frozenset((j["mandante"], j["visitante"]))]
+            if len(par) > 2 and any(x is not j and ((x["gm"], x["gv"]) if x["mandante"] == j["mandante"] else (x["gv"], x["gm"])) == w
+                                    for x in par):
+                outro += 1
+                continue
+            dif += 1
+            r["difs"].append(f"{j['data'] or 'sem data'} {j['mandante']} {j['gm']}-{j['gv']} {j['visitante']} (Wikipédia {w[0]}-{w[1]})")
         r["conf"]["Wikipédia"] = (ok, dif)
+        if outro:
+            r["obs"].append(f"a matriz de resultados da Wikipédia en tem uma célula por mando, e a temporada teve 3 turnos: em "
+                            f"{outro} jogos a célula é o placar de outro jogo do mesmo par (antes listados como diferenças)")
     liga += extra
     # autores (RSSSF)
     for j in liga:
@@ -391,6 +413,10 @@ def edicao(of: dict) -> dict:
             j["gols"], txt = autores(j)
             if txt and not j["gols"]:
                 j["gols_texto"] = txt
+    # pendências de fonte de 25/12/2026: autores e público do transfermarkt e da Wikipédia ms (extras.py); 2005 com o
+    # calendário do transfermarkt
+    E.autores(tp, liga, r)
+    E.conferir_tm(tp, [j for j in liga if j["fase"] == "Liga"], r)
     # conferência da tabela (com os jogos todos)
     n_liga = sum(1 for j in liga if j["fase"] == "Liga")
     if tab0 and pv and esperados and n_liga >= esperados:
@@ -409,6 +435,10 @@ def edicao(of: dict) -> dict:
             if w and (w["jogos"], w["v"], w["e"], w["d"], w["gp"], w["gc"]) != (x["jogos"], x["v"], x["e"], x["d"], x["gp"], x["gc"]):
                 r["difs"].append(f"tabela RSSSF x Wikipédia, {c}: {x['jogos']} {x['v']}-{x['e']}-{x['d']} {x['gp']}-{x['gc']} x "
                                  f"{w['jogos']} {w['v']}-{w['e']}-{w['d']} {w['gp']}-{w['gc']}")
+    n_entre = sum(1 for j in liga if j.get("entre"))
+    if n_entre:   # D-228 (25/12/2026)
+        r["obs"].append(f"{n_entre} jogos de rodada com vários dias na RSSSF (\"[Apr 5,6]\", \"[23/24.03]\") ficam sem data, com "
+                        "\"data entre ...\" na observação (D-228); nenhuma outra fonte dá o dia")
     r["clf"], r["pub"] = classificacao(tp, of, tab, liga, pv, r)
     r["jogos"] = liga
     r["fases"] = fases(liga, bool(tab or liga))
@@ -548,7 +578,10 @@ def main() -> None:
                 esp = "awd"
                 obs.append("decidido fora de campo: placar dado" + (f"; {j['campo'][0]}-{j['campo'][1]} em campo" if j.get("campo") else "")
                            + (f" (RSSSF: {j['obs_fonte']})" if j.get("obs_fonte") else ""))
-            pa_l.append({"id": pid, "temporada": tp, "fase": j["fase"], "grupo": j["grupo"], "rodada": j["rodada"], "data": j["data"],
+            if j.get("entre"):   # D-228 (25/12/2026): o 1º dia só ordena os jogos (o id não muda); o pacote fica sem data
+                obs.append(F.ler_rsssf.entre(*j["entre"]))
+            pa_l.append({"id": pid, "temporada": tp, "fase": j["fase"], "grupo": j["grupo"], "rodada": j["rodada"],
+                         "data": "" if j.get("entre") else j["data"],
                          "hora": j.get("hora"), "mandante": j["mandante"], "visitante": j["visitante"], "gols_mandante": j["gm"],
                          "gols_visitante": j["gv"], "penaltis_mandante": j["pm"], "penaltis_visitante": j["pv"],
                          "resultado_especial": esp, "estadio": None, "cidade": "", "publico": j.get("publico"),
@@ -566,7 +599,12 @@ def main() -> None:
             pu_l.append(dict(p, temporada=tp))
             usados.add(p["clube"])
             nomes_fonte[p["clube"]]["rsssf" if r["fonte_tabela"].startswith("RSSSF") else "wikipedia"].add((p["nome_fonte"], ini))
-        if gols_ed and autores_ed >= 0.95 * gols_ed:
+        # a soma dos autores; onde duas fontes já dão o artilheiro (explicacoes.ARTILHEIROS, D-75), fica o delas: com os
+        # autores do transfermarkt (25/12/2026) a soma de 2024/25 dá 31 (3 gols sem autor) e as duas fontes, 32. Sem a
+        # soma onde há autores das caixas da Wikipédia ms (2009, 2012, 2016): o mesmo jogador vem com dois nomes ("Francis
+        # Doe" e "Francis Doe Forkey", 2012) e a soma não fecha com a lista da própria ms (15 e 15 em 2012)
+        da_ms = any(g["fonte"] == "Wikipédia ms" for j in jogos for g in j["gols"])
+        if gols_ed and autores_ed >= 0.95 * gols_ed and not da_ms and not any(a["temporada"] == tp for a in ARTILHEIROS):
             por = defaultdict(Counter)
             for j in jogos:
                 for g in j["gols"]:

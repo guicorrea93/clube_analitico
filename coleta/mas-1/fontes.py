@@ -4,7 +4,9 @@ escrita ("1982", "2005/06").
 - rsssf_jogos(tp): jogos da página da RSSSF da temporada que são da 1ª divisão (as copas, a 2ª e a 3ª divisão e a
   repescagem ficam fora; ler_rsssf.py). A liga nunca teve mata-mata: quartas, semifinais e final na página são da
   Malaysia Cup (até 1988 a liga era a fase de classificação dela) e ficam fora; em 1989 só os "Known Results" (o
-  começo da página são os campeonatos estaduais). Os abandonados sem placar dado e os anulados ficam de fora;
+  começo da página são os campeonatos estaduais). Os abandonados sem placar dado e os anulados ficam de fora. O jogo
+  de rodada com vários dias ("[Apr 5,6]") leva os dois em "entre" e a data do 1º dia, que só serve por dentro (D-228:
+  vai ao pacote sem data);
 - rsssf_tabelas(tp): a tabela final da liga (a de mais jogos da página), com as notas entre colchetes tiradas da
   observação;
 - ogol(tp): jogos do calendário do ogol (2009, 2010 e 2013 a 2024/25; só a fase de liga, R1, R2...; sem os sem
@@ -89,7 +91,7 @@ def rsssf_jogos(tp: str) -> list[dict]:
                            prorrogacao=bool(re.search(r"(?i)aet|asdet|extra", j["obs"])), publico=publico,
                            rodada=int(rod.group(1)) if rod and fase == "Liga" else None, autores=autores,
                            obs_fonte=j["obs"], fase=fase, secao=j["secao"], bloco=j["bloco"], awd=j.get("awd", False),
-                           wo=j.get("wo", False), campo=j.get("campo")))
+                           wo=j.get("wo", False), campo=j.get("campo"), entre=j.get("entre")))
     return saida
 
 
