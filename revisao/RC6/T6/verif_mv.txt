@@ -1,0 +1,154 @@
+# RC6/T6: valores novos de veio/foi (4f43dbc1^ -> 4f43dbc1) conferidos no banco por verif_mv.py. Resumo por competição; detalhe só dos que não são cls/jogos (o detalhe inteiro sai de novo rodando verif_mv.py).
+arg-1	{'SO-NP': 5, 'jogos': 2, 'cls': 6}
+arg-2	{'cls': 66, 'SO-NP': 5, 'virou-0': 1}
+asa-1	{'jogos': 2, 'SO-NP': 1}
+asa-2	{'cls': 9}
+bra-pr-1	{'jogos': 1}
+bra-serie-b	{'cls': 98}
+bra-serie-c	{'cls': 54, 'FICOU-FORCADO(e.ac)': 63}
+bra-serie-d	{'cls': 14}
+civ-1	{'jogos': 12}
+cok-1	{'jogos': 52}
+cok-copa	{'jogos': 9}
+col-1	{'cls': 4}
+cuw-1	{'SO-NP': 3}
+dom-1	{'jogos': 11}
+ecu-1	{'cls': 2}
+ecu-2	{'cls': 1}
+fij-1	{'jogos': 3}
+fij-2	{'jogos': 134}
+guy-1	{'jogos': 13}
+hai-1	{'jogos': 9, 'SO-NP': 18}
+hun-1	{'jogos': 12}
+jam-1	{'jogos': 2}
+nzl-1	{'jogos': 175}
+nzl-2	{'jogos': 3100}
+nzl-copa	{'jogos': 1771}
+per-1	{'cls': 7, 'SO-NP': 4, 'jogos': 2}
+pur-1	{'cls': 15, 'jogos': 5, 'virou-0': 1}
+sam-1	{'jogos': 57}
+sam-2	{'jogos': 5, 'cls': 3}
+sam-copa	{'jogos': 12}
+sur-1	{'jogos': 233, 'SO-NP': 3, 'cls': 6}
+tah-1	{'jogos': 36}
+tah-2	{'jogos': 2, 'cls': 2, 'SO-NP': 3}
+tah-copa	{'jogos': 9}
+tga-1	{'jogos': 16}
+tga-2	{'jogos': 9}
+tri-1	{'SO-NP': 1}
+tuv-1	{'jogos': 7}
+tuv-copa	{'jogos': 1}
+uru-2	{'cls': 2}
+van-1	{'cls': 6, 'jogos': 2}
+van-2	{'cls': 8}
+ven-1	{'cls': 1}
+
+# detalhe (fora cls/jogos)
+arg-1	1925 Asociación	foi	Nueva Chicago	0->1	ano_olhado=1926	SO-NP		[(1, 'arg-1', 'SO-NP(12 n/p)')]
+arg-1	1925 Asociación	foi	El Porvenir	0->1	ano_olhado=1926	SO-NP		[(1, 'arg-1', 'SO-NP(11 n/p)')]
+arg-1	1925 Asociación	foi	Temperley	0->1	ano_olhado=1926	SO-NP		[(1, 'arg-1', 'SO-NP(13 n/p)')]
+arg-1	1925 Asociación	foi	Colegiales	0->1	ano_olhado=1926	SO-NP		[(1, 'arg-1', 'SO-NP(13 n/p)')]
+arg-1	1925 Asociación	foi	All Boys	0->1	ano_olhado=1926	SO-NP		[(1, 'arg-1', 'SO-NP(13 n/p)')]
+arg-2	1927	veio	El Porvenir	0->1	ano_olhado=1926	SO-NP		[(1, 'arg-1', 'SO-NP(11 n/p)')]
+arg-2	1927	veio	Temperley	0->1	ano_olhado=1926	SO-NP		[(1, 'arg-1', 'SO-NP(13 n/p)')]
+arg-2	1927	veio	Nueva Chicago	0->1	ano_olhado=1926	SO-NP		[(1, 'arg-1', 'SO-NP(12 n/p)')]
+arg-2	1927	veio	All Boys	0->1	ano_olhado=1926	SO-NP		[(1, 'arg-1', 'SO-NP(13 n/p)')]
+arg-2	1927	veio	Colegiales	0->1	ano_olhado=1926	SO-NP		[(1, 'arg-1', 'SO-NP(13 n/p)')]
+arg-2	2025	foi	Alvarado	None->0	ano_olhado=2026	virou-0		[]
+asa-1	2016	veio	Tafuna Jets	0->2	ano_olhado=2015	SO-NP		[(2, 'asa-2', 'SO-NP(4 n/p)')]
+bra-serie-c	1981	foi	Baraúnas	None->3	ano_olhado=1982 (pulo)	DIFERE(min=2)		[(2, 'bra-serie-b', 'cls')]
+bra-serie-c	1981	foi	Taguatinga	None->3	ano_olhado=1982 (pulo)	DIFERE(min=1)		[(1, 'bra-serie-a', 'cls'), (2, 'bra-serie-b', 'cls')]
+bra-serie-c	1981	foi	Colatina	None->3	ano_olhado=1982 (pulo)	DIFERE(min=2)		[(2, 'bra-serie-b', 'cls')]
+bra-serie-c	1981	foi	Sergipe	None->3	ano_olhado=1982 (pulo)	DIFERE(min=2)		[(2, 'bra-serie-b', 'cls')]
+bra-serie-c	1987 Azul	foi	Uberlândia	2->3	ano_olhado=1988	DIFERE(min=2)		[(2, 'bra-serie-b', 'cls')]
+bra-serie-c	1987 Azul	foi	Juventude	2->3	ano_olhado=1988	DIFERE(min=2)		[(2, 'bra-serie-b', 'cls')]
+bra-serie-c	1987 Azul	foi	Ponte Preta	2->3	ano_olhado=1988	DIFERE(min=2)		[(2, 'bra-serie-b', 'cls')]
+bra-serie-c	1987 Azul	foi	Botafogo-SP	2->3	ano_olhado=1988	DIFERE(min=2)		[(2, 'bra-serie-b', 'cls')]
+bra-serie-c	1987 Azul	foi	Caxias	2->3	ano_olhado=1988	DIFERE(min=2)		[(2, 'bra-serie-b', 'cls')]
+bra-serie-c	1987 Azul	foi	Juventus-SP	2->3	ano_olhado=1988	DIFERE(min=2)		[(2, 'bra-serie-b', 'cls')]
+bra-serie-c	1987 Azul	foi	Avaí	2->3	ano_olhado=1988	DIFERE(min=2)		[(2, 'bra-serie-b', 'cls')]
+bra-serie-c	1987 Azul	foi	América-MG	2->3	ano_olhado=1988	DIFERE(min=2)		[(2, 'bra-serie-b', 'cls')]
+bra-serie-c	1987 Azul	foi	Londrina	2->3	ano_olhado=1988	DIFERE(min=2)		[(2, 'bra-serie-b', 'cls')]
+bra-serie-c	1987 Branco	foi	Catuense	2->3	ano_olhado=1988	DIFERE(min=2)		[(2, 'bra-serie-b', 'cls')]
+bra-serie-c	1987 Branco	foi	Central	2->3	ano_olhado=1988	DIFERE(min=2)		[(2, 'bra-serie-b', 'cls')]
+bra-serie-c	1988	foi	Botafogo-PB	0->3	ano_olhado=1989 (pulo)	DIFERE(min=2)		[(2, 'bra-serie-b', 'cls')]
+bra-serie-c	1988	foi	Marcílio Dias	0->3	ano_olhado=1989 (pulo)	DIFERE(min=2)		[(2, 'bra-serie-b', 'cls')]
+bra-serie-c	1988	foi	ABC	0->3	ano_olhado=1989 (pulo)	DIFERE(min=2)		[(2, 'bra-serie-b', 'cls')]
+bra-serie-c	1988	foi	Santo André	0->3	ano_olhado=1989 (pulo)	DIFERE(min=2)		[(2, 'bra-serie-b', 'cls')]
+bra-serie-c	1988	foi	Blumenau	2->3	ano_olhado=1989 (pulo)	DIFERE(min=2)		[(2, 'bra-serie-b', 'cls')]
+bra-serie-c	1988	foi	Volta Redonda	0->3	ano_olhado=1989 (pulo)	DIFERE(min=2)		[(2, 'bra-serie-b', 'cls')]
+bra-serie-c	1988	foi	Figueirense	0->3	ano_olhado=1989 (pulo)	DIFERE(min=2)		[(2, 'bra-serie-b', 'cls')]
+bra-serie-c	1988	foi	Desportiva-ES	0->3	ano_olhado=1989 (pulo)	DIFERE(min=2)		[(2, 'bra-serie-b', 'cls')]
+bra-serie-c	1988	foi	Brusque	0->3	ano_olhado=1989 (pulo)	DIFERE(min=2)		[(2, 'bra-serie-b', 'cls')]
+bra-serie-c	1988	foi	Sergipe	0->3	ano_olhado=1989 (pulo)	DIFERE(min=2)		[(2, 'bra-serie-b', 'cls')]
+bra-serie-c	1988	foi	GE Novorizontino	0->3	ano_olhado=1989 (pulo)	DIFERE(min=2)		[(2, 'bra-serie-b', 'cls')]
+bra-serie-c	1988	foi	Confiança	0->3	ano_olhado=1989 (pulo)	DIFERE(min=2)		[(2, 'bra-serie-b', 'cls')]
+bra-serie-c	1988	foi	Esportivo-RS	0->3	ano_olhado=1989 (pulo)	DIFERE(min=2)		[(2, 'bra-serie-b', 'cls')]
+bra-serie-c	1988	foi	Tupi	0->3	ano_olhado=1989 (pulo)	DIFERE(min=2)		[(2, 'bra-serie-b', 'cls')]
+bra-serie-c	1988	foi	XV de Piracicaba	2->3	ano_olhado=1989 (pulo)	DIFERE(min=2)		[(2, 'bra-serie-b', 'cls')]
+bra-serie-c	1988	foi	Ferroviário-CE	0->3	ano_olhado=1989 (pulo)	DIFERE(min=2)		[(2, 'bra-serie-b', 'cls')]
+bra-serie-c	1988	foi	Taguatinga	0->3	ano_olhado=1989 (pulo)	DIFERE(min=2)		[(2, 'bra-serie-b', 'cls')]
+bra-serie-c	1988	foi	Mixto	0->3	ano_olhado=1989 (pulo)	DIFERE(min=2)		[(2, 'bra-serie-b', 'cls')]
+bra-serie-c	1988	foi	AA Cabofriense	0->3	ano_olhado=1989 (pulo)	DIFERE(min=2)		[(2, 'bra-serie-b', 'cls')]
+bra-serie-c	1988	foi	Douradense	0->3	ano_olhado=1989 (pulo)	DIFERE(min=2)		[(2, 'bra-serie-b', 'cls')]
+bra-serie-c	1988	foi	Capelense-AL	0->3	ano_olhado=1989 (pulo)	DIFERE(min=2)		[(2, 'bra-serie-b', 'cls')]
+bra-serie-c	1990	foi	América-MG	2->3	ano_olhado=1991 (pulo)	DIFERE(min=2)		[(2, 'bra-serie-b', 'cls')]
+bra-serie-c	1990	foi	Paraná	2->3	ano_olhado=1991 (pulo)	DIFERE(min=2)		[(2, 'bra-serie-b', 'cls')]
+bra-serie-c	1990	foi	América-RN	0->3	ano_olhado=1991 (pulo)	DIFERE(min=2)		[(2, 'bra-serie-b', 'cls')]
+bra-serie-c	1990	foi	Paysandu	1->3	ano_olhado=1991 (pulo)	DIFERE(min=2)		[(2, 'bra-serie-b', 'cls')]
+bra-serie-c	1990	foi	Gama	0->3	ano_olhado=1991 (pulo)	DIFERE(min=2)		[(2, 'bra-serie-b', 'cls')]
+bra-serie-c	1990	foi	Fortaleza	2->3	ano_olhado=1991 (pulo)	DIFERE(min=2)		[(2, 'bra-serie-b', 'cls')]
+bra-serie-c	1990	foi	Bangu	2->3	ano_olhado=1991 (pulo)	DIFERE(min=2)		[(2, 'bra-serie-b', 'cls')]
+bra-serie-c	1990	foi	Noroeste	2->3	ano_olhado=1991 (pulo)	DIFERE(min=2)		[(2, 'bra-serie-b', 'cls')]
+bra-serie-c	1990	foi	Estudantes	0->3	ano_olhado=1991 (pulo)	DIFERE(min=2)		[(2, 'bra-serie-b', 'cls')]
+bra-serie-c	1990	foi	Colatina	0->3	ano_olhado=1991 (pulo)	DIFERE(min=2)		[(2, 'bra-serie-b', 'cls')]
+bra-serie-c	1990	foi	Vila Nova-GO	0->3	ano_olhado=1991 (pulo)	DIFERE(min=2)		[(2, 'bra-serie-b', 'cls')]
+bra-serie-c	1990	foi	Caxias	0->3	ano_olhado=1991 (pulo)	DIFERE(min=2)		[(2, 'bra-serie-b', 'cls')]
+bra-serie-c	1990	foi	Maranhão	0->3	ano_olhado=1991 (pulo)	DIFERE(min=2)		[(2, 'bra-serie-b', 'cls')]
+bra-serie-c	1990	foi	América-RJ	0->3	ano_olhado=1991 (pulo)	DIFERE(min=2)		[(2, 'bra-serie-b', 'cls')]
+bra-serie-c	1990	foi	Esportivo-MG	0->3	ano_olhado=1991 (pulo)	DIFERE(min=2)		[(2, 'bra-serie-b', 'cls')]
+bra-serie-c	1990	foi	CSA	2->3	ano_olhado=1991 (pulo)	DIFERE(min=2)		[(2, 'bra-serie-b', 'cls')]
+bra-serie-c	1990	foi	Ponte Preta	2->3	ano_olhado=1991 (pulo)	DIFERE(min=2)		[(2, 'bra-serie-b', 'cls')]
+bra-serie-c	1990	foi	América-PE	0->3	ano_olhado=1991 (pulo)	DIFERE(min=2)		[(2, 'bra-serie-b', 'cls')]
+bra-serie-c	1990	foi	Ubiratan	0->3	ano_olhado=1991 (pulo)	DIFERE(min=2)		[(2, 'bra-serie-b', 'cls')]
+bra-serie-c	1990	foi	Campo Grande-RJ	0->3	ano_olhado=1991 (pulo)	DIFERE(min=2)		[(2, 'bra-serie-b', 'cls')]
+bra-serie-c	1990	foi	Campinense	2->3	ano_olhado=1992	DIFERE(min=2)		[(2, 'bra-serie-b', 'cls')]
+bra-serie-c	1992	foi	CRB	2->3	ano_olhado=1994	DIFERE(min=2)		[(2, 'bra-serie-b', 'cls')]
+bra-serie-c	1992	foi	Moto Club	2->3	ano_olhado=1994	DIFERE(min=2)		[(2, 'bra-serie-b', 'cls')]
+bra-serie-c	1992	foi	Sergipe	2->3	ano_olhado=1994	DIFERE(min=2)		[(2, 'bra-serie-b', 'cls')]
+bra-serie-c	1992	foi	Tiradentes-DF	2->3	ano_olhado=1994	DIFERE(min=2)		[(2, 'bra-serie-b', 'cls')]
+bra-serie-c	2000	foi	Tuna Luso	2->3	ano_olhado=2001	DIFERE(min=2)		[(2, 'bra-serie-b', 'cls')]
+bra-serie-c	2000	foi	Sergipe	2->3	ano_olhado=2001	DIFERE(min=2)		[(2, 'bra-serie-b', 'cls')]
+cuw-1	1921	foi	Juliana de Willemstad	0->1	ano_olhado=1922	SO-NP		[(1, 'cuw-1', 'SO-NP(3 n/p)')]
+cuw-1	1921/22	foi	Juliana de Willemstad	0->1	ano_olhado=1922	SO-NP		[(1, 'cuw-1', 'SO-NP(3 n/p)')]
+cuw-1	1932	foi	Trekvogels	0->1	ano_olhado=1933	SO-NP		[(1, 'cuw-1', 'SO-NP(1 n/p)')]
+hai-1	2013	foi	Valencia de Léogâne	0->1	ano_olhado=2014	SO-NP		[(1, 'hai-1', 'SO-NP(3 n/p)')]
+hai-1	2013	foi	Racing Club Haïtien	0->1	ano_olhado=2014	SO-NP		[(1, 'hai-1', 'SO-NP(3 n/p)')]
+hai-1	2013	foi	FICA	0->1	ano_olhado=2014	SO-NP		[(1, 'hai-1', 'SO-NP(3 n/p)')]
+hai-1	2013	foi	Victory	0->1	ano_olhado=2014	SO-NP		[(1, 'hai-1', 'SO-NP(3 n/p)')]
+hai-1	2015 Ouverture	veio	Racing Club Haïtien	0->1	ano_olhado=2014	SO-NP		[(1, 'hai-1', 'SO-NP(3 n/p)')]
+hai-1	2015 Ouverture	veio	AS Capoise	0->1	ano_olhado=2014	SO-NP		[(1, 'hai-1', 'SO-NP(3 n/p)')]
+hai-1	2015 Ouverture	veio	FICA	0->1	ano_olhado=2014	SO-NP		[(1, 'hai-1', 'SO-NP(3 n/p)')]
+hai-1	2015 Ouverture	veio	Valencia de Léogâne	0->1	ano_olhado=2014	SO-NP		[(1, 'hai-1', 'SO-NP(3 n/p)')]
+hai-1	2015 Clôture	veio	FICA	0->1	ano_olhado=2014	SO-NP		[(1, 'hai-1', 'SO-NP(3 n/p)')]
+hai-1	2015 Clôture	veio	AS Capoise	0->1	ano_olhado=2014	SO-NP		[(1, 'hai-1', 'SO-NP(3 n/p)')]
+hai-1	2015 Clôture	veio	Racing Club Haïtien	0->1	ano_olhado=2014	SO-NP		[(1, 'hai-1', 'SO-NP(3 n/p)')]
+hai-1	2015 Clôture	veio	Valencia de Léogâne	0->1	ano_olhado=2014	SO-NP		[(1, 'hai-1', 'SO-NP(3 n/p)')]
+hai-1	2020 Ouverture	foi	Violette	0->1	ano_olhado=2024	SO-NP		[(1, 'hai-1', 'SO-NP(4 n/p)')]
+hai-1	2020/21 Ouverture	foi	Violette	0->1	ano_olhado=2024	SO-NP		[(1, 'hai-1', 'SO-NP(4 n/p)')]
+hai-1	2020/21 Clôture	foi	Violette	0->1	ano_olhado=2024	SO-NP		[(1, 'hai-1', 'SO-NP(4 n/p)')]
+hai-1	2025 Spécial	veio	Violette	0->1	ano_olhado=2024	SO-NP		[(1, 'hai-1', 'SO-NP(4 n/p)')]
+hai-1	2025/26 Ouverture	veio	Violette	0->1	ano_olhado=2024	SO-NP		[(1, 'hai-1', 'SO-NP(4 n/p)')]
+hai-1	2025/26 Clôture	veio	Violette	0->1	ano_olhado=2024	SO-NP		[(1, 'hai-1', 'SO-NP(4 n/p)')]
+per-1	1928	foi	Alianza Lima	0->1	ano_olhado=1929	SO-NP		[(1, 'per-1', 'SO-NP(7 n/p)')]
+per-1	1930	veio	Alianza Lima	0->1	ano_olhado=1929	SO-NP		[(1, 'per-1', 'SO-NP(7 n/p)')]
+per-1	2020	foi	Carlos Stein	2->1	ano_olhado=2021	SO-NP		[(2, 'per-2', 'cls'), (1, 'per-1', 'SO-NP(1 n/p)')]
+per-1	2022	veio	Carlos Stein	2->1	ano_olhado=2021	SO-NP		[(2, 'per-2', 'cls'), (1, 'per-1', 'SO-NP(1 n/p)')]
+pur-1	2024 Clausura	veio	Guaynabo FC	1->0	ano_olhado=2023	virou-0		[]
+sur-1	1928	foi	Excelsior de Paramaribo	None->1	ano_olhado=1929	SO-NP		[(1, 'sur-1', 'SO-NP(2 n/p)')]
+sur-1	1928	foi	M.V.V. de Paramaribo	None->1	ano_olhado=1929	SO-NP		[(1, 'sur-1', 'SO-NP(1 n/p)')]
+sur-1	1932	foi	Velocitas de Paramaribo	0->1	ano_olhado=1933	SO-NP		[(1, 'sur-1', 'SO-NP(2 n/p)')]
+tah-2	2018/19	foi	AS Vaiete	0->2	ano_olhado=2019	SO-NP		[(2, 'tah-2', 'SO-NP(4 n/p)')]
+tah-2	2020/21	foi	AS Pirae B	0->2	ano_olhado=2021	SO-NP		[(2, 'tah-2', 'SO-NP(5 n/p)')]
+tah-2	2020/21	foi	AS Mataiea B	0->2	ano_olhado=2021	SO-NP		[(2, 'tah-2', 'SO-NP(19 n/p)')]
+tri-1	2009	foi	Tobago United	0->1	ano_olhado=2010	SO-NP		[(1, 'tri-1', 'SO-NP(10 n/p)')]

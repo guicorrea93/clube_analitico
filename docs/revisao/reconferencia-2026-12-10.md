@@ -395,3 +395,15 @@ edição). Dois revisores conferiram site = banco = pacote nas 131 competições
 `achados.csv` em 24/12 (fim): 2976 achados, 1109 abertos (128 altos, 438 médios, 543 baixos), 1434 corrigidos,
 433 `nao-e-erro`. Abertos por dono: América do Sul 270, África 186, CONCACAF 182, Brasil 173,
 banco e painel 116, Ásia 109, Europa 48, Oceania 25.
+
+## 18. Conferência de 4f43dbc1 do agente 1 (24/12/2026)
+
+Um revisor (T6) conferiu o commit 4f43dbc1 (resposta ao recado da seção 17). Site = GitHub (130 competições); nca-1 fora do
+site; as 31 recargas da CONCACAF e da América do Sul iguais ao pacote. Corrigidos: RC5-170 a 175, 177 e 178. Aberto:
+RC5-176 (alto, no ar: bra-serie-c 1988, 1990 e 1992 ainda com o campeão em "Subiram"). A mudança do "de onde veio / para
+onde foi" está certa em 30 das 43 competições do site que mudaram; novos RC5-180 a RC5-183 (bra-serie-c com "ficou" falso
+em 81 linhas; jogos "n/p" contados como participação em 9 competições; ano vizinho de outra divisão antes da própria;
+"Caíram da Série B" misturado). Recado: seção "Agente 1 (banco e painel), conferência de 4f43dbc1 (24/12)".
+
+`achados.csv`: 2980 achados, 1105 abertos (127 altos, 438 médios, 540 baixos), 1442 corrigidos, 433 `nao-e-erro`;
+banco e painel 112 abertos.

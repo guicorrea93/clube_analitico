@@ -1,0 +1,58 @@
+arg-1 1 ['EDS/*']
+arg-2 1108 ['ARTC', 'ARTCOB', 'CJV', 'CUR/campeoes', 'CUR/clubes', 'CUR/edicoes', 'CUR/jogos', 'ED', 'EDP', 'EDS', 'PART', 'TX/cartoes', 'TX/gl-info', 'TX/jv-info', 'TX/pt-info', 'TX/selo', 'VIT']
+asa-1 SÓ mv/ac
+asa-2 SÓ mv/ac
+bra-pr-1 SÓ mv/ac
+bra-serie-b SÓ mv/ac
+bra-serie-c SÓ mv/ac
+bra-serie-d SÓ mv/ac
+chi-1 32 ['CJV', 'CUR/campeoes', 'CUR/edicoes', 'CUR/jogos', 'EDS/*', 'PART', 'TX/cartoes', 'TX/gl-info', 'VIT/*']
+chi-copa 23 ['ARTC', 'ARTCOB', 'CJV', 'CUR/clubes', 'CUR/edicoes', 'EDP/*', 'EDS/*', 'PART', 'TX/cartoes', 'VIT']
+civ-1 SÓ mv/ac
+cok-1 SÓ mv/ac
+cok-copa SÓ mv/ac
+col-1 81 ['ARTCOB', 'CJV', 'CUR/edicoes', 'CUR/jogos', 'EDS/*', 'PART', 'TX/cartoes', 'TX/gl-info', 'TX/jv-info', 'VIT/*']
+col-2 SÓ mv/ac
+col-copa SÓ mv/ac
+crc-1 2 ['EDS/*']
+cro-1 80 ['CJV', 'CUR/campeoes', 'CUR/clubes', 'CUR/edicoes', 'EDS/*', 'TX/cartoes', 'TX/gl-info', 'TX/jv-info']
+cuw-1 3 ['EDS/*']
+dom-1 SÓ mv/ac
+ecu-1 SÓ mv/ac
+ecu-2 SÓ mv/ac
+fij-1 SÓ mv/ac
+fij-2 SÓ mv/ac
+gua-1 67 ['ARTCOB', 'CJV', 'CUR/clubes', 'CUR/edicoes', 'CUR/jogos', 'EDS/*', 'PART', 'TX/cartoes', 'TX/gl-info', 'TX/jv-info', 'VIT/*']
+guy-1 43 ['ARTC', 'ARTCOB', 'CJV', 'ED/*', 'EDS/*', 'PART', 'TX/cartoes', 'VIT']
+hai-1 34 ['CJV', 'CUR/campeoes', 'CUR/edicoes', 'CUR/jogos', 'EDS/*', 'TX/cartoes', 'TX/gl-info', 'TX/jv-info', 'VIT/*']
+hon-1 19 ['CJV', 'CUR/edicoes', 'CUR/jogos', 'EDS/*', 'TX/cartoes', 'TX/gl-info', 'TX/jv-info', 'VIT/*']
+hun-1 SÓ mv/ac
+jam-1 2 ['EDS/*']
+mex-1 1 ['EDS/*']
+nca-1 só num lado
+nzl-1 SÓ mv/ac
+nzl-2 SÓ mv/ac
+nzl-copa SÓ mv/ac
+pan-1 1 ['EDS/*']
+par-copa 44 ['ARTCOB', 'CJV', 'CUR/clubes', 'CUR/edicoes', 'EDP/*', 'EDS/*', 'PART', 'TX/cartoes', 'VIT']
+per-1 49 ['ARTC', 'ARTCOB', 'CJV', 'CUR/clubes', 'CUR/edicoes', 'CUR/jogos', 'EDS/*', 'PART', 'TX/cartoes', 'TX/gl-info', 'TX/jv-info', 'VIT']
+pur-1 393 ['ARTCOB', 'CJV', 'CUR/campeoes', 'CUR/clubes', 'CUR/edicoes', 'CUR/jogos', 'ED', 'EDP', 'EDS', 'PART', 'TX/cartoes', 'TX/gl-info', 'TX/jv-info', 'TX/pt-info', 'VIT']
+sam-1 SÓ mv/ac
+sam-2 SÓ mv/ac
+sam-copa SÓ mv/ac
+slv-1 2 ['EDS/*']
+sur-1 41 ['CJV', 'CUR/clubes', 'CUR/edicoes', 'CUR/jogos', 'ED/*', 'EDP/*', 'EDS/*', 'PART', 'TX/cartoes', 'TX/gl-info', 'TX/jv-info', 'VIT/*']
+tah-1 SÓ mv/ac
+tah-2 SÓ mv/ac
+tah-copa SÓ mv/ac
+tga-1 SÓ mv/ac
+tga-2 SÓ mv/ac
+tri-1 1 ['EDS/*']
+tuv-1 SÓ mv/ac
+tuv-copa SÓ mv/ac
+uru-2 SÓ mv/ac
+usa-1 1 ['EDS/*']
+van-1 SÓ mv/ac
+van-2 SÓ mv/ac
+ven-1 1 ['EDS/*']
+ven-copa SÓ mv/ac

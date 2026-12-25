@@ -178,3 +178,7 @@ RC5-176,T5-N01,bra-serie-c,alta,banco-painel
 RC5-177,T5-N02,bra-serie-c,media,banco-painel
 RC5-178,T5-N03,cro-1,alta,banco-painel
 RC5-179,T5-N04,bra-serie-c,baixa,coleta-brasil
+RC5-180,T6-N01,bra-serie-c,media,banco-painel
+RC5-181,T6-N02,per-1; arg-1; arg-2; hai-1; cuw-1; sur-1; tah-2; tri-1; asa-1,media,banco-painel
+RC5-182,T6-N03,nzl-1; van-2,baixa,banco-painel
+RC5-183,T6-N04,bra-serie-c,baixa,banco-painel

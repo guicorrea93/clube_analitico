@@ -1,0 +1,10 @@
+id,no_banco_e_site,nota
+RC5-170,sim,"tah-2 1999/00: Central Sport '↑ subiu para a 1ª divisão' e no quadro 'Subiram' (tela e dados; 5 jogos disputados na tah-1 2000/01); a regra dos jogos mudou nzl-2 (3100 valores), nzl-copa (1771), fij-2 (134), cok-1 (52), sam-1 (57), tah-1 (36) e outras, conferidas pelo banco; mas conta também jogo 'n/p' (T6-N02)"
+RC5-171,sim,"tah-2 2009/10 olha 2010: 'Subiram' = AS Vairao, Central Sport, AS Excelsior (tah-1 2010/11 no banco); restam AS Roniu, AS Tamarii Punaruu e AS Vénus 'ficou' (não estão em 2010; caem na tah-1 2011 e o e.ac força 'ficou'; ver T6-N01)"
+RC5-172,sim,"banco: AS Wetr região Sud, cidade vazia (NULL), como os 3 pacotes; não vai ao site"
+RC5-173,sim,"asa-copa História/Curiosidades: 'Confronto mais repetido' e 'Maior freguesia' não aparecem (só no código, com confrontos > 1 e mínimo > 1); dump-dom"
+RC5-174,sim,"celular: 'vitória s/ placar' com os nomes inteiros (tah-copa 1977, final Central Sport x AS Pirae, print 420 px); computador: 'vitória (placar desconhecido)'"
+RC5-175,sim,tah-copa 1977: cartão Jogos '— · 1 jogo sem placar (fora das contas)' (dump-dom e print)
+RC5-176,nao,"as listas de 2/9/5 sumiram, mas 1988, 1990 e 1992 ainda têm 1 em 'Subiram para a Série B': União São João (1º), Atlético-GO (1º), Tuna Luso (1º) (o campeão vira e.ac pelo SO_ACESSO_DA_FONTE e o ano+1 o acha na Série B 1989/1991/1994); SC-005/SC-006: ninguém subiu. 1987 Azul/Branco e 2000 como a fonte (Americano-RJ, Operário-MS, J.Malucelli). 1981 sem ninguém (o Olaria, único que subiu pelo SC-005, não está na Série B 1982 do banco). Efeito novo: 81 'ficou' falsos (T6-N01)"
+RC5-177,sim,"bra-serie-c 1988 União São João '↑ subiu para a Série B' (Série B 1989, 29º no banco); 1990 olha 1991 (Atlético-GO 46º da B 1991); bra-serie-b 1972->1973, 1979->1980, 1985->1986, 1987->1988, 1992->1993 conferidos (98 valores, todos pela classificação do banco); nzl-1 1997/98-1999 ficou pior (T6-N03)"
+RC5-178,sim,"cro-1 1992: 132 jogos, 315 gols (tela: rodada 22, Hajduk campeão); 1992/93: 240 jogos, 594 gols; = banco (partida por edição)"
