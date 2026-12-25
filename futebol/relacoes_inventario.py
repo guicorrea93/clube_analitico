@@ -493,6 +493,53 @@ PARTES = {"BRA": [
      "A edição de 2003 deu o título samoano desse ano (RSSSF, Wikipédia; o pacote sam-1 a conta como a edição de 2003); a de "
      "2002 foi um torneio à parte dos clubes da Premier League, sem título.", True),
 ],
+    # CONCACAF, bloco 1 (25/12/2026): as antecessoras que os pacotes já contam no campeonato nacional
+    "MEX": [
+    ("", "Primera Fuerza", "Liga MX",
+     "Campeonato mexicano da era amadora (1902-03 a 1942-43), a liga da Cidade do México e arredores; sem unificação oficial "
+     "com a Liga Mayor de 1943, mas a RSSSF põe as duas na mesma lista de campeões e o pacote mex-1 já tem essas edições "
+     "(decisão de 23/11/2026).", True),
+    ("", "Liga Nacional (1920-1922)", "Liga MX",
+     "Liga paralela à Liga Mexicana em 1920-21 e 1921-22, reunificada na Primera Fuerza de 1922-23; a RSSSF e o pacote mex-1 "
+     "contam os dois campeões de cada ano.", True),
+],
+    "USA": [
+    ("", "North American Soccer League (1968-1984)", "Major League Soccer",
+     "1ª divisão dos EUA e do Canadá de 1968 a 1984; sem unificação oficial com a MLS, mas a lista Division I da RSSSF a conta "
+     "e o pacote usa-1 já tem essas edições.", True),
+    ("", "United Soccer Association", "Major League Soccer",
+     "Uma das duas 1ªs divisões de 1967, sancionada pela US Soccer e pela FIFA, fundida na NASL em 1968; a lista Division I da "
+     "RSSSF e o pacote usa-1 contam a edição de 1967.", True),
+    ("", "National Professional Soccer League", "Major League Soccer",
+     "A outra 1ª divisão de 1967, sem sanção (pirata), fundida na NASL em 1968; a RSSSF e o pacote usa-1 contam a edição de "
+     "1967.", True),
+    ("", "American Soccer League (1921-1933)", "Major League Soccer",
+     "A ASL de 1921-22 a 1932-33, a primeira liga profissional do país e o topo de fato da época; sem unificação oficial, a "
+     "lista Division I da RSSSF e o pacote usa-1 a contam como 1ª divisão.", True),
+],
+    "CAN": [
+    ("", "Canadian Professional Soccer League", "Canadian Premier League",
+     "Liga profissional nacional de 1983, de temporada única; sem unificação oficial com a CPL, a RSSSF e o pacote can-1 a "
+     "contam como 1ª divisão canadense.", True),
+    ("", "Canadian Soccer League (1987-1992)", "Canadian Premier League",
+     "Liga nacional de 1ª divisão de 1987 a 1992; sem unificação oficial com a CPL, a RSSSF e o pacote can-1 a contam no "
+     "campeonato canadense.", True),
+],
+    "PAN": [
+    ("", "LINFUNA", "Liga Panameña de Fútbol",
+     "Liga paralela do racha de 1994 a 1996, com aval da federação e reconhecida pela FIFA na época; a RSSSF soma os títulos "
+     "no campeonato panamenho, e o pacote pan-1 tem as edições de 1994-95 e 1995-96.", True),
+],
+    "CRC": [
+    ("", "Campeonato de Asofútbol", "Primera División de Costa Rica",
+     "Campeonato de 1961 da Asofútbol, rival da federação naquele ano; a UNAFUT e a RSSSF contam os dois campeonatos de 1961 "
+     "como títulos da Primera División (o da federação reconhecido em 2003), e o pacote crc-1 tem a edição.", True),
+],
+    "HAI": [
+    ("", "Coupe Vincent", "Ligue Haïtienne",
+     "Campeonato nacional de 1932-33 a 1971, entre os campeões das ligas regionais (FHF); sem unificação oficial com a liga "
+     "nacional de 1987-88, mas a RSSSF a põe sob Championnat National e o pacote hai-1 junta as duas.", True),
+],
 }
 
 # turnos cujo pai não é a 1ª divisão da subdivisão (ou a 1ª nacional): (UF ou "", turno) -> nome do pai
@@ -503,4 +550,9 @@ PAI_DO_TURNO = {"BRA": {("RJ", "Taça Santos Dumont"): "Campeonato Carioca - Sé
                 "UKR": {("", "Chempionat URSR (zona URSR klasu B i druhoi lihy)"): "Chempionat URSR"},
                 "RUS": {("", "Pervenstvo RSFSR po futbolu sredi klubnykh komand"): "Pervenstvo RSFSR po futbolu sredi KFK"},
                 "ARM": {("", "Haykakan KhSH futboli arrajnutyun (zona Armenii vtoroi nizshei ligi)"): "Haykakan KhSH futboli arrajnutyun"},
-                "KAZ": {("", "Chempionat Kazakhskoi SSR (zona Kazakhstana klassa B i vtoroi ligi)"): "Chempionat Kazakhskoi SSR"}}
+                "KAZ": {("", "Chempionat Kazakhskoi SSR (zona Kazakhstana klassa B i vtoroi ligi)"): "Chempionat Kazakhskoi SSR"},
+                "MEX": {("", "Torneo Apertura (Liga de Expansión MX)"): "Liga de Expansión MX",
+                        ("", "Torneo Clausura (Liga de Expansión MX)"): "Liga de Expansión MX"},
+                "USA": {("", "Soccer Bowl"): "North American Soccer League (1968-1984)"},
+                "HON": {("", "Torneo Apertura de la Liga de Ascenso de Honduras"): "Liga Nacional de Ascenso de Honduras",
+                        ("", "Torneo Clausura de la Liga de Ascenso de Honduras"): "Liga Nacional de Ascenso de Honduras"}}

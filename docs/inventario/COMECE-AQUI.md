@@ -218,7 +218,7 @@ python -X utf8 futebol/montar_inventario.py
 ```
 
 Ele gera uma página por confederação (`docs/inventario/inventario-<confederação>.html`: `inventario-mundo.html`,
-`inventario-conmebol.html`, `inventario-uefa.html`, `inventario-ofc.html`...) e o índice `docs/inventario/inventario.html`, com os totais de cada
+`inventario-conmebol.html`, `inventario-uefa.html`, `inventario-ofc.html`, `inventario-concacaf.html`...) e o índice `docs/inventario/inventario.html`, com os totais de cada
 confederação e o link da página dela (divisão feita em 24/12/2026, quando a página única chegou a 4,2 MB). O que já existe
 e deve ser mantido em cada página:
 - os totais (partes contadas à parte);
@@ -306,6 +306,23 @@ contas e acusa erro de JavaScript e rolagem lateral.
 
 ## 7. Onde parou
 
+**Etapa 4 (CONCACAF), bloco 1: feito em 25/12/2026.** A revisão das dúvidas ainda não foi feita.
+- Frentes (workflow `docs/inventario/workflow-concacaf-bloco1.js`): as continentais e internacionais da CONCACAF, México,
+  Estados Unidos, Canadá, Panamá e Costa Rica, Jamaica e Honduras, Curaçao com as Antilhas Holandesas (ANT, até 2010) e
+  Haiti, na ordem do ranking da seção 3.1 de `coleta/comum-concacaf/COMECE-AQUI.md`. O bloco 2 fica com os outros 32
+  países (da Guatemala às 6 de fora da FIFA).
+- Regras próprias: no Caribe e em boa parte da América Central, a pirâmide da federação entra mesmo amadora; nos EUA e no
+  Canadá, as ligas amadoras estaduais, étnicas e sociais ficam de fora (só entram as que foram o topo de fato numa época);
+  uma liga binacional EUA-Canadá é uma linha só, com pais USA.
+- 7 arquivos: `concacaf`, `mex`, `usa`, `can`, `pan-crc`, `jam-hon` e `cuw-hai` (259 linhas). Por país (competições /
+  partes): CONCACAF 19/0, México 25/15, EUA 34/7, Canadá 35/2, Panamá 24/3, Costa Rica 7/3, Jamaica 41/0, Honduras 16/4,
+  Curaçao 7/0, Antilhas Holandesas 1/0, Haiti 12/4. As 9 ligas principais ganharam o slug do pacote.
+- Total do inventário: 3.225 linhas, com 2.955 competições e 270 partes. Página da CONCACAF: 0,7 MB.
+- Decisões da junção, a conferência e as dúvidas das frentes em `duvidas.md`, "Etapa 4, CONCACAF, bloco 1".
+
+**Próximo passo:** a revisão das dúvidas do bloco 1; depois o bloco 2 da CONCACAF (Guatemala, El Salvador, Trinidad e Tobago,
+Suriname, Nicarágua, República Dominicana, Guiana, as ilhas do Caribe e as 6 de fora da FIFA), com o mesmo desenho.
+
 **Etapa 3 (Oceania): feita em 25/12/2026.** No GitHub: 53631feef. A revisão das dúvidas está descrita abaixo.
 - Frentes (workflow `docs/inventario/workflow-ofc.js`, 7 buscas e 1 conferência): as continentais da OFC, Nova Zelândia,
   Ilhas Salomão e Papua-Nova Guiné, Fiji, Nova Caledônia e Taiti, Vanuatu, Ilhas Cook e Samoa, Samoa Americana, Tonga,
@@ -322,16 +339,12 @@ contas e acusa erro de JavaScript e rolagem lateral.
 - Decisões da junção, a conferência e as dúvidas das frentes (127, mais 3 partes de confiança média) em `duvidas.md`,
   "Etapa 3, Oceania".
 
-- **Revisão das dúvidas (25/12, revisor e aplicador por frente):** decisões em `ofc-decisoes.md`, resumo em `duvidas.md`,
+- **Revisão das dúvidas (25/12, revisor e aplicador por frente; no GitHub: a9b66815a):** decisões em `ofc-decisoes.md`, resumo em `duvidas.md`,
   "Revisão das dúvidas da Oceania": total 2.734 competições e 232 partes; Oceania com 206 competições e 10 partes. Saíram
   dois torneios de convite da OFC, o sistema de clubes de Fiji fora da pirâmide (20 linhas) e os jogos multiesportivos de
   Vanuatu e das Ilhas Cook; os nomes ficaram sem patrocinador. **A Oceania está fechada**; só restam as abertas sem fonte.
 - **Recado para a CONCACAF e a CAF:** a Coupe D.O.M. (Antilhas e Guiana) e as eliminatórias do Oceano Índico da copa
   ultramarina francesa entram nessas etapas (detalhe em `duvidas.md`, "Recado para as próximas etapas").
-
-**Próximo passo:** a etapa 4, **CONCACAF**, com o mesmo desenho (frentes por país na ordem do ranking da seção 3 de
-`coleta/comum-concacaf/COMECE-AQUI.md`, conferência, junção, revisão das dúvidas). Antes, acrescente os países em `PAISES`,
-`CONFEDERACAO` e `PREPOSICAO` do `montar_inventario.py`; a página vai ser `inventario-concacaf.html`.
 
 **Etapa 2 (Europa), bloco 5: feito em 24/12/2026.** No GitHub: 9ae21cd6e. A revisão das dúvidas está descrita abaixo. **Com ele, a UEFA está
 completa na 1ª passada:** 1.594 competições e 81 partes, em 60 códigos de país (55 federações de hoje e YUG, URS, TCH, GDR,
