@@ -8,12 +8,15 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 1943,0,0,0,0,0,0,campeão Maestranza Central (RSSSF: Maestranza Central (San Bernardo); Wikipédia: -)
 1944,0,0,0,0,0,0,campeão Bernardo O'Higgins (RSSSF: Bernardo O'Higgins (Santiago); Wikipédia: -)
 1945,0,0,0,0,0,0,campeão Iberia (RSSSF: Iberia; Wikipédia: -)
+1946,0,0,0,0,0,0,campeão Fortín Mapocho (RSSSF: Fortín Mapocho; Wikipédia: -)
 1947,0,0,0,0,0,0,campeão Ferroviarios (RSSSF: Ferroviarios; Wikipédia: -)
 1948,0,0,0,0,0,0,campeão Ferroviarios (RSSSF: Ferroviarios; Wikipédia: -)
 1949,0,0,0,0,0,0,campeão Ferroviarios (RSSSF: Ferroviarios; Wikipédia: -)
+1950,0,0,0,0,0,0,campeão Maestranza Central (RSSSF: Maestranza Central; Wikipédia: -)
+1951,0,0,0,0,0,0,campeão Soinca Bata (RSSSF: Thomas Bata; Wikipédia: -)
 1952,85,85,0,1,284,0,campeão Palestino (RSSSF: Palestino; Wikipédia: Palestino); divergências explicadas no relatório
 1953,63,63,1,0,207,0,campeão Soinca Bata (RSSSF: Thomas Bata; Wikipédia: Thomas Bata)
-1954,90,90,1,0,389,0,campeão O'Higgins (RSSSF: O'Higgins-Braden; Wikipédia: O'Higgins Braden)
+1954,90,90,1,0,389,0,campeão O'Higgins Braden (RSSSF: O'Higgins-Braden; Wikipédia: O'Higgins Braden)
 1955,84,84,1,0,291,0,campeão San Luis de Quillota (RSSSF: San Luis; Wikipédia: San Luis)
 1956,85,85,1,0,279,0,campeão Universidad Católica (RSSSF: Universidad Católica; Wikipédia: Universidad Católica)
 1957,136,136,0,1,411,0,campeão Deportes La Serena (RSSSF: Deportes La Serena; Wikipédia: Deportes La Serena); divergências explicadas no relatório
@@ -31,7 +34,7 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 1969,182,182,1,0,525,0,campeão Lota Schwager (RSSSF: Lota Schwager; Wikipédia: Lota Schwager)
 1970,185,185,1,1,568,0,campeão Unión San Felipe (RSSSF: Unión San Felipe; Wikipédia: Unión San Felipe); divergências explicadas no relatório
 1971,182,182,1,0,535,0,campeão Naval de Talcahuano (RSSSF: Naval; Wikipédia: Naval)
-1972,273,273,0,1,760,0,campeão Palestino (RSSSF: Palestino; Wikipédia: Palestino); divergências explicadas no relatório
+1972,273,273,1,0,760,0,campeão Palestino (RSSSF: Palestino; Wikipédia: Palestino)
 1973,182,182,0,1,487,0,campeão Deportes Aviación (RSSSF: Deportes Aviación; Wikipédia: Deportes Aviación); divergências explicadas no relatório
 1974,143,143,5,0,404,0,campeão Santiago Morning (RSSSF: Santiago Morning; Wikipédia: Santiago Morning)
 1975,240,240,0,1,722,0,campeão Universidad Católica (RSSSF: Universidad Católica; Wikipédia: Universidad Católica); divergências explicadas no relatório
@@ -81,10 +84,10 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 2017 Transición,124,124,1,0,319,0,campeão Unión La Calera (RSSSF: Unión La Calera; Wikipédia: Unión La Calera)
 2018,248,248,1,0,620,0,campeão Coquimbo Unido (RSSSF: Coquimbo Unido; Wikipédia: Coquimbo Unido)
 2019,221,221,1,0,519,0,campeão Santiago Wanderers (RSSSF: Santiago Wanderers; Wikipédia: Santiago Wanderers)
-2020,217,217,1,0,548,0,campeão Ñublense (RSSSF: Ñublense; Wikipédia: Ñublense)
-2021,246,246,0,2,603,0,campeão Coquimbo Unido (RSSSF: Coquimbo Unido; Wikipédia: Coquimbo Unido); divergências explicadas no relatório
+2020,218,218,1,0,549,0,campeão Ñublense (RSSSF: Ñublense; Wikipédia: Ñublense)
+2021,248,248,0,2,604,0,campeão Coquimbo Unido (RSSSF: Coquimbo Unido; Wikipédia: Coquimbo Unido); divergências explicadas no relatório
 2022,276,276,1,0,649,0,campeão Magallanes (RSSSF: Magallanes; Wikipédia: Magallanes)
-2023,248,248,1,0,647,0,campeão Cobreloa (RSSSF: Cobreloa; Wikipédia: Cobreloa)
+2023,252,252,1,0,654,0,campeão Cobreloa (RSSSF: Cobreloa; Wikipédia: Cobreloa)
 2024,252,252,0,1,641,0,campeão Deportes La Serena (RSSSF: Deportes La Serena; Wikipédia: Deportes La Serena); divergências explicadas no relatório
 2025,252,252,1,0,595,0,campeão Universidad de Concepción (RSSSF: Universidad de Concepción; Wikipédia: Universidad de Concepción)
 2026,241,241,1,0,636,0,campeão Cobreloa (RSSSF: Cobreloa; Wikipédia: Cobreloa)

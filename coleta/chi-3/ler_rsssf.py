@@ -245,6 +245,11 @@ def ler(e: Edicao) -> tuple[list[rsssf_sul.Jogo], list[rsssf_sul.Tabela]]:
     if e.wiki is not None:   # jogos e tabelas da Wikipédia (mais de 30 linhas não é classificação)
         wj = wikipedia_jogos.jogos(e.wiki)
         wt = [t for t in wiki_tabelas.tabelas(e.wiki) if len(t.linhas) <= 30]
+        # CHI3-011 (25/12/2026): em 1990 e 1991 o "=== Liguillas de descenso ===" e os "=== Grupo ... ===" têm o mesmo nível,
+        # abaixo do "== Campeón ==": as tabelas dos grupos saíam como primeira fase; são as liguillas do descenso
+        for t in wt:
+            if re.match(r"(?i)campe[oó]n / grupo", t.secao.strip()):
+                t.fase = "Grupo do rebaixamento"
         if e.trechos and e.wiki_fases == "*":   # a Wikipédia é a base; da RSSSF, só as fases que ela não tem
             # (e sem o jogo que a Wikipédia já traz com outro nome de fase: mesmos clubes e mesmo placar, 2015/16)
             from clubes_chi3 import clube

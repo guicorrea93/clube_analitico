@@ -6,9 +6,9 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 
 - **Edições:** 103, de 1912 a 2026; 74 sem jogos.
 - **Jogos:** 4529 (4522 com placar); **gols:** 12355; **gols com autor:** 2484 (20%); **cartões:** 0.
-- **Clubes:** 150; **artilheiros:** 4 edições com artilheiro (4 linhas, com empates).
-- **Classificação final:** 35 edições; **tabelas publicadas guardadas para conferência:** 480 linhas.
-- **No banco:** sim; **último commit do pacote:** 2c8553c87.
+- **Clubes:** 164; **artilheiros:** 2 edições com artilheiro (2 linhas, com empates).
+- **Classificação final:** 37 edições; **tabelas publicadas guardadas para conferência:** 480 linhas.
+- **No banco:** sim; **último commit do pacote:** 8c115538f.
 - **Observação da competição:** 2ª divisão peruana de 1912 a 2026, com o torneio de cada época: as ligas de Lima (Segunda División 1912-1925, División Intermedia 1926-1934, Primera División B 1936-1940, Segunda División 1943-1972), a Segunda División de 1983-1987 e a Intermedia de 1984 e 1985, a Segunda Profesional (1988-2018) e a Liga2 (2019 em diante), aberta aos clubes de fora de Lima a partir de 2006. Uma edição por título da lista da RSSSF; os anos com dois campeões (1949, 1986, 1987) em duas edições. A Copa Perú fica de fora. Jogos de 1998 a 2026; antes, o campeão (e o vice até 1934), com as tabelas de 1983 e 1993-1997.
 
 ## 2. Edições, fontes e regras
@@ -45,8 +45,8 @@ Fontes dos jogos por edição:
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 17.
-- **Edições com alguma tabela divergente** (12; motivo no relatório, na edição): 2000, 2001, 2008, 2011, 2012, 2013, 2017, 2019, 2021, 2024, 2025, 2026.
+- **Edições em que todas as tabelas fecham com os jogos:** 18.
+- **Edições com alguma tabela divergente** (11; motivo no relatório, na edição): 2000, 2008, 2011, 2012, 2013, 2017, 2019, 2021, 2024, 2025, 2026.
 - **Edições sem tabela para conferir** (74): 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1922, 1923, 1924, 1925, 1926, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1936, 1939, 1940, 1943, 1944, 1945, 1946, 1947, 1948, 1949 I, 1949 II, 1950, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1983, 1984, 1984 Intermedia, 1985, 1985 Intermedia, 1986 I, 1986 II, 1987 I, 1987 II, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997.
 - **Edições com menos jogos que o esperado:** nenhuma.
 - **Edições com mais jogos que o esperado** (desempates e jogos fora da tabela publicada): 1999 (133 de 132), 2017 (211 de 209).
@@ -76,7 +76,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Número de clubes:**
 
-- 1912 a 1972:  clubes
+- 1912 a 1929:  clubes
+- 1930: 20 clubes
+- 1931 a 1932:  clubes
+- 1933: 18 clubes
+- 1934 a 1972:  clubes
 - 1983: 14 clubes
 - 1984 a 1992:  clubes
 - 1993 a 1996: 12 clubes
@@ -84,11 +88,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1998: 11 clubes
 - 1999: 12 clubes
 - 2000: 14 clubes
-- 2001: 18 clubes
-- 2002: 16 clubes
+- 2001 a 2002: 16 clubes
 - 2003: 13 clubes
 - 2004 a 2006: 12 clubes
-- 2007 a 2008: 11 clubes
+- 2007: 11 clubes
+- 2008: 10 clubes
 - 2009: 12 clubes
 - 2010 a 2012: 10 clubes
 - 2013: 14 clubes
@@ -169,8 +173,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
-- calculada: 18 edições
-- RSSSF: 17 edições
+- RSSSF: 20 edições
+- calculada: 17 edições
 
 **Observações das edições:**
 
@@ -333,15 +337,15 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1917 | Sportivo Lima | Asociación Alianza |
 | 1918 | Sport Sáenz Peña | Sport Huascar |
 | 1919 | Teniente Ruiz | Association FBC |
-| 1920 | Unión Barranco | — |
+| 1920 | Unión Barranco | Unión Miraflores |
 | 1922 | Atlético Peruano | Sport Juan Bielovucic |
 | 1923 | Association FBC | Sporting Fry |
 | 1924 | Sportivo Lima | Asociación Alianza |
 | 1925 | Teniente Ruiz | Deportivo Nacional |
 | 1926 | Asociación Alianza | Santa Catalina |
-| 1928 | Sporting Tabaco | — |
-| 1929 | Sportivo Uruguay | — |
-| 1930 | Alianza Frigorífico | — |
+| 1928 | Sporting Tabaco | Unión Estrella |
+| 1929 | Sportivo Uruguay | Intelectual Raymondi |
+| 1930 | Alianza Frigorífico | Alianza Cóndor |
 | 1931 | Mariscal Sucre | Sport Progreso |
 | 1932 | Mariscal Sucre | Sport Boys |
 | 1933 | Unión Carbone | Sportivo Melgar |
@@ -395,9 +399,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1991 | Enrique Lau Chun | Deportivo Zúñiga |
 | 1992 | Unión Huaral | — |
 | 1993 | Ciclista Lima | Guardia Republicana |
-| 1994 | Unión Huaral | Deportivo Yurimaguas |
+| 1994 | Unión Huaral | Hijos de Yurimaguas |
 | 1995 | Guardia Republicana | Deportivo Zúñiga |
-| 1996 | Alcides Vigo | Deportivo Yurimaguas |
+| 1996 | Alcides Vigo | Hijos de Yurimaguas |
 | 1997 | Lawn Tennis | Bella Esperanza |
 | 1998 | Hijos de Yurimaguas | Alcides Vigo |
 | 1999 | América Cochahuayco | Sporting Cristal (reservas) |
@@ -409,7 +413,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2005 | Olímpico Somos Perú | Deportivo Coopsol |
 | 2006 | Deportivo Municipal | Universidad San Marcos |
 | 2007 | César Vallejo | Atlético Minero |
-| 2008 | Total Chalaco | Sport Águila |
+| 2008 | Total Chalaco | Ayacucho |
 | 2009 | Sport Boys | Cobresol |
 | 2010 | Cobresol | Sport Áncash |
 | 2011 | José Gálvez | Deportivo Coopsol |
@@ -429,10 +433,12 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2025 | FC Cajamarca | Deportivo Moquegua |
 | 2026 | Universidad San Martín | Carlos Mannucci |
 
-**Rebaixados marcados na classificação:** 61 em 30 edições (só onde a tabela publicada marca a queda); quem mais caiu: Alfonso Ugarte (3), Lawn Tennis (2), AELU (2), Virgen de Chapi (2), Deportivo Municipal (2).
+**Rebaixados marcados na classificação:** 67 em 32 edições (só onde a tabela publicada marca a queda); quem mais caiu: Alfonso Ugarte (3), Lawn Tennis (2), AELU (2), Virgen de Chapi (2), Deportivo Municipal (2).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
+- 1933: Peruvian Boys -1
+- 1933: Juventud Chorrillos -17
 - 1994: Bella Esperanza +1
 - 1996: Bella Esperanza -1
 - 1996: Universitario de América -10
@@ -475,6 +481,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2024: ADA Jaén -1
 - 2024: Deportivo Municipal -3
 - 2024: Binacional -12
+- 2024: Deportivo Moquegua -2
 - 2025: Carlos Mannucci -2
 - 2026: Binacional -1
 
@@ -482,7 +489,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/per-2/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 9)
+### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 11)
 
 - **peru98 · 916:** «Dec 20   Lima     Deportivo Municipal - Hijos de Yurimaguas    4-1  [aet]» → «Deportivo Municipal   4-1   Hijos de Yurimaguas  [aet]»: linha com a data e a cidade antes do jogo ("Dec 20   Lima   A - B   4-1"): vai para o formato do leitor
 - **peru98 · 921:** «Dec 19  Lima      Deportivo Zúñiga - Virgen de Chapi           3-3  [aet, 5-6 pen]» → «Deportivo Zúñiga   3-3   Virgen de Chapi  [aet, 5-6 pen]»: linha com a data e a cidade antes do jogo ("Dec 20   Lima   A - B   4-1"): vai para o formato do leitor
@@ -493,6 +500,12 @@ Registradas em `coleta/per-2/explicacoes.py`; cada uma também aparece no relat�
 - **peru08 · 1400:** «27  7  5 16  34-41  26» → «27  7  5 15  34-41  26»: a mesma linha da tabela repetida na página (América Cochahuayco: 15 derrotas)
 - **peru08 · 1140:** «27  4  8 16  16-40  17» → «27  3  8 16  16-40  17»: Universidad Técnica Cajamarca com 4+8+16 = 28 jogos em 27; os 17 pontos (3×3+8) dão 3 vitórias
 - **peru08 · 1403:** «27  4  8 16  16-40  17» → «27  3  8 16  16-40  17»: a mesma linha da tabela repetida na página (Universidad Técnica Cajamarca: 3 vitórias)
+- **peru2011 · 882:** «San Marcos    1-5  San Marcos» → «San Marcos    1-5  U. America»: PER2-016: a página dá "San Marcos 1-5 San Marcos" na fecha 24 (Liguillas); o adversário é o U América FC: a tabela cruzada da Liguilla Descenso da Wikipédia em espanhol ("Segunda División Peruana 2011") dá Univ. San Marcos 1-5 U América FC, e é o único jogo do San Marcos contra o U América que falta na página (o outro é U. América 0-0 San Marcos, fecha 19)
+- **peru2010 · 1202:** «Cobresol             1-1 Deportivo Coopsol» → «Deportivo Coopsol    1-1 Cobresol»: PER2-020: no 2º turno (29/08) o mando é do Deportivo Coopsol: o Cobresol já recebeu o Coopsol no 1º turno (20/06, Cobresol 1-0 Deportivo Coopsol, mesma página) e ficava com 10 jogos em casa e 8 fora; o calendário do transfermarkt (Liga 2, temporada 2009/10) dá 29/08/2010 Deportivo Coopsol 1-1 Cobresol
+
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 1)
+
+- **2024 · peru2024:1017:** [data = 2024-04-09] PER2-019: W.O. da rodada 1 (06 a 09/04) listado depois do "[Jun 25]" do jogo adiado Santos x Ayacucho; data 09/04/2024 pelo calendário do transfermarkt
 
 ### Divergências entre fontes já explicadas (`EXPLICACOES`, 27)
 

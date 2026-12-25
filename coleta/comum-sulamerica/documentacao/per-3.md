@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 ## 1. O que temos
 
 - **Edições:** 20, de 2006 a 2026; 0 sem jogos.
-- **Jogos:** 1460 (1457 com placar); **gols:** 4358; **gols com autor:** 3 (0%); **cartões:** 0.
-- **Clubes:** 260; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
+- **Jogos:** 1474 (1471 com placar); **gols:** 4401; **gols com autor:** 3 (0%); **cartões:** 0.
+- **Clubes:** 259; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 20 edições; **tabelas publicadas guardadas para conferência:** 130 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 2c8553c87.
+- **No banco:** ainda não; **último commit do pacote:** 8c115538f.
 - **Observação da competição:** 3º nível peruano de 2006 a 2026: a Copa Perú (2006-2024; 2020 sem torneio), torneio amador nacional cujo campeão sobe à 1ª divisão e o vice à 2ª, e a Liga 3 (2025 em diante). Da Copa Perú, só o mata-mata da Etapa Nacional (repescagem ou dezesseis avos até a final ou a fase final); as etapas distrital, provincial, departamental e regional e a primeira fase nacional ficam de fora. A Liga 3 inteira. Times B dos clubes da 1ª entram como clube à parte ("<clube> (reservas)").
 
 ## 2. Edições, fontes e regras
@@ -45,8 +45,8 @@ Fontes dos jogos por edição:
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 6.
-- **Edições com alguma tabela divergente** (2; motivo no relatório, na edição): 2025, 2026.
+- **Edições em que todas as tabelas fecham com os jogos:** 7.
+- **Edições com alguma tabela divergente** (1; motivo no relatório, na edição): 2026.
 - **Edições sem tabela para conferir** (12): 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2023, 2024.
 - **Edições com menos jogos que o esperado:** nenhuma.
 - **Edições com mais jogos que o esperado** (desempates e jogos fora da tabela publicada): nenhuma.
@@ -59,7 +59,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 |---|---|---|---|---|---|---|---|---|---|---|
 | 2000s | 4 | 120 | 100% | 0% | 0% | 0% | 0% | 0% | 1% | 0.0 |
 | 2010s | 10 | 397 | 100% | 0% | 6% | 0% | 0% | 0% | 0% | 0.0 |
-| 2020s | 6 | 943 | 100% | 0% | 77% | 13% | 0% | 0% | 0% | 0.0 |
+| 2020s | 6 | 957 | 98% | 0% | 76% | 13% | 0% | 0% | 0% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na América do Sul: nenhuma fonte em lote tem.
 
@@ -142,7 +142,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Defensor La Bocana: 1
 - Sport Rosario: 1
 - Binacional: 1
-- Molinos El Pirata: 1
+- Pirata FC: 1
 - Carlos Stein: 1
 - ADT: 1
 - Deportivo Garcilaso: 1
@@ -167,7 +167,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2015 | Defensor La Bocana | Academia Cantolao |
 | 2016 | Sport Rosario | Deportivo Hualgayoc |
 | 2017 | Binacional | Atlético Grau |
-| 2018 | Molinos El Pirata | Alianza Universidad |
+| 2018 | Pirata FC | Alianza Universidad |
 | 2019 | Carlos Stein | Deportivo Llacuabamba |
 | 2021 | ADT | Alfonso Ugarte |
 | 2022 | Deportivo Garcilaso | Comerciantes FC |
@@ -191,13 +191,33 @@ Registradas em `coleta/per-3/explicacoes.py`; cada uma também aparece no relat�
 - **peru2014 · 1730:** «2-1*/ 2-0» → «2-1 / 2-0  [Awd 3-0]»: a ida (2-1 no campo) foi dada 3-0 ao Sport Aguila (nota * da página): o asterisco quebrava a linha
 - **peru2014 · 1734:** «* Sport Aguila won the game board by 3-0 because they did not meet Villafuerte Player fielding an Under-18 player .» → «»: nota da página (a ida dada 3-0 ao Sport Aguila), não é jogo: entra na linha da ida
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 5)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 8)
 
+- **2010 · peru2010:1318:** [data = 2010-12-08] PER3-005: a RSSSF (peru2010) dá "First Legs [Dec 5]" nas semifinais e "Final, First Leg [Dec 12]", o mesmo dia das voltas das semifinais; a Wikipédia em espanhol ("Copa Perú 2010", {{Partidos}} com estádio e árbitro) dá as idas das semifinais em 08/12/2010 e a ida da final em 15/12/2010 (volta em 19/12)
+- **2010 · peru2010:1319:** [data = 2010-12-08] PER3-005: a RSSSF (peru2010) dá "First Legs [Dec 5]" nas semifinais e "Final, First Leg [Dec 12]", o mesmo dia das voltas das semifinais; a Wikipédia em espanhol ("Copa Perú 2010", {{Partidos}} com estádio e árbitro) dá as idas das semifinais em 08/12/2010 e a ida da final em 15/12/2010 (volta em 19/12)
+- **2010 · peru2010:1328:** [data = 2010-12-15] PER3-005: a RSSSF (peru2010) dá "First Legs [Dec 5]" nas semifinais e "Final, First Leg [Dec 12]", o mesmo dia das voltas das semifinais; a Wikipédia em espanhol ("Copa Perú 2010", {{Partidos}} com estádio e árbitro) dá as idas das semifinais em 08/12/2010 e a ida da final em 15/12/2010 (volta em 19/12)
 - **2024 · wiki-es_2024:2261:** [m = Deportivo Municipal de Vice] o link do jogo na Wikipédia é o Deportivo Municipal de Vice (Piura), não o de Lima
 - **2024 · wiki-es_2024:2275:** [v = Deportivo Municipal de Vice] o link do jogo na Wikipédia é o Deportivo Municipal de Vice (Piura), não o de Lima
 - **2024 · wiki-es_2024:2638:** [m = Deportivo Municipal Pangoa] o link do jogo na Wikipédia é o Deportivo Municipal Pangoa (Junín), não o de Lima
 - **2024 · wiki-es_2024:2653:** [v = Deportivo Municipal Pangoa] o link do jogo na Wikipédia é o Deportivo Municipal Pangoa (Junín), não o de Lima
 - **2026 · peru2026:2002:** [data = None] jogo da 7ª rodada não jogado (dado 0-3 depois da exclusão do José María Arguedas): a página o põe sob "[Oct 10]", a data da 16ª rodada; fica sem data
+
+### Jogos acrescentados à mão (a página traz em texto corrido) (`EXTRAS`, 14)
+
+- **2025:** Rauker FC 0-3 Deportivo Ucrania (, rsssf:peru2025:1657) W.O.: o Rauker FC, desclassificado, perdeu por 0-3 os jogos que faltavam (nota da tabela do grupo C da RSSSF peru2025); jogo não disputado, sem data; mando presumido
+- **2025:** Rauker FC 0-3 Ucayali FC (, rsssf:peru2025:1657) W.O.: o Rauker FC, desclassificado, perdeu por 0-3 os jogos que faltavam (nota da tabela do grupo C da RSSSF peru2025); jogo não disputado, sem data; mando presumido
+- **2025:** Rauker FC 0-3 Nuevo San Cristóbal (, rsssf:peru2025:1657) W.O.: o Rauker FC, desclassificado, perdeu por 0-3 os jogos que faltavam (nota da tabela do grupo C da RSSSF peru2025); jogo não disputado, sem data; mando presumido
+- **2025:** Rauker FC 0-3 Sport Huancayo (reservas) (, rsssf:peru2025:1657) W.O.: o Rauker FC, desclassificado, perdeu por 0-3 os jogos que faltavam (nota da tabela do grupo C da RSSSF peru2025); jogo não disputado, sem data; mando presumido
+- **2025:** Rauker FC 0-3 ADT (reservas) (, rsssf:peru2025:1657) W.O.: o Rauker FC, desclassificado, perdeu por 0-3 os jogos que faltavam (nota da tabela do grupo C da RSSSF peru2025); jogo não disputado, sem data; mando presumido
+- **2025:** Rauker FC 0-3 Ecosem Pasco (, rsssf:peru2025:1657) W.O.: o Rauker FC, desclassificado, perdeu por 0-3 os jogos que faltavam (nota da tabela do grupo C da RSSSF peru2025); jogo não disputado, sem data; mando presumido
+- **2025:** Rauker FC 0-3 Deportivo Municipal Pangoa (, rsssf:peru2025:1657) W.O.: o Rauker FC, desclassificado, perdeu por 0-3 os jogos que faltavam (nota da tabela do grupo C da RSSSF peru2025); jogo não disputado, sem data; mando presumido
+- **2025:** Deportivo Ucrania 3-0 Rauker FC (, rsssf:peru2025:1657) W.O.: o Rauker FC, desclassificado, perdeu por 0-3 os jogos que faltavam (nota da tabela do grupo C da RSSSF peru2025); jogo não disputado, sem data; mando presumido
+- **2025:** Ucayali FC 3-0 Rauker FC (, rsssf:peru2025:1657) W.O.: o Rauker FC, desclassificado, perdeu por 0-3 os jogos que faltavam (nota da tabela do grupo C da RSSSF peru2025); jogo não disputado, sem data; mando presumido
+- **2025:** Sport Huancayo (reservas) 3-0 Rauker FC (, rsssf:peru2025:1657) W.O.: o Rauker FC, desclassificado, perdeu por 0-3 os jogos que faltavam (nota da tabela do grupo C da RSSSF peru2025); jogo não disputado, sem data; mando presumido
+- **2025:** ADT (reservas) 3-0 Rauker FC (, rsssf:peru2025:1657) W.O.: o Rauker FC, desclassificado, perdeu por 0-3 os jogos que faltavam (nota da tabela do grupo C da RSSSF peru2025); jogo não disputado, sem data; mando presumido
+- **2025:** UD Ascensión 3-0 Rauker FC (, rsssf:peru2025:1657) W.O.: o Rauker FC, desclassificado, perdeu por 0-3 os jogos que faltavam (nota da tabela do grupo C da RSSSF peru2025); jogo não disputado, sem data; mando presumido
+- **2025:** Ecosem Pasco 3-0 Rauker FC (, rsssf:peru2025:1657) W.O.: o Rauker FC, desclassificado, perdeu por 0-3 os jogos que faltavam (nota da tabela do grupo C da RSSSF peru2025); jogo não disputado, sem data; mando presumido
+- **2025:** Deportivo Municipal Pangoa 3-0 Rauker FC (, rsssf:peru2025:1657) W.O.: o Rauker FC, desclassificado, perdeu por 0-3 os jogos que faltavam (nota da tabela do grupo C da RSSSF peru2025); jogo não disputado, sem data; mando presumido
 
 ### Divergências entre fontes já explicadas (`EXPLICACOES`, 38)
 
@@ -235,7 +255,7 @@ Registradas em `coleta/per-3/explicacoes.py`; cada uma também aparece no relat�
 - **2022:** ida e volta numa linha só na RSSSF ("Nov 04/12  A - B  1-0 / 0-1"): os dois placares do lado do primeiro clube; a volta na casa do segundo (mando presumido), na segunda data; os pênaltis vão na volta
 - **2023:** Copa Perú: só o mata-mata da Etapa Nacional (opção B); a primeira fase nacional (a tabela de 50 clubes, sem os jogos na página) e as etapas distrital, provincial e departamental ficam de fora; dos dezesseis avos à final, da Wikipédia em espanhol (a RSSSF não tem um jogo dos dezesseis avos).
 - **2024:** Copa Perú: só o mata-mata da Etapa Nacional (opção B); a primeira fase nacional (a tabela de 50 clubes, sem os jogos na página) e as etapas distrital, provincial e departamental ficam de fora; dos dezesseis avos à final, da Wikipédia em espanhol (a página da RSSSF não tem a Copa Perú).
-- **2025:** Liga 3 inteira. O Rauker FC desistiu: a tabela publicada lhe dá 16 derrotas por 0-3, mas a página só lista 2 desses jogos; daí as diferenças da tabela do grupo C (os clubes que "perdem" 2 jogos são os que tinham o Rauker pela frente).
+- **2025:** Liga 3 inteira. O Rauker FC desistiu: a tabela publicada lhe dá 16 derrotas por 0-3, mas a página só lista 2 desses jogos; os outros 14 entram como W.O. 3-0 para cada adversário, sem data e com o mando presumido (um jogo em casa de cada clube), pela nota da tabela do grupo C (PER3-006, parecer de 23/12/2026).
 - **2025:** O desempate pela vaga na Liga 2 ("Requalification": o vice Estudiantil CNI contra o ANBA Perú, da Copa Perú) é a fase "Desempate do acesso": não conta na tabela, e o ANBA Perú fica fora da classificação.
 - **2026:** Liga 3: a primeira fase da RSSSF; a segunda fase (a RSSSF tem 44 dos jogos; a Wikipédia, 47), as quartas, as semifinais e a final da Wikipédia em espanhol (na RSSSF, ainda "?  -  ?"). A "Tradición Copera 2026" que vem depois na página (torneio da LINFA) fica de fora.
 - **2026:** Mudanças de nome durante a temporada (notas da RSSSF): Construcción Civil -> Ucayali FC, Juventud Alfa -> Valle Sagrado FC, Alto Rendimiento JVM -> Corazón de León, FCR San Antonio -> Sporting Company: um clube só, com o nome de 2026. O José María Arguedas (junho) e o Corazón de León (agosto) foram excluídos pela LINFA: os jogos que faltavam saem 0-3 ("awarded").

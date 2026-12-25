@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 ## 1. O que temos
 
 - **Edições:** 38, de 1989 a 2026; 9 sem jogos.
-- **Jogos:** 2486 (2484 com placar); **gols:** 8588; **gols com autor:** 957 (11%); **cartões:** 0.
-- **Clubes:** 220; **artilheiros:** 1 edições com artilheiro (1 linhas, com empates).
+- **Jogos:** 2487 (2484 com placar); **gols:** 8593; **gols com autor:** 957 (11%); **cartões:** 0.
+- **Clubes:** 222; **artilheiros:** 1 edições com artilheiro (1 linhas, com empates).
 - **Classificação final:** 29 edições; **tabelas publicadas guardadas para conferência:** 813 linhas.
-- **No banco:** sim; **último commit do pacote:** f6d781254.
+- **No banco:** sim; **último commit do pacote:** 8c115538f.
 - **Observação da competição:** 2ª divisão boliviana de 1989 a 2026: a Copa Simón Bolívar como torneio de acesso (1989-2010 e de 2016/17 em diante; o campeão sobe à 1ª divisão) e a Nacional B (2011/12 a 2015/16). Antes de 1989 não houve 2º nível nacional. Uma edição por título da lista da RSSSF (2026 pela Wikipédia em espanhol). Jogos da etapa nacional de 1998 em diante (em parte dos anos só as fases finais); 1989-1997 só com o campeão e o vice. As ligas departamentais (Primera A) e a Copa Bolivia ficam de fora.
 
 ## 2. Edições, fontes e regras
@@ -43,8 +43,8 @@ Fontes dos jogos por edição:
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 17.
-- **Edições com alguma tabela divergente** (8; motivo no relatório, na edição): 2001, 2012/13, 2016/17, 2017, 2018, 2019, 2023, 2026.
+- **Edições em que todas as tabelas fecham com os jogos:** 18.
+- **Edições com alguma tabela divergente** (7; motivo no relatório, na edição): 2001, 2016/17, 2017, 2018, 2019, 2023, 2026.
 - **Edições sem tabela para conferir** (13): 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2002.
 - **Edições com menos jogos que o esperado:** nenhuma.
 - **Edições com mais jogos que o esperado** (desempates e jogos fora da tabela publicada): nenhuma.
@@ -59,7 +59,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1990s | 10 | 83 | 96% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 10 | 547 | 93% | 0% | 67% | 0% | 0% | 0% | 41% | 0.0 |
 | 2010s | 10 | 1016 | 99% | 0% | 88% | 10% | 0% | 0% | 5% | 0.0 |
-| 2020s | 7 | 840 | 91% | 0% | 49% | 6% | 0% | 0% | 0% | 0.0 |
+| 2020s | 7 | 841 | 91% | 0% | 49% | 6% | 0% | 0% | 0% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na América do Sul: nenhuma fonte em lote tem.
 
@@ -149,7 +149,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2021: Segunda fase (liga); Terceira fase (liga); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta)
 - 2022: Oitavas de final (mata_mata, ida_volta); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, jogo_unico); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta)
 - 2023: Primeira fase (grupos, 9 grupos); Segunda fase (grupos, 8 grupos); Oitavas de final (mata_mata, ida_volta); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta)
-- 2024: Oitavas de final (mata_mata, ida_volta); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta); Desempate da promoção (contra a 1ª divisão) (mata_mata, jogo_unico); Desempate departamental (mata_mata, ida_volta)
+- 2024: Oitavas de final (mata_mata, ida_volta); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta); Desempate departamental (mata_mata, ida_volta)
 - 2025: Oitavas de final (mata_mata, ida_volta); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta)
 - 2026: Primeira fase (grupos, 18 grupos); Quadrangular departamental (grupos, 9 grupos); Segunda fase (grupos, 6 grupos); Oitavas de final (mata_mata, ida_volta); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 
@@ -268,9 +268,19 @@ Registradas em `coleta/bol-2/explicacoes.py`; cada uma também aparece no relat�
 - **bol2021 · 913:** «Round 2» → «Third Round»: a segunda rodada da Segunda Fase (as llaves da "Tercera fase" da Wikipédia) vem só como "Round 2"
 - **bol2023 · 1371:** «Gropo B» → «Grupo B»: erro de digitação
 
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 3)
+
+- **2012/13 · wiki-es_2012-13:832:** [gm = 1, gv = 2, obs = placar da RSSSF e do Soccerway; a Wikipédia em espanhol dá 3-1] RSSSF (1-2) e Soccerway contra a Wikipédia (3-1); a tabela do grupo B da RSSSF fecha com 1-2 (BOL2-004)
+- **2012/13 · wiki-es_2012-13:1124:** [gm = 2, gv = 2, obs = placar da RSSSF e do Soccerway; a Wikipédia em espanhol dá 0-0] RSSSF (2-2) e Soccerway contra a Wikipédia (0-0); a tabela do grupo C da RSSSF fecha com 2-2 (BOL2-004)
+- **2020 · wiki-es_2020:1639:** [gm = 2, gv = 1, obs = placar da RSSSF e dos gols da própria Wikipédia, que dá 0-1 no resultado] RSSSF 2-1 [5-4 pen] e os três gols da Wikipédia contra o "0:1" do campo resultado dela (BOL2-005)
+
+### Jogos acrescentados à mão (a página traz em texto corrido) (`EXTRAS`, 1)
+
+- **2024:** Real Oruro 3-0 Royal Pari (Desempate da promoção (contra a 1ª divisão), rsssf:bol2024:1110) abandonado aos 81' com 3-0, o Royal Pari saiu de campo; o Real Oruro subiu (RSSSF bol2024 e Wikipédia em espanhol, que dá os gols de Bravo 9', Pérez 34' contra e Gustavo Ribeiro 38')
+
 ### Divergências entre fontes já explicadas (`EXPLICACOES`, 1)
 
-- **2012/13:** Fase de grupos: os jogos são os da Wikipédia (ela tem os 60; a RSSSF, 56). Dois placares divergem entre as fontes, e a própria RSSSF marca a dúvida: Universitario de Cochabamba x Guabirá, 1-2 na RSSSF ("[3-1?]") e 3-1 na Wikipédia; Ciclón x García Agreda, 2-2 na RSSSF ("[0-0?]") e 0-0 na Wikipédia. Fica o da Wikipédia (o placar que a RSSSF aponta como possível); por isso as quatro linhas da tabela da RSSSF não fecham com os jogos.
+- **2012/13:** Fase de grupos: os jogos são os da Wikipédia (ela tem os 60; a RSSSF, 56). Dois placares divergem entre as fontes, e a própria RSSSF marca a dúvida: Universitario de Cochabamba x Guabirá, 1-2 na RSSSF ("[3-1?]") e 3-1 na Wikipédia; Ciclón x García Agreda, 2-2 na RSSSF ("[0-0?]") e 0-0 na Wikipédia. O Soccerway dá os da RSSSF, e com eles as tabelas dos grupos B e C da RSSSF fecham: ficam 1-2 e 2-2 (BOL2-004, 23/12/2026; antes ficava o da Wikipédia).
 
 ### Identidade dos clubes
 

@@ -352,6 +352,8 @@ def gravar(eds: list[dict]) -> None:
                 gm = gv = None
             if x and x.nota:
                 obs.append(x.nota)
+            if j.get("obs"):   # observação da correção à mão (explicacoes.CORRIGE; BOL2-004, BOL2-005)
+                obs.append(j["obs"])
             if j["grupo"] == "Interzonal":
                 obs.append("jogo interzonal")
             texto_autores = x.gols_texto if x else ""

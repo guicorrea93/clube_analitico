@@ -115,7 +115,7 @@ def montar(e: Edicao, cps: dict[str, str]) -> dict:
     log: list[str] = list(p["log"])
     for x in EXTRAS.get(e.temporada, []):
         p["jogos"].append({"m": x["mandante"], "v": x["visitante"], "gm": x["gm"], "gv": x["gv"], "fase": x.get("fase", ""),
-                           "grupo": "", "esp": x.get("esp", ""), "extra": x, "j": None})
+                           "grupo": x.get("grupo", ""), "esp": x.get("esp", ""), "extra": x, "j": None})
     for j in [j for j in p["jogos"] if not j["m"] or not j["v"]]:
         log.append(f"linha lida como jogo e descartada (clube não reconhecido): {j['j'].texto} «{j['j'].mandante} x {j['j'].visitante}»")
         p["jogos"].remove(j)
@@ -142,6 +142,26 @@ def montar(e: Edicao, cps: dict[str, str]) -> dict:
     for j in jogos:
         for x in (j["m"], j["v"]):
             nivel[x] = max(nivel[x], nivel_fase(j["fase"]))
+    if e.temporada in TABELAS_SO:   # ECU3-014 (2011): as fases sem jogos entram pelas tabelas publicadas
+        fases_j = {j["fase"] for j in jogos}
+        p["fases_tabela"] = set()
+        for fase in sorted({tb["t"].fase for tb in p["tabelas"]} - fases_j):
+            usados: set[str] = set()
+            for tb in sorted((tb for tb in p["tabelas"] if tb["t"].fase == fase), key=lambda tb: tb["t"].linha):
+                tb["acumulada"] = False   # (o teto de jogos por clube era o da final): a tabela entra no pacote
+                for r in tb["linhas"]:
+                    if not r["clube"] or r["clube"] in usados:
+                        continue
+                    usados.add(r["clube"])
+                    x = calc.setdefault(r["clube"], [0] * 6)
+                    for k_, c_ in enumerate(("j", "v", "e", "d", "gp", "gc")):
+                        x[k_] += r[c_] or 0
+                    nivel[r["clube"]] = max(nivel[r["clube"]], nivel_fase(fase))
+            p["fases_tabela"].add(fase)
+            log.append(f"{nome_fase(fase, fases | {'x'})}: sem os jogos na página; a campanha usa as tabelas publicadas "
+                       f"({len(usados)} clubes), ECU3-014")
+        clubes = sorted(set(clubes) | {c for c, x in calc.items() if x[0]})
+        fases = fases | p["fases_tabela"]   # as fases só com a tabela também vão para o fases.csv (e o formato)
     # campeão pela lista da RSSSF (colchamp.html)
     camp_txt = e.campeao_rsssf or cps.get(e.temporada, "")
     campeao = clube(camp_txt, e.ano_inicio) if camp_txt else None
@@ -204,7 +224,7 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
             linhas.append({"clube": c, "j": x[0], "v": x[1], "e": x[2], "d": x[3], "gp": x[4], "gc": x[5], "pts": x[1] * pv + x[2] + aj_c,
                            "ajuste": aj_c, "aj_motivo": aj_m, "obs": notas.get(c, ""),
                            "fonte": "calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)"})
-        fases = ordem_final.ordem_fases(p, p["jogos"], NIVEL_FASE, eh_mata, pv)
+        fases = ordem_final.ordem_fases(p, p["jogos"], NIVEL_FASE, eh_mata, pv, fases_tabela=set(p.get("fases_tabela", ())))
         linhas.sort(key=lambda r: ordem_final.chave(r["clube"], nivel, fases, r["pts"], r["gp"] - r["gc"], r["gp"]))
     if campeao and linhas and linhas[0]["clube"] != campeao and any(r["clube"] == campeao for r in linhas):
         c = next(r for r in linhas if r["clube"] == campeao)
@@ -228,6 +248,22 @@ CAMPEAO_DECIDIDO: dict[str, tuple[str, str]] = {}   # (ecu-3: nenhum)
 NOTA_DECIDIDO: dict[str, str] = {}
 REBAIXADOS: dict[str, set[str]] = {}
 REBAIXADOS_FORA: dict[str, set[str]] = {}   # rebaixados_sul: nas fontes, mas jogam a edição seguinte
+# ECU3-014: edições em que as fases sem jogos na página entram pela tabela publicada (2011: só a final tem jogos)
+TABELAS_SO = {"2011"}
+# observação da linha da classificação: (temporada, clube) -> texto
+OBS_CLASSIF: dict[tuple[str, str], str] = {
+    # ECU3-019 (24/12/2026): os 3ºs que também subiram (Wikipédia es da temporada; estão na Serie B seguinte, ecu-2)
+    ("2007", "LDU de Cuenca"): "subiu à Serie B de 2008 (3º; Wikipédia es: ascendidos Independiente José Terán, Grecia e LDU de Cuenca)",
+    ("2009", "UT Equinoccial"): "subiu à Serie B de 2010 (3º; Wikipédia es: ascendidos UTC, River Plate e UTE)",
+    # ECU3-020: a nota "relegated" é da associação provincial
+    ("2006", "Segundo Hoyos Jácome"): "a RSSSF dá \"relegated from their district division because of no show in round 6\": "
+                                      "queda na associação provincial (W.O. na 6ª rodada), não nesta liga",
+}
+# D-203 B (ECU3-018, 24/12/2026): 1971, 1972 e 1974 entram com aviso e sem contar título (coluna "oficial" = "não" no
+# edicoes.csv, como a D-47 da ven-1 e a D-10 do Brasil)
+NAO_OFICIAL = {t: "edição não oficial (D-203 B): entre 1968 e 1974 só houve torneios provinciais de ascenso (NB da lista da "
+                  "RSSSF, ecua2champ; Wikipédia es, Historial); a lista da RSSSF dá o campeão, que fica sem contar título"
+               for t in ("1971", "1972", "1974")}
 
 
 def situacao(r: dict, campeao: str | None, k: int, temporada: str = "") -> str:
@@ -243,6 +279,16 @@ def situacao(r: dict, campeao: str | None, k: int, temporada: str = "") -> str:
     if re.search(r"\brelegated\b|descend|rebaix", r.get("obs", ""), re.I):
         return "rebaixado"
     return ""
+
+
+def _linha_pag(texto: str) -> str:
+    """Linha da página da RSSSF de um jogo ("ecua04:1343")."""
+    pg, _, n = texto.partition(":")
+    n = re.sub(r"\D.*$", "", n)
+    try:
+        return linhas_rsssf(pg)[int(n)]
+    except (ValueError, IndexError, OSError):
+        return ""
 
 
 def _csv(arquivo: str, cab: list[str], linhas: list[list]) -> None:
@@ -278,6 +324,8 @@ def gravar(eds: list[dict]) -> None:
         for k, f in enumerate(ordem_f, 1):
             js = [j for j in p["jogos"] if j["fase"] == f]
             grupos = sorted({j["grupo"] for j in js if j["grupo"] and j["grupo"] != "Interzonal"})
+            if not js:   # ECU3-014: fase só com as tabelas publicadas (2011): os grupos são os das tabelas
+                grupos = sorted({tb["t"].grupo for tb in p["tabelas"] if tb["t"].fase == f and tb["t"].grupo})
             # (quadrangulares, hexagonais, octogonais etc. são grupos de pontos corridos, não mata-mata: CO-011)
             mata = eh_mata(f) and f != "Repechaje" and \
                 not re.match(r"(Quadrangula|Hexagonal|Octogonal|Pentagona|Triangula|Fase final)", f.split(": ")[-1])
@@ -325,6 +373,9 @@ def gravar(eds: list[dict]) -> None:
                 if gm is not None:   # jogo disputado, pontos dados pelo tribunal: o placar de campo vai para a observação
                     obs.append(f"pontos para o {venc} (decisão fora de campo); placar em campo {gm}-{gv}")
                     esp = "awd"
+                elif x and not x.texto.startswith("wiki") and re.search(r"\s(bt|lt)\s", _linha_pag(x.texto)):
+                    # ECU3-022: "Atl. Universitario lt Tungurahua SC": venceu com placar desconhecido (não foi W.O.)
+                    obs.append(f"vitória do {venc} com placar desconhecido (\"lt\"/\"bt\" na RSSSF; sem placar no pacote)")
                 else:
                     obs.append(f"W.O.: vitória do {venc} (a tabela conta a vitória sem gols)")
                 gm = gv = None
@@ -409,7 +460,8 @@ def gravar(eds: list[dict]) -> None:
                                              "; ".join(x for x in (((r.get("aj_motivo") or   # ajustes_sul (parecer de 23/12/2026)
                                                                    "punição/bônus de pontos (tabela publicada)") if r["ajuste"] else ""),
                                                                    BONUS.get(e.temporada, {}).get(r["clube"], ""),
-                                                                   NOTA_DECIDIDO.get(e.temporada, "") if r["clube"] == d["campeao"] else "")
+                                                                   NOTA_DECIDIDO.get(e.temporada, "") if r["clube"] == d["campeao"] else "",
+                                                                   OBS_CLASSIF.get((e.temporada, r["clube"]), ""))
                                                        if x)])
         # tabelas publicadas (as que entraram na conferência)
         vistas = set()
@@ -453,11 +505,13 @@ def gravar(eds: list[dict]) -> None:
         v_lista = e.vice or VICES.get(e.temporada, "")
         vice = final[1]["clube"] if len(final) > 1 and d["campeao"] else (clube(v_lista, e.ano_inicio) or "" if v_lista else "")
         L["edicoes"].append([e.temporada, e.ano_inicio, e.ano_fim, e.nome_oficial, len(d["clubes"]), e.pontos_vitoria,
-                             ("sem jogos (só a tabela final)" if e.sem_jogos else
-                              formato(ordem_f, L["fases"], e.temporada)), d["campeao"] or "", vice,
+                             # ECU3-021: sem jogos e sem tabela, o formato é "só o campeão e o vice"
+                             (("sem jogos (só a tabela final)" if p["tabelas"] else "sem jogos (só o campeão e o vice)")
+                              if e.sem_jogos else formato(ordem_f, L["fases"], e.temporada)), d["campeao"] or "", vice,
                              "; ".join((["RSSSF"] if e.trechos or e.tabelas else []) + (["Wikipédia (es)"] if e.wiki else []) +
                                        (["ogol"] if og["ligado"] else []) + (["ESPN"] if es["ligado"] else [])),
-                             "; ".join(x for x in (e.obs, NOTA_DECIDIDO.get(e.temporada, "")) if x)])
+                             "; ".join(x for x in (e.obs, NOTA_DECIDIDO.get(e.temporada, "")) if x),
+                             "não" if e.temporada in NAO_OFICIAL else ""])
         n_tab = 0 if e.sem_jogos else len(vistas)   # sem jogos: a tabela não tem com o que ser conferida
         n_div = len({x[0] for x in d["difs"]})
         L["conferencia"].append([e.temporada, n, esperados(d), n_tab - n_div, n_div, gols_ed, autor_ed,
@@ -491,7 +545,7 @@ def gravar(eds: list[dict]) -> None:
         L["clubes"].append([c, prov, cid, "ECU", "|".join(partes)])
     _csv("clubes.csv", ["clube", "regiao", "cidade", "pais", "nomes_fonte"], L["clubes"])
     _csv("edicoes.csv", ["temporada", "ano_inicio", "ano_fim", "nome_oficial", "num_clubes", "pontos_vitoria", "formato", "campeao", "vice",
-                         "fontes", "observacao"], L["edicoes"])
+                         "fontes", "observacao", "oficial"], L["edicoes"])
     _csv("fases.csv", ["temporada", "ordem", "fase", "tipo", "num_grupos", "formato_serie", "criterio"], L["fases"])
     _csv("partidas.csv", ["id", "temporada", "fase", "grupo", "rodada", "data", "hora", "mandante", "visitante", "gols_mandante",
                           "gols_visitante", "penaltis_mandante", "penaltis_visitante", "resultado_especial", "estadio", "cidade", "publico",
@@ -655,6 +709,7 @@ if __name__ == "__main__":
     for _t, _cs in _reb.marcar.items():
         REBAIXADOS.setdefault(_t, set()).update(_cs)
     REBAIXADOS_FORA.update(_reb.fora)
+    REBAIXADOS_FORA["2006"] = REBAIXADOS_FORA.get("2006", set()) | {"Segundo Hoyos Jácome"}   # ECU3-020
     # revisão de 23/12/2026, item 7: linha com placar (ou de tabela) que o leitor comum não leu para o importador antes de
     # gravar, salvo as listadas com o motivo em explicacoes.LINHAS_NAO_LIDAS
     import explicacoes as _expl

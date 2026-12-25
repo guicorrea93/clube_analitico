@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 43698 (43004 com placar); **gols:** 121807; **gols com autor:** 37013 (30%); **cartões:** 41343.
 - **Clubes:** 173; **artilheiros:** 191 edições com artilheiro (230 linhas, com empates).
 - **Classificação final:** 197 edições; **tabelas publicadas guardadas para conferência:** 4437 linhas.
-- **No banco:** sim; **último commit do pacote:** 3a80a2e98.
+- **No banco:** sim; **último commit do pacote:** 8c115538f.
 - **Observação da competição:** 1ª divisão argentina de 1891 a 2025: uma edição por torneio que deu título de campeão (ligas rivais de 1912-1914, 1919-1926 e 1931-1934; Copa de Honor, Campeonato e Copa de Oro em 1936; Metropolitano e Nacional de 1967 a 1985; Apertura e Clausura de 1991/92 a 2013/14 e em 2025). Sem as copas da liga (2019-2024), a Copa Campeonato 2013/14, os torneios de reclassificação e as liguillas, que não davam o título.
 
 ## 2. Edições, fontes e regras

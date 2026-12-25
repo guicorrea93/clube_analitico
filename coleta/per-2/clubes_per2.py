@@ -39,6 +39,9 @@ _T = 2100
 # Willy Serrato saiu de Olmos para Pacasmayo em 2017 e virou "Serrato Pacasmayo" em 2018 (um clube só); "Sport Chavelines Jr"
 # (2022) é o Sport Chavelines; "Juventud Villa del Mar" e "Villa del Mar" são o Defensor Villa del Mar; "Estudiantil CNI"
 # é o CNI; "U" de América (2000), "U América FC" (2011) e "Universitario de América" (1996-1997) são um clube só; "América" (2000-2001) é o América Cochahuayco (campeão de 1999, que perdeu o playoff da promoção).
+# PER2-017 (parecer de 23/12/2026, parte 2b): o UCV Moquegua (per-3 2023, per-2 2024) é o Deportivo Moquegua (RSSSF
+# peru2025: "NB: UCV Moquegua changed name to Deportivo Moquegua"; troca de nome na mesma cidade, D-29 a 3): um clube só,
+# com o nome atual.
 _L = ("Lima", "Lima")
 CLUBES_2: dict[str, tuple[str, str]] = {
     "ADA Jaén": ("Jaén", "Cajamarca"), "Hijos de Acosvinchos": _L, "Alfredo Salinas": ("Espinar", "Cusco"),
@@ -52,15 +55,41 @@ CLUBES_2: dict[str, tuple[str, str]] = {
     "FC Cajamarca": ("Cajamarca", "Cajamarca"), "FC San Marcos": ("Huari", "Áncash"), "IDUNSA": ("Arequipa", "Arequipa"),
     "Huracán San Agustín": SEM, "José Carlos Mariátegui": SEM, "Juventud Chorrillos": _L, "Unión Lazo": _L,
     "La Peña Sporting": _L, "Mariscal Sucre de Paramonga": ("Paramonga", "Lima"), "Mixto Estudiantil": SEM,
-    "Municipal Chorrillos": _L, "Olímpico Somos Perú": _L, "Olímpico San Luis": SEM, "Real Academia": _L,
+    "Municipal Chorrillos": _L, "Olímpico Somos Perú": _L, "Real Academia": _L,
     "Universidad San Marcos": _L, "Santa Marina": SEM, "Santos FC (Peru)": ("Nasca", "Ica"), "Somos Aduanas": _L,
     "Sport Águila": ("Huancayo", "Junín"), "Sport Agustino": _L, "Sport Chavelines": ("Pacasmayo", "La Libertad"),
     "Sport Victoria": ("Ica", "Ica"), "Tecnológico Suiza Campo Verde": ("Pucallpa", "Ucayali"), "Telefunken 20": SEM,
-    "UCV Moquegua": ("Moquegua", "Moquegua"), "Unión de Campeones": SEM, "Unión Supe": ("Supe", "Lima"),
+    "Unión de Campeones": SEM, "Unión Supe": ("Supe", "Lima"),
     "Virgen de Chapi": _L, "Sportivo Uruguay": _L,
+    # PER2-002, PER2-003, PER2-021 (parecer de 23/12/2026, parte 2b): os clubes das tabelas da División Intermedia de 1930 e
+    # 1933 (RSSSF peru30 e peru33) e os vices de 1928 e 1929 da lista; cidade pela Wikipédia em espanhol ("División
+    # Intermedia 1930 (Perú)": 13 de Lima, 5 do Callao e 2 de Chorrillos; Alianza Cóndor de La Victoria, Miguel Grau do
+    # Rímac). O "Miguel Grau" de Lima leva a cidade (há o Miguel Grau de Abancay na per-3; o "Miguel Grau" da per-1 a
+    # partir de 1919 é o Atlético Grau de Piura, que não jogou as ligas de Lima). Juventud Gloria e Juventud Soledad
+    # (1933, "ligas de Lima, Rímac e Balnearios") ficam em Lima
+    "Alianza Cóndor": _L, "Federico Fernandini": ("Callao", "Callao"), "Unión Estrella": ("Callao", "Callao"),
+    "Juventud Perú": _L, "Atlético Lusitania": _L, "Intelectual Raymondi": _L, "Miguel Grau (Lima)": _L,
+    "Jesús M. Salazar": ("Callao", "Callao"), "Peruvian Boys": _L, "Juventud Gloria": _L, "Juventud Soledad": _L,
+    "Obrero Chorrillos": _L,
 }
 # (regex sobre a chave do nome, nome de exibição, primeiro ano, último ano); a primeira que casa vale
 REGRAS_2: list[tuple[str, str, int, int]] = [
+    # PER2-002, PER2-003, PER2-021 (parte 2b): Intermedia de 1926-1940 ("Miguol Grau" e "Tntelectual Raymondi" são
+    # digitação da RSSSF; "Unión Miraflors", vice de 1920 na lista; o "Sport Huáscar" de 1933 é o Sport Huascar, vice de
+    # 1918, mesmo nome na RSSSF; a Wikipédia em espanhol o liga ao "Huáscar Barranco")
+    (r"alianza condor", "Alianza Cóndor", 1926, 1940), (r"federico fernandini", "Federico Fernandini", 1926, 1940),
+    (r"union estrella", "Unión Estrella", 1926, 1940), (r"juventud peru", "Juventud Perú", 1926, 1940),
+    (r"atletico lusitania", "Atlético Lusitania", 1926, 1940), (r"[it]ntelectual ra[iy]mondi", "Intelectual Raymondi", 1926, 1940),
+    (r"migu[eo]l grau", "Miguel Grau (Lima)", 1926, 1940), (r"jesus m salazar", "Jesús M. Salazar", 1926, 1940),
+    (r"peruvian boys", "Peruvian Boys", 1926, 1940), (r"juventud gloria", "Juventud Gloria", 1926, 1940),
+    (r"juventud soledad", "Juventud Soledad", 1926, 1940), (r"obrero chorr?illos", "Obrero Chorrillos", 1926, 1940),
+    (r"sport huascar", "Sport Huascar", 1931, 1940), (r"union miraflors", "Unión Miraflores", 1912, 1925),
+    # PER2-010 (parte 2b): em 2001 a mesma página chama o Olímpico Somos Perú também de "Olímpico San Luis" (5 jogos; a
+    # tabela final tem 16 clubes, com o Olímpico Somos Perú em 13º com 30 jogos)
+    (r"olimpico san luis", "Olímpico Somos Perú", 2001, 2001),
+    # PER2-018 (parte 2b): o "Univ. Cesar vallejo Moquegua" das tabelas de 2024 é o U.C.V. Moquegua dos jogos, não o César
+    # Vallejo de Trujillo (que jogou a 1ª divisão em 2024: "Univ. Cesar Vallejo (Trujillo)", 17º, rebaixado)
+    (r"univ cesar vallejo moquegua", "Deportivo Moquegua", 0, _T),
     (r"a ?d ?a jaen", "ADA Jaén", 0, _T), (r"(hijos de )?acosvinchos", "Hijos de Acosvinchos", 0, _T),
     (r"alfredo salinas?", "Alfredo Salinas", 0, _T), (r"alianza cristiana", "Alianza Cristiana", 0, _T),
     (r"(alianza )?unicachi", "Alianza Unicachi", 0, _T), (r"america", "América Cochahuayco", 2000, 2001),
@@ -86,7 +115,7 @@ REGRAS_2: list[tuple[str, str, int, int]] = [
     (r"la pena (sc|sporting( club)?)", "La Peña Sporting", 0, _T), (r"lawn tennis|meteor lawn tennis", "Lawn Tennis", 1980, _T),
     (r"meteor junin", "Meteor Sport Club", 0, _T), (r"m sucre de paramonga", "Mariscal Sucre de Paramonga", 0, _T),
     (r"minero", "Atlético Minero", 2005, _T), (r"mixto estudiantil", "Mixto Estudiantil", 0, _T),
-    (r"municipal chorrillos", "Municipal Chorrillos", 0, _T), (r"olimpico san luis", "Olímpico San Luis", 0, _T),
+    (r"municipal chorrillos", "Municipal Chorrillos", 0, _T),
     (r"olimpico( somos( peru)?| aurora( miraflores)?)?", "Olímpico Somos Perú", 1995, 2010),
     (r"pirata f ?c", "Pirata FC", 0, _T), (r"real academia", "Real Academia", 0, _T),
     (r"(univ |universidad )?(de )?san marcos", "Universidad San Marcos", 1995, 2015), (r"santa marina", "Santa Marina", 0, _T),
@@ -94,7 +123,7 @@ REGRAS_2: list[tuple[str, str, int, int]] = [
     (r"sport aguila", "Sport Águila", 0, _T), (r"sport agustino", "Sport Agustino", 0, _T),
     (r"sport chavelines( jr)?", "Sport Chavelines", 0, _T), (r"sport victoria", "Sport Victoria", 0, _T),
     (r"tecn(ologico)? (suiza )?campo verde", "Tecnológico Suiza Campo Verde", 0, _T), (r"telefunken 20", "Telefunken 20", 0, _T),
-    (r"u ?c ?v moquegua", "UCV Moquegua", 0, _T), (r"union de campeones", "Unión de Campeones", 0, _T),
+    (r"u ?c ?v moquegua", "Deportivo Moquegua", 0, _T), (r"union de campeones", "Unión de Campeones", 0, _T),
     # campeões da lista da RSSSF: "ADO (Atlético Deportivo Olimpico)" (1970) é o Atlético Olímpico; "Gonzáles Prada"
     # (1983, 1984) é o Unión Gonzales Prada; o Sportivo Uruguay (1929, Intermedia) só está na lista
     (r"ado( atletico deportivo olimpico)?", "Atlético Olímpico", 1960, 1980), (r"gonzales prada", "Unión Gonzales Prada", 0, _T),

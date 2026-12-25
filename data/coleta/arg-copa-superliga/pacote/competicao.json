@@ -1,0 +1,16 @@
+{
+ "slug": "arg-copa-superliga",
+ "nome": "Copa da Superliga Argentina",
+ "nome_curto": "Copa da Superliga",
+ "tipo": "copa",
+ "nivel": null,
+ "pais": "ARG",
+ "pais_nome": "Argentina",
+ "regiao": null,
+ "confederacao": "CONMEBOL",
+ "rotulo_painel": "Copa da Superliga Argentina",
+ "menu_painel": "Argentina · Copa da Superliga",
+ "do_painel": "da Copa da Superliga Argentina",
+ "o_painel": "a Copa da Superliga Argentina",
+ "observacao": "Copa da liga da Superliga Argentina, com os clubes da 1ª divisão: 2019 (mata-mata, Tigre campeão) e 2020 (dois grupos, abandonada na 1ª rodada pela pandemia, sem campeão). A sucessora é a Copa de la Liga Profesional (2020-2024), uma competição à parte (um troféu, uma competição)."
+}

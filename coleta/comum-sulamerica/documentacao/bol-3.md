@@ -9,7 +9,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Clubes:** 46; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 5 edições; **tabelas publicadas guardadas para conferência:** 77 linhas.
 - **No banco:** ainda não; **último commit do pacote:** 952a1422c.
-- **Observação da competição:** 3º nível boliviano: a Copa Bolivia (2012-2016), o torneio nacional dos vices das ligas departamentais na época da Nacional B (2º nível de 2011/12 a 2015/16), em grupos numa sede e mata-mata; os primeiros subiam à Nacional B. Uma edição por título da lista da RSSSF. 2016 só com as tabelas dos grupos; em 2015 e 2016 o 3º lugar e a final foram cancelados. Ficam de fora o Torneo Nacional Interprovincial (2011-2019) e as ligas departamentais (Primera A).
+- **Observação da competição:** 3º nível boliviano: a Copa Bolivia (2012-2016), na época da Nacional B (2º nível de 2011/12 a 2015/16). O 3º nível de fato eram as ligas departamentais (os campeões delas e o do Torneo Nacional Interprovincial iam direto à Nacional B); a Copa Bolivia era o torneio de promoção dos vices departamentais, criado para que os segundos tivessem mais uma chance (Wikipédia em espanhol, Nacional B 2013/14 e Copa Bolivia de Ascenso): grupos numa sede e mata-mata, e os primeiros subiam à Nacional B (em 2016, à Copa Simón Bolívar 2016/17). O campeão dela não é o campeão do 3º nível. Uma edição por título da lista da RSSSF. 2016 só com as tabelas dos grupos; em 2015 e 2016 o 3º lugar e a final foram cancelados e o campeão foi declarado (D-208 A). Ficam de fora o Torneo Nacional Interprovincial (2011-2019) e as ligas departamentais (Primera A).
 
 ## 2. Edições, fontes e regras
 
@@ -76,15 +76,14 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Formato** (fases na ordem, do edicoes.csv):
 
-- 2012 a 2014: 2 grupos + pontos corridos + mata-mata
-- 2015: 2 grupos
-- 2016: mata-mata
+- 2012 a 2014: 2 grupos + mata-mata
+- 2015 a 2016: 2 grupos
 
 **Fases e grupos de cada edição com mais de uma fase:**
 
-- 2012: Primeira fase (grupos, 2 grupos); Disputa do 3º lugar (liga); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
-- 2013: Primeira fase (grupos, 2 grupos); Disputa do 3º lugar (liga); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
-- 2014: Primeira fase (grupos, 2 grupos); Disputa do 3º lugar (liga); Final (mata_mata, jogo_unico)
+- 2012: Primeira fase (grupos, 2 grupos); Semifinal (mata_mata, jogo_unico); Disputa do 3º lugar (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2013: Primeira fase (grupos, 2 grupos); Semifinal (mata_mata, jogo_unico); Disputa do 3º lugar (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2014: Primeira fase (grupos, 2 grupos); Disputa do 3º lugar (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
@@ -92,13 +91,16 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Observações das edições:**
 
-- nenhuma
+- 2012: campeão: o Real Trópico de Entre Ríos, que comprou a franquia da Escuela de Fútbol Enrique Happ (Cochabamba) e jogou com o nome "Enrique Happ Real Trópico" (Wikipédia em espanhol, Copa Bolivia 2012): outro clube pela D-29 a 2 (BOL3-002)
+- 2013: os 3 primeiros subiram à Nacional B 2013/14: o Calleja, 3º, ganhou a disputa do 3º lugar (BOL3-001)
+- 2015: o 3º lugar e a final foram cancelados ("organisatorial problems") e a RSSSF dá o campeão como declarado (Royal Pari Sión "declared champions on better goal difference", bol2015); o artigo da Wikipédia em espanhol "Copa Bolivia de Ascenso" diz "Solo ganadores por zonas, sin campeón general", mas o mesmo artigo conta 1 título ao Royal Pari e 1 ao Destroyers. D-208 A (23/12/2026): campeão declarado, com esta nota; os primeiros de cada série subiram à Nacional B 2015/16
+- 2016: o 3º lugar e a final foram cancelados ("organisatorial problems") e a RSSSF dá o campeão como declarado (Destroyers "declared champions on better record than Always Ready", bol2016); o artigo da Wikipédia em espanhol "Copa Bolivia de Ascenso" diz "Solo ganadores por zonas, sin campeón general", mas o mesmo artigo conta 1 título ao Royal Pari e 1 ao Destroyers. D-208 A (23/12/2026): campeão declarado, com esta nota; os primeiros de cada série subiram à Copa Simón Bolívar 2016/17 (a Nacional B acabou em 2016); só as tabelas dos dois grupos (nenhuma fonte tem os jogos)
 
 ## 6. Campeões, rebaixados e ajustes de pontos
 
 **Títulos:**
 
-- Enrique Happ: 1
+- Real Trópico: 1
 - ABB: 1
 - El Torno FC: 1
 - Royal Pari: 1
@@ -108,7 +110,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 | Edição | Campeão | Vice |
 |---|---|---|
-| 2012 | Enrique Happ | Ciclón |
+| 2012 | Real Trópico | Ciclón |
 | 2013 | ABB | García Agreda |
 | 2014 | El Torno FC | Atlético Bermejo |
 | 2015 | Royal Pari | García Agreda |
@@ -124,11 +126,12 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/bol-3/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 1)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 2)
 
 - **2015 · wiki-es_2015:174:** [gm = 3, gv = 1] placar invertido na Wikipédia (1-3): as tabelas da RSSSF e da própria página só fecham com Guaraní 3-1 Ramiro Castillo
+- **2015 · wiki-es_2015:554:** [data = 2015-10-06, obs = data: a Wikipédia em espanhol dá 07/10/2015, o mesmo dia da rodada 5 dos dois clubes; os outros jogos da rodada 4 são de 06/10 (sem 3ª fonte)] a Wikipédia dá o jogo da rodada 4 em 07/10, o dia da rodada 5 dos dois clubes; os outros jogos da rodada 4 são de 06/10 (BOL3-005)
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 8)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 10)
 
 - **2012:** Jogos da Wikipédia em espanhol (a RSSSF não tem a Copa Bolivia de 2012): dois grupos, semifinais, 3º lugar e final; as rodadas da fase final só em negrito na página.
 - **2012:** Enrique Happ e Emilio Alave: 1 gol de diferença entre a tabela e os jogos (o jogo entre os dois, provavelmente; a página não diz qual).
@@ -137,7 +140,9 @@ Registradas em `coleta/bol-3/explicacoes.py`; cada uma também aparece no relat�
 - **2014:** A tabela da Serie B da Wikipédia tem erros (Atlético Bermejo 5 vitórias, 10-1; Ramiro Castillo 14 gols sofridos); a da RSSSF fecha com os jogos, menos o Stormers (1 gol a mais pró e contra nos jogos).
 - **2015:** Grupos da Wikipédia em espanhol (a RSSSF só tem as tabelas). O 3º lugar e a final foram cancelados: os dois primeiros de cada série subiram à Nacional B e o Royal Pari foi declarado campeão pelo saldo de gols.
 - **2015:** A tabela da Serie B da Wikipédia dá 13 gols sofridos ao Deportivo Tiluchi; a da RSSSF (11) fecha com os jogos.
+- **2015:** D-208 A (23/12/2026): o campeão declarado fica, com a nota do cancelamento na edição.
 - **2016:** Só as tabelas dos grupos (nem a RSSSF nem a Wikipédia têm os jogos): os números delas entram na campanha. O 3º lugar e a final foram cancelados: o Destroyers foi declarado campeão pela campanha melhor que a do Always Ready.
+- **2016:** D-208 A (23/12/2026): o campeão declarado fica, com a nota do cancelamento na edição. Jogos: o jornal Los Tiempos tem alguns (BOL3-006), não procurados ainda.
 
 ### Identidade dos clubes
 

@@ -48,6 +48,10 @@ CLUBES_3: dict[str, tuple[str, str]] = {
     "La Cantera de Dosquebradas": ("Dosquebradas", "Risaralda"),
     # 2000 (grupo semifinal): Corporación Supía ("Corsupia", "CD Supía") e Corpach (sem fonte para a cidade)
     "Corporación Supía": ("Supía", "Caldas"), "Corpach": SEM,
+    # 2007, grupo A (COL3-006; a cidade é a do nome; a de La Tebaida, a bandeira do Quindío da Wikipédia em espanhol, que
+    # dá o La Tebaida F. C. campeão de 2005)
+    "La Tebaida FC": ("La Tebaida", "Quindío"), "Deportivo Yondó": ("Yondó", "Antioquia"),
+    "Carpas Ocaña": ("Ocaña", "Norte de Santander"),
 }
 # (regex sobre a chave do nome, nome de exibição, primeiro ano, último ano); a primeira que casa vale
 REGRAS_3: list[tuple[str, str, int, int]] = [
@@ -68,6 +72,11 @@ REGRAS_3: list[tuple[str, str, int, int]] = [
     (r"filipenses", "Filipenses", 0, _T), (r"union pacifico sur", "Unión Pacífico Sur", 0, _T),
     (r"total soccer", "Total Soccer", 0, _T), (r"equipo azul( fc)?", "Equipo Azul", 0, _T),
     (r"ciamen( fc)?", "Ciamen FC", 0, _T), (r"la cantera", "La Cantera de Dosquebradas", 2020, _T),
+    # 1992 (D-204 B): o vice "Ferro Club" da Wikipédia em espanhol (Risaralda) é o Ferroclub campeão de 1994 (RSSSF), que a
+    # col-2 trata como o Santa Rosa de Cabal FC
+    (r"ferro ?club", "Santa Rosa de Cabal FC", 1990, 1997),
+    (r"la tebaida( fc)?", "La Tebaida FC", 0, _T), (r"(deportivo )?yondo", "Deportivo Yondó", 0, _T),
+    (r"carpas( ocana)?", "Carpas Ocaña", 0, _T),
 ]
 # (ChainMap: os reservas que o clubes_col2 acrescenta ao dicionário dele aparecem aqui também)
 CLUBES = ChainMap(CLUBES_3, clubes_col2.CLUBES)

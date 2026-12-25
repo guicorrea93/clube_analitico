@@ -66,12 +66,17 @@ CLUBES_2: dict[str, tuple[str, str]] = {
     # Oruro
     "Estudiantes Frontanilla": ("Oruro", OR), "Atlético La Joya": ("", OR), "Deportivo Huachacalla": ("Huachacalla", OR),
     "Deportivo Cristal": ("Oruro", OR), "Empresa Minera Huanuni": ("Huanuni", OR), "Deportivo Escara": ("Escara", OR),
+    "San José es Oruro": ("Caracollo", OR),   # BOL2-013: 2021, não é o Club San José da 1ª divisão
     "SUR-CAR": ("Oruro", OR), "Deportivo Shalón": ("Oruro", OR), "AMDECAR": ("Soracachi", OR),
     "Cooperativa Minera Poopó": ("Poopó", OR), "AFIZ": ("", OR), "22 de Octubre de Caracollo": ("Caracollo", OR),
     "Guadalajara Qaqachaka": ("", OR), "Deportivo Kala": ("Oruro", OR), "Municipal Bolívar Antequera": ("Antequera", OR),
     "Unión Huayllamarca": ("Huayllamarca", OR),
     # Cochabamba
-    "Enrique Happ": ("Entre Ríos", CB), "Atlético Independiente de Cochabamba": ("Cochabamba", CB), "Esparta": ("Cochabamba", CB),
+    # BOL3-002 (23/12/2026): a Escuela de Fútbol Enrique Happ é da cidade de Cochabamba (Wikipédia em espanhol; Copa Simón
+    # Bolívar 1989, 1991 e 1992); o Real Trópico de Entre Ríos comprou a franquia em 2012 (Copa Bolivia 2012) e jogou com o
+    # nome "Enrique Happ" (2012/13: "ahora tiene su sede en Entre Ríos"; 2023 e 2024: "Enrique Happ del Trópico"): outro
+    # clube pela D-29 a 2
+    "Enrique Happ": ("Cochabamba", CB), "Real Trópico": ("Entre Ríos", CB), "Atlético Independiente de Cochabamba": ("Cochabamba", CB), "Esparta": ("Cochabamba", CB),
     "Cala Cala": ("Cochabamba", CB), "Real Cochabamba": ("Cochabamba", CB), "Universitario de Cochabamba": ("Cochabamba", CB),
     "Nueva Cliza": ("Cliza", CB), "Municipal Tiquipaya": ("Tiquipaya", CB), "Cochabamba FC": ("Cochabamba", CB),
     "Real Mizque": ("Mizque", CB), "Israel University": ("Cochabamba", CB), "Pasión Celeste": ("Cochabamba", CB),
@@ -178,6 +183,8 @@ REGRAS_2: list[tuple[str, str, int, int]] = [
     (r"(cd )?real santa cruz", "Real Santa Cruz", 1900, _T),
     (r"cooper( santa cruz)?|deportivo cooper( santa cruz)?", "Deportivo Cooper", 1900, _T),
     (r"(gv|g v) san jose|gualberto villarroel( cd)? san jose", "Gualberto Villarroel", 1900, _T),
+    # BOL2-013: em 2021 o Club San José jogava a 1ª divisão; o "San José (Oruro)" da Copa Simón Bolívar é o de Caracollo
+    (r"san jose( es)?( oruro)?( caracollo)?", "San José es Oruro", 2021, 2021),
     (r"cobija( fc)?( cobija)?", "Cobija FC", 1900, _T),
     (r"porvenir( cobija)?", "Porvenir de Cobija", 1990, 2010),
     (r"vendaval porvenir", "Vendaval Porvenir", 1900, _T),
@@ -254,7 +261,9 @@ REGRAS_2: list[tuple[str, str, int, int]] = [
     (r"(cd |cdt |club deportivo totora cdt )?totora real oruro", "Real Oruro", 1900, _T),
     (r"union huayllamarca|huayllamarca", "Unión Huayllamarca", 1900, _T),
     # Cochabamba
-    (r"(escuela de futbol )?enri(que|co) happ( del tropico)?( cochabamba)?", "Enrique Happ", 1900, _T),
+    (r"(escuela de futbol )?enri(que|co) happ( del tropico)?( cochabamba)?", "Enrique Happ", 1900, 2011),
+    (r"(escuela de futbol )?enri(que|co) happ( del tropico| real tropico)?( cochabamba| entre rios)?|real tropico",
+     "Real Trópico", 2012, _T),
     (r"esparta", "Esparta", 1900, _T),
     (r"cala cala( cochabamba)?", "Cala Cala", 1900, _T),
     (r"real cochabamba", "Real Cochabamba", 1900, _T),

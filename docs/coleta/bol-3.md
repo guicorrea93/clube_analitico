@@ -12,7 +12,7 @@ Gerado por `python coleta/bol-3/importar.py`. Pacote em `data/coleta/bol-3/pacot
 
 | Temporada | Clubes | Jogos (esperados) | Gols | c/ autor | Tabelas ok / div. | Campeão | Classificação |
 |---|---|---|---|---|---|---|---|
-| 2012 | 12 | 34 (34) | 118 | 0 | 1 / 1 | Enrique Happ | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2012 | 12 | 34 (34) | 118 | 0 | 1 / 1 | Real Trópico | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2013 | 12 | 34 (34) | 111 | 2 | 2 / 0 | ABB | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2014 | 12 | 32 (32) | 106 | 0 | 2 / 2 | El Torno FC | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2015 | 13 | 36 (36) | 154 | 0 | 2 / 1 | Royal Pari | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
@@ -24,12 +24,14 @@ Gerado por `python coleta/bol-3/importar.py`. Pacote em `data/coleta/bol-3/pacot
 
 - Jogos da Wikipédia em espanhol (a RSSSF não tem a Copa Bolivia de 2012): dois grupos, semifinais, 3º lugar e final; as rodadas da fase final só em negrito na página.
 - Enrique Happ e Emilio Alave: 1 gol de diferença entre a tabela e os jogos (o jogo entre os dois, provavelmente; a página não diz qual).
-- tabela publicada x jogos — wiki-es_2012:146: Enrique Happ tabela [5, 3, 1, 1, 12, 7] jogos [5, 3, 1, 1, 12, 6] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- campeão: o Real Trópico de Entre Ríos, que comprou a franquia da Escuela de Fútbol Enrique Happ (Cochabamba) e jogou com o nome "Enrique Happ Real Trópico" (Wikipédia em espanhol, Copa Bolivia 2012): outro clube pela D-29 a 2 (BOL3-002)
+- tabela publicada x jogos — wiki-es_2012:146: Real Trópico tabela [5, 3, 1, 1, 12, 7] jogos [5, 3, 1, 1, 12, 6] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_2012:146: Emilio Alave tabela [5, 1, 1, 3, 8, 15] jogos [5, 1, 1, 3, 7, 15] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 
 ### 2013
 
 - Jogos da RSSSF (grupos em Tarija e Guayaramerín, semifinais, 3º lugar e final).
+- os 3 primeiros subiram à Nacional B 2013/14: o Calleja, 3º, ganhou a disputa do 3º lugar (BOL3-001)
 
 ### 2014
 
@@ -45,11 +47,16 @@ Gerado por `python coleta/bol-3/importar.py`. Pacote em `data/coleta/bol-3/pacot
 
 - Grupos da Wikipédia em espanhol (a RSSSF só tem as tabelas). O 3º lugar e a final foram cancelados: os dois primeiros de cada série subiram à Nacional B e o Royal Pari foi declarado campeão pelo saldo de gols.
 - A tabela da Serie B da Wikipédia dá 13 gols sofridos ao Deportivo Tiluchi; a da RSSSF (11) fecha com os jogos.
+- D-208 A (23/12/2026): o campeão declarado fica, com a nota do cancelamento na edição.
+- o 3º lugar e a final foram cancelados ("organisatorial problems") e a RSSSF dá o campeão como declarado (Royal Pari Sión "declared champions on better goal difference", bol2015); o artigo da Wikipédia em espanhol "Copa Bolivia de Ascenso" diz "Solo ganadores por zonas, sin campeón general", mas o mesmo artigo conta 1 título ao Royal Pari e 1 ao Destroyers. D-208 A (23/12/2026): campeão declarado, com esta nota; os primeiros de cada série subiram à Nacional B 2015/16
 - tabela publicada x jogos — wiki-es_2015:390: Deportivo Tiluchi tabela [5, 1, 1, 3, 9, 13] jogos [5, 1, 1, 3, 9, 11] — a outra tabela publicada (bol2015) fecha com os jogos: o erro é desta tabela
 - corrigido — Guaraní de Sucre x Ramiro Castillo (2015-09-28): placar invertido na Wikipédia (1-3): as tabelas da RSSSF e da própria página só fecham com Guaraní 3-1 Ramiro Castillo
+- corrigido — Deportivo Kivón x 23 de Marzo (2015-10-06): a Wikipédia dá o jogo da rodada 4 em 07/10, o dia da rodada 5 dos dois clubes; os outros jogos da rodada 4 são de 06/10 (BOL3-005)
 
 ### 2016
 
 - Só as tabelas dos grupos (nem a RSSSF nem a Wikipédia têm os jogos): os números delas entram na campanha. O 3º lugar e a final foram cancelados: o Destroyers foi declarado campeão pela campanha melhor que a do Always Ready.
+- D-208 A (23/12/2026): o campeão declarado fica, com a nota do cancelamento na edição. Jogos: o jornal Los Tiempos tem alguns (BOL3-006), não procurados ainda.
+- o 3º lugar e a final foram cancelados ("organisatorial problems") e a RSSSF dá o campeão como declarado (Destroyers "declared champions on better record than Always Ready", bol2016); o artigo da Wikipédia em espanhol "Copa Bolivia de Ascenso" diz "Solo ganadores por zonas, sin campeón general", mas o mesmo artigo conta 1 título ao Royal Pari e 1 ao Destroyers. D-208 A (23/12/2026): campeão declarado, com esta nota; os primeiros de cada série subiram à Copa Simón Bolívar 2016/17 (a Nacional B acabou em 2016); só as tabelas dos dois grupos (nenhuma fonte tem os jogos)
 - fases só com a tabela publicada (sem os jogos): Fase única A (bol2016:978); Fase única B (bol2016:985): os números delas entram na campanha da classificação
 

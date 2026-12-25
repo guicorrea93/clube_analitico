@@ -30,8 +30,9 @@ def eh_mata(f: str) -> bool:
     f = f.split(": ", 1)[-1]
     if f.startswith("Finaliza"):
         return False
+    # bol-3 (BOL3-001, 23/12/2026): a "Disputa do 3º lugar" é jogo único de mata-mata, não fase de liga
     return f.startswith(("Final", "Semifinal", "Desempate", "Oitavas", "Quartas", "Repechaje", "Quadrangula", "Hexagonal",
-                         "Octogonal", "Pentagona", "Triangula"))
+                         "Octogonal", "Pentagona", "Triangula", "Disputa do 3"))
 
 
 def soma(jogos: list, clubes: set[str]) -> dict[str, list[int]]:
@@ -91,7 +92,9 @@ def preparar(e: Edicao) -> dict:
     for jg in jogos:
         c = CORRIGE.get((e.temporada, jg["j"].texto))
         if c:
-            jg.update({k: v for k, v in c.items() if k != "motivo"})
+            jg.update({k: v for k, v in c.items() if k not in ("motivo", "data")})
+            if "data" in c:   # BOL3-005: data corrigida (a observação do jogo leva o motivo, campo "obs")
+                jg["j"].data = c["data"]
             log.append(f"corrigido — {jg['m']} x {jg['v']} ({jg['j'].data}): {c['motivo']}")
     jogos = [jg for jg in jogos if not jg.get("descartar")]
     # linha de nota que repete um jogo já listado ("Vélez Sarsfield 1-0 Boca Juniors." no resumo das decisões): sai

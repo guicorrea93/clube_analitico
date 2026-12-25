@@ -4,8 +4,9 @@ nome e juntavam o "Colo Colo Chico" de Aysén ao Colo Colo).
 
 SIGLAS: as das páginas de 1990-1996 ("CC" Colo Colo, "U" Universidad de Chile...). "SR" (1991, um jogo) é erro de digitação
 de "SER" (o jogo é do grupo da La Serena); "CBA" (1991) é o Cobreandino de Los Andes, "SOI" o Soinca Bata, "LOZ" o
-Lozapenco, "COL" o Colchagua e "SC" o Unión Santa Cruz ("U. Santa Cruz" na tabela de 1994; o
-Deportes Santa Cruz das edições de 2008 em diante fica à parte).
+Lozapenco, "COL" o Colchagua e "SC" o Unión Santa Cruz ("U. Santa Cruz" na tabela de 1994), que é o Deportes Santa Cruz
+das edições de 2008 em diante (D-200 A, decisão do Guilherme de 23/12/2026: um clube só, com o nome atual; antes ficava à
+parte).
 
 Identidades: "Lister Rossel" passou a se chamar Linares depois da copa de 1974 (nota da página) e é o Deportes Linares;
 "Deportes Osorno" (1985, 1989) é o Provincial Osorno; o Thomas Bata (1959) é o Soinca Bata; o Iberia de Los Ángeles é o
@@ -93,7 +94,7 @@ SIGLAS = {
     "EV": "Everton de Viña del Mar", "FV": "Fernández Vial", "HUA": "Huachipato", "IB": "Iberia", "IQ": "Deportes Iquique",
     "LIN": "Deportes Linares", "LOZ": "Lozapenco", "LS": "Lota Schwager", "MAG": "Magallanes", "MEL": "Deportes Melipilla",
     "NAV": "Naval de Talcahuano", "OH": "O'Higgins", "OS": "Provincial Osorno", "OV": "Deportes Ovalle", "PAL": "Palestino",
-    "PM": "Deportes Puerto Montt", "RAN": "Rangers de Talca", "SC": "Unión Santa Cruz", "SER": "Deportes La Serena",
+    "PM": "Deportes Puerto Montt", "RAN": "Rangers de Talca", "SC": "Deportes Santa Cruz", "SER": "Deportes La Serena",
     "SR": "Deportes La Serena", "SF": "Unión San Felipe", "SOI": "Soinca Bata", "SW": "Santiago Wanderers", "TEM": "Deportes Temuco",
     "U": "Universidad de Chile", "UC": "Universidad Católica", "UE": "Unión Española", "ULC": "Unión La Calera", "ÑUB": "Ñublense",
 }
@@ -123,7 +124,7 @@ REGRAS_COPA: list[tuple[str, str, int, int]] = [
     (r"d concepcion", "Deportes Concepción", 0, _T), (r"d iquique", "Deportes Iquique", 0, _T),
     (r"d la serena", "Deportes La Serena", 0, _T), (r"d melipilla", "Deportes Melipilla", 0, _T),
     (r"d ovalle", "Deportes Ovalle", 0, _T), (r"d temuco", "Deportes Temuco", 0, _T), (r"p osorno", "Provincial Osorno", 0, _T),
-    (r"r atacama", "Regional Atacama", 0, _T), (r"(u )?santa cruz", "Unión Santa Cruz", 1980, 1999),
+    (r"r atacama", "Regional Atacama", 0, _T), (r"(u )?santa cruz", "Deportes Santa Cruz", 1980, 1999),   # D-200 A
     # 1958-1978
     (r"alianza", "Alianza de Curicó", 0, 1990), (r"san fernando", "San Fernando (Chile)", 0, 1990),
     (r"san bernardo central", "San Bernardo Central", 0, _T), (r"universidad tecnica( del estado)?", "Universidad Técnica del Estado", 0, _T),

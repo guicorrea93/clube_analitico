@@ -203,7 +203,8 @@ EDICOES = {
             "Alianza Atlético\", com o mando invertido e sem a prorrogação. A RSSSF não traz os autores dos gols. As tabelas dos "
             "grupos fecham com os jogos, menos a linha da Universidad San Martín no grupo I (4-5 nos gols; os jogos, 2-2 com o "
             "Sport Boys e 3-4 com a Academia Cantolao, dão 5-6, como a tabela da Wikipédia): erro de digitação da tabela. Os "
-            "59 jogos batem com a Wikipédia (59 jogos, 168 gols)",
+            "59 jogos batem com a Wikipédia (59 jogos, 168 gols). A volta da semifinal Alianza Atlético 3-0 Sport Boys fica em "
+            "6/10 (RSSSF e Wikipédia em espanhol; a Wikipédia em inglês dá 5/10: PERCL-001)",
             extras=lambda: _partido_wiki("per-copa-liga", "2026", 2026, "=== Final ===",
                                          "prorrogação (0-0 no tempo normal); campo neutro: Estadio Mansiche, Trujillo")),
     ],
@@ -225,8 +226,9 @@ EDICOES = {
             "neutro): oitavas UTC 1-0 Pirata FC (a Wikipédia põe o Pirata FC como mandante). O Cultural Santa Rosa "
             "(Andahuaylas) é o Los Chankas (renomeado em 19/8/2021; a Wikipédia liga o nome ao artigo do Los Chankas), como na "
             "per-2. Os 4 gols da "
-            "semifinal ficam sem autor (a linha da RSSSF não os tem): 58 de 62 com autor, abaixo dos 95%, e a edição fica sem "
-            "artilheiro calculado (a RSSSF dá Yorleys Mena, da César Vallejo, com 3)",
+            "semifinal ficam sem autor (a linha da RSSSF não os tem): 58 de 62 com autor, abaixo dos 95%, e a contagem não vale; "
+            "o artilheiro (Yorleys Mena, César Vallejo, 3 gols) vem da lista da RSSSF (\"Topscorers Copa Bicentenario 2021\", "
+            "peru2021) e da ficha da Wikipédia em espanhol, duas fontes que se conferem (D-75; PERCB-001)",
             trocas=[(r"^(Cusco FC\s+1-1\s+EMD Binacional\s+)\[5-4 pen\]", r"\1[5-3 pen]"),
                     (r"^(Atlético Grau\s+)0-0(\s+Carlos A\. Mannucci\s+\[3-5 pen\])", r"\g<1>2-2\2")]),
     ],
@@ -300,6 +302,13 @@ COMPETICAO = {
 
 # Wikipédia em espanhol: palmarés de "Copa de la Liga (Perú)", "Copa Bicentenario (Perú)", "Torneo del Inca", "Copa
 # Federación (Perú)" e "Supercopa Peruana" (data/coleta/<slug>/wikipedia/es_lista.txt e es_federacion.txt)
+# PERCB-001 (parecer de 23/12/2026, parte 2b): artilheiro dado por duas fontes que se conferem (D-75), quando a contagem
+# dos gols com autor não vale (menos de 95% dos gols com autor); o importador comum das copas só tem a contagem, e este
+# vai para o artilheiros.csv depois dele (importar.py da copa)
+ARTILHEIROS_FONTES = {
+    "per-copa-bicentenario": [("2021", "Yorleys Mena", "César Vallejo", 3,
+                               "RSSSF (peru2021, Topscorers Copa Bicentenario 2021) e Wikipédia (es), ficha da edição")],
+}
 CAMPEOES_WIKI = {
     "per-copa-liga": {"2026": "Sporting Cristal"},
     "per-copa-bicentenario": {"2019": "Atlético Grau", "2021": "Sporting Cristal"},
@@ -316,6 +325,19 @@ def copa(slug: str) -> Copa:
 
 def rodar(slug: str) -> None:
     importar(copa(slug), RAIZ / "docs" / "coleta" / f"{slug}.md")
+    if ARTILHEIROS_FONTES.get(slug):   # PERCB-001: artilheiro das fontes (depois do importador comum)
+        import csv
+        arq = RAIZ / "data" / "coleta" / slug / "pacote" / "artilheiros.csv"
+        with open(arq, encoding="utf-8", newline="") as f:
+            rs = list(csv.reader(f))
+        ja = {(r[0], r[1]) for r in rs[1:]}
+        novos = [list(map(str, x)) for x in ARTILHEIROS_FONTES[slug] if (x[0], x[1]) not in ja]
+        with open(arq, "w", encoding="utf-8", newline="") as f:
+            csv.writer(f).writerows(rs + novos)
+        rel = RAIZ / "docs" / "coleta" / f"{slug}.md"
+        rel.write_text(rel.read_text(encoding="utf-8").rstrip("\n") + "\n\n**Artilheiros das fontes (D-75, PERCB-001):** " +
+                       "; ".join(f"{x[0]}: {x[1]} ({x[2]}), {x[3]} gols — {x[4]}" for x in ARTILHEIROS_FONTES[slug]) + ".\n",
+                       encoding="utf-8")
 
 
 if __name__ == "__main__":

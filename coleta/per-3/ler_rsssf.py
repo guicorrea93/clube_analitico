@@ -260,12 +260,22 @@ def ler(e: Edicao) -> tuple[list[rsssf_sul.Jogo], list[rsssf_sul.Tabela]]:
                 pen = (re.search(r"\((\d{1,2})-(\d{1,2}) penalt", resto, re.I)
                        or re.search(r"(?<![\d-])(\d{1,2})-(\d{1,2})p\b", resto))   # 2021: "0-0 2-4p", "[5-3p]"
                 awd = re.search(r"\[Awd (\d{1,2})-(\d{1,2})\]", resto)   # 2021: "0-0 5-6p [Awd 3-0]"
+                # PER3-002 (parecer de 23/12/2026, parte 2b): a chamada "[n]" cuja nota, logo abaixo, diz "[n] Second leg
+                # awarded a-b" (2019, Miguel Grau x FC Carlos Stein): a volta foi dada pela federação, com o placar do lado
+                # do primeiro clube, como os placares da linha; a chamada sai da observação (o leitor comum a punha crua)
+                awd_v = None
+                for cham in re.findall(r"\[(\d)\]", resto):
+                    nt = next((mn for q in range(k + 1, min(fim, k + 40))
+                               if (mn := re.match(r"^\s*\[" + cham + r"\]\s+Second leg awarded (\d{1,2})-(\d{1,2})", ls[q]))), None)
+                    if nt and m.group(6):
+                        awd_v = (int(nt.group(1)), int(nt.group(2)))
+                        resto = resto.replace(f"[{cham}]", "").strip()
                 trecho[k] = f"{a_}  {m.group(4)}-{m.group(5)}  {b_}"
                 meta[k] = {"data": datas[0], "wo": bool(re.search(r"walk-?over", resto, re.I)), "nota": re.sub(r"\s{2,}", " ", resto).strip(),
                            "volta": (b_, a_, int(m.group(7)), int(m.group(6)), datas[1] if len(datas) > 1 else None)
                            if m.group(6) else None,
                            "pen": (int(pen.group(1)), int(pen.group(2))) if pen else None,
-                           "awd": (int(awd.group(1)), int(awd.group(2))) if awd else None}
+                           "awd": (int(awd.group(1)), int(awd.group(2))) if awd else None, "awd_v": awd_v}
         j, t = rsssf_sul.ler(trecho, e.ano_inicio, e.ano_fim, fases=e.fases + FASES)
         for x in [x for x in j if x.linha in meta]:
             mt = meta[x.linha]
@@ -283,9 +293,15 @@ def ler(e: Edicao) -> tuple[list[rsssf_sul.Jogo], list[rsssf_sul.Tabela]]:
                                    "; ".join(n for n in ("ida e volta numa linha só; mando da volta presumido",
                                                          re.sub(r"\[Awd \d+-\d+\]", "", mt["nota"]).strip()) if n),
                                    None, texto=x.texto)
+                if mt.get("awd_v"):   # PER3-002: volta dada pela federação (placar do lado do primeiro clube): fica o do campo
+                    v.especial, (v.gm_of, v.gv_of) = "awd", (mt["awd_v"][1], mt["awd_v"][0])
+                    v.nota = "; ".join(n for n in (v.nota, "volta dada {}-{} pela federação (nota da página)".format(
+                        mt["awd_v"][1], mt["awd_v"][0])) if n)
                 if mt["pen"]:   # os pênaltis do lado do primeiro clube, depois da volta
                     v.pen_m, v.pen_v = mt["pen"][1], mt["pen"][0]
                 j.append(v)
+            elif mt["pen"] and mt["awd"]:   # PER3-010 (parte 2b): "0-0 5-6p [Awd 3-0]": vale o placar dado, sem pênaltis
+                x.nota = "; ".join(n for n in (x.nota, "pênaltis em campo {}-{}".format(*mt["pen"])) if n)
             elif mt["pen"]:
                 x.pen_m, x.pen_v = mt["pen"]
         tor, gru, velha = _torneios(ls, ini, fim, e.fases)

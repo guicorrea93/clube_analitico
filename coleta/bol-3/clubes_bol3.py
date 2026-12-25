@@ -46,19 +46,23 @@ BE, PA, LP, OR, CB, CH, PT, TJ, SC = (clubes_bol2.BE, clubes_bol2.PA, clubes_bol
 #   Gota de Oro da bol-2 (a Wikipédia tem um artigo para cada);
 # - "Universitario" sem cidade: o de Pando em 2012 (Cobija), o de Cochabamba no grupo A de 2013 e o do Beni (Trinidad) no
 #   grupo B (CONTEXTO_3);
-# - "Nacional Emilio Alave" é o Emilio Alave; "Enrique Happ Real Trópico", o Enrique Happ; "Scara" e "Escara", um clube só.
+# - "Nacional Emilio Alave" é o Emilio Alave;
+# - "Enrique Happ Real Trópico" (2012) é o Real Trópico de Entre Ríos, que comprou a franquia da Escuela de Fútbol Enrique
+#   Happ (Cochabamba): outro clube pela D-29 a 2 (BOL3-002, 23/12/2026; a regra está no clubes_bol2);
+# - "Scara" e "Escara" são o Deportivo Escara da bol-2 (D-209 A, 23/12/2026: mesmo município e mesma associação, nomes que só
+#   diferem no "Deportivo").
 CLUBES_3: dict[str, tuple[str, str]] = {
     "San José de Pailón": ("Pailón", SC), "San Joaquín de Guayaramerín": ("Guayaramerín", BE),
-    "Escara": ("Escara", OR), "San Juan de San Miguel de Velasco": ("San Miguel de Velasco", SC),
+    "San Juan de San Miguel de Velasco": ("San Miguel de Velasco", SC),
     "Deportivo Tiluchi": ("Trinidad", BE), "Felipe Hartmann": ("Porco", PT),
 }
 REGRAS_3: list[tuple[str, str, int, int]] = [
     (r"san jose de pailon", "San José de Pailón", 0, _T),
     (r"san joaquin( guayaramerin)?", "San Joaquín de Guayaramerín", 2013, 2013),
-    (r"e?scara", "Escara", 0, _T), (r"san juan", "San Juan de San Miguel de Velasco", 2014, 2014),
+    (r"e?scara", "Deportivo Escara", 0, _T), (r"san juan", "San Juan de San Miguel de Velasco", 2014, 2014),
     (r"(deportivo|dvo) tiluchi", "Deportivo Tiluchi", 0, _T), (r"felipe hartmann", "Felipe Hartmann", 0, _T),
     (r"dvo kivon", "Deportivo Kivón", 0, _T), (r"guarani de sucre", "Guaraní de Sucre", 0, _T),
-    (r"(nacional )?emilio alave", "Emilio Alave", 0, _T), (r"enrique happ( real tropico)?", "Enrique Happ", 0, _T),
+    (r"(nacional )?emilio alave", "Emilio Alave", 0, _T), (r"enrique happ( real tropico)?", "Real Trópico", 2012, _T),
     (r"universitario pando", "Universitario de Pando", 0, _T),
 ]
 # (temporada, grupo ou fase) -> grafia da página -> grafia com o departamento

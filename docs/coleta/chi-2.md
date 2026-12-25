@@ -2,9 +2,9 @@
 
 Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacote/`.
 
-**Escopo (A, ok do Guilherme, 16/12/2026):** o 2º nível de cada época, de 1935 a 2026. **Edições:** 89: a Serie B de 1935 a 1941 (sem torneio em 1939) e a División de Honor Amateur de 1943 a 1949 (sem torneio em 1946; o campeão subiu em 1945 e em 1949), as duas só com o campeão (lista da RSSSF, `chile2champ.html`); de 1952 em diante, uma por título (lista da RSSSF até 2020; historial da Wikipédia em espanhol de 2021 a 2026, D-30). 1997 teve Apertura e Clausura com campeão; 2013 e 2017, os torneios de Transición. Fora: o "Campeonato de Apertura de la Segunda División" (1969-1990, sem título) e a copa curta de 1983; a "Segunda División Profesional" de 2012 em diante é o 3º nível.
+**Escopo (A, ok do Guilherme, 16/12/2026):** o 2º nível de cada época, de 1935 a 2026. **Edições:** 92: a Serie B de 1935 a 1941 (sem torneio em 1939), a División de Ascenso de 1943 a 1948 (o campeão subiu em 1945) e a División de Honor Amateur de 1949 a 1951 (o campeão subiu em 1949), só com o campeão e o vice (lista da RSSSF, `chile2champ.html`; 1946, 1950 e 1951 e os vices pelas Wikipédias em espanhol e em inglês, D-199 B); de 1952 em diante, uma por título (lista da RSSSF até 2020; historial da Wikipédia em espanhol de 2021 a 2026, D-30). 1997 teve Apertura e Clausura com campeão; 2013 e 2017, os torneios de Transición. Fora: o "Campeonato de Apertura de la Segunda División" (1969-1990, sem título) e a copa curta de 1983; a "Segunda División Profesional" de 2012 em diante é o 3º nível.
 
-**Edições sem jogos (16):** 1935 a 1949 (só o campeão), 1984 a 1986 e 1993 a 1995 (só as tabelas da RSSSF) e 1992 (só o campeão). De 1987 a 1991, as tabelas e os jogos das liguillas.
+**Edições sem jogos (19):** 1935 a 1951 (só o campeão e o vice), 1993 a 1995 (só as tabelas da RSSSF) e 1992 (só o campeão). De 1987 a 1991, as tabelas e os jogos das liguillas.
 
 **1974:** a lista da RSSSF dá o Everton campeão; a página da temporada da própria RSSSF e a Wikipédia em espanhol (as duas finais) dão o Santiago Morning, com o Everton de vice: fica o Santiago Morning.
 
@@ -25,12 +25,15 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 | 1943 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Maestranza Central | - |
 | 1944 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Bernardo O'Higgins | - |
 | 1945 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Iberia | - |
+| 1946 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Fortín Mapocho | - |
 | 1947 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Ferroviarios | - |
 | 1948 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Ferroviarios | - |
 | 1949 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Ferroviarios | - |
+| 1950 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Maestranza Central | - |
+| 1951 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Soinca Bata | - |
 | 1952 | 8 | 85 (85) | 284 | 0 | 0 / 1 | Palestino | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1953 | 7 | 63 (63) | 207 | 0 | 1 / 0 | Soinca Bata | RSSSF (chile53) |
-| 1954 | 10 | 90 (90) | 389 | 0 | 1 / 0 | O'Higgins | RSSSF (chile54) |
+| 1954 | 10 | 90 (90) | 389 | 0 | 1 / 0 | O'Higgins Braden | RSSSF (chile54) |
 | 1955 | 8 | 84 (84) | 291 | 0 | 1 / 0 | San Luis de Quillota | RSSSF (chile55) |
 | 1956 | 8 | 85 (85) | 279 | 0 | 1 / 0 | Universidad Católica | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1957 | 10 | 136 (136) | 411 | 0 | 0 / 1 | Deportes La Serena | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
@@ -48,7 +51,7 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 | 1969 | 14 | 182 (182) | 525 | 0 | 1 / 0 | Lota Schwager | RSSSF (chile69) |
 | 1970 | 14 | 185 (185) | 568 | 0 | 1 / 1 | Unión San Felipe | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1971 | 14 | 182 (182) | 535 | 0 | 1 / 0 | Naval de Talcahuano | RSSSF (chile71) |
-| 1972 | 15 | 273 (273) | 760 | 0 | 0 / 1 | Palestino | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1972 | 14 | 273 (273) | 760 | 0 | 1 / 0 | Palestino | RSSSF (chile72) |
 | 1973 | 14 | 182 (182) | 487 | 0 | 0 / 1 | Deportes Aviación | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1974 | 16 | 143 (143) | 404 | 0 | 5 / 0 | Santiago Morning | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1975 | 16 | 240 (240) | 722 | 0 | 0 / 1 | Universidad Católica | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
@@ -95,13 +98,13 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 | 2014/15 | 14 | 266 (266) | 682 | 0 | 1 / 0 | San Luis de Quillota | RSSSF (chile2015) |
 | 2015/16 | 16 | 254 (254) | 670 | 0 | 3 / 0 | Deportes Temuco | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2016/17 | 15 | 210 (210) | 484 | 0 | 0 / 2 | Curicó Unido | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2017 Transición | 17 | 124 (124) | 319 | 0 | 1 / 0 | Unión La Calera | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2017 Transición | 16 | 124 (124) | 319 | 0 | 1 / 0 | Unión La Calera | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2018 | 16 | 248 (248) | 620 | 0 | 1 / 0 | Coquimbo Unido | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2019 | 16 | 221 (221) | 519 | 0 | 1 / 0 | Santiago Wanderers | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2020 | 15 | 217 (217) | 548 | 0 | 1 / 0 | Ñublense | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2021 | 17 | 246 (246) | 603 | 0 | 0 / 2 | Coquimbo Unido | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2020 | 15 | 218 (218) | 549 | 0 | 1 / 0 | Ñublense | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2021 | 16 | 248 (248) | 604 | 0 | 0 / 2 | Coquimbo Unido | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2022 | 17 | 276 (276) | 649 | 0 | 1 / 0 | Magallanes | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2023 | 16 | 248 (248) | 647 | 0 | 1 / 0 | Cobreloa | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2023 | 16 | 252 (252) | 654 | 0 | 1 / 0 | Cobreloa | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2024 | 16 | 252 (252) | 641 | 0 | 0 / 1 | Deportes La Serena | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2025 | 16 | 252 (252) | 595 | 0 | 1 / 0 | Universidad de Concepción | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2026 | 16 | 241 (241) | 636 | 0 | 1 / 0 | Cobreloa | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
@@ -140,33 +143,48 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 
 ### 1943
 
-- División de Honor Amateur: Só o campeão (lista da RSSSF, chile2champ.html); sem jogos nem tabela completa nas fontes.
-- División de Honor Amateur: liga amadora; o campeão subiu à 1ª divisão em 1945 e em 1949 (RSSSF)
+- División de Ascenso: Só o campeão (lista da RSSSF, chile2champ.html); sem jogos nem tabela completa nas fontes. A RSSSF chama o torneio de División de Honor Amateur; o nome é o das Wikipédias em espanhol e em inglês (D-199 B). Vice pelas duas Wikipédias, quando elas dão.
+- División de Ascenso (Asociación Central de Football até 1945, depois a Asociación de Football de Santiago, amadora); o campeão de 1945 subiu à 1ª divisão. A RSSSF a chama de División de Honor Amateur (D-199 B)
 
 ### 1944
 
-- División de Honor Amateur: Só o campeão (lista da RSSSF, chile2champ.html); sem jogos nem tabela completa nas fontes.
-- División de Honor Amateur: liga amadora; o campeão subiu à 1ª divisão em 1945 e em 1949 (RSSSF)
+- División de Ascenso: Só o campeão (lista da RSSSF, chile2champ.html); sem jogos nem tabela completa nas fontes. A RSSSF chama o torneio de División de Honor Amateur; o nome é o das Wikipédias em espanhol e em inglês (D-199 B). Vice pelas duas Wikipédias, quando elas dão.
+- División de Ascenso (Asociación Central de Football até 1945, depois a Asociación de Football de Santiago, amadora); o campeão de 1945 subiu à 1ª divisão. A RSSSF a chama de División de Honor Amateur (D-199 B)
 
 ### 1945
 
-- División de Honor Amateur: Só o campeão (lista da RSSSF, chile2champ.html); sem jogos nem tabela completa nas fontes.
-- División de Honor Amateur: liga amadora; o campeão subiu à 1ª divisão em 1945 e em 1949 (RSSSF)
+- División de Ascenso: Só o campeão (lista da RSSSF, chile2champ.html); sem jogos nem tabela completa nas fontes. A RSSSF chama o torneio de División de Honor Amateur; o nome é o das Wikipédias em espanhol e em inglês (D-199 B). Vice pelas duas Wikipédias, quando elas dão.
+- División de Ascenso (Asociación Central de Football até 1945, depois a Asociación de Football de Santiago, amadora); o campeão de 1945 subiu à 1ª divisão. A RSSSF a chama de División de Honor Amateur (D-199 B)
+
+### 1946
+
+- División de Ascenso: campeão Fortín Mapocho pelos historiais das Wikipédias em espanhol e em inglês (a lista da RSSSF diz "1946 not held"); sem vice nem jogos nas fontes (D-199 B).
+- División de Ascenso (Asociación Central de Football até 1945, depois a Asociación de Football de Santiago, amadora); o campeão de 1945 subiu à 1ª divisão. A RSSSF a chama de División de Honor Amateur (D-199 B); campeão pelos historiais das Wikipédias em espanhol e em inglês (a lista da RSSSF diz "not held"; D-199 B)
 
 ### 1947
 
-- División de Honor Amateur: Só o campeão (lista da RSSSF, chile2champ.html); sem jogos nem tabela completa nas fontes.
-- División de Honor Amateur: liga amadora; o campeão subiu à 1ª divisão em 1945 e em 1949 (RSSSF)
+- División de Ascenso: Só o campeão (lista da RSSSF, chile2champ.html); sem jogos nem tabela completa nas fontes. A RSSSF chama o torneio de División de Honor Amateur; o nome é o das Wikipédias em espanhol e em inglês (D-199 B). Vice pelas duas Wikipédias, quando elas dão.
+- División de Ascenso (Asociación Central de Football até 1945, depois a Asociación de Football de Santiago, amadora); o campeão de 1945 subiu à 1ª divisão. A RSSSF a chama de División de Honor Amateur (D-199 B)
 
 ### 1948
 
-- División de Honor Amateur: Só o campeão (lista da RSSSF, chile2champ.html); sem jogos nem tabela completa nas fontes.
-- División de Honor Amateur: liga amadora; o campeão subiu à 1ª divisão em 1945 e em 1949 (RSSSF)
+- División de Ascenso: Só o campeão (lista da RSSSF, chile2champ.html); sem jogos nem tabela completa nas fontes. A RSSSF chama o torneio de División de Honor Amateur; o nome é o das Wikipédias em espanhol e em inglês (D-199 B). Vice pelas duas Wikipédias, quando elas dão.
+- División de Ascenso (Asociación Central de Football até 1945, depois a Asociación de Football de Santiago, amadora); o campeão de 1945 subiu à 1ª divisão. A RSSSF a chama de División de Honor Amateur (D-199 B)
 
 ### 1949
 
-- División de Honor Amateur: Só o campeão (lista da RSSSF, chile2champ.html); sem jogos nem tabela completa nas fontes.
-- División de Honor Amateur: liga amadora; o campeão subiu à 1ª divisão em 1945 e em 1949 (RSSSF)
+- División de Honor Amateur: Só o campeão (lista da RSSSF, chile2champ.html); sem jogos nem tabela completa nas fontes. Vice Maestranza Central pelas Wikipédias em espanhol e em inglês.
+- División de Honor Amateur (Federación de Football de Chile, 1949-1953): a maior divisão fora do profissional enquanto não houve 2ª profissional; o campeão de 1949 subiu (D-199 B)
+
+### 1950
+
+- División de Honor Amateur: campeão Maestranza Central e vice Rangers pelos historiais das Wikipédias em espanhol (com nota de La Nación) e em inglês (a lista da RSSSF diz "1950-51 not held"); sem jogos nas fontes (D-199 B).
+- División de Honor Amateur (Federación de Football de Chile, 1949-1953): a maior divisão fora do profissional enquanto não houve 2ª profissional; o campeão de 1949 subiu (D-199 B); campeão pelos historiais das Wikipédias em espanhol e em inglês (a lista da RSSSF diz "not held"; D-199 B)
+
+### 1951
+
+- División de Honor Amateur: campeão Thomas Bata (o Soinca Bata de Peñaflor) e vice Maestranza Central pelos historiais das Wikipédias em espanhol (com nota de La Nación) e em inglês (a lista da RSSSF diz "1950-51 not held"); sem jogos nas fontes (D-199 B).
+- División de Honor Amateur (Federación de Football de Chile, 1949-1953): a maior divisão fora do profissional enquanto não houve 2ª profissional; o campeão de 1949 subiu (D-199 B); campeão pelos historiais das Wikipédias em espanhol e em inglês (a lista da RSSSF diz "not held"; D-199 B)
 
 ### 1952
 
@@ -181,6 +199,7 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 
 ### 1954
 
+- Campeão O'Higgins Braden, clube à parte do O'Higgins (D-198 A, 23/12/2026): o O'Higgins de Rancagua nasceu em 1955 da fusão do América com o O'Higgins Braden e não conta o título (Wikipédia es); a lista da RSSSF soma os dois ("O'Higgins-Braden").
 - rebaixados: La Cruz FC (fontes: Wikipédia e RSSSF)
 
 ### 1955
@@ -228,9 +247,7 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 
 ### 1963
 
-- rebaixados: RSSSF x Wikipédia: Valparaíso Ferroviario só na RSSSF (RSSSF (chile63, linha 707)); marcado (não joga a edição seguinte)
-- rebaixados das fontes não reconhecidos como clube desta edição: Valparaíso Ferroviarios
-- rebaixados: Valparaíso Ferroviario (fontes: RSSSF)
+- rebaixados: Valparaíso Ferroviario (fontes: Wikipédia e RSSSF)
 
 ### 1964
 
@@ -273,13 +290,12 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 ### 1971
 
 - De 1969 a 1983 a seção da 2ª divisão da RSSSF abre com o "Campeonato de Apertura" (torneio sem título, com bônus para o Campeonato Oficial): fica de fora; o trecho começa no Campeonato Oficial. Os pontos de bônus estão nas tabelas (o ajuste vai para a classificação).
-- rebaixado nas fontes (RSSSF (chile71, linha 890)), mas joga a edição seguinte desta liga: Badminton, não marcado
-- rebaixados das fontes não reconhecidos como clube desta edição: Bádminton de Curicó
+- rebaixados: Badminton (fontes: Wikipédia e RSSSF)
 
 ### 1972
 
+- Rodada 25: "Lister Rossel 1-1 Bádminton" na RSSSF é o jogo do San Luis (o Bádminton caiu em 1971 e não joga 1972; com o jogo a linha do San Luis fecha com a tabela): CONSERTA_TEXTO.
 - As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
-- tabela publicada x jogos — chile72:437: San Luis de Quillota tabela [39, 12, 9, 18, 50, 71] jogos [38, 12, 8, 18, 49, 70] — faltam 1 jogo(s) do clube na página
 
 ### 1973
 
@@ -426,9 +442,7 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 - a fase regular só com as tabelas; jogos das liguillas (RSSSF)
 - fases só com a tabela publicada (sem os jogos): Primeira fase NORTE (chile87:99); Primeira fase SUR (chile87:115): os números delas entram na campanha da classificação
 - rebaixados: RSSSF x Wikipédia: Soinca Bata só na Wikipédia (ficha da Wikipédia (es_1987)); marcado (não joga a edição seguinte)
-- rebaixados: RSSSF x Wikipédia: Unión Santa Cruz só na RSSSF (nota da tabela publicada ("Relegated")); marcado (não joga a edição seguinte)
-- rebaixados das fontes não reconhecidos como clube desta edição: Deportes Santa Cruz (Deportes Santa Cruz, fora da edição)
-- rebaixados: Deportes Laja, Iván Mayo, Quintero Unido, Soinca Bata, Unión Santa Cruz (fontes: RSSSF; Wikipédia; Wikipédia e RSSSF)
+- rebaixados: Deportes Laja, Deportes Santa Cruz, Iván Mayo, Quintero Unido, Soinca Bata (fontes: Wikipédia; Wikipédia e RSSSF)
 
 ### 1988
 
@@ -496,7 +510,7 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 
 - As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
 - tabela publicada x jogos — chile97:708: San Marcos de Arica tabela [15, 4, 2, 9, 21, 31] jogos [15, 4, 2, 9, 22, 31] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- rebaixados: Unión Santa Cruz (fontes: Wikipédia)
+- rebaixados: Deportes Santa Cruz (fontes: Wikipédia)
 
 ### 1998
 
@@ -626,9 +640,7 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 - A RSSSF e a Wikipédia em espanhol só têm as tabelas e as fases finais da Primera B de 2012.
 - a RSSSF e a Wikipédia só têm as tabelas e as fases finais
 - fases só com a tabela publicada (sem os jogos): Apertura A (chile2012:212); Apertura B (chile2012:221); Clausura A (chile2012:238); Clausura B (chile2012:247): os números delas entram na campanha da classificação
-- rebaixados: RSSSF x Wikipédia: Deportes Puerto Montt só na RSSSF (nota da tabela publicada ("Relegated")); marcado (não joga a edição seguinte)
-- rebaixados das fontes não reconhecidos como clube desta edição: D. Puerto Montt
-- rebaixados: Deportes Puerto Montt (fontes: RSSSF)
+- rebaixados: Deportes Puerto Montt (fontes: Wikipédia e RSSSF)
 
 ### 2013 Transición
 
@@ -659,6 +671,7 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 
 ### 2017 Transición
 
+- A final da Liguilla de Promoción (Unión La Calera x Santiago Wanderers, o último da 1ª divisão) é a promoção contra a 1ª divisão: fase "Desempate da promoção", fora da campanha; o Wanderers sai da classificação (CHI2-006). A semifinal (San Marcos de Arica x La Calera) é interna da 2ª e fica.
 - rebaixados: Iberia (fontes: Wikipédia e RSSSF)
 
 ### 2018
@@ -678,6 +691,8 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 ### 2021
 
 - Os jogos são os da Wikipédia em espanhol; a tabela da RSSSF difere em gols de alguns clubes (sem outra fonte com os jogos).
+- San Marcos de Arica (CHI2-010, CHI2-016): o Tribunal de Disciplina da ANFP tirou 23 pontos (caso Zederick Vega, jogador mal inscrito em 12 jogos) e deu 0-3 ao Barnechea (em campo 2-1, 25/07); o Cobreloa x San Marcos da rodada 17 ("# - #" na página) foi dado 0-3 ao San Marcos. Com isso a campanha dá os 16 pontos das tabelas da RSSSF e da Wikipédia (Wikipédia em espanhol (Primera B de Chile 2021, seção "Sanciones")). O "[-1]" da RSSSF no San Marcos sai (é a outra forma de chegar aos 16); o do Cobreloa fica (marca explícita da RSSSF; a Wikipédia não tem punição do Cobreloa).
+- A promoção Deportes Copiapó x Huachipato (22 e 26/01/2022, seção "Promoción") é contra o 15º da 1ª divisão: fase "Desempate da promoção (contra a 1ª divisão)", fora da campanha (CHI2-006).
 - tabela publicada x jogos — chile2021:692: Coquimbo Unido tabela [30, 14, 13, 3, 42, 22] jogos [30, 14, 13, 3, 40, 22] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — chile2021:692: Deportes Copiapó tabela [30, 14, 10, 6, 49, 36] jogos [30, 14, 10, 6, 47, 36] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — chile2021:692: Santiago Morning tabela [30, 13, 12, 5, 43, 26] jogos [30, 12, 12, 6, 40, 30] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
@@ -689,9 +704,10 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 - tabela publicada x jogos — chile2021:692: Fernández Vial tabela [30, 11, 7, 12, 45, 39] jogos [30, 9, 7, 14, 41, 43] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — chile2021:692: San Luis de Quillota tabela [30, 9, 13, 8, 33, 32] jogos [30, 8, 13, 9, 30, 33] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — chile2021:692: Unión San Felipe tabela [30, 10, 6, 14, 34, 40] jogos [30, 9, 6, 15, 32, 43] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — chile2021:692: Cobreloa tabela [30, 8, 10, 12, 35, 38] jogos [29, 7, 10, 12, 32, 38] — faltam 1 jogo(s) do clube na página
+- tabela publicada x jogos — chile2021:692: Cobreloa tabela [30, 8, 10, 12, 35, 38] jogos [30, 7, 10, 13, 32, 38] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — chile2021:692: Universidad de Concepción tabela [30, 7, 12, 11, 32, 37] jogos [30, 7, 12, 11, 32, 38] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — chile2021:692: San Marcos de Arica tabela [30, 3, 8, 19, 11, 60] jogos [29, 9, 9, 11, 32, 35] — faltam 1 jogo(s) do clube na página
+- tabela publicada x jogos — chile2021:692: Deportes Barnechea tabela [30, 5, 9, 16, 28, 44] jogos [30, 5, 9, 16, 26, 46] — a diferença vem de San Marcos de Arica x Deportes Barnechea (2021-07-25), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — chile2021:692: San Marcos de Arica tabela [30, 3, 8, 19, 11, 60] jogos [30, 10, 9, 11, 34, 33] — a diferença vem de San Marcos de Arica x Deportes Barnechea (2021-07-25), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — wiki-es_2021:400: Santiago Morning tabela [30, 13, 12, 5, 43, 26] jogos [30, 12, 12, 6, 40, 30] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_2021:400: Deportes Puerto Montt tabela [30, 12, 12, 6, 34, 30] jogos [30, 11, 13, 6, 33, 32] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_2021:400: Deportes Iquique tabela [30, 11, 7, 12, 52, 45] jogos [30, 10, 7, 13, 51, 49] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
@@ -699,9 +715,12 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 - tabela publicada x jogos — wiki-es_2021:400: San Luis de Quillota tabela [30, 9, 13, 8, 33, 32] jogos [30, 8, 13, 9, 30, 33] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_2021:400: Rangers de Talca tabela [30, 10, 8, 12, 37, 41] jogos [30, 9, 8, 13, 34, 42] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_2021:400: Unión San Felipe tabela [30, 10, 6, 14, 34, 40] jogos [30, 9, 6, 15, 32, 43] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — wiki-es_2021:400: Cobreloa tabela [30, 8, 9, 13, 35, 38] jogos [29, 7, 10, 12, 32, 38] — faltam 1 jogo(s) do clube na página
-- tabela publicada x jogos — wiki-es_2021:400: San Marcos de Arica tabela [30, 3, 7, 20, 16, 55] jogos [29, 9, 9, 11, 32, 35] — faltam 1 jogo(s) do clube na página
+- tabela publicada x jogos — wiki-es_2021:400: Cobreloa tabela [30, 8, 9, 13, 35, 38] jogos [30, 7, 10, 13, 32, 38] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- tabela publicada x jogos — wiki-es_2021:400: Deportes Barnechea tabela [30, 5, 9, 16, 28, 44] jogos [30, 5, 9, 16, 26, 46] — a diferença vem de San Marcos de Arica x Deportes Barnechea (2021-07-25), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — wiki-es_2021:400: San Marcos de Arica tabela [30, 3, 7, 20, 16, 55] jogos [30, 10, 9, 11, 34, 33] — a diferença vem de San Marcos de Arica x Deportes Barnechea (2021-07-25), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- corrigido — San Marcos de Arica x Deportes Barnechea (2021-07-25): 0-3 do Tribunal de Disciplina da ANFP ("San Marcos de Arica fue sancionado con un marcador de 0-3 frente a Barnechea", Wikipédia em espanhol (Primera B de Chile 2021, seção "Sanciones")); em campo 2-1 (transfermarkt)
 - rebaixados: San Marcos de Arica (fontes: Wikipédia e RSSSF)
+- W.O./pontos para o visitante — San Marcos de Arica 0-3 Deportes Barnechea (2021-07-25)
 
 ### 2022
 

@@ -32,10 +32,10 @@ Gerado por `python coleta/per-2/importar.py`. Pacote em `data/coleta/per-2/pacot
 | 1926 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Asociación Alianza | - |
 | 1928 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Sporting Tabaco | - |
 | 1929 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Sportivo Uruguay | - |
-| 1930 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Alianza Frigorífico | - |
+| 1930 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Alianza Frigorífico | RSSSF (peru30) |
 | 1931 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Mariscal Sucre | - |
 | 1932 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Mariscal Sucre | - |
-| 1933 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Unión Carbone | - |
+| 1933 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Unión Carbone | RSSSF (peru33) |
 | 1934 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Sport Progreso | - |
 | 1936 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Telmo Carbajo | - |
 | 1939 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Alianza Lima | - |
@@ -93,14 +93,14 @@ Gerado por `python coleta/per-2/importar.py`. Pacote em `data/coleta/per-2/pacot
 | 1998 | 11 | 57 (57) | 133 | 0 | 1 / 0 | Hijos de Yurimaguas | RSSSF (peru98) |
 | 1999 | 12 | 133 (132) | 292 | 0 | 1 / 0 | América Cochahuayco | RSSSF (peru99) |
 | 2000 | 14 | 157 (157) | 394 | 165 | 0 / 1 | Deportivo Coopsol | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2001 | 18 | 241 (241) | 605 | 334 | 0 / 1 | Alcides Vigo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2001 | 16 | 241 (241) | 605 | 334 | 1 / 0 | Alcides Vigo | RSSSF (peru01) |
 | 2002 | 16 | 240 (240) | 734 | 400 | 1 / 0 | Unión Huaral | RSSSF (peru02) |
 | 2003 | 13 | 156 (156) | 373 | 334 | 1 / 0 | Sport Coopsol | RSSSF (peru03) |
-| 2004 | 12 | 132 (132) | 359 | 341 | 1 / 0 | Olímpico Somos Perú | RSSSF (peru04) |
+| 2004 | 12 | 132 (132) | 359 | 340 | 1 / 0 | Olímpico Somos Perú | RSSSF (peru04) |
 | 2005 | 12 | 132 (132) | 342 | 334 | 1 / 0 | Olímpico Somos Perú | RSSSF (peru05) |
 | 2006 | 12 | 132 (132) | 319 | 319 | 2 / 0 | Deportivo Municipal | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2007 | 11 | 111 (111) | 278 | 257 | 1 / 0 | César Vallejo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2008 | 11 | 135 (135) | 313 | 0 | 0 / 1 | Total Chalaco | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2008 | 10 | 135 (135) | 313 | 0 | 0 / 1 | Total Chalaco | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2009 | 12 | 132 (132) | 367 | 0 | 1 / 0 | Sport Boys | RSSSF (peru09) |
 | 2010 | 10 | 90 (90) | 271 | 0 | 1 / 0 | Cobresol | RSSSF (peru2010) |
 | 2011 | 10 | 131 (131) | 384 | 0 | 0 / 1 | José Gálvez | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
@@ -116,7 +116,7 @@ Gerado por `python coleta/per-2/importar.py`. Pacote em `data/coleta/per-2/pacot
 | 2021 | 12 | 137 (137) | 416 | 0 | 0 / 3 | Atlético Grau | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2022 | 13 | 156 (156) | 434 | 0 | 3 / 0 | Cusco FC | RSSSF (peru2022) |
 | 2023 | 14 | 192 (192) | 531 | 0 | 1 / 0 | Comerciantes Unidos | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2024 | 16 | 193 (193) | 536 | 0 | 4 / 2 | Alianza Universidad | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2024 | 16 | 193 (193) | 536 | 0 | 5 / 1 | Alianza Universidad | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2025 | 15 | 170 (170) | 429 | 0 | 3 / 2 | FC Cajamarca | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2026 | 18 | 194 (194) | 499 | 0 | 6 / 1 | Universidad San Martín | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 
@@ -190,6 +190,7 @@ Gerado por `python coleta/per-2/importar.py`. Pacote em `data/coleta/per-2/pacot
 ### 1930
 
 - só as tabelas (RSSSF)
+- rebaixados: Alianza Chorrillos, Peruvian Boys, Teniente Ruiz (fontes: Wikipédia)
 
 ### 1931
 
@@ -202,6 +203,7 @@ Gerado por `python coleta/per-2/importar.py`. Pacote em `data/coleta/per-2/pacot
 ### 1933
 
 - só as tabelas (RSSSF)
+- rebaixados: Juventud Chorrillos, Obrero Chorrillos, Santa Catalina (fontes: Wikipédia)
 
 ### 1934
 
@@ -449,12 +451,11 @@ Gerado por `python coleta/per-2/importar.py`. Pacote em `data/coleta/per-2/pacot
 
 - As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
 - tabela publicada x jogos — peru00:1073: América Cochahuayco tabela [24, 12, 5, 7, 34, 27] jogos [3, 2, 0, 1, 3, 2] — faltam 21 jogo(s) do clube na página
+- artilheiro da ficha da Wikipédia (Jerry Tamashiro, 12) fora (D-75): a contagem dos gols com autor da RSSSF dá 5
 
 ### 2001
 
 - As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
-- tabela publicada x jogos — peru01:919: Olímpico Somos Perú tabela [30, 9, 5, 16, 32, 48] jogos [25, 7, 3, 15, 23, 40] — faltam 5 jogo(s) do clube na página
-- tabela publicada x jogos — peru01:919: Deportivo Yurimaguas tabela [30, 3, 8, 19, 24, 56] jogos [1, 0, 0, 1, 1, 2] — faltam 29 jogo(s) do clube na página
 
 ### 2002
 
@@ -479,6 +480,7 @@ Gerado por `python coleta/per-2/importar.py`. Pacote em `data/coleta/per-2/pacot
 
 - A "Liga Distrital de Arequipa" da página (linha 1298 em diante, a base da Copa Perú) fica de fora.
 - rebaixados: Defensor Villa del Mar, Deportivo Curibamba (fontes: RSSSF)
+- artilheiro da ficha da Wikipédia (Wilkin Cavero, 16) fora (D-75): a contagem dos gols com autor da RSSSF dá 17
 
 ### 2007
 
@@ -495,6 +497,7 @@ Gerado por `python coleta/per-2/importar.py`. Pacote em `data/coleta/per-2/pacot
 
 - As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
 - tabela publicada x jogos — peru08:1129: Ayacucho tabela [27, 14, 8, 5, 36, 20] jogos [17, 9, 5, 3, 18, 9] — faltam 10 jogo(s) do clube na página
+- D-206 A: a classificação soma os jogos do Olímpico Somos Perú aos do Ayacucho (uma linha, 27 jogos); na lista de jogos cada um fica com o nome da época
 - rebaixados: UTC (fontes: RSSSF)
 - decidido fora de campo — UTC América Cochahuayco (2008-10-26): awarded 0-2, originally 2-0
 - decidido fora de campo — Hijos de Acosvinchos La Peña Sporting (2008-11-16): awarded 2-0, La Peña dns
@@ -515,8 +518,6 @@ Gerado por `python coleta/per-2/importar.py`. Pacote em `data/coleta/per-2/pacot
 - As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
 - tabela publicada x jogos — peru2011:706: Atlético Torino tabela [26, 9, 3, 14, 19, 39] jogos [26, 9, 3, 14, 19, 36] — a diferença vem de Atlético Torino x Hijos de Acosvinchos (s/d), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — peru2011:706: Hijos de Acosvinchos tabela [26, 8, 3, 15, 28, 46] jogos [26, 8, 3, 15, 28, 43] — a diferença vem de Atlético Torino x Hijos de Acosvinchos (s/d), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — peru2011:706: Universidad San Marcos tabela [26, 7, 6, 13, 39, 56] jogos [27, 8, 6, 13, 44, 57] — a diferença vem de Universidad San Marcos x Atlético Torino (s/d), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — peru2011:706: Universitario de América tabela [26, 6, 6, 14, 29, 35] jogos [25, 5, 6, 14, 24, 34] — a diferença vem de Universitario de América x Hijos de Acosvinchos (s/d), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - rebaixados: Universitario de América (fontes: RSSSF)
 - decidido fora de campo — Atlético Torino Hijos de Acosvinchos (s/d): Torino and Acosvinchos were both awarded a 0-3 loss by the ADFP-SD
 - decidido fora de campo — José Gálvez Atlético Torino (s/d): awarded 3-0, as Torino were suspended for financial reasons
@@ -733,15 +734,14 @@ Gerado por `python coleta/per-2/importar.py`. Pacote em `data/coleta/per-2/pacot
 
 - As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
 - tabela publicada x jogos — peru2024:985: Deportivo Municipal tabela [16, 4, 8, 4, 16, 21] jogos [16, 4, 8, 4, 16, 18] — a diferença vem de Binacional x Deportivo Municipal (2024-07-15), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — peru2024:985: César Vallejo tabela [16, 2, 5, 9, 12, 22] jogos [0, 0, 0, 0, 0, 0] — faltam 16 jogo(s) do clube na página
 - tabela publicada x jogos — peru2024:985: Binacional tabela [16, 7, 1, 8, 20, 21] jogos [16, 7, 1, 8, 20, 18] — a diferença vem de Binacional x Deportivo Municipal (2024-07-15), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — peru2024:1526: César Vallejo tabela [6, 3, 2, 1, 15, 4] jogos [0, 0, 0, 0, 0, 0] — faltam 6 jogo(s) do clube na página
+- corrigido — Carlos Stein x Juan Pablo II (2024-04-09): PER2-019: W.O. da rodada 1 (06 a 09/04) listado depois do "[Jun 25]" do jogo adiado Santos x Ayacucho; data 09/04/2024 pelo calendário do transfermarkt
 - punição sem conferir com a linha: Carlos Stein -1 (RSSSF peru2024, linha 1526: 0V 0E 0 pts, marca «[-1]»): fora do ajuste
 - punição sem conferir com a linha: Carlos Stein -1 (RSSSF peru2024, linha 1570: 0V 0E 0 pts, marca «[-1]»): fora do ajuste
 - rebaixados: RSSSF x Wikipédia: Deportivo Municipal só na Wikipédia (ficha da Wikipédia (es_2024)); marcado (não joga a edição seguinte)
 - rebaixados das fontes não reconhecidos como clube desta edição: Juan Aurich (Juan Aurich, fora da edição); Unión Huaral (Unión Huaral, fora da edição)
 - rebaixados: Carlos Stein, Deportivo Municipal (fontes: Wikipédia; Wikipédia e RSSSF)
-- decidido fora de campo — Carlos Stein Juan Pablo II (2024-06-25): awarded 0-3
+- decidido fora de campo — Carlos Stein Juan Pablo II (2024-04-09): awarded 0-3
 - decidido fora de campo — Binacional Deportivo Municipal (2024-07-15): awarded 0-3 for both] [* *] The match EMD Binacional versus Dep. Municipal (round 17) was suspended for violations
 - decidido fora de campo — Deportivo Municipal Ayacucho (2024-07-22): awarded 0-3] [**
 - decidido fora de campo — Santos FC (Peru) Binacional (2024-07-22): awarded 3-0] [** **] EMD Binacional and Dep. Municipal were suspended for violations in licensing regulations.

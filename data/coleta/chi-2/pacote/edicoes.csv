@@ -1,19 +1,22 @@
 temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,formato,campeao,vice,fontes,observacao
-1935,1935,1935,Serie B 1935,,2,sem jogos (só a tabela final),Santiago National,,,a divisão de baixo da liga profissional (RSSSF: só o campeão)
-1936,1936,1936,Serie B 1936,,2,sem jogos (só a tabela final),Universidad de Chile,,,a divisão de baixo da liga profissional (RSSSF: só o campeão)
-1937,1937,1937,Serie B 1937,,2,sem jogos (só a tabela final),Universidad de Chile,,,a divisão de baixo da liga profissional (RSSSF: só o campeão)
-1938,1938,1938,Serie B 1938,,2,sem jogos (só a tabela final),Metropolitano de Santiago,,,a divisão de baixo da liga profissional (RSSSF: só o campeão)
-1940,1940,1940,Serie B 1940,,2,sem jogos (só a tabela final),Deportivo Flecha,,,a divisão de baixo da liga profissional (RSSSF: só o campeão)
-1941,1941,1941,Serie B 1941,,2,sem jogos (só a tabela final),Magallanes (reservas),,,a divisão de baixo da liga profissional (RSSSF: só o campeão)
-1943,1943,1943,División de Honor Amateur 1943,,2,sem jogos (só a tabela final),Maestranza Central,,,División de Honor Amateur: liga amadora; o campeão subiu à 1ª divisão em 1945 e em 1949 (RSSSF)
-1944,1944,1944,División de Honor Amateur 1944,,2,sem jogos (só a tabela final),Bernardo O'Higgins,,,División de Honor Amateur: liga amadora; o campeão subiu à 1ª divisão em 1945 e em 1949 (RSSSF)
-1945,1945,1945,División de Honor Amateur 1945,,2,sem jogos (só a tabela final),Iberia,Bernardo O'Higgins,,División de Honor Amateur: liga amadora; o campeão subiu à 1ª divisão em 1945 e em 1949 (RSSSF)
-1947,1947,1947,División de Honor Amateur 1947,,2,sem jogos (só a tabela final),Ferroviarios,Walter Müller,,División de Honor Amateur: liga amadora; o campeão subiu à 1ª divisão em 1945 e em 1949 (RSSSF)
-1948,1948,1948,División de Honor Amateur 1948,,2,sem jogos (só a tabela final),Ferroviarios,,,División de Honor Amateur: liga amadora; o campeão subiu à 1ª divisão em 1945 e em 1949 (RSSSF)
-1949,1949,1949,División de Honor Amateur 1949,,2,sem jogos (só a tabela final),Ferroviarios,,,División de Honor Amateur: liga amadora; o campeão subiu à 1ª divisão em 1945 e em 1949 (RSSSF)
+1935,1935,1935,Serie B 1935,,2,sem jogos (só a tabela final),Santiago National,Carlos Walker,,a divisão de baixo da liga profissional (RSSSF: só o campeão)
+1936,1936,1936,Serie B 1936,,2,sem jogos (só a tabela final),Universidad de Chile,Ferroviarios,,a divisão de baixo da liga profissional (RSSSF: só o campeão)
+1937,1937,1937,Serie B 1937,,2,sem jogos (só a tabela final),Universidad de Chile,Santiago National,,a divisão de baixo da liga profissional (RSSSF: só o campeão)
+1938,1938,1938,Serie B 1938,,2,sem jogos (só a tabela final),Metropolitano de Santiago,Santiago National,,a divisão de baixo da liga profissional (RSSSF: só o campeão)
+1940,1940,1940,Serie B 1940,,2,sem jogos (só a tabela final),Deportivo Flecha,Colo Colo (reservas),,a divisão de baixo da liga profissional (RSSSF: só o campeão)
+1941,1941,1941,Serie B 1941,,2,sem jogos (só a tabela final),Magallanes (reservas),Maestranza Central,,a divisão de baixo da liga profissional (RSSSF: só o campeão)
+1943,1943,1943,División de Ascenso 1943,,2,sem jogos (só a tabela final),Maestranza Central,Metropolitano de Santiago,,"División de Ascenso (Asociación Central de Football até 1945, depois a Asociación de Football de Santiago, amadora); o campeão de 1945 subiu à 1ª divisão. A RSSSF a chama de División de Honor Amateur (D-199 B)"
+1944,1944,1944,División de Ascenso 1944,,2,sem jogos (só a tabela final),Bernardo O'Higgins,Iberia,,"División de Ascenso (Asociación Central de Football até 1945, depois a Asociación de Football de Santiago, amadora); o campeão de 1945 subiu à 1ª divisão. A RSSSF a chama de División de Honor Amateur (D-199 B)"
+1945,1945,1945,División de Ascenso 1945,,2,sem jogos (só a tabela final),Iberia,Bernardo O'Higgins,,"División de Ascenso (Asociación Central de Football até 1945, depois a Asociación de Football de Santiago, amadora); o campeão de 1945 subiu à 1ª divisão. A RSSSF a chama de División de Honor Amateur (D-199 B)"
+1946,1946,1946,División de Ascenso 1946,,2,sem jogos (só a tabela final),Fortín Mapocho,,,"División de Ascenso (Asociación Central de Football até 1945, depois a Asociación de Football de Santiago, amadora); o campeão de 1945 subiu à 1ª divisão. A RSSSF a chama de División de Honor Amateur (D-199 B); campeão pelos historiais das Wikipédias em espanhol e em inglês (a lista da RSSSF diz ""not held""; D-199 B)"
+1947,1947,1947,División de Ascenso 1947,,2,sem jogos (só a tabela final),Ferroviarios,Walter Müller,,"División de Ascenso (Asociación Central de Football até 1945, depois a Asociación de Football de Santiago, amadora); o campeão de 1945 subiu à 1ª divisão. A RSSSF a chama de División de Honor Amateur (D-199 B)"
+1948,1948,1948,División de Ascenso 1948,,2,sem jogos (só a tabela final),Ferroviarios,,,"División de Ascenso (Asociación Central de Football até 1945, depois a Asociación de Football de Santiago, amadora); o campeão de 1945 subiu à 1ª divisão. A RSSSF a chama de División de Honor Amateur (D-199 B)"
+1949,1949,1949,División de Honor Amateur 1949,,2,sem jogos (só a tabela final),Ferroviarios,Maestranza Central,,"División de Honor Amateur (Federación de Football de Chile, 1949-1953): a maior divisão fora do profissional enquanto não houve 2ª profissional; o campeão de 1949 subiu (D-199 B)"
+1950,1950,1950,División de Honor Amateur 1950,,2,sem jogos (só a tabela final),Maestranza Central,Rangers de Talca,,"División de Honor Amateur (Federación de Football de Chile, 1949-1953): a maior divisão fora do profissional enquanto não houve 2ª profissional; o campeão de 1949 subiu (D-199 B); campeão pelos historiais das Wikipédias em espanhol e em inglês (a lista da RSSSF diz ""not held""; D-199 B)"
+1951,1951,1951,División de Honor Amateur 1951,,2,sem jogos (só a tabela final),Soinca Bata,Maestranza Central,,"División de Honor Amateur (Federación de Football de Chile, 1949-1953): a maior divisão fora do profissional enquanto não houve 2ª profissional; o campeão de 1949 subiu (D-199 B); campeão pelos historiais das Wikipédias em espanhol e em inglês (a lista da RSSSF diz ""not held""; D-199 B)"
 1952,1952,1952,Segunda División 1952,8,2,pontos corridos + mata-mata,Palestino,Rangers de Talca,RSSSF,
 1953,1953,1953,Segunda División 1953,7,2,pontos corridos,Soinca Bata,América de Rancagua,RSSSF,
-1954,1954,1954,Segunda División 1954,10,2,pontos corridos,O'Higgins,América de Rancagua,RSSSF,
+1954,1954,1954,Segunda División 1954,10,2,pontos corridos,O'Higgins Braden,América de Rancagua,RSSSF,
 1955,1955,1955,Segunda División 1955,8,2,pontos corridos,San Luis de Quillota,Unión La Calera,RSSSF,
 1956,1956,1956,Segunda División 1956,8,2,pontos corridos + mata-mata,Universidad Católica,Deportes La Serena,RSSSF,
 1957,1957,1957,Segunda División 1957,10,2,pontos corridos + mata-mata,Deportes La Serena,Santiago Morning,RSSSF,
@@ -31,7 +34,7 @@ temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,formato,camp
 1969,1969,1969,Segunda División 1969,14,2,pontos corridos,Lota Schwager,Ñublense,RSSSF,
 1970,1970,1970,Segunda División 1970,14,2,pontos corridos + desempate,Unión San Felipe,Iberia,RSSSF,
 1971,1971,1971,Segunda División 1971,14,2,pontos corridos,Naval de Talcahuano,Ñublense,RSSSF,
-1972,1972,1972,Segunda División 1972,15,2,pontos corridos,Palestino,Ferroviarios,RSSSF,
+1972,1972,1972,Segunda División 1972,14,2,pontos corridos,Palestino,Ferroviarios,RSSSF,
 1973,1973,1973,Segunda División 1973,14,2,pontos corridos,Deportes Aviación,Ñublense,RSSSF,
 1974,1974,1974,Segunda División 1974,16,2,pontos corridos + desempate,Santiago Morning,Everton de Viña del Mar,RSSSF,"campeão Santiago Morning pela página da temporada da RSSSF (chile74) e pela Wikipédia em espanhol; a lista de campeões da RSSSF dá o Everton, que foi o vice"
 1975,1975,1975,Segunda División 1975,16,2,pontos corridos,Universidad Católica,Deportes Ovalle,RSSSF,
@@ -46,10 +49,10 @@ temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,formato,camp
 1984,1984,1984,Segunda División 1984,18,2,mata-mata,Unión La Calera,Deportes Concepción,RSSSF,a fase regular e as liguillas só com as tabelas; jogos das finais (RSSSF)
 1985,1985,1985,Segunda División 1985,20,2,mata-mata + desempate,Trasandino,Fernández Vial,RSSSF,a fase regular e as liguillas só com as tabelas; jogos das finais (RSSSF)
 1986,1986,1986,Segunda División 1986,24,2,mata-mata,Lota Schwager,O'Higgins,RSSSF,a fase regular e as liguillas só com as tabelas; jogos das finais (RSSSF)
-1987,1987,1987,Segunda División 1987,28,2,mata-mata + desempate,Deportes La Serena,Deportes Valdivia,RSSSF,a fase regular só com as tabelas; jogos das liguillas (RSSSF)
-1988,1988,1988,Segunda División 1988,24,2,desempate,Rangers de Talca,Unión San Felipe,RSSSF,a fase regular só com as tabelas; jogos das liguillas (RSSSF)
-1989,1989,1989,Segunda División 1989,24,2,mata-mata + desempate,Universidad de Chile,Palestino,RSSSF,a fase regular só com as tabelas; jogos das liguillas (RSSSF)
-1990,1990,1990,Segunda División 1990,24,2,desempate,Provincial Osorno,Coquimbo Unido,RSSSF,a fase regular só com as tabelas; jogos das liguillas (RSSSF)
+1987,1987,1988,Segunda División 1987,28,2,mata-mata + desempate,Deportes La Serena,Deportes Valdivia,RSSSF,a fase regular só com as tabelas; jogos das liguillas (RSSSF)
+1988,1988,1989,Segunda División 1988,24,2,desempate,Rangers de Talca,Unión San Felipe,RSSSF,a fase regular só com as tabelas; jogos das liguillas (RSSSF)
+1989,1989,1990,Segunda División 1989,24,2,mata-mata + desempate,Universidad de Chile,Palestino,RSSSF,a fase regular só com as tabelas; jogos das liguillas (RSSSF)
+1990,1990,1991,Segunda División 1990,24,2,desempate,Provincial Osorno,Coquimbo Unido,RSSSF,a fase regular só com as tabelas; jogos das liguillas (RSSSF)
 1991,1991,1991,Segunda División 1991,20,2,mata-mata + desempate,Deportes Temuco,Huachipato,RSSSF,a fase regular só com as tabelas; jogos das liguillas (RSSSF)
 1992,1992,1992,Segunda División 1992,,2,sem jogos (só a tabela final),Provincial Osorno,Deportes Iquique,,só o campeão (lista da RSSSF); sem jogos nas fontes
 1993,1993,1993,Segunda División 1993,16,2,sem jogos (só a tabela final),Rangers de Talca,Cobresal,RSSSF,só as tabelas (RSSSF)
@@ -78,11 +81,11 @@ temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,formato,camp
 2014/15,2014,2015,Primera B 2014/15,14,3,pontos corridos,San Luis de Quillota,Unión San Felipe,RSSSF; Wikipédia (es),
 2015/16,2015,2016,Primera B 2015/16,16,3,pontos corridos + mata-mata,Deportes Temuco,Curicó Unido,RSSSF; Wikipédia (es),
 2016/17,2016,2017,Primera B 2016/17,15,3,pontos corridos,Curicó Unido,San Marcos de Arica,RSSSF; Wikipédia (es),
-2017 Transición,2017,2017,Primera B 2017 (Torneo de Transición),17,3,pontos corridos + mata-mata,Unión La Calera,Deportes Copiapó,RSSSF; Wikipédia (es),
+2017 Transición,2017,2017,Primera B 2017 (Torneo de Transición),16,3,pontos corridos + mata-mata + desempate,Unión La Calera,Deportes Copiapó,RSSSF; Wikipédia (es),
 2018,2018,2018,Primera B 2018,16,3,pontos corridos + mata-mata,Coquimbo Unido,Cobreloa,RSSSF; Wikipédia (es),
-2019,2019,2019,Primera B 2019,16,3,pontos corridos + mata-mata,Santiago Wanderers,Deportes La Serena,RSSSF; Wikipédia (es),
-2020,2020,2020,Primera B 2020,15,3,pontos corridos + mata-mata,Ñublense,Unión San Felipe,RSSSF; Wikipédia (es),
-2021,2021,2021,Primera B 2021,17,3,pontos corridos + mata-mata,Coquimbo Unido,Deportes Copiapó,RSSSF; Wikipédia (es),
+2019,2019,2020,Primera B 2019,16,3,pontos corridos + mata-mata,Santiago Wanderers,Deportes La Serena,RSSSF; Wikipédia (es),
+2020,2020,2021,Primera B 2020,15,3,pontos corridos + mata-mata,Ñublense,Unión San Felipe,RSSSF; Wikipédia (es),
+2021,2021,2022,Primera B 2021,16,3,pontos corridos + mata-mata + desempate,Coquimbo Unido,Deportes Copiapó,RSSSF; Wikipédia (es),
 2022,2022,2022,Primera B 2022,17,3,pontos corridos + mata-mata,Magallanes,Cobreloa,RSSSF; Wikipédia (es),
 2023,2023,2023,Primera B 2023,16,3,pontos corridos + mata-mata,Cobreloa,Deportes Iquique,RSSSF; Wikipédia (es),
 2024,2024,2024,Primera B 2024,16,3,pontos corridos + mata-mata,Deportes La Serena,Magallanes,RSSSF; Wikipédia (es),

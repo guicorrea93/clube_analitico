@@ -46,6 +46,16 @@ FASES = [
     # "Permanencia" de 2015 (playoff com a Segunda B): saem
     (r"promoci[oó]n y permanencia|^permanencia$", FORA_ESCOPO),
     (r"fase por la permanencia", "Grupo do rebaixamento"),   # 2017: só clubes da 2ª divisão
+    # CHI3-003, CHI3-004, CHI3-005, CHI3-011 (25/12/2026): as fases das páginas da Tercera (1983-1996) e da Segunda
+    # Profesional: a liguilla do acesso (o título) é a fase final; as liguillas do descenso, o grupo do rebaixamento; o
+    # "Partido por el descenso" (1984, 1985), o desempate do rebaixamento; a "Promoción" de 2026 (os 4ºs das zonas pela 7ª vaga
+    # da liguilla do acesso), o desempate da vaga; "Segunda fase" e "Tercera fase" (1990-1996) antes da liguilla
+    (r"^liguillas? (final )?del? ascenso", "Fase final"),
+    (r"liguillas? (final )?(del? )?descenso", "Grupo do rebaixamento"),
+    (r"^partido por el descenso$", "Desempate do rebaixamento"), (r"^promoci[oó]n$", "Desempate da vaga"),
+    (r"^fase 1$", ""), (r"^segunda fase$", "Segunda fase"), (r"^tercera fase$", "Terceira fase"),
+    # (o "campeonato$" de baixo fazia da "Final por el campeonato" de 1984 e 1985 Clausura a fase de pontos corridos)
+    (r"^final por el campeonato$", "Final"),
     (r"todos contra todos|^resultados$|primera vuelta|segunda vuelta|fase regular|campeonato$|^torneo$|fase de grupos|"
      r"primera fase|^clasificatorio", ""),
     (r"^torneo apertura|^apertura", "Apertura"), (r"^torneo clausura|^clausura", "Clausura"),

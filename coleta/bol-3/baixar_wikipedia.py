@@ -20,6 +20,11 @@ from baixar import pegar  # noqa: E402
 PASTA = AQUI.parent.parent / "data" / "coleta" / "bol-3" / "wikipedia"
 URL = "https://es.wikipedia.org/w/index.php?title={t}&action=raw"
 PAGINAS: dict[str, list[str]] = {str(a): [f"Copa Bolivia {a}"] for a in range(2012, 2017)}
+# artigos de clubes e da competição (parecer de 23/12/2026: BOL3-002, a compra da franquia do Enrique Happ; BOL3-007, o
+# formato da Nacional B; D-208, a Copa Bolivia de Ascenso)
+PAGINAS.update({"clube_enrique_happ": ["Escuela de Fútbol Enrique Happ"], "clube_real_tropico": ["Real Trópico"],
+                "nacional_b_2013-14": ["Campeonato Nacional B 2013-14 (Bolivia)"],
+                "copa_bolivia_ascenso": ["Copa Bolivia (Segunda División de Bolivia)"]})
 
 
 def baixar(chave: str, titulos: list[str]) -> str | None:

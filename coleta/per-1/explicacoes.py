@@ -57,7 +57,13 @@ CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
                                                       "clube da tabela sem esse jogo contra o Juan Aurich"),
 }
 
+_RESUMO_68 = ("RC5-133 (parecer de 23/12/2026, parte 2b): o resumo no topo da página (tabela final e desempates) repete os "
+              "dois desempates, que estão de novo depois da rodada 26 (linhas 359 e 362, já em 1969: \"[Jan 15]\" depois do "
+              "\"1969:\" da página); a cópia do topo saía em 15/01/1968, antes do 1º jogo da temporada, e o jogo contava duas "
+              "vezes: fica a de baixo, em 15/01/1969")
 CORRIGE: dict[tuple[str, str], dict] = {
+    ("1968", "peru68:34"): {"descartar": True, "motivo": _RESUMO_68},
+    ("1968", "peru68:37"): {"descartar": True, "motivo": _RESUMO_68},
     # PE-011 (08/12/2026): os dois desempates de 1987 fora da liguilla final do Regional
     ("1987", "peru87:242"): {"fase": "Desempate do 1º lugar", "grupo": "Metropolitana",
                              "motivo": "\"First place playoff\" da Zona Metropolitana (Universitario e Unión Huaral empatados)"},

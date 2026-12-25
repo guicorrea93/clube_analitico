@@ -4,12 +4,12 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 
 ## 1. O que temos
 
-- **Edições:** 89, de 1935 a 2026; 17 sem jogos.
-- **Jogos:** 14332 (14325 com placar); **gols:** 39885; **gols com autor:** 6411 (16%); **cartões:** 0.
-- **Clubes:** 80; **artilheiros:** 1 edições com artilheiro (1 linhas, com empates).
+- **Edições:** 92, de 1935 a 2026; 20 sem jogos.
+- **Jogos:** 14339 (14330 com placar); **gols:** 39894; **gols com autor:** 6411 (16%); **cartões:** 0.
+- **Clubes:** 83; **artilheiros:** 1 edições com artilheiro (1 linhas, com empates).
 - **Classificação final:** 76 edições; **tabelas publicadas guardadas para conferência:** 1743 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 2c8553c87.
-- **Observação da competição:** 2ª divisão chilena de 1935 a 2026, com o torneio de cada época: Serie B (1935-1941, a divisão de baixo da liga profissional), División de Honor Amateur (1943-1949), Segunda División (1952-1995), Primera B (1996-2024) e Liga de Ascenso (2025 em diante). Uma edição por título da lista de campeões (RSSSF até 2020, Wikipédia em espanhol de 2021 em diante); 1997 com Apertura e Clausura e os torneios de Transición de 2013 e 2017 à parte. Jogos de 1952 a 1983 e de 1996 a 2026 (2012 e 2013/14 só as fases finais); de 1984 a 1995, as tabelas e as liguillas; antes de 1952, só o campeão.
+- **No banco:** ainda não; **último commit do pacote:** 8c115538f.
+- **Observação da competição:** 2ª divisão chilena de 1935 a 2026, com o torneio de cada época: Serie B (1935-1941, a divisão de baixo da liga profissional), División de Ascenso (1943-1948), División de Honor Amateur (1949-1951), Segunda División (1952-1995), Primera B (1996-2024) e Liga de Ascenso (2025 em diante). Uma edição por título da lista de campeões (RSSSF até 2020, Wikipédia em espanhol de 2021 em diante); 1997 com Apertura e Clausura e os torneios de Transición de 2013 e 2017 à parte. Jogos de 1952 a 1983 e de 1996 a 2026 (2012 e 2013/14 só as fases finais); de 1984 a 1995, as tabelas e as liguillas; antes de 1952, só o campeão e o vice.
 
 ## 2. Edições, fontes e regras
 
@@ -21,8 +21,13 @@ edições de 1935 a 2026.
 
 - Serie B (1935-1941; sem torneio em 1939): a divisão de baixo da liga profissional (lista de campeões da RSSSF,
   chile2champ.html);
-- División de Honor Amateur, DIVHA (1943-1949; sem torneio em 1946): liga amadora cujo campeão subiu em 1945 e em 1949
-  (RSSSF);
+- División de Ascenso (1943-1948) e División de Honor Amateur, DIVHA (1949-1951): D-199 B (Guilherme, 23/12/2026). A
+  División de Ascenso foi da Asociación Central de Football até 1945 (o campeão Iberia subiu em 1945) e depois da Asociación
+  de Football de Santiago, amadora; a DIVHA (Federación de Football de Chile, 1949-1953) era a maior divisão fora do
+  profissional enquanto não houve 2ª profissional (o campeão de 1949 subiu, fundido ao Badminton no Ferrobádminton). A
+  lista da RSSSF chama 1943-1949 de DIVHA e não tem 1946 nem 1950-1951 ("not held"): 1946 (Fortín Mapocho), 1950
+  (Maestranza Central) e 1951 (Thomas Bata = Soinca Bata) vêm dos historiais das Wikipédias em espanhol e em inglês
+  (com notas de La Nación e o Almanaque de Gatica);
 - Segunda División (1952-1995), Primera B (1996-2024) e Liga de Ascenso (2025 em diante): uma edição por título da lista
   da RSSSF (até 2020) e do historial do artigo "Liga de Ascenso de Chile" da Wikipédia em espanhol (2021 a 2026, D-30).
   1997 teve dois torneios com campeão (Apertura e Clausura); 2013 e 2017, os torneios de Transición, à parte. O
@@ -47,9 +52,9 @@ Fontes dos jogos por edição:
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 40.
-- **Edições com alguma tabela divergente** (33; motivo no relatório, na edição): 1952, 1957, 1958, 1960, 1961, 1967, 1968, 1970, 1972, 1973, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1989, 1996, 1997 Apertura, 1997 Clausura, 2002, 2003, 2004, 2005, 2008, 2009, 2010, 2016/17, 2021, 2024.
-- **Edições sem tabela para conferir** (16): 1935, 1936, 1937, 1938, 1940, 1941, 1943, 1944, 1945, 1947, 1948, 1949, 1992, 1993, 1994, 1995.
+- **Edições em que todas as tabelas fecham com os jogos:** 41.
+- **Edições com alguma tabela divergente** (32; motivo no relatório, na edição): 1952, 1957, 1958, 1960, 1961, 1967, 1968, 1970, 1973, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1989, 1996, 1997 Apertura, 1997 Clausura, 2002, 2003, 2004, 2005, 2008, 2009, 2010, 2016/17, 2021, 2024.
+- **Edições sem tabela para conferir** (19): 1935, 1936, 1937, 1938, 1940, 1941, 1943, 1944, 1945, 1946, 1947, 1948, 1949, 1950, 1951, 1992, 1993, 1994, 1995.
 - **Edições com menos jogos que o esperado:** nenhuma.
 - **Edições com mais jogos que o esperado** (desempates e jogos fora da tabela publicada): nenhuma.
 
@@ -60,15 +65,15 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1930s | 4 | 0 | — | — | — | — | — | — | — | — |
-| 1940s | 8 | 0 | — | — | — | — | — | — | — | — |
-| 1950s | 8 | 810 | 0% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 1940s | 9 | 0 | — | — | — | — | — | — | — | — |
+| 1950s | 10 | 810 | 0% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 1960s | 10 | 1918 | 0% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 10 | 2537 | 0% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 10 | 1839 | 1% | 0% | 99% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 11 | 1055 | 75% | 0% | 98% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 10 | 2660 | 100% | 0% | 99% | 1% | 0% | 0% | 77% | 0.0 |
 | 2010s | 11 | 1781 | 85% | 0% | 97% | 2% | 0% | 0% | 20% | 0.0 |
-| 2020s | 7 | 1732 | 100% | 0% | 97% | 0% | 0% | 0% | 0% | 0.0 |
+| 2020s | 7 | 1739 | 100% | 0% | 97% | 0% | 0% | 0% | 0% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na América do Sul: nenhuma fonte em lote tem.
 
@@ -76,7 +81,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Número de clubes:**
 
-- 1935 a 1949:  clubes
+- 1935 a 1951:  clubes
 - 1952: 8 clubes
 - 1953: 7 clubes
 - 1954: 10 clubes
@@ -86,9 +91,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1963: 14 clubes
 - 1964 a 1965: 13 clubes
 - 1966: 16 clubes
-- 1967 a 1971: 14 clubes
-- 1972: 15 clubes
-- 1973: 14 clubes
+- 1967 a 1973: 14 clubes
 - 1974 a 1976: 16 clubes
 - 1977: 18 clubes
 - 1978: 19 clubes
@@ -113,10 +116,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2009 a 2014/15: 14 clubes
 - 2015/16: 16 clubes
 - 2016/17: 15 clubes
-- 2017 Transición: 17 clubes
-- 2018 a 2019: 16 clubes
+- 2017 Transición a 2019: 16 clubes
 - 2020: 15 clubes
-- 2021 a 2022: 17 clubes
+- 2021: 16 clubes
+- 2022: 17 clubes
 - 2023 a 2026: 16 clubes
 
 **Pontos por vitória:**
@@ -127,7 +130,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 **Nome oficial:**
 
 - 1935 a 1941: Serie B <ano>
-- 1943 a 1949: División de Honor Amateur <ano>
+- 1943 a 1948: División de Ascenso <ano>
+- 1949 a 1951: División de Honor Amateur <ano>
 - 1952 a 1995: Segunda División <ano>
 - 1996: Primera B <ano>
 - 1997 Apertura: Primera B <ano> (Torneo Apertura)
@@ -141,7 +145,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Formato** (fases na ordem, do edicoes.csv):
 
-- 1935 a 1949: sem jogos (só a tabela final)
+- 1935 a 1951: sem jogos (só a tabela final)
 - 1952: pontos corridos + mata-mata
 - 1953 a 1955: pontos corridos
 - 1956 a 1957: pontos corridos + mata-mata
@@ -180,7 +184,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2014/15: pontos corridos
 - 2015/16: pontos corridos + mata-mata
 - 2016/17: pontos corridos
-- 2017 Transición a 2026: pontos corridos + mata-mata
+- 2017 Transición: pontos corridos + mata-mata + desempate
+- 2018 a 2020: pontos corridos + mata-mata
+- 2021: pontos corridos + mata-mata + desempate
+- 2022 a 2026: pontos corridos + mata-mata
 
 **Fases e grupos de cada edição com mais de uma fase:**
 
@@ -223,21 +230,21 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2013 Transición: Primeira fase (grupos, 2 grupos); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 2013/14: Primeira fase (liga); Final (mata_mata, ida_volta)
 - 2015/16: Primeira fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
-- 2017 Transición: Primeira fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
+- 2017 Transición: Primeira fase (liga); Semifinal (mata_mata, ida_volta); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta)
 - 2018: Primeira fase (liga); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 2019: Primeira fase (liga); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico); Final da promoção (mata_mata, jogo_unico)
-- 2020: Primeira fase (liga); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, jogo_unico)
-- 2021: Primeira fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
+- 2020: Primeira fase (liga); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
+- 2021: Primeira fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta)
 - 2022: Primeira fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
-- 2023: Primeira fase (liga); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2023: Primeira fase (liga); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 2024: Primeira fase (liga); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 2025: Primeira fase (liga); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 2026: Primeira fase (liga); Final (mata_mata, jogo_unico)
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
-- calculada: 59 edições
-- RSSSF: 17 edições
+- calculada: 58 edições
+- RSSSF: 18 edições
 
 **Observações das edições:**
 
@@ -247,12 +254,15 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1938: a divisão de baixo da liga profissional (RSSSF: só o campeão)
 - 1940: a divisão de baixo da liga profissional (RSSSF: só o campeão)
 - 1941: a divisão de baixo da liga profissional (RSSSF: só o campeão)
-- 1943: División de Honor Amateur: liga amadora; o campeão subiu à 1ª divisão em 1945 e em 1949 (RSSSF)
-- 1944: División de Honor Amateur: liga amadora; o campeão subiu à 1ª divisão em 1945 e em 1949 (RSSSF)
-- 1945: División de Honor Amateur: liga amadora; o campeão subiu à 1ª divisão em 1945 e em 1949 (RSSSF)
-- 1947: División de Honor Amateur: liga amadora; o campeão subiu à 1ª divisão em 1945 e em 1949 (RSSSF)
-- 1948: División de Honor Amateur: liga amadora; o campeão subiu à 1ª divisão em 1945 e em 1949 (RSSSF)
-- 1949: División de Honor Amateur: liga amadora; o campeão subiu à 1ª divisão em 1945 e em 1949 (RSSSF)
+- 1943: División de Ascenso (Asociación Central de Football até 1945, depois a Asociación de Football de Santiago, amadora); o campeão de 1945 subiu à 1ª divisão. A RSSSF a chama de División de Honor Amateur (D-199 B)
+- 1944: División de Ascenso (Asociación Central de Football até 1945, depois a Asociación de Football de Santiago, amadora); o campeão de 1945 subiu à 1ª divisão. A RSSSF a chama de División de Honor Amateur (D-199 B)
+- 1945: División de Ascenso (Asociación Central de Football até 1945, depois a Asociación de Football de Santiago, amadora); o campeão de 1945 subiu à 1ª divisão. A RSSSF a chama de División de Honor Amateur (D-199 B)
+- 1946: División de Ascenso (Asociación Central de Football até 1945, depois a Asociación de Football de Santiago, amadora); o campeão de 1945 subiu à 1ª divisão. A RSSSF a chama de División de Honor Amateur (D-199 B); campeão pelos historiais das Wikipédias em espanhol e em inglês (a lista da RSSSF diz "not held"; D-199 B)
+- 1947: División de Ascenso (Asociación Central de Football até 1945, depois a Asociación de Football de Santiago, amadora); o campeão de 1945 subiu à 1ª divisão. A RSSSF a chama de División de Honor Amateur (D-199 B)
+- 1948: División de Ascenso (Asociación Central de Football até 1945, depois a Asociación de Football de Santiago, amadora); o campeão de 1945 subiu à 1ª divisão. A RSSSF a chama de División de Honor Amateur (D-199 B)
+- 1949: División de Honor Amateur (Federación de Football de Chile, 1949-1953): a maior divisão fora do profissional enquanto não houve 2ª profissional; o campeão de 1949 subiu (D-199 B)
+- 1950: División de Honor Amateur (Federación de Football de Chile, 1949-1953): a maior divisão fora do profissional enquanto não houve 2ª profissional; o campeão de 1949 subiu (D-199 B); campeão pelos historiais das Wikipédias em espanhol e em inglês (a lista da RSSSF diz "not held"; D-199 B)
+- 1951: División de Honor Amateur (Federación de Football de Chile, 1949-1953): a maior divisão fora do profissional enquanto não houve 2ª profissional; o campeão de 1949 subiu (D-199 B); campeão pelos historiais das Wikipédias em espanhol e em inglês (a lista da RSSSF diz "not held"; D-199 B)
 - 1974: campeão Santiago Morning pela página da temporada da RSSSF (chile74) e pela Wikipédia em espanhol; a lista de campeões da RSSSF dá o Everton, que foi o vice
 - 1984: a fase regular e as liguillas só com as tabelas; jogos das finais (RSSSF)
 - 1985: a fase regular e as liguillas só com as tabelas; jogos das finais (RSSSF)
@@ -288,8 +298,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Rangers de Talca: 3
 - Provincial Osorno: 3
 - Deportes Temuco: 3
+- Maestranza Central: 2
+- Soinca Bata: 2
 - Palestino: 2
-- O'Higgins: 2
 - Universidad Católica: 2
 - Green Cross de Santiago: 2
 - Deportes Concepción: 2
@@ -305,10 +316,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Metropolitano de Santiago: 1
 - Deportivo Flecha: 1
 - Magallanes (reservas): 1
-- Maestranza Central: 1
 - Bernardo O'Higgins: 1
 - Iberia: 1
-- Soinca Bata: 1
+- Fortín Mapocho: 1
+- O'Higgins Braden: 1
+- O'Higgins: 1
 - Ferrobádminton: 1
 - Huachipato: 1
 - Naval de Talcahuano: 1
@@ -324,21 +336,24 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 | Edição | Campeão | Vice |
 |---|---|---|
-| 1935 | Santiago National | — |
-| 1936 | Universidad de Chile | — |
-| 1937 | Universidad de Chile | — |
-| 1938 | Metropolitano de Santiago | — |
-| 1940 | Deportivo Flecha | — |
-| 1941 | Magallanes (reservas) | — |
-| 1943 | Maestranza Central | — |
-| 1944 | Bernardo O'Higgins | — |
+| 1935 | Santiago National | Carlos Walker |
+| 1936 | Universidad de Chile | Ferroviarios |
+| 1937 | Universidad de Chile | Santiago National |
+| 1938 | Metropolitano de Santiago | Santiago National |
+| 1940 | Deportivo Flecha | Colo Colo (reservas) |
+| 1941 | Magallanes (reservas) | Maestranza Central |
+| 1943 | Maestranza Central | Metropolitano de Santiago |
+| 1944 | Bernardo O'Higgins | Iberia |
 | 1945 | Iberia | Bernardo O'Higgins |
+| 1946 | Fortín Mapocho | — |
 | 1947 | Ferroviarios | Walter Müller |
 | 1948 | Ferroviarios | — |
-| 1949 | Ferroviarios | — |
+| 1949 | Ferroviarios | Maestranza Central |
+| 1950 | Maestranza Central | Rangers de Talca |
+| 1951 | Soinca Bata | Maestranza Central |
 | 1952 | Palestino | Rangers de Talca |
 | 1953 | Soinca Bata | América de Rancagua |
-| 1954 | O'Higgins | América de Rancagua |
+| 1954 | O'Higgins Braden | América de Rancagua |
 | 1955 | San Luis de Quillota | Unión La Calera |
 | 1956 | Universidad Católica | Deportes La Serena |
 | 1957 | Deportes La Serena | Santiago Morning |
@@ -414,11 +429,30 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2025 | Universidad de Concepción | Deportes Copiapó |
 | 2026 | Cobreloa | San Luis de Quillota |
 
-**Rebaixados marcados na classificação:** 75 em 52 edições (só onde a tabela publicada marca a queda); quem mais caiu: Colchagua (4), Deportes Linares (3), Deportes Ovalle (3), Ñublense (3), San Marcos de Arica (3).
+**Rebaixados marcados na classificação:** 76 em 53 edições (só onde a tabela publicada marca a queda); quem mais caiu: Colchagua (4), Deportes Linares (3), Deportes Ovalle (3), Ñublense (3), San Marcos de Arica (3).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
 - 1965: Universidad Técnica del Estado +10
+- 1979: San Marcos de Arica +1
+- 1979: San Luis de Quillota +1
+- 1979: Huachipato +2
+- 1979: Deportes Ovalle +1
+- 1980: San Luis de Quillota +2
+- 1980: Deportes La Serena +1
+- 1980: Huachipato +1
+- 1980: Rangers de Talca +1
+- 1981: San Marcos de Arica +2
+- 1981: Santiago Morning +1
+- 1981: Deportes Linares +1
+- 1981: Trasandino +1
+- 1982: Everton de Viña del Mar +2
+- 1982: Trasandino +1
+- 1982: Cobresal +1
+- 1982: Colchagua +1
+- 1983: Cobresal +1
+- 1983: San Luis de Quillota +1
+- 1983: Coquimbo Unido +1
 - 1990: Ñublense -8
 - 1990: Lozapenco -3
 - 1991: Ñublense -3
@@ -452,8 +486,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2014/15: Curicó Unido -1
 - 2016/17: Deportes Puerto Montt -3
 - 2016/17: Unión La Calera -3
-- 2021: San Marcos de Arica -1
 - 2021: Cobreloa -1
+- 2021: San Marcos de Arica -23
 - 2024: Curicó Unido -9
 - 2024: Deportes Barnechea -45
 - 2025: Santiago Morning -9
@@ -463,15 +497,24 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/chi-2/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 1)
+### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 2)
 
 - **chile09 · 2170:** «Dep.  Concepción» → «Dep. Concepción»: espaço duplo no nome partia o visitante em "Dep"
+- **chile72 · 673:** «Bádminton» → «San Luis»: o Bádminton caiu em 1971 e não joga 1972; o San Luis é o clube que falta na rodada 25 e a linha dele na tabela fecha com o jogo
+
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 1)
+
+- **2021 · wiki-es_2021:1769:** [wo_v, gm = 2, gv = 1] 0-3 do Tribunal de Disciplina da ANFP ("San Marcos de Arica fue sancionado con un marcador de 0-3 frente a Barnechea", Wikipédia em espanhol (Primera B de Chile 2021, seção "Sanciones")); em campo 2-1 (transfermarkt)
+
+### Jogos acrescentados à mão (a página traz em texto corrido) (`EXTRAS`, 1)
+
+- **2021:** Cobreloa None-None San Marcos de Arica (, wikipedia:es_2021:2082) rodada 17 (Zorros del Desierto); sem placar na página ("# - #"): o Tribunal de Disciplina da ANFP deu o 0-3 ao San Marcos de Arica (Wikipédia em espanhol (Primera B de Chile 2021, seção "Sanciones"))
 
 ### Tabelas da página que não são da edição (`TABELAS_FORA`, 1)
 
 - **2020 · wiki-es_2020:2798:** tabela da Wikipédia com vitórias, empates e derrotas zerados (a da RSSSF, chile2020, fecha com os jogos)
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 68)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 76)
 
 - **1935:** Serie B: Só o campeão (lista da RSSSF, chile2champ.html); sem jogos nem tabela completa nas fontes. A página da temporada da RSSSF traz só uma tabela incompleta ou a ordem final.
 - **1936:** Serie B: Só o campeão (lista da RSSSF, chile2champ.html); sem jogos nem tabela completa nas fontes. A página da temporada da RSSSF traz só uma tabela incompleta ou a ordem final.
@@ -479,12 +522,19 @@ Registradas em `coleta/chi-2/explicacoes.py`; cada uma também aparece no relat�
 - **1938:** Serie B: Só o campeão (lista da RSSSF, chile2champ.html); sem jogos nem tabela completa nas fontes. A página da temporada da RSSSF traz só uma tabela incompleta ou a ordem final.
 - **1940:** Serie B: Só o campeão (lista da RSSSF, chile2champ.html); sem jogos nem tabela completa nas fontes. A página da temporada da RSSSF traz só uma tabela incompleta ou a ordem final.
 - **1941:** Serie B: o campeão é o Magallanes B (time reserva do Magallanes da 1ª): entra como "Magallanes (reservas)". Só o campeão (lista da RSSSF, chile2champ.html); sem jogos nem tabela completa nas fontes.
-- **1943:** División de Honor Amateur: Só o campeão (lista da RSSSF, chile2champ.html); sem jogos nem tabela completa nas fontes.
-- **1944:** División de Honor Amateur: Só o campeão (lista da RSSSF, chile2champ.html); sem jogos nem tabela completa nas fontes.
-- **1945:** División de Honor Amateur: Só o campeão (lista da RSSSF, chile2champ.html); sem jogos nem tabela completa nas fontes.
-- **1947:** División de Honor Amateur: Só o campeão (lista da RSSSF, chile2champ.html); sem jogos nem tabela completa nas fontes.
-- **1948:** División de Honor Amateur: Só o campeão (lista da RSSSF, chile2champ.html); sem jogos nem tabela completa nas fontes.
-- **1949:** División de Honor Amateur: Só o campeão (lista da RSSSF, chile2champ.html); sem jogos nem tabela completa nas fontes.
+- **1943:** División de Ascenso: Só o campeão (lista da RSSSF, chile2champ.html); sem jogos nem tabela completa nas fontes. A RSSSF chama o torneio de División de Honor Amateur; o nome é o das Wikipédias em espanhol e em inglês (D-199 B). Vice pelas duas Wikipédias, quando elas dão.
+- **1944:** División de Ascenso: Só o campeão (lista da RSSSF, chile2champ.html); sem jogos nem tabela completa nas fontes. A RSSSF chama o torneio de División de Honor Amateur; o nome é o das Wikipédias em espanhol e em inglês (D-199 B). Vice pelas duas Wikipédias, quando elas dão.
+- **1945:** División de Ascenso: Só o campeão (lista da RSSSF, chile2champ.html); sem jogos nem tabela completa nas fontes. A RSSSF chama o torneio de División de Honor Amateur; o nome é o das Wikipédias em espanhol e em inglês (D-199 B). Vice pelas duas Wikipédias, quando elas dão.
+- **1947:** División de Ascenso: Só o campeão (lista da RSSSF, chile2champ.html); sem jogos nem tabela completa nas fontes. A RSSSF chama o torneio de División de Honor Amateur; o nome é o das Wikipédias em espanhol e em inglês (D-199 B). Vice pelas duas Wikipédias, quando elas dão.
+- **1948:** División de Ascenso: Só o campeão (lista da RSSSF, chile2champ.html); sem jogos nem tabela completa nas fontes. A RSSSF chama o torneio de División de Honor Amateur; o nome é o das Wikipédias em espanhol e em inglês (D-199 B). Vice pelas duas Wikipédias, quando elas dão.
+- **1946:** División de Ascenso: campeão Fortín Mapocho pelos historiais das Wikipédias em espanhol e em inglês (a lista da RSSSF diz "1946 not held"); sem vice nem jogos nas fontes (D-199 B).
+- **1949:** División de Honor Amateur: Só o campeão (lista da RSSSF, chile2champ.html); sem jogos nem tabela completa nas fontes. Vice Maestranza Central pelas Wikipédias em espanhol e em inglês.
+- **1950:** División de Honor Amateur: campeão Maestranza Central e vice Rangers pelos historiais das Wikipédias em espanhol (com nota de La Nación) e em inglês (a lista da RSSSF diz "1950-51 not held"); sem jogos nas fontes (D-199 B).
+- **1951:** División de Honor Amateur: campeão Thomas Bata (o Soinca Bata de Peñaflor) e vice Maestranza Central pelos historiais das Wikipédias em espanhol (com nota de La Nación) e em inglês (a lista da RSSSF diz "1950-51 not held"); sem jogos nas fontes (D-199 B).
+- **1954:** Campeão O'Higgins Braden, clube à parte do O'Higgins (D-198 A, 23/12/2026): o O'Higgins de Rancagua nasceu em 1955 da fusão do América com o O'Higgins Braden e não conta o título (Wikipédia es); a lista da RSSSF soma os dois ("O'Higgins-Braden").
+- **1972:** Rodada 25: "Lister Rossel 1-1 Bádminton" na RSSSF é o jogo do San Luis (o Bádminton caiu em 1971 e não joga 1972; com o jogo a linha do San Luis fecha com a tabela): CONSERTA_TEXTO.
+- **1972:** As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
+- **2017 Transición:** A final da Liguilla de Promoción (Unión La Calera x Santiago Wanderers, o último da 1ª divisão) é a promoção contra a 1ª divisão: fase "Desempate da promoção", fora da campanha; o Wanderers sai da classificação (CHI2-006). A semifinal (San Marcos de Arica x La Calera) é interna da 2ª e fica.
 - **1974:** A lista de campeões da RSSSF dá o Everton; a página da temporada da própria RSSSF (chile74, "Santiago Morning - Champions" na tabela final) e a Wikipédia em espanhol (as duas finais, com a revista Estadio) dão o Santiago Morning, com o Everton de vice: fica o Santiago Morning.
 - **1969:** De 1969 a 1983 a seção da 2ª divisão da RSSSF abre com o "Campeonato de Apertura" (torneio sem título, com bônus para o Campeonato Oficial): fica de fora; o trecho começa no Campeonato Oficial. Os pontos de bônus estão nas tabelas (o ajuste vai para a classificação).
 - **1970:** De 1969 a 1983 a seção da 2ª divisão da RSSSF abre com o "Campeonato de Apertura" (torneio sem título, com bônus para o Campeonato Oficial): fica de fora; o trecho começa no Campeonato Oficial. Os pontos de bônus estão nas tabelas (o ajuste vai para a classificação).
@@ -520,6 +570,8 @@ Registradas em `coleta/chi-2/explicacoes.py`; cada uma também aparece no relat�
 - **2015/16:** Os jogos são os da Wikipédia em espanhol (primeira e segunda rodada e a liguilla pós-temporada); da RSSSF ficam as tabelas e os jogos que a Wikipédia não traz (o mesmo jogo com outro nome de fase sai).
 - **2020:** A tabela da Wikipédia em espanhol (linha 2798) vem com vitórias, empates e derrotas zerados: fica fora da conferência; a da RSSSF fecha com os jogos.
 - **2021:** Os jogos são os da Wikipédia em espanhol; a tabela da RSSSF difere em gols de alguns clubes (sem outra fonte com os jogos).
+- **2021:** San Marcos de Arica (CHI2-010, CHI2-016): o Tribunal de Disciplina da ANFP tirou 23 pontos (caso Zederick Vega, jogador mal inscrito em 12 jogos) e deu 0-3 ao Barnechea (em campo 2-1, 25/07); o Cobreloa x San Marcos da rodada 17 ("# - #" na página) foi dado 0-3 ao San Marcos. Com isso a campanha dá os 16 pontos das tabelas da RSSSF e da Wikipédia (Wikipédia em espanhol (Primera B de Chile 2021, seção "Sanciones")). O "[-1]" da RSSSF no San Marcos sai (é a outra forma de chegar aos 16); o do Cobreloa fica (marca explícita da RSSSF; a Wikipédia não tem punição do Cobreloa).
+- **2021:** A promoção Deportes Copiapó x Huachipato (22 e 26/01/2022, seção "Promoción") é contra o 15º da 1ª divisão: fase "Desempate da promoção (contra a 1ª divisão)", fora da campanha (CHI2-006).
 - **1952:** As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
 - **1957:** As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
 - **1958:** As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
@@ -527,7 +579,6 @@ Registradas em `coleta/chi-2/explicacoes.py`; cada uma também aparece no relat�
 - **1961:** As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
 - **1967:** As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
 - **1968:** As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
-- **1972:** As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
 - **1973:** As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
 - **1975:** As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
 - **1977:** As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
@@ -557,8 +608,8 @@ Nome único no mundo (plano de coleta): cidade antes; sem cidade, "(Chile)"; con
 
 ## 8. O que não deu para coletar
 
-- **Edições sem jogos (16):** 1935 a 1949 (só o campeão), 1984 a 1986 e 1993 a 1995 (só as tabelas da RSSSF) e 1992 (só o campeão). De 1987 a 1991, as tabelas e os jogos das liguillas.
-- **Edições sem jogos** (17): 1935, 1936, 1937, 1938, 1940, 1941, 1943, 1944, 1945, 1947, 1948, 1949, 1986, 1992, 1993, 1994, 1995.
+- **Edições sem jogos (19):** 1935 a 1951 (só o campeão e o vice), 1993 a 1995 (só as tabelas da RSSSF) e 1992 (só o campeão). De 1987 a 1991, as tabelas e os jogos das liguillas.
+- **Edições sem jogos** (20): 1935, 1936, 1937, 1938, 1940, 1941, 1943, 1944, 1945, 1946, 1947, 1948, 1949, 1950, 1951, 1986, 1992, 1993, 1994, 1995.
 - **Décadas com menos da metade dos gols com autor:** 1950s, 1960s, 1970s, 1980s, 1990s, 2010s, 2020s.
 - **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1950s, 1960s, 1970s, 1980s, 1990s, 2000s, 2010s, 2020s.
 - Árbitro e estatísticas de jogo: nenhuma fonte em lote.

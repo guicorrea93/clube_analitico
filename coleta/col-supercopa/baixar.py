@@ -41,3 +41,9 @@ if __name__ == "__main__":
         url = WIKI.format(urllib.parse.quote(titulo.replace(" ", "_")))
         ok = pegar(url, DADOS / "wikipedia" / f"es_{k}.txt", espera=1.0)
         print(f"es_{k}.txt", "ok" if ok else "404", len(ok or b""), flush=True)
+    # COLSC-001 (23/12/2026): a página de cada edição na Wikipédia em inglês ("<ano> Superliga Colombiana", {{Football box}}),
+    # fonte dos autores dos gols (a RSSSF não traz; as páginas em espanhol mudam de formato de ano para ano)
+    for a in ANOS:
+        url = WIKI.replace("es.wikipedia", "en.wikipedia").format(urllib.parse.quote(f"{a} Superliga Colombiana".replace(" ", "_")))
+        ok = pegar(url, DADOS / "wikipedia" / f"en_{a}.txt", espera=1.0)
+        print(f"en_{a}.txt", "ok" if ok else "404", len(ok or b""), flush=True)

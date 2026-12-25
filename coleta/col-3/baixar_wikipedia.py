@@ -18,6 +18,8 @@ PASTA = AQUI.parent.parent / "data" / "coleta" / "col-3" / "wikipedia"
 URL = "https://es.wikipedia.org/w/index.php?title={t}&action=raw"
 
 PAGINAS = {str(a): f"Primera C {a} (Colombia)" for a in range(2021, 2027)}
+# o artigo da competição (Historial de campeones e Historia): D-204 e D-205 (23/12/2026), COL3-001 a 005 e 009
+PAGINAS["historial"] = "Categoría Primera C"
 
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")

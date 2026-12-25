@@ -6,7 +6,7 @@ clube,regiao,cidade,pais,nomes_fonte
 27 de Mayo de Pando,Pando,,BOL,rsssf:27 de Mayo:2006
 3 de Febrero de Riberalta,Beni,Riberalta,BOL,rsssf:3 de Febrero:2024
 31 de Octubre,La Paz,La Paz,BOL,rsssf:31 de Octubre:2009-2010
-ABB,Chuquisaca,Sucre,BOL,rsssf:ABB:2004-2024|wikipedia:A. B. B.:2023|wikipedia:ABB:2011-2025
+ABB,La Paz,La Paz,BOL,rsssf:ABB:2004-2024|wikipedia:A. B. B.:2023|wikipedia:ABB:2011-2025
 AFIZ,Oruro,,BOL,wikipedia:AFIZ:2026
 AMDECAR,Oruro,Soracachi,BOL,rsssf:AMDECAR:2020|tabela:AMDECAR:2020
 Academia FC de Santa Cruz,Santa Cruz,,BOL,rsssf:Acedemia FC:2021|tabela:Academia FC de Santa Cruz:2021
@@ -26,7 +26,7 @@ Atlético Juniors de Yotala,Chuquisaca,Yotala,BOL,wikipedia:Atlético Juniors (Y
 Atlético La Joya,Oruro,,BOL,rsssf:Atlético La Joya:2004-2005
 Atlético La U de Padilla,Chuquisaca,Padilla,BOL,rsssf:Atlético Univ. de Padilla:2021|tabela:Atlético La U de Padilla:2021
 Atlético Minero Amayapampa,Potosí,Amayapampa,BOL,wikipedia:Atlético Minero Amayapampa:2026
-Atlético Pompeya,Santa Cruz,Santa Cruz de la Sierra,BOL,rsssf:Atletico Pompeya (Trinidad):1999|rsssf:Atlético Pompeya:1998|rsssf:Atlético Pompeya (Beni):1998
+Atlético Pompeya,Beni,Trinidad,BOL,rsssf:Atletico Pompeya (Trinidad):1999|rsssf:Atlético Pompeya:1998|rsssf:Atlético Pompeya (Beni):1998
 Atlético Real Villazón,Potosí,Villazón,BOL,rsssf:Atlético Real Villazón (Potosí):1998
 Atlético San Borja,Beni,San Borja,BOL,wikipedia:Atlético San Borja:2015
 Atlético Sucre,Chuquisaca,Sucre,BOL,wikipedia:Atlético Sucre:2017-2026
@@ -72,7 +72,7 @@ Destroyers,Santa Cruz,Santa Cruz de la Sierra,BOL,rsssf:Destroyers:1998-2022|rss
 El Torno FC,Santa Cruz,El Torno,BOL,wikipedia:El Torno FC:2014
 Emilio Alave,Potosí,Potosí,BOL,wikipedia:Emilio Alave:2013
 Empresa Minera Huanuni,Oruro,Huanuni,BOL,rsssf:EM Huanuni:2020-2021|wikipedia:E. M. Huanuni:2026|wikipedia:E.M. Huanuni:2018|wikipedia:EM Huanuni:2015|wikipedia:Empresa Minera Huanuni:2019-2026|wikipedia:Huanuni:2013-2015
-Enrique Happ,Cochabamba,Entre Ríos,BOL,lista:Enrique Happ:1989-1992|rsssf:Enrico Happ:2024|rsssf:Enrique Happ:2008-2022|rsssf:Enrique Happ (Cochabamba):1998|wikipedia:Enrique Happ:2011-2018|wikipedia:Enrique Happ del Trópico:2023
+Enrique Happ,Cochabamba,Cochabamba,BOL,lista:Enrique Happ:1989-1992|rsssf:Enrique Happ:2008-2010|rsssf:Enrique Happ (Cochabamba):1998|wikipedia:Enrique Happ:2011
 Entel,Tarija,,BOL,rsssf:Entel:2004-2005
 Escuela Félix Antequera,Pando,Cobija,BOL,rsssf:Antequera (Cobija):2000
 Esparta,Cochabamba,Cochabamba,BOL,rsssf:Esparta:2003-2006
@@ -91,7 +91,7 @@ Gatty Ribeiro,Pando,Cobija,BOL,wikipedia:Gatty Ribeiro:2017-2018
 Germán Busch,Beni,,BOL,wikipedia:Germán Busch:2026
 Guabirá,Santa Cruz,Montero,BOL,lista:Guabirá:1991|rsssf:Guabirá:2003-2009|wikipedia:Guabirá:2011-2015
 Guadalajara Qaqachaka,Oruro,,BOL,rsssf:Guadalajara Qaq:2025|wikipedia:C. D. Guadalajara:2026|wikipedia:C.D. Guadalajara:2026
-Gualberto Villarroel,Santa Cruz,San José de Chiquitos,BOL,rsssf:G. Villarroel:2023|wikipedia:GV. San Jose:2023|wikipedia:Gualberto Villarroel:2023
+Gualberto Villarroel,Oruro,Oruro,BOL,rsssf:G. Villarroel:2023|wikipedia:GV. San Jose:2023|wikipedia:Gualberto Villarroel:2023
 Guaraní de Sucre,Chuquisaca,Sucre,BOL,rsssf:Guarani (Sucre):1999-2000|rsssf:Guaraní:2001
 Highland Players,Potosí,,BOL,wikipedia:Highland Players:2026
 Hiska Nacional,La Paz,La Paz,BOL,wikipedia:Hiska Nacional:2023-2026
@@ -178,6 +178,7 @@ Real Oruro,Oruro,Oruro,BOL,rsssf:Real Oruro:2022-2024|wikipedia:Real Oruro:2024|
 Real Potosí,Potosí,Potosí,BOL,lista:Real Potosí:1997|rsssf:Real Potosí:2023-2025|wikipedia:Real Potosí:2021-2023
 Real Santa Cruz,Santa Cruz,Santa Cruz de la Sierra,BOL,lista:Real Santa Cruz:1993|rsssf:Real Santa Cruz:2000-2008|wikipedia:Real Santa Cruz:2012-2026
 Real Tomayapo,Tarija,Tarija,BOL,rsssf:Real Tomayapo:2020|wikipedia:Real Tomayapo:2019-2020
+Real Trópico,Cochabamba,Entre Ríos,BOL,rsssf:Enrico Happ:2024|rsssf:Enrique Happ:2022|wikipedia:Enrique Happ:2012-2018|wikipedia:Enrique Happ del Trópico:2023
 River 66,Santa Cruz,San Julián,BOL,wikipedia:River 66:2023
 Rosario Central de Llallagua,Potosí,Llallagua,BOL,rsssf:Rosario Central:2020-2021|wikipedia:Rosario Central:2016-2023
 Royal Obrero,Tarija,,BOL,rsssf:Royal Obrero:2003-2005
@@ -187,6 +188,7 @@ SUR-CAR,Oruro,Oruro,BOL,rsssf:SUR-CAR:2022|wikipedia:SUR-CAR:2018-2023
 San Antonio Bulo Bulo,Cochabamba,Bulo Bulo,BOL,rsssf:San Antonio:2021|rsssf:San Antonio BB:2023|wikipedia:San Antonio Bulo Bulo:2021-2023
 San Joaquín Gota de Oro,Beni,Guayaramerín,BOL,wikipedia:San Joaquín Gota de Oro:2019
 San José,Oruro,Oruro,BOL,rsssf:San Jose:1999|rsssf:San Jose (Oruro):2000|rsssf:San José:2001|rsssf:San José (Oruro):2001
+San José es Oruro,Oruro,Caracollo,BOL,rsssf:San José (Oruro):2021|tabela:San José es Oruro:2021
 San Lorenzo del Beni,Beni,Trinidad,BOL,wikipedia:San Lorenzo:2023|wikipedia:San Lorenzo del Beni:2017-2023
 San Martín de Yacuiba,Tarija,Yacuiba,BOL,wikipedia:San Martín (Yacuiba):2026|wikipedia:San Martín de Yacuiba:2026
 Satélite Norte,Santa Cruz,Warnes,BOL,rsssf:Satélite Norte:2020

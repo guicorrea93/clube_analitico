@@ -243,6 +243,16 @@ def montar(e: Edicao, cps: dict[str, str]) -> dict:
                        "; ".join(sorted({f"{nome_fase(tb['t'].fase, fases)}{' ' + tb['t'].grupo if tb['t'].grupo else ''} "
                                          f"({tb['fonte']}:{tb['t'].linha})" for tb in p["so_tabela"]})) +
                        ": os números delas entram na campanha da classificação")
+    # PER2-009, D-206 A (decisão do Guilherme, 23/12/2026): clube vendido no meio da temporada; a classificação leva uma
+    # linha só com os jogos dos dois nomes (os jogos ficam com o nome de cada época)
+    for velho, novo in FUNDE_CAMPANHA.get(e.temporada, {}).items():
+        if velho in calc:
+            x = calc.setdefault(novo, [0] * 6)
+            for k_, n_ in enumerate(calc.pop(velho)):
+                x[k_] += n_
+            clubes = sorted((set(clubes) - {velho}) | {novo})
+            log.append(f"D-206 A: a classificação soma os jogos do {velho} aos do {novo} (uma linha, {x[0]} jogos); "
+                       f"na lista de jogos cada um fica com o nome da época")
     nivel: dict[str, int] = defaultdict(int)
     for j in jogos:
         for x in (j["m"], j["v"]):
@@ -299,6 +309,7 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
             linhas.append({"clube": r["clube"], "j": r["j"], "v": r["v"], "e": r["e"], "d": r["d"], "gp": r["gp"], "gc": r["gc"],
                            # linha sem a coluna de pontos (peru95, América Cochahuayco; PER2-001): pontos e ajuste vazios
                            "pts": r["pts"], "ajuste": r["pts"] - pts_calc if r["pts"] is not None else None,
+                           "aj_motivo": MOTIVO_AJUSTE.get((e.temporada, r["clube"]), ""),
                            "obs": "; ".join(x for x in (r.get("obs", ""), "pontos 3-2-1 (vitória-empate-derrota)" if pj[1] == 2 else "") if x),
                            "fonte": f"RSSSF ({pub['fonte']})"})
         # a ordem publicada vale; empates sem número herdam a posição de cima
@@ -336,7 +347,20 @@ VICES: dict[str, str] = {}
 # Deportivo Coopsol (35), e a Wikipédia em inglês (Liga 2, campeões) também. PER2-008 (parecer de 23/12/2026, item 2): com
 # o -4 do Sport Áncash na campanha calculada (ajustes_sul), a conta dá o Coopsol em 2º sozinho (35 x 31): o vice forçado saiu
 VICE_DECIDIDO: dict[str, str] = {}
-OBS_CLASSIF: dict[tuple[str, str], str] = {}
+OBS_CLASSIF: dict[tuple[str, str], str] = {
+    ("2008", "Ayacucho"): "D-206 A (23/12/2026): o Inti Gas Deportes (Ica) da tabela da RSSSF (peru08: \"Olímpico Somos Perú "
+                          "were renamed Inti Gas Deportes and moved from Lima to Ica during the season\"; o Ayacucho FC comprou "
+                          "a vaga em 2008): uma linha com os 27 jogos, 10 como Olímpico Somos Perú e 17 como Inti Gas",
+}
+# PER2-009, D-206 A: temporada -> {nome dos jogos de antes da venda: clube da classificação}
+FUNDE_CAMPANHA: dict[str, dict[str, str]] = {"2008": {"Olímpico Somos Perú": "Ayacucho"}}
+# PER2-002 (parte 2b): diferença de pontos da tabela publicada que não é punição (1933: W.O. vale 0 ponto, não 1)
+MOTIVO_AJUSTE: dict[tuple[str, str], str] = {
+    ("1933", "Peruvian Boys"): "W.O. vale 0 ponto (a derrota em campo vale 1 no 3-2-1): perdeu um jogo por W.O. "
+                               "(Wikipédia em espanhol, División Intermedia 1933)",
+    ("1933", "Juventud Chorrillos"): "retirou-se depois de 3 jogos (Wikipédia em espanhol, División Intermedia 1933): as 17 "
+                                     "derrotas da tabela valem 0 ponto (W.O.), não 1",
+}
 REBAIXADOS: dict[str, set[str]] = {}
 REBAIXADOS_FORA: dict[str, set[str]] = {}   # rebaixados_sul: nas fontes, mas jogam a edição seguinte
 
@@ -466,7 +490,7 @@ def gravar(eds: list[dict]) -> None:
                 for lado, gs in ((j["m"], sep[0]), (j["v"], sep[1])):
                     for g in gs:
                         L["gols"].append([pid, lado, g["jogador"], g["minuto"], g["acrescimo"], g["tipo"], "RSSSF"])
-                        autor_ed += 1
+                        autor_ed += 1 if g["jogador"] else 0   # PER2-023: autor desconhecido ("X or Y") não conta
             if ex:
                 for lado, jog, mi, tp in ex.get("gols", []):
                     L["gols"].append([pid, lado, jog, mi, None, tp, "RSSSF"])
@@ -547,9 +571,23 @@ def gravar(eds: list[dict]) -> None:
             jog, cls, ng = TOPS_FICHA[e.temporada]
             # per-2: só o link que é clube (em 2000 o segundo link é o outro artilheiro, empatado)
             cs = [x for x in (clube(c_, e.ano_inicio) for c_ in cls) if x]
-            # com dois clubes na temporada (2002/03 a 2004/05), fica o primeiro da ficha; o outro vai para o relatório
-            L["artilheiros"].append([e.temporada, jog, cs[0] if cs else "", ng, "Wikipédia (es), ficha da temporada"])
-            if len(cs) > 1:
+            # PER2-022 (parecer de 23/12/2026, parte 2b; D-75): a ficha só vale com uma 2ª fonte que confira, a contagem dos
+            # gols com autor da RSSSF (mesmo sobrenome, mesmo número de gols); o clube sai dessa contagem quando a ficha não o
+            # traz. Sem a 2ª fonte, ou com número diferente, fica de fora (no relatório)
+            _sem = lambda s: "".join(ch for ch in unicodedata.normalize("NFKD", s.lower()) if not unicodedata.combining(ch)).split()
+            cont = Counter((r[2], r[1]) for r in L["gols"] if r[0].startswith(eid + "-") and r[5] != "contra")
+            conf = sorted((n_, c_) for (n_, c_), x_ in cont.items() if x_ == ng and _sem(jog) and _sem(jog)[-1] in _sem(n_))
+            if not conf:
+                mais = max((x_ for (n_, _), x_ in cont.items() if _sem(jog) and _sem(jog)[-1] in _sem(n_)), default=0)
+                d["log"].append(f"artilheiro da ficha da Wikipédia ({jog}, {ng}) fora (D-75): " +
+                                (f"a contagem dos gols com autor da RSSSF dá {mais}" if mais else
+                                 "sem 2ª fonte que confira (a contagem dos gols com autor da RSSSF não o tem)"))
+            else:
+                cs = cs or [conf[0][1]]
+                # com dois clubes na temporada (2002/03 a 2004/05), fica o primeiro da ficha; o outro vai para o relatório
+                L["artilheiros"].append([e.temporada, jog, cs[0] if cs else "", ng,
+                                         "Wikipédia (es), ficha da temporada, conferida com a contagem dos gols com autor (RSSSF)"])
+            if conf and len(cs) > 1:
                 d["log"].append(f"artilheiro {jog} ({ng}) jogou por {' e '.join(cs)} na temporada (ficha da Wikipédia); "
                                 f"o artilheiros.csv leva o primeiro")
         elif tops:

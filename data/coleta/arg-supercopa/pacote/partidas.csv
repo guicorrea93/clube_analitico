@@ -1,9 +1,9 @@
 id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_visitante,penaltis_mandante,penaltis_visitante,resultado_especial,estadio,cidade,publico,fonte,fonte_id,gols_texto,observacao
-2012-0001,2012,Final,,,2012-11-07,,Boca Juniors,Arsenal de Sarandí,0,0,3,4,,Bicentenario Cat,,,RSSSF,rsssf:arg2012:1136,,
-2013-0001,2013,Final,,,2014-01-31,,Vélez Sarsfield,Arsenal de Sarandí,1,0,,,,Provincial Juan Gilberto Funes,,,RSSSF,rsssf:arg2013:1443,,
-2014-0001,2014,Final,,,2015-04-25,,River Plate,Huracán,0,1,,,,San Juan del Bicentenario,,,RSSSF,rsssf:arg2014:1395,,
+2012-0001,2012,Final,,,2012-11-07,,Boca Juniors,Arsenal de Sarandí,0,0,3,4,,Bicentenario Ciudad de Catamarca,Catamarca,,RSSSF,rsssf:arg2012:1136,,
+2013-0001,2013,Final,,,2014-01-31,,Vélez Sarsfield,Arsenal de Sarandí,1,0,,,,Provincial Juan Gilberto Funes,La Punta,,RSSSF,rsssf:arg2013:1443,,
+2014-0001,2014,Final,,,2015-04-25,,River Plate,Huracán,0,1,,,,San Juan del Bicentenario,San Juan,,RSSSF,rsssf:arg2014:1395,,
 2015-0001,2015,Final,,,2016-02-10,,Boca Juniors,San Lorenzo,0,4,,,,Mario Alberto Kempes,Córdoba,,RSSSF,rsssf:arg2015a:952,,
-2016-0001,2016,Final,,,2017-02-04,,Lanús,River Plate,3,0,,,,Único Ciudad de La Plata,,,RSSSF,rsssf:arg2016:989,,
+2016-0001,2016,Final,,,2017-02-04,,Lanús,River Plate,3,0,,,,Único Ciudad de La Plata,La Plata,,RSSSF,rsssf:arg2016:989,,
 2017-0001,2017,Final,,,2018-03-14,,Boca Juniors,River Plate,0,2,,,,Malvinas Argentinas,Mendoza,,RSSSF,rsssf:arg2017:1152,,
 2018-0001,2018,Final,,,2019-05-02,,Boca Juniors,Rosario Central,0,0,6,5,,Malvinas Argentinas,Mendoza,,RSSSF,rsssf:arg2018:935,,
 2019-0001,2019,Final,,,2021-03-04,,Racing Club,River Plate,0,5,,,,Único Madre de Ciudades,Santiago del Estero,,RSSSF,rsssf:arg2019:1185,,

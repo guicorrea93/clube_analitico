@@ -8,12 +8,20 @@
 """
 from __future__ import annotations
 
+# CHI3-008 (25/12/2026): 2024, o desempate do título (seção "Final" da página; tabela "Equipo 1 / Resultado / Equipo 2", que
+# o leitor não lê)
+_F24 = ("Wikipédia em espanhol (Segunda División Profesional de Chile 2024, seção \"Final\"; o Soccerway tem o jogo); o "
+        "Deportes Melipilla ganhou nos pênaltis, mas foi desafiliado em 23/01/2025 pelo Tribunal da ANFP e perdeu o título "
+        "e 3 pontos: campeão Deportes Concepción")
 _F01 = "RSSSF chile01:1677 (\"Lota Schwager 2-1 1-3 2-0 Deportes Copiapó S.A.\", final de três jogos numa linha só)"
 EXTRAS: dict[str, list[dict]] = {
     "2001": [{"mandante": "Deportes Copiapó", "visitante": "Lota Schwager", "gm": 3, "gv": 1, "fase": "Final", "data": "2001-12-18",
               "fonte_id": "rsssf:chile01:1677:2", "obs": "2º jogo da final; " + _F01},
              {"mandante": "Lota Schwager", "visitante": "Deportes Copiapó", "gm": 2, "gv": 0, "fase": "Final", "data": "2001-12-22",
               "fonte_id": "rsssf:chile01:1677:3", "obs": "3º jogo da final (o mando é o da ordem da linha); " + _F01}],
+    "2024": [{"mandante": "Deportes Melipilla", "visitante": "Deportes Concepción", "gm": 0, "gv": 0, "pen_m": 4, "pen_v": 2,
+              "fase": "Desempate do título", "data": "2024-10-31", "estadio": "Estadio El Teniente", "cidade": "Rancagua",
+              "fonte_id": "wikipedia:es_2024:2271", "obs": "desempate do título; " + _F24}],
 }
 _I = "índice da seção (links para as fases), não é título de fase"
 CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
@@ -25,8 +33,16 @@ CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
                         "final de três jogos numa linha só (o leitor não lê); o 2º e o 3º jogos entram em EXTRAS"),
     ("chile99", 1984): ("(not played, awarded 0-0 to Temuco)", "[not played; win awarded to UDE Temuco]",
                         "jogo não disputado com os pontos para o UDE Temuco: a nota vira a forma que o leitor entende"),
+    # CHI3-014 (25/12/2026): no grupo Sul de 2000 o "Ferroviarios" sem o "(V)" é o de Victoria (o de Santiago joga o grupo
+    # Norte; a tabela do grupo Sul, linha 1792, é a do "Ferrovarios (V)")
+    **{("chile00", n): ("Ferroviarios    ", "Ferroviarios V  ", "grupo Sul de 2000: é o Ferroviarios de Victoria")
+       for n in (1730, 1736, 1757, 1770, 1776)},
 }
+_SW = ("o Soccerway (int.soccerway.com, Segunda División {}) dá {}, e com ele as tabelas da própria página fecham: duas "
+       "fontes contra o placar da página (CHI3-009, revisão de 23/12/2026)")
 CORRIGE: dict[tuple[str, str], dict] = {
+    ("2021", "wiki-es_2021:1649"): {"gm": 3, "gv": 3, "motivo": _SW.format(2021, "3-3 (a página: 1-1)")},
+    ("2022", "wiki-es_2022:1043"): {"gm": 0, "gv": 3, "motivo": _SW.format(2022, "0-3 (a página: 3-0)")},
     ("2014/15", "wiki-es_2014-15:2908"): {"descartar": True, "motivo": "a seção \"Partido decisivo\" repete o jogo da última "
                                           "rodada (Deportes Puerto Montt 4-0 San Antonio Unido, já na rodada 32)"},
 }
@@ -57,10 +73,38 @@ EXPLICACOES: dict[str, list[str]] = {
     # as 5 tabelas fecham
     "2014/15": ["Deportes Puerto Montt e San Antonio Unido: a seção \"Partido decisivo\" repetia o jogo da última rodada "
                 "(sai)."],
-    "2021": ["Lautaro de Buin e General Velásquez: " + _G + "."], "2022": ["General Velásquez e Deportes Limache: " + _G + "."],
-    "2024": ["Deportes Melipilla: " + _G + "."], "2025": ["Provincial Osorno, Trasandino e Deportes Rengo: " + _G + "."],
-    "2026": ["A página da Liga de Segunda 2026 traz as tabelas das zonas e das liguillas e só os jogos da promoção."],
+    # CHI3-009 (25/12/2026): as linhas que não fechavam em 2021 e 2022 eram dois placares da página (CORRIGE, pelo Soccerway)
+    "2024": ["Deportes Melipilla: " + _G + ".",
+             "CHI3-008: o desempate do título (Deportes Melipilla 0-0 Deportes Concepción, 4-2 nos pênaltis, 31/10/2024) entra "
+             "à mão (EXTRAS), fora da campanha. O Melipilla foi desafiliado em 23/01/2025 (Tribunal da ANFP): perdeu o "
+             "título e 3 pontos (o ajuste de -3: os 54 pontos da tabela da página, que dá 16V 6E 4D, sem nota); campeão "
+             "Deportes Concepción."],
+ "2025": ["Provincial Osorno, Trasandino e Deportes Rengo: " + _G + "."],
+    "2026": ["CHI3-003 (25/12/2026): a classificação pelas tabelas da página (zonas Norte e Sur, liguillas do acesso e do "
+             "descenso, D-02); a \"Promoción\" entre os 4ºs das zonas (General Velásquez x Trasandino, pela 7ª vaga da "
+             "liguilla do acesso) é desempate, fora da campanha; vice Colchagua (ficha e historial da es)."],
 }
+
+
+# 25/12/2026 (parecer de 23/12, parte 2a): o que se soma ao relatório de cada edição
+for _t, _x in {
+    "1985 Apertura": ["D-201 A (Guilherme, 23/12/2026): 1985 com dois títulos, o Apertura (Deportes Laja, que subiu à Segunda "
+                      "de 1986) e o Clausura (Ñublense), como a lista da RSSSF e a Wikipédia em espanhol.",
+                      "CHI3-004 (25/12/2026): a classificação pelas tabelas da página (grupos Norte e Sur e a liguilla do "
+                      "acesso); vice Soinca Bata (ficha da es); os dois jogos Campos de Batalla x Deportivo Peumo são o "
+                      "desempate do rebaixamento (fora da campanha; o Peumo caiu)."],
+    "1985 Clausura": ["D-201 A: o segundo título de 1985 (Ñublense; vice Soinca Bata)."],
+    "1989": ["Grupo Norte da página: a ordem (orden_equipo) traz o Quintero Unido duas vezes e não traz o Estudiantes de "
+             "Quilpué; a segunda vez é o Estudiantes (8º, 12 pontos), que caiu (ficha \"descendidos\")."],
+    "1990": ["As liguillas do descenso estão sob o título \"Campeón\" da página (os grupos com o mesmo nível do título "
+             "\"Liguillas de descenso\"): entram como grupo do rebaixamento."],
+    "1991": ["As liguillas do descenso estão sob o título \"Campeón\" da página: entram como grupo do rebaixamento."],
+    "1993": ["O \"Tricolor de Paine\" da ficha (\"descendidos\") é o Tricolor Municipal de Paine."],
+    "2000": ["CHI3-014: o U.D. Ferroviarios de Victoria (grupo Sul) e o Ferroviarios de Santiago (grupo Norte) são clubes "
+             "diferentes (RSSSF chile00: \"Ferroviarios - Santiago\", \"U.D. Ferroviarios - Victoria\")."],
+    "2001": ["CHI3-014: o Ferroviarios do grupo Sul é o de Victoria (\"Ferroviarios (V)\")."],
+}.items():
+    EXPLICACOES.setdefault(_t, []).extend(_x)
 
 
 # revisão de 23/12/2026, item 7: linhas com placar (ou de tabela) que o leitor comum não lê e ficam fora, com o

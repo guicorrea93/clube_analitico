@@ -9,7 +9,9 @@ Regras do guia internacional (docs/agentes-internacionais-COMECE-AQUI.md, seçã
   de Manta, do Equador) fica à parte (D-25 a, decisão do
   Guilherme de 22/11/2026: a lista oficial dá o título ao Green Cross); Deportes Arica = San Marcos de Arica (D-25 b); Unión Calera -> Unión La
   Calera; Municipal Iquique -> Deportes Iquique; Provincial Curicó Unido -> Curicó Unido;
-- fusões que criaram clube novo ficam separadas: Ferroviarios e Badminton (até 1949) e Ferrobádminton (1950).
+- fusões que criaram clube novo ficam separadas: Ferroviarios e Badminton (até 1949) e Ferrobádminton (1950);
+- D-200 A (Guilherme, 23/12/2026; CHI2-021, CHI3-015): o Unión Santa Cruz (nome de 1983 a 1997) é o Deportes Santa Cruz,
+  fundado em 1913 como Unión Comercio (Wikipédia es, "Club de Deportes Santa Cruz"; D-29 a 3): um clube só, com o nome atual.
 
 A lista de tabelas finais (chilehist.html) põe os pontos de bônus entre parênteses no nome ("Colo Colo (2)"): saem antes da
 regra. REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último ano), a primeira que casa vale.
@@ -42,7 +44,7 @@ CLUBES: dict[str, tuple[str, str]] = {
     "Deportes Iquique": ("Iquique", "Tarapacá"), "Green Cross de Santiago": ("Santiago", RM),   # PN4-016
     "San Marcos de Arica": ("Arica", "Arica y Parinacota"),
     "Coquimbo Unido": ("Coquimbo", "Coquimbo"), "Deportes La Serena": ("La Serena", "Coquimbo"), "Deportes Ovalle": ("Ovalle", "Coquimbo"),
-    "O'Higgins": ("Rancagua", "O'Higgins"), "Unión Santa Cruz": ("Santa Cruz", "O'Higgins"),
+    "O'Higgins": ("Rancagua", "O'Higgins"), "Deportes Santa Cruz": ("Santa Cruz", "O'Higgins"),   # D-200 A
     "Rangers de Talca": ("Talca", "Maule"), "Curicó Unido": ("Curicó", "Maule"), "Deportes Linares": ("Linares", "Maule"),
     "Ñublense": ("Chillán", "Ñuble"),
     "Huachipato": ("Talcahuano", "Biobío"), "Naval de Talcahuano": ("Talcahuano", "Biobío"), "Deportes Concepción": ("Concepción", "Biobío"),
@@ -93,7 +95,7 @@ REGRAS: list[tuple[str, str, int, int]] = [
     (r"(dep|deportes) ?la serena|la serena", "Deportes La Serena", 1955, 2100),
     (r"(deportes )?ovalle", "Deportes Ovalle", 1965, 2100),
     (r"o ?h?iggins", "O'Higgins", 1955, 2100),
-    (r"union santa cruz", "Unión Santa Cruz", 1980, 2100),
+    (r"union santa cruz", "Deportes Santa Cruz", 1980, 2100),   # D-200 A: o Unión Santa Cruz é o Deportes Santa Cruz
     (r"rangers", "Rangers de Talca", 1950, 2100),
     (r"(prov |provincial )?curico unido", "Curicó Unido", 1975, 2100),
     (r"(deportes )?linares", "Deportes Linares", 1960, 2100),

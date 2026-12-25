@@ -172,7 +172,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0003,AELU,César Doig,,,normal,RSSSF
 2001-0004,Sport Coopsol,Juan Carlos Santamaría,,,normal,RSSSF
 2001-0004,Sporting Cristal (reservas),Marlon Massa,,,normal,RSSSF
-2001-0006,Deportivo Yurimaguas,Manuel Caldas,,,normal,RSSSF
+2001-0006,Hijos de Yurimaguas,Manuel Caldas,,,normal,RSSSF
 2001-0006,Deportivo Municipal,Germán Pinillos,,,normal,RSSSF
 2001-0006,Deportivo Municipal,Paulo Hurtado,,,normal,RSSSF
 2001-0008,Aurora Chancayllo,Felix Sifuentes,,,normal,RSSSF
@@ -319,8 +319,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0114,Guardia Republicana,Carlos Luperdi,,,normal,RSSSF
 2001-0114,Guardia Republicana,Alfredo Saavedra,,,normal,RSSSF
 2001-0114,AELU,César Romero,,,contra,RSSSF
-2001-0115,Olímpico San Luis,Javier Espejo,,,normal,RSSSF
-2001-0115,Olímpico San Luis,Johnny Herrera,,,normal,RSSSF
+2001-0115,Olímpico Somos Perú,Javier Espejo,,,normal,RSSSF
+2001-0115,Olímpico Somos Perú,Johnny Herrera,,,normal,RSSSF
 2001-0115,América Cochahuayco,Manuel Corrales,,,normal,RSSSF
 2001-0115,América Cochahuayco,Sergio Kanashiro,,,normal,RSSSF
 2001-0117,Lawn Tennis,Pedro Sanguinetti,,,normal,RSSSF
@@ -332,9 +332,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0119,Sporting Cristal (reservas),Jesús Reyes,,,normal,RSSSF
 2001-0119,Sporting Cristal (reservas),Marlon Maza,,,normal,RSSSF
 2001-0121,Alcides Vigo,Alex Díaz,,,normal,RSSSF
-2001-0123,Olímpico San Luis,Javier Espejo,,,normal,RSSSF
-2001-0123,Olímpico San Luis,Rodrigo Cáceres,,,normal,RSSSF
-2001-0123,Olímpico San Luis,Jorge Soriano,,,normal,RSSSF
+2001-0123,Olímpico Somos Perú,Javier Espejo,,,normal,RSSSF
+2001-0123,Olímpico Somos Perú,Rodrigo Cáceres,,,normal,RSSSF
+2001-0123,Olímpico Somos Perú,Jorge Soriano,,,normal,RSSSF
 2001-0123,Virgen de Chapi,Hernán Renguifo,,,normal,RSSSF
 2001-0124,Lawn Tennis,Percy Peralta,,,normal,RSSSF
 2001-0124,Guardia Republicana,Edwin Vilca,,,normal,RSSSF
@@ -372,8 +372,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0146,Alcides Vigo,Nana,,,normal,RSSSF
 2001-0146,Lawn Tennis,Percy Peralta,,,normal,RSSSF
 2001-0149,Deportivo Coopsol,Paulo Silva,,,normal,RSSSF
-2001-0149,Olímpico San Luis,Franco Silvestri,,,normal,RSSSF
-2001-0149,Olímpico San Luis,Javier Espejo,,,normal,RSSSF
+2001-0149,Olímpico Somos Perú,Franco Silvestri,,,normal,RSSSF
+2001-0149,Olímpico Somos Perú,Javier Espejo,,,normal,RSSSF
 2001-0152,Unión Huaral,Luis Hoyos,,,normal,RSSSF
 2001-0152,Deportivo Municipal,Germán Pinillos,,,normal,RSSSF
 2001-0153,Alcides Vigo,Juan Hurtado,,,normal,RSSSF
@@ -1527,7 +1527,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0112,Deportivo Municipal,Jair Céspedes,,,normal,RSSSF
 2004-0112,Deportivo Municipal,Jair Céspedes,,,normal,RSSSF
 2004-0113,Virgen de Chapi,Pedro Román,,,normal,RSSSF
-2004-0114,Defensor Villa del Mar,Jaime Rozeznik or Alexander Castillo,,,normal,RSSSF
+2004-0114,Defensor Villa del Mar,,,,normal,RSSSF
 2004-0115,Alcides Vigo,Christian Salinas,,,normal,RSSSF
 2004-0115,Olímpico Somos Perú,Román Ojeda,,,normal,RSSSF
 2004-0115,Olímpico Somos Perú,Juan Luna,,,normal,RSSSF
@@ -2149,10 +2149,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0101,César Vallejo,Jorge Chávez,,,normal,RSSSF
 2006-0101,UTC,Martín Coba,42,,normal,RSSSF
 2006-0101,UTC,Aldo Mora,93,,normal,RSSSF
-2006-0102,América Cochahuayco,Karl Fernández ?,,,normal,RSSSF
+2006-0102,América Cochahuayco,Karl Fernández,,,normal,RSSSF
 2006-0102,América Cochahuayco,Carlo Baldo,77,,normal,RSSSF
-2006-0102,Atlético Minero,Wilkin Cavero ?,,,normal,RSSSF
-2006-0102,Atlético Minero,Wilkin Cavero ?,66,,penalti,RSSSF
+2006-0102,Atlético Minero,Wilkin Cavero,,,normal,RSSSF
+2006-0102,Atlético Minero,Wilkin Cavero,66,,penalti,RSSSF
 2006-0103,La Peña Sporting,Enrique Caldas,,,normal,RSSSF
 2006-0103,La Peña Sporting,Enrique Caldas,,,normal,RSSSF
 2006-0103,La Peña Sporting,Enrique Caldas,,,normal,RSSSF
@@ -2477,9 +2477,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0106,América Cochahuayco,Pierre Orozco,,,normal,RSSSF
 2007-0106,América Cochahuayco,Pierre Orozco,,,normal,RSSSF
 2007-0106,Unión Huaral,Dávila,,,normal,RSSSF
-2007-0108,César Vallejo,Ricardo Caldas 45 +,,,normal,RSSSF
-2007-0108,César Vallejo,Ricardo Caldas 45 +,72,,normal,RSSSF
-2007-0108,César Vallejo,Ricardo Caldas 45 +,88,,normal,RSSSF
+2007-0108,César Vallejo,Ricardo Caldas,45,,normal,RSSSF
+2007-0108,César Vallejo,Ricardo Caldas,72,,normal,RSSSF
+2007-0108,César Vallejo,Ricardo Caldas,88,,normal,RSSSF
 2007-0108,César Vallejo,Víctor Carvajal,51,,normal,RSSSF
 2007-0108,César Vallejo,Víctor Carvajal,70,,normal,RSSSF
 2007-0108,César Vallejo,Luis Cordero,74,,normal,RSSSF

@@ -32,17 +32,24 @@ _T = 2100
 # nome de exibição -> (cidade, região): clubes que só jogaram a 2ª divisão (identidade e cidade pelo artigo da Wikipédia em
 # espanhol ligado nas páginas das temporadas). Pelos links da Wikipédia: "Deportes Talcahuano" (1996-2003) é o Naval de
 # Talcahuano (18 dos 23 links vão ao artigo do Naval); "Talagante Ferro" (1980-1982) é o Ferroviarios; "Iberia-Puente Alto"
-# e "Iberia Biobío" são o Iberia (como na chi-copa); "Ñuble Unido" (1983) é o Ñublense (nota da RSSSF); "O'Higgins
-# Braden" (1954) é o O'Higgins (a lista da RSSSF soma os títulos); "Mun. Iquique", o Deportes Iquique (como na chi-1).
+# e "Iberia Biobío" são o Iberia (como na chi-copa); "Ñuble Unido" (1983) é o Ñublense (nota da RSSSF); "Mun. Iquique", o
+# Deportes Iquique (como na chi-1).
+# D-198 A (Guilherme, 23/12/2026; CHI2-001): o "O'Higgins Braden" (1954) é clube à parte, campeão de 1954. O O'Higgins de
+# Rancagua nasceu em 1955 da fusão do América com o O'Higgins Braden e não conta o título de 1954 (Wikipédia es, Palmarés;
+# D-29 a 4); a lista da RSSSF soma os títulos ("O'Higgins [includes O'Higgins-Braden]").
+# D-199 B (CHI2-019): o Fortín Mapocho, campeão da División de Ascenso de 1946 (Wikipédias es e en), de Santiago.
+# CHI2-022 (24/12/2026): região "Metropolitana de Santiago" (PN4-016) e o Iván Mayo em Villa Alemana ("Iván Mayo (Villa
+# Alemana) - Promoted", RSSSF chile83, Tercera).
 CLUBES_2: dict[str, tuple[str, str]] = {
     "América de Rancagua": ("Rancagua", "O'Higgins"), "Instituto O'Higgins": ("Rancagua", "O'Higgins"),
-    "La Cruz FC": ("La Cruz", "Valparaíso"), "Maestranza Central": ("San Bernardo", "Metropolitana"),
+    "La Cruz FC": ("La Cruz", "Valparaíso"), "Maestranza Central": ("San Bernardo", "Metropolitana de Santiago"),
     "Super Lo Miranda": ("Lo Miranda", "O'Higgins"), "Deportes Laja": ("Laja", "Biobío"),
-    "Deportes Victoria": ("Victoria", "Araucanía"), "Iván Mayo": SEM,   # (cidade sem fonte)
+    "Deportes Victoria": ("Victoria", "Araucanía"), "Iván Mayo": ("Villa Alemana", "Valparaíso"),
+    "O'Higgins Braden": ("Rancagua", "O'Higgins"), "Fortín Mapocho": ("Santiago", "Metropolitana de Santiago"),
     # campeões e vices da Serie B e da DIVHA (lista da RSSSF): "Bernardo O'Higgins (Santiago)"; o Deportivo Flecha e o
     # Walter Müller jogaram a liga de Santiago (página de 1940 e de 1949 da RSSSF)
-    "Deportivo Flecha": ("Santiago", "Metropolitana"), "Bernardo O'Higgins": ("Santiago", "Metropolitana"),
-    "Walter Müller": ("Santiago", "Metropolitana"),
+    "Deportivo Flecha": ("Santiago", "Metropolitana de Santiago"), "Bernardo O'Higgins": ("Santiago", "Metropolitana de Santiago"),
+    "Walter Müller": ("Santiago", "Metropolitana de Santiago"),
 }
 # (regex sobre a chave do nome, nome de exibição, primeiro ano, último ano); a primeira que casa vale
 REGRAS_2: list[tuple[str, str, int, int]] = [
@@ -56,15 +63,17 @@ REGRAS_2: list[tuple[str, str, int, int]] = [
     (r"(dep|deportes|derportes) talcahuano|talcahuano", "Naval de Talcahuano", 1990, _T),
     (r"deportivo puerto montt", "Deportes Puerto Montt", 0, _T), (r"deportivo serena", "Deportes La Serena", 0, _T),
     (r"iberia( biobio|-puente alto| puente alto)", "Iberia", 0, _T), (r"(la|union la) calera", "Unión La Calera", 0, _T),
-    (r"mun iquique", "Deportes Iquique", 0, _T), (r"o ?higgins braden", "O'Higgins", 0, _T),
+    (r"mun iquique", "Deportes Iquique", 0, _T), (r"o ?higgins braden", "O'Higgins Braden", 0, _T),
     (r"ovalle", "Deportes Ovalle", 1960, 1970), (r"provicial osorno", "Provincial Osorno", 0, _T),
     (r"recoleta", "Deportes Recoleta", 2015, _T), (r"santa cruz", "Deportes Santa Cruz", 2008, _T),
     (r"reg atacama", "Regional Atacama", 0, _T), (r"soinca bata melipilla", "Soinca Bata", 0, _T),
     (r"talagante ferro", "Ferroviarios", 0, _T), (r"temuco", "Deportes Temuco", 1960, 1970),
-    (r"ute", "Universidad Técnica del Estado", 0, _T), (r"valparaiso ferrov", "Valparaíso Ferroviario", 0, _T),
+    (r"ute", "Universidad Técnica del Estado", 0, _T), (r"valparaiso ferrov(iarios?)?", "Valparaíso Ferroviario", 0, _T),
     (r"nuble unido", "Ñublense", 0, _T), (r"ivan mayo", "Iván Mayo", 0, _T),
     (r"(deportivo )?flecha", "Deportivo Flecha", 0, 1950), (r"bernardo o ?higgins", "Bernardo O'Higgins", 0, 1950),
-    (r"walter muller", "Walter Müller", 0, 1960),
+    (r"walter muller", "Walter Müller", 0, 1960), (r"fortin mapocho", "Fortín Mapocho", 0, 1960),
+    (r"badminton( de)? curico", "Badminton", 1960, 1980),
+    (r"d puerto montt", "Deportes Puerto Montt", 0, _T),   # 2012, "Relegated: D. Puerto Montt" (RSSSF chile2012)   # 1970-1972 em Curicó (mesmo artigo da es, CHI2-022)
 ]
 CLUBES = {**clubes_copa.CLUBES, **CLUBES_2}
 assert all(e in CLUBES for _, e, _, _ in REGRAS_2), [e for _, e, _, _ in REGRAS_2 if e not in CLUBES]

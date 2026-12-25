@@ -24,3 +24,18 @@ if __name__ == "__main__":
     # Correa)", ligaprofesional.ar, 19/12/2026); as outras edições ficam sem artilheiro
     COPA.artilheiros_2a_fonte = {"2026": "a ficha da Liga Profesional (ligaprofesional.ar)"}
     supercopas.importar(COPA, supercopas.RAIZ / "docs" / "coleta" / "arg-trofeo-campeones.md")
+    # ARGTC-001 (revisão de 23/12/2026): a edição de 2020 teve 3 participantes (Wikipédia em espanhol, "Trofeo de Campeones
+    # de la Liga Profesional 2020"; RSSSF arg2020, "Final: TBD" com Boca Juniors x River Plate): o Boca Juniors, já
+    # classificado à final que nunca foi jogada, não tem jogo e por isso não entra na conta do importador comum (num_clubes =
+    # clubes da classificação). Fica 3 no edicoes.csv; o Boca está na observação da edição (supercopas.py)
+    import csv
+    arq = supercopas.RAIZ / "data" / "coleta" / "arg-trofeo-campeones" / "pacote" / "edicoes.csv"
+    with open(arq, encoding="utf-8", newline="") as f:
+        ls = list(csv.reader(f))
+    col = ls[0].index("num_clubes")
+    for r in ls[1:]:
+        if r[0] == "2020":
+            assert r[col] == "2", r
+            r[col] = "3"
+    with open(arq, "w", encoding="utf-8", newline="") as f:
+        csv.writer(f).writerows(ls)

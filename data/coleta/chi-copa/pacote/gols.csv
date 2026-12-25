@@ -894,8 +894,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1992-0014,Iberia,Gallegos,25,,normal,RSSSF
 1992-0014,Iberia,Espinoza,38,,normal,RSSSF
 1992-0014,Iberia,Morales,67,,normal,RSSSF
-1992-0014,Unión Santa Cruz,Godoy,34,,normal,RSSSF
-1992-0014,Unión Santa Cruz,Quezada,65,,normal,RSSSF
+1992-0014,Deportes Santa Cruz,Godoy,34,,normal,RSSSF
+1992-0014,Deportes Santa Cruz,Quezada,65,,normal,RSSSF
 1992-0016,Deportes Puerto Montt,Casas,61,,normal,RSSSF
 1992-0016,Deportes Puerto Montt,Sepúlveda,73,,normal,RSSSF
 1992-0016,Provincial Osorno,E. Garcés,86,,normal,RSSSF
@@ -1023,7 +1023,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1992-0060,O'Higgins,Moyano,30,,normal,RSSSF
 1992-0060,O'Higgins,Hörmann,35,,normal,RSSSF
 1992-0060,O'Higgins,Olmos,59,,normal,RSSSF
-1992-0060,Unión Santa Cruz,Contreras,45,,penalti,RSSSF
+1992-0060,Deportes Santa Cruz,Contreras,45,,penalti,RSSSF
 1992-0061,Lota Schwager,Martínez,19,,normal,RSSSF
 1992-0061,Lota Schwager,Martínez,42,,normal,RSSSF
 1992-0061,Huachipato,Quagliata,52,,normal,RSSSF
@@ -1064,9 +1064,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1992-0074,Magallanes,Fuentes,66,,normal,RSSSF
 1992-0074,Colo Colo,Alegría,86,,normal,RSSSF
 1992-0075,Colchagua,Vargas,47,,normal,RSSSF
-1992-0076,Unión Santa Cruz,Wede,29,,normal,RSSSF
-1992-0076,Unión Santa Cruz,Contreras,80,,normal,RSSSF
-1992-0076,Unión Santa Cruz,Céspedes,87,,normal,RSSSF
+1992-0076,Deportes Santa Cruz,Wede,29,,normal,RSSSF
+1992-0076,Deportes Santa Cruz,Contreras,80,,normal,RSSSF
+1992-0076,Deportes Santa Cruz,Céspedes,87,,normal,RSSSF
 1992-0076,Fernández Vial,Araujo,60,,normal,RSSSF
 1992-0076,Fernández Vial,Bidoglio,90,,normal,RSSSF
 1992-0077,Huachipato,Pérez,51,,normal,RSSSF
@@ -1126,8 +1126,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1992-0093,Lota Schwager,Colangelo,61,,normal,RSSSF
 1992-0093,Lota Schwager,Maturana,84,,normal,RSSSF
 1992-0093,O'Higgins,Fuentes,81,,normal,RSSSF
-1992-0094,Unión Santa Cruz,Quezada,22,,normal,RSSSF
-1992-0094,Unión Santa Cruz,Contreras,75,,penalti,RSSSF
+1992-0094,Deportes Santa Cruz,Quezada,22,,normal,RSSSF
+1992-0094,Deportes Santa Cruz,Contreras,75,,penalti,RSSSF
 1992-0094,Iberia,Cisternas,33,,normal,RSSSF
 1992-0095,Deportes Concepción,Lepe,8,,normal,RSSSF
 1992-0095,Deportes Concepción,Sandoval,10,,normal,RSSSF
@@ -1180,7 +1180,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1992-0107,Audax Italiano,Jáuregui,12,,normal,RSSSF
 1992-0107,Audax Italiano,Jáuregui,52,,normal,RSSSF
 1992-0107,Audax Italiano,Jáuregui,84,,penalti,RSSSF
-1992-0108,Unión Santa Cruz,Céspedes,76,,normal,RSSSF
+1992-0108,Deportes Santa Cruz,Céspedes,76,,normal,RSSSF
 1992-0108,Huachipato,Pastén,20,,normal,RSSSF
 1992-0109,Lota Schwager,Colangelo,68,,normal,RSSSF
 1992-0110,Deportes Puerto Montt,B. Barría,33,,normal,RSSSF
@@ -1222,9 +1222,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1992-0124,Lota Schwager,Martínez,19,,normal,RSSSF
 1992-0124,Lota Schwager,Maturana,49,,normal,RSSSF
 1992-0124,Lota Schwager,Riquelme,76,,normal,RSSSF
-1992-0124,Unión Santa Cruz,Santibáñez,25,,normal,RSSSF
-1992-0124,Unión Santa Cruz,Riveros,33,,normal,RSSSF
-1992-0124,Unión Santa Cruz,Quezada,43,,normal,RSSSF
+1992-0124,Deportes Santa Cruz,Santibáñez,25,,normal,RSSSF
+1992-0124,Deportes Santa Cruz,Riveros,33,,normal,RSSSF
+1992-0124,Deportes Santa Cruz,Quezada,43,,normal,RSSSF
 1992-0125,O'Higgins,J. Ceballos,55,,normal,RSSSF
 1992-0125,Fernández Vial,S. Ceballos,57,,normal,RSSSF
 1992-0126,Huachipato,Zambrano,9,,normal,RSSSF
@@ -1334,7 +1334,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1992-0156,O'Higgins,Olmos,63,,normal,RSSSF
 1992-0156,O'Higgins,De Lima,68,,normal,RSSSF
 1992-0156,Huachipato,Pérez,45,,normal,RSSSF
-1992-0157,Unión Santa Cruz,Rivero,57,,normal,RSSSF
+1992-0157,Deportes Santa Cruz,Rivero,57,,normal,RSSSF
 1992-0158,Lota Schwager,Olivares,43,,normal,RSSSF
 1992-0158,Deportes Puerto Montt,Fernández,54,,normal,RSSSF
 1992-0160,Deportes Temuco,Arancibia,20,,normal,RSSSF
@@ -1447,7 +1447,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1993-0010,Universidad Católica,Cardozo,62,,normal,RSSSF
 1993-0010,Universidad Católica,Romero,49,,normal,RSSSF
 1993-0010,Universidad Católica,Lunari,59,,normal,RSSSF
-1993-0010,Unión Santa Cruz,Santibáñez,78,,normal,RSSSF
+1993-0010,Deportes Santa Cruz,Santibáñez,78,,normal,RSSSF
 1993-0012,O'Higgins,De Luca,24,,normal,RSSSF
 1993-0012,O'Higgins,De Luca,43,,normal,RSSSF
 1993-0012,O'Higgins,Ugarte,50,,normal,RSSSF
@@ -1490,8 +1490,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1993-0027,Palestino,Castillo,45,,normal,RSSSF
 1993-0027,Palestino,Cléber,67,,normal,RSSSF
 1993-0027,Palestino,Sepúlveda,87,,normal,RSSSF
-1993-0027,Unión Santa Cruz,Godoy,43,,normal,RSSSF
-1993-0027,Unión Santa Cruz,Wede,80,,normal,RSSSF
+1993-0027,Deportes Santa Cruz,Godoy,43,,normal,RSSSF
+1993-0027,Deportes Santa Cruz,Wede,80,,normal,RSSSF
 1993-0028,Deportes Concepción,Figueroa,3,,normal,RSSSF
 1993-0028,Deportes Concepción,Ovalle,61,,normal,RSSSF
 1993-0028,Deportes Concepción,Lugo,90,,normal,RSSSF
@@ -1560,9 +1560,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1993-0052,Everton de Viña del Mar,Kopriva,67,,normal,RSSSF
 1993-0053,Colo Colo,Hurtado,83,,normal,RSSSF
 1993-0053,Palestino,Bravo,51,,normal,RSSSF
-1993-0054,Unión Santa Cruz,Díaz,48,,normal,RSSSF
-1993-0054,Unión Santa Cruz,Wede,75,,normal,RSSSF
-1993-0054,Unión Santa Cruz,Santibañez,81,,normal,RSSSF
+1993-0054,Deportes Santa Cruz,Díaz,48,,normal,RSSSF
+1993-0054,Deportes Santa Cruz,Wede,75,,normal,RSSSF
+1993-0054,Deportes Santa Cruz,Santibañez,81,,normal,RSSSF
 1993-0055,Ñublense,Mora,78,,normal,RSSSF
 1993-0056,O'Higgins,De Luca,48,,normal,RSSSF
 1993-0056,O'Higgins,Brizuela,88,,normal,RSSSF
@@ -1581,7 +1581,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1993-0062,Universidad Católica,Parraguez,83,,normal,RSSSF
 1993-0063,Deportes Concepción,Lugo,75,,normal,RSSSF
 1993-0063,Deportes Temuco,Montecinos,90,,normal,RSSSF
-1993-0064,Unión Santa Cruz,Cubillos,67,,normal,RSSSF
+1993-0064,Deportes Santa Cruz,Cubillos,67,,normal,RSSSF
 1993-0065,San Marcos de Arica,Rove,35,,normal,RSSSF
 1993-0065,San Marcos de Arica,Zúñiga,85,,normal,RSSSF
 1993-0067,Rangers de Talca,Aviles,8,,normal,RSSSF
@@ -1612,7 +1612,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1993-0080,Unión Española,Vega,22,,normal,RSSSF
 1993-0080,Unión Española,Valenzuela,28,,normal,RSSSF
 1993-0080,Unión Española,Salas,69,,normal,RSSSF
-1993-0081,Unión Santa Cruz,Godoy,90,,normal,RSSSF
+1993-0081,Deportes Santa Cruz,Godoy,90,,normal,RSSSF
 1993-0081,Universidad Católica,Mac Niven,17,,normal,RSSSF
 1993-0081,Universidad Católica,Pérez,44,,normal,RSSSF
 1993-0081,Universidad Católica,Rozental 70rabona,,,normal,RSSSF
@@ -1692,8 +1692,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1993-0108,Deportes Puerto Montt,B. Barría,23,,normal,RSSSF
 1993-0108,Deportes Puerto Montt,B. Barría,80,,penalti,RSSSF
 1993-0108,Deportes Puerto Montt,Daswasch,31,,normal,RSSSF
-1993-0109,Unión Santa Cruz,Díaz,3,,normal,RSSSF
-1993-0109,Unión Santa Cruz,Godoy,53,,normal,RSSSF
+1993-0109,Deportes Santa Cruz,Díaz,3,,normal,RSSSF
+1993-0109,Deportes Santa Cruz,Godoy,53,,normal,RSSSF
 1993-0109,Palestino,Cañete,9,,normal,RSSSF
 1993-0109,Palestino,Corrales,15,,normal,RSSSF
 1993-0109,Palestino,Castillo,49,,normal,RSSSF
@@ -1717,7 +1717,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1993-0116,Colo Colo,Hurtado,9,,normal,RSSSF
 1993-0116,Colo Colo,Hurtado,75,,normal,RSSSF
 1993-0116,Colo Colo,Adomaitis,69,,penalti,RSSSF
-1993-0116,Unión Santa Cruz,Cubillos,53,,penalti,RSSSF
+1993-0116,Deportes Santa Cruz,Cubillos,53,,penalti,RSSSF
 1993-0117,Palestino,Castañeda,61,,normal,RSSSF
 1993-0118,O'Higgins,Ceballos,16,,normal,RSSSF
 1993-0118,Deportes Concepción,Brizuela,62,,normal,RSSSF
@@ -1763,8 +1763,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1993-0131,Unión San Felipe,Durán,59,,normal,RSSSF
 1993-0131,Unión San Felipe,Durán,90,,penalti,RSSSF
 1993-0131,Unión La Calera,Ríos,79,,normal,RSSSF
-1993-0132,Unión Santa Cruz,Loyola,42,,normal,RSSSF
-1993-0132,Unión Santa Cruz,Loyola,60,,normal,RSSSF
+1993-0132,Deportes Santa Cruz,Loyola,42,,normal,RSSSF
+1993-0132,Deportes Santa Cruz,Loyola,60,,normal,RSSSF
 1993-0132,Audax Italiano,Ramírez,17,,normal,RSSSF
 1993-0132,Audax Italiano,Campos,48,,normal,RSSSF
 1993-0132,Audax Italiano,Rojas,89,,normal,RSSSF
@@ -1807,7 +1807,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1993-0145,Unión La Calera,Albornoz,88,,normal,RSSSF
 1993-0145,Everton de Viña del Mar,Silva,39,,normal,RSSSF
 1993-0145,Everton de Viña del Mar,Bianchi,83,,normal,RSSSF
-1993-0147,Unión Santa Cruz,Godoy,60,,normal,RSSSF
+1993-0147,Deportes Santa Cruz,Godoy,60,,normal,RSSSF
 1993-0148,Audax Italiano,Martínez,34,,normal,RSSSF
 1993-0148,Audax Italiano,Sánchez,47,,normal,RSSSF
 1993-0148,Palestino,Castillo,53,,penalti,RSSSF
@@ -2013,8 +2013,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1994-0010,Palestino,Cañete,30,,normal,RSSSF
 1994-0010,Palestino,Bravo,87,,normal,RSSSF
 1994-0010,Deportes Melipilla,Cueto,39,,normal,RSSSF
-1994-0011,Unión Santa Cruz,Santibáñez,27,,normal,RSSSF
-1994-0011,Unión Santa Cruz,Cubillos,57,,normal,RSSSF
+1994-0011,Deportes Santa Cruz,Santibáñez,27,,normal,RSSSF
+1994-0011,Deportes Santa Cruz,Cubillos,57,,normal,RSSSF
 1994-0011,Colchagua,Rojas,89,,normal,RSSSF
 1994-0011,Colchagua,Tapia,90,,penalti,RSSSF
 1994-0012,Rangers de Talca,Orzuza,5,,normal,RSSSF
@@ -2089,8 +2089,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1994-0043,O'Higgins,Moyano,33,,normal,RSSSF
 1994-0043,O'Higgins,Moyano,69,,normal,RSSSF
 1994-0043,Rangers de Talca,Navarro,35,,normal,RSSSF
-1994-0044,Unión Santa Cruz,Daza,69,,normal,RSSSF
-1994-0044,Unión Santa Cruz,Dundo,82,,normal,RSSSF
+1994-0044,Deportes Santa Cruz,Daza,69,,normal,RSSSF
+1994-0044,Deportes Santa Cruz,Dundo,82,,normal,RSSSF
 1994-0044,Huachipato,Torres,28,,normal,RSSSF
 1994-0045,Rangers de Talca,Marchant,62,,penalti,RSSSF
 1994-0046,Deportes Concepción,Pérez,62,,penalti,RSSSF
@@ -2138,8 +2138,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1994-0059,Ñublense,Cubillos,65,,normal,RSSSF
 1994-0059,Colchagua,E. Rojas,45,,normal,RSSSF
 1994-0059,Colchagua,Vega,72,,normal,RSSSF
-1994-0060,Unión Santa Cruz,Dundo,64,,normal,RSSSF
-1994-0060,Unión Santa Cruz,Arancibia,87,,normal,RSSSF
+1994-0060,Deportes Santa Cruz,Dundo,64,,normal,RSSSF
+1994-0060,Deportes Santa Cruz,Arancibia,87,,normal,RSSSF
 1994-0060,Rangers de Talca,Olguín,81,,normal,RSSSF
 1994-0062,Deportes Concepción,Ovalle,5,,normal,RSSSF
 1994-0062,Deportes Concepción,Ovalle,37,,normal,RSSSF
@@ -2247,8 +2247,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1994-0104,Palestino,Cañete,53,,normal,RSSSF
 1994-0105,O'Higgins,Molina,81,,normal,RSSSF
 1994-0105,Colchagua,Díaz,22,,normal,RSSSF
-1994-0106,Unión Santa Cruz,Cubillos,60,,normal,RSSSF
-1994-0106,Unión Santa Cruz,Cubillos,82,,normal,RSSSF
+1994-0106,Deportes Santa Cruz,Cubillos,60,,normal,RSSSF
+1994-0106,Deportes Santa Cruz,Cubillos,82,,normal,RSSSF
 1994-0106,Ñublense,Navarro,44,,normal,RSSSF
 1994-0108,Cobreloa,Jaque,2,,normal,RSSSF
 1994-0108,Cobreloa,Glaría,15,,normal,RSSSF
@@ -2382,8 +2382,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1994-0154,Audax Italiano,Ferreira,37,,normal,RSSSF
 1994-0154,Palestino,De Gregorio,17,,normal,RSSSF
 1994-0154,Palestino,De Gregorio,76,,normal,RSSSF
-1994-0155,Unión Santa Cruz,Muñoz,18,,normal,RSSSF
-1994-0155,Unión Santa Cruz,Dundo,56,,normal,RSSSF
+1994-0155,Deportes Santa Cruz,Muñoz,18,,normal,RSSSF
+1994-0155,Deportes Santa Cruz,Dundo,56,,normal,RSSSF
 1994-0155,O'Higgins,W. Rojas,51,,normal,RSSSF
 1994-0155,O'Higgins,Avila,90,,normal,RSSSF
 1994-0156,Huachipato,Zambrano,56,,normal,RSSSF

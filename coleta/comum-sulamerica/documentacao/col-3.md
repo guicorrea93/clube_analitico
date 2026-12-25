@@ -4,12 +4,12 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 
 ## 1. O que temos
 
-- **Edições:** 23, de 1991 a 2026; 21 sem jogos.
+- **Edições:** 25, de 1991 a 2026; 23 sem jogos.
 - **Jogos:** 4 (4 com placar); **gols:** 9; **gols com autor:** 0 (0%); **cartões:** 0.
-- **Clubes:** 35; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
-- **Classificação final:** 1 edições; **tabelas publicadas guardadas para conferência:** 5 linhas.
+- **Clubes:** 41; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
+- **Classificação final:** 2 edições; **tabelas publicadas guardadas para conferência:** 5 linhas.
 - **No banco:** ainda não; **último commit do pacote:** 304140966.
-- **Observação da competição:** Categoría Primera C, 3º nível colombiano: 1991-2010 pela lista da RSSSF (1992, 2002 e 2005 sem torneio na RSSSF; até 2002 o campeão subia à Primera B) e 2021-2026, de volta como torneio nacional amador sem acesso, pela Wikipédia em espanhol. Só o campeão e o vice; jogos só de 2000 e 2007 (parciais).
+- **Observação da competição:** Categoría Primera C, 3º nível colombiano: 1991-2010 pela lista da RSSSF, com 1992 e 2002 (não disputados para a RSSSF) e o campeão de 2000 pela Wikipédia em espanhol; 2005 fica fora. 1991 sem acesso; de 1992 a 2002 o campeão subia à Primera B (os times B vendiam a vaga); sem acesso de 2003 a 2010. De volta em 2021-2026 como torneio nacional amador sem acesso, pela Wikipédia em espanhol. Quase só o campeão e o vice; jogos só de 2000 e 2007 (parciais); classificação de 2003 e 2007 pelas tabelas finais da RSSSF.
 
 ## 2. Edições, fontes e regras
 
@@ -18,9 +18,10 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 ```
 Edições do 3º nível colombiano (col-3, Categoría Primera C; escopo A, ok do Guilherme em 16/12/2026):
 
-- 1991-2010: uma edição por título da lista da RSSSF (col3champ.html, com o vice), 17 edições; 1992, 2002 e 2005 "not
-  played" na RSSSF (a Wikipédia em espanhol dá campeão nos três anos, com o El Tiempo como fonte: não entram, como na per-2;
-  ficam na lista de pendências). Até 2002 o campeão subia à Primera B; de 2003 a 2010, sem acesso.
+- 1991-2010: uma edição por título da lista da RSSSF (col3champ.html, com o vice), 17 edições, mais 1992 e 2002, "not
+  played" na RSSSF, que entram só com o campeão e o vice da Wikipédia em espanhol (D-204 B, 23/12/2026); 2005 fica fora (a
+  Wikipédia dá campeão, com um blog local de fonte). 1991 sem acesso; de 1992 a 2002 o campeão subia à Primera B; de 2003 a
+  2010, sem acesso. 2000: campeão El Cerrito, sem vice (D-205 B).
 - 2021-2026: a Primera C de volta, nacional e amadora, sem acesso (cerca de 200 clubes por ano): só o campeão e o vice, pela
   ficha da página de cada temporada da Wikipédia em espanhol (D-30 em 2026). De 2027 em diante vira a Primera C1.
 Os jogos: só os que a RSSSF traz no 3º nível das páginas anuais da col-1 (data/coleta/col-1/rsssf/, só leitura): 2 jogos e
@@ -35,7 +36,7 @@ Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, 
 
 - **Edições em que todas as tabelas fecham com os jogos:** 1.
 - **Edições com alguma tabela divergente** (0; motivo no relatório, na edição): nenhuma.
-- **Edições sem tabela para conferir** (22): 1991, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2001, 2003, 2004, 2006, 2007, 2008, 2009, 2010, 2021, 2022, 2023, 2024, 2025, 2026.
+- **Edições sem tabela para conferir** (24): 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2001, 2002, 2003, 2004, 2006, 2007, 2008, 2009, 2010, 2021, 2022, 2023, 2024, 2025, 2026.
 - **Edições com menos jogos que o esperado:** nenhuma.
 - **Edições com mais jogos que o esperado** (desempates e jogos fora da tabela publicada): nenhuma.
 
@@ -45,8 +46,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 | Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1990s | 8 | 0 | — | — | — | — | — | — | — | — |
-| 2000s | 8 | 4 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 1990s | 9 | 0 | — | — | — | — | — | — | — | — |
+| 2000s | 9 | 4 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2010s | 1 | 0 | — | — | — | — | — | — | — | — |
 | 2020s | 6 | 0 | — | — | — | — | — | — | — | — |
 
@@ -58,8 +59,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 - 1991 a 1999: 0 clubes
 - 2000: 4 clubes
-- 2001 a 2006: 0 clubes
-- 2007: 4 clubes
+- 2001 a 2002: 0 clubes
+- 2003: 4 clubes
+- 2004 a 2006: 0 clubes
+- 2007: 8 clubes
 - 2008 a 2026: 0 clubes
 
 **Pontos por vitória:**
@@ -73,11 +76,13 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Formato** (fases na ordem, do edicoes.csv):
 
-- 1991 a 1999: sem jogos (só a tabela final)
+- 1991 a 1999: sem jogos (só o campeão e o vice)
 - 2000: pontos corridos
-- 2001 a 2006: sem jogos (só a tabela final)
+- 2001 a 2002: sem jogos (só o campeão e o vice)
+- 2003: sem jogos (só a tabela final)
+- 2004 a 2006: sem jogos (só o campeão e o vice)
 - 2007: pontos corridos
-- 2008 a 2026: sem jogos (só a tabela final)
+- 2008 a 2026: sem jogos (só o campeão e o vice)
 
 **Fases e grupos de cada edição com mais de uma fase:**
 
@@ -85,27 +90,29 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
-- calculada: 1 edições
+- RSSSF: 2 edições
 
 **Observações das edições:**
 
-- 1991: só o campeão e o vice (lista da RSSSF)
-- 1993: só o campeão e o vice (lista da RSSSF)
+- 1991: só o campeão e o vice (lista da RSSSF); sem acesso: o acesso à Primera B começou em 1992 (Wikipédia em espanhol, Historia). Vice: a RSSSF escreve "Deportivo Dinastia (Riosucio)"; a Wikipédia em espanhol dá o Deportes Dinastía "B", o time reserva (o profissional jogava a Primera B de 1991): entra o Deportes Dinastía (reservas) (COL3-005)
+- 1992: a RSSSF dá como não disputado; campeão e vice pela Wikipédia em espanhol, artigo "Categoría Primera C" (Historial de campeones; data/coleta/col-3/wikipedia/es_historial.txt), com o El Tiempo de 05/12/1992 ("En Pereira se jugará") e de 04/03/1993 ("Es increíble!"); final em Pereira; D-204 B (23/12/2026). O Deportes Quindío B não podia subir: a ficha foi vendida à Fiorentina de Florencia (El Tiempo, 21/03/1993), que jogou a Primera B 1993
+- 1993: só o campeão e o vice (lista da RSSSF); o Unión Magdalena B não podia subir: a ficha foi cedida ao Deportivo Samarios, que jogou a Primera B 1994 (Wikipédia em espanhol, Historia)
 - 1994: só o campeão e o vice (lista da RSSSF)
 - 1995: só o campeão e o vice (lista da RSSSF)
-- 1996: só o campeão e o vice (lista da RSSSF)
+- 1996: só o campeão e o vice (lista da RSSSF); o América B não podia subir: a ficha foi comprada pelo Atlético Buenaventura, que jogou a Primera B 1997 (Wikipédia em espanhol, Historia). Vice: a RSSSF dá o Milán FC (Bogotá); a Wikipédia em espanhol, o Milán F. C. do Valle del Cauca; fica o da RSSSF (D-205 B)
 - 1997: só o campeão e o vice (lista da RSSSF)
-- 1998: só o campeão e o vice (lista da RSSSF)
+- 1998: só o campeão e o vice (lista da RSSSF); o América B não podia subir: a ficha foi vendida ao Palmira F. C. (Expreso Palmira), que jogou a Primera B 1999 (Wikipédia em espanhol, Historia). Vice: a RSSSF dá o Deportivo Junior (Bogotá); a Wikipédia em espanhol, o Junior "B" (Barranquilla); fica o da RSSSF (D-205 B)
 - 1999: só o campeão e o vice (lista da RSSSF)
-- 2000: só o começo do grupo A da semifinal (a página foi feita antes do fim do torneio)
-- 2001: só o campeão e o vice (lista da RSSSF)
+- 2000: só o começo do grupo A da semifinal (a página foi feita antes do fim do torneio); campeão El Cerrito (D-205 B, 23/12/2026, COL3-003): a Wikipédia em espanhol dá o El Cerrito F. C., que jogou a Primera B 2001 (só o campeão subia; RSSSF col01, "Club Deportivo El Cerrito"). A RSSSF dá o "Chicó FC (Bogotá)" numa nota de uma página feita antes do fim do torneio (col00: só a 1ª rodada do grupo A da semifinal, "Group B did not start yet"); o Chicó entrou na Primera B comprando a ficha de um clube dela (El Tiempo, 02/03/2001, "Unión Meta, fuera de la Primera B"). Sem vice: a RSSSF dá o Real San Jorge (o mesmo vice de 2001) e a Wikipédia, o Atlético Bucaramanga "B". Sem classificação: os 2 jogos são só o começo de um grupo semifinal
+- 2001: só o campeão e o vice (lista da RSSSF); vice: a RSSSF dá o Real San Jorge (Montelíbano), o mesmo de 2000; a Wikipédia em espanhol, o Deportivo Pereira "B"; fica o da RSSSF (D-205 B)
+- 2002: a RSSSF dá como não disputado; campeão e vice pela Wikipédia em espanhol, artigo "Categoría Primera C" (Historial de campeones; data/coleta/col-3/wikipedia/es_historial.txt), com a página da Difútbol "Definidos los finalistas" (cópia de 11/12/2002 no archive.org); final em Cali; D-204 B (23/12/2026). O Expreso Rojo subiu: está na Primera B 2003; foi o último ano com acesso
 - 2003: só a tabela do torneio final (em Manizales); sem acesso à Primera B de 2003 em diante
-- 2004: só o campeão e o vice (lista da RSSSF)
+- 2004: só o campeão e o vice (lista da RSSSF); vice: a RSSSF dá o Compensar (Bogotá); a Wikipédia em espanhol, a Escuela Carlos Sarmiento; fica o da RSSSF (D-205 B)
 - 2006: só o campeão e o vice (lista da RSSSF)
 - 2007: as tabelas dos grupos e 2 dos 6 jogos do grupo final (em Barranquilla)
 - 2008: só o campeão e o vice (lista da RSSSF)
 - 2009: só o campeão e o vice (lista da RSSSF)
-- 2010: só o campeão e o vice (lista da RSSSF)
+- 2010: só o campeão e o vice (lista da RSSSF); vice: o Uniautónoma (a RSSSF escreve "Universidad Autónoma del Caribe (Barranquilla)"); a Wikipédia em espanhol conta este vice e o de 2026 para o mesmo artigo (Universidad Autónoma Fútbol Club) (COL3-011)
 - 2021: torneio nacional amador, sem acesso (cerca de 200 clubes): só o campeão e o vice, pela ficha da Wikipédia em espanhol
 - 2022: torneio nacional amador, sem acesso (cerca de 200 clubes): só o campeão e o vice, pela ficha da Wikipédia em espanhol
 - 2023: torneio nacional amador, sem acesso (cerca de 200 clubes): só o campeão e o vice, pela ficha da Wikipédia em espanhol
@@ -121,13 +128,15 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Millonarios (reservas): 2
 - América de Cali (reservas): 2
 - Total Soccer: 2
+- Deportes Quindío (reservas): 1
 - Unión Magdalena (reservas): 1
 - Santa Rosa de Cabal FC: 1
 - Cooperamos Tolima: 1
 - Escuela Carlos Sarmiento Lora: 1
 - Deportivo Pereira (reservas): 1
-- Boyacá Chicó: 1
+- Deportivo El Cerrito: 1
 - Independiente Medellín (reservas): 1
+- Expreso Rojo: 1
 - Once Caldas (reservas): 1
 - Deportivo Cali (reservas): 1
 - Paz y Futuro: 1
@@ -140,7 +149,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 | Edição | Campeão | Vice |
 |---|---|---|
-| 1991 | Millonarios (reservas) | Deportes Dinastía |
+| 1991 | Millonarios (reservas) | Deportes Dinastía (reservas) |
+| 1992 | Deportes Quindío (reservas) | Santa Rosa de Cabal FC |
 | 1993 | Unión Magdalena (reservas) | América de Cali (reservas) |
 | 1994 | Santa Rosa de Cabal FC | Millonarios (reservas) |
 | 1995 | Cooperamos Tolima | Internacional de Bogotá |
@@ -148,8 +158,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1997 | Escuela Carlos Sarmiento Lora | América de Cali (reservas) |
 | 1998 | América de Cali (reservas) | Deportivo Junior de Bogotá |
 | 1999 | Deportivo Pereira (reservas) | Internacional de Bogotá |
-| 2000 | Boyacá Chicó | Real San Jorge |
+| 2000 | Deportivo El Cerrito | — |
 | 2001 | Independiente Medellín (reservas) | Real San Jorge |
+| 2002 | Expreso Rojo | Once Caldas (reservas) |
 | 2003 | Once Caldas (reservas) | Millonarios (reservas) |
 | 2004 | Deportivo Cali (reservas) | Compensar |
 | 2006 | Paz y Futuro | Independiente Santa Fe (reservas) |
@@ -174,39 +185,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/col-3/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 1)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 3)
 
-- **2001 · col01:1334:** [decidido fora de campo, gm = 2, gv = 0] abandonado aos 40' com 2-0 para o Unión Magdalena (5 expulsos do Cúcuta) e dado 2-0 ("apparently awarded 2-0", RSSSF); a tabela da página conta a vitória de 2-0
-
-### Tabelas da página que não são da edição (`TABELAS_FORA`, 4)
-
-- **1995/96 · col96:1360:** reclassificação (soma da Copa Concasa I e II, com bônus), não é tabela de uma fase
-- **1995/96 · col96:1365:** reclassificação (soma da Copa Concasa I e II, com bônus), não é tabela de uma fase
-- **1995 · col95:65:** é a tabela do hexagonal final, quebrada em duas pela linha "3 Alianza Llanos" (sem ponto); a mesma tabela está na página da Wikipédia (wiki-es_1995:923), que entra na conferência
-- **1995 · col95:68:** segunda metade da tabela do hexagonal final (ver col95:65)
-
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 20)
-
-- **1991:** Divergências de 1 gol ou de um resultado em 4 linhas: a tabela da Wikipédia em espanhol não bate com os resultados da própria página (sem outra fonte com os jogos).
-- **1992:** Copa Concasa II: a tabela da Wikipédia em espanhol não bate com os resultados da própria página (ex.: pelos 12 jogos listados, o Alianza Llanos fez 8-3-1; a tabela dá 6-5-1). Na Concasa I, diferenças de 1 a 2 gols. Sem outra fonte com os jogos.
-- **1995:** Diferenças de gols nos grupos e no hexagonal final: a tabela da Wikipédia em espanhol não bate com os resultados da própria página; a tabela do hexagonal é a mesma na RSSSF (col95:65), então o erro está nos placares da Wikipédia. Sem outra fonte com os jogos.
-- **1995/96:** A página da RSSSF traz 10 das 13 datas da Copa Concasa I (faltam 21 jogos), 23 dos 24 jogos dos quadrangulares e 4 dos 12 do quadrangular final; a Wikipédia não tem os jogos desta temporada. As linhas que não fecham vêm desses jogos que faltam.
-- **1996/97:** Copa Concasa I: a página da RSSSF dá alguns jogos sem placar ("Unk", só o resultado: "draw", "home win") e eles ficam de fora; a Copa Concasa II e a fase de playoff só têm tabelas, e os playoffs do título têm só 2 jogos ("Further results unknown"). A Wikipédia não tem os jogos desta temporada.
-- **1997:** Diferenças de 1 a 3 gols no hexagonal: a tabela da Wikipédia em espanhol não bate com os resultados da própria página.
-- **1999:** Quadrangulares semifinais: a página da Wikipédia traz 21 dos 24 jogos (faltam jogos do grupo A); a fase regular não tem jogos em nenhuma fonte (só os quadrangulares e o quadrangular final).
-- **2000:** Girardot FC x El Cóndor (col00:1165): a página da RSSSF diz que a vitória de 0-2 dada ao El Cóndor foi anulada ("temporary award ... revoked") e fica o 1-0 do campo; a tabela da página ainda conta o 0-2.
-- **2002:** Grupo Sul: a página da RSSSF tem 4 jogos por rodada para 10 clubes (falta um por rodada); a tabela dá 9 jogos ao Deportivo Pereira B (a página tem 8) e 8 ao El Cerrito (a página tem 9). Grupos Norte e Centro com rodadas incompletas pelo mesmo motivo. O vice da lista da RSSSF é o Deportes Tolima B (finalista); a Wikipédia dá a Alianza Petrolera, porque separa o título da Primera B do torneio de reservas: fica o da RSSSF.
-- **2008:** Copa Premier I, quadrangulares: diferença de 1 gol entre Leones FC (Deportivo Rionegro) e Valledupar FC num jogo da página da RSSSF.
-- **2011:** Apertura: diferença de gols em 3 linhas (Academia, Centauros x Unión Magdalena): a tabela da Wikipédia em espanhol não bate com os resultados da própria página e da RSSSF (a tabela col2011 é igual à da Wikipédia).
-- **2012:** Finalización, quadrangular B: falta na Wikipédia um jogo (Alianza Petrolera x Atlético Bucaramanga); a RSSSF só tem as tabelas. Fase regular do Finalización: a tabela da Wikipédia em espanhol não bate com os resultados da própria página (um resultado).
-- **2013:** Diferenças de 1 ou 2 gols em 5 linhas: a tabela da Wikipédia em espanhol não bate com os resultados da própria página.
-- **2015:** Diferenças de gols em 2 linhas: a tabela da Wikipédia em espanhol não bate com os resultados da própria página.
-- **2016:** A linha do Universitario de Popayán na tabela da Wikipédia não soma (14+7+10 = 31 para 32 jogos; no quadrangular, 0+3+2 = 5 para 6): o erro é da tabela.
-- **2018:** A linha do Barranquilla FC na tabela da Wikipédia dá 9 vitórias e 10 empates com os mesmos gols dos jogos (que dão 8 e 11): o erro é da tabela.
-- **2020:** As linhas do Real San Andrés e do Tigres na tabela da Wikipédia não somam (6+2+8 = 16 e 2+6+10 = 18 para 17 jogos): o erro é da tabela.
-- **2021-I:** A Wikipédia dá o título da 2021-I ao Atlético Huila, que ganhou a final extra contra o Deportes Quindío (campeão do torneio); a lista da RSSSF e o escopo dão o título ao Quindío, e a final extra entra como "Desempate do título (final extra)".
-- **2025-I:** D-48 (04/12/2026): 2025 em duas edições, como 2021. A RSSSF (col2champ) dá um título só, do Jaguares, com o Cúcuta Deportivo de vice; a Dimayor e a Wikipédia dão dois campeões: Jaguares no Apertura (0-0 e 3-0 contra o Patriotas Boyacá) e Cúcuta no Finalización (contra o Real Cundinamarca). A grande final não foi jogada.
-- **2025-II:** D-48 (04/12/2026): o Finalización de 2025 é edição à parte; campeão Cúcuta Deportivo (final contra o Real Cundinamarca, 3-2 nos pênaltis).
+- **2000:** A página da RSSSF (col00) foi feita antes do fim do torneio: só a 1ª rodada do grupo A da semifinal (2 jogos) e a nota "Chicó FC (Bogotá) were champions of 3rd level 2000". Pela D-205 B (23/12/2026) o campeão é o El Cerrito (Wikipédia em espanhol; subiu à Primera B 2001), sem vice e sem classificação; os 2 jogos ficam na lista.
+- **2003:** Classificação pela tabela do torneio final da RSSSF (col03), que não tem gols: só jogos, vitórias, empates, derrotas e pontos (COL3-007).
+- **2007:** Classificação: os 4 do quadrangular final pela tabela final dele e os 4 eliminados do grupo A pela tabela final do grupo (tabelas sem gols da RSSSF, col07; COL3-006). O grupo B só tem uma tabela parcial (28/08): Sampdoria Puerto Boyacá, La Equidad e Millonarios ficam de fora. Dos 6 jogos do quadrangular final, a página só tem os placares da 3ª rodada.
 
 ### Identidade dos clubes
 
@@ -222,8 +205,8 @@ Nome único no mundo (plano de coleta): cidade antes; sem cidade, "(Colômbia)";
 
 ## 8. O que não deu para coletar
 
-- **Edições sem jogos (21):** todas menos 2000 (2 jogos e a tabela do começo de um grupo semifinal) e 2007 (2 dos 6 jogos do grupo final, com as tabelas); 2003 tem só a tabela do torneio final.
-- **Edições sem jogos** (21): 1991, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2001, 2003, 2004, 2006, 2008, 2009, 2010, 2021, 2022, 2023, 2024, 2025, 2026.
+- **Edições sem jogos (23):** todas menos 2000 (2 jogos e a tabela do começo de um grupo semifinal) e 2007 (2 dos 6 jogos do grupo final, com as tabelas); 2003 tem só a tabela do torneio final. A classificação de 2003 e a de 2007 vêm das tabelas finais da RSSSF, que não têm gols (COL3-006 e COL3-007).
+- **Edições sem jogos** (23): 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2001, 2002, 2003, 2004, 2006, 2008, 2009, 2010, 2021, 2022, 2023, 2024, 2025, 2026.
 - **Décadas com menos da metade dos gols com autor:** 2000s.
 - **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 2000s.
 - Árbitro e estatísticas de jogo: nenhuma fonte em lote.
@@ -262,7 +245,7 @@ Código em `coleta/col-3/`:
 | `clubes_col3.py` | Clubes do 3º nível colombiano (col-3): os da col-2 (coleta/col-2/clubes_col2.py, que já inclui a col-copa e a col-1) mais |
 | `conferir.py` | Conferência de cada edição da col-2: nomes reconhecidos e soma dos jogos x tabelas publicadas pela RSSSF. |
 | `edicoes.py` | Edições do 3º nível colombiano (col-3, Categoría Primera C; escopo A, ok do Guilherme em 16/12/2026): |
-| `explicacoes.py` | Correções e explicações da coleta da 2ª divisão colombiana (col-2), edição a edição (entram no relatório). |
+| `explicacoes.py` | Correções e explicações da coleta do 3º nível colombiano (col-3, Categoría Primera C), edição a edição (entram no |
 | `importar.py` | Junta as fontes do 3º nível colombiano (Primera C) e grava o pacote em data/coleta/col-3/pacote/ e o relatório em |
 | `ler_rsssf.py` | Lê os jogos de cada edição da col-2: trechos da seção "Second Level" das páginas anuais da RSSSF (data/coleta/col-1/rsssf/, |
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |

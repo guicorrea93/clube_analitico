@@ -105,6 +105,14 @@ _POR = {e.temporada: e for e in EDICOES}
 _VAGA = [(r"^Playoff Tercera A", "Desempate da vaga"), (r"^Final$", "Desempate da vaga"), (r"^Regular Phase$", ""),
          (r"^(North|South) Group$", ""), (r"^Promotion/Relegation Playoff 3rd/4th", "Desempate do rebaixamento")]
 _POR["2009"].fases = [x for x in _VAGA if "North" not in x[0]]   # 2009: "North/South Group" também nos grupos do rebaixamento
-_POR["2010"].fases = _VAGA
+# CHI3-017 (25/12/2026): o "Promotion/Relegation Playoff" do fim de 2010 é o Deportes Quilicura (Tercera A) contra o
+# Deportes Rengo (Tercera B; "both clubs remain at former level"): não é a promoção contra a 1ª divisão
+_POR["2010"].fases = [(r"^Promotion/Relegation Playoff$", "Desempate do acesso e rebaixamento (contra a Tercera B)")] + _VAGA
 # 2008: o "Repechaje Phase" (os não classificados à liguilla do título jogam para não cair à Tercera B)
 _POR["2008"].fases = [(r"(?i)repechaje", "Grupo do rebaixamento")]
+# CHI3-014 (25/12/2026): em 2001 só o Ferroviarios de Victoria joga (grupo Sul; "Ferroviarios (V)" e "Ferroviarios")
+_POR["2001"].nomes = {"Ferroviarios": "Ferroviarios de Victoria"}
+# CHI3-008: o título de 2024
+_POR["2024"].obs = ("o Deportes Melipilla ganhou o desempate do título (0-0, 4-2 nos pênaltis, 31/10/2024), mas foi desafiliado "
+                    "em 23/01/2025 pelo Tribunal da ANFP (perdeu o título e 3 pontos): campeão Deportes Concepción "
+                    "(Wikipédia em espanhol)")

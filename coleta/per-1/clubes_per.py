@@ -75,7 +75,7 @@ CLUBES: dict[str, tuple[str, str]] = {
     "Deportivo COOPTRIP": ("Pucallpa", "Ucayali"), "Alianza Naval": ("Mollendo", "Arequipa"),
     "Alipio Ponce": ("Mazamari", "Junín"), "Deportivo Tintaya": ("Yauri", "Cusco"), "Juvenil Los Ángeles": ("Moquegua", "Moquegua"),
     "FBC Aurora": ("Arequipa", "Arequipa"), "Hijos de Yurimaguas": ("Yurimaguas", "Loreto"),
-    "Deportivo Yurimaguas": ("Yurimaguas", "Loreto"), "Unión Tarapoto": ("Tarapoto", "San Martín"),
+    "Unión Tarapoto": ("Tarapoto", "San Martín"),
     "Alianza Huánuco": ("Huánuco", "Huánuco"), "Mariscal Nieto": ("Ilo", "Moquegua"), "15 de Setiembre": ("Trujillo", "La Libertad"),
     "Estudiantes de Medicina": ("Ica", "Ica"), "Coopsol Trujillo": ("Trujillo", "La Libertad"),
     "Octavio Espinosa": ("Ica", "Ica"), "Unión Tumán": ("Tumán", "Lambayeque"),
@@ -237,7 +237,10 @@ REGRAS: list[tuple[str, str, int, int]] = [
     (r"dep(ortivo)? los angeles", "Deportivo Los Ángeles", 1980, 2100),
     (r"fbc aurora", "FBC Aurora", 1980, 2100),
     (r"hijos de yurimaguas", "Hijos de Yurimaguas", 1980, 2100),
-    (r"dep(ortivo)? yurimaguas", "Deportivo Yurimaguas", 1980, 2100),
+    # D-207 A (decisão do Guilherme, 23/12/2026; PER2-011): o "Deportivo Yurimaguas" (1ª de 1992, 2ª de 1993 a 1997 e de
+    # 2001) é o Hijos de Yurimaguas (as fichas da Wikipédia em espanhol de 1993-1997 ligam a [[Club Hijos de Yurimaguas]];
+    # a RSSSF peru01 usa os dois nomes para o mesmo clube): um clube só (D-29 a 3)
+    (r"dep(ortivo)? yurimaguas", "Hijos de Yurimaguas", 1980, 2100),
     (r"union tarapoto", "Unión Tarapoto", 1980, 2100),
     (r"alianza huanuco", "Alianza Huánuco", 1980, 2100),
     (r"mariscal nieto", "Mariscal Nieto", 1980, 2100),

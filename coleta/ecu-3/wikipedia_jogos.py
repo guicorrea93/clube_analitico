@@ -63,12 +63,20 @@ _TORNEIOS = ("Apertura", "Finalización", "Primera etapa", "Segunda etapa")
 NACIONAL = r"^(etapa nacional|fase nacional|fases finales)$"
 
 # Identidade pelo artigo linkado (item 5 do parecer de 23/12/2026; ECU3-003 e ECU3-004): o nome curto da página junta
-# clubes diferentes; o artigo diz qual é. Só os clubes que já estão no cadastro (clubes_ecu3.py) com um nome que o clube()
-# resolve no ano; os outros homônimos (Patria de Los Ríos, Brasilia de Cotopaxi, Politécnico de Manabí de 2023-2026, Deportivo
-# Santo Domingo de 2026) esperam a parte de identidade (cadastro ou regra nova no clubes_ecu3.py).
+# clubes diferentes; o artigo diz qual é. O nome de destino é um que o clube() do clubes_ecu3.py resolve para ele mesmo no ano
+# (parte de identidade de 24/12/2026: cadastros e regras novas no clubes_ecu3.py).
 PELO_LINK = {
     "América Sporting Club": "América de Ambato",     # 2017 e 2018: "América" com a bandeira de Tungurahua (não o de Quito)
     "Rocafuerte Sporting Club": "Rocafuerte SC",      # 2013 e 2018: o de Esmeraldas (o Rocafuerte FC é o de Guayaquil)
+    # ECU3-002: dois Patria em 2025 e 2026: o Club Sport Patria (Guayaquil, campeão de 2026) e o de Los Ríos (grupo C de 2026)
+    "Club Social, Cultural y Deportivo Patria": "Patria (Los Ríos)",
+    "Club Deportivo Brasilia": "Brasilia (Cotopaxi)",                   # ECU3-006: 2014, bandeira de Cotopaxi
+    "Club Deportivo Politécnico de Manabí": "Politécnico de Manabí",    # ECU3-005: 2023, 2025, 2026 (não o de Quito)
+    "Club Deportivo Santo Domingo": "Deportivo Santo Domingo",          # ECU3-007: 2026 (não a Sociedad Deportivo)
+    "La Cantera Fútbol Club": "La Cantera (Imbabura)",                  # 2024, bandeira de Imbabura
+    "La Cantera de Pastaza": "La Cantera",                              # 2023-2025 (o "La Cantera" da Copa Ecuador)
+    # ECU3-023: o "Primero de Mayo" de 2013 e 2018 é o de Bolívar (bandeira); o de 2020-2025 é o de Yantzaza
+    "Club Social, Cultural y Deportivo Primero de Mayo": "Primero de Mayo (Bolívar)",
 }
 
 _L = _wjs.Leitor("ecu-3", PASTA, FASES, _TORNEIOS, modo="col2", fora=_FORA, limpa_rsplit=False, limpa_auf=True, limpa_link='ecu3',

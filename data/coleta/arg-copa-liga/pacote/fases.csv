@@ -1,10 +1,4 @@
 temporada,ordem,fase,tipo,num_grupos,formato_serie,criterio
-2019,1,Primeira fase,mata_mata,,ida_volta,
-2019,2,Oitavas de final,mata_mata,,ida_volta,
-2019,3,Quartas de final,mata_mata,,ida_volta,
-2019,4,Semifinal,mata_mata,,ida_volta,
-2019,5,Final,mata_mata,,jogo_unico,
-2020 Superliga,1,Primeira fase,grupos,2,pontos_corridos,
 2020,1,Primeira fase,grupos,6,pontos_corridos,
 2020,2,Fase de complementação,grupos,2,pontos_corridos,
 2020,3,Final de complementação,mata_mata,,jogo_unico,

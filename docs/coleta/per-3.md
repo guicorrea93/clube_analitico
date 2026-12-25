@@ -26,13 +26,13 @@ Gerado por `python coleta/per-3/importar.py`. Pacote em `data/coleta/per-3/pacot
 | 2015 | 24 | 46 (46) | 150 | 0 | 0 / 0 | Defensor La Bocana | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2016 | 24 | 46 (46) | 160 | 0 | 1 / 0 | Sport Rosario | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2017 | 24 | 46 (46) | 149 | 0 | 2 / 0 | Binacional | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2018 | 24 | 46 (46) | 155 | 0 | 1 / 0 | Molinos El Pirata | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2019 | 32 | 62 (62) | 205 | 0 | 1 / 0 | Carlos Stein | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2018 | 24 | 46 (46) | 155 | 0 | 1 / 0 | Pirata FC | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2019 | 32 | 62 (62) | 206 | 0 | 1 / 0 | Carlos Stein | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2021 | 21 | 47 (47) | 139 | 0 | 1 / 0 | ADT | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2022 | 32 | 62 (62) | 197 | 0 | 1 / 0 | Deportivo Garcilaso | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2023 | 32 | 55 (55) | 189 | 0 | 0 / 0 | ADA Jaén | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2024 | 32 | 55 (55) | 148 | 0 | 0 / 0 | Bentín Tacna Heroica | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2025 | 37 | 356 (356) | 983 | 0 | 7 / 1 | Sport Huancayo (reservas) | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2025 | 37 | 370 (370) | 1025 | 0 | 8 / 0 | Sport Huancayo (reservas) | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2026 | 37 | 368 (368) | 1168 | 0 | 8 / 1 | Alianza Lima (reservas) | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 
 ## Conferência e correções, edição a edição
@@ -61,6 +61,9 @@ Gerado por `python coleta/per-3/importar.py`. Pacote em `data/coleta/per-3/pacot
 
 - Copa Perú: só o mata-mata da Etapa Nacional (opção B); a Etapa Regional e as etapas distrital, provincial e departamental ficam de fora; das oitavas à final.
 - ida e volta numa linha só na RSSSF ("Nov 04/12  A - B  1-0 / 0-1"): os dois placares do lado do primeiro clube; a volta na casa do segundo (mando presumido), na segunda data; os pênaltis vão na volta
+- corrigido — Unión Comercio x Deportivo Hospital (2010-12-08): PER3-005: a RSSSF (peru2010) dá "First Legs [Dec 5]" nas semifinais e "Final, First Leg [Dec 12]", o mesmo dia das voltas das semifinais; a Wikipédia em espanhol ("Copa Perú 2010", {{Partidos}} com estádio e árbitro) dá as idas das semifinais em 08/12/2010 e a ida da final em 15/12/2010 (volta em 19/12)
+- corrigido — Alianza Unicachi x ADT (2010-12-08): PER3-005: a RSSSF (peru2010) dá "First Legs [Dec 5]" nas semifinais e "Final, First Leg [Dec 12]", o mesmo dia das voltas das semifinais; a Wikipédia em espanhol ("Copa Perú 2010", {{Partidos}} com estádio e árbitro) dá as idas das semifinais em 08/12/2010 e a ida da final em 15/12/2010 (volta em 19/12)
+- corrigido — Unión Comercio x Alianza Unicachi (2010-12-15): PER3-005: a RSSSF (peru2010) dá "First Legs [Dec 5]" nas semifinais e "Final, First Leg [Dec 12]", o mesmo dia das voltas das semifinais; a Wikipédia em espanhol ("Copa Perú 2010", {{Partidos}} com estádio e árbitro) dá as idas das semifinais em 08/12/2010 e a ida da final em 15/12/2010 (volta em 19/12)
 - abandonado/suspenso, sem valer — Sport Victoria ADT (2010-11-28): abandoned at 0-0,
 
 ### 2011
@@ -109,12 +112,13 @@ Gerado por `python coleta/per-3/importar.py`. Pacote em `data/coleta/per-3/pacot
 - Copa Perú: só o mata-mata da Etapa Nacional (opção B); a primeira fase nacional (a tabela de 50 clubes, sem os jogos na página) e as etapas distrital, provincial e departamental ficam de fora; dos dezesseis avos às quartas e a fase final (quadrangular). A liguilla da promoção (contra clubes da Liga 2) fica de fora.
 - ida e volta numa linha só na RSSSF ("Nov 04/12  A - B  1-0 / 0-1"): os dois placares do lado do primeiro clube; a volta na casa do segundo (mando presumido), na segunda data; os pênaltis vão na volta
 - decidido fora de campo — Deportivo Llacuabamba 2-2 Carlos Stein (2019-12-01): awarded 0-3, Res.100-CJ-FPF-2019
+- decidido fora de campo — Carlos Stein 2-0 Miguel Grau (Abancay) (2019-11-03): ida e volta numa linha só; mando da volta presumido; volta dada 3-0 pela federação (nota da página)
 
 ### 2021
 
 - Copa Perú da pandemia, com formato próprio: entram as fases nacionais (segunda e terceira fases, em jogo único; a liguilla de 8 em Lima; os play-offs: preliminar, semifinal e final). A primeira fase (regional, ida e volta) fica de fora (opção B).
 - ADT x Unión Juventud (segunda fase): 0-0 e 5-6 nos pênaltis no campo; dado 3-0 ao ADT ("[Awd 3-0]" da página).
-- decidido fora de campo — ADT 0-0 Unión Juventud (Peru) (2021-10-10): 5-6p [Awd 3-0][Daniel Hernani Tovar Stadium, Comas]; awarded 3-0
+- decidido fora de campo — ADT 0-0 Unión Juventud (Peru) (2021-10-10): 5-6p [Awd 3-0][Daniel Hernani Tovar Stadium, Comas]; awarded 3-0; pênaltis em campo 5-6
 
 ### 2022
 
@@ -125,7 +129,7 @@ Gerado por `python coleta/per-3/importar.py`. Pacote em `data/coleta/per-3/pacot
 
 - Copa Perú: só o mata-mata da Etapa Nacional (opção B); a primeira fase nacional (a tabela de 50 clubes, sem os jogos na página) e as etapas distrital, provincial e departamental ficam de fora; dos dezesseis avos à final, da Wikipédia em espanhol (a RSSSF não tem um jogo dos dezesseis avos).
 - decidido fora de campo — Juan Pablo II 1-1 Deportivo Huracán (Peru) (2023-10-15): o tribunal deu 3-0 (nota da Wikipédia)
-- decidido fora de campo — Miguel Grau (Abancay) 2-0 UCV Moquegua (2023-11-05): o tribunal deu 0-3 (nota da Wikipédia)
+- decidido fora de campo — Miguel Grau (Abancay) 2-0 Deportivo Moquegua (2023-11-05): o tribunal deu 0-3 (nota da Wikipédia)
 
 ### 2024
 
@@ -137,17 +141,8 @@ Gerado por `python coleta/per-3/importar.py`. Pacote em `data/coleta/per-3/pacot
 
 ### 2025
 
-- Liga 3 inteira. O Rauker FC desistiu: a tabela publicada lhe dá 16 derrotas por 0-3, mas a página só lista 2 desses jogos; daí as diferenças da tabela do grupo C (os clubes que "perdem" 2 jogos são os que tinham o Rauker pela frente).
+- Liga 3 inteira. O Rauker FC desistiu: a tabela publicada lhe dá 16 derrotas por 0-3, mas a página só lista 2 desses jogos; os outros 14 entram como W.O. 3-0 para cada adversário, sem data e com o mando presumido (um jogo em casa de cada clube), pela nota da tabela do grupo C (PER3-006, parecer de 23/12/2026).
 - O desempate pela vaga na Liga 2 ("Requalification": o vice Estudiantil CNI contra o ANBA Perú, da Copa Perú) é a fase "Desempate do acesso": não conta na tabela, e o ANBA Perú fica fora da classificação.
-- tabela publicada x jogos — peru2025:1646: Deportivo Ucrania tabela [16, 9, 4, 3, 29, 13] jogos [14, 7, 4, 3, 23, 13] — a diferença vem de Ecosem Pasco x Deportivo Ucrania (2025-07-19), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — peru2025:1646: Ucayali FC tabela [16, 9, 4, 3, 27, 11] jogos [14, 7, 4, 3, 21, 11] — a diferença vem de Ucayali FC x UD Ascensión (2025-07-30), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — peru2025:1646: Nuevo San Cristóbal tabela [16, 10, 1, 5, 30, 18] jogos [15, 9, 1, 5, 27, 18] — a diferença vem de Nuevo San Cristóbal x Rauker FC (2025-05-04), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — peru2025:1646: Sport Huancayo (reservas) tabela [16, 9, 3, 4, 28, 17] jogos [14, 7, 3, 4, 22, 17] — faltam 2 jogo(s) do clube na página
-- tabela publicada x jogos — peru2025:1646: ADT (reservas) tabela [16, 8, 5, 3, 26, 12] jogos [14, 6, 5, 3, 20, 12] — faltam 2 jogo(s) do clube na página
-- tabela publicada x jogos — peru2025:1646: UD Ascensión tabela [16, 7, 4, 5, 21, 19] jogos [15, 6, 4, 5, 18, 19] — a diferença vem de Ecosem Pasco x UD Ascensión (2025-04-29), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — peru2025:1646: Ecosem Pasco tabela [16, 5, 2, 9, 18, 27] jogos [14, 3, 2, 9, 12, 27] — a diferença vem de Ecosem Pasco x UD Ascensión (2025-04-29), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — peru2025:1646: Deportivo Municipal Pangoa tabela [16, 2, 3, 11, 18, 32] jogos [14, 0, 3, 11, 12, 32] — faltam 2 jogo(s) do clube na página
-- tabela publicada x jogos — peru2025:1646: Rauker FC tabela [16, 0, 0, 16, 0, 48] jogos [2, 0, 0, 2, 0, 6] — a diferença vem de Nuevo San Cristóbal x Rauker FC (2025-05-04), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - rebaixados: RSSSF x Wikipédia: Deportivo Municipal só na Wikipédia (ficha da Wikipédia (es_2025)); marcado (não joga a edição seguinte)
 - rebaixado nas fontes (nota da tabela publicada ("Relegated")), mas joga a edição seguinte desta liga: Juventud Santo Domingo, não marcado
 - rebaixados: Deportivo Municipal, Diablos Rojos, Rauker FC, Sport Bolognesi (fontes: Wikipédia; Wikipédia e RSSSF)

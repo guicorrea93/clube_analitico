@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 ## 1. O que temos
 
 - **Edições:** 48, de 1981 a 2026; 12 sem jogos.
-- **Jogos:** 7561 (7552 com placar); **gols:** 23506; **gols com autor:** 6 (0%); **cartões:** 0.
-- **Clubes:** 170; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
-- **Classificação final:** 48 edições; **tabelas publicadas guardadas para conferência:** 1325 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 2c8553c87.
+- **Jogos:** 7562 (7553 com placar); **gols:** 23510; **gols com autor:** 6 (0%); **cartões:** 0.
+- **Clubes:** 172; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
+- **Classificação final:** 48 edições; **tabelas publicadas guardadas para conferência:** 1529 linhas.
+- **No banco:** ainda não; **último commit do pacote:** 8c115538f.
 - **Observação da competição:** 3º nível chileno de cada época, de 1981 a 2026: a Tercera División (1981-2011; Tercera A de 2009 em diante) e a Segunda División Profesional (2012 em diante; Liga de Segunda em 2026). Uma edição por título (lista da RSSSF até 2011; historial da Wikipédia em espanhol de 2012 em diante); 1985 com Apertura e Clausura e os torneios de Transición de 2013 e 2017 à parte. Times B dos clubes da 1ª entram como clube à parte ("<clube> (reservas)"). Jogos de 1981-1982, 1997 e 1999-2026 (1983-1996 quase só as tabelas; 2012 e 2026 só as tabelas e a promoção).
 
 ## 2. Edições, fontes e regras
@@ -42,9 +42,9 @@ Fontes dos jogos por edição:
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 28.
-- **Edições com alguma tabela divergente** (11; motivo no relatório, na edição): 1981, 1999, 2001, 2003, 2006, 2007, 2008, 2021, 2022, 2024, 2025.
-- **Edições sem tabela para conferir** (9): 1984, 1985 Apertura, 1985 Clausura, 1998, 2015/16, 2016/17, 2017 Transición, 2020, 2026.
+- **Edições em que todas as tabelas fecham com os jogos:** 34.
+- **Edições com alguma tabela divergente** (9; motivo no relatório, na edição): 1981, 1999, 2001, 2003, 2006, 2007, 2008, 2024, 2025.
+- **Edições sem tabela para conferir** (5): 1998, 2015/16, 2016/17, 2017 Transición, 2020.
 - **Edições com menos jogos que o esperado:** nenhuma.
 - **Edições com mais jogos que o esperado** (desempates e jogos fora da tabela publicada): nenhuma.
 
@@ -58,7 +58,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1990s | 10 | 419 | 99% | 0% | 96% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 10 | 4180 | 97% | 0% | 96% | 1% | 0% | 0% | 0% | 0.0 |
 | 2010s | 11 | 1453 | 100% | 0% | 99% | 0% | 0% | 0% | 0% | 0.0 |
-| 2020s | 7 | 918 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 2020s | 7 | 919 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na América do Sul: nenhuma fonte em lote tem.
 
@@ -68,12 +68,14 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 - 1981 a 1982: 24 clubes
 - 1983: 18 clubes
-- 1984: 4 clubes
-- 1985 Apertura: 2 clubes
-- 1985 Clausura a 1986: 4 clubes
+- 1984: 22 clubes
+- 1985 Apertura: 23 clubes
+- 1985 Clausura: 20 clubes
+- 1986: 22 clubes
 - 1987: 20 clubes
 - 1988: 24 clubes
-- 1989 a 1990: 27 clubes
+- 1989: 28 clubes
+- 1990: 27 clubes
 - 1991: 28 clubes
 - 1992 a 1993: 31 clubes
 - 1994: 30 clubes
@@ -82,7 +84,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1997: 4 clubes
 - 1998: 2 clubes
 - 1999: 29 clubes
-- 2000: 31 clubes
+- 2000: 32 clubes
 - 2001: 27 clubes
 - 2002: 24 clubes
 - 2003: 27 clubes
@@ -103,7 +105,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2020 a 2022: 12 clubes
 - 2023 a 2024: 14 clubes
 - 2025: 13 clubes
-- 2026: 2 clubes
+- 2026: 14 clubes
 
 **Pontos por vitória:**
 
@@ -129,12 +131,15 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1981: pontos corridos + desempate
 - 1982: pontos corridos
 - 1983: mata-mata
-- 1984 a 1985 Clausura: pontos corridos
-- 1986: 2 grupos
+- 1984: mata-mata + desempate
+- 1985 Apertura: desempate
+- 1985 Clausura: mata-mata + desempate
+- 1986: pontos corridos
 - 1987 a 1996: mata-mata
 - 1997: pontos corridos
 - 1998: mata-mata
-- 1999 a 2000: pontos corridos
+- 1999: pontos corridos
+- 2000: 3 grupos
 - 2001: 2 grupos + mata-mata
 - 2002: 2 grupos + pontos corridos + desempate
 - 2003: pontos corridos + mata-mata + pontos corridos
@@ -148,12 +153,17 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2012: mata-mata
 - 2013 Transición a 2016/17: pontos corridos
 - 2017 Transición: pontos corridos + desempate
-- 2018 a 2026: pontos corridos
+- 2018 a 2023: pontos corridos
+- 2024: pontos corridos + desempate
+- 2025: pontos corridos
+- 2026: desempate
 
 **Fases e grupos de cada edição com mais de uma fase:**
 
 - 1981: Primeira fase (liga); Segunda fase (liga); Desempate do título (mata_mata, jogo_unico)
 - 1982: Primeira fase (liga); Segunda fase (liga)
+- 1984: Final (mata_mata, jogo_unico); Desempate do rebaixamento (mata_mata, ida_volta)
+- 1985 Clausura: Final (mata_mata, ida_volta); Desempate do rebaixamento (mata_mata, jogo_unico)
 - 1997: Primeira fase (liga); Fase final (liga)
 - 1999: Primeira fase (liga); Segunda fase (liga)
 - 2001: Primeira fase (grupos, 2 grupos); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
@@ -165,13 +175,15 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2007: Primeira fase (grupos, 2 grupos); Terceira fase (grupos, 2 grupos); Segunda fase (grupos, 2 grupos); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 2008: Primeira fase (grupos, 4 grupos); Grupo do rebaixamento (grupos, 2 grupos); Segunda fase (liga); Fase final (liga)
 - 2009: Primeira fase (grupos, 2 grupos); Grupo do rebaixamento (liga); Fase final (liga); Desempate da vaga (mata_mata, jogo_unico); Desempate do rebaixamento (mata_mata, ida_volta)
-- 2010: Primeira fase (grupos, 2 grupos); Grupo do rebaixamento (liga); Fase final (liga); Desempate da vaga (mata_mata, ida_volta); Desempate do rebaixamento (mata_mata, ida_volta); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta)
+- 2010: Primeira fase (grupos, 2 grupos); Grupo do rebaixamento (liga); Fase final (liga); Desempate da vaga (mata_mata, ida_volta); Desempate do rebaixamento (mata_mata, ida_volta); Desempate do acesso e rebaixamento (contra a Tercera B) (mata_mata, ida_volta)
+- 2015/16: Primeira fase (liga); Grupo do rebaixamento (liga); Fase final (liga)
 - 2017 Transición: Primeira fase (liga); Desempate do acesso (mata_mata, ida_volta)
+- 2024: Primeira fase (liga); Desempate do título (mata_mata, jogo_unico)
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
-- calculada: 41 edições
-- RSSSF: 7 edições
+- calculada: 42 edições
+- RSSSF: 6 edições
 
 **Observações das edições:**
 
@@ -185,6 +197,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1991: sem os jogos nas fontes (a Wikipédia em espanhol só tem as tabelas)
 - 1992: sem os jogos nas fontes (a Wikipédia em espanhol só tem as tabelas)
 - 1993: sem os jogos nas fontes (a Wikipédia em espanhol só tem as tabelas)
+- 2024: o Deportes Melipilla ganhou o desempate do título (0-0, 4-2 nos pênaltis, 31/10/2024), mas foi desafiliado em 23/01/2025 pelo Tribunal da ANFP (perdeu o título e 3 pontos): campeão Deportes Concepción (Wikipédia em espanhol)
 - 2026: a temporada terminou (campeão Trasandino, vice Colchagua; historial e ficha da Wikipédia em espanhol)
 
 ## 6. Campeões, rebaixados e ajustes de pontos
@@ -199,6 +212,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Santiago Morning: 2
 - Colchagua: 2
 - Unión La Calera: 2
+- Deportes Santa Cruz: 2
 - Magallanes: 2
 - Naval de Talcahuano: 2
 - Deportes Barnechea: 2
@@ -207,7 +221,6 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - General Velásquez: 1
 - Soinca Bata: 1
 - Lozapenco: 1
-- Unión Santa Cruz: 1
 - Deportes Ovalle: 1
 - Deportes Linares: 1
 - Universidad de Concepción: 1
@@ -219,7 +232,6 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Unión Temuco: 1
 - Deportes Valdivia: 1
 - Deportes Vallenar: 1
-- Deportes Santa Cruz: 1
 - Deportes Recoleta: 1
 - Deportes Limache: 1
 - Deportes Concepción: 1
@@ -233,14 +245,14 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1982 | Deportes Laja | Lautaro de Buin |
 | 1983 | Super Lo Miranda | Iván Mayo |
 | 1984 | Santiago Morning | Ñublense |
-| 1985 Apertura | Deportes Laja | Deportivo Peumo |
+| 1985 Apertura | Deportes Laja | Soinca Bata |
 | 1985 Clausura | Ñublense | Soinca Bata |
 | 1986 | General Velásquez | Iván Mayo |
 | 1987 | Colchagua | Juventud Ferro |
 | 1988 | Soinca Bata | Deportes Laja |
-| 1989 | Lozapenco | Unión Santa Cruz |
-| 1990 | Unión La Calera | Unión Santa Cruz |
-| 1991 | Unión Santa Cruz | San Luis de Quillota |
+| 1989 | Lozapenco | Deportes Santa Cruz |
+| 1990 | Unión La Calera | Deportes Santa Cruz |
+| 1991 | Deportes Santa Cruz | San Luis de Quillota |
 | 1992 | Ñublense | Deportes Ovalle |
 | 1993 | Deportes Ovalle | Curicó Unido |
 | 1994 | Deportes Linares | Santiago Morning |
@@ -276,20 +288,14 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2023 | Deportes Limache | Deportes Melipilla |
 | 2024 | Deportes Concepción | Deportes Melipilla |
 | 2025 | Deportes Puerto Montt | Deportes Linares |
-| 2026 | Trasandino | General Velásquez |
+| 2026 | Trasandino | Colchagua |
 
-**Rebaixados marcados na classificação:** 53 em 26 edições (só onde a tabela publicada marca a queda); quem mais caiu: Juventud Puente Alto (3), Deportes Linares (3), Ferroviarios (2), Juventud O'Higgins (2), Pudahuel Barrancas (2).
+**Rebaixados marcados na classificação:** 60 em 28 edições (só onde a tabela publicada marca a queda); quem mais caiu: Ferroviarios (3), Juventud Puente Alto (3), Deportes Linares (3), Juventud O'Higgins (2), Pudahuel Barrancas (2).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
 - 2002: San Luis de Quillota -3
 - 2014/15: Naval de Talcahuano -3
-- 2018: Independiente de Cauquenes -3
-- 2019: Deportes Vallenar -9
-- 2019: San Antonio Unido -3
-- 2019: Fernández Vial -3
-- 2019: Independiente de Cauquenes -3
-- 2019: Lautaro de Buin -3
 - 2020: Lautaro de Buin -6
 - 2020: Deportes Colina -3
 - 2020: Deportes Vallenar -3
@@ -298,16 +304,20 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2023: Real San Joaquín -6
 - 2023: Iberia -10
 - 2023: Deportes Valdivia -9
+- 2024: Deportes Melipilla -3
 - 2024: Fernández Vial -11
 - 2025: Provincial Osorno -3
 - 2025: Deportes Melipilla -54
 - 2025: San Antonio Unido -52
+- 2026: Deportes Linares -3
+- 2026: Santiago City -3
+- 2026: Deportes Rengo -3
 
 ## 7. Correções e decisões (com o motivo)
 
 Registradas em `coleta/chi-3/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 6)
+### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 11)
 
 - **chile2010 · 2220:** «Playoff Tercera A |» → «»: índice da seção (links para as fases), não é título de fase
 - **chile2010 · 2221:** «North Group | South Group |» → «»: índice da seção (links para as fases), não é título de fase
@@ -315,27 +325,39 @@ Registradas em `coleta/chi-3/explicacoes.py`; cada uma também aparece no relat�
 - **chile2011 · 1517:** «North Group | South Group |» → «»: índice da seção (links para as fases), não é título de fase
 - **chile01 · 1677:** «2-1 1-3 2-0 Deportes Copiapó S.A.» → «2-1 Deportes Copiapó S.A.   [1-3, 2-0: os outros dois jogos]»: final de três jogos numa linha só (o leitor não lê); o 2º e o 3º jogos entram em EXTRAS
 - **chile99 · 1984:** «(not played, awarded 0-0 to Temuco)» → «[not played; win awarded to UDE Temuco]»: jogo não disputado com os pontos para o UDE Temuco: a nota vira a forma que o leitor entende
+- **chile00 · 1730:** «Ferroviarios» → «Ferroviarios V»: grupo Sul de 2000: é o Ferroviarios de Victoria
+- **chile00 · 1736:** «Ferroviarios» → «Ferroviarios V»: grupo Sul de 2000: é o Ferroviarios de Victoria
+- **chile00 · 1757:** «Ferroviarios» → «Ferroviarios V»: grupo Sul de 2000: é o Ferroviarios de Victoria
+- **chile00 · 1770:** «Ferroviarios» → «Ferroviarios V»: grupo Sul de 2000: é o Ferroviarios de Victoria
+- **chile00 · 1776:** «Ferroviarios» → «Ferroviarios V»: grupo Sul de 2000: é o Ferroviarios de Victoria
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 1)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 3)
 
+- **2021 · wiki-es_2021:1649:** [gm = 3, gv = 3] o Soccerway (int.soccerway.com, Segunda División 2021) dá 3-3 (a página: 1-1), e com ele as tabelas da própria página fecham: duas fontes contra o placar da página (CHI3-009, revisão de 23/12/2026)
+- **2022 · wiki-es_2022:1043:** [gm = 0, gv = 3] o Soccerway (int.soccerway.com, Segunda División 2022) dá 0-3 (a página: 3-0), e com ele as tabelas da própria página fecham: duas fontes contra o placar da página (CHI3-009, revisão de 23/12/2026)
 - **2014/15 · wiki-es_2014-15:2908:** [descartado] a seção "Partido decisivo" repete o jogo da última rodada (Deportes Puerto Montt 4-0 San Antonio Unido, já na rodada 32)
 
-### Jogos acrescentados à mão (a página traz em texto corrido) (`EXTRAS`, 2)
+### Jogos acrescentados à mão (a página traz em texto corrido) (`EXTRAS`, 3)
 
 - **2001:** Deportes Copiapó 3-1 Lota Schwager (Final, rsssf:chile01:1677:2) 2º jogo da final; RSSSF chile01:1677 ("Lota Schwager 2-1 1-3 2-0 Deportes Copiapó S.A.", final de três jogos numa linha só)
 - **2001:** Lota Schwager 2-0 Deportes Copiapó (Final, rsssf:chile01:1677:3) 3º jogo da final (o mando é o da ordem da linha); RSSSF chile01:1677 ("Lota Schwager 2-1 1-3 2-0 Deportes Copiapó S.A.", final de três jogos numa linha só)
+- **2024:** Deportes Melipilla 0-0 Deportes Concepción (Desempate do título, wikipedia:es_2024:2271) desempate do título; Wikipédia em espanhol (Segunda División Profesional de Chile 2024, seção "Final"; o Soccerway tem o jogo); o Deportes Melipilla ganhou nos pênaltis, mas foi desafiliado em 23/01/2025 pelo Tribunal da ANFP e perdeu o título e 3 pontos: campeão Deportes Concepción
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 29)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 37)
 
 - **1981:** Grand Prix e General Velásquez: a tabela não bate com os jogos da própria página por 1 ou 2 gols ou um resultado (sem nota; sem outra fonte com os jogos).
 - **1983:** Sem os jogos nas fontes: a Wikipédia em espanhol (e a RSSSF de 1994 a 1996) só tem as tabelas.
 - **1987:** Sem os jogos nas fontes: a Wikipédia em espanhol (e a RSSSF de 1994 a 1996) só tem as tabelas.
 - **1988:** Sem os jogos nas fontes: a Wikipédia em espanhol (e a RSSSF de 1994 a 1996) só tem as tabelas.
 - **1989:** Sem os jogos nas fontes: a Wikipédia em espanhol (e a RSSSF de 1994 a 1996) só tem as tabelas.
+- **1989:** Grupo Norte da página: a ordem (orden_equipo) traz o Quintero Unido duas vezes e não traz o Estudiantes de Quilpué; a segunda vez é o Estudiantes (8º, 12 pontos), que caiu (ficha "descendidos").
 - **1990:** Sem os jogos nas fontes: a Wikipédia em espanhol (e a RSSSF de 1994 a 1996) só tem as tabelas.
+- **1990:** As liguillas do descenso estão sob o título "Campeón" da página (os grupos com o mesmo nível do título "Liguillas de descenso"): entram como grupo do rebaixamento.
 - **1991:** Sem os jogos nas fontes: a Wikipédia em espanhol (e a RSSSF de 1994 a 1996) só tem as tabelas.
+- **1991:** As liguillas do descenso estão sob o título "Campeón" da página: entram como grupo do rebaixamento.
 - **1992:** Sem os jogos nas fontes: a Wikipédia em espanhol (e a RSSSF de 1994 a 1996) só tem as tabelas.
 - **1993:** Sem os jogos nas fontes: a Wikipédia em espanhol (e a RSSSF de 1994 a 1996) só tem as tabelas.
+- **1993:** O "Tricolor de Paine" da ficha ("descendidos") é o Tricolor Municipal de Paine.
 - **1994:** Sem os jogos nas fontes: a Wikipédia em espanhol (e a RSSSF de 1994 a 1996) só tem as tabelas.
 - **1995:** Sem os jogos nas fontes: a Wikipédia em espanhol (e a RSSSF de 1994 a 1996) só tem as tabelas.
 - **1996:** Sem os jogos nas fontes: a Wikipédia em espanhol (e a RSSSF de 1994 a 1996) só tem as tabelas.
@@ -343,6 +365,7 @@ Registradas em `coleta/chi-3/explicacoes.py`; cada uma também aparece no relat�
 - **1998:** Só a final (RSSSF): as tabelas da página só dão jogos e pontos.
 - **1999:** A tabela da segunda fase do grupo Sul (RSSSF) é só de duas rodadas; os jogos dela entram inteiros.
 - **2001:** As tabelas da segunda fase (RSSSF) têm jogos que a página não dá (ela traz só parte dos resultados). A final teve três jogos numa linha só ("2-1 1-3 2-0"): o 2º e o 3º entram à mão (EXTRAS).
+- **2001:** CHI3-014: o Ferroviarios do grupo Sul é o de Victoria ("Ferroviarios (V)").
 - **2003:** Iberia e Malleco Unido: a tabela não bate com os jogos da própria página por 1 ou 2 gols ou um resultado (sem nota; sem outra fonte com os jogos).
 - **2006:** Deportes Valdivia: a tabela não bate com os jogos da própria página por 1 ou 2 gols ou um resultado (sem nota; sem outra fonte com os jogos).
 - **2007:** Deportes Santa Cruz e Graneros Unido: a tabela não bate com os jogos da própria página por 1 ou 2 gols ou um resultado (sem nota; sem outra fonte com os jogos).
@@ -351,11 +374,14 @@ Registradas em `coleta/chi-3/explicacoes.py`; cada uma também aparece no relat�
 - **2010:** O "Playoff Tercera A" do começo (Provincial Talagante x Deportes Santa Cruz, da Tercera B, pela vaga) é desempate (fora da campanha).
 - **2012:** A página da Wikipédia em espanhol traz os jogos numa matriz que o leitor não lê (comentários no meio das células): ficam as tabelas da Fase Nacional e dos pentagonais.
 - **2014/15:** Deportes Puerto Montt e San Antonio Unido: a seção "Partido decisivo" repetia o jogo da última rodada (sai).
-- **2021:** Lautaro de Buin e General Velásquez: a tabela não bate com os jogos da própria página por 1 ou 2 gols ou um resultado (sem nota; sem outra fonte com os jogos).
-- **2022:** General Velásquez e Deportes Limache: a tabela não bate com os jogos da própria página por 1 ou 2 gols ou um resultado (sem nota; sem outra fonte com os jogos).
 - **2024:** Deportes Melipilla: a tabela não bate com os jogos da própria página por 1 ou 2 gols ou um resultado (sem nota; sem outra fonte com os jogos).
+- **2024:** CHI3-008: o desempate do título (Deportes Melipilla 0-0 Deportes Concepción, 4-2 nos pênaltis, 31/10/2024) entra à mão (EXTRAS), fora da campanha. O Melipilla foi desafiliado em 23/01/2025 (Tribunal da ANFP): perdeu o título e 3 pontos (o ajuste de -3: os 54 pontos da tabela da página, que dá 16V 6E 4D, sem nota); campeão Deportes Concepción.
 - **2025:** Provincial Osorno, Trasandino e Deportes Rengo: a tabela não bate com os jogos da própria página por 1 ou 2 gols ou um resultado (sem nota; sem outra fonte com os jogos).
-- **2026:** A página da Liga de Segunda 2026 traz as tabelas das zonas e das liguillas e só os jogos da promoção.
+- **2026:** CHI3-003 (25/12/2026): a classificação pelas tabelas da página (zonas Norte e Sur, liguillas do acesso e do descenso, D-02); a "Promoción" entre os 4ºs das zonas (General Velásquez x Trasandino, pela 7ª vaga da liguilla do acesso) é desempate, fora da campanha; vice Colchagua (ficha e historial da es).
+- **1985 Apertura:** D-201 A (Guilherme, 23/12/2026): 1985 com dois títulos, o Apertura (Deportes Laja, que subiu à Segunda de 1986) e o Clausura (Ñublense), como a lista da RSSSF e a Wikipédia em espanhol.
+- **1985 Apertura:** CHI3-004 (25/12/2026): a classificação pelas tabelas da página (grupos Norte e Sur e a liguilla do acesso); vice Soinca Bata (ficha da es); os dois jogos Campos de Batalla x Deportivo Peumo são o desempate do rebaixamento (fora da campanha; o Peumo caiu).
+- **1985 Clausura:** D-201 A: o segundo título de 1985 (Ñublense; vice Soinca Bata).
+- **2000:** CHI3-014: o U.D. Ferroviarios de Victoria (grupo Sul) e o Ferroviarios de Santiago (grupo Norte) são clubes diferentes (RSSSF chile00: "Ferroviarios - Santiago", "U.D. Ferroviarios - Victoria").
 
 ### Identidade dos clubes
 

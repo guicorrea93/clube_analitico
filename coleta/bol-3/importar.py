@@ -41,7 +41,9 @@ PROMOCAO = "Desempate da promoção (contra a 1ª divisão)"
 NIVEL_FASE = {"": 0, "Desempate departamental": 0, "Quadrangular departamental": 0, "Segunda fase": 1, "Terceira fase": 2, "Desempate do 2º lugar": 0, "Desempate do acesso": 0, PROMOCAO: 0,
               "Grupo do rebaixamento": 0, "Desempate do rebaixamento": 0, "Fase preliminar": 2, "Oitavas de final": 2,
               "Quartas de final": 3, "Quadrangulares semifinais": 4, "Liguillas": 4, "Fase final": 5, "Quadrangulares finais": 5,
-              "Hexagonal final": 5, "Semifinal": 5, "Final": 6, "Disputa do 3º lugar": 4}
+              "Hexagonal final": 5, "Semifinal": 5, "Final": 6,
+              # BOL3-001: quem joga o 3º lugar chegou à semifinal (5); a ordem entre os dois sai do jogo (_terceiro)
+              "Disputa do 3º lugar": 5}
 
 
 def nivel_fase(f: str) -> int:
@@ -229,13 +231,31 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
         v = next(r for r in linhas if r["clube"] == vice)
         linhas.remove(v)
         linhas.insert(1, v)
+    _terceiro(p, linhas)
     for k, r in enumerate(linhas, 1):
         r["pos"] = k
     return linhas
 
 
+def _terceiro(p: dict, linhas: list[dict]) -> None:
+    """BOL3-001 (D-02): o vencedor da "Disputa do 3º lugar" em 3º e o perdedor em 4º (2013: Calleja 2-2 Destroyers, 3-2 nos
+    pênaltis; o Calleja subiu à Nacional B 2013/14)."""
+    js = [j for j in p["jogos"] if j["fase"] == "Disputa do 3º lugar"]
+    vp = ordem_final.vencedor(js) if js else None
+    if not vp or len(linhas) < 4:
+        return
+    for k, c in ((2, vp[0]), (3, vp[1])):
+        r = next((r for r in linhas if r["clube"] == c), None)
+        if r and linhas.index(r) >= 2:
+            linhas.remove(r)
+            linhas.insert(k, r)
+
+
 VICES: dict[str, str] = {}
 VICE_DECIDIDO: dict[str, str] = {}
+# BOL3-007: formato e fases das edições só com tabelas (2016: a primeira fase em dois grupos, sem jogos no pacote)
+FORMATO: dict[str, str] = {"2016": "2 grupos"}
+FASES_SEM_JOGOS: dict[str, list[list]] = {"2016": [["2016", 1, "Primeira fase", "grupos", 2, "pontos_corridos", ""]]}
 OBS_CLASSIF: dict[tuple[str, str], str] = {}
 REBAIXADOS: dict[str, set[str]] = {}
 REBAIXADOS_FORA: dict[str, set[str]] = {}   # rebaixados_sul: nas fontes, mas jogam a edição seguinte
@@ -271,11 +291,15 @@ def gravar(eds: list[dict]) -> None:
         "slug": SLUG, "nome": "Terceira Divisão Boliviana", "nome_curto": "Boliviano 3ª div.", "tipo": "liga", "nivel": 3,
         "pais": "BOL", "pais_nome": "Bolívia", "regiao": None, "confederacao": "CONMEBOL", "rotulo_painel": "Boliviano 3ª divisão",
         "menu_painel": "Bolívia · 3ª divisão", "do_painel": "da 3ª divisão boliviana", "o_painel": "a 3ª divisão boliviana",
-        "observacao": "3º nível boliviano: a Copa Bolivia (2012-2016), o torneio nacional dos vices das ligas departamentais "
-                      "na época da Nacional B (2º nível de 2011/12 a 2015/16), em grupos numa sede e mata-mata; os "
-                      "primeiros subiam à Nacional B. Uma edição por título da lista da RSSSF. 2016 só com as tabelas dos "
-                      "grupos; em 2015 e 2016 o 3º lugar e a final foram cancelados. Ficam de fora o Torneo Nacional "
-                      "Interprovincial (2011-2019) e as ligas departamentais (Primera A)."},
+        "observacao": "3º nível boliviano: a Copa Bolivia (2012-2016), na época da Nacional B (2º nível de 2011/12 a "
+                      "2015/16). O 3º nível de fato eram as ligas departamentais (os campeões delas e o do Torneo Nacional "
+                      "Interprovincial iam direto à Nacional B); a Copa Bolivia era o torneio de promoção dos vices "
+                      "departamentais, criado para que os segundos tivessem mais uma chance (Wikipédia em espanhol, Nacional B "
+                      "2013/14 e Copa Bolivia de Ascenso): grupos numa sede e mata-mata, e os primeiros subiam à Nacional B (em "
+                      "2016, à Copa Simón Bolívar 2016/17). O campeão dela não é o campeão do 3º nível. Uma edição por título "
+                      "da lista da RSSSF. 2016 só com as tabelas dos grupos; em 2015 e 2016 o 3º lugar e a final foram "
+                      "cancelados e o campeão foi declarado (D-208 A). Ficam de fora o Torneo Nacional Interprovincial "
+                      "(2011-2019) e as ligas departamentais (Primera A)."},
         ensure_ascii=False, indent=1), encoding="utf-8")
     L = defaultdict(list)
     nomes_fonte: dict[str, dict[str, list[int]]] = defaultdict(lambda: defaultdict(list))
@@ -285,7 +309,8 @@ def gravar(eds: list[dict]) -> None:
         e, p = d["e"], d["p"]
         eid = id_edicao(e)
         fases = d["fases"]
-        ordem_f = sorted(fases, key=lambda f: (f.startswith("Desempate"), nivel_fase(f),
+        # (BOL3-001: o 3º lugar depois da semifinal, antes da final)
+        ordem_f = sorted(fases, key=lambda f: (f.startswith("Desempate"), nivel_fase(f) + (0.5 if f == "Disputa do 3º lugar" else 0),
                                                min((j["j"].linha for j in p["jogos"] if j["fase"] == f and j["j"]), default=0)))
         for k, f in enumerate(ordem_f, 1):
             js = [j for j in p["jogos"] if j["fase"] == f]
@@ -297,6 +322,8 @@ def gravar(eds: list[dict]) -> None:
             serie = ("jogo_unico" if max(pares.values(), default=1) == 1 else "ida_volta") if mata else "pontos_corridos"
             tipo = "mata_mata" if mata else ("grupos" if len(grupos) >= 2 else "liga")
             L["fases"].append([e.temporada, k, nome_fase(f, fases), tipo, len(grupos) if tipo == "grupos" else None, serie, ""])
+        if not ordem_f:
+            L["fases"] += FASES_SEM_JOGOS.get(e.temporada, [])
         n = 0
         gols_ed = autor_ed = 0
         og = {"ligado": {}}   # a ESPN e o ogol não entram
@@ -352,6 +379,8 @@ def gravar(eds: list[dict]) -> None:
                 gm = gv = None
             if x and x.nota:
                 obs.append(x.nota)
+            if j.get("obs"):   # observação da correção à mão (explicacoes.CORRIGE; BOL3-005)
+                obs.append(j["obs"])
             if j["grupo"] == "Interzonal":
                 obs.append("jogo interzonal")
             texto_autores = x.gols_texto if x else ""
@@ -477,7 +506,8 @@ def gravar(eds: list[dict]) -> None:
         n_clubes = max(len(d["clubes"]), len(final))   # 1991/92 a 1993/94: os clubes da tabela
         L["edicoes"].append([e.temporada, e.ano_inicio, e.ano_fim, e.nome_oficial, n_clubes or None, e.pontos_vitoria,
                              ("sem jogos (só a tabela final)" if e.sem_jogos else
-                              formato(ordem_f, L["fases"], e.temporada)), d["campeao"] or "", vice,
+                              # BOL3-007: 2016 só tem as tabelas dos dois grupos
+                              FORMATO.get(e.temporada) or formato(ordem_f, L["fases"], e.temporada)), d["campeao"] or "", vice,
                              "; ".join((["RSSSF"] if e.trechos or e.tabelas else []) + (["Wikipédia (es)"] if e.wiki else []) +
                                        (["ogol"] if og["ligado"] else []) + (["ESPN"] if es["ligado"] else [])), e.obs])
         n_tab = 0 if e.sem_jogos else len(vistas)   # sem jogos: a tabela não tem com o que ser conferida

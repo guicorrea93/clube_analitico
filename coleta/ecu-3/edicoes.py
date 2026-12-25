@@ -73,10 +73,14 @@ def _e(temporada, ini, fim, trechos, nome, **kw):
 # lista da RSSSF, parte do 3º nível ("o" entre dois nomes: a lista não sabe qual foi o vice: fica sem vice)
 _LISTA = {1971: ("América de Ambato", "Guayaquil Sport"), 1972: ("Atlético Riobamba", ""),
           1974: ("Técnico Universitario", "Libertad de Ambato"), 1975: ("Macará", "U.D. Valdez"),
-          1976: ("Everest", "América de Ambato"), 1977: ("Deportivo Quevedo", "Milagro Sporting Club"),
-          1978: ("Liga Deportiva Estudiantil (Guayaquil)", ""), 1979: ("Macará", ""),
-          1980: ("Deportivo del Valle (Portoviejo)", ""), 1981: ("Liga Deportiva Estudiantil (Guayaquil)", ""),
-          1982: ("Milagro Sporting Club", ""),
+          1976: ("Everest", "América de Ambato"),
+          # D-202 B (ECU3-015, ECU3-017, 24/12/2026): 1977 Milagro campeão e América de Ambato vice (Wikipédia es, com El
+          # Comercio e El Telégrafo de 1977; a RSSSF dá o Deportivo Quevedo campeão e o Milagro vice); 1978-1982 com o vice
+          # da es, que é sempre um dos dois nomes que a RSSSF dá ("Macará o Politécnico" etc.)
+          1977: ("Milagro Sporting Club", "América de Ambato"),
+          1978: ("Liga Deportiva Estudiantil (Guayaquil)", "Politécnico"), 1979: ("Macará", "Politécnico"),
+          1980: ("Deportivo del Valle (Portoviejo)", "San Camilo"), 1981: ("Liga Deportiva Estudiantil (Guayaquil)", "Juventud Italiana"),
+          1982: ("Milagro Sporting Club", "Politécnico"),
           1989: ("Centro Juvenil Deportivo", "LDU de Loja"), 1990: ("Green Cross", "Espoli"),
           1991: ("2 De Marzo (Atuntaqui)", "Santos F.C. (El Guabo)"), 1992: ("Audaz Octubrino", "9 de Octubre"),
           1993: ("Olmedo", "Panamá S.c."), 1994: ("Deportivo Quevedo", "Flamengo (Latacunga)"),
@@ -97,6 +101,27 @@ _LISTA = {1971: ("América de Ambato", "Guayaquil Sport"), 1972: ("Atlético Rio
           2022: ("Cuniburo F.C.", "Vargas Torres"), 2023: ("Leones del Norte", "San Antonio F.C."),
           2024: ("22 de Julio F.C.(Esmeraldas)", "Club Atlético Vinotinto"),
           2025: ("Liga de Portoviejo", ""), 2026: ("Patria", "")}
+# notas das decisões D-202 B e D-203 B (24/12/2026), na observação da edição
+_ES = "Wikipédia es (Historial de \"Segunda Categoría de Ecuador\") e en (List of champions)"
+_NOTAS = {
+    1971: "D-203 B: edição com aviso, sem contar título; entre 1968 e 1974 só houve torneios provinciais de ascenso (NB da "
+          "lista da RSSSF; Wikipédia es): o campeão e o vice são os da lista da RSSSF",
+    1977: "D-202 B: campeão e vice pela " + _ES + ", que cita El Comercio e El Telégrafo de 1977; a lista da RSSSF dá o "
+          "Deportivo Quevedo campeão e o Milagro vice. O Deportivo Quevedo também subiu, como campeão provincial de Los Ríos",
+    1975: "D-202 B: vice pela RSSSF; a " + _ES + " dá o Politécnico",
+    1976: "D-202 B: vice pela RSSSF; a " + _ES + " dá a Universidad Técnica de Manabí",
+    2000: "D-202 B: vice pela RSSSF; a " + _ES + " dá o Deportivo Otavalo",
+    2001: "D-202 B: vice pela RSSSF; a " + _ES + " dá a LDU de Loja",
+    1978: "D-202 B: vice pela " + _ES + "; a lista da RSSSF dá \"Macará o Politécnico\"",
+    1979: "D-202 B: vice pela " + _ES + "; a lista da RSSSF dá \"Deportivo del Valle o Politécnico\"",
+    1980: "D-202 B: vice pela " + _ES + "; a lista da RSSSF dá \"Milagro S.C. o San Camilo\"",
+    1981: "D-202 B: vice pela " + _ES + "; a lista da RSSSF dá \"América de Ambato o Juventud Italiana\"",
+    1982: "D-202 B: vice pela " + _ES + "; a lista da RSSSF dá \"Brasil o Politécnico\"",
+    # ECU3-024: o campeão e o vice de 2018 não estão na Serie B de 2019
+    2018: "a Wikipédia es diz que o Alianza Cotopaxi e o Duros del Balón subiram à Serie B de 2019 (El Comercio de "
+          "15/12/2018), mas nenhum dos dois está na Serie B de 2019 (10 clubes, ecu-2): não jogaram a Serie B",
+}
+_NOTAS[1972] = _NOTAS[1974] = _NOTAS[1971]
 # etapa nacional na RSSSF: (página, linha inicial, linha final)
 _TRECHOS = {2002: ("ecua02", 864, 969), 2003: ("ecua03", 1141, 1308), 2004: ("ecua04", 1292, 1467),
             2005: ("ecua05", 1415, 1820), 2006: ("ecua06", 1245, 1648), 2007: ("ecua07", 1235, 1763),
@@ -111,8 +136,10 @@ _ZONAS = {
            ("ecua03", 1196, 1218, "", "Zona 3"), ("ecua03", 1218, 1227, Q, "Zona 3"), ("ecua03", 1227, 1249, "", "Zona 4"),
            ("ecua03", 1249, 1258, Q, "Zona 4"), ("ecua03", 1258, 1308, F, "")],
     2004: [("ecua04", 1297, 1316, "", "Zona 1"), ("ecua04", 1318, 1330, "", "Zona 2A"), ("ecua04", 1330, 1342, "", "Zona 2B"),
-           ("ecua04", 1348, 1360, "", "Zona 3C"), ("ecua04", 1360, 1372, "", "Zona 3D"), ("ecua04", 1378, 1415, "", "Zona 4E"),
-           ("ecua04", 1415, 1427, "", "Zona 4F"), ("ecua04", 1431, 1467, F, "")],
+           ("ecua04", 1342, 1346, Q, "Zona 2"),   # ECU3-022: os playoffs de zona ("lt": vencedor sem placar)
+           ("ecua04", 1348, 1360, "", "Zona 3C"), ("ecua04", 1360, 1372, "", "Zona 3D"), ("ecua04", 1372, 1376, Q, "Zona 3"),
+           ("ecua04", 1378, 1415, "", "Zona 4E"), ("ecua04", 1415, 1427, "", "Zona 4F"), ("ecua04", 1427, 1431, Q, "Zona 4"),
+           ("ecua04", 1431, 1467, F, "")],
     2005: [("ecua05", 1425, 1499, "", "Zona 1"), ("ecua05", 1501, 1539, "", "Zona 2A"), ("ecua05", 1539, 1577, "", "Zona 2B"),
            ("ecua05", 1577, 1586, Q, "Zona 2"), ("ecua05", 1588, 1630, "", "Zona 3C"), ("ecua05", 1630, 1669, "", "Zona 3D"),
            ("ecua05", 1669, 1678, Q, "Zona 3"), ("ecua05", 1680, 1718, "", "Zona 4E"), ("ecua05", 1718, 1757, "", "Zona 4F"),
@@ -139,8 +166,10 @@ for _a, (_c, _v) in _LISTA.items():
     _wk = str(_a) if _a >= 2011 else None
     _so = not _tr and _wk is None
     _obs = "só o campeão e o vice (lista da RSSSF)" if _so else ""
-    if _a in (1972, 1978, 1979, 1980, 1981, 1982):
-        _obs += "; sem vice (a lista não diz, ou dá dois nomes)"
+    if _a == 1972:
+        _obs += "; sem vice (a lista não diz)"
+    if _a in _NOTAS:
+        _obs += "; " + _NOTAS[_a]
     if _a == 2004:
         _obs = "sem os campeonatos provinciais de Guayas e Pichincha que a página traz antes dos Zonales"
     if _a == 2010:

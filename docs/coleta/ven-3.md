@@ -8,11 +8,11 @@ Gerado por `python coleta/ven-3/importar.py`. Pacote em `data/coleta/ven-3/pacot
 
 **Fora do escopo:** a 1ª fase da Tercera de 2019, 2023 e 2024 (ligas estaduais, com dezenas de clubes amadores): entra a fase nacional (a RSSSF dá o mata-mata final).
 
-**Sem classificação final:** 2004/05 e 2012/13 a 2015 (sem campeão único) e 2016 a 2018 (as páginas da Wikipédia trazem só parte dos jogos dos grupos e não têm a tabela da temporada inteira); o campeão e o vice ficam na edição.
+**Sem classificação final:** 2004/05 e 2012/13 a 2015 (sem campeão único). 2016 a 2018 (as páginas da Wikipédia trazem só parte dos jogos dos grupos): classificação pela D-02 com os números das tabelas dos grupos (D-197 A, 24/12/2026).
 
 **Times reservas:** os times B dos clubes da 1ª (Caracas FC B, Deportivo Táchira B...) entram como clube à parte, "<clube> (reservas)", como na ven-2; o nome sem o "B" numa temporada em que o time principal jogava a 1ª ou a 2ª divisão (conferido nos pacotes da ven-1 e da ven-2) também é o time B (2005/06, 2013/14, 2016-2018).
 
-**Fontes:** RSSSF (seção do 3º nível das páginas anuais em `data/coleta/ven-1/rsssf/`): jogos e tabelas de 2004/05 a 2010/11 e as fases finais da Tercera de 2016 a 2024. Wikipédia em espanhol (`data/coleta/ven-3/wikipedia/`): jogos e tabelas da Segunda B de 2009/10 a 2011/12 e da Tercera de 2012/13 a 2018. A ESPN e o ogol não têm o 3º nível venezuelano.
+**Fontes:** RSSSF (seção do 3º nível das páginas anuais em `data/coleta/ven-1/rsssf/`): jogos e tabelas de 2004/05 a 2010/11 (e o Torneo de Ascenso y Permanencia de 2006, fase final de 2005/06) e as fases finais da Tercera de 2016, 2017, 2019, 2023 e 2024 (a página de 2018 repete a final de 2017). Wikipédia em espanhol (`data/coleta/ven-3/wikipedia/`): jogos e tabelas da Segunda B de 2009/10 a 2011/12 e da Tercera de 2012/13 a 2018 (2018 inteira, com a final). A ESPN e o ogol não têm o 3º nível venezuelano.
 
 **Clubes:** a identidade segue a ven-1, a ven-copa e a ven-2 (`coleta/ven-2/clubes_ven2.py`), com as regras da ven-3 antes (`coleta/ven-3/clubes_ven3.py`); cidade e estado pelas listas de clubes da RSSSF e pelas tabelas de participantes da Wikipédia.
 
@@ -26,7 +26,7 @@ Gerado por `python coleta/ven-3/importar.py`. Pacote em `data/coleta/ven-3/pacot
 | 2002/03 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Deportivo Anzoátegui | - |
 | 2003/04 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Hermandad Gallega | - |
 | 2004/05 | 27 | 149 (149) | 478 | 0 | 9 / 1 | None | - |
-| 2005/06 | 36 | 177 (177) | 588 | 0 | 6 / 0 | Zulia FC | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2005/06 | 41 | 239 (239) | 760 | 166 | 7 / 1 | Zulia FC | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2006/07 | 17 | 158 (158) | 493 | 0 | 4 / 0 | Zulia FC | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2007/08 | 12 | 172 (172) | 456 | 0 | 4 / 0 | Yaracuyanos | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2008/09 | 16 | 214 (214) | 662 | 0 | 4 / 0 | Unión Atlético San Antonio | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
@@ -37,12 +37,12 @@ Gerado por `python coleta/ven-3/importar.py`. Pacote em `data/coleta/ven-3/pacot
 | 2013/14 | 56 | 146 (146) | 417 | 0 | 7 / 6 | None | - |
 | 2014/15 | 59 | 353 (353) | 1109 | 0 | 0 / 10 | None | - |
 | 2015 | 42 | 0 (0) | 0 | 0 | 11 / 0 | None | - |
-| 2016 | 41 | 41 (41) | 117 | 0 | 12 / 3 | Yaracuy FC | - |
-| 2017 | 45 | 409 (409) | 1219 | 0 | 3 / 14 | Madeira Club Lara | - |
-| 2018 | 51 | 158 (158) | 459 | 0 | 8 / 10 | Alianza Monay | - |
-| 2019 | 2 | 2 (2) | 7 | 0 | 0 / 0 | Fundación Lara Deportiva | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2016 | 42 | 41 (41) | 117 | 0 | 12 / 3 | Yaracuy FC | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2017 | 45 | 409 (409) | 1219 | 0 | 3 / 14 | Madeira Club Lara | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2018 | 49 | 158 (158) | 460 | 0 | 8 / 10 | Alianza Monay | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2019 | 2 | 2 (2) | 7 | 0 | 0 / 0 | Barquisimeto SC | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2023 | 8 | 13 (13) | 39 | 0 | 0 / 0 | Minet FC | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2024 | 9 | 14 (14) | 37 | 0 | 0 / 0 | Parcell FC | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2024 | 8 | 14 (14) | 37 | 0 | 0 / 0 | Parcell FC | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2026 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Academia Deportiva César Maita | - |
 
 ## Conferência e correções, edição a edição
@@ -70,7 +70,7 @@ Gerado por `python coleta/ven-3/importar.py`. Pacote em `data/coleta/ven-3/pacot
 
 ### 2004/05
 
-- Sem campeão único: a fase final teve cinco grupos (por zona) e os cinco vencedores subiram (RSSSF e Wikipédia). A RSSSF dá a primeira fase (grupos por zona) e a "Final Phase" (a segunda fase); os grupos são numerados por zona ("Group 1", "Group 2") e ficam sem nome no pacote.
+- Sem campeão único: a fase final teve cinco grupos (por zona) e os cinco vencedores subiram (RSSSF e Wikipédia). A RSSSF dá a primeira fase (grupos por zona) e a "Final Phase" (a segunda fase); os grupos são numerados dentro de cada zona ("Central Zone", "Group 1"): no pacote, "Central 1", "Central 2", "Occidental 1", "Occidental 2" e "Oriental" (a Eastern Zone é um grupo só), nas duas fases (VEN3-011; antes os "Group 1" das zonas viravam um grupo só).
 - FA San Cristóbal e Zulia FC: a tabela do Grupo 2 da Zona Ocidental dá 1 gol a mais a um e a menos ao outro do que os jogos da página (sem nota).
 - sem campeão único: sobe o 1º de cada grupo (lista da RSSSF e da Wikipédia em espanhol)
 - tabela publicada x jogos — venez05:1645: FA San Cristóbal tabela [7, 6, 0, 1, 10, 8] jogos [7, 6, 0, 1, 11, 8] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
@@ -81,15 +81,26 @@ Gerado por `python coleta/ven-3/importar.py`. Pacote em `data/coleta/ven-3/pacot
 ### 2005/06
 
 - O "Trujillanos FC" dos Aspirantes é o time B (o Trujillanos jogou a 1ª divisão em 2005/06).
+- D-196 A (VEN3-001, 24/12/2026): o "Torneo de Ascenso y Permanencia" de 2006 (RSSSF venez06, linhas 1295-1511) é a fase final da edição: dois grupos de 6 (Centro Occidental e Centro Oriental), com os vencedores dos grupos do Aspirantes e os 6 piores do Apertura da 2ª divisão, e a final Zulia FC 1-1 e 2-1 Iberoamericano (22 e 30/04/2006), que dá o título da lista. Os clubes da 2ª entram só nessa fase (a ven-2 não tem esses jogos). Classificação pela D-02: campeão e vice, os outros da fase final pela tabela do grupo e depois os da 1ª fase.
+- VEN3-009 e VEN3-010: o "Atl. Zulia" (Lagunillas) e o "Dep. Valera" (Valera; a tabela de 2006/07 o chama "Unión Deportivo Valera") ficam como clubes à parte, "Atlético Zulia (2005)" e "Deportivo Valera": nada liga o primeiro ao Atlético Zulia de Maracaibo (1996-1998) nem o segundo à UD Valera vice da 2ª divisão de 1980.
+- tabela publicada x jogos — venez06:1489: Deportivo Gulima tabela [10, 3, 4, 3, 12, 11] jogos [10, 3, 4, 3, 11, 9] — a outra tabela publicada (venez06) fecha com os jogos: o erro é desta tabela
+- tabela publicada x jogos — venez06:1489: Universidad Central tabela [10, 1, 3, 6, 8, 20] jogos [10, 1, 3, 6, 9, 22] — a outra tabela publicada (venez06) fecha com os jogos: o erro é desta tabela
+- rebaixado nas fontes (nota da tabela publicada ("Relegated")), mas joga a edição seguinte desta liga: Hermandad Gallega, não marcado
+- rebaixado nas fontes (nota da tabela publicada ("Relegated")), mas joga a edição seguinte desta liga: Universidad Central, não marcado
+- rebaixados: Unión Atlético El Vigía (fontes: RSSSF)
 
 ### 2006/07
 
+- VEN3-012 (24/12/2026): o Clausura 2007 é a fase do título (os 3 primeiros de cada grupo do Apertura 2006 com os 6 piores do Apertura da 2ª divisão); na classificação ele vale como fase final de liga: depois de campeão e vice vêm os outros do Clausura, pela tabela dos grupos, e só então os que ficaram no Apertura.
+- VEN3-003: rebaixados pela regra da página ("bottom-3 of each group relegated to Aspirantes", venez07:1396), conferida com a edição seguinte: Club Atlético Táchira e Deportivo Valera. Ficam sem a marca o Deportivo Táchira (reservas), o Orinoco FC e a Hermandad Gallega (jogam a Segunda B de 2007/08) e o Deportivo Gulima (jogou o Clausura no lugar do Galicia).
+- VEN3-015 (D-75): sem artilheiro: a ficha da Wikipédia dá Ricardo Ettari com 16 gols e a RSSSF 10 no Apertura e 15 no Clausura; as duas fontes não se conferem.
 - não jogado — Club Atlético Táchira Hermandad Gallega (2006-10-15)
 - não jogado — Atlético PDVSA Gas Universidad Central (2006-11-05)
 - decidido fora de campo — Policía de Lara Club Atlético Táchira (2006-11-11): awarded 3-0, C.A. Táchira dns
 
 ### 2007/08
 
+- VEN3-003 (24/12/2026): rebaixados pela regra da página ("5th and 6th of each group relegate to Fourth Level", venez08:2201, pela tabela do Clausura), conferida com a edição seguinte: Unión Liga Municipal e Universitario de Monagas (desistiu no Clausura). A UA Falcón e a UCV Aragua (5ºs) jogaram a Segunda B de 2008/09 e ficam sem a marca.
 - decidido fora de campo — Universitario de Monagas Orinoco FC (s/d): awarded 0-3, Universitario dns
 - decidido fora de campo — Carabobo FC (reservas) Universitario de Monagas (s/d): awarded 3-0, Universitario dns
 - abandonado/suspenso, sem valer — Orinoco FC UCV Aragua (2007-11-04): abandoned at 1-0 in 40'
@@ -118,6 +129,8 @@ Gerado por `python coleta/ven-3/importar.py`. Pacote em `data/coleta/ven-3/pacot
 
 ### 2009/10
 
+- O "Lara FC B" é o time B do CD Lara (a UCLA FC, que entrou na fusão de 2009, "pasó a llamarse Lara FC B": Wikipédia es da temporada): "Deportivo Lara (reservas)", como o "CD Lara B" de 2010/11 (VEN3-016).
+- O Pellícanos FC (Pellicano de Vargas, Maiquetía) aparece entre os que caíram na Wikipédia de 2010-11, mas ficou na Segunda B de 2010/11 no lugar do Marineros de Margarita: sem a marca.
 - rebaixado nas fontes (Wikipédia da temporada seguinte (es_2010-11, descendidos)), mas joga a edição seguinte desta liga: Pellícanos FC, não marcado
 - rebaixados: Atlético Córdoba (Venezuela), Minervén, Orinoco FC, UCV Aragua, Unión Atlético Lagunillas (fontes: Wikipédia)
 
@@ -139,6 +152,7 @@ Gerado por `python coleta/ven-3/importar.py`. Pacote em `data/coleta/ven-3/pacot
 ### 2012/13
 
 - Sem campeão único (sobe o 1º de cada grupo). Dois torneios: o "Clasificatorio 2012" e o Clausura; a página da Wikipédia em espanhol traz só parte dos jogos dos grupos (vários grupos só com a tabela, outros com rodadas faltando): as tabelas não fecham com os jogos e a edição fica sem classificação final (sem outra fonte com os jogos).
+- VEN3-008 (24/12/2026): o "UD Lara" da Tercera (2012-2018) é a refundação com o nome do clube de 1985, que em 1996 mudou para San Cristóbal como Nacional Táchira (Wikipédia es "Unión Deportiva Lara"): cadastro à parte, "Unión Deportiva Lara (2012)" (D-29 a 2).
 - sem campeão único: sobe o 1º de cada grupo (lista da RSSSF e da Wikipédia em espanhol)
 - tabela publicada x jogos — wiki-es_2012-13:100: Estudiantes de Caroní tabela [10, 7, 0, 3, 23, 9] jogos [7, 5, 0, 2, 16, 6] — faltam 3 jogo(s) do clube na página
 - tabela publicada x jogos — wiki-es_2012-13:100: PDVSA Morichal tabela [10, 5, 2, 3, 14, 6] jogos [9, 5, 1, 3, 15, 8] — faltam 1 jogo(s) do clube na página
@@ -176,6 +190,7 @@ Gerado por `python coleta/ven-3/importar.py`. Pacote em `data/coleta/ven-3/pacot
 ### 2013/14
 
 - Sem campeão único (sobe o 1º de cada grupo). Dois torneios: o "Clasificatorio 2013" (só as tabelas, sem os jogos) e a "Nivelación 2014"; a página da Wikipédia em espanhol traz só parte dos jogos dos grupos (vários grupos só com a tabela, outros com rodadas faltando): as tabelas não fecham com os jogos e a edição fica sem classificação final (sem outra fonte com os jogos). O "UCV FC" é o time B da Universidad Central (o time principal jogou a 2ª divisão em 2013/14).
+- VEN3-017 (24/12/2026): o clube novo "Fundación Valencia FC" (nome da Wikipédia es) leva o nome da fonte; antes era "Valencia FC (Venezuela)", com o sufixo de país, que é para homônimos de outro país.
 - sem campeão único: sobe o 1º de cada grupo (lista da RSSSF e da Wikipédia em espanhol)
 - tabela publicada x jogos — wiki-es_2013-14:1148: Sucre FC (Venezuela) tabela [10, 9, 0, 1, 23, 3] jogos [7, 7, 0, 0, 18, 1] — faltam 3 jogo(s) do clube na página
 - tabela publicada x jogos — wiki-es_2013-14:1148: Fundación UDC tabela [10, 6, 1, 3, 9, 10] jogos [9, 6, 0, 3, 10, 4] — faltam 1 jogo(s) do clube na página
@@ -226,7 +241,7 @@ Gerado por `python coleta/ven-3/importar.py`. Pacote em `data/coleta/ven-3/pacot
 - tabela publicada x jogos — wiki-es_2014-15:1183: Baruta FC tabela [11, 0, 0, 11, 4, 22] jogos [4, 0, 0, 4, 1, 12] — faltam 7 jogo(s) do clube na página
 - tabela publicada x jogos — wiki-es_2014-15:1291: Madeira Club Lara tabela [14, 10, 2, 2, 40, 7] jogos [5, 4, 1, 0, 17, 2] — faltam 9 jogo(s) do clube na página
 - tabela publicada x jogos — wiki-es_2014-15:1291: Yaritagua FC tabela [14, 7, 3, 4, 23, 13] jogos [5, 2, 0, 3, 8, 7] — faltam 9 jogo(s) do clube na página
-- tabela publicada x jogos — wiki-es_2014-15:1291: Unión Deportiva Lara tabela [14, 7, 3, 4, 21, 13] jogos [5, 3, 1, 1, 7, 2] — faltam 9 jogo(s) do clube na página
+- tabela publicada x jogos — wiki-es_2014-15:1291: Unión Deportiva Lara (2012) tabela [14, 7, 3, 4, 21, 13] jogos [5, 3, 1, 1, 7, 2] — faltam 9 jogo(s) do clube na página
 - tabela publicada x jogos — wiki-es_2014-15:1291: Casa D'Italia (Maracaibo) tabela [14, 7, 2, 5, 18, 23] jogos [4, 1, 1, 2, 2, 5] — faltam 10 jogo(s) do clube na página
 - tabela publicada x jogos — wiki-es_2014-15:1291: Deportivo Paraguaná tabela [14, 5, 2, 7, 17, 18] jogos [5, 1, 2, 2, 4, 5] — faltam 9 jogo(s) do clube na página
 - tabela publicada x jogos — wiki-es_2014-15:1291: Somos Escuque tabela [14, 5, 1, 8, 14, 23] jogos [5, 3, 0, 2, 5, 5] — faltam 9 jogo(s) do clube na página
@@ -254,7 +269,7 @@ Gerado por `python coleta/ven-3/importar.py`. Pacote em `data/coleta/ven-3/pacot
 
 ### 2016
 
-- Fase de grupos (Apertura e Clausura) e quadrangulares pela Wikipédia, final pela RSSSF; a página da Wikipédia em espanhol traz só parte dos jogos dos grupos (vários grupos só com a tabela, outros com rodadas faltando): as tabelas não fecham com os jogos e a edição fica sem classificação final (sem outra fonte com os jogos).
+- Fase de grupos (Apertura e Clausura) pela Wikipédia (o Apertura só com as tabelas), quadrangulares só com as tabelas (RSSSF e Wikipédia), final pela RSSSF. D-197 A (VEN3-013, 24/12/2026): classificação pela D-02 a partir das tabelas dos grupos: campeão e vice, os outros dos quadrangulares pela tabela deles e depois os eliminados na fase de grupos pela soma das tabelas publicadas de cada grupo (Apertura e Clausura); os números da fase de grupos são os das tabelas, que têm os jogos que a página não lista.
 - tabela publicada x jogos — wiki-es_2016:1022: Minasoro tabela [8, 7, 0, 1, 13, 1] jogos [5, 5, 0, 0, 10, 0] — faltam 3 jogo(s) do clube na página
 - tabela publicada x jogos — wiki-es_2016:1022: Monagas SC (reservas) tabela [8, 4, 1, 3, 16, 14] jogos [6, 4, 0, 2, 14, 11] — faltam 2 jogo(s) do clube na página
 - tabela publicada x jogos — wiki-es_2016:1022: Minervén tabela [8, 4, 0, 4, 13, 15] jogos [7, 4, 0, 3, 13, 13] — faltam 1 jogo(s) do clube na página
@@ -263,17 +278,21 @@ Gerado por `python coleta/ven-3/importar.py`. Pacote em `data/coleta/ven-3/pacot
 - tabela publicada x jogos — wiki-es_2016:1327: Atlético Guanare tabela [9, 6, 2, 1, 24, 12] jogos [0, 0, 0, 0, 0, 0] — faltam 9 jogo(s) do clube na página
 - tabela publicada x jogos — wiki-es_2016:1327: Internacional Turén tabela [9, 5, 1, 3, 20, 13] jogos [0, 0, 0, 0, 0, 0] — faltam 9 jogo(s) do clube na página
 - tabela publicada x jogos — wiki-es_2016:1327: Próceres FC tabela [9, 4, 1, 4, 15, 18] jogos [0, 0, 0, 0, 0, 0] — faltam 9 jogo(s) do clube na página
-- tabela publicada x jogos — wiki-es_2016:1327: Unión Deportiva Lara tabela [9, 1, 1, 7, 9, 24] jogos [0, 0, 0, 0, 0, 0] — faltam 9 jogo(s) do clube na página
+- tabela publicada x jogos — wiki-es_2016:1327: Unión Deportiva Lara (2012) tabela [9, 1, 1, 7, 9, 24] jogos [0, 0, 0, 0, 0, 0] — faltam 9 jogo(s) do clube na página
 - tabela publicada x jogos — wiki-es_2016:1479: Yaracuy FC tabela [8, 5, 1, 2, 22, 11] jogos [0, 0, 0, 0, 0, 0] — faltam 8 jogo(s) do clube na página
 - tabela publicada x jogos — wiki-es_2016:1479: Madeira Club Lara tabela [8, 5, 1, 2, 17, 9] jogos [0, 0, 0, 0, 0, 0] — faltam 8 jogo(s) do clube na página
 - tabela publicada x jogos — wiki-es_2016:1479: Hermandad Gallega tabela [8, 4, 2, 2, 13, 11] jogos [0, 0, 0, 0, 0, 0] — faltam 8 jogo(s) do clube na página
 - tabela publicada x jogos — wiki-es_2016:1479: Carabobo FC (reservas) tabela [8, 2, 3, 3, 8, 9] jogos [0, 0, 0, 0, 0, 0] — faltam 8 jogo(s) do clube na página
 - tabela publicada x jogos — wiki-es_2016:1479: Yaritagua FC tabela [8, 0, 1, 7, 6, 25] jogos [0, 0, 0, 0, 0, 0] — faltam 8 jogo(s) do clube na página
-- fases só com a tabela publicada (sem os jogos): Apertura Central (wiki-es_2016:826); Apertura Central (wiki-es_2016:917); Apertura Centro Occidental (wiki-es_2016:734); Apertura Occidental I (wiki-es_2016:493); Apertura Occidental I (wiki-es_2016:553); Apertura Occidental II (wiki-es_2016:614); Apertura Occidental II (wiki-es_2016:674); Apertura Oriental (wiki-es_2016:371); Apertura Oriental (wiki-es_2016:431); Quadrangulares finais (venez2016:1347); Quadrangulares finais (venez2016:1353); Quadrangulares finais A (wiki-es_2016:1568): os números delas entram na campanha da classificação
+- Apertura: campanha pelas tabelas publicadas dos grupos (40 clubes; a página tem 0 jogos da fase), D-197 A
+- Clausura: campanha pelas tabelas publicadas dos grupos (34 clubes; a página tem 39 jogos da fase), D-197 A
+- Quadrangulares finais: campanha pelas tabelas publicadas dos grupos (8 clubes; a página tem 0 jogos da fase), D-197 A
+- rebaixado nas fontes (Wikipédia da temporada seguinte (es_2017, descendidos)), mas joga a edição seguinte desta liga: Hermandad Gallega, não marcado
+- rebaixados: Atlético Los Andes, Atlético Sucre CF, Centro Hispano de Aragua, Deportivo Italia (reservas), Deportivo Upata, FA San Camilo, Iutenses FC, Junidense FC, Libertad SFC, Lotería del Táchira, Perijaneros FC, Trujillanos (reservas), Unión Lara, Ureña SC (reservas), Yaddiel Sport, Yaracuyanos (reservas), Yaritagua FC (fontes: Wikipédia)
 
 ### 2017
 
-- Fase de grupos (Apertura e Clausura) e quadrangulares pela Wikipédia, final pela RSSSF; a página da Wikipédia em espanhol traz só parte dos jogos dos grupos (vários grupos só com a tabela, outros com rodadas faltando): as tabelas não fecham com os jogos e a edição fica sem classificação final (sem outra fonte com os jogos). Zulia FC, Yaracuy FC, Monagas SC, Deportivo La Guaira, Metropolitanos, Carabobo FC e Deportivo Anzoátegui sem o "B" são os times B (o principal jogou a 1ª ou a 2ª divisão em 2017).
+- Fase de grupos (Apertura e Clausura) e quadrangulares pela Wikipédia, final pela RSSSF. D-197 A (VEN3-013, 24/12/2026): classificação pela D-02 a partir das tabelas dos grupos: campeão e vice, os outros dos quadrangulares pela tabela deles e depois os eliminados na fase de grupos pela soma das tabelas publicadas de cada grupo (Apertura e Clausura); os números da fase de grupos são os das tabelas, que têm os jogos que a página não lista. Zulia FC, Yaracuy FC, Monagas SC, Deportivo La Guaira, Metropolitanos, Carabobo FC e Deportivo Anzoátegui sem o "B" são os times B (o principal jogou a 1ª ou a 2ª divisão em 2017).
 - tabela publicada x jogos — wiki-es_2017:645: Atlético Furrial tabela [8, 3, 4, 1, 12, 10] jogos [8, 2, 4, 2, 11, 11] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_2017:645: Monagas SC (reservas) tabela [9, 3, 3, 3, 14, 17] jogos [8, 3, 3, 2, 14, 16] — faltam 1 jogo(s) do clube na página
 - tabela publicada x jogos — wiki-es_2017:645: Minervén tabela [9, 2, 2, 5, 10, 15] jogos [8, 2, 2, 4, 10, 14] — faltam 1 jogo(s) do clube na página
@@ -282,7 +301,7 @@ Gerado por `python coleta/ven-3/importar.py`. Pacote em `data/coleta/ven-3/pacot
 - tabela publicada x jogos — wiki-es_2017:825: Deportivo La Guaira (reservas) tabela [8, 4, 3, 1, 15, 8] jogos [9, 5, 3, 1, 20, 11] — sobram 1 jogo(s) do clube na página
 - tabela publicada x jogos — wiki-es_2017:825: Pacairigua SC tabela [8, 3, 3, 2, 13, 14] jogos [7, 3, 2, 2, 10, 11] — faltam 1 jogo(s) do clube na página
 - tabela publicada x jogos — wiki-es_2017:825: Pellícanos FC tabela [8, 1, 2, 5, 11, 20] jogos [7, 1, 1, 5, 10, 19] — faltam 1 jogo(s) do clube na página
-- tabela publicada x jogos — wiki-es_2017:916: Unión Deportiva Lara tabela [9, 7, 2, 0, 27, 8] jogos [9, 7, 2, 0, 27, 7] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- tabela publicada x jogos — wiki-es_2017:916: Unión Deportiva Lara (2012) tabela [9, 7, 2, 0, 27, 8] jogos [9, 7, 2, 0, 27, 7] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_2017:1007: Internacional Turén tabela [10, 5, 1, 4, 21, 17] jogos [10, 6, 0, 4, 19, 14] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_2017:1007: Policía de Lara tabela [10, 3, 1, 4, 11, 14] jogos [9, 3, 1, 5, 12, 16] — faltam 1 jogo(s) do clube na página
 - tabela publicada x jogos — wiki-es_2017:1007: Academia José Antonio Páez tabela [8, 2, 1, 5, 8, 14] jogos [9, 3, 1, 5, 9, 16] — sobram 1 jogo(s) do clube na página
@@ -310,16 +329,22 @@ Gerado por `python coleta/ven-3/importar.py`. Pacote em `data/coleta/ven-3/pacot
 - tabela publicada x jogos — wiki-es_2017:1788: Atlético Mérida tabela [12, 2, 0, 10, 7, 38] jogos [6, 1, 0, 5, 2, 13] — faltam 6 jogo(s) do clube na página
 - tabela publicada x jogos — wiki-es_2017:1848: FC Academia Élite tabela [12, 5, 1, 6, 27, 24] jogos [11, 5, 1, 5, 26, 21] — faltam 1 jogo(s) do clube na página
 - tabela publicada x jogos — wiki-es_2017:1848: Independiente La Fría tabela [12, 4, 2, 6, 15, 20] jogos [11, 3, 2, 6, 12, 19] — faltam 1 jogo(s) do clube na página
+- Apertura: campanha pelas tabelas publicadas dos grupos (43 clubes; a página tem 185 jogos da fase), D-197 A
+- Clausura: sem tabela publicada, entram os jogos de Minervén (reservas)
+- Clausura: campanha pelas tabelas publicadas dos grupos (41 clubes; a página tem 198 jogos da fase), D-197 A
+- rebaixados das fontes não reconhecidos como clube desta edição: Escuela Profesor Mejías; Tucanes de Amazonas FC (Tucanes de Amazonas, fora da edição)
+- rebaixados: Chorrerón FC, Deportivo Anzoátegui (reservas), Hermandad Gallega, Internacional Turén, Madeira Club Lara, Pacairigua SC, Policía de Lara, Sucre FC (Venezuela), Yaracuy FC (reservas) (fontes: Wikipédia)
 
 ### 2018
 
-- Fase de grupos (Apertura) e quadrangulares pela Wikipédia, final pela RSSSF; a página da Wikipédia em espanhol traz só parte dos jogos dos grupos (vários grupos só com a tabela, outros com rodadas faltando): as tabelas não fecham com os jogos e a edição fica sem classificação final (sem outra fonte com os jogos). Zulia FC, Deportivo La Guaira e Caracas FC sem o "B" são os times B.
+- Tudo pela Wikipédia em espanhol: fase de grupos (o Apertura; as tabelas do Clausura estão vazias na página), quadrangulares e final. D-197 A (VEN3-013, 24/12/2026): classificação pela D-02 a partir das tabelas dos grupos: campeão e vice, os outros dos quadrangulares pela tabela deles e depois os eliminados na fase de grupos pela soma das tabelas publicadas de cada grupo (Apertura e Clausura); os números da fase de grupos são os das tabelas, que têm os jogos que a página não lista; o Clausura fica de fora (sem jogos nem tabelas). Zulia FC, Deportivo La Guaira e Caracas FC sem o "B" são os times B.
+- VEN3-002 (24/12/2026): a final é Alianza Monay 2-1 Ciudad Vinotinto (25/11/2018) e Ciudad Vinotinto 1-2 Alianza Monay (02/12/2018), pela Wikipédia es (seção Final), com os placares da lista da RSSSF (venez3champ: "2018 Alianza Monay 2-1 2-1 Ciudad Vinotinto"). A página da RSSSF da temporada (venez2018, linhas 876-882) repete a final de 2017 (Madeira Club Lara x Atlético Furrial) e fica de fora.
 - tabela publicada x jogos — wiki-es_2018:688: Ciudad Vinotinto tabela [5, 3, 2, 0, 7, 0] jogos [4, 2, 2, 0, 3, 0] — faltam 1 jogo(s) do clube na página
 - tabela publicada x jogos — wiki-es_2018:688: Fundación UDC tabela [5, 0, 2, 3, 4, 10] jogos [4, 0, 2, 2, 4, 6] — faltam 1 jogo(s) do clube na página
 - tabela publicada x jogos — wiki-es_2018:996: Minasoro tabela [5, 4, 1, 0, 7, 1] jogos [5, 4, 1, 0, 9, 1] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_2018:996: Minervén tabela [5, 2, 1, 2, 7, 6] jogos [4, 1, 1, 2, 5, 5] — faltam 1 jogo(s) do clube na página
 - tabela publicada x jogos — wiki-es_2018:996: Atlético de Roscio tabela [5, 1, 0, 4, 4, 9] jogos [4, 1, 0, 3, 3, 7] — faltam 1 jogo(s) do clube na página
-- tabela publicada x jogos — wiki-es_2018:1309: Unión Deportiva Lara tabela [7, 7, 0, 0, 13, 1] jogos [8, 7, 1, 0, 14, 2] — sobram 1 jogo(s) do clube na página
+- tabela publicada x jogos — wiki-es_2018:1309: Unión Deportiva Lara (2012) tabela [7, 7, 0, 0, 13, 1] jogos [8, 7, 1, 0, 14, 2] — sobram 1 jogo(s) do clube na página
 - tabela publicada x jogos — wiki-es_2018:1309: Casa Portuguesa de Aragua tabela [9, 3, 1, 5, 13, 8] jogos [9, 3, 1, 5, 14, 11] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_2018:1309: Academia Nuevo Horizonte tabela [4, 1, 0, 3, 2, 8] jogos [5, 2, 0, 3, 4, 8] — sobram 1 jogo(s) do clube na página
 - tabela publicada x jogos — wiki-es_2018:1309: Catia FC tabela [5, 0, 2, 3, 2, 11] jogos [6, 1, 2, 3, 4, 11] — sobram 1 jogo(s) do clube na página
@@ -353,11 +378,13 @@ Gerado por `python coleta/ven-3/importar.py`. Pacote em `data/coleta/ven-3/pacot
 - tabela publicada x jogos — wiki-es_2018:6169: Deportivo La Guaira (reservas) tabela [6, 2, 2, 0, 7, 4] jogos [6, 3, 2, 1, 11, 7] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_2018:6169: Caracas FC (reservas) tabela [6, 1, 2, 1, 7, 6] jogos [6, 1, 3, 2, 9, 10] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_2018:6169: Minasoro tabela [6, 1, 2, 1, 5, 6] jogos [6, 1, 3, 2, 6, 10] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- fases só com a tabela publicada (sem os jogos): Clausura Central A (wiki-es_2018:4025); Clausura Central B (wiki-es_2018:4484); Clausura Centro - Occidental A (wiki-es_2018:4790); Clausura Centro - Occidental B (wiki-es_2018:5096); Clausura Occidental A (wiki-es_2018:5377); Clausura Occidental B (wiki-es_2018:5681); Clausura Oriental A (wiki-es_2018:3412); Clausura Oriental B (wiki-es_2018:3718): os números delas entram na campanha da classificação
+- Apertura: campanha pelas tabelas publicadas dos grupos (48 clubes; a página tem 132 jogos da fase), D-197 A
+- Clausura: campanha pelas tabelas publicadas dos grupos (0 clubes; a página tem 0 jogos da fase), D-197 A
 
 ### 2019
 
-- A 1ª fase foi de ligas estaduais (amadoras) e fica de fora; a RSSSF só dá a final (Fundación Lara Deportiva x Minervén). A lista da Wikipédia dá a Academia Rey campeã; a RSSSF e a página da temporada, a Fundación Lara Deportiva: fica a RSSSF.
+- A 1ª fase foi de ligas estaduais (amadoras) e fica de fora; a RSSSF só dá a final (Fundación Lara Deportiva x Minervén).
+- VEN3-007 (24/12/2026): a "Fundación Lara Deportiva" campeã é o Barquisimeto SC, o ex-Academia Rey (Wikipédia es "Barquisimeto Sport Club": o time sênior começou em 2019 na Tercera com o nome de Fundación Lara Deportiva e foi campeão no primeiro ano). A lista da Wikipédia ("Academia Rey") e a RSSSF dão o mesmo clube.
 
 ### 2023
 
@@ -366,6 +393,7 @@ Gerado por `python coleta/ven-3/importar.py`. Pacote em `data/coleta/ven-3/pacot
 ### 2024
 
 - A 1ª fase foi de ligas estaduais (amadoras) e fica de fora; entram as quartas, as semifinais e a final da RSSSF.
+- VEN3-005 (24/12/2026): nas quartas, o adversário do Catia FC é o Parcell FC, não o Minet FC (erro da RSSSF; Wikipédia es da temporada, chave da Ronda Final).
 
 ### 2026
 

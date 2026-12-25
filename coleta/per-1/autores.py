@@ -86,7 +86,9 @@ def _lado(lado: str) -> list[dict] | None:
         if re.search(r"\((pen|p|pk|penalty)\.?\)", item, re.I):
             pens = qtd if qtd == 1 else max(pens, 1)
             item = re.sub(r"\((pen|p|pk|penalty)\.?\)", "", item, flags=re.I)
-        nome = re.sub(r"\s+", " ", item).strip(" .-()")
+        # PERTI-003 (parecer de 23/12/2026, parte 2b): a RSSSF do Peru liga os sobrenomes compostos com "_" ("Meza_Cuadra",
+        # "Gonzales_Vigil", "Vonder_Putten", "Saco_Vertiz"): vira espaço
+        nome = re.sub(r"\s+", " ", item.replace("_", " ")).strip(" .-()")
         if not nome or not re.search(r"[A-Za-zÀ-ÿ]{2}", nome) or len(nome) > 40:
             return None
         for k in range(qtd):

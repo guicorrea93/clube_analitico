@@ -75,6 +75,9 @@ CLUBES_3: dict[str, tuple[str, str]] = {
     "Rayos del Pacífico": ("Algarrobo", VA), "Universidad Arturo Prat": ("Iquique", "Tarapacá"),
     "Universidad de Tarapacá": ("Arica", "Arica y Parinacota"), "Provincial Temuco": ("Temuco", "Araucanía"),
     "Deportivo Maipo Quilicura": ("Quilicura", RM), "Atlético Colina": ("Colina", RM),
+    # CHI3-014 (25/12/2026): o U.D. Ferroviarios de Victoria (Araucanía), do grupo Sul de 2000 e 2001 (RSSSF chile00:1350,
+    # "U.D. Ferroviarios - Victoria"; chile01: "Ferroviarios (V)"), à parte do Ferroviarios de Santiago (grupo Norte de 2000)
+    "Ferroviarios de Victoria": ("Victoria", "Araucanía"),
 }
 REGRAS_3: list[tuple[str, str, int, int]] = [
     # times da 1ª divisão escritos sem o "B" na Tercera (1999-2001: "Colo Colo Junior", "Stgo. Wanderers", "U. Católica",
@@ -118,12 +121,15 @@ REGRAS_3: list[tuple[str, str, int, int]] = [
     (r"green cross", "UDE Temuco", 1990, 2010),   # RSSSF 2000: "UDE Temuco [aka Green Cross]"
     (r"c ?t ?i", "CTI (Chile)", 0, _T), (r"constitucion", "Constitución Unido", 1990, _T),
     (r"(deportes )?iberia", "Iberia", 0, _T), (r"(deportes )?s ?an clemente|deportes s clemente", "Deportes San Clemente", 0, _T),
-    (r"ferrovarios( v)?|u d ferroviarios|ferroviarios v", "Ferroviarios", 0, _T),
+    (r"ferrovarios v|u d ferroviarios|ferroviarios v", "Ferroviarios de Victoria", 1999, 2002),   # CHI3-014
+    (r"ferrovarios", "Ferroviarios", 0, _T),   # (o "Ferrovarios" do grupo Norte de 2000 é o de Santiago)
+    (r"tricolor( de)? paine", "Tricolor Municipal", 0, _T),   # 1993, ficha "descendidos": o Tricolor Municipal de Paine
     (r"municipal limache", "Municipal Limache", 0, _T), (r"(union )?san vicente", "Unión San Vicente de Tagua Tagua", 0, _T),
     (r"sol( s a| sa)?", "Sol (Chile)", 0, _T), (r"lota schwager", "Lota Schwager", 0, _T),
     (r"(manuela|m) figueroa", "Manuela Figueroa", 0, _T),
     (r"(manicipal|municipal) noga?ll?es( melon)?", "Municipal Nogales", 0, _T),
-    (r"santa cruz", "Unión Santa Cruz", 1990, 2007), (r"academia santa ines", "Academia Santa Inés", 0, _T),
+    # D-200 A (23/12/2026; CHI3-015): o Unión Santa Cruz (1983-1997 e 2001-2002) é o Deportes Santa Cruz
+    (r"santa cruz", "Deportes Santa Cruz", 1990, 2007), (r"academia santa ines", "Academia Santa Inés", 0, _T),
     (r"colchagua( c d| cd)?", "Colchagua", 0, _T), (r"cristo salva( c v| cv)?", "Cristo Salva CV", 0, _T),
     (r"malleco", "Malleco Unido", 0, _T), (r"los condores", "Los Cóndores (Colbún)", 0, _T),
     (r"provi?n?cial curico unido", "Curicó Unido", 0, _T), (r"seleccion( de)? palestina", "Selección Palestina (Chile)", 0, _T),

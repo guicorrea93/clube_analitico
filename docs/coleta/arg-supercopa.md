@@ -22,7 +22,7 @@ Gerado por coleta/comum-sulamerica/copa_rsssf.py (configuração em coleta/arg-s
 **Observações por edição:**
 
 - 2013: jogada em janeiro de 2014
-- 2014: jogada em abril de 2015; o River Plate como vencedor da Copa Campeonato 2013/14
+- 2014: jogada em abril de 2015; o River Plate como vencedor da Copa Campeonato 2014
 - 2015: jogada em fevereiro de 2016; o Boca Juniors ganhou a liga e a Copa Argentina: o vice da liga (San Lorenzo) jogou
 - 2016: jogada em fevereiro de 2017
 - 2017: jogada em março de 2018

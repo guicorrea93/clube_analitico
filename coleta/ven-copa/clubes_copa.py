@@ -30,7 +30,7 @@ CLUBES_COPA: dict[str, tuple[str, str]] = {
     "Independiente La Fría": ("La Fría", "Táchira"), "Internacional Turén": ("Turén", "Portuguesa"),
     "La Victoria FC": ("La Victoria", "Aragua"), "Libertador FC": SEM, "Lotería del Táchira": ("San Cristóbal", "Táchira"),
     "Margarita FC": ("", "Nueva Esparta"), "Marineros FC": SEM, "Minasoro": SEM, "Olímpico de Guárico": ("", "Guárico"),
-    "Omega FC": SEM, "Orinoco FC": SEM, "Pacairigua": ("Guatire", "Miranda"), "Pellícanos FC": SEM,
+    "Omega FC": SEM, "Orinoco FC": SEM, "Pacairigua": ("Guatire", "Miranda"), "Pellícanos FC": ("Maiquetía", "Vargas"),   # Pellicano de Vargas FC (Wikipédia es; ven-3, 24/12/2026)
     "Petroleros de Anzoátegui": ("", "Anzoátegui"), "Policía de Lara": ("Barquisimeto", "Lara"), "Potros de Barinas": ("Barinas", "Barinas"),
     "REDI Colón": SEM, "Real Anzoátegui": ("", "Anzoátegui"), "Real Bolívar": ("", "Bolívar"), "Real Frontera": ("", "Táchira"),
     "Santa Bárbara FC": SEM, "SC Guaraní (Venezuela)": SEM, "TFC Maracaibo": ("Maracaibo", "Zulia"), "Talentos del Sur": SEM,

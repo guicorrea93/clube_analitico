@@ -71,7 +71,7 @@ Gerado por `python coleta/per-1/importar.py`. Pacote em `data/coleta/per-1/pacot
 | 1965 | 10 | 110 (130) | 331 | 0 | 0 / 1 | Alianza Lima | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1966 | 14 | 182 (182) | 542 | 0 | 0 / 1 | Universitario | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1967 | 14 | 182 (182) | 468 | 0 | 0 / 1 | Universitario | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1968 | 14 | 186 (186) | 519 | 0 | 1 / 0 | Sporting Cristal | RSSSF (peru68) |
+| 1968 | 14 | 184 (184) | 515 | 0 | 1 / 0 | Sporting Cristal | RSSSF (peru68) |
 | 1969 | 14 | 135 (135) | 385 | 0 | 3 / 0 | Universitario | RSSSF (peru69) |
 | 1970 | 14 | 0 (0) | 0 | 0 | 0 / 0 | Sporting Cristal | RSSSF (peruhist:978+peruhist:988) |
 | 1971 | 16 | 0 (0) | 0 | 0 | 0 / 0 | Universitario | RSSSF (peruhist) |
@@ -444,7 +444,8 @@ Gerado por `python coleta/per-1/importar.py`. Pacote em `data/coleta/per-1/pacot
 
 ### 1968
 
-- sem ocorrências
+- corrigido — Sporting Cristal x Juan Aurich (1968-01-15): RC5-133 (parecer de 23/12/2026, parte 2b): o resumo no topo da página (tabela final e desempates) repete os dois desempates, que estão de novo depois da rodada 26 (linhas 359 e 362, já em 1969: "[Jan 15]" depois do "1969:" da página); a cópia do topo saía em 15/01/1968, antes do 1º jogo da temporada, e o jogo contava duas vezes: fica a de baixo, em 15/01/1969
+- corrigido — Centro Iqueño x Mariscal Sucre (1968-01-15): RC5-133 (parecer de 23/12/2026, parte 2b): o resumo no topo da página (tabela final e desempates) repete os dois desempates, que estão de novo depois da rodada 26 (linhas 359 e 362, já em 1969: "[Jan 15]" depois do "1969:" da página); a cópia do topo saía em 15/01/1968, antes do 1º jogo da temporada, e o jogo contava duas vezes: fica a de baixo, em 15/01/1969
 
 ### 1969
 
@@ -750,7 +751,7 @@ Gerado por `python coleta/per-1/importar.py`. Pacote em `data/coleta/per-1/pacot
 - tabela publicada x jogos — peru92:16: Defensor Lima tabela [30, 7, 12, 11, 38, 46] jogos [30, 7, 11, 12, 40, 44] — a diferença vem de Deportivo Municipal x Defensor Lima (1992-08-15), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — peru92:16: Deportivo San Agustín tabela [30, 7, 12, 11, 34, 45] jogos [30, 7, 12, 11, 33, 44] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — peru92:16: Carlos Mannucci tabela [30, 6, 13, 11, 26, 31] jogos [30, 7, 13, 10, 26, 31] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — peru92:16: Deportivo Yurimaguas tabela [30, 2, 7, 21, 30, 56] jogos [30, 2, 7, 21, 31, 57] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- tabela publicada x jogos — peru92:16: Hijos de Yurimaguas tabela [30, 2, 7, 21, 30, 56] jogos [30, 2, 7, 21, 31, 57] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - decidido fora de campo — Deportivo Municipal Defensor Lima (1992-08-15): awarded 0-2;
 
 ### 1993

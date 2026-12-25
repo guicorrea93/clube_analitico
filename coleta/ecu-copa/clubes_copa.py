@@ -27,11 +27,11 @@ CLUBES_COPA: dict[str, tuple[str, str]] = {
     "Chacaritas": ("Pelileo", "Tungurahua"), "Chicos Malos": SEM, "Cuenca Juniors": ("Cuenca", "Azuay"), "Danubio Sporting Club": SEM,
     "Deportivo Morona": SEM, "Deportivo Santo Domingo": SD, "Dunamis 04": SEM, "Duros del Balón": SEM,
     "Estudiantes de Cuenca": ("Cuenca", "Azuay"), "Independiente de Azogues": ("Azogues", "Cañar"),
-    "Independiente Juniors": ("Sangolquí", "Pichincha"), "Insutec": SEM, "La Cantera": SEM, "La Gloria": SEM, "La Unión (Equador)": SEM,
+    "Independiente Juniors": ("Sangolquí", "Pichincha"), "Insutec": SEM, "La Cantera": ("", "Pastaza"), "La Gloria": SEM, "La Unión (Equador)": SEM,
     # Leones FC de Atuntaqui: "Leones del Norte" até 2024, "Leones" e "Leones (Atuntaqui)" em 2025 (a mesma campanha da Copa
     # Ecuador 2025 com as duas grafias); um clube só, com a cidade no nome (o Leones FC colombiano é outro). Ok do Guilherme 08/12
     "Leones de Atuntaqui": ("Atuntaqui", "Imbabura"), "Mineros (Equador)": SEM, "Orellanense": SEM,
-    "Peñarol (Equador)": SEM, "Portoviejo FC": ("Portoviejo", "Manabí"), "Primero de Mayo": SEM, "Quito FC": ("Quito", "Pichincha"),
+    "Peñarol (Equador)": SEM, "Portoviejo FC": ("Portoviejo", "Manabí"), "Primero de Mayo": ("Yantzaza", "Zamora Chinchipe"), "Quito FC": ("Quito", "Pichincha"),
     "San Antonio (Equador)": ("Ibarra", "Imbabura"), "San Francisco (Equador)": SEM, "San Pedro (Equador)": SEM,
     "Santa Elena Sumpa": ("Santa Elena", "Santa Elena"), "Spartak (Equador)": SEM, "Toreros (Equador)": SEM,
     "Unibolívar": SEM, "Unión Manabita": SEM, "Universitario de Píllaro": ("Píllaro", "Tungurahua"),

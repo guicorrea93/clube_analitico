@@ -97,7 +97,7 @@ Gerado por `python coleta/par-2/importar.py`. Pacote em `data/coleta/par-2/pacot
 | 1996 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Cerro Corá | - |
 | 1997 | 0 | 0 (0) | 0 | 0 | 0 / 0 | 12 de Octubre | - |
 | 1998 | 3 | 4 (4) | 6 | 0 | 0 / 0 | Resistencia | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 1999 | 4 | 2 (2) | 9 | 0 | 0 / 0 | Universal de Encarnación | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1999 | 4 | 2 (2) | 9 | 0 | 0 / 0 | Universal de Encarnación | RSSSF (para99, linha 434; tabela sem gols) |
 | 2000 | 16 | 68 (68) | 227 | 0 | 0 / 0 | Libertad | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2001 | 16 | 144 (144) | 404 | 1 | 3 / 0 | Deportivo Recoleta | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2002 | 14 | 190 (190) | 507 | 19 | 3 / 0 | Tacuary | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |

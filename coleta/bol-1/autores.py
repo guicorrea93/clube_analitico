@@ -54,26 +54,27 @@ def _lado(lado: str, contagem: bool = False) -> list[dict] | None:
         item = item.strip(" .;")
         if contagem and (mq := re.fullmatch(r"(.*[A-Za-zÀ-ÿ.])\s+([2-9])", item)):
             item = f"{mq.group(1)} ({mq.group(2)})"
-        # páginas uruguaias: pênalti e gol contra grudados no minuto ("Cabrera 77pen", "Álvez 31og", "Carboni 14pen, 73pen")
+        # páginas uruguaias: pênalti e gol contra grudados no minuto ("Cabrera 77pen", "Álvez 31og", "Carboni 14pen, 73pen");
+        # acréscimo de até dois algarismos ("Samuel Galindo 45+11pen", BOLCL-001, 23/12/2026)
         suf = None
-        if (ms := re.fullmatch(r"(\d{1,3}(?:\+\d)?)(pen|og)", item)) and ultimo:
+        if (ms := re.fullmatch(r"(\d{1,3}(?:\+\d{1,2})?)(pen|og)", item)) and ultimo:
             g = dict(ultimo)
             g["minuto"], g["acrescimo"] = _minuto(ms.group(1))
             g["tipo"] = "penalti" if ms.group(2) == "pen" else "contra"
             gols.append(g)
             continue
-        if ms := re.search(r"\s(\d{1,3}(?:\+\d)?)(pen|og)$", item):
+        if ms := re.search(r"\s(\d{1,3}(?:\+\d{1,2})?)(pen|og)$", item):
             item, suf = f"{item[:ms.start()]} {ms.group(1)}", ms.group(2)
-        if re.fullmatch(r"\d{1,3}(\+\d)?['m]?", item) and ultimo:   # "Pizzuti 35, 56": outro gol do mesmo jogador
+        if re.fullmatch(r"\d{1,3}(\+\d{1,2})?['m]?", item) and ultimo:   # "Pizzuti 35, 56": outro gol do mesmo jogador
             g = dict(ultimo)
             g["minuto"], g["acrescimo"] = _minuto(item)
             gols.append(g)
             continue
         minuto = acr = None
-        m = re.match(r"^(\d{1,3})(?:\+(\d))?['m]\s*(.+)$", item)   # "11' Calderón"
+        m = re.match(r"^(\d{1,3})(?:\+(\d{1,2}))?['m]\s*(.+)$", item)   # "11' Calderón"
         if m:
             minuto, acr, item = int(m.group(1)), int(m.group(2)) if m.group(2) else None, m.group(3)
-        m = re.search(r"\s(\d{1,3})(?:\+(\d))?['m]?$", item)       # "Tolosa 78"
+        m = re.search(r"\s(\d{1,3})(?:\+(\d{1,2}))?['m]?$", item)       # "Tolosa 78"
         if m and minuto is None:
             minuto, acr, item = int(m.group(1)), int(m.group(2)) if m.group(2) else None, item[:m.start()]
         tipo = "contra" if suf == "og" else "normal"
@@ -102,7 +103,7 @@ def _lado(lado: str, contagem: bool = False) -> list[dict] | None:
 
 
 def _minuto(s: str) -> tuple[int | None, int | None]:
-    m = re.match(r"(\d{1,3})(?:\+(\d))?", s)
+    m = re.match(r"(\d{1,3})(?:\+(\d{1,2}))?", s)
     return (int(m.group(1)), int(m.group(2)) if m.group(2) else None) if m else (None, None)
 
 

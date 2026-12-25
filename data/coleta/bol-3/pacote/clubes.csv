@@ -1,13 +1,14 @@
 clube,regiao,cidade,pais,nomes_fonte
 23 de Marzo,Potosí,Llallagua,BOL,wikipedia:23 de Marzo:2015
 31 de Octubre,La Paz,La Paz,BOL,rsssf:31 de Octubre:2013
-ABB,Chuquisaca,Sucre,BOL,rsssf:ABB:2013|wikipedia:ABB:2012
+ABB,La Paz,La Paz,BOL,rsssf:ABB:2013|wikipedia:ABB:2012
 Always Ready,La Paz,El Alto,BOL,rsssf:Always Ready:2016|tabela:Always Ready:2016
 Arauco Prado,Cochabamba,Cochabamba,BOL,wikipedia:Arauco Prado:2015
 Atlético Bermejo,Tarija,Bermejo,BOL,rsssf:Atlético Bermejo:2014|wikipedia:Atlético Bermejo:2014
 Aurora,Cochabamba,Cochabamba,BOL,rsssf:Aurora:2016|tabela:Aurora:2016
 Calleja,Santa Cruz,Santa Cruz de la Sierra,BOL,rsssf:Calleja:2013
 Ciclón,Tarija,Tarija,BOL,wikipedia:Ciclón:2012
+Deportivo Escara,Oruro,Escara,BOL,wikipedia:Escara:2014
 Deportivo Kala,Oruro,Oruro,BOL,rsssf:Deportivo Kala:2016|tabela:Deportivo Kala:2016
 Deportivo Kivón,Beni,Trinidad,BOL,wikipedia:Dvo. Kivón:2015|wikipedia:Kivon:2014
 Deportivo Tiluchi,Beni,Trinidad,BOL,wikipedia:Dvo. Tiluchi:2015
@@ -15,8 +16,6 @@ Destroyers,Santa Cruz,Santa Cruz de la Sierra,BOL,lista:Club Destroyers:2016|rss
 El Torno FC,Santa Cruz,El Torno,BOL,rsssf:El Torno FC:2014|wikipedia:El Torno:2014|wikipedia:El Torno FC:2014
 Emilio Alave,Potosí,Potosí,BOL,wikipedia:Emilio Alave:2014|wikipedia:Nacional Emilio Alave:2012
 Empresa Minera Huanuni,Oruro,Huanuni,BOL,wikipedia:E.M. Huanuni:2012|wikipedia:EM Huanuni:2014
-Enrique Happ,Cochabamba,Entre Ríos,BOL,wikipedia:Enrique Happ Real Trópico:2012
-Escara,Oruro,Escara,BOL,wikipedia:Escara:2014
 Fancesa,Chuquisaca,Sucre,BOL,wikipedia:Fancesa:2012
 Felipe Hartmann,Potosí,Porco,BOL,wikipedia:Felipe Hartmann:2015
 Flamengo de Sucre,Chuquisaca,Sucre,BOL,rsssf:Flamengo:2013
@@ -32,6 +31,7 @@ PSJ La Palmera,Beni,Trinidad,BOL,wikipedia:PSJ La Palmera:2012
 Quebracho,Tarija,Villa Montes,BOL,wikipedia:Quebracho:2015
 Ramiro Castillo,La Paz,El Alto,BOL,rsssf:Ramiro Castillo:2014|wikipedia:Ramiro Castillo:2014-2015
 Real Mapajo,Pando,Cobija,BOL,wikipedia:Real Mapajo:2015
+Real Trópico,Cochabamba,Entre Ríos,BOL,wikipedia:Enrique Happ Real Trópico:2012
 Royal Pari,Santa Cruz,Santa Cruz de la Sierra,BOL,wikipedia:Royal Pari Sión:2015
 San Joaquín de Guayaramerín,Beni,Guayaramerín,BOL,rsssf:San Joaquín:2013
 San José de Pailón,Santa Cruz,Pailón,BOL,wikipedia:San José de Pailón:2012

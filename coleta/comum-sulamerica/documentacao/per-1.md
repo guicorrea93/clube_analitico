@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 ## 1. O que temos
 
 - **Edições:** 109, de 1912 a 2025; 18 sem jogos.
-- **Jogos:** 17339 (17291 com placar); **gols:** 47477; **gols com autor:** 23570 (50%); **cartões:** 21067.
-- **Clubes:** 167; **artilheiros:** 97 edições com artilheiro (101 linhas, com empates).
+- **Jogos:** 17337 (17289 com placar); **gols:** 47473; **gols com autor:** 23570 (50%); **cartões:** 21067.
+- **Clubes:** 166; **artilheiros:** 97 edições com artilheiro (101 linhas, com empates).
 - **Classificação final:** 109 edições; **tabelas publicadas guardadas para conferência:** 2579 linhas.
-- **No banco:** sim; **último commit do pacote:** 3a80a2e98.
+- **No banco:** sim; **último commit do pacote:** 8c115538f.
 - **Observação da competição:** 1ª divisão peruana de 1912 a 2025, um campeão por ano (sem campeonato em 1922-1925 e 1936). 1912-1921: Liga Peruana de Football, só com campeão e vice. Sem jogos em 1970-1974, 1976, 1977 e 1979 (só a tabela final); jogos incompletos em 1926, 1982, 1984, 1986, 1988-1991 e 2003.
 
 ## 2. Edições, fontes e regras
@@ -66,7 +66,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1930s | 9 | 347 | 100% | 0% | 99% | 0% | 0% | 0% | 3% | 0.0 |
 | 1940s | 10 | 685 | 23% | 0% | 23% | 0% | 0% | 0% | 0% | 0.0 |
 | 1950s | 10 | 960 | 7% | 0% | 9% | 0% | 0% | 0% | 0% | 0.0 |
-| 1960s | 10 | 1266 | 25% | 0% | 32% | 0% | 0% | 0% | 0% | 0.0 |
+| 1960s | 10 | 1264 | 25% | 0% | 32% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 10 | 687 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 10 | 3028 | 76% | 0% | 74% | 1% | 0% | 0% | 20% | 0.0 |
 | 1990s | 10 | 2130 | 76% | 0% | 99% | 0% | 0% | 0% | 26% | 0.0 |
@@ -167,7 +167,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1956 a 1960: pontos corridos
 - 1961: pontos corridos + desempate
 - 1962 a 1967: pontos corridos
-- 1968: desempate + pontos corridos + desempate
+- 1968: pontos corridos + desempate
 - 1969: pontos corridos + desempate + pontos corridos
 - 1970 a 1974: sem jogos (só a tabela final)
 - 1975: pontos corridos + desempate + pontos corridos
@@ -224,7 +224,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1961: Primeira fase (liga); Desempate do título (mata_mata, jogo_unico)
 - 1964: Primeira fase (liga); Grupo do rebaixamento (liga); Fase final (liga)
 - 1965: Primeira fase (liga); Grupo do rebaixamento (liga); Fase final (liga)
-- 1968: Desempate do rebaixamento (mata_mata, ida_volta); Primeira fase (liga); Desempate do título (mata_mata, ida_volta)
+- 1968: Primeira fase (liga); Desempate do rebaixamento (mata_mata, jogo_unico); Desempate do título (mata_mata, jogo_unico)
 - 1969: Primeira fase (liga); Grupo do rebaixamento (liga); Desempate do 2º lugar (mata_mata, jogo_unico); Fase final (liga)
 - 1975: Primeira fase (liga); Desempate do 2º lugar (mata_mata, jogo_unico); Fase final (liga)
 - 1978: Primeira fase (grupos, 2 grupos); Regional (grupos, 2 grupos)
@@ -549,8 +549,10 @@ Registradas em `coleta/per-1/explicacoes.py`; cada uma também aparece no relat�
 - **peru2025 · 1058:** «35 -  9 - 20 - 16» → «35 -  9 - 10 - 16»: Comerciantes Unidos com 20 empates na tabela acumulada (9+20+16 não dá 35 jogos); são 10, como na soma do Apertura e do Clausura
 - **peru75 · 406:** «Union Huaraz» → «Unión Huaral»: "Union Huaraz" não está na tabela de 1975; é o Unión Huaral, o único clube da tabela sem esse jogo contra o Juan Aurich
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 48)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 50)
 
+- **1968 · peru68:34:** [descartado] RC5-133 (parecer de 23/12/2026, parte 2b): o resumo no topo da página (tabela final e desempates) repete os dois desempates, que estão de novo depois da rodada 26 (linhas 359 e 362, já em 1969: "[Jan 15]" depois do "1969:" da página); a cópia do topo saía em 15/01/1968, antes do 1º jogo da temporada, e o jogo contava duas vezes: fica a de baixo, em 15/01/1969
+- **1968 · peru68:37:** [descartado] RC5-133 (parecer de 23/12/2026, parte 2b): o resumo no topo da página (tabela final e desempates) repete os dois desempates, que estão de novo depois da rodada 26 (linhas 359 e 362, já em 1969: "[Jan 15]" depois do "1969:" da página); a cópia do topo saía em 15/01/1968, antes do 1º jogo da temporada, e o jogo contava duas vezes: fica a de baixo, em 15/01/1969
 - **1987 · peru87:242:** [fase = Desempate do 1º lugar, grupo = Metropolitana] "First place playoff" da Zona Metropolitana (Universitario e Unión Huaral empatados)
 - **1987 · peru87:545:** [fase = Desempate do título do Regional] "Regional Championship playoff": Universitario e Unión Huaral empatados em 7 pontos na liguilla final do Regional
 - **1988 · peru88:679:** [descartado] grupo final do Descentralizado "B" (o vencedor, o Alianza Lima, ia para o grupo final): sem data, como o resto do "B"

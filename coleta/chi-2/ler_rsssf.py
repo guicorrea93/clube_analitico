@@ -219,9 +219,24 @@ def ler(e: Edicao) -> tuple[list[rsssf_sul.Jogo], list[rsssf_sul.Tabela]]:
         if e.trechos and e.wiki_fases == "*":   # a Wikipédia é a base; da RSSSF, só as fases que ela não tem
             # (e sem o jogo que a Wikipédia já traz com outro nome de fase: mesmos clubes e mesmo placar, 2015/16)
             from clubes_chi2 import clube
+            from datetime import date
             par = lambda x: (clube(x.mandante, e.ano_inicio), clube(x.visitante, e.ano_inicio), x.gm, x.gv)
-            fw, ja = {x.fase for x in wj}, {par(x) for x in wj}
-            jogos = [x for x in jogos if x.fase not in fw and par(x) not in ja] + wj
+            fw, ja = {x.fase for x in wj}, {}
+            for x in wj:
+                ja.setdefault(par(x), []).append(x.data)
+            # 25/12/2026: o mesmo jogo é o mesmo par, o mesmo placar e a mesma data (até 3 dias; sem data, vale o par). Sem a
+            # data, a 1ª final da liguilla de 2020 (Melipilla 0-1 San Felipe, 03/02/2021) saía pelo jogo da 6ª rodada
+            def _dia(d):
+                try:
+                    return date.fromisoformat(d) if d else None
+                except ValueError:
+                    return None
+            def _mesmo(x):
+                if par(x) not in ja:
+                    return False
+                dx = _dia(x.data)
+                return any(dx is None or _dia(d) is None or abs((dx - _dia(d)).days) <= 3 for d in ja[par(x)])
+            jogos = [x for x in jogos if x.fase not in fw and not _mesmo(x)] + wj
             tabelas += wt
         elif e.trechos:   # as fases de wiki_fases vêm só da Wikipédia (as da página saem)
             wf = e.wiki_fases or set()

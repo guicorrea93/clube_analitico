@@ -118,9 +118,9 @@ EDICOES = [
         "no Parque Viera; na RSSSF, na página de 2023"),
     _ed("2025", "uru2024", "Supercopa AUF 2024",
         "Peñarol (campeão uruguaio 2024) x Nacional (campeão do Intermedio 2024); jogada em 26/01/2025 no Estadio "
-        "Centenario; na RSSSF, na página de 2024, sem os autores dos gols (a Wikipédia dá Nicolás López 39 de pênalti e "
-        "Jeremía Recoba 44 para o Nacional, Diego García 71 para o Peñarol; não entram no pacote); " +
-        _MANDO.format("o Nacional")),
+        "Centenario; na RSSSF, na página de 2024, sem os autores dos gols: vêm da página da edição na Wikipédia em "
+        "espanhol (Nicolás López 39 de pênalti e Jeremía Recoba 44 para o Nacional, Diego García 71 para o Peñarol; a "
+        "Wikipédia em inglês dá os mesmos); " + _MANDO.format("o Nacional")),
     _ed("2026", "uru2025", "Supercopa AUF 2025",
         "Nacional (campeão uruguaio 2025) x Peñarol (campeão do Intermedio 2025); jogada em 01/02/2026 no Estadio "
         "Centenario; 0-0 com prorrogação, Peñarol nos pênaltis (4-2), como a Wikipédia; na RSSSF, na página de 2025; " +
@@ -141,9 +141,60 @@ COMPETICAO = {
 CAMPEOES_WIKI = {"2018": "Peñarol", "2019": "Nacional", "2020": "Liverpool", "2021": "Nacional", "2022": "Peñarol",
                  "2023": "Liverpool", "2024": "Liverpool", "2025": "Nacional", "2026": "Peñarol"}
 
-COPA = Copa(slug=SLUG, competicao=COMPETICAO, edicoes=EDICOES, fases=FASES, linhas=linhas, clube=clube, clubes=CLUBES,
+
+def _gols_wiki_2025() -> str:
+    """URUSC-002 (revisão de 23/12/2026): os autores da Supercopa 2025 (Peñarol 1-2 Nacional), que a RSSSF (uru2024) não
+    dá, pela página da edição na Wikipédia em espanhol (es_2025.txt, modelo {{Partido}} em maiúsculas: "GOLES LOCAL" e "MIN
+    GOLES LOCAL"); a Wikipédia em inglês ("2025 Supercopa Uruguaya") dá os mesmos três (revisão). Local da ficha = o
+    Nacional (o visitante da RSSSF). Saída no formato da RSSSF, mandante da RSSSF primeiro: "Diego García 71; Nicolás
+    López 39pen, Jeremía Recoba 44"."""
+    t = (WIKI / "es_2025.txt").read_text(encoding="utf-8")
+    campo = lambda c: re.search(rf"^\|\s*{c}\s*=\s*(.*)$", t, re.M).group(1)
+    limpa = lambda s: re.sub(r"\[\[(?:[^\]|]*\|)?([^\]]*)\]\]", r"\1", s).strip()
+
+    def lado(lado_: str) -> str:
+        nomes = [limpa(x) for x in re.split(r"<br\s*/?>", campo(f"GOLES {lado_}"))]
+        mins = re.findall(r"\{\{(gol|penalti)\|(\d+)\}\}", campo(f"MIN GOLES {lado_}"))
+        assert len(nomes) == len(mins), (lado_, nomes, mins)
+        return ", ".join(f"{n} {m}{'pen' if k == 'penalti' else ''}" for n, (k, m) in zip(nomes, mins))
+    return f"{lado('VISITA')}; {lado('LOCAL')}"
+
+
+def _linhas(pagina: str) -> tuple[str, ...]:
+    """As linhas da página; na uru2024, os autores da Wikipédia (URUSC-002) entram na linha vazia logo abaixo do jogo, onde
+    o importador comum procura os autores (copa_rsssf._autores_inteiros). A fonte dos gols vira "Wikipédia (es)" no fim
+    (abaixo)."""
+    ls = linhas(pagina)
+    if pagina != "uru2024":
+        return ls
+    k = next(i for i, l in enumerate(ls) if re.match(r"^Peñarol\s+1-2 Nacional\s*$", l))
+    assert not ls[k + 1].strip(), ls[k + 1]
+    return ls[:k + 1] + (f"   [{_gols_wiki_2025()}]",) + ls[k + 2:]
+
+
+COPA = Copa(slug=SLUG, competicao=COMPETICAO, edicoes=EDICOES, fases=FASES, linhas=_linhas, clube=clube, clubes=CLUBES,
             autores=autores, campeoes_wiki=CAMPEOES_WIKI, fonte_pagina="https://www.rsssf.org/tablesu/{pagina}.html")
+
+
+def _fonte_gols_2025() -> None:
+    """Os gols de 2025 vêm da Wikipédia em espanhol, não da RSSSF: a coluna fonte do gols.csv diz isso (o importador comum
+    põe a fonte do jogo)."""
+    import csv
+    arq = RAIZ / "data" / "coleta" / SLUG / "pacote" / "gols.csv"
+    with open(arq, encoding="utf-8", newline="") as f:
+        ls = list(csv.reader(f))
+    n = 0
+    for r in ls[1:]:
+        if r[0] == "2025-0001":
+            assert r[-1] == "RSSSF", r
+            r[-1] = "Wikipédia (es)"
+            n += 1
+    assert n == 3, n
+    with open(arq, "w", encoding="utf-8", newline="") as f:
+        csv.writer(f).writerows(ls)
+
 
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     importar(COPA, RELATORIO)
+    _fonte_gols_2025()

@@ -33,6 +33,16 @@ CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
                        "Universidad Técnica Cajamarca com 4+8+16 = 28 jogos em 27; os 17 pontos (3×3+8) dão 3 vitórias"),
     ("peru08", 1403): ("27  4  8 16  16-40  17", "27  3  8 16  16-40  17",
                        "a mesma linha da tabela repetida na página (Universidad Técnica Cajamarca: 3 vitórias)"),
+    # parecer de 23/12/2026, parte 2b
+    ("peru2011", 882): ("San Marcos    1-5  San Marcos", "San Marcos    1-5  U. America",
+                        "PER2-016: a página dá \"San Marcos 1-5 San Marcos\" na fecha 24 (Liguillas); o adversário é o U América "
+                        "FC: a tabela cruzada da Liguilla Descenso da Wikipédia em espanhol (\"Segunda División Peruana 2011\") "
+                        "dá Univ. San Marcos 1-5 U América FC, e é o único jogo do San Marcos contra o U América que falta na "
+                        "página (o outro é U. América 0-0 San Marcos, fecha 19)"),
+    ("peru2010", 1202): ("Cobresol             1-1 Deportivo Coopsol", "Deportivo Coopsol    1-1 Cobresol",
+                         "PER2-020: no 2º turno (29/08) o mando é do Deportivo Coopsol: o Cobresol já recebeu o Coopsol no 1º turno "
+                         "(20/06, Cobresol 1-0 Deportivo Coopsol, mesma página) e ficava com 10 jogos em casa e 8 fora; o "
+                         "calendário do transfermarkt (Liga 2, temporada 2009/10) dá 29/08/2010 Deportivo Coopsol 1-1 Cobresol"),
 }
 # linhas com placar (ou de tabela) que o leitor comum não lê e ficam fora, com o motivo (rsssf_sul.conferir_nao_lidas)
 LINHAS_NAO_LIDAS: dict[str, str] = {
@@ -40,7 +50,14 @@ LINHAS_NAO_LIDAS: dict[str, str] = {
         "peru06: V+E+D (10+6+7 = 23) diferente de J (22) e os pontos (35, com a nota [*5]) não dizem qual número está "
         "errado: a linha fica fora da tabela",
 }
-CORRIGE: dict[tuple[str, str], dict] = {}
+CORRIGE: dict[tuple[str, str], dict] = {
+    # PER2-019 (parte 2b): o W.O. da rodada 1 de 2024 vem depois do "[Jun 25]" (a data do Santos x Ayacucho adiado, que a
+    # página põe no fim da rodada); a rodada 1 foi de 06 a 09/04 e o calendário do transfermarkt (Liga 2, 2023/24) dá
+    # 09/04/2024
+    ("2024", "peru2024:1017"): {"data": "2024-04-09",
+                                "motivo": "PER2-019: W.O. da rodada 1 (06 a 09/04) listado depois do \"[Jun 25]\" do jogo adiado "
+                                          "Santos x Ayacucho; data 09/04/2024 pelo calendário do transfermarkt"},
+}
 TABELAS_FORA: dict[tuple[str, str], str] = {}
 _TAB = ("as linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página "
         "(ou de um jogo que falta nela); sem outra fonte com os jogos")

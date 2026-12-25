@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 22586 (22565 com placar); **gols:** 69175; **gols com autor:** 21336 (31%); **cartões:** 26756.
 - **Clubes:** 53; **artilheiros:** 91 edições com artilheiro (111 linhas, com empates).
 - **Classificação final:** 109 edições; **tabelas publicadas guardadas para conferência:** 2047 linhas.
-- **No banco:** sim; **último commit do pacote:** 3a80a2e98.
+- **No banco:** sim; **último commit do pacote:** 8c115538f.
 - **Observação da competição:** 1ª divisão chilena de 1933 a 2025: uma edição por torneio que deu título de campeão (Apertura e Clausura em 1997, 2002-2009, 2011, 2012 e 2013/14-2016/17; Transición em 2013 e 2017; "2020" é a temporada 2020/21). Sem a Copa Chile, as liguillas e os jogos de promoção.
 
 ## 2. Edições, fontes e regras
@@ -569,7 +569,9 @@ Regras do guia internacional (docs/agentes-internacionais-COMECE-AQUI.md, seçã
   de Manta, do Equador) fica à parte (D-25 a, decisão do
   Guilherme de 22/11/2026: a lista oficial dá o título ao Green Cross); Deportes Arica = San Marcos de Arica (D-25 b); Unión Calera -> Unión La
   Calera; Municipal Iquique -> Deportes Iquique; Provincial Curicó Unido -> Curicó Unido;
-- fusões que criaram clube novo ficam separadas: Ferroviarios e Badminton (até 1949) e Ferrobádminton (1950).
+- fusões que criaram clube novo ficam separadas: Ferroviarios e Badminton (até 1949) e Ferrobádminton (1950);
+- D-200 A (Guilherme, 23/12/2026; CHI2-021, CHI3-015): o Unión Santa Cruz (nome de 1983 a 1997) é o Deportes Santa Cruz,
+  fundado em 1913 como Unión Comercio (Wikipédia es, "Club de Deportes Santa Cruz"; D-29 a 3): um clube só, com o nome atual.
 
 A lista de tabelas finais (chilehist.html) põe os pontos de bônus entre parênteses no nome ("Colo Colo (2)"): saem antes da
 regra. REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último ano), a primeira que casa vale.

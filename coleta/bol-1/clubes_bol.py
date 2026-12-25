@@ -51,13 +51,19 @@ CLUBES: dict[str, tuple[str, str]] = {
     # Santa Cruz
     "Oriente Petrolero": SCZ, "Blooming": SCZ, "Guabirá": ("Montero", "Santa Cruz"), "Destroyers": SCZ, "Real Santa Cruz": SCZ,
     "La Bélgica": SCZ, "Universidad Santa Cruz": SCZ, "Royal Pari": SCZ, "Sport Boys Warnes": ("Warnes", "Santa Cruz"),
-    "Atlético Pompeya": SCZ, "Gualberto Villarroel": ("San José de Chiquitos", "Santa Cruz"),
+    # BOL2-014 (23/12/2026): o Atlético Pompeya é de Trinidad (RSSSF "Atlético Pompeya (Beni)", bol98, e "(Trinidad)",
+    # bol99); o Gualberto Villarroel ("GV San José") é de Oruro (RSSSF bol2023, grupo 5 (Oruro); Wikipédia em espanhol,
+    # Copa Simón Bolívar 2023 e Copa de la División Profesional 2026: Oruro, Estadio Jesús Bermúdez)
+    "Atlético Pompeya": TDD, "Gualberto Villarroel": ORU,
     # Oruro
     "San José": ORU, "Oruro Royal": ORU, "Ingenieros": ORU, "Miner's Japo": ORU, "31 de Octubre de Oruro": ORU,
     "Internacional de Oruro": ORU, "Orcobol": ORU, "Metalsan": ORU, "Real Oruro": ORU, "San Pedro": ORU,
     # Sucre
     "Universitario de Sucre": SUC, "Independiente Petrolero": SUC, "Stormers": SUC, "Magisterio": SUC, "Policar": SUC,
-    "Francesa": SUC, "ABB": SUC,
+    "Francesa": SUC,
+    # BOL3-003 e BOL2-014 (23/12/2026): o ABB (Academia del Balompié Boliviano) é de La Paz (RSSSF bol2013, "ABB (La Paz)",
+    # 3º de La Paz; Wikipédia em espanhol, Nacional B 2013/14 e Copa Bolivia de Ascenso)
+    "ABB": LPZ,
     # Potosí
     "Real Potosí": PTS, "Nacional Potosí": PTS, "Universitario de Potosí": PTS, "Stormers Petrolero": PTS,
     "Wilstermann Unificada": PTS, "Wilstermann Cooperativas": PTS, "Independiente Unificada": PTS, "Bamin": PTS,

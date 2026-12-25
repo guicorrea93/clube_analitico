@@ -178,10 +178,36 @@ def montar(e: Edicao, cps: dict[str, str]) -> dict:
             "final": final, "fases": fases}
 
 
+# PAR2-005 (23/12/2026): tabelas da RSSSF sem as colunas de gols ("1.Universal Encarnación  5  4  1  0  13"), que o leitor
+# comum não lê e que dão a classificação: temporada -> (página, linha inicial, linha final, rótulo)
+TABELAS_SEM_GOLS = {"1999": ("para99", 432, 438, "liguilla final")}
+
+
+def _tabela_sem_gols(e: Edicao) -> list[dict]:
+    """Classificação pela tabela sem gols (TABELAS_SEM_GOLS), na ordem dela; gols em branco."""
+    pag, ini, fim, rotulo = TABELAS_SEM_GOLS[e.temporada]
+    linhas = []
+    for n in range(ini, fim):
+        m = re.match(r"^\s*(\d{1,2})\.(\S.*?\S)\s{2,}(\d+)\s+(\d+)\s+(\d+)\s+(\d+)\s+(\d+)(\s+\S.*)?\s*$",
+                     linhas_rsssf(pag)[n])
+        if not m:
+            continue
+        c = clube(m.group(2).strip(), e.ano_inicio)
+        assert c, f"{pag}:{n}: clube não reconhecido: {m.group(2)}"
+        jj, v, em, d, pts = (int(m.group(k)) for k in range(3, 8))
+        assert v + em + d == jj and pts == v * e.pontos_vitoria + em, f"{pag}:{n}: linha não fecha"
+        linhas.append({"clube": c, "j": jj, "v": v, "e": em, "d": d, "gp": None, "gc": None, "pts": pts, "ajuste": 0,
+                       "obs": f"números da tabela da {rotulo} (sem gols)", "fonte": f"RSSSF ({pag}, linha {n}; tabela sem gols)",
+                       "pos": len(linhas) + 1})
+    return linhas
+
+
 def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | None, clubes: list[str]) -> list[dict]:
     """Classificação final: a tabela publicada que traz todos os clubes e fecha com os jogos (ordem oficial, pontos com
     punições); sem ela, calculada (fase alcançada, pontos, saldo, gols pró). O campeão da lista oficial fica em 1º."""
     pv = e.pontos_vitoria
+    if e.temporada in TABELAS_SEM_GOLS:   # PAR2-005 (23/12/2026): 1999, a tabela da liguilla final (sem gols)
+        return _tabela_sem_gols(e)
     if p.get("ranking"):   # "Final Ranking" da RSSSF: a ordem oficial; os números são os dos jogos (sem jogos, em branco)
         ordem = {c: k for k, (_, c, _) in enumerate(p["ranking"])}
         nota = {c: nt for _, c, nt in p["ranking"]}
@@ -522,7 +548,9 @@ def gravar(eds: list[dict]) -> None:
                                              "; ".join(x for x in (("punição/bônus de pontos (tabela publicada)" if not r["fonte"].startswith("calculada")
                                                                     else "; ".join(x for x in (r["obs"], r.get("aj_motivo", "")) if x))
                                                                    if r["ajuste"] else "",
-                                                                   BONUS.get(e.temporada, {}).get(r["clube"], "")) if x)])
+                                                                   BONUS.get(e.temporada, {}).get(r["clube"], ""),
+                                                                   # PAR2-005: tabela sem gols (1999)
+                                                                   r["obs"] if "tabela sem gols" in r["fonte"] else "") if x)])
         # tabelas publicadas (as que entraram na conferência)
         vistas = set()
         for tb in p["tabelas"]:

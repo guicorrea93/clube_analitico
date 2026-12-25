@@ -97,6 +97,8 @@ _POR["1964"].so_campeao, _POR["1964"].trechos = False, [("para64", 409, 450)]
 _POR["1964"].fases = [(r"^Serie A Playoff", "Desempate da vaga"), (r"^Playoff Championship 3rd Level", "Final")]
 _POR["1964"].parcial = ("só o desempate da Serie A e a final (RSSSF): as duas séries têm só a tabela de pontos, sem os "
                         "jogos")
+# PAR3-008: em 1964 há jogos (o desempate e a final): a observação de "nenhuma fonte tem os jogos" não vale
+_POR["1964"].obs = "campeão pela lista da RSSSF e vice pela lista da Wikipédia em espanhol"
 _RSSSF = {2000: ("para00", 792, 830), 2002: ("para02", 1059, 1091), 2003: ("para03", 1051, 1086),
           2004: ("para04", 934, 1235), 2005: ("para05", 971, 1385), 2006: ("para06", 1122, 1449),
           2007: ("para07", 1069, 1405), 2008: ("para08", 1070, 1330), 2009: ("para09", 1234, 1489),
@@ -118,9 +120,12 @@ _POR["2002"].parcial = "só as semifinais (RSSSF): a final não tem placar (\"be
 _POR["2003"].parcial = "só as semifinais e a final (RSSSF): a fase regular não tem jogos"
 # 2011 e 2014: a tabela da Wikipédia só tem os jogos e os pontos (sem vitórias e gols) e a página não tem os jogos (2014: só
 # os dois do repechaje contra o Ovetense, que ficam de fora com ela)
-for _a, _o in (("2011", "só o campeão e o vice: a tabela da Wikipédia em espanhol só tem os pontos e nenhuma fonte tem os jogos"),
-               ("2014", "só o campeão e o vice: a tabela da Wikipédia em espanhol só tem os pontos; a página só tem os jogos do "
-                        "repechaje contra o vice da Primera B Nacional (Ovetense), que ficam de fora")):
+# PAR3-006 (23/12/2026): a classificação é a dessa tabela (posição, jogos e pontos; os outros números em branco), com os
+# rebaixados da ficha ("descendidos"), como a "Final Standing" de 2004
+for _a, _o in (("2011", "classificação pela tabela da Wikipédia em espanhol, que só tem os jogos e os pontos; nenhuma fonte "
+                        "tem os jogos"),
+               ("2014", "classificação pela tabela da Wikipédia em espanhol, que só tem os jogos e os pontos; a página só tem "
+                        "os jogos do repechaje contra o vice da Primera B Nacional (Ovetense), que ficam de fora")):
     _POR[_a].so_campeao, _POR[_a].wiki, _POR[_a].obs = True, None, _o
 _POR["2012"].renomeia = {"Clasificación": "Desempate do rebaixamento"}   # 12 de Octubre SD x 1° de Marzo (empate no último lugar)
 _POR["2015"].renomeia = {"Clasificación": "Desempate do 2º lugar"}   # "Desempate por el subcampeonato" (Martín Ledesma x Yegros)

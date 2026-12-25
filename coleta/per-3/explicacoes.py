@@ -8,7 +8,20 @@
 """
 from __future__ import annotations
 
-EXTRAS: dict[str, list[dict]] = {}
+# PER3-006 (parecer de 23/12/2026, parte 2b): o Rauker FC (grupo C da Liga 3 2025) não se apresentou nas duas primeiras
+# rodadas e foi desclassificado; a tabela da RSSSF (peru2025) lhe dá 16 derrotas por 0-3 ("Rauker FC lost the following
+# matches and conceded a 0-3 defeat"), mas a página só lista 2 desses jogos (Nuevo San Cristóbal 3-0, rodada 2; Rauker 0-3
+# UD Ascensión, rodada 3). Entram os 14 que faltam, sem data (não foram jogados), um em casa de cada clube (mando presumido)
+_RAUKER_OBS = ("W.O.: o Rauker FC, desclassificado, perdeu por 0-3 os jogos que faltavam (nota da tabela do grupo C da "
+               "RSSSF peru2025); jogo não disputado, sem data; mando presumido")
+_RAUKER_ADV = ["Deportivo Ucrania", "Ucayali FC", "Nuevo San Cristóbal", "Sport Huancayo (reservas)", "ADT (reservas)",
+               "UD Ascensión", "Ecosem Pasco", "Deportivo Municipal Pangoa"]
+EXTRAS: dict[str, list[dict]] = {
+    "2025": [*[{"mandante": "Rauker FC", "visitante": c, "gm": 0, "gv": 3, "esp": "awd", "fonte_id": "rsssf:peru2025:1657",
+                "obs": _RAUKER_OBS} for c in _RAUKER_ADV if c != "UD Ascensión"],
+             *[{"mandante": c, "visitante": "Rauker FC", "gm": 3, "gv": 0, "esp": "awd", "fonte_id": "rsssf:peru2025:1657",
+                "obs": _RAUKER_OBS} for c in _RAUKER_ADV if c != "Nuevo San Cristóbal"]],
+}
 CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
     # oitavas de 2014: a ida Sport Aguila x Player Villafuerte (2-1 no campo) foi dada 3-0 ao Sport Aguila; a nota da
     # página ("* Sport Aguila won the game board by 3-0 ...") era lida como jogo
@@ -20,7 +33,13 @@ CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
 }
 _VICE = "o link do jogo na Wikipédia é o Deportivo Municipal de Vice (Piura), não o de Lima"
 _PANGOA = "o link do jogo na Wikipédia é o Deportivo Municipal Pangoa (Junín), não o de Lima"
+_DATA_2010 = ("PER3-005: a RSSSF (peru2010) dá \"First Legs [Dec 5]\" nas semifinais e \"Final, First Leg [Dec 12]\", o "
+              "mesmo dia das voltas das semifinais; a Wikipédia em espanhol (\"Copa Perú 2010\", {{Partidos}} com estádio e "
+              "árbitro) dá as idas das semifinais em 08/12/2010 e a ida da final em 15/12/2010 (volta em 19/12)")
 CORRIGE: dict[tuple[str, str], dict] = {
+    ("2010", "peru2010:1318"): {"data": "2010-12-08", "motivo": _DATA_2010},
+    ("2010", "peru2010:1319"): {"data": "2010-12-08", "motivo": _DATA_2010},
+    ("2010", "peru2010:1328"): {"data": "2010-12-15", "motivo": _DATA_2010},
     # 2024: dois "Deportivo Municipal" nos dezesseis avos da Copa Perú (o nome mostrado é o mesmo; o link, não)
     ("2024", "wiki-es_2024:2261"): {"m": "Deportivo Municipal de Vice", "motivo": _VICE},
     ("2024", "wiki-es_2024:2275"): {"v": "Deportivo Municipal de Vice", "motivo": _VICE},
@@ -59,8 +78,8 @@ EXPLICACOES: dict[str, list[str]] = {
     "2023": [_NACIONAL + "; dos dezesseis avos à final, da Wikipédia em espanhol (a RSSSF não tem um jogo dos dezesseis avos)."],
     "2024": [_NACIONAL + "; dos dezesseis avos à final, da Wikipédia em espanhol (a página da RSSSF não tem a Copa Perú)."],
     "2025": ["Liga 3 inteira. O Rauker FC desistiu: a tabela publicada lhe dá 16 derrotas por 0-3, mas a página só lista 2 "
-             "desses jogos; daí as diferenças da tabela do grupo C (os clubes que \"perdem\" 2 jogos são os que tinham o "
-             "Rauker pela frente).",
+             "desses jogos; os outros 14 entram como W.O. 3-0 para cada adversário, sem data e com o mando presumido (um "
+             "jogo em casa de cada clube), pela nota da tabela do grupo C (PER3-006, parecer de 23/12/2026).",
              "O desempate pela vaga na Liga 2 (\"Requalification\": o vice Estudiantil CNI contra o ANBA Perú, da Copa Perú) "
              "é a fase \"Desempate do acesso\": não conta na tabela, e o ANBA Perú fica fora da classificação."],
     "2026": ["Liga 3: a primeira fase da RSSSF; a segunda fase (a RSSSF tem 44 dos jogos; a Wikipédia, 47), as quartas, as "

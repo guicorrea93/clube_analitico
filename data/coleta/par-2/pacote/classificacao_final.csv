@@ -14,10 +14,10 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1998,1,Resistencia,4,0,4,0,3,3,4,0,campeao,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
 1998,2,Sportivo Iteño,2,0,2,0,1,1,2,0,vice,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
 1998,3,Cerro Porteño PF,2,0,2,0,2,2,2,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
-1999,1,Universal de Encarnación,1,1,0,0,4,2,3,0,campeao,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
-1999,2,Nacional de Asunción,1,1,0,0,2,1,3,0,vice,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
-1999,3,Sport Colombia,1,0,0,1,2,4,0,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
-1999,4,Sportivo Iteño,1,0,0,1,1,2,0,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
+1999,1,Universal de Encarnación,5,4,1,0,,,13,0,campeao,"RSSSF (para99, linha 434; tabela sem gols)",números da tabela da liguilla final (sem gols)
+1999,2,Nacional de Asunción,5,3,0,2,,,9,0,vice,"RSSSF (para99, linha 435; tabela sem gols)",números da tabela da liguilla final (sem gols)
+1999,3,Sport Colombia,5,2,0,3,,,6,0,,"RSSSF (para99, linha 436; tabela sem gols)",números da tabela da liguilla final (sem gols)
+1999,4,Sportivo Iteño,5,0,1,4,,,1,0,,"RSSSF (para99, linha 437; tabela sem gols)",números da tabela da liguilla final (sem gols)
 2000,1,Libertad,9,7,2,0,25,5,23,0,campeao,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
 2000,2,Sport Colombia,9,4,5,0,21,13,17,0,vice,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
 2000,3,Tacuary,8,3,3,2,12,11,12,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",

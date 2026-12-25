@@ -46,12 +46,88 @@ NIVEL_FASE = {"": 0, "Segunda fase": 1, "Desempate do 2º lugar": 0, "Desempate 
               "Hexagonal final": 5, "Semifinal": 5, "Final": 6}
 
 
-def nivel_fase(f: str) -> int:
+# VEN3-012 (24/12/2026): em 2006/07 o Clausura é a fase do título (os 3 primeiros de cada grupo do Apertura com os 6 piores do
+# Apertura da 2ª divisão; os 3 últimos de cada grupo do Apertura caíram ao Aspirantes e não o jogam): fase final de liga
+NIVEL_ED: dict[str, dict[str, int]] = {"2006/07": {"Clausura": 1}}
+
+
+def nivel_fase(f: str, temporada: str = "") -> int:
+    if f in NIVEL_ED.get(temporada, {}):
+        return NIVEL_ED[temporada][f]
     if ": " in f:
         return min(NIVEL_FASE.get(f.split(": ", 1)[1], 0), 5)
     return NIVEL_FASE.get(f, 0)
 
 
+def grupos_pelas_tabelas(p: dict) -> None:
+    """VEN3-011 (24/12/2026): de 2006/07 a 2010/11 a RSSSF dá as tabelas dos grupos (com o nome) e depois as rodadas de todos
+    os grupos juntas (com as "Intergrupos"): nas fases em que nenhum jogo tem grupo e as tabelas da fase têm dois grupos
+    ou mais, sem clube em comum, o grupo de cada jogo sai das tabelas; jogo entre clubes de grupos diferentes é
+    interzonal."""
+    for fase in sorted({j["fase"] for j in p["jogos"]}):
+        js = [j for j in p["jogos"] if j["fase"] == fase]
+        if any(j["grupo"] for j in js):
+            continue
+        tabs: list[tuple[str, frozenset]] = []
+        for tb in p["tabelas"]:
+            cs = frozenset(r["clube"] for r in tb["linhas"] if r["clube"])
+            if tb["t"].fase == fase and tb["t"].grupo and cs and all(cs != x for _, x in tabs):
+                tabs.append((tb["t"].grupo, cs))
+        if len(tabs) < 2 or any(a & b for k, (_, a) in enumerate(tabs) for _, b in tabs[k + 1:]):
+            continue
+        nome = {c: g for g, cs in tabs for c in cs}
+        for j in js:
+            gm_, gv_ = nome.get(j["m"]), nome.get(j["v"])
+            j["grupo"] = gm_ if gm_ and gm_ == gv_ else ("Interzonal" if gm_ and gv_ else "")
+
+
+# D-197 A (VEN3-013, 24/12/2026): a Tercera de 2016 a 2018 tem na Wikipédia a tabela de cada grupo do Apertura e do
+# Clausura, mas só parte dos jogos deles: a campanha da fase de grupos sai das tabelas (uma linha por clube e por torneio;
+# o clube sem tabela fica com os jogos), as outras fases (quadrangulares, final) dos jogos; a fase só com tabela (os
+# quadrangulares de 2016) entra pela tabela
+TABELAS_GRUPOS = {"2016", "2017", "2018"}
+FASES_TABELA = ("Apertura", "Clausura")
+
+
+def campanha_pelas_tabelas(e: Edicao, p: dict, jogos: list[dict], clubes: list[str]) -> tuple[dict, set[str], list[str]]:
+    """{clube: [J, V, E, D, GP, GC]}, as fases só com tabela e o log, pela D-197 A."""
+    log = []
+    fases_j = {j["fase"] for j in jogos}
+    por_tab = set(FASES_TABELA) | {tb["t"].fase for tb in p["tabelas"] if tb["t"].fase and tb["t"].fase not in fases_j}
+    calc = soma([j for j in jogos if j["fase"] not in por_tab and not ordem_final.eh_desempate(j["fase"])], set(clubes))
+    so_tab = set()
+    for fase in sorted(por_tab):
+        tbs = [tb for tb in p["tabelas"] if tb["t"].fase == fase and any(r["j"] for r in tb["linhas"])]
+        tbs.sort(key=lambda tb: (-len(tb["linhas"]), -sum(r["j"] or 0 for r in tb["linhas"]), tb["t"].linha))
+        usados: set[str] = set()
+        for tb in tbs:
+            for r in tb["linhas"]:
+                if not r["clube"] or r["clube"] in usados:
+                    continue
+                usados.add(r["clube"])
+                x = calc.setdefault(r["clube"], [0] * 6)
+                for k_, c_ in enumerate(("j", "v", "e", "d", "gp", "gc")):
+                    x[k_] += r[c_] or 0
+        if fase not in fases_j and usados:
+            so_tab.add(fase)
+        sem = {x for j in jogos if j["fase"] == fase for x in (j["m"], j["v"])} - usados
+        if sem:   # clube com jogos da fase e sem a tabela: os jogos
+            for c, x in soma([j for j in jogos if j["fase"] == fase], set(clubes)).items():
+                if c in sem:
+                    y = calc.setdefault(c, [0] * 6)
+                    for k_ in range(6):
+                        y[k_] += x[k_]
+            log.append(f"{fase}: sem tabela publicada, entram os jogos de {', '.join(sorted(sem))}")
+        n_j = sum(1 for j in jogos if j["fase"] == fase)
+        log.append(f"{fase}: campanha pelas tabelas publicadas dos grupos ({len(usados)} clubes; a página tem {n_j} jogos da "
+                   f"fase), D-197 A")
+    return calc, so_tab, log
+
+
+PEN_WIKI: dict[tuple[str, str], tuple[int, int, str]] = {
+    # 2023, quartas, volta Parcell FC 0-0 Catia FC: "Catia 2(3) x Parcell 2(2)" na chave da Ronda Final
+    ("2023", "venez2023:543"): (2, 3, "Wikipédia es \"Tercera División de Venezuela 2023\" (chave da Ronda Final)"),
+}
 WIKI: dict[str, str] = {}
 TOPS: dict[str, list] = {}
 TOPS_ES: dict[str, tuple[list[str], int]] = {}
@@ -127,6 +203,15 @@ def montar(e: Edicao, cps: dict[str, str]) -> dict:
         if (mv := re.search(r"(\S[^;\[\]]*?)\s+on pen\b;?\s*", ida.nota or "")):
             v_.nota = f"{v_.nota}; vencedor nos pênaltis: {mv.group(1)} (a fonte não dá o placar)"
             ida.nota = (ida.nota[:mv.start()] + ida.nota[mv.end():]).strip("; ")
+    # VEN3-006 (24/12/2026): o placar dos pênaltis que a RSSSF não dá ("[Catia on pen]"), pela chave da Wikipédia es da
+    # temporada: (temporada, linha da RSSSF) -> (pênaltis do mandante e do visitante da volta, fonte)
+    for jg in p["jogos"]:
+        v_ = jg["j"]
+        pw = PEN_WIKI.get((e.temporada, v_.texto)) if v_ is not None else None
+        if pw and "mando da volta presumido" in (v_.nota or "") and v_.pen_m is None:
+            v_.pen_m, v_.pen_v = pw[0], pw[1]
+            v_.nota = re.sub(r";?\s*vencedor nos pênaltis: [^;]*\(a fonte não dá o placar\)", "", v_.nota).strip("; ")
+            v_.nota = f"{v_.nota}; pênaltis {pw[0]}-{pw[1]} pela {pw[2]} (a RSSSF só dá o vencedor)".strip("; ")
     for x in EXTRAS.get(e.temporada, []):
         p["jogos"].append({"m": x["mandante"], "v": x["visitante"], "gm": x["gm"], "gv": x["gv"], "fase": x.get("fase", ""),
                            "grupo": "", "esp": x.get("esp", ""), "extra": x, "j": None})
@@ -140,6 +225,7 @@ def montar(e: Edicao, cps: dict[str, str]) -> dict:
                 tb["so_fase"] = True
     difs = conferir_tabelas(p)
     acerta_grupos(e, p)
+    grupos_pelas_tabelas(p)
     jogos = p["jogos"]
     fases = {j["fase"] for j in jogos}
     # campanha de cada clube (resultado oficial; W.O. vale vitória) e fase mais longe
@@ -156,7 +242,11 @@ def montar(e: Edicao, cps: dict[str, str]) -> dict:
     calc = soma(jogos, set(clubes))
     # ven-2: fases que só têm a tabela publicada (a fase regular de 2015 a 2019, 2024 e 2025, só com as fases finais em
     # jogos): os números dela entram na campanha dos clubes, somados aos jogos das outras fases
-    if not e.sem_jogos:
+    if e.temporada in TABELAS_GRUPOS:   # D-197 A
+        calc, p["fases_tabela"], log_t = campanha_pelas_tabelas(e, p, jogos, clubes)
+        log += log_t
+        clubes = sorted(set(clubes) | {c for c, x in calc.items() if x[0]})
+    elif not e.sem_jogos:
         # CHI2-012, BOL2-001 (24/12/2026): fora a tabela que fecha com os jogos de outra fase, a do ano e a acumulada
         for tb in ordem_final.tabelas_so_fase(p, jogos, soma):
             p.setdefault("so_tabela", []).append(tb)
@@ -173,7 +263,12 @@ def montar(e: Edicao, cps: dict[str, str]) -> dict:
     nivel: dict[str, int] = defaultdict(int)
     for j in jogos:
         for x in (j["m"], j["v"]):
-            nivel[x] = max(nivel[x], nivel_fase(j["fase"]))
+            nivel[x] = max(nivel[x], nivel_fase(j["fase"], e.temporada))
+    for tb in p["tabelas"]:   # D-197 A: a fase só com a tabela (quadrangulares de 2016) também conta como fase alcançada
+        if tb["t"].fase in p.get("fases_tabela", ()):
+            for r in tb["linhas"]:
+                if r["clube"]:
+                    nivel[r["clube"]] = max(nivel[r["clube"]], nivel_fase(tb["t"].fase, e.temporada))
     # campeão pela lista da RSSSF (colchamp.html)
     camp_txt = e.campeao_rsssf or cps.get(e.temporada, "")
     campeao = clube(camp_txt, e.ano_inicio) if camp_txt else None
@@ -187,9 +282,9 @@ def montar(e: Edicao, cps: dict[str, str]) -> dict:
             "final": final, "fases": fases}
 
 
-# ven-3: a Tercera de 2016 a 2018 tem a página da Wikipédia com só parte dos jogos dos grupos (vários grupos só com a tabela):
-# a classificação calculada sairia errada e a página não tem a tabela da temporada inteira; ficam o campeão e o vice
-SEM_CLASSIF = {"2016", "2017", "2018"}
+# ven-3: a Tercera de 2016 a 2018 ficava sem classificação (a página da Wikipédia tem só parte dos jogos dos grupos); desde
+# a D-197 A (24/12/2026) a classificação sai das tabelas dos grupos (campanha_pelas_tabelas)
+SEM_CLASSIF: set[str] = set()
 
 
 def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | None, clubes: list[str]) -> list[dict]:
@@ -239,7 +334,8 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
                            "ajuste": aj_c, "aj_motivo": aj_m, "obs": OBS_CLASSIF.get((e.temporada, c), notas.get(c, "")),
                            "fonte": "calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)"})
         # D-02: fase alcançada; na fase final de liga (quadrangulares, hexagonal), a ordem dela; depois a campanha (CO-002)
-        fases = ordem_final.ordem_fases(p, p["jogos"], NIVEL_FASE, eh_mata, pv)
+        niv_ed = {f: nivel_fase(f, e.temporada) for f in {j["fase"] for j in p["jogos"]} | set(p.get("fases_tabela", ()))}
+        fases = ordem_final.ordem_fases(p, p["jogos"], niv_ed, eh_mata, pv, fases_tabela=set(p.get("fases_tabela", ())))
         linhas.sort(key=lambda r: ordem_final.chave(r["clube"], nivel, fases, r["pts"], r["gp"] - r["gc"], r["gp"]))
     if campeao and linhas and linhas[0]["clube"] != campeao and any(r["clube"] == campeao for r in linhas):
         c = next(r for r in linhas if r["clube"] == campeao)
@@ -258,7 +354,28 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
 
 VICES: dict[str, str] = {}
 VICE_DECIDIDO: dict[str, str] = {}
-OBS_CLASSIF: dict[tuple[str, str], str] = {}
+_DA_2A = ("veio da 2ª divisão (um dos 6 piores do Apertura 2005/06) e não voltou a ela (a nota da RSSSF, venez06:1399-1496, é "
+          "a queda da 2ª divisão, não desta liga)")
+_SUBIU = "subiu à 2ª divisão de 2006/07 (\"Promoted\" na RSSSF, venez06: top-3 do grupo do Torneo de Ascenso y Permanencia)"
+_REB_0708 = ("rebaixado ao 4º nível (RSSSF venez08:2201: \"5th and 6th of each group relegate to Fourth Level\", pela tabela do "
+             "Clausura; não está na Segunda B de 2008/09)")
+_REB_0607 = ("rebaixado ao Aspirantes (4º nível): 3 últimos do grupo no Apertura 2006 (RSSSF venez07:1396, \"bottom-3 of each "
+             "group relegated\"); não joga o Clausura nem a Segunda B de 2007/08")
+OBS_CLASSIF: dict[tuple[str, str], str] = {
+    # VEN3-001 (D-196 A): o Torneo de Ascenso y Permanencia de 2006 junta clubes da 2ª e do Aspirantes
+    **{("2005/06", c): _DA_2A for c in ("Unión Atlético El Vigía", "Hermandad Gallega", "Universidad Central")},
+    **{("2005/06", c): _SUBIU for c in ("Atlético Turén", "Iberoamericano FC", "Estrella Roja")},
+    # VEN3-003 (24/12/2026): as duas edições só têm a regra por posição; os clubes saem da tabela e da edição seguinte
+    **{("2007/08", c): _REB_0708 for c in ("Unión Liga Municipal", "Universitario de Monagas")},
+    ("2007/08", "Universitario de Monagas"): _REB_0708[:-1] + "; desistiu no Clausura, venez08:2029)",
+    **{("2006/07", c): _REB_0607 for c in ("Club Atlético Táchira", "Deportivo Valera")},
+}
+# VEN3-003: rebaixados pela regra de posição da página (2006/07 e 2007/08), conferidos com a edição seguinte. Ficam sem a
+# marca os que a regra tira mas jogam a Segunda B seguinte: 2007/08 UA Falcón e UCV Aragua (5ºs); 2006/07 Deportivo Táchira
+# (reservas), Orinoco FC e Hermandad Gallega (3 últimos do Apertura) e o Deportivo Gulima (jogou o Clausura no lugar do
+# Galicia)
+REB_POSICAO: dict[str, set[str]] = {"2006/07": {"Club Atlético Táchira", "Deportivo Valera"},
+                                    "2007/08": {"Unión Liga Municipal", "Universitario de Monagas"}}
 REBAIXADOS: dict[str, set[str]] = {}
 REBAIXADOS_FORA: dict[str, set[str]] = {}   # rebaixados_sul: nas fontes, mas jogam a edição seguinte
 
@@ -308,8 +425,16 @@ def gravar(eds: list[dict]) -> None:
         e, p = d["e"], d["p"]
         eid = id_edicao(e)
         fases = d["fases"]
-        ordem_f = sorted(fases, key=lambda f: (f.startswith("Desempate"), nivel_fase(f),
+        ordem_f = sorted(fases, key=lambda f: (f.startswith("Desempate"), nivel_fase(f, e.temporada),
                                                min((j["j"].linha for j in p["jogos"] if j["fase"] == f and j["j"]), default=0)))
+        # VEN3-014 (24/12/2026): com todas as fases datadas, a ordem é a da data do primeiro jogo de cada fase (a final do
+        # Apertura, em dezembro, vinha depois do Clausura, de fevereiro a maio)
+        d0 = {f: min((j["j"].data for j in p["jogos"] if j["fase"] == f and j["j"] and j["j"].data), default=None) for f in fases}
+        # fase sem data (o Clausura de 2010/11, da Wikipédia): a primeira data das fases do mesmo torneio
+        d0 = {f: d or min((d0[g] for g in fases if d0[g] and g.split(": ")[0] == f.split(": ")[0]), default=None)
+              for f, d in d0.items()}
+        if all(d0.values()):
+            ordem_f.sort(key=lambda f: (f.startswith("Desempate"), d0[f], nivel_fase(f, e.temporada)))
         for k, f in enumerate(ordem_f, 1):
             js = [j for j in p["jogos"] if j["fase"] == f]
             grupos = sorted({j["grupo"] for j in js if j["grupo"] and j["grupo"] != "Interzonal"})
@@ -632,15 +757,16 @@ def relatorio(eds: list[dict]) -> None:
               f"**Edições sem jogos ({n_sem}):** 1999/00 a 2003/04 (só o campeão e o vice da lista) e 2026.", "",
               "**Fora do escopo:** a 1ª fase da Tercera de 2019, 2023 e 2024 (ligas estaduais, com dezenas de clubes amadores): "
               "entra a fase nacional (a RSSSF dá o mata-mata final).", "",
-              "**Sem classificação final:** 2004/05 e 2012/13 a 2015 (sem campeão único) e 2016 a 2018 (as páginas da Wikipédia "
-              "trazem só parte dos jogos dos grupos e não têm a tabela da temporada inteira); o campeão e o vice ficam na "
-              "edição.", "",
+              "**Sem classificação final:** 2004/05 e 2012/13 a 2015 (sem campeão único). 2016 a 2018 (as páginas da "
+              "Wikipédia trazem só parte dos jogos dos grupos): classificação pela D-02 com os números das tabelas dos "
+              "grupos (D-197 A, 24/12/2026).", "",
               "**Times reservas:** os times B dos clubes da 1ª (Caracas FC B, Deportivo Táchira B...) entram como clube à parte, "
               "\"<clube> (reservas)\", como na ven-2; o nome sem o \"B\" numa temporada em que o time principal jogava a 1ª ou a "
               "2ª divisão (conferido nos pacotes da ven-1 e da ven-2) também é o time B (2005/06, 2013/14, 2016-2018).", "",
               "**Fontes:** RSSSF (seção do 3º nível das páginas anuais em `data/coleta/ven-1/rsssf/`): jogos e tabelas de 2004/05 "
-              "a 2010/11 e as fases finais da Tercera de 2016 a 2024. Wikipédia em espanhol (`data/coleta/ven-3/wikipedia/`): "
-              "jogos e tabelas da Segunda B de 2009/10 a 2011/12 e da Tercera de 2012/13 a 2018. A ESPN e o ogol não têm o 3º "
+              "a 2010/11 (e o Torneo de Ascenso y Permanencia de 2006, fase final de 2005/06) e as fases finais da Tercera de 2016, 2017, "
+              "2019, 2023 e 2024 (a página de 2018 repete a final de 2017). Wikipédia em espanhol (`data/coleta/ven-3/wikipedia/`): "
+              "jogos e tabelas da Segunda B de 2009/10 a 2011/12 e da Tercera de 2012/13 a 2018 (2018 inteira, com a final). A ESPN e o ogol não têm o 3º "
               "nível venezuelano.", "",
               "**Clubes:** a identidade segue a ven-1, a ven-copa e a ven-2 (`coleta/ven-2/clubes_ven2.py`), com as regras da "
               "ven-3 antes (`coleta/ven-3/clubes_ven3.py`); cidade e estado pelas listas de clubes da RSSSF e pelas tabelas de "
@@ -691,6 +817,9 @@ if __name__ == "__main__":
     WIKI.update(campeoes_wiki())
     from campeoes_wiki import artilheiros as artilheiros_wiki
     TOPS_FICHA.update(artilheiros_wiki())
+    # VEN3-015 (D-75, 24/12/2026): 2006/07 sem artilheiro: a ficha da Wikipédia dá Ricardo Ettari com 16, a RSSSF (venez07)
+    # 10 no Apertura e 15 no Clausura; as duas fontes não se conferem. O de 2008/09 (Jean Salazar, 11) bate com a RSSSF
+    TOPS_FICHA.pop("2006/07", None)
     from ler_rsssf import vices
     VICES.update(vices())
     from campeoes_wiki import vices as vices_wiki   # 2025 e 2026: a lista da RSSSF vai até 2024
@@ -709,6 +838,13 @@ if __name__ == "__main__":
     for _t, _cs in _reb.marcar.items():
         REBAIXADOS.setdefault(_t, set()).update(_cs)
     REBAIXADOS_FORA.update(_reb.fora)
+    # VEN3-001: no Torneo de Ascenso y Permanencia de 2006 o "Relegated" é dos clubes da 2ª que não ficaram nela (caem PARA o
+    # 3º nível): não é queda desta liga
+    REBAIXADOS_FORA["2005/06"] = REBAIXADOS_FORA.get("2005/06", set()) | {c for (t, c), o in OBS_CLASSIF.items()
+                                                                         if t == "2005/06" and o == _DA_2A}
+    for _t, _cs in REB_POSICAO.items():
+        REBAIXADOS.setdefault(_t, set()).update(_cs)
+        REBAIXADOS_FORA[_t] = REBAIXADOS_FORA.get(_t, set()) - _cs
     # revisão de 23/12/2026, item 7: linha com placar (ou de tabela) que o leitor comum não leu para o importador antes de
     # gravar, salvo as listadas com o motivo em explicacoes.LINHAS_NAO_LIDAS
     import explicacoes as _expl

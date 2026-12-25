@@ -76,7 +76,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0027,Always Ready,Jose Carlos Martines,1,,normal,RSSSF
 2023-0027,Always Ready,Jayro Hestefano Jean,16,,normal,RSSSF
 2023-0027,Always Ready,Julio Hector Herrera,74,,penalti,RSSSF
-2023-0027,Vaca Díez,Dennis Franklin Pinto 84pen] *League Cup,,,normal,RSSSF
+2023-0027,Vaca Díez,Dennis Franklin Pinto,84,,penalti,RSSSF
 2023-0029,Blooming,Cesar Alejandro Menacho,13,,normal,RSSSF
 2023-0029,Blooming,Gaston Rodriguez,46,,normal,RSSSF
 2023-0029,Universitario de Vinto,Victor Alonso Abrego,53,,normal,RSSSF
@@ -605,7 +605,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0107,Always Ready,Hector Damian Bobadilla,78,,normal,RSSSF
 2025-0107,ABB,Jhon Abel Mena,45,,normal,RSSSF
 2025-0108,Gualberto Villarroel,Jose Fernando Arismendi,24,,normal,RSSSF
-2025-0108,Gualberto Villarroel,Samuel Galindo 45+11pen,,,normal,RSSSF
+2025-0108,Gualberto Villarroel,Samuel Galindo,45,11,penalti,RSSSF
 2025-0108,Real Oruro,Yhon Jairo Villegas,55,,normal,RSSSF
 2025-0108,Real Oruro,Juan Sebastian Zeballos,81,,penalti,RSSSF
 2025-0109,Independiente Petrolero,Ademar Rivera,86,,normal,RSSSF
@@ -706,17 +706,17 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0065,Independiente Petrolero,Alan Mercado,61,,normal,Wikipédia (es)
 2026-0065,Independiente Petrolero,Roni Santos,63,,normal,Wikipédia (es)
 2026-0065,Independiente Petrolero,Willie Barbosa,90,5,penalti,Wikipédia (es)
-2026-0066,Always Ready,Javier Uzeda,42,,normal,Wikipédia (es)
-2026-0066,The Strongest,Luis Cueto,53,,normal,Wikipédia (es)
-2026-0067,Real Potosí,Igor Soares,7,,normal,Wikipédia (es)
-2026-0067,Real Potosí,Jefferson Rivas,22,,normal,Wikipédia (es)
-2026-0067,Real Potosí,Luis Ali,79,,normal,Wikipédia (es)
-2026-0067,Bolívar,Santiago Echeverría,25,,normal,Wikipédia (es)
-2026-0068,Oriente Petrolero,Julio Héctor Herrera,24,,normal,Wikipédia (es)
-2026-0068,Oriente Petrolero,Joffre Escobar,38,,normal,Wikipédia (es)
-2026-0068,Oriente Petrolero,José Flores,56,,normal,Wikipédia (es)
-2026-0068,Nacional Potosí,Diego Hoyos,70,,normal,Wikipédia (es)
-2026-0068,Nacional Potosí,Diego Hoyos,73,,normal,Wikipédia (es)
+2026-0066,Real Potosí,Igor Soares,7,,normal,Wikipédia (es)
+2026-0066,Real Potosí,Jefferson Rivas,22,,normal,Wikipédia (es)
+2026-0066,Real Potosí,Luis Ali,79,,normal,Wikipédia (es)
+2026-0066,Bolívar,Santiago Echeverría,25,,normal,Wikipédia (es)
+2026-0067,Oriente Petrolero,Julio Héctor Herrera,24,,normal,Wikipédia (es)
+2026-0067,Oriente Petrolero,Joffre Escobar,38,,normal,Wikipédia (es)
+2026-0067,Oriente Petrolero,José Flores,56,,normal,Wikipédia (es)
+2026-0067,Nacional Potosí,Diego Hoyos,70,,normal,Wikipédia (es)
+2026-0067,Nacional Potosí,Diego Hoyos,73,,normal,Wikipédia (es)
+2026-0068,Always Ready,Javier Uzeda,42,,normal,Wikipédia (es)
+2026-0068,The Strongest,Luis Cueto,53,,normal,Wikipédia (es)
 2026-0069,Aurora,Sebastián Viviani,6,,normal,Wikipédia (es)
 2026-0069,Aurora,Sebastián Viviani,20,,normal,Wikipédia (es)
 2026-0069,Aurora,Alan Terrazas,58,,normal,Wikipédia (es)

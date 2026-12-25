@@ -18061,7 +18061,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-apertura-0114,Palmaflor,Freddy Alessandro Abastoflor,7,,penalti,RSSSF
 2022-apertura-0114,Palmaflor,Jean-Christophe Bahebeck,15,,normal,RSSSF
 2022-apertura-0114,Palmaflor,Wesley Da Silva,93,,normal,RSSSF
-2022-apertura-0114,Universitario de Sucre,Vladimir Castellon 45+26,,,normal,RSSSF
+2022-apertura-0114,Universitario de Sucre,Vladimir Castellon,45,26,normal,RSSSF
 2022-apertura-0115,Oriente Petrolero,Facundo Ezequiel Suarez,26,,normal,RSSSF
 2022-apertura-0115,Real Santa Cruz,Marcos Emanuel Ovejero,71,,normal,RSSSF
 2022-apertura-0115,Real Santa Cruz,Marcos Emanuel Ovejero,94,,normal,RSSSF
@@ -18229,7 +18229,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-clausura-0031,The Strongest,Luciano Nahuel Ursino,78,,normal,RSSSF
 2022-clausura-0031,The Strongest,Jaime Dario Arrascaita,82,,normal,RSSSF
 2022-clausura-0032,Blooming,Jose Fernando Arismendi,24,,normal,RSSSF
-2022-clausura-0032,Blooming,Julio Hector Herrera 45+18pen,,,normal,RSSSF
+2022-clausura-0032,Blooming,Julio Hector Herrera,45,18,penalti,RSSSF
 2022-clausura-0032,Oriente Petrolero,Facundo Ezequiel Suarez,34,,normal,RSSSF
 2022-clausura-0032,Oriente Petrolero,Victor Hugo Dorrego,61,,normal,RSSSF
 2022-clausura-0033,Royal Pari,Jose Erik Correa,8,,penalti,RSSSF
@@ -18526,7 +18526,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-clausura-0135,Palmaflor,Adalid Terrazas,22,,normal,RSSSF
 2022-clausura-0135,Palmaflor,Gerardo Maximiliano Gomez,93,,normal,RSSSF
 2022-clausura-0136,Nacional Potosí,Christian Marcelo Alvarez,40,,normal,RSSSF
-2022-clausura-0136,Always Ready,Marcos Daniel Riquelme 45+13pen,,,normal,RSSSF
+2022-clausura-0136,Always Ready,Marcos Daniel Riquelme,45,13,penalti,RSSSF
 2022-clausura-0137,Palmaflor,Balamine Savane,12,,normal,RSSSF
 2022-clausura-0137,Palmaflor,Balamine Savane,71,,normal,RSSSF
 2022-clausura-0137,Palmaflor,Gerardo Maximiliano Gomez,94,,normal,RSSSF
@@ -19875,7 +19875,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0168,Independiente Petrolero,Daniel Guillermo Perozo,85,,normal,RSSSF
 2024-0169,Nacional Potosí,Victor Alonso Abrego,47,,normal,RSSSF
 2024-0169,Nacional Potosí,Andres Nicolas Landa,58,,contra,RSSSF
-2024-0169,Gualberto Villarroel,Hector Ronaldo Sanchez 45+11,,,normal,RSSSF
+2024-0169,Gualberto Villarroel,Hector Ronaldo Sanchez,45,11,normal,RSSSF
 2024-0170,Blooming,Othoniel Arce,2,,normal,RSSSF
 2024-0170,Blooming,Othoniel Arce,20,,normal,RSSSF
 2024-0170,Blooming,Daniel Aponte,78,,normal,RSSSF

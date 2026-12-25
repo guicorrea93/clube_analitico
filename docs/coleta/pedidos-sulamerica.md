@@ -2842,3 +2842,98 @@ ven-1.
    col-3, par-3, bol-3, arg-copa-liga, supercopas e copas da liga), com o cadastro de clubes da lista do item 6. Depois a
    parte 3 (médios e baixos, mais ven-2, bol-2, uru-3 e os pequenos da RC6) e a parte 4 (reconferência: CO-015 de 2018,
    RC5-149, RC5-152, ARG3-020, QU-005, ARG2-012).
+
+## Recado — parecer de 23/12, parte 2: decisões D-195 a D-209 e altos por competição — 25/12/2026
+
+1. **O que foi feito** (parecer da revisão de 23/12, pedido do Guilherme; a parte 1, código comum, é a 8c115538). Um
+   agente por país, sem mexer no código comum. Por país:
+   - **Chile:** D-198 A / CHI2-001 (campeão de 1954: O'Higgins Braden, clube à parte); D-199 B / CHI2-019 (1943-1948 como
+     "División de Ascenso"; entram 1946 Fortín Mapocho, 1950 Maestranza Central, 1951 Soinca Bata: 89 para 92 edições);
+     CHI2-020 (12 vices de 1935 a 1951 onde a es e a en concordam; 1947 fica só com a RSSSF); D-200 A / CHI2-021 e
+     CHI3-015 (Unión Santa Cruz = Deportes Santa Cruz na chi-1, chi-2, chi-3 e chi-copa); D-201 A (1985 com dois títulos,
+     com nota). chi-2: CHI2-010 (San Marcos 2021, 23 pontos do tribunal, 0-3 contra o Barnechea e W.O. do Cobreloa),
+     CHI2-015 (ano de fim de 1987-1990 e 2019-2021), CHI2-006 (promoção de 2021 e final de 2017 Transición contra a 1ª
+     divisão), CHI2-011 (bônus da Copa Polla 1979-1983), CHI2-022, Badminton 1971 (o "Lister Rossel 1-1 Bádminton" de
+     1972 é do San Luis), "Valparaíso Ferroviarios" 1963. Achado de quebra: um jogo da RSSSF saía quando a Wikipédia tinha
+     o mesmo par e placar em outra data; agora só a até 3 dias, e voltam 6 jogos de playoff (2020, 2021, 2023). Em parte:
+     CHI2-016 (só 2021). chi-3: CHI3-004 (1985 Apertura com 23 clubes; vice Soinca Bata), CHI3-003 (2026 com 14 clubes;
+     vice Colchagua), CHI3-014 (Ferroviarios de Victoria), CHI3-008 (desempate do título de 2024, Concepción campeão),
+     CHI3-009, CHI3-017, CHI3-006 (Estudiantes de Quilpué 1989, Tricolor Municipal 1993). Em parte: CHI3-005 (1984-1986;
+     faltam 1997 e 1998), CHI3-011 (1983-1993; falta 1994-1996).
+   - **Peru:** PER2-002 e PER2-003 (12 clubes cadastrados; 1930 e 1933 com classificação: Alianza Frigorífico e Unión
+     Carbone campeões, Alianza Cóndor e Sportivo Melgar vices; 1933 conta 3-2-1), PER2-021 (vices de 1920, 1928 e 1929),
+     D-206 A / PER2-009 (2008: uma linha do Ayacucho com os 27 jogos; vice Sport Águila para Ayacucho), D-207 A / PER2-011
+     (Deportivo Yurimaguas = Hijos de Yurimaguas; vices de 1994 e 1996), PER2-010 (2001 com 16 clubes; "Olímpico San
+     Luis" = Olímpico Somos Perú), PER2-017 e PER2-018 (UCV Moquegua = Deportivo Moquegua; o "Univ. César Vallejo
+     Moquegua" de 2024 é o César Vallejo, com o -2), PER2-016 (2011: San Marcos 1-5 U América), PER2-019, PER2-020,
+     PER2-022, PER2-023. per-3: PER3-001 (Molinos El Pirata = Pirata FC; campeão de 2018), PERTI-004 e PER3-007 (Sport
+     Pizarro = Sporting Pizarro), PER3-005, PER3-006 (+14 W.O. do Rauker FC 2025), PER3-002 (volta Carlos Stein 3-0
+     awd), PER3-010. per-1: PERTI-003 (o "_" dos sobrenomes compostos: 65 gols na per-1 e 14 no Torneo del Inca), RC5-133
+     (os 2 desempates de 1968 duplicados saíram). Copas: PERCB-001 (artilheiro de 2021 Yorleys Mena, 3 gols, RSSSF e
+     Wikipédia es). PERCL-001 sem troca (RSSSF e es dão 06/10; nota na edição).
+   - **Venezuela:** D-196 A / VEN3-001 (Torneo de Ascenso y Permanencia 2006 como fase final de 2005/06: +62 jogos),
+     VEN3-002 (final de 2018: Alianza Monay 2-1 e 2-1 Ciudad Vinotinto, 25/11 e 02/12/2018), D-197 A / VEN3-013 (2016, 2017
+     e 2018 com classificação: 42, 45 e 49 linhas), VEN3-007 (Fundación Lara Deportiva = Barquisimeto SC, campeão de
+     2019), VEN3-008, VEN3-009, VEN3-010 (UD Lara 2012, Atlético Zulia de Lagunillas e Deportivo Valera com cadastro
+     próprio), VEN3-016, VEN3-017, VEN3-005 (Minet = Parcell), VEN3-006 (pênaltis de 2023), VEN3-003 (2006/07 e 2007/08 por
+     posição), VEN3-011, VEN3-012, VEN3-014, VEN3-015. Titanes de Guanare (ven-2 2025) conferido: é o mesmo Titanes FC.
+   - **Equador:** D-202 B / ECU3-015 (1977: Milagro SC campeão, América de Ambato vice; vices de 1978-1982 pela es; 1975,
+     1976, 2000 e 2001 com a RSSSF e a divergência na nota), D-203 B / ECU3-018 (1971, 1972 e 1974 com aviso e coluna
+     `oficial` = "não" no edicoes.csv, como a ven-1), homônimos separados pelo artigo do link (Patria de Los Ríos 2025-26,
+     Brasilia de Cotopaxi 2014, La Cantera de Imbabura 2024, Politécnico de Manabí 2023-26, Deportivo Santo Domingo 2026,
+     Primero de Mayo de Bolívar 2013 e 2018), ECU3-008, ECU3-009, ECU3-012, ECU3-013 (tabelas das zonas de 2005-2010 na
+     conferência), ECU3-014 (2011 com classificação, 39 linhas), ECU3-019 a ECU3-022, ECU3-024. Conferidos sem troca:
+     Deportivo Quevedo (CD = CSCD), Alianza "(Ecuador)" = "(Guano)".
+   - **Colômbia:** D-204 B / COL3-001 e COL3-002 (entram 1992, Deportes Quindío reservas e Ferro Club = Santa Rosa de Cabal
+     FC, e 2002, Expreso Rojo e Once Caldas reservas; 2005 fora), D-205 B / COL3-003 (2000: Deportivo El Cerrito campeão,
+     sem vice; Boyacá Chicó na observação), COL3-004, COL3-005 (vice de 1991 Deportes Dinastía reservas), COL3-006,
+     COL3-007, COL3-008 (explicacoes.py da col-3 sem o que era da col-2), COL3-009, COL3-010. COL3-011: não é erro (nota).
+     COLSC-001 (67 de 67 gols da col-supercopa com autor, pela Wikipédia en).
+   - **Paraguai:** PAR3-003, PAR3-004 (D-75), PAR3-005, PAR3-006 (2011 e 2014 com classificação), PAR3-007, PAR3-008,
+     PAR2-005 (1999 pela liguilla).
+   - **Bolívia:** D-208 A (2015 e 2016 campeão declarado, com nota), D-209 A (Escara = Deportivo Escara), BOL3-001 (2013:
+     Calleja 3º), BOL3-002 (campeão de 2012 Real Trópico, outro clube pela D-29 a 2; na bol-2 de 2012/13 em diante),
+     BOL3-003 e BOL2-014 (ABB de La Paz; Atlético Pompeya de Trinidad; Gualberto Villarroel de Oruro), BOL3-005, BOL3-007,
+     BOLCL-001 a BOLCL-003, BOLPO-001 (pênaltis de 2010: 3-4 para o Bolívar), BOL2-004, BOL2-005, BOL2-006, BOL2-013.
+   - **Argentina e Uruguai:** D-195 B (a Copa de la Superliga, 2019 e 2020, virou a competição `arg-copa-superliga`; a
+     `arg-copa-liga` fica com 2020-2024), ARGCL-004 (2 jogos em 22/03/2021), ARGCL-006, ARGCL-005 (o que faltava),
+     ARGCC-001 (edição "2014"), ARGCC-002, ARGSC-002 (estádios), ARGTC-001 (Trofeo de Campeones 2020 com 3 clubes),
+     ARGTC-004, URUSC-002 (autores de 2025). De quebra: os 901 jogos da arg-3 de 2012/13 e 2026, da Wikipédia es, estavam
+     com fonte "RSSSF".
+2. **Commit:** o deste recado (`Parecer da revisão de 23/12, América do Sul, parte 2: decisões e altos`).
+3. **Teste de carga:** os pacotes mudados passam nos dois testes, rodados pelos agentes e por mim numa amostra de 11
+   (chi-2, chi-3, per-2, per-3, ven-3, ecu-3, col-3, bol-2, bol-3, arg-copa-superliga, arg-copa-liga).
+4. **Pedidos ao banco/painel (agente 1):**
+   - carregar a competição nova `arg-copa-superliga` e recarregar a `arg-copa-liga` (perde 2019 e a Superliga 2020); em
+     `futebol/relacoes_inventario.py`, ("", "Copa de la Superliga") vai para `arg-copa-superliga`, e o comentário que diz
+     que a `arg-copa-liga` tem 2019 sai; ARGCL-007 e ARGTC-002 seguem com o agente 1;
+   - recarregar as que estão no banco e mudaram: `chi-copa` (o Unión Santa Cruz, id 2534, vira Deportes Santa Cruz, 2429),
+     `per-1` e `per-2` (saem Deportivo Yurimaguas 6455, UCV Moquegua 9336 e Olímpico San Luis; ficam Hijos de Yurimaguas
+     9314 e Deportivo Moquegua 9308; per-1 1968 com 2 jogos a menos), `bol-1`, `bol-2` (cidades da ABB, Atlético Pompeya,
+     Gualberto Villarroel e Enrique Happ 9588; Real Trópico novo), `par-2`, `ven-copa` e `ecu-copa` (cidades);
+   - coluna nova `oficial` no edicoes.csv da ecu-3 (como a ven-1).
+5. **Decisões:** nenhuma nova. BOL2-015 e BOL2-016 seguem esperando as decisões BOL2-D1 e BOL2-D2.
+6. **O que não deu:**
+   - Chile: CHI2-016 (2023-2024), CHI2-017, CHI2-018 (artilheiros), CHI2-023, CHI2-024 (código comum), CHI2-025 (anexo não
+     baixado), CHI2-026, CHI3-005 (1997-1998), CHI3-011 (1994-1996), CHI3-013, CHI3-018, Arturo Prat 1998, CHISC-002 e
+     CHICL-001 (código comum das copas).
+   - Peru: os 17 jogos "FALTA NA COLETA" da per-1; PER3-008 e PER3-011 (3ª fonte); PERCL-002 (o importador comum das
+     copas não grava autores de 2ª fonte); PERCL-003 (3ª fonte para o minuto).
+   - Bolívia e Paraguai: BOL3-006 (imprensa), BOL2-002, BOL2-003, BOL2-008, BOL2-009, BOL2-019, PAR2-020 (3ª fonte).
+   - Para a próxima parte, no código comum: local dos jogos e autores de 2ª fonte no `copa_rsssf`; nome de estádio com
+     número ("15 de Abril"); nota de pênaltis nas copas; data no cabeçalho com texto (CHI2-024); "lt"/"bt" como W.O.; o
+     `nomes_fonte` do PELO_LINK; ordem do grupo do rebaixamento pela tabela dele.
+7. **Onde a revisão deve olhar primeiro:**
+   - PAR3-002: não mudei; as duas tabelas (para06:1139/1142 e Wikipédia) dão o Resistencia com 34 pontos, a vitória de
+     mesa; com o 1-0 de campo ficaria com 31, contra as duas;
+   - ven-3 2016 e 2017: 16 e 8 rebaixados, pela lista "Descendidos" da Wikipédia es da temporada seguinte;
+   - os 6 jogos de playoff da chi-2 que voltaram, as datas de 1987-1990, 2019 e 2020 e a ordem nova da chi-3 de 1987-1993,
+     2018 e 2019;
+   - as divergências de tabela que apareceram na ecu-3 em 2006 e 2007 (zonas na conferência);
+   - os campeões e vices novos e trocados (44 linhas em edicoes.csv): chi-2 1954 e 1935-1951, chi-3 1985 Apertura e
+     2026, per-2 1920-1930, 2008, per-3 2018, ven-3 2019, ecu-3 1977-1982, col-3 1991, 1992, 2000, 2002, bol-3 2012;
+   - possíveis jogos repetidos na per-1: 1975 Universitario 1-3 Atlético Grau (peru75:43 e 494); 1996 Cienciano x Melgar e
+     Sporting Cristal x La Loretana.
+8. **Próximo:** parte 3, os médios e baixos que restam, mais ven-2, bol-2 e uru-3 e os pequenos da RC6 (RC5-028, RC5-134
+   a RC5-137, PAR2-020, BOL1-010, ECU2-006), com os consertos do código comum do item 6. Depois a parte 4 (reconferência:
+   CO-015 de 2018, RC5-149, RC5-152, ARG3-020, QU-005, ARG2-012).

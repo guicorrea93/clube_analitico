@@ -7,18 +7,18 @@ temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,formato,camp
 1917,1917,1917,Segunda División 1917,,2,sem jogos (só a tabela final),Sportivo Lima,Asociación Alianza,,só o campeão e o vice (lista da RSSSF)
 1918,1918,1918,Segunda División 1918,,2,sem jogos (só a tabela final),Sport Sáenz Peña,Sport Huascar,,só o campeão e o vice (lista da RSSSF)
 1919,1919,1919,Segunda División 1919,,2,sem jogos (só a tabela final),Teniente Ruiz,Association FBC,,só o campeão e o vice (lista da RSSSF)
-1920,1920,1920,Segunda División 1920,,2,sem jogos (só a tabela final),Unión Barranco,,,só o campeão e o vice (lista da RSSSF)
+1920,1920,1920,Segunda División 1920,,2,sem jogos (só a tabela final),Unión Barranco,Unión Miraflores,,só o campeão e o vice (lista da RSSSF)
 1922,1922,1922,Segunda División 1922,,2,sem jogos (só a tabela final),Atlético Peruano,Sport Juan Bielovucic,,só o campeão e o vice (lista da RSSSF)
 1923,1923,1923,Segunda División 1923,,2,sem jogos (só a tabela final),Association FBC,Sporting Fry,,só o campeão e o vice (lista da RSSSF)
 1924,1924,1924,Segunda División 1924,,2,sem jogos (só a tabela final),Sportivo Lima,Asociación Alianza,,só o campeão e o vice (lista da RSSSF)
 1925,1925,1925,Segunda División 1925,,2,sem jogos (só a tabela final),Teniente Ruiz,Deportivo Nacional,,só o campeão e o vice (lista da RSSSF)
 1926,1926,1926,División Intermedia 1926,,2,sem jogos (só a tabela final),Asociación Alianza,Santa Catalina,,só o campeão e o vice (lista da RSSSF)
-1928,1928,1928,División Intermedia 1928,,2,sem jogos (só a tabela final),Sporting Tabaco,,,só o campeão e o vice (lista da RSSSF)
-1929,1929,1929,División Intermedia 1929,,2,sem jogos (só a tabela final),Sportivo Uruguay,,,só o campeão e o vice (lista da RSSSF)
-1930,1930,1930,División Intermedia 1930,,2,sem jogos (só a tabela final),Alianza Frigorífico,,RSSSF,só as tabelas (RSSSF)
+1928,1928,1928,División Intermedia 1928,,2,sem jogos (só a tabela final),Sporting Tabaco,Unión Estrella,,só o campeão e o vice (lista da RSSSF)
+1929,1929,1929,División Intermedia 1929,,2,sem jogos (só a tabela final),Sportivo Uruguay,Intelectual Raymondi,,só o campeão e o vice (lista da RSSSF)
+1930,1930,1930,División Intermedia 1930,20,2,sem jogos (só a tabela final),Alianza Frigorífico,Alianza Cóndor,RSSSF,só as tabelas (RSSSF)
 1931,1931,1931,División Intermedia 1931,,2,sem jogos (só a tabela final),Mariscal Sucre,Sport Progreso,,só o campeão e o vice (lista da RSSSF)
 1932,1932,1932,División Intermedia 1932,,2,sem jogos (só a tabela final),Mariscal Sucre,Sport Boys,,só o campeão e o vice (lista da RSSSF)
-1933,1933,1933,División Intermedia 1933,,3,sem jogos (só a tabela final),Unión Carbone,Sportivo Melgar,RSSSF,só as tabelas (RSSSF)
+1933,1933,1933,División Intermedia 1933,18,3,sem jogos (só a tabela final),Unión Carbone,Sportivo Melgar,RSSSF,só as tabelas (RSSSF)
 1934,1934,1934,División Intermedia 1934,,2,sem jogos (só a tabela final),Sport Progreso,Sportivo Melgar,,só o campeão e o vice (lista da RSSSF)
 1936,1936,1936,Primera División B 1936,,2,sem jogos (só a tabela final),Telmo Carbajo,,,só o campeão (lista da RSSSF)
 1939,1939,1939,Primera División B 1939,,2,sem jogos (só a tabela final),Alianza Lima,,,só o campeão (lista da RSSSF)
@@ -69,21 +69,21 @@ temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,formato,camp
 1991,1991,1991,Segunda Profesional 1991,,2,sem jogos (só a tabela final),Enrique Lau Chun,Deportivo Zúñiga,,só o campeão e o vice (lista da RSSSF)
 1992,1992,1992,Segunda Profesional 1992,,2,sem jogos (só a tabela final),Unión Huaral,,,só o campeão e o vice (lista da RSSSF)
 1993,1993,1993,Segunda Profesional 1993,12,2,sem jogos (só a tabela final),Ciclista Lima,Guardia Republicana,RSSSF,só as tabelas (RSSSF)
-1994,1994,1994,Segunda Profesional 1994,12,2,sem jogos (só a tabela final),Unión Huaral,Deportivo Yurimaguas,RSSSF,só as tabelas (RSSSF)
+1994,1994,1994,Segunda Profesional 1994,12,2,sem jogos (só a tabela final),Unión Huaral,Hijos de Yurimaguas,RSSSF,só as tabelas (RSSSF)
 1995,1995,1995,Segunda Profesional 1995,12,3,sem jogos (só a tabela final),Guardia Republicana,Deportivo Zúñiga,RSSSF,só as tabelas (RSSSF)
-1996,1996,1996,Segunda Profesional 1996,12,3,sem jogos (só a tabela final),Alcides Vigo,Deportivo Yurimaguas,RSSSF,só as tabelas (RSSSF)
+1996,1996,1996,Segunda Profesional 1996,12,3,sem jogos (só a tabela final),Alcides Vigo,Hijos de Yurimaguas,RSSSF,só as tabelas (RSSSF)
 1997,1997,1997,Segunda Profesional 1997,14,3,sem jogos (só a tabela final),Lawn Tennis,Bella Esperanza,RSSSF,só as tabelas (RSSSF)
 1998,1998,1998,Segunda Profesional 1998,11,3,pontos corridos + desempate,Hijos de Yurimaguas,Alcides Vigo,RSSSF,
 1999,1999,1999,Segunda Profesional 1999,12,3,pontos corridos + desempate,América Cochahuayco,Sporting Cristal (reservas),RSSSF,
 2000,2000,2000,Segunda Profesional 2000,14,3,pontos corridos + desempate,Deportivo Coopsol,Alcides Vigo,RSSSF,
-2001,2001,2001,Segunda Profesional 2001,18,3,pontos corridos + desempate,Alcides Vigo,AELU,RSSSF,
+2001,2001,2001,Segunda Profesional 2001,16,3,pontos corridos + desempate,Alcides Vigo,AELU,RSSSF,
 2002,2002,2002,Segunda Profesional 2002,16,3,pontos corridos,Unión Huaral,Defensor Villa del Mar,RSSSF,
 2003,2003,2003,Segunda Profesional 2003,13,3,pontos corridos,Sport Coopsol,Sporting Cristal (reservas),RSSSF,
 2004,2004,2004,Segunda Profesional 2004,12,3,pontos corridos,Olímpico Somos Perú,Deportivo Municipal,RSSSF,
 2005,2005,2005,Segunda Profesional 2005,12,3,pontos corridos,Olímpico Somos Perú,Deportivo Coopsol,RSSSF,
 2006,2006,2006,Segunda Profesional 2006,12,3,2 grupos,Deportivo Municipal,Universidad San Marcos,RSSSF,
 2007,2007,2007,Segunda Profesional 2007,11,3,pontos corridos + desempate,César Vallejo,Atlético Minero,RSSSF,
-2008,2008,2008,Segunda Profesional 2008,11,3,pontos corridos,Total Chalaco,Sport Águila,RSSSF,
+2008,2008,2008,Segunda Profesional 2008,10,3,pontos corridos,Total Chalaco,Ayacucho,RSSSF,
 2009,2009,2009,Segunda Profesional 2009,12,3,pontos corridos,Sport Boys,Cobresol,RSSSF,
 2010,2010,2010,Segunda Profesional 2010,10,3,pontos corridos,Cobresol,Sport Áncash,RSSSF,
 2011,2011,2011,Segunda Profesional 2011,10,3,pontos corridos + desempate,José Gálvez,Deportivo Coopsol,RSSSF,

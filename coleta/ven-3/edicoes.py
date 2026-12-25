@@ -54,6 +54,8 @@ class Edicao:
     torneio: str = ""                   # (não usado)
     sem_campeao: bool = False           # edição sem campeão único (2004/05; Tercera 2012/13 a 2015)
     vice: str = ""                      # vice fora da lista da RSSSF (2026: Wikipédia)
+    # (página, linha inicial, linha final, fase): fase dos jogos e tabelas dessas linhas, quando o título não basta (2005/06)
+    fase_linhas: list[tuple[str, int, int, str]] = field(default_factory=list)
 
     @property
     def pontos_vitoria(self) -> int:
@@ -86,14 +88,22 @@ _FINAIS = {2016: ("venez2016", 1337, 1395), 2017: ("venez2017", 803, 860), 2018:
 EDICOES: list[Edicao] = [
     *[_e(_t(a), a, a + 1, [], f"Torneo Aspirantes {_t(a)}", obs=_SO_CAMPEAO) for a in range(1999, 2004)],
     _e("2004/05", 2004, 2005, [_TRECHOS[2004]], "Torneo Aspirantes 2004/05", sem_campeao=True, obs=_SEM_CAMPEAO),
-    _e("2005/06", 2005, 2006, [_TRECHOS[2005]], "Torneo Aspirantes 2005/06"),
+    # VEN3-001, D-196 A (24/12/2026): o "Torneo de Ascenso y Permanencia" de 2006 (venez06 1295-1511: dois grupos de 6, com
+    # os vencedores dos grupos do Aspirantes e os 6 piores do Apertura da 2ª divisão, e a final Zulia FC x Iberoamericano)
+    # é a fase final da edição: é ela que dá o título da lista
+    _e("2005/06", 2005, 2006, [("venez06", 1295, 1512), _TRECHOS[2005]], "Torneo Aspirantes 2005/06",
+       fase_linhas=[("venez06", 1295, 1501, "Fase final")]),
     *[_e(_t(a), a, a + 1, [_TRECHOS[a]], f"Segunda División B {_t(a)}", wiki=_w(a), wiki_fases=set()) for a in range(2006, 2011)],
     _e("2011/12", 2011, 2012, [], "Segunda División B 2011/12", wiki="2011-12"),
     *[_e(_t(a), a, a + 1, [], f"Tercera División {_t(a)}", wiki=_w(a), sem_campeao=True, obs=_SEM_CAMPEAO)
       for a in range(2012, 2015)],
     _e("2015", 2015, 2015, [], "Tercera División 2015 (Torneo de Adecuación)", wiki="2015", sem_campeao=True,
        obs="Torneo de Adecuación: semestre de transição para o calendário anual; " + _SEM_CAMPEAO),
-    *[_e(str(a), a, a, [_FINAIS[a]], f"Tercera División {a}", wiki=str(a), wiki_fases=set()) for a in (2016, 2017, 2018)],
+    *[_e(str(a), a, a, [_FINAIS[a]], f"Tercera División {a}", wiki=str(a), wiki_fases=set()) for a in (2016, 2017)],
+    # VEN3-002 (24/12/2026): a venez2018 repete a final de 2017 (Madeira Club Lara x Atlético Furrial, 03/12 e 13/12): a de
+    # 2018 vem da Wikipédia em espanhol (Alianza Monay 2-1 e 2-1 Ciudad Vinotinto, 25/11 e 02/12/2018, os placares da lista
+    # da RSSSF); a edição fica só com a Wikipédia
+    _e("2018", 2018, 2018, [], "Tercera División 2018", wiki="2018"),
     *[_e(str(a), a, a, [_FINAIS[a]], f"Tercera División {a}") for a in (2019, 2023, 2024)],
     _e("2026", 2026, 2026, [], "Tercera División 2026", campeao_rsssf="César Maita", vice="HG Sport",
        obs="só o campeão e o vice (lista do artigo \"Tercera División de Venezuela\" da Wikipédia em espanhol; a lista da "
@@ -107,7 +117,7 @@ _POR["2004/05"].fases = [(r"^Final Phase$", "Segunda fase")]
 _POR["2010/11"].wiki_fases = {"Clausura", "Clausura: Fase final"}
 # 2016-2018: a fase de grupos (Apertura, Clausura) e os quadrangulares pela Wikipédia; a final pela RSSSF
 for _a in ("2016", "2017", "2018"):
-    _POR[_a].wiki_fases = {"Apertura", "Clausura", "Quadrangulares finais"}
+    _POR[_a].wiki_fases = {"Apertura", "Clausura", "Quadrangulares finais"} | (set() if _POR[_a].trechos else {"Final"})
     _POR[_a].fases = [(r"^Liguilla$", "Quadrangulares finais")]
 # time principal escrito sem o "B" numa temporada em que ele jogava a 1ª ou a 2ª divisão (conferido nos pacotes da ven-1 e da
 # ven-2): é o time B

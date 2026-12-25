@@ -4,23 +4,23 @@ Gerado por coleta/comum-sulamerica/copa_rsssf.py (configuração em coleta/col-s
 
 | Temporada | Jogos | Fases | Campeão | Vice | Wikipédia | Gols com autor |
 |---|---|---|---|---|---|---|
-| 2012 | 2 | Final | Atlético Nacional | Junior de Barranquilla | Atlético Nacional | 0 de 7 |
-| 2013 | 2 | Final | Independiente Santa Fe | Millonarios | Santa Fe | 0 de 4 |
-| 2014 | 2 | Final | Deportivo Cali | Atlético Nacional | Deportivo Cali | 0 de 4 |
-| 2015 | 2 | Final | Independiente Santa Fe | Atlético Nacional | Santa Fe | 0 de 5 |
-| 2016 | 2 | Final | Atlético Nacional | Deportivo Cali | Atlético Nacional | 0 de 5 |
-| 2017 | 2 | Final | Independiente Santa Fe | Independiente Medellín | Santa Fe | 0 de 1 |
-| 2018 | 2 | Final | Millonarios | Atlético Nacional | Millonarios | 0 de 3 |
-| 2019 | 2 | Final | Junior de Barranquilla | Deportes Tolima | Junior | 0 de 4 |
-| 2020 | 2 | Final | Junior de Barranquilla | América de Cali | Junior | 0 de 5 |
-| 2021 | 2 | Final | Independiente Santa Fe | América de Cali | Santa Fe | 0 de 8 |
-| 2022 | 2 | Final | Deportes Tolima | Deportivo Cali | Deportes Tolima | 0 de 3 |
-| 2023 | 2 | Final | Atlético Nacional | Deportivo Pereira | Atlético Nacional | 0 de 8 |
-| 2024 | 2 | Final | Millonarios | Junior de Barranquilla | Millonarios | 0 de 3 |
-| 2025 | 2 | Final | Atlético Nacional | Atlético Bucaramanga | Atlético Nacional | 0 de 2 |
-| 2026 | 2 | Final | Independiente Santa Fe | Junior de Barranquilla | Santa Fe | 0 de 5 |
+| 2012 | 2 | Final | Atlético Nacional | Junior de Barranquilla | Atlético Nacional | 7 de 7 |
+| 2013 | 2 | Final | Independiente Santa Fe | Millonarios | Santa Fe | 4 de 4 |
+| 2014 | 2 | Final | Deportivo Cali | Atlético Nacional | Deportivo Cali | 4 de 4 |
+| 2015 | 2 | Final | Independiente Santa Fe | Atlético Nacional | Santa Fe | 5 de 5 |
+| 2016 | 2 | Final | Atlético Nacional | Deportivo Cali | Atlético Nacional | 5 de 5 |
+| 2017 | 2 | Final | Independiente Santa Fe | Independiente Medellín | Santa Fe | 1 de 1 |
+| 2018 | 2 | Final | Millonarios | Atlético Nacional | Millonarios | 3 de 3 |
+| 2019 | 2 | Final | Junior de Barranquilla | Deportes Tolima | Junior | 4 de 4 |
+| 2020 | 2 | Final | Junior de Barranquilla | América de Cali | Junior | 5 de 5 |
+| 2021 | 2 | Final | Independiente Santa Fe | América de Cali | Santa Fe | 8 de 8 |
+| 2022 | 2 | Final | Deportes Tolima | Deportivo Cali | Deportes Tolima | 3 de 3 |
+| 2023 | 2 | Final | Atlético Nacional | Deportivo Pereira | Atlético Nacional | 8 de 8 |
+| 2024 | 2 | Final | Millonarios | Junior de Barranquilla | Millonarios | 3 de 3 |
+| 2025 | 2 | Final | Atlético Nacional | Atlético Bucaramanga | Atlético Nacional | 2 de 2 |
+| 2026 | 2 | Final | Independiente Santa Fe | Junior de Barranquilla | Santa Fe | 5 de 5 |
 
-**Sobre a competição:** Supercopa oficial da Dimayor (Superliga Postobón 2012-2015, Superliga Águila 2016-2020, Superliga BetPlay desde 2021), em ida e volta entre os campeões do Apertura e do Finalización do ano anterior, desde 2012; quando um clube ganhou os dois torneios (2013) ou houve um torneio só (2020), entrou o melhor da reclasificación. A edição tem o ano do troféu. Jogos, datas, placares e pênaltis da RSSSF (colsupcuphist.html), conferidos com as páginas das edições na Wikipédia em espanhol; sem autores dos gols, estádio nem público (a RSSSF não traz).
+**Sobre a competição:** Supercopa oficial da Dimayor (Superliga Postobón 2012-2015, Superliga Águila 2016-2020, Superliga BetPlay desde 2021), em ida e volta entre os campeões do Apertura e do Finalización do ano anterior, desde 2012; quando um clube ganhou os dois torneios (2013) ou houve um torneio só (2020), entrou o melhor da reclasificación. A edição tem o ano do troféu. Jogos, datas, placares e pênaltis da RSSSF (colsupcuphist.html), conferidos com as páginas das edições na Wikipédia em espanhol; autores dos gols pelas páginas das edições na Wikipédia em inglês, nos jogos em que a soma fecha com o placar; sem estádio nem público (a RSSSF não traz).
 
 **Observações por edição:**
 

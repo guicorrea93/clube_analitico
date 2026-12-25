@@ -29,7 +29,7 @@ import rebaixados_sul  # noqa: E402
 from clubes_col3 import CLUBES, clube  # noqa: E402
 from conferir import conferir_tabelas, eh_mata, preparar, soma  # noqa: E402
 from edicoes import EDICOES, PACOTE, RELATORIO, SLUG, Edicao, PASTA_DADOS  # noqa: E402
-from explicacoes import CORRIGE, EXPLICACOES, EXTRAS  # noqa: E402
+from explicacoes import CORRIGE, EXPLICACOES, EXTRAS, TABELAS_SEM_GOLS  # noqa: E402
 from ler_rsssf import campeoes, ranking, fim_padrao, linhas as linhas_rsssf  # noqa: E402
 from rsssf_sul import chave  # noqa: E402
 
@@ -148,6 +148,8 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
     """Classificação final: a tabela publicada que traz todos os clubes e fecha com os jogos (ordem oficial, pontos com
     punições); sem ela, calculada (fase alcançada, pontos, saldo, gols pró). O campeão da lista oficial fica em 1º."""
     pv = e.pontos_vitoria
+    if e.temporada in TABELAS_SEM_GOLS:   # COL3-006 e COL3-007: a tabela final da RSSSF sem gols (2003 e 2007)
+        return _tabelas_sem_gols(e)
     if p.get("ranking"):   # "Final Ranking" da RSSSF: a ordem oficial; os números são os dos jogos (sem jogos, em branco)
         ordem = {c: k for k, (_, c, _) in enumerate(p["ranking"])}
         nota = {c: nt for _, c, nt in p["ranking"]}
@@ -208,10 +210,50 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
     return linhas
 
 
+def _tabelas_sem_gols(e: Edicao) -> list[dict]:
+    """Classificação pelas tabelas da RSSSF sem as colunas de gols (explicacoes.TABELAS_SEM_GOLS: "1.Once Caldas  3  3  0  0
+    9"), na ordem dada: a fase final primeiro e, abaixo, os eliminados de cada grupo (D-02); um clube não se repete. Gols
+    em branco; a punição ou o bônus, pela conta V x pontos por vitória + E (nenhum nas duas edições)."""
+    linhas, vistos = [], set()
+    for pag, ini, fim, rotulo in TABELAS_SEM_GOLS[e.temporada]:
+        ls = linhas_rsssf(pag)
+        for n in range(ini, fim):
+            m = re.match(r"^\s*(\d{1,2})\.(\S.*?\S)\s{2,}(\d+)\s+(\d+)\s+(\d+)\s+(\d+)\s+(\d+)(\s+\S.*)?\s*$", ls[n])
+            if not m:
+                continue
+            nome = m.group(2).strip()
+            c = e.nomes.get(re.sub(r"\s*\([^)]*\)$", "", nome))
+            if c and c not in CLUBES and c.endswith(" (reservas)"):   # time reserva ainda sem cadastro: o clube() o cria
+                c = clube(c[: -len(" (reservas)")] + " B", e.ano_inicio)
+            c = c or clube(nome, e.ano_inicio)
+            assert c, f"{e.temporada}: clube da tabela {pag}:{n} não reconhecido: {nome}"
+            jj, v, em, d, pts = (int(m.group(k)) for k in range(3, 8))
+            assert v + em + d == jj, f"{pag}:{n}: V+E+D diferente de J"
+            if c in vistos:
+                continue
+            vistos.add(c)
+            aj = pts - (v * e.pontos_vitoria + em)
+            linhas.append({"clube": c, "nome": nome, "j": jj, "v": v, "e": em, "d": d, "gp": None, "gc": None, "pts": pts,
+                           "ajuste": aj, "aj_motivo": "punição/bônus de pontos (tabela publicada)" if aj else "",
+                           "obs": f"números da tabela do {rotulo} (sem gols)",
+                           "fonte": f"RSSSF ({pag}, linha {n}; tabela sem gols)"})
+    for k, r in enumerate(linhas, 1):
+        r["pos"] = k
+    return linhas
+
+
 VICES: dict[str, str] = {}
 # D-57 a (04/12/2026, COL2-002): o vice de 2002 é o Alianza Petrolera, finalista da Primera B na lista homologada pela Dimayor
 # (Wikipédia es: final Centauros 0-0 e 1-0); a RSSSF dá o Deportes Tolima B, time reserva que não podia subir
-VICE_DECIDIDO: dict[str, str] = {}
+VICE_DECIDIDO: dict[str, str] = {
+    # COL3-005 (23/12/2026): o vice de 1991 é o time reserva do Dinastía (Wikipédia em espanhol: Deportes Dinastía "B"); o
+    # profissional jogava a Primera B de 1991
+    "1991": "Deportes Dinastía B",
+    # D-205 B (23/12/2026, COL3-003): 2000 sem vice (a RSSSF dá o Real San Jorge, a Wikipédia o Atlético Bucaramanga B)
+    "2000": "",
+}
+# edições sem classificação (D-205 B: 2000, só o começo de um grupo semifinal; o campeão e a observação na edição)
+SEM_CLASSIF = {"2000"}
 OBS_CLASSIF: dict[tuple[str, str], str] = {}
 REBAIXADOS: dict[str, set[str]] = {}
 REBAIXADOS_FORA: dict[str, set[str]] = {}   # rebaixados_sul: nas fontes, mas jogam a edição seguinte
@@ -247,9 +289,12 @@ def gravar(eds: list[dict]) -> None:
         "slug": SLUG, "nome": "Terceira Divisão Colombiana", "nome_curto": "Colombiano 3ª div.", "tipo": "liga", "nivel": 3,
         "pais": "COL", "pais_nome": "Colômbia", "regiao": None, "confederacao": "CONMEBOL", "rotulo_painel": "Colombiano 3ª divisão",
         "menu_painel": "Colômbia · 3ª divisão", "do_painel": "da 3ª divisão colombiana", "o_painel": "a 3ª divisão colombiana",
-        "observacao": "Categoría Primera C, 3º nível colombiano: 1991-2010 pela lista da RSSSF (1992, 2002 e 2005 sem "
-                      "torneio na RSSSF; até 2002 o campeão subia à Primera B) e 2021-2026, de volta como torneio nacional "
-                      "amador sem acesso, pela Wikipédia em espanhol. Só o campeão e o vice; jogos só de 2000 e 2007 (parciais)."},
+        "observacao": "Categoría Primera C, 3º nível colombiano: 1991-2010 pela lista da RSSSF, com 1992 e 2002 (não "
+                      "disputados para a RSSSF) e o campeão de 2000 pela Wikipédia em espanhol; 2005 fica fora. 1991 sem "
+                      "acesso; de 1992 a 2002 o campeão subia à Primera B (os times B vendiam a vaga); sem acesso de 2003 a "
+                      "2010. De volta em 2021-2026 como torneio nacional amador sem acesso, pela Wikipédia em espanhol. Quase "
+                      "só o campeão e o vice; jogos só de 2000 e 2007 (parciais); classificação de 2003 e 2007 pelas tabelas "
+                      "finais da RSSSF."},
         ensure_ascii=False, indent=1), encoding="utf-8")
     L = defaultdict(list)
     nomes_fonte: dict[str, dict[str, list[int]]] = defaultdict(lambda: defaultdict(list))
@@ -390,15 +435,20 @@ def gravar(eds: list[dict]) -> None:
                                   "; ".join(o for o in obs if o)])
         # classificação final; col-3: sem ela quando o campeão da lista não está nos jogos (2000: só o começo de um grupo
         # semifinal): o campeão e o vice vêm da lista (edicoes.csv)
-        if d["campeao"] and not any(r["clube"] == d["campeao"] for r in d["final"]):
+        if d["campeao"] and not any(r["clube"] == d["campeao"] for r in d["final"]) or e.temporada in SEM_CLASSIF:
             d["final"] = []
+        for r in d["final"]:   # clube só da classificação (tabela sem gols de 2003 e 2007): entra na lista de clubes
+            if r.get("nome"):
+                so_tabela[r["clube"]][f"rsssf:{r['nome']}"].append(e.ano_inicio)
         for r in d["final"]:
             L["classificacao_final"].append([e.temporada, r["pos"], r["clube"], r["j"], r["v"], r["e"], r["d"], r["gp"], r["gc"],
                                              r["pts"], r["ajuste"], situacao(r, d["campeao"], r["pos"], e.temporada), r["fonte"],
                                              "; ".join(x for x in (((r.get("aj_motivo") or   # ajustes_sul (parecer de 23/12/2026)
                                                                    "punição/bônus de pontos (tabela publicada)") if r["ajuste"] else ""),
                                                                    BONUS.get(e.temporada, {}).get(r["clube"], ""),
-                                                                   OBS_CLASSIF.get((e.temporada, r["clube"]), "")) if x)])
+                                                                   OBS_CLASSIF.get((e.temporada, r["clube"]), ""),
+                                                                   # tabela sem gols (2003, 2007): de que tabela são os números
+                                                                   r.get("obs", "") if r.get("nome") else "") if x)])
         # tabelas publicadas (as que entraram na conferência)
         vistas = set()
         for tb in p["tabelas"]:
@@ -447,15 +497,25 @@ def gravar(eds: list[dict]) -> None:
         for c, txt in ((d["campeao"], d["camp_txt"]), (vice, VICES.get(e.temporada, ""))):
             if c and c not in usados:
                 so_tabela[c][f"lista:{txt}"].append(e.ano_inicio)
-        L["edicoes"].append([e.temporada, e.ano_inicio, e.ano_fim, e.nome_oficial, len(d["clubes"]), e.pontos_vitoria,
-                             ("sem jogos (só a tabela final)" if e.sem_jogos else
-                              formato(ordem_f, L["fases"], e.temporada)), d["campeao"] or "", vice,
-                             "; ".join((["RSSSF"] if e.trechos or e.tabelas else []) + (["Wikipédia (es)"] if e.wiki else []) +
+        # (clubes da edição: os dos jogos ou, se forem mais, os da classificação: 2003 e 2007, tabelas sem gols)
+        L["edicoes"].append([e.temporada, e.ano_inicio, e.ano_fim, e.nome_oficial, max(len(d["clubes"]), len(final)),
+                             e.pontos_vitoria,
+                             # COL3-010: sem jogos nem tabela, só o campeão e o vice
+                             (("sem jogos (só a tabela final)" if e.tabelas else "sem jogos (só o campeão e o vice)")
+                              if e.sem_jogos else formato(ordem_f, L["fases"], e.temporada)), d["campeao"] or "", vice,
+                             # a fonte do campeão e do vice nas edições sem jogos: a lista da RSSSF ou a Wikipédia em
+                             # espanhol (ficha de 2021-2026, Historial de 1992 e 2002)
+                             "; ".join((["RSSSF"] if e.trechos or e.tabelas or (e.sem_jogos and not e.vice) else []) +
+                                       (["Wikipédia (es)"] if e.wiki or e.vice or e.temporada == "2000" else []) +
                                        (["ogol"] if og["ligado"] else []) + (["ESPN"] if es["ligado"] else [])), e.obs])
         n_tab = 0 if e.sem_jogos else len(vistas)   # sem jogos: a tabela não tem com o que ser conferida
         n_div = len({x[0] for x in d["difs"]})
         L["conferencia"].append([e.temporada, n, esperados(d), n_tab - n_div, n_div, gols_ed, autor_ed,
-                                 f"campeão {d['campeao']} (RSSSF: {d['camp_txt']}; Wikipédia: {WIKI.get(e.temporada, '-')})" +
+                                 # (D-204 e D-205: 1992, 2000 e 2002, e 2021-2026, com o campeão da Wikipédia em espanhol)
+                                 (f"campeão {d['campeao']} (Wikipédia em espanhol: {d['camp_txt']}; RSSSF: "
+                                  f"{'não disputado' if e.temporada in ('1992', '2002') else cps_rsssf.get(e.temporada, '-')})"
+                                  if e.vice or e.temporada == "2000" else
+                                  f"campeão {d['campeao']} (RSSSF: {d['camp_txt']}; Wikipédia: {WIKI.get(e.temporada, '-')})") +
                                  ("; divergências explicadas no relatório" if n_div else "")])
     # clubes que só estão no "Final Ranking" (sem jogos nem tabela: 1993, 1994, o Torneo Adecuación de 1997)
     for d in eds:
@@ -563,11 +623,16 @@ def relatorio(eds: list[dict]) -> None:
               "torneio nacional amador sem acesso (cerca de 200 clubes por ano), com o campeão e o vice da ficha da Wikipédia "
               "em espanhol. Até 2002 o campeão subia à Primera B; de 2003 a 2010, sem acesso.", "",
               f"**Edições sem jogos ({n_sem}):** todas menos 2000 (2 jogos e a tabela do começo de um grupo semifinal) e 2007 "
-              "(2 dos 6 jogos do grupo final, com as tabelas); 2003 tem só a tabela do torneio final.", "",
-              "**Divergências com a Wikipédia em espanhol (fica a RSSSF):** a Wikipédia dá campeão em 1992 (Deportes Quindío "
-              "B), 2002 (Expreso Rojo) e 2005 (La Tebaida FC), com o El Tiempo como fonte, anos que a RSSSF marca como não "
-              "disputados; em 2000 dá o El Cerrito FC (a RSSSF, o Chicó FC); em 1999, o Deportivo Pereira B (a RSSSF, "
-              "\"Corpereira\", a mesma corporação: entra como Deportivo Pereira (reservas)). Terceira fonte pedida.", "",
+              "(2 dos 6 jogos do grupo final, com as tabelas); 2003 tem só a tabela do torneio final. A classificação de "
+              "2003 e a de 2007 vêm das tabelas finais da RSSSF, que não têm gols (COL3-006 e COL3-007).", "",
+              "**Divergências com a Wikipédia em espanhol (decisões D-204 B e D-205 B, 23/12/2026):** entram 1992 (Deportes "
+              "Quindío B campeão, Ferro Club vice) e 2002 (Expreso Rojo e Once Caldas B), anos que a RSSSF marca como não "
+              "disputados, só com o campeão e o vice da Wikipédia (El Tiempo e Difútbol da época); 2005 (La Tebaida FC, com "
+              "um blog local de fonte) fica fora. 2000: campeão El Cerrito (Wikipédia; subiu à Primera B 2001), sem vice, "
+              "com o Chicó FC da RSSSF na observação. Os vices em que a Wikipédia diverge (1996, 1998, 2001, 2004) ficam "
+              "como a RSSSF, com a divergência na observação; o de 1991 é o Deportes Dinastía B (COL3-005). Em 1999 a "
+              "Wikipédia dá o Deportivo Pereira B (a RSSSF, \"Corpereira\", a mesma corporação: entra como Deportivo "
+              "Pereira (reservas)).", "",
               "**Clubes:** a identidade segue a col-2 (`coleta/col-3/clubes_col3.py` encadeia o da col-2). Os times de base dos "
               "clubes profissionais (\"Millonarios B\", \"América B\") entram como \"<clube> (reservas)\"; o Chicó FC de 2000 "
               "é o Boyacá Chicó (como na col-2).", "",
@@ -605,11 +670,13 @@ def relatorio(eds: list[dict]) -> None:
 
 
 CONF: list = []
+cps_rsssf: dict[str, str] = {}   # campeões da lista da RSSSF (para a conferência das edições com o campeão da Wikipédia)
 
 
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     cps = campeoes()
+    cps_rsssf.update(cps)
     from campeoes_wiki import campeoes as campeoes_wiki
     WIKI.update(campeoes_wiki())
     from ler_rsssf import vices

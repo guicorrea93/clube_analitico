@@ -58,6 +58,10 @@ CONSERTA_TEXTO = {
                        "Indep. Petrolero 1-4 Always Ready: vírgula no lugar do ponto e vírgula depois do gol do mandante"),
     ("bol2010", 564): ("Christian Maciel Ruiz, 26,", "Christian Maciel Ruiz 26,",
                        "Real Potosí 3-0 Universitario Sucre: vírgula a mais entre o nome e o minuto"),
+    # BOLCL-001 (23/12/2026): a marca de nota da página ("*League Cup") grudada no fim da linha de autores virava parte do
+    # nome do autor ("Dennis Franklin Pinto 84pen] *League Cup")
+    ("bol2023", 1050): ("84pen] *League Cup", "84pen]",
+                        "Always Ready 3-1 Vaca Díez: a marca de nota \"*League Cup\" grudada no fim da linha de autores"),
 }
 
 
@@ -140,6 +144,13 @@ def _ed_2026() -> EdicaoCopa:
         for j in js:
             if j.fase == GRU and grupos.get(clube(j.mandante, 2026)) == grupos.get(clube(j.visitante, 2026)):
                 j.grupo = grupos[clube(j.mandante, 2026)]
+            # BOLCL-002 (23/12/2026): ida das quartas, Always Ready 1-1 The Strongest: a Wikipédia em espanhol dá 21/10; a
+            # RSSSF (bol2026, "[Oct 22]") e a Wikipédia em inglês ("2026 Copa Bolivia", Villa Ingenio) dão 22/10: vale 22/10
+            if j.fase == QUA and (clube(j.mandante, 2026), clube(j.visitante, 2026)) == ("Always Ready", "The Strongest"):
+                assert j.data == "2026-10-21", j.data
+                j.data = "2026-10-22"
+                j.nota = "; ".join(x for x in (j.nota, "data pela RSSSF e pela Wikipédia em inglês (22/10); a Wikipédia em "
+                                               "espanhol dá 21/10") if x)
         return js
     return EdicaoCopa("2026", 2026, 2026, "Copa de la División Profesional 2026 (Copa Paceña)", [("bol2026", ini, fim)],
                       fases=_F_COPA, fase_padrao=GRU, extras=extras, grupos_clubes={GRU: grupos},
@@ -150,7 +161,8 @@ def _ed_2026() -> EdicaoCopa:
                           "do mata-mata): a página da RSSSF de 2026 só tem 10 dos 64 jogos da fase de grupos; dela vêm só "
                           "as tabelas finais dos grupos (cópia de 23/12/2026, atualizada em 19/12/2026). Os 10 jogos de "
                           "grupo e os 14 do mata-mata que a RSSSF tem batem em placar e mando; uma data diverge: Always "
-                          "Ready x The Strongest, ida das quartas, 21/10 na Wikipédia (vale; sem 3ª fonte) e 22/10 na RSSSF. "
+                          "Ready x The Strongest, ida das quartas, 21/10 na Wikipédia em espanhol e 22/10 na RSSSF e na "
+                          "Wikipédia em inglês (vale 22/10; BOLCL-002). "
                           "As tabelas da RSSSF fecham com os jogos, menos os pontos do Nacional Potosí (16 na tabela; 5 "
                           "vitórias e 2 empates dão 17, como na Wikipédia); as da Wikipédia têm 3 erros de gols (San Antonio "
                           "Bulo Bulo, ABB e Blooming) que a RSSSF não tem. Os autores dos gols do mata-mata vêm da Wikipédia "
@@ -218,11 +230,16 @@ EDICOES_PO = [
            "(Bolivia 3)"),
     _ed_po(2010, "Torneo de Invierno 2010 (Torneo Play Off de la Liga 2010)", "bol2010", _F_2010, "Torneo Clausura",
            "12 clubes, entre o Apertura e o Clausura; a Wikipédia em espanhol o chama de \"Torneo de Invierno 2010\". 1ª "
-           "fase em ida e volta, os 6 vencedores e os 2 melhores perdedores (Bolívar e Blooming) às quartas; confrontos "
-           "por pontos, com 3º jogo de desempate na semifinal (Bolívar 1-2 San José, 7/7) e na final (Oriente Petrolero "
-           "1-1 San José, 6-5 nos pênaltis, 21/7): o campeão sai do 3º jogo da final. A RSSSF e a Wikipédia batem no "
-           "campeão, no vice e nos 28 jogos. A vaga na Sul-Americana 2011 foi para o San José (o Oriente já estava "
-           "classificado)", final_desempate=True),
+           "fase em ida e volta, os 6 vencedores e os 2 melhores perdedores (The Strongest e Blooming) às quartas; "
+           "confrontos por pontos, com 3º jogo de desempate na semifinal (Bolívar 1-2 San José, 7/7) e na final (Oriente "
+           "Petrolero 1-1 San José, 6-5 nos pênaltis, 21/7): o campeão sai do 3º jogo da final. A RSSSF e a Wikipédia batem "
+           "no campeão, no vice e nos 28 jogos. A vaga na Sul-Americana 2011 foi para o San José (o Oriente já estava "
+           "classificado). Bolívar x The Strongest da 1ª fase (2-0 e 0-2): pênaltis 4-3 para o Bolívar pela Wikipédia em "
+           "espanhol (cobrança a cobrança) e pela em inglês (temporada e página do Bolívar); a RSSSF dá 5-4 para o The "
+           "Strongest (BOLPO-001)", final_desempate=True,
+           # BOLPO-001 (23/12/2026): três fontes contra a RSSSF nos pênaltis da volta da 1ª fase (a explicação fica na
+           # observação da edição: o importador comum não grava nota de jogo que fala em pênaltis)
+           trocas=[(r"^(The Strongest       2-0 Bolívar)\s+\[5-4 pen\]$", "\\1   [3-4 pen]")]),
 ]
 
 # Wikipédia em espanhol, "Torneos cortos de la Primera División de Bolivia" (Historial Torneo Play Off / Torneo de Invierno)

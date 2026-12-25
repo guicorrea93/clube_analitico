@@ -76,7 +76,7 @@ CLUBES_3: dict[str, tuple[str, str]] = {
     "Atlético Bolívar (Venezuela)": ("Ciudad Bolívar", "Bolívar"), "Atlético Libertador": ("Tocuyito", "Carabobo"),
     "CF Gilberto Amaya": ("Mérida", "Mérida"), "Deportivo Paraguaná": ("Punto Fijo", "Falcón"),
     "Estudiantes de Aragua": ("Maracay", "Aragua"), "Fundación Pájaro Vera": SEM, "Fundación UDC": ("", "Nueva Esparta"),
-    "Valencia FC (Venezuela)": ("Valencia", "Carabobo"), "Hermandad Gallega de Caracas": CC, "Junidense FC": ("Rubio", "Táchira"),
+    "Fundación Valencia FC": ("Valencia", "Carabobo"), "Hermandad Gallega de Caracas": CC, "Junidense FC": ("Rubio", "Táchira"),
     "Orinoco SC": SEM, "Politáchira": ("Táriba", "Táchira"), "REDI Colón": ("Colón", "Táchira"), "Semilleros FC": SEM,
     "Soto Rosa FC": ("Mérida", "Mérida"), "Sucre FC (Venezuela)": ("Cumaná", "Sucre"), "Talentos Carabobo": ("Morón", "Carabobo"),
     "Talentos Táchira": ("", "Táchira"), "Yaddiel Sport": ("Guasipati", "Bolívar"), "Atlético Mérida": ("Mérida", "Mérida"),
@@ -97,9 +97,19 @@ CLUBES_3: dict[str, tuple[str, str]] = {
     "Deportivo Coromotano": ("Guanare", "Portuguesa"), "Deportivo Socopó": ("Socopó", "Barinas"), "FC El Piñal": ("El Piñal", "Táchira"),
     "Lanceros de Ospino": ("Ospino", "Portuguesa"), "Real Vigía": ("El Vigía", "Mérida"),
     "San Félix FC": ("San Félix", "Bolívar"), "San Lorenzo FC (Venezuela)": SEM, "Sulmona FC": ("Maturín", "Monagas"),
-    "Fundación Lara Deportiva": ("Barquisimeto", "Lara"), "Guárico FC": ("", "Guárico"), "JGD FC": SEM,
+    "Guárico FC": ("", "Guárico"), "JGD FC": SEM,
     "Minet FC": ("Barinas", "Barinas"), "Parcell FC": SEM, "Tumeremo FC": ("Tumeremo", "Bolívar"),
     "Valera Country Club": ("Valera", "Trujillo"), "Villa Bruzual FC": ("Villa Bruzual", "Portuguesa"), "El Guamo FC": SEM,
+    # VEN3-008, VEN3-009, VEN3-010 (24/12/2026): homônimos de clubes do banco sem prova de continuidade (caso Pas Hamedan):
+    # cadastro à parte. O UD Lara de 2012 renasceu com o nome do clube de 1985, que em 1996 virou o Nacional Táchira (San
+    # Cristóbal; Wikipédia es "Unión Deportiva Lara"); o "Atl. Zulia" de Lagunillas do Aspirantes 2005/06 não tem ligação
+    # com o Atlético Zulia de Maracaibo (1996-1998, o ex-Unicol); o "Dep. Valera"/"Unión Deportivo Valera" de 2005-2007
+    # aparece 25 anos depois da UD Valera vice da 2ª divisão de 1980
+    "Unión Deportiva Lara (2012)": ("Barquisimeto", "Lara"), "Atlético Zulia (2005)": ("Lagunillas", "Zulia"),
+    "Deportivo Valera": ("Valera", "Trujillo"),
+    # Pellícanos: o "Pellicano de Vargas Fútbol Club" da Wikipédia es, de Maiquetía (Vargas; a RSSSF dá La Guaira e jogos em
+    # Catia La Mar)
+    "Pellícanos FC": ("Maiquetía", "Vargas"),
     "Funda UAM": SEM, "EF Jesús Yendis": SEM, "Academia Deportiva César Maita": SEM, "Academia HG Sport": SEM,
     }
 REGRAS_3: list[tuple[str, str, int, int]] = [
@@ -118,11 +128,11 @@ REGRAS_3: list[tuple[str, str, int, int]] = [
     (r"magallanes( fc)?", "Magallanes FC (Venezuela)", 0, _T), (r"(club )?paracotos( fc)?", "Club Paracotos", 0, _T),
     (r"penalver( fc)?", "Peñalver FC", 0, _T), (r"san cristobal( fc)?", "FA San Cristóbal", 0, _T),
     (r"sur del? lago( fc)?", "Sur del Lago FC", 0, _T), (r"atl(etico)? el pinal( fc)?", "Atlético El Piñal", 0, 2014),
-    (r"(fc )?el pinal", "FC El Piñal", 2015, _T), (r"atl zulia", "Atlético Zulia", 0, _T),
+    (r"(fc )?el pinal", "FC El Piñal", 2015, _T), (r"atl(etico)? zulia", "Atlético Zulia (2005)", 2005, 2005),
     (r"(ca|c a|club atletico) tachira", "Club Atlético Táchira", 0, _T), (r"cenfem[ae]ca( fc)?", "Cenfemeca FC", 0, _T),
     (r"cojedes( fc)?", "Cojedes FC", 0, _T), (r"(dep|deportivo) genesis", "Deportivo Génesis", 0, _T),
     (r"(dep|deportivo) padre noguera", "Deportivo Padre Noguera", 0, _T),
-    (r"(dep|deportivo|dvo|union deportivo) valera", "Unión Deportiva Valera", 0, _T),
+    (r"(dep|deportivo|dvo|union deportivo) valera", "Deportivo Valera", 0, _T),
     (r"(escuela|academia) emeritense( fc)?", "Academia Emeritense", 0, _T),
     (r"estudiantes de guarico( fc)?", "Estudiantes de Guárico", 0, _T), (r"la pica( fc)?", "La Pica FC", 0, _T),
     (r"limenor( fc)?", "Limenor FC", 0, _T), (r"maximo viloria", "Máximo Viloria", 0, _T),
@@ -146,7 +156,10 @@ REGRAS_3: list[tuple[str, str, int, int]] = [
     (r"estudiantes del? caroni( fc)?", "Estudiantes de Caroní", 0, _T), (r"leander de miranda( fc)?", "Leander de Miranda", 0, _T),
     (r"ortiz( fc)?", "Ortiz FC", 0, _T), (r"pdvsa morichal( fc)?", "PDVSA Morichal", 0, _T),
     (r"(ud|union deportivo) guajira", "UD Guajira", 0, _T), (r"(ua|union atletico) zamora", "Unión Atlético Zamora", 0, _T),
-    (r"valencia sc", "Valencia SC (Venezuela)", 0, _T), (r"(fundacion )?valencia fc", "Valencia FC (Venezuela)", 0, _T),
+    (r"valencia sc", "Valencia SC (Venezuela)", 0, _T),
+    # VEN3-017: "Fundación Valencia FC" (Wikipédia es 2013/14), o nome da fonte; o sufixo "(Venezuela)" é para homônimos de
+    # outro país, e os dois Valencia são de Valencia (Carabobo)
+    (r"(fundacion )?valencia fc", "Fundación Valencia FC", 2012, _T),
     (r"40( fc)?", "40 FC", 0, _T), (r"academia los teques", "Academia Los Teques", 0, _T),
     (r"(atletico|ca) chivacoa", "Atlético Chivacoa", 0, _T), (r"cf bejuma", "CF Bejuma", 0, _T),
     (r"casa d ?italia( fc)?( maracaibo)?", "Casa D'Italia (Maracaibo)", 0, _T),
@@ -157,7 +170,7 @@ REGRAS_3: list[tuple[str, str, int, int]] = [
     (r"lanceros de zamora( fc)?", "Lanceros de Zamora", 0, _T), (r"libertad socialista( fc)?", "Libertad Socialista", 0, _T),
     (r"maniceros( fc)?", "Maniceros FC", 0, _T), (r"somos escuque( fc)?", "Somos Escuque", 0, _T),
     (r"(ua|union atletico) alto apure", "Unión Atlético Alto Apure", 0, _T), (r"(ua|union atletico) monay", "Unión Atlético Monay", 0, _T),
-    (r"(ud|union deportivo|union deportiva) lara", "Unión Deportiva Lara", 0, _T), (r"ud sabaneta", "UD Sabaneta", 0, _T),
+    (r"(ud|union deportivo|union deportiva) lara", "Unión Deportiva Lara (2012)", 0, _T), (r"ud sabaneta", "UD Sabaneta", 0, _T),
     (r"victorianos( fc)?", "Victorianos FC", 0, _T), (r"af guanare", "AF Guanare", 0, _T),
     (r"atletico bolivar( fc)?", "Atlético Bolívar (Venezuela)", 0, _T), (r"atletico libertador( fc)?", "Atlético Libertador", 0, _T),
     (r"cf gilberto amaya", "CF Gilberto Amaya", 0, _T), (r"deportivo paraguana", "Deportivo Paraguaná", 0, _T),
@@ -196,7 +209,10 @@ REGRAS_3: list[tuple[str, str, int, int]] = [
     (r"lanceros de ospino( fc)?", "Lanceros de Ospino", 0, _T), (r"pell?icanos?( fc)?", "Pellícanos FC", 0, _T),
     (r"real vigia( fc)?", "Real Vigía", 0, _T), (r"san felix( fc)?", "San Félix FC", 0, _T),
     (r"san lorenzo( fc)?", "San Lorenzo FC (Venezuela)", 0, _T), (r"sulmona( fc)?", "Sulmona FC", 0, _T),
-    (r"fundacion lara( deportiva)?", "Fundación Lara Deportiva", 0, _T), (r"guarico( fc)?", "Guárico FC", 0, _T),
+    # VEN3-007 (24/12/2026): a "Fundación Lara Deportiva" campeã de 2019 é o Barquisimeto SC (ex-Academia Rey; Wikipédia es
+    # "Barquisimeto Sport Club": "inició su equipo sénior en 2019, en la Tercera División, ... bajo el nombre de Fundación Lara
+    # Deportiva. En su primer año, conquistó el título"): troca de nome, um clube só (D-29 a)
+    (r"fundacion lara( deportiva)?", "Barquisimeto SC", 0, _T), (r"guarico( fc)?", "Guárico FC", 0, _T),
     (r"jgd( fc)?", "JGD FC", 0, _T), (r"minet( fc)?( barinas)?", "Minet FC", 0, _T), (r"parcell( fc)?", "Parcell FC", 0, _T),
     (r"tumeremo( fc)?", "Tumeremo FC", 0, _T), (r"valera country club", "Valera Country Club", 0, _T),
     (r"villa bruzual( fc)?", "Villa Bruzual FC", 0, _T), (r"el guamo( fc)?", "El Guamo FC", 0, _T), (r"funda uam", "Funda UAM", 0, _T),
@@ -220,6 +236,11 @@ def clube(nome: str, ano: int, cidade: str | None = None) -> str | None:
     limpo = re.sub(r"\s*\((?:C|[*#\s]+)\)|[*#]+$", "", limpo).strip()
     if m := _RESERVA.match(limpo):
         x = clube(m.group(1), ano)
+        # VEN3-016 (24/12/2026): o "Lara FC B" de 2009/10 é o time B do CD Lara (a UCLA FC, que entrou na fusão dos clubes
+        # larenses de 2009, "pasó a llamarse Lara FC B": Wikipédia es "Segunda División B de Venezuela 2009-10"); em 2010/11
+        # a RSSSF já o chama "CD Lara B"
+        if x == "Lara FC" and 2009 <= ano <= 2010:
+            x = "Deportivo Lara"
         if x is None:
             return None
         x = x if x.endswith(" (reservas)") else f"{x} (reservas)"

@@ -12,8 +12,10 @@ Como a página é lida:
 - mata-mata: os modelos {{Partido}} das seções "Repechaje", "Cuartos de final", "Semifinales" e "Final" (com os autores dos
   gols e os pênaltis, "resultado penalti").
 
-Devolve rsssf_sul.Jogo (texto "wiki-es_<ano>:<linha>"). O estádio e a hora ficam no Jogo (local, hora_wiki), mas o
-importador comum só grava estádio e hora vindos da ESPN.
+Devolve rsssf_sul.Jogo (texto "wiki-es_<ano>:<linha>"). O estádio e a cidade ficam nos atributos estadio e cidade (que o
+importador comum grava nos jogos do extras), com um nome por estádio (BOLCL-003, 23/12/2026: as tabelas Fixture dão o nome
+curto e nenhuma cidade, os {{Partido}} o nome com "Estadio" e a cidade; a cidade, pela tabela de equipes da página); o
+local cru fica em local e a hora em hora_wiki.
 
 Uso direto: python coleta/bol-copa-liga/wiki_copa.py [ano]   (lista os jogos lidos; sem ano, 2026)
 """
@@ -191,9 +193,38 @@ def jogos_mata(ls: list[str], ano: int) -> list[rsssf_sul.Jogo]:
     return saida
 
 
+# estádio (o nome sem "Estadio", em minúsculas) -> (nome, cidade); a cidade e o estádio de cada clube, pela tabela de
+# equipes da página de 2026 (o Carlos Villegas é o do San Antonio Bulo Bulo, em Entre Ríos)
+_ESTADIOS = {
+    "hernando siles": ("Estadio Hernando Siles", "La Paz"), "felix capriles": ("Estadio Félix Capriles", "Cochabamba"),
+    "municipal de el alto": ("Estadio Municipal de El Alto", "El Alto"),
+    "olimpico patria": ("Estadio Olímpico Patria", "Sucre"),
+    "ramon aguilera costas": ("Estadio Ramón Aguilera Costas", "Santa Cruz de la Sierra"),
+    "victor agustin ugarte": ("Estadio Víctor Agustín Ugarte", "Potosí"),
+    "jesus bermudez": ("Estadio Jesús Bermúdez", "Oruro"), "gilberto parada": ("Estadio Gilberto Parada", "Montero"),
+    "iv centenario": ("Estadio IV Centenario", "Tarija"), "dr carlos villegas": ("Estadio Dr. Carlos Villegas", "Entre Ríos"),
+    "carlos villegas": ("Estadio Dr. Carlos Villegas", "Entre Ríos"),
+}
+
+
+def estadio_cidade(local: str | None) -> tuple[str | None, str | None]:
+    """"Hernando Siles" -> ("Estadio Hernando Siles", "La Paz"); "Estadio Municipal, El Alto" -> ("Estadio Municipal de El
+    Alto", "El Alto"); estádio fora da lista: como veio (nome, cidade do {{Partido}})."""
+    if not local:
+        return None, None
+    nome, _, cidade = local.partition(", ")
+    k = rsssf_sul.chave(re.sub(r"(?i)^estadio\s+", "", nome.strip())).replace(".", "").strip()
+    if k == "municipal" and cidade == "El Alto":
+        k = "municipal de el alto"
+    return _ESTADIOS.get(k, (nome.strip() or None, cidade.strip() or None))
+
+
 def jogos(ano: int = 2026) -> list[rsssf_sul.Jogo]:
     ls = (PASTA / f"es_{ano}.txt").read_text(encoding="utf-8").split("\n")
-    return jogos_grupos(ls, ano) + jogos_mata(ls, ano)
+    js = jogos_grupos(ls, ano) + jogos_mata(ls, ano)
+    for j in js:   # BOLCL-003
+        j.estadio, j.cidade = estadio_cidade(j.local)
+    return js
 
 
 if __name__ == "__main__":

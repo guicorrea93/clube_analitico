@@ -6,9 +6,10 @@ Alcides Vigo,Lima,Lima,PER,lista:Alcides Vigo:1996|lista:Alcides Vigo Hurtado:19
 Alfonso Ugarte,Puno,Puno,PER,rsssf:Alfonso Ugarte:2006-2023
 Alfredo Salinas,Cusco,Espinar,PER,rsssf:Alfredo Salina:2017|rsssf:Alfredo Salinas:2016-2018
 Alianza Atlético,Piura,Sullana,PER,rsssf:Alianza Atlético:2018-2020
-Alianza Chorrillos,Lima,Lima,PER,lista:Alianza Chorrillos:1916
+Alianza Chorrillos,Lima,Lima,PER,lista:Alianza Chorrillos:1916|tabela:Alianza Chorrillos:1930
 Alianza Cristiana,Loreto,Iquitos,PER,rsssf:Alianza Cristiana:2013
-Alianza Frigorífico,Callao,Callao,PER,lista:Alianza Frigorifico:1930
+Alianza Cóndor,Lima,Lima,PER,tabela:Alianza Cóndor:1930-1933
+Alianza Frigorífico,Callao,Callao,PER,lista:Alianza Frigorifico:1930|tabela:Alianza Frigorífico:1930
 Alianza Lima,Lima,Lima,PER,lista:Alianza Lima:1939
 Alianza Unicachi,Puno,Puno,PER,rsssf:Alianza Unicachi:2012|rsssf:Unicachi:2011
 Alianza Universidad,Huánuco,Huánuco,PER,rsssf:Alianza Universidad:2012-2026
@@ -20,6 +21,7 @@ Atlético Chalaco,Callao,Callao,PER,lista:Atlético Chalaco:1971-1972
 Atlético Grau,Piura,Piura,PER,rsssf:Atlántico Grau:2018|rsssf:Atlético Grau:2018-2021
 Atlético Grau No. 1,Lima,Lima,PER,lista:Atlético Grau N° 1:1912
 Atlético Independiente,,,PER,tabela:Atlético Independiente:1983
+Atlético Lusitania,Lima,Lima,PER,tabela:Atlético Lusitania:1930
 Atlético Minero,Lima,Matucana,PER,rsssf:Atletico Minero:2013-2014|rsssf:Atlético Minero:2006-2015|rsssf:Minero:2011
 Atlético Olímpico,Callao,Callao,PER,lista:ADO (Atlético Deportivo Olimpico):1970|lista:Atlético Deportivo Olímpico:1968
 Atlético Peruano,Lima,Lima,PER,lista:Atlético Peruano:1913-1922
@@ -53,30 +55,37 @@ Deportivo Coopsol,Lima,Lima,PER,rsssf:Aviacion:2001|rsssf:Aviación:2000-2001|rs
 Deportivo Curibamba,Apurímac,Andahuaylas,PER,rsssf:Deportivo Curibamba:2006
 Deportivo Hualgayoc,Cajamarca,Hualgayoc,PER,rsssf:Dep. Hualgayoc:2017-2018
 Deportivo Llacuabamba,La Libertad,Pataz,PER,rsssf:Dep. Llacuabamba:2021-2026
-Deportivo Moquegua,Moquegua,Moquegua,PER,rsssf:Dep. Moquegua:2025
+Deportivo Moquegua,Moquegua,Moquegua,PER,rsssf:Dep. Moquegua:2025|rsssf:U.C.V. Moquegua:2024
 Deportivo Municipal,Lima,Lima,PER,lista:Deportivo Municipal:1968|rsssf:Dep. Municipal:2013-2024|rsssf:Deportivo Municipal:1998-2009|rsssf:Municipal:2001-2004
 Deportivo Nacional,Lima,Lima,PER,lista:Deportivo Nacional:1925
 Deportivo Pesquero,Áncash,Chimbote,PER,rsssf:Deportivo Pesquero:1999
 Deportivo SIMA,Callao,Callao,PER,lista:Deportivo SIMA:1969-1971
 Deportivo San Agustín,Lima,Lima,PER,lista:Colegio San Agustín:1984|tabela:Deportivo San Agustín:1997
 Deportivo Wanka,Junín,Huancayo,PER,rsssf:Wanka:2001
-Deportivo Yurimaguas,Loreto,Yurimaguas,PER,rsssf:Deportivo Yurimaguas:2001
 Deportivo Zúñiga,Lima,Lima,PER,lista:Deportivo Zúñiga:1991|rsssf:Deportivo Zúñiga:1998
 Enrique Lau Chun,Lima,Lima,PER,lista:Enrique Lau Chun:1991|tabela:Enrique Lau Chun:1994
 FC Cajamarca,Cajamarca,Cajamarca,PER,rsssf:FC Cajamarca:2025
 FC San Marcos,Áncash,Huari,PER,rsssf:FC Marcos:2026|rsssf:FC San Marcos:2024-2026
+Federico Fernandini,Callao,Callao,PER,tabela:Federico Fernandini:1930
 Guardia Republicana,Lima,Lima,PER,lista:Guardia Republicana:1985-1995|rsssf:Guardia Republicana:1998-2002|rsssf:Republicana:2000-2001
 Hijos de Acosvinchos,Lima,Lima,PER,rsssf:Acosvinchos:2011|rsssf:Hijos de Acosvinchos:2007-2012
-Hijos de Yurimaguas,Loreto,Yurimaguas,PER,lista:Hijos de Yurimaguas:1990|rsssf:Hijos Yurimaguas:1998|rsssf:Hijos de Yurimaguas:1998-2001|rsssf:Yurimaguas:2000-2001
+Hijos de Yurimaguas,Loreto,Yurimaguas,PER,lista:Hijos de Yurimaguas:1990|rsssf:Deportivo Yurimaguas:2001|rsssf:Hijos Yurimaguas:1998|rsssf:Hijos de Yurimaguas:1998-2001|rsssf:Yurimaguas:2000-2001
 Huracán San Agustín,,,PER,tabela:Huracán San Agustín:1983
 IDUNSA,Arequipa,Arequipa,PER,rsssf:IDUNSA:2009
+Intelectual Raymondi,Lima,Lima,PER,lista:Intelectual Raymondi:1929|tabela:Intelectual Raymondi:1930-1933
 Internazionale de San Borja,Lima,Lima,PER,lista:Internazionale Cantolao:1986
-Jorge Chávez,Callao,Callao,PER,lista:Jorge Chávez:1947-1949
+Jesús M. Salazar,Callao,Callao,PER,tabela:Jesús M. Salazar:1930
+Jorge Chávez,Callao,Callao,PER,lista:Jorge Chávez:1947-1949|tabela:Jorge Chávez:1930
 José Carlos Mariátegui,,,PER,tabela:José Carlos Mariátegui:1994
 José Gálvez,Áncash,Chimbote,PER,rsssf:Jose Galvez FBC:2014|rsssf:José Gálvez:2011
+José Olaya,Lima,Lima,PER,tabela:José Olaya:1930
 Juan Aurich,Lambayeque,Chiclayo,PER,rsssf:Juan Aurich:2018-2023
 Juan Pablo II,Lambayeque,Chongoyape,PER,rsssf:Juan Pablo II:2024|rsssf:Juan Pablo II College:2024
+Juventud Chorrillos,Lima,Lima,PER,tabela:Juventud Chorrillos:1933
+Juventud Gloria,Lima,Lima,PER,tabela:Juventud Gloria:1933
 Juventud La Palma,Lima,Huacho,PER,lista:Juventud La Palma:1988-1989|tabela:Juventud La Palma:1983-1994
+Juventud Perú,Lima,Lima,PER,tabela:Juventud Perú:1930-1933
+Juventud Soledad,Lima,Lima,PER,tabela:Juventud Soledad:1933
 KDT Nacional,Callao,Callao,PER,lista:KDT Nacional:1954-1967
 La Peña Sporting,Lima,Lima,PER,rsssf:La Peña SC:2005|rsssf:La Peña Sporting:2003-2008|rsssf:La Peña Sporting Club:2003-2004
 Lawn Tennis,Lima,Lima,PER,lista:Lawn Tennis:1997|rsssf:Lawn Tennis:1999-2002
@@ -86,18 +95,20 @@ Mariscal Castilla,Lima,Lima,PER,lista:Mariscal Castilla:1957
 Mariscal Sucre,Lima,Lima,PER,lista:Mariscal Sucre:1959-1969|lista:Sucre:1931-1932
 Mariscal Sucre de Paramonga,Lima,Paramonga,PER,tabela:Mariscal Sucre de Paramonga:1983
 Meteor Sport Club,Lima,Lima,PER,rsssf:Meteor-Junín:1998
+Miguel Grau (Lima),Lima,Lima,PER,tabela:Miguel Grau (Lima):1930-1933
 Mixto Estudiantil,,,PER,tabela:Mixto Estudiantil:1994-1995
 Municipal Chorrillos,Lima,Lima,PER,tabela:Municipal Chorrillos:1995
+Obrero Chorrillos,Lima,Lima,PER,tabela:Obrero Chorrillos:1933
 Octavio Espinosa,Ica,Ica,PER,tabela:Octavio Espinosa:1983-1993
-Olímpico San Luis,,,PER,rsssf:Olímpico San Luis:2001
-Olímpico Somos Perú,Lima,Lima,PER,rsssf:Olimpico:2001-2004|rsssf:Olimpico Somos Peru:2003|rsssf:Olímpico:2000-2005|rsssf:Olímpico Aurora:2006|rsssf:Olímpico Aurora Miraflores:2007|rsssf:Olímpico Somos:2000|rsssf:Olímpico Somos Perú:2000-2008
+Olímpico Somos Perú,Lima,Lima,PER,rsssf:Olimpico:2001-2004|rsssf:Olimpico Somos Peru:2003|rsssf:Olímpico:2000-2005|rsssf:Olímpico Aurora:2006|rsssf:Olímpico Aurora Miraflores:2007|rsssf:Olímpico San Luis:2001|rsssf:Olímpico Somos:2000|rsssf:Olímpico Somos Perú:2000-2008
 Pacífico FC,Lima,Lima,PER,rsssf:Pacifico FC:2014|rsssf:Pacífico FC:2012
+Peruvian Boys,Lima,Lima,PER,tabela:Peruvian Boys:1930-1933
 Pirata FC,Lambayeque,Chiclayo,PER,rsssf:Pirata F.C:2020-2021|rsssf:Pirata FC:2022-2026
-Porvenir Miraflores,Lima,Lima,PER,lista:Porvenir Miraflores:1952-1972|tabela:Porvenir Miraflores:1983
+Porvenir Miraflores,Lima,Lima,PER,lista:Porvenir Miraflores:1952-1972|tabela:Porvenir Miraflores:1933-1983
 Progresista Apurímac,Callao,Callao,PER,lista:Progresista Apurímac:1943
 Real Academia,Lima,Lima,PER,rsssf:Real Academia:2009
 San Simón,Moquegua,Moquegua,PER,rsssf:San Simón:2015
-Santa Catalina,Lima,Lima,PER,lista:Unión Santa Catalina:1926
+Santa Catalina,Lima,Lima,PER,lista:Unión Santa Catalina:1926|tabela:Santa Catalina:1930-1933
 Santa Marina,,,PER,tabela:Santa Marina:1996
 Santiago Barranco,Lima,Lima,PER,lista:Santiago Barranco:1945-1948
 Santos FC (Peru),Ica,Nasca,PER,rsssf:Santos F.C:2019-2021|rsssf:Santos FC:2019-2026
@@ -107,7 +118,8 @@ Sport Boys,Callao,Callao,PER,lista:Sport Boys:1932-1989|rsssf:Sport Boys:2009-20
 Sport Chavelines,La Libertad,Pacasmayo,PER,rsssf:Sport Chavelines:2020-2021|rsssf:Sport Chavelines Jr:2022
 Sport Coopsol,Lima,Lima,PER,rsssf:Coopsol:2000-2002|rsssf:Deportivo Coopsol:2000|rsssf:Sport Coopsol:2001-2003
 Sport Huancayo (reservas),Junín,Huancayo,PER,"rsssf:Sport Huancayo ""B"":2026"
-Sport Huascar,Lima,Lima,PER,lista:Sport Huáscar:1918
+Sport Huascar,Lima,Lima,PER,lista:Sport Huáscar:1918|tabela:Sport Huascar:1933
+Sport Inca,Lima,Lima,PER,tabela:Sport Inca:1930-1933
 Sport José Gálvez,Lima,Lima,PER,lista:Sport José Gálvez:1914
 Sport Juan Bielovucic,Lima,Lima,PER,lista:Sport Juan Bielovucic:1915-1922
 Sport Loreto,Ucayali,Pucallpa,PER,rsssf:Sport Loreto:2016-2019
@@ -121,27 +133,29 @@ Sporting Fry,Lima,Lima,PER,lista:Sporting Fry:1913-1923
 Sporting Tabaco,Lima,Lima,PER,lista:Sporting Tabaco:1928
 Sportivo Huracán,Arequipa,Arequipa,PER,rsssf:Sportivo Huracan:2013
 Sportivo Lima,Lima,Lima,PER,lista:Sportivo Lima:1917-1924
-Sportivo Melgar,Lima,Lima,PER,lista:Sportivo Melgar:1933-1934
-Sportivo Uruguay,Lima,Lima,PER,lista:Sportivo Uruguay:1929
+Sportivo Melgar,Lima,Lima,PER,lista:Sportivo Melgar:1934|tabela:Sportivo Melgar:1933
+Sportivo Uruguay,Lima,Lima,PER,lista:Sportivo Uruguay:1929|tabela:Sportivo Uruguay:1930-1933
 Tecnológico Suiza Campo Verde,Ucayali,Pucallpa,PER,rsssf:Tecn. Campo Verde:2010
 Telefunken 20,,,PER,rsssf:Telefunken 20:1999
 Telmo Carbajo,Callao,Callao,PER,lista:Telmo Carbajo:1936-1944
-Teniente Ruiz,Lima,Lima,PER,lista:Teniente Ruiz:1919-1925
+Teniente Ruiz,Lima,Lima,PER,lista:Teniente Ruiz:1919-1925|tabela:Teniente Ruiz:1930
 Total Chalaco,Callao,Callao,PER,rsssf:Total Clean:2008
-UCV Moquegua,Moquegua,Moquegua,PER,rsssf:U.C.V. Moquegua:2024
 UTC,Cajamarca,Cajamarca,PER,rsssf:UTC:2006|rsssf:UTC de Cajamarca:2007-2008
 Universidad San Marcos,Lima,Lima,PER,rsssf:San Marcos:2001-2011|rsssf:Univ. San Marcos:2001-2010|rsssf:Univ. de San Marcos:2001|rsssf:Universidad San Marcos:2001-2008|rsssf:Universidad de San Marcos:2001
 Universidad San Martín,Lima,Lima,PER,rsssf:Univ. San Martin de P:2024|rsssf:Univ. San Martín de P:2023-2026
-Universitario de América,Lima,Lima,PER,"rsssf:""U"" de América:2000|rsssf:U. América:2011"
-Unión América,Lima,Lima,PER,lista:Unión América:1956-1958
+Universitario de América,Lima,Lima,PER,"rsssf:""U"" de América:2000|rsssf:U. America:2011|rsssf:U. América:2011"
+Unión América,Lima,Lima,PER,lista:Unión América:1956-1958|tabela:Unión América:1933
 Unión Barranco,Lima,Lima,PER,lista:Unión Barranco:1920
 Unión Callao,Callao,Callao,PER,lista:Unión Callao:1946-1954
-Unión Carbone,Lima,Lima,PER,lista:Unión Carbone:1933
+Unión Carbone,Lima,Lima,PER,lista:Unión Carbone:1933|tabela:Unión Carbone:1930-1933
 Unión Comercio,San Martín,Moyobamba,PER,rsssf:Unión Comercio:2020-2026
+Unión Estrella,Callao,Callao,PER,lista:Unión Estrella:1928|tabela:Unión Estrella:1930
+Unión FC,Lima,Lima,PER,tabela:Unión FC:1930
 Unión Gonzales Prada,Lima,Lima,PER,lista:Gonzáles Prada:1983-1984|tabela:Unión Gonzales Prada:1983
 Unión Huaral,Lima,Huaral,PER,lista:Unión Huaral:1992-1994|rsssf:Huaral:2001|rsssf:Union Huaral:2001-2020|rsssf:Unión Huaral:1998-2023
+Unión Lazo,Lima,Lima,PER,tabela:Unión Lazo:1930-1933
 Unión Minas,Pasco,Cerro de Pasco,PER,rsssf:Unión Minas:2026
-Unión Miraflores,Lima,Lima,PER,lista:Union Miraflores N° 2:1915|lista:Unión Miraflores:1912-1914
+Unión Miraflores,Lima,Lima,PER,lista:Union Miraflores N° 2:1915|lista:Unión Miraflores:1912-1914|lista:Unión Miraflors:1920
 Unión Perú,Lima,Lima,PER,lista:Unión Perú:1916
 Unión Supe,Lima,Supe,PER,tabela:Unión Supe:1997
 Unión Tarapoto,San Martín,Tarapoto,PER,rsssf:Unión Tarapoto:2016

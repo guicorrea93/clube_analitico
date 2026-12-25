@@ -21,6 +21,13 @@ from rsssf_sul import Tabela  # noqa: E402
 import wikipedia_jogos as wj  # noqa: E402
 
 _FORA = r"(?i)reclasificaci|descenso|promedio|evoluci|goleador|asistencia|p[uú]blico|estad[ií]stica|tabla acumulada|general"
+# CHI3-003, CHI3-005 (25/12/2026): a tabela da liguilla do descenso (1987-1996, 2015/16, 2018, 2019, 2026) é classificação
+# (o grupo do rebaixamento); "descenso" no _FORA era para a tabla de descenso/promedio
+_LIGUILLA_DESC = r"(?i)liguillas? (final )?(del? )?descenso"
+
+
+def _fora(secao: str) -> bool:
+    return bool(re.search(_FORA, re.sub(_LIGUILLA_DESC, "liguilla_rebaixamento", secao)))
 _COL = {"jj": "j", "jg": "v", "je": "e", "jp": "d", "pj": "j", "partidos jugados": "j", "pg": "v", "partidos ganados": "v", "g": "v", "pe": "e", "partidos empatados": "e",
         "e": "e", "pp": "d", "p": "d", "partidos perdidos": "d", "gf": "gp", "goles a favor": "gp", "gc": "gc", "goles en contra": "gc",
         "pts": "pts", "pts.": "pts", "puntos": "pts", "equipo": "nome", "club": "nome", "equipos": "nome", "clubes": "nome"}   # chi-3: "Clubes"
@@ -65,7 +72,14 @@ def tabelas(chave: str) -> list[Tabela]:
             for k, v in re.findall(r"\|\s*([\w]+)\s*=\s*((?:\[\[[^\]]*\]\]|\{\{[^}]*\}\}|[^|\n])*)", texto):
                 campos[k.strip()] = v.strip()
             ordem = [x.strip() for x in campos.get("orden_equipo", "").split(",") if x.strip()]
-            if ordem and not re.search(_FORA, secao):
+            # CHI3-006 (25/12/2026): a ordem com uma sigla repetida e uma sigla de clube que falta (1989, Grupo Norte: "QUI"
+            # duas vezes e sem o "EQU", Estudiantes de Quilpué): a segunda vez é o clube que falta
+            siglas = [k[len("nombre_"):] for k in campos if k.startswith("nombre_")]
+            faltam = [s for s in siglas if s not in ordem]
+            repetidas = [k for k, s in enumerate(ordem) if s in ordem[:k]]
+            if len(faltam) == 1 and len(repetidas) == 1:
+                ordem[repetidas[0]] = faltam[0]
+            if ordem and not _fora(secao):
                 fase, grupo = _fase(tit)
                 t = Tabela(linha=ini, secao=secao, fase=fase, grupo=grupo)
                 for pos, sg in enumerate(ordem, 1):
@@ -93,7 +107,7 @@ def tabelas(chave: str) -> list[Tabela]:
                     prof += 1
                 elif ls[i].strip().startswith("|}"):
                     prof -= 1
-            if not re.search(_FORA, secao) and wj.fase_de(tit) != wj.FORA_ESCOPO:
+            if not _fora(secao) and wj.fase_de(tit) != wj.FORA_ESCOPO:
                 # ven-2: tabela de layout com a classificação e a matriz de confrontos lado a lado ("{| width=100%"): cada
                 # tabela de dentro é lida sozinha (juntas, as linhas da matriz entravam na classificação)
                 for ini_f, corpo_f in _folhas(corpo, ini):

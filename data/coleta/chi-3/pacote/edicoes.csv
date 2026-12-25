@@ -2,15 +2,15 @@ temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,formato,camp
 1981,1981,1981,Tercera División 1981,24,2,pontos corridos + desempate,Fernández Vial,Deportes Laja,RSSSF; Wikipédia (es),
 1982,1982,1982,Tercera División 1982,24,2,pontos corridos,Deportes Laja,Lautaro de Buin,RSSSF; Wikipédia (es),
 1983,1983,1983,Tercera División 1983,18,2,mata-mata,Super Lo Miranda,Iván Mayo,Wikipédia (es),sem os jogos nas fontes (a Wikipédia em espanhol só tem as tabelas)
-1984,1984,1984,Tercera División 1984,4,2,pontos corridos,Santiago Morning,Ñublense,Wikipédia (es),sem os jogos nas fontes (a Wikipédia em espanhol só tem as tabelas)
-1985 Apertura,1985,1985,Tercera División 1985 (Torneo Apertura),2,2,pontos corridos,Deportes Laja,Deportivo Peumo,Wikipédia (es),
-1985 Clausura,1985,1985,Tercera División 1985 (Torneo Clausura),4,2,pontos corridos,Ñublense,Soinca Bata,Wikipédia (es),
-1986,1986,1986,Tercera División 1986,4,2,2 grupos,General Velásquez,Iván Mayo,Wikipédia (es),sem os jogos nas fontes (a Wikipédia em espanhol só tem as tabelas)
+1984,1984,1984,Tercera División 1984,22,2,mata-mata + desempate,Santiago Morning,Ñublense,Wikipédia (es),sem os jogos nas fontes (a Wikipédia em espanhol só tem as tabelas)
+1985 Apertura,1985,1985,Tercera División 1985 (Torneo Apertura),23,2,desempate,Deportes Laja,Soinca Bata,Wikipédia (es),
+1985 Clausura,1985,1985,Tercera División 1985 (Torneo Clausura),20,2,mata-mata + desempate,Ñublense,Soinca Bata,Wikipédia (es),
+1986,1986,1986,Tercera División 1986,22,2,pontos corridos,General Velásquez,Iván Mayo,Wikipédia (es),sem os jogos nas fontes (a Wikipédia em espanhol só tem as tabelas)
 1987,1987,1987,Tercera División 1987,20,2,mata-mata,Colchagua,Juventud Ferro,Wikipédia (es),sem os jogos nas fontes (a Wikipédia em espanhol só tem as tabelas)
 1988,1988,1988,Tercera División 1988,24,2,mata-mata,Soinca Bata,Deportes Laja,Wikipédia (es),sem os jogos nas fontes (a Wikipédia em espanhol só tem as tabelas)
-1989,1989,1989,Tercera División 1989,27,2,mata-mata,Lozapenco,Unión Santa Cruz,Wikipédia (es),sem os jogos nas fontes (a Wikipédia em espanhol só tem as tabelas)
-1990,1990,1990,Tercera División 1990,27,2,mata-mata,Unión La Calera,Unión Santa Cruz,Wikipédia (es),sem os jogos nas fontes (a Wikipédia em espanhol só tem as tabelas)
-1991,1991,1991,Tercera División 1991,28,2,mata-mata,Unión Santa Cruz,San Luis de Quillota,Wikipédia (es),sem os jogos nas fontes (a Wikipédia em espanhol só tem as tabelas)
+1989,1989,1989,Tercera División 1989,28,2,mata-mata,Lozapenco,Deportes Santa Cruz,Wikipédia (es),sem os jogos nas fontes (a Wikipédia em espanhol só tem as tabelas)
+1990,1990,1990,Tercera División 1990,27,2,mata-mata,Unión La Calera,Deportes Santa Cruz,Wikipédia (es),sem os jogos nas fontes (a Wikipédia em espanhol só tem as tabelas)
+1991,1991,1991,Tercera División 1991,28,2,mata-mata,Deportes Santa Cruz,San Luis de Quillota,Wikipédia (es),sem os jogos nas fontes (a Wikipédia em espanhol só tem as tabelas)
 1992,1992,1992,Tercera División 1992,31,2,mata-mata,Ñublense,Deportes Ovalle,Wikipédia (es),sem os jogos nas fontes (a Wikipédia em espanhol só tem as tabelas)
 1993,1993,1993,Tercera División 1993,31,2,mata-mata,Deportes Ovalle,Curicó Unido,Wikipédia (es),sem os jogos nas fontes (a Wikipédia em espanhol só tem as tabelas)
 1994,1994,1994,Tercera División 1994,30,2,mata-mata,Deportes Linares,Santiago Morning,RSSSF; Wikipédia (es),
@@ -19,7 +19,7 @@ temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,formato,camp
 1997,1997,1997,Tercera División 1997,4,3,pontos corridos,Universidad de Concepción,Deportes Barnechea,RSSSF; Wikipédia (es),
 1998,1998,1998,Tercera División 1998,2,3,mata-mata,Colchagua,Deportes Barnechea,RSSSF; Wikipédia (es),
 1999,1999,1999,Tercera División 1999,29,3,pontos corridos,Naval de Talcahuano,Unión La Calera,RSSSF; Wikipédia (es),
-2000,2000,2000,Tercera División 2000,31,3,pontos corridos,Unión La Calera,Deportes Copiapó,RSSSF; Wikipédia (es),
+2000,2000,2000,Tercera División 2000,32,3,3 grupos,Unión La Calera,Deportes Copiapó,RSSSF; Wikipédia (es),
 2001,2001,2001,Tercera División 2001,27,3,2 grupos + mata-mata,Lota Schwager,Deportes Copiapó,RSSSF; Wikipédia (es),
 2002,2002,2002,Tercera División 2002,24,3,2 grupos + pontos corridos + desempate,Deportes Copiapó,Malleco Unido,RSSSF; Wikipédia (es),
 2003,2003,2003,Tercera División 2003,27,3,pontos corridos + mata-mata + pontos corridos,San Luis de Quillota,Deportes Linares,RSSSF; Wikipédia (es),
@@ -44,6 +44,6 @@ temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,formato,camp
 2021,2021,2021,Segunda División Profesional 2021,12,3,pontos corridos,Deportes Recoleta,Iberia,Wikipédia (es),
 2022,2022,2022,Segunda División Profesional 2022,12,3,pontos corridos,San Marcos de Arica,General Velásquez,Wikipédia (es),
 2023,2023,2023,Segunda División Profesional 2023,14,3,pontos corridos,Deportes Limache,Deportes Melipilla,Wikipédia (es),
-2024,2024,2024,Segunda División Profesional 2024,14,3,pontos corridos,Deportes Concepción,Deportes Melipilla,Wikipédia (es),
+2024,2024,2024,Segunda División Profesional 2024,14,3,pontos corridos + desempate,Deportes Concepción,Deportes Melipilla,Wikipédia (es),"o Deportes Melipilla ganhou o desempate do título (0-0, 4-2 nos pênaltis, 31/10/2024), mas foi desafiliado em 23/01/2025 pelo Tribunal da ANFP (perdeu o título e 3 pontos): campeão Deportes Concepción (Wikipédia em espanhol)"
 2025,2025,2025,Segunda División Profesional 2025,13,3,pontos corridos,Deportes Puerto Montt,Deportes Linares,Wikipédia (es),
-2026,2026,2026,Liga de Segunda 2026,2,3,pontos corridos,Trasandino,General Velásquez,Wikipédia (es),"a temporada terminou (campeão Trasandino, vice Colchagua; historial e ficha da Wikipédia em espanhol)"
+2026,2026,2026,Liga de Segunda 2026,14,3,desempate,Trasandino,Colchagua,Wikipédia (es),"a temporada terminou (campeão Trasandino, vice Colchagua; historial e ficha da Wikipédia em espanhol)"

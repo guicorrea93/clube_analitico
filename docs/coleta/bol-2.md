@@ -37,7 +37,7 @@ Gerado por `python coleta/bol-2/importar.py`. Pacote em `data/coleta/bol-2/pacot
 | 2009 | 18 | 68 (68) | 241 | 212 | 5 / 0 | Guabirá | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2010 | 18 | 66 (66) | 192 | 191 | 5 / 0 | Nacional Potosí | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2011/12 | 13 | 91 (91) | 270 | 0 | 3 / 0 | Petrolero de Yacuiba | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2012/13 | 15 | 93 (93) | 313 | 0 | 2 / 2 | Guabirá | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2012/13 | 15 | 93 (93) | 316 | 0 | 4 / 0 | Guabirá | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2013/14 | 15 | 93 (93) | 307 | 0 | 5 / 0 | Universitario de Pando | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2014/15 | 15 | 93 (93) | 344 | 0 | 5 / 0 | Ciclón | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2015/16 | 14 | 84 (84) | 255 | 0 | 5 / 0 | Guabirá | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
@@ -45,11 +45,11 @@ Gerado por `python coleta/bol-2/importar.py`. Pacote em `data/coleta/bol-2/pacot
 | 2017 | 20 | 121 (121) | 484 | 0 | 2 / 1 | Royal Pari | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2018 | 21 | 143 (143) | 514 | 0 | 3 / 1 | Always Ready | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2019 | 21 | 140 (140) | 530 | 0 | 3 / 1 | Palmaflor | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2020 | 29 | 43 (43) | 137 | 0 | 9 / 0 | Real Tomayapo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2020 | 29 | 43 (43) | 139 | 0 | 9 / 0 | Real Tomayapo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2021 | 35 | 46 (46) | 150 | 0 | 9 / 0 | Universitario de Vinto | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2022 | 34 | 31 (31) | 95 | 0 | 17 / 0 | Vaca Díez | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2023 | 40 | 223 (223) | 715 | 0 | 16 / 1 | Gualberto Villarroel | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2024 | 65 | 57 (57) | 193 | 0 | 22 / 0 | ABB | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2024 | 65 | 58 (58) | 193 | 0 | 22 / 0 | ABB | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2025 | 24 | 32 (32) | 98 | 0 | 6 / 0 | Real Potosí | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2026 | 69 | 408 (408) | 1514 | 0 | 33 / 1 | Integración del Norte San Juan | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 
@@ -158,11 +158,9 @@ Gerado por `python coleta/bol-2/importar.py`. Pacote em `data/coleta/bol-2/pacot
 
 ### 2012/13
 
-- Fase de grupos: os jogos são os da Wikipédia (ela tem os 60; a RSSSF, 56). Dois placares divergem entre as fontes, e a própria RSSSF marca a dúvida: Universitario de Cochabamba x Guabirá, 1-2 na RSSSF ("[3-1?]") e 3-1 na Wikipédia; Ciclón x García Agreda, 2-2 na RSSSF ("[0-0?]") e 0-0 na Wikipédia. Fica o da Wikipédia (o placar que a RSSSF aponta como possível); por isso as quatro linhas da tabela da RSSSF não fecham com os jogos.
-- tabela publicada x jogos — bol2013:982: Guabirá tabela [8, 7, 0, 1, 18, 8] jogos [8, 6, 0, 2, 17, 10] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — bol2013:982: Universitario de Cochabamba tabela [8, 2, 1, 5, 12, 19] jogos [8, 3, 1, 4, 14, 18] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — bol2013:1030: Ciclón tabela [8, 4, 4, 0, 16, 7] jogos [8, 4, 4, 0, 14, 5] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — bol2013:1030: García Agreda tabela [8, 1, 5, 2, 14, 12] jogos [8, 1, 5, 2, 12, 10] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- Fase de grupos: os jogos são os da Wikipédia (ela tem os 60; a RSSSF, 56). Dois placares divergem entre as fontes, e a própria RSSSF marca a dúvida: Universitario de Cochabamba x Guabirá, 1-2 na RSSSF ("[3-1?]") e 3-1 na Wikipédia; Ciclón x García Agreda, 2-2 na RSSSF ("[0-0?]") e 0-0 na Wikipédia. O Soccerway dá os da RSSSF, e com eles as tabelas dos grupos B e C da RSSSF fecham: ficam 1-2 e 2-2 (BOL2-004, 23/12/2026; antes ficava o da Wikipédia).
+- corrigido — Universitario de Cochabamba x Guabirá (2012-11-25): RSSSF (1-2) e Soccerway contra a Wikipédia (3-1); a tabela do grupo B da RSSSF fecha com 1-2 (BOL2-004)
+- corrigido — Ciclón x García Agreda (2012-11-18): RSSSF (2-2) e Soccerway contra a Wikipédia (0-0); a tabela do grupo C da RSSSF fecha com 2-2 (BOL2-004)
 
 ### 2013/14
 
@@ -203,6 +201,7 @@ Gerado por `python coleta/bol-2/importar.py`. Pacote em `data/coleta/bol-2/pacot
 
 ### 2020
 
+- corrigido — Real Tomayapo x Fancesa (2020-12-20): RSSSF 2-1 [5-4 pen] e os três gols da Wikipédia contra o "0:1" do campo resultado dela (BOL2-005)
 - fases só com a tabela publicada (sem os jogos): Primeira fase A (bol2020:586); Primeira fase B (bol2020:592); Primeira fase C (bol2020:598); Primeira fase D (bol2020:604); Primeira fase E (bol2020:608); Primeira fase F (bol2020:615); Primeira fase G (bol2020:621); Primeira fase H (bol2020:628); Primeira fase I (bol2020:634): os números delas entram na campanha da classificação
 
 ### 2021

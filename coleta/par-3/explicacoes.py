@@ -32,8 +32,22 @@ CORRIGE: dict[tuple[str, str], dict] = {
 }
 AJUSTE_PONTOS: dict[str, dict[str, tuple[int, str]]] = {}
 TABELAS_FORA: dict[tuple[str, str], str] = {}
-OBS_EDICAO: dict[str, str] = {}
-NOTA_CLASSIF: dict[str, dict[str, str]] = {}
+OBS_EDICAO: dict[str, str] = {
+    # PAR3-005 (23/12/2026): o vice antes de 1997 tem uma fonte só (a lista da Wikipédia em espanhol)
+    "1971": "vice: a Wikipédia em português (Primera División B Metropolitana, lista copiada da es) dá o Sportivo Ameliano; fica "
+            "o da es até uma 3ª fonte",
+    # PAR3-007 (23/12/2026)
+    "2000": "sem classificação: os 18 jogos (3 ou 4 por clube, de 11 clubes) não fazem a tabela da temporada; campeão pela "
+            "RSSSF (\"Eventual Champions\") e vice pela lista da Wikipédia em espanhol",
+}
+NOTA_CLASSIF: dict[str, dict[str, str]] = {
+    # PAR3-003 (23/12/2026): os ajustes da tabela de 2015 são dois protestos ganhos no tribunal (notas da tabela da Wikipédia
+    # em espanhol, "Primera División B 2015")
+    "2015": {"Atlético Colegiales": "ganhou os 3 pontos no tribunal (protesto contra o Capitán Figari, 7ª rodada)",
+             "Capitán Figari": "perdeu os 3 pontos no tribunal (protesto do Atlético Colegiales, 7ª rodada)",
+             "Fulgencio Yegros": "ganhou os 3 pontos no tribunal (protesto contra o Oriental, 17ª rodada)",
+             "Club Oriental (Paraguai)": "perdeu os 3 pontos no tribunal (protesto do Fulgencio Yegros, 17ª rodada)"},
+}
 _W = "a tabela da Wikipédia em espanhol não bate com os resultados da própria página"
 _PROT = ("protestos ganhos no tribunal mudam os pontos (nota da tabela da Wikipédia), mas a tabela continua contando o "
          "placar de campo nas vitórias, empates e derrotas: os jogos ficam com o placar de campo")
@@ -50,7 +64,13 @@ EXPLICACOES: dict[str, list[str]] = {
              "de campo (pontos dados no tribunal, sem nota); o jogo fica com o placar de campo. A RSSSF ainda dá 48 pontos ao "
              "Resistencia (12 vitórias e 9 empates fazem 45, como na Wikipédia)."],
     "2006": ["Sportivo San Lorenzo: as duas tabelas dão 37-27 de gols e os jogos da RSSSF somam 35-25 (dois gols a mais de cada "
-             "lado em algum jogo, sem nota)."],
+             "lado em algum jogo, sem nota).",
+             "Pilcomayo 1-0 Resistencia (rodada 18, para06:1331, \"points awarded to Resistencia\"): fica decidido fora de "
+             "campo (\"awd\", sem placar oficial; o 1-0 de campo na observação). As duas tabelas (RSSSF para06:1139 e 1142; "
+             "Wikipédia \"Primera de Ascenso 2006\") dão a vitória ao Resistencia (9-7-10, 34 pontos; Pilcomayo 7-8-11, 29) "
+             "e contam os gols de campo (Resistencia 40-45, Pilcomayo 35-39), como a classificação do pacote. O 1-0 de "
+             "campo como jogo normal, como sugere o PAR3-002 (23/12/2026), daria 8-7-11 e 31 pontos ao Resistencia, contra "
+             "as duas tabelas: não entra."],
     "2008": [f"{_W}: Atlántida e Pilcomayo com 23 jogos (são 22) e o Atlético Tembetary com uma derrota a mais. A tabela da "
              "RSSSF fecha."],
     "2010": ["Silvio Pettirossi: as duas tabelas dão 23-16 de gols e os jogos somam 24-17 (um gol a mais de cada lado em algum "

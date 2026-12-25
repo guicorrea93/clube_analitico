@@ -1,5 +1,13 @@
 temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pontos,ajuste_pontos,situacao,fonte,observacao
-2007,1,Boca Juniors de Soledad,1,1,0,0,4,2,3,0,campeao,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
-2007,2,Alianza Llanos,1,0,0,1,2,4,0,0,vice,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
-2007,3,Independiente Santa Fe (reservas),1,0,1,0,0,0,1,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
-2007,4,Once Caldas (reservas),1,0,1,0,0,0,1,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
+2003,1,Once Caldas (reservas),3,3,0,0,,,9,0,campeao,"RSSSF (col03, linha 1354; tabela sem gols)",números da tabela do torneio final (em Manizales) (sem gols)
+2003,2,Millonarios (reservas),3,1,1,1,,,4,0,vice,"RSSSF (col03, linha 1355; tabela sem gols)",números da tabela do torneio final (em Manizales) (sem gols)
+2003,3,Escuela Carlos Sarmiento Lora,3,0,2,1,,,2,0,,"RSSSF (col03, linha 1356; tabela sem gols)",números da tabela do torneio final (em Manizales) (sem gols)
+2003,4,Expreso Rojo (reservas),3,0,1,2,,,1,0,,"RSSSF (col03, linha 1357; tabela sem gols)",números da tabela do torneio final (em Manizales) (sem gols)
+2007,1,Boca Juniors de Soledad,3,2,1,0,,,7,0,campeao,"RSSSF (col07, linha 1788; tabela sem gols)",números da tabela do quadrangular final (em Barranquilla) (sem gols)
+2007,2,Alianza Llanos,3,1,1,1,,,4,0,vice,"RSSSF (col07, linha 1789; tabela sem gols)",números da tabela do quadrangular final (em Barranquilla) (sem gols)
+2007,3,Once Caldas (reservas),3,0,2,1,,,2,0,,"RSSSF (col07, linha 1790; tabela sem gols)",números da tabela do quadrangular final (em Barranquilla) (sem gols)
+2007,4,Independiente Santa Fe (reservas),3,0,2,1,,,2,0,,"RSSSF (col07, linha 1791; tabela sem gols)",números da tabela do quadrangular final (em Barranquilla) (sem gols)
+2007,5,La Tebaida FC,5,2,1,2,,,7,0,,"RSSSF (col07, linha 1755; tabela sem gols)",números da tabela do grupo A (sem gols)
+2007,6,Real Cartagena (reservas),5,2,1,2,,,7,0,,"RSSSF (col07, linha 1756; tabela sem gols)",números da tabela do grupo A (sem gols)
+2007,7,Deportivo Yondó,5,2,0,3,,,6,0,,"RSSSF (col07, linha 1757; tabela sem gols)",números da tabela do grupo A (sem gols)
+2007,8,Carpas Ocaña,5,0,1,4,,,1,0,,"RSSSF (col07, linha 1758; tabela sem gols)",números da tabela do grupo A (sem gols)

@@ -73,7 +73,7 @@ Gerado por `python coleta/par-3/importar.py`. Pacote em `data/coleta/par-3/pacot
 | 1997 | 0 | 0 (0) | 0 | 0 | 0 / 0 | 12 de Octubre de Santo Domingo | - |
 | 1998 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Club Oriental (Paraguai) | - |
 | 1999 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Tacuary | - |
-| 2000 | 11 | 18 (18) | 74 | 0 | 0 / 0 | General Caballero | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2000 | 11 | 18 (18) | 74 | 0 | 0 / 0 | General Caballero | - |
 | 2001 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Independiente de Campo Grande | - |
 | 2002 | 4 | 4 (4) | 13 | 0 | 0 / 0 | Sportivo Trinidense | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2003 | 4 | 6 (6) | 11 | 0 | 0 / 0 | Fernando de la Mora | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
@@ -84,10 +84,10 @@ Gerado por `python coleta/par-3/importar.py`. Pacote em `data/coleta/par-3/pacot
 | 2008 | 12 | 132 (133) | 365 | 0 | 3 / 1 | Atlético Colegiales | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2009 | 11 | 113 (110) | 330 | 0 | 1 / 0 | Sportivo San Lorenzo | RSSSF (para09) |
 | 2010 | 10 | 91 (90) | 254 | 0 | 0 / 1 | River Plate de Asunción | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2011 | 0 | 0 (0) | 0 | 0 | 0 / 0 | 29 de Setiembre | - |
+| 2011 | 0 | 0 (0) | 0 | 0 | 0 / 0 | 29 de Setiembre | Wikipédia (es) (es_2011, linha 140; só jogos e pontos) |
 | 2012 | 12 | 34 (34) | 89 | 0 | 0 / 0 | 12 de Octubre | Wikipédia (es) (es_2012) |
 | 2013 | 0 | 2 (2) | 2 | 0 | 0 / 0 | Olimpia de Itá | Wikipédia (es) (es_2013) |
-| 2014 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Cristóbal Colón de Ñemby | - |
+| 2014 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Cristóbal Colón de Ñemby | Wikipédia (es) (es_2014, linha 185; só jogos e pontos) |
 | 2015 | 13 | 160 (160) | 487 | 0 | 1 / 0 | Olimpia de Itá | Wikipédia (es) (es_2015) |
 | 2016 | 14 | 184 (184) | 550 | 0 | 1 / 0 | Martín Ledesma | Wikipédia (es) (es_2016) |
 | 2017 | 18 | 308 (308) | 899 | 0 | 0 / 1 | Sportivo San Lorenzo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
@@ -190,7 +190,7 @@ Gerado por `python coleta/par-3/importar.py`. Pacote em `data/coleta/par-3/pacot
 
 - A RSSSF dá só a tabela de pontos das duas séries (Serie A e Serie B, sem os jogos): entram o desempate da Serie A (Atlético Juventud 2-0 Sport América) e a final (Atlético Juventud 4-0 Oriental). O desempate de promoção contra o General Genes (2º nível) fica de fora.
 - Jogos parciais: só o desempate da Serie A e a final (RSSSF): as duas séries têm só a tabela de pontos, sem os jogos.
-- só o campeão (lista da RSSSF) e o vice (lista da Wikipédia em espanhol): nenhuma fonte tem os jogos ou a tabela
+- campeão pela lista da RSSSF e vice pela lista da Wikipédia em espanhol
 
 ### 1965
 
@@ -368,6 +368,7 @@ Gerado por `python coleta/par-3/importar.py`. Pacote em `data/coleta/par-3/pacot
 ### 2006
 
 - Sportivo San Lorenzo: as duas tabelas dão 37-27 de gols e os jogos da RSSSF somam 35-25 (dois gols a mais de cada lado em algum jogo, sem nota).
+- Pilcomayo 1-0 Resistencia (rodada 18, para06:1331, "points awarded to Resistencia"): fica decidido fora de campo ("awd", sem placar oficial; o 1-0 de campo na observação). As duas tabelas (RSSSF para06:1139 e 1142; Wikipédia "Primera de Ascenso 2006") dão a vitória ao Resistencia (9-7-10, 34 pontos; Pilcomayo 7-8-11, 29) e contam os gols de campo (Resistencia 40-45, Pilcomayo 35-39), como a classificação do pacote. O 1-0 de campo como jogo normal, como sugere o PAR3-002 (23/12/2026), daria 8-7-11 e 31 pontos ao Resistencia, contra as duas tabelas: não entra.
 - tabela publicada x jogos — para06:1130: Sportivo San Lorenzo tabela [26, 12, 9, 5, 37, 27] jogos [26, 12, 9, 5, 35, 25] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - rebaixados: Cerro Corá, Deportivo Humaitá (fontes: Wikipédia e RSSSF)
 - W.O./pontos para o visitante — Pilcomayo 1-0 Resistencia (2006-07-08): points awarded to Resistencia
@@ -402,7 +403,8 @@ Gerado por `python coleta/par-3/importar.py`. Pacote em `data/coleta/par-3/pacot
 
 ### 2011
 
-- só o campeão e o vice: a tabela da Wikipédia em espanhol só tem os pontos e nenhuma fonte tem os jogos
+- classificação pela tabela da Wikipédia em espanhol, que só tem os jogos e os pontos; nenhuma fonte tem os jogos
+- rebaixados: Silvio Pettirossi (fontes: Wikipédia)
 
 ### 2012
 
@@ -416,7 +418,8 @@ Gerado por `python coleta/par-3/importar.py`. Pacote em `data/coleta/par-3/pacot
 
 ### 2014
 
-- só o campeão e o vice: a tabela da Wikipédia em espanhol só tem os pontos; a página só tem os jogos do repechaje contra o vice da Primera B Nacional (Ovetense), que ficam de fora
+- classificação pela tabela da Wikipédia em espanhol, que só tem os jogos e os pontos; a página só tem os jogos do repechaje contra o vice da Primera B Nacional (Ovetense), que ficam de fora
+- rebaixados: Atlántida, Presidente Hayes (fontes: Wikipédia)
 
 ### 2015
 

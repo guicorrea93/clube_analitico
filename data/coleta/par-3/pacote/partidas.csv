@@ -1,6 +1,6 @@
 id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_visitante,penaltis_mandante,penaltis_visitante,resultado_especial,estadio,cidade,publico,fonte,fonte_id,gols_texto,observacao
-1964-0001,1964,Final,,,,,Atlético Juventud,Club Oriental (Paraguai),4,0,,,,,,,RSSSF,rsssf:para64:447,,
-1964-0002,1964,Desempate da vaga,A,,,,Atlético Juventud,Sport América (Paraguai),2,0,,,,,,,RSSSF,rsssf:para64:429,,
+1964-0001,1964,Desempate da vaga,A,,,,Atlético Juventud,Sport América (Paraguai),2,0,,,,,,,RSSSF,rsssf:para64:429,,
+1964-0002,1964,Final,,,,,Atlético Juventud,Club Oriental (Paraguai),4,0,,,,,,,RSSSF,rsssf:para64:447,,
 2000-0001,2000,Fase única,,1,,,General Caballero,Pilcomayo,2,2,,,,,,,RSSSF,rsssf:para00:795,,
 2000-0002,2000,Fase única,,1,,,General Caballero de Campo Grande,Sport Colonial,1,2,,,,,,,RSSSF,rsssf:para00:796,,
 2000-0003,2000,Fase única,,1,,,Silvio Pettirossi,Atlético Juventud,5,1,,,,,,,RSSSF,rsssf:para00:797,,

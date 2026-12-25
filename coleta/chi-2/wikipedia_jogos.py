@@ -46,6 +46,9 @@ FASES = [
     # "Permanencia" de 2015 (playoff com a Segunda B): saem
     (r"promoci[oó]n y permanencia|^permanencia$", FORA_ESCOPO),
     (r"fase por la permanencia", "Grupo do rebaixamento"),   # 2017: só clubes da 2ª divisão
+    # CHI2-006 (25/12/2026): 2021, "Promoción" (Deportes Copiapó x Huachipato, o 15º da 1ª divisão); a "Promoción" de 2019
+    # só tem a chave ({{Copa}}), sem jogos
+    (r"^promoci[oó]n$", PROMOCAO),
     (r"todos contra todos|^resultados$|primera vuelta|segunda vuelta|fase regular|campeonato$|^torneo$|fase de grupos|"
      r"primera fase|^clasificatorio", ""),
     (r"^torneo apertura|^apertura", "Apertura"), (r"^torneo clausura|^clausura", "Clausura"),

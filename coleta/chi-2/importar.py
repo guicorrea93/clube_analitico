@@ -111,8 +111,28 @@ def acerta_grupos(e: Edicao, p: dict) -> None:
                 j["grupo"] = nome[j["m"]] if nome.get(j["m"]) and nome.get(j["m"]) == nome.get(j["v"]) else ""
 
 
+# CHI2-006 (25/12/2026): fase da Wikipédia que é outra coisa na edição. 2017 Transición: a "Final" da Liguilla de Promoción
+# (Unión La Calera x Santiago Wanderers, o último da 1ª divisão) é a promoção contra a 1ª; a semifinal (San Marcos x La
+# Calera) é interna da 2ª e fica
+RENOMEIA_FASE: dict[tuple[str, str], str] = {("2017 Transición", "Final"): PROMOCAO}
+
+
+def _bonus_tabelas(p: dict) -> dict[str, tuple[int, str]]:
+    """CHI2-011 (25/12/2026): o bônus do Campeonato de Apertura (Copa Polla) que as tabelas da RSSSF levam nos pontos
+    ("[bônus N]", ler_rsssf._bonus): {clube: (N, fonte)}, o maior de cada clube (as tabelas da 2ª fase repetem o bônus)."""
+    saida: dict[str, tuple[int, str]] = {}
+    for tb in p["tabelas"]:
+        for r in tb["linhas"]:
+            m = re.search(r"\[bônus (\d+)\]", r.get("obs") or "")
+            if m and int(m.group(1)) > saida.get(r["clube"], (0, ""))[0]:
+                saida[r["clube"]] = (int(m.group(1)), f"{tb['fonte']}, linha {tb['t'].linha}")
+    return saida
+
+
 def montar(e: Edicao, cps: dict[str, str]) -> dict:
     p = preparar(e)
+    for j in p["jogos"]:
+        j["fase"] = RENOMEIA_FASE.get((e.temporada, j["fase"]), j["fase"])
     log: list[str] = list(p["log"])
     for x in EXTRAS.get(e.temporada, []):
         p["jogos"].append({"m": x["mandante"], "v": x["visitante"], "gm": x["gm"], "gv": x["gv"], "fase": x.get("fase", ""),
@@ -234,6 +254,12 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
     else:
         notas = ordem_final.notas_rebaixamento(p)   # "Relegated" das tabelas da página
         aj_pub = ajustes_sul.da_edicao(e, p, clube, set(clubes), PASTA_DADOS, linhas_rsssf, fim_padrao)
+        aj_pub.update({c: v for (t, c), v in AJUSTES_DECIDIDOS.items() if t == e.temporada})   # CHI2-010
+        # CHI2-011 (25/12/2026): o bônus do Campeonato de Apertura vale na classificação, como na chi-1 (CH-005); o
+        # ajustes_sul deixa os "[bônus N]" de fora (regra da per-2, PER2-008)
+        for c_, (n_, f_) in _bonus_tabelas(p).items():
+            if c_ in clubes and c_ not in aj_pub:
+                aj_pub[c_] = (n_, f"bônus de pontos do Campeonato de Apertura (+{n_}), tabela da RSSSF ({f_})")
         for c in clubes:
             x = calc.get(c, [0] * 6)
             aj_c, aj_m = aj_pub.get(c, (0, ""))   # parecer de 23/12/2026, item 2: a punição da tabela publicada (ajustes_sul)
@@ -265,6 +291,23 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
 
 VICES: dict[str, str] = {}
 VICE_DECIDIDO: dict[str, str] = {}
+# CHI2-020 e D-199 B (25/12/2026): vices de 1935 a 1951 pelos historiais das Wikipédias em espanhol e em inglês (Serie B,
+# División de Ascenso e División de Honor Amateur; as duas iguais; data/cache/revisao/CHI2/es_serie_b.txt, en_serie_b.txt,
+# es_div_ascenso.txt, es_divha.txt, en_divha.txt). A lista da RSSSF só tem os de 1945 e 1947 (iguais ou sem os outros: o
+# de 1947, Walter Müller, só a RSSSF; fica). 1942-1943 da Serie B (reservas) ficam fora (D-199 B)
+VICES_WIKI_ANTIGOS: dict[str, str] = {
+    "1935": "Carlos Walker", "1936": "Ferroviarios", "1937": "Santiago National", "1938": "Santiago National",
+    "1940": "Colo-Colo B", "1941": "Maestranza Central", "1943": "Metropolitano", "1944": "Iberia",
+    "1945": "Bernardo O'Higgins", "1949": "Maestranza Central", "1950": "Rangers", "1951": "Maestranza Central",
+}
+# CHI2-010 (25/12/2026): punição que a tabela publicada não traz como marca e vem da nota da página: (temporada, clube) ->
+# (ajuste, motivo). Vale no lugar do ajustes_sul
+AJUSTES_DECIDIDOS: dict[tuple[str, str], tuple[int, str]] = {
+    ("2021", "San Marcos de Arica"): (-23, "pontos tirados (-23): Tribunal de Disciplina da ANFP, caso Zederick Vega (jogador "
+                                           "mal inscrito em 12 jogos), Wikipédia em espanhol (Primera B de Chile 2021, "
+                                           "\"Sanciones\"); com os dois 0-3 do tribunal, os 16 pontos das tabelas da RSSSF e "
+                                           "da Wikipédia"),
+}
 LIGUILLA_ACUMULADA = {"1985"}   # CHI2-003: as tabelas das liguillas da RSSSF somam a fase regular
 OBS_CLASSIF: dict[tuple[str, str], str] = {}
 REBAIXADOS: dict[str, set[str]] = {}
@@ -302,11 +345,13 @@ def gravar(eds: list[dict]) -> None:
         "pais": "CHI", "pais_nome": "Chile", "regiao": None, "confederacao": "CONMEBOL", "rotulo_painel": "Chileno 2ª divisão",
         "menu_painel": "Chile · 2ª divisão", "do_painel": "da 2ª divisão chilena", "o_painel": "a 2ª divisão chilena",
         "observacao": "2ª divisão chilena de 1935 a 2026, com o torneio de cada época: Serie B (1935-1941, a divisão de "
-                      "baixo da liga profissional), División de Honor Amateur (1943-1949), Segunda División (1952-1995), "
+                      "baixo da liga profissional), División de Ascenso (1943-1948), División de Honor Amateur (1949-1951), "
+                      "Segunda División (1952-1995), "
                       "Primera B (1996-2024) e Liga de Ascenso (2025 em diante). Uma edição por título da lista de campeões "
                       "(RSSSF até 2020, Wikipédia em espanhol de 2021 em diante); 1997 com Apertura e Clausura e os "
                       "torneios de Transición de 2013 e 2017 à parte. Jogos de 1952 a 1983 e de 1996 a 2026 (2012 e 2013/14 "
-                      "só as fases finais); de 1984 a 1995, as tabelas e as liguillas; antes de 1952, só o campeão."},
+                      "só as fases finais); de 1984 a 1995, as tabelas e as liguillas; antes de 1952, só o campeão "
+                      "e o vice."},
         ensure_ascii=False, indent=1), encoding="utf-8")
     L = defaultdict(list)
     nomes_fonte: dict[str, dict[str, list[int]]] = defaultdict(lambda: defaultdict(list))
@@ -408,7 +453,7 @@ def gravar(eds: list[dict]) -> None:
             estadio = (ex or {}).get("estadio") or (f"Estádio do {loc_clube}" if loc_clube else local)
             cidade = (ex or {}).get("cidade")
             rodada, data, hora = (x.rodada if x else None), (x.data if x else ex.get("data")), None
-            base = ("wikipedia" if x.texto.startswith("wiki") else "rsssf") if x else "rsssf"
+            base = ("wikipedia" if x.texto.startswith("wiki") else "rsssf") if x else                 ("wikipedia" if ex["fonte_id"].startswith("wikipedia") else "rsssf")   # EXTRAS da Wikipédia (2021)
             fonte_id = ((f"wikipedia:{x.texto[5:]}" if base == "wikipedia" else f"rsssf:{x.texto}") if x else ex["fonte_id"])
             k = idx[id(j)]
             go = og["ligado"].get(k)
@@ -628,13 +673,15 @@ def relatorio(eds: list[dict]) -> None:
     linhas = ["# 2ª divisão chilena (Segunda División, Primera B, Liga de Ascenso) — coleta de dados", "",
               "Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacote/`.", "",
               f"**Escopo (A, ok do Guilherme, 16/12/2026):** o 2º nível de cada época, de 1935 a 2026. **Edições:** {n_ed}: a "
-              "Serie B de 1935 a 1941 (sem torneio em 1939) e a División de Honor Amateur de 1943 a 1949 (sem torneio em 1946; "
-              "o campeão subiu em 1945 e em 1949), as duas só com o campeão (lista da RSSSF, `chile2champ.html`); de 1952 em "
+              "Serie B de 1935 a 1941 (sem torneio em 1939), a División de Ascenso de 1943 a 1948 (o campeão subiu em 1945) e "
+              "a División de Honor Amateur de 1949 a 1951 (o campeão subiu em 1949), só com o campeão e o vice (lista da "
+              "RSSSF, `chile2champ.html`; 1946, 1950 e 1951 e os vices pelas Wikipédias em espanhol e em inglês, D-199 B); "
+              "de 1952 em "
               "diante, uma por título (lista da RSSSF até 2020; historial da Wikipédia em espanhol de 2021 a 2026, D-30). "
               "1997 teve Apertura e Clausura com campeão; 2013 e 2017, os torneios de Transición. Fora: o \"Campeonato de "
               "Apertura de la Segunda División\" (1969-1990, sem título) e a copa curta de 1983; a \"Segunda División "
               "Profesional\" de 2012 em diante é o 3º nível.", "",
-              f"**Edições sem jogos ({n_sem}):** 1935 a 1949 (só o campeão), 1984 a 1986 e 1993 a 1995 (só as tabelas da "
+              f"**Edições sem jogos ({n_sem}):** 1935 a 1951 (só o campeão e o vice), 1993 a 1995 (só as tabelas da "
               "RSSSF) e 1992 (só o campeão). De 1987 a 1991, as tabelas e os jogos das liguillas.", "",
               "**1974:** a lista da RSSSF dá o Everton campeão; a página da temporada da própria RSSSF e a Wikipédia em "
               "espanhol (as duas finais) dão o Santiago Morning, com o Everton de vice: fica o Santiago Morning.", "",
@@ -698,6 +745,8 @@ if __name__ == "__main__":
     VICES.update(vices())
     from campeoes_wiki import vices as vices_wiki   # 2025 e 2026: a lista da RSSSF vai até 2024
     for _t, _v in vices_wiki().items():
+        VICES.setdefault(_t, _v)
+    for _t, _v in VICES_WIKI_ANTIGOS.items():   # CHI2-020 (25/12/2026)
         VICES.setdefault(_t, _v)
     VICES.update(VICE_DECIDIDO)
     eds = []

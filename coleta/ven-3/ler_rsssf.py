@@ -213,6 +213,46 @@ def _torneios(ls: tuple[str, ...], ini: int, fim: int, fases: list[tuple[str, st
     return por_linha, grupos, velha, ult
 
 
+# VEN3-011 (24/12/2026): grupos com nome ("Grupo Centro Oriental", "Occidente I Group", "Group 1 (Centro Occidental
+# Group)", "Central" sozinho em 2009/10) e os grupos numerados dentro de cada zona de 2004/05 ("Central Zone" + "Group 1" =
+# "Central 1"; a "Eastern Zone" não tem subgrupos: "Oriental"). O _GRUPO só aceita uma letra, e o leitor comum juntava os
+# "Group 1" das três zonas num grupo só
+_NOME_G = r"(?:Centro[- ])?(?:Orient(?:e|al)|Occident(?:e|al))(?: I{1,2})?|Central(?: I{1,2})?|Andino"
+_GRUPO_NOME = [re.compile(rf"^(?:Grupo|Group)\s+({_NOME_G})\s*:?$"), re.compile(rf"^({_NOME_G})\s+Group\s*:?$"),
+               re.compile(r"^Group\s+\d\s+\((.+?)\s+Group\)\s*:?$"), re.compile(r"^(Central|Occidental|Oriental)$"),
+               re.compile(r"^Cuadrangular\s+([A-Z])\s*:?$")]   # 2016, 2017: os quadrangulares finais
+_ZONA = {"Central": "Central", "Western": "Occidental", "Eastern": "Oriental"}
+
+
+def _grupos_nomeados(ls: tuple[str, ...], ini: int, fim: int, fases: list[tuple[str, str]]) -> dict[int, str]:
+    """{linha: grupo} pelos títulos com nome de grupo e pelas zonas; título de fase ou de torneio zera o grupo (a fase nova
+    sem zona volta à primeira zona da página: a "Final Phase" de 2004/05 recomeça pelo Group 1 da Central Zone)."""
+    saida: dict[int, str] = {}
+    grupo, zona, zona1 = "", "", ""
+    viu_tabela = False
+    for i in range(ini, fim):
+        s = ls[i].strip()
+        m = None
+        if m := re.match(r"^(Central|Western|Eastern) Zone\s*$", s):
+            zona = _ZONA[m.group(1)]
+            zona1 = zona1 or zona
+            grupo = zona
+        elif zona and (m := re.match(r"^Group\s+(\d)\s*$", s)):
+            grupo = f"{zona} {m.group(1)}"
+        elif m := next((rx.match(s) for rx in _GRUPO_NOME if rx.match(s)), None):
+            grupo = m.group(1).replace("-", " ")
+        elif any(re.search(rx, s, re.I) for rx, _ in fases) or any(re.match(rx, s, re.I) for rx, _ in TORNEIOS):
+            grupo, zona = "", zona1
+        elif re.match(r"^\d{1,2}\.\s*\S", s):
+            viu_tabela = True
+        elif viu_tabela and re.match(r"^Round\b", s):   # rodadas depois das tabelas (2006/07 em diante): sem grupo no título
+            grupo = ""
+        if m or re.match(r"^((Central|Western|Eastern) Zone|Group\s+\d)\s*$", s):
+            viu_tabela = False
+        saida[i] = grupo
+    return saida
+
+
 def _vitoria_dada(x: rsssf_sul.Jogo) -> None:
     """"[awarded 3-0 win to Barcelona because ...]": pontos para um lado. Vira W.O. (wo_m/wo_v) com o placar de campo, como a
     tabela conta."""
@@ -311,6 +351,18 @@ def ler(e: Edicao) -> tuple[list[rsssf_sul.Jogo], list[rsssf_sul.Tabela]]:
         for x in t:
             x.fase = _fase("" if velha.get(x.linha) else x.fase, tor.get(x.linha, ""))
             x.grupo = x.grupo or (gru.get(x.linha, "") if x.fase in COM_GRUPO else "")
+        # VEN3-001: fase dada por faixa de linhas (o "Torneo de Ascenso y Permanencia" de 2006 é a "Fase final" de 2005/06)
+        for pg, a, b, fase_ in e.fase_linhas:
+            if pg == pagina:
+                for x in [*j, *t]:
+                    if a <= x.linha <= b:
+                        x.fase = fase_
+        # VEN3-011: grupo com nome e grupo dentro da zona (vale sobre o "1"/"2" do leitor comum)
+        nom = _grupos_nomeados(ls, ini, fim, e.fases + FASES)
+        for x in [*j, *t]:
+            if nom.get(x.linha) and x.grupo != "Interzonal" and (x.fase.split(": ")[0] in COM_GRUPO or
+                                                                x.fase.split(": ")[-1].startswith("Quadrangula")):
+                x.grupo = nom[x.linha]
         jogos += j
         tabelas += t
     for pagina, ini, fim in e.tabelas:   # página que só tem a tabela final
@@ -327,6 +379,10 @@ def ler(e: Edicao) -> tuple[list[rsssf_sul.Jogo], list[rsssf_sul.Tabela]]:
             wf = e.wiki_fases or set()
             jogos = [x for x in jogos if x.fase not in wf] + [x for x in wj if x.fase in wf]
             tabelas += [t for t in wt if t.fase in wf]
+        elif e.wiki_fases:   # VEN3-002 (2018, só a Wikipédia): só as fases de wiki_fases (a "Clasificación" do começo da
+            # página é uma foto do início da temporada)
+            jogos += [x for x in wj if x.fase in e.wiki_fases]
+            tabelas += [t for t in wt if t.fase in e.wiki_fases]
         else:
             jogos += wj
             tabelas += wt

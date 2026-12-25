@@ -81,22 +81,34 @@ def _wiki_2026() -> list:
     return [j]
 
 
+# local dos jogos que a RSSSF escreve sem a cidade ou cortado (resto do ARGSC-002 e ARGCC-002, 25/12/2026): estádio e cidade
+# pela página de cada edição na Wikipédia em espanhol (a mesma do achado), no formato "Estádio, Cidade, letra da província"
+# que o importador comum já separa nas colunas
+_LOCAL = {
+    "2012": [(r"\[pso, at Bicentenario Cat\]", "[pso, Bicentenario Ciudad de Catamarca, Catamarca, K]")],
+    "Funes": [(r"\[at Provincial Juan Gilberto Funes\]", "[Provincial Juan Gilberto Funes, La Punta, D]")],   # 2013 e Copa Campeonato
+    "2014": [(r"\[San Juan del Bicentenario\]", "[San Juan del Bicentenario, San Juan, J]")],
+    "2016": [(r"\[Único Ciudad de La Plata\]", "[Único Ciudad de La Plata, La Plata, B]")],
+}
+
 _SA = "Supercopa Argentina"
 _TC = "Trofeo de Campeones"
 _SI = "Supercopa Internacional"
 _JOGO_DEPOIS = "jogada em {}"
 EDICOES = {
     "arg-supercopa": [
-        _ed("arg-supercopa", "2012", f"{_SA} 2012", "arg2012", "Supercopa Argentina 2012", 2012, depois=100),
+        _ed("arg-supercopa", "2012", f"{_SA} 2012", "arg2012", "Supercopa Argentina 2012", 2012, depois=100,
+            trocas=_LOCAL["2012"]),
         _ed("arg-supercopa", "2013", f"{_SA} 2013", "arg2013", "Supercopa Argentina", 2014, depois=1000,
-            obs=_JOGO_DEPOIS.format("janeiro de 2014")),
+            obs=_JOGO_DEPOIS.format("janeiro de 2014"), trocas=_LOCAL["Funes"]),
         _ed("arg-supercopa", "2014", f"{_SA} 2014", "arg2014", "Supercopa Argentina 2014", 2015, depois=1000,
-            obs=_JOGO_DEPOIS.format("abril de 2015") + "; o River Plate como vencedor da Copa Campeonato 2013/14"),
+            obs=_JOGO_DEPOIS.format("abril de 2015") + "; o River Plate como vencedor da Copa Campeonato 2014",
+            trocas=_LOCAL["2014"]),
         _ed("arg-supercopa", "2015", f"{_SA} 2015", "arg2015a", "Supercopa Argentina 2015", 2016,
             obs=_JOGO_DEPOIS.format("fevereiro de 2016") + "; o Boca Juniors ganhou a liga e a Copa Argentina: o vice da "
                 "liga (San Lorenzo) jogou"),
         _ed("arg-supercopa", "2016", f"{_SA} 2016", "arg2016", "Supercopa Argentina 2016", 2017,
-            obs=_JOGO_DEPOIS.format("fevereiro de 2017")),
+            obs=_JOGO_DEPOIS.format("fevereiro de 2017"), trocas=_LOCAL["2016"]),
         _ed("arg-supercopa", "2017", f"{_SA} 2017", "arg2017", "Supercopa Argentina 2017", 2018,
             obs=_JOGO_DEPOIS.format("março de 2018")),
         _ed("arg-supercopa", "2018", f"{_SA} 2018", "arg2018", "Supercopa Argentina 2017/2018", 2019,
@@ -115,7 +127,11 @@ EDICOES = {
     "arg-trofeo-campeones": [
         _ed("arg-trofeo-campeones", "2019", f"{_TC} 2019", "arg2019", "Trofeo de Campeones 2019", 2019, depois=1000),
         _ed("arg-trofeo-campeones", "2020", f"{_TC} 2020", "arg2020", "Trofeo de Campeones 2020", 2023, fases=FASES,
-            obs="semifinal jogada em fevereiro de 2023; a final (Boca Juniors x River Plate) nunca foi jogada: sem campeão"),
+            # ARGTC-001: 3 participantes; o Boca, sem jogo, entra no num_clubes pelo importar.py do troféu
+            obs="3 clubes: o Boca Juniors (campeão da Superliga 2019/20 e da Copa de la Liga 2020) já estava na final, à "
+                "espera do vencedor da semifinal Banfield x River Plate, jogada em fevereiro de 2023; a final (Boca Juniors "
+                "x River Plate) nunca foi jogada: sem campeão (RSSSF arg2020, \"Final: TBD\"; Wikipédia em espanhol, "
+                "\"Trofeo de Campeones de la Liga Profesional 2020\")"),
         _ed("arg-trofeo-campeones", "2021", f"{_TC} 2021", "arg2021", "Trofeo de Campeones 2021", 2021),
         _ed("arg-trofeo-campeones", "2022", f"{_TC} 2022", "arg2022", "Trofeo de Campeones de Superliga 2022", 2022,
             fases=FASES, obs="semifinal e final"),
@@ -124,8 +140,8 @@ EDICOES = {
         _ed("arg-trofeo-campeones", "2025", f"{_TC} 2025", "arg2025", "Trofeo de Campeones 2025", 2025,
             obs="entre os campeões do Apertura e do Clausura de 2025"),
         EdicaoCopa("2026", 2026, 2026, f"{_TC} 2026", [], fase_padrao=FIN, extras=_wiki_2026,
-                   obs="da Wikipédia em espanhol (a página da RSSSF de 2026 ainda não tem o troféu): River Plate 4-0 Belgrano, "
-                       "19/12/2026, em Córdoba"),
+                   obs="entre os campeões do Apertura (Belgrano) e do Clausura (River Plate) de 2026; da Wikipédia em espanhol "
+                       "(a página da RSSSF de 2026 ainda não tem o troféu): River Plate 4-0 Belgrano, 19/12/2026, em Córdoba"),
     ],
     "arg-supercopa-internacional": [
         _ed("arg-supercopa-internacional", "2022", f"{_SI} 2022", "arg2022", "Supercopa Internacional 2022", 2023,
@@ -139,9 +155,12 @@ EDICOES = {
             obs=_JOGO_DEPOIS.format("setembro de 2026")),
     ],
     "arg-copa-campeonato": [
-        _ed("arg-copa-campeonato", "2013/14", "Copa Campeonato de Primera División 2013/14", "arg2014",
-            "Copa Campeonato de Primera Divisi", 2014, depois=100,
-            obs="jogo único entre os campeões do Torneo Inicial (San Lorenzo) e do Torneo Final (River Plate) de 2013/14"),
+        # ARGCC-001 (revisão de 23/12/2026): a edição é "2014", o ano do troféu (regra das supercopas; Wikipédia es "Copa
+        # Campeonato (trofeo)" e en "Copa Campeonato", palmarés), não a temporada 2013/14 que ela fechou
+        _ed("arg-copa-campeonato", "2014", "Copa Campeonato de Primera División 2014", "arg2014",
+            "Copa Campeonato de Primera Divisi", 2014, depois=100, trocas=_LOCAL["Funes"],
+            obs="jogo único, em 24/05/2014, entre os campeões do Torneo Inicial (San Lorenzo) e do Torneo Final (River "
+                "Plate) da temporada 2013/14"),
     ],
 }
 
@@ -155,8 +174,8 @@ COMPETICAO = {
     "arg-trofeo-campeones": {
         "nome": "Trofeo de Campeones", "nome_curto": "Trofeo de Campeones", "rotulo_painel": "Trofeo de Campeones",
         "menu_painel": "Argentina · Trofeo de Campeones", "do_painel": "do Trofeo de Campeones", "o_painel": "o Trofeo de Campeones",
-        "observacao": "Supercopa da Liga Profissional entre os campeões da temporada (liga e copa da liga; em 2025, Apertura "
-                      "e Clausura), desde 2019. A de 2020 ficou sem campeão (a final nunca foi jogada)."},
+        "observacao": "Supercopa da Liga Profissional entre os campeões da temporada (liga e copa da liga; em 2025 e 2026, "
+                      "Apertura e Clausura), desde 2019. A de 2020 ficou sem campeão (a final nunca foi jogada)."},
     "arg-supercopa-internacional": {
         "nome": "Supercopa Internacional", "nome_curto": "Supercopa Internacional", "rotulo_painel": "Supercopa Internacional",
         "menu_painel": "Argentina · Supercopa Internacional", "do_painel": "da Supercopa Internacional",
@@ -177,7 +196,7 @@ CAMPEOES_WIKI = {
     "arg-trofeo-campeones": {"2019": "Racing Club", "2021": "River Plate", "2022": "Racing Club", "2023": "River Plate",
                              "2024": "Estudiantes", "2025": "Estudiantes", "2026": "River Plate"},
     "arg-supercopa-internacional": {"2022": "Racing Club", "2023": "Talleres", "2024": "Vélez Sarsfield", "2025": "Rosario Central"},
-    "arg-copa-campeonato": {"2013/14": "River Plate"},
+    "arg-copa-campeonato": {"2014": "River Plate"},
 }
 
 

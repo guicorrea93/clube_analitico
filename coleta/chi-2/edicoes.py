@@ -3,8 +3,13 @@ edições de 1935 a 2026.
 
 - Serie B (1935-1941; sem torneio em 1939): a divisão de baixo da liga profissional (lista de campeões da RSSSF,
   chile2champ.html);
-- División de Honor Amateur, DIVHA (1943-1949; sem torneio em 1946): liga amadora cujo campeão subiu em 1945 e em 1949
-  (RSSSF);
+- División de Ascenso (1943-1948) e División de Honor Amateur, DIVHA (1949-1951): D-199 B (Guilherme, 23/12/2026). A
+  División de Ascenso foi da Asociación Central de Football até 1945 (o campeão Iberia subiu em 1945) e depois da Asociación
+  de Football de Santiago, amadora; a DIVHA (Federación de Football de Chile, 1949-1953) era a maior divisão fora do
+  profissional enquanto não houve 2ª profissional (o campeão de 1949 subiu, fundido ao Badminton no Ferrobádminton). A
+  lista da RSSSF chama 1943-1949 de DIVHA e não tem 1946 nem 1950-1951 ("not held"): 1946 (Fortín Mapocho), 1950
+  (Maestranza Central) e 1951 (Thomas Bata = Soinca Bata) vêm dos historiais das Wikipédias em espanhol e em inglês
+  (com notas de La Nación e o Almanaque de Gatica);
 - Segunda División (1952-1995), Primera B (1996-2024) e Liga de Ascenso (2025 em diante): uma edição por título da lista
   da RSSSF (até 2020) e do historial do artigo "Liga de Ascenso de Chile" da Wikipédia em espanhol (2021 a 2026, D-30).
   1997 teve dois torneios com campeão (Apertura e Clausura); 2013 e 2017, os torneios de Transición, à parte. O
@@ -117,10 +122,19 @@ _TRECHOS.update({a: _secao_2a(p) for a, p in ((1984, "chilecup84"), (1985, "chil
                                                 (1987, "chile87"), (1988, "chile88"), (1989, "chile89"),
                                                 (1990, "chile90"), (1991, "chile91"))})
 _SERIE_B = "a divisão de baixo da liga profissional (RSSSF: só o campeão)"
-_DIVHA = "División de Honor Amateur: liga amadora; o campeão subiu à 1ª divisão em 1945 e em 1949 (RSSSF)"
+_ASC = ("División de Ascenso (Asociación Central de Football até 1945, depois a Asociación de Football de Santiago, "
+        "amadora); o campeão de 1945 subiu à 1ª divisão. A RSSSF a chama de División de Honor Amateur (D-199 B)")
+_DIVHA = ("División de Honor Amateur (Federación de Football de Chile, 1949-1953): a maior divisão fora do profissional "
+          "enquanto não houve 2ª profissional; o campeão de 1949 subiu (D-199 B)")
+_WIKI_ANT = "campeão pelos historiais das Wikipédias em espanhol e em inglês (a lista da RSSSF diz \"not held\"; D-199 B)"
 EDICOES: list[Edicao] = [
     *[_e(str(a), a, a, [], f"Serie B {a}", obs=_SERIE_B) for a in (1935, 1936, 1937, 1938, 1940, 1941)],
-    *[_e(str(a), a, a, [], f"División de Honor Amateur {a}", obs=_DIVHA) for a in (1943, 1944, 1945, 1947, 1948, 1949)],
+    *[_e(str(a), a, a, [], f"División de Ascenso {a}", obs=_ASC) for a in (1943, 1944, 1945)],
+    _e("1946", 1946, 1946, [], "División de Ascenso 1946", campeao_rsssf="Fortín Mapocho", obs=_ASC + "; " + _WIKI_ANT),
+    *[_e(str(a), a, a, [], f"División de Ascenso {a}", obs=_ASC) for a in (1947, 1948)],
+    _e("1949", 1949, 1949, [], "División de Honor Amateur 1949", obs=_DIVHA),
+    _e("1950", 1950, 1950, [], "División de Honor Amateur 1950", campeao_rsssf="Maestranza Central", obs=_DIVHA + "; " + _WIKI_ANT),
+    _e("1951", 1951, 1951, [], "División de Honor Amateur 1951", campeao_rsssf="Thomas Bata", obs=_DIVHA + "; " + _WIKI_ANT),
     *[_e(str(a), a, a, [_TRECHOS[a]], f"{_SD} {a}") for a in range(1952, 1984)],
     # CHI2-003 (24/12/2026): 1984-1986 com as tabelas das duas zonas e das liguillas e os jogos das finais (antes só as
     # tabelas, e a classificação era a da Zona Norte)
@@ -162,7 +176,16 @@ next(x for x in EDICOES if x.temporada == "1985").nomes = {"Transandino": "Trasa
 # 2021 a 2024: o campeão da lista da Wikipédia (a lista da RSSSF vai até 2020, com 2021 em branco)
 for _ed, _c in (("2021", "Coquimbo Unido"), ("2022", "Magallanes"), ("2023", "Cobreloa"), ("2024", "Deportes La Serena")):
     next(x for x in EDICOES if x.temporada == _ed).campeao_rsssf = _c
-assert len(EDICOES) == 89, len(EDICOES)
+assert len(EDICOES) == 92, len(EDICOES)   # 89 + 1946, 1950 e 1951 (D-199 B)
+# CHI2-015 (25/12/2026): temporadas que terminaram no ano seguinte. As liguillas de 1987 a 1990 foram em janeiro e fevereiro
+# do ano seguinte (RSSSF: "Segunda División 1988/89", "1989/90", "1990/91"; a de 1987 em fevereiro de 1988, depois da 1ª
+# divisão de 1987), a liguilla de 2019 em janeiro de 2020 ("Promotion Playoff (in 2020)"; foto "Deportes La Serena v Deportes
+# Temuco 20200124" na es), a de 2020 em janeiro e fevereiro de 2021 e a promoção de 2021 em janeiro de 2022 (es). Com o
+# ano_fim, o leitor comum põe as datas de janeiro a junho no ano seguinte (a fase regular desses anos não tem jogos da RSSSF:
+# 1987-1990 só com as tabelas; 2019-2021 com os jogos da Wikipédia)
+for _ed in ("1987", "1988", "1989", "1990", "2019", "2020", "2021"):
+    _x = next(x for x in EDICOES if x.temporada == _ed)
+    _x.ano_fim = _x.ano_inicio + 1
 # 1974: a lista da RSSSF (chile2champ) dá o Everton; a página da temporada da própria RSSSF (chile74, "Final Table": Santiago
 # Morning "Champions", Everton 2º) e a Wikipédia em espanhol (as duas finais, com a revista Estadio) dão o Santiago Morning
 _74 = next(x for x in EDICOES if x.temporada == "1974")

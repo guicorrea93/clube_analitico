@@ -66,6 +66,16 @@ def _lado(lado: str) -> list[dict] | None:
             gols.append(g)
             continue
         minuto = acr = None
+        # PER2-023 (parecer de 23/12/2026, parte 2b): "Karl Fernández ?" (minuto desconhecido: "Wilkin Cavero ?, 66pen" são
+        # dois gols, um sem minuto) e "Ricardo Caldas 45 +" (acréscimo do 1º tempo sem o número): fica o nome, com o
+        # minuto que houver; "Jaime Rozeznik or Alexander Castillo" (a página não sabe qual dos dois): autor desconhecido
+        item = re.sub(r"\s+\?$", "", item)
+        if ms := re.search(r"\s(\d{1,3})\s*\+$", item):
+            item = item[:ms.start()] + " " + ms.group(1)
+        if re.search(r"[A-Za-zÀ-ÿ]{2}.*\sor\s.*[A-Za-zÀ-ÿ]{2}", item) and not re.search(r"\d", item):
+            gols.append({"jogador": "", "minuto": None, "acrescimo": None, "tipo": "normal"})
+            ultimo = {"jogador": "", "tipo": "normal"}
+            continue
         m = re.match(r"^(\d{1,3})(?:\+(\d))?['m]\s*(.+)$", item)   # "11' Calderón"
         if m:
             minuto, acr, item = int(m.group(1)), int(m.group(2)) if m.group(2) else None, m.group(3)

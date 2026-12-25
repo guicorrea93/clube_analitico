@@ -59,6 +59,10 @@ WIKI: dict[str, str] = {}
 TOPS: dict[str, list] = {}
 TOPS_ES: dict[str, tuple[list[str], int]] = {}
 BONUS: dict[str, dict[str, str]] = NOTA_CLASSIF   # par-2: temporada -> clube -> observação da linha (PAR2-019)
+# PAR3-007: edições sem classificação (2000: 18 jogos de 3 ou 4 rodadas, que não fazem a tabela da temporada)
+SEM_CLASSIF = {"2000"}
+# PAR3-008: formato pela estrutura da temporada quando os jogos do pacote são só de uma fase (2013: só o repechaje)
+FORMATO = {"2013": "pontos corridos + desempate"}
 
 
 def _clube_do_autor(jog: str, autores: Counter) -> str:
@@ -163,10 +167,36 @@ def montar(e: Edicao, cps: dict[str, str]) -> dict:
             "final": final, "fases": fases}
 
 
+# PAR3-006 (23/12/2026): edições cuja tabela da Wikipédia em espanhol só tem a posição, os jogos e os pontos
+# ("||1.||align="left"|'''[[Club 29 de Setiembre|29 de Setiembre]]||22||'''47"): a classificação sai dela
+TABELA_SO_PONTOS = {"2011", "2014"}
+
+
+def _tabela_so_pontos(e: Edicao) -> list[dict]:
+    from edicoes import RAIZ
+    arq = RAIZ / "data" / "coleta" / "par-3" / "wikipedia" / f"es_{e.temporada}.txt"
+    linhas = []
+    for n, l in enumerate(arq.read_text(encoding="utf-8").split("\n"), 1):
+        m = re.match(r"^\|\|(\d{1,2})\.\|\|[^|]*\|(?:''')?\[\[([^\]|]*)(?:\|([^\]]*))?\]\]\s*\|\|(\d+)\|\|(?:''')?(\d+)\s*$", l)
+        if not m:
+            continue
+        nome = m.group(3) or m.group(2)
+        c = clube(nome, e.ano_inicio) or clube(m.group(2), e.ano_inicio)
+        assert c, f"{e.temporada}: clube da tabela da Wikipédia não reconhecido: {nome} (linha {n})"
+        assert int(m.group(1)) == len(linhas) + 1, f"{e.temporada}: posição fora de ordem na linha {n}"
+        linhas.append({"clube": c, "j": int(m.group(4)), "v": None, "e": None, "d": None, "gp": None, "gc": None,
+                       "pts": int(m.group(5)), "ajuste": None, "obs": "", "pos": len(linhas) + 1,
+                       "fonte": f"Wikipédia (es) (es_{e.temporada}, linha {n}; só jogos e pontos)"})
+    assert linhas, f"{e.temporada}: tabela da Wikipédia não lida"
+    return linhas
+
+
 def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | None, clubes: list[str]) -> list[dict]:
     """Classificação final: a tabela publicada que traz todos os clubes e fecha com os jogos (ordem oficial, pontos com
     punições); sem ela, calculada (fase alcançada, pontos, saldo, gols pró). O campeão da lista oficial fica em 1º."""
     pv = e.pontos_vitoria
+    if e.temporada in TABELA_SO_PONTOS:   # PAR3-006: 2011 e 2014, a tabela da Wikipédia só com jogos e pontos
+        return _tabela_so_pontos(e)
     if p.get("ranking"):   # "Final Ranking" da RSSSF: a ordem oficial; os números são os dos jogos (sem jogos, em branco)
         ordem = {c: k for k, (_, c, _) in enumerate(p["ranking"])}
         nota = {c: nt for _, c, nt in p["ranking"]}
@@ -375,7 +405,9 @@ def gravar(eds: list[dict]) -> None:
         eid = id_edicao(e)
         fases = d["fases"]
         # PAR2-018: os desempates (no fim) na ordem das datas (2002, 2003: o do rebaixamento, em outubro, antes do da promoção)
-        ordem_f = sorted(fases, key=lambda f: (f.startswith("Desempate"), nivel_fase(f),
+        # (PAR3-008: em 1964 o "Desempate da vaga" da Serie A decide quem joga a final: vem antes dela)
+        ordem_f = sorted(fases, key=lambda f: (f.startswith("Desempate") and not (e.temporada == "1964" and f == "Desempate da vaga"),
+                                               nivel_fase(f),
                                                min((j["j"].data or "9" for j in p["jogos"] if j["fase"] == f and j["j"]), default="9")
                                                if f.startswith("Desempate") else "",
                                                min((j["j"].linha for j in p["jogos"] if j["fase"] == f and j["j"]), default=0)))
@@ -511,13 +543,16 @@ def gravar(eds: list[dict]) -> None:
                                   {"wikipedia": "Wikipédia (es)"}.get(base, "RSSSF"), fonte_id,
                                   "" if sep or not texto_autores or not autores.eh_autores(texto_autores) else texto_autores,
                                   "; ".join(o for o in obs if o)])
-        # classificação final
+        # classificação final (PAR3-007: 2000 sem ela; o campeão e o vice ficam na edição)
+        if e.temporada in SEM_CLASSIF:
+            d["final"] = []
         for r in d["final"]:
             L["classificacao_final"].append([e.temporada, r["pos"], r["clube"], r["j"], r["v"], r["e"], r["d"], r["gp"], r["gc"],
                                              r["pts"], r["ajuste"], situacao(r, d["campeao"], r["pos"], e.temporada), r["fonte"],
                                              "; ".join(x for x in (("punição/bônus de pontos (tabela publicada)" if not r["fonte"].startswith("calculada") and "Final Standing" not in r["fonte"]
                                                                     else "; ".join(x for x in (r["obs"], r.get("aj_motivo", "")) if x))
-                                                                   if r["ajuste"] else "",
+                                                                   # PAR3-003: com a nota da linha (o motivo), a genérica sai
+                                                                   if r["ajuste"] and not BONUS.get(e.temporada, {}).get(r["clube"]) else "",
                                                                    BONUS.get(e.temporada, {}).get(r["clube"], "")) if x)])
         # tabelas publicadas (as que entraram na conferência)
         vistas = set()
@@ -565,9 +600,14 @@ def gravar(eds: list[dict]) -> None:
         # sem classificação (edições só com o campeão): o vice da edição ou o da lista da Wikipédia
         v_lista = e.vice or VICES.get(e.temporada, "")
         vice = final[1]["clube"] if len(final) > 1 and d["campeao"] else (clube(v_lista, e.ano_inicio) or "" if v_lista else "")
-        L["edicoes"].append([e.temporada, e.ano_inicio, e.ano_fim, e.nome_oficial, len(d["clubes"]), e.pontos_vitoria,
-                             ("sem jogos (só a tabela final)" if e.sem_jogos else
-                              formato(ordem_f, L["fases"], e.temporada)), d["campeao"] or "", vice,
+        # (PAR3-008: clubes da edição: os dos jogos ou, se forem mais, os da classificação, como em 2013)
+        L["edicoes"].append([e.temporada, e.ano_inicio, e.ano_fim, e.nome_oficial, max(len(d["clubes"]), len(final)),
+                             e.pontos_vitoria,
+                             # PAR3-008: sem jogos nem tabela, "só o campeão e o vice"; 2013 pela estrutura da temporada
+                             (("sem jogos (só o campeão e o vice)" if e.so_campeao and e.temporada not in TABELA_SO_PONTOS
+                               else "sem jogos (só a tabela final)")
+                              if e.sem_jogos else FORMATO.get(e.temporada) or formato(ordem_f, L["fases"], e.temporada)),
+                             d["campeao"] or "", vice,
                              "; ".join((["RSSSF"] if e.trechos or e.tabelas or e.so_campeao else []) +
                                        (["Wikipédia (es)"] if e.wiki or e.so_campeao else []) +
                                        (["ogol"] if og["ligado"] else []) + (["ESPN"] if es["ligado"] else [])),
@@ -767,7 +807,10 @@ if __name__ == "__main__":
     from ler_rsssf import vices
     VICES.update(vices())
     REBAIXADOS.update(rebaixados_wiki())
-    TOPS.update({e.temporada: t for e in EDICOES if (t := tops_rsssf(e))})
+    # D-75 (PAR3-004, 23/12/2026): a lista "Topscorers" da RSSSF (2006-2010) é a única fonte (a lista da Wikipédia em
+    # inglês cita a própria RSSSF; as páginas da es não têm goleadores): sem artilheiro até uma 2ª fonte
+    if False:
+        TOPS.update({e.temporada: t for e in EDICOES if (t := tops_rsssf(e))})
     eds = []
     for e in EDICOES:
         d = montar(e, cps)

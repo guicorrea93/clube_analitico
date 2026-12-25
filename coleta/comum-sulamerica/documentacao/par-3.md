@@ -6,9 +6,9 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 
 - **Edições:** 83, de 1939 a 2026; 59 sem jogos.
 - **Jogos:** 4025 (4018 com placar); **gols:** 11607; **gols com autor:** 0 (0%); **cartões:** 0.
-- **Clubes:** 61; **artilheiros:** 5 edições com artilheiro (6 linhas, com empates).
-- **Classificação final:** 24 edições; **tabelas publicadas guardadas para conferência:** 357 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 2c8553c87.
+- **Clubes:** 61; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
+- **Classificação final:** 25 edições; **tabelas publicadas guardadas para conferência:** 357 linhas.
+- **No banco:** ainda não; **último commit do pacote:** 8c115538f.
 - **Observação da competição:** 3º nível paraguaio da região de Assunção (a Primera B Metropolitana), 1939 a 2026, com o nome de cada época: Tercera División (1939-1951), Segunda de Ascenso (1952-1996), Primera de Ascenso (1997-2007) e Primera División B (2008 em diante). Uma edição por título da lista da RSSSF (2026 pela Wikipédia). O torneio do interior (Copa de Campeones da UFI, Primera B Nacional) não entra. Jogos de 2000 a 2026 (2000, 2002-2004 e 2012-2013 parciais; 2001, 2011 e 2014 sem jogos; 2020 cancelado) e o fim de 1964; os outros anos com o campeão e o vice.
 
 ## 2. Edições, fontes e regras
@@ -83,9 +83,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2008: 12 clubes
 - 2009: 11 clubes
 - 2010: 10 clubes
-- 2011: 0 clubes
-- 2012: 12 clubes
-- 2013 a 2014: 0 clubes
+- 2011 a 2012: 12 clubes
+- 2013 a 2014: 14 clubes
 - 2015: 13 clubes
 - 2016: 14 clubes
 - 2017: 18 clubes
@@ -110,16 +109,15 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Formato** (fases na ordem, do edicoes.csv):
 
-- 1939 a 1963: sem jogos (só a tabela final)
-- 1964: mata-mata + desempate
-- 1965 a 1999: sem jogos (só a tabela final)
+- 1939 a 1963: sem jogos (só o campeão e o vice)
+- 1964: desempate + mata-mata
+- 1965 a 1999: sem jogos (só o campeão e o vice)
 - 2000: pontos corridos
-- 2001: sem jogos (só a tabela final)
+- 2001: sem jogos (só o campeão e o vice)
 - 2002 a 2003: mata-mata
 - 2004 a 2010: pontos corridos
 - 2011: sem jogos (só a tabela final)
-- 2012: pontos corridos + desempate
-- 2013: desempate
+- 2012 a 2013: pontos corridos + desempate
 - 2014: sem jogos (só a tabela final)
 - 2015 a 2018: pontos corridos + desempate
 - 2019: pontos corridos
@@ -132,7 +130,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Fases e grupos de cada edição com mais de uma fase:**
 
-- 1964: Final (mata_mata, jogo_unico); Desempate da vaga (mata_mata, jogo_unico)
+- 1964: Desempate da vaga (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
 - 2003: Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 2012: Primeira fase (liga); Desempate do acesso (mata_mata, ida_volta); Desempate do rebaixamento (mata_mata, ida_volta)
 - 2015: Primeira fase (liga); Desempate do 2º lugar (mata_mata, ida_volta); Desempate do acesso (mata_mata, ida_volta)
@@ -145,8 +143,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
-- calculada: 14 edições
-- Wikipédia: 7 edições
+- calculada: 13 edições
+- Wikipédia: 9 edições
 - RSSSF: 3 edições
 
 **Observações das edições:**
@@ -172,14 +170,14 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1961: só o campeão (lista da RSSSF) e o vice (lista da Wikipédia em espanhol): nenhuma fonte tem os jogos ou a tabela
 - 1962: só o campeão (lista da RSSSF) e o vice (lista da Wikipédia em espanhol): nenhuma fonte tem os jogos ou a tabela
 - 1963: só o campeão (lista da RSSSF) e o vice (lista da Wikipédia em espanhol): nenhuma fonte tem os jogos ou a tabela
-- 1964: jogos parciais: só o desempate da Serie A e a final (RSSSF): as duas séries têm só a tabela de pontos, sem os jogos; só o campeão (lista da RSSSF) e o vice (lista da Wikipédia em espanhol): nenhuma fonte tem os jogos ou a tabela
+- 1964: jogos parciais: só o desempate da Serie A e a final (RSSSF): as duas séries têm só a tabela de pontos, sem os jogos; campeão pela lista da RSSSF e vice pela lista da Wikipédia em espanhol
 - 1965: só o campeão (lista da RSSSF) e o vice (lista da Wikipédia em espanhol): nenhuma fonte tem os jogos ou a tabela
 - 1966: só o campeão (lista da RSSSF) e o vice (lista da Wikipédia em espanhol): nenhuma fonte tem os jogos ou a tabela
 - 1967: só o campeão (lista da RSSSF) e o vice (lista da Wikipédia em espanhol): nenhuma fonte tem os jogos ou a tabela
 - 1968: só o campeão (lista da RSSSF) e o vice (lista da Wikipédia em espanhol): nenhuma fonte tem os jogos ou a tabela
 - 1969: só o campeão (lista da RSSSF) e o vice (lista da Wikipédia em espanhol): nenhuma fonte tem os jogos ou a tabela
 - 1970: só o campeão (lista da RSSSF) e o vice (lista da Wikipédia em espanhol): nenhuma fonte tem os jogos ou a tabela
-- 1971: só o campeão (lista da RSSSF) e o vice (lista da Wikipédia em espanhol): nenhuma fonte tem os jogos ou a tabela
+- 1971: só o campeão (lista da RSSSF) e o vice (lista da Wikipédia em espanhol): nenhuma fonte tem os jogos ou a tabela; vice: a Wikipédia em português (Primera División B Metropolitana, lista copiada da es) dá o Sportivo Ameliano; fica o da es até uma 3ª fonte
 - 1972: só o campeão (lista da RSSSF) e o vice (lista da Wikipédia em espanhol): nenhuma fonte tem os jogos ou a tabela
 - 1973: só o campeão (lista da RSSSF) e o vice (lista da Wikipédia em espanhol): nenhuma fonte tem os jogos ou a tabela
 - 1974: só o campeão (lista da RSSSF) e o vice (lista da Wikipédia em espanhol): nenhuma fonte tem os jogos ou a tabela
@@ -208,15 +206,15 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1997: só o campeão (lista da RSSSF) e o vice (lista da Wikipédia em espanhol): nenhuma fonte tem os jogos ou a tabela
 - 1998: só o campeão (lista da RSSSF) e o vice (lista da Wikipédia em espanhol): nenhuma fonte tem os jogos ou a tabela
 - 1999: só o campeão (lista da RSSSF) e o vice (lista da Wikipédia em espanhol): nenhuma fonte tem os jogos ou a tabela
-- 2000: jogos parciais: só 18 jogos da fase regular (rodadas 1, 3 e duas sem número); a rodada 2 falta na RSSSF
+- 2000: jogos parciais: só 18 jogos da fase regular (rodadas 1, 3 e duas sem número); a rodada 2 falta na RSSSF; sem classificação: os 18 jogos (3 ou 4 por clube, de 11 clubes) não fazem a tabela da temporada; campeão pela RSSSF ("Eventual Champions") e vice pela lista da Wikipédia em espanhol
 - 2001: só o campeão e o vice: a RSSSF dá só os pontos do Apertura e do Clausura (sem jogos) e nenhuma outra fonte tem os jogos
 - 2002: jogos parciais: só as semifinais (RSSSF): a final não tem placar ("beat") e a fase regular não tem jogos
 - 2003: jogos parciais: só as semifinais e a final (RSSSF): a fase regular não tem jogos
 - 2004: jogos parciais: 167 de 210 jogos: a RSSSF pula as rodadas 4 a 9 e dá o Sportivo Ameliano x Deportivo Recoleta da rodada 19 sem placar ("bt"); a classificação é a ordem da "Final Standing" da RSSSF (só os pontos)
-- 2011: só o campeão e o vice: a tabela da Wikipédia em espanhol só tem os pontos e nenhuma fonte tem os jogos
+- 2011: classificação pela tabela da Wikipédia em espanhol, que só tem os jogos e os pontos; nenhuma fonte tem os jogos
 - 2012: jogos parciais: só as rodadas 1 a 4 e 22 da fase regular (30 de 132 jogos; a página não tem as outras), o desempate do último lugar e o repechaje; a classificação é a tabela final da página
 - 2013: jogos parciais: só o repechaje contra o vice da Primera B Nacional (Ovetense): a fase regular não tem jogos em fonte nenhuma; a classificação é a tabela final da Wikipédia em espanhol
-- 2014: só o campeão e o vice: a tabela da Wikipédia em espanhol só tem os pontos; a página só tem os jogos do repechaje contra o vice da Primera B Nacional (Ovetense), que ficam de fora
+- 2014: classificação pela tabela da Wikipédia em espanhol, que só tem os jogos e os pontos; a página só tem os jogos do repechaje contra o vice da Primera B Nacional (Ovetense), que ficam de fora
 - 2026: campeão pela Wikipédia em espanhol (a lista da RSSSF vai até 2025)
 
 ## 6. Campeões, rebaixados e ajustes de pontos
@@ -352,7 +350,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2025 | Benjamín Aceval | 3 de Noviembre |
 | 2026 | 12 de Octubre | Atlántida |
 
-**Rebaixados marcados na classificação:** 37 em 20 edições (só onde a tabela publicada marca a queda); quem mais caiu: Pilcomayo (3), General Caballero de Campo Grande (3), 12 de Octubre de Santo Domingo (3), Atlántida (2), Sportivo Ameliano (2).
+**Rebaixados marcados na classificação:** 40 em 22 edições (só onde a tabela publicada marca a queda); quem mais caiu: Pilcomayo (3), Atlántida (3), General Caballero de Campo Grande (3), 12 de Octubre de Santo Domingo (3), Sportivo Ameliano (2).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -384,13 +382,14 @@ Registradas em `coleta/par-3/explicacoes.py`; cada uma também aparece no relat�
 - **2025 · wiki-es_2025:1666:** [m = Benjamín Aceval, v = 29 de Setiembre] a página repete o confronto (o jogo de volta com o mandante da ida) e deixa o inverso de fora (29 de Setiembre x Benjamín Aceval na rodada 4 e na 21): na 21 o mandante é o Benjamín Aceval e o 3-0 é dele, como a tabela da página conta
 - **2025 · wiki-es_2025:2434:** [m = Atlético Colegiales, v = 3 de Noviembre] a página repete o confronto (o jogo de volta com o mandante da ida) e deixa o inverso de fora (3 de Noviembre x Colegiales na rodada 16 e na 33): na 33 o mandante é o Colegiales; 2-2
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 15)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 16)
 
 - **1964:** A RSSSF dá só a tabela de pontos das duas séries (Serie A e Serie B, sem os jogos): entram o desempate da Serie A (Atlético Juventud 2-0 Sport América) e a final (Atlético Juventud 4-0 Oriental). O desempate de promoção contra o General Genes (2º nível) fica de fora.
 - **2000:** A RSSSF dá "Silvio Pettirossi (Encarnación)" na Primera B, que é da região de Assunção; o Pettirossi da Primera B em 2001 é o de Assunção (Barrio Republicano) e o de Encarnación joga a liga do interior: fica o de Assunção (a conferir com uma terceira fonte).
 - **2002:** A final (Sportivo Trinidense x General Caballero de Campo Grande) não tem placar na RSSSF ("beat"): entram só as semifinais.
 - **2005:** Cerro Corá 1-2 Resistencia (rodada 1): as duas tabelas (RSSSF e Wikipédia) dão a vitória ao Cerro Corá com os gols de campo (pontos dados no tribunal, sem nota); o jogo fica com o placar de campo. A RSSSF ainda dá 48 pontos ao Resistencia (12 vitórias e 9 empates fazem 45, como na Wikipédia).
 - **2006:** Sportivo San Lorenzo: as duas tabelas dão 37-27 de gols e os jogos da RSSSF somam 35-25 (dois gols a mais de cada lado em algum jogo, sem nota).
+- **2006:** Pilcomayo 1-0 Resistencia (rodada 18, para06:1331, "points awarded to Resistencia"): fica decidido fora de campo ("awd", sem placar oficial; o 1-0 de campo na observação). As duas tabelas (RSSSF para06:1139 e 1142; Wikipédia "Primera de Ascenso 2006") dão a vitória ao Resistencia (9-7-10, 34 pontos; Pilcomayo 7-8-11, 29) e contam os gols de campo (Resistencia 40-45, Pilcomayo 35-39), como a classificação do pacote. O 1-0 de campo como jogo normal, como sugere o PAR3-002 (23/12/2026), daria 8-7-11 e 31 pontos ao Resistencia, contra as duas tabelas: não entra.
 - **2008:** a tabela da Wikipédia em espanhol não bate com os resultados da própria página: Atlántida e Pilcomayo com 23 jogos (são 22) e o Atlético Tembetary com uma derrota a mais. A tabela da RSSSF fecha.
 - **2010:** Silvio Pettirossi: as duas tabelas dão 23-16 de gols e os jogos somam 24-17 (um gol a mais de cada lado em algum jogo, sem nota).
 - **2016:** Quatro protestos ganhos no tribunal (nota da tabela da Wikipédia): Benjamín Aceval contra o 29 de Setiembre (rodada 13), Recoleta contra o Oriental (19) e contra o Cerro Corá (18), Capitán Figari contra o Cerro Corá. A tabela fecha com os jogos da página (os placares já vêm como o tribunal deu).

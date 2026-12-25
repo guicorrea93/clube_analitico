@@ -11,7 +11,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0007,Sport Áncash,Vasquez,8,,normal,RSSSF
 2011-0007,Sport Áncash,Alguedas,22,,normal,RSSSF
 2011-0007,Sport Áncash,Lenci,63,,normal,RSSSF
-2011-0007,Universitario,Saco_Vertiz,53,,penalti,RSSSF
+2011-0007,Universitario,Saco Vertiz,53,,penalti,RSSSF
 2011-0007,Universitario,Mendoza,70,,normal,RSSSF
 2011-0008,Sporting Pizarro,Plaza,55,,penalti,RSSSF
 2011-0008,Sporting Pizarro,Crespo,63,,normal,RSSSF
@@ -26,7 +26,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0012,UTC,Guerrero,2,,normal,RSSSF
 2011-0012,León de Huánuco,Cambindo,21,,normal,RSSSF
 2011-0013,Sportivo Huracán,Martinez,75,,penalti,RSSSF
-2011-0013,Melgar,Meza_Cuadra,1,,normal,RSSSF
+2011-0013,Melgar,Meza Cuadra,1,,normal,RSSSF
 2011-0014,Universidad San Martín,Tejada,43,,penalti,RSSSF
 2011-0014,Universidad San Martín,Tejada,50,,normal,RSSSF
 2011-0014,Universidad San Martín,Ubierna,73,,normal,RSSSF
@@ -174,7 +174,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0022,Sporting Cristal,Irven Ávila,48,,normal,RSSSF
 2014-0022,Sporting Cristal,Irven Ávila,52,,normal,RSSSF
 2014-0022,Sporting Cristal,Maximiliano Núñez,58,,normal,RSSSF
-2014-0022,Unión Comercio,Antonio Meza_Cuadra,,,normal,RSSSF
+2014-0022,Unión Comercio,Antonio Meza Cuadra,,,normal,RSSSF
 2014-0022,Unión Comercio,Cristian Bogado,79,,normal,RSSSF
 2014-0023,Cienciano,Ricardo Caldas,27,,normal,RSSSF
 2014-0024,San Simón,Jesús Rey,91,,normal,RSSSF
@@ -198,7 +198,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0031,Melgar,Alejandro Hohberg,73,,penalti,RSSSF
 2014-0031,César Vallejo,Ronald Quinteros,70,,normal,RSSSF
 2014-0032,Cienciano,Gary Correa,57,,normal,RSSSF
-2014-0033,Unión Comercio,Antonio Meza_Cuadra,59,,normal,RSSSF
+2014-0033,Unión Comercio,Antonio Meza Cuadra,59,,normal,RSSSF
 2014-0034,Sport Huancayo,Victor Rossel,88,,penalti,RSSSF
 2014-0034,UTC,Miguel Mostto,48,,normal,RSSSF
 2014-0035,César Vallejo,Andy Pando,21,,normal,RSSSF
@@ -211,7 +211,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0038,Los Caimanes,Juan Vergara,85,,normal,RSSSF
 2014-0039,Sporting Cristal,Carlos Lobaton,46,,normal,RSSSF
 2014-0039,Sporting Cristal,Irven Avila,50,,normal,RSSSF
-2014-0039,Alianza Lima,Juan Gonzales_Vigil,5,,normal,RSSSF
+2014-0039,Alianza Lima,Juan Gonzales Vigil,5,,normal,RSSSF
 2014-0039,Alianza Lima,Pablo Miguez,55,,normal,RSSSF
 2014-0040,Cusco FC,Jahirsino Baylon,16,,normal,RSSSF
 2014-0040,León de Huánuco,Carlos Preciado,10,,normal,RSSSF
@@ -246,7 +246,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0052,César Vallejo,Andy Pando,68,,normal,RSSSF
 2014-0052,César Vallejo,Daniel Chavez,92,,normal,RSSSF
 2014-0054,Los Caimanes,Roberto Jimenez,11,,normal,RSSSF
-2014-0054,Los Caimanes,Gerardo Vonder_Putten,35,,normal,RSSSF
+2014-0054,Los Caimanes,Gerardo Vonder Putten,35,,normal,RSSSF
 2014-0054,Cienciano,josias Cardoso,58,,normal,RSSSF
 2014-0055,Ayacucho,Amilton Prado,26,,normal,RSSSF
 2014-0055,Alianza Lima,Mauro Guevgeozian,30,,normal,RSSSF
@@ -330,7 +330,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0085,Sporting Cristal,Carlos Santillana,35,,normal,RSSSF
 2014-0085,Sporting Cristal,Maximiliano Nuñez,68,,normal,RSSSF
 2014-0085,Ayacucho,Carlos Gonzales,83,,normal,RSSSF
-2014-0086,Unión Comercio,Antonio Meza_Cuadra,11,,normal,RSSSF
+2014-0086,Unión Comercio,Antonio Meza Cuadra,11,,normal,RSSSF
 2014-0086,Unión Comercio,Joao Villamarin,30,,normal,RSSSF
 2014-0086,Unión Comercio,Joao Villamarin,44,,normal,RSSSF
 2014-0086,Juan Aurich,Roberto Merino,23,,normal,RSSSF
@@ -412,8 +412,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0002,César Vallejo,Daniel Chavez,59,,normal,RSSSF
 2015-0002,César Vallejo,Donald Millan,70,,penalti,RSSSF
 2015-0002,César Vallejo,Emiliano Ciucci,83,,normal,RSSSF
-2015-0003,Sport Huancayo,Antonio Meza_Cuadra,35,,normal,RSSSF
-2015-0003,Sport Huancayo,Antonio Meza_Cuadra,75,,normal,RSSSF
+2015-0003,Sport Huancayo,Antonio Meza Cuadra,35,,normal,RSSSF
+2015-0003,Sport Huancayo,Antonio Meza Cuadra,75,,normal,RSSSF
 2015-0003,Alianza Lima,Osnar Noronha,88,,normal,RSSSF
 2015-0004,Sporting Cristal,Cesar Pereyra,5,,normal,RSSSF
 2015-0004,Sporting Cristal,Cesar Pereyra,45,1,normal,RSSSF
@@ -432,7 +432,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0007,Cienciano,Edson Uribe,74,,penalti,RSSSF
 2015-0008,Universitario,Carlos Grossmüller,20,,normal,RSSSF
 2015-0009,Ayacucho,Henry Colan,25,,normal,RSSSF
-2015-0009,Sport Huancayo,Antonio Meza_Cuadra,50,,normal,RSSSF
+2015-0009,Sport Huancayo,Antonio Meza Cuadra,50,,normal,RSSSF
 2015-0009,Sport Huancayo,Kleyr Vieira,77,,normal,RSSSF
 2015-0010,Sporting Cristal,Carlos Lobaton,36,,normal,RSSSF
 2015-0011,César Vallejo,Donald Millan,16,,normal,RSSSF
@@ -476,14 +476,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0026,Ayacucho,Guillermo Tomasevich,61,,normal,RSSSF
 2015-0026,Ayacucho,Mario Villasantti,72,,penalti,RSSSF
 2015-0026,Ayacucho,Johan Pineda,84,,contra,RSSSF
-2015-0027,Sport Huancayo,Antonio Meza_Cuadra,41,,normal,RSSSF
-2015-0027,Sport Huancayo,Antonio Meza_Cuadra,67,,normal,RSSSF
+2015-0027,Sport Huancayo,Antonio Meza Cuadra,41,,normal,RSSSF
+2015-0027,Sport Huancayo,Antonio Meza Cuadra,67,,normal,RSSSF
 2015-0028,Juan Aurich,Rodrigo Cuba,6,,normal,RSSSF
 2015-0028,Juan Aurich,Hernan Rengifo,37,,normal,RSSSF
 2015-0028,Sporting Cristal,Diego Manicero,13,,normal,RSSSF
 2015-0028,Sporting Cristal,Diego Manicero,45,2,normal,RSSSF
 2015-0028,Sporting Cristal,Renzo Sheput,65,,penalti,RSSSF
-2015-0029,Deportivo Municipal,Juan Gonzales_Vigil,93,,normal,RSSSF
+2015-0029,Deportivo Municipal,Juan Gonzales Vigil,93,,normal,RSSSF
 2015-0031,César Vallejo,Luis Cardoza,61,,normal,RSSSF
 2015-0032,Melgar,Mimzum Quina,4,,normal,RSSSF
 2015-0032,Melgar,John Galliquio,42,,normal,RSSSF
@@ -526,7 +526,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0043,Alianza Lima,Christian Cueva,50,,normal,RSSSF
 2015-0044,Deportivo Municipal,Damian Ismodes,10,,normal,RSSSF
 2015-0044,Deportivo Municipal,Nelinho Quina,8,,contra,RSSSF
-2015-0045,Sport Huancayo,Antonio Meza_Cuadra,71,,normal,RSSSF
+2015-0045,Sport Huancayo,Antonio Meza Cuadra,71,,normal,RSSSF
 2015-0046,Cusco FC,Juan Lojas,5,,normal,RSSSF
 2015-0046,Cusco FC,Alfredo Ramua,34,,penalti,RSSSF
 2015-0046,Cusco FC,Cesar Ortiz,48,,normal,RSSSF

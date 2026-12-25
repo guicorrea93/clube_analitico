@@ -62,6 +62,11 @@ _T = 2100
 #   Alianza Unicachi (Puno) da per-2 e do Torneo del Inca; "ADA de Jaén" (2006, campeão de 2023) é o ADA Jaén da per-2;
 #   o Cultural Santa Rosa (Andahuaylas, 2015) é o Los Chankas e o "Deportivo Coopsol" de 2026 é o Deportivo Coopsol
 #   (Lima): regras da per-2.
+# - (parecer da revisão de 23/12/2026, parte 2b) o Molinos El Pirata (José Leonardo Ortiz, campeão de 2018) é o Pirata FC
+#   da per-1 (2019) e da per-2 (2020 em diante): fundado em 2015 como Molinos El Pirata, renomeado (Wikipédia en "Pirata
+#   FC"; PER3-001; D-29 a 3, o nome atual); o "Sport Pizarro" de 2007 (vice de Tumbes; caiu nas oitavas diante do Sport
+#   Vallejo, 2-2 e 0-1) é o Sporting Pizarro (Tumbes), que joga o grupo A da mesma página com esse nome (RSSSF copaperu07;
+#   Wikipédia es "Club Sporting Pizarro"; PER3-007, PERTI-004).
 CLUBES_3: dict[str, tuple[str, str]] = {
     "AD Comerciantes (Loreto)": ("", "Loreto"), "Amigos Siempre Amigos": ("Chancay", "Lima"),
     "Académicos Alfred Nobel": SEM, "AD Huamantanga": ("Apata", "Junín"), "AD Tahuishco": ("Moyobamba", "San Martín"),
@@ -114,7 +119,7 @@ CLUBES_3: dict[str, tuple[str, str]] = {
     "La Colina FC": ("El Pedregal", "Arequipa"), "La Rural": SEM, "Leoncio Prado (Pampas de Hospital)": ("Pampas de Hospital", "Tumbes"),
     "Los Ángeles Negros": SEM, "Los Audaces de Mayapo": ("Huanta", "Ayacucho"),
     "Los Libertadores (San Clemente)": ("San Clemente", "Ica"), "Los Tigres (Loreto)": ("", "Loreto"),
-    "Minsa FBC": ("Puerto Maldonado", "Madre de Dios"), "Molinos El Pirata": ("José Leonardo Ortiz", "Lambayeque"),
+    "Minsa FBC": ("Puerto Maldonado", "Madre de Dios"),
     "Municipal de Acoria": ("Acoria", "Huancavelica"),
     "Municipal de Mazamari": ("Mazamari", "Junín"), "Municipal de Santillana": ("Santillana", "Ayacucho"),
     "Nacional FBC (Mollendo)": ("Mollendo", "Arequipa"), "Nacional La Joya": ("La Joya", "Arequipa"),
@@ -131,7 +136,7 @@ CLUBES_3: dict[str, tuple[str, str]] = {
     "Sport Bolognesi": ("Zarumilla", "Tumbes"), "Sport Cáceres": ("Jesús Nazareno", "Ayacucho"),
     "Sport Chorrillos": ("Querecotillo", "Piura"), "Sport Estrella": ("Piura", "Piura"),
     "Sport Huamanga": ("Ayacucho", "Ayacucho"), "Sport Huanta": ("Huanta", "Ayacucho"), "Sport La Vid": ("Concepción", ""),
-    "Sport Marino": ("Ica", "Ica"), "Sport Pizarro": SEM, "Sport Vallejo": SEM, "Sporting Pizarro": ("Tumbes", "Tumbes"),
+    "Sport Marino": ("Ica", "Ica"), "Sport Vallejo": SEM, "Sporting Pizarro": ("Tumbes", "Tumbes"),
     "Sportivo Cariocos": SEM, "Star Áncash": ("", "Áncash"), "Trilce Internacional": ("Huancayo", "Junín"),
     "UD Ascensión": ("Huancavelica", "Huancavelica"), "UNAP (Iquitos)": ("Iquitos", "Loreto"),
     "Ucayali FC": ("Pucallpa", "Ucayali"), "UD Chulucanas": ("Chulucanas", "Piura"),
@@ -222,7 +227,7 @@ REGRAS_3: list[tuple[str, str, int, int]] = [
     (r"la rural", "La Rural", 0, _T), (r"leoncio prado", "Leoncio Prado (Pampas de Hospital)", 0, _T),
     (r"los angeles negros", "Los Ángeles Negros", 0, _T), (r"los audaces de mayapo", "Los Audaces de Mayapo", 0, _T),
     (r"los libertadores", "Los Libertadores (San Clemente)", 0, _T), (r"los tigres", "Los Tigres (Loreto)", 2011, 2011),
-    (r"minsa fbc", "Minsa FBC", 0, _T), (r"molinos el pirata", "Molinos El Pirata", 0, _T),
+    (r"minsa fbc", "Minsa FBC", 0, _T), (r"molinos el pirata", "Pirata FC", 0, _T),
     (r"municipal de acoria", "Municipal de Acoria", 0, _T),
     (r"municipal de mazamari", "Municipal de Mazamari", 0, _T),
     (r"municipal de santillana", "Municipal de Santillana", 0, _T), (r"nacional fbc", "Nacional FBC (Mollendo)", 0, _T),
@@ -244,7 +249,7 @@ REGRAS_3: list[tuple[str, str, int, int]] = [
     (r"sport chavelines juniors", "Sport Chavelines", 0, _T), (r"sport chorrillos", "Sport Chorrillos", 0, _T),
     (r"sport estrella", "Sport Estrella", 0, _T), (r"sport huamanga", "Sport Huamanga", 0, _T),
     (r"sport huanta", "Sport Huanta", 0, _T), (r"sport la vid( fc)?", "Sport La Vid", 0, _T),
-    (r"sport marino", "Sport Marino", 0, _T), (r"sport pizarro", "Sport Pizarro", 0, _T),
+    (r"sport marino", "Sport Marino", 0, _T), (r"sport pizarro", "Sporting Pizarro", 0, _T),
     (r"sport vallejo", "Sport Vallejo", 0, _T), (r"sporting pizarro", "Sporting Pizarro", 0, _T),
     (r"sportivo cariocos", "Sportivo Cariocos", 0, _T), (r"star ancash", "Star Áncash", 0, _T),
     (r"trilce internacional", "Trilce Internacional", 0, _T),

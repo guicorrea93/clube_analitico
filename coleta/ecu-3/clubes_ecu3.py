@@ -103,7 +103,7 @@ CLUBES_3: dict[str, tuple[str, str]] = {
     "Galácticos (Equador)": SEM, "Geinco": SEM, "Gloria (Equador)": SEM, "Gloria Saltos": ("", "Guayas"), "Golden Boys (Equador)": SEM,
     "Grupo Alcívar": SEM, "Guaranda FC": ("Guaranda", "Bolívar"), "Huancavilca": ("", "Santa Elena"),
     "Independiente Salinas": SEM, "Independiente San Pedro": SEM, "Italia FC (Equador)": SEM, "Jipijapa FC": ("Jipijapa", "Manabí"),
-    "Joga Bonito Z": ("", "El Oro"), "Juvenil Sevilla": SEM, "Juventud FC (Equador)": SEM, "La Cantera de Pastaza": ("", "Pastaza"),
+    "Joga Bonito Z": ("", "El Oro"), "Juvenil Sevilla": SEM, "Juventud FC (Equador)": SEM,
     "La Concordia SC": ("La Concordia", "Santo Domingo de los Tsáchilas"), "La Provincia Verde": ("", "Esmeraldas"),
     "La Tebaida (Equador)": SEM, "La Troncal Unida": ("La Troncal", "Cañar"), "Latacunga City": ("Latacunga", "Cotopaxi"),
     "LDE Primero de Mayo": ("Yantzaza", "Zamora Chinchipe"), "LDU de El Carmen": ("El Carmen", "Manabí"), "León Carr": SEM,
@@ -124,12 +124,29 @@ CLUBES_3: dict[str, tuple[str, str]] = {
     "Triunfo City": ("", "Cañar"), "Udinense (Equador)": ("", "Cañar"), "UIDE": ("Quito", "Pichincha"),
     "Universitario (Manabí)": ("", "Manabí"), "Valle de Quijos": ("", "Napo"), "Yukias": SEM, "Ñucanchik Pura": SEM,
     "Aeropuerto": SEM,
+    # ECU3-002, 005, 006, 007, 023 e La Cantera (24/12/2026): homônimos separados pelo artigo linkado na Wikipédia es
+    # (wikipedia_jogos.PELO_LINK) e pela bandeira de província da página
+    "Patria (Los Ríos)": ("", "Los Ríos"),            # Club Social, Cultural y Deportivo Patria (2025, 2026)
+    "Brasilia (Cotopaxi)": ("", "Cotopaxi"),          # Club Deportivo Brasilia (2014); o de Quinindé é o CSCD Brasilia
+    "La Cantera (Imbabura)": ("", "Imbabura"),        # La Cantera Fútbol Club (2024)
+    "Primero de Mayo (Bolívar)": ("", "Bolívar"),     # Club Social, Cultural y Deportivo Primero de Mayo (2013, 2018)
+    # o "La Cantera" do banco (Copa Ecuador 2024 e 2025) é o La Cantera de Pastaza; o "Primero de Mayo" do banco (Copa
+    # Ecuador 2022) é o Club Deportivo Primero de Mayo de Yantzaza. A "LDE Primero de Mayo" (Liga Deportiva Estudiantil, também de
+    # Yantzaza, 2012-2015) fica à parte: são dois artigos diferentes na Wikipédia es (os dois sem página própria) e nada prova
+    # que um virou o outro (ECU3-023)
+    "La Cantera": ("", "Pastaza"), "Primero de Mayo": ("Yantzaza", "Zamora Chinchipe"),
 }
 del CLUBES_3["Aeropuerto"]
 _C = r"(club social y deportivo|club deportivo|club|c ?s ?c ?d|c ?s ?d|c ?c ?d|c ?d|c ?j|c ?a|s ?d)"
 # (regex sobre a chave do nome, nome de exibição, primeiro ano, último ano); a primeira que casa vale. O prefixo de tipo de
 # clube ("CD", "CSD", "CSCD", "Club") sai antes (_regra tenta com e sem ele)
 REGRAS_3: list[tuple[str, str, int, int]] = [
+    # nomes dados pelo artigo linkado (wikipedia_jogos.PELO_LINK, 24/12/2026): casam antes das regras gerais
+    (r"patria los rios", "Patria (Los Ríos)", 0, _T), (r"brasilia cotopaxi", "Brasilia (Cotopaxi)", 0, _T),
+    (r"la cantera imbabura", "La Cantera (Imbabura)", 0, _T), (r"primero de mayo bolivar", "Primero de Mayo (Bolívar)", 0, _T),
+    # ECU3-007: o "Deportivo Santo Domingo" da Wikipédia (2021-2026) é sempre o Club Deportivo Santo Domingo; a Sociedad
+    # Deportivo Santo Domingo (que em 2026 joga a ecu-2) é outro clube
+    (r"deportivo santo domingo", "Deportivo Santo Domingo", 2011, _T),
     # clubes que já estão nos pacotes do Equador (grafias da RSSSF e da Wikipédia)
     (r"aguilas", "Águilas (Equador)", 0, _T), (r"anaconda( fc)?", "Anaconda", 0, _T),
     (r"deportivo coca|dep coca", "Deportivo Coca", 0, _T), (r"(deportivo )?morona", "Deportivo Morona", 0, _T),
@@ -185,7 +202,9 @@ REGRAS_3: list[tuple[str, str, int, int]] = [
     (r"manuel j calle", "Manuel J. Calle", 0, _T), (r"(deportivo )?mocache", "Mocache", 0, _T),
     (r"municipal", "Municipal de Santo Domingo", 2009, 2009), (r"paladin s", "Paladín S", 0, _T),
     (r"pastaza moto club", "Pastaza Moto Club", 0, _T), (r"(v )?pelileo( sc)?", "Pelileo SC", 0, _T),
-    (r"(l )?politecnico( de)? manabi|politecnico", "Politécnico de Manabí", 2005, 2010),
+    # ECU3-005: "Politécnico de Manabí" em qualquer ano; o "Politécnico" solto é ele só em 2005-2010 (RSSSF); na Wikipédia
+    # (2023, 2025, 2026) o artigo linkado decide (PELO_LINK)
+    (r"(l )?politecnico( de)? manabi", "Politécnico de Manabí", 0, _T), (r"politecnico", "Politécnico de Manabí", 2005, 2010),
     (r"racing junior", "Racing Junior (Equador)", 0, _T), (r"ramon barba naranjo", "Ramón Barba Naranjo", 0, _T),
     (r"river fc", "River FC de Guaranda", 2007, 2007), (r"(deportivo )?rio chimbo", "Río Chimbo", 0, _T),
     (r"rocafuerte sc", "Rocafuerte SC", 0, _T), (r"san felipe", "San Felipe de Riobamba", 0, 2010),
@@ -235,7 +254,7 @@ REGRAS_3: list[tuple[str, str, int, int]] = [
     (r"huancavilca", "Huancavilca", 0, _T), (r"independiente salinas", "Independiente Salinas", 0, _T),
     (r"independiente san pedro", "Independiente San Pedro", 0, _T), (r"italia( fc)?", "Italia FC (Equador)", 0, _T),
     (r"jipijapa( fc)?", "Jipijapa FC", 0, _T), (r"joga bonito z", "Joga Bonito Z", 0, _T), (r"juvenil sevilla", "Juvenil Sevilla", 0, _T),
-    (r"juventud", "Juventud FC (Equador)", 2011, _T), (r"la cantera de pastaza", "La Cantera de Pastaza", 0, _T),
+    (r"juventud", "Juventud FC (Equador)", 2011, _T), (r"la cantera de pastaza", "La Cantera", 0, _T),
     (r"la concordia", "La Concordia SC", 0, _T), (r"la provincia verde", "La Provincia Verde", 0, _T),
     (r"la tebaida", "La Tebaida (Equador)", 0, _T), (r"la troncal unida", "La Troncal Unida", 0, _T),
     (r"latacunga city", "Latacunga City", 0, _T), (r"l d e 1 de mayo", "LDE Primero de Mayo", 0, _T),

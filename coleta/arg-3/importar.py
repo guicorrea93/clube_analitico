@@ -512,8 +512,10 @@ def gravar(eds: list[dict]) -> None:
             ex = j.get("extra")
             usados |= {j["m"], j["v"]}
             if x:
-                nomes_fonte[j["m"]][f"rsssf:{x.mandante}"].append(e.ano_inicio)
-                nomes_fonte[j["v"]][f"rsssf:{x.visitante}"].append(e.ano_inicio)
+                # 2012/13 e 2026 pela Wikipédia es: o nome é o da Wikipédia (como na arg-2, ARG2-013; 25/12/2026)
+                pf = "wiki-es" if x.texto.startswith("wiki-") else "rsssf"
+                nomes_fonte[j["m"]][f"{pf}:{x.mandante}"].append(e.ano_inicio)
+                nomes_fonte[j["v"]][f"{pf}:{x.visitante}"].append(e.ano_inicio)
             gm, gv = j["gm"], j["gv"]
             esp = especial(j["esp"])
             obs = []
@@ -565,7 +567,7 @@ def gravar(eds: list[dict]) -> None:
             estadio = (ex or {}).get("estadio") or (f"Estádio do {loc_clube}" if loc_clube else local) or est_pg
             cidade = (ex or {}).get("cidade") or cid_pg
             rodada, data, hora = (x.rodada if x else None), (x.data if x else ex.get("data")), None
-            fonte_id = f"rsssf:{x.texto}" if x else ex["fonte_id"]
+            fonte_id = (x.texto if x.texto.startswith("wiki-") else f"rsssf:{x.texto}") if x else ex["fonte_id"]
             k = idx[id(j)]
             go = og["ligado"].get(k)
             if go:
@@ -602,7 +604,7 @@ def gravar(eds: list[dict]) -> None:
             L["partidas"].append([pid, e.temporada, nome_fase(j["fase"], fases), j["grupo"] if j["grupo"] != "Interzonal" else "",
                                   rodada, data, hora, j["m"], j["v"], gm, gv,
                                   x.pen_m if x else None, x.pen_v if x else None, esp, estadio, cidade, publico,
-                                  "RSSSF", fonte_id,
+                                  "Wikipédia (es)" if x and x.texto.startswith("wiki-") else "RSSSF", fonte_id,
                                   "" if sep or not texto_autores or not autores.eh_autores(texto_autores) else texto_autores,
                                   "; ".join(o for o in obs if o)])
         # classificação final
@@ -634,10 +636,11 @@ def gravar(eds: list[dict]) -> None:
             for r in tb["linhas"]:
                 # clube só da tabela (ex.: Hurlingham 1891, que abandonou sem jogar) também entra no clubes.csv
                 if r["clube"] in CLUBES:
-                    so_tabela[r["clube"]][f"rsssf:{r['nome']}"].append(e.ano_inicio)
+                    so_tabela[r["clube"]][f"{'wiki-es' if tb['fonte'].startswith('wiki-') else 'rsssf'}:{r['nome']}"].append(e.ano_inicio)
                 L["tabelas_publicadas"].append([e.temporada, nome_tb,
                                                 tb["t"].grupo, r["pos"], r["nome"], r["clube"], r["j"], r["v"], r["e"], r["d"], r["gp"],
-                                                r["gc"], r["pts"], f"RSSSF ({tb['fonte']}, linha {tb['t'].linha})"])
+                                                r["gc"], r["pts"],
+                                                f"{'Wikipédia es' if tb['fonte'].startswith('wiki-') else 'RSSSF'} ({tb['fonte']}, linha {tb['t'].linha})"])
         # artilheiros: lista da RSSSF; sem ela, a contagem dos gols com autor (quando quase todos os gols têm autor)
         tops = TOPS.get(e.temporada)
         if tops:
@@ -669,7 +672,8 @@ def gravar(eds: list[dict]) -> None:
         L["edicoes"].append([e.temporada, e.ano_inicio, e.ano_fim, e.nome_oficial, len(d["clubes"]), e.pontos_vitoria,
                              ("tabela anual (soma das fases de grupos do Apertura e do Clausura)" if e.soma_de else
                               ("pontos corridos (Apertura e Clausura, só as tabelas) + " if e.temporada in TABELA_E_JOGOS else "") +
-                              formato(ordem_f, L["fases"], e.temporada)), d["campeao"] or "", vice, "RSSSF",
+                              formato(ordem_f, L["fases"], e.temporada)), d["campeao"] or "", vice,
+                             "Wikipédia (es)" if e.wiki is not None else "RSSSF",
                              "; ".join(x for x in (e.obs, OBS_EDICAO.get(e.temporada, ""), obs_vice) if x)])
         n_div = len({x[0] for x in d["difs"]})
         L["conferencia"].append([e.temporada, n, esperados(d), n_tab - n_div, n_div, gols_ed, autor_ed,

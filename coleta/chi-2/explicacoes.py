@@ -8,11 +8,32 @@
 """
 from __future__ import annotations
 
-EXTRAS: dict[str, list[dict]] = {}
+# CHI2-010 e CHI2-016 (25/12/2026): 2021, Cobreloa x San Marcos de Arica da rodada 17 (29/08/2021, Zorros del Desierto) está
+# na página da Wikipédia com "# - #" (sem placar); a nota "Sanciones" da mesma página: "Cobreloa fue sancionado con un
+# marcador de 0-3 frente a San Marcos de Arica, tras el fallo del Tribunal de Disciplina de la ANFP"
+_SANCOES_21 = "Wikipédia em espanhol (Primera B de Chile 2021, seção \"Sanciones\")"
+EXTRAS: dict[str, list[dict]] = {
+    "2021": [{"mandante": "Cobreloa", "visitante": "San Marcos de Arica", "gm": None, "gv": None, "esp": "wo_v",
+              "data": "2021-08-29", "fonte_id": "wikipedia:es_2021:2082",
+              "obs": "rodada 17 (Zorros del Desierto); sem placar na página (\"# - #\"): o Tribunal de Disciplina da ANFP deu "
+                     "o 0-3 ao San Marcos de Arica (" + _SANCOES_21 + ")"}],
+}
 CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
     ("chile09", 2170): ("Dep.  Concepción", "Dep. Concepción", "espaço duplo no nome partia o visitante em \"Dep\""),
+    # 25/12/2026 (a "Badminton 1971" do recado de 24/12): a rodada 25 de 1972 traz "Lister Rossel 1-1 Bádminton"; o Bádminton
+    # de Curicó caiu em 1971 ("Relegated: Bádminton (Curicó)", chile71:890; ficha da es de 1971, "descendidos") e não está na
+    # tabela de 1972; o clube que falta na rodada é o San Luis, e com o jogo a linha dele fecha com a tabela (39 jogos, 9
+    # empates, 50-71)
+    ("chile72", 673): ("Bádminton", "San Luis", "o Bádminton caiu em 1971 e não joga 1972; o San Luis é o clube que falta "
+                                               "na rodada 25 e a linha dele na tabela fecha com o jogo"),
 }
-CORRIGE: dict[tuple[str, str], dict] = {}
+CORRIGE: dict[tuple[str, str], dict] = {
+    # CHI2-016: o 0-3 do San Marcos contra o Barnechea (25/07/2021) é do tribunal; em campo, 2-1 (transfermarkt): D-59
+    ("2021", "wiki-es_2021:1769"): {"gm": 2, "gv": 1, "esp": "wo_v",
+                                    "motivo": "0-3 do Tribunal de Disciplina da ANFP (\"San Marcos de Arica fue sancionado con "
+                                              "un marcador de 0-3 frente a Barnechea\", " + _SANCOES_21 + "); em campo 2-1 "
+                                              "(transfermarkt)"},
+}
 TABELAS_FORA: dict[tuple[str, str], str] = {
     ("2020", "wiki-es_2020:2798"): "tabela da Wikipédia com vitórias, empates e derrotas zerados (a da RSSSF, chile2020, "
                                    "fecha com os jogos)",
@@ -23,9 +44,27 @@ _SO_CAMPEAO = "Só o campeão (lista da RSSSF, chile2champ.html); sem jogos nem 
 EXPLICACOES: dict[str, list[str]] = {
     **{t: [f"Serie B: {_SO_CAMPEAO} A página da temporada da RSSSF traz só uma tabela incompleta ou a ordem final."]
        for t in ("1935", "1936", "1937", "1938", "1940", "1941")},
-    **{t: [f"División de Honor Amateur: {_SO_CAMPEAO}"] for t in ("1943", "1944", "1945", "1947", "1948", "1949")},
+    # D-199 B (23/12/2026): 1943-1948 com o nome "División de Ascenso"; 1946, 1950 e 1951 novas
+    **{t: ["División de Ascenso: " + _SO_CAMPEAO + " A RSSSF chama o torneio de División de Honor Amateur; o nome é o das "
+           "Wikipédias em espanhol e em inglês (D-199 B). Vice pelas duas Wikipédias, quando elas dão."]
+       for t in ("1943", "1944", "1945", "1947", "1948")},
+    "1946": ["División de Ascenso: campeão Fortín Mapocho pelos historiais das Wikipédias em espanhol e em inglês (a lista "
+             "da RSSSF diz \"1946 not held\"); sem vice nem jogos nas fontes (D-199 B)."],
+    "1949": [f"División de Honor Amateur: {_SO_CAMPEAO} Vice Maestranza Central pelas Wikipédias em espanhol e em inglês."],
+    **{t: [f"División de Honor Amateur: campeão {c} e vice {v} pelos historiais das Wikipédias em espanhol (com nota de La "
+           f"Nación) e em inglês (a lista da RSSSF diz \"1950-51 not held\"); sem jogos nas fontes (D-199 B)."]
+       for t, c, v in (("1950", "Maestranza Central", "Rangers"), ("1951", "Thomas Bata (o Soinca Bata de Peñaflor)",
+                                                                  "Maestranza Central"))},
     "1941": ["Serie B: o campeão é o Magallanes B (time reserva do Magallanes da 1ª): entra como \"Magallanes (reservas)\". "
              + _SO_CAMPEAO],
+    "1954": ["Campeão O'Higgins Braden, clube à parte do O'Higgins (D-198 A, 23/12/2026): o O'Higgins de Rancagua nasceu em "
+             "1955 da fusão do América com o O'Higgins Braden e não conta o título (Wikipédia es); a lista da RSSSF soma os "
+             "dois (\"O'Higgins-Braden\")."],
+    "1972": ["Rodada 25: \"Lister Rossel 1-1 Bádminton\" na RSSSF é o jogo do San Luis (o Bádminton caiu em 1971 e não joga "
+             "1972; com o jogo a linha do San Luis fecha com a tabela): CONSERTA_TEXTO."],
+    "2017 Transición": ["A final da Liguilla de Promoción (Unión La Calera x Santiago Wanderers, o último da 1ª divisão) "
+                        "é a promoção contra a 1ª divisão: fase \"Desempate da promoção\", fora da campanha; o Wanderers sai "
+                        "da classificação (CHI2-006). A semifinal (San Marcos de Arica x La Calera) é interna da 2ª e fica."],
     "1974": ["A lista de campeões da RSSSF dá o Everton; a página da temporada da própria RSSSF (chile74, \"Santiago Morning "
              "- Champions\" na tabela final) e a Wikipédia em espanhol (as duas finais, com a revista Estadio) dão o Santiago "
              "Morning, com o Everton de vice: fica o Santiago Morning."],
@@ -54,7 +93,14 @@ EXPLICACOES: dict[str, list[str]] = {
     "2020": ["A tabela da Wikipédia em espanhol (linha 2798) vem com vitórias, empates e derrotas zerados: fica fora da "
              "conferência; a da RSSSF fecha com os jogos."],
     "2021": ["Os jogos são os da Wikipédia em espanhol; a tabela da RSSSF difere em gols de alguns clubes (sem outra fonte "
-             "com os jogos)."],
+             "com os jogos).",
+             "San Marcos de Arica (CHI2-010, CHI2-016): o Tribunal de Disciplina da ANFP tirou 23 pontos (caso Zederick Vega, "
+             "jogador mal inscrito em 12 jogos) e deu 0-3 ao Barnechea (em campo 2-1, 25/07); o Cobreloa x San Marcos da "
+             "rodada 17 (\"# - #\" na página) foi dado 0-3 ao San Marcos. Com isso a campanha dá os 16 pontos das tabelas da "
+             "RSSSF e da Wikipédia (" + _SANCOES_21 + "). O \"[-1]\" da RSSSF no San Marcos sai (é a outra forma de chegar aos "
+             "16); o do Cobreloa fica (marca explícita da RSSSF; a Wikipédia não tem punição do Cobreloa).",
+             "A promoção Deportes Copiapó x Huachipato (22 e 26/01/2022, seção \"Promoción\") é contra o 15º da 1ª divisão: "
+             "fase \"Desempate da promoção (contra a 1ª divisão)\", fora da campanha (CHI2-006)."],
 }
 for _t in ("1952", "1957", "1958", "1960", "1961", "1967", "1968", "1970", "1972", "1973", "1975", "1977", "1978", "1979",
            "1980", "1981", "1982", "1983", "1996", "1997 Apertura", "1997 Clausura", "2002", "2003", "2004", "2005", "2008",

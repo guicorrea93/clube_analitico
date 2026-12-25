@@ -15,6 +15,13 @@ CORRIGE: dict[tuple[str, str], dict] = {
     # Ramiro Castillo 5º com 6) só fecham com 3-1
     ("2015", "wiki-es_2015:174"): {"gm": 3, "gv": 1, "motivo": "placar invertido na Wikipédia (1-3): as tabelas da RSSSF e da "
                                    "própria página só fecham com Guaraní 3-1 Ramiro Castillo"},
+    # BOL3-005 (23/12/2026): a Wikipédia põe as rodadas 4 e 5 do Kivón e do 23 de Marzo no mesmo dia (07/10); os outros jogos
+    # da rodada 4 são de 06/10
+    ("2015", "wiki-es_2015:554"): {"data": "2015-10-06",
+                                   "obs": "data: a Wikipédia em espanhol dá 07/10/2015, o mesmo dia da rodada 5 dos dois clubes; "
+                                          "os outros jogos da rodada 4 são de 06/10 (sem 3ª fonte)",
+                                   "motivo": "a Wikipédia dá o jogo da rodada 4 em 07/10, o dia da rodada 5 dos dois clubes; os "
+                                             "outros jogos da rodada 4 são de 06/10 (BOL3-005)"},
 }
 TABELAS_FORA: dict[tuple[str, str], str] = {}
 EXPLICACOES: dict[str, list[str]] = {
@@ -28,7 +35,10 @@ EXPLICACOES: dict[str, list[str]] = {
              "sofridos); a da RSSSF fecha com os jogos, menos o Stormers (1 gol a mais pró e contra nos jogos)."],
     "2015": ["Grupos da Wikipédia em espanhol (a RSSSF só tem as tabelas). O 3º lugar e a final foram cancelados: os dois "
              "primeiros de cada série subiram à Nacional B e o Royal Pari foi declarado campeão pelo saldo de gols.",
-             "A tabela da Serie B da Wikipédia dá 13 gols sofridos ao Deportivo Tiluchi; a da RSSSF (11) fecha com os jogos."],
+             "A tabela da Serie B da Wikipédia dá 13 gols sofridos ao Deportivo Tiluchi; a da RSSSF (11) fecha com os jogos.",
+             "D-208 A (23/12/2026): o campeão declarado fica, com a nota do cancelamento na edição."],
     "2016": ["Só as tabelas dos grupos (nem a RSSSF nem a Wikipédia têm os jogos): os números delas entram na campanha. O 3º "
-             "lugar e a final foram cancelados: o Destroyers foi declarado campeão pela campanha melhor que a do Always Ready."],
+             "lugar e a final foram cancelados: o Destroyers foi declarado campeão pela campanha melhor que a do Always Ready.",
+             "D-208 A (23/12/2026): o campeão declarado fica, com a nota do cancelamento na edição. Jogos: o jornal Los "
+             "Tiempos tem alguns (BOL3-006), não procurados ainda."],
 }

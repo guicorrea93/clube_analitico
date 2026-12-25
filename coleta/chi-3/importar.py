@@ -43,7 +43,10 @@ PROMOCAO = "Desempate da promoção (contra a 1ª divisão)"
 NIVEL_FASE = {"": 0, "Segunda fase": 1, "Desempate do 2º lugar": 0, "Desempate do acesso": 0, PROMOCAO: 0,
               "Grupo do rebaixamento": 0, "Desempate do rebaixamento": 0, "Fase preliminar": 2, "Oitavas de final": 2,
               "Quartas de final": 3, "Quadrangulares semifinais": 4, "Liguillas": 4, "Fase final": 5, "Quadrangulares finais": 5,
-              "Hexagonal final": 5, "Semifinal": 5, "Final": 6}
+              "Hexagonal final": 5, "Semifinal": 5, "Final": 6,
+              "Desempate da vaga": 0}   # CHI3-003 (2026, a "Promoción")
+# ("Terceira fase" fica sem nível, como antes: na RSSSF de 1995 a "Third Stage" tem a liguilla final do rebaixamento, e com
+# nível 2 os clubes dela subiam acima dos da segunda fase)
 
 
 def nivel_fase(f: str) -> int:
@@ -168,6 +171,12 @@ def montar(e: Edicao, cps: dict[str, str]) -> dict:
     for j in jogos:
         for x in (j["m"], j["v"]):
             nivel[x] = max(nivel[x], nivel_fase(j["fase"]))
+    # CHI3-003, CHI3-004 (25/12/2026; como o CHI2-003 da chi-2): a fase só com a tabela publicada (as liguillas do acesso da
+    # Wikipédia) também conta como fase alcançada. Só nas edições da Wikipédia (sem trechos da RSSSF): nas da RSSSF de 1994 a
+    # 2002 as tabelas da "Second Stage" juntam os grupos do acesso e os do rebaixamento numa fase só (CHI3-011, aberto)
+    for tb in (p.get("so_tabela", []) if not e.trechos else []):
+        for r in tb["linhas"]:
+            nivel[r["clube"]] = max(nivel[r["clube"]], nivel_fase(tb["t"].fase))
     # campeão pela lista da RSSSF (colchamp.html)
     camp_txt = e.campeao_rsssf or cps.get(e.temporada, "")
     campeao = clube(camp_txt, e.ano_inicio) if camp_txt else None
@@ -219,6 +228,7 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
     else:
         notas = ordem_final.notas_rebaixamento(p)   # "Relegated" das tabelas da página
         aj_pub = ajustes_sul.da_edicao(e, p, clube, set(clubes), PASTA_DADOS, linhas_rsssf, fim_padrao)
+        aj_pub.update({c: v for (t, c), v in AJUSTES_DECIDIDOS.items() if t == e.temporada})   # CHI3-008
         for c in clubes:
             x = calc.get(c, [0] * 6)
             aj_c, aj_m = aj_pub.get(c, (0, ""))   # parecer de 23/12/2026, item 2: a punição da tabela publicada (ajustes_sul)
@@ -226,11 +236,14 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
                            "ajuste": aj_c, "aj_motivo": aj_m, "obs": OBS_CLASSIF.get((e.temporada, c), notas.get(c, "")),
                            "fonte": "calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)"})
         # D-02: fase alcançada; na fase final de liga (quadrangulares, hexagonal), a ordem dela; depois a campanha (CO-002)
-        fases = ordem_final.ordem_fases(p, p["jogos"], NIVEL_FASE, eh_mata, pv)
+        fases = ordem_final.ordem_fases(p, p["jogos"], NIVEL_FASE, eh_mata, pv,
+                                        fases_tabela={tb["t"].fase for tb in p.get("so_tabela", [])} if not e.trechos else set())
         linhas.sort(key=lambda r: ordem_final.chave(r["clube"], nivel, fases, r["pts"], r["gp"] - r["gc"], r["gp"]))
         # CHI3-012: o vencedor do desempate do título, do 2º lugar, da vaga ou do rebaixamento fica acima do perdedor; o do
         # acesso não (2017 Transición: o Melipilla, vice da 2016/17, contra o campeão; fica pela campanha)
         ordem_final.aplica_desempates(linhas, p["jogos"], lambda f: ordem_final.eh_desempate(f) and "acesso" not in f)
+        if not e.trechos:   # só as edições da Wikipédia (1983-1993, 2012 em diante), com a tabela publicada do grupo
+            _ordem_rebaixamento(p, linhas, nivel, pv)
     if campeao and linhas and linhas[0]["clube"] != campeao and any(r["clube"] == campeao for r in linhas):
         c = next(r for r in linhas if r["clube"] == campeao)
         linhas.remove(c)
@@ -246,6 +259,34 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
     return linhas
 
 
+def _ordem_rebaixamento(p: dict, linhas: list[dict], nivel: dict, pv: int) -> None:
+    """CHI3-003, CHI3-011 (25/12/2026): os clubes que terminaram no grupo do rebaixamento (as liguillas do descenso da
+    Wikipédia) ficam, entre eles, na ordem desse grupo (a tabela publicada; com vários grupos, os 1ºs de cada grupo antes
+    dos 2ºs), e não pelos pontos da campanha: assim quem caiu fica abaixo de quem ficou (2026: o Santiago Morning, 6º da
+    liguilla, ficava acima do Provincial Ovalle, 4º). O bloco vai para o fim da classificação, abaixo de quem não jogou o
+    grupo (D-02: os grupos do rebaixamento abaixo de todos; 1987: o Deportes Maipo, da liguilla do descenso, ficava acima de
+    clubes que se salvaram na primeira fase)."""
+    if not any(tb["t"].fase == "Grupo do rebaixamento" for tb in p["tabelas"]):
+        return   # sem a tabela publicada do grupo (2015/16: só os jogos), ficam os pontos da campanha
+    nf = {k: 0 for k in NIVEL_FASE}
+    nf["Grupo do rebaixamento"] = 1
+    fr = ordem_final.ordem_fases(p, p["jogos"], nf, eh_mata, pv,
+                                 fases_tabela={tb["t"].fase for tb in p.get("so_tabela", [])})
+    idx = [k for k, r in enumerate(linhas) if r["clube"] in fr and nivel[r["clube"]] == 0]
+    if len(idx) < 2:
+        return
+    bloco = sorted((linhas[k] for k in idx), key=lambda r: (fr[r["clube"]][1:], -(r["pts"] or 0), r["clube"]))
+    for k in reversed(idx):
+        del linhas[k]
+    linhas.extend(bloco)
+
+
+# CHI3-008 (25/12/2026): punição que vem da nota da página: (temporada, clube) -> (ajuste, motivo); vale no lugar do ajustes_sul
+AJUSTES_DECIDIDOS: dict[tuple[str, str], tuple[int, str]] = {
+    ("2024", "Deportes Melipilla"): (-3, "pontos tirados (-3): desafiliação de 23/01/2025 (Tribunal de Disciplina da ANFP), "
+                                         "que tirou também o título; Wikipédia em espanhol (Segunda División Profesional de "
+                                         "Chile 2024, seção \"Final\")"),
+}
 VICES: dict[str, str] = {}
 VICE_DECIDIDO: dict[str, str] = {}
 OBS_CLASSIF: dict[tuple[str, str], str] = {}
@@ -390,7 +431,8 @@ def gravar(eds: list[dict]) -> None:
             estadio = (ex or {}).get("estadio") or (f"Estádio do {loc_clube}" if loc_clube else local)
             cidade = (ex or {}).get("cidade")
             rodada, data, hora = (x.rodada if x else None), (x.data if x else ex.get("data")), None
-            base = ("wikipedia" if x.texto.startswith("wiki") else "rsssf") if x else "rsssf"
+            base = ("wikipedia" if x.texto.startswith("wiki") else "rsssf") if x else \
+                ("wikipedia" if ex["fonte_id"].startswith("wikipedia") else "rsssf")   # EXTRAS da Wikipédia (2024)
             fonte_id = ((f"wikipedia:{x.texto[5:]}" if base == "wikipedia" else f"rsssf:{x.texto}") if x else ex["fonte_id"])
             k = idx[id(j)]
             go = og["ligado"].get(k)
@@ -423,7 +465,7 @@ def gravar(eds: list[dict]) -> None:
                                              c["cor"], "ESPN"])
             L["partidas"].append([pid, e.temporada, nome_fase(j["fase"], fases), j["grupo"] if j["grupo"] != "Interzonal" else "",
                                   rodada, data, hora, j["m"], j["v"], gm, gv,
-                                  x.pen_m if x else None, x.pen_v if x else None, esp, estadio, cidade, publico,
+                                  x.pen_m if x else ex.get("pen_m"), x.pen_v if x else ex.get("pen_v"), esp, estadio, cidade, publico,
                                   {"wikipedia": "Wikipédia (es)"}.get(base, "RSSSF"), fonte_id,
                                   "" if sep or not texto_autores or not autores.eh_autores(texto_autores) else texto_autores,
                                   "; ".join(o for o in obs if o)])

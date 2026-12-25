@@ -31,8 +31,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-0030,2006,Final,,,2006-12-17,,Hijos de Acosvinchos,Total Chalaco,1,0,,,,,,,RSSSF,rsssf:copaperu06:385,,Luis Bravo 52(p)
 2007-0001,2007,Oitavas de final,,,2007-11-04,,Unión Tarapoto,Juan Aurich,2,1,,,,,,,RSSSF,rsssf:copaperu07:378,,
 2007-0002,2007,Oitavas de final,,,2007-11-11,,Juan Aurich,Unión Tarapoto,2,0,,,,,,,RSSSF,rsssf:copaperu07:378,,ida e volta numa linha só; mando da volta presumido
-2007-0003,2007,Oitavas de final,,,2007-11-04,,Sport Pizarro,Sport Vallejo,2,2,,,,,,,RSSSF,rsssf:copaperu07:379,,
-2007-0004,2007,Oitavas de final,,,2007-11-10,,Sport Vallejo,Sport Pizarro,1,0,,,,,,,RSSSF,rsssf:copaperu07:379,,ida e volta numa linha só; mando da volta presumido
+2007-0003,2007,Oitavas de final,,,2007-11-04,,Sporting Pizarro,Sport Vallejo,2,2,,,,,,,RSSSF,rsssf:copaperu07:379,,
+2007-0004,2007,Oitavas de final,,,2007-11-10,,Sport Vallejo,Sporting Pizarro,1,0,,,,,,,RSSSF,rsssf:copaperu07:379,,ida e volta numa linha só; mando da volta presumido
 2007-0005,2007,Oitavas de final,,,2007-11-04,,Deportivo Hospital,Cooperativa Bolognesi,2,0,,,,,,,RSSSF,rsssf:copaperu07:380,,
 2007-0006,2007,Oitavas de final,,,2007-11-11,,Cooperativa Bolognesi,Deportivo Hospital,1,1,,,,,,,RSSSF,rsssf:copaperu07:380,,ida e volta numa linha só; mando da volta presumido
 2007-0007,2007,Oitavas de final,,,2007-11-04,,Óscar Benavides,Universidad Nacional de Ucayali,2,1,,,,,,,RSSSF,rsssf:copaperu07:381,,
@@ -143,11 +143,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-0022,2010,Quartas de final,,,2010-11-28,,Deportivo Hospital,Atlético Pucallpa,2,1,,,,,,,RSSSF,rsssf:peru2010:1311,,
 2010-0023,2010,Quartas de final,,,2010-11-28,,Sport Victoria,ADT,,,,,abd,,,,RSSSF,rsssf:peru2010:1312,,"abandonado ou suspenso; não vale na tabela; abandoned at 0-0,"
 2010-0024,2010,Quartas de final,,,2010-11-28,,Alianza Unicachi,Sportivo Huracán,4,1,,,,,,,RSSSF,rsssf:peru2010:1313,,ADT qualified]
-2010-0025,2010,Semifinal,,,2010-12-05,,Unión Comercio,Deportivo Hospital,2,0,,,,,,,RSSSF,rsssf:peru2010:1318,,
-2010-0026,2010,Semifinal,,,2010-12-05,,Alianza Unicachi,ADT,3,0,,,,,,,RSSSF,rsssf:peru2010:1319,,
+2010-0025,2010,Semifinal,,,2010-12-08,,Unión Comercio,Deportivo Hospital,2,0,,,,,,,RSSSF,rsssf:peru2010:1318,,
+2010-0026,2010,Semifinal,,,2010-12-08,,Alianza Unicachi,ADT,3,0,,,,,,,RSSSF,rsssf:peru2010:1319,,
 2010-0027,2010,Semifinal,,,2010-12-12,,Deportivo Hospital,Unión Comercio,1,4,,,,,,,RSSSF,rsssf:peru2010:1322,,
 2010-0028,2010,Semifinal,,,2010-12-12,,ADT,Alianza Unicachi,2,0,,,,,,,RSSSF,rsssf:peru2010:1323,,
-2010-0029,2010,Final,,,2010-12-12,,Unión Comercio,Alianza Unicachi,2,0,,,,,,,RSSSF,rsssf:peru2010:1328,,
+2010-0029,2010,Final,,,2010-12-15,,Unión Comercio,Alianza Unicachi,2,0,,,,,,,RSSSF,rsssf:peru2010:1328,,
 2010-0030,2010,Final,,,2010-12-19,,Alianza Unicachi,Unión Comercio,4,2,,,,,,,RSSSF,rsssf:peru2010:1331,,
 2011-0001,2011,Oitavas de final,,,2011-11-06,,Universitario de Trujillo,Los Caimanes,1,1,,,,,,,RSSSF,rsssf:peru2011:1330,,
 2011-0002,2011,Oitavas de final,,,2011-11-12,,Los Caimanes,Universitario de Trujillo,0,0,,,,,,,RSSSF,rsssf:peru2011:1330,,ida e volta numa linha só; mando da volta presumido; [Los Caimanes]
@@ -320,8 +320,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-0002,2016,Repescagem,,,2016-10-23,,San José (Tumbes),Unión Santo Domingo,6,3,,,,,,,RSSSF,rsssf:peru2016:1751,,ida e volta numa linha só; mando da volta presumido; (*)
 2016-0003,2016,Repescagem,,,2016-10-15,,Deportivo Independiente Miraflores,Octavio Espinosa,1,0,,,,,,,RSSSF,rsssf:peru2016:1752,,
 2016-0004,2016,Repescagem,,,2016-10-23,,Octavio Espinosa,Deportivo Independiente Miraflores,2,1,,,,,,,RSSSF,rsssf:peru2016:1752,,ida e volta numa linha só; mando da volta presumido; (**)
-2016-0005,2016,Repescagem,,,2016-10-16,,Racing Club de Huamachuco,Molinos El Pirata,4,0,,,,,,,RSSSF,rsssf:peru2016:1753,,
-2016-0006,2016,Repescagem,,,2016-10-23,,Molinos El Pirata,Racing Club de Huamachuco,3,0,,,,,,,RSSSF,rsssf:peru2016:1753,,ida e volta numa linha só; mando da volta presumido
+2016-0005,2016,Repescagem,,,2016-10-16,,Racing Club de Huamachuco,Pirata FC,4,0,,,,,,,RSSSF,rsssf:peru2016:1753,,
+2016-0006,2016,Repescagem,,,2016-10-23,,Pirata FC,Racing Club de Huamachuco,3,0,,,,,,,RSSSF,rsssf:peru2016:1753,,ida e volta numa linha só; mando da volta presumido
 2016-0007,2016,Repescagem,,,2016-10-16,,Minsa FBC,Credicoop San Román,0,2,,,,,,,RSSSF,rsssf:peru2016:1754,,
 2016-0008,2016,Repescagem,,,2016-10-23,,Credicoop San Román,Minsa FBC,2,0,,,,,,,RSSSF,rsssf:peru2016:1754,,ida e volta numa linha só; mando da volta presumido
 2016-0009,2016,Repescagem,,,2016-10-16,,Deportivo Venus,CNI,1,0,,,,,,,RSSSF,rsssf:peru2016:1755,,
@@ -428,8 +428,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-0018,2018,Oitavas de final,,,2018-11-04,,UD Ascensión,Credicoop San Román,5,0,,,,,,,RSSSF,rsssf:peru2018:1800,,ida e volta numa linha só; mando da volta presumido
 2018-0019,2018,Oitavas de final,,,2018-10-28,,Deportivo Las Palmas,Sportivo Huracán,3,0,,,,,,,RSSSF,rsssf:peru2018:1801,,
 2018-0020,2018,Oitavas de final,,,2018-11-04,,Sportivo Huracán,Deportivo Las Palmas,2,1,,,,,,,RSSSF,rsssf:peru2018:1801,,ida e volta numa linha só; mando da volta presumido
-2018-0021,2018,Oitavas de final,,,2018-10-28,,Defensor Laure Sur,Molinos El Pirata,2,2,,,,,,,RSSSF,rsssf:peru2018:1802,,
-2018-0022,2018,Oitavas de final,,,2018-11-04,,Molinos El Pirata,Defensor Laure Sur,2,2,,,,,,,RSSSF,rsssf:peru2018:1802,,ida e volta numa linha só; mando da volta presumido; (4)
+2018-0021,2018,Oitavas de final,,,2018-10-28,,Defensor Laure Sur,Pirata FC,2,2,,,,,,,RSSSF,rsssf:peru2018:1802,,
+2018-0022,2018,Oitavas de final,,,2018-11-04,,Pirata FC,Defensor Laure Sur,2,2,,,,,,,RSSSF,rsssf:peru2018:1802,,ida e volta numa linha só; mando da volta presumido; (4)
 2018-0023,2018,Oitavas de final,,,2018-10-27,,Deportivo Garcilaso,Credicoop San Cristóbal,2,1,,,,,,,RSSSF,rsssf:peru2018:1803,,
 2018-0024,2018,Oitavas de final,,,2018-11-04,,Credicoop San Cristóbal,Deportivo Garcilaso,2,1,,,,,,,RSSSF,rsssf:peru2018:1803,,ida e volta numa linha só; mando da volta presumido; (5)
 2018-0025,2018,Oitavas de final,,,2018-10-28,,Atlético Torino,Sport Marino,3,0,,,,,,,RSSSF,rsssf:peru2018:1804,,
@@ -442,18 +442,18 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-0032,2018,Oitavas de final,,,2018-11-04,,FC Retamoso,Deportivo Venus,2,2,,,,,,,RSSSF,rsssf:peru2018:1807,,ida e volta numa linha só; mando da volta presumido
 2018-0033,2018,Quartas de final,,,2018-11-11,,Deportivo Las Palmas,UD Ascensión,3,2,,,,,,,RSSSF,rsssf:peru2018:1815,,
 2018-0034,2018,Quartas de final,,,2018-11-18,,UD Ascensión,Deportivo Las Palmas,1,0,,,,,,,RSSSF,rsssf:peru2018:1815,,ida e volta numa linha só; mando da volta presumido; (7)
-2018-0035,2018,Quartas de final,,,2018-11-11,,Credicoop San Cristóbal,Molinos El Pirata,3,0,,,,,,,RSSSF,rsssf:peru2018:1816,,
-2018-0036,2018,Quartas de final,,,2018-11-18,,Molinos El Pirata,Credicoop San Cristóbal,5,1,,,,,,,RSSSF,rsssf:peru2018:1816,,ida e volta numa linha só; mando da volta presumido
+2018-0035,2018,Quartas de final,,,2018-11-11,,Credicoop San Cristóbal,Pirata FC,3,0,,,,,,,RSSSF,rsssf:peru2018:1816,,
+2018-0036,2018,Quartas de final,,,2018-11-18,,Pirata FC,Credicoop San Cristóbal,5,1,,,,,,,RSSSF,rsssf:peru2018:1816,,ida e volta numa linha só; mando da volta presumido
 2018-0037,2018,Quartas de final,,,2018-11-11,,Alianza Universidad,Atlético Torino,2,1,,,,,,,RSSSF,rsssf:peru2018:1817,,
 2018-0038,2018,Quartas de final,,,2018-11-18,,Atlético Torino,Alianza Universidad,1,1,,,,,,,RSSSF,rsssf:peru2018:1817,,ida e volta numa linha só; mando da volta presumido
 2018-0039,2018,Quartas de final,,,2018-11-11,,Santos FC (Peru),Deportivo Venus,1,0,,,,,,,RSSSF,rsssf:peru2018:1818,,
 2018-0040,2018,Quartas de final,,,2018-11-18,,Deportivo Venus,Santos FC (Peru),1,1,,,,,,,RSSSF,rsssf:peru2018:1818,,ida e volta numa linha só; mando da volta presumido
-2018-0041,2018,Fase final,,1,2018-11-24,,Molinos El Pirata,Santos FC (Peru),4,0,,,,,,,RSSSF,rsssf:peru2018:1831,,
+2018-0041,2018,Fase final,,1,2018-11-24,,Pirata FC,Santos FC (Peru),4,0,,,,,,,RSSSF,rsssf:peru2018:1831,,
 2018-0042,2018,Fase final,,1,2018-11-24,,Alianza Universidad,UD Ascensión,0,1,,,,,,,RSSSF,rsssf:peru2018:1832,,
 2018-0043,2018,Fase final,,2,2018-11-28,,Santos FC (Peru),UD Ascensión,3,1,,,,,,,RSSSF,rsssf:peru2018:1835,,
-2018-0044,2018,Fase final,,2,2018-11-28,,Alianza Universidad,Molinos El Pirata,3,1,,,,,,,RSSSF,rsssf:peru2018:1836,,
+2018-0044,2018,Fase final,,2,2018-11-28,,Alianza Universidad,Pirata FC,3,1,,,,,,,RSSSF,rsssf:peru2018:1836,,
 2018-0045,2018,Fase final,,3,2018-12-02,,Alianza Universidad,Santos FC (Peru),5,2,,,,,,,RSSSF,rsssf:peru2018:1839,,
-2018-0046,2018,Fase final,,3,2018-12-02,,Molinos El Pirata,UD Ascensión,6,0,,,,,,,RSSSF,rsssf:peru2018:1840,,
+2018-0046,2018,Fase final,,3,2018-12-02,,Pirata FC,UD Ascensión,6,0,,,,,,,RSSSF,rsssf:peru2018:1840,,
 2019-0001,2019,Dezesseis avos de final,,,2019-10-13,,Nacional FBC (Mollendo),Credicoop San Román,3,1,,,,,,,RSSSF,rsssf:peru2019:1724,,
 2019-0002,2019,Dezesseis avos de final,,,2019-10-20,,Credicoop San Román,Nacional FBC (Mollendo),1,0,,,,,,,RSSSF,rsssf:peru2019:1724,,ida e volta numa linha só; mando da volta presumido
 2019-0003,2019,Dezesseis avos de final,,,2019-10-13,,UD Ascensión,Credicoop San Cristóbal,1,3,,,,,,,RSSSF,rsssf:peru2019:1725,,
@@ -491,7 +491,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2019-0035,2019,Oitavas de final,,,2019-10-26,,Escuela JTR,Sport Estrella,1,0,,,,,,,RSSSF,rsssf:peru2019:1747,,
 2019-0036,2019,Oitavas de final,,,2019-11-03,,Sport Estrella,Escuela JTR,4,0,,,,,,,RSSSF,rsssf:peru2019:1747,,ida e volta numa linha só; mando da volta presumido
 2019-0037,2019,Oitavas de final,,,2019-10-27,,Miguel Grau (Abancay),Carlos Stein,3,0,,,,,,,RSSSF,rsssf:peru2019:1748,,
-2019-0038,2019,Oitavas de final,,,2019-11-03,,Carlos Stein,Miguel Grau (Abancay),2,0,,,,,,,RSSSF,rsssf:peru2019:1748,,ida e volta numa linha só; mando da volta presumido; [3]
+2019-0038,2019,Oitavas de final,,,2019-11-03,,Carlos Stein,Miguel Grau (Abancay),3,0,,,awd,,,,RSSSF,rsssf:peru2019:1748,,placar em campo 2-0; ida e volta numa linha só; mando da volta presumido; volta dada 3-0 pela federação (nota da página)
 2019-0039,2019,Oitavas de final,,,2019-10-27,,Octavio Espinosa,Credicoop San Cristóbal,1,1,,,,,,,RSSSF,rsssf:peru2019:1749,,
 2019-0040,2019,Oitavas de final,,,2019-11-03,,Credicoop San Cristóbal,Octavio Espinosa,4,0,,,,,,,RSSSF,rsssf:peru2019:1749,,ida e volta numa linha só; mando da volta presumido
 2019-0041,2019,Oitavas de final,,,2019-10-27,,Sport Áncash,Deportivo Garcilaso,2,1,,,,,,,RSSSF,rsssf:peru2019:1750,,
@@ -519,7 +519,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2021-0001,2021,Segunda fase,,,2021-10-10,,Renovación Pacífico,Los Caimanes,3,5,,,,,,,RSSSF,rsssf:peru2021:1440,,"[Municipal Stadium, Negritos]"
 2021-0002,2021,Segunda fase,,,2021-10-10,,Real Sociedad Chugay,Estrella Azul (Ventanilla),0,0,2,4,,,,,RSSSF,rsssf:peru2021:1441,,"2-4p [Valeriano López Stadium, Casma]"
 2021-0003,2021,Segunda fase,,,2021-10-10,,UD Parachique,Deportivo Las Palmas,2,0,,,,,,,RSSSF,rsssf:peru2021:1442,,"[Cesar Flores Marigorda Stadium, Lambayeque]"
-2021-0004,2021,Segunda fase,,,2021-10-10,,ADT,Unión Juventud (Peru),3,0,5,6,awd,,,,RSSSF,rsssf:peru2021:1443,,"placar em campo 0-0; 5-6p [Awd 3-0][Daniel Hernani Tovar Stadium, Comas]; awarded 3-0"
+2021-0004,2021,Segunda fase,,,2021-10-10,,ADT,Unión Juventud (Peru),3,0,,,awd,,,,RSSSF,rsssf:peru2021:1443,,"placar em campo 0-0; 5-6p [Awd 3-0][Daniel Hernani Tovar Stadium, Comas]; awarded 3-0; pênaltis em campo 5-6"
 2021-0005,2021,Segunda fase,,,2021-10-10,,UD Ascensión,Deportivo Verdecocha,2,1,,,,,,,RSSSF,rsssf:peru2021:1444,,"[Elías Patiño Stadium, Chupaca]"
 2021-0006,2021,Segunda fase,,,2021-10-10,,Andahuaylas FC,Futuro Majes,3,4,,,,,,,RSSSF,rsssf:peru2021:1445,,"[Garcilaso de la Vega Stadium, Cusco]"
 2021-0007,2021,Segunda fase,,,2021-10-10,,Alfonso Ugarte,Athletico Maldonado,8,0,,,,,,,RSSSF,rsssf:peru2021:1446,,"[Garcilaso de la Vega Stadium, Cusco]"
@@ -655,10 +655,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2023-0028,2023,Dezesseis avos de final,,,2023-10-22,,Deportivo Huracán (Peru),Juan Pablo II,4,5,,,,Óscar Ramos Cabieses,,,Wikipédia (es),wikipedia:es_2023:2585,,
 2023-0029,2023,Dezesseis avos de final,,,2023-10-15,,CSD Maristas,FBC Aurora,1,2,,,,Segundo Aranda Torres,,,Wikipédia (es),wikipedia:es_2023:2601,,
 2023-0030,2023,Dezesseis avos de final,,,2023-10-21,,FBC Aurora,CSD Maristas,3,2,,,,Monumental de la UNSA,,,Wikipédia (es),wikipedia:es_2023:2616,,
-2023-0031,2023,Dezesseis avos de final,,,2023-10-15,,UCV Moquegua,AD Tahuishco,1,1,,,,25 de Noviembre,,,Wikipédia (es),wikipedia:es_2023:2632,,
-2023-0032,2023,Dezesseis avos de final,,,2023-10-22,,AD Tahuishco,UCV Moquegua,1,2,,,,IPD,,,Wikipédia (es),wikipedia:es_2023:2647,,
-2023-0033,2023,Oitavas de final,,,2023-10-29,,UCV Moquegua,Miguel Grau (Abancay),2,1,,,,25 de Noviembre,,,Wikipédia (es),wikipedia:es_2023:2667,,
-2023-0034,2023,Oitavas de final,,,2023-11-05,,Miguel Grau (Abancay),UCV Moquegua,0,3,,,awd,Monumental de Condebamba,,,Wikipédia (es),wikipedia:es_2023:2682,,placar em campo 2-0; o tribunal deu 0-3 (nota da Wikipédia)
+2023-0031,2023,Dezesseis avos de final,,,2023-10-15,,Deportivo Moquegua,AD Tahuishco,1,1,,,,25 de Noviembre,,,Wikipédia (es),wikipedia:es_2023:2632,,
+2023-0032,2023,Dezesseis avos de final,,,2023-10-22,,AD Tahuishco,Deportivo Moquegua,1,2,,,,IPD,,,Wikipédia (es),wikipedia:es_2023:2647,,
+2023-0033,2023,Oitavas de final,,,2023-10-29,,Deportivo Moquegua,Miguel Grau (Abancay),2,1,,,,25 de Noviembre,,,Wikipédia (es),wikipedia:es_2023:2667,,
+2023-0034,2023,Oitavas de final,,,2023-11-05,,Miguel Grau (Abancay),Deportivo Moquegua,0,3,,,awd,Monumental de Condebamba,,,Wikipédia (es),wikipedia:es_2023:2682,,placar em campo 2-0; o tribunal deu 0-3 (nota da Wikipédia)
 2023-0035,2023,Oitavas de final,,,2023-10-28,,FBC Aurora,Sport Cáceres,3,0,,,,Monumental de la UNSA,,,Wikipédia (es),wikipedia:es_2023:2698,,
 2023-0036,2023,Oitavas de final,,,2023-11-05,,Sport Cáceres,FBC Aurora,3,0,4,3,,Ciudad de Cumaná,,,Wikipédia (es),wikipedia:es_2023:2712,,
 2023-0037,2023,Oitavas de final,,,2023-10-29,,Juan Pablo II,Nuevo Unión Tarapoto,2,1,,,,Municipal de la Juventud,,,Wikipédia (es),wikipedia:es_2023:2731,,
@@ -676,8 +676,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2023-0049,2023,Quartas de final,,,2023-11-18,,Sport Cáceres,ADA Jaén,2,2,2,3,,Estádio do Miguel Grau (Abancay),,,Wikipédia (es),wikipedia:es_2023:2914,,
 2023-0050,2023,Quartas de final,,,2023-11-19,,Defensor Porvenir,FC San Marcos,1,2,,,,Iván Elías Moreno,,,Wikipédia (es),wikipedia:es_2023:2935,,
 2023-0051,2023,Quartas de final,,,2023-11-19,,Diablos Rojos,Juan Pablo II,1,2,,,,Iván Elías Moreno,,,Wikipédia (es),wikipedia:es_2023:2952,,
-2023-0052,2023,Quartas de final,,,2023-11-18,,Ecosem Pasco,UCV Moquegua,0,0,1,4,,Estádio do Miguel Grau (Abancay),,,Wikipédia (es),wikipedia:es_2023:2969,,
-2023-0053,2023,Semifinal,,,2023-11-22,,ADA Jaén,UCV Moquegua,1,0,,,,Iván Elías Moreno,,,Wikipédia (es),wikipedia:es_2023:2992,,
+2023-0052,2023,Quartas de final,,,2023-11-18,,Ecosem Pasco,Deportivo Moquegua,0,0,1,4,,Estádio do Miguel Grau (Abancay),,,Wikipédia (es),wikipedia:es_2023:2969,,
+2023-0053,2023,Semifinal,,,2023-11-22,,ADA Jaén,Deportivo Moquegua,1,0,,,,Iván Elías Moreno,,,Wikipédia (es),wikipedia:es_2023:2992,,
 2023-0054,2023,Semifinal,,,2023-11-22,,FC San Marcos,Juan Pablo II,2,2,6,5,,Iván Elías Moreno,,,Wikipédia (es),wikipedia:es_2023:3008,,
 2023-0055,2023,Final,,,2023-11-26,,FC San Marcos,ADA Jaén,1,3,,,,Iván Elías Moreno,,,Wikipédia (es),wikipedia:es_2023:3033,,
 2024-0001,2024,Dezesseis avos de final,,,2024-11-17,,Nacional La Joya,Nuevo San Cristóbal,1,0,,,,José Picasso Peratta,,,Wikipédia (es),wikipedia:es_2024:2169,,
@@ -1027,70 +1027,84 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2025-0290,2025,Primeira fase,D,18,2025-08-03,,Valle Sagrado FC,Corazón de León,4,0,,,,,,,RSSSF,rsssf:peru2025:2116,,
 2025-0291,2025,Primeira fase,D,18,2025-08-03,,Sporting Company,Cienciano (reservas),3,1,,,,,,,RSSSF,rsssf:peru2025:2117,,
 2025-0292,2025,Primeira fase,D,18,2025-08-03,,Diablos Rojos,Melgar (reservas),0,3,,,awd,,,,RSSSF,rsssf:peru2025:2118,,decidido fora de campo; awarded 0-3
-2025-0293,2025,Quartas de final,,,2025-10-03,,Unión Santo Domingo,Universitario (reservas),1,0,,,,,,,RSSSF,rsssf:peru2025:2326,,
-2025-0294,2025,Quartas de final,,,2025-10-04,,Alianza Lima (reservas),CNI,0,1,,,,,,,RSSSF,rsssf:peru2025:2328,,
-2025-0295,2025,Quartas de final,,,2025-10-05,,José María Arguedas,Melgar (reservas),2,1,,,,,,,RSSSF,rsssf:peru2025:2330,,
-2025-0296,2025,Quartas de final,,,2025-10-05,,Nacional FBC (Mollendo),Sport Huancayo (reservas),3,0,,,,,,,RSSSF,rsssf:peru2025:2331,,
-2025-0297,2025,Quartas de final,,,2025-10-11,,Sport Huancayo (reservas),Nacional FBC (Mollendo),4,1,,,,,,,RSSSF,rsssf:peru2025:2335,,4-2p
-2025-0298,2025,Quartas de final,,,2025-10-12,,Melgar (reservas),José María Arguedas,0,0,,,,,,,RSSSF,rsssf:peru2025:2337,,
-2025-0299,2025,Quartas de final,,,2025-10-12,,CNI,Alianza Lima (reservas),1,1,,,,,,,RSSSF,rsssf:peru2025:2338,,
-2025-0300,2025,Quartas de final,,,2025-10-13,,Universitario (reservas),Unión Santo Domingo,2,0,,,,,,,RSSSF,rsssf:peru2025:2340,,
-2025-0301,2025,Liguillas,4,1,2025-08-15,,Melgar (reservas),Nacional FBC (Mollendo),2,0,,,,,,,RSSSF,rsssf:peru2025:2216,,
-2025-0302,2025,Liguillas,4,1,2025-08-16,,Deportivo Lute,Juventus FC (Huamachuco),2,0,,,,,,,RSSSF,rsssf:peru2025:2218,,
-2025-0303,2025,Liguillas,4,1,2025-08-16,,Valle Sagrado FC,José María Arguedas,0,0,,,,,,,RSSSF,rsssf:peru2025:2219,,
-2025-0304,2025,Liguillas,4,1,2025-08-17,,Unión Huaral,CNI,1,3,,,,,,,RSSSF,rsssf:peru2025:2221,,
-2025-0305,2025,Liguillas,4,1,2025-08-17,,Juventud Cautivo,Unión Santo Domingo,2,1,,,,,,,RSSSF,rsssf:peru2025:2222,,
-2025-0306,2025,Liguillas,4,1,2025-08-17,,Alianza Lima (reservas),Universitario (reservas),1,1,,,,,,,RSSSF,rsssf:peru2025:2223,,
-2025-0307,2025,Liguillas,4,1,2025-08-17,,Nuevo San Cristóbal,Deportivo Ucrania,2,2,,,,,,,RSSSF,rsssf:peru2025:2224,,
-2025-0308,2025,Liguillas,4,1,2025-08-18,,Sport Huancayo (reservas),Ucayali FC,1,0,,,,,,,RSSSF,rsssf:peru2025:2226,,
-2025-0309,2025,Liguillas,4,2,2025-08-23,,CNI,Juventud Cautivo,3,0,,,,,,,RSSSF,rsssf:peru2025:2230,,
-2025-0310,2025,Liguillas,4,2,2025-08-23,,Juventus FC (Huamachuco),Alianza Lima (reservas),2,0,,,,,,,RSSSF,rsssf:peru2025:2231,,
-2025-0311,2025,Liguillas,4,2,2025-08-24,,Unión Santo Domingo,Unión Huaral,1,3,,,,,,,RSSSF,rsssf:peru2025:2233,,
-2025-0312,2025,Liguillas,4,2,2025-08-24,,Universitario (reservas),Deportivo Lute,2,0,,,,,,,RSSSF,rsssf:peru2025:2234,,
-2025-0313,2025,Liguillas,4,2,2025-08-24,,Nacional FBC (Mollendo),Nuevo San Cristóbal,3,1,,,,,,,RSSSF,rsssf:peru2025:2235,,
-2025-0314,2025,Liguillas,4,2,2025-08-24,,Deportivo Ucrania,Melgar (reservas),0,3,,,,,,,RSSSF,rsssf:peru2025:2236,,
-2025-0315,2025,Liguillas,4,2,2025-08-24,,Ucayali FC,Valle Sagrado FC,2,0,,,,,,,RSSSF,rsssf:peru2025:2237,,
-2025-0316,2025,Liguillas,4,2,2025-08-24,,José María Arguedas,Sport Huancayo (reservas),2,3,,,,,,,RSSSF,rsssf:peru2025:2238,,
-2025-0317,2025,Liguillas,4,3,2025-08-30,,Unión Huaral,Juventud Cautivo,1,0,,,,,,,RSSSF,rsssf:peru2025:2242,,
-2025-0318,2025,Liguillas,4,3,2025-08-30,,Juventus FC (Huamachuco),Universitario (reservas),0,1,,,,,,,RSSSF,rsssf:peru2025:2243,,
-2025-0319,2025,Liguillas,4,3,2025-08-30,,Melgar (reservas),Nuevo San Cristóbal,3,2,,,,,,,RSSSF,rsssf:peru2025:2244,,
-2025-0320,2025,Liguillas,4,3,2025-08-30,,Sport Huancayo (reservas),Valle Sagrado FC,1,2,,,,,,,RSSSF,rsssf:peru2025:2245,,
-2025-0321,2025,Liguillas,4,3,2025-08-31,,CNI,Unión Santo Domingo,0,1,,,,,,,RSSSF,rsssf:peru2025:2247,,
-2025-0322,2025,Liguillas,4,3,2025-08-31,,Deportivo Lute,Alianza Lima (reservas),1,3,,,,,,,RSSSF,rsssf:peru2025:2248,,
-2025-0323,2025,Liguillas,4,3,2025-08-31,,Nacional FBC (Mollendo),Deportivo Ucrania,1,1,,,,,,,RSSSF,rsssf:peru2025:2249,,
-2025-0324,2025,Liguillas,4,3,2025-08-31,,Ucayali FC,José María Arguedas,0,1,,,,,,,RSSSF,rsssf:peru2025:2250,,
-2025-0325,2025,Liguillas,4,4,2025-08-05,,Sport Huancayo (reservas),José María Arguedas,2,0,,,,,,,RSSSF,rsssf:peru2025:2254,,
-2025-0326,2025,Liguillas,4,4,2025-08-06,,Nuevo San Cristóbal,Nacional FBC (Mollendo),2,6,,,,,,,RSSSF,rsssf:peru2025:2256,,
-2025-0327,2025,Liguillas,4,4,2025-08-07,,Juventud Cautivo,CNI,2,1,,,,,,,RSSSF,rsssf:peru2025:2258,,
-2025-0328,2025,Liguillas,4,4,2025-08-07,,Unión Huaral,Unión Santo Domingo,1,0,,,,,,,RSSSF,rsssf:peru2025:2259,,
-2025-0329,2025,Liguillas,4,4,2025-08-07,,Deportivo Lute,Universitario (reservas),0,2,,,,,,,RSSSF,rsssf:peru2025:2260,,
-2025-0330,2025,Liguillas,4,4,2025-08-07,,Valle Sagrado FC,Ucayali FC,2,1,,,,,,,RSSSF,rsssf:peru2025:2261,,
-2025-0331,2025,Liguillas,4,4,2025-08-08,,Alianza Lima (reservas),Juventus FC (Huamachuco),1,0,,,,,,,RSSSF,rsssf:peru2025:2263,,
-2025-0332,2025,Liguillas,4,4,2025-08-08,,Melgar (reservas),Deportivo Ucrania,2,0,,,,,,,RSSSF,rsssf:peru2025:2264,,
-2025-0333,2025,Liguillas,4,5,2025-09-13,,José María Arguedas,Ucayali FC,4,0,,,,,,,RSSSF,rsssf:peru2025:2268,,
-2025-0334,2025,Liguillas,4,5,2025-09-14,,Unión Santo Domingo,CNI,1,1,,,,,,,RSSSF,rsssf:peru2025:2270,,
-2025-0335,2025,Liguillas,4,5,2025-09-14,,Juventud Cautivo,Unión Huaral,2,0,,,,,,,RSSSF,rsssf:peru2025:2271,,
-2025-0336,2025,Liguillas,4,5,2025-09-14,,Universitario (reservas),Juventus FC (Huamachuco),2,1,,,,,,,RSSSF,rsssf:peru2025:2272,,
-2025-0337,2025,Liguillas,4,5,2025-09-14,,Alianza Lima (reservas),Deportivo Lute,1,1,,,,,,,RSSSF,rsssf:peru2025:2273,,
-2025-0338,2025,Liguillas,4,5,2025-09-14,,Deportivo Ucrania,Nacional FBC (Mollendo),1,1,,,,,,,RSSSF,rsssf:peru2025:2274,,
-2025-0339,2025,Liguillas,4,5,2025-09-14,,Nuevo San Cristóbal,Melgar (reservas),0,2,,,,,,,RSSSF,rsssf:peru2025:2275,,
-2025-0340,2025,Liguillas,4,5,2025-09-14,,Valle Sagrado FC,Sport Huancayo (reservas),1,2,,,,,,,RSSSF,rsssf:peru2025:2276,,
-2025-0341,2025,Liguillas,4,6,2025-09-20,,Unión Santo Domingo,Juventud Cautivo,3,1,,,,,,,RSSSF,rsssf:peru2025:2280,,
-2025-0342,2025,Liguillas,4,6,2025-09-20,,CNI,Unión Huaral,3,0,,,,,,,RSSSF,rsssf:peru2025:2281,,
-2025-0343,2025,Liguillas,4,6,2025-09-20,,Juventus FC (Huamachuco),Deportivo Lute,3,2,,,,,,,RSSSF,rsssf:peru2025:2282,,
-2025-0344,2025,Liguillas,4,6,2025-09-20,,Universitario (reservas),Alianza Lima (reservas),0,0,,,,,,,RSSSF,rsssf:peru2025:2283,,
-2025-0345,2025,Liguillas,4,6,2025-09-21,,Nacional FBC (Mollendo),Melgar (reservas),0,1,,,,,,,RSSSF,rsssf:peru2025:2285,,
-2025-0346,2025,Liguillas,4,6,2025-09-21,,Deportivo Ucrania,Nuevo San Cristóbal,0,2,,,,,,,RSSSF,rsssf:peru2025:2286,,
-2025-0347,2025,Liguillas,4,6,2025-09-21,,José María Arguedas,Valle Sagrado FC,0,0,,,,,,,RSSSF,rsssf:peru2025:2287,,
-2025-0348,2025,Liguillas,4,6,2025-09-21,,Ucayali FC,Sport Huancayo (reservas),2,1,,,,,,,RSSSF,rsssf:peru2025:2288,,
-2025-0349,2025,Semifinal,,,2025-10-19,,José María Arguedas,Sport Huancayo (reservas),0,1,,,,,,,RSSSF,rsssf:peru2025:2345,,
-2025-0350,2025,Semifinal,,,2025-10-19,,CNI,Universitario (reservas),1,0,,,,,,,RSSSF,rsssf:peru2025:2346,,
-2025-0351,2025,Semifinal,,,2025-10-25,,Sport Huancayo (reservas),José María Arguedas,2,1,,,,,,,RSSSF,rsssf:peru2025:2350,,
-2025-0352,2025,Semifinal,,,2025-10-27,,Universitario (reservas),CNI,0,0,,,,,,,RSSSF,rsssf:peru2025:2352,,
-2025-0353,2025,Final,,,2025-11-02,,CNI,Sport Huancayo (reservas),1,2,,,,,,,RSSSF,rsssf:peru2025:2357,,
-2025-0354,2025,Final,,,2025-11-08,,Sport Huancayo (reservas),CNI,1,1,,,,,,,RSSSF,rsssf:peru2025:2360,,
-2025-0355,2025,Desempate do acesso,,,2025-11-23,,CNI,ANBA Perú,2,1,,,,,,,RSSSF,rsssf:peru2025:2367,,
-2025-0356,2025,Desempate do acesso,,,2025-11-30,,ANBA Perú,CNI,2,1,,,,,,,RSSSF,rsssf:peru2025:2370,,2-4]p
+2025-0293,2025,Primeira fase,C,,,,Rauker FC,Deportivo Ucrania,0,3,,,awd,,,,RSSSF,rsssf:peru2025:1657,,"W.O.: o Rauker FC, desclassificado, perdeu por 0-3 os jogos que faltavam (nota da tabela do grupo C da RSSSF peru2025); jogo não disputado, sem data; mando presumido"
+2025-0294,2025,Primeira fase,C,,,,Rauker FC,Ucayali FC,0,3,,,awd,,,,RSSSF,rsssf:peru2025:1657,,"W.O.: o Rauker FC, desclassificado, perdeu por 0-3 os jogos que faltavam (nota da tabela do grupo C da RSSSF peru2025); jogo não disputado, sem data; mando presumido"
+2025-0295,2025,Primeira fase,C,,,,Rauker FC,Nuevo San Cristóbal,0,3,,,awd,,,,RSSSF,rsssf:peru2025:1657,,"W.O.: o Rauker FC, desclassificado, perdeu por 0-3 os jogos que faltavam (nota da tabela do grupo C da RSSSF peru2025); jogo não disputado, sem data; mando presumido"
+2025-0296,2025,Primeira fase,C,,,,Rauker FC,Sport Huancayo (reservas),0,3,,,awd,,,,RSSSF,rsssf:peru2025:1657,,"W.O.: o Rauker FC, desclassificado, perdeu por 0-3 os jogos que faltavam (nota da tabela do grupo C da RSSSF peru2025); jogo não disputado, sem data; mando presumido"
+2025-0297,2025,Primeira fase,C,,,,Rauker FC,ADT (reservas),0,3,,,awd,,,,RSSSF,rsssf:peru2025:1657,,"W.O.: o Rauker FC, desclassificado, perdeu por 0-3 os jogos que faltavam (nota da tabela do grupo C da RSSSF peru2025); jogo não disputado, sem data; mando presumido"
+2025-0298,2025,Primeira fase,C,,,,Rauker FC,Ecosem Pasco,0,3,,,awd,,,,RSSSF,rsssf:peru2025:1657,,"W.O.: o Rauker FC, desclassificado, perdeu por 0-3 os jogos que faltavam (nota da tabela do grupo C da RSSSF peru2025); jogo não disputado, sem data; mando presumido"
+2025-0299,2025,Primeira fase,C,,,,Rauker FC,Deportivo Municipal Pangoa,0,3,,,awd,,,,RSSSF,rsssf:peru2025:1657,,"W.O.: o Rauker FC, desclassificado, perdeu por 0-3 os jogos que faltavam (nota da tabela do grupo C da RSSSF peru2025); jogo não disputado, sem data; mando presumido"
+2025-0300,2025,Primeira fase,C,,,,Deportivo Ucrania,Rauker FC,3,0,,,awd,,,,RSSSF,rsssf:peru2025:1657,,"W.O.: o Rauker FC, desclassificado, perdeu por 0-3 os jogos que faltavam (nota da tabela do grupo C da RSSSF peru2025); jogo não disputado, sem data; mando presumido"
+2025-0301,2025,Primeira fase,C,,,,Ucayali FC,Rauker FC,3,0,,,awd,,,,RSSSF,rsssf:peru2025:1657,,"W.O.: o Rauker FC, desclassificado, perdeu por 0-3 os jogos que faltavam (nota da tabela do grupo C da RSSSF peru2025); jogo não disputado, sem data; mando presumido"
+2025-0302,2025,Primeira fase,C,,,,Sport Huancayo (reservas),Rauker FC,3,0,,,awd,,,,RSSSF,rsssf:peru2025:1657,,"W.O.: o Rauker FC, desclassificado, perdeu por 0-3 os jogos que faltavam (nota da tabela do grupo C da RSSSF peru2025); jogo não disputado, sem data; mando presumido"
+2025-0303,2025,Primeira fase,C,,,,ADT (reservas),Rauker FC,3,0,,,awd,,,,RSSSF,rsssf:peru2025:1657,,"W.O.: o Rauker FC, desclassificado, perdeu por 0-3 os jogos que faltavam (nota da tabela do grupo C da RSSSF peru2025); jogo não disputado, sem data; mando presumido"
+2025-0304,2025,Primeira fase,C,,,,UD Ascensión,Rauker FC,3,0,,,awd,,,,RSSSF,rsssf:peru2025:1657,,"W.O.: o Rauker FC, desclassificado, perdeu por 0-3 os jogos que faltavam (nota da tabela do grupo C da RSSSF peru2025); jogo não disputado, sem data; mando presumido"
+2025-0305,2025,Primeira fase,C,,,,Ecosem Pasco,Rauker FC,3,0,,,awd,,,,RSSSF,rsssf:peru2025:1657,,"W.O.: o Rauker FC, desclassificado, perdeu por 0-3 os jogos que faltavam (nota da tabela do grupo C da RSSSF peru2025); jogo não disputado, sem data; mando presumido"
+2025-0306,2025,Primeira fase,C,,,,Deportivo Municipal Pangoa,Rauker FC,3,0,,,awd,,,,RSSSF,rsssf:peru2025:1657,,"W.O.: o Rauker FC, desclassificado, perdeu por 0-3 os jogos que faltavam (nota da tabela do grupo C da RSSSF peru2025); jogo não disputado, sem data; mando presumido"
+2025-0307,2025,Quartas de final,,,2025-10-03,,Unión Santo Domingo,Universitario (reservas),1,0,,,,,,,RSSSF,rsssf:peru2025:2326,,
+2025-0308,2025,Quartas de final,,,2025-10-04,,Alianza Lima (reservas),CNI,0,1,,,,,,,RSSSF,rsssf:peru2025:2328,,
+2025-0309,2025,Quartas de final,,,2025-10-05,,José María Arguedas,Melgar (reservas),2,1,,,,,,,RSSSF,rsssf:peru2025:2330,,
+2025-0310,2025,Quartas de final,,,2025-10-05,,Nacional FBC (Mollendo),Sport Huancayo (reservas),3,0,,,,,,,RSSSF,rsssf:peru2025:2331,,
+2025-0311,2025,Quartas de final,,,2025-10-11,,Sport Huancayo (reservas),Nacional FBC (Mollendo),4,1,,,,,,,RSSSF,rsssf:peru2025:2335,,4-2p
+2025-0312,2025,Quartas de final,,,2025-10-12,,Melgar (reservas),José María Arguedas,0,0,,,,,,,RSSSF,rsssf:peru2025:2337,,
+2025-0313,2025,Quartas de final,,,2025-10-12,,CNI,Alianza Lima (reservas),1,1,,,,,,,RSSSF,rsssf:peru2025:2338,,
+2025-0314,2025,Quartas de final,,,2025-10-13,,Universitario (reservas),Unión Santo Domingo,2,0,,,,,,,RSSSF,rsssf:peru2025:2340,,
+2025-0315,2025,Liguillas,4,1,2025-08-15,,Melgar (reservas),Nacional FBC (Mollendo),2,0,,,,,,,RSSSF,rsssf:peru2025:2216,,
+2025-0316,2025,Liguillas,4,1,2025-08-16,,Deportivo Lute,Juventus FC (Huamachuco),2,0,,,,,,,RSSSF,rsssf:peru2025:2218,,
+2025-0317,2025,Liguillas,4,1,2025-08-16,,Valle Sagrado FC,José María Arguedas,0,0,,,,,,,RSSSF,rsssf:peru2025:2219,,
+2025-0318,2025,Liguillas,4,1,2025-08-17,,Unión Huaral,CNI,1,3,,,,,,,RSSSF,rsssf:peru2025:2221,,
+2025-0319,2025,Liguillas,4,1,2025-08-17,,Juventud Cautivo,Unión Santo Domingo,2,1,,,,,,,RSSSF,rsssf:peru2025:2222,,
+2025-0320,2025,Liguillas,4,1,2025-08-17,,Alianza Lima (reservas),Universitario (reservas),1,1,,,,,,,RSSSF,rsssf:peru2025:2223,,
+2025-0321,2025,Liguillas,4,1,2025-08-17,,Nuevo San Cristóbal,Deportivo Ucrania,2,2,,,,,,,RSSSF,rsssf:peru2025:2224,,
+2025-0322,2025,Liguillas,4,1,2025-08-18,,Sport Huancayo (reservas),Ucayali FC,1,0,,,,,,,RSSSF,rsssf:peru2025:2226,,
+2025-0323,2025,Liguillas,4,2,2025-08-23,,CNI,Juventud Cautivo,3,0,,,,,,,RSSSF,rsssf:peru2025:2230,,
+2025-0324,2025,Liguillas,4,2,2025-08-23,,Juventus FC (Huamachuco),Alianza Lima (reservas),2,0,,,,,,,RSSSF,rsssf:peru2025:2231,,
+2025-0325,2025,Liguillas,4,2,2025-08-24,,Unión Santo Domingo,Unión Huaral,1,3,,,,,,,RSSSF,rsssf:peru2025:2233,,
+2025-0326,2025,Liguillas,4,2,2025-08-24,,Universitario (reservas),Deportivo Lute,2,0,,,,,,,RSSSF,rsssf:peru2025:2234,,
+2025-0327,2025,Liguillas,4,2,2025-08-24,,Nacional FBC (Mollendo),Nuevo San Cristóbal,3,1,,,,,,,RSSSF,rsssf:peru2025:2235,,
+2025-0328,2025,Liguillas,4,2,2025-08-24,,Deportivo Ucrania,Melgar (reservas),0,3,,,,,,,RSSSF,rsssf:peru2025:2236,,
+2025-0329,2025,Liguillas,4,2,2025-08-24,,Ucayali FC,Valle Sagrado FC,2,0,,,,,,,RSSSF,rsssf:peru2025:2237,,
+2025-0330,2025,Liguillas,4,2,2025-08-24,,José María Arguedas,Sport Huancayo (reservas),2,3,,,,,,,RSSSF,rsssf:peru2025:2238,,
+2025-0331,2025,Liguillas,4,3,2025-08-30,,Unión Huaral,Juventud Cautivo,1,0,,,,,,,RSSSF,rsssf:peru2025:2242,,
+2025-0332,2025,Liguillas,4,3,2025-08-30,,Juventus FC (Huamachuco),Universitario (reservas),0,1,,,,,,,RSSSF,rsssf:peru2025:2243,,
+2025-0333,2025,Liguillas,4,3,2025-08-30,,Melgar (reservas),Nuevo San Cristóbal,3,2,,,,,,,RSSSF,rsssf:peru2025:2244,,
+2025-0334,2025,Liguillas,4,3,2025-08-30,,Sport Huancayo (reservas),Valle Sagrado FC,1,2,,,,,,,RSSSF,rsssf:peru2025:2245,,
+2025-0335,2025,Liguillas,4,3,2025-08-31,,CNI,Unión Santo Domingo,0,1,,,,,,,RSSSF,rsssf:peru2025:2247,,
+2025-0336,2025,Liguillas,4,3,2025-08-31,,Deportivo Lute,Alianza Lima (reservas),1,3,,,,,,,RSSSF,rsssf:peru2025:2248,,
+2025-0337,2025,Liguillas,4,3,2025-08-31,,Nacional FBC (Mollendo),Deportivo Ucrania,1,1,,,,,,,RSSSF,rsssf:peru2025:2249,,
+2025-0338,2025,Liguillas,4,3,2025-08-31,,Ucayali FC,José María Arguedas,0,1,,,,,,,RSSSF,rsssf:peru2025:2250,,
+2025-0339,2025,Liguillas,4,4,2025-08-05,,Sport Huancayo (reservas),José María Arguedas,2,0,,,,,,,RSSSF,rsssf:peru2025:2254,,
+2025-0340,2025,Liguillas,4,4,2025-08-06,,Nuevo San Cristóbal,Nacional FBC (Mollendo),2,6,,,,,,,RSSSF,rsssf:peru2025:2256,,
+2025-0341,2025,Liguillas,4,4,2025-08-07,,Juventud Cautivo,CNI,2,1,,,,,,,RSSSF,rsssf:peru2025:2258,,
+2025-0342,2025,Liguillas,4,4,2025-08-07,,Unión Huaral,Unión Santo Domingo,1,0,,,,,,,RSSSF,rsssf:peru2025:2259,,
+2025-0343,2025,Liguillas,4,4,2025-08-07,,Deportivo Lute,Universitario (reservas),0,2,,,,,,,RSSSF,rsssf:peru2025:2260,,
+2025-0344,2025,Liguillas,4,4,2025-08-07,,Valle Sagrado FC,Ucayali FC,2,1,,,,,,,RSSSF,rsssf:peru2025:2261,,
+2025-0345,2025,Liguillas,4,4,2025-08-08,,Alianza Lima (reservas),Juventus FC (Huamachuco),1,0,,,,,,,RSSSF,rsssf:peru2025:2263,,
+2025-0346,2025,Liguillas,4,4,2025-08-08,,Melgar (reservas),Deportivo Ucrania,2,0,,,,,,,RSSSF,rsssf:peru2025:2264,,
+2025-0347,2025,Liguillas,4,5,2025-09-13,,José María Arguedas,Ucayali FC,4,0,,,,,,,RSSSF,rsssf:peru2025:2268,,
+2025-0348,2025,Liguillas,4,5,2025-09-14,,Unión Santo Domingo,CNI,1,1,,,,,,,RSSSF,rsssf:peru2025:2270,,
+2025-0349,2025,Liguillas,4,5,2025-09-14,,Juventud Cautivo,Unión Huaral,2,0,,,,,,,RSSSF,rsssf:peru2025:2271,,
+2025-0350,2025,Liguillas,4,5,2025-09-14,,Universitario (reservas),Juventus FC (Huamachuco),2,1,,,,,,,RSSSF,rsssf:peru2025:2272,,
+2025-0351,2025,Liguillas,4,5,2025-09-14,,Alianza Lima (reservas),Deportivo Lute,1,1,,,,,,,RSSSF,rsssf:peru2025:2273,,
+2025-0352,2025,Liguillas,4,5,2025-09-14,,Deportivo Ucrania,Nacional FBC (Mollendo),1,1,,,,,,,RSSSF,rsssf:peru2025:2274,,
+2025-0353,2025,Liguillas,4,5,2025-09-14,,Nuevo San Cristóbal,Melgar (reservas),0,2,,,,,,,RSSSF,rsssf:peru2025:2275,,
+2025-0354,2025,Liguillas,4,5,2025-09-14,,Valle Sagrado FC,Sport Huancayo (reservas),1,2,,,,,,,RSSSF,rsssf:peru2025:2276,,
+2025-0355,2025,Liguillas,4,6,2025-09-20,,Unión Santo Domingo,Juventud Cautivo,3,1,,,,,,,RSSSF,rsssf:peru2025:2280,,
+2025-0356,2025,Liguillas,4,6,2025-09-20,,CNI,Unión Huaral,3,0,,,,,,,RSSSF,rsssf:peru2025:2281,,
+2025-0357,2025,Liguillas,4,6,2025-09-20,,Juventus FC (Huamachuco),Deportivo Lute,3,2,,,,,,,RSSSF,rsssf:peru2025:2282,,
+2025-0358,2025,Liguillas,4,6,2025-09-20,,Universitario (reservas),Alianza Lima (reservas),0,0,,,,,,,RSSSF,rsssf:peru2025:2283,,
+2025-0359,2025,Liguillas,4,6,2025-09-21,,Nacional FBC (Mollendo),Melgar (reservas),0,1,,,,,,,RSSSF,rsssf:peru2025:2285,,
+2025-0360,2025,Liguillas,4,6,2025-09-21,,Deportivo Ucrania,Nuevo San Cristóbal,0,2,,,,,,,RSSSF,rsssf:peru2025:2286,,
+2025-0361,2025,Liguillas,4,6,2025-09-21,,José María Arguedas,Valle Sagrado FC,0,0,,,,,,,RSSSF,rsssf:peru2025:2287,,
+2025-0362,2025,Liguillas,4,6,2025-09-21,,Ucayali FC,Sport Huancayo (reservas),2,1,,,,,,,RSSSF,rsssf:peru2025:2288,,
+2025-0363,2025,Semifinal,,,2025-10-19,,José María Arguedas,Sport Huancayo (reservas),0,1,,,,,,,RSSSF,rsssf:peru2025:2345,,
+2025-0364,2025,Semifinal,,,2025-10-19,,CNI,Universitario (reservas),1,0,,,,,,,RSSSF,rsssf:peru2025:2346,,
+2025-0365,2025,Semifinal,,,2025-10-25,,Sport Huancayo (reservas),José María Arguedas,2,1,,,,,,,RSSSF,rsssf:peru2025:2350,,
+2025-0366,2025,Semifinal,,,2025-10-27,,Universitario (reservas),CNI,0,0,,,,,,,RSSSF,rsssf:peru2025:2352,,
+2025-0367,2025,Final,,,2025-11-02,,CNI,Sport Huancayo (reservas),1,2,,,,,,,RSSSF,rsssf:peru2025:2357,,
+2025-0368,2025,Final,,,2025-11-08,,Sport Huancayo (reservas),CNI,1,1,,,,,,,RSSSF,rsssf:peru2025:2360,,
+2025-0369,2025,Desempate do acesso,,,2025-11-23,,CNI,ANBA Perú,2,1,,,,,,,RSSSF,rsssf:peru2025:2367,,
+2025-0370,2025,Desempate do acesso,,,2025-11-30,,ANBA Perú,CNI,2,1,,,,,,,RSSSF,rsssf:peru2025:2370,,2-4]p
 2026-0001,2026,Primeira fase,B,1,2026-05-30,,Centro Social Pariacoto,Unión Huaral,0,3,,,,,,,RSSSF,rsssf:peru2026:1832,,
 2026-0002,2026,Primeira fase,C,1,2026-05-30,,AD Tahuishco,Amigos Siempre Amigos,0,0,,,,,,,RSSSF,rsssf:peru2026:1833,,
 2026-0003,2026,Primeira fase,D,1,2026-05-30,,ANBA Perú,Valle Sagrado FC,2,1,,,,,,,RSSSF,rsssf:peru2026:1834,,
