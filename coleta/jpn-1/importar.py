@@ -9,6 +9,10 @@
   oficiais dos grupos e a classificação de 1 a 20 pelo playoff (especial()); edição não oficial (`oficial` = "não").
 - Campeão e vice conferidos com a lista da Wikipédia em inglês (campeoes_wiki.py); placares de 2006 em diante
   conferidos com a ESPN (liga jpn.1).
+- Pendências de fonte de 25/12/2026: gols de pênalti e autor do gol contra da J1 (2006 em diante, mais 2026) pelos
+  lances da ESPN, só nos jogos em que a lista de gols da ESPN fecha com a da J.League (espn_gols.py); JSL 1977-1979: o
+  vencedor dos pênaltis nos empates em que as vitórias e derrotas nos pênaltis da tabela final só deixam uma resposta
+  (penaltis_jsl(); vai na observação do jogo, sem o placar da disputa).
 
 Uso: python coleta/jpn-1/importar.py
 """
@@ -24,6 +28,7 @@ from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI))
+import espn_gols  # noqa: E402
 import ler_jleague  # noqa: E402
 import ler_jsl  # noqa: E402
 from campeoes_wiki import artilheiros, podio  # noqa: E402
@@ -35,6 +40,7 @@ RAIZ = AQUI.parent.parent
 PACOTE = RAIZ / "data" / "coleta" / "jpn-1" / "pacote"
 RELATORIO = RAIZ / "docs" / "coleta" / "jpn-1.md"
 FONTE_JL = "J.League Data Site"
+LANCES_ESPN: dict = {}   # ((mandante, visitante), data em Tóquio) -> lances da ESPN (ler_espn)
 
 # nomes como cada fonte escreve: clube -> fonte -> nome -> anos
 NOMES: dict[str, dict[str, dict[str, set]]] = defaultdict(lambda: defaultdict(lambda: defaultdict(set)))
@@ -138,13 +144,57 @@ def jsl(e: Edicao, proximos: set[str] | None) -> dict:
     art = [{"jogador": nome_jogador(re.sub(r"\s*\[.*$", "", j)), "clube": nome_clube(cl, "rsssf-artilheiros", ano), "gols": g,
             "fonte": f"RSSSF ({t.pagina})"} for j, cl, g in t.artilheiros if g == maximo]
     if pen:
+        n_emp, n_ded = penaltis_jsl(jogos, {c: (l.v_pen, l.d_pen) for l, c in tab})
         obs_ed.append("empates decididos nos pênaltis (4 pontos a vitória, 2 a vitória nos pênaltis, 1 a derrota nos "
-                      "pênaltis); a tabela de confrontos não diz quem ganhou cada disputa: os jogos ficam como empate")
+                      "pênaltis); a tabela de confrontos não diz quem ganhou cada disputa: os jogos ficam como empate"
+                      + (f"; em {n_ded} dos {n_emp} empates o vencedor sai das vitórias e derrotas nos pênaltis de cada clube "
+                         "na tabela final (só há um jeito de distribuí-las), e vai na observação do jogo, sem o placar da "
+                         "disputa" if n_ded else f"; as vitórias e derrotas nos pênaltis da tabela final não decidem nenhum "
+                         f"dos {n_emp} empates"))
     formato = f"pontos corridos, {n} clubes, turno e returno"
     return {"jogos": jogos, "fases": [("Liga", "liga", "pontos_corridos")], "clf": clf, "pub": pub, "art": art,
             "difs": difs, "n_tabelas": 1, "pv": pv, "num_clubes": n, "formato": formato, "obs": obs_ed,
             "campeao": tab[0][1], "vice": tab[1][1], "classificacao": f"RSSSF ({t.pagina})", "esperados": n * (n - 1),
             "rodada_ok": False}
+
+
+def penaltis_jsl(jogos: list[dict], pen: dict[str, tuple[int, int]]) -> tuple[int, int]:
+    """JSL 1977-1979 (pendência de fonte de 25/12/2026): a RSSSF não diz quem ganhou a disputa de pênaltis de cada empate,
+    mas a tabela final dá as vitórias e derrotas nos pênaltis de cada clube. Procura todas as formas de distribuir os
+    vencedores dos empates que dão esses números; o empate que tem o mesmo vencedor em todas ganha a observação. Só
+    quando os empates de cada clube são a soma das vitórias e derrotas nos pênaltis da tabela. Devolve (empates, decididos)."""
+    emp = [j for j in jogos if j["gm"] == j["gv"]]
+    n_emp = Counter()
+    for j in emp:
+        n_emp[j["mandante"]] += 1; n_emp[j["visitante"]] += 1
+    if any(n_emp[c] != v + d for c, (v, d) in pen.items()):
+        return len(emp), 0
+    vencedores: list[set] = [set() for _ in emp]
+    escolha: list[str] = []
+    conta = Counter()
+
+    def busca(i: int) -> None:
+        if i == len(emp):
+            if all(conta[c] == v for c, (v, _) in pen.items()):
+                for k, w in enumerate(escolha):
+                    vencedores[k].add(w)
+            return
+        for w in (emp[i]["mandante"], emp[i]["visitante"]):
+            if conta[w] < pen[w][0]:
+                conta[w] += 1; escolha.append(w)
+                busca(i + 1)
+                conta[w] -= 1; escolha.pop()
+
+    busca(0)
+    n = 0
+    for j, ws in zip(emp, vencedores):
+        if len(ws) == 1:
+            w = next(iter(ws))
+            j["obs"] = "; ".join(filter(None, [j["obs"], f"{w} venceu nos pênaltis (placar da disputa desconhecido; o vencedor "
+                                                         "sai das vitórias e derrotas nos pênaltis da tabela final, que só "
+                                                         "têm uma distribuição possível neste jogo)"]))
+            n += 1
+    return len(emp), n
 
 
 # clubes que não estavam na edição seguinte sem ter caído
@@ -347,19 +397,8 @@ def j1(e: Edicao, proximos: set[str] | None, espn: dict) -> dict:
     maximo = max(tot.values(), default=0)
     art = [{"jogador": p, "clube": por_jog[p].most_common(1)[0][0], "gols": n, "fonte": f"{FONTE_JL} (soma dos gols da liga)"}
            for p, n in tot.items() if n == maximo]
-    # ESPN (2006 em diante): conferência dos placares
-    espn_dif, espn_ok = [], 0
-    for j in jogos:
-        k = (j["mandante"], j["visitante"])
-        for d in (0, -1, 1):
-            dia = (date.fromisoformat(j["data"]) + timedelta(days=d)).isoformat()
-            if (k, dia) in espn:
-                gm_e, gv_e = espn[(k, dia)]
-                if (gm_e, gv_e) == (j["gm"], j["gv"]):
-                    espn_ok += 1
-                else:
-                    espn_dif.append(f"{j['data']} {k[0]} {j['gm']}-{j['gv']} {k[1]} (ESPN {gm_e}-{gv_e})")
-                break
+    # ESPN (2006 em diante): conferência dos placares; nos iguais, pênaltis e autores dos gols contra (espn_gols.py)
+    espn_ok, espn_dif, espn_conta = conferir_espn(jogos, espn)
     # ogol (1993-1996 e 2004 em diante; o ogol não tem os jogos de 1997 a 2003): conferência dos placares
     ogol_dif, ogol_ok = [], 0
     arq = RAIZ / "data" / "coleta" / "jpn-1" / "ogol" / f"{a}.json"
@@ -399,7 +438,8 @@ def j1(e: Edicao, proximos: set[str] | None, espn: dict) -> dict:
     return {"jogos": jogos, "fases": fases, "clf": clf, "pub": pub, "art": art, "difs": difs, "n_tabelas": len(torneios),
             "pv": None if a <= 1994 else 3, "num_clubes": n, "formato": formato, "obs": obs_ed, "campeao": campeao,
             "vice": vice, "classificacao": fonte_clf, "esperados": len(lista), "gols_dif": gols_dif,
-            "espn": (espn_ok, espn_dif), "ogol": (ogol_ok, ogol_dif), "rodada_ok": a not in TURNOS and a >= 2005}
+            "espn": (espn_ok, espn_dif), "ogol": (ogol_ok, ogol_dif), "rodada_ok": a not in TURNOS and a >= 2005,
+            "espn_gols": espn_conta}
 
 
 # ----------------------------------------------------------------------------------------------------- 2026 (especial)
@@ -407,7 +447,7 @@ PONTOS_2026 = {"90W": 3, "PKW": 2, "PKL": 1, "90L": 0}
 LUGAR = {1: "Final", 2: "Disputa do 3º lugar"}
 
 
-def especial(e: Edicao) -> dict:
+def especial(e: Edicao, espn: dict) -> dict:
     """2026: o torneio especial do 1º semestre (J1百年構想リーグ; edicoes.py): grupos EAST e WEST com pênaltis em todo empate
     e playoff de ida e volta entre os clubes da mesma posição, que dá a classificação de 1 a 20 (revisão JPN1-003)."""
     a = e.ano_inicio
@@ -511,6 +551,8 @@ def especial(e: Edicao) -> dict:
     maximo = max(tot_j.values(), default=0)
     art = [{"jogador": pl, "clube": por_jog[pl].most_common(1)[0][0], "gols": n, "fonte": f"{FONTE_JL} (soma dos gols)"}
            for pl, n in tot_j.items() if n == maximo]
+    # ESPN (liga jpn.1, que inclui o torneio especial): placares e, nos iguais, pênaltis e autores dos gols contra
+    espn_ok, espn_dif, espn_conta = conferir_espn(jogos, espn)
     fases = [("Fase regional", "grupos", "pontos_corridos", 2)] + \
             [(LUGAR.get(p, f"Disputa do {2 * p - 1}º lugar"), "mata_mata", "ida_volta") for p in range(1, 11)]
     obs_ed = ["torneio especial do 1º semestre de 2026, entre a J1 de 2025 e a de 2026/27 (a liga passou ao calendário "
@@ -521,7 +563,8 @@ def especial(e: Edicao) -> dict:
             "formato": "dois grupos regionais de 10 (turno e returno, empate decidido nos pênaltis: 3, 2 e 1 pontos) e "
                        "playoff de ida e volta entre os clubes da mesma posição, que dá a classificação de 1 a 20",
             "obs": obs_ed, "campeao": campeao, "vice": vice, "classificacao": "playoff", "esperados": len(jogos),
-            "gols_dif": gols_dif, "espn": (0, []), "ogol": (0, []), "rodada_ok": False, "oficial": "não"}
+            "gols_dif": gols_dif, "espn": (espn_ok, espn_dif), "ogol": (0, []), "rodada_ok": False, "oficial": "não",
+            "espn_gols": espn_conta}
 
 
 def pontos_j1(a: int, ganhou: bool, perdeu: bool, prorrogacao: bool, penaltis: bool) -> int:
@@ -542,14 +585,39 @@ def ler_espn() -> dict:
     saida = {}
     for arq in sorted((RAIZ / "data" / "coleta" / "jpn-1" / "espn").glob("jpn1_*.json")):
         for j in json.loads(arq.read_text(encoding="utf-8")):
-            if j["situacao"] != "STATUS_FULL_TIME" or j["gols_mandante"] in (None, ""):
+            if j["situacao"] not in ("STATUS_FULL_TIME", "STATUS_FINAL_PEN", "STATUS_FINAL_AET") or j["gols_mandante"] in (None, ""):
                 continue
             m, v = clube(j["mandante"]), clube(j["visitante"])
             if not (m and v):
                 continue
             dia = (datetime.fromisoformat(j["data_hora"].replace("Z", "+00:00")) + timedelta(hours=9)).date().isoformat()
             saida[((m, v), dia)] = (int(j["gols_mandante"]), int(j["gols_visitante"]))
+            lances = j["lances"]
+            if j["situacao"] == "STATUS_FINAL_PEN":   # a disputa de pênaltis vem depois, como "Penalty - Scored": fora
+                n_gols = int(j["gols_mandante"]) + int(j["gols_visitante"])
+                idx_gols = [i for i, l in enumerate(lances) if l["gol"]]
+                lances = [l for i, l in enumerate(lances) if not l["gol"] or i in idx_gols[:n_gols]]
+            LANCES_ESPN[((m, v), dia)] = lances
     return saida
+
+
+def conferir_espn(jogos: list[dict], espn: dict) -> tuple[int, list[str], Counter]:
+    """Placares contra a ESPN e, nos iguais, os pênaltis e os autores dos gols contra (espn_gols.marcar)."""
+    dif, ok, conta = [], 0, Counter()
+    for j in jogos:
+        k = (j["mandante"], j["visitante"])
+        for d in (0, -1, 1):
+            dia = (date.fromisoformat(j["data"]) + timedelta(days=d)).isoformat()
+            if (k, dia) in espn:
+                gm_e, gv_e = espn[(k, dia)]
+                if (gm_e, gv_e) == (j["gm"], j["gv"]):
+                    ok += 1
+                    if not j.get("especial"):
+                        espn_gols.marcar(j, LANCES_ESPN.get((k, dia), []), conta)
+                else:
+                    dif.append(f"{j['data']} {k[0]} {j['gm']}-{j['gv']} {k[1]} (ESPN {gm_e}-{gv_e})")
+                break
+    return ok, dif, conta
 
 
 # ----------------------------------------------------------------------------------------------------- classificação por rodada
@@ -603,7 +671,7 @@ def main() -> None:
             prox = None
             if passo == 2 and i + 1 < len(EDICOES) and e.temporada != "1991/92":
                 prox = participantes[EDICOES[i + 1].temporada]
-            r = jsl(e, prox) if e.era == "jsl" else especial(e) if e.era == "especial" else j1(e, prox, espn)
+            r = jsl(e, prox) if e.era == "jsl" else especial(e, espn) if e.era == "especial" else j1(e, prox, espn)
             participantes[e.temporada] = {c["clube"] for c in r["clf"]}
             res[e.temporada] = r
     ed_l, fa_l, pa_l, go_l, ca_l, cf_l, cr_l, pu_l, ar_l, co_l, rel = [], [], [], [], [], [], [], [], [], [], []
@@ -654,7 +722,8 @@ def main() -> None:
             gols_ed += j["gm"] + j["gv"]
             for g in j.get("gols", []):
                 go_l.append({"partida_id": pid, "clube": g["clube"], "jogador": g["jogador"], "minuto": g["minuto"],
-                             "acrescimo": g["acrescimo"], "tipo": g["tipo"], "fonte": FONTE_JL})
+                             "acrescimo": g["acrescimo"], "tipo": g["tipo"],
+                             "fonte": FONTE_JL + (f"; ESPN ({g['espn']})" if g.get("espn") else "")})
                 autores += 1
             for c in j.get("cartoes", []):
                 ca_l.append({"partida_id": pid, "clube": c["clube"], "jogador": c["jogador"], "minuto": c["minuto"],

@@ -23,8 +23,9 @@ tabela de confrontos com todos os jogos, rodadas com data em 1988/89 e artilheir
 (data.j-league.or.jp, o site oficial de dados da J.League, em inglês: lista de jogos de cada ano em
 `data/coleta/jpn-1/jleague/lista_<ano>.json`, página de cada jogo, com autores dos gols e minuto, cartões, árbitro, estádio e
 público, no cache `data/cache/jleague-asia/`, e as tabelas oficiais de cada turno e anual em `tabelas_<ano>.json`);
-Wikipédia em inglês (lista de campeões: campeão, vice e 3º, segunda fonte); ESPN (liga `jpn.1`, 2006 em diante,
-`data/coleta/jpn-1/espn/`: conferência dos placares); ogol (calendário da J1, 1993-2025, para os escudos:
+Wikipédia em inglês (lista de campeões: campeão, vice e 3º, segunda fonte); ESPN (liga `jpn.1`, 2006 a 2026,
+`data/coleta/jpn-1/espn/`: conferência dos placares e, desde 25/12/2026, os gols de pênalti e o autor do gol contra, que a
+J.League não dá; `coleta/jpn-1/espn_gols.py`); ogol (calendário da J1, 1993-2025, para os escudos:
 `data/cache/ogol-jpn-1/`).
 
 **Clubes:** {n_cl}. Nome pelo qual o clube é conhecido hoje (o do ogol, quase sempre). Os clubes de empresa da JSL que viraram
@@ -45,8 +46,13 @@ nos pênaltis) e 3 (1988/89 em diante); J1 sem pontos em 1993-1994 (ordem por vi
 tabela anual oficial (1999-2004, 2015, 2016) ou a soma das tabelas dos turnos (1993-1998), com o campeão e o vice da final em
 1º e 2º. Rebaixado: o clube que não está na edição seguinte (fora os que fecharam: Eidai Industries em 1976, Yokohama
 Flügels em 1998) e, na J1, o marcado "J2" na tabela oficial. Em 1991/92 ninguém caiu: a JSL acabou e os clubes foram para a
-J.League ou para a nova JFL. Gol contra: a J.League escreve "Own-Goal" sem o nome do jogador (`jogador` vazio, `tipo`
-`contra`). A J.League não marca os gols de pênalti (ficam como `normal`). Artilheiro: o da lista de campeões da Wikipédia em inglês (a contagem oficial),
+J.League ou para a nova JFL. Gol contra: a J.League escreve "Own-Goal" sem o nome do jogador (`tipo` `contra`). A J.League
+não marca os gols de pênalti (nem a página em japonês, nem o jleague.jp). Os dois vêm dos lances da ESPN, só nos jogos em que
+a lista de gols da ESPN fecha com a da J.League (o mesmo placar e os mesmos gols, lado a lado, pelo minuto): o gol vira
+`penalti` ou ganha o nome de quem fez o gol contra, com `fonte` "J.League Data Site; ESPN (...)". Se as duas discordam
+(gol contra numa, gol normal na outra), fica a J.League. A ESPN tem lances de 2006 em diante, mas só marca o pênalti de
+2016 em diante: de 1993 a 2015 os pênaltis seguem quase todos como `normal`, e de 1993 a 2005 o gol contra fica sem o nome
+(`jogador` vazio). Artilheiro: o da lista de campeões da Wikipédia em inglês (a contagem oficial),
 conferido com a RSSSF (JSL) e com a soma dos gols da J.League (J1).
 
 **Conferência:** JSL: soma dos jogos da tabela de confrontos contra a tabela final da RSSSF (pontos pela regra de cada ano);
@@ -61,15 +67,25 @@ tabela oficial. Um jogo decidido fora de campo (2021, Urawa Reds x Shonan Bellma
 **Edições sem jogos:** nenhuma.
 
 **Edições com jogos incompletos:** nenhuma. Na JSL os jogos vêm da tabela de confrontos: sem data, rodada nem autores dos gols
-(menos 1988/89, que tem rodada e data); de 1977 a 1979 os empates eram decididos nos pênaltis e a página não diz quem
-ganhou cada disputa (os jogos ficam como empate; as vitórias e derrotas nos pênaltis de cada clube estão na classificação).
+(menos 1988/89, que tem rodada e data); nenhuma fonte pública tem os jogos um a um (a Wikipédia em japonês e em inglês só
+traz a tabela final, os artilheiros e as assistências, do livro oficial da JSL; o J.League Data Site começa em 1993). De
+1977 a 1979 os empates eram decididos nos pênaltis e a página não diz quem ganhou cada disputa: os jogos ficam como empate
+(as vitórias e derrotas nos pênaltis de cada clube estão na classificação). Nos empates em que essas vitórias e derrotas só
+têm uma distribuição possível ({n_pen_jsl} jogos: todos os de 1978 e alguns de 1977 e 1979), o vencedor vai na observação do
+jogo, sem o placar da disputa.
 
-**Resumo:** {n_j} jogos, {n_g} gols com autor, {n_c} cartões.
+**Resumo:** {n_j} jogos, {n_g} gols com autor, {n_c} cartões. Pela ESPN: {n_pen} gols de pênalti e {n_og} autores de gol
+contra ({n_og_sem} gols contra seguem sem o nome).
 """
 
 
 def escrever_relatorio(arq: Path, rel, cl_l, pa_l, go_l, ca_l) -> None:
-    out = [CABECALHO.format(n_ed=len(rel), n_cl=len(cl_l), n_j=len(pa_l), n_g=len(go_l), n_c=len(ca_l)).strip(), "",
+    n_pen = sum(1 for g in go_l if g["tipo"] == "penalti")
+    n_og = sum(1 for g in go_l if g["tipo"] == "contra" and g["jogador"])
+    n_og_sem = sum(1 for g in go_l if g["tipo"] == "contra" and not g["jogador"])
+    n_pen_jsl = sum(1 for p in pa_l if "venceu nos pênaltis (placar da disputa desconhecido" in (p["observacao"] or ""))
+    out = [CABECALHO.format(n_ed=len(rel), n_cl=len(cl_l), n_j=len(pa_l), n_g=len(go_l), n_c=len(ca_l), n_pen=n_pen, n_og=n_og,
+                            n_og_sem=n_og_sem, n_pen_jsl=n_pen_jsl).strip(), "",
            "| Temporada | Clubes | Jogos (esperados) | Gols | c/ autor | Tabelas ok / div. | Campeão | Classificação |",
            "|---|---|---|---|---|---|---|---|"]
     for e, r, gols, autores, _ in rel:
@@ -89,6 +105,17 @@ def escrever_relatorio(arq: Path, rel, cl_l, pa_l, go_l, ca_l) -> None:
             ok, dif = r["espn"]
             if ok or dif:
                 linhas.append(f"- ESPN: {ok} placares iguais" + (f"; diferentes: {'; '.join(dif)}" if dif else "") + ".")
+        if r.get("espn_gols"):
+            c = r["espn_gols"]
+            linhas.append(f"- ESPN, lances: {c['jogos_fecham']} jogos com a lista de gols igual à da J.League "
+                          f"({c['jogos_sem_fechar']} sem fechar e {c['jogos_sem_lances']} sem lances na ESPN, que ficam "
+                          f"como estão); {c['penaltis']} gols de pênalti e "
+                          f"{c['contra_com_nome']} autores de gol contra tirados de lá"
+                          + (f"; {c['discorda']} gols em que a ESPN e a J.League discordam do gol contra (fica a J.League)"
+                             if c["discorda"] else "")
+                          + (f"; {c['nome_diferente']} pênaltis da ESPN de outro jogador (não marcados)"
+                             if c["nome_diferente"] else "")
+                          + ".")
         if r.get("ogol"):
             ok, dif = r["ogol"]
             if ok or dif:

@@ -1,4 +1,5 @@
-"""Baixa o placar diário da ESPN (liga jpn.1) de 2003 a 2025 para data/coleta/jpn-1/espn/jpn1_<ano>.json.
+"""Baixa o placar diário da ESPN (liga jpn.1) de 2003 a 2026 para data/coleta/jpn-1/espn/jpn1_<ano>.json (2026 desde
+25/12/2026: o torneio especial do 1º semestre; os lances dão o pênalti e o autor do gol contra, espn_gols.py).
 
 A API responde um dia por pedido; cada dia fica guardado em data/cache/espn-asia/jpn.1/<AAAAMMDD>.json
 (rodar de novo não baixa outra vez). De cada jogo: data e hora (UTC), times, placar, estádio, cidade, público e os
@@ -25,7 +26,7 @@ PASTA = RAIZ / "data" / "coleta" / "jpn-1" / "espn"
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     PASTA.mkdir(parents=True, exist_ok=True)
-    for ano in [int(a) for a in sys.argv[1:]] or range(2003, 2026):
+    for ano in [int(a) for a in sys.argv[1:]] or range(2003, 2027):
         jogos, vistos, dia = [], set(), date(ano, 1, 1)
         while dia <= date(ano, 12, 31):
             bruto = pegar(URL.format(liga="jpn.1", dia=dia.strftime("%Y%m%d")), CACHE / f"{dia:%Y%m%d}.json", espera=0.25)

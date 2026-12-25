@@ -853,13 +853,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1977-0044,1977,Liga,,,,,Cerezo Osaka,Kawasaki Frontale,4,3,,,,,,,RSSSF,jap77,,
 1977-0045,1977,Liga,,,,,Cerezo Osaka,Nagoya Grampus,4,0,,,,,,,RSSSF,jap77,,
 1977-0046,1977,Liga,,,,,JEF United Chiba,Shonan Bellmare,1,5,,,,,,,RSSSF,jap77,,
-1977-0047,1977,Liga,,,,,JEF United Chiba,Urawa Reds,1,1,,,,,,,RSSSF,jap77,,
+1977-0047,1977,Liga,,,,,JEF United Chiba,Urawa Reds,1,1,,,,,,,RSSSF,jap77,,"JEF United Chiba venceu nos pênaltis (placar da disputa desconhecido; o vencedor sai das vitórias e derrotas nos pênaltis da tabela final, que só têm uma distribuição possível neste jogo)"
 1977-0048,1977,Liga,,,,,JEF United Chiba,Kashiwa Reysol,1,2,,,,,,,RSSSF,jap77,,
 1977-0049,1977,Liga,,,,,JEF United Chiba,Sanfrecce Hiroshima,1,3,,,,,,,RSSSF,jap77,,
 1977-0050,1977,Liga,,,,,JEF United Chiba,Cerezo Osaka,2,1,,,,,,,RSSSF,jap77,,
 1977-0051,1977,Liga,,,,,JEF United Chiba,Nippon Steel Yawata,5,1,,,,,,,RSSSF,jap77,,
 1977-0052,1977,Liga,,,,,JEF United Chiba,NKK,3,1,,,,,,,RSSSF,jap77,,
-1977-0053,1977,Liga,,,,,JEF United Chiba,Kawasaki Frontale,0,0,,,,,,,RSSSF,jap77,,
+1977-0053,1977,Liga,,,,,JEF United Chiba,Kawasaki Frontale,0,0,,,,,,,RSSSF,jap77,,"JEF United Chiba venceu nos pênaltis (placar da disputa desconhecido; o vencedor sai das vitórias e derrotas nos pênaltis da tabela final, que só têm uma distribuição possível neste jogo)"
 1977-0054,1977,Liga,,,,,JEF United Chiba,Nagoya Grampus,6,0,,,,,,,RSSSF,jap77,,
 1977-0055,1977,Liga,,,,,Nippon Steel Yawata,Shonan Bellmare,1,5,,,,,,,RSSSF,jap77,,
 1977-0056,1977,Liga,,,,,Nippon Steel Yawata,Urawa Reds,0,1,,,,,,,RSSSF,jap77,,
@@ -915,22 +915,22 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1978-0016,1978,Liga,,,,,Cerezo Osaka,Nippon Steel Yawata,1,0,,,,,,,RSSSF,jap78,,
 1978-0017,1978,Liga,,,,,Cerezo Osaka,Kawasaki Frontale,3,1,,,,,,,RSSSF,jap78,,
 1978-0018,1978,Liga,,,,,Cerezo Osaka,JEF United Chiba,2,1,,,,,,,RSSSF,jap78,,
-1978-0019,1978,Liga,,,,,Shonan Bellmare,Urawa Reds,0,0,,,,,,,RSSSF,jap78,,
-1978-0020,1978,Liga,,,,,Shonan Bellmare,Cerezo Osaka,1,1,,,,,,,RSSSF,jap78,,
+1978-0019,1978,Liga,,,,,Shonan Bellmare,Urawa Reds,0,0,,,,,,,RSSSF,jap78,,"Urawa Reds venceu nos pênaltis (placar da disputa desconhecido; o vencedor sai das vitórias e derrotas nos pênaltis da tabela final, que só têm uma distribuição possível neste jogo)"
+1978-0020,1978,Liga,,,,,Shonan Bellmare,Cerezo Osaka,1,1,,,,,,,RSSSF,jap78,,"Cerezo Osaka venceu nos pênaltis (placar da disputa desconhecido; o vencedor sai das vitórias e derrotas nos pênaltis da tabela final, que só têm uma distribuição possível neste jogo)"
 1978-0021,1978,Liga,,,,,Shonan Bellmare,Tokyo Verdy,2,1,,,,,,,RSSSF,jap78,,
 1978-0022,1978,Liga,,,,,Shonan Bellmare,Kashiwa Reysol,2,0,,,,,,,RSSSF,jap78,,
-1978-0023,1978,Liga,,,,,Shonan Bellmare,Sanfrecce Hiroshima,1,1,,,,,,,RSSSF,jap78,,
+1978-0023,1978,Liga,,,,,Shonan Bellmare,Sanfrecce Hiroshima,1,1,,,,,,,RSSSF,jap78,,"Sanfrecce Hiroshima venceu nos pênaltis (placar da disputa desconhecido; o vencedor sai das vitórias e derrotas nos pênaltis da tabela final, que só têm uma distribuição possível neste jogo)"
 1978-0024,1978,Liga,,,,,Shonan Bellmare,NKK,1,0,,,,,,,RSSSF,jap78,,
 1978-0025,1978,Liga,,,,,Shonan Bellmare,Nippon Steel Yawata,1,0,,,,,,,RSSSF,jap78,,
-1978-0026,1978,Liga,,,,,Shonan Bellmare,Kawasaki Frontale,3,3,,,,,,,RSSSF,jap78,,
+1978-0026,1978,Liga,,,,,Shonan Bellmare,Kawasaki Frontale,3,3,,,,,,,RSSSF,jap78,,"Shonan Bellmare venceu nos pênaltis (placar da disputa desconhecido; o vencedor sai das vitórias e derrotas nos pênaltis da tabela final, que só têm uma distribuição possível neste jogo)"
 1978-0027,1978,Liga,,,,,Shonan Bellmare,JEF United Chiba,5,0,,,,,,,RSSSF,jap78,,
 1978-0028,1978,Liga,,,,,Tokyo Verdy,Urawa Reds,0,1,,,,,,,RSSSF,jap78,,
 1978-0029,1978,Liga,,,,,Tokyo Verdy,Cerezo Osaka,3,1,,,,,,,RSSSF,jap78,,
 1978-0030,1978,Liga,,,,,Tokyo Verdy,Shonan Bellmare,3,2,,,,,,,RSSSF,jap78,,
 1978-0031,1978,Liga,,,,,Tokyo Verdy,Kashiwa Reysol,2,1,,,,,,,RSSSF,jap78,,
-1978-0032,1978,Liga,,,,,Tokyo Verdy,Sanfrecce Hiroshima,3,3,,,,,,,RSSSF,jap78,,
+1978-0032,1978,Liga,,,,,Tokyo Verdy,Sanfrecce Hiroshima,3,3,,,,,,,RSSSF,jap78,,"Sanfrecce Hiroshima venceu nos pênaltis (placar da disputa desconhecido; o vencedor sai das vitórias e derrotas nos pênaltis da tabela final, que só têm uma distribuição possível neste jogo)"
 1978-0033,1978,Liga,,,,,Tokyo Verdy,NKK,1,2,,,,,,,RSSSF,jap78,,
-1978-0034,1978,Liga,,,,,Tokyo Verdy,Nippon Steel Yawata,0,0,,,,,,,RSSSF,jap78,,
+1978-0034,1978,Liga,,,,,Tokyo Verdy,Nippon Steel Yawata,0,0,,,,,,,RSSSF,jap78,,"Tokyo Verdy venceu nos pênaltis (placar da disputa desconhecido; o vencedor sai das vitórias e derrotas nos pênaltis da tabela final, que só têm uma distribuição possível neste jogo)"
 1978-0035,1978,Liga,,,,,Tokyo Verdy,Kawasaki Frontale,4,1,,,,,,,RSSSF,jap78,,
 1978-0036,1978,Liga,,,,,Tokyo Verdy,JEF United Chiba,2,1,,,,,,,RSSSF,jap78,,
 1978-0037,1978,Liga,,,,,Kashiwa Reysol,Urawa Reds,0,4,,,,,,,RSSSF,jap78,,
@@ -947,7 +947,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1978-0048,1978,Liga,,,,,Sanfrecce Hiroshima,Shonan Bellmare,1,0,,,,,,,RSSSF,jap78,,
 1978-0049,1978,Liga,,,,,Sanfrecce Hiroshima,Tokyo Verdy,3,1,,,,,,,RSSSF,jap78,,
 1978-0050,1978,Liga,,,,,Sanfrecce Hiroshima,Kashiwa Reysol,0,2,,,,,,,RSSSF,jap78,,
-1978-0051,1978,Liga,,,,,Sanfrecce Hiroshima,NKK,1,1,,,,,,,RSSSF,jap78,,
+1978-0051,1978,Liga,,,,,Sanfrecce Hiroshima,NKK,1,1,,,,,,,RSSSF,jap78,,"Sanfrecce Hiroshima venceu nos pênaltis (placar da disputa desconhecido; o vencedor sai das vitórias e derrotas nos pênaltis da tabela final, que só têm uma distribuição possível neste jogo)"
 1978-0052,1978,Liga,,,,,Sanfrecce Hiroshima,Nippon Steel Yawata,0,5,,,,,,,RSSSF,jap78,,
 1978-0053,1978,Liga,,,,,Sanfrecce Hiroshima,Kawasaki Frontale,2,0,,,,,,,RSSSF,jap78,,
 1978-0054,1978,Liga,,,,,Sanfrecce Hiroshima,JEF United Chiba,2,0,,,,,,,RSSSF,jap78,,
@@ -961,37 +961,37 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1978-0062,1978,Liga,,,,,NKK,Kawasaki Frontale,2,0,,,,,,,RSSSF,jap78,,
 1978-0063,1978,Liga,,,,,NKK,JEF United Chiba,1,0,,,,,,,RSSSF,jap78,,
 1978-0064,1978,Liga,,,,,Nippon Steel Yawata,Urawa Reds,1,0,,,,,,,RSSSF,jap78,,
-1978-0065,1978,Liga,,,,,Nippon Steel Yawata,Cerezo Osaka,1,1,,,,,,,RSSSF,jap78,,
-1978-0066,1978,Liga,,,,,Nippon Steel Yawata,Shonan Bellmare,0,0,,,,,,,RSSSF,jap78,,
+1978-0065,1978,Liga,,,,,Nippon Steel Yawata,Cerezo Osaka,1,1,,,,,,,RSSSF,jap78,,"Nippon Steel Yawata venceu nos pênaltis (placar da disputa desconhecido; o vencedor sai das vitórias e derrotas nos pênaltis da tabela final, que só têm uma distribuição possível neste jogo)"
+1978-0066,1978,Liga,,,,,Nippon Steel Yawata,Shonan Bellmare,0,0,,,,,,,RSSSF,jap78,,"Nippon Steel Yawata venceu nos pênaltis (placar da disputa desconhecido; o vencedor sai das vitórias e derrotas nos pênaltis da tabela final, que só têm uma distribuição possível neste jogo)"
 1978-0067,1978,Liga,,,,,Nippon Steel Yawata,Tokyo Verdy,1,2,,,,,,,RSSSF,jap78,,
-1978-0068,1978,Liga,,,,,Nippon Steel Yawata,Kashiwa Reysol,0,0,,,,,,,RSSSF,jap78,,
+1978-0068,1978,Liga,,,,,Nippon Steel Yawata,Kashiwa Reysol,0,0,,,,,,,RSSSF,jap78,,"Kashiwa Reysol venceu nos pênaltis (placar da disputa desconhecido; o vencedor sai das vitórias e derrotas nos pênaltis da tabela final, que só têm uma distribuição possível neste jogo)"
 1978-0069,1978,Liga,,,,,Nippon Steel Yawata,Sanfrecce Hiroshima,1,2,,,,,,,RSSSF,jap78,,
 1978-0070,1978,Liga,,,,,Nippon Steel Yawata,NKK,1,3,,,,,,,RSSSF,jap78,,
 1978-0071,1978,Liga,,,,,Nippon Steel Yawata,Kawasaki Frontale,0,1,,,,,,,RSSSF,jap78,,
 1978-0072,1978,Liga,,,,,Nippon Steel Yawata,JEF United Chiba,1,0,,,,,,,RSSSF,jap78,,
 1978-0073,1978,Liga,,,,,Kawasaki Frontale,Urawa Reds,0,2,,,,,,,RSSSF,jap78,,
 1978-0074,1978,Liga,,,,,Kawasaki Frontale,Cerezo Osaka,2,3,,,,,,,RSSSF,jap78,,
-1978-0075,1978,Liga,,,,,Kawasaki Frontale,Shonan Bellmare,2,2,,,,,,,RSSSF,jap78,,
+1978-0075,1978,Liga,,,,,Kawasaki Frontale,Shonan Bellmare,2,2,,,,,,,RSSSF,jap78,,"Shonan Bellmare venceu nos pênaltis (placar da disputa desconhecido; o vencedor sai das vitórias e derrotas nos pênaltis da tabela final, que só têm uma distribuição possível neste jogo)"
 1978-0076,1978,Liga,,,,,Kawasaki Frontale,Tokyo Verdy,2,3,,,,,,,RSSSF,jap78,,
 1978-0077,1978,Liga,,,,,Kawasaki Frontale,Kashiwa Reysol,1,0,,,,,,,RSSSF,jap78,,
 1978-0078,1978,Liga,,,,,Kawasaki Frontale,Sanfrecce Hiroshima,0,1,,,,,,,RSSSF,jap78,,
-1978-0079,1978,Liga,,,,,Kawasaki Frontale,NKK,0,0,,,,,,,RSSSF,jap78,,
+1978-0079,1978,Liga,,,,,Kawasaki Frontale,NKK,0,0,,,,,,,RSSSF,jap78,,"Kawasaki Frontale venceu nos pênaltis (placar da disputa desconhecido; o vencedor sai das vitórias e derrotas nos pênaltis da tabela final, que só têm uma distribuição possível neste jogo)"
 1978-0080,1978,Liga,,,,,Kawasaki Frontale,Nippon Steel Yawata,1,0,,,,,,,RSSSF,jap78,,
 1978-0081,1978,Liga,,,,,Kawasaki Frontale,JEF United Chiba,0,1,,,,,,,RSSSF,jap78,,
 1978-0082,1978,Liga,,,,,JEF United Chiba,Urawa Reds,2,0,,,,,,,RSSSF,jap78,,
 1978-0083,1978,Liga,,,,,JEF United Chiba,Cerezo Osaka,1,3,,,,,,,RSSSF,jap78,,
-1978-0084,1978,Liga,,,,,JEF United Chiba,Shonan Bellmare,1,1,,,,,,,RSSSF,jap78,,
+1978-0084,1978,Liga,,,,,JEF United Chiba,Shonan Bellmare,1,1,,,,,,,RSSSF,jap78,,"Shonan Bellmare venceu nos pênaltis (placar da disputa desconhecido; o vencedor sai das vitórias e derrotas nos pênaltis da tabela final, que só têm uma distribuição possível neste jogo)"
 1978-0085,1978,Liga,,,,,JEF United Chiba,Tokyo Verdy,0,5,,,,,,,RSSSF,jap78,,
 1978-0086,1978,Liga,,,,,JEF United Chiba,Kashiwa Reysol,1,2,,,,,,,RSSSF,jap78,,
 1978-0087,1978,Liga,,,,,JEF United Chiba,Sanfrecce Hiroshima,0,2,,,,,,,RSSSF,jap78,,
 1978-0088,1978,Liga,,,,,JEF United Chiba,NKK,1,0,,,,,,,RSSSF,jap78,,
 1978-0089,1978,Liga,,,,,JEF United Chiba,Nippon Steel Yawata,0,2,,,,,,,RSSSF,jap78,,
-1978-0090,1978,Liga,,,,,JEF United Chiba,Kawasaki Frontale,0,0,,,,,,,RSSSF,jap78,,
-1979-0001,1979,Liga,,,,,Shonan Bellmare,Tokyo Verdy,1,1,,,,,,,RSSSF,jap79,,
+1978-0090,1978,Liga,,,,,JEF United Chiba,Kawasaki Frontale,0,0,,,,,,,RSSSF,jap78,,"JEF United Chiba venceu nos pênaltis (placar da disputa desconhecido; o vencedor sai das vitórias e derrotas nos pênaltis da tabela final, que só têm uma distribuição possível neste jogo)"
+1979-0001,1979,Liga,,,,,Shonan Bellmare,Tokyo Verdy,1,1,,,,,,,RSSSF,jap79,,"Shonan Bellmare venceu nos pênaltis (placar da disputa desconhecido; o vencedor sai das vitórias e derrotas nos pênaltis da tabela final, que só têm uma distribuição possível neste jogo)"
 1979-0002,1979,Liga,,,,,Shonan Bellmare,Kashiwa Reysol,0,1,,,,,,,RSSSF,jap79,,
 1979-0003,1979,Liga,,,,,Shonan Bellmare,Cerezo Osaka,1,0,,,,,,,RSSSF,jap79,,
 1979-0004,1979,Liga,,,,,Shonan Bellmare,JEF United Chiba,4,2,,,,,,,RSSSF,jap79,,
-1979-0005,1979,Liga,,,,,Shonan Bellmare,Sanfrecce Hiroshima,1,1,,,,,,,RSSSF,jap79,,
+1979-0005,1979,Liga,,,,,Shonan Bellmare,Sanfrecce Hiroshima,1,1,,,,,,,RSSSF,jap79,,"Sanfrecce Hiroshima venceu nos pênaltis (placar da disputa desconhecido; o vencedor sai das vitórias e derrotas nos pênaltis da tabela final, que só têm uma distribuição possível neste jogo)"
 1979-0006,1979,Liga,,,,,Shonan Bellmare,Urawa Reds,4,0,,,,,,,RSSSF,jap79,,
 1979-0007,1979,Liga,,,,,Shonan Bellmare,Nippon Steel Yawata,3,1,,,,,,,RSSSF,jap79,,
 1979-0008,1979,Liga,,,,,Shonan Bellmare,NKK,3,0,,,,,,,RSSSF,jap79,,
@@ -1005,7 +1005,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1979-0016,1979,Liga,,,,,Tokyo Verdy,Nippon Steel Yawata,1,0,,,,,,,RSSSF,jap79,,
 1979-0017,1979,Liga,,,,,Tokyo Verdy,NKK,7,3,,,,,,,RSSSF,jap79,,
 1979-0018,1979,Liga,,,,,Tokyo Verdy,Yokohama F. Marinos,2,0,,,,,,,RSSSF,jap79,,
-1979-0019,1979,Liga,,,,,Kashiwa Reysol,Shonan Bellmare,1,1,,,,,,,RSSSF,jap79,,
+1979-0019,1979,Liga,,,,,Kashiwa Reysol,Shonan Bellmare,1,1,,,,,,,RSSSF,jap79,,"Kashiwa Reysol venceu nos pênaltis (placar da disputa desconhecido; o vencedor sai das vitórias e derrotas nos pênaltis da tabela final, que só têm uma distribuição possível neste jogo)"
 1979-0020,1979,Liga,,,,,Kashiwa Reysol,Tokyo Verdy,2,5,,,,,,,RSSSF,jap79,,
 1979-0021,1979,Liga,,,,,Kashiwa Reysol,Cerezo Osaka,0,1,,,,,,,RSSSF,jap79,,
 1979-0022,1979,Liga,,,,,Kashiwa Reysol,JEF United Chiba,3,2,,,,,,,RSSSF,jap79,,
@@ -1014,7 +1014,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1979-0025,1979,Liga,,,,,Kashiwa Reysol,Nippon Steel Yawata,1,1,,,,,,,RSSSF,jap79,,
 1979-0026,1979,Liga,,,,,Kashiwa Reysol,NKK,2,1,,,,,,,RSSSF,jap79,,
 1979-0027,1979,Liga,,,,,Kashiwa Reysol,Yokohama F. Marinos,2,2,,,,,,,RSSSF,jap79,,
-1979-0028,1979,Liga,,,,,Cerezo Osaka,Shonan Bellmare,1,1,,,,,,,RSSSF,jap79,,
+1979-0028,1979,Liga,,,,,Cerezo Osaka,Shonan Bellmare,1,1,,,,,,,RSSSF,jap79,,"Cerezo Osaka venceu nos pênaltis (placar da disputa desconhecido; o vencedor sai das vitórias e derrotas nos pênaltis da tabela final, que só têm uma distribuição possível neste jogo)"
 1979-0029,1979,Liga,,,,,Cerezo Osaka,Tokyo Verdy,2,5,,,,,,,RSSSF,jap79,,
 1979-0030,1979,Liga,,,,,Cerezo Osaka,Kashiwa Reysol,0,1,,,,,,,RSSSF,jap79,,
 1979-0031,1979,Liga,,,,,Cerezo Osaka,JEF United Chiba,1,2,,,,,,,RSSSF,jap79,,
@@ -1024,16 +1024,16 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1979-0035,1979,Liga,,,,,Cerezo Osaka,NKK,3,2,,,,,,,RSSSF,jap79,,
 1979-0036,1979,Liga,,,,,Cerezo Osaka,Yokohama F. Marinos,2,0,,,,,,,RSSSF,jap79,,
 1979-0037,1979,Liga,,,,,JEF United Chiba,Shonan Bellmare,3,1,,,,,,,RSSSF,jap79,,
-1979-0038,1979,Liga,,,,,JEF United Chiba,Tokyo Verdy,1,1,,,,,,,RSSSF,jap79,,
+1979-0038,1979,Liga,,,,,JEF United Chiba,Tokyo Verdy,1,1,,,,,,,RSSSF,jap79,,"JEF United Chiba venceu nos pênaltis (placar da disputa desconhecido; o vencedor sai das vitórias e derrotas nos pênaltis da tabela final, que só têm uma distribuição possível neste jogo)"
 1979-0039,1979,Liga,,,,,JEF United Chiba,Kashiwa Reysol,1,1,,,,,,,RSSSF,jap79,,
-1979-0040,1979,Liga,,,,,JEF United Chiba,Cerezo Osaka,1,1,,,,,,,RSSSF,jap79,,
+1979-0040,1979,Liga,,,,,JEF United Chiba,Cerezo Osaka,1,1,,,,,,,RSSSF,jap79,,"JEF United Chiba venceu nos pênaltis (placar da disputa desconhecido; o vencedor sai das vitórias e derrotas nos pênaltis da tabela final, que só têm uma distribuição possível neste jogo)"
 1979-0041,1979,Liga,,,,,JEF United Chiba,Sanfrecce Hiroshima,1,2,,,,,,,RSSSF,jap79,,
 1979-0042,1979,Liga,,,,,JEF United Chiba,Urawa Reds,0,0,,,,,,,RSSSF,jap79,,
 1979-0043,1979,Liga,,,,,JEF United Chiba,Nippon Steel Yawata,1,0,,,,,,,RSSSF,jap79,,
 1979-0044,1979,Liga,,,,,JEF United Chiba,NKK,1,1,,,,,,,RSSSF,jap79,,
 1979-0045,1979,Liga,,,,,JEF United Chiba,Yokohama F. Marinos,3,0,,,,,,,RSSSF,jap79,,
 1979-0046,1979,Liga,,,,,Sanfrecce Hiroshima,Shonan Bellmare,0,2,,,,,,,RSSSF,jap79,,
-1979-0047,1979,Liga,,,,,Sanfrecce Hiroshima,Tokyo Verdy,1,1,,,,,,,RSSSF,jap79,,
+1979-0047,1979,Liga,,,,,Sanfrecce Hiroshima,Tokyo Verdy,1,1,,,,,,,RSSSF,jap79,,"Sanfrecce Hiroshima venceu nos pênaltis (placar da disputa desconhecido; o vencedor sai das vitórias e derrotas nos pênaltis da tabela final, que só têm uma distribuição possível neste jogo)"
 1979-0048,1979,Liga,,,,,Sanfrecce Hiroshima,Kashiwa Reysol,0,0,,,,,,,RSSSF,jap79,,
 1979-0049,1979,Liga,,,,,Sanfrecce Hiroshima,Cerezo Osaka,1,3,,,,,,,RSSSF,jap79,,
 1979-0050,1979,Liga,,,,,Sanfrecce Hiroshima,JEF United Chiba,0,1,,,,,,,RSSSF,jap79,,
@@ -1042,9 +1042,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1979-0053,1979,Liga,,,,,Sanfrecce Hiroshima,NKK,1,0,,,,,,,RSSSF,jap79,,
 1979-0054,1979,Liga,,,,,Sanfrecce Hiroshima,Yokohama F. Marinos,1,0,,,,,,,RSSSF,jap79,,
 1979-0055,1979,Liga,,,,,Urawa Reds,Shonan Bellmare,0,2,,,,,,,RSSSF,jap79,,
-1979-0056,1979,Liga,,,,,Urawa Reds,Tokyo Verdy,1,1,,,,,,,RSSSF,jap79,,
+1979-0056,1979,Liga,,,,,Urawa Reds,Tokyo Verdy,1,1,,,,,,,RSSSF,jap79,,"Urawa Reds venceu nos pênaltis (placar da disputa desconhecido; o vencedor sai das vitórias e derrotas nos pênaltis da tabela final, que só têm uma distribuição possível neste jogo)"
 1979-0057,1979,Liga,,,,,Urawa Reds,Kashiwa Reysol,0,1,,,,,,,RSSSF,jap79,,
-1979-0058,1979,Liga,,,,,Urawa Reds,Cerezo Osaka,2,2,,,,,,,RSSSF,jap79,,
+1979-0058,1979,Liga,,,,,Urawa Reds,Cerezo Osaka,2,2,,,,,,,RSSSF,jap79,,"Urawa Reds venceu nos pênaltis (placar da disputa desconhecido; o vencedor sai das vitórias e derrotas nos pênaltis da tabela final, que só têm uma distribuição possível neste jogo)"
 1979-0059,1979,Liga,,,,,Urawa Reds,JEF United Chiba,1,1,,,,,,,RSSSF,jap79,,
 1979-0060,1979,Liga,,,,,Urawa Reds,Sanfrecce Hiroshima,1,1,,,,,,,RSSSF,jap79,,
 1979-0061,1979,Liga,,,,,Urawa Reds,Nippon Steel Yawata,0,1,,,,,,,RSSSF,jap79,,
