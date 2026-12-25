@@ -316,6 +316,17 @@ _POR_PAGINA: list[tuple[str, list]] = [
     ("rn2017.htm", [(r"^(Baraúnas[ \t]+3-1[ \t]+Globo)[ \t]+\((Jogo suspenso por falta de energia[^\n]*)\)[ \t]*$", r"\1  [\2]",
                      "explicação entre parênteses")]),
     ("rn2019.htm", [(r"^(Potiguar/M 2-0 Palmeira de Goianinha),[ \t]*$", r"\1", "vírgula depois do visitante")]),
+    # 1928: os dois jogos não realizados de 06/02/1929 ("06/02 - Santa Cruz n/p Alecrim" e, embaixo, "Alecrim n/p
+    # Paissandu"): o 1º não era lido, e o 2º, que os autores de cima engoliam até a revisão de 23/12, item 8, ficava com a
+    # data de 31/01 (o "06/02 -" da frente já vem como "[Feb 6]", da correção _dia_mes_na_frente)
+    ("rn1928.htm", [(r"(?m)^\[Feb 6\][ \t]+Santa Cruz[ \t]+n/p[ \t]+Alecrim[ \t]*\n[ \t]*Alecrim[ \t]+n/p[ \t]+Paissandu[ \t]*$",
+                     "[Feb 6, 1929]\nSanta Cruz  n/p  Alecrim\nAlecrim  n/p  Paissandu", "jogos não realizados com a data na frente")]),
+    # 2002: a semifinal "Coríntians 2-1* 1-0 São Gonçalo" (o "*" é a nota do 1º jogo, abandonado) não era lida, e o ogol punha
+    # no lugar dois jogos errados (um deles na fase final); sem ela o Coríntians não chegava à final (BRRN1-001, revisão de
+    # 23/12, item 8)
+    ("rn2002.htm", [(r"(?m)^Coríntians[ \t]+2-1\*[ \t]+1-0[ \t]+São Gonçalo[ \t]*$",
+                     "[Jun 2]\nCoríntians  2-1  São Gonçalo  [abandoned at 87', when São Gonçalo only had 6 players in the field]\n"
+                     "[Jun 5]\nSão Gonçalo  0-1  Coríntians", "série com a nota do 1º jogo no placar")]),
     # 1929: dois jogos sem data ("  /   - ABC 1-0 Santa Cruz"); o "/" virava nome de clube
     ("rn1929.htm", [(r"(?m)^[ \t]*/[ \t]*-[ \t]*", "", "jogo sem data (\"/ -\"): fica sem data"),
                     (r"(?m)^(\[[^\]\n]+\])[ \t]*Sport[ \t]+wo[ \t]+Alecrim[ \t]*\(3\)", r"\1\nSport  WO-0  Alecrim",

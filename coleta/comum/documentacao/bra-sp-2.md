@@ -41,7 +41,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1990s | 1343 | 100% | 0% | 63% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 1878 | 100% | 22% | 98% | 0% | 0% | 0% | 0% | 0.0 |
 | 2010s | 1888 | 100% | 98% | 96% | 0% | 0% | 0% | 57% | 0.0 |
-| 2020s | 954 | 100% | 100% | 79% | 0% | 0% | 0% | 82% | 0.0 |
+| 2020s | 954 | 100% | 100% | 80% | 0% | 0% | 0% | 82% | 0.0 |
 
 **Fonte de cada jogo:** RSSSF Brasil: 8696; Wikipédia (pt): 318; ogol: 200.
 

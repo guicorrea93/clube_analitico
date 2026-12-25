@@ -311,6 +311,13 @@ def _finais_1949(t: str) -> str:
 
 _NOTA_ASTERISCO = (r"(?m)^[ \t]*(\*[^\n]*?)[ \t]*$", r"(\1)", "linha com \"*\" (\"* classificados para final\") é nota, não fase")
 _POR_PAGINA: list[tuple[str, list]] = [
+    # 1951: a final estadual em três jogos numa linha, com o W.O. do 3º ("Confiança 2-2 7-1 WO-0 Passagem [Passagem gave
+    # away the points of the third match]"): não era lida, e a final sumia (revisão de 23/12, item 8; todos em Aracaju)
+    ("se1951.htm", [(r"(?m)^\[Nov 25, Dec 02 and 09\]\n(?=Confiança[ \t]+2-2)", "", "datas da série"),
+                    (r"(?m)^Confiança[ \t]+2-2[ \t]+7-1[ \t]+WO-0[ \t]+Passagem[ \t]+\[Passagem gave away the points of the third match\][ \t]*$",
+                     "[Nov 25]\nConfiança  2-2  Passagem\n[Dec 02]\nPassagem  1-7  Confiança\n"
+                     "[Dec 09]\nPassagem  awd  Confiança  [W.O.: victory awarded to Confiança; Passagem gave away the points of the third match]",
+                     "série de três jogos numa linha, com o W.O. do 3º")]),
     # 1956: "[at Aracaju Stadium, Aracaju}" (chave no lugar do colchete): a nota engolia o título "STATE FINALS", e a final do
     # campeonato (Paulistano x Santa Cruz) saía como "Fase regional" (achado ao ligar a parada nas linhas não lidas, 23/12/2026)
     ("se1956.htm", [(r"\[at Aracaju Stadium, Aracaju\}", "[at Aracaju Stadium, Aracaju]", "chave no lugar do colchete")]),

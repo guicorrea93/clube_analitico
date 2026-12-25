@@ -367,6 +367,14 @@ def _venceu_sem_placar(t: str) -> str:
 # correções de todas as páginas do Piauiense (as listas da mesma página se somam)
 _TODAS: list = []
 _POR_PAGINA: list[tuple[str, list]] = [
+    # 2006: a final do 2º turno com o público depois do visitante ("Ríver 0-1 0-1 Parnahyba att: 4.850 (2nd leg)") não era
+    # lida, e o Parnaíba não ganhava o turno (revisão de 23/12, item 8; o ogol dá os mesmos jogos, 03/11 e 06/11)
+    ("pi2006.htm", [(r"(?m)^(Ríver[ \t]+0-1[ \t]+0-1[ \t]+Parnahyba)[ \t]+att: 4\.850 \(2nd leg\)[ \t]*$",
+                     r"\1  [att: 4.850 (2nd leg)]", "público depois do visitante"),
+                    # ... e o autor fora do colchete ("[Cristóvão 56'p] - 2nd leg") fazia o leitor tomar as linhas de baixo,
+                    # com o título "Championship Finals", por continuação dos gols: a final do campeonato ia para o turno
+                    (r"(?m)^([ \t]*)\[Cristóvão 56'p\] - 2nd leg[ \t]*$", r"\1[Cristóvão 56'p (2nd leg)]",
+                     "autor do gol com o jogo fora do colchete")]),
     # 2005: "Comercial 4-0 1-3 Ríver [aet 2-4]": aqui o "aet" é o placar depois da prorrogação (Ríver 4-2, como o ogol:
     # "River 4-2 (Pro.) Comercial"), não os gols dela; os gols da prorrogação são 1-1 (BRPI1-003, revisão de 23/12)
     ("pi2005.htm", [(r"(Comercial[ \t]+4-0[ \t]+1-3[ \t]+Ríver[ \t]+)\[aet 2-4\]", r"\1[aet 1-1]",

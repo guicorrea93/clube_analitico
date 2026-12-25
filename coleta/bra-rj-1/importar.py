@@ -389,8 +389,11 @@ def wo_do_ogol(ano, partidas: list[Partida], og: list[dict], tabs: list[tuple], 
         wos.append(o)
     if not wos:
         return
-    # a tabela publicada com mais clubes da edição (a classificação geral)
-    geral = max(tabs, key=lambda x: len(x[1]), default=None)
+    # a tabela publicada com mais clubes dos W.O. e, entre elas, com mais clubes da edição (a classificação geral; a de mais
+    # clubes só não basta: no 1924 da LMDT, a da Série C decide os W.O., e outra tabela, lida desde a revisão de 23/12, item
+    # 8, é maior)
+    clubes_wo = {x for o in wos for x in (o["mandante_id"], o["visitante_id"])}
+    geral = max(tabs, key=lambda x: (len(clubes_wo & set(x[1])), len(x[1])), default=None)
     linhas = geral[1] if geral else {}
     camp = campanha(partidas)
     falta_v = {c: x[1] - camp[c][1] for c, x in linhas.items()}

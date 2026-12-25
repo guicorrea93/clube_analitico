@@ -1301,7 +1301,8 @@ VICES_MANUAIS: dict[str, tuple[str, str]] = {
     # o vice da RSSSF e do Futebol Nacional (duas das três listas); a Wikipédia e o 2º da tabela dão outro (escopo de 16/12)
     "1997": ("América-RN", "RSSSF e Futebol Nacional; a Wikipédia e o 2º da tabela dão o Potiguar"),
     "1998": ("Baraúnas", "RSSSF e Futebol Nacional; a Wikipédia e o 2º da tabela dão o América"),
-    "2002": ("ABC", "RSSSF e Futebol Nacional; a Wikipédia e o 2º da tabela dão o Coríntians"),
+    # 2002 saiu: a página traz a final (Coríntians 4-4 1-1 América), e o ABC caiu na semifinal; a lista da RSSSF e o
+    # Futebol Nacional erram juntos (BRRN1-001, revisão de 23/12, item 8: quando a página traz a final, ela vence as listas)
 }
 # clube que vai para o fim da classificação (jogos anulados pela federação depois do campeonato): temporada -> {nome:
 # motivo}

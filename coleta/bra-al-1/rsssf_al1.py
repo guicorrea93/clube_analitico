@@ -448,6 +448,12 @@ def _al1984(t: str) -> str:
 
 
 _POR_PAGINA: list[tuple[str, list]] = [
+    # 1988: a frase do bônus da fase final ("ASA and CSA entered with two bonus points each due to had won Primeiro / and
+    # Segundo Turnos respectively.") era engolida pelos autores do jogo de cima; desde a revisão de 23/12, item 8, ela vem
+    # sozinha e tem cara de "X won Y": vai entre parênteses, como nota, e sem o "won" (que o leitor toma por resultado)
+    ("al1988.htm", [(r"(?m)^ASA and CSA entered with two bonus points each due to had won Primeiro[ \t]*\nand Segundo Turnos respectively\.",
+                     "(ASA and CSA entered with two bonus points each, as winners of the Primeiro and Segundo Turnos respectively)",
+                     "frase do bônus com cara de jogo")]),
     # 1940: "Barroso W0-2 Nordeste" (W.O. com o placar dado): a tabela do returno conta 2-0 para o Nordeste (o Barroso 0-7 em
     # 3 jogos); a linha não era lida (revisão de 23/12, item 1)
     ("al1940.htm", [(r"^([ \t]*)Barroso W0-2 Nordeste[ \t]*$", r"\1Barroso  awd  Nordeste  [awarded 0-2; W.O.]",

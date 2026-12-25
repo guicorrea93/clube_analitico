@@ -73,7 +73,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1995 | RSSSF | 17 | 256 (0) | 616 | 0 | 0 / 0 | Vila Nova-GO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1996 | RSSSF | 12 | 167 (0) | 424 | 0 | 2 / 5 | Goiás | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1997 | RSSSF | 13 | 187 (0) | 506 | 0 | 5 / 0 | Goiás | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1998 | RSSSF | 12 | 149 (0) | 458 | 0 | 1 / 1 | Goiás | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1998 | RSSSF | 12 | 156 (0) | 480 | 0 | 1 / 1 | Goiás | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1999 | RSSSF + ogol | 12 | 132 (132) | 364 | 3 | 0 / 2 | Goiás | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2000 | RSSSF | 14 | 210 (0) | 636 | 0 | 1 / 5 | Goiás | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2001 | RSSSF + ogol | 14 | 108 (108) | 327 | 325 | 3 / 1 | Vila Nova-GO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -788,9 +788,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Fase final / -: Anapolina tabela [6, 2, 4, 0, 8, 6] jogos [11, 3, 7, 1, 11, 9] — a tabela conta 6 jogos e as fontes trazem 11
 - tabela publicada x jogos — Fase final / -: Vila Nova-GO tabela [6, 1, 3, 2, 7, 9] jogos [11, 5, 4, 2, 12, 9] — a tabela conta 6 jogos e as fontes trazem 11
 - tabela publicada x jogos — Fase final / -: Anápolis tabela [6, 1, 0, 5, 5, 10] jogos [11, 3, 1, 7, 9, 15] — a tabela conta 6 jogos e as fontes trazem 11
-- tabela publicada x jogos — Final / -: Goiás tabela [54, 23, 19, 12, 58, 36] jogos [54, 22, 20, 12, 58, 37] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Final / -: Anapolina tabela [54, 28, 19, 7, 76, 35] jogos [54, 28, 20, 6, 77, 35] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Final / -: Anápolis tabela [51, 21, 14, 16, 50, 47] jogos [51, 20, 14, 17, 50, 47] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase final / -: Goiás tabela [54, 23, 19, 12, 58, 36] jogos [54, 22, 20, 12, 58, 37] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase final / -: Anapolina tabela [54, 28, 19, 7, 76, 35] jogos [54, 28, 20, 6, 77, 35] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase final / -: Anápolis tabela [51, 21, 14, 16, 50, 47] jogos [51, 20, 14, 17, 50, 47] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Anapolina
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Anápolis
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Crac
@@ -812,7 +812,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Goiás
 - Fase final: Anapolina +1 ponto(s) (tabela da página: 9 pontos com 2 V e 4 E; a página fala em pontos de bônus)
 - Fase final: Vila Nova-GO +1 ponto(s) (tabela da página: 6 pontos com 1 V e 3 E; a página fala em pontos de bônus)
-- Final: Anapolina com 76 pontos na tabela (+1), fora da ordem da tabela (erro da página?): sem ajuste
+- Fase final: Anapolina com 76 pontos na tabela (+1), fora da ordem da tabela (erro da página?): sem ajuste
 
 ### 1982
 

@@ -85,7 +85,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1985 | RSSSF | 10 | 81 (0) | 203 | 0 | 16 / 1 | Sampaio Corrêa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1986 | RSSSF | 10 | 74 (0) | 129 | 0 | 5 / 5 | Sampaio Corrêa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1987 | RSSSF | 10 | 63 (0) | 158 | 0 | 3 / 4 | Sampaio Corrêa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1988 | RSSSF | 10 | 77 (0) | 159 | 0 | 3 / 3 | Sampaio Corrêa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1988 | RSSSF | 10 | 77 (0) | 159 | 0 | 4 / 3 | Sampaio Corrêa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1989 | RSSSF | 10 | 126 (0) | 331 | 2 | 4 / 8 | Moto Club | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1990 | RSSSF | 12 | 128 (0) | 293 | 0 | 4 / 6 | Sampaio Corrêa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1991 | RSSSF | 11 | 92 (0) | 231 | 0 | 6 / 1 | Sampaio Corrêa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -646,6 +646,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Expressinho — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Expressinho)
 - Vitória do Mar — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória do Mar)
 - 1º Turno / Grupo B: Tocantins-MA -10 ponto(s) (tabela da página: -8 pontos com 0 V e 2 E; punição ou bônus)
+- 2º Turno - Fase final: Imperatriz +1 ponto(s) (tabela da página: 3 pontos com 1 V e 0 E; punição ou bônus)
+- 2º Turno - Fase final: Maranhão +1 ponto(s) (tabela da página: 1 pontos com 0 V e 0 E; punição ou bônus)
 - vice pela Wikipédia: Moto Club (Wikipédia e Futebol Nacional (Moto Club); o 2º da tabela é o Imperatriz)
 
 ### 1989

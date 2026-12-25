@@ -263,7 +263,16 @@ _POR_PAGINA: list[tuple[str, list]] = [
     # abandoned in 2nd half by Itumbiara at 0-0, awarded 0-1 to Goiás"): a linha não era lida e os dois jogos sumiam
     ("go1998.htm", [(r"^Apr/26, Apr/30 - Itumbiara[ \t]+awd 1-4[ \t]+Goiás \[\*\][ \t]*$",
                      "[Apr 26]\nItumbiara  awd  Goiás  [awarded 0-1; abandoned in 2nd half by Itumbiara at 0-0]\n[Apr 30]\nGoiás  4-1  Itumbiara",
-                     "série com o 1º jogo dado no tribunal")]),
+                     "série com o 1º jogo dado no tribunal"),
+                    # ... e as outras três séries das quartas, também numa linha só, sumiam sem aviso ("o 1º manda o 1º jogo,
+                    # o 2º os outros"; o placar na ordem da linha; revisão de 23/12, item 8)
+                    (r"(?m)^Apr/26, Apr/30 - Santa Helena[ \t]+2-3 1-2[ \t]+Vila Nova[ \t]*$",
+                     "[Apr 26]\nSanta Helena  2-3  Vila Nova\n[Apr 30]\nVila Nova  2-1  Santa Helena", "série numa linha só"),
+                    (r"(?m)^Apr/26, Apr/30 and May/3 - Atlético[ \t]+0-0 2-0 1-1[ \t]+CRAC[ \t]*$",
+                     "[Apr 26]\nAtlético  0-0  CRAC\n[Apr 30]\nCRAC  0-2  Atlético\n[May 3]\nCRAC  1-1  Atlético",
+                     "série numa linha só"),
+                    (r"(?m)^Apr/26, Apr/30 - Jataiense[ \t]+2-3 0-5[ \t]+Anápolis[ \t]*$",
+                     "[Apr 26]\nJataiense  2-3  Anápolis\n[Apr 30]\nAnápolis  5-0  Jataiense", "série numa linha só")]),
 ]
 # a página dá o mesmo clube aos dois lados; o adversário é o único confronto que falta ao clube na fase (e ao adversário)
 rsssf.CORRECOES["go1993.htm"] = [(r"(?m)^Mineiros([ \t]+)2-1([ \t]+)Mineiros\b", r"Mineiros\g<1>2-1\g<2>Anapolina",

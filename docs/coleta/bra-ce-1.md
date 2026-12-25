@@ -106,7 +106,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1997 | RSSSF | 16 | 266 (0) | 785 | 0 | 0 / 4 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1998 | RSSSF | 11 | 75 (0) | 248 | 0 | 3 / 4 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1999 | RSSSF | 10 | 168 (0) | 490 | 0 | 0 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2000 | RSSSF | 10 | 132 (0) | 340 | 0 | 3 / 1 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2000 | RSSSF | 10 | 132 (0) | 340 | 2 | 3 / 1 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2001 | RSSSF + ogol | 10 | 102 (102) | 317 | 0 | 2 / 3 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2002 | RSSSF + ogol | 10 | 151 (151) | 490 | 476 | 1 / 5 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2003 | RSSSF + ogol | 10 | 96 (95) | 300 | 7 | 2 / 1 | Fortaleza | RSSSF (classificação geral publicada) |

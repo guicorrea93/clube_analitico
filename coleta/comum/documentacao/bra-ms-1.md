@@ -8,7 +8,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 - **Jogos:** 3520; **gols:** 9862; **gols com autor:** 2435 (25%); **cartões:** 0.
 - **Clubes:** 66; **artilheiros:** 45 temporadas com artilheiro (49 linhas, com empates).
 - **Classificação final:** 41 temporadas; **rodada a rodada:** 16 temporadas.
-- **Tabelas publicadas guardadas para conferência:** 989 linhas.
+- **Tabelas publicadas guardadas para conferência:** 999 linhas.
 - **No banco (`db/futebol.db`):** não.
 - **Observação da competição:** 1ª divisão do Rio Grande do Norte, de 1919 a 2026 (sem 1918, não terminado, e 1942, cancelado pela guerra). Título dividido em 1925 (Alecrim e ABC). Edições sem página da RSSSF e sem jogos no ogol entram só com campeão e vice.
 
@@ -22,9 +22,9 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 191 tabelas fecham com os jogos e 28 divergem (cada divergência é explicada no relatório, na temporada).
-- Temporadas com alguma tabela divergente: 1980, 1981, 1983, 1985, 1994, 1995, 2000, 2001, 2002, 2004, 2005, 2006, 2007, 2010, 2012.
-- Temporadas sem tabela para conferir: 1984, 1986, 1988, 1989, 1990, 1991, 1992, 1993, 1998, 1999, 2020, 2023, 2025.
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 191 tabelas fecham com os jogos e 29 divergem (cada divergência é explicada no relatório, na temporada).
+- Temporadas com alguma tabela divergente: 1980, 1981, 1983, 1985, 1988, 1994, 1995, 2000, 2001, 2002, 2004, 2005, 2006, 2007, 2010, 2012.
+- Temporadas sem tabela para conferir: 1984, 1986, 1989, 1990, 1991, 1992, 1993, 1998, 1999, 2020, 2023, 2025.
 - Temporadas com menos jogos do que o ogol: nenhuma.
 
 ## 4. Cobertura de cada campo, por década
@@ -119,7 +119,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2023 a 2024: 2 grupos + mata-mata
 - 2025 a 2026: pontos corridos + mata-mata
 
-**Fases que aparecem** (número de temporadas): Final (33); Primeira fase (29); Semifinal (24); Segunda fase (20); Fase final (9); Quartas de final (9); 1º Turno (7); 2º Turno (7); 1º Turno - Final (3); 2º Turno - Final (3); Fase classificatória (3); Terceira fase (3); 1º Turno - Semifinal (2); 2º Turno - Semifinal (2); Fase única (2); 1º Turno - Fase final (1); 2º Turno - Fase final (1); Torneio de rebaixamento (1); Disputa do 3º lugar (1).
+**Fases que aparecem** (número de temporadas): Final (33); Primeira fase (29); Semifinal (25); Segunda fase (20); Fase final (9); Quartas de final (9); 1º Turno (7); 2º Turno (7); 1º Turno - Final (3); 2º Turno - Final (3); Fase classificatória (3); Terceira fase (3); 1º Turno - Semifinal (2); 2º Turno - Semifinal (2); Fase única (2); 1º Turno - Fase final (1); 2º Turno - Fase final (1); Torneio de rebaixamento (1); Disputa do 3º lugar (1).
 
 **Observações das edições:**
 

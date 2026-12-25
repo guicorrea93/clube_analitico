@@ -72,7 +72,7 @@ posição no grupo dela e a campanha toda. A ordem geral da RSSSF, quando existe
 - jogo anulado fica de fora (1): Itumbiara 3-1 Villa Nova — 2ª fase: jogado em 25/09 e anulado depois que o jogo Anapolina x Tocantinópolis da 1ª fase foi refeito (nota da página da RSSSF)
 - jogo corrigido à mão — Oeste x Cianorte: pênaltis 4-3 (Bola n@ Área e transfermarkt; revisão QC-001)
 - jogo corrigido à mão — Mirassol x Oeste: pênaltis 3-4 (Bola n@ Área e transfermarkt; revisão QC-001)
-- fases e grupos pelo ogol em 18 jogos: Segunda fase/- → Oitavas de final/- (16); Semifinal/- → Final/- (2)
+- fases e grupos pelo ogol em 16 jogos: Segunda fase/- → Oitavas de final/- (16)
 - 1 datas corrigidas (datas_corrigidas.csv; ex.: Plácido de Castro x Penarol-AM 2011-08-28 -> 2011-08-27, ogol e Bola n@ Área contra a RSSSF (QC-006))
 
 ### 2012
@@ -85,7 +85,7 @@ posição no grupo dela e a campanha toda. A ordem geral da RSSSF, quando existe
 
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Botafogo-PB x Salgueiro, ogol 2013-09-06); fica a do ogol
 - jogo corrigido à mão — Botafogo-PB x Salgueiro: volta da semifinal em 06/10 (súmula da CBF, jogo 186; Bola e transfermarkt; revisão SD-011)
-- fases e grupos pelo ogol em 30 jogos: Terceira fase/Grupo C1 → Quartas de final/- (4); Segunda fase/Grupo B1 → Oitavas de final/- (2); Segunda fase/Grupo B2 → Oitavas de final/- (2); Segunda fase/Grupo B3 → Oitavas de final/- (2); Segunda fase/Grupo B4 → Oitavas de final/- (2); Segunda fase/Grupo B5 → Oitavas de final/- (2); Segunda fase/Grupo B6 → Oitavas de final/- (2); Segunda fase/Grupo B7 → Oitavas de final/- (2) ...
+- fases e grupos pelo ogol em 30 jogos: Segunda fase/Grupo B1 → Oitavas de final/- (2); Segunda fase/Grupo B2 → Oitavas de final/- (2); Segunda fase/Grupo B3 → Oitavas de final/- (2); Segunda fase/Grupo B4 → Oitavas de final/- (2); Segunda fase/Grupo B5 → Oitavas de final/- (2); Segunda fase/Grupo B6 → Oitavas de final/- (2); Segunda fase/Grupo B7 → Oitavas de final/- (2); Segunda fase/Grupo B8 → Oitavas de final/- (2) ...
 
 ### 2014
 
@@ -654,7 +654,7 @@ posição no grupo dela e a campanha toda. A ordem geral da RSSSF, quando existe
 - jogo só no ogol, incluído em Segunda fase: Anápolis 3-1 Democrata-GV (2023-08-06)
 - jogo só no ogol, incluído em Segunda fase: Retrô FC 2-1 Pacajus (2023-08-06)
 - jogo só no ogol, incluído em Segunda fase: Maringá 1-1 Camboriú (2023-08-06)
-- fases e grupos pelo ogol em 30 jogos: Quartas de final/Grupo D03 → Quartas de final/- (4); Oitavas de final/Grupo C1 → Oitavas de final/- (2); Oitavas de final/Grupo C2 → Oitavas de final/- (2); Oitavas de final/Grupo C3 → Oitavas de final/- (2); Oitavas de final/Grupo C4 → Oitavas de final/- (2); Oitavas de final/Grupo C5 → Oitavas de final/- (2); Oitavas de final/Grupo C6 → Oitavas de final/- (2); Oitavas de final/Grupo C7 → Oitavas de final/- (2) ...
+- fases e grupos pelo ogol em 30 jogos: Oitavas de final/Grupo C1 → Oitavas de final/- (2); Oitavas de final/Grupo C2 → Oitavas de final/- (2); Oitavas de final/Grupo C3 → Oitavas de final/- (2); Oitavas de final/Grupo C4 → Oitavas de final/- (2); Oitavas de final/Grupo C5 → Oitavas de final/- (2); Oitavas de final/Grupo C6 → Oitavas de final/- (2); Oitavas de final/Grupo C7 → Oitavas de final/- (2); Oitavas de final/Grupo C8 → Oitavas de final/- (2) ...
 
 ### 2024
 

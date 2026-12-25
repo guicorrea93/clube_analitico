@@ -6,34 +6,34 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 
 | Competição | Temporadas | Jogos | Gols c/ autor | Cartões | Clubes | Tabelas ok / div. | No banco | Pendências | Ficha |
 |---|---|---|---|---|---|---|---|---|---|
-| Campeonato Brasileiro Série C | 39 (1981–2026) | 8703 | 6051 | 0 | 379 | 416 / 32 | sim (39 edições, 8703 jogos) | 3 | [bra-serie-c](bra-serie-c.md) |
+| Campeonato Brasileiro Série C | 39 (1981–2026) | 8703 | 6055 | 0 | 379 | 416 / 32 | sim (39 edições, 8703 jogos) | 3 | [bra-serie-c](bra-serie-c.md) |
 | Campeonato Brasileiro Série D | 18 (2009–2026) | 6032 | 11255 | 0 | 333 | 426 / 9 | sim (18 edições, 6032 jogos) | 2 | [bra-serie-d](bra-serie-d.md) |
-| Copa do Brasil | 38 (1989–2026) | 4165 | 6006 | 0 | 416 | 77 / 0 | sim (38 edições, 4165 jogos) | 6 | [bra-copa-do-brasil](bra-copa-do-brasil.md) |
-| Campeonato Paulista | 135 (1902–2026) | 21849 | 6430 | 0 | 112 | 222 / 120 | sim (135 edições, 21849 jogos) | 4 | [bra-sp-1](bra-sp-1.md) |
+| Copa do Brasil | 38 (1989–2026) | 4165 | 6008 | 0 | 416 | 77 / 0 | sim (38 edições, 4165 jogos) | 6 | [bra-copa-do-brasil](bra-copa-do-brasil.md) |
+| Campeonato Paulista | 135 (1902–2026) | 21849 | 6430 | 0 | 112 | 222 / 121 | sim (135 edições, 21849 jogos) | 4 | [bra-sp-1](bra-sp-1.md) |
 | Campeonato Paulista Série A2 | 80 (1947–2026) | 9214 | 4563 | 0 | 184 | 135 / 30 | sim (80 edições, 9214 jogos) | 5 | [bra-sp-2](bra-sp-2.md) |
-| Campeonato Carioca | 129 (1906–2026) | 14087 | 3399 | 0 | 84 | 235 / 111 | sim (129 edições, 14074 jogos) | 3 | [bra-rj-1](bra-rj-1.md) |
+| Campeonato Carioca | 129 (1906–2026) | 14088 | 3400 | 0 | 84 | 237 / 113 | sim (129 edições, 14074 jogos) | 3 | [bra-rj-1](bra-rj-1.md) |
 | Campeonato Mineiro | 113 (1915–2026) | 11516 | 24324 | 0 | 96 | 286 / 193 | sim (113 edições, 11518 jogos) | 4 | [bra-mg-1](bra-mg-1.md) |
 | Campeonato Gaúcho | 107 (1918–2026) | 12887 | 4187 | 0 | 119 | 199 / 127 | sim (107 edições, 12869 jogos) | 5 | [bra-rs-1](bra-rs-1.md) |
-| Campeonato Paranaense | 113 (1915–2026) | 14560 | 2494 | 0 | 144 | 212 / 199 | sim (113 edições, 14505 jogos) | 7 | [bra-pr-1](bra-pr-1.md) |
-| Campeonato Cearense | 112 (1915–2026) | 8603 | 2888 | 0 | 57 | 185 / 91 | sim (112 edições, 8596 jogos) | 6 | [bra-ce-1](bra-ce-1.md) |
-| Campeonato Goiano | 83 (1944–2026) | 8752 | 2965 | 0 | 63 | 179 / 93 | sim (83 edições, 8745 jogos) | 5 | [bra-go-1](bra-go-1.md) |
+| Campeonato Paranaense | 113 (1915–2026) | 14560 | 2496 | 0 | 144 | 213 / 201 | sim (113 edições, 14505 jogos) | 7 | [bra-pr-1](bra-pr-1.md) |
+| Campeonato Cearense | 112 (1915–2026) | 8603 | 2890 | 0 | 57 | 185 / 91 | sim (112 edições, 8596 jogos) | 6 | [bra-ce-1](bra-ce-1.md) |
+| Campeonato Goiano | 83 (1944–2026) | 8759 | 2965 | 0 | 63 | 179 / 93 | sim (83 edições, 8745 jogos) | 5 | [bra-go-1](bra-go-1.md) |
 | Campeonato Catarinense | 102 (1924–2026) | 10376 | 4177 | 0 | 125 | 117 / 81 | sim (102 edições, 10324 jogos) | 6 | [bra-sc-1](bra-sc-1.md) |
 | Campeonato Baiano | 122 (1905–2026) | 8635 | 3170 | 0 | 82 | 244 / 99 | sim (122 edições, 8610 jogos) | 6 | [bra-ba-1](bra-ba-1.md) |
 | Campeonato Pernambucano | 112 (1915–2026) | 9329 | 2269 | 0 | 71 | 245 / 100 | sim (112 edições, 9314 jogos) | 5 | [bra-pe-1](bra-pe-1.md) |
-| Campeonato Alagoano | 105 (1918–2026) | 3927 | 2907 | 0 | 52 | 114 / 63 | sim (105 edições, 3920 jogos) | 5 | [bra-al-1](bra-al-1.md) |
+| Campeonato Alagoano | 105 (1918–2026) | 3927 | 2907 | 0 | 52 | 114 / 64 | sim (105 edições, 3920 jogos) | 5 | [bra-al-1](bra-al-1.md) |
 | Campeonato Paraense | 114 (1908–2026) | 4661 | 3593 | 0 | 67 | 276 / 108 | sim (114 edições, 4659 jogos) | 5 | [bra-pa-1](bra-pa-1.md) |
 | Campeonato Mato-Grossense | 88 (1936–2026) | 4027 | 2288 | 0 | 71 | 194 / 69 | sim (88 edições, 4019 jogos) | 5 | [bra-mt-1](bra-mt-1.md) |
 | Campeonato Amazonense | 110 (1914–2026) | 3755 | 2809 | 0 | 47 | 177 / 66 | sim (110 edições, 3755 jogos) | 5 | [bra-am-1](bra-am-1.md) |
-| Campeonato Potiguar | 107 (1919–2026) | 5737 | 2491 | 0 | 51 | 236 / 124 | sim (107 edições, 5725 jogos) | 5 | [bra-rn-1](bra-rn-1.md) |
+| Campeonato Potiguar | 107 (1919–2026) | 5739 | 2491 | 0 | 51 | 237 / 124 | sim (107 edições, 5725 jogos) | 5 | [bra-rn-1](bra-rn-1.md) |
 | Campeonato Paraibano | 104 (1919–2026) | 7844 | 2599 | 0 | 76 | 287 / 133 | sim (104 edições, 7779 jogos) | 5 | [bra-pb-1](bra-pb-1.md) |
-| Campeonato Maranhense | 105 (1918–2026) | 4599 | 3236 | 0 | 70 | 236 / 136 | não | 5 | [bra-ma-1](bra-ma-1.md) |
-| Campeonato Sergipano | 103 (1918–2026) | 7183 | 3030 | 0 | 55 | 181 / 125 | não | 4 | [bra-se-1](bra-se-1.md) |
-| Campeonato Sul-Mato-Grossense | 48 (1979–2026) | 3520 | 2435 | 0 | 66 | 191 / 28 | não | 4 | [bra-ms-1](bra-ms-1.md) |
+| Campeonato Maranhense | 105 (1918–2026) | 4599 | 3236 | 0 | 70 | 237 / 136 | não | 5 | [bra-ma-1](bra-ma-1.md) |
+| Campeonato Sergipano | 103 (1918–2026) | 7186 | 3030 | 0 | 55 | 181 / 125 | não | 4 | [bra-se-1](bra-se-1.md) |
+| Campeonato Sul-Mato-Grossense | 48 (1979–2026) | 3520 | 2435 | 0 | 66 | 191 / 29 | não | 4 | [bra-ms-1](bra-ms-1.md) |
 | Campeonato Brasiliense | 71 (1959–2026) | 4103 | 3886 | 0 | 75 | 142 / 46 | não | 4 | [bra-df-1](bra-df-1.md) |
 | Campeonato Roraimense | 73 (1946–2026) | 1011 | 1803 | 0 | 15 | 85 / 11 | não | 5 | [bra-rr-1](bra-rr-1.md) |
 | Campeonato Rondoniense | 82 (1945–2026) | 2106 | 1997 | 0 | 67 | 114 / 32 | não | 5 | [bra-ro-1](bra-ro-1.md) |
 | Campeonato Acreano | 98 (1919–2026) | 1764 | 2395 | 0 | 38 | 102 / 11 | não | 5 | [bra-ac-1](bra-ac-1.md) |
-| Campeonato Piauiense | 128 (1916 LSP–2026) | 3658 | 2283 | 0 | 39 | 217 / 49 | não | 5 | [bra-pi-1](bra-pi-1.md) |
+| Campeonato Piauiense | 128 (1916 LSP–2026) | 3658 | 2287 | 0 | 39 | 217 / 49 | não | 5 | [bra-pi-1](bra-pi-1.md) |
 | Campeonato Tocantinense | 34 (1993–2026) | 1874 | 1818 | 0 | 31 | 97 / 11 | não | 5 | [bra-to-1](bra-to-1.md) |
 | Campeonato Amapaense | 81 (1944–2026) | 1376 | 1434 | 0 | 26 | 103 / 14 | não | 5 | [bra-ap-1](bra-ap-1.md) |
 | Campeonato Capixaba | 110 (1917–2026) | 5527 | 3335 | 0 | 91 | 120 / 56 | não | 5 | [bra-es-1](bra-es-1.md) |

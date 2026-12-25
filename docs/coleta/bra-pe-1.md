@@ -1449,6 +1449,7 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 - Santa Cruz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santa Cruz)
 - Sport — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Sport)
 - Íbis — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Íbis)
+- datas_corrigidas.csv: Paulistano-PE x Santo Amaro-PE achado pelo confronto e o placar (data no pacote 1986-04-23, na linha 1986-04-20) -> 1986-04-23
 - 1 datas corrigidas (datas_corrigidas.csv; ex.: Paulistano-PE x Santo Amaro-PE 1986-04-20 -> 1986-04-23, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Santa Cruz
 - classificação geral da página: Sete de Setembro-PE -2 ponto(s) no total (4 pontos com 2 V e 2 E)

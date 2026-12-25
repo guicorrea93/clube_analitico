@@ -5,10 +5,10 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 113, de 1915 a 2026.
-- **Jogos:** 14560; **gols:** 41680; **gols com autor:** 2494 (6%); **cartões:** 0.
+- **Jogos:** 14560; **gols:** 41680; **gols com autor:** 2496 (6%); **cartões:** 0.
 - **Clubes:** 144; **artilheiros:** 112 temporadas com artilheiro (133 linhas, com empates).
 - **Classificação final:** 113 temporadas; **rodada a rodada:** 27 temporadas.
-- **Tabelas publicadas guardadas para conferência:** 3340 linhas.
+- **Tabelas publicadas guardadas para conferência:** 3382 linhas.
 - **No banco (`db/futebol.db`):** sim (113 edições, 14505 jogos).
 - **Observação da competição:** 1ª divisão do Paraná, de 1915 a 2026. 1980 teve título dividido (Colorado e Cascavel). Em 2002 houve dois torneios: o campeonato oficial da FPF ("2002", sem os clubes da Copa Sul-Minas) e o Supercampeonato ("2002 Supercampeonato", edição não oficial, coluna oficial = não).
 
@@ -22,7 +22,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 212 tabelas fecham com os jogos e 199 divergem (cada divergência é explicada no relatório, na temporada).
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 213 tabelas fecham com os jogos e 201 divergem (cada divergência é explicada no relatório, na temporada).
 - Temporadas com alguma tabela divergente: 1915, 1916, 1918, 1919, 1921, 1922, 1923, 1925, 1926, 1927, 1929, 1931, 1934, 1938, 1940, 1941, 1942, 1945, 1946, 1948, 1950, 1951, 1953, 1954, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1968, 1969, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1989, 1990, 1991, 1992, 1993, 1995, 1997, 1998, 2004, 2007, 2010, 2011, 2012, 2013, 2015, 2024, 2026.
 - Temporadas sem tabela para conferir: 1917, 1924, 1930, 1935, 1955, 1970, 1980, 1994, 1996.
 - Temporadas com menos jogos do que o ogol: 2014 (92 de 94).
@@ -175,7 +175,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1989: pontos corridos + 2 grupos + mata-mata
 - 1990: pontos corridos + mata-mata
 - 1991: 3 grupos + pontos corridos
-- 1992: pontos corridos + mata-mata
+- 1992: pontos corridos + 2 grupos + pontos corridos + mata-mata
 - 1993: pontos corridos + 2 grupos + pontos corridos + 2 grupos + pontos corridos
 - 1994: pontos corridos
 - 1995: 2 grupos + pontos corridos + mata-mata
@@ -197,7 +197,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2018 a 2019: pontos corridos + mata-mata + 2 grupos + mata-mata
 - 2020 a 2026: pontos corridos + mata-mata
 
-**Fases que aparecem** (número de temporadas): Primeira fase (67); Final (58); Segunda fase (53); 1º Turno (38); 2º Turno (38); Semifinal (31); Fase final (21); Quartas de final (11); Terceira fase (11); Fase única (9); Torneio de rebaixamento (7); 3º Turno (5); Primeira fase - Final (4); 2º Turno - Final (3); Fase regional (2); Desempate da vaga (2); 1º Turno - Semifinal (2); 1º Turno - Final (2); 2º Turno - Semifinal (2); Fase preliminar (1); Desempate do 7º lugar (1); Desempate do 2º turno (1); Desempate do rebaixamento (1); 4º Turno (1); Segunda fase - Desempate (1); Repescagem (1); Desempate do ponto extra (1); Desempate da vaga em 1982 (1); Torneio extra (1); Quarta fase (1).
+**Fases que aparecem** (número de temporadas): Primeira fase (67); Final (58); Segunda fase (54); 1º Turno (38); 2º Turno (38); Semifinal (31); Fase final (21); Quartas de final (11); Terceira fase (11); Fase única (9); Torneio de rebaixamento (7); 3º Turno (5); Primeira fase - Final (4); 2º Turno - Final (3); Fase regional (2); Desempate da vaga (2); 1º Turno - Semifinal (2); 1º Turno - Final (2); 2º Turno - Semifinal (2); Fase preliminar (1); Desempate do 7º lugar (1); Desempate do 2º turno (1); Desempate do rebaixamento (1); 4º Turno (1); Segunda fase - Desempate (1); Repescagem (1); Desempate do ponto extra (1); Desempate da vaga em 1982 (1); Torneio extra (1); Quarta fase (1).
 
 **Observações das edições:**
 
@@ -262,6 +262,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1990: Grêmio Maringá 1
 - 1992: Athletico-PR 1
 - 1992: Coritiba 1
+- 1992: Pato Branco -5
 - 1993: Paraná 1
 - 1993: Matsubara 1
 - 1993: Cascavel 1

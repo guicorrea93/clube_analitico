@@ -85,7 +85,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1985 | RSSSF | 8 | 15 (0) | 27 | 0 | 0 / 0 | CSA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1986 | RSSSF | 8 | 74 (0) | 153 | 0 | 6 / 4 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1987 | RSSSF | 10 | 148 (0) | 317 | 0 | 3 / 3 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1988 | RSSSF | 10 | 205 (0) | 433 | 0 | 0 / 4 | CSA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1988 | RSSSF | 10 | 205 (0) | 433 | 0 | 0 / 5 | CSA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1989 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1990 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1991 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
@@ -669,6 +669,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — 2º Turno / -: Comercial-AL tabela [18, 4, 7, 7, 16, 18] jogos [41, 15, 13, 13, 39, 38] — a tabela conta 18 jogos e as fontes trazem 41
 - tabela publicada x jogos — 2º Turno / -: Ferroviário-AL tabela [17, 4, 6, 7, 20, 22] jogos [34, 7, 12, 15, 37, 52] — a tabela conta 17 jogos e as fontes trazem 34
 - tabela publicada x jogos — 2º Turno / -: Cruzeiro-AL tabela [18, 0, 1, 17, 8, 45] jogos [36, 0, 4, 32, 11, 81] — a tabela conta 18 jogos e as fontes trazem 36
+- tabela publicada x jogos — Fase final / -: CSA tabela [4, 3, 0, 1, 5, 3] jogos [10, 7, 2, 1, 18, 10] — a tabela conta 4 jogos e as fontes trazem 10
+- tabela publicada x jogos — Fase final / -: CSE tabela [4, 2, 0, 2, 5, 5] jogos [16, 3, 7, 6, 18, 23] — a tabela conta 4 jogos e as fontes trazem 16
+- tabela publicada x jogos — Fase final / -: São Domingos tabela [4, 1, 0, 3, 5, 5] jogos [16, 5, 6, 5, 18, 16] — a tabela conta 4 jogos e as fontes trazem 16
 - tabela publicada x jogos — Fase final / -: CSA tabela [12, 6, 4, 2, 0, 13] jogos [45, 21, 10, 14, 51, 43] — a tabela conta 12 jogos e as fontes trazem 45
 - tabela publicada x jogos — Fase final / -: São Domingos tabela [6, 3, 1, 2, 7, 6] jogos [51, 21, 16, 14, 56, 42] — a tabela conta 6 jogos e as fontes trazem 51
 - tabela publicada x jogos — Fase final / -: ASA tabela [6, 0, 5, 1, 9, 10] jogos [47, 21, 19, 7, 60, 33] — a tabela conta 6 jogos e as fontes trazem 47

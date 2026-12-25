@@ -57,7 +57,7 @@ até 10 dias de diferença), vale o ogol: a RSSSF escreve o confronto do ponto d
 | 2020 | RSSSF + ogol | 91 | 120 (120) | 265 | 265 | 0 / 0 | Palmeiras | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2021 | RSSSF + ogol | 92 | 122 (122) | 299 | 299 | 0 / 0 | Atlético-MG | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2022 | RSSSF + ogol | 92 | 122 (122) | 281 | 281 | 0 / 0 | Flamengo | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2023 | RSSSF + ogol | 92 | 122 (122) | 304 | 291 | 0 / 0 | São Paulo | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2023 | RSSSF + ogol | 92 | 122 (122) | 304 | 293 | 0 / 0 | São Paulo | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2024 | RSSSF + ogol | 92 | 122 (122) | 267 | 252 | 0 / 0 | Flamengo | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2025 | RSSSF + ogol | 92 | 122 (122) | 290 | 286 | 31 / 0 | Corinthians | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2026 | RSSSF + ogol | 126 | 155 (155) | 330 | 242 | 16 / 0 | Palmeiras | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
@@ -253,7 +253,7 @@ até 10 dias de diferença), vale o ogol: a RSSSF escreve o confronto do ponto d
 - mando da RSSSF trocado pelo do ogol (mesmo jogo, mesmo dia, placar espelhado) — RSSSF Náutico 2-2 Remo, ogol Remo 2-2 Náutico (2002-01-23)
 - mando da RSSSF trocado pelo do ogol (mesmo jogo, mesmo dia, placar espelhado) — RSSSF Remo 3-4 Náutico, ogol Náutico 4-3 Remo (2002-02-06)
 - placar diferente no ogol — América-RN x São Raimundo (2002-02-20): RSSSF 4-0, ogol 3-0; fica o do ogol
-- fases pela chave do mata-mata (Primeira fase 32 / Segunda fase 16 / Oitavas de final 8 / Quartas de final 4 / Semifinal 2 / Final 1 confrontos); mudaram: Terceira fase → Oitavas de final (16); Terceira fase → Quartas de final (8)
+- fases pela chave do mata-mata (Primeira fase 32 / Segunda fase 16 / Oitavas de final 8 / Quartas de final 4 / Semifinal 2 / Final 1 confrontos); mudaram: Terceira fase → Oitavas de final (16)
 
 ### 2003
 
@@ -276,7 +276,7 @@ até 10 dias de diferença), vale o ogol: a RSSSF escreve o confronto do ponto d
 - jogo só no ogol, incluído em Semifinal: Santo André 3-4 15 de Novembro (2004-05-27)
 - jogo só no ogol, incluído em Semifinal: 15 de Novembro 1-3 Santo André (2004-06-10)
 - 1 disputas de pênaltis tiradas do placar do ogol ou da nota da página (revisão CB-008)
-- fases pela chave do mata-mata (Primeira fase 32 / Segunda fase 16 / Oitavas de final 8 / Quartas de final 4 / Semifinal 2 / Final 1 confrontos); mudaram: Terceira fase → Oitavas de final (14); Semifinal → Final (2)
+- fases pela chave do mata-mata (Primeira fase 32 / Segunda fase 16 / Oitavas de final 8 / Quartas de final 4 / Semifinal 2 / Final 1 confrontos); mudaram: Terceira fase → Oitavas de final (14)
 
 ### 2005
 
@@ -298,7 +298,7 @@ até 10 dias de diferença), vale o ogol: a RSSSF escreve o confronto do ponto d
 - jogo só no ogol, incluído em Oitavas de final: Volta Redonda 1-0 15 de Novembro (2006-04-12)
 - jogo só no ogol, incluído em Oitavas de final: 15 de Novembro 2-1 Volta Redonda (2006-04-19)
 - 3 disputas de pênaltis tiradas do placar do ogol ou da nota da página (revisão CB-008)
-- fases pela chave do mata-mata (Primeira fase 32 / Segunda fase 16 / Oitavas de final 8 / Quartas de final 4 / Semifinal 2 / Final 1 confrontos); mudaram: First Round → Primeira fase (53); First Round → Segunda fase (26); Third Round → Oitavas de final (14)
+- fases pela chave do mata-mata (Primeira fase 32 / Segunda fase 16 / Oitavas de final 8 / Quartas de final 4 / Semifinal 2 / Final 1 confrontos); mudaram: First Round → Primeira fase (53); Third Round → Oitavas de final (14)
 - 2 datas corrigidas (datas_corrigidas.csv; ex.: Operário-MS x Botafogo 2006-02-15 -> 2006-02-16, ogol e Bola n@ Área contra a RSSSF (QC-006))
 
 ### 2007
@@ -315,43 +315,43 @@ até 10 dias de diferença), vale o ogol: a RSSSF escreve o confronto do ponto d
 - jogo só no ogol, incluído em First Round (13/02 to 05/03): ABC 1-1 Madureira (2008-03-06)
 - jogo só no ogol, incluído em First Round (13/02 to 05/03): Athletico-PR 1-1 Corinthians-AL (2008-03-07)
 - jogo só no ogol, incluído em Second Round (19/03 to 09/04): Grêmio 2-1 Atlético-GO (2008-04-10)
-- jogo só no ogol, incluído em Second Round (19/03 to 09/04): Corinthians 2-1 Botafogo (2008-05-29)
-- jogo só no ogol, incluído em Second Round (19/03 to 09/04): Vasco 2-0 Sport (2008-05-29)
+- jogo só no ogol, incluído em Semifinals: Corinthians 2-1 Botafogo (2008-05-29)
+- jogo só no ogol, incluído em Semifinals: Vasco 2-0 Sport (2008-05-29)
 - 6 disputas de pênaltis tiradas do placar do ogol ou da nota da página (revisão CB-008)
-- fases pela chave do mata-mata (Primeira fase 32 / Segunda fase 16 / Oitavas de final 8 / Quartas de final 4 / Semifinal 2 / Final 1 confrontos); mudaram: First Round (13/02 to 05/03) → Primeira fase (53); Segunda fase → Oitavas de final (16); Segunda fase → Quartas de final (8); Segunda fase → Semifinal (4)
+- fases pela chave do mata-mata (Primeira fase 32 / Segunda fase 16 / Oitavas de final 8 / Quartas de final 4 / Semifinal 2 / Final 1 confrontos); mudaram: First Round (13/02 to 05/03) → Primeira fase (53); Third Round (16/04 to 30/04) → Oitavas de final (16)
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Sport
 - 1 datas corrigidas (datas_corrigidas.csv; ex.: Corinthians x Botafogo 2008-05-29 -> 2008-05-28, Bola n@ Área e transfermarkt (QC-004))
 
 ### 2009
 
 - 6 disputas de pênaltis tiradas do placar do ogol ou da nota da página (revisão CB-008)
-- fases pela chave do mata-mata (Primeira fase 32 / Segunda fase 16 / Oitavas de final 8 / Quartas de final 4 / Semifinal 2 / Final 1 confrontos); mudaram: First Round (18/02 to 19/03) → Primeira fase (56); First Round (18/02 to 19/03) → Segunda fase (29); First Round (18/02 to 19/03) → Oitavas de final (16); First Round (18/02 to 19/03) → Quartas de final (8)
+- fases pela chave do mata-mata (Primeira fase 32 / Segunda fase 16 / Oitavas de final 8 / Quartas de final 4 / Semifinal 2 / Final 1 confrontos); mudaram: First Round (18/02 to 19/03) → Primeira fase (56); Third Round → Oitavas de final (16)
 - 1 datas corrigidas (datas_corrigidas.csv; ex.: Fluminense x Águia 2009-04-22 -> 2009-04-23, ogol e Bola n@ Área contra a RSSSF (QC-006))
 
 ### 2010
 
 - 2 disputas de pênaltis tiradas do placar do ogol ou da nota da página (revisão CB-008)
-- fases pela chave do mata-mata (Primeira fase 32 / Segunda fase 16 / Oitavas de final 8 / Quartas de final 4 / Semifinal 2 / Final 1 confrontos); mudaram: First Round (10/02 to 10/03) → Primeira fase (56); Segunda fase → Oitavas de final (16)
+- fases pela chave do mata-mata (Primeira fase 32 / Segunda fase 16 / Oitavas de final 8 / Quartas de final 4 / Semifinal 2 / Final 1 confrontos); mudaram: First Round (10/02 to 10/03) → Primeira fase (56); Third Round → Oitavas de final (16)
 
 ### 2011
 
 - jogo só no ogol, incluído em First Round (16/02 to 03/03): Botafogo 1-0 River Plate-SE (2011-03-02)
 - 1 disputas de pênaltis tiradas do placar do ogol ou da nota da página (revisão CB-008)
-- fases pela chave do mata-mata (Primeira fase 32 / Segunda fase 16 / Oitavas de final 8 / Quartas de final 4 / Semifinal 2 / Final 1 confrontos); mudaram: First Round (16/02 to 03/03) → Primeira fase (54); First Round (16/02 to 03/03) → Segunda fase (27); First Round (16/02 to 03/03) → Oitavas de final (16); First Round (16/02 to 03/03) → Quartas de final (8)
+- fases pela chave do mata-mata (Primeira fase 32 / Segunda fase 16 / Oitavas de final 8 / Quartas de final 4 / Semifinal 2 / Final 1 confrontos); mudaram: First Round (16/02 to 03/03) → Primeira fase (54); Third Round (13/04 to 28/04) → Oitavas de final (16)
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Vasco
 
 ### 2012
 
 - jogo só no ogol, incluído em Primeira fase: 4 de Julho 0-2 Sport (2012-03-15)
 - 3 disputas de pênaltis tiradas do placar do ogol ou da nota da página (revisão CB-008)
-- fases pela chave do mata-mata (Primeira fase 32 / Segunda fase 16 / Oitavas de final 8 / Quartas de final 4 / Semifinal 2 / Final 1 confrontos); mudaram: First Round (07/03 to 22/03) → Primeira fase (52); First Round (07/03 to 22/03) → Segunda fase (29); First Round (07/03 to 22/03) → Oitavas de final (16); First Round (07/03 to 22/03) → Quartas de final (8); First Round (07/03 to 22/03) → Semifinal (4); First Round (07/03 to 22/03) → Final (2)
+- fases pela chave do mata-mata (Primeira fase 32 / Segunda fase 16 / Oitavas de final 8 / Quartas de final 4 / Semifinal 2 / Final 1 confrontos); mudaram: First Round (07/03 to 22/03) → Primeira fase (52); Third Round (25/04 to 09/05) → Oitavas de final (16)
 - 1 datas corrigidas (datas_corrigidas.csv; ex.: Grêmio x Fortaleza 2012-05-09 -> 2012-05-10, ogol e Bola n@ Área contra a RSSSF (QC-006))
 
 ### 2013
 
 - placar diferente no ogol — ASA x Flamengo (2013-07-10): RSSSF 0-1, ogol 0-2; fica o do ogol
 - 7 disputas de pênaltis tiradas do placar do ogol ou da nota da página (revisão CB-008)
-- fases pela chave do mata-mata (Fase preliminar 1 / Primeira fase 40 / Segunda fase 20 / Terceira fase 10 / Oitavas de final 8 / Quartas de final 4 / Semifinal 2 / Final 1 confrontos); mudaram: First Round (03/04 to 25/04) → Primeira fase (69); First Round (03/04 to 25/04) → Segunda fase (37); First Round (03/04 to 25/04) → Terceira fase (20); First Round (03/04 to 25/04) → Oitavas de final (16); First Round (03/04 to 25/04) → Quartas de final (8); First Round (03/04 to 25/04) → Semifinal (4); Preliminary Phase → Fase preliminar (2)
+- fases pela chave do mata-mata (Fase preliminar 1 / Primeira fase 40 / Segunda fase 20 / Terceira fase 10 / Oitavas de final 8 / Quartas de final 4 / Semifinal 2 / Final 1 confrontos); mudaram: First Round (03/04 to 25/04) → Primeira fase (69); Third Round (03/07 to 24/07) → Terceira fase (20); Preliminary Phase → Fase preliminar (2)
 
 ### 2014
 
@@ -360,12 +360,12 @@ até 10 dias de diferença), vale o ogol: a RSSSF escreve o confronto do ponto d
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 2 jogos (ex.: Londrina x Criciúma, ogol 2014-03-19); fica a do ogol
 - jogo só no ogol, incluído em Primeira fase: Princesa 3-1 Brasiliense (2014-04-17)
 - jogo só no ogol, incluído em Primeira fase: Brasiliense 4-2 Princesa (2014-04-24)
-- jogo só no ogol, incluído em Third Round: Atlético-MG 2-0 Cruzeiro (2014-11-13)
-- jogo só no ogol, incluído em Third Round: Cruzeiro 0-1 Atlético-MG (2014-11-27)
+- jogo só no ogol, incluído em Semifinals: Atlético-MG 2-0 Cruzeiro (2014-11-13)
+- jogo só no ogol, incluído em Semifinals: Cruzeiro 0-1 Atlético-MG (2014-11-27)
 - 5 disputas de pênaltis tiradas do placar do ogol ou da nota da página (revisão CB-008)
 - jogo corrigido à mão — Atlético-MG x Cruzeiro: o ogol dá o dia seguinte (jogo à noite no Brasil); data da Wikipédia pt e en (revisão CB-010)
 - jogo corrigido à mão — Cruzeiro x Atlético-MG: o ogol dá o dia seguinte (jogo à noite no Brasil); data da Wikipédia pt e en (revisão CB-010)
-- fases pela chave do mata-mata (Fase preliminar 1 / Primeira fase 40 / Segunda fase 20 / Terceira fase 10 / Oitavas de final 8 / Quartas de final 4 / Semifinal 2 / Final 1 confrontos); mudaram: First Round (03/04 to 25/04) → Primeira fase (69); First Round (03/04 to 25/04) → Segunda fase (37); Third Round → Terceira fase (20); Third Round → Oitavas de final (15); Third Round → Quartas de final (8); Third Round → Semifinal (4); Preliminary Phase → Fase preliminar (2); Third Round → Final (2)
+- fases pela chave do mata-mata (Fase preliminar 1 / Primeira fase 40 / Segunda fase 20 / Terceira fase 10 / Oitavas de final 8 / Quartas de final 4 / Semifinal 2 / Final 1 confrontos); mudaram: First Round (03/04 to 25/04) → Primeira fase (69); Third Round → Terceira fase (20); Preliminary Phase → Fase preliminar (2); Semifinal → Final (2)
 - 6 datas corrigidas (datas_corrigidas.csv; ex.: Naviraiense x Avaí 2014-04-02 -> 2014-04-03, Bola n@ Área e transfermarkt (QC-004))
 
 ### 2015
@@ -393,7 +393,7 @@ até 10 dias de diferença), vale o ogol: a RSSSF escreve o confronto do ponto d
 - 9 disputas de pênaltis tiradas do placar do ogol ou da nota da página (revisão CB-008)
 - jogo corrigido à mão — Santos x Palmeiras: o ogol dá o dia seguinte (jogo à noite no Brasil); data da Wikipédia pt e en (revisão CB-010)
 - jogo corrigido à mão — Palmeiras x Santos: o ogol dá o dia seguinte (jogo à noite no Brasil); data da Wikipédia pt e en (revisão CB-010)
-- fases pela chave do mata-mata (Fase preliminar 1 / Primeira fase 40 / Segunda fase 20 / Terceira fase 10 / Oitavas de final 8 / Quartas de final 4 / Semifinal 2 / Final 1 confrontos); mudaram: First Round → Primeira fase (68); First Round → Segunda fase (36); Third Round → Terceira fase (20); Third Round → Oitavas de final (16); Quartas de final → Semifinal (4); Preliminary Phase → Fase preliminar (2)
+- fases pela chave do mata-mata (Fase preliminar 1 / Primeira fase 40 / Segunda fase 20 / Terceira fase 10 / Oitavas de final 8 / Quartas de final 4 / Semifinal 2 / Final 1 confrontos); mudaram: First Round → Primeira fase (68); Third Round → Terceira fase (20); Preliminary Phase → Fase preliminar (2)
 - 13 datas corrigidas (datas_corrigidas.csv; ex.: Princesa x Figueirense 2015-03-19 -> 2015-03-18, Bola n@ Área e transfermarkt (QC-004))
 
 ### 2016
@@ -405,14 +405,14 @@ até 10 dias de diferença), vale o ogol: a RSSSF escreve o confronto do ponto d
 - jogo só no ogol, incluído em Primeira fase: Princesa 1-2 Chapecoense (2016-04-06)
 - jogo só no ogol, incluído em Primeira fase: Chapecoense 2-0 Princesa (2016-04-15)
 - 6 disputas de pênaltis tiradas do placar do ogol ou da nota da página (revisão CB-008)
-- fases pela chave do mata-mata (Primeira fase 40 / Segunda fase 20 / Terceira fase 10 / Oitavas de final 8 / Quartas de final 4 / Semifinal 2 / Final 1 confrontos); mudaram: First Round (16/03 to 25/05) → Primeira fase (73); First Round (16/03 to 25/05) → Segunda fase (37); Third Round (06 to 27/07) → Terceira fase (20); Third Round (06 to 27/07) → Oitavas de final (16); Third Round (06 to 27/07) → Quartas de final (8)
+- fases pela chave do mata-mata (Primeira fase 40 / Segunda fase 20 / Terceira fase 10 / Oitavas de final 8 / Quartas de final 4 / Semifinal 2 / Final 1 confrontos); mudaram: First Round (16/03 to 25/05) → Primeira fase (73); Third Round (06 to 27/07) → Terceira fase (20)
 - 1 datas corrigidas (datas_corrigidas.csv; ex.: Ceará x Botafogo-PB 2016-07-19 -> 2016-07-20, ogol e Bola n@ Área contra a RSSSF (QC-006))
 
 ### 2017
 
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Sinop x Fluminense, ogol 2017-03-01); fica a do ogol
 - 12 disputas de pênaltis tiradas do placar do ogol ou da nota da página (revisão CB-008)
-- fases pela chave do mata-mata (Primeira fase 40 / Segunda fase 20 / Terceira fase 10 / Quarta fase 5 / Oitavas de final 8 / Quartas de final 4 / Semifinal 2 / Final 1 confrontos); mudaram: First Round (08 to 15/02) → Primeira fase (40); First Round (08 to 15/02) → Segunda fase (20); First Round (08 to 15/02) → Terceira fase (20); First Round (08 to 15/02) → Quarta fase (10)
+- fases pela chave do mata-mata (Primeira fase 40 / Segunda fase 20 / Terceira fase 10 / Quarta fase 5 / Oitavas de final 8 / Quartas de final 4 / Semifinal 2 / Final 1 confrontos); mudaram: First Round (08 to 15/02) → Primeira fase (40); Third Round (08 to 15/03) → Terceira fase (20); Fourth Round (05 to 19/04) → Quarta fase (10)
 - 2 datas corrigidas (datas_corrigidas.csv; ex.: Brusque x Remo 2017-02-15 -> 2017-02-16, ogol e Bola n@ Área contra a RSSSF (QC-006))
 
 ### 2018
@@ -420,7 +420,7 @@ até 10 dias de diferença), vale o ogol: a RSSSF escreve o confronto do ponto d
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Grêmio x Goiás, ogol 2018-05-09); fica a do ogol
 - jogo só no ogol, incluído em 1/8 Finals: Palmeiras 1-1 América-MG (2018-05-24)
 - 11 disputas de pênaltis tiradas do placar do ogol ou da nota da página (revisão CB-008)
-- fases pela chave do mata-mata (Primeira fase 40 / Segunda fase 20 / Terceira fase 10 / Quarta fase 5 / Oitavas de final 8 / Quartas de final 4 / Semifinal 2 / Final 1 confrontos); mudaram: First Round → Primeira fase (40); First Round → Segunda fase (20); Third Round → Terceira fase (20); Fourth Round → Quarta fase (10)
+- fases pela chave do mata-mata (Primeira fase 40 / Segunda fase 20 / Terceira fase 10 / Quarta fase 5 / Oitavas de final 8 / Quartas de final 4 / Semifinal 2 / Final 1 confrontos); mudaram: First Round → Primeira fase (40); Third Round → Terceira fase (20); Fourth Round → Quarta fase (10)
 - 1 datas corrigidas (datas_corrigidas.csv; ex.: Palmeiras x América-MG 2018-05-24 -> 2018-05-23, Bola n@ Área e transfermarkt (QC-004))
 
 ### 2019
@@ -446,7 +446,7 @@ até 10 dias de diferença), vale o ogol: a RSSSF escreve o confronto do ponto d
 
 - jogo só no ogol, incluído em 2a Fase: Botafogo-SP 0-2 Santos (2023-04-11)
 - 15 disputas de pênaltis tiradas do placar do ogol ou da nota da página (revisão CB-008)
-- fases pela chave do mata-mata (Primeira fase 40 / Segunda fase 20 / Terceira fase 16 / Oitavas de final 8 / Quartas de final 4 / Semifinal 2 / Final 1 confrontos); mudaram: Segunda fase → Terceira fase (32); Quartas de final → Semifinal (4)
+- fases pela chave do mata-mata (Primeira fase 40 / Segunda fase 20 / Terceira fase 16 / Oitavas de final 8 / Quartas de final 4 / Semifinal 2 / Final 1 confrontos); mudaram: Segunda fase → Terceira fase (32)
 
 ### 2024
 

@@ -316,6 +316,9 @@ def sem_sumulas(jogos: list) -> list:
 
 # correções de cada página da revisão de 23/12 (item 1), com o motivo
 _POR_PAGINA: list[tuple[str, list]] = [
+    # 1925: a data da ficha do Engenho de Dentro 5-0 Americano ("08 / 11 / 1925 (Rua João Pinheiro)") não era lida; o jogo
+    # herdava o 20/12 de uma linha engolida pelos autores de cima e, sem ela (revisão de 23/12, item 8), ficava sem data
+    ("rj1925.htm", [(r"(?m)^08 / 11 / 1925 \(Rua João Pinheiro\)[ \t]*$", "[Nov 8, 1925]", "data da ficha do jogo")]),
     # 1909 e 1910: quatro W.O. com a data na frente ("[Oct 03] América 0-wo Mangueira") que não eram lidos e faltavam no
     # pacote (os outros W.O. dessas páginas vêm do ogol e do Futebol Nacional); o "WO" marca quem faltou (revisão de 23/12)
     ("rj1909.htm", [(r"(?m)^[ \t]*(\[Oct 03\]|\[Oct 10\])[ \t]+(América|Fluminense) 0-wo Mangueira[ \t]*$",

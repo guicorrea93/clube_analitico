@@ -45,7 +45,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1938 | RSSSF | 11 | 43 (0) | 186 | 0 | 0 / 1 | Ferroviário-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1939 | RSSSF | 8 | 46 (0) | 210 | 0 | 2 / 0 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1940 | RSSSF | 7 | 41 (0) | 172 | 0 | 1 / 2 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1941 | RSSSF | 9 | 43 (0) | 179 | 0 | 2 / 1 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1941 | RSSSF | 9 | 43 (0) | 179 | 0 | 1 / 2 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1942 | RSSSF | 7 | 65 (0) | 298 | 0 | 0 / 3 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1943 | RSSSF | 7 | 43 (0) | 174 | 0 | 5 / 0 | Athletico-PR | RSSSF (classificação geral publicada) |
 | 1944 | RSSSF | 6 | 29 (0) | 144 | 0 | 1 / 0 | Ferroviário-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -96,7 +96,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1989 | RSSSF | 18 | 233 (0) | 486 | 0 | 1 / 1 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1990 | RSSSF | 22 | 273 (0) | 583 | 0 | 3 / 5 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1991 | RSSSF | 24 | 369 (0) | 751 | 0 | 3 / 7 | Paraná | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1992 | RSSSF | 20 | 233 (0) | 534 | 16 | 4 / 1 | Londrina | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1992 | RSSSF | 20 | 233 (0) | 534 | 18 | 6 / 2 | Londrina | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1993 | RSSSF | 20 | 281 (0) | 620 | 0 | 7 / 1 | Paraná | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1994 | RSSSF | 20 | 213 (0) | 505 | 0 | 0 / 0 | Paraná | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1995 | RSSSF | 21 | 297 (0) | 734 | 0 | 1 / 2 | Paraná | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -563,6 +563,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 1941
 
 - tabela publicada x jogos — Primeira fase / -: Ferroviário-PR tabela [6, 1, 1, 4, 8, 18] jogos [6, 1, 1, 4, 8, 16] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Primeira fase / -: Coritiba tabela [14, 10, 3, 1, 39, 18] jogos [15, 11, 3, 1, 54, 21] — a tabela conta 14 jogos e as fontes trazem 15
+- tabela publicada x jogos — Primeira fase / -: Athletico-PR tabela [14, 8, 1, 5, 29, 17] jogos [13, 8, 1, 4, 29, 16] — a tabela conta 14 jogos e as fontes trazem 13
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Antoninense
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Britânia
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Coritiba
@@ -2792,10 +2794,8 @@ colocado será rebaixad" na página, mas União Beltrão joga a edição seguint
 
 ### 1992
 
-- tabela publicada x jogos — 2º Turno / -: Paraná tabela [6, 5, 0, 1, 15, 8] jogos [27, 19, 3, 5, 48, 22] — a tabela conta 6 jogos e as fontes trazem 27
-- tabela publicada x jogos — 2º Turno / -: Londrina tabela [6, 3, 1, 2, 7, 5] jogos [30, 11, 15, 4, 38, 24] — a tabela conta 6 jogos e as fontes trazem 30
-- tabela publicada x jogos — 2º Turno / -: Operário-PR tabela [6, 2, 1, 3, 5, 7] jogos [25, 14, 4, 7, 35, 20] — a tabela conta 6 jogos e as fontes trazem 25
-- tabela publicada x jogos — 2º Turno / -: Cascavel tabela [6, 1, 0, 5, 4, 11] jogos [25, 9, 6, 10, 25, 30] — a tabela conta 6 jogos e as fontes trazem 25
+- tabela publicada x jogos — CLASSIFICAÇÃO DO RETURNO / GRUPO A - AIRTON MAGANHOTO: Comercial-PR tabela [9, 0, 1, 8, 4, 23] jogos [9, 0, 2, 7, 4, 22] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — CLASSIFICAÇÃO DO RETURNO / GRUPO B - OSMAR ZIMMERMANN: Comercial-PR tabela [19, 2, 5, 12, 10, 33] jogos [19, 2, 6, 11, 10, 32] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): APUCARANA
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): COMERCIAL
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): CORITIBA
@@ -2821,8 +2821,9 @@ colocado será rebaixad" na página, mas União Beltrão joga a edição seguint
 - 191 datas corrigidas (datas_corrigidas.csv; ex.: Coritiba x Platinense  -> 1992-06-14, Futebol Nacional (jogo sem data na página; BRAPR1-005))
 - 30 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 - 12 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Cascavel 1-1 Batel
-- 2º Turno / GRUPO B: Athletico-PR +1 ponto(s) (tabela da página: 10 pontos com 4 V e 1 E; punição ou bônus)
-- 2º Turno / GRUPO B: Coritiba +1 ponto(s) (tabela da página: 5 pontos com 2 V e 0 E; punição ou bônus)
+- Segunda fase / GRUPO B: Athletico-PR +1 ponto(s) (tabela da página: 10 pontos com 4 V e 1 E; punição ou bônus)
+- Segunda fase / GRUPO B: Coritiba +1 ponto(s) (tabela da página: 5 pontos com 2 V e 0 E; punição ou bônus)
+- classificação geral da página: Pato Branco -5 ponto(s) no total (6 pontos com 3 V e 5 E)
 - "Os quatro piores disputam um Quadrangular para dec" na página, mas Batel joga a edição seguinte: não marcado
 - "Os quatro piores disputam um Quadrangular para dec" na página, mas Foz do Iguaçu EC joga a edição seguinte: não marcado
 - rebaixados pela regra escrita na página (os últimos da classificação final): Comercial-PR

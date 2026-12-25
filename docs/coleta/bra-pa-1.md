@@ -1153,10 +1153,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Fase final / -: Tuna Luso tabela [3, 1, 1, 1, 3, 2] jogos [6, 1, 4, 1, 5, 8] — a tabela conta 3 jogos e as fontes trazem 6
 - tabela publicada x jogos — Fase final / -: Izabelense tabela [3, 0, 3, 0, 5, 5] jogos [6, 0, 5, 1, 7, 9] — a tabela conta 3 jogos e as fontes trazem 6
 - tabela publicada x jogos — Fase final / -: Paysandu tabela [3, 0, 2, 1, 3, 4] jogos [6, 0, 4, 2, 3, 5] — a tabela conta 3 jogos e as fontes trazem 6
-- tabela publicada x jogos — Fase final / -: Remo tabela [3, 1, 2, 0, 2, 2] jogos [22, 18, 4, 0, 44, 4] — a tabela conta 3 jogos e as fontes trazem 22
-- tabela publicada x jogos — Fase final / -: Tuna Luso tabela [3, 1, 1, 1, 3, 2] jogos [22, 11, 7, 4, 39, 20] — a tabela conta 3 jogos e as fontes trazem 22
-- tabela publicada x jogos — Fase final / -: Izabelense tabela [3, 0, 3, 0, 5, 5] jogos [22, 9, 9, 4, 38, 19] — a tabela conta 3 jogos e as fontes trazem 22
-- tabela publicada x jogos — Fase final / -: Paysandu tabela [3, 0, 2, 1, 3, 4] jogos [22, 10, 8, 4, 32, 11] — a tabela conta 3 jogos e as fontes trazem 22
+- tabela publicada x jogos — Fase final / -: Remo tabela [3, 1, 2, 0, 2, 2] jogos [6, 3, 3, 0, 9, 2] — a tabela conta 3 jogos e as fontes trazem 6
+- tabela publicada x jogos — Fase final / -: Tuna Luso tabela [3, 1, 1, 1, 3, 2] jogos [6, 1, 4, 1, 5, 8] — a tabela conta 3 jogos e as fontes trazem 6
+- tabela publicada x jogos — Fase final / -: Izabelense tabela [3, 0, 3, 0, 5, 5] jogos [6, 0, 5, 1, 7, 9] — a tabela conta 3 jogos e as fontes trazem 6
+- tabela publicada x jogos — Fase final / -: Paysandu tabela [3, 0, 2, 1, 3, 4] jogos [6, 0, 4, 2, 3, 5] — a tabela conta 3 jogos e as fontes trazem 6
 - tabela publicada x jogos — Fase final / -: Remo tabela [22, 19, 3, 0, 44, 4] jogos [22, 18, 4, 0, 44, 4] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: Tuna Luso tabela [22, 11, 6, 5, 39, 20] jogos [22, 11, 7, 4, 39, 20] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Izabelense

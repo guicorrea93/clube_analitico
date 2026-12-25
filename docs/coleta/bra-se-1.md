@@ -46,7 +46,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1948 | RSSSF | 13 | 50 (0) | 244 | 0 | 0 / 1 | Vasco-SE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1949 | RSSSF | 15 | 52 (0) | 204 | 0 | 0 / 1 | Palestra-SE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1950 | RSSSF | 14 | 28 (0) | 121 | 0 | 1 / 0 | Passagem | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1951 | RSSSF | 13 | 59 (0) | 250 | 0 | 1 / 0 | Confiança | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1951 | RSSSF | 13 | 62 (0) | 262 | 0 | 1 / 0 | Confiança | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1952 | RSSSF | 10 | 59 (0) | 215 | 0 | 2 / 0 | Cotinguiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1953 | RSSSF | 14 | 74 (0) | 241 | 0 | 3 / 3 | Vasco-SE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1954 | RSSSF | 10 | 64 (0) | 132 | 19 | 0 / 2 | Confiança | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -384,7 +384,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Rio Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Branco-SE)
 - Socialista — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Socialista)
 - Vasco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vasco-SE)
-- vice pela Wikipédia: Passagem (Wikipédia e Futebol Nacional (Passagem, campeão do interior); o 2º da tabela é o Olímpico)
 
 ### 1952
 

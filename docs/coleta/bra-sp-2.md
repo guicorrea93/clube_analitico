@@ -146,7 +146,7 @@ O Oeste aparece com a cidade de hoje (Osasco); até 2016 o clube era de Itápoli
 
 ### 1949
 
-- AA Orlândia (Orlândia) — clube que o ogol não tem; entra só pela RSSSF
+- sem ocorrências
 
 ### 1950
 
@@ -323,15 +323,16 @@ O Oeste aparece com a cidade de hoje (Osasco); até 2016 o clube era de Itápoli
 
 ### 1982
 
+- Cruzeiro (Cruzeiro) — clube que o ogol não tem; entra só pela RSSSF
 - Araçatuba (Fase final ) — sem clube da 1ª fase com esse nome
 
 ### 1983
 
-- sem ocorrências
+- Cruzeiro (Cruzeiro) — clube que o ogol não tem; entra só pela RSSSF
 
 ### 1984
 
-- sem ocorrências
+- Cruzeiro (Cruzeiro) — clube que o ogol não tem; entra só pela RSSSF
 
 ### 1985
 

@@ -7,7 +7,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 - **Edições:** 34, de 1993 a 2026.
 - **Jogos:** 1874; **gols:** 5091; **gols com autor:** 1818 (36%); **cartões:** 0.
 - **Clubes:** 31; **artilheiros:** 31 temporadas com artilheiro (35 linhas, com empates).
-- **Classificação final:** 34 temporadas; **rodada a rodada:** 14 temporadas.
+- **Classificação final:** 34 temporadas; **rodada a rodada:** 15 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 647 linhas.
 - **No banco (`db/futebol.db`):** não.
 - **Observação da competição:** 1ª divisão do Tocantins, de 1993 a 2026 (as edições profissionais, as que a Federação Tocantinense reconhece; as amadoras de 1989-1992 ficam de fora).

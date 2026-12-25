@@ -10,8 +10,9 @@ Para o agente de coleta Brasil (agente 2) que for continuar este trabalho. Leia 
 Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
 Última atualização: 25/12/2026 (revisão de 23/12, item 2: rebaixados pelo texto da página; item 3: punições e bônus
-pelas tabelas publicadas; item 5: datas; item 6: junção com o ogol; item 7: fases e classificação; seção 6, "Rebaixados pelo texto da página",
-"Punições e bônus pelas tabelas publicadas", "Datas", "Junção com o ogol" e "Fases e classificação"). Antes: 23/12/2026 (Potiguar, `bra-rn-1`; RC5-100; D-67; CL4-022 e amistosos do Catarinense; RC5-009; Paraibano, `bra-pb-1`; Maranhense, `bra-ma-1`; Sergipano, `bra-se-1`; Sul-Mato-Grossense, `bra-ms-1`; Brasiliense, `bra-df-1`; Roraimense, `bra-rr-1`; Rondoniense, `bra-ro-1`; Acreano, `bra-ac-1`; Piauiense, `bra-pi-1`; Tocantinense, `bra-to-1`; Amapaense, `bra-ap-1`; Capixaba, `bra-es-1`; páginas do Internet Archive conferidas com o site; revisão de 23/12, itens 1 e 4 (linhas não lidas, pênaltis e
+pelas tabelas publicadas; item 5: datas; item 6: junção com o ogol; item 7: fases e classificação; item 8: vice; seção 6, "Rebaixados pelo texto da página",
+"Punições e bônus pelas tabelas publicadas", "Datas", "Junção com o ogol", "Fases e classificação" e "Vice e linhas que o
+leitor engolia"). Antes: 23/12/2026 (Potiguar, `bra-rn-1`; RC5-100; D-67; CL4-022 e amistosos do Catarinense; RC5-009; Paraibano, `bra-pb-1`; Maranhense, `bra-ma-1`; Sergipano, `bra-se-1`; Sul-Mato-Grossense, `bra-ms-1`; Brasiliense, `bra-df-1`; Roraimense, `bra-rr-1`; Rondoniense, `bra-ro-1`; Acreano, `bra-ac-1`; Piauiense, `bra-pi-1`; Tocantinense, `bra-to-1`; Amapaense, `bra-ap-1`; Capixaba, `bra-es-1`; páginas do Internet Archive conferidas com o site; revisão de 23/12, itens 1 e 4 (linhas não lidas, pênaltis e
 prorrogação; seção 6, "Linhas que o leitor não lê"); seção 3, item 1).
 
 **Documentação completa:** `coleta/comum/documentacao/`. Tem o índice (`README.md`) e uma ficha por competição, com:
@@ -1163,6 +1164,18 @@ paralelo, um lê o arquivo no meio da gravação do outro (JSONDecodeError).
   tem a "FINAL STAGE" (triangular dos vencedores dos turnos) à parte do 3º turno, e o vice é o Maranhão
   (`VICE_PELA_TABELA`; BRMA1-001 e BRMA1-002). 1927 e 1928: vice pela Wikipédia e pela linha "(AMEA)" do resumo do
   Futebol Nacional, que tem duas linhas nesses anos (BRMA1-007).
+
+**Vice e linhas que o leitor engolia (revisão de 23/12, item 8)**
+- **Quando a página traz a final, ela vence as listas.** O RN 2002 tinha o vice ABC em `VICES_MANUAIS` (lista da RSSSF e
+  Futebol Nacional), mas a página dá a final Coríntians x América; a entrada saiu (BRRN1-001). As outras edições em que o
+  vice não é o outro finalista têm motivo escrito (GO 2000, MT 2001, PA 1924, PB 2011, RR 2003, SC 1960).
+- **A continuação dos autores dos gols (`rsssf.ler`)** só vale com o colchete aberto de fato e para numa linha que abre
+  outro bloco (`_abre_bloco`: rodada, grupo, título, tabela, data, linha de tabela, jogo). Antes, todo texto que não
+  terminava em "]" puxava as linhas de baixo, e o leitor engolia títulos, rodadas, tabelas e jogos (PR 1992, RS 2008,
+  MS 1988, RN 1930, PB 1956, PE 1986, AL 1988, RJ 1924; as punições do MA 1988 e do PR 1992).
+- **Linha perdida:** `CARA_DE_JOGO` pega também o placar com marca de nota ("2-1*") e a série de dois ou três jogos
+  numa linha. Achou: GO 1998 (três séries das quartas), PI 2006 (final do 2º turno), RN 2002 (semifinal), SE 1951 (final).
+- **W.O. do ogol no RJ (`wo_do_ogol`):** o vencedor sai da tabela que tem os clubes dos W.O., não só da maior.
 
 ## 7. Decisões do Guilherme já tomadas
 

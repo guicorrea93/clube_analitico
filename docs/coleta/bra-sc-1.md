@@ -1798,6 +1798,12 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Lages — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Lages)
 - Marcílio Dias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
 - Tubarão — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Tubarão FC)
+- datas_corrigidas.csv: Joinville x Chapecoense achado pelo confronto e o placar (data no pacote 2000-05-24, na linha 2000-05-21) -> 2000-05-24
+- datas_corrigidas.csv: Criciúma x Fraiburgo achado pelo confronto e o placar (data no pacote 2000-05-24, na linha 2000-05-21) -> 2000-05-24
+- datas_corrigidas.csv: Marcílio Dias x Avaí/Kindermann achado pelo confronto e o placar (data no pacote 2000-05-24, na linha 2000-05-21) -> 2000-05-24
+- datas_corrigidas.csv: Lages x Figueirense achado pelo confronto e o placar (data no pacote 2000-05-24, na linha 2000-05-21) -> 2000-05-24
+- datas_corrigidas.csv: Avaí x Tubarão FC achado pelo confronto e o placar (data no pacote 2000-05-24, na linha 2000-05-21) -> 2000-05-24
+- datas_corrigidas.csv: Brusque x Atlético Alto Vale achado pelo confronto e o placar (data no pacote 2000-05-24, na linha 2000-05-21) -> 2000-05-24
 - 6 datas corrigidas (datas_corrigidas.csv; ex.: Joinville x Chapecoense 2000-05-21 -> 2000-05-24, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 
 ### 2001

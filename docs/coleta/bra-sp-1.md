@@ -82,7 +82,7 @@ como na RSSSF.
 | 1937 | RSSSF + ogol | 10 | 60 (60) | 216 | 0 | 1 / 1 | Corinthians | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 1938 | RSSSF + ogol | 11 | 55 (56) | 211 | 0 | 0 / 1 | Corinthians | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 1939 | RSSSF + ogol | 11 | 110 (110) | 430 | 0 | 0 / 1 | Corinthians | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1940 | RSSSF + ogol | 11 | 110 (110) | 481 | 0 | 0 / 0 | Palmeiras | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 1940 | RSSSF + ogol | 11 | 110 (110) | 481 | 0 | 0 / 1 | Palmeiras | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 1941 | RSSSF + ogol | 11 | 110 (110) | 504 | 0 | 0 / 1 | Corinthians | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 1942 | RSSSF + ogol | 11 | 110 (100) | 571 | 0 | 0 / 1 | Palmeiras | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 1943 | RSSSF + ogol | 11 | 110 (110) | 498 | 0 | 0 / 1 | São Paulo | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
@@ -626,7 +626,10 @@ como na RSSSF.
 
 ### 1940
 
-- sem ocorrências
+- tabela publicada x jogos — Fase única / -: Portuguesa tabela [20, 13, 4, 3, 46, 24] jogos [20, 13, 4, 3, 47, 25] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Fase única / -: São Paulo tabela [20, 5, 6, 9, 44, 50] jogos [20, 9, 1, 10, 42, 41] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Fase única / -: Comercial Paulistano tabela [20, 3, 3, 14, 25, 72] jogos [20, 3, 3, 14, 27, 72] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Fase única / -: Juventus-SP tabela [20, 3, 1, 16, 29, 68] jogos [20, 3, 1, 16, 29, 70] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 
 ### 1941
 

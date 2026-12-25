@@ -42,9 +42,9 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 | 1921 | RSSSF + ogol | 14 | 87 (44) | 338 | 0 | 2 / 1 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1922 | RSSSF + ogol | 14 | 86 (43) | 311 | 0 | 0 / 2 | América-RJ | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1923 | RSSSF + ogol | 16 | 114 (57) | 455 | 0 | 1 / 1 | Vasco | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1924 LMDT | RSSSF + ogol | 23 | 153 (156) | 542 | 2 | 1 / 1 | Vasco | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1924 LMDT | RSSSF + ogol | 23 | 153 (156) | 542 | 2 | 1 / 2 | Vasco | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1924 AMEA | RSSSF + ogol | 8 | 57 (56) | 266 | 0 | 1 / 0 | Fluminense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1925 | RSSSF + ogol | 12 | 91 (90) | 395 | 2 | 0 / 0 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1925 | RSSSF + ogol | 12 | 91 (90) | 395 | 2 | 1 / 0 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1926 | RSSSF + ogol | 10 | 91 (90) | 478 | 0 | 0 / 1 | São Cristóvão | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1927 | RSSSF + ogol | 10 | 90 (90) | 468 | 0 | 1 / 0 | Flamengo | RSSSF (classificação geral publicada) |
 | 1928 | RSSSF + ogol | 11 | 100 (100) | 421 | 0 | 0 / 1 | América-RJ | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -52,7 +52,7 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 | 1930 | RSSSF + ogol | 11 | 111 (110) | 454 | 0 | 0 / 1 | Botafogo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1931 | RSSSF + ogol | 11 | 113 (113) | 449 | 0 | 0 / 1 | América-RJ | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1932 | RSSSF + ogol | 12 | 133 (132) | 568 | 0 | 0 / 1 | Botafogo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1933 AMEA | RSSSF + ogol | 13 | 96 (90) | 442 | 0 | 0 / 0 | Botafogo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1933 AMEA | RSSSF + ogol | 13 | 97 (90) | 442 | 0 | 0 / 1 | Botafogo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1933 LCF | RSSSF + ogol | 6 | 30 (30) | 113 | 0 | 0 / 1 | Bangu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1934 AMEA | RSSSF + ogol | 10 | 39 (41) | 179 | 0 | 0 / 2 | Botafogo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1934 LCF | ogol | 7 | 42 (42) | 169 | 0 | 0 / 0 | Vasco | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -64,7 +64,7 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 | 1937 FMD | RSSSF | 8 | 26 (0) | 100 | 0 | 1 / 0 | São Cristóvão | RSSSF (classificação geral publicada) |
 | 1938 | RSSSF + ogol | 9 | 72 (72) | 336 | 0 | 0 / 2 | Fluminense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1939 | RSSSF + ogol | 9 | 108 (108) | 432 | 0 | 1 / 0 | Flamengo | RSSSF (classificação geral publicada) |
-| 1940 | RSSSF + ogol | 9 | 108 (108) | 456 | 0 | 0 / 0 | Fluminense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1940 | RSSSF + ogol | 9 | 108 (108) | 456 | 0 | 1 / 0 | Fluminense | RSSSF (classificação geral publicada) |
 | 1941 | RSSSF + ogol | 10 | 120 (120) | 592 | 0 | 1 / 1 | Fluminense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1942 | RSSSF + ogol | 10 | 135 (135) | 635 | 0 | 1 / 0 | Flamengo | RSSSF (classificação geral publicada) |
 | 1943 | RSSSF + ogol | 10 | 90 (90) | 459 | 0 | 1 / 0 | Flamengo | RSSSF (classificação geral publicada) |
@@ -118,7 +118,7 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 | 1990 | RSSSF + ogol | 12 | 134 (134) | 269 | 0 | 1 / 1 | Botafogo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1991 | RSSSF + ogol | 24 | 260 (135) | 523 | 0 | 1 / 3 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1992 | RSSSF + ogol | 26 | 315 (157) | 659 | 0 | 2 / 2 | Vasco | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1993 | RSSSF + ogol | 24 | 266 (135) | 557 | 0 | 3 / 1 | Vasco | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1993 | RSSSF + ogol | 24 | 266 (135) | 557 | 1 | 3 / 1 | Vasco | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1994 | RSSSF + ogol | 12 | 79 (79) | 179 | 0 | 3 / 0 | Vasco | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1995 | RSSSF + ogol | 17 | 170 (169) | 447 | 5 | 6 / 1 | Fluminense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1996 | RSSSF + ogol | 12 | 132 (132) | 344 | 0 | 4 / 0 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -562,8 +562,13 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 
 ### 1924 LMDT
 
-- tabela publicada x jogos — Primeira fase / Série A: Americano FC Rio tabela [14, 4, 2, 8, 20, 24] jogos [13, 3, 2, 8, 20, 24] — a tabela conta 14 jogos e as fontes trazem 13
-- tabela publicada x jogos — Primeira fase / Série A: Progresso-RJ tabela [14, 0, 2, 12, 11, 32] jogos [13, 0, 2, 11, 11, 32] — a tabela conta 14 jogos e as fontes trazem 13
+- tabela publicada x jogos — Primeira fase / Série A: Villa Isabel tabela [14, 7, 2, 5, 29, 15] jogos [13, 7, 2, 4, 29, 15] — a tabela conta 14 jogos e as fontes trazem 13
+- tabela publicada x jogos — Primeira fase / Série A: Carioca FC tabela [14, 4, 4, 6, 18, 21] jogos [13, 3, 4, 6, 18, 21] — a tabela conta 14 jogos e as fontes trazem 13
+- tabela publicada x jogos — Primeira fase / Série B: São Paulo-Rio tabela [14, 9, 1, 4, 22, 16] jogos [13, 9, 3, 1, 22, 16] — a tabela conta 14 jogos e as fontes trazem 13
+- tabela publicada x jogos — Primeira fase / Série B: Metropolitano-RJ tabela [14, 7, 2, 5, 20, 20] jogos [14, 6, 3, 5, 20, 20] — placar diverge entre RSSSF e ogol em Metropolitano-RJ x São Paulo-Rio (0-0 x None-None) e nenhuma das versões fecha com a tabela; fica a RSSSF
+- tabela publicada x jogos — Primeira fase / Série B: Confiança-RJ tabela [14, 5, 5, 4, 27, 23] jogos [13, 4, 4, 5, 27, 23] — a tabela conta 14 jogos e as fontes trazem 13
+- tabela publicada x jogos — Primeira fase / Série B: Americano FC Rio tabela [14, 4, 2, 8, 20, 24] jogos [13, 3, 2, 8, 20, 24] — a tabela conta 14 jogos e as fontes trazem 13
+- tabela publicada x jogos — Primeira fase / Série B: Progresso-RJ tabela [14, 0, 2, 12, 11, 32] jogos [13, 0, 2, 11, 11, 32] — a tabela conta 14 jogos e as fontes trazem 13
 - W.O. do ogol incluído: Engenho de Dentro x Independência-RJ (1924-07-27), vitória do Engenho de Dentro pela tabela publicada
 - W.O. do ogol incluído: Modesto x Olaria (1924-10-12), vitória do Modesto pela tabela publicada
 - W.O. do ogol incluído: SC Everest-RJ x Olaria (1924-10-19), vitória do SC Everest-RJ pela tabela publicada
@@ -583,7 +588,7 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 - placar diferente no ogol — SC Brasil-RJ x Fluminense (1925-05-24): RSSSF 2-6, ogol 1-6; fica o da RSSSF
 - jogo só no ogol, incluído em Fase única: Fluminense 2-0 América-RJ (1925-11-01)
 - jogo só no ogol, incluído em Fase única: Botafogo 2-0 Bangu (1925-12-20)
-- só na RSSSF (não achado no ogol): Engenho de Dentro 5-0 Americano FC Rio (1925-12-20)
+- só na RSSSF (não achado no ogol): Engenho de Dentro 5-0 Americano FC Rio (1925-11-08)
 - 2 placares corrigidos (placares_corrigidos.csv, Futebol Nacional (WO-0: América não compareceu devido a morte de seu presidente (em acidente de trem); D-59 A, BRARJ1-010))
 
 ### 1926
@@ -670,6 +675,13 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 
 ### 1933 AMEA
 
+- tabela publicada x jogos — Fase única / -: Olaria tabela [18, 10, 3, 5, 55, 32] jogos [19, 10, 4, 5, 57, 34] — a tabela conta 18 jogos e as fontes trazem 19
+- tabela publicada x jogos — Fase única / -: Andarahy tabela [18, 10, 2, 6, 55, 39] jogos [19, 11, 2, 6, 58, 41] — a tabela conta 18 jogos e as fontes trazem 19
+- tabela publicada x jogos — Fase única / -: Engenho de Dentro tabela [18, 7, 5, 6, 38, 33] jogos [19, 8, 5, 6, 40, 34] — a tabela conta 18 jogos e as fontes trazem 19
+- tabela publicada x jogos — Fase única / -: Confiança-RJ tabela [18, 6, 7, 5, 26, 35] jogos [18, 6, 7, 5, 26, 31] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Fase única / -: Cocotá tabela [18, 6, 5, 7, 27, 42] jogos [18, 6, 5, 7, 29, 45] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase única / -: SC Brasil-RJ tabela [18, 4, 3, 11, 34, 41] jogos [18, 3, 3, 12, 33, 47] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase única / -: River-RJ tabela [18, 5, 1, 12, 26, 49] jogos [19, 4, 1, 14, 33, 75] — a tabela conta 18 jogos e as fontes trazem 19
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Carioca
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Flamengo
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): São Cristóvão
@@ -685,9 +697,9 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 - só na RSSSF (não achado no ogol): Engenho de Dentro 2-1 Carioca FC (1933-05-14)
 - só na RSSSF (não achado no ogol): Andarahy 3-2 São Cristóvão (1933-05-14)
 - só na RSSSF (não achado no ogol): River-RJ 1-5 São Cristóvão (1933-05-21)
+- W.O. do ogol incluído: Cocotá x Mavilis (1933-12-03), vitória do Cocotá pela tabela publicada
 - W.O. do ogol sem vencedor que a tabela publicada decida, fica de fora: River-RJ x Cocotá (1933-11-12)
 - W.O. do ogol sem vencedor que a tabela publicada decida, fica de fora: SC Brasil x River-RJ (1933-11-19)
-- W.O. do ogol sem vencedor que a tabela publicada decida, fica de fora: Cocotá x Mavilis (1933-12-03)
 
 ### 1933 LCF
 

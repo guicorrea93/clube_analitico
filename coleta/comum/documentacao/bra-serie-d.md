@@ -8,7 +8,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 - **Jogos:** 6032; **gols:** 14524; **gols com autor:** 11255 (77%); **cartões:** 0.
 - **Clubes:** 333; **artilheiros:** 18 temporadas com artilheiro (23 linhas, com empates).
 - **Classificação final:** 18 temporadas; **rodada a rodada:** 0 temporadas.
-- **Tabelas publicadas guardadas para conferência:** 1541 linhas.
+- **Tabelas publicadas guardadas para conferência:** 1543 linhas.
 - **No banco (`db/futebol.db`):** sim (18 edições, 6032 jogos).
 - **Observação da competição:** Quarta divisão nacional, disputada desde 2009.
 

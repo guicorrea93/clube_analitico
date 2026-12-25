@@ -129,7 +129,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2003 | RSSSF + ogol | 10 | 91 (90) | 267 | 216 | 0 / 2 | Flamengo-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2004 | RSSSF + ogol | 8 | 68 (68) | 179 | 129 | 4 / 0 | Parnaíba | RSSSF (classificação geral publicada) |
 | 2005 | RSSSF + ogol | 8 | 70 (70) | 185 | 37 | 2 / 1 | Parnaíba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2006 | RSSSF + ogol | 10 | 70 (70) | 155 | 20 | 4 / 0 | Parnaíba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2006 | RSSSF + ogol | 10 | 70 (70) | 155 | 21 | 4 / 0 | Parnaíba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2007 | RSSSF + ogol | 8 | 62 (62) | 157 | 0 | 3 / 0 | River-PI | RSSSF (classificação geral publicada) |
 | 2008 | RSSSF + ogol | 8 | 62 (62) | 156 | 0 | 3 / 0 | Barras | RSSSF (classificação geral publicada) |
 | 2009 | RSSSF + ogol | 12 | 100 (100) | 293 | 0 | 12 / 1 | Flamengo-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -141,7 +141,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2015 | RSSSF + ogol | 6 | 36 (36) | 75 | 75 | 2 / 0 | River-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2016 | RSSSF + ogol | 8 | 68 (68) | 168 | 168 | 7 / 1 | River-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2017 | RSSSF + ogol | 7 | 50 (50) | 129 | 123 | 3 / 0 | Altos | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2018 | RSSSF + ogol | 6 | 36 (36) | 92 | 0 | 0 / 0 | Altos | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2018 | RSSSF + ogol | 6 | 36 (36) | 92 | 3 | 0 / 0 | Altos | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2019 | RSSSF + ogol | 6 | 36 (36) | 84 | 78 | 4 / 0 | River-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2020 | RSSSF + ogol | 8 | 58 (58) | 151 | 140 | 2 / 0 | 4 de Julho | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2021 | RSSSF + ogol | 8 | 58 (58) | 147 | 141 | 2 / 0 | Altos | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -717,8 +717,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - placar diferente no ogol — Parnaíba x Flamengo-PI (2006-11-19): RSSSF 4-0, ogol 0-4; fica o da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — 4 de Julho 1-0 Parnaíba: RSSSF 2006-11-26, ogol 2006-11-22; fica a da RSSSF
-- jogo só no ogol, incluído em 2. Turno: River-PI 0-1 Parnaíba (2006-11-03)
-- jogo só no ogol, incluído em 2. Turno: Parnaíba 1-0 River-PI (2006-11-06)
 
 ### 2007
 

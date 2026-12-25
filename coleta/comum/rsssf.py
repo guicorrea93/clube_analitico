@@ -169,7 +169,11 @@ JOGO_CANCELADO = re.compile(r"^(?P<m>\S.*?)\s+(?P<gm>\d+)\s*-\s*(?P<gv>\d+)\s+(?
 # linha com cara de jogo (dois nomes em volta de um placar, de um W.O. ou de "won") que o leitor não leu: vai para NAO_LIDOS
 # (arquivo, número da linha, texto), e o importador para (revisão de 23/12, item 1: "W0-0", "X WO x 0 Y", "[X won]"
 # sumiam sem aviso)
-CARA_DE_JOGO = re.compile(r"^(?:\[[^\]\n]{3,22}\]\s+)?[^\d\[(\s][^\[(]*?[A-Za-zÀ-ú.)]\s+(?:\d{1,2}\s*[-x]\s*\d{1,2}|W[O0]\s*[-x]?\s*\d?|\d\s*[-x]\s*W[O0]|"
+# (também o placar com marca de nota, "2-1*", e a série de dois ou três jogos numa linha, "2-1*  1-0": RN 2002, a semifinal
+# Coríntians x São Gonçalo sumia, e o ogol punha dois jogos errados no lugar; GO 1998, três das quartas; revisão de 23/12,
+# item 8, BRRN1-001)
+CARA_DE_JOGO = re.compile(r"^(?:\[[^\]\n]{3,22}\]\s+)?[^\d\[(\s][^\[(]*?[A-Za-zÀ-ú.)]\s+(?:\d{1,2}\s*[-x]\s*\d{1,2}\*{0,2}"
+                          r"(?:\s+\d{1,2}\s*[-x]\s*\d{1,2}\*{0,2}){0,2}|W[O0]\s*[-x]?\s*\d?|\d\s*[-x]\s*W[O0]|"
                           r"won|bt|beat|awd|w\.o\.?)\s+[A-Za-zÀ-ú]", re.I)
 NAO_LIDOS: list[tuple[str, int, str]] = []
 # jogo com o resultado e sem o placar, e W.O. em outras grafias (revisão de 23/12, item 1): ligado nos estaduais. A linha vira
@@ -204,6 +208,17 @@ FRASE = re.compile(r"(?i)\b(the|stage|phase|due|because|after|both|champions?|th
 
 def _k5(n: str) -> str:
     return re.sub(r"[^a-z]", "", chave(n, estado=True))[:5]
+
+
+def _abre_bloco(s: str) -> bool:
+    """A linha abre outro bloco da página (rodada, grupo, título de fase, tabela, data, linha de tabela ou jogo): não é
+    continuação dos autores de cima."""
+    if re.search(r"\d\s*'|\d+\s*(?:p|pen|og)\b", s):   # minuto de gol: é autor
+        return False
+    curto = len(s) <= 60 and not s.endswith((".", "]", ";", ",")) and not IGNORAR_TITULO.match(s)
+    return bool(RODADA.match(s) or (curto and (GRUPO.search(s) or FASE.search(s)))
+                or re.match(r"^(table|tabela|classifica)", s, re.I) or re.match(r"^\[[^\]]{3,30}\]$", s)
+                or COMECA_COM_POSICAO.match(s) or CARA_DE_JOGO.match(s) or IDA_VOLTA.match(s))
 
 
 def repete_lidos(s: str, jogos: list) -> bool:
@@ -636,7 +651,12 @@ def ler(ano: int, arquivo: str | None = None) -> tuple[list[Jogo], list[Tabela]]
         if s.startswith("[") and ultimo is not None:   # autores dos gols (podem ocupar mais de uma linha)
             ultimo.gols = (ultimo.gols + " " + s).strip()
             continue
-        if ultimo is not None and ultimo.gols.startswith("[") and not ultimo.gols.endswith("]") and not JOGO.match(bruta):
+        # (só com o colchete aberto de fato, e não na linha que abre outro bloco: antes, todo texto que não terminava em "]"
+        # puxava as linhas de baixo, "[*] 1st match abandoned ..." e "[Cristóvão 56'p] - 2nd leg" também, e o leitor engolia
+        # títulos, rodadas, tabelas e jogos: a "SEMIFINAL" do Goiano 1998, a "Championship Finals" do Piauiense e do
+        # Maranhense 2006, jogos do Paranaense 1941 e 2005; revisão de 23/12, item 8)
+        if ultimo is not None and ultimo.gols.startswith("[") and ultimo.gols.count("[") > ultimo.gols.count("]") \
+                and not JOGO.match(bruta) and not _abre_bloco(s):
             ultimo.gols += " " + s   # continuação do colchete
             continue
         if re.match(r"^(moved|postponed|rescheduled) match", s, re.I) or re.match(r"^jogos? adiados?", s, re.I):

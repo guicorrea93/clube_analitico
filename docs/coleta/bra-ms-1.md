@@ -29,7 +29,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1985 | RSSSF | 8 | 64 (0) | 152 | 0 | 4 / 1 | Comercial-MS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1986 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1987 | RSSSF | 8 | 67 (0) | 122 | 0 | 2 / 0 | Comercial-MS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1988 | RSSSF | 10 | 90 (0) | 150 | 0 | 0 / 0 | Operário-MS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1988 | RSSSF | 10 | 90 (0) | 150 | 0 | 0 / 1 | Operário-MS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1989 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1990 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1991 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
@@ -123,7 +123,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1988
 
-- sem ocorrências
+- tabela publicada x jogos — 2º Turno / -: EASA tabela [17, 5, 4, 8, 12, 16] jogos [15, 4, 3, 8, 12, 16] — a tabela conta 17 jogos e as fontes trazem 15
+- tabela publicada x jogos — 2º Turno / -: EC Aquidauana tabela [17, 0, 3, 14, 5, 37] jogos [15, 0, 2, 13, 5, 37] — a tabela conta 17 jogos e as fontes trazem 15
 
 ### 1989
 
@@ -174,6 +175,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo anulado ou cancelado fica de fora: Marítimos 0-3 Ubiratan (1996-05-19) [cancelled: Ubiratan forfeited the tournament]
 - jogo anulado ou cancelado fica de fora: Comercial 2-0 Ubiratan (1996-05-26) [cancelled: Ubiratan forfeited the tournament]
 - jogo anulado ou cancelado fica de fora: Ubiratan - Comercial (1996-06-02) [cancelled: Ubiratan forfeited the tournament; abandoned at halftime in 0-0 due to]
+- jogo anulado ou cancelado fica de fora: Ubiratan - Comercial (1996-06-02) [cancelled: Ubiratan forfeited the tournament; referee by the fans; Ubiratan forfeited]
 - jogo anulado ou cancelado fica de fora: Operário/CG 1-1 Ubiratan (1996-06-09) [cancelled: Ubiratan forfeited the tournament]
 - jogo anulado ou cancelado fica de fora: Ubiratan - Marítimos (1996-06-23) [cancelled: Ubiratan forfeited the tournament]
 - Primeira fase: Operário de Dourados -1 ponto(s) (tabela da página: 2 pontos com 1 V e 0 E; punição ou bônus)

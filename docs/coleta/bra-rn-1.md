@@ -28,13 +28,13 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1925 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1926 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1927 | RSSSF | 4 | 12 (0) | 66 | 0 | 1 / 0 | América-RN | RSSSF (classificação geral publicada) |
-| 1928 | RSSSF | 6 | 13 (0) | 84 | 0 | 1 / 0 | ABC | RSSSF (classificação geral publicada) |
+| 1928 | RSSSF | 6 | 15 (0) | 84 | 0 | 1 / 0 | ABC | RSSSF (classificação geral publicada) |
 | 1929 | RSSSF | 5 | 10 (0) | 43 | 0 | 0 / 0 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1930 | RSSSF | 5 | 14 (0) | 66 | 0 | 0 / 1 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1931 | RSSSF | 4 | 8 (0) | 40 | 0 | 0 / 0 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1932 | RSSSF | 4 | 9 (0) | 36 | 0 | 0 / 0 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1933 | RSSSF | 5 | 12 (0) | 62 | 0 | 0 / 0 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1934 | RSSSF | 4 | 9 (0) | 54 | 0 | 0 / 0 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1934 | RSSSF | 4 | 9 (0) | 54 | 0 | 0 / 1 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1935 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1936 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1937 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
@@ -101,7 +101,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1999 | RSSSF | 8 | 73 (0) | 239 | 0 | 1 / 1 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2000 | RSSSF | 10 | 116 (0) | 322 | 0 | 3 / 5 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2001 | RSSSF + ogol | 10 | 95 (95) | 279 | 0 | 0 / 4 | Coríntians-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2002 | RSSSF + ogol | 10 | 94 (94) | 271 | 0 | 1 / 1 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2002 | RSSSF + ogol | 10 | 94 (94) | 270 | 0 | 2 / 0 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2003 | RSSSF + ogol | 10 | 48 (48) | 150 | 0 | 2 / 2 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2004 | RSSSF + ogol | 14 | 98 (98) | 304 | 290 | 2 / 1 | Potiguar | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2005 | RSSSF + ogol | 12 | 74 (74) | 235 | 219 | 3 / 0 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -175,9 +175,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1930
 
-- tabela publicada x jogos — Fase única / -: América-RN tabela [7, 6, 0, 1, 22, 9] jogos [7, 6, 0, 1, 25, 9] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase única / -: ABC tabela [7, 4, 0, 3, 28, 11] jogos [7, 4, 0, 3, 28, 13] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase única / -: Santa Cruz Esporte e Cultura tabela [4, 0, 0, 4, 1, 19] jogos [5, 0, 0, 5, 1, 19] — a tabela conta 4 jogos e as fontes trazem 5
+- tabela publicada x jogos — Fase final / -: América-RN tabela [7, 6, 0, 1, 22, 9] jogos [7, 6, 0, 1, 25, 9] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase final / -: ABC tabela [7, 4, 0, 3, 28, 11] jogos [7, 4, 0, 3, 28, 13] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase final / -: Santa Cruz Esporte e Cultura tabela [4, 0, 0, 4, 1, 19] jogos [5, 0, 0, 5, 1, 19] — a tabela conta 4 jogos e as fontes trazem 5
 
 ### 1931
 
@@ -194,7 +194,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1934
 
-- sem ocorrências
+- tabela publicada x jogos — 2º Turno / -: ABC tabela [6, 6, 0, 0, 24, 5] jogos [5, 5, 0, 0, 24, 5] — a tabela conta 6 jogos e as fontes trazem 5
+- tabela publicada x jogos — 2º Turno / -: América-RN tabela [5, 3, 0, 2, 13, 8] jogos [4, 2, 0, 2, 13, 8] — a tabela conta 5 jogos e as fontes trazem 4
+- tabela publicada x jogos — 2º Turno / -: Sport Club Natal tabela [5, 3, 0, 2, 14, 13] jogos [4, 2, 0, 2, 14, 12] — a tabela conta 5 jogos e as fontes trazem 4
+- tabela publicada x jogos — 2º Turno / -: CS Força e Luz tabela [6, 1, 0, 5, 4, 29] jogos [5, 0, 0, 5, 3, 29] — a tabela conta 6 jogos e as fontes trazem 5
 
 ### 1935
 
@@ -894,15 +897,12 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2002
 
-- tabela publicada x jogos — Segunda fase / -: São Gonçalo-RN tabela [10, 6, 3, 1, 18, 11] jogos [11, 6, 3, 2, 19, 13] — a tabela conta 10 jogos e as fontes trazem 11
-- tabela publicada x jogos — Segunda fase / -: Coríntians-RN tabela [10, 6, 0, 4, 20, 12] jogos [11, 7, 0, 4, 22, 13] — a tabela conta 10 jogos e as fontes trazem 11
+- placar diferente no ogol — São Gonçalo-RN x Coríntians-RN (2002-06-05): RSSSF 0-1, ogol 1-1; fica o da RSSSF
 - jogo só no ogol, incluído em First Stage: São Gonçalo-RN 0-0 Coríntians-RN (2002-04-17)
 - jogo só no ogol, incluído em Final: Coríntians-RN 2-2 São Gonçalo-RN (2002-04-21)
-- jogo só no ogol, incluído em Second Phase: Coríntians-RN 2-1 São Gonçalo-RN (2002-06-02)
-- jogo só no ogol, incluído em Semi-Finals: São Gonçalo-RN 1-1 Coríntians-RN (2002-06-05)
 - vencedor da final pelos jogos (Coríntians-RN) diferente do campeão oficial (América-RN); fica o oficial
-- Segunda fase: São Gonçalo-RN +2 ponto(s) (tabela da página: 23 pontos com 6 V e 3 E; a página fala em pontos de bônus)
-- Segunda fase: Coríntians-RN +3 ponto(s) (tabela da página: 21 pontos com 6 V e 0 E; a página fala em pontos de bônus)
+- Segunda fase: São Gonçalo-RN +2 ponto(s) (tabela da página: 23 pontos com 6 V e 3 E; punição ou bônus)
+- Segunda fase: Coríntians-RN +3 ponto(s) (tabela da página: 21 pontos com 6 V e 0 E; punição ou bônus)
 
 ### 2003
 

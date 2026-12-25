@@ -179,8 +179,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2003: 2 grupos + mata-mata
 - 2004: pontos corridos
 - 2005 a 2006: 3 grupos + 2 grupos + mata-mata
-- 2007: 2 grupos + mata-mata
-- 2008: 2 grupos + pontos corridos + mata-mata
+- 2007 a 2008: 2 grupos + mata-mata
 - 2009 a 2010: pontos corridos + mata-mata + 2 grupos + mata-mata
 - 2011 a 2013: pontos corridos + mata-mata + pontos corridos + mata-mata
 - 2014 a 2019: pontos corridos + mata-mata
@@ -189,7 +188,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2025: 2 grupos + mata-mata
 - 2026: pontos corridos + mata-mata
 
-**Fases que aparecem** (número de temporadas): Primeira fase (67); Final (56); Semifinal (50); 2º Turno (27); 1º Turno (26); Segunda fase (25); Fase final (23); Fase regional (18); Quartas de final (13); Fase única (7); 1º Turno - Final (6); 1º Turno - Semifinal (6); 2º Turno - Semifinal (6); Fase preliminar (5); Torneio de rebaixamento (5); 1º Turno - Quartas de final (5); 2º Turno - Quartas de final (5); 2º Turno - Final (5); Primeira fase - Final (2); Terceira fase (2); Repescagem (2); Desempate da vaga (2); Disputa do 3º lugar (1); Fase classificatória (1); Segunda fase - Desempate (1); Terceira fase - Desempate (1); 3º Turno (1); Primeira fase - Desempate (1); Desempate do vice (1); Copa ACEG (1); Mata-mata (1).
+**Fases que aparecem** (número de temporadas): Primeira fase (67); Final (56); Semifinal (51); 2º Turno (27); 1º Turno (26); Segunda fase (25); Fase final (23); Fase regional (18); Quartas de final (13); Fase única (7); 1º Turno - Final (6); 1º Turno - Semifinal (6); 2º Turno - Semifinal (6); Fase preliminar (5); Torneio de rebaixamento (5); 1º Turno - Quartas de final (5); 2º Turno - Quartas de final (5); 2º Turno - Final (5); Primeira fase - Final (2); Terceira fase (2); Repescagem (2); Desempate da vaga (2); Disputa do 3º lugar (1); Fase classificatória (1); Segunda fase - Desempate (1); Terceira fase - Desempate (1); 3º Turno (1); Primeira fase - Desempate (1); Desempate do vice (1); Copa ACEG (1); Mata-mata (1).
 
 **Observações das edições:**
 

@@ -60,13 +60,13 @@ Guaratinguetá em 2016 e Luverdense em 2019, que não jogaram a D).
 | 2011 | RSSSF + ogol | 20 | 106 (106) | 289 | 0 | 8 / 2 | Joinville | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2012 | RSSSF + ogol | 20 | 194 (194) | 493 | 2 | 5 / 0 | Oeste | RSSSF (classificação geral publicada) |
 | 2013 | RSSSF + ogol | 21 | 214 (214) | 514 | 459 | 4 / 0 | Santa Cruz | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2014 | RSSSF + ogol | 20 | 194 (194) | 424 | 421 | 5 / 0 | Macaé | RSSSF (classificação geral publicada) |
+| 2014 | RSSSF + ogol | 20 | 194 (194) | 424 | 424 | 5 / 0 | Macaé | RSSSF (classificação geral publicada) |
 | 2015 | RSSSF + ogol | 20 | 194 (194) | 461 | 461 | 5 / 0 | Vila Nova-GO | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2016 | RSSSF + ogol | 20 | 194 (194) | 435 | 431 | 8 / 0 | Boa Esporte | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2017 | RSSSF + ogol + ESPN | 20 | 194 (194) | 415 | 408 | 7 / 1 | CSA | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2018 | RSSSF + ogol + ESPN | 20 | 194 (194) | 456 | 445 | 9 / 0 | Operário-PR | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2019 | ogol + ESPN | 20 | 194 (194) | 439 | 0 | 0 / 0 | Náutico | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2020 | RSSSF + ogol + ESPN | 20 | 206 (206) | 498 | 497 | 2 / 0 | Vila Nova-GO | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2020 | RSSSF + ogol + ESPN | 20 | 206 (206) | 498 | 498 | 2 / 0 | Vila Nova-GO | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2021 | RSSSF + ogol + ESPN | 20 | 206 (206) | 423 | 423 | 5 / 0 | Ituano | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2022 | RSSSF + ogol + ESPN | 20 | 216 (216) | 501 | 497 | 4 / 0 | Mirassol | RSSSF (classificação geral publicada) |
 | 2023 | RSSSF + ogol + ESPN | 20 | 216 (216) | 465 | 464 | 1 / 0 | Amazonas | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
@@ -402,7 +402,6 @@ Guaratinguetá em 2016 e Luverdense em 2019, que não jogaram a D).
 ### 2020
 
 - placar diferente na ESPN — São Bento x Brusque (2020-08-13): aqui 0-1, ESPN 0-0; fica o daqui
-- a final (Vila Nova-GO x Remo) vem na página dentro de um grupo da Segunda fase; vira a fase Final
 
 ### 2021
 

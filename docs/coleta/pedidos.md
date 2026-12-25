@@ -3643,3 +3643,56 @@ Do parecer de 23/12 (`docs/revisao/bra-<uf>-1.md`), o item 7, nos 27 estaduais. 
    - Teste de carga OK nos 7 que mudaram (MA, MS, SE, CE, PR, RS, SC).
 
 **Agente 1:** recarregar MA, MS, SE, CE, PR, RS e SC. **Revisão:** os ids acima ficam para reconferir.
+
+
+## Parecer da revisão de 23/12 (13 estaduais), parte 7: vice (item 8) — 25/12/2026
+
+Do parecer de 23/12 (`docs/revisao/bra-<uf>-1.md`), o item 8, nos 27 estaduais. Regras novas no
+`coleta/comum/COMECE-AQUI.md`, seção 6, "Vice e linhas que o leitor engolia".
+
+1. **Quando a página traz a final, ela vence as listas.**
+   - **RN 2002 (BRRN1-001):** vice Coríntians-RN e 2º na classificação; o ABC fica em 4º (caiu na semifinal). Saiu a
+     entrada de `VICES_MANUAIS` (lista da RSSSF e Futebol Nacional, que erram juntos).
+   - A semifinal "Coríntians 2-1* 1-0 São Gonçalo" não era lida, por causa do "*". No lugar, o ogol punha o 1-1 de
+     05/06 (agora São Gonçalo 0-1 Coríntians, como na página).
+   - **PB 1932 (BRPB1-001):** o vice Internacional já vinha desde a parte 1 (`VICE_PELA_TABELA`, 25 jogos lidos).
+   - **Conferência de todas as edições com final na página:** onde o vice não é o outro finalista, há motivo escrito.
+     - GO 2000: o Vila Nova teve os jogos anulados;
+     - MT 2001: o Mixto não foi à 2ª final;
+     - PA 1924 e PB 2011: classificação final da página e listas;
+     - RR 2003: decisão do Guilherme;
+     - SC 1960: a "Final" é a da Zona Sul.
+     - PB 2011: a fase "Final" é a do 2º turno. Ver se o nome da fase está certo.
+2. **Linhas com placar que sumiam sem aviso (continuação do item 1):** o detector pega agora o placar com marca de nota
+   ("2-1*") e a série de dois ou três jogos numa linha.
+   - **GO 1998:** três séries das quartas, 7 jogos;
+   - **PI 2006:** a final do 2º turno, River x Parnahyba, 03/11 e 06/11; o ogol dá as mesmas datas;
+   - **SE 1951:** a final estadual, Confiança x Passagem, com o W.O. do 3º jogo, 3 jogos;
+   - **RN 2002:** a semifinal.
+3. **O leitor engolia títulos, rodadas, tabelas e jogos.** A continuação dos autores dos gols puxava as linhas de baixo
+   sempre que o texto não terminava em "]", mesmo com o colchete fechado ("[*] nota ...", "[autor] - 2nd leg"). Agora só
+   vale com o colchete aberto, e para na linha que abre bloco. Mudou:
+   - **fases:**
+     - PR 1992: a "Segunda fase" saía no 2º turno, 24 jogos;
+     - RS 2008: semifinais saíam nas quartas;
+     - MS 1988: semifinais saíam no 2º turno;
+     - RN 1930: turnos e fase final;
+     - RJ 1924 da LMDT: Séries A e B separadas;
+     - GO 1998: semifinal;
+   - **datas:** PB 1956 (W.O. Auto Esporte x Botafogo em 24/03/1957), PE 1986 (América 2-1 Íbis em 23/04), RJ 1925
+     (Engenho de Dentro 5-0 Americano em 08/11, data da ficha);
+   - **jogos:** RN 1928 (os dois não realizados de 06/02/1929, "n/p");
+   - **punições lidas das notas:** MA 1988 (Imperatriz e Maranhão +1 de bônus), PR 1992 (Pato Branco −5);
+   - **tabelas:** RJ 1940 vale a classificação geral publicada; RJ 1933 da AMEA tem uma tabela nova, que diverge em 7
+     clubes e decide o W.O. Cocotá x Mavilis do ogol;
+   - **RJ `wo_do_ogol`:** o vencedor do W.O. do ogol sai da tabela com os clubes dos W.O. (1924 LMDT: os 4 W.O. da Série C
+     ficam).
+4. **Números:**
+   - jogos: GO +7, SE +3, RN +2, RJ +1 (W.O. de 1933 AMEA); os outros 23 estaduais sem jogo a mais ou a menos;
+   - Série C, D, Copa e A2 iguais;
+   - teste de carga OK nos 11 que mudaram (GO, MA, MS, PB, PE, PI, PR, RJ, RN, RS, SE).
+5. **Para o lote do RN (parte 9 a 11):** RN 2002 tem dois jogos só do ogol (17/04 São Gonçalo 0-0 Coríntians e 21/04
+   Coríntians 2-2 São Gonçalo, código "F"), provavelmente uma final da 1ª fase que a página não traz. Já estavam no pacote;
+   o de 21/04 fica na "Fase final".
+
+**Agente 1:** recarregar GO, MA, MS, PB, PE, PI, PR, RJ, RN, RS e SE. **Revisão:** os ids acima ficam para reconferir.

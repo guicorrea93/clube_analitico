@@ -5,7 +5,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 38, de 1989 a 2026.
-- **Jogos:** 4165; **gols:** 10969; **gols com autor:** 6006 (55%); **cartões:** 0.
+- **Jogos:** 4165; **gols:** 10969; **gols com autor:** 6008 (55%); **cartões:** 0.
 - **Clubes:** 416; **artilheiros:** 38 temporadas com artilheiro (63 linhas, com empates).
 - **Classificação final:** 38 temporadas; **rodada a rodada:** 0 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 154 linhas.

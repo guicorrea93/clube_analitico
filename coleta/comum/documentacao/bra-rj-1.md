@@ -5,10 +5,10 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 129, de 1906 a 2026.
-- **Jogos:** 14087; **gols:** 44175; **gols com autor:** 3399 (8%); **cartões:** 0.
+- **Jogos:** 14088; **gols:** 44175; **gols com autor:** 3400 (8%); **cartões:** 0.
 - **Clubes:** 84; **artilheiros:** 119 temporadas com artilheiro (128 linhas, com empates).
 - **Classificação final:** 129 temporadas; **rodada a rodada:** 30 temporadas.
-- **Tabelas publicadas guardadas para conferência:** 2854 linhas.
+- **Tabelas publicadas guardadas para conferência:** 2903 linhas.
 - **No banco (`db/futebol.db`):** sim (129 edições, 14074 jogos).
 - **Observação da competição:** 1ª divisão do Rio de Janeiro, de 1906 a 2026: até 1959 o campeonato do Distrito Federal (a cidade do Rio), de 1960 a 1974 o do estado da Guanabara e, depois da fusão de 1975, o do estado do Rio de Janeiro. Nos anos de ligas rivais (1912, 1924, 1933-1936) cada torneio reconhecido é uma edição ("1933 AMEA", "1933 LCF"); 1979 teve o campeonato normal e o Especial.
 
@@ -22,9 +22,9 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 235 tabelas fecham com os jogos e 111 divergem (cada divergência é explicada no relatório, na temporada).
-- Temporadas com alguma tabela divergente: 1909, 1912 AFRJ, 1913, 1916, 1917, 1918, 1921, 1922, 1923, 1924 LMDT, 1926, 1928, 1929, 1930, 1931, 1932, 1933 LCF, 1934 AMEA, 1935 FMD, 1935 LCF, 1936 FMD, 1938, 1941, 1945, 1946, 1948, 1953, 1955, 1958, 1961, 1963, 1970, 1971, 1973, 1974, 1975, 1976, 1977, 1979, 1979 Especial, 1981, 1983, 1985, 1986, 1987, 1988, 1990, 1991, 1992, 1993, 1995, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2009, 2010, 2011, 2012, 2013, 2022, 2024.
-- Temporadas sem tabela para conferir: 1911, 1912 LMSA, 1915, 1925, 1933 AMEA, 1934 LCF, 1940, 1944, 1980, 2018, 2020, 2025, 2026.
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 237 tabelas fecham com os jogos e 113 divergem (cada divergência é explicada no relatório, na temporada).
+- Temporadas com alguma tabela divergente: 1909, 1912 AFRJ, 1913, 1916, 1917, 1918, 1921, 1922, 1923, 1924 LMDT, 1926, 1928, 1929, 1930, 1931, 1932, 1933 AMEA, 1933 LCF, 1934 AMEA, 1935 FMD, 1935 LCF, 1936 FMD, 1938, 1941, 1945, 1946, 1948, 1953, 1955, 1958, 1961, 1963, 1970, 1971, 1973, 1974, 1975, 1976, 1977, 1979, 1979 Especial, 1981, 1983, 1985, 1986, 1987, 1988, 1990, 1991, 1992, 1993, 1995, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2009, 2010, 2011, 2012, 2013, 2022, 2024.
+- Temporadas sem tabela para conferir: 1911, 1912 LMSA, 1915, 1934 LCF, 1944, 1980, 2018, 2020, 2025, 2026.
 - Temporadas com menos jogos do que o ogol: 1912 AFRJ (27 de 30), 1924 LMDT (153 de 156), 1934 AMEA (39 de 41), 2011 (126 de 132), 2012 (128 de 134).
 
 ## 4. Cobertura de cada campo, por década
@@ -36,7 +36,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1900s | 106 | 100% | 9% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1910s | 598 | 99% | 12% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1920s | 1073 | 100% | 10% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1930s | 1132 | 100% | 11% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1930s | 1133 | 100% | 11% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1940s | 1065 | 100% | 9% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1950s | 1312 | 100% | 8% | 10% | 0% | 0% | 0% | 8% | 0.0 |
 | 1960s | 1158 | 100% | 2% | 0% | 0% | 0% | 0% | 0% | 0.0 |
@@ -47,7 +47,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2010s | 1208 | 100% | 100% | 89% | 0% | 0% | 0% | 74% | 0.0 |
 | 2020s | 589 | 100% | 100% | 61% | 0% | 0% | 0% | 27% | 0.0 |
 
-**Fonte de cada jogo:** RSSSF Brasil: 13476; ogol: 452; Futebol Nacional: 159.
+**Fonte de cada jogo:** RSSSF Brasil: 13476; ogol: 453; Futebol Nacional: 159.
 
 ## 5. Formato ao longo do tempo
 
@@ -152,7 +152,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1920: pontos corridos
 - 1921: pontos corridos + mata-mata + pontos corridos
 - 1922 a 1923: pontos corridos
-- 1924 LMDT: 2 grupos + pontos corridos
+- 1924 LMDT: 3 grupos + pontos corridos
 - 1924 AMEA a 1935 LCF: pontos corridos
 - 1936 FMD: pontos corridos + mata-mata
 - 1936 LCF a 1943: pontos corridos
@@ -408,7 +408,7 @@ Registradas nos módulos de `coleta/bra-rj-1/`; cada uma também aparece no rela
 - **rj1922.htm:** letras trocadas por "�" na página; data com o mês por extenso na frente do jogo; Fluminense de Nova Friburgo separado do Fluminense do Rio; data dd/mm na frente e o local do jogo no fim
 - **rj1923.htm:** letras trocadas por "�" na página; data com o mês por extenso na frente do jogo; Fluminense de Nova Friburgo separado do Fluminense do Rio; data dd/mm na frente e o local do jogo no fim; pontos dados fora de campo; o local e a observação depois do jogo
 - **rj1924.htm:** letras trocadas por "�" na página; ano de duas ligas: lê só o trecho da liga da temporada; data com o mês por extenso na frente do jogo; Fluminense de Nova Friburgo separado do Fluminense do Rio; data dd/mm na frente e o local do jogo no fim
-- **rj1925.htm:** letras trocadas por "�" na página; data com o mês por extenso na frente do jogo; Fluminense de Nova Friburgo separado do Fluminense do Rio; data dd/mm na frente e o local do jogo no fim
+- **rj1925.htm:** letras trocadas por "�" na página; data com o mês por extenso na frente do jogo; Fluminense de Nova Friburgo separado do Fluminense do Rio; data dd/mm na frente e o local do jogo no fim; data da ficha do jogo
 - **rj1926.htm:** letras trocadas por "�" na página; data com o mês por extenso na frente do jogo; Fluminense de Nova Friburgo separado do Fluminense do Rio; data dd/mm na frente e o local do jogo no fim
 - **rj1927.htm:** letras trocadas por "�" na página; data com o mês por extenso na frente do jogo; Fluminense de Nova Friburgo separado do Fluminense do Rio; data dd/mm na frente e o local do jogo no fim
 - **rj1928.htm:** letras trocadas por "�" na página; data com o mês por extenso na frente do jogo; Fluminense de Nova Friburgo separado do Fluminense do Rio; data dd/mm na frente e o local do jogo no fim; explicação dos pontos entre parênteses
