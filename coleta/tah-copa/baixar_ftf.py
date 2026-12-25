@@ -12,6 +12,7 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI.parent / "comum-oceania"))
 from baixar import pegar  # noqa: E402
+import ftf_jogos  # noqa: E402
 
 DEST = AQUI.parent.parent / "data" / "coleta" / "tah-copa" / "ftf"
 BASE = "https://tps.ftf.pf/"
@@ -25,6 +26,8 @@ def main() -> None:
     for temp, slug in SLUGS.items():
         b = pegar(f"{BASE}{temp}/{slug}", DEST / f"{temp}.html", espera=2.0)
         print(temp, "-" if b is None else len(b))
+        if b is not None:   # as páginas dos jogos e o resumo dos gols (revisão de 25/12/2026)
+            print("  ", *ftf_jogos.resumir(DEST / f"{temp}.html", DEST / f"gols_{temp}.json"), flush=True)
 
 
 if __name__ == "__main__":

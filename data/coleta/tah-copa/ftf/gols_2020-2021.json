@@ -1,0 +1,876 @@
+[
+{
+"id": "11848",
+"mandante": "AS TEFANA",
+"visitante": "AS MATAIEA",
+"gm": 3,
+"gv": 0,
+"data": "2021-04-09",
+"gols": [
+[
+6,
+null,
+"m",
+"Viritua TIAIHO",
+"normal"
+],
+[
+81,
+null,
+"m",
+"Brian LE BRUN",
+"normal"
+],
+[
+85,
+null,
+"m",
+"Teddy O'CONNOR",
+"normal"
+]
+]
+},
+{
+"id": "11850",
+"mandante": "AS T. ANANI",
+"visitante": "AS PUEU",
+"gm": 1,
+"gv": 7,
+"data": "2021-04-10",
+"gols": [
+[
+10,
+null,
+"v",
+"Yohann TIHONI",
+"normal"
+],
+[
+15,
+null,
+"v",
+"Yohann TIHONI",
+"normal"
+],
+[
+30,
+null,
+"m",
+"Raimana VII",
+"normal"
+],
+[
+49,
+null,
+"v",
+"Yohann TIHONI",
+"normal"
+],
+[
+52,
+null,
+"v",
+"Tiniarii Jordan PARKER",
+"normal"
+],
+[
+53,
+null,
+"v",
+"Yohann TIHONI",
+"normal"
+],
+[
+86,
+null,
+"v",
+"Taieana TEIHOARII",
+"normal"
+],
+[
+92,
+null,
+"v",
+"Yohann TIHONI",
+"normal"
+]
+]
+},
+{
+"id": "11852",
+"mandante": "AS TOHIE'A",
+"visitante": "AS CENTRAL",
+"gm": 0,
+"gv": 3,
+"data": "2021-04-10",
+"gols": [
+[
+44,
+null,
+"v",
+"Narcisse XOWIE",
+"normal"
+],
+[
+67,
+null,
+"v",
+"Fred TISSOT",
+"normal"
+],
+[
+82,
+null,
+"v",
+"Hiurai VERNAUDON",
+"normal"
+]
+]
+},
+{
+"id": "11851",
+"mandante": "AS TFC",
+"visitante": "AS PAPARA",
+"gm": 5,
+"gv": 1,
+"data": "2021-04-10",
+"gols": [
+[
+7,
+null,
+"m",
+"Timiona PARKER",
+"normal"
+],
+[
+12,
+null,
+"m",
+"Timiona PARKER",
+"normal"
+],
+[
+14,
+null,
+"m",
+"Moana CUNY",
+"normal"
+],
+[
+21,
+null,
+"v",
+"Kai'anu FLORES",
+"normal"
+],
+[
+66,
+null,
+"m",
+"Josue Iotua AH LO",
+"normal"
+],
+[
+81,
+null,
+"m",
+"Timiona PARKER",
+"normal"
+]
+]
+},
+{
+"id": "11849",
+"mandante": "AS DRAGON",
+"visitante": "AS MANU URA",
+"gm": 7,
+"gv": 4,
+"data": "2021-04-10",
+"gols": [
+[
+2,
+null,
+"v",
+"Matatia PAAMA",
+"normal"
+],
+[
+5,
+null,
+"m",
+"Yannick VERO",
+"normal"
+],
+[
+10,
+null,
+"v",
+"Matatia PAAMA",
+"normal"
+],
+[
+19,
+null,
+"m",
+"Francois MU",
+"normal"
+],
+[
+32,
+null,
+"v",
+"Teuiau FAURA",
+"normal"
+],
+[
+37,
+null,
+"m",
+"Nicolas MELNYK",
+"normal"
+],
+[
+54,
+null,
+"v",
+"Matatia PAAMA",
+"normal"
+],
+[
+60,
+null,
+"m",
+"Samuel HNANYINE",
+"normal"
+],
+[
+79,
+null,
+"m",
+"Francois MU",
+"normal"
+],
+[
+80,
+null,
+"m",
+"Francois MU",
+"normal"
+],
+[
+90,
+null,
+"m",
+"Rainui Alexis TZE - YU",
+"normal"
+]
+]
+},
+{
+"id": "11853",
+"mandante": "AS TEMANAVA",
+"visitante": "AS OM",
+"gm": 1,
+"gv": 2,
+"data": "2021-04-11",
+"gols": [
+[
+8,
+null,
+"m",
+"Timi UAUA",
+"normal"
+],
+[
+44,
+null,
+"v",
+"Thierry SHAN",
+"normal"
+],
+[
+90,
+null,
+"v",
+"Lindsay TAVAITAI",
+"contra"
+]
+]
+},
+{
+"id": "11854",
+"mandante": "AS VENUS",
+"visitante": "AS T.HINANO",
+"gm": 4,
+"gv": 0,
+"data": "2021-04-11",
+"gols": [
+[
+43,
+null,
+"m",
+"Tehaamoana Yann YOU SING",
+"contra"
+],
+[
+70,
+null,
+"m",
+"Manuarii Paehau Manolo SHAN",
+"normal"
+],
+[
+75,
+null,
+"m",
+"Etienne TAVE",
+"normal"
+],
+[
+90,
+null,
+"m",
+"Teaonui TEHAU",
+"normal"
+]
+]
+},
+{
+"id": "11855",
+"mandante": "AS ARUE",
+"visitante": "AS PAPENOO",
+"gm": 1,
+"gv": 0,
+"data": "2021-04-11",
+"gols": [
+[
+60,
+null,
+"m",
+"Melvill TEHAAMOANA",
+"normal"
+]
+]
+},
+{
+"id": "11968",
+"mandante": "AS TEARAA",
+"visitante": "AS OM",
+"gm": 0,
+"gv": 4,
+"data": "2021-05-13",
+"gols": [
+[
+12,
+null,
+"v",
+"Vaitoarii TAUPUA",
+"normal"
+],
+[
+31,
+null,
+"v",
+"Heiarii HUAATUA",
+"normal"
+],
+[
+78,
+null,
+"v",
+"Heiarii TEORU",
+"normal"
+],
+[
+89,
+null,
+"v",
+"Thierry SHAN",
+"normal"
+]
+]
+},
+{
+"id": "11970",
+"mandante": "AS PIRAE",
+"visitante": "AS MIRA",
+"gm": 7,
+"gv": 2,
+"data": "2021-05-13",
+"gols": [
+[
+1,
+null,
+"v",
+"Hennel TEHAAMOANA",
+"contra"
+],
+[
+8,
+null,
+"m",
+"Gervais CHAN KAT",
+"normal"
+],
+[
+37,
+null,
+"v",
+"Allan HNYEIKONE",
+"normal"
+],
+[
+45,
+null,
+"m",
+"Ariiura LABASTE",
+"normal"
+],
+[
+75,
+null,
+"m",
+"Roonui TINIRAUARII",
+"normal"
+],
+[
+75,
+null,
+"m",
+"Tamatoa TETAUIRA",
+"normal"
+],
+[
+79,
+null,
+"m",
+"Benoit MATHON",
+"normal"
+],
+[
+88,
+null,
+"m",
+"Gervais CHAN KAT",
+"normal"
+],
+[
+90,
+null,
+"m",
+"Bradley WARREN",
+"normal"
+]
+]
+},
+{
+"id": "11969",
+"mandante": "AS TAPUHUTE",
+"visitante": "AS TEFANA",
+"gm": 0,
+"gv": 1,
+"data": "2021-05-13",
+"gols": [
+[
+12,
+null,
+"v",
+"Farearii Kevin Taneroo TUTEINA",
+"normal"
+]
+]
+},
+{
+"id": "11971",
+"mandante": "AS ARUE",
+"visitante": "AS TFC",
+"gm": 2,
+"gv": 0,
+"data": "2021-05-13",
+"gols": [
+[
+62,
+null,
+"m",
+"Niuhiti HURI",
+"normal"
+],
+[
+93,
+null,
+"m",
+"Tehei TAUHIRO",
+"normal"
+]
+]
+},
+{
+"id": "11972",
+"mandante": "AS VENUS",
+"visitante": "AS CENTRAL",
+"gm": 5,
+"gv": 0,
+"data": "2021-05-14",
+"gols": [
+[
+32,
+null,
+"m",
+"Tauhiti KECK",
+"normal"
+],
+[
+64,
+null,
+"m",
+"Teaonui TEHAU",
+"normal"
+],
+[
+80,
+null,
+"m",
+"Manuarii Paehau Manolo SHAN",
+"normal"
+],
+[
+88,
+null,
+"m",
+"Kitin MARO",
+"normal"
+],
+[
+90,
+null,
+"m",
+"Kitin MARO",
+"normal"
+]
+]
+},
+{
+"id": "11973",
+"mandante": "AS T. TAHITI",
+"visitante": "AS DRAGON",
+"gm": 2,
+"gv": 3,
+"data": "2021-05-15",
+"gols": [
+[
+13,
+null,
+"m",
+"Marii TAURUA",
+"normal"
+],
+[
+15,
+null,
+"v",
+"Michel MANEA",
+"contra"
+],
+[
+30,
+null,
+"m",
+"Toahiti GERMAIN",
+"normal"
+],
+[
+40,
+null,
+"v",
+"Samuel HNANYINE",
+"normal"
+],
+[
+99,
+null,
+"v",
+"Francois MU",
+"normal"
+]
+]
+},
+{
+"id": "11974",
+"mandante": "AS EXCELSIOR",
+"visitante": "AS PUEU",
+"gm": 0,
+"gv": 3,
+"data": "2021-05-15",
+"gols": [
+[
+25,
+null,
+"v",
+"Rocky TERIIHAPUARE",
+"normal"
+],
+[
+65,
+null,
+"v",
+"Yohann TIHONI",
+"normal"
+],
+[
+73,
+null,
+"v",
+"Rocky TERIIHAPUARE",
+"normal"
+]
+]
+},
+{
+"id": "11976",
+"mandante": "AS PUNARUU",
+"visitante": "AS JT",
+"gm": 1,
+"gv": 0,
+"data": "2021-05-15",
+"gols": [
+[
+60,
+null,
+"m",
+"Heitini TUPEA",
+"normal"
+]
+]
+},
+{
+"id": "12037",
+"mandante": "AS VENUS",
+"visitante": "AS OM",
+"gm": 3,
+"gv": 1,
+"data": "2021-05-28",
+"gols": [
+[
+10,
+null,
+"v",
+"Thierry SHAN",
+"normal"
+],
+[
+88,
+null,
+"m",
+"Manuarii Paehau Manolo SHAN",
+"normal"
+],
+[
+100,
+null,
+"m",
+"Marc HANDERSON",
+"contra"
+],
+[
+109,
+null,
+"m",
+"Manuarii Paehau Manolo SHAN",
+"normal"
+]
+]
+},
+{
+"id": "12038",
+"mandante": "AS TEFANA",
+"visitante": "AS ARUE",
+"gm": 3,
+"gv": 0,
+"data": "2021-05-28",
+"gols": [
+[
+37,
+null,
+"m",
+"Teddy O'CONNOR",
+"normal"
+],
+[
+46,
+null,
+"m",
+"Honoura Keanu MARAETEFAU",
+"normal"
+],
+[
+74,
+null,
+"m",
+"Jean Claude CHANG KOEI CHANG",
+"normal"
+]
+]
+},
+{
+"id": "12039",
+"mandante": "AS PUEU",
+"visitante": "AS PUNARUU",
+"gm": 0,
+"gv": 1,
+"data": "2021-05-29",
+"gols": [
+[
+62,
+null,
+"v",
+"Moeterauri ROHI",
+"normal"
+]
+]
+},
+{
+"id": "12040",
+"mandante": "AS DRAGON",
+"visitante": "AS PIRAE",
+"gm": 1,
+"gv": 4,
+"data": "2021-05-29",
+"gols": [
+[
+43,
+null,
+"v",
+"Roonui TINIRAUARII",
+"normal"
+],
+[
+75,
+null,
+"m",
+"Tutehau Teavaina TUFARIUA",
+"normal"
+],
+[
+93,
+null,
+"v",
+"Sandro Manu TAU",
+"normal"
+],
+[
+112,
+null,
+"v",
+"Benoit MATHON",
+"normal"
+],
+[
+118,
+null,
+"v",
+"Patrick TEPA",
+"normal"
+]
+]
+},
+{
+"id": "12097",
+"mandante": "AS VENUS",
+"visitante": "AS PUNARUU",
+"gm": 3,
+"gv": 1,
+"data": "2021-06-19",
+"gols": [
+[
+9,
+null,
+"m",
+"Teaonui TEHAU",
+"normal"
+],
+[
+20,
+null,
+"m",
+"Teaonui TEHAU",
+"normal"
+],
+[
+42,
+null,
+"v",
+"Moeterauri ROHI",
+"normal"
+],
+[
+51,
+null,
+"m",
+"Teaonui TEHAU",
+"normal"
+]
+]
+},
+{
+"id": "12098",
+"mandante": "AS TEFANA",
+"visitante": "AS PIRAE",
+"gm": 0,
+"gv": 3,
+"data": "2021-06-19",
+"gols": [
+[
+55,
+null,
+"v",
+"Ariihau TERIITAU",
+"normal"
+],
+[
+73,
+null,
+"v",
+"Sylvain GRAGLIA",
+"normal"
+],
+[
+84,
+null,
+"v",
+"Gervais CHAN KAT",
+"normal"
+]
+]
+},
+{
+"id": "12112",
+"mandante": "AS VENUS",
+"visitante": "AS PIRAE",
+"gm": 2,
+"gv": 1,
+"data": "2021-06-26",
+"gols": [
+[
+68,
+null,
+"v",
+"Gervais CHAN KAT",
+"normal"
+],
+[
+78,
+null,
+"m",
+"Teaonui TEHAU",
+"normal"
+],
+[
+98,
+null,
+"m",
+"Teaonui TEHAU",
+"normal"
+]
+]
+}
+]

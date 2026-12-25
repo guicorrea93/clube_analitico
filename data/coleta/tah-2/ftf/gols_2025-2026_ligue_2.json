@@ -1,0 +1,1588 @@
+[
+{
+"id": "20500",
+"mandante": "AS EXCELSIOR",
+"visitante": "AS TAMARII PUNARUU 2",
+"gm": 2,
+"gv": 1,
+"data": "2025-10-17",
+"gols": [
+[
+16,
+null,
+"m",
+"Laurens DHOU",
+"normal"
+],
+[
+32,
+null,
+"m",
+"Remuela TINIRAU",
+"normal"
+],
+[
+75,
+null,
+"v",
+"Moeterauri ROHI",
+"normal"
+]
+]
+},
+{
+"id": "20502",
+"mandante": "AS TEFANA 2",
+"visitante": "AS MANU URA",
+"gm": 6,
+"gv": 0,
+"data": "2025-10-17",
+"gols": [
+[
+2,
+null,
+"m",
+"Tauatua LUCAS",
+"normal"
+],
+[
+8,
+null,
+"m",
+"Manatteo PITTMAN",
+"normal"
+],
+[
+45,
+null,
+"m",
+"Manatteo PITTMAN",
+"normal"
+],
+[
+54,
+null,
+"m",
+"Tauatua LUCAS",
+"normal"
+],
+[
+68,
+null,
+"m",
+"Tauatua LUCAS",
+"normal"
+],
+[
+81,
+null,
+"m",
+"Tauatua LUCAS",
+"normal"
+]
+]
+},
+{
+"id": "20505",
+"mandante": "AS ARUE",
+"visitante": "AS EXCELSIOR",
+"gm": 5,
+"gv": 2,
+"data": "2025-10-24",
+"gols": [
+[
+27,
+null,
+"m",
+"Lucas LARSON",
+"normal"
+],
+[
+40,
+null,
+"m",
+"Sylvain Alexandru Jean BLONDIN",
+"normal"
+],
+[
+43,
+null,
+"v",
+"Laurens DHOU",
+"normal"
+],
+[
+52,
+null,
+"m",
+"Sylvain Alexandru Jean BLONDIN",
+"normal"
+],
+[
+62,
+null,
+"m",
+"Georges LIAO",
+"normal"
+],
+[
+71,
+null,
+"m",
+"Reihia THUNOT",
+"normal"
+],
+[
+86,
+null,
+"v",
+"Ariioehau TERIIEROOITERAI",
+"normal"
+]
+]
+},
+{
+"id": "20504",
+"mandante": "AS TEFANA 2",
+"visitante": "AS TAMARII PUNARUU 2",
+"gm": 2,
+"gv": 3,
+"data": "2025-10-24",
+"gols": null
+},
+{
+"id": "20506",
+"mandante": "AS EXCELSIOR",
+"visitante": "AS MANU URA",
+"gm": 2,
+"gv": 2,
+"data": "2025-11-07",
+"gols": [
+[
+12,
+null,
+"v",
+"Rainui PUHETINI",
+"normal"
+],
+[
+28,
+null,
+"v",
+"Christian GILKEY",
+"normal"
+],
+[
+37,
+null,
+"m",
+"Etienne NANUAITERAI",
+"normal"
+],
+[
+95,
+null,
+"m",
+"Tuarii TEIHOARII",
+"normal"
+]
+]
+},
+{
+"id": "20508",
+"mandante": "AS ARUE",
+"visitante": "AS TAMARII PUNARUU 2",
+"gm": 2,
+"gv": 2,
+"data": "2025-11-07",
+"gols": [
+[
+2,
+null,
+"m",
+"Matoarau Kehaulani Djibril MARZIN",
+"normal"
+],
+[
+47,
+null,
+"m",
+"Georges LIAO",
+"normal"
+],
+[
+62,
+null,
+"v",
+"Elias JAMET",
+"normal"
+],
+[
+90,
+null,
+"v",
+"Elias JAMET",
+"normal"
+]
+]
+},
+{
+"id": "20509",
+"mandante": "AS MANU URA",
+"visitante": "AS ARUE",
+"gm": 0,
+"gv": 2,
+"data": "2025-11-14",
+"gols": [
+[
+8,
+null,
+"v",
+"Matoarau Kehaulani Djibril MARZIN",
+"normal"
+],
+[
+25,
+null,
+"v",
+"Josuah MARITERAGI",
+"normal"
+]
+]
+},
+{
+"id": "20511",
+"mandante": "AS TEFANA 2",
+"visitante": "AS EXCELSIOR",
+"gm": 7,
+"gv": 1,
+"data": "2025-11-14",
+"gols": [
+[
+14,
+null,
+"v",
+"Manahere Mario Waygol KWONG",
+"normal"
+],
+[
+16,
+null,
+"m",
+"Herehau Junior Alexandre MARMOUYET",
+"normal"
+],
+[
+24,
+null,
+"m",
+"Herehau Junior Alexandre MARMOUYET",
+"normal"
+],
+[
+36,
+null,
+"m",
+"Herehau Junior Alexandre MARMOUYET",
+"normal"
+],
+[
+44,
+null,
+"m",
+"Maxime LASSERRE",
+"normal"
+],
+[
+55,
+null,
+"m",
+"Herehau Junior Alexandre MARMOUYET",
+"normal"
+],
+[
+57,
+null,
+"m",
+"Maxime LASSERRE",
+"normal"
+],
+[
+59,
+null,
+"m",
+"Maxime LASSERRE",
+"normal"
+]
+]
+},
+{
+"id": "20513",
+"mandante": "AS MANU URA",
+"visitante": "AS TAMARII PUNARUU 2",
+"gm": 4,
+"gv": 4,
+"data": "2025-11-28",
+"gols": [
+[
+5,
+null,
+"m",
+"Teiki TANATA",
+"normal"
+],
+[
+6,
+null,
+"v",
+"Harrys TUHOE",
+"normal"
+],
+[
+18,
+null,
+"m",
+"Orava TARAHU--GRAFFE",
+"normal"
+],
+[
+36,
+null,
+"v",
+"Moeterauri ROHI",
+"normal"
+],
+[
+48,
+null,
+"m",
+"Teiki TANATA",
+"normal"
+],
+[
+60,
+null,
+"v",
+"Manoa Gordon Vehiatua KNIGHT",
+"normal"
+],
+[
+63,
+null,
+"v",
+"Michael DEMORTIER",
+"normal"
+],
+[
+80,
+null,
+"m",
+"Teiki TANATA",
+"normal"
+]
+]
+},
+{
+"id": "20514",
+"mandante": "AS ARUE",
+"visitante": "AS TEFANA 2",
+"gm": 3,
+"gv": 0,
+"data": "2025-12-12",
+"gols": [
+[
+42,
+null,
+"m",
+"Julien DECLERCQ",
+"normal"
+],
+[
+73,
+null,
+"m",
+"Raimanaarii TEMARII",
+"normal"
+],
+[
+79,
+null,
+"m",
+"Tamatea VAHITETE",
+"normal"
+]
+]
+},
+{
+"id": "20557",
+"mandante": "AS EXCELSIOR",
+"visitante": "AS TAMARII PUNARUU 2",
+"gm": 3,
+"gv": 0,
+"data": "2025-12-05",
+"gols": [
+[
+5,
+null,
+"m",
+"Remuela TINIRAU",
+"normal"
+],
+[
+38,
+null,
+"m",
+"Benjamin PIRATO",
+"normal"
+],
+[
+70,
+null,
+"m",
+"Tuarii TEIHOARII",
+"normal"
+]
+]
+},
+{
+"id": "20559",
+"mandante": "AS MANU URA",
+"visitante": "AS TEFANA 2",
+"gm": 2,
+"gv": 3,
+"data": "2025-12-05",
+"gols": [
+[
+20,
+null,
+"v",
+"Kaimana Taraunia TAUIRA",
+"normal"
+],
+[
+53,
+null,
+"v",
+"Axel KATRAMADOS",
+"normal"
+],
+[
+78,
+null,
+"v",
+"David Maohi VALLET",
+"normal"
+],
+[
+84,
+null,
+"m",
+"Teiki TANATA",
+"normal"
+],
+[
+92,
+null,
+"m",
+"Corentin KAVEE",
+"normal"
+]
+]
+},
+{
+"id": "20562",
+"mandante": "AS EXCELSIOR",
+"visitante": "AS ARUE",
+"gm": 1,
+"gv": 1,
+"data": "2025-12-18",
+"gols": [
+[
+12,
+null,
+"m",
+"Samuel STIOUI",
+"normal"
+],
+[
+52,
+null,
+"v",
+"Reihia THUNOT",
+"normal"
+]
+]
+},
+{
+"id": "20561",
+"mandante": "AS TAMARII PUNARUU 2",
+"visitante": "AS TEFANA 2",
+"gm": 2,
+"gv": 4,
+"data": "2026-06-02",
+"gols": [
+[
+13,
+null,
+"m",
+"Moana TAERO",
+"normal"
+],
+[
+18,
+null,
+"v",
+"Rainui Alexis TZE - YU",
+"normal"
+],
+[
+60,
+null,
+"v",
+"Jean Claude CHANG KOEI CHANG",
+"normal"
+],
+[
+72,
+null,
+"v",
+"Tikanui RICHMOND--CERAN JERUSALEMY",
+"normal"
+],
+[
+78,
+null,
+"m",
+"Michael DEMORTIER",
+"normal"
+],
+[
+87,
+null,
+"v",
+"Stephane FAATIARAU",
+"normal"
+]
+]
+},
+{
+"id": "20563",
+"mandante": "AS MANU URA",
+"visitante": "AS EXCELSIOR",
+"gm": 3,
+"gv": 9,
+"data": "2026-01-16",
+"gols": [
+[
+10,
+null,
+"v",
+"Teikiukumoana Robert AH SAM",
+"normal"
+],
+[
+34,
+null,
+"v",
+"Teikiukumoana Robert AH SAM",
+"normal"
+],
+[
+36,
+null,
+"m",
+"Orava TARAHU--GRAFFE",
+"normal"
+],
+[
+39,
+null,
+"v",
+"Etienne NANUAITERAI",
+"normal"
+],
+[
+43,
+null,
+"v",
+"Teikiukumoana Robert AH SAM",
+"normal"
+],
+[
+55,
+null,
+"m",
+"Orava TARAHU--GRAFFE",
+"normal"
+],
+[
+67,
+null,
+"v",
+"Benjamin PIRATO",
+"normal"
+],
+[
+75,
+null,
+"m",
+"Orava TARAHU--GRAFFE",
+"normal"
+],
+[
+80,
+null,
+"v",
+"Remuela TINIRAU",
+"normal"
+],
+[
+82,
+null,
+"v",
+"Ariioehau TERIIEROOITERAI",
+"normal"
+],
+[
+85,
+null,
+"v",
+"Teikiukumoana Robert AH SAM",
+"normal"
+],
+[
+90,
+null,
+"v",
+"Teikiukumoana Robert AH SAM",
+"normal"
+]
+]
+},
+{
+"id": "20565",
+"mandante": "AS ARUE",
+"visitante": "AS TAMARII PUNARUU 2",
+"gm": 3,
+"gv": 1,
+"data": "2026-01-16",
+"gols": [
+[
+14,
+null,
+"m",
+"Josuah MARITERAGI",
+"normal"
+],
+[
+25,
+null,
+"v",
+"Moana TAERO",
+"normal"
+],
+[
+70,
+null,
+"m",
+"Pierre-chanel TATA",
+"normal"
+],
+[
+85,
+null,
+"m",
+"Tanavae Tukia VAIHO",
+"normal"
+]
+]
+},
+{
+"id": "20566",
+"mandante": "AS ARUE",
+"visitante": "AS MANU URA",
+"gm": 4,
+"gv": 1,
+"data": "2026-01-23",
+"gols": [
+[
+6,
+null,
+"m",
+"Georges LIAO",
+"normal"
+],
+[
+29,
+null,
+"m",
+"Dorino TAEREA",
+"normal"
+],
+[
+61,
+null,
+"m",
+"Matoarau Kehaulani Djibril MARZIN",
+"normal"
+],
+[
+68,
+null,
+"m",
+"Matoarau Kehaulani Djibril MARZIN",
+"normal"
+],
+[
+74,
+null,
+"v",
+"Vatea BROWN",
+"normal"
+]
+]
+},
+{
+"id": "20568",
+"mandante": "AS EXCELSIOR",
+"visitante": "AS TEFANA 2",
+"gm": 4,
+"gv": 1,
+"data": "2026-01-23",
+"gols": [
+[
+1,
+null,
+"v",
+"Heremana Leopold Junior BENNETT",
+"normal"
+],
+[
+14,
+null,
+"m",
+"Heiarii Viriamu Mahea CHEUNG",
+"normal"
+],
+[
+36,
+null,
+"m",
+"Tuarii TEIHOARII",
+"normal"
+],
+[
+70,
+null,
+"m",
+"Etienne NANUAITERAI",
+"normal"
+],
+[
+70,
+null,
+"m",
+"Teikiukumoana Robert AH SAM",
+"normal"
+]
+]
+},
+{
+"id": "20571",
+"mandante": "AS TEFANA 2",
+"visitante": "AS ARUE",
+"gm": 1,
+"gv": 1,
+"data": "2026-02-06",
+"gols": [
+[
+58,
+null,
+"m",
+"Rainui Alexis TZE - YU",
+"normal"
+],
+[
+71,
+null,
+"v",
+"Josuah MARITERAGI",
+"normal"
+]
+]
+},
+{
+"id": "20570",
+"mandante": "AS MANU URA",
+"visitante": "AS TAMARII PUNARUU 2",
+"gm": 1,
+"gv": 4,
+"data": "2026-02-06",
+"gols": [
+[
+16,
+null,
+"v",
+"Keanu SCALLAMERA",
+"normal"
+],
+[
+22,
+null,
+"v",
+"Mauna Denis Alfredo SOLIA",
+"normal"
+],
+[
+28,
+null,
+"v",
+"Mauna Denis Alfredo SOLIA",
+"normal"
+],
+[
+34,
+null,
+"v",
+"Heirani PINARD",
+"normal"
+],
+[
+90,
+null,
+"m",
+"Dylan Bob Matahi FAURA",
+"normal"
+]
+]
+},
+{
+"id": "20574",
+"mandante": "AS TEFANA 2",
+"visitante": "AS MANU URA",
+"gm": 0,
+"gv": 3,
+"data": "2026-01-30",
+"gols": null
+},
+{
+"id": "20572",
+"mandante": "AS EXCELSIOR",
+"visitante": "AS TAMARII PUNARUU 2",
+"gm": 3,
+"gv": 1,
+"data": "2026-02-13",
+"gols": [
+[
+8,
+null,
+"v",
+"Mauna Denis Alfredo SOLIA",
+"normal"
+],
+[
+14,
+null,
+"m",
+"Teikiukumoana Robert AH SAM",
+"normal"
+],
+[
+39,
+null,
+"m",
+"Etienne NANUAITERAI",
+"normal"
+],
+[
+52,
+null,
+"m",
+"Teikiukumoana Robert AH SAM",
+"normal"
+]
+]
+},
+{
+"id": "20577",
+"mandante": "AS ARUE",
+"visitante": "AS EXCELSIOR",
+"gm": 2,
+"gv": 0,
+"data": "2026-02-20",
+"gols": [
+[
+32,
+null,
+"m",
+"Pierre-chanel TATA",
+"normal"
+],
+[
+89,
+null,
+"m",
+"Matoarau Kehaulani Djibril MARZIN",
+"normal"
+]
+]
+},
+{
+"id": "20576",
+"mandante": "AS TAMARII PUNARUU 2",
+"visitante": "AS TEFANA 2",
+"gm": 1,
+"gv": 2,
+"data": "2026-02-20",
+"gols": [
+[
+16,
+null,
+"v",
+"Rainui Alexis TZE - YU",
+"normal"
+],
+[
+45,
+null,
+"v",
+"Rainui Alexis TZE - YU",
+"normal"
+],
+[
+83,
+null,
+"m",
+"Manahei LEE",
+"normal"
+]
+]
+},
+{
+"id": "20578",
+"mandante": "AS EXCELSIOR",
+"visitante": "AS MANU URA",
+"gm": 6,
+"gv": 0,
+"data": "2026-03-06",
+"gols": [
+[
+12,
+null,
+"m",
+"Heiarii Viriamu Mahea CHEUNG",
+"normal"
+],
+[
+20,
+null,
+"m",
+"Laurens DHOU",
+"normal"
+],
+[
+33,
+null,
+"m",
+"Aikau POTIAROA",
+"normal"
+],
+[
+51,
+null,
+"m",
+"Remuela TINIRAU",
+"normal"
+],
+[
+60,
+null,
+"m",
+"Laurens DHOU",
+"normal"
+],
+[
+85,
+null,
+"m",
+"Remuela TINIRAU",
+"normal"
+]
+]
+},
+{
+"id": "20580",
+"mandante": "AS ARUE",
+"visitante": "AS TAMARII PUNARUU 2",
+"gm": 1,
+"gv": 0,
+"data": "2026-03-06",
+"gols": [
+[
+50,
+null,
+"m",
+"Matoarau Kehaulani Djibril MARZIN",
+"normal"
+]
+]
+},
+{
+"id": "20581",
+"mandante": "AS MANU URA",
+"visitante": "AS ARUE",
+"gm": 1,
+"gv": 5,
+"data": "2026-03-13",
+"gols": [
+[
+3,
+null,
+"v",
+"Matoarau Kehaulani Djibril MARZIN",
+"normal"
+],
+[
+16,
+null,
+"v",
+"Matoarau Kehaulani Djibril MARZIN",
+"normal"
+],
+[
+24,
+null,
+"v",
+"Raimanaarii TEMARII",
+"normal"
+],
+[
+36,
+null,
+"m",
+"Tetauru WONG",
+"normal"
+],
+[
+84,
+null,
+"v",
+"Matoarau Kehaulani Djibril MARZIN",
+"normal"
+],
+[
+87,
+null,
+"v",
+"Tauarii Augustin SEINO",
+"normal"
+]
+]
+},
+{
+"id": "20583",
+"mandante": "AS EXCELSIOR",
+"visitante": "AS TEFANA 2",
+"gm": 0,
+"gv": 2,
+"data": "2026-03-13",
+"gols": [
+[
+37,
+null,
+"v",
+"Manatteo PITTMAN",
+"normal"
+],
+[
+79,
+null,
+"v",
+"Rainui Alexis TZE - YU",
+"normal"
+]
+]
+},
+{
+"id": "20586",
+"mandante": "AS ARUE",
+"visitante": "AS TEFANA 2",
+"gm": 1,
+"gv": 3,
+"data": "2026-03-20",
+"gols": [
+[
+10,
+null,
+"v",
+"Rainui Alexis TZE - YU",
+"normal"
+],
+[
+53,
+null,
+"v",
+"Rainui Alexis TZE - YU",
+"normal"
+],
+[
+73,
+null,
+"v",
+"Manatteo PITTMAN",
+"normal"
+],
+[
+75,
+null,
+"m",
+"Tauarii Augustin SEINO",
+"normal"
+]
+]
+},
+{
+"id": "20585",
+"mandante": "AS TAMARII PUNARUU 2",
+"visitante": "AS MANU URA",
+"gm": 3,
+"gv": 2,
+"data": "2026-03-20",
+"gols": [
+[
+30,
+null,
+"v",
+"Tehaamaru MARAETEFAU",
+"normal"
+],
+[
+30,
+null,
+"m",
+"Michael DEMORTIER",
+"normal"
+],
+[
+51,
+null,
+"v",
+"Rainui PUHETINI",
+"normal"
+],
+[
+58,
+null,
+"m",
+"Heirani PINARD",
+"normal"
+],
+[
+88,
+null,
+"m",
+"Mauna Denis Alfredo SOLIA",
+"normal"
+]
+]
+},
+{
+"id": "20587",
+"mandante": "AS TAMARII PUNARUU 2",
+"visitante": "AS EXCELSIOR",
+"gm": 4,
+"gv": 6,
+"data": "2026-04-02",
+"gols": [
+[
+1,
+null,
+"v",
+"Laurens DHOU",
+"normal"
+],
+[
+9,
+null,
+"v",
+"Aikau POTIAROA",
+"normal"
+],
+[
+29,
+null,
+"v",
+"Albert SNOW",
+"normal"
+],
+[
+41,
+null,
+"m",
+"Tahitoa Kevan Emilio TEURU",
+"normal"
+],
+[
+46,
+null,
+"v",
+"Etienne NANUAITERAI",
+"normal"
+],
+[
+58,
+null,
+"v",
+"Teikiukumoana Robert AH SAM",
+"normal"
+],
+[
+61,
+null,
+"v",
+"Teikiukumoana Robert AH SAM",
+"normal"
+],
+[
+61,
+null,
+"m",
+"Esdras JAMET",
+"normal"
+],
+[
+72,
+null,
+"m",
+"Esdras JAMET",
+"normal"
+],
+[
+75,
+null,
+"m",
+"Esdras JAMET",
+"normal"
+]
+]
+},
+{
+"id": "20589",
+"mandante": "AS MANU URA",
+"visitante": "AS TEFANA 2",
+"gm": 0,
+"gv": 9,
+"data": "2026-04-02",
+"gols": [
+[
+10,
+null,
+"v",
+"Axel KATRAMADOS",
+"normal"
+],
+[
+13,
+null,
+"v",
+"Kanoa Teunaohema BARSINAS",
+"normal"
+],
+[
+20,
+null,
+"v",
+"Jean Claude CHANG KOEI CHANG",
+"normal"
+],
+[
+24,
+null,
+"v",
+"Jean Claude CHANG KOEI CHANG",
+"normal"
+],
+[
+30,
+null,
+"v",
+"Hoturoa Aurelien SOUCHE",
+"normal"
+],
+[
+66,
+null,
+"v",
+"Jean Claude CHANG KOEI CHANG",
+"normal"
+],
+[
+72,
+null,
+"v",
+"Jean Claude CHANG KOEI CHANG",
+"normal"
+],
+[
+81,
+null,
+"v",
+"Jean Claude CHANG KOEI CHANG",
+"normal"
+],
+[
+88,
+null,
+"v",
+"Jean Claude CHANG KOEI CHANG",
+"normal"
+]
+]
+},
+{
+"id": "20592",
+"mandante": "AS EXCELSIOR",
+"visitante": "AS ARUE",
+"gm": 1,
+"gv": 1,
+"data": "2026-04-10",
+"gols": [
+[
+25,
+null,
+"v",
+"Tauarii Augustin SEINO",
+"normal"
+],
+[
+44,
+null,
+"m",
+"Teikiukumoana Robert AH SAM",
+"normal"
+]
+]
+},
+{
+"id": "20591",
+"mandante": "AS TEFANA 2",
+"visitante": "AS TAMARII PUNARUU 2",
+"gm": 3,
+"gv": 0,
+"data": "2026-04-10",
+"gols": [
+[
+35,
+null,
+"m",
+"Hoturoa Aurelien SOUCHE",
+"normal"
+],
+[
+40,
+null,
+"m",
+"Hoturoa Aurelien SOUCHE",
+"normal"
+],
+[
+50,
+null,
+"m",
+"Hoturoa Aurelien SOUCHE",
+"normal"
+]
+]
+},
+{
+"id": "20593",
+"mandante": "AS MANU URA",
+"visitante": "AS EXCELSIOR",
+"gm": 0,
+"gv": 6,
+"data": "2026-04-24",
+"gols": [
+[
+11,
+null,
+"v",
+"Teikiukumoana Robert AH SAM",
+"normal"
+],
+[
+12,
+null,
+"v",
+"Teikiukumoana Robert AH SAM",
+"normal"
+],
+[
+22,
+null,
+"v",
+"Teikiukumoana Robert AH SAM",
+"normal"
+],
+[
+24,
+null,
+"v",
+"Teikiukumoana Robert AH SAM",
+"normal"
+],
+[
+49,
+null,
+"v",
+"Teikiukumoana Robert AH SAM",
+"normal"
+],
+[
+75,
+null,
+"v",
+"Remuela TINIRAU",
+"normal"
+]
+]
+},
+{
+"id": "20595",
+"mandante": "AS TAMARII PUNARUU 2",
+"visitante": "AS ARUE",
+"gm": 1,
+"gv": 4,
+"data": "2026-04-25",
+"gols": [
+[
+16,
+null,
+"v",
+"Reihia THUNOT",
+"normal"
+],
+[
+30,
+null,
+"v",
+"Raimanaarii TEMARII",
+"normal"
+],
+[
+36,
+null,
+"v",
+"Raimanaarii TEMARII",
+"normal"
+],
+[
+53,
+null,
+"m",
+"Andreas MEGE",
+"normal"
+],
+[
+54,
+null,
+"v",
+"Lucas LARSON",
+"normal"
+]
+]
+},
+{
+"id": "20596",
+"mandante": "AS ARUE",
+"visitante": "AS MANU URA",
+"gm": 3,
+"gv": 0,
+"data": "2026-05-07",
+"gols": null
+},
+{
+"id": "20598",
+"mandante": "AS EXCELSIOR",
+"visitante": "AS TEFANA 2",
+"gm": 2,
+"gv": 1,
+"data": "2026-05-07",
+"gols": null
+},
+{
+"id": "20601",
+"mandante": "AS TEFANA 2",
+"visitante": "AS ARUE",
+"gm": 5,
+"gv": 2,
+"data": "2026-05-15",
+"gols": [
+[
+14,
+null,
+"v",
+"Teriitua TETAUIRA",
+"normal"
+],
+[
+16,
+null,
+"m",
+"Santiago COVIC",
+"normal"
+],
+[
+21,
+null,
+"m",
+"Rainui Alexis TZE - YU",
+"normal"
+],
+[
+51,
+null,
+"m",
+"Hoturoa Aurelien SOUCHE",
+"normal"
+],
+[
+75,
+null,
+"v",
+"Raimanaarii TEMARII",
+"normal"
+],
+[
+77,
+null,
+"m",
+"Rainui Alexis TZE - YU",
+"normal"
+],
+[
+84,
+null,
+"m",
+"Rainui Alexis TZE - YU",
+"normal"
+]
+]
+},
+{
+"id": "20600",
+"mandante": "AS MANU URA",
+"visitante": "AS TAMARII PUNARUU 2",
+"gm": 1,
+"gv": 0,
+"data": "2026-05-27",
+"gols": [
+[
+36,
+null,
+"m",
+"Rainui PUHETINI",
+"normal"
+]
+]
+}
+]

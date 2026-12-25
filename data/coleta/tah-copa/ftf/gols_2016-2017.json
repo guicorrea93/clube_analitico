@@ -1,0 +1,806 @@
+[
+{
+"id": "4398",
+"mandante": "AS AORAI",
+"visitante": "AS PAPARA FC",
+"gm": 5,
+"gv": 1,
+"data": "2016-11-05",
+"gols": [
+[
+3,
+null,
+"m",
+"Andre TEIKIHAKAUPOKO",
+"normal"
+],
+[
+52,
+null,
+"m",
+"Andre TEIKIHAKAUPOKO",
+"normal"
+],
+[
+66,
+null,
+"v",
+"Kevin TAPATOA",
+"normal"
+],
+[
+77,
+null,
+"m",
+"Milton AKA",
+"normal"
+],
+[
+85,
+null,
+"m",
+"Christophe GENDRON",
+"normal"
+],
+[
+91,
+null,
+"m",
+"Andre TEIKIHAKAUPOKO",
+"normal"
+]
+]
+},
+{
+"id": "4399",
+"mandante": "AS TAMARII PUNARUU",
+"visitante": "AS TEVA FC",
+"gm": 2,
+"gv": 2,
+"data": "2016-11-05",
+"gols": [
+[
+13,
+null,
+"v",
+"Tohiri BOUGUES",
+"normal"
+],
+[
+14,
+null,
+"m",
+"Joel MANAIA",
+"normal"
+],
+[
+36,
+null,
+"v",
+"Nehei Greig TUAIVA",
+"normal"
+],
+[
+38,
+null,
+"m",
+"Teddy Munanui MIHURAA",
+"normal"
+]
+]
+},
+{
+"id": "4400",
+"mandante": "AS TIARE TAHITI",
+"visitante": "AS EXCELSIOR",
+"gm": 5,
+"gv": 0,
+"data": "2016-11-06",
+"gols": [
+[
+4,
+null,
+"m",
+"Karl FIRIAPU",
+"normal"
+],
+[
+43,
+null,
+"m",
+"Tevairoa TEHURITAUA",
+"normal"
+],
+[
+83,
+null,
+"m",
+"Tevaihau TEHURITAUA",
+"normal"
+],
+[
+85,
+null,
+"m",
+"Tevaihau TEHURITAUA",
+"normal"
+],
+[
+88,
+null,
+"m",
+"Rainui NORDMAN",
+"normal"
+]
+]
+},
+{
+"id": "4401",
+"mandante": "AS TIARE HINANO",
+"visitante": "AS PAPENOO",
+"gm": 3,
+"gv": 0,
+"data": "2016-11-06",
+"gols": [
+[
+54,
+null,
+"m",
+"Teiki VAEA",
+"normal"
+],
+[
+58,
+null,
+"m",
+"Teiki VAEA",
+"normal"
+],
+[
+91,
+null,
+"m",
+"Ariinui METUA",
+"normal"
+]
+]
+},
+{
+"id": "4680",
+"mandante": "AS MANU URA",
+"visitante": "AS TAIARAPU FC",
+"gm": 1,
+"gv": 1,
+"data": "2017-02-01",
+"gols": [
+[
+7,
+null,
+"v",
+"Peter BABKA",
+"normal"
+],
+[
+83,
+null,
+"m",
+"Hitiau REID",
+"normal"
+]
+]
+},
+{
+"id": "4681",
+"mandante": "AS CENTRAL",
+"visitante": "AS PIRAE",
+"gm": 3,
+"gv": 0,
+"data": "2017-02-01",
+"gols": [
+[
+20,
+null,
+"m",
+"Diego CIFUENTES BARBERIS",
+"normal"
+],
+[
+38,
+null,
+"m",
+"Valdo YAKEULA",
+"normal"
+],
+[
+57,
+null,
+"m",
+"Jay WARREN",
+"normal"
+]
+]
+},
+{
+"id": "4682",
+"mandante": "AS TEVA FC",
+"visitante": "AS TEMANAVA",
+"gm": 1,
+"gv": 13,
+"data": "2017-02-04",
+"gols": [
+[
+12,
+null,
+"v",
+"Marii TAURUA",
+"normal"
+],
+[
+20,
+null,
+"v",
+"Patua TETUANUI",
+"normal"
+],
+[
+26,
+null,
+"v",
+"Marii TAURUA",
+"normal"
+],
+[
+38,
+null,
+"v",
+"Heinrick PATER",
+"normal"
+],
+[
+43,
+null,
+"v",
+"Marii TAURUA",
+"normal"
+],
+[
+50,
+null,
+"v",
+"Marii TAURUA",
+"normal"
+],
+[
+53,
+null,
+"v",
+"Marii TAURUA",
+"normal"
+],
+[
+65,
+null,
+"v",
+"Vaiharuru TAPOTOFARERANI",
+"normal"
+],
+[
+67,
+null,
+"v",
+"Marii TAURUA",
+"normal"
+],
+[
+69,
+null,
+"m",
+"Ariiura Leado SIEJIDR",
+"normal"
+],
+[
+71,
+null,
+"v",
+"Vaiharuru TAPOTOFARERANI",
+"normal"
+],
+[
+76,
+null,
+"v",
+"Marii TAURUA",
+"normal"
+],
+[
+84,
+null,
+"v",
+"Marii TAURUA",
+"normal"
+],
+[
+89,
+null,
+"v",
+"Vaiharuru TAPOTOFARERANI",
+"normal"
+]
+]
+},
+{
+"id": "4683",
+"mandante": "AS ARUE",
+"visitante": "AS VENUS",
+"gm": 2,
+"gv": 2,
+"data": "2017-02-04",
+"gols": [
+[
+4,
+null,
+"v",
+"Raiamanu TETAUIRA",
+"normal"
+],
+[
+33,
+null,
+"v",
+"Raiamanu TETAUIRA",
+"normal"
+],
+[
+85,
+null,
+"m",
+"Tamahere MADRENES",
+"normal"
+],
+[
+89,
+null,
+"m",
+"Jonathan MOU",
+"normal"
+]
+]
+},
+{
+"id": "4686",
+"mandante": "AS TIARE TAHITI",
+"visitante": "AS MIRA",
+"gm": 4,
+"gv": 0,
+"data": "2017-02-05",
+"gols": [
+[
+13,
+null,
+"m",
+"Tevairoa TEHURITAUA",
+"normal"
+],
+[
+58,
+null,
+"m",
+"Hattman ROOMETUA",
+"normal"
+],
+[
+74,
+null,
+"m",
+"Tevairoa TEHURITAUA",
+"normal"
+],
+[
+84,
+null,
+"m",
+"Rainui NORDMAN",
+"normal"
+]
+]
+},
+{
+"id": "4684",
+"mandante": "AS AORAI",
+"visitante": "AS JT",
+"gm": 5,
+"gv": 1,
+"data": "2017-02-05",
+"gols": [
+[
+19,
+null,
+"m",
+"Christophe GENDRON",
+"normal"
+],
+[
+29,
+null,
+"v",
+"Robert CHONVANT",
+"normal"
+],
+[
+51,
+null,
+"m",
+"Maurice Ah Ko TAVAITAI",
+"normal"
+],
+[
+55,
+null,
+"m",
+"Josue Iotua AH LO",
+"normal"
+],
+[
+59,
+null,
+"m",
+"Andre TEIKIHAKAUPOKO",
+"normal"
+],
+[
+82,
+null,
+"m",
+"Andre TEIKIHAKAUPOKO",
+"normal"
+]
+]
+},
+{
+"id": "4687",
+"mandante": "AS TIARE HINANO",
+"visitante": "AS DRAGON",
+"gm": 2,
+"gv": 3,
+"data": "2017-02-05",
+"gols": null
+},
+{
+"id": "4685",
+"mandante": "AS OM",
+"visitante": "AS TEFANA",
+"gm": 0,
+"gv": 2,
+"data": "2017-02-05",
+"gols": [
+[
+41,
+null,
+"v",
+"Teheivarii LUDIVION",
+"normal"
+],
+[
+71,
+null,
+"v",
+"Viritua TIAIHO",
+"normal"
+]
+]
+},
+{
+"id": "5453",
+"mandante": "AS TEMANAVA",
+"visitante": "AS AORAI",
+"gm": 2,
+"gv": 0,
+"data": "2017-05-21",
+"gols": [
+[
+64,
+null,
+"m",
+"Marama Kevin VAHIRUA",
+"normal"
+],
+[
+72,
+null,
+"m",
+"Patua TETUANUI",
+"normal"
+]
+]
+},
+{
+"id": "5458",
+"mandante": "AS TEFANA",
+"visitante": "AS VENUS",
+"gm": 4,
+"gv": 0,
+"data": "2017-05-21",
+"gols": null
+},
+{
+"id": "5454",
+"mandante": "AS TIARE TAHITI",
+"visitante": "AS DRAGON",
+"gm": 2,
+"gv": 5,
+"data": "2017-05-21",
+"gols": [
+[
+28,
+null,
+"v",
+"Tehotu DOOM",
+"normal"
+],
+[
+49,
+null,
+"v",
+"Tamatoa TETAUIRA",
+"normal"
+],
+[
+53,
+null,
+"m",
+"Tevairoa TEHURITAUA",
+"normal"
+],
+[
+57,
+null,
+"v",
+"Salomon TEVEPAUHU",
+"normal"
+],
+[
+75,
+null,
+"v",
+"Salomon TEVEPAUHU",
+"normal"
+],
+[
+85,
+null,
+"v",
+"Kevin SCHARWITZEL",
+"normal"
+],
+[
+88,
+null,
+"m",
+"Tane FAARAHIA",
+"normal"
+]
+]
+},
+{
+"id": "5459",
+"mandante": "AS CENTRAL",
+"visitante": "AS MANU URA",
+"gm": 5,
+"gv": 4,
+"data": "2017-05-21",
+"gols": [
+[
+4,
+null,
+"v",
+"Francois MU",
+"normal"
+],
+[
+9,
+null,
+"v",
+"Francois MU",
+"normal"
+],
+[
+18,
+null,
+"m",
+"Miguel ESTAY PEÑA",
+"normal"
+],
+[
+35,
+null,
+"v",
+"Garry ROCHETTE",
+"normal"
+],
+[
+44,
+null,
+"v",
+"Rooarii ROO",
+"normal"
+],
+[
+52,
+null,
+"m",
+"Cesar CASTILLO ORTIZ",
+"normal"
+],
+[
+60,
+null,
+"m",
+"Cesar CASTILLO ORTIZ",
+"normal"
+],
+[
+73,
+null,
+"m",
+"Kensi TANGIS",
+"normal"
+],
+[
+88,
+null,
+"m",
+"Jay WARREN",
+"normal"
+]
+]
+},
+{
+"id": "5464",
+"mandante": "AS TEMANAVA",
+"visitante": "AS DRAGON",
+"gm": 1,
+"gv": 1,
+"data": "2017-05-24",
+"gols": [
+[
+83,
+null,
+"m",
+"Marii TAURUA",
+"normal"
+],
+[
+92,
+null,
+"v",
+"Tamatoa TETAUIRA",
+"normal"
+]
+]
+},
+{
+"id": "5465",
+"mandante": "AS TEFANA",
+"visitante": "AS CENTRAL",
+"gm": 5,
+"gv": 2,
+"data": "2017-05-24",
+"gols": [
+[
+3,
+null,
+"v",
+"Diego CIFUENTES BARBERIS",
+"normal"
+],
+[
+9,
+null,
+"v",
+"Kensi TANGIS",
+"normal"
+],
+[
+36,
+null,
+"m",
+"Temarii TINORUA",
+"normal"
+],
+[
+47,
+null,
+"m",
+"Jonathan TEHAU",
+"normal"
+],
+[
+69,
+null,
+"m",
+"Temarii TINORUA",
+"normal"
+],
+[
+87,
+null,
+"m",
+"Donavan BOUREBARE",
+"normal"
+],
+[
+95,
+null,
+"m",
+"Stanley ATANI",
+"normal"
+]
+]
+},
+{
+"id": "5469",
+"mandante": "AS TEMANAVA",
+"visitante": "AS TEFANA",
+"gm": 4,
+"gv": 4,
+"data": "2017-06-03",
+"gols": [
+[
+16,
+null,
+"m",
+"Patua TETUANUI",
+"normal"
+],
+[
+22,
+null,
+"v",
+"Temarii TINORUA",
+"normal"
+],
+[
+53,
+null,
+"v",
+"Tunoa TEVAEARAI",
+"normal"
+],
+[
+60,
+null,
+"v",
+"Temarii TINORUA",
+"normal"
+],
+[
+77,
+null,
+"m",
+"Marama Kevin VAHIRUA",
+"normal"
+],
+[
+83,
+null,
+"m",
+"Ramssi TAPOTOFARERANI",
+"normal"
+],
+[
+113,
+null,
+"v",
+"Viritua TIAIHO",
+"normal"
+],
+[
+120,
+null,
+"m",
+"Patua TETUANUI",
+"normal"
+]
+]
+}
+]

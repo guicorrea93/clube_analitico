@@ -196,6 +196,15 @@ def placar_oficial(j) -> tuple:
     return gm, gv, esp, obs
 
 
+# artilheiros com duas fontes que fecham (D-75; revisão de 25/12/2026): só 2000, em que a lista da RSSSF (nz00, "Top Scorers"),
+# a da Wikipédia ("2000 New Zealand National Soccer League") e a soma dos autores dos jogos da fase de liga dão o mesmo.
+# Fora: 1996/97 (a soma dá 12 também ao S Mack, que a lista não tem; faltam 7 autores), 2001 (a RSSSF só tem as listas das
+# ligas regionais) e de 2011/12 em diante (só a Wikipédia; o Ultimate NZ Soccer não tem a lista)
+ARTILHEIROS: dict[str, list[tuple[str, str, int, str]]] = {
+    "2000": [("Commins Menapi", "Nelson Suburbs", 15, "RSSSF (nz00) + Wikipédia (en); a soma dos autores da fase de liga confere")],
+}
+
+
 def _csv(arquivo: str, cab: list[str], linhas: list[list]) -> None:
     with open(PACOTE / arquivo, "w", encoding="utf-8", newline="") as f:
         w = csv.writer(f)
@@ -351,7 +360,8 @@ def gravar(eds: list[dict]) -> None:
                                      "pontos", "ajuste_pontos", "situacao", "fonte", "observacao"], cl_l)
     _csv("tabelas_publicadas.csv", ["temporada", "fase", "grupo", "posicao", "nome_fonte", "clube", "jogos", "vitorias", "empates",
                                     "derrotas", "gols_pro", "gols_contra", "pontos", "fonte"], tp_l)
-    _csv("artilheiros.csv", ["temporada", "jogador", "clube", "gols", "fonte"], [])
+    _csv("artilheiros.csv", ["temporada", "jogador", "clube", "gols", "fonte"],
+         [[t, j, c, g, f] for t, lista in ARTILHEIROS.items() for j, c, g, f in lista])
     _csv("conferencia.csv", ["temporada", "jogos", "jogos_esperados", "tabelas_conferidas", "tabelas_divergentes", "gols", "gols_com_autor",
                              "observacao"], co_l)
     usados = set(nomes_fonte) | {r[2] for r in cl_l}
@@ -452,7 +462,8 @@ def relatorio(eds: list[dict]) -> None:
             "- Playoff de acesso à liga de 2027 (3 jogos em setembro de 2026: Christchurch United 3-0 Western Suburbs, Western "
             "Suburbs 1-1 Western Springs, Western Springs 2-0 Christchurch United; Western Springs promovido): fora, como os "
             "playoffs de acesso dos outros anos.",
-            "- Artilheiros: a RSSSF lista só em algumas temporadas; fica para depois.", ""]
+            "- Artilheiros: só 2000, com duas fontes que fecham (D-75: a lista da RSSSF, a da Wikipédia e a soma dos autores); "
+            "1996/97 não fecha, 2001 não tem a lista da liga nacional e de 2011/12 em diante só a Wikipédia tem a lista.", ""]
     RELATORIO.write_text("\n".join(out), encoding="utf-8")
 
 

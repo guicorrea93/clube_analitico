@@ -1,0 +1,2496 @@
+[
+{
+"id": "17628",
+"mandante": "AS ARUE",
+"visitante": "AS JEUNES TAHITIENS",
+"gm": 1,
+"gv": 3,
+"data": "2024-09-27",
+"gols": [
+[
+13,
+null,
+"v",
+"Djanny Moussa DIARRA",
+"normal"
+],
+[
+21,
+null,
+"v",
+"Heimana HATITIO",
+"normal"
+],
+[
+22,
+null,
+"m",
+"Raimanaarii TEMARII",
+"normal"
+],
+[
+28,
+null,
+"v",
+"Timiona CHAPMAN",
+"normal"
+]
+]
+},
+{
+"id": "17631",
+"mandante": "AS TAMARII PUNARUU 2",
+"visitante": "AS TEFANA 2",
+"gm": 3,
+"gv": 0,
+"data": "2024-09-27",
+"gols": null
+},
+{
+"id": "17630",
+"mandante": "AS PAPENOO",
+"visitante": "AS VENUS 2",
+"gm": 7,
+"gv": 0,
+"data": "2024-09-28",
+"gols": [
+[
+9,
+null,
+"m",
+"Haumana TAHUTINI",
+"normal"
+],
+[
+17,
+null,
+"m",
+"Haumana TAHUTINI",
+"normal"
+],
+[
+26,
+null,
+"m",
+"Levy TUHARIUA",
+"normal"
+],
+[
+62,
+null,
+"m",
+"Tematahi TAPU",
+"normal"
+],
+[
+65,
+null,
+"m",
+"Tereva TEISSIER",
+"normal"
+],
+[
+66,
+null,
+"m",
+"Tereva TEISSIER",
+"normal"
+],
+[
+84,
+null,
+"m",
+"Levy TUHARIUA",
+"normal"
+]
+]
+},
+{
+"id": "17633",
+"mandante": "AS TEFANA 2",
+"visitante": "AS PAPENOO",
+"gm": 6,
+"gv": 0,
+"data": "2024-10-04",
+"gols": [
+[
+4,
+null,
+"m",
+"Manui Francisco RAMIREZ CERPA",
+"normal"
+],
+[
+24,
+null,
+"m",
+"Marautea Heiva Michel TUPUAI",
+"normal"
+],
+[
+57,
+null,
+"m",
+"Marautea Heiva Michel TUPUAI",
+"normal"
+],
+[
+59,
+null,
+"m",
+"Marautea Heiva Michel TUPUAI",
+"normal"
+],
+[
+64,
+null,
+"m",
+"Kahu'ani Teahuragi HEINIS",
+"normal"
+],
+[
+66,
+null,
+"m",
+"David Maohi VALLET",
+"normal"
+]
+]
+},
+{
+"id": "17634",
+"mandante": "AS VENUS 2",
+"visitante": "AS EXCELSIOR",
+"gm": 1,
+"gv": 7,
+"data": "2024-10-04",
+"gols": [
+[
+8,
+null,
+"v",
+"Albert SNOW",
+"normal"
+],
+[
+16,
+null,
+"m",
+"Fabien Teikimoeava AH LO",
+"normal"
+],
+[
+26,
+null,
+"v",
+"Remuela TINIRAU",
+"normal"
+],
+[
+44,
+null,
+"v",
+"Remuela TINIRAU",
+"normal"
+],
+[
+50,
+null,
+"v",
+"Remuela TINIRAU",
+"normal"
+],
+[
+52,
+null,
+"v",
+"Aikau POTIAROA",
+"normal"
+],
+[
+54,
+null,
+"v",
+"Manumea (j) GITTON",
+"normal"
+],
+[
+70,
+null,
+"v",
+"Manumea (j) GITTON",
+"normal"
+]
+]
+},
+{
+"id": "17632",
+"mandante": "AS JEUNES TAHITIENS",
+"visitante": "AS TAMARII PUNARUU 2",
+"gm": 2,
+"gv": 2,
+"data": "2024-10-05",
+"gols": [
+[
+1,
+null,
+"v",
+"Yann Pascal Jean-pierre KERNEIS",
+"normal"
+],
+[
+16,
+null,
+"m",
+"Huriarii MOHAU",
+"normal"
+],
+[
+25,
+null,
+"v",
+"Camille Gerard AUDRIN",
+"normal"
+],
+[
+60,
+null,
+"m",
+"Huriarii MOHAU",
+"normal"
+]
+]
+},
+{
+"id": "17636",
+"mandante": "AS EXCELSIOR",
+"visitante": "AS TEFANA 2",
+"gm": 0,
+"gv": 2,
+"data": "2024-10-18",
+"gols": [
+[
+16,
+null,
+"v",
+"Marautea Heiva Michel TUPUAI",
+"normal"
+],
+[
+71,
+null,
+"v",
+"Marautea Heiva Michel TUPUAI",
+"normal"
+]
+]
+},
+{
+"id": "17638",
+"mandante": "AS TAMARII PUNARUU 2",
+"visitante": "AS ARUE",
+"gm": 5,
+"gv": 0,
+"data": "2024-10-18",
+"gols": [
+[
+17,
+null,
+"m",
+"Florent MARTINS DA SILVA",
+"normal"
+],
+[
+29,
+null,
+"m",
+"Elie JAMET",
+"normal"
+],
+[
+32,
+null,
+"m",
+"Jonathan STAUB",
+"normal"
+],
+[
+62,
+null,
+"m",
+"Camille Gerard AUDRIN",
+"normal"
+],
+[
+75,
+null,
+"m",
+"Yann Pascal Jean-pierre KERNEIS",
+"normal"
+]
+]
+},
+{
+"id": "17637",
+"mandante": "AS PAPENOO",
+"visitante": "AS JEUNES TAHITIENS",
+"gm": 2,
+"gv": 4,
+"data": "2024-10-19",
+"gols": [
+[
+17,
+null,
+"v",
+"Steven TETUANUITEFARERII",
+"normal"
+],
+[
+19,
+null,
+"v",
+"Djanny Moussa DIARRA",
+"normal"
+],
+[
+34,
+null,
+"v",
+"Steven TETUANUITEFARERII",
+"normal"
+],
+[
+45,
+null,
+"v",
+"Steven TETUANUITEFARERII",
+"normal"
+],
+[
+63,
+null,
+"m",
+"Ariirata POUIRA",
+"normal"
+],
+[
+67,
+null,
+"m",
+"Tereva TEISSIER",
+"normal"
+]
+]
+},
+{
+"id": "17640",
+"mandante": "AS ARUE",
+"visitante": "AS PAPENOO",
+"gm": 1,
+"gv": 1,
+"data": "2024-10-25",
+"gols": [
+[
+67,
+null,
+"v",
+"Tehauroarii MORE",
+"normal"
+],
+[
+71,
+null,
+"m",
+"Raimanaarii TEMARII",
+"normal"
+]
+]
+},
+{
+"id": "17642",
+"mandante": "AS TEFANA 2",
+"visitante": "AS VENUS 2",
+"gm": 4,
+"gv": 1,
+"data": "2024-10-25",
+"gols": [
+[
+4,
+null,
+"m",
+"Kahu'ani Teahuragi HEINIS",
+"normal"
+],
+[
+20,
+null,
+"v",
+"Vetea Arii RAIOHA",
+"normal"
+],
+[
+35,
+null,
+"m",
+"Julien DECLERCQ",
+"normal"
+],
+[
+55,
+null,
+"m",
+"Julien DECLERCQ",
+"normal"
+],
+[
+72,
+null,
+"m",
+"Herehau Junior Alexandre MARMOUYET",
+"normal"
+]
+]
+},
+{
+"id": "17641",
+"mandante": "AS JEUNES TAHITIENS",
+"visitante": "AS EXCELSIOR",
+"gm": 9,
+"gv": 1,
+"data": "2024-10-26",
+"gols": [
+[
+11,
+null,
+"m",
+"Heimana HATITIO",
+"normal"
+],
+[
+15,
+null,
+"m",
+"Steven TETUANUITEFARERII",
+"normal"
+],
+[
+18,
+null,
+"v",
+"Christopher Kehau Teuiaomoehau AUKARA",
+"normal"
+],
+[
+20,
+null,
+"m",
+"Djanny Moussa DIARRA",
+"normal"
+],
+[
+22,
+null,
+"m",
+"Huriarii MOHAU",
+"normal"
+],
+[
+32,
+null,
+"m",
+"Huriarii MOHAU",
+"normal"
+],
+[
+50,
+null,
+"m",
+"Huriarii MOHAU",
+"normal"
+],
+[
+62,
+null,
+"m",
+"Djanny Moussa DIARRA",
+"normal"
+],
+[
+67,
+null,
+"m",
+"Nehemia TERIITAHI",
+"normal"
+],
+[
+76,
+null,
+"m",
+"Vaianui DROLLET",
+"normal"
+]
+]
+},
+{
+"id": "17644",
+"mandante": "AS EXCELSIOR",
+"visitante": "AS ARUE",
+"gm": 2,
+"gv": 3,
+"data": "2024-11-08",
+"gols": [
+[
+40,
+null,
+"m",
+"Manumea (j) GITTON",
+"normal"
+],
+[
+45,
+null,
+"v",
+"Tamatea VAHITETE",
+"normal"
+],
+[
+57,
+null,
+"v",
+"Tamatea VAHITETE",
+"normal"
+],
+[
+80,
+null,
+"m",
+"Remuela TINIRAU",
+"normal"
+],
+[
+87,
+null,
+"v",
+"Matoarau Kehaulani Djibril MARZIN",
+"normal"
+]
+]
+},
+{
+"id": "17647",
+"mandante": "AS VENUS 2",
+"visitante": "AS JEUNES TAHITIENS",
+"gm": 2,
+"gv": 5,
+"data": "2024-11-08",
+"gols": [
+[
+3,
+null,
+"v",
+"Nehemia TERIITAHI",
+"normal"
+],
+[
+34,
+null,
+"v",
+"Nehemia TERIITAHI",
+"normal"
+],
+[
+38,
+null,
+"v",
+"Nehemia TERIITAHI",
+"normal"
+],
+[
+42,
+null,
+"v",
+"Heimana HATITIO",
+"normal"
+],
+[
+56,
+null,
+"v",
+"Flavien Terii Matai OTCENASEK",
+"normal"
+],
+[
+76,
+null,
+"m",
+"Hitiarii VAN BASTOLAER",
+"normal"
+],
+[
+85,
+null,
+"m",
+"Vaitoarii TAUPUA",
+"normal"
+]
+]
+},
+{
+"id": "17645",
+"mandante": "AS PAPENOO",
+"visitante": "AS TAMARII PUNARUU 2",
+"gm": 2,
+"gv": 3,
+"data": "2024-11-09",
+"gols": [
+[
+4,
+null,
+"v",
+"Jonathan STAUB",
+"normal"
+],
+[
+15,
+null,
+"m",
+"Tauarii Augustin SEINO",
+"normal"
+],
+[
+44,
+null,
+"v",
+"Jonathan STAUB",
+"normal"
+],
+[
+77,
+null,
+"v",
+"Gregory LANTEIRES",
+"normal"
+],
+[
+78,
+null,
+"m",
+"Tauarii Augustin SEINO",
+"normal"
+]
+]
+},
+{
+"id": "17648",
+"mandante": "AS ARUE",
+"visitante": "AS VENUS 2",
+"gm": 3,
+"gv": 0,
+"data": "2024-11-29",
+"gols": null
+},
+{
+"id": "17651",
+"mandante": "AS EXCELSIOR",
+"visitante": "AS TAMARII PUNARUU 2",
+"gm": 1,
+"gv": 3,
+"data": "2024-11-29",
+"gols": [
+[
+14,
+null,
+"v",
+"Jonathan STAUB",
+"normal"
+],
+[
+17,
+null,
+"v",
+"Jonathan STAUB",
+"normal"
+],
+[
+84,
+null,
+"v",
+"Yann Pascal Jean-pierre KERNEIS",
+"normal"
+],
+[
+86,
+null,
+"m",
+"Aikau POTIAROA",
+"normal"
+]
+]
+},
+{
+"id": "17649",
+"mandante": "AS JEUNES TAHITIENS",
+"visitante": "AS TEFANA 2",
+"gm": 0,
+"gv": 0,
+"data": "2024-11-29",
+"gols": []
+},
+{
+"id": "17653",
+"mandante": "AS TEFANA 2",
+"visitante": "AS ARUE",
+"gm": 10,
+"gv": 2,
+"data": "2024-12-06",
+"gols": [
+[
+1,
+null,
+"m",
+"Hiotua Maui Junior TEMAURIURI",
+"normal"
+],
+[
+6,
+null,
+"m",
+"Yanis DIM ETONG",
+"normal"
+],
+[
+16,
+null,
+"v",
+"Ariitea CHANGUY",
+"normal"
+],
+[
+38,
+null,
+"v",
+"Maurice Tuki TROUSSELLE",
+"normal"
+],
+[
+52,
+null,
+"m",
+"Tuarii Teavau ROTA",
+"normal"
+],
+[
+53,
+null,
+"m",
+"Kahu'ani Teahuragi HEINIS",
+"normal"
+],
+[
+61,
+null,
+"m",
+"Yanis DIM ETONG",
+"normal"
+],
+[
+65,
+null,
+"m",
+"Tangihia HAUATA",
+"normal"
+],
+[
+65,
+null,
+"m",
+"Kahu'ani Teahuragi HEINIS",
+"normal"
+],
+[
+76,
+null,
+"m",
+"Julien DECLERCQ",
+"normal"
+],
+[
+86,
+null,
+"m",
+"Julien DECLERCQ",
+"normal"
+],
+[
+92,
+null,
+"m",
+"Niutini SIAOU CHIN",
+"normal"
+]
+]
+},
+{
+"id": "17652",
+"mandante": "AS EXCELSIOR",
+"visitante": "AS PAPENOO",
+"gm": 4,
+"gv": 4,
+"data": "2024-12-06",
+"gols": [
+[
+2,
+null,
+"m",
+"Laurens DHOU",
+"normal"
+],
+[
+22,
+null,
+"m",
+"Remuela TINIRAU",
+"normal"
+],
+[
+26,
+null,
+"v",
+"Levy TUHARIUA",
+"normal"
+],
+[
+44,
+null,
+"m",
+"Remuela TINIRAU",
+"normal"
+],
+[
+46,
+null,
+"m",
+"Aikau POTIAROA",
+"normal"
+],
+[
+50,
+null,
+"v",
+"Levy TUHARIUA",
+"normal"
+],
+[
+63,
+null,
+"v",
+"Tauarii Augustin SEINO",
+"normal"
+],
+[
+66,
+null,
+"v",
+"Levy TUHARIUA",
+"normal"
+]
+]
+},
+{
+"id": "17654",
+"mandante": "AS VENUS 2",
+"visitante": "AS TAMARII PUNARUU 2",
+"gm": 2,
+"gv": 1,
+"data": "2024-12-07",
+"gols": [
+[
+1,
+null,
+"v",
+"Yann Pascal Jean-pierre KERNEIS",
+"normal"
+],
+[
+19,
+null,
+"m",
+"Teraimanahiva HEITAA",
+"normal"
+],
+[
+67,
+null,
+"m",
+"Vaitoarii TAUPUA",
+"normal"
+]
+]
+},
+{
+"id": "17659",
+"mandante": "AS TEFANA 2",
+"visitante": "AS TAMARII PUNARUU 2",
+"gm": 6,
+"gv": 3,
+"data": "2024-12-13",
+"gols": [
+[
+22,
+null,
+"m",
+"Heiarii TANG",
+"normal"
+],
+[
+29,
+null,
+"m",
+"Yanis DIM ETONG",
+"normal"
+],
+[
+31,
+null,
+"m",
+"Yanis DIM ETONG",
+"normal"
+],
+[
+36,
+null,
+"m",
+"Hiotua Maui Junior TEMAURIURI",
+"normal"
+],
+[
+43,
+null,
+"m",
+"Yanis DIM ETONG",
+"normal"
+],
+[
+50,
+null,
+"v",
+"Rohan TEREROA",
+"normal"
+],
+[
+55,
+null,
+"v",
+"Rohan TEREROA",
+"normal"
+],
+[
+72,
+null,
+"v",
+"Rohan TEREROA",
+"normal"
+],
+[
+80,
+null,
+"m",
+"Yanis DIM ETONG",
+"normal"
+]
+]
+},
+{
+"id": "17656",
+"mandante": "AS JEUNES TAHITIENS",
+"visitante": "AS ARUE",
+"gm": 5,
+"gv": 2,
+"data": "2024-12-14",
+"gols": [
+[
+1,
+null,
+"m",
+"Heimana HATITIO",
+"normal"
+],
+[
+38,
+null,
+"m",
+"Rayan PETITGAS",
+"normal"
+],
+[
+48,
+null,
+"m",
+"Timiona CHAPMAN",
+"normal"
+],
+[
+50,
+null,
+"m",
+"Nehemia TERIITAHI",
+"normal"
+],
+[
+70,
+null,
+"v",
+"Teruirau TEHURITAUA",
+"normal"
+],
+[
+74,
+null,
+"v",
+"Maurice Tuki TROUSSELLE",
+"normal"
+],
+[
+79,
+null,
+"m",
+"Heimana HATITIO",
+"normal"
+]
+]
+},
+{
+"id": "17658",
+"mandante": "AS VENUS 2",
+"visitante": "AS PAPENOO",
+"gm": 2,
+"gv": 3,
+"data": "2024-12-17",
+"gols": [
+[
+35,
+null,
+"m",
+"Vetea Arii RAIOHA",
+"normal"
+],
+[
+40,
+null,
+"m",
+"Punua Teriihaoa-hanere TETUAITEROI",
+"normal"
+],
+[
+68,
+null,
+"v",
+"Levy TUHARIUA",
+"normal"
+],
+[
+84,
+null,
+"v",
+"Haumana TAHUTINI",
+"normal"
+],
+[
+90,
+null,
+"v",
+"Tauarii Augustin SEINO",
+"normal"
+]
+]
+},
+{
+"id": "17660",
+"mandante": "AS TAMARII PUNARUU 2",
+"visitante": "AS JEUNES TAHITIENS",
+"gm": 1,
+"gv": 8,
+"data": "2025-01-17",
+"gols": null
+},
+{
+"id": "17662",
+"mandante": "AS EXCELSIOR",
+"visitante": "AS VENUS 2",
+"gm": 0,
+"gv": 1,
+"data": "2025-01-17",
+"gols": [
+[
+57,
+null,
+"v",
+"Tauarii TAPUTUARAI",
+"normal"
+]
+]
+},
+{
+"id": "17661",
+"mandante": "AS PAPENOO",
+"visitante": "AS TEFANA 2",
+"gm": 2,
+"gv": 2,
+"data": "2025-01-18",
+"gols": [
+[
+9,
+null,
+"v",
+"Julien DECLERCQ",
+"normal"
+],
+[
+54,
+null,
+"m",
+"Haumana TAHUTINI",
+"normal"
+],
+[
+87,
+null,
+"m",
+"Levy TUHARIUA",
+"normal"
+],
+[
+90,
+null,
+"v",
+"Keanu Karl Anapa VERNAUDON",
+"normal"
+]
+]
+},
+{
+"id": "17666",
+"mandante": "AS ARUE",
+"visitante": "AS TAMARII PUNARUU 2",
+"gm": 3,
+"gv": 1,
+"data": "2025-01-24",
+"gols": [
+[
+5,
+null,
+"m",
+"Raimana VII",
+"normal"
+],
+[
+52,
+null,
+"m",
+"Raimana VII",
+"normal"
+],
+[
+61,
+null,
+"v",
+"Vehiatua GRAFFE",
+"normal"
+],
+[
+86,
+null,
+"m",
+"Maurice Tuki TROUSSELLE",
+"normal"
+]
+]
+},
+{
+"id": "17664",
+"mandante": "AS TEFANA 2",
+"visitante": "AS EXCELSIOR",
+"gm": 9,
+"gv": 0,
+"data": "2025-01-24",
+"gols": [
+[
+11,
+null,
+"m",
+"Julien DECLERCQ",
+"normal"
+],
+[
+21,
+null,
+"m",
+"Etienne NANUAITERAI",
+"contra"
+],
+[
+52,
+null,
+"m",
+"Julien DECLERCQ",
+"normal"
+],
+[
+53,
+null,
+"m",
+"Kahu'ani Teahuragi HEINIS",
+"normal"
+],
+[
+58,
+null,
+"m",
+"Julien DECLERCQ",
+"normal"
+],
+[
+62,
+null,
+"m",
+"Timi UAUA",
+"normal"
+],
+[
+68,
+null,
+"m",
+"Manatua Alain Ronald VILOCY",
+"normal"
+],
+[
+75,
+null,
+"m",
+"Josh Rickson Henere HUNTER",
+"normal"
+],
+[
+89,
+null,
+"m",
+"David Maohi VALLET",
+"normal"
+]
+]
+},
+{
+"id": "17665",
+"mandante": "AS JEUNES TAHITIENS",
+"visitante": "AS PAPENOO",
+"gm": 1,
+"gv": 0,
+"data": "2025-01-25",
+"gols": [
+[
+5,
+null,
+"m",
+"Josuah MARITERAGI",
+"normal"
+]
+]
+},
+{
+"id": "17669",
+"mandante": "AS EXCELSIOR",
+"visitante": "AS JEUNES TAHITIENS",
+"gm": 1,
+"gv": 2,
+"data": "2025-01-31",
+"gols": [
+[
+40,
+null,
+"v",
+"Djanny Moussa DIARRA",
+"normal"
+],
+[
+65,
+null,
+"v",
+"Tevaitini TAMATAI",
+"normal"
+],
+[
+90,
+null,
+"m",
+"Laurens DHOU",
+"normal"
+]
+]
+},
+{
+"id": "17668",
+"mandante": "AS PAPENOO",
+"visitante": "AS ARUE",
+"gm": 3,
+"gv": 2,
+"data": "2025-02-01",
+"gols": [
+[
+26,
+null,
+"v",
+"Loic Yann NOHILE",
+"normal"
+],
+[
+29,
+null,
+"v",
+"Maurice Tuki TROUSSELLE",
+"normal"
+],
+[
+46,
+null,
+"m",
+"Levy TUHARIUA",
+"normal"
+],
+[
+53,
+null,
+"m",
+"Tehauroarii MORE",
+"normal"
+],
+[
+65,
+null,
+"m",
+"Tehei TAUHIRO",
+"contra"
+]
+]
+},
+{
+"id": "17670",
+"mandante": "AS VENUS 2",
+"visitante": "AS TEFANA 2",
+"gm": 2,
+"gv": 7,
+"data": "2025-02-01",
+"gols": [
+[
+2,
+null,
+"m",
+"Vetea Arii RAIOHA",
+"normal"
+],
+[
+6,
+null,
+"v",
+"Julien DECLERCQ",
+"normal"
+],
+[
+17,
+null,
+"v",
+"Herehau Junior Alexandre MARMOUYET",
+"normal"
+],
+[
+22,
+null,
+"v",
+"Julien DECLERCQ",
+"normal"
+],
+[
+33,
+null,
+"v",
+"Julien DECLERCQ",
+"normal"
+],
+[
+49,
+null,
+"v",
+"Julien DECLERCQ",
+"normal"
+],
+[
+57,
+null,
+"v",
+"Oguen TEANIHI",
+"normal"
+],
+[
+76,
+null,
+"v",
+"David Maohi VALLET",
+"normal"
+],
+[
+77,
+null,
+"m",
+"Vaitoarii TAUPUA",
+"normal"
+]
+]
+},
+{
+"id": "17673",
+"mandante": "AS TAMARII PUNARUU 2",
+"visitante": "AS PAPENOO",
+"gm": 4,
+"gv": 1,
+"data": "2025-02-07",
+"gols": [
+[
+14,
+null,
+"v",
+"Haumana TAHUTINI",
+"normal"
+],
+[
+15,
+null,
+"m",
+"Vehiatua GRAFFE",
+"normal"
+],
+[
+37,
+null,
+"m",
+"Camille Gerard AUDRIN",
+"normal"
+],
+[
+42,
+null,
+"m",
+"Vehiatua GRAFFE",
+"normal"
+],
+[
+59,
+null,
+"m",
+"Mauna Denis Alfredo SOLIA",
+"normal"
+]
+]
+},
+{
+"id": "17675",
+"mandante": "AS JEUNES TAHITIENS",
+"visitante": "AS VENUS 2",
+"gm": 3,
+"gv": 0,
+"data": "2025-02-08",
+"gols": [
+[
+57,
+null,
+"m",
+"Nehemia TERIITAHI",
+"normal"
+],
+[
+65,
+null,
+"m",
+"Heimana HATITIO",
+"normal"
+],
+[
+82,
+null,
+"m",
+"Djanny Moussa DIARRA",
+"normal"
+]
+]
+},
+{
+"id": "17672",
+"mandante": "AS ARUE",
+"visitante": "AS EXCELSIOR",
+"gm": 2,
+"gv": 2,
+"data": "2025-03-11",
+"gols": [
+[
+2,
+null,
+"m",
+"Raimana VII",
+"normal"
+],
+[
+65,
+null,
+"v",
+"Laurens DHOU",
+"normal"
+],
+[
+72,
+null,
+"v",
+"Remuela TINIRAU",
+"normal"
+],
+[
+90,
+null,
+"m",
+"Reihia THUNOT",
+"normal"
+]
+]
+},
+{
+"id": "17679",
+"mandante": "AS TAMARII PUNARUU 2",
+"visitante": "AS EXCELSIOR",
+"gm": 3,
+"gv": 0,
+"data": "2025-02-21",
+"gols": null
+},
+{
+"id": "17676",
+"mandante": "AS ARUE",
+"visitante": "AS VENUS 2",
+"gm": 1,
+"gv": 0,
+"data": "2025-02-21",
+"gols": null
+},
+{
+"id": "17677",
+"mandante": "AS TEFANA 2",
+"visitante": "AS JEUNES TAHITIENS",
+"gm": 2,
+"gv": 1,
+"data": "2025-02-22",
+"gols": null
+},
+{
+"id": "17681",
+"mandante": "AS ARUE",
+"visitante": "AS TEFANA 2",
+"gm": 0,
+"gv": 3,
+"data": "2025-02-28",
+"gols": [
+[
+34,
+null,
+"v",
+"Yanis DIM ETONG",
+"normal"
+],
+[
+60,
+null,
+"v",
+"Julien DECLERCQ",
+"normal"
+],
+[
+68,
+null,
+"v",
+"Julien DECLERCQ",
+"normal"
+]
+]
+},
+{
+"id": "17682",
+"mandante": "AS TAMARII PUNARUU 2",
+"visitante": "AS VENUS 2",
+"gm": 8,
+"gv": 1,
+"data": "2025-02-28",
+"gols": [
+[
+10,
+null,
+"m",
+"Atana Parepare Rene TEMAURI",
+"normal"
+],
+[
+27,
+null,
+"m",
+"Heirani PINARD",
+"normal"
+],
+[
+38,
+null,
+"m",
+"Atana Parepare Rene TEMAURI",
+"normal"
+],
+[
+40,
+null,
+"m",
+"Keanu SCALLAMERA",
+"normal"
+],
+[
+41,
+null,
+"m",
+"Atana Parepare Rene TEMAURI",
+"normal"
+],
+[
+48,
+null,
+"v",
+"Teraimanahiva HEITAA",
+"normal"
+],
+[
+57,
+null,
+"m",
+"Vetea Arii RAIOHA",
+"contra"
+],
+[
+65,
+null,
+"m",
+"Manahiti Dylan HAUATA",
+"normal"
+],
+[
+70,
+null,
+"m",
+"Otako MERVIN",
+"normal"
+]
+]
+},
+{
+"id": "17680",
+"mandante": "AS PAPENOO",
+"visitante": "AS EXCELSIOR",
+"gm": 3,
+"gv": 2,
+"data": "2025-03-01",
+"gols": [
+[
+25,
+null,
+"v",
+"Manatea TEHAHE",
+"normal"
+],
+[
+44,
+null,
+"m",
+"Tematahi TAPU",
+"normal"
+],
+[
+45,
+null,
+"v",
+"Heiarii Viriamu Mahea CHEUNG",
+"normal"
+],
+[
+57,
+null,
+"m",
+"Tehauroarii MORE",
+"normal"
+],
+[
+58,
+null,
+"m",
+"Tauarii Augustin SEINO",
+"normal"
+]
+]
+},
+{
+"id": "19277",
+"mandante": "AS TEFANA 2",
+"visitante": "AS TAMARII PUNARUU 2",
+"gm": 1,
+"gv": 1,
+"data": "2025-03-07",
+"gols": [
+[
+11,
+null,
+"m",
+"Herehau Junior Alexandre MARMOUYET",
+"normal"
+],
+[
+44,
+null,
+"v",
+"Atana Parepare Rene TEMAURI",
+"normal"
+]
+]
+},
+{
+"id": "19278",
+"mandante": "AS PAPENOO",
+"visitante": "AS VENUS 2",
+"gm": 3,
+"gv": 1,
+"data": "2025-03-08",
+"gols": [
+[
+51,
+null,
+"m",
+"Levy TUHARIUA",
+"normal"
+],
+[
+67,
+null,
+"m",
+"Haumana TAHUTINI",
+"normal"
+],
+[
+80,
+null,
+"v",
+"Tauarii TAPUTUARAI",
+"normal"
+],
+[
+85,
+null,
+"m",
+"Levy TUHARIUA",
+"normal"
+]
+]
+},
+{
+"id": "19276",
+"mandante": "AS JEUNES TAHITIENS",
+"visitante": "AS ARUE",
+"gm": 4,
+"gv": 1,
+"data": "2025-03-08",
+"gols": [
+[
+40,
+null,
+"m",
+"Etienne PECKETT",
+"normal"
+],
+[
+72,
+null,
+"m",
+"Raitea Gerald Potuarau Benji TEAHU",
+"normal"
+],
+[
+80,
+null,
+"v",
+"Tanavae Tukia VAIHO",
+"normal"
+],
+[
+89,
+null,
+"m",
+"Ouane CIVIL",
+"normal"
+],
+[
+90,
+null,
+"m",
+"Ouane CIVIL",
+"normal"
+]
+]
+},
+{
+"id": "19279",
+"mandante": "AS TEFANA 2",
+"visitante": "AS PAPENOO",
+"gm": 7,
+"gv": 0,
+"data": "2025-03-21",
+"gols": [
+[
+12,
+null,
+"m",
+"Yanis DIM ETONG",
+"normal"
+],
+[
+19,
+null,
+"m",
+"Julien DECLERCQ",
+"normal"
+],
+[
+40,
+null,
+"m",
+"Herehau Junior Alexandre MARMOUYET",
+"normal"
+],
+[
+45,
+null,
+"m",
+"Julien DECLERCQ",
+"normal"
+],
+[
+48,
+null,
+"m",
+"Yanis DIM ETONG",
+"normal"
+],
+[
+56,
+null,
+"m",
+"Julien DECLERCQ",
+"normal"
+],
+[
+78,
+null,
+"m",
+"Livio Luigi Hekeaki CANCIAN",
+"normal"
+]
+]
+},
+{
+"id": "19280",
+"mandante": "AS VENUS 2",
+"visitante": "AS EXCELSIOR",
+"gm": 0,
+"gv": 0,
+"data": "2025-03-21",
+"gols": []
+},
+{
+"id": "19281",
+"mandante": "AS JEUNES TAHITIENS",
+"visitante": "AS TAMARII PUNARUU 2",
+"gm": 5,
+"gv": 5,
+"data": "2025-03-21",
+"gols": [
+[
+20,
+null,
+"m",
+"Keali TAAROA",
+"contra"
+],
+[
+39,
+null,
+"v",
+"Teheivarii LUDIVION",
+"normal"
+],
+[
+41,
+null,
+"m",
+"Etienne PECKETT",
+"normal"
+],
+[
+43,
+null,
+"v",
+"Vehiatua GRAFFE",
+"normal"
+],
+[
+45,
+null,
+"m",
+"Hiurai VERNAUDON",
+"normal"
+],
+[
+50,
+null,
+"m",
+"Raitea Gerald Potuarau Benji TEAHU",
+"normal"
+],
+[
+72,
+null,
+"v",
+"Mauna Denis Alfredo SOLIA",
+"normal"
+],
+[
+76,
+null,
+"m",
+"Ouane CIVIL",
+"normal"
+],
+[
+79,
+null,
+"v",
+"Teheivarii LUDIVION",
+"normal"
+],
+[
+82,
+null,
+"v",
+"Atana Parepare Rene TEMAURI",
+"normal"
+]
+]
+},
+{
+"id": "19282",
+"mandante": "AS EXCELSIOR",
+"visitante": "AS TEFANA 2",
+"gm": 1,
+"gv": 5,
+"data": "2025-03-28",
+"gols": [
+[
+18,
+null,
+"v",
+"Marautea Heiva Michel TUPUAI",
+"normal"
+],
+[
+52,
+null,
+"m",
+"Remuela TINIRAU",
+"normal"
+],
+[
+65,
+null,
+"v",
+"Tehotu Louis GITTON",
+"normal"
+],
+[
+72,
+null,
+"v",
+"Julien DECLERCQ",
+"normal"
+],
+[
+80,
+null,
+"v",
+"Teva I Arii VAITOARE URIMA",
+"normal"
+],
+[
+87,
+null,
+"v",
+"Herehau Junior Alexandre MARMOUYET",
+"normal"
+]
+]
+},
+{
+"id": "19284",
+"mandante": "AS JEUNES TAHITIENS",
+"visitante": "AS PAPENOO",
+"gm": 3,
+"gv": 0,
+"data": "2025-03-29",
+"gols": null
+},
+{
+"id": "19283",
+"mandante": "AS TAMARII PUNARUU 2",
+"visitante": "AS ARUE",
+"gm": 0,
+"gv": 0,
+"data": "2025-06-17",
+"gols": []
+},
+{
+"id": "19287",
+"mandante": "AS EXCELSIOR",
+"visitante": "AS JEUNES TAHITIENS",
+"gm": 0,
+"gv": 4,
+"data": "2025-04-11",
+"gols": [
+[
+24,
+null,
+"v",
+"Tevaitini TAMATAI",
+"normal"
+],
+[
+45,
+null,
+"v",
+"Vaianui DROLLET",
+"normal"
+],
+[
+60,
+null,
+"v",
+"Kohenui KIIHAPAA",
+"contra"
+],
+[
+80,
+null,
+"v",
+"Mohi NOHO",
+"contra"
+]
+]
+},
+{
+"id": "19286",
+"mandante": "AS VENUS 2",
+"visitante": "AS TEFANA 2",
+"gm": 1,
+"gv": 1,
+"data": "2025-04-11",
+"gols": [
+[
+72,
+null,
+"m",
+"Keahinui BROWN",
+"normal"
+],
+[
+86,
+null,
+"v",
+"Kahu'ani Teahuragi HEINIS",
+"normal"
+]
+]
+},
+{
+"id": "19285",
+"mandante": "AS PAPENOO",
+"visitante": "AS ARUE",
+"gm": 5,
+"gv": 2,
+"data": "2025-04-12",
+"gols": [
+[
+15,
+null,
+"m",
+"Ariirata POUIRA",
+"normal"
+],
+[
+24,
+null,
+"m",
+"Alex Tafarai KALSBEEK",
+"normal"
+],
+[
+31,
+null,
+"m",
+"Hawaitini TEIHO",
+"normal"
+],
+[
+54,
+null,
+"m",
+"Hawaitini TEIHO",
+"normal"
+],
+[
+71,
+null,
+"v",
+"Maurice Tuki TROUSSELLE",
+"normal"
+],
+[
+72,
+null,
+"m",
+"Hawaitini TEIHO",
+"normal"
+],
+[
+80,
+null,
+"v",
+"Simiona DEANE",
+"normal"
+]
+]
+},
+{
+"id": "19289",
+"mandante": "AS ARUE",
+"visitante": "AS EXCELSIOR",
+"gm": 2,
+"gv": 2,
+"data": "2025-05-02",
+"gols": [
+[
+13,
+null,
+"m",
+"Raimana VII",
+"normal"
+],
+[
+63,
+null,
+"m",
+"Tehei TAUHIRO",
+"normal"
+],
+[
+65,
+null,
+"v",
+"Remuela TINIRAU",
+"normal"
+],
+[
+79,
+null,
+"v",
+"Etienne NANUAITERAI",
+"normal"
+]
+]
+},
+{
+"id": "19288",
+"mandante": "AS VENUS 2",
+"visitante": "AS JEUNES TAHITIENS",
+"gm": 4,
+"gv": 2,
+"data": "2025-05-02",
+"gols": [
+[
+12,
+null,
+"m",
+"Tauarii TAPUTUARAI",
+"normal"
+],
+[
+27,
+null,
+"m",
+"Keahinui BROWN",
+"normal"
+],
+[
+36,
+null,
+"m",
+"Keahinui BROWN",
+"normal"
+],
+[
+37,
+null,
+"v",
+"Heimana HATITIO",
+"normal"
+],
+[
+65,
+null,
+"v",
+"Tevaitini Mathias TEUMERE",
+"normal"
+],
+[
+68,
+null,
+"m",
+"Teraimanahiva HEITAA",
+"normal"
+]
+]
+},
+{
+"id": "19290",
+"mandante": "AS TAMARII PUNARUU 2",
+"visitante": "AS PAPENOO",
+"gm": 1,
+"gv": 0,
+"data": "2025-05-02",
+"gols": [
+[
+6,
+null,
+"m",
+"Keanu SCALLAMERA",
+"normal"
+]
+]
+},
+{
+"id": "19292",
+"mandante": "AS EXCELSIOR",
+"visitante": "AS TAMARII PUNARUU 2",
+"gm": 1,
+"gv": 1,
+"data": "2025-05-07",
+"gols": [
+[
+18,
+null,
+"v",
+"Mauna Denis Alfredo SOLIA",
+"normal"
+],
+[
+55,
+null,
+"m",
+"Benjamin PIRATO",
+"normal"
+]
+]
+},
+{
+"id": "19291",
+"mandante": "AS ARUE",
+"visitante": "AS VENUS 2",
+"gm": 3,
+"gv": 2,
+"data": "2025-05-09",
+"gols": [
+[
+3,
+null,
+"m",
+"Florian MULATTIERI",
+"normal"
+],
+[
+15,
+null,
+"v",
+"Tauarii TAPUTUARAI",
+"normal"
+],
+[
+42,
+null,
+"m",
+"Reihia THUNOT",
+"normal"
+],
+[
+62,
+null,
+"m",
+"Simiona DEANE",
+"normal"
+],
+[
+74,
+null,
+"v",
+"Aitonui TEROOATEA",
+"normal"
+]
+]
+},
+{
+"id": "19293",
+"mandante": "AS JEUNES TAHITIENS",
+"visitante": "AS TEFANA 2",
+"gm": 0,
+"gv": 2,
+"data": "2025-05-10",
+"gols": null
+},
+{
+"id": "19294",
+"mandante": "AS TEFANA 2",
+"visitante": "AS ARUE",
+"gm": 8,
+"gv": 2,
+"data": "2025-05-23",
+"gols": [
+[
+9,
+null,
+"m",
+"Manatua Alain Ronald VILOCY",
+"normal"
+],
+[
+22,
+null,
+"v",
+"Matoarau Kehaulani Djibril MARZIN",
+"normal"
+],
+[
+46,
+null,
+"m",
+"Julien DECLERCQ",
+"normal"
+],
+[
+53,
+null,
+"m",
+"Julien DECLERCQ",
+"normal"
+],
+[
+60,
+null,
+"m",
+"Manatua Alain Ronald VILOCY",
+"normal"
+],
+[
+71,
+null,
+"m",
+"Hiotua Maui Junior TEMAURIURI",
+"normal"
+],
+[
+79,
+null,
+"m",
+"Teraimanava Gordon MARMOUYET",
+"normal"
+],
+[
+85,
+null,
+"v",
+"Moana HARO",
+"normal"
+],
+[
+85,
+null,
+"m",
+"Herehau Junior Alexandre MARMOUYET",
+"normal"
+],
+[
+87,
+null,
+"m",
+"Julien DECLERCQ",
+"normal"
+]
+]
+},
+{
+"id": "19296",
+"mandante": "AS TAMARII PUNARUU 2",
+"visitante": "AS VENUS 2",
+"gm": 0,
+"gv": 0,
+"data": "2025-05-23",
+"gols": []
+},
+{
+"id": "19295",
+"mandante": "AS PAPENOO",
+"visitante": "AS EXCELSIOR",
+"gm": 1,
+"gv": 3,
+"data": "2025-05-24",
+"gols": [
+[
+5,
+null,
+"v",
+"Heiarii Viriamu Mahea CHEUNG",
+"normal"
+],
+[
+21,
+null,
+"m",
+"Levy TUHARIUA",
+"normal"
+],
+[
+27,
+null,
+"v",
+"Nick TETARONIA",
+"contra"
+],
+[
+86,
+null,
+"v",
+"Remuela TINIRAU",
+"normal"
+]
+]
+}
+]

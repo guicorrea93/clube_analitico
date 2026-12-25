@@ -1,0 +1,1202 @@
+[
+{
+"id": "2283",
+"mandante": "AS VENUS",
+"visitante": "AS PIRAE",
+"gm": 5,
+"gv": 0,
+"data": "2015-09-11",
+"gols": [
+[
+11,
+null,
+"m",
+"Teaonui TEHAU",
+"normal"
+],
+[
+25,
+null,
+"m",
+"Mauarii TEHINA",
+"normal"
+],
+[
+42,
+null,
+"m",
+"Mauarii TEHINA",
+"normal"
+],
+[
+85,
+null,
+"m",
+"Teaonui TEHAU",
+"normal"
+],
+[
+106,
+null,
+"m",
+"Mauarii TEHINA",
+"normal"
+]
+]
+},
+{
+"id": "2282",
+"mandante": "AS TEFANA",
+"visitante": "AORAI",
+"gm": 4,
+"gv": 0,
+"data": "2015-09-11",
+"gols": [
+[
+14,
+null,
+"m",
+"Temarii TINORUA",
+"normal"
+],
+[
+17,
+null,
+"m",
+"Nicolas VALLAR",
+"normal"
+],
+[
+53,
+null,
+"m",
+"Jean Claude CHANG KOEI CHANG",
+"normal"
+],
+[
+77,
+null,
+"m",
+"Stanley ATANI",
+"normal"
+]
+]
+},
+{
+"id": "2284",
+"mandante": "AS DRAGON",
+"visitante": "AS CENTRAL",
+"gm": 0,
+"gv": 2,
+"data": "2015-09-11",
+"gols": [
+[
+11,
+null,
+"v",
+"Fred TISSOT",
+"normal"
+],
+[
+59,
+null,
+"v",
+"Manuarii HAUATA",
+"normal"
+]
+]
+},
+{
+"id": "2285",
+"mandante": "TAIARAPU FC",
+"visitante": "MANU URA",
+"gm": 1,
+"gv": 3,
+"data": "2015-09-13",
+"gols": [
+[
+18,
+null,
+"v",
+"Heitini TUPEA",
+"normal"
+],
+[
+41,
+null,
+"m",
+"Yohann TIHONI",
+"normal"
+],
+[
+56,
+null,
+"v",
+"Billy MATAITAI",
+"normal"
+],
+[
+68,
+null,
+"v",
+"Billy MATAITAI",
+"normal"
+]
+]
+},
+{
+"id": "2289",
+"mandante": "TAIARAPU FC",
+"visitante": "AS VENUS",
+"gm": 1,
+"gv": 2,
+"data": "2015-09-30",
+"gols": [
+[
+2,
+null,
+"m",
+"Yohann TIHONI",
+"normal"
+],
+[
+41,
+null,
+"v",
+"Hitinui VERNAUDON",
+"normal"
+],
+[
+78,
+null,
+"v",
+"Roonui TEHAU",
+"normal"
+]
+]
+},
+{
+"id": "2294",
+"mandante": "AS TEFANA",
+"visitante": "MANU URA",
+"gm": 5,
+"gv": 1,
+"data": "2015-10-09",
+"gols": [
+[
+8,
+null,
+"m",
+"Donavan BOUREBARE",
+"normal"
+],
+[
+24,
+null,
+"m",
+"Temarii TINORUA",
+"normal"
+],
+[
+29,
+null,
+"v",
+"Axel TEMATAUA",
+"normal"
+],
+[
+52,
+null,
+"m",
+"Jean Claude CHANG KOEI CHANG",
+"normal"
+],
+[
+89,
+null,
+"m",
+"Jean Claude CHANG KOEI CHANG",
+"normal"
+],
+[
+94,
+null,
+"m",
+"Jess HOROI",
+"normal"
+]
+]
+},
+{
+"id": "2297",
+"mandante": "TAIARAPU FC",
+"visitante": "AORAI",
+"gm": 3,
+"gv": 1,
+"data": "2015-10-11",
+"gols": [
+[
+30,
+null,
+"m",
+"Timiona PARKER",
+"normal"
+],
+[
+37,
+null,
+"m",
+"Tehotu DOOM",
+"normal"
+],
+[
+52,
+null,
+"v",
+"Valdano KOHUMOETINI",
+"normal"
+],
+[
+84,
+null,
+"m",
+"Yohann TIHONI",
+"normal"
+]
+]
+},
+{
+"id": "2308",
+"mandante": "AS PIRAE",
+"visitante": "AS TEFANA",
+"gm": 2,
+"gv": 6,
+"data": "2015-11-20",
+"gols": null
+},
+{
+"id": "2532",
+"mandante": "AS TEFANA",
+"visitante": "AORAI",
+"gm": 7,
+"gv": 0,
+"data": "2015-11-27",
+"gols": [
+[
+7,
+null,
+"m",
+"Temarii TINORUA",
+"normal"
+],
+[
+9,
+null,
+"m",
+"Stanley ATANI",
+"normal"
+],
+[
+16,
+null,
+"m",
+"Temarii TINORUA",
+"normal"
+],
+[
+21,
+null,
+"m",
+"Temarii TINORUA",
+"normal"
+],
+[
+33,
+null,
+"m",
+"Tauatua LUCAS",
+"normal"
+],
+[
+47,
+null,
+"m",
+"Temarii TINORUA",
+"normal"
+],
+[
+75,
+null,
+"m",
+"Tauhiti KECK",
+"normal"
+]
+]
+},
+{
+"id": "2533",
+"mandante": "AS VENUS",
+"visitante": "AS PIRAE",
+"gm": 1,
+"gv": 3,
+"data": "2015-11-30",
+"gols": [
+[
+28,
+null,
+"v",
+"Naea BENNETT",
+"normal"
+],
+[
+35,
+null,
+"m",
+"Mauarii TEHINA",
+"normal"
+],
+[
+46,
+null,
+"v",
+"Tearii Charles LABASTE",
+"normal"
+],
+[
+91,
+null,
+"v",
+"Raimana LI FUNG KUEE",
+"normal"
+]
+]
+},
+{
+"id": "2534",
+"mandante": "AS CENTRAL",
+"visitante": "AS DRAGON",
+"gm": 4,
+"gv": 2,
+"data": "2015-11-30",
+"gols": [
+[
+17,
+null,
+"m",
+"Manuarii HAUATA",
+"normal"
+],
+[
+18,
+null,
+"m",
+"Fred TISSOT",
+"normal"
+],
+[
+26,
+null,
+"m",
+"Matatia PAAMA",
+"normal"
+],
+[
+45,
+null,
+"m",
+"Fred TISSOT",
+"normal"
+],
+[
+63,
+null,
+"v",
+"Narii GITTON",
+"normal"
+],
+[
+75,
+null,
+"v",
+"Tamatoa TETAUIRA",
+"normal"
+]
+]
+},
+{
+"id": "2671",
+"mandante": "AS TEFANA",
+"visitante": "AS CENTRAL",
+"gm": 5,
+"gv": 1,
+"data": "2015-12-04",
+"gols": [
+[
+24,
+null,
+"m",
+"Temarii TINORUA",
+"normal"
+],
+[
+31,
+null,
+"m",
+"Temarii TINORUA",
+"normal"
+],
+[
+35,
+null,
+"m",
+"Tauhiti KECK",
+"normal"
+],
+[
+43,
+null,
+"m",
+"Tunoa TEVAEARAI",
+"normal"
+],
+[
+75,
+null,
+"v",
+"Fred TISSOT",
+"normal"
+],
+[
+87,
+null,
+"m",
+"Tauatua LUCAS",
+"normal"
+]
+]
+},
+{
+"id": "2693",
+"mandante": "TAIARAPU FC",
+"visitante": "AS CENTRAL",
+"gm": 5,
+"gv": 3,
+"data": "2015-12-13",
+"gols": [
+[
+19,
+null,
+"v",
+"Fred TISSOT",
+"normal"
+],
+[
+40,
+null,
+"m",
+"Yohann TIHONI",
+"normal"
+],
+[
+55,
+null,
+"m",
+"Raimana TETUANUI",
+"normal"
+],
+[
+63,
+null,
+"v",
+"Peter BABKA",
+"contra"
+],
+[
+65,
+null,
+"m",
+"Raimana TETUANUI",
+"normal"
+],
+[
+70,
+null,
+"v",
+"Valdo YAKEULA",
+"normal"
+],
+[
+80,
+null,
+"m",
+"Yohann TIHONI",
+"normal"
+],
+[
+82,
+null,
+"m",
+"Yohann TIHONI",
+"normal"
+]
+]
+},
+{
+"id": "2715",
+"mandante": "AS TEFANA",
+"visitante": "MANU URA",
+"gm": 6,
+"gv": 0,
+"data": "2015-12-18",
+"gols": [
+[
+4,
+null,
+"m",
+"Tauatua LUCAS",
+"normal"
+],
+[
+26,
+null,
+"m",
+"Jean Claude CHANG KOEI CHANG",
+"normal"
+],
+[
+51,
+null,
+"m",
+"Lorenzo (j) TEHAU",
+"normal"
+],
+[
+53,
+null,
+"m",
+"Tauatua LUCAS",
+"normal"
+],
+[
+61,
+null,
+"m",
+"Tauatua LUCAS",
+"normal"
+],
+[
+90,
+null,
+"m",
+"Stanley ATANI",
+"normal"
+]
+]
+},
+{
+"id": "2742",
+"mandante": "TAIARAPU FC",
+"visitante": "AS TEFANA",
+"gm": 2,
+"gv": 2,
+"data": "2016-01-10",
+"gols": [
+[
+22,
+null,
+"m",
+"William TAURAA",
+"normal"
+],
+[
+24,
+null,
+"m",
+"Tehotu DOOM",
+"normal"
+],
+[
+26,
+null,
+"v",
+"David CHANG KOEI CHANG",
+"normal"
+],
+[
+90,
+null,
+"v",
+"Alvin (j) TEHAU",
+"normal"
+]
+]
+},
+{
+"id": "2746",
+"mandante": "AS TEFANA",
+"visitante": "AS DRAGON",
+"gm": 3,
+"gv": 3,
+"data": "2016-01-15",
+"gols": [
+[
+35,
+null,
+"m",
+"Jess HOROI",
+"normal"
+],
+[
+40,
+null,
+"v",
+"Narii GITTON",
+"normal"
+],
+[
+45,
+null,
+"m",
+"Jess HOROI",
+"normal"
+],
+[
+67,
+null,
+"m",
+"Taumihau TIATIA",
+"normal"
+],
+[
+75,
+null,
+"v",
+"Manariitehauroa PORLIER",
+"normal"
+],
+[
+82,
+null,
+"v",
+"Stephane GELIMA",
+"normal"
+]
+]
+},
+{
+"id": "2812",
+"mandante": "AS TEFANA",
+"visitante": "AORAI",
+"gm": 7,
+"gv": 0,
+"data": "2016-01-26",
+"gols": [
+[
+4,
+null,
+"m",
+"Tauhiti KECK",
+"normal"
+],
+[
+22,
+null,
+"m",
+"Tauhiti KECK",
+"normal"
+],
+[
+44,
+null,
+"m",
+"Temarii TINORUA",
+"normal"
+],
+[
+45,
+null,
+"m",
+"Tauhiti KECK",
+"normal"
+],
+[
+48,
+null,
+"m",
+"Sylvain GRAGLIA",
+"normal"
+],
+[
+50,
+null,
+"m",
+"Sylvain GRAGLIA",
+"normal"
+],
+[
+56,
+null,
+"m",
+"Temarii TINORUA",
+"normal"
+]
+]
+},
+{
+"id": "2814",
+"mandante": "AS PIRAE",
+"visitante": "AS VENUS",
+"gm": 0,
+"gv": 2,
+"data": "2016-01-26",
+"gols": [
+[
+10,
+null,
+"v",
+"Teaonui TEHAU",
+"normal"
+],
+[
+46,
+null,
+"v",
+"Teaonui TEHAU",
+"normal"
+]
+]
+},
+{
+"id": "2833",
+"mandante": "AS TEFANA",
+"visitante": "AS CENTRAL",
+"gm": 2,
+"gv": 0,
+"data": "2016-01-29",
+"gols": [
+[
+6,
+null,
+"m",
+"Alvin (j) TEHAU",
+"normal"
+],
+[
+88,
+null,
+"m",
+"Temarii TINORUA",
+"normal"
+]
+]
+},
+{
+"id": "2832",
+"mandante": "MANU URA",
+"visitante": "AS PIRAE",
+"gm": 5,
+"gv": 3,
+"data": "2016-01-29",
+"gols": [
+[
+14,
+null,
+"v",
+"Naea BENNETT",
+"normal"
+],
+[
+19,
+null,
+"v",
+"Raimana LI FUNG KUEE",
+"normal"
+],
+[
+36,
+null,
+"m",
+"Garry ROCHETTE",
+"normal"
+],
+[
+54,
+null,
+"m",
+"Tamatoa LEE",
+"normal"
+],
+[
+57,
+null,
+"m",
+"Johnny BEAUMERT",
+"normal"
+],
+[
+59,
+null,
+"m",
+"Johnny BEAUMERT",
+"normal"
+],
+[
+65,
+null,
+"v",
+"Raimana LI FUNG KUEE",
+"normal"
+],
+[
+70,
+null,
+"m",
+"Heitini TUPEA",
+"normal"
+]
+]
+},
+{
+"id": "2834",
+"mandante": "AS DRAGON",
+"visitante": "AORAI",
+"gm": 0,
+"gv": 2,
+"data": "2016-01-29",
+"gols": [
+[
+69,
+null,
+"v",
+"Valdano KOHUMOETINI",
+"normal"
+],
+[
+91,
+null,
+"v",
+"Fabien Teikimoeava AH LO",
+"normal"
+]
+]
+},
+{
+"id": "2836",
+"mandante": "AS TEFANA",
+"visitante": "AS VENUS",
+"gm": 4,
+"gv": 0,
+"data": "2016-02-12",
+"gols": [
+[
+32,
+null,
+"m",
+"Temarii TINORUA",
+"normal"
+],
+[
+41,
+null,
+"m",
+"Tauhiti KECK",
+"normal"
+],
+[
+71,
+null,
+"m",
+"Tauatua LUCAS",
+"normal"
+],
+[
+79,
+null,
+"m",
+"Angelo TCHEN",
+"normal"
+]
+]
+},
+{
+"id": "2837",
+"mandante": "MANU URA",
+"visitante": "AS DRAGON",
+"gm": 2,
+"gv": 2,
+"data": "2016-02-12",
+"gols": [
+[
+3,
+null,
+"v",
+"Rainui Alexis TZE - YU",
+"normal"
+],
+[
+39,
+null,
+"m",
+"John LEE THAM",
+"normal"
+],
+[
+41,
+null,
+"v",
+"Manariitehauroa PORLIER",
+"normal"
+],
+[
+80,
+null,
+"m",
+"Billy MATAITAI",
+"normal"
+]
+]
+},
+{
+"id": "2840",
+"mandante": "MANU URA",
+"visitante": "AS TEFANA",
+"gm": 2,
+"gv": 3,
+"data": "2016-02-19",
+"gols": [
+[
+29,
+null,
+"m",
+"Francois MU",
+"normal"
+],
+[
+37,
+null,
+"v",
+"Alvin (j) TEHAU",
+"normal"
+],
+[
+56,
+null,
+"m",
+"Francois MU",
+"normal"
+],
+[
+67,
+null,
+"v",
+"Temarii TINORUA",
+"normal"
+],
+[
+87,
+null,
+"v",
+"Temarii TINORUA",
+"normal"
+]
+]
+},
+{
+"id": "2844",
+"mandante": "AS TEFANA",
+"visitante": "TAIARAPU FC",
+"gm": 7,
+"gv": 2,
+"data": "2016-02-29",
+"gols": [
+[
+9,
+null,
+"m",
+"Taumihau TIATIA",
+"normal"
+],
+[
+10,
+null,
+"m",
+"Temarii TINORUA",
+"normal"
+],
+[
+10,
+null,
+"m",
+"Temarii TINORUA",
+"normal"
+],
+[
+26,
+null,
+"m",
+"Alvin (j) TEHAU",
+"normal"
+],
+[
+33,
+null,
+"m",
+"Tauatua LUCAS",
+"normal"
+],
+[
+51,
+null,
+"v",
+"Tehotu DOOM",
+"normal"
+],
+[
+64,
+null,
+"m",
+"Stanley ATANI",
+"normal"
+],
+[
+74,
+null,
+"m",
+"Temarii TINORUA",
+"normal"
+],
+[
+78,
+null,
+"v",
+"Raimana TETUANUI",
+"normal"
+]
+]
+},
+{
+"id": "2849",
+"mandante": "AORAI",
+"visitante": "AS CENTRAL",
+"gm": 2,
+"gv": 4,
+"data": "2016-03-05",
+"gols": [
+[
+35,
+null,
+"v",
+"Fred TISSOT",
+"normal"
+],
+[
+42,
+null,
+"m",
+"Andre TEIKIHAKAUPOKO",
+"normal"
+],
+[
+47,
+null,
+"v",
+"Jay WARREN",
+"normal"
+],
+[
+49,
+null,
+"m",
+"Andre TEIKIHAKAUPOKO",
+"normal"
+],
+[
+52,
+null,
+"v",
+"Jay WARREN",
+"normal"
+],
+[
+69,
+null,
+"v",
+"Michel Maraehau MAIHI",
+"normal"
+]
+]
+},
+{
+"id": "2850",
+"mandante": "AS PIRAE",
+"visitante": "TAIARAPU FC",
+"gm": 7,
+"gv": 2,
+"data": "2016-03-05",
+"gols": [
+[
+1,
+null,
+"m",
+"Roonui TINIRAUARII",
+"normal"
+],
+[
+19,
+null,
+"m",
+"Roonui TINIRAUARII",
+"normal"
+],
+[
+21,
+null,
+"m",
+"Axel WILLIAMS",
+"normal"
+],
+[
+30,
+null,
+"m",
+"Roonui TINIRAUARII",
+"normal"
+],
+[
+45,
+null,
+"v",
+"Yohann TIHONI",
+"normal"
+],
+[
+54,
+null,
+"v",
+"Wallen TEIRI",
+"normal"
+],
+[
+55,
+null,
+"m",
+"Marc Troumetratre Punua SIEJIDR",
+"normal"
+],
+[
+65,
+null,
+"m",
+"Roonui TINIRAUARII",
+"normal"
+],
+[
+70,
+null,
+"m",
+"Roonui TINIRAUARII",
+"normal"
+]
+]
+}
+]

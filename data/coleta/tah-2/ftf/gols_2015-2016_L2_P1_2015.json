@@ -1,0 +1,4197 @@
+[
+{
+"id": "2314",
+"mandante": "ARUE",
+"visitante": "AS TAMARII PUNARUU",
+"gm": 3,
+"gv": 0,
+"data": "2015-09-17",
+"gols": [
+[
+28,
+null,
+"m",
+"Rupea LAMBERT",
+"normal"
+],
+[
+42,
+null,
+"m",
+"Nathanael ARO",
+"normal"
+],
+[
+78,
+null,
+"m",
+"Gervais CHAN KAT",
+"normal"
+]
+]
+},
+{
+"id": "2315",
+"mandante": "AS PAPENOO",
+"visitante": "AS OM",
+"gm": 0,
+"gv": 4,
+"data": "2015-09-19",
+"gols": [
+[
+10,
+null,
+"v",
+"Ariirata POUIRA",
+"normal"
+],
+[
+40,
+null,
+"v",
+"Romano TETUAROA",
+"normal"
+],
+[
+47,
+null,
+"v",
+"Patrice Rautea MOE",
+"normal"
+],
+[
+63,
+null,
+"v",
+"Vateanui TEHAU",
+"normal"
+]
+]
+},
+{
+"id": "2316",
+"mandante": "AS PUEU",
+"visitante": "JT",
+"gm": 2,
+"gv": 2,
+"data": "2015-09-19",
+"gols": [
+[
+25,
+null,
+"v",
+"Raimana DHALLUIN",
+"normal"
+],
+[
+25,
+null,
+"m",
+"Marcel PAARIOTARE",
+"normal"
+],
+[
+45,
+null,
+"v",
+"Cyril Raimana WONG",
+"normal"
+],
+[
+79,
+null,
+"m",
+"Raimana Emile PUNUATAAHITUA",
+"normal"
+]
+]
+},
+{
+"id": "2317",
+"mandante": "TAIARAPU FC B",
+"visitante": "TEFANA B",
+"gm": 0,
+"gv": 2,
+"data": "2015-10-04",
+"gols": [
+[
+58,
+null,
+"v",
+"Toriki GUYOT",
+"normal"
+],
+[
+86,
+null,
+"v",
+"David CHANG KOEI CHANG",
+"normal"
+]
+]
+},
+{
+"id": "2318",
+"mandante": "AS EXCELSIOR",
+"visitante": "AS PUEU",
+"gm": 2,
+"gv": 2,
+"data": "2015-09-23",
+"gols": [
+[
+31,
+null,
+"v",
+"Taieana TEIHOARII",
+"normal"
+],
+[
+32,
+null,
+"m",
+"Matahi HAUATA",
+"normal"
+],
+[
+78,
+null,
+"v",
+"Clovis FAATUARAI",
+"normal"
+],
+[
+90,
+null,
+"m",
+"Stellio KOKAUANI",
+"normal"
+]
+]
+},
+{
+"id": "2321",
+"mandante": "AS PAPENOO",
+"visitante": "TAIARAPU FC B",
+"gm": 3,
+"gv": 2,
+"data": "2015-09-23",
+"gols": [
+[
+4,
+null,
+"m",
+"Tuapari Damien MOTAHI",
+"normal"
+],
+[
+24,
+null,
+"v",
+"Edson LEMAIRE",
+"normal"
+],
+[
+53,
+null,
+"m",
+"Heinere Arnold IRITI",
+"normal"
+],
+[
+65,
+null,
+"v",
+"Teiki KOHUMOETINI",
+"normal"
+],
+[
+71,
+null,
+"m",
+"Tuapari Damien MOTAHI",
+"normal"
+]
+]
+},
+{
+"id": "2319",
+"mandante": "TEFANA B",
+"visitante": "AS TAMARII PUNARUU",
+"gm": 6,
+"gv": 0,
+"data": "2015-09-23",
+"gols": [
+[
+26,
+null,
+"m",
+"Toriki GUYOT",
+"normal"
+],
+[
+45,
+null,
+"m",
+"Roihau DEGAGE",
+"normal"
+],
+[
+59,
+null,
+"m",
+"David CHANG KOEI CHANG",
+"normal"
+],
+[
+62,
+null,
+"m",
+"Taiau BROTHERS",
+"normal"
+],
+[
+71,
+null,
+"m",
+"Roihau DEGAGE",
+"normal"
+],
+[
+82,
+null,
+"m",
+"David CHANG KOEI CHANG",
+"normal"
+]
+]
+},
+{
+"id": "2320",
+"mandante": "AS OM",
+"visitante": "JT",
+"gm": 1,
+"gv": 1,
+"data": "2015-09-23",
+"gols": [
+[
+38,
+null,
+"v",
+"Teuira BOUGUES",
+"normal"
+],
+[
+63,
+null,
+"m",
+"Taimanarii KAIHA",
+"normal"
+]
+]
+},
+{
+"id": "2322",
+"mandante": "JT",
+"visitante": "AS TAMARII PUNARUU",
+"gm": 3,
+"gv": 0,
+"data": "2015-09-27",
+"gols": [
+[
+16,
+null,
+"m",
+"Cyril Raimana WONG",
+"normal"
+],
+[
+40,
+null,
+"m",
+"Manutea MAI",
+"normal"
+],
+[
+82,
+null,
+"m",
+"Kehea TEAMO",
+"normal"
+]
+]
+},
+{
+"id": "2324",
+"mandante": "AS PAPENOO",
+"visitante": "ARUE",
+"gm": 0,
+"gv": 3,
+"data": "2015-09-27",
+"gols": [
+[
+10,
+null,
+"v",
+"Hennel TEHAAMOANA",
+"normal"
+],
+[
+21,
+null,
+"v",
+"Gervais CHAN KAT",
+"normal"
+],
+[
+43,
+null,
+"v",
+"Jean-yves (j) PARAUE",
+"normal"
+]
+]
+},
+{
+"id": "2325",
+"mandante": "TAIARAPU FC B",
+"visitante": "AS EXCELSIOR",
+"gm": 4,
+"gv": 2,
+"data": "2015-09-27",
+"gols": [
+[
+8,
+null,
+"v",
+"Vetea Arii RAIOHA",
+"normal"
+],
+[
+35,
+null,
+"v",
+"Glen Maui GARBUTT",
+"normal"
+],
+[
+47,
+null,
+"m",
+"Jean-michel TEAI",
+"normal"
+],
+[
+70,
+null,
+"m",
+"Ezekiel TCHONG TAI",
+"normal"
+],
+[
+76,
+null,
+"m",
+"Edson LEMAIRE",
+"normal"
+],
+[
+90,
+null,
+"m",
+"Ezekiel TCHONG TAI",
+"normal"
+]
+]
+},
+{
+"id": "2326",
+"mandante": "AS EXCELSIOR",
+"visitante": "AS OM",
+"gm": 2,
+"gv": 3,
+"data": "2015-10-09",
+"gols": [
+[
+4,
+null,
+"v",
+"Etienne Jean Toromona TETARIA",
+"normal"
+],
+[
+33,
+null,
+"m",
+"Laurens DHOU",
+"normal"
+],
+[
+53,
+null,
+"v",
+"Ricky TETUAROA",
+"normal"
+],
+[
+65,
+null,
+"v",
+"Hiti TEHEI",
+"contra"
+],
+[
+74,
+null,
+"m",
+"Nohoarii LAUX",
+"normal"
+]
+]
+},
+{
+"id": "2328",
+"mandante": "ARUE",
+"visitante": "JT",
+"gm": 1,
+"gv": 1,
+"data": "2015-10-09",
+"gols": [
+[
+30,
+null,
+"m",
+"Kautearii MANUTAHI",
+"normal"
+],
+[
+36,
+null,
+"v",
+"Robert CHONVANT",
+"normal"
+]
+]
+},
+{
+"id": "2327",
+"mandante": "TEFANA B",
+"visitante": "AS PUEU",
+"gm": 1,
+"gv": 1,
+"data": "2015-10-09",
+"gols": [
+[
+85,
+null,
+"v",
+"Steeve HOROI",
+"normal"
+],
+[
+90,
+null,
+"m",
+"David CHANG KOEI CHANG",
+"normal"
+]
+]
+},
+{
+"id": "2329",
+"mandante": "TAIARAPU FC B",
+"visitante": "AS TAMARII PUNARUU",
+"gm": 2,
+"gv": 6,
+"data": "2015-10-11",
+"gols": [
+[
+1,
+null,
+"v",
+"Richard GUELEME",
+"normal"
+],
+[
+4,
+null,
+"v",
+"Richard GUELEME",
+"normal"
+],
+[
+14,
+null,
+"v",
+"Leonard TUPEA",
+"normal"
+],
+[
+33,
+null,
+"v",
+"Mairenui TEATA",
+"normal"
+],
+[
+43,
+null,
+"v",
+"Mairenui TEATA",
+"normal"
+],
+[
+59,
+null,
+"m",
+"Tavita David POUIRA",
+"normal"
+],
+[
+68,
+null,
+"v",
+"Richard GUELEME",
+"normal"
+],
+[
+85,
+null,
+"m",
+"Teiki KOHUMOETINI",
+"normal"
+]
+]
+},
+{
+"id": "2331",
+"mandante": "AS EXCELSIOR",
+"visitante": "ARUE",
+"gm": 1,
+"gv": 1,
+"data": "2015-10-16",
+"gols": [
+[
+2,
+null,
+"m",
+"Damon CHUONG",
+"normal"
+],
+[
+32,
+null,
+"v",
+"Jonathan PETERANO",
+"normal"
+]
+]
+},
+{
+"id": "2332",
+"mandante": "AS PUEU",
+"visitante": "AS PAPENOO",
+"gm": 8,
+"gv": 1,
+"data": "2015-10-17",
+"gols": [
+[
+6,
+null,
+"m",
+"Steeve HOROI",
+"normal"
+],
+[
+12,
+null,
+"m",
+"Steeve HOROI",
+"normal"
+],
+[
+15,
+null,
+"m",
+"Steeve HOROI",
+"normal"
+],
+[
+31,
+null,
+"m",
+"Mauna TEIKITUHAAHAA",
+"normal"
+],
+[
+40,
+null,
+"m",
+"Taieana TEIHOARII",
+"normal"
+],
+[
+41,
+null,
+"m",
+"Steeve HOROI",
+"normal"
+],
+[
+53,
+null,
+"m",
+"Marcel PAARIOTARE",
+"normal"
+],
+[
+55,
+null,
+"v",
+"Tuapari Damien MOTAHI",
+"normal"
+],
+[
+64,
+null,
+"m",
+"Mauna TEIKITUHAAHAA",
+"normal"
+]
+]
+},
+{
+"id": "2333",
+"mandante": "JT",
+"visitante": "TEFANA B",
+"gm": 1,
+"gv": 1,
+"data": "2015-10-17",
+"gols": [
+[
+46,
+null,
+"m",
+"Robert CHONVANT",
+"normal"
+],
+[
+83,
+null,
+"v",
+"Raimana TEHEIURA",
+"normal"
+]
+]
+},
+{
+"id": "2330",
+"mandante": "AS TAMARII PUNARUU",
+"visitante": "AS OM",
+"gm": 0,
+"gv": 2,
+"data": "2015-10-18",
+"gols": [
+[
+34,
+null,
+"v",
+"Ricky TETUAROA",
+"normal"
+],
+[
+45,
+null,
+"v",
+"Ricky TETUAROA",
+"normal"
+]
+]
+},
+{
+"id": "2334",
+"mandante": "ARUE",
+"visitante": "AS OM",
+"gm": 2,
+"gv": 3,
+"data": "2015-10-23",
+"gols": [
+[
+22,
+null,
+"v",
+"Tanaiarii Daniel SEINO",
+"normal"
+],
+[
+55,
+null,
+"v",
+"Ricky TETUAROA",
+"normal"
+],
+[
+57,
+null,
+"m",
+"Gervais CHAN KAT",
+"normal"
+],
+[
+67,
+null,
+"v",
+"Ricky TETUAROA",
+"normal"
+],
+[
+81,
+null,
+"m",
+"Kautearii MANUTAHI",
+"normal"
+]
+]
+},
+{
+"id": "2335",
+"mandante": "TEFANA B",
+"visitante": "AS EXCELSIOR",
+"gm": 6,
+"gv": 1,
+"data": "2015-10-23",
+"gols": [
+[
+9,
+null,
+"m",
+"Teddy Munanui MIHURAA",
+"normal"
+],
+[
+12,
+null,
+"m",
+"David CHANG KOEI CHANG",
+"normal"
+],
+[
+24,
+null,
+"m",
+"David CHANG KOEI CHANG",
+"normal"
+],
+[
+50,
+null,
+"m",
+"Heimana PITO",
+"normal"
+],
+[
+60,
+null,
+"v",
+"Nohoarii LAUX",
+"normal"
+],
+[
+72,
+null,
+"m",
+"Heimana PITO",
+"normal"
+],
+[
+76,
+null,
+"m",
+"Nuihau MIHURAA",
+"normal"
+]
+]
+},
+{
+"id": "2336",
+"mandante": "AS PAPENOO",
+"visitante": "JT",
+"gm": 0,
+"gv": 3,
+"data": "2015-10-24",
+"gols": [
+[
+52,
+null,
+"v",
+"Turere TEAMO",
+"normal"
+],
+[
+61,
+null,
+"v",
+"Turere TEAMO",
+"normal"
+],
+[
+63,
+null,
+"v",
+"Hugo BOUBEE",
+"normal"
+]
+]
+},
+{
+"id": "2337",
+"mandante": "TAIARAPU FC B",
+"visitante": "AS PUEU",
+"gm": 0,
+"gv": 5,
+"data": "2015-10-25",
+"gols": [
+[
+44,
+null,
+"v",
+"Taieana TEIHOARII",
+"normal"
+],
+[
+53,
+null,
+"v",
+"Taieana TEIHOARII",
+"normal"
+],
+[
+63,
+null,
+"v",
+"Rotui Ferdinand PATER",
+"normal"
+],
+[
+80,
+null,
+"v",
+"Miriarii Alfred TAMU",
+"normal"
+],
+[
+90,
+null,
+"v",
+"Tamahere LUCAS",
+"normal"
+]
+]
+},
+{
+"id": "2338",
+"mandante": "ARUE",
+"visitante": "TEFANA B",
+"gm": 1,
+"gv": 2,
+"data": "2015-10-30",
+"gols": [
+[
+32,
+null,
+"v",
+"Sylvain GRAGLIA",
+"normal"
+],
+[
+56,
+null,
+"m",
+"Gervais CHAN KAT",
+"normal"
+],
+[
+83,
+null,
+"v",
+"Sylvain GRAGLIA",
+"normal"
+]
+]
+},
+{
+"id": "2339",
+"mandante": "AS EXCELSIOR",
+"visitante": "AS PAPENOO",
+"gm": 2,
+"gv": 2,
+"data": "2015-10-30",
+"gols": [
+[
+8,
+null,
+"v",
+"Nohoarii REREAO",
+"normal"
+],
+[
+15,
+null,
+"m",
+"Laurens DHOU",
+"normal"
+],
+[
+18,
+null,
+"v",
+"Maruarii ROUSTAN",
+"contra"
+],
+[
+92,
+null,
+"m",
+"Bradley IOTUA",
+"normal"
+]
+]
+},
+{
+"id": "2340",
+"mandante": "AS PUEU",
+"visitante": "AS TAMARII PUNARUU",
+"gm": 13,
+"gv": 1,
+"data": "2015-10-31",
+"gols": [
+[
+6,
+null,
+"m",
+"Taieana TEIHOARII",
+"normal"
+],
+[
+10,
+null,
+"m",
+"Taieana TEIHOARII",
+"normal"
+],
+[
+14,
+null,
+"m",
+"Steeve HOROI",
+"normal"
+],
+[
+20,
+null,
+"m",
+"Taieana TEIHOARII",
+"normal"
+],
+[
+28,
+null,
+"m",
+"Steeve HOROI",
+"normal"
+],
+[
+35,
+null,
+"m",
+"Steeve HOROI",
+"normal"
+],
+[
+37,
+null,
+"m",
+"Taieana TEIHOARII",
+"normal"
+],
+[
+51,
+null,
+"m",
+"Vaiarii PATER",
+"normal"
+],
+[
+61,
+null,
+"v",
+"Jonathan PALOMEROS",
+"normal"
+],
+[
+61,
+null,
+"m",
+"Mauna TEIKITUHAAHAA",
+"normal"
+],
+[
+72,
+null,
+"m",
+"Raimana Emile PUNUATAAHITUA",
+"normal"
+],
+[
+80,
+null,
+"m",
+"Tamahere LUCAS",
+"normal"
+],
+[
+85,
+null,
+"m",
+"Taputea LANDRU",
+"normal"
+],
+[
+90,
+null,
+"m",
+"Miriarii Alfred TAMU",
+"normal"
+]
+]
+},
+{
+"id": "2341",
+"mandante": "JT",
+"visitante": "TAIARAPU FC B",
+"gm": 0,
+"gv": 1,
+"data": "2015-10-31",
+"gols": [
+[
+13,
+null,
+"v",
+"Teiki KOHUMOETINI",
+"normal"
+]
+]
+},
+{
+"id": "2343",
+"mandante": "AS PUEU",
+"visitante": "ARUE",
+"gm": 2,
+"gv": 4,
+"data": "2015-11-07",
+"gols": [
+[
+29,
+null,
+"v",
+"Rony Vaihiatua CHANG YUK SHAN",
+"normal"
+],
+[
+35,
+null,
+"m",
+"Steeve HOROI",
+"normal"
+],
+[
+50,
+null,
+"m",
+"Mauna TEIKITUHAAHAA",
+"normal"
+],
+[
+56,
+null,
+"v",
+"Aldair KENON",
+"normal"
+],
+[
+61,
+null,
+"v",
+"Rony Vaihiatua CHANG YUK SHAN",
+"normal"
+],
+[
+91,
+null,
+"v",
+"Hennel TEHAAMOANA",
+"normal"
+]
+]
+},
+{
+"id": "2344",
+"mandante": "JT",
+"visitante": "AS EXCELSIOR",
+"gm": 2,
+"gv": 1,
+"data": "2015-11-07",
+"gols": [
+[
+9,
+null,
+"m",
+"Turere TEAMO",
+"normal"
+],
+[
+75,
+null,
+"v",
+"Damon CHUONG",
+"normal"
+],
+[
+76,
+null,
+"m",
+"Moise Tamuera RAGONNEAU",
+"normal"
+]
+]
+},
+{
+"id": "2342",
+"mandante": "AS TAMARII PUNARUU",
+"visitante": "AS PAPENOO",
+"gm": 2,
+"gv": 3,
+"data": "2015-11-08",
+"gols": [
+[
+16,
+null,
+"m",
+"Richard GUELEME",
+"normal"
+],
+[
+36,
+null,
+"v",
+"Heinere Arnold IRITI",
+"normal"
+],
+[
+48,
+null,
+"v",
+"Nohoarii REREAO",
+"normal"
+],
+[
+49,
+null,
+"m",
+"Ouane CIVIL",
+"normal"
+],
+[
+85,
+null,
+"v",
+"Vairua RATIA",
+"normal"
+]
+]
+},
+{
+"id": "2345",
+"mandante": "AS OM",
+"visitante": "TAIARAPU FC B",
+"gm": 3,
+"gv": 1,
+"data": "2015-11-08",
+"gols": null
+},
+{
+"id": "2643",
+"mandante": "AS TAMARII PUNARUU",
+"visitante": "AS EXCELSIOR",
+"gm": 3,
+"gv": 1,
+"data": "2015-11-15",
+"gols": [
+[
+44,
+null,
+"m",
+"Youpo NG KWAI SUSI",
+"normal"
+],
+[
+46,
+null,
+"v",
+"Stellio KOKAUANI",
+"normal"
+],
+[
+70,
+null,
+"m",
+"Mairenui TEATA",
+"normal"
+],
+[
+89,
+null,
+"m",
+"Ryan SCALLAMERA",
+"normal"
+]
+]
+},
+{
+"id": "2644",
+"mandante": "AS PAPENOO",
+"visitante": "TEFANA B",
+"gm": 0,
+"gv": 3,
+"data": "2015-11-15",
+"gols": [
+[
+12,
+null,
+"v",
+"Nuihau MIHURAA",
+"normal"
+],
+[
+51,
+null,
+"v",
+"Nuihau MIHURAA",
+"normal"
+],
+[
+88,
+null,
+"v",
+"David CHANG KOEI CHANG",
+"normal"
+]
+]
+},
+{
+"id": "2645",
+"mandante": "AS PUEU",
+"visitante": "AS OM",
+"gm": 1,
+"gv": 1,
+"data": "2015-11-15",
+"gols": [
+[
+28,
+null,
+"m",
+"Wilfred WASNA",
+"normal"
+],
+[
+59,
+null,
+"v",
+"Patrice Rautea MOE",
+"normal"
+]
+]
+},
+{
+"id": "2646",
+"mandante": "TAIARAPU FC B",
+"visitante": "ARUE",
+"gm": 2,
+"gv": 1,
+"data": "2015-11-15",
+"gols": [
+[
+25,
+null,
+"m",
+"Mickael TETUANUI",
+"normal"
+],
+[
+44,
+null,
+"v",
+"Rony Vaihiatua CHANG YUK SHAN",
+"normal"
+],
+[
+92,
+null,
+"m",
+"Ezekiel TCHONG TAI",
+"normal"
+]
+]
+},
+{
+"id": "2648",
+"mandante": "ARUE",
+"visitante": "AS TAMARII PUNARUU",
+"gm": 3,
+"gv": 1,
+"data": "2015-11-20",
+"gols": [
+[
+43,
+null,
+"m",
+"Kautearii MANUTAHI",
+"normal"
+],
+[
+77,
+null,
+"m",
+"Garett Erwin BESSEYRE",
+"normal"
+],
+[
+81,
+null,
+"m",
+"Gervais CHAN KAT",
+"normal"
+],
+[
+86,
+null,
+"v",
+"Raitini TEMATAHOTOA",
+"normal"
+]
+]
+},
+{
+"id": "2649",
+"mandante": "TEFANA B",
+"visitante": "TAIARAPU FC B",
+"gm": 4,
+"gv": 4,
+"data": "2015-11-20",
+"gols": [
+[
+9,
+null,
+"v",
+"Mickael TETUANUI",
+"normal"
+],
+[
+16,
+null,
+"m",
+"Sylvain GRAGLIA",
+"normal"
+],
+[
+21,
+null,
+"v",
+"Tehotu DOOM",
+"normal"
+],
+[
+46,
+null,
+"m",
+"Mickael TETUANUI",
+"contra"
+],
+[
+76,
+null,
+"m",
+"Sylvain GRAGLIA",
+"normal"
+],
+[
+89,
+null,
+"m",
+"Sylvain GRAGLIA",
+"normal"
+],
+[
+89,
+null,
+"v",
+"Tehotu DOOM",
+"normal"
+],
+[
+93,
+null,
+"v",
+"Steven MIRIA",
+"normal"
+]
+]
+},
+{
+"id": "2650",
+"mandante": "JT",
+"visitante": "AS PUEU",
+"gm": 2,
+"gv": 2,
+"data": "2015-11-21",
+"gols": [
+[
+10,
+null,
+"m",
+"Kehea TEAMO",
+"normal"
+],
+[
+59,
+null,
+"v",
+"Jason Punuatua PAPAURA",
+"normal"
+],
+[
+66,
+null,
+"v",
+"Taieana TEIHOARII",
+"normal"
+],
+[
+76,
+null,
+"m",
+"Cyril Raimana WONG",
+"normal"
+]
+]
+},
+{
+"id": "2651",
+"mandante": "AS OM",
+"visitante": "AS PAPENOO",
+"gm": 2,
+"gv": 3,
+"data": "2015-11-22",
+"gols": [
+[
+60,
+null,
+"m",
+"Ricky TETUAROA",
+"normal"
+],
+[
+70,
+null,
+"v",
+"Arnold Raimoana MOARII",
+"normal"
+],
+[
+75,
+null,
+"m",
+"Ricky TETUAROA",
+"normal"
+],
+[
+77,
+null,
+"v",
+"JoËl TEPA",
+"normal"
+],
+[
+85,
+null,
+"v",
+"Nui MARII",
+"normal"
+]
+]
+},
+{
+"id": "2658",
+"mandante": "AS TAMARII PUNARUU",
+"visitante": "TEFANA B",
+"gm": 0,
+"gv": 4,
+"data": "2015-11-26",
+"gols": [
+[
+6,
+null,
+"v",
+"Nuihau MIHURAA",
+"normal"
+],
+[
+15,
+null,
+"v",
+"Nuihau MIHURAA",
+"normal"
+],
+[
+51,
+null,
+"v",
+"Yoann LE FOLL",
+"normal"
+],
+[
+64,
+null,
+"v",
+"David CHANG KOEI CHANG",
+"normal"
+]
+]
+},
+{
+"id": "2659",
+"mandante": "AS PUEU",
+"visitante": "AS EXCELSIOR",
+"gm": 6,
+"gv": 1,
+"data": "2015-11-28",
+"gols": [
+[
+11,
+null,
+"m",
+"Steeve HOROI",
+"normal"
+],
+[
+23,
+null,
+"m",
+"Rotui Ferdinand PATER",
+"normal"
+],
+[
+30,
+null,
+"m",
+"Taputea LANDRU",
+"normal"
+],
+[
+40,
+null,
+"m",
+"Hiti TEHEI",
+"contra"
+],
+[
+45,
+null,
+"v",
+"Steeve HAUARIKI",
+"normal"
+],
+[
+56,
+null,
+"m",
+"Taputea LANDRU",
+"normal"
+],
+[
+78,
+null,
+"m",
+"Taieana TEIHOARII",
+"normal"
+]
+]
+},
+{
+"id": "2660",
+"mandante": "JT",
+"visitante": "AS OM",
+"gm": 1,
+"gv": 3,
+"data": "2015-11-28",
+"gols": null
+},
+{
+"id": "2661",
+"mandante": "TAIARAPU FC B",
+"visitante": "AS PAPENOO",
+"gm": 0,
+"gv": 1,
+"data": "2015-11-29",
+"gols": [
+[
+52,
+null,
+"v",
+"Heinere Arnold IRITI",
+"normal"
+]
+]
+},
+{
+"id": "2676",
+"mandante": "AS TAMARII PUNARUU",
+"visitante": "JT",
+"gm": 2,
+"gv": 3,
+"data": "2015-12-03",
+"gols": [
+[
+12,
+null,
+"v",
+"Raimana DHALLUIN",
+"normal"
+],
+[
+55,
+null,
+"v",
+"Turere TEAMO",
+"normal"
+],
+[
+58,
+null,
+"m",
+"Herearii TEHURITAUA",
+"normal"
+],
+[
+66,
+null,
+"v",
+"Mahai KAUTAI",
+"normal"
+],
+[
+75,
+null,
+"m",
+"Richard GUELEME",
+"normal"
+]
+]
+},
+{
+"id": "2678",
+"mandante": "ARUE",
+"visitante": "AS PAPENOO",
+"gm": 3,
+"gv": 1,
+"data": "2015-12-04",
+"gols": [
+[
+48,
+null,
+"m",
+"Jonathan MOU",
+"normal"
+],
+[
+48,
+null,
+"m",
+"Jean-yves (j) PARAUE",
+"normal"
+],
+[
+67,
+null,
+"m",
+"Gervais CHAN KAT",
+"normal"
+],
+[
+90,
+null,
+"v",
+"Arnold Raimoana MOARII",
+"normal"
+]
+]
+},
+{
+"id": "2679",
+"mandante": "AS EXCELSIOR",
+"visitante": "TAIARAPU FC B",
+"gm": 5,
+"gv": 0,
+"data": "2015-12-04",
+"gols": [
+[
+47,
+null,
+"m",
+"Laurens DHOU",
+"normal"
+],
+[
+49,
+null,
+"m",
+"Laurens DHOU",
+"normal"
+],
+[
+72,
+null,
+"m",
+"Heiarii MOUA",
+"normal"
+],
+[
+75,
+null,
+"m",
+"Matahi HAUATA",
+"normal"
+],
+[
+90,
+null,
+"m",
+"Heiarii MOUA",
+"normal"
+]
+]
+},
+{
+"id": "2677",
+"mandante": "TEFANA B",
+"visitante": "AS OM",
+"gm": 6,
+"gv": 2,
+"data": "2015-12-04",
+"gols": [
+[
+8,
+null,
+"m",
+"David CHANG KOEI CHANG",
+"normal"
+],
+[
+14,
+null,
+"m",
+"Teriiteanau LEMAIRE",
+"normal"
+],
+[
+22,
+null,
+"v",
+"Taimanarii KAIHA",
+"normal"
+],
+[
+26,
+null,
+"m",
+"David CHANG KOEI CHANG",
+"normal"
+],
+[
+33,
+null,
+"m",
+"Olivier Yan LEE",
+"normal"
+],
+[
+54,
+null,
+"v",
+"Heinui KWONG",
+"normal"
+],
+[
+76,
+null,
+"m",
+"David CHANG KOEI CHANG",
+"normal"
+],
+[
+82,
+null,
+"m",
+"Heimana PITO",
+"normal"
+]
+]
+},
+{
+"id": "2694",
+"mandante": "AS TAMARII PUNARUU",
+"visitante": "TAIARAPU FC B",
+"gm": 2,
+"gv": 0,
+"data": "2015-12-10",
+"gols": [
+[
+34,
+null,
+"m",
+"Ouane CIVIL",
+"normal"
+],
+[
+90,
+null,
+"m",
+"Manutahi TEINA",
+"normal"
+]
+]
+},
+{
+"id": "2696",
+"mandante": "JT",
+"visitante": "ARUE",
+"gm": 1,
+"gv": 0,
+"data": "2015-12-12",
+"gols": [
+[
+12,
+null,
+"m",
+"Turere TEAMO",
+"normal"
+]
+]
+},
+{
+"id": "2697",
+"mandante": "AS OM",
+"visitante": "AS EXCELSIOR",
+"gm": 5,
+"gv": 0,
+"data": "2015-12-13",
+"gols": [
+[
+38,
+null,
+"m",
+"Romano TETUAROA",
+"normal"
+],
+[
+45,
+null,
+"m",
+"Romano TETUAROA",
+"normal"
+],
+[
+51,
+null,
+"m",
+"Romano TETUAROA",
+"normal"
+],
+[
+70,
+null,
+"m",
+"Ricky TETUAROA",
+"normal"
+],
+[
+76,
+null,
+"m",
+"Andrew HURI",
+"contra"
+]
+]
+},
+{
+"id": "2695",
+"mandante": "TEFANA B",
+"visitante": "AS PUEU",
+"gm": 5,
+"gv": 1,
+"data": "2015-12-16",
+"gols": [
+[
+3,
+null,
+"m",
+"Raimana TEHEIURA",
+"normal"
+],
+[
+25,
+null,
+"m",
+"Yoann LE FOLL",
+"normal"
+],
+[
+31,
+null,
+"m",
+"Stanley ATANI",
+"normal"
+],
+[
+43,
+null,
+"m",
+"David CHANG KOEI CHANG",
+"normal"
+],
+[
+74,
+null,
+"v",
+"Mauna TEIKITUHAAHAA",
+"normal"
+],
+[
+85,
+null,
+"m",
+"Roihau DEGAGE",
+"normal"
+]
+]
+},
+{
+"id": "2720",
+"mandante": "ARUE",
+"visitante": "AS EXCELSIOR",
+"gm": 2,
+"gv": 0,
+"data": "2015-12-18",
+"gols": [
+[
+39,
+null,
+"m",
+"Kurt TARUOURA",
+"normal"
+],
+[
+70,
+null,
+"m",
+"Jonathan MOU",
+"normal"
+]
+]
+},
+{
+"id": "2719",
+"mandante": "TEFANA B",
+"visitante": "JT",
+"gm": 1,
+"gv": 1,
+"data": "2015-12-18",
+"gols": [
+[
+33,
+null,
+"m",
+"David CHANG KOEI CHANG",
+"normal"
+],
+[
+49,
+null,
+"v",
+"Moise Tamuera RAGONNEAU",
+"normal"
+]
+]
+},
+{
+"id": "2721",
+"mandante": "AS PAPENOO",
+"visitante": "AS PUEU",
+"gm": 2,
+"gv": 2,
+"data": "2015-12-19",
+"gols": [
+[
+43,
+null,
+"m",
+"Alberic TEURUA",
+"normal"
+],
+[
+55,
+null,
+"m",
+"Heinere Arnold IRITI",
+"normal"
+],
+[
+62,
+null,
+"v",
+"Steeve HOROI",
+"normal"
+],
+[
+94,
+null,
+"v",
+"Mauna TEIKITUHAAHAA",
+"normal"
+]
+]
+},
+{
+"id": "2722",
+"mandante": "AS OM",
+"visitante": "AS TAMARII PUNARUU",
+"gm": 6,
+"gv": 1,
+"data": "2015-12-20",
+"gols": [
+[
+18,
+null,
+"m",
+"Bruno TEIKIOTIU",
+"normal"
+],
+[
+26,
+null,
+"m",
+"Ricky TETUAROA",
+"normal"
+],
+[
+29,
+null,
+"m",
+"Romano TETUAROA",
+"normal"
+],
+[
+41,
+null,
+"v",
+"Mairenui TEATA",
+"normal"
+],
+[
+50,
+null,
+"m",
+"Ricky TETUAROA",
+"normal"
+],
+[
+59,
+null,
+"m",
+"Ricky TETUAROA",
+"normal"
+],
+[
+60,
+null,
+"m",
+"Ricky TETUAROA",
+"normal"
+]
+]
+},
+{
+"id": "2753",
+"mandante": "AS EXCELSIOR",
+"visitante": "TEFANA B",
+"gm": 0,
+"gv": 1,
+"data": "2016-01-08",
+"gols": [
+[
+9,
+null,
+"v",
+"Varoarii TEHEIURA",
+"normal"
+]
+]
+},
+{
+"id": "2755",
+"mandante": "JT",
+"visitante": "AS PAPENOO",
+"gm": 4,
+"gv": 0,
+"data": "2016-01-09",
+"gols": [
+[
+11,
+null,
+"m",
+"Raimana DHALLUIN",
+"normal"
+],
+[
+18,
+null,
+"m",
+"Turere TEAMO",
+"normal"
+],
+[
+26,
+null,
+"m",
+"Kehea TEAMO",
+"normal"
+],
+[
+47,
+null,
+"m",
+"Tamatoa LENOIR",
+"normal"
+]
+]
+},
+{
+"id": "2756",
+"mandante": "AS PUEU",
+"visitante": "TAIARAPU FC B",
+"gm": 7,
+"gv": 0,
+"data": "2016-01-09",
+"gols": null
+},
+{
+"id": "2758",
+"mandante": "AS OM",
+"visitante": "ARUE",
+"gm": 2,
+"gv": 1,
+"data": "2016-01-10",
+"gols": [
+[
+65,
+null,
+"m",
+"Taimanarii KAIHA",
+"normal"
+],
+[
+84,
+null,
+"m",
+"Tanaiarii Daniel SEINO",
+"normal"
+],
+[
+91,
+null,
+"v",
+"Jonathan MOU",
+"normal"
+]
+]
+},
+{
+"id": "2760",
+"mandante": "AS TAMARII PUNARUU",
+"visitante": "AS PUEU",
+"gm": 0,
+"gv": 3,
+"data": "2016-01-14",
+"gols": [
+[
+7,
+null,
+"v",
+"Steeve HOROI",
+"normal"
+],
+[
+74,
+null,
+"v",
+"Oscar Manuia PATER",
+"normal"
+],
+[
+83,
+null,
+"v",
+"Steeve HOROI",
+"normal"
+]
+]
+},
+{
+"id": "2761",
+"mandante": "TEFANA B",
+"visitante": "ARUE",
+"gm": 3,
+"gv": 4,
+"data": "2016-01-15",
+"gols": [
+[
+29,
+null,
+"v",
+"Gervais CHAN KAT",
+"normal"
+],
+[
+33,
+null,
+"m",
+"David CHANG KOEI CHANG",
+"normal"
+],
+[
+35,
+null,
+"m",
+"Sylvain GRAGLIA",
+"normal"
+],
+[
+52,
+null,
+"v",
+"Jonathan MOU",
+"normal"
+],
+[
+58,
+null,
+"v",
+"Gervais CHAN KAT",
+"normal"
+],
+[
+69,
+null,
+"v",
+"Gervais CHAN KAT",
+"normal"
+],
+[
+82,
+null,
+"m",
+"Olivier Yan LEE",
+"normal"
+]
+]
+},
+{
+"id": "2763",
+"mandante": "AS PAPENOO",
+"visitante": "AS EXCELSIOR",
+"gm": 1,
+"gv": 0,
+"data": "2016-01-16",
+"gols": [
+[
+73,
+null,
+"m",
+"Arnold Raimoana MOARII",
+"normal"
+]
+]
+},
+{
+"id": "2765",
+"mandante": "AS EXCELSIOR",
+"visitante": "JT",
+"gm": 1,
+"gv": 1,
+"data": "2016-01-22",
+"gols": [
+[
+24,
+null,
+"v",
+"Hemana Auguste AMARU",
+"normal"
+],
+[
+77,
+null,
+"m",
+"Vetea Arii RAIOHA",
+"normal"
+]
+]
+},
+{
+"id": "2767",
+"mandante": "ARUE",
+"visitante": "AS PUEU",
+"gm": 3,
+"gv": 1,
+"data": "2016-01-22",
+"gols": [
+[
+29,
+null,
+"v",
+"Steeve HOROI",
+"normal"
+],
+[
+49,
+null,
+"m",
+"Gervais CHAN KAT",
+"normal"
+],
+[
+65,
+null,
+"m",
+"Gervais CHAN KAT",
+"normal"
+],
+[
+90,
+null,
+"m",
+"Kevin MARE",
+"normal"
+]
+]
+},
+{
+"id": "2769",
+"mandante": "AS PAPENOO",
+"visitante": "AS TAMARII PUNARUU",
+"gm": 9,
+"gv": 2,
+"data": "2016-01-23",
+"gols": [
+[
+3,
+null,
+"v",
+"Mairenui TEATA",
+"normal"
+],
+[
+15,
+null,
+"m",
+"Harold CHAN",
+"normal"
+],
+[
+16,
+null,
+"v",
+"Mairenui TEATA",
+"normal"
+],
+[
+19,
+null,
+"m",
+"Alberic TEURUA",
+"normal"
+],
+[
+32,
+null,
+"m",
+"Alberic TEURUA",
+"normal"
+],
+[
+42,
+null,
+"m",
+"Heinere Arnold IRITI",
+"normal"
+],
+[
+52,
+null,
+"m",
+"Arnold Raimoana MOARII",
+"normal"
+],
+[
+59,
+null,
+"m",
+"Alberic TEURUA",
+"normal"
+],
+[
+67,
+null,
+"m",
+"JoËl TEPA",
+"normal"
+],
+[
+70,
+null,
+"m",
+"Tuapari Damien MOTAHI",
+"normal"
+],
+[
+87,
+null,
+"m",
+"Tuapari Damien MOTAHI",
+"normal"
+]
+]
+},
+{
+"id": "2770",
+"mandante": "TAIARAPU FC B",
+"visitante": "AS OM",
+"gm": 1,
+"gv": 3,
+"data": "2016-01-24",
+"gols": [
+[
+20,
+null,
+"m",
+"Ezekiel TCHONG TAI",
+"normal"
+],
+[
+35,
+null,
+"v",
+"Romano TETUAROA",
+"normal"
+],
+[
+40,
+null,
+"v",
+"Heinui KWONG",
+"normal"
+],
+[
+89,
+null,
+"v",
+"Stephane TETAUIRA",
+"normal"
+]
+]
+},
+{
+"id": "2311",
+"mandante": "AS EXCELSIOR",
+"visitante": "AS TAMARII PUNARUU",
+"gm": 3,
+"gv": 2,
+"data": "2015-09-11",
+"gols": [
+[
+51,
+null,
+"v",
+"Tutehau TAUMIHAU",
+"normal"
+],
+[
+55,
+null,
+"m",
+"Vetea AHARAU",
+"normal"
+],
+[
+58,
+null,
+"m",
+"Vetea AHARAU",
+"normal"
+],
+[
+80,
+null,
+"v",
+"Patrice TEREROA",
+"normal"
+],
+[
+83,
+null,
+"m",
+"Glen Maui GARBUTT",
+"normal"
+]
+]
+},
+{
+"id": "2312",
+"mandante": "ARUE",
+"visitante": "TAIARAPU FC B",
+"gm": 2,
+"gv": 0,
+"data": "2015-09-11",
+"gols": [
+[
+14,
+null,
+"m",
+"Kevin MARE",
+"normal"
+],
+[
+59,
+null,
+"m",
+"Nathanael ARO",
+"normal"
+]
+]
+},
+{
+"id": "2310",
+"mandante": "TEFANA B",
+"visitante": "AS PAPENOO",
+"gm": 4,
+"gv": 0,
+"data": "2015-09-11",
+"gols": [
+[
+21,
+null,
+"m",
+"Teddy Munanui MIHURAA",
+"normal"
+],
+[
+27,
+null,
+"m",
+"David CHANG KOEI CHANG",
+"normal"
+],
+[
+43,
+null,
+"m",
+"Raimana TEHEIURA",
+"normal"
+],
+[
+48,
+null,
+"m",
+"Maheanu HEIATA",
+"normal"
+]
+]
+},
+{
+"id": "2313",
+"mandante": "AS OM",
+"visitante": "AS PUEU",
+"gm": 3,
+"gv": 4,
+"data": "2015-09-12",
+"gols": [
+[
+1,
+null,
+"m",
+"Romano TETUAROA",
+"normal"
+],
+[
+13,
+null,
+"v",
+"Raimana Emile PUNUATAAHITUA",
+"normal"
+],
+[
+18,
+null,
+"v",
+"Steeve HOROI",
+"normal"
+],
+[
+39,
+null,
+"v",
+"Steeve HOROI",
+"normal"
+],
+[
+59,
+null,
+"v",
+"Mauna TEIKITUHAAHAA",
+"normal"
+],
+[
+70,
+null,
+"m",
+"Ricky TETUAROA",
+"normal"
+],
+[
+84,
+null,
+"m",
+"Romano TETUAROA",
+"normal"
+]
+]
+},
+{
+"id": "2825",
+"mandante": "AS OM",
+"visitante": "AS PUEU",
+"gm": 0,
+"gv": 0,
+"data": "2016-01-27",
+"gols": []
+},
+{
+"id": "2822",
+"mandante": "TEFANA B",
+"visitante": "AS PAPENOO",
+"gm": 3,
+"gv": 1,
+"data": "2016-01-27",
+"gols": [
+[
+15,
+null,
+"v",
+"Raimana TEHEIURA",
+"contra"
+],
+[
+39,
+null,
+"m",
+"Nuihau MIHURAA",
+"normal"
+],
+[
+65,
+null,
+"m",
+"Teriiteanau LEMAIRE",
+"normal"
+],
+[
+80,
+null,
+"m",
+"Teddy Munanui MIHURAA",
+"normal"
+]
+]
+},
+{
+"id": "2823",
+"mandante": "AS TAMARII PUNARUU",
+"visitante": "AS EXCELSIOR",
+"gm": 2,
+"gv": 1,
+"data": "2016-01-27",
+"gols": [
+[
+50,
+null,
+"v",
+"Kevin TOUAITAHUATA",
+"normal"
+],
+[
+53,
+null,
+"m",
+"Rahiti BUISSON",
+"contra"
+],
+[
+60,
+null,
+"m",
+"Richard GUELEME",
+"normal"
+]
+]
+},
+{
+"id": "2824",
+"mandante": "ARUE",
+"visitante": "TAIARAPU FC B",
+"gm": 8,
+"gv": 0,
+"data": "2016-01-27",
+"gols": [
+[
+12,
+null,
+"m",
+"Jonathan MOU",
+"normal"
+],
+[
+28,
+null,
+"m",
+"Garett Erwin BESSEYRE",
+"normal"
+],
+[
+45,
+null,
+"m",
+"Clayton Teriitua PAITIA",
+"normal"
+],
+[
+46,
+null,
+"m",
+"Gervais CHAN KAT",
+"normal"
+],
+[
+66,
+null,
+"m",
+"Clayton Teriitua PAITIA",
+"normal"
+],
+[
+75,
+null,
+"m",
+"Kurt TARUOURA",
+"normal"
+],
+[
+76,
+null,
+"m",
+"Rupea LAMBERT",
+"normal"
+],
+[
+86,
+null,
+"m",
+"Gervais CHAN KAT",
+"normal"
+]
+]
+},
+{
+"id": "2856",
+"mandante": "AS TAMARII PUNARUU",
+"visitante": "ARUE",
+"gm": 1,
+"gv": 7,
+"data": "2016-01-31",
+"gols": [
+[
+22,
+null,
+"v",
+"Gervais CHAN KAT",
+"normal"
+],
+[
+38,
+null,
+"v",
+"Gervais CHAN KAT",
+"normal"
+],
+[
+44,
+null,
+"v",
+"Gervais CHAN KAT",
+"normal"
+],
+[
+63,
+null,
+"v",
+"Teataura HAUATA",
+"normal"
+],
+[
+72,
+null,
+"m",
+"Leonard TUPEA",
+"normal"
+],
+[
+86,
+null,
+"v",
+"Hennel TEHAAMOANA",
+"normal"
+],
+[
+93,
+null,
+"v",
+"Gervais CHAN KAT",
+"normal"
+],
+[
+95,
+null,
+"v",
+"Gervais CHAN KAT",
+"normal"
+]
+]
+},
+{
+"id": "2857",
+"mandante": "AS PAPENOO",
+"visitante": "AS OM",
+"gm": 0,
+"gv": 4,
+"data": "2016-01-31",
+"gols": [
+[
+16,
+null,
+"v",
+"Ricky TETUAROA",
+"normal"
+],
+[
+18,
+null,
+"v",
+"Romano TETUAROA",
+"normal"
+],
+[
+50,
+null,
+"v",
+"Romano TETUAROA",
+"normal"
+],
+[
+90,
+null,
+"v",
+"Romano TETUAROA",
+"normal"
+]
+]
+},
+{
+"id": "2858",
+"mandante": "AS PUEU",
+"visitante": "JT",
+"gm": 1,
+"gv": 2,
+"data": "2016-01-31",
+"gols": [
+[
+15,
+null,
+"v",
+"Raimana DHALLUIN",
+"normal"
+],
+[
+16,
+null,
+"m",
+"Steeve HOROI",
+"normal"
+],
+[
+61,
+null,
+"v",
+"Hemana Auguste AMARU",
+"normal"
+]
+]
+},
+{
+"id": "2861",
+"mandante": "TEFANA B",
+"visitante": "AS TAMARII PUNARUU",
+"gm": 14,
+"gv": 0,
+"data": "2016-02-05",
+"gols": [
+[
+15,
+null,
+"m",
+"Stanley ATANI",
+"normal"
+],
+[
+19,
+null,
+"m",
+"Teheivarii LUDIVION",
+"normal"
+],
+[
+24,
+null,
+"m",
+"David CHANG KOEI CHANG",
+"normal"
+],
+[
+26,
+null,
+"m",
+"David CHANG KOEI CHANG",
+"normal"
+],
+[
+27,
+null,
+"m",
+"Tauatua LUCAS",
+"normal"
+],
+[
+34,
+null,
+"m",
+"Tauatua LUCAS",
+"normal"
+],
+[
+35,
+null,
+"m",
+"Stanley ATANI",
+"normal"
+],
+[
+38,
+null,
+"m",
+"Tauatua LUCAS",
+"normal"
+],
+[
+63,
+null,
+"m",
+"David CHANG KOEI CHANG",
+"normal"
+],
+[
+65,
+null,
+"m",
+"David CHANG KOEI CHANG",
+"normal"
+],
+[
+73,
+null,
+"m",
+"Teheivarii LUDIVION",
+"normal"
+],
+[
+76,
+null,
+"m",
+"Kealii WONG",
+"normal"
+],
+[
+83,
+null,
+"m",
+"Nuihau MIHURAA",
+"normal"
+],
+[
+87,
+null,
+"m",
+"David CHANG KOEI CHANG",
+"normal"
+]
+]
+},
+{
+"id": "2860",
+"mandante": "AS EXCELSIOR",
+"visitante": "AS PUEU",
+"gm": 1,
+"gv": 2,
+"data": "2016-02-05",
+"gols": [
+[
+20,
+null,
+"v",
+"Steeve HOROI",
+"normal"
+],
+[
+42,
+null,
+"v",
+"Taieana TEIHOARII",
+"normal"
+],
+[
+71,
+null,
+"m",
+"Stellio KOKAUANI",
+"normal"
+]
+]
+},
+{
+"id": "2862",
+"mandante": "AS PAPENOO",
+"visitante": "TAIARAPU FC B",
+"gm": 1,
+"gv": 5,
+"data": "2016-02-06",
+"gols": [
+[
+2,
+null,
+"v",
+"Tiniarii Jordan PARKER",
+"normal"
+],
+[
+20,
+null,
+"v",
+"Tehotu DOOM",
+"normal"
+],
+[
+25,
+null,
+"v",
+"Mickael TETUANUI",
+"normal"
+],
+[
+32,
+null,
+"m",
+"Noa Heimana Gerard ARIIOEHAU",
+"normal"
+],
+[
+42,
+null,
+"v",
+"Wallen TEIRI",
+"normal"
+],
+[
+81,
+null,
+"v",
+"Wallen TEIRI",
+"normal"
+]
+]
+},
+{
+"id": "2863",
+"mandante": "AS OM",
+"visitante": "JT",
+"gm": 2,
+"gv": 2,
+"data": "2016-02-07",
+"gols": [
+[
+18,
+null,
+"v",
+"Robert CHONVANT",
+"normal"
+],
+[
+24,
+null,
+"m",
+"Tavae GUYON",
+"normal"
+],
+[
+35,
+null,
+"v",
+"Moise Tamuera RAGONNEAU",
+"normal"
+],
+[
+54,
+null,
+"m",
+"Marino TETARIA",
+"contra"
+]
+]
+},
+{
+"id": "2864",
+"mandante": "JT",
+"visitante": "AS TAMARII PUNARUU",
+"gm": 8,
+"gv": 0,
+"data": "2016-02-13",
+"gols": [
+[
+6,
+null,
+"m",
+"Hugo BOUBEE",
+"normal"
+],
+[
+23,
+null,
+"m",
+"Hemana Auguste AMARU",
+"normal"
+],
+[
+45,
+null,
+"m",
+"Robert CHONVANT",
+"normal"
+],
+[
+59,
+null,
+"m",
+"Robert CHONVANT",
+"normal"
+],
+[
+64,
+null,
+"m",
+"Teuira BOUGUES",
+"normal"
+],
+[
+70,
+null,
+"m",
+"Raiarii ARIIOTIMA",
+"normal"
+],
+[
+72,
+null,
+"m",
+"Hoani Maarerua AMARU",
+"normal"
+],
+[
+87,
+null,
+"m",
+"Turere TEAMO",
+"normal"
+]
+]
+},
+{
+"id": "2865",
+"mandante": "AS PAPENOO",
+"visitante": "ARUE",
+"gm": 0,
+"gv": 2,
+"data": "2016-02-13",
+"gols": [
+[
+44,
+null,
+"v",
+"Rupea LAMBERT",
+"normal"
+],
+[
+55,
+null,
+"v",
+"Gervais CHAN KAT",
+"normal"
+]
+]
+},
+{
+"id": "2866",
+"mandante": "AS OM",
+"visitante": "TEFANA B",
+"gm": 2,
+"gv": 1,
+"data": "2016-02-14",
+"gols": [
+[
+39,
+null,
+"v",
+"Jess HOROI",
+"normal"
+],
+[
+60,
+null,
+"m",
+"Romano TETUAROA",
+"normal"
+],
+[
+72,
+null,
+"m",
+"Ricky TETUAROA",
+"normal"
+]
+]
+},
+{
+"id": "2867",
+"mandante": "TAIARAPU FC B",
+"visitante": "AS EXCELSIOR",
+"gm": 2,
+"gv": 0,
+"data": "2016-02-14",
+"gols": [
+[
+62,
+null,
+"m",
+"Tiniarii Jordan PARKER",
+"normal"
+],
+[
+86,
+null,
+"m",
+"Haumana O'CONNOR",
+"normal"
+]
+]
+},
+{
+"id": "2868",
+"mandante": "AS EXCELSIOR",
+"visitante": "AS OM",
+"gm": 1,
+"gv": 4,
+"data": "2016-02-19",
+"gols": [
+[
+2,
+null,
+"m",
+"Rahiti BUISSON",
+"normal"
+],
+[
+9,
+null,
+"v",
+"Ricky TETUAROA",
+"normal"
+],
+[
+61,
+null,
+"v",
+"Romano TETUAROA",
+"normal"
+],
+[
+65,
+null,
+"v",
+"Ricky TETUAROA",
+"normal"
+],
+[
+72,
+null,
+"v",
+"Ricky TETUAROA",
+"normal"
+]
+]
+},
+{
+"id": "2870",
+"mandante": "ARUE",
+"visitante": "JT",
+"gm": 0,
+"gv": 0,
+"data": "2016-03-09",
+"gols": []
+},
+{
+"id": "2871",
+"mandante": "TAIARAPU FC B",
+"visitante": "AS TAMARII PUNARUU",
+"gm": 3,
+"gv": 2,
+"data": "2016-03-09",
+"gols": [
+[
+1,
+null,
+"v",
+"Teaveura CADOUSTEAU",
+"normal"
+],
+[
+16,
+null,
+"v",
+"Peter Fernand Horoi KOLVENBACH",
+"normal"
+],
+[
+25,
+null,
+"m",
+"Teiki KOHUMOETINI",
+"normal"
+],
+[
+49,
+null,
+"m",
+"Teiki KOHUMOETINI",
+"normal"
+],
+[
+79,
+null,
+"m",
+"Tutehau Teavaina TUFARIUA",
+"normal"
+]
+]
+},
+{
+"id": "2869",
+"mandante": "AS PUEU",
+"visitante": "TEFANA B",
+"gm": 1,
+"gv": 3,
+"data": "2016-03-09",
+"gols": [
+[
+14,
+null,
+"v",
+"Raimana TEHEIURA",
+"normal"
+],
+[
+26,
+null,
+"m",
+"William (j) RAPAE",
+"normal"
+],
+[
+68,
+null,
+"v",
+"David CHANG KOEI CHANG",
+"normal"
+],
+[
+71,
+null,
+"v",
+"David CHANG KOEI CHANG",
+"normal"
+]
+]
+},
+{
+"id": "2872",
+"mandante": "AS EXCELSIOR",
+"visitante": "ARUE",
+"gm": 0,
+"gv": 3,
+"data": "2016-03-12",
+"gols": [
+[
+41,
+null,
+"v",
+"Hennel TEHAAMOANA",
+"normal"
+],
+[
+45,
+null,
+"v",
+"Gervais CHAN KAT",
+"normal"
+],
+[
+46,
+null,
+"v",
+"Gervais CHAN KAT",
+"normal"
+]
+]
+},
+{
+"id": "2873",
+"mandante": "AS PAPENOO",
+"visitante": "AS PUEU",
+"gm": 0,
+"gv": 1,
+"data": "2016-03-12",
+"gols": [
+[
+70,
+null,
+"v",
+"Miriarii Alfred TAMU",
+"normal"
+]
+]
+},
+{
+"id": "2874",
+"mandante": "JT",
+"visitante": "TEFANA B",
+"gm": 2,
+"gv": 3,
+"data": "2016-03-12",
+"gols": [
+[
+25,
+null,
+"m",
+"Turere TEAMO",
+"normal"
+],
+[
+34,
+null,
+"v",
+"David CHANG KOEI CHANG",
+"normal"
+],
+[
+35,
+null,
+"v",
+"Yoann LE FOLL",
+"normal"
+],
+[
+50,
+null,
+"v",
+"Manutahi TEREMATE",
+"normal"
+],
+[
+85,
+null,
+"m",
+"Hemana Auguste AMARU",
+"normal"
+]
+]
+},
+{
+"id": "2875",
+"mandante": "AS TAMARII PUNARUU",
+"visitante": "AS OM",
+"gm": 1,
+"gv": 0,
+"data": "2016-03-12",
+"gols": [
+[
+45,
+null,
+"m",
+"Manutahi TEINA",
+"normal"
+]
+]
+},
+{
+"id": "3028",
+"mandante": "AS PAPENOO",
+"visitante": "JT",
+"gm": 0,
+"gv": 1,
+"data": "2016-02-28",
+"gols": [
+[
+89,
+null,
+"v",
+"Robert CHONVANT",
+"normal"
+]
+]
+},
+{
+"id": "3029",
+"mandante": "TAIARAPU FC B",
+"visitante": "AS PUEU",
+"gm": 0,
+"gv": 5,
+"data": "2016-02-28",
+"gols": [
+[
+15,
+null,
+"v",
+"Steeve HOROI",
+"normal"
+],
+[
+34,
+null,
+"v",
+"Steeve HOROI",
+"normal"
+],
+[
+40,
+null,
+"v",
+"Franck PAPAURA",
+"normal"
+],
+[
+56,
+null,
+"v",
+"Jason Punuatua PAPAURA",
+"normal"
+],
+[
+60,
+null,
+"v",
+"Steeve HOROI",
+"normal"
+]
+]
+},
+{
+"id": "3026",
+"mandante": "ARUE",
+"visitante": "AS OM",
+"gm": 1,
+"gv": 0,
+"data": "2016-03-24",
+"gols": [
+[
+35,
+null,
+"m",
+"Nathanael ARO",
+"normal"
+]
+]
+},
+{
+"id": "3027",
+"mandante": "AS EXCELSIOR",
+"visitante": "TEFANA B",
+"gm": 1,
+"gv": 3,
+"data": "2016-03-24",
+"gols": [
+[
+20,
+null,
+"v",
+"Yoann LE FOLL",
+"normal"
+],
+[
+75,
+null,
+"v",
+"Eric PORLIER",
+"contra"
+],
+[
+81,
+null,
+"m",
+"Glen Maui GARBUTT",
+"normal"
+],
+[
+89,
+null,
+"v",
+"Kealii WONG",
+"normal"
+]
+]
+},
+{
+"id": "3030",
+"mandante": "AS PUEU",
+"visitante": "AS TAMARII PUNARUU",
+"gm": 11,
+"gv": 1,
+"data": "2016-03-05",
+"gols": [
+[
+5,
+null,
+"m",
+"Steeve HOROI",
+"normal"
+],
+[
+10,
+null,
+"m",
+"Taieana TEIHOARII",
+"normal"
+],
+[
+38,
+null,
+"m",
+"Steeve HOROI",
+"normal"
+],
+[
+42,
+null,
+"m",
+"Steeve HOROI",
+"normal"
+],
+[
+60,
+null,
+"v",
+"Tamahere LUCAS",
+"normal"
+],
+[
+64,
+null,
+"m",
+"Taieana TEIHOARII",
+"normal"
+],
+[
+71,
+null,
+"m",
+"Steeve HOROI",
+"normal"
+],
+[
+78,
+null,
+"m",
+"Taieana TEIHOARII",
+"normal"
+],
+[
+80,
+null,
+"m",
+"Steeve HOROI",
+"normal"
+],
+[
+83,
+null,
+"m",
+"Steeve HOROI",
+"normal"
+],
+[
+85,
+null,
+"m",
+"Steeve HOROI",
+"normal"
+],
+[
+91,
+null,
+"m",
+"Taputea LANDRU",
+"normal"
+]
+]
+},
+{
+"id": "3031",
+"mandante": "ARUE",
+"visitante": "TEFANA B",
+"gm": 2,
+"gv": 2,
+"data": "2016-03-05",
+"gols": [
+[
+34,
+null,
+"m",
+"Gervais CHAN KAT",
+"normal"
+],
+[
+42,
+null,
+"v",
+"Jess HOROI",
+"normal"
+],
+[
+45,
+null,
+"v",
+"Jess HOROI",
+"normal"
+],
+[
+61,
+null,
+"m",
+"Jean-yves (j) PARAUE",
+"normal"
+]
+]
+},
+{
+"id": "3032",
+"mandante": "JT",
+"visitante": "TAIARAPU FC B",
+"gm": 12,
+"gv": 1,
+"data": "2016-03-06",
+"gols": [
+[
+7,
+null,
+"m",
+"Tamatoa TEHAU",
+"normal"
+],
+[
+12,
+null,
+"m",
+"Kehea TEAMO",
+"normal"
+],
+[
+20,
+null,
+"m",
+"Kehea TEAMO",
+"normal"
+],
+[
+52,
+null,
+"m",
+"Hoani Maarerua AMARU",
+"normal"
+],
+[
+57,
+null,
+"m",
+"Kehea TEAMO",
+"normal"
+],
+[
+60,
+null,
+"v",
+"Tutehau Teavaina TUFARIUA",
+"normal"
+],
+[
+76,
+null,
+"m",
+"Hemana Auguste AMARU",
+"normal"
+],
+[
+78,
+null,
+"m",
+"Kehea TEAMO",
+"normal"
+],
+[
+79,
+null,
+"m",
+"Kehea TEAMO",
+"normal"
+],
+[
+83,
+null,
+"m",
+"Turere TEAMO",
+"normal"
+],
+[
+86,
+null,
+"m",
+"Kehea TEAMO",
+"normal"
+],
+[
+86,
+null,
+"m",
+"Kehea TEAMO",
+"normal"
+],
+[
+87,
+null,
+"m",
+"Damon CHUONG",
+"normal"
+]
+]
+},
+{
+"id": "3033",
+"mandante": "AS EXCELSIOR",
+"visitante": "AS PAPENOO",
+"gm": 1,
+"gv": 1,
+"data": "2016-03-06",
+"gols": [
+[
+29,
+null,
+"v",
+"Arnold Raimoana MOARII",
+"normal"
+],
+[
+80,
+null,
+"m",
+"Nohoarii LAUX",
+"normal"
+]
+]
+},
+{
+"id": "3034",
+"mandante": "AS PAPENOO",
+"visitante": "AS TAMARII PUNARUU",
+"gm": 11,
+"gv": 2,
+"data": "2016-03-19",
+"gols": [
+[
+17,
+null,
+"m",
+"Orama TAVERE",
+"normal"
+],
+[
+19,
+null,
+"m",
+"Arnold Raimoana MOARII",
+"normal"
+],
+[
+27,
+null,
+"m",
+"Orama TAVERE",
+"normal"
+],
+[
+28,
+null,
+"v",
+"Ouane CIVIL",
+"normal"
+],
+[
+35,
+null,
+"v",
+"Thibault BALANCHE",
+"normal"
+],
+[
+60,
+null,
+"m",
+"Heinere Arnold IRITI",
+"normal"
+],
+[
+77,
+null,
+"m",
+"Vairua RATIA",
+"normal"
+],
+[
+79,
+null,
+"m",
+"Vairua RATIA",
+"normal"
+],
+[
+81,
+null,
+"m",
+"Heinere Arnold IRITI",
+"normal"
+],
+[
+83,
+null,
+"m",
+"Arnold Raimoana MOARII",
+"normal"
+],
+[
+86,
+null,
+"m",
+"Vairua RATIA",
+"normal"
+],
+[
+88,
+null,
+"m",
+"Vairua RATIA",
+"normal"
+],
+[
+89,
+null,
+"m",
+"Vairua RATIA",
+"normal"
+]
+]
+},
+{
+"id": "3035",
+"mandante": "AS PUEU",
+"visitante": "ARUE",
+"gm": 2,
+"gv": 0,
+"data": "2016-03-19",
+"gols": [
+[
+27,
+null,
+"m",
+"Miriarii Alfred TAMU",
+"normal"
+],
+[
+88,
+null,
+"m",
+"Jason Punuatua PAPAURA",
+"normal"
+]
+]
+},
+{
+"id": "3036",
+"mandante": "JT",
+"visitante": "AS EXCELSIOR",
+"gm": 5,
+"gv": 1,
+"data": "2016-03-19",
+"gols": [
+[
+10,
+null,
+"m",
+"Raimana DHALLUIN",
+"normal"
+],
+[
+25,
+null,
+"m",
+"Raimana DHALLUIN",
+"normal"
+],
+[
+31,
+null,
+"m",
+"Turere TEAMO",
+"normal"
+],
+[
+45,
+null,
+"m",
+"Robert CHONVANT",
+"normal"
+],
+[
+79,
+null,
+"m",
+"Hoani Maarerua AMARU",
+"normal"
+],
+[
+85,
+null,
+"v",
+"Teikiukumoana Robert AH SAM",
+"normal"
+]
+]
+},
+{
+"id": "3037",
+"mandante": "TAIARAPU FC B",
+"visitante": "AS OM",
+"gm": 2,
+"gv": 5,
+"data": "2016-03-19",
+"gols": [
+[
+11,
+null,
+"v",
+"Tanaiarii Daniel SEINO",
+"normal"
+],
+[
+36,
+null,
+"m",
+"Teiki KOHUMOETINI",
+"normal"
+],
+[
+39,
+null,
+"v",
+"Romano TETUAROA",
+"normal"
+],
+[
+45,
+null,
+"v",
+"Ricky TETUAROA",
+"normal"
+],
+[
+78,
+null,
+"v",
+"Ricky TETUAROA",
+"normal"
+],
+[
+83,
+null,
+"m",
+"Mataautea Serge JUNOD",
+"normal"
+],
+[
+90,
+null,
+"v",
+"Ariirata POUIRA",
+"normal"
+]
+]
+}
+]

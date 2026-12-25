@@ -1,0 +1,648 @@
+[
+{
+"id": "11943",
+"mandante": "AS MANU URA 2",
+"visitante": "AS OM 2",
+"gm": 2,
+"gv": 1,
+"data": "2021-04-30",
+"gols": [
+[
+3,
+null,
+"v",
+"Heiarii TEORU",
+"normal"
+],
+[
+44,
+null,
+"m",
+"Tahiarii Maui CLARK",
+"normal"
+],
+[
+90,
+null,
+"m",
+"Tahiarii Maui CLARK",
+"normal"
+]
+]
+},
+{
+"id": "11945",
+"mandante": "AS PAPENOO",
+"visitante": "AS EXCELSIOR 2",
+"gm": 3,
+"gv": 0,
+"data": "2021-05-02",
+"gols": [
+[
+6,
+null,
+"m",
+"Magnao RIARIA",
+"normal"
+],
+[
+40,
+null,
+"m",
+"Noa Heimana Gerard ARIIOEHAU",
+"normal"
+],
+[
+45,
+null,
+"m",
+"Magnao RIARIA",
+"normal"
+]
+]
+},
+{
+"id": "11944",
+"mandante": "AS CENTRAL 2",
+"visitante": "AS MATAIEA 2",
+"gm": 2,
+"gv": 4,
+"data": "2021-05-13",
+"gols": [
+[
+12,
+null,
+"v",
+"Heremoana Lucien HEUEA",
+"normal"
+],
+[
+18,
+null,
+"m",
+"Tamatoaakimi BRUNEAU",
+"normal"
+],
+[
+18,
+null,
+"m",
+"Jonathan DELIGNY",
+"normal"
+],
+[
+31,
+null,
+"v",
+"Firipa TEREUA",
+"normal"
+],
+[
+40,
+null,
+"v",
+"Cyril Tuhei Neino MAI",
+"normal"
+],
+[
+43,
+null,
+"v",
+"Firipa TEREUA",
+"normal"
+]
+]
+},
+{
+"id": "11959",
+"mandante": "AS CENTRAL 2",
+"visitante": "AS OM 2",
+"gm": 0,
+"gv": 3,
+"data": "2021-05-08",
+"gols": [
+[
+15,
+null,
+"v",
+"Metuaparuhe TAHA",
+"normal"
+],
+[
+17,
+null,
+"v",
+"Arii-raimana Brian IOTEFA",
+"normal"
+],
+[
+23,
+null,
+"v",
+"Arii-raimana Brian IOTEFA",
+"normal"
+]
+]
+},
+{
+"id": "11960",
+"mandante": "AS MANU URA 2",
+"visitante": "AS EXCELSIOR 2",
+"gm": 3,
+"gv": 3,
+"data": "2021-05-08",
+"gols": [
+[
+15,
+null,
+"v",
+"Teraimoana Moise Marthial GANAHOA",
+"normal"
+],
+[
+20,
+null,
+"m",
+"Benjamin Tetuahau KAVERA",
+"normal"
+],
+[
+33,
+null,
+"v",
+"Mohi NOHO",
+"normal"
+],
+[
+57,
+null,
+"m",
+"Adrien FARIKI",
+"normal"
+],
+[
+77,
+null,
+"v",
+"Loic TEHAURAI",
+"normal"
+],
+[
+83,
+null,
+"m",
+"Eric MEAMEA",
+"normal"
+]
+]
+},
+{
+"id": "11961",
+"mandante": "AS MATAIEA 2",
+"visitante": "AS PAPENOO",
+"gm": 1,
+"gv": 5,
+"data": "2021-05-09",
+"gols": [
+[
+15,
+null,
+"v",
+"Magnao RIARIA",
+"normal"
+],
+[
+39,
+null,
+"m",
+"Cyril Tuhei Neino MAI",
+"normal"
+],
+[
+42,
+null,
+"v",
+"Matoni Williams ARIIOEHAU",
+"normal"
+],
+[
+45,
+null,
+"v",
+"Manutea Olivier TAMATA",
+"normal"
+],
+[
+57,
+null,
+"v",
+"Manutea Olivier TAMATA",
+"normal"
+],
+[
+68,
+null,
+"v",
+"Magnao RIARIA",
+"normal"
+]
+]
+},
+{
+"id": "12028",
+"mandante": "AS MANU URA 2",
+"visitante": "AS CENTRAL 2",
+"gm": 3,
+"gv": 4,
+"data": "2021-05-22",
+"gols": [
+[
+15,
+null,
+"v",
+"Herehaunui Tarepa Gerard FERRAND",
+"normal"
+],
+[
+33,
+null,
+"v",
+"Herehaunui Tarepa Gerard FERRAND",
+"normal"
+],
+[
+45,
+null,
+"m",
+"Heirau Hitinui ROO",
+"normal"
+],
+[
+55,
+null,
+"m",
+"Loic Teraitefa CLARK",
+"normal"
+],
+[
+58,
+null,
+"v",
+"Tamatoaakimi BRUNEAU",
+"normal"
+],
+[
+70,
+null,
+"m",
+"Tahiarii Maui CLARK",
+"normal"
+],
+[
+88,
+null,
+"v",
+"Tamatoaakimi BRUNEAU",
+"normal"
+]
+]
+},
+{
+"id": "12029",
+"mandante": "AS MATAIEA 2",
+"visitante": "AS EXCELSIOR 2",
+"gm": 3,
+"gv": 4,
+"data": "2021-05-22",
+"gols": [
+[
+21,
+null,
+"v",
+"Loic TEHAURAI",
+"normal"
+],
+[
+23,
+null,
+"v",
+"Munavai Georges TEPEA",
+"normal"
+],
+[
+30,
+null,
+"m",
+"Tuki TEANAU",
+"normal"
+],
+[
+55,
+null,
+"v",
+"Teraimoana Moise Marthial GANAHOA",
+"normal"
+],
+[
+59,
+null,
+"v",
+"Loic TEHAURAI",
+"normal"
+],
+[
+71,
+null,
+"m",
+"Rangitea BENNETT",
+"normal"
+],
+[
+91,
+null,
+"m",
+"Rangitea BENNETT",
+"normal"
+]
+]
+},
+{
+"id": "12030",
+"mandante": "AS PAPENOO",
+"visitante": "AS OM 2",
+"gm": 8,
+"gv": 2,
+"data": "2021-05-23",
+"gols": [
+[
+14,
+null,
+"m",
+"Irwans AVAEORU",
+"normal"
+],
+[
+20,
+null,
+"m",
+"Heinere Arnold IRITI",
+"normal"
+],
+[
+30,
+null,
+"m",
+"Tehauroarii MORE",
+"normal"
+],
+[
+39,
+null,
+"m",
+"Magnao RIARIA",
+"normal"
+],
+[
+54,
+null,
+"m",
+"Noa Heimana Gerard ARIIOEHAU",
+"normal"
+],
+[
+59,
+null,
+"v",
+"Ariirata POUIRA",
+"normal"
+],
+[
+75,
+null,
+"m",
+"Magnao RIARIA",
+"normal"
+],
+[
+78,
+null,
+"m",
+"Irwans AVAEORU",
+"normal"
+],
+[
+87,
+null,
+"m",
+"Tehauroarii MORE",
+"normal"
+],
+[
+88,
+null,
+"v",
+"Maiti TEANIHI",
+"normal"
+]
+]
+},
+{
+"id": "12035",
+"mandante": "AS MATAIEA 2",
+"visitante": "AS MANU URA 2",
+"gm": 1,
+"gv": 1,
+"data": "2021-05-28",
+"gols": [
+[
+60,
+null,
+"v",
+"Sake Josue WATHIEPEL",
+"normal"
+],
+[
+80,
+null,
+"m",
+"Cyril Tuhei Neino MAI",
+"normal"
+]
+]
+},
+{
+"id": "12034",
+"mandante": "AS CENTRAL 2",
+"visitante": "AS PAPENOO",
+"gm": 0,
+"gv": 1,
+"data": "2021-05-29",
+"gols": [
+[
+3,
+null,
+"v",
+"Matoni Williams ARIIOEHAU",
+"normal"
+]
+]
+},
+{
+"id": "12036",
+"mandante": "AS EXCELSIOR 2",
+"visitante": "AS OM 2",
+"gm": 6,
+"gv": 2,
+"data": "2021-05-29",
+"gols": [
+[
+7,
+null,
+"m",
+"Loic TEHAURAI",
+"normal"
+],
+[
+23,
+null,
+"m",
+"Loic TEHAURAI",
+"normal"
+],
+[
+39,
+null,
+"v",
+"Vateanui TEHAU",
+"normal"
+],
+[
+52,
+null,
+"v",
+"Ariirata POUIRA",
+"normal"
+],
+[
+67,
+null,
+"m",
+"Dean Tiny LEAU",
+"normal"
+],
+[
+77,
+null,
+"m",
+"Lucas LARSON",
+"normal"
+],
+[
+85,
+null,
+"m",
+"Munavai Georges TEPEA",
+"normal"
+],
+[
+87,
+null,
+"m",
+"Tuheiva Sylvain TETUANUI",
+"normal"
+]
+]
+},
+{
+"id": "12054",
+"mandante": "AS MATAIEA 2",
+"visitante": "AS OM 2",
+"gm": 3,
+"gv": 0,
+"data": "2021-06-05",
+"gols": null
+},
+{
+"id": "12055",
+"mandante": "AS EXCELSIOR 2",
+"visitante": "AS CENTRAL 2",
+"gm": 1,
+"gv": 5,
+"data": "2021-06-05",
+"gols": [
+[
+27,
+null,
+"v",
+"Herehaunui Tarepa Gerard FERRAND",
+"normal"
+],
+[
+41,
+null,
+"m",
+"Gustave Tinihau IENFA",
+"normal"
+],
+[
+55,
+null,
+"v",
+"Herehaunui Tarepa Gerard FERRAND",
+"normal"
+],
+[
+60,
+null,
+"v",
+"Tauarai BARFF",
+"normal"
+],
+[
+67,
+null,
+"v",
+"Herehaunui Tarepa Gerard FERRAND",
+"normal"
+],
+[
+75,
+null,
+"v",
+"Tamatoaakimi BRUNEAU",
+"normal"
+]
+]
+},
+{
+"id": "12056",
+"mandante": "AS PAPENOO",
+"visitante": "AS MANU URA 2",
+"gm": 3,
+"gv": 0,
+"data": "2021-06-05",
+"gols": [
+[
+4,
+null,
+"m",
+"Tehauroarii MORE",
+"normal"
+],
+[
+35,
+null,
+"m",
+"Tehauroarii MORE",
+"normal"
+],
+[
+81,
+null,
+"m",
+"Heinere Arnold IRITI",
+"normal"
+]
+]
+}
+]

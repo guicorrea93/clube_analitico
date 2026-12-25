@@ -51,6 +51,7 @@ RAIZ = AQUI.parent.parent
 sys.path.insert(0, str(AQUI.parent / "comum-oceania"))
 sys.path.insert(0, str(AQUI))
 import ftf as FTF  # noqa: E402
+import ftf_jogos  # noqa: E402
 import rsssf_oce  # noqa: E402
 from clubes_tah2 import CLUBES, clube as _clube  # noqa: E402
 from explicacoes import CONSERTA_TEXTO, CORRIGE, FTF_CORRIGE  # noqa: E402
@@ -827,6 +828,8 @@ def gravar(eds: list[dict]) -> None:
     PACOTE.mkdir(parents=True, exist_ok=True)
     nomes_fonte: dict[str, dict[str, list[int]]] = defaultdict(lambda: defaultdict(list))
     ed_l, fa_l, pa_l, go_l, cl_l, tp_l, co_l = [], [], [], [], [], [], []
+    # os autores dos gols das páginas de jogo da FTF, pelo número do jogo do calendário (revisão de 25/12/2026)
+    ftf_gols = {x["id"]: x for x in ftf_jogos.carregar(AQUI.parent.parent / "data" / "coleta" / "tah-2" / "ftf")}
     for d in eds:
         e = d["e"]
         n_gols = n_autor = 0
@@ -841,6 +844,10 @@ def gravar(eds: list[dict]) -> None:
                 for lado, cg in ((sep[0], j.m), (sep[1], j.v)):
                     for jog, mi, ac, tipo in lado:
                         go_l.append([pid, cg, jog, _v(mi), ac or "", tipo, "RSSSF"])
+                n_autor += j.gm + j.gv
+            elif j.esp in ("",) and j.gm is not None and j.fonte_id.startswith("ftf:") and                     (x := ftf_gols.get(j.fonte_id.rsplit(":", 1)[1])) and x["gols"] is not None and (x["gm"], x["gv"]) == (j.gm, j.gv):
+                for mi, ac, lado, jog, tipo in x["gols"]:
+                    go_l.append([pid, j.m if lado == "m" else j.v, ftf_jogos.nome(jog), mi, "" if ac is None else ac, tipo, "FTF"])
                 n_autor += j.gm + j.gv
             pa_l.append([pid, e.temporada, j.fase, "", _v(j.rodada), j.data, "", j.m, j.v, _v(j.gm), _v(j.gv), _v(j.pen_m),
                          _v(j.pen_v), j.esp, j.estadio, "", "", j.fonte, j.fonte_id, j.gols_texto if j.gols_texto and not sep else "",
@@ -989,8 +996,10 @@ def relatorio(eds: list[dict], clubes_l: list) -> None:
            "## Fontes", "",
            "- **RSSSF** (`data/coleta/tah-2/rsssf/`, cópias das páginas da tah-1 e a tahiti65 baixada na pesquisa): tabelas e "
            "jogos da 2ª divisão no fim de cada página de temporada; as barragens e os playoffs mistos na seção da 1ª divisão.",
-           "- **FTF** (`data/coleta/tah-2/ftf/`, `baixar_ftf.py`; `ftf.py` lê): o calendário oficial de 2017/18 a 2025/26 (data, "
-           "estádio, placar, W.O.), o play-in, o play-down e as barragens; o \"Classement\" da FTF é a tabela oficial.",
+           "- **FTF** (`data/coleta/tah-2/ftf/`, `baixar_ftf.py`; `ftf.py` lê): o calendário oficial de 2015/16 a 2025/26 (data, "
+           "estádio, placar, W.O.), o play-in, o play-down e as barragens; o \"Classement\" da FTF é a tabela oficial (de "
+           "2017/18 em diante). Os autores dos gols (com o minuto) vêm da página de cada jogo da FTF (`ftf_jogos.py`, cache em "
+           "`data/cache/ftf-tah/`, resumo em `ftf/gols_*.json`), quando a cronologia fecha com o placar (revisão de 25/12/2026).",
            "- **Wikipédia** (`data/coleta/tah-2/wikipedia/liga.wiki`, \"Tahiti Ligue 2\"): só para conferir; a lista de campeões "
            "mistura os de Mooréa (Temanava, Tiare Tahiti) com os de Tahiti.", "",
            "## Decisões", "", "Do escopo (aprovado pelo Guilherme em 23/12/2026, a recomendação da pesquisa):", "",
@@ -1034,9 +1043,10 @@ def relatorio(eds: list[dict], clubes_l: list) -> None:
     out += [f"- {x}" for x in sr] or ["- nenhum."]
     out += ["", "## O que não deu para coletar", "",
             "- 1948-1964, 1966-1967, 1972-1984, 1986-1998/99, 2000/01 e 2010/11: nenhuma fonte.",
-            "- Jogos de 1965-1985, 1999/00-2004/05, 2011/12, 2015/16 e 2016/17 (só campeão, promovidos ou a tabela); a fase 2 "
+            "- Jogos de 1965-1985, 1999/00-2004/05 e 2011/12 (só campeão, promovidos ou a tabela); a fase 2 "
             "de 2013/14 só com a tabela de 1º de maio; a Super Ligue Vini de 2012/13 parou antes do fim.",
-            "- Autores dos gols da FTF (\"Top Buteurs\" e as fichas dos jogos), hora, público e cartões.", ""]
+            "- Autores dos gols dos jogos em que a cronologia da FTF não fecha com o placar (ou a página deu erro); hora, público "
+            "e cartões.", ""]
     RELATORIO.write_text("\n".join(out), encoding="utf-8")
 
 

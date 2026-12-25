@@ -1,0 +1,1061 @@
+[
+{
+"id": "13204",
+"mandante": "AS T.TEMANAVA",
+"visitante": "AS VENUS",
+"gm": 0,
+"gv": 4,
+"data": "2022-04-14",
+"gols": [
+[
+48,
+null,
+"v",
+"Ruben WAJOKA",
+"contra"
+],
+[
+59,
+null,
+"v",
+"Teaonui TEHAU",
+"normal"
+],
+[
+60,
+null,
+"v",
+"Tauhiti KECK",
+"normal"
+],
+[
+90,
+null,
+"v",
+"Tauhiti KECK",
+"normal"
+]
+]
+},
+{
+"id": "13205",
+"mandante": "AS EXCELSIOR",
+"visitante": "AS DRAGON",
+"gm": 0,
+"gv": 8,
+"data": "2022-04-14",
+"gols": [
+[
+10,
+null,
+"v",
+"Rooarii ROO",
+"normal"
+],
+[
+25,
+null,
+"v",
+"Roonui TINIRAUARII",
+"normal"
+],
+[
+33,
+null,
+"v",
+"Raimana LI FUNG KUEE",
+"normal"
+],
+[
+43,
+null,
+"v",
+"Roonui TINIRAUARII",
+"normal"
+],
+[
+47,
+null,
+"v",
+"Roonui TINIRAUARII",
+"normal"
+],
+[
+76,
+null,
+"v",
+"Gervais CHAN KAT",
+"normal"
+],
+[
+83,
+null,
+"v",
+"Ariitapu ASEN",
+"normal"
+],
+[
+90,
+null,
+"v",
+"Teddy O'CONNOR",
+"normal"
+]
+]
+},
+{
+"id": "13208",
+"mandante": "AS T.ANANI",
+"visitante": "AS O.M",
+"gm": 4,
+"gv": 3,
+"data": "2022-04-15",
+"gols": [
+[
+11,
+null,
+"m",
+"Matairea PUARAI",
+"normal"
+],
+[
+35,
+null,
+"v",
+"Taimanarii KAIHA",
+"normal"
+],
+[
+45,
+null,
+"m",
+"Yannick VIVI",
+"normal"
+],
+[
+61,
+null,
+"m",
+"Teihoarii TAMA",
+"normal"
+],
+[
+64,
+null,
+"v",
+"Teriitua TETAUIRA",
+"normal"
+],
+[
+76,
+null,
+"m",
+"Vaimanarii NEUFATTE",
+"normal"
+],
+[
+82,
+null,
+"v",
+"Heiarii HUAATUA",
+"normal"
+]
+]
+},
+{
+"id": "13206",
+"mandante": "AS J.T",
+"visitante": "AS T.PUNARUU",
+"gm": 1,
+"gv": 6,
+"data": "2022-04-15",
+"gols": [
+[
+3,
+null,
+"v",
+"Garry ROCHETTE",
+"normal"
+],
+[
+6,
+null,
+"v",
+"Monakea FULLER",
+"normal"
+],
+[
+22,
+null,
+"v",
+"Tauatua LUCAS",
+"normal"
+],
+[
+37,
+null,
+"v",
+"Tutehau TAUMIHAU",
+"normal"
+],
+[
+64,
+null,
+"v",
+"Tutehau TAUMIHAU",
+"normal"
+],
+[
+76,
+null,
+"m",
+"Terea Lucien Tuuata PAEAHI",
+"normal"
+],
+[
+77,
+null,
+"v",
+"Varoarii TEHEIURA",
+"normal"
+]
+]
+},
+{
+"id": "13209",
+"mandante": "AS T.TAHITI",
+"visitante": "AS T.HINANO",
+"gm": 1,
+"gv": 1,
+"data": "2022-04-15",
+"gols": [
+[
+85,
+null,
+"v",
+"Muera TEINAURI",
+"normal"
+],
+[
+90,
+null,
+"m",
+"Tohivea HARING",
+"normal"
+]
+]
+},
+{
+"id": "13207",
+"mandante": "AS PAPENOO",
+"visitante": "AS MANU URA",
+"gm": 5,
+"gv": 0,
+"data": "2022-04-15",
+"gols": [
+[
+28,
+null,
+"m",
+"Noa Heimana Gerard ARIIOEHAU",
+"normal"
+],
+[
+45,
+null,
+"m",
+"Kealii Erwan ANGOT",
+"normal"
+],
+[
+55,
+null,
+"m",
+"Levy TUHARIUA",
+"normal"
+],
+[
+76,
+null,
+"m",
+"Magnao RIARIA",
+"normal"
+],
+[
+90,
+null,
+"m",
+"Tetuarii ARAPARI",
+"normal"
+]
+]
+},
+{
+"id": "13210",
+"mandante": "AS MATAIEA",
+"visitante": "AS PUEU",
+"gm": 0,
+"gv": 1,
+"data": "2022-04-16",
+"gols": [
+[
+31,
+null,
+"v",
+"Raimana TETUANUI",
+"normal"
+]
+]
+},
+{
+"id": "13211",
+"mandante": "AS ARUE",
+"visitante": "AS T.F.C",
+"gm": 3,
+"gv": 3,
+"data": "2022-04-16",
+"gols": [
+[
+10,
+null,
+"m",
+"Maurice Tuki TROUSSELLE",
+"normal"
+],
+[
+26,
+null,
+"v",
+"Timiona PARKER",
+"normal"
+],
+[
+46,
+null,
+"m",
+"Maurice Tuki TROUSSELLE",
+"normal"
+],
+[
+64,
+null,
+"v",
+"Moana CUNY",
+"normal"
+],
+[
+67,
+null,
+"m",
+"Maurice Tuki TROUSSELLE",
+"normal"
+],
+[
+80,
+null,
+"v",
+"Toahiti Luc RAVEA",
+"normal"
+]
+]
+},
+{
+"id": "13212",
+"mandante": "AS TOHIE'A",
+"visitante": "AS PIRAE",
+"gm": 0,
+"gv": 2,
+"data": "2022-04-18",
+"gols": [
+[
+32,
+null,
+"v",
+"Tamatoa TETAUIRA",
+"normal"
+],
+[
+41,
+null,
+"v",
+"Benoit MATHON",
+"normal"
+]
+]
+},
+{
+"id": "13388",
+"mandante": "AS VAIETE",
+"visitante": "AS PUEU",
+"gm": 0,
+"gv": 11,
+"data": "2022-05-06",
+"gols": [
+[
+2,
+null,
+"v",
+"Mauna TEIKITUHAAHAA",
+"normal"
+],
+[
+17,
+null,
+"v",
+"Mauna TEIKITUHAAHAA",
+"normal"
+],
+[
+27,
+null,
+"v",
+"Raimana TETUANUI",
+"normal"
+],
+[
+47,
+null,
+"v",
+"Raimana TETUANUI",
+"normal"
+],
+[
+51,
+null,
+"v",
+"Mauna TEIKITUHAAHAA",
+"normal"
+],
+[
+54,
+null,
+"v",
+"Franck PAPAURA",
+"normal"
+],
+[
+64,
+null,
+"v",
+"Franck PAPAURA",
+"normal"
+],
+[
+68,
+null,
+"v",
+"Raimana TETUANUI",
+"normal"
+],
+[
+71,
+null,
+"v",
+"Mauna TEIKITUHAAHAA",
+"normal"
+],
+[
+90,
+null,
+"v",
+"Rocky TERIIHAPUARE",
+"normal"
+],
+[
+90,
+null,
+"v",
+"Raimana TETUANUI",
+"normal"
+]
+]
+},
+{
+"id": "13389",
+"mandante": "AS PIRAE",
+"visitante": "AS TEFANA",
+"gm": 4,
+"gv": 1,
+"data": "2022-05-06",
+"gols": [
+[
+4,
+null,
+"m",
+"Matatia PAAMA",
+"normal"
+],
+[
+13,
+null,
+"v",
+"Jean Claude CHANG KOEI CHANG",
+"normal"
+],
+[
+58,
+null,
+"m",
+"Matatia PAAMA",
+"normal"
+],
+[
+78,
+null,
+"m",
+"Matatia PAAMA",
+"normal"
+],
+[
+85,
+null,
+"m",
+"Tamatoa TETAUIRA",
+"normal"
+]
+]
+},
+{
+"id": "13392",
+"mandante": "AS T.ANANI",
+"visitante": "AS DRAGON",
+"gm": 1,
+"gv": 8,
+"data": "2022-05-07",
+"gols": [
+[
+4,
+null,
+"m",
+"Ariimana TIAIHAU",
+"normal"
+],
+[
+19,
+null,
+"v",
+"Samuel HNANYINE",
+"normal"
+],
+[
+35,
+null,
+"v",
+"Samuel HNANYINE",
+"normal"
+],
+[
+39,
+null,
+"v",
+"Francois MU",
+"normal"
+],
+[
+54,
+null,
+"v",
+"Teonetere TEHEIURA",
+"contra"
+],
+[
+72,
+null,
+"v",
+"Samuel HNANYINE",
+"normal"
+],
+[
+77,
+null,
+"v",
+"Manuarii HAUATA",
+"normal"
+],
+[
+83,
+null,
+"v",
+"Teddy O'CONNOR",
+"normal"
+],
+[
+90,
+null,
+"v",
+"Gervais CHAN KAT",
+"normal"
+]
+]
+},
+{
+"id": "13390",
+"mandante": "AS T.F.C",
+"visitante": "AS PAPENOO",
+"gm": 2,
+"gv": 1,
+"data": "2022-05-07",
+"gols": [
+[
+1,
+null,
+"v",
+"Heinere Arnold IRITI",
+"normal"
+],
+[
+42,
+null,
+"m",
+"Tanaoa HIOE",
+"normal"
+],
+[
+60,
+null,
+"m",
+"Timiona PARKER",
+"normal"
+]
+]
+},
+{
+"id": "13394",
+"mandante": "AS T.TAPUHUTE",
+"visitante": "AS T.PUNARUU",
+"gm": 2,
+"gv": 3,
+"data": "2022-05-07",
+"gols": [
+[
+13,
+null,
+"v",
+"Tauatua LUCAS",
+"normal"
+],
+[
+14,
+null,
+"m",
+"Simon Teuiarii TARUOURA",
+"normal"
+],
+[
+67,
+null,
+"m",
+"Tevaihau TEHURITAUA",
+"normal"
+],
+[
+74,
+null,
+"v",
+"Moeterauri ROHI",
+"normal"
+],
+[
+85,
+null,
+"v",
+"Tauatua LUCAS",
+"normal"
+]
+]
+},
+{
+"id": "13460",
+"mandante": "AS JEUNESSE MARQUISIENNE",
+"visitante": "AS CENTRAL",
+"gm": 3,
+"gv": 1,
+"data": "2022-05-07",
+"gols": [
+[
+27,
+null,
+"v",
+"Herehaunui Tarepa Gerard FERRAND",
+"normal"
+],
+[
+33,
+null,
+"m",
+"Kevin TEIKIHAA",
+"normal"
+],
+[
+75,
+null,
+"m",
+"Clayton Teriitua PAITIA",
+"contra"
+],
+[
+77,
+null,
+"m",
+"Toriki GUYOT",
+"normal"
+]
+]
+},
+{
+"id": "13391",
+"mandante": "AS VENUS",
+"visitante": "AS SAMINE",
+"gm": 5,
+"gv": 0,
+"data": "2022-05-07",
+"gols": [
+[
+12,
+null,
+"m",
+"Teaonui TEHAU",
+"normal"
+],
+[
+44,
+null,
+"m",
+"Rainui Alexis TZE - YU",
+"normal"
+],
+[
+73,
+null,
+"m",
+"Teaonui TEHAU",
+"normal"
+],
+[
+88,
+null,
+"m",
+"Teaonui TEHAU",
+"normal"
+],
+[
+90,
+null,
+"m",
+"Jean Claude (j) PARAUE",
+"normal"
+]
+]
+},
+{
+"id": "13395",
+"mandante": "AS T.HINANO",
+"visitante": "AS MIRA",
+"gm": 1,
+"gv": 2,
+"data": "2022-05-08",
+"gols": [
+[
+6,
+null,
+"m",
+"Tiaihau TEIHOTAATA",
+"normal"
+],
+[
+21,
+null,
+"v",
+"Allan HNYEIKONE",
+"normal"
+],
+[
+62,
+null,
+"v",
+"Allan HNYEIKONE",
+"normal"
+]
+]
+},
+{
+"id": "13555",
+"mandante": "AS DRAGON",
+"visitante": "AS T.PUNARUU",
+"gm": 2,
+"gv": 1,
+"data": "2022-06-09",
+"gols": [
+[
+59,
+null,
+"m",
+"Yannick VERO",
+"normal"
+],
+[
+69,
+null,
+"m",
+"Roonui TINIRAUARII",
+"normal"
+],
+[
+73,
+null,
+"v",
+"Moeterauri ROHI",
+"normal"
+]
+]
+},
+{
+"id": "13556",
+"mandante": "AS VENUS",
+"visitante": "AS PIRAE",
+"gm": 3,
+"gv": 1,
+"data": "2022-06-09",
+"gols": [
+[
+6,
+null,
+"v",
+"Matatia PAAMA",
+"normal"
+],
+[
+51,
+null,
+"m",
+"Tauhiti KECK",
+"normal"
+],
+[
+64,
+null,
+"m",
+"Rainui Alexis TZE - YU",
+"normal"
+],
+[
+83,
+null,
+"m",
+"Teaonui TEHAU",
+"normal"
+]
+]
+},
+{
+"id": "13557",
+"mandante": "AS JEUNESSE MARQUISIENNE",
+"visitante": "AS PUEU",
+"gm": 2,
+"gv": 2,
+"data": "2022-06-11",
+"gols": [
+[
+37,
+null,
+"v",
+"Tehotu DOOM",
+"normal"
+],
+[
+90,
+null,
+"m",
+"Julien VAIAGINA",
+"normal"
+],
+[
+91,
+null,
+"m",
+"Martial AH SCHA",
+"normal"
+],
+[
+120,
+null,
+"v",
+"Franck PAPAURA",
+"normal"
+]
+]
+},
+{
+"id": "13558",
+"mandante": "AS MIRA",
+"visitante": "AS T.F.C",
+"gm": 2,
+"gv": 3,
+"data": "2022-06-12",
+"gols": [
+[
+14,
+null,
+"m",
+"Allan HNYEIKONE",
+"normal"
+],
+[
+35,
+null,
+"v",
+"Timiona PARKER",
+"normal"
+],
+[
+53,
+null,
+"v",
+"Toahiti Luc RAVEA",
+"normal"
+],
+[
+63,
+null,
+"v",
+"Edson LEMAIRE",
+"normal"
+],
+[
+65,
+null,
+"m",
+"Manoah Edwin Kurt TEHEURA",
+"normal"
+]
+]
+},
+{
+"id": "13641",
+"mandante": "AS T.F.C",
+"visitante": "AS DRAGON",
+"gm": 0,
+"gv": 8,
+"data": "2022-07-02",
+"gols": [
+[
+32,
+null,
+"v",
+"Roonui TINIRAUARII",
+"normal"
+],
+[
+39,
+null,
+"v",
+"Francois MU",
+"normal"
+],
+[
+40,
+null,
+"v",
+"Roonui TINIRAUARII",
+"normal"
+],
+[
+69,
+null,
+"v",
+"Francois MU",
+"normal"
+],
+[
+74,
+null,
+"v",
+"Roonui TINIRAUARII",
+"normal"
+],
+[
+82,
+null,
+"v",
+"Roonui TINIRAUARII",
+"normal"
+],
+[
+84,
+null,
+"v",
+"Gervais CHAN KAT",
+"normal"
+],
+[
+87,
+null,
+"v",
+"Francois MU",
+"normal"
+]
+]
+},
+{
+"id": "13642",
+"mandante": "AS VENUS",
+"visitante": "AS PUEU",
+"gm": 4,
+"gv": 0,
+"data": "2022-07-02",
+"gols": [
+[
+10,
+null,
+"m",
+"Teaonui TEHAU",
+"normal"
+],
+[
+45,
+null,
+"m",
+"Rainui Alexis TZE - YU",
+"normal"
+],
+[
+48,
+null,
+"m",
+"Rainui Alexis TZE - YU",
+"normal"
+],
+[
+73,
+null,
+"m",
+"Teaonui TEHAU",
+"normal"
+]
+]
+},
+{
+"id": "13673",
+"mandante": "AS DRAGON",
+"visitante": "AS VENUS",
+"gm": 0,
+"gv": 2,
+"data": "2022-07-23",
+"gols": [
+[
+33,
+null,
+"v",
+"Roonui TEHAU",
+"normal"
+],
+[
+40,
+null,
+"v",
+"Teaonui TEHAU",
+"normal"
+]
+]
+}
+]

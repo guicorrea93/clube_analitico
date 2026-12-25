@@ -418,14 +418,24 @@ construídas no mesmo dia por um multiagente (um subagente por competição). **
    (finais "vit_m", sem artilheiros de 2020) e da tah-copa (ASPT = AS PTT). Carga OK nas 5. **O parecer de 24/12 está todo
    feito**, menos o que não tem fonte (NZL1-004, NZLC-005, FIJC-002, NZL2-009). Recado no fim de
    `docs/coleta/pedidos-oceania.md` ("Revisão de 24/12, parte 4").
-53. **Revisão de 25/12: D-228 e os consertos (ordem do Guilherme, 25/12: só consertos, nada de fase 4 até ele avisar).**
+53. **Revisão de 25/12: D-228 e os consertos (ordem do Guilherme, 25/12: só consertos, nada de fase 4 até ele avisar).** No GitHub (fcad2ea4).
    D-228: intervalo de datas = sem data, com "data entre X e Y/MM (a página dá só o intervalo)", em todas as competições
    (`rsssf_oce.intervalo`: "-", "/", ",", "&"; na linha de data, no título da rodada e no da fase); tah-copa igual; nzl-1 sem
    o 1º dia pelas linhas de cima; nzl-2 com a rodada e sem a data; cok-1 2009 com a data do ogol. RC5-209: os títulos com
    intervalo na nzl-copa (2 jogos no dia: 62 -> 0). RC5-211: sai o 2004-0102 repetido. NZLC-017: "[*] Additional play-off:"
    fecha a região (1971-0056). RC5-212: van-2 2018/19, duas datas do ogol (23/03 e 16/03). fij-1: "Nome (2)" nos autores (+78
-   gols). Carga OK nas 13. Recado no fim de `docs/coleta/pedidos-oceania.md` ("Revisão de 25/12"). Carga OK; avisos de mata-mata 47 -> 44. Recado no fim de `docs/coleta/pedidos-oceania.md`
-   ("Revisão de 24/12, parte 2").
+   gols). Carga OK nas 13. Recado no fim de `docs/coleta/pedidos-oceania.md` ("Revisão de 25/12").
+54. **Ajustes de 25/12: autores da FTF (Taiti) e artilheiros da nzl-1 (liberados pelo Guilherme, 25/12).** No GitHub
+   (hash a pôr). `comum-oceania/ftf_jogos.py`: a página de cada jogo da FTF (tps.ftf.pf/games/<id>/, cache em
+   `data/cache/ftf-tah/`, fora do git) dá os gols da cronologia (minuto, autor, gol contra, pênalti); o lado sai da mudança
+   do placar e a cronologia que não fecha com o placar fica de fora. Resumo por calendário em
+   `data/coleta/<slug>/ftf/gols_*.json`; o jogo do pacote casa pelo par de clubes, o placar e a temporada (mando e data
+   desempatam). tah-copa: +967 gols (186 jogos, 2016/17 a 2025). tah-1 (`baixar_ftf.py` novo, 10 calendários da Ligue 1
+   de 2015/16 a 2024/25): +4310 gols (835 jogos); 2015/16 só 27 de 84 páginas (as outras dão erro 500), 2022/23 e 2023/24
+   só a 1ª fase, 2025/26 sem calendário. tah-2: +4437 gols (860 jogos, pelo número do jogo do calendário). Em todos os
+   jogos a soma dos autores por lado = o placar. nzl-1: artilheiro de 2000 (Commins Menapi, Nelson Suburbs, 15: RSSSF +
+   Wikipédia + a soma dos autores); 1996/97 não fecha, 2001 sem a lista da liga nacional, 2011/12+ só a Wikipédia (D-75
+   pede duas). Carga OK nas 4. Recado no fim de `docs/coleta/pedidos-oceania.md` ("Ajustes de 25/12").
 
 ### Decisões do Guilherme (23/11)
 
@@ -776,7 +786,7 @@ Pesquisa: `coleta/comum-oceania/pesquisa-fase3-2026-12-22.md`. Decisões e núme
 - A "Coupe de Tahiti" paralela de 2001 a 2006 (outubro a dezembro) fica para a fase 4. Conflitos: vale a lista da RSSSF
   (a Wikipédia em francês põe em 2004 a final da outra copa e dá outro placar em 2001).
 - Temporada cruzada quando a edição cruza o ano (pelas datas); fontes de conferência: Wikipédia (fr, en de 2015/16 a
-  2020/21) e o calendário da FTF (tps.ftf.pf, 2016/17 a 2024/25; os autores dos gols da FTF ficam para depois).
+  2020/21) e o calendário da FTF (tps.ftf.pf, 2016/17 a 2024/25; os autores dos gols da FTF entraram em 25/12/2026, item 54).
 - Código: `ler.py` (TRECHOS, TROCA para os erros de digitação, a virada do ano nas datas, o calendário da FTF),
   `clubes_copa.py` e `importar.py`.
 

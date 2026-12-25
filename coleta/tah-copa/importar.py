@@ -29,6 +29,7 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 sys.path.append(str(AQUI.parent / "comum-oceania"))   # rsssf_oce.formato_incompleto
 import rsssf_oce  # noqa: E402
+import ftf_jogos  # noqa: E402
 RAIZ = AQUI.parent.parent
 sys.path.insert(0, str(AQUI))
 import clubes_copa as C  # noqa: E402
@@ -252,6 +253,8 @@ def main() -> None:
     lista, fr = L.lista_campeoes(), wiki_fr()
     anos = sorted(set(lista) | set(L.TRECHOS))
     ed_l, fa_l, pa_l, cl_l, co_l, resumo, sem_res_todos, difs, ftf_n = [], [], [], [], [], [], [], [], {}
+    # os autores dos gols das páginas de jogo da FTF (ftf_jogos.py; revisão de 25/12/2026)
+    ftf_gols, ftf_usados, go_l = ftf_jogos.carregar(L.DADOS / "ftf"), set(), []
     nomes: dict[str, dict[str, list[int]]] = defaultdict(lambda: defaultdict(list))
     for ano in anos:
         if ano in L.TRECHOS:
@@ -309,13 +312,19 @@ def main() -> None:
         gols = 0
         jogos_ord = sorted(jogos, key=lambda x: (ordem_fases.index(x.fase), x.data or "9", x.linha))
         for n, j in enumerate(jogos_ord, 1):
+            ref = f"rsssf:{j.pagina}:{j.linha}"
+            if j.especial in ("", "emp") and (r := ftf_jogos.casar(ftf_gols, C.clube, ano, j.mandante, j.visitante, j.gm, j.gv,
+                                                                    j.data, ftf_usados, f"{ano - 1}-{ano}")):
+                ref += f"|ftf:{r[0]}"
+                for lado, c in ((r[1], j.mandante), (r[2], j.visitante)):
+                    go_l += [[f"{ano}-{n:04d}", c, jog, mi, "" if ac is None else ac, tipo, "FTF"] for jog, mi, ac, tipo in lado]
             nomes[j.mandante][f"rsssf:{C.limpa(j.nome_m)}"].append(ano)
             nomes[j.visitante][f"rsssf:{C.limpa(j.nome_v)}"].append(ano)
             gols += (j.gm or 0) + (j.gv or 0)
             pa_l.append([f"{ano}-{n:04d}", temp, j.fase, "", "", j.data or "", "", j.mandante, j.visitante,
                          "" if j.gm is None else j.gm, "" if j.gv is None else j.gv, "" if j.pen_m is None else j.pen_m,
                          "" if j.pen_v is None else j.pen_v, j.especial, j.estadio, j.cidade, "", fonte,
-                         f"rsssf:{j.pagina}:{j.linha}", j.gols_texto, "; ".join(o for o in j.obs if o)])
+                         ref, j.gols_texto, "; ".join(o for o in j.obs if o)])
         for k, fz in enumerate(ordem_fases, 1):
             fa_l.append([temp, k, fz, "mata_mata", "", "ida_volta" if fz in ida_volta else "jogo_unico",
                          "ida e volta; empate no agregado: pênaltis" if fz in ida_volta else "jogo único"])
@@ -341,7 +350,8 @@ def main() -> None:
             obs.append("de 2001 a 2006 houve também uma \"Coupe de Tahiti\" de outubro a dezembro (fica de fora)")
         ed_l.append([temp, a_fim - 1 if cruza else ano, a_fim, f"Coupe de Polynésie {temp}", len(s) if ano in L.TRECHOS else "",
                      "", rsssf_oce.formato_incompleto(formato), camp, vice, "", "RSSSF + Wikipédia" + (" + FTF" if ano in ftf_n else ""), "; ".join(obs), ""])
-        co_l.append([temp, len(jogos), "", 0, 0, gols, 0, (f"FTF: {ftf_n[ano]} jogos casados; " if ano in ftf_n else "") +
+        n_autor = sum(1 for g in go_l if g[0].startswith(f"{ano}-"))   # gols com autor (FTF)
+        co_l.append([temp, len(jogos), "", 0, 0, gols, n_autor, (f"FTF: {ftf_n[ano]} jogos casados; " if ano in ftf_n else "") +
                      (f"sem resultado: {len(sem_res)}" if sem_res else "")])
         resumo.append((temp, len(jogos), gols, camp or "-", vice or "-", formato))
     _csv("edicoes.csv", ["temporada", "ano_inicio", "ano_fim", "nome_oficial", "num_clubes", "pontos_vitoria", "formato",
@@ -350,7 +360,7 @@ def main() -> None:
     _csv("partidas.csv", ["id", "temporada", "fase", "grupo", "rodada", "data", "hora", "mandante", "visitante", "gols_mandante",
                           "gols_visitante", "penaltis_mandante", "penaltis_visitante", "resultado_especial", "estadio", "cidade",
                           "publico", "fonte", "fonte_id", "gols_texto", "observacao"], pa_l)
-    _csv("gols.csv", ["partida_id", "clube", "jogador", "minuto", "acrescimo", "tipo", "fonte"], [])
+    _csv("gols.csv", ["partida_id", "clube", "jogador", "minuto", "acrescimo", "tipo", "fonte"], go_l)
     _csv("cartoes.csv", ["partida_id", "clube", "jogador", "minuto", "acrescimo", "cor", "fonte"], [])
     _csv("classificacao_final.csv", ["temporada", "posicao", "clube", "jogos", "vitorias", "empates", "derrotas", "gols_pro",
                                      "gols_contra", "pontos", "ajuste_pontos", "situacao", "fonte", "observacao"], cl_l)
@@ -419,8 +429,9 @@ def relatorio(resumo: list, sem_res: list[str], difs: list[str], n_clubes: int, 
             "## O que não deu para coletar", "",
             "- Até 1998, tudo menos o campeão e a final (e nem sempre a final); 1969/70 e 1970 completos.",
             "- 2000, 2001, 2002, 2011, 2012 e 2015 com parte dos jogos; a final de 2018/19 sem conferência na FTF.",
-            "- Autores dos gols (só em algumas finais, no `gols_texto`; a FTF tem os autores com minuto desde 2016/17, não "
-            "coletados), cartões e público.", ""]
+            "- Autores dos gols até 2015/16 (só em algumas finais, no `gols_texto`); de 2016/17 a 2024/25 vêm da página de cada "
+            "jogo da FTF (`coleta/comum-oceania/ftf_jogos.py`; resumo em `data/coleta/tah-copa/ftf/gols_*.json`), só onde a "
+            "cronologia fecha com o placar; cartões e público.", ""]
     RELATORIO.write_text("\n".join(out), encoding="utf-8")
 
 

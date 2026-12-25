@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 ## 1. O que temos
 
 - **Edições:** 79, de 1948 a 2025/26; 48 sem jogos.
-- **Jogos:** 2647 (2639 com placar); **gols:** 11748; **gols com autor:** 112 (1%); **cartões:** 0.
+- **Jogos:** 2647 (2639 com placar); **gols:** 11748; **gols com autor:** 4428 (38%); **cartões:** 0.
 - **Clubes:** 34; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 79 edições; **tabelas publicadas guardadas para conferência:** 413 linhas.
-- **No banco:** sim; **último commit do pacote:** fe0dc4e07.
+- **No banco:** sim; **último commit do pacote:** fcad2ea49.
 - **Observação da competição:** 1ª divisão do Taiti (Polinésia Francesa) de 1948 a 2025/26, uma edição por título, como na lista de campeões da RSSSF: Division d'Honneur, Division Fédérale (2003/04) e Ligue 1 (2008/09). A maioria das edições até 1998 tem só o campeão; jogos em 1968 (parte), 1969-1971 e de 1998/99 em diante (parte até 2004/05; 2011/12 só com as tabelas). Pontuação de 4 pontos por vitória, 2 por empate e 1 por derrota na maior parte dos anos recentes; a classificação traz os pontos oficiais.
 
 ## 2. Edições, fontes e regras
@@ -61,8 +61,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1980s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1990s | 11 | 24 | 33% | 0% | 75% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 10 | 798 | 77% | 0% | 100% | 0% | 0% | 0% | 4% | 0.0 |
-| 2010s | 10 | 896 | 100% | 0% | 99% | 0% | 0% | 0% | 0% | 0.0 |
-| 2020s | 6 | 770 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 2010s | 10 | 896 | 100% | 0% | 99% | 0% | 0% | 0% | 49% | 0.0 |
+| 2020s | 6 | 770 | 100% | 0% | 100% | 0% | 0% | 0% | 55% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na Oceania: nenhuma fonte em lote tem.
 
@@ -463,7 +463,7 @@ Uso: clube(nome, ano) -> nome de exibição (ou None). ano = ano de início da t
 ## 8. O que não deu para coletar
 
 - **Edições sem jogos** (48): 1948, 1949, 1950, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1967, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 2011/12.
-- **Décadas com menos da metade dos gols com autor:** 1960s, 1970s, 1990s, 2000s, 2010s, 2020s.
+- **Décadas com menos da metade dos gols com autor:** 1960s, 1970s, 1990s, 2000s, 2010s.
 - **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1960s, 1970s, 1990s, 2000s, 2010s, 2020s.
 - Árbitro e estatísticas de jogo: nenhuma fonte em lote.
 
@@ -481,6 +481,7 @@ Código em `coleta/tah-1/`:
 | Arquivo | O que faz |
 |---|---|
 | `autores.py` | Separa os autores dos gols do texto da RSSSF ("Mark Elrick 78', 95' - Jeremy Seales 1'") em gols, um por linha. |
+| `baixar_ftf.py` | Baixa do site da FTF (tps.ftf.pf, aberto sem login) o calendário da 1ª divisão do Taiti ("Ligue 1"), de 2015/16 a |
 | `baixar_ogol.py` | Baixa os calendários do ogol da liga do Taiti ("Liga Taiti", competição 752) para data/cache/ogol-tah-1/ e grava o resumo |
 | `baixar_rsssf.py` | Baixa as páginas da RSSSF do Taiti para data/coleta/tah-1/rsssf/ (lista de campeões e as páginas por temporada que ela |
 | `baixar_wikipedia.py` | Baixa o wikitexto da Wikipédia em inglês sobre a liga do Taiti para data/coleta/tah-1/wikipedia/: a página da liga |
@@ -496,6 +497,7 @@ Código em `coleta/tah-1/`:
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 
 ```
+python coleta/tah-1/baixar_ftf.py
 python coleta/tah-1/baixar_ogol.py
 python coleta/tah-1/baixar_rsssf.py
 python coleta/tah-1/baixar_wikipedia.py

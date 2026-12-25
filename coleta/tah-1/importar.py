@@ -24,6 +24,16 @@ sys.path.insert(0, str(AQUI))
 import autores  # noqa: E402
 import conferir as conf  # noqa: E402
 import rsssf_oce  # noqa: E402
+import ftf_jogos  # noqa: E402
+
+
+def _clube_ftf():
+    """Os nomes da FTF ("AS O.M", "AS J.T") pelas regras da tah-copa, que caem nas da tah-1 (clubes_copa.clube)."""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("clubes_copa_tah", AQUI.parent / "tah-copa" / "clubes_copa.py")
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    return m.clube
 from clubes_tah import CLUBES, clube  # noqa: E402
 from edicoes import EDICOES, FINAL, LIGA, PACOTE, PASTA_DADOS, REBAIX, RELATORIO, SEMI, SLUG, TITULO, UNICA, Edicao  # noqa: E402
 from explicacoes import EXPLICACOES  # noqa: E402
@@ -260,6 +270,8 @@ def gravar(eds: list[dict]) -> None:
     PACOTE.mkdir(parents=True, exist_ok=True)
     nomes_fonte: dict[str, dict[str, list[int]]] = defaultdict(lambda: defaultdict(list))
     ed_l, fa_l, pa_l, go_l, cl_l, tp_l, co_l = [], [], [], [], [], [], []
+    # os autores dos gols das páginas de jogo da FTF, 2015/16 em diante, onde a RSSSF não dá (revisão de 25/12/2026)
+    ftf_gols, ftf_usados, clube_ftf = ftf_jogos.carregar(PASTA_DADOS / "ftf"), set(), _clube_ftf()
     cps = campeoes()
     for d in eds:
         e = d["e"]
@@ -293,6 +305,13 @@ def gravar(eds: list[dict]) -> None:
                         go_l.append([pid, clube_gol, jog, mi if mi is not None else "", ac or "", tipo, "RSSSF"])
                 n_autor += gm + gv
             fid = f"rsssf:{j.pagina}:{j.linha}" + (f"|ogol:{j.ogol_id}" if getattr(j, "ogol_id", None) else "")
+            if not sep and not esp and e.ano_inicio >= 2015 and (r := ftf_jogos.casar(ftf_gols, clube_ftf, e.ano_inicio, j.mandante,
+                                                                                      j.visitante, gm, gv, j.data, ftf_usados,
+                                                                                      f"{e.ano_inicio}-{e.ano_inicio + 1}")):
+                fid += f"|ftf:{r[0]}"
+                for lado, clube_gol in ((r[1], j.mandante), (r[2], j.visitante)):
+                    go_l += [[pid, clube_gol, jog, mi, "" if ac is None else ac, tipo, "FTF"] for jog, mi, ac, tipo in lado]
+                n_autor += gm + gv
             pa_l.append([pid, e.temporada, j.fase, j.grupo, j.rodada or "", j.data or "", "", j.mandante, j.visitante,
                          "" if gm is None else gm, "" if gv is None else gv, "" if j.pen_m is None else j.pen_m,
                          "" if j.pen_v is None else j.pen_v, esp, j.local or "", "", "", "RSSSF", fid,
@@ -387,7 +406,10 @@ def relatorio(eds: list[dict]) -> None:
            "- **Wikipédia em inglês** (`data/coleta/tah-1/wikipedia/`, `baixar_wikipedia.py`): segunda fonte do campeão (lista da "
            "página \"Tahiti Ligue 1\", que copia uma versão antiga da RSSSF).",
            "- **ogol** (`data/coleta/tah-1/ogol/`, cache em `data/cache/ogol-tah-1/`, `baixar_ogol.py`): jogos de 2012/13 e 2013/14 "
-           "(playoff), 2021/22 e 2023/24; nas outras edições só o campeão.", "",
+           "(playoff), 2021/22 e 2023/24; nas outras edições só o campeão.",
+           "- **FTF** (`data/coleta/tah-1/ftf/`, `baixar_ftf.py`; páginas dos jogos em `data/cache/ftf-tah/`, `ftf_jogos.py`): "
+           "os autores dos gols (com o minuto) de 2015/16 a 2024/25, nos jogos em que a RSSSF não os dá e a cronologia da "
+           "página do jogo fecha com o placar; o jogo é casado pelo par de clubes e o placar (revisão de 25/12/2026).", "",
            "## Correções e decisões", ""]
     for k, (a, b, m) in ex.CONSERTA_TEXTO.items():
         out.append(f"- `{k[0]}`, linha {k[1]}: \"{a}\" -> \"{b}\": {m}.")
@@ -407,6 +429,9 @@ def relatorio(eds: list[dict]) -> None:
     out += ["", "## O que não deu para coletar", "",
             "- Jogos e tabelas de 1948-1967, 1972-1998 (só o campeão; o vice em 8 anos): nenhuma fonte aberta.",
             "- Jogos de 1998/99 a 2004/05 só em parte (muitos só com \"venceu\"/\"perdeu\"), de 2010/11 (playoff) e de 2011/12.",
+            "- Autores dos gols até 2014/15 (salvo os poucos da RSSSF), de 2025/26 (o calendário da FTF não foi achado), de "
+            "2015/16 (a FTF deu erro em 57 das 84 páginas de jogo do calendário), das fases finais de 2022/23 e 2023/24 (a FTF só tem a "
+            "1ª fase) e dos jogos em que a cronologia da FTF não fecha com o placar.",
             "- Hora, estádio, público, cartões e artilheiros.", ""]
     RELATORIO.write_text("\n".join(out), encoding="utf-8")
 

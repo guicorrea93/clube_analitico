@@ -1,0 +1,1228 @@
+[
+{
+"id": "14341",
+"mandante": "AS O.M",
+"visitante": "AS EXCELSIOR",
+"gm": 4,
+"gv": 1,
+"data": "2023-02-10",
+"gols": [
+[
+20,
+null,
+"m",
+"Heiarii HUAATUA",
+"normal"
+],
+[
+64,
+null,
+"m",
+"Orai PIOKOE",
+"normal"
+],
+[
+75,
+null,
+"m",
+"Malam Teiki RICHMOND",
+"normal"
+],
+[
+87,
+null,
+"v",
+"Punua Teriihaoa-hanere TETUAITEROI",
+"contra"
+],
+[
+89,
+null,
+"m",
+"Ricky TETUAROA",
+"normal"
+]
+]
+},
+{
+"id": "14342",
+"mandante": "AS CENTRAL",
+"visitante": "AS ARUE",
+"gm": 10,
+"gv": 1,
+"data": "2023-02-10",
+"gols": [
+[
+2,
+null,
+"m",
+"Allan HNYEIKONE",
+"normal"
+],
+[
+5,
+null,
+"m",
+"Nohoarii Iete DEANE",
+"contra"
+],
+[
+12,
+null,
+"v",
+"Reihia THUNOT",
+"normal"
+],
+[
+14,
+null,
+"m",
+"Allan HNYEIKONE",
+"normal"
+],
+[
+45,
+null,
+"m",
+"Eranio YAKEULA",
+"normal"
+],
+[
+67,
+null,
+"m",
+"Yorick Philippe Ono WADEHNANE",
+"normal"
+],
+[
+68,
+null,
+"m",
+"Roberto REVA",
+"normal"
+],
+[
+70,
+null,
+"m",
+"Allan HNYEIKONE",
+"normal"
+],
+[
+74,
+null,
+"m",
+"Allan HNYEIKONE",
+"normal"
+],
+[
+79,
+null,
+"m",
+"Fred TISSOT",
+"normal"
+],
+[
+85,
+null,
+"m",
+"Yorick Philippe Ono WADEHNANE",
+"normal"
+]
+]
+},
+{
+"id": "14346",
+"mandante": "AS TOHIE'A",
+"visitante": "AS J.T",
+"gm": 2,
+"gv": 0,
+"data": "2023-02-11",
+"gols": [
+[
+3,
+null,
+"m",
+"Herehaunui Tarepa Gerard FERRAND",
+"normal"
+],
+[
+55,
+null,
+"m",
+"Lorenzo KOKAUANI",
+"normal"
+]
+]
+},
+{
+"id": "14343",
+"mandante": "AS JEUNESSE MARQUISIENNE",
+"visitante": "AS DRAGON",
+"gm": 1,
+"gv": 5,
+"data": "2023-02-11",
+"gols": [
+[
+8,
+null,
+"v",
+"Gervais CHAN KAT",
+"normal"
+],
+[
+17,
+null,
+"v",
+"Gervais CHAN KAT",
+"normal"
+],
+[
+30,
+null,
+"v",
+"Roonui TINIRAUARII",
+"normal"
+],
+[
+40,
+null,
+"m",
+"Nelson FOURNIER",
+"normal"
+],
+[
+46,
+null,
+"v",
+"Roonui TINIRAUARII",
+"normal"
+],
+[
+63,
+null,
+"v",
+"Manuarii HAUATA",
+"normal"
+]
+]
+},
+{
+"id": "14344",
+"mandante": "AS SAMINE",
+"visitante": "AS TEFANA",
+"gm": 2,
+"gv": 3,
+"data": "2023-02-11",
+"gols": [
+[
+45,
+null,
+"v",
+"Tauatua LUCAS",
+"normal"
+],
+[
+45,
+null,
+"m",
+"Teriimana TAIRIO",
+"normal"
+],
+[
+46,
+null,
+"m",
+"Dick Ephraim TEIPOARII",
+"normal"
+],
+[
+57,
+null,
+"v",
+"Viritua TIAIHO",
+"normal"
+],
+[
+90,
+null,
+"v",
+"Kavai'ei MORGANT",
+"normal"
+]
+]
+},
+{
+"id": "14345",
+"mandante": "TEAM MATO",
+"visitante": "AS PIRAE",
+"gm": 0,
+"gv": 17,
+"data": "2023-02-11",
+"gols": [
+[
+4,
+null,
+"v",
+"Benoit MATHON",
+"normal"
+],
+[
+6,
+null,
+"v",
+"Benoit MATHON",
+"normal"
+],
+[
+14,
+null,
+"v",
+"Desire NGIAMBA",
+"normal"
+],
+[
+17,
+null,
+"v",
+"Benoit MATHON",
+"normal"
+],
+[
+24,
+null,
+"v",
+"Heirauarii SALEM",
+"normal"
+],
+[
+29,
+null,
+"v",
+"Benoit MATHON",
+"normal"
+],
+[
+41,
+null,
+"v",
+"Benoit MATHON",
+"normal"
+],
+[
+48,
+null,
+"v",
+"Benoit MATHON",
+"normal"
+],
+[
+54,
+null,
+"v",
+"Sandro Manu TAU",
+"normal"
+],
+[
+57,
+null,
+"v",
+"Benoit MATHON",
+"normal"
+],
+[
+58,
+null,
+"v",
+"Heirauarii SALEM",
+"normal"
+],
+[
+62,
+null,
+"v",
+"Sandro Manu TAU",
+"normal"
+],
+[
+63,
+null,
+"v",
+"Donavan BOUREBARE",
+"normal"
+],
+[
+70,
+null,
+"v",
+"Heirauarii SALEM",
+"normal"
+],
+[
+75,
+null,
+"v",
+"Tamatoa TETAUIRA",
+"normal"
+],
+[
+83,
+null,
+"v",
+"Yohann TIHONI",
+"normal"
+],
+[
+85,
+null,
+"v",
+"Sandro Manu TAU",
+"normal"
+]
+]
+},
+{
+"id": "14347",
+"mandante": "AS MIRA",
+"visitante": "AS PAPENOO",
+"gm": 2,
+"gv": 4,
+"data": "2023-02-12",
+"gols": [
+[
+2,
+null,
+"m",
+"Teihoarii TAMA",
+"normal"
+],
+[
+16,
+null,
+"v",
+"Levy TUHARIUA",
+"normal"
+],
+[
+18,
+null,
+"v",
+"Levy TUHARIUA",
+"normal"
+],
+[
+33,
+null,
+"v",
+"Magnao RIARIA",
+"normal"
+],
+[
+55,
+null,
+"m",
+"Mihirau David Heaven GERMAIN",
+"normal"
+],
+[
+80,
+null,
+"v",
+"Levy TUHARIUA",
+"normal"
+]
+]
+},
+{
+"id": "14349",
+"mandante": "AS T.F.C",
+"visitante": "AS T.HINANO",
+"gm": 4,
+"gv": 0,
+"data": "2023-02-12",
+"gols": [
+[
+10,
+null,
+"m",
+"Timiona PARKER",
+"normal"
+],
+[
+30,
+null,
+"m",
+"Tahuhuterani Daphnis TIRAO",
+"normal"
+],
+[
+55,
+null,
+"m",
+"Tanaoa HIOE",
+"normal"
+],
+[
+63,
+null,
+"m",
+"Timiona PARKER",
+"normal"
+]
+]
+},
+{
+"id": "14348",
+"mandante": "AS T.TAHITI",
+"visitante": "AS T.ANANI",
+"gm": 8,
+"gv": 0,
+"data": "2023-02-12",
+"gols": [
+[
+15,
+null,
+"m",
+"Manariitehauroa PORLIER",
+"normal"
+],
+[
+30,
+null,
+"m",
+"Manariitehauroa PORLIER",
+"normal"
+],
+[
+42,
+null,
+"m",
+"Manariitehauroa PORLIER",
+"normal"
+],
+[
+45,
+null,
+"m",
+"Ronald Bruno Wilfred Heiarii TERAIHAROA",
+"normal"
+],
+[
+54,
+null,
+"m",
+"Stephane Ernest ADLOFF",
+"normal"
+],
+[
+66,
+null,
+"m",
+"Tehani Jean-jacques PORLIER",
+"normal"
+],
+[
+76,
+null,
+"m",
+"Manariitehauroa PORLIER",
+"normal"
+],
+[
+85,
+null,
+"m",
+"Manariitehauroa PORLIER",
+"normal"
+]
+]
+},
+{
+"id": "14350",
+"mandante": "AS MATAIEA",
+"visitante": "AS T.TAPUHUTE",
+"gm": 1,
+"gv": 3,
+"data": "2023-02-12",
+"gols": [
+[
+22,
+null,
+"v",
+"Junior TIAOAO",
+"normal"
+],
+[
+35,
+null,
+"m",
+"Teva ZAVERONI",
+"normal"
+],
+[
+57,
+null,
+"v",
+"Teanui EL-HADJ-KADDOUR",
+"normal"
+],
+[
+59,
+null,
+"v",
+"Teraupoo Jens TEPA",
+"normal"
+]
+]
+},
+{
+"id": "14351",
+"mandante": "AS TEAM FAEHIRI",
+"visitante": "AS VENUS",
+"gm": 0,
+"gv": 4,
+"data": "2023-02-18",
+"gols": [
+[
+10,
+null,
+"v",
+"Teaonui TEHAU",
+"normal"
+],
+[
+12,
+null,
+"v",
+"Teaonui TEHAU",
+"normal"
+],
+[
+19,
+null,
+"v",
+"Teaonui TEHAU",
+"normal"
+],
+[
+83,
+null,
+"v",
+"Steeve PAVAOUAU",
+"contra"
+]
+]
+},
+{
+"id": "14760",
+"mandante": "AS TEFANA",
+"visitante": "AS HITIA'A",
+"gm": 13,
+"gv": 0,
+"data": "2023-04-06",
+"gols": [
+[
+9,
+null,
+"m",
+"Kevin OSEI",
+"normal"
+],
+[
+10,
+null,
+"m",
+"Honoura Keanu MARAETEFAU",
+"normal"
+],
+[
+17,
+null,
+"m",
+"Teikiukumoana Robert AH SAM",
+"normal"
+],
+[
+19,
+null,
+"m",
+"Teikiukumoana Robert AH SAM",
+"normal"
+],
+[
+25,
+null,
+"m",
+"Kevin OSEI",
+"normal"
+],
+[
+32,
+null,
+"m",
+"Manatini SIENNE",
+"normal"
+],
+[
+39,
+null,
+"m",
+"Honoura Keanu MARAETEFAU",
+"normal"
+],
+[
+43,
+null,
+"m",
+"Honoura Keanu MARAETEFAU",
+"normal"
+],
+[
+47,
+null,
+"m",
+"Viritua TIAIHO",
+"normal"
+],
+[
+49,
+null,
+"m",
+"Kevin OSEI",
+"normal"
+],
+[
+59,
+null,
+"m",
+"Teikiukumoana Robert AH SAM",
+"normal"
+],
+[
+68,
+null,
+"m",
+"Sylvain GRAGLIA",
+"normal"
+],
+[
+70,
+null,
+"m",
+"Farearii Kevin Taneroo TUTEINA",
+"normal"
+]
+]
+},
+{
+"id": "14761",
+"mandante": "AS O.M",
+"visitante": "AS VENUS",
+"gm": 0,
+"gv": 2,
+"data": "2023-04-06",
+"gols": [
+[
+2,
+null,
+"v",
+"Teaonui TEHAU",
+"normal"
+],
+[
+22,
+null,
+"v",
+"Hikutini Teihoarii TAMARII",
+"normal"
+]
+]
+},
+{
+"id": "14762",
+"mandante": "AS T.F.C",
+"visitante": "AS T.TAPUHUTE",
+"gm": 2,
+"gv": 4,
+"data": "2023-04-08",
+"gols": [
+[
+10,
+null,
+"v",
+"Junior TIAOAO",
+"normal"
+],
+[
+42,
+null,
+"v",
+"Junior TIAOAO",
+"normal"
+],
+[
+45,
+null,
+"m",
+"Tanaoa HIOE",
+"normal"
+],
+[
+49,
+null,
+"v",
+"Junior TIAOAO",
+"normal"
+],
+[
+64,
+null,
+"m",
+"Clement Vaiarii TEHAHE",
+"normal"
+],
+[
+72,
+null,
+"v",
+"Teanui EL-HADJ-KADDOUR",
+"normal"
+]
+]
+},
+{
+"id": "14763",
+"mandante": "AS PAPENOO",
+"visitante": "AS TOHIE'A",
+"gm": 1,
+"gv": 3,
+"data": "2023-04-08",
+"gols": [
+[
+27,
+null,
+"v",
+"Herehaunui Tarepa Gerard FERRAND",
+"normal"
+],
+[
+30,
+null,
+"v",
+"Herehaunui Tarepa Gerard FERRAND",
+"normal"
+],
+[
+55,
+null,
+"v",
+"Herehaunui Tarepa Gerard FERRAND",
+"normal"
+],
+[
+61,
+null,
+"m",
+"Levy TUHARIUA",
+"normal"
+]
+]
+},
+{
+"id": "14764",
+"mandante": "AS T.TEMANAVA",
+"visitante": "AS MANU URA",
+"gm": 1,
+"gv": 2,
+"data": "2023-04-09",
+"gols": [
+[
+16,
+null,
+"m",
+"Rainui Alexis TZE - YU",
+"normal"
+],
+[
+22,
+null,
+"v",
+"Moana TAERO",
+"normal"
+],
+[
+88,
+null,
+"v",
+"Teiki TANATA",
+"normal"
+]
+]
+},
+{
+"id": "14765",
+"mandante": "AS T.TAHITI",
+"visitante": "AS T.PUNARUU",
+"gm": 2,
+"gv": 3,
+"data": "2023-04-09",
+"gols": [
+[
+7,
+null,
+"m",
+"Manariitehauroa PORLIER",
+"normal"
+],
+[
+37,
+null,
+"m",
+"Tane FAARAHIA",
+"normal"
+],
+[
+53,
+null,
+"v",
+"Keanu Bruno MOOROA",
+"normal"
+],
+[
+58,
+null,
+"v",
+"Keanu Bruno MOOROA",
+"normal"
+],
+[
+90,
+null,
+"v",
+"Luciano MAITI",
+"normal"
+]
+]
+},
+{
+"id": "14767",
+"mandante": "AS PIRAE",
+"visitante": "AS PUEU",
+"gm": 3,
+"gv": 2,
+"data": "2023-04-11",
+"gols": [
+[
+8,
+null,
+"m",
+"Desire NGIAMBA",
+"normal"
+],
+[
+65,
+null,
+"m",
+"Tehotu Louis GITTON",
+"normal"
+],
+[
+76,
+null,
+"m",
+"Sandro Manu TAU",
+"normal"
+],
+[
+85,
+null,
+"v",
+"Franck PAPAURA",
+"normal"
+],
+[
+90,
+null,
+"v",
+"Franck PAPAURA",
+"normal"
+]
+]
+},
+{
+"id": "14766",
+"mandante": "AS CENTRAL",
+"visitante": "AS DRAGON",
+"gm": 1,
+"gv": 1,
+"data": "2023-04-11",
+"gols": [
+[
+14,
+null,
+"m",
+"Jess HOROI",
+"normal"
+],
+[
+30,
+null,
+"v",
+"Heremataarii HATITIO",
+"contra"
+]
+]
+},
+{
+"id": "14990",
+"mandante": "AS T.PUNARUU",
+"visitante": "AS MANU URA",
+"gm": 1,
+"gv": 2,
+"data": "2023-06-24",
+"gols": [
+[
+40,
+null,
+"v",
+"Smith TINO",
+"normal"
+],
+[
+70,
+null,
+"m",
+"Luciano MAITI",
+"normal"
+],
+[
+83,
+null,
+"v",
+"Monakea FULLER",
+"normal"
+]
+]
+},
+{
+"id": "14991",
+"mandante": "AS TEFANA",
+"visitante": "AS CENTRAL",
+"gm": 2,
+"gv": 2,
+"data": "2023-06-24",
+"gols": [
+[
+5,
+null,
+"v",
+"William VOIRIN",
+"normal"
+],
+[
+27,
+null,
+"v",
+"Jess HOROI",
+"normal"
+],
+[
+56,
+null,
+"m",
+"Viritua TIAIHO",
+"normal"
+],
+[
+90,
+null,
+"m",
+"Viritua TIAIHO",
+"normal"
+]
+]
+},
+{
+"id": "14992",
+"mandante": "AS TOHIE'A",
+"visitante": "AS PIRAE",
+"gm": 1,
+"gv": 3,
+"data": "2023-06-25",
+"gols": [
+[
+9,
+null,
+"v",
+"Ariiura LABASTE",
+"normal"
+],
+[
+18,
+null,
+"v",
+"Tamatoa TETAUIRA",
+"normal"
+],
+[
+67,
+null,
+"v",
+"Yohann TIHONI",
+"normal"
+],
+[
+90,
+null,
+"m",
+"Herehaunui Tarepa Gerard FERRAND",
+"normal"
+]
+]
+},
+{
+"id": "14993",
+"mandante": "AS T.TAPUHUTE",
+"visitante": "AS VENUS",
+"gm": 0,
+"gv": 5,
+"data": "2023-06-25",
+"gols": [
+[
+7,
+null,
+"v",
+"Kevin BARBE",
+"normal"
+],
+[
+22,
+null,
+"v",
+"Raiamanu TETAUIRA",
+"normal"
+],
+[
+26,
+null,
+"v",
+"Kevin BARBE",
+"normal"
+],
+[
+36,
+null,
+"v",
+"Roonui TEHAU",
+"normal"
+],
+[
+57,
+null,
+"v",
+"Roonui TEHAU",
+"normal"
+]
+]
+},
+{
+"id": "15146",
+"mandante": "AS MANU URA",
+"visitante": "AS CENTRAL",
+"gm": 1,
+"gv": 3,
+"data": "2023-06-30",
+"gols": [
+[
+34,
+null,
+"v",
+"Jess HOROI",
+"normal"
+],
+[
+49,
+null,
+"v",
+"Keanau GREIG",
+"normal"
+],
+[
+65,
+null,
+"m",
+"Tehaamaru MARAETEFAU",
+"normal"
+],
+[
+79,
+null,
+"v",
+"Allan HNYEIKONE",
+"normal"
+]
+]
+},
+{
+"id": "15147",
+"mandante": "AS PIRAE",
+"visitante": "AS VENUS",
+"gm": 5,
+"gv": 0,
+"data": "2023-06-30",
+"gols": [
+[
+14,
+null,
+"m",
+"Ariiura LABASTE",
+"normal"
+],
+[
+31,
+null,
+"m",
+"Heirauarii SALEM",
+"normal"
+],
+[
+55,
+null,
+"m",
+"Tehotu Louis GITTON",
+"normal"
+],
+[
+75,
+null,
+"m",
+"Thibault PITO",
+"normal"
+],
+[
+86,
+null,
+"m",
+"Teimanaiterai Karel PATER",
+"normal"
+]
+]
+},
+{
+"id": "15155",
+"mandante": "AS CENTRAL",
+"visitante": "AS PIRAE",
+"gm": 0,
+"gv": 1,
+"data": "2023-07-07",
+"gols": [
+[
+41,
+null,
+"v",
+"Tehotu Louis GITTON",
+"normal"
+]
+]
+}
+]

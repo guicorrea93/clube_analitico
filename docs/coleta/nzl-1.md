@@ -132,4 +132,4 @@ Gerado por `python coleta/nzl-1/importar.py`. Pacote em `data/coleta/nzl-1/pacot
 - Data dos jogos de 1970-1995 (matrizes) e das ligas regionais de 2022-2024 (matriz da Wikipédia).
 - Hora, estádio, público e cartões: nenhuma fonte aberta para a liga inteira (em 2026, só o estádio da final).
 - Playoff de acesso à liga de 2027 (3 jogos em setembro de 2026: Christchurch United 3-0 Western Suburbs, Western Suburbs 1-1 Western Springs, Western Springs 2-0 Christchurch United; Western Springs promovido): fora, como os playoffs de acesso dos outros anos.
-- Artilheiros: a RSSSF lista só em algumas temporadas; fica para depois.
+- Artilheiros: só 2000, com duas fontes que fecham (D-75: a lista da RSSSF, a da Wikipédia e a soma dos autores); 1996/97 não fecha, 2001 não tem a lista da liga nacional e de 2011/12 em diante só a Wikipédia tem a lista.

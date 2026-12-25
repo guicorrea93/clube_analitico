@@ -144,4 +144,4 @@ Gerado por `python coleta/tah-copa/importar.py`. Pacote em `data/coleta/tah-copa
 
 - Até 1998, tudo menos o campeão e a final (e nem sempre a final); 1969/70 e 1970 completos.
 - 2000, 2001, 2002, 2011, 2012 e 2015 com parte dos jogos; a final de 2018/19 sem conferência na FTF.
-- Autores dos gols (só em algumas finais, no `gols_texto`; a FTF tem os autores com minuto desde 2016/17, não coletados), cartões e público.
+- Autores dos gols até 2015/16 (só em algumas finais, no `gols_texto`); de 2016/17 a 2024/25 vêm da página de cada jogo da FTF (`coleta/comum-oceania/ftf_jogos.py`; resumo em `data/coleta/tah-copa/ftf/gols_*.json`), só onde a cronologia fecha com o placar; cartões e público.

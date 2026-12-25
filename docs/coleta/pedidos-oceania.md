@@ -1909,3 +1909,38 @@ na 1ª fase e o Ultimate NZ Soccer dá folga e 0-2 com o Technical na 2ª (a cop
 7. **Ids corrigidos (para a revisão reconferir):** RC5-167, RC5-210, RC5-209, RC5-211, NZLC-017, RC5-212 e o fij-1 2008
    Navua 5-0 Nasinu.
 8. **Próxima:** a revisão reconfere. A fase 4 só com o aviso do Guilherme.
+
+## Ajustes de 25/12: autores da FTF e artilheiros da nzl-1 — 25/12/2026
+
+Ajustes liberados pelo Guilherme em 25/12 ("pode fazer esses ajustes"), pelo aviso da revisão de 25/12 (só o que tem prova
+e fecha com a fonte; nada muda campeão, vice ou títulos).
+
+1. **O que foi feito:**
+   - **Autores dos gols do Taiti pela FTF.** Código novo `coleta/comum-oceania/ftf_jogos.py`. A página de cada jogo da FTF
+     (tps.ftf.pf/games/<id>/, aberta) traz na cronologia cada gol com o minuto, o placar depois do gol e o autor ("marque
+     contre son camp" = gol contra, que fica com o time que ganhou o gol). O lado sai da mudança do placar; se a
+     cronologia não fecha com o placar final, o jogo fica sem os autores. O jogo do pacote casa com o da FTF pelo par de
+     clubes, o placar e a temporada (mando e data desempatam). Em todos os jogos casados, a soma dos autores de cada lado
+     é igual ao placar.
+     - tah-copa: +967 gols com autor, 186 jogos, de 2016/17 a 2025.
+     - tah-1: +4.310 gols com autor, 835 jogos, de 2015/16 a 2024/25 (`coleta/tah-1/baixar_ftf.py` novo, com os 10
+       calendários da Ligue 1). Só onde a RSSSF não dá os autores.
+     - tah-2: +4.437 gols com autor, 860 jogos, de 2015/16 a 2025/26 (o jogo vem da FTF; casa pelo número do jogo).
+   - **Artilheiro da nzl-1 de 2000:** Commins Menapi (Nelson Suburbs), 15 gols. Duas fontes (RSSSF nz00 e Wikipédia em
+     inglês) e a soma dos autores da fase de liga do pacote dão o mesmo (D-75).
+2. **Commit:** "Coleta Oceania: ajustes de 25/12 (autores da FTF e artilheiro da nzl-1)".
+3. **Teste de carga:** OK nos dois testes, nas 4 que mudaram (tah-1, tah-2, tah-copa, nzl-1).
+4. **Pedidos ao banco e ao painel (agente 1):** recarregar tah-1, tah-2, tah-copa e nzl-1 (gols.csv; partidas.csv só no
+   fonte_id, com "|ftf:<id>"; nzl-1 só artilheiros.csv).
+5. **Decisões do agente:** o gol contra fica com o time que ganhou o gol, com o nome de quem o fez (como nos outros
+   pacotes); a cronologia que não fecha com o placar não entra (nada de autores pela metade).
+6. **Ainda não feito (com o motivo):**
+   - tah-1 2015/16: só 27 das 84 páginas de jogo abriram (as outras dão erro 500 no site da FTF).
+   - tah-1 2022/23 e 2023/24: a FTF só tem a 1ª fase (66 jogos); 2025/26: o calendário da Ligue 1 não foi achado.
+   - Jogos em que a cronologia da FTF não fecha com o placar: ficam sem autores.
+   - Artilheiros da nzl-1: 1996/97 (a soma dos autores não fecha com a lista da RSSSF: S Mack com 12 fora da lista, 7
+     autores faltando), 2001 (a RSSSF não tem a lista da liga nacional) e 2011/12 em diante (só a Wikipédia; a D-75 pede
+     duas fontes).
+7. **Ligas prontas para a 1ª revisão:** nenhuma nova (as 31 da Oceania já tiveram a 1ª revisão). Para reconferir: os
+   autores da FTF nas três do Taiti e o artilheiro de 2000 da nzl-1.
+8. **Próxima:** a revisão reconfere. A fase 4 só com o aviso do Guilherme.

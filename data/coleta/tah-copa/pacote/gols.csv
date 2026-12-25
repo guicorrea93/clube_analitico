@@ -1,1 +1,968 @@
 partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+2017-0001,AS Aorai,Andre Teikihakaupoko,3,,normal,FTF
+2017-0001,AS Aorai,Andre Teikihakaupoko,52,,normal,FTF
+2017-0001,AS Aorai,Milton Aka,77,,normal,FTF
+2017-0001,AS Aorai,Christophe Gendron,85,,normal,FTF
+2017-0001,AS Aorai,Andre Teikihakaupoko,91,,normal,FTF
+2017-0001,AS Papara,Kevin Tapatoa,66,,normal,FTF
+2017-0002,AS Tamarii Punaruu,Joel Manaia,14,,normal,FTF
+2017-0002,AS Tamarii Punaruu,Teddy Munanui Mihuraa,38,,normal,FTF
+2017-0002,AS Teva FC,Tohiri Bougues,13,,normal,FTF
+2017-0002,AS Teva FC,Nehei Greig Tuaiva,36,,normal,FTF
+2017-0003,AS Tiare Tahiti,Karl Firiapu,4,,normal,FTF
+2017-0003,AS Tiare Tahiti,Tevairoa Tehuritaua,43,,normal,FTF
+2017-0003,AS Tiare Tahiti,Tevaihau Tehuritaua,83,,normal,FTF
+2017-0003,AS Tiare Tahiti,Tevaihau Tehuritaua,85,,normal,FTF
+2017-0003,AS Tiare Tahiti,Rainui Nordman,88,,normal,FTF
+2017-0004,AS Tiare Hinano,Teiki Vaea,54,,normal,FTF
+2017-0004,AS Tiare Hinano,Teiki Vaea,58,,normal,FTF
+2017-0004,AS Tiare Hinano,Ariinui Metua,91,,normal,FTF
+2017-0005,AS Manu-Ura,Hitiau Reid,83,,normal,FTF
+2017-0005,AS Taiarapu,Peter Babka,7,,normal,FTF
+2017-0006,Central Sport,Diego Cifuentes Barberis,20,,normal,FTF
+2017-0006,Central Sport,Valdo Yakeula,38,,normal,FTF
+2017-0006,Central Sport,Jay Warren,57,,normal,FTF
+2017-0007,AS Teva FC,Ariiura Leado Siejidr,69,,normal,FTF
+2017-0007,AS Tamarii Temanava,Marii Taurua,12,,normal,FTF
+2017-0007,AS Tamarii Temanava,Patua Tetuanui,20,,normal,FTF
+2017-0007,AS Tamarii Temanava,Marii Taurua,26,,normal,FTF
+2017-0007,AS Tamarii Temanava,Heinrick Pater,38,,normal,FTF
+2017-0007,AS Tamarii Temanava,Marii Taurua,43,,normal,FTF
+2017-0007,AS Tamarii Temanava,Marii Taurua,50,,normal,FTF
+2017-0007,AS Tamarii Temanava,Marii Taurua,53,,normal,FTF
+2017-0007,AS Tamarii Temanava,Vaiharuru Tapotofarerani,65,,normal,FTF
+2017-0007,AS Tamarii Temanava,Marii Taurua,67,,normal,FTF
+2017-0007,AS Tamarii Temanava,Vaiharuru Tapotofarerani,71,,normal,FTF
+2017-0007,AS Tamarii Temanava,Marii Taurua,76,,normal,FTF
+2017-0007,AS Tamarii Temanava,Marii Taurua,84,,normal,FTF
+2017-0007,AS Tamarii Temanava,Vaiharuru Tapotofarerani,89,,normal,FTF
+2017-0008,AS Arue,Tamahere Madrenes,85,,normal,FTF
+2017-0008,AS Arue,Jonathan Mou,89,,normal,FTF
+2017-0008,AS Vénus,Raiamanu Tetauira,4,,normal,FTF
+2017-0008,AS Vénus,Raiamanu Tetauira,33,,normal,FTF
+2017-0009,AS Aorai,Christophe Gendron,19,,normal,FTF
+2017-0009,AS Aorai,Maurice Ah Ko Tavaitai,51,,normal,FTF
+2017-0009,AS Aorai,Josue Iotua Ah Lo,55,,normal,FTF
+2017-0009,AS Aorai,Andre Teikihakaupoko,59,,normal,FTF
+2017-0009,AS Aorai,Andre Teikihakaupoko,82,,normal,FTF
+2017-0009,AS Jeunes Tahitiens,Robert Chonvant,29,,normal,FTF
+2017-0010,AS Tefana,Teheivarii Ludivion,41,,normal,FTF
+2017-0010,AS Tefana,Viritua Tiaiho,71,,normal,FTF
+2017-0011,AS Tiare Tahiti,Tevairoa Tehuritaua,13,,normal,FTF
+2017-0011,AS Tiare Tahiti,Hattman Roometua,58,,normal,FTF
+2017-0011,AS Tiare Tahiti,Tevairoa Tehuritaua,74,,normal,FTF
+2017-0011,AS Tiare Tahiti,Rainui Nordman,84,,normal,FTF
+2017-0013,AS Tamarii Temanava,Marama Kevin Vahirua,64,,normal,FTF
+2017-0013,AS Tamarii Temanava,Patua Tetuanui,72,,normal,FTF
+2017-0014,AS Tiare Tahiti,Tevairoa Tehuritaua,53,,normal,FTF
+2017-0014,AS Tiare Tahiti,Tane Faarahia,88,,normal,FTF
+2017-0014,AS Dragon,Tehotu Doom,28,,normal,FTF
+2017-0014,AS Dragon,Tamatoa Tetauira,49,,normal,FTF
+2017-0014,AS Dragon,Salomon Tevepauhu,57,,normal,FTF
+2017-0014,AS Dragon,Salomon Tevepauhu,75,,normal,FTF
+2017-0014,AS Dragon,Kevin Scharwitzel,85,,normal,FTF
+2017-0016,Central Sport,Miguel Estay Peña,18,,normal,FTF
+2017-0016,Central Sport,Cesar Castillo Ortiz,52,,normal,FTF
+2017-0016,Central Sport,Cesar Castillo Ortiz,60,,normal,FTF
+2017-0016,Central Sport,Kensi Tangis,73,,normal,FTF
+2017-0016,Central Sport,Jay Warren,88,,normal,FTF
+2017-0016,AS Manu-Ura,Francois Mu,4,,normal,FTF
+2017-0016,AS Manu-Ura,Francois Mu,9,,normal,FTF
+2017-0016,AS Manu-Ura,Garry Rochette,35,,normal,FTF
+2017-0016,AS Manu-Ura,Rooarii Roo,44,,normal,FTF
+2017-0017,AS Tamarii Temanava,Marii Taurua,83,,normal,FTF
+2017-0017,AS Dragon,Tamatoa Tetauira,92,,normal,FTF
+2017-0018,AS Tefana,Temarii Tinorua,36,,normal,FTF
+2017-0018,AS Tefana,Jonathan Tehau,47,,normal,FTF
+2017-0018,AS Tefana,Temarii Tinorua,69,,normal,FTF
+2017-0018,AS Tefana,Donavan Bourebare,87,,normal,FTF
+2017-0018,AS Tefana,Stanley Atani,95,,normal,FTF
+2017-0018,Central Sport,Diego Cifuentes Barberis,3,,normal,FTF
+2017-0018,Central Sport,Kensi Tangis,9,,normal,FTF
+2017-0019,AS Tamarii Temanava,Patua Tetuanui,16,,normal,FTF
+2017-0019,AS Tamarii Temanava,Marama Kevin Vahirua,77,,normal,FTF
+2017-0019,AS Tamarii Temanava,Ramssi Tapotofarerani,83,,normal,FTF
+2017-0019,AS Tamarii Temanava,Patua Tetuanui,120,,normal,FTF
+2017-0019,AS Tefana,Temarii Tinorua,22,,normal,FTF
+2017-0019,AS Tefana,Tunoa Tevaearai,53,,normal,FTF
+2017-0019,AS Tefana,Temarii Tinorua,60,,normal,FTF
+2017-0019,AS Tefana,Viritua Tiaiho,113,,normal,FTF
+2018-0001,AS Taiarapu,Yohann Tihoni,16,,normal,FTF
+2018-0001,AS Taiarapu,Raimana Tetuanui,22,,normal,FTF
+2018-0001,AS Taiarapu,Raimana Tetuanui,28,,normal,FTF
+2018-0001,AS Taiarapu,Teuaura Teihoarii,30,,normal,FTF
+2018-0001,AS Taiarapu,Yohann Tihoni,31,,normal,FTF
+2018-0001,AS Taiarapu,Tehotu Doom,36,,normal,FTF
+2018-0001,AS Taiarapu,Yohann Tihoni,40,,normal,FTF
+2018-0001,AS Taiarapu,Moana Cuny,41,,normal,FTF
+2018-0001,AS Taiarapu,Tehotu Doom,45,,normal,FTF
+2018-0001,AS Taiarapu,Tutehau Teavaina Tufariua,58,,normal,FTF
+2018-0001,AS Taiarapu,Tutehau Teavaina Tufariua,62,,normal,FTF
+2018-0001,AS Taiarapu,Yohann Tihoni,64,,normal,FTF
+2018-0001,AS Taiarapu,Heiarii Poroiae,70,,normal,FTF
+2018-0001,AS Taiarapu,Tutehau Teavaina Tufariua,77,,normal,FTF
+2018-0001,AS Taiarapu,Tehotu Doom,86,,normal,FTF
+2018-0001,AS Taiarapu,Yohann Tihoni,89,,normal,FTF
+2018-0001,AS Taiarapu,Tutehau Teavaina Tufariua,90,,normal,FTF
+2018-0001,AS Taiarapu,Yohann Tihoni,91,,normal,FTF
+2018-0002,Central Sport,Jess Horoi,88,,normal,FTF
+2018-0002,AS Tefana,Alvin (j) Tehau,46,,normal,FTF
+2018-0002,AS Tefana,Temarii Tinorua,47,,normal,FTF
+2018-0002,AS Tefana,Viritua Tiaiho,67,,normal,FTF
+2018-0003,AS Pirae,Tearii Charles Labaste,22,,normal,FTF
+2018-0003,AS Pirae,Raimana Li Fung Kuee,28,,normal,FTF
+2018-0003,AS Pirae,Nathanael Aro,39,,normal,FTF
+2018-0003,AS Pirae,Manutea Blumet,67,,contra,FTF
+2018-0003,AS Pirae,Areiti Adams,71,,normal,FTF
+2018-0003,AS Pirae,Sandro Manu Tau,73,,normal,FTF
+2018-0003,AS Pirae,Raivaru Hanere,74,,normal,FTF
+2018-0003,AS Pirae,Nathanael Aro,80,,normal,FTF
+2018-0003,AS Pirae,Tumaragi Tiatoa,81,,normal,FTF
+2018-0003,AS Pirae,Areiti Adams,85,,normal,FTF
+2018-0003,AS Pirae,Areiti Adams,86,,normal,FTF
+2018-0003,AS Pirae,Areiti Adams,87,,normal,FTF
+2018-0003,AS Pirae,Gervais Chan Kat,91,,normal,FTF
+2018-0004,AS Tiare Hinano,Rangitea Bennett,13,,normal,FTF
+2018-0004,AS Tiare Hinano,Rangitea Bennett,18,,normal,FTF
+2018-0004,AS Tiare Hinano,Rangitea Bennett,78,,normal,FTF
+2018-0004,AS Tiare Hinano,Teiki Vaea,89,,normal,FTF
+2018-0004,AS Arue,Mahinui Tetauira Sauvot,46,,normal,FTF
+2018-0005,AS Vénus,Tefai Faehau,3,,normal,FTF
+2018-0005,AS Vénus,Yann Pennequin-Le Bras,11,,normal,FTF
+2018-0005,AS Vénus,Heiarii Tavanae,25,,normal,FTF
+2018-0005,AS Vénus,Teaonui Tehau,50,,normal,FTF
+2018-0005,AS Vénus,Teaonui Tehau,90,,normal,FTF
+2018-0006,AS Pirae,Gervais Chan Kat,34,,normal,FTF
+2018-0006,AS Pirae,Sandro Manu Tau,56,,normal,FTF
+2018-0006,AS Dragon,Rainui Alexis Tze - Yu,31,,normal,FTF
+2018-0006,AS Dragon,Tamatoa Tetauira,62,,normal,FTF
+2018-0008,AS Manu-Ura,Francois Mu,35,,normal,FTF
+2018-0008,AS Manu-Ura,Garry Rochette,57,,normal,FTF
+2018-0008,AS Olympic Mahina,Taimanarii Kaiha,58,,normal,FTF
+2018-0008,AS Olympic Mahina,Heimana Teissier,67,,normal,FTF
+2018-0010,AS Jeunes Tahitiens,William Voirin,30,,normal,FTF
+2018-0010,AS Jeunes Tahitiens,Yann Vivi,68,,normal,FTF
+2018-0010,AS Jeunes Tahitiens,Damon Chuong,93,,normal,FTF
+2018-0010,AS Excelsior,Heiarii Moua,41,,normal,FTF
+2018-0011,AS Tiare Hinano,Maui Emmanuel Roberts,76,,normal,FTF
+2018-0013,AS Olympic Mahina,Heiarii Teoru,57,,normal,FTF
+2018-0013,AS Dragon,Tamatoa Tetauira,21,,normal,FTF
+2018-0013,AS Dragon,Reynald Lemaitre,26,,normal,FTF
+2018-0013,AS Dragon,Reynald Lemaitre,36,,normal,FTF
+2018-0013,AS Dragon,Logan Leduc,37,,normal,FTF
+2018-0013,AS Dragon,Jonathan Mou,68,,normal,FTF
+2018-0013,AS Dragon,Christophe Gendron,84,,normal,FTF
+2018-0013,AS Dragon,Salomon Tevepauhu,85,,normal,FTF
+2018-0014,AS Vénus,Teaonui Tehau,1,,normal,FTF
+2018-0014,AS Vénus,Raiamanu Tetauira,17,,normal,FTF
+2018-0014,AS Vénus,Tefai Faehau,53,,normal,FTF
+2018-0014,AS Vénus,Teaonui Tehau,59,,normal,FTF
+2018-0014,AS Vénus,Teaonui Tehau,75,,normal,FTF
+2018-0014,AS Vénus,Tefai Faehau,90,,normal,FTF
+2018-0014,AS Papenoo,Magnao Riaria,36,,normal,FTF
+2018-0014,AS Papenoo,Magnao Riaria,78,,normal,FTF
+2018-0015,AS Tefana,Tauhiti Keck,34,,normal,FTF
+2018-0015,AS Tefana,Manutea Taae,37,,normal,FTF
+2018-0015,AS Tefana,Heimana Pito,59,,normal,FTF
+2018-0016,AS Tamarii Temanava,Ramssi Tapotofarerani,52,,normal,FTF
+2018-0016,AS Jeunes Tahitiens,Robert Chonvant,68,,normal,FTF
+2018-0017,AS Dragon,Rainui Alexis Tze - Yu,24,,normal,FTF
+2018-0017,AS Dragon,Hubert Tauha,56,,normal,FTF
+2018-0017,AS Dragon,Marama Kevin Vahirua,88,,normal,FTF
+2018-0017,AS Jeunes Tahitiens,Abraham Maperi,31,,normal,FTF
+2018-0017,AS Jeunes Tahitiens,Abraham Maperi,59,,normal,FTF
+2018-0018,AS Tefana,Jean Claude Chang Koei Chang,17,,normal,FTF
+2018-0018,AS Tefana,Taumihau Tiatia,23,,normal,FTF
+2018-0018,AS Tefana,Benoit Mathon,40,,normal,FTF
+2018-0018,AS Tefana,Donavan Bourebare,43,,normal,FTF
+2018-0018,AS Tefana,Tauhiti Keck,98,,normal,FTF
+2018-0018,AS Vénus,Teaonui Tehau,7,,normal,FTF
+2018-0018,AS Vénus,Kevin Barbe,36,,normal,FTF
+2018-0018,AS Vénus,Teaonui Tehau,54,,normal,FTF
+2018-0018,AS Vénus,Tauarii Taputuarai,90,,normal,FTF
+2018-0018,AS Vénus,Teaonui Tehau,104,,normal,FTF
+2018-0019,AS Dragon,Tanaiarii Daniel Seino,53,,normal,FTF
+2018-0019,AS Dragon,Rainui Alexis Tze - Yu,69,,normal,FTF
+2018-0019,AS Vénus,Teaonui Tehau,15,,normal,FTF
+2018-0019,AS Vénus,Teaonui Tehau,81,,normal,FTF
+2019-0001,AS Olympic Mahina,Ariirata Pouira,81,,normal,FTF
+2019-0001,AS Arue,Ariimana Taaroamea,27,,normal,FTF
+2019-0001,AS Arue,Ariimana Taaroamea,29,,normal,FTF
+2019-0001,AS Arue,Mahinui Tetauira Sauvot,73,,normal,FTF
+2019-0003,AS Mira,Kevin Teraituri,45,,normal,FTF
+2019-0004,AS Excelsior,Teheura Tahi,69,,normal,FTF
+2019-0004,AS Taiarapu,Timiona Parker,48,,normal,FTF
+2019-0004,AS Taiarapu,Timiona Parker,61,,normal,FTF
+2019-0004,AS Taiarapu,Timiona Parker,73,,normal,FTF
+2019-0005,AS Vénus,Teaonui Tehau,14,,normal,FTF
+2019-0005,AS Vénus,Teaonui Tehau,26,,normal,FTF
+2019-0005,AS Vénus,Teaonui Tehau,78,,normal,FTF
+2019-0006,AS Manu-Ura,Tahaki Nauta,1,,normal,FTF
+2019-0006,AS Manu-Ura,Smith Tino,41,,normal,FTF
+2019-0006,AS Manu-Ura,Moetai Vernaudon,50,,contra,FTF
+2019-0006,AS Manu-Ura,Francois Mu,54,,normal,FTF
+2019-0006,AS Manu-Ura,Melvill Tehaamoana,81,,normal,FTF
+2019-0007,AS Tiare Tahiti,Manariitehauroa Porlier,55,,normal,FTF
+2019-0007,AS Pirae,Raimana Li Fung Kuee,22,,normal,FTF
+2019-0007,AS Pirae,Raimana Li Fung Kuee,86,,normal,FTF
+2019-0007,AS Pirae,Sandro Manu Tau,90,,normal,FTF
+2019-0008,AS Tamarii Temanava,Tauhiti Keck,24,,normal,FTF
+2019-0008,AS Tamarii Temanava,Tauhiti Keck,28,,normal,FTF
+2019-0008,AS Tamarii Temanava,Tauhiti Keck,65,,normal,FTF
+2019-0008,AS Dragon,Roonui Tehau,47,,normal,FTF
+2019-0008,AS Dragon,Rainui Alexis Tze - Yu,91,,normal,FTF
+2019-0009,AS Tefana,Alexandre Claude Jacq,11,,normal,FTF
+2019-0009,AS Tefana,Benoit Mathon,26,,normal,FTF
+2019-0009,AS Tefana,Benoit Mathon,47,,normal,FTF
+2019-0009,AS Tefana,Toriki Guyot,60,,normal,FTF
+2019-0009,AS Tefana,Benoit Mathon,74,,normal,FTF
+2019-0009,AS Tefana,Tunoa Tevaearai,83,,normal,FTF
+2019-0009,AS Tefana,Temarii Tinorua,90,,normal,FTF
+2019-0009,AS Arue,William Avae-Tehina,80,,normal,FTF
+2019-0010,AS Vénus,Kevin Barbe,20,,normal,FTF
+2019-0010,AS Vénus,Stanley Atani,76,,normal,FTF
+2019-0010,AS Vénus,Kitin Maro,91,,normal,FTF
+2019-0010,AS Vénus,Teaonui Tehau,96,,normal,FTF
+2019-0010,AS Vénus,Teaonui Tehau,109,,normal,FTF
+2019-0010,AS Vénus,Teaonui Tehau,111,,normal,FTF
+2019-0010,AS Vénus,Tefai Faehau,114,,normal,FTF
+2019-0010,AS Vénus,Teaonui Tehau,118,,normal,FTF
+2019-0010,AS Tamarii Temanava,Vaiharuru Tapotofarerani,79,,normal,FTF
+2019-0010,AS Tamarii Temanava,Tauhiti Keck,88,,normal,FTF
+2019-0011,AS Pirae,Sandro Manu Tau,4,,normal,FTF
+2019-0011,AS Pirae,Raimana Li Fung Kuee,36,,normal,FTF
+2019-0011,AS Pirae,Heirauarii Salem,39,,normal,FTF
+2019-0011,AS Pirae,Raimana Li Fung Kuee,78,,normal,FTF
+2019-0011,AS Pirae,Jay Warren,85,,normal,FTF
+2019-0011,AS Pirae,Raimana Li Fung Kuee,88,,normal,FTF
+2019-0011,AS Mira,Junior Tiaoao,6,,normal,FTF
+2019-0011,AS Mira,Rick Mou,14,,normal,FTF
+2019-0011,AS Mira,Junior Tiaoao,45,,normal,FTF
+2019-0012,AS Manu-Ura,Rooarii Roo,36,,normal,FTF
+2019-0012,AS Manu-Ura,Francois Mu,76,,normal,FTF
+2019-0012,AS Manu-Ura,Sake Josue Wathiepel,78,,normal,FTF
+2019-0012,AS Manu-Ura,Leon Bob Waissa Saijin,88,,normal,FTF
+2019-0013,AS Vénus,Teaonui Tehau,25,,normal,FTF
+2019-0013,AS Vénus,Kevin Barbe,49,,normal,FTF
+2019-0014,AS Tefana,Viritua Tiaiho,2,,normal,FTF
+2019-0014,AS Tefana,Farearii Kevin Taneroo Tuteina,65,,normal,FTF
+2019-0014,AS Tefana,Benoit Mathon,66,,normal,FTF
+2019-0014,AS Tefana,Tauatua Lucas,89,,normal,FTF
+2019-0014,AS Manu-Ura,Garry Rochette,27,,normal,FTF
+2020-0001,AS Excelsior,Teikiukumoana Robert Ah Sam,59,,normal,FTF
+2020-0001,AS Tamarii Punaruu,Ryan Van Sam,62,,normal,FTF
+2020-0001,AS Tamarii Punaruu,Moeterauri Rohi,69,,normal,FTF
+2020-0001,AS Tamarii Punaruu,Ariinui Ariioehau,85,,normal,FTF
+2020-0002,AS Vénus,Teaonui Tehau,2,,normal,FTF
+2020-0002,AS Vénus,Yann Pennequin-Le Bras,13,,normal,FTF
+2020-0002,AS Vénus,Tauhiti Keck,25,,normal,FTF
+2020-0002,AS Vénus,Teaonui Tehau,33,,normal,FTF
+2020-0002,AS Vénus,Teaonui Tehau,36,,normal,FTF
+2020-0002,AS Vénus,Mauarii Tehina,85,,normal,FTF
+2020-0003,AS Mataiea,Tamatoa Barry Stam Tauihara,8,,normal,FTF
+2020-0003,AS Mataiea,Amaiterai Doom,32,,normal,FTF
+2020-0003,AS Mataiea,Amaiterai Doom,35,,normal,FTF
+2020-0004,AS Dragon,Samuel Hnanyine,29,,normal,FTF
+2020-0004,AS Dragon,Rainui Alexis Tze - Yu,37,,normal,FTF
+2020-0004,AS Dragon,Rainui Alexis Tze - Yu,61,,normal,FTF
+2020-0004,AS Dragon,Ariitapu Asen,87,,normal,FTF
+2020-0004,AS Dragon,Lawson Kohumoetini,90,,normal,FTF
+2020-0004,AS Tefana,Benoit Mathon,91,,normal,FTF
+2020-0005,AS Tiare Hinano,William Joe Ellis Tsing Ting,27,,normal,FTF
+2020-0005,AS Tiare Hinano,Dylan Tufaimea,30,,normal,FTF
+2020-0005,AS Tiare Hinano,William Joe Ellis Tsing Ting,53,,normal,FTF
+2020-0005,AS Tapuhute,Allan Manoarii Teraiharoa,38,,normal,FTF
+2020-0005,AS Tapuhute,Rui Teremoana Vahinetua,58,,normal,FTF
+2020-0006,AS Tamarii Temanava,Makalu Xowi,5,,normal,FTF
+2020-0006,AS Tamarii Temanava,Ruben Wajoka,20,,normal,FTF
+2020-0006,AS Tamarii Temanava,Peaumatarii Glenn Hunter,51,,normal,FTF
+2020-0006,AS Tamarii Temanava,Peaumatarii Glenn Hunter,72,,normal,FTF
+2020-0006,AS Arue,Ken Mare,47,,normal,FTF
+2020-0007,AS Tohiea,Andre Teikihakaupoko,43,,normal,FTF
+2020-0007,AS Tohiea,Tehina A Pou Mark Varuamana,49,,normal,FTF
+2020-0007,AS Tohiea,Tehina A Pou Mark Varuamana,58,,normal,FTF
+2020-0007,AS Tohiea,Tehina A Pou Mark Varuamana,69,,normal,FTF
+2020-0007,AS Olympic Mahina,Marc Handerson,45,,normal,FTF
+2020-0007,AS Olympic Mahina,Vaitoarii Taupua,88,,normal,FTF
+2020-0008,AS Tiare Anani,Tane Faarahia,81,,normal,FTF
+2020-0008,AS Manu-Ura,Francois Mu,23,,normal,FTF
+2020-0008,AS Manu-Ura,Rooarii Roo,31,,normal,FTF
+2020-0008,AS Manu-Ura,Garry Rochette,38,,normal,FTF
+2020-0008,AS Manu-Ura,Heitini Tupea,67,,normal,FTF
+2020-0008,AS Manu-Ura,Monakea Fuller,89,,normal,FTF
+2020-0009,AS Pirae,Patrick Tepa,7,,normal,FTF
+2020-0009,AS Pirae,Gervais Chan Kat,15,,normal,FTF
+2020-0009,AS Pirae,Roonui Tinirauarii,16,,normal,FTF
+2020-0009,AS Pirae,Roonui Tinirauarii,19,,normal,FTF
+2020-0009,AS Pirae,Patrick Tepa,23,,normal,FTF
+2020-0009,AS Pirae,Gervais Chan Kat,26,,normal,FTF
+2020-0009,AS Pirae,Roonui Tinirauarii,28,,normal,FTF
+2020-0009,AS Pirae,Roonui Tinirauarii,30,,normal,FTF
+2020-0009,AS Pirae,Patrick Tepa,36,,normal,FTF
+2020-0009,AS Pirae,Gervais Chan Kat,37,,normal,FTF
+2020-0009,AS Pirae,Gervais Chan Kat,39,,normal,FTF
+2020-0009,AS Pirae,Taumihau Tiatia,48,,normal,FTF
+2020-0009,AS Pirae,Roonui Tinirauarii,50,,normal,FTF
+2020-0009,AS Pirae,Heirauarii Salem,69,,normal,FTF
+2020-0009,AS Pirae,Tearii Charles Labaste,73,,normal,FTF
+2020-0009,AS Pirae,Steven Tetuanuitefarerii,74,,normal,FTF
+2020-0009,AS Pirae,Patrick Tepa,77,,normal,FTF
+2020-0009,AS Pirae,Tumaragi Tiatoa,80,,normal,FTF
+2020-0009,AS Pirae,Patrick Tepa,83,,normal,FTF
+2020-0009,AS Pirae,Roonui Tinirauarii,85,,normal,FTF
+2020-0009,AS Pirae,Roonui Tinirauarii,86,,normal,FTF
+2020-0009,AS Pirae,Raimana Li Fung Kuee,88,,normal,FTF
+2020-0009,AS Pirae,Patrick Tepa,90,,normal,FTF
+2020-0010,AS Vénus,Tauhiti Keck,34,,normal,FTF
+2020-0011,AS Pirae,Raimana Li Fung Kuee,35,,normal,FTF
+2020-0011,AS Pirae,Heirauarii Salem,41,,normal,FTF
+2020-0011,AS Pirae,Roonui Tinirauarii,42,,normal,FTF
+2020-0011,AS Pirae,Tearii Charles Labaste,55,,normal,FTF
+2020-0011,AS Pirae,Patrick Tepa,77,,normal,FTF
+2020-0011,AS Pirae,Gervais Chan Kat,80,,normal,FTF
+2020-0011,AS Pirae,Patrick Tepa,91,,normal,FTF
+2020-0011,AS Mira,Francis Tchen,88,,normal,FTF
+2020-0012,AS Jeunes Tahitiens,Yann Vivi,18,,normal,FTF
+2020-0012,AS Jeunes Tahitiens,Heifara Tefaaora,35,,contra,FTF
+2020-0012,AS Jeunes Tahitiens,Yann Vivi,83,,normal,FTF
+2020-0012,AS Jeunes Tahitiens,William Voirin,84,,normal,FTF
+2020-0012,AS Jeunes Tahitiens,Raihiti Teamo,85,,normal,FTF
+2020-0012,AS Samine,Yannick Teiky Moeino,52,,normal,FTF
+2020-0013,AS Mataiea,Marcel Paariotare,86,,normal,FTF
+2020-0014,AS Tiare Tahiti,Marii Taurua,26,,normal,FTF
+2020-0014,AS Tiare Tahiti,Manariitehauroa Porlier,32,,normal,FTF
+2020-0014,AS Tiare Tahiti,Tevairoa Tehuritaua,55,,normal,FTF
+2020-0014,AS Dragon,Tutehau Teavaina Tufariua,1,,normal,FTF
+2020-0014,AS Dragon,Victor Snow,31,,normal,FTF
+2020-0014,AS Dragon,Roonui Tehau,72,,normal,FTF
+2020-0015,AS Tohiea,Christophe Gendron,37,,normal,FTF
+2020-0015,AS Tohiea,Pierre Jean Patu,41,,normal,FTF
+2020-0015,AS Tohiea,Vehia Pahi,77,,normal,FTF
+2020-0016,AS Taravao AC,Yohann Tihoni,18,,normal,FTF
+2020-0016,AS Taravao AC,Yohann Tihoni,26,,normal,FTF
+2020-0016,AS Taravao AC,Jason Punuatua Papaura,35,,normal,FTF
+2020-0016,AS Taravao AC,Jason Punuatua Papaura,57,,normal,FTF
+2020-0017,Central Sport,Fred Tissot,3,,normal,FTF
+2020-0017,Central Sport,Jess Horoi,8,,normal,FTF
+2020-0017,Central Sport,Jess Horoi,14,,normal,FTF
+2020-0017,Central Sport,Jess Horoi,24,,normal,FTF
+2020-0017,Central Sport,Jess Horoi,38,,normal,FTF
+2020-0017,Central Sport,Herehaunui Tarepa Gerard Ferrand,41,,normal,FTF
+2020-0017,Central Sport,Fred Tissot,46,,normal,FTF
+2020-0017,Central Sport,Fred Tissot,59,,normal,FTF
+2020-0017,Central Sport,Herve Dylan Buka,70,,normal,FTF
+2020-0017,Central Sport,Narcisse Xowie,90,,normal,FTF
+2020-0017,Central Sport,Ariihei Cadousteau,92,,normal,FTF
+2020-0017,AS Mahitoa,Jules Taua Teaiki Kamia-Vaki,50,,normal,FTF
+2020-0018,AS Vénus,Teaonui Tehau,11,,normal,FTF
+2020-0018,AS Vénus,Tauhiti Keck,17,,normal,FTF
+2020-0018,AS Vénus,Teaonui Tehau,24,,normal,FTF
+2020-0018,AS Vénus,Tefai Faehau,46,,normal,FTF
+2020-0018,AS Vénus,Tauhiti Keck,49,,normal,FTF
+2020-0018,AS Vénus,Stanley Atani,67,,normal,FTF
+2020-0018,AS Vénus,Teaonui Tehau,76,,normal,FTF
+2020-0018,AS Vénus,Teaonui Tehau,88,,normal,FTF
+2020-0018,AS Vénus,Tefai Faehau,91,,normal,FTF
+2020-0018,AS Vénus,Teaonui Tehau,92,,normal,FTF
+2020-0019,AS Tiare Tahiti,Tevairoa Tehuritaua,24,,normal,FTF
+2020-0019,AS Tiare Tahiti,Bio Odo Chabi,58,,normal,FTF
+2020-0019,AS Tiare Tahiti,Teiki Vaea,87,,normal,FTF
+2020-0019,AS Pirae,Sandro Manu Tau,46,,normal,FTF
+2020-0020,Central Sport,Jess Horoi,48,,normal,FTF
+2020-0020,Central Sport,Jess Horoi,98,,normal,FTF
+2020-0020,AS Taravao AC,Jason Punuatua Papaura,2,,normal,FTF
+2020-0020,AS Taravao AC,Peter Babka,102,,contra,FTF
+2020-0021,AS Jeunes Tahitiens,Yann Vivi,3,,normal,FTF
+2020-0021,AS Jeunes Tahitiens,Romayel Nepamoindou,6,,normal,FTF
+2020-0021,AS Jeunes Tahitiens,Benson Manarii,52,,normal,FTF
+2020-0021,AS Jeunes Tahitiens,Romayel Nepamoindou,80,,normal,FTF
+2020-0021,AS Jeunes Tahitiens,William Voirin,90,,normal,FTF
+2021-0001,AS Tefana,Viritua Tiaiho,6,,normal,FTF
+2021-0001,AS Tefana,Brian Le Brun,81,,normal,FTF
+2021-0001,AS Tefana,Teddy O'connor,85,,normal,FTF
+2021-0002,AS Dragon,Yannick Vero,5,,normal,FTF
+2021-0002,AS Dragon,Francois Mu,19,,normal,FTF
+2021-0002,AS Dragon,Nicolas Melnyk,37,,normal,FTF
+2021-0002,AS Dragon,Samuel Hnanyine,60,,normal,FTF
+2021-0002,AS Dragon,Francois Mu,79,,normal,FTF
+2021-0002,AS Dragon,Francois Mu,80,,normal,FTF
+2021-0002,AS Dragon,Rainui Alexis Tze - Yu,90,,normal,FTF
+2021-0002,AS Manu-Ura,Matatia Paama,2,,normal,FTF
+2021-0002,AS Manu-Ura,Matatia Paama,10,,normal,FTF
+2021-0002,AS Manu-Ura,Teuiau Faura,32,,normal,FTF
+2021-0002,AS Manu-Ura,Matatia Paama,54,,normal,FTF
+2021-0003,AS Tiare Anani,Raimana Vii,30,,normal,FTF
+2021-0003,AS Taravao AC,Yohann Tihoni,10,,normal,FTF
+2021-0003,AS Taravao AC,Yohann Tihoni,15,,normal,FTF
+2021-0003,AS Taravao AC,Yohann Tihoni,49,,normal,FTF
+2021-0003,AS Taravao AC,Tiniarii Jordan Parker,52,,normal,FTF
+2021-0003,AS Taravao AC,Yohann Tihoni,53,,normal,FTF
+2021-0003,AS Taravao AC,Taieana Teihoarii,86,,normal,FTF
+2021-0003,AS Taravao AC,Yohann Tihoni,92,,normal,FTF
+2021-0004,AS Taiarapu,Timiona Parker,7,,normal,FTF
+2021-0004,AS Taiarapu,Timiona Parker,12,,normal,FTF
+2021-0004,AS Taiarapu,Moana Cuny,14,,normal,FTF
+2021-0004,AS Taiarapu,Josue Iotua Ah Lo,66,,normal,FTF
+2021-0004,AS Taiarapu,Timiona Parker,81,,normal,FTF
+2021-0004,AS Papara,Kai'anu Flores,21,,normal,FTF
+2021-0005,Central Sport,Narcisse Xowie,44,,normal,FTF
+2021-0005,Central Sport,Fred Tissot,67,,normal,FTF
+2021-0005,Central Sport,Hiurai Vernaudon,82,,normal,FTF
+2021-0006,AS Tamarii Temanava,Timi Uaua,8,,normal,FTF
+2021-0006,AS Olympic Mahina,Thierry Shan,44,,normal,FTF
+2021-0006,AS Olympic Mahina,Lindsay Tavaitai,90,,contra,FTF
+2021-0007,AS Vénus,Tehaamoana Yann You Sing,43,,contra,FTF
+2021-0007,AS Vénus,Manuarii Paehau Manolo Shan,70,,normal,FTF
+2021-0007,AS Vénus,Etienne Tave,75,,normal,FTF
+2021-0007,AS Vénus,Teaonui Tehau,90,,normal,FTF
+2021-0008,AS Arue,Melvill Tehaamoana,60,,normal,FTF
+2021-0009,AS Olympic Mahina,Vaitoarii Taupua,12,,normal,FTF
+2021-0009,AS Olympic Mahina,Heiarii Huaatua,31,,normal,FTF
+2021-0009,AS Olympic Mahina,Heiarii Teoru,78,,normal,FTF
+2021-0009,AS Olympic Mahina,Thierry Shan,89,,normal,FTF
+2021-0010,AS Tefana,Farearii Kevin Taneroo Tuteina,12,,normal,FTF
+2021-0011,AS Pirae,Gervais Chan Kat,8,,normal,FTF
+2021-0011,AS Pirae,Ariiura Labaste,45,,normal,FTF
+2021-0011,AS Pirae,Roonui Tinirauarii,75,,normal,FTF
+2021-0011,AS Pirae,Tamatoa Tetauira,75,,normal,FTF
+2021-0011,AS Pirae,Benoit Mathon,79,,normal,FTF
+2021-0011,AS Pirae,Gervais Chan Kat,88,,normal,FTF
+2021-0011,AS Pirae,Bradley Warren,90,,normal,FTF
+2021-0011,AS Mira,Hennel Tehaamoana,1,,contra,FTF
+2021-0011,AS Mira,Allan Hnyeikone,37,,normal,FTF
+2021-0012,AS Arue,Niuhiti Huri,62,,normal,FTF
+2021-0012,AS Arue,Tehei Tauhiro,93,,normal,FTF
+2021-0013,AS Vénus,Tauhiti Keck,32,,normal,FTF
+2021-0013,AS Vénus,Teaonui Tehau,64,,normal,FTF
+2021-0013,AS Vénus,Manuarii Paehau Manolo Shan,80,,normal,FTF
+2021-0013,AS Vénus,Kitin Maro,88,,normal,FTF
+2021-0013,AS Vénus,Kitin Maro,90,,normal,FTF
+2021-0014,AS Tiare Tahiti,Marii Taurua,13,,normal,FTF
+2021-0014,AS Tiare Tahiti,Toahiti Germain,30,,normal,FTF
+2021-0014,AS Dragon,Michel Manea,15,,contra,FTF
+2021-0014,AS Dragon,Samuel Hnanyine,40,,normal,FTF
+2021-0014,AS Dragon,Francois Mu,99,,normal,FTF
+2021-0015,AS Taravao AC,Rocky Teriihapuare,25,,normal,FTF
+2021-0015,AS Taravao AC,Yohann Tihoni,65,,normal,FTF
+2021-0015,AS Taravao AC,Rocky Teriihapuare,73,,normal,FTF
+2021-0016,AS Tamarii Punaruu,Heitini Tupea,60,,normal,FTF
+2021-0017,AS Vénus,Manuarii Paehau Manolo Shan,88,,normal,FTF
+2021-0017,AS Vénus,Marc Handerson,100,,contra,FTF
+2021-0017,AS Vénus,Manuarii Paehau Manolo Shan,109,,normal,FTF
+2021-0017,AS Olympic Mahina,Thierry Shan,10,,normal,FTF
+2021-0018,AS Tefana,Teddy O'connor,37,,normal,FTF
+2021-0018,AS Tefana,Honoura Keanu Maraetefau,46,,normal,FTF
+2021-0018,AS Tefana,Jean Claude Chang Koei Chang,74,,normal,FTF
+2021-0019,AS Tamarii Punaruu,Moeterauri Rohi,62,,normal,FTF
+2021-0020,AS Dragon,Tutehau Teavaina Tufariua,75,,normal,FTF
+2021-0020,AS Pirae,Roonui Tinirauarii,43,,normal,FTF
+2021-0020,AS Pirae,Sandro Manu Tau,93,,normal,FTF
+2021-0020,AS Pirae,Benoit Mathon,112,,normal,FTF
+2021-0020,AS Pirae,Patrick Tepa,118,,normal,FTF
+2021-0021,AS Vénus,Teaonui Tehau,9,,normal,FTF
+2021-0021,AS Vénus,Teaonui Tehau,20,,normal,FTF
+2021-0021,AS Vénus,Teaonui Tehau,51,,normal,FTF
+2021-0021,AS Tamarii Punaruu,Moeterauri Rohi,42,,normal,FTF
+2021-0022,AS Pirae,Ariihau Teriitau,55,,normal,FTF
+2021-0022,AS Pirae,Sylvain Graglia,73,,normal,FTF
+2021-0022,AS Pirae,Gervais Chan Kat,84,,normal,FTF
+2021-0023,AS Vénus,Teaonui Tehau,78,,normal,FTF
+2021-0023,AS Vénus,Teaonui Tehau,98,,normal,FTF
+2021-0023,AS Pirae,Gervais Chan Kat,68,,normal,FTF
+2022-0001,AS Vénus,Ruben Wajoka,48,,contra,FTF
+2022-0001,AS Vénus,Teaonui Tehau,59,,normal,FTF
+2022-0001,AS Vénus,Tauhiti Keck,60,,normal,FTF
+2022-0001,AS Vénus,Tauhiti Keck,90,,normal,FTF
+2022-0002,AS Dragon,Rooarii Roo,10,,normal,FTF
+2022-0002,AS Dragon,Roonui Tinirauarii,25,,normal,FTF
+2022-0002,AS Dragon,Raimana Li Fung Kuee,33,,normal,FTF
+2022-0002,AS Dragon,Roonui Tinirauarii,43,,normal,FTF
+2022-0002,AS Dragon,Roonui Tinirauarii,47,,normal,FTF
+2022-0002,AS Dragon,Gervais Chan Kat,76,,normal,FTF
+2022-0002,AS Dragon,Ariitapu Asen,83,,normal,FTF
+2022-0002,AS Dragon,Teddy O'connor,90,,normal,FTF
+2022-0003,AS Jeunes Tahitiens,Terea Lucien Tuuata Paeahi,76,,normal,FTF
+2022-0003,AS Tamarii Punaruu,Garry Rochette,3,,normal,FTF
+2022-0003,AS Tamarii Punaruu,Monakea Fuller,6,,normal,FTF
+2022-0003,AS Tamarii Punaruu,Tauatua Lucas,22,,normal,FTF
+2022-0003,AS Tamarii Punaruu,Tutehau Taumihau,37,,normal,FTF
+2022-0003,AS Tamarii Punaruu,Tutehau Taumihau,64,,normal,FTF
+2022-0003,AS Tamarii Punaruu,Varoarii Teheiura,77,,normal,FTF
+2022-0004,AS Papenoo,Noa Heimana Gerard Ariioehau,28,,normal,FTF
+2022-0004,AS Papenoo,Kealii Erwan Angot,45,,normal,FTF
+2022-0004,AS Papenoo,Levy Tuhariua,55,,normal,FTF
+2022-0004,AS Papenoo,Magnao Riaria,76,,normal,FTF
+2022-0004,AS Papenoo,Tetuarii Arapari,90,,normal,FTF
+2022-0005,AS Tiare Anani,Matairea Puarai,11,,normal,FTF
+2022-0005,AS Tiare Anani,Yannick Vivi,45,,normal,FTF
+2022-0005,AS Tiare Anani,Teihoarii Tama,61,,normal,FTF
+2022-0005,AS Tiare Anani,Vaimanarii Neufatte,76,,normal,FTF
+2022-0005,AS Olympic Mahina,Taimanarii Kaiha,35,,normal,FTF
+2022-0005,AS Olympic Mahina,Teriitua Tetauira,64,,normal,FTF
+2022-0005,AS Olympic Mahina,Heiarii Huaatua,82,,normal,FTF
+2022-0006,AS Tiare Tahiti,Tohivea Haring,90,,normal,FTF
+2022-0006,AS Tiare Hinano,Muera Teinauri,85,,normal,FTF
+2022-0007,AS Taravao AC,Raimana Tetuanui,31,,normal,FTF
+2022-0008,AS Arue,Maurice Tuki Trousselle,10,,normal,FTF
+2022-0008,AS Arue,Maurice Tuki Trousselle,46,,normal,FTF
+2022-0008,AS Arue,Maurice Tuki Trousselle,67,,normal,FTF
+2022-0008,AS Taiarapu,Timiona Parker,26,,normal,FTF
+2022-0008,AS Taiarapu,Moana Cuny,64,,normal,FTF
+2022-0008,AS Taiarapu,Toahiti Luc Ravea,80,,normal,FTF
+2022-0009,AS Pirae,Tamatoa Tetauira,32,,normal,FTF
+2022-0009,AS Pirae,Benoit Mathon,41,,normal,FTF
+2022-0010,AS Taravao AC,Mauna Teikituhaahaa,2,,normal,FTF
+2022-0010,AS Taravao AC,Mauna Teikituhaahaa,17,,normal,FTF
+2022-0010,AS Taravao AC,Raimana Tetuanui,27,,normal,FTF
+2022-0010,AS Taravao AC,Raimana Tetuanui,47,,normal,FTF
+2022-0010,AS Taravao AC,Mauna Teikituhaahaa,51,,normal,FTF
+2022-0010,AS Taravao AC,Franck Papaura,54,,normal,FTF
+2022-0010,AS Taravao AC,Franck Papaura,64,,normal,FTF
+2022-0010,AS Taravao AC,Raimana Tetuanui,68,,normal,FTF
+2022-0010,AS Taravao AC,Mauna Teikituhaahaa,71,,normal,FTF
+2022-0010,AS Taravao AC,Rocky Teriihapuare,90,,normal,FTF
+2022-0010,AS Taravao AC,Raimana Tetuanui,90,,normal,FTF
+2022-0011,AS Pirae,Matatia Paama,4,,normal,FTF
+2022-0011,AS Pirae,Matatia Paama,58,,normal,FTF
+2022-0011,AS Pirae,Matatia Paama,78,,normal,FTF
+2022-0011,AS Pirae,Tamatoa Tetauira,85,,normal,FTF
+2022-0011,AS Tefana,Jean Claude Chang Koei Chang,13,,normal,FTF
+2022-0012,AS Taiarapu,Tanaoa Hioe,42,,normal,FTF
+2022-0012,AS Taiarapu,Timiona Parker,60,,normal,FTF
+2022-0012,AS Papenoo,Heinere Arnold Iriti,1,,normal,FTF
+2022-0013,AS Vénus,Teaonui Tehau,12,,normal,FTF
+2022-0013,AS Vénus,Rainui Alexis Tze - Yu,44,,normal,FTF
+2022-0013,AS Vénus,Teaonui Tehau,73,,normal,FTF
+2022-0013,AS Vénus,Teaonui Tehau,88,,normal,FTF
+2022-0013,AS Vénus,Jean Claude (j) Paraue,90,,normal,FTF
+2022-0014,AS Tiare Anani,Ariimana Tiaihau,4,,normal,FTF
+2022-0014,AS Dragon,Samuel Hnanyine,19,,normal,FTF
+2022-0014,AS Dragon,Samuel Hnanyine,35,,normal,FTF
+2022-0014,AS Dragon,Francois Mu,39,,normal,FTF
+2022-0014,AS Dragon,Teonetere Teheiura,54,,contra,FTF
+2022-0014,AS Dragon,Samuel Hnanyine,72,,normal,FTF
+2022-0014,AS Dragon,Manuarii Hauata,77,,normal,FTF
+2022-0014,AS Dragon,Teddy O'connor,83,,normal,FTF
+2022-0014,AS Dragon,Gervais Chan Kat,90,,normal,FTF
+2022-0015,AS Tapuhute,Simon Teuiarii Taruoura,14,,normal,FTF
+2022-0015,AS Tapuhute,Tevaihau Tehuritaua,67,,normal,FTF
+2022-0015,AS Tamarii Punaruu,Tauatua Lucas,13,,normal,FTF
+2022-0015,AS Tamarii Punaruu,Moeterauri Rohi,74,,normal,FTF
+2022-0015,AS Tamarii Punaruu,Tauatua Lucas,85,,normal,FTF
+2022-0016,AS Jeunesse Marquisienne,Kevin Teikihaa,33,,normal,FTF
+2022-0016,AS Jeunesse Marquisienne,Clayton Teriitua Paitia,75,,contra,FTF
+2022-0016,AS Jeunesse Marquisienne,Toriki Guyot,77,,normal,FTF
+2022-0016,Central Sport,Herehaunui Tarepa Gerard Ferrand,27,,normal,FTF
+2022-0017,AS Tiare Hinano,Tiaihau Teihotaata,6,,normal,FTF
+2022-0017,AS Mira,Allan Hnyeikone,21,,normal,FTF
+2022-0017,AS Mira,Allan Hnyeikone,62,,normal,FTF
+2022-0018,AS Dragon,Yannick Vero,59,,normal,FTF
+2022-0018,AS Dragon,Roonui Tinirauarii,69,,normal,FTF
+2022-0018,AS Tamarii Punaruu,Moeterauri Rohi,73,,normal,FTF
+2022-0019,AS Vénus,Tauhiti Keck,51,,normal,FTF
+2022-0019,AS Vénus,Rainui Alexis Tze - Yu,64,,normal,FTF
+2022-0019,AS Vénus,Teaonui Tehau,83,,normal,FTF
+2022-0019,AS Pirae,Matatia Paama,6,,normal,FTF
+2022-0020,AS Jeunesse Marquisienne,Julien Vaiagina,90,,normal,FTF
+2022-0020,AS Jeunesse Marquisienne,Martial Ah Scha,91,,normal,FTF
+2022-0020,AS Taravao AC,Tehotu Doom,37,,normal,FTF
+2022-0020,AS Taravao AC,Franck Papaura,120,,normal,FTF
+2022-0021,AS Mira,Allan Hnyeikone,14,,normal,FTF
+2022-0021,AS Mira,Manoah Edwin Kurt Teheura,65,,normal,FTF
+2022-0021,AS Taiarapu,Timiona Parker,35,,normal,FTF
+2022-0021,AS Taiarapu,Toahiti Luc Ravea,53,,normal,FTF
+2022-0021,AS Taiarapu,Edson Lemaire,63,,normal,FTF
+2022-0022,AS Dragon,Roonui Tinirauarii,32,,normal,FTF
+2022-0022,AS Dragon,Francois Mu,39,,normal,FTF
+2022-0022,AS Dragon,Roonui Tinirauarii,40,,normal,FTF
+2022-0022,AS Dragon,Francois Mu,69,,normal,FTF
+2022-0022,AS Dragon,Roonui Tinirauarii,74,,normal,FTF
+2022-0022,AS Dragon,Roonui Tinirauarii,82,,normal,FTF
+2022-0022,AS Dragon,Gervais Chan Kat,84,,normal,FTF
+2022-0022,AS Dragon,Francois Mu,87,,normal,FTF
+2022-0023,AS Vénus,Teaonui Tehau,10,,normal,FTF
+2022-0023,AS Vénus,Rainui Alexis Tze - Yu,45,,normal,FTF
+2022-0023,AS Vénus,Rainui Alexis Tze - Yu,48,,normal,FTF
+2022-0023,AS Vénus,Teaonui Tehau,73,,normal,FTF
+2022-0024,AS Vénus,Roonui Tehau,33,,normal,FTF
+2022-0024,AS Vénus,Teaonui Tehau,40,,normal,FTF
+2023-0001,AS Olympic Mahina,Heiarii Huaatua,20,,normal,FTF
+2023-0001,AS Olympic Mahina,Orai Piokoe,64,,normal,FTF
+2023-0001,AS Olympic Mahina,Malam Teiki Richmond,75,,normal,FTF
+2023-0001,AS Olympic Mahina,Ricky Tetuaroa,89,,normal,FTF
+2023-0001,AS Excelsior,Punua Teriihaoa-hanere Tetuaiteroi,87,,contra,FTF
+2023-0002,Central Sport,Allan Hnyeikone,2,,normal,FTF
+2023-0002,Central Sport,Nohoarii Iete Deane,5,,contra,FTF
+2023-0002,Central Sport,Allan Hnyeikone,14,,normal,FTF
+2023-0002,Central Sport,Eranio Yakeula,45,,normal,FTF
+2023-0002,Central Sport,Yorick Philippe Ono Wadehnane,67,,normal,FTF
+2023-0002,Central Sport,Roberto Reva,68,,normal,FTF
+2023-0002,Central Sport,Allan Hnyeikone,70,,normal,FTF
+2023-0002,Central Sport,Allan Hnyeikone,74,,normal,FTF
+2023-0002,Central Sport,Fred Tissot,79,,normal,FTF
+2023-0002,Central Sport,Yorick Philippe Ono Wadehnane,85,,normal,FTF
+2023-0002,AS Arue,Reihia Thunot,12,,normal,FTF
+2023-0003,AS Jeunesse Marquisienne,Nelson Fournier,40,,normal,FTF
+2023-0003,AS Dragon,Gervais Chan Kat,8,,normal,FTF
+2023-0003,AS Dragon,Gervais Chan Kat,17,,normal,FTF
+2023-0003,AS Dragon,Roonui Tinirauarii,30,,normal,FTF
+2023-0003,AS Dragon,Roonui Tinirauarii,46,,normal,FTF
+2023-0003,AS Dragon,Manuarii Hauata,63,,normal,FTF
+2023-0004,AS Samine,Teriimana Tairio,45,,normal,FTF
+2023-0004,AS Samine,Dick Ephraim Teipoarii,46,,normal,FTF
+2023-0004,AS Tefana,Tauatua Lucas,45,,normal,FTF
+2023-0004,AS Tefana,Viritua Tiaiho,57,,normal,FTF
+2023-0004,AS Tefana,Kavai'ei Morgant,90,,normal,FTF
+2023-0005,AS Pirae,Benoit Mathon,4,,normal,FTF
+2023-0005,AS Pirae,Benoit Mathon,6,,normal,FTF
+2023-0005,AS Pirae,Desire Ngiamba,14,,normal,FTF
+2023-0005,AS Pirae,Benoit Mathon,17,,normal,FTF
+2023-0005,AS Pirae,Heirauarii Salem,24,,normal,FTF
+2023-0005,AS Pirae,Benoit Mathon,29,,normal,FTF
+2023-0005,AS Pirae,Benoit Mathon,41,,normal,FTF
+2023-0005,AS Pirae,Benoit Mathon,48,,normal,FTF
+2023-0005,AS Pirae,Sandro Manu Tau,54,,normal,FTF
+2023-0005,AS Pirae,Benoit Mathon,57,,normal,FTF
+2023-0005,AS Pirae,Heirauarii Salem,58,,normal,FTF
+2023-0005,AS Pirae,Sandro Manu Tau,62,,normal,FTF
+2023-0005,AS Pirae,Donavan Bourebare,63,,normal,FTF
+2023-0005,AS Pirae,Heirauarii Salem,70,,normal,FTF
+2023-0005,AS Pirae,Tamatoa Tetauira,75,,normal,FTF
+2023-0005,AS Pirae,Yohann Tihoni,83,,normal,FTF
+2023-0005,AS Pirae,Sandro Manu Tau,85,,normal,FTF
+2023-0006,AS Tohiea,Herehaunui Tarepa Gerard Ferrand,3,,normal,FTF
+2023-0006,AS Tohiea,Lorenzo Kokauani,55,,normal,FTF
+2023-0007,AS Mira,Teihoarii Tama,2,,normal,FTF
+2023-0007,AS Mira,Mihirau David Heaven Germain,55,,normal,FTF
+2023-0007,AS Papenoo,Levy Tuhariua,16,,normal,FTF
+2023-0007,AS Papenoo,Levy Tuhariua,18,,normal,FTF
+2023-0007,AS Papenoo,Magnao Riaria,33,,normal,FTF
+2023-0007,AS Papenoo,Levy Tuhariua,80,,normal,FTF
+2023-0008,AS Tiare Tahiti,Manariitehauroa Porlier,15,,normal,FTF
+2023-0008,AS Tiare Tahiti,Manariitehauroa Porlier,30,,normal,FTF
+2023-0008,AS Tiare Tahiti,Manariitehauroa Porlier,42,,normal,FTF
+2023-0008,AS Tiare Tahiti,Ronald Bruno Wilfred Heiarii Teraiharoa,45,,normal,FTF
+2023-0008,AS Tiare Tahiti,Stephane Ernest Adloff,54,,normal,FTF
+2023-0008,AS Tiare Tahiti,Tehani Jean-jacques Porlier,66,,normal,FTF
+2023-0008,AS Tiare Tahiti,Manariitehauroa Porlier,76,,normal,FTF
+2023-0008,AS Tiare Tahiti,Manariitehauroa Porlier,85,,normal,FTF
+2023-0009,AS Taiarapu,Timiona Parker,10,,normal,FTF
+2023-0009,AS Taiarapu,Tahuhuterani Daphnis Tirao,30,,normal,FTF
+2023-0009,AS Taiarapu,Tanaoa Hioe,55,,normal,FTF
+2023-0009,AS Taiarapu,Timiona Parker,63,,normal,FTF
+2023-0010,AS Mataiea,Teva Zaveroni,35,,normal,FTF
+2023-0010,AS Tapuhute,Junior Tiaoao,22,,normal,FTF
+2023-0010,AS Tapuhute,Teanui El-Hadj-Kaddour,57,,normal,FTF
+2023-0010,AS Tapuhute,Teraupoo Jens Tepa,59,,normal,FTF
+2023-0011,AS Vénus,Teaonui Tehau,10,,normal,FTF
+2023-0011,AS Vénus,Teaonui Tehau,12,,normal,FTF
+2023-0011,AS Vénus,Teaonui Tehau,19,,normal,FTF
+2023-0011,AS Vénus,Steeve Pavaouau,83,,contra,FTF
+2023-0012,AS Tefana,Kevin Osei,9,,normal,FTF
+2023-0012,AS Tefana,Honoura Keanu Maraetefau,10,,normal,FTF
+2023-0012,AS Tefana,Teikiukumoana Robert Ah Sam,17,,normal,FTF
+2023-0012,AS Tefana,Teikiukumoana Robert Ah Sam,19,,normal,FTF
+2023-0012,AS Tefana,Kevin Osei,25,,normal,FTF
+2023-0012,AS Tefana,Manatini Sienne,32,,normal,FTF
+2023-0012,AS Tefana,Honoura Keanu Maraetefau,39,,normal,FTF
+2023-0012,AS Tefana,Honoura Keanu Maraetefau,43,,normal,FTF
+2023-0012,AS Tefana,Viritua Tiaiho,47,,normal,FTF
+2023-0012,AS Tefana,Kevin Osei,49,,normal,FTF
+2023-0012,AS Tefana,Teikiukumoana Robert Ah Sam,59,,normal,FTF
+2023-0012,AS Tefana,Sylvain Graglia,68,,normal,FTF
+2023-0012,AS Tefana,Farearii Kevin Taneroo Tuteina,70,,normal,FTF
+2023-0013,AS Vénus,Teaonui Tehau,2,,normal,FTF
+2023-0013,AS Vénus,Hikutini Teihoarii Tamarii,22,,normal,FTF
+2023-0014,AS Taiarapu,Tanaoa Hioe,45,,normal,FTF
+2023-0014,AS Taiarapu,Clement Vaiarii Tehahe,64,,normal,FTF
+2023-0014,AS Tapuhute,Junior Tiaoao,10,,normal,FTF
+2023-0014,AS Tapuhute,Junior Tiaoao,42,,normal,FTF
+2023-0014,AS Tapuhute,Junior Tiaoao,49,,normal,FTF
+2023-0014,AS Tapuhute,Teanui El-Hadj-Kaddour,72,,normal,FTF
+2023-0015,AS Papenoo,Levy Tuhariua,61,,normal,FTF
+2023-0015,AS Tohiea,Herehaunui Tarepa Gerard Ferrand,27,,normal,FTF
+2023-0015,AS Tohiea,Herehaunui Tarepa Gerard Ferrand,30,,normal,FTF
+2023-0015,AS Tohiea,Herehaunui Tarepa Gerard Ferrand,55,,normal,FTF
+2023-0016,AS Tamarii Temanava,Rainui Alexis Tze - Yu,16,,normal,FTF
+2023-0016,AS Manu-Ura,Moana Taero,22,,normal,FTF
+2023-0016,AS Manu-Ura,Teiki Tanata,88,,normal,FTF
+2023-0017,AS Tiare Tahiti,Manariitehauroa Porlier,7,,normal,FTF
+2023-0017,AS Tiare Tahiti,Tane Faarahia,37,,normal,FTF
+2023-0017,AS Tamarii Punaruu,Keanu Bruno Mooroa,53,,normal,FTF
+2023-0017,AS Tamarii Punaruu,Keanu Bruno Mooroa,58,,normal,FTF
+2023-0017,AS Tamarii Punaruu,Luciano Maiti,90,,normal,FTF
+2023-0018,Central Sport,Jess Horoi,14,,normal,FTF
+2023-0018,AS Dragon,Heremataarii Hatitio,30,,contra,FTF
+2023-0019,AS Pirae,Desire Ngiamba,8,,normal,FTF
+2023-0019,AS Pirae,Tehotu Louis Gitton,65,,normal,FTF
+2023-0019,AS Pirae,Sandro Manu Tau,76,,normal,FTF
+2023-0019,AS Taravao AC,Franck Papaura,85,,normal,FTF
+2023-0019,AS Taravao AC,Franck Papaura,90,,normal,FTF
+2023-0020,AS Tamarii Punaruu,Luciano Maiti,70,,normal,FTF
+2023-0020,AS Manu-Ura,Smith Tino,40,,normal,FTF
+2023-0020,AS Manu-Ura,Monakea Fuller,83,,normal,FTF
+2023-0021,AS Tefana,Viritua Tiaiho,56,,normal,FTF
+2023-0021,AS Tefana,Viritua Tiaiho,90,,normal,FTF
+2023-0021,Central Sport,William Voirin,5,,normal,FTF
+2023-0021,Central Sport,Jess Horoi,27,,normal,FTF
+2023-0022,AS Tohiea,Herehaunui Tarepa Gerard Ferrand,90,,normal,FTF
+2023-0022,AS Pirae,Ariiura Labaste,9,,normal,FTF
+2023-0022,AS Pirae,Tamatoa Tetauira,18,,normal,FTF
+2023-0022,AS Pirae,Yohann Tihoni,67,,normal,FTF
+2023-0023,AS Vénus,Kevin Barbe,7,,normal,FTF
+2023-0023,AS Vénus,Raiamanu Tetauira,22,,normal,FTF
+2023-0023,AS Vénus,Kevin Barbe,26,,normal,FTF
+2023-0023,AS Vénus,Roonui Tehau,36,,normal,FTF
+2023-0023,AS Vénus,Roonui Tehau,57,,normal,FTF
+2023-0024,AS Manu-Ura,Tehaamaru Maraetefau,65,,normal,FTF
+2023-0024,Central Sport,Jess Horoi,34,,normal,FTF
+2023-0024,Central Sport,Keanau Greig,49,,normal,FTF
+2023-0024,Central Sport,Allan Hnyeikone,79,,normal,FTF
+2023-0025,AS Pirae,Ariiura Labaste,14,,normal,FTF
+2023-0025,AS Pirae,Heirauarii Salem,31,,normal,FTF
+2023-0025,AS Pirae,Tehotu Louis Gitton,55,,normal,FTF
+2023-0025,AS Pirae,Thibault Pito,75,,normal,FTF
+2023-0025,AS Pirae,Teimanaiterai Karel Pater,86,,normal,FTF
+2023-0026,AS Pirae,Tehotu Louis Gitton,41,,normal,FTF
+2024-0001,AS Excelsior,Farid Siagh,38,,normal,FTF
+2024-0001,AS Taravao AC,Teuaura Teihoarii,23,,normal,FTF
+2024-0001,AS Taravao AC,Franck Papaura,45,,normal,FTF
+2024-0001,AS Taravao AC,Tanaoa Hioe,80,,normal,FTF
+2024-0002,AS Manu-Ura,Tehaamaru Maraetefau,81,,normal,FTF
+2024-0002,AS Manu-Ura,Jacob Tutavae,89,,normal,FTF
+2024-0002,AS Dragon,Tevaihau Tehuritaua,22,,normal,FTF
+2024-0002,AS Dragon,Manamana Faatomo,41,,contra,FTF
+2024-0002,AS Dragon,Rayan Yansse Oue,57,,normal,FTF
+2024-0003,AS Samine,Tumaruia Mou Sing,75,,normal,FTF
+2024-0003,AS Tefana,Tauatua Lucas,6,,normal,FTF
+2024-0003,AS Tefana,Eddy Kaspard,17,,normal,FTF
+2024-0003,AS Tefana,Tauatua Lucas,28,,normal,FTF
+2024-0003,AS Tefana,Honoura Keanu Maraetefau,34,,normal,FTF
+2024-0003,AS Tefana,Eddy Kaspard,36,,normal,FTF
+2024-0003,AS Tefana,Francois Raphael Hugues Hapipi,61,,normal,FTF
+2024-0003,AS Tefana,Francois Mu,77,,normal,FTF
+2024-0003,AS Tefana,Avearii Bennett,82,,normal,FTF
+2024-0003,AS Tefana,Tauatua Lucas,90,,normal,FTF
+2024-0004,AS Tamarii Temanava,Hugo Tauaroa,31,,normal,FTF
+2024-0004,AS Tamarii Temanava,Bryan Toromona,46,,normal,FTF
+2024-0004,AS Tamarii Temanava,Hendry Sheece Gelima,50,,normal,FTF
+2024-0004,AS Taiarapu,Timiona Parker,27,,normal,FTF
+2024-0004,AS Taiarapu,Tutehau Teavaina Tufariua,80,,normal,FTF
+2024-0004,AS Taiarapu,Moana Cuny,85,,normal,FTF
+2024-0005,AS Tapuhute,Simon Teuiarii Taruoura,89,,normal,FTF
+2024-0005,AS Jeunes Tahitiens,Rainui Alexis Tze - Yu,29,,normal,FTF
+2024-0005,AS Jeunes Tahitiens,Herehaunui Tarepa Gerard Ferrand,38,,normal,FTF
+2024-0005,AS Jeunes Tahitiens,Rainui Alexis Tze - Yu,64,,normal,FTF
+2024-0006,AS Tiare Hinano,Albert Mairau,3,,normal,FTF
+2024-0006,AS Tiare Hinano,Ariinui Metua,4,,normal,FTF
+2024-0006,AS Tiare Hinano,Ariinui Metua,24,,normal,FTF
+2024-0006,AS Tiare Hinano,Gaiz Aroquiame,50,,normal,FTF
+2024-0006,AS Tiare Hinano,Albert Mairau,51,,normal,FTF
+2024-0006,AS Tiare Hinano,Moana Fanaurai,53,,normal,FTF
+2024-0006,AS Tiare Hinano,Moana Fanaurai,61,,normal,FTF
+2024-0006,AS Tiare Hinano,Albert Mairau,65,,normal,FTF
+2024-0006,AS Tiare Hinano,Albert Mairau,66,,normal,FTF
+2024-0006,AS Tiare Hinano,Heinui Tama,70,,normal,FTF
+2024-0006,AS Tiare Hinano,Rahiti Hunter,76,,normal,FTF
+2024-0006,AS Tiare Hinano,Heinui Tama,79,,normal,FTF
+2024-0006,AS Tiare Hinano,Regis Wolher,81,,normal,FTF
+2024-0006,AS Tiare Hinano,Rahiti Hunter,84,,normal,FTF
+2024-0006,AS Tiare Hinano,Boufeldja Laribi,85,,normal,FTF
+2024-0006,AS Tiare Hinano,Boufeldja Laribi,88,,normal,FTF
+2024-0006,AS Tiare Hinano,Raimana Vincent Maiarii,89,,normal,FTF
+2024-0007,AS Mira,Freddy Tutavae,11,,normal,FTF
+2024-0007,AS Mira,Freddy Tutavae,13,,normal,FTF
+2024-0007,AS Mira,Temuriavai Nehemia Taaviri,20,,normal,FTF
+2024-0007,AS Mira,Freddy Tutavae,24,,normal,FTF
+2024-0007,AS Mira,Freddy Tutavae,31,,normal,FTF
+2024-0007,AS Mira,Muera Teinauri,77,,normal,FTF
+2024-0007,AS Mira,Loyd Hnawia,80,,normal,FTF
+2024-0007,AS Mira,Temanahiti Maraeura,83,,normal,FTF
+2024-0007,AS Mira,Loyd Hnawia,84,,normal,FTF
+2024-0007,AS Mira,Raihiti Marc Valderam Douepere,89,,normal,FTF
+2024-0007,AS Mira,Yann Vivi,90,,normal,FTF
+2024-0007,AS Arue,Steeve Raimana Hanoux,30,,normal,FTF
+2024-0007,AS Arue,Simiona Deane,39,,normal,FTF
+2024-0008,Team Faehiri,Steeve Pavaouau,70,,normal,FTF
+2024-0008,AS Pirae,Yohann Tihoni,4,,normal,FTF
+2024-0008,AS Pirae,Matatia Paama,11,,normal,FTF
+2024-0008,AS Pirae,Ariiura Labaste,18,,normal,FTF
+2024-0008,AS Pirae,Sandro Manu Tau,31,,normal,FTF
+2024-0008,AS Pirae,Yohann Tihoni,45,,normal,FTF
+2024-0008,AS Pirae,Yohann Tihoni,50,,normal,FTF
+2024-0008,AS Pirae,Steven Tetuanuitefarerii,56,,normal,FTF
+2024-0008,AS Pirae,KalÏ Lenoir,74,,normal,FTF
+2024-0008,AS Pirae,Yohann Tihoni,80,,normal,FTF
+2024-0008,AS Pirae,Yohann Tihoni,90,,normal,FTF
+2024-0009,AS Tamarii Punaruu,Heimana Tepa,63,,normal,FTF
+2024-0009,AS Tamarii Punaruu,Garry Rochette,65,,normal,FTF
+2024-0009,AS Tamarii Punaruu,Sake Josue Wathiepel,77,,normal,FTF
+2024-0009,AS Tamarii Punaruu,Tevaearai Tamatai,84,,normal,FTF
+2024-0009,AS Tamarii Punaruu,Luciano Manarii Reupena,85,,contra,FTF
+2024-0010,AS Jeunesse Marquisienne,Stanley Taata,12,,normal,FTF
+2024-0010,AS Vénus,Roonui Tehau,20,,normal,FTF
+2024-0010,AS Vénus,Roonui Tehau,28,,normal,FTF
+2024-0010,AS Vénus,Tauhiti Keck,78,,normal,FTF
+2024-0011,AS Tefana,Tehotu Louis Gitton,41,,normal,FTF
+2024-0012,AS Mira,Temuriavai Nehemia Taaviri,16,,normal,FTF
+2024-0012,AS Mira,Freddy Tutavae,17,,normal,FTF
+2024-0012,AS Mira,Temuriavai Nehemia Taaviri,19,,normal,FTF
+2024-0012,AS Mira,Yann Vivi,32,,normal,FTF
+2024-0012,AS Mira,Freddy Tutavae,40,,normal,FTF
+2024-0012,AS Mira,Loyd Hnawia,45,,normal,FTF
+2024-0012,AS Mira,Muera Teinauri,82,,normal,FTF
+2024-0012,AS Mira,Yann Vivi,86,,normal,FTF
+2024-0012,AS Mira,Temuriavai Nehemia Taaviri,90,,normal,FTF
+2024-0013,AS Tiare Hinano,Tekaviu Teihotu,3,,normal,FTF
+2024-0013,AS Tiare Hinano,Rahiti Hunter,13,,normal,FTF
+2024-0013,AS Tiare Hinano,Rahiti Hunter,21,,normal,FTF
+2024-0013,AS Tiare Hinano,Uramea Teihotaata,56,,normal,FTF
+2024-0013,AS Tiare Hinano,Teiki Vaea,70,,normal,FTF
+2024-0013,AS Tiare Hinano,Moana Fanaurai,71,,normal,FTF
+2024-0013,AS Tiare Hinano,Kohueinui Teihotua,75,,normal,FTF
+2024-0013,AS Tiare Hinano,Moana Fanaurai,85,,normal,FTF
+2024-0013,AS Tiare Anani,Opoa Hituputoka,62,,normal,FTF
+2024-0014,AS Tamarii Temanava,Heihau Hanere,17,,normal,FTF
+2024-0014,AS Tamarii Temanava,Edwin Teikiheetua Deane,33,,normal,FTF
+2024-0014,AS Tamarii Temanava,Heihau Hanere,39,,normal,FTF
+2024-0014,AS Tamarii Temanava,Vaiharuru Tapotofarerani,85,,normal,FTF
+2024-0014,AS Olympic Mahina,Malam Teiki Richmond,36,,normal,FTF
+2024-0014,AS Olympic Mahina,Hauragi Huri,75,,normal,FTF
+2024-0015,AS Dragon,Gervais Chan Kat,27,,normal,FTF
+2024-0015,AS Dragon,Rayan Yansse Oue,55,,normal,FTF
+2024-0015,AS Dragon,Teheivarii Ludivion,78,,normal,FTF
+2024-0016,AS Jeunes Tahitiens,Herehaunui Tarepa Gerard Ferrand,22,,normal,FTF
+2024-0016,Central Sport,Makalu Xowi,12,,normal,FTF
+2024-0016,Central Sport,Noah Jean-felix Jacquemetton,90,,normal,FTF
+2024-0017,AS Tamarii Punaruu,Moeterauri Rohi,79,,normal,FTF
+2024-0018,AS Tiare Tahiti,Manariitehauroa Porlier,4,,normal,FTF
+2024-0018,AS Vénus,Teaonui Tehau,52,,normal,FTF
+2024-0019,AS Tefana,Tauatua Lucas,6,,normal,FTF
+2024-0019,AS Tefana,Stephane Faatiarau,94,,normal,FTF
+2024-0020,AS Tiare Hinano,Albert Mairau,44,,normal,FTF
+2024-0020,AS Tiare Hinano,Rainui Nordman,62,,normal,FTF
+2024-0020,AS Tiare Hinano,Moana Fanaurai,115,,normal,FTF
+2024-0020,AS Tamarii Temanava,Heihau Hanere,67,,normal,FTF
+2024-0020,AS Tamarii Temanava,Hendry Sheece Gelima,87,,normal,FTF
+2024-0020,AS Tamarii Temanava,Haureva Tetuanui,124,,normal,FTF
+2024-0021,AS Dragon,Roonui Tinirauarii,90,,normal,FTF
+2024-0022,AS Tamarii Punaruu,Moeterauri Rohi,34,,normal,FTF
+2024-0022,AS Tamarii Punaruu,Moeterauri Rohi,51,,normal,FTF
+2024-0022,AS Tamarii Punaruu,Garry Rochette,59,,normal,FTF
+2024-0023,AS Tiare Hinano,Teiki Vaea,9,,normal,FTF
+2024-0023,AS Tiare Hinano,Teiki Vaea,90,,normal,FTF
+2024-0023,AS Tiare Hinano,Teiki Vaea,119,,normal,FTF
+2024-0023,AS Tamarii Punaruu,Sake Josue Wathiepel,32,,normal,FTF
+2024-0023,AS Tamarii Punaruu,Garry Rochette,55,,normal,FTF
+2024-0024,AS Dragon,Andre Gaillot,101,,normal,FTF
+2024-0024,AS Dragon,Roonui Tinirauarii,113,,normal,FTF
+2024-0025,AS Tiare Hinano,Rainui Nordman,50,,normal,FTF
+2024-0025,AS Dragon,Roonui Tinirauarii,26,,normal,FTF
+2024-0025,AS Dragon,Andre Gaillot,30,,normal,FTF
+2024-0025,AS Dragon,Roonui Tinirauarii,36,,normal,FTF
+2024-0025,AS Dragon,Roonui Tinirauarii,75,,normal,FTF
+2025-0002,AS Dragon,Andre Gaillot,31,,normal,FTF
+2025-0002,AS Dragon,Rayan Yansse Oue,39,,normal,FTF
+2025-0002,AS Dragon,Makalu Xowi,48,,normal,FTF
+2025-0002,AS Dragon,Makalu Xowi,64,,normal,FTF
+2025-0002,AS Dragon,Makalu Xowi,65,,normal,FTF
+2025-0002,AS Dragon,Christopher Atani,81,,normal,FTF
+2025-0003,AS Jeunes Tahitiens,Loyd Hnawia,47,,normal,FTF
+2025-0003,AS Tiare Tahiti,Tohivea Haring,19,,normal,FTF
+2025-0003,AS Tiare Tahiti,Tohivea Haring,26,,normal,FTF
+2025-0003,AS Tiare Tahiti,Temanuehau Mariteragi,90,,normal,FTF
+2025-0004,AS Tamarii Temanava,Bryan Toromona,46,,normal,FTF
+2025-0004,AS Tamarii Temanava,Bryan Toromona,55,,normal,FTF
+2025-0004,AS Manu-Ura,Temarama Fraddy Tauihara,77,,normal,FTF
+2025-0005,AS Samine,Karl Miro,44,,normal,FTF
+2025-0005,Central Sport,Aaron Tuhiva Aturia,57,,normal,FTF
+2025-0005,Central Sport,Gale Raymond Luewadia,87,,normal,FTF
+2025-0006,AS Taiarapu,Wallen Teiri,5,,normal,FTF
+2025-0006,AS Taiarapu,Owen Ariiterai Teiri,20,,normal,FTF
+2025-0006,AS Taiarapu,Antonio Fiu,34,,normal,FTF
+2025-0006,AS Taiarapu,Owen Ariiterai Teiri,40,,normal,FTF
+2025-0006,AS Taiarapu,Raimana Tetuanui,52,,normal,FTF
+2025-0006,AS Taiarapu,Antonio Fiu,61,,normal,FTF
+2025-0006,AS Taiarapu,Raimana Tetuanui,75,,normal,FTF
+2025-0007,Team Faehiri,Vainui Peters,67,,normal,FTF
+2025-0007,AS Tefana,Francois Mu,2,,normal,FTF
+2025-0007,AS Tefana,Teikiukumoana Robert Ah Sam,5,,normal,FTF
+2025-0007,AS Tefana,Kavai'ei Morgant,14,,normal,FTF
+2025-0007,AS Tefana,Tauatua Lucas,18,,normal,FTF
+2025-0007,AS Tefana,Francois Mu,30,,normal,FTF
+2025-0007,AS Tefana,Teikiukumoana Robert Ah Sam,32,,normal,FTF
+2025-0007,AS Tefana,Tauatua Lucas,43,,normal,FTF
+2025-0007,AS Tefana,Teikiukumoana Robert Ah Sam,51,,normal,FTF
+2025-0007,AS Tefana,Honoura Keanu Maraetefau,64,,normal,FTF
+2025-0007,AS Tefana,Teddy O'connor,77,,normal,FTF
+2025-0007,AS Tefana,Teuruarii Lenny Chung,89,,normal,FTF
+2025-0008,AS Saint-Étienne (Ua Pou),Bernard Kiihapaa,69,,normal,FTF
+2025-0008,AS Tamarii Punaruu,Ariinui Ariioehau,25,,normal,FTF
+2025-0008,AS Tamarii Punaruu,Tekaki Sangue,74,,normal,FTF
+2025-0009,AS Pirae,Donavan Bourebare,80,,normal,FTF
+2025-0009,AS Taravao AC,Reia Jacky Toofa,48,,normal,FTF
+2025-0010,AS Tamarii Temanava,Theophile Turuarii Marirai,50,,normal,FTF
+2025-0010,AS Excelsior,Etienne Nanuaiterai,52,,normal,FTF
+2025-0011,AS Tamarii Punaruu,Elie Jamet,15,,normal,FTF
+2025-0011,AS Tamarii Punaruu,Garry Rochette,23,,normal,FTF
+2025-0011,AS Tamarii Punaruu,Elie Jamet,25,,normal,FTF
+2025-0011,AS Tamarii Punaruu,Sake Josue Wathiepel,45,,normal,FTF
+2025-0011,AS Tamarii Punaruu,Teheivarii Ludivion,51,,normal,FTF
+2025-0011,AS Tamarii Punaruu,Anuhea Arapari,54,,normal,FTF
+2025-0011,AS Tamarii Punaruu,Tekaki Sangue,84,,normal,FTF
+2025-0011,AS Tamarii Punaruu,Anuhea Arapari,85,,normal,FTF
+2025-0011,AS Tamarii Punaruu,Niihau Nathan Siaou Chin,88,,normal,FTF
+2025-0011,AS Tamarii Punaruu,Anuhea Arapari,90,,normal,FTF
+2025-0012,AS Dragon,Ariitapu Asen,90,,normal,FTF
+2025-0012,AS Mira,Mihirau David Heaven Germain,35,,normal,FTF
+2025-0013,Central Sport,Maitere Tanerii,17,,normal,FTF
+2025-0013,Central Sport,Maitere Tanerii,21,,normal,FTF
+2025-0013,Central Sport,Maitere Tanerii,39,,normal,FTF
+2025-0013,Central Sport,Teiki Kananou,54,,normal,FTF
+2025-0013,AS Taiarapu,Owen Ariiterai Teiri,6,,normal,FTF
+2025-0013,AS Taiarapu,Owen Ariiterai Teiri,13,,normal,FTF
+2025-0013,AS Taiarapu,Owen Ariiterai Teiri,44,,normal,FTF
+2025-0014,AS Tiare Tahiti,Poutetainui Teriinohorai,1,,normal,FTF
+2025-0014,AS Tiare Tahiti,Manueva Tumg,19,,normal,FTF
+2025-0015,AS Vénus,Teaonui Tehau,14,,normal,FTF
+2025-0015,AS Vénus,Manuarii Paehau Manolo Shan,30,,normal,FTF
+2025-0015,AS Vénus,Tauhiti Keck,38,,normal,FTF
+2025-0015,AS Vénus,Eddy Kaspard,70,,normal,FTF
+2025-0016,AS Tefana,Kavai'ei Morgant,2,,normal,FTF
+2025-0016,AS Tefana,Francois Mu,16,,normal,FTF
+2025-0016,AS Tefana,Tauatua Lucas,36,,normal,FTF
+2025-0016,AS Tefana,Yanis Dim Etong,66,,normal,FTF
+2025-0016,AS Tefana,Teikiukumoana Robert Ah Sam,90,,normal,FTF
+2025-0017,AS Tamarii Punaruu,Tekaki Sangue,22,,normal,FTF
+2025-0017,AS Tamarii Punaruu,Tekaki Sangue,43,,normal,FTF
+2025-0017,AS Tamarii Punaruu,Niihau Nathan Siaou Chin,52,,normal,FTF
+2025-0017,AS Tamarii Punaruu,Pothin Poma,78,,contra,FTF
+2025-0017,AS Tamarii Punaruu,Anuhea Arapari,80,,normal,FTF
+2025-0017,AS Tamarii Punaruu,Elie Jamet,89,,normal,FTF
+2025-0017,AS Dragon,Roonui Tinirauarii,33,,normal,FTF
+2025-0018,AS Vénus,Mana Emile Teniau,53,,normal,FTF
+2025-0018,AS Vénus,Tauhiti Keck,75,,normal,FTF
+2025-0018,AS Vénus,Eddy Kaspard,90,,normal,FTF
+2025-0018,AS Tefana,Tauatua Lucas,58,,normal,FTF
+2025-0019,AS Tamarii Temanava,Tinorua Joel Toromona,9,,normal,FTF
+2025-0019,AS Tamarii Temanava,Bryan Toromona,43,,normal,FTF
+2025-0019,AS Tiare Tahiti,Tohivea Haring,12,,normal,FTF
+2025-0019,AS Tiare Tahiti,Manariitehauroa Porlier,16,,normal,FTF
+2025-0020,Central Sport,Kamalani Terainui Bennett,12,,normal,FTF
+2025-0020,AS Pirae,Ariiura Labaste,2,,normal,FTF
+2025-0020,AS Pirae,Desire Ngiamba,57,,normal,FTF
+2025-0021,AS Pirae,Ariiura Labaste,21,,normal,FTF
+2025-0021,AS Pirae,Yohann Tihoni,28,,normal,FTF
+2025-0021,AS Pirae,Tiaitau Patrice Vauquelin,45,,normal,FTF
+2025-0021,AS Pirae,Taumihau Tiatia,53,,normal,FTF
+2025-0021,AS Pirae,Matatia Paama,57,,normal,FTF
+2025-0021,AS Pirae,Anahoa Aharau,66,,normal,FTF
+2025-0021,AS Pirae,Taumihau Tiatia,90,,normal,FTF
+2025-0021,AS Pirae,Ariiura Labaste,90,,normal,FTF
+2025-0021,AS Tamarii Temanava,Theophile Turuarii Marirai,52,,normal,FTF
+2025-0021,AS Tamarii Temanava,Theophile Turuarii Marirai,56,,normal,FTF
+2025-0021,AS Tamarii Temanava,Maheanuu Arapari,87,,normal,FTF
+2025-0021,AS Tamarii Temanava,Theophile Turuarii Marirai,89,,normal,FTF
+2025-0023,AS Pirae,Taumihau Tiatia,38,,normal,FTF
+2025-0023,AS Pirae,Patrick Tepa,44,,normal,FTF
+2025-0023,AS Tamarii Punaruu,Sake Josue Wathiepel,90,,normal,FTF

@@ -1,0 +1,5026 @@
+[
+{
+"id": "7631",
+"mandante": "AS TAC",
+"visitante": "AS OL.MAHINA",
+"gm": 2,
+"gv": 0,
+"data": "2018-09-29",
+"gols": [
+[
+75,
+null,
+"m",
+"Yohann TIHONI",
+"normal"
+],
+[
+86,
+null,
+"m",
+"Miriarii Alfred TAMU",
+"normal"
+]
+]
+},
+{
+"id": "7632",
+"mandante": "AS VAIETE",
+"visitante": "AS PAPENOO",
+"gm": 2,
+"gv": 5,
+"data": "2018-09-29",
+"gols": [
+[
+3,
+null,
+"v",
+"Magnao RIARIA",
+"normal"
+],
+[
+7,
+null,
+"v",
+"Arnold Raimoana MOARII",
+"normal"
+],
+[
+14,
+null,
+"v",
+"Arnold Raimoana MOARII",
+"normal"
+],
+[
+36,
+null,
+"v",
+"Levy TUHARIUA",
+"normal"
+],
+[
+65,
+null,
+"m",
+"Heimana FAARAHIA",
+"normal"
+],
+[
+68,
+null,
+"m",
+"Heimana FAARAHIA",
+"normal"
+],
+[
+90,
+null,
+"v",
+"Levy TUHARIUA",
+"normal"
+]
+]
+},
+{
+"id": "7633",
+"mandante": "AS PAPARA FC",
+"visitante": "AS PUNARUU",
+"gm": 3,
+"gv": 5,
+"data": "2018-09-29",
+"gols": [
+[
+24,
+null,
+"m",
+"Teihoarii Tefa TUPAHURURU",
+"normal"
+],
+[
+37,
+null,
+"v",
+"Ariinui ARIIOEHAU",
+"normal"
+],
+[
+43,
+null,
+"v",
+"Taiau BROTHERS",
+"normal"
+],
+[
+48,
+null,
+"v",
+"Ariinui ARIIOEHAU",
+"normal"
+],
+[
+59,
+null,
+"v",
+"Heremoana HOATA",
+"normal"
+],
+[
+74,
+null,
+"m",
+"Teihoarii Tefa TUPAHURURU",
+"normal"
+],
+[
+81,
+null,
+"v",
+"Paul Manuera FROGIER",
+"normal"
+],
+[
+97,
+null,
+"m",
+"Vehiatua GRAFFE",
+"normal"
+]
+]
+},
+{
+"id": "7634",
+"mandante": "AS TEVA FC",
+"visitante": "AS MATAIEA",
+"gm": 3,
+"gv": 3,
+"data": "2018-09-29",
+"gols": [
+[
+7,
+null,
+"m",
+"Franck THUNOT",
+"normal"
+],
+[
+15,
+null,
+"v",
+"Heiarii MAI",
+"contra"
+],
+[
+29,
+null,
+"m",
+"Rainui TOPA",
+"contra"
+],
+[
+55,
+null,
+"v",
+"Autuarii Teva POIRSON",
+"normal"
+],
+[
+77,
+null,
+"m",
+"Mike TCHEOU",
+"normal"
+],
+[
+81,
+null,
+"v",
+"Amaiterai DOOM",
+"normal"
+]
+]
+},
+{
+"id": "7635",
+"mandante": "AS TEFANA",
+"visitante": "AS EXCELSIOR",
+"gm": 3,
+"gv": 2,
+"data": "2018-09-29",
+"gols": [
+[
+7,
+null,
+"m",
+"Jean-yves (j) PARAUE",
+"normal"
+],
+[
+30,
+null,
+"m",
+"Teviarai JORDAN",
+"normal"
+],
+[
+70,
+null,
+"v",
+"Ouane CIVIL",
+"normal"
+],
+[
+77,
+null,
+"m",
+"Teviarai JORDAN",
+"normal"
+],
+[
+92,
+null,
+"v",
+"Ouane CIVIL",
+"normal"
+]
+]
+},
+{
+"id": "7641",
+"mandante": "AS PAPARA FC",
+"visitante": "AS TEFANA",
+"gm": 3,
+"gv": 5,
+"data": "2018-10-06",
+"gols": [
+[
+3,
+null,
+"v",
+"Kahutia Goran PAUTU",
+"normal"
+],
+[
+17,
+null,
+"v",
+"Tangihia HAUATA",
+"normal"
+],
+[
+40,
+null,
+"v",
+"Kahutia Goran PAUTU",
+"normal"
+],
+[
+43,
+null,
+"v",
+"Teviarai JORDAN",
+"normal"
+],
+[
+51,
+null,
+"v",
+"Jean-yves (j) PARAUE",
+"normal"
+],
+[
+58,
+null,
+"m",
+"Harold Rainui TEAHU",
+"normal"
+],
+[
+66,
+null,
+"m",
+"Frederic TAKAMOANA",
+"normal"
+],
+[
+86,
+null,
+"m",
+"Frederic TAKAMOANA",
+"normal"
+]
+]
+},
+{
+"id": "7643",
+"mandante": "AS TEVA FC",
+"visitante": "AS PUNARUU",
+"gm": 1,
+"gv": 7,
+"data": "2018-10-06",
+"gols": [
+[
+8,
+null,
+"m",
+"Alexis TCHEOU",
+"normal"
+],
+[
+13,
+null,
+"v",
+"Nahiti Natua TAIAVA",
+"normal"
+],
+[
+25,
+null,
+"v",
+"Eric PAPIN",
+"normal"
+],
+[
+31,
+null,
+"v",
+"Taiau BROTHERS",
+"normal"
+],
+[
+63,
+null,
+"v",
+"Rahiti HUNTER",
+"normal"
+],
+[
+75,
+null,
+"v",
+"Walsen Tetuanui TEURUA",
+"normal"
+],
+[
+79,
+null,
+"v",
+"Heremoana HOATA",
+"normal"
+],
+[
+85,
+null,
+"v",
+"Ariinui ARIIOEHAU",
+"normal"
+]
+]
+},
+{
+"id": "7644",
+"mandante": "AS TAC",
+"visitante": "AS MATAIEA",
+"gm": 4,
+"gv": 0,
+"data": "2018-10-06",
+"gols": [
+[
+31,
+null,
+"m",
+"Yohann TIHONI",
+"normal"
+],
+[
+58,
+null,
+"m",
+"Teuaura TEIHOARII",
+"normal"
+],
+[
+61,
+null,
+"m",
+"Yohann TIHONI",
+"normal"
+],
+[
+72,
+null,
+"m",
+"Teariki DUPOND",
+"normal"
+]
+]
+},
+{
+"id": "7642",
+"mandante": "AS PAPENOO",
+"visitante": "AS OL.MAHINA",
+"gm": 0,
+"gv": 0,
+"data": "2018-10-07",
+"gols": []
+},
+{
+"id": "7640",
+"mandante": "AS EXCELSIOR",
+"visitante": "AS VAIETE",
+"gm": 1,
+"gv": 0,
+"data": "2018-11-06",
+"gols": [
+[
+4,
+null,
+"m",
+"Ouane CIVIL",
+"normal"
+]
+]
+},
+{
+"id": "7680",
+"mandante": "AS OL.MAHINA",
+"visitante": "AS VAIETE",
+"gm": 3,
+"gv": 2,
+"data": "2018-10-12",
+"gols": [
+[
+19,
+null,
+"v",
+"Teivarii KAIHA",
+"normal"
+],
+[
+29,
+null,
+"m",
+"Timberley HURIA",
+"normal"
+],
+[
+31,
+null,
+"v",
+"Tehaunui Augustin BARSINAS",
+"normal"
+],
+[
+64,
+null,
+"m",
+"Ricky TETUAROA",
+"normal"
+],
+[
+78,
+null,
+"m",
+"Taimanarii KAIHA",
+"normal"
+]
+]
+},
+{
+"id": "7679",
+"mandante": "AS EXCELSIOR",
+"visitante": "AS PAPARA FC",
+"gm": 5,
+"gv": 2,
+"data": "2018-10-12",
+"gols": [
+[
+18,
+null,
+"m",
+"Leon Taharia CHAN",
+"normal"
+],
+[
+28,
+null,
+"m",
+"Leon Taharia CHAN",
+"normal"
+],
+[
+33,
+null,
+"m",
+"Leon Taharia CHAN",
+"normal"
+],
+[
+40,
+null,
+"v",
+"Teihoarii Tefa TUPAHURURU",
+"normal"
+],
+[
+51,
+null,
+"m",
+"Etienne NANUAITERAI",
+"normal"
+],
+[
+69,
+null,
+"m",
+"Leon Taharia CHAN",
+"normal"
+],
+[
+75,
+null,
+"v",
+"Vehiatua GRAFFE",
+"normal"
+]
+]
+},
+{
+"id": "7682",
+"mandante": "AS MATAIEA",
+"visitante": "AS PAPENOO",
+"gm": 4,
+"gv": 3,
+"data": "2018-10-13",
+"gols": [
+[
+8,
+null,
+"m",
+"Tehaunui ORI",
+"normal"
+],
+[
+33,
+null,
+"m",
+"Tehaunui ORI",
+"normal"
+],
+[
+36,
+null,
+"v",
+"Arnold Raimoana MOARII",
+"normal"
+],
+[
+37,
+null,
+"m",
+"Teva ZAVERONI",
+"normal"
+],
+[
+39,
+null,
+"v",
+"Levy TUHARIUA",
+"normal"
+],
+[
+78,
+null,
+"m",
+"Amaiterai DOOM",
+"normal"
+],
+[
+84,
+null,
+"v",
+"Tuapari Damien MOTAHI",
+"normal"
+]
+]
+},
+{
+"id": "7681",
+"mandante": "AS TEFANA",
+"visitante": "AS TEVA FC",
+"gm": 6,
+"gv": 1,
+"data": "2018-10-13",
+"gols": [
+[
+8,
+null,
+"m",
+"Teviarai JORDAN",
+"normal"
+],
+[
+14,
+null,
+"m",
+"Teviarai JORDAN",
+"normal"
+],
+[
+18,
+null,
+"m",
+"Teviarai JORDAN",
+"normal"
+],
+[
+54,
+null,
+"m",
+"Jean-yves (j) PARAUE",
+"normal"
+],
+[
+74,
+null,
+"m",
+"Jean-yves (j) PARAUE",
+"normal"
+],
+[
+77,
+null,
+"m",
+"Stanley ATANI",
+"normal"
+],
+[
+88,
+null,
+"v",
+"Franck THUNOT",
+"normal"
+]
+]
+},
+{
+"id": "7683",
+"mandante": "AS PUNARUU",
+"visitante": "AS TAC",
+"gm": 2,
+"gv": 2,
+"data": "2018-10-14",
+"gols": [
+[
+4,
+null,
+"v",
+"Yohann TIHONI",
+"normal"
+],
+[
+20,
+null,
+"m",
+"Taiau BROTHERS",
+"normal"
+],
+[
+61,
+null,
+"m",
+"Taiau BROTHERS",
+"normal"
+],
+[
+98,
+null,
+"v",
+"Jason Punuatua PAPAURA",
+"normal"
+]
+]
+},
+{
+"id": "7684",
+"mandante": "AS VAIETE",
+"visitante": "AS PAPARA FC",
+"gm": 6,
+"gv": 3,
+"data": "2018-10-20",
+"gols": [
+[
+15,
+null,
+"v",
+"Teihoarii Tefa TUPAHURURU",
+"normal"
+],
+[
+37,
+null,
+"m",
+"Tehaunui Augustin BARSINAS",
+"normal"
+],
+[
+44,
+null,
+"v",
+"Teihoarii Tefa TUPAHURURU",
+"normal"
+],
+[
+50,
+null,
+"m",
+"Teiki TANATA",
+"normal"
+],
+[
+57,
+null,
+"m",
+"Benson MANARII",
+"normal"
+],
+[
+59,
+null,
+"m",
+"Benson MANARII",
+"normal"
+],
+[
+76,
+null,
+"v",
+"Teihoarii Tefa TUPAHURURU",
+"normal"
+],
+[
+78,
+null,
+"m",
+"Antoine Vanaga Tane TAVE",
+"normal"
+],
+[
+88,
+null,
+"m",
+"Moetini TIMIONA",
+"normal"
+]
+]
+},
+{
+"id": "7685",
+"mandante": "AS PAPENOO",
+"visitante": "AS PUNARUU",
+"gm": 2,
+"gv": 2,
+"data": "2018-10-20",
+"gols": [
+[
+41,
+null,
+"m",
+"Levy TUHARIUA",
+"normal"
+],
+[
+50,
+null,
+"m",
+"Alex Tafarai KALSBEEK",
+"normal"
+],
+[
+60,
+null,
+"v",
+"Eric PAPIN",
+"normal"
+],
+[
+67,
+null,
+"v",
+"Ariinui ARIIOEHAU",
+"normal"
+]
+]
+},
+{
+"id": "7686",
+"mandante": "AS MATAIEA",
+"visitante": "AS OL.MAHINA",
+"gm": 0,
+"gv": 2,
+"data": "2018-10-20",
+"gols": [
+[
+33,
+null,
+"v",
+"Ariirata POUIRA",
+"normal"
+],
+[
+92,
+null,
+"v",
+"Romano TETUAROA",
+"normal"
+]
+]
+},
+{
+"id": "7687",
+"mandante": "AS TAC",
+"visitante": "AS TEFANA",
+"gm": 3,
+"gv": 2,
+"data": "2018-10-20",
+"gols": [
+[
+7,
+null,
+"m",
+"Yohann TIHONI",
+"normal"
+],
+[
+12,
+null,
+"m",
+"Teuaura TEIHOARII",
+"normal"
+],
+[
+38,
+null,
+"v",
+"Jean-yves (j) PARAUE",
+"normal"
+],
+[
+43,
+null,
+"m",
+"Yohann TIHONI",
+"normal"
+],
+[
+47,
+null,
+"v",
+"Edgar CHUNG",
+"normal"
+]
+]
+},
+{
+"id": "7688",
+"mandante": "AS TEVA FC",
+"visitante": "AS EXCELSIOR",
+"gm": 3,
+"gv": 4,
+"data": "2018-10-21",
+"gols": [
+[
+2,
+null,
+"m",
+"Mike TCHEOU",
+"normal"
+],
+[
+21,
+null,
+"v",
+"Etienne NANUAITERAI",
+"normal"
+],
+[
+39,
+null,
+"m",
+"Mike TCHEOU",
+"normal"
+],
+[
+42,
+null,
+"v",
+"Teikiukumoana Robert AH SAM",
+"normal"
+],
+[
+47,
+null,
+"m",
+"Mike TCHEOU",
+"normal"
+],
+[
+58,
+null,
+"v",
+"Leon Taharia CHAN",
+"normal"
+],
+[
+79,
+null,
+"v",
+"Teikiukumoana Robert AH SAM",
+"normal"
+]
+]
+},
+{
+"id": "7691",
+"mandante": "AS TAC",
+"visitante": "AS EXCELSIOR",
+"gm": 5,
+"gv": 3,
+"data": "2018-10-27",
+"gols": [
+[
+17,
+null,
+"m",
+"Yohann TIHONI",
+"normal"
+],
+[
+23,
+null,
+"v",
+"Teikiukumoana Robert AH SAM",
+"normal"
+],
+[
+27,
+null,
+"m",
+"Teuaura TEIHOARII",
+"normal"
+],
+[
+31,
+null,
+"m",
+"Franck PAPAURA",
+"normal"
+],
+[
+36,
+null,
+"m",
+"Teuaura TEIHOARII",
+"normal"
+],
+[
+44,
+null,
+"m",
+"Teuaura TEIHOARII",
+"normal"
+],
+[
+70,
+null,
+"v",
+"Leon Taharia CHAN",
+"normal"
+],
+[
+78,
+null,
+"v",
+"Teikiukumoana Robert AH SAM",
+"normal"
+]
+]
+},
+{
+"id": "7692",
+"mandante": "AS MATAIEA",
+"visitante": "AS VAIETE",
+"gm": 6,
+"gv": 5,
+"data": "2018-10-27",
+"gols": null
+},
+{
+"id": "7690",
+"mandante": "AS TEFANA",
+"visitante": "AS PAPENOO",
+"gm": 4,
+"gv": 2,
+"data": "2018-10-27",
+"gols": [
+[
+17,
+null,
+"v",
+"Levy TUHARIUA",
+"normal"
+],
+[
+44,
+null,
+"v",
+"Tehauroarii MORE",
+"normal"
+],
+[
+47,
+null,
+"m",
+"Teviarai JORDAN",
+"normal"
+],
+[
+49,
+null,
+"m",
+"Temarii TINORUA",
+"normal"
+],
+[
+51,
+null,
+"m",
+"David CHANG KOEI CHANG",
+"normal"
+],
+[
+79,
+null,
+"m",
+"David CHANG KOEI CHANG",
+"normal"
+]
+]
+},
+{
+"id": "7693",
+"mandante": "AS PUNARUU",
+"visitante": "AS OL.MAHINA",
+"gm": 3,
+"gv": 4,
+"data": "2018-10-28",
+"gols": [
+[
+18,
+null,
+"v",
+"Orai PIOKOE",
+"normal"
+],
+[
+40,
+null,
+"m",
+"Eric PAPIN",
+"normal"
+],
+[
+43,
+null,
+"m",
+"Walsen Tetuanui TEURUA",
+"normal"
+],
+[
+51,
+null,
+"v",
+"Ariirata POUIRA",
+"normal"
+],
+[
+67,
+null,
+"v",
+"Denji KAIHA",
+"normal"
+],
+[
+75,
+null,
+"v",
+"Denji KAIHA",
+"normal"
+],
+[
+93,
+null,
+"m",
+"Vaiarii Steve Lauwson TEIHOARII",
+"normal"
+]
+]
+},
+{
+"id": "7689",
+"mandante": "AS PAPARA FC",
+"visitante": "AS TEVA FC",
+"gm": 5,
+"gv": 4,
+"data": "2018-11-10",
+"gols": [
+[
+11,
+null,
+"v",
+"Wilfred Iotua TAHUAITU",
+"normal"
+],
+[
+12,
+null,
+"v",
+"Temarama Steeve AVAEORU",
+"normal"
+],
+[
+25,
+null,
+"m",
+"Renzo TOROHIA",
+"normal"
+],
+[
+37,
+null,
+"m",
+"Harold Rainui TEAHU",
+"normal"
+],
+[
+45,
+null,
+"m",
+"Teihoarii Tefa TUPAHURURU",
+"normal"
+],
+[
+47,
+null,
+"v",
+"Sapin PIHAATAE",
+"normal"
+],
+[
+57,
+null,
+"v",
+"Franck THUNOT",
+"normal"
+],
+[
+65,
+null,
+"m",
+"Ramon Teihoarii TAVAE",
+"normal"
+],
+[
+87,
+null,
+"m",
+"Heifara TEPA",
+"normal"
+]
+]
+},
+{
+"id": "7694",
+"mandante": "AS EXCELSIOR",
+"visitante": "AS PAPENOO",
+"gm": 2,
+"gv": 3,
+"data": "2018-11-02",
+"gols": [
+[
+5,
+null,
+"v",
+"Magnao RIARIA",
+"normal"
+],
+[
+34,
+null,
+"m",
+"Glen Maui GARBUTT",
+"normal"
+],
+[
+40,
+null,
+"m",
+"Leon Taharia CHAN",
+"normal"
+],
+[
+42,
+null,
+"v",
+"Ariiteuira TEPA",
+"normal"
+],
+[
+57,
+null,
+"v",
+"Arnold Raimoana MOARII",
+"normal"
+]
+]
+},
+{
+"id": "7695",
+"mandante": "AS OL.MAHINA",
+"visitante": "AS TEFANA",
+"gm": 1,
+"gv": 1,
+"data": "2018-11-02",
+"gols": [
+[
+55,
+null,
+"v",
+"Sofiene Teiki BOUKROUMA",
+"normal"
+],
+[
+77,
+null,
+"m",
+"Heipuarii ETAETA",
+"normal"
+]
+]
+},
+{
+"id": "7696",
+"mandante": "AS MATAIEA",
+"visitante": "AS PUNARUU",
+"gm": 2,
+"gv": 2,
+"data": "2018-11-03",
+"gols": [
+[
+3,
+null,
+"v",
+"Walsen Tetuanui TEURUA",
+"normal"
+],
+[
+26,
+null,
+"v",
+"Walsen Tetuanui TEURUA",
+"normal"
+],
+[
+56,
+null,
+"m",
+"Amaiterai DOOM",
+"normal"
+],
+[
+90,
+null,
+"m",
+"Aldo PAARIOTARE",
+"normal"
+]
+]
+},
+{
+"id": "7698",
+"mandante": "AS VAIETE",
+"visitante": "AS TEVA FC",
+"gm": 6,
+"gv": 3,
+"data": "2018-11-03",
+"gols": [
+[
+2,
+null,
+"v",
+"Nehei Greig TUAIVA",
+"normal"
+],
+[
+5,
+null,
+"m",
+"Benson MANARII",
+"normal"
+],
+[
+34,
+null,
+"m",
+"Teiki TANATA",
+"normal"
+],
+[
+47,
+null,
+"m",
+"Usiera PUKOKI",
+"normal"
+],
+[
+52,
+null,
+"m",
+"Tehaunui Augustin BARSINAS",
+"normal"
+],
+[
+57,
+null,
+"m",
+"Tehaunui Augustin BARSINAS",
+"normal"
+],
+[
+70,
+null,
+"v",
+"Kevin Tamati KAINUKU",
+"normal"
+],
+[
+83,
+null,
+"m",
+"Mohi NOHO",
+"normal"
+],
+[
+86,
+null,
+"v",
+"Nehei Greig TUAIVA",
+"normal"
+]
+]
+},
+{
+"id": "7697",
+"mandante": "AS TAC",
+"visitante": "AS PAPARA FC",
+"gm": 6,
+"gv": 1,
+"data": "2018-11-07",
+"gols": [
+[
+1,
+null,
+"m",
+"Yohann TIHONI",
+"normal"
+],
+[
+20,
+null,
+"m",
+"Teuaura TEIHOARII",
+"normal"
+],
+[
+34,
+null,
+"m",
+"Teuaura TEIHOARII",
+"normal"
+],
+[
+38,
+null,
+"m",
+"Yohann TIHONI",
+"normal"
+],
+[
+39,
+null,
+"m",
+"Yohann TIHONI",
+"normal"
+],
+[
+42,
+null,
+"m",
+"Teuaura TEIHOARII",
+"normal"
+],
+[
+72,
+null,
+"v",
+"John LEE THAM",
+"normal"
+]
+]
+},
+{
+"id": "7701",
+"mandante": "AS TEFANA",
+"visitante": "AS MATAIEA",
+"gm": 2,
+"gv": 4,
+"data": "2018-11-17",
+"gols": [
+[
+18,
+null,
+"v",
+"Teva ZAVERONI",
+"normal"
+],
+[
+58,
+null,
+"v",
+"Amaiterai DOOM",
+"normal"
+],
+[
+72,
+null,
+"v",
+"Tamatoa Barry Stam TAUIHARA",
+"normal"
+],
+[
+81,
+null,
+"v",
+"Amaiterai DOOM",
+"normal"
+],
+[
+85,
+null,
+"m",
+"Hoku TEAHA",
+"normal"
+],
+[
+91,
+null,
+"m",
+"David CHANG KOEI CHANG",
+"normal"
+]
+]
+},
+{
+"id": "7702",
+"mandante": "AS TEVA FC",
+"visitante": "AS TAC",
+"gm": 0,
+"gv": 7,
+"data": "2018-11-17",
+"gols": [
+[
+4,
+null,
+"v",
+"Yohann TIHONI",
+"normal"
+],
+[
+16,
+null,
+"v",
+"Yohann TIHONI",
+"normal"
+],
+[
+34,
+null,
+"v",
+"Yohann TIHONI",
+"normal"
+],
+[
+40,
+null,
+"v",
+"Tamahere MADRENES",
+"normal"
+],
+[
+44,
+null,
+"v",
+"Jason Punuatua PAPAURA",
+"normal"
+],
+[
+53,
+null,
+"v",
+"Teuaura TEIHOARII",
+"normal"
+],
+[
+73,
+null,
+"v",
+"Miriarii Alfred TAMU",
+"normal"
+]
+]
+},
+{
+"id": "7703",
+"mandante": "AS VAIETE",
+"visitante": "AS PUNARUU",
+"gm": 4,
+"gv": 3,
+"data": "2018-11-17",
+"gols": null
+},
+{
+"id": "7699",
+"mandante": "AS EXCELSIOR",
+"visitante": "AS OL.MAHINA",
+"gm": 1,
+"gv": 1,
+"data": "2018-11-18",
+"gols": [
+[
+13,
+null,
+"v",
+"Taimanarii KAIHA",
+"normal"
+],
+[
+30,
+null,
+"m",
+"Etienne NANUAITERAI",
+"normal"
+]
+]
+},
+{
+"id": "7700",
+"mandante": "AS PAPENOO",
+"visitante": "AS PAPARA FC",
+"gm": 1,
+"gv": 1,
+"data": "2018-11-18",
+"gols": [
+[
+8,
+null,
+"m",
+"Levy TUHARIUA",
+"normal"
+],
+[
+57,
+null,
+"v",
+"Yannick Christian TOROHIA",
+"normal"
+]
+]
+},
+{
+"id": "7704",
+"mandante": "AS VAIETE",
+"visitante": "AS TAC",
+"gm": 2,
+"gv": 4,
+"data": "2018-11-23",
+"gols": [
+[
+46,
+null,
+"v",
+"Tamahere MADRENES",
+"normal"
+],
+[
+48,
+null,
+"m",
+"Tehaamaru MARAETEFAU",
+"normal"
+],
+[
+61,
+null,
+"v",
+"Marcel TIHONI",
+"normal"
+],
+[
+67,
+null,
+"v",
+"Yohann TIHONI",
+"normal"
+],
+[
+84,
+null,
+"v",
+"Yohann TIHONI",
+"normal"
+],
+[
+85,
+null,
+"m",
+"Benson MANARII",
+"normal"
+]
+]
+},
+{
+"id": "7706",
+"mandante": "AS PAPENOO",
+"visitante": "AS TEVA FC",
+"gm": 1,
+"gv": 3,
+"data": "2018-11-24",
+"gols": null
+},
+{
+"id": "7708",
+"mandante": "AS PAPARA FC",
+"visitante": "AS OL.MAHINA",
+"gm": 1,
+"gv": 3,
+"data": "2018-11-24",
+"gols": [
+[
+32,
+null,
+"v",
+"Heipuarii ETAETA",
+"normal"
+],
+[
+45,
+null,
+"v",
+"Heipuarii ETAETA",
+"normal"
+],
+[
+56,
+null,
+"v",
+"Denji KAIHA",
+"normal"
+],
+[
+80,
+null,
+"m",
+"Vahipi Hans MAURITERA",
+"normal"
+]
+]
+},
+{
+"id": "7705",
+"mandante": "AS PUNARUU",
+"visitante": "AS TEFANA",
+"gm": 2,
+"gv": 2,
+"data": "2018-11-25",
+"gols": [
+[
+16,
+null,
+"m",
+"Walsen Tetuanui TEURUA",
+"normal"
+],
+[
+19,
+null,
+"v",
+"Temarii TINORUA",
+"normal"
+],
+[
+48,
+null,
+"v",
+"Teviarai JORDAN",
+"normal"
+],
+[
+73,
+null,
+"m",
+"Ariinui ARIIOEHAU",
+"normal"
+]
+]
+},
+{
+"id": "7707",
+"mandante": "AS EXCELSIOR",
+"visitante": "AS MATAIEA",
+"gm": 4,
+"gv": 3,
+"data": "2018-12-11",
+"gols": [
+[
+8,
+null,
+"v",
+"Amaiterai DOOM",
+"normal"
+],
+[
+43,
+null,
+"m",
+"Kevin TOUAITAHUATA",
+"normal"
+],
+[
+52,
+null,
+"v",
+"Amaiterai DOOM",
+"normal"
+],
+[
+60,
+null,
+"v",
+"Stellio Vehiatua ARIIOEHAU",
+"normal"
+],
+[
+66,
+null,
+"m",
+"Etienne NANUAITERAI",
+"normal"
+],
+[
+77,
+null,
+"m",
+"Leon Taharia CHAN",
+"normal"
+],
+[
+85,
+null,
+"m",
+"Etienne NANUAITERAI",
+"normal"
+]
+]
+},
+{
+"id": "7711",
+"mandante": "AS TEFANA",
+"visitante": "AS VAIETE",
+"gm": 1,
+"gv": 2,
+"data": "2018-11-30",
+"gols": [
+[
+29,
+null,
+"v",
+"Benson MANARII",
+"normal"
+],
+[
+64,
+null,
+"v",
+"Tehaunui Augustin BARSINAS",
+"normal"
+],
+[
+88,
+null,
+"m",
+"Kahutia Goran PAUTU",
+"normal"
+]
+]
+},
+{
+"id": "7709",
+"mandante": "AS EXCELSIOR",
+"visitante": "AS PUNARUU",
+"gm": 0,
+"gv": 2,
+"data": "2018-11-30",
+"gols": [
+[
+12,
+null,
+"v",
+"Tamatoa LEE",
+"normal"
+],
+[
+48,
+null,
+"v",
+"Thibault BALANCHE",
+"normal"
+]
+]
+},
+{
+"id": "7710",
+"mandante": "AS PAPARA FC",
+"visitante": "AS MATAIEA",
+"gm": 2,
+"gv": 9,
+"data": "2018-11-30",
+"gols": [
+[
+5,
+null,
+"v",
+"Amaiterai DOOM",
+"normal"
+],
+[
+12,
+null,
+"m",
+"Tamahau James Ratia MARAETAATA",
+"normal"
+],
+[
+20,
+null,
+"v",
+"Tamatoa SOUCHE",
+"normal"
+],
+[
+28,
+null,
+"v",
+"Tehaunui ORI",
+"normal"
+],
+[
+28,
+null,
+"v",
+"Tehaunui ORI",
+"normal"
+],
+[
+36,
+null,
+"v",
+"Amaiterai DOOM",
+"normal"
+],
+[
+46,
+null,
+"v",
+"Tehaunui ORI",
+"normal"
+],
+[
+56,
+null,
+"v",
+"Amaiterai DOOM",
+"normal"
+],
+[
+70,
+null,
+"v",
+"Aldo PAARIOTARE",
+"normal"
+],
+[
+76,
+null,
+"m",
+"Teihoarii Tefa TUPAHURURU",
+"normal"
+],
+[
+87,
+null,
+"v",
+"Amaiterai DOOM",
+"normal"
+]
+]
+},
+{
+"id": "7712",
+"mandante": "AS TEVA FC",
+"visitante": "AS OL.MAHINA",
+"gm": 2,
+"gv": 7,
+"data": "2018-12-01",
+"gols": [
+[
+3,
+null,
+"v",
+"Heipuarii ETAETA",
+"normal"
+],
+[
+13,
+null,
+"v",
+"Romano TETUAROA",
+"normal"
+],
+[
+17,
+null,
+"v",
+"Heipuarii ETAETA",
+"normal"
+],
+[
+18,
+null,
+"v",
+"Vaitoarii TAUPUA",
+"normal"
+],
+[
+43,
+null,
+"v",
+"Heipuarii ETAETA",
+"normal"
+],
+[
+45,
+null,
+"v",
+"Denji KAIHA",
+"normal"
+],
+[
+52,
+null,
+"m",
+"Alexis TCHEOU",
+"normal"
+],
+[
+70,
+null,
+"m",
+"Alexis TCHEOU",
+"normal"
+],
+[
+82,
+null,
+"v",
+"Heipuarii ETAETA",
+"normal"
+]
+]
+},
+{
+"id": "7713",
+"mandante": "AS TAC",
+"visitante": "AS PAPENOO",
+"gm": 4,
+"gv": 0,
+"data": "2018-12-01",
+"gols": [
+[
+22,
+null,
+"m",
+"Tiniarii Jordan PARKER",
+"normal"
+],
+[
+48,
+null,
+"m",
+"Yohann TIHONI",
+"normal"
+],
+[
+83,
+null,
+"m",
+"Jason Punuatua PAPAURA",
+"normal"
+],
+[
+90,
+null,
+"m",
+"Tiniarii Jordan PARKER",
+"normal"
+]
+]
+},
+{
+"id": "7791",
+"mandante": "AS PAPENOO",
+"visitante": "AS VAIETE",
+"gm": 3,
+"gv": 4,
+"data": "2018-12-06",
+"gols": [
+[
+31,
+null,
+"v",
+"Olivier Joseph Tutehau HIRIHIRI",
+"normal"
+],
+[
+38,
+null,
+"v",
+"Benson MANARII",
+"normal"
+],
+[
+38,
+null,
+"m",
+"Tuapari Damien MOTAHI",
+"normal"
+],
+[
+52,
+null,
+"m",
+"Orama TAVERE",
+"normal"
+],
+[
+62,
+null,
+"v",
+"Rene TINO",
+"normal"
+],
+[
+85,
+null,
+"v",
+"Benson MANARII",
+"normal"
+],
+[
+87,
+null,
+"m",
+"Magnao RIARIA",
+"normal"
+]
+]
+},
+{
+"id": "7792",
+"mandante": "AS EXCELSIOR",
+"visitante": "AS TEFANA",
+"gm": 1,
+"gv": 1,
+"data": "2018-12-07",
+"gols": [
+[
+19,
+null,
+"v",
+"Temana GIOVANNETTI",
+"normal"
+],
+[
+55,
+null,
+"m",
+"Etienne NANUAITERAI",
+"normal"
+]
+]
+},
+{
+"id": "7793",
+"mandante": "AS OL.MAHINA",
+"visitante": "AS TAC",
+"gm": 3,
+"gv": 3,
+"data": "2018-12-07",
+"gols": null
+},
+{
+"id": "7794",
+"mandante": "AS PUNARUU",
+"visitante": "AS PAPARA FC",
+"gm": 5,
+"gv": 2,
+"data": "2018-12-09",
+"gols": [
+[
+19,
+null,
+"m",
+"Ariinui ARIIOEHAU",
+"normal"
+],
+[
+21,
+null,
+"m",
+"Thibault BALANCHE",
+"normal"
+],
+[
+54,
+null,
+"m",
+"Thibault BALANCHE",
+"normal"
+],
+[
+67,
+null,
+"m",
+"Thibault BALANCHE",
+"normal"
+],
+[
+81,
+null,
+"v",
+"Frederic TAKAMOANA",
+"normal"
+],
+[
+81,
+null,
+"v",
+"Frederic TAKAMOANA",
+"normal"
+],
+[
+86,
+null,
+"m",
+"Ariinui ARIIOEHAU",
+"normal"
+]
+]
+},
+{
+"id": "7795",
+"mandante": "AS TEVA FC",
+"visitante": "AS MATAIEA",
+"gm": 0,
+"gv": 3,
+"data": "2018-12-19",
+"gols": null
+},
+{
+"id": "7937",
+"mandante": "AS OL.MAHINA",
+"visitante": "AS PAPENOO",
+"gm": 4,
+"gv": 1,
+"data": "2018-12-14",
+"gols": [
+[
+7,
+null,
+"m",
+"Vehia TETUAROA",
+"normal"
+],
+[
+29,
+null,
+"m",
+"Denji KAIHA",
+"normal"
+],
+[
+40,
+null,
+"m",
+"Heipuarii ETAETA",
+"normal"
+],
+[
+52,
+null,
+"v",
+"Arnold Raimoana MOARII",
+"normal"
+],
+[
+82,
+null,
+"m",
+"Vehia TETUAROA",
+"normal"
+]
+]
+},
+{
+"id": "7939",
+"mandante": "AS PUNARUU",
+"visitante": "AS TEVA FC",
+"gm": 3,
+"gv": 0,
+"data": "2018-12-15",
+"gols": null
+},
+{
+"id": "7940",
+"mandante": "AS MATAIEA",
+"visitante": "AS TAC",
+"gm": 1,
+"gv": 4,
+"data": "2018-12-15",
+"gols": [
+[
+21,
+null,
+"v",
+"Teuaura TEIHOARII",
+"normal"
+],
+[
+27,
+null,
+"m",
+"Amaiterai DOOM",
+"normal"
+],
+[
+54,
+null,
+"v",
+"Yohann TIHONI",
+"normal"
+],
+[
+67,
+null,
+"v",
+"Jason Punuatua PAPAURA",
+"normal"
+],
+[
+89,
+null,
+"v",
+"Franck PAPAURA",
+"normal"
+]
+]
+},
+{
+"id": "7938",
+"mandante": "AS TEFANA",
+"visitante": "AS PAPARA FC",
+"gm": 7,
+"gv": 2,
+"data": "2018-12-15",
+"gols": [
+[
+2,
+null,
+"v",
+"Tamahau James Ratia MARAETAATA",
+"normal"
+],
+[
+13,
+null,
+"m",
+"Temana GIOVANNETTI",
+"normal"
+],
+[
+22,
+null,
+"m",
+"Temana GIOVANNETTI",
+"normal"
+],
+[
+29,
+null,
+"m",
+"Temana GIOVANNETTI",
+"normal"
+],
+[
+51,
+null,
+"m",
+"Temana GIOVANNETTI",
+"normal"
+],
+[
+64,
+null,
+"m",
+"Edgar CHUNG",
+"normal"
+],
+[
+70,
+null,
+"v",
+"Teihoarii Tefa TUPAHURURU",
+"normal"
+],
+[
+78,
+null,
+"m",
+"Hoku TEAHA",
+"normal"
+],
+[
+82,
+null,
+"m",
+"Hoku TEAHA",
+"normal"
+]
+]
+},
+{
+"id": "7941",
+"mandante": "AS VAIETE",
+"visitante": "AS EXCELSIOR",
+"gm": 1,
+"gv": 1,
+"data": "2018-12-20",
+"gols": [
+[
+13,
+null,
+"m",
+"Teiki TANATA",
+"normal"
+],
+[
+56,
+null,
+"v",
+"Leon Taharia CHAN",
+"normal"
+]
+]
+},
+{
+"id": "7942",
+"mandante": "AS PAPARA FC",
+"visitante": "AS EXCELSIOR",
+"gm": 0,
+"gv": 5,
+"data": "2019-01-12",
+"gols": [
+[
+22,
+null,
+"v",
+"Stellio KOKAUANI",
+"normal"
+],
+[
+47,
+null,
+"v",
+"Stellio KOKAUANI",
+"normal"
+],
+[
+61,
+null,
+"v",
+"Teikiukumoana Robert AH SAM",
+"normal"
+],
+[
+67,
+null,
+"v",
+"Teheura TAHI",
+"normal"
+],
+[
+72,
+null,
+"v",
+"Heifara TEPA",
+"contra"
+]
+]
+},
+{
+"id": "7943",
+"mandante": "AS TEVA FC",
+"visitante": "AS TEFANA",
+"gm": 0,
+"gv": 3,
+"data": "2019-01-12",
+"gols": null
+},
+{
+"id": "7944",
+"mandante": "AS TAC",
+"visitante": "AS PUNARUU",
+"gm": 5,
+"gv": 1,
+"data": "2019-01-12",
+"gols": [
+[
+23,
+null,
+"m",
+"Teuaura TEIHOARII",
+"normal"
+],
+[
+36,
+null,
+"v",
+"Thibault BALANCHE",
+"normal"
+],
+[
+61,
+null,
+"m",
+"Teuaura TEIHOARII",
+"normal"
+],
+[
+77,
+null,
+"m",
+"Tiniarii Jordan PARKER",
+"normal"
+],
+[
+85,
+null,
+"m",
+"Steeve HOROI",
+"normal"
+],
+[
+90,
+null,
+"m",
+"Tiniarii Jordan PARKER",
+"normal"
+]
+]
+},
+{
+"id": "7946",
+"mandante": "AS VAIETE",
+"visitante": "AS OL.MAHINA",
+"gm": 2,
+"gv": 3,
+"data": "2019-01-12",
+"gols": [
+[
+38,
+null,
+"m",
+"Teivarii KAIHA",
+"normal"
+],
+[
+43,
+null,
+"m",
+"Benson MANARII",
+"normal"
+],
+[
+64,
+null,
+"v",
+"Denji KAIHA",
+"normal"
+],
+[
+71,
+null,
+"v",
+"Denji KAIHA",
+"normal"
+],
+[
+81,
+null,
+"v",
+"Denji KAIHA",
+"normal"
+]
+]
+},
+{
+"id": "7945",
+"mandante": "AS PAPENOO",
+"visitante": "AS MATAIEA",
+"gm": 4,
+"gv": 5,
+"data": "2019-02-09",
+"gols": [
+[
+25,
+null,
+"v",
+"Amaiterai DOOM",
+"normal"
+],
+[
+32,
+null,
+"v",
+"Tamatoa Barry Stam TAUIHARA",
+"normal"
+],
+[
+33,
+null,
+"m",
+"Arnold Raimoana MOARII",
+"normal"
+],
+[
+52,
+null,
+"v",
+"Amaiterai DOOM",
+"normal"
+],
+[
+55,
+null,
+"m",
+"Levy TUHARIUA",
+"normal"
+],
+[
+61,
+null,
+"v",
+"Amaiterai DOOM",
+"normal"
+],
+[
+64,
+null,
+"v",
+"Tamatoa Barry Stam TAUIHARA",
+"normal"
+],
+[
+71,
+null,
+"m",
+"Magnao RIARIA",
+"normal"
+],
+[
+83,
+null,
+"m",
+"Magnao RIARIA",
+"normal"
+]
+]
+},
+{
+"id": "7949",
+"mandante": "AS PAPARA FC",
+"visitante": "AS VAIETE",
+"gm": 2,
+"gv": 7,
+"data": "2019-01-19",
+"gols": [
+[
+10,
+null,
+"v",
+"Tehaamaru MARAETEFAU",
+"normal"
+],
+[
+19,
+null,
+"v",
+"Steeven TINO",
+"normal"
+],
+[
+20,
+null,
+"v",
+"Benson MANARII",
+"normal"
+],
+[
+36,
+null,
+"m",
+"Stanislas Kavee TEIKIHUAVANAKA",
+"normal"
+],
+[
+54,
+null,
+"v",
+"Moetini TIMIONA",
+"normal"
+],
+[
+56,
+null,
+"v",
+"Stanislas Kavee TEIKIHUAVANAKA",
+"contra"
+],
+[
+58,
+null,
+"v",
+"Rene TINO",
+"normal"
+],
+[
+63,
+null,
+"m",
+"Teihoarii Tefa TUPAHURURU",
+"normal"
+],
+[
+80,
+null,
+"v",
+"Benson MANARII",
+"normal"
+]
+]
+},
+{
+"id": "7950",
+"mandante": "AS PUNARUU",
+"visitante": "AS PAPENOO",
+"gm": 3,
+"gv": 2,
+"data": "2019-01-19",
+"gols": [
+[
+5,
+null,
+"m",
+"Thibault BALANCHE",
+"normal"
+],
+[
+12,
+null,
+"m",
+"Ariinui ARIIOEHAU",
+"normal"
+],
+[
+60,
+null,
+"v",
+"Tehauroarii MORE",
+"normal"
+],
+[
+80,
+null,
+"v",
+"Tehauroarii MORE",
+"normal"
+],
+[
+90,
+null,
+"m",
+"Tutehau TAUMIHAU",
+"normal"
+]
+]
+},
+{
+"id": "7951",
+"mandante": "AS TEFANA",
+"visitante": "AS TAC",
+"gm": 3,
+"gv": 3,
+"data": "2019-01-19",
+"gols": [
+[
+14,
+null,
+"m",
+"Teviarai JORDAN",
+"normal"
+],
+[
+33,
+null,
+"v",
+"Teuaura TEIHOARII",
+"normal"
+],
+[
+37,
+null,
+"v",
+"Yohann TIHONI",
+"normal"
+],
+[
+45,
+null,
+"m",
+"David CHANG KOEI CHANG",
+"normal"
+],
+[
+64,
+null,
+"m",
+"Herearii HAREHOE",
+"normal"
+],
+[
+82,
+null,
+"v",
+"Yohann TIHONI",
+"normal"
+]
+]
+},
+{
+"id": "7948",
+"mandante": "AS MATAIEA",
+"visitante": "AS OL.MAHINA",
+"gm": 2,
+"gv": 2,
+"data": "2019-01-20",
+"gols": [
+[
+15,
+null,
+"v",
+"Heiarii TEORU",
+"normal"
+],
+[
+17,
+null,
+"m",
+"Teva ZAVERONI",
+"normal"
+],
+[
+43,
+null,
+"m",
+"Haunoa Jesdra Maunakea Raphael LEANG",
+"normal"
+],
+[
+78,
+null,
+"v",
+"Romano TETUAROA",
+"normal"
+]
+]
+},
+{
+"id": "7952",
+"mandante": "AS EXCELSIOR",
+"visitante": "AS TAC",
+"gm": 3,
+"gv": 5,
+"data": "2019-01-25",
+"gols": [
+[
+18,
+null,
+"v",
+"Steeve HOROI",
+"normal"
+],
+[
+20,
+null,
+"m",
+"Leon Taharia CHAN",
+"normal"
+],
+[
+26,
+null,
+"v",
+"Steeve HOROI",
+"normal"
+],
+[
+34,
+null,
+"v",
+"Steeve HOROI",
+"normal"
+],
+[
+47,
+null,
+"m",
+"Leon Taharia CHAN",
+"normal"
+],
+[
+70,
+null,
+"m",
+"Leon Taharia CHAN",
+"normal"
+],
+[
+80,
+null,
+"v",
+"Teuaura TEIHOARII",
+"normal"
+],
+[
+82,
+null,
+"v",
+"Steeve HOROI",
+"normal"
+]
+]
+},
+{
+"id": "7955",
+"mandante": "AS PAPENOO",
+"visitante": "AS TEFANA",
+"gm": 0,
+"gv": 3,
+"data": "2019-01-26",
+"gols": null
+},
+{
+"id": "7956",
+"mandante": "AS VAIETE",
+"visitante": "AS MATAIEA",
+"gm": 1,
+"gv": 1,
+"data": "2019-01-26",
+"gols": [
+[
+25,
+null,
+"m",
+"Benson MANARII",
+"normal"
+],
+[
+36,
+null,
+"v",
+"Haunoa Jesdra Maunakea Raphael LEANG",
+"normal"
+]
+]
+},
+{
+"id": "7953",
+"mandante": "AS OL.MAHINA",
+"visitante": "AS PUNARUU",
+"gm": 4,
+"gv": 0,
+"data": "2019-01-26",
+"gols": [
+[
+15,
+null,
+"m",
+"Tuterai TETUAROA",
+"normal"
+],
+[
+35,
+null,
+"m",
+"Vaitoarii TAUPUA",
+"normal"
+],
+[
+65,
+null,
+"m",
+"Vehia TETUAROA",
+"normal"
+],
+[
+80,
+null,
+"m",
+"Vaitoarii TAUPUA",
+"normal"
+]
+]
+},
+{
+"id": "7958",
+"mandante": "AS PAPENOO",
+"visitante": "AS EXCELSIOR",
+"gm": 1,
+"gv": 5,
+"data": "2019-02-02",
+"gols": null
+},
+{
+"id": "7960",
+"mandante": "AS PAPARA FC",
+"visitante": "AS TAC",
+"gm": 2,
+"gv": 9,
+"data": "2019-02-02",
+"gols": [
+[
+12,
+null,
+"v",
+"Steeve HOROI",
+"normal"
+],
+[
+13,
+null,
+"v",
+"Steeve HOROI",
+"normal"
+],
+[
+16,
+null,
+"v",
+"Marcel TIHONI",
+"normal"
+],
+[
+18,
+null,
+"v",
+"Steeve HOROI",
+"normal"
+],
+[
+20,
+null,
+"v",
+"Yohann TIHONI",
+"normal"
+],
+[
+33,
+null,
+"v",
+"Teuaura TEIHOARII",
+"normal"
+],
+[
+36,
+null,
+"m",
+"John LEE THAM",
+"normal"
+],
+[
+48,
+null,
+"m",
+"Patrick Vahatetua TEHAHE",
+"normal"
+],
+[
+58,
+null,
+"v",
+"Steeve HOROI",
+"normal"
+],
+[
+68,
+null,
+"v",
+"Manuarii Jean Claude GAUDIN",
+"normal"
+],
+[
+90,
+null,
+"v",
+"Yohann TIHONI",
+"normal"
+]
+]
+},
+{
+"id": "7959",
+"mandante": "AS TEFANA",
+"visitante": "AS OL.MAHINA",
+"gm": 0,
+"gv": 3,
+"data": "2019-02-02",
+"gols": null
+},
+{
+"id": "7961",
+"mandante": "AS PUNARUU",
+"visitante": "AS MATAIEA",
+"gm": 4,
+"gv": 3,
+"data": "2019-02-03",
+"gols": [
+[
+10,
+null,
+"v",
+"Amaiterai DOOM",
+"normal"
+],
+[
+15,
+null,
+"m",
+"Josue Iotua AH LO",
+"normal"
+],
+[
+54,
+null,
+"m",
+"Josue Iotua AH LO",
+"normal"
+],
+[
+70,
+null,
+"m",
+"Josue Iotua AH LO",
+"normal"
+],
+[
+75,
+null,
+"v",
+"Firipa TEREUA",
+"normal"
+],
+[
+83,
+null,
+"m",
+"Tutehau TAUMIHAU",
+"normal"
+],
+[
+93,
+null,
+"v",
+"Amaiterai DOOM",
+"normal"
+]
+]
+},
+{
+"id": "7963",
+"mandante": "AS PAPARA FC",
+"visitante": "AS PAPENOO",
+"gm": 2,
+"gv": 1,
+"data": "2019-02-16",
+"gols": [
+[
+42,
+null,
+"v",
+"Noa Heimana Gerard ARIIOEHAU",
+"normal"
+],
+[
+53,
+null,
+"m",
+"John LEE THAM",
+"normal"
+],
+[
+78,
+null,
+"m",
+"Teihoarii Tefa TUPAHURURU",
+"normal"
+]
+]
+},
+{
+"id": "7964",
+"mandante": "AS MATAIEA",
+"visitante": "AS TEFANA",
+"gm": 3,
+"gv": 5,
+"data": "2019-02-16",
+"gols": [
+[
+20,
+null,
+"m",
+"Amaiterai DOOM",
+"normal"
+],
+[
+25,
+null,
+"v",
+"David CHANG KOEI CHANG",
+"normal"
+],
+[
+33,
+null,
+"v",
+"Bryan Matoarii Arava BERNARDINO",
+"normal"
+],
+[
+40,
+null,
+"v",
+"Louis FIRMIN",
+"normal"
+],
+[
+56,
+null,
+"m",
+"Mike TCHEOU",
+"normal"
+],
+[
+60,
+null,
+"v",
+"David CHANG KOEI CHANG",
+"normal"
+],
+[
+70,
+null,
+"m",
+"Amaiterai DOOM",
+"normal"
+],
+[
+86,
+null,
+"v",
+"David CHANG KOEI CHANG",
+"normal"
+]
+]
+},
+{
+"id": "7962",
+"mandante": "AS OL.MAHINA",
+"visitante": "AS EXCELSIOR",
+"gm": 1,
+"gv": 1,
+"data": "2019-03-15",
+"gols": [
+[
+10,
+null,
+"v",
+"Vaiarii TUHAKAMARU",
+"normal"
+],
+[
+65,
+null,
+"m",
+"Romano TETUAROA",
+"normal"
+]
+]
+},
+{
+"id": "7965",
+"mandante": "AS VAIETE",
+"visitante": "AS PUNARUU",
+"gm": 1,
+"gv": 3,
+"data": "2019-03-16",
+"gols": [
+[
+17,
+null,
+"v",
+"Nohoarii LAUX",
+"normal"
+],
+[
+46,
+null,
+"m",
+"Antoine Vanaga Tane TAVE",
+"normal"
+],
+[
+72,
+null,
+"v",
+"Walsen Tetuanui TEURUA",
+"normal"
+],
+[
+91,
+null,
+"v",
+"Nohoarii LAUX",
+"normal"
+]
+]
+},
+{
+"id": "7968",
+"mandante": "AS OL.MAHINA",
+"visitante": "AS PAPARA FC",
+"gm": 10,
+"gv": 0,
+"data": "2019-02-22",
+"gols": null
+},
+{
+"id": "7967",
+"mandante": "AS MATAIEA",
+"visitante": "AS EXCELSIOR",
+"gm": 1,
+"gv": 4,
+"data": "2019-02-23",
+"gols": [
+[
+30,
+null,
+"v",
+"Leon Taharia CHAN",
+"normal"
+],
+[
+33,
+null,
+"m",
+"Amaiterai DOOM",
+"normal"
+],
+[
+36,
+null,
+"v",
+"Teikiukumoana Robert AH SAM",
+"normal"
+],
+[
+79,
+null,
+"v",
+"Leon Taharia CHAN",
+"normal"
+],
+[
+85,
+null,
+"v",
+"Leon Taharia CHAN",
+"normal"
+]
+]
+},
+{
+"id": "7969",
+"mandante": "AS TAC",
+"visitante": "AS VAIETE",
+"gm": 4,
+"gv": 2,
+"data": "2019-02-23",
+"gols": [
+[
+2,
+null,
+"m",
+"Yohann TIHONI",
+"normal"
+],
+[
+5,
+null,
+"m",
+"Tiniarii Jordan PARKER",
+"normal"
+],
+[
+6,
+null,
+"v",
+"Tehaunui Augustin BARSINAS",
+"normal"
+],
+[
+21,
+null,
+"m",
+"Teuaura TEIHOARII",
+"normal"
+],
+[
+39,
+null,
+"v",
+"Tehaunui Augustin BARSINAS",
+"normal"
+],
+[
+70,
+null,
+"m",
+"Taieana TEIHOARII",
+"normal"
+]
+]
+},
+{
+"id": "7970",
+"mandante": "AS TEFANA",
+"visitante": "AS PUNARUU",
+"gm": 2,
+"gv": 1,
+"data": "2019-02-23",
+"gols": [
+[
+23,
+null,
+"m",
+"Temana GIOVANNETTI",
+"normal"
+],
+[
+52,
+null,
+"m",
+"David CHANG KOEI CHANG",
+"normal"
+],
+[
+85,
+null,
+"v",
+"Ariinui ARIIOEHAU",
+"normal"
+]
+]
+},
+{
+"id": "7982",
+"mandante": "AS PAPENOO",
+"visitante": "AS TAC",
+"gm": 0,
+"gv": 8,
+"data": "2019-02-28",
+"gols": null
+},
+{
+"id": "7977",
+"mandante": "AS MATAIEA",
+"visitante": "AS PAPARA FC",
+"gm": 8,
+"gv": 1,
+"data": "2019-03-02",
+"gols": [
+[
+5,
+null,
+"m",
+"Amaiterai DOOM",
+"normal"
+],
+[
+13,
+null,
+"m",
+"Amaiterai DOOM",
+"normal"
+],
+[
+19,
+null,
+"m",
+"Marcel PAARIOTARE",
+"normal"
+],
+[
+30,
+null,
+"m",
+"Haunoa Jesdra Maunakea Raphael LEANG",
+"normal"
+],
+[
+39,
+null,
+"m",
+"Mike TCHEOU",
+"normal"
+],
+[
+47,
+null,
+"m",
+"Amaiterai DOOM",
+"normal"
+],
+[
+53,
+null,
+"v",
+"Teihoarii Tefa TUPAHURURU",
+"normal"
+],
+[
+69,
+null,
+"m",
+"Tehaunui ORI",
+"normal"
+],
+[
+86,
+null,
+"m",
+"Rainui TOPA",
+"normal"
+]
+]
+},
+{
+"id": "7980",
+"mandante": "AS VAIETE",
+"visitante": "AS TEFANA",
+"gm": 2,
+"gv": 1,
+"data": "2019-03-02",
+"gols": [
+[
+16,
+null,
+"v",
+"Temana GIOVANNETTI",
+"normal"
+],
+[
+66,
+null,
+"m",
+"Antoine Vanaga Tane TAVE",
+"normal"
+],
+[
+81,
+null,
+"m",
+"Steeven TINO",
+"normal"
+]
+]
+},
+{
+"id": "7981",
+"mandante": "AS PUNARUU",
+"visitante": "AS EXCELSIOR",
+"gm": 0,
+"gv": 2,
+"data": "2019-03-03",
+"gols": [
+[
+33,
+null,
+"v",
+"Leon Taharia CHAN",
+"normal"
+],
+[
+92,
+null,
+"v",
+"Leon Taharia CHAN",
+"normal"
+]
+]
+},
+{
+"id": "7990",
+"mandante": "AS OL.MAHINA",
+"visitante": "AS TAC",
+"gm": 2,
+"gv": 5,
+"data": "2019-03-08",
+"gols": [
+[
+21,
+null,
+"v",
+"Steeve HOROI",
+"normal"
+],
+[
+32,
+null,
+"m",
+"Taimanarii KAIHA",
+"normal"
+],
+[
+52,
+null,
+"m",
+"Romano TETUAROA",
+"normal"
+],
+[
+53,
+null,
+"v",
+"Tepano TEIKITUTOUA",
+"normal"
+],
+[
+60,
+null,
+"v",
+"Jason Punuatua PAPAURA",
+"normal"
+],
+[
+73,
+null,
+"v",
+"Yohann TIHONI",
+"normal"
+],
+[
+88,
+null,
+"v",
+"Yohann TIHONI",
+"normal"
+]
+]
+},
+{
+"id": "7993",
+"mandante": "AS VAIETE",
+"visitante": "AS PAPENOO",
+"gm": 7,
+"gv": 3,
+"data": "2019-03-09",
+"gols": [
+[
+2,
+null,
+"v",
+"Magnao RIARIA",
+"normal"
+],
+[
+5,
+null,
+"m",
+"Teivarii KAIHA",
+"normal"
+],
+[
+26,
+null,
+"m",
+"Steeven TINO",
+"normal"
+],
+[
+30,
+null,
+"m",
+"Steeven TINO",
+"normal"
+],
+[
+49,
+null,
+"m",
+"Moetini TIMIONA",
+"normal"
+],
+[
+52,
+null,
+"v",
+"Orama TAVERE",
+"normal"
+],
+[
+55,
+null,
+"v",
+"Levy TUHARIUA",
+"normal"
+],
+[
+59,
+null,
+"m",
+"Antoine Vanaga Tane TAVE",
+"normal"
+],
+[
+85,
+null,
+"m",
+"Teiki TANATA",
+"normal"
+],
+[
+89,
+null,
+"m",
+"Teiki TANATA",
+"normal"
+]
+]
+},
+{
+"id": "7995",
+"mandante": "AS PUNARUU",
+"visitante": "AS PAPARA FC",
+"gm": 3,
+"gv": 0,
+"data": "2019-03-09",
+"gols": null
+},
+{
+"id": "7991",
+"mandante": "AS TEFANA",
+"visitante": "AS EXCELSIOR",
+"gm": 3,
+"gv": 2,
+"data": "2019-03-09",
+"gols": [
+[
+4,
+null,
+"v",
+"Teheura TAHI",
+"normal"
+],
+[
+11,
+null,
+"m",
+"Tangihia HAUATA",
+"normal"
+],
+[
+41,
+null,
+"m",
+"David CHANG KOEI CHANG",
+"normal"
+],
+[
+76,
+null,
+"v",
+"Teikiukumoana Robert AH SAM",
+"normal"
+],
+[
+80,
+null,
+"m",
+"Tauatua LUCAS",
+"normal"
+]
+]
+},
+{
+"id": "8005",
+"mandante": "AS EXCELSIOR",
+"visitante": "AS VAIETE",
+"gm": 5,
+"gv": 0,
+"data": "2019-03-22",
+"gols": [
+[
+3,
+null,
+"m",
+"Tehaunui Augustin BARSINAS",
+"contra"
+],
+[
+16,
+null,
+"m",
+"Vaiarii TUHAKAMARU",
+"normal"
+],
+[
+38,
+null,
+"m",
+"Teikiukumoana Robert AH SAM",
+"normal"
+],
+[
+60,
+null,
+"m",
+"Teikiukumoana Robert AH SAM",
+"normal"
+],
+[
+80,
+null,
+"m",
+"Teikiukumoana Robert AH SAM",
+"normal"
+]
+]
+},
+{
+"id": "8008",
+"mandante": "AS PAPARA FC",
+"visitante": "AS TEFANA",
+"gm": 2,
+"gv": 7,
+"data": "2019-03-23",
+"gols": [
+[
+14,
+null,
+"v",
+"Taiau BROTHERS",
+"normal"
+],
+[
+17,
+null,
+"v",
+"David CHANG KOEI CHANG",
+"normal"
+],
+[
+23,
+null,
+"v",
+"Teddy O'CONNOR",
+"normal"
+],
+[
+32,
+null,
+"v",
+"Taiau BROTHERS",
+"normal"
+],
+[
+37,
+null,
+"v",
+"Kahutia Goran PAUTU",
+"normal"
+],
+[
+55,
+null,
+"m",
+"John LEE THAM",
+"normal"
+],
+[
+61,
+null,
+"v",
+"Kahutia Goran PAUTU",
+"normal"
+],
+[
+63,
+null,
+"m",
+"Yannick Christian TOROHIA",
+"normal"
+],
+[
+78,
+null,
+"v",
+"Thibault PITO",
+"normal"
+]
+]
+},
+{
+"id": "8010",
+"mandante": "AS PAPENOO",
+"visitante": "AS OL.MAHINA",
+"gm": 1,
+"gv": 7,
+"data": "2019-03-23",
+"gols": [
+[
+15,
+null,
+"m",
+"Magnao RIARIA",
+"normal"
+],
+[
+32,
+null,
+"v",
+"Taimanarii KAIHA",
+"normal"
+],
+[
+50,
+null,
+"v",
+"Romano TETUAROA",
+"normal"
+],
+[
+56,
+null,
+"v",
+"Toarii TAHITOTERAI",
+"normal"
+],
+[
+60,
+null,
+"v",
+"Denji KAIHA",
+"normal"
+],
+[
+75,
+null,
+"v",
+"Romano TETUAROA",
+"normal"
+],
+[
+86,
+null,
+"v",
+"Tuterai TETUAROA",
+"normal"
+],
+[
+88,
+null,
+"v",
+"Romano TETUAROA",
+"normal"
+]
+]
+},
+{
+"id": "8015",
+"mandante": "AS TAC",
+"visitante": "AS MATAIEA",
+"gm": 12,
+"gv": 2,
+"data": "2019-03-23",
+"gols": [
+[
+1,
+null,
+"m",
+"Yohann TIHONI",
+"normal"
+],
+[
+10,
+null,
+"m",
+"Jason Punuatua PAPAURA",
+"normal"
+],
+[
+13,
+null,
+"m",
+"Yohann TIHONI",
+"normal"
+],
+[
+21,
+null,
+"m",
+"Jason Punuatua PAPAURA",
+"normal"
+],
+[
+28,
+null,
+"m",
+"Yohann TIHONI",
+"normal"
+],
+[
+35,
+null,
+"m",
+"Yohann TIHONI",
+"normal"
+],
+[
+47,
+null,
+"m",
+"Miriarii Alfred TAMU",
+"normal"
+],
+[
+52,
+null,
+"m",
+"Yohann TIHONI",
+"normal"
+],
+[
+62,
+null,
+"m",
+"Yohann TIHONI",
+"normal"
+],
+[
+73,
+null,
+"m",
+"Yohann TIHONI",
+"normal"
+],
+[
+75,
+null,
+"v",
+"Amaiterai DOOM",
+"normal"
+],
+[
+85,
+null,
+"m",
+"Jason Punuatua PAPAURA",
+"normal"
+],
+[
+87,
+null,
+"m",
+"Yohann TIHONI",
+"normal"
+],
+[
+89,
+null,
+"v",
+"Amaiterai DOOM",
+"normal"
+]
+]
+},
+{
+"id": "8016",
+"mandante": "AS EXCELSIOR",
+"visitante": "AS PAPARA FC",
+"gm": 3,
+"gv": 1,
+"data": "2019-03-29",
+"gols": [
+[
+4,
+null,
+"m",
+"Vaiarii TUHAKAMARU",
+"normal"
+],
+[
+29,
+null,
+"m",
+"Teikiukumoana Robert AH SAM",
+"normal"
+],
+[
+38,
+null,
+"m",
+"Teikiukumoana Robert AH SAM",
+"normal"
+],
+[
+58,
+null,
+"v",
+"John LEE THAM",
+"normal"
+]
+]
+},
+{
+"id": "8019",
+"mandante": "AS PUNARUU",
+"visitante": "AS TAC",
+"gm": 1,
+"gv": 3,
+"data": "2019-03-30",
+"gols": [
+[
+12,
+null,
+"m",
+"Moeterauri ROHI",
+"normal"
+],
+[
+67,
+null,
+"v",
+"Steeve HOROI",
+"normal"
+],
+[
+80,
+null,
+"v",
+"Yohann TIHONI",
+"normal"
+],
+[
+85,
+null,
+"v",
+"Tiniarii Jordan PARKER",
+"normal"
+]
+]
+},
+{
+"id": "8020",
+"mandante": "AS MATAIEA",
+"visitante": "AS PAPENOO",
+"gm": 3,
+"gv": 0,
+"data": "2019-03-30",
+"gols": null
+},
+{
+"id": "8017",
+"mandante": "AS OL.MAHINA",
+"visitante": "AS VAIETE",
+"gm": 3,
+"gv": 1,
+"data": "2019-03-30",
+"gols": null
+},
+{
+"id": "8023",
+"mandante": "AS PAPENOO",
+"visitante": "AS PUNARUU",
+"gm": 1,
+"gv": 1,
+"data": "2019-04-06",
+"gols": null
+},
+{
+"id": "8025",
+"mandante": "AS TAC",
+"visitante": "AS TEFANA",
+"gm": 5,
+"gv": 2,
+"data": "2019-04-06",
+"gols": [
+[
+15,
+null,
+"v",
+"Edgar CHUNG",
+"normal"
+],
+[
+25,
+null,
+"m",
+"Steeve HOROI",
+"normal"
+],
+[
+35,
+null,
+"m",
+"Vaiarii PATER",
+"normal"
+],
+[
+45,
+null,
+"m",
+"Jason Punuatua PAPAURA",
+"normal"
+],
+[
+80,
+null,
+"m",
+"Tepano TEIKITUTOUA",
+"normal"
+],
+[
+85,
+null,
+"m",
+"Jason Punuatua PAPAURA",
+"normal"
+],
+[
+90,
+null,
+"v",
+"Noe Bachir Gerard RACOFIER",
+"normal"
+]
+]
+},
+{
+"id": "8022",
+"mandante": "AS VAIETE",
+"visitante": "AS PAPARA FC",
+"gm": 5,
+"gv": 1,
+"data": "2019-05-01",
+"gols": [
+[
+17,
+null,
+"m",
+"Tehaunui Augustin BARSINAS",
+"normal"
+],
+[
+21,
+null,
+"v",
+"Frederic TAKAMOANA",
+"normal"
+],
+[
+43,
+null,
+"m",
+"Steeven TINO",
+"normal"
+],
+[
+66,
+null,
+"m",
+"Benson MANARII",
+"normal"
+],
+[
+72,
+null,
+"m",
+"Teiki TANATA",
+"normal"
+],
+[
+90,
+null,
+"m",
+"Teiki TANATA",
+"normal"
+]
+]
+},
+{
+"id": "8021",
+"mandante": "AS OL.MAHINA",
+"visitante": "AS MATAIEA",
+"gm": 2,
+"gv": 2,
+"data": "2019-05-24",
+"gols": [
+[
+30,
+null,
+"v",
+"Amaiterai DOOM",
+"normal"
+],
+[
+35,
+null,
+"m",
+"Romano TETUAROA",
+"normal"
+],
+[
+50,
+null,
+"m",
+"Vehia TETUAROA",
+"normal"
+],
+[
+58,
+null,
+"v",
+"Firipa TEREUA",
+"normal"
+]
+]
+},
+{
+"id": "8027",
+"mandante": "AS TEFANA",
+"visitante": "AS PAPENOO",
+"gm": 2,
+"gv": 3,
+"data": "2019-04-20",
+"gols": [
+[
+25,
+null,
+"v",
+"Matoni Williams ARIIOEHAU",
+"normal"
+],
+[
+30,
+null,
+"m",
+"Edgar CHUNG",
+"normal"
+],
+[
+47,
+null,
+"v",
+"Matoni Williams ARIIOEHAU",
+"normal"
+],
+[
+50,
+null,
+"m",
+"Rainui Stellio MATAI",
+"normal"
+],
+[
+85,
+null,
+"v",
+"Tunui TERIITAPUNUI",
+"normal"
+]
+]
+},
+{
+"id": "8028",
+"mandante": "AS TAC",
+"visitante": "AS EXCELSIOR",
+"gm": 1,
+"gv": 2,
+"data": "2019-04-20",
+"gols": [
+[
+22,
+null,
+"v",
+"Teikiukumoana Robert AH SAM",
+"normal"
+],
+[
+31,
+null,
+"v",
+"Teikiukumoana Robert AH SAM",
+"normal"
+],
+[
+51,
+null,
+"m",
+"Marcel TIHONI",
+"normal"
+]
+]
+},
+{
+"id": "8030",
+"mandante": "AS MATAIEA",
+"visitante": "AS VAIETE",
+"gm": 1,
+"gv": 2,
+"data": "2019-05-08",
+"gols": [
+[
+17,
+null,
+"m",
+"Haunoa Jesdra Maunakea Raphael LEANG",
+"normal"
+],
+[
+42,
+null,
+"v",
+"Benson MANARII",
+"normal"
+],
+[
+88,
+null,
+"v",
+"Benson MANARII",
+"normal"
+]
+]
+},
+{
+"id": "8029",
+"mandante": "AS PUNARUU",
+"visitante": "AS OL.MAHINA",
+"gm": 1,
+"gv": 1,
+"data": "2019-05-19",
+"gols": [
+[
+52,
+null,
+"m",
+"Tutehau TAUMIHAU",
+"normal"
+],
+[
+54,
+null,
+"v",
+"Heipuarii ETAETA",
+"normal"
+]
+]
+},
+{
+"id": "8031",
+"mandante": "AS EXCELSIOR",
+"visitante": "AS PAPENOO",
+"gm": 1,
+"gv": 1,
+"data": "2019-04-26",
+"gols": [
+[
+20,
+null,
+"v",
+"Tehauroarii MORE",
+"normal"
+],
+[
+86,
+null,
+"m",
+"Leon Taharia CHAN",
+"normal"
+]
+]
+},
+{
+"id": "8032",
+"mandante": "AS OL.MAHINA",
+"visitante": "AS TEFANA",
+"gm": 3,
+"gv": 0,
+"data": "2019-04-26",
+"gols": [
+[
+25,
+null,
+"m",
+"Denji KAIHA",
+"normal"
+],
+[
+55,
+null,
+"m",
+"Denji KAIHA",
+"normal"
+],
+[
+65,
+null,
+"m",
+"Vehia TETUAROA",
+"normal"
+]
+]
+},
+{
+"id": "8035",
+"mandante": "AS TAC",
+"visitante": "AS PAPARA FC",
+"gm": 3,
+"gv": 0,
+"data": "2019-04-27",
+"gols": null
+},
+{
+"id": "8034",
+"mandante": "AS MATAIEA",
+"visitante": "AS PUNARUU",
+"gm": 4,
+"gv": 1,
+"data": "2019-04-28",
+"gols": [
+[
+24,
+null,
+"v",
+"Nohoarii LAUX",
+"normal"
+],
+[
+30,
+null,
+"m",
+"Teva ZAVERONI",
+"normal"
+],
+[
+39,
+null,
+"m",
+"Teva ZAVERONI",
+"normal"
+],
+[
+60,
+null,
+"m",
+"Amaiterai DOOM",
+"normal"
+],
+[
+90,
+null,
+"m",
+"Heimaru TEROROTUA",
+"normal"
+]
+]
+},
+{
+"id": "8038",
+"mandante": "AS TEFANA",
+"visitante": "AS MATAIEA",
+"gm": 4,
+"gv": 1,
+"data": "2019-05-03",
+"gols": [
+[
+14,
+null,
+"v",
+"Amaiterai DOOM",
+"normal"
+],
+[
+64,
+null,
+"m",
+"Edgar CHUNG",
+"normal"
+],
+[
+78,
+null,
+"m",
+"Temana GIOVANNETTI",
+"normal"
+],
+[
+88,
+null,
+"m",
+"Tangihia HAUATA",
+"normal"
+],
+[
+90,
+null,
+"m",
+"Temana GIOVANNETTI",
+"normal"
+]
+]
+},
+{
+"id": "8036",
+"mandante": "AS EXCELSIOR",
+"visitante": "AS OL.MAHINA",
+"gm": 1,
+"gv": 1,
+"data": "2019-05-03",
+"gols": [
+[
+83,
+null,
+"v",
+"Denji KAIHA",
+"normal"
+],
+[
+89,
+null,
+"m",
+"Leon Taharia CHAN",
+"normal"
+]
+]
+},
+{
+"id": "8037",
+"mandante": "AS PAPENOO",
+"visitante": "AS PAPARA FC",
+"gm": 7,
+"gv": 2,
+"data": "2019-05-04",
+"gols": null
+},
+{
+"id": "8040",
+"mandante": "AS PUNARUU",
+"visitante": "AS VAIETE",
+"gm": 3,
+"gv": 1,
+"data": "2019-05-05",
+"gols": [
+[
+7,
+null,
+"m",
+"Moeterauri ROHI",
+"normal"
+],
+[
+49,
+null,
+"m",
+"Moeterauri ROHI",
+"normal"
+],
+[
+64,
+null,
+"m",
+"Ariinui ARIIOEHAU",
+"normal"
+],
+[
+88,
+null,
+"v",
+"Tehaunui Augustin BARSINAS",
+"normal"
+]
+]
+},
+{
+"id": "8041",
+"mandante": "AS VAIETE",
+"visitante": "AS TAC",
+"gm": 0,
+"gv": 2,
+"data": "2019-05-10",
+"gols": [
+[
+78,
+null,
+"v",
+"Yohann TIHONI",
+"normal"
+],
+[
+83,
+null,
+"v",
+"Jason Punuatua PAPAURA",
+"normal"
+]
+]
+},
+{
+"id": "8042",
+"mandante": "AS TEFANA",
+"visitante": "AS PUNARUU",
+"gm": 1,
+"gv": 0,
+"data": "2019-05-10",
+"gols": [
+[
+55,
+null,
+"m",
+"Temana GIOVANNETTI",
+"normal"
+]
+]
+},
+{
+"id": "8044",
+"mandante": "AS MATAIEA",
+"visitante": "AS EXCELSIOR",
+"gm": 5,
+"gv": 3,
+"data": "2019-05-11",
+"gols": [
+[
+40,
+null,
+"m",
+"Amaiterai DOOM",
+"normal"
+],
+[
+42,
+null,
+"m",
+"Roarii Kalua Tetauru GOSSART",
+"normal"
+],
+[
+48,
+null,
+"v",
+"Teikiukumoana Robert AH SAM",
+"normal"
+],
+[
+53,
+null,
+"m",
+"Tehaunui ORI",
+"normal"
+],
+[
+57,
+null,
+"m",
+"Roarii Kalua Tetauru GOSSART",
+"normal"
+],
+[
+70,
+null,
+"m",
+"Haunoa Jesdra Maunakea Raphael LEANG",
+"normal"
+],
+[
+75,
+null,
+"v",
+"Teikiukumoana Robert AH SAM",
+"normal"
+],
+[
+81,
+null,
+"v",
+"Tunui TEIVAO",
+"normal"
+]
+]
+},
+{
+"id": "8045",
+"mandante": "AS PAPARA FC",
+"visitante": "AS OL.MAHINA",
+"gm": 2,
+"gv": 6,
+"data": "2019-05-11",
+"gols": [
+[
+4,
+null,
+"v",
+"Taimanarii KAIHA",
+"normal"
+],
+[
+5,
+null,
+"v",
+"Heipuarii ETAETA",
+"normal"
+],
+[
+26,
+null,
+"v",
+"Orai PIOKOE",
+"normal"
+],
+[
+27,
+null,
+"m",
+"Teihoarii Tefa TUPAHURURU",
+"normal"
+],
+[
+30,
+null,
+"v",
+"Tuterai TETUAROA",
+"normal"
+],
+[
+39,
+null,
+"v",
+"Heipuarii ETAETA",
+"normal"
+],
+[
+72,
+null,
+"m",
+"Teihoarii Tefa TUPAHURURU",
+"normal"
+],
+[
+85,
+null,
+"v",
+"Heipuarii ETAETA",
+"normal"
+]
+]
+},
+{
+"id": "8048",
+"mandante": "AS TEFANA",
+"visitante": "AS VAIETE",
+"gm": 1,
+"gv": 0,
+"data": "2019-05-17",
+"gols": [
+[
+73,
+null,
+"m",
+"Temana GIOVANNETTI",
+"normal"
+]
+]
+},
+{
+"id": "8050",
+"mandante": "AS TAC",
+"visitante": "AS PAPENOO",
+"gm": 6,
+"gv": 3,
+"data": "2019-05-18",
+"gols": [
+[
+16,
+null,
+"v",
+"Tunui TERIITAPUNUI",
+"normal"
+],
+[
+28,
+null,
+"m",
+"Olivier Bernard Lucie MARUHI",
+"normal"
+],
+[
+32,
+null,
+"m",
+"Steeve HOROI",
+"normal"
+],
+[
+38,
+null,
+"v",
+"Tematahi TAPU",
+"normal"
+],
+[
+43,
+null,
+"m",
+"Steeve HOROI",
+"normal"
+],
+[
+54,
+null,
+"m",
+"Yohann TIHONI",
+"normal"
+],
+[
+60,
+null,
+"v",
+"Tuterai GENTILHOMME",
+"normal"
+],
+[
+74,
+null,
+"m",
+"Teuaura TEIHOARII",
+"normal"
+],
+[
+89,
+null,
+"m",
+"Yohann TIHONI",
+"normal"
+]
+]
+},
+{
+"id": "8047",
+"mandante": "AS PAPARA FC",
+"visitante": "AS MATAIEA",
+"gm": 2,
+"gv": 3,
+"data": "2019-05-21",
+"gols": [
+[
+8,
+null,
+"v",
+"Tamatoa Barry Stam TAUIHARA",
+"normal"
+],
+[
+11,
+null,
+"m",
+"Tamahau James Ratia MARAETAATA",
+"normal"
+],
+[
+30,
+null,
+"v",
+"Heifara MAU",
+"normal"
+],
+[
+49,
+null,
+"v",
+"Heifara MAU",
+"normal"
+],
+[
+50,
+null,
+"m",
+"Teihoarii Tefa TUPAHURURU",
+"normal"
+]
+]
+},
+{
+"id": "8046",
+"mandante": "AS EXCELSIOR",
+"visitante": "AS PUNARUU",
+"gm": 3,
+"gv": 2,
+"data": "2019-05-24",
+"gols": [
+[
+8,
+null,
+"m",
+"Teikiukumoana Robert AH SAM",
+"normal"
+],
+[
+14,
+null,
+"m",
+"Teikiukumoana Robert AH SAM",
+"normal"
+],
+[
+22,
+null,
+"v",
+"Ariinui ARIIOEHAU",
+"normal"
+],
+[
+61,
+null,
+"m",
+"Benjamin PIRATO",
+"normal"
+],
+[
+85,
+null,
+"v",
+"Ariinui ARIIOEHAU",
+"normal"
+]
+]
+}
+]

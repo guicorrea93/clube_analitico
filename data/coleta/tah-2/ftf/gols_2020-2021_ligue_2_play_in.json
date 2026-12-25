@@ -1,0 +1,944 @@
+[
+{
+"id": "11941",
+"mandante": "AS PAPARA",
+"visitante": "AS TEMANAVA",
+"gm": 1,
+"gv": 6,
+"data": "2021-05-01",
+"gols": [
+[
+16,
+null,
+"v",
+"Makalu XOWI",
+"normal"
+],
+[
+18,
+null,
+"v",
+"Yorick Philippe Ono WADEHNANE",
+"normal"
+],
+[
+37,
+null,
+"v",
+"Theophile Turuarii MARIRAI",
+"normal"
+],
+[
+57,
+null,
+"v",
+"Yorick Philippe Ono WADEHNANE",
+"normal"
+],
+[
+57,
+null,
+"v",
+"Bryan TOROMONA",
+"normal"
+],
+[
+75,
+null,
+"v",
+"Theophile Turuarii MARIRAI",
+"normal"
+],
+[
+80,
+null,
+"m",
+"Herehau TEPA",
+"normal"
+]
+]
+},
+{
+"id": "11940",
+"mandante": "AS PUNARUU",
+"visitante": "AS PIRAE 2",
+"gm": 5,
+"gv": 2,
+"data": "2021-05-01",
+"gols": null
+},
+{
+"id": "11942",
+"mandante": "AS VENUS 2",
+"visitante": "AS TFC",
+"gm": 3,
+"gv": 2,
+"data": "2021-05-29",
+"gols": [
+[
+4,
+null,
+"v",
+"Tanaoa HIOE",
+"normal"
+],
+[
+55,
+null,
+"m",
+"Mehdi LANNABI",
+"normal"
+],
+[
+60,
+null,
+"v",
+"Tanaoa HIOE",
+"normal"
+],
+[
+63,
+null,
+"m",
+"Kitin MARO",
+"normal"
+],
+[
+65,
+null,
+"m",
+"Logan BALCH",
+"normal"
+]
+]
+},
+{
+"id": "11958",
+"mandante": "AS TEMANAVA",
+"visitante": "AS PIRAE 2",
+"gm": 7,
+"gv": 2,
+"data": "2021-05-08",
+"gols": [
+[
+20,
+null,
+"m",
+"Vaiharuru TAPOTOFARERANI",
+"normal"
+],
+[
+23,
+null,
+"m",
+"Makalu XOWI",
+"normal"
+],
+[
+37,
+null,
+"m",
+"Makalu XOWI",
+"normal"
+],
+[
+41,
+null,
+"m",
+"Yorick Philippe Ono WADEHNANE",
+"normal"
+],
+[
+50,
+null,
+"m",
+"Yorick Philippe Ono WADEHNANE",
+"normal"
+],
+[
+60,
+null,
+"m",
+"Yorick Philippe Ono WADEHNANE",
+"normal"
+],
+[
+67,
+null,
+"m",
+"Yorick Philippe Ono WADEHNANE",
+"normal"
+],
+[
+79,
+null,
+"v",
+"Avearii BENNETT",
+"normal"
+],
+[
+90,
+null,
+"v",
+"Ariiura LABASTE",
+"normal"
+]
+]
+},
+{
+"id": "11956",
+"mandante": "AS PUNARUU",
+"visitante": "AS TEFANA 2",
+"gm": 4,
+"gv": 1,
+"data": "2021-05-08",
+"gols": [
+[
+10,
+null,
+"v",
+"Raiarii Haurai Gerard MARMOUYET",
+"normal"
+],
+[
+19,
+null,
+"m",
+"Jess HOROI",
+"normal"
+],
+[
+31,
+null,
+"m",
+"Garry ROCHETTE",
+"normal"
+],
+[
+33,
+null,
+"m",
+"Garry ROCHETTE",
+"normal"
+],
+[
+46,
+null,
+"m",
+"Garry ROCHETTE",
+"normal"
+]
+]
+},
+{
+"id": "11957",
+"mandante": "AS VENUS 2",
+"visitante": "AS PAPARA",
+"gm": 2,
+"gv": 2,
+"data": "2021-05-08",
+"gols": [
+[
+14,
+null,
+"v",
+"Teavanui Logan Tamatoa RAVEINO",
+"normal"
+],
+[
+19,
+null,
+"m",
+"Matatini VERNAUDON",
+"normal"
+],
+[
+63,
+null,
+"v",
+"Tavita Emile TOKORAGI",
+"normal"
+],
+[
+67,
+null,
+"m",
+"Mauri HEITAA",
+"normal"
+]
+]
+},
+{
+"id": "12026",
+"mandante": "AS TFC",
+"visitante": "AS TEMANAVA",
+"gm": 2,
+"gv": 4,
+"data": "2021-05-22",
+"gols": [
+[
+7,
+null,
+"v",
+"Yorick Philippe Ono WADEHNANE",
+"normal"
+],
+[
+16,
+null,
+"v",
+"Elios NUI",
+"normal"
+],
+[
+44,
+null,
+"m",
+"Glenn Ariihere AFO",
+"normal"
+],
+[
+50,
+null,
+"m",
+"Toahiti Luc RAVEA",
+"normal"
+],
+[
+59,
+null,
+"v",
+"Makalu XOWI",
+"normal"
+],
+[
+74,
+null,
+"v",
+"Vaiharuru TAPOTOFARERANI",
+"normal"
+]
+]
+},
+{
+"id": "12027",
+"mandante": "AS TEFANA 2",
+"visitante": "AS VENUS 2",
+"gm": 1,
+"gv": 2,
+"data": "2021-05-22",
+"gols": [
+[
+47,
+null,
+"m",
+"Raiarii Haurai Gerard MARMOUYET",
+"normal"
+],
+[
+57,
+null,
+"v",
+"William Aitotaa Nhoa BRUNEAU",
+"normal"
+],
+[
+91,
+null,
+"v",
+"Mauri HEITAA",
+"normal"
+]
+]
+},
+{
+"id": "12025",
+"mandante": "AS PUNARUU",
+"visitante": "AS PAPARA",
+"gm": 5,
+"gv": 1,
+"data": "2021-05-22",
+"gols": [
+[
+4,
+null,
+"m",
+"John LEE THAM",
+"normal"
+],
+[
+24,
+null,
+"m",
+"Garry ROCHETTE",
+"normal"
+],
+[
+37,
+null,
+"m",
+"Tutehau TAUMIHAU",
+"normal"
+],
+[
+45,
+null,
+"m",
+"Ariinui ARIIOEHAU",
+"normal"
+],
+[
+54,
+null,
+"m",
+"Luciano MAITI",
+"normal"
+],
+[
+76,
+null,
+"v",
+"Kai'anu FLORES",
+"normal"
+]
+]
+},
+{
+"id": "12051",
+"mandante": "AS PUNARUU",
+"visitante": "AS VENUS 2",
+"gm": 3,
+"gv": 0,
+"data": "2021-06-03",
+"gols": [
+[
+26,
+null,
+"m",
+"Torea JUBELY",
+"normal"
+],
+[
+37,
+null,
+"m",
+"Nohoarii LAUX",
+"normal"
+],
+[
+53,
+null,
+"m",
+"John LEE THAM",
+"normal"
+]
+]
+},
+{
+"id": "12053",
+"mandante": "AS PIRAE 2",
+"visitante": "AS TFC",
+"gm": 3,
+"gv": 2,
+"data": "2021-06-05",
+"gols": null
+},
+{
+"id": "12052",
+"mandante": "AS TEFANA 2",
+"visitante": "AS PAPARA",
+"gm": 1,
+"gv": 1,
+"data": "2021-06-05",
+"gols": [
+[
+35,
+null,
+"v",
+"Kai'anu FLORES",
+"normal"
+],
+[
+63,
+null,
+"m",
+"Tangihia HAUATA",
+"normal"
+]
+]
+},
+{
+"id": "12075",
+"mandante": "AS TEFANA 2",
+"visitante": "AS TEMANAVA",
+"gm": 3,
+"gv": 8,
+"data": "2021-06-12",
+"gols": [
+[
+5,
+null,
+"m",
+"Hauroa Manuhangi MORGANT",
+"normal"
+],
+[
+10,
+null,
+"m",
+"Hauroa Manuhangi MORGANT",
+"normal"
+],
+[
+26,
+null,
+"v",
+"Theophile Turuarii MARIRAI",
+"normal"
+],
+[
+37,
+null,
+"v",
+"Theophile Turuarii MARIRAI",
+"normal"
+],
+[
+38,
+null,
+"v",
+"Makalu XOWI",
+"normal"
+],
+[
+44,
+null,
+"v",
+"Makalu XOWI",
+"normal"
+],
+[
+63,
+null,
+"m",
+"Teauehau HIOE",
+"normal"
+],
+[
+72,
+null,
+"v",
+"Yorick Philippe Ono WADEHNANE",
+"normal"
+],
+[
+74,
+null,
+"v",
+"Makalu XOWI",
+"normal"
+],
+[
+77,
+null,
+"v",
+"Vaiharuru TAPOTOFARERANI",
+"normal"
+],
+[
+84,
+null,
+"v",
+"Makalu XOWI",
+"normal"
+]
+]
+},
+{
+"id": "12076",
+"mandante": "AS PIRAE 2",
+"visitante": "AS VENUS 2",
+"gm": 5,
+"gv": 3,
+"data": "2021-06-12",
+"gols": [
+[
+4,
+null,
+"m",
+"Axel WILLIAMS",
+"normal"
+],
+[
+9,
+null,
+"v",
+"William Aitotaa Nhoa BRUNEAU",
+"normal"
+],
+[
+47,
+null,
+"m",
+"Avearii BENNETT",
+"normal"
+],
+[
+66,
+null,
+"v",
+"Mihirai VERNAUDON",
+"normal"
+],
+[
+71,
+null,
+"m",
+"Areiti ADAMS",
+"normal"
+],
+[
+74,
+null,
+"m",
+"Ayou HO",
+"normal"
+],
+[
+75,
+null,
+"v",
+"Keali'i Tairapa Jacques TEAOTEA",
+"normal"
+],
+[
+84,
+null,
+"m",
+"Axel WILLIAMS",
+"normal"
+]
+]
+},
+{
+"id": "12077",
+"mandante": "AS TFC",
+"visitante": "AS PUNARUU",
+"gm": 1,
+"gv": 3,
+"data": "2021-06-13",
+"gols": [
+[
+7,
+null,
+"v",
+"Garry ROCHETTE",
+"normal"
+],
+[
+11,
+null,
+"m",
+"Tanaoa HIOE",
+"normal"
+],
+[
+74,
+null,
+"v",
+"Tauhere LI FUNG KUEE",
+"contra"
+],
+[
+90,
+null,
+"v",
+"Garry ROCHETTE",
+"normal"
+]
+]
+},
+{
+"id": "12101",
+"mandante": "AS PIRAE 2",
+"visitante": "AS TEFANA 2",
+"gm": 1,
+"gv": 2,
+"data": "2021-06-18",
+"gols": [
+[
+14,
+null,
+"m",
+"Bruno Matua TETUANUI",
+"normal"
+],
+[
+41,
+null,
+"v",
+"Teauehau HIOE",
+"normal"
+],
+[
+49,
+null,
+"v",
+"Hiria MORGANT",
+"normal"
+]
+]
+},
+{
+"id": "12100",
+"mandante": "AS TEMANAVA",
+"visitante": "AS VENUS 2",
+"gm": 7,
+"gv": 3,
+"data": "2021-06-19",
+"gols": [
+[
+2,
+null,
+"m",
+"Makalu XOWI",
+"normal"
+],
+[
+6,
+null,
+"m",
+"Yorick Philippe Ono WADEHNANE",
+"normal"
+],
+[
+15,
+null,
+"m",
+"Makalu XOWI",
+"normal"
+],
+[
+19,
+null,
+"v",
+"Teivarii KAIHA",
+"normal"
+],
+[
+50,
+null,
+"v",
+"Mana Emile TENIAU",
+"normal"
+],
+[
+57,
+null,
+"m",
+"Yorick Philippe Ono WADEHNANE",
+"normal"
+],
+[
+65,
+null,
+"m",
+"Makalu XOWI",
+"normal"
+],
+[
+80,
+null,
+"m",
+"Teanui EL-HADJ-KADDOUR",
+"normal"
+],
+[
+81,
+null,
+"v",
+"Mana Emile TENIAU",
+"normal"
+],
+[
+82,
+null,
+"m",
+"Makalu XOWI",
+"normal"
+]
+]
+},
+{
+"id": "12099",
+"mandante": "AS PAPARA",
+"visitante": "AS TFC",
+"gm": 3,
+"gv": 0,
+"data": "2021-06-19",
+"gols": null
+},
+{
+"id": "12104",
+"mandante": "AS TFC",
+"visitante": "AS TEFANA 2",
+"gm": 1,
+"gv": 5,
+"data": "2021-06-25",
+"gols": [
+[
+7,
+null,
+"m",
+"Wallen TEIRI",
+"normal"
+],
+[
+36,
+null,
+"v",
+"Teauehau HIOE",
+"normal"
+],
+[
+44,
+null,
+"v",
+"Toriki GUYOT",
+"normal"
+],
+[
+79,
+null,
+"v",
+"Toriki GUYOT",
+"normal"
+],
+[
+87,
+null,
+"v",
+"Kamalani Terainui BENNETT",
+"normal"
+],
+[
+93,
+null,
+"v",
+"Kamalani Terainui BENNETT",
+"normal"
+]
+]
+},
+{
+"id": "12103",
+"mandante": "AS PIRAE 2",
+"visitante": "AS PAPARA",
+"gm": 3,
+"gv": 3,
+"data": "2021-06-30",
+"gols": [
+[
+5,
+null,
+"m",
+"Ariiura LABASTE",
+"normal"
+],
+[
+6,
+null,
+"v",
+"Charles Taeaetaata SCHNEIDER",
+"normal"
+],
+[
+31,
+null,
+"m",
+"Bradley WARREN",
+"normal"
+],
+[
+43,
+null,
+"m",
+"Ouane CIVIL",
+"normal"
+],
+[
+70,
+null,
+"v",
+"Tavita Emile TOKORAGI",
+"normal"
+],
+[
+85,
+null,
+"v",
+"Flavien Terii Matai OTCENASEK",
+"normal"
+]
+]
+},
+{
+"id": "12102",
+"mandante": "AS TEMANAVA",
+"visitante": "AS PUNARUU",
+"gm": 3,
+"gv": 4,
+"data": "2021-07-03",
+"gols": [
+[
+14,
+null,
+"v",
+"Tutehau TAUMIHAU",
+"normal"
+],
+[
+44,
+null,
+"v",
+"Heitini TUPEA",
+"normal"
+],
+[
+51,
+null,
+"m",
+"Makalu XOWI",
+"normal"
+],
+[
+54,
+null,
+"v",
+"Jess HOROI",
+"normal"
+],
+[
+59,
+null,
+"v",
+"Jess HOROI",
+"normal"
+],
+[
+67,
+null,
+"m",
+"Ramssi TAPOTOFARERANI",
+"normal"
+],
+[
+79,
+null,
+"m",
+"Makalu XOWI",
+"normal"
+]
+]
+}
+]

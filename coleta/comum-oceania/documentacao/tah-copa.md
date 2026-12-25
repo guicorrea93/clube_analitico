@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 ## 1. O que temos
 
 - **Edições:** 82, de 1938 a 2026; 19 sem jogos.
-- **Jogos:** 612 (561 com placar); **gols:** 2522; **gols com autor:** 0 (0%); **cartões:** 0.
+- **Jogos:** 612 (561 com placar); **gols:** 2522; **gols com autor:** 967 (38%); **cartões:** 0.
 - **Clubes:** 70; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 81 edições; **tabelas publicadas guardadas para conferência:** 0 linhas.
-- **No banco:** sim; **último commit do pacote:** fe0dc4e07.
+- **No banco:** sim; **último commit do pacote:** fcad2ea49.
 - **Observação da competição:** A copa nacional do Taiti e da Polinésia Francesa, da federação (FTF), desde 1938: "Coupe de Tahiti" nos anos 1960 e 1970, "Coupe de Polynésie", "Coupe Tahiti Nui" de 2010 a 2019 e "Coupe de Polynésie" de novo desde 2019/20. O campeão vai à Copa da França. Não houve em 1993; 2020 parou nas quartas (covid). Até 1998 quase só o campeão e a final.
 
 ## 2. Edições, fontes e regras
@@ -59,8 +59,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1980s | 10 | 4 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 9 | 6 | 17% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 11 | 237 | 70% | 0% | 0% | 5% | 1% | 0% | 0% | 0.0 |
-| 2010s | 10 | 143 | 97% | 0% | 0% | 55% | 4% | 0% | 0% | 0.0 |
-| 2020s | 6 | 144 | 100% | 0% | 0% | 84% | 1% | 0% | 0% | 0.0 |
+| 2010s | 10 | 143 | 97% | 0% | 0% | 55% | 4% | 0% | 59% | 0.0 |
+| 2020s | 6 | 144 | 100% | 0% | 0% | 84% | 1% | 0% | 81% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na Oceania: nenhuma fonte em lote tem.
 
@@ -345,7 +345,7 @@ Uso: clube(nome, ano) -> nome de exibição (ou None).
 ## 8. O que não deu para coletar
 
 - **Edições sem jogos** (19): 1938, 1945, 1946, 1971, 1972, 1973, 1974, 1975, 1976, 1978, 1980, 1981, 1982, 1983, 1987, 1989, 1991, 1994, 1998.
-- **Décadas com menos da metade dos gols com autor:** 1940s, 1950s, 1960s, 1970s, 1980s, 1990s, 2000s, 2010s, 2020s.
+- **Décadas com menos da metade dos gols com autor:** 1940s, 1950s, 1960s, 1970s, 1980s, 1990s, 2000s.
 - **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1940s, 1950s, 1960s, 1970s, 1980s, 1990s, 2000s, 2010s, 2020s.
 - Árbitro e estatísticas de jogo: nenhuma fonte em lote.
 

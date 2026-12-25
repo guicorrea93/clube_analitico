@@ -1,0 +1,965 @@
+[
+{
+"id": "18762",
+"mandante": "AS PAPENOO",
+"visitante": "AS TOHIE'A FOOTBALL CLUB",
+"gm": 1,
+"gv": 7,
+"data": "2025-02-13",
+"gols": null
+},
+{
+"id": "19275",
+"mandante": "TEAM TERAPU",
+"visitante": "AS DRAGON",
+"gm": 0,
+"gv": 6,
+"data": "2025-02-15",
+"gols": [
+[
+31,
+null,
+"v",
+"Andre GAILLOT",
+"normal"
+],
+[
+39,
+null,
+"v",
+"Rayan Yansse OUE",
+"normal"
+],
+[
+48,
+null,
+"v",
+"Makalu XOWI",
+"normal"
+],
+[
+64,
+null,
+"v",
+"Makalu XOWI",
+"normal"
+],
+[
+65,
+null,
+"v",
+"Makalu XOWI",
+"normal"
+],
+[
+81,
+null,
+"v",
+"Christopher ATANI",
+"normal"
+]
+]
+},
+{
+"id": "18764",
+"mandante": "AS JEUNES TAHITIENS",
+"visitante": "AS TIARE TAHITI",
+"gm": 1,
+"gv": 3,
+"data": "2025-02-15",
+"gols": [
+[
+19,
+null,
+"v",
+"Tohivea HARING",
+"normal"
+],
+[
+26,
+null,
+"v",
+"Tohivea HARING",
+"normal"
+],
+[
+47,
+null,
+"m",
+"Loyd HNAWIA",
+"normal"
+],
+[
+90,
+null,
+"v",
+"Temanuehau MARITERAGI",
+"normal"
+]
+]
+},
+{
+"id": "18765",
+"mandante": "AS TAMARII TEMANAVA",
+"visitante": "AS MANU URA",
+"gm": 2,
+"gv": 1,
+"data": "2025-02-15",
+"gols": [
+[
+46,
+null,
+"m",
+"Bryan TOROMONA",
+"normal"
+],
+[
+55,
+null,
+"m",
+"Bryan TOROMONA",
+"normal"
+],
+[
+77,
+null,
+"v",
+"Temarama Fraddy TAUIHARA",
+"normal"
+]
+]
+},
+{
+"id": "18759",
+"mandante": "AS SAMINE",
+"visitante": "AS CENTRAL SPORT",
+"gm": 1,
+"gv": 2,
+"data": "2025-02-15",
+"gols": [
+[
+44,
+null,
+"m",
+"Karl MIRO",
+"normal"
+],
+[
+57,
+null,
+"v",
+"Aaron Tuhiva ATURIA",
+"normal"
+],
+[
+87,
+null,
+"v",
+"Gale Raymond LUEWADIA",
+"normal"
+]
+]
+},
+{
+"id": "18763",
+"mandante": "AS ARUE",
+"visitante": "AS TAIARAPU FC",
+"gm": 0,
+"gv": 7,
+"data": "2025-02-15",
+"gols": [
+[
+5,
+null,
+"v",
+"Wallen TEIRI",
+"normal"
+],
+[
+20,
+null,
+"v",
+"Owen Ariiterai TEIRI",
+"normal"
+],
+[
+34,
+null,
+"v",
+"Antonio FIU",
+"normal"
+],
+[
+40,
+null,
+"v",
+"Owen Ariiterai TEIRI",
+"normal"
+],
+[
+52,
+null,
+"v",
+"Raimana TETUANUI",
+"normal"
+],
+[
+61,
+null,
+"v",
+"Antonio FIU",
+"normal"
+],
+[
+75,
+null,
+"v",
+"Raimana TETUANUI",
+"normal"
+]
+]
+},
+{
+"id": "18761",
+"mandante": "AS TEAM FAEHIRI",
+"visitante": "AS TEFANA",
+"gm": 1,
+"gv": 11,
+"data": "2025-03-01",
+"gols": [
+[
+2,
+null,
+"v",
+"Francois MU",
+"normal"
+],
+[
+5,
+null,
+"v",
+"Teikiukumoana Robert AH SAM",
+"normal"
+],
+[
+14,
+null,
+"v",
+"Kavai'ei MORGANT",
+"normal"
+],
+[
+18,
+null,
+"v",
+"Tauatua LUCAS",
+"normal"
+],
+[
+30,
+null,
+"v",
+"Francois MU",
+"normal"
+],
+[
+32,
+null,
+"v",
+"Teikiukumoana Robert AH SAM",
+"normal"
+],
+[
+43,
+null,
+"v",
+"Tauatua LUCAS",
+"normal"
+],
+[
+51,
+null,
+"v",
+"Teikiukumoana Robert AH SAM",
+"normal"
+],
+[
+64,
+null,
+"v",
+"Honoura Keanu MARAETEFAU",
+"normal"
+],
+[
+67,
+null,
+"m",
+"Vainui PETERS",
+"normal"
+],
+[
+77,
+null,
+"v",
+"Teddy O'CONNOR",
+"normal"
+],
+[
+89,
+null,
+"v",
+"Teuruarii Lenny CHUNG",
+"normal"
+]
+]
+},
+{
+"id": "18760",
+"mandante": "AS SAINT ETIENNE",
+"visitante": "AS TAMARII PUNARUU",
+"gm": 1,
+"gv": 2,
+"data": "2025-03-01",
+"gols": [
+[
+25,
+null,
+"v",
+"Ariinui ARIIOEHAU",
+"normal"
+],
+[
+69,
+null,
+"m",
+"Bernard KIIHAPAA",
+"normal"
+],
+[
+74,
+null,
+"v",
+"Tekaki SANGUE",
+"normal"
+]
+]
+},
+{
+"id": "19363",
+"mandante": "AS PIRAE",
+"visitante": "AS PUEU",
+"gm": 1,
+"gv": 1,
+"data": "2025-03-04",
+"gols": [
+[
+48,
+null,
+"v",
+"Reia Jacky TOOFA",
+"normal"
+],
+[
+80,
+null,
+"m",
+"Donavan BOUREBARE",
+"normal"
+]
+]
+},
+{
+"id": "19359",
+"mandante": "AS TAMARII TEMANAVA",
+"visitante": "AS EXCELSIOR",
+"gm": 1,
+"gv": 1,
+"data": "2025-03-15",
+"gols": [
+[
+50,
+null,
+"m",
+"Theophile Turuarii MARIRAI",
+"normal"
+],
+[
+52,
+null,
+"v",
+"Etienne NANUAITERAI",
+"normal"
+]
+]
+},
+{
+"id": "19373",
+"mandante": "AS TAMARII PUNARUU",
+"visitante": "AS TAMARII TAPUHUTE",
+"gm": 10,
+"gv": 0,
+"data": "2025-03-15",
+"gols": [
+[
+15,
+null,
+"m",
+"Elie JAMET",
+"normal"
+],
+[
+23,
+null,
+"m",
+"Garry ROCHETTE",
+"normal"
+],
+[
+25,
+null,
+"m",
+"Elie JAMET",
+"normal"
+],
+[
+45,
+null,
+"m",
+"Sake Josue WATHIEPEL",
+"normal"
+],
+[
+51,
+null,
+"m",
+"Teheivarii LUDIVION",
+"normal"
+],
+[
+54,
+null,
+"m",
+"Anuhea ARAPARI",
+"normal"
+],
+[
+84,
+null,
+"m",
+"Tekaki SANGUE",
+"normal"
+],
+[
+85,
+null,
+"m",
+"Anuhea ARAPARI",
+"normal"
+],
+[
+88,
+null,
+"m",
+"Niihau Nathan SIAOU CHIN",
+"normal"
+],
+[
+90,
+null,
+"m",
+"Anuhea ARAPARI",
+"normal"
+]
+]
+},
+{
+"id": "19361",
+"mandante": "AS DRAGON",
+"visitante": "AS MIRA",
+"gm": 1,
+"gv": 1,
+"data": "2025-03-15",
+"gols": [
+[
+35,
+null,
+"v",
+"Mihirau David Heaven GERMAIN",
+"normal"
+],
+[
+90,
+null,
+"m",
+"Ariitapu ASEN",
+"normal"
+]
+]
+},
+{
+"id": "19362",
+"mandante": "AS CENTRAL SPORT",
+"visitante": "AS TAIARAPU FC",
+"gm": 4,
+"gv": 3,
+"data": "2025-03-15",
+"gols": [
+[
+6,
+null,
+"v",
+"Owen Ariiterai TEIRI",
+"normal"
+],
+[
+13,
+null,
+"v",
+"Owen Ariiterai TEIRI",
+"normal"
+],
+[
+17,
+null,
+"m",
+"Maitere TANERII",
+"normal"
+],
+[
+21,
+null,
+"m",
+"Maitere TANERII",
+"normal"
+],
+[
+39,
+null,
+"m",
+"Maitere TANERII",
+"normal"
+],
+[
+44,
+null,
+"v",
+"Owen Ariiterai TEIRI",
+"normal"
+],
+[
+54,
+null,
+"m",
+"Teiki KANANOU",
+"normal"
+]
+]
+},
+{
+"id": "19360",
+"mandante": "AS TIARE ANANI",
+"visitante": "AS TIARE TAHITI",
+"gm": 0,
+"gv": 2,
+"data": "2025-03-16",
+"gols": [
+[
+1,
+null,
+"v",
+"Poutetainui TERIINOHORAI",
+"normal"
+],
+[
+19,
+null,
+"v",
+"Manueva TUMG",
+"normal"
+]
+]
+},
+{
+"id": "19380",
+"mandante": "AS TIARE HINANO",
+"visitante": "AS VENUS",
+"gm": 0,
+"gv": 4,
+"data": "2025-03-30",
+"gols": [
+[
+14,
+null,
+"v",
+"Teaonui TEHAU",
+"normal"
+],
+[
+30,
+null,
+"v",
+"Manuarii Paehau Manolo SHAN",
+"normal"
+],
+[
+38,
+null,
+"v",
+"Tauhiti KECK",
+"normal"
+],
+[
+70,
+null,
+"v",
+"Eddy KASPARD",
+"normal"
+]
+]
+},
+{
+"id": "19372",
+"mandante": "AS TOHIE'A FOOTBALL CLUB",
+"visitante": "AS TEFANA",
+"gm": 0,
+"gv": 5,
+"data": "2025-03-30",
+"gols": [
+[
+2,
+null,
+"v",
+"Kavai'ei MORGANT",
+"normal"
+],
+[
+16,
+null,
+"v",
+"Francois MU",
+"normal"
+],
+[
+36,
+null,
+"v",
+"Tauatua LUCAS",
+"normal"
+],
+[
+66,
+null,
+"v",
+"Yanis DIM ETONG",
+"normal"
+],
+[
+90,
+null,
+"v",
+"Teikiukumoana Robert AH SAM",
+"normal"
+]
+]
+},
+{
+"id": "19459",
+"mandante": "AS TAMARII PUNARUU",
+"visitante": "AS DRAGON",
+"gm": 6,
+"gv": 1,
+"data": "2025-04-04",
+"gols": [
+[
+22,
+null,
+"m",
+"Tekaki SANGUE",
+"normal"
+],
+[
+33,
+null,
+"v",
+"Roonui TINIRAUARII",
+"normal"
+],
+[
+43,
+null,
+"m",
+"Tekaki SANGUE",
+"normal"
+],
+[
+52,
+null,
+"m",
+"Niihau Nathan SIAOU CHIN",
+"normal"
+],
+[
+78,
+null,
+"m",
+"Pothin POMA",
+"contra"
+],
+[
+80,
+null,
+"m",
+"Anuhea ARAPARI",
+"normal"
+],
+[
+89,
+null,
+"m",
+"Elie JAMET",
+"normal"
+]
+]
+},
+{
+"id": "19460",
+"mandante": "AS VENUS",
+"visitante": "AS TEFANA",
+"gm": 3,
+"gv": 1,
+"data": "2025-04-04",
+"gols": [
+[
+53,
+null,
+"m",
+"Mana Emile TENIAU",
+"normal"
+],
+[
+58,
+null,
+"v",
+"Tauatua LUCAS",
+"normal"
+],
+[
+75,
+null,
+"m",
+"Tauhiti KECK",
+"normal"
+],
+[
+90,
+null,
+"m",
+"Eddy KASPARD",
+"normal"
+]
+]
+},
+{
+"id": "19461",
+"mandante": "AS TAMARII TEMANAVA",
+"visitante": "AS TIARE TAHITI",
+"gm": 2,
+"gv": 2,
+"data": "2025-04-05",
+"gols": [
+[
+9,
+null,
+"m",
+"Tinorua Joel TOROMONA",
+"normal"
+],
+[
+12,
+null,
+"v",
+"Tohivea HARING",
+"normal"
+],
+[
+16,
+null,
+"v",
+"Manariitehauroa PORLIER",
+"normal"
+],
+[
+43,
+null,
+"m",
+"Bryan TOROMONA",
+"normal"
+]
+]
+},
+{
+"id": "19472",
+"mandante": "AS CENTRAL SPORT",
+"visitante": "AS PIRAE",
+"gm": 1,
+"gv": 2,
+"data": "2025-05-20",
+"gols": [
+[
+2,
+null,
+"v",
+"Ariiura LABASTE",
+"normal"
+],
+[
+12,
+null,
+"m",
+"Kamalani Terainui BENNETT",
+"normal"
+],
+[
+57,
+null,
+"v",
+"Desire NGIAMBA",
+"normal"
+]
+]
+},
+{
+"id": "19624",
+"mandante": "AS PIRAE",
+"visitante": "AS TAMARII TEMANAVA",
+"gm": 8,
+"gv": 4,
+"data": "2025-06-07",
+"gols": [
+[
+21,
+null,
+"m",
+"Ariiura LABASTE",
+"normal"
+],
+[
+28,
+null,
+"m",
+"Yohann TIHONI",
+"normal"
+],
+[
+45,
+null,
+"m",
+"Tiaitau Patrice VAUQUELIN",
+"normal"
+],
+[
+52,
+null,
+"v",
+"Theophile Turuarii MARIRAI",
+"normal"
+],
+[
+53,
+null,
+"m",
+"Taumihau TIATIA",
+"normal"
+],
+[
+56,
+null,
+"v",
+"Theophile Turuarii MARIRAI",
+"normal"
+],
+[
+57,
+null,
+"m",
+"Matatia PAAMA",
+"normal"
+],
+[
+66,
+null,
+"m",
+"Anahoa AHARAU",
+"normal"
+],
+[
+87,
+null,
+"v",
+"Maheanuu ARAPARI",
+"normal"
+],
+[
+89,
+null,
+"v",
+"Theophile Turuarii MARIRAI",
+"normal"
+],
+[
+90,
+null,
+"m",
+"Taumihau TIATIA",
+"normal"
+],
+[
+90,
+null,
+"m",
+"Ariiura LABASTE",
+"normal"
+]
+]
+},
+{
+"id": "19623",
+"mandante": "AS VENUS",
+"visitante": "AS TAMARII PUNARUU",
+"gm": 0,
+"gv": 2,
+"data": "2025-06-07",
+"gols": null
+},
+{
+"id": "19819",
+"mandante": "AS PIRAE",
+"visitante": "AS TAMARII PUNARUU",
+"gm": 2,
+"gv": 1,
+"data": "2025-06-28",
+"gols": [
+[
+38,
+null,
+"m",
+"Taumihau TIATIA",
+"normal"
+],
+[
+44,
+null,
+"m",
+"Patrick TEPA",
+"normal"
+],
+[
+90,
+null,
+"v",
+"Sake Josue WATHIEPEL",
+"normal"
+]
+]
+}
+]
