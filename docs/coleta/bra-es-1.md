@@ -681,7 +681,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2008
 
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 3 jogos (ex.: Serra x Linhares FC, ogol 2008-03-01); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias) em 2 jogos, com o Futebol Nacional dando a do ogol (ex.: Serra x Linhares FC, ogol 2008-03-01); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Jaguaré 4-1 Rio Branco-ES: RSSSF 2008-03-19, ogol 2008-03-05; fica a da RSSSF
 - rebaixados pela regra escrita na página (os últimos da classificação final): CTE Colatina
 
 ### 2009
@@ -710,7 +711,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2013
 
 - mando invertido no ogol — RSSSF Espírito Santo FC 0-0 Real Noroeste, ogol Real Noroeste 0-0 Espírito Santo FC (2013-03-20); fica a RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Real Noroeste x Aracruz, ogol 2013-05-06); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Real Noroeste 2-0 Aracruz: RSSSF 2013-05-01, ogol 2013-05-06; fica a da RSSSF
 - 1 datas corrigidas (datas_corrigidas.csv; ex.: Aracruz x Real Noroeste 2013-05-06 -> 2013-05-07, ogol (07/05/2013); a página dá 06/05, o mesmo dia da 1ª semifinal (Real Noroeste 2-0 Aracruz))
 
 ### 2014
@@ -719,7 +720,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - mando invertido no ogol — RSSSF Real Noroeste 1-1 São Mateus, ogol São Mateus 1-1 Real Noroeste (2014-01-18); fica a RSSSF
 - mando invertido no ogol — RSSSF Castelo 2-2 Colatina SE, ogol Colatina SE 2-2 Castelo (2014-02-03); fica a RSSSF
 - mando invertido no ogol — RSSSF Colatina SE 0-3 Castelo, ogol Castelo 3-0 Colatina SE (2014-04-06); fica a RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Desportiva-ES x Vitória-ES, ogol 2014-03-26); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Desportiva-ES 2-0 Vitória-ES: RSSSF 2014-02-22, ogol 2014-03-26; fica a da RSSSF
 - Primeira fase: Conilon -2 ponto(s) (tabela da página: 2 pontos com 1 V e 1 E; punição ou bônus)
 
 ### 2015
@@ -765,7 +766,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2022
 
 - placar corrigido pelo ogol — Serra x Rio Branco-ES (2022-02-25): RSSSF 0-2, ogol 2-0; fica o do ogol, que fecha com a tabela publicada
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Real Noroeste x Desportiva-ES, ogol 2022-02-09); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Real Noroeste 3-0 Desportiva-ES: RSSSF 2022-02-02, ogol 2022-02-09; fica a da RSSSF
 - jogo só no ogol, incluído em FIRST STAGE:: Nova Venécia FC 1-1 Rio Branco de Venda Nova (2022-02-05)
 
 ### 2023
@@ -774,11 +775,13 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2024
 
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 3 jogos (ex.: Vitória-ES x Rio Branco de Venda Nova, ogol 2024-03-23); fica a do ogol
-- jogo só no ogol, incluído em Final: Rio Branco de Venda Nova 1-2 Rio Branco-ES (2024-04-07)
-- jogo só no ogol, incluído em Final: Rio Branco-ES 0-1 Rio Branco de Venda Nova (2024-04-13)
-- 1 linha(s) do datas_corrigidas.csv já com a data certa pela página (o leitor lê a data): podem sair do arquivo
-- 0 datas corrigidas (datas_corrigidas.csv; ex.: Vitória-ES x Serra 2024-01-20 -> 2024-01-23, ogol (23/01/2024, 2ª rodada); a página dá 20/01, o dia do Vitória 2-0 Estrela do Norte da 1ª rodada)
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Vitória-ES 0-1 Rio Branco de Venda Nova: RSSSF 2024-04-23, ogol 2024-03-23; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Rio Branco-ES 2-1 Porto Vitória: RSSSF 2024-04-30, ogol 2024-03-30; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Rio Branco de Venda Nova 2-1 Vitória-ES: RSSSF 2024-04-30, ogol 2024-03-31; fica a da RSSSF
+- jogo só no ogol, incluído em SEMIFINAIS: Rio Branco de Venda Nova 1-2 Rio Branco-ES (2024-04-07)
+- jogo só no ogol, incluído em SEMIFINAIS: Rio Branco-ES 0-1 Rio Branco de Venda Nova (2024-04-13)
+- datas_corrigidas.csv: Vitória-ES x Serra achado pelo confronto e o placar (data no pacote 2024-01-23, na linha 2024-01-20) -> 2024-01-23
+- 1 datas corrigidas (datas_corrigidas.csv; ex.: Vitória-ES x Serra 2024-01-20 -> 2024-01-23, ogol (23/01/2024, 2ª rodada); a página dá 20/01, o dia do Vitória 2-0 Estrela do Norte da 1ª rodada)
 
 ### 2025
 

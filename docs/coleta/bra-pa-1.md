@@ -117,7 +117,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2009 | RSSSF + ogol | 14 | 111 (111) | 356 | 190 | 3 / 0 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2010 | RSSSF | 14 | 111 (0) | 342 | 296 | 4 / 0 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2011 | RSSSF + ogol | 14 | 98 (98) | 325 | 63 | 4 / 0 | Independente Tucuruí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2012 | RSSSF + ogol | 14 | 99 (98) | 273 | 0 | 4 / 3 | Cametá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2012 | RSSSF + ogol | 14 | 98 (98) | 269 | 0 | 4 / 3 | Cametá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2013 | RSSSF + ogol | 12 | 85 (85) | 260 | 28 | 2 / 2 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2014 | RSSSF + ogol | 14 | 98 (98) | 273 | 273 | 3 / 0 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2015 | RSSSF + ogol | 16 | 75 (75) | 193 | 193 | 8 / 0 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -1467,14 +1467,12 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — 2º Turno / Grupo A: Águia tabela [7, 0, 3, 4, 9, 18] jogos [7, 0, 3, 4, 9, 16] — há jogo do clube sem conferência no ogol
 - jogo do ogol ignorado — 21/07: Remo 0-0 Paysandu (3-4 pên.) só no ogol, depois da final; não é jogo do estadual
 - mando invertido no ogol — RSSSF Ananindeua 1-1 Castanhal, ogol Castanhal 1-1 Ananindeua (2006-03-29); fica a RSSSF
-- placar diferente no ogol — Remo x Paysandu (2006-02-19): RSSSF 0-0, ogol 1-1; fica o da RSSSF
 - fase preliminar com o ano da temporada no ogol em 44 jogos (ex.: Tiradentes-PA x Sport Belém, 2005-11-26); fica a data da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Remo x Paysandu, ogol 2006-02-19); fica a do ogol
 - jogo só no ogol, incluído em 2º Turno / Group B: São Raimundo-PA 3-2 Vênus-PA (2006-03-15)
 - jogo só no ogol, incluído em 2º Turno / Group B: Remo 1-0 Ananindeua (2006-03-19)
 - jogo só no ogol, incluído em 2º Turno / Group A: Castanhal 2-1 Águia (2006-03-19)
 - jogo só no ogol, incluído em 2º Turno / Group B: São Raimundo-PA 0-3 Remo (2006-03-26)
-- só na RSSSF (não achado no ogol): Remo 1-1 Paysandu (2006-02-19)
+- só na RSSSF (não achado no ogol): Remo 0-0 Paysandu (2006-02-05)
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Paysandu
 - 2º Turno / Grupo B: Remo com 14 pontos na classificação geral (-1), mas a linha não fecha com os jogos lidos: sem ajuste
 
@@ -1542,22 +1540,15 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2012
 
-- tabela publicada x jogos — 3º Turno / -: Remo tabela [7, 4, 3, 0, 14, 6] jogos [8, 4, 4, 0, 15, 7] — a tabela conta 7 jogos e as fontes trazem 8
-- tabela publicada x jogos — 3º Turno / -: Águia tabela [7, 3, 2, 2, 12, 11] jogos [8, 3, 3, 2, 14, 13] — a tabela conta 7 jogos e as fontes trazem 8
 - tabela publicada x jogos — 3º Turno / -: São Francisco-PA tabela [7, 3, 1, 3, 15, 14] jogos [9, 3, 3, 3, 18, 17] — a tabela conta 7 jogos e as fontes trazem 9
-- tabela publicada x jogos — 3º Turno / -: Remo tabela [7, 4, 3, 0, 14, 6] jogos [8, 4, 4, 0, 15, 7] — a tabela conta 7 jogos e as fontes trazem 8
-- tabela publicada x jogos — 3º Turno / -: Águia tabela [7, 3, 2, 2, 12, 11] jogos [8, 3, 3, 2, 14, 13] — a tabela conta 7 jogos e as fontes trazem 8
+- tabela publicada x jogos — 3º Turno / -: São Raimundo-PA tabela [7, 1, 3, 3, 8, 10] jogos [5, 1, 1, 3, 5, 7] — a tabela conta 7 jogos e as fontes trazem 5
 - tabela publicada x jogos — 3º Turno / -: São Francisco-PA tabela [7, 3, 1, 3, 15, 14] jogos [9, 3, 3, 3, 18, 17] — a tabela conta 7 jogos e as fontes trazem 9
-- tabela publicada x jogos — Fase final / -: Águia tabela [22, 10, 4, 8, 32, 31] jogos [23, 10, 5, 8, 34, 33] — a tabela conta 22 jogos e as fontes trazem 23
-- tabela publicada x jogos — Fase final / -: São Francisco-PA tabela [23, 9, 7, 7, 37, 33] jogos [24, 9, 8, 7, 39, 35] — a tabela conta 23 jogos e as fontes trazem 24
-- placar diferente no ogol — São Francisco-PA x Águia (2012-03-28): RSSSF 2-2, ogol 1-2; fica o da RSSSF
+- tabela publicada x jogos — 3º Turno / -: São Raimundo-PA tabela [7, 1, 3, 3, 8, 10] jogos [5, 1, 1, 3, 5, 7] — a tabela conta 7 jogos e as fontes trazem 5
+- tabela publicada x jogos — Fase final / -: São Francisco-PA tabela [23, 9, 7, 7, 37, 33] jogos [25, 9, 9, 7, 40, 36] — a tabela conta 23 jogos e as fontes trazem 25
+- tabela publicada x jogos — Fase final / -: São Raimundo-PA tabela [14, 3, 6, 5, 16, 19] jogos [12, 3, 4, 5, 13, 16] — a tabela conta 14 jogos e as fontes trazem 12
 - placar corrigido pelo ogol — Paysandu x Águia (2012-04-14): RSSSF 1-0, ogol 1-1; fica o do ogol, que fecha com a tabela publicada
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 2 jogos (ex.: São Francisco-PA x Remo, ogol 2012-04-08); fica a do ogol
-- jogo só no ogol, incluído em 3. Turno - First Phase:: São Raimundo-PA 1-1 Remo (2012-03-04)
-- jogo só no ogol, incluído em 3. Turno - First Phase:: São Raimundo-PA 2-2 Águia (2012-03-11)
-- só na RSSSF (não achado no ogol): São Francisco-PA 1-2 Águia (2012-03-28)
-- só na RSSSF (não achado no ogol): São Francisco-PA 1-1 Remo (2012-04-08)
-- 1 jogo(s) repetido(s) tirado(s) (o mesmo jogo duas vezes)
+- adversário diferente no ogol — RSSSF São Francisco-PA 1-1 Remo, ogol São Raimundo-PA 1-1 Remo (2012-03-04); fica a RSSSF
+- adversário diferente no ogol — RSSSF São Francisco-PA 2-2 Águia, ogol São Raimundo-PA 2-2 Águia (2012-03-11); fica a RSSSF
 
 ### 2013
 
@@ -1575,7 +1566,13 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2015
 
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 4 jogos (ex.: Castanhal x Parauapebas, ogol 2015-03-17); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Castanhal 0-3 Parauapebas: RSSSF 2015-02-11, ogol 2015-03-17; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Cametá 1-2 Tapajós: RSSSF 2015-02-19, ogol 2015-03-17; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Castanhal 1-2 Independente Tucuruí: RSSSF 2015-02-19, ogol 2015-03-17; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Paysandu 1-3 Parauapebas: RSSSF 2015-04-08, ogol 2015-04-12; fica a da RSSSF
+- datas_corrigidas.csv: Castanhal x Independente Tucuruí achado pelo confronto e o placar (data no pacote 2015-02-19, na linha 2015-03-17) -> 2015-02-19
+- datas_corrigidas.csv: Castanhal x Parauapebas achado pelo confronto e o placar (data no pacote 2015-02-11, na linha 2015-03-17) -> 2015-02-11
+- datas_corrigidas.csv: Paysandu x Parauapebas achado pelo confronto e o placar (data no pacote 2015-04-08, na linha 2015-04-12) -> 2015-04-08
 - 3 datas corrigidas (datas_corrigidas.csv; ex.: Castanhal x Independente Tucuruí 2015-03-17 -> 2015-02-19, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 
 ### 2016

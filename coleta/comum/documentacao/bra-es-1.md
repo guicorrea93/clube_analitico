@@ -197,9 +197,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2006 a 2007: 2 grupos + mata-mata + pontos corridos + mata-mata
 - 2008 a 2014: pontos corridos + mata-mata
 - 2015 a 2016: 2 grupos + pontos corridos + mata-mata
-- 2017 a 2026: pontos corridos + mata-mata
+- 2017 a 2023: pontos corridos + mata-mata
+- 2024: pontos corridos + mata-mata + pontos corridos
+- 2025 a 2026: pontos corridos + mata-mata
 
-**Fases que aparecem** (número de temporadas): Final (42); 1º Turno (34); 2º Turno (34); Primeira fase (31); Semifinal (26); Fase única (18); Fase final (18); Quartas de final (10); Segunda fase (9); 1º Turno - Final (7); 2º Turno - Final (7); 2º Turno - Desempate (4); 3º Turno (3); Torneio de rebaixamento (3); 3º Turno - Final (2); 3º Turno - Desempate (1); Repescagem (1); 1º Turno - Segunda fase (1); 2º Turno - Segunda fase (1); 1º Turno - Fase final (1); 2º Turno - Fase final (1); 1º Turno - Semifinal (1); 2º Turno - Semifinal (1).
+**Fases que aparecem** (número de temporadas): Final (41); 1º Turno (34); 2º Turno (34); Primeira fase (31); Semifinal (26); Fase única (18); Fase final (18); Quartas de final (10); Segunda fase (9); 1º Turno - Final (7); 2º Turno - Final (7); 2º Turno - Desempate (4); 3º Turno (3); Torneio de rebaixamento (3); 3º Turno - Final (2); 3º Turno - Desempate (1); Repescagem (1); 1º Turno - Segunda fase (1); 2º Turno - Segunda fase (1); 1º Turno - Fase final (1); 2º Turno - Fase final (1); 1º Turno - Semifinal (1); 2º Turno - Semifinal (1).
 
 **Observações das edições:**
 

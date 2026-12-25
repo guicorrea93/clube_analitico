@@ -835,8 +835,11 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2003
 
 - tabela publicada x jogos — Fase final / -: Sinop tabela [10, 4, 3, 3, 15, 14] jogos [10, 4, 3, 3, 16, 15] — há jogo do clube sem conferência no ogol
-- placar diferente no ogol — Cuiabá x Grêmio Jaciara (2003-04-27): RSSSF 3-1, ogol 3-2; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 4 jogos (ex.: Barra do Garças x Santa Cruz-MT, ogol 2003-04-20); fica a do ogol
+- placar diferente no ogol, num jogo a mais de 7 dias — Cuiabá x Grêmio Jaciara (RSSSF 3-1, ogol 3-2, 2003-04-27); fica o da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Barra do Garças 1-1 Santa Cruz-MT: RSSSF 2003-05-11, ogol 2003-04-20; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Cuiabá 3-1 Grêmio Jaciara: RSSSF 2003-05-11, ogol 2003-04-27; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Barra do Garças 1-1 Cuiabá: RSSSF 2003-05-18, ogol 2003-04-20; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Cuiabá 3-2 Barra do Garças: RSSSF 2003-05-25, ogol 2003-04-27; fica a da RSSSF
 - adversário diferente no ogol — RSSSF Santa Cruz-MT 1-2 EC Operário-MT, ogol Santa Cruz-MT 1-2 Operário-MT (2003-02-09); fica a RSSSF
 - adversário diferente no ogol — RSSSF EC Operário-MT 0-3 Sinop, ogol Operário-MT 0-3 Sinop (2003-02-15); fica a RSSSF
 - adversário diferente no ogol — RSSSF EC Operário-MT 1-1 Dom Bosco-MT, ogol Operário-MT 1-1 Dom Bosco-MT (2003-02-23); fica a RSSSF
@@ -932,7 +935,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - mando invertido no ogol — RSSSF Vila Aurora 4-3 Mato Grosso EC, ogol Mato Grosso EC 3-4 Vila Aurora (2008-02-16); fica a RSSSF
 - mando invertido no ogol — RSSSF Tangará 0-4 Vila Aurora, ogol Vila Aurora 4-0 Tangará (2008-04-03); fica a RSSSF
 - placar diferente no ogol — Luverdense x Cacerense (2008-04-24): RSSSF 3-1, ogol 3-2; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Rondonópolis x EC Primavera-MT, ogol 2008-01-20); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Rondonópolis 1-0 EC Primavera-MT: RSSSF 2008-03-20, ogol 2008-01-20; fica a da RSSSF
 - só na RSSSF (não achado no ogol): Grêmio Jaciara None-None Sinop (2008-04-06)
 - Fase final: União-MT com 45 pontos na tabela (+3), fora da ordem da tabela (erro da página?): sem ajuste
 
@@ -975,7 +978,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2010
 
 - placar diferente no ogol — Araguaia x Rondonópolis (2010-03-31): RSSSF 0-3, ogol 0-2; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Sinop x Cáceres, ogol 2010-03-01); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Sinop 5-0 Cáceres: RSSSF 2010-02-25, ogol 2010-03-01; fica a da RSSSF
 - só na RSSSF (não achado no ogol): Cacerense None-None Cáceres (2010-03-28)
 
 ### 2011
@@ -1001,7 +1004,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - placar diferente no ogol — União-MT x Sorriso EC (2012-02-05): RSSSF 0-0, ogol 0-1; fica o da RSSSF
 - placar diferente no ogol — Mato Grosso EC x Barra do Garças (2012-02-25): RSSSF 1-1, ogol 1-0; fica o da RSSSF
 - placar diferente no ogol — Cuiabá x Luverdense (2012-05-02): RSSSF 0-1, ogol 1-0; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 4 jogos (ex.: Vila Aurora x União-MT, ogol 2012-04-15); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Vila Aurora 0-3 União-MT: RSSSF 2012-04-11, ogol 2012-04-15; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Mixto 0-0 Cuiabá: RSSSF 2012-04-11, ogol 2012-04-15; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Sorriso EC 4-4 Luverdense: RSSSF 2012-04-11, ogol 2012-04-15; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Barra do Garças 1-1 Rondonópolis: RSSSF 2012-04-11, ogol 2012-04-15; fica a da RSSSF
 - Fase final: Luverdense com 39 pontos na tabela (-2), fora da ordem da tabela (erro da página?): sem ajuste
 - Fase final: Cuiabá com 44 pontos na tabela (+1), fora da ordem da tabela (erro da página?): sem ajuste
 
@@ -1021,7 +1027,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - placar diferente no ogol — Rondonópolis x Dom Bosco-MT (2015-02-08): RSSSF 2-0, ogol 0-0; fica o da RSSSF
 - placar diferente no ogol — Rondonópolis x Cacerense (2015-03-01): RSSSF 4-0, ogol 3-0; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 3 jogos (ex.: Dom Bosco-MT x Rondonópolis, ogol 2015-04-19); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Dom Bosco-MT 2-0 Rondonópolis: RSSSF 2015-03-08, ogol 2015-04-19; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Luverdense 2-0 CEOV Operário: RSSSF 2015-03-11, ogol 2015-04-19; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Dom Bosco-MT 0-1 Cuiabá: RSSSF 2015-03-15, ogol 2015-04-19; fica a da RSSSF
 - Primeira fase / Grupo A: Sinop -4 ponto(s) (tabela da página: 8 pontos com 3 V e 3 E; punição ou bônus)
 - Primeira fase / Grupo B: Cacerense -8 ponto(s) (tabela da página: 0 pontos com 2 V e 2 E; punição ou bônus)
 - Primeira fase / Grupo B: União-MT -16 ponto(s) (tabela da página: -7 pontos com 2 V e 3 E; punição ou bônus)
@@ -1037,7 +1045,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2017
 
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Dom Bosco-MT x Operário-MT, ogol 2017-03-23); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Dom Bosco-MT 2-1 Operário-MT: RSSSF 2017-03-05, ogol 2017-03-23; fica a da RSSSF
 - Primeira fase / Grupo B: União-MT -6 ponto(s) (tabela da página: 11 pontos com 5 V e 2 E; punição ou bônus)
 
 ### 2018
@@ -1046,11 +1054,16 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Primeira fase / -: Ação tabela [9, 4, 1, 4, 12, 15] jogos [9, 4, 1, 4, 9, 15] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - placar diferente no ogol — Chapada x AA Araguaia (2018-01-21): RSSSF 2-0, ogol 1-0; fica o da RSSSF
 - placar diferente no ogol — AA Araguaia x Luverdense (2018-03-04): RSSSF 2-2, ogol 0-3; fica o da RSSSF
-- placar diferente no ogol — União-MT x Cuiabá (2018-03-24): RSSSF 0-4, ogol 0-1; fica o da RSSSF
+- placar diferente no ogol — União-MT x Cuiabá (2018-03-28): RSSSF 0-4, ogol 0-1; fica o da RSSSF
 - placar diferente no ogol — Sinop x Luverdense (2018-04-01): RSSSF 1-1, ogol 1-0; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 3 jogos (ex.: CEOV Operário x União-MT, ogol 2018-03-24); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — CEOV Operário 2-0 União-MT: RSSSF 2018-02-28, ogol 2018-03-24; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Sinop 1-0 Luverdense: RSSSF 2018-03-11, ogol 2018-04-01; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — União-MT 0-4 Cuiabá: RSSSF 2018-03-28, ogol 2018-03-24; fica a da RSSSF
 - adversário diferente no ogol — RSSSF Dom Bosco-MT 0-0 Cuiabá, ogol Ação 0-0 Cuiabá (2018-03-22); fica a RSSSF
 - adversário diferente no ogol — RSSSF Cuiabá 1-0 Dom Bosco-MT, ogol Cuiabá 1-0 Ação (2018-03-25); fica a RSSSF
+- datas_corrigidas.csv: CEOV Operário x União-MT achado pelo confronto e o placar (data no pacote 2018-02-28, na linha 2018-03-24) -> 2018-02-28
+- datas_corrigidas.csv: Sinop x Luverdense achado pelo confronto e o placar (data no pacote 2018-03-11, na linha 2018-04-01) -> 2018-03-11
+- datas_corrigidas.csv: União-MT x Cuiabá achado pelo confronto e o placar (data no pacote 2018-03-28, na linha 2018-03-24) -> 2018-03-28
 - 3 datas corrigidas (datas_corrigidas.csv; ex.: CEOV Operário x União-MT 2018-03-24 -> 2018-02-28, Futebol Nacional (1ª fase, 28/02; em 24/03 é o 1-1 das quartas; RC5-018))
 - Primeira fase: Dom Bosco-MT -16 ponto(s) (tabela da página: -2 pontos com 4 V e 2 E; punição ou bônus)
 - Primeira fase: Ação com -2 pontos na tabela (-15), mas a linha não fecha com os jogos lidos: sem ajuste
@@ -1061,7 +1074,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Primeira fase / -: Sinop tabela [9, 3, 4, 2, 10, 8] jogos [9, 3, 4, 2, 7, 8] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / -: Juara tabela [9, 1, 1, 7, 8, 21] jogos [9, 1, 1, 7, 8, 18] — placar diverge entre RSSSF e ogol em AA Araguaia x Juara (4-2 x 4-0) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - placar diferente no ogol — AA Araguaia x Juara (2019-03-20): RSSSF 4-2, ogol 4-0; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: CEOV Operário x Mixto, ogol 2019-03-28); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — CEOV Operário 3-0 Mixto: RSSSF 2019-03-20, ogol 2019-03-28; fica a da RSSSF
 - rebaixados pela regra escrita na página (os últimos da classificação final): Juara, Operário-MT
 
 ### 2020

@@ -1246,60 +1246,60 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0040,Real Ariquemes,Wanderson,45,1,normal,RSSSF
 2018-0040,Real Ariquemes,Matheus,75,,normal,RSSSF
 2018-0040,Rondoniense,Sidney,66,,normal,RSSSF
-2018-0041,Rondoniense,Índio,10,,normal,RSSSF
-2018-0041,Rondoniense,Maranhão,87,,normal,RSSSF
-2018-0043,Vilhenense,Alemão,60,,normal,RSSSF
-2018-0043,Vilhenense,Lagoa,72,,normal,RSSSF
-2018-0043,Vilhenense,Geovani,90,,normal,RSSSF
-2018-0043,Barcelona-RO,André,15,,normal,RSSSF
-2018-0044,Ji-Paraná,Assis,68,,normal,RSSSF
-2018-0044,Ji-Paraná,Assis,79,,normal,RSSSF
-2018-0044,Guajará,Dadai,25,,normal,RSSSF
-2018-0044,Guajará,Jaiminho,56,,normal,RSSSF
-2018-0044,Guajará,Bibio,64,,normal,RSSSF
-2018-0047,Rondoniense,Bú,78,,normal,RSSSF
-2018-0048,Vilhena,Marco Aurélio,8,,normal,RSSSF
-2018-0048,Genus,Jobert,58,,normal,RSSSF
-2018-0048,Genus,Deivid,81,,penalti,RSSSF
-2018-0049,Real Ariquemes,Pretinho,29,,normal,RSSSF
-2018-0049,Real Ariquemes,Pretinho,34,,normal,RSSSF
-2018-0049,Real Ariquemes,Pretinho,55,,normal,RSSSF
-2018-0050,Genus,Pemazza,28,,normal,RSSSF
-2018-0050,Barcelona-RO,André,15,,normal,RSSSF
-2018-0050,Barcelona-RO,Emerson Bacas,79,,normal,RSSSF
-2018-0052,Real Ariquemes,Valtinho,16,,normal,RSSSF
-2018-0052,Real Ariquemes,Maycon,45,1,normal,RSSSF
-2018-0053,Rondoniense,Marcolino,10,,normal,RSSSF
-2018-0053,Rondoniense,Marcolino,52,,normal,RSSSF
-2018-0053,Rondoniense,Marcolino,54,,normal,RSSSF
-2018-0053,Rondoniense,Vinícius,87,,normal,RSSSF
-2018-0053,Guajará,Jaiminho,7,,normal,RSSSF
-2018-0055,Real Ariquemes,Valtinho,18,,normal,RSSSF
-2018-0055,Real Ariquemes,Valtinho,61,,normal,RSSSF
-2018-0055,Real Ariquemes,Victor Hugo,75,,normal,RSSSF
-2018-0055,Barcelona-RO,André,47,,normal,RSSSF
-2018-0056,Ji-Paraná,Assis,9,,normal,RSSSF
-2018-0056,Ji-Paraná,Assis,85,,normal,RSSSF
-2018-0056,Ji-Paraná,Araújo,11,,normal,RSSSF
-2018-0056,Ji-Paraná,Valker,37,,normal,RSSSF
-2018-0056,Ji-Paraná,Valker,56,,normal,RSSSF
-2018-0056,Genus,Charlinho,10,,normal,RSSSF
-2018-0056,Genus,Kevin,57,,normal,RSSSF
-2018-0056,Genus,Deivid,66,,normal,RSSSF
-2018-0057,Barcelona-RO,André,46,,normal,RSSSF
-2018-0057,Barcelona-RO,Bertozzi,89,,normal,RSSSF
-2018-0057,Vilhenense,Ariel,72,,normal,RSSSF
-2018-0058,Real Ariquemes,Mário Paiva,29,,normal,RSSSF
-2018-0059,Real Ariquemes,Hércules,58,,contra,RSSSF
-2018-0059,Real Ariquemes,Alex,54,,normal,RSSSF
-2018-0059,Real Ariquemes,Mário Paiva,61,,normal,RSSSF
-2018-0059,Rondoniense,Joilso,67,,normal,RSSSF
-2018-0059,Rondoniense,Sidney,68,,normal,RSSSF
-2018-0060,Vilhenense,Geovani,74,,normal,RSSSF
-2018-0060,Barcelona-RO,Emerson Bacas,56,,normal,RSSSF
-2018-0061,Barcelona-RO,Guarate,41,,normal,RSSSF
-2018-0061,Real Ariquemes,Mário Paiva,8,,normal,RSSSF
-2018-0062,Real Ariquemes,Maycon,79,,normal,RSSSF
+2018-0041,Vilhena,Marco Aurélio,8,,normal,RSSSF
+2018-0041,Genus,Jobert,58,,normal,RSSSF
+2018-0041,Genus,Deivid,81,,penalti,RSSSF
+2018-0042,Rondoniense,Índio,10,,normal,RSSSF
+2018-0042,Rondoniense,Maranhão,87,,normal,RSSSF
+2018-0044,Vilhenense,Alemão,60,,normal,RSSSF
+2018-0044,Vilhenense,Lagoa,72,,normal,RSSSF
+2018-0044,Vilhenense,Geovani,90,,normal,RSSSF
+2018-0044,Barcelona-RO,André,15,,normal,RSSSF
+2018-0045,Ji-Paraná,Assis,68,,normal,RSSSF
+2018-0045,Ji-Paraná,Assis,79,,normal,RSSSF
+2018-0045,Guajará,Dadai,25,,normal,RSSSF
+2018-0045,Guajará,Jaiminho,56,,normal,RSSSF
+2018-0045,Guajará,Bibio,64,,normal,RSSSF
+2018-0047,Real Ariquemes,Valtinho,16,,normal,RSSSF
+2018-0047,Real Ariquemes,Maycon,45,1,normal,RSSSF
+2018-0049,Rondoniense,Bú,78,,normal,RSSSF
+2018-0050,Real Ariquemes,Pretinho,29,,normal,RSSSF
+2018-0050,Real Ariquemes,Pretinho,34,,normal,RSSSF
+2018-0050,Real Ariquemes,Pretinho,55,,normal,RSSSF
+2018-0051,Genus,Pemazza,28,,normal,RSSSF
+2018-0051,Barcelona-RO,André,15,,normal,RSSSF
+2018-0051,Barcelona-RO,Emerson Bacas,79,,normal,RSSSF
+2018-0054,Rondoniense,Marcolino,10,,normal,RSSSF
+2018-0054,Rondoniense,Marcolino,52,,normal,RSSSF
+2018-0054,Rondoniense,Marcolino,54,,normal,RSSSF
+2018-0054,Rondoniense,Vinícius,87,,normal,RSSSF
+2018-0054,Guajará,Jaiminho,7,,normal,RSSSF
+2018-0056,Real Ariquemes,Valtinho,18,,normal,RSSSF
+2018-0056,Real Ariquemes,Valtinho,61,,normal,RSSSF
+2018-0056,Real Ariquemes,Victor Hugo,75,,normal,RSSSF
+2018-0056,Barcelona-RO,André,47,,normal,RSSSF
+2018-0057,Ji-Paraná,Assis,9,,normal,RSSSF
+2018-0057,Ji-Paraná,Assis,85,,normal,RSSSF
+2018-0057,Ji-Paraná,Araújo,11,,normal,RSSSF
+2018-0057,Ji-Paraná,Valker,37,,normal,RSSSF
+2018-0057,Ji-Paraná,Valker,56,,normal,RSSSF
+2018-0057,Genus,Charlinho,10,,normal,RSSSF
+2018-0057,Genus,Kevin,57,,normal,RSSSF
+2018-0057,Genus,Deivid,66,,normal,RSSSF
+2018-0058,Barcelona-RO,André,46,,normal,RSSSF
+2018-0058,Barcelona-RO,Bertozzi,89,,normal,RSSSF
+2018-0058,Vilhenense,Ariel,72,,normal,RSSSF
+2018-0059,Real Ariquemes,Mário Paiva,29,,normal,RSSSF
+2018-0060,Real Ariquemes,Hércules,58,,contra,RSSSF
+2018-0060,Real Ariquemes,Alex,54,,normal,RSSSF
+2018-0060,Real Ariquemes,Mário Paiva,61,,normal,RSSSF
+2018-0060,Rondoniense,Joilso,67,,normal,RSSSF
+2018-0060,Rondoniense,Sidney,68,,normal,RSSSF
+2018-0061,Vilhenense,Geovani,74,,normal,RSSSF
+2018-0061,Barcelona-RO,Emerson Bacas,56,,normal,RSSSF
+2018-0062,Barcelona-RO,Guarate,41,,normal,RSSSF
+2018-0062,Real Ariquemes,Mário Paiva,8,,normal,RSSSF
+2018-0063,Real Ariquemes,Maycon,79,,normal,RSSSF
 2019-0001,Gazin Porto Velho EC,Fernandinho,9,,normal,RSSSF
 2019-0001,Gazin Porto Velho EC,Robby,53,,normal,RSSSF
 2019-0001,Gazin Porto Velho EC,Robby,60,,normal,RSSSF

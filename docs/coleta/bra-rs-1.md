@@ -1169,8 +1169,317 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Segunda fase / -: Pelotas tabela [9, 0, 5, 4, 2, 10] jogos [33, 8, 14, 11, 28, 39] — a tabela conta 9 jogos e as fontes trazem 33
 - tabela publicada x jogos — Segunda fase / -: Cruzeiro-RS tabela [9, 0, 5, 4, 3, 12] jogos [41, 9, 18, 14, 30, 49] — a tabela conta 9 jogos e as fontes trazem 41
 - tabela publicada x jogos — Segunda fase / -: Brasil de Pelotas tabela [9, 0, 3, 6, 1, 12] jogos [33, 7, 14, 12, 19, 33] — a tabela conta 9 jogos e as fontes trazem 33
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 157 jogos (ex.: Estrela-RS x Bagé, ogol 1977-04-27); fica a do ogol
-- 157 datas corrigidas (datas_corrigidas.csv; ex.: Estrela-RS x Bagé 1977-04-27 -> 1977-04-20, Futebol Nacional e RSSSF (o ogol dá a semana seguinte; BRARS1-007))
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Estrela-RS 1-1 Bagé: RSSSF 1977-04-20, ogol 1977-04-27; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Inter de Santa Maria 1-1 São Luiz: RSSSF 1977-04-20, ogol 1977-04-27; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Brasil de Pelotas 0-0 Cachoeira: RSSSF 1977-04-20, ogol 1977-04-27; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Esportivo-RS 4-2 São Paulo-RS: RSSSF 1977-04-20, ogol 1977-04-27; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — 14 de Julho-PF 0-3 Internacional: RSSSF 1977-04-20, ogol 1977-04-27; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Novo Hamburgo 1-0 Juventude: RSSSF 1977-04-20, ogol 1977-04-27; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Guarany de Bagé 3-1 Riograndense: RSSSF 1977-04-20, ogol 1977-04-27; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Grêmio 1-0 Gaúcho: RSSSF 1977-04-20, ogol 1977-04-27; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — AE Santo Ângelo 0-0 SE São Borja: RSSSF 1977-04-20, ogol 1977-04-27; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Atlético-RS 0-1 Caxias: RSSSF 1977-04-21, ogol 1977-04-28; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Ypiranga-RS 2-1 Cruzeiro-RS: RSSSF 1977-04-21, ogol 1977-04-28; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Pelotas 1-0 Santa Cruz-RS: RSSSF 1977-04-21, ogol 1977-04-28; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Cachoeira 1-1 Bagé: RSSSF 1977-04-24, ogol 1977-05-01; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — São Paulo-RS 0-2 Inter de Santa Maria: RSSSF 1977-04-24, ogol 1977-05-01; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Esportivo-RS 1-0 Caxias: RSSSF 1977-04-24, ogol 1977-05-01; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Atlético-RS 1-0 14 de Julho-PF: RSSSF 1977-04-24, ogol 1977-05-01; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — São Luiz 4-2 Estrela-RS: RSSSF 1977-04-24, ogol 1977-05-01; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — AE Santo Ângelo 0-0 Novo Hamburgo: RSSSF 1977-04-24, ogol 1977-05-01; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Riograndense 0-0 Pelotas: RSSSF 1977-04-24, ogol 1977-05-01; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Juventude 0-1 Grêmio: RSSSF 1977-04-24, ogol 1977-05-01; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Gaúcho 0-1 Santa Cruz-RS: RSSSF 1977-04-24, ogol 1977-05-01; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Cruzeiro-RS 2-0 Guarany de Bagé: RSSSF 1977-04-24, ogol 1977-05-01; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — SE São Borja 1-0 Ypiranga-RS: RSSSF 1977-04-24, ogol 1977-05-01; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Internacional 0-0 Brasil de Pelotas: RSSSF 1977-04-26, ogol 1977-05-03; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — São Luiz 1-0 Atlético-RS: RSSSF 1977-04-27, ogol 1977-05-04; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Bagé 0-0 Esportivo-RS: RSSSF 1977-04-27, ogol 1977-05-04; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Caxias 0-0 14 de Julho-PF: RSSSF 1977-04-27, ogol 1977-05-04; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Cachoeira 0-1 Inter de Santa Maria: RSSSF 1977-04-27, ogol 1977-05-04; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Santa Cruz-RS 1-0 Ypiranga-RS: RSSSF 1977-04-27, ogol 1977-05-04; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Gaúcho 2-1 Guarany de Bagé: RSSSF 1977-04-27, ogol 1977-05-04; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — SE São Borja 1-1 Novo Hamburgo: RSSSF 1977-04-27, ogol 1977-05-04; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Riograndense 2-3 AE Santo Ângelo: RSSSF 1977-04-27, ogol 1977-05-04; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Cruzeiro-RS 1-2 Juventude: RSSSF 1977-04-27, ogol 1977-05-04; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Pelotas 0-3 Grêmio: RSSSF 1977-04-27, ogol 1977-05-04; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — São Paulo-RS 0-1 Internacional: RSSSF 1977-04-28, ogol 1977-05-05; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Inter de Santa Maria 1-2 Bagé: RSSSF 1977-04-30, ogol 1977-05-07; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Brasil de Pelotas 2-0 Atlético-RS: RSSSF 1977-04-30, ogol 1977-05-07; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Grêmio 1-0 AE Santo Ângelo: RSSSF 1977-04-30, ogol 1977-05-07; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — São Luiz 1-1 São Paulo-RS: RSSSF 1977-05-01, ogol 1977-05-08; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Caxias 1-0 Estrela-RS: RSSSF 1977-05-01, ogol 1977-05-08; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — 14 de Julho-PF 1-0 Cachoeira: RSSSF 1977-05-01, ogol 1977-05-08; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Novo Hamburgo 1-0 Gaúcho: RSSSF 1977-05-01, ogol 1977-05-08; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Riograndense 1-1 Cruzeiro-RS: RSSSF 1977-05-01, ogol 1977-05-08; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Guarany de Bagé 1-0 Santa Cruz-RS: RSSSF 1977-05-01, ogol 1977-05-08; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Ypiranga-RS 0-1 Juventude: RSSSF 1977-05-01, ogol 1977-05-08; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — SE São Borja 2-1 Pelotas: RSSSF 1977-05-01, ogol 1977-05-08; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — São Paulo-RS 1-0 Cachoeira: RSSSF 1977-05-04, ogol 1977-05-11; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Caxias 1-1 Brasil de Pelotas: RSSSF 1977-05-04, ogol 1977-05-11; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Atlético-RS 0-0 Estrela-RS: RSSSF 1977-05-04, ogol 1977-05-11; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Esportivo-RS 1-0 14 de Julho-PF: RSSSF 1977-05-04, ogol 1977-05-11; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Bagé 1-0 São Luiz: RSSSF 1977-05-04, ogol 1977-05-11; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — AE Santo Ângelo 1-5 Pelotas: RSSSF 1977-05-04, ogol 1977-05-11; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Ypiranga-RS 1-0 Novo Hamburgo: RSSSF 1977-05-04, ogol 1977-05-11; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Grêmio 5-0 SE São Borja: RSSSF 1977-05-04, ogol 1977-05-11; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Santa Cruz-RS 2-0 Riograndense: RSSSF 1977-05-04, ogol 1977-05-11; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Juventude 1-0 Guarany de Bagé: RSSSF 1977-05-04, ogol 1977-05-11; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Internacional 6-1 Atlético-RS: RSSSF 1977-05-10, ogol 1977-05-17; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Cachoeira 2-3 Internacional: RSSSF 1977-05-13, ogol 1977-05-20; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Estrela-RS 0-1 Brasil de Pelotas: RSSSF 1977-05-15, ogol 1977-05-22; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Cruzeiro-RS 0-0 Gaúcho: RSSSF 1977-05-15, ogol 1977-05-22; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Internacional 1-2 Esportivo-RS: RSSSF 1977-05-16, ogol 1977-05-23; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — São Luiz 0-3 Internacional: RSSSF 1977-05-19, ogol 1977-05-26; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Internacional 3-2 Caxias: RSSSF 1977-05-22, ogol 1977-05-29; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Internacional 3-0 Inter de Santa Maria: RSSSF 1977-05-25, ogol 1977-06-01; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Internacional 1-0 Grêmio: RSSSF 1977-05-29, ogol 1977-06-05; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Grêmio 0-0 Internacional: RSSSF 1977-06-03, ogol 1977-06-10; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Internacional 1-0 Pelotas: RSSSF 1977-06-19, ogol 1977-06-26; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Grêmio 2-0 Esportivo-RS: RSSSF 1977-06-25, ogol 1977-07-02; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Internacional 1-0 Juventude: RSSSF 1977-06-26, ogol 1977-07-03; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Juventude 3-0 Pelotas: RSSSF 1977-06-29, ogol 1977-07-06; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Juventude 3-0 Brasil de Pelotas: RSSSF 1977-07-02, ogol 1977-07-09; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Caxias 0-0 Grêmio: RSSSF 1977-07-03, ogol 1977-07-10; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Pelotas 0-0 Santa Cruz-RS: RSSSF 1977-07-03, ogol 1977-07-10; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Pelotas 0-1 Caxias: RSSSF 1977-07-09, ogol 1977-07-16; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Brasil de Pelotas 1-0 Esportivo-RS: RSSSF 1977-07-09, ogol 1977-07-16; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Novo Hamburgo 0-3 Grêmio: RSSSF 1977-07-10, ogol 1977-07-17; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Santa Cruz-RS 1-1 Juventude: RSSSF 1977-07-10, ogol 1977-07-17; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Esportivo-RS 1-2 Santa Cruz-RS: RSSSF 1977-07-14, ogol 1977-07-21; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Internacional 3-0 Novo Hamburgo: RSSSF 1977-07-15, ogol 1977-07-22; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Caxias 3-1 Brasil de Pelotas: RSSSF 1977-07-15, ogol 1977-07-22; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Brasil de Pelotas 1-1 Internacional: RSSSF 1977-07-17, ogol 1977-07-24; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Esportivo-RS 0-1 Juventude: RSSSF 1977-07-17, ogol 1977-07-24; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Santa Cruz-RS 0-2 Grêmio: RSSSF 1977-07-17, ogol 1977-07-24; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Novo Hamburgo 0-0 Pelotas: RSSSF 1977-07-17, ogol 1977-07-24; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Cruzeiro-RS 2-1 Caxias: RSSSF 1977-07-17, ogol 1977-07-24; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Caxias 1-1 Esportivo-RS: RSSSF 1977-07-20, ogol 1977-07-27; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Novo Hamburgo 2-1 Santa Cruz-RS: RSSSF 1977-07-20, ogol 1977-07-27; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Esportivo-RS 2-0 Cruzeiro-RS: RSSSF 1977-07-24, ogol 1977-07-31; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Brasil de Pelotas 0-0 Pelotas: RSSSF 1977-07-24, ogol 1977-07-31; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Grêmio 0-0 Juventude: RSSSF 1977-07-24, ogol 1977-07-31; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Santa Cruz-RS 1-0 Caxias: RSSSF 1977-07-24, ogol 1977-07-31; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Juventude 1-0 Novo Hamburgo: RSSSF 1977-07-28, ogol 1977-08-04; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Cruzeiro-RS 1-0 Brasil de Pelotas: RSSSF 1977-07-28, ogol 1977-08-04; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Juventude 1-2 Cruzeiro-RS: RSSSF 1977-07-30, ogol 1977-08-06; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Santa Cruz-RS 2-0 Brasil de Pelotas: RSSSF 1977-07-31, ogol 1977-08-07; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Novo Hamburgo 0-1 Esportivo-RS: RSSSF 1977-07-31, ogol 1977-08-07; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Grêmio 10-0 Pelotas: RSSSF 1977-07-31, ogol 1977-08-07; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Internacional 2-0 Cruzeiro-RS: RSSSF 1977-08-03, ogol 1977-08-10; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Pelotas 1-1 Esportivo-RS: RSSSF 1977-08-04, ogol 1977-08-11; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Santa Cruz-RS 0-3 Internacional: RSSSF 1977-08-07, ogol 1977-08-14; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Grêmio 2-0 Cruzeiro-RS: RSSSF 1977-08-07, ogol 1977-08-14; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Novo Hamburgo 0-0 Caxias: RSSSF 1977-08-07, ogol 1977-08-14; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Caxias 0-1 Internacional: RSSSF 1977-08-09, ogol 1977-08-16; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Cruzeiro-RS 1-1 Novo Hamburgo: RSSSF 1977-08-10, ogol 1977-08-17; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Pelotas 3-0 Cruzeiro-RS: RSSSF 1977-08-13, ogol 1977-08-20; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Brasil de Pelotas 1-0 Novo Hamburgo: RSSSF 1977-08-14, ogol 1977-08-21; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Juventude 3-1 Caxias: RSSSF 1977-08-14, ogol 1977-08-21; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Grêmio 2-1 Internacional: RSSSF 1977-08-14, ogol 1977-08-21; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Brasil de Pelotas 0-0 Grêmio: RSSSF 1977-08-17, ogol 1977-08-24; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Esportivo-RS 0-0 Internacional: RSSSF 1977-08-17, ogol 1977-08-24; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Cruzeiro-RS 1-1 Santa Cruz-RS: RSSSF 1977-08-18, ogol 1977-08-25; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Caxias 2-0 Pelotas: RSSSF 1977-08-20, ogol 1977-08-27; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Grêmio 6-0 Novo Hamburgo: RSSSF 1977-08-20, ogol 1977-08-27; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Juventude 2-0 Santa Cruz-RS: RSSSF 1977-08-21, ogol 1977-08-28; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Internacional 4-0 Cruzeiro-RS: RSSSF 1977-08-21, ogol 1977-08-28; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Esportivo-RS 1-0 Brasil de Pelotas: RSSSF 1977-08-21, ogol 1977-08-28; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Pelotas 0-1 Juventude: RSSSF 1977-08-24, ogol 1977-08-31; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Novo Hamburgo 0-0 Cruzeiro-RS: RSSSF 1977-08-24, ogol 1977-08-31; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Grêmio 3-0 Brasil de Pelotas: RSSSF 1977-08-24, ogol 1977-08-31; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Esportivo-RS 0-0 Caxias: RSSSF 1977-08-24, ogol 1977-08-31; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Internacional 1-1 Santa Cruz-RS: RSSSF 1977-08-25, ogol 1977-09-01; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Brasil de Pelotas 0-2 Caxias: RSSSF 1977-08-27, ogol 1977-09-03; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Esportivo-RS 1-0 Grêmio: RSSSF 1977-08-28, ogol 1977-09-04; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Cruzeiro-RS 1-1 Juventude: RSSSF 1977-08-28, ogol 1977-09-04; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Pelotas 0-0 Internacional: RSSSF 1977-08-28, ogol 1977-09-04; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Santa Cruz-RS 0-0 Novo Hamburgo: RSSSF 1977-08-28, ogol 1977-09-04; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Juventude 2-1 Esportivo-RS: RSSSF 1977-08-31, ogol 1977-09-07; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Internacional 3-0 Brasil de Pelotas: RSSSF 1977-08-31, ogol 1977-09-07; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Pelotas 0-0 Novo Hamburgo: RSSSF 1977-08-31, ogol 1977-09-07; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Caxias 0-0 Santa Cruz-RS: RSSSF 1977-09-01, ogol 1977-09-08; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Grêmio 3-1 Cruzeiro-RS: RSSSF 1977-09-01, ogol 1977-09-08; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Cruzeiro-RS 0-1 Esportivo-RS: RSSSF 1977-09-03, ogol 1977-09-10; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Grêmio 2-1 Caxias: RSSSF 1977-09-04, ogol 1977-09-11; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Novo Hamburgo 1-0 Brasil de Pelotas: RSSSF 1977-09-04, ogol 1977-09-11; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Juventude 0-1 Internacional: RSSSF 1977-09-04, ogol 1977-09-11; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Santa Cruz-RS 1-1 Pelotas: RSSSF 1977-09-04, ogol 1977-09-11; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Internacional 4-0 Esportivo-RS: RSSSF 1977-09-07, ogol 1977-09-14; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Novo Hamburgo 0-2 Juventude: RSSSF 1977-09-07, ogol 1977-09-14; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Pelotas 0-2 Grêmio: RSSSF 1977-09-07, ogol 1977-09-14; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Caxias 3-1 Cruzeiro-RS: RSSSF 1977-09-07, ogol 1977-09-14; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Brasil de Pelotas 1-1 Santa Cruz-RS: RSSSF 1977-09-08, ogol 1977-09-15; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Internacional 0-1 Caxias: RSSSF 1977-09-11, ogol 1977-09-18; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Esportivo-RS 0-1 Novo Hamburgo: RSSSF 1977-09-11, ogol 1977-09-18; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Juventude 0-0 Grêmio: RSSSF 1977-09-11, ogol 1977-09-18; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Santa Cruz-RS 0-0 Cruzeiro-RS: RSSSF 1977-09-11, ogol 1977-09-18; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Pelotas 0-0 Brasil de Pelotas: RSSSF 1977-09-11, ogol 1977-09-18; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Grêmio 1-0 Santa Cruz-RS: RSSSF 1977-09-14, ogol 1977-09-21; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Esportivo-RS 4-1 Pelotas: RSSSF 1977-09-14, ogol 1977-09-21; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Novo Hamburgo 0-1 Internacional: RSSSF 1977-09-14, ogol 1977-09-21; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Caxias 1-0 Juventude: RSSSF 1977-09-14, ogol 1977-09-21; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Brasil de Pelotas 0-0 Cruzeiro-RS: RSSSF 1977-09-14, ogol 1977-09-21; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Cruzeiro-RS 0-0 Pelotas: RSSSF 1977-09-17, ogol 1977-09-24; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Brasil de Pelotas 0-1 Juventude: RSSSF 1977-09-18, ogol 1977-09-25; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Santa Cruz-RS 1-3 Esportivo-RS: RSSSF 1977-09-18, ogol 1977-09-25; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Grêmio 2-0 Internacional: RSSSF 1977-09-18, ogol 1977-09-25; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Caxias 1-0 Novo Hamburgo: RSSSF 1977-09-18, ogol 1977-09-25; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Grêmio 1-0 Internacional: RSSSF 1977-09-25, ogol 1977-10-02; fica a da RSSSF
+- datas_corrigidas.csv: Estrela-RS x Bagé achado pelo confronto e o placar (data no pacote 1977-04-20, na linha 1977-04-27) -> 1977-04-20
+- datas_corrigidas.csv: Brasil de Pelotas x Cachoeira achado pelo confronto e o placar (data no pacote 1977-04-20, na linha 1977-04-27) -> 1977-04-20
+- datas_corrigidas.csv: Esportivo-RS x São Paulo-RS achado pelo confronto e o placar (data no pacote 1977-04-20, na linha 1977-04-27) -> 1977-04-20
+- datas_corrigidas.csv: 14 de Julho-PF x Internacional achado pelo confronto e o placar (data no pacote 1977-04-20, na linha 1977-04-27) -> 1977-04-20
+- datas_corrigidas.csv: Cachoeira x Bagé achado pelo confronto e o placar (data no pacote 1977-04-24, na linha 1977-05-01) -> 1977-04-24
+- datas_corrigidas.csv: Esportivo-RS x Caxias achado pelo confronto e o placar (data no pacote 1977-04-24, na linha 1977-05-01) -> 1977-04-24
+- datas_corrigidas.csv: São Luiz x Estrela-RS achado pelo confronto e o placar (data no pacote 1977-04-24, na linha 1977-05-01) -> 1977-04-24
+- datas_corrigidas.csv: Internacional x Brasil de Pelotas achado pelo confronto e o placar (data no pacote 1977-04-26, na linha 1977-05-03) -> 1977-04-26
+- datas_corrigidas.csv: Bagé x Esportivo-RS achado pelo confronto e o placar (data no pacote 1977-04-27, na linha 1977-05-04) -> 1977-04-27
+- datas_corrigidas.csv: Caxias x 14 de Julho-PF achado pelo confronto e o placar (data no pacote 1977-04-27, na linha 1977-05-04) -> 1977-04-27
+- datas_corrigidas.csv: São Paulo-RS x Internacional achado pelo confronto e o placar (data no pacote 1977-04-28, na linha 1977-05-05) -> 1977-04-28
+- datas_corrigidas.csv: São Luiz x São Paulo-RS achado pelo confronto e o placar (data no pacote 1977-05-01, na linha 1977-05-08) -> 1977-05-01
+- datas_corrigidas.csv: Caxias x Estrela-RS achado pelo confronto e o placar (data no pacote 1977-05-01, na linha 1977-05-08) -> 1977-05-01
+- datas_corrigidas.csv: 14 de Julho-PF x Cachoeira achado pelo confronto e o placar (data no pacote 1977-05-01, na linha 1977-05-08) -> 1977-05-01
+- datas_corrigidas.csv: São Paulo-RS x Cachoeira achado pelo confronto e o placar (data no pacote 1977-05-04, na linha 1977-05-11) -> 1977-05-04
+- datas_corrigidas.csv: Caxias x Brasil de Pelotas achado pelo confronto e o placar (data no pacote 1977-05-04, na linha 1977-05-11) -> 1977-05-04
+- datas_corrigidas.csv: Esportivo-RS x 14 de Julho-PF achado pelo confronto e o placar (data no pacote 1977-05-04, na linha 1977-05-11) -> 1977-05-04
+- datas_corrigidas.csv: Bagé x São Luiz achado pelo confronto e o placar (data no pacote 1977-05-04, na linha 1977-05-11) -> 1977-05-04
+- datas_corrigidas.csv: Cachoeira x Internacional achado pelo confronto e o placar (data no pacote 1977-05-13, na linha 1977-05-20) -> 1977-05-13
+- datas_corrigidas.csv: Estrela-RS x Brasil de Pelotas achado pelo confronto e o placar (data no pacote 1977-05-15, na linha 1977-05-22) -> 1977-05-15
+- datas_corrigidas.csv: Internacional x Esportivo-RS achado pelo confronto e o placar (data no pacote 1977-05-16, na linha 1977-05-23) -> 1977-05-16
+- datas_corrigidas.csv: São Luiz x Internacional achado pelo confronto e o placar (data no pacote 1977-05-19, na linha 1977-05-26) -> 1977-05-19
+- datas_corrigidas.csv: Internacional x Caxias achado pelo confronto e o placar (data no pacote 1977-05-22, na linha 1977-05-29) -> 1977-05-22
+- datas_corrigidas.csv: Novo Hamburgo x Juventude achado pelo confronto e o placar (data no pacote 1977-04-20, na linha 1977-04-27) -> 1977-04-20
+- datas_corrigidas.csv: Guarany de Bagé x Riograndense achado pelo confronto e o placar (data no pacote 1977-04-20, na linha 1977-04-27) -> 1977-04-20
+- datas_corrigidas.csv: Grêmio x Gaúcho achado pelo confronto e o placar (data no pacote 1977-04-20, na linha 1977-04-27) -> 1977-04-20
+- datas_corrigidas.csv: AE Santo Ângelo x SE São Borja achado pelo confronto e o placar (data no pacote 1977-04-20, na linha 1977-04-27) -> 1977-04-20
+- datas_corrigidas.csv: Ypiranga-RS x Cruzeiro-RS achado pelo confronto e o placar (data no pacote 1977-04-21, na linha 1977-04-28) -> 1977-04-21
+- datas_corrigidas.csv: Pelotas x Santa Cruz-RS achado pelo confronto e o placar (data no pacote 1977-04-21, na linha 1977-04-28) -> 1977-04-21
+- datas_corrigidas.csv: AE Santo Ângelo x Novo Hamburgo achado pelo confronto e o placar (data no pacote 1977-04-24, na linha 1977-05-01) -> 1977-04-24
+- datas_corrigidas.csv: Riograndense x Pelotas achado pelo confronto e o placar (data no pacote 1977-04-24, na linha 1977-05-01) -> 1977-04-24
+- datas_corrigidas.csv: Juventude x Grêmio achado pelo confronto e o placar (data no pacote 1977-04-24, na linha 1977-05-01) -> 1977-04-24
+- datas_corrigidas.csv: Gaúcho x Santa Cruz-RS achado pelo confronto e o placar (data no pacote 1977-04-24, na linha 1977-05-01) -> 1977-04-24
+- datas_corrigidas.csv: Cruzeiro-RS x Guarany de Bagé achado pelo confronto e o placar (data no pacote 1977-04-24, na linha 1977-05-01) -> 1977-04-24
+- datas_corrigidas.csv: SE São Borja x Ypiranga-RS achado pelo confronto e o placar (data no pacote 1977-04-24, na linha 1977-05-01) -> 1977-04-24
+- datas_corrigidas.csv: Santa Cruz-RS x Ypiranga-RS achado pelo confronto e o placar (data no pacote 1977-04-27, na linha 1977-05-04) -> 1977-04-27
+- datas_corrigidas.csv: Gaúcho x Guarany de Bagé achado pelo confronto e o placar (data no pacote 1977-04-27, na linha 1977-05-04) -> 1977-04-27
+- datas_corrigidas.csv: SE São Borja x Novo Hamburgo achado pelo confronto e o placar (data no pacote 1977-04-27, na linha 1977-05-04) -> 1977-04-27
+- datas_corrigidas.csv: Riograndense x AE Santo Ângelo achado pelo confronto e o placar (data no pacote 1977-04-27, na linha 1977-05-04) -> 1977-04-27
+- datas_corrigidas.csv: Cruzeiro-RS x Juventude achado pelo confronto e o placar (data no pacote 1977-04-27, na linha 1977-05-04) -> 1977-04-27
+- datas_corrigidas.csv: Pelotas x Grêmio achado pelo confronto e o placar (data no pacote 1977-04-27, na linha 1977-05-04) -> 1977-04-27
+- datas_corrigidas.csv: Grêmio x AE Santo Ângelo achado pelo confronto e o placar (data no pacote 1977-04-30, na linha 1977-05-07) -> 1977-04-30
+- datas_corrigidas.csv: Novo Hamburgo x Gaúcho achado pelo confronto e o placar (data no pacote 1977-05-01, na linha 1977-05-08) -> 1977-05-01
+- datas_corrigidas.csv: Riograndense x Cruzeiro-RS achado pelo confronto e o placar (data no pacote 1977-05-01, na linha 1977-05-08) -> 1977-05-01
+- datas_corrigidas.csv: Guarany de Bagé x Santa Cruz-RS achado pelo confronto e o placar (data no pacote 1977-05-01, na linha 1977-05-08) -> 1977-05-01
+- datas_corrigidas.csv: Ypiranga-RS x Juventude achado pelo confronto e o placar (data no pacote 1977-05-01, na linha 1977-05-08) -> 1977-05-01
+- datas_corrigidas.csv: SE São Borja x Pelotas achado pelo confronto e o placar (data no pacote 1977-05-01, na linha 1977-05-08) -> 1977-05-01
+- datas_corrigidas.csv: AE Santo Ângelo x Pelotas achado pelo confronto e o placar (data no pacote 1977-05-04, na linha 1977-05-11) -> 1977-05-04
+- datas_corrigidas.csv: Ypiranga-RS x Novo Hamburgo achado pelo confronto e o placar (data no pacote 1977-05-04, na linha 1977-05-11) -> 1977-05-04
+- datas_corrigidas.csv: Grêmio x SE São Borja achado pelo confronto e o placar (data no pacote 1977-05-04, na linha 1977-05-11) -> 1977-05-04
+- datas_corrigidas.csv: Santa Cruz-RS x Riograndense achado pelo confronto e o placar (data no pacote 1977-05-04, na linha 1977-05-11) -> 1977-05-04
+- datas_corrigidas.csv: Juventude x Guarany de Bagé achado pelo confronto e o placar (data no pacote 1977-05-04, na linha 1977-05-11) -> 1977-05-04
+- datas_corrigidas.csv: Cruzeiro-RS x Gaúcho achado pelo confronto e o placar (data no pacote 1977-05-15, na linha 1977-05-22) -> 1977-05-15
+- datas_corrigidas.csv: Internacional x Pelotas achado pelo confronto e o placar (data no pacote 1977-06-19, na linha 1977-06-26) -> 1977-06-19
+- datas_corrigidas.csv: Grêmio x Esportivo-RS achado pelo confronto e o placar (data no pacote 1977-06-25, na linha 1977-07-02) -> 1977-06-25
+- datas_corrigidas.csv: Internacional x Juventude achado pelo confronto e o placar (data no pacote 1977-06-26, na linha 1977-07-03) -> 1977-06-26
+- datas_corrigidas.csv: Juventude x Pelotas achado pelo confronto e o placar (data no pacote 1977-06-29, na linha 1977-07-06) -> 1977-06-29
+- datas_corrigidas.csv: Caxias x Grêmio achado pelo confronto e o placar (data no pacote 1977-07-03, na linha 1977-07-10) -> 1977-07-03
+- datas_corrigidas.csv: Pelotas x Santa Cruz-RS achado pelo confronto e o placar (data no pacote 1977-07-03, na linha 1977-07-10) -> 1977-07-03
+- datas_corrigidas.csv: Pelotas x Caxias achado pelo confronto e o placar (data no pacote 1977-07-09, na linha 1977-07-16) -> 1977-07-09
+- datas_corrigidas.csv: Novo Hamburgo x Grêmio achado pelo confronto e o placar (data no pacote 1977-07-10, na linha 1977-07-17) -> 1977-07-10
+- datas_corrigidas.csv: Santa Cruz-RS x Juventude achado pelo confronto e o placar (data no pacote 1977-07-10, na linha 1977-07-17) -> 1977-07-10
+- datas_corrigidas.csv: Esportivo-RS x Santa Cruz-RS achado pelo confronto e o placar (data no pacote 1977-07-14, na linha 1977-07-21) -> 1977-07-14
+- datas_corrigidas.csv: Internacional x Novo Hamburgo achado pelo confronto e o placar (data no pacote 1977-07-15, na linha 1977-07-22) -> 1977-07-15
+- datas_corrigidas.csv: Caxias x Brasil de Pelotas achado pelo confronto e o placar (data no pacote 1977-07-15, na linha 1977-07-22) -> 1977-07-15
+- datas_corrigidas.csv: Brasil de Pelotas x Internacional achado pelo confronto e o placar (data no pacote 1977-07-17, na linha 1977-07-24) -> 1977-07-17
+- datas_corrigidas.csv: Esportivo-RS x Juventude achado pelo confronto e o placar (data no pacote 1977-07-17, na linha 1977-07-24) -> 1977-07-17
+- datas_corrigidas.csv: Santa Cruz-RS x Grêmio achado pelo confronto e o placar (data no pacote 1977-07-17, na linha 1977-07-24) -> 1977-07-17
+- datas_corrigidas.csv: Novo Hamburgo x Pelotas achado pelo confronto e o placar (data no pacote 1977-07-17, na linha 1977-07-24) -> 1977-07-17
+- datas_corrigidas.csv: Cruzeiro-RS x Caxias achado pelo confronto e o placar (data no pacote 1977-07-17, na linha 1977-07-24) -> 1977-07-17
+- datas_corrigidas.csv: Caxias x Esportivo-RS achado pelo confronto e o placar (data no pacote 1977-07-20, na linha 1977-07-27) -> 1977-07-20
+- datas_corrigidas.csv: Novo Hamburgo x Santa Cruz-RS achado pelo confronto e o placar (data no pacote 1977-07-20, na linha 1977-07-27) -> 1977-07-20
+- datas_corrigidas.csv: Esportivo-RS x Cruzeiro-RS achado pelo confronto e o placar (data no pacote 1977-07-24, na linha 1977-07-31) -> 1977-07-24
+- datas_corrigidas.csv: Brasil de Pelotas x Pelotas achado pelo confronto e o placar (data no pacote 1977-07-24, na linha 1977-07-31) -> 1977-07-24
+- datas_corrigidas.csv: Grêmio x Juventude achado pelo confronto e o placar (data no pacote 1977-07-24, na linha 1977-07-31) -> 1977-07-24
+- datas_corrigidas.csv: Santa Cruz-RS x Caxias achado pelo confronto e o placar (data no pacote 1977-07-24, na linha 1977-07-31) -> 1977-07-24
+- datas_corrigidas.csv: Juventude x Novo Hamburgo achado pelo confronto e o placar (data no pacote 1977-07-28, na linha 1977-08-04) -> 1977-07-28
+- datas_corrigidas.csv: Cruzeiro-RS x Brasil de Pelotas achado pelo confronto e o placar (data no pacote 1977-07-28, na linha 1977-08-04) -> 1977-07-28
+- datas_corrigidas.csv: Juventude x Cruzeiro-RS achado pelo confronto e o placar (data no pacote 1977-07-30, na linha 1977-08-06) -> 1977-07-30
+- datas_corrigidas.csv: Santa Cruz-RS x Brasil de Pelotas achado pelo confronto e o placar (data no pacote 1977-07-31, na linha 1977-08-07) -> 1977-07-31
+- datas_corrigidas.csv: Novo Hamburgo x Esportivo-RS achado pelo confronto e o placar (data no pacote 1977-07-31, na linha 1977-08-07) -> 1977-07-31
+- datas_corrigidas.csv: Grêmio x Pelotas achado pelo confronto e o placar (data no pacote 1977-07-31, na linha 1977-08-07) -> 1977-07-31
+- datas_corrigidas.csv: Internacional x Cruzeiro-RS achado pelo confronto e o placar (data no pacote 1977-08-03, na linha 1977-08-10) -> 1977-08-03
+- datas_corrigidas.csv: Pelotas x Esportivo-RS achado pelo confronto e o placar (data no pacote 1977-08-04, na linha 1977-08-11) -> 1977-08-04
+- datas_corrigidas.csv: Santa Cruz-RS x Internacional achado pelo confronto e o placar (data no pacote 1977-08-07, na linha 1977-08-14) -> 1977-08-07
+- datas_corrigidas.csv: Grêmio x Cruzeiro-RS achado pelo confronto e o placar (data no pacote 1977-08-07, na linha 1977-08-14) -> 1977-08-07
+- datas_corrigidas.csv: Novo Hamburgo x Caxias achado pelo confronto e o placar (data no pacote 1977-08-07, na linha 1977-08-14) -> 1977-08-07
+- datas_corrigidas.csv: Caxias x Internacional achado pelo confronto e o placar (data no pacote 1977-08-09, na linha 1977-08-16) -> 1977-08-09
+- datas_corrigidas.csv: Cruzeiro-RS x Novo Hamburgo achado pelo confronto e o placar (data no pacote 1977-08-10, na linha 1977-08-17) -> 1977-08-10
+- datas_corrigidas.csv: Pelotas x Cruzeiro-RS achado pelo confronto e o placar (data no pacote 1977-08-13, na linha 1977-08-20) -> 1977-08-13
+- datas_corrigidas.csv: Brasil de Pelotas x Novo Hamburgo achado pelo confronto e o placar (data no pacote 1977-08-14, na linha 1977-08-21) -> 1977-08-14
+- datas_corrigidas.csv: Juventude x Caxias achado pelo confronto e o placar (data no pacote 1977-08-14, na linha 1977-08-21) -> 1977-08-14
+- datas_corrigidas.csv: Grêmio x Internacional achado pelo confronto e o placar (data no pacote 1977-08-14, na linha 1977-08-21) -> 1977-08-14
+- datas_corrigidas.csv: Brasil de Pelotas x Grêmio achado pelo confronto e o placar (data no pacote 1977-08-17, na linha 1977-08-24) -> 1977-08-17
+- datas_corrigidas.csv: Esportivo-RS x Internacional achado pelo confronto e o placar (data no pacote 1977-08-17, na linha 1977-08-24) -> 1977-08-17
+- datas_corrigidas.csv: Caxias x Pelotas achado pelo confronto e o placar (data no pacote 1977-08-20, na linha 1977-08-27) -> 1977-08-20
+- datas_corrigidas.csv: Grêmio x Novo Hamburgo achado pelo confronto e o placar (data no pacote 1977-08-20, na linha 1977-08-27) -> 1977-08-20
+- datas_corrigidas.csv: Juventude x Santa Cruz-RS achado pelo confronto e o placar (data no pacote 1977-08-21, na linha 1977-08-28) -> 1977-08-21
+- datas_corrigidas.csv: Internacional x Cruzeiro-RS achado pelo confronto e o placar (data no pacote 1977-08-21, na linha 1977-08-28) -> 1977-08-21
+- datas_corrigidas.csv: Esportivo-RS x Brasil de Pelotas achado pelo confronto e o placar (data no pacote 1977-08-21, na linha 1977-08-28) -> 1977-08-21
+- datas_corrigidas.csv: Pelotas x Juventude achado pelo confronto e o placar (data no pacote 1977-08-24, na linha 1977-08-31) -> 1977-08-24
+- datas_corrigidas.csv: Novo Hamburgo x Cruzeiro-RS achado pelo confronto e o placar (data no pacote 1977-08-24, na linha 1977-08-31) -> 1977-08-24
+- datas_corrigidas.csv: Grêmio x Brasil de Pelotas achado pelo confronto e o placar (data no pacote 1977-08-24, na linha 1977-08-31) -> 1977-08-24
+- datas_corrigidas.csv: Esportivo-RS x Caxias achado pelo confronto e o placar (data no pacote 1977-08-24, na linha 1977-08-31) -> 1977-08-24
+- datas_corrigidas.csv: Internacional x Santa Cruz-RS achado pelo confronto e o placar (data no pacote 1977-08-25, na linha 1977-09-01) -> 1977-08-25
+- datas_corrigidas.csv: Brasil de Pelotas x Caxias achado pelo confronto e o placar (data no pacote 1977-08-27, na linha 1977-09-03) -> 1977-08-27
+- datas_corrigidas.csv: Esportivo-RS x Grêmio achado pelo confronto e o placar (data no pacote 1977-08-28, na linha 1977-09-04) -> 1977-08-28
+- datas_corrigidas.csv: Cruzeiro-RS x Juventude achado pelo confronto e o placar (data no pacote 1977-08-28, na linha 1977-09-04) -> 1977-08-28
+- datas_corrigidas.csv: Pelotas x Internacional achado pelo confronto e o placar (data no pacote 1977-08-28, na linha 1977-09-04) -> 1977-08-28
+- datas_corrigidas.csv: Santa Cruz-RS x Novo Hamburgo achado pelo confronto e o placar (data no pacote 1977-08-28, na linha 1977-09-04) -> 1977-08-28
+- datas_corrigidas.csv: Juventude x Esportivo-RS achado pelo confronto e o placar (data no pacote 1977-08-31, na linha 1977-09-07) -> 1977-08-31
+- datas_corrigidas.csv: Internacional x Brasil de Pelotas achado pelo confronto e o placar (data no pacote 1977-08-31, na linha 1977-09-07) -> 1977-08-31
+- datas_corrigidas.csv: Pelotas x Novo Hamburgo achado pelo confronto e o placar (data no pacote 1977-08-31, na linha 1977-09-07) -> 1977-08-31
+- datas_corrigidas.csv: Caxias x Santa Cruz-RS achado pelo confronto e o placar (data no pacote 1977-09-01, na linha 1977-09-08) -> 1977-09-01
+- datas_corrigidas.csv: Grêmio x Cruzeiro-RS achado pelo confronto e o placar (data no pacote 1977-09-01, na linha 1977-09-08) -> 1977-09-01
+- datas_corrigidas.csv: Cruzeiro-RS x Esportivo-RS achado pelo confronto e o placar (data no pacote 1977-09-03, na linha 1977-09-10) -> 1977-09-03
+- datas_corrigidas.csv: Grêmio x Caxias achado pelo confronto e o placar (data no pacote 1977-09-04, na linha 1977-09-11) -> 1977-09-04
+- datas_corrigidas.csv: Novo Hamburgo x Brasil de Pelotas achado pelo confronto e o placar (data no pacote 1977-09-04, na linha 1977-09-11) -> 1977-09-04
+- datas_corrigidas.csv: Juventude x Internacional achado pelo confronto e o placar (data no pacote 1977-09-04, na linha 1977-09-11) -> 1977-09-04
+- datas_corrigidas.csv: Santa Cruz-RS x Pelotas achado pelo confronto e o placar (data no pacote 1977-09-04, na linha 1977-09-11) -> 1977-09-04
+- datas_corrigidas.csv: Internacional x Esportivo-RS achado pelo confronto e o placar (data no pacote 1977-09-07, na linha 1977-09-14) -> 1977-09-07
+- datas_corrigidas.csv: Novo Hamburgo x Juventude achado pelo confronto e o placar (data no pacote 1977-09-07, na linha 1977-09-14) -> 1977-09-07
+- datas_corrigidas.csv: Pelotas x Grêmio achado pelo confronto e o placar (data no pacote 1977-09-07, na linha 1977-09-14) -> 1977-09-07
+- datas_corrigidas.csv: Caxias x Cruzeiro-RS achado pelo confronto e o placar (data no pacote 1977-09-07, na linha 1977-09-14) -> 1977-09-07
+- datas_corrigidas.csv: Brasil de Pelotas x Santa Cruz-RS achado pelo confronto e o placar (data no pacote 1977-09-08, na linha 1977-09-15) -> 1977-09-08
+- datas_corrigidas.csv: Internacional x Caxias achado pelo confronto e o placar (data no pacote 1977-09-11, na linha 1977-09-18) -> 1977-09-11
+- datas_corrigidas.csv: Esportivo-RS x Novo Hamburgo achado pelo confronto e o placar (data no pacote 1977-09-11, na linha 1977-09-18) -> 1977-09-11
+- datas_corrigidas.csv: Juventude x Grêmio achado pelo confronto e o placar (data no pacote 1977-09-11, na linha 1977-09-18) -> 1977-09-11
+- datas_corrigidas.csv: Santa Cruz-RS x Cruzeiro-RS achado pelo confronto e o placar (data no pacote 1977-09-11, na linha 1977-09-18) -> 1977-09-11
+- datas_corrigidas.csv: Pelotas x Brasil de Pelotas achado pelo confronto e o placar (data no pacote 1977-09-11, na linha 1977-09-18) -> 1977-09-11
+- datas_corrigidas.csv: Grêmio x Santa Cruz-RS achado pelo confronto e o placar (data no pacote 1977-09-14, na linha 1977-09-21) -> 1977-09-14
+- datas_corrigidas.csv: Esportivo-RS x Pelotas achado pelo confronto e o placar (data no pacote 1977-09-14, na linha 1977-09-21) -> 1977-09-14
+- datas_corrigidas.csv: Novo Hamburgo x Internacional achado pelo confronto e o placar (data no pacote 1977-09-14, na linha 1977-09-21) -> 1977-09-14
+- datas_corrigidas.csv: Brasil de Pelotas x Cruzeiro-RS achado pelo confronto e o placar (data no pacote 1977-09-14, na linha 1977-09-21) -> 1977-09-14
+- datas_corrigidas.csv: Santa Cruz-RS x Esportivo-RS achado pelo confronto e o placar (data no pacote 1977-09-18, na linha 1977-09-25) -> 1977-09-18
+- datas_corrigidas.csv: Grêmio x Internacional achado pelo confronto e o placar (data no pacote 1977-09-18, na linha 1977-09-25) -> 1977-09-18
+- datas_corrigidas.csv: Caxias x Novo Hamburgo achado pelo confronto e o placar (data no pacote 1977-09-18, na linha 1977-09-25) -> 1977-09-18
+- datas_corrigidas.csv: Grêmio x Internacional achado pelo confronto e o placar (data no pacote 1977-06-03, na linha 1977-06-10) -> 1977-06-03
+- datas_corrigidas.csv: Grêmio x Internacional achado pelo confronto e o placar (data no pacote 1977-09-25, na linha 1977-10-02) -> 1977-09-25
+- datas_corrigidas.csv: Inter de Santa Maria x São Luiz achado pelo confronto e o placar (data no pacote 1977-04-20, na linha 1977-04-27) -> 1977-04-20
+- datas_corrigidas.csv: Atlético-RS x Caxias achado pelo confronto e o placar (data no pacote 1977-04-21, na linha 1977-04-28) -> 1977-04-21
+- datas_corrigidas.csv: São Paulo-RS x Inter de Santa Maria achado pelo confronto e o placar (data no pacote 1977-04-24, na linha 1977-05-01) -> 1977-04-24
+- datas_corrigidas.csv: Atlético-RS x 14 de Julho-PF achado pelo confronto e o placar (data no pacote 1977-04-24, na linha 1977-05-01) -> 1977-04-24
+- datas_corrigidas.csv: São Luiz x Atlético-RS achado pelo confronto e o placar (data no pacote 1977-04-27, na linha 1977-05-04) -> 1977-04-27
+- datas_corrigidas.csv: Cachoeira x Inter de Santa Maria achado pelo confronto e o placar (data no pacote 1977-04-27, na linha 1977-05-04) -> 1977-04-27
+- datas_corrigidas.csv: Inter de Santa Maria x Bagé achado pelo confronto e o placar (data no pacote 1977-04-30, na linha 1977-05-07) -> 1977-04-30
+- datas_corrigidas.csv: Brasil de Pelotas x Atlético-RS achado pelo confronto e o placar (data no pacote 1977-04-30, na linha 1977-05-07) -> 1977-04-30
+- datas_corrigidas.csv: Atlético-RS x Estrela-RS achado pelo confronto e o placar (data no pacote 1977-05-04, na linha 1977-05-11) -> 1977-05-04
+- datas_corrigidas.csv: Internacional x Atlético-RS achado pelo confronto e o placar (data no pacote 1977-05-10, na linha 1977-05-17) -> 1977-05-10
+- datas_corrigidas.csv: Internacional x Inter de Santa Maria achado pelo confronto e o placar (data no pacote 1977-05-25, na linha 1977-06-01) -> 1977-05-25
+- datas_corrigidas.csv: Juventude x Brasil de Pelotas achado pelo confronto e o placar (data no pacote 1977-07-02, na linha 1977-07-09) -> 1977-07-02
+- datas_corrigidas.csv: Brasil de Pelotas x Juventude achado pelo confronto e o placar (data no pacote 1977-09-18, na linha 1977-09-25) -> 1977-09-18
+- 5 linha(s) do datas_corrigidas.csv já com a data certa pela página (o leitor lê a data): podem sair do arquivo
+- 152 datas corrigidas (datas_corrigidas.csv; ex.: Estrela-RS x Bagé 1977-04-27 -> 1977-04-20, Futebol Nacional e RSSSF (o ogol dá a semana seguinte; BRARS1-007))
 
 ### 1978
 
@@ -1188,7 +1497,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - placar diferente no ogol — Pelotas x São Paulo-RS (1980-07-27): RSSSF 0-0, ogol 2-1; fica o da RSSSF
 - placar diferente no ogol — Esportivo-RS x Farroupilha (1980-10-01): RSSSF 2-2, ogol 2-0; fica o da RSSSF
 - placar diferente no ogol — Guarany de Bagé x Farroupilha (1980-10-16): RSSSF 1-0, ogol 0-1; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 97 jogos (ex.: Grêmio x Caxias, ogol 1980-07-20); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias) em 97 jogos, com o Futebol Nacional dando a do ogol (ex.: Grêmio x Caxias, ogol 1980-07-20); fica a do ogol
 - mando invertido no ogol — RSSSF Grêmio 0-0 Internacional, ogol Internacional 0-0 Grêmio (1980-11-23); fica a RSSSF
 - 5 datas corrigidas (datas_corrigidas.csv; ex.: Grêmio x Internacional  -> 1980-11-05, Futebol Nacional (jogo sem data na página; BRARS1-005))
 - Fase final: Grêmio +1 ponto(s) (tabela da página: 18 pontos com 7 V e 3 E; punição ou bônus)
@@ -1328,8 +1637,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Fase final / -: Caxias tabela [42, 15, 17, 10, 44, 37] jogos [42, 14, 19, 9, 44, 37] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: Novo Hamburgo tabela [26, 5, 8, 13, 25, 37] jogos [26, 5, 8, 13, 26, 37] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - placar corrigido pelo ogol — Santa Cruz-RS x Lajeadense (1987-02-23): RSSSF 2-1, ogol 2-2; fica o do ogol, que fecha com a tabela publicada
-- placar corrigido pelo ogol — Inter de Santa Maria x Pelotas (1987-05-26): RSSSF 0-0, ogol 1-1; fica o do ogol, que fecha com a tabela publicada
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 2 jogos (ex.: Grêmio x Lajeadense, ogol 1987-02-21); fica a do ogol
+- placar corrigido pelo ogol — Inter de Santa Maria x Pelotas (1987-05-20): RSSSF 0-0, ogol 1-1; fica o do ogol, que fecha com a tabela publicada
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Grêmio 2-1 Lajeadense: RSSSF 1987-02-06, ogol 1987-02-21; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Inter de Santa Maria 1-1 Pelotas: RSSSF 1987-05-20, ogol 1987-05-26; fica a da RSSSF
 - jogo só no ogol, incluído em FIRST STAGE(FIRST TURN): Internacional 2-0 Juventude (1987-03-22)
 - jogo só no ogol, incluído em FIRST STAGE(FIRST TURN): Caxias 0-0 Grêmio (1987-03-22)
 - jogo só no ogol, incluído em FIRST STAGE(FIRST TURN): Grêmio 1-1 Juventude (1987-03-25)
@@ -1472,9 +1782,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Fase final / -: Passo Fundo tabela [10, 5, 2, 3, 7, 17] jogos [26, 7, 10, 9, 29, 33] — a tabela conta 10 jogos e as fontes trazem 26
 - tabela publicada x jogos — Fase final / -: Santa Cruz-RS tabela [42, 27, 8, 7, 7, 4] jogos [27, 8, 11, 8, 23, 33] — a tabela conta 42 jogos e as fontes trazem 27
 - placar diferente no ogol — Novo Hamburgo x Lajeadense (1989-03-01): RSSSF 4-0, ogol 4-1; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 6 jogos (ex.: Esportivo-RS x Internacional, ogol 1989-03-07); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias) em 4 jogos, com o Futebol Nacional dando a do ogol (ex.: São Paulo-RS x Aimoré, ogol 1989-04-27); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Internacional 3-0 São Paulo-RS: RSSSF 1989-04-13, ogol 1989-04-06; fica a da RSSSF
 - jogo só no ogol, incluído em FIRST STAGE: Passo Fundo 1-1 Aimoré (1989-03-01)
-- só na RSSSF (não achado no ogol): Esportivo-RS 1-1 Internacional (1989-03-07)
 - só na RSSSF (não achado no ogol): Inter de Santa Maria 0-2 Juventude (1989-05-17)
 - só na RSSSF (não achado no ogol): Juventude 2-0 Aimoré (1989-05-21)
 - só na RSSSF (não achado no ogol): Santa Cruz-RS 0-0 Novo Hamburgo (1989-05-14)
@@ -1531,7 +1841,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - só na RSSSF (não achado no ogol): Novo Hamburgo 0-0 Lajeadense (1989-08-13)
 - só na RSSSF (não achado no ogol): Lajeadense 3-0 Aimoré (1989-08-06)
 - só na RSSSF (não achado no ogol): Aimoré 1-1 Santa Cruz-RS (1989-08-13)
-- 1 jogo(s) repetido(s) tirado(s) (o mesmo jogo duas vezes)
 - vencedor da final pelos jogos (Juventude) diferente do campeão oficial (Grêmio); fica o oficial
 - classificação geral da página: Passo Fundo -1 ponto(s) no total (3 pontos com 1 V e 2 E)
 - vice pela Wikipédia: Internacional (Futebol Nacional (Internacional) e Wikipédia (Internacional-RS); o 2º da tabela é o Juventude)
@@ -1625,7 +1934,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - placar diferente no ogol — Ypiranga-RS x Passo Fundo (1993-06-10): RSSSF 1-0, ogol 2-1; fica o da RSSSF
 - placar diferente no ogol — Grêmio Santanense x Guarany-RS (1993-06-24): RSSSF 0-0, ogol 2-1; fica o da RSSSF
 - placar diferente no ogol — Inter de Santa Maria x Guarany-RS (1993-07-11): RSSSF 0-2, ogol 0-0; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Grêmio x Grêmio Santanense, ogol 1993-06-11); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Grêmio 3-1 Grêmio Santanense: RSSSF 1993-07-11, ogol 1993-06-11; fica a da RSSSF
 - adversário diferente no ogol — RSSSF Guarany-RS 1-1 Lajeadense, ogol GA Guarany 1-1 Lajeadense (1993-03-03); fica a RSSSF
 - adversário diferente no ogol — RSSSF Santa Cruz-RS 2-2 Brasil de Pelotas, ogol São Luiz 2-2 Brasil de Pelotas (1993-03-28); fica a RSSSF
 - Fase final: Lajeadense -5 ponto(s) (tabela da página: 7 pontos com 4 V e 4 E; punição ou bônus)
@@ -1696,9 +2005,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1995
 
-- tabela publicada x jogos — Primeira fase / -: Juventude tabela [26, 10, 15, 1, 46, 24] jogos [26, 10, 14, 2, 44, 25] — placar diverge entre RSSSF e ogol em Ypiranga-RS x Juventude (1-1 x 2-1) e nenhuma das versões fecha com a tabela; fica a RSSSF
-- tabela publicada x jogos — Primeira fase / -: Grêmio tabela [26, 11, 9, 6, 52, 27] jogos [26, 13, 8, 5, 59, 27] — placar diverge entre RSSSF e ogol em Brasil de Farroupilha x Grêmio (2-2 x 0-0) e nenhuma das versões fecha com a tabela; fica a RSSSF
-- tabela publicada x jogos — Primeira fase / -: Internacional tabela [26, 12, 6, 8, 36, 28] jogos [26, 12, 6, 8, 35, 27] — placar diverge entre RSSSF e ogol em São Luiz x Internacional (0-2 x 1-5) e nenhuma das versões fecha com a tabela; fica a RSSSF
+- tabela publicada x jogos — Primeira fase / -: Juventude tabela [26, 10, 15, 1, 46, 24] jogos [26, 10, 14, 2, 44, 25] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Primeira fase / -: Grêmio tabela [26, 11, 9, 6, 52, 27] jogos [26, 13, 8, 5, 59, 27] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Primeira fase / -: Internacional tabela [26, 12, 6, 8, 36, 28] jogos [26, 12, 6, 8, 35, 27] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Primeira fase / -: Ypiranga-RS tabela [26, 10, 10, 6, 43, 30] jogos [25, 10, 9, 6, 42, 29] — a tabela conta 26 jogos e as fontes trazem 25
 - tabela publicada x jogos — Primeira fase / -: Brasil de Farroupilha tabela [26, 9, 10, 7, 38, 39] jogos [27, 9, 11, 7, 38, 39] — a tabela conta 26 jogos e as fontes trazem 27
 - tabela publicada x jogos — Primeira fase / -: Glória tabela [26, 8, 10, 8, 33, 30] jogos [25, 8, 10, 7, 34, 30] — a tabela conta 26 jogos e as fontes trazem 25
@@ -1719,9 +2028,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Primeira fase / GRUPO B: Atlético-RS tabela [4, 2, 1, 1, 9, 4] jogos [8, 4, 2, 2, 15, 8] — a tabela conta 4 jogos e as fontes trazem 8
 - tabela publicada x jogos — Primeira fase / GRUPO B: GA Guarany tabela [4, 1, 2, 1, 5, 6] jogos [8, 3, 2, 3, 11, 11] — a tabela conta 4 jogos e as fontes trazem 8
 - tabela publicada x jogos — Primeira fase / GRUPO B: Passo Fundo tabela [4, 0, 3, 1, 3, 7] jogos [8, 1, 4, 3, 8, 15] — a tabela conta 4 jogos e as fontes trazem 8
-- tabela publicada x jogos — Fase final / -: Grêmio tabela [36, 17, 12, 7, 73, 36] jogos [36, 19, 11, 6, 78, 36] — placar diverge entre RSSSF e ogol em Brasil de Farroupilha x Grêmio (2-2 x 0-0) e nenhuma das versões fecha com a tabela; fica a RSSSF
-- tabela publicada x jogos — Fase final / -: Internacional tabela [36, 17, 8, 11, 56, 36] jogos [36, 17, 8, 11, 55, 35] — placar diverge entre RSSSF e ogol em São Luiz x Internacional (0-2 x 1-5) e nenhuma das versões fecha com a tabela; fica a RSSSF
-- tabela publicada x jogos — Fase final / -: Juventude tabela [34, 14, 16, 4, 57, 34] jogos [34, 14, 15, 5, 55, 33] — placar diverge entre RSSSF e ogol em Ypiranga-RS x Juventude (1-1 x 2-1) e nenhuma das versões fecha com a tabela; fica a RSSSF
+- tabela publicada x jogos — Fase final / -: Grêmio tabela [36, 17, 12, 7, 73, 36] jogos [36, 19, 11, 6, 78, 36] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase final / -: Internacional tabela [36, 17, 8, 11, 56, 36] jogos [36, 17, 8, 11, 55, 35] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase final / -: Juventude tabela [34, 14, 16, 4, 57, 34] jogos [34, 14, 15, 5, 55, 33] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: Ypiranga-RS tabela [32, 13, 11, 8, 50, 37] jogos [31, 13, 10, 8, 49, 36] — a tabela conta 32 jogos e as fontes trazem 31
 - tabela publicada x jogos — Fase final / -: Glória tabela [26, 8, 10, 8, 33, 30] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
 - tabela publicada x jogos — Fase final / -: Caxias tabela [26, 8, 9, 9, 35, 27] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
@@ -1749,13 +2058,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Lajeadense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Lajeadense)
 - PASSO FUNDO — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Passo Fundo)
 - Pelotas — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pelotas)
-- placar diferente no ogol — São Luiz x Internacional (1995-07-22): RSSSF 0-2, ogol 1-5; fica o da RSSSF
-- placar diferente no ogol — Ypiranga-RS x Juventude (1995-07-01): RSSSF 1-1, ogol 2-1; fica o da RSSSF
-- placar diferente no ogol — Internacional x Ypiranga-RS (1995-07-05): RSSSF 1-2, ogol 3-1; fica o da RSSSF
-- placar diferente no ogol — Grêmio x São Luiz (1995-07-19): RSSSF 0-0, ogol 3-3; fica o da RSSSF
-- placar diferente no ogol — Juventude x Internacional (1995-07-12): RSSSF 5-1, ogol 0-0; fica o da RSSSF
-- placar diferente no ogol — Brasil de Farroupilha x Grêmio (1995-07-08): RSSSF 2-2, ogol 0-0; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 7 jogos (ex.: São Luiz x Internacional, ogol 1995-07-22); fica a do ogol
 - só na RSSSF (não achado no ogol): Grêmio 5-2 Brasil de Farroupilha (1995-02-17)
 - só na RSSSF (não achado no ogol): Internacional 2-2 Caxias (1995-02-20)
 - só na RSSSF (não achado no ogol): Brasil de Pelotas 1-2 Internacional (1995-02-12)
@@ -1827,11 +2129,13 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - só na RSSSF (não achado no ogol): Santa Cruz-RS 3-2 Grêmio Santanense (1995-04-02)
 - só na RSSSF (não achado no ogol): Santa Cruz-RS 2-1 Brasil de Farroupilha (1995-04-05)
 - só na RSSSF (não achado no ogol): Grêmio 0-0 Pelotas (1995-06-05)
+- só na RSSSF (não achado no ogol): São Luiz 0-2 Internacional (1995-04-08)
 - só na RSSSF (não achado no ogol): Grêmio 3-0 Guarani V. Aires (1995-04-12)
 - só na RSSSF (não achado no ogol): Juventude 4-0 Glória (1995-05-09)
 - só na RSSSF (não achado no ogol): Santa Cruz-RS 2-2 Pelotas (1995-04-12)
 - só na RSSSF (não achado no ogol): Brasil de Pelotas 1-0 Brasil de Farroupilha (1995-04-12)
 - só na RSSSF (não achado no ogol): Brasil de Farroupilha 2-2 Grêmio Santanense (1995-05-09)
+- só na RSSSF (não achado no ogol): Ypiranga-RS 1-0 Internacional (1995-04-12)
 - só na RSSSF (não achado no ogol): Veranópolis 2-2 Santa Cruz-RS (1995-05-09)
 - só na RSSSF (não achado no ogol): Glória 2-1 Caxias (1995-04-16)
 - só na RSSSF (não achado no ogol): Guarani V. Aires 0-0 Caxias (1995-05-09)
@@ -1855,10 +2159,12 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - só na RSSSF (não achado no ogol): Veranópolis 3-0 Ypiranga-RS (1995-04-30)
 - só na RSSSF (não achado no ogol): Ypiranga-RS 3-0 Grêmio Santanense (1995-04-23)
 - só na RSSSF (não achado no ogol): Guarani V. Aires 5-1 Brasil de Farroupilha (1995-04-30)
+- só na RSSSF (não achado no ogol): Brasil de Farroupilha 2-2 Grêmio (1995-06-29)
 - só na RSSSF (não achado no ogol): Grêmio Santanense 1-1 Pelotas (1995-04-30)
 - só na RSSSF (não achado no ogol): Brasil de Pelotas 1-1 Grêmio (1995-05-27)
 - só na RSSSF (não achado no ogol): Veranópolis 2-1 Internacional (1995-06-15)
 - só na RSSSF (não achado no ogol): Internacional 5-0 Guarani V. Aires (1995-05-03)
+- só na RSSSF (não achado no ogol): Grêmio 0-0 São Luiz (1995-06-16)
 - só na RSSSF (não achado no ogol): Ypiranga-RS 5-1 Santa Cruz-RS (1995-05-03)
 - só na RSSSF (não achado no ogol): Guarani V. Aires 2-2 Glória (1995-06-15)
 - só na RSSSF (não achado no ogol): Pelotas 1-4 Caxias (1995-05-03)
@@ -1892,6 +2198,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - só na RSSSF (não achado no ogol): Juventude 1-1 Caxias (1995-05-21)
 - só na RSSSF (não achado no ogol): Caxias 0-0 São Luiz (1995-05-25)
 - só na RSSSF (não achado no ogol): Pelotas 1-1 Brasil de Pelotas (1995-05-21)
+- só na RSSSF (não achado no ogol): Ypiranga-RS 1-1 Juventude (1995-05-24)
 - só na RSSSF (não achado no ogol): São Luiz 4-1 Santa Cruz-RS (1995-05-21)
 - só na RSSSF (não achado no ogol): Pelotas 2-0 Guarani V. Aires (1995-05-24)
 - só na RSSSF (não achado no ogol): Veranópolis 1-1 Brasil de Farroupilha (1995-06-18)
@@ -1911,6 +2218,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - só na RSSSF (não achado no ogol): Pelotas 2-1 Grêmio (1995-06-03)
 - só na RSSSF (não achado no ogol): Guarani V. Aires 1-0 Grêmio (1995-06-10)
 - só na RSSSF (não achado no ogol): Internacional 1-0 São Luiz (1995-06-04)
+- só na RSSSF (não achado no ogol): Internacional 1-2 Ypiranga-RS (1995-06-11)
 - só na RSSSF (não achado no ogol): Glória 1-1 Juventude (1995-06-04)
 - só na RSSSF (não achado no ogol): São Luiz 0-0 Juventude (1995-06-11)
 - só na RSSSF (não achado no ogol): Ypiranga-RS 2-2 Brasil de Pelotas (1995-06-04)
@@ -1921,6 +2229,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - só na RSSSF (não achado no ogol): Pelotas 2-1 Santa Cruz-RS (1995-06-11)
 - só na RSSSF (não achado no ogol): Caxias 3-1 Guarani V. Aires (1995-06-04)
 - só na RSSSF (não achado no ogol): Caxias 0-0 Glória (1995-06-11)
+- só na RSSSF (não achado no ogol): Juventude 5-1 Internacional (1995-06-17)
 - só na RSSSF (não achado no ogol): Glória 2-1 São Luiz (1995-06-18)
 - só na RSSSF (não achado no ogol): Grêmio 3-1 Caxias (1995-06-24)
 - só na RSSSF (não achado no ogol): Ypiranga-RS 2-0 Brasil de Farroupilha (1995-06-18)
@@ -2039,13 +2348,13 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - só na RSSSF (não achado no ogol): Bagé 0-0 Aimoré (None)
 - só na RSSSF (não achado no ogol): Lajeadense 0-1 Bagé (None)
 - só na RSSSF (não achado no ogol): Aimoré 0-0 Guarany-RS (None)
-- só na RSSSF (não achado no ogol): Internacional 3-1 Ypiranga-RS (1995-07-05)
-- só na RSSSF (não achado no ogol): Ypiranga-RS 2-1 Juventude (1995-07-01)
-- só na RSSSF (não achado no ogol): Juventude 0-0 Internacional (1995-07-12)
-- só na RSSSF (não achado no ogol): Brasil de Farroupilha 0-0 Grêmio (1995-07-08)
-- só na RSSSF (não achado no ogol): Ypiranga-RS 1-0 Internacional (1995-07-19)
-- só na RSSSF (não achado no ogol): Grêmio 3-3 São Luiz (1995-07-19)
-- só na RSSSF (não achado no ogol): São Luiz 1-5 Internacional (1995-07-22)
+- datas_corrigidas.csv: São Luiz x Internacional achado pelo confronto e o placar (data no pacote 1995-04-08, na linha 1995-07-22) -> 1995-04-08
+- datas_corrigidas.csv: Ypiranga-RS x Juventude achado pelo confronto e o placar (data no pacote 1995-05-24, na linha 1995-07-01) -> 1995-05-24
+- datas_corrigidas.csv: Internacional x Ypiranga-RS achado pelo confronto e o placar (data no pacote 1995-06-11, na linha 1995-07-05) -> 1995-06-11
+- datas_corrigidas.csv: Juventude x Internacional achado pelo confronto e o placar (data no pacote 1995-06-17, na linha 1995-07-12) -> 1995-06-17
+- datas_corrigidas.csv: Grêmio x São Luiz achado pelo confronto e o placar (data no pacote 1995-06-16, na linha 1995-07-19) -> 1995-06-16
+- datas_corrigidas.csv: Brasil de Farroupilha x Grêmio achado pelo confronto e o placar (data no pacote 1995-06-29, na linha 1995-07-08) -> 1995-06-30
+- datas_corrigidas.csv: Grêmio x Ypiranga-RS achado pelo confronto e o placar (data no pacote nenhuma, na linha 1995-03-12) -> 1995-05-09
 - 79 datas corrigidas (datas_corrigidas.csv; ex.: São Luiz x Internacional 1995-07-22 -> 1995-04-08, Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12))
 - 47 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 - Primeira fase: Grêmio com 43 pontos na classificação geral (+1), mas a linha não fecha com os jogos lidos: sem ajuste
@@ -2280,13 +2589,12 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - tabela publicada x jogos — Primeira fase / -: Santo Ângelo tabela [12, 5, 1, 6, 17, 17] jogos [11, 4, 1, 6, 14, 16] — a tabela conta 12 jogos e as fontes trazem 11
 - tabela publicada x jogos — Segunda fase / -: Passo Fundo tabela [24, 9, 4, 11, 34, 40] jogos [24, 9, 4, 11, 35, 40] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- placar diferente no ogol — São Gabriel x Esportivo-RS (2002-05-19): RSSSF 6-0, ogol 2-1; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: São Gabriel x Esportivo-RS, ogol 2002-05-19); fica a do ogol
 - jogo só no ogol, incluído em First Stage: Santo Ângelo 3-1 15 de Novembro (2002-02-28)
 - só na RSSSF (não achado no ogol): Guarani V. Aires 1-1 15 de Novembro (2002-05-05)
+- só na RSSSF (não achado no ogol): São Gabriel 6-0 Esportivo-RS (2002-05-05)
 - só na RSSSF (não achado no ogol): Guarani V. Aires 0-0 São Gabriel (2002-05-08)
 - só na RSSSF (não achado no ogol): São Gabriel 0-1 Guarani V. Aires (2002-05-12)
-- só na RSSSF (não achado no ogol): São Gabriel 2-1 Esportivo-RS (2002-05-19)
+- datas_corrigidas.csv: São Gabriel x Esportivo-RS achado pelo confronto e o placar (data no pacote 2002-05-05, na linha 2002-05-19) -> 2002-05-05
 - 1 datas corrigidas (datas_corrigidas.csv; ex.: São Gabriel x Esportivo-RS 2002-05-19 -> 2002-05-05, Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12))
 
 ### 2003
@@ -2316,7 +2624,21 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - placar diferente no ogol — Brasil de Pelotas x Caxias (2007-02-25): RSSSF 1-1, ogol 2-2; fica o da RSSSF
 - placar diferente no ogol — São Luiz x 15 de Novembro (2007-02-26): RSSSF 2-2, ogol 1-1; fica o da RSSSF
 - placar diferente no ogol — Veranópolis x Santa Cruz-RS (2007-03-25): RSSSF 3-1, ogol 2-1; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 8 jogos (ex.: Novo Hamburgo x Glória, ogol 2007-03-04); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Novo Hamburgo 2-3 Glória: RSSSF 2007-04-04, ogol 2007-03-04; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Gaúcho 1-1 Juventude: RSSSF 2007-04-04, ogol 2007-03-04; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Santa Cruz-RS 0-1 Canoas: RSSSF 2007-04-04, ogol 2007-03-04; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Grêmio 4-1 Grêmio São José: RSSSF 2007-04-04, ogol 2007-03-04; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Caxias 2-3 Brasil de Pelotas: RSSSF 2007-04-04, ogol 2007-03-04; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — 15 de Novembro 2-0 São Luiz: RSSSF 2007-04-04, ogol 2007-03-04; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Esportivo-RS 3-1 São José-RS: RSSSF 2007-04-04, ogol 2007-03-04; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Juventude 1-2 Veranópolis: RSSSF 2007-04-22, ogol 2007-04-15; fica a da RSSSF
+- datas_corrigidas.csv: Novo Hamburgo x Glória achado pelo confronto e o placar (data no pacote 2007-04-04, na linha 2007-03-04) -> 2007-04-04
+- datas_corrigidas.csv: Gaúcho x Juventude achado pelo confronto e o placar (data no pacote 2007-04-04, na linha 2007-03-04) -> 2007-04-04
+- datas_corrigidas.csv: Santa Cruz-RS x Canoas achado pelo confronto e o placar (data no pacote 2007-04-04, na linha 2007-03-04) -> 2007-04-04
+- datas_corrigidas.csv: Grêmio x Grêmio São José achado pelo confronto e o placar (data no pacote 2007-04-04, na linha 2007-03-04) -> 2007-04-04
+- datas_corrigidas.csv: Caxias x Brasil de Pelotas achado pelo confronto e o placar (data no pacote 2007-04-04, na linha 2007-03-04) -> 2007-04-04
+- datas_corrigidas.csv: 15 de Novembro x São Luiz achado pelo confronto e o placar (data no pacote 2007-04-04, na linha 2007-03-04) -> 2007-04-04
+- datas_corrigidas.csv: Esportivo-RS x São José-RS achado pelo confronto e o placar (data no pacote 2007-04-04, na linha 2007-03-04) -> 2007-04-04
 - 8 datas corrigidas (datas_corrigidas.csv; ex.: Canoas x Gaúcho 2007-03-04 -> 2007-03-03, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 - regra de rebaixamento por grupo na página ("os dois últimos de cada grupo são rebaixad"), sem as tabelas dos grupos: não aplicada
 
@@ -2367,7 +2689,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Final / -: Avenida tabela [15, 3, 4, 8, 15, 27] jogos [8, 2, 2, 4, 10, 16] — a tabela conta 15 jogos e as fontes trazem 8
 - tabela publicada x jogos — Final / -: Ypiranga-RS tabela [15, 2, 6, 7, 11, 18] jogos [8, 0, 3, 5, 6, 12] — a tabela conta 15 jogos e as fontes trazem 8
 - mando invertido no ogol — RSSSF Caxias 1-1 Grêmio, ogol Grêmio 1-1 Caxias (2012-02-26); fica a RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 4 jogos (ex.: Caxias x São José-RS, ogol 2012-02-22); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias) em 4 jogos, com o Futebol Nacional dando a do ogol (ex.: Caxias x São José-RS, ogol 2012-02-22); fica a do ogol
 - Final: Cruzeiro-RS com 8 pontos na tabela (-6), fora da ordem da tabela (erro da página?): sem ajuste
 - classificação geral da página: Cruzeiro-RS -6 ponto(s) no total (8 pontos com 4 V e 2 E)
 
@@ -2398,7 +2720,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2018
 
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Avenida x Caxias, ogol 2018-03-17); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Avenida 1-0 Caxias: RSSSF 2018-03-03, ogol 2018-03-17; fica a da RSSSF
+- datas_corrigidas.csv: Avenida x Caxias achado pelo confronto e o placar (data no pacote 2018-03-03, na linha 2018-03-17) -> 2018-03-03
 - 1 datas corrigidas (datas_corrigidas.csv; ex.: Avenida x Caxias 2018-03-17 -> 2018-03-03, Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12))
 
 ### 2019

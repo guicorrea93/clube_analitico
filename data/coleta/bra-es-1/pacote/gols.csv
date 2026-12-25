@@ -2618,15 +2618,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2013-0090,Vitória-ES,Hércules,,,normal,RSSSF
 2013-0090,Vitória-ES,Robinho,,,normal,RSSSF
 2013-0090,Vitória-ES,Émerson,,,normal,RSSSF
-2013-0091,Conilon,Darci,,,normal,RSSSF
-2013-0091,Desportiva-ES,David Dener,,,normal,RSSSF
-2013-0092,Desportiva-ES,Evandro,,,normal,RSSSF
-2013-0092,Desportiva-ES,Ronis/OG,,,normal,RSSSF
+2013-0091,Real Noroeste,Vinícius,,,normal,RSSSF
+2013-0091,Real Noroeste,Robert,,,normal,RSSSF
+2013-0092,Conilon,Darci,,,normal,RSSSF
 2013-0092,Desportiva-ES,David Dener,,,normal,RSSSF
-2013-0092,Conilon,Paulinho Pimentel,,,normal,RSSSF
-2013-0092,Conilon,Ramires,,,normal,RSSSF
-2013-0093,Real Noroeste,Vinícius,,,normal,RSSSF
-2013-0093,Real Noroeste,Robert,,,normal,RSSSF
+2013-0093,Desportiva-ES,Evandro,,,normal,RSSSF
+2013-0093,Desportiva-ES,Ronis/OG,,,normal,RSSSF
+2013-0093,Desportiva-ES,David Dener,,,normal,RSSSF
+2013-0093,Conilon,Paulinho Pimentel,,,normal,RSSSF
+2013-0093,Conilon,Ramires,,,normal,RSSSF
 2013-0094,Aracruz,Sidinei,,,normal,RSSSF
 2013-0094,Aracruz,Sidinei,,,normal,RSSSF
 2013-0094,Aracruz,Marco Antônio,,,normal,RSSSF
@@ -2681,54 +2681,54 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0021,Linhares FC,Ratinho,,,normal,RSSSF
 2014-0021,Linhares FC,Bruninho,,,normal,RSSSF
 2014-0021,Linhares FC,Arthur,,,normal,RSSSF
-2014-0024,Vitória-ES,Humberto,,,normal,RSSSF
-2014-0024,Vitória-ES,Jaílson,,,normal,RSSSF
-2014-0024,Vitória-ES,Robinho,,,normal,RSSSF
-2014-0024,Conilon,Sertão,,,normal,RSSSF
-2014-0025,São Mateus,Julio Cesar,,,normal,RSSSF
-2014-0026,Castelo,Mário,,,normal,RSSSF
-2014-0026,Castelo,Madison,,,normal,RSSSF
-2014-0026,Castelo,Marcio Leandro,,,normal,RSSSF
-2014-0026,Castelo,Vitor Babu,,,normal,RSSSF
-2014-0026,Desportiva-ES,David,,,normal,RSSSF
-2014-0027,Conilon,Tuta,,,normal,RSSSF
-2014-0027,Conilon,Tuta,,,normal,RSSSF
-2014-0027,Conilon,Rosinei,,,normal,RSSSF
-2014-0027,Castelo,Fim Tiengo,,,normal,RSSSF
-2014-0027,Castelo,Fim Tiengo,,,normal,RSSSF
-2014-0027,Castelo,Fim Tiengo,,,normal,RSSSF
-2014-0028,Real Noroeste,Luan,,,normal,RSSSF
-2014-0028,Real Noroeste,Teco,,,normal,RSSSF
-2014-0028,Vitória-ES,Humberto,,,normal,RSSSF
-2014-0029,Desportiva-ES,Leo Oliveira,,,normal,RSSSF
-2014-0029,São Mateus,Juninho,,,normal,RSSSF
-2014-0029,São Mateus,Leleu,,,normal,RSSSF
-2014-0029,São Mateus,Leleu,,,normal,RSSSF
-2014-0030,Estrela do Norte,Geraldo,,,normal,RSSSF
-2014-0031,São Mateus,Erivelton,,,normal,RSSSF
-2014-0033,Castelo,Montebeller,,,normal,RSSSF
-2014-0033,Castelo,Zé Augusto,,,normal,RSSSF
-2014-0033,Castelo,Madison,,,normal,RSSSF
-2014-0033,Real Noroeste,Teco,,,normal,RSSSF
-2014-0033,Real Noroeste,Lucas,,,normal,RSSSF
-2014-0034,Linhares FC,Eduardo,,,normal,RSSSF
-2014-0034,Linhares FC,Ratinho,,,normal,RSSSF
-2014-0034,Linhares FC,Paulinho Pimentel,,,normal,RSSSF
-2014-0034,Linhares FC,Paulinho Pimentel,,,normal,RSSSF
-2014-0034,Colatina SE,Rodolfo,,,normal,RSSSF
-2014-0034,Colatina SE,Rodolfo,,,normal,RSSSF
-2014-0036,Linhares FC,Ratinho,,,normal,RSSSF
-2014-0036,Estrela do Norte,Alex,,,normal,RSSSF
-2014-0038,Vitória-ES,Carlos Felipe,,,normal,RSSSF
-2014-0038,Vitória-ES,Ronaldo Capixaba,,,normal,RSSSF
-2014-0038,Vitória-ES,Thiago Almeida,,,normal,RSSSF
-2014-0038,Vitória-ES,Estevão Toniato,,,normal,RSSSF
-2014-0039,Desportiva-ES,Badinho,,,normal,RSSSF
-2014-0039,Desportiva-ES,David,,,normal,RSSSF
-2014-0039,Desportiva-ES,Thiago,,,normal,RSSSF
-2014-0039,Conilon,Tuta,,,normal,RSSSF
-2014-0040,Desportiva-ES,Tabata,,,normal,RSSSF
-2014-0040,Desportiva-ES,Jefferson,,,normal,RSSSF
+2014-0024,Desportiva-ES,Tabata,,,normal,RSSSF
+2014-0024,Desportiva-ES,Jefferson,,,normal,RSSSF
+2014-0025,Vitória-ES,Humberto,,,normal,RSSSF
+2014-0025,Vitória-ES,Jaílson,,,normal,RSSSF
+2014-0025,Vitória-ES,Robinho,,,normal,RSSSF
+2014-0025,Conilon,Sertão,,,normal,RSSSF
+2014-0026,São Mateus,Julio Cesar,,,normal,RSSSF
+2014-0027,Castelo,Mário,,,normal,RSSSF
+2014-0027,Castelo,Madison,,,normal,RSSSF
+2014-0027,Castelo,Marcio Leandro,,,normal,RSSSF
+2014-0027,Castelo,Vitor Babu,,,normal,RSSSF
+2014-0027,Desportiva-ES,David,,,normal,RSSSF
+2014-0028,Conilon,Tuta,,,normal,RSSSF
+2014-0028,Conilon,Tuta,,,normal,RSSSF
+2014-0028,Conilon,Rosinei,,,normal,RSSSF
+2014-0028,Castelo,Fim Tiengo,,,normal,RSSSF
+2014-0028,Castelo,Fim Tiengo,,,normal,RSSSF
+2014-0028,Castelo,Fim Tiengo,,,normal,RSSSF
+2014-0029,Real Noroeste,Luan,,,normal,RSSSF
+2014-0029,Real Noroeste,Teco,,,normal,RSSSF
+2014-0029,Vitória-ES,Humberto,,,normal,RSSSF
+2014-0030,Desportiva-ES,Leo Oliveira,,,normal,RSSSF
+2014-0030,São Mateus,Juninho,,,normal,RSSSF
+2014-0030,São Mateus,Leleu,,,normal,RSSSF
+2014-0030,São Mateus,Leleu,,,normal,RSSSF
+2014-0031,Estrela do Norte,Geraldo,,,normal,RSSSF
+2014-0032,São Mateus,Erivelton,,,normal,RSSSF
+2014-0034,Castelo,Montebeller,,,normal,RSSSF
+2014-0034,Castelo,Zé Augusto,,,normal,RSSSF
+2014-0034,Castelo,Madison,,,normal,RSSSF
+2014-0034,Real Noroeste,Teco,,,normal,RSSSF
+2014-0034,Real Noroeste,Lucas,,,normal,RSSSF
+2014-0035,Linhares FC,Eduardo,,,normal,RSSSF
+2014-0035,Linhares FC,Ratinho,,,normal,RSSSF
+2014-0035,Linhares FC,Paulinho Pimentel,,,normal,RSSSF
+2014-0035,Linhares FC,Paulinho Pimentel,,,normal,RSSSF
+2014-0035,Colatina SE,Rodolfo,,,normal,RSSSF
+2014-0035,Colatina SE,Rodolfo,,,normal,RSSSF
+2014-0037,Linhares FC,Ratinho,,,normal,RSSSF
+2014-0037,Estrela do Norte,Alex,,,normal,RSSSF
+2014-0039,Vitória-ES,Carlos Felipe,,,normal,RSSSF
+2014-0039,Vitória-ES,Ronaldo Capixaba,,,normal,RSSSF
+2014-0039,Vitória-ES,Thiago Almeida,,,normal,RSSSF
+2014-0039,Vitória-ES,Estevão Toniato,,,normal,RSSSF
+2014-0040,Desportiva-ES,Badinho,,,normal,RSSSF
+2014-0040,Desportiva-ES,David,,,normal,RSSSF
+2014-0040,Desportiva-ES,Thiago,,,normal,RSSSF
+2014-0040,Conilon,Tuta,,,normal,RSSSF
 2014-0041,Conilon,Tuta,,,normal,RSSSF
 2014-0041,Real Noroeste,Morotó,,,normal,RSSSF
 2014-0041,Real Noroeste,Teco,,,normal,RSSSF

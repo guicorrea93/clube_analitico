@@ -357,19 +357,19 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0043,Lago Verde,C�cero,,,normal,RSSSF
 2002-0043,Lago Verde,Jaldo,,,normal,RSSSF
 2002-0043,Lago Verde,David,,,normal,RSSSF
-2002-0046,Maranhão,Joildo,,,normal,RSSSF
-2002-0046,Maranhão,Cl�udio Andr�,,,normal,RSSSF
-2002-0046,Maranhão,Nando,,,normal,RSSSF
-2002-0046,Maranhão,J�nior Neg�o,,,normal,RSSSF
-2002-0046,Maranhão,Pelezinho,,,normal,RSSSF
-2002-0047,Caxiense,Aldrino,,,normal,RSSSF
-2002-0047,Santa Inês,Ad�o,,,normal,RSSSF
-2002-0047,Santa Inês,Kelson,,,normal,RSSSF
-2002-0047,Santa Inês,Pisa,,,normal,RSSSF
-2002-0048,São Bento-MA,Edinho,,,normal,RSSSF
-2002-0049,Sampaio Corrêa,Odemilson,,,normal,RSSSF
-2002-0049,Sampaio Corrêa,Maraj�,,,normal,RSSSF
-2002-0049,Sampaio Corrêa,Gilson,,,normal,RSSSF
+2002-0047,Maranhão,Joildo,,,normal,RSSSF
+2002-0047,Maranhão,Cl�udio Andr�,,,normal,RSSSF
+2002-0047,Maranhão,Nando,,,normal,RSSSF
+2002-0047,Maranhão,J�nior Neg�o,,,normal,RSSSF
+2002-0047,Maranhão,Pelezinho,,,normal,RSSSF
+2002-0048,Caxiense,Aldrino,,,normal,RSSSF
+2002-0048,Santa Inês,Ad�o,,,normal,RSSSF
+2002-0048,Santa Inês,Kelson,,,normal,RSSSF
+2002-0048,Santa Inês,Pisa,,,normal,RSSSF
+2002-0049,São Bento-MA,Edinho,,,normal,RSSSF
+2002-0050,Sampaio Corrêa,Odemilson,,,normal,RSSSF
+2002-0050,Sampaio Corrêa,Maraj�,,,normal,RSSSF
+2002-0050,Sampaio Corrêa,Gilson,,,normal,RSSSF
 2002-0054,São Bento-MA,Edinho,,,normal,RSSSF
 2002-0054,São Bento-MA,Rudinei,,,normal,RSSSF
 2002-0069,Moto Club,Sidicley,,,normal,RSSSF
@@ -486,15 +486,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0131,Santa Inês,Jean,,,normal,RSSSF
 2002-0131,Santa Inês,Piza,,,normal,RSSSF
 2002-0131,Santa Inês,Kelson/PEN,,,normal,RSSSF
-2002-0132,Santa Inês,Sarar�,,,penalti,RSSSF
-2002-0132,Santa Inês,Tony,,,normal,RSSSF
-2002-0132,Moto Club,Cl�ber,,,normal,RSSSF
-2002-0133,Moto Club,Leandro,,,normal,RSSSF
-2002-0133,Moto Club,Leandro,,,normal,RSSSF
-2002-0133,Moto Club,Leco,,,normal,RSSSF
-2002-0133,Moto Club,Leco,,,normal,RSSSF
-2002-0133,Santa Inês,Iata,,,normal,RSSSF
-2002-0133,Santa Inês,Sarar�,,,normal,RSSSF
+2002-0132,Moto Club,Leandro,,,normal,RSSSF
+2002-0132,Moto Club,Leandro,,,normal,RSSSF
+2002-0132,Moto Club,Leco,,,normal,RSSSF
+2002-0132,Moto Club,Leco,,,normal,RSSSF
+2002-0132,Santa Inês,Iata,,,normal,RSSSF
+2002-0132,Santa Inês,Sarar�,,,normal,RSSSF
+2002-0133,Santa Inês,Sarar�,,,penalti,RSSSF
+2002-0133,Santa Inês,Tony,,,normal,RSSSF
+2002-0133,Moto Club,Cl�ber,,,normal,RSSSF
 2002-0134,Sampaio Corrêa,Silva,,,normal,RSSSF
 2002-0134,Sampaio Corrêa,Alex Paulista,,,normal,RSSSF
 2002-0134,Moto Club,Leandro,,,normal,RSSSF
@@ -916,29 +916,29 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0070,São Bento-MA,Hilton,10,,normal,RSSSF
 2004-0070,São Bento-MA,Cicinho,87,,normal,RSSSF
 2004-0070,Chapadinha,Roberto Barros,30,,normal,RSSSF
-2004-0071,Viana,Marcélyo,32,,normal,RSSSF
-2004-0071,Viana,Marcélyo,48,,normal,RSSSF
-2004-0071,Caxiense,Max,27,,normal,RSSSF
-2004-0072,Moto Club,Zé Raimundo,15,,normal,RSSSF
-2004-0073,Santa Inês,Kelson,45,,normal,RSSSF
-2004-0073,Santa Inês,Hilderlando,55,,normal,RSSSF
-2004-0073,Maranhão,Arcinho,41,,normal,RSSSF
-2004-0074,Moto Club,Marcinho,34,,normal,RSSSF
-2004-0074,Moto Club,Zé Raimundo,35,,normal,RSSSF
-2004-0074,Moto Club,Cosme,71,,normal,RSSSF
-2004-0074,Moto Club,William,79,,normal,RSSSF
-2004-0074,Santa Inês,Hilderlando,72,,normal,RSSSF
-2004-0075,Caxiense,Daniel,58,,normal,RSSSF
-2004-0075,Maranhão,Dilton,55,,normal,RSSSF
-2004-0075,Maranhão,Renato,68,,normal,RSSSF
-2004-0076,Maranhão,Lenilson,26,,normal,RSSSF
-2004-0076,Maranhão,Lenilson,72,,normal,RSSSF
-2004-0076,Maranhão,Humberto,52,,normal,RSSSF
-2004-0076,Viana,Icatu,78,,normal,RSSSF
-2004-0077,Santa Inês,Hilderlando,,,normal,RSSSF
-2004-0077,Santa Inês,Hilderlando,,,normal,RSSSF
-2004-0078,Santa Inês,Hilderlando,35,,normal,RSSSF
-2004-0078,Santa Inês,Cleuton,38,,normal,RSSSF
+2004-0071,Moto Club,Zé Raimundo,15,,normal,RSSSF
+2004-0072,Santa Inês,Kelson,45,,normal,RSSSF
+2004-0072,Santa Inês,Hilderlando,55,,normal,RSSSF
+2004-0072,Maranhão,Arcinho,41,,normal,RSSSF
+2004-0073,Moto Club,Marcinho,34,,normal,RSSSF
+2004-0073,Moto Club,Zé Raimundo,35,,normal,RSSSF
+2004-0073,Moto Club,Cosme,71,,normal,RSSSF
+2004-0073,Moto Club,William,79,,normal,RSSSF
+2004-0073,Santa Inês,Hilderlando,72,,normal,RSSSF
+2004-0074,Caxiense,Daniel,58,,normal,RSSSF
+2004-0074,Maranhão,Dilton,55,,normal,RSSSF
+2004-0074,Maranhão,Renato,68,,normal,RSSSF
+2004-0075,Maranhão,Lenilson,26,,normal,RSSSF
+2004-0075,Maranhão,Lenilson,72,,normal,RSSSF
+2004-0075,Maranhão,Humberto,52,,normal,RSSSF
+2004-0075,Viana,Icatu,78,,normal,RSSSF
+2004-0076,Santa Inês,Hilderlando,,,normal,RSSSF
+2004-0076,Santa Inês,Hilderlando,,,normal,RSSSF
+2004-0077,Santa Inês,Hilderlando,35,,normal,RSSSF
+2004-0077,Santa Inês,Cleuton,38,,normal,RSSSF
+2004-0078,Viana,Marcélyo,32,,normal,RSSSF
+2004-0078,Viana,Marcélyo,48,,normal,RSSSF
+2004-0078,Caxiense,Max,27,,normal,RSSSF
 2004-0079,Moto Club,Cacá,2,,normal,RSSSF
 2004-0079,Moto Club,Zé Raimundo,19,,normal,RSSSF
 2004-0079,Moto Club,Zé Raimundo,45,1,normal,RSSSF
@@ -984,102 +984,102 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0089,Moto Club,Róbson,66,,normal,RSSSF
 2004-0089,Moto Club,Róbson,76,,normal,RSSSF
 2004-0090,Caxiense,Ferreira,33,,normal,RSSSF
-2005-0001,Imperatriz,Rubsen,89,,normal,RSSSF
-2005-0001,Sampaio Corrêa,Beto,31,,normal,RSSSF
-2005-0002,Moto Club,Zé Raimundo,90,1,normal,RSSSF
-2005-0003,Chapadinha,Toinho Cortez,11,,normal,RSSSF
-2005-0003,Chapadinha,Curuca,75,,penalti,RSSSF
-2005-0003,Santa Inês,Jamilson,60,,normal,RSSSF
-2005-0004,Sampaio Corrêa,Renato,75,,normal,RSSSF
-2005-0005,Comerciário,Gil,14,,normal,RSSSF
-2005-0005,Comerciário,Neto,90,,penalti,RSSSF
-2005-0006,Chapadinha,Curuca,65,,normal,RSSSF
-2005-0007,Sampaio Corrêa,Márcio Costa,14,,normal,RSSSF
-2005-0007,Sampaio Corrêa,Bill,60,,normal,RSSSF
-2005-0007,Imperatriz,Lindoval,22,,normal,RSSSF
-2005-0008,Santa Inês,Diomedes,20,,normal,RSSSF
-2005-0008,Maranhão,Rafael,82,,normal,RSSSF
-2005-0009,Sampaio Corrêa,Ramires,62,,normal,RSSSF
-2005-0009,Sampaio Corrêa,Beto,66,,normal,RSSSF
-2005-0009,Sampaio Corrêa,Valber,75,,normal,RSSSF
-2005-0010,Imperatriz,Lindoval,8,,normal,RSSSF
-2005-0010,Imperatriz,Lindoval,55,,penalti,RSSSF
-2005-0010,Imperatriz,Rubsen,36,,penalti,RSSSF
-2005-0010,Santa Inês,Junior Maranhense,27,,normal,RSSSF
-2005-0010,Santa Inês,Iata,30,,normal,RSSSF
-2005-0011,Moto Club,Paulo César,35,,penalti,RSSSF
-2005-0011,Moto Club,Marcinho,66,,normal,RSSSF
-2005-0011,Moto Club,Samu,85,,normal,RSSSF
-2005-0012,Imperatriz,Jurinha,58,,normal,RSSSF
-2005-0013,Chapadinha,Cícero,90,2,normal,RSSSF
-2005-0013,Sampaio Corrêa,Renato,32,,normal,RSSSF
-2005-0014,Maranhão,Pedro Recife,,,normal,RSSSF
-2005-0014,Americano-MA,Hans Muller,54,,normal,RSSSF
-2005-0014,Americano-MA,Jadinho,68,,normal,RSSSF
-2005-0014,Americano-MA,David,88,,normal,RSSSF
-2005-0015,Comerciário,Gil,17,,normal,RSSSF
-2005-0015,Chapadinha,Toinho Cortez,52,,normal,RSSSF
-2005-0016,Americano-MA,Zidante,,,normal,RSSSF
-2005-0016,Americano-MA,Beto,,,normal,RSSSF
-2005-0016,Americano-MA,Cleyton,,,normal,RSSSF
-2005-0016,Imperatriz,Lindoval,,,normal,RSSSF
-2005-0016,Imperatriz,Lindoval,,,normal,RSSSF
-2005-0017,Maranhão,Betinho,63,,penalti,RSSSF
-2005-0017,Sampaio Corrêa,Bill,49,,penalti,RSSSF
-2005-0017,Sampaio Corrêa,Bill,56,,normal,RSSSF
-2005-0018,Imperatriz,Lindoval,18,,normal,RSSSF
-2005-0018,Imperatriz,Lindoval,36,,normal,RSSSF
-2005-0018,Imperatriz,Lindoval,74,,normal,RSSSF
-2005-0018,Imperatriz,Lindoval,90,4,penalti,RSSSF
-2005-0018,Comerciário,Marlon,14,,normal,RSSSF
-2005-0019,Maranhão,Fabricio,75,,normal,RSSSF
-2005-0020,Santa Inês,Kelson,4,,normal,RSSSF
-2005-0020,Santa Inês,Kelson,39,,normal,RSSSF
-2005-0020,Sampaio Corrêa,Kléo,1,,normal,RSSSF
-2005-0020,Sampaio Corrêa,Carazinho,34,,normal,RSSSF
-2005-0020,Sampaio Corrêa,China,60,,normal,RSSSF
-2005-0020,Sampaio Corrêa,Bill,90,1,normal,RSSSF
-2005-0021,Americano-MA,David,,,normal,RSSSF
-2005-0021,Americano-MA,David,,,normal,RSSSF
-2005-0021,Americano-MA,David,,,normal,RSSSF
-2005-0022,Moto Club,Samu,24,,normal,RSSSF
-2005-0022,Moto Club,Samu,68,,normal,RSSSF
-2005-0022,Moto Club,Juninho Pinheirense,58,,normal,RSSSF
-2005-0022,Moto Club,Cacá,76,,normal,RSSSF
-2005-0022,Moto Club,Cacá,79,,penalti,RSSSF
-2005-0022,Santa Inês,Kelson,64,,penalti,RSSSF
-2005-0022,Santa Inês,Kelson,81,,penalti,RSSSF
-2005-0023,Moto Club,Samu,42,,normal,RSSSF
-2005-0024,Maranhão,Marcelo,62,,normal,RSSSF
-2005-0024,Maranhão,Jardel,82,,normal,RSSSF
-2005-0025,Comerciário,Gil,1,,normal,RSSSF
-2005-0025,Comerciário,Claydivan,65,,normal,RSSSF
-2005-0025,Santa Inês,Kelson p,56,,normal,RSSSF
-2005-0025,Santa Inês,Zezinho,48,,normal,RSSSF
-2005-0026,Maranhão,Arcinho,29,,normal,RSSSF
-2005-0026,Maranhão,Joildo,68,,normal,RSSSF
-2005-0026,Imperatriz,Diná,46,,normal,RSSSF
-2005-0027,Santa Inês,Marcelinho,2,,normal,RSSSF
-2005-0027,Santa Inês,Zezinho,5,,normal,RSSSF
-2005-0027,Santa Inês,Agleidson,70,,normal,RSSSF
-2005-0027,Americano-MA,Damião,36,,normal,RSSSF
-2005-0028,Chapadinha,Berimbau,12,,penalti,RSSSF
-2005-0028,Chapadinha,Hiltinho,89,,normal,RSSSF
-2005-0028,Chapadinha,Osvaldo,90,3,normal,RSSSF
-2005-0028,Imperatriz,Lindoval,62,,normal,RSSSF
-2005-0029,Moto Club,Mário Júnior,1,,normal,RSSSF
-2005-0030,Chapadinha,Júnior,3,,normal,RSSSF
-2005-0030,Chapadinha,Toinho Cortez,70,,normal,RSSSF
-2005-0032,Sampaio Corrêa,Kléo,35,,normal,RSSSF
-2005-0032,Sampaio Corrêa,Kléo,37,,normal,RSSSF
-2005-0032,Sampaio Corrêa,Leandro Baggio,50,,normal,RSSSF
-2005-0032,Santa Inês,Firmino,42,,normal,RSSSF
-2005-0032,Santa Inês,Kelson,62,,penalti,RSSSF
-2005-0034,Moto Club,Jean Marcelo,39,,normal,RSSSF
-2005-0035,Americano-MA,David,87,,normal,RSSSF
-2005-0035,Americano-MA,Edivaldo,90,,normal,RSSSF
-2005-0035,Maranhão,Diones,17,,normal,RSSSF
-2005-0035,Maranhão,Aleandro,27,,normal,RSSSF
+2005-0001,Moto Club,Zé Raimundo,90,1,normal,RSSSF
+2005-0002,Chapadinha,Toinho Cortez,11,,normal,RSSSF
+2005-0002,Chapadinha,Curuca,75,,penalti,RSSSF
+2005-0002,Santa Inês,Jamilson,60,,normal,RSSSF
+2005-0003,Sampaio Corrêa,Renato,75,,normal,RSSSF
+2005-0004,Comerciário,Gil,14,,normal,RSSSF
+2005-0004,Comerciário,Neto,90,,penalti,RSSSF
+2005-0005,Chapadinha,Curuca,65,,normal,RSSSF
+2005-0006,Sampaio Corrêa,Márcio Costa,14,,normal,RSSSF
+2005-0006,Sampaio Corrêa,Bill,60,,normal,RSSSF
+2005-0006,Imperatriz,Lindoval,22,,normal,RSSSF
+2005-0007,Santa Inês,Diomedes,20,,normal,RSSSF
+2005-0007,Maranhão,Rafael,82,,normal,RSSSF
+2005-0008,Sampaio Corrêa,Ramires,62,,normal,RSSSF
+2005-0008,Sampaio Corrêa,Beto,66,,normal,RSSSF
+2005-0008,Sampaio Corrêa,Valber,75,,normal,RSSSF
+2005-0009,Imperatriz,Lindoval,8,,normal,RSSSF
+2005-0009,Imperatriz,Lindoval,55,,penalti,RSSSF
+2005-0009,Imperatriz,Rubsen,36,,penalti,RSSSF
+2005-0009,Santa Inês,Junior Maranhense,27,,normal,RSSSF
+2005-0009,Santa Inês,Iata,30,,normal,RSSSF
+2005-0010,Moto Club,Paulo César,35,,penalti,RSSSF
+2005-0010,Moto Club,Marcinho,66,,normal,RSSSF
+2005-0010,Moto Club,Samu,85,,normal,RSSSF
+2005-0011,Imperatriz,Jurinha,58,,normal,RSSSF
+2005-0012,Chapadinha,Cícero,90,2,normal,RSSSF
+2005-0012,Sampaio Corrêa,Renato,32,,normal,RSSSF
+2005-0013,Maranhão,Pedro Recife,,,normal,RSSSF
+2005-0013,Americano-MA,Hans Muller,54,,normal,RSSSF
+2005-0013,Americano-MA,Jadinho,68,,normal,RSSSF
+2005-0013,Americano-MA,David,88,,normal,RSSSF
+2005-0014,Comerciário,Gil,17,,normal,RSSSF
+2005-0014,Chapadinha,Toinho Cortez,52,,normal,RSSSF
+2005-0015,Americano-MA,Zidante,,,normal,RSSSF
+2005-0015,Americano-MA,Beto,,,normal,RSSSF
+2005-0015,Americano-MA,Cleyton,,,normal,RSSSF
+2005-0015,Imperatriz,Lindoval,,,normal,RSSSF
+2005-0015,Imperatriz,Lindoval,,,normal,RSSSF
+2005-0016,Maranhão,Betinho,63,,penalti,RSSSF
+2005-0016,Sampaio Corrêa,Bill,49,,penalti,RSSSF
+2005-0016,Sampaio Corrêa,Bill,56,,normal,RSSSF
+2005-0017,Imperatriz,Lindoval,18,,normal,RSSSF
+2005-0017,Imperatriz,Lindoval,36,,normal,RSSSF
+2005-0017,Imperatriz,Lindoval,74,,normal,RSSSF
+2005-0017,Imperatriz,Lindoval,90,4,penalti,RSSSF
+2005-0017,Comerciário,Marlon,14,,normal,RSSSF
+2005-0018,Maranhão,Fabricio,75,,normal,RSSSF
+2005-0019,Santa Inês,Kelson,4,,normal,RSSSF
+2005-0019,Santa Inês,Kelson,39,,normal,RSSSF
+2005-0019,Sampaio Corrêa,Kléo,1,,normal,RSSSF
+2005-0019,Sampaio Corrêa,Carazinho,34,,normal,RSSSF
+2005-0019,Sampaio Corrêa,China,60,,normal,RSSSF
+2005-0019,Sampaio Corrêa,Bill,90,1,normal,RSSSF
+2005-0020,Americano-MA,David,,,normal,RSSSF
+2005-0020,Americano-MA,David,,,normal,RSSSF
+2005-0020,Americano-MA,David,,,normal,RSSSF
+2005-0021,Moto Club,Samu,24,,normal,RSSSF
+2005-0021,Moto Club,Samu,68,,normal,RSSSF
+2005-0021,Moto Club,Juninho Pinheirense,58,,normal,RSSSF
+2005-0021,Moto Club,Cacá,76,,normal,RSSSF
+2005-0021,Moto Club,Cacá,79,,penalti,RSSSF
+2005-0021,Santa Inês,Kelson,64,,penalti,RSSSF
+2005-0021,Santa Inês,Kelson,81,,penalti,RSSSF
+2005-0022,Moto Club,Samu,42,,normal,RSSSF
+2005-0023,Maranhão,Marcelo,62,,normal,RSSSF
+2005-0023,Maranhão,Jardel,82,,normal,RSSSF
+2005-0024,Comerciário,Gil,1,,normal,RSSSF
+2005-0024,Comerciário,Claydivan,65,,normal,RSSSF
+2005-0024,Santa Inês,Kelson p,56,,normal,RSSSF
+2005-0024,Santa Inês,Zezinho,48,,normal,RSSSF
+2005-0025,Maranhão,Arcinho,29,,normal,RSSSF
+2005-0025,Maranhão,Joildo,68,,normal,RSSSF
+2005-0025,Imperatriz,Diná,46,,normal,RSSSF
+2005-0026,Santa Inês,Marcelinho,2,,normal,RSSSF
+2005-0026,Santa Inês,Zezinho,5,,normal,RSSSF
+2005-0026,Santa Inês,Agleidson,70,,normal,RSSSF
+2005-0026,Americano-MA,Damião,36,,normal,RSSSF
+2005-0027,Chapadinha,Berimbau,12,,penalti,RSSSF
+2005-0027,Chapadinha,Hiltinho,89,,normal,RSSSF
+2005-0027,Chapadinha,Osvaldo,90,3,normal,RSSSF
+2005-0027,Imperatriz,Lindoval,62,,normal,RSSSF
+2005-0028,Moto Club,Mário Júnior,1,,normal,RSSSF
+2005-0029,Chapadinha,Júnior,3,,normal,RSSSF
+2005-0029,Chapadinha,Toinho Cortez,70,,normal,RSSSF
+2005-0031,Sampaio Corrêa,Kléo,35,,normal,RSSSF
+2005-0031,Sampaio Corrêa,Kléo,37,,normal,RSSSF
+2005-0031,Sampaio Corrêa,Leandro Baggio,50,,normal,RSSSF
+2005-0031,Santa Inês,Firmino,42,,normal,RSSSF
+2005-0031,Santa Inês,Kelson,62,,penalti,RSSSF
+2005-0033,Moto Club,Jean Marcelo,39,,normal,RSSSF
+2005-0034,Americano-MA,David,87,,normal,RSSSF
+2005-0034,Americano-MA,Edivaldo,90,,normal,RSSSF
+2005-0034,Maranhão,Diones,17,,normal,RSSSF
+2005-0034,Maranhão,Aleandro,27,,normal,RSSSF
+2005-0035,Imperatriz,Rubsen,89,,normal,RSSSF
+2005-0035,Sampaio Corrêa,Beto,31,,normal,RSSSF
 2005-0037,Maranhão,Diones,31,,normal,RSSSF
 2005-0037,Chapadinha,Toinho Cortez,5,,normal,RSSSF
 2005-0038,Santa Inês,Zezinho,18,,normal,RSSSF
@@ -1470,59 +1470,59 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0026,Itinga,Thiaguinho,,,normal,RSSSF
 2008-0027,Moto Club,Roni,,,normal,RSSSF
 2008-0027,Moto Club,Douglas,,,normal,RSSSF
-2008-0028,Maranhão,Edgar,,,normal,RSSSF
-2008-0028,Maranhão,Neto,,,normal,RSSSF
-2008-0030,Imperatriz,Somália,,,normal,RSSSF
-2008-0030,Imperatriz,Lindoval,,,normal,RSSSF
-2008-0030,Imperatriz,Valdanes,,,normal,RSSSF
-2008-0030,Imperatriz,Valdanes,,,normal,RSSSF
-2008-0030,Imperatriz,Valdanes,,,normal,RSSSF
-2008-0030,Luminense,Ricardo Lima,,,normal,RSSSF
-2008-0030,Luminense,Davi,,,normal,RSSSF
-2008-0031,Moto Club,Tilão,,,normal,RSSSF
-2008-0031,Sampaio Corrêa,Toninho,,,normal,RSSSF
-2008-0032,Sampaio Corrêa,Bimba,,,normal,RSSSF
-2008-0032,Sampaio Corrêa,Édson Baiano,,,normal,RSSSF
-2008-0032,Sampaio Corrêa,Ivanzinho,,,normal,RSSSF
-2008-0032,São José-MA,Carlinhos,,,normal,RSSSF
-2008-0033,Itinga,Anderson,,,normal,RSSSF
-2008-0033,Moto Club,Rigo,,,normal,RSSSF
-2008-0033,Moto Club,Douglas,,,normal,RSSSF
-2008-0033,Moto Club,Misael,,,normal,RSSSF
-2008-0034,Chapadinha,Arnaldo Carioca,,,normal,RSSSF
-2008-0034,São José-MA,Carlinhos,,,normal,RSSSF
-2008-0034,São José-MA,Jack Jones,,,normal,RSSSF
-2008-0034,São José-MA,Galvan,,,normal,RSSSF
-2008-0035,Nacional-MA,Gilson,,,normal,RSSSF
-2008-0035,Imperatriz,Somália,,,normal,RSSSF
-2008-0036,Bacabal,Alex Mineiro,,,normal,RSSSF
-2008-0037,Sampaio Corrêa,Toninho,,,normal,RSSSF
-2008-0037,Maranhão,Raimundinho,,,normal,RSSSF
-2008-0037,Maranhão,Róbson,,,normal,RSSSF
-2008-0037,Maranhão,Jean Maranhense,,,normal,RSSSF
-2008-0038,Moto Club,Josivan,,,normal,RSSSF
-2008-0038,Moto Club,Márcio Machado,,,normal,RSSSF
-2008-0038,Moto Club,Rigo,,,normal,RSSSF
-2008-0038,Bacabal,Clodoaldo,,,normal,RSSSF
-2008-0039,Sampaio Corrêa,Ernandes,,,normal,RSSSF
-2008-0039,Sampaio Corrêa,Ivanzinho,,,normal,RSSSF
-2008-0039,Itinga,Leandro,,,normal,RSSSF
-2008-0040,Maranhão,Róbson,,,normal,RSSSF
-2008-0040,Moto Club,Márcio Machado,,,normal,RSSSF
-2008-0041,São José-MA,Kaká,,,normal,RSSSF
-2008-0041,São José-MA,Galvan,,,normal,RSSSF
-2008-0041,Imperatriz,Valdanes,,,normal,RSSSF
-2008-0041,Imperatriz,Valdanes,,,normal,RSSSF
-2008-0041,Imperatriz,Valdanes,,,normal,RSSSF
-2008-0042,Nacional-MA,Adílio,,,normal,RSSSF
-2008-0043,Imperatriz,Lindoval,,,normal,RSSSF
-2008-0043,Imperatriz,Lindoval,,,normal,RSSSF
-2008-0043,Imperatriz,Fabinho Paulista,,,normal,RSSSF
-2008-0043,Imperatriz,Fabinho Paulista,,,normal,RSSSF
-2008-0043,Chapadinha,Cortez,,,normal,RSSSF
-2008-0044,Luminense,Arnaldo Vieira,,,normal,RSSSF
-2008-0044,Luminense,Germano,,,normal,RSSSF
-2008-0044,Chapadinha,Evandro,,,normal,RSSSF
+2008-0028,Luminense,Arnaldo Vieira,,,normal,RSSSF
+2008-0028,Luminense,Germano,,,normal,RSSSF
+2008-0028,Chapadinha,Evandro,,,normal,RSSSF
+2008-0029,Maranhão,Edgar,,,normal,RSSSF
+2008-0029,Maranhão,Neto,,,normal,RSSSF
+2008-0031,Imperatriz,Somália,,,normal,RSSSF
+2008-0031,Imperatriz,Lindoval,,,normal,RSSSF
+2008-0031,Imperatriz,Valdanes,,,normal,RSSSF
+2008-0031,Imperatriz,Valdanes,,,normal,RSSSF
+2008-0031,Imperatriz,Valdanes,,,normal,RSSSF
+2008-0031,Luminense,Ricardo Lima,,,normal,RSSSF
+2008-0031,Luminense,Davi,,,normal,RSSSF
+2008-0032,Moto Club,Tilão,,,normal,RSSSF
+2008-0032,Sampaio Corrêa,Toninho,,,normal,RSSSF
+2008-0033,Sampaio Corrêa,Bimba,,,normal,RSSSF
+2008-0033,Sampaio Corrêa,Édson Baiano,,,normal,RSSSF
+2008-0033,Sampaio Corrêa,Ivanzinho,,,normal,RSSSF
+2008-0033,São José-MA,Carlinhos,,,normal,RSSSF
+2008-0034,Itinga,Anderson,,,normal,RSSSF
+2008-0034,Moto Club,Rigo,,,normal,RSSSF
+2008-0034,Moto Club,Douglas,,,normal,RSSSF
+2008-0034,Moto Club,Misael,,,normal,RSSSF
+2008-0035,Chapadinha,Arnaldo Carioca,,,normal,RSSSF
+2008-0035,São José-MA,Carlinhos,,,normal,RSSSF
+2008-0035,São José-MA,Jack Jones,,,normal,RSSSF
+2008-0035,São José-MA,Galvan,,,normal,RSSSF
+2008-0036,Nacional-MA,Gilson,,,normal,RSSSF
+2008-0036,Imperatriz,Somália,,,normal,RSSSF
+2008-0037,Bacabal,Alex Mineiro,,,normal,RSSSF
+2008-0038,Sampaio Corrêa,Toninho,,,normal,RSSSF
+2008-0038,Maranhão,Raimundinho,,,normal,RSSSF
+2008-0038,Maranhão,Róbson,,,normal,RSSSF
+2008-0038,Maranhão,Jean Maranhense,,,normal,RSSSF
+2008-0039,Moto Club,Josivan,,,normal,RSSSF
+2008-0039,Moto Club,Márcio Machado,,,normal,RSSSF
+2008-0039,Moto Club,Rigo,,,normal,RSSSF
+2008-0039,Bacabal,Clodoaldo,,,normal,RSSSF
+2008-0040,Sampaio Corrêa,Ernandes,,,normal,RSSSF
+2008-0040,Sampaio Corrêa,Ivanzinho,,,normal,RSSSF
+2008-0040,Itinga,Leandro,,,normal,RSSSF
+2008-0041,Maranhão,Róbson,,,normal,RSSSF
+2008-0041,Moto Club,Márcio Machado,,,normal,RSSSF
+2008-0042,São José-MA,Kaká,,,normal,RSSSF
+2008-0042,São José-MA,Galvan,,,normal,RSSSF
+2008-0042,Imperatriz,Valdanes,,,normal,RSSSF
+2008-0042,Imperatriz,Valdanes,,,normal,RSSSF
+2008-0042,Imperatriz,Valdanes,,,normal,RSSSF
+2008-0043,Nacional-MA,Adílio,,,normal,RSSSF
+2008-0044,Imperatriz,Lindoval,,,normal,RSSSF
+2008-0044,Imperatriz,Lindoval,,,normal,RSSSF
+2008-0044,Imperatriz,Fabinho Paulista,,,normal,RSSSF
+2008-0044,Imperatriz,Fabinho Paulista,,,normal,RSSSF
+2008-0044,Chapadinha,Cortez,,,normal,RSSSF
 2008-0046,Itinga,Édson Martins,,,normal,RSSSF
 2008-0046,Itinga,Leomar,,,normal,RSSSF
 2008-0047,Bacabal,Tico Mineiro,,,normal,RSSSF
@@ -1586,23 +1586,23 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0074,Maranhão,Diones,,,normal,RSSSF
 2008-0075,Imperatriz,Lindoval,,,normal,RSSSF
 2008-0075,Nacional-MA,Gilson Costa,,,normal,RSSSF
-2008-0076,Sampaio Corrêa,Zé Augusto,,,normal,RSSSF
-2008-0077,Nacional-MA,Adilio,,,normal,RSSSF
-2008-0078,Moto Club,Misael,,,normal,RSSSF
-2008-0078,Maranhão,Robson,,,normal,RSSSF
-2008-0079,Imperatriz,Rubsen,,,normal,RSSSF
-2008-0079,Imperatriz,Lindoval,,,normal,RSSSF
-2008-0079,São José-MA,Valbson,,,normal,RSSSF
-2008-0079,São José-MA,Grafite,,,normal,RSSSF
-2008-0079,São José-MA,Carabina,,,normal,RSSSF
-2008-0080,São José-MA,Juninho,,,normal,RSSSF
-2008-0080,São José-MA,Jack Jones,,,normal,RSSSF
-2008-0080,São José-MA,Jack Jones,,,normal,RSSSF
-2008-0080,Chapadinha,Flavio,,,normal,RSSSF
-2008-0080,Chapadinha,Carlão,,,normal,RSSSF
-2008-0082,Moto Club,Douglas,,,normal,RSSSF
-2008-0082,Moto Club,Douglas,,,normal,RSSSF
-2008-0082,Moto Club,Carlos Lima,,,normal,RSSSF
+2008-0076,São José-MA,Juninho,,,normal,RSSSF
+2008-0076,São José-MA,Jack Jones,,,normal,RSSSF
+2008-0076,São José-MA,Jack Jones,,,normal,RSSSF
+2008-0076,Chapadinha,Flavio,,,normal,RSSSF
+2008-0076,Chapadinha,Carlão,,,normal,RSSSF
+2008-0078,Moto Club,Douglas,,,normal,RSSSF
+2008-0078,Moto Club,Douglas,,,normal,RSSSF
+2008-0078,Moto Club,Carlos Lima,,,normal,RSSSF
+2008-0080,Sampaio Corrêa,Zé Augusto,,,normal,RSSSF
+2008-0081,Nacional-MA,Adilio,,,normal,RSSSF
+2008-0082,Moto Club,Misael,,,normal,RSSSF
+2008-0082,Maranhão,Robson,,,normal,RSSSF
+2008-0083,Imperatriz,Rubsen,,,normal,RSSSF
+2008-0083,Imperatriz,Lindoval,,,normal,RSSSF
+2008-0083,São José-MA,Valbson,,,normal,RSSSF
+2008-0083,São José-MA,Grafite,,,normal,RSSSF
+2008-0083,São José-MA,Carabina,,,normal,RSSSF
 2008-0084,Imperatriz,Édson,,,normal,RSSSF
 2008-0084,Imperatriz,Lindoval,,,normal,RSSSF
 2008-0084,Imperatriz,Rubsen,,,normal,RSSSF
@@ -1656,12 +1656,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0099,Sampaio Corrêa,Ernandes,,,normal,RSSSF
 2008-0099,Sampaio Corrêa,Cristiano,,,normal,RSSSF
 2008-0099,Sampaio Corrêa,Leandro,,,normal,RSSSF
-2008-0100,Moto Club,Mimica,,,normal,RSSSF
-2008-0100,Sampaio Corrêa,Robinho,,,normal,RSSSF
-2008-0100,Sampaio Corrêa,Marcelo Mendes,,,normal,RSSSF
-2008-0101,Sampaio Corrêa,Paulo César,,,normal,RSSSF
-2008-0101,Moto Club,Carlos Lima,,,normal,RSSSF
-2008-0101,Moto Club,Gabriel,,,normal,RSSSF
+2008-0100,Sampaio Corrêa,Paulo César,,,normal,RSSSF
+2008-0100,Moto Club,Carlos Lima,,,normal,RSSSF
+2008-0100,Moto Club,Gabriel,,,normal,RSSSF
+2008-0101,Moto Club,Mimica,,,normal,RSSSF
+2008-0101,Sampaio Corrêa,Robinho,,,normal,RSSSF
+2008-0101,Sampaio Corrêa,Marcelo Mendes,,,normal,RSSSF
 2008-0103,Sampaio Corrêa,Ernandes,,,normal,RSSSF
 2008-0103,Sampaio Corrêa,Ernandes,,,normal,RSSSF
 2008-0104,Moto Club,Douglas,,,normal,RSSSF
@@ -1670,12 +1670,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0105,Moto Club,Gabriel,,,normal,RSSSF
 2009-0002,Moto Club,Jean Carioca,19,,normal,RSSSF
 2009-0002,IAPE,Róbson,17,,normal,RSSSF
-2009-0004,Sampaio Corrêa,Juninho,83,,normal,RSSSF
-2009-0004,IAPE,Junior Maranhão,47,,normal,RSSSF
-2009-0005,São José-MA,Glaisson,27,,normal,RSSSF
-2009-0005,São José-MA,Kleo,30,,normal,RSSSF
-2009-0005,IAPE,Kena,28,,normal,RSSSF
-2009-0006,Sampaio Corrêa,Tico Mineiro,43,,normal,RSSSF
+2009-0003,Sampaio Corrêa,Juninho,83,,normal,RSSSF
+2009-0003,IAPE,Junior Maranhão,47,,normal,RSSSF
+2009-0004,São José-MA,Glaisson,27,,normal,RSSSF
+2009-0004,São José-MA,Kleo,30,,normal,RSSSF
+2009-0004,IAPE,Kena,28,,normal,RSSSF
+2009-0005,Sampaio Corrêa,Tico Mineiro,43,,normal,RSSSF
+2009-0006,Moto Club,Domicio,49,,normal,RSSSF
+2009-0006,São José-MA,Ari,52,,normal,RSSSF
+2009-0006,São José-MA,Kleo,69,,normal,RSSSF
 2009-0007,Maranhão,Edgar,10,,penalti,RSSSF
 2009-0007,Maranhão,Edgar,23,,normal,RSSSF
 2009-0007,Maranhão,Edgar,37,,penalti,RSSSF
@@ -1702,145 +1705,142 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0014,Moto Club,Dyego Sousa,70,,normal,RSSSF
 2009-0014,São José-MA,Carlinhos Silva,3,,normal,RSSSF
 2009-0014,São José-MA,Cláudio André,79,,normal,RSSSF
-2009-0015,Moto Club,Domicio,49,,normal,RSSSF
-2009-0015,São José-MA,Ari,52,,normal,RSSSF
-2009-0015,São José-MA,Kleo,69,,normal,RSSSF
-2009-0016,Moto Club,Grafitti,45,2,normal,RSSSF
-2009-0016,Moto Club,Dyego Sousa,88,,normal,RSSSF
-2009-0017,IAPE,Kena,31,,normal,RSSSF
-2009-0017,IAPE,Jonatan,69,,penalti,RSSSF
-2009-0017,São José-MA,Cláudio André,46,,normal,RSSSF
-2009-0017,São José-MA,Carlinhos Silva,60,,normal,RSSSF
-2009-0018,Maranhão,Edgar,14,,normal,RSSSF
-2009-0019,São José-MA,Carabina,3,,normal,RSSSF
-2009-0019,São José-MA,Carlinhos Silva,49,,normal,RSSSF
-2009-0019,Maranhão,David,52,,normal,RSSSF
-2009-0019,Maranhão,Lucas,65,,normal,RSSSF
-2009-0019,Maranhão,Jader,75,,normal,RSSSF
-2009-0019,Maranhão,Clayton Cearense,85,,normal,RSSSF
-2009-0020,IAPE,Jouberth,69,,normal,RSSSF
-2009-0021,Sampaio Corrêa,Tiago Miracema,27,,normal,RSSSF
-2009-0021,Sampaio Corrêa,Tiago Miracema,57,,normal,RSSSF
-2009-0022,Imperatriz,Jhames,50,,normal,RSSSF
-2009-0023,Nacional-MA,Adílio,23,,normal,RSSSF
-2009-0023,JV Lideral,Valdanes,61,,normal,RSSSF
-2009-0023,JV Lideral,Bruno,86,,normal,RSSSF
-2009-0023,JV Lideral,Romarinho,89,,normal,RSSSF
-2009-0024,JV Lideral,Romarinho,52,,normal,RSSSF
-2009-0024,JV Lideral,Toninho,75,,normal,RSSSF
-2009-0024,JV Lideral,Toninho,86,,normal,RSSSF
-2009-0024,Bacabal,Gil Bala,44,,penalti,RSSSF
-2009-0025,Nacional-MA,Hilderlando,10,,normal,RSSSF
-2009-0025,Nacional-MA,Hilderlando,30,,normal,RSSSF
-2009-0026,Imperatriz,Jhames,19,,normal,RSSSF
-2009-0026,Imperatriz,Jhames,49,,normal,RSSSF
-2009-0027,Itinga,Leivinha,12,,normal,RSSSF
-2009-0027,Bacabal,Sandro,25,,penalti,RSSSF
-2009-0028,Bacabal,Roni,8,,normal,RSSSF
-2009-0028,Imperatriz,Jhames,74,,normal,RSSSF
-2009-0029,Itinga,Adriano,54,,normal,RSSSF
-2009-0029,Itinga,Cléber,63,,normal,RSSSF
-2009-0029,JV Lideral,Romarinho,16,,normal,RSSSF
-2009-0029,JV Lideral,Toninho,45,1,normal,RSSSF
-2009-0029,JV Lideral,Valdanes,53,,normal,RSSSF
-2009-0029,JV Lideral,Valdanes,68,,normal,RSSSF
-2009-0029,JV Lideral,Mazinho,79,,normal,RSSSF
-2009-0030,Nacional-MA,Elano,39,,normal,RSSSF
-2009-0030,Itinga,Rubens,36,,normal,RSSSF
-2009-0031,JV Lideral,Toninho,14,,normal,RSSSF
-2009-0033,Bacabal,André,49,,normal,RSSSF
-2009-0033,Bacabal,André,90,,normal,RSSSF
-2009-0033,Bacabal,Alex Bahia,89,,normal,RSSSF
-2009-0034,JV Lideral,Romarinho,75,,penalti,RSSSF
-2009-0034,JV Lideral,Romarinho,89,,normal,RSSSF
-2009-0034,JV Lideral,Mazinho,90,,normal,RSSSF
-2009-0036,Bacabal,Paulão,44,,normal,RSSSF
-2009-0036,Bacabal,Marcos,70,,normal,RSSSF
-2009-0036,Itinga,Leivinha,8,,normal,RSSSF
-2009-0037,Itinga,John,,,normal,RSSSF
-2009-0037,Nacional-MA,Elano,36,,normal,RSSSF
-2009-0037,Nacional-MA,Café,,,normal,RSSSF
-2009-0037,Nacional-MA,Marcio,,,normal,RSSSF
-2009-0038,JV Lideral,Romarinho,87,,penalti,RSSSF
-2009-0038,JV Lideral,Romarinho,90,,normal,RSSSF
-2009-0038,Nacional-MA,Hiderlando,83,,normal,RSSSF
-2009-0038,Nacional-MA,Elano,85,,normal,RSSSF
-2009-0039,Imperatriz,Lindoval,63,,normal,RSSSF
-2009-0039,Bacabal,Fabio,33,,normal,RSSSF
-2009-0040,Nacional-MA,Max,50,,normal,RSSSF
-2009-0041,JV Lideral,Cosme,49,,normal,RSSSF
-2009-0041,JV Lideral,Toninho,62,,normal,RSSSF
-2009-0041,JV Lideral,Pelezinho,67,,normal,RSSSF
-2009-0042,Imperatriz,Cléber,46,,normal,RSSSF
-2009-0042,São José-MA,Kléo,20,,normal,RSSSF
-2009-0042,São José-MA,Carlinhos Silva,56,,normal,RSSSF
-2009-0042,São José-MA,Carlinhos Silva,61,,normal,RSSSF
-2009-0042,São José-MA,Márcio Oliveira,64,,normal,RSSSF
-2009-0043,Maranhão,Lucas,4,,normal,RSSSF
-2009-0043,JV Lideral,Ismael,54,,normal,RSSSF
-2009-0043,JV Lideral,Rivelino,78,,normal,RSSSF
-2009-0045,JV Lideral,Romarinho,1,,normal,RSSSF
-2009-0045,JV Lideral,Romarinho,48,,normal,RSSSF
-2009-0045,JV Lideral,Toninho,44,,normal,RSSSF
-2009-0045,JV Lideral,Valdanes,64,,normal,RSSSF
-2009-0045,JV Lideral,Rivelino,73,,normal,RSSSF
-2009-0045,Maranhão,Jader,87,,normal,RSSSF
-2009-0046,Imperatriz,Jhames,15,,normal,RSSSF
-2009-0046,Imperatriz,Edson,84,,normal,RSSSF
-2009-0048,IAPE,Jonathan,42,,normal,RSSSF
-2009-0048,JV Lideral,Romarinho,88,,normal,RSSSF
-2009-0048,JV Lideral,Romarinho,90,2,normal,RSSSF
-2009-0049,Maranhão,Alberto,32,,normal,RSSSF
-2009-0049,Maranhão,Jáder,61,,normal,RSSSF
-2009-0049,Nacional-MA,Elano,39,,normal,RSSSF
-2009-0049,Nacional-MA,Paulão,42,,normal,RSSSF
-2009-0051,JV Lideral,Toninho,60,,normal,RSSSF
-2009-0051,JV Lideral,Valdanes,82,,normal,RSSSF
-2009-0051,JV Lideral,Valdanes,88,,normal,RSSSF
-2009-0052,Nacional-MA,Bubu,17,,normal,RSSSF
-2009-0052,Nacional-MA,Adilio,85,,normal,RSSSF
-2009-0052,Nacional-MA,Café,90,1,normal,RSSSF
-2009-0052,Maranhão,Alberto,88,,normal,RSSSF
-2009-0053,Sampaio Corrêa,Celio Codó,52,,normal,RSSSF
-2009-0053,Bacabal,André Cassaco,82,,normal,RSSSF
-2009-0053,Bacabal,André Cassaco,90,4,normal,RSSSF
-2009-0053,Bacabal,Marcos Oliveira,90,1,normal,RSSSF
-2009-0054,Sampaio Corrêa,Tico Mineiro,14,,normal,RSSSF
-2009-0054,Sampaio Corrêa,Tiago Miracema,56,,normal,RSSSF
-2009-0054,Sampaio Corrêa,Tiago Miracema,86,,normal,RSSSF
-2009-0054,JV Lideral,Valdanes,22,,normal,RSSSF
-2009-0054,JV Lideral,Valdanes,80,,normal,RSSSF
-2009-0055,JV Lideral,Marquinhos,37,,normal,RSSSF
-2009-0055,JV Lideral,Toninho,59,,normal,RSSSF
-2009-0056,São José-MA,Carlinhos,56,,penalti,RSSSF
-2009-0056,São José-MA,Gilson,27,,normal,RSSSF
-2009-0056,São José-MA,Kaka,87,,penalti,RSSSF
-2009-0056,Sampaio Corrêa,Tico Mineiro,62,,penalti,RSSSF
-2009-0057,JV Lideral,Cosme,82,,penalti,RSSSF
-2009-0057,Sampaio Corrêa,Daniel Menezes/OG,17,,normal,RSSSF
-2009-0058,Sampaio Corrêa,Tico Mineiro,8,,penalti,RSSSF
-2009-0058,Sampaio Corrêa,Tico Mineiro,58,,penalti,RSSSF
-2009-0058,Sampaio Corrêa,Joildo,38,,normal,RSSSF
-2009-0058,Sampaio Corrêa,Tiago Miracema,64,,normal,RSSSF
-2009-0059,São José-MA,Carlinhos,56,,penalti,RSSSF
-2009-0059,JV Lideral,Toninho,43,,normal,RSSSF
-2009-0060,Bacabal,Alex Bahia,41,,normal,RSSSF
-2009-0060,Bacabal,André Cassaco,55,,normal,RSSSF
-2009-0061,JV Lideral,Pelezinho,27,,normal,RSSSF
-2009-0061,JV Lideral,Toninho,31,,normal,RSSSF
-2009-0061,JV Lideral,Valdanes,72,,normal,RSSSF
-2009-0063,Nacional-MA,Adílio,61,,normal,RSSSF
-2009-0064,JV Lideral,Toninho,40,,normal,RSSSF
-2009-0064,JV Lideral,Romarinho,21,,penalti,RSSSF
-2009-0064,JV Lideral,Romarinho,90,3,normal,RSSSF
-2009-0064,JV Lideral,Valdanes,46,,normal,RSSSF
-2009-0064,Bacabal,André Cassaco,17,,normal,RSSSF
-2009-0064,Bacabal,Fanio,40,,normal,RSSSF
-2009-0065,JV Lideral,Jackson,63,,normal,RSSSF
-2009-0066,JV Lideral,Valdanes,12,,normal,RSSSF
-2009-0067,JV Lideral,Romarinho,28,,normal,RSSSF
-2009-0067,Sampaio Corrêa,Gabriel,32,,normal,RSSSF
-2009-0067,Sampaio Corrêa,Robinho,57,,normal,RSSSF
+2009-0015,Moto Club,Grafitti,45,2,normal,RSSSF
+2009-0015,Moto Club,Dyego Sousa,88,,normal,RSSSF
+2009-0016,IAPE,Kena,31,,normal,RSSSF
+2009-0016,IAPE,Jonatan,69,,penalti,RSSSF
+2009-0016,São José-MA,Cláudio André,46,,normal,RSSSF
+2009-0016,São José-MA,Carlinhos Silva,60,,normal,RSSSF
+2009-0017,Maranhão,Edgar,14,,normal,RSSSF
+2009-0018,São José-MA,Carabina,3,,normal,RSSSF
+2009-0018,São José-MA,Carlinhos Silva,49,,normal,RSSSF
+2009-0018,Maranhão,David,52,,normal,RSSSF
+2009-0018,Maranhão,Lucas,65,,normal,RSSSF
+2009-0018,Maranhão,Jader,75,,normal,RSSSF
+2009-0018,Maranhão,Clayton Cearense,85,,normal,RSSSF
+2009-0019,IAPE,Jouberth,69,,normal,RSSSF
+2009-0020,Sampaio Corrêa,Tiago Miracema,27,,normal,RSSSF
+2009-0020,Sampaio Corrêa,Tiago Miracema,57,,normal,RSSSF
+2009-0021,Imperatriz,Jhames,50,,normal,RSSSF
+2009-0022,Nacional-MA,Adílio,23,,normal,RSSSF
+2009-0022,JV Lideral,Valdanes,61,,normal,RSSSF
+2009-0022,JV Lideral,Bruno,86,,normal,RSSSF
+2009-0022,JV Lideral,Romarinho,89,,normal,RSSSF
+2009-0023,JV Lideral,Romarinho,52,,normal,RSSSF
+2009-0023,JV Lideral,Toninho,75,,normal,RSSSF
+2009-0023,JV Lideral,Toninho,86,,normal,RSSSF
+2009-0023,Bacabal,Gil Bala,44,,penalti,RSSSF
+2009-0024,Nacional-MA,Hilderlando,10,,normal,RSSSF
+2009-0024,Nacional-MA,Hilderlando,30,,normal,RSSSF
+2009-0025,Imperatriz,Jhames,19,,normal,RSSSF
+2009-0025,Imperatriz,Jhames,49,,normal,RSSSF
+2009-0026,Itinga,Leivinha,12,,normal,RSSSF
+2009-0026,Bacabal,Sandro,25,,penalti,RSSSF
+2009-0027,Bacabal,Roni,8,,normal,RSSSF
+2009-0027,Imperatriz,Jhames,74,,normal,RSSSF
+2009-0028,Itinga,Adriano,54,,normal,RSSSF
+2009-0028,Itinga,Cléber,63,,normal,RSSSF
+2009-0028,JV Lideral,Romarinho,16,,normal,RSSSF
+2009-0028,JV Lideral,Toninho,45,1,normal,RSSSF
+2009-0028,JV Lideral,Valdanes,53,,normal,RSSSF
+2009-0028,JV Lideral,Valdanes,68,,normal,RSSSF
+2009-0028,JV Lideral,Mazinho,79,,normal,RSSSF
+2009-0029,Nacional-MA,Elano,39,,normal,RSSSF
+2009-0029,Itinga,Rubens,36,,normal,RSSSF
+2009-0030,JV Lideral,Toninho,14,,normal,RSSSF
+2009-0032,Bacabal,André,49,,normal,RSSSF
+2009-0032,Bacabal,André,90,,normal,RSSSF
+2009-0032,Bacabal,Alex Bahia,89,,normal,RSSSF
+2009-0033,JV Lideral,Romarinho,75,,penalti,RSSSF
+2009-0033,JV Lideral,Romarinho,89,,normal,RSSSF
+2009-0033,JV Lideral,Mazinho,90,,normal,RSSSF
+2009-0035,Bacabal,Paulão,44,,normal,RSSSF
+2009-0035,Bacabal,Marcos,70,,normal,RSSSF
+2009-0035,Itinga,Leivinha,8,,normal,RSSSF
+2009-0036,Itinga,John,,,normal,RSSSF
+2009-0036,Nacional-MA,Elano,36,,normal,RSSSF
+2009-0036,Nacional-MA,Café,,,normal,RSSSF
+2009-0036,Nacional-MA,Marcio,,,normal,RSSSF
+2009-0037,JV Lideral,Romarinho,87,,penalti,RSSSF
+2009-0037,JV Lideral,Romarinho,90,,normal,RSSSF
+2009-0037,Nacional-MA,Hiderlando,83,,normal,RSSSF
+2009-0037,Nacional-MA,Elano,85,,normal,RSSSF
+2009-0038,Imperatriz,Lindoval,63,,normal,RSSSF
+2009-0038,Bacabal,Fabio,33,,normal,RSSSF
+2009-0039,Nacional-MA,Max,50,,normal,RSSSF
+2009-0040,JV Lideral,Cosme,49,,normal,RSSSF
+2009-0040,JV Lideral,Toninho,62,,normal,RSSSF
+2009-0040,JV Lideral,Pelezinho,67,,normal,RSSSF
+2009-0041,Imperatriz,Cléber,46,,normal,RSSSF
+2009-0041,São José-MA,Kléo,20,,normal,RSSSF
+2009-0041,São José-MA,Carlinhos Silva,56,,normal,RSSSF
+2009-0041,São José-MA,Carlinhos Silva,61,,normal,RSSSF
+2009-0041,São José-MA,Márcio Oliveira,64,,normal,RSSSF
+2009-0042,Maranhão,Lucas,4,,normal,RSSSF
+2009-0042,JV Lideral,Ismael,54,,normal,RSSSF
+2009-0042,JV Lideral,Rivelino,78,,normal,RSSSF
+2009-0044,JV Lideral,Romarinho,1,,normal,RSSSF
+2009-0044,JV Lideral,Romarinho,48,,normal,RSSSF
+2009-0044,JV Lideral,Toninho,44,,normal,RSSSF
+2009-0044,JV Lideral,Valdanes,64,,normal,RSSSF
+2009-0044,JV Lideral,Rivelino,73,,normal,RSSSF
+2009-0044,Maranhão,Jader,87,,normal,RSSSF
+2009-0045,Imperatriz,Jhames,15,,normal,RSSSF
+2009-0045,Imperatriz,Edson,84,,normal,RSSSF
+2009-0047,IAPE,Jonathan,42,,normal,RSSSF
+2009-0047,JV Lideral,Romarinho,88,,normal,RSSSF
+2009-0047,JV Lideral,Romarinho,90,2,normal,RSSSF
+2009-0048,Maranhão,Alberto,32,,normal,RSSSF
+2009-0048,Maranhão,Jáder,61,,normal,RSSSF
+2009-0048,Nacional-MA,Elano,39,,normal,RSSSF
+2009-0048,Nacional-MA,Paulão,42,,normal,RSSSF
+2009-0050,JV Lideral,Toninho,60,,normal,RSSSF
+2009-0050,JV Lideral,Valdanes,82,,normal,RSSSF
+2009-0050,JV Lideral,Valdanes,88,,normal,RSSSF
+2009-0051,Nacional-MA,Bubu,17,,normal,RSSSF
+2009-0051,Nacional-MA,Adilio,85,,normal,RSSSF
+2009-0051,Nacional-MA,Café,90,1,normal,RSSSF
+2009-0051,Maranhão,Alberto,88,,normal,RSSSF
+2009-0052,Sampaio Corrêa,Celio Codó,52,,normal,RSSSF
+2009-0052,Bacabal,André Cassaco,82,,normal,RSSSF
+2009-0052,Bacabal,André Cassaco,90,4,normal,RSSSF
+2009-0052,Bacabal,Marcos Oliveira,90,1,normal,RSSSF
+2009-0053,Sampaio Corrêa,Tico Mineiro,14,,normal,RSSSF
+2009-0053,Sampaio Corrêa,Tiago Miracema,56,,normal,RSSSF
+2009-0053,Sampaio Corrêa,Tiago Miracema,86,,normal,RSSSF
+2009-0053,JV Lideral,Valdanes,22,,normal,RSSSF
+2009-0053,JV Lideral,Valdanes,80,,normal,RSSSF
+2009-0054,JV Lideral,Marquinhos,37,,normal,RSSSF
+2009-0054,JV Lideral,Toninho,59,,normal,RSSSF
+2009-0055,São José-MA,Carlinhos,56,,penalti,RSSSF
+2009-0055,São José-MA,Gilson,27,,normal,RSSSF
+2009-0055,São José-MA,Kaka,87,,penalti,RSSSF
+2009-0055,Sampaio Corrêa,Tico Mineiro,62,,penalti,RSSSF
+2009-0056,JV Lideral,Cosme,82,,penalti,RSSSF
+2009-0056,Sampaio Corrêa,Daniel Menezes/OG,17,,normal,RSSSF
+2009-0057,Sampaio Corrêa,Tico Mineiro,8,,penalti,RSSSF
+2009-0057,Sampaio Corrêa,Tico Mineiro,58,,penalti,RSSSF
+2009-0057,Sampaio Corrêa,Joildo,38,,normal,RSSSF
+2009-0057,Sampaio Corrêa,Tiago Miracema,64,,normal,RSSSF
+2009-0058,São José-MA,Carlinhos,56,,penalti,RSSSF
+2009-0058,JV Lideral,Toninho,43,,normal,RSSSF
+2009-0059,Bacabal,Alex Bahia,41,,normal,RSSSF
+2009-0059,Bacabal,André Cassaco,55,,normal,RSSSF
+2009-0060,JV Lideral,Pelezinho,27,,normal,RSSSF
+2009-0060,JV Lideral,Toninho,31,,normal,RSSSF
+2009-0060,JV Lideral,Valdanes,72,,normal,RSSSF
+2009-0062,Nacional-MA,Adílio,61,,normal,RSSSF
+2009-0063,JV Lideral,Toninho,40,,normal,RSSSF
+2009-0063,JV Lideral,Romarinho,21,,penalti,RSSSF
+2009-0063,JV Lideral,Romarinho,90,3,normal,RSSSF
+2009-0063,JV Lideral,Valdanes,46,,normal,RSSSF
+2009-0063,Bacabal,André Cassaco,17,,normal,RSSSF
+2009-0063,Bacabal,Fanio,40,,normal,RSSSF
+2009-0064,JV Lideral,Jackson,63,,normal,RSSSF
+2009-0065,JV Lideral,Valdanes,12,,normal,RSSSF
+2009-0066,JV Lideral,Romarinho,28,,normal,RSSSF
+2009-0066,Sampaio Corrêa,Gabriel,32,,normal,RSSSF
+2009-0066,Sampaio Corrêa,Robinho,57,,normal,RSSSF
 2010-0001,Viana,Hudson,86,,falta,RSSSF
 2010-0001,São José-MA,Índio,25,,normal,RSSSF
 2010-0002,Maranhão,Francisco Júnior,28,,normal,RSSSF
@@ -2034,10 +2034,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2013-0046,Maranhão,Casagrande,31,,normal,RSSSF
 2013-0046,Maranhão,Casagrande,38,,normal,RSSSF
 2013-0046,Maranhão,Zé Maria,83,,normal,RSSSF
-2013-0050,Imperatriz,Kelson,26,,normal,RSSSF
-2013-0050,Imperatriz,Lindoval,41,,penalti,RSSSF
-2013-0050,Imperatriz,Gilson,70,,normal,RSSSF
-2013-0050,SE Balsas FC,Gabriel,80,,penalti,RSSSF
+2013-0052,Imperatriz,Kelson,26,,normal,RSSSF
+2013-0052,Imperatriz,Lindoval,41,,penalti,RSSSF
+2013-0052,Imperatriz,Gilson,70,,normal,RSSSF
+2013-0052,SE Balsas FC,Gabriel,80,,penalti,RSSSF
 2013-0053,SE Balsas FC,Gordinho,25,,normal,RSSSF
 2013-0053,SE Balsas FC,Gordinho,27,,normal,RSSSF
 2013-0053,Maranhão,Casagrande,17,,normal,RSSSF

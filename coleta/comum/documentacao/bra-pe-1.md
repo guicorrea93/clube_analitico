@@ -5,7 +5,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 112, de 1915 a 2026.
-- **Jogos:** 9330; **gols:** 29242; **gols com autor:** 2269 (8%); **cartões:** 0.
+- **Jogos:** 9329; **gols:** 29239; **gols com autor:** 2269 (8%); **cartões:** 0.
 - **Clubes:** 71; **artilheiros:** 89 temporadas com artilheiro (95 linhas, com empates).
 - **Classificação final:** 112 temporadas; **rodada a rodada:** 28 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 2188 linhas.
@@ -42,11 +42,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 974 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 1480 | 100% | 0% | 28% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 1291 | 100% | 0% | 32% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 1088 | 100% | 51% | 96% | 0% | 0% | 0% | 8% | 0.0 |
+| 2000s | 1087 | 100% | 51% | 96% | 0% | 0% | 0% | 8% | 0.0 |
 | 2010s | 1133 | 100% | 95% | 92% | 0% | 0% | 0% | 57% | 0.0 |
 | 2020s | 399 | 100% | 100% | 72% | 0% | 0% | 0% | 38% | 0.0 |
 
-**Fonte de cada jogo:** RSSSF Brasil: 8243; Futebol Nacional: 988; ogol: 99.
+**Fonte de cada jogo:** RSSSF Brasil: 8243; Futebol Nacional: 988; ogol: 98.
 
 ## 5. Formato ao longo do tempo
 

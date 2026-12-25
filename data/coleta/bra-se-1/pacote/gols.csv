@@ -1290,38 +1290,38 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0050,Confiança,Da Silva,,,normal,RSSSF
 2011-0050,Confiança,Flamel,,,normal,RSSSF
 2011-0050,Confiança,Tony Maraial,,,normal,RSSSF
-2011-0051,Itabaiana,Denílson,,,normal,RSSSF
-2011-0051,Guarany-SE,David,,,normal,RSSSF
-2011-0052,São Domingos-SE,Shalon,,,normal,RSSSF
-2011-0052,São Domingos-SE,Shalon,,,normal,RSSSF
-2011-0053,Confiança,Júnior Mineiro,,,normal,RSSSF
-2011-0053,Confiança,Diogo,,,normal,RSSSF
-2011-0053,Itabaiana,Capela,,,normal,RSSSF
-2011-0053,Itabaiana,Denílson,,,normal,RSSSF
-2011-0055,São Domingos-SE,Tito,,,normal,RSSSF
-2011-0055,São Domingos-SE,Lelê,,,normal,RSSSF
-2011-0055,Confiança,Júnior Mineiro,,,normal,RSSSF
-2011-0055,Confiança,Leandro Branco,,,normal,RSSSF
-2011-0056,América-SE,Carlinhos,,,normal,RSSSF
-2011-0056,América-SE,Tiago Neiva,,,normal,RSSSF
-2011-0056,América-SE,Cléber,,,normal,RSSSF
-2011-0056,América-SE,Lima,,,normal,RSSSF
-2011-0057,Confiança,Bira,,,normal,RSSSF
-2011-0057,Confiança,Da Silva,,,normal,RSSSF
+2011-0051,Guarany-SE,Curel,,,normal,RSSSF
+2011-0052,Itabaiana,Denílson,,,normal,RSSSF
+2011-0052,Guarany-SE,David,,,normal,RSSSF
+2011-0053,São Domingos-SE,Shalon,,,normal,RSSSF
+2011-0053,São Domingos-SE,Shalon,,,normal,RSSSF
+2011-0054,Confiança,Júnior Mineiro,,,normal,RSSSF
+2011-0054,Confiança,Diogo,,,normal,RSSSF
+2011-0054,Itabaiana,Capela,,,normal,RSSSF
+2011-0054,Itabaiana,Denílson,,,normal,RSSSF
+2011-0056,São Domingos-SE,Tito,,,normal,RSSSF
+2011-0056,São Domingos-SE,Lelê,,,normal,RSSSF
+2011-0056,Confiança,Júnior Mineiro,,,normal,RSSSF
+2011-0056,Confiança,Leandro Branco,,,normal,RSSSF
+2011-0057,América-SE,Carlinhos,,,normal,RSSSF
+2011-0057,América-SE,Tiago Neiva,,,normal,RSSSF
 2011-0057,América-SE,Cléber,,,normal,RSSSF
-2011-0060,Guarany-SE,Curel,,,normal,RSSSF
-2011-0060,Guarany-SE,Anderson,,,normal,RSSSF
-2011-0060,Confiança,Thiago Dias,,,normal,RSSSF
-2011-0060,Confiança,Eduardo Silva,,,normal,RSSSF
-2011-0061,Guarany-SE,Wilians,,,normal,RSSSF
-2011-0062,América-SE,Luís Cláudio,,,normal,RSSSF
-2011-0062,São Domingos-SE,Tito,,,normal,RSSSF
-2011-0063,São Domingos-SE,Alex,,,normal,RSSSF
+2011-0057,América-SE,Lima,,,normal,RSSSF
+2011-0058,Confiança,Bira,,,normal,RSSSF
+2011-0058,Confiança,Da Silva,,,normal,RSSSF
+2011-0058,América-SE,Cléber,,,normal,RSSSF
+2011-0061,Guarany-SE,Curel,,,normal,RSSSF
+2011-0061,Guarany-SE,Anderson,,,normal,RSSSF
+2011-0061,Confiança,Thiago Dias,,,normal,RSSSF
+2011-0061,Confiança,Eduardo Silva,,,normal,RSSSF
+2011-0062,Guarany-SE,Wilians,,,normal,RSSSF
+2011-0063,América-SE,Luís Cláudio,,,normal,RSSSF
 2011-0063,São Domingos-SE,Tito,,,normal,RSSSF
-2011-0063,São Domingos-SE,Lelê,,,normal,RSSSF
-2011-0063,São Domingos-SE,Shalon,,,normal,RSSSF
-2011-0063,Guarany-SE,Bruno,,,normal,RSSSF
-2011-0065,Guarany-SE,Curel,,,normal,RSSSF
+2011-0064,São Domingos-SE,Alex,,,normal,RSSSF
+2011-0064,São Domingos-SE,Tito,,,normal,RSSSF
+2011-0064,São Domingos-SE,Lelê,,,normal,RSSSF
+2011-0064,São Domingos-SE,Shalon,,,normal,RSSSF
+2011-0064,Guarany-SE,Bruno,,,normal,RSSSF
 2011-0067,América-SE,Geovane,,,normal,RSSSF
 2011-0067,Confiança,Da Silva,,,normal,RSSSF
 2011-0067,Confiança,Jadílson,,,normal,RSSSF
@@ -2072,162 +2072,163 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0025,Confiança,Álvaro,68,,normal,RSSSF
 2017-0025,Confiança,Rony,80,,normal,RSSSF
 2017-0025,Lagarto,Magno,57,,normal,RSSSF
-2017-0026,Dorense,Fábio Júnior,17,,normal,RSSSF
-2017-0026,Estanciano,Jajá,80,,penalti,RSSSF
-2017-0027,Lagarto,Piriã,66,,normal,RSSSF
-2017-0027,Amadense,Baco,1,,normal,RSSSF
-2017-0027,Amadense,Igor,80,,normal,RSSSF
-2017-0028,Frei Paulistano,Carlinhos Bala,90,6,normal,RSSSF
-2017-0029,Sergipe,Felipe,90,2,normal,RSSSF
-2017-0029,Confiança,Tito,10,,penalti,RSSSF
-2017-0029,Confiança,Rafael Vila,56,,normal,RSSSF
-2017-0030,Lagarto,Nilson Sergipano,89,,normal,RSSSF
+2017-0026,Itabaiana,Fabinho Cambalhota,66,,normal,RSSSF
+2017-0027,Dorense,Fábio Júnior,17,,normal,RSSSF
+2017-0027,Estanciano,Jajá,80,,penalti,RSSSF
+2017-0028,Lagarto,Piriã,66,,normal,RSSSF
+2017-0028,Amadense,Baco,1,,normal,RSSSF
+2017-0028,Amadense,Igor,80,,normal,RSSSF
+2017-0029,Frei Paulistano,Carlinhos Bala,90,6,normal,RSSSF
+2017-0030,Sergipe,Felipe,90,2,normal,RSSSF
+2017-0030,Confiança,Tito,10,,penalti,RSSSF
+2017-0030,Confiança,Rafael Vila,56,,normal,RSSSF
 2017-0031,Itabaiana,Pires,73,,normal,RSSSF
 2017-0031,Itabaiana,Igor,90,2,normal,RSSSF
-2017-0032,Sergipe,Felipe Ribeiro,22,,normal,RSSSF
-2017-0032,Sergipe,Felipe Ribeiro,63,,normal,RSSSF
-2017-0033,Confiança,Rafael Vila,16,,normal,RSSSF
-2017-0034,Sergipe,Davi Ceará,4,,normal,RSSSF
-2017-0034,Sergipe,Lulinha,71,,normal,RSSSF
-2017-0034,Sergipe,Lulinha,76,,normal,RSSSF
-2017-0034,Sergipe,Fabiano Tanque,81,,normal,RSSSF
-2017-0035,Amadense,Lopeu,25,,normal,RSSSF
-2017-0035,Amadense,Lopeu,90,,normal,RSSSF
-2017-0036,Estanciano,Jajá,26,,normal,RSSSF
-2017-0037,Boca Júnior-SE,Netinho,78,,normal,RSSSF
-2017-0039,Boca Júnior-SE,Vitor,16,,normal,RSSSF
-2017-0039,Boca Júnior-SE,Mano,75,,penalti,RSSSF
-2017-0040,Estanciano,Breno,90,1,normal,RSSSF
-2017-0040,Confiança,Éverton Santos,50,,normal,RSSSF
-2017-0040,Confiança,Éverton Santos,81,,normal,RSSSF
-2017-0041,Dorense,Dagil,26,,penalti,RSSSF
-2017-0041,Itabaiana,Fabinho Cambalhota,49,,normal,RSSSF
-2017-0041,Itabaiana,Thomaz Anderson,51,,normal,RSSSF
-2017-0042,Amadense,Rhuan,45,11,normal,RSSSF
-2017-0043,Itabaiana,Fabinho Cambalhota,66,,normal,RSSSF
-2017-0044,Sergipe,Quirino,4,,normal,RSSSF
-2017-0044,Sergipe,Thales,74,,normal,RSSSF
-2017-0045,Confiança,Thiago Silvy,46,,normal,RSSSF
-2017-0045,Confiança,Thiago Silvy,82,,normal,RSSSF
-2017-0045,Confiança,Diogo,61,,falta,RSSSF
-2017-0045,Amadense,Baco,30,,normal,RSSSF
+2017-0032,Lagarto,Nilson Sergipano,89,,normal,RSSSF
+2017-0033,Sergipe,Felipe Ribeiro,22,,normal,RSSSF
+2017-0033,Sergipe,Felipe Ribeiro,63,,normal,RSSSF
+2017-0034,Confiança,Rafael Vila,16,,normal,RSSSF
+2017-0035,Sergipe,Davi Ceará,4,,normal,RSSSF
+2017-0035,Sergipe,Lulinha,71,,normal,RSSSF
+2017-0035,Sergipe,Lulinha,76,,normal,RSSSF
+2017-0035,Sergipe,Fabiano Tanque,81,,normal,RSSSF
+2017-0036,Amadense,Lopeu,25,,normal,RSSSF
+2017-0036,Amadense,Lopeu,90,,normal,RSSSF
+2017-0037,Estanciano,Jajá,26,,normal,RSSSF
+2017-0038,Boca Júnior-SE,Netinho,78,,normal,RSSSF
+2017-0040,Confiança,Thiago Silvy,46,,normal,RSSSF
+2017-0040,Confiança,Thiago Silvy,82,,normal,RSSSF
+2017-0040,Confiança,Diogo,61,,falta,RSSSF
+2017-0040,Amadense,Baco,30,,normal,RSSSF
+2017-0041,Boca Júnior-SE,Vitor,16,,normal,RSSSF
+2017-0041,Boca Júnior-SE,Mano,75,,penalti,RSSSF
+2017-0042,Estanciano,Breno,90,1,normal,RSSSF
+2017-0042,Confiança,Éverton Santos,50,,normal,RSSSF
+2017-0042,Confiança,Éverton Santos,81,,normal,RSSSF
+2017-0043,Dorense,Dagil,26,,penalti,RSSSF
+2017-0043,Itabaiana,Fabinho Cambalhota,49,,normal,RSSSF
+2017-0043,Itabaiana,Thomaz Anderson,51,,normal,RSSSF
+2017-0044,Amadense,Rhuan,45,11,normal,RSSSF
+2017-0045,Sergipe,Quirino,4,,normal,RSSSF
+2017-0045,Sergipe,Thales,74,,normal,RSSSF
 2017-0046,Amadense,Tiquinho,23,,normal,RSSSF
 2017-0046,Amadense,Tiquinho,81,,normal,RSSSF
-2017-0047,Dorense,Jaiminho,6,,normal,RSSSF
-2017-0047,Dorense,Lelo,15,,normal,RSSSF
-2017-0047,Dorense,Dagil,65,,normal,RSSSF
-2017-0047,Dorense,Juninho,72,,normal,RSSSF
-2017-0048,Frei Paulistano,Gaibu,4,,normal,RSSSF
-2017-0048,Confiança,Tito,6,,normal,RSSSF
+2017-0047,Itabaiana,Paulinho Macaíba,19,,normal,RSSSF
+2017-0048,Dorense,Jaiminho,6,,normal,RSSSF
+2017-0048,Dorense,Lelo,15,,normal,RSSSF
+2017-0048,Dorense,Dagil,65,,normal,RSSSF
+2017-0048,Dorense,Juninho,72,,normal,RSSSF
 2017-0049,Estanciano,Peu,19,,normal,RSSSF
 2017-0049,Estanciano,Manu,26,,normal,RSSSF
 2017-0049,Lagarto,Nilson Sergipano,83,,normal,RSSSF
-2017-0050,Itabaiana,Paulinho Macaíba,15,,normal,RSSSF
-2017-0051,Amadense,Baco,36,,normal,RSSSF
-2017-0051,Amadense,Alisson Baby,56,,normal,RSSSF
-2017-0051,Frei Paulistano,Renato Galego,49,,normal,RSSSF
-2017-0051,Frei Paulistano,Carlinhos Bala,68,,normal,RSSSF
-2017-0052,Boca Júnior-SE,Warley,62,,normal,RSSSF
-2017-0052,Sergipe,Calysson,21,,normal,RSSSF
-2017-0052,Sergipe,Fabiano,64,,normal,RSSSF
-2017-0053,Estanciano,Elias,66,,normal,RSSSF
-2017-0053,Estanciano,Elias,66,,normal,RSSSF
-2017-0055,Frei Paulistano,Walace Sergipano,90,1,normal,RSSSF
-2017-0055,Itabaiana,Thomaz Anderson,52,,normal,RSSSF
-2017-0055,Itabaiana,Thomaz Anderson,80,,normal,RSSSF
-2017-0057,Sergipe,Felipe Ribeiro,20,,normal,RSSSF
-2017-0057,Sergipe,Fabiano Tanque,34,,penalti,RSSSF
-2017-0057,Confiança,Tito,24,,penalti,RSSSF
-2017-0057,Confiança,Iago,82,,normal,RSSSF
-2017-0058,Dorense,Jaiminho,49,,normal,RSSSF
-2017-0058,Dorense,Tata,74,,normal,RSSSF
-2017-0058,Dorense,Tata,79,,normal,RSSSF
-2017-0059,Amadense,Igor,35,,normal,RSSSF
-2017-0059,Confiança,Tito,4,,penalti,RSSSF
-2017-0059,Confiança,Tito,56,,penalti,RSSSF
-2017-0060,Botafogo-SE,Rodrigo,1,,normal,RSSSF
-2017-0060,Lagarto,Robertinho,10,,falta,RSSSF
-2017-0060,Lagarto,Kessy,29,,normal,RSSSF
-2017-0060,Lagarto,Misso,60,,normal,RSSSF
-2017-0060,Lagarto,Afonso,71,,normal,RSSSF
-2017-0060,Lagarto,Bruno,85,,penalti,RSSSF
-2017-0062,Boca Júnior-SE,Alex Tanque,22,,normal,RSSSF
-2017-0062,Boca Júnior-SE,Alex Tanque,48,,normal,RSSSF
-2017-0062,Boca Júnior-SE,Rafael,80,,normal,RSSSF
-2017-0065,Amadense,Chulapa,44,,normal,RSSSF
-2017-0065,Itabaiana,Daniel Tavares,33,,normal,RSSSF
-2017-0065,Itabaiana,Thomaz Anderson,36,,normal,RSSSF
-2017-0065,Itabaiana,Diego Neves,49,,normal,RSSSF
-2017-0065,Itabaiana,Pedro Pires,52,,normal,RSSSF
-2017-0065,Itabaiana,Pedro Oldoni,82,,normal,RSSSF
-2017-0066,Sergipe,Élton,47,,normal,RSSSF
-2017-0066,Sergipe,Fabiano Tanque,52,,normal,RSSSF
-2017-0066,Frei Paulistano,Jacó,68,,normal,RSSSF
-2017-0067,Confiança,Jardel,16,,normal,RSSSF
-2017-0067,Confiança,Tito,44,,normal,RSSSF
-2017-0067,Boca Júnior-SE,Joelton,71,,normal,RSSSF
-2017-0071,Itabaiana,Diego Neves,6,,normal,RSSSF
-2017-0071,Itabaiana,Diego Neves,25,,normal,RSSSF
-2017-0071,Itabaiana,Diego Neves,72,,normal,RSSSF
-2017-0071,Itabaiana,Thomaz Anderson,47,,normal,RSSSF
-2017-0071,Itabaiana,André Beleza,75,,normal,RSSSF
-2017-0071,Amadense,Tiquinho,90,1,normal,RSSSF
-2017-0071,Amadense,Tiquinho,90,14,normal,RSSSF
-2017-0072,Boca Júnior-SE,Joelton,51,,normal,RSSSF
-2017-0072,Boca Júnior-SE,Netinho,82,,normal,RSSSF
-2017-0072,Confiança,Iago,13,,normal,RSSSF
-2017-0072,Confiança,Tito,44,,penalti,RSSSF
-2017-0072,Confiança,Tito,47,,normal,RSSSF
-2017-0072,Confiança,Rony,87,,normal,RSSSF
-2017-0073,Boca Júnior-SE,Alex Tanque,21,,normal,RSSSF
-2017-0073,Boca Júnior-SE,Alex Tanque,27,,normal,RSSSF
-2017-0073,Boca Júnior-SE,Alex Tanque,37,,normal,RSSSF
-2017-0073,Boca Júnior-SE,Netinho,23,,normal,RSSSF
-2017-0073,Boca Júnior-SE,Netinho,40,,normal,RSSSF
-2017-0073,Boca Júnior-SE,Joelton,45,2,normal,RSSSF
-2017-0073,Boca Júnior-SE,Mano,70,,normal,RSSSF
-2017-0073,Frei Paulistano,Aguinaldo,85,,normal,RSSSF
-2017-0074,Sergipe,Frontini,56,,normal,RSSSF
-2017-0074,Itabaiana,Diego Neves,22,,normal,RSSSF
-2017-0074,Itabaiana,Diego Neves,34,,normal,RSSSF
-2017-0075,Amadense,Lopeu,16,,normal,RSSSF
-2017-0076,Itabaiana,Daniel Tavares,22,,normal,RSSSF
-2017-0076,Itabaiana,Thomaz Anderson,28,,penalti,RSSSF
-2017-0076,Itabaiana,Pedro Pires,62,,normal,RSSSF
-2017-0076,Itabaiana,Diego Neves,76,,normal,RSSSF
-2017-0077,Dorense,Lelo,36,,normal,RSSSF
-2017-0077,Dorense,Valdson,40,,normal,RSSSF
-2017-0077,Dorense,Dagil,82,,normal,RSSSF
-2017-0078,Lagarto,Bruno,90,7,penalti,RSSSF
-2017-0078,Estanciano,Elias,90,3,normal,RSSSF
-2017-0079,Confiança,Tito,33,,normal,RSSSF
-2017-0079,Confiança,Jardel,66,,normal,RSSSF
-2017-0079,Confiança,Thiago Silvy,90,5,penalti,RSSSF
-2017-0079,Sergipe,Hiago,73,,normal,RSSSF
-2017-0079,Sergipe,Jonas,81,,normal,RSSSF
-2017-0080,Itabaiana,Janilson,48,,normal,RSSSF
-2017-0080,Confiança,Anderson,10,,normal,RSSSF
-2017-0080,Confiança,Tito,76,,normal,RSSSF
-2017-0081,Frei Paulistano,Acácio,72,,normal,RSSSF
-2017-0081,Frei Paulistano,Acácio,76,,normal,RSSSF
-2017-0081,Frei Paulistano,Júnior,82,,normal,RSSSF
-2017-0081,Amadense,Buiu,85,,normal,RSSSF
-2017-0082,Sergipe,Hiago,49,,normal,RSSSF
-2017-0082,Sergipe,Jonas,53,,normal,RSSSF
-2017-0082,Sergipe,Frontini,65,,normal,RSSSF
-2017-0082,Boca Júnior-SE,Warlei,5,,normal,RSSSF
-2017-0083,Amadense,Diogo,70,,normal,RSSSF
-2017-0084,Amadense,Marinho,70,,normal,RSSSF
-2017-0084,Sergipe,Hiago,58,,normal,RSSSF
-2017-0084,Sergipe,Welton Heleno,90,1,normal,RSSSF
-2017-0085,Boca Júnior-SE,Mano,4,,normal,RSSSF
-2017-0085,Boca Júnior-SE,Netinho,90,1,normal,RSSSF
-2017-0085,Itabaiana,Chapinha,11,,normal,RSSSF
-2017-0085,Itabaiana,Paulinho Macaíba,78,,normal,RSSSF
-2017-0085,Itabaiana,Paulinho Macaíba,89,,normal,RSSSF
-2017-0087,Confiança,Éverton Santos,60,,normal,RSSSF
-2017-0087,Itabaiana,André Beleza,48,,normal,RSSSF
-2017-0088,Confiança,Thiago Silvy,71,,penalti,RSSSF
+2017-0050,Frei Paulistano,Gaibu,4,,normal,RSSSF
+2017-0050,Confiança,Tito,6,,normal,RSSSF
+2017-0051,Itabaiana,Paulinho Macaíba,15,,normal,RSSSF
+2017-0052,Amadense,Baco,36,,normal,RSSSF
+2017-0052,Amadense,Alisson Baby,56,,normal,RSSSF
+2017-0052,Frei Paulistano,Renato Galego,49,,normal,RSSSF
+2017-0052,Frei Paulistano,Carlinhos Bala,68,,normal,RSSSF
+2017-0053,Boca Júnior-SE,Warley,62,,normal,RSSSF
+2017-0053,Sergipe,Calysson,21,,normal,RSSSF
+2017-0053,Sergipe,Fabiano,64,,normal,RSSSF
+2017-0054,Estanciano,Elias,66,,normal,RSSSF
+2017-0054,Estanciano,Elias,66,,normal,RSSSF
+2017-0056,Frei Paulistano,Walace Sergipano,90,1,normal,RSSSF
+2017-0056,Itabaiana,Thomaz Anderson,52,,normal,RSSSF
+2017-0056,Itabaiana,Thomaz Anderson,80,,normal,RSSSF
+2017-0058,Sergipe,Felipe Ribeiro,20,,normal,RSSSF
+2017-0058,Sergipe,Fabiano Tanque,34,,penalti,RSSSF
+2017-0058,Confiança,Tito,24,,penalti,RSSSF
+2017-0058,Confiança,Iago,82,,normal,RSSSF
+2017-0059,Dorense,Jaiminho,49,,normal,RSSSF
+2017-0059,Dorense,Tata,74,,normal,RSSSF
+2017-0059,Dorense,Tata,79,,normal,RSSSF
+2017-0060,Amadense,Igor,35,,normal,RSSSF
+2017-0060,Confiança,Tito,4,,penalti,RSSSF
+2017-0060,Confiança,Tito,56,,penalti,RSSSF
+2017-0061,Botafogo-SE,Rodrigo,1,,normal,RSSSF
+2017-0061,Lagarto,Robertinho,10,,falta,RSSSF
+2017-0061,Lagarto,Kessy,29,,normal,RSSSF
+2017-0061,Lagarto,Misso,60,,normal,RSSSF
+2017-0061,Lagarto,Afonso,71,,normal,RSSSF
+2017-0061,Lagarto,Bruno,85,,penalti,RSSSF
+2017-0063,Boca Júnior-SE,Alex Tanque,22,,normal,RSSSF
+2017-0063,Boca Júnior-SE,Alex Tanque,48,,normal,RSSSF
+2017-0063,Boca Júnior-SE,Rafael,80,,normal,RSSSF
+2017-0066,Amadense,Chulapa,44,,normal,RSSSF
+2017-0066,Itabaiana,Daniel Tavares,33,,normal,RSSSF
+2017-0066,Itabaiana,Thomaz Anderson,36,,normal,RSSSF
+2017-0066,Itabaiana,Diego Neves,49,,normal,RSSSF
+2017-0066,Itabaiana,Pedro Pires,52,,normal,RSSSF
+2017-0066,Itabaiana,Pedro Oldoni,82,,normal,RSSSF
+2017-0067,Sergipe,Élton,47,,normal,RSSSF
+2017-0067,Sergipe,Fabiano Tanque,52,,normal,RSSSF
+2017-0067,Frei Paulistano,Jacó,68,,normal,RSSSF
+2017-0068,Confiança,Jardel,16,,normal,RSSSF
+2017-0068,Confiança,Tito,44,,normal,RSSSF
+2017-0068,Boca Júnior-SE,Joelton,71,,normal,RSSSF
+2017-0072,Itabaiana,Diego Neves,6,,normal,RSSSF
+2017-0072,Itabaiana,Diego Neves,25,,normal,RSSSF
+2017-0072,Itabaiana,Diego Neves,72,,normal,RSSSF
+2017-0072,Itabaiana,Thomaz Anderson,47,,normal,RSSSF
+2017-0072,Itabaiana,André Beleza,75,,normal,RSSSF
+2017-0072,Amadense,Tiquinho,90,1,normal,RSSSF
+2017-0072,Amadense,Tiquinho,90,14,normal,RSSSF
+2017-0073,Boca Júnior-SE,Joelton,51,,normal,RSSSF
+2017-0073,Boca Júnior-SE,Netinho,82,,normal,RSSSF
+2017-0073,Confiança,Iago,13,,normal,RSSSF
+2017-0073,Confiança,Tito,44,,penalti,RSSSF
+2017-0073,Confiança,Tito,47,,normal,RSSSF
+2017-0073,Confiança,Rony,87,,normal,RSSSF
+2017-0074,Boca Júnior-SE,Alex Tanque,21,,normal,RSSSF
+2017-0074,Boca Júnior-SE,Alex Tanque,27,,normal,RSSSF
+2017-0074,Boca Júnior-SE,Alex Tanque,37,,normal,RSSSF
+2017-0074,Boca Júnior-SE,Netinho,23,,normal,RSSSF
+2017-0074,Boca Júnior-SE,Netinho,40,,normal,RSSSF
+2017-0074,Boca Júnior-SE,Joelton,45,2,normal,RSSSF
+2017-0074,Boca Júnior-SE,Mano,70,,normal,RSSSF
+2017-0074,Frei Paulistano,Aguinaldo,85,,normal,RSSSF
+2017-0075,Sergipe,Frontini,56,,normal,RSSSF
+2017-0075,Itabaiana,Diego Neves,22,,normal,RSSSF
+2017-0075,Itabaiana,Diego Neves,34,,normal,RSSSF
+2017-0076,Amadense,Lopeu,16,,normal,RSSSF
+2017-0077,Itabaiana,Daniel Tavares,22,,normal,RSSSF
+2017-0077,Itabaiana,Thomaz Anderson,28,,penalti,RSSSF
+2017-0077,Itabaiana,Pedro Pires,62,,normal,RSSSF
+2017-0077,Itabaiana,Diego Neves,76,,normal,RSSSF
+2017-0078,Dorense,Lelo,36,,normal,RSSSF
+2017-0078,Dorense,Valdson,40,,normal,RSSSF
+2017-0078,Dorense,Dagil,82,,normal,RSSSF
+2017-0079,Lagarto,Bruno,90,7,penalti,RSSSF
+2017-0079,Estanciano,Elias,90,3,normal,RSSSF
+2017-0080,Confiança,Tito,33,,normal,RSSSF
+2017-0080,Confiança,Jardel,66,,normal,RSSSF
+2017-0080,Confiança,Thiago Silvy,90,5,penalti,RSSSF
+2017-0080,Sergipe,Hiago,73,,normal,RSSSF
+2017-0080,Sergipe,Jonas,81,,normal,RSSSF
+2017-0081,Itabaiana,Janilson,48,,normal,RSSSF
+2017-0081,Confiança,Anderson,10,,normal,RSSSF
+2017-0081,Confiança,Tito,76,,normal,RSSSF
+2017-0082,Frei Paulistano,Acácio,72,,normal,RSSSF
+2017-0082,Frei Paulistano,Acácio,76,,normal,RSSSF
+2017-0082,Frei Paulistano,Júnior,82,,normal,RSSSF
+2017-0082,Amadense,Buiu,85,,normal,RSSSF
+2017-0083,Sergipe,Hiago,49,,normal,RSSSF
+2017-0083,Sergipe,Jonas,53,,normal,RSSSF
+2017-0083,Sergipe,Frontini,65,,normal,RSSSF
+2017-0083,Boca Júnior-SE,Warlei,5,,normal,RSSSF
+2017-0084,Amadense,Diogo,70,,normal,RSSSF
+2017-0085,Amadense,Marinho,70,,normal,RSSSF
+2017-0085,Sergipe,Hiago,58,,normal,RSSSF
+2017-0085,Sergipe,Welton Heleno,90,1,normal,RSSSF
+2017-0086,Boca Júnior-SE,Mano,4,,normal,RSSSF
+2017-0086,Boca Júnior-SE,Netinho,90,1,normal,RSSSF
+2017-0086,Itabaiana,Chapinha,11,,normal,RSSSF
+2017-0086,Itabaiana,Paulinho Macaíba,78,,normal,RSSSF
+2017-0086,Itabaiana,Paulinho Macaíba,89,,normal,RSSSF
+2017-0088,Confiança,Éverton Santos,60,,normal,RSSSF
+2017-0088,Itabaiana,André Beleza,48,,normal,RSSSF
+2017-0089,Confiança,Thiago Silvy,71,,penalti,RSSSF
 2018-0001,Confiança,Léo Ceara,,,normal,RSSSF
 2018-0001,Confiança,Rai,,,normal,RSSSF
 2018-0001,Olímpico-SE,Eduardo,,,normal,RSSSF

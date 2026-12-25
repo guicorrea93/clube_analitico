@@ -112,7 +112,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2014 | RSSSF + ogol | 10 | 124 (124) | 280 | 270 | 1 / 2 | Confiança | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2015 | RSSSF + ogol | 10 | 64 (64) | 161 | 130 | 6 / 0 | Confiança | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2016 | RSSSF + ogol | 10 | 89 (89) | 226 | 95 | 1 / 0 | Sergipe | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2017 | RSSSF + ogol | 10 | 88 (89) | 241 | 217 | 3 / 1 | Confiança | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2017 | RSSSF + ogol | 10 | 89 (89) | 242 | 218 | 4 / 0 | Confiança | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2018 | RSSSF + ogol | 10 | 61 (62) | 125 | 51 | 0 / 1 | Sergipe | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2019 | RSSSF + ogol | 9 | 53 (53) | 124 | 121 | 3 / 0 | Frei Paulistano | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2020 | RSSSF + ogol | 8 | 40 (40) | 98 | 98 | 2 / 0 | Confiança | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -342,8 +342,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Rio Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Branco-SE)
 - Socialista — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Socialista)
 - Vasco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vasco-SE)
-- 2 linha(s) do datas_corrigidas.csv já com a data certa pela página (o leitor lê a data): podem sair do arquivo
-- 2 datas corrigidas (datas_corrigidas.csv; ex.: Palestra-SE x Passagem 1949-05-07 -> 1950-05-07, página da RSSSF ("[May 07, 14 and 21, 1950]" e "Leg 4 [May 28]") e Futebol Nacional: as finais de 1949 foram em 1950)
+- datas_corrigidas.csv: Palestra-SE x Passagem achado pelo confronto e o placar (data no pacote 1950-05-07, na linha 1949-05-07) -> 1950-05-07
+- datas_corrigidas.csv: Palestra-SE x Passagem achado pelo confronto e o placar (data no pacote 1950-05-28, na linha 1949-05-07) -> 1950-05-28
+- 4 datas corrigidas (datas_corrigidas.csv; ex.: Palestra-SE x Passagem 1949-05-07 -> 1950-05-07, página da RSSSF ("[May 07, 14 and 21, 1950]" e "Leg 4 [May 28]") e Futebol Nacional: as finais de 1949 foram em 1950)
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Palestra-SE
 
 ### 1950
@@ -1342,7 +1343,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Fase final / -: Canindé tabela [18, 3, 7, 8, 17, 25] jogos [18, 3, 6, 9, 24, 38] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - placar diferente no ogol — São Domingos-SE x Guarany-SE (2009-01-25): RSSSF 2-0, ogol 3-0; fica o da RSSSF
 - placar diferente no ogol — São Domingos-SE x São Cristóvão-SE (2009-04-02): RSSSF 2-1, ogol 3-1; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 2 jogos (ex.: Itabaiana x Confiança, ogol 2009-04-30); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Itabaiana 2-3 Confiança: RSSSF 2009-04-26, ogol 2009-04-30; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Sergipe 4-1 Sete de Junho: RSSSF 2009-04-26, ogol 2009-04-30; fica a da RSSSF
 - adversário diferente no ogol — RSSSF Sergipe 6-0 São Domingos-SE, ogol Sergipe 6-0 São Cristóvão-SE (2009-03-22); fica a RSSSF
 - Primeira fase: Olímpico-SE -6 ponto(s) (tabela da página: 19 pontos com 7 V e 4 E; punição ou bônus)
 - Segunda fase: Itabaiana -1 ponto(s) (tabela da página: 0 pontos com 0 V e 1 E; punição ou bônus)
@@ -1375,7 +1377,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Fase final / -: Socorrense-SE tabela [20, 6, 5, 9, 22, 28] jogos [20, 6, 5, 9, 22, 29] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase final / -: Estanciano tabela [18, 3, 9, 6, 17, 26] jogos [18, 3, 9, 6, 17, 25] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - placar corrigido pelo ogol — Socorrense-SE x Confiança (2011-03-05): RSSSF 0-1, ogol 1-0; fica o do ogol, que fecha com a tabela publicada
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 2 jogos (ex.: Guarany-SE x América-SE, ogol 2011-04-30); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos, com o Futebol Nacional dando a do ogol (ex.: Confiança x São Domingos-SE, ogol 2011-04-30); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Guarany-SE 1-0 América-SE: RSSSF 2011-03-30, ogol 2011-04-30; fica a da RSSSF
 - vencedor da final pelos jogos (São Domingos-SE) diferente do campeão oficial (River Plate-SE); fica o oficial
 - Fase final: Guarany-SE com 28 pontos na classificação geral (+2), mas a linha não fecha com os jogos lidos: sem ajuste
 
@@ -1533,12 +1536,23 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2017
 
-- tabela publicada x jogos — Segunda fase / -: Itabaiana tabela [10, 8, 1, 1, 24, 9] jogos [9, 7, 1, 1, 23, 9] — a tabela conta 10 jogos e as fontes trazem 9
-- tabela publicada x jogos — Segunda fase / -: Boca Júnior-SE tabela [10, 3, 0, 7, 19, 18] jogos [9, 3, 0, 6, 19, 17] — a tabela conta 10 jogos e as fontes trazem 9
-- placar diferente no ogol — Estanciano x Lagarto (2017-03-11): RSSSF 0-1, ogol 2-1; fica o da RSSSF
-- placar diferente no ogol — Estanciano x Lagarto (2017-03-11): RSSSF 2-1, ogol 0-1; fica o da RSSSF
 - placar diferente no ogol — Botafogo-SE x Dorense (2017-04-16): RSSSF 0-3, ogol 0-4; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 9 jogos (ex.: Boca Júnior-SE x Frei Paulistano, ogol 2017-04-12); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Boca Júnior-SE 0-1 Frei Paulistano: RSSSF 2017-02-11, ogol 2017-04-12; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Dorense 1-1 Estanciano: RSSSF 2017-02-18, ogol 2017-04-01; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Sergipe 1-2 Confiança: RSSSF 2017-02-19, ogol 2017-03-19; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Estanciano 0-1 Lagarto: RSSSF 2017-02-22, ogol 2017-03-12; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Frei Paulistano 0-1 Confiança: RSSSF 2017-02-23, ogol 2017-03-11; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Confiança 3-1 Amadense: RSSSF 2017-03-02, ogol 2017-04-14; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Sergipe 2-0 Frei Paulistano: RSSSF 2017-03-05, ogol 2017-04-06; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Itabaiana 1-2 Confiança: RSSSF 2017-04-19, ogol 2017-05-06; fica a da RSSSF
+- jogo só no ogol, incluído em Second Phase - Hexagonal: Itabaiana 1-0 Boca Júnior-SE (2017-03-08)
+- só na RSSSF (não achado no ogol): Itabaiana 1-0 Boca Júnior-SE (2017-02-18)
+- datas_corrigidas.csv: Estanciano x Lagarto achado pelo confronto e o placar (data no pacote 2017-02-22, na linha 2017-03-11) -> 2017-02-22
+- datas_corrigidas.csv: Frei Paulistano x Confiança achado pelo confronto e o placar (data no pacote 2017-02-23, na linha 2017-03-11) -> 2017-02-23
+- datas_corrigidas.csv: Sergipe x Confiança achado pelo confronto e o placar (data no pacote 2017-02-19, na linha 2017-03-19) -> 2017-02-19
+- datas_corrigidas.csv: Dorense x Estanciano achado pelo confronto e o placar (data no pacote 2017-02-18, na linha 2017-04-01) -> 2017-02-18
+- datas_corrigidas.csv: Boca Júnior-SE x Frei Paulistano achado pelo confronto e o placar (data no pacote 2017-02-11, na linha 2017-04-12) -> 2017-02-11
+- datas_corrigidas.csv: Itabaiana x Confiança achado pelo confronto e o placar (data no pacote 2017-04-19, na linha 2017-05-06) -> 2017-04-19
 - 6 datas corrigidas (datas_corrigidas.csv; ex.: Estanciano x Lagarto 2017-03-11 -> 2017-02-22, Futebol Nacional (dois jogos do confronto no mesmo dia); jogo da 1ª fase com a data do da 2ª)
 - 1 jogo(s) repetido(s) tirado(s) (o mesmo jogo duas vezes)
 
@@ -1600,7 +1614,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2021
 
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Boca Júnior-SE x Frei Paulistano, ogol 2021-02-28); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos, com o Futebol Nacional dando a do ogol (ex.: Boca Júnior-SE x Frei Paulistano, ogol 2021-02-28); fica a do ogol
 - jogo só no ogol, incluído em FIRST STAGE:: Sergipe 1-1 Boca Júnior-SE (2021-03-10)
 - jogo só no ogol, incluído em FIRST STAGE:: Atlético Gloriense 0-2 Lagarto (2021-03-13)
 - jogo só no ogol, incluído em FIRST STAGE:: América de Pedrinhas 1-1 Dorense (2021-03-17)

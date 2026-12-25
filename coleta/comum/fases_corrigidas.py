@@ -36,6 +36,18 @@ def aplicar(pasta: Path, ano, partidas: list, nome, log: list[str]) -> None:
         usados.add(k)
         p.fase = r["fase_certa"]
     faltam = [k for k in por_chave if k not in usados]
+    # o jogo que ficou com a data da página em vez da do ogol (revisão de 23/12, item 6; a linha foi feita sobre a data do
+    # ogol): o único jogo do confronto com o mesmo placar
+    for k in list(faltam):
+        r = por_chave[k]
+        mesmo = [p for p in partidas if nome(p.mandante) == r["mandante"] and nome(p.visitante) == r["visitante"]
+                 and (not r["placar"] or f"{p.gm}-{p.gv}" == r["placar"]) and p.fase != r["fase_certa"]]
+        if len(mesmo) == 1:
+            log.append(f"{ano}: fases_corrigidas.csv: {r['mandante']} x {r['visitante']} achado pelo confronto e o placar "
+                       f"(data no pacote {mesmo[0].data or 'nenhuma'}, na linha {r['data']})")
+            mesmo[0].fase = r["fase_certa"]
+            usados.add(k)
+            faltam.remove(k)
     if faltam:
         raise ValueError(f"{ano}: fases_corrigidas.csv sem jogo correspondente no pacote: {faltam[:5]}")
     log.append(f"{ano}: {len(usados)} fases corrigidas (fases_corrigidas.csv, {linhas[0]['fonte']})")

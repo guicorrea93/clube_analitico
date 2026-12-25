@@ -655,7 +655,7 @@ como na RSSSF.
 ### 1943
 
 - tabela publicada x jogos — Fase única / -: São Paulo tabela [20, 4, 1, 15, 38, 77] jogos [20, 15, 3, 2, 63, 22] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: São Paulo x Portuguesa Santista, ogol 1943-05-30); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos, com o Futebol Nacional dando a do ogol (ex.: São Paulo x Portuguesa Santista, ogol 1943-05-30); fica a do ogol
 
 ### 1944
 
@@ -1436,7 +1436,7 @@ como na RSSSF.
 - tabela publicada x jogos — 2º Turno / Grupo B: Botafogo-SP tabela [26, 6, 7, 13, 25, 41] jogos [26, 5, 7, 14, 25, 42] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — 2º Turno / Grupo B: São Bento tabela [26, 6, 7, 13, 26, 45] jogos [26, 5, 8, 13, 29, 49] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — 2º Turno / Grupo B: Paulista tabela [26, 7, 4, 15, 25, 40] jogos [26, 7, 4, 15, 26, 42] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Santos x América-SP, ogol 1969-03-19); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Santos 2-1 América-SP: RSSSF 1969-04-19, ogol 1969-03-19; fica a da RSSSF
 - só na RSSSF (não achado no ogol): Corinthians 2-2 Portuguesa (1969-06-08)
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Santos
 
@@ -1494,7 +1494,7 @@ como na RSSSF.
 ### 1977
 
 - mando da RSSSF trocado pelo do ogol (a página escreve as partidas de Corinthians x Ponte Preta na Final sempre na mesma ordem) — ogol Ponte Preta 0-1 Corinthians (1977-10-06)
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Santos x Corinthians, ogol 1977-06-21); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Santos 1-1 Corinthians: RSSSF 1977-03-20, ogol 1977-06-21; fica a da RSSSF
 - só na RSSSF (não achado no ogol): Palmeiras None-None Botafogo-SP (1977-10-02)
 
 ### 1978
@@ -1527,7 +1527,7 @@ como na RSSSF.
 - placar diferente no ogol — Corinthians x Guarani (1978-11-19): RSSSF 2-2, ogol 3-2; fica o da RSSSF
 - placar diferente no ogol — Corinthians x Juventus-SP (1979-04-19): RSSSF 0-0, ogol 0-1; fica o da RSSSF
 - placar diferente no ogol — Santos x Ponte Preta (1979-04-19): RSSSF 1-1, ogol 1-2; fica o da RSSSF
-- placar diferente no ogol — Palmeiras x São Paulo (1979-06-17): RSSSF 0-0, ogol 0-1; fica o da RSSSF
+- placar diferente no ogol, num jogo a mais de 7 dias — Palmeiras x São Paulo (RSSSF 0-0, ogol 0-1, 1979-05-17); fica o da RSSSF
 - só o mês difere entre RSSSF e ogol em 16 jogos; fica a da RSSSF: Guarani x Ponte Preta 1979-06-03 (ogol 1979-05-03); Corinthians x Botafogo-SP 1979-06-05 (ogol 1979-05-05); Palmeiras x Guarani 1979-06-06 (ogol 1979-05-06); Santos x Ponte Preta 1979-06-07 (ogol 1979-05-07); São Paulo x Guarani 1979-06-09 (ogol 1979-05-09); Juventus-SP x Botafogo-SP 1979-06-09 (ogol 1979-05-09); Francana x Portuguesa 1979-06-10 (ogol 1979-05-10); Palmeiras x Ponte Preta 1979-06-10 (ogol 1979-05-10); Santos x Corinthians 1979-06-10 (ogol 1979-05-10); São Paulo x Botafogo-SP 1979-06-13 (ogol 1979-05-13); Juventus-SP x Ponte Preta 1979-06-13 (ogol 1979-05-13); Corinthians x Guarani 1979-06-14 (ogol 1979-05-14); Santos x Guarani 1979-06-16 (ogol 1979-05-16); Palmeiras x São Paulo 1979-06-17 (ogol 1979-05-17); São Paulo x Santos 1979-06-20 (ogol 1979-05-20); Ponte Preta x Guarani 1979-06-27 (ogol 1979-05-27)
 - só na RSSSF (não achado no ogol): Velo Clube 3-1 Paulista (1979-06-03)
 - só na RSSSF (não achado no ogol): Velo Clube 0-0 Paulista (1979-06-06)
@@ -1547,7 +1547,7 @@ como na RSSSF.
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Santo André
 - Santo André — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santo André)
 - mando da RSSSF trocado pelo do ogol (a página escreve as partidas de Corinthians x Ponte Preta na FINAL sempre na mesma ordem) — ogol Ponte Preta 0-1 Corinthians (1980-02-03)
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Ponte Preta x Guarani, ogol 1979-11-22); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Ponte Preta 2-1 Guarani: RSSSF 1980-01-27, ogol 1979-11-22; fica a da RSSSF
 - ano errado numa das datas — Portuguesa 1-0 Velo Clube: RSSSF 1979-08-19, ogol 1978-08-19; fica a da RSSSF
 - ano errado numa das datas — Ponte Preta 1-0 Guarani: RSSSF 1979-08-19, ogol 1978-08-19; fica a da RSSSF
 - ano errado numa das datas — Noroeste 1-2 América-SP: RSSSF 1979-08-19, ogol 1978-08-19; fica a da RSSSF
@@ -1558,7 +1558,6 @@ como na RSSSF.
 - só na RSSSF (não achado no ogol): Marília 2-0 Santo André (1979-12-05)
 - só na RSSSF (não achado no ogol): Santo André 2-1 Marília (1979-12-08)
 - só na RSSSF (não achado no ogol): Marília 4-1 Santo André (1979-12-12)
-- data corrigida — Ponte Preta 2-1 Guarani: 1979-11-22 -> 1980-01-27: o Ponte Preta jogava outro jogo em 1979-11-22; data do Futebol Nacional (SP-021)
 - fora da classificação (só jogou contra a A1 a repescagem/rebaixamento): Santo André (RC4-014)
 
 ### 1980
@@ -1691,7 +1690,7 @@ como na RSSSF.
 - 13 jogos do Ponte Preta ficam de fora: perdeu a vaga na 1ª divisão e todos os jogos dela foram cancelados (nota da página; FN "Cancelado"; o ogol não os tem; achado SP-014)
 - 10 jogos do Bandeirante ficam de fora: perdeu a vaga na 1ª divisão e todos os jogos dele foram cancelados (nota da página; FN "Cancelado"; o ogol não os tem; achado SP-014)
 - placar diferente no ogol — Guarani x Corinthians (1988-07-31): RSSSF 0-0, ogol 0-1; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Portuguesa x XV de Piracicaba, ogol 1988-06-02); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Portuguesa 1-0 XV de Piracicaba: RSSSF 1988-05-18, ogol 1988-06-02; fica a da RSSSF
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Corinthians
 
 ### 1989
@@ -1702,7 +1701,15 @@ como na RSSSF.
 
 - tabela publicada x jogos — Terceira fase / Grupo Preto: Corinthians tabela [12, 5, 7, 0, 13, 6] jogos [12, 5, 7, 0, 11, 6] — placar diverge entre RSSSF e ogol em Botafogo-SP x Corinthians (None-None x 1-1) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - tabela publicada x jogos — Terceira fase / Grupo Preto: Botafogo-SP tabela [12, 5, 2, 5, 12, 11] jogos [12, 5, 2, 5, 12, 9] — placar diverge entre RSSSF e ogol em Botafogo-SP x Corinthians (None-None x 1-1) e nenhuma das versões fecha com a tabela; fica a RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 9 jogos (ex.: Ponte Preta x Santos, ogol 1990-03-30); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Ponte Preta 1-0 Santos: RSSSF 1990-02-24, ogol 1990-03-30; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Ituano 1-0 Palmeiras: RSSSF 1990-02-25, ogol 1990-03-21; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Corinthians 3-0 Santo André: RSSSF 1990-02-25, ogol 1990-03-22; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Noroeste 0-2 Portuguesa: RSSSF 1990-02-25, ogol 1990-03-21; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Juventus-SP 0-0 Guarani: RSSSF 1990-02-25, ogol 1990-03-22; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — São Paulo 0-1 XV de Piracicaba: RSSSF 1990-02-25, ogol 1990-03-21; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — União São João 1-1 Botafogo-SP: RSSSF 1990-02-25, ogol 1990-03-21; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Catanduvense 0-2 Ponte Preta: RSSSF 1990-03-28, ogol 1990-04-04; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Corinthians 1-1 Portuguesa: RSSSF 1990-04-18, ogol 1990-05-09; fica a da RSSSF
 - Botafogo-SP 1-1 Corinthians — pontos para o Corinthians (W.O. 0-2 dado ao Corinthians (FN))
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Bragantino
 
@@ -1744,21 +1751,37 @@ como na RSSSF.
 - tabela publicada x jogos — 2º Turno / -: Ponte Preta tabela [30, 8, 10, 12, 37, 43] jogos [30, 8, 10, 12, 37, 44] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — 2º Turno / -: Ituano tabela [30, 5, 9, 16, 22, 46] jogos [30, 5, 9, 16, 21, 46] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - placar diferente no ogol — Santo André x Portuguesa (1994-05-07): RSSSF 1-3, ogol 1-2; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 5 jogos (ex.: Santos x Bragantino, ogol 1994-03-15); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Santos 1-0 Bragantino: RSSSF 1994-01-22, ogol 1994-03-15; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Palmeiras 1-1 Rio Branco-SP: RSSSF 1994-01-23, ogol 1994-03-15; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Santos 1-1 Ferroviária-SP: RSSSF 1994-02-23, ogol 1994-03-04; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — GE Novorizontino 1-0 Santos: RSSSF 1994-02-27, ogol 1994-03-17; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Santos 3-1 América-SP: RSSSF 1994-03-02, ogol 1994-03-10; fica a da RSSSF
 - Mogi Mirim tem a marca de rebaixado na RSSSF, mas jogou a 1ª divisão em 1995: não caiu (SP-015)
 
 ### 1995
 
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): XV de Novembro
 - XV de Novembro — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (XV de Piracicaba)
-- placar diferente no ogol — Santos x Ponte Preta (1995-03-20): RSSSF 4-2, ogol 4-1; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 12 jogos (ex.: Portuguesa x Palmeiras, ogol 1995-01-29); fica a do ogol
+- placar diferente no ogol, num jogo a mais de 7 dias — Santos x Ponte Preta (RSSSF 4-2, ogol 4-1, 1995-03-20); fica o da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Portuguesa 2-1 Palmeiras: RSSSF 1995-01-19, ogol 1995-01-29; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Araçatuba 0-3 São Paulo: RSSSF 1995-01-19, ogol 1995-01-29; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Corinthians 0-0 Santos: RSSSF 1995-02-05, ogol 1995-03-15; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Portuguesa 0-0 Juventus-SP: RSSSF 1995-02-08, ogol 1995-02-15; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Ponte Preta 3-2 Juventus-SP: RSSSF 1995-02-12, ogol 1995-03-15; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — União São João 1-2 Portuguesa: RSSSF 1995-02-18, ogol 1995-03-15; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Ferroviária-SP 1-2 Ponte Preta: RSSSF 1995-02-19, ogol 1995-04-12; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Ponte Preta 2-2 São Paulo: RSSSF 1995-03-04, ogol 1995-03-29; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — São Paulo 2-2 XV de Piracicaba: RSSSF 1995-03-08, ogol 1995-04-12; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Palmeiras 2-2 Rio Branco-SP: RSSSF 1995-03-09, ogol 1995-03-16; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Santos 4-2 Ponte Preta: RSSSF 1995-03-09, ogol 1995-03-20; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — União São João 4-2 Palmeiras: RSSSF 1995-03-23, ogol 1995-03-30; fica a da RSSSF
 - jogo só no ogol, incluído em Schedule of Championship of São Paulo 1995 - Final Fase:: União São João 1-1 Santos (1995-07-15)
 - jogo só no ogol, incluído em Schedule of Championship of São Paulo 1995 - Final Fase:: Portuguesa 0-1 Corinthians (1995-07-15)
 - jogo só no ogol, incluído em Schedule of Championship of São Paulo 1995 - Final Fase: / Group 1: São Paulo 0-1 Palmeiras (1995-07-16)
 - jogo só no ogol, incluído em Schedule of Championship of São Paulo 1995 - Final Fase: / Group 1: Mogi Mirim 1-0 Guarani (1995-07-16)
 - jogo só no ogol, incluído em FINAL: Palmeiras 1-2 Corinthians (1995-08-06)
-- placar corrigido — Santos 4-2 -> 4-1 Ponte Preta (1995-03-20): FN e ogol (QS-012)
+- placar corrigido — Santos 4-2 -> 4-1 Ponte Preta (1995-03-09): FN e ogol (QS-012)
+- data corrigida — Santos 4-1 Ponte Preta: 1995-03-09 -> 1995-03-20: FN e ogol (QS-012)
 - classificação geral da página: Portuguesa +1 ponto(s) no total (10 pontos com 3 V e 0 E)
 
 ### 1996
@@ -1783,9 +1806,9 @@ como na RSSSF.
 
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Uniao SJ
 - Uniao SJ — clube que o ogol não tem; entra só pela RSSSF
-- placar diferente no ogol — Portuguesa Santista x Juventus-SP (1998-02-11): RSSSF 2-4, ogol 2-1; fica o da RSSSF
+- placar diferente no ogol, num jogo a mais de 7 dias — Portuguesa Santista x Juventus-SP (RSSSF 2-4, ogol 2-1, 1998-02-11); fica o da RSSSF
 - placar corrigido pelo ogol — São Paulo x Santos (1998-03-28): RSSSF 3-0, ogol 2-1; fica o do ogol, que fecha com a tabela publicada
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Portuguesa Santista x Juventus-SP, ogol 1998-02-11); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Portuguesa Santista 2-4 Juventus-SP: RSSSF 1998-03-22, ogol 1998-02-11; fica a da RSSSF
 - só na RSSSF (não achado no ogol): Portuguesa Santista 2-1 Juventus-SP (None)
 - só na RSSSF (não achado no ogol): Juventus-SP 0-1 Inter de Limeira (1998-03-15)
 - só na RSSSF (não achado no ogol): Araçatuba 1-0 Portuguesa Santista (1998-03-15)
@@ -1798,8 +1821,6 @@ como na RSSSF.
 - só na RSSSF (não achado no ogol): Juventus-SP 0-1 Portuguesa Santista (1998-04-12)
 - só na RSSSF (não achado no ogol): Inter de Limeira 5-3 Juventus-SP (1998-04-19)
 - só na RSSSF (não achado no ogol): Portuguesa Santista 1-0 Araçatuba (1998-04-19)
-- data corrigida — Portuguesa Santista 2-1 Juventus-SP: sem data -> 1998-02-11: jogo da 1ª fase, rodada 7 [Feb 11,12]; dia pelo FN e o ogol (QS-012)
-- data corrigida — Portuguesa Santista 2-4 Juventus-SP: 1998-02-11 -> 1998-03-22: jogo do torneio do descenso, rodada 2 [Mar 22] na página e no FN (QS-012)
 - 12 jogos da fase "Final" passam para "Torneio de rebaixamento" (FASE_ANO/FASE_JOGO)
 - Araçatuba tem a marca de rebaixado na RSSSF, mas jogou a 1ª divisão em 1999: não caiu (SP-015)
 - Inter de Limeira tem a marca de rebaixado na RSSSF, mas jogou a 1ª divisão em 1999: não caiu (SP-015)
@@ -1869,7 +1890,7 @@ como na RSSSF.
 ### 2004
 
 - placar diferente no ogol — Paulista x Ponte Preta (2004-03-20): RSSSF 2-2, ogol 4-3; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Juventus-SP x Ponte Preta, ogol 2004-02-11); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Juventus-SP 0-3 Ponte Preta: RSSSF 2004-02-01, ogol 2004-02-11; fica a da RSSSF
 - só na RSSSF (não achado no ogol): Juventus-SP None-None Ponte Preta (2004-01-31)
 - Primeira fase / Grupo 2: Oeste com 2 pontos na tabela (-8), fora da ordem da tabela (erro da página?): sem ajuste
 
@@ -1898,7 +1919,7 @@ como na RSSSF.
 
 ### 2007
 
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Santos x América-SP, ogol 2007-02-14); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos, com o Futebol Nacional dando a do ogol (ex.: Santos x América-SP, ogol 2007-02-14); fica a do ogol
 - data da FPF (oficial) em 3 jogos (QS-008): Rio Branco-SP x Ponte Preta 2007-02-07 -> 2007-02-08; Noroeste x Ponte Preta 2007-03-25 -> 2007-03-24; Santos x São Caetano 2007-05-05 -> 2007-05-06
 - 6 jogos da FPF sem par no pacote (ex.: Ponte Preta x Noroeste, 14/04/2007, fase 2)
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Santos
@@ -1978,12 +1999,13 @@ como na RSSSF.
 ### 2014
 
 - placar diferente no ogol — XV de Piracicaba x São Paulo (2014-02-26): RSSSF 1-2, ogol 1-3; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Ponte Preta x Ituano, ogol 2014-02-12); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Ponte Preta 1-3 Ituano: RSSSF 2014-01-19, ogol 2014-02-12; fica a da RSSSF
 - jogo só no ogol, incluído em First Phase: Mogi Mirim 3-3 Atlético Sorocaba (2014-01-29)
 - jogo só no ogol, incluído em First Phase: Oeste 1-1 Comercial-RP (2014-01-29)
 - jogo só no ogol, incluído em First Phase: Portuguesa 4-0 Linense (2014-02-09)
 - placar corrigido — XV de Piracicaba 1-2 -> 1-3 São Paulo (2014-02-26): FN, ogol e FPF (jogo 103); os 3 autores do São Paulo já estão na página (QS-012)
 - data da FPF (oficial) em 5 jogos (QS-008): Paulista x Penapolense 2014-02-09 -> 2014-02-11; São Bernardo x Atlético Sorocaba 2014-02-09 -> 2014-02-11; Santos x Comercial-RP 2014-02-09 -> 2014-02-11; Osasco Audax x Penapolense 2014-03-09 -> 2014-03-11; Portuguesa x Bragantino 2014-03-09 -> 2014-03-12
+- 1 jogos da FPF sem par no pacote (ex.: Ponte Preta x Ituano SAF, 12/02/2014, fase 1         )
 
 ### 2015
 
@@ -2078,7 +2100,7 @@ como na RSSSF.
 ### 2022
 
 - tabela publicada x jogos — Primeira fase / -: Corinthians tabela [12, 7, 2, 3, 19, 11] jogos [12, 7, 2, 3, 19, 9] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Palmeiras x Corinthians, ogol 2022-03-17); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos, com o Futebol Nacional dando a do ogol (ex.: Palmeiras x Corinthians, ogol 2022-03-17); fica a do ogol
 - jogo do Troféu do Interior no ogol (torneio à parte), fica de fora: Mirassol 0-1 EC Água Santa (2022-03-25)
 - jogo do Troféu do Interior no ogol (torneio à parte), fica de fora: Ferroviária-SP 1-1 Inter de Limeira (2022-03-26)
 - jogo do Troféu do Interior no ogol (torneio à parte), fica de fora: Botafogo-SP 3-0 Inter de Limeira (2022-03-28)

@@ -2382,101 +2382,101 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2017,Segunda fase,1,Dorense,1,3,1,1,0,0,4,0,meio
 2017,Segunda fase,1,Amadense,2,3,1,1,0,0,2,0,meio
 2017,Segunda fase,1,Estanciano,3,3,1,1,0,0,2,1,meio
-2017,Segunda fase,1,Confiança,4,1,1,0,1,0,1,1,meio
-2017,Segunda fase,1,Frei Paulistano,5,1,1,0,1,0,1,1,meio
-2017,Segunda fase,1,Boca Júnior-SE,6,0,0,0,0,0,0,0,meio
-2017,Segunda fase,1,Itabaiana,7,0,0,0,0,0,0,0,meio
-2017,Segunda fase,1,Lagarto,8,0,1,0,0,1,1,2,meio
+2017,Segunda fase,1,Itabaiana,4,3,1,1,0,0,1,0,meio
+2017,Segunda fase,1,Confiança,5,1,1,0,1,0,1,1,meio
+2017,Segunda fase,1,Frei Paulistano,6,1,1,0,1,0,1,1,meio
+2017,Segunda fase,1,Lagarto,7,0,1,0,0,1,1,2,meio
+2017,Segunda fase,1,Boca Júnior-SE,8,0,1,0,0,1,0,1,meio
 2017,Segunda fase,1,Sergipe,9,0,1,0,0,1,0,2,meio
 2017,Segunda fase,1,Botafogo-SE,10,0,1,0,0,1,0,4,meio
 2017,Segunda fase,2,Estanciano,1,6,2,2,0,0,4,1,meio
-2017,Segunda fase,2,Dorense,2,4,2,1,1,0,4,0,meio
-2017,Segunda fase,2,Amadense,3,4,2,1,1,0,4,2,meio
-2017,Segunda fase,2,Itabaiana,4,3,1,1,0,0,1,0,meio
+2017,Segunda fase,2,Itabaiana,2,6,2,2,0,0,2,0,meio
+2017,Segunda fase,2,Dorense,3,4,2,1,1,0,4,0,meio
+2017,Segunda fase,2,Amadense,4,4,2,1,1,0,4,2,meio
 2017,Segunda fase,2,Sergipe,5,3,2,1,0,1,2,3,meio
 2017,Segunda fase,2,Frei Paulistano,6,2,2,0,2,0,3,3,meio
 2017,Segunda fase,2,Confiança,7,1,2,0,1,1,1,2,meio
 2017,Segunda fase,2,Lagarto,8,1,2,0,1,1,1,2,meio
-2017,Segunda fase,2,Boca Júnior-SE,9,0,1,0,0,1,1,2,meio
+2017,Segunda fase,2,Boca Júnior-SE,9,0,2,0,0,2,1,3,meio
 2017,Segunda fase,2,Botafogo-SE,10,0,2,0,0,2,0,6,meio
-2017,Segunda fase,3,Dorense,1,7,3,2,1,0,7,0,meio
-2017,Segunda fase,3,Itabaiana,2,6,2,2,0,0,3,1,meio
+2017,Segunda fase,3,Itabaiana,1,9,3,3,0,0,4,1,meio
+2017,Segunda fase,3,Dorense,2,7,3,2,1,0,7,0,meio
 2017,Segunda fase,3,Estanciano,3,6,3,2,0,1,4,4,meio
 2017,Segunda fase,3,Lagarto,4,4,3,1,1,1,6,3,meio
 2017,Segunda fase,3,Amadense,5,4,3,1,1,1,5,4,meio
 2017,Segunda fase,3,Sergipe,6,4,3,1,1,1,4,5,meio
-2017,Segunda fase,3,Boca Júnior-SE,7,3,2,1,0,1,3,3,meio
+2017,Segunda fase,3,Boca Júnior-SE,7,3,3,1,0,2,3,4,meio
 2017,Segunda fase,3,Frei Paulistano,8,2,3,0,2,1,4,5,meio
 2017,Segunda fase,3,Confiança,9,2,3,0,2,1,3,4,meio
 2017,Segunda fase,3,Botafogo-SE,10,0,3,0,0,3,1,11,meio
 2017,Segunda fase,4,Dorense,1,10,4,3,1,0,10,1,meio
-2017,Segunda fase,4,Lagarto,2,7,4,2,1,1,11,3,meio
-2017,Segunda fase,4,Itabaiana,3,7,3,2,1,0,3,1,meio
-2017,Segunda fase,4,Boca Júnior-SE,4,6,3,2,0,1,6,3,meio
+2017,Segunda fase,4,Itabaiana,2,10,4,3,1,0,4,1,meio
+2017,Segunda fase,4,Lagarto,3,7,4,2,1,1,11,3,meio
+2017,Segunda fase,4,Boca Júnior-SE,4,6,4,2,0,2,6,4,meio
 2017,Segunda fase,4,Estanciano,5,6,4,2,0,2,5,7,meio
 2017,Segunda fase,4,Confiança,6,5,4,1,2,1,5,5,meio
 2017,Segunda fase,4,Sergipe,7,5,4,1,2,1,4,5,meio
 2017,Segunda fase,4,Amadense,8,4,4,1,1,2,6,6,meio
 2017,Segunda fase,4,Frei Paulistano,9,2,4,0,2,2,4,8,meio
 2017,Segunda fase,4,Botafogo-SE,10,0,4,0,0,4,1,16,meio
-2017,Segunda fase,5,Lagarto,1,10,5,3,1,1,13,4,meio
-2017,Segunda fase,5,Dorense,2,10,5,3,1,1,11,3,meio
-2017,Segunda fase,5,Itabaiana,3,10,4,3,1,0,8,2,meio
+2017,Segunda fase,5,Itabaiana,1,13,5,4,1,0,9,2,meio
+2017,Segunda fase,5,Lagarto,2,10,5,3,1,1,13,4,meio
+2017,Segunda fase,5,Dorense,3,10,5,3,1,1,11,3,meio
 2017,Segunda fase,5,Estanciano,4,9,5,3,0,2,8,7,meio
 2017,Segunda fase,5,Confiança,5,8,5,2,2,1,7,6,meio
 2017,Segunda fase,5,Sergipe,6,8,5,2,2,1,6,6,meio
-2017,Segunda fase,5,Boca Júnior-SE,7,6,4,2,0,2,7,5,meio
+2017,Segunda fase,5,Boca Júnior-SE,7,6,5,2,0,3,7,6,meio
 2017,Segunda fase,5,Amadense,8,4,5,1,1,3,7,11,meio
 2017,Segunda fase,5,Frei Paulistano,9,2,5,0,2,3,5,10,meio
 2017,Segunda fase,5,Botafogo-SE,10,0,5,0,0,5,1,19,meio
-2017,Segunda fase,6,Dorense,1,13,6,4,1,1,14,3,meio
-2017,Segunda fase,6,Itabaiana,2,13,5,4,1,0,13,4,meio
+2017,Segunda fase,6,Itabaiana,1,16,6,5,1,0,14,4,meio
+2017,Segunda fase,6,Dorense,2,13,6,4,1,1,14,3,meio
 2017,Segunda fase,6,Lagarto,3,11,6,3,2,1,14,5,meio
 2017,Segunda fase,6,Confiança,4,11,6,3,2,1,11,8,meio
 2017,Segunda fase,6,Estanciano,5,10,6,3,1,2,9,8,meio
 2017,Segunda fase,6,Sergipe,6,9,6,2,3,1,6,6,meio
-2017,Segunda fase,6,Boca Júnior-SE,7,6,5,2,0,3,9,9,meio
+2017,Segunda fase,6,Boca Júnior-SE,7,6,6,2,0,4,9,10,meio
 2017,Segunda fase,6,Amadense,8,4,6,1,1,4,9,16,meio
 2017,Segunda fase,6,Frei Paulistano,9,3,6,0,3,3,5,10,meio
 2017,Segunda fase,6,Botafogo-SE,10,0,6,0,0,6,1,22,meio
-2017,Segunda fase,7,Itabaiana,1,16,6,5,1,0,15,5,meio
+2017,Segunda fase,7,Itabaiana,1,19,7,6,1,0,16,5,meio
 2017,Segunda fase,7,Dorense,2,13,6,4,1,1,14,3,meio
 2017,Segunda fase,7,Lagarto,3,11,6,3,2,1,14,5,meio
 2017,Segunda fase,7,Confiança,4,11,7,3,2,2,11,9,meio
 2017,Segunda fase,7,Estanciano,5,10,6,3,1,2,9,8,meio
-2017,Segunda fase,7,Boca Júnior-SE,6,9,6,3,0,3,16,10,meio
+2017,Segunda fase,7,Boca Júnior-SE,6,9,7,3,0,4,16,11,meio
 2017,Segunda fase,7,Sergipe,7,9,7,2,3,2,7,8,meio
 2017,Segunda fase,7,Amadense,8,7,7,2,1,4,10,16,meio
 2017,Segunda fase,7,Frei Paulistano,9,3,7,0,3,4,6,17,meio
 2017,Segunda fase,7,Botafogo-SE,10,0,6,0,0,6,1,22,meio
-2017,Segunda fase,8,Itabaiana,1,19,7,6,1,0,19,5,meio
+2017,Segunda fase,8,Itabaiana,1,22,8,7,1,0,20,5,meio
 2017,Segunda fase,8,Confiança,2,14,8,4,2,2,14,11,meio
 2017,Segunda fase,8,Dorense,3,13,6,4,1,1,14,3,meio
 2017,Segunda fase,8,Lagarto,4,11,6,3,2,1,14,5,meio
 2017,Segunda fase,8,Estanciano,5,10,6,3,1,2,9,8,meio
 2017,Segunda fase,8,Amadense,6,10,8,3,1,4,11,16,meio
-2017,Segunda fase,8,Boca Júnior-SE,7,9,7,3,0,4,16,11,meio
+2017,Segunda fase,8,Boca Júnior-SE,7,9,8,3,0,5,16,12,meio
 2017,Segunda fase,8,Sergipe,8,9,8,2,3,3,9,11,meio
 2017,Segunda fase,8,Frei Paulistano,9,3,8,0,3,5,6,21,meio
 2017,Segunda fase,8,Botafogo-SE,10,0,6,0,0,6,1,22,meio
-2017,Segunda fase,9,Itabaiana,1,19,8,6,1,1,20,7,meio
+2017,Segunda fase,9,Itabaiana,1,22,9,7,1,1,21,7,meio
 2017,Segunda fase,9,Confiança,2,17,9,5,2,2,16,12,meio
 2017,Segunda fase,9,Dorense,3,13,6,4,1,1,14,3,meio
 2017,Segunda fase,9,Sergipe,4,12,9,3,3,3,12,12,meio
 2017,Segunda fase,9,Lagarto,5,11,6,3,2,1,14,5,meio
 2017,Segunda fase,9,Estanciano,6,10,6,3,1,2,9,8,meio
 2017,Segunda fase,9,Amadense,7,10,9,3,1,5,12,19,meio
-2017,Segunda fase,9,Boca Júnior-SE,8,9,8,3,0,5,17,14,meio
+2017,Segunda fase,9,Boca Júnior-SE,8,9,9,3,0,6,17,15,meio
 2017,Segunda fase,9,Frei Paulistano,9,6,9,1,3,5,9,22,meio
 2017,Segunda fase,9,Botafogo-SE,10,0,6,0,0,6,1,22,meio
-2017,Segunda fase,10,Itabaiana,1,22,9,7,1,1,23,9,meio
+2017,Segunda fase,10,Itabaiana,1,25,10,8,1,1,24,9,meio
 2017,Segunda fase,10,Confiança,2,20,10,6,2,2,20,14,meio
 2017,Segunda fase,10,Sergipe,3,15,10,4,3,3,14,13,meio
 2017,Segunda fase,10,Dorense,4,13,6,4,1,1,14,3,meio
 2017,Segunda fase,10,Lagarto,5,11,6,3,2,1,14,5,meio
 2017,Segunda fase,10,Estanciano,6,10,6,3,1,2,9,8,meio
 2017,Segunda fase,10,Amadense,7,10,10,3,1,6,13,21,meio
-2017,Segunda fase,10,Boca Júnior-SE,8,9,9,3,0,6,19,17,meio
+2017,Segunda fase,10,Boca Júnior-SE,8,9,10,3,0,7,19,18,meio
 2017,Segunda fase,10,Frei Paulistano,9,6,10,1,3,6,11,26,meio
 2017,Segunda fase,10,Botafogo-SE,10,0,6,0,0,6,1,22,meio
 2019,Primeira fase,1,Itabaiana,1,3,1,1,0,0,3,1,meio

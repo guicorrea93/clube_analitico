@@ -467,8 +467,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Ipiranga — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ipiranga-GO)
 - Nacional — clube que o ogol não tem; entra só pela RSSSF
 - Vila Nova — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vila Nova-GO)
-- 3 linha(s) do datas_corrigidas.csv já com a data certa pela página (o leitor lê a data): podem sair do arquivo
-- 0 datas corrigidas (datas_corrigidas.csv; ex.: Nacional-GO x Anápolis 1968-06-27 -> 1968-06-30, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
+- datas_corrigidas.csv: Nacional-GO x Anápolis achado pelo confronto e o placar (data no pacote 1968-06-30, na linha 1968-06-27) -> 1968-06-30
+- datas_corrigidas.csv: Inhumas x Anapolina achado pelo confronto e o placar (data no pacote 1968-06-30, na linha 1968-06-27) -> 1968-06-30
+- datas_corrigidas.csv: Goiânia x Vila Nova-GO achado pelo confronto e o placar (data no pacote 1968-06-30, na linha 1968-06-27) -> 1968-06-30
+- 3 datas corrigidas (datas_corrigidas.csv; ex.: Nacional-GO x Anápolis 1968-06-27 -> 1968-06-30, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 
 ### 1969
 
@@ -1528,7 +1530,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Fase final / -: Rioverdense tabela [17, 4, 1, 12, 15, 37] jogos [17, 4, 1, 12, 15, 36] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase final / -: Goiânia tabela [17, 2, 7, 8, 19, 31] jogos [17, 2, 7, 8, 18, 31] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - placar diferente no ogol — Goiânia x Rioverdense (2007-02-24): RSSSF 1-2, ogol 0-2; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Goiás x Atlético-GO, ogol 2007-04-20); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Goiás 2-2 Atlético-GO: RSSSF 2007-04-29, ogol 2007-04-20; fica a da RSSSF
 - 1 placares corrigidos (placares_corrigidos.csv, Futebol Nacional e ogol (go1_2007.json) dão 0-2 (BRAGO1-008))
 - classificação geral da página: Atlético-GO -1 ponto(s) no total (40 pontos com 12 V e 5 E)
 
@@ -1554,7 +1556,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2012
 
 - placar corrigido pelo ogol — Vila Nova-GO x Atlético-GO (2012-02-11): RSSSF 1-2, ogol 0-1; fica o do ogol, que fecha com a tabela publicada
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 3 jogos (ex.: Anapolina x CRAC, ogol 2012-02-22); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Anapolina 1-2 CRAC: RSSSF 2012-02-15, ogol 2012-02-22; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Atlético-GO 2-0 Morrinhos: RSSSF 2012-02-15, ogol 2012-02-22; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Goiás 2-0 Rio Verde-GO: RSSSF 2012-02-18, ogol 2012-02-22; fica a da RSSSF
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Goiás
 
 ### 2013

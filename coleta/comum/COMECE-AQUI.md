@@ -10,8 +10,8 @@ Para o agente de coleta Brasil (agente 2) que for continuar este trabalho. Leia 
 Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
 Última atualização: 24/12/2026 (revisão de 23/12, item 2: rebaixados pelo texto da página; item 3: punições e bônus
-pelas tabelas publicadas; item 5: datas; seção 6, "Rebaixados pelo texto da página", "Punições e bônus pelas tabelas
-publicadas" e "Datas"). Antes: 23/12/2026 (Potiguar, `bra-rn-1`; RC5-100; D-67; CL4-022 e amistosos do Catarinense; RC5-009; Paraibano, `bra-pb-1`; Maranhense, `bra-ma-1`; Sergipano, `bra-se-1`; Sul-Mato-Grossense, `bra-ms-1`; Brasiliense, `bra-df-1`; Roraimense, `bra-rr-1`; Rondoniense, `bra-ro-1`; Acreano, `bra-ac-1`; Piauiense, `bra-pi-1`; Tocantinense, `bra-to-1`; Amapaense, `bra-ap-1`; Capixaba, `bra-es-1`; páginas do Internet Archive conferidas com o site; revisão de 23/12, itens 1 e 4 (linhas não lidas, pênaltis e
+pelas tabelas publicadas; item 5: datas; item 6: junção com o ogol; seção 6, "Rebaixados pelo texto da página", "Punições e bônus pelas tabelas
+publicadas", "Datas" e "Junção com o ogol"). Antes: 23/12/2026 (Potiguar, `bra-rn-1`; RC5-100; D-67; CL4-022 e amistosos do Catarinense; RC5-009; Paraibano, `bra-pb-1`; Maranhense, `bra-ma-1`; Sergipano, `bra-se-1`; Sul-Mato-Grossense, `bra-ms-1`; Brasiliense, `bra-df-1`; Roraimense, `bra-rr-1`; Rondoniense, `bra-ro-1`; Acreano, `bra-ac-1`; Piauiense, `bra-pi-1`; Tocantinense, `bra-to-1`; Amapaense, `bra-ap-1`; Capixaba, `bra-es-1`; páginas do Internet Archive conferidas com o site; revisão de 23/12, itens 1 e 4 (linhas não lidas, pênaltis e
 prorrogação; seção 6, "Linhas que o leitor não lê"); seção 3, item 1).
 
 **Documentação completa:** `coleta/comum/documentacao/`. Tem o índice (`README.md`) e uma ficha por competição, com:
@@ -1116,6 +1116,37 @@ O `datas_corrigidas.aplicar` aceita as duas consequências:
 
 Efeito colateral bom: jogos que entravam duas vezes (a versão da página sem data e a do ogol com data) agora se juntam
 (BA 1997, semifinal Bahia x São Francisco; RN 2006, Alecrim x São Gonçalo).
+
+**Junção com o ogol (revisão de 23/12, item 6)**
+
+A `juntar_ogol` dos 27 `importar.py` mudou assim:
+- **A data do ogol não passa por cima da da página sem 3ª fonte.** Quando as duas diferem mais de 3 dias, fica a da
+  página, salvo em três casos:
+  - dia e mês trocados na página ("05/03" × "03/05");
+  - o Futebol Nacional dá a do ogol, e não a da página, até 40 dias de diferença;
+  - a data da página não é a do jogo, porque um dos clubes tem outro jogo nela (a data do turno ou da rodada em todos os
+    jogos, Gaúcho 1980).
+  A 3ª fonte é `futebol_nacional.confirma`: um jogo na data, com o placar e os clubes parecidos (as 4 primeiras letras),
+  no arquivo da coleta ou, sem ele, no da revisão, só para consulta (`revisao/BRB`, `revisao/BRA`, `revisao/BR<UF>1`).
+  Ela não vale quando outro jogo da página, do mesmo confronto, já está naquela data (RJ 2000).
+- **O ano errado é do ogol quando a página está no ano da temporada** (RN 2001: o ogol põe seis jogos em 2002).
+- **O jogo do ogol que é de outro jogo da página não casa:** quando outro jogo do confronto, ainda sem par, com o placar
+  do jogo do ogol, está mais perto dele e o tem como melhor candidato (DF 2006, MG 1976). Aí o jogo da página tenta o
+  próximo candidato livre (PR 2001).
+- **O placar do ogol só corrige o da página a até 7 dias** (AM 1980: o vice mudava por um placar tirado de outro jogo).
+- **No voto dos nomes por fase (`mapear_nomes`), o jogo do ogol com o mando invertido também vota** (RJ 2007: o
+  "Flamengo" da final do 1º turno virava o Vasco).
+
+Também mudou:
+- `datas_corrigidas` e `fases_corrigidas`: a linha feita sobre a data antiga do ogol acha o jogo pelo confronto e o placar
+  (quando só um bate). A linha de um jogo com data não se aplica quando outro jogo do confronto já está na data certa (RJ
+  2000).
+- **Correções que ficaram sem objeto e saíram:** SP 1979 (Ponte Preta x Guarani) e SP 1998 (Portuguesa Santista x
+  Juventus). A do SP 1995 (Santos x Ponte Preta) mudou de chave, para a data da página.
+- **Páginas:** PB 2002 (a data do jogo refeito na linha da nota) e RS 1989 (o Esportivo 1-1 Inter escrito duas vezes).
+
+**Cuidado:** os importadores regravam o cadastro comum (`data/coleta/comum/clubes_ogol.json`). Rodar um por vez: em
+paralelo, um lê o arquivo no meio da gravação do outro (JSONDecodeError).
 
 ## 7. Decisões do Guilherme já tomadas
 

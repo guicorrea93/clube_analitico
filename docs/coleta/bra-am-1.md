@@ -394,8 +394,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - placar diferente no ogol — Olímpico-AM x Rodoviária (1969-05-21): RSSSF 2-0, ogol 2-1; fica o da RSSSF
 - placar diferente no ogol — América-AM x Olímpico-AM (1969-08-03): RSSSF 1-1, ogol 0-1; fica o da RSSSF
-- placar diferente no ogol — Nacional-AM x Fast-AM (1969-08-10): RSSSF 2-0, ogol 1-1; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Nacional-AM x Fast-AM, ogol 1969-08-10); fica a do ogol
+- placar diferente no ogol — Nacional-AM x Fast-AM (1969-08-05): RSSSF 2-0, ogol 1-1; fica o da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Nacional-AM 2-0 Fast-AM: RSSSF 1969-08-05, ogol 1969-08-10; fica a da RSSSF
 - jogo só no ogol, incluído em Fase única: Rio Negro-AM 1-1 São Raimundo (1969-08-06)
 - só na RSSSF (não achado no ogol): Rio Negro-AM None-None São Raimundo (1969-06-25)
 
@@ -411,7 +411,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 1972
 
 - placar diferente no ogol — Nacional-AM x América-AM (1972-03-26): RSSSF 1-0, ogol 1-1; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Nacional-AM x Olímpico-AM, ogol 1972-02-28); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Nacional-AM 0-0 Olímpico-AM: RSSSF 1972-02-23, ogol 1972-02-28; fica a da RSSSF
 
 ### 1973
 
@@ -421,7 +421,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - placar diferente no ogol — Sul América x América-AM (1974-11-10): RSSSF 3-1, ogol 3-0; fica o da RSSSF
 - data com dia e mês trocados na RSSSF em 1 jogos (ex.: Sul América x América-AM); fica a data do ogol
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Nacional-AM x São Raimundo, ogol 1974-11-14); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Nacional-AM 2-0 São Raimundo: RSSSF 1974-11-10, ogol 1974-11-14; fica a da RSSSF
 
 ### 1975
 
@@ -534,9 +534,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Fase final / -: Nacional-AM tabela [2, 1, 0, 1, 4, 2] jogos [30, 18, 8, 4, 48, 16] — a tabela conta 2 jogos e as fontes trazem 30
 - tabela publicada x jogos — Fase final / -: Rio Negro-AM tabela [2, 2, 0, 0, 3, 1] jogos [30, 14, 8, 8, 50, 24] — a tabela conta 2 jogos e as fontes trazem 30
 - tabela publicada x jogos — Fase final / -: Fast-AM tabela [2, 0, 0, 2, 0, 4] jogos [28, 13, 10, 5, 33, 14] — a tabela conta 2 jogos e as fontes trazem 28
-- placar diferente no ogol — Fast-AM x Rio Negro-AM (1980-10-12): RSSSF 1-0, ogol 0-0; fica o da RSSSF
-- placar diferente no ogol — Fast-AM x Rio Negro-AM (1980-11-12): RSSSF 0-0, ogol 1-0; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 3 jogos (ex.: Fast-AM x Rio Negro-AM, ogol 1980-10-12); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Fast-AM 1-0 Rio Negro-AM: RSSSF 1980-10-06, ogol 1980-08-06; fica a da RSSSF
 
 ### 1981
 
@@ -680,8 +678,27 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1996
 
-- data com dia e mês trocados na RSSSF em 1 jogos (ex.: São Raimundo x Cliper); fica a data do ogol
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 27 jogos (ex.: Sul América x Libermorro, ogol 1996-04-06); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias) em 7 jogos, com o Futebol Nacional dando a do ogol (ex.: Cliper x Libermorro, ogol 1996-07-06); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Sul América 1-1 Libermorro: RSSSF 1996-03-31, ogol 1996-04-06; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Rio Negro-AM 0-1 Fast-AM: RSSSF 1996-03-31, ogol 1996-04-07; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — São Raimundo 1-1 América-AM: RSSSF 1996-03-31, ogol 1996-04-14; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Fast-AM 3-0 Sul América: RSSSF 1996-04-21, ogol 1996-04-13; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Princesa 1-2 São Raimundo: RSSSF 1996-04-21, ogol 1996-05-01; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Libermorro 0-3 América-AM: RSSSF 1996-05-08, ogol 1996-05-04; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — São Raimundo 2-1 Cliper: RSSSF 1996-05-08, ogol 1996-05-12; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Rio Negro-AM 2-1 Sul América: RSSSF 1996-05-19, ogol 1996-05-15; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Rio Negro-AM 0-1 Nacional-AM: RSSSF 1996-06-02, ogol 1996-06-09; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Nacional-AM 1-0 Fast-AM: RSSSF 1996-06-06, ogol 1996-06-13; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Libermorro 0-2 Rio Negro-AM: RSSSF 1996-06-06, ogol 1996-06-15; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Fast-AM 4-0 Libermorro: RSSSF 1996-06-16, ogol 1996-06-08; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Princesa 2-0 Sul América: RSSSF 1996-06-16, ogol 1996-06-09; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — São Raimundo 3-0 América-AM: RSSSF 1996-06-23, ogol 1996-06-27; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Cliper 1-0 América-AM: RSSSF 1996-07-07, ogol 1996-07-03; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Nacional-AM 0-0 São Raimundo: RSSSF 1996-07-10, ogol 1996-07-14; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Fast-AM 2-0 América-AM: RSSSF 1996-07-10, ogol 1996-07-18; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Nacional-AM 2-1 Sul América: RSSSF 1996-07-15, ogol 1996-07-20; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Cliper 1-0 Princesa: RSSSF 1996-07-20, ogol 1996-07-14; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Nacional-AM 0-0 Fast-AM: RSSSF 1996-07-20, ogol 1996-07-30; fica a da RSSSF
 - jogo só no ogol, incluído em SECOND STAGE: Princesa 2-1 América-AM (1996-07-24)
 - Primeira fase: Nacional-AM +2 ponto(s) (tabela da página: 14 pontos com 3 V e 3 E; a página fala em pontos de bônus)
 - Primeira fase: Cliper +2 ponto(s) (tabela da página: 8 pontos com 1 V e 3 E; a página fala em pontos de bônus)
@@ -701,7 +718,13 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - mando invertido no ogol — RSSSF Nacional-AM 1-4 Rio Negro-AM, ogol Rio Negro-AM 4-1 Nacional-AM (1999-07-04); fica a RSSSF
 - mando invertido no ogol — RSSSF Fast-AM 0-1 Nacional-AM, ogol Nacional-AM 1-0 Fast-AM (1999-07-07); fica a RSSSF
 - mando invertido no ogol — RSSSF Sul América 0-1 Rio Negro-AM, ogol Rio Negro-AM 1-0 Sul América (1999-07-08); fica a RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 7 jogos (ex.: Nacional-AM x América-AM, ogol 1999-05-06); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Nacional-AM 1-2 América-AM: RSSSF 1999-05-02, ogol 1999-05-06; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Fast-AM 1-0 Cliper: RSSSF 1999-05-09, ogol 1999-05-16; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Fast-AM 2-0 Sul América: RSSSF 1999-05-30, ogol 1999-06-05; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — América-AM 1-4 Cliper: RSSSF 1999-05-30, ogol 1999-06-09; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — São Raimundo 1-1 Nacional-AM: RSSSF 1999-06-03, ogol 1999-06-07; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Cliper 1-1 São Raimundo: RSSSF 1999-06-24, ogol 1999-07-01; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — São Raimundo 3-1 Rio Negro-AM: RSSSF 1999-07-17, ogol 1999-07-22; fica a da RSSSF
 - mando invertido no ogol — RSSSF Nacional-AM 1-1 São Raimundo, ogol São Raimundo 1-1 Nacional-AM (1999-07-12); fica a RSSSF
 
 ### 2000
@@ -758,7 +781,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - mando invertido no ogol — RSSSF Princesa 1-0 Nacional-AM, ogol Nacional-AM 0-1 Princesa (2008-03-09); fica a RSSSF
 - mando invertido no ogol — RSSSF São Raimundo 1-1 Fast-AM, ogol Fast-AM 1-1 São Raimundo (2008-03-09); fica a RSSSF
 - placar corrigido pelo ogol — Nacional-AM x Fast-AM (2008-03-16): RSSSF 1-2, ogol 2-1; fica o do ogol, que fecha com a tabela publicada
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 2 jogos (ex.: Sul América x Libermorro, ogol 2008-03-13); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos, com o Futebol Nacional dando a do ogol (ex.: Sul América x Libermorro, ogol 2008-03-13); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Rio Negro-AM 1-3 América-AM: RSSSF 2008-03-09, ogol 2008-03-14; fica a da RSSSF
 - 2º Turno / Grupo 1: CEPE Iranduba +1 ponto(s) (tabela da página: 5 pontos com 1 V e 1 E; punição ou bônus)
 
 ### 2009
@@ -805,7 +829,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — 1º Turno / -: Princesa tabela [9, 4, 2, 3, 13, 9] jogos [10, 4, 3, 3, 14, 10] — a tabela conta 9 jogos e as fontes trazem 10
 - mando invertido no ogol — RSSSF Princesa 2-0 Operário-AM, ogol Operário-AM 0-2 Princesa (2012-04-04); fica a RSSSF
 - mando invertido no ogol — RSSSF Iranduba 2-1 São Raimundo, ogol São Raimundo 1-2 Iranduba (2012-04-04); fica a RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 4 jogos (ex.: Holanda-AM x Penarol-AM, ogol 2012-04-25); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias) em 2 jogos, com o Futebol Nacional dando a do ogol (ex.: Holanda-AM x Penarol-AM, ogol 2012-04-25); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — CDC da Amazônia 1-3 Nacional-AM: RSSSF 2012-04-21, ogol 2012-04-25; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Rio Negro-AM 3-1 Operário-AM: RSSSF 2012-04-21, ogol 2012-04-25; fica a da RSSSF
 - jogo só no ogol, incluído em 1. Turno - First Phase:: Fast-AM 2-0 São Raimundo (2012-02-04)
 - jogo só no ogol, incluído em 1. Turno - First Phase:: Iranduba 1-2 Penarol-AM (2012-02-04)
 - jogo só no ogol, incluído em 1. Turno - First Phase:: CDC da Amazônia 0-1 Princesa (2012-02-04)
@@ -851,7 +877,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - mando invertido no ogol — RSSSF Nacional-AM 2-0 Rio Negro-AM, ogol Rio Negro-AM 0-2 Nacional-AM (2013-02-16); fica a RSSSF
 - mando invertido no ogol — RSSSF Rio Negro-AM 1-3 Sul América, ogol Sul América 3-1 Rio Negro-AM (2013-03-02); fica a RSSSF
 - placar diferente no ogol — Tarumã x Sul América (2013-04-13): RSSSF 1-1, ogol 2-1; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 2 jogos (ex.: Iranduba x Fast-AM, ogol 2013-03-04); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias) em 2 jogos, com o Futebol Nacional dando a do ogol (ex.: Iranduba x Fast-AM, ogol 2013-03-04); fica a do ogol
 
 ### 2014
 
@@ -887,19 +913,19 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Segunda fase / Grupo A: Amazonas tabela [3, 1, 1, 1, 2, 5] jogos [3, 1, 0, 2, 2, 5] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Princesa do Solimões
 - Princesa do Solimões — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Princesa)
-- ano errado na data da RSSSF — Amazonas 2-1 Nacional-AM: RSSSF 2020-02-15, ogol 2021-02-15; fica a do ogol
-- ano errado na data da RSSSF — Fast-AM 3-0 Iranduba: RSSSF 2020-02-17, ogol 2021-02-17; fica a do ogol
-- ano errado na data da RSSSF — Penarol-AM 0-0 Nacional-AM: RSSSF 2020-02-19, ogol 2021-02-19; fica a do ogol
-- ano errado na data da RSSSF — Manaus FC 1-0 Amazonas: RSSSF 2020-02-21, ogol 2021-02-21; fica a do ogol
-- ano errado na data da RSSSF — Iranduba 2-4 São Raimundo: RSSSF 2020-02-21, ogol 2021-02-21; fica a do ogol
-- ano errado na data da RSSSF — Penarol-AM 3-0 Amazonas: RSSSF 2020-02-23, ogol 2021-02-23; fica a do ogol
-- ano errado na data da RSSSF — Nacional-AM 0-1 Manaus FC: RSSSF 2020-02-23, ogol 2021-02-23; fica a do ogol
-- ano errado na data da RSSSF — São Raimundo 1-0 Fast-AM: RSSSF 2020-02-24, ogol 2021-02-24; fica a do ogol
-- ano errado na data da RSSSF — Manaus FC 2-0 Penarol-AM: RSSSF 2020-02-25, ogol 2021-02-25; fica a do ogol
-- ano errado na data da RSSSF — Manaus FC 2-0 Fast-AM: RSSSF 2020-02-27, ogol 2021-02-27; fica a do ogol
-- ano errado na data da RSSSF — São Raimundo 0-1 Penarol-AM: RSSSF 2020-02-27, ogol 2021-02-27; fica a do ogol
-- ano errado na data da RSSSF — Manaus FC 1-1 Penarol-AM: RSSSF 2020-03-01, ogol 2021-03-01; fica a do ogol
-- ano errado na data da RSSSF — São Raimundo 0-1 Fast-AM: RSSSF 2020-03-01, ogol 2021-03-01; fica a do ogol
+- ano errado na data do ogol — Amazonas 2-1 Nacional-AM: RSSSF 2020-02-15, ogol 2021-02-15; fica a da RSSSF
+- ano errado na data do ogol — Fast-AM 3-0 Iranduba: RSSSF 2020-02-17, ogol 2021-02-17; fica a da RSSSF
+- ano errado na data do ogol — Penarol-AM 0-0 Nacional-AM: RSSSF 2020-02-19, ogol 2021-02-19; fica a da RSSSF
+- ano errado na data do ogol — Manaus FC 1-0 Amazonas: RSSSF 2020-02-21, ogol 2021-02-21; fica a da RSSSF
+- ano errado na data do ogol — Iranduba 2-4 São Raimundo: RSSSF 2020-02-21, ogol 2021-02-21; fica a da RSSSF
+- ano errado na data do ogol — Penarol-AM 3-0 Amazonas: RSSSF 2020-02-23, ogol 2021-02-23; fica a da RSSSF
+- ano errado na data do ogol — Nacional-AM 0-1 Manaus FC: RSSSF 2020-02-23, ogol 2021-02-23; fica a da RSSSF
+- ano errado na data do ogol — São Raimundo 1-0 Fast-AM: RSSSF 2020-02-24, ogol 2021-02-24; fica a da RSSSF
+- ano errado na data do ogol — Manaus FC 2-0 Penarol-AM: RSSSF 2020-02-25, ogol 2021-02-25; fica a da RSSSF
+- ano errado na data do ogol — Manaus FC 2-0 Fast-AM: RSSSF 2020-02-27, ogol 2021-02-27; fica a da RSSSF
+- ano errado na data do ogol — São Raimundo 0-1 Penarol-AM: RSSSF 2020-02-27, ogol 2021-02-27; fica a da RSSSF
+- ano errado na data do ogol — Manaus FC 1-1 Penarol-AM: RSSSF 2020-03-01, ogol 2021-03-01; fica a da RSSSF
+- ano errado na data do ogol — São Raimundo 0-1 Fast-AM: RSSSF 2020-03-01, ogol 2021-03-01; fica a da RSSSF
 - só na RSSSF (não achado no ogol): Manaus FC 3-0 São Raimundo (2020-01-21)
 - só na RSSSF (não achado no ogol): Fast-AM 1-2 Amazonas (2020-01-22)
 - só na RSSSF (não achado no ogol): Princesa 0-1 Penarol-AM (2020-01-22)
@@ -954,7 +980,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2023
 
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Amazonas x Manauara EC, ogol 2023-04-23); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos, com o Futebol Nacional dando a do ogol (ex.: Amazonas x Manauara EC, ogol 2023-04-23); fica a do ogol
 - Primeira fase: Princesa +2 ponto(s) (tabela da página: 16 pontos com 4 V e 2 E; punição ou bônus)
 
 ### 2024

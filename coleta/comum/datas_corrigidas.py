@@ -43,18 +43,37 @@ def aplicar(pasta: Path, ano, partidas: list, nome, log: list[str]) -> None:
         if not r or k in usados or (r["placar"] and r["placar"] != pl):
             continue
         usados.add(k)
+        # outro jogo do confronto já está na data certa com o mesmo placar: a linha já está resolvida, e aplicá-la traria
+        # este jogo para o dia do outro (RJ 2000: a seletiva Madureira 1-1 América voltou a 29/01 pela página, e a linha que
+        # a levava para lá pegava o 1-1 do 1º turno, de 12/04, que sumia como repetido; revisão de 23/12, item 6)
+        # (só para o jogo com data: a linha do jogo sem data leva a repetição da página para o dia do outro de propósito, e o
+        # sem_repetidos a tira; RS 2021, o Gre-Nal repetido no "Final standings")
+        if d and any(q is not p and (q.data or "") == r["data_certa"] and nome(q.mandante) == pm and nome(q.visitante) == pv
+                     and f"{q.gm}-{q.gv}" == pl for q in partidas):
+            log.append(f"{ano}: datas_corrigidas.csv: {pm} {pl} {pv} já está em {r['data_certa']} (outro jogo do confronto): "
+                       f"a linha não se aplica ao de {d}")
+            continue
         p.data = r["data_certa"]
     faltam = [k for k in por_chave if k not in usados]
     # o jogo que perdeu a data herdada da rodada de cima (revisão de 23/12, item 5: a rodada sem data não herda mais): a
     # linha vale para o único jogo do confronto, com o mesmo placar, que ficou sem data
+    # ... e o jogo que ficou com a data da página em vez da do ogol (revisão de 23/12, item 6: a data do ogol não vence a da
+    # página sem 3ª fonte; a linha foi feita sobre a data do ogol): o único jogo do confronto com o mesmo placar
+    ja = {id(p) for p in partidas if (p.data or "", nome(p.mandante), nome(p.visitante)) in
+          {(por_chave[k]["data_certa"], por_chave[k]["mandante"], por_chave[k]["visitante"]) for k in usados}}
     for k in list(faltam):
         r = por_chave[k]
-        if not r["data_pacote"] or not r["placar"]:
+        if not r["data_pacote"]:
             continue
-        sem_data = [p for p in partidas if not p.data and nome(p.mandante) == r["mandante"] and
-                    nome(p.visitante) == r["visitante"] and f"{p.gm}-{p.gv}" == r["placar"]]
-        if len(sem_data) == 1:
-            sem_data[0].data = r["data_certa"]
+        mesmo = [p for p in partidas if nome(p.mandante) == r["mandante"] and nome(p.visitante) == r["visitante"]
+                 and (not r["placar"] or f"{p.gm}-{p.gv}" == r["placar"]) and id(p) not in ja]
+        sem_data = [p for p in mesmo if not p.data]
+        alvo = sem_data if len(sem_data) == 1 else mesmo if len(mesmo) == 1 else []
+        if alvo:
+            log.append(f"{ano}: datas_corrigidas.csv: {r['mandante']} x {r['visitante']} achado pelo confronto e o placar "
+                       f"(data no pacote {alvo[0].data or 'nenhuma'}, na linha {r['data_pacote']}) -> {r['data_certa']}")
+            alvo[0].data = r["data_certa"]
+            ja.add(id(alvo[0]))
             usados.add(k)
             faltam.remove(k)
     # a linha que o leitor já resolve (o jogo está com a data certa: "Leg 4 [May 28]" e "[May 07, 14 and 21, 1950]", lidos

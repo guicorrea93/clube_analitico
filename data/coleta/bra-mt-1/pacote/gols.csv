@@ -934,14 +934,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0016,Chapada,Cabixi,79,,normal,RSSSF
 2015-0016,Chapada,Souza,67,,normal,RSSSF
 2015-0016,Sinop,Marcos,86,,normal,RSSSF
-2015-0017,Mixto,Luisão,53,,penalti,RSSSF
-2015-0017,Mixto,Luisão,63,,normal,RSSSF
-2015-0017,Chapada,Baltazar,41,,normal,RSSSF
-2015-0018,Mixto,Kaoe,62,,normal,RSSSF
-2015-0018,Mixto,Luisão,84,,normal,RSSSF
-2015-0019,Sinop,Kiko,90,1,penalti,RSSSF
-2015-0020,Luverdense,Osman,31,,normal,RSSSF
-2015-0020,Luverdense,Ciro,85,,normal,RSSSF
+2015-0017,Luverdense,Osman,31,,normal,RSSSF
+2015-0017,Luverdense,Ciro,85,,normal,RSSSF
+2015-0018,Mixto,Luisão,53,,penalti,RSSSF
+2015-0018,Mixto,Luisão,63,,normal,RSSSF
+2015-0018,Chapada,Baltazar,41,,normal,RSSSF
+2015-0019,Mixto,Kaoe,62,,normal,RSSSF
+2015-0019,Mixto,Luisão,84,,normal,RSSSF
+2015-0020,Sinop,Kiko,90,1,penalti,RSSSF
 2015-0021,Cuiabá,Raphael Luz,70,,normal,RSSSF
 2015-0022,Rondonópolis,Calado,9,,normal,RSSSF
 2015-0022,Rondonópolis,Bruninho,43,,normal,RSSSF
@@ -981,14 +981,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0035,Rondonópolis,Calado,54,,normal,RSSSF
 2015-0035,Rondonópolis,Calado,88,,normal,RSSSF
 2015-0035,Rondonópolis,Biro-Biro,59,,normal,RSSSF
-2015-0036,Cuiabá,Bruno Mota,16,,normal,RSSSF
-2015-0036,Cuiabá,Ademir,90,2,normal,RSSSF
-2015-0037,União-MT,Chocolate,60,,normal,RSSSF
-2015-0037,Dom Bosco-MT,Luiz Marcos,55,,normal,RSSSF
-2015-0038,União-MT,Romário,30,,normal,RSSSF
-2015-0039,Dom Bosco-MT,Jefferson,38,,falta,RSSSF
-2015-0039,Dom Bosco-MT,Ingro,67,,normal,RSSSF
-2015-0040,Cuiabá,Ademir,89,,normal,RSSSF
+2015-0036,Dom Bosco-MT,Jefferson,38,,falta,RSSSF
+2015-0036,Dom Bosco-MT,Ingro,67,,normal,RSSSF
+2015-0037,Cuiabá,Bruno Mota,16,,normal,RSSSF
+2015-0037,Cuiabá,Ademir,90,2,normal,RSSSF
+2015-0038,União-MT,Chocolate,60,,normal,RSSSF
+2015-0038,Dom Bosco-MT,Luiz Marcos,55,,normal,RSSSF
+2015-0039,Cuiabá,Ademir,89,,normal,RSSSF
+2015-0040,União-MT,Romário,30,,normal,RSSSF
 2015-0041,CEOV Operário,Paulo Vinicius,51,,normal,RSSSF
 2015-0042,Rondonópolis,Claudir,10,,normal,RSSSF
 2015-0042,Rondonópolis,Calado,14,,falta,RSSSF
@@ -1344,22 +1344,22 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0031,União-MT,Vinícius,84,,normal,RSSSF
 2017-0033,Cuiabá,Juba,47,,normal,RSSSF
 2017-0033,Cuiabá,Juba,56,,normal,RSSSF
-2017-0034,Cuiabá,Thiago,24,,normal,RSSSF
-2017-0034,Cuiabá,Thiago,78,,normal,RSSSF
-2017-0034,Cuiabá,Cleberson Tiarinha,73,,normal,RSSSF
-2017-0034,Cuiabá,Darkson,83,,normal,RSSSF
-2017-0034,Cuiabá,Gabriel,88,,normal,RSSSF
-2017-0035,União-MT,Biro Biro,17,,normal,RSSSF
-2017-0035,União-MT,Calado,73,,normal,RSSSF
-2017-0035,AA Araguaia,Cauã,53,,normal,RSSSF
-2017-0036,Operário-MT,Livinho,16,,normal,RSSSF
-2017-0036,Operário-MT,Livinho,56,,normal,RSSSF
-2017-0037,Cuiabá,Richard,43,,falta,RSSSF
-2017-0037,Cuiabá,Léo Salino,44,,normal,RSSSF
-2017-0037,Cuiabá,Léo Salino,82,,normal,RSSSF
-2017-0038,Dom Bosco-MT,Igor Aguiar,73,,normal,RSSSF
-2017-0038,Dom Bosco-MT,Paulinho,90,2,normal,RSSSF
-2017-0038,Operário-MT,Hidalgo,43,,normal,RSSSF
+2017-0034,Dom Bosco-MT,Igor Aguiar,73,,normal,RSSSF
+2017-0034,Dom Bosco-MT,Paulinho,90,2,normal,RSSSF
+2017-0034,Operário-MT,Hidalgo,43,,normal,RSSSF
+2017-0035,Cuiabá,Thiago,24,,normal,RSSSF
+2017-0035,Cuiabá,Thiago,78,,normal,RSSSF
+2017-0035,Cuiabá,Cleberson Tiarinha,73,,normal,RSSSF
+2017-0035,Cuiabá,Darkson,83,,normal,RSSSF
+2017-0035,Cuiabá,Gabriel,88,,normal,RSSSF
+2017-0036,União-MT,Biro Biro,17,,normal,RSSSF
+2017-0036,União-MT,Calado,73,,normal,RSSSF
+2017-0036,AA Araguaia,Cauã,53,,normal,RSSSF
+2017-0037,Operário-MT,Livinho,16,,normal,RSSSF
+2017-0037,Operário-MT,Livinho,56,,normal,RSSSF
+2017-0038,Cuiabá,Richard,43,,falta,RSSSF
+2017-0038,Cuiabá,Léo Salino,44,,normal,RSSSF
+2017-0038,Cuiabá,Léo Salino,82,,normal,RSSSF
 2017-0039,Cuiabá,João Márcio,43,,contra,RSSSF
 2017-0039,Cuiabá,Bruno Veiga,16,,normal,RSSSF
 2017-0039,Cuiabá,Robinho,41,,normal,RSSSF
@@ -1620,12 +1620,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0042,Cuiabá,Junior Todinho,30,,normal,RSSSF
 2019-0042,Cuiabá,Caio Dantas,77,,normal,RSSSF
 2019-0042,Cuiabá,Caio Dantas,82,,normal,RSSSF
-2019-0043,AA Araguaia,Klayton Maranhão,35,,normal,RSSSF
-2019-0043,AA Araguaia,Diego,65,,normal,RSSSF
-2019-0043,AA Araguaia,Vitor Flora,71,,normal,RSSSF
-2019-0043,AA Araguaia,Natan,75,,penalti,RSSSF
-2019-0043,Juara,Valter,63,,normal,RSSSF
-2019-0043,Juara,Lolô,88,,normal,RSSSF
+2019-0044,AA Araguaia,Klayton Maranhão,35,,normal,RSSSF
+2019-0044,AA Araguaia,Diego,65,,normal,RSSSF
+2019-0044,AA Araguaia,Vitor Flora,71,,normal,RSSSF
+2019-0044,AA Araguaia,Natan,75,,penalti,RSSSF
+2019-0044,Juara,Valter,63,,normal,RSSSF
+2019-0044,Juara,Lolô,88,,normal,RSSSF
 2019-0047,Cuiabá,Agostín Gutierrez,15,,normal,RSSSF
 2019-0047,Cuiabá,Douglas Mendes,49,,normal,RSSSF
 2019-0047,Cuiabá,Caio Dantas,56,,normal,RSSSF

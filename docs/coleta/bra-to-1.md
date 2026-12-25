@@ -160,11 +160,11 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 ### 2012
 
 - placar diferente no ogol — Paraíso x Tocantins-TO (2012-05-05): RSSSF 1-2, ogol 0-2; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Gurupi x Palmas, ogol 2012-03-06); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Gurupi 5-0 Palmas: RSSSF 2012-03-24, ogol 2012-03-06; fica a da RSSSF
 
 ### 2013
 
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Interporto x Gurupi, ogol 2013-04-17); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Interporto 2-2 Gurupi: RSSSF 2013-04-21, ogol 2013-04-17; fica a da RSSSF
 
 ### 2014
 
@@ -193,7 +193,16 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 - tabela publicada x jogos — Primeira fase / -: Sparta-TO tabela [12, 4, 3, 5, 17, 17] jogos [12, 4, 3, 5, 14, 17] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / -: Araguaína tabela [12, 3, 6, 3, 11, 13] jogos [12, 3, 6, 3, 8, 13] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / -: Paraíso tabela [12, 1, 2, 9, 4, 22] jogos [12, 1, 2, 9, 4, 7] — placar diverge entre RSSSF e ogol em Paraíso x Gurupi (0-0 x None-None) e nenhuma das versões fecha com a tabela; fica a RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 5 jogos (ex.: Interporto x Paraíso, ogol 2018-05-02); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Interporto None-None Paraíso: RSSSF 2018-05-09, ogol 2018-05-02; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Tocantinópolis None-None Paraíso: RSSSF 2018-05-12, ogol 2018-05-05; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Palmas None-None Paraíso: RSSSF 2018-05-19, ogol 2018-05-09; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Paraíso None-None Sparta-TO: RSSSF 2018-05-30, ogol 2018-05-12; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Araguaína None-None Paraíso: RSSSF 2018-06-05, ogol 2018-05-19; fica a da RSSSF
+- datas_corrigidas.csv: Interporto x Paraíso achado pelo confronto e o placar (data no pacote 2018-05-09, na linha 2018-05-02) -> 2018-05-09
+- datas_corrigidas.csv: Tocantinópolis x Paraíso achado pelo confronto e o placar (data no pacote 2018-05-12, na linha 2018-05-05) -> 2018-05-12
+- datas_corrigidas.csv: Palmas x Paraíso achado pelo confronto e o placar (data no pacote 2018-05-19, na linha 2018-05-09) -> 2018-05-19
+- datas_corrigidas.csv: Paraíso x Sparta-TO achado pelo confronto e o placar (data no pacote 2018-05-30, na linha 2018-05-12) -> 2018-05-30
+- datas_corrigidas.csv: Araguaína x Paraíso achado pelo confronto e o placar (data no pacote 2018-06-05, na linha 2018-05-19) -> 2018-06-05
 - 5 datas corrigidas (datas_corrigidas.csv; ex.: Interporto x Paraíso 2018-05-02 -> 2018-05-09, página da RSSSF e Futebol Nacional (W.O., 09/05/2018); o ogol dá 02/05, o dia do Tocantinópolis 1-1 Interporto)
 - rebaixados pela regra escrita na página (os últimos da classificação final): Paraíso
 

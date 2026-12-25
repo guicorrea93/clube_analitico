@@ -100,7 +100,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1999 | RSSSF | 16 | 232 (0) | 664 | 0 | 2 / 2 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2000 | RSSSF | 10 | 102 (0) | 273 | 0 | 1 / 1 | Treze | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2001 | RSSSF + ogol | 10 | 102 (102) | 296 | 0 | 0 / 4 | Treze | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2002 | RSSSF + ogol | 15 | 88 (88) | 278 | 0 | 2 / 2 | Atlético-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2002 | RSSSF + ogol | 15 | 88 (88) | 278 | 0 | 3 / 1 | Atlético-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2003 | RSSSF + ogol | 10 | 104 (104) | 340 | 171 | 2 / 0 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2004 | RSSSF + ogol | 9 | 86 (86) | 260 | 144 | 2 / 1 | Campinense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2005 | RSSSF + ogol | 8 | 68 (68) | 230 | 230 | 2 / 1 | Treze | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -1209,14 +1209,11 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2002
 
-- tabela publicada x jogos — Fase classificatória / Grupo A: Santa Cruz-PB tabela [6, 2, 2, 2, 6, 8] jogos [7, 2, 3, 2, 6, 8] — a tabela conta 6 jogos e as fontes trazem 7
-- tabela publicada x jogos — Fase classificatória / Grupo A: Auto Esporte tabela [6, 2, 1, 3, 8, 7] jogos [7, 2, 2, 3, 8, 7] — a tabela conta 6 jogos e as fontes trazem 7
 - tabela publicada x jogos — Fase classificatória / Grupo B: Perilima tabela [8, 2, 2, 4, 12, 15] jogos [8, 2, 2, 4, 13, 16] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): dns Atlético
 - dns Atlético — casado pelo nome com o clube do calendário do ogol deste ano (Atlético-PB)
 - placar diferente no ogol — Vila Branca x Sousa (2002-05-02): RSSSF 2-2, ogol 2-1; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Santa Cruz-PB x Auto Esporte, ogol 2002-04-24); fica a do ogol
-- só na RSSSF (não achado no ogol): Santa Cruz-PB 0-0 Auto Esporte (2002-03-31)
+- só na RSSSF (não achado no ogol): Santa Cruz-PB None-None Auto Esporte (2002-03-31)
 - W.O. do ogol sem vencedor que a tabela publicada decida, fica de fora: Atlético-PB x Campinense (2002-05-30)
 
 ### 2003
@@ -1229,7 +1226,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Primeira fase / -: Atlético-PB tabela [18, 7, 4, 7, 31, 33] jogos [18, 7, 3, 8, 31, 38] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / -: Sousa tabela [18, 7, 2, 9, 27, 37] jogos [18, 7, 2, 9, 30, 37] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / -: Miramar-PB tabela [16, 2, 1, 13, 15, 45] jogos [16, 2, 1, 13, 15, 48] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 2 jogos (ex.: Botafogo-PB x Treze, ogol 2004-03-28); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Botafogo-PB 0-1 Treze: RSSSF 2004-04-01, ogol 2004-03-28; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Atlético-PB 1-2 Campinense: RSSSF 2004-04-01, ogol 2004-03-28; fica a da RSSSF
 
 ### 2005
 
@@ -1249,7 +1247,11 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — 1º Turno / -: Desportiva Guarabira tabela [9, 2, 1, 6, 10, 22] jogos [9, 2, 1, 6, 8, 22] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — 1º Turno / -: Desportiva Guarabira tabela [9, 2, 1, 6, 10, 22] jogos [9, 2, 1, 6, 8, 22] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase final / -: Desportiva Guarabira tabela [18, 6, 3, 9, 29, 37] jogos [18, 6, 3, 9, 27, 37] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 5 jogos (ex.: Botafogo-PB x Esporte de Patos, ogol 2007-02-18); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Botafogo-PB 1-2 Esporte de Patos: RSSSF 2007-02-25, ogol 2007-02-18; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Treze 2-1 Auto Esporte: RSSSF 2007-02-25, ogol 2007-02-18; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Perilima 1-2 Atlético-PB: RSSSF 2007-02-25, ogol 2007-02-18; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Desportiva Guarabira 1-4 Campinense: RSSSF 2007-02-25, ogol 2007-02-18; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Nacional-PB 0-0 Sousa: RSSSF 2007-02-25, ogol 2007-02-18; fica a da RSSSF
 
 ### 2008
 
@@ -1285,12 +1287,12 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2013
 
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 3 jogos (ex.: Treze x Sousa, ogol 2013-03-31); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias) em 3 jogos, com o Futebol Nacional dando a do ogol (ex.: Treze x Sousa, ogol 2013-03-31); fica a do ogol
 
 ### 2014
 
 - placar diferente no ogol — Campinense x Sousa (2014-02-20): RSSSF 2-2, ogol 0-0; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Auto Esporte x CSP, ogol 2014-01-25); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Auto Esporte 1-2 CSP: RSSSF 2014-02-12, ogol 2014-01-25; fica a da RSSSF
 
 ### 2015
 
@@ -1298,13 +1300,15 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2016
 
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 6 jogos (ex.: Campinense x Botafogo-PB, ogol 2016-02-10); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias) em 4 jogos, com o Futebol Nacional dando a do ogol (ex.: Campinense x Botafogo-PB, ogol 2016-02-10); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Serra Branca-PB 2-2 Treze: RSSSF 2016-01-11, ogol 2016-02-11; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Campinense 1-0 CSP: RSSSF 2016-05-22, ogol 2016-05-26; fica a da RSSSF
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Campinense
 - Primeira fase: Santa Cruz-PB -1 ponto(s) (tabela da página: 7 pontos com 2 V e 2 E; punição ou bônus)
 
 ### 2017
 
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Internacional-PB x Treze, ogol 2017-04-10); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Internacional-PB 1-1 Treze: RSSSF 2017-03-09, ogol 2017-04-10; fica a da RSSSF
 - rebaixados pela regra escrita na página (os últimos da classificação final): Internacional-PB, Serra Branca-PB
 
 ### 2018

@@ -75,46 +75,46 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0022,CSA,Tiago,,,normal,RSSSF
 2003-0022,CSA,Da Silva,,,normal,RSSSF
 2003-0022,CSA,Almada,,,normal,RSSSF
-2003-0023,CRB,Binho,,,normal,RSSSF
-2003-0024,CSE,Fuscão,,,normal,RSSSF
-2003-0024,CSE,Vovô,,,normal,RSSSF
-2003-0024,Capela,Rodrigo,,,normal,RSSSF
-2003-0025,ASA,Moisés,,,normal,RSSSF
-2003-0025,ASA,Moisés,,,normal,RSSSF
-2003-0025,ASA,Denílson,,,normal,RSSSF
-2003-0025,Murici,Rogério,,,normal,RSSSF
-2003-0025,Murici,Adílson,,,normal,RSSSF
-2003-0026,CSA,Nélson,,,normal,RSSSF
-2003-0026,CSA,Juninho,,,normal,RSSSF
-2003-0026,Corinthians-AL,Cássio,,,normal,RSSSF
-2003-0026,Corinthians-AL,Cássio,,,normal,RSSSF
-2003-0026,Corinthians-AL,Luciano Roja,,,normal,RSSSF
-2003-0027,CSE,Vovô,,,normal,RSSSF
-2003-0027,ASA,Erivelton,,,normal,RSSSF
-2003-0027,ASA,Moisés,,,normal,RSSSF
-2003-0027,ASA,Marcelo,,,normal,RSSSF
-2003-0027,ASA,Rodrigo,,,normal,RSSSF
-2003-0027,ASA,Jânio,,,normal,RSSSF
-2003-0028,Murici,Rogério,,,normal,RSSSF
-2003-0028,Murici,Mazinho,,,normal,RSSSF
-2003-0028,CSA,Nélson,,,normal,RSSSF
-2003-0029,Corinthians-AL,Cássio,,,normal,RSSSF
-2003-0029,Corinthians-AL,Gláucio,,,normal,RSSSF
-2003-0029,Bom Jesus-AL,Fabinho Cristão,,,normal,RSSSF
-2003-0029,Bom Jesus-AL,Fabinho Silva,,,normal,RSSSF
-2003-0030,Capela,Joab,,,normal,RSSSF
-2003-0030,CRB,Marcelinho,,,normal,RSSSF
-2003-0030,CRB,Binho,,,normal,RSSSF
+2003-0023,CSE,Jaelson,,,normal,RSSSF
+2003-0024,Corinthians-AL,Cássio,,,normal,RSSSF
+2003-0024,Corinthians-AL,Márcio Araújo,,,normal,RSSSF
+2003-0025,CSA,Nélson,,,normal,RSSSF
+2003-0027,CRB,Binho,,,normal,RSSSF
+2003-0028,CSE,Fuscão,,,normal,RSSSF
+2003-0028,CSE,Vovô,,,normal,RSSSF
+2003-0028,Capela,Rodrigo,,,normal,RSSSF
+2003-0029,ASA,Moisés,,,normal,RSSSF
+2003-0029,ASA,Moisés,,,normal,RSSSF
+2003-0029,ASA,Denílson,,,normal,RSSSF
+2003-0029,Murici,Rogério,,,normal,RSSSF
+2003-0029,Murici,Adílson,,,normal,RSSSF
+2003-0030,CSA,Nélson,,,normal,RSSSF
+2003-0030,CSA,Juninho,,,normal,RSSSF
+2003-0030,Corinthians-AL,Cássio,,,normal,RSSSF
+2003-0030,Corinthians-AL,Cássio,,,normal,RSSSF
+2003-0030,Corinthians-AL,Luciano Roja,,,normal,RSSSF
 2003-0031,ASA,Jonatan,,,normal,RSSSF
 2003-0031,CRB,Valdiran,,,normal,RSSSF
 2003-0031,CRB,Valdiran,,,normal,RSSSF
 2003-0031,CRB,Anderson,,,normal,RSSSF
 2003-0032,Corinthians-AL,Gláucio,,,normal,RSSSF
 2003-0032,Corinthians-AL,Gláucio,,,normal,RSSSF
-2003-0033,CSE,Jaelson,,,normal,RSSSF
-2003-0034,Corinthians-AL,Cássio,,,normal,RSSSF
-2003-0034,Corinthians-AL,Márcio Araújo,,,normal,RSSSF
-2003-0035,CSA,Nélson,,,normal,RSSSF
+2003-0033,CSE,Vovô,,,normal,RSSSF
+2003-0033,ASA,Erivelton,,,normal,RSSSF
+2003-0033,ASA,Moisés,,,normal,RSSSF
+2003-0033,ASA,Marcelo,,,normal,RSSSF
+2003-0033,ASA,Rodrigo,,,normal,RSSSF
+2003-0033,ASA,Jânio,,,normal,RSSSF
+2003-0034,Murici,Rogério,,,normal,RSSSF
+2003-0034,Murici,Mazinho,,,normal,RSSSF
+2003-0034,CSA,Nélson,,,normal,RSSSF
+2003-0035,Corinthians-AL,Cássio,,,normal,RSSSF
+2003-0035,Corinthians-AL,Gláucio,,,normal,RSSSF
+2003-0035,Bom Jesus-AL,Fabinho Cristão,,,normal,RSSSF
+2003-0035,Bom Jesus-AL,Fabinho Silva,,,normal,RSSSF
+2003-0036,Capela,Joab,,,normal,RSSSF
+2003-0036,CRB,Marcelinho,,,normal,RSSSF
+2003-0036,CRB,Binho,,,normal,RSSSF
 2003-0037,CSA,Alexsandro,,,normal,RSSSF
 2003-0037,CSA,Tiago,,,normal,RSSSF
 2003-0038,Capela,Rafael,,,normal,RSSSF
@@ -125,29 +125,29 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0039,Bom Jesus-AL,Pêra,,,normal,RSSSF
 2003-0039,Bom Jesus-AL,Fabinho Silva,,,normal,RSSSF
 2003-0039,Murici,Mário/OG,,,normal,RSSSF
-2003-0040,CSE,Sóstenes,,,normal,RSSSF
-2003-0040,CRB,Binho,,,normal,RSSSF
-2003-0041,Corinthians-AL,Luciano Rosa,,,normal,RSSSF
-2003-0041,Corinthians-AL,Luciano Rosa,,,normal,RSSSF
-2003-0041,Corinthians-AL,Robélio,,,normal,RSSSF
+2003-0040,CSE,Ronald,,,normal,RSSSF
+2003-0040,Bom Jesus-AL,Mimi,,,normal,RSSSF
+2003-0041,CRB,Binho,,,normal,RSSSF
+2003-0041,CRB,Reinaldo,,,normal,RSSSF
+2003-0041,CRB,Reinaldo,,,normal,RSSSF
+2003-0041,CRB,Airton,,,normal,RSSSF
 2003-0041,Murici,Rogério,,,normal,RSSSF
-2003-0042,ASA,Ribamar,,,normal,RSSSF
-2003-0042,ASA,Moisés,,,normal,RSSSF
-2003-0043,Capela,Joab,,,normal,RSSSF
-2003-0044,Corinthians-AL,Erivelton,,,normal,RSSSF
-2003-0044,CRB,Saulo,,,normal,RSSSF
-2003-0045,CSE,Ronald,,,normal,RSSSF
-2003-0045,Bom Jesus-AL,Mimi,,,normal,RSSSF
-2003-0046,CRB,Binho,,,normal,RSSSF
-2003-0046,CRB,Reinaldo,,,normal,RSSSF
-2003-0046,CRB,Reinaldo,,,normal,RSSSF
-2003-0046,CRB,Airton,,,normal,RSSSF
-2003-0046,Murici,Rogério,,,normal,RSSSF
-2003-0046,Murici,Saulo/OG,,,normal,RSSSF
-2003-0047,Capela,Merica,,,normal,RSSSF
-2003-0048,ASA,Jonatan,,,normal,RSSSF
-2003-0048,ASA,Moisés,,,normal,RSSSF
-2003-0048,ASA,Moisés,,,normal,RSSSF
+2003-0041,Murici,Saulo/OG,,,normal,RSSSF
+2003-0042,Capela,Merica,,,normal,RSSSF
+2003-0043,ASA,Jonatan,,,normal,RSSSF
+2003-0043,ASA,Moisés,,,normal,RSSSF
+2003-0043,ASA,Moisés,,,normal,RSSSF
+2003-0044,CSE,Sóstenes,,,normal,RSSSF
+2003-0044,CRB,Binho,,,normal,RSSSF
+2003-0045,Corinthians-AL,Luciano Rosa,,,normal,RSSSF
+2003-0045,Corinthians-AL,Luciano Rosa,,,normal,RSSSF
+2003-0045,Corinthians-AL,Robélio,,,normal,RSSSF
+2003-0045,Murici,Rogério,,,normal,RSSSF
+2003-0046,ASA,Ribamar,,,normal,RSSSF
+2003-0046,ASA,Moisés,,,normal,RSSSF
+2003-0047,Capela,Joab,,,normal,RSSSF
+2003-0048,Corinthians-AL,Erivelton,,,normal,RSSSF
+2003-0048,CRB,Saulo,,,normal,RSSSF
 2003-0049,Corinthians-AL,Luciano Rosa,,,normal,RSSSF
 2003-0049,Corinthians-AL,Erivelton,,,normal,RSSSF
 2003-0051,ASA,Jorginho,,,normal,RSSSF
@@ -1614,29 +1614,29 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0069,Coruripe,Everson,26,,normal,RSSSF
 2009-0069,Coruripe,Dil,55,,normal,RSSSF
 2009-0069,Igaci,Hetinho,37,,normal,RSSSF
-2009-0070,CSA,Fábio Lopes,69,,normal,RSSSF
-2009-0070,CRB,Calmon,73,,normal,RSSSF
-2009-0070,CRB,Calmon,90,,normal,RSSSF
-2009-0071,ASA,Rodrigo Paulista,63,,normal,RSSSF
-2009-0071,ASA,Rodriguinho,68,,normal,RSSSF
-2009-0071,Ipanema-AL,Temysson,2,,normal,RSSSF
-2009-0072,Murici,Gustavo,90,1,normal,RSSSF
-2009-0072,Corinthians-AL,Afonso,37,,normal,RSSSF
-2009-0072,Corinthians-AL,Rafael Leandro,45,2,normal,RSSSF
-2009-0072,Corinthians-AL,Luis Carlos,86,,normal,RSSSF
-2009-0072,Corinthians-AL,Robélio,90,3,normal,RSSSF
-2009-0073,CSE,Márcio,,,normal,RSSSF
-2009-0073,CSE,Rogério,,,normal,RSSSF
-2009-0073,CSE,Rogério,,,normal,RSSSF
-2009-0073,Coruripe,Everton,,,normal,RSSSF
-2009-0073,Coruripe,Dil,,,normal,RSSSF
-2009-0074,Corinthians-AL,Selmo Lima,,,normal,RSSSF
-2009-0074,Corinthians-AL,Luiz Carlos,,,normal,RSSSF
-2009-0074,Corinthians-AL,Afonso,,,normal,RSSSF
-2009-0074,ASA,Júnior,,,normal,RSSSF
-2009-0074,ASA,Jota,,,normal,RSSSF
-2009-0074,ASA,Augusto,,,normal,RSSSF
-2009-0074,ASA,Didira,,,normal,RSSSF
+2009-0070,ASA,Rodrigo Paulista,63,,normal,RSSSF
+2009-0070,ASA,Rodriguinho,68,,normal,RSSSF
+2009-0070,Ipanema-AL,Temysson,2,,normal,RSSSF
+2009-0071,Murici,Gustavo,90,1,normal,RSSSF
+2009-0071,Corinthians-AL,Afonso,37,,normal,RSSSF
+2009-0071,Corinthians-AL,Rafael Leandro,45,2,normal,RSSSF
+2009-0071,Corinthians-AL,Luis Carlos,86,,normal,RSSSF
+2009-0071,Corinthians-AL,Robélio,90,3,normal,RSSSF
+2009-0072,CSE,Márcio,,,normal,RSSSF
+2009-0072,CSE,Rogério,,,normal,RSSSF
+2009-0072,CSE,Rogério,,,normal,RSSSF
+2009-0072,Coruripe,Everton,,,normal,RSSSF
+2009-0072,Coruripe,Dil,,,normal,RSSSF
+2009-0073,Corinthians-AL,Selmo Lima,,,normal,RSSSF
+2009-0073,Corinthians-AL,Luiz Carlos,,,normal,RSSSF
+2009-0073,Corinthians-AL,Afonso,,,normal,RSSSF
+2009-0073,ASA,Júnior,,,normal,RSSSF
+2009-0073,ASA,Jota,,,normal,RSSSF
+2009-0073,ASA,Augusto,,,normal,RSSSF
+2009-0073,ASA,Didira,,,normal,RSSSF
+2009-0074,CSA,Fábio Lopes,69,,normal,RSSSF
+2009-0074,CRB,Calmon,73,,normal,RSSSF
+2009-0074,CRB,Calmon,90,,normal,RSSSF
 2009-0075,Igaci,Etinho,16,,normal,RSSSF
 2009-0075,Igaci,Leonardo,39,,normal,RSSSF
 2009-0075,CSA,Fábio Lima,82,,normal,RSSSF
@@ -1926,52 +1926,52 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2013-0074,Corinthians-AL,Jonathan,76,,normal,RSSSF
 2013-0075,CSA,Kel,21,,normal,RSSSF
 2013-0075,CRB,Denílson,79,,normal,RSSSF
-2013-0076,Murici,Rambo,11,,normal,RSSSF
-2013-0076,CSA,Diego Clementino,1,,normal,RSSSF
-2013-0076,CSA,Diego Clementino,56,,normal,RSSSF
-2013-0077,ASA,Léo Gamalho,34,,normal,RSSSF
-2013-0077,ASA,Léo Gamalho,39,,normal,RSSSF
-2013-0077,ASA,Léo Gamalho,56,,normal,RSSSF
-2013-0077,ASA,Léo Gamalho,70,,normal,RSSSF
-2013-0077,ASA,Léo Gamalho,77,,normal,RSSSF
-2013-0077,ASA,Didira,36,,normal,RSSSF
-2013-0077,Corinthians-AL,Jonathan,8,,normal,RSSSF
-2013-0077,Corinthians-AL,Jonathan,90,,normal,RSSSF
-2013-0077,Corinthians-AL,Rogélio Ávila,74,,normal,RSSSF
-2013-0078,CRB,Schwenck,10,,normal,RSSSF
-2013-0078,CRB,Schwenck,30,,normal,RSSSF
-2013-0078,CRB,Schwenck,36,,normal,RSSSF
-2013-0078,CRB,Schwenck,69,,normal,RSSSF
-2013-0078,CRB,Schwenck,72,,normal,RSSSF
-2013-0078,CRB,Denílson,25,,normal,RSSSF
-2013-0079,ASA,Rodrigo Dantas,50,,normal,RSSSF
-2013-0080,Murici,Da Silva,29,,normal,RSSSF
-2013-0080,Murici,Williams José,53,,contra,RSSSF
-2013-0080,Murici,Sinval,90,,normal,RSSSF
-2013-0081,Corinthians-AL,Rogélio Ávila,29,,penalti,RSSSF
-2013-0081,Corinthians-AL,Rogélio Ávila,90,3,normal,RSSSF
-2013-0081,CSA,Elyeser,3,,normal,RSSSF
-2013-0081,CSA,Everaldo,53,,penalti,RSSSF
-2013-0082,CRB,Denilson,25,,normal,RSSSF
-2013-0082,CRB,Denilson,29,,normal,RSSSF
-2013-0082,ASA,Tiago Garça,36,,normal,RSSSF
-2013-0083,CEO,Buiú,21,,normal,RSSSF
-2013-0083,CEO,Buiú,24,,normal,RSSSF
-2013-0084,CSA,Diego Clementino,5,,normal,RSSSF
-2013-0084,CSA,Elyeser,16,,normal,RSSSF
-2013-0084,CSA,Adalberto,80,,normal,RSSSF
-2013-0084,Corinthians-AL,Rogélio Ávila,18,,normal,RSSSF
-2013-0084,Corinthians-AL,Jonathan,35,,normal,RSSSF
-2013-0085,Corinthians-AL,Aderlan,51,,normal,RSSSF
-2013-0085,Corinthians-AL,Ytalo,68,,normal,RSSSF
-2013-0086,CEO,Nen,76,,normal,RSSSF
-2013-0087,CSA,Everaldo,26,,normal,RSSSF
-2013-0087,CSA,Everaldo,44,,normal,RSSSF
-2013-0087,Murici,Reinaldo Alagoano,12,,normal,RSSSF
-2013-0087,Murici,Reinaldo Alagoano,90,1,normal,RSSSF
-2013-0088,CEO,Mazinho,89,,normal,RSSSF
-2013-0088,ASA,Didira,5,,normal,RSSSF
-2013-0088,ASA,Thallysson,76,,normal,RSSSF
+2013-0076,CEO,Mazinho,89,,normal,RSSSF
+2013-0076,ASA,Didira,5,,normal,RSSSF
+2013-0076,ASA,Thallysson,76,,normal,RSSSF
+2013-0077,Murici,Rambo,11,,normal,RSSSF
+2013-0077,CSA,Diego Clementino,1,,normal,RSSSF
+2013-0077,CSA,Diego Clementino,56,,normal,RSSSF
+2013-0078,ASA,Léo Gamalho,34,,normal,RSSSF
+2013-0078,ASA,Léo Gamalho,39,,normal,RSSSF
+2013-0078,ASA,Léo Gamalho,56,,normal,RSSSF
+2013-0078,ASA,Léo Gamalho,70,,normal,RSSSF
+2013-0078,ASA,Léo Gamalho,77,,normal,RSSSF
+2013-0078,ASA,Didira,36,,normal,RSSSF
+2013-0078,Corinthians-AL,Jonathan,8,,normal,RSSSF
+2013-0078,Corinthians-AL,Jonathan,90,,normal,RSSSF
+2013-0078,Corinthians-AL,Rogélio Ávila,74,,normal,RSSSF
+2013-0079,CRB,Schwenck,10,,normal,RSSSF
+2013-0079,CRB,Schwenck,30,,normal,RSSSF
+2013-0079,CRB,Schwenck,36,,normal,RSSSF
+2013-0079,CRB,Schwenck,69,,normal,RSSSF
+2013-0079,CRB,Schwenck,72,,normal,RSSSF
+2013-0079,CRB,Denílson,25,,normal,RSSSF
+2013-0080,ASA,Rodrigo Dantas,50,,normal,RSSSF
+2013-0081,Murici,Da Silva,29,,normal,RSSSF
+2013-0081,Murici,Williams José,53,,contra,RSSSF
+2013-0081,Murici,Sinval,90,,normal,RSSSF
+2013-0082,Corinthians-AL,Rogélio Ávila,29,,penalti,RSSSF
+2013-0082,Corinthians-AL,Rogélio Ávila,90,3,normal,RSSSF
+2013-0082,CSA,Elyeser,3,,normal,RSSSF
+2013-0082,CSA,Everaldo,53,,penalti,RSSSF
+2013-0083,CRB,Denilson,25,,normal,RSSSF
+2013-0083,CRB,Denilson,29,,normal,RSSSF
+2013-0083,ASA,Tiago Garça,36,,normal,RSSSF
+2013-0084,CEO,Buiú,21,,normal,RSSSF
+2013-0084,CEO,Buiú,24,,normal,RSSSF
+2013-0085,CSA,Diego Clementino,5,,normal,RSSSF
+2013-0085,CSA,Elyeser,16,,normal,RSSSF
+2013-0085,CSA,Adalberto,80,,normal,RSSSF
+2013-0085,Corinthians-AL,Rogélio Ávila,18,,normal,RSSSF
+2013-0085,Corinthians-AL,Jonathan,35,,normal,RSSSF
+2013-0086,Corinthians-AL,Aderlan,51,,normal,RSSSF
+2013-0086,Corinthians-AL,Ytalo,68,,normal,RSSSF
+2013-0087,CEO,Nen,76,,normal,RSSSF
+2013-0088,CSA,Everaldo,26,,normal,RSSSF
+2013-0088,CSA,Everaldo,44,,normal,RSSSF
+2013-0088,Murici,Reinaldo Alagoano,12,,normal,RSSSF
+2013-0088,Murici,Reinaldo Alagoano,90,1,normal,RSSSF
 2013-0089,ASA,Léo Gamalho,30,,normal,RSSSF
 2013-0089,ASA,Tiago Garça,45,1,normal,RSSSF
 2013-0090,CRB,Schwenck,10,,penalti,RSSSF
@@ -2228,10 +2228,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0063,CEO,Ivanzinho,64,,normal,RSSSF
 2015-0064,ASA,Fábio Alves,32,,normal,RSSSF
 2015-0064,ASA,Fábio Alves,35,,normal,RSSSF
-2015-0065,CSA,Breno,47,,normal,RSSSF
-2015-0065,CSA,Reinaldo Alagoano,82,,normal,RSSSF
-2015-0066,ASA,Alex Henrique,30,,normal,RSSSF
-2015-0066,ASA,André Nunes,77,,normal,RSSSF
+2015-0065,ASA,Alex Henrique,30,,normal,RSSSF
+2015-0065,ASA,André Nunes,77,,normal,RSSSF
+2015-0066,CSA,Breno,47,,normal,RSSSF
+2015-0066,CSA,Reinaldo Alagoano,82,,normal,RSSSF
 2016-0001,Coruripe,Fabiano,69,,normal,RSSSF
 2016-0001,Coruripe,Fernando Belém,76,,normal,RSSSF
 2016-0002,CRB,Lúcio Maranhão,4,,normal,RSSSF
@@ -2309,11 +2309,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0029,ASA,Kessi,82,,normal,RSSSF
 2016-0030,CSA,Soares,74,,normal,RSSSF
 2016-0030,CRB,Bocão,9,,normal,RSSSF
-2016-0031,Coruripe,Willames José,42,,normal,RSSSF
-2016-0031,Coruripe,Renato,49,,normal,RSSSF
-2016-0031,Coruripe,Júnior Chicão,82,,normal,RSSSF
-2016-0032,CSA,David Denner,7,,normal,RSSSF
-2016-0032,CSA,Soares,87,,normal,RSSSF
+2016-0031,CSA,David Denner,7,,normal,RSSSF
+2016-0031,CSA,Soares,87,,normal,RSSSF
+2016-0032,Coruripe,Willames José,42,,normal,RSSSF
+2016-0032,Coruripe,Renato,49,,normal,RSSSF
+2016-0032,Coruripe,Júnior Chicão,82,,normal,RSSSF
 2016-0033,CRB,Jorginho,26,,contra,RSSSF
 2016-0033,CRB,Luidy,42,,normal,RSSSF
 2016-0033,CRB,Olívio,90,,normal,RSSSF
@@ -2322,13 +2322,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0034,Murici,Katê,22,,normal,RSSSF
 2016-0034,Murici,Tarcisio,54,,normal,RSSSF
 2016-0035,CSE,Luiz Paulo,23,,normal,RSSSF
-2016-0036,Murici,Katê,5,,normal,RSSSF
-2016-0036,Murici,Daysinho,27,,normal,RSSSF
-2016-0036,Murici,Daysinho,33,,normal,RSSSF
-2016-0037,ASA,Chiquinho,21,,normal,RSSSF
-2016-0037,ASA,Maycon,67,,normal,RSSSF
-2016-0037,ASA,Klenisson,83,,normal,RSSSF
-2016-0037,Penedense,Renato,52,,normal,RSSSF
+2016-0036,ASA,Chiquinho,21,,normal,RSSSF
+2016-0036,ASA,Maycon,67,,normal,RSSSF
+2016-0036,ASA,Klenisson,83,,normal,RSSSF
+2016-0036,Penedense,Renato,52,,normal,RSSSF
+2016-0037,Murici,Katê,5,,normal,RSSSF
+2016-0037,Murici,Daysinho,27,,normal,RSSSF
+2016-0037,Murici,Daysinho,33,,normal,RSSSF
 2016-0038,Sporting FC,Diogo,90,1,normal,RSSSF
 2016-0038,CRB,Matheus Galdezani,17,,normal,RSSSF
 2016-0038,CRB,Luidy,47,,normal,RSSSF

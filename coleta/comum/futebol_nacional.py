@@ -73,6 +73,65 @@ def url(pasta_dados: Path, temporada: str) -> str:
     return info(pasta_dados, temporada).get("url", "")
 
 
+_DATAS_E_PLACARES: dict[tuple, dict] = {}
+_ARQUIVOS_DA_REVISAO: dict[str, dict] = {}
+
+
+def _jogos_para_conferir(pasta_dados: Path, temporada: str) -> list[dict]:
+    """Jogos do Futebol Nacional da temporada para conferir datas: o arquivo da coleta (data/coleta/<slug>/futebolnacional)
+    ou, sem ele, os da revisão, só para consulta (o mesmo arquivo de que `copiar` tira os jogos: revisao/BRB/fn_jogos.json
+    por UF, revisao/BRA/fn_jogos_<slug>.json e revisao/BR<UF>1/fn_jogos.json). Datas "17/08/1952" viram "1952-08-17"."""
+    if tem(pasta_dados, temporada):
+        return info(pasta_dados, temporada)["jogos"]
+    slug = pasta_dados.name
+    uf = slug.split("-")[1].upper() if slug.count("-") >= 2 else ""
+    for f, chave in ((ORIGEM, uf), (RAIZ / "revisao" / "BRA" / f"fn_jogos_{slug}.json", None),
+                     (RAIZ / "revisao" / f"BR{uf}1" / "fn_jogos.json", slug)):
+        if str(f) not in _ARQUIVOS_DA_REVISAO:
+            try:
+                _ARQUIVOS_DA_REVISAO[str(f)] = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
+            except ValueError:
+                _ARQUIVOS_DA_REVISAO[str(f)] = {}
+        d = _ARQUIVOS_DA_REVISAO[str(f)]
+        if chave and chave in d:
+            d = d[chave]
+        ed = d.get(temporada) if isinstance(d, dict) else None
+        jogos = ed.get("jogos") if isinstance(ed, dict) else ed if isinstance(ed, list) else None
+        if jogos:
+            return [{**j, "data": f"{j['data'][6:10]}-{j['data'][3:5]}-{j['data'][:2]}"
+                     if re.match(r"^\d\d/\d\d/\d{4}$", j.get("data") or "") else j.get("data")} for j in jogos]
+    return []
+
+
+def _parecido(a: str, b: str) -> bool:
+    """Nome do Futebol Nacional x nome do clube: as 4 primeiras letras da chave batem ("Corintians" e "Coríntians-RN")."""
+    ka, kb = rsssf.chave(a), rsssf.chave(b)
+    return bool(ka and kb) and (ka.startswith(kb[:4]) or kb.startswith(ka[:4]))
+
+
+def confirma(pasta_dados: Path, temporada: str, data: str | None, gm: int | None, gv: int | None, mandante: str,
+             visitante: str) -> bool:
+    """O Futebol Nacional tem esse jogo nessa data (os mesmos clubes, pelo começo do nome, e o mesmo placar; o mando trocado
+    vale)? É a 3ª fonte da data quando a RSSSF e o ogol divergem (revisão de 23/12, item 6: a data do ogol não vence a da
+    página sem uma 3ª fonte)."""
+    if not data or gm is None or gv is None:
+        return False
+    k = (str(pasta_dados), str(temporada))
+    if k not in _DATAS_E_PLACARES:
+        por_data: dict[str, list] = {}
+        for j in _jogos_para_conferir(pasta_dados, str(temporada)):
+            a, b, _ = _placar(j["placar"])
+            if a is not None and j.get("data"):
+                por_data.setdefault(j["data"], []).append((j["mandante"], j["visitante"], a, b))
+        _DATAS_E_PLACARES[k] = por_data
+    for m, v, a, b in _DATAS_E_PLACARES[k].get(data, []):
+        if (a, b) == (gm, gv) and _parecido(m, mandante) and _parecido(v, visitante):
+            return True
+        if (a, b) == (gv, gm) and _parecido(m, visitante) and _parecido(v, mandante):
+            return True
+    return False
+
+
 def fase_e_grupo(fase_fn: str) -> tuple[str, str]:
     """"1° Turno - 2ª Fase - Grupo B" -> ("1º Turno - Segunda fase", "Grupo B")."""
     partes = [p.strip() for p in re.sub(r"(\d)\s*[°o]", r"\1º", fase_fn or "").split(" - ") if p.strip()]

@@ -434,7 +434,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - mando invertido no ogol — RSSSF Santana 1-2 São Paulo-AP, ogol São Paulo-AP 2-1 Santana (2014-04-19); fica a RSSSF
 - mando invertido no ogol — RSSSF Santos-AP 1-0 Macapá, ogol Macapá 0-1 Santos-AP (2014-05-08); fica a RSSSF
 - placar diferente no ogol — Santana x Santos-AP (2014-05-03): RSSSF 0-1, ogol 1-0; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Santana x Macapá, ogol 2014-03-12); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Santana 0-0 Macapá: RSSSF 2014-04-12, ogol 2014-03-12; fica a da RSSSF
 
 ### 2015
 
@@ -444,7 +444,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2016
 
 - 3 tabelas da página com um jogo por clube (retrato parcial de mata-mata) ficam fora da conferência
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Santos-AP x Macapá, ogol 2016-08-26); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Santos-AP 1-1 Macapá: RSSSF 2016-08-22, ogol 2016-08-26; fica a da RSSSF
 
 ### 2017
 

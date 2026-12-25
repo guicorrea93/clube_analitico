@@ -69,7 +69,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2003 | RSSSF + ogol | 12 | 72 (72) | 263 | 0 | 2 / 0 | Gama | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2004 | RSSSF + ogol | 12 | 72 (72) | 228 | 0 | 1 / 3 | Brasiliense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2005 | RSSSF + ogol | 12 | 72 (72) | 243 | 0 | 2 / 1 | Brasiliense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2006 | RSSSF + ogol | 10 | 51 (52) | 151 | 0 | 1 / 2 | Brasiliense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2006 | RSSSF + ogol | 10 | 52 (52) | 154 | 0 | 2 / 1 | Brasiliense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2007 | RSSSF + ogol | 8 | 56 (56) | 169 | 0 | 2 / 0 | Brasiliense | RSSSF (classificação geral publicada) |
 | 2008 | RSSSF + ogol | 8 | 56 (56) | 165 | 0 | 2 / 0 | Brasiliense | RSSSF (classificação geral publicada) |
 | 2009 | RSSSF + ogol | 8 | 70 (70) | 191 | 0 | 5 / 0 | Brasiliense | RSSSF (classificação geral publicada) |
@@ -622,14 +622,18 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - tabela publicada x jogos — Primeira fase / Grupo B: Luziânia tabela [8, 4, 2, 2, 14, 7] jogos [8, 4, 2, 2, 13, 7] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / Grupo B: Guará tabela [8, 1, 0, 7, 5, 27] jogos [8, 1, 0, 7, 5, 26] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Fase final / -: Luziânia tabela [6, 3, 1, 2, 9, 7] jogos [5, 2, 1, 2, 7, 6] — a tabela conta 6 jogos e as fontes trazem 5
-- tabela publicada x jogos — Fase final / -: Ceilândia tabela [6, 0, 0, 6, 5, 12] jogos [5, 0, 0, 5, 4, 10] — a tabela conta 6 jogos e as fontes trazem 5
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Ceilândia x Luziânia, ogol 2006-02-12); fica a do ogol
-- 1 jogo(s) repetido(s) tirado(s) (o mesmo jogo duas vezes)
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Ceilândia 1-2 Luziânia: RSSSF 2006-03-05, ogol 2006-02-12; fica a da RSSSF
 
 ### 2007
 
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 4 jogos (ex.: Paranoá x Dom Pedro, ogol 2007-04-14); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Paranoá 2-0 Dom Pedro: RSSSF 2007-04-21, ogol 2007-04-14; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Luziânia 0-1 Botafogo-DF: RSSSF 2007-04-21, ogol 2007-04-14; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Ceilândia 0-1 Unaí EC: RSSSF 2007-04-21, ogol 2007-04-14; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Brasiliense 2-2 Gama: RSSSF 2007-04-21, ogol 2007-04-14; fica a da RSSSF
+- datas_corrigidas.csv: Paranoá x Dom Pedro achado pelo confronto e o placar (data no pacote 2007-04-21, na linha 2007-04-14) -> 2007-04-21
+- datas_corrigidas.csv: Luziânia x Botafogo-DF achado pelo confronto e o placar (data no pacote 2007-04-21, na linha 2007-04-14) -> 2007-04-21
+- datas_corrigidas.csv: Brasiliense x Gama achado pelo confronto e o placar (data no pacote 2007-04-21, na linha 2007-04-14) -> 2007-04-21
+- datas_corrigidas.csv: Ceilândia x Unaí EC achado pelo confronto e o placar (data no pacote 2007-04-21, na linha 2007-04-14) -> 2007-04-21
 - 4 datas corrigidas (datas_corrigidas.csv; ex.: Paranoá x Dom Pedro 2007-04-14 -> 2007-04-21, página da RSSSF ("Round 13 [Apr 21]") e Futebol Nacional (21/04/2007); o ogol dá 14/04, a data da rodada anterior)
 - Fase única: Luziânia -3 ponto(s) (tabela da página: 7 pontos com 2 V e 4 E; punição ou bônus)
 
@@ -648,7 +652,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2011
 
 - placar diferente no ogol — Formosa x Gama (2011-01-30): RSSSF 3-1, ogol 2-1; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 2 jogos (ex.: Brasília x Brasiliense, ogol 2011-02-09); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Brasília 0-4 Brasiliense: RSSSF 2011-02-05, ogol 2011-02-09; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Candango EC 1-1 Botafogo-DF: RSSSF 2011-02-05, ogol 2011-02-09; fica a da RSSSF
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Brasiliense
 
 ### 2012

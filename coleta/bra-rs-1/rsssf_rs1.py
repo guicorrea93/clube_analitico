@@ -169,6 +169,11 @@ for _arq, _lista in {
     "rs1960.htm": [(r"^Participantes:", "QUADRANGULAR FINAL\nParticipantes:",
                     "a fase estadual (quadrangular dos campeões das zonas) não tem título na página"),
                    (r"^Decis[ãa]o:", "Final Zona Fronteira:", "a \"Decisão\" é a da zona da fronteira (fase regional)")],
+    # 1989: "Esportivo 1-1 Inter [pen 5-6]" duas vezes, em 01/03 (na rodada) e em 07/03 (no fim do bloco, com o outro jogo
+    # adiado); o ogol só tem o de 07/03. Antes a data do ogol juntava os dois; desde a revisão de 23/12, item 6, fica a da
+    # página, e o de 01/03 sai aqui
+    "rs1989.htm": [(r"(?m)^\[Mar 1, 1989\] Esportivo 1-1 Inter[ \t]+\[pen 5-6\][ \t]*$", "",
+                    "Esportivo 1-1 Inter repetido em 01/03 (o jogo é o de 07/03, adiado)")],
 }.items():
     rsssf.CORRECOES.setdefault(_arq, []).extend(_lista)
 

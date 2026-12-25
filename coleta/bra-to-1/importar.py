@@ -294,6 +294,18 @@ def mapear_nomes(ano: int, rs: list, og: list[dict], log: list[str]) -> dict:
                 if peso:
                     v_nome[(n, i)] += peso
                     v_ctx[(n, j.fase, j.grupo, i)] += peso
+        # o mesmo jogo com o mando invertido no ogol (placar espelhado) vota só na fase: o nome não troca de clube numa fase
+        # porque o ogol escreve o jogo com o outro clube em casa (RJ 2007; revisão de 23/12, item 6)
+        for o in og:
+            if (o["gols_mandante"], o["gols_visitante"]) != (j.gv, j.gm) or j.gm == j.gv or not o.get("mandante_id"):
+                continue
+            do = _dia(o["data"])
+            if not (dj and do) or abs(dj - do) > 4:
+                continue
+            for n, i, adv, adv_i in ((j.mandante, o["visitante_id"], j.visitante, o["mandante_id"]),
+                                     (j.visitante, o["mandante_id"], j.mandante, o["visitante_id"])):
+                if adv in ancora and ancora[adv] == adv_i:
+                    v_ctx[(n, j.fase, j.grupo, i)] += 6.0
     saida: dict = {}
     # nome sozinho (tabelas gerais e reserva): âncoras primeiro, depois o resto, um para um
     pontos = [(v_nome.get((n, i), 0) + 6 * sim(n, i), n, i) for n in nomes_rs for i in noms if v_nome.get((n, i)) or sim(n, i) >= 0.6]
@@ -504,6 +516,8 @@ def juntar_ogol(ano: int, partidas: list[Partida], og: list[dict], tabs: list[tu
     usados: set[str] = set()
     datas_trocadas: list[Partida] = []
     datas_dif: list[tuple] = []
+    datas_mantidas: list[tuple] = []
+    dois_no_dia: Counter = Counter((p.data, x) for p in partidas if p.data for x in (p.mandante, p.visitante))
     por_par: dict[tuple, list[dict]] = defaultdict(list)
     for o in og:
         por_par[(o.get("mandante_id"), o.get("visitante_id"))].append(o)
@@ -552,13 +566,47 @@ def juntar_ogol(ano: int, partidas: list[Partida], og: list[dict], tabs: list[tu
         mesmo_placar = (o["gols_mandante"], o["gols_visitante"]) == (p.gm, p.gv)
         if dist(o) > 40 and not (mesmo_placar and dist(o) <= 120):   # data do título da fase nos jogos (1991, 1994)
             continue
+        # o jogo do ogol longe da data da RSSSF é de outro jogo do confronto quando esse outro está mais perto dele (DF 2006:
+        # o Ceilândia 1-2 Luziânia da fase final, 05/03, casava com o da 1ª fase, 12/02, e sumia; revisão de 23/12, item 6)
+        # (só disputa o jogo ainda sem par e com o placar do jogo do ogol: os outros não são este jogo); o candidato tomado
+        # passa a vez ao próximo do ogol, dentro dos mesmos limites de dias (PR 2001: o 2-2 da final de 20/05 é o de 03/06)
+        # (pela data direta: a de dia e mês trocados não vale contra um jogo da página que está naquela data; AM 1996)
+        # (e só quando o jogo do ogol é o melhor candidato desse outro: MG 1976, o 2-0 do 2º turno tem o próprio jogo do ogol)
+        livres_par = [y for y in por_par.get((p.mandante, p.visitante), []) if y["id"] not in usados]
+        melhor_de = lambda q: min((_dist(q.data, y["data"]) for y in livres_par
+                                   if (y["gols_mandante"], y["gols_visitante"]) == (q.gm, q.gv) and _dia(y["data"])), default=999)
+        de_outro = lambda x: _dia(p.data) and _dist(x["data"], p.data) > 3 and any(
+            q is not p and not q.fonte_id and (q.mandante, q.visitante) == (p.mandante, p.visitante)
+            and (q.gm, q.gv) == (x["gols_mandante"], x["gols_visitante"]) and _dia(q.data)
+            and _dist(q.data, x["data"]) < _dist(x["data"], p.data) and _dist(q.data, x["data"]) <= melhor_de(q)
+            for q in partidas)
+        if de_outro(o):
+            livres = [x for x in cands[1:] if not de_outro(x) and (dist(x) <= 40 or (
+                (x["gols_mandante"], x["gols_visitante"]) == (p.gm, p.gv) and dist(x) <= 120))]
+            if not livres:
+                continue
+            o = livres[0]
+            mesmo_placar = (o["gols_mandante"], o["gols_visitante"]) == (p.gm, p.gv)
         usados.add(o["id"])
         if p.data and o["data"] and _dia(o["data"]) and _dist(o["data"], p.data) > 3:
             if trocada and _dist(o["data"], trocada) <= 3:
                 datas_trocadas.append(p)
-            else:
+                p.data = o["data"]   # dia e mês trocados na RSSSF: a do ogol
+            elif (_dist(o["data"], p.data) <= 40
+                  and futebol_nacional.confirma(PASTA_DADOS, str(ano), o["data"], p.gm, p.gv, nome(p.mandante), nome(p.visitante))
+                  and not futebol_nacional.confirma(PASTA_DADOS, str(ano), p.data, p.gm, p.gv, nome(p.mandante), nome(p.visitante))
+                  # ... a não ser que outro jogo da página, do mesmo confronto, já esteja naquele dia: o Futebol Nacional
+                  # confirma o outro jogo (RJ 2000: o 1-1 do 1º turno ia para o dia do 1-1 da fase preliminar e sumia)
+                  and not any(q is not p and {q.mandante, q.visitante} == {p.mandante, p.visitante} and _dia(q.data)
+                              and _dist(q.data, o["data"]) <= 3 for q in partidas)) \
+                    or dois_no_dia[(p.data, p.mandante)] > 1 or dois_no_dia[(p.data, p.visitante)] > 1:
+                # o Futebol Nacional dá a do ogol (3ª fonte), ou a data da página não é a do jogo: um dos clubes tem outro jogo
+                # nela (a data do turno ou da rodada em todos os jogos, Gaúcho 1980); a da RSSSF fica no relatório
                 datas_dif.append((p, o["data"]))
-            p.data = o["data"]   # a do ogol (a da RSSSF fica no relatório)
+                p.data = o["data"]
+            else:
+                # sem 3ª fonte, fica a da RSSSF (revisão de 23/12, item 6: RN 2006 e 2007, PB 2007, DF 2006)
+                datas_mantidas.append((p, o["data"]))
         p.fonte_id = f"ogol:{o['id']}"
         p.ogol_fase = o["fase"]
         p.ogol_placar = (o["gols_mandante"], o["gols_visitante"])
@@ -568,7 +616,12 @@ def juntar_ogol(ano: int, partidas: list[Partida], og: list[dict], tabs: list[tu
         if o.get("rodada") and not p.rodada:
             p.rodada = o["rodada"]
         alt = (o["gols_mandante"], o["gols_visitante"])
-        if alt[0] is not None and p.gm is not None and alt != (p.gm, p.gv) and not p.especial:
+        # o placar do ogol só corrige o da página quando os dois jogos estão a até uma rodada (7 dias) um do outro: mais longe,
+        # o jogo do ogol pode ser outro (AM 1980: o vice mudava por um placar tirado de outro jogo; revisão de 23/12, item 6)
+        if alt[0] is not None and p.gm is not None and alt != (p.gm, p.gv) and not p.especial and dist(o) > 7:
+            log.append(f"{ano}: placar diferente no ogol, num jogo a mais de 7 dias — {nome(p.mandante)} x {nome(p.visitante)} "
+                       f"(RSSSF {p.gm}-{p.gv}, ogol {alt[0]}-{alt[1]}, {o['data']}); fica o da RSSSF")
+        elif alt[0] is not None and p.gm is not None and alt != (p.gm, p.gv) and not p.especial:
             if decidir_placar(p, alt, partidas, tabs):
                 log.append(f"{ano}: placar corrigido pelo ogol — {nome(p.mandante)} x {nome(p.visitante)} ({p.data}): "
                            f"RSSSF {p.gm}-{p.gv}, ogol {alt[0]}-{alt[1]}; fica o do ogol, que fecha com a tabela publicada")
@@ -586,8 +639,11 @@ def juntar_ogol(ano: int, partidas: list[Partida], og: list[dict], tabs: list[tu
                    f"{nome(datas_trocadas[0].visitante)}); fica a data do ogol")
     if datas_dif:
         p, d = datas_dif[0]
-        log.append(f"{ano}: data diferente entre RSSSF e ogol (mais de 3 dias) em {len(datas_dif)} jogos (ex.: {nome(p.mandante)} x "
-                   f"{nome(p.visitante)}, ogol {d}); fica a do ogol")
+        log.append(f"{ano}: data diferente entre RSSSF e ogol (mais de 3 dias) em {len(datas_dif)} jogos, com o Futebol Nacional "
+                   f"dando a do ogol (ex.: {nome(p.mandante)} x {nome(p.visitante)}, ogol {d}); fica a do ogol")
+    for p, d in datas_mantidas:
+        log.append(f"{ano}: data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — "
+                   f"{nome(p.mandante)} {p.gm}-{p.gv} {nome(p.visitante)}: RSSSF {p.data}, ogol {d}; fica a da RSSSF")
     # o que sobrou nas duas fontes e é o mesmo jogo: mando invertido (placar espelhado) ou um dos clubes diferente
     # no mesmo dia e com o mesmo placar. Fica o da RSSSF (base), e a diferença vai para o relatório.
     sobra = [p for p in partidas if not p.fonte_id]
@@ -606,9 +662,16 @@ def juntar_ogol(ano: int, partidas: list[Partida], og: list[dict], tabs: list[tu
         if len(ano_errado) == 1:
             p = ano_errado[0]
             usados.add(o["id"]); sobra.remove(p)
-            log.append(f"{ano}: ano errado na data da RSSSF — {nome(m)} {gm}-{gv} {nome(v)}: RSSSF {p.data}, ogol {o['data']}; "
-                       f"fica a do ogol")
-            p.data, p.fonte_id, p.ogol_fase = o["data"], f"ogol:{o['id']}", o["fase"]
+            if p.data[:4] == str(ano)[:4] and o["data"][:4] != str(ano)[:4]:
+                # o ano da RSSSF é o da temporada e o do ogol não: o erro é do calendário do ogol (RN 2001: seis jogos em 2002;
+                # revisão de 23/12, item 6, BRRN1-006)
+                log.append(f"{ano}: ano errado na data do ogol — {nome(m)} {gm}-{gv} {nome(v)}: RSSSF {p.data}, ogol "
+                           f"{o['data']}; fica a da RSSSF")
+                p.fonte_id, p.ogol_fase = f"ogol:{o['id']}", o["fase"]
+            else:
+                log.append(f"{ano}: ano errado na data da RSSSF — {nome(m)} {gm}-{gv} {nome(v)}: RSSSF {p.data}, ogol {o['data']}; "
+                           f"fica a do ogol")
+                p.data, p.fonte_id, p.ogol_fase = o["data"], f"ogol:{o['id']}", o["fase"]
             p.hora = p.hora or o.get("hora")
             continue
         for lista, texto in ((inv, "mando invertido"), (inv_placar, "mando invertido e placar diferente"),

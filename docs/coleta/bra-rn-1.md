@@ -100,7 +100,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1998 | RSSSF | 6 | 60 (0) | 164 | 0 | 3 / 0 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1999 | RSSSF | 8 | 73 (0) | 239 | 0 | 1 / 1 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2000 | RSSSF | 10 | 116 (0) | 322 | 0 | 3 / 5 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2001 | RSSSF + ogol | 10 | 96 (95) | 282 | 0 | 0 / 4 | Coríntians-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2001 | RSSSF + ogol | 10 | 95 (95) | 279 | 0 | 0 / 4 | Coríntians-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2002 | RSSSF + ogol | 10 | 94 (94) | 271 | 0 | 1 / 1 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2003 | RSSSF + ogol | 10 | 48 (48) | 150 | 0 | 2 / 2 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2004 | RSSSF + ogol | 14 | 98 (98) | 304 | 290 | 2 / 1 | Potiguar | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -111,7 +111,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2009 | RSSSF + ogol | 11 | 89 (89) | 255 | 211 | 3 / 0 | ASSU | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2010 | RSSSF + ogol | 10 | 94 (94) | 276 | 0 | 3 / 2 | ABC | RSSSF (classificação geral publicada) |
 | 2011 | RSSSF + ogol | 10 | 94 (94) | 232 | 0 | 2 / 3 | ABC | RSSSF (classificação geral publicada) |
-| 2012 | RSSSF + ogol | 10 | 101 (100) | 242 | 2 | 1 / 3 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2012 | RSSSF + ogol | 10 | 100 (100) | 239 | 2 | 1 / 3 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2013 | RSSSF + ogol | 10 | 118 (118) | 278 | 81 | 2 / 2 | Potiguar | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2014 | RSSSF + ogol | 10 | 86 (86) | 225 | 222 | 2 / 2 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2015 | RSSSF + ogol | 10 | 77 (77) | 221 | 0 | 0 / 0 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -864,8 +864,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2001
 
-- tabela publicada x jogos — Primeira fase / -: Coríntians-RN tabela [9, 7, 2, 0, 22, 5] jogos [12, 10, 2, 0, 28, 8] — a tabela conta 9 jogos e as fontes trazem 12
-- tabela publicada x jogos — Primeira fase / -: ABC tabela [9, 5, 3, 1, 24, 8] jogos [12, 5, 3, 4, 27, 14] — a tabela conta 9 jogos e as fontes trazem 12
+- tabela publicada x jogos — Primeira fase / -: Coríntians-RN tabela [9, 7, 2, 0, 22, 5] jogos [11, 9, 2, 0, 26, 7] — a tabela conta 9 jogos e as fontes trazem 11
+- tabela publicada x jogos — Primeira fase / -: ABC tabela [9, 5, 3, 1, 24, 8] jogos [11, 5, 3, 3, 26, 12] — a tabela conta 9 jogos e as fontes trazem 11
 - tabela publicada x jogos — Primeira fase / -: Parnamirim SC tabela [9, 2, 3, 4, 10, 15] jogos [9, 2, 3, 4, 11, 17] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / -: Pauferrense tabela [9, 1, 2, 6, 6, 18] jogos [9, 1, 2, 6, 6, 19] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / -: Parnamirim SC tabela [9, 2, 3, 4, 10, 15] jogos [9, 2, 3, 4, 11, 17] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
@@ -884,15 +884,12 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Segunda fase / -: Potiguar tabela [9, 4, 0, 5, 15, 19] jogos [9, 4, 0, 5, 13, 19] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Segunda fase / -: Pauferrense tabela [9, 2, 2, 5, 9, 13] jogos [9, 2, 2, 5, 9, 12] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Segunda fase / -: Baraúnas tabela [9, 0, 0, 9, 2, 28] jogos [9, 0, 0, 9, 2, 27] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- placar diferente no ogol — ABC x Coríntians-RN (2001-05-30): RSSSF 1-2, ogol 2-0; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: ABC x Coríntians-RN, ogol 2001-05-30); fica a do ogol
-- ano errado na data da RSSSF — Coríntians-RN 2-1 ABC: RSSSF 2001-05-13, ogol 2002-05-13; fica a do ogol
-- ano errado na data da RSSSF — América-RN 3-0 Coríntians-RN: RSSSF 2001-06-17, ogol 2002-06-17; fica a do ogol
-- ano errado na data da RSSSF — Coríntians-RN 1-0 América-RN: RSSSF 2001-06-20, ogol 2002-06-20; fica a do ogol
-- ano errado na data da RSSSF — América-RN 0-1 Coríntians-RN: RSSSF 2001-06-24, ogol 2002-06-24; fica a do ogol
-- ano errado na data da RSSSF — Coríntians-RN 1-0 América-RN: RSSSF 2001-06-27, ogol 2002-06-27; fica a do ogol
-- jogo só no ogol, incluído em First Stage Final: ABC 1-2 Coríntians-RN (2002-05-09)
-- só na RSSSF (não achado no ogol): ABC 2-0 Coríntians-RN (2001-05-30)
+- ano errado na data do ogol — ABC 1-2 Coríntians-RN: RSSSF 2001-05-09, ogol 2002-05-09; fica a da RSSSF
+- ano errado na data do ogol — Coríntians-RN 2-1 ABC: RSSSF 2001-05-13, ogol 2002-05-13; fica a da RSSSF
+- ano errado na data do ogol — América-RN 3-0 Coríntians-RN: RSSSF 2001-06-17, ogol 2002-06-17; fica a da RSSSF
+- ano errado na data do ogol — Coríntians-RN 1-0 América-RN: RSSSF 2001-06-20, ogol 2002-06-20; fica a da RSSSF
+- ano errado na data do ogol — América-RN 0-1 Coríntians-RN: RSSSF 2001-06-24, ogol 2002-06-24; fica a da RSSSF
+- ano errado na data do ogol — Coríntians-RN 1-0 América-RN: RSSSF 2001-06-27, ogol 2002-06-27; fica a da RSSSF
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Coríntians-RN
 
 ### 2002
@@ -932,8 +929,61 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo anulado ou cancelado fica de fora: Potiguar/M 0-2 Baraúnas (2006-04-05) [annulled]
 - jogo anulado ou cancelado fica de fora: Baraúnas 1-3 Potiguar/M (2006-04-09) [annulled]
 - placar diferente no ogol — São Gonçalo-RN x Macau (2006-02-12): RSSSF 3-0, ogol 3-1; fica o da RSSSF
-- placar diferente no ogol — Baraúnas x Alecrim (2006-03-12): RSSSF 4-1, ogol 3-1; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 54 jogos (ex.: ABC x Macau, ogol 2006-02-05); fica a do ogol
+- placar diferente no ogol — Baraúnas x Alecrim (2006-03-08): RSSSF 4-1, ogol 3-1; fica o da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — ABC 1-1 Macau: RSSSF 2006-01-28, ogol 2006-02-05; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — ASSU 1-0 Alecrim: RSSSF 2006-01-29, ogol 2006-02-05; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Baraúnas 6-2 Coríntians-RN: RSSSF 2006-01-29, ogol 2006-02-05; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Santa Cruz-RN 1-1 Potiguar de Parnamirim: RSSSF 2006-01-29, ogol 2006-02-05; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Potiguar 1-0 América-RN: RSSSF 2006-02-01, ogol 2006-02-08; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Potiguar de Parnamirim 1-2 Baraúnas: RSSSF 2006-02-01, ogol 2006-02-05; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Coríntians-RN 2-3 São Gonçalo-RN: RSSSF 2006-02-01, ogol 2006-02-08; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Macau 1-1 Santa Cruz-RN: RSSSF 2006-02-01, ogol 2006-02-08; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Potyguar Seridoense 0-0 ASSU: RSSSF 2006-02-01, ogol 2006-02-08; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — ABC 0-1 São Gonçalo-RN: RSSSF 2006-02-05, ogol 2006-02-12; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Potyguar Seridoense 1-3 Coríntians-RN: RSSSF 2006-02-05, ogol 2006-02-12; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — ASSU 1-3 Baraúnas: RSSSF 2006-02-05, ogol 2006-02-12; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Potiguar 1-0 Macau: RSSSF 2006-02-05, ogol 2006-02-12; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Macau 0-2 América-RN: RSSSF 2006-02-08, ogol 2006-02-15; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Baraúnas 1-1 ABC: RSSSF 2006-02-08, ogol 2006-02-15; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Santa Cruz-RN 0-0 São Gonçalo-RN: RSSSF 2006-02-08, ogol 2006-02-12; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Coríntians-RN 1-1 Alecrim: RSSSF 2006-02-08, ogol 2006-02-15; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — ASSU 3-2 Potiguar: RSSSF 2006-02-08, ogol 2006-02-15; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Potiguar de Parnamirim 2-0 Potyguar Seridoense: RSSSF 2006-02-08, ogol 2006-02-12; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Potyguar Seridoense 1-2 ABC: RSSSF 2006-02-12, ogol 2006-02-19; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — ASSU 2-0 Potiguar de Parnamirim: RSSSF 2006-02-12, ogol 2006-02-19; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Santa Cruz-RN 3-2 Coríntians-RN: RSSSF 2006-02-12, ogol 2006-02-18; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — América-RN 2-0 Santa Cruz-RN: RSSSF 2006-02-15, ogol 2006-02-22; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — São Gonçalo-RN 1-1 Potyguar Seridoense: RSSSF 2006-02-15, ogol 2006-02-20; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Alecrim 1-0 Potiguar: RSSSF 2006-02-15, ogol 2006-02-19; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Coríntians-RN 2-1 Potiguar de Parnamirim: RSSSF 2006-02-15, ogol 2006-02-22; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Baraúnas 3-0 Macau: RSSSF 2006-02-15, ogol 2006-02-22; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Macau 3-0 Potyguar Seridoense: RSSSF 2006-02-18, ogol 2006-03-01; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Santa Cruz-RN 1-2 ASSU: RSSSF 2006-02-20, ogol 2006-03-05; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Coríntians-RN 2-1 Potiguar: RSSSF 2006-02-20, ogol 2006-03-05; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Baraúnas 2-0 São Gonçalo-RN: RSSSF 2006-02-20, ogol 2006-03-05; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Potiguar de Parnamirim 3-0 Alecrim: RSSSF 2006-02-20, ogol 2006-03-02; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — América-RN 0-3 ABC: RSSSF 2006-02-20, ogol 2006-03-05; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — São Gonçalo-RN 1-2 Potiguar de Parnamirim: RSSSF 2006-02-22, ogol 2006-03-09; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — América-RN 1-1 Baraúnas: RSSSF 2006-02-22, ogol 2006-03-06; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Alecrim 2-1 Potyguar Seridoense: RSSSF 2006-02-22, ogol 2006-03-05; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Potiguar 4-2 Santa Cruz-RN: RSSSF 2006-03-01, ogol 2006-03-08; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — ABC 5-1 Coríntians-RN: RSSSF 2006-03-02, ogol 2006-03-08; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — América-RN 0-0 São Gonçalo-RN: RSSSF 2006-03-08, ogol 2006-03-15; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Potiguar de Parnamirim 1-2 Macau: RSSSF 2006-03-08, ogol 2006-03-12; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Baraúnas 4-1 Alecrim: RSSSF 2006-03-08, ogol 2006-03-12; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — ASSU 2-2 Coríntians-RN: RSSSF 2006-03-08, ogol 2006-03-15; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Potyguar Seridoense 1-4 Santa Cruz-RN: RSSSF 2006-03-08, ogol 2006-03-15; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — ABC 1-2 Potiguar: RSSSF 2006-03-10, ogol 2006-03-15; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — ABC 1-2 Potiguar de Parnamirim: RSSSF 2006-03-12, ogol 2006-03-19; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — São Gonçalo-RN 0-0 ASSU: RSSSF 2006-03-12, ogol 2006-03-18; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Alecrim 2-1 Macau: RSSSF 2006-03-12, ogol 2006-03-18; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Coríntians-RN 1-2 América-RN: RSSSF 2006-03-12, ogol 2006-03-26; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Santa Cruz-RN 3-2 Baraúnas: RSSSF 2006-03-12, ogol 2006-03-19; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Potiguar 4-0 Potyguar Seridoense: RSSSF 2006-03-12, ogol 2006-06-07; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — São Gonçalo-RN 1-1 Baraúnas: RSSSF 2006-03-15, ogol 2006-03-30; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Alecrim 0-1 América-RN: RSSSF 2006-03-15, ogol 2006-06-12; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Santa Cruz-RN 3-3 Potiguar: RSSSF 2006-03-15, ogol 2006-06-15; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — ABC 2-2 ASSU: RSSSF 2006-03-15, ogol 2006-06-18; fica a da RSSSF
 - mando invertido e placar diferente no ogol — RSSSF ABC 1-1 Alecrim, ogol Alecrim 1-1 ABC (2006-02-05); fica a RSSSF
 - mando invertido no ogol — RSSSF Alecrim 3-2 São Gonçalo-RN, ogol São Gonçalo-RN 2-3 Alecrim (2006-03-08); fica a RSSSF
 - jogo só no ogol, incluído em First Phase: Baraúnas 2-1 Potiguar (2006-02-19)
@@ -946,7 +996,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2007
 
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 4 jogos (ex.: Potiguar de Parnamirim x América-RN, ogol 2007-03-20); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Potiguar de Parnamirim 1-5 América-RN: RSSSF 2007-03-28, ogol 2007-03-20; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Coríntians-RN 1-0 ABC: RSSSF 2007-03-28, ogol 2007-03-20; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Potiguar 0-0 ASSU: RSSSF 2007-03-28, ogol 2007-03-20; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Macau 0-0 Baraúnas: RSSSF 2007-03-28, ogol 2007-03-20; fica a da RSSSF
 - Primeira fase: ABC +1 ponto(s) (tabela da página: 21 pontos com 6 V e 2 E; punição ou bônus)
 - Primeira fase: Baraúnas -1 ponto(s) (tabela da página: 15 pontos com 4 V e 4 E; punição ou bônus)
 - Primeira fase: São Gonçalo-RN -6 ponto(s) (tabela da página: 6 pontos com 3 V e 3 E; punição ou bônus)
@@ -1028,7 +1081,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Primeira fase / -: ASSU tabela [9, 2, 2, 5, 13, 21] jogos [18, 5, 2, 11, 19, 38] — a tabela conta 9 jogos e as fontes trazem 18
 - tabela publicada x jogos — Primeira fase / -: Alecrim tabela [9, 1, 2, 6, 4, 15] jogos [18, 4, 4, 10, 11, 27] — a tabela conta 9 jogos e as fontes trazem 18
 - mando invertido no ogol — RSSSF Palmeira do Potengi 0-0 Alecrim, ogol Alecrim 0-0 Palmeira do Potengi (2011-04-17); fica a RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Baraúnas x Coríntians-RN, ogol 2011-03-09); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Baraúnas 1-0 Coríntians-RN: RSSSF 2011-03-03, ogol 2011-03-09; fica a da RSSSF
 - vencedor da final pelos jogos (Santa Cruz-RN) diferente do campeão oficial (ABC); fica o oficial
 
 ### 2012
@@ -1063,10 +1116,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Primeira fase / -: Coríntians-RN tabela [9, 1, 5, 3, 9, 12] jogos [18, 5, 8, 5, 20, 18] — a tabela conta 9 jogos e as fontes trazem 18
 - tabela publicada x jogos — Primeira fase / -: Potiguar tabela [9, 1, 3, 5, 4, 8] jogos [18, 5, 4, 9, 16, 22] — a tabela conta 9 jogos e as fontes trazem 18
 - tabela publicada x jogos — Primeira fase / -: Caicó tabela [9, 1, 2, 6, 6, 20] jogos [18, 3, 4, 11, 12, 41] — a tabela conta 9 jogos e as fontes trazem 18
-- placar diferente no ogol — América-RN x ABC (2012-04-29): RSSSF 1-2, ogol 2-1; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: América-RN x ABC, ogol 2012-04-29); fica a do ogol
-- jogo só no ogol, incluído em Stage semifinals:: ABC 1-2 América-RN (2012-04-15)
-- só na RSSSF (não achado no ogol): América-RN 2-1 ABC (2012-04-29)
+- mando invertido e placar diferente no ogol — RSSSF América-RN 1-2 ABC, ogol ABC 1-2 América-RN (2012-04-15); fica a RSSSF
 
 ### 2013
 
@@ -1087,7 +1137,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - mando invertido no ogol — RSSSF Palmeira do Potengi 2-1 Coríntians-RN, ogol Coríntians-RN 1-2 Palmeira do Potengi (2013-01-19); fica a RSSSF
 - mando invertido no ogol — RSSSF Coríntians-RN 1-1 Palmeira do Potengi, ogol Palmeira do Potengi 1-1 Coríntians-RN (2013-02-17); fica a RSSSF
 - placar diferente no ogol — Baraúnas x Coríntians-RN (2013-02-09): RSSSF 0-0, ogol 9-0; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Palmeira do Potengi x Santa Cruz-RN, ogol 2013-01-30); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Palmeira do Potengi 0-1 Santa Cruz-RN: RSSSF 2013-02-06, ogol 2013-01-30; fica a da RSSSF
 
 ### 2014
 

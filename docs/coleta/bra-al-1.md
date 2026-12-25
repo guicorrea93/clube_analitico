@@ -94,7 +94,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1994 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1995 | RSSSF + ogol | 10 | 202 (202) | 543 | 0 | 5 / 0 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1996 | RSSSF + ogol | 12 | 146 (146) | 376 | 0 | 5 / 5 | CSA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1997 | RSSSF + ogol | 10 | 119 (117) | 341 | 0 | 2 / 8 | CSA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1997 | RSSSF + ogol | 10 | 118 (117) | 340 | 0 | 2 / 8 | CSA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1998 | RSSSF + ogol | 12 | 146 (146) | 467 | 0 | 3 / 0 | CSA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1999 | RSSSF + ogol | 12 | 140 (139) | 344 | 0 | 1 / 1 | CSA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2000 | RSSSF + ogol | 9 | 87 (87) | 221 | 0 | 2 / 0 | ASA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -766,8 +766,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — 1º Turno / -: Miguelense tabela [5, 2, 2, 1, 6, 5] jogos [22, 8, 7, 7, 36, 31] — a tabela conta 5 jogos e as fontes trazem 22
 - tabela publicada x jogos — 1º Turno / -: Zumbi tabela [5, 1, 3, 1, 6, 7] jogos [17, 3, 9, 5, 26, 33] — a tabela conta 5 jogos e as fontes trazem 17
 - tabela publicada x jogos — 1º Turno / -: Dínamo EC-AL tabela [5, 1, 0, 4, 5, 14] jogos [17, 4, 2, 11, 11, 40] — a tabela conta 5 jogos e as fontes trazem 17
-- tabela publicada x jogos — 1º Turno / -: CRB tabela [5, 3, 1, 1, 8, 6] jogos [42, 21, 10, 11, 63, 44] — a tabela conta 5 jogos e as fontes trazem 42
-- tabela publicada x jogos — 1º Turno / -: ASA tabela [5, 2, 3, 0, 12, 4] jogos [27, 9, 12, 6, 40, 26] — a tabela conta 5 jogos e as fontes trazem 27
+- tabela publicada x jogos — 1º Turno / -: CRB tabela [5, 3, 1, 1, 8, 6] jogos [41, 20, 10, 11, 62, 44] — a tabela conta 5 jogos e as fontes trazem 41
+- tabela publicada x jogos — 1º Turno / -: ASA tabela [5, 2, 3, 0, 12, 4] jogos [26, 9, 12, 5, 40, 25] — a tabela conta 5 jogos e as fontes trazem 26
 - tabela publicada x jogos — 1º Turno / -: Capela tabela [5, 1, 2, 2, 6, 8] jogos [17, 3, 4, 10, 15, 25] — a tabela conta 5 jogos e as fontes trazem 17
 - tabela publicada x jogos — 1º Turno / -: São Domingos tabela [5, 0, 0, 5, 4, 13] jogos [18, 3, 1, 14, 12, 43] — a tabela conta 5 jogos e as fontes trazem 18
 - tabela publicada x jogos — 2º Turno / -: Comercial-AL tabela [3, 2, 1, 0, 6, 2] jogos [21, 10, 6, 5, 34, 23] — a tabela conta 3 jogos e as fontes trazem 21
@@ -781,13 +781,12 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — 2º Turno / Grupo B: Capela tabela [3, 0, 0, 3, 1, 4] jogos [6, 1, 0, 5, 4, 9] — a tabela conta 3 jogos e as fontes trazem 6
 - placar diferente no ogol — CSA x Miguelense (1997-04-13): RSSSF 2-0, ogol 1-1; fica o da RSSSF
 - placar diferente no ogol — ASA x CRB (1997-04-13): RSSSF 1-1, ogol 2-0; fica o da RSSSF
-- placar diferente no ogol — CRB x CSA (1997-06-14): RSSSF 1-0, ogol 0-1; fica o da RSSSF
-- placar diferente no ogol — CSA x CRB (1997-06-18): RSSSF 1-2, ogol 1-1; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 5 jogos (ex.: Comercial-AL x ASA, ogol 1997-03-26); fica a do ogol
-- jogo só no ogol, incluído em 2. Turno - Semifinals: CRB 1-0 ASA (1997-05-28)
+- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos, com o Futebol Nacional dando a do ogol (ex.: CRB x CSA, ogol 1997-09-10); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Comercial-AL 0-0 ASA: RSSSF 1997-03-09, ogol 1997-03-26; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Comercial-AL 2-0 ASA: RSSSF 1997-06-01, ogol 1997-05-28; fica a da RSSSF
+- adversário diferente no ogol — RSSSF CRB 1-0 CSA, ogol CRB 1-0 ASA (1997-05-28); fica a RSSSF
 - jogo só no ogol, incluído em 2. Turno - Semifinals: ASA 1-2 CRB (1997-05-28)
-- só na RSSSF (não achado no ogol): CRB 0-1 CSA (1997-06-14)
-- só na RSSSF (não achado no ogol): CSA 1-1 CRB (1997-06-18)
+- só na RSSSF (não achado no ogol): CSA 1-2 CRB (1997-06-02)
 
 ### 1998
 
@@ -810,7 +809,17 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Semifinal / -: Sporting FC tabela [20, 6, 1, 13, 17, 36] jogos [22, 6, 2, 14, 18, 42] — a tabela conta 20 jogos e as fontes trazem 22
 - tabela publicada x jogos — Semifinal / -: CSE tabela [20, 3, 5, 12, 14, 28] jogos [22, 3, 5, 14, 14, 33] — a tabela conta 20 jogos e as fontes trazem 22
 - placar diferente no ogol — CSE x Corinthians-AL (1999-02-28): RSSSF 1-1, ogol 0-1; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 11 jogos (ex.: ASA x CSE, ogol 1999-05-25); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — ASA 0-1 CSE: RSSSF 1999-05-30, ogol 1999-05-25; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Sporting FC 1-0 Jaciobá: RSSSF 1999-05-30, ogol 1999-05-25; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Corinthians-AL 1-2 Miguelense: RSSSF 1999-05-30, ogol 1999-05-25; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Murici 0-0 Capela: RSSSF 1999-05-30, ogol 1999-05-25; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — CRB 3-3 Zumbi: RSSSF 1999-05-30, ogol 1999-05-25; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Comercial-AL 1-3 CSA: RSSSF 1999-05-30, ogol 1999-05-25; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Miguelense 2-0 CSE: RSSSF 1999-07-10, ogol 1999-07-01; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Capela 1-1 Comercial-AL: RSSSF 1999-07-10, ogol 1999-07-01; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Jaciobá 1-1 Corinthians-AL: RSSSF 1999-07-10, ogol 1999-07-01; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Sporting FC 1-1 Zumbi: RSSSF 1999-07-10, ogol 1999-07-01; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — CSA 0-0 CRB: RSSSF 1999-07-10, ogol 1999-07-01; fica a da RSSSF
 - só na RSSSF (não achado no ogol): ASA None-None Murici (1999-07-10)
 
 ### 2000
@@ -824,9 +833,30 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - placar diferente no ogol — Corinthians-AL x Penedense (2001-04-29): RSSSF 1-1, ogol 3-0; fica o da RSSSF
 - placar diferente no ogol — Penedense x Corinthians-AL (2001-06-17): RSSSF 0-0, ogol 1-1; fica o da RSSSF
 - placar diferente no ogol — Corinthians-AL x ASA (2001-06-24): RSSSF 2-0, ogol 1-0; fica o da RSSSF
-- placar diferente no ogol — Corinthians-AL x ASA (2001-05-27): RSSSF 1-0, ogol 2-0; fica o da RSSSF
-- placar diferente no ogol — Penedense x Corinthians-AL (2001-05-27): RSSSF 1-1, ogol 0-0; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 22 jogos (ex.: Murici x Corinthians-AL, ogol 2001-04-18); fica a do ogol
+- placar diferente no ogol, num jogo a mais de 7 dias — Corinthians-AL x ASA (RSSSF 1-0, ogol 2-0, 2001-05-27); fica o da RSSSF
+- placar diferente no ogol, num jogo a mais de 7 dias — Penedense x Corinthians-AL (RSSSF 1-1, ogol 0-0, 2001-05-27); fica o da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Murici 2-0 Corinthians-AL: RSSSF 2001-04-22, ogol 2001-04-18; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — ASA 2-1 Miguelense: RSSSF 2001-04-22, ogol 2001-04-18; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Penedense 0-0 CRB: RSSSF 2001-04-22, ogol 2001-04-18; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Capela 0-4 Murici: RSSSF 2001-04-29, ogol 2001-04-18; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — CRB 0-1 ASA: RSSSF 2001-04-29, ogol 2001-04-18; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Capela 2-0 Penedense: RSSSF 2001-05-13, ogol 2001-05-09; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Murici 0-1 ASA: RSSSF 2001-05-13, ogol 2001-05-09; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Miguelense 2-1 CRB: RSSSF 2001-05-13, ogol 2001-05-09; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Miguelense 3-1 Penedense: RSSSF 2001-06-03, ogol 2001-05-27; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Capela 1-1 Corinthians-AL: RSSSF 2001-06-03, ogol 2001-05-27; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Murici 1-3 CRB: RSSSF 2001-06-03, ogol 2001-05-27; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Corinthians-AL 2-1 Murici: RSSSF 2001-06-10, ogol 2001-05-27; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Miguelense 1-1 ASA: RSSSF 2001-06-10, ogol 2001-05-27; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — CRB 1-3 Penedense: RSSSF 2001-06-10, ogol 2001-05-27; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Murici 1-0 Capela: RSSSF 2001-06-17, ogol 2001-05-27; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — ASA 1-0 CRB: RSSSF 2001-06-17, ogol 2001-05-27; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — CSA 1-1 Miguelense: RSSSF 2001-06-17, ogol 2001-05-27; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Penedense 1-0 Murici: RSSSF 2001-06-24, ogol 2001-05-27; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Capela 2-1 Miguelense: RSSSF 2001-06-24, ogol 2001-05-27; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Corinthians-AL 1-0 ASA: RSSSF 2001-06-28, ogol 2001-05-27; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Penedense 1-1 Corinthians-AL: RSSSF 2001-07-01, ogol 2001-05-27; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Penedense 1-0 CSA: RSSSF 2001-07-08, ogol 2001-05-28; fica a da RSSSF
 - jogo só no ogol, incluído em First Phase: Corinthians-AL 1-1 Penedense (2001-04-18)
 - só na RSSSF (não achado no ogol): Corinthians-AL 3-0 Penedense (2001-07-12)
 
@@ -835,7 +865,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Segunda fase / -: Bom Jesus-AL tabela [13, 5, 3, 5, 14, 21] jogos [14, 5, 3, 6, 15, 23] — a tabela conta 13 jogos e as fontes trazem 14
 - tabela publicada x jogos — Segunda fase / -: Capela tabela [13, 5, 2, 6, 17, 19] jogos [14, 6, 2, 6, 19, 20] — a tabela conta 13 jogos e as fontes trazem 14
 - tabela publicada x jogos — Fase final / -: CRB tabela [6, 5, 1, 0, 10, 4] jogos [6, 5, 1, 0, 11, 4] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Capela x Bom Jesus-AL, ogol 2002-06-05); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos, com o Futebol Nacional dando a do ogol (ex.: Capela x Bom Jesus-AL, ogol 2002-06-05); fica a do ogol
 - só na RSSSF (não achado no ogol): Capela 2-1 Bom Jesus-AL (2002-05-11)
 - só na RSSSF (não achado no ogol): Murici None-None Penedense (2002-06-09)
 - só na RSSSF (não achado no ogol): Bom Jesus-AL None-None Capela (2002-06-09)
@@ -844,7 +874,26 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2003
 
 - tabela publicada x jogos — Fase final / -: ASA tabela [18, 9, 3, 6, 36, 23] jogos [18, 9, 3, 6, 37, 24] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 20 jogos (ex.: CSE x Murici, ogol 2003-02-14); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — CSE 1-0 Murici: RSSSF 2003-02-09, ogol 2003-02-14; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Corinthians-AL 2-0 ASA: RSSSF 2003-02-09, ogol 2003-02-14; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — CSA 1-0 CRB: RSSSF 2003-02-09, ogol 2003-02-14; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Capela 0-0 Bom Jesus-AL: RSSSF 2003-02-09, ogol 2003-02-14; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — CSE 1-5 ASA: RSSSF 2003-02-16, ogol 2003-02-12; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Murici 2-1 CSA: RSSSF 2003-02-16, ogol 2003-02-12; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Corinthians-AL 2-2 Bom Jesus-AL: RSSSF 2003-02-16, ogol 2003-02-12; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Capela 1-2 CRB: RSSSF 2003-02-16, ogol 2003-02-12; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — CSE 1-1 Bom Jesus-AL: RSSSF 2003-02-23, ogol 2003-03-01; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — CRB 4-2 Murici: RSSSF 2003-02-23, ogol 2003-03-01; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Capela 1-0 Corinthians-AL: RSSSF 2003-02-23, ogol 2003-03-01; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — ASA 3-0 CSA: RSSSF 2003-02-23, ogol 2003-03-01; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Corinthians-AL 2-0 CSE: RSSSF 2003-03-06, ogol 2003-03-01; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Murici 0-0 Capela: RSSSF 2003-03-06, ogol 2003-03-01; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — CRB 0-1 ASA: RSSSF 2003-03-06, ogol 2003-03-01; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Bom Jesus-AL 2-0 CSA: RSSSF 2003-03-06, ogol 2003-03-01; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Murici 4-0 CSE: RSSSF 2003-03-09, ogol 2003-03-01; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — ASA 1-1 Corinthians-AL: RSSSF 2003-03-09, ogol 2003-03-01; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — CRB 4-2 CSA: RSSSF 2003-03-09, ogol 2003-03-01; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Bom Jesus-AL 1-0 Capela: RSSSF 2003-03-09, ogol 2003-03-01; fica a da RSSSF
 
 ### 2004
 
@@ -859,7 +908,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Coruripe win Second Stage / -: CRB tabela [14, 10, 0, 4, 29, 16] jogos [14, 10, 0, 4, 29, 17] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Coruripe win Second Stage / -: Bom Jesus-AL tabela [14, 5, 4, 5, 18, 20] jogos [14, 5, 4, 5, 18, 19] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - placar diferente no ogol — Corinthians-AL x Coruripe (2004-03-03): RSSSF 1-2, ogol 0-0; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Corinthians-AL x Coruripe, ogol 2004-05-15); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Corinthians-AL 2-0 Coruripe: RSSSF 2004-05-09, ogol 2004-05-15; fica a da RSSSF
 - só na RSSSF (não achado no ogol): ASA 1-2 Coruripe (2004-04-21)
 - só na RSSSF (não achado no ogol): Coruripe 2-1 ASA (2004-04-25)
 - 2 datas corrigidas (datas_corrigidas.csv; ex.: CRB x ASA 2004-04-18 -> 2004-04-17, Bola n@ Área e ogol (a página da RSSSF dá outra data; BRAL1-005))
@@ -969,7 +1018,13 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo do ogol tirado junto com o da RSSSF: Penedense 1-3 Corinthians-AL (2008-02-17)
 - jogo do ogol tirado junto com o da RSSSF: CSA 2-1 Corinthians-AL (2008-03-13)
 - jogo do ogol tirado junto com o da RSSSF: Coruripe 2-1 Ipanema (2008-03-13)
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 8 jogos (ex.: ASA x Corinthians-AL, ogol 2008-03-02); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias) em 2 jogos, com o Futebol Nacional dando a do ogol (ex.: ASA x CRB, ogol 2008-04-20); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — ASA 1-2 Corinthians-AL: RSSSF 2008-02-27, ogol 2008-03-02; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Corinthians-AL 0-3 ASA: RSSSF 2008-03-03, ogol 2008-03-09; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — CRB 1-1 ASA: RSSSF 2008-04-09, ogol 2008-04-16; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Coruripe 1-2 CSA: RSSSF 2008-04-09, ogol 2008-04-16; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — CSA 3-0 ASA: RSSSF 2008-04-16, ogol 2008-04-23; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — ASA 1-2 CSA: RSSSF 2008-04-20, ogol 2008-04-27; fica a da RSSSF
 - só na RSSSF (não achado no ogol): Ipanema-AL 1-1 CRB (2008-02-10)
 - só na RSSSF (não achado no ogol): Santa Rita 2-0 Coruripe (2008-01-30)
 - só na RSSSF (não achado no ogol): Igaci 2-1 Santa Rita (2008-02-07)
@@ -981,7 +1036,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2009
 
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 3 jogos (ex.: Corinthians-AL x Ipanema-AL, ogol 2009-01-14); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Corinthians-AL 2-1 Ipanema-AL: RSSSF 2009-01-18, ogol 2009-01-14; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — CSA 1-2 CRB: RSSSF 2009-04-11, ogol 2009-04-03; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — ASA 2-2 Coruripe: RSSSF 2009-05-17, ogol 2009-05-24; fica a da RSSSF
 - 2 datas corrigidas (datas_corrigidas.csv; ex.: Coruripe x Capelense-AL 2009-01-28 -> 2009-01-29, Bola n@ Área e ogol (a página da RSSSF dá outra data; BRAL1-005))
 - campeão pela lista oficial, ASA; o 1º pela soma dos jogos da última fase é Coruripe (desempate, jogo extra ou pontos tirados fora de campo)
 
@@ -1027,7 +1084,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Fase final / -: ASA tabela [12, 5, 2, 5, 17, 17] jogos [12, 4, 3, 5, 17, 18] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase final / -: CEO tabela [26, 9, 8, 9, 29, 34] jogos [26, 9, 7, 10, 29, 35] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - mando invertido no ogol — RSSSF Murici 1-0 Corinthians-AL, ogol Corinthians-AL 0-1 Murici (2013-04-07); fica a RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: CEO x ASA, ogol 2013-04-03); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — CEO 1-2 ASA: RSSSF 2013-03-17, ogol 2013-04-03; fica a da RSSSF
 - só na RSSSF (não achado no ogol): CSE 4-0 União-AL (2013-03-09)
 - só na RSSSF (não achado no ogol): Sport Atalaia 1-1 Comercial-AL (2013-03-10)
 - só na RSSSF (não achado no ogol): União-AL 1-0 Sport Atalaia (2013-03-13)
@@ -1116,13 +1173,19 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Segunda fase / -: CEO tabela [10, 2, 2, 6, 4, 14] jogos [10, 2, 2, 6, 5, 15] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Segunda fase / -: CSE tabela [8, 5, 2, 1, 11, 8] jogos [8, 5, 2, 1, 11, 7] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Segunda fase / -: Santa Rita tabela [8, 4, 1, 3, 12, 8] jogos [8, 4, 1, 3, 12, 7] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 4 jogos (ex.: CEO x Murici, ogol 2015-04-17); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — CEO 2-2 Murici: RSSSF 2015-02-19, ogol 2015-04-17; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — ASA 2-1 CEO: RSSSF 2015-02-22, ogol 2015-04-05; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — CEO 1-0 CSA: RSSSF 2015-03-01, ogol 2015-04-17; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — ASA 2-0 Murici: RSSSF 2015-03-08, ogol 2015-04-17; fica a da RSSSF
 - jogo só no ogol, incluído em SECOND STAGE - Maceió Cup:: Coruripe 1-0 CSA (2015-04-25)
 - jogo só no ogol, incluído em Semifinal: CRB 2-0 ASA (2015-04-26)
 - jogo só no ogol, incluído em Semifinal: CSA 1-2 Coruripe (2015-04-28)
 - jogo só no ogol, incluído em Semifinal: ASA 2-1 CRB (2015-04-30)
 - jogo só no ogol, incluído em Final: Coruripe 1-1 CRB (2015-05-03)
 - jogo só no ogol, incluído em Final: CRB 2-0 Coruripe (2015-05-07)
+- datas_corrigidas.csv: ASA x CEO achado pelo confronto e o placar (data no pacote 2015-02-22, na linha 2015-04-05) -> 2015-02-22
+- datas_corrigidas.csv: CEO x Murici achado pelo confronto e o placar (data no pacote 2015-02-19, na linha 2015-04-17) -> 2015-02-19
+- datas_corrigidas.csv: CEO x CSA achado pelo confronto e o placar (data no pacote 2015-03-01, na linha 2015-04-17) -> 2015-03-01
 - 8 datas corrigidas (datas_corrigidas.csv; ex.: ASA x CEO 2015-04-05 -> 2015-02-22, Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12))
 - vice pela Wikipédia: Coruripe (Futebol Nacional (Coruripe) e Wikipédia (Coruripe); o 2º da tabela é o ASA)
 
@@ -1136,12 +1199,14 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Semifinal / -: Coruripe tabela [5, 2, 1, 2, 5, 5] jogos [7, 3, 1, 3, 6, 7] — a tabela conta 5 jogos e as fontes trazem 7
 - tabela publicada x jogos — Semifinal / -: CRB tabela [5, 2, 1, 2, 6, 7] jogos [7, 3, 1, 3, 8, 8] — a tabela conta 5 jogos e as fontes trazem 7
 - tabela publicada x jogos — Semifinal / -: Murici tabela [5, 2, 1, 2, 5, 6] jogos [7, 2, 2, 3, 8, 10] — a tabela conta 5 jogos e as fontes trazem 7
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 2 jogos (ex.: Ipanema-AL x CSA, ogol 2016-02-28); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Ipanema-AL 0-2 CSA: RSSSF 2016-02-24, ogol 2016-02-28; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — ASA 3-1 Penedense: RSSSF 2016-03-02, ogol 2016-03-06; fica a da RSSSF
 - jogo só no ogol, incluído em Final: CSA 0-1 CRB (2016-05-08)
 
 ### 2017
 
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 2 jogos (ex.: CSA x Coruripe, ogol 2017-03-19); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — CSA 3-0 Coruripe: RSSSF 2017-03-15, ogol 2017-03-19; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — ASA 3-0 Murici: RSSSF 2017-04-29, ogol 2017-05-04; fica a da RSSSF
 
 ### 2018
 
@@ -1178,7 +1243,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - tabela publicada x jogos — Fase final / -: Murici tabela [9, 4, 4, 1, 10, 9] jogos [11, 4, 6, 1, 12, 11] — a tabela conta 9 jogos e as fontes trazem 11
 - tabela publicada x jogos — Fase final / -: ASA tabela [9, 3, 2, 4, 6, 10] jogos [11, 3, 4, 4, 8, 12] — a tabela conta 9 jogos e as fontes trazem 11
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: ASA x Murici, ogol 2020-08-16); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos, com o Futebol Nacional dando a do ogol (ex.: ASA x Murici, ogol 2020-08-16); fica a do ogol
 - 1 datas corrigidas (datas_corrigidas.csv; ex.: CRB x Murici 2020-01-25 -> 2020-01-26, Bola n@ Área e ogol (a página da RSSSF dá outra data; BRAL1-005))
 - vice pela Wikipédia: CSA (Futebol Nacional (CSA) e Wikipédia (CSA); o 2º da tabela é o Murici)
 
@@ -1227,7 +1292,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2024
 
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: CSA x CSE, ogol 2024-04-12); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos, com o Futebol Nacional dando a do ogol (ex.: CSA x CSE, ogol 2024-04-12); fica a do ogol
 
 ### 2025
 

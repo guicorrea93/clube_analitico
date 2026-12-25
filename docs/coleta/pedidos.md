@@ -3558,3 +3558,51 @@ Copa do Brasil e A2. Regras novas no `coleta/comum/COMECE-AQUI.md`, seção 6, "
      a data dele não entra.
 
 **Agente 1:** recarregar os 27 estaduais e a Série C. **Revisão:** os ids acima ficam para reconferir.
+
+
+## Parecer da revisão de 23/12 (13 estaduais), parte 5: junção com o ogol (item 6) — 24/12/2026
+
+Do parecer de 23/12 (`docs/revisao/bra-<uf>-1.md`), o item 6 (`juntar_ogol` e `sem_repetidos`), nos 27 estaduais. Regras
+novas no `coleta/comum/COMECE-AQUI.md`, seção 6, "Junção com o ogol".
+
+1. **A data do ogol não passa mais por cima da da página sem 3ª fonte** (BRRN1-004, BRRN1-006, BRPB1-004, BRDF1-004).
+   - **Quando ainda vale a do ogol:** dia e mês trocados na página; o Futebol Nacional dá a do ogol (até 40 dias); a data
+     da página não é a do jogo (um dos clubes tem outro jogo nela: a data do turno em todos os jogos, Gaúcho 1980).
+   - **A 3ª fonte** é o Futebol Nacional: o arquivo da coleta ou, sem ele, o da revisão, só para consulta. Ela confere a
+     data, o placar e o começo dos nomes. Não vale quando outro jogo da página, do mesmo confronto, já está naquela data.
+   - **O ano errado é do ogol** quando a página está no ano da temporada (RN 2001: seis jogos que o ogol põe em 2002).
+   - **Os casos da revisão:** RN 2006 (54 jogos), 2007, 2011, 2012 e 2013; PB 2007 (25/02) e os outros anos; DF 2006 (o
+     Ceilândia 1-2 Luziânia da fase final volta). O BA 2007 confirma a regra: lá o Futebol Nacional dá as datas da página,
+     e o ogol estava errado em 76 jogos.
+2. **O casamento:**
+   - **O jogo do ogol que é de outro jogo da página não casa.** Quando outro jogo do confronto, ainda sem par e com o
+     placar dele, está mais perto e o tem como melhor candidato, o jogo da página tenta o próximo candidato livre (DF 2006,
+     MG 1976, PR 2001).
+   - **O placar do ogol só corrige o da página a até 7 dias** (13 casos no log ficam com o da página; AM 1980: o vice
+     mudava por um placar tirado de outro jogo).
+   - **Nomes por fase:** o jogo do ogol com o mando invertido também vota (RJ 2007: o "Flamengo" da final do 1º turno
+     virava o Vasco, e a final saía em dobro).
+3. **Números:**
+   - 564 confrontos mudam de data nos 27 estaduais;
+   - no log, 977 casos "sem 3ª fonte, fica a da página" e 47 em que o Futebol Nacional confirma o ogol;
+   - jogos:
+     - saem duplicatas do ogol: RN −2, MG −2, CE −2, PE −1, PA −1, MA −1, AL −1;
+     - voltam jogos que sumiam: DF +1 (BRDF1-004) e SE +1 (Itabaiana x Boca Júnior de 2017, na 1ª fase e no hexagonal);
+     - entra um jogo do ogol que a página não traz: RO +1, Guajará 0-0 Vilhenense de 28/04/2018 (provavelmente a volta).
+   - Série C, Série D, Copa do Brasil e A2 iguais. Teste de carga OK nas 31 competições.
+4. **Correções que mudaram com a regra:**
+   - **Saíram, sem objeto:** SP 1979 (Ponte Preta 2-1 Guarani: a data errada era a do ogol; a página dá 27/01/1980) e SP
+     1998 (Portuguesa Santista x Juventus: cada jogo já fica no seu dia).
+   - **Mudou de chave:** SP 1995 (Santos 4-2 Ponte Preta de 09/03 na página vira 4-1 em 20/03).
+   - **`datas_corrigidas` e `fases_corrigidas`:** a linha feita sobre a data antiga do ogol acha o jogo pelo confronto e o
+     placar; a de um jogo com data não se aplica quando outro jogo do confronto já está na data certa (RJ 2000).
+   - **Páginas:** PB 2002 (a data do jogo refeito vinha na linha da nota do abandonado) e RS 1989 (o Esportivo 1-1 Inter
+     escrito duas vezes).
+5. **Ficam para os lotes dos estados (partes 9 a 11):** os casos "Futebol Nacional e Bola contra a página" (BRAP1-002,
+   BRMA1-005, BRSE1-008, BRDF1-005). São correções jogo a jogo, a conferir na Bola.
+6. **Para a revisão conferir:**
+   - **PB 1963:** a página diz 1963 em todo o bloco de janeiro; o Futebol Nacional dá as finais em 1964;
+   - **Série C 1992:** duas datas da página;
+   - **SP 1990:** a página dá a data de cada jogo, e o ogol, outra, um mês depois; ficou a página.
+
+**Agente 1:** recarregar os 27 estaduais. **Revisão:** os ids acima ficam para reconferir.

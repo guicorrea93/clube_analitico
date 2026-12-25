@@ -722,13 +722,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0014,São Paulo,Luís Fabiano,82,,normal,RSSSF
 2004-0014,São Paulo,Luís Fabiano,89,,normal,RSSSF
 2004-0014,São Paulo,Grafite,88,,normal,RSSSF
-2004-0017,Rio Branco-SP,Rafael,60,,normal,RSSSF
-2004-0019,Portuguesa,Lucas Pereira,77,,normal,RSSSF
-2004-0020,São Paulo,Luís Fabiano,43,,normal,RSSSF
-2004-0020,São Paulo,Luís Fabiano,45,,normal,RSSSF
-2004-0021,Ponte Preta,Kléber,46,,normal,RSSSF
-2004-0021,Ponte Preta,Kléber,78,,normal,RSSSF
-2004-0021,Ponte Preta,Anselmo,69,,normal,RSSSF
+2004-0016,Ponte Preta,Kléber,46,,normal,RSSSF
+2004-0016,Ponte Preta,Kléber,78,,normal,RSSSF
+2004-0016,Ponte Preta,Anselmo,69,,normal,RSSSF
+2004-0018,Rio Branco-SP,Rafael,60,,normal,RSSSF
+2004-0020,Portuguesa,Lucas Pereira,77,,normal,RSSSF
+2004-0021,São Paulo,Luís Fabiano,43,,normal,RSSSF
+2004-0021,São Paulo,Luís Fabiano,45,,normal,RSSSF
 2004-0022,Juventus-SP,Itabuna,25,,normal,RSSSF
 2004-0022,Juventus-SP,Terrão,44,,normal,RSSSF
 2004-0022,União Barbarense,Fernando,5,,normal,RSSSF
@@ -3820,161 +3820,161 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0006,Comercial-RP,Rodrigo Jesus,,,normal,RSSSF
 2014-0008,Bragantino,Léo Jaime,,,normal,RSSSF
 2014-0008,Bragantino,Cesinha,,,normal,RSSSF
-2014-0009,Oeste,Jheimy,,,normal,RSSSF
-2014-0011,Osasco Audax,Caion,,,normal,RSSSF
-2014-0011,Santos,Jubal,,,normal,RSSSF
-2014-0012,Atlético Sorocaba,Everson Lima,,,normal,RSSSF
-2014-0012,Oeste,João Denoni,,,normal,RSSSF
-2014-0014,Bragantino,Robertinho,,,normal,RSSSF
-2014-0014,Bragantino,Tássio,,,normal,RSSSF
-2014-0015,Botafogo-SP,Mike,,,normal,RSSSF
-2014-0016,XV de Piracicaba,Breitner,,,normal,RSSSF
-2014-0016,São Bernardo,Marino,,,normal,RSSSF
-2014-0016,São Bernardo,Bady,,,normal,RSSSF
-2014-0017,Corinthians,Paolo Guerrero,,,normal,RSSSF
-2014-0018,São Paulo,Luis Fabiano,,,normal,RSSSF
-2014-0018,São Paulo,Ademilson,,,normal,RSSSF
-2014-0018,São Paulo,Osvaldo,,,normal,RSSSF
-2014-0018,São Paulo,Douglas,,,normal,RSSSF
-2014-0019,Palmeiras,Juninho,,,normal,RSSSF
-2014-0019,Palmeiras,Wesley,,,normal,RSSSF
-2014-0020,Penapolense,Liel,,,normal,RSSSF
-2014-0021,XV de Piracicaba,Danilo Sacramento,,,normal,RSSSF
-2014-0022,Ponte Preta,Ademir,,,normal,RSSSF
-2014-0023,Botafogo-SP,Camilo,,,normal,RSSSF
-2014-0023,Botafogo-SP,Marcelo Macedo,,,normal,RSSSF
-2014-0023,Botafogo-SP,William Xavier,,,normal,RSSSF
-2014-0023,Botafogo-SP,Wellington Bruno,,,normal,RSSSF
-2014-0023,Paulista,David,,,normal,RSSSF
-2014-0023,Paulista,David,,,normal,RSSSF
-2014-0024,São Bernardo,Erick Flores,,,normal,RSSSF
-2014-0025,São Paulo,Antônio Carlos,,,normal,RSSSF
-2014-0025,São Paulo,Antônio Carlos,,,normal,RSSSF
-2014-0025,Oeste,Bruno Nunes,,,normal,RSSSF
-2014-0026,Atlético Sorocaba,Ewerthon,,,normal,RSSSF
-2014-0026,Palmeiras,Juninho,,,normal,RSSSF
-2014-0026,Palmeiras,Valdivia,,,normal,RSSSF
-2014-0026,Palmeiras,Valdivia,,,normal,RSSSF
-2014-0026,Palmeiras,Leandro,,,normal,RSSSF
-2014-0027,Linense,Alex Morais,,,normal,RSSSF
-2014-0027,Mogi Mirim,Morato,,,normal,RSSSF
-2014-0027,Mogi Mirim,Elanardo,,,normal,RSSSF
-2014-0028,Santos,Cícero,,,normal,RSSSF
-2014-0029,Bragantino,Lincom,,,normal,RSSSF
-2014-0029,Comercial-RP,Xaves,,,normal,RSSSF
-2014-0029,Comercial-RP,Rodrigo Jesus,,,normal,RSSSF
-2014-0029,Comercial-RP,Marcelo Toscano,,,normal,RSSSF
-2014-0030,Osasco Audax,Thiago Silvy,,,normal,RSSSF
-2014-0032,Paulista,David,,,normal,RSSSF
-2014-0032,Paulista,David,,,normal,RSSSF
-2014-0032,Ituano,Anderson Sales,,,normal,RSSSF
-2014-0032,Ituano,Rafael Silva,,,normal,RSSSF
-2014-0032,Ituano,Gian,,,contra,RSSSF
-2014-0034,Portuguesa,Giovanni,,,normal,RSSSF
-2014-0034,Botafogo-SP,Mike,,,normal,RSSSF
-2014-0034,Botafogo-SP,Wellington Bruno,,,normal,RSSSF
-2014-0035,Linense,Anselmo,,,normal,RSSSF
-2014-0036,Santos,Gabriel,,,normal,RSSSF
-2014-0036,Santos,Thiago Ribeiro,,,normal,RSSSF
-2014-0036,Santos,Thiago Ribeiro,,,normal,RSSSF
-2014-0036,Santos,Bruno Peres,,,normal,RSSSF
-2014-0036,Santos,Arouca,,,normal,RSSSF
-2014-0036,Corinthians,Guilherme,,,normal,RSSSF
-2014-0037,São Paulo,Antônio Carlos,,,normal,RSSSF
-2014-0037,São Paulo,Ademilson,,,normal,RSSSF
-2014-0037,São Paulo,Luis Fabiano,,,normal,RSSSF
-2014-0037,São Paulo,Luis Fabiano,,,normal,RSSSF
-2014-0037,São Paulo,Luis Fabiano,,,normal,RSSSF
-2014-0037,São Paulo,Ewandro,,,normal,RSSSF
-2014-0037,Rio Claro,Léo Costa,,,normal,RSSSF
-2014-0037,Rio Claro,André Luiz,,,normal,RSSSF
-2014-0037,Rio Claro,Álvaro Pereira,,,contra,RSSSF
-2014-0038,Palmeiras,Marquinhos Gabriel,,,normal,RSSSF
-2014-0039,XV de Piracicaba,Pipico,,,normal,RSSSF
-2014-0039,XV de Piracicaba,Adriano Ferreira,,,normal,RSSSF
-2014-0039,XV de Piracicaba,Jonathan Cafu,,,normal,RSSSF
-2014-0039,XV de Piracicaba,Jonathan Cafu,,,normal,RSSSF
-2014-0039,Ponte Preta,Alemão,,,normal,RSSSF
-2014-0041,Linense,Rodrigo Tatuí,,,normal,RSSSF
-2014-0042,Santos,Gabriel,,,normal,RSSSF
-2014-0042,Santos,Gabriel,,,normal,RSSSF
-2014-0042,Santos,Emerson,,,normal,RSSSF
-2014-0042,Santos,Geuvânio,,,normal,RSSSF
-2014-0042,Santos,Cícero,,,normal,RSSSF
-2014-0042,Botafogo-SP,Hudson,,,normal,RSSSF
-2014-0043,Comercial-RP,Marcus Vinícius,,,normal,RSSSF
-2014-0043,Rio Claro,Léo Costa,,,normal,RSSSF
-2014-0043,Rio Claro,Léo Costa,,,normal,RSSSF
-2014-0044,Bragantino,Léo Jaime,,,normal,RSSSF
-2014-0044,Bragantino,Léo Jaime,,,normal,RSSSF
-2014-0045,Osasco Audax,Velicka,,,normal,RSSSF
-2014-0045,Osasco Audax,Velicka,,,normal,RSSSF
-2014-0045,Osasco Audax,Camacho,,,normal,RSSSF
-2014-0045,Osasco Audax,Thiago Silvy,,,normal,RSSSF
-2014-0045,Portuguesa,Henrique,,,normal,RSSSF
-2014-0045,Portuguesa,Henrique,,,normal,RSSSF
-2014-0046,Ponte Preta,Ferrugem,,,normal,RSSSF
-2014-0046,Ponte Preta,Alemão,,,normal,RSSSF
-2014-0046,Corinthians,Uendel,,,normal,RSSSF
-2014-0047,Palmeiras,Valdivia,,,normal,RSSSF
-2014-0047,Palmeiras,Alan Kardec,,,normal,RSSSF
-2014-0049,Penapolense,Alexandro,,,normal,RSSSF
-2014-0049,Penapolense,Alexandro,,,normal,RSSSF
-2014-0049,Mogi Mirim,Rivaldinho,,,normal,RSSSF
-2014-0050,Rio Claro,Léo Costa,,,normal,RSSSF
-2014-0050,Ituano,Anderson Sales,,,normal,RSSSF
-2014-0051,Botafogo-SP,Daniel Borges,,,normal,RSSSF
-2014-0051,Botafogo-SP,William Xavier,,,normal,RSSSF
-2014-0051,Botafogo-SP,Mike,,,normal,RSSSF
-2014-0051,Oeste,Ligger,,,normal,RSSSF
-2014-0052,Atlético Sorocaba,Danilo,,,normal,RSSSF
-2014-0052,Portuguesa,Willian Magrão,,,normal,RSSSF
-2014-0052,Portuguesa,Henrique,,,normal,RSSSF
-2014-0052,Portuguesa,Henrique,,,normal,RSSSF
-2014-0053,Ponte Preta,Adrianinho,,,normal,RSSSF
-2014-0054,Bragantino,Tássio,,,normal,RSSSF
-2014-0054,Bragantino,Felipe,,,contra,RSSSF
-2014-0055,XV de Piracicaba,Jonathan Cafu,,,normal,RSSSF
-2014-0055,Palmeiras,França,,,normal,RSSSF
-2014-0055,Palmeiras,Alan Kardec,,,normal,RSSSF
-2014-0056,São Paulo,Antônio Carlos,,,normal,RSSSF
-2014-0056,São Paulo,Luís Fabiano,,,normal,RSSSF
-2014-0057,Penapolense,Douglas Tanque,,,normal,RSSSF
-2014-0058,Linense,Rodrigo Tiuí,,,normal,RSSSF
-2014-0058,Santos,Stéfano Yuri,,,normal,RSSSF
-2014-0058,Santos,Thiago Ribeiro,,,normal,RSSSF
-2014-0059,Mogi Mirim,Everton Sena,,,normal,RSSSF
-2014-0059,Mogi Mirim,Serginho,,,normal,RSSSF
-2014-0059,Mogi Mirim,Serginho,,,normal,RSSSF
-2014-0059,Osasco Audax,Velicka,,,normal,RSSSF
-2014-0060,Oeste,Marcos Paraná,,,normal,RSSSF
-2014-0060,Ituano,Rafael Silva,,,normal,RSSSF
-2014-0060,Ituano,Anderson Sales,,,normal,RSSSF
-2014-0061,Rio Claro,Carlinhos,,,normal,RSSSF
-2014-0061,Rio Claro,Alex Afonso,,,normal,RSSSF
-2014-0061,Rio Claro,Alex Afonso,,,normal,RSSSF
-2014-0062,Bragantino,Alexandre,,,normal,RSSSF
-2014-0062,Botafogo-SP,Hudson,,,normal,RSSSF
-2014-0063,Ponte Preta,Silvinho,,,normal,RSSSF
-2014-0063,Ponte Preta,Alemão,,,normal,RSSSF
-2014-0063,São Paulo,Rogério Ceni,,,normal,RSSSF
-2014-0064,Palmeiras,Mendieta,,,normal,RSSSF
-2014-0064,Osasco Audax,Denilson,,,normal,RSSSF
-2014-0066,Mogi Mirim,Mirita,,,normal,RSSSF
-2014-0066,Corinthians,Mirita,,,contra,RSSSF
-2014-0067,Paulista,David,,,normal,RSSSF
-2014-0067,Penapolense,Alexandro,,,normal,RSSSF
-2014-0067,Penapolense,Alexandro,,,normal,RSSSF
-2014-0068,São Bernardo,Careca,,,normal,RSSSF
-2014-0068,São Bernardo,Gil,,,normal,RSSSF
-2014-0068,São Bernardo,Willian Favoni,,,normal,RSSSF
-2014-0068,Atlético Sorocaba,Danilo Sales,,,normal,RSSSF
-2014-0069,Santos,Geuvânio,,,normal,RSSSF
-2014-0069,Santos,Geuvânio,,,normal,RSSSF
-2014-0070,Ponte Preta,Alemão,,,normal,RSSSF
-2014-0070,Ituano,Rafael Silva,,,normal,RSSSF
-2014-0070,Ituano,Rafael Silva,,,normal,RSSSF
-2014-0070,Ituano,Anderson Sales,,,normal,RSSSF
+2014-0009,Ponte Preta,Alemão,,,normal,RSSSF
+2014-0009,Ituano,Rafael Silva,,,normal,RSSSF
+2014-0009,Ituano,Rafael Silva,,,normal,RSSSF
+2014-0009,Ituano,Anderson Sales,,,normal,RSSSF
+2014-0010,Oeste,Jheimy,,,normal,RSSSF
+2014-0012,Osasco Audax,Caion,,,normal,RSSSF
+2014-0012,Santos,Jubal,,,normal,RSSSF
+2014-0013,Atlético Sorocaba,Everson Lima,,,normal,RSSSF
+2014-0013,Oeste,João Denoni,,,normal,RSSSF
+2014-0015,Bragantino,Robertinho,,,normal,RSSSF
+2014-0015,Bragantino,Tássio,,,normal,RSSSF
+2014-0016,Botafogo-SP,Mike,,,normal,RSSSF
+2014-0017,XV de Piracicaba,Breitner,,,normal,RSSSF
+2014-0017,São Bernardo,Marino,,,normal,RSSSF
+2014-0017,São Bernardo,Bady,,,normal,RSSSF
+2014-0018,Corinthians,Paolo Guerrero,,,normal,RSSSF
+2014-0019,São Paulo,Luis Fabiano,,,normal,RSSSF
+2014-0019,São Paulo,Ademilson,,,normal,RSSSF
+2014-0019,São Paulo,Osvaldo,,,normal,RSSSF
+2014-0019,São Paulo,Douglas,,,normal,RSSSF
+2014-0020,Palmeiras,Juninho,,,normal,RSSSF
+2014-0020,Palmeiras,Wesley,,,normal,RSSSF
+2014-0021,Penapolense,Liel,,,normal,RSSSF
+2014-0022,XV de Piracicaba,Danilo Sacramento,,,normal,RSSSF
+2014-0023,Ponte Preta,Ademir,,,normal,RSSSF
+2014-0024,Botafogo-SP,Camilo,,,normal,RSSSF
+2014-0024,Botafogo-SP,Marcelo Macedo,,,normal,RSSSF
+2014-0024,Botafogo-SP,William Xavier,,,normal,RSSSF
+2014-0024,Botafogo-SP,Wellington Bruno,,,normal,RSSSF
+2014-0024,Paulista,David,,,normal,RSSSF
+2014-0024,Paulista,David,,,normal,RSSSF
+2014-0025,São Bernardo,Erick Flores,,,normal,RSSSF
+2014-0026,São Paulo,Antônio Carlos,,,normal,RSSSF
+2014-0026,São Paulo,Antônio Carlos,,,normal,RSSSF
+2014-0026,Oeste,Bruno Nunes,,,normal,RSSSF
+2014-0027,Atlético Sorocaba,Ewerthon,,,normal,RSSSF
+2014-0027,Palmeiras,Juninho,,,normal,RSSSF
+2014-0027,Palmeiras,Valdivia,,,normal,RSSSF
+2014-0027,Palmeiras,Valdivia,,,normal,RSSSF
+2014-0027,Palmeiras,Leandro,,,normal,RSSSF
+2014-0028,Linense,Alex Morais,,,normal,RSSSF
+2014-0028,Mogi Mirim,Morato,,,normal,RSSSF
+2014-0028,Mogi Mirim,Elanardo,,,normal,RSSSF
+2014-0029,Santos,Cícero,,,normal,RSSSF
+2014-0030,Bragantino,Lincom,,,normal,RSSSF
+2014-0030,Comercial-RP,Xaves,,,normal,RSSSF
+2014-0030,Comercial-RP,Rodrigo Jesus,,,normal,RSSSF
+2014-0030,Comercial-RP,Marcelo Toscano,,,normal,RSSSF
+2014-0031,Osasco Audax,Thiago Silvy,,,normal,RSSSF
+2014-0033,Paulista,David,,,normal,RSSSF
+2014-0033,Paulista,David,,,normal,RSSSF
+2014-0033,Ituano,Anderson Sales,,,normal,RSSSF
+2014-0033,Ituano,Rafael Silva,,,normal,RSSSF
+2014-0033,Ituano,Gian,,,contra,RSSSF
+2014-0035,Portuguesa,Giovanni,,,normal,RSSSF
+2014-0035,Botafogo-SP,Mike,,,normal,RSSSF
+2014-0035,Botafogo-SP,Wellington Bruno,,,normal,RSSSF
+2014-0036,Linense,Anselmo,,,normal,RSSSF
+2014-0037,Santos,Gabriel,,,normal,RSSSF
+2014-0037,Santos,Thiago Ribeiro,,,normal,RSSSF
+2014-0037,Santos,Thiago Ribeiro,,,normal,RSSSF
+2014-0037,Santos,Bruno Peres,,,normal,RSSSF
+2014-0037,Santos,Arouca,,,normal,RSSSF
+2014-0037,Corinthians,Guilherme,,,normal,RSSSF
+2014-0038,São Paulo,Antônio Carlos,,,normal,RSSSF
+2014-0038,São Paulo,Ademilson,,,normal,RSSSF
+2014-0038,São Paulo,Luis Fabiano,,,normal,RSSSF
+2014-0038,São Paulo,Luis Fabiano,,,normal,RSSSF
+2014-0038,São Paulo,Luis Fabiano,,,normal,RSSSF
+2014-0038,São Paulo,Ewandro,,,normal,RSSSF
+2014-0038,Rio Claro,Léo Costa,,,normal,RSSSF
+2014-0038,Rio Claro,André Luiz,,,normal,RSSSF
+2014-0038,Rio Claro,Álvaro Pereira,,,contra,RSSSF
+2014-0039,Palmeiras,Marquinhos Gabriel,,,normal,RSSSF
+2014-0040,XV de Piracicaba,Pipico,,,normal,RSSSF
+2014-0040,XV de Piracicaba,Adriano Ferreira,,,normal,RSSSF
+2014-0040,XV de Piracicaba,Jonathan Cafu,,,normal,RSSSF
+2014-0040,XV de Piracicaba,Jonathan Cafu,,,normal,RSSSF
+2014-0040,Ponte Preta,Alemão,,,normal,RSSSF
+2014-0042,Linense,Rodrigo Tatuí,,,normal,RSSSF
+2014-0043,Santos,Gabriel,,,normal,RSSSF
+2014-0043,Santos,Gabriel,,,normal,RSSSF
+2014-0043,Santos,Emerson,,,normal,RSSSF
+2014-0043,Santos,Geuvânio,,,normal,RSSSF
+2014-0043,Santos,Cícero,,,normal,RSSSF
+2014-0043,Botafogo-SP,Hudson,,,normal,RSSSF
+2014-0044,Comercial-RP,Marcus Vinícius,,,normal,RSSSF
+2014-0044,Rio Claro,Léo Costa,,,normal,RSSSF
+2014-0044,Rio Claro,Léo Costa,,,normal,RSSSF
+2014-0045,Bragantino,Léo Jaime,,,normal,RSSSF
+2014-0045,Bragantino,Léo Jaime,,,normal,RSSSF
+2014-0046,Osasco Audax,Velicka,,,normal,RSSSF
+2014-0046,Osasco Audax,Velicka,,,normal,RSSSF
+2014-0046,Osasco Audax,Camacho,,,normal,RSSSF
+2014-0046,Osasco Audax,Thiago Silvy,,,normal,RSSSF
+2014-0046,Portuguesa,Henrique,,,normal,RSSSF
+2014-0046,Portuguesa,Henrique,,,normal,RSSSF
+2014-0047,Ponte Preta,Ferrugem,,,normal,RSSSF
+2014-0047,Ponte Preta,Alemão,,,normal,RSSSF
+2014-0047,Corinthians,Uendel,,,normal,RSSSF
+2014-0048,Palmeiras,Valdivia,,,normal,RSSSF
+2014-0048,Palmeiras,Alan Kardec,,,normal,RSSSF
+2014-0050,Penapolense,Alexandro,,,normal,RSSSF
+2014-0050,Penapolense,Alexandro,,,normal,RSSSF
+2014-0050,Mogi Mirim,Rivaldinho,,,normal,RSSSF
+2014-0051,Rio Claro,Léo Costa,,,normal,RSSSF
+2014-0051,Ituano,Anderson Sales,,,normal,RSSSF
+2014-0052,Botafogo-SP,Daniel Borges,,,normal,RSSSF
+2014-0052,Botafogo-SP,William Xavier,,,normal,RSSSF
+2014-0052,Botafogo-SP,Mike,,,normal,RSSSF
+2014-0052,Oeste,Ligger,,,normal,RSSSF
+2014-0053,Atlético Sorocaba,Danilo,,,normal,RSSSF
+2014-0053,Portuguesa,Willian Magrão,,,normal,RSSSF
+2014-0053,Portuguesa,Henrique,,,normal,RSSSF
+2014-0053,Portuguesa,Henrique,,,normal,RSSSF
+2014-0054,Ponte Preta,Adrianinho,,,normal,RSSSF
+2014-0055,Bragantino,Tássio,,,normal,RSSSF
+2014-0055,Bragantino,Felipe,,,contra,RSSSF
+2014-0056,XV de Piracicaba,Jonathan Cafu,,,normal,RSSSF
+2014-0056,Palmeiras,França,,,normal,RSSSF
+2014-0056,Palmeiras,Alan Kardec,,,normal,RSSSF
+2014-0057,São Paulo,Antônio Carlos,,,normal,RSSSF
+2014-0057,São Paulo,Luís Fabiano,,,normal,RSSSF
+2014-0058,Penapolense,Douglas Tanque,,,normal,RSSSF
+2014-0059,Linense,Rodrigo Tiuí,,,normal,RSSSF
+2014-0059,Santos,Stéfano Yuri,,,normal,RSSSF
+2014-0059,Santos,Thiago Ribeiro,,,normal,RSSSF
+2014-0060,Mogi Mirim,Everton Sena,,,normal,RSSSF
+2014-0060,Mogi Mirim,Serginho,,,normal,RSSSF
+2014-0060,Mogi Mirim,Serginho,,,normal,RSSSF
+2014-0060,Osasco Audax,Velicka,,,normal,RSSSF
+2014-0061,Oeste,Marcos Paraná,,,normal,RSSSF
+2014-0061,Ituano,Rafael Silva,,,normal,RSSSF
+2014-0061,Ituano,Anderson Sales,,,normal,RSSSF
+2014-0062,Rio Claro,Carlinhos,,,normal,RSSSF
+2014-0062,Rio Claro,Alex Afonso,,,normal,RSSSF
+2014-0062,Rio Claro,Alex Afonso,,,normal,RSSSF
+2014-0063,Bragantino,Alexandre,,,normal,RSSSF
+2014-0063,Botafogo-SP,Hudson,,,normal,RSSSF
+2014-0064,Ponte Preta,Silvinho,,,normal,RSSSF
+2014-0064,Ponte Preta,Alemão,,,normal,RSSSF
+2014-0064,São Paulo,Rogério Ceni,,,normal,RSSSF
+2014-0065,Palmeiras,Mendieta,,,normal,RSSSF
+2014-0065,Osasco Audax,Denilson,,,normal,RSSSF
+2014-0067,Mogi Mirim,Mirita,,,normal,RSSSF
+2014-0067,Corinthians,Mirita,,,contra,RSSSF
+2014-0068,Paulista,David,,,normal,RSSSF
+2014-0068,Penapolense,Alexandro,,,normal,RSSSF
+2014-0068,Penapolense,Alexandro,,,normal,RSSSF
+2014-0069,São Bernardo,Careca,,,normal,RSSSF
+2014-0069,São Bernardo,Gil,,,normal,RSSSF
+2014-0069,São Bernardo,Willian Favoni,,,normal,RSSSF
+2014-0069,Atlético Sorocaba,Danilo Sales,,,normal,RSSSF
+2014-0070,Santos,Geuvânio,,,normal,RSSSF
+2014-0070,Santos,Geuvânio,,,normal,RSSSF
 2014-0071,Botafogo-SP,Wellington Bruno,,,normal,RSSSF
 2014-0071,Botafogo-SP,Hudson,,,normal,RSSSF
 2014-0071,Botafogo-SP,Mike,,,normal,RSSSF

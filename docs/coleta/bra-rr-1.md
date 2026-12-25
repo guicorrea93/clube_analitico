@@ -463,7 +463,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2023
 
 - 4 tabelas da página com um jogo por clube (retrato parcial de mata-mata) ficam fora da conferência
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 3 jogos (ex.: Atlético Roraima x São Raimundo-RR, ogol 2023-04-16); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Atlético Roraima 0-0 São Raimundo-RR: RSSSF 2023-04-28, ogol 2023-04-16; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — São Raimundo-RR 3-0 GAS: RSSSF 2023-05-02, ogol 2023-05-10; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — GAS 4-0 Progresso-RR: RSSSF 2023-05-10, ogol 2023-05-16; fica a da RSSSF
 - vice pela Wikipédia: GAS (Wikipédia e Futebol Nacional (GAS, finalista do 1º turno); o São Raimundo venceu os dois turnos e não houve final (página da RSSSF, baixada em 23/12/2026); a tabela calculada dá o Real, finalista do 2º turno)
 
 ### 2024

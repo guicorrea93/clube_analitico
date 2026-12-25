@@ -5,7 +5,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 114, de 1908 a 2026; sem nenhum jogo: 1910, 1915, 1916, 1918, 1919, 1925, 1926, 1927, 1928, 1930, 1931, 1932, 1933, 1934, 1936, 1940, 1941, 1943, 1944, 1945, 1948, 1949, 1950, 1951, 1954, 1955, 1957, 1958, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1967, 1971.
-- **Jogos:** 4662; **gols:** 13255; **gols com autor:** 3593 (27%); **cartões:** 0.
+- **Jogos:** 4661; **gols:** 13251; **gols com autor:** 3593 (27%); **cartões:** 0.
 - **Clubes:** 67; **artilheiros:** 74 temporadas com artilheiro (84 linhas, com empates).
 - **Classificação final:** 76 temporadas; **rodada a rodada:** 31 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 2250 linhas.
@@ -44,10 +44,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1980s | 827 | 100% | 0% | 27% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 695 | 90% | 0% | 55% | 0% | 0% | 0% | 13% | 0.0 |
 | 2000s | 1103 | 91% | 7% | 87% | 0% | 0% | 0% | 38% | 0.0 |
-| 2010s | 791 | 100% | 80% | 83% | 0% | 0% | 0% | 60% | 0.0 |
+| 2010s | 790 | 100% | 80% | 83% | 0% | 0% | 0% | 60% | 0.0 |
 | 2020s | 409 | 100% | 100% | 66% | 0% | 0% | 0% | 77% | 0.0 |
 
-**Fonte de cada jogo:** RSSSF Brasil: 4548; ogol: 114.
+**Fonte de cada jogo:** RSSSF Brasil: 4549; ogol: 112.
 
 ## 5. Formato ao longo do tempo
 

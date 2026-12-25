@@ -330,6 +330,11 @@ _POR_PAGINA: list[tuple[str, list]] = [
     # artilheiros de 1975 e 1976: "Edílson (Edílson)" na página; o clube é o Atlético de Sousa (resumo do Futebol Nacional:
     # "Edílson (Atlético de Sousa) 13 gols" e "16 gols")
     ("pbtops.htm", [(r"Edílson \(Edílson\)", "Edílson (Atlético-S)", "clube do artilheiro de 1975 e 1976 (Futebol Nacional)")]),
+    # 2002: a data do jogo refeito ("[Apr 24]") vem na mesma linha da continuação da nota do jogo abandonado ("in the
+    # stadium]"): o leitor não a via, e o Santa Cruz 0-0 Auto Esporte ficava em 31/03, como o abandonado (o ogol dá 24/04;
+    # revisão de 23/12, item 6)
+    ("pb2002.htm", [(r"(?m)^\[Apr 24\]([ \t]+in the stadium\])[ \t]*$", r"\1\n[Apr 24]",
+                     "data do Santa Cruz x Auto Esporte refeito em linha própria")]),
 ]
 for _arq, _lista in _POR_PAGINA:
     rsssf.CORRECOES.setdefault(_arq, []).extend(_lista)

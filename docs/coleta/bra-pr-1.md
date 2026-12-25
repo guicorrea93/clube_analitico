@@ -3026,6 +3026,8 @@ colocado será rebaixad" na página, mas União Beltrão joga a edição seguint
 - Paraná — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paraná)
 - Ponta Grossa — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ponta Grossa)
 - Rio Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Branco-PR)
+- datas_corrigidas.csv: Athletico-PR x Paraná achado pelo confronto e o placar (data no pacote nenhuma, na linha 1998-05-24) -> 1998-05-31
+- datas_corrigidas.csv: Iraty x Coritiba achado pelo confronto e o placar (data no pacote nenhuma, na linha 1998-05-24) -> 1998-05-31
 - 2 datas corrigidas (datas_corrigidas.csv; ex.: Athletico-PR x Paraná 1998-05-24 -> 1998-05-31, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 - Primeira fase: Athletico-PR +1 ponto(s) (tabela da página: 7 pontos com 2 V e 0 E; a página fala em pontos de bônus)
 - Segunda fase: Athletico-PR +1 ponto(s) (tabela da página: 8 pontos com 2 V e 1 E; a página fala em pontos de bônus)
@@ -3070,14 +3072,12 @@ colocado será rebaixad" na página, mas União Beltrão joga a edição seguint
 
 ### 2001
 
-- placar diferente no ogol — Athletico-PR x Paraná (2001-05-27): RSSSF 2-2, ogol 1-1; fica o da RSSSF
-- placar diferente no ogol — Athletico-PR x Paraná (2001-06-03): RSSSF 1-1, ogol 2-2; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 2 jogos (ex.: Athletico-PR x Paraná, ogol 2001-05-27); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos, com o Futebol Nacional dando a do ogol (ex.: Athletico-PR x Paraná, ogol 2001-06-03); fica a do ogol
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Athletico-PR
 
 ### 2002
 
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 2 jogos (ex.: Grêmio Maringá x Iraty, ogol 2002-04-10); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias) em 2 jogos, com o Futebol Nacional dando a do ogol (ex.: Grêmio Maringá x Iraty, ogol 2002-04-10); fica a do ogol
 
 ### 2002 Supercampeonato
 
@@ -3124,8 +3124,9 @@ colocado será rebaixad" na página, mas União Beltrão joga a edição seguint
 - tabela publicada x jogos — Fase final / -: Nacional-PR tabela [15, 1, 2, 12, 17, 40] jogos [15, 1, 3, 11, 17, 39] — há jogo do clube sem conferência no ogol
 - jogo anulado ou cancelado fica de fora: J.Malucelli 1-1 Adap/Galo (2007-01-31) [This match was cancelled and a replay, starting at 1-0, was ordered by the FA, for the referee allowed kick-off while a player was still celebrating J. Malucelli's goal on Galo's side of the pitch; the replay was later cancelled, and the result stood]
 - jogo do ogol tirado junto com o da RSSSF: JMalucelli 1-1 Galo Maringá (2007-01-31)
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Cascavel CR x Engenheiro Beltrão, ogol 2007-01-21); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Cascavel CR 0-1 Engenheiro Beltrão: RSSSF 2007-02-21, ogol 2007-01-21; fica a da RSSSF
 - jogo só no ogol, incluído em First Phase: Iguaçu 0-0 Nacional-PR (2007-02-25)
+- datas_corrigidas.csv: Cascavel CR x Engenheiro Beltrão achado pelo confronto e o placar (data no pacote 2007-02-21, na linha 2007-01-21) -> 2007-02-21
 - 1 datas corrigidas (datas_corrigidas.csv; ex.: Cascavel CR x Engenheiro Beltrão 2007-01-21 -> 2007-02-21, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 - Primeira fase: Portuguesa Londrinense com 13 pontos na tabela (+1), mas a linha não fecha com os jogos lidos: sem ajuste
 - Fase final: Paraná com 42 pontos na tabela (-1), fora da ordem da tabela (erro da página?): sem ajuste
@@ -3156,7 +3157,7 @@ colocado será rebaixad" na página, mas União Beltrão joga a edição seguint
 
 - tabela publicada x jogos — Fase final / -: Operário-PR tabela [22, 12, 4, 6, 35, 25] jogos [24, 13, 4, 7, 36, 28] — a tabela conta 22 jogos e as fontes trazem 24
 - tabela publicada x jogos — Fase final / -: Cianorte tabela [22, 10, 4, 8, 33, 25] jogos [24, 11, 4, 9, 36, 26] — a tabela conta 22 jogos e as fontes trazem 24
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Rio Branco-PR x Athletico-PR, ogol 2011-05-30); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Rio Branco-PR 1-3 Athletico-PR: RSSSF 2011-05-01, ogol 2011-05-30; fica a da RSSSF
 - só na RSSSF (não achado no ogol): Cianorte 3-0 Operário-PR (2011-05-08)
 - só na RSSSF (não achado no ogol): Operário-PR 1-0 Cianorte (2011-05-15)
 - vencedor da final pelos jogos (Cianorte) diferente do campeão oficial (Coritiba); fica o oficial
@@ -3169,7 +3170,7 @@ colocado será rebaixad" na página, mas União Beltrão joga a edição seguint
 - tabela publicada x jogos — Primeira fase / -: Roma Apucarana tabela [11, 2, 5, 4, 11, 20] jogos [11, 2, 5, 4, 10, 19] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / -: Operário-PR tabela [11, 2, 3, 6, 14, 21] jogos [11, 2, 3, 6, 15, 22] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - placar corrigido pelo ogol — Paranavaí x Coritiba (2012-02-01): RSSSF 1-2, ogol 1-3; fica o do ogol, que fecha com a tabela publicada
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 5 jogos (ex.: Londrina x Athletico-PR, ogol 2012-03-01); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias) em 5 jogos, com o Futebol Nacional dando a do ogol (ex.: Londrina x Athletico-PR, ogol 2012-03-01); fica a do ogol
 - vencedor da final pelos jogos (Cianorte) diferente do campeão oficial (Coritiba); fica o oficial
 
 ### 2013

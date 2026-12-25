@@ -1679,6 +1679,78 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2006,2º Turno,6,Flamengo,10,6,6,1,3,2,11,12,meio
 2006,2º Turno,6,Portuguesa-RJ,11,5,6,1,2,3,5,11,meio
 2006,2º Turno,6,Nova Iguaçu,12,4,6,1,1,4,10,13,rebaixamento
+2007,2º Turno,1,Botafogo,1,3,1,1,0,0,7,0,meio
+2007,2º Turno,1,Volta Redonda,2,3,1,1,0,0,5,1,meio
+2007,2º Turno,1,Vasco,3,3,1,1,0,0,4,1,meio
+2007,2º Turno,1,Fluminense,4,3,1,1,0,0,3,1,meio
+2007,2º Turno,1,Flamengo,5,3,1,1,0,0,2,1,meio
+2007,2º Turno,1,América-RJ,6,3,1,1,0,0,1,0,meio
+2007,2º Turno,1,Nova Iguaçu,7,0,1,0,0,1,1,2,meio
+2007,2º Turno,1,Americano-RJ,8,0,1,0,0,1,0,1,meio
+2007,2º Turno,1,Cabofriense,9,0,1,0,0,1,1,3,meio
+2007,2º Turno,1,Madureira,10,0,1,0,0,1,1,4,meio
+2007,2º Turno,1,Boavista-RJ,11,0,1,0,0,1,1,5,meio
+2007,2º Turno,1,Friburguense,12,0,1,0,0,1,0,7,rebaixamento
+2007,2º Turno,2,Botafogo,1,6,2,2,0,0,8,0,meio
+2007,2º Turno,2,Vasco,2,6,2,2,0,0,10,3,meio
+2007,2º Turno,2,Volta Redonda,3,6,2,2,0,0,7,2,meio
+2007,2º Turno,2,Cabofriense,4,3,2,1,0,1,5,4,meio
+2007,2º Turno,2,Fluminense,5,3,2,1,0,1,3,2,meio
+2007,2º Turno,2,Flamengo,6,3,2,1,0,1,3,3,meio
+2007,2º Turno,2,Madureira,7,3,2,1,0,1,4,5,meio
+2007,2º Turno,2,América-RJ,8,3,2,1,0,1,2,3,meio
+2007,2º Turno,2,Friburguense,9,3,2,1,0,1,1,7,meio
+2007,2º Turno,2,Americano-RJ,10,0,2,0,0,2,0,2,meio
+2007,2º Turno,2,Nova Iguaçu,11,0,2,0,0,2,2,6,meio
+2007,2º Turno,2,Boavista-RJ,12,0,2,0,0,2,3,11,rebaixamento
+2007,2º Turno,3,Vasco,1,9,3,3,0,0,13,3,meio
+2007,2º Turno,3,Botafogo,2,6,3,2,0,1,9,2,meio
+2007,2º Turno,3,Cabofriense,3,6,3,2,0,1,8,5,meio
+2007,2º Turno,3,Volta Redonda,4,6,3,2,0,1,8,5,meio
+2007,2º Turno,3,Madureira,5,6,3,2,0,1,5,5,meio
+2007,2º Turno,3,América-RJ,6,6,3,2,0,1,4,4,meio
+2007,2º Turno,3,Friburguense,7,6,3,2,0,1,4,9,meio
+2007,2º Turno,3,Fluminense,8,3,3,1,0,2,3,3,meio
+2007,2º Turno,3,Americano-RJ,9,3,3,1,0,2,1,2,meio
+2007,2º Turno,3,Flamengo,10,3,3,1,0,2,3,6,meio
+2007,2º Turno,3,Nova Iguaçu,11,0,3,0,0,3,2,7,meio
+2007,2º Turno,3,Boavista-RJ,12,0,3,0,0,3,5,14,rebaixamento
+2007,2º Turno,4,Vasco,1,10,4,3,1,0,13,3,meio
+2007,2º Turno,4,Botafogo,2,9,4,3,0,1,11,3,meio
+2007,2º Turno,4,Madureira,3,9,4,3,0,1,8,5,meio
+2007,2º Turno,4,Friburguense,4,9,4,3,0,1,6,10,meio
+2007,2º Turno,4,Cabofriense,5,6,4,2,0,2,9,7,meio
+2007,2º Turno,4,Volta Redonda,6,6,4,2,0,2,9,7,meio
+2007,2º Turno,4,Fluminense,7,6,4,2,0,2,5,4,meio
+2007,2º Turno,4,América-RJ,8,6,4,2,0,2,5,7,meio
+2007,2º Turno,4,Americano-RJ,9,4,4,1,1,2,1,2,meio
+2007,2º Turno,4,Flamengo,10,3,4,1,0,3,4,8,meio
+2007,2º Turno,4,Boavista-RJ,11,3,4,1,0,3,8,15,meio
+2007,2º Turno,4,Nova Iguaçu,12,0,4,0,0,4,2,10,rebaixamento
+2007,2º Turno,5,Botafogo,1,12,5,4,0,1,13,3,meio
+2007,2º Turno,5,Vasco,2,10,5,3,1,1,13,5,meio
+2007,2º Turno,5,Cabofriense,3,9,5,3,0,2,11,7,meio
+2007,2º Turno,5,Volta Redonda,4,9,5,3,0,2,10,7,meio
+2007,2º Turno,5,Madureira,5,9,5,3,0,2,8,6,meio
+2007,2º Turno,5,Friburguense,6,9,5,3,0,2,7,12,meio
+2007,2º Turno,5,Americano-RJ,7,7,5,2,1,2,2,2,meio
+2007,2º Turno,5,Fluminense,8,6,5,2,0,3,5,5,meio
+2007,2º Turno,5,Flamengo,9,6,5,2,0,3,6,9,meio
+2007,2º Turno,5,América-RJ,10,6,5,2,0,3,5,9,meio
+2007,2º Turno,5,Boavista-RJ,11,4,5,1,1,3,12,19,meio
+2007,2º Turno,5,Nova Iguaçu,12,1,5,0,1,4,6,14,rebaixamento
+2007,2º Turno,6,Botafogo,1,15,6,5,0,1,19,5,meio
+2007,2º Turno,6,Cabofriense,2,12,6,4,0,2,13,8,meio
+2007,2º Turno,6,Volta Redonda,3,12,6,4,0,2,12,8,meio
+2007,2º Turno,6,Madureira,4,12,6,4,0,2,11,7,meio
+2007,2º Turno,6,Vasco,5,10,6,3,1,2,14,7,meio
+2007,2º Turno,6,Fluminense,6,9,6,3,0,3,9,8,meio
+2007,2º Turno,6,Flamengo,7,9,6,3,0,3,10,10,meio
+2007,2º Turno,6,Friburguense,8,9,6,3,0,3,8,15,meio
+2007,2º Turno,6,Americano-RJ,9,7,6,2,1,3,3,4,meio
+2007,2º Turno,6,América-RJ,10,6,6,2,0,4,6,13,meio
+2007,2º Turno,6,Boavista-RJ,11,4,6,1,1,4,15,23,meio
+2007,2º Turno,6,Nova Iguaçu,12,1,6,0,1,5,8,20,rebaixamento
 2008,2º Turno,1,Vasco,1,3,1,1,0,0,4,0,meio
 2008,2º Turno,1,Flamengo,2,3,1,1,0,0,4,2,meio
 2008,2º Turno,1,Fluminense,3,3,1,1,0,0,3,1,meio

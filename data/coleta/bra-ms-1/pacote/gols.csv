@@ -1234,13 +1234,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0010,7 de Setembro-MS,Leandrinho,81,,normal,RSSSF
 2017-0010,Corumbaense,Mutuca,13,,normal,RSSSF
 2017-0010,Corumbaense,Maranhão,68,,normal,RSSSF
-2017-0011,Operário-MS,Agnaldo,24,,normal,RSSSF
-2017-0011,Operário-MS,Agnaldo,76,,normal,RSSSF
-2017-0011,Operário-MS,Wilson,38,,normal,RSSSF
-2017-0011,Operário-MS,Rodrigo Gral,44,,normal,RSSSF
-2017-0012,Comercial-MS,Rodrigo Ost,27,,normal,RSSSF
-2017-0012,Comercial-MS,Roger,45,4,normal,RSSSF
-2017-0012,Novoperário,Jeferson,39,,normal,RSSSF
+2017-0011,Comercial-MS,Rodrigo Ost,27,,normal,RSSSF
+2017-0011,Comercial-MS,Roger,45,4,normal,RSSSF
+2017-0011,Novoperário,Jeferson,39,,normal,RSSSF
+2017-0012,Operário-MS,Agnaldo,24,,normal,RSSSF
+2017-0012,Operário-MS,Agnaldo,76,,normal,RSSSF
+2017-0012,Operário-MS,Wilson,38,,normal,RSSSF
+2017-0012,Operário-MS,Rodrigo Gral,44,,normal,RSSSF
 2017-0013,Costa Rica EC,Maílson,9,,normal,RSSSF
 2017-0013,SERC,Tiago,57,,normal,RSSSF
 2017-0014,SERC,Soares,55,,normal,RSSSF
@@ -1504,15 +1504,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0037,Corumbaense,Guilherme,44,,normal,RSSSF
 2018-0037,Corumbaense,Vandinei,42,,normal,RSSSF
 2018-0037,Corumbaense,Neto,88,,normal,RSSSF
-2018-0039,Corumbaense,Igor,60,,normal,RSSSF
-2018-0039,Corumbaense,Jaime,76,,normal,RSSSF
-2018-0039,Corumbaense,Guilherme,81,,normal,RSSSF
-2018-0039,Corumbaense,Jorginho,88,,normal,RSSSF
-2018-0039,URSO Mundo Novo,Felipe,83,,penalti,RSSSF
-2018-0039,URSO Mundo Novo,Ubirajara,85,,normal,RSSSF
-2018-0040,Corumbaense,Guilherme,34,,normal,RSSSF
-2018-0040,Águia Negra,Pedrinho,51,,normal,RSSSF
-2018-0040,Águia Negra,Rilber,60,,normal,RSSSF
+2018-0039,Corumbaense,Guilherme,34,,normal,RSSSF
+2018-0039,Águia Negra,Pedrinho,51,,normal,RSSSF
+2018-0039,Águia Negra,Rilber,60,,normal,RSSSF
+2018-0040,Corumbaense,Igor,60,,normal,RSSSF
+2018-0040,Corumbaense,Jaime,76,,normal,RSSSF
+2018-0040,Corumbaense,Guilherme,81,,normal,RSSSF
+2018-0040,Corumbaense,Jorginho,88,,normal,RSSSF
+2018-0040,URSO Mundo Novo,Felipe,83,,penalti,RSSSF
+2018-0040,URSO Mundo Novo,Ubirajara,85,,normal,RSSSF
 2018-0041,URSO Mundo Novo,Peixinho,31,,normal,RSSSF
 2018-0041,Operário-MS,Jullyan,36,,normal,RSSSF
 2018-0042,Corumbaense,Willian,45,2,normal,RSSSF

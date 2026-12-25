@@ -100,7 +100,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1991 | RSSSF | 10 | 211 (0) | 406 | 0 | 7 / 1 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1992 | RSSSF | 10 | 112 (0) | 279 | 0 | 11 / 0 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1993 | RSSSF | 10 | 132 (0) | 365 | 0 | 0 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1994 | RSSSF + ogol | 11 | 169 (168) | 410 | 0 | 2 / 6 | Ferroviário-CE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1994 | RSSSF + ogol | 11 | 168 (168) | 405 | 0 | 2 / 6 | Ferroviário-CE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1995 | RSSSF | 12 | 193 (0) | 496 | 0 | 0 / 0 | Ferroviário-CE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1996 | RSSSF | 16 | 189 (0) | 560 | 0 | 0 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1997 | RSSSF | 16 | 266 (0) | 785 | 0 | 0 / 4 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -108,7 +108,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1999 | RSSSF | 10 | 168 (0) | 490 | 0 | 0 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2000 | RSSSF | 10 | 132 (0) | 340 | 0 | 3 / 1 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2001 | RSSSF + ogol | 10 | 102 (102) | 317 | 0 | 2 / 3 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2002 | RSSSF + ogol | 10 | 152 (151) | 492 | 476 | 1 / 5 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2002 | RSSSF + ogol | 10 | 151 (151) | 490 | 476 | 1 / 5 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2003 | RSSSF + ogol | 10 | 96 (95) | 300 | 7 | 2 / 1 | Fortaleza | RSSSF (classificação geral publicada) |
 | 2004 | RSSSF + ogol | 10 | 102 (102) | 312 | 285 | 2 / 1 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2005 | RSSSF + ogol | 10 | 102 (102) | 303 | 268 | 3 / 0 | Fortaleza | RSSSF (classificação geral publicada) |
@@ -562,17 +562,16 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - jogo do ogol ignorado — Calouros do Ar 1-0 Usina Ceará (16/04/1961): é o jogo de 17/04 com o mando trocado (RSSSF e Futebol Nacional: Usina Ceará 1-0 Calouros do Ar, 17/04)
 - jogo do ogol ignorado — Ceará 1-0 Usina Ceará como "Final" em 11/06/1961: a final é a de 14/01/1962 (RSSSF e Futebol Nacional)
-- placar diferente no ogol — Ceará x Fortaleza (1961-10-22): RSSSF 1-0, ogol 0-0; fica o da RSSSF
 - placar diferente no ogol — Fortaleza x Nacional-CE (1961-07-02): RSSSF 4-2, ogol 2-0; fica o da RSSSF
 - placar diferente no ogol — Fortaleza x América-CE (1961-10-07): RSSSF 4-0, ogol 3-0; fica o da RSSSF
 - placar diferente no ogol — Usina Ceará x Gentilândia (1961-11-18): RSSSF 1-0, ogol 2-1; fica o da RSSSF
 - placar diferente no ogol — Ceará x Ferroviário-CE (1961-11-19): RSSSF 0-0, ogol 1-1; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Ceará x Fortaleza, ogol 1961-10-22); fica a do ogol
 - jogo só no ogol, incluído em 1. Turno: Usina Ceará 1-0 Calouros do Ar (1961-04-17)
+- só na RSSSF (não achado no ogol): Ceará 1-0 Fortaleza (1961-06-11)
 - só na RSSSF (não achado no ogol): Calouros do Ar 1-0 Usina Ceará (1961-10-11)
-- só na RSSSF (não achado no ogol): Ceará 0-0 Fortaleza (1961-10-22)
 - só na RSSSF (não achado no ogol): Usina Ceará 1-0 Calouros do Ar (1961-12-17)
 - só na RSSSF (não achado no ogol): Ceará 1-0 Usina Ceará (1962-01-14)
+- datas_corrigidas.csv: Ceará x Fortaleza achado pelo confronto e o placar (data no pacote 1961-06-11, na linha 1961-10-22) -> 1961-06-11
 - 1 datas corrigidas (datas_corrigidas.csv; ex.: Ceará x Fortaleza 1961-10-22 -> 1961-06-11, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 - 1 jogo(s) repetido(s) tirado(s) (o mesmo jogo duas vezes)
 
@@ -1185,29 +1184,30 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - tabela publicada x jogos — Primeira fase / -: Icasa tabela [10, 4, 5, 1, 10, 5] jogos [10, 4, 5, 1, 11, 5] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / -: Guarany tabela [10, 4, 5, 1, 9, 4] jogos [10, 4, 5, 1, 10, 4] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Primeira fase / -: Ferroviário-CE tabela [10, 7, 3, 0, 31, 3] jogos [38, 22, 13, 3, 86, 24] — a tabela conta 10 jogos e as fontes trazem 38
+- tabela publicada x jogos — Primeira fase / -: Ferroviário-CE tabela [10, 7, 3, 0, 31, 3] jogos [37, 21, 13, 3, 81, 24] — a tabela conta 10 jogos e as fontes trazem 37
 - tabela publicada x jogos — Primeira fase / -: Ceará tabela [10, 6, 4, 0, 20, 6] jogos [36, 15, 14, 7, 50, 26] — a tabela conta 10 jogos e as fontes trazem 36
 - tabela publicada x jogos — Primeira fase / -: Itapipoca tabela [10, 4, 4, 2, 10, 13] jogos [34, 13, 12, 9, 46, 39] — a tabela conta 10 jogos e as fontes trazem 34
 - tabela publicada x jogos — Primeira fase / -: Quixadá tabela [10, 4, 1, 5, 13, 14] jogos [29, 8, 9, 12, 29, 31] — a tabela conta 10 jogos e as fontes trazem 29
 - tabela publicada x jogos — Primeira fase / -: Guarani de Juazeiro tabela [10, 2, 0, 8, 6, 14] jogos [20, 5, 9, 6, 16, 19] — a tabela conta 10 jogos e as fontes trazem 20
 - tabela publicada x jogos — Primeira fase / -: América-CE tabela [10, 1, 2, 7, 2, 13] jogos [29, 1, 6, 22, 14, 70] — a tabela conta 10 jogos e as fontes trazem 29
-- tabela publicada x jogos — Primeira fase / -: Guarany tabela [10, 4, 4, 2, 14, 12] jogos [12, 4, 5, 3, 15, 14] — a tabela conta 10 jogos e as fontes trazem 12
-- tabela publicada x jogos — Primeira fase / -: Tiradentes-CE tabela [10, 3, 3, 4, 15, 14] jogos [10, 3, 3, 4, 15, 16] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Primeira fase / -: Icasa tabela [10, 3, 3, 4, 6, 14] jogos [10, 2, 4, 4, 6, 14] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Primeira fase / -: Calouros do Ar tabela [10, 2, 1, 7, 3, 28] jogos [10, 1, 2, 7, 2, 28] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Primeira fase / -: Ferroviário-CE tabela [9, 5, 3, 1, 19, 7] jogos [38, 22, 13, 3, 86, 24] — a tabela conta 9 jogos e as fontes trazem 38
+- tabela publicada x jogos — Primeira fase / -: Fortaleza tabela [10, 6, 3, 1, 22, 10] jogos [29, 14, 10, 5, 57, 28] — a tabela conta 10 jogos e as fontes trazem 29
+- tabela publicada x jogos — Primeira fase / -: Guarany tabela [10, 4, 4, 2, 14, 12] jogos [34, 14, 13, 7, 47, 28] — a tabela conta 10 jogos e as fontes trazem 34
+- tabela publicada x jogos — Primeira fase / -: Tiradentes-CE tabela [10, 3, 3, 4, 15, 14] jogos [29, 10, 9, 10, 32, 35] — a tabela conta 10 jogos e as fontes trazem 29
+- tabela publicada x jogos — Primeira fase / -: Icasa tabela [10, 3, 3, 4, 6, 14] jogos [30, 8, 11, 11, 22, 31] — a tabela conta 10 jogos e as fontes trazem 30
+- tabela publicada x jogos — Primeira fase / -: Calouros do Ar tabela [10, 2, 1, 7, 3, 28] jogos [29, 3, 6, 20, 11, 74] — a tabela conta 10 jogos e as fontes trazem 29
+- tabela publicada x jogos — Primeira fase / -: Ferroviário-CE tabela [9, 5, 3, 1, 19, 7] jogos [37, 21, 13, 3, 81, 24] — a tabela conta 9 jogos e as fontes trazem 37
 - tabela publicada x jogos — Primeira fase / -: Guarany tabela [9, 5, 2, 2, 19, 7] jogos [34, 14, 13, 7, 47, 28] — a tabela conta 9 jogos e as fontes trazem 34
 - tabela publicada x jogos — Primeira fase / -: Ceará tabela [9, 5, 2, 2, 13, 6] jogos [36, 15, 14, 7, 50, 26] — a tabela conta 9 jogos e as fontes trazem 36
 - tabela publicada x jogos — Primeira fase / -: Itapipoca tabela [9, 4, 4, 1, 20, 4] jogos [34, 13, 12, 9, 46, 39] — a tabela conta 9 jogos e as fontes trazem 34
-- tabela publicada x jogos — Primeira fase / -: Fortaleza tabela [9, 4, 3, 2, 19, 11] jogos [30, 14, 10, 6, 57, 33] — a tabela conta 9 jogos e as fontes trazem 30
+- tabela publicada x jogos — Primeira fase / -: Fortaleza tabela [9, 4, 3, 2, 19, 11] jogos [29, 14, 10, 5, 57, 28] — a tabela conta 9 jogos e as fontes trazem 29
 - tabela publicada x jogos — Primeira fase / -: Quixadá tabela [9, 5, 0, 4, 12, 7] jogos [29, 8, 9, 12, 29, 31] — a tabela conta 9 jogos e as fontes trazem 29
 - tabela publicada x jogos — Primeira fase / -: Tiradentes-CE tabela [9, 4, 1, 4, 9, 11] jogos [29, 10, 9, 10, 32, 35] — a tabela conta 9 jogos e as fontes trazem 29
 - tabela publicada x jogos — Primeira fase / -: Icasa tabela [9, 2, 2, 5, 4, 10] jogos [30, 8, 11, 11, 22, 31] — a tabela conta 9 jogos e as fontes trazem 30
 - tabela publicada x jogos — Primeira fase / -: Calouros do Ar tabela [9, 1, 1, 7, 2, 27] jogos [29, 3, 6, 20, 11, 74] — a tabela conta 9 jogos e as fontes trazem 29
 - tabela publicada x jogos — Primeira fase / -: América-CE tabela [9, 1, 0, 8, 4, 31] jogos [29, 1, 6, 22, 14, 70] — a tabela conta 9 jogos e as fontes trazem 29
-- tabela publicada x jogos — Fase final / -: Ferroviário-CE tabela [37, 21, 13, 3, 81, 24] jogos [38, 22, 13, 3, 86, 24] — a tabela conta 37 jogos e as fontes trazem 38
 - tabela publicada x jogos — Fase final / -: Ceará tabela [36, 16, 13, 7, 51, 26] jogos [36, 15, 14, 7, 50, 26] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: Guarany tabela [34, 15, 12, 7, 48, 28] jogos [34, 14, 13, 7, 47, 28] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase final / -: Fortaleza tabela [30, 14, 10, 6, 57, 33] jogos [29, 14, 10, 5, 57, 28] — a tabela conta 30 jogos e as fontes trazem 29
 - tabela publicada x jogos — Fase final / -: Itapipoca tabela [33, 12, 13, 8, 45, 34] jogos [34, 13, 12, 9, 46, 39] — a tabela conta 33 jogos e as fontes trazem 34
 - tabela publicada x jogos — Fase final / -: Quixadá tabela [29, 9, 8, 12, 30, 31] jogos [29, 8, 9, 12, 29, 31] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: Guarani de Juazeiro tabela [20, 5, 4, 11, 16, 24] jogos [20, 5, 9, 6, 16, 19] — há jogo do clube sem conferência no ogol
@@ -1215,20 +1215,18 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Fase final / -: América-CE tabela [29, 2, 5, 22, 15, 70] jogos [29, 1, 6, 22, 14, 70] — há jogo do clube sem conferência no ogol
 - mando da RSSSF trocado pelo do ogol (a página escreve as partidas de Ferroviário-CE x Ceará na Finals sempre na mesma ordem) — ogol Ceará 0-2 Ferroviário-CE (1994-11-27)
 - placar corrigido pelo ogol — Ferroviário-CE x América-CE (1994-06-30): RSSSF 3-0, ogol 2-0; fica o do ogol, que fecha com a tabela publicada
-- placar diferente no ogol — Ferroviário-CE x Itapipoca (1994-09-01): RSSSF 5-0, ogol 1-1; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 2 jogos (ex.: Ferroviário-CE x Itapipoca, ogol 1994-09-01); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Guarany 1-0 Icasa: RSSSF 1994-08-14, ogol 1994-11-13; fica a da RSSSF
+- adversário diferente no ogol — RSSSF Ferroviário-CE 5-0 Itapipoca, ogol Ferroviário-CE 5-0 Fortaleza (1994-07-24); fica a RSSSF
 - jogo só no ogol, incluído em Finals: Calouros do Ar 0-0 Guarani de Juazeiro (1994-06-25)
 - jogo só no ogol, incluído em Finals: Calouros do Ar 0-4 Ceará (1994-06-30)
 - jogo só no ogol, incluído em Finals: Guarani de Juazeiro 0-0 Quixadá (1994-07-02)
 - jogo só no ogol, incluído em Finals: Guarany 0-0 Guarani de Juazeiro (1994-07-06)
 - jogo só no ogol, incluído em Finals: Guarani de Juazeiro 0-0 Ceará (1994-07-12)
 - jogo só no ogol, incluído em Finals: Guarani de Juazeiro 0-0 Icasa (1994-07-20)
-- jogo só no ogol, incluído em Finals: Ferroviário-CE 5-0 Fortaleza (1994-07-24)
 - jogo só no ogol, incluído em Finals: América-CE 0-0 Calouros do Ar (1994-07-24)
 - jogo só no ogol, incluído em Finals: Itapipoca 1-0 Calouros do Ar (1994-07-27)
 - jogo só no ogol, incluído em First Phase (top 4 qualify for semifinals): Quixadá 1-0 Ceará (1994-10-02)
 - jogo só no ogol, incluído em First Phase (top 4 qualify for semifinals): Fortaleza 1-1 Itapipoca (1994-10-02)
-- só na RSSSF (não achado no ogol): Ferroviário-CE 1-1 Itapipoca (1994-09-01)
 - Primeira fase: América-CE -1 ponto(s) (tabela da página: 3 pontos com 1 V e 2 E; a página fala em pontos descontados)
 
 ### 1995
@@ -1407,21 +1405,19 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2002
 
 - tabela publicada x jogos — Fase única / -: Limoeiro tabela [14, 6, 2, 6, 21, 31] jogos [14, 6, 2, 6, 22, 30] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Segunda fase / -: Boa Viagem tabela [6, 2, 1, 3, 6, 6] jogos [7, 3, 1, 3, 9, 7] — a tabela conta 6 jogos e as fontes trazem 7
-- tabela publicada x jogos — Segunda fase / -: Maranguape tabela [6, 1, 1, 4, 8, 13] jogos [7, 1, 1, 5, 8, 15] — a tabela conta 6 jogos e as fontes trazem 7
+- tabela publicada x jogos — Segunda fase / -: Boa Viagem tabela [6, 2, 1, 3, 6, 6] jogos [6, 2, 1, 3, 7, 7] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Terceira fase / -: Ceará tabela [10, 7, 1, 2, 21, 11] jogos [12, 8, 2, 2, 26, 14] — a tabela conta 10 jogos e as fontes trazem 12
 - tabela publicada x jogos — Terceira fase / -: Maranguape tabela [10, 6, 1, 3, 27, 21] jogos [12, 6, 2, 4, 30, 26] — a tabela conta 10 jogos e as fontes trazem 12
 - tabela publicada x jogos — Final / -: Fortaleza tabela [29, 16, 9, 4, 64, 34] jogos [29, 15, 9, 5, 63, 37] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Final / -: Ceará tabela [31, 14, 13, 4, 55, 32] jogos [31, 16, 11, 4, 58, 33] — placar diverge entre RSSSF e ogol em Limoeiro x Ceará (1-2 x 1-1) e nenhuma das versões fecha com a tabela; fica a RSSSF
-- tabela publicada x jogos — Final / -: Maranguape tabela [41, 18, 9, 14, 78, 76] jogos [42, 17, 10, 15, 78, 79] — a tabela conta 41 jogos e as fontes trazem 42
+- tabela publicada x jogos — Final / -: Maranguape tabela [41, 18, 9, 14, 78, 76] jogos [41, 17, 10, 14, 78, 77] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Final / -: Limoeiro tabela [35, 12, 7, 16, 46, 73] jogos [35, 12, 6, 17, 48, 72] — placar diverge entre RSSSF e ogol em Limoeiro x Ceará (1-2 x 1-1) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - tabela publicada x jogos — Final / -: Itapajé tabela [23, 6, 9, 8, 26, 29] jogos [23, 6, 9, 8, 27, 30] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- placar diferente no ogol — Boa Viagem x Maranguape (2002-06-02): RSSSF 2-0, ogol 0-0; fica o da RSSSF
 - placar diferente no ogol — Limoeiro x Ceará (2002-06-23): RSSSF 1-2, ogol 1-1; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 2 jogos (ex.: Boa Viagem x Maranguape, ogol 2002-06-02); fica a do ogol
-- jogo só no ogol, incluído em Second Phase: Boa Viagem 2-0 Maranguape (2002-04-12)
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Boa Viagem 2-0 Maranguape: RSSSF 2002-05-12, ogol 2002-04-12; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Fortaleza 0-1 Ceará: RSSSF 2002-05-12, ogol 2002-04-12; fica a da RSSSF
 - jogo só no ogol, incluído em Third Stage: Ceará 4-2 Boa Viagem (2002-07-16)
-- só na RSSSF (não achado no ogol): Boa Viagem 0-0 Maranguape (2002-06-02)
+- datas_corrigidas.csv: Boa Viagem x Maranguape achado pelo confronto e o placar (data no pacote 2002-05-12, na linha 2002-06-02) -> 2002-05-12
 - 1 datas corrigidas (datas_corrigidas.csv; ex.: Boa Viagem x Maranguape 2002-06-02 -> 2002-05-12, Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12))
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Ceará
 
@@ -1451,9 +1447,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Primeira fase / -: Itapipoca tabela [9, 2, 4, 3, 11, 12] jogos [20, 6, 8, 6, 26, 23] — a tabela conta 9 jogos e as fontes trazem 20
 - tabela publicada x jogos — Primeira fase / -: Atlético Cearense tabela [9, 3, 0, 6, 11, 19] jogos [20, 8, 2, 10, 28, 32] — a tabela conta 9 jogos e as fontes trazem 20
 - tabela publicada x jogos — Primeira fase / -: Maranguape tabela [9, 2, 0, 7, 10, 20] jogos [18, 3, 4, 11, 25, 38] — a tabela conta 9 jogos e as fontes trazem 18
-- placar diferente no ogol — Atlético Cearense x Maranguape (2004-03-17): RSSSF 1-0, ogol 4-1; fica o da RSSSF
-- placar diferente no ogol — Atlético Cearense x Quixadá (2004-03-04): RSSSF 4-1, ogol 1-0; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 2 jogos (ex.: Atlético Cearense x Maranguape, ogol 2004-03-17); fica a do ogol
+- placar diferente no ogol, num jogo a mais de 7 dias — Atlético Cearense x Maranguape (RSSSF 1-0, ogol 4-1, 2004-03-17); fica o da RSSSF
+- placar diferente no ogol, num jogo a mais de 7 dias — Atlético Cearense x Quixadá (RSSSF 4-1, ogol 1-0, 2004-03-04); fica o da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Atlético Cearense 1-0 Maranguape: RSSSF 2004-03-04, ogol 2004-03-17; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Atlético Cearense 4-1 Quixadá: RSSSF 2004-03-17, ogol 2004-03-04; fica a da RSSSF
 
 ### 2005
 
@@ -1469,7 +1466,16 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - placar diferente no ogol — Atlético Cearense x Limoeiro (2006-01-28): RSSSF 3-1, ogol 2-2; fica o da RSSSF
 - placar diferente no ogol — Maranguape x Quixadá (2006-01-28): RSSSF 3-0, ogol 1-1; fica o da RSSSF
 - placar diferente no ogol — Quixadá x Ferroviário-CE (2006-02-22): RSSSF 2-1, ogol 3-0; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 8 jogos (ex.: Maranguape x Ferroviário-CE, ogol 2006-01-19); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Maranguape 1-1 Ferroviário-CE: RSSSF 2006-01-25, ogol 2006-01-19; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Fortaleza 1-0 Atlético Cearense: RSSSF 2006-01-25, ogol 2006-01-19; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Itapipoca 0-1 Limoeiro: RSSSF 2006-01-25, ogol 2006-01-19; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Icasa 2-0 Guarany: RSSSF 2006-01-25, ogol 2006-01-19; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Ceará 3-2 Quixadá: RSSSF 2006-01-26, ogol 2006-01-19; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Atlético Cearense 0-2 Guarany: RSSSF 2006-03-08, ogol 2006-03-01; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Ferroviário-CE 4-4 Maranguape: RSSSF 2006-03-08, ogol 2006-03-01; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Fortaleza 6-0 Limoeiro: RSSSF 2006-03-09, ogol 2006-03-01; fica a da RSSSF
+- datas_corrigidas.csv: Maranguape x Ferroviário-CE achado pelo confronto e o placar (data no pacote 2006-01-25, na linha 2006-01-19) -> 2006-01-25
+- datas_corrigidas.csv: Icasa x Guarany achado pelo confronto e o placar (data no pacote 2006-01-25, na linha 2006-01-19) -> 2006-01-25
 - 2 datas corrigidas (datas_corrigidas.csv; ex.: Maranguape x Ferroviário-CE 2006-01-19 -> 2006-01-25, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 
 ### 2007
@@ -1629,9 +1635,21 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Fase final / -: Guarany tabela [23, 10, 7, 6, 38, 31] jogos [23, 10, 7, 6, 39, 31] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase final / -: Crato tabela [22, 6, 3, 13, 33, 46] jogos [22, 6, 3, 13, 33, 47] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - placar diferente no ogol — Guarany x Crato (2011-03-20): RSSSF 2-1, ogol 3-1; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 10 jogos (ex.: Guarany x Horizonte, ogol 2011-03-31); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Guarany 1-2 Horizonte: RSSSF 2011-03-27, ogol 2011-03-31; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Tiradentes-CE 0-1 Itapipoca: RSSSF 2011-04-06, ogol 2011-04-10; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Crato 4-2 Limoeiro: RSSSF 2011-04-06, ogol 2011-04-10; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Fortaleza 0-3 Horizonte: RSSSF 2011-04-06, ogol 2011-04-10; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Limoeiro 0-0 Guarany: RSSSF 2011-04-20, ogol 2011-04-28; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Fortaleza 0-1 Crato: RSSSF 2011-04-20, ogol 2011-04-28; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Quixadá 1-0 Icasa: RSSSF 2011-04-21, ogol 2011-04-27; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Limoeiro 3-3 Tiradentes-CE: RSSSF 2011-04-24, ogol 2011-05-01; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Itapipoca 2-0 Guarani de Juazeiro: RSSSF 2011-04-24, ogol 2011-05-01; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Crato 3-1 Quixadá: RSSSF 2011-04-24, ogol 2011-05-01; fica a da RSSSF
 - jogo só no ogol, incluído em Final: Horizonte 2-2 Guarani de Juazeiro (2011-05-11)
 - jogo só no ogol, incluído em Final: Guarani de Juazeiro 4-0 Horizonte (2011-05-14)
+- datas_corrigidas.csv: Tiradentes-CE x Itapipoca achado pelo confronto e o placar (data no pacote 2011-04-06, na linha 2011-04-10) -> 2011-04-06
+- datas_corrigidas.csv: Crato x Limoeiro achado pelo confronto e o placar (data no pacote 2011-04-06, na linha 2011-04-10) -> 2011-04-06
+- datas_corrigidas.csv: Fortaleza x Horizonte achado pelo confronto e o placar (data no pacote 2011-04-06, na linha 2011-04-10) -> 2011-04-06
 - 3 datas corrigidas (datas_corrigidas.csv; ex.: Tiradentes-CE x Itapipoca 2011-04-10 -> 2011-04-06, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 - 1 placares corrigidos (placares_corrigidos.csv, Futebol Nacional e ogol dão 3-1 (BRACE1-005))
 
@@ -1639,7 +1657,12 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - tabela publicada x jogos — Primeira fase / -: Guarani de Juazeiro tabela [22, 9, 2, 11, 36, 37] jogos [22, 9, 2, 11, 36, 36] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / -: Guarani de Juazeiro tabela [22, 9, 2, 11, 36, 37] jogos [22, 9, 2, 11, 36, 36] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 6 jogos (ex.: Tiradentes-CE x Icasa, ogol 2012-03-10); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Tiradentes-CE 3-0 Icasa: RSSSF 2012-04-10, ogol 2012-03-10; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Crateús 2-1 Crato: RSSSF 2012-04-11, ogol 2012-03-11; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Guarani de Juazeiro 2-3 Fortaleza: RSSSF 2012-04-11, ogol 2012-03-11; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Itapipoca 0-0 Guarany: RSSSF 2012-04-11, ogol 2012-03-11; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Horizonte 4-1 Trairiense: RSSSF 2012-04-11, ogol 2012-03-11; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Ceará 1-0 Ferroviário-CE: RSSSF 2012-04-11, ogol 2012-03-11; fica a da RSSSF
 - jogo do torneio à parte no ogol (torneio à parte), fica de fora: Crato 2-4 Horizonte (2012-05-01)
 - jogo do torneio à parte no ogol (torneio à parte), fica de fora: Horizonte 5-1 Crato (2012-05-05)
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Ceará
@@ -1680,7 +1703,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2017
 
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Tiradentes-CE x Horizonte, ogol 2017-02-08); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Tiradentes-CE 1-2 Horizonte: RSSSF 2017-02-04, ogol 2017-02-08; fica a da RSSSF
 
 ### 2018
 

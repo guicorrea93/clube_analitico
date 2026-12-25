@@ -676,7 +676,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — 2º Turno / -: Oeiras AC tabela [6, 4, 2, 0, 13, 5] jogos [6, 4, 2, 0, 14, 5] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — 2º Turno / -: Corisabbá tabela [6, 2, 1, 3, 10, 12] jogos [6, 2, 1, 3, 10, 13] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - 1 tabelas da página com um jogo por clube (retrato parcial de mata-mata) ficam fora da conferência
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Flamengo-PI x Picos, ogol 2001-04-29); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Flamengo-PI 1-1 Picos: RSSSF 2001-04-21, ogol 2001-04-29; fica a da RSSSF
 
 ### 2002
 
@@ -716,7 +716,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2006
 
 - placar diferente no ogol — Parnaíba x Flamengo-PI (2006-11-19): RSSSF 4-0, ogol 0-4; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: 4 de Julho x Parnaíba, ogol 2006-11-22); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — 4 de Julho 1-0 Parnaíba: RSSSF 2006-11-26, ogol 2006-11-22; fica a da RSSSF
 - jogo só no ogol, incluído em 2. Turno: River-PI 0-1 Parnaíba (2006-11-03)
 - jogo só no ogol, incluído em 2. Turno: Parnaíba 1-0 River-PI (2006-11-06)
 
@@ -751,7 +751,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - placar diferente no ogol — Parnaíba x 4 de Julho (2009-05-10): RSSSF 6-2, ogol 3-2; fica o da RSSSF
 - placar diferente no ogol — 4 de Julho x Caiçara (2009-05-17): RSSSF 4-1, ogol 2-0; fica o da RSSSF
 - placar diferente no ogol — Comercial-PI x Oeiras AC (2009-05-24): RSSSF 1-3, ogol 2-2; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: 4 de Julho x Flamengo-PI, ogol 2009-04-15); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos, com o Futebol Nacional dando a do ogol (ex.: 4 de Julho x Flamengo-PI, ogol 2009-04-15); fica a do ogol
 
 ### 2010
 
@@ -759,7 +759,22 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Primeira fase / -: Flamengo-PI tabela [20, 6, 8, 6, 29, 26] jogos [20, 6, 8, 6, 31, 26] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - placar diferente no ogol — Barras x Corisabbá (2010-05-08): RSSSF 1-0, ogol 2-0; fica o da RSSSF
 - placar diferente no ogol — Parnaíba x Comercial-PI (2010-05-23): RSSSF 1-1, ogol 0-0; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 12 jogos (ex.: Parnaíba x Barras, ogol 2010-03-10); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Parnaíba 1-2 Barras: RSSSF 2010-03-17, ogol 2010-03-10; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Flamengo-PI 1-1 Comercial-PI: RSSSF 2010-03-17, ogol 2010-03-10; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Piauí 2-0 Corisabbá: RSSSF 2010-03-17, ogol 2010-03-10; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — 4 de Julho 2-1 River-PI: RSSSF 2010-03-17, ogol 2010-03-10; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Piauí 2-1 Flamengo-PI: RSSSF 2010-03-31, ogol 2010-04-04; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — River-PI 2-1 Comercial-PI: RSSSF 2010-03-31, ogol 2010-04-04; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Corisabbá 0-1 Parnaíba: RSSSF 2010-03-31, ogol 2010-04-04; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Barras 0-0 Picos: RSSSF 2010-03-31, ogol 2010-04-04; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Comercial-PI 2-1 Parnaíba: RSSSF 2010-04-04, ogol 2010-04-08; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Barras 0-0 4 de Julho: RSSSF 2010-04-04, ogol 2010-04-08; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Picos 2-1 Piauí: RSSSF 2010-04-04, ogol 2010-04-08; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Flamengo-PI 1-1 Corisabbá: RSSSF 2010-04-04, ogol 2010-04-08; fica a da RSSSF
+- datas_corrigidas.csv: Parnaíba x Barras achado pelo confronto e o placar (data no pacote 2010-03-17, na linha 2010-03-10) -> 2010-03-17
+- datas_corrigidas.csv: Flamengo-PI x Comercial-PI achado pelo confronto e o placar (data no pacote 2010-03-17, na linha 2010-03-10) -> 2010-03-17
+- datas_corrigidas.csv: Piauí x Corisabbá achado pelo confronto e o placar (data no pacote 2010-03-17, na linha 2010-03-10) -> 2010-03-17
+- datas_corrigidas.csv: 4 de Julho x River-PI achado pelo confronto e o placar (data no pacote 2010-03-17, na linha 2010-03-10) -> 2010-03-17
 - 4 datas corrigidas (datas_corrigidas.csv; ex.: Parnaíba x Barras 2010-03-10 -> 2010-03-17, página da RSSSF (Round 4, 17/03); o ogol dá 10/03, o dia da 2ª rodada (o Futebol Nacional não tem o jogo))
 
 ### 2011
@@ -801,7 +816,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2018
 
 - placar diferente no ogol — River-PI x Piauí (2018-04-07): RSSSF 0-0, ogol 1-0; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 2 jogos (ex.: Altos x 4 de Julho, ogol 2018-04-07); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Altos 4-0 4 de Julho: RSSSF 2018-03-15, ogol 2018-04-07; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — River-PI 1-0 Piauí: RSSSF 2018-04-01, ogol 2018-04-07; fica a da RSSSF
+- datas_corrigidas.csv: Altos x 4 de Julho achado pelo confronto e o placar (data no pacote 2018-03-15, na linha 2018-04-07) -> 2018-03-15
+- datas_corrigidas.csv: River-PI x Piauí achado pelo confronto e o placar (data no pacote 2018-04-01, na linha 2018-04-07) -> 2018-04-01
 - 2 datas corrigidas (datas_corrigidas.csv; ex.: Altos x 4 de Julho 2018-04-07 -> 2018-03-15, página da RSSSF (Round 08, 15/03) e Futebol Nacional (15/03/2018); o ogol dá 07/04, o dia do 2º jogo da semifinal entre os dois)
 
 ### 2019
@@ -840,7 +858,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Primeira fase / -: Corisabbá tabela [14, 4, 4, 6, 20, 18] jogos [14, 4, 4, 6, 14, 18] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / -: Comercial-PI tabela [14, 5, 0, 9, 13, 23] jogos [14, 5, 0, 9, 7, 23] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / -: Ferroviário-PI tabela [14, 0, 0, 14, 0, 42] jogos [14, 0, 0, 14, 0, 0] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 2 jogos (ex.: Parnaíba x Ferroviário-PI, ogol 2023-03-01); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Parnaíba None-None Ferroviário-PI: RSSSF 2023-03-15, ogol 2023-03-01; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — 4 de Julho None-None Ferroviário-PI: RSSSF 2023-03-18, ogol 2023-03-08; fica a da RSSSF
+- W.O. do ogol sem vencedor que a tabela publicada decida, fica de fora: Parnahyba x Ferroviário-PI (2023-03-01)
+- W.O. do ogol sem vencedor que a tabela publicada decida, fica de fora: 4 de Julho x Ferroviário-PI (2023-03-08)
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, River-PI
 - Primeira fase: Corisabbá com 13 pontos na tabela (-3), mas a linha não fecha com os jogos lidos: sem ajuste
 - Primeira fase: Comercial-PI com 12 pontos na tabela (-3), mas a linha não fecha com os jogos lidos: sem ajuste

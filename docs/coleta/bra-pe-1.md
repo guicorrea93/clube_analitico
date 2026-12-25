@@ -104,7 +104,7 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 | 1997 | RSSSF | 12 | 112 (0) | 295 | 0 | 0 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1998 | RSSSF | 12 | 137 (0) | 408 | 0 | 0 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1999 | RSSSF + ogol | 10 | 133 (133) | 343 | 0 | 3 / 2 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2000 | RSSSF + ogol | 10 | 122 (121) | 366 | 0 | 3 / 2 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2000 | RSSSF + ogol | 10 | 121 (121) | 363 | 0 | 3 / 2 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2001 | RSSSF + ogol | 10 | 135 (124) | 377 | 0 | 3 / 0 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2002 | RSSSF + ogol | 10 | 92 (92) | 254 | 0 | 3 / 0 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2003 | RSSSF + ogol | 10 | 111 (111) | 363 | 10 | 2 / 2 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -1673,14 +1673,16 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 ### 2000
 
 - tabela publicada x jogos — Segunda fase / -: Santa Cruz tabela [9, 7, 1, 1, 23, 11] jogos [10, 8, 1, 1, 26, 11] — a tabela conta 9 jogos e as fontes trazem 10
-- tabela publicada x jogos — Segunda fase / -: Ferroviário Serra Talhada tabela [9, 0, 3, 6, 5, 18] jogos [10, 0, 3, 7, 5, 21] — a tabela conta 9 jogos e as fontes trazem 10
+- tabela publicada x jogos — Segunda fase / -: Vitória das Tabocas tabela [9, 3, 1, 5, 13, 18] jogos [8, 2, 1, 5, 10, 18] — a tabela conta 9 jogos e as fontes trazem 8
 - tabela publicada x jogos — Segunda fase / -: Santa Cruz tabela [18, 10, 7, 1, 35, 19] jogos [19, 11, 7, 1, 38, 19] — a tabela conta 18 jogos e as fontes trazem 19
 - mando invertido no ogol — RSSSF Santo Amaro-PE 2-2 Sport, ogol Sport 2-2 Santo Amaro-PE (2000-04-22); fica a RSSSF
-- placar diferente no ogol — Ferroviário Serra Talhada x Santa Cruz (2000-04-30): RSSSF 0-3, ogol 0-2; fica o da RSSSF
 - placar corrigido pelo ogol — Íbis x Central (2000-04-29): RSSSF 1-2, ogol 1-3; fica o do ogol, que fecha com a tabela publicada
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 10 jogos (ex.: Sport x Unibol Pernambuco, ogol 2000-03-03); fica a do ogol
-- jogo só no ogol, incluído em Second Stage: Ferroviário Serra Talhada 0-3 Vitória das Tabocas (2000-04-23)
-- só na RSSSF (não achado no ogol): Ferroviário Serra Talhada 0-2 Santa Cruz (2000-04-29)
+- data diferente entre RSSSF e ogol (mais de 3 dias) em 6 jogos, com o Futebol Nacional dando a do ogol (ex.: Sport x Unibol Pernambuco, ogol 2000-03-03); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Santo Amaro-PE 3-2 Sport: RSSSF 2000-03-01, ogol 2000-03-09; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Santo Amaro-PE 2-2 Náutico: RSSSF 2000-04-09, ogol 2000-04-05; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Porto-PE 0-0 Unibol Pernambuco: RSSSF 2000-04-22, ogol 2000-04-16; fica a da RSSSF
+- adversário diferente no ogol — RSSSF Ferroviário Serra Talhada 0-3 Santa Cruz, ogol Ferroviário Serra Talhada 0-3 Vitória das Tabocas (2000-04-23); fica a RSSSF
+- datas_corrigidas.csv: Porto-PE x Unibol Pernambuco achado pelo confronto e o placar (data no pacote 2000-04-22, na linha 2000-04-16) -> 2000-04-22
 - 1 datas corrigidas (datas_corrigidas.csv; ex.: Porto-PE x Unibol Pernambuco 2000-04-16 -> 2000-04-22, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 - Segunda fase: Porto-PE com 25 pontos na classificação geral (-1), mas a linha não fecha com os jogos lidos: sem ajuste
 
@@ -1703,7 +1705,8 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 
 ### 2002
 
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Santa Cruz x Santo Amaro-PE, ogol 2002-06-09); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Santa Cruz 2-1 Santo Amaro-PE: RSSSF 2002-05-30, ogol 2002-06-09; fica a da RSSSF
+- datas_corrigidas.csv: Santa Cruz x Santo Amaro-PE achado pelo confronto e o placar (data no pacote 2002-05-30, na linha 2002-06-09) -> 2002-05-30
 - 1 datas corrigidas (datas_corrigidas.csv; ex.: Santa Cruz x Santo Amaro-PE 2002-06-09 -> 2002-05-30, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 
 ### 2003
@@ -1727,9 +1730,14 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 - placar diferente no ogol — Náutico x Intercontinental (2003-04-13): RSSSF 5-2, ogol 5-0; fica o da RSSSF
 - placar diferente no ogol — Sport x Itacuruba (2003-04-16): RSSSF 4-2, ogol 4-0; fica o da RSSSF
 - placar diferente no ogol — Sport x AGA (2003-06-24): RSSSF 5-1, ogol 4-1; fica o da RSSSF
-- placar diferente no ogol — Náutico x Santa Cruz (2003-07-16): RSSSF 1-0, ogol 0-1; fica o da RSSSF
-- placar diferente no ogol — Santa Cruz x Náutico (2003-06-25): RSSSF 0-1, ogol 1-0; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 6 jogos (ex.: Itacuruba x Náutico, ogol 2003-03-30); fica a do ogol
+- placar diferente no ogol, num jogo a mais de 7 dias — Náutico x Santa Cruz (RSSSF 1-0, ogol 0-1, 2003-07-16); fica o da RSSSF
+- placar diferente no ogol, num jogo a mais de 7 dias — Santa Cruz x Náutico (RSSSF 0-1, ogol 1-0, 2003-06-25); fica o da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Itacuruba 3-3 Náutico: RSSSF 2003-04-06, ogol 2003-03-30; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Central 3-1 Santo Amaro-PE: RSSSF 2003-04-06, ogol 2003-03-30; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — AGA 2-1 Petrolina: RSSSF 2003-04-06, ogol 2003-03-30; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Sport 2-1 Santa Cruz: RSSSF 2003-04-06, ogol 2003-03-31; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Náutico 1-0 Santa Cruz: RSSSF 2003-06-24, ogol 2003-07-16; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Santa Cruz 0-1 Náutico: RSSSF 2003-07-15, ogol 2003-06-25; fica a da RSSSF
 - jogo só no ogol, incluído em First Stage: 1º de Maio de Petrolina 1-1 Central (2003-01-26)
 - jogo só no ogol, incluído em First Stage: Náutico 6-1 1º de Maio de Petrolina (2003-01-29)
 - jogo só no ogol, incluído em First Stage: Sport 8-0 1º de Maio de Petrolina (2003-02-01)
@@ -1748,6 +1756,8 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 - jogo só no ogol, incluído em Second Stage: Santa Cruz 0-0 1º de Maio de Petrolina (2003-04-18)
 - jogo só no ogol, incluído em Second Stage: 1º de Maio de Petrolina 1-3 Santo Amaro-PE (2003-04-24)
 - jogo só no ogol, incluído em Second Stage: Petrolina 1-1 1º de Maio de Petrolina (2003-05-04)
+- datas_corrigidas.csv: Central x Santo Amaro-PE achado pelo confronto e o placar (data no pacote 2003-04-06, na linha 2003-03-30) -> 2003-04-06
+- datas_corrigidas.csv: AGA x Petrolina achado pelo confronto e o placar (data no pacote 2003-04-06, na linha 2003-03-30) -> 2003-04-06
 - 2 datas corrigidas (datas_corrigidas.csv; ex.: Central x Santo Amaro-PE 2003-03-30 -> 2003-04-06, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 - vice pela Wikipédia: Santa Cruz (Futebol Nacional e Wikipédia (Santa Cruz); o 2º da tabela é o Náutico)
 
@@ -1982,7 +1992,7 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 - tabela publicada x jogos — Primeira fase / -: Central tabela [3, 0, 1, 2, 1, 4] jogos [12, 2, 4, 6, 9, 20] — a tabela conta 3 jogos e as fontes trazem 12
 - tabela publicada x jogos — Fase final / -: Santa Cruz tabela [11, 4, 4, 3, 13, 11] jogos [11, 3, 5, 3, 13, 11] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase final / -: Afogados da Ingazeira tabela [10, 2, 6, 2, 9, 7] jogos [10, 2, 7, 1, 9, 7] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 2 jogos (ex.: Retrô FC x Sete de Setembro-PE, ogol 2021-05-17); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias) em 2 jogos, com o Futebol Nacional dando a do ogol (ex.: Retrô FC x Sete de Setembro-PE, ogol 2021-05-17); fica a do ogol
 - Fase final: Santa Cruz com 14 pontos na classificação geral (-2), mas a linha não fecha com os jogos lidos: sem ajuste
 - Fase final: Afogados da Ingazeira com 13 pontos na classificação geral (+1), mas a linha não fecha com os jogos lidos: sem ajuste
 

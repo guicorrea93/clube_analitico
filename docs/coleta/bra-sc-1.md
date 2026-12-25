@@ -614,6 +614,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Marcílio Dias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
 - Olímpico — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Olímpico-SC)
 - Paysandu — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paysandu-SC)
+- datas_corrigidas.csv: Marcílio Dias x Blumenau achado pelo confronto e o placar (data no pacote nenhuma, na linha 1963-11-27) -> 1963-12-01
+- datas_corrigidas.csv: Carlos Renaux x Almirante Barroso achado pelo confronto e o placar (data no pacote nenhuma, na linha 1963-11-27) -> 1963-12-01
 - 2 datas corrigidas (datas_corrigidas.csv; ex.: Marcílio Dias x Blumenau 1963-11-27 -> 1963-12-01, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 - vice pela Wikipédia: Almirante Barroso (Futebol Nacional (Almirante Barroso) e Wikipédia (Almirante Barroso); o 2º da tabela é o Caxias-SC)
 
@@ -1032,6 +1034,11 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Hercílio Luz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Hercílio Luz)
 - Marcílio Dias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
 - Próspera — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Próspera)
+- datas_corrigidas.csv: América-SC x Avaí achado pelo confronto e o placar (data no pacote nenhuma, na linha 1975-05-28) -> 1975-06-01
+- datas_corrigidas.csv: Internacional-SC x Marcílio Dias achado pelo confronto e o placar (data no pacote nenhuma, na linha 1975-05-28) -> 1975-06-01
+- datas_corrigidas.csv: Guarani-SC x Juventus de Rio do Sul achado pelo confronto e o placar (data no pacote nenhuma, na linha 1975-05-28) -> 1975-06-01
+- datas_corrigidas.csv: Figueirense x Carlos Renaux achado pelo confronto e o placar (data no pacote nenhuma, na linha 1975-05-28) -> 1975-06-01
+- datas_corrigidas.csv: Blumenau x Próspera achado pelo confronto e o placar (data no pacote nenhuma, na linha 1975-05-28) -> 1975-06-01
 - 5 datas corrigidas (datas_corrigidas.csv; ex.: América-SC x Avaí 1975-05-28 -> 1975-06-01, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 
 ### 1976
@@ -1909,7 +1916,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Fraiburgo — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Fraiburgo)
 - Tiradentes — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Tiradentes-SC)
 - Águia do Vale — clube que o ogol não tem; entra só pela RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Criciúma x Figueirense, ogol 2002-05-22); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Criciúma 0-1 Figueirense: RSSSF 2002-05-29, ogol 2002-05-22; fica a da RSSSF
 - só na RSSSF (não achado no ogol): Chapecoense 2-2 Atlético Chapecó (2002-03-03)
 - só na RSSSF (não achado no ogol): Tiradentes-SC 5-3 Fraiburgo (2002-03-03)
 - só na RSSSF (não achado no ogol): Caxias-SC 2-4 Águia do Vale (2002-03-03)
@@ -1946,6 +1953,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - só na RSSSF (não achado no ogol): Chapecoense 2-2 Avaí/Kindermann (2002-04-21)
 - só na RSSSF (não achado no ogol): Chapecoense 2-0 Atlético Alto Vale (2002-04-28)
 - só na RSSSF (não achado no ogol): Atlético Alto Vale 2-2 Chapecoense (2002-05-01)
+- datas_corrigidas.csv: Criciúma x Figueirense achado pelo confronto e o placar (data no pacote 2002-05-29, na linha 2002-05-22) -> 2002-05-29
 - 1 datas corrigidas (datas_corrigidas.csv; ex.: Criciúma x Figueirense 2002-05-22 -> 2002-05-29, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 - vencedor da final pelos jogos (Chapecoense) diferente do campeão oficial (Figueirense); fica o oficial
 - vice pela Wikipédia: Criciúma (Futebol Nacional (Criciúma) e Wikipédia (Criciúma); o 2º da tabela é o Chapecoense)
@@ -1972,7 +1980,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - tabela publicada x jogos — Segunda fase / -: Metropolitano tabela [22, 6, 5, 11, 29, 39] jogos [22, 6, 5, 11, 29, 40] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Segunda fase / -: Marcílio Dias tabela [22, 4, 7, 11, 23, 38] jogos [22, 4, 7, 11, 24, 39] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Metropolitano x Chapecoense, ogol 2007-02-22); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos, com o Futebol Nacional dando a do ogol (ex.: Metropolitano x Chapecoense, ogol 2007-02-22); fica a do ogol
 - classificação geral da página: Próspera -12 ponto(s) no total (7 pontos com 5 V e 4 E)
 
 ### 2008
@@ -2181,8 +2189,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo só no ogol, incluído em First Phase: Juventus Jaraguá 1-2 Brusque (2022-02-13)
 - jogo só no ogol, incluído em First Phase: Brusque 3-1 Barra-SC (2022-02-20)
 - jogo só no ogol, incluído em QUARTER-FINALS: Figueirense 1-1 Camboriú (2022-03-23)
-- 3 linha(s) do datas_corrigidas.csv já com a data certa pela página (o leitor lê a data): podem sair do arquivo
-- 0 datas corrigidas (datas_corrigidas.csv; ex.: Barra-SC x Concórdia 2022-01-30 -> 2022-02-02, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
+- datas_corrigidas.csv: Barra-SC x Concórdia achado pelo confronto e o placar (data no pacote 2022-02-02, na linha 2022-01-30) -> 2022-02-02
+- datas_corrigidas.csv: Próspera x Chapecoense achado pelo confronto e o placar (data no pacote 2022-02-02, na linha 2022-01-30) -> 2022-02-02
+- datas_corrigidas.csv: Brusque x Marcílio Dias achado pelo confronto e o placar (data no pacote 2022-02-02, na linha 2022-01-30) -> 2022-02-02
+- 3 datas corrigidas (datas_corrigidas.csv; ex.: Barra-SC x Concórdia 2022-01-30 -> 2022-02-02, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Brusque
 
 ### 2023

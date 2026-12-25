@@ -483,8 +483,11 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2010
 
 - jogo do ogol ignorado — Rio Branco 1-1 Náuas com a data de 30/05: é a 2ª final, de 06/06 (página da RSSSF e Futebol Nacional); o ogol repete a data da 1ª final
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 2 jogos (ex.: Náuas x Atlético-AC, ogol 2010-05-16); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Náuas 0-0 Atlético-AC: RSSSF 2010-05-23, ogol 2010-05-16; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Rio Branco-AC 4-2 Juventus-AC: RSSSF 2010-05-23, ogol 2010-05-16; fica a da RSSSF
 - só na RSSSF (não achado no ogol): Rio Branco-AC 1-1 Náuas (2010-06-06)
+- datas_corrigidas.csv: Náuas x Atlético-AC achado pelo confronto e o placar (data no pacote 2010-05-23, na linha 2010-05-16) -> 2010-05-23
+- datas_corrigidas.csv: Rio Branco-AC x Juventus-AC achado pelo confronto e o placar (data no pacote 2010-05-23, na linha 2010-05-16) -> 2010-05-23
 - 2 datas corrigidas (datas_corrigidas.csv; ex.: Náuas x Atlético-AC 2010-05-16 -> 2010-05-23, página da RSSSF e Futebol Nacional (23/05/2010); o ogol dá 16/05, o dia da 1ª semifinal)
 - Primeira fase: Plácido de Castro -6 ponto(s) (tabela da página: 11 pontos com 5 V e 2 E; punição ou bônus)
 

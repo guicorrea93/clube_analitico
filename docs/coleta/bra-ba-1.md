@@ -164,7 +164,12 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1907
 
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 6 jogos (ex.: São Salvador-BA x Santos Dumont, ogol 1907-06-16); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — São Salvador-BA 4-2 Santos Dumont: RSSSF 1907-06-02, ogol 1907-06-16; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Vitória 0-0 Santos Dumont: RSSSF 1907-07-21, ogol 1907-07-07; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — São Salvador-BA 1-0 Vitória: RSSSF 1907-08-11, ogol 1907-05-26; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Santos Dumont 0-0 Vitória: RSSSF 1907-09-01, ogol 1907-08-22; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Vitória 2-2 São Salvador-BA: RSSSF 1907-09-29, ogol 1907-09-15; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Santos Dumont 1-2 São Salvador-BA: RSSSF 1907-10-13, ogol 1907-08-04; fica a da RSSSF
 
 ### 1908
 
@@ -1634,7 +1639,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Final / -: Camaçari tabela [9, 3, 2, 4, 16, 17] jogos [11, 3, 3, 5, 19, 21] — a tabela conta 9 jogos e as fontes trazem 11
 - 2 jogos de repescagem contra clube de fora da divisão ficam fora (D-04): Fluminense 1-1 Galícia; Galícia 0-0 Fluminense
 - placar diferente no ogol — Poções x Vitória (1999-05-09): RSSSF 1-2, ogol 1-1; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 2 jogos (ex.: Bahia x Camaçari, ogol 1999-05-15); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Bahia 1-1 Camaçari: RSSSF 1999-03-15, ogol 1999-05-15; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Vitória 1-0 Poções: RSSSF 1999-03-15, ogol 1999-05-16; fica a da RSSSF
 - só na RSSSF (não achado no ogol): Vitória None-None Bahia (1999-06-13)
 
 ### 2000
@@ -1650,7 +1656,29 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Final / -: Juazeiro tabela [18, 9, 4, 5, 25, 21] jogos [20, 10, 4, 6, 29, 25] — a tabela conta 18 jogos e as fontes trazem 20
 - tabela publicada x jogos — Final / -: Poções tabela [18, 8, 3, 7, 36, 36] jogos [18, 8, 3, 7, 36, 35] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Final / -: Fluminense-BA tabela [18, 5, 4, 9, 20, 29] jogos [18, 5, 4, 9, 20, 30] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 15 jogos (ex.: Camaçari x Vitória, ogol 2000-04-01); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Camaçari 1-4 Vitória: RSSSF 2000-04-05, ogol 2000-04-01; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Bahia 3-1 Poções: RSSSF 2000-04-05, ogol 2000-04-01; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Juazeiro 2-0 Fluminense-BA: RSSSF 2000-04-05, ogol 2000-04-01; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Conquista-BA 1-2 Colo Colo-BA: RSSSF 2000-04-05, ogol 2000-04-01; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Cruzeiro-BA 2-0 Atlético-BA: RSSSF 2000-04-05, ogol 2000-04-01; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Juazeiro 1-1 Colo Colo-BA: RSSSF 2000-05-28, ogol 2000-06-09; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Bahia 2-1 Vitória: RSSSF 2000-05-28, ogol 2000-06-09; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Cruzeiro-BA 4-0 Fluminense-BA: RSSSF 2000-05-28, ogol 2000-06-09; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Poções 2-1 Atlético-BA: RSSSF 2000-05-28, ogol 2000-06-09; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Conquista-BA 0-2 Camaçari: RSSSF 2000-05-28, ogol 2000-06-09; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Conquista-BA 0-4 Bahia: RSSSF 2000-06-11, ogol 2000-06-04; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Vitória 3-0 Atlético-BA: RSSSF 2000-06-11, ogol 2000-06-04; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Cruzeiro-BA 3-1 Juazeiro: RSSSF 2000-06-11, ogol 2000-06-04; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Colo Colo-BA 1-2 Camaçari: RSSSF 2000-06-11, ogol 2000-06-04; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Fluminense-BA 1-3 Poções: RSSSF 2000-06-11, ogol 2000-06-04; fica a da RSSSF
+- datas_corrigidas.csv: Camaçari x Vitória achado pelo confronto e o placar (data no pacote 2000-04-05, na linha 2000-04-01) -> 2000-04-05
+- datas_corrigidas.csv: Bahia x Poções achado pelo confronto e o placar (data no pacote 2000-04-05, na linha 2000-04-01) -> 2000-04-05
+- datas_corrigidas.csv: Juazeiro x Fluminense-BA achado pelo confronto e o placar (data no pacote 2000-04-05, na linha 2000-04-01) -> 2000-04-05
+- datas_corrigidas.csv: Conquista-BA x Colo Colo-BA achado pelo confronto e o placar (data no pacote 2000-04-05, na linha 2000-04-01) -> 2000-04-05
+- datas_corrigidas.csv: Cruzeiro-BA x Atlético-BA achado pelo confronto e o placar (data no pacote 2000-04-05, na linha 2000-04-01) -> 2000-04-05
+- datas_corrigidas.csv: Vitória x Atlético-BA achado pelo confronto e o placar (data no pacote 2000-06-11, na linha 2000-06-04) -> 2000-06-11
+- datas_corrigidas.csv: Cruzeiro-BA x Juazeiro achado pelo confronto e o placar (data no pacote 2000-06-11, na linha 2000-06-04) -> 2000-06-11
+- datas_corrigidas.csv: Bahia x Vitória achado pelo confronto e o placar (data no pacote 2000-05-28, na linha 2000-06-09) -> 2000-05-28
 - 12 datas corrigidas (datas_corrigidas.csv; ex.: Vitória x Bahia 2000-04-01 -> 2000-04-02, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 
 ### 2001
@@ -1710,13 +1738,14 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2004
 
 - tabela publicada x jogos — Primeira fase / Grupo 2: Palmeiras Nordeste tabela [6, 2, 1, 3, 8, 9] jogos [6, 2, 1, 3, 8, 10] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Vitória x Camaçari, ogol 2004-01-18); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Vitória 2-0 Camaçari: RSSSF 2004-02-04, ogol 2004-01-18; fica a da RSSSF
 
 ### 2005
 
 - tabela publicada x jogos — Primeira fase / Grupo A: Atlético-BA tabela [8, 4, 0, 4, 9, 11] jogos [8, 4, 0, 4, 9, 9] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / Grupo A: Atlético-BA tabela [8, 4, 0, 4, 9, 11] jogos [8, 4, 0, 4, 9, 9] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Juazeiro x Bahia, ogol 2005-01-26); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Juazeiro 2-2 Bahia: RSSSF 2005-03-26, ogol 2005-01-26; fica a da RSSSF
+- datas_corrigidas.csv: Juazeiro x Bahia achado pelo confronto e o placar (data no pacote 2005-03-26, na linha 2005-01-26) -> 2005-03-26
 - 1 datas corrigidas (datas_corrigidas.csv; ex.: Juazeiro x Bahia 2005-01-26 -> 2005-03-26, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Vitória
 
@@ -1756,7 +1785,82 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Primeira fase / -: Atlético-BA tabela [22, 11, 3, 8, 42, 35] jogos [22, 11, 3, 8, 42, 34] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Primeira fase / -: Juazeiro tabela [22, 11, 1, 10, 33, 35] jogos [22, 11, 1, 10, 32, 35] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / -: Catuense tabela [22, 3, 4, 15, 19, 49] jogos [22, 3, 4, 15, 19, 50] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 76 jogos (ex.: Juazeiro x Ipitanga, ogol 2007-02-14); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Juazeiro 0-2 Ipitanga: RSSSF 2007-02-22, ogol 2007-02-14; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Itabuna-BA 1-1 Camaçari: RSSSF 2007-02-22, ogol 2007-02-14; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Vitória da Conquista 1-2 Itabuna-BA: RSSSF 2007-02-25, ogol 2007-02-18; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Juazeiro 3-1 Atlético-BA: RSSSF 2007-02-25, ogol 2007-02-18; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Colo Colo-BA 0-3 Bahia: RSSSF 2007-02-25, ogol 2007-02-18; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Poções 2-0 Fluminense-BA: RSSSF 2007-02-25, ogol 2007-02-18; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Ipitanga 1-4 Catuense: RSSSF 2007-02-25, ogol 2007-02-18; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Vitória 4-3 Camaçari: RSSSF 2007-02-25, ogol 2007-02-18; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Fluminense-BA 0-4 Vitória: RSSSF 2007-02-28, ogol 2007-02-14; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Colo Colo-BA 0-1 Poções: RSSSF 2007-02-28, ogol 2007-02-14; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Catuense 1-1 Ipitanga: RSSSF 2007-03-03, ogol 2007-02-21; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Atlético-BA 1-2 Juazeiro: RSSSF 2007-03-04, ogol 2007-02-21; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Itabuna-BA 1-1 Vitória da Conquista: RSSSF 2007-03-04, ogol 2007-02-21; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Camaçari 4-7 Vitória: RSSSF 2007-03-04, ogol 2007-02-21; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Fluminense-BA 2-2 Poções: RSSSF 2007-03-04, ogol 2007-02-21; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Bahia 3-1 Colo Colo-BA: RSSSF 2007-03-04, ogol 2007-02-21; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Catuense 0-3 Bahia: RSSSF 2007-03-07, ogol 2007-02-25; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Vitória da Conquista 0-1 Atlético-BA: RSSSF 2007-03-07, ogol 2007-02-25; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Ipitanga 3-2 Juazeiro: RSSSF 2007-03-07, ogol 2007-02-25; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Poções 1-1 Colo Colo-BA: RSSSF 2007-03-07, ogol 2007-02-25; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Camaçari 1-6 Itabuna-BA: RSSSF 2007-03-07, ogol 2007-02-25; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Vitória 3-0 Fluminense-BA: RSSSF 2007-03-07, ogol 2007-02-25; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Atlético-BA 1-0 Catuense: RSSSF 2007-03-11, ogol 2007-02-28; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Juazeiro 2-3 Camaçari: RSSSF 2007-03-11, ogol 2007-02-28; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Poções 2-0 Vitória da Conquista: RSSSF 2007-03-11, ogol 2007-02-28; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Colo Colo-BA 0-0 Itabuna-BA: RSSSF 2007-03-11, ogol 2007-02-28; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Fluminense-BA 1-1 Ipitanga: RSSSF 2007-03-11, ogol 2007-02-28; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Bahia 2-4 Vitória: RSSSF 2007-03-11, ogol 2007-02-28; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Vitória 0-0 Vitória da Conquista: RSSSF 2007-03-15, ogol 2007-03-11; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Vitória da Conquista 1-1 Fluminense-BA: RSSSF 2007-03-18, ogol 2007-03-04; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Catuense 1-3 Juazeiro: RSSSF 2007-03-18, ogol 2007-03-04; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Atlético-BA 2-1 Poções: RSSSF 2007-03-18, ogol 2007-03-04; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Itabuna-BA 1-3 Bahia: RSSSF 2007-03-18, ogol 2007-03-04; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Vitória 2-2 Ipitanga: RSSSF 2007-03-18, ogol 2007-03-04; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Camaçari 1-0 Colo Colo-BA: RSSSF 2007-03-18, ogol 2007-03-04; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Ipitanga 1-3 Atlético-BA: RSSSF 2007-03-21, ogol 2007-03-11; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Vitória da Conquista 3-0 Camaçari: RSSSF 2007-03-25, ogol 2007-03-07; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Juazeiro 1-4 Vitória: RSSSF 2007-03-25, ogol 2007-03-07; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Itabuna-BA 2-3 Fluminense-BA: RSSSF 2007-03-25, ogol 2007-03-07; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Colo Colo-BA 4-0 Catuense: RSSSF 2007-03-25, ogol 2007-03-07; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Ipitanga 1-2 Poções: RSSSF 2007-03-25, ogol 2007-03-07; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Bahia 1-0 Atlético-BA: RSSSF 2007-03-25, ogol 2007-03-07; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Juazeiro 1-3 Bahia: RSSSF 2007-03-28, ogol 2007-03-11; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Poções 1-2 Itabuna-BA: RSSSF 2007-03-28, ogol 2007-03-11; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Camaçari 4-2 Catuense: RSSSF 2007-03-28, ogol 2007-03-11; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Fluminense-BA 1-1 Colo Colo-BA: RSSSF 2007-03-28, ogol 2007-03-11; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Atlético-BA 2-3 Vitória: RSSSF 2007-03-28, ogol 2007-03-18; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Catuense 1-2 Vitória: RSSSF 2007-04-01, ogol 2007-03-14; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Atlético-BA 2-1 Fluminense-BA: RSSSF 2007-04-01, ogol 2007-03-14; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Vitória da Conquista 1-1 Colo Colo-BA: RSSSF 2007-04-01, ogol 2007-03-14; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Poções 1-0 Camaçari: RSSSF 2007-04-01, ogol 2007-03-14; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Itabuna-BA 0-2 Juazeiro: RSSSF 2007-04-01, ogol 2007-03-14; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Bahia 3-2 Ipitanga: RSSSF 2007-04-01, ogol 2007-03-14; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Vitória da Conquista 4-1 Catuense: RSSSF 2007-04-04, ogol 2007-03-18; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Bahia 3-2 Poções: RSSSF 2007-04-04, ogol 2007-03-18; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Fluminense-BA 2-0 Camaçari: RSSSF 2007-04-04, ogol 2007-03-18; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Ipitanga 0-1 Itabuna-BA: RSSSF 2007-04-04, ogol 2007-03-18; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Colo Colo-BA 0-1 Juazeiro: RSSSF 2007-04-04, ogol 2007-03-18; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Juazeiro 1-0 Vitória da Conquista: RSSSF 2007-04-08, ogol 2007-03-21; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Itabuna-BA 1-2 Atlético-BA: RSSSF 2007-04-08, ogol 2007-03-21; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Poções 2-1 Catuense: RSSSF 2007-04-08, ogol 2007-03-21; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Camaçari 3-1 Ipitanga: RSSSF 2007-04-08, ogol 2007-03-21; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Vitória 7-0 Colo Colo-BA: RSSSF 2007-04-08, ogol 2007-03-21; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Fluminense-BA 2-2 Bahia: RSSSF 2007-04-08, ogol 2007-03-21; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Juazeiro 2-0 Poções: RSSSF 2007-04-11, ogol 2007-03-25; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Vitória da Conquista 1-1 Ipitanga: RSSSF 2007-04-11, ogol 2007-03-25; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Catuense 0-1 Fluminense-BA: RSSSF 2007-04-11, ogol 2007-03-25; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Vitória 1-1 Itabuna-BA: RSSSF 2007-04-11, ogol 2007-03-25; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Colo Colo-BA 3-1 Atlético-BA: RSSSF 2007-04-11, ogol 2007-03-25; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Camaçari 1-2 Bahia: RSSSF 2007-04-11, ogol 2007-03-25; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Atlético-BA 2-0 Camaçari: RSSSF 2007-04-15, ogol 2007-03-28; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Poções 3-2 Vitória: RSSSF 2007-04-15, ogol 2007-03-28; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Bahia 2-1 Vitória da Conquista: RSSSF 2007-04-15, ogol 2007-03-28; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Itabuna-BA 4-2 Catuense: RSSSF 2007-04-15, ogol 2007-03-28; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Fluminense-BA 3-0 Juazeiro: RSSSF 2007-04-15, ogol 2007-03-28; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Ipitanga 3-3 Colo Colo-BA: RSSSF 2007-04-15, ogol 2007-03-28; fica a da RSSSF
 - jogo só no ogol, incluído em FIRST STAGE:: Atlético-BA 2-3 Vitória da Conquista (2007-02-14)
 
 ### 2008
@@ -1780,7 +1884,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2010
 
 - tabela publicada x jogos — Segunda fase / Grupo A: Atlético-BA tabela [6, 0, 3, 3, 4, 12] jogos [6, 0, 3, 3, 4, 13] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Feirense x Camaçari, ogol 2010-04-01); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos, com o Futebol Nacional dando a do ogol (ex.: Feirense x Camaçari, ogol 2010-04-01); fica a do ogol
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Vitória
 
 ### 2011
@@ -1806,7 +1910,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2015
 
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Serrano-BA x Jacobina, ogol 2015-03-22); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Serrano-BA 1-0 Jacobina: RSSSF 2015-03-08, ogol 2015-03-22; fica a da RSSSF
+- datas_corrigidas.csv: Serrano-BA x Jacobina achado pelo confronto e o placar (data no pacote 2015-03-08, na linha 2015-03-22) -> 2015-03-08
 - 1 datas corrigidas (datas_corrigidas.csv; ex.: Serrano-BA x Jacobina 2015-03-22 -> 2015-03-08, Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12))
 
 ### 2016

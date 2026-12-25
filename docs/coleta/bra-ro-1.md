@@ -96,7 +96,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2015 | RSSSF + ogol | 5 | 26 (26) | 66 | 66 | 5 / 0 | Genus | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2016 | RSSSF + ogol | 8 | 60 (59) | 168 | 145 | 3 / 1 | Rondoniense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2017 | RSSSF + ogol | 8 | 62 (62) | 156 | 131 | 5 / 0 | Real Ariquemes | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2018 | RSSSF + ogol | 8 | 62 (62) | 163 | 161 | 4 / 1 | Real Ariquemes | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2018 | RSSSF + ogol | 8 | 63 (62) | 163 | 161 | 4 / 1 | Real Ariquemes | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2019 | RSSSF + ogol | 10 | 46 (46) | 127 | 125 | 5 / 0 | Vilhenense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2020 | RSSSF + ogol | 11 | 52 (56) | 86 | 78 | 3 / 2 | Gazin Porto Velho EC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2021 | RSSSF + ogol | 8 | 30 (30) | 64 | 64 | 1 / 2 | Gazin Porto Velho EC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -341,7 +341,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Fase final / -: Ji-Paraná tabela [18, 8, 7, 3, 16, 10] jogos [18, 8, 8, 2, 17, 10] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase final / -: Operário-RO tabela [16, 6, 6, 4, 17, 18] jogos [16, 5, 7, 4, 17, 19] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - placar diferente no ogol — Ferroviário-RO x Flamengo-RO (1991-09-29): RSSSF 2-0, ogol 0-2; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Flamengo-RO x Pinheiros-RO, ogol 1991-10-03); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Flamengo-RO 1-0 Pinheiros-RO: RSSSF 1991-10-13, ogol 1991-10-03; fica a da RSSSF
 
 ### 1992
 
@@ -379,8 +379,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - tabela publicada x jogos — Primeira fase / Grupo B: Ji-Paraná tabela [8, 5, 3, 0, 11, 1] jogos [8, 4, 4, 0, 11, 1] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Primeira fase / Grupo B: União Cacoalense tabela [8, 0, 3, 5, 5, 19] jogos [8, 0, 4, 4, 5, 19] — há jogo do clube sem conferência no ogol
-- 1 linha(s) do datas_corrigidas.csv já com a data certa pela página (o leitor lê a data): podem sair do arquivo
-- 0 datas corrigidas (datas_corrigidas.csv; ex.: Ji-Paraná x Cruzeiro-RO 1999-10-14 -> 1999-10-17, Futebol Nacional (17/10/1999); a página dá os dois jogos da semifinal na mesma linha de data (14/10))
+- datas_corrigidas.csv: Ji-Paraná x Cruzeiro-RO achado pelo confronto e o placar (data no pacote 1999-10-17, na linha 1999-10-14) -> 1999-10-17
+- 1 datas corrigidas (datas_corrigidas.csv; ex.: Ji-Paraná x Cruzeiro-RO 1999-10-14 -> 1999-10-17, Futebol Nacional (17/10/1999); a página dá os dois jogos da semifinal na mesma linha de data (14/10))
 
 ### 2000
 
@@ -463,12 +463,12 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - placar diferente no ogol — Jaruense x Ji-Paraná (2007-03-18): RSSSF 0-0, ogol 1-1; fica o da RSSSF
 - placar diferente no ogol — Jaruense x Pimentense (2007-04-19): RSSSF 6-1, ogol 3-0; fica o da RSSSF
 - placar diferente no ogol — União Cacoalense x Genus (2007-04-19): RSSSF 4-1, ogol 4-0; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Ulbra-RO x Vilhena, ogol 2007-04-20); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Ulbra-RO 2-1 Vilhena: RSSSF 2007-05-20, ogol 2007-04-20; fica a da RSSSF
 
 ### 2008
 
 - placar diferente no ogol — Vilhena x União Cacoalense (2008-04-06): RSSSF 3-0, ogol 2-0; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Genus x União Cacoalense, ogol 2008-05-15); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Genus 3-2 União Cacoalense: RSSSF 2008-05-08, ogol 2008-05-15; fica a da RSSSF
 - Primeira fase: União Cacoalense +2 ponto(s) (tabela da página: 11 pontos com 1 V e 6 E; punição ou bônus)
 
 ### 2009
@@ -549,13 +549,17 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - tabela publicada x jogos — Segunda fase / -: Rondoniense tabela [7, 5, 1, 1, 15, 7] jogos [7, 5, 1, 1, 12, 7] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Segunda fase / -: Barcelona-RO tabela [7, 3, 2, 2, 13, 11] jogos [7, 3, 2, 2, 10, 11] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Segunda fase / -: Vilhenense tabela [7, 3, 1, 3, 9, 6] jogos [7, 3, 1, 3, 6, 6] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Segunda fase / -: Guajará tabela [7, 3, 2, 2, 7, 8] jogos [8, 3, 3, 2, 7, 8] — a tabela conta 7 jogos e as fontes trazem 8
+- tabela publicada x jogos — Segunda fase / -: Vilhenense tabela [7, 3, 1, 3, 9, 6] jogos [8, 3, 2, 3, 6, 6] — a tabela conta 7 jogos e as fontes trazem 8
 - tabela publicada x jogos — Segunda fase / -: Vilhena tabela [7, 1, 0, 6, 3, 17] jogos [7, 1, 0, 6, 3, 8] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 3 jogos (ex.: Rondoniense x Ji-Paraná, ogol 2018-04-21); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Rondoniense 2-0 Ji-Paraná: RSSSF 2018-04-14, ogol 2018-04-21; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Vilhena 1-2 Genus: RSSSF 2018-04-14, ogol 2018-04-22; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Real Ariquemes 2-0 Vilhenense: RSSSF 2018-04-18, ogol 2018-04-29; fica a da RSSSF
 - jogo só no ogol, incluído em Second Stage: Guajará 0-0 Vilhenense (2018-04-28)
 - só na RSSSF (não achado no ogol): Ji-Paraná 2-3 Guajará (2018-04-18)
+- datas_corrigidas.csv: Guajará 0-0 Vilhenense já está em 2018-04-21 (outro jogo do confronto): a linha não se aplica ao de 2018-04-28
+- datas_corrigidas.csv: Rondoniense x Ji-Paraná achado pelo confronto e o placar (data no pacote 2018-04-14, na linha 2018-04-21) -> 2018-04-14
 - 2 datas corrigidas (datas_corrigidas.csv; ex.: Rondoniense x Ji-Paraná 2018-04-21 -> 2018-04-14, Futebol Nacional (14/04/2018); o ogol dá 21/04, o dia de Genus 0-1 Rondoniense)
-- 1 jogo(s) repetido(s) tirado(s) (o mesmo jogo duas vezes)
 - Primeira fase: Guajará -6 ponto(s) (tabela da página: 5 pontos com 3 V e 2 E; punição ou bônus)
 
 ### 2019
@@ -576,7 +580,20 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Primeira fase / Grupo B: Barcelona-RO tabela [8, 1, 2, 5, 7, 15] jogos [8, 1, 2, 5, 7, 12] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / Grupo B: Guaporé tabela [9, 1, 2, 6, 7, 15] jogos [9, 1, 2, 6, 7, 9] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - mando invertido no ogol — RSSSF Real Ariquemes 0-0 Gazin Porto Velho EC, ogol Gazin Porto Velho EC 0-0 Real Ariquemes (2020-11-07); fica a RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 7 jogos (ex.: Guajará x Genus, ogol 2020-03-18); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Guajará None-None Genus: RSSSF 2020-03-22, ogol 2020-03-18; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — União Cacoalense None-None Pimentense: RSSSF 2020-03-22, ogol 2020-03-18; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Guaporé None-None União Cacoalense: RSSSF 2020-03-28, ogol 2020-03-22; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Pimentense None-None Ji-Paraná: RSSSF 2020-03-29, ogol 2020-03-21; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Ji-Paraná None-None Guaporé: RSSSF 2020-04-05, ogol 2020-03-29; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Barcelona-RO None-None União Cacoalense: RSSSF 2020-04-05, ogol 2020-03-29; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Rondoniense None-None Genus: RSSSF 2020-04-05, ogol 2020-03-29; fica a da RSSSF
+- W.O. do ogol sem vencedor que a tabela publicada decida, fica de fora: Guajará x Genus (2020-03-18)
+- W.O. do ogol sem vencedor que a tabela publicada decida, fica de fora: União Cacoalense x Pimentense (2020-03-18)
+- W.O. do ogol sem vencedor que a tabela publicada decida, fica de fora: Pimentense x Ji-Paraná (2020-03-21)
+- W.O. do ogol sem vencedor que a tabela publicada decida, fica de fora: Guaporé x União Cacoalense (2020-03-22)
+- W.O. do ogol sem vencedor que a tabela publicada decida, fica de fora: Rondoniense x Genus (2020-03-29)
+- W.O. do ogol sem vencedor que a tabela publicada decida, fica de fora: Ji-Paraná x Guaporé (2020-03-29)
+- W.O. do ogol sem vencedor que a tabela publicada decida, fica de fora: Barcelona-RO x União Cacoalense (2020-03-29)
 
 ### 2021
 

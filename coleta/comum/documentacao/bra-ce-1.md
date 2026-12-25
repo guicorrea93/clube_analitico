@@ -5,7 +5,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 112, de 1915 a 2026; sem nenhum jogo: 1916, 1917, 1918, 1919, 1924, 1925, 1926, 1927, 1929, 1930, 1931, 1932, 1934, 1935, 1936, 1937, 1938.
-- **Jogos:** 8605; **gols:** 24912; **gols com autor:** 2888 (12%); **cartões:** 0.
+- **Jogos:** 8603; **gols:** 24905; **gols com autor:** 2888 (12%); **cartões:** 0.
 - **Clubes:** 57; **artilheiros:** 103 temporadas com artilheiro (111 linhas, com empates).
 - **Classificação final:** 95 temporadas; **rodada a rodada:** 17 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 1891 linhas.
@@ -41,12 +41,12 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 752 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 1283 | 100% | 0% | 0% | 0% | 0% | 0% | 2% | 0.0 |
 | 1980s | 1503 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 1613 | 92% | 0% | 4% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 1087 | 100% | 38% | 69% | 0% | 0% | 0% | 31% | 0.0 |
+| 1990s | 1612 | 92% | 0% | 4% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 1086 | 100% | 38% | 69% | 0% | 0% | 0% | 31% | 0.0 |
 | 2010s | 1003 | 100% | 99% | 92% | 0% | 0% | 0% | 41% | 0.0 |
 | 2020s | 363 | 100% | 100% | 60% | 0% | 0% | 0% | 65% | 0.0 |
 
-**Fonte de cada jogo:** RSSSF Brasil: 8128; Futebol Nacional: 325; ogol: 152.
+**Fonte de cada jogo:** RSSSF Brasil: 8128; Futebol Nacional: 325; ogol: 150.
 
 ## 5. Formato ao longo do tempo
 

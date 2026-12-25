@@ -106,7 +106,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2006 | RSSSF + ogol | 10 | 105 (105) | 294 | 78 | 3 / 0 | Moto Club | RSSSF (classificação geral publicada) |
 | 2007 | RSSSF + ogol | 10 | 104 (104) | 290 | 208 | 3 / 0 | Maranhão | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2008 | RSSSF + ogol | 10 | 105 (105) | 266 | 257 | 2 / 3 | Moto Club | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2009 | RSSSF + ogol | 10 | 67 (66) | 176 | 173 | 1 / 12 | JV Lideral | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2009 | RSSSF + ogol | 10 | 66 (66) | 173 | 173 | 1 / 12 | JV Lideral | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2010 | RSSSF + ogol | 9 | 72 (72) | 203 | 171 | 0 / 2 | Sampaio Corrêa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2011 | ogol | 10 | 73 (73) | 253 | 0 | 0 / 0 | Sampaio Corrêa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2012 | RSSSF + ogol | 10 | 104 (104) | 298 | 13 | 3 / 3 | Sampaio Corrêa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -961,7 +961,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Primeira fase / Grupo D: Pindaré tabela [4, 1, 0, 3, 3, 8] jogos [2, 0, 0, 2, 0, 5] — a tabela conta 4 jogos e as fontes trazem 2
 - tabela publicada x jogos — Primeira fase / Grupo D: Americano-MA tabela [4, 0, 0, 4, 2, 8] jogos [2, 0, 0, 2, 1, 5] — a tabela conta 4 jogos e as fontes trazem 2
 - mando da RSSSF trocado pelo do ogol (a página escreve as partidas de Sampaio Corrêa x Moto Club na Championship Final sempre na mesma ordem) — ogol Moto Club 2-2 Sampaio Corrêa (2000-08-01)
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 2 jogos (ex.: Açailândia x Sampaio Corrêa, ogol 2000-04-02); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Açailândia 0-3 Sampaio Corrêa: RSSSF 2000-04-24, ogol 2000-04-02; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Sampaio Corrêa 5-1 Lago Verde: RSSSF 2000-06-16, ogol 2000-06-05; fica a da RSSSF
 - vencedor da final pelos jogos (Sampaio Corrêa) diferente do campeão oficial (Moto Club); fica o oficial
 - Fase final: Sampaio Corrêa +1 ponto(s) (tabela da página: 5 pontos com 1 V e 1 E; a página fala em pontos de bônus)
 
@@ -980,7 +981,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Sampaio Corrêa won Second Stage / -: Santa Inês tabela [22, 8, 8, 6, 35, 26] jogos [23, 8, 8, 7, 34, 28] — a tabela conta 22 jogos e as fontes trazem 23
 - tabela publicada x jogos — Sampaio Corrêa won Second Stage / -: São Bento-MA tabela [22, 8, 6, 8, 36, 27] jogos [23, 8, 6, 9, 36, 29] — a tabela conta 22 jogos e as fontes trazem 23
 - tabela publicada x jogos — Sampaio Corrêa won Second Stage / -: Lago Verde tabela [22, 8, 4, 10, 29, 30] jogos [22, 8, 4, 10, 29, 31] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Sampaio Corrêa x São Bento-MA, ogol 2001-03-31); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Sampaio Corrêa 2-0 São Bento-MA: RSSSF 2001-05-31, ogol 2001-03-31; fica a da RSSSF
 - vencedor da final pelos jogos (Sampaio Corrêa) diferente do campeão oficial (Moto Club); fica o oficial
 
 ### 2002
@@ -1003,11 +1004,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Overall Table (since 2nd Phase of 1st Stage) / -: Lago Verde tabela [22, 3, 6, 13, 28, 43] jogos [30, 6, 8, 16, 39, 57] — a tabela conta 22 jogos e as fontes trazem 30
 - tabela publicada x jogos — Overall Table (since 2nd Phase of 1st Stage) / -: Moto Club tabela [2, 0, 0, 2, 1, 5] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
 - placar diferente no ogol — Lago Verde x Viana (2002-04-03): RSSSF 1-0, ogol 5-1; fica o da RSSSF
-- placar diferente no ogol — Santa Inês x Moto Club (2002-08-04): RSSSF 2-0, ogol 2-1; fica o da RSSSF
-- placar diferente no ogol — Moto Club x Santa Inês (2002-08-01): RSSSF 2-1, ogol 4-2; fica o da RSSSF
-- placar diferente no ogol — Sampaio Corrêa x Moto Club (2002-08-14): RSSSF 3-0, ogol 2-1; fica o da RSSSF
-- placar diferente no ogol — Moto Club x Santa Inês (2002-08-07): RSSSF 4-2, ogol 0-3; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 5 jogos (ex.: Tocantins-MA x Expressinho, ogol 2002-03-13); fica a do ogol
+- placar diferente no ogol, num jogo a mais de 7 dias — Moto Club x Santa Inês (RSSSF 2-1, ogol 0-3, 2002-08-07); fica o da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Tocantins-MA 2-0 Expressinho: RSSSF 2002-04-13, ogol 2002-03-13; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Moto Club 2-1 Santa Inês: RSSSF 2002-07-17, ogol 2002-08-07; fica a da RSSSF
 - só na RSSSF (não achado no ogol): Moto Club 0-1 Viana (2002-04-22)
 - só na RSSSF (não achado no ogol): Moto Club 0-3 Viana (2002-06-26)
 - só na RSSSF (não achado no ogol): Maranhão 1-0 Santa Inês (2002-06-26)
@@ -1017,6 +1016,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - só na RSSSF (não achado no ogol): São Bento-MA 0-4 Santa Inês (2002-06-29)
 - só na RSSSF (não achado no ogol): Moto Club 1-0 Lago Verde (2002-07-01)
 - só na RSSSF (não achado no ogol): Maranhão 1-1 Sampaio Corrêa (2002-07-01)
+- só na RSSSF (não achado no ogol): Santa Inês 2-0 Moto Club (2002-07-04)
 - só na RSSSF (não achado no ogol): Viana 0-1 Maranhão (2002-07-04)
 - só na RSSSF (não achado no ogol): Lago Verde 5-1 Caxiense (2002-07-04)
 - só na RSSSF (não achado no ogol): Sampaio Corrêa 1-1 São Bento-MA (2002-07-04)
@@ -1038,8 +1038,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - só na RSSSF (não achado no ogol): Lago Verde 0-5 Maranhão (2002-07-20)
 - só na RSSSF (não achado no ogol): Caxiense 1-3 Santa Inês (2002-07-21)
 - só na RSSSF (não achado no ogol): São Bento-MA 1-0 Viana (2002-07-21)
-- só na RSSSF (não achado no ogol): Santa Inês 2-1 Moto Club (2002-08-04)
-- só na RSSSF (não achado no ogol): Sampaio Corrêa 2-1 Moto Club (2002-08-14)
+- só na RSSSF (não achado no ogol): Sampaio Corrêa 3-0 Moto Club (2002-07-21)
+- datas_corrigidas.csv: Santa Inês x Moto Club achado pelo confronto e o placar (data no pacote 2002-07-04, na linha 2002-08-04) -> 2002-07-04
+- datas_corrigidas.csv: Sampaio Corrêa x Moto Club achado pelo confronto e o placar (data no pacote 2002-07-21, na linha 2002-08-14) -> 2002-07-21
 - 2 datas corrigidas (datas_corrigidas.csv; ex.: Santa Inês x Moto Club 2002-08-04 -> 2002-07-04, página da RSSSF (1ª fase, [Jul 4]); o ogol não tem o jogo e a junção dava a data do jogo da fase final)
 
 ### 2003
@@ -1084,7 +1085,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Moto Club won the 2nd stage / -: Lago Verde tabela [18, 5, 4, 9, 16, 24] jogos [18, 5, 4, 9, 16, 25] — há jogo do clube sem conferência no ogol
 - mando invertido no ogol — RSSSF Sampaio Corrêa 4-2 Maranhão, ogol Maranhão 2-4 Sampaio Corrêa (2004-07-04); fica a RSSSF
 - mando da RSSSF trocado pelo do ogol (a página escreve as partidas de Moto Club x Lago Verde na First Phase sempre na mesma ordem) — ogol Lago Verde 1-3 Moto Club (2004-07-07)
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Viana x Caxiense, ogol 2004-04-01); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Viana 2-1 Caxiense: RSSSF 2004-05-01, ogol 2004-04-01; fica a da RSSSF
 - vice pela Wikipédia: Sampaio Corrêa (Wikipédia e Futebol Nacional (Sampaio Corrêa); o 2º da tabela é o São Bento)
 
 ### 2005
@@ -1098,7 +1099,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Primeira fase / -: Comerciário tabela [7, 1, 2, 4, 4, 8] jogos [14, 2, 4, 8, 10, 22] — a tabela conta 7 jogos e as fontes trazem 14
 - tabela publicada x jogos — Primeira fase / -: Americano-MA tabela [7, 0, 2, 5, 5, 14] jogos [14, 3, 2, 9, 15, 23] — a tabela conta 7 jogos e as fontes trazem 14
 - tabela publicada x jogos — Fase final / -: Moto Club tabela [14, 9, 2, 3, 22, 12] jogos [23, 15, 3, 5, 38, 22] — a tabela conta 14 jogos e as fontes trazem 23
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Imperatriz x Sampaio Corrêa, ogol 2005-01-05); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Imperatriz 1-1 Sampaio Corrêa: RSSSF 2005-05-05, ogol 2005-01-05; fica a da RSSSF
 - adversário diferente no ogol — RSSSF Santa Inês 3-2 Sampaio Corrêa, ogol Santa Inês 3-2 Moto Club (2005-05-08); fica a RSSSF
 
 ### 2006
@@ -1123,17 +1124,24 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - mando invertido no ogol — RSSSF Nacional-MA 1-1 Moto Club, ogol Moto Club 1-1 Nacional-MA (2008-08-10); fica a RSSSF
 - mando invertido no ogol — RSSSF Itinga 2-1 Imperatriz, ogol Imperatriz 1-2 Itinga (2008-08-17); fica a RSSSF
 - placar diferente no ogol — Itinga x Bacabal (2008-06-15): RSSSF 1-0, ogol 2-0; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 8 jogos (ex.: Luminense x Chapadinha, ogol 2008-07-17); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos, com o Futebol Nacional dando a do ogol (ex.: Maranhão x Bacabal, ogol 2008-10-02); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Luminense 2-1 Chapadinha: RSSSF 2008-06-17, ogol 2008-07-17; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Sampaio Corrêa 1-2 Moto Club: RSSSF 2008-08-14, ogol 2008-08-28; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Moto Club 1-2 Sampaio Corrêa: RSSSF 2008-08-28, ogol 2008-08-14; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Itinga 0-1 Sampaio Corrêa: RSSSF 2008-09-28, ogol 2008-09-21; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Nacional-MA 1-0 Bacabal: RSSSF 2008-09-28, ogol 2008-09-21; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Moto Club 1-1 Maranhão: RSSSF 2008-09-28, ogol 2008-09-21; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Imperatriz 2-3 São José-MA: RSSSF 2008-09-28, ogol 2008-09-21; fica a da RSSSF
 - jogo só no ogol, incluído em SECOND STAGE:: Chapadinha 1-1 Imperatriz (2008-09-28)
 - Segunda fase: Sampaio Corrêa -1 ponto(s) (tabela da página: 14 pontos com 4 V e 3 E; punição ou bônus)
 
 ### 2009
 
 - tabela publicada x jogos — Primeira fase / Grupo A: Sampaio Corrêa tabela [4, 2, 2, 0, 7, 3] jogos [8, 5, 2, 1, 14, 4] — a tabela conta 4 jogos e as fontes trazem 8
-- tabela publicada x jogos — Primeira fase / Grupo A: São José-MA tabela [4, 2, 2, 0, 5, 3] jogos [9, 3, 4, 2, 13, 14] — a tabela conta 4 jogos e as fontes trazem 9
+- tabela publicada x jogos — Primeira fase / Grupo A: São José-MA tabela [4, 2, 2, 0, 5, 3] jogos [8, 2, 4, 2, 11, 13] — a tabela conta 4 jogos e as fontes trazem 8
 - tabela publicada x jogos — Primeira fase / Grupo A: Maranhão tabela [4, 2, 1, 1, 5, 2] jogos [8, 4, 1, 3, 11, 7] — a tabela conta 4 jogos e as fontes trazem 8
 - tabela publicada x jogos — Primeira fase / Grupo A: IAPE tabela [4, 0, 2, 2, 4, 6] jogos [8, 2, 3, 3, 9, 12] — a tabela conta 4 jogos e as fontes trazem 8
-- tabela publicada x jogos — Primeira fase / Grupo A: Moto Club tabela [4, 0, 1, 3, 3, 11] jogos [9, 1, 2, 6, 9, 19] — a tabela conta 4 jogos e as fontes trazem 9
+- tabela publicada x jogos — Primeira fase / Grupo A: Moto Club tabela [4, 0, 1, 3, 3, 11] jogos [8, 1, 2, 5, 8, 17] — a tabela conta 4 jogos e as fontes trazem 8
 - tabela publicada x jogos — Primeira fase / Grupo A: Maranhão tabela [4, 2, 1, 1, 5, 2] jogos [4, 2, 1, 1, 6, 2] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / Grupo B: JV Lideral tabela [4, 4, 0, 0, 12, 4] jogos [8, 6, 1, 1, 20, 9] — a tabela conta 4 jogos e as fontes trazem 8
 - tabela publicada x jogos — Primeira fase / Grupo B: Imperatriz tabela [4, 2, 1, 1, 4, 2] jogos [8, 2, 4, 2, 5, 6] — a tabela conta 4 jogos e as fontes trazem 8
@@ -1145,13 +1153,13 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Primeira fase / Grupo A: Sampaio Corrêa tabela [4, 3, 0, 1, 7, 1] jogos [8, 5, 2, 1, 14, 4] — a tabela conta 4 jogos e as fontes trazem 8
 - tabela publicada x jogos — Primeira fase / Grupo A: IAPE tabela [4, 2, 1, 1, 5, 6] jogos [8, 2, 3, 3, 9, 12] — a tabela conta 4 jogos e as fontes trazem 8
 - tabela publicada x jogos — Primeira fase / Grupo A: Maranhão tabela [4, 2, 0, 2, 5, 5] jogos [8, 4, 1, 3, 11, 7] — a tabela conta 4 jogos e as fontes trazem 8
-- tabela publicada x jogos — Primeira fase / Grupo A: Moto Club tabela [4, 1, 1, 2, 5, 6] jogos [9, 1, 2, 6, 9, 19] — a tabela conta 4 jogos e as fontes trazem 9
-- tabela publicada x jogos — Primeira fase / Grupo A: São José-MA tabela [4, 0, 2, 2, 6, 10] jogos [9, 3, 4, 2, 13, 14] — a tabela conta 4 jogos e as fontes trazem 9
+- tabela publicada x jogos — Primeira fase / Grupo A: Moto Club tabela [4, 1, 1, 2, 5, 6] jogos [8, 1, 2, 5, 8, 17] — a tabela conta 4 jogos e as fontes trazem 8
+- tabela publicada x jogos — Primeira fase / Grupo A: São José-MA tabela [4, 0, 2, 2, 6, 10] jogos [8, 2, 4, 2, 11, 13] — a tabela conta 4 jogos e as fontes trazem 8
 - tabela publicada x jogos — Primeira fase / Grupo A: Sampaio Corrêa tabela [4, 3, 0, 1, 7, 1] jogos [8, 5, 2, 1, 14, 4] — a tabela conta 4 jogos e as fontes trazem 8
 - tabela publicada x jogos — Primeira fase / Grupo A: IAPE tabela [4, 2, 1, 1, 5, 6] jogos [8, 2, 3, 3, 9, 12] — a tabela conta 4 jogos e as fontes trazem 8
 - tabela publicada x jogos — Primeira fase / Grupo A: Maranhão tabela [4, 2, 0, 2, 5, 5] jogos [8, 4, 1, 3, 11, 7] — a tabela conta 4 jogos e as fontes trazem 8
-- tabela publicada x jogos — Primeira fase / Grupo A: Moto Club tabela [4, 1, 1, 2, 5, 6] jogos [9, 1, 2, 6, 9, 19] — a tabela conta 4 jogos e as fontes trazem 9
-- tabela publicada x jogos — Primeira fase / Grupo A: São José-MA tabela [4, 0, 2, 2, 6, 10] jogos [9, 3, 4, 2, 13, 14] — a tabela conta 4 jogos e as fontes trazem 9
+- tabela publicada x jogos — Primeira fase / Grupo A: Moto Club tabela [4, 1, 1, 2, 5, 6] jogos [8, 1, 2, 5, 8, 17] — a tabela conta 4 jogos e as fontes trazem 8
+- tabela publicada x jogos — Primeira fase / Grupo A: São José-MA tabela [4, 0, 2, 2, 6, 10] jogos [8, 2, 4, 2, 11, 13] — a tabela conta 4 jogos e as fontes trazem 8
 - tabela publicada x jogos — Primeira fase / Grupo B: Nacional-MA tabela [4, 2, 2, 0, 6, 3] jogos [8, 3, 3, 2, 10, 9] — a tabela conta 4 jogos e as fontes trazem 8
 - tabela publicada x jogos — Primeira fase / Grupo B: JV Lideral tabela [4, 2, 1, 1, 8, 5] jogos [8, 6, 1, 1, 20, 9] — a tabela conta 4 jogos e as fontes trazem 8
 - tabela publicada x jogos — Primeira fase / Grupo B: Bacabal tabela [4, 2, 1, 1, 6, 3] jogos [8, 2, 3, 3, 9, 10] — a tabela conta 4 jogos e as fontes trazem 8
@@ -1167,10 +1175,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Fase final / -: JV Lideral tabela [22, 15, 4, 3, 48, 20] jogos [22, 15, 4, 3, 48, 21] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase final / -: Imperatriz tabela [10, 3, 4, 3, 9, 11] jogos [10, 3, 4, 3, 8, 10] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase final / -: Itinga tabela [8, 0, 3, 5, 7, 17] jogos [8, 0, 3, 5, 6, 16] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- placar diferente no ogol — Moto Club x São José-MA (2009-04-24): RSSSF 1-2, ogol 2-2; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Moto Club x São José-MA, ogol 2009-04-24); fica a do ogol
-- jogo só no ogol, incluído em First Phase / Group A (Capital): Moto Club 1-2 São José-MA (2009-02-19)
-- só na RSSSF (não achado no ogol): Moto Club 2-2 São José-MA (2009-04-23)
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Moto Club 1-2 São José-MA: RSSSF 2009-03-05, ogol 2009-02-19; fica a da RSSSF
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, JV Lideral
 
 ### 2010
@@ -1305,7 +1310,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Segunda fase / -: Bacabal tabela [8, 4, 1, 3, 17, 10] jogos [10, 5, 1, 4, 19, 12] — a tabela conta 8 jogos e as fontes trazem 10
 - tabela publicada x jogos — Segunda fase / -: Cordino tabela [8, 4, 1, 3, 13, 11] jogos [10, 4, 1, 5, 13, 14] — a tabela conta 8 jogos e as fontes trazem 10
 - placar diferente no ogol — Bacabal x SE Balsas FC (2013-04-21): RSSSF 4-0, ogol 4-1; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 2 jogos (ex.: Cordino x Bacabal, ogol 2013-04-12); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Cordino 1-3 Bacabal: RSSSF 2013-04-07, ogol 2013-04-12; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Sampaio Corrêa 2-1 São José-MA: RSSSF 2013-04-07, ogol 2013-04-12; fica a da RSSSF
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Maranhão
 
 ### 2014
@@ -1414,9 +1420,11 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2022
 
 - 6 tabelas da página com um jogo por clube (retrato parcial de mata-mata) ficam fora da conferência
-- placar diferente no ogol — IAPE x Cordino (2022-04-10): RSSSF 1-0, ogol 0-3; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: IAPE x Cordino, ogol 2022-04-10); fica a do ogol
+- jogo só no ogol, incluído em Second Stage - Final: IAPE 0-3 Cordino (2022-04-10)
+- só na RSSSF (não achado no ogol): IAPE 1-0 Cordino (2022-03-16)
+- datas_corrigidas.csv: IAPE x Cordino achado pelo confronto e o placar (data no pacote 2022-03-16, na linha 2022-04-10) -> 2022-03-16
 - 1 datas corrigidas (datas_corrigidas.csv; ex.: IAPE x Cordino 2022-04-10 -> 2022-03-16, Futebol Nacional (dois jogos do confronto no mesmo dia); 1ª fase do 2º turno)
+- 1 jogo(s) repetido(s) tirado(s) (o mesmo jogo duas vezes)
 - rebaixados pelo nome escrito no texto da página: Juventude-MA, Tuntum
 
 ### 2023

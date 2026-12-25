@@ -339,7 +339,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - mando da RSSSF trocado pelo do ogol (a página escreve as partidas de SERC x Comercial-MS na First Phase sempre na mesma ordem) — ogol Comercial-MS 0-0 SERC (2017-03-11)
 - mando invertido no ogol — RSSSF Comercial-MS 2-3 7 de Setembro-MS, ogol 7 de Setembro-MS 3-2 Comercial-MS (2017-04-09); fica a RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Operário-MS x União-MS, ogol 2017-01-28); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Operário-MS 4-0 União-MS: RSSSF 2017-02-01, ogol 2017-01-28; fica a da RSSSF
 
 ### 2018
 
@@ -347,9 +347,11 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo anulado ou cancelado fica de fora: Costa Rica 0-0 7 de Setembro (2018-03-11) [Cancelled]
 - placar diferente no ogol — URSO Mundo Novo x Operário de Dourados (2018-02-28): RSSSF 0-0, ogol 1-1; fica o da RSSSF
 - placar diferente no ogol — Corumbaense x URSO Mundo Novo (2018-03-07): RSSSF 4-2, ogol 1-2; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 2 jogos (ex.: Novoperário x Comercial-MS, ogol 2018-02-10); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Novoperário 2-2 Comercial-MS: RSSSF 2018-01-24, ogol 2018-02-10; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Corumbaense 1-2 Águia Negra: RSSSF 2018-03-03, ogol 2018-03-08; fica a da RSSSF
 - jogo só no ogol, incluído em First Phase: 7 de Setembro-MS 4-0 URSO Mundo Novo (2018-01-18)
 - só na RSSSF (não achado no ogol): URSO Mundo Novo 1-1 7 de Setembro-MS (2018-02-14)
+- datas_corrigidas.csv: Novoperário x Comercial-MS achado pelo confronto e o placar (data no pacote 2018-01-24, na linha 2018-02-10) -> 2018-01-24
 - 1 datas corrigidas (datas_corrigidas.csv; ex.: Novoperário x Comercial-MS 2018-02-10 -> 2018-01-24, página da RSSSF ("[Jan 24]") e Futebol Nacional (24/01/2018); o ogol dá 10/02, o dia de Operário 4-1 Comercial)
 - 1 jogo(s) repetido(s) tirado(s) (o mesmo jogo duas vezes)
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Operário-MS
@@ -368,7 +370,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2021
 
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 2 jogos (ex.: Novoperário x Dourados AC, ogol 2021-03-06); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Novoperário 0-3 Dourados AC: RSSSF 2021-02-06, ogol 2021-03-06; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Três Lagoas-MS 3-4 Comercial-MS: RSSSF 2021-04-08, ogol 2021-03-26; fica a da RSSSF
 - Fase final: Costa Rica EC -3 ponto(s) (tabela da página: 22 pontos com 8 V e 1 E; punição ou bônus)
 
 ### 2022
