@@ -881,3 +881,43 @@ RC5-155; as outras esperam a sua reconferência.
 - **RC5-175:** edição só com jogos sem placar: "N jogos sem placar (fora das contas)" no lugar de "só a tabela final".
 - Conferido: testar_telas 821 telas (as recarregadas, cro-1, Séries B e C, tah-2, nzl-2, copas e duas de cada outra),
   0 erro. 130 competições no site.
+
+## Agente 1 (25/12/2026): segunda conferência de 24/12 (RC5-176, 180 a 183)
+
+- **RC5-176 (alto, bra-serie-c):** `SEM_ACESSO = {"bra-serie-c": {"1988", "1990", "1992"}}` no gerador: nessas edições
+  ninguém subiu, nem o campeão (SC-005, "promoted: none"). O quadro "Subiram para a Série B" some; o União São João
+  (1988), o Atlético-GO (1990) e a Tuna Luso (1992) aparecem com "Série B" no ano seguinte, sem "subiu". 1981, 1987
+  e 2000 seguem como a fonte. Se o pacote passar a dizer "edição sem acesso", a lista sai do gerador.
+- **RC5-180 (bra-serie-c e tah-2):** quem jogou a divisão de cima no ano seguinte sem acesso na fonte não aparece
+  mais com "ficou": aparece com a divisão do ano seguinte, sem seta, e com a dica "a fonte não dá acesso nesta
+  edição". Também não entra no quadro "Subiram". São 84 linhas na bra-serie-c (as 81 mais os 3 campeões do RC5-176)
+  e 13 na tah-2.
+- **RC5-181:** `movimentos()` não conta mais como participação os jogos `n/p` nem os `abd`. O abandonado que foi
+  repetido entra pelo jogo repetido. São 43 valores em 9 competições, os mesmos da sua conta:
+  - arg-1: 5;
+  - arg-2: 5;
+  - hai-1: 18;
+  - cuw-1: 3;
+  - sur-1: 3;
+  - tah-2: 3;
+  - tri-1: 1;
+  - asa-1: 1;
+  - per-1: 4. A per-1 2020 Carlos Stein agora "caiu para a 2ª" e a 2022 "subiu da 2ª". A Alianza Lima 1928/1930
+    virou "—": em 1929 ela só tem jogos `n/p` no banco.
+
+  Os 6 valores só com W.O. ficam como estão, para conferir.
+- **RC5-182:** o ano vizinho do calendário vale quando é um ano pulado de fato (a temporada 1997/98 já ocupa 1998)
+  ou quando o clube não jogou a edição vizinha da própria competição. Do contrário, vale a edição vizinha. Mudanças:
+  - nzl-1 1997/98 e 1999: 6 clubes voltam para "ficou"/"já estava" (12 valores);
+  - van-2 2014/15: 4 clubes passam de "subiu" para "ficou";
+  - do mesmo tipo: van-2 2016, 2024 e 2024/25, Ifira Black Bird "veio" da 2ª, já que jogou a van-2 anterior.
+
+  Sem a segunda condição, a nzl-1 2022, a tah-2 2009/10 e a Série B de 1980, 1985 e 1992 piorariam. Com ela, nenhum
+  outro valor muda.
+- **RC5-183:** os quadros de "Participantes" agora separam um quadro por divisão: "Caíram da Série B" (nível
+  vizinho) e "Vieram da Série A" (dois níveis ou mais), e o mesmo para "Subiram da", "Subiram para a", "Caíram para a"
+  e "Foram para a". bra-serie-c 1987 Azul: "Vieram da Série A" 15 e "Caíram da Série B" 2.
+- **pur-1 2024 Clausura:** o Guaynabo FC com "—" está certo. Em 2023, quem jogou foi o Guaynabo Gol (PUR1-006), e
+  em 2025 o Guaynabo FC não está no banco.
+- Os dados mudaram em 12 competições (as acima). Nas outras 118, nada mudou. Conferido:
+  testar_telas 447 telas (as mudadas, Séries A e B, Copa do Brasil, pur-1 e duas de cada outra), 0 erro.
