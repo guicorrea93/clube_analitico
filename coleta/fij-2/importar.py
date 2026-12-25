@@ -588,6 +588,16 @@ def gols_autores(texto: str, gm: int, gv: int):
     return casa, fora
 
 
+# artilheiros com as duas fontes da D-75: a lista das zonas da plataforma (sem os playoffs, "Play-off goals don't count") e
+# a Wikipédia (en), que dá a mesma lista (revisão de 24/12/2026, FIJ2-011). 2020 fica fora: a Wikipédia não tem a lista final
+# ("updated match 4 October 2020"). Grafia da plataforma ("Sahil Naresh"; a Wikipédia escreve "Sahil Ranesh")
+ARTILHEIROS: dict[str, list[tuple[str, str, int]]] = {
+    "2024": [("Malakai Tiwa", "Tavua", 8)],
+    "2026": [("Henry Rabuka", "Dreketi", 6), ("Lisala Bonatoba", "Seaqaqa", 6), ("Ratu Dau", "Tavua", 6), ("Sahil Naresh", "Lami", 6)],
+}
+FONTE_ART = "plataforma da federação (as duas zonas, sem os playoffs) + Wikipédia (en)"
+
+
 def _csv(arq: str, cab: list[str], linhas: list[list]) -> None:
     with open(PACOTE / arq, "w", encoding="utf-8", newline="") as f:
         w = csv.writer(f)
@@ -807,7 +817,8 @@ def main() -> None:
                                      "gols_contra", "pontos", "ajuste_pontos", "situacao", "fonte", "observacao"], cl_l)
     _csv("tabelas_publicadas.csv", ["temporada", "fase", "grupo", "posicao", "nome_fonte", "clube", "jogos", "vitorias",
                                     "empates", "derrotas", "gols_pro", "gols_contra", "pontos", "fonte"], tp_l)
-    _csv("artilheiros.csv", ["temporada", "jogador", "clube", "gols", "fonte"], [])
+    _csv("artilheiros.csv", ["temporada", "jogador", "clube", "gols", "fonte"],
+         [[t, j, c, g, FONTE_ART] for t, lista in ARTILHEIROS.items() for j, c, g in lista])
     _csv("conferencia.csv", ["temporada", "jogos", "jogos_esperados", "tabelas_conferidas", "tabelas_divergentes", "gols",
                              "gols_com_autor", "observacao"], co_l)
     clubes_l = []
@@ -857,7 +868,8 @@ def relatorio(resumo, sem, difs, avisos, clubes_l, n_gols_autor) -> None:
            "`data/coleta/fij-2/plataforma/` (`baixar.py`, leitor `plataforma.py`): as zonas de 2019 (Vanua Levu), 2020, 2025 e "
            "2026, com data, hora e estádio; 2024 só para completar hora e estádio dos jogos da RSSSF.",
            "- **Wikipédia em inglês** (`data/coleta/fij-2/wikipedia/`): a matriz de Viti Levu de 2019 (sem datas) e os "
-           "vencedores das zonas desde 2014 (\"Fiji Senior League\"), para conferir o campeão.", "",
+           "vencedores das zonas desde 2014 (\"Fiji Senior League\"), para conferir o campeão; os artilheiros de 2024 e 2026 "
+           "(\"2024 Fiji Senior League\", \"2026 Fiji Senior League\"), a 2ª fonte da lista da plataforma.", "",
            "## Decisões desta coleta", "",
            "- 2003: \"Naitasiri\" = Tailevu Naitasiri e \"Tailevu\" = Tailevu North (a pesquisa não recomendou; a mesma página "
            "escreve \"Tailevu Naitasiri\" no jogo de 12/11, ele estava no 2º nível desde 1982 e os dois Tailevu jogam a zona Sul "
@@ -889,8 +901,8 @@ def relatorio(resumo, sem, difs, avisos, clubes_l, n_gols_autor) -> None:
             "1987-1990, 1992, 1995, 1997, 2000 e 2002: nada.",
             "- Jogos das zonas de 1985, 1986, 1998, 2004-2006, 2014-2017 e 2022 (só tabelas ou nada); parte dos jogos de 1999, "
             "2003, 2007-2010; a zona de Vanua Levu de 2007-2009 (só o vencedor); 2018 só o campeão.",
-            "- Público, cartões e artilheiros (a plataforma tem a lista de artilheiros de cada zona de 2019 a 2026, sem as finais: "
-            "fica para depois); autores dos gols só em alguns mata-matas da RSSSF.", ""]
+            "- Público e cartões; artilheiros só de 2024 e 2026, os anos em que a lista das zonas da plataforma e a Wikipédia "
+            "fecham (D-75); autores dos gols só em alguns mata-matas da RSSSF.", ""]
     RELATORIO.write_text("\n".join(out), encoding="utf-8")
 
 

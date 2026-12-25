@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Jogos:** 433 (427 com placar); **gols:** 2079; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 53; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 17 edições; **tabelas publicadas guardadas para conferência:** 155 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 4fb09f4e0.
+- **No banco:** sim; **último commit do pacote:** 193a0a7bc.
 - **Observação da competição:** O campeonato nacional de Kiribati (Te Runga, desde 1984): torneio entre as seleções das ilhas e dos conselhos de Tarawa, com grupos e mata-mata, parte dos Jogos Nacionais. Uma edição por título da lista da RSSSF (17). Em 2025 jogado por clubes.
 
 ## 2. Edições, fontes e regras
@@ -191,7 +191,6 @@ Regras no próprio `coleta/kir-1/importar.py` (sem arquivo de clubes à parte; o
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/kir-1.md`):
 
-- KIR1-001 (alta) B classificação / C W.O. — 2006, 2017, 2023, 2025: a RSSSF dá o vencedor e às vezes o placar dado: kiri2017 "Abemama w/o Butaritari [Butaritari dns]" (o Abemama é o 3º); kiri06 "Makin w/o Nikunau" (a tabela do grupo conta a vitória do Makin); kiri2023 "Maiana awd Kiritim
 - KIR1-010 (baixa) C notas perdidas — 2004, 2013, 2019, 2025: a RSSSF diz: 2004 "[by default]"; 2013 "[result inferred from footage]"; 2019 "[Makin on pen]" (o jogo fica empatado sem quem passou); 2025 "[as reported on match sheet; included as 5-3 in reported standings]" e "...as 7
 
 ## 10. Arquivos e comandos

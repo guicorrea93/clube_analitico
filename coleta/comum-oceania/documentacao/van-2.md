@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 ## 1. O que temos
 
 - **Edições:** 17, de 2009/10 a 2025/26; 0 sem jogos.
-- **Jogos:** 1067 (1058 com placar); **gols:** 3385; **gols com autor:** 107 (3%); **cartões:** 0.
+- **Jogos:** 1067 (1059 com placar); **gols:** 3386; **gols com autor:** 107 (3%); **cartões:** 0.
 - **Clubes:** 20; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 17 edições; **tabelas publicadas guardadas para conferência:** 149 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 66d93b53.
+- **No banco:** sim; **último commit do pacote:** c930d3c16.
 - **Observação da competição:** 2º nível de Vanuatu, que nunca teve 2ª divisão nacional: a 1ª divisão da liga de Port Vila (PVFA Lik - Premia Divisen; Super League desde 2024/25), que classifica para o campeonato nacional (National Soccer League, VFF Champions League: a van-1), de 2009/10 a 2025/26, uma edição por título da lista de campeões da RSSSF. Campeão o da temporada regular; o Top-4 de 2016 a 2019/20, que dava a vaga na Liga dos Campeões da OFC, é uma fase à parte, fora da tabela. As outras ligas das associações (Luganville e províncias) não têm fonte e ficam de fora; as edições de 1975 a 2009, quando a liga de Port Vila era a 1ª divisão de fato, ficam para depois.
 
 ## 2. Edições, fontes e regras
@@ -43,8 +43,8 @@ linhas do texto puro (rsssf_oce.texto, a partir de 0).
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 15.
-- **Edições com alguma tabela divergente** (1; motivo no relatório, na edição): 2011/12.
+- **Edições em que todas as tabelas fecham com os jogos:** 14.
+- **Edições com alguma tabela divergente** (2; motivo no relatório, na edição): 2011/12, 2018/19.
 - **Edições sem tabela para conferir** (1): 2009/10.
 - **Edições com menos jogos que o esperado:** 2009/10 (27 de 55).
 
@@ -174,9 +174,10 @@ Registradas em `coleta/van-2/explicacoes.py`; cada uma também aparece no relat�
 - **vanuatu09 · 287:** «Moved Match [Mar 2]» → «Round 99 [Mar 2]»: jogo remarcado, de rodada desconhecida (o leitor o punha na 13ª)
 - **vanuatu2018 · 149:** «[Mar 2,3?]» → «[Mar 2 or 3]»: dois dias possíveis: os jogos ficam sem data, com "data: 2 ou 3/03" na observação (antes ficavam com 02/03)
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 2)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 3)
 
 - **ogol · 1977244:** ({}, 'o ogol dá 4-0; a tabela da RSSSF conta 3-0 (o Spirit 08 com 18 gols pró e o Teouma com 36 contra)')
+- **vanuatu2019 · 171:** ({'gm': 0, 'gv': 1, 'especial': '', 'data': '2019-03-30', 'nota': ''}, 'placar e data do ogol (jogo 6893651, rodada 14); a RSSSF dá só quem venceu, em "[Feb 9?]", e a tabela dela conta o jogo sem os gols')
 - **vanuatu2018 · 154:** ({'gm_of': 0, 'gv_of': 3}, 'W.O. dado ao Shepherds United por 0-3, não 0-1: a decisão de 17/04 deu 0-1 e a de 17/05 mudou para 0-3 (regulamento), o que deu o título ao Tupuji Imere no saldo (nota da página; a tabela final conta o 0-3)')
 
 ### Divergências entre fontes já explicadas (`EXPLICACOES`, 1)
@@ -215,13 +216,6 @@ Uso: clube(nome, ano) -> nome de exibição (ou None).
 - A 1ª liga de Port Vila (Premia Divisen; Super League desde 2024/25) como 2º nível, 2009/10-2025/26 (17 edições); o Top-4 de 2016-2019/20 como fase à parte; as edições de 1975-2009 ficam para a fase 4.
 - 2009/10 com 27 dos 55 jogos e 2011/12 só com a tabela (limite da RSSSF).
 - Siaraga Port Vila separado do Siaraga de Luganville (van-1): confirmar; sem segunda fonte do campeão (o ogol 1748 não foi baixado; a Wikipédia tem títulos trocados).
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/van-2.md`):
-
-- VAN2-001 (media) B rebaixados — 2012/13: RSSSF vanuatu2013 (linhas 22-32): a tabela final de 2012/13 não escreve "Relegated" nem traz nota; RSSSF vanuatu2014 (linhas 333-441): o Seveners United joga a "PVFA Lik - Fes Divisen 2013/14" (a 2ª de Port Vila) e lider
-- VAN2-002 (media) C jogos (edição sem jogos) — 2011/12: ogol, "Liga Vanuatu" (1748), edição 33111 ("TVL Premia Divisen 2011-2012"): os 56 jogos, de 29/09/2011 a 17/03/2012 (revisao/VAN2/ogol_33111.csv). A soma deles dá a tabela da RSSSF em 6 dos 8 clubes; Spirit 08 (19-20 x 1
-- VAN2-003 (baixa) B classificação (ordem) — 2022/23: RSSSF vanuatu2023 (linhas 203-204): a página põe o Erakor (26) à frente do Mauriki (27), sem nota de punição; os jogos do pacote fecham com a tabela (Erakor 26, Mauriki 27). É erro de ordem da página, não de pontos | SUG
-- VAN2-004 (baixa) C W.O. (bt/lt) — 2009/10; 2018/19: RSSSF vanuatu09 e vanuatu2019 (linha 171, "Tupuji Imere lt Galaxy", e a nota "[*] missing goals of match round 14"): jogos disputados, placar desconhecido; o ogol dá o de 2018/19 como Tupuji Imere 0-1 ABM Galaxy em 30/03
 
 ## 10. Arquivos e comandos
 

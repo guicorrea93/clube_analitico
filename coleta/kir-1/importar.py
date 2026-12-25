@@ -42,7 +42,7 @@ FASES = [(r"^(1/8 Final|Qualifying Knock-Outs)", R16), (r"^Quarterfinals", QF), 
 SEM_DATA = {(2013, T3): "data desconhecida (entre 03 e 05/10/2013: depois das semifinais e até a final)"}
 # notas da RSSSF que viram observação (KIR1-010)
 NOTA_PT = [(r"^(\S.*?) on pen$", r"o \1 passou nos pênaltis"), (r"^by default$", "decidido por W.O. (\"by default\")"),
-           (r"^result inferred from footage$", "placar tirado do vídeo do jogo (\"result inferred from footage\")"),
+           (r"^result inferred from footage\b.*$", "placar tirado do vídeo do jogo (\"result inferred from footage\")"),
            (r"^as reported on match sheet; included as (\d+-\d+) in reported standings$",
             r"placar da súmula; a tabela publicada conta \1")]
 # ano -> (página, linha inicial, linha final), linhas de rsssf_oce.texto

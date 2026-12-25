@@ -12,7 +12,7 @@ Gerado por `python coleta/fij-2/importar.py`. Pacote em `data/coleta/fij-2/pacot
 
 - **RSSSF** (as páginas da fij-1, `data/coleta/fij-1/rsssf/`): a seção do 2º nível de cada temporada (trechos em `EDICOES`, linhas de `rsssf_oce.texto`).
 - **Plataforma de resultados da federação** (fijifootball.com.fj) **e da OFC** (oceaniafootball.com), em `data/coleta/fij-2/plataforma/` (`baixar.py`, leitor `plataforma.py`): as zonas de 2019 (Vanua Levu), 2020, 2025 e 2026, com data, hora e estádio; 2024 só para completar hora e estádio dos jogos da RSSSF.
-- **Wikipédia em inglês** (`data/coleta/fij-2/wikipedia/`): a matriz de Viti Levu de 2019 (sem datas) e os vencedores das zonas desde 2014 ("Fiji Senior League"), para conferir o campeão.
+- **Wikipédia em inglês** (`data/coleta/fij-2/wikipedia/`): a matriz de Viti Levu de 2019 (sem datas) e os vencedores das zonas desde 2014 ("Fiji Senior League"), para conferir o campeão; os artilheiros de 2024 e 2026 ("2024 Fiji Senior League", "2026 Fiji Senior League"), a 2ª fonte da lista da plataforma.
 
 ## Decisões desta coleta
 
@@ -114,4 +114,4 @@ Gerado por `python coleta/fij-2/importar.py`. Pacote em `data/coleta/fij-2/pacot
 
 - 1982, 1984, 1991, 1993, 1994, 1996, 2001, 2011 e 2012: só se sabe quem jogou a repescagem (fora); 1977-1981, 1983, 1987-1990, 1992, 1995, 1997, 2000 e 2002: nada.
 - Jogos das zonas de 1985, 1986, 1998, 2004-2006, 2014-2017 e 2022 (só tabelas ou nada); parte dos jogos de 1999, 2003, 2007-2010; a zona de Vanua Levu de 2007-2009 (só o vencedor); 2018 só o campeão.
-- Público, cartões e artilheiros (a plataforma tem a lista de artilheiros de cada zona de 2019 a 2026, sem as finais: fica para depois); autores dos gols só em alguns mata-matas da RSSSF.
+- Público e cartões; artilheiros só de 2024 e 2026, os anos em que a lista das zonas da plataforma e a Wikipédia fecham (D-75); autores dos gols só em alguns mata-matas da RSSSF.

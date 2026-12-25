@@ -6,9 +6,9 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 
 - **Edições:** 26, de 1985 a 2026; 3 sem jogos.
 - **Jogos:** 526 (522 com placar); **gols:** 1617; **gols com autor:** 17 (1%); **cartões:** 0.
-- **Clubes:** 18; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
+- **Clubes:** 18; **artilheiros:** 2 edições com artilheiro (5 linhas, com empates).
 - **Classificação final:** 26 edições; **tabelas publicadas guardadas para conferência:** 207 linhas.
-- **No banco:** sim; **último commit do pacote:** c930d3c16.
+- **No banco:** sim; **último commit do pacote:** fe0dc4e07.
 - **Observação da competição:** 2º nível da liga dos distritos de Fiji (Senior Division, Premier League (Second Level), Premier Division e, desde 2015, Senior League), nos 26 anos com fonte entre 1985 e 2026: as zonas regionais (Norte, Oeste e Sul; Viti Levu e Vanua Levu) são os grupos da 1ª fase, e o campeão sai da final entre os campeões das zonas (ou de um triangular/quadrangular). Até 2012 o campeão jogava a repescagem com o último da 1ª divisão (fora da competição, só na observação); desde 2014 sobe direto. Jogos completos em 2013 e de 2019 a 2026 (menos 2022); RSSSF, a plataforma de resultados da federação e da OFC e a Wikipédia.
 
 ## 2. Edições, fontes e regras

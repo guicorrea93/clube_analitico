@@ -514,7 +514,7 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
                 if "]" not in s and (extra := _continuacao(linhas, i)):   # a nota segue nas linhas de baixo, até o "]" (RC5-139)
                     s = s + " " + " ".join(extra)
                     pular.update(range(i + 1, i + 1 + len(extra)))
-                ult_jogo.nota = (ult_jogo.nota + " " + s.strip("[] ").split("]")[0].strip()).strip()
+                ult_jogo.nota = "; ".join(x for x in (ult_jogo.nota, s.strip("[] ").split("]")[0].strip()) if x)
                 ult_l = i
                 continue
             if (a := _autores(l)):
@@ -644,7 +644,7 @@ def _continuados(jogos: list[Jogo]) -> None:
 _MATA_MATA = {"Oitavas de final", "Quartas de final", "Semifinal", "Final", "Desempate do título", "Desempate do 2º lugar",
               "Desempate do rebaixamento"}
 _NOTA_KW = re.compile(r"suspend|abandon|award|won the points|annul|not played|replay|forfeit|walk ?over|deducted|lost the points|"
-                      r"interrupt|continued|postponed|finished at|played (at|on)|was given|protest|ineligible|fielded|fielding", re.I)
+                      r"interrupt|continued|postponed|finished at|played (at|on)|was given|protest|ineligible|fielded|fielding|inferred|footage", re.I)
 
 
 def oficial(j: Jogo) -> None:

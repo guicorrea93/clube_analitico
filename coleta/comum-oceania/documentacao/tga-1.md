@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Jogos:** 237 (235 com placar); **gols:** 1147; **gols com autor:** 3 (0%); **cartões:** 0.
 - **Clubes:** 46; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 42 edições; **tabelas publicadas guardadas para conferência:** 75 linhas.
-- **No banco:** sim; **último commit do pacote:** 4fb09f4e.
+- **No banco:** sim; **último commit do pacote:** 4fb09f4e0.
 - **Observação da competição:** 1ª divisão de Tonga: o campeonato de clubes da federação (Lion Shield e A Grade nos anos 1970 e 1980; Tongatapu Inter Club Championship de 1984 a 1991; Tonga Club Championship nos anos 1990; Major League desde 2002), de 1969/70 a 2025, uma edição por título, como na lista de campeões da RSSSF (os anos sem campeão conhecido e os não disputados não entram; 1971/72 tem o título dividido e 1991 o campeão desconhecido: ficam sem campeão). Quase sempre só o campeão ou parte dos jogos; jogos completos da liga em 2013, 2021 e 2022.
 
 ## 2. Edições, fontes e regras
@@ -221,7 +221,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2019: 8 clubes, três turnos; o Veitongo ganhou os 21 jogos; a RSSSF só tem parte dos jogos; a tabela final só com o saldo de gols
 - 2021: a Premier League da 2ª etapa: 8 clubes, turno único, e playoff de todos (o 1º direto às semifinais); o Fahefa desistiu depois do 1º jogo (o resto foi dado 0-3); fora a 1ª etapa (24 clubes de todas as divisões, que serviu para separar as divisões); o playoff só com o vencedor na RSSSF, salvo as quartas de final (sem placar nas semifinais, no 3º lugar e na final)
 - 2022: fase regular (8 clubes, turno único; o Popua foi excluído depois de 3 W.O.) e mata-mata (o 1º direto às semifinais); faltam as semifinais na RSSSF; a final só com o vencedor (o placar vem do Oceania Football Center)
-- 2023: fase regular (7 clubes, turno e returno; o Fasi moe Afi desistiu antes de jogar) e mata-mata dos 4 primeiros; a fase regular só com a ordem na RSSSF (os números só do 1º, o Navutoka: 14 vitórias em 14 jogos)
+- 2023: fase regular (7 clubes, turno e returno; o Fasi moe Afi desistiu antes de jogar) e mata-mata dos 4 primeiros; a fase regular com 36 jogos da plataforma de resultados da federação (Comet), incompleta (o Navutoka tem 9 dos 14; a RSSSF só dá a ordem e os números do 1º, o Navutoka: 14 vitórias em 14 jogos); os W.O. ("WBD") contra o Fasi moe Afi, que desistiu antes de jogar, ficam fora, menos o 3-0 do Lotoha'apai United, provável placar dado (revisão de 24/12/2026, RC5-169)
 - 2025: fica o campeão da RSSSF e da Wikipédia; a federação fala em temporada "2024-25" e no título da "Senior Men's Division" da Major League; só o campeão na RSSSF
 
 ## 6. Campeões, rebaixados e ajustes de pontos
@@ -381,9 +381,7 @@ Uso: clube(nome, ano) -> nome de exibição (ou None).
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/tga-1.md`):
 
-- TGA1-001 (media) B campeão / D-07 — 1971/72: título dividido entre Kolofo'ou, Veitongo A e Ngele'ia (RSSSF tongachamp: "(shared)", e conta o título para os três: "9 Ngele'ia [one title shared]"; Wikipédia de: "(geteilt)"). A D-07 manda registrar o título dividido c
-- TGA1-002 (baixa) C jogos (cobertura) — 2023: a plataforma de resultados da TFA (Comet, no site da Fiji FA) tem a fase regular de 2023 ("TFA Major League 2023 - Round Robin"): 42 jogos marcados, 35 com placar (o Fasi mo e Afi aparece com W.O. nas primeiras rodadas);
-- TGA1-003 (baixa) B classificação — 2022: RSSSF tonga2022: "-.Popua 7 0 0 7 0-37 0" e "Popua were excluded after three successive forfeits"; a "Final Ranking" tem só 7 clubes | SUGESTÃO: escolher uma das duas e alinhar o texto (o costume das outras ligas é o exc
+- RC5-169 (baixa) C observação / fontes — 2023: Depois do TGA1-002 (4fb09f4e) a observação e as fontes da edição não falam dos jogos da plataforma; o Fasi moe Afi aparece em 1 jogo (Lotoha'apai 3-0, 'awd') e os outros 2 W.O. dele ficam fora, sem explicação na edição |
 
 ## 10. Arquivos e comandos
 

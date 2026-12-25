@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Jogos:** 1068 (1064 com placar); **gols:** 6336; **gols com autor:** 9 (0%); **cartões:** 0.
 - **Clubes:** 40; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 30 edições; **tabelas publicadas guardadas para conferência:** 253 linhas.
-- **No banco:** sim; **último commit do pacote:** 4fb09f4e.
+- **No banco:** sim; **último commit do pacote:** 4fb09f4e0.
 - **Observação da competição:** 1ª divisão da Samoa Americana: a liga da federação (ASFA Soccer League; FFAS Senior League desde 2008, com a Divisão 1 de 2012 a 2015; FFAS National League desde 2016), de 1976 a 2025, uma edição por título, como na lista de campeões da RSSSF (os anos sem campeão conhecido não entram; 2000 tem o título dividido e fica sem campeão). Até 2005 quase só o campeão; jogos completos em 2007, 2009, 2010, de 2012 a 2014 e de 2018 a 2024 (2025 só a tabela).
 
 ## 2. Edições, fontes e regras
@@ -330,14 +330,6 @@ Uso: clube(nome, ano) -> nome de exibição (ou None).
 - 2000: título dividido entre PanSa e Wild Wild West: sem campeão (como a D-31); o Wild Wild West não está entre os 8 participantes que a RSSSF lista.
 - 2016: o grupo inferior não terminou (3 jogos sem placar; a ordem final da RSSSF, sem os números).
 - Cidade (vila) desconhecida de alguns clubes; autores dos gols só no mata-mata de 2018; artilheiros, cartões, estádio e público não coletados.
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/asa-1.md`):
-
-- ASA1-001 (alta) F aba História/Pódio e Por campeonato — 1997, 2000, 2005: RSSSF amsamoa97 = "American Samoa 1996-97"; amsamoa00 = 1999/2000; amsamoa05 = 2004/05; a lista amsamoachamp e a Wikipédia en/de dão os títulos como 1997, 2000 e 2005 | SUGESTÃO: temporada "1996/97", "1999/2000" e "2004/
-- ASA1-002 (media) C jogos (cobertura) — 2025: a plataforma de resultados da FFAS (Comet, no site da Fiji FA) tem os 110 jogos de 2025 com placar e data; os 108 que o script lê somam exatamente a tabela da RSSSF em 8 dos 11 clubes, e os 2 que faltam (PanSa 19-1 Lion 
-- ASA1-003 (baixa) C datas — 2021, 2023, 2024: a plataforma da FFAS dá 16/10/2021, 06/12/2021, 19/08/2023 (os dois da rodada 3), 10/10/2023 (os dois da rodada 11) e 31/08/2024. Nos outros jogos de 2021, 2022 e 2024 (307 de 310) e da fase regular de 2023 as datas bate
-- ASA1-004 (baixa) B formato / C jogos — 2023: a plataforma da FFAS tem a 2ª metade como um returno de todos contra todos (tabela de 20 jogos por clube, a mesma do artigo "2023 FFAS Senior League" da Wikipédia en), mas repete placares em datas diferentes (Vaiala Tong
-- ASA1-005 (media) B campeão / D-07 — 2000: título dividido entre PanSa e Wild Wild West (RSSSF amsamoachamp; Wikipédia en; Wikipédia de: "PanSa East FC und Wild Wild West (geteilt)"). A D-07 manda registrar o título dividido com co_campeao, e a própria coleta Oce
 
 ## 10. Arquivos e comandos
 

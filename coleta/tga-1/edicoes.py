@@ -153,7 +153,10 @@ _ED: list[tuple] = [
     ("2023", 2023, 2023, "TFA Major League 2023", [("tonga2023", 31, 36, SEMI, ""), ("tonga2023", 36, 39, TERCEIRO, ""),
                                                   ("tonga2023", 39, 43, FINAL, "")], P3,
      "fase regular (7 clubes, turno e returno; o Fasi moe Afi desistiu antes de jogar) e mata-mata dos 4 primeiros",
-     "a fase regular só com a ordem na RSSSF (os números só do 1º, o Navutoka: 14 vitórias em 14 jogos)"),
+     "a fase regular com 36 jogos da plataforma de resultados da federação (Comet), incompleta (o Navutoka tem 9 dos 14; a "
+     "RSSSF só dá a ordem e os números do 1º, o Navutoka: 14 vitórias em 14 jogos); os W.O. (\"WBD\") contra o Fasi moe Afi, "
+     "que desistiu antes de jogar, ficam fora, menos o 3-0 do Lotoha'apai United, provável placar dado (revisão de 24/12/2026, "
+     "RC5-169)"),
     ("2025", 2025, 2025, "TFA Major League 2025", [], None,
      "fica o campeão da RSSSF e da Wikipédia; a federação fala em temporada \"2024-25\" e no título da \"Senior Men's "
      "Division\" da Major League", SO),

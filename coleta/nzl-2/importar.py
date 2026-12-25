@@ -275,8 +275,30 @@ OBS_JOGO = {
 }
 
 
+def _autores_nzl1():
+    """O leitor de autores da nzl-1 (as mesmas páginas da RSSSF)."""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("autores_nzl1", AQUI.parent / "nzl-1" / "autores.py")
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    return m
+
+
+AUTORES = _autores_nzl1()
+GOLS: list[list] = []   # linhas do gols.csv
+
+
 def linha_partida(ano, n: int, d: dict) -> list:
     obs = d["obs"] + ([OBS_JOGO[d["fonte_id"]]] if d["fonte_id"] in OBS_JOGO else [])
+    # os autores da RSSSF vão para o gols.csv quando a conta de cada lado fecha com o placar, como na nzl-1 (revisão de
+    # 24/12/2026, NZL2-005); senão, ficam no gols_texto
+    if d.get("gols_texto") and not d["esp"] and d["gm"] is not None and d["fonte_id"].startswith("rsssf:"):
+        g = AUTORES.gols(d["gols_texto"], d["gm"], d["gv"], d["fonte_id"].split(":")[1])
+        if g is not None and not any(x[0].strip().lower() in ("unknown", "?") for lado in g for x in lado):   # autor desconhecido: fica no texto
+            for lado, c in zip(g, (d["m"], d["v"])):
+                for jog, mi, ac, tipo in lado:
+                    GOLS.append([f"{ano}-{n:04d}", c, jog, "" if mi is None else mi, "" if ac is None else ac, tipo, "RSSSF"])
+            d = {**d, "gols_texto": ""}
     return [f"{ano}-{n:04d}", ano, d["fase"], d["grupo"], d.get("rodada") or "", d.get("data", ""), "", d["m"], d["v"],
             "" if d["gm"] is None else d["gm"], "" if d["gv"] is None else d["gv"], "", "", d["esp"],
             d.get("estadio", ""), d["cidade"], "", d["fonte"], d["fonte_id"], d.get("gols_texto", ""), "; ".join(obs)]
@@ -305,6 +327,7 @@ TABELA_FIX = {(1983, "Green Island", "gp", 40): 30, (1985, "East Coast Bays", "g
               (1995, "Tararua United", "gp", 7): 73, (2003, "Mosgiel", "gc", 53): 54, (2001, "Roslyn-Wakari", "d", 11): 12,
               (2008, "Queenstown Rovers", "d", 6): 7, (2008, "Green Island", "d", 8): 9, (2017, "Dunedin Technical", "d", 5): 3,
               (2023, "Northern Rovers", "d", 13): 14, (2023, "Onehunga-Mangere United", "d", 13): 14, (2023, "Metro FC", "d", 15): 16}
+SEM_TABELA_RSSSF = {2008, 2017}   # anos em que a RSSSF não tem a tabela: só os jogos conferem (revisão de 24/12/2026)
 _COL_TP = {"j": 6, "v": 7, "e": 8, "d": 9, "gp": 10, "gc": 11, "pts": 12}
 
 
@@ -315,7 +338,8 @@ def corrige_tabela(tp_l: list[list]) -> None:
             k = _COL_TP[campo]
             if r[0] == a and r[5] == c and r[k] == errado:
                 r[k] = certo
-                r[13] = f"{r[13]}; corrigido: {campo} {errado} -> {certo} (erro de digitação no Ultimate NZ Soccer; a RSSSF e os jogos dão {certo})"
+                quem = "os jogos dão" if a in SEM_TABELA_RSSSF else "a RSSSF e os jogos dão"
+                r[13] = f"{r[13]}; corrigido: {campo} {errado} -> {certo} (erro de digitação no Ultimate NZ Soccer; {quem} {certo})"
                 usados.add((a, c, campo, errado))
     falta = set(TABELA_FIX) - usados
     assert not falta, falta
@@ -392,7 +416,7 @@ RSSSF_PLAYOFF = {
            (F_ZONA, "Southern", "nz00.html", 1604, 1609, "final da zona Sul (jogo único) entre o 2º da Mainland Premier League "
             "(o Halswell United, 1º, desistiu por falta de dinheiro) e o 1º da Football South Premier League"),
            (F_NAC, "", "nz00.html", 348, 356, "série entre os campeões das três zonas, toda no Memorial Park, Palmerston North"),
-           (F_NAC2, "", "nz00.html", 357, 358, "o vencedor da série contra o último da liga nacional (Metro), no North Harbour "
+           (F_NAC2, "", "nz00.html", 357, 360, "o vencedor da série contra o último da liga nacional (Metro), no North Harbour "
             "Stadium, Albany (Auckland), antes da final da liga nacional")],
     2001: [(F_ZONA, "Central", "nz01.html", 1047, 1054, "final da zona Central (ida e volta) entre o 2º da Central Federation "
             "League (o Napier City Rovers B, 1º, não podia subir) e o 1º da Capital Premier League"),
@@ -839,7 +863,8 @@ def nova(ano: int, L: dict, hon: dict, avisos: list[str], alinhados: list[str], 
     if any(f == F_ZONA for f, _ in grupos):
         formato += " + finais de zona"
     if any(f == F_NAC for f, _ in grupos):
-        formato += f" + série de acesso ({len(cl_ed)} clubes)" + (" + jogo com o último da liga nacional"
+        n_serie = len({x for d in jogos if d["fase"] == F_NAC for x in (d["m"], d["v"])})   # com o último da NSL (2002)
+        formato += f" + série de acesso ({n_serie} clubes)" + (" + jogo com o último da liga nacional"
                                                                   if any(f == F_NAC2 for f, _ in grupos) else "")
     obs = "campeões regionais: " + ", ".join(f"{gr} {c}" if (ano, gr) not in SEM_TITULO else
                                             f"{gr} sem título (1º: {c})" for gr, c in camp_reg)
@@ -869,7 +894,7 @@ def nova(ano: int, L: dict, hon: dict, avisos: list[str], alinhados: list[str], 
             esperados += sum(r["j"] for r in g["tab"]) // 2
         elif g["jogos"]:
             esperados += len(g["jogos"])
-    L["co"].append([ano, len(jogos), "", conf, diverg, gols, 0,
+    L["co"].append([ano, len(jogos), "", conf, diverg, gols, sum(1 for g in GOLS if g[0].startswith(f"{ano}-")),
                     ("tabela sem os jogos: " + ", ".join(sem_jogos) if sem_jogos else "") +
                     (f"; esperados {esperados} pelas tabelas publicadas" if esperados else "")])
     resumo.append((ano, len(jogos), gols, camp or "-", vice or "-", formato, dict(camp_reg), sem_jogos))
@@ -1129,8 +1154,9 @@ def main() -> None:
             formato += " + " + ("playoff da Southern League (4 clubes)" if (F_SUL, "Southern League (playoff)") in grupos
                                 else "final da Southern League (ida e volta)")
         if ano in PLAYOFF:
+            n_po = len({x for d in jogos if d["fase"] == F_NAC for x in (d["m"], d["v"])})   # com o último da NSL (1971-1975)
             formato += " + playoff de acesso à NSL" + (" (ida e volta e desempate)" if ano == 1972 else
-                                                       f" ({len(cl_ed)} clubes)")
+                                                       f" ({n_po or len(cl_ed)} clubes)")
         if not campeoes_reg.get("Southern"):
             raise AssertionError(("sem campeão da Southern", ano))
         obs = "campeões regionais: " + ", ".join(f"{nome_regiao(r)} {campeoes_reg[r]}" for r in REGIOES)
@@ -1174,7 +1200,7 @@ def main() -> None:
     _csv("partidas.csv", ["id", "temporada", "fase", "grupo", "rodada", "data", "hora", "mandante", "visitante", "gols_mandante",
                           "gols_visitante", "penaltis_mandante", "penaltis_visitante", "resultado_especial", "estadio", "cidade",
                           "publico", "fonte", "fonte_id", "gols_texto", "observacao"], pa_l)
-    _csv("gols.csv", ["partida_id", "clube", "jogador", "minuto", "acrescimo", "tipo", "fonte"], [])
+    _csv("gols.csv", ["partida_id", "clube", "jogador", "minuto", "acrescimo", "tipo", "fonte"], GOLS)
     _csv("cartoes.csv", ["partida_id", "clube", "jogador", "minuto", "acrescimo", "cor", "fonte"], [])
     _csv("classificacao_final.csv", ["temporada", "posicao", "clube", "jogos", "vitorias", "empates", "derrotas", "gols_pro",
                                      "gols_contra", "pontos", "ajuste_pontos", "situacao", "fonte", "observacao"], cl_l)
@@ -1261,7 +1287,8 @@ def main() -> None:
             "## Conferência (tabela publicada x tabela dos jogos; quadro de honra)", "",
             *([f"- {x}" for x in avisos] or ["- tudo confere"]), "",
             "## O que não deu para coletar", "",
-            "- Datas, rodadas, autores dos gols e público (a matriz só tem o placar); os jogos das tabelas sem matriz; o "
+            "- Datas, rodadas, autores dos gols e público (a matriz só tem o placar; os autores só nos playoffs de 2000-2002, da "
+            "RSSSF, 13 jogos no gols.csv e 3 só no texto); os jogos das tabelas sem matriz; o "
             "playoff de acesso de 1983-1985 e 1991 (sem os jogos na fonte); o playoff da Southern League de 1972 (que é "
             "da Div Two).",
             "- Partes 2 a 4: a Canterbury Premier League e a Nelson Premiership de 2022 e 2026 (sem tabela nem jogos na "

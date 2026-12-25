@@ -39,7 +39,9 @@ PLATAFORMA = {
     "2026-vanua-levu": FFA + "extra-senior-league-2026-vanua-levu--2729716897",
     "2026-final": FFA + "extra-senior-league-2026-playoff-2732140389",
 }
-WIKI = {"senior": "Fiji Senior League", "sl2019": "2019 Fiji Senior League"}
+WIKI = {"senior": "Fiji Senior League", "sl2019": "2019 Fiji Senior League",
+        # a 2ª fonte dos artilheiros (D-75), com a lista da plataforma (revisão de 24/12/2026, FIJ2-011)
+        "sl2024": "2024 Fiji Senior League", "sl2026": "2026 Fiji Senior League"}
 
 
 def main() -> None:

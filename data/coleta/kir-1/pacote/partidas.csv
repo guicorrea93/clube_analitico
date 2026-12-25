@@ -210,7 +210,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-0049,2013,Semifinal,,3,2013-10-03,,Butaritari,Arorae,2,0,,,,,Tarawa,,RSSSF,rsssf:kiri2013:170,,
 2013-0050,2013,Semifinal,,3,2013-10-03,,Betio Town Council,Makin,0,1,,,,,Tarawa,,RSSSF,rsssf:kiri2013:171,,
 2013-0051,2013,Disputa do 3º lugar,,3,,,Betio Town Council,Arorae,,,,,vit_m,,Tarawa,,RSSSF,rsssf:kiri2013:174,,vitória do Betio Town Council sem placar conhecido (a RSSSF diz só quem venceu); data desconhecida (entre 03 e 05/10/2013: depois das semifinais e até a final)
-2013-0052,2013,Final,,3,2013-10-05,,Makin,Butaritari,4,0,,,,,Tarawa,,RSSSF,rsssf:kiri2013:177,result inferred from footage at https://www.youtube.com/watch?v=Ie7Ef7uAjMU,
+2013-0052,2013,Final,,3,2013-10-05,,Makin,Butaritari,4,0,,,,,Tarawa,,RSSSF,rsssf:kiri2013:177,,"placar tirado do vídeo do jogo (""result inferred from footage"")"
 2017-0001,2017,Fase de grupos,A,1,2017-08-28,,Makin,Aranuka,1,1,,,,,Tarawa,,RSSSF,rsssf:kiri2017:27,,
 2017-0002,2017,Fase de grupos,A,1,2017-08-28,,Abemama,Onotoa,5,2,,,,,Tarawa,,RSSSF,rsssf:kiri2017:28,,
 2017-0003,2017,Fase de grupos,A,2,2017-08-29,,Makin,Abemama,0,0,,,,,Tarawa,,RSSSF,rsssf:kiri2017:31,,

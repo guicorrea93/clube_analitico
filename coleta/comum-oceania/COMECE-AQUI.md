@@ -390,7 +390,7 @@ construídas no mesmo dia por um multiagente (um subagente por competição). **
    RC5-168: png-1 2013, a observação diz que a data é a da rodada do ogol. fij-2: as notas de data também nos abandonados.
    Carga OK nas 10 que mudaram (nzl-1, fij-1, fij-2, cok-1, tah-1, tah-copa, ncl-1, sol-1, png-1, tga-copa). Recado no fim de
    `docs/coleta/pedidos-oceania.md` ("Revisão de 24/12, parte 1").
-50. **O resto do parecer de 24/12, parte 2 de 4: nzl-copa (ordem do Guilherme, 24/12).** RC5-166 e NZLC-017: o grupo
+50. **O resto do parecer de 24/12, parte 2 de 4: nzl-copa (ordem do Guilherme, 24/12).** No GitHub (fa25fa5c). RC5-166 e NZLC-017: o grupo
    regional pelo formato da página (`ler_moderno.ler_rsssf`: a região logo depois do título da rodada = a rodada seguinte é
    nacional; as rodadas dentro da região = tudo regional até "Competition Proper"); "Quaterfinals" (1989), "1st Round" e
    "Qualifying Round" (2000) lidos; quartas, semifinais e final sem grupo. 3.446 jogos com grupo (eram 2.764; 3.456 em
@@ -401,7 +401,16 @@ construídas no mesmo dia por um multiagente (um subagente por competição). **
    e sem {{goal}} nunca é autor (2023: 401 -> 516 gols com autor); autor do lado que não marcou passa para o outro se a conta
    fecha (1986 Ferris) ou sai (2007 Wrathall e 6 outros). RC5-164 (2005 Royal Navy na 2ª fase) e RC5-165 (1965 Western Suburbs
    (Wanganui), 1968 Northern (Wellington)) em `explicacoes.CORRIGE`. NZLC-016 (as 14 desclassificações com placar de campo)
-   ficam "wo" (decisão do Guilherme, 25/12). Carga OK; avisos de mata-mata 47 -> 44. Recado no fim de `docs/coleta/pedidos-oceania.md`
+   ficam "wo" (decisão do Guilherme, 25/12).
+51. **O resto do parecer de 24/12, parte 3 de 4: as outras ligas (ordem do Guilherme, 24/12; feito em 25/12).** NZL2-005:
+   os autores dos playoffs de 2000-2002 no gols.csv (o leitor `nzl-1/autores.py`; 13 jogos, 51 gols; 3 ficam no texto: "x2",
+   número de gols e "unknown"), o Metro 3-2 Caversham de 2000 com as duas linhas; formato do playoff com o último da NSL
+   (4 clubes, 1971-1975 e 2002); tabelas de 2008 e 2017: "os jogos dão" (a RSSSF não tem a tabela). RC5-169: tga-1 2023 com a
+   observação dos 36 jogos da plataforma e fontes "RSSSF + TFA (plataforma Comet)" (o mesmo na asa-1 2025). KIR1-010: a nota
+   da final de 2013 ("result inferred from footage") na observação ("inferred" e "footage" nas palavras de nota do leitor
+   comum). FIJ2-011: artilheiros de 2024 (Malakai Tiwa, 8) e 2026 (4 com 6), plataforma + Wikipédia (`baixar.py`: sl2024,
+   sl2026). VAN2-004: o 0-1 do ogol em 30/03/2019 (`baixar_ogol.py`: 2018/19, edição 133644; `explicacoes.CORRIGE`). Carga OK
+   nas 7. Recado no fim de `docs/coleta/pedidos-oceania.md` ("Revisão de 24/12, parte 3"). Carga OK; avisos de mata-mata 47 -> 44. Recado no fim de `docs/coleta/pedidos-oceania.md`
    ("Revisão de 24/12, parte 2").
 
 ### Decisões do Guilherme (23/11)

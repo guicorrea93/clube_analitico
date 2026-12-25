@@ -10483,8 +10483,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0531,2000,Ligas regionais,Football South Premier League,2,2000-04-08,,Waihopai,Roslyn-Wakari,3,2,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:FootballSouth_2000:10|rsssf:nz00:1986,,data e rodada da RSSSF
 2000-0532,2000,Ligas regionais,Football South Premier League,,,,Waihopai,Southland United,1,4,,,,,,,Ultimate NZ Soccer,unzs:FootballSouth_2000:10,,
 2000-0533,2000,Finais de zona,,,2000-08-12,,Havelock North Wanderers,Western Suburbs,3,2,,,,,,,RSSSF,rsssf:nz00:1048,"G Duncan, A Bartett, N Lucas - A Church x2",final da zona Central
-2000-0534,2000,Finais de zona,,,2000-08-19,,Western Suburbs,Havelock North Wanderers,3,4,,,,,,,RSSSF,rsssf:nz00:1051,"M Disley, M Woodside, R Espinoza - B Razos, G Duncan, R McCourt, G Whitington",final da zona Central
-2000-0535,2000,Finais de zona,,,2000-08-19,,Christchurch United,Caversham,1,4,,,,QEII Stadium,Christchurch,,RSSSF,rsssf:nz00:1607,"Brent Archer 44p - Nathan McCullum 20, 72, Gary McCosh 42og, Mark McGregor 70",final da zona Sul
+2000-0534,2000,Finais de zona,,,2000-08-19,,Western Suburbs,Havelock North Wanderers,3,4,,,,,,,RSSSF,rsssf:nz00:1051,,final da zona Central
+2000-0535,2000,Finais de zona,,,2000-08-19,,Christchurch United,Caversham,1,4,,,,QEII Stadium,Christchurch,,RSSSF,rsssf:nz00:1607,,final da zona Sul
 2000-0536,2000,Playoff de acesso,,,2000-08-25,,Caversham,Havelock North Wanderers,3,3,,,,Memorial Park,Palmerston North,,RSSSF,rsssf:nz00:351,,
 2000-0537,2000,Playoff de acesso,,,2000-08-26,,Tauranga City,Caversham,1,3,,,,Memorial Park,Palmerston North,,RSSSF,rsssf:nz00:353,,
 2000-0538,2000,Playoff de acesso,,,2000-08-27,,Havelock North Wanderers,Tauranga City,1,4,,,,Memorial Park,Palmerston North,,RSSSF,rsssf:nz00:355,,
@@ -11025,9 +11025,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0534,2001,Ligas regionais,Football South Premier League,13,2001-07-07,,Southland United,Roslyn-Wakari,2,1,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:FootballSouth_2001:10|rsssf:nz01:2161,,data e rodada da RSSSF
 2001-0535,2001,Finais de zona,,,2001-08-18,,Wellington United,Havelock North Wanderers,7,0,,,,,,,RSSSF,rsssf:nz01:1050,"Gary Minshull 2, Imre Foldi, Dominic Rowe, Chris Morgan 2, Jason Pine",final da zona Central
 2001-0536,2001,Finais de zona,,,2001-08-25,,Havelock North Wanderers,Wellington United,1,2,,,,,,,RSSSF,rsssf:nz01:1053,,final da zona Central
-2001-0537,2001,Playoff de acesso,,,2001-08-31,,North Shore United,Caversham,2,0,,,,Newtown Park,Wellington,,RSSSF,rsssf:nz01:349,"Steve Cullinan 16, Paul Seaman 44","data do cabeçalho da RSSSF (""[Aug 31]""); a série foi de 31/08 ao início de setembro de 2001, no Newtown Park (Wikipédia en, ""2002 New Zealand National Soccer League"") (NZL2-004)"
-2001-0538,2001,Playoff de acesso,,,2001-08-31,,Wellington United,Caversham,5,0,,,,Newtown Park,Wellington,,RSSSF,rsssf:nz01:351,"Dominic Rowe 2, 9, Iian Cave 84, Mark Clare 86, Own Goal 90","data do cabeçalho da RSSSF (""[Aug 31]""); a série foi de 31/08 ao início de setembro de 2001, no Newtown Park (Wikipédia en, ""2002 New Zealand National Soccer League"") (NZL2-004)"
-2001-0539,2001,Playoff de acesso,,,2001-08-31,,Wellington United,North Shore United,0,2,,,,Newtown Park,Wellington,,RSSSF,rsssf:nz01:353,"Rob Ward 29, Steve Cullinan 79","data do cabeçalho da RSSSF (""[Aug 31]""); a série foi de 31/08 ao início de setembro de 2001, no Newtown Park (Wikipédia en, ""2002 New Zealand National Soccer League"") (NZL2-004)"
+2001-0537,2001,Playoff de acesso,,,2001-08-31,,North Shore United,Caversham,2,0,,,,Newtown Park,Wellington,,RSSSF,rsssf:nz01:349,,"data do cabeçalho da RSSSF (""[Aug 31]""); a série foi de 31/08 ao início de setembro de 2001, no Newtown Park (Wikipédia en, ""2002 New Zealand National Soccer League"") (NZL2-004)"
+2001-0538,2001,Playoff de acesso,,,2001-08-31,,Wellington United,Caversham,5,0,,,,Newtown Park,Wellington,,RSSSF,rsssf:nz01:351,,"data do cabeçalho da RSSSF (""[Aug 31]""); a série foi de 31/08 ao início de setembro de 2001, no Newtown Park (Wikipédia en, ""2002 New Zealand National Soccer League"") (NZL2-004)"
+2001-0539,2001,Playoff de acesso,,,2001-08-31,,Wellington United,North Shore United,0,2,,,,Newtown Park,Wellington,,RSSSF,rsssf:nz01:353,,"data do cabeçalho da RSSSF (""[Aug 31]""); a série foi de 31/08 ao início de setembro de 2001, no Newtown Park (Wikipédia en, ""2002 New Zealand National Soccer League"") (NZL2-004)"
 2002-0001,2002,Ligas regionais,Northern League,8,2002-05-25,,Bay Olympic,Central United B,1,2,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Northern_2002:1|rsssf:nz02:743,,data e rodada da RSSSF
 2002-0002,2002,Ligas regionais,Northern League,2,2002-04-06,,Bay Olympic,Eastern Suburbs,0,0,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Northern_2002:1|rsssf:nz02:679,,data e rodada da RSSSF
 2002-0003,2002,Ligas regionais,Northern League,18,2002-08-03,,Bay Olympic,Ellerslie,2,4,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Northern_2002:1|rsssf:nz02:889,,data e rodada da RSSSF
@@ -11544,14 +11544,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-0514,2002,Ligas regionais,Football South Premier League,4,2002-04-27,,Southland United,Otago University,0,3,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:FootballSouth_2002:9|rsssf:nz02:1928,,data e rodada da RSSSF
 2002-0515,2002,Ligas regionais,Football South Premier League,1,2002-04-06,,Southland United,Queenstown Rovers,1,2,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:FootballSouth_2002:9|rsssf:nz02:1904,,data e rodada da RSSSF
 2002-0516,2002,Ligas regionais,Football South Premier League,11,2002-06-29,,Southland United,Roslyn-Wakari,5,0,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:FootballSouth_2002:9|rsssf:nz02:1984,,data e rodada da RSSSF
-2002-0517,2002,Finais de zona,,,2002-08-31,,Havelock North Wanderers,Western Suburbs,0,3,,,,,,,RSSSF,rsssf:nz02:1017,"Nick Haig, T Meinan, R de Gregorio",final da zona Central
+2002-0517,2002,Finais de zona,,,2002-08-31,,Havelock North Wanderers,Western Suburbs,0,3,,,,,,,RSSSF,rsssf:nz02:1017,,final da zona Central
 2002-0518,2002,Finais de zona,,,2002-09-04,,Western Suburbs,Havelock North Wanderers,8,0,,,,,,,RSSSF,rsssf:nz02:1020,"Peter Satos 15, 21pen, R de Gregorio 24, Greg Stewart 57, 80, Mike Carnihan 62, Tony Meinan 72, unknown ?",final da zona Central
-2002-0519,2002,Playoff de acesso,,,2002-09-13,,Caversham,Waitakere City,3,2,,,,Bill McKinlay Park,Auckland,,RSSSF,rsssf:nz02:353,"R Fleming 14, J Trenberth 39, N McCullum 86 - R Dawkins 48, P Hobson 66",
-2002-0520,2002,Playoff de acesso,,,2002-09-13,,Western Suburbs,Glenfield Rovers,2,2,,,,Kiwitea Street,Auckland,,RSSSF,rsssf:nz02:355,"M Carnihan 44, P Satos 86 - C Braithwaite 33, C Flanagan 89",
-2002-0521,2002,Playoff de acesso,,,2002-09-14,,Caversham,Western Suburbs,3,0,,,,Bill McKinlay Park,Auckland,,RSSSF,rsssf:nz02:360,"F Haggarty 17, 65, N Brandford 26",
-2002-0522,2002,Playoff de acesso,,,2002-09-14,,Glenfield Rovers,Waitakere City,1,3,,,,Kiwitea Street,Auckland,,RSSSF,rsssf:nz02:362,"J Stewart 75 - M Wakefield 12, T Stevens 41, 42",
-2002-0523,2002,Playoff de acesso,,,2002-09-15,,Caversham,Glenfield Rovers,2,1,,,,Bill McKinlay Park,Auckland,,RSSSF,rsssf:nz02:367,"F Haggarty 41, 90+4 - D Dodds 13",
-2002-0524,2002,Playoff de acesso,,,2002-09-15,,Western Suburbs,Waitakere City,2,1,,,,Kiwitea Street,Auckland,,RSSSF,rsssf:nz02:369,"P Satos 44, 67pen - P Hobson 51",
+2002-0519,2002,Playoff de acesso,,,2002-09-13,,Caversham,Waitakere City,3,2,,,,Bill McKinlay Park,Auckland,,RSSSF,rsssf:nz02:353,,
+2002-0520,2002,Playoff de acesso,,,2002-09-13,,Western Suburbs,Glenfield Rovers,2,2,,,,Kiwitea Street,Auckland,,RSSSF,rsssf:nz02:355,,
+2002-0521,2002,Playoff de acesso,,,2002-09-14,,Caversham,Western Suburbs,3,0,,,,Bill McKinlay Park,Auckland,,RSSSF,rsssf:nz02:360,,
+2002-0522,2002,Playoff de acesso,,,2002-09-14,,Glenfield Rovers,Waitakere City,1,3,,,,Kiwitea Street,Auckland,,RSSSF,rsssf:nz02:362,,
+2002-0523,2002,Playoff de acesso,,,2002-09-15,,Caversham,Glenfield Rovers,2,1,,,,Bill McKinlay Park,Auckland,,RSSSF,rsssf:nz02:367,,
+2002-0524,2002,Playoff de acesso,,,2002-09-15,,Western Suburbs,Waitakere City,2,1,,,,Kiwitea Street,Auckland,,RSSSF,rsssf:nz02:369,,
 2003-0001,2003,Ligas regionais,Northern League,22,2003-09-07,,Bay Olympic,Central United B,4,2,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Northern_2003:1|rsssf:nz03:1015,,data e rodada da RSSSF
 2003-0002,2003,Ligas regionais,Northern League,,,,Bay Olympic,Eastern Suburbs,2,0,,,,,,,Ultimate NZ Soccer,unzs:Northern_2003:1,,
 2003-0003,2003,Ligas regionais,Northern League,5,2003-04-26,,Bay Olympic,Ellerslie,6,4,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Northern_2003:1|rsssf:nz03:744,,data e rodada da RSSSF

@@ -1809,3 +1809,37 @@ na 1ª fase e o Ultimate NZ Soccer dá folga e 0-2 com o Technical na 2ª (a cop
 7. **Ids corrigidos (para a revisão reconferir):** RC5-166, NZLC-017, NZLC-003, NZLC-006, NZLC-014, NZLC-015, RC5-164 e
    RC5-165; o NZLC-016 fica sem mudança, por decisão do Guilherme.
 8. **Próxima:** parte 3, as outras ligas (NZL2-005, RC5-169, KIR1-010, FIJ2-011 e VAN2-004).
+
+## Revisão de 24/12, parte 3 de 4: as outras ligas — 25/12/2026
+
+1. **O que foi feito:**
+   - **NZL2-005 (nzl-2):**
+     - os autores dos playoffs de 2000 a 2002 vão para o gols.csv quando a conta de cada lado fecha com o placar, com o
+       leitor da nzl-1: 13 jogos e 51 gols, inclusive o Metro 3-2 Caversham de 03/09/2000, com as duas linhas;
+     - 3 jogos ficam só no texto: "A Church x2", "Gary Minshull 2" (número de gols) e um "unknown";
+     - os detalhes: o formato do playoff conta o último da liga nacional (4 clubes, de 1971 a 1975 e em 2002), e nas tabelas
+       de 2008 e 2017 a correção diz "os jogos dão", porque a RSSSF não tem essas tabelas.
+   - **RC5-169 (tga-1 2023):** a observação fala dos 36 jogos da plataforma (o Navutoka com 9 dos 14) e dos W.O. do Fasi moe
+     Afi que ficam fora, menos o 3-0 do Lotoha'apai. As fontes ficam "RSSSF + TFA (plataforma Comet)", e o mesmo na asa-1
+     de 2025 ("RSSSF + FFAS (plataforma Comet)").
+   - **KIR1-010:** a nota da final de 2013 ("result inferred from footage") vai para a observação: "placar tirado do vídeo
+     do jogo". De quebra, o "[played later, inferred]" da fij-1 de 2004 sai do gols_texto.
+   - **FIJ2-011:** artilheiros com as duas fontes (a lista das zonas da plataforma, sem os playoffs, e a Wikipédia, agora
+     em `data/coleta/fij-2/wikipedia/`):
+     - 2024: Malakai Tiwa (Tavua), 8;
+     - 2026: Henry Rabuka (Dreketi), Lisala Bonatoba (Seaqaqa), Ratu Dau (Tavua) e Sahil Naresh (Lami), 6 cada (grafia da
+       plataforma; a Wikipédia escreve "Ranesh");
+     - 2020 fica fora, porque a Wikipédia não tem a lista final.
+   - **VAN2-004:** o Tupuji Imere 0-1 ABM Galaxy da rodada 14 de 2018/19 ganha o placar e a data do ogol (30/03/2019, jogo
+     6893651). O calendário da edição fica em `data/coleta/van-2/ogol/2018-19.json`.
+2. **Commit:** "Coleta Oceania: revisão de 24/12, parte 3 (outras ligas)".
+3. **Teste de carga:** OK nos dois testes, nas 7 que mudaram (nzl-2, tga-1, asa-1, kir-1, fij-1, fij-2, van-2).
+4. **Pedidos ao banco e ao painel (agente 1):** recarregar a tga-1, a asa-1, a kir-1, a fij-1 e a van-2, que estão no site;
+   as outras quando entrarem.
+5. **Decisões:**
+   - Do agente:
+     - no gols.csv da nzl-2, só os jogos em que a conta fecha;
+     - nos artilheiros, a grafia da plataforma (a da federação).
+6. **Ainda não feito:** nada desta parte.
+7. **Ids corrigidos (para a revisão reconferir):** NZL2-005, RC5-169, KIR1-010, FIJ2-011 e VAN2-004.
+8. **Próxima:** parte 4, as copas (TGAC-002, NCLC-004, RC5-162 e RC5-163).

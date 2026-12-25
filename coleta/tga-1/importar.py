@@ -355,7 +355,8 @@ def gravar(eds: list[dict]) -> None:
         obs = [x for x in (e.obs, e.incompleta) if x]
         ed_l.append([e.temporada, e.ano_inicio, e.ano_fim, e.nome_oficial, len(clubes_ed), e.pontos[0] if e.pontos else "",
                      *((e.pontos[1], e.pontos[2]) if e.pontos and e.pontos[1:] != (1, 0) else ("", "")), formato(d),
-                     d["campeao"] or "", d["vice"] or "", d.get("co_campeao") or "", "RSSSF" + (" + ogol" if any(getattr(j, "ogol_id", None) for j in jogos) else ""),
+                     d["campeao"] or "", d["vice"] or "", d.get("co_campeao") or "", "RSSSF" + (" + ogol" if any(getattr(j, "ogol_id", None) for j in jogos) else "") +
+                     (" + TFA (plataforma Comet)" if any(j.origem == "plataforma" for j in jogos) else ""),   # RC5-169
                      "; ".join(obs), "" if getattr(e, "oficial", True) else "não"])
         ndif = len({id(t) for t, *_ in d["difs"]})
         wc = d["wiki_campeao"]

@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 ## 1. O que temos
 
 - **Edições:** 57, de 1970 a 2026; 0 sem jogos.
-- **Jogos:** 20670 (20636 com placar); **gols:** 74060; **gols com autor:** 0 (0%); **cartões:** 0.
+- **Jogos:** 20670 (20636 com placar); **gols:** 74060; **gols com autor:** 51 (0%); **cartões:** 0.
 - **Clubes:** 241; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 9 edições; **tabelas publicadas guardadas para conferência:** 2396 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 00955628.
+- **No banco:** sim; **último commit do pacote:** 009556282.
 - **Observação da competição:** 2º nível da Nova Zelândia, que nunca teve 2ª divisão nacional: as ligas regionais em paralelo, que aqui são os grupos de uma edição por ano: abaixo da National Soccer League (1970-1992) e da fase regional da Superclub (1993-1995), a Northern, a Central e a Southern League; ao lado da liga nacional de verão (1996-1998, 2004-2020), as ligas regionais de inverno; abaixo da liga nacional de inverno (1999-2003), as ligas das federações; de 2021 em diante, as ligas logo abaixo das ligas regionais que são a 1ª fase da National League (NRFL Championship, Capital e Central Federation League ou Central League 2, Canterbury, Football South e Nelson). O campeão da edição é o vencedor do playoff de acesso entre os campeões regionais (1970-1975 e 2000-2002); nos outros anos não houve decisão nacional e a edição fica sem campeão, com o campeão de cada liga no 1º lugar do grupo. Jogos e tabelas do Ultimate NZ Soccer; os playoffs e as tabelas de Canterbury e Nelson (2023-2025), da RSSSF.
 
 ## 2. Edições, fontes e regras
@@ -159,11 +159,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 **Formato** (fases na ordem, do edicoes.csv):
 
 - 1970: ligas regionais (Northern 8, Central 10, Southern 10 clubes) + playoff de acesso à NSL (3 clubes)
-- 1971: ligas regionais (Northern 10, Central 10, Southern 10 clubes) + playoff de acesso à NSL (3 clubes)
+- 1971: ligas regionais (Northern 10, Central 10, Southern 10 clubes) + playoff de acesso à NSL (4 clubes)
 - 1972: ligas regionais (Northern 10, Central 10, Southern 10 clubes) + playoff de acesso à NSL (ida e volta e desempate)
-- 1973: ligas regionais (Northern 11, Central 10, Southern 10 clubes) + playoff de acesso à NSL (3 clubes)
-- 1974: ligas regionais (Northern 10, Central 10, Southern Norte 8, Southern Sul 8 clubes) + playoff da Southern League (4 clubes) + playoff de acesso à NSL (3 clubes)
-- 1975: ligas regionais (Northern 10, Central 10, Southern 10 clubes) + playoff de acesso à NSL (3 clubes)
+- 1973: ligas regionais (Northern 11, Central 10, Southern 10 clubes) + playoff de acesso à NSL (4 clubes)
+- 1974: ligas regionais (Northern 10, Central 10, Southern Norte 8, Southern Sul 8 clubes) + playoff da Southern League (4 clubes) + playoff de acesso à NSL (4 clubes)
+- 1975: ligas regionais (Northern 10, Central 10, Southern 10 clubes) + playoff de acesso à NSL (4 clubes)
 - 1976 a 1979: ligas regionais (Northern 10, Central 10, Southern 10 clubes)
 - 1980: ligas regionais (Northern 11, Central 10, Southern Norte 10, Southern Sul 10 clubes) + final da Southern League (ida e volta)
 - 1981: ligas regionais (Northern 12, Central 12, Southern Norte 10, Southern Sul 10 clubes) + final da Southern League (ida e volta)
@@ -182,7 +182,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1999: ligas regionais (Northern 10, Central 12, Southern Norte 10, Southern Sul 10, Mainland 8 clubes)
 - 2000: ligas regionais (Northern 12, Capital 11, Central Federation 10, Mainland 11, Football South 10 clubes) + finais de zona + série de acesso (3 clubes) + jogo com o último da liga nacional
 - 2001: ligas regionais (Northern 12, Capital 10, Central Federation 10, Mainland 12, Football South 10 clubes) + finais de zona + série de acesso (3 clubes)
-- 2002: ligas regionais (Northern 12, Capital 10, Central Federation 10, Mainland 12, Football South 9 clubes) + finais de zona + série de acesso (3 clubes)
+- 2002: ligas regionais (Northern 12, Capital 10, Central Federation 10, Mainland 12, Football South 9 clubes) + finais de zona + série de acesso (4 clubes)
 - 2003: ligas regionais (Northern 12, Capital 10, Central Federation 10, Mainland 10, Football South 9 clubes)
 - 2004: ligas regionais (Northern 14, Capital 10, Central Federation 10, Mainland 10, Football South 10 clubes)
 - 2005: ligas regionais (Northern 12, Central 10, Mainland 10, Football South 10 clubes)
@@ -448,18 +448,8 @@ da RSSSF) ou "honra" (quadro de honra, só para conferir: não entra em nomes_fo
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/nzl-2.md`):
 
-- NZL2-001 (media) C placar / B classificação (playoff de acesso) — 1971: RSSSF nz71 ("Promotion play-offs (1971)"): a própria tabela da RSSSF não fecha com os jogos dela; New Brighton subiu (Wikipédia en "1972 New Zealand National Soccer League", seção Promotion and relegation). A diferença é
-- NZL2-002 (baixa) C placar (playoff de acesso) — 1974: RSSSF nz74 ("Promotion play-offs (1974)"): a tabela só fecha se esse jogo foi Caversham 1-0 Porirua; o resultado da série não muda (Caversham 1º; Wikipédia en "1975 New Zealand National Soccer League") | SUGESTÃO: observ
-- NZL2-003 (baixa) B tabela publicada (erro de digitação da fonte) — 1983, 1985, 1991, 1995, 2001, 2003, 2008, 2017, 2023: A RSSSF (tabela) e os jogos do pacote concordam no valor certo: Green Island GP 30, East Coast Bays GC 26, Western GC 28, Tararua GP 73, Mosgiel GC 54, Roslyn-Wakari 12 derrotas, Northern Rovers/Onehunga-Mangere 14 e Met
-- NZL2-004 (baixa) C datas (data herdada do cabeçalho) — 2001: RSSSF nz01 põe os 3 jogos sob um só "[Aug 31]"; a Wikipédia en ("2002 New Zealand National Soccer League") diz "played at Newtown Park, Wellington during August and September 2001": não foram no mesmo dia | SUGESTÃO: obs
 - NZL2-005 (baixa) D autores dos gols (fonte não aproveitada) — 2000, 2001, 2002: A RSSSF dos playoffs que a coleta já usa traz os autores das finais de zona e da série de acesso (nz01: "North Shore Utd 2-0 Caversham [Steve Cullinan 16, Paul Seaman 44]"; o mesmo em nz00 e nz02), cerca de 20 jogos | SU
-- NZL2-006 (baixa) C datas e rodadas (fonte nova) — 2000-2005: A RSSSF nz00 a nz05 (já em data/coleta/nzl-1/rsssf/) traz as ligas das federações rodada a rodada, com data: casei 1.342 jogos com a matriz do pacote (mesmo ano, grupo, mandante e visitante), 1.288 com o mesmo placar, to
-- NZL2-007 (media) E identidade (nzl-copa x nzl-2) — 1987 (nzl-2); 1986-1987 (nzl-copa): Wikipédia en "Waikato United FC": "founded 1986 (as AFC Waikato) ... In 1988 the name was changed to Waikato United"; RSSSF nz87: o Waikato United entrou na NSL de 1988 no lugar do Dunedin City. A Wikipédia en "Northern 
-- NZL2-008 (media) E identidade (nzl-1 x nzl-2 x nzl-copa) — 1989-1992: RSSSF nz89: "Promoted - New Plymouth Old Boys"; Wikipédia en "New Plymouth Rangers": "Founded as New Plymouth Old Boys in 1940 ... in 1989 won the Central League Division One and promotion to the 1990 National League ...
 - NZL2-009 (media) E identidade (nomes diferentes dos da nzl-copa) — 1970-1974, 1979, 1996, 2004, 2023-2025: Regra comum: clube com outro nome continua o mesmo clube; o painel junta pelo nome, e o mesmo clube aparece com dois nomes (nzl-2 x nzl-copa) | SUGESTÃO: nas 3 certas, o nome da nzl-copa (Naenae, Gisborne City, Blenheim 
-- NZL2-010 (baixa) A observação (acessos à NSL que faltam) — 1977-1982, 1987-1990: RSSSF, linha "Promoted -" da página do ano seguinte: nz78 "Courier Rangers, Waterside (Wgtn), Woolston WMC"; nz79 "Manurewa, Manawatu United, Dunedin City"; nz80 "Hamilton, Gisborne City, Rangers (Chch)"; nz81 "Takapuna 
-- NZL2-011 (media) A campeão (decisão sem registro) — 2000: RSSSF nz00 e Wikipédia en "2001 New Zealand National Soccer League" (série e jogo Metro 3-2 Caversham conferidos, 4/4 jogos iguais); a confirmação está só em docs/coleta/pedidos-oceania.md e no COMECE-AQUI da coleta, não
-- NZL2-012 (media) A vice (clube da 1ª divisão) — 1973, 1974, 1975 (e 3º em 1971 e 2002): O playoff era entre os campeões regionais e o último da 1ª divisão (RSSSF nz73-nz75; Wikipédia en das temporadas 1974-1976); o plano de coleta (2.2) deixa fora da tabela a promoção contra outra divisão; decisão da coleta
 
 ## 10. Arquivos e comandos
 

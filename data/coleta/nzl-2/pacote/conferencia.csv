@@ -29,9 +29,9 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 1997,354,,3,0,1279,0,; esperados 354 pelas tabelas publicadas
 1998,411,,4,1,1672,0,; esperados 411 pelas tabelas publicadas
 1999,486,,5,2,1833,0,; esperados 486 pelas tabelas publicadas
-2000,539,,5,0,2083,0,; esperados 539 pelas tabelas publicadas
-2001,539,,5,1,2046,0,; esperados 538 pelas tabelas publicadas
-2002,524,,6,1,2064,0,; esperados 524 pelas tabelas publicadas
+2000,539,,5,0,2083,17,; esperados 539 pelas tabelas publicadas
+2001,539,,5,1,2046,9,; esperados 538 pelas tabelas publicadas
+2002,524,,6,1,2064,25,; esperados 524 pelas tabelas publicadas
 2003,474,,5,1,1840,0,; esperados 474 pelas tabelas publicadas
 2004,542,,5,0,2066,0,; esperados 542 pelas tabelas publicadas
 2005,402,,4,1,1472,0,; esperados 402 pelas tabelas publicadas

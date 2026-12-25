@@ -29,6 +29,11 @@ NOTAS: dict[tuple[str, int], str] = {
 CORRIGE: dict[tuple, tuple[dict, str] | None] = {
     # VAN2-002: o único jogo de 2011/12 do ogol que não fecha com a tabela da RSSSF (Spirit 08 19-20 x 18-20, Teouma 13-37 x 13-36)
     ("ogol", 1977244): ({}, "o ogol dá 4-0; a tabela da RSSSF conta 3-0 (o Spirit 08 com 18 gols pró e o Teouma com 36 contra)"),
+    # VAN2-004: "Tupuji Imere lt Galaxy" (rodada 14, "[Feb 9?]", "[*] missing goals of match round 14"): o ogol dá 0-1 em
+    # 30/03/2019 (jogo 6893651, "R14", data/coleta/van-2/ogol/2018-19.json); o outro jogo entre os dois é o 5-0 da rodada 6
+    ("vanuatu2019", 171): ({"gm": 0, "gv": 1, "especial": "", "data": "2019-03-30", "nota": ""},
+                           "placar e data do ogol (jogo 6893651, rodada 14); a RSSSF dá só quem venceu, em \"[Feb 9?]\", e a tabela "
+                           "dela conta o jogo sem os gols"),
     ("vanuatu2018", 154): ({"gm_of": 0, "gv_of": 3}, "W.O. dado ao Shepherds United por 0-3, não 0-1: a decisão de 17/04 deu 0-1 e a "
                                                     "de 17/05 mudou para 0-3 (regulamento), o que deu o título ao Tupuji Imere no saldo "
                                                     "(nota da página; a tabela final conta o 0-3)"),

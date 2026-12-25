@@ -436,7 +436,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-0001,2004,Fase única,,1,2004-02-13,,Suva,Nasinu,3,2,,,,,,,RSSSF,rsssf:fiji04:38,,
 2004-0002,2004,Fase única,,1,2004-02-14,,Navua,Tavua,8,2,,,,,,,RSSSF,rsssf:fiji04:40,,
 2004-0003,2004,Fase única,,1,2004-02-15,,Lautoka,Labasa,3,1,,,,,,,RSSSF,rsssf:fiji04:42,,
-2004-0004,2004,Fase única,,1,2004-05-21,,Ba FC,Nadroga,1,0,,,,,,,RSSSF,rsssf:fiji04:44,"played later, inferred",also reported 0-0; data aproximada (RSSSF: de 21 a 23/05)
+2004-0004,2004,Fase única,,1,2004-05-21,,Ba FC,Nadroga,1,0,,,,,,,RSSSF,rsssf:fiji04:44,,"also reported 0-0; data aproximada (RSSSF: de 21 a 23/05); played later, inferred"
 2004-0005,2004,Fase única,,1,2004-05-21,,Nadi,Rewa,1,1,,,,,,,RSSSF,rsssf:fiji04:46,,reported 0-0; data aproximada (RSSSF: de 21 a 23/05)
 2004-0006,2004,Fase única,,2,2004-02-21,,Labasa,Lautoka,0,6,,,,,,,RSSSF,rsssf:fiji04:50,,
 2004-0007,2004,Fase única,,2,2004-02-21,,Tavua,Navua,1,2,,,,,,,RSSSF,rsssf:fiji04:51,,
