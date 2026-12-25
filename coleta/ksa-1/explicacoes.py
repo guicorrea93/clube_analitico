@@ -5,8 +5,9 @@
 - DATA_RSSSF: datas que a página da RSSSF não tem: chave (ano em que a temporada termina, fase, mandante, visitante) ->
   {"data", "motivo"}.
 - RSSSF_CORRIGE: jogos da página da RSSSF com erro ou com divergência sem terceira fonte, mesma chave (o mando da
-  página) -> {"trocar_mando" (inverte mandante e visitante, com os gols e os autores da página), "gm", "gv" (já no mando
-  certo), "prorrogacao", "gols" ([(clube, jogador, minuto)] de outra fonte, no lugar dos da página), "estadio", "cidade"
+  página) -> {"trocar_mando" (inverte mandante e visitante, com os gols; os autores da página ficam do lado em que
+  estão, salvo com "autores_pelo_mando_da_pagina", quando a linha de autores segue o mando errado), "gm", "gv", "pm", "pv"
+  (gols e pênaltis, já no mando certo), "prorrogacao", "gols" ([(clube, jogador, minuto)] de outra fonte, no lugar dos da página), "estadio", "cidade"
   (todos opcionais), "motivo"}; sem campo a mudar, só a observação com a divergência.
 - EXTRAS: jogos que a página da RSSSF não tem (finais do playoff), por ano em que a temporada termina, com a fonte.
 """
@@ -36,6 +37,13 @@ OGOL_CORRIGE = {
     "1415575": {"gm": 0, "gv": 3,
                 "motivo": "o ogol dá Najran 3-0 Al-Taawoun em 04/03/2011; a Wikipédia (2010–11 Saudi Professional League: "
                           "NAJ_TWN 0–3) e a tabela da RSSSF dão 0-3"},
+    # pendência de fonte de 25/12/2026 (placares RSSSF x ogol): o transfermarkt (rodadas 16 e 22 de 2007/08) desempata
+    "6344837": {"gm": 2, "gv": 0,
+                "motivo": "o ogol dá Al-Ittihad 1-0 Al-Hazem em 12/01/2008; a RSSSF e o transfermarkt (rodada 16) dão 2-0 e "
+                          "com ele a tabela da RSSSF fecha (Al-Ittihad 40 gols pró, Al-Hazem 28 contra)"},
+    "6344872": {"gm": 1, "gv": 3,
+                "motivo": "o ogol dá Al-Tai 1-2 Al-Hazem em 13/04/2008; a RSSSF e o transfermarkt (rodada 22) dão 1-3 e com "
+                          "ele a tabela da RSSSF fecha (Al-Hazem 26 gols pró, Al-Tai 38 contra)"},
 }
 
 # diferenças entre a tabela da RSSSF e os jogos que ficam (explicadas), por ano em que a temporada termina
@@ -75,6 +83,28 @@ for _fim, _fase, _m, _v, _d in ((1995, "Semifinal", "Al-Hilal", "Al-Riyadh", "19
     DATA_RSSSF[(_fim, _fase, _m, _v)] = {
         "data": _d, "motivo": f"a página sau{str(_fim)[2:]} não dá a data; a Wikipédia ar (الدوري السعودي الممتاز {_fim - 1}–"
                               f"{str(_fim)[2:]}) dá {_d[8:]}/{_d[5:7]}/{_fim}, com o mesmo placar (KSA1-006)"}
+# pendência de fonte de 25/12/2026 (datas): a Wikipédia en (página da temporada, "Playoffs"; cópia em
+# data/cache/wiki-ksa-1/) dá a data, com o mesmo placar e o mesmo mando da RSSSF (a regra do KSA1-006). 1991/92 fica sem
+# data: lá a Wikipédia en inverte o mando e a ordem das semifinais e discorda da RSSSF na final (dia e pênaltis).
+for _fim, _fase, _m, _v, _d in ((1993, "Semifinal", "Al-Ittihad", "Al-Hilal", "1993-07-08"),
+                                (1993, "Semifinal", "Al-Ettifaq", "Al-Shabab", "1993-07-09"),
+                                (1993, "Semifinal", "Al-Hilal", "Al-Ittihad", "1993-07-15"),
+                                (1993, "Semifinal", "Al-Shabab", "Al-Ettifaq", "1993-07-16"),
+                                (1993, "Final", "Al-Shabab", "Al-Hilal", "1993-07-28"),
+                                (1994, "Semifinal", "Al-Hilal", "Al-Nassr", "1994-04-21"),
+                                (1994, "Semifinal", "Al-Riyadh", "Al-Shabab", "1994-04-22"),
+                                (1994, "Final", "Al-Nassr", "Al-Riyadh", "1994-04-29")):
+    DATA_RSSSF[(_fim, _fase, _m, _v)] = {
+        "data": _d, "motivo": f"a página sau{str(_fim)[2:]} não dá a data; a Wikipédia en ({_fim - 1}–{str(_fim)[2:]} Saudi "
+                              f"Premier League) dá {_d[8:]}/{_d[5:7]}/{_fim}"}
+# 2001/02: a página sau02 põe os dois jogos do Al-Nassr em 10/04/2002 (KSA1-005); a Wikipédia en (2001–02 Saudi Premier
+# League, "Championship playoff") dá cada um noutro dia, com o mesmo placar e o mesmo mando
+DATA_RSSSF[(2002, "Primeira fase", "Al-Nassr", "Al-Ahli de Jeddah")] = {
+    "data": "2002-04-14", "motivo": "a página sau02 põe dois jogos do Al-Nassr em 10/04/2002 (KSA1-005); a Wikipédia en "
+                                    "(2001–02 Saudi Premier League) dá 14/04/2002, 0-0 e 3-1 nos pênaltis, como a RSSSF"}
+DATA_RSSSF[(2002, "Segunda fase", "Al-Ittihad", "Al-Nassr")] = {
+    "data": "2002-04-19", "motivo": "a página sau02 põe dois jogos do Al-Nassr em 10/04/2002 (KSA1-005); a Wikipédia en "
+                                    "(2001–02 Saudi Premier League) dá 19/04/2002, 2-1, como a RSSSF"}
 
 RSSSF_CORRIGE = {
     (2003, "Liga", "Al-Nassr", "Al-Raed"): {
@@ -109,6 +139,35 @@ RSSSF_CORRIGE = {
         "gols": [("Al-Ittihad", "Jabar Al-Shamrani", 13), ("Al-Ittihad", "Jari Al-Qarni", 90)],
         "motivo": "a Wikipédia en confirma o placar e o mando da RSSSF (no estádio do Al-Ittihad, em Jeddah), com os "
                   "autores; a Wikipédia ar põe o Al-Hilal na frente (KSA1-007)"},
+    # pendência de fonte de 25/12/2026: 2000/01, mando dos dois clássicos de Jeddah (os dois clubes jogam no mesmo estádio)
+    (2001, "Liga", "Al-Ahli de Jeddah", "Al-Ittihad"): {
+        "trocar_mando": True, "autores_pelo_mando_da_pagina": True,
+        "motivo": "a RSSSF dá Al-Ahli 1-1 Al-Ittihad na rodada 11 (22/02/2001); o ogol e o transfermarkt (gesamtspielplan "
+                  "SA1 2000) dão o Al-Ittihad como mandante: mando invertido"},
+    (2001, "Liga", "Al-Ittihad", "Al-Ahli de Jeddah"): {
+        "trocar_mando": True, "autores_pelo_mando_da_pagina": True,
+        "motivo": "a RSSSF dá Al-Ittihad 1-3 Al-Ahli na rodada 22 (05/04/2001); o ogol e o transfermarkt (gesamtspielplan "
+                  "SA1 2000) dão Al-Ahli 3-1 Al-Ittihad: mando invertido"},
+    # pendência de fonte de 25/12/2026: 1992/93, playoff (Wikipédia en, 1992–93 Saudi Premier League; cópia em
+    # data/cache/wiki-ksa-1/); a página sau93 (de 2002) não tem autores
+    (1993, "Semifinal", "Al-Ittihad", "Al-Hilal"): {
+        "gols": [("Al-Hilal", "Sami Al-Jaber", 72), ("Al-Ittihad", "Nazar Abbas", 79), ("Al-Ittihad", "Nazar Abbas", 84)],
+        "motivo": "autores da Wikipédia en (o placar e o mando são os da RSSSF)"},
+    (1993, "Semifinal", "Al-Hilal", "Al-Ittihad"): {
+        "pm": 4, "pv": 3, "gols": [("Al-Hilal", "Shawish Al-Thunayan", 79)],
+        "motivo": "a RSSSF escreve \"Al Ittihad 2-1 0-1 Al Hilal [3-4 pen]\" do lado do Al-Ittihad: o Al-Hilal venceu nos "
+                  "pênaltis por 4-3 e foi à final (o pacote dava a vitória ao Al-Ittihad); a Wikipédia en dá o mesmo, com o "
+                  "autor do gol"},
+    (1993, "Semifinal", "Al-Shabab", "Al-Ettifaq"): {
+        "gols": [("Al-Ettifaq", "Ahmad Khalil", 10), ("Al-Shabab", "Saeed Al-Owairan", 12), ("Al-Shabab", "Fahad Al-Mehallel", 26),
+                 ("Al-Ettifaq", "Hamad Al-Dubekhi", 40), ("Al-Shabab", "Yahya Jaco", 52), ("Al-Shabab", "Fahad Al-Mehallel", 60)],
+        "motivo": "autores da Wikipédia en (o placar e o mando são os da RSSSF)"},
+    (1993, "Final", "Al-Shabab", "Al-Hilal"): {
+        "gm": 1, "gv": 1, "prorrogacao": True, "pm": 4, "pv": 3, "estadio": "Estádio Príncipe Abdullah Al-Faisal",
+        "cidade": "Jeddah", "gols": [("Al-Shabab", "Saeed Al-Owairan", 50), ("Al-Hilal", "Sami Al-Jaber", 82)],
+        "motivo": "a RSSSF dá 1-0; a Wikipédia en (1-1 na prorrogação, 4-3 nos pênaltis, em Jeddah, com os autores e os "
+                  "cobradores) e a Wikipédia ar (\"التعادل 1–1 ... بالركلات الترجيحية 4–3\") dão o empate; o campeão não muda "
+                  "(Al-Shabab)"},
 }
 
 # finais do playoff que a página da RSSSF não tem (revisão de 03/12/2026, KSA1-006): Wikipédia ar, página da temporada

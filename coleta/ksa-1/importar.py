@@ -4,8 +4,8 @@
 - 1957/58-1973/74: campeão e vice da lista oficial; o jogo da final da Copa do Rei da RSSSF quando é o mesmo par.
 - 1974/75 em diante: a tabela da liga da RSSSF (classificação e conferência) e os jogos: da RSSSF até 2005/06 quando ela
   tem a fase de liga completa; do ogol de 2006/07 em diante e nos anos em que a RSSSF não está completa (2003/04,
-  2004/05); o playoff do título sempre da RSSSF. Autores dos gols: RSSSF (até 2005/06) e ESPN (2022/23 em diante, com
-  cartões, estádio, público e hora).
+  2004/05); o playoff do título sempre da RSSSF. Autores dos gols: RSSSF (até 2005/06), transfermarkt (rodadas, 2006/07 a
+  2021/22, só quando somam o placar: autores_tm) e ESPN (2022/23 em diante, com cartões, estádio, público e hora).
 - Classificação final: o campeão e o vice oficiais em cima; os outros pela ordem da tabela da RSSSF (nos anos de dois
   grupos, por pontos e saldo). Os números são os da tabela da RSSSF (só a fase de liga); quando a RSSSF dá só jogos e
   pontos, ou só a ordem, o resto fica vazio.
@@ -61,10 +61,13 @@ def autores_rsssf(j: dict) -> tuple[list[dict], str]:
     """Gols da linha de autores da RSSSF quando fecham com o placar: (gols, texto quando não fecham)."""
     if not j["autores"]:
         return [], ""
-    a = F.ler_rsssf.autores(j["autores"], j["gm"], j["gv"])
+    inv = j.get("autores_invertidos")   # mando trocado e autores na ordem da página (explicacoes.RSSSF_CORRIGE)
+    a = F.ler_rsssf.autores(j["autores"], *((j["gv"], j["gm"]) if inv else (j["gm"], j["gv"])))
     if not a:
         return [], j["autores"].strip("[] ")
     lados = {0: (j["mandante"], j["visitante"]), 1: (j["visitante"], j["mandante"])}
+    if inv:
+        lados = {0: lados[1], 1: lados[0]}
     gols = []
     for i, lado in enumerate(a):
         for nome, mi, tipo in lado:
@@ -108,6 +111,63 @@ def juntar_espn(j: dict, e: dict) -> None:
     j["estadio"] = e.get("estadio") or j["estadio"]
     j["publico"] = e.get("publico") or j["publico"]
     j["hora"] = e.get("hora_local")
+
+
+TM_TIPO = {"Goal": "normal", "Penalty goal": "penalti", "Penalty": "penalti", "Own-goal": "contra", "Own goal": "contra"}
+
+
+def autores_tm(fim: int, liga: list[dict], r: dict) -> None:
+    """Autores dos gols das rodadas do transfermarkt (baixar_tm_gols.py) nos jogos da liga sem autor. Os nomes do
+    transfermarkt vão para os do pacote por votos (mesmo placar com até 1 dia de diferença; vale com 3 votos ou mais). O
+    jogo só recebe os autores quando o placar do transfermarkt é o do pacote e os gols com autor contam o placar passo a
+    passo ("1:0", "1:1"...: o lado do gol vem do placar, também no gol contra) até o placar final."""
+    tm = F.tm_gols(fim)
+    if not tm:
+        return
+    votos = defaultdict(Counter)
+    for t in tm:
+        for j in liga:
+            if (t["gm"], t["gv"]) == (j["gm"], j["gv"]) and t["data"] and j["data"] and \
+                    abs((date.fromisoformat(t["data"]) - date.fromisoformat(j["data"])).days) <= 1:
+                votos[t["m"]][j["mandante"]] += 1
+                votos[t["v"]][j["visitante"]] += 1
+    mapa = {k: c.most_common(1)[0][0] for k, c in votos.items() if c.most_common(1)[0][1] >= 3}
+    if len(set(mapa.values())) != len(mapa):
+        raise SystemExit(f"{fim}: dois nomes do transfermarkt para o mesmo clube: {mapa}")
+    por_par = defaultdict(list)
+    for t in tm:
+        por_par[(mapa.get(t["m"]), mapa.get(t["v"]))].append(t)
+    ok = dif = com = 0
+    for j in liga:
+        ts = por_par.get((j["mandante"], j["visitante"]), [])
+        if len(ts) != 1 or j.get("awd"):
+            continue
+        t = ts[0]
+        if (t["gm"], t["gv"]) != (j["gm"], j["gv"]):
+            dif += 1
+            r["difs"].append(f"{j['data']} {j['mandante']} {j['gm']}-{j['gv']} {j['visitante']} (transfermarkt {t['gm']}-{t['gv']})")
+            continue
+        ok += 1
+        if j["gols"]:
+            continue
+        gols, antes = [], (0, 0)
+        for l in (l for l in t["lances"] if l["placar"]):
+            agora = tuple(l["placar"])
+            lado = 0 if agora == (antes[0] + 1, antes[1]) else 1 if agora == (antes[0], antes[1] + 1) else None
+            if lado is None or not l["jogador"] or l["tipo"] not in TM_TIPO:
+                gols = None
+                break
+            mi, ac = l["minuto"] or None, l["acrescimo"]   # "0'" = minuto desconhecido
+            if mi and mi > 90 and ac is None:
+                mi, ac = 90, mi - 90
+            gols.append({"clube": (j["mandante"], j["visitante"])[lado], "jogador": nome_jogador(l["jogador"]), "minuto": mi,
+                         "acrescimo": ac, "tipo": TM_TIPO[l["tipo"]], "fonte": "transfermarkt", "id_tm": l["tm_jogador"]})
+            antes = agora
+        if gols is not None and antes == (j["gm"], j["gv"]):
+            j["gols"] = gols
+            com += 1
+    r["conf"]["transfermarkt"] = (ok, dif)
+    r["tm"] = com
 
 
 # ----------------------------------------------------------------------------------------------------- tabela
@@ -199,7 +259,9 @@ def edicao(of: dict, finais_copa: list[dict], usadas: set) -> dict:
             j["gols"], txt = autores_rsssf(fonte_aut)
             if txt and not j["gols"]:
                 j["gols_texto"] = txt
-    playoff = F.rsssf_playoff(fim) if fim in (1975, 1982) or 1991 <= fim <= 2007 else []
+    if 2007 <= fim <= 2022:   # autores do transfermarkt (rodadas), onde a RSSSF e a ESPN não têm
+        autores_tm(fim, liga, r)
+    playoff =F.rsssf_playoff(fim) if fim in (1975, 1982) or 1991 <= fim <= 2007 else []
     for j in playoff:
         a, txt = autores_rsssf(j)
         j["gols"], j["gols_texto"] = a, (txt if not a else "")
@@ -449,15 +511,15 @@ def main() -> None:
             nomes_fonte[p["clube"]]["rsssf"].add((p["nome_fonte"], fim))
         art_fonte = f"RSSSF (sau{fim}, artilheiros)"
         if not r["art"] and gols_ed and autores >= 0.95 * gols_ed:   # soma dos gols com autor (a liga, sem o playoff)
-            por = defaultdict(Counter)
+            por = defaultdict(Counter)   # o jogador pelo id do transfermarkt, quando há (há vários "Leonardo" em 2017/18)
             for j in jogos:
                 if j["fase"] == "Liga":
                     for g in j["gols"]:
                         if g["tipo"] != "contra":
-                            por[g["jogador"]][g["clube"]] += 1
+                            por[(g["jogador"], g.get("id_tm"))][g["clube"]] += 1
             if por:
                 topo = max(sum(c.values()) for c in por.values())
-                r["art"] = [(p, c.most_common(1)[0][0], topo) for p, c in por.items() if sum(c.values()) == topo]
+                r["art"] = [(p, c.most_common(1)[0][0], topo) for (p, _), c in por.items() if sum(c.values()) == topo]
                 art_fonte = f"soma dos gols com autor ({autores} de {gols_ed})"
         for jog, cl, g in r["art"]:
             ar_l.append({"temporada": tp, "jogador": jog, "clube": cl, "gols": g, "fonte": art_fonte})
@@ -520,7 +582,7 @@ def main() -> None:
         print(r["of"]["temporada"], "|", r["fonte_jogos"], "| jogos", len(r["jogos"]), "esp", r["esperados"], "| pv", r["pv"],
               "| conf", r["conf"], "| difs", len(r["difs"]), r["difs"][:2], "|", "; ".join(r["obs"])[:80])
     json.dump([{"temporada": r["of"]["temporada"], "difs": r["difs"], "obs": r["obs"], "conf": r["conf"], "gols_dif": r["gols_dif"],
-                "fonte_jogos": r["fonte_jogos"], "formato": r["formato"]} for r in res],
+                "fonte_jogos": r["fonte_jogos"], "formato": r["formato"], "tm": r.get("tm")} for r in res],
               open(PACOTE.parent / "conferencia_detalhe.json", "w", encoding="utf-8"), ensure_ascii=False, indent=0)
     import relatorio
     relatorio.main()

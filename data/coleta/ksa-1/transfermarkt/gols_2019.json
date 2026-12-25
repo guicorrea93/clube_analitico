@@ -1,0 +1,11634 @@
+[
+{
+"rodada": 1,
+"data": "2019-08-22",
+"m": "Al-Nassr FC",
+"v": "Damac FC",
+"gm": 2,
+"gv": 0,
+"tm_id": "3224607",
+"lances": [
+{
+"lado": "home",
+"jogador": "Giuliano",
+"tm_jogador": "54375",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Abderrazak Hamdallah",
+"tm_jogador": "235052",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2019-08-22",
+"m": "Al-Ahli SFC",
+"v": "Al-Adalah FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "3224608",
+"lances": [
+{
+"lado": "home",
+"jogador": "Danijel Aleksic",
+"tm_jogador": "48119",
+"minuto": 45,
+"acrescimo": 5,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Aliou Cissé",
+"tm_jogador": "293030",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2019-08-23",
+"m": "Al-Hilal SFC",
+"v": "Abha Club",
+"gm": 4,
+"gv": 2,
+"tm_id": "3224609",
+"lances": [
+{
+"lado": "away",
+"jogador": "Ima Andriatsima",
+"tm_jogador": "60770",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Bafétimbi Gomis",
+"tm_jogador": "22388",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Bafétimbi Gomis",
+"tm_jogador": "22388",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Sebastian Giovinco",
+"tm_jogador": "52312",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Saad Bguir",
+"tm_jogador": "253752",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+3,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Omar Khribin",
+"tm_jogador": "299161",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+2
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2019-08-23",
+"m": "Al-Taawoun FC",
+"v": "Al-Hazem SC",
+"gm": 1,
+"gv": 1,
+"tm_id": "3224610",
+"lances": [
+{
+"lado": "away",
+"jogador": "Yaseen Barnawi",
+"tm_jogador": "359354",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Héldon",
+"tm_jogador": "90660",
+"minuto": 45,
+"acrescimo": 4,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Masoud Bakheet",
+"tm_jogador": "614212",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 1,
+"data": "2019-08-23",
+"m": "Al-Ittihad Club",
+"v": "Al-Raed SFC",
+"gm": 3,
+"gv": 1,
+"tm_id": "3224611",
+"lances": [
+{
+"lado": "home",
+"jogador": "Aleksandar Prijovic",
+"tm_jogador": "61505",
+"minuto": 11,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Mohammed Al-Sahli",
+"tm_jogador": "331316",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Romarinho",
+"tm_jogador": "193925",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Romarinho",
+"tm_jogador": "193925",
+"minuto": 90,
+"acrescimo": 5,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2019-08-24",
+"m": "Al-Fateh SC",
+"v": "Al-Shabab FC",
+"gm": 1,
+"gv": 2,
+"tm_id": "3224612",
+"lances": [
+{
+"lado": "away",
+"jogador": "Danilo Asprilla",
+"tm_jogador": "184997",
+"minuto": 1,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Cristian Guanca",
+"tm_jogador": "167423",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Marwane Saadane",
+"tm_jogador": "210009",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Penalty goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2019-08-24",
+"m": "Al-Faisaly FC",
+"v": "Al-Fayha FC",
+"gm": 0,
+"gv": 0,
+"tm_id": "3224613",
+"lances": []
+},
+{
+"rodada": 1,
+"data": "2019-08-24",
+"m": "Al-Wehda FC",
+"v": "Al-Ettifaq FC",
+"gm": 0,
+"gv": 2,
+"tm_id": "3224614",
+"lances": [
+{
+"lado": "away",
+"jogador": "Fawaz Al-Terais",
+"tm_jogador": "153435",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Naïm Sliti",
+"tm_jogador": "184491",
+"minuto": 90,
+"acrescimo": 6,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "2019-08-29",
+"m": "Al-Adalah FC",
+"v": "Damac FC",
+"gm": 4,
+"gv": 0,
+"tm_id": "3224623",
+"lances": [
+{
+"lado": "home",
+"jogador": "Medwin Biteghé",
+"tm_jogador": "543808",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Aliou Cissé",
+"tm_jogador": "293030",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Andria",
+"tm_jogador": "171194",
+"minuto": 45,
+"acrescimo": 2,
+"tipo": "Penalty goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Hussain Al-Eissa",
+"tm_jogador": "498115",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "2019-08-29",
+"m": "Al-Fayha FC",
+"v": "Al-Hazem SC",
+"gm": 2,
+"gv": 1,
+"tm_id": "3224624",
+"lances": [
+{
+"lado": "away",
+"jogador": "Abdulrahman Al-Yami",
+"tm_jogador": "509895",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Abdulkarim Al-Qahtani",
+"tm_jogador": "434685",
+"minuto": 45,
+"acrescimo": 5,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Ronnie Fernández",
+"tm_jogador": "140518",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "2019-08-30",
+"m": "Al-Shabab FC",
+"v": "Al-Faisaly FC",
+"gm": 0,
+"gv": 0,
+"tm_id": "3224625",
+"lances": [
+{
+"lado": "home",
+"jogador": "Cristian Guanca",
+"tm_jogador": "167423",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Ahmed Ashraf",
+"tm_jogador": "572667",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 2,
+"data": "2019-08-30",
+"m": "Al-Wehda FC",
+"v": "Abha Club",
+"gm": 1,
+"gv": 2,
+"tm_id": "3224626",
+"lances": [
+{
+"lado": "away",
+"jogador": "Mehdi Tahrat",
+"tm_jogador": "238584",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Alberto Botía",
+"tm_jogador": "53077",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Ammar Al-Najjar",
+"tm_jogador": "487472",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "2019-08-30",
+"m": "Al-Fateh SC",
+"v": "Al-Nassr FC",
+"gm": 0,
+"gv": 1,
+"tm_id": "3224627",
+"lances": [
+{
+"lado": "away",
+"jogador": "Feras Al-Buraikan",
+"tm_jogador": "631922",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "2019-08-31",
+"m": "Al-Ettifaq FC",
+"v": "Al-Ahli SFC",
+"gm": 1,
+"gv": 2,
+"tm_id": "3224628",
+"lances": [
+{
+"lado": "away",
+"jogador": "Omar Al-Somah",
+"tm_jogador": "220688",
+"minuto": 45,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Naïm Sliti",
+"tm_jogador": "184491",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Mohammed Al-Khabrani",
+"tm_jogador": "264826",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Abdulrahman Ghareeb",
+"tm_jogador": "164593",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "2019-08-31",
+"m": "Al-Raed SFC",
+"v": "Al-Hilal SFC",
+"gm": 0,
+"gv": 5,
+"tm_id": "3224629",
+"lances": [
+{
+"lado": "away",
+"jogador": "Omar Khribin",
+"tm_jogador": "299161",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Salman Al-Faraj",
+"tm_jogador": "155487",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Bafétimbi Gomis",
+"tm_jogador": "22388",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Eduardo",
+"tm_jogador": "110078",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+4
+]
+},
+{
+"lado": "away",
+"jogador": "Omar Khribin",
+"tm_jogador": "299161",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+5
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "2019-10-01",
+"m": "Al-Ittihad Club",
+"v": "Al-Taawoun FC",
+"gm": 3,
+"gv": 1,
+"tm_id": "3224630",
+"lances": [
+{
+"lado": "home",
+"jogador": "Abdulaziz Al-Bishi",
+"tm_jogador": "153350",
+"minuto": 4,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Emiliano Vecchio",
+"tm_jogador": "75728",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Romarinho",
+"tm_jogador": "193925",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Léandre Tawamba",
+"tm_jogador": "242564",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2019-09-13",
+"m": "Al-Taawoun FC",
+"v": "Al-Adalah FC",
+"gm": 3,
+"gv": 2,
+"tm_id": "3224655",
+"lances": [
+{
+"lado": "home",
+"jogador": "Talal Al-Absi",
+"tm_jogador": "265069",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Aliou Cissé",
+"tm_jogador": "293030",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Andria",
+"tm_jogador": "171194",
+"minuto": 45,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Nildo Petrolina",
+"tm_jogador": "158427",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Mansour Al-Muwallad",
+"tm_jogador": "509913",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2019-09-13",
+"m": "Damac FC",
+"v": "Al-Ittihad Club",
+"gm": 2,
+"gv": 1,
+"tm_id": "3224656",
+"lances": [
+{
+"lado": "home",
+"jogador": "Mouhssine Iajour",
+"tm_jogador": "64661",
+"minuto": 2,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Emiliano Vecchio",
+"tm_jogador": "75728",
+"minuto": 3,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Mouhssine Iajour",
+"tm_jogador": "64661",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2019-09-13",
+"m": "Al-Nassr FC",
+"v": "Al-Shabab FC",
+"gm": 0,
+"gv": 0,
+"tm_id": "3224657",
+"lances": []
+},
+{
+"rodada": 3,
+"data": "2019-09-14",
+"m": "Al-Hilal SFC",
+"v": "Al-Fayha FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "3224658",
+"lances": [
+{
+"lado": "home",
+"jogador": "Nawaf Al-Abed",
+"tm_jogador": "149643",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Arsénio",
+"tm_jogador": "175600",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2019-09-14",
+"m": "Abha Club",
+"v": "Al-Raed SFC",
+"gm": 1,
+"gv": 1,
+"tm_id": "3224659",
+"lances": [
+{
+"lado": "away",
+"jogador": "Jalal Daoudi",
+"tm_jogador": "236322",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Amine Atouchi",
+"tm_jogador": "234993",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2019-09-14",
+"m": "Al-Ahli SFC",
+"v": "Al-Wehda FC",
+"gm": 1,
+"gv": 2,
+"tm_id": "3224660",
+"lances": [
+{
+"lado": "away",
+"jogador": "Youssoufou Niakaté",
+"tm_jogador": "351990",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Youssoufou Niakaté",
+"tm_jogador": "351990",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Omar Al-Somah",
+"tm_jogador": "220688",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Omar Al-Somah",
+"tm_jogador": "220688",
+"minuto": 90,
+"acrescimo": 6,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2019-09-15",
+"m": "Al-Hazem SC",
+"v": "Al-Ettifaq FC",
+"gm": 0,
+"gv": 6,
+"tm_id": "3224661",
+"lances": [
+{
+"lado": "away",
+"jogador": "Filip Kiss",
+"tm_jogador": "90360",
+"minuto": 14,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Masoud Bakheet",
+"tm_jogador": "614212",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Souleymane Doukara",
+"tm_jogador": "171336",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Hamed Al-Ghamdi",
+"tm_jogador": "593337",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+4
+]
+},
+{
+"lado": "away",
+"jogador": "Rogerinho",
+"tm_jogador": "55454",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+5
+]
+},
+{
+"lado": "home",
+"jogador": "Hasan Al-Habib",
+"tm_jogador": "452402",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Souleymane Doukara",
+"tm_jogador": "171336",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+6
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2019-09-15",
+"m": "Al-Faisaly FC",
+"v": "Al-Fateh SC",
+"gm": 3,
+"gv": 2,
+"tm_id": "3224662",
+"lances": [
+{
+"lado": "away",
+"jogador": "Ali Al-Zaqaan",
+"tm_jogador": "229866",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Youssef El Jebli",
+"tm_jogador": "324921",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Roly Bonevacia",
+"tm_jogador": "124885",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Mohammed Majrashi",
+"tm_jogador": "193170",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Roly Bonevacia",
+"tm_jogador": "124885",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Tawfiq Buhumaid",
+"tm_jogador": "185540",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 4,
+"data": "2019-09-19",
+"m": "Damac FC",
+"v": "Al-Shabab FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "3224663",
+"lances": [
+{
+"lado": "home",
+"jogador": "Jorge Fellipe",
+"tm_jogador": "132060",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Cristian Guanca",
+"tm_jogador": "167423",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2019-09-20",
+"m": "Al-Adalah FC",
+"v": "Abha Club",
+"gm": 2,
+"gv": 1,
+"tm_id": "3224665",
+"lances": [
+{
+"lado": "home",
+"jogador": "Aliou Cissé",
+"tm_jogador": "293030",
+"minuto": 3,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Saleh Al-Abbas",
+"tm_jogador": "675868",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Andria",
+"tm_jogador": "171194",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2019-09-20",
+"m": "Al-Fayha FC",
+"v": "Al-Wehda FC",
+"gm": 0,
+"gv": 1,
+"tm_id": "3224666",
+"lances": [
+{
+"lado": "away",
+"jogador": "Craig Goodwin",
+"tm_jogador": "214798",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2019-09-20",
+"m": "Al-Nassr FC",
+"v": "Al-Hazem SC",
+"gm": 0,
+"gv": 1,
+"tm_id": "3224667",
+"lances": [
+{
+"lado": "away",
+"jogador": "Carlos Strandberg",
+"tm_jogador": "252689",
+"minuto": 14,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2019-09-21",
+"m": "Al-Ettifaq FC",
+"v": "Al-Faisaly FC",
+"gm": 0,
+"gv": 1,
+"tm_id": "3224668",
+"lances": [
+{
+"lado": "away",
+"jogador": "Ali Al-Khaibari",
+"tm_jogador": "324634",
+"minuto": 46,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2019-09-21",
+"m": "Al-Fateh SC",
+"v": "Al-Ahli SFC",
+"gm": 0,
+"gv": 2,
+"tm_id": "3224669",
+"lances": [
+{
+"lado": "away",
+"jogador": "Djaniny",
+"tm_jogador": "197170",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Omar Al-Somah",
+"tm_jogador": "220688",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2019-09-21",
+"m": "Al-Ittihad Club",
+"v": "Al-Hilal SFC",
+"gm": 1,
+"gv": 3,
+"tm_id": "3224670",
+"lances": [
+{
+"lado": "away",
+"jogador": "Eduardo",
+"tm_jogador": "110078",
+"minuto": 15,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Eduardo",
+"tm_jogador": "110078",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Romarinho",
+"tm_jogador": "193925",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Abdulelah Al-Malki",
+"tm_jogador": "390855",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Sebastian Giovinco",
+"tm_jogador": "52312",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2019-11-06",
+"m": "Al-Raed SFC",
+"v": "Al-Taawoun FC",
+"gm": 0,
+"gv": 3,
+"tm_id": "3224664",
+"lances": [
+{
+"lado": "away",
+"jogador": "Madallah Al-Olayan",
+"tm_jogador": "264729",
+"minuto": 2,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Abdulmajid Al-Sawat",
+"tm_jogador": "434684",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Madallah Al-Olayan",
+"tm_jogador": "264729",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Héldon",
+"tm_jogador": "90660",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Héldon",
+"tm_jogador": "90660",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 5,
+"data": "2019-09-26",
+"m": "Abha Club",
+"v": "Al-Ettifaq FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "3252138",
+"lances": [
+{
+"lado": "home",
+"jogador": "Amine Atouchi",
+"tm_jogador": "234993",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "2019-09-26",
+"m": "Al-Hilal SFC",
+"v": "Al-Taawoun FC",
+"gm": 2,
+"gv": 1,
+"tm_id": "3252139",
+"lances": [
+{
+"lado": "away",
+"jogador": "Cédric Amissi",
+"tm_jogador": "166359",
+"minuto": 4,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Omar Khribin",
+"tm_jogador": "299161",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Rayan Al-Mousa",
+"tm_jogador": "153212",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "2019-09-27",
+"m": "Al-Shabab FC",
+"v": "Al-Ittihad Club",
+"gm": 1,
+"gv": 2,
+"tm_id": "3252140",
+"lances": [
+{
+"lado": "away",
+"jogador": "Emiliano Vecchio",
+"tm_jogador": "75728",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Romarinho",
+"tm_jogador": "193925",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Abdullah Al-Hamdan",
+"tm_jogador": "68626",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "2019-09-27",
+"m": "Al-Wehda FC",
+"v": "Al-Fateh SC",
+"gm": 2,
+"gv": 0,
+"tm_id": "3252141",
+"lances": [
+{
+"lado": "home",
+"jogador": "Youssoufou Niakaté",
+"tm_jogador": "351990",
+"minuto": 14,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Anselmo",
+"tm_jogador": "114341",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "2019-09-27",
+"m": "Al-Ahli SFC",
+"v": "Al-Nassr FC",
+"gm": 0,
+"gv": 0,
+"tm_id": "3252142",
+"lances": []
+},
+{
+"rodada": 5,
+"data": "2019-09-28",
+"m": "Al-Faisaly FC",
+"v": "Al-Adalah FC",
+"gm": 3,
+"gv": 1,
+"tm_id": "3262034",
+"lances": [
+{
+"lado": "away",
+"jogador": "Abdullah Al-Yousef",
+"tm_jogador": "478535",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Igor Rossi",
+"tm_jogador": "130616",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Luisinho",
+"tm_jogador": "179001",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "William",
+"tm_jogador": "153207",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Luisinho",
+"tm_jogador": "179001",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "2019-09-28",
+"m": "Al-Hazem SC",
+"v": "Damac FC",
+"gm": 4,
+"gv": 0,
+"tm_id": "3252144",
+"lances": [
+{
+"lado": "home",
+"jogador": "Carlos Strandberg",
+"tm_jogador": "252689",
+"minuto": 4,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Hasan Al-Habib",
+"tm_jogador": "452402",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Carlos Strandberg",
+"tm_jogador": "252689",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Mouhssine Iajour",
+"tm_jogador": "64661",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Yousef Omar",
+"tm_jogador": "921226",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "2019-09-28",
+"m": "Al-Raed SFC",
+"v": "Al-Fayha FC",
+"gm": 2,
+"gv": 0,
+"tm_id": "3252145",
+"lances": [
+{
+"lado": "home",
+"jogador": "Marco Pérez",
+"tm_jogador": "76648",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Ahmad Al-Zain",
+"tm_jogador": "159436",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Arsénio",
+"tm_jogador": "175600",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 6,
+"data": "2019-10-03",
+"m": "Damac FC",
+"v": "Al-Wehda FC",
+"gm": 0,
+"gv": 1,
+"tm_id": "3252178",
+"lances": [
+{
+"lado": "away",
+"jogador": "Youssoufou Niakaté",
+"tm_jogador": "351990",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2019-10-04",
+"m": "Al-Fateh SC",
+"v": "Al-Raed SFC",
+"gm": 2,
+"gv": 2,
+"tm_id": "3252181",
+"lances": [
+{
+"lado": "away",
+"jogador": "Marco Pérez",
+"tm_jogador": "76648",
+"minuto": 29,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Mitchell te Vrede",
+"tm_jogador": "79127",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Ali Al-Zaqaan",
+"tm_jogador": "229866",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Mohammed Fouzair",
+"tm_jogador": "236708",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Penalty goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2019-10-04",
+"m": "Al-Ittihad Club",
+"v": "Al-Hazem SC",
+"gm": 1,
+"gv": 2,
+"tm_id": "3252182",
+"lances": [
+{
+"lado": "home",
+"jogador": "Haroune Camara",
+"tm_jogador": "31406",
+"minuto": 5,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Alemão",
+"tm_jogador": "265649",
+"minuto": 45,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Driss Fettouhi",
+"tm_jogador": "78956",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2019-10-05",
+"m": "Al-Ettifaq FC",
+"v": "Al-Hilal SFC",
+"gm": 1,
+"gv": 4,
+"tm_id": "3252180",
+"lances": [
+{
+"lado": "away",
+"jogador": "Eduardo",
+"tm_jogador": "110078",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Saleh Al-Amri",
+"tm_jogador": "229940",
+"minuto": 29,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Saleh Al-Shehri",
+"tm_jogador": "242267",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Bafétimbi Gomis",
+"tm_jogador": "22388",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Eduardo",
+"tm_jogador": "110078",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Goal",
+"placar": [
+1,
+4
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2019-10-05",
+"m": "Al-Adalah FC",
+"v": "Al-Shabab FC",
+"gm": 0,
+"gv": 1,
+"tm_id": "3262035",
+"lances": [
+{
+"lado": "away",
+"jogador": "Sebá",
+"tm_jogador": "152176",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2019-10-05",
+"m": "Al-Fayha FC",
+"v": "Al-Ahli SFC",
+"gm": 0,
+"gv": 3,
+"tm_id": "3252184",
+"lances": [
+{
+"lado": "away",
+"jogador": "Djaniny",
+"tm_jogador": "197170",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Abdulbasit Hindi",
+"tm_jogador": "478528",
+"minuto": 45,
+"acrescimo": 5,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Omar Al-Somah",
+"tm_jogador": "220688",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2019-10-05",
+"m": "Al-Taawoun FC",
+"v": "Abha Club",
+"gm": 1,
+"gv": 0,
+"tm_id": "3252179",
+"lances": [
+{
+"lado": "home",
+"jogador": "Sandro Manoel",
+"tm_jogador": "70119",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Karam Barnawi",
+"tm_jogador": "160599",
+"minuto": 90,
+"acrescimo": 7,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 6,
+"data": "2019-11-06",
+"m": "Al-Nassr FC",
+"v": "Al-Faisaly FC",
+"gm": 2,
+"gv": 0,
+"tm_id": "3252185",
+"lances": [
+{
+"lado": "home",
+"jogador": "Abderrazak Hamdallah",
+"tm_jogador": "235052",
+"minuto": 11,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Giuliano",
+"tm_jogador": "54375",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2019-10-18",
+"m": "Al-Adalah FC",
+"v": "Al-Fateh SC",
+"gm": 3,
+"gv": 5,
+"tm_id": "3254893",
+"lances": [
+{
+"lado": "away",
+"jogador": "Michal Janota",
+"tm_jogador": "45564",
+"minuto": 4,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Abdullah Al-Hamaien",
+"tm_jogador": "498113",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Gustav Wikheim",
+"tm_jogador": "180767",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Mitchell te Vrede",
+"tm_jogador": "79127",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Marwane Saadane",
+"tm_jogador": "210009",
+"minuto": 45,
+"acrescimo": 6,
+"tipo": "Penalty goal",
+"placar": [
+0,
+4
+]
+},
+{
+"lado": "home",
+"jogador": "Hussain Al-Eissa",
+"tm_jogador": "498115",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+4
+]
+},
+{
+"lado": "away",
+"jogador": "Mitchell te Vrede",
+"tm_jogador": "79127",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+5
+]
+},
+{
+"lado": "home",
+"jogador": "Andria",
+"tm_jogador": "171194",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+5
+]
+},
+{
+"lado": "home",
+"jogador": "Andria",
+"tm_jogador": "171194",
+"minuto": 90,
+"acrescimo": 5,
+"tipo": "Goal",
+"placar": [
+3,
+5
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2019-10-18",
+"m": "Al-Hilal SFC",
+"v": "Damac FC",
+"gm": 3,
+"gv": 0,
+"tm_id": "3254894",
+"lances": [
+{
+"lado": "home",
+"jogador": "Sebastian Giovinco",
+"tm_jogador": "52312",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Bafétimbi Gomis",
+"tm_jogador": "22388",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Jamaan Al-Dosari",
+"tm_jogador": "141810",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Eduardo",
+"tm_jogador": "110078",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2019-10-18",
+"m": "Al-Ahli SFC",
+"v": "Al-Taawoun FC",
+"gm": 3,
+"gv": 1,
+"tm_id": "3254895",
+"lances": [
+{
+"lado": "away",
+"jogador": "Héldon",
+"tm_jogador": "90660",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Abdulfattah Asiri",
+"tm_jogador": "264236",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Djaniny",
+"tm_jogador": "197170",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Omar Al-Somah",
+"tm_jogador": "220688",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2019-10-19",
+"m": "Al-Shabab FC",
+"v": "Al-Ettifaq FC",
+"gm": 2,
+"gv": 1,
+"tm_id": "3254896",
+"lances": [
+{
+"lado": "home",
+"jogador": "Sebá",
+"tm_jogador": "152176",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Cédric Yambéré",
+"tm_jogador": "291140",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Cristian Guanca",
+"tm_jogador": "167423",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2019-10-19",
+"m": "Al-Raed SFC",
+"v": "Al-Nassr FC",
+"gm": 0,
+"gv": 2,
+"tm_id": "3254897",
+"lances": [
+{
+"lado": "away",
+"jogador": "Abderrazak Hamdallah",
+"tm_jogador": "235052",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Yahya Al-Shehri",
+"tm_jogador": "150788",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2019-10-19",
+"m": "Al-Wehda FC",
+"v": "Al-Ittihad Club",
+"gm": 1,
+"gv": 0,
+"tm_id": "3254898",
+"lances": [
+{
+"lado": "home",
+"jogador": "Marcos Guilherme",
+"tm_jogador": "255989",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2019-10-20",
+"m": "Abha Club",
+"v": "Al-Fayha FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "3254899",
+"lances": [
+{
+"lado": "home",
+"jogador": "Saleh Al-Abbas",
+"tm_jogador": "675868",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Ronnie Fernández",
+"tm_jogador": "140518",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2019-10-20",
+"m": "Al-Faisaly FC",
+"v": "Al-Hazem SC",
+"gm": 1,
+"gv": 0,
+"tm_id": "3254900",
+"lances": [
+{
+"lado": "home",
+"jogador": "Khalid Al-Ghamdi",
+"tm_jogador": "153148",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2019-10-24",
+"m": "Al-Ettifaq FC",
+"v": "Al-Adalah FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "3254902",
+"lances": [
+{
+"lado": "home",
+"jogador": "Rogerinho",
+"tm_jogador": "55454",
+"minuto": 45,
+"acrescimo": 4,
+"tipo": "Missed penalty",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Filip Kiss",
+"tm_jogador": "90360",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2019-10-24",
+"m": "Al-Shabab FC",
+"v": "Al-Wehda FC",
+"gm": 2,
+"gv": 0,
+"tm_id": "3254903",
+"lances": [
+{
+"lado": "home",
+"jogador": "Sebá",
+"tm_jogador": "152176",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Mohammed Al-Saiari",
+"tm_jogador": "321046",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Abdullah Al-Hamdan",
+"tm_jogador": "68626",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2019-10-25",
+"m": "Al-Fayha FC",
+"v": "Al-Fateh SC",
+"gm": 3,
+"gv": 1,
+"tm_id": "3254906",
+"lances": [
+{
+"lado": "away",
+"jogador": "Marwane Saadane",
+"tm_jogador": "210009",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Samuel Owusu",
+"tm_jogador": "340994",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Sami Al-Khaibari",
+"tm_jogador": "506434",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Ronnie Fernández",
+"tm_jogador": "140518",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2019-10-25",
+"m": "Damac FC",
+"v": "Al-Raed SFC",
+"gm": 0,
+"gv": 1,
+"tm_id": "3254904",
+"lances": [
+{
+"lado": "away",
+"jogador": "Mohammed Fouzair",
+"tm_jogador": "236708",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2019-10-26",
+"m": "Al-Taawoun FC",
+"v": "Al-Faisaly FC",
+"gm": 2,
+"gv": 1,
+"tm_id": "3254907",
+"lances": [
+{
+"lado": "home",
+"jogador": "Léandre Tawamba",
+"tm_jogador": "242564",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Igor Rossi",
+"tm_jogador": "130616",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Igor Rossi",
+"tm_jogador": "130616",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2019-10-26",
+"m": "Al-Hazem SC",
+"v": "Al-Ahli SFC",
+"gm": 2,
+"gv": 1,
+"tm_id": "3254908",
+"lances": [
+{
+"lado": "home",
+"jogador": "Muralha",
+"tm_jogador": "174818",
+"minuto": 45,
+"acrescimo": 3,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Ibrahima Tandia",
+"tm_jogador": "127083",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Abdulbasit Hindi",
+"tm_jogador": "478528",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Mansour Hamzi",
+"tm_jogador": "315050",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2019-10-27",
+"m": "Al-Ittihad Club",
+"v": "Abha Club",
+"gm": 1,
+"gv": 2,
+"tm_id": "3254909",
+"lances": [
+{
+"lado": "away",
+"jogador": "Karim Aouadhi",
+"tm_jogador": "133069",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Romarinho",
+"tm_jogador": "193925",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Reuben Gabriel",
+"tm_jogador": "143622",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2019-10-27",
+"m": "Al-Hilal SFC",
+"v": "Al-Nassr FC",
+"gm": 1,
+"gv": 2,
+"tm_id": "3254905",
+"lances": [
+{
+"lado": "home",
+"jogador": "Eduardo",
+"tm_jogador": "110078",
+"minuto": 32,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Abderrazak Hamdallah",
+"tm_jogador": "235052",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Abderrazak Hamdallah",
+"tm_jogador": "235052",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2019-10-31",
+"m": "Al-Fayha FC",
+"v": "Al-Ettifaq FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "3256122",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ahmed Bamsaud",
+"tm_jogador": "514927",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Hazaa Al-Hazaa",
+"tm_jogador": "270375",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2019-10-31",
+"m": "Al-Fateh SC",
+"v": "Al-Hilal SFC",
+"gm": 3,
+"gv": 3,
+"tm_id": "3256123",
+"lances": [
+{
+"lado": "home",
+"jogador": "Marwane Saadane",
+"tm_jogador": "210009",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Saleh Al-Shehri",
+"tm_jogador": "242267",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Eduardo",
+"tm_jogador": "110078",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Mitchell te Vrede",
+"tm_jogador": "79127",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Mitchell te Vrede",
+"tm_jogador": "79127",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Bafétimbi Gomis",
+"tm_jogador": "22388",
+"minuto": 90,
+"acrescimo": 5,
+"tipo": "Penalty goal",
+"placar": [
+3,
+3
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2019-10-31",
+"m": "Al-Ahli SFC",
+"v": "Al-Ittihad Club",
+"gm": 2,
+"gv": 1,
+"tm_id": "3256126",
+"lances": [
+{
+"lado": "home",
+"jogador": "Abdulfattah Asiri",
+"tm_jogador": "264236",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Omar Al-Somah",
+"tm_jogador": "220688",
+"minuto": 37,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Ziyad Al-Sahafi",
+"tm_jogador": "421391",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2019-11-01",
+"m": "Al-Faisaly FC",
+"v": "Damac FC",
+"gm": 2,
+"gv": 0,
+"tm_id": "3256124",
+"lances": [
+{
+"lado": "home",
+"jogador": "Luisinho",
+"tm_jogador": "179001",
+"minuto": 15,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Khalid Al-Ghamdi",
+"tm_jogador": "153148",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2019-11-01",
+"m": "Al-Raed SFC",
+"v": "Al-Wehda FC",
+"gm": 3,
+"gv": 2,
+"tm_id": "3256125",
+"lances": [
+{
+"lado": "home",
+"jogador": "Jalal Daoudi",
+"tm_jogador": "236322",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Anselmo",
+"tm_jogador": "114341",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Craig Goodwin",
+"tm_jogador": "214798",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Jalal Daoudi",
+"tm_jogador": "236322",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Raed Al-Ghamdi",
+"tm_jogador": "177998",
+"minuto": 90,
+"acrescimo": 5,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2019-11-02",
+"m": "Al-Adalah FC",
+"v": "Al-Hazem SC",
+"gm": 2,
+"gv": 2,
+"tm_id": "3256127",
+"lances": [
+{
+"lado": "away",
+"jogador": "Ibrahima Tandia",
+"tm_jogador": "127083",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Andria",
+"tm_jogador": "171194",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Andria",
+"tm_jogador": "171194",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Mohammed Al-Zubaidi",
+"tm_jogador": "487473",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2019-11-02",
+"m": "Al-Taawoun FC",
+"v": "Al-Shabab FC",
+"gm": 3,
+"gv": 1,
+"tm_id": "3256128",
+"lances": [
+{
+"lado": "home",
+"jogador": "Héldon",
+"tm_jogador": "90660",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Danilo Asprilla",
+"tm_jogador": "184997",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Abdulmajid Al-Sawat",
+"tm_jogador": "434684",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Léandre Tawamba",
+"tm_jogador": "242564",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2019-11-02",
+"m": "Al-Nassr FC",
+"v": "Abha Club",
+"gm": 4,
+"gv": 0,
+"tm_id": "3256129",
+"lances": [
+{
+"lado": "home",
+"jogador": "Abderrazak Hamdallah",
+"tm_jogador": "235052",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Yahya Al-Shehri",
+"tm_jogador": "150788",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Abderrazak Hamdallah",
+"tm_jogador": "235052",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Penalty goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Nordin Amrabat",
+"tm_jogador": "55619",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2019-11-22",
+"m": "Abha Club",
+"v": "Al-Fateh SC",
+"gm": 3,
+"gv": 1,
+"tm_id": "3256139",
+"lances": [
+{
+"lado": "home",
+"jogador": "Saad Bguir",
+"tm_jogador": "253752",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Sumayhan Al-Nabit",
+"tm_jogador": "478531",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Matías Aguirregaray",
+"tm_jogador": "74232",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Tawfiq Buhumaid",
+"tm_jogador": "185540",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Saleh Al-Abbas",
+"tm_jogador": "675868",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2019-11-22",
+"m": "Al-Hazem SC",
+"v": "Al-Raed SFC",
+"gm": 2,
+"gv": 3,
+"tm_id": "3256140",
+"lances": [
+{
+"lado": "away",
+"jogador": "Mohammed Fouzair",
+"tm_jogador": "236708",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Carlos Strandberg",
+"tm_jogador": "252689",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Arnaud Djoum",
+"tm_jogador": "42539",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Ahmad Al-Zain",
+"tm_jogador": "159436",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Osama Al-Khalaf",
+"tm_jogador": "364392",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Carlos Strandberg",
+"tm_jogador": "252689",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+3
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2019-11-22",
+"m": "Al-Shabab FC",
+"v": "Al-Fayha FC",
+"gm": 0,
+"gv": 1,
+"tm_id": "3256141",
+"lances": [
+{
+"lado": "away",
+"jogador": "Samuel Owusu",
+"tm_jogador": "340994",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2019-11-23",
+"m": "Damac FC",
+"v": "Al-Taawoun FC",
+"gm": 1,
+"gv": 2,
+"tm_id": "3256142",
+"lances": [
+{
+"lado": "away",
+"jogador": "Sandro Manoel",
+"tm_jogador": "70119",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Jorge Fellipe",
+"tm_jogador": "132060",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Sandro Manoel",
+"tm_jogador": "70119",
+"minuto": 90,
+"acrescimo": 7,
+"tipo": "Penalty goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2019-11-23",
+"m": "Al-Ahli SFC",
+"v": "Al-Faisaly FC",
+"gm": 3,
+"gv": 1,
+"tm_id": "3256144",
+"lances": [
+{
+"lado": "home",
+"jogador": "Djaniny",
+"tm_jogador": "197170",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Abdulbasit Hindi",
+"tm_jogador": "478528",
+"minuto": 45,
+"acrescimo": 6,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Mohammed Qassim",
+"tm_jogador": "288390",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Djaniny",
+"tm_jogador": "197170",
+"minuto": 90,
+"acrescimo": 5,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2019-11-24",
+"m": "Al-Ettifaq FC",
+"v": "Al-Ittihad Club",
+"gm": 1,
+"gv": 2,
+"tm_id": "3256145",
+"lances": [
+{
+"lado": "away",
+"jogador": "Abdulelah Al-Malki",
+"tm_jogador": "390855",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Ziyad Al-Sahafi",
+"tm_jogador": "421391",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Souleymane Doukara",
+"tm_jogador": "171336",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Cédric Yambéré",
+"tm_jogador": "291140",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2019-11-24",
+"m": "Al-Wehda FC",
+"v": "Al-Nassr FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "3256146",
+"lances": [
+{
+"lado": "home",
+"jogador": "Anselmo",
+"tm_jogador": "114341",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2019-12-30",
+"m": "Al-Hilal SFC",
+"v": "Al-Adalah FC",
+"gm": 7,
+"gv": 0,
+"tm_id": "3256143",
+"lances": [
+{
+"lado": "home",
+"jogador": "Nawaf Al-Abed",
+"tm_jogador": "149643",
+"minuto": 15,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Bafétimbi Gomis",
+"tm_jogador": "22388",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Sebastian Giovinco",
+"tm_jogador": "52312",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Bafétimbi Gomis",
+"tm_jogador": "22388",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Bafétimbi Gomis",
+"tm_jogador": "22388",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+5,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Saleh Al-Shehri",
+"tm_jogador": "242267",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+6,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "André Carrillo",
+"tm_jogador": "135057",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+7,
+0
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2019-12-12",
+"m": "Al-Hazem SC",
+"v": "Abha Club",
+"gm": 2,
+"gv": 3,
+"tm_id": "3256147",
+"lances": [
+{
+"lado": "home",
+"jogador": "Carlos Strandberg",
+"tm_jogador": "252689",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Alemão",
+"tm_jogador": "265649",
+"minuto": 29,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Ima Andriatsima",
+"tm_jogador": "60770",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Karim Aouadhi",
+"tm_jogador": "133069",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Driss Fettouhi",
+"tm_jogador": "78956",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+3
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2019-12-12",
+"m": "Al-Shabab FC",
+"v": "Al-Raed SFC",
+"gm": 3,
+"gv": 4,
+"tm_id": "3256153",
+"lances": [
+{
+"lado": "away",
+"jogador": "Raed Al-Ghamdi",
+"tm_jogador": "177998",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Mohammed Al-Amri",
+"tm_jogador": "364470",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Mohammed Salem",
+"tm_jogador": "142408",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Raed Al-Ghamdi",
+"tm_jogador": "177998",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Cristian Guanca",
+"tm_jogador": "167423",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Jalal Daoudi",
+"tm_jogador": "236322",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+4
+]
+},
+{
+"lado": "home",
+"jogador": "Danilo Asprilla",
+"tm_jogador": "184997",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Goal",
+"placar": [
+3,
+4
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2019-12-12",
+"m": "Al-Wehda FC",
+"v": "Al-Adalah FC",
+"gm": 2,
+"gv": 0,
+"tm_id": "3256150",
+"lances": [
+{
+"lado": "home",
+"jogador": "Anselmo",
+"tm_jogador": "114341",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Renato Chaves",
+"tm_jogador": "64870",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2019-12-13",
+"m": "Al-Ettifaq FC",
+"v": "Al-Fateh SC",
+"gm": 1,
+"gv": 0,
+"tm_id": "3256149",
+"lances": [
+{
+"lado": "home",
+"jogador": "Rogerinho",
+"tm_jogador": "55454",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2019-12-13",
+"m": "Al-Nassr FC",
+"v": "Al-Taawoun FC",
+"gm": 2,
+"gv": 1,
+"tm_id": "3256148",
+"lances": [
+{
+"lado": "away",
+"jogador": "Cédric Amissi",
+"tm_jogador": "166359",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Giuliano",
+"tm_jogador": "54375",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Abdulfattah Adam",
+"tm_jogador": "265966",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Madallah Al-Olayan",
+"tm_jogador": "264729",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 11,
+"data": "2019-12-14",
+"m": "Damac FC",
+"v": "Al-Fayha FC",
+"gm": 2,
+"gv": 1,
+"tm_id": "3256152",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ronnie Fernández",
+"tm_jogador": "140518",
+"minuto": 15,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Mouhssine Iajour",
+"tm_jogador": "64661",
+"minuto": 45,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Makhir Al-Rashidi",
+"tm_jogador": "631930",
+"minuto": 45,
+"acrescimo": 9,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2019-12-14",
+"m": "Al-Ittihad Club",
+"v": "Al-Faisaly FC",
+"gm": 1,
+"gv": 2,
+"tm_id": "3256154",
+"lances": [
+{
+"lado": "away",
+"jogador": "William",
+"tm_jogador": "153207",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Hamdan Al-Shamrani",
+"tm_jogador": "505496",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Hamdan Al-Shamrani",
+"tm_jogador": "505496",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Khalid Al-Ghamdi",
+"tm_jogador": "153148",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2020-01-07",
+"m": "Al-Hilal SFC",
+"v": "Al-Ahli SFC",
+"gm": 3,
+"gv": 1,
+"tm_id": "3256151",
+"lances": [
+{
+"lado": "home",
+"jogador": "Salem Al-Dawsari",
+"tm_jogador": "195332",
+"minuto": 37,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Omar Al-Somah",
+"tm_jogador": "220688",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Bafétimbi Gomis",
+"tm_jogador": "22388",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Ali Al-Bulayhi",
+"tm_jogador": "229877",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2019-12-19",
+"m": "Al-Fayha FC",
+"v": "Al-Ittihad Club",
+"gm": 4,
+"gv": 1,
+"tm_id": "3256731",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ronnie Fernández",
+"tm_jogador": "140518",
+"minuto": 3,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Romarinho",
+"tm_jogador": "193925",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Samuel Owusu",
+"tm_jogador": "340994",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Ronnie Fernández",
+"tm_jogador": "140518",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Ronnie Fernández",
+"tm_jogador": "140518",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2019-12-19",
+"m": "Abha Club",
+"v": "Al-Shabab FC",
+"gm": 2,
+"gv": 0,
+"tm_id": "3256726",
+"lances": [
+{
+"lado": "away",
+"jogador": "Cristian Guanca",
+"tm_jogador": "167423",
+"minuto": 15,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Saad Bguir",
+"tm_jogador": "253752",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Abdulmalek Al-Khaibri",
+"tm_jogador": "153526",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Sebá",
+"tm_jogador": "152176",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Ima Andriatsima",
+"tm_jogador": "60770",
+"minuto": 90,
+"acrescimo": 5,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2019-12-19",
+"m": "Al-Adalah FC",
+"v": "Al-Nassr FC",
+"gm": 0,
+"gv": 3,
+"tm_id": "3256727",
+"lances": [
+{
+"lado": "away",
+"jogador": "Nordin Amrabat",
+"tm_jogador": "55619",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Giuliano",
+"tm_jogador": "54375",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Petros",
+"tm_jogador": "200558",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2019-12-19",
+"m": "Al-Taawoun FC",
+"v": "Al-Wehda FC",
+"gm": 2,
+"gv": 1,
+"tm_id": "3256728",
+"lances": [
+{
+"lado": "home",
+"jogador": "Nildo Petrolina",
+"tm_jogador": "158427",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Youssoufou Niakaté",
+"tm_jogador": "351990",
+"minuto": 37,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Abdulmajid Al-Sawat",
+"tm_jogador": "434684",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2019-12-19",
+"m": "Al-Ahli SFC",
+"v": "Damac FC",
+"gm": 5,
+"gv": 1,
+"tm_id": "3256730",
+"lances": [
+{
+"lado": "home",
+"jogador": "Djaniny",
+"tm_jogador": "197170",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Hussain Al-Moqahwi",
+"tm_jogador": "159675",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Zakaria Hadraf",
+"tm_jogador": "236371",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Lucas Lima",
+"tm_jogador": "182323",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Djaniny",
+"tm_jogador": "197170",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Ali Al-Asmari",
+"tm_jogador": "509898",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+5,
+1
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2019-12-20",
+"m": "Al-Fateh SC",
+"v": "Al-Hazem SC",
+"gm": 2,
+"gv": 1,
+"tm_id": "3256732",
+"lances": [
+{
+"lado": "away",
+"jogador": "Carlos Strandberg",
+"tm_jogador": "252689",
+"minuto": 2,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Marwane Saadane",
+"tm_jogador": "210009",
+"minuto": 11,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Mitchell te Vrede",
+"tm_jogador": "79127",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2019-12-21",
+"m": "Al-Raed SFC",
+"v": "Al-Ettifaq FC",
+"gm": 3,
+"gv": 2,
+"tm_id": "3256733",
+"lances": [
+{
+"lado": "home",
+"jogador": "Arnaud Djoum",
+"tm_jogador": "42539",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Hazaa Al-Hazaa",
+"tm_jogador": "270375",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Saleh Al-Amri",
+"tm_jogador": "229940",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Raed Al-Ghamdi",
+"tm_jogador": "177998",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Mohammed Al-Sahli",
+"tm_jogador": "331316",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Ibrahim Mahnashi",
+"tm_jogador": "593334",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 12,
+"data": "2020-01-20",
+"m": "Al-Faisaly FC",
+"v": "Al-Hilal SFC",
+"gm": 2,
+"gv": 2,
+"tm_id": "3256729",
+"lances": [
+{
+"lado": "away",
+"jogador": "Sebastian Giovinco",
+"tm_jogador": "52312",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Khaleem Hyland",
+"tm_jogador": "77663",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Eduardo",
+"tm_jogador": "110078",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Khaleem Hyland",
+"tm_jogador": "77663",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2019-12-26",
+"m": "Al-Raed SFC",
+"v": "Al-Adalah FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "3262036",
+"lances": [
+{
+"lado": "home",
+"jogador": "Arnaud Djoum",
+"tm_jogador": "42539",
+"minuto": 17,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Andria",
+"tm_jogador": "171194",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+}
+]
+},
+{
+"rodada": 13,
+"data": "2019-12-26",
+"m": "Al-Hazem SC",
+"v": "Al-Hilal SFC",
+"gm": 1,
+"gv": 1,
+"tm_id": "3256739",
+"lances": [
+{
+"lado": "home",
+"jogador": "Mansour Hamzi",
+"tm_jogador": "315050",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Sebastian Giovinco",
+"tm_jogador": "52312",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2019-12-27",
+"m": "Al-Wehda FC",
+"v": "Al-Faisaly FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "3256735",
+"lances": [
+{
+"lado": "home",
+"jogador": "Rakan Al-Shamlan",
+"tm_jogador": "560974",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2019-12-28",
+"m": "Al-Fayha FC",
+"v": "Al-Nassr FC",
+"gm": 1,
+"gv": 4,
+"tm_id": "3256741",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ronnie Fernández",
+"tm_jogador": "140518",
+"minuto": 11,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Samuel Owusu",
+"tm_jogador": "340994",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Brad Jones",
+"tm_jogador": "4042",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Gegé",
+"tm_jogador": "158516",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Abderrazak Hamdallah",
+"tm_jogador": "235052",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Sultan Al-Ghannam",
+"tm_jogador": "435045",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Abderrazak Hamdallah",
+"tm_jogador": "235052",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Abderrazak Hamdallah",
+"tm_jogador": "235052",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+1,
+4
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2019-12-28",
+"m": "Abha Club",
+"v": "Damac FC",
+"gm": 3,
+"gv": 2,
+"tm_id": "3256736",
+"lances": [
+{
+"lado": "home",
+"jogador": "Saad Bguir",
+"tm_jogador": "253752",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Khaled Shrahili",
+"tm_jogador": "164589",
+"minuto": 45,
+"acrescimo": 3,
+"tipo": "Own goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Mohammed Abusabaan",
+"tm_jogador": "183512",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Saad Bguir",
+"tm_jogador": "253752",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Mazen Abusharara",
+"tm_jogador": "264825",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2019-12-28",
+"m": "Al-Ettifaq FC",
+"v": "Al-Taawoun FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "3256740",
+"lances": [
+{
+"lado": "home",
+"jogador": "Hazaa Al-Hazaa",
+"tm_jogador": "270375",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2019-12-28",
+"m": "Al-Shabab FC",
+"v": "Al-Ahli SFC",
+"gm": 1,
+"gv": 0,
+"tm_id": "3256737",
+"lances": [
+{
+"lado": "home",
+"jogador": "Danilo Asprilla",
+"tm_jogador": "184997",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2019-12-28",
+"m": "Al-Ittihad Club",
+"v": "Al-Fateh SC",
+"gm": 1,
+"gv": 1,
+"tm_id": "3256738",
+"lances": [
+{
+"lado": "away",
+"jogador": "Mohammed Majrashi",
+"tm_jogador": "193170",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Abdulrahman Al-Ghamdi",
+"tm_jogador": "288389",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2020-01-09",
+"m": "Al-Adalah FC",
+"v": "Al-Fayha FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "3256746",
+"lances": [
+{
+"lado": "home",
+"jogador": "Aliou Cissé",
+"tm_jogador": "293030",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Nawaf Al-Sabhi",
+"tm_jogador": "177957",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2020-01-10",
+"m": "Al-Hazem SC",
+"v": "Al-Shabab FC",
+"gm": 0,
+"gv": 1,
+"tm_id": "3256748",
+"lances": [
+{
+"lado": "away",
+"jogador": "Makhete Diop",
+"tm_jogador": "124757",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2020-01-10",
+"m": "Al-Taawoun FC",
+"v": "Al-Fateh SC",
+"gm": 2,
+"gv": 1,
+"tm_id": "3256751",
+"lances": [
+{
+"lado": "home",
+"jogador": "Cédric Amissi",
+"tm_jogador": "166359",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Ali Al-Zaqaan",
+"tm_jogador": "229866",
+"minuto": 37,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Cédric Amissi",
+"tm_jogador": "166359",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2020-01-10",
+"m": "Al-Nassr FC",
+"v": "Al-Ittihad Club",
+"gm": 1,
+"gv": 1,
+"tm_id": "3256752",
+"lances": [
+{
+"lado": "home",
+"jogador": "Petros",
+"tm_jogador": "200558",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Romarinho",
+"tm_jogador": "193925",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2020-01-11",
+"m": "Damac FC",
+"v": "Al-Ettifaq FC",
+"gm": 2,
+"gv": 2,
+"tm_id": "3256749",
+"lances": [
+{
+"lado": "home",
+"jogador": "Mohammed Abusabaan",
+"tm_jogador": "183512",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Filip Kiss",
+"tm_jogador": "90360",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Abdulwahab Jafar",
+"tm_jogador": "153514",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Saleh Al-Qumayzi",
+"tm_jogador": "184152",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2020-01-11",
+"m": "Al-Faisaly FC",
+"v": "Al-Raed SFC",
+"gm": 0,
+"gv": 1,
+"tm_id": "3256750",
+"lances": [
+{
+"lado": "away",
+"jogador": "Jalal Daoudi",
+"tm_jogador": "236322",
+"minuto": 3,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2020-01-11",
+"m": "Al-Hilal SFC",
+"v": "Al-Wehda FC",
+"gm": 3,
+"gv": 1,
+"tm_id": "3256753",
+"lances": [
+{
+"lado": "away",
+"jogador": "Anselmo",
+"tm_jogador": "114341",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Bafétimbi Gomis",
+"tm_jogador": "22388",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Saleh Al-Shehri",
+"tm_jogador": "242267",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Bafétimbi Gomis",
+"tm_jogador": "22388",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2020-01-13",
+"m": "Al-Ahli SFC",
+"v": "Abha Club",
+"gm": 3,
+"gv": 1,
+"tm_id": "3256747",
+"lances": [
+{
+"lado": "home",
+"jogador": "Djaniny",
+"tm_jogador": "197170",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Ima Andriatsima",
+"tm_jogador": "60770",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Omar Al-Somah",
+"tm_jogador": "220688",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Omar Al-Somah",
+"tm_jogador": "220688",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2020-01-23",
+"m": "Al-Fateh SC",
+"v": "Damac FC",
+"gm": 0,
+"gv": 0,
+"tm_id": "3256760",
+"lances": [
+{
+"lado": "away",
+"jogador": "Najib Ammari",
+"tm_jogador": "131908",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 15,
+"data": "2020-01-23",
+"m": "Al-Raed SFC",
+"v": "Al-Ahli SFC",
+"gm": 1,
+"gv": 2,
+"tm_id": "3256756",
+"lances": [
+{
+"lado": "home",
+"jogador": "Mohammed Fouzair",
+"tm_jogador": "236708",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Omar Al-Somah",
+"tm_jogador": "220688",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Omar Al-Somah",
+"tm_jogador": "220688",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2020-01-24",
+"m": "Al-Fayha FC",
+"v": "Al-Taawoun FC",
+"gm": 2,
+"gv": 2,
+"tm_id": "3256754",
+"lances": [
+{
+"lado": "away",
+"jogador": "Héldon",
+"tm_jogador": "90660",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Carlos Villanueva",
+"tm_jogador": "53164",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Talal Al-Absi",
+"tm_jogador": "265069",
+"minuto": 45,
+"acrescimo": 6,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Cédric Amissi",
+"tm_jogador": "166359",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Othman Al-Haj",
+"tm_jogador": "641207",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2020-01-24",
+"m": "Al-Ettifaq FC",
+"v": "Al-Nassr FC",
+"gm": 0,
+"gv": 1,
+"tm_id": "3256759",
+"lances": [
+{
+"lado": "away",
+"jogador": "Abderrazak Hamdallah",
+"tm_jogador": "235052",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2020-01-24",
+"m": "Al-Wehda FC",
+"v": "Al-Hazem SC",
+"gm": 5,
+"gv": 1,
+"tm_id": "3256761",
+"lances": [
+{
+"lado": "home",
+"jogador": "Fawaz Al-Sqoor",
+"tm_jogador": "364450",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Renato Chaves",
+"tm_jogador": "64870",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Youssoufou Niakaté",
+"tm_jogador": "351990",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Anselmo",
+"tm_jogador": "114341",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Yousef Omar",
+"tm_jogador": "921226",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Luisinho",
+"tm_jogador": "179001",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+5,
+1
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2020-01-25",
+"m": "Abha Club",
+"v": "Al-Faisaly FC",
+"gm": 0,
+"gv": 1,
+"tm_id": "3256757",
+"lances": [
+{
+"lado": "away",
+"jogador": "Raphael Silva",
+"tm_jogador": "280283",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Karam Barnawi",
+"tm_jogador": "160599",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 15,
+"data": "2020-01-25",
+"m": "Al-Shabab FC",
+"v": "Al-Hilal SFC",
+"gm": 0,
+"gv": 0,
+"tm_id": "3256758",
+"lances": [
+{
+"lado": "away",
+"jogador": "Ali Al-Bulayhi",
+"tm_jogador": "229877",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 15,
+"data": "2020-01-25",
+"m": "Al-Ittihad Club",
+"v": "Al-Adalah FC",
+"gm": 0,
+"gv": 0,
+"tm_id": "3256755",
+"lances": []
+},
+{
+"rodada": 16,
+"data": "2020-01-30",
+"m": "Damac FC",
+"v": "Al-Nassr FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "3304518",
+"lances": [
+{
+"lado": "home",
+"jogador": "Farouk Chafaï",
+"tm_jogador": "175170",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Abderrazak Hamdallah",
+"tm_jogador": "235052",
+"minuto": 90,
+"acrescimo": 8,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 16,
+"data": "2020-01-30",
+"m": "Al-Ettifaq FC",
+"v": "Al-Wehda FC",
+"gm": 3,
+"gv": 1,
+"tm_id": "3304519",
+"lances": [
+{
+"lado": "away",
+"jogador": "Youssoufou Niakaté",
+"tm_jogador": "351990",
+"minuto": 7,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Souleymane Doukara",
+"tm_jogador": "171336",
+"minuto": 11,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Hazaa Al-Hazaa",
+"tm_jogador": "270375",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Saeed Al-Rubaie",
+"tm_jogador": "213257",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 16,
+"data": "2020-01-31",
+"m": "Abha Club",
+"v": "Al-Hilal SFC",
+"gm": 1,
+"gv": 2,
+"tm_id": "3304520",
+"lances": [
+{
+"lado": "away",
+"jogador": "André Carrillo",
+"tm_jogador": "135057",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Bafétimbi Gomis",
+"tm_jogador": "22388",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Ima Andriatsima",
+"tm_jogador": "60770",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 16,
+"data": "2020-01-31",
+"m": "Al-Hazem SC",
+"v": "Al-Taawoun FC",
+"gm": 0,
+"gv": 0,
+"tm_id": "3304521",
+"lances": []
+},
+{
+"rodada": 16,
+"data": "2020-01-31",
+"m": "Al-Raed SFC",
+"v": "Al-Ittihad Club",
+"gm": 1,
+"gv": 1,
+"tm_id": "3304522",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ahmad Al-Zain",
+"tm_jogador": "159436",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Leonardo Gil",
+"tm_jogador": "125907",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 16,
+"data": "2020-02-01",
+"m": "Al-Adalah FC",
+"v": "Al-Ahli SFC",
+"gm": 1,
+"gv": 1,
+"tm_id": "3304516",
+"lances": [
+{
+"lado": "home",
+"jogador": "Medwin Biteghé",
+"tm_jogador": "543808",
+"minuto": 29,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Medwin Biteghé",
+"tm_jogador": "543808",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Salman Al-Muwashar",
+"tm_jogador": "178033",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Lucas Lima",
+"tm_jogador": "182323",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 16,
+"data": "2020-02-01",
+"m": "Al-Shabab FC",
+"v": "Al-Fateh SC",
+"gm": 2,
+"gv": 1,
+"tm_id": "3304515",
+"lances": [
+{
+"lado": "away",
+"jogador": "Marwane Saadane",
+"tm_jogador": "210009",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Makhete Diop",
+"tm_jogador": "124757",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Cristian Guanca",
+"tm_jogador": "167423",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 16,
+"data": "2020-02-01",
+"m": "Al-Fayha FC",
+"v": "Al-Faisaly FC",
+"gm": 2,
+"gv": 1,
+"tm_id": "3304517",
+"lances": [
+{
+"lado": "away",
+"jogador": "Youssef El Jebli",
+"tm_jogador": "324921",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Carlos Villanueva",
+"tm_jogador": "53164",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Abdulkarim Al-Qahtani",
+"tm_jogador": "434685",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2020-02-05",
+"m": "Damac FC",
+"v": "Al-Adalah FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "3304683",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ibrahim Chenihi",
+"tm_jogador": "232873",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Andria",
+"tm_jogador": "171194",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Abdullah Al-Yousef",
+"tm_jogador": "478535",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 17,
+"data": "2020-02-05",
+"m": "Al-Taawoun FC",
+"v": "Al-Ittihad Club",
+"gm": 1,
+"gv": 2,
+"tm_id": "3304684",
+"lances": [
+{
+"lado": "away",
+"jogador": "Saud Abdulhamid",
+"tm_jogador": "631927",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Bruno Uvini",
+"tm_jogador": "147396",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Héldon",
+"tm_jogador": "90660",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2020-02-05",
+"m": "Al-Hilal SFC",
+"v": "Al-Raed SFC",
+"gm": 3,
+"gv": 1,
+"tm_id": "3304685",
+"lances": [
+{
+"lado": "home",
+"jogador": "Eduardo",
+"tm_jogador": "110078",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Bafétimbi Gomis",
+"tm_jogador": "22388",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Bafétimbi Gomis",
+"tm_jogador": "22388",
+"minuto": 45,
+"acrescimo": 6,
+"tipo": "Missed penalty",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Mohammed Fouzair",
+"tm_jogador": "236708",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Mohammed Fouzair",
+"tm_jogador": "236708",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Abdullah Al-Mayouf",
+"tm_jogador": "147866",
+"minuto": 90,
+"acrescimo": 6,
+"tipo": "Penalty goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2020-02-06",
+"m": "Al-Nassr FC",
+"v": "Al-Fateh SC",
+"gm": 1,
+"gv": 1,
+"tm_id": "3304686",
+"lances": [
+{
+"lado": "home",
+"jogador": "Abderrazak Hamdallah",
+"tm_jogador": "235052",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Ali Al-Hassan",
+"tm_jogador": "141805",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2020-02-06",
+"m": "Al-Ahli SFC",
+"v": "Al-Ettifaq FC",
+"gm": 3,
+"gv": 2,
+"tm_id": "3304687",
+"lances": [
+{
+"lado": "away",
+"jogador": "Souza",
+"tm_jogador": "107259",
+"minuto": 37,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Filip Kiss",
+"tm_jogador": "90360",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Hussain Al-Moqahwi",
+"tm_jogador": "159675",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Youcef Belaïli",
+"tm_jogador": "175014",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Youcef Belaïli",
+"tm_jogador": "175014",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Penalty goal",
+"placar": [
+3,
+2
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2020-02-07",
+"m": "Abha Club",
+"v": "Al-Wehda FC",
+"gm": 1,
+"gv": 4,
+"tm_id": "3304688",
+"lances": [
+{
+"lado": "away",
+"jogador": "Craig Goodwin",
+"tm_jogador": "214798",
+"minuto": 14,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Youssoufou Niakaté",
+"tm_jogador": "351990",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Abdullah Al-Jadani",
+"tm_jogador": "250825",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Craig Goodwin",
+"tm_jogador": "214798",
+"minuto": 46,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Youssoufou Niakaté",
+"tm_jogador": "351990",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+4
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2020-02-07",
+"m": "Al-Hazem SC",
+"v": "Al-Fayha FC",
+"gm": 4,
+"gv": 2,
+"tm_id": "3304689",
+"lances": [
+{
+"lado": "home",
+"jogador": "Carlos Strandberg",
+"tm_jogador": "252689",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Jonathan Cafu",
+"tm_jogador": "347100",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Alemão",
+"tm_jogador": "265649",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Hamad Al-Juahaim",
+"tm_jogador": "367106",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Driss Fettouhi",
+"tm_jogador": "78956",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Samuel Owusu",
+"tm_jogador": "340994",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+2
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2020-02-07",
+"m": "Al-Faisaly FC",
+"v": "Al-Shabab FC",
+"gm": 2,
+"gv": 1,
+"tm_id": "3304690",
+"lances": [
+{
+"lado": "away",
+"jogador": "Abdulmajeed Al-Sulayhim",
+"tm_jogador": "324633",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Igor Rossi",
+"tm_jogador": "130616",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Youssef El Jebli",
+"tm_jogador": "324921",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2020-02-10",
+"m": "Al-Ittihad Club",
+"v": "Damac FC",
+"gm": 1,
+"gv": 2,
+"tm_id": "3305028",
+"lances": [
+{
+"lado": "away",
+"jogador": "Bilel Saidani",
+"tm_jogador": "292223",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Bilel Saidani",
+"tm_jogador": "292223",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Wilfried Bony",
+"tm_jogador": "81808",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2020-02-13",
+"m": "Al-Ettifaq FC",
+"v": "Al-Hazem SC",
+"gm": 2,
+"gv": 3,
+"tm_id": "3305029",
+"lances": [
+{
+"lado": "away",
+"jogador": "Carlos Strandberg",
+"tm_jogador": "252689",
+"minuto": 45,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Karim Yoda",
+"tm_jogador": "61464",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Saad Al-Salouli",
+"tm_jogador": "206060",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Carlos Strandberg",
+"tm_jogador": "252689",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Mohammed Al-Kuwaykibi",
+"tm_jogador": "264888",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+3
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2020-02-13",
+"m": "Al-Fayha FC",
+"v": "Al-Hilal SFC",
+"gm": 0,
+"gv": 1,
+"tm_id": "3305030",
+"lances": [
+{
+"lado": "away",
+"jogador": "Mohammed Al-Burayk",
+"tm_jogador": "379058",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2020-02-14",
+"m": "Al-Adalah FC",
+"v": "Al-Taawoun FC",
+"gm": 0,
+"gv": 0,
+"tm_id": "3305031",
+"lances": []
+},
+{
+"rodada": 18,
+"data": "2020-02-14",
+"m": "Al-Shabab FC",
+"v": "Al-Nassr FC",
+"gm": 2,
+"gv": 4,
+"tm_id": "3305032",
+"lances": [
+{
+"lado": "away",
+"jogador": "Abderrazak Hamdallah",
+"tm_jogador": "235052",
+"minuto": 14,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Danilo Asprilla",
+"tm_jogador": "184997",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Cristian Guanca",
+"tm_jogador": "167423",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Abderrazak Hamdallah",
+"tm_jogador": "235052",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Makhete Diop",
+"tm_jogador": "124757",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Abderrazak Hamdallah",
+"tm_jogador": "235052",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Penalty goal",
+"placar": [
+2,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Khalid Al-Ghannam",
+"tm_jogador": "631923",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Goal",
+"placar": [
+2,
+4
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2020-02-14",
+"m": "Al-Wehda FC",
+"v": "Al-Ahli SFC",
+"gm": 2,
+"gv": 0,
+"tm_id": "3305033",
+"lances": [
+{
+"lado": "home",
+"jogador": "Luisinho",
+"tm_jogador": "179001",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Youssoufou Niakaté",
+"tm_jogador": "351990",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2020-02-15",
+"m": "Al-Raed SFC",
+"v": "Abha Club",
+"gm": 2,
+"gv": 1,
+"tm_id": "3305034",
+"lances": [
+{
+"lado": "home",
+"jogador": "Jehad Al-Hussien",
+"tm_jogador": "63842",
+"minuto": 14,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Firas Chaouat",
+"tm_jogador": "402087",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Marco Pérez",
+"tm_jogador": "76648",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2020-02-15",
+"m": "Al-Fateh SC",
+"v": "Al-Faisaly FC",
+"gm": 2,
+"gv": 2,
+"tm_id": "3305035",
+"lances": [
+{
+"lado": "home",
+"jogador": "Gustav Wikheim",
+"tm_jogador": "180767",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Youssef El Jebli",
+"tm_jogador": "324921",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Youssef El Jebli",
+"tm_jogador": "324921",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Sofiane Bendebka",
+"tm_jogador": "248250",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Mustafa Malayekah",
+"tm_jogador": "172678",
+"minuto": 90,
+"acrescimo": 5,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Mohammed Al-Saiari",
+"tm_jogador": "321046",
+"minuto": 90,
+"acrescimo": 7,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 19,
+"data": "2020-02-20",
+"m": "Al-Shabab FC",
+"v": "Damac FC",
+"gm": 3,
+"gv": 2,
+"tm_id": "3305036",
+"lances": [
+{
+"lado": "home",
+"jogador": "Sebá",
+"tm_jogador": "152176",
+"minuto": 17,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Abdullah Al-Shamekh",
+"tm_jogador": "359347",
+"minuto": 45,
+"acrescimo": 2,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Rafael Costa",
+"tm_jogador": "158382",
+"minuto": 45,
+"acrescimo": 6,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Emilio Zelaya",
+"tm_jogador": "30832",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Abdullah Al-Zoari",
+"tm_jogador": "126330",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Cristian Guanca",
+"tm_jogador": "167423",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2020-02-20",
+"m": "Al-Wehda FC",
+"v": "Al-Fayha FC",
+"gm": 0,
+"gv": 2,
+"tm_id": "3305037",
+"lances": [
+{
+"lado": "away",
+"jogador": "Carlos Villanueva",
+"tm_jogador": "53164",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Carlos Villanueva",
+"tm_jogador": "53164",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2020-02-21",
+"m": "Abha Club",
+"v": "Al-Adalah FC",
+"gm": 2,
+"gv": 2,
+"tm_id": "3305038",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ammar Al-Najjar",
+"tm_jogador": "487472",
+"minuto": 7,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Adama Traoré",
+"tm_jogador": "364405",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Saad Bguir",
+"tm_jogador": "253752",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Aliou Cissé",
+"tm_jogador": "293030",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2020-02-21",
+"m": "Al-Faisaly FC",
+"v": "Al-Ettifaq FC",
+"gm": 1,
+"gv": 2,
+"tm_id": "3305039",
+"lances": [
+{
+"lado": "away",
+"jogador": "Walid Azaro",
+"tm_jogador": "471776",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Khalid Kaabi",
+"tm_jogador": "326012",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Saeed Al-Rubaie",
+"tm_jogador": "213257",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2020-02-21",
+"m": "Al-Ahli SFC",
+"v": "Al-Fateh SC",
+"gm": 0,
+"gv": 1,
+"tm_id": "3305040",
+"lances": [
+{
+"lado": "away",
+"jogador": "Sofiane Bendebka",
+"tm_jogador": "248250",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2020-02-22",
+"m": "Al-Taawoun FC",
+"v": "Al-Raed SFC",
+"gm": 1,
+"gv": 1,
+"tm_id": "3305041",
+"lances": [
+{
+"lado": "home",
+"jogador": "Mohammed Al-Sahlawi",
+"tm_jogador": "150787",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Mohammed Fouzair",
+"tm_jogador": "236708",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2020-02-22",
+"m": "Al-Hazem SC",
+"v": "Al-Nassr FC",
+"gm": 0,
+"gv": 2,
+"tm_id": "3305042",
+"lances": [
+{
+"lado": "away",
+"jogador": "Abdulelah Al-Amri",
+"tm_jogador": "509894",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Yahya Al-Shehri",
+"tm_jogador": "150788",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2020-02-22",
+"m": "Al-Hilal SFC",
+"v": "Al-Ittihad Club",
+"gm": 1,
+"gv": 0,
+"tm_id": "3305043",
+"lances": [
+{
+"lado": "home",
+"jogador": "Eduardo",
+"tm_jogador": "110078",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Missed penalty",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Eduardo",
+"tm_jogador": "110078",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2020-02-27",
+"m": "Al-Taawoun FC",
+"v": "Al-Hilal SFC",
+"gm": 0,
+"gv": 1,
+"tm_id": "3305044",
+"lances": [
+{
+"lado": "away",
+"jogador": "Salem Al-Dawsari",
+"tm_jogador": "195332",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2020-02-27",
+"m": "Al-Nassr FC",
+"v": "Al-Ahli SFC",
+"gm": 2,
+"gv": 2,
+"tm_id": "3305045",
+"lances": [
+{
+"lado": "away",
+"jogador": "Petros",
+"tm_jogador": "200558",
+"minuto": 32,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Omar Al-Somah",
+"tm_jogador": "220688",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Giuliano",
+"tm_jogador": "54375",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Giuliano",
+"tm_jogador": "54375",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2020-02-28",
+"m": "Damac FC",
+"v": "Al-Hazem SC",
+"gm": 3,
+"gv": 0,
+"tm_id": "3305046",
+"lances": [
+{
+"lado": "home",
+"jogador": "Farouk Chafaï",
+"tm_jogador": "175170",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Emilio Zelaya",
+"tm_jogador": "30832",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Emilio Zelaya",
+"tm_jogador": "30832",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Penalty goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2020-02-28",
+"m": "Al-Adalah FC",
+"v": "Al-Faisaly FC",
+"gm": 0,
+"gv": 2,
+"tm_id": "3305047",
+"lances": [
+{
+"lado": "away",
+"jogador": "Khaleem Hyland",
+"tm_jogador": "77663",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Awadh Khrees",
+"tm_jogador": "166307",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Mohammed Al-Saiari",
+"tm_jogador": "321046",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Youssef El Jebli",
+"tm_jogador": "324921",
+"minuto": 90,
+"acrescimo": 16,
+"tipo": "Penalty goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2020-02-28",
+"m": "Al-Fayha FC",
+"v": "Al-Raed SFC",
+"gm": 3,
+"gv": 1,
+"tm_id": "3305048",
+"lances": [
+{
+"lado": "away",
+"jogador": "Raed Al-Ghamdi",
+"tm_jogador": "177998",
+"minuto": 5,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Nawaf Al-Sabhi",
+"tm_jogador": "177957",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Gegé",
+"tm_jogador": "158516",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Samuel Owusu",
+"tm_jogador": "340994",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2020-02-29",
+"m": "Al-Fateh SC",
+"v": "Al-Wehda FC",
+"gm": 3,
+"gv": 2,
+"tm_id": "3305049",
+"lances": [
+{
+"lado": "away",
+"jogador": "Youssoufou Niakaté",
+"tm_jogador": "351990",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Luisinho",
+"tm_jogador": "179001",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Sofiane Bendebka",
+"tm_jogador": "248250",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Mitchell te Vrede",
+"tm_jogador": "79127",
+"minuto": 45,
+"acrescimo": 4,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Matías Aguirregaray",
+"tm_jogador": "74232",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2020-02-29",
+"m": "Al-Ettifaq FC",
+"v": "Abha Club",
+"gm": 4,
+"gv": 1,
+"tm_id": "3305050",
+"lances": [
+{
+"lado": "home",
+"jogador": "Walid Azaro",
+"tm_jogador": "471776",
+"minuto": 2,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Walid Azaro",
+"tm_jogador": "471776",
+"minuto": 5,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Saad Al-Salouli",
+"tm_jogador": "206060",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Mohammed Al-Kuwaykibi",
+"tm_jogador": "264888",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+4,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Saad Bguir",
+"tm_jogador": "253752",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2020-02-29",
+"m": "Al-Ittihad Club",
+"v": "Al-Shabab FC",
+"gm": 5,
+"gv": 1,
+"tm_id": "3305051",
+"lances": [
+{
+"lado": "away",
+"jogador": "Makhete Diop",
+"tm_jogador": "124757",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Wilfried Bony",
+"tm_jogador": "81808",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Hamdan Al-Shamrani",
+"tm_jogador": "505496",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Hamdan Al-Shamrani",
+"tm_jogador": "505496",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Alfred N'Diaye",
+"tm_jogador": "77737",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Romarinho",
+"tm_jogador": "193925",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Romarinho",
+"tm_jogador": "193925",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+5,
+1
+]
+}
+]
+},
+{
+"rodada": 21,
+"data": "2020-03-05",
+"m": "Al-Hazem SC",
+"v": "Al-Ittihad Club",
+"gm": 1,
+"gv": 1,
+"tm_id": "3307732",
+"lances": [
+{
+"lado": "away",
+"jogador": "Wilfried Bony",
+"tm_jogador": "81808",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Alemão",
+"tm_jogador": "265649",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Driss Fettouhi",
+"tm_jogador": "78956",
+"minuto": 90,
+"acrescimo": 5,
+"tipo": "Missed penalty",
+"placar": null
+}
+]
+},
+{
+"rodada": 21,
+"data": "2020-03-05",
+"m": "Al-Shabab FC",
+"v": "Al-Adalah FC",
+"gm": 4,
+"gv": 0,
+"tm_id": "3307733",
+"lances": [
+{
+"lado": "away",
+"jogador": "John Ogu",
+"tm_jogador": "84700",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Cristian Guanca",
+"tm_jogador": "167423",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Abdulmajeed Al-Sulayhim",
+"tm_jogador": "324633",
+"minuto": 45,
+"acrescimo": 4,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Abdullah Al-Hamdan",
+"tm_jogador": "68626",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Andria",
+"tm_jogador": "171194",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Abdullah Al-Hamdan",
+"tm_jogador": "68626",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Turki Al-Ammar",
+"tm_jogador": "31671",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+}
+]
+},
+{
+"rodada": 21,
+"data": "2020-03-06",
+"m": "Al-Raed SFC",
+"v": "Al-Fateh SC",
+"gm": 0,
+"gv": 0,
+"tm_id": "3307734",
+"lances": []
+},
+{
+"rodada": 21,
+"data": "2020-03-06",
+"m": "Al-Wehda FC",
+"v": "Damac FC",
+"gm": 3,
+"gv": 2,
+"tm_id": "3307735",
+"lances": [
+{
+"lado": "away",
+"jogador": "Abdullah Al-Jawaey",
+"tm_jogador": "177477",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Youssoufou Niakaté",
+"tm_jogador": "351990",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Anselmo",
+"tm_jogador": "114341",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Luisinho",
+"tm_jogador": "179001",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Emilio Zelaya",
+"tm_jogador": "30832",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+}
+]
+},
+{
+"rodada": 21,
+"data": "2020-03-06",
+"m": "Al-Ahli SFC",
+"v": "Al-Fayha FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "3307736",
+"lances": [
+{
+"lado": "home",
+"jogador": "Omar Al-Somah",
+"tm_jogador": "220688",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 21,
+"data": "2020-03-07",
+"m": "Abha Club",
+"v": "Al-Taawoun FC",
+"gm": 2,
+"gv": 1,
+"tm_id": "3307737",
+"lances": [
+{
+"lado": "home",
+"jogador": "Saleh Al-Abbas",
+"tm_jogador": "675868",
+"minuto": 2,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Amine Atouchi",
+"tm_jogador": "234993",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Rabea Al-Sofiani",
+"tm_jogador": "153584",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 21,
+"data": "2020-03-07",
+"m": "Al-Faisaly FC",
+"v": "Al-Nassr FC",
+"gm": 3,
+"gv": 2,
+"tm_id": "3307738",
+"lances": [
+{
+"lado": "away",
+"jogador": "Petros",
+"tm_jogador": "200558",
+"minuto": 7,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Igor Rossi",
+"tm_jogador": "130616",
+"minuto": 15,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Guilherme",
+"tm_jogador": "444920",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Giuliano",
+"tm_jogador": "54375",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Guilherme",
+"tm_jogador": "444920",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+}
+]
+},
+{
+"rodada": 21,
+"data": "2020-03-07",
+"m": "Al-Hilal SFC",
+"v": "Al-Ettifaq FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "3307739",
+"lances": [
+{
+"lado": "home",
+"jogador": "André Carrillo",
+"tm_jogador": "135057",
+"minuto": 17,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2020-03-11",
+"m": "Damac FC",
+"v": "Al-Hilal SFC",
+"gm": 1,
+"gv": 1,
+"tm_id": "3314283",
+"lances": [
+{
+"lado": "away",
+"jogador": "André Carrillo",
+"tm_jogador": "135057",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Emilio Zelaya",
+"tm_jogador": "30832",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2020-03-11",
+"m": "Al-Ettifaq FC",
+"v": "Al-Shabab FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "3314290",
+"lances": [
+{
+"lado": "home",
+"jogador": "Filip Kiss",
+"tm_jogador": "90360",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2020-03-11",
+"m": "Al-Fayha FC",
+"v": "Abha Club",
+"gm": 0,
+"gv": 2,
+"tm_id": "3314284",
+"lances": [
+{
+"lado": "away",
+"jogador": "Saad Bguir",
+"tm_jogador": "253752",
+"minuto": 29,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Abdullah Al-Qahtani",
+"tm_jogador": "315632",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2020-03-11",
+"m": "Al-Taawoun FC",
+"v": "Al-Ahli SFC",
+"gm": 1,
+"gv": 0,
+"tm_id": "3314285",
+"lances": [
+{
+"lado": "home",
+"jogador": "Nildo Petrolina",
+"tm_jogador": "158427",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2020-03-11",
+"m": "Al-Nassr FC",
+"v": "Al-Raed SFC",
+"gm": 4,
+"gv": 1,
+"tm_id": "3314286",
+"lances": [
+{
+"lado": "away",
+"jogador": "Raed Al-Ghamdi",
+"tm_jogador": "177998",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Abderrazak Hamdallah",
+"tm_jogador": "235052",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Abderrazak Hamdallah",
+"tm_jogador": "235052",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Giuliano",
+"tm_jogador": "54375",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Nordin Amrabat",
+"tm_jogador": "55619",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Abderrazak Hamdallah",
+"tm_jogador": "235052",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2020-03-11",
+"m": "Al-Ittihad Club",
+"v": "Al-Wehda FC",
+"gm": 1,
+"gv": 2,
+"tm_id": "3314288",
+"lances": [
+{
+"lado": "home",
+"jogador": "Romarinho",
+"tm_jogador": "193925",
+"minuto": 14,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Anselmo",
+"tm_jogador": "114341",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Luisinho",
+"tm_jogador": "179001",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2020-03-12",
+"m": "Al-Fateh SC",
+"v": "Al-Adalah FC",
+"gm": 0,
+"gv": 1,
+"tm_id": "3314287",
+"lances": [
+{
+"lado": "away",
+"jogador": "Abdullah Al-Yousef",
+"tm_jogador": "478535",
+"minuto": 5,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Marwane Saadane",
+"tm_jogador": "210009",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+}
+]
+},
+{
+"rodada": 22,
+"data": "2020-03-13",
+"m": "Al-Hazem SC",
+"v": "Al-Faisaly FC",
+"gm": 2,
+"gv": 2,
+"tm_id": "3314289",
+"lances": [
+{
+"lado": "home",
+"jogador": "Alemão",
+"tm_jogador": "265649",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Youssef El Jebli",
+"tm_jogador": "324921",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Osama Al-Khalaf",
+"tm_jogador": "364392",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Mohammed Al-Saiari",
+"tm_jogador": "321046",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 23,
+"data": "2020-08-04",
+"m": "Al-Fateh SC",
+"v": "Al-Fayha FC",
+"gm": 2,
+"gv": 0,
+"tm_id": "3314303",
+"lances": [
+{
+"lado": "home",
+"jogador": "Marwane Saadane",
+"tm_jogador": "210009",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Sofiane Bendebka",
+"tm_jogador": "248250",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 23,
+"data": "2020-08-04",
+"m": "Abha Club",
+"v": "Al-Ittihad Club",
+"gm": 2,
+"gv": 1,
+"tm_id": "3314305",
+"lances": [
+{
+"lado": "away",
+"jogador": "Romarinho",
+"tm_jogador": "193925",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Mehdi Tahrat",
+"tm_jogador": "238584",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Ammar Al-Najjar",
+"tm_jogador": "487472",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 23,
+"data": "2020-08-04",
+"m": "Al-Raed SFC",
+"v": "Damac FC",
+"gm": 3,
+"gv": 0,
+"tm_id": "3314309",
+"lances": [
+{
+"lado": "home",
+"jogador": "Marco Pérez",
+"tm_jogador": "76648",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Ahmad Al-Zain",
+"tm_jogador": "159436",
+"minuto": 45,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Mohammed Fouzair",
+"tm_jogador": "236708",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 23,
+"data": "2020-08-04",
+"m": "Al-Faisaly FC",
+"v": "Al-Taawoun FC",
+"gm": 2,
+"gv": 1,
+"tm_id": "3314304",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ahmed Ashraf",
+"tm_jogador": "572667",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Cédric Amissi",
+"tm_jogador": "166359",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Guilherme",
+"tm_jogador": "444920",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 23,
+"data": "2020-08-04",
+"m": "Al-Ahli SFC",
+"v": "Al-Hazem SC",
+"gm": 4,
+"gv": 2,
+"tm_id": "3314306",
+"lances": [
+{
+"lado": "home",
+"jogador": "Abdulrahman Ghareeb",
+"tm_jogador": "164593",
+"minuto": 3,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Omar Al-Somah",
+"tm_jogador": "220688",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Carlos Strandberg",
+"tm_jogador": "252689",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Jonathan Cafu",
+"tm_jogador": "347100",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Haitham Asiri",
+"tm_jogador": "796803",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Yousef Al-Harbi",
+"tm_jogador": "478533",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Haitham Asiri",
+"tm_jogador": "796803",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 23,
+"data": "2020-08-05",
+"m": "Al-Wehda FC",
+"v": "Al-Shabab FC",
+"gm": 0,
+"gv": 3,
+"tm_id": "3314307",
+"lances": [
+{
+"lado": "away",
+"jogador": "Sebá",
+"tm_jogador": "152176",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Makhete Diop",
+"tm_jogador": "124757",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Makhete Diop",
+"tm_jogador": "124757",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Renato Chaves",
+"tm_jogador": "64870",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Alfred N'Diaye",
+"tm_jogador": "77737",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 23,
+"data": "2020-08-05",
+"m": "Al-Adalah FC",
+"v": "Al-Ettifaq FC",
+"gm": 0,
+"gv": 1,
+"tm_id": "3314310",
+"lances": [
+{
+"lado": "away",
+"jogador": "Saeed Al-Rubaie",
+"tm_jogador": "213257",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 23,
+"data": "2020-08-05",
+"m": "Al-Nassr FC",
+"v": "Al-Hilal SFC",
+"gm": 1,
+"gv": 4,
+"tm_id": "3314308",
+"lances": [
+{
+"lado": "away",
+"jogador": "Sebastian Giovinco",
+"tm_jogador": "52312",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Sultan Al-Ghannam",
+"tm_jogador": "435045",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Bafétimbi Gomis",
+"tm_jogador": "22388",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Eduardo",
+"tm_jogador": "110078",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Bafétimbi Gomis",
+"tm_jogador": "22388",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+4
+]
+}
+]
+},
+{
+"rodada": 24,
+"data": "2020-08-09",
+"m": "Al-Ettifaq FC",
+"v": "Al-Fayha FC",
+"gm": 3,
+"gv": 2,
+"tm_id": "3314320",
+"lances": [
+{
+"lado": "away",
+"jogador": "Nawaf Al-Sabhi",
+"tm_jogador": "177957",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Sami Al-Khaibari",
+"tm_jogador": "506434",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Filip Kiss",
+"tm_jogador": "90360",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Souleymane Doukara",
+"tm_jogador": "171336",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Ali Hazazi",
+"tm_jogador": "153172",
+"minuto": 90,
+"acrescimo": 5,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+}
+]
+},
+{
+"rodada": 24,
+"data": "2020-08-09",
+"m": "Damac FC",
+"v": "Al-Faisaly FC",
+"gm": 2,
+"gv": 1,
+"tm_id": "3314319",
+"lances": [
+{
+"lado": "home",
+"jogador": "Emilio Zelaya",
+"tm_jogador": "30832",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Emilio Zelaya",
+"tm_jogador": "30832",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Youssef El Jebli",
+"tm_jogador": "324921",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 24,
+"data": "2020-08-09",
+"m": "Al-Wehda FC",
+"v": "Al-Raed SFC",
+"gm": 0,
+"gv": 0,
+"tm_id": "3314318",
+"lances": [
+{
+"lado": "away",
+"jogador": "Husein Al-Shuwaish",
+"tm_jogador": "185538",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Mohammed Fouzair",
+"tm_jogador": "236708",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+}
+]
+},
+{
+"rodada": 24,
+"data": "2020-08-09",
+"m": "Al-Ittihad Club",
+"v": "Al-Ahli SFC",
+"gm": 1,
+"gv": 2,
+"tm_id": "3314324",
+"lances": [
+{
+"lado": "away",
+"jogador": "Omar Al-Somah",
+"tm_jogador": "220688",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Abdulelah Al-Malki",
+"tm_jogador": "390855",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Omar Al-Somah",
+"tm_jogador": "220688",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 24,
+"data": "2020-08-10",
+"m": "Al-Shabab FC",
+"v": "Al-Taawoun FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "3314322",
+"lances": [
+{
+"lado": "home",
+"jogador": "Abdulmajeed Al-Sulayhim",
+"tm_jogador": "324633",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 24,
+"data": "2020-08-10",
+"m": "Abha Club",
+"v": "Al-Nassr FC",
+"gm": 0,
+"gv": 2,
+"tm_id": "3314321",
+"lances": [
+{
+"lado": "home",
+"jogador": "Karam Barnawi",
+"tm_jogador": "160599",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Abderrazak Hamdallah",
+"tm_jogador": "235052",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Ahmed Musa",
+"tm_jogador": "168337",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 24,
+"data": "2020-08-10",
+"m": "Al-Hazem SC",
+"v": "Al-Adalah FC",
+"gm": 1,
+"gv": 2,
+"tm_id": "3314317",
+"lances": [
+{
+"lado": "home",
+"jogador": "Carlos Strandberg",
+"tm_jogador": "252689",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Andria",
+"tm_jogador": "171194",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Riyadh Sharahili",
+"tm_jogador": "187951",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 24,
+"data": "2020-08-10",
+"m": "Al-Hilal SFC",
+"v": "Al-Fateh SC",
+"gm": 2,
+"gv": 1,
+"tm_id": "3314323",
+"lances": [
+{
+"lado": "home",
+"jogador": "Bafétimbi Gomis",
+"tm_jogador": "22388",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Bafétimbi Gomis",
+"tm_jogador": "22388",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Marwane Saadane",
+"tm_jogador": "210009",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Bafétimbi Gomis",
+"tm_jogador": "22388",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 25,
+"data": "2020-08-14",
+"m": "Al-Fateh SC",
+"v": "Abha Club",
+"gm": 2,
+"gv": 1,
+"tm_id": "3316151",
+"lances": [
+{
+"lado": "home",
+"jogador": "Bashkim Kadrii",
+"tm_jogador": "91851",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Hassan Al-Qead",
+"tm_jogador": "487480",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Mohammed Naji",
+"tm_jogador": "901147",
+"minuto": 37,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Mitchell te Vrede",
+"tm_jogador": "79127",
+"minuto": 45,
+"acrescimo": 4,
+"tipo": "Missed penalty",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Marwane Saadane",
+"tm_jogador": "210009",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 25,
+"data": "2020-08-14",
+"m": "Al-Fayha FC",
+"v": "Al-Shabab FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "3316153",
+"lances": [
+{
+"lado": "home",
+"jogador": "Samuel Owusu",
+"tm_jogador": "340994",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Danilo Asprilla",
+"tm_jogador": "184997",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 25,
+"data": "2020-08-14",
+"m": "Al-Raed SFC",
+"v": "Al-Hazem SC",
+"gm": 3,
+"gv": 1,
+"tm_id": "3316152",
+"lances": [
+{
+"lado": "home",
+"jogador": "Jehad Al-Hussien",
+"tm_jogador": "63842",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Alemão",
+"tm_jogador": "265649",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Mohammed Fouzair",
+"tm_jogador": "236708",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Mohammed Fouzair",
+"tm_jogador": "236708",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 25,
+"data": "2020-08-14",
+"m": "Al-Ittihad Club",
+"v": "Al-Ettifaq FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "3316154",
+"lances": [
+{
+"lado": "home",
+"jogador": "Fahad Al-Muwallad",
+"tm_jogador": "193153",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Raïs M'Bolhi",
+"tm_jogador": "33465",
+"minuto": 90,
+"acrescimo": 7,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 25,
+"data": "2020-08-15",
+"m": "Al-Adalah FC",
+"v": "Al-Hilal SFC",
+"gm": 0,
+"gv": 4,
+"tm_id": "3316147",
+"lances": [
+{
+"lado": "away",
+"jogador": "Bafétimbi Gomis",
+"tm_jogador": "22388",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Bafétimbi Gomis",
+"tm_jogador": "22388",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Salem Al-Dawsari",
+"tm_jogador": "195332",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Radhi Al-Radhi",
+"tm_jogador": "359340",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Omar Khribin",
+"tm_jogador": "299161",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Penalty goal",
+"placar": [
+0,
+4
+]
+}
+]
+},
+{
+"rodada": 25,
+"data": "2020-08-15",
+"m": "Al-Faisaly FC",
+"v": "Al-Ahli SFC",
+"gm": 2,
+"gv": 0,
+"tm_id": "3316148",
+"lances": [
+{
+"lado": "home",
+"jogador": "Youssef El Jebli",
+"tm_jogador": "324921",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Omar Al-Somah",
+"tm_jogador": "220688",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Khalid Kaabi",
+"tm_jogador": "326012",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 25,
+"data": "2020-08-15",
+"m": "Al-Taawoun FC",
+"v": "Damac FC",
+"gm": 0,
+"gv": 2,
+"tm_id": "3316149",
+"lances": [
+{
+"lado": "away",
+"jogador": "Bilel Saidani",
+"tm_jogador": "292223",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Farouk Chafaï",
+"tm_jogador": "175170",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 25,
+"data": "2020-08-15",
+"m": "Al-Nassr FC",
+"v": "Al-Wehda FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "3316150",
+"lances": [
+{
+"lado": "away",
+"jogador": "Ali Al-Namer",
+"tm_jogador": "572683",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Abderrazak Hamdallah",
+"tm_jogador": "235052",
+"minuto": 45,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 26,
+"data": "2020-08-19",
+"m": "Al-Fateh SC",
+"v": "Al-Ettifaq FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "3316157",
+"lances": [
+{
+"lado": "away",
+"jogador": "Souleymane Doukara",
+"tm_jogador": "171336",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Matías Aguirregaray",
+"tm_jogador": "74232",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Mohammed Al-Fuhaid",
+"tm_jogador": "154550",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 26,
+"data": "2020-08-19",
+"m": "Al-Faisaly FC",
+"v": "Al-Ittihad Club",
+"gm": 1,
+"gv": 1,
+"tm_id": "3316158",
+"lances": [
+{
+"lado": "home",
+"jogador": "Youssef El Jebli",
+"tm_jogador": "324921",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Hamdan Al-Shamrani",
+"tm_jogador": "505496",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 26,
+"data": "2020-08-19",
+"m": "Abha Club",
+"v": "Al-Hazem SC",
+"gm": 0,
+"gv": 2,
+"tm_id": "3316161",
+"lances": [
+{
+"lado": "away",
+"jogador": "Carlos Strandberg",
+"tm_jogador": "252689",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Alemão",
+"tm_jogador": "265649",
+"minuto": 45,
+"acrescimo": 5,
+"tipo": "Penalty goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Ammar Al-Najjar",
+"tm_jogador": "487472",
+"minuto": 90,
+"acrescimo": 6,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 26,
+"data": "2020-08-19",
+"m": "Al-Raed SFC",
+"v": "Al-Shabab FC",
+"gm": 2,
+"gv": 1,
+"tm_id": "3316159",
+"lances": [
+{
+"lado": "away",
+"jogador": "Makhete Diop",
+"tm_jogador": "124757",
+"minuto": 17,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Jalal Daoudi",
+"tm_jogador": "236322",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Jehad Al-Hussien",
+"tm_jogador": "63842",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 26,
+"data": "2020-08-20",
+"m": "Al-Adalah FC",
+"v": "Al-Wehda FC",
+"gm": 2,
+"gv": 4,
+"tm_id": "3316155",
+"lances": [
+{
+"lado": "home",
+"jogador": "Savvas Gentsoglou",
+"tm_jogador": "46728",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Anselmo",
+"tm_jogador": "114341",
+"minuto": 11,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Youssoufou Niakaté",
+"tm_jogador": "351990",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Anselmo",
+"tm_jogador": "114341",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Naif Ahmed Hazazi",
+"tm_jogador": "93468",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Youssoufou Niakaté",
+"tm_jogador": "351990",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+4
+]
+}
+]
+},
+{
+"rodada": 26,
+"data": "2020-08-20",
+"m": "Al-Fayha FC",
+"v": "Damac FC",
+"gm": 0,
+"gv": 0,
+"tm_id": "3316156",
+"lances": []
+},
+{
+"rodada": 26,
+"data": "2020-08-20",
+"m": "Al-Taawoun FC",
+"v": "Al-Nassr FC",
+"gm": 1,
+"gv": 4,
+"tm_id": "3316160",
+"lances": [
+{
+"lado": "away",
+"jogador": "Abderrazak Hamdallah",
+"tm_jogador": "235052",
+"minuto": 5,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Nordin Amrabat",
+"tm_jogador": "55619",
+"minuto": 17,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Abderrazak Hamdallah",
+"tm_jogador": "235052",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Héldon",
+"tm_jogador": "90660",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Abderrazak Hamdallah",
+"tm_jogador": "235052",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+4
+]
+}
+]
+},
+{
+"rodada": 26,
+"data": "2020-08-20",
+"m": "Al-Ahli SFC",
+"v": "Al-Hilal SFC",
+"gm": 2,
+"gv": 1,
+"tm_id": "3316162",
+"lances": [
+{
+"lado": "home",
+"jogador": "Omar Al-Somah",
+"tm_jogador": "220688",
+"minuto": 5,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Ali Al-Bulayhi",
+"tm_jogador": "229877",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Abdulfattah Asiri",
+"tm_jogador": "264236",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 27,
+"data": "2020-08-24",
+"m": "Al-Ettifaq FC",
+"v": "Al-Raed SFC",
+"gm": 4,
+"gv": 0,
+"tm_id": "3328094",
+"lances": [
+{
+"lado": "home",
+"jogador": "Abdullah Al-Salem",
+"tm_jogador": "270377",
+"minuto": 7,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Souleymane Doukara",
+"tm_jogador": "171336",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Filip Kiss",
+"tm_jogador": "90360",
+"minuto": 45,
+"acrescimo": 3,
+"tipo": "Penalty goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Hazaa Al-Hazaa",
+"tm_jogador": "270375",
+"minuto": 90,
+"acrescimo": 5,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+}
+]
+},
+{
+"rodada": 27,
+"data": "2020-08-24",
+"m": "Al-Shabab FC",
+"v": "Abha Club",
+"gm": 1,
+"gv": 1,
+"tm_id": "3328096",
+"lances": [
+{
+"lado": "home",
+"jogador": "Danilo Asprilla",
+"tm_jogador": "184997",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Sebá",
+"tm_jogador": "152176",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Saad Bguir",
+"tm_jogador": "253752",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Abdulmalek Al-Khaibri",
+"tm_jogador": "153526",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 27,
+"data": "2020-08-24",
+"m": "Al-Hazem SC",
+"v": "Al-Fateh SC",
+"gm": 3,
+"gv": 4,
+"tm_id": "3328097",
+"lances": [
+{
+"lado": "away",
+"jogador": "Sofiane Bendebka",
+"tm_jogador": "248250",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Carlos Strandberg",
+"tm_jogador": "252689",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Mitchell te Vrede",
+"tm_jogador": "79127",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Bashkim Kadrii",
+"tm_jogador": "91851",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Osama Al-Khalaf",
+"tm_jogador": "364392",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Ali Al-Hassan",
+"tm_jogador": "141805",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+4
+]
+},
+{
+"lado": "home",
+"jogador": "Abdulrahman Al-Yami",
+"tm_jogador": "509895",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+3,
+4
+]
+}
+]
+},
+{
+"rodada": 27,
+"data": "2020-08-24",
+"m": "Al-Ittihad Club",
+"v": "Al-Fayha FC",
+"gm": 4,
+"gv": 1,
+"tm_id": "3328095",
+"lances": [
+{
+"lado": "home",
+"jogador": "Romarinho",
+"tm_jogador": "193925",
+"minuto": 3,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Romarinho",
+"tm_jogador": "193925",
+"minuto": 5,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Neto",
+"tm_jogador": "291968",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Fahad Al-Muwallad",
+"tm_jogador": "193153",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Fahad Al-Muwallad",
+"tm_jogador": "193153",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+}
+]
+},
+{
+"rodada": 27,
+"data": "2020-08-25",
+"m": "Al-Hilal SFC",
+"v": "Al-Faisaly FC",
+"gm": 2,
+"gv": 0,
+"tm_id": "3328093",
+"lances": [
+{
+"lado": "home",
+"jogador": "Bafétimbi Gomis",
+"tm_jogador": "22388",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Omar Khribin",
+"tm_jogador": "299161",
+"minuto": 90,
+"acrescimo": 6,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 27,
+"data": "2020-08-25",
+"m": "Damac FC",
+"v": "Al-Ahli SFC",
+"gm": 2,
+"gv": 1,
+"tm_id": "3328091",
+"lances": [
+{
+"lado": "home",
+"jogador": "Emilio Zelaya",
+"tm_jogador": "30832",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Emilio Zelaya",
+"tm_jogador": "30832",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Omar Al-Somah",
+"tm_jogador": "220688",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Mohammed Al-Khabrani",
+"tm_jogador": "264826",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 27,
+"data": "2020-08-25",
+"m": "Al-Wehda FC",
+"v": "Al-Taawoun FC",
+"gm": 2,
+"gv": 1,
+"tm_id": "3328092",
+"lances": [
+{
+"lado": "away",
+"jogador": "Cédric Amissi",
+"tm_jogador": "166359",
+"minuto": 7,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Luisinho",
+"tm_jogador": "179001",
+"minuto": 15,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Youssoufou Niakaté",
+"tm_jogador": "351990",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 27,
+"data": "2020-08-25",
+"m": "Al-Nassr FC",
+"v": "Al-Adalah FC",
+"gm": 6,
+"gv": 1,
+"tm_id": "3328090",
+"lances": [
+{
+"lado": "away",
+"jogador": "Andria",
+"tm_jogador": "171194",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Abderrazak Hamdallah",
+"tm_jogador": "235052",
+"minuto": 14,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Giuliano",
+"tm_jogador": "54375",
+"minuto": 17,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Khalid Al-Dubaysh",
+"tm_jogador": "735816",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Ahmed Musa",
+"tm_jogador": "168337",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Giuliano",
+"tm_jogador": "54375",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Abderrazak Hamdallah",
+"tm_jogador": "235052",
+"minuto": 45,
+"acrescimo": 4,
+"tipo": "Goal",
+"placar": [
+5,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Abdulaziz Al-Dawsari",
+"tm_jogador": "153351",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+6,
+1
+]
+}
+]
+},
+{
+"rodada": 28,
+"data": "2020-08-29",
+"m": "Al-Adalah FC",
+"v": "Al-Raed SFC",
+"gm": 1,
+"gv": 1,
+"tm_id": "3328098",
+"lances": [
+{
+"lado": "away",
+"jogador": "Jalal Daoudi",
+"tm_jogador": "236322",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Naif Ahmed Hazazi",
+"tm_jogador": "93468",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 28,
+"data": "2020-08-29",
+"m": "Damac FC",
+"v": "Abha Club",
+"gm": 2,
+"gv": 2,
+"tm_id": "3328101",
+"lances": [
+{
+"lado": "home",
+"jogador": "Emilio Zelaya",
+"tm_jogador": "30832",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Hassan Al-Qead",
+"tm_jogador": "487480",
+"minuto": 15,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Sergio Vittor",
+"tm_jogador": "91597",
+"minuto": 45,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Mohanad Al-Najai",
+"tm_jogador": "901094",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Karim Aouadhi",
+"tm_jogador": "133069",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 28,
+"data": "2020-08-29",
+"m": "Al-Hilal SFC",
+"v": "Al-Hazem SC",
+"gm": 4,
+"gv": 1,
+"tm_id": "3328102",
+"lances": [
+{
+"lado": "away",
+"jogador": "Abdulrahman Al-Yami",
+"tm_jogador": "509895",
+"minuto": 3,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Salem Al-Dawsari",
+"tm_jogador": "195332",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Bafétimbi Gomis",
+"tm_jogador": "22388",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Bafétimbi Gomis",
+"tm_jogador": "22388",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Bafétimbi Gomis",
+"tm_jogador": "22388",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+4,
+1
+]
+}
+]
+},
+{
+"rodada": 28,
+"data": "2020-08-29",
+"m": "Al-Nassr FC",
+"v": "Al-Fayha FC",
+"gm": 2,
+"gv": 1,
+"tm_id": "3328103",
+"lances": [
+{
+"lado": "away",
+"jogador": "Ima Andriatsima",
+"tm_jogador": "60770",
+"minuto": 7,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Abderrazak Hamdallah",
+"tm_jogador": "235052",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Abderrazak Hamdallah",
+"tm_jogador": "235052",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 28,
+"data": "2020-08-30",
+"m": "Al-Fateh SC",
+"v": "Al-Ittihad Club",
+"gm": 1,
+"gv": 1,
+"tm_id": "3328100",
+"lances": [
+{
+"lado": "away",
+"jogador": "Abdulaziz Al-Bishi",
+"tm_jogador": "153350",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Mitchell te Vrede",
+"tm_jogador": "79127",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Romarinho",
+"tm_jogador": "193925",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 28,
+"data": "2020-08-30",
+"m": "Al-Faisaly FC",
+"v": "Al-Wehda FC",
+"gm": 2,
+"gv": 1,
+"tm_id": "3328099",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ahmed Ashraf",
+"tm_jogador": "572667",
+"minuto": 29,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Guilherme",
+"tm_jogador": "444920",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Luisinho",
+"tm_jogador": "179001",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 28,
+"data": "2020-08-30",
+"m": "Al-Taawoun FC",
+"v": "Al-Ettifaq FC",
+"gm": 0,
+"gv": 1,
+"tm_id": "3328104",
+"lances": [
+{
+"lado": "away",
+"jogador": "Abdullah Al-Salem",
+"tm_jogador": "270377",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Cédric Amissi",
+"tm_jogador": "166359",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 28,
+"data": "2020-08-30",
+"m": "Al-Ahli SFC",
+"v": "Al-Shabab FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "3328105",
+"lances": [
+{
+"lado": "away",
+"jogador": "Cristian Guanca",
+"tm_jogador": "167423",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Ali Al-Asmari",
+"tm_jogador": "509898",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 29,
+"data": "2020-09-04",
+"m": "Al-Raed SFC",
+"v": "Al-Faisaly FC",
+"gm": 2,
+"gv": 1,
+"tm_id": "3328106",
+"lances": [
+{
+"lado": "home",
+"jogador": "Mohammed Fouzair",
+"tm_jogador": "236708",
+"minuto": 15,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Guilherme",
+"tm_jogador": "444920",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Jalal Daoudi",
+"tm_jogador": "236322",
+"minuto": 45,
+"acrescimo": 5,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Arnaud Djoum",
+"tm_jogador": "42539",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 29,
+"data": "2020-09-04",
+"m": "Al-Ettifaq FC",
+"v": "Damac FC",
+"gm": 0,
+"gv": 2,
+"tm_id": "3328107",
+"lances": [
+{
+"lado": "away",
+"jogador": "Emilio Zelaya",
+"tm_jogador": "30832",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Mohammed Harzan",
+"tm_jogador": "506072",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 29,
+"data": "2020-09-04",
+"m": "Abha Club",
+"v": "Al-Ahli SFC",
+"gm": 2,
+"gv": 1,
+"tm_id": "3328108",
+"lances": [
+{
+"lado": "home",
+"jogador": "Saad Bguir",
+"tm_jogador": "253752",
+"minuto": 32,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Abdullah Hassoun",
+"tm_jogador": "509900",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Saad Bguir",
+"tm_jogador": "253752",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 29,
+"data": "2020-09-04",
+"m": "Al-Wehda FC",
+"v": "Al-Hilal SFC",
+"gm": 1,
+"gv": 3,
+"tm_id": "3328109",
+"lances": [
+{
+"lado": "away",
+"jogador": "Bafétimbi Gomis",
+"tm_jogador": "22388",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Mohamed Kanno",
+"tm_jogador": "308120",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Renato Chaves",
+"tm_jogador": "64870",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Salman Al-Faraj",
+"tm_jogador": "155487",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+}
+]
+},
+{
+"rodada": 29,
+"data": "2020-09-04",
+"m": "Al-Ittihad Club",
+"v": "Al-Nassr FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "3328110",
+"lances": [
+{
+"lado": "away",
+"jogador": "Abderrazak Hamdallah",
+"tm_jogador": "235052",
+"minuto": 4,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Wilfried Bony",
+"tm_jogador": "81808",
+"minuto": 11,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 29,
+"data": "2020-09-04",
+"m": "Al-Fayha FC",
+"v": "Al-Adalah FC",
+"gm": 2,
+"gv": 0,
+"tm_id": "3328111",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ali Al-Mazidi",
+"tm_jogador": "185669",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Neto",
+"tm_jogador": "291968",
+"minuto": 45,
+"acrescimo": 7,
+"tipo": "Missed penalty",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Samuel Owusu",
+"tm_jogador": "340994",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 29,
+"data": "2020-09-04",
+"m": "Al-Shabab FC",
+"v": "Al-Hazem SC",
+"gm": 1,
+"gv": 0,
+"tm_id": "3328112",
+"lances": [
+{
+"lado": "home",
+"jogador": "Cristian Guanca",
+"tm_jogador": "167423",
+"minuto": 46,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 29,
+"data": "2020-09-04",
+"m": "Al-Fateh SC",
+"v": "Al-Taawoun FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "3328113",
+"lances": [
+{
+"lado": "home",
+"jogador": "Mitchell te Vrede",
+"tm_jogador": "79127",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 30,
+"data": "2020-09-09",
+"m": "Al-Faisaly FC",
+"v": "Abha Club",
+"gm": 2,
+"gv": 1,
+"tm_id": "3328114",
+"lances": [
+{
+"lado": "home",
+"jogador": "William",
+"tm_jogador": "153207",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Raphael Silva",
+"tm_jogador": "280283",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Karim Aouadhi",
+"tm_jogador": "133069",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 30,
+"data": "2020-09-09",
+"m": "Al-Adalah FC",
+"v": "Al-Ittihad Club",
+"gm": 0,
+"gv": 2,
+"tm_id": "3328115",
+"lances": [
+{
+"lado": "away",
+"jogador": "Fahad Al-Muwallad",
+"tm_jogador": "193153",
+"minuto": 11,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Wilfried Bony",
+"tm_jogador": "81808",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 30,
+"data": "2020-09-09",
+"m": "Al-Hilal SFC",
+"v": "Al-Shabab FC",
+"gm": 2,
+"gv": 1,
+"tm_id": "3328116",
+"lances": [
+{
+"lado": "home",
+"jogador": "Bafétimbi Gomis",
+"tm_jogador": "22388",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Cristian Guanca",
+"tm_jogador": "167423",
+"minuto": 46,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Bafétimbi Gomis",
+"tm_jogador": "22388",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 30,
+"data": "2020-09-09",
+"m": "Damac FC",
+"v": "Al-Fateh SC",
+"gm": 4,
+"gv": 3,
+"tm_id": "3328117",
+"lances": [
+{
+"lado": "home",
+"jogador": "Emilio Zelaya",
+"tm_jogador": "30832",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Ibrahim Chenihi",
+"tm_jogador": "232873",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Mohammed Naji",
+"tm_jogador": "901147",
+"minuto": 45,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Mitchell te Vrede",
+"tm_jogador": "79127",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Emilio Zelaya",
+"tm_jogador": "30832",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+3,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Mitchell te Vrede",
+"tm_jogador": "79127",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+3,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Abdullah Al-Jawaey",
+"tm_jogador": "177477",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+3
+]
+}
+]
+},
+{
+"rodada": 30,
+"data": "2020-09-09",
+"m": "Al-Nassr FC",
+"v": "Al-Ettifaq FC",
+"gm": 3,
+"gv": 2,
+"tm_id": "3328118",
+"lances": [
+{
+"lado": "home",
+"jogador": "Abderrazak Hamdallah",
+"tm_jogador": "235052",
+"minuto": 7,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Saleh Al-Amri",
+"tm_jogador": "229940",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Giuliano",
+"tm_jogador": "54375",
+"minuto": 45,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Abdulfattah Adam",
+"tm_jogador": "265966",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Hazaa Al-Hazaa",
+"tm_jogador": "270375",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+}
+]
+},
+{
+"rodada": 30,
+"data": "2020-09-09",
+"m": "Al-Ahli SFC",
+"v": "Al-Raed SFC",
+"gm": 2,
+"gv": 0,
+"tm_id": "3328119",
+"lances": [
+{
+"lado": "home",
+"jogador": "Salman Al-Muwashar",
+"tm_jogador": "178033",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Omar Al-Somah",
+"tm_jogador": "220688",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 30,
+"data": "2020-09-09",
+"m": "Al-Taawoun FC",
+"v": "Al-Fayha FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "3328120",
+"lances": [
+{
+"lado": "away",
+"jogador": "Neto",
+"tm_jogador": "291968",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Mohammed Al-Sahlawi",
+"tm_jogador": "150787",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 30,
+"data": "2020-09-09",
+"m": "Al-Hazem SC",
+"v": "Al-Wehda FC",
+"gm": 0,
+"gv": 2,
+"tm_id": "3328121",
+"lances": [
+{
+"lado": "away",
+"jogador": "Youssoufou Niakaté",
+"tm_jogador": "351990",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Luisinho",
+"tm_jogador": "179001",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+}
+]

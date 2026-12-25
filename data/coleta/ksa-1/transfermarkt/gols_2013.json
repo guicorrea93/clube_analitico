@@ -1,0 +1,7619 @@
+[
+{
+"rodada": 1,
+"data": "2013-08-23",
+"m": "Al-Nassr FC",
+"v": "Najran SC",
+"gm": 2,
+"gv": 0,
+"tm_id": "2365461",
+"lances": [
+{
+"lado": "home",
+"jogador": "Mohammed Al-Sahlawi",
+"tm_jogador": "150787",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Yahya Al-Shehri",
+"tm_jogador": "150788",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2013-08-23",
+"m": "Al-Fateh SC",
+"v": "Al-Taawoun FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "2365463",
+"lances": [
+{
+"lado": "away",
+"jogador": "Abdoh Hakami",
+"tm_jogador": "153178",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Élton",
+"tm_jogador": "48669",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2013-08-23",
+"m": "Al-Nahdah FC",
+"v": "Al-Shoulla FC",
+"gm": 2,
+"gv": 2,
+"tm_id": "2389987",
+"lances": [
+{
+"lado": "away",
+"jogador": "Waleed Al-Gizani",
+"tm_jogador": "153630",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Renan Silva",
+"tm_jogador": "151665",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Mosfer Al-Bishi",
+"tm_jogador": "264714",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Ismail Abdullatif",
+"tm_jogador": "86024",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2013-08-24",
+"m": "Al-Raed SFC",
+"v": "Al-Ettifaq FC",
+"gm": 2,
+"gv": 1,
+"tm_id": "2365464",
+"lances": [
+{
+"lado": "home",
+"jogador": "Issoumaila Dao",
+"tm_jogador": "22387",
+"minuto": 0,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Hussain Al-Hadhri",
+"tm_jogador": "315622",
+"minuto": 0,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Ibrahim Hazzazi",
+"tm_jogador": "147877",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2013-08-24",
+"m": "Al-Hilal SFC",
+"v": "Al-Orobah FC",
+"gm": 3,
+"gv": 0,
+"tm_id": "2367622",
+"lances": [
+{
+"lado": "home",
+"jogador": "Nasser Al-Shamrani",
+"tm_jogador": "107307",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Majed Al-Marshadi",
+"tm_jogador": "86281",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Thiago Neves",
+"tm_jogador": "53262",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2013-08-25",
+"m": "Al-Faisaly FC",
+"v": "Al-Ahli SFC",
+"gm": 1,
+"gv": 3,
+"tm_id": "2365465",
+"lances": [
+{
+"lado": "away",
+"jogador": "Osama Hawsawi",
+"tm_jogador": "86054",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Hyun-jun Suk",
+"tm_jogador": "129990",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Bruno César",
+"tm_jogador": "110074",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Omar Abdulaziz",
+"tm_jogador": "159557",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2013-08-26",
+"m": "Al-Shabab FC",
+"v": "Al-Ittihad Club",
+"gm": 1,
+"gv": 4,
+"tm_id": "2365462",
+"lances": [
+{
+"lado": "home",
+"jogador": "Naif Ahmed Hazazi",
+"tm_jogador": "93468",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Mukhtar Fallatah",
+"tm_jogador": "153378",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Mukhtar Fallatah",
+"tm_jogador": "153378",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Mukhtar Fallatah",
+"tm_jogador": "153378",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Mukhtar Fallatah",
+"tm_jogador": "153378",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+4
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "2013-08-30",
+"m": "Al-Ettifaq FC",
+"v": "Al-Hilal SFC",
+"gm": 1,
+"gv": 3,
+"tm_id": "2365479",
+"lances": [
+{
+"lado": "away",
+"jogador": "Mohammad Al-Shalhoub",
+"tm_jogador": "31677",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Nasser Al-Shamrani",
+"tm_jogador": "107307",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "N'Diaye Papa Waigo",
+"tm_jogador": "21871",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Salem Al-Dawsari",
+"tm_jogador": "195332",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "N'Diaye Papa Waigo",
+"tm_jogador": "21871",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+}
+]
+},
+{
+"rodada": 2,
+"data": "2013-08-30",
+"m": "Al-Taawoun FC",
+"v": "Al-Faisaly FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "2365485",
+"lances": [
+{
+"lado": "home",
+"jogador": "Paul Alo'o Efoulou",
+"tm_jogador": "57342",
+"minuto": 46,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Khalil Bani Attiah",
+"tm_jogador": "203875",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "2013-08-30",
+"m": "Najran SC",
+"v": "Al-Raed SFC",
+"gm": 1,
+"gv": 0,
+"tm_id": "2365486",
+"lances": []
+},
+{
+"rodada": 2,
+"data": "2013-08-30",
+"m": "Al-Fateh SC",
+"v": "Al-Nahdah FC",
+"gm": 4,
+"gv": 0,
+"tm_id": "2389988",
+"lances": [
+{
+"lado": "home",
+"jogador": "Hamdan Al-Hamdan",
+"tm_jogador": "153523",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Doris Fuakuputu",
+"tm_jogador": "159626",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Doris Fuakuputu",
+"tm_jogador": "159626",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Élton",
+"tm_jogador": "48669",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "2013-08-31",
+"m": "Al-Ahli SFC",
+"v": "Al-Nassr FC",
+"gm": 0,
+"gv": 0,
+"tm_id": "2365491",
+"lances": []
+},
+{
+"rodada": 2,
+"data": "2013-08-31",
+"m": "Al-Shoulla FC",
+"v": "Al-Shabab FC",
+"gm": 0,
+"gv": 1,
+"tm_id": "2365506",
+"lances": [
+{
+"lado": "away",
+"jogador": "Naif Ahmed Hazazi",
+"tm_jogador": "93468",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "2013-08-31",
+"m": "Al-Orobah FC",
+"v": "Al-Ittihad Club",
+"gm": 1,
+"gv": 0,
+"tm_id": "2367623",
+"lances": [
+{
+"lado": "away",
+"jogador": "Mukhtar Fallatah",
+"tm_jogador": "153378",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Mashari Jadie Al-Anazi",
+"tm_jogador": "264882",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2013-09-11",
+"m": "Al-Ahli SFC",
+"v": "Al-Orobah FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "2367624",
+"lances": [
+{
+"lado": "home",
+"jogador": "Taiseer Al-Jassam",
+"tm_jogador": "93465",
+"minuto": 3,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Charles Edoa",
+"tm_jogador": "88822",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2013-09-12",
+"m": "Al-Shabab FC",
+"v": "Al-Raed SFC",
+"gm": 5,
+"gv": 2,
+"tm_id": "2365498",
+"lances": [
+{
+"lado": "home",
+"jogador": "Saeed Al-Dossari",
+"tm_jogador": "209578",
+"minuto": 3,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Abdulmajeed Al-Ruwaili",
+"tm_jogador": "141975",
+"minuto": 7,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Naif Ahmed Hazazi",
+"tm_jogador": "93468",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Fahad Al-Juhani",
+"tm_jogador": "209741",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Meshal Al-Enazi",
+"tm_jogador": "209491",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Rafinha",
+"tm_jogador": "52894",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Saeed Al-Dossari",
+"tm_jogador": "209578",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+5,
+2
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2013-09-13",
+"m": "Al-Ittihad Club",
+"v": "Al-Fateh SC",
+"gm": 4,
+"gv": 2,
+"tm_id": "2365492",
+"lances": [
+{
+"lado": "away",
+"jogador": "Abdulaziz Abushqra",
+"tm_jogador": "185543",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Jóbson",
+"tm_jogador": "107026",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Hamdan Al-Hamdan",
+"tm_jogador": "153523",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Leandro Bonfim",
+"tm_jogador": "4348",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Ahmed Al-Fraidi",
+"tm_jogador": "86769",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Jóbson",
+"tm_jogador": "107026",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+2
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2013-09-13",
+"m": "Najran SC",
+"v": "Al-Taawoun FC",
+"gm": 1,
+"gv": 2,
+"tm_id": "2365499",
+"lances": []
+},
+{
+"rodada": 3,
+"data": "2013-09-13",
+"m": "Al-Ettifaq FC",
+"v": "Al-Shoulla FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "2365507",
+"lances": [
+{
+"lado": "home",
+"jogador": "Nicolae Grigore",
+"tm_jogador": "35437",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2013-09-14",
+"m": "Al-Faisaly FC",
+"v": "Al-Hilal SFC",
+"gm": 1,
+"gv": 3,
+"tm_id": "2365501",
+"lances": [
+{
+"lado": "home",
+"jogador": "Mansour Hamzi",
+"tm_jogador": "315050",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Salem Al-Dawsari",
+"tm_jogador": "195332",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Thiago Neves",
+"tm_jogador": "53262",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Sultan Al-Deayea",
+"tm_jogador": "308094",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2013-09-14",
+"m": "Al-Nassr FC",
+"v": "Al-Nahdah FC",
+"gm": 4,
+"gv": 1,
+"tm_id": "2389989",
+"lances": [
+{
+"lado": "home",
+"jogador": "Everton",
+"tm_jogador": "44349",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Abdulrahim Jaizawi",
+"tm_jogador": "147861",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Élton",
+"tm_jogador": "41052",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Omar Hawsawi",
+"tm_jogador": "180216",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Jassim Al-Hamdan",
+"tm_jogador": "312700",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2013-09-20",
+"m": "Al-Hilal SFC",
+"v": "Al-Ittihad Club",
+"gm": 5,
+"gv": 2,
+"tm_id": "2365512",
+"lances": [
+{
+"lado": "away",
+"jogador": "Fahad Al-Muwallad",
+"tm_jogador": "193153",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Thiago Neves",
+"tm_jogador": "53262",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Jóbson",
+"tm_jogador": "107026",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Sung-hwan Cho",
+"tm_jogador": "90780",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Adil Hermach",
+"tm_jogador": "22395",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Thiago Neves",
+"tm_jogador": "53262",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Nasser Al-Shamrani",
+"tm_jogador": "107307",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+5,
+2
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2013-09-20",
+"m": "Al-Raed SFC",
+"v": "Al-Nassr FC",
+"gm": 0,
+"gv": 3,
+"tm_id": "2365513",
+"lances": [
+{
+"lado": "away",
+"jogador": "Élton",
+"tm_jogador": "41052",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Everton",
+"tm_jogador": "44349",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Rafael Bastos",
+"tm_jogador": "30946",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+3
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2013-09-21",
+"m": "Al-Taawoun FC",
+"v": "Al-Ettifaq FC",
+"gm": 2,
+"gv": 2,
+"tm_id": "2365493",
+"lances": [
+{
+"lado": "away",
+"jogador": "N'Diaye Papa Waigo",
+"tm_jogador": "21871",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Paul Alo'o Efoulou",
+"tm_jogador": "57342",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Paul Alo'o Efoulou",
+"tm_jogador": "57342",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2013-09-21",
+"m": "Al-Shoulla FC",
+"v": "Najran SC",
+"gm": 1,
+"gv": 2,
+"tm_id": "2365500",
+"lances": []
+},
+{
+"rodada": 4,
+"data": "2013-09-21",
+"m": "Al-Orobah FC",
+"v": "Al-Faisaly FC",
+"gm": 1,
+"gv": 2,
+"tm_id": "2369692",
+"lances": [
+{
+"lado": "away",
+"jogador": "Abdullah Al-Mutairi",
+"tm_jogador": "187934",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Mashari Jadie Al-Anazi",
+"tm_jogador": "264882",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Mohammed Salem",
+"tm_jogador": "142408",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2013-09-23",
+"m": "Al-Shabab FC",
+"v": "Al-Fateh SC",
+"gm": 1,
+"gv": 1,
+"tm_id": "2365505",
+"lances": [
+{
+"lado": "home",
+"jogador": "Fernando",
+"tm_jogador": "15338",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Hamdan Al-Hamdan",
+"tm_jogador": "153523",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2013-09-23",
+"m": "Al-Nahdah FC",
+"v": "Al-Ahli SFC",
+"gm": 1,
+"gv": 5,
+"tm_id": "2389990",
+"lances": [
+{
+"lado": "away",
+"jogador": "Younis Mahmoud",
+"tm_jogador": "77211",
+"minuto": 5,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Younis Mahmoud",
+"tm_jogador": "77211",
+"minuto": 32,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Bruno César",
+"tm_jogador": "110074",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Mansour Al-Harbi",
+"tm_jogador": "149862",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+4
+]
+},
+{
+"lado": "away",
+"jogador": "Bruno César",
+"tm_jogador": "110074",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Goal",
+"placar": [
+0,
+5
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "2013-09-26",
+"m": "Al-Nassr FC",
+"v": "Al-Shoulla FC",
+"gm": 2,
+"gv": 0,
+"tm_id": "2365508",
+"lances": [
+{
+"lado": "home",
+"jogador": "Rafael Bastos",
+"tm_jogador": "30946",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Rafael Bastos",
+"tm_jogador": "30946",
+"minuto": 32,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "2013-09-27",
+"m": "Al-Ittihad Club",
+"v": "Al-Taawoun FC",
+"gm": 2,
+"gv": 1,
+"tm_id": "2365521",
+"lances": [
+{
+"lado": "home",
+"jogador": "Fernando Baiano",
+"tm_jogador": "9415",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Leandro Bonfim",
+"tm_jogador": "4348",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Vinícius Reche",
+"tm_jogador": "54505",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "2013-09-27",
+"m": "Najran SC",
+"v": "Al-Ettifaq FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "2390079",
+"lances": []
+},
+{
+"rodada": 5,
+"data": "2013-09-28",
+"m": "Al-Fateh SC",
+"v": "Al-Orobah FC",
+"gm": 0,
+"gv": 0,
+"tm_id": "2390080",
+"lances": []
+},
+{
+"rodada": 5,
+"data": "2013-09-28",
+"m": "Al-Faisaly FC",
+"v": "Al-Shabab FC",
+"gm": 0,
+"gv": 0,
+"tm_id": "2390081",
+"lances": []
+},
+{
+"rodada": 5,
+"data": "2013-09-28",
+"m": "Al-Ahli SFC",
+"v": "Al-Hilal SFC",
+"gm": 1,
+"gv": 1,
+"tm_id": "2390082",
+"lances": [
+{
+"lado": "home",
+"jogador": "Bruno César",
+"tm_jogador": "110074",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Nasser Al-Shamrani",
+"tm_jogador": "107307",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "2013-09-28",
+"m": "Al-Raed SFC",
+"v": "Al-Nahdah FC",
+"gm": 0,
+"gv": 0,
+"tm_id": "2390083",
+"lances": []
+},
+{
+"rodada": 6,
+"data": "2013-10-04",
+"m": "Al-Shoulla FC",
+"v": "Al-Taawoun FC",
+"gm": 1,
+"gv": 2,
+"tm_id": "2365472",
+"lances": []
+},
+{
+"rodada": 6,
+"data": "2013-10-04",
+"m": "Al-Fateh SC",
+"v": "Al-Faisaly FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "2365523",
+"lances": [
+{
+"lado": "home",
+"jogador": "Élton",
+"tm_jogador": "48669",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2013-10-04",
+"m": "Al-Ittihad Club",
+"v": "Al-Ahli SFC",
+"gm": 0,
+"gv": 0,
+"tm_id": "2390084",
+"lances": [
+{
+"lado": "home",
+"jogador": "Mukhtar Fallatah",
+"tm_jogador": "153378",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+}
+]
+},
+{
+"rodada": 6,
+"data": "2013-10-04",
+"m": "Al-Nahdah FC",
+"v": "Najran SC",
+"gm": 2,
+"gv": 5,
+"tm_id": "2390085",
+"lances": []
+},
+{
+"rodada": 6,
+"data": "2013-10-05",
+"m": "Al-Hilal SFC",
+"v": "Al-Raed SFC",
+"gm": 1,
+"gv": 2,
+"tm_id": "2365515",
+"lances": [
+{
+"lado": "home",
+"jogador": "Nasser Al-Shamrani",
+"tm_jogador": "107307",
+"minuto": 7,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Bruno Moreno",
+"tm_jogador": "112899",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Bruno Moreno",
+"tm_jogador": "112899",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2013-10-05",
+"m": "Al-Orobah FC",
+"v": "Al-Nassr FC",
+"gm": 0,
+"gv": 0,
+"tm_id": "2390086",
+"lances": []
+},
+{
+"rodada": 6,
+"data": "2013-10-05",
+"m": "Al-Ettifaq FC",
+"v": "Al-Shabab FC",
+"gm": 0,
+"gv": 1,
+"tm_id": "2390087",
+"lances": [
+{
+"lado": "away",
+"jogador": "Abdulmajeed Al-Ruwaili",
+"tm_jogador": "141975",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2013-10-25",
+"m": "Al-Shabab FC",
+"v": "Najran SC",
+"gm": 5,
+"gv": 1,
+"tm_id": "2365470",
+"lances": [
+{
+"lado": "home",
+"jogador": "Naif Ahmed Hazazi",
+"tm_jogador": "93468",
+"minuto": 2,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Hassan Muath",
+"tm_jogador": "126381",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Sayyaf Al-Bishi",
+"tm_jogador": "153242",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Ahmad Al-Suhail",
+"tm_jogador": "153259",
+"minuto": 45,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Macnelly Torres",
+"tm_jogador": "63198",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Muhannad Assiri",
+"tm_jogador": "153347",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+5,
+1
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2013-10-25",
+"m": "Al-Ahli SFC",
+"v": "Al-Shoulla FC",
+"gm": 5,
+"gv": 2,
+"tm_id": "2365524",
+"lances": [
+{
+"lado": "home",
+"jogador": "Younis Mahmoud",
+"tm_jogador": "77211",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Mustafa Mahdi Al-Bassas",
+"tm_jogador": "193164",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Mustafa Mahdi Al-Bassas",
+"tm_jogador": "193164",
+"minuto": 32,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Ali Al-Zubaidi",
+"tm_jogador": "193155",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Lassana Fané",
+"tm_jogador": "114950",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Mootaz Al-Mousa",
+"tm_jogador": "148214",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Victor Simões",
+"tm_jogador": "13050",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+5,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Abdullah Al-Mayouf",
+"tm_jogador": "147866",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Mohammad Mustafa",
+"tm_jogador": "204087",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+5,
+2
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2013-10-25",
+"m": "Al-Taawoun FC",
+"v": "Al-Hilal SFC",
+"gm": 1,
+"gv": 2,
+"tm_id": "2390088",
+"lances": [
+{
+"lado": "away",
+"jogador": "Thiago Neves",
+"tm_jogador": "53262",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Paul Alo'o Efoulou",
+"tm_jogador": "57342",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Yasser Al-Qahtani",
+"tm_jogador": "31676",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2013-10-25",
+"m": "Al-Faisaly FC",
+"v": "Al-Ittihad Club",
+"gm": 3,
+"gv": 0,
+"tm_id": "2390089",
+"lances": [
+{
+"lado": "home",
+"jogador": "Mansour Hamzi",
+"tm_jogador": "315050",
+"minuto": 2,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Khalil Bani Attiah",
+"tm_jogador": "203875",
+"minuto": 32,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Khalil Bani Attiah",
+"tm_jogador": "203875",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2013-10-26",
+"m": "Al-Nassr FC",
+"v": "Al-Fateh SC",
+"gm": 1,
+"gv": 0,
+"tm_id": "2390090",
+"lances": [
+{
+"lado": "home",
+"jogador": "Hussein Abdulghani",
+"tm_jogador": "78825",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Mohammed Al-Sahlawi",
+"tm_jogador": "150787",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Mishal Al-Saeed",
+"tm_jogador": "142372",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 7,
+"data": "2013-10-26",
+"m": "Al-Ettifaq FC",
+"v": "Al-Nahdah FC",
+"gm": 2,
+"gv": 1,
+"tm_id": "2390091",
+"lances": [
+{
+"lado": "home",
+"jogador": "N'Diaye Papa Waigo",
+"tm_jogador": "21871",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Nicolae Grigore",
+"tm_jogador": "35437",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Jassim Al-Hamdan",
+"tm_jogador": "312700",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2013-10-26",
+"m": "Al-Raed SFC",
+"v": "Al-Orobah FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "2390092",
+"lances": [
+{
+"lado": "away",
+"jogador": "Abdulaziz Fallatah",
+"tm_jogador": "159694",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Meshal Al-Enazi",
+"tm_jogador": "209491",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Abdulaziz Al-Jebreen",
+"tm_jogador": "209493",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 8,
+"data": "2013-10-31",
+"m": "Al-Ahli SFC",
+"v": "Al-Raed SFC",
+"gm": 0,
+"gv": 0,
+"tm_id": "2365478",
+"lances": []
+},
+{
+"rodada": 8,
+"data": "2013-11-01",
+"m": "Al-Hilal SFC",
+"v": "Al-Shabab FC",
+"gm": 4,
+"gv": 1,
+"tm_id": "2390093",
+"lances": [
+{
+"lado": "home",
+"jogador": "Walid Al-Jahdali",
+"tm_jogador": "188115",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Thiago Neves",
+"tm_jogador": "53262",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Nasser Al-Shamrani",
+"tm_jogador": "107307",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Thiago Neves",
+"tm_jogador": "53262",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Muhannad Assiri",
+"tm_jogador": "153347",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2013-11-01",
+"m": "Al-Ittihad Club",
+"v": "Al-Ettifaq FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "2390094",
+"lances": [
+{
+"lado": "home",
+"jogador": "Fahad Al-Muwallad",
+"tm_jogador": "193153",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Hassan Kadesh",
+"tm_jogador": "260859",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2013-11-01",
+"m": "Najran SC",
+"v": "Al-Orobah FC",
+"gm": 2,
+"gv": 0,
+"tm_id": "2390095",
+"lances": [
+{
+"lado": "home",
+"jogador": "Jandson",
+"tm_jogador": "75149",
+"minuto": 32,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Jandson",
+"tm_jogador": "75149",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2013-11-01",
+"m": "Al-Nahdah FC",
+"v": "Al-Taawoun FC",
+"gm": 0,
+"gv": 2,
+"tm_id": "2390096",
+"lances": [
+{
+"lado": "away",
+"jogador": "Paul Alo'o Efoulou",
+"tm_jogador": "57342",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Paul Alo'o Efoulou",
+"tm_jogador": "57342",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2013-11-02",
+"m": "Al-Shoulla FC",
+"v": "Al-Fateh SC",
+"gm": 2,
+"gv": 2,
+"tm_id": "2390097",
+"lances": [
+{
+"lado": "away",
+"jogador": "Élton",
+"tm_jogador": "48669",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Hassan Al-Tir",
+"tm_jogador": "110069",
+"minuto": 37,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Waleed Al-Gizani",
+"tm_jogador": "153630",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Élton",
+"tm_jogador": "48669",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2013-11-02",
+"m": "Al-Faisaly FC",
+"v": "Al-Nassr FC",
+"gm": 0,
+"gv": 2,
+"tm_id": "2390098",
+"lances": [
+{
+"lado": "away",
+"jogador": "Mohammed Al-Sahlawi",
+"tm_jogador": "150787",
+"minuto": 29,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Mohammed Al-Sahlawi",
+"tm_jogador": "150787",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2013-11-06",
+"m": "Al-Orobah FC",
+"v": "Al-Shoulla FC",
+"gm": 2,
+"gv": 2,
+"tm_id": "2390372",
+"lances": [
+{
+"lado": "home",
+"jogador": "Abdallah Deeb",
+"tm_jogador": "69289",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Hassan Al-Tir",
+"tm_jogador": "110069",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Charles Edoa",
+"tm_jogador": "88822",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Fahad Mohammed Al-Munaif",
+"tm_jogador": "210110",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2013-11-06",
+"m": "Al-Raed SFC",
+"v": "Al-Faisaly FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "2365488",
+"lances": [
+{
+"lado": "home",
+"jogador": "Hussain Al-Hadhri",
+"tm_jogador": "315622",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2013-11-06",
+"m": "Najran SC",
+"v": "Al-Hilal SFC",
+"gm": 0,
+"gv": 1,
+"tm_id": "2390373",
+"lances": [
+{
+"lado": "away",
+"jogador": "Thiago Neves",
+"tm_jogador": "53262",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2013-11-06",
+"m": "Al-Nassr FC",
+"v": "Al-Ettifaq FC",
+"gm": 2,
+"gv": 2,
+"tm_id": "2390374",
+"lances": [
+{
+"lado": "away",
+"jogador": "N'Diaye Papa Waigo",
+"tm_jogador": "21871",
+"minuto": 29,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Ibrahim Hazzazi",
+"tm_jogador": "147877",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Hamad Al-Hamad",
+"tm_jogador": "153249",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Rafael Bastos",
+"tm_jogador": "30946",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2013-11-07",
+"m": "Al-Fateh SC",
+"v": "Al-Ahli SFC",
+"gm": 0,
+"gv": 3,
+"tm_id": "2365476",
+"lances": [
+{
+"lado": "away",
+"jogador": "Mansour Al-Harbi",
+"tm_jogador": "149862",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Bader Al-Khames",
+"tm_jogador": "159442",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Victor Simões",
+"tm_jogador": "13050",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Márcio Mossoró",
+"tm_jogador": "45596",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2013-11-07",
+"m": "Al-Taawoun FC",
+"v": "Al-Shabab FC",
+"gm": 3,
+"gv": 3,
+"tm_id": "2390375",
+"lances": [
+{
+"lado": "away",
+"jogador": "Naif Ahmed Hazazi",
+"tm_jogador": "93468",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Fernando",
+"tm_jogador": "15338",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Paul Alo'o Efoulou",
+"tm_jogador": "57342",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Vinícius Reche",
+"tm_jogador": "54505",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Naif Ahmed Hazazi",
+"tm_jogador": "93468",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Walid Al-Jahdali",
+"tm_jogador": "188115",
+"minuto": 90,
+"acrescimo": 5,
+"tipo": "Own goal",
+"placar": [
+3,
+3
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2013-11-07",
+"m": "Al-Nahdah FC",
+"v": "Al-Ittihad Club",
+"gm": 4,
+"gv": 4,
+"tm_id": "2390376",
+"lances": [
+{
+"lado": "away",
+"jogador": "Fahad Al-Muwallad",
+"tm_jogador": "193153",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Mukhtar Fallatah",
+"tm_jogador": "153378",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Mohammed Al-Dahi",
+"tm_jogador": "213898",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Mohammed Al-Dahi",
+"tm_jogador": "213898",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Abdulhalim Al-Amoudi",
+"tm_jogador": "364957",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Saud Kariri",
+"tm_jogador": "31673",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Jassim Al-Hamdan",
+"tm_jogador": "312700",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+4,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Mukhtar Fallatah",
+"tm_jogador": "153378",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Penalty goal",
+"placar": [
+4,
+4
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2013-11-24",
+"m": "Al-Ahli SFC",
+"v": "Al-Taawoun FC",
+"gm": 1,
+"gv": 2,
+"tm_id": "2365489",
+"lances": [
+{
+"lado": "away",
+"jogador": "Vinícius Reche",
+"tm_jogador": "54505",
+"minuto": 5,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Victor Simões",
+"tm_jogador": "13050",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Vinícius Reche",
+"tm_jogador": "54505",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Márcio Mossoró",
+"tm_jogador": "45596",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2013-11-24",
+"m": "Al-Fateh SC",
+"v": "Najran SC",
+"gm": 5,
+"gv": 2,
+"tm_id": "2365494",
+"lances": [
+{
+"lado": "away",
+"jogador": "Muteb Al-Najrani",
+"tm_jogador": "229890",
+"minuto": 0,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Mus'ab Al-Laham",
+"tm_jogador": "274006",
+"minuto": 0,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Doris Fuakuputu",
+"tm_jogador": "159626",
+"minuto": 2,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Abdullah Al-Abdullah",
+"tm_jogador": "153545",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Doris Fuakuputu",
+"tm_jogador": "159626",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Bader Al-Nakhli",
+"tm_jogador": "153527",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Hamdan Al-Hamdan",
+"tm_jogador": "153523",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+5,
+2
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2013-11-24",
+"m": "Al-Shabab FC",
+"v": "Al-Nahdah FC",
+"gm": 6,
+"gv": 0,
+"tm_id": "2390780",
+"lances": [
+{
+"lado": "home",
+"jogador": "Abdulmajeed Al-Ruwaili",
+"tm_jogador": "141975",
+"minuto": 7,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Abdulmajeed Al-Sulayhim",
+"tm_jogador": "324633",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Abdulmajeed Al-Ruwaili",
+"tm_jogador": "141975",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Muhannad Assiri",
+"tm_jogador": "153347",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Tae-hwi Kwak",
+"tm_jogador": "89456",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+5,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Abdulmalek Al-Khaibri",
+"tm_jogador": "153526",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+6,
+0
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2013-11-24",
+"m": "Al-Ettifaq FC",
+"v": "Al-Orobah FC",
+"gm": 0,
+"gv": 0,
+"tm_id": "2390781",
+"lances": [
+{
+"lado": "away",
+"jogador": "Charles Edoa",
+"tm_jogador": "88822",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 10,
+"data": "2013-11-25",
+"m": "Al-Hilal SFC",
+"v": "Al-Nassr FC",
+"gm": 1,
+"gv": 2,
+"tm_id": "2365482",
+"lances": [
+{
+"lado": "away",
+"jogador": "Mohammed Al-Sahlawi",
+"tm_jogador": "150787",
+"minuto": 7,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Nasser Al-Shamrani",
+"tm_jogador": "107307",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Mohammed Al-Sahlawi",
+"tm_jogador": "150787",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Penalty goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2013-11-25",
+"m": "Al-Raed SFC",
+"v": "Al-Ittihad Club",
+"gm": 1,
+"gv": 4,
+"tm_id": "2365525",
+"lances": [
+{
+"lado": "home",
+"jogador": "Faisal Darwish",
+"tm_jogador": "165394",
+"minuto": 0,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Jóbson",
+"tm_jogador": "107026",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Mukhtar Fallatah",
+"tm_jogador": "153378",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Mukhtar Fallatah",
+"tm_jogador": "153378",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Mukhtar Fallatah",
+"tm_jogador": "153378",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+4
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2013-11-25",
+"m": "Al-Faisaly FC",
+"v": "Al-Shoulla FC",
+"gm": 2,
+"gv": 0,
+"tm_id": "2390782",
+"lances": []
+},
+{
+"rodada": 11,
+"data": "2013-11-28",
+"m": "Al-Shabab FC",
+"v": "Al-Ahli SFC",
+"gm": 1,
+"gv": 0,
+"tm_id": "2365496",
+"lances": [
+{
+"lado": "home",
+"jogador": "Naif Ahmed Hazazi",
+"tm_jogador": "93468",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2013-11-29",
+"m": "Al-Orobah FC",
+"v": "Al-Nahdah FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "2402138",
+"lances": []
+},
+{
+"rodada": 11,
+"data": "2013-11-29",
+"m": "Najran SC",
+"v": "Al-Faisaly FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "2365484",
+"lances": []
+},
+{
+"rodada": 11,
+"data": "2013-11-29",
+"m": "Al-Ittihad Club",
+"v": "Al-Nassr FC",
+"gm": 0,
+"gv": 3,
+"tm_id": "2402139",
+"lances": [
+{
+"lado": "away",
+"jogador": "Mohammed Al-Sahlawi",
+"tm_jogador": "150787",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Yahya Al-Shehri",
+"tm_jogador": "150788",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Mohammed Al-Sahlawi",
+"tm_jogador": "150787",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2013-11-30",
+"m": "Al-Taawoun FC",
+"v": "Al-Raed SFC",
+"gm": 2,
+"gv": 1,
+"tm_id": "2402140",
+"lances": [
+{
+"lado": "home",
+"jogador": "Paul Alo'o Efoulou",
+"tm_jogador": "57342",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Vinícius Reche",
+"tm_jogador": "54505",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Fahad Al-Juhani",
+"tm_jogador": "209741",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2013-11-30",
+"m": "Al-Shoulla FC",
+"v": "Al-Hilal SFC",
+"gm": 2,
+"gv": 2,
+"tm_id": "2402141",
+"lances": [
+{
+"lado": "away",
+"jogador": "Segundo Castillo",
+"tm_jogador": "38763",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Sultan Tamihi",
+"tm_jogador": "263777",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Hassan Al-Tir",
+"tm_jogador": "110069",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Mohammad Al-Shalhoub",
+"tm_jogador": "31677",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2013-11-30",
+"m": "Al-Ettifaq FC",
+"v": "Al-Fateh SC",
+"gm": 2,
+"gv": 0,
+"tm_id": "2402142",
+"lances": [
+{
+"lado": "home",
+"jogador": "Mohammed Al-Rashed",
+"tm_jogador": "159447",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Yahya Ateen",
+"tm_jogador": "209579",
+"minuto": 90,
+"acrescimo": 5,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2013-12-06",
+"m": "Al-Fateh SC",
+"v": "Al-Raed SFC",
+"gm": 2,
+"gv": 2,
+"tm_id": "2402143",
+"lances": [
+{
+"lado": "away",
+"jogador": "Hussain Al-Hadhri",
+"tm_jogador": "315622",
+"minuto": 4,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Bruno Moreno",
+"tm_jogador": "112899",
+"minuto": 11,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Doris Fuakuputu",
+"tm_jogador": "159626",
+"minuto": 14,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Doris Fuakuputu",
+"tm_jogador": "159626",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2013-12-06",
+"m": "Al-Taawoun FC",
+"v": "Al-Orobah FC",
+"gm": 0,
+"gv": 1,
+"tm_id": "2402144",
+"lances": [
+{
+"lado": "away",
+"jogador": "Issiaka Eliassou",
+"tm_jogador": "140656",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Abdulrahim Al-Dabbas",
+"tm_jogador": "264886",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 12,
+"data": "2013-12-06",
+"m": "Al-Nahdah FC",
+"v": "Al-Hilal SFC",
+"gm": 1,
+"gv": 2,
+"tm_id": "2402145",
+"lances": [
+{
+"lado": "away",
+"jogador": "Adil Hermach",
+"tm_jogador": "22395",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Ismail Abdullatif",
+"tm_jogador": "86024",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Thiago Neves",
+"tm_jogador": "53262",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2013-12-07",
+"m": "Al-Faisaly FC",
+"v": "Al-Ettifaq FC",
+"gm": 0,
+"gv": 3,
+"tm_id": "2402146",
+"lances": [
+{
+"lado": "away",
+"jogador": "N'Diaye Papa Waigo",
+"tm_jogador": "21871",
+"minuto": 4,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Hamad Al-Hamad",
+"tm_jogador": "153249",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "N'Diaye Papa Waigo",
+"tm_jogador": "21871",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Mohammed Jahfali",
+"tm_jogador": "159561",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 12,
+"data": "2013-12-07",
+"m": "Al-Shoulla FC",
+"v": "Al-Ittihad Club",
+"gm": 2,
+"gv": 1,
+"tm_id": "2402147",
+"lances": [
+{
+"lado": "home",
+"jogador": "Mosfer Al-Bishi",
+"tm_jogador": "264714",
+"minuto": 7,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Mukhtar Fallatah",
+"tm_jogador": "153378",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Lassana Fané",
+"tm_jogador": "114950",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2013-12-07",
+"m": "Al-Ahli SFC",
+"v": "Najran SC",
+"gm": 3,
+"gv": 2,
+"tm_id": "2365510",
+"lances": [
+{
+"lado": "home",
+"jogador": "Taiseer Al-Jassam",
+"tm_jogador": "93465",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Awadh Khrees",
+"tm_jogador": "166307",
+"minuto": 32,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Jandson",
+"tm_jogador": "75149",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Mustafa Mahdi Al-Bassas",
+"tm_jogador": "193164",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Taiseer Al-Jassam",
+"tm_jogador": "93465",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+3,
+2
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2013-12-07",
+"m": "Al-Nassr FC",
+"v": "Al-Shabab FC",
+"gm": 3,
+"gv": 2,
+"tm_id": "2402148",
+"lances": [
+{
+"lado": "away",
+"jogador": "Tae-hwi Kwak",
+"tm_jogador": "89456",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Muhannad Assiri",
+"tm_jogador": "153347",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Rafinha",
+"tm_jogador": "52894",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Mohammed Al-Sahlawi",
+"tm_jogador": "150787",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Élton",
+"tm_jogador": "41052",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Jumaan Al-Dosari",
+"tm_jogador": "185501",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2013-12-13",
+"m": "Al-Nassr FC",
+"v": "Al-Taawoun FC",
+"gm": 2,
+"gv": 1,
+"tm_id": "2402149",
+"lances": [
+{
+"lado": "home",
+"jogador": "Omar Hawsawi",
+"tm_jogador": "180216",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Mahmoud Moaz",
+"tm_jogador": "149891",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Hassan Al-Raheb",
+"tm_jogador": "93632",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2013-12-13",
+"m": "Al-Raed SFC",
+"v": "Al-Shoulla FC",
+"gm": 0,
+"gv": 1,
+"tm_id": "2365504",
+"lances": []
+},
+{
+"rodada": 13,
+"data": "2013-12-13",
+"m": "Al-Orobah FC",
+"v": "Al-Shabab FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "2402150",
+"lances": [
+{
+"lado": "away",
+"jogador": "Saeed Al-Dossari",
+"tm_jogador": "209578",
+"minuto": 45,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Ibrahim Salah",
+"tm_jogador": "105957",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2013-12-13",
+"m": "Al-Ettifaq FC",
+"v": "Al-Ahli SFC",
+"gm": 2,
+"gv": 0,
+"tm_id": "2365511",
+"lances": [
+{
+"lado": "home",
+"jogador": "N'Diaye Papa Waigo",
+"tm_jogador": "21871",
+"minuto": 17,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Mansour Al-Harbi",
+"tm_jogador": "149862",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Nicolae Grigore",
+"tm_jogador": "35437",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2013-12-14",
+"m": "Al-Hilal SFC",
+"v": "Al-Fateh SC",
+"gm": 2,
+"gv": 0,
+"tm_id": "2365516",
+"lances": [
+{
+"lado": "home",
+"jogador": "Nasser Al-Shamrani",
+"tm_jogador": "107307",
+"minuto": 4,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Yasser Al-Qahtani",
+"tm_jogador": "31676",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2013-12-14",
+"m": "Al-Ittihad Club",
+"v": "Najran SC",
+"gm": 3,
+"gv": 2,
+"tm_id": "2365517",
+"lances": [
+{
+"lado": "home",
+"jogador": "Abdulrahman Al-Ghamdi",
+"tm_jogador": "288389",
+"minuto": 7,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Mohammed Al-Amri",
+"tm_jogador": "364470",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Jóbson",
+"tm_jogador": "107026",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Ibrahim Al-Hutrash",
+"tm_jogador": "309674",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Jandson",
+"tm_jogador": "75149",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2013-12-14",
+"m": "Al-Nahdah FC",
+"v": "Al-Faisaly FC",
+"gm": 0,
+"gv": 0,
+"tm_id": "2402151",
+"lances": []
+},
+{
+"rodada": 14,
+"data": "2013-12-19",
+"m": "Al-Ettifaq FC",
+"v": "Al-Raed SFC",
+"gm": 0,
+"gv": 1,
+"tm_id": "2410453",
+"lances": [
+{
+"lado": "home",
+"jogador": "Hamad Al-Hamad",
+"tm_jogador": "153249",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Meshal Al-Enazi",
+"tm_jogador": "209491",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2013-12-19",
+"m": "Najran SC",
+"v": "Al-Nassr FC",
+"gm": 2,
+"gv": 3,
+"tm_id": "2410454",
+"lances": [
+{
+"lado": "away",
+"jogador": "Abdoh Otayf",
+"tm_jogador": "31418",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Élton",
+"tm_jogador": "41052",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Jandson",
+"tm_jogador": "75149",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Jandson",
+"tm_jogador": "75149",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Ibrahim Ghaleb",
+"tm_jogador": "153225",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+3
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2013-12-19",
+"m": "Al-Ahli SFC",
+"v": "Al-Faisaly FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "2410455",
+"lances": [
+{
+"lado": "away",
+"jogador": "Mishari Al-Thmali",
+"tm_jogador": "359355",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Mustafa Mahdi Al-Bassas",
+"tm_jogador": "193164",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Taiseer Al-Jassam",
+"tm_jogador": "93465",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2013-12-20",
+"m": "Al-Shoulla FC",
+"v": "Al-Nahdah FC",
+"gm": 0,
+"gv": 0,
+"tm_id": "2410456",
+"lances": []
+},
+{
+"rodada": 14,
+"data": "2013-12-20",
+"m": "Al-Taawoun FC",
+"v": "Al-Fateh SC",
+"gm": 1,
+"gv": 0,
+"tm_id": "2410457",
+"lances": [
+{
+"lado": "home",
+"jogador": "Adnan Fallatah",
+"tm_jogador": "142387",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2013-12-20",
+"m": "Al-Orobah FC",
+"v": "Al-Hilal SFC",
+"gm": 2,
+"gv": 3,
+"tm_id": "2410458",
+"lances": [
+{
+"lado": "home",
+"jogador": "Mashari Jadie Al-Anazi",
+"tm_jogador": "264882",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Abdulrahim Al-Dabbas",
+"tm_jogador": "264886",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Nasser Al-Shamrani",
+"tm_jogador": "107307",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Nasser Al-Shamrani",
+"tm_jogador": "107307",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Abdullah Al-Zoari",
+"tm_jogador": "126330",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Goal",
+"placar": [
+2,
+3
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2013-12-20",
+"m": "Al-Ittihad Club",
+"v": "Al-Shabab FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "2410459",
+"lances": [
+{
+"lado": "home",
+"jogador": "Mukhtar Fallatah",
+"tm_jogador": "153378",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Fernando",
+"tm_jogador": "15338",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2013-12-27",
+"m": "Al-Shabab FC",
+"v": "Al-Shoulla FC",
+"gm": 1,
+"gv": 3,
+"tm_id": "2410460",
+"lances": [
+{
+"lado": "home",
+"jogador": "Essa Al-Mehyani",
+"tm_jogador": "141798",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Ahmad Saad",
+"tm_jogador": "141985",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Lassana Fané",
+"tm_jogador": "114950",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Waleed Al-Gizani",
+"tm_jogador": "153630",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2013-12-27",
+"m": "Al-Faisaly FC",
+"v": "Al-Taawoun FC",
+"gm": 0,
+"gv": 0,
+"tm_id": "2410461",
+"lances": []
+},
+{
+"rodada": 15,
+"data": "2013-12-27",
+"m": "Al-Nahdah FC",
+"v": "Al-Fateh SC",
+"gm": 1,
+"gv": 2,
+"tm_id": "2410462",
+"lances": [
+{
+"lado": "away",
+"jogador": "Abdullah Al-Abdullah",
+"tm_jogador": "153545",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Mohammed Qassem Al-Jizani",
+"tm_jogador": "315693",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Élton",
+"tm_jogador": "48669",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2013-12-28",
+"m": "Al-Hilal SFC",
+"v": "Al-Ettifaq FC",
+"gm": 5,
+"gv": 1,
+"tm_id": "2410463",
+"lances": [
+{
+"lado": "home",
+"jogador": "Tae-hwi Kwak",
+"tm_jogador": "89456",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Thiago Neves",
+"tm_jogador": "53262",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Mohamed Kanno",
+"tm_jogador": "308120",
+"minuto": 45,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Mohamed Kanno",
+"tm_jogador": "308120",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Thiago Neves",
+"tm_jogador": "53262",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Thiago Neves",
+"tm_jogador": "53262",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Nawaf Al-Abed",
+"tm_jogador": "149643",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+5,
+1
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2013-12-28",
+"m": "Al-Raed SFC",
+"v": "Najran SC",
+"gm": 1,
+"gv": 0,
+"tm_id": "2410464",
+"lances": []
+},
+{
+"rodada": 15,
+"data": "2013-12-28",
+"m": "Al-Ittihad Club",
+"v": "Al-Orobah FC",
+"gm": 0,
+"gv": 0,
+"tm_id": "2410465",
+"lances": []
+},
+{
+"rodada": 15,
+"data": "2013-12-29",
+"m": "Al-Nassr FC",
+"v": "Al-Ahli SFC",
+"gm": 3,
+"gv": 1,
+"tm_id": "2410466",
+"lances": [
+{
+"lado": "away",
+"jogador": "Taiseer Al-Jassam",
+"tm_jogador": "93465",
+"minuto": 11,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Abdullah Al-Shammari",
+"tm_jogador": "211394",
+"minuto": 15,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Mohammed Amman",
+"tm_jogador": "154971",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Élton",
+"tm_jogador": "41052",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Yahya Al-Shehri",
+"tm_jogador": "150788",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Hassan Al-Raheb",
+"tm_jogador": "93632",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Sultan Al-Sawadi",
+"tm_jogador": "224234",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 16,
+"data": "2014-01-02",
+"m": "Al-Fateh SC",
+"v": "Al-Ittihad Club",
+"gm": 1,
+"gv": 1,
+"tm_id": "2410467",
+"lances": [
+{
+"lado": "away",
+"jogador": "Ahmed Asiri",
+"tm_jogador": "209499",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Bader Al-Khames",
+"tm_jogador": "159442",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 16,
+"data": "2014-01-02",
+"m": "Al-Raed SFC",
+"v": "Al-Shabab FC",
+"gm": 0,
+"gv": 0,
+"tm_id": "2410468",
+"lances": []
+},
+{
+"rodada": 16,
+"data": "2014-01-02",
+"m": "Al-Hilal SFC",
+"v": "Al-Faisaly FC",
+"gm": 2,
+"gv": 1,
+"tm_id": "2410469",
+"lances": [
+{
+"lado": "away",
+"jogador": "Rayan Belal",
+"tm_jogador": "153220",
+"minuto": 29,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Nasser Al-Shamrani",
+"tm_jogador": "107307",
+"minuto": 32,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Nasser Al-Shamrani",
+"tm_jogador": "107307",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 16,
+"data": "2014-01-03",
+"m": "Al-Shoulla FC",
+"v": "Al-Ettifaq FC",
+"gm": 4,
+"gv": 0,
+"tm_id": "2410470",
+"lances": [
+{
+"lado": "home",
+"jogador": "Fahad Mohammed Al-Munaif",
+"tm_jogador": "210110",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Mosfer Al-Bishi",
+"tm_jogador": "264714",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Hassan Al-Tir",
+"tm_jogador": "110069",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Waleed Al-Gizani",
+"tm_jogador": "153630",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+}
+]
+},
+{
+"rodada": 16,
+"data": "2014-01-03",
+"m": "Al-Taawoun FC",
+"v": "Najran SC",
+"gm": 2,
+"gv": 0,
+"tm_id": "2410471",
+"lances": [
+{
+"lado": "home",
+"jogador": "Sanad Sharahili",
+"tm_jogador": "153496",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Vinícius Reche",
+"tm_jogador": "54505",
+"minuto": 90,
+"acrescimo": 6,
+"tipo": "Penalty goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 16,
+"data": "2014-01-03",
+"m": "Al-Orobah FC",
+"v": "Al-Ahli SFC",
+"gm": 0,
+"gv": 4,
+"tm_id": "2410472",
+"lances": [
+{
+"lado": "away",
+"jogador": "Mohammed Al-Fatil",
+"tm_jogador": "193150",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Hyun-jun Suk",
+"tm_jogador": "129990",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Taiseer Al-Jassam",
+"tm_jogador": "93465",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Márcio Mossoró",
+"tm_jogador": "45596",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+0,
+4
+]
+}
+]
+},
+{
+"rodada": 16,
+"data": "2014-01-03",
+"m": "Al-Nahdah FC",
+"v": "Al-Nassr FC",
+"gm": 1,
+"gv": 4,
+"tm_id": "2410473",
+"lances": [
+{
+"lado": "away",
+"jogador": "Élton",
+"tm_jogador": "41052",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Yahya Al-Shehri",
+"tm_jogador": "150788",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Hassan Al-Raheb",
+"tm_jogador": "93632",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Sadick Adams",
+"tm_jogador": "62687",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Amad Al-Hosni",
+"tm_jogador": "64340",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+1,
+4
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2014-01-09",
+"m": "Najran SC",
+"v": "Al-Shoulla FC",
+"gm": 0,
+"gv": 1,
+"tm_id": "2410474",
+"lances": []
+},
+{
+"rodada": 17,
+"data": "2014-01-09",
+"m": "Al-Ettifaq FC",
+"v": "Al-Taawoun FC",
+"gm": 3,
+"gv": 3,
+"tm_id": "2410475",
+"lances": [
+{
+"lado": "home",
+"jogador": "Nicolae Grigore",
+"tm_jogador": "35437",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Mohamed Kanno",
+"tm_jogador": "308120",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Mohamed Kanno",
+"tm_jogador": "308120",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Bader Al-Kharashi",
+"tm_jogador": "147863",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Paul Alo'o Efoulou",
+"tm_jogador": "57342",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Shadi Abu Hash'hash",
+"tm_jogador": "159435",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+3
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2014-01-09",
+"m": "Al-Ittihad Club",
+"v": "Al-Hilal SFC",
+"gm": 2,
+"gv": 2,
+"tm_id": "2410476",
+"lances": [
+{
+"lado": "home",
+"jogador": "Mukhtar Fallatah",
+"tm_jogador": "153378",
+"minuto": 7,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Salem Al-Dawsari",
+"tm_jogador": "195332",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Abdulrahman Al-Ghamdi",
+"tm_jogador": "288389",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Nasser Al-Shamrani",
+"tm_jogador": "107307",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2014-01-10",
+"m": "Al-Fateh SC",
+"v": "Al-Shabab FC",
+"gm": 2,
+"gv": 1,
+"tm_id": "2410477",
+"lances": [
+{
+"lado": "home",
+"jogador": "Bader Al-Khames",
+"tm_jogador": "159442",
+"minuto": 29,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Élton",
+"tm_jogador": "48669",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Fernando",
+"tm_jogador": "15338",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2014-01-10",
+"m": "Al-Nassr FC",
+"v": "Al-Raed SFC",
+"gm": 3,
+"gv": 0,
+"tm_id": "2410478",
+"lances": [
+{
+"lado": "home",
+"jogador": "Amad Al-Hosni",
+"tm_jogador": "64340",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Ibrahim Ghaleb",
+"tm_jogador": "153225",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Husein Al-Shuwaish",
+"tm_jogador": "185538",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2014-01-10",
+"m": "Al-Faisaly FC",
+"v": "Al-Orobah FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "2410479",
+"lances": []
+},
+{
+"rodada": 17,
+"data": "2014-01-10",
+"m": "Al-Ahli SFC",
+"v": "Al-Nahdah FC",
+"gm": 3,
+"gv": 1,
+"tm_id": "2410480",
+"lances": [
+{
+"lado": "home",
+"jogador": "Aqel Al-Sahbi",
+"tm_jogador": "159567",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Sultan Al-Sawadi",
+"tm_jogador": "224234",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Márcio Mossoró",
+"tm_jogador": "45596",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2014-01-16",
+"m": "Al-Shoulla FC",
+"v": "Al-Nassr FC",
+"gm": 0,
+"gv": 3,
+"tm_id": "2410481",
+"lances": [
+{
+"lado": "away",
+"jogador": "Hassan Al-Raheb",
+"tm_jogador": "93632",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Mohammed Al-Sahlawi",
+"tm_jogador": "150787",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Mohammed Al-Sahlawi",
+"tm_jogador": "150787",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2014-01-16",
+"m": "Al-Taawoun FC",
+"v": "Al-Ittihad Club",
+"gm": 1,
+"gv": 1,
+"tm_id": "2410482",
+"lances": [
+{
+"lado": "away",
+"jogador": "Mukhtar Fallatah",
+"tm_jogador": "153378",
+"minuto": 14,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Adnan Fallatah",
+"tm_jogador": "142387",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2014-01-16",
+"m": "Al-Hilal SFC",
+"v": "Al-Ahli SFC",
+"gm": 1,
+"gv": 0,
+"tm_id": "2365519",
+"lances": [
+{
+"lado": "home",
+"jogador": "Nasser Al-Shamrani",
+"tm_jogador": "107307",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2014-01-16",
+"m": "Al-Ettifaq FC",
+"v": "Najran SC",
+"gm": 0,
+"gv": 0,
+"tm_id": "2365520",
+"lances": []
+},
+{
+"rodada": 18,
+"data": "2014-01-17",
+"m": "Al-Shabab FC",
+"v": "Al-Faisaly FC",
+"gm": 4,
+"gv": 3,
+"tm_id": "2365514",
+"lances": [
+{
+"lado": "away",
+"jogador": "Yaseen Al-Bakheet",
+"tm_jogador": "229864",
+"minuto": 5,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Khalil Bani Attiah",
+"tm_jogador": "203875",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Rayan Belal",
+"tm_jogador": "153220",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Essa Al-Mehyani",
+"tm_jogador": "141798",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Imad Khalili",
+"tm_jogador": "32910",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Imad Khalili",
+"tm_jogador": "32910",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Rafinha",
+"tm_jogador": "52894",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+3
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2014-01-17",
+"m": "Al-Orobah FC",
+"v": "Al-Fateh SC",
+"gm": 2,
+"gv": 1,
+"tm_id": "2410483",
+"lances": []
+},
+{
+"rodada": 18,
+"data": "2014-01-17",
+"m": "Al-Nahdah FC",
+"v": "Al-Raed SFC",
+"gm": 1,
+"gv": 0,
+"tm_id": "2410484",
+"lances": []
+},
+{
+"rodada": 19,
+"data": "2014-01-24",
+"m": "Al-Shabab FC",
+"v": "Al-Ettifaq FC",
+"gm": 0,
+"gv": 0,
+"tm_id": "2365522",
+"lances": []
+},
+{
+"rodada": 19,
+"data": "2014-01-24",
+"m": "Al-Faisaly FC",
+"v": "Al-Fateh SC",
+"gm": 2,
+"gv": 1,
+"tm_id": "2410539",
+"lances": [
+{
+"lado": "away",
+"jogador": "Doris Fuakuputu",
+"tm_jogador": "159626",
+"minuto": 0,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Marcelo Nicácio",
+"tm_jogador": "67837",
+"minuto": 0,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Yaseen Al-Bakheet",
+"tm_jogador": "229864",
+"minuto": 0,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2014-01-24",
+"m": "Al-Taawoun FC",
+"v": "Al-Shoulla FC",
+"gm": 0,
+"gv": 1,
+"tm_id": "2410540",
+"lances": []
+},
+{
+"rodada": 19,
+"data": "2014-01-24",
+"m": "Al-Ahli SFC",
+"v": "Al-Ittihad Club",
+"gm": 2,
+"gv": 1,
+"tm_id": "2365467",
+"lances": [
+{
+"lado": "home",
+"jogador": "Mustafa Mahdi Al-Bassas",
+"tm_jogador": "193164",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Márcio Mossoró",
+"tm_jogador": "45596",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Sultan Mandash",
+"tm_jogador": "210349",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2014-01-25",
+"m": "Al-Raed SFC",
+"v": "Al-Hilal SFC",
+"gm": 0,
+"gv": 1,
+"tm_id": "2410541",
+"lances": [
+{
+"lado": "away",
+"jogador": "Sultan Al-Deayea",
+"tm_jogador": "308094",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2014-01-25",
+"m": "Najran SC",
+"v": "Al-Nahdah FC",
+"gm": 5,
+"gv": 1,
+"tm_id": "2410542",
+"lances": []
+},
+{
+"rodada": 19,
+"data": "2014-01-25",
+"m": "Al-Nassr FC",
+"v": "Al-Orobah FC",
+"gm": 2,
+"gv": 1,
+"tm_id": "2410543",
+"lances": [
+{
+"lado": "away",
+"jogador": "Abdallah Deeb",
+"tm_jogador": "69289",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Élton",
+"tm_jogador": "41052",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Élton",
+"tm_jogador": "41052",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2014-01-28",
+"m": "Al-Hilal SFC",
+"v": "Al-Taawoun FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "2365468",
+"lances": [
+{
+"lado": "home",
+"jogador": "Yasser Al-Qahtani",
+"tm_jogador": "31676",
+"minuto": 3,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2014-01-28",
+"m": "Al-Fateh SC",
+"v": "Al-Nassr FC",
+"gm": 1,
+"gv": 2,
+"tm_id": "2365473",
+"lances": [
+{
+"lado": "home",
+"jogador": "Doris Fuakuputu",
+"tm_jogador": "159626",
+"minuto": 32,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Yahya Al-Shehri",
+"tm_jogador": "150788",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Omar Hawsawi",
+"tm_jogador": "180216",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2014-01-30",
+"m": "Al-Shoulla FC",
+"v": "Al-Ahli SFC",
+"gm": 1,
+"gv": 1,
+"tm_id": "2423383",
+"lances": [
+{
+"lado": "away",
+"jogador": "Eric",
+"tm_jogador": "81509",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Mahamadou Kondo",
+"tm_jogador": "179415",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Lassana Fané",
+"tm_jogador": "114950",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2014-01-30",
+"m": "Al-Orobah FC",
+"v": "Al-Raed SFC",
+"gm": 0,
+"gv": 0,
+"tm_id": "2423384",
+"lances": []
+},
+{
+"rodada": 20,
+"data": "2014-01-30",
+"m": "Al-Nahdah FC",
+"v": "Al-Ettifaq FC",
+"gm": 2,
+"gv": 0,
+"tm_id": "2423385",
+"lances": []
+},
+{
+"rodada": 20,
+"data": "2014-01-30",
+"m": "Najran SC",
+"v": "Al-Shabab FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "2423386",
+"lances": [
+{
+"lado": "away",
+"jogador": "Rafinha",
+"tm_jogador": "52894",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Sultan Al-Sharif",
+"tm_jogador": "308095",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Matheus Gaúcho",
+"tm_jogador": "252215",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2014-01-31",
+"m": "Al-Ittihad Club",
+"v": "Al-Faisaly FC",
+"gm": 1,
+"gv": 2,
+"tm_id": "2365471",
+"lances": [
+{
+"lado": "home",
+"jogador": "Mukhtar Fallatah",
+"tm_jogador": "153378",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Marcelo Nicácio",
+"tm_jogador": "67837",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Rayan Belal",
+"tm_jogador": "153220",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 21,
+"data": "2014-02-06",
+"m": "Al-Shabab FC",
+"v": "Al-Hilal SFC",
+"gm": 1,
+"gv": 0,
+"tm_id": "2365469",
+"lances": [
+{
+"lado": "home",
+"jogador": "Hassan Muath",
+"tm_jogador": "126381",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Hassan Muath",
+"tm_jogador": "126381",
+"minuto": 90,
+"acrescimo": 5,
+"tipo": "Missed penalty",
+"placar": null
+}
+]
+},
+{
+"rodada": 21,
+"data": "2014-02-06",
+"m": "Al-Raed SFC",
+"v": "Al-Ahli SFC",
+"gm": 0,
+"gv": 1,
+"tm_id": "2425474",
+"lances": [
+{
+"lado": "away",
+"jogador": "Luís Leal",
+"tm_jogador": "158419",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 21,
+"data": "2014-02-06",
+"m": "Al-Orobah FC",
+"v": "Najran SC",
+"gm": 1,
+"gv": 1,
+"tm_id": "2449749",
+"lances": [
+{
+"lado": "home",
+"jogador": "Saeed Al-Hamsl",
+"tm_jogador": "141976",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Oday Amro",
+"tm_jogador": "209748",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 21,
+"data": "2014-02-07",
+"m": "Al-Fateh SC",
+"v": "Al-Shoulla FC",
+"gm": 3,
+"gv": 1,
+"tm_id": "2365466",
+"lances": [
+{
+"lado": "home",
+"jogador": "Mohamad Haidar",
+"tm_jogador": "107474",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Élton",
+"tm_jogador": "48669",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Waleed Al-Gizani",
+"tm_jogador": "153630",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Doris Fuakuputu",
+"tm_jogador": "159626",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 21,
+"data": "2014-02-07",
+"m": "Al-Ettifaq FC",
+"v": "Al-Ittihad Club",
+"gm": 2,
+"gv": 5,
+"tm_id": "2365474",
+"lances": [
+{
+"lado": "away",
+"jogador": "Juan Pablo Rodríguez",
+"tm_jogador": "76736",
+"minuto": 14,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Leandro Bonfim",
+"tm_jogador": "4348",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Basem Al-Montashari",
+"tm_jogador": "160174",
+"minuto": 29,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Tawfiq Buhumaid",
+"tm_jogador": "185540",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Fahad Al-Muwallad",
+"tm_jogador": "193153",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+4
+]
+},
+{
+"lado": "home",
+"jogador": "Ali Al-Zaqaan",
+"tm_jogador": "229866",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+4
+]
+},
+{
+"lado": "away",
+"jogador": "Mukhtar Fallatah",
+"tm_jogador": "153378",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+5
+]
+}
+]
+},
+{
+"rodada": 21,
+"data": "2014-02-07",
+"m": "Al-Nassr FC",
+"v": "Al-Faisaly FC",
+"gm": 4,
+"gv": 0,
+"tm_id": "2365480",
+"lances": [
+{
+"lado": "home",
+"jogador": "Élton",
+"tm_jogador": "41052",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Mohammed Al-Sahlawi",
+"tm_jogador": "150787",
+"minuto": 46,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Mohammed Al-Sahlawi",
+"tm_jogador": "150787",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Mohammed Al-Sahlawi",
+"tm_jogador": "150787",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+}
+]
+},
+{
+"rodada": 21,
+"data": "2014-02-07",
+"m": "Al-Taawoun FC",
+"v": "Al-Nahdah FC",
+"gm": 4,
+"gv": 1,
+"tm_id": "2449750",
+"lances": []
+},
+{
+"rodada": 22,
+"data": "2014-02-13",
+"m": "Al-Shabab FC",
+"v": "Al-Taawoun FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "2365475",
+"lances": [
+{
+"lado": "home",
+"jogador": "Rafinha",
+"tm_jogador": "52894",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2014-02-13",
+"m": "Al-Hilal SFC",
+"v": "Najran SC",
+"gm": 2,
+"gv": 0,
+"tm_id": "2365481",
+"lances": [
+{
+"lado": "home",
+"jogador": "Farid Cheklam",
+"tm_jogador": "175171",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Segundo Castillo",
+"tm_jogador": "38763",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2014-02-13",
+"m": "Al-Shoulla FC",
+"v": "Al-Orobah FC",
+"gm": 1,
+"gv": 2,
+"tm_id": "2449754",
+"lances": [
+{
+"lado": "away",
+"jogador": "Fawaz Fallatah",
+"tm_jogador": "222435",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Abdulelah Al-Nassar",
+"tm_jogador": "193154",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Hassan Al-Tir",
+"tm_jogador": "110069",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2014-02-13",
+"m": "Al-Faisaly FC",
+"v": "Al-Raed SFC",
+"gm": 3,
+"gv": 2,
+"tm_id": "2449755",
+"lances": []
+},
+{
+"rodada": 22,
+"data": "2014-02-14",
+"m": "Al-Ettifaq FC",
+"v": "Al-Nassr FC",
+"gm": 1,
+"gv": 2,
+"tm_id": "2365477",
+"lances": [
+{
+"lado": "away",
+"jogador": "Mohammed Al-Sahlawi",
+"tm_jogador": "150787",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Élton",
+"tm_jogador": "41052",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Nicolae Grigore",
+"tm_jogador": "35437",
+"minuto": 37,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2014-02-14",
+"m": "Al-Ahli SFC",
+"v": "Al-Fateh SC",
+"gm": 4,
+"gv": 0,
+"tm_id": "2427499",
+"lances": [
+{
+"lado": "home",
+"jogador": "Luís Leal",
+"tm_jogador": "158419",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Luís Leal",
+"tm_jogador": "158419",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Luís Leal",
+"tm_jogador": "158419",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Waleed Bakshween",
+"tm_jogador": "147869",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2014-02-14",
+"m": "Al-Ittihad Club",
+"v": "Al-Nahdah FC",
+"gm": 2,
+"gv": 1,
+"tm_id": "2449753",
+"lances": [
+{
+"lado": "home",
+"jogador": "Mukhtar Fallatah",
+"tm_jogador": "153378",
+"minuto": 2,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Jamal Bajandooh",
+"tm_jogador": "314865",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Mohammed Al-Dahi",
+"tm_jogador": "213898",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Mukhtar Fallatah",
+"tm_jogador": "153378",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+}
+]
+},
+{
+"rodada": 23,
+"data": "2014-02-21",
+"m": "Al-Nassr FC",
+"v": "Al-Hilal SFC",
+"gm": 3,
+"gv": 4,
+"tm_id": "2428770",
+"lances": [
+{
+"lado": "away",
+"jogador": "Omar Hawsawi",
+"tm_jogador": "180216",
+"minuto": 3,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Élton",
+"tm_jogador": "41052",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Yasser Al-Qahtani",
+"tm_jogador": "31676",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Salman Al-Faraj",
+"tm_jogador": "155487",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Nasser Al-Shamrani",
+"tm_jogador": "107307",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Thiago Neves",
+"tm_jogador": "53262",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+4
+]
+},
+{
+"lado": "home",
+"jogador": "Mohammed Al-Sahlawi",
+"tm_jogador": "150787",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+4
+]
+},
+{
+"lado": "home",
+"jogador": "Élton",
+"tm_jogador": "41052",
+"minuto": 90,
+"acrescimo": 6,
+"tipo": "Goal",
+"placar": [
+3,
+4
+]
+}
+]
+},
+{
+"rodada": 23,
+"data": "2014-02-21",
+"m": "Najran SC",
+"v": "Al-Fateh SC",
+"gm": 1,
+"gv": 1,
+"tm_id": "2449756",
+"lances": [
+{
+"lado": "home",
+"jogador": "Mus'ab Al-Laham",
+"tm_jogador": "274006",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Élton",
+"tm_jogador": "48669",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 23,
+"data": "2014-02-21",
+"m": "Al-Nahdah FC",
+"v": "Al-Shabab FC",
+"gm": 4,
+"gv": 1,
+"tm_id": "2449757",
+"lances": [
+{
+"lado": "home",
+"jogador": "Hani Al-Dhahi",
+"tm_jogador": "315623",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Fernando",
+"tm_jogador": "15338",
+"minuto": 45,
+"acrescimo": 6,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Jassim Al-Hamdan",
+"tm_jogador": "312700",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Mohammed Al-Dahi",
+"tm_jogador": "213898",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Essa Al-Mehyani",
+"tm_jogador": "141798",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Mazen Abusharara",
+"tm_jogador": "264825",
+"minuto": 90,
+"acrescimo": 5,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+}
+]
+},
+{
+"rodada": 23,
+"data": "2014-02-21",
+"m": "Al-Ittihad Club",
+"v": "Al-Raed SFC",
+"gm": 1,
+"gv": 2,
+"tm_id": "2449758",
+"lances": [
+{
+"lado": "away",
+"jogador": "Bruno Moreno",
+"tm_jogador": "112899",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Meshal Al-Enazi",
+"tm_jogador": "209491",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Mukhtar Fallatah",
+"tm_jogador": "153378",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 23,
+"data": "2014-02-22",
+"m": "Al-Taawoun FC",
+"v": "Al-Ahli SFC",
+"gm": 1,
+"gv": 1,
+"tm_id": "2429592",
+"lances": [
+{
+"lado": "away",
+"jogador": "Sultan Al-Sawadi",
+"tm_jogador": "224234",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Paul Alo'o Efoulou",
+"tm_jogador": "57342",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 23,
+"data": "2014-02-22",
+"m": "Al-Shoulla FC",
+"v": "Al-Faisaly FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "2365495",
+"lances": [
+{
+"lado": "home",
+"jogador": "Hassan Al-Tir",
+"tm_jogador": "110069",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Mohammed Salem",
+"tm_jogador": "142408",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 23,
+"data": "2014-02-22",
+"m": "Al-Orobah FC",
+"v": "Al-Ettifaq FC",
+"gm": 1,
+"gv": 4,
+"tm_id": "2429594",
+"lances": [
+{
+"lado": "home",
+"jogador": "Abdulaziz Fallatah",
+"tm_jogador": "159694",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Hamad Al-Hamad",
+"tm_jogador": "153249",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "N'Diaye Papa Waigo",
+"tm_jogador": "21871",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Mohamed Kanno",
+"tm_jogador": "308120",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "N'Diaye Papa Waigo",
+"tm_jogador": "21871",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+4
+]
+}
+]
+},
+{
+"rodada": 24,
+"data": "2014-03-22",
+"m": "Al-Raed SFC",
+"v": "Al-Taawoun FC",
+"gm": 0,
+"gv": 0,
+"tm_id": "2365490",
+"lances": []
+},
+{
+"rodada": 24,
+"data": "2014-03-22",
+"m": "Al-Nahdah FC",
+"v": "Al-Orobah FC",
+"gm": 2,
+"gv": 2,
+"tm_id": "2449759",
+"lances": []
+},
+{
+"rodada": 24,
+"data": "2014-03-22",
+"m": "Al-Faisaly FC",
+"v": "Najran SC",
+"gm": 1,
+"gv": 0,
+"tm_id": "2449760",
+"lances": []
+},
+{
+"rodada": 24,
+"data": "2014-03-23",
+"m": "Al-Fateh SC",
+"v": "Al-Ettifaq FC",
+"gm": 2,
+"gv": 0,
+"tm_id": "2365483",
+"lances": [
+{
+"lado": "home",
+"jogador": "Bader Al-Khames",
+"tm_jogador": "159442",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Hamdan Al-Hamdan",
+"tm_jogador": "153523",
+"minuto": 46,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 24,
+"data": "2014-03-23",
+"m": "Al-Nassr FC",
+"v": "Al-Ittihad Club",
+"gm": 3,
+"gv": 1,
+"tm_id": "2365502",
+"lances": [
+{
+"lado": "home",
+"jogador": "Élton",
+"tm_jogador": "41052",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Élton",
+"tm_jogador": "41052",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Élton",
+"tm_jogador": "41052",
+"minuto": 45,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Mukhtar Fallatah",
+"tm_jogador": "153378",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 24,
+"data": "2014-03-23",
+"m": "Al-Hilal SFC",
+"v": "Al-Shoulla FC",
+"gm": 2,
+"gv": 0,
+"tm_id": "2365526",
+"lances": [
+{
+"lado": "home",
+"jogador": "Salem Al-Dawsari",
+"tm_jogador": "195332",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Nasser Al-Shamrani",
+"tm_jogador": "107307",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 24,
+"data": "2014-03-23",
+"m": "Al-Ahli SFC",
+"v": "Al-Shabab FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "2452718",
+"lances": [
+{
+"lado": "away",
+"jogador": "Rafinha",
+"tm_jogador": "52894",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Luís Leal",
+"tm_jogador": "158419",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 25,
+"data": "2014-03-28",
+"m": "Al-Ittihad Club",
+"v": "Al-Shoulla FC",
+"gm": 4,
+"gv": 1,
+"tm_id": "2365487",
+"lances": [
+{
+"lado": "home",
+"jogador": "Fahad Al-Muwallad",
+"tm_jogador": "193153",
+"minuto": 37,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Mukhtar Fallatah",
+"tm_jogador": "153378",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Abdulfattah Asiri",
+"tm_jogador": "264236",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Mukhtar Fallatah",
+"tm_jogador": "153378",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Waleed Al-Gizani",
+"tm_jogador": "153630",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+}
+]
+},
+{
+"rodada": 25,
+"data": "2014-03-28",
+"m": "Al-Ettifaq FC",
+"v": "Al-Faisaly FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "2365497",
+"lances": [
+{
+"lado": "home",
+"jogador": "Danny Morais",
+"tm_jogador": "45589",
+"minuto": 3,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Mohammed Jahfali",
+"tm_jogador": "159561",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 25,
+"data": "2014-03-28",
+"m": "Al-Shabab FC",
+"v": "Al-Nassr FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "2365503",
+"lances": [
+{
+"lado": "away",
+"jogador": "Élton",
+"tm_jogador": "41052",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Abdullah Al-Asta",
+"tm_jogador": "142005",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 25,
+"data": "2014-03-28",
+"m": "Najran SC",
+"v": "Al-Ahli SFC",
+"gm": 0,
+"gv": 5,
+"tm_id": "2449762",
+"lances": [
+{
+"lado": "away",
+"jogador": "Taiseer Al-Jassam",
+"tm_jogador": "93465",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Luís Leal",
+"tm_jogador": "158419",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Márcio Mossoró",
+"tm_jogador": "45596",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Sultan Al-Sawadi",
+"tm_jogador": "224234",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+4
+]
+},
+{
+"lado": "away",
+"jogador": "Luís Leal",
+"tm_jogador": "158419",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+5
+]
+}
+]
+},
+{
+"rodada": 25,
+"data": "2014-03-28",
+"m": "Al-Hilal SFC",
+"v": "Al-Nahdah FC",
+"gm": 6,
+"gv": 0,
+"tm_id": "2449763",
+"lances": [
+{
+"lado": "home",
+"jogador": "Yasser Al-Qahtani",
+"tm_jogador": "31676",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Nasser Al-Shamrani",
+"tm_jogador": "107307",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Abdulaziz Al-Dawsari",
+"tm_jogador": "153351",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Nasser Al-Shamrani",
+"tm_jogador": "107307",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Nasser Al-Shamrani",
+"tm_jogador": "107307",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+5,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Nasser Al-Shamrani",
+"tm_jogador": "107307",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+6,
+0
+]
+}
+]
+},
+{
+"rodada": 25,
+"data": "2014-03-28",
+"m": "Al-Raed SFC",
+"v": "Al-Fateh SC",
+"gm": 2,
+"gv": 1,
+"tm_id": "2449764",
+"lances": [
+{
+"lado": "home",
+"jogador": "Meshal Al-Enazi",
+"tm_jogador": "209491",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Doris Fuakuputu",
+"tm_jogador": "159626",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Fahad Al-Juhani",
+"tm_jogador": "209741",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 25,
+"data": "2014-03-28",
+"m": "Al-Orobah FC",
+"v": "Al-Taawoun FC",
+"gm": 0,
+"gv": 0,
+"tm_id": "2452878",
+"lances": []
+},
+{
+"rodada": 26,
+"data": "2014-04-06",
+"m": "Al-Taawoun FC",
+"v": "Al-Nassr FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "2365518",
+"lances": [
+{
+"lado": "away",
+"jogador": "Mohammed Al-Sahlawi",
+"tm_jogador": "150787",
+"minuto": 3,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Paul Alo'o Efoulou",
+"tm_jogador": "57342",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 26,
+"data": "2014-04-06",
+"m": "Al-Shabab FC",
+"v": "Al-Orobah FC",
+"gm": 1,
+"gv": 3,
+"tm_id": "2449766",
+"lances": [
+{
+"lado": "away",
+"jogador": "Charles Edoa",
+"tm_jogador": "88822",
+"minuto": 2,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Naif Al-Qadi",
+"tm_jogador": "31661",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Muhannad Assiri",
+"tm_jogador": "153347",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Abdallah Deeb",
+"tm_jogador": "69289",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+}
+]
+},
+{
+"rodada": 26,
+"data": "2014-04-06",
+"m": "Al-Ahli SFC",
+"v": "Al-Ettifaq FC",
+"gm": 2,
+"gv": 1,
+"tm_id": "2449767",
+"lances": [
+{
+"lado": "away",
+"jogador": "Ali Al-Zaqaan",
+"tm_jogador": "229866",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Mohammed Amman",
+"tm_jogador": "154971",
+"minuto": 17,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Mohammed Al-Rashed",
+"tm_jogador": "159447",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Own goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 26,
+"data": "2014-04-06",
+"m": "Al-Shoulla FC",
+"v": "Al-Raed SFC",
+"gm": 1,
+"gv": 1,
+"tm_id": "2449768",
+"lances": []
+},
+{
+"rodada": 26,
+"data": "2014-04-06",
+"m": "Al-Faisaly FC",
+"v": "Al-Nahdah FC",
+"gm": 2,
+"gv": 1,
+"tm_id": "2449769",
+"lances": []
+},
+{
+"rodada": 26,
+"data": "2014-04-06",
+"m": "Najran SC",
+"v": "Al-Ittihad Club",
+"gm": 2,
+"gv": 0,
+"tm_id": "2449770",
+"lances": [
+{
+"lado": "home",
+"jogador": "Jandson",
+"tm_jogador": "75149",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Basem Al-Montashari",
+"tm_jogador": "160174",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 26,
+"data": "2014-04-06",
+"m": "Al-Fateh SC",
+"v": "Al-Hilal SFC",
+"gm": 0,
+"gv": 1,
+"tm_id": "2449771",
+"lances": [
+{
+"lado": "away",
+"jogador": "Nasser Al-Shamrani",
+"tm_jogador": "107307",
+"minuto": 3,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+}
+]

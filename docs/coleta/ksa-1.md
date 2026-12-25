@@ -17,9 +17,13 @@ Príncipe Herdeiro, a Copa da Federação, a Supercopa, a repescagem e a 2ª div
 `data/coleta/ksa-1/rsssf/`: tabela final de todos os anos de 1974/75 em diante, os jogos da fase de liga em 1974/75,
 1976/77, 1980/81, 1982/83, 1983/84, 1986/87 e 1997/98-2024/25, os jogos do playoff e os autores dos gols até 2005/06);
 ogol (calendário de 1999/00 a 2025/26, só a fase de liga: `data/coleta/ksa-1/ogol/` e `data/cache/ogol-ksa-1/`, para os
-escudos); ESPN (liga `ksa.1`, 2022/23 a 2025/26: autores dos gols, cartões, estádio, público e hora,
+escudos); transfermarkt (as rodadas, "spieltag", da SA1 de 2006/07 a 2021/22: os autores dos gols, só nos jogos em que
+o placar é o do pacote e os gols com autor contam o placar até o fim, 2797 jogos e 8100 gols; `coleta/ksa-1/baixar_tm_gols.py`,
+`data/coleta/ksa-1/transfermarkt/gols_<ano>.json`, páginas em `data/cache/tm-ksa-1/`; sem cartões, que a página não tem
+inteiros); ESPN (liga `ksa.1`, 2022/23 a 2025/26: autores dos gols, cartões, estádio, público e hora,
 `data/coleta/ksa-1/espn/`); Wikipédia em inglês (lista oficial de campeões e vices; matrizes de resultados de 2010/11 e
-2011/12 nas correções).
+2011/12 nas correções; datas e autores do playoff de 1992/93, 1993/94 e 2001/02, página da temporada, cópias em
+`data/cache/wiki-ksa-1/`).
 
 **Clubes:** 43. Nome árabe com hífen; Al-Hilal, Al-Ittihad, Al-Nassr e Al-Shabab com o nome puro (combinado entre os
 agentes); os homônimos de clubes de outros países com a cidade (Al-Ahli de Jeddah, Al-Wehda de Meca, Al-Qadsiah de
@@ -47,7 +51,7 @@ playoff. Correções do ogol com prova em `coleta/ksa-1/explicacoes.py`.
 **Edições com jogos incompletos:** 1976/77 (a RSSSF tem 55 dos 56: o 56º é o awd Al-Ittihad x Al-Ahli, que entra; ver
 a edição) e os anos de playoff sem a final na RSSSF (1994/95, 1995/96).
 
-**Resumo:** 5968 jogos, 7362 gols com autor, 4801 cartões.
+**Resumo:** 5968 jogos, 15474 gols com autor, 4801 cartões.
 
 | Temporada | Clubes | Jogos | Gols | c/ autor | Fonte dos jogos | Campeão | Vice |
 |---|---|---|---|---|---|---|---|
@@ -86,7 +90,7 @@ a edição) e os anos de playoff sem a final na RSSSF (1994/95, 1995/96).
 | 1989/90 | 12 | 0 | 0 | 0 | nenhuma (só a tabela) | Al-Hilal | Al-Ahli de Jeddah |
 | 1990/91 | 12 | 6 | 16 | 0 | nenhuma (só a tabela) | Al-Shabab | Al-Nassr |
 | 1991/92 | 12 | 5 | 9 | 2 | nenhuma (só a tabela) | Al-Shabab | Al-Ettifaq |
-| 1992/93 | 12 | 5 | 11 | 0 | nenhuma (só a tabela) | Al-Shabab | Al-Hilal |
+| 1992/93 | 12 | 5 | 12 | 12 | nenhuma (só a tabela) | Al-Shabab | Al-Hilal |
 | 1993/94 | 12 | 3 | 6 | 6 | nenhuma (só a tabela) | Al-Nassr | Al-Riyadh |
 | 1994/95 | 12 | 4 | 12 | 0 | nenhuma (só a tabela) | Al-Nassr | Al-Hilal |
 | 1995/96 | 12 | 6 | 16 | 3 | nenhuma (só a tabela) | Al-Hilal | Al-Ahli de Jeddah |
@@ -100,22 +104,22 @@ a edição) e os anos de playoff sem a final na RSSSF (1994/95, 1995/96).
 | 2003/04 | 12 | 135 | 403 | 269 | ogol | Al-Shabab | Al-Ittihad |
 | 2004/05 | 12 | 135 | 415 | 364 | ogol | Al-Hilal | Al-Shabab |
 | 2005/06 | 12 | 135 | 406 | 387 | RSSSF | Al-Shabab | Al-Hilal |
-| 2006/07 | 12 | 135 | 400 | 0 | ogol | Al-Ittihad | Al-Hilal |
-| 2007/08 | 12 | 132 | 352 | 0 | ogol | Al-Hilal | Al-Ittihad |
-| 2008/09 | 12 | 132 | 364 | 0 | ogol | Al-Ittihad | Al-Hilal |
-| 2009/10 | 12 | 132 | 377 | 0 | ogol | Al-Hilal | Al-Ittihad |
-| 2010/11 | 14 | 182 | 534 | 0 | ogol | Al-Hilal | Al-Ittihad |
-| 2011/12 | 14 | 182 | 537 | 0 | ogol | Al-Shabab | Al-Ahli de Jeddah |
-| 2012/13 | 14 | 182 | 531 | 0 | ogol | Al-Fateh | Al-Hilal |
-| 2013/14 | 14 | 182 | 515 | 0 | ogol | Al-Nassr | Al-Hilal |
-| 2014/15 | 14 | 182 | 528 | 0 | ogol | Al-Nassr | Al-Ahli de Jeddah |
-| 2015/16 | 14 | 182 | 508 | 0 | ogol | Al-Ahli de Jeddah | Al-Hilal |
-| 2016/17 | 14 | 182 | 549 | 0 | ogol | Al-Hilal | Al-Ahli de Jeddah |
-| 2017/18 | 14 | 182 | 542 | 0 | ogol | Al-Hilal | Al-Ahli de Jeddah |
-| 2018/19 | 16 | 240 | 706 | 0 | ogol | Al-Nassr | Al-Hilal |
-| 2019/20 | 16 | 240 | 690 | 0 | ogol | Al-Hilal | Al-Nassr |
-| 2020/21 | 16 | 240 | 746 | 0 | ogol | Al-Hilal | Al-Shabab |
-| 2021/22 | 16 | 240 | 637 | 0 | ogol | Al-Hilal | Al-Ittihad |
+| 2006/07 | 12 | 135 | 400 | 246 | ogol | Al-Ittihad | Al-Hilal |
+| 2007/08 | 12 | 132 | 354 | 242 | ogol | Al-Hilal | Al-Ittihad |
+| 2008/09 | 12 | 132 | 364 | 364 | ogol | Al-Ittihad | Al-Hilal |
+| 2009/10 | 12 | 132 | 377 | 377 | ogol | Al-Hilal | Al-Ittihad |
+| 2010/11 | 14 | 182 | 534 | 534 | ogol | Al-Hilal | Al-Ittihad |
+| 2011/12 | 14 | 182 | 537 | 537 | ogol | Al-Shabab | Al-Ahli de Jeddah |
+| 2012/13 | 14 | 182 | 531 | 491 | ogol | Al-Fateh | Al-Hilal |
+| 2013/14 | 14 | 182 | 515 | 440 | ogol | Al-Nassr | Al-Hilal |
+| 2014/15 | 14 | 182 | 528 | 516 | ogol | Al-Nassr | Al-Ahli de Jeddah |
+| 2015/16 | 14 | 182 | 508 | 508 | ogol | Al-Ahli de Jeddah | Al-Hilal |
+| 2016/17 | 14 | 182 | 549 | 544 | ogol | Al-Hilal | Al-Ahli de Jeddah |
+| 2017/18 | 14 | 182 | 542 | 525 | ogol | Al-Hilal | Al-Ahli de Jeddah |
+| 2018/19 | 16 | 240 | 706 | 706 | ogol | Al-Nassr | Al-Hilal |
+| 2019/20 | 16 | 240 | 690 | 690 | ogol | Al-Hilal | Al-Nassr |
+| 2020/21 | 16 | 240 | 746 | 743 | ogol | Al-Hilal | Al-Shabab |
+| 2021/22 | 16 | 240 | 637 | 637 | ogol | Al-Hilal | Al-Ittihad |
 | 2022/23 | 16 | 240 | 648 | 636 | ogol | Al-Ittihad | Al-Nassr |
 | 2023/24 | 18 | 306 | 909 | 909 | ogol | Al-Hilal | Al-Nassr |
 | 2024/25 | 18 | 306 | 902 | 899 | ogol | Al-Ittihad | Al-Hilal |
@@ -139,6 +143,8 @@ a edição) e os anos de playoff sem a final na RSSSF (1994/95, 1995/96).
 - jogo 11209375 do ogol: o ogol põe dois jogos do Ohod em 29/05/2005; nenhuma segunda fonte (o transfermarkt não cobre o ano) diz qual data é a certa: data vazia (revisão de 03/12/2026, KSA1-005).
 - jogo 1898735 do ogol: o ogol dá Al-Hilal 1-0 Najran em 31/03/2012 (rodada 24), mas o Al-Hilal já jogou na rodada (Al-Fateh 0-5 Al-Hilal), recebe o Najran outra vez em 09/12/2011 e falta o Hajer x Najran: é Hajer 1-0 Najran (Wikipédia, 2011–12 Saudi Professional League: HJR_NAJ 1–0); com isso a tabela da RSSSF fecha.
 - jogo 1415575 do ogol: o ogol dá Najran 3-0 Al-Taawoun em 04/03/2011; a Wikipédia (2010–11 Saudi Professional League: NAJ_TWN 0–3) e a tabela da RSSSF dão 0-3.
+- jogo 6344837 do ogol: o ogol dá Al-Ittihad 1-0 Al-Hazem em 12/01/2008; a RSSSF e o transfermarkt (rodada 16) dão 2-0 e com ele a tabela da RSSSF fecha (Al-Ittihad 40 gols pró, Al-Hazem 28 contra).
+- jogo 6344872 do ogol: o ogol dá Al-Tai 1-2 Al-Hazem em 13/04/2008; a RSSSF e o transfermarkt (rodada 22) dão 1-3 e com ele a tabela da RSSSF fecha (Al-Hazem 26 gols pró, Al-Tai 38 contra).
 
 ## Conferência e observações, edição a edição
 
@@ -380,8 +386,8 @@ a edição) e os anos de playoff sem a final na RSSSF (1994/95, 1995/96).
 - Formato: pontos corridos, 12 clubes; playoff do título entre os 4 primeiros.
 - Jogos: RSSSF.
 - Al-Hilal: -3 ponto(s) na tabela da RSSSF (punição ou bônus).
-- ogol: 127 placares iguais, 5 diferentes.
-- Diferenças: 2000-11-07 Al-Qadsiah de Khobar 0-3 Sadous (ogol 2-2); 2001-02-22 Al-Ahli de Jeddah 1-1 Al-Ittihad (ogol 3-1); 2001-04-05 Al-Ittihad 1-3 Al-Ahli de Jeddah (ogol 1-1).
+- ogol: 129 placares iguais, 3 diferentes.
+- Diferenças: 2000-11-07 Al-Qadsiah de Khobar 0-3 Sadous (ogol 2-2).
 - Artilheiro: Paulo Da Silva (Al-Ettifaq), 13 (RSSSF (sau2001, artilheiros)).
 
 ### 2001/02
@@ -423,26 +429,35 @@ a edição) e os anos de playoff sem a final na RSSSF (1994/95, 1995/96).
 
 - Formato: pontos corridos, 12 clubes; playoff do título entre os 4 primeiros.
 - Jogos: ogol.
+- transfermarkt: 131 placares iguais, 0 diferentes.
 - RSSSF: 132 placares iguais, 0 diferentes.
+- Autores do transfermarkt: 81 jogos (os outros: a página não tem todos os autores, ou não contam o placar).
 
 ### 2007/08
 
 - Formato: pontos corridos, 12 clubes.
 - Jogos: ogol.
-- RSSSF: 130 placares iguais, 2 diferentes.
-- Diferenças: 2008-01-12 Al-Ittihad 1-0 Al-Hazem (RSSSF 2-0); 2008-04-13 Al-Tai 1-2 Al-Hazem (RSSSF 1-3); tabela, Al-Ittihad: RSSSF {'jogos': 22, 'vitorias': 14, 'empates': 6, 'derrotas': 2, 'gols_pro': 40, 'gols_contra': 16, 'pontos': 48}, jogos {'jogos': 22, 'vitorias': 14, 'empates': 6, 'derrotas': 2, 'gols_pro': 39, 'gols_contra': 16, 'pontos': 48}; tabela, Al-Hazem: RSSSF {'jogos': 22, 'vitorias': 7, 'empates': 6, 'derrotas': 9, 'gols_pro': 26, 'gols_contra': 28, 'pontos': 27}, jogos {'jogos': 22, 'vitorias': 7, 'empates': 6, 'derrotas': 9, 'gols_pro': 25, 'gols_contra': 27, 'pontos': 27}; tabela, Al-Tai: RSSSF {'jogos': 22, 'vitorias': 2, 'empates': 7, 'derrotas': 13, 'gols_pro': 20, 'gols_contra': 38, 'pontos': 13}, jogos {'jogos': 22, 'vitorias': 2, 'empates': 7, 'derrotas': 13, 'gols_pro': 20, 'gols_contra': 37, 'pontos': 13}.
+- transfermarkt: 132 placares iguais, 0 diferentes.
+- RSSSF: 132 placares iguais, 0 diferentes.
+- Autores do transfermarkt: 91 jogos (os outros: a página não tem todos os autores, ou não contam o placar).
 
 ### 2008/09
 
 - Formato: pontos corridos, 12 clubes.
 - Jogos: ogol.
+- transfermarkt: 132 placares iguais, 0 diferentes.
 - RSSSF: 132 placares iguais, 0 diferentes.
+- Autores do transfermarkt: 132 jogos (os outros: a página não tem todos os autores, ou não contam o placar).
+- Artilheiro: Nasser Al-Shamrani (Al-Shabab), 12 (soma dos gols com autor (364 de 364)); Hicham Aboucherouane (Al-Ittihad), 12 (soma dos gols com autor (364 de 364)).
 
 ### 2009/10
 
 - Formato: pontos corridos, 12 clubes.
 - Jogos: ogol.
+- transfermarkt: 132 placares iguais, 0 diferentes.
 - RSSSF: 132 placares iguais, 0 diferentes.
+- Autores do transfermarkt: 132 jogos (os outros: a página não tem todos os autores, ou não contam o placar).
+- Artilheiro: Mohammad Al-Shalhoub (Al-Hilal), 12 (soma dos gols com autor (377 de 377)).
 
 ### 2010/11
 
@@ -450,73 +465,107 @@ a edição) e os anos de playoff sem a final na RSSSF (1994/95, 1995/96).
 - Jogos: ogol.
 - Al-Taawoun: -3 ponto(s) na tabela da RSSSF (punição ou bônus).
 - Al-Wehda de Meca: -3 ponto(s) na tabela da RSSSF (punição ou bônus).
+- transfermarkt: 182 placares iguais, 0 diferentes.
+- Autores do transfermarkt: 182 jogos (os outros: a página não tem todos os autores, ou não contam o placar).
+- Artilheiro: Nasser Al-Shamrani (Al-Shabab), 17 (soma dos gols com autor (534 de 534)).
 
 ### 2011/12
 
 - Formato: pontos corridos, 14 clubes.
 - Jogos: ogol.
+- transfermarkt: 182 placares iguais, 0 diferentes.
+- Autores do transfermarkt: 182 jogos (os outros: a página não tem todos os autores, ou não contam o placar).
+- Artilheiro: Nasser Al-Shamrani (Al-Shabab), 21 (soma dos gols com autor (537 de 537)); Victor Simões (Al-Ahli de Jeddah), 21 (soma dos gols com autor (537 de 537)).
 
 ### 2012/13
 
 - Formato: pontos corridos, 14 clubes.
 - Jogos: ogol.
+- transfermarkt: 182 placares iguais, 0 diferentes.
 - RSSSF: 182 placares iguais, 0 diferentes.
+- Autores do transfermarkt: 164 jogos (os outros: a página não tem todos os autores, ou não contam o placar).
 
 ### 2013/14
 
 - Formato: pontos corridos, 14 clubes.
 - Jogos: ogol.
+- transfermarkt: 182 placares iguais, 0 diferentes.
 - RSSSF: 182 placares iguais, 0 diferentes.
+- Autores do transfermarkt: 155 jogos (os outros: a página não tem todos os autores, ou não contam o placar).
 
 ### 2014/15
 
 - Formato: pontos corridos, 14 clubes.
 - Jogos: ogol.
+- transfermarkt: 182 placares iguais, 0 diferentes.
 - RSSSF: 182 placares iguais, 0 diferentes.
+- Autores do transfermarkt: 178 jogos (os outros: a página não tem todos os autores, ou não contam o placar).
+- Artilheiro: Omar Al-Somah (Al-Ahli de Jeddah), 22 (soma dos gols com autor (516 de 528)).
 
 ### 2015/16
 
 - Formato: pontos corridos, 14 clubes.
 - Jogos: ogol.
+- transfermarkt: 182 placares iguais, 0 diferentes.
 - RSSSF: 182 placares iguais, 0 diferentes.
+- Autores do transfermarkt: 182 jogos (os outros: a página não tem todos os autores, ou não contam o placar).
+- Artilheiro: Omar Al-Somah (Al-Ahli de Jeddah), 27 (soma dos gols com autor (508 de 508)).
 
 ### 2016/17
 
 - Formato: pontos corridos, 14 clubes.
 - Jogos: ogol.
 - Al-Ittihad: -3 ponto(s) na tabela da RSSSF (punição ou bônus).
+- transfermarkt: 182 placares iguais, 0 diferentes.
 - RSSSF: 182 placares iguais, 0 diferentes.
+- Autores do transfermarkt: 181 jogos (os outros: a página não tem todos os autores, ou não contam o placar).
+- Artilheiro: Omar Al-Somah (Al-Ahli de Jeddah), 24 (soma dos gols com autor (544 de 549)).
 
 ### 2017/18
 
 - Formato: pontos corridos, 14 clubes.
 - Jogos: ogol.
+- transfermarkt: 182 placares iguais, 0 diferentes.
 - RSSSF: 182 placares iguais, 0 diferentes.
+- Autores do transfermarkt: 178 jogos (os outros: a página não tem todos os autores, ou não contam o placar).
+- Artilheiro: Ronnie Fernández (Al-Fayha), 13 (soma dos gols com autor (525 de 542)).
 
 ### 2018/19
 
 - Formato: pontos corridos, 16 clubes.
 - Jogos: ogol.
+- transfermarkt: 240 placares iguais, 0 diferentes.
 - RSSSF: 237 placares iguais, 3 diferentes.
 - Diferenças: 2018-08-30 Al-Hazem 0-0 Al-Wehda de Meca (RSSSF 1-1); 2019-01-28 Al-Wehda de Meca 1-1 Al-Hazem (RSSSF 0-0).
+- Autores do transfermarkt: 240 jogos (os outros: a página não tem todos os autores, ou não contam o placar).
+- Artilheiro: Abderrazak Hamdallah (Al-Nassr), 34 (soma dos gols com autor (706 de 706)).
 
 ### 2019/20
 
 - Formato: pontos corridos, 16 clubes.
 - Jogos: ogol.
+- transfermarkt: 240 placares iguais, 0 diferentes.
 - RSSSF: 240 placares iguais, 0 diferentes.
+- Autores do transfermarkt: 240 jogos (os outros: a página não tem todos os autores, ou não contam o placar).
+- Artilheiro: Abderrazak Hamdallah (Al-Nassr), 29 (soma dos gols com autor (690 de 690)).
 
 ### 2020/21
 
 - Formato: pontos corridos, 16 clubes.
 - Jogos: ogol.
+- transfermarkt: 240 placares iguais, 0 diferentes.
 - RSSSF: 240 placares iguais, 0 diferentes.
+- Autores do transfermarkt: 239 jogos (os outros: a página não tem todos os autores, ou não contam o placar).
+- Artilheiro: Bafétimbi Gomis (Al-Hilal), 24 (soma dos gols com autor (743 de 746)).
 
 ### 2021/22
 
 - Formato: pontos corridos, 16 clubes.
 - Jogos: ogol.
+- transfermarkt: 240 placares iguais, 0 diferentes.
 - RSSSF: 240 placares iguais, 0 diferentes.
+- Autores do transfermarkt: 240 jogos (os outros: a página não tem todos os autores, ou não contam o placar).
+- Artilheiro: Odion Ighalo (Al-Shabab), 24 (soma dos gols com autor (637 de 637)).
 
 ### 2022/23
 

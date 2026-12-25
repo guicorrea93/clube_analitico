@@ -37,9 +37,13 @@ Príncipe Herdeiro, a Copa da Federação, a Supercopa, a repescagem e a 2ª div
 `data/coleta/ksa-1/rsssf/`: tabela final de todos os anos de 1974/75 em diante, os jogos da fase de liga em 1974/75,
 1976/77, 1980/81, 1982/83, 1983/84, 1986/87 e 1997/98-2024/25, os jogos do playoff e os autores dos gols até 2005/06);
 ogol (calendário de 1999/00 a 2025/26, só a fase de liga: `data/coleta/ksa-1/ogol/` e `data/cache/ogol-ksa-1/`, para os
-escudos); ESPN (liga `ksa.1`, 2022/23 a 2025/26: autores dos gols, cartões, estádio, público e hora,
+escudos); transfermarkt (as rodadas, "spieltag", da SA1 de 2006/07 a 2021/22: os autores dos gols, só nos jogos em que
+o placar é o do pacote e os gols com autor contam o placar até o fim, {n_tm} jogos e {n_gtm} gols; `coleta/ksa-1/baixar_tm_gols.py`,
+`data/coleta/ksa-1/transfermarkt/gols_<ano>.json`, páginas em `data/cache/tm-ksa-1/`; sem cartões, que a página não tem
+inteiros); ESPN (liga `ksa.1`, 2022/23 a 2025/26: autores dos gols, cartões, estádio, público e hora,
 `data/coleta/ksa-1/espn/`); Wikipédia em inglês (lista oficial de campeões e vices; matrizes de resultados de 2010/11 e
-2011/12 nas correções).
+2011/12 nas correções; datas e autores do playoff de 1992/93, 1993/94 e 2001/02, página da temporada, cópias em
+`data/cache/wiki-ksa-1/`).
 
 **Clubes:** {n_cl}. Nome árabe com hífen; Al-Hilal, Al-Ittihad, Al-Nassr e Al-Shabab com o nome puro (combinado entre os
 agentes); os homônimos de clubes de outros países com a cidade (Al-Ahli de Jeddah, Al-Wehda de Meca, Al-Qadsiah de
@@ -83,7 +87,9 @@ def main() -> None:
     det = {x["temporada"]: x for x in json.loads((PACOTE.parent / "conferencia_detalhe.json").read_text(encoding="utf-8"))}
     por_temp = Counter(p["temporada"] for p in part)
     sem = [e["temporada"] for e in ed if not por_temp[e["temporada"]]]
-    out = [CABECALHO.format(n_ed=len(ed), n_cl=len(clubes), n_j=len(part), n_g=len(gols), n_c=len(cart),
+    n_tm = sum(x.get("tm") or 0 for x in det.values())
+    n_gtm = sum(1 for g in gols if g["fonte"] == "transfermarkt")
+    out = [CABECALHO.format(n_ed=len(ed), n_cl=len(clubes), n_j=len(part), n_g=len(gols), n_c=len(cart), n_tm=n_tm, n_gtm=n_gtm,
                             sem_jogos=f"{len(sem)} ({', '.join(sem)})").strip(), "",
            "| Temporada | Clubes | Jogos | Gols | c/ autor | Fonte dos jogos | Campeão | Vice |", "|---|---|---|---|---|---|---|---|"]
     cf = {c["temporada"]: c for c in conf}
@@ -107,6 +113,9 @@ def main() -> None:
             linhas.append(f"- {fonte}: {ok} placares iguais, {dif} diferentes.")
         if d["difs"]:
             linhas.append("- Diferenças: " + "; ".join(d["difs"]) + "." + (f" {TABELA_RSSSF[fim]}" if fim in TABELA_RSSSF else ""))
+        if d.get("tm") is not None:
+            linhas.append(f"- Autores do transfermarkt: {d['tm']} jogos (os outros: a página não tem todos os autores, ou não "
+                          "contam o placar).")
         if d["gols_dif"]:
             linhas.append("- Jogos sem os autores (a ESPN não fecha com o placar): " + "; ".join(d["gols_dif"]) + ".")
         if t in arts:

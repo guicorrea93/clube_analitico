@@ -7,6 +7,7 @@ importar usa.
 - rsssf_artilheiro(fim): o 1º da lista de artilheiros da página, quando há;
 - ogol(fim): jogos do calendário do ogol (só a fase de liga: R1, R2...);
 - espn(fim): jogos da ESPN com os lances (2022/23 em diante);
+- tm_gols(fim): jogos das rodadas do transfermarkt com os autores dos gols (2006/07 a 2021/22, baixar_tm_gols.py);
 - copa_do_rei(): finais da Copa do Rei (saucuphist.html), para as edições de 1957/58 a 1973/74.
 """
 from __future__ import annotations
@@ -68,7 +69,8 @@ def _data_rsssf(jogos: list[dict], fim: int) -> list[dict]:
         if c:
             if c.get("trocar_mando"):   # os autores da página seguem o lado: ficam com o clube certo
                 j.update(mandante=j["visitante"], visitante=j["mandante"], gm=j["gv"], gv=j["gm"])
-            muda = {k: v for k, v in c.items() if k in ("gm", "gv", "prorrogacao", "estadio", "cidade")}
+                j["autores_invertidos"] = bool(c.get("autores_pelo_mando_da_pagina"))
+            muda = {k: v for k, v in c.items() if k in ("gm", "gv", "pm", "pv", "prorrogacao", "estadio", "cidade")}
             j.update(muda)
             if "gols" in c:
                 j["gols_fonte"] = c["gols"]
@@ -179,6 +181,12 @@ def espn(fim: int) -> dict:
         local = datetime.fromisoformat(e["data_hora"].replace("Z", "+00:00")) + timedelta(hours=3)
         saida[(m, v, local.date().isoformat())] = dict(e, hora_local=local.strftime("%H:%M"))
     return saida
+
+
+def tm_gols(fim: int) -> list[dict]:
+    """Jogos das rodadas do transfermarkt ({rodada, data, m, v, gm, gv, tm_id, lances}), com o nome do transfermarkt."""
+    arq = DADOS / "transfermarkt" / f"gols_{fim - 1}.json"
+    return json.loads(arq.read_text(encoding="utf-8")) if arq.exists() else []
 
 
 def copa_do_rei() -> list[dict]:
