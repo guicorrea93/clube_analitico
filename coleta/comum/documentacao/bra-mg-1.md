@@ -8,7 +8,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 - **Jogos:** 11516; **gols:** 31072; **gols com autor:** 24324 (78%); **cartões:** 0.
 - **Clubes:** 96; **artilheiros:** 111 temporadas com artilheiro (122 linhas, com empates).
 - **Classificação final:** 113 temporadas; **rodada a rodada:** 49 temporadas.
-- **Tabelas publicadas guardadas para conferência:** 4047 linhas.
+- **Tabelas publicadas guardadas para conferência:** 2517 linhas.
 - **No banco (`db/futebol.db`):** sim (113 edições, 11518 jogos).
 - **Observação da competição:** 1ª divisão de Minas Gerais, de 1915 a 2026 (até os anos 1940 com os clubes de Belo Horizonte e arredores). Em 1932 houve duas ligas, e a FMF reconhece os dois títulos: cada torneio é uma edição ("1932 LMDT" e "1932 AMEG"). 1956 teve título dividido (Atlético e Cruzeiro).
 
@@ -22,7 +22,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 286 tabelas fecham com os jogos e 193 divergem (cada divergência é explicada no relatório, na temporada).
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 165 tabelas fecham com os jogos e 121 divergem (cada divergência é explicada no relatório, na temporada).
 - Temporadas com alguma tabela divergente: 1915, 1918, 1919, 1922, 1923, 1926, 1927, 1928, 1929, 1930, 1931, 1932 LMDT, 1932 AMEG, 1936, 1937, 1938, 1939, 1940, 1941, 1944, 1945, 1946, 1947, 1948, 1949, 1952, 1954, 1955, 1956, 1957, 1958, 1960, 1961, 1963, 1965, 1966, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1993, 1996, 1999, 2000, 2001, 2003, 2004, 2009, 2016, 2018, 2020, 2022, 2023, 2024.
 - Temporadas sem tabela para conferir: 1925, 1933.
 - Temporadas com menos jogos do que o ogol: 1923 (19 de 21), 1926 (31 de 36), 1927 (58 de 59), 1930 (42 de 52), 1931 (22 de 55), 1936 (9 de 36), 1939 (44 de 45), 1940 (23 de 30), 1942 (30 de 36), 1976 (189 de 251), 1982 (200 de 201), 2020 (72 de 75), 2021 (72 de 75), 2022 (73 de 78), 2023 (59 de 66), 2024 (60 de 66), 2025 (54 de 60), 2026 (53 de 59).

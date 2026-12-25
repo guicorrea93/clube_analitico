@@ -28,7 +28,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1924 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1925 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1926 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1927 | RSSSF | 7 | 21 (0) | 85 | 2 | 0 / 2 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1927 | RSSSF | 7 | 21 (0) | 85 | 2 | 0 / 1 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1928 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1929 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1930 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
@@ -83,7 +83,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1983 | RSSSF | 9 | 127 (0) | 331 | 0 | 3 / 4 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1984 | RSSSF | 8 | 33 (0) | 66 | 0 | 1 / 1 | CSA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1985 | RSSSF | 8 | 15 (0) | 27 | 0 | 0 / 0 | CSA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1986 | RSSSF | 8 | 74 (0) | 153 | 0 | 6 / 4 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1986 | RSSSF | 8 | 74 (0) | 153 | 0 | 4 / 4 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1987 | RSSSF | 10 | 148 (0) | 317 | 0 | 3 / 3 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1988 | RSSSF | 10 | 205 (0) | 433 | 0 | 0 / 5 | CSA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1989 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
@@ -98,7 +98,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1998 | RSSSF + ogol | 12 | 146 (146) | 467 | 0 | 3 / 0 | CSA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1999 | RSSSF + ogol | 12 | 140 (139) | 344 | 0 | 1 / 1 | CSA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2000 | RSSSF + ogol | 9 | 87 (87) | 221 | 0 | 2 / 0 | ASA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2001 | RSSSF + ogol | 8 | 72 (71) | 173 | 0 | 3 / 1 | ASA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2001 | RSSSF + ogol | 8 | 72 (71) | 173 | 0 | 1 / 1 | ASA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2002 | RSSSF + ogol | 8 | 99 (95) | 267 | 0 | 1 / 2 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2003 | RSSSF + ogol | 8 | 62 (62) | 177 | 177 | 1 / 1 | ASA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2004 | RSSSF + ogol | 8 | 74 (72) | 221 | 24 | 1 / 2 | Corinthians-AL | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -106,22 +106,22 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2006 | RSSSF + ogol | 10 | 162 (162) | 444 | 403 | 0 / 1 | Coruripe | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2007 | RSSSF + ogol | 10 | 120 (120) | 342 | 336 | 2 / 1 | Coruripe | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2008 | RSSSF + ogol | 9 | 85 (79) | 272 | 250 | 2 / 4 | CSA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2009 | RSSSF + ogol | 10 | 102 (102) | 295 | 213 | 5 / 0 | ASA | RSSSF (classificação geral publicada) |
-| 2010 | RSSSF + ogol | 10 | 98 (98) | 303 | 0 | 3 / 0 | Murici | RSSSF (classificação geral publicada) |
+| 2009 | RSSSF + ogol | 10 | 102 (102) | 295 | 224 | 5 / 0 | ASA | RSSSF (classificação geral publicada) |
+| 2010 | RSSSF + ogol | 10 | 98 (98) | 303 | 0 | 2 / 0 | Murici | RSSSF (classificação geral publicada) |
 | 2011 | RSSSF + ogol | 10 | 98 (98) | 300 | 26 | 2 / 0 | ASA | RSSSF (classificação geral publicada) |
-| 2012 | RSSSF + ogol | 10 | 104 (104) | 313 | 3 | 4 / 2 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2013 | RSSSF + ogol | 10 | 104 (92) | 292 | 292 | 4 / 3 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2012 | RSSSF + ogol | 10 | 104 (104) | 313 | 3 | 2 / 2 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2013 | RSSSF + ogol | 10 | 104 (92) | 292 | 292 | 2 / 2 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2014 | RSSSF + ogol | 10 | 90 (90) | 230 | 73 | 1 / 0 | Coruripe | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2015 | RSSSF + ogol | 9 | 73 (73) | 172 | 152 | 1 / 2 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2016 | RSSSF + ogol | 10 | 83 (83) | 206 | 201 | 4 / 2 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2016 | RSSSF + ogol | 10 | 83 (83) | 206 | 201 | 3 / 1 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2017 | RSSSF + ogol | 10 | 85 (85) | 199 | 199 | 8 / 0 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2018 | RSSSF + ogol | 9 | 42 (42) | 101 | 46 | 1 / 0 | CSA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2019 | RSSSF + ogol | 8 | 36 (36) | 99 | 89 | 5 / 0 | CSA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2020 | RSSSF + ogol | 8 | 34 (34) | 69 | 0 | 2 / 1 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2021 | RSSSF + ogol | 9 | 47 (46) | 104 | 0 | 0 / 2 | CSA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2022 | RSSSF + ogol | 8 | 38 (38) | 93 | 0 | 2 / 0 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2020 | RSSSF + ogol | 8 | 34 (34) | 69 | 0 | 1 / 1 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2021 | RSSSF + ogol | 9 | 47 (46) | 104 | 0 | 0 / 1 | CSA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2022 | RSSSF + ogol | 8 | 38 (38) | 93 | 0 | 1 / 0 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2023 | RSSSF + ogol | 8 | 36 (36) | 89 | 0 | 0 / 0 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2024 | RSSSF + ogol | 8 | 36 (36) | 74 | 69 | 2 / 0 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2024 | RSSSF + ogol | 8 | 36 (36) | 74 | 69 | 1 / 0 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2025 | RSSSF + ogol | 7 | 36 (36) | 62 | 0 | 0 / 1 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2026 | RSSSF + ogol | 8 | 34 (34) | 70 | 70 | 4 / 0 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 
@@ -165,8 +165,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1927
 
-- tabela publicada x jogos — Fase única / -: CRB tabela [6, 6, 0, 0, 20, 1] jogos [6, 5, 1, 0, 20, 1] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase única / -: Uruguai tabela [6, 0, 2, 4, 5, 14] jogos [6, 0, 3, 3, 5, 14] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase única / -: CRB tabela [6, 6, 0, 0, 20, 1] jogos [6, 5, 1, 0, 20, 1] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase única / -: Uruguai tabela [6, 0, 2, 4, 5, 14] jogos [6, 0, 3, 3, 5, 14] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Barroso
@@ -1078,10 +1076,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Semifinal / -: CSA tabela [10, 4, 5, 1, 16, 11] jogos [12, 5, 6, 1, 18, 12] — a tabela conta 10 jogos e as fontes trazem 12
 - tabela publicada x jogos — Semifinal / -: ASA tabela [10, 4, 2, 4, 16, 16] jogos [12, 4, 3, 5, 17, 18] — a tabela conta 10 jogos e as fontes trazem 12
 - tabela publicada x jogos — Semifinal / -: CEO tabela [10, 4, 1, 5, 10, 18] jogos [12, 4, 2, 6, 12, 21] — a tabela conta 10 jogos e as fontes trazem 12
-- tabela publicada x jogos — Semifinal / -: CRB tabela [10, 6, 2, 2, 19, 7] jogos [12, 7, 3, 2, 22, 9] — a tabela conta 10 jogos e as fontes trazem 12
-- tabela publicada x jogos — Semifinal / -: CSA tabela [10, 4, 5, 1, 16, 11] jogos [12, 5, 6, 1, 18, 12] — a tabela conta 10 jogos e as fontes trazem 12
-- tabela publicada x jogos — Semifinal / -: ASA tabela [10, 4, 2, 4, 16, 16] jogos [12, 4, 3, 5, 17, 18] — a tabela conta 10 jogos e as fontes trazem 12
-- tabela publicada x jogos — Semifinal / -: CEO tabela [10, 4, 1, 5, 10, 18] jogos [12, 4, 2, 6, 12, 21] — a tabela conta 10 jogos e as fontes trazem 12
 - tabela publicada x jogos — Fase final / -: CRB tabela [14, 7, 4, 3, 26, 12] jogos [14, 8, 3, 3, 26, 12] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase final / -: CSA tabela [28, 12, 9, 7, 44, 32] jogos [28, 12, 10, 6, 44, 32] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase final / -: ASA tabela [12, 5, 2, 5, 17, 17] jogos [12, 4, 3, 5, 17, 18] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
@@ -1198,10 +1192,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Semifinal / -: Coruripe tabela [5, 2, 1, 2, 5, 5] jogos [7, 3, 1, 3, 6, 7] — a tabela conta 5 jogos e as fontes trazem 7
 - tabela publicada x jogos — Semifinal / -: CRB tabela [5, 2, 1, 2, 6, 7] jogos [7, 3, 1, 3, 8, 8] — a tabela conta 5 jogos e as fontes trazem 7
 - tabela publicada x jogos — Semifinal / -: Murici tabela [5, 2, 1, 2, 5, 6] jogos [7, 2, 2, 3, 8, 10] — a tabela conta 5 jogos e as fontes trazem 7
-- tabela publicada x jogos — Semifinal / -: CSA tabela [5, 4, 0, 1, 8, 4] jogos [7, 5, 1, 1, 12, 7] — a tabela conta 5 jogos e as fontes trazem 7
-- tabela publicada x jogos — Semifinal / -: Coruripe tabela [5, 2, 1, 2, 5, 5] jogos [7, 3, 1, 3, 6, 7] — a tabela conta 5 jogos e as fontes trazem 7
-- tabela publicada x jogos — Semifinal / -: CRB tabela [5, 2, 1, 2, 6, 7] jogos [7, 3, 1, 3, 8, 8] — a tabela conta 5 jogos e as fontes trazem 7
-- tabela publicada x jogos — Semifinal / -: Murici tabela [5, 2, 1, 2, 5, 6] jogos [7, 2, 2, 3, 8, 10] — a tabela conta 5 jogos e as fontes trazem 7
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Ipanema-AL 0-2 CSA: RSSSF 2016-02-24, ogol 2016-02-28; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — ASA 3-1 Penedense: RSSSF 2016-03-02, ogol 2016-03-06; fica a da RSSSF
 - jogo só no ogol, incluído em Final: CSA 0-1 CRB (2016-05-08)
@@ -1257,12 +1247,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Primeira fase / -: CSE tabela [8, 4, 3, 1, 13, 7] jogos [13, 6, 5, 2, 20, 13] — a tabela conta 8 jogos e as fontes trazem 13
 - tabela publicada x jogos — Primeira fase / -: Desportivo Aliança tabela [8, 4, 1, 3, 7, 5] jogos [10, 4, 2, 4, 9, 8] — a tabela conta 8 jogos e as fontes trazem 10
 - tabela publicada x jogos — Primeira fase / -: ASA tabela [8, 3, 4, 1, 11, 5] jogos [10, 4, 4, 2, 14, 8] — a tabela conta 8 jogos e as fontes trazem 10
-- tabela publicada x jogos — Primeira fase / -: Jaciobá tabela [8, 2, 3, 3, 9, 13] jogos [9, 2, 4, 3, 9, 13] — a tabela conta 8 jogos e as fontes trazem 9
-- tabela publicada x jogos — Primeira fase / -: Coruripe tabela [8, 1, 1, 6, 8, 23] jogos [8, 1, 1, 6, 8, 20] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Primeira fase / -: CEO tabela [8, 0, 2, 6, 2, 15] jogos [9, 0, 3, 6, 2, 15] — a tabela conta 8 jogos e as fontes trazem 9
-- tabela publicada x jogos — Primeira fase / -: CRB tabela [8, 5, 1, 2, 14, 7] jogos [8, 5, 1, 2, 11, 7] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Primeira fase / -: CSE tabela [8, 4, 3, 1, 13, 7] jogos [7, 4, 3, 0, 13, 6] — a tabela conta 8 jogos e as fontes trazem 7
-- tabela publicada x jogos — Primeira fase / -: Desportivo Aliança tabela [8, 4, 1, 3, 7, 5] jogos [7, 3, 1, 3, 6, 5] — a tabela conta 8 jogos e as fontes trazem 7
 - tabela publicada x jogos — Primeira fase / -: Jaciobá tabela [8, 2, 3, 3, 9, 13] jogos [9, 2, 4, 3, 9, 13] — a tabela conta 8 jogos e as fontes trazem 9
 - tabela publicada x jogos — Primeira fase / -: Coruripe tabela [8, 1, 1, 6, 8, 23] jogos [8, 1, 1, 6, 8, 20] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / -: CEO tabela [8, 0, 2, 6, 2, 15] jogos [9, 0, 3, 6, 2, 15] — a tabela conta 8 jogos e as fontes trazem 9

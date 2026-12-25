@@ -20,7 +20,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | Ano | Fontes | Clubes | Jogos (ogol) | Gols | Gols c/ autor | Tabelas ok / div. | Campeão | Classificação |
 |---|---|---|---|---|---|---|---|---|
 | 1914 | ogol | 5 | 20 (20) | 92 | 0 | 0 / 0 | Manáos Athletic | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1915 | RSSSF + ogol | 6 | 19 (12) | 60 | 14 | 0 / 2 | Manáos Athletic | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1915 | RSSSF + ogol | 6 | 19 (12) | 60 | 14 | 0 / 1 | Manáos Athletic | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1916 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1917 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1918 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
@@ -65,7 +65,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1960 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1961 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1962 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1963 | RSSSF + ogol | 8 | 91 (91) | 320 | 0 | 2 / 5 | Nacional-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1963 | RSSSF + ogol | 8 | 91 (91) | 320 | 0 | 1 / 3 | Nacional-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1964 | RSSSF + ogol | 7 | 54 (54) | 171 | 0 | 3 / 0 | Nacional-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1965 | RSSSF + ogol | 6 | 48 (48) | 156 | 0 | 4 / 0 | Rio Negro-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1966 | RSSSF + ogol | 6 | 30 (30) | 89 | 0 | 1 / 0 | São Raimundo | RSSSF (classificação geral publicada) |
@@ -102,30 +102,30 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1997 | RSSSF + ogol | 7 | 46 (46) | 137 | 0 | 3 / 0 | São Raimundo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1998 | RSSSF + ogol | 8 | 52 (52) | 191 | 0 | 2 / 0 | São Raimundo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1999 | RSSSF + ogol | 7 | 42 (42) | 145 | 0 | 2 / 1 | São Raimundo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2000 | RSSSF + ogol | 8 | 56 (56) | 162 | 0 | 13 / 0 | Nacional-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2001 | RSSSF + ogol | 9 | 60 (60) | 198 | 176 | 4 / 0 | Rio Negro-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2000 | RSSSF + ogol | 8 | 56 (56) | 162 | 0 | 9 / 0 | Nacional-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2001 | RSSSF + ogol | 9 | 60 (60) | 198 | 176 | 3 / 0 | Rio Negro-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2002 | RSSSF + ogol | 9 | 61 (61) | 212 | 0 | 2 / 1 | Nacional-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2003 | RSSSF + ogol | 6 | 32 (32) | 143 | 0 | 3 / 1 | Nacional-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2004 | RSSSF + ogol | 10 | 92 (92) | 350 | 255 | 2 / 1 | São Raimundo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2005 | RSSSF + ogol | 8 | 43 (43) | 166 | 157 | 3 / 0 | Grêmio Coariense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2006 | RSSSF + ogol | 10 | 68 (68) | 243 | 0 | 1 / 3 | São Raimundo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2007 | RSSSF + ogol | 8 | 45 (45) | 193 | 0 | 4 / 0 | Nacional-AM | RSSSF (classificação geral publicada) |
-| 2008 | RSSSF + ogol | 10 | 70 (70) | 249 | 0 | 7 / 0 | Holanda-AM | RSSSF (classificação geral publicada) |
-| 2009 | RSSSF + ogol | 10 | 70 (70) | 201 | 183 | 7 / 0 | América-AM | RSSSF (classificação geral publicada) |
-| 2010 | RSSSF + ogol | 10 | 70 (70) | 230 | 168 | 7 / 0 | Penarol-AM | RSSSF (classificação geral publicada) |
+| 2008 | RSSSF + ogol | 10 | 70 (70) | 249 | 0 | 4 / 0 | Holanda-AM | RSSSF (classificação geral publicada) |
+| 2009 | RSSSF + ogol | 10 | 70 (70) | 201 | 183 | 4 / 0 | América-AM | RSSSF (classificação geral publicada) |
+| 2010 | RSSSF + ogol | 10 | 70 (70) | 230 | 168 | 4 / 0 | Penarol-AM | RSSSF (classificação geral publicada) |
 | 2011 | RSSSF + ogol | 9 | 80 (80) | 244 | 223 | 3 / 0 | Penarol-AM | RSSSF (classificação geral publicada) |
-| 2012 | RSSSF + ogol | 10 | 104 (104) | 294 | 164 | 1 / 2 | Nacional-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2013 | RSSSF + ogol | 10 | 59 (59) | 174 | 119 | 6 / 0 | Princesa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2012 | RSSSF + ogol | 10 | 104 (104) | 294 | 164 | 1 / 1 | Nacional-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2013 | RSSSF + ogol | 10 | 59 (59) | 174 | 119 | 4 / 0 | Princesa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2014 | RSSSF + ogol | 10 | 59 (59) | 169 | 169 | 4 / 0 | Nacional-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2015 | RSSSF + ogol | 10 | 96 (96) | 330 | 330 | 3 / 0 | Nacional-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2016 | RSSSF + ogol | 7 | 45 (45) | 122 | 122 | 1 / 0 | Fast-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2017 | RSSSF + ogol | 8 | 63 (63) | 182 | 182 | 4 / 0 | Manaus FC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2018 | RSSSF + ogol | 8 | 39 (39) | 95 | 0 | 0 / 0 | Manaus FC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2019 | RSSSF + ogol | 8 | 64 (64) | 149 | 147 | 3 / 0 | Manaus FC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2020 | RSSSF + ogol | 8 | 44 (13) | 114 | 113 | 3 / 1 | Penarol-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2021 | RSSSF + ogol | 9 | 50 (50) | 167 | 123 | 2 / 0 | Manaus FC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2020 | RSSSF + ogol | 8 | 44 (13) | 114 | 113 | 2 / 1 | Penarol-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2021 | RSSSF + ogol | 9 | 50 (50) | 167 | 123 | 1 / 0 | Manaus FC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2022 | RSSSF + ogol | 12 | 80 (80) | 227 | 11 | 2 / 0 | Manaus FC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2023 | RSSSF + ogol | 9 | 50 (50) | 107 | 73 | 2 / 0 | Amazonas | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2023 | RSSSF + ogol | 9 | 50 (50) | 107 | 73 | 1 / 0 | Amazonas | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2024 | RSSSF + ogol | 10 | 60 (60) | 159 | 0 | 4 / 0 | Manaus FC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2025 | ogol | 8 | 39 (39) | 95 | 0 | 0 / 0 | Amazonas | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2026 | RSSSF + ogol | 8 | 39 (39) | 80 | 80 | 4 / 0 | Nacional-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -138,10 +138,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1915
 
-- tabela publicada x jogos — Fase única / -: Manáos Athletic tabela [6, 5, 0, 1, 18, 5] jogos [8, 6, 1, 1, 21, 7] — a tabela conta 6 jogos e as fontes trazem 8
-- tabela publicada x jogos — Fase única / -: Manáos Sporting tabela [6, 3, 2, 1, 15, 4] jogos [7, 4, 2, 1, 17, 4] — a tabela conta 6 jogos e as fontes trazem 7
-- tabela publicada x jogos — Fase única / -: Rio Negro-AM tabela [6, 1, 3, 2, 7, 14] jogos [8, 1, 3, 4, 7, 23] — a tabela conta 6 jogos e as fontes trazem 8
-- tabela publicada x jogos — Fase única / -: Luzo Football Club tabela [6, 0, 1, 5, 1, 18] jogos [7, 0, 1, 6, 1, 20] — a tabela conta 6 jogos e as fontes trazem 7
 - tabela publicada x jogos — Fase única / -: Manáos Athletic tabela [6, 5, 0, 1, 18, 5] jogos [8, 6, 1, 1, 21, 7] — a tabela conta 6 jogos e as fontes trazem 8
 - tabela publicada x jogos — Fase única / -: Manáos Sporting tabela [6, 3, 2, 1, 15, 4] jogos [7, 4, 2, 1, 17, 4] — a tabela conta 6 jogos e as fontes trazem 7
 - tabela publicada x jogos — Fase única / -: Rio Negro-AM tabela [6, 1, 3, 2, 7, 14] jogos [8, 1, 3, 4, 7, 23] — a tabela conta 6 jogos e as fontes trazem 8
@@ -356,12 +352,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - tabela publicada x jogos — Primeira fase / -: São Raimundo tabela [7, 5, 0, 2, 25, 18] jogos [8, 5, 0, 3, 25, 18] — a tabela conta 7 jogos e as fontes trazem 8
 - tabela publicada x jogos — Primeira fase / -: Fast-AM tabela [7, 5, 0, 2, 18, 14] jogos [8, 6, 0, 2, 18, 14] — a tabela conta 7 jogos e as fontes trazem 8
-- tabela publicada x jogos — Primeira fase / -: São Raimundo tabela [7, 5, 0, 2, 25, 18] jogos [8, 5, 0, 3, 25, 18] — a tabela conta 7 jogos e as fontes trazem 8
-- tabela publicada x jogos — Primeira fase / -: Fast-AM tabela [7, 5, 0, 2, 18, 14] jogos [8, 6, 0, 2, 18, 14] — a tabela conta 7 jogos e as fontes trazem 8
-- tabela publicada x jogos — Terceira fase / -: Rio Negro-AM tabela [7, 5, 1, 1, 15, 9] jogos [9, 5, 2, 2, 15, 10] — a tabela conta 7 jogos e as fontes trazem 9
-- tabela publicada x jogos — Terceira fase / -: América-AM tabela [7, 4, 3, 0, 25, 19] jogos [9, 5, 4, 0, 19, 9] — a tabela conta 7 jogos e as fontes trazem 9
-- tabela publicada x jogos — Terceira fase / -: Nacional-AM tabela [7, 2, 5, 0, 20, 10] jogos [7, 2, 5, 0, 12, 7] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Terceira fase / -: Fast-AM tabela [7, 2, 3, 2, 23, 22] jogos [7, 2, 3, 2, 15, 12] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Terceira fase / -: Rio Negro-AM tabela [7, 5, 1, 1, 15, 9] jogos [9, 5, 2, 2, 15, 10] — a tabela conta 7 jogos e as fontes trazem 9
 - tabela publicada x jogos — Terceira fase / -: América-AM tabela [7, 4, 3, 0, 25, 19] jogos [9, 5, 4, 0, 19, 9] — a tabela conta 7 jogos e as fontes trazem 9
 - tabela publicada x jogos — Terceira fase / -: Nacional-AM tabela [7, 2, 5, 0, 20, 10] jogos [7, 2, 5, 0, 12, 7] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
@@ -823,8 +813,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2012
 
-- tabela publicada x jogos — 1º Turno / -: Penarol-AM tabela [9, 6, 3, 0, 14, 6] jogos [10, 6, 4, 0, 15, 7] — a tabela conta 9 jogos e as fontes trazem 10
-- tabela publicada x jogos — 1º Turno / -: Princesa tabela [9, 4, 2, 3, 13, 9] jogos [10, 4, 3, 3, 14, 10] — a tabela conta 9 jogos e as fontes trazem 10
 - tabela publicada x jogos — 1º Turno / -: Penarol-AM tabela [9, 6, 3, 0, 14, 6] jogos [10, 6, 4, 0, 15, 7] — a tabela conta 9 jogos e as fontes trazem 10
 - tabela publicada x jogos — 1º Turno / -: Princesa tabela [9, 4, 2, 3, 13, 9] jogos [10, 4, 3, 3, 14, 10] — a tabela conta 9 jogos e as fontes trazem 10
 - mando invertido no ogol — RSSSF Princesa 2-0 Operário-AM, ogol Operário-AM 0-2 Princesa (2012-04-04); fica a RSSSF

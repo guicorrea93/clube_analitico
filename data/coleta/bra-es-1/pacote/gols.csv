@@ -263,7 +263,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1980-0081,Santo Antônio-ES,Lamparina,84,,normal,RSSSF
 1980-0082,Guarapari,Luiz Antônio,22,,normal,RSSSF
 1980-0083,Estrela do Norte,Aurê,7,,normal,RSSSF
-1980-0083,Vitória-ES,Rubérico ??,,,normal,RSSSF
+1980-0083,Vitória-ES,Rubérico,,,normal,RSSSF
 1980-0083,Vitória-ES,Naldo,21,,normal,RSSSF
 1980-0084,Rio Branco-ES,Carlinhos Bourguignon,28,,normal,RSSSF
 1980-0084,Rio Branco-ES,Parraro,73,,normal,RSSSF
@@ -278,7 +278,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1980-0088,Castelo,Abílio,21,,normal,RSSSF
 1980-0088,Castelo,Fausto,51,,normal,RSSSF
 1980-0088,Ordem e Progresso-ES,Gílson,1,,normal,RSSSF
-1980-0088,Ordem e Progresso-ES,Jorge/OG,,,normal,RSSSF
+1980-0088,Ordem e Progresso-ES,Jorge,,,contra,RSSSF
 1980-0089,Rio Branco-ES,Vicente,4,,normal,RSSSF
 1980-0089,Rio Branco-ES,Vicente,32,,normal,RSSSF
 1980-0089,Rio Branco-ES,Ivanildo,31,,normal,RSSSF
@@ -382,7 +382,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0084,Rio Branco-ES,César,,,normal,RSSSF
 2001-0088,Estrela do Norte,Marcos Roberto,,,normal,RSSSF
 2001-0088,Estrela do Norte,Marcos Roberto,,,normal,RSSSF
-2001-0088,Estrela do Norte,Marco Antônio/OG,,,normal,RSSSF
+2001-0088,Estrela do Norte,Marco Antônio,,,contra,RSSSF
 2001-0088,Estrela do Norte,Boiadeiro,,,normal,RSSSF
 2001-0089,Serra,Rodrigo,,,normal,RSSSF
 2001-0089,Serra,Amaral,,,normal,RSSSF
@@ -522,7 +522,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0045,São Mateus,Walmir,,,normal,RSSSF
 2002-0045,São Mateus,Marcelo Bambam,,,normal,RSSSF
 2002-0046,Alegrense,Reiger,,,normal,RSSSF
-2002-0047,Cachoeiro,Eliomar/OG,,,normal,RSSSF
+2002-0047,Cachoeiro,Eliomar,,,contra,RSSSF
 2002-0047,Rio Branco-ES,Marcelo Cabeção,,,normal,RSSSF
 2002-0048,São Mateus,Marcelo Bambam,,,normal,RSSSF
 2002-0048,São Mateus,Gedenílson,,,normal,RSSSF
@@ -593,18 +593,18 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0077,Cachoeiro,Márcio,,,normal,RSSSF
 2002-0077,Desportiva-ES,Rogerinho,,,normal,RSSSF
 2002-0078,Serra,Evaldo,,,normal,RSSSF
-2002-0078,Estrela do Norte,Stephan/OG,,,normal,RSSSF
+2002-0078,Estrela do Norte,Stephan,,,contra,RSSSF
 2002-0079,São Mateus,Gedenílson,,,normal,RSSSF
 2002-0079,Rio Branco-ES,Eduardo,,,normal,RSSSF
 2002-0080,Tupy-ES,Júnior,,,normal,RSSSF
 2002-0080,Veneciano,Ronald,,,normal,RSSSF
 2002-0080,Veneciano,Coco,,,normal,RSSSF
-2002-0081,Alegrense,Tião/OG,,,normal,RSSSF
+2002-0081,Alegrense,Tião,,,contra,RSSSF
 2002-0081,Alegrense,Tião,,,normal,RSSSF
 2002-0082,Estrela do Norte,Alexandre,,,normal,RSSSF
 2002-0083,Rio Branco-ES,Marcos Roberto,,,normal,RSSSF
 2002-0083,Rio Branco-ES,Marcos Roberto,,,normal,RSSSF
-2002-0083,Rio Branco-ES,Wladimir/OG,,,normal,RSSSF
+2002-0083,Rio Branco-ES,Wladimir,,,contra,RSSSF
 2002-0083,Linhares EC,Igor,,,normal,RSSSF
 2002-0083,Linhares EC,Tarcísio,,,normal,RSSSF
 2002-0084,Serra,Dedé,,,normal,RSSSF
@@ -874,7 +874,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0088,Serra,Washington,,,normal,RSSSF
 2003-0088,Serra,Amaral,,,normal,RSSSF
 2003-0088,Serra,Sharlei,,,normal,RSSSF
-2003-0088,Serra,?,,,normal,RSSSF
+2003-0088,Serra,,,,normal,RSSSF
 2003-0088,Rio Branco-ES,Índio,,,normal,RSSSF
 2003-0089,Estrela do Norte,Reiger,,,normal,RSSSF
 2003-0090,Tupy-ES,Tony,,,normal,RSSSF
@@ -1117,7 +1117,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0009,CTE Colatina,Augusto,,,normal,RSSSF
 2005-0009,CTE Colatina,Rogerinho,,,normal,RSSSF
 2005-0010,Estrela do Norte,Edu,,,normal,RSSSF
-2005-0010,Estrela do Norte,Mário Neto/OG,,,normal,RSSSF
+2005-0010,Estrela do Norte,Mário Neto,,,contra,RSSSF
 2005-0010,Veneciano,Amaral,,,normal,RSSSF
 2005-0012,Vilavelhense,Bruno Oliveira,,,normal,RSSSF
 2005-0012,Cachoeiro,Vitinho,,,normal,RSSSF
@@ -1652,7 +1652,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0008,Rio Branco-ES,Hélder,,,normal,RSSSF
 2010-0008,Rio Branco-ES,Jonathan,,,normal,RSSSF
 2010-0009,São Mateus,Marcelo Pelé,,,normal,RSSSF
-2010-0011,Rio Branco-ES,Rincón/OG,,,normal,RSSSF
+2010-0011,Rio Branco-ES,Rincón,,,contra,RSSSF
 2010-0011,Rio Branco-ES,Juca,,,normal,RSSSF
 2010-0011,São Mateus,Tijolo,,,normal,RSSSF
 2010-0012,Jaguaré,Badinho,,,normal,RSSSF
@@ -1685,7 +1685,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0021,Linhares FC,Paulinho Pimentel,,,normal,RSSSF
 2010-0021,Linhares FC,Paulinho Pimentel,,,normal,RSSSF
 2010-0021,Linhares FC,Alan,,,normal,RSSSF
-2010-0022,Jaguaré,Alex Passos/OG,,,normal,RSSSF
+2010-0022,Jaguaré,Alex Passos,,,contra,RSSSF
 2010-0022,Jaguaré,Juliano,,,normal,RSSSF
 2010-0022,Desportiva-ES,Zé Afonso,,,normal,RSSSF
 2010-0023,Rio Bananal,Luciano,,,normal,RSSSF
@@ -1821,7 +1821,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0069,Linhares FC,Emerson,,,normal,RSSSF
 2010-0069,Linhares FC,Emerson,,,normal,RSSSF
 2010-0069,Serra,Alonso,,,normal,RSSSF
-2010-0069,Serra,Agnaldo/OG,,,normal,RSSSF
+2010-0069,Serra,Agnaldo,,,contra,RSSSF
 2010-0069,Serra,Diego,,,normal,RSSSF
 2010-0069,Serra,Diego,,,normal,RSSSF
 2010-0069,Serra,Fábio,,,normal,RSSSF
@@ -1923,12 +1923,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0002,Vitória-ES,Ricardo Paraíba,,,normal,RSSSF
 2011-0002,Vitória-ES,Ricardo Paraíba,,,normal,RSSSF
 2011-0002,Vitória-ES,Sidney,,,normal,RSSSF
-2011-0002,Espírito Santo FC,Diogo/OG,,,normal,RSSSF
+2011-0002,Espírito Santo FC,Diogo,,,contra,RSSSF
 2011-0003,Aracruz,Euller,,,normal,RSSSF
 2011-0004,Colatina SE,Jefferson,,,normal,RSSSF
 2011-0004,Serra,Rodrigo Cruz,,,normal,RSSSF
 2011-0005,Vitória-ES,Vitinho,,,normal,RSSSF
-2011-0005,Vitória-ES,Wédson Pipoca/OG,,,normal,RSSSF
+2011-0005,Vitória-ES,Wédson Pipoca,,,contra,RSSSF
 2011-0005,Rio Branco-ES,David,,,normal,RSSSF
 2011-0006,Serra,Robinho,,,normal,RSSSF
 2011-0006,Serra,Magalhães,,,normal,RSSSF
@@ -1966,7 +1966,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0018,São Mateus,Kennio,,,normal,RSSSF
 2011-0018,Vitória-ES,Wanderson,,,normal,RSSSF
 2011-0019,Serra,Richard,,,normal,RSSSF
-2011-0019,Espírito Santo FC,Patrick/OG,,,normal,RSSSF
+2011-0019,Espírito Santo FC,Patrick,,,contra,RSSSF
 2011-0019,Espírito Santo FC,Wallace,,,normal,RSSSF
 2011-0020,Colatina SE,Kalu,,,normal,RSSSF
 2011-0020,Colatina SE,Gabriel,,,normal,RSSSF
@@ -2160,7 +2160,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2012-0033,Vitória-ES,Ramires,,,normal,RSSSF
 2012-0033,Real Noroeste,Pedrinho,,,normal,RSSSF
 2012-0034,Aracruz,David Dener,,,normal,RSSSF
-2012-0035,Rio Branco-ES,Louro/OG,,,normal,RSSSF
+2012-0035,Rio Branco-ES,Louro,,,contra,RSSSF
 2012-0035,Rio Branco-ES,Leandro,,,normal,RSSSF
 2012-0035,Espírito Santo FC,Rodolfo,,,normal,RSSSF
 2012-0036,Vitória-ES,Maurício,,,normal,RSSSF
@@ -2317,7 +2317,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2012-0084,Rio Branco-ES,Pablo,,,normal,RSSSF
 2012-0085,Conilon,Johnny Sassá,,,normal,RSSSF
 2012-0085,Conilon,Emílio,,,normal,RSSSF
-2012-0086,Real Noroeste,Johnny Sassá/OG,,,normal,RSSSF
+2012-0086,Real Noroeste,Johnny Sassá,,,contra,RSSSF
 2012-0086,Real Noroeste,Cristian,,,normal,RSSSF
 2012-0086,Conilon,Edu,,,normal,RSSSF
 2012-0087,Espírito Santo FC,Bruno Bosi,,,normal,RSSSF
@@ -2398,7 +2398,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2013-0015,Desportiva-ES,David Dener,,,normal,RSSSF
 2013-0015,Desportiva-ES,Carlos Vítor,,,normal,RSSSF
 2013-0015,Desportiva-ES,Carlos Vítor,,,normal,RSSSF
-2013-0015,Desportiva-ES,Ícaro/OG,,,normal,RSSSF
+2013-0015,Desportiva-ES,Ícaro,,,contra,RSSSF
 2013-0015,Espírito Santo FC,Dieguinho,,,normal,RSSSF
 2013-0016,Linhares FC,Frank,,,normal,RSSSF
 2013-0016,Real Noroeste,Jonathan,,,normal,RSSSF
@@ -2436,7 +2436,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2013-0029,Conilon,Paulinho Pimentel,,,normal,RSSSF
 2013-0029,Conilon,Paulinho Pimentel,,,normal,RSSSF
 2013-0029,Conilon,Paulinho Pimentel,,,normal,RSSSF
-2013-0029,Conilon,Fabiano/OG,,,normal,RSSSF
+2013-0029,Conilon,Fabiano,,,contra,RSSSF
 2013-0030,Conilon,Paulinho Pimentel,,,normal,RSSSF
 2013-0030,Conilon,Ramires,,,normal,RSSSF
 2013-0030,Conilon,Jeffinho,,,normal,RSSSF
@@ -2543,7 +2543,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2013-0068,Rio Branco-ES,Ernandes,,,normal,RSSSF
 2013-0068,Desportiva-ES,Gilmar,,,normal,RSSSF
 2013-0068,Desportiva-ES,Carlos Vítor,,,normal,RSSSF
-2013-0068,Desportiva-ES,Leandro Moraes/OG,,,normal,RSSSF
+2013-0068,Desportiva-ES,Leandro Moraes,,,contra,RSSSF
 2013-0069,Conilon,Ronis,,,normal,RSSSF
 2013-0069,Conilon,Paulinho Pimentel,,,normal,RSSSF
 2013-0069,Conilon,Paulinho Pimentel,,,normal,RSSSF
@@ -2596,7 +2596,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2013-0084,Conilon,Nado,,,normal,RSSSF
 2013-0085,Estrela do Norte,Ronicley,,,normal,RSSSF
 2013-0085,Linhares FC,Léo Dias,,,normal,RSSSF
-2013-0085,Linhares FC,Fernando Paulista/OG,,,normal,RSSSF
+2013-0085,Linhares FC,Fernando Paulista,,,contra,RSSSF
 2013-0086,Aracruz,Badinho,,,normal,RSSSF
 2013-0086,Aracruz,Tales,,,normal,RSSSF
 2013-0086,Aracruz,Tales,,,normal,RSSSF
@@ -2623,7 +2623,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2013-0092,Conilon,Darci,,,normal,RSSSF
 2013-0092,Desportiva-ES,David Dener,,,normal,RSSSF
 2013-0093,Desportiva-ES,Evandro,,,normal,RSSSF
-2013-0093,Desportiva-ES,Ronis/OG,,,normal,RSSSF
+2013-0093,Desportiva-ES,Ronis,,,contra,RSSSF
 2013-0093,Desportiva-ES,David Dener,,,normal,RSSSF
 2013-0093,Conilon,Paulinho Pimentel,,,normal,RSSSF
 2013-0093,Conilon,Ramires,,,normal,RSSSF
@@ -2880,7 +2880,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0047,Linhares FC,Paulo Roberto,,,normal,RSSSF
 2016-0047,Linhares FC,Paulo Roberto,,,normal,RSSSF
 2016-0047,Linhares FC,Flávio,,,normal,RSSSF
-2016-0047,Espírito Santo FC,Márcio/OG,,,normal,RSSSF
+2016-0047,Espírito Santo FC,Márcio,,,contra,RSSSF
 2016-0047,Espírito Santo FC,Vitinho,,,normal,RSSSF
 2016-0047,Espírito Santo FC,João,,,normal,RSSSF
 2016-0048,Real Noroeste,Ronaldo Kalu,,,normal,RSSSF
@@ -2917,7 +2917,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0062,Espírito Santo FC,Vitinho,,,normal,RSSSF
 2016-0062,Linhares FC,Paulo Roberto,,,normal,RSSSF
 2016-0063,Rio Branco-ES,Rodriguinho,,,normal,RSSSF
-2016-0063,Desportiva-ES,Alexandre Hans/OG,,,normal,RSSSF
+2016-0063,Desportiva-ES,Alexandre Hans,,,contra,RSSSF
 2016-0063,Desportiva-ES,Edinho,,,normal,RSSSF
 2016-0063,Desportiva-ES,Acerola,,,normal,RSSSF
 2016-0063,Desportiva-ES,David,,,normal,RSSSF
@@ -2954,7 +2954,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0074,São Mateus,Pigmeu,,,normal,RSSSF
 2016-0074,São Mateus,Erivélton,,,normal,RSSSF
 2016-0075,São Mateus,Paulinho Pimentel,,,normal,RSSSF
-2016-0075,São Mateus,Caio/OG,,,normal,RSSSF
+2016-0075,São Mateus,Caio,,,contra,RSSSF
 2016-0075,São Mateus,Erivélton,,,normal,RSSSF
 2016-0075,São Mateus,Feijão,,,normal,RSSSF
 2016-0075,Sport Capixaba,Júlio César,,,normal,RSSSF
@@ -3111,7 +3111,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0009,Espírito Santo FC,Lucas Piasentin,,,normal,RSSSF
 2018-0009,Espírito Santo FC,Ranieri,,,normal,RSSSF
 2018-0010,At. Itapemirim,Eraldo,,,normal,RSSSF
-2018-0010,At. Itapemirim,Giovani Perim/OG,,,normal,RSSSF
+2018-0010,At. Itapemirim,Giovani Perim,,,contra,RSSSF
 2018-0010,Rio Branco de Venda Nova,Weltinho,,,normal,RSSSF
 2018-0010,Rio Branco de Venda Nova,Gabriel Fernandes,,,normal,RSSSF
 2018-0011,Desportiva-ES,Edinho,,,normal,RSSSF

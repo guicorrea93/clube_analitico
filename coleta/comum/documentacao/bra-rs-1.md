@@ -8,7 +8,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 - **Jogos:** 12887; **gols:** 30402; **gols com autor:** 4187 (14%); **cartões:** 0.
 - **Clubes:** 119; **artilheiros:** 66 temporadas com artilheiro (76 linhas, com empates).
 - **Classificação final:** 106 temporadas; **rodada a rodada:** 21 temporadas.
-- **Tabelas publicadas guardadas para conferência:** 2047 linhas.
+- **Tabelas publicadas guardadas para conferência:** 1906 linhas.
 - **No banco (`db/futebol.db`):** sim (107 edições, 12869 jogos).
 - **Observação da competição:** 1ª divisão do Rio Grande do Sul, de 1919 a 2026 (1923 e 1924 não foram disputados). Até 1960 o campeonato era por regiões: os campeões regionais disputavam a fase estadual; a Divisão Especial, com clubes de todo o estado, começou em 1961. 1930 foi organizado pela FAGET.
 
@@ -22,7 +22,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 199 tabelas fecham com os jogos e 127 divergem (cada divergência é explicada no relatório, na temporada).
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 186 tabelas fecham com os jogos e 125 divergem (cada divergência é explicada no relatório, na temporada).
 - Temporadas com alguma tabela divergente: 1963, 1964, 1966, 1967, 1968, 1969, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1980, 1981, 1982, 1983, 1986, 1987, 1988, 1989, 1990, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 2000, 2001, 2002, 2007, 2009, 2010, 2011, 2012, 2024.
 - Temporadas sem tabela para conferir: 1918, 1919, 1920, 1922, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939, 1940, 1941, 1942, 1943, 1944, 1945, 1946, 1947, 1948, 1949, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1962, 1970, 1978, 1979, 2013, 2025, 2026.
 - Temporadas com menos jogos do que o ogol: 2011 (135 de 136).

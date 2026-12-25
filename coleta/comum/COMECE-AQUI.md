@@ -10,9 +10,9 @@ Para o agente de coleta Brasil (agente 2) que for continuar este trabalho. Leia 
 Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
 Última atualização: 25/12/2026 (revisão de 23/12, item 2: rebaixados pelo texto da página; item 3: punições e bônus
-pelas tabelas publicadas; item 5: datas; item 6: junção com o ogol; item 7: fases e classificação; item 8: vice; seção 6, "Rebaixados pelo texto da página",
-"Punições e bônus pelas tabelas publicadas", "Datas", "Junção com o ogol", "Fases e classificação" e "Vice e linhas que o
-leitor engolia"). Antes: 23/12/2026 (Potiguar, `bra-rn-1`; RC5-100; D-67; CL4-022 e amistosos do Catarinense; RC5-009; Paraibano, `bra-pb-1`; Maranhense, `bra-ma-1`; Sergipano, `bra-se-1`; Sul-Mato-Grossense, `bra-ms-1`; Brasiliense, `bra-df-1`; Roraimense, `bra-rr-1`; Rondoniense, `bra-ro-1`; Acreano, `bra-ac-1`; Piauiense, `bra-pi-1`; Tocantinense, `bra-to-1`; Amapaense, `bra-ap-1`; Capixaba, `bra-es-1`; páginas do Internet Archive conferidas com o site; revisão de 23/12, itens 1 e 4 (linhas não lidas, pênaltis e
+pelas tabelas publicadas; item 5: datas; item 6: junção com o ogol; item 7: fases e classificação; item 8: vice; item 9: outros; D-228; seção 6, "Rebaixados pelo texto da página",
+"Punições e bônus pelas tabelas publicadas", "Datas", "Junção com o ogol", "Fases e classificação", "Vice e linhas que o
+leitor engolia" e "Outros"). Antes: 23/12/2026 (Potiguar, `bra-rn-1`; RC5-100; D-67; CL4-022 e amistosos do Catarinense; RC5-009; Paraibano, `bra-pb-1`; Maranhense, `bra-ma-1`; Sergipano, `bra-se-1`; Sul-Mato-Grossense, `bra-ms-1`; Brasiliense, `bra-df-1`; Roraimense, `bra-rr-1`; Rondoniense, `bra-ro-1`; Acreano, `bra-ac-1`; Piauiense, `bra-pi-1`; Tocantinense, `bra-to-1`; Amapaense, `bra-ap-1`; Capixaba, `bra-es-1`; páginas do Internet Archive conferidas com o site; revisão de 23/12, itens 1 e 4 (linhas não lidas, pênaltis e
 prorrogação; seção 6, "Linhas que o leitor não lê"); seção 3, item 1).
 
 **Documentação completa:** `coleta/comum/documentacao/`. Tem o índice (`README.md`) e uma ficha por competição, com:
@@ -1176,6 +1176,23 @@ paralelo, um lê o arquivo no meio da gravação do outro (JSONDecodeError).
 - **Linha perdida:** `CARA_DE_JOGO` pega também o placar com marca de nota ("2-1*") e a série de dois ou três jogos
   numa linha. Achou: GO 1998 (três séries das quartas), PI 2006 (final do 2º turno), RN 2002 (semifinal), SE 1951 (final).
 - **W.O. do ogol no RJ (`wo_do_ogol`):** o vencedor sai da tabela que tem os clubes dos W.O., não só da maior.
+
+**Outros (revisão de 23/12, item 9) e intervalo de datas (D-228)**
+- **Autores (`gols.py`):** "Acrinelson/OG" é gol contra; o "?" do minuto desconhecido sai do nome ("Bararu ?p" =
+  pênalti sem minuto, "Azevedo ?f" = falta); o "?" sozinho é autor desconhecido (jogador vazio).
+- **Artilheiro por contagem (os 31 `pacote.py`):** só com o calendário inteiro do ogol ou com outra fonte que confere
+  (`CONTAGEM_CONFERIDA`, D-75); o autor desconhecido não conta. Saem RR 1953, 1954, 1970, 1977, 1978, AC 1973, DF
+  1971-1975, BA 1939; fica o RS 1948 (Wikipédia e Futebol Nacional).
+- **Tabelas publicadas (`rsssf.ler`):** sai a tabela igual a outra da mesma fase e a que está toda dentro de outra (a
+  página a repete antes e depois dos jogos). Sobram 60 temporadas com a mesma tabela e pequenas diferenças (BA 2007, o
+  3º e o 4º trocados).
+- **Observação do `competicao.json`:** PB, MA, SE, MS e RR tinham a do Potiguar, copiada.
+- **"(Cidade)" x "-UF" (`_no_banco` dos `clubes_*.py`):** o nome sem a cidade casa com o clube do banco da mesma cidade.
+  O cadastro comum fixa o nome já dado, então o Santa Cruz (Estância) vai pelo `MANUAL_DB` do SE (Santa Cruz-SE, o da
+  Taça Brasil; BRSE1-001); a regra vale para clube novo.
+- **D-228 (`rsssf.ler`):** intervalo de datas na página ("[Feb 5-7]", "[Mar 31-Apr 2]") deixa o jogo sem data, com
+  "data entre 05/02 e 07/02 (a página dá só o intervalo)" na nota. Se o ogol tem o dia, vale o dia do ogol (como em
+  todo jogo sem data na página).
 
 ## 7. Decisões do Guilherme já tomadas
 

@@ -1,6 +1,6 @@
 partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1914-0001,Remo,Rubilar,,,normal,RSSSF
-1914-0001,Remo,Bayma/OG,,,normal,RSSSF
+1914-0001,Remo,Bayma,,,contra,RSSSF
 1914-0001,Paysandu,Matthews,,,normal,RSSSF
 1914-0005,Remo,Rubilar,,,normal,RSSSF
 1914-0005,Remo,Rubilar,,,normal,RSSSF
@@ -11,7 +11,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1914-0017,Paysandu,Hugo Leão,,,normal,RSSSF
 1914-0017,Paysandu,Guimarães,,,normal,RSSSF
 1914-0017,Paysandu,Oliveira,,,normal,RSSSF
-1914-0017,Guarany-PA,??,,,normal,RSSSF
+1914-0017,Guarany-PA,,,,normal,RSSSF
 1914-0024,Paysandu,Hugo Leão,,,normal,RSSSF
 1914-0024,Remo,Antonico,,,normal,RSSSF
 1914-0024,Remo,Antonico,,,normal,RSSSF
@@ -196,7 +196,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0071,São Raimundo-PA,Arnaldo Chulapa,74,,normal,RSSSF
 1999-0071,Tuna Luso,Jaime,81,,normal,RSSSF
 1999-0072,Remo,Mael,26,,normal,RSSSF
-1999-0072,Remo,??p,,,normal,RSSSF
+1999-0072,Remo,,,,penalti,RSSSF
 1999-0072,Remo,Vânder,30,,normal,RSSSF
 1999-0072,Remo,Vânder,67,,normal,RSSSF
 1999-0072,Remo,Pachequinho,62,,normal,RSSSF
@@ -206,8 +206,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0073,Paysandu,Abimael,40,,normal,RSSSF
 1999-0073,Paysandu,Abimael,61,,normal,RSSSF
 1999-0073,Paysandu,Vagner,48,,normal,RSSSF
-1999-0074,Castanhal,??,,,normal,RSSSF
-1999-0074,Águia,??,,,normal,RSSSF
+1999-0074,Castanhal,,,,normal,RSSSF
+1999-0074,Águia,,,,normal,RSSSF
 1999-0074,Águia,Damião,81,,normal,RSSSF
 1999-0075,São Raimundo-PA,Arnaldo Chulapa,6,,normal,RSSSF
 1999-0075,São Raimundo-PA,Badu,85,,normal,RSSSF
@@ -239,9 +239,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0088,Paysandu,Alexandre,25,,normal,RSSSF
 1999-0088,Paysandu,Guga,42,,penalti,RSSSF
 1999-0089,Remo,Ednilson,10,,penalti,RSSSF
-1999-0089,Remo,?,,,normal,RSSSF
+1999-0089,Remo,,,,normal,RSSSF
 1999-0089,Castanhal,Jádson,24,,normal,RSSSF
-1999-0089,Castanhal,?,,,normal,RSSSF
+1999-0089,Castanhal,,,,normal,RSSSF
 1999-0090,Remo,Mael,64,,normal,RSSSF
 1999-0091,Paysandu,Vágner,89,,normal,RSSSF
 1999-0092,Remo,Ney,88,,normal,RSSSF
@@ -420,7 +420,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0064,São Raimundo-PA,Luís Otávio,,,normal,RSSSF
 2003-0065,Remo,Iritua,,,normal,RSSSF
 2003-0065,Remo,Gian,,,normal,RSSSF
-2003-0066,Ananindeua,Josias/OG,,,normal,RSSSF
+2003-0066,Ananindeua,Josias,,,contra,RSSSF
 2003-0066,Ananindeua,Rômulo,,,normal,RSSSF
 2003-0066,Ananindeua,Nuno,,,normal,RSSSF
 2003-0066,Ananindeua,Cléo,,,normal,RSSSF
@@ -522,7 +522,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0021,Pedreira-PA,Tabu,36,,normal,RSSSF
 2004-0022,Tiradentes-PA,Tinho,62,,normal,RSSSF
 2004-0022,Sport Belém,Marituba,47,,normal,RSSSF
-2004-0022,Sport Belém,?,,,penalti,RSSSF
+2004-0022,Sport Belém,,,,penalti,RSSSF
 2004-0022,Sport Belém,Waldir,57,,normal,RSSSF
 2004-0023,Bragantino-PA,M rcio Roberto/PEN,,,normal,RSSSF
 2004-0023,Carajás,Soares,22,,penalti,RSSSF
@@ -544,21 +544,21 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0030,Vila Rica,Sinval/PEN,,,normal,RSSSF
 2004-0030,Vila Rica,Rico,,,normal,RSSSF
 2004-0030,Vênus-PA,Ednilson Meio-Quilo,,,normal,RSSSF
-2004-0034,São Raimundo-PA,?,,,normal,RSSSF
+2004-0034,São Raimundo-PA,,,,normal,RSSSF
 2004-0034,Carajás,Soares,,,normal,RSSSF
-2004-0034,Carajás,?,,,normal,RSSSF
-2004-0037,São Raimundo-PA,?,,,normal,RSSSF
+2004-0034,Carajás,,,,normal,RSSSF
+2004-0037,São Raimundo-PA,,,,normal,RSSSF
 2004-0037,São Raimundo-PA,Labil,,,normal,RSSSF
-2004-0037,Vênus-PA,?,,,normal,RSSSF
-2004-0037,Vênus-PA,?,,,normal,RSSSF
+2004-0037,Vênus-PA,,,,normal,RSSSF
+2004-0037,Vênus-PA,,,,normal,RSSSF
 2004-0040,Ananindeua,Demir,,,normal,RSSSF
 2004-0040,Ananindeua,Demir,,,normal,RSSSF
 2004-0040,Ananindeua,Demir,,,normal,RSSSF
 2004-0040,Ananindeua,Demir,,,normal,RSSSF
-2004-0040,Ananindeua,?,,,normal,RSSSF
-2004-0040,Ananindeua,?,,,normal,RSSSF
-2004-0040,Ananindeua,?,,,normal,RSSSF
-2004-0040,Ananindeua,?,,,normal,RSSSF
+2004-0040,Ananindeua,,,,normal,RSSSF
+2004-0040,Ananindeua,,,,normal,RSSSF
+2004-0040,Ananindeua,,,,normal,RSSSF
+2004-0040,Ananindeua,,,,normal,RSSSF
 2004-0041,Sport Belém,Waldir,,,normal,RSSSF
 2004-0041,Sport Belém,Charles,,,normal,RSSSF
 2004-0041,Pedreira-PA,Tabu,,,normal,RSSSF
@@ -701,8 +701,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0091,Bragantino-PA,Marlindo,22,,normal,RSSSF
 2004-0091,Bragantino-PA,Eder Marapanim,57,,normal,RSSSF
 2004-0091,Bragantino-PA,M rcio Roberto,84,,normal,RSSSF
-2004-0092,Paysandu,Rog rio Souza ??'p,,,normal,RSSSF
-2004-0092,Paysandu,Rog rio Souza ??'p,54,,normal,RSSSF
+2004-0092,Paysandu,Rog rio Souza,,,penalti,RSSSF
+2004-0092,Paysandu,Rog rio Souza,54,,normal,RSSSF
 2004-0092,Paysandu,Rog rio Bel m,37,,normal,RSSSF
 2004-0092,Paysandu,Sandro,85,,normal,RSSSF
 2004-0093,Remo,Gian,26,,normal,RSSSF
@@ -726,14 +726,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0099,Ananindeua,Ageu,,,normal,RSSSF
 2004-0099,Ananindeua,Jo o Paulo,,,normal,RSSSF
 2005-0002,Sport Belém,Thiago Bel m,,,normal,RSSSF
-2005-0003,Pedreira-PA,Quequ  ??',,,normal,RSSSF
+2005-0003,Pedreira-PA,Quequ,,,normal,RSSSF
 2005-0003,Pedreira-PA,Babalo,85,,normal,RSSSF
 2005-0004,Carajás,Waldir,9,,normal,RSSSF
 2005-0004,Carajás,Magr o,90,,normal,RSSSF
 2005-0004,Tuna Luso,Edson,30,,normal,RSSSF
 2005-0004,Tuna Luso,Beto,45,,normal,RSSSF
 2005-0005,São Raimundo-PA,Gatinho,13,,normal,RSSSF
-2005-0005,São Raimundo-PA,Rinc n/OG,,,normal,RSSSF
+2005-0005,São Raimundo-PA,Rinc n,,,contra,RSSSF
 2005-0005,São Raimundo-PA,Torr,82,,normal,RSSSF
 2005-0005,São Raimundo-PA,Torr,90,,normal,RSSSF
 2005-0005,Águia,Carlos Walber,63,,penalti,RSSSF
@@ -742,7 +742,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0006,Pedreira-PA,William,32,,normal,RSSSF
 2005-0007,Carajás,Waldir,,,normal,RSSSF
 2005-0007,Carajás,Waldir,,,normal,RSSSF
-2005-0009,Sport Belém,??,,,normal,RSSSF
+2005-0009,Sport Belém,,,,normal,RSSSF
 2005-0009,São Raimundo-PA,Torr,36,,penalti,RSSSF
 2005-0009,São Raimundo-PA,Cid,50,,normal,RSSSF
 2005-0010,Abaeté,Marab,,,normal,RSSSF
@@ -757,7 +757,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0015,Sport Belém,Garrinchicha,,,normal,RSSSF
 2005-0015,Sport Belém,Garrinchicha,,,normal,RSSSF
 2005-0015,Sport Belém,Alan,,,normal,RSSSF
-2005-0015,Vênus-PA,??,,,normal,RSSSF
+2005-0015,Vênus-PA,,,,normal,RSSSF
 2005-0016,Carajás,Lima,,,normal,RSSSF
 2005-0016,Independente Tucuruí,Edgar,,,normal,RSSSF
 2005-0017,Águia,Carlos Walber,,,normal,RSSSF
@@ -768,10 +768,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0018,Bragantino-PA,Ernandes,17,,normal,RSSSF
 2005-0018,Bragantino-PA,M rcio Roberto,31,,normal,RSSSF
 2005-0018,Tuna Luso,Flamel,50,,normal,RSSSF
-2005-0019,São Raimundo-PA,Torr  ??',,,normal,RSSSF
-2005-0019,São Raimundo-PA,Torr  ??',34,,normal,RSSSF
-2005-0019,São Raimundo-PA,Torr  ??',88,,normal,RSSSF
-2005-0019,Vênus-PA,Davi ??',,,normal,RSSSF
+2005-0019,São Raimundo-PA,Torr,,,normal,RSSSF
+2005-0019,São Raimundo-PA,Torr,34,,normal,RSSSF
+2005-0019,São Raimundo-PA,Torr,88,,normal,RSSSF
+2005-0019,Vênus-PA,Davi,,,normal,RSSSF
 2005-0019,Vênus-PA,Nuno,70,,normal,RSSSF
 2005-0020,Abaeté,Ivan,14,,normal,RSSSF
 2005-0021,Pedreira-PA,Luis Carlos,,,normal,RSSSF
@@ -857,7 +857,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0057,Abaeté,Ivan,41,,normal,RSSSF
 2005-0057,Abaeté,En lson,44,,normal,RSSSF
 2005-0057,Pedreira-PA,Rico,2,,penalti,RSSSF
-2005-0057,Pedreira-PA,??,,,normal,RSSSF
+2005-0057,Pedreira-PA,,,,normal,RSSSF
 2005-0058,Ananindeua,Cl o,,,penalti,RSSSF
 2005-0058,Castanhal,Bal,35,,normal,RSSSF
 2005-0059,Águia,Sin sio,90,,penalti,RSSSF
@@ -926,11 +926,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0029,Izabelense,Glauber,25,,normal,RSSSF
 2006-0029,Izabelense,Cl udio Galv o,90,1,normal,RSSSF
 2006-0030,Ananindeua,Davi,47,,normal,RSSSF
-2006-0031,Castanhal,??,,,normal,RSSSF
-2006-0031,Castanhal,??,,,normal,RSSSF
+2006-0031,Castanhal,,,,normal,RSSSF
+2006-0031,Castanhal,,,,normal,RSSSF
 2006-0031,Castanhal,Ded,78,,normal,RSSSF
-2006-0033,Vênus-PA,??,,,normal,RSSSF
-2006-0033,Vênus-PA,??,,,normal,RSSSF
+2006-0033,Vênus-PA,,,,normal,RSSSF
+2006-0033,Vênus-PA,,,,normal,RSSSF
 2006-0033,Vênus-PA,Mar al,87,,normal,RSSSF
 2006-0033,Vênus-PA,Mar al,90,1,normal,RSSSF
 2006-0033,Tiradentes-PA,William,55,,normal,RSSSF
@@ -1056,11 +1056,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0079,Castanhal,Fabinho Paulista,38,,normal,RSSSF
 2006-0079,Castanhal,Jean Macap,57,,normal,RSSSF
 2006-0080,Paysandu,Silvio,19,,normal,RSSSF
-2006-0080,Paysandu,Cleberton/OG,40,,normal,RSSSF
+2006-0080,Paysandu,Cleberton,40,,contra,RSSSF
 2006-0080,Paysandu,Bal o,62,,normal,RSSSF
 2006-0080,São Raimundo-PA,Cleberton,16,,normal,RSSSF
-2006-0081,Vênus-PA,Maraj  ??,,,normal,RSSSF
-2006-0081,Vênus-PA,Ferreti ??,,,normal,RSSSF
+2006-0081,Vênus-PA,Maraj,,,normal,RSSSF
+2006-0081,Vênus-PA,Ferreti,,,normal,RSSSF
 2006-0082,Águia,Geovane,16,,normal,RSSSF
 2006-0082,Águia,Cleiton Carioca,40,,normal,RSSSF
 2006-0082,Remo,Odair,17,,normal,RSSSF

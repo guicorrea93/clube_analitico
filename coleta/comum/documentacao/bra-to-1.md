@@ -8,7 +8,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 - **Jogos:** 1874; **gols:** 5091; **gols com autor:** 1818 (36%); **cartões:** 0.
 - **Clubes:** 31; **artilheiros:** 31 temporadas com artilheiro (35 linhas, com empates).
 - **Classificação final:** 34 temporadas; **rodada a rodada:** 15 temporadas.
-- **Tabelas publicadas guardadas para conferência:** 647 linhas.
+- **Tabelas publicadas guardadas para conferência:** 528 linhas.
 - **No banco (`db/futebol.db`):** não.
 - **Observação da competição:** 1ª divisão do Tocantins, de 1993 a 2026 (as edições profissionais, as que a Federação Tocantinense reconhece; as amadoras de 1989-1992 ficam de fora).
 
@@ -22,7 +22,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 97 tabelas fecham com os jogos e 11 divergem (cada divergência é explicada no relatório, na temporada).
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 80 tabelas fecham com os jogos e 10 divergem (cada divergência é explicada no relatório, na temporada).
 - Temporadas com alguma tabela divergente: 1999, 2001, 2005, 2006, 2018, 2023.
 - Temporadas sem tabela para conferir: 2009, 2024, 2025.
 - Temporadas com menos jogos do que o ogol: nenhuma.

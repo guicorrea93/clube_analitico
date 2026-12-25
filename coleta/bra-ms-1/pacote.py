@@ -19,6 +19,10 @@ from observacao import obs_pt
 from rsssf_ms1 import rsssf
 
 
+# artilheiro pela contagem dos gols numa edição sem o calendário do ogol: só quando outra fonte o confere (D-75):
+# temporada -> fonte
+CONTAGEM_CONFERIDA: dict[str, str] = {}
+
 def _csv(arquivo: str, cabecalho: list[str], linhas: list[list]) -> None:
     PACOTE.mkdir(parents=True, exist_ok=True)
     with open(PACOTE / arquivo, "w", encoding="utf-8", newline="") as f:
@@ -75,9 +79,9 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
     (PACOTE / "competicao.json").write_text(json.dumps({
         "slug": SLUG, "nome": "Campeonato Sul-Mato-Grossense", "nome_curto": "Sul-Mato-Grossense", "tipo": "estadual", "nivel": 1, "pais": "BRA",
         "regiao": "MS", "confederacao": "CONMEBOL",
-        "observacao": "1ª divisão do Rio Grande do Norte, de 1919 a 2026 (sem 1918, não terminado, e 1942, cancelado pela "
-                      "guerra). Título dividido em 1925 (Alecrim e ABC). Edições sem página da RSSSF e sem jogos no ogol entram "
-                      "só com campeão e vice.",
+        # (até a revisão de 23/12, item 9, a observação era a do Potiguar, copiada)
+        "observacao": "1ª divisão de Mato Grosso do Sul, de 1979 (a divisão do estado; antes, os clubes jogavam o Mato-Grossense) a "
+                      "2026. Edições sem jogos em nenhuma fonte entram só com campeão e vice.",
         "rotulo_painel": "Sul-Mato-Grossense", "menu_painel": "Sul-Mato-Grossense", "do_painel": "do Sul-Mato-Grossense", "o_painel": "o Sul-Mato-Grossense"},
         ensure_ascii=False, indent=1), encoding="utf-8")
     # ------------------------------------------------------------------ partidas, gols, fases, edições
@@ -168,9 +172,13 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
             for jog, clube_txt, n in ib["artilheiros"]:
                 linhas_art.append([str(ano), jog, casar_clube_texto(clube_txt, ps, e["mapa"]), n, "Wikipédia (infobox da edição)"])
         else:
-            cont = Counter((g["jogador"], p.mandante if g["lado"] == "mandante" else p.visitante) for p in ps for g in p.gols if g["tipo"] != "contra")
+            # (o autor desconhecido, "?", não conta; e a contagem só vale com o calendário inteiro do ogol, a 2ª fonte dos
+            # jogos, ou com outra fonte que a confere: D-75; revisão de 23/12, item 9: RR 1970 e 1977, com só a final na
+            # página, davam artilheiros de 1 gol)
+            cont = Counter((g["jogador"], p.mandante if g["lado"] == "mandante" else p.visitante) for p in ps for g in p.gols
+                           if g["tipo"] != "contra" and g["jogador"])
             total = sum((p.gm or 0) + (p.gv or 0) for p in ps)
-            if cont and sum(len(p.gols) for p in ps) >= 0.95 * total:
+            if cont and sum(len(p.gols) for p in ps) >= 0.95 * total and (bool(e["og"]) or str(ano) in CONTAGEM_CONFERIDA):
                 topo = max(cont.values())
                 for (jog, c), n in cont.items():
                     if n == topo:

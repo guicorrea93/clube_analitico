@@ -356,14 +356,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1994-0046,1994,Oitavas de final,,,1994-05-27,18:30,Vasco,Santa Cruz,3,1,,,,,,,ogol,ogol:661014,,
 1994-0047,1994,Oitavas de final,,,1994-05-28,14:00,Corinthians,Grêmio,2,2,,,,,,,RSSSF Brasil,ogol:661010,,
 1994-0048,1994,Oitavas de final,,,1994-05-29,14:00,Palmeiras,Ceará,1,1,,,,,,,RSSSF Brasil,ogol:661022,,
-1994-0049,1994,Quartas de final,,,1994-06-04,14:00,Grêmio,Vitória,1,0,,,,,,,RSSSF Brasil,ogol:661023,,
+1994-0049,1994,Quartas de final,,,1994-06-04,14:00,Grêmio,Vitória,1,0,,,,,,,RSSSF Brasil,ogol:661023,,data entre 05/06 e 12/06 (a página dá só o intervalo)
 1994-0050,1994,Quartas de final,,,1994-06-05,14:00,Linhares EC,Comercial-MS,1,0,,,,,,,ogol,ogol:661027,,
-1994-0051,1994,Quartas de final,,,1994-06-05,14:00,Ceará,Internacional,1,0,,,,,,,RSSSF Brasil,ogol:661029,,
-1994-0052,1994,Quartas de final,,,1994-06-07,18:30,Vitória,Grêmio,0,1,,,,,,,RSSSF Brasil,ogol:661024,,
-1994-0053,1994,Quartas de final,,,1994-06-08,18:30,Internacional,Ceará,2,1,,,,,,,RSSSF Brasil,ogol:661030,,
+1994-0051,1994,Quartas de final,,,1994-06-05,14:00,Ceará,Internacional,1,0,,,,,,,RSSSF Brasil,ogol:661029,,data entre 05/06 e 12/06 (a página dá só o intervalo)
+1994-0052,1994,Quartas de final,,,1994-06-07,18:30,Vitória,Grêmio,0,1,,,,,,,RSSSF Brasil,ogol:661024,,data entre 05/06 e 12/06 (a página dá só o intervalo)
+1994-0053,1994,Quartas de final,,,1994-06-08,18:30,Internacional,Ceará,2,1,,,,,,,RSSSF Brasil,ogol:661030,,data entre 05/06 e 12/06 (a página dá só o intervalo)
 1994-0054,1994,Quartas de final,,,1994-06-12,14:00,Comercial-MS,Linhares EC,1,1,,,,,,,ogol,ogol:661028,,
-1994-0055,1994,Quartas de final,,,1994-06-14,18:30,Vasco,Atlético-MG,3,1,,,,,,,RSSSF Brasil,ogol:661025,,
-1994-0056,1994,Quartas de final,,,1994-06-19,18:30,Atlético-MG,Vasco,3,4,,,,,,,RSSSF Brasil,ogol:661026,,
+1994-0055,1994,Quartas de final,,,1994-06-14,18:30,Vasco,Atlético-MG,3,1,,,,,,,RSSSF Brasil,ogol:661025,,data entre 05/06 e 12/06 (a página dá só o intervalo)
+1994-0056,1994,Quartas de final,,,1994-06-19,18:30,Atlético-MG,Vasco,3,4,,,,,,,RSSSF Brasil,ogol:661026,,data entre 05/06 e 12/06 (a página dá só o intervalo)
 1994-0057,1994,Semifinal,,,1994-07-24,14:00,Vasco,Grêmio,0,0,,,,,,,RSSSF Brasil,ogol:661031,,
 1994-0058,1994,Semifinal,,,1994-07-24,18:30,Ceará,Linhares EC,0,0,,,,,,,RSSSF Brasil,ogol:661033,,
 1994-0059,1994,Semifinal,,,1994-07-30,14:00,Linhares EC,Ceará,0,1,,,,,,,RSSSF Brasil,ogol:661034,,
@@ -663,62 +663,62 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-0074,1998,Final,,,1998-05-26,,Cruzeiro,Palmeiras,1,0,,,,,,,RSSSF Brasil,ogol:670848,,
 1998-0075,1998,Final,,,1998-05-30,,Palmeiras,Cruzeiro,2,0,,,,,,,RSSSF Brasil,ogol:670849,"[27' Fabio Jr]  [12' Paulo Nunes, 90' Oseas]",
 1999-0001,1999,Fase preliminar,,,1999-01-28,,Náutico,Santa Cruz,0,1,,,,,,,Futebol Nacional,fn,,"preliminar Náutico 0-1 Santa Cruz, pelo Futebol Nacional (data e mando; a Wikipédia pt dá Santa Cruz 1-0; a RSSSF, o ogol e o Bola n@ Área não têm o jogo (decisão D-14 C, revisão CB-007)"
-1999-0002,1999,Primeira fase,,,1999-02-03,,Paysandu,Botafogo,2,3,,,,,,,RSSSF Brasil,ogol:671760,,
-1999-0003,1999,Primeira fase,,,1999-02-03,,Ubiratan,Corinthians,0,1,,,,,,,RSSSF Brasil,ogol:671786,,
-1999-0004,1999,Primeira fase,,,1999-02-03,,Ji-Paraná,Vasco,2,4,,,,,,,RSSSF Brasil,ogol:671816,,
-1999-0005,1999,Primeira fase,,,1999-02-10,,São Raimundo,Palmeiras,1,2,,,,,,,RSSSF Brasil,ogol:671778,,
-1999-0006,1999,Primeira fase,,,1999-02-10,,Flamengo-PI,Vitória,0,1,,,,,,,RSSSF Brasil,ogol:671782,,
-1999-0007,1999,Primeira fase,,,1999-02-10,,Porto-PE,América-MG,0,1,,,,,,,RSSSF Brasil,ogol:671784,,
-1999-0008,1999,Primeira fase,,,1999-02-10,,Linhares EC,Atlético-MG,0,3,,,,,,,RSSSF Brasil,ogol:671800,,
-1999-0009,1999,Primeira fase,,,1999-02-10,,Sinop,Santos,0,1,,,,,,,RSSSF Brasil,ogol:671810,,
-1999-0010,1999,Primeira fase,,,1999-02-18,,CSA,São Paulo,0,4,,,,,,,RSSSF Brasil,ogol:671754,,
-1999-0011,1999,Primeira fase,,,1999-02-18,,Botafogo,Paysandu,2,2,,,,,,,RSSSF Brasil,ogol:671761,,
-1999-0012,1999,Primeira fase,,,1999-02-18,,Sergipe,Ponte Preta,2,0,,,,,,,RSSSF Brasil,ogol:671774,,
-1999-0013,1999,Primeira fase,,,1999-02-20,,Independência,Atlético Roraima,3,1,,,,,,,RSSSF Brasil,ogol:671764,,
-1999-0014,1999,Primeira fase,,,1999-02-20,,Corinthians,Ubiratan,6,2,,,,,,,RSSSF Brasil,ogol:671787,,
-1999-0015,1999,Primeira fase,,,1999-02-21,,Palmeiras,São Raimundo,3,1,,,,,,,RSSSF Brasil,ogol:671779,,
-1999-0016,1999,Primeira fase,,,1999-02-24,,Ypiranga-AP,Picos,3,0,,,,,,,RSSSF Brasil,ogol:671756,,
-1999-0017,1999,Primeira fase,,,1999-02-24,,Vila Nova-GO,Ceará,2,1,,,,,,,RSSSF Brasil,ogol:671770,,
-1999-0018,1999,Primeira fase,,,1999-02-24,,Ponte Preta,Sergipe,5,2,,,,,,,RSSSF Brasil,ogol:671775,,
-1999-0019,1999,Primeira fase,,,1999-02-24,,Interporto,Gama,1,3,,,,,,,RSSSF Brasil,ogol:671780,,
-1999-0020,1999,Primeira fase,,,1999-02-24,,América-MG,Porto-PE,2,0,,,,,,,RSSSF Brasil,ogol:671785,,
-1999-0021,1999,Primeira fase,,,1999-02-24,,Treze,Santa Cruz,2,3,,,,,,,RSSSF Brasil,ogol:671788,,
-1999-0022,1999,Primeira fase,,,1999-02-24,,Botafogo-SP,Bahia,1,0,,,,,,,RSSSF Brasil,ogol:671798,,
-1999-0023,1999,Primeira fase,,,1999-02-24,,CRB,América-RN,1,1,,,,,,,RSSSF Brasil,ogol:671814,,
-1999-0024,1999,Primeira fase,,,1999-02-24,20:30,Vitória,Flamengo-PI,5,2,,,,,,,RSSSF Brasil,ogol:671783,,
-1999-0025,1999,Primeira fase,,,1999-02-24,20:30,Moto Club,Goiás,3,2,,,,,,,RSSSF Brasil,ogol:671812,,
-1999-0026,1999,Primeira fase,,,1999-02-28,,Botafogo-PB,Flamengo,3,3,,,,,,,RSSSF Brasil,ogol:671776,,
-1999-0027,1999,Primeira fase,,,1999-03-03,,Comercial-MS,Criciúma,0,1,,,,,,,RSSSF Brasil,ogol:671758,,
-1999-0028,1999,Primeira fase,,,1999-03-03,,Atlético Roraima,Independência,1,1,,,,,,,RSSSF Brasil,ogol:671765,,
-1999-0029,1999,Primeira fase,,,1999-03-03,,ABC,Grêmio,1,2,,,,,,,RSSSF Brasil,ogol:671772,,
-1999-0030,1999,Primeira fase,,,1999-03-03,,Lagartense,Fluminense,0,1,,,,,,,RSSSF Brasil,ogol:671792,,
-1999-0031,1999,Primeira fase,,,1999-03-03,,Fortaleza,Coritiba,1,3,,,,,,,RSSSF Brasil,ogol:671794,,
-1999-0032,1999,Primeira fase,,,1999-03-03,,Camaçari,Paraná,2,0,,,,,,,RSSSF Brasil,ogol:671806,,
-1999-0033,1999,Primeira fase,,,1999-03-03,,Goiás,Moto Club,4,0,,,,,,,RSSSF Brasil,ogol:671813,,
-1999-0034,1999,Primeira fase,,,1999-03-03,20:30,Sampaio Corrêa,Athletico-PR,1,3,,,,,,,RSSSF Brasil,ogol:671766,,
-1999-0035,1999,Primeira fase,,,1999-03-03,20:30,Remo,Guarani,1,1,,,,,,,RSSSF Brasil,ogol:671802,,
-1999-0036,1999,Primeira fase,,,1999-03-04,,Picos,Ypiranga-AP,0,1,,,,,,,RSSSF Brasil,ogol:671757,,
-1999-0037,1999,Primeira fase,,,1999-03-04,,Rio Branco-ES,Portuguesa,1,1,,,,,,,RSSSF Brasil,ogol:671762,,
-1999-0038,1999,Primeira fase,,,1999-03-04,,Caxias,Cruzeiro,3,2,,,,,,,RSSSF Brasil,ogol:671768,,
-1999-0039,1999,Primeira fase,,,1999-03-04,,Ceará,Vila Nova-GO,0,0,,,,,,,RSSSF Brasil,ogol:671771,,
-1999-0040,1999,Primeira fase,,,1999-03-04,,Guará,Juventude,1,5,,,,,,,RSSSF Brasil,ogol:671790,,
-1999-0041,1999,Primeira fase,,,1999-03-04,,Figueirense,Avaí,1,2,,,,,,,RSSSF Brasil,ogol:671796,,
-1999-0042,1999,Primeira fase,,,1999-03-04,,Villa Nova-MG,Internacional,1,1,,,,,,,RSSSF Brasil,ogol:671808,,
-1999-0043,1999,Primeira fase,,,1999-03-04,,América-RN,CRB,2,1,,,,,,,RSSSF Brasil,ogol:671815,,
-1999-0044,1999,Primeira fase,,,1999-03-05,21:30,Nacional-AM,Sport,0,2,,,,,,,RSSSF Brasil,ogol:671804,,
-1999-0045,1999,Primeira fase,,,1999-03-10,,Criciúma,Comercial-MS,3,1,,,,,,,RSSSF Brasil,ogol:671759,,
-1999-0046,1999,Primeira fase,,,1999-03-10,,Cruzeiro,Caxias,5,0,,,,,,,RSSSF Brasil,ogol:671769,,
-1999-0047,1999,Primeira fase,,,1999-03-10,,Flamengo,Botafogo-PB,2,1,,,,,,,RSSSF Brasil,ogol:671777,,
-1999-0048,1999,Primeira fase,,,1999-03-10,,Santa Cruz,Treze,2,4,,,,,,,RSSSF Brasil,ogol:671789,,
-1999-0049,1999,Primeira fase,,,1999-03-10,,Fluminense,Lagartense,2,1,,,,,,,RSSSF Brasil,ogol:671793,,
-1999-0050,1999,Primeira fase,,,1999-03-10,,Avaí,Figueirense,0,0,,,,,,,RSSSF Brasil,ogol:671797,,
-1999-0051,1999,Primeira fase,,,1999-03-10,,Bahia,Botafogo-SP,5,0,,,,,,,RSSSF Brasil,ogol:671799,,
-1999-0052,1999,Primeira fase,,,1999-03-10,,Guarani,Remo,3,1,,,,,,,RSSSF Brasil,ogol:671803,,
-1999-0053,1999,Primeira fase,,,1999-03-10,,Paraná,Camaçari,2,1,,,,,,,RSSSF Brasil,ogol:671807,,
-1999-0054,1999,Primeira fase,,,1999-03-10,,Internacional,Villa Nova-MG,4,1,,,,,,,RSSSF Brasil,ogol:671809,,
-1999-0055,1999,Primeira fase,,,1999-03-10,,Santos,Sinop,6,0,,,,,,,RSSSF Brasil,ogol:671811,,
-1999-0056,1999,Primeira fase,,,1999-03-11,,Portuguesa,Rio Branco-ES,4,0,,,,,,,RSSSF Brasil,ogol:671763,,
-1999-0057,1999,Primeira fase,,,1999-03-11,,Grêmio,ABC,3,3,,,,,,,RSSSF Brasil,ogol:671773,,
+1999-0002,1999,Primeira fase,,,1999-02-03,,Paysandu,Botafogo,2,3,,,,,,,RSSSF Brasil,ogol:671760,,data entre 03/02 e 10/03 (a página dá só o intervalo)
+1999-0003,1999,Primeira fase,,,1999-02-03,,Ubiratan,Corinthians,0,1,,,,,,,RSSSF Brasil,ogol:671786,,data entre 03/02 e 10/03 (a página dá só o intervalo)
+1999-0004,1999,Primeira fase,,,1999-02-03,,Ji-Paraná,Vasco,2,4,,,,,,,RSSSF Brasil,ogol:671816,,data entre 03/02 e 10/03 (a página dá só o intervalo)
+1999-0005,1999,Primeira fase,,,1999-02-10,,São Raimundo,Palmeiras,1,2,,,,,,,RSSSF Brasil,ogol:671778,,data entre 03/02 e 10/03 (a página dá só o intervalo)
+1999-0006,1999,Primeira fase,,,1999-02-10,,Flamengo-PI,Vitória,0,1,,,,,,,RSSSF Brasil,ogol:671782,,data entre 03/02 e 10/03 (a página dá só o intervalo)
+1999-0007,1999,Primeira fase,,,1999-02-10,,Porto-PE,América-MG,0,1,,,,,,,RSSSF Brasil,ogol:671784,,data entre 03/02 e 10/03 (a página dá só o intervalo)
+1999-0008,1999,Primeira fase,,,1999-02-10,,Linhares EC,Atlético-MG,0,3,,,,,,,RSSSF Brasil,ogol:671800,,data entre 03/02 e 10/03 (a página dá só o intervalo)
+1999-0009,1999,Primeira fase,,,1999-02-10,,Sinop,Santos,0,1,,,,,,,RSSSF Brasil,ogol:671810,,data entre 03/02 e 10/03 (a página dá só o intervalo)
+1999-0010,1999,Primeira fase,,,1999-02-18,,CSA,São Paulo,0,4,,,,,,,RSSSF Brasil,ogol:671754,,data entre 03/02 e 10/03 (a página dá só o intervalo)
+1999-0011,1999,Primeira fase,,,1999-02-18,,Botafogo,Paysandu,2,2,,,,,,,RSSSF Brasil,ogol:671761,,data entre 03/02 e 10/03 (a página dá só o intervalo)
+1999-0012,1999,Primeira fase,,,1999-02-18,,Sergipe,Ponte Preta,2,0,,,,,,,RSSSF Brasil,ogol:671774,,data entre 03/02 e 10/03 (a página dá só o intervalo)
+1999-0013,1999,Primeira fase,,,1999-02-20,,Independência,Atlético Roraima,3,1,,,,,,,RSSSF Brasil,ogol:671764,,data entre 03/02 e 10/03 (a página dá só o intervalo)
+1999-0014,1999,Primeira fase,,,1999-02-20,,Corinthians,Ubiratan,6,2,,,,,,,RSSSF Brasil,ogol:671787,,data entre 03/02 e 10/03 (a página dá só o intervalo)
+1999-0015,1999,Primeira fase,,,1999-02-21,,Palmeiras,São Raimundo,3,1,,,,,,,RSSSF Brasil,ogol:671779,,data entre 03/02 e 10/03 (a página dá só o intervalo)
+1999-0016,1999,Primeira fase,,,1999-02-24,,Ypiranga-AP,Picos,3,0,,,,,,,RSSSF Brasil,ogol:671756,,data entre 03/02 e 10/03 (a página dá só o intervalo)
+1999-0017,1999,Primeira fase,,,1999-02-24,,Vila Nova-GO,Ceará,2,1,,,,,,,RSSSF Brasil,ogol:671770,,data entre 03/02 e 10/03 (a página dá só o intervalo)
+1999-0018,1999,Primeira fase,,,1999-02-24,,Ponte Preta,Sergipe,5,2,,,,,,,RSSSF Brasil,ogol:671775,,data entre 03/02 e 10/03 (a página dá só o intervalo)
+1999-0019,1999,Primeira fase,,,1999-02-24,,Interporto,Gama,1,3,,,,,,,RSSSF Brasil,ogol:671780,,data entre 03/02 e 10/03 (a página dá só o intervalo)
+1999-0020,1999,Primeira fase,,,1999-02-24,,América-MG,Porto-PE,2,0,,,,,,,RSSSF Brasil,ogol:671785,,data entre 03/02 e 10/03 (a página dá só o intervalo)
+1999-0021,1999,Primeira fase,,,1999-02-24,,Treze,Santa Cruz,2,3,,,,,,,RSSSF Brasil,ogol:671788,,data entre 03/02 e 10/03 (a página dá só o intervalo)
+1999-0022,1999,Primeira fase,,,1999-02-24,,Botafogo-SP,Bahia,1,0,,,,,,,RSSSF Brasil,ogol:671798,,data entre 03/02 e 10/03 (a página dá só o intervalo)
+1999-0023,1999,Primeira fase,,,1999-02-24,,CRB,América-RN,1,1,,,,,,,RSSSF Brasil,ogol:671814,,data entre 03/02 e 10/03 (a página dá só o intervalo)
+1999-0024,1999,Primeira fase,,,1999-02-24,20:30,Vitória,Flamengo-PI,5,2,,,,,,,RSSSF Brasil,ogol:671783,,data entre 03/02 e 10/03 (a página dá só o intervalo)
+1999-0025,1999,Primeira fase,,,1999-02-24,20:30,Moto Club,Goiás,3,2,,,,,,,RSSSF Brasil,ogol:671812,,data entre 03/02 e 10/03 (a página dá só o intervalo)
+1999-0026,1999,Primeira fase,,,1999-02-28,,Botafogo-PB,Flamengo,3,3,,,,,,,RSSSF Brasil,ogol:671776,,data entre 03/02 e 10/03 (a página dá só o intervalo)
+1999-0027,1999,Primeira fase,,,1999-03-03,,Comercial-MS,Criciúma,0,1,,,,,,,RSSSF Brasil,ogol:671758,,data entre 03/02 e 10/03 (a página dá só o intervalo)
+1999-0028,1999,Primeira fase,,,1999-03-03,,Atlético Roraima,Independência,1,1,,,,,,,RSSSF Brasil,ogol:671765,,data entre 03/02 e 10/03 (a página dá só o intervalo)
+1999-0029,1999,Primeira fase,,,1999-03-03,,ABC,Grêmio,1,2,,,,,,,RSSSF Brasil,ogol:671772,,data entre 03/02 e 10/03 (a página dá só o intervalo)
+1999-0030,1999,Primeira fase,,,1999-03-03,,Lagartense,Fluminense,0,1,,,,,,,RSSSF Brasil,ogol:671792,,data entre 03/02 e 10/03 (a página dá só o intervalo)
+1999-0031,1999,Primeira fase,,,1999-03-03,,Fortaleza,Coritiba,1,3,,,,,,,RSSSF Brasil,ogol:671794,,data entre 03/02 e 10/03 (a página dá só o intervalo)
+1999-0032,1999,Primeira fase,,,1999-03-03,,Camaçari,Paraná,2,0,,,,,,,RSSSF Brasil,ogol:671806,,data entre 03/02 e 10/03 (a página dá só o intervalo)
+1999-0033,1999,Primeira fase,,,1999-03-03,,Goiás,Moto Club,4,0,,,,,,,RSSSF Brasil,ogol:671813,,data entre 03/02 e 10/03 (a página dá só o intervalo)
+1999-0034,1999,Primeira fase,,,1999-03-03,20:30,Sampaio Corrêa,Athletico-PR,1,3,,,,,,,RSSSF Brasil,ogol:671766,,data entre 03/02 e 10/03 (a página dá só o intervalo)
+1999-0035,1999,Primeira fase,,,1999-03-03,20:30,Remo,Guarani,1,1,,,,,,,RSSSF Brasil,ogol:671802,,data entre 03/02 e 10/03 (a página dá só o intervalo)
+1999-0036,1999,Primeira fase,,,1999-03-04,,Picos,Ypiranga-AP,0,1,,,,,,,RSSSF Brasil,ogol:671757,,data entre 03/02 e 10/03 (a página dá só o intervalo)
+1999-0037,1999,Primeira fase,,,1999-03-04,,Rio Branco-ES,Portuguesa,1,1,,,,,,,RSSSF Brasil,ogol:671762,,data entre 03/02 e 10/03 (a página dá só o intervalo)
+1999-0038,1999,Primeira fase,,,1999-03-04,,Caxias,Cruzeiro,3,2,,,,,,,RSSSF Brasil,ogol:671768,,data entre 03/02 e 10/03 (a página dá só o intervalo)
+1999-0039,1999,Primeira fase,,,1999-03-04,,Ceará,Vila Nova-GO,0,0,,,,,,,RSSSF Brasil,ogol:671771,,data entre 03/02 e 10/03 (a página dá só o intervalo)
+1999-0040,1999,Primeira fase,,,1999-03-04,,Guará,Juventude,1,5,,,,,,,RSSSF Brasil,ogol:671790,,data entre 03/02 e 10/03 (a página dá só o intervalo)
+1999-0041,1999,Primeira fase,,,1999-03-04,,Figueirense,Avaí,1,2,,,,,,,RSSSF Brasil,ogol:671796,,data entre 03/02 e 10/03 (a página dá só o intervalo)
+1999-0042,1999,Primeira fase,,,1999-03-04,,Villa Nova-MG,Internacional,1,1,,,,,,,RSSSF Brasil,ogol:671808,,data entre 03/02 e 10/03 (a página dá só o intervalo)
+1999-0043,1999,Primeira fase,,,1999-03-04,,América-RN,CRB,2,1,,,,,,,RSSSF Brasil,ogol:671815,,data entre 03/02 e 10/03 (a página dá só o intervalo)
+1999-0044,1999,Primeira fase,,,1999-03-05,21:30,Nacional-AM,Sport,0,2,,,,,,,RSSSF Brasil,ogol:671804,,data entre 03/02 e 10/03 (a página dá só o intervalo)
+1999-0045,1999,Primeira fase,,,1999-03-10,,Criciúma,Comercial-MS,3,1,,,,,,,RSSSF Brasil,ogol:671759,,data entre 03/02 e 10/03 (a página dá só o intervalo)
+1999-0046,1999,Primeira fase,,,1999-03-10,,Cruzeiro,Caxias,5,0,,,,,,,RSSSF Brasil,ogol:671769,,data entre 03/02 e 10/03 (a página dá só o intervalo)
+1999-0047,1999,Primeira fase,,,1999-03-10,,Flamengo,Botafogo-PB,2,1,,,,,,,RSSSF Brasil,ogol:671777,,data entre 03/02 e 10/03 (a página dá só o intervalo)
+1999-0048,1999,Primeira fase,,,1999-03-10,,Santa Cruz,Treze,2,4,,,,,,,RSSSF Brasil,ogol:671789,,data entre 03/02 e 10/03 (a página dá só o intervalo)
+1999-0049,1999,Primeira fase,,,1999-03-10,,Fluminense,Lagartense,2,1,,,,,,,RSSSF Brasil,ogol:671793,,data entre 03/02 e 10/03 (a página dá só o intervalo)
+1999-0050,1999,Primeira fase,,,1999-03-10,,Avaí,Figueirense,0,0,,,,,,,RSSSF Brasil,ogol:671797,,data entre 03/02 e 10/03 (a página dá só o intervalo)
+1999-0051,1999,Primeira fase,,,1999-03-10,,Bahia,Botafogo-SP,5,0,,,,,,,RSSSF Brasil,ogol:671799,,data entre 03/02 e 10/03 (a página dá só o intervalo)
+1999-0052,1999,Primeira fase,,,1999-03-10,,Guarani,Remo,3,1,,,,,,,RSSSF Brasil,ogol:671803,,data entre 03/02 e 10/03 (a página dá só o intervalo)
+1999-0053,1999,Primeira fase,,,1999-03-10,,Paraná,Camaçari,2,1,,,,,,,RSSSF Brasil,ogol:671807,,data entre 03/02 e 10/03 (a página dá só o intervalo)
+1999-0054,1999,Primeira fase,,,1999-03-10,,Internacional,Villa Nova-MG,4,1,,,,,,,RSSSF Brasil,ogol:671809,,data entre 03/02 e 10/03 (a página dá só o intervalo)
+1999-0055,1999,Primeira fase,,,1999-03-10,,Santos,Sinop,6,0,,,,,,,RSSSF Brasil,ogol:671811,,data entre 03/02 e 10/03 (a página dá só o intervalo)
+1999-0056,1999,Primeira fase,,,1999-03-11,,Portuguesa,Rio Branco-ES,4,0,,,,,,,RSSSF Brasil,ogol:671763,,data entre 03/02 e 10/03 (a página dá só o intervalo)
+1999-0057,1999,Primeira fase,,,1999-03-11,,Grêmio,ABC,3,3,,,,,,,RSSSF Brasil,ogol:671773,,data entre 03/02 e 10/03 (a página dá só o intervalo)
 1999-0058,1999,Segunda fase,,,1999-03-10,,Ypiranga-AP,São Paulo,1,4,,,,,,,RSSSF Brasil,ogol:671818,,"at Zerão, Macapá"
 1999-0059,1999,Segunda fase,,,1999-03-10,,América-MG,Vitória,0,1,,,,,,,RSSSF Brasil,ogol:671832,,
 1999-0060,1999,Segunda fase,,,1999-03-10,,América-RN,Vasco,0,1,,,,,,,RSSSF Brasil,ogol:671848,,

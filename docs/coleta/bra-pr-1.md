@@ -27,7 +27,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1920 | RSSSF | 7 | 33 (0) | 150 | 0 | 1 / 0 | Britânia | RSSSF (classificação geral publicada) |
 | 1921 | RSSSF | 8 | 47 (0) | 205 | 0 | 0 / 1 | Britânia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1922 | RSSSF | 8 | 37 (0) | 173 | 0 | 0 / 1 | Britânia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1923 | RSSSF | 8 | 34 (0) | 160 | 0 | 0 / 3 | Britânia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1923 | RSSSF | 8 | 34 (0) | 160 | 0 | 0 / 2 | Britânia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1924 | Futebol Nacional | 8 | 34 (0) | 148 | 0 | 0 / 0 | Palestra Itália | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1925 | RSSSF | 8 | 36 (0) | 165 | 0 | 1 / 2 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1926 | RSSSF | 7 | 25 (0) | 139 | 0 | 0 / 1 | Palestra Itália | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -76,14 +76,14 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1969 | RSSSF | 14 | 167 (0) | 476 | 0 | 0 / 1 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1970 | RSSSF | 14 | 211 (0) | 556 | 4 | 0 / 0 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1971 | RSSSF | 20 | 237 (0) | 630 | 0 | 0 / 3 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1972 | RSSSF | 15 | 268 (0) | 686 | 0 | 0 / 5 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1972 | RSSSF | 15 | 268 (0) | 686 | 0 | 0 / 3 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1973 | RSSSF | 12 | 160 (0) | 354 | 0 | 1 / 1 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1974 | RSSSF | 11 | 131 (0) | 285 | 0 | 0 / 2 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1975 | RSSSF | 12 | 166 (0) | 384 | 0 | 2 / 4 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1976 | RSSSF | 14 | 222 (0) | 593 | 0 | 13 / 4 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1976 | RSSSF | 14 | 222 (0) | 593 | 0 | 8 / 4 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1977 | RSSSF | 16 | 205 (0) | 443 | 19 | 4 / 11 | Grêmio Maringá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1978 | RSSSF | 14 | 123 (0) | 253 | 0 | 6 / 1 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1979 | RSSSF | 18 | 348 (0) | 708 | 0 | 3 / 14 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1979 | RSSSF | 18 | 348 (0) | 708 | 0 | 2 / 10 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1980 | Futebol Nacional | 20 | 390 (0) | 836 | 0 | 0 / 0 | Colorado-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1981 | RSSSF | 13 | 165 (0) | 313 | 1 | 1 / 4 | Londrina | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1982 | RSSSF | 13 | 204 (0) | 408 | 5 | 2 / 5 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -101,10 +101,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1994 | RSSSF | 20 | 213 (0) | 505 | 0 | 0 / 0 | Paraná | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1995 | RSSSF | 21 | 297 (0) | 734 | 0 | 1 / 2 | Paraná | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1996 | Futebol Nacional | 20 | 192 (0) | 506 | 0 | 0 / 0 | Paraná | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1997 | RSSSF | 21 | 236 (0) | 706 | 0 | 4 / 1 | Paraná | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1997 | RSSSF | 21 | 236 (0) | 706 | 0 | 3 / 1 | Paraná | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1998 | RSSSF | 12 | 147 (0) | 407 | 0 | 1 / 4 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1999 | RSSSF | 12 | 85 (0) | 240 | 0 | 2 / 0 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2000 | RSSSF | 12 | 96 (0) | 301 | 0 | 4 / 0 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1999 | RSSSF | 12 | 85 (0) | 240 | 0 | 1 / 0 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2000 | RSSSF | 12 | 96 (0) | 301 | 0 | 3 / 0 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2001 | RSSSF + ogol | 10 | 97 (97) | 350 | 0 | 2 / 0 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2002 | RSSSF + ogol | 8 | 56 (56) | 155 | 0 | 1 / 0 | Iraty | RSSSF (classificação geral publicada) |
 | 2002 Supercampeonato | RSSSF + ogol | 8 | 16 (16) | 46 | 0 | 2 / 0 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -112,16 +112,16 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2004 | RSSSF + ogol | 16 | 104 (104) | 329 | 0 | 4 / 1 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2005 | RSSSF + ogol | 16 | 122 (122) | 364 | 2 | 2 / 0 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2006 | RSSSF + ogol | 16 | 126 (126) | 395 | 0 | 2 / 0 | Paraná | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2007 | RSSSF + ogol | 16 | 149 (149) | 468 | 0 | 4 / 3 | Paranavaí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2008 | RSSSF + ogol | 16 | 150 (150) | 436 | 0 | 4 / 0 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2007 | RSSSF + ogol | 16 | 149 (149) | 468 | 0 | 2 / 2 | Paranavaí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2008 | RSSSF + ogol | 16 | 150 (150) | 436 | 0 | 3 / 0 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2009 | RSSSF + ogol | 15 | 133 (133) | 351 | 0 | 2 / 0 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2010 | RSSSF + ogol | 14 | 119 (119) | 323 | 312 | 2 / 3 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2011 | RSSSF + ogol | 12 | 134 (132) | 392 | 0 | 4 / 1 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2012 | RSSSF + ogol | 12 | 136 (136) | 377 | 373 | 3 / 2 | Coritiba | RSSSF (classificação geral publicada) |
-| 2013 | RSSSF + ogol | 12 | 136 (134) | 351 | 351 | 3 / 2 | Coritiba | RSSSF (classificação geral publicada) |
+| 2010 | RSSSF + ogol | 14 | 119 (119) | 323 | 312 | 1 / 2 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2011 | RSSSF + ogol | 12 | 134 (132) | 392 | 0 | 2 / 1 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2012 | RSSSF + ogol | 12 | 136 (136) | 377 | 373 | 2 / 1 | Coritiba | RSSSF (classificação geral publicada) |
+| 2013 | RSSSF + ogol | 12 | 136 (134) | 351 | 351 | 2 / 1 | Coritiba | RSSSF (classificação geral publicada) |
 | 2014 | RSSSF + ogol | 12 | 92 (94) | 241 | 241 | 2 / 0 | Londrina | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2015 | RSSSF + ogol | 12 | 92 (92) | 208 | 208 | 8 / 1 | Operário-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2016 | RSSSF + ogol | 12 | 80 (80) | 220 | 218 | 4 / 0 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2016 | RSSSF + ogol | 12 | 80 (80) | 220 | 218 | 3 / 0 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2017 | RSSSF + ogol | 12 | 82 (80) | 187 | 187 | 9 / 0 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2018 | RSSSF + ogol | 12 | 74 (74) | 171 | 171 | 5 / 0 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2019 | RSSSF + ogol | 12 | 74 (74) | 153 | 151 | 5 / 0 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -301,8 +301,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — 1º Turno / -: Universal-PR tabela [7, 1, 0, 6, 9, 40] jogos [7, 0, 0, 7, 6, 38] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 2º Turno / -: Água Verde tabela [10, 5, 3, 2, 24, 17] jogos [9, 4, 3, 2, 24, 17] — a tabela conta 10 jogos e as fontes trazem 9
 - tabela publicada x jogos — 2º Turno / -: Coritiba tabela [10, 5, 1, 4, 18, 16] jogos [9, 5, 1, 3, 16, 13] — a tabela conta 10 jogos e as fontes trazem 9
-- tabela publicada x jogos — 2º Turno / -: Água Verde tabela [10, 5, 3, 2, 24, 17] jogos [9, 4, 3, 2, 24, 17] — a tabela conta 10 jogos e as fontes trazem 9
-- tabela publicada x jogos — 2º Turno / -: Coritiba tabela [10, 5, 1, 4, 18, 16] jogos [9, 5, 1, 3, 16, 13] — a tabela conta 10 jogos e as fontes trazem 9
 - tabela publicada x jogos — 2º Turno / -: Campo Alegre tabela [7, 2, 0, 5, 8, 29] jogos [6, 1, 0, 5, 8, 29] — a tabela conta 7 jogos e as fontes trazem 6
 - tabela publicada x jogos — 2º Turno / -: Internacional-PR tabela [7, 1, 0, 6, 5, 13] jogos [4, 1, 0, 3, 5, 13] — a tabela conta 7 jogos e as fontes trazem 4
 - tabela publicada x jogos — 2º Turno / -: Universal-PR tabela [7, 1, 0, 6, 9, 40] jogos [7, 0, 0, 7, 6, 38] — há jogo do clube sem conferência no ogol
@@ -319,7 +317,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - 6 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Coritiba 1-4 Palestra Itália
 - 1º Turno: Coritiba com 7 pontos na tabela (-12), fora da ordem da tabela (erro da página?): sem ajuste
 - 1º Turno: Universal-PR com 0 pontos na tabela (-2), mas a linha não fecha com os jogos lidos: sem ajuste
-- 2º Turno: Coritiba com 13 pontos na classificação geral (+2), mas a linha não fecha com os jogos lidos: sem ajuste
 - 2º Turno: Coritiba com 13 pontos na classificação geral (+2), mas a linha não fecha com os jogos lidos: sem ajuste
 - 2º Turno: Universal-PR com 0 pontos na classificação geral (-2), mas a linha não fecha com os jogos lidos: sem ajuste
 - vice de VICES_MANUAIS (Operário-PR) não está nos jogos; ninguém leva "vice" na classificação
@@ -2096,10 +2093,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - tabela publicada x jogos — Primeira fase / -: Pinheiros-PR tabela [28, 12, 9, 7, 42, 39] jogos [28, 12, 9, 7, 41, 39] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Primeira fase / -: CAFE tabela [28, 7, 7, 14, 25, 37] jogos [28, 7, 7, 14, 25, 36] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Primeira fase / -: Pinheiros-PR tabela [28, 12, 9, 7, 42, 39] jogos [28, 12, 9, 7, 41, 39] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Primeira fase / -: CAFE tabela [28, 7, 7, 14, 25, 37] jogos [28, 7, 7, 14, 25, 36] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Segunda fase / -: Athletico-PR tabela [14, 9, 4, 1, 23, 9] jogos [14, 9, 4, 1, 24, 9] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Segunda fase / -: Pontagrossense tabela [14, 2, 3, 9, 12, 21] jogos [14, 2, 3, 9, 12, 22] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Segunda fase / -: Athletico-PR tabela [14, 9, 4, 1, 23, 9] jogos [14, 9, 4, 1, 24, 9] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Segunda fase / -: Pontagrossense tabela [14, 2, 3, 9, 12, 21] jogos [14, 2, 3, 9, 12, 22] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: Athletico-PR tabela [44, 27, 14, 3, 91, 28] jogos [44, 27, 14, 3, 92, 28] — há jogo do clube sem conferência no ogol
@@ -2309,11 +2302,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - tabela publicada x jogos — Primeira fase / -: Athletico-PR tabela [17, 8, 6, 3, 30, 13] jogos [17, 7, 7, 3, 30, 13] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Primeira fase / -: Umuarama tabela [17, 6, 2, 9, 16, 20] jogos [17, 6, 3, 8, 16, 20] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Primeira fase / -: Athletico-PR tabela [17, 8, 6, 3, 30, 13] jogos [17, 7, 7, 3, 30, 13] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Primeira fase / -: Umuarama tabela [17, 6, 2, 9, 16, 20] jogos [17, 6, 3, 8, 16, 20] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Segunda fase / -: Operário-PR tabela [17, 4, 10, 3, 19, 17] jogos [18, 4, 10, 4, 21, 21] — a tabela conta 17 jogos e as fontes trazem 18
-- tabela publicada x jogos — Segunda fase / -: Toledo FC tabela [17, 6, 4, 7, 16, 21] jogos [17, 7, 3, 7, 17, 20] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Segunda fase / -: Rio Branco-PR tabela [17, 1, 8, 8, 7, 15] jogos [18, 1, 9, 8, 10, 18] — a tabela conta 17 jogos e as fontes trazem 18
 - tabela publicada x jogos — Segunda fase / -: Operário-PR tabela [17, 4, 10, 3, 19, 17] jogos [18, 4, 10, 4, 21, 21] — a tabela conta 17 jogos e as fontes trazem 18
 - tabela publicada x jogos — Segunda fase / -: Toledo FC tabela [17, 6, 4, 7, 16, 21] jogos [17, 7, 3, 7, 17, 20] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Segunda fase / -: Rio Branco-PR tabela [17, 1, 8, 8, 7, 15] jogos [18, 1, 9, 8, 10, 18] — a tabela conta 17 jogos e as fontes trazem 18
@@ -2321,8 +2309,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Segunda fase / -: Toledo FC tabela [34, 12, 9, 13, 34, 36] jogos [33, 12, 8, 13, 31, 33] — a tabela conta 34 jogos e as fontes trazem 33
 - tabela publicada x jogos — Segunda fase / -: Umuarama tabela [34, 8, 10, 16, 26, 44] jogos [34, 8, 11, 15, 26, 44] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Segunda fase / -: Rio Branco-PR tabela [34, 3, 13, 18, 14, 41] jogos [35, 3, 14, 18, 17, 44] — a tabela conta 34 jogos e as fontes trazem 35
-- tabela publicada x jogos — Terceira fase / -: Athletico-PR tabela [7, 2, 4, 1, 11, 7] jogos [8, 3, 4, 1, 13, 7] — a tabela conta 7 jogos e as fontes trazem 8
-- tabela publicada x jogos — Terceira fase / -: Matsubara tabela [7, 0, 5, 2, 3, 5] jogos [8, 0, 5, 3, 3, 7] — a tabela conta 7 jogos e as fontes trazem 8
 - tabela publicada x jogos — Terceira fase / -: Athletico-PR tabela [7, 2, 4, 1, 11, 7] jogos [8, 3, 4, 1, 13, 7] — a tabela conta 7 jogos e as fontes trazem 8
 - tabela publicada x jogos — Terceira fase / -: Matsubara tabela [7, 0, 5, 2, 3, 5] jogos [8, 0, 5, 3, 3, 7] — a tabela conta 7 jogos e as fontes trazem 8
 - tabela publicada x jogos — Terceira fase / -: Athletico-PR tabela [41, 18, 15, 8, 63, 33] jogos [41, 17, 16, 8, 63, 33] — há jogo do clube sem conferência no ogol
@@ -3113,11 +3099,6 @@ colocado será rebaixad" na página, mas União Beltrão joga a edição seguint
 - tabela publicada x jogos — Primeira fase / -: Iguaçu tabela [15, 4, 4, 7, 14, 29] jogos [15, 3, 5, 7, 13, 29] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Primeira fase / -: Portuguesa Londrinense tabela [15, 2, 6, 7, 14, 19] jogos [15, 2, 7, 6, 14, 19] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / -: Nacional-PR tabela [15, 1, 2, 12, 17, 40] jogos [15, 1, 3, 11, 17, 39] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Primeira fase / -: Galo Maringá tabela [15, 8, 6, 1, 32, 18] jogos [14, 8, 5, 1, 31, 17] — a tabela conta 15 jogos e as fontes trazem 14
-- tabela publicada x jogos — Primeira fase / -: J.Malucelli tabela [15, 5, 5, 5, 24, 22] jogos [14, 5, 4, 5, 23, 21] — a tabela conta 15 jogos e as fontes trazem 14
-- tabela publicada x jogos — Primeira fase / -: Iguaçu tabela [15, 4, 4, 7, 14, 29] jogos [15, 3, 5, 7, 13, 29] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Primeira fase / -: Portuguesa Londrinense tabela [15, 2, 6, 7, 14, 19] jogos [15, 2, 7, 6, 14, 19] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Primeira fase / -: Nacional-PR tabela [15, 1, 2, 12, 17, 40] jogos [15, 1, 3, 11, 17, 39] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: Galo Maringá tabela [21, 10, 7, 4, 37, 28] jogos [20, 10, 6, 4, 36, 27] — a tabela conta 21 jogos e as fontes trazem 20
 - tabela publicada x jogos — Fase final / -: J.Malucelli tabela [15, 5, 5, 5, 24, 22] jogos [14, 5, 4, 5, 23, 21] — a tabela conta 15 jogos e as fontes trazem 14
 - tabela publicada x jogos — Fase final / -: Iguaçu tabela [15, 4, 4, 7, 14, 29] jogos [15, 3, 5, 7, 13, 29] — há jogo do clube sem conferência no ogol
@@ -3147,8 +3128,6 @@ colocado será rebaixad" na página, mas União Beltrão joga a edição seguint
 
 - tabela publicada x jogos — Primeira fase / -: J.Malucelli tabela [13, 5, 4, 4, 16, 18] jogos [13, 5, 4, 4, 13, 18] — placar diverge entre RSSSF e ogol em J.Malucelli x Engenheiro Beltrão (None-None x 3-0) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - tabela publicada x jogos — Primeira fase / -: Engenheiro Beltrão tabela [13, 1, 2, 10, 11, 32] jogos [13, 1, 2, 10, 11, 29] — placar diverge entre RSSSF e ogol em J.Malucelli x Engenheiro Beltrão (None-None x 3-0) e nenhuma das versões fecha com a tabela; fica a RSSSF
-- tabela publicada x jogos — Primeira fase / -: J.Malucelli tabela [13, 5, 4, 4, 16, 18] jogos [13, 5, 4, 4, 13, 18] — placar diverge entre RSSSF e ogol em J.Malucelli x Engenheiro Beltrão (None-None x 3-0) e nenhuma das versões fecha com a tabela; fica a RSSSF
-- tabela publicada x jogos — Primeira fase / -: Engenheiro Beltrão tabela [13, 1, 2, 10, 11, 32] jogos [13, 1, 2, 10, 11, 29] — placar diverge entre RSSSF e ogol em J.Malucelli x Engenheiro Beltrão (None-None x 3-0) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - tabela publicada x jogos — Fase final / -: J.Malucelli tabela [20, 5, 6, 9, 23, 35] jogos [20, 5, 6, 9, 20, 35] — placar diverge entre RSSSF e ogol em J.Malucelli x Engenheiro Beltrão (None-None x 3-0) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - tabela publicada x jogos — Fase final / -: Engenheiro Beltrão tabela [13, 1, 2, 10, 11, 32] jogos [13, 1, 2, 10, 11, 29] — placar diverge entre RSSSF e ogol em J.Malucelli x Engenheiro Beltrão (None-None x 3-0) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - Segunda fase: Coritiba +2 ponto(s) (tabela da página: 23 pontos com 7 V e 0 E; punição ou bônus)
@@ -3168,16 +3147,12 @@ colocado será rebaixad" na página, mas União Beltrão joga a edição seguint
 
 - tabela publicada x jogos — Primeira fase / -: Roma Apucarana tabela [11, 2, 5, 4, 11, 20] jogos [11, 2, 5, 4, 10, 19] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / -: Operário-PR tabela [11, 2, 3, 6, 14, 21] jogos [11, 2, 3, 6, 15, 22] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Primeira fase / -: Roma Apucarana tabela [11, 2, 5, 4, 11, 20] jogos [11, 2, 5, 4, 10, 19] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Primeira fase / -: Operário-PR tabela [11, 2, 3, 6, 14, 21] jogos [11, 2, 3, 6, 15, 22] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - placar corrigido pelo ogol — Paranavaí x Coritiba (2012-02-01): RSSSF 1-2, ogol 1-3; fica o do ogol, que fecha com a tabela publicada
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 5 jogos, com o Futebol Nacional dando a do ogol (ex.: Londrina x Athletico-PR, ogol 2012-03-01); fica a do ogol
 - vencedor da final pelos jogos (Cianorte) diferente do campeão oficial (Coritiba); fica o oficial
 
 ### 2013
 
-- tabela publicada x jogos — Segunda fase / -: Londrina tabela [11, 8, 1, 2, 19, 7] jogos [13, 9, 1, 3, 22, 10] — a tabela conta 11 jogos e as fontes trazem 13
-- tabela publicada x jogos — Segunda fase / -: Operário-PR tabela [11, 6, 3, 2, 21, 10] jogos [13, 7, 3, 3, 24, 13] — a tabela conta 11 jogos e as fontes trazem 13
 - tabela publicada x jogos — Segunda fase / -: Londrina tabela [11, 8, 1, 2, 19, 7] jogos [13, 9, 1, 3, 22, 10] — a tabela conta 11 jogos e as fontes trazem 13
 - tabela publicada x jogos — Segunda fase / -: Operário-PR tabela [11, 6, 3, 2, 21, 10] jogos [13, 7, 3, 3, 24, 13] — a tabela conta 11 jogos e as fontes trazem 13
 - só na RSSSF (não achado no ogol): Operário-PR 2-1 Londrina (2013-05-05)

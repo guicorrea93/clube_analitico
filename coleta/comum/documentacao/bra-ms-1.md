@@ -8,9 +8,9 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 - **Jogos:** 3520; **gols:** 9862; **gols com autor:** 2435 (25%); **cartões:** 0.
 - **Clubes:** 66; **artilheiros:** 45 temporadas com artilheiro (49 linhas, com empates).
 - **Classificação final:** 41 temporadas; **rodada a rodada:** 16 temporadas.
-- **Tabelas publicadas guardadas para conferência:** 999 linhas.
+- **Tabelas publicadas guardadas para conferência:** 770 linhas.
 - **No banco (`db/futebol.db`):** não.
-- **Observação da competição:** 1ª divisão do Rio Grande do Norte, de 1919 a 2026 (sem 1918, não terminado, e 1942, cancelado pela guerra). Título dividido em 1925 (Alecrim e ABC). Edições sem página da RSSSF e sem jogos no ogol entram só com campeão e vice.
+- **Observação da competição:** 1ª divisão de Mato Grosso do Sul, de 1979 (a divisão do estado; antes, os clubes jogavam o Mato-Grossense) a 2026. Edições sem jogos em nenhuma fonte entram só com campeão e vice.
 
 ## 2. Fontes e regras
 
@@ -22,7 +22,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 191 tabelas fecham com os jogos e 29 divergem (cada divergência é explicada no relatório, na temporada).
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 152 tabelas fecham com os jogos e 24 divergem (cada divergência é explicada no relatório, na temporada).
 - Temporadas com alguma tabela divergente: 1980, 1981, 1983, 1985, 1988, 1994, 1995, 2000, 2001, 2002, 2004, 2005, 2006, 2007, 2010, 2012.
 - Temporadas sem tabela para conferir: 1984, 1986, 1989, 1990, 1991, 1992, 1993, 1998, 1999, 2020, 2023, 2025.
 - Temporadas com menos jogos do que o ogol: nenhuma.

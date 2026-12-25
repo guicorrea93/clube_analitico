@@ -114,7 +114,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0032,Sul América,Marivaldo,,,normal,RSSSF
 2001-0032,Sul América,Marivaldo,,,normal,RSSSF
 2001-0033,São Raimundo,Delmo,,,normal,RSSSF
-2001-0033,Rio Negro-AM,Donizete/OG,,,normal,RSSSF
+2001-0033,Rio Negro-AM,Donizete,,,contra,RSSSF
 2001-0033,Rio Negro-AM,Lopes,,,normal,RSSSF
 2001-0034,Fast-AM,Nélson,,,normal,RSSSF
 2001-0034,Fast-AM,Pissuí,,,normal,RSSSF
@@ -147,7 +147,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0043,Fast-AM,Genival,,,normal,RSSSF
 2001-0043,Nacional-AM,Alex Fonseca,,,normal,RSSSF
 2001-0043,Nacional-AM,Alex Fonseca,,,normal,RSSSF
-2001-0043,Nacional-AM,Genival/OG,,,normal,RSSSF
+2001-0043,Nacional-AM,Genival,,,contra,RSSSF
 2001-0043,Nacional-AM,Ney Bala,,,normal,RSSSF
 2001-0043,Nacional-AM,Aílton,,,normal,RSSSF
 2001-0045,Princesa,Zé Eduardo,,,normal,RSSSF
@@ -218,13 +218,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0029,Princesa,Lico,,,normal,RSSSF
 2004-0029,Princesa,Lico,,,normal,RSSSF
 2004-0029,Rio Negro-AM,Jorginho,,,normal,RSSSF
-2004-0031,Libermorro,?,,,normal,RSSSF
-2004-0031,Libermorro,?,,,normal,RSSSF
-2004-0031,Libermorro,?,,,normal,RSSSF
+2004-0031,Libermorro,,,,normal,RSSSF
+2004-0031,Libermorro,,,,normal,RSSSF
+2004-0031,Libermorro,,,,normal,RSSSF
 2004-0031,Libermorro,Bruno p,,,normal,RSSSF
-2004-0031,Princesa,?,,,normal,RSSSF
-2004-0031,Princesa,?,,,normal,RSSSF
-2004-0031,Princesa,?,,,normal,RSSSF
+2004-0031,Princesa,,,,normal,RSSSF
+2004-0031,Princesa,,,,normal,RSSSF
+2004-0031,Princesa,,,,normal,RSSSF
 2004-0032,São Raimundo,Zé Rebite,7,,normal,RSSSF
 2004-0032,São Raimundo,Zé Rebite,14,,normal,RSSSF
 2004-0032,São Raimundo,Luíca,20,,normal,RSSSF
@@ -256,7 +256,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0042,Nacional-AM,Fábio Gaúcho,55,,normal,RSSSF
 2004-0042,Nacional-AM,Fábio Gaúcho,69,,normal,RSSSF
 2004-0042,Nacional-AM,Eder,62,,normal,RSSSF
-2004-0044,Sul América,Bruno/OG,,,normal,RSSSF
+2004-0044,Sul América,Bruno,,,contra,RSSSF
 2004-0044,Sul América,Da Costa,,,normal,RSSSF
 2004-0044,Sul América,Da Costa,,,normal,RSSSF
 2004-0044,Sul América,Da Costa,,,normal,RSSSF
@@ -303,9 +303,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0054,Nacional-AM,Gibi,,,normal,RSSSF
 2004-0055,Rio Negro-AM,Luciano,55,,penalti,RSSSF
 2004-0056,Fast-AM,César,55,,normal,RSSSF
-2004-0056,Fast-AM,Bruno/OG,75,,normal,RSSSF
+2004-0056,Fast-AM,Bruno,75,,contra,RSSSF
 2004-0056,Fast-AM,Bazinho,83,,normal,RSSSF
-2004-0057,Nacional-AM,Gílson/OG,57,,normal,RSSSF
+2004-0057,Nacional-AM,Gílson,57,,contra,RSSSF
 2004-0057,Nacional-AM,Cristiano,61,,normal,RSSSF
 2004-0057,Nacional-AM,Fábio Gaúcho,84,,normal,RSSSF
 2004-0057,Princesa,Lico,42,,normal,RSSSF
@@ -317,9 +317,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0059,Rio Negro-AM,Niltinho,,,normal,RSSSF
 2004-0061,Nacional-AM,Garanha,,,normal,RSSSF
 2004-0061,Nacional-AM,Cristiano,,,normal,RSSSF
-2004-0061,Fast-AM,Ademir/OG,20,,normal,RSSSF
+2004-0061,Fast-AM,Ademir,20,,contra,RSSSF
 2004-0061,Fast-AM,Bazinho,23,,normal,RSSSF
-2004-0061,Fast-AM,??,,,normal,RSSSF
+2004-0061,Fast-AM,,,,normal,RSSSF
 2004-0061,Fast-AM,Michel,,,penalti,RSSSF
 2004-0062,Princesa,Piçuí,,,normal,RSSSF
 2004-0062,Princesa,Piçuí,,,normal,RSSSF
@@ -327,9 +327,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0062,Princesa,Herades,,,normal,RSSSF
 2004-0062,Princesa,Herades,,,normal,RSSSF
 2004-0062,Princesa,Herades,,,normal,RSSSF
-2004-0062,Princesa,?,,,normal,RSSSF
-2004-0062,Princesa,?,,,normal,RSSSF
-2004-0062,América-AM,?,,,normal,RSSSF
+2004-0062,Princesa,,,,normal,RSSSF
+2004-0062,Princesa,,,,normal,RSSSF
+2004-0062,América-AM,,,,normal,RSSSF
 2004-0063,Libermorro,Marinélson,,,normal,RSSSF
 2004-0063,Libermorro,Joubert,,,normal,RSSSF
 2004-0063,Cliper,Vinícius,,,normal,RSSSF
@@ -393,10 +393,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0079,São Raimundo,Delmo,60,,normal,RSSSF
 2004-0079,São Raimundo,Delmo,76,,normal,RSSSF
 2004-0079,São Raimundo,Delmo,14,,normal,RSSSF
-2004-0079,São Raimundo,??,,,normal,RSSSF
-2004-0079,São Raimundo,Zé Rebite ??,,,normal,RSSSF
-2004-0079,São Raimundo,Zé Rebite ??,36,,normal,RSSSF
-2004-0079,São Raimundo,Ediglê ??,,,normal,RSSSF
+2004-0079,São Raimundo,,,,normal,RSSSF
+2004-0079,São Raimundo,Zé Rebite,,,normal,RSSSF
+2004-0079,São Raimundo,Zé Rebite,36,,normal,RSSSF
+2004-0079,São Raimundo,Ediglê,,,normal,RSSSF
 2004-0079,São Raimundo,Pêta,52,,normal,RSSSF
 2004-0079,São Raimundo,Nando,77,,normal,RSSSF
 2004-0079,São Raimundo,Nando,87,,normal,RSSSF
@@ -411,7 +411,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0082,América-AM,Joanes,,,normal,RSSSF
 2004-0084,Rio Negro-AM,Diego,10,,normal,RSSSF
 2004-0084,Rio Negro-AM,Alex,20,,normal,RSSSF
-2004-0084,Rio Negro-AM,??,,,normal,RSSSF
+2004-0084,Rio Negro-AM,,,,normal,RSSSF
 2004-0084,Rio Negro-AM,Neyzinho,27,,normal,RSSSF
 2004-0084,Sul América,Nixon,81,,normal,RSSSF
 2004-0084,Sul América,Nixon,90,,normal,RSSSF
@@ -555,7 +555,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0031,Nacional-AM,Diego,,,normal,RSSSF
 2005-0031,Nacional-AM,Diego,,,normal,RSSSF
 2005-0031,Nacional-AM,Júnior Negrão,,,normal,RSSSF
-2005-0031,Nacional-AM,Maxwell/OG,,,normal,RSSSF
+2005-0031,Nacional-AM,Maxwell,,,contra,RSSSF
 2005-0031,Sul América,Maranhão,,,normal,RSSSF
 2005-0032,Grêmio Coariense,Sidney,,,normal,RSSSF
 2005-0032,Grêmio Coariense,Sidney,,,normal,RSSSF
@@ -754,7 +754,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0054,América-AM,Jefferson Fofão,32,,normal,RSSSF
 2009-0055,Penarol-AM,Edílson,1,,normal,RSSSF
 2009-0055,Nacional-AM,Biro Gomes,31,,normal,RSSSF
-2009-0055,Nacional-AM,Samir/OG,65,,normal,RSSSF
+2009-0055,Nacional-AM,Samir,65,,contra,RSSSF
 2009-0055,Nacional-AM,Branco,90,,normal,RSSSF
 2009-0056,São Raimundo,Bill,48,,normal,RSSSF
 2009-0056,São Raimundo,Thiago,68,,normal,RSSSF
@@ -780,7 +780,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0067,América-AM,Djalma,71,,normal,RSSSF
 2009-0067,Princesa,Jaílton,17,,normal,RSSSF
 2009-0069,Nacional-AM,Thiago Gaúcho,62,,normal,RSSSF
-2009-0069,América-AM,Thiago Brandão/OG,67,,normal,RSSSF
+2009-0069,América-AM,Thiago Brandão,67,,contra,RSSSF
 2009-0070,América-AM,Guara,49,,normal,RSSSF
 2009-0070,América-AM,Diego,80,,normal,RSSSF
 2009-0070,América-AM,Ronildo,86,,normal,RSSSF
@@ -842,7 +842,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0029,Manaus Compensão,James,1,,normal,RSSSF
 2010-0029,Manaus Compensão,Deurick,34,,normal,RSSSF
 2010-0029,Manaus Compensão,Américo,38,,penalti,RSSSF
-2010-0029,Manaus Compensão,?'p,,,normal,RSSSF
+2010-0029,Manaus Compensão,,,,penalti,RSSSF
 2010-0029,Manaus Compensão,Rogério,83,,normal,RSSSF
 2010-0031,CDC da Amazônia,Joiner,,,normal,RSSSF
 2010-0031,CDC da Amazônia,Joiner,,,normal,RSSSF
@@ -1110,7 +1110,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0059,Princesa,Rogério,5,,normal,RSSSF
 2011-0059,Operário-AM,Renato,42,,normal,RSSSF
 2011-0059,Operário-AM,Toró,67,,normal,RSSSF
-2011-0059,Operário-AM,Bazinho ?p,,,normal,RSSSF
+2011-0059,Operário-AM,Bazinho,,,penalti,RSSSF
 2011-0060,São Raimundo,Nando,,,normal,RSSSF
 2011-0060,São Raimundo,Nando,,,normal,RSSSF
 2011-0060,Operário-AM,Neto,,,normal,RSSSF
@@ -1273,7 +1273,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2012-0080,Penarol-AM,Rondinelle,80,,normal,RSSSF
 2012-0080,Princesa,Dan,12,,normal,RSSSF
 2012-0080,Princesa,Cacau,74,,normal,RSSSF
-2012-0081,Princesa,Neto ??,,,normal,RSSSF
+2012-0081,Princesa,Neto,,,normal,RSSSF
 2012-0081,Princesa,Renato,80,,normal,RSSSF
 2012-0082,Operário-AM,Juninho,73,,penalti,RSSSF
 2012-0083,Rio Negro-AM,Maranhão,54,,normal,RSSSF
@@ -1378,7 +1378,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2013-0011,Penarol-AM,Robemar,30,,normal,RSSSF
 2013-0011,Penarol-AM,Robemar,50,,penalti,RSSSF
 2013-0011,Penarol-AM,Robemar,90,1,normal,RSSSF
-2013-0011,Penarol-AM,Henrique/OG,32,,normal,RSSSF
+2013-0011,Penarol-AM,Henrique,32,,contra,RSSSF
 2013-0011,Penarol-AM,Igor Cearense,66,,normal,RSSSF
 2013-0011,Tarumã,Rodrigão,74,,normal,RSSSF
 2013-0012,Holanda-AM,Tiago Verçosa,20,,normal,RSSSF
@@ -1390,7 +1390,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2013-0013,Sul América,Imperador,68,,normal,RSSSF
 2013-0013,Sul América,Imperador,88,,normal,RSSSF
 2013-0014,Holanda-AM,Léo,50,,normal,RSSSF
-2013-0014,Holanda-AM,Luis Fernando/OG,57,,normal,RSSSF
+2013-0014,Holanda-AM,Luis Fernando,57,,contra,RSSSF
 2013-0014,Holanda-AM,Weverton,68,,normal,RSSSF
 2013-0014,Tarumã,Israel Mineiro,61,,normal,RSSSF
 2013-0015,Princesa,Vinícius,49,,penalti,RSSSF
@@ -1742,7 +1742,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0035,Nacional Borbense,Jefferson,50,,normal,RSSSF
 2015-0036,Iranduba,Lucas Pinheiro,,,normal,RSSSF
 2015-0036,São Raimundo,Ramón,,,normal,RSSSF
-2015-0036,São Raimundo,?,,,normal,RSSSF
+2015-0036,São Raimundo,,,,normal,RSSSF
 2015-0037,Nacional-AM,Hyanthony,53,,normal,RSSSF
 2015-0038,Princesa,Gilson,47,,normal,RSSSF
 2015-0038,Iranduba,Pastor,32,,normal,RSSSF
@@ -1869,7 +1869,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0072,Operário-AM,Toró,16,,normal,RSSSF
 2015-0072,Operário-AM,Haylan,33,,normal,RSSSF
 2015-0072,Operário-AM,Imperador,79,,normal,RSSSF
-2015-0072,Operário-AM,Roson ?,,,normal,RSSSF
+2015-0072,Operário-AM,Roson,,,normal,RSSSF
 2015-0072,Rio Negro-AM,Ronan,,,normal,RSSSF
 2015-0072,Rio Negro-AM,Serginho,45,1,normal,RSSSF
 2015-0072,Rio Negro-AM,Nailson,55,,normal,RSSSF
@@ -1895,7 +1895,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0077,Nacional-AM,Charles,45,3,normal,RSSSF
 2015-0077,Nacional-AM,Thiago Marin,86,,normal,RSSSF
 2015-0078,Operário-AM,Wallace,,,normal,RSSSF
-2015-0078,Iranduba,Carlos Henrique/OG,,,normal,RSSSF
+2015-0078,Iranduba,Carlos Henrique,,,contra,RSSSF
 2015-0078,Iranduba,Rogério,,,normal,RSSSF
 2015-0078,Iranduba,Rogério,,,normal,RSSSF
 2015-0078,Iranduba,Rafael Oliveira,,,normal,RSSSF
@@ -2151,7 +2151,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0025,Manaus FC,Elton,87,,normal,RSSSF
 2017-0025,Holanda-AM,Romarinho,29,,normal,RSSSF
 2017-0025,Holanda-AM,Marinho,74,,penalti,RSSSF
-2017-0026,Fast-AM,Greg/OG,,,normal,RSSSF
+2017-0026,Fast-AM,Greg,,,contra,RSSSF
 2017-0026,Fast-AM,Robinho,77,,normal,RSSSF
 2017-0026,Fast-AM,Cassiano,89,,normal,RSSSF
 2017-0027,Rio Negro-AM,Cristiano,47,,normal,RSSSF

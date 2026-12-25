@@ -4970,9 +4970,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1986-0068,1986,2º Turno,Grupo B,1,1986-04-06,,Íbis,Santo Amaro-PE,3,1,,,,,,,RSSSF Brasil,,,
 1986-0069,1986,2º Turno,Grupo B,2,1986-04-13,,América-PE,Paulistano-PE,0,2,,,,,,,RSSSF Brasil,,,
 1986-0070,1986,2º Turno,Grupo B,2,1986-04-16,,Santo Amaro-PE,Ferroviário do Recife,2,1,,,,,,,RSSSF Brasil,,,
-1986-0071,1986,2º Turno,Grupo B,3,1986-04-20,,Ferroviário do Recife,Paulistano-PE,1,2,,,,,,,RSSSF Brasil,,[2] Match postponed due to lack of police officials in the stadium; rematch probably cancelled. [2] Jogo adiado devido   falta de policiamento no estádio; novo jogo provavelmente cancelado. Round 4 [Apr 23],
-1986-0072,1986,2º Turno,Grupo B,3,1986-04-20,,América-PE,Íbis,2,1,,,,,,,RSSSF Brasil,,,
-1986-0073,1986,2º Turno,Grupo B,3,1986-04-23,,Paulistano-PE,Santo Amaro-PE,4,0,,,,,,,RSSSF Brasil,,,
+1986-0071,1986,2º Turno,Grupo B,3,1986-04-20,,Ferroviário do Recife,Paulistano-PE,1,2,,,,,,,RSSSF Brasil,,[2] Match postponed due to lack of police officials in the stadium; rematch probably cancelled. [2] Jogo adiado devido   falta de policiamento no estádio; novo jogo provavelmente cancelado.,
+1986-0072,1986,2º Turno,Grupo B,4,1986-04-23,,Paulistano-PE,Santo Amaro-PE,4,0,,,,,,,RSSSF Brasil,,,
+1986-0073,1986,2º Turno,Grupo B,4,1986-04-23,,América-PE,Íbis,2,1,,,,,,,RSSSF Brasil,,,
 1986-0074,1986,2º Turno,Grupo B,5,1986-04-26,,América-PE,Santo Amaro-PE,4,2,,,,,,,RSSSF Brasil,,,
 1986-0075,1986,2º Turno,Grupo B,5,1986-04-27,,Ferroviário do Recife,Íbis,4,1,,,,,,,RSSSF Brasil,,,
 1986-0076,1986,2º Turno - Segunda fase,Grupo A,1,1986-05-04,,Náutico,Central,1,2,,,,,,,RSSSF Brasil,,,
@@ -6709,10 +6709,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-0131,1999,Terceira fase - Desempate,,,1999-07-04,,Sport,Náutico,2,2,,,,,,,RSSSF Brasil,ogol:8038893,,
 1999-0132,1999,Final,,,1999-07-08,,Santa Cruz,Sport,2,2,,,,,,,RSSSF Brasil,ogol:8038891,,
 1999-0133,1999,Final,,,1999-07-12,,Sport,Santa Cruz,2,1,,,,,,,RSSSF Brasil,ogol:8038892,,
-2000-0001,2000,Primeira fase,,1,2000-02-06,,Vitória das Tabocas,Unibol Pernambuco,1,1,,,,,,,RSSSF Brasil,ogol:8031853,,
-2000-0002,2000,Primeira fase,,1,2000-02-06,,Porto-PE,Santo Amaro-PE,1,1,,,,,,,RSSSF Brasil,ogol:8031852,,
-2000-0003,2000,Primeira fase,,1,2000-02-07,,Sport,Íbis,3,2,,,,,,,RSSSF Brasil,ogol:8031855,,
-2000-0004,2000,Primeira fase,,1,2000-02-07,,Santa Cruz,Central,2,0,,,,,,,RSSSF Brasil,ogol:8031854,,
+2000-0001,2000,Primeira fase,,1,2000-02-06,,Vitória das Tabocas,Unibol Pernambuco,1,1,,,,,,,RSSSF Brasil,ogol:8031853,,data entre 05/02 e 07/02 (a página dá só o intervalo)
+2000-0002,2000,Primeira fase,,1,2000-02-06,,Porto-PE,Santo Amaro-PE,1,1,,,,,,,RSSSF Brasil,ogol:8031852,,data entre 05/02 e 07/02 (a página dá só o intervalo)
+2000-0003,2000,Primeira fase,,1,2000-02-07,,Sport,Íbis,3,2,,,,,,,RSSSF Brasil,ogol:8031855,,data entre 05/02 e 07/02 (a página dá só o intervalo)
+2000-0004,2000,Primeira fase,,1,2000-02-07,,Santa Cruz,Central,2,0,,,,,,,RSSSF Brasil,ogol:8031854,,data entre 05/02 e 07/02 (a página dá só o intervalo)
 2000-0005,2000,Primeira fase,,2,2000-02-13,,Náutico,Santo Amaro-PE,2,0,,,,,,,RSSSF Brasil,ogol:8031857,,
 2000-0006,2000,Primeira fase,,2,2000-02-13,,Unibol Pernambuco,Santa Cruz,1,1,,,,,,,RSSSF Brasil,ogol:8031859,,
 2000-0007,2000,Primeira fase,,2,2000-02-13,,Porto-PE,Vitória das Tabocas,3,2,,,,,,,RSSSF Brasil,ogol:8031858,,
@@ -6753,12 +6753,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0042,2000,Primeira fase,,9,2000-03-25,,Vitória das Tabocas,Central,0,2,,,,,,,RSSSF Brasil,ogol:8031895,,
 2000-0043,2000,Primeira fase,,9,2000-03-25,,Santo Amaro-PE,Unibol Pernambuco,2,2,,,,,,,RSSSF Brasil,ogol:8031893,,
 2000-0044,2000,Primeira fase,,9,2000-03-25,,Porto-PE,Ferroviário Serra Talhada,1,0,,,,,,,RSSSF Brasil,ogol:8031892,,
-2000-0045,2000,Primeira fase,,1,,,Náutico,Ferroviário Serra Talhada,2,1,,,,,,,RSSSF Brasil,ogol:8031851,,
-2000-0046,2000,Segunda fase,,1,2000-04-01,,Íbis,Sport,0,1,,,,,,,RSSSF Brasil,ogol:8031896,,
-2000-0047,2000,Segunda fase,,1,2000-04-02,,Ferroviário Serra Talhada,Náutico,0,3,,,,,,,RSSSF Brasil,ogol:8031898,,
-2000-0048,2000,Segunda fase,,1,2000-04-02,,Unibol Pernambuco,Vitória das Tabocas,1,2,,,,,,,RSSSF Brasil,ogol:8031900,,
-2000-0049,2000,Segunda fase,,1,2000-04-02,,Santo Amaro-PE,Porto-PE,1,1,,,,,,,RSSSF Brasil,ogol:8031899,,
-2000-0050,2000,Segunda fase,,1,2000-04-02,,Central,Santa Cruz,0,1,,,,,,,RSSSF Brasil,ogol:8031897,,
+2000-0045,2000,Primeira fase,,1,,,Náutico,Ferroviário Serra Talhada,2,1,,,,,,,RSSSF Brasil,ogol:8031851,,data entre 05/02 e 07/02 (a página dá só o intervalo)
+2000-0046,2000,Segunda fase,,1,2000-04-01,,Íbis,Sport,0,1,,,,,,,RSSSF Brasil,ogol:8031896,,data entre 01/04 e 03/04 (a página dá só o intervalo)
+2000-0047,2000,Segunda fase,,1,2000-04-02,,Ferroviário Serra Talhada,Náutico,0,3,,,,,,,RSSSF Brasil,ogol:8031898,,data entre 01/04 e 03/04 (a página dá só o intervalo)
+2000-0048,2000,Segunda fase,,1,2000-04-02,,Unibol Pernambuco,Vitória das Tabocas,1,2,,,,,,,RSSSF Brasil,ogol:8031900,,data entre 01/04 e 03/04 (a página dá só o intervalo)
+2000-0049,2000,Segunda fase,,1,2000-04-02,,Santo Amaro-PE,Porto-PE,1,1,,,,,,,RSSSF Brasil,ogol:8031899,,data entre 01/04 e 03/04 (a página dá só o intervalo)
+2000-0050,2000,Segunda fase,,1,2000-04-02,,Central,Santa Cruz,0,1,,,,,,,RSSSF Brasil,ogol:8031897,,data entre 01/04 e 03/04 (a página dá só o intervalo)
 2000-0051,2000,Segunda fase,,2,2000-04-05,,Vitória das Tabocas,Porto-PE,1,1,,,,,,,RSSSF Brasil,ogol:8031904,,
 2000-0052,2000,Segunda fase,,2,2000-04-05,,Ferroviário Serra Talhada,Íbis,1,1,,,,,,,RSSSF Brasil,ogol:8031901,,
 2000-0053,2000,Segunda fase,,2,2000-04-05,,Sport,Central,3,0,,,,,,,RSSSF Brasil,ogol:8031903,,
@@ -6850,11 +6850,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0018,2001,Primeira fase,,4,2001-02-17,,Sport,Ferroviário Serra Talhada,5,0,,,,,,,RSSSF Brasil,ogol:8031739,,
 2001-0019,2001,Primeira fase,,4,2001-02-19,,Santa Cruz,Náutico,2,1,,,,,,,RSSSF Brasil,ogol:8031740,,
 2001-0020,2001,Primeira fase,,2,2001-02-24,,Ferroviário Serra Talhada,Santa Cruz,0,1,,,,,,,RSSSF Brasil,ogol:8031741,,
-2001-0021,2001,Primeira fase,,5,2001-03-05,,Náutico,AGA,1,0,,,,,,,RSSSF Brasil,ogol:8031742,,
-2001-0022,2001,Primeira fase,,5,2001-03-05,,Central,Sport,1,2,,,,,,,RSSSF Brasil,ogol:8031743,,
-2001-0023,2001,Primeira fase,,5,2001-03-05,,Ferroviário Serra Talhada,Santo Amaro-PE,1,3,,,,,,,RSSSF Brasil,ogol:8031744,,
-2001-0024,2001,Primeira fase,,5,2001-03-05,,Porto-PE,Vitória das Tabocas,1,0,,,,,,,RSSSF Brasil,ogol:8031745,,
-2001-0025,2001,Primeira fase,,5,2001-03-05,,Centro Limoeirense,Santa Cruz,0,2,,,,,,,RSSSF Brasil,ogol:8031746,,
+2001-0021,2001,Primeira fase,,5,2001-03-05,,Náutico,AGA,1,0,,,,,,,RSSSF Brasil,ogol:8031742,,data entre 04/03 e 05/03 (a página dá só o intervalo)
+2001-0022,2001,Primeira fase,,5,2001-03-05,,Central,Sport,1,2,,,,,,,RSSSF Brasil,ogol:8031743,,data entre 04/03 e 05/03 (a página dá só o intervalo)
+2001-0023,2001,Primeira fase,,5,2001-03-05,,Ferroviário Serra Talhada,Santo Amaro-PE,1,3,,,,,,,RSSSF Brasil,ogol:8031744,,data entre 04/03 e 05/03 (a página dá só o intervalo)
+2001-0024,2001,Primeira fase,,5,2001-03-05,,Porto-PE,Vitória das Tabocas,1,0,,,,,,,RSSSF Brasil,ogol:8031745,,data entre 04/03 e 05/03 (a página dá só o intervalo)
+2001-0025,2001,Primeira fase,,5,2001-03-05,,Centro Limoeirense,Santa Cruz,0,2,,,,,,,RSSSF Brasil,ogol:8031746,,data entre 04/03 e 05/03 (a página dá só o intervalo)
 2001-0026,2001,Primeira fase,,6,2001-03-08,,Santa Cruz,Vitória das Tabocas,4,0,,,,,,,RSSSF Brasil,ogol:8031747,,
 2001-0027,2001,Primeira fase,,6,2001-03-08,,Sport,Santo Amaro-PE,3,1,,,,,,,RSSSF Brasil,ogol:8031748,,
 2001-0028,2001,Primeira fase,,6,2001-03-08,,AGA,Centro Limoeirense,1,2,,,,,,,RSSSF Brasil,ogol:8031749,,

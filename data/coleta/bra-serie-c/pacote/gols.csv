@@ -246,7 +246,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0169,Caxias,Émerson,62,,normal,RSSSF
 1999-0169,Caxias,Jajá,70,,normal,RSSSF
 1999-0169,Figueirense,Aldrovani,23,,normal,RSSSF
-1999-0172,América-SP,?,,,normal,RSSSF
+1999-0172,América-SP,,,,normal,RSSSF
 1999-0172,Rio Branco-PR,Hermínio,,,normal,RSSSF
 1999-0172,Rio Branco-PR,Sabiá,,,normal,RSSSF
 1999-0172,Rio Branco-PR,Cremer,,,normal,RSSSF
@@ -484,7 +484,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0204,Ferroviário-CE,Adailton,73,,normal,RSSSF
 2003-0205,Campinense,Neto,,,normal,RSSSF
 2003-0207,Campinense,Neto,,,normal,RSSSF
-2003-0207,Campinense,?,,,normal,RSSSF
+2003-0207,Campinense,,,,normal,RSSSF
 2003-0208,Campinense,Neto,,,normal,RSSSF
 2003-0208,ABC,Cris,,,normal,RSSSF
 2003-0208,ABC,Cris,,,normal,RSSSF
@@ -643,7 +643,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0004,Tuna Luso,Tote,72,,normal,RSSSF
 2006-0004,Tuna Luso,Sinésio,74,,penalti,RSSSF
 2006-0004,Tuna Luso,Ralison,80,,normal,RSSSF
-2006-0020,América-RJ,?,,,normal,RSSSF
+2006-0020,América-RJ,,,,normal,RSSSF
 2006-0020,Vitória-ES,Everton Kempes,,,normal,RSSSF
 2006-0025,América-MG,Euller,82,,normal,RSSSF
 2006-0025,América-MG,Helton Fabrício,84,,normal,RSSSF

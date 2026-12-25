@@ -18,15 +18,15 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 | Ano | Fontes | Clubes | Jogos (ogol) | Gols | Gols c/ autor | Tabelas ok / div. | Campeão | Classificação |
 |---|---|---|---|---|---|---|---|---|
-| 1905 | RSSSF + ogol | 4 | 12 (12) | 36 | 0 | 2 / 0 | Internacional de Cricket | RSSSF (classificação geral publicada) |
-| 1906 | RSSSF + ogol | 5 | 15 (12) | 36 | 0 | 0 / 2 | São Salvador-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1907 | RSSSF + ogol | 4 | 12 (12) | 43 | 0 | 2 / 0 | São Salvador-BA | RSSSF (classificação geral publicada) |
-| 1908 | RSSSF | 3 | 6 (0) | 10 | 6 | 0 / 2 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1909 | RSSSF | 3 | 6 (0) | 10 | 0 | 2 / 0 | Vitória | RSSSF (classificação geral publicada) |
-| 1910 | RSSSF | 4 | 12 (0) | 24 | 0 | 2 / 0 | Santos Dumont | RSSSF (classificação geral publicada) |
-| 1911 | RSSSF | 5 | 20 (0) | 71 | 0 | 0 / 2 | Sport Club Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1912 | RSSSF | 5 | 13 (0) | 34 | 0 | 0 / 2 | Santos Dumont | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1913 | RSSSF | 4 | 12 (0) | 32 | 0 | 2 / 0 | Fluminense de Salvador | RSSSF (classificação geral publicada) |
+| 1905 | RSSSF + ogol | 4 | 12 (12) | 36 | 0 | 1 / 0 | Internacional de Cricket | RSSSF (classificação geral publicada) |
+| 1906 | RSSSF + ogol | 5 | 15 (12) | 36 | 0 | 0 / 1 | São Salvador-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1907 | RSSSF + ogol | 4 | 12 (12) | 43 | 0 | 1 / 0 | São Salvador-BA | RSSSF (classificação geral publicada) |
+| 1908 | RSSSF | 3 | 6 (0) | 10 | 6 | 0 / 1 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1909 | RSSSF | 3 | 6 (0) | 10 | 0 | 1 / 0 | Vitória | RSSSF (classificação geral publicada) |
+| 1910 | RSSSF | 4 | 12 (0) | 24 | 0 | 1 / 0 | Santos Dumont | RSSSF (classificação geral publicada) |
+| 1911 | RSSSF | 5 | 20 (0) | 71 | 0 | 0 / 1 | Sport Club Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1912 | RSSSF | 5 | 13 (0) | 34 | 0 | 0 / 1 | Santos Dumont | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1913 | RSSSF | 4 | 12 (0) | 32 | 0 | 1 / 0 | Fluminense de Salvador | RSSSF (classificação geral publicada) |
 | 1914 | RSSSF | 5 | 19 (0) | 27 | 0 | 0 / 1 | Internacional de Cricket | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1915 | RSSSF | 5 | 20 (0) | 38 | 0 | 1 / 0 | Fluminense de Salvador | RSSSF (classificação geral publicada) |
 | 1916 | RSSSF | 5 | 20 (0) | 62 | 0 | 1 / 0 | República-BA | RSSSF (classificação geral publicada) |
@@ -118,12 +118,12 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2002 | RSSSF + ogol | 12 | 105 (74) | 299 | 193 | 0 / 2 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2003 | RSSSF + ogol | 13 | 58 (58) | 163 | 61 | 3 / 0 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2004 | RSSSF + ogol | 13 | 58 (58) | 153 | 52 | 2 / 1 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2005 | RSSSF + ogol | 13 | 68 (68) | 186 | 0 | 4 / 2 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2005 | RSSSF + ogol | 13 | 68 (68) | 186 | 0 | 2 / 1 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2006 | RSSSF + ogol | 12 | 162 (162) | 515 | 0 | 1 / 5 | Colo Colo-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2007 | RSSSF + ogol | 12 | 144 (144) | 460 | 0 | 1 / 2 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2008 | RSSSF + ogol | 12 | 144 (144) | 428 | 0 | 5 / 0 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2008 | RSSSF + ogol | 12 | 144 (144) | 428 | 0 | 3 / 0 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2009 | RSSSF + ogol | 12 | 138 (138) | 392 | 284 | 1 / 0 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2010 | RSSSF + ogol | 12 | 114 (114) | 319 | 282 | 6 / 1 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2010 | RSSSF + ogol | 12 | 114 (114) | 319 | 282 | 4 / 1 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2011 | RSSSF + ogol | 12 | 114 (114) | 316 | 7 | 6 / 0 | Bahia de Feira | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2012 | RSSSF + ogol | 12 | 140 (140) | 405 | 313 | 1 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2013 | RSSSF + ogol | 12 | 76 (76) | 188 | 119 | 4 / 0 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -134,9 +134,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2018 | RSSSF + ogol | 10 | 51 (51) | 135 | 135 | 3 / 1 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2019 | RSSSF + ogol | 10 | 51 (51) | 142 | 142 | 4 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2020 | RSSSF + ogol | 10 | 51 (51) | 141 | 141 | 4 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2021 | RSSSF + ogol | 10 | 51 (51) | 111 | 111 | 3 / 0 | Atlético-BA | RSSSF (classificação geral publicada) |
+| 2021 | RSSSF + ogol | 10 | 51 (51) | 111 | 111 | 2 / 0 | Atlético-BA | RSSSF (classificação geral publicada) |
 | 2022 | ogol | 10 | 51 (51) | 110 | 0 | 0 / 0 | Atlético-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2023 | RSSSF + ogol | 10 | 51 (51) | 113 | 113 | 3 / 0 | Bahia | RSSSF (classificação geral publicada) |
+| 2023 | RSSSF + ogol | 10 | 51 (51) | 113 | 113 | 2 / 0 | Bahia | RSSSF (classificação geral publicada) |
 | 2024 | RSSSF + ogol | 10 | 51 (51) | 134 | 121 | 4 / 0 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2025 | RSSSF + ogol | 10 | 50 (51) | 116 | 37 | 1 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2026 | ogol | 10 | 48 (48) | 123 | 0 | 0 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -149,9 +149,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1906
 
-- tabela publicada x jogos — Fase única / -: São Salvador-BA tabela [6, 5, 1, 0, 11, 0] jogos [7, 6, 1, 0, 12, 0] — a tabela conta 6 jogos e as fontes trazem 7
-- tabela publicada x jogos — Fase única / -: Vitória tabela [6, 3, 1, 2, 16, 3] jogos [7, 4, 1, 2, 18, 4] — a tabela conta 6 jogos e as fontes trazem 7
-- tabela publicada x jogos — Fase única / -: Bahiano tabela [6, 0, 2, 4, 0, 17] jogos [7, 0, 2, 5, 0, 21] — a tabela conta 6 jogos e as fontes trazem 7
 - tabela publicada x jogos — Fase única / -: São Salvador-BA tabela [6, 5, 1, 0, 11, 0] jogos [7, 6, 1, 0, 12, 0] — a tabela conta 6 jogos e as fontes trazem 7
 - tabela publicada x jogos — Fase única / -: Vitória tabela [6, 3, 1, 2, 16, 3] jogos [7, 4, 1, 2, 18, 4] — a tabela conta 6 jogos e as fontes trazem 7
 - tabela publicada x jogos — Fase única / -: Bahiano tabela [6, 0, 2, 4, 0, 17] jogos [7, 0, 2, 5, 0, 21] — a tabela conta 6 jogos e as fontes trazem 7
@@ -173,9 +170,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1908
 
-- tabela publicada x jogos — Fase única / -: Vitória tabela [4, 4, 0, 0, 6, 1] jogos [4, 4, 0, 0, 5, 1] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase única / -: Santos Dumont tabela [4, 2, 0, 2, 6, 4] jogos [4, 2, 0, 2, 5, 4] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase única / -: São Salvador-BA tabela [4, 0, 0, 4, 0, 7] jogos [4, 0, 0, 4, 0, 5] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase única / -: Vitória tabela [4, 4, 0, 0, 6, 1] jogos [4, 4, 0, 0, 5, 1] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase única / -: Santos Dumont tabela [4, 2, 0, 2, 6, 4] jogos [4, 2, 0, 2, 5, 4] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase única / -: São Salvador-BA tabela [4, 0, 0, 4, 0, 7] jogos [4, 0, 0, 4, 0, 5] — há jogo do clube sem conferência no ogol
@@ -209,7 +203,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 1911
 
 - tabela publicada x jogos — Fase única / -: Vitória tabela [8, 5, 1, 2, 15, 18] jogos [8, 5, 1, 2, 15, 8] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase única / -: Vitória tabela [8, 5, 1, 2, 15, 18] jogos [8, 5, 1, 2, 15, 8] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Rio Vermelho
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Santos Dumont
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): São Salvador
@@ -221,9 +214,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1912
 
-- tabela publicada x jogos — Fase única / -: Santos Dumont tabela [4, 3, 1, 0, 4, 1] jogos [6, 5, 1, 0, 7, 2] — a tabela conta 4 jogos e as fontes trazem 6
-- tabela publicada x jogos — Fase única / -: Vitória tabela [4, 2, 1, 1, 8, 4] jogos [6, 3, 1, 2, 14, 9] — a tabela conta 4 jogos e as fontes trazem 6
-- tabela publicada x jogos — Fase única / -: São Salvador-BA tabela [4, 0, 0, 4, 2, 9] jogos [6, 0, 0, 6, 2, 11] — a tabela conta 4 jogos e as fontes trazem 6
 - tabela publicada x jogos — Fase única / -: Santos Dumont tabela [4, 3, 1, 0, 4, 1] jogos [6, 5, 1, 0, 7, 2] — a tabela conta 4 jogos e as fontes trazem 6
 - tabela publicada x jogos — Fase única / -: Vitória tabela [4, 2, 1, 1, 8, 4] jogos [6, 3, 1, 2, 14, 9] — a tabela conta 4 jogos e as fontes trazem 6
 - tabela publicada x jogos — Fase única / -: São Salvador-BA tabela [4, 0, 0, 4, 2, 9] jogos [6, 0, 0, 6, 2, 11] — a tabela conta 4 jogos e as fontes trazem 6
@@ -1742,7 +1732,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2005
 
-- tabela publicada x jogos — Primeira fase / Grupo A: Atlético-BA tabela [8, 4, 0, 4, 9, 11] jogos [8, 4, 0, 4, 9, 9] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / Grupo A: Atlético-BA tabela [8, 4, 0, 4, 9, 11] jogos [8, 4, 0, 4, 9, 9] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Juazeiro 2-2 Bahia: RSSSF 2005-03-26, ogol 2005-01-26; fica a da RSSSF
 - datas_corrigidas.csv: Juazeiro x Bahia achado pelo confronto e o placar (data no pacote 2005-03-26, na linha 2005-01-26) -> 2005-03-26

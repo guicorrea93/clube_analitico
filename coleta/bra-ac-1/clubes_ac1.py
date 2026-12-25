@@ -159,6 +159,11 @@ def _no_banco(f: dict) -> str | None:
     nomes = {f["curto"], *f["nomes_ogol"]}
     ks = {chave(n) for n in nomes} | {chave(f.get("nome_completo") or "")}
     cands = [n for n, c in banco().items() if c["uf"] == uf and c["chaves"] & ks]
+    # o "(Cidade)" da coleta contra o "-UF" do banco ("Santa Cruz (Estância)" x "Santa Cruz-SE", da Taça Brasil): o nome
+    # sem a cidade, quando a cidade do banco é a mesma (revisão de 23/12, item 9, BRSE1-001)
+    if not cands and (mc := re.match(r"^(.*?)\s*\(([^)]{3,})\)$", f["curto"])):
+        cands = [n for n, c in banco().items() if c["uf"] == uf and chave(mc[1]) in c["chaves"]
+                 and norm(c["cidade"] or "") == norm(mc[2])]
     if len(cands) == 1:
         return cands[0]
     if len(cands) > 1:   # mais de um com a mesma chave na UF: fica o de nome igual a um nome do ogol

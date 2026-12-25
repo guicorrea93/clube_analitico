@@ -5,10 +5,10 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 98, de 1919 a 2026; sem nenhum jogo: 1928, 1935, 1936, 1937, 1938, 1939, 1940, 1941, 1942, 1943, 1944, 1945, 1952, 1953, 1954, 1955, 1956, 1959, 1960, 1961, 1962 Territorial, 1962 Estadual, 1963, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1974, 1975, 1977, 1979, 1981, 1982, 1983, 1985, 1986, 1987.
-- **Jogos:** 1764; **gols:** 6043; **gols com autor:** 2395 (40%); **cartões:** 0.
-- **Clubes:** 38; **artilheiros:** 38 temporadas com artilheiro (47 linhas, com empates).
+- **Jogos:** 1764; **gols:** 6043; **gols com autor:** 2452 (41%); **cartões:** 0.
+- **Clubes:** 38; **artilheiros:** 37 temporadas com artilheiro (44 linhas, com empates).
 - **Classificação final:** 56 temporadas; **rodada a rodada:** 18 temporadas.
-- **Tabelas publicadas guardadas para conferência:** 657 linhas.
+- **Tabelas publicadas guardadas para conferência:** 546 linhas.
 - **No banco (`db/futebol.db`):** não.
 - **Observação da competição:** 1ª divisão do Acre, de 1919 a 2026. 1919-1988: era amadora (1919 e 1920, o Campeonato Riobranquense; a Liga Acriana de Esportes Terrestres até 1946 e a Federação Acriana de Desportos depois); profissional desde 1989. Em 1962, duas edições: o último campeonato do Território e o primeiro do Estado. Edições sem página da RSSSF e sem jogos no ogol nem no Futebol Nacional entram só com campeão e vice.
 
@@ -22,7 +22,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 102 tabelas fecham com os jogos e 11 divergem (cada divergência é explicada no relatório, na temporada).
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 87 tabelas fecham com os jogos e 9 divergem (cada divergência é explicada no relatório, na temporada).
 - Temporadas com alguma tabela divergente: 1957, 1976, 1996, 2001, 2004, 2012.
 - Temporadas sem tabela para conferir: 1919, 1920, 1928, 1935, 1936, 1937, 1938, 1939, 1940, 1941, 1942, 1943, 1944, 1945, 1949, 1950, 1952, 1953, 1954, 1955, 1956, 1958, 1959, 1960, 1961, 1962 Territorial, 1962 Estadual, 1963, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1985, 1986, 1987, 1988, 1992, 1993, 1994, 2009, 2016, 2022, 2024, 2025.
 - Temporadas com menos jogos do que o ogol: nenhuma.
@@ -37,11 +37,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1920s | 12 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1930s | 3 | 100% | 0% | 100% | 0% | 0% | 0% | 64% | 0.0 |
 | 1940s | 42 | 98% | 0% | 21% | 0% | 0% | 0% | 7% | 0.0 |
-| 1950s | 88 | 83% | 0% | 0% | 0% | 0% | 0% | 42% | 0.0 |
+| 1950s | 88 | 83% | 0% | 0% | 0% | 0% | 0% | 45% | 0.0 |
 | 1970s | 46 | 98% | 0% | 89% | 0% | 0% | 0% | 2% | 0.0 |
 | 1980s | 63 | 92% | 0% | 37% | 0% | 0% | 0% | 1% | 0.0 |
 | 1990s | 301 | 97% | 0% | 39% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 393 | 100% | 13% | 48% | 0% | 0% | 0% | 32% | 0.0 |
+| 2000s | 393 | 100% | 13% | 48% | 0% | 0% | 0% | 35% | 0.0 |
 | 2010s | 540 | 100% | 53% | 61% | 0% | 0% | 0% | 56% | 0.0 |
 | 2020s | 272 | 100% | 59% | 29% | 0% | 0% | 0% | 85% | 0.0 |
 

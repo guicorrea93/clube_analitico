@@ -8,7 +8,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 - **Jogos:** 6032; **gols:** 14524; **gols com autor:** 11255 (77%); **cartões:** 0.
 - **Clubes:** 333; **artilheiros:** 18 temporadas com artilheiro (23 linhas, com empates).
 - **Classificação final:** 18 temporadas; **rodada a rodada:** 0 temporadas.
-- **Tabelas publicadas guardadas para conferência:** 1543 linhas.
+- **Tabelas publicadas guardadas para conferência:** 1467 linhas.
 - **No banco (`db/futebol.db`):** sim (18 edições, 6032 jogos).
 - **Observação da competição:** Quarta divisão nacional, disputada desde 2009.
 
@@ -20,7 +20,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 426 tabelas fecham com os jogos e 9 divergem (cada divergência é explicada no relatório, na temporada).
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 409 tabelas fecham com os jogos e 9 divergem (cada divergência é explicada no relatório, na temporada).
 - Temporadas com alguma tabela divergente: 2009, 2010, 2014, 2020, 2024.
 - Temporadas sem tabela para conferir: 2021, 2023, 2026.
 - Temporadas com menos jogos do que o ogol: nenhuma.

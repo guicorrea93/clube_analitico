@@ -17628,9 +17628,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-0001,1998,Primeira fase,Grupo 1,,1998-01-18,,Ituano,Portuguesa,3,1,,,,,,,RSSSF Brasil,ogol:2535416,,
 1998-0002,1998,Primeira fase,Grupo 1,,1998-01-18,,Portuguesa Santista,União São João,3,0,,,,,,,RSSSF Brasil,ogol:2535417,,
 1998-0003,1998,Primeira fase,Grupo 1,,1998-01-18,,São José-SP,Juventus-SP,3,2,,,,,,,RSSSF Brasil,ogol:2535418,,
-1998-0004,1998,Primeira fase,Grupo 1,,1998-01-20,,Portuguesa,São José-SP,2,1,,,,,,,RSSSF Brasil,ogol:2535419,,
-1998-0005,1998,Primeira fase,Grupo 1,,1998-01-20,,União São João,Ituano,1,1,,,,,,,RSSSF Brasil,ogol:2535420,,
-1998-0006,1998,Primeira fase,Grupo 1,,1998-01-20,,Juventus-SP,Portuguesa Santista,4,1,,,,,,,RSSSF Brasil,ogol:2535421,,
+1998-0004,1998,Primeira fase,Grupo 1,,1998-01-20,,Portuguesa,São José-SP,2,1,,,,,,,RSSSF Brasil,ogol:2535419,,data entre 20/01 e 22/01 (a página dá só o intervalo)
+1998-0005,1998,Primeira fase,Grupo 1,,1998-01-20,,União São João,Ituano,1,1,,,,,,,RSSSF Brasil,ogol:2535420,,data entre 20/01 e 22/01 (a página dá só o intervalo)
+1998-0006,1998,Primeira fase,Grupo 1,,1998-01-20,,Juventus-SP,Portuguesa Santista,4,1,,,,,,,RSSSF Brasil,ogol:2535421,,data entre 20/01 e 22/01 (a página dá só o intervalo)
 1998-0007,1998,Primeira fase,Grupo 1,,1998-01-24,,São José-SP,União São João,2,0,,,,,,,RSSSF Brasil,ogol:2535422,,
 1998-0008,1998,Primeira fase,Grupo 1,,1998-01-24,,Ituano,Portuguesa Santista,1,2,,,,,,,RSSSF Brasil,ogol:2535423,,
 1998-0009,1998,Primeira fase,Grupo 1,,1998-01-24,,Juventus-SP,Portuguesa,1,0,,,,,,,RSSSF Brasil,ogol:2535424,,
@@ -17658,9 +17658,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-0031,1998,Primeira fase,Grupo 2,,1998-01-18,,Inter de Limeira,Araçatuba,0,0,,,,,,,RSSSF Brasil,ogol:2535446,,
 1998-0032,1998,Primeira fase,Grupo 2,,1998-01-18,,Mogi Mirim,Rio Branco-SP,1,2,,,,,,,RSSSF Brasil,ogol:2535447,,
 1998-0033,1998,Primeira fase,Grupo 2,,1998-01-18,,Matonense,Guarani,1,1,,,,,,,RSSSF Brasil,ogol:2535448,,
-1998-0034,1998,Primeira fase,Grupo 2,,1998-01-20,,Guarani,Mogi Mirim,3,1,,,,,,,RSSSF Brasil,ogol:2535449,,
-1998-0035,1998,Primeira fase,Grupo 2,,1998-01-20,,Araçatuba,Matonense,2,3,,,,,,,RSSSF Brasil,ogol:2535450,,
-1998-0036,1998,Primeira fase,Grupo 2,,1998-01-20,,Rio Branco-SP,Inter de Limeira,1,1,,,,,,,RSSSF Brasil,ogol:2535451,,
+1998-0034,1998,Primeira fase,Grupo 2,,1998-01-20,,Guarani,Mogi Mirim,3,1,,,,,,,RSSSF Brasil,ogol:2535449,,data entre 20/01 e 22/01 (a página dá só o intervalo)
+1998-0035,1998,Primeira fase,Grupo 2,,1998-01-20,,Araçatuba,Matonense,2,3,,,,,,,RSSSF Brasil,ogol:2535450,,data entre 20/01 e 22/01 (a página dá só o intervalo)
+1998-0036,1998,Primeira fase,Grupo 2,,1998-01-20,,Rio Branco-SP,Inter de Limeira,1,1,,,,,,,RSSSF Brasil,ogol:2535451,,data entre 20/01 e 22/01 (a página dá só o intervalo)
 1998-0037,1998,Primeira fase,Grupo 2,,1998-01-24,,Matonense,Rio Branco-SP,2,2,,,,,,,RSSSF Brasil,ogol:2535452,,
 1998-0038,1998,Primeira fase,Grupo 2,,1998-01-24,,Inter de Limeira,Mogi Mirim,2,2,,,,,,,RSSSF Brasil,ogol:2535453,,
 1998-0039,1998,Primeira fase,Grupo 2,,1998-01-24,,Guarani,Araçatuba,1,1,,,,,,,RSSSF Brasil,ogol:2535454,,
@@ -17688,24 +17688,24 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-0061,1998,Segunda fase,Grupo 3,,1998-03-07,,Guarani,Palmeiras,2,2,,,,,,,RSSSF Brasil,ogol:2535476,,
 1998-0062,1998,Segunda fase,Grupo 3,,1998-03-07,,Corinthians,Ituano,1,1,,,,,,,RSSSF Brasil,ogol:2535477,,
 1998-0063,1998,Segunda fase,Grupo 3,,1998-03-07,,União São João,Mogi Mirim,2,1,,,,,,,RSSSF Brasil,ogol:2535478,,
-1998-0064,1998,Segunda fase,Grupo 3,,1998-03-10,,Ituano,Guarani,2,1,,,,,,,RSSSF Brasil,ogol:2535479,,
-1998-0065,1998,Segunda fase,Grupo 3,,1998-03-10,,Mogi Mirim,Corinthians,0,1,,,,,,,RSSSF Brasil,ogol:2535480,,
-1998-0066,1998,Segunda fase,Grupo 3,,1998-03-10,,Palmeiras,União São João,3,1,,,,,,,RSSSF Brasil,ogol:2535481,,
+1998-0064,1998,Segunda fase,Grupo 3,,1998-03-10,,Ituano,Guarani,2,1,,,,,,,RSSSF Brasil,ogol:2535479,,data entre 10/03 e 12/03 (a página dá só o intervalo)
+1998-0065,1998,Segunda fase,Grupo 3,,1998-03-10,,Mogi Mirim,Corinthians,0,1,,,,,,,RSSSF Brasil,ogol:2535480,,data entre 10/03 e 12/03 (a página dá só o intervalo)
+1998-0066,1998,Segunda fase,Grupo 3,,1998-03-10,,Palmeiras,União São João,3,1,,,,,,,RSSSF Brasil,ogol:2535481,,data entre 10/03 e 12/03 (a página dá só o intervalo)
 1998-0067,1998,Segunda fase,Grupo 3,,1998-03-14,,União São João,Guarani,0,4,,,,,,,RSSSF Brasil,ogol:2535482,,
 1998-0068,1998,Segunda fase,Grupo 3,,1998-03-14,,Ituano,Mogi Mirim,1,1,,,,,,,RSSSF Brasil,ogol:2535483,,
 1998-0069,1998,Segunda fase,Grupo 3,,1998-03-14,,Corinthians,Palmeiras,1,1,,,,,,,RSSSF Brasil,ogol:2535484,,
-1998-0070,1998,Segunda fase,Grupo 3,,1998-03-17,,União São João,Ituano,0,2,,,,,,,RSSSF Brasil,ogol:2535485,,
-1998-0071,1998,Segunda fase,Grupo 3,,1998-03-17,,Palmeiras,Mogi Mirim,1,4,,,,,,,RSSSF Brasil,ogol:2535486,,
-1998-0072,1998,Segunda fase,Grupo 3,,1998-03-17,,Guarani,Corinthians,1,1,,,,,,,RSSSF Brasil,ogol:2535487,,
+1998-0070,1998,Segunda fase,Grupo 3,,1998-03-17,,União São João,Ituano,0,2,,,,,,,RSSSF Brasil,ogol:2535485,,data entre 17/03 e 19/03 (a página dá só o intervalo)
+1998-0071,1998,Segunda fase,Grupo 3,,1998-03-17,,Palmeiras,Mogi Mirim,1,4,,,,,,,RSSSF Brasil,ogol:2535486,,data entre 17/03 e 19/03 (a página dá só o intervalo)
+1998-0072,1998,Segunda fase,Grupo 3,,1998-03-17,,Guarani,Corinthians,1,1,,,,,,,RSSSF Brasil,ogol:2535487,,data entre 17/03 e 19/03 (a página dá só o intervalo)
 1998-0073,1998,Segunda fase,Grupo 3,,1998-03-21,,Corinthians,União São João,1,0,,,,,,,RSSSF Brasil,ogol:2535488,,
 1998-0074,1998,Segunda fase,Grupo 3,,1998-03-21,,Mogi Mirim,Guarani,3,4,,,,,,,RSSSF Brasil,ogol:2535489,,
 1998-0075,1998,Segunda fase,Grupo 3,,1998-03-21,,Ituano,Palmeiras,2,2,,,,,,,RSSSF Brasil,ogol:2535490,,
 1998-0076,1998,Segunda fase,Grupo 3,,1998-03-28,,Ituano,Corinthians,2,3,,,,,,,RSSSF Brasil,ogol:2535491,,
 1998-0077,1998,Segunda fase,Grupo 3,,1998-03-28,,Mogi Mirim,União São João,3,0,,,,,,,RSSSF Brasil,ogol:2535492,,
 1998-0078,1998,Segunda fase,Grupo 3,,1998-03-28,,Palmeiras,Guarani,2,1,,,,,,,RSSSF Brasil,ogol:2535493,,
-1998-0079,1998,Segunda fase,Grupo 3,,1998-03-31,,União São João,Palmeiras,2,3,,,,,,,RSSSF Brasil,ogol:2535494,,
-1998-0080,1998,Segunda fase,Grupo 3,,1998-03-31,,Guarani,Ituano,2,0,,,,,,,RSSSF Brasil,ogol:2535495,,
-1998-0081,1998,Segunda fase,Grupo 3,,1998-03-31,,Corinthians,Mogi Mirim,5,2,,,,,,,RSSSF Brasil,ogol:2535496,,
+1998-0079,1998,Segunda fase,Grupo 3,,1998-03-31,,União São João,Palmeiras,2,3,,,,,,,RSSSF Brasil,ogol:2535494,,data entre 31/03 e 02/04 (a página dá só o intervalo)
+1998-0080,1998,Segunda fase,Grupo 3,,1998-03-31,,Guarani,Ituano,2,0,,,,,,,RSSSF Brasil,ogol:2535495,,data entre 31/03 e 02/04 (a página dá só o intervalo)
+1998-0081,1998,Segunda fase,Grupo 3,,1998-03-31,,Corinthians,Mogi Mirim,5,2,,,,,,,RSSSF Brasil,ogol:2535496,,data entre 31/03 e 02/04 (a página dá só o intervalo)
 1998-0082,1998,Segunda fase,Grupo 3,,1998-04-04,,Palmeiras,Corinthians,1,1,,,,,,,RSSSF Brasil,ogol:2535497,,
 1998-0083,1998,Segunda fase,Grupo 3,,1998-04-04,,Mogi Mirim,Ituano,2,1,,,,,,,RSSSF Brasil,ogol:2535498,,
 1998-0084,1998,Segunda fase,Grupo 3,,1998-04-04,,Guarani,União São João,2,1,,,,,,,RSSSF Brasil,ogol:2535499,,
@@ -17718,24 +17718,24 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-0091,1998,Segunda fase,Grupo 4,,1998-03-07,,Santos,São Paulo,2,3,,,,,,,RSSSF Brasil,ogol:2535507,,
 1998-0092,1998,Segunda fase,Grupo 4,,1998-03-07,,Rio Branco-SP,Portuguesa,2,2,,,,,,,RSSSF Brasil,ogol:2535508,,
 1998-0093,1998,Segunda fase,Grupo 4,,1998-03-07,,Matonense,São José-SP,1,1,,,,,,,RSSSF Brasil,ogol:2535509,,
-1998-0094,1998,Segunda fase,Grupo 4,,1998-03-10,,São Paulo,Rio Branco-SP,5,0,,,,,,,RSSSF Brasil,ogol:2535510,,
-1998-0095,1998,Segunda fase,Grupo 4,,1998-03-10,,Portuguesa,Matonense,3,2,,,,,,,RSSSF Brasil,ogol:2535511,,
-1998-0096,1998,Segunda fase,Grupo 4,,1998-03-10,,São José-SP,Santos,1,1,,,,,,,RSSSF Brasil,ogol:2535512,,
+1998-0094,1998,Segunda fase,Grupo 4,,1998-03-10,,São Paulo,Rio Branco-SP,5,0,,,,,,,RSSSF Brasil,ogol:2535510,,data entre 10/03 e 12/03 (a página dá só o intervalo)
+1998-0095,1998,Segunda fase,Grupo 4,,1998-03-10,,Portuguesa,Matonense,3,2,,,,,,,RSSSF Brasil,ogol:2535511,,data entre 10/03 e 12/03 (a página dá só o intervalo)
+1998-0096,1998,Segunda fase,Grupo 4,,1998-03-10,,São José-SP,Santos,1,1,,,,,,,RSSSF Brasil,ogol:2535512,,data entre 10/03 e 12/03 (a página dá só o intervalo)
 1998-0097,1998,Segunda fase,Grupo 4,,1998-03-14,,Rio Branco-SP,Santos,2,1,,,,,,,RSSSF Brasil,ogol:2535513,,
 1998-0098,1998,Segunda fase,Grupo 4,,1998-03-14,,São José-SP,Portuguesa,1,2,,,,,,,RSSSF Brasil,ogol:2535514,,
 1998-0099,1998,Segunda fase,Grupo 4,,1998-03-14,,Matonense,São Paulo,2,0,,,,,,,RSSSF Brasil,ogol:2535515,,
-1998-0100,1998,Segunda fase,Grupo 4,,1998-03-17,,São Paulo,Portuguesa,0,0,,,,,,,RSSSF Brasil,ogol:2535516,,
-1998-0101,1998,Segunda fase,Grupo 4,,1998-03-17,,Rio Branco-SP,São José-SP,2,1,,,,,,,RSSSF Brasil,ogol:2535517,,
-1998-0102,1998,Segunda fase,Grupo 4,,1998-03-17,,Santos,Matonense,6,2,,,,,,,RSSSF Brasil,ogol:2535518,,
+1998-0100,1998,Segunda fase,Grupo 4,,1998-03-17,,São Paulo,Portuguesa,0,0,,,,,,,RSSSF Brasil,ogol:2535516,,data entre 17/03 e 19/03 (a página dá só o intervalo)
+1998-0101,1998,Segunda fase,Grupo 4,,1998-03-17,,Rio Branco-SP,São José-SP,2,1,,,,,,,RSSSF Brasil,ogol:2535517,,data entre 17/03 e 19/03 (a página dá só o intervalo)
+1998-0102,1998,Segunda fase,Grupo 4,,1998-03-17,,Santos,Matonense,6,2,,,,,,,RSSSF Brasil,ogol:2535518,,data entre 17/03 e 19/03 (a página dá só o intervalo)
 1998-0103,1998,Segunda fase,Grupo 4,,1998-03-21,,Portuguesa,Santos,0,0,,,,,,,RSSSF Brasil,ogol:2535537,,
 1998-0104,1998,Segunda fase,Grupo 4,,1998-03-21,,São José-SP,São Paulo,1,5,,,,,,,RSSSF Brasil,ogol:2535538,,
 1998-0105,1998,Segunda fase,Grupo 4,,1998-03-21,,Matonense,Rio Branco-SP,2,1,,,,,,,RSSSF Brasil,ogol:2535539,,
 1998-0106,1998,Segunda fase,Grupo 4,,1998-03-28,,São Paulo,Santos,2,1,,,,,,,RSSSF Brasil,ogol:2535522,,placar da RSSSF 3-0 corrigido pelo ogol (fecha com a tabela publicada)
 1998-0107,1998,Segunda fase,Grupo 4,,1998-03-28,,Portuguesa,Rio Branco-SP,5,1,,,,,,,RSSSF Brasil,ogol:2535523,,
 1998-0108,1998,Segunda fase,Grupo 4,,1998-03-28,,São José-SP,Matonense,1,3,,,,,,,RSSSF Brasil,ogol:2535524,,
-1998-0109,1998,Segunda fase,Grupo 4,,1998-03-31,,Matonense,Portuguesa,1,2,,,,,,,RSSSF Brasil,ogol:2535525,,
-1998-0110,1998,Segunda fase,Grupo 4,,1998-03-31,,Santos,São José-SP,5,0,,,,,,,RSSSF Brasil,ogol:2535526,,
-1998-0111,1998,Segunda fase,Grupo 4,,1998-03-31,,Rio Branco-SP,São Paulo,1,4,,,,,,,RSSSF Brasil,ogol:2535527,,
+1998-0109,1998,Segunda fase,Grupo 4,,1998-03-31,,Matonense,Portuguesa,1,2,,,,,,,RSSSF Brasil,ogol:2535525,,data entre 31/03 e 02/04 (a página dá só o intervalo)
+1998-0110,1998,Segunda fase,Grupo 4,,1998-03-31,,Santos,São José-SP,5,0,,,,,,,RSSSF Brasil,ogol:2535526,,data entre 31/03 e 02/04 (a página dá só o intervalo)
+1998-0111,1998,Segunda fase,Grupo 4,,1998-03-31,,Rio Branco-SP,São Paulo,1,4,,,,,,,RSSSF Brasil,ogol:2535527,,data entre 31/03 e 02/04 (a página dá só o intervalo)
 1998-0112,1998,Segunda fase,Grupo 4,,1998-04-04,,Santos,Rio Branco-SP,4,1,,,,,,,RSSSF Brasil,ogol:2535528,,
 1998-0113,1998,Segunda fase,Grupo 4,,1998-04-04,,Portuguesa,São José-SP,3,0,,,,,,,RSSSF Brasil,ogol:2535529,,
 1998-0114,1998,Segunda fase,Grupo 4,,1998-04-04,,São Paulo,Matonense,3,1,,,,,,,RSSSF Brasil,ogol:2535530,,

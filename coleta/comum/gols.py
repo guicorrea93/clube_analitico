@@ -54,14 +54,35 @@ def _lado(texto: str) -> list[dict] | None:
                 return None
             gols += _minutos(parte, ultimo_nome)
             continue
+        # gol contra escrito no nome ("Acrinelson/OG"): era gravado como gol normal (revisão de 23/12, item 9)
+        contra = False
+        if mo := re.search(r"\s*/\s*o\.?g\.?(?=[\s\d']|$)", parte, re.I):
+            parte, contra = (parte[:mo.start()] + " " + parte[mo.end():]).strip(), True
+        # minuto desconhecido ("Bararu ?p", "Zé Rebite ??", "?'", "??p", "Azevedo ?f"): o "?" ia para o nome; sozinho, o
+        # autor é desconhecido e fica vazio (revisão de 23/12, item 9)
+        if mq := re.match(r"^(?P<nome>.*?)(?:^|\s+)\?+'?\s*(?P<marca>og|pen|pk|p|f|c)?$", parte, re.I):
+            nome, marca = mq["nome"].strip(), (mq["marca"] or "").lower()
+            if len(nome) > 40:
+                return None
+            tipo = ("contra" if contra or marca == "og" else "penalti" if marca.startswith("p") else "falta" if marca == "f"
+                    else "normal")
+            gols.append({"jogador": nome, "minuto": None, "acrescimo": None, "tipo": tipo})
+            ultimo_nome = nome or None
+            continue
         m = ITEM.match(parte)
         if not m:
             return None
         nome, resto = m["nome"].strip(), m["resto"] or ""
-        if not nome or len(nome) > 40:
+        # ... e o "?" que sobra no nome antes do minuto ou da marca ("? 3'", "?? 52'", "? (p)", "Marquinhos ? (og)", "Ivan ?/")
+        nome = re.sub(r"(?:^|\s+)\?+\s*/?$", "", nome).strip()
+        if (not nome and not re.match(r"^\s*\?", parte)) or len(nome) > 40:
             return None
         ultimo_nome = nome
-        gols += _minutos(resto, nome)
+        novos = _minutos(resto, nome)
+        if contra:
+            for g in novos:
+                g["tipo"] = "contra"
+        gols += novos
     return gols
 
 

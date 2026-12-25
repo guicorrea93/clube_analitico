@@ -8,7 +8,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1918-0007,Cotinguiba,Conceição,22,,normal,RSSSF
 1918-0007,Industrial-SE,Lulu,,,normal,RSSSF
 1918-0007,Industrial-SE,Aloysio,,,normal,RSSSF
-1918-0007,Industrial-SE,Osvaldo ?p,,,normal,RSSSF
+1918-0007,Industrial-SE,Osvaldo,,,penalti,RSSSF
 1954-0001,Palestra-SE,Antoninho,33,,penalti,RSSSF
 1954-0001,Palestra-SE,Vasquinho,53,,normal,RSSSF
 1954-0001,Cotinguiba,Charuto,10,,normal,RSSSF
@@ -58,6 +58,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1971-0009,Itabaiana,Tatica,88,,normal,RSSSF
 1971-0010,Propriá,Afonso,,,normal,RSSSF
 1971-0010,Propriá,Afonso,,,normal,RSSSF
+1971-0011,Confiança,Arlindo,,,normal,RSSSF
+1971-0011,Propriá,Afonso (2),,,normal,RSSSF
+1971-0011,Propriá,Afonso (2),85,,normal,RSSSF
 1971-0012,Estanciano,Gaiacol,40,,normal,RSSSF
 1971-0012,Lagarto EC,Carlos,68,,normal,RSSSF
 1971-0012,Lagarto EC,Carlos,79,,normal,RSSSF
@@ -68,7 +71,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1971-0014,Itabaiana,Tiquinho,,,normal,RSSSF
 1971-0014,Itabaiana,Horácio,,,normal,RSSSF
 1971-0014,Itabaiana,Edmilson,,,normal,RSSSF
-1971-0017,Santa Cruz (Estância),Valmir II,60,,normal,RSSSF
+1971-0017,Santa Cruz-SE,Valmir II,60,,normal,RSSSF
 1971-0017,Confiança,Mica,,,normal,RSSSF
 1971-0019,América-SE,Leonardo,,,normal,RSSSF
 1971-0019,América-SE,Leonardo,,,normal,RSSSF
@@ -106,7 +109,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1971-0032,Vasco-SE,Marcelo,,,normal,RSSSF
 1971-0032,Vasco-SE,Marcelo,,,normal,RSSSF
 1971-0032,Vasco-SE,Veneno,,,normal,RSSSF
-1971-0032,Vasco-SE,Liosmar ?p,,,normal,RSSSF
+1971-0032,Vasco-SE,Liosmar,,,penalti,RSSSF
 1971-0033,Lagarto EC,Piranha,3,,normal,RSSSF
 1971-0033,Lagarto EC,Piranha,26,,normal,RSSSF
 1971-0033,Lagarto EC,Carlos,5,,normal,RSSSF
@@ -138,7 +141,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1971-0044,Itabaiana,Tatica,,,normal,RSSSF
 1971-0044,Itabaiana,Zequinha,6,,normal,RSSSF
 1971-0044,Itabaiana,Horácio,10,,normal,RSSSF
-1971-0044,Itabaiana,?,,,normal,RSSSF
+1971-0044,Itabaiana,,,,normal,RSSSF
 1971-0046,Pirambu,Pereira,10,,normal,RSSSF
 1971-0046,Pirambu,Demarzinho,50,,normal,RSSSF
 1971-0046,Pirambu,Beto,57,,normal,RSSSF
@@ -163,7 +166,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1971-0053,Propriá,Vavá,,,normal,RSSSF
 1971-0053,Propriá,Vavá,,,normal,RSSSF
 1971-0053,Vasco-SE,Liosmar,22,,normal,RSSSF
-1971-0053,Vasco-SE,?,,,normal,RSSSF
+1971-0053,Vasco-SE,,,,normal,RSSSF
 1971-0053,Vasco-SE,Veneno,83,,normal,RSSSF
 1971-0055,Sergipe,Cipó,,,normal,RSSSF
 1971-0055,Sergipe,Rocha,55,,normal,RSSSF
@@ -183,6 +186,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1971-0058,Estanciano,Rica,,,normal,RSSSF
 1971-0059,Confiança,Paulinho,18,,normal,RSSSF
 1971-0059,Confiança,Coqueiro,25,,normal,RSSSF
+1971-0060,Itabaiana,Bené,12,,normal,RSSSF
+1971-0060,Itabaiana,Bené,19,,normal,RSSSF
+1971-0060,Itabaiana,Bené,88,,penalti,RSSSF
+1971-0060,Itabaiana,Edmilson,,,normal,RSSSF
+1971-0060,Itabaiana,Tatica (2),,,normal,RSSSF
+1971-0060,Itabaiana,Tatica (2),83,,normal,RSSSF
+1971-0060,Itabaiana,Tiquinho,70,,normal,RSSSF
+1971-0060,Itabaiana,Tiquinho,75,,normal,RSSSF
+1971-0060,Itabaiana,Horácio,78,,normal,RSSSF
 1971-0063,Lagarto EC,Piranha,,,normal,RSSSF
 1971-0063,Lagarto EC,Duda,,,normal,RSSSF
 1971-0063,Lagarto EC,Duda,,,normal,RSSSF
@@ -285,7 +297,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0141,Itabaiana,Orlando,,,normal,RSSSF
 2003-0141,Lagartense,Rivelino,,,normal,RSSSF
 2003-0141,Lagartense,Rivelino,,,normal,RSSSF
-2003-0148,Itabaiana,?,,,normal,RSSSF
+2003-0148,Itabaiana,,,,normal,RSSSF
 2003-0148,Sergipe,Mazinho,,,normal,RSSSF
 2003-0148,Sergipe,Nílson,,,normal,RSSSF
 2003-0148,Sergipe,Nílson,,,normal,RSSSF
@@ -727,10 +739,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0040,Sete de Junho,Kléber,,,normal,RSSSF
 2009-0040,Sete de Junho,Mazinho,,,normal,RSSSF
 2009-0041,América-SE,Waldir,,,normal,RSSSF
-2009-0041,América-SE,Araújo/OG,,,normal,RSSSF
+2009-0041,América-SE,Araújo,,,contra,RSSSF
 2009-0041,América-SE,Edinho,,,normal,RSSSF
 2009-0041,Canindé,Gil,,,normal,RSSSF
-2009-0041,Canindé,Marcos Vinícius/OG,,,normal,RSSSF
+2009-0041,Canindé,Marcos Vinícius,,,contra,RSSSF
 2009-0043,Guarany-SE,Romão,,,normal,RSSSF
 2009-0043,Sergipe,Hugo Henrique,,,normal,RSSSF
 2009-0044,Confiança,Cristiano Alagoano,,,normal,RSSSF
@@ -815,7 +827,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0074,Itabaiana,Nem,,,normal,RSSSF
 2009-0074,São Domingos-SE,André Saúde,,,normal,RSSSF
 2009-0074,São Domingos-SE,Galvan,,,normal,RSSSF
-2009-0074,São Domingos-SE,Kemps/OG,,,normal,RSSSF
+2009-0074,São Domingos-SE,Kemps,,,contra,RSSSF
 2009-0075,Canindé,Fiel,,,normal,RSSSF
 2009-0075,Sete de Junho,Seninha,,,normal,RSSSF
 2009-0076,São Domingos-SE,Silvânio,,,normal,RSSSF
@@ -1016,7 +1028,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0046,Sete de Junho,Marcos Neves,,,normal,RSSSF
 2010-0047,Guarany-SE,Naldinho,,,normal,RSSSF
 2010-0047,Sergipe,Hugo Henrique,,,normal,RSSSF
-2010-0048,América-SE,Kemps/OG,,,normal,RSSSF
+2010-0048,América-SE,Kemps,,,contra,RSSSF
 2010-0049,Itabaiana,Madson,,,normal,RSSSF
 2010-0049,Itabaiana,Fabinho Recife,,,normal,RSSSF
 2010-0049,São Domingos-SE,Paulinho,,,normal,RSSSF
@@ -1047,7 +1059,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0058,Sete de Junho,Kléber,,,normal,RSSSF
 2010-0058,Sete de Junho,Marcos Chaves,,,normal,RSSSF
 2010-0058,Sete de Junho,Marcos Chaves,,,normal,RSSSF
-2010-0058,Sete de Junho,Elton/OG,,,normal,RSSSF
+2010-0058,Sete de Junho,Elton,,,contra,RSSSF
 2010-0058,Sergipe,Fabinho Cambalhota,,,normal,RSSSF
 2010-0058,Sergipe,Tiago,,,normal,RSSSF
 2010-0059,River Plate-SE,Adelino,,,normal,RSSSF
@@ -1374,7 +1386,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0083,Estanciano,Rodrigo,,,normal,RSSSF
 2011-0083,Socorrense-SE,Seninha,,,normal,RSSSF
 2011-0084,Sergipe,Thiago,,,normal,RSSSF
-2011-0084,Sergipe,Clériston/OG,,,normal,RSSSF
+2011-0084,Sergipe,Clériston,,,contra,RSSSF
 2011-0085,Olímpico-SE,João Santos,,,normal,RSSSF
 2011-0085,Olímpico-SE,Binho,,,normal,RSSSF
 2011-0085,River Plate-SE,Bibi,,,normal,RSSSF
@@ -1667,7 +1679,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0076,Estanciano,Oliveira,,,normal,RSSSF
 2014-0077,Socorrense-SE,Denisson,7,,normal,RSSSF
 2014-0077,Sergipe,João Paulo,2,,penalti,RSSSF
-2014-0077,Sergipe,?,,,normal,RSSSF
+2014-0077,Sergipe,,,,normal,RSSSF
 2014-0077,Sergipe,Jônatas,53,,normal,RSSSF
 2014-0078,Itabaiana,Jajá,52,,normal,RSSSF
 2014-0078,Canindé,Jean,45,1,penalti,RSSSF
@@ -1702,7 +1714,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0090,Confiança,Glauber,18,,normal,RSSSF
 2014-0091,Estanciano,Neidson,12,,normal,RSSSF
 2014-0091,Estanciano,Cristiano Alagoano,21,,normal,RSSSF
-2014-0091,Estanciano,?,,,normal,RSSSF
+2014-0091,Estanciano,,,,normal,RSSSF
 2014-0091,Estanciano,Marcel,81,,normal,RSSSF
 2014-0091,Canindé,Souza,2,,normal,RSSSF
 2014-0091,Canindé,Jean,65,,normal,RSSSF
@@ -2234,7 +2246,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0001,Olímpico-SE,Eduardo,,,normal,RSSSF
 2018-0001,Olímpico-SE,Eduardo,,,normal,RSSSF
 2018-0002,Sergipe,Rodney,,,normal,RSSSF
-2018-0002,Sergipe,Cirilo/OG,,,normal,RSSSF
+2018-0002,Sergipe,Cirilo,,,contra,RSSSF
 2018-0002,Sergipe,Ruan,,,normal,RSSSF
 2018-0003,Lagarto,Wellington,,,normal,RSSSF
 2018-0006,Sergipe,Marinho Donizete,,,normal,RSSSF
@@ -2276,7 +2288,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0022,Dorense,Jailton,,,normal,RSSSF
 2018-0023,Lagarto,Moacir,,,normal,RSSSF
 2018-0024,Sergipe,Diogo,,,normal,RSSSF
-2018-0024,Sergipe,Wberlan/OG,,,normal,RSSSF
+2018-0024,Sergipe,Wberlan,,,contra,RSSSF
 2018-0024,Sergipe,Nino Guerreiro,,,normal,RSSSF
 2018-0024,Sergipe,Léo,,,normal,RSSSF
 2018-0024,Amadense,Cristiano Alagoano,,,normal,RSSSF

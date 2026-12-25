@@ -22,7 +22,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0008,Tocantinópolis,Wagner,,,normal,RSSSF
 2004-0008,Colinas,Leyslan,,,normal,RSSSF
 2004-0008,Colinas,Leandro,,,normal,RSSSF
-2004-0009,Tocantins Miracema,Cleomar/OG,,,normal,RSSSF
+2004-0009,Tocantins Miracema,Cleomar,,,contra,RSSSF
 2004-0010,Alvorada-TO,Rafael,63,,normal,RSSSF
 2004-0010,Palmas,Núbio,10,,normal,RSSSF
 2004-0010,Palmas,Alisson,29,,penalti,RSSSF
@@ -98,7 +98,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0036,Tocantins-TO,Elias,13,,normal,RSSSF
 2004-0036,Tocantins-TO,Giba,61,,normal,RSSSF
 2004-0036,Tocantins-TO,Giba,67,,normal,RSSSF
-2004-0036,Tocantinópolis,Douglas/OG,1,,normal,RSSSF
+2004-0036,Tocantinópolis,Douglas,1,,contra,RSSSF
 2004-0036,Tocantinópolis,Wagner,17,,normal,RSSSF
 2004-0036,Tocantinópolis,Mael,33,,normal,RSSSF
 2004-0036,Tocantinópolis,Mael,40,,normal,RSSSF
@@ -137,7 +137,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0049,Palmas,Joãozinho,68,,normal,RSSSF
 2004-0049,Palmas,Ferdinando,74,,penalti,RSSSF
 2004-0050,Tocantinópolis,Gilmar,90,2,normal,RSSSF
-2004-0050,Palmas,Rubão/OG,51,,normal,RSSSF
+2004-0050,Palmas,Rubão,51,,contra,RSSSF
 2004-0052,Palmas,Ferdinando,34,,penalti,RSSSF
 2004-0052,Palmas,Ferdinando,69,,penalti,RSSSF
 2004-0053,Colinas,Marcelo Quixabá,,,normal,RSSSF
@@ -285,7 +285,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0061,Colinas,Wilsinho,,,normal,RSSSF
 2005-0061,Colinas,Alex,,,normal,RSSSF
 2005-0061,Colinas,Fábio Canela,,,normal,RSSSF
-2005-0061,Miracema,??,,,normal,RSSSF
+2005-0061,Miracema,,,,normal,RSSSF
 2005-0062,Interporto,Luciano,,,normal,RSSSF
 2005-0062,Interporto,Lima,,,normal,RSSSF
 2005-0062,Interporto,Da Silva,,,normal,RSSSF
@@ -516,7 +516,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0098,Araguaína,Rondineli,49,,normal,RSSSF
 2009-0099,Araguaína,Fernando,,,normal,RSSSF
 2009-0099,Araguaína,Fernando Gabriel,18,,normal,RSSSF
-2009-0099,Araguaína,?,,,normal,RSSSF
+2009-0099,Araguaína,,,,normal,RSSSF
 2009-0099,Araguaína,Sandro Goiano,20,,normal,RSSSF
 2009-0099,Gurupi,Aldrovane,80,,normal,RSSSF
 2009-0099,Gurupi,Aldrovane,87,,normal,RSSSF
@@ -792,7 +792,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0056,Colinas,Douglinhas,,,normal,RSSSF
 2014-0056,Guaraí,Henrique,,,normal,RSSSF
 2014-0056,Guaraí,Douglinhas,,,contra,RSSSF
-2014-0056,Guaraí,Deusivan ?p,,,normal,RSSSF
+2014-0056,Guaraí,Deusivan,,,penalti,RSSSF
 2014-0057,Interporto,Ricardo Urubu,15,,normal,RSSSF
 2014-0057,Interporto,Marcos Paulo,60,,normal,RSSSF
 2014-0059,Gurupi,Wellington,26,,normal,RSSSF

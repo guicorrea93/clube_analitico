@@ -90,7 +90,7 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 | 1983 | RSSSF | 11 | 166 (0) | 473 | 0 | 5 / 13 | Santa Cruz | RSSSF (classificação geral publicada) |
 | 1984 | RSSSF | 11 | 155 (0) | 414 | 0 | 0 / 0 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1985 | RSSSF | 11 | 158 (0) | 415 | 0 | 9 / 3 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1986 | RSSSF | 11 | 114 (0) | 325 | 0 | 17 / 3 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1986 | RSSSF | 11 | 114 (0) | 325 | 0 | 9 / 2 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1987 | RSSSF | 11 | 160 (0) | 375 | 0 | 0 / 0 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1988 | RSSSF | 10 | 101 (0) | 268 | 0 | 4 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1989 | RSSSF | 12 | 143 (0) | 370 | 0 | 4 / 1 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -112,20 +112,20 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 | 2005 | RSSSF + ogol | 10 | 90 (90) | 277 | 0 | 3 / 0 | Santa Cruz | RSSSF (classificação geral publicada) |
 | 2006 | RSSSF + ogol | 10 | 92 (92) | 255 | 0 | 3 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2007 | RSSSF + ogol | 10 | 90 (90) | 266 | 0 | 3 / 0 | Sport | RSSSF (classificação geral publicada) |
-| 2008 | RSSSF + ogol | 12 | 132 (102) | 384 | 0 | 2 / 4 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2009 | RSSSF + ogol | 12 | 132 (132) | 373 | 0 | 5 / 0 | Sport | RSSSF (classificação geral publicada) |
+| 2008 | RSSSF + ogol | 12 | 132 (102) | 384 | 0 | 2 / 3 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2009 | RSSSF + ogol | 12 | 132 (132) | 373 | 0 | 3 / 0 | Sport | RSSSF (classificação geral publicada) |
 | 2010 | RSSSF + ogol | 12 | 144 (144) | 409 | 284 | 3 / 0 | Sport | RSSSF (classificação geral publicada) |
-| 2011 | RSSSF + ogol | 12 | 144 (144) | 378 | 0 | 3 / 0 | Santa Cruz | RSSSF (classificação geral publicada) |
-| 2012 | RSSSF + ogol | 12 | 138 (138) | 357 | 0 | 2 / 1 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2011 | RSSSF + ogol | 12 | 144 (144) | 378 | 0 | 2 / 0 | Santa Cruz | RSSSF (classificação geral publicada) |
+| 2012 | RSSSF + ogol | 12 | 138 (138) | 357 | 0 | 1 / 1 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2013 | RSSSF + ogol | 12 | 138 (138) | 380 | 242 | 2 / 6 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2014 | RSSSF + ogol | 12 | 140 (110) | 311 | 309 | 3 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2015 | RSSSF + ogol | 12 | 124 (124) | 292 | 292 | 5 / 0 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2016 | RSSSF + ogol | 12 | 92 (92) | 187 | 0 | 4 / 4 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2016 | RSSSF + ogol | 12 | 92 (92) | 187 | 0 | 1 / 3 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2017 | RSSSF + ogol | 12 | 95 (95) | 220 | 210 | 9 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2018 | RSSSF + ogol | 11 | 64 (64) | 145 | 140 | 2 / 0 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2019 | RSSSF + ogol | 10 | 54 (54) | 153 | 146 | 2 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2020 | RSSSF + ogol | 10 | 57 (57) | 134 | 125 | 3 / 0 | Salgueiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2021 | RSSSF + ogol | 10 | 57 (57) | 142 | 0 | 1 / 4 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2021 | RSSSF + ogol | 10 | 57 (57) | 142 | 0 | 1 / 3 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2022 | RSSSF + ogol | 10 | 57 (57) | 167 | 0 | 1 / 1 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2023 | RSSSF + ogol | 13 | 84 (84) | 198 | 40 | 2 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2024 | RSSSF + ogol | 10 | 53 (53) | 134 | 0 | 1 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -1433,8 +1433,6 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 
 - tabela publicada x jogos — 3º Turno / -: Santa Cruz tabela [6, 3, 2, 1, 11, 4] jogos [7, 3, 3, 1, 13, 6] — a tabela conta 6 jogos e as fontes trazem 7
 - tabela publicada x jogos — 3º Turno / -: Central tabela [6, 3, 2, 1, 7, 5] jogos [7, 3, 3, 1, 9, 7] — a tabela conta 6 jogos e as fontes trazem 7
-- tabela publicada x jogos — 3º Turno / -: Santa Cruz tabela [6, 3, 2, 1, 11, 4] jogos [7, 3, 3, 1, 13, 6] — a tabela conta 6 jogos e as fontes trazem 7
-- tabela publicada x jogos — 3º Turno / -: Central tabela [6, 3, 2, 1, 7, 5] jogos [7, 3, 3, 1, 9, 7] — a tabela conta 6 jogos e as fontes trazem 7
 - tabela publicada x jogos — Fase final / -: Santa Cruz tabela [29, 14, 9, 6, 45, 23] jogos [29, 14, 9, 6, 46, 24] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: Central tabela [27, 14, 8, 5, 38, 22] jogos [27, 14, 8, 5, 39, 23] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Atlético Caruaru
@@ -1812,7 +1810,6 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 - tabela publicada x jogos — Segunda fase / -: Ypiranga-PE tabela [10, 3, 2, 5, 18, 26] jogos [16, 6, 5, 5, 27, 32] — a tabela conta 10 jogos e as fontes trazem 16
 - tabela publicada x jogos — Segunda fase / -: Serrano-PE tabela [10, 2, 1, 7, 6, 20] jogos [16, 4, 2, 10, 13, 35] — a tabela conta 10 jogos e as fontes trazem 16
 - tabela publicada x jogos — Torneio de rebaixamento / -: Sete de Setembro-PE tabela [22, 4, 8, 10, 21, 32] jogos [22, 4, 8, 10, 21, 31] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Torneio de rebaixamento / -: Sete de Setembro-PE tabela [22, 4, 8, 10, 21, 32] jogos [22, 4, 8, 10, 21, 31] — há jogo do clube sem conferência no ogol
 - só na RSSSF (não achado no ogol): Sete de Setembro-PE 1-1 Santa Cruz (2008-03-09)
 - só na RSSSF (não achado no ogol): Vera Cruz-PE 2-0 Petrolina (2008-03-09)
 - só na RSSSF (não achado no ogol): Porto-PE 4-0 Centro Limoeirense (2008-03-09)
@@ -1943,12 +1940,6 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 - tabela publicada x jogos — Primeira fase / Grupo B: Vitória das Tabocas tabela [10, 2, 6, 2, 11, 13] jogos [10, 1, 6, 3, 9, 10] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / Grupo B: Porto-PE tabela [10, 2, 5, 3, 6, 8] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
 - tabela publicada x jogos — Primeira fase / Grupo B: Pesqueira tabela [10, 1, 5, 4, 7, 11] jogos [10, 1, 4, 5, 7, 13] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Primeira fase / Grupo B: Atlético Pernambucano tabela [10, 6, 2, 2, 15, 10] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Primeira fase / Grupo B: Serra Talhada tabela [10, 4, 3, 3, 13, 11] jogos [10, 4, 5, 1, 11, 7] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Primeira fase / Grupo B: Belo Jardim tabela [10, 3, 3, 4, 10, 9] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Primeira fase / Grupo B: Vitória das Tabocas tabela [10, 2, 6, 2, 11, 13] jogos [10, 1, 6, 3, 9, 10] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Primeira fase / Grupo B: Porto-PE tabela [10, 2, 5, 3, 6, 8] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Primeira fase / Grupo B: Pesqueira tabela [10, 1, 5, 4, 7, 11] jogos [10, 1, 4, 5, 7, 13] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - jogo só no ogol, incluído em SEMIFINALS:: Salgueiro 0-1 Náutico (2016-05-04)
 - jogo só no ogol, incluído em Final: Santa Cruz 1-0 Sport (2016-05-05)
 - jogo só no ogol, incluído em SEMIFINALS:: Náutico 3-0 Salgueiro (2016-05-07)
@@ -1983,10 +1974,6 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 - tabela publicada x jogos — Primeira fase / -: Central tabela [9, 2, 3, 4, 8, 16] jogos [12, 2, 4, 6, 9, 20] — a tabela conta 9 jogos e as fontes trazem 12
 - tabela publicada x jogos — Primeira fase / -: Sete de Setembro-PE tabela [9, 1, 3, 5, 7, 12] jogos [12, 2, 5, 5, 8, 12] — a tabela conta 9 jogos e as fontes trazem 12
 - tabela publicada x jogos — Primeira fase / -: Vitória das Tabocas tabela [9, 1, 2, 6, 7, 21] jogos [12, 2, 3, 7, 9, 26] — a tabela conta 9 jogos e as fontes trazem 12
-- tabela publicada x jogos — Primeira fase / -: Retrô FC tabela [3, 2, 0, 1, 7, 2] jogos [12, 5, 1, 6, 22, 17] — a tabela conta 3 jogos e as fontes trazem 12
-- tabela publicada x jogos — Primeira fase / -: Sete de Setembro-PE tabela [3, 1, 2, 0, 1, 0] jogos [12, 2, 5, 5, 8, 12] — a tabela conta 3 jogos e as fontes trazem 12
-- tabela publicada x jogos — Primeira fase / -: Vitória das Tabocas tabela [3, 1, 1, 1, 2, 5] jogos [12, 2, 3, 7, 9, 26] — a tabela conta 3 jogos e as fontes trazem 12
-- tabela publicada x jogos — Primeira fase / -: Central tabela [3, 0, 1, 2, 1, 4] jogos [12, 2, 4, 6, 9, 20] — a tabela conta 3 jogos e as fontes trazem 12
 - tabela publicada x jogos — Primeira fase / -: Retrô FC tabela [3, 2, 0, 1, 7, 2] jogos [12, 5, 1, 6, 22, 17] — a tabela conta 3 jogos e as fontes trazem 12
 - tabela publicada x jogos — Primeira fase / -: Sete de Setembro-PE tabela [3, 1, 2, 0, 1, 0] jogos [12, 2, 5, 5, 8, 12] — a tabela conta 3 jogos e as fontes trazem 12
 - tabela publicada x jogos — Primeira fase / -: Vitória das Tabocas tabela [3, 1, 1, 1, 2, 5] jogos [12, 2, 3, 7, 9, 26] — a tabela conta 3 jogos e as fontes trazem 12

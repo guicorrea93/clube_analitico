@@ -33,6 +33,8 @@ GENERICOS = r"(?:ec|fc|sc|ac|aa|ad|cs|ca|se|ge|cr|ae|aec|ser|sad|saf|esporte clu
 MANUAL_DB: dict[str, tuple[str, str]] = {
     "3333": ("J.Malucelli", "o ogol escreve 'JMalucelli'; é o J. Malucelli do banco (Série A 2000)"),
     "24836": ("Novorizontino", "Grêmio Novorizontino (2010-); o banco separou o GE Novorizontino (1973-1999) em 20/11/2026"),
+    "rs-se1-santa-cruz-estancia": ("Santa Cruz-SE", "o EC Santa Cruz de Estância, o mesmo clube da Taça Brasil de 1960 e 1961 "
+                                                    "no banco (BRSE1-001, revisão de 23/12, item 9)"),
 }
 # código do ogol -> nome de exibição de clube novo (quando o nome curto do ogol não serve ou confunde), com o motivo
 MANUAL_NOVO: dict[str, tuple[str, str]] = {
@@ -157,6 +159,11 @@ def _no_banco(f: dict) -> str | None:
     nomes = {f["curto"], *f["nomes_ogol"]}
     ks = {chave(n) for n in nomes} | {chave(f.get("nome_completo") or "")}
     cands = [n for n, c in banco().items() if c["uf"] == uf and c["chaves"] & ks]
+    # o "(Cidade)" da coleta contra o "-UF" do banco ("Santa Cruz (Estância)" x "Santa Cruz-SE", da Taça Brasil): o nome
+    # sem a cidade, quando a cidade do banco é a mesma (revisão de 23/12, item 9, BRSE1-001)
+    if not cands and (mc := re.match(r"^(.*?)\s*\(([^)]{3,})\)$", f["curto"])):
+        cands = [n for n, c in banco().items() if c["uf"] == uf and chave(mc[1]) in c["chaves"]
+                 and norm(c["cidade"] or "") == norm(mc[2])]
     if len(cands) == 1:
         return cands[0]
     if len(cands) > 1:   # mais de um com a mesma chave na UF: fica o de nome igual a um nome do ogol

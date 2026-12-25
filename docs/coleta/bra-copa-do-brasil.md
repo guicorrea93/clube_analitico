@@ -134,7 +134,7 @@ até 10 dias de diferença), vale o ogol: a RSSSF escreve o confronto do ponto d
 
 - vários jogos da página vêm com a data do título da fase (março), quando foram jogados em maio; casados com o ogol pelo par de clubes e pelo placar, e vale a data do ogol
 - placar diferente no ogol — 4 de Julho x Palmeiras (1994-02-08): RSSSF 2-5, ogol 1-3; fica o do ogol
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 8 jogos (ex.: Vitória x SE Ariquemes, ogol 1994-04-26); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias) em 7 jogos (ex.: Vitória x SE Ariquemes, ogol 1994-04-26); fica a do ogol
 - jogo só no ogol, incluído em Primeira fase: Fluminense 2-2 Linhares EC (1994-02-18)
 - jogo só no ogol, incluído em First Round: Palmeiras 5-2 4 de Julho (1994-02-25)
 - jogo só no ogol, incluído em Primeira fase: Taguatinga 0-2 Bahia (1994-03-15)
@@ -148,6 +148,7 @@ até 10 dias de diferença), vale o ogol: a RSSSF escreve o confronto do ponto d
 - jogo só no ogol, incluído em Semi-Finals: Grêmio 1-0 Ceará (1994-08-10)
 - 2 disputas de pênaltis tiradas do placar do ogol ou da nota da página (revisão CB-008)
 - fases pela chave do mata-mata (Primeira fase 16 / Oitavas de final 8 / Quartas de final 4 / Semifinal 2 / Final 1 confrontos); mudaram: First Round → Primeira fase (28); Segunda fase → Oitavas de final (14); First Round → Oitavas de final (2); Segunda fase → Quartas de final (2); Semifinal → Final (2)
+- datas_corrigidas.csv: Grêmio x Vitória achado pelo confronto e o placar (data no pacote 1994-06-04, na linha 1994-06-05) -> 1994-06-04
 - 1 datas corrigidas (datas_corrigidas.csv; ex.: Grêmio x Vitória 1994-06-05 -> 1994-06-04, ogol e Bola n@ Área contra a RSSSF (QC-006))
 
 ### 1995
@@ -207,8 +208,6 @@ até 10 dias de diferença), vale o ogol: a RSSSF escreve o confronto do ponto d
 
 ### 1999
 
-- data com dia e mês trocados na RSSSF em 14 jogos (ex.: Comercial-MS x Criciúma); fica a data do ogol
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 15 jogos (ex.: CSA x São Paulo, ogol 1999-02-18); fica a do ogol
 - 4 disputas de pênaltis tiradas do placar do ogol ou da nota da página (revisão CB-008)
 - fases pela chave do mata-mata (Primeira fase 32 / Segunda fase 16 / Oitavas de final 8 / Quartas de final 4 / Semifinal 2 / Final 1 confrontos); mudaram: First Round → Primeira fase (56); Third Round → Oitavas de final (16)
 - jogo que faltava: Náutico 0-1 Santa Cruz (1999-01-28, Fase preliminar) — preliminar Náutico 0-1 Santa Cruz, pelo Futebol Nacional (data e mando; a Wikipédia pt dá Santa Cruz 1-0); a RSSSF, o ogol e o Bola n@ Área não têm o jogo (decisão D-14 C, revisão CB-007)

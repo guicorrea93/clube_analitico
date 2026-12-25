@@ -64,17 +64,29 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1950-0007,Independência,Moreira,,,normal,RSSSF
 1950-0007,Independência,Onofre,,,normal,RSSSF
 1950-0007,Independência,Onofre,,,normal,RSSSF
-1950-0007,Independência,Bararu ?p,,,normal,RSSSF
+1950-0007,Independência,Bararu,,,penalti,RSSSF
 1950-0007,Ypiranga-AC,Abreu I,,,normal,RSSSF
 1950-0007,Ypiranga-AC,Curitiba,,,normal,RSSSF
 1950-0007,Ypiranga-AC,Curitiba,,,normal,RSSSF
+1950-0008,Fortaleza-AC,Cloter,,,normal,RSSSF
+1950-0008,Fortaleza-AC,Cloter,,,normal,RSSSF
+1950-0008,Fortaleza-AC,Cloter,,,normal,RSSSF
+1950-0008,Fortaleza-AC,Cloter,,,normal,RSSSF
+1950-0008,Fortaleza-AC,Cloter,,,normal,RSSSF
+1950-0008,Fortaleza-AC,Cloter,,,normal,RSSSF
+1950-0008,Fortaleza-AC,Cloter,,,normal,RSSSF
+1950-0008,Fortaleza-AC,Mossoró,,,normal,RSSSF
+1950-0008,Fortaleza-AC,Mossoró,,,normal,RSSSF
+1950-0008,Fortaleza-AC,Andrade,,,normal,RSSSF
+1950-0008,Imperial,Andremedes (2),,,penalti,RSSSF
+1950-0008,Imperial,,,,penalti,RSSSF
 1950-0009,Ypiranga-AC,Passarinho,,,normal,RSSSF
-1950-0009,Ypiranga-AC,Osvaldo ?p,,,normal,RSSSF
+1950-0009,Ypiranga-AC,Osvaldo,,,penalti,RSSSF
 1950-0009,Imperial,Geraldo,,,normal,RSSSF
 1950-0009,Imperial,Geraldo,,,normal,RSSSF
 1950-0009,Imperial,Osmar,,,normal,RSSSF
 1950-0009,Imperial,Cesar,,,normal,RSSSF
-1950-0009,Imperial,Andremedes ?p,,,normal,RSSSF
+1950-0009,Imperial,Andremedes,,,penalti,RSSSF
 1950-0011,Independência,Moreira,,,normal,RSSSF
 1950-0011,Independência,Moreira,,,normal,RSSSF
 1950-0011,Independência,Moreira,,,normal,RSSSF
@@ -161,9 +173,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1957-0002,Atlético-AC,Moiséis,,,normal,RSSSF
 1957-0002,Atlético-AC,Zélito,,,normal,RSSSF
 1957-0002,Atlético-AC,Fernandes,,,normal,RSSSF
-1957-0002,Atlético-AC,Acrinelson/OG,,,normal,RSSSF
-1957-0002,União-AC,?,,,normal,RSSSF
-1957-0002,União-AC,?,,,normal,RSSSF
+1957-0002,Atlético-AC,Acrinelson,,,contra,RSSSF
+1957-0002,União-AC,,,,normal,RSSSF
+1957-0002,União-AC,,,,normal,RSSSF
 1957-0005,Atlético-AC,Roberto,,,normal,RSSSF
 1957-0005,Atlético-AC,Roberto,,,normal,RSSSF
 1957-0005,Atlético-AC,Roberto,,,normal,RSSSF
@@ -292,13 +304,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0029,Atlético-AC,Duane,79,,normal,RSSSF
 2004-0029,Atlético-AC,Dedé,90,3,normal,RSSSF
 2004-0029,ADESG,Birosca,31,,normal,RSSSF
-2004-0029,ADESG,Juscel�neo/OG,40,,normal,RSSSF
+2004-0029,ADESG,Juscel�neo,40,,contra,RSSSF
 2004-0029,ADESG,Billy,68,,normal,RSSSF
 2004-0029,ADESG,Rogério,88,,penalti,RSSSF
 2004-0030,Independência,Alcione,74,,penalti,RSSSF
 2004-0030,Independência,Evilásio,83,,normal,RSSSF
 2004-0032,Juventus-AC,Leo,39,,penalti,RSSSF
-2004-0032,Juventus-AC,Edglei/OG,71,,normal,RSSSF
+2004-0032,Juventus-AC,Edglei,71,,contra,RSSSF
 2004-0032,Juventus-AC,Van�lson,83,,normal,RSSSF
 2004-0032,Independência,Edglei,27,,normal,RSSSF
 2004-0032,Independência,Josué,61,,normal,RSSSF
@@ -416,14 +428,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0026,Juventus-AC,Alcino,,,normal,RSSSF
 2005-0027,Rio Branco-AC,Juliano César,7,,normal,RSSSF
 2005-0027,Rio Branco-AC,Juliano César,30,,normal,RSSSF
-2005-0027,Rio Branco-AC,?,,,normal,RSSSF
+2005-0027,Rio Branco-AC,,,,normal,RSSSF
 2005-0028,Juventus-AC,Pelezinho,28,,normal,RSSSF
 2005-0028,Juventus-AC,Jéferson Castanheira,29,,normal,RSSSF
-2005-0028,Atlético-AC,Nego/OG,49,,normal,RSSSF
+2005-0028,Atlético-AC,Nego,49,,contra,RSSSF
 2005-0029,Vasco da Gama-AC,Grafite,20,,normal,RSSSF
 2005-0029,Vasco da Gama-AC,Cleudo,90,1,normal,RSSSF
 2005-0029,ADESG,Birosca,17,,normal,RSSSF
-2005-0029,ADESG,?,,,normal,RSSSF
+2005-0029,ADESG,,,,normal,RSSSF
 2005-0029,ADESG,Eliseo,21,,normal,RSSSF
 2005-0029,ADESG,Alexandre Love,85,,normal,RSSSF
 2005-0030,Atlético-AC,Igor,,,normal,RSSSF
@@ -440,10 +452,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0002,Rio Branco-AC,Juliano César,71,,penalti,RSSSF
 2006-0003,Atlético-AC,Cabeça,66,,normal,RSSSF
 2006-0003,Rio Branco-AC,Doca,68,,normal,RSSSF
-2006-0003,Rio Branco-AC,Mauro/OG,75,,normal,RSSSF
+2006-0003,Rio Branco-AC,Mauro,75,,contra,RSSSF
 2006-0003,Rio Branco-AC,Gesse,,,normal,RSSSF
 2006-0004,Andirá-AC,Marquinhos Paquito,19,,normal,RSSSF
-2006-0004,Andirá-AC,??,,,normal,RSSSF
+2006-0004,Andirá-AC,,,,normal,RSSSF
 2006-0004,Andirá-AC,Paulinho Pitbull,39,,normal,RSSSF
 2006-0005,Andirá-AC,Moisés,,,normal,RSSSF
 2006-0005,Andirá-AC,Moisés,,,normal,RSSSF
@@ -461,7 +473,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0010,ADESG,Michel,55,,normal,RSSSF
 2006-0011,ADESG,Michel,,,normal,RSSSF
 2006-0013,Rio Branco-AC,Juliano César,72,,normal,RSSSF
-2006-0013,Rio Branco-AC,??',,,normal,RSSSF
+2006-0013,Rio Branco-AC,,,,normal,RSSSF
 2006-0013,Independência,Marcelo Brás,74,,normal,RSSSF
 2006-0015,Rio Branco-AC,Juliano César,,,normal,RSSSF
 2006-0015,ADESG,Samuel,84,,normal,RSSSF
@@ -479,7 +491,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0018,Independência,Edilsinho,,,normal,RSSSF
 2006-0018,Vasco da Gama-AC,Léo,,,normal,RSSSF
 2006-0018,Vasco da Gama-AC,João Paulo,,,normal,RSSSF
-2006-0018,Vasco da Gama-AC,Marcão/OG,,,normal,RSSSF
+2006-0018,Vasco da Gama-AC,Marcão,,,contra,RSSSF
 2006-0019,Juventus-AC,Giliam,,,normal,RSSSF
 2006-0019,Juventus-AC,Giliam,,,normal,RSSSF
 2006-0019,Andirá-AC,Mclaud,,,normal,RSSSF
@@ -557,10 +569,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0016,Atlético-AC,Josa,45,1,normal,RSSSF
 2009-0017,Rio Branco-AC,Rodrigão,,,normal,RSSSF
 2009-0017,Rio Branco-AC,Peri,,,normal,RSSSF
-2009-0017,Rio Branco-AC,Marquinhos ?,,,contra,RSSSF
+2009-0017,Rio Branco-AC,Marquinhos,,,contra,RSSSF
 2009-0017,Plácido de Castro,Renan,,,normal,RSSSF
 2009-0017,Plácido de Castro,Marquinhos,55,,normal,RSSSF
 2009-0017,Plácido de Castro,Anderson,67,,normal,RSSSF
+2009-0018,Atlético-AC,Leonardo,,,normal,RSSSF
+2009-0018,Atlético-AC,Neiber,58,,normal,RSSSF
+2009-0018,Atlético-AC,Josa (2),,,normal,RSSSF
+2009-0018,Atlético-AC,Josa (2),80,,normal,RSSSF
+2009-0018,Vasco da Gama-AC,Aílton,68,,normal,RSSSF
 2009-0019,Rio Branco-AC,Ismael,31,,normal,RSSSF
 2009-0019,Rio Branco-AC,Rodrigão,45,1,normal,RSSSF
 2009-0019,Rio Branco-AC,Peri,72,,normal,RSSSF
@@ -573,8 +590,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0024,Rio Branco-AC,Wallace,,,normal,RSSSF
 2009-0024,Rio Branco-AC,Rosier,,,normal,RSSSF
 2009-0024,Rio Branco-AC,Juliano César,31,,normal,RSSSF
-2009-0024,Rio Branco-AC,?,,,normal,RSSSF
+2009-0024,Rio Branco-AC,,,,normal,RSSSF
 2009-0024,ADESG,Birosca,,,normal,RSSSF
+2009-0025,Atlético-AC,Leonardo,,,normal,RSSSF
+2009-0025,Atlético-AC,Carlinhos (2),,,normal,RSSSF
+2009-0025,Atlético-AC,,,,normal,RSSSF
+2009-0025,São Francisco FC-AC,Rafael (2),,,normal,RSSSF
+2009-0025,São Francisco FC-AC,,,,normal,RSSSF
 2009-0026,Juventus-AC,Thiago Carioca,38,,normal,RSSSF
 2009-0026,Independência,Marinho,41,,normal,RSSSF
 2009-0027,Náuas,Dinho,,,normal,RSSSF
@@ -582,7 +604,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0027,Náuas,Bruno Souza,42,,normal,RSSSF
 2009-0027,Vasco da Gama-AC,Paquito,24,,normal,RSSSF
 2009-0027,Vasco da Gama-AC,Aílton,32,,normal,RSSSF
-2009-0027,Vasco da Gama-AC,Lucas ?c,,,normal,RSSSF
+2009-0027,Vasco da Gama-AC,Lucas,,,normal,RSSSF
 2009-0028,Andirá-AC,Firmino,,,normal,RSSSF
 2009-0028,Andirá-AC,Firmino,,,normal,RSSSF
 2009-0028,Andirá-AC,Firmino,,,normal,RSSSF
@@ -600,15 +622,50 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0039,Atlético-AC,Leonardo,2,,normal,RSSSF
 2009-0039,Atlético-AC,Josa,83,,falta,RSSSF
 2009-0039,Náuas,Bruno,33,,normal,RSSSF
-2009-0040,Independência,Patrick,10,,normal,RSSSF
-2009-0040,Independência,Cleudo,55,,normal,RSSSF
-2009-0040,São Francisco FC-AC,Elias,,,normal,RSSSF
-2009-0040,São Francisco FC-AC,Gerson,53,,normal,RSSSF
-2009-0040,São Francisco FC-AC,?,,,normal,RSSSF
-2009-0040,São Francisco FC-AC,?,81,,normal,RSSSF
+2009-0041,Juventus-AC,João Paulo,,,normal,RSSSF
+2009-0041,Juventus-AC,Muniz,,,normal,RSSSF
+2009-0041,Juventus-AC,Baiano,,,normal,RSSSF
+2009-0041,Juventus-AC,Rodriguinho,,,normal,RSSSF
+2009-0041,Juventus-AC,Marcelo Cabeção,45,,normal,RSSSF
+2009-0041,Juventus-AC,Marcelo Cabeção,90,,normal,RSSSF
+2009-0041,Juventus-AC,Araújo (2),,,normal,RSSSF
+2009-0041,Juventus-AC,,,,normal,RSSSF
+2009-0043,São Francisco FC-AC,Rafael,,,normal,RSSSF
+2009-0043,São Francisco FC-AC,Marquinhos,,,normal,RSSSF
+2009-0043,Vasco da Gama-AC,Moisés,,,contra,RSSSF
+2009-0043,Vasco da Gama-AC,Mandim,,,normal,RSSSF
+2009-0043,Vasco da Gama-AC,Paquito,,,normal,RSSSF
+2009-0043,Vasco da Gama-AC,Lucas,,,normal,RSSSF
+2009-0043,Vasco da Gama-AC,Aílton (2),,,normal,RSSSF
+2009-0043,Vasco da Gama-AC,,,,normal,RSSSF
+2009-0044,Rio Branco-AC,Fábio,,,normal,RSSSF
+2009-0044,Rio Branco-AC,Milton Melgar,,,normal,RSSSF
+2009-0044,Rio Branco-AC,Testinha (2),,,normal,RSSSF
+2009-0044,Rio Branco-AC,,,,normal,RSSSF
+2009-0044,Andirá-AC,Maclaud,,,normal,RSSSF
 2009-0046,ADESG,Jackson,29,,falta,RSSSF
 2009-0046,Independência,Vila Nova,36,,normal,RSSSF
 2009-0046,Independência,Duane,90,2,normal,RSSSF
+2009-0047,Atlético-AC,Josa,,,normal,RSSSF
+2009-0047,Atlético-AC,Márcio Nunes,,,normal,RSSSF
+2009-0047,Atlético-AC,Leonardo (2),,,normal,RSSSF
+2009-0047,Atlético-AC,,,,normal,RSSSF
+2009-0047,Andirá-AC,Artemar (3),,,normal,RSSSF
+2009-0047,Andirá-AC,,,,normal,RSSSF
+2009-0047,Andirá-AC,,,,normal,RSSSF
+2009-0048,Juventus-AC,Zidane,,,normal,RSSSF
+2009-0048,Juventus-AC,Marcelo Cabeção,,,normal,RSSSF
+2009-0048,Rio Branco-AC,Rodrigão,,,normal,RSSSF
+2009-0048,Rio Branco-AC,Rogério Tarauacá,,,normal,RSSSF
+2009-0048,Rio Branco-AC,Josy,,,normal,RSSSF
+2009-0048,Rio Branco-AC,Juliano César (2),,,normal,RSSSF
+2009-0048,Rio Branco-AC,,,,normal,RSSSF
+2009-0049,Rio Branco-AC,Testinha,,,normal,RSSSF
+2009-0049,Rio Branco-AC,Milton Melgar (2),,,normal,RSSSF
+2009-0049,Rio Branco-AC,,,,normal,RSSSF
+2009-0049,Náuas,Calisto,,,normal,RSSSF
+2009-0049,Náuas,Mamude,,,normal,RSSSF
+2009-0049,Náuas,Helinho,,,normal,RSSSF
 2009-0050,Juventus-AC,Araújo,15,,normal,RSSSF
 2009-0050,Juventus-AC,Marcelo Cabeção,39,,normal,RSSSF
 2009-0050,Juventus-AC,Marcelo Cabeção,84,,normal,RSSSF

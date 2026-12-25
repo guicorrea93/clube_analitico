@@ -124,7 +124,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0038,ASA,Denílson,,,normal,RSSSF
 2003-0039,Bom Jesus-AL,Pêra,,,normal,RSSSF
 2003-0039,Bom Jesus-AL,Fabinho Silva,,,normal,RSSSF
-2003-0039,Murici,Mário/OG,,,normal,RSSSF
+2003-0039,Murici,Mário,,,contra,RSSSF
 2003-0040,CSE,Ronald,,,normal,RSSSF
 2003-0040,Bom Jesus-AL,Mimi,,,normal,RSSSF
 2003-0041,CRB,Binho,,,normal,RSSSF
@@ -132,7 +132,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0041,CRB,Reinaldo,,,normal,RSSSF
 2003-0041,CRB,Airton,,,normal,RSSSF
 2003-0041,Murici,Rogério,,,normal,RSSSF
-2003-0041,Murici,Saulo/OG,,,normal,RSSSF
+2003-0041,Murici,Saulo,,,contra,RSSSF
 2003-0042,Capela,Merica,,,normal,RSSSF
 2003-0043,ASA,Jonatan,,,normal,RSSSF
 2003-0043,ASA,Moisés,,,normal,RSSSF
@@ -236,7 +236,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0009,CRB,Josimar,,,normal,RSSSF
 2005-0009,CRB,Josimar,,,normal,RSSSF
 2005-0009,Murici,Reginaldo,,,normal,RSSSF
-2005-0009,Murici,André Alves/OG,,,normal,RSSSF
+2005-0009,Murici,André Alves,,,contra,RSSSF
 2005-0010,Corinthians-AL,Tico Mineiro,,,normal,RSSSF
 2005-0010,ASA,Roni,,,normal,RSSSF
 2005-0011,Bom Jesus-AL,Valmir,,,normal,RSSSF
@@ -338,7 +338,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0054,Murici,Wilson,,,normal,RSSSF
 2005-0054,CSE,Maurício,,,normal,RSSSF
 2005-0055,Corinthians-AL,Anderson Labamba,,,normal,RSSSF
-2005-0055,Corinthians-AL,Roldão/OG,,,normal,RSSSF
+2005-0055,Corinthians-AL,Roldão,,,contra,RSSSF
 2005-0055,Bom Jesus-AL,Adriano,,,normal,RSSSF
 2005-0055,Bom Jesus-AL,Edson Sá,,,normal,RSSSF
 2005-0055,Bom Jesus-AL,Mimi,,,normal,RSSSF
@@ -401,7 +401,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0079,Corinthians-AL,Tico Mineiro,,,normal,RSSSF
 2005-0079,Corinthians-AL,Tico Mineiro,,,normal,RSSSF
 2005-0079,Corinthians-AL,Joãozinho,,,normal,RSSSF
-2005-0082,Murici,Sinvaldo/OG,,,normal,RSSSF
+2005-0082,Murici,Sinvaldo,,,contra,RSSSF
 2005-0083,Bom Jesus-AL,Juninho,,,normal,RSSSF
 2005-0083,Corinthians-AL,Joãozinho,,,normal,RSSSF
 2005-0083,Corinthians-AL,Joãozinho,,,normal,RSSSF
@@ -522,7 +522,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0027,ASA,Charles Wágner,,,normal,RSSSF
 2006-0029,Penedense,Edvaldo,,,normal,RSSSF
 2006-0030,CSA,Júnior Ferrim,,,normal,RSSSF
-2006-0031,Coruripe,Demerson/OG,,,normal,RSSSF
+2006-0031,Coruripe,Demerson,,,contra,RSSSF
 2006-0031,Coruripe,Mauro César,,,normal,RSSSF
 2006-0031,Corinthians-AL,Diego,,,normal,RSSSF
 2006-0032,Penedense,Fabinho Silva,,,normal,RSSSF
@@ -576,7 +576,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0051,Coruripe,Edson Di,,,normal,RSSSF
 2006-0051,Coruripe,Calmon,,,normal,RSSSF
 2006-0051,Coruripe,Mauro César,,,normal,RSSSF
-2006-0051,Penedense,Luciano Rosa/OG,,,normal,RSSSF
+2006-0051,Penedense,Luciano Rosa,,,contra,RSSSF
 2006-0051,Penedense,Ygor,,,normal,RSSSF
 2006-0051,Penedense,Rogério,,,normal,RSSSF
 2006-0052,Ipanema-AL,Gerônimo,,,normal,RSSSF
@@ -745,7 +745,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0114,CSA,Jean,,,normal,RSSSF
 2006-0114,CSA,Ricardo Boiadeiro,,,normal,RSSSF
 2006-0114,Penedense,Rômulo,,,normal,RSSSF
-2006-0115,Penedense,Dêleu/OG,,,normal,RSSSF
+2006-0115,Penedense,Dêleu,,,contra,RSSSF
 2006-0115,Corinthians-AL,Lico,,,normal,RSSSF
 2006-0116,Murici,Aldo,,,normal,RSSSF
 2006-0116,Murici,Ênio,,,normal,RSSSF
@@ -770,7 +770,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0121,ASA,Gílson Costa,,,normal,RSSSF
 2006-0121,ASA,Cleiton,,,normal,RSSSF
 2006-0122,Corinthians-AL,Elpídio Silva,,,normal,RSSSF
-2006-0123,Corinthians-AL,Márcio/OG,,,normal,RSSSF
+2006-0123,Corinthians-AL,Márcio,,,contra,RSSSF
 2006-0123,Corinthians-AL,Julinho,,,normal,RSSSF
 2006-0123,ASA,Gílson Costa,,,normal,RSSSF
 2006-0123,ASA,Arlindo,,,normal,RSSSF
@@ -896,7 +896,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0003,Corinthians-AL,Bibi,,,normal,RSSSF
 2007-0004,ASA,Luciano Paraíba,,,normal,RSSSF
 2007-0004,CSE,Fabiano,,,normal,RSSSF
-2007-0005,CSA,Pires/OG,,,normal,RSSSF
+2007-0005,CSA,Pires,,,contra,RSSSF
 2007-0005,CRB,Ivan Schumacher,,,normal,RSSSF
 2007-0005,CRB,Anderson,,,normal,RSSSF
 2007-0006,Corinthians-AL,Léo Macaé,,,normal,RSSSF
@@ -941,7 +941,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0016,Corinthians-AL,Léo Macaé,,,normal,RSSSF
 2007-0017,Igaci,André Sergipano,,,normal,RSSSF
 2007-0017,Murici,Cris,,,normal,RSSSF
-2007-0018,ASA,Robson/OG,,,normal,RSSSF
+2007-0018,ASA,Robson,,,contra,RSSSF
 2007-0019,Coruripe,Devid,,,normal,RSSSF
 2007-0020,CSA,Alexsandro,,,normal,RSSSF
 2007-0020,CSA,Alexsandro,,,normal,RSSSF
@@ -1041,7 +1041,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0054,Igaci,Ronald,,,normal,RSSSF
 2007-0054,Igaci,Gilmar,,,normal,RSSSF
 2007-0055,CSA,Clayton,,,normal,RSSSF
-2007-0055,CSA,Cal/OG,,,normal,RSSSF
+2007-0055,CSA,Cal,,,contra,RSSSF
 2007-0055,Penedense,Júnior Santos,,,normal,RSSSF
 2007-0055,Penedense,Oliveira,,,normal,RSSSF
 2007-0056,Igaci,Sóstenes,,,normal,RSSSF
@@ -1093,7 +1093,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0075,ASA,Nem,,,normal,RSSSF
 2007-0076,Penedense,Oliveira,,,normal,RSSSF
 2007-0076,CRB,Anderson Potty,,,normal,RSSSF
-2007-0077,Corinthians-AL,Lico/OG,,,normal,RSSSF
+2007-0077,Corinthians-AL,Lico,,,contra,RSSSF
 2007-0077,Corinthians-AL,Fábio,,,normal,RSSSF
 2007-0077,Corinthians-AL,Ferreira,,,normal,RSSSF
 2007-0077,ASA,Rosivaldo,,,normal,RSSSF
@@ -1110,7 +1110,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0079,Igaci,Sóstenes,,,normal,RSSSF
 2007-0080,CSA,Jean,,,normal,RSSSF
 2007-0080,CSA,Rodiney,,,normal,RSSSF
-2007-0080,Murici,Matteus/OG,,,normal,RSSSF
+2007-0080,Murici,Matteus,,,contra,RSSSF
 2007-0080,Murici,Peixinho,,,normal,RSSSF
 2007-0081,CRB,Anderson Potty,,,normal,RSSSF
 2007-0081,CRB,Claudinho,,,normal,RSSSF
@@ -1125,7 +1125,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0084,Igaci,Joab,,,normal,RSSSF
 2007-0085,ASA,Gustavo,,,normal,RSSSF
 2007-0085,ASA,Gustavo,,,normal,RSSSF
-2007-0085,Murici,Souza/OG,,,normal,RSSSF
+2007-0085,Murici,Souza,,,contra,RSSSF
 2007-0085,Murici,Peixinho,,,normal,RSSSF
 2007-0086,Corinthians-AL,Fábio,,,normal,RSSSF
 2007-0086,Corinthians-AL,Maizena,,,normal,RSSSF
@@ -1214,7 +1214,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0117,Penedense,Júnior Santos,,,normal,RSSSF
 2007-0117,Penedense,Júnior Santos,,,normal,RSSSF
 2007-0118,Corinthians-AL,Edson,,,normal,RSSSF
-2007-0118,Corinthians-AL,Neto/OG,,,normal,RSSSF
+2007-0118,Corinthians-AL,Neto,,,contra,RSSSF
 2007-0118,Corinthians-AL,Édson Sá,,,normal,RSSSF
 2007-0118,ASA,Didira,,,normal,RSSSF
 2007-0118,ASA,Rincón,,,normal,RSSSF
@@ -1230,7 +1230,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0002,Coruripe,Leandro,,,normal,RSSSF
 2008-0002,Coruripe,Geninho,,,normal,RSSSF
 2008-0002,Coruripe,Geninho,,,normal,RSSSF
-2008-0002,Coruripe,Andr  Concei o/OG,,,normal,RSSSF
+2008-0002,Coruripe,Andr  Concei o,,,contra,RSSSF
 2008-0002,Coruripe,Luciano Dias,,,normal,RSSSF
 2008-0002,Santa Rita,Andr  Concei o,,,normal,RSSSF
 2008-0003,CSA,Helinho,,,normal,RSSSF
@@ -1326,7 +1326,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0032,ASA,Montanha,,,normal,RSSSF
 2008-0032,ASA,Eridon,,,normal,RSSSF
 2008-0032,ASA,Anderson,,,normal,RSSSF
-2008-0033,CSA,Daniel/OG,,,normal,RSSSF
+2008-0033,CSA,Daniel,,,contra,RSSSF
 2008-0033,Corinthians-AL,Reinaldo,,,normal,RSSSF
 2008-0033,Corinthians-AL,Irineu,,,normal,RSSSF
 2008-0034,Igaci,J nio,,,normal,RSSSF
@@ -1385,7 +1385,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0052,Coruripe,Maicon,,,normal,RSSSF
 2008-0052,Coruripe,Maicon,,,normal,RSSSF
 2008-0052,Coruripe,Jaelson,,,normal,RSSSF
-2008-0052,ASA,Fernandinho/OG,,,normal,RSSSF
+2008-0052,ASA,Fernandinho,,,contra,RSSSF
 2008-0052,ASA,Mari lson,,,normal,RSSSF
 2008-0053,Murici,Gu ba,,,normal,RSSSF
 2008-0053,Murici,Dinda,,,normal,RSSSF
@@ -1485,6 +1485,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0005,Corinthians-AL,Tozin,83,,normal,RSSSF
 2009-0006,Capelense-AL,Iure,85,,normal,RSSSF
 2009-0006,CSA,Kemps,72,,normal,RSSSF
+2009-0007,ASA,Vitor,61,,contra,RSSSF
+2009-0007,ASA,Alex Pedroso(2),,,normal,RSSSF
+2009-0007,ASA,Alex Pedroso(2),87,,normal,RSSSF
 2009-0008,CRB,Jhonnatan,86,,normal,RSSSF
 2009-0008,CSE,Denilson,73,,normal,RSSSF
 2009-0009,Corinthians-AL,Tozin,61,,normal,RSSSF
@@ -1508,7 +1511,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0015,Ipanema-AL,Dinda,12,,normal,RSSSF
 2009-0015,Ipanema-AL,Neto,39,,normal,RSSSF
 2009-0016,CRB,Calmon,5,,normal,RSSSF
-2009-0016,Igaci,Rincón ?p,,,normal,RSSSF
+2009-0016,Igaci,Rincón,,,penalti,RSSSF
 2009-0017,Ipanema-AL,Sóstenes,,,normal,RSSSF
 2009-0017,Ipanema-AL,Nenê,,,normal,RSSSF
 2009-0017,Ipanema-AL,Dinda,,,normal,RSSSF
@@ -1541,7 +1544,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0027,ASA,Thiago,,,normal,RSSSF
 2009-0027,ASA,Jota,58,,normal,RSSSF
 2009-0027,CSE,Rogério,5,,normal,RSSSF
-2009-0027,CSE,?,,,normal,RSSSF
+2009-0027,CSE,,,,normal,RSSSF
 2009-0028,Corinthians-AL,Afonso,57,,normal,RSSSF
 2009-0031,ASA,Marcelinho,,,normal,RSSSF
 2009-0033,Ipanema-AL,Sóstenes,,,normal,RSSSF
@@ -1567,7 +1570,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0048,Murici,Alan,,,normal,RSSSF
 2009-0049,Ipanema-AL,Neto,,,normal,RSSSF
 2009-0049,ASA,Júnior,,,normal,RSSSF
-2009-0049,ASA,Antonelli ?c,,,normal,RSSSF
+2009-0049,ASA,Antonelli,,,normal,RSSSF
 2009-0050,CRB,Jhonnatan,,,normal,RSSSF
 2009-0050,CRB,Tony,,,normal,RSSSF
 2009-0052,CRB,Jhonnatan,30,,normal,RSSSF
@@ -1675,6 +1678,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0089,Coruripe,Cleitinho,,,normal,RSSSF
 2009-0089,ASA,Júnior,,,normal,RSSSF
 2009-0089,ASA,Didira,,,normal,RSSSF
+2009-0090,Capelense-AL,Diogo,,,normal,RSSSF
+2009-0090,Capelense-AL,Joab,,,normal,RSSSF
+2009-0090,Capelense-AL,Marcelo Fumaça(2),,,normal,RSSSF
+2009-0090,Capelense-AL,,,,normal,RSSSF
+2009-0090,Igaci,Rincón,,,normal,RSSSF
+2009-0090,Igaci,Palinha,,,normal,RSSSF
+2009-0090,Igaci,Maranhão(2),,,normal,RSSSF
+2009-0090,Igaci,,,,normal,RSSSF
 2009-0091,CSA,Camilo,6,,normal,RSSSF
 2009-0091,CSA,Camilo,84,,normal,RSSSF
 2009-0091,CSA,Fagner,82,,normal,RSSSF

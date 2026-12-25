@@ -77,7 +77,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0019,Operário-MS,Marco Antônio,,,normal,RSSSF
 2004-0019,Operário-MS,Serginho,,,normal,RSSSF
 2004-0019,Coxim,Ronaldo,,,normal,RSSSF
-2004-0020,Comercial-MS,??,52,,normal,RSSSF
+2004-0020,Comercial-MS,,52,,normal,RSSSF
 2004-0020,SERC,William,13,,normal,RSSSF
 2004-0020,SERC,Edinho,25,,normal,RSSSF
 2004-0021,Operário-MS,Aguiar,,,normal,RSSSF
@@ -100,7 +100,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0025,Comercial-MS,Hodirlei,15,,normal,RSSSF
 2004-0025,Comercial-MS,Zé Maria,57,,normal,RSSSF
 2004-0025,Operário-MS,Marco Antônio,1,,normal,RSSSF
-2004-0025,Operário-MS,??',,,normal,RSSSF
+2004-0025,Operário-MS,,,,normal,RSSSF
 2004-0025,Operário-MS,Serginho,41,,normal,RSSSF
 2004-0025,Operário-MS,Serginho,58,,normal,RSSSF
 2004-0026,Águia Negra,André Silva,,,normal,RSSSF
@@ -192,7 +192,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0055,CENE,Alex Fabiano,74,,normal,RSSSF
 2004-0056,SERC,Buti,65,,normal,RSSSF
 2004-0060,CENE,Alex Fabiano,25,,normal,RSSSF
-2004-0060,CENE,??',,,normal,RSSSF
+2004-0060,CENE,,,,normal,RSSSF
 2004-0060,CENE,Kim,31,,normal,RSSSF
 2004-0060,CENE,Kim,48,,normal,RSSSF
 2004-0060,CENE,Castilho,60,,penalti,RSSSF
@@ -214,9 +214,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0066,Taveirópolis,Jonei,,,normal,RSSSF
 2004-0067,Operário-MS,Aguiar,40,,normal,RSSSF
 2004-0069,SERC,William,4,,normal,RSSSF
-2004-0069,SERC,??,,,normal,RSSSF
+2004-0069,SERC,,,,normal,RSSSF
 2004-0069,SERC,Zincon,,,normal,RSSSF
-2004-0069,Comercial-MS,Edinho/OG,,,normal,RSSSF
+2004-0069,Comercial-MS,Edinho,,,contra,RSSSF
 2004-0070,Águia Negra,Wilian,,,normal,RSSSF
 2004-0070,Águia Negra,Wilian,,,normal,RSSSF
 2004-0070,Águia Negra,Wilian,,,normal,RSSSF
@@ -226,7 +226,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0070,União-MS,Ronaldo,,,normal,RSSSF
 2004-0070,União-MS,Serginho,,,normal,RSSSF
 2004-0071,Operário-MS,Marco Antônio,,,normal,RSSSF
-2004-0071,Comercial-MS,?,,,normal,RSSSF
+2004-0071,Comercial-MS,,,,normal,RSSSF
 2004-0072,CENE,Alex Fabiano,21,,normal,RSSSF
 2004-0072,CENE,Amaral,41,,normal,RSSSF
 2004-0072,SERC,Cafu,38,,normal,RSSSF
@@ -270,8 +270,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0009,CENE,Jorge,30,,normal,RSSSF
 2005-0009,CENE,Carlinhos,34,,normal,RSSSF
 2005-0009,CENE,Carlinhos,61,,normal,RSSSF
-2005-0009,CENE,??,,,normal,RSSSF
-2005-0009,CENE,??,,,normal,RSSSF
+2005-0009,CENE,,,,normal,RSSSF
+2005-0009,CENE,,,,normal,RSSSF
 2005-0009,CENE,Rodrigo Aires,35,,normal,RSSSF
 2005-0009,CENE,Julio César,70,,normal,RSSSF
 2005-0010,Maracaju,Rochinha,,,normal,RSSSF
@@ -415,8 +415,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0059,Coxim,Amarildo,10,,normal,RSSSF
 2009-0059,União-MS,André,77,,normal,RSSSF
 2009-0060,Costa Rica EC,Diógenes,,,normal,RSSSF
-2009-0060,Costa Rica EC,Sandrinho ?,,,normal,RSSSF
-2009-0060,Costa Rica EC,?p,,,normal,RSSSF
+2009-0060,Costa Rica EC,Sandrinho,,,normal,RSSSF
+2009-0060,Costa Rica EC,,,,penalti,RSSSF
 2009-0062,7 de Setembro-MS,Elivelton,,,normal,RSSSF
 2009-0062,7 de Setembro-MS,Fabrício,,,normal,RSSSF
 2009-0062,7 de Setembro-MS,Vágner,,,normal,RSSSF
@@ -497,7 +497,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0114,Nova Andradina,Bruno,9,,normal,RSSSF
 2009-0117,Costa Rica EC,Diogenes,13,,normal,RSSSF
 2009-0124,Pantanal,Rodrigo Tanque,,,normal,RSSSF
-2009-0124,Águia Negra,Jeferson ?p,,,normal,RSSSF
+2009-0124,Águia Negra,Jeferson,,,penalti,RSSSF
 2009-0125,Naviraiense,Cristiano,38,,normal,RSSSF
 2009-0126,Costa Rica EC,André Ceará,2,,normal,RSSSF
 2009-0126,Rio Verde-MS,Magno,15,,normal,RSSSF
@@ -876,7 +876,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0016,Comercial-MS,Erick,42,,normal,RSSSF
 2015-0017,Comercial-MS,Jeferson Tanque,61,,normal,RSSSF
 2015-0017,Comercial-MS,Erick,79,,normal,RSSSF
-2015-0018,Costa Rica EC,Fabão/OG,,,normal,RSSSF
+2015-0018,Costa Rica EC,Fabão,,,contra,RSSSF
 2015-0018,Costa Rica EC,Índio,18,,normal,RSSSF
 2015-0018,Costa Rica EC,Elton,59,,normal,RSSSF
 2015-0018,Costa Rica EC,Marcelinho,74,,normal,RSSSF

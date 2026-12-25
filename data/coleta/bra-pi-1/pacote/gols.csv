@@ -255,7 +255,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0015,River-PI,Mairan,,,normal,RSSSF
 2002-0016,Oeiras AC,Dero,,,normal,RSSSF
 2002-0016,Oeiras AC,Bone,,,normal,RSSSF
-2002-0016,Picos,Roberval/OG,,,normal,RSSSF
+2002-0016,Picos,Roberval,,,contra,RSSSF
 2002-0017,Comercial-PI,Berimbau,,,normal,RSSSF
 2002-0017,Comercial-PI,Piau,,,normal,RSSSF
 2002-0017,Corisabbá,Ferrim,,,normal,RSSSF
@@ -444,7 +444,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0028,Comercial-PI,Marcelo,,,normal,RSSSF
 2003-0028,Comercial-PI,Marcelo,,,normal,RSSSF
 2003-0028,Comercial-PI,Marcelo,,,normal,RSSSF
-2003-0028,Oeiras AC,?,,,normal,RSSSF
+2003-0028,Oeiras AC,,,,normal,RSSSF
 2003-0030,Picos,Gercivan,,,normal,RSSSF
 2003-0030,Corisabbá,Osório,,,normal,RSSSF
 2003-0031,Flamengo-PI,Sílvio,2,,normal,RSSSF
@@ -473,7 +473,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0049,Flamengo-PI,Henrique,,,normal,RSSSF
 2003-0049,Flamengo-PI,Henrique,,,normal,RSSSF
 2003-0049,Flamengo-PI,Joniel,,,normal,RSSSF
-2003-0049,Comercial-PI,Mota/OG,,,normal,RSSSF
+2003-0049,Comercial-PI,Mota,,,contra,RSSSF
 2003-0050,River-PI,Gildásio,,,normal,RSSSF
 2003-0050,River-PI,Ivair,,,normal,RSSSF
 2003-0050,River-PI,Maradona,,,normal,RSSSF
@@ -492,7 +492,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0054,Parnaíba,Gil Bala,,,normal,RSSSF
 2003-0055,Flamengo-PI,Biro-Biro,,,normal,RSSSF
 2003-0055,Flamengo-PI,Henrique,,,normal,RSSSF
-2003-0055,Flamengo-PI,Mauricio/OG,,,normal,RSSSF
+2003-0055,Flamengo-PI,Mauricio,,,contra,RSSSF
 2003-0055,Comercial-PI,Berimbau/PEN,,,normal,RSSSF
 2003-0057,Piauí,Marcelo,,,normal,RSSSF
 2003-0057,Piauí,Antônio Carlos,,,normal,RSSSF
@@ -576,7 +576,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0085,Parnaíba,Gil Bala,,,penalti,RSSSF
 2003-0086,River-PI,Maradona,7,,penalti,RSSSF
 2003-0086,River-PI,Maradona,24,,normal,RSSSF
-2003-0086,River-PI,?,,,normal,RSSSF
+2003-0086,River-PI,,,,normal,RSSSF
 2003-0086,Flamengo-PI,Eliomar,9,,normal,RSSSF
 2003-0086,Flamengo-PI,Sílvio,23,,normal,RSSSF
 2003-0086,Flamengo-PI,Sílvio,55,,normal,RSSSF
@@ -601,7 +601,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0004,Oeiras AC,Paulinho,57,,normal,RSSSF
 2004-0004,River-PI,Ivair,35,,normal,RSSSF
 2004-0004,River-PI,Anderson,51,,normal,RSSSF
-2004-0005,Comercial-PI,?,,,normal,RSSSF
+2004-0005,Comercial-PI,,,,normal,RSSSF
 2004-0005,Flamengo-PI,Serginho,,,normal,RSSSF
 2004-0006,Caiçara,Jean,,,normal,RSSSF
 2004-0007,4 de Julho,Batata,,,normal,RSSSF
@@ -735,7 +735,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0008,Parnaíba,Delano,52,,normal,RSSSF
 2005-0010,Piauí,Neném,73,,normal,RSSSF
 2005-0011,4 de Julho,Fredsom,,,normal,RSSSF
-2005-0011,River-PI,Cachico/OG,,,normal,RSSSF
+2005-0011,River-PI,Cachico,,,contra,RSSSF
 2005-0012,Flamengo-PI,Delano,7,,normal,RSSSF
 2005-0012,Flamengo-PI,Bambam,33,,penalti,RSSSF
 2005-0012,Comercial-PI,Piaba,29,,normal,RSSSF
@@ -779,6 +779,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0034,Barras,Kiko,30,,normal,RSSSF
 2006-0034,Parnaíba,Nildo,22,,normal,RSSSF
 2006-0034,Parnaíba,Berg,55,,normal,RSSSF
+2006-0068,Parnaíba,Cristóvão,56,,penalti,RSSSF
 2010-0008,Flamengo-PI,Leandro Porto,,,normal,RSSSF
 2010-0008,Flamengo-PI,Leandro Porto,,,normal,RSSSF
 2010-0008,Flamengo-PI,Antônio Carlos,,,normal,RSSSF
@@ -886,7 +887,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0054,4 de Julho,Alex Paraiba,43,,normal,RSSSF
 2010-0054,Comercial-PI,Tiaguinho,45,2,normal,RSSSF
 2010-0054,Comercial-PI,Zé Rodrigues,50,,normal,RSSSF
-2010-0054,Comercial-PI,Toni ?p,,,normal,RSSSF
+2010-0054,Comercial-PI,Toni,,,penalti,RSSSF
 2010-0055,4 de Julho,Émerson,27,,normal,RSSSF
 2010-0055,4 de Julho,Lira,62,,normal,RSSSF
 2010-0055,4 de Julho,Pretinho,89,,normal,RSSSF
@@ -907,7 +908,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0062,Flamengo-PI,Serginho,,,normal,RSSSF
 2010-0062,Flamengo-PI,Laércio,21,,normal,RSSSF
 2010-0062,Flamengo-PI,Roni,45,1,normal,RSSSF
-2010-0062,Flamengo-PI,?,,,normal,RSSSF
+2010-0062,Flamengo-PI,,,,normal,RSSSF
 2010-0063,Piauí,Índio,27,,normal,RSSSF
 2010-0063,Parnaíba,Da Silva,1,,normal,RSSSF
 2010-0065,4 de Julho,Agnaldo,9,,normal,RSSSF
@@ -941,7 +942,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0079,Barras,Cipó,90,,normal,RSSSF
 2010-0079,Barras,Flavinho,90,1,normal,RSSSF
 2010-0079,Comercial-PI,Evandro,,,normal,RSSSF
-2010-0079,Comercial-PI,Zé Rodrigues ?p,,,normal,RSSSF
+2010-0079,Comercial-PI,Zé Rodrigues,,,penalti,RSSSF
 2010-0080,Picos,Buiu,,,normal,RSSSF
 2010-0080,Picos,Cristiano de Jesus,26,,normal,RSSSF
 2010-0080,Picos,Rafael,35,,normal,RSSSF
@@ -953,7 +954,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0082,Flamengo-PI,Zuza,106,,normal,RSSSF
 2010-0082,Flamengo-PI,Roni,115,,normal,RSSSF
 2010-0082,Flamengo-PI,Laércio,25,,normal,RSSSF
-2010-0082,Flamengo-PI,Eduardo Igor ?,,,normal,RSSSF
+2010-0082,Flamengo-PI,Eduardo Igor,,,normal,RSSSF
 2010-0082,Picos,Davi,73,,falta,RSSSF
 2010-0083,Flamengo-PI,Antonio Carlos,38,,penalti,RSSSF
 2010-0083,Flamengo-PI,Antonio Carlos,85,,normal,RSSSF
@@ -1510,6 +1511,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0050,Altos,Manoel,88,,normal,RSSSF
 2017-0050,Parnaíba,Janio Daniel,3,,normal,RSSSF
 2017-0050,Parnaíba,Janio Daniel,86,,normal,RSSSF
+2018-0018,4 de Julho,Rafael Freitas,25,,normal,RSSSF
+2018-0018,4 de Julho,Paulinho Mossoró,27,,normal,RSSSF
+2018-0018,4 de Julho,Ted Love,63,,normal,RSSSF
 2019-0001,Altos,Luisão,59,,normal,RSSSF
 2019-0001,4 de Julho,Célio Carioca,61,,normal,RSSSF
 2019-0003,Flamengo-PI,Batista,73,,normal,RSSSF

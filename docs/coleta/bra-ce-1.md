@@ -107,30 +107,30 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1998 | RSSSF | 11 | 75 (0) | 248 | 0 | 3 / 4 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1999 | RSSSF | 10 | 168 (0) | 490 | 0 | 0 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2000 | RSSSF | 10 | 132 (0) | 340 | 2 | 3 / 1 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2001 | RSSSF + ogol | 10 | 102 (102) | 317 | 0 | 2 / 3 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2001 | RSSSF + ogol | 10 | 102 (102) | 317 | 0 | 1 / 2 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2002 | RSSSF + ogol | 10 | 151 (151) | 490 | 476 | 1 / 5 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2003 | RSSSF + ogol | 10 | 96 (95) | 300 | 7 | 2 / 1 | Fortaleza | RSSSF (classificação geral publicada) |
 | 2004 | RSSSF + ogol | 10 | 102 (102) | 312 | 285 | 2 / 1 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2005 | RSSSF + ogol | 10 | 102 (102) | 303 | 268 | 3 / 0 | Fortaleza | RSSSF (classificação geral publicada) |
 | 2006 | RSSSF + ogol | 10 | 96 (96) | 313 | 0 | 1 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2007 | RSSSF + ogol | 10 | 96 (96) | 324 | 0 | 2 / 1 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2008 | RSSSF + ogol | 10 | 104 (104) | 334 | 0 | 2 / 3 | Fortaleza | RSSSF (classificação geral publicada) |
-| 2009 | RSSSF + ogol | 10 | 105 (105) | 315 | 5 | 2 / 2 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2010 | RSSSF + ogol | 12 | 142 (142) | 432 | 0 | 1 / 4 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2011 | RSSSF + ogol | 12 | 140 (140) | 456 | 0 | 1 / 4 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2012 | RSSSF + ogol | 12 | 138 (140) | 407 | 0 | 0 / 2 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2007 | RSSSF + ogol | 10 | 96 (96) | 324 | 0 | 1 / 1 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2008 | RSSSF + ogol | 10 | 104 (104) | 334 | 0 | 1 / 3 | Fortaleza | RSSSF (classificação geral publicada) |
+| 2009 | RSSSF + ogol | 10 | 105 (105) | 315 | 5 | 1 / 2 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2010 | RSSSF + ogol | 12 | 142 (142) | 432 | 0 | 0 / 3 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2011 | RSSSF + ogol | 12 | 140 (140) | 456 | 0 | 1 / 3 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2012 | RSSSF + ogol | 12 | 138 (140) | 407 | 0 | 0 / 1 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2013 | RSSSF + ogol | 11 | 134 (134) | 358 | 151 | 1 / 2 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2014 | RSSSF + ogol | 11 | 108 (108) | 319 | 319 | 2 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2015 | RSSSF + ogol | 10 | 76 (76) | 222 | 222 | 7 / 1 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2016 | RSSSF + ogol | 10 | 76 (76) | 186 | 185 | 10 / 0 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2016 | RSSSF + ogol | 10 | 76 (76) | 186 | 185 | 5 / 0 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2017 | RSSSF + ogol | 10 | 61 (62) | 163 | 158 | 8 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2018 | RSSSF + ogol | 10 | 66 (66) | 192 | 0 | 1 / 1 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2019 | RSSSF + ogol | 10 | 62 (62) | 146 | 144 | 5 / 0 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2020 | RSSSF + ogol | 10 | 60 (60) | 139 | 111 | 1 / 1 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2021 | RSSSF + ogol | 10 | 59 (59) | 181 | 181 | 2 / 3 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2021 | RSSSF + ogol | 10 | 59 (59) | 181 | 181 | 1 / 2 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2022 | RSSSF + ogol | 10 | 65 (66) | 152 | 140 | 0 / 0 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2023 | RSSSF + ogol | 11 | 47 (47) | 132 | 62 | 1 / 1 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2024 | RSSSF + ogol | 10 | 47 (47) | 116 | 114 | 6 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2024 | RSSSF + ogol | 10 | 47 (47) | 116 | 114 | 3 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2025 | ogol | 10 | 42 (42) | 117 | 0 | 0 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2026 | ogol | 10 | 43 (43) | 94 | 0 | 0 / 0 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 
@@ -1389,8 +1389,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - tabela publicada x jogos — Segunda fase / -: Guarany tabela [9, 3, 3, 3, 14, 10] jogos [9, 3, 4, 2, 14, 10] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Segunda fase / -: Juazeiro-CE tabela [9, 3, 1, 5, 11, 19] jogos [9, 2, 2, 5, 11, 19] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Segunda fase / -: Guarany tabela [9, 3, 3, 3, 14, 10] jogos [9, 3, 4, 2, 14, 10] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Segunda fase / -: Juazeiro-CE tabela [9, 3, 1, 5, 11, 19] jogos [9, 2, 2, 5, 11, 19] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Final / -: Fortaleza tabela [18, 14, 2, 2, 39, 19] jogos [26, 19, 4, 3, 62, 28] — a tabela conta 18 jogos e as fontes trazem 26
 - tabela publicada x jogos — Final / -: Ceará tabela [18, 9, 4, 5, 38, 25] jogos [26, 11, 7, 8, 55, 40] — a tabela conta 18 jogos e as fontes trazem 26
 - tabela publicada x jogos — Final / -: Guarany tabela [18, 6, 6, 6, 30, 26] jogos [20, 6, 8, 6, 32, 29] — a tabela conta 18 jogos e as fontes trazem 20
@@ -1576,18 +1574,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Primeira fase / -: Quixadá tabela [11, 3, 2, 6, 8, 23] jogos [22, 7, 3, 12, 27, 52] — a tabela conta 11 jogos e as fontes trazem 22
 - tabela publicada x jogos — Primeira fase / -: Guarani de Juazeiro tabela [11, 1, 6, 4, 12, 16] jogos [22, 7, 7, 8, 29, 33] — a tabela conta 11 jogos e as fontes trazem 22
 - tabela publicada x jogos — Primeira fase / -: Boa Viagem tabela [11, 2, 1, 8, 12, 23] jogos [22, 4, 4, 14, 25, 43] — a tabela conta 11 jogos e as fontes trazem 22
-- tabela publicada x jogos — Primeira fase / -: Ceará tabela [11, 7, 4, 0, 23, 4] jogos [22, 11, 5, 6, 41, 18] — a tabela conta 11 jogos e as fontes trazem 22
-- tabela publicada x jogos — Primeira fase / -: Guarany tabela [11, 6, 3, 2, 23, 12] jogos [22, 11, 9, 2, 39, 23] — a tabela conta 11 jogos e as fontes trazem 22
-- tabela publicada x jogos — Primeira fase / -: Horizonte tabela [11, 6, 3, 2, 19, 12] jogos [22, 12, 5, 5, 44, 28] — a tabela conta 11 jogos e as fontes trazem 22
-- tabela publicada x jogos — Primeira fase / -: Crato tabela [11, 6, 0, 5, 13, 16] jogos [22, 11, 0, 11, 29, 28] — a tabela conta 11 jogos e as fontes trazem 22
-- tabela publicada x jogos — Primeira fase / -: Ferroviário-CE tabela [11, 5, 3, 3, 16, 15] jogos [22, 11, 6, 5, 31, 23] — a tabela conta 11 jogos e as fontes trazem 22
-- tabela publicada x jogos — Primeira fase / -: Fortaleza tabela [11, 5, 2, 4, 17, 13] jogos [22, 11, 4, 7, 39, 28] — a tabela conta 11 jogos e as fontes trazem 22
-- tabela publicada x jogos — Primeira fase / -: Limoeiro tabela [11, 4, 0, 7, 17, 17] jogos [22, 6, 4, 12, 34, 43] — a tabela conta 11 jogos e as fontes trazem 22
-- tabela publicada x jogos — Primeira fase / -: Maranguape tabela [11, 3, 3, 5, 11, 15] jogos [22, 6, 4, 12, 24, 33] — a tabela conta 11 jogos e as fontes trazem 22
-- tabela publicada x jogos — Primeira fase / -: Itapipoca tabela [11, 3, 3, 5, 13, 18] jogos [22, 6, 7, 9, 29, 39] — a tabela conta 11 jogos e as fontes trazem 22
-- tabela publicada x jogos — Primeira fase / -: Quixadá tabela [11, 3, 2, 6, 8, 23] jogos [22, 7, 3, 12, 27, 52] — a tabela conta 11 jogos e as fontes trazem 22
-- tabela publicada x jogos — Primeira fase / -: Guarani de Juazeiro tabela [11, 1, 6, 4, 12, 16] jogos [22, 7, 7, 8, 29, 33] — a tabela conta 11 jogos e as fontes trazem 22
-- tabela publicada x jogos — Primeira fase / -: Boa Viagem tabela [11, 2, 1, 8, 12, 23] jogos [22, 4, 4, 14, 25, 43] — a tabela conta 11 jogos e as fontes trazem 22
 - tabela publicada x jogos — Fase final / -: Guarany tabela [26, 12, 11, 3, 47, 31] jogos [28, 12, 11, 5, 49, 43] — a tabela conta 26 jogos e as fontes trazem 28
 - tabela publicada x jogos — Fase final / -: Horizonte tabela [24, 12, 6, 6, 47, 32] jogos [26, 14, 6, 6, 59, 34] — a tabela conta 24 jogos e as fontes trazem 26
 - placar diferente no ogol — Limoeiro x Crato (2010-01-27): RSSSF 0-3, ogol 0-1; fica o da RSSSF
@@ -1608,18 +1594,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Primeira fase / -: Crato tabela [11, 2, 3, 6, 13, 20] jogos [22, 6, 3, 13, 33, 47] — a tabela conta 11 jogos e as fontes trazem 22
 - tabela publicada x jogos — Primeira fase / -: Quixadá tabela [11, 2, 3, 6, 12, 25] jogos [22, 5, 4, 13, 27, 49] — a tabela conta 11 jogos e as fontes trazem 22
 - tabela publicada x jogos — Primeira fase / -: Ferroviário-CE tabela [11, 2, 1, 8, 12, 26] jogos [22, 6, 2, 14, 21, 45] — a tabela conta 11 jogos e as fontes trazem 22
-- tabela publicada x jogos — Primeira fase / -: Ceará tabela [11, 8, 0, 3, 27, 11] jogos [22, 17, 2, 3, 49, 18] — a tabela conta 11 jogos e as fontes trazem 22
-- tabela publicada x jogos — Primeira fase / -: Guarani de Juazeiro tabela [11, 6, 3, 2, 21, 15] jogos [22, 12, 6, 4, 44, 30] — a tabela conta 11 jogos e as fontes trazem 22
-- tabela publicada x jogos — Primeira fase / -: Horizonte tabela [11, 6, 2, 3, 28, 20] jogos [22, 11, 4, 7, 48, 37] — a tabela conta 11 jogos e as fontes trazem 22
-- tabela publicada x jogos — Primeira fase / -: Guarany tabela [11, 6, 2, 3, 19, 17] jogos [22, 10, 7, 5, 39, 30] — a tabela conta 11 jogos e as fontes trazem 22
-- tabela publicada x jogos — Primeira fase / -: Itapipoca tabela [11, 6, 1, 4, 16, 13] jogos [22, 10, 2, 10, 29, 36] — a tabela conta 11 jogos e as fontes trazem 22
-- tabela publicada x jogos — Primeira fase / -: Tiradentes-CE tabela [11, 5, 2, 4, 24, 18] jogos [22, 10, 2, 10, 45, 33] — a tabela conta 11 jogos e as fontes trazem 22
-- tabela publicada x jogos — Primeira fase / -: Fortaleza tabela [11, 5, 0, 6, 19, 17] jogos [22, 12, 3, 7, 44, 29] — a tabela conta 11 jogos e as fontes trazem 22
-- tabela publicada x jogos — Primeira fase / -: Icasa tabela [11, 4, 3, 4, 21, 23] jogos [22, 8, 4, 10, 30, 35] — a tabela conta 11 jogos e as fontes trazem 22
-- tabela publicada x jogos — Primeira fase / -: Ferroviário-CE tabela [11, 4, 1, 6, 9, 19] jogos [22, 6, 2, 14, 21, 45] — a tabela conta 11 jogos e as fontes trazem 22
-- tabela publicada x jogos — Primeira fase / -: Crato tabela [11, 4, 0, 7, 20, 26] jogos [22, 6, 3, 13, 33, 47] — a tabela conta 11 jogos e as fontes trazem 22
-- tabela publicada x jogos — Primeira fase / -: Quixadá tabela [11, 3, 1, 7, 15, 24] jogos [22, 5, 4, 13, 27, 49] — a tabela conta 11 jogos e as fontes trazem 22
-- tabela publicada x jogos — Primeira fase / -: Limoeiro tabela [11, 0, 3, 8, 8, 24] jogos [22, 3, 5, 14, 22, 42] — a tabela conta 11 jogos e as fontes trazem 22
 - tabela publicada x jogos — Primeira fase / -: Ceará tabela [11, 8, 0, 3, 27, 11] jogos [22, 17, 2, 3, 49, 18] — a tabela conta 11 jogos e as fontes trazem 22
 - tabela publicada x jogos — Primeira fase / -: Guarani de Juazeiro tabela [11, 6, 3, 2, 21, 15] jogos [22, 12, 6, 4, 44, 30] — a tabela conta 11 jogos e as fontes trazem 22
 - tabela publicada x jogos — Primeira fase / -: Horizonte tabela [11, 6, 2, 3, 28, 20] jogos [22, 11, 4, 7, 48, 37] — a tabela conta 11 jogos e as fontes trazem 22
@@ -1655,7 +1629,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2012
 
-- tabela publicada x jogos — Primeira fase / -: Guarani de Juazeiro tabela [22, 9, 2, 11, 36, 37] jogos [22, 9, 2, 11, 36, 36] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / -: Guarani de Juazeiro tabela [22, 9, 2, 11, 36, 37] jogos [22, 9, 2, 11, 36, 36] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Tiradentes-CE 3-0 Icasa: RSSSF 2012-04-10, ogol 2012-03-10; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Crateús 2-1 Crato: RSSSF 2012-04-11, ogol 2012-03-11; fica a da RSSSF
@@ -1742,8 +1715,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2021
 
-- tabela publicada x jogos — Segunda fase / -: Caucaia tabela [7, 2, 1, 4, 12, 24] jogos [7, 1, 1, 5, 11, 25] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Segunda fase / -: Icasa tabela [7, 0, 0, 7, 2, 20] jogos [7, 1, 0, 6, 3, 19] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Segunda fase / -: Caucaia tabela [7, 2, 1, 4, 12, 24] jogos [7, 1, 1, 5, 11, 25] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Segunda fase / -: Icasa tabela [7, 0, 0, 7, 2, 20] jogos [7, 1, 0, 6, 3, 19] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase final / -: Caucaia tabela [14, 5, 2, 7, 26, 30] jogos [14, 4, 2, 8, 25, 31] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada

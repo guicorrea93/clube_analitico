@@ -3696,3 +3696,44 @@ Do parecer de 23/12 (`docs/revisao/bra-<uf>-1.md`), o item 8, nos 27 estaduais. 
    o de 21/04 fica na "Fase final".
 
 **Agente 1:** recarregar GO, MA, MS, PB, PE, PI, PR, RJ, RN, RS e SE. **Revisão:** os ids acima ficam para reconferir.
+
+
+## Parecer da revisão de 23/12 (13 estaduais), parte 8: outros (item 9) e D-228 — 25/12/2026
+
+Do parecer de 23/12, o item 9, nos 27 estaduais e nas Séries C e D, na Copa do Brasil e na A2. Regras no
+`coleta/comum/COMECE-AQUI.md`, seção 6, "Outros (revisão de 23/12, item 9) e intervalo de datas (D-228)".
+
+**Aviso:** o commit da parte 7 (`b1516f86`) levou o código e os pacotes da Série C, da Série D e da Copa, mas não os
+pacotes dos estaduais: o filtro da lista de arquivos não aceitava o "1" de "bra-go-1". Os pacotes dos estaduais da parte 7
+(GO 1998, PI 2006, RN 2002, SE 1951, PR 1992 e os outros do recado da parte 7) vão neste commit.
+
+1. **Autores dos gols (`gols.py`):**
+   - **"/OG":** "Acrinelson/OG" é gol contra; eram 157 gols gravados como normais, em 23 estaduais. Agora: 0.
+   - **"?" do minuto desconhecido:** sai do nome ("Bararu ?p" = pênalti sem minuto, "Azevedo ?f" = falta, "Zé Rebite ??",
+     "Ivan ?/"). O "?" sozinho é autor desconhecido (jogador vazio, como em outras coletas). Sobra só "Aor?" (ES 1980), um
+     acento perdido no nome.
+2. **Artilheiro por contagem (D-75):** só com o calendário inteiro do ogol ou com outra fonte que confere; o autor
+   desconhecido não conta.
+   - **Saem:** RR 1953, 1954, 1970 (Roberto, Augusto e Nelson, 1 gol), 1977 (Palhetinha, 1 gol) e 1978; AC 1973; DF
+     1971-1973 e 1975; BA 1939.
+   - **Fica:** RS 1948 (Wikipédia e Futebol Nacional).
+   - **Para o lote do RR:** 2022 com Rian e Fininho só (BRRR1-002).
+3. **Tabelas publicadas repetidas:** sai a tabela igual a outra da mesma fase e a que está toda dentro de outra. Com a
+   mesma linha (todos os números) duas vezes na fase, as temporadas caem de 525 para 60. As 60 restantes são a mesma tabela
+   com pequenas diferenças (BA 2007: o 3º e o 4º trocados; lista no fim do log de conferência de cada estadual).
+4. **Observação do `competicao.json`:** PB, MA, SE, MS e RR tinham a do Potiguar. Agora cada um tem a sua; o PB, que já está
+   no banco, muda na recarga.
+5. **"(Cidade)" x "-UF" (BRSE1-001):** o Santa Cruz (Estância) passa a ser o Santa Cruz-SE do banco (o da Taça Brasil de 1960
+   e 1961; 403 jogos de 1947-1990 mudam de nome). A busca em todos os estaduais só achou esse caso. A regra nova (nome sem
+   a cidade, mesma cidade no banco) vale para clube novo; o cadastro comum fixa o nome já dado.
+6. **D-228 (intervalo de datas):** "[Feb 5-7]", "[Mar 31-Apr 2]" e "[Feb 3-Mar 10]" deixam o jogo sem data, com "data entre
+   05/02 e 07/02 (a página dá só o intervalo)". Na coleta Brasil são 9 linhas de rodada, em PE 2000 e 2001, SP 1998, A2 1999
+   e Copa 1999.
+   - Antes, "[Feb 5-7]" já deixava sem data, mas sem a nota, e "[Mar 31-Apr 2]" dava o 1º dia.
+   - Nos jogos em que o ogol tem o dia, vale o dia do ogol, como em todo jogo sem data na página. Nenhum jogo mudou de data.
+7. **Números:**
+   - jogos iguais aos da parte 7 (os pacotes vão juntos) e o SE com o Santa Cruz-SE;
+   - nas 31 competições mudam gols, artilheiros e tabelas publicadas.
+
+**Agente 1:** recarregar os 27 estaduais, a Série C, a Série D, a Copa do Brasil e a A2. **Revisão:** os ids acima ficam
+para reconferir.

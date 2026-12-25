@@ -8,7 +8,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 - **Jogos:** 3658; **gols:** 10005; **gols com autor:** 2287 (23%); **cartões:** 0.
 - **Clubes:** 39; **artilheiros:** 77 temporadas com artilheiro (90 linhas, com empates).
 - **Classificação final:** 58 temporadas; **rodada a rodada:** 25 temporadas.
-- **Tabelas publicadas guardadas para conferência:** 1479 linhas.
+- **Tabelas publicadas guardadas para conferência:** 1171 linhas.
 - **No banco (`db/futebol.db`):** não.
 - **Observação da competição:** 1ª divisão do Piauí. De 1916 a 1940, os campeonatos das ligas de Parnaíba e de Teresina, uma edição por liga ("1918 LSP", "1918 DPET"), só com o campeão; a Federação começa em 1941. Edições sem página da RSSSF e sem jogos no ogol nem no Futebol Nacional entram só com campeão e vice.
 
@@ -22,7 +22,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 217 tabelas fecham com os jogos e 49 divergem (cada divergência é explicada no relatório, na temporada).
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 179 tabelas fecham com os jogos e 39 divergem (cada divergência é explicada no relatório, na temporada).
 - Temporadas com alguma tabela divergente: 1963, 1964, 1965, 1971, 1974, 1976, 1981, 1983, 1984, 1986, 1990, 1995, 1998, 1999, 2000, 2001, 2002, 2003, 2005, 2009, 2010, 2016, 2023.
 - Temporadas sem tabela para conferir: 1916 LSP, 1917 LSP, 1918 LSP, 1918 DPET, 1919 LSP, 1919 LST, 1920 LST, 1921 LSP, 1921 LPSA, 1922 LSP, 1922 LPSA, 1923 LPSA, 1924 LPET, 1924 LPST, 1925 LPET, 1925 LPST, 1926 LPET, 1926 LPST, 1927 LPET, 1927 LPST, 1928 LPET, 1928 LPST, 1929 LPET, 1929 LPST, 1930 LPET, 1930 LPST, 1931 LPET, 1931 LPST, 1932 LPST, 1933 LPST, 1934 LPST, 1935 LPET, 1935 LPST, 1936 LPST, 1937 LPET, 1937 LPST, 1938 LPET, 1938 LPST, 1939 LPET, 1939 LPST, 1940 LPET, 1940 LTET, 1941, 1942, 1943, 1944, 1945, 1946, 1947, 1948, 1949, 1950, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958, 1959, 1966, 1967, 1968, 1969, 1972, 1978, 1979, 1980, 1982, 1985, 1992, 1993, 1994, 2018, 2022, 2025.
 - Temporadas com menos jogos do que o ogol: nenhuma.

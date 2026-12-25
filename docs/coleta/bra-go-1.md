@@ -19,7 +19,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 | Ano | Fontes | Clubes | Jogos (ogol) | Gols | Gols c/ autor | Tabelas ok / div. | Campeão | Classificação |
 |---|---|---|---|---|---|---|---|---|
-| 1944 | RSSSF | 5 | 10 (0) | 60 | 0 | 2 / 0 | Atlético-GO | RSSSF (classificação geral publicada) |
+| 1944 | RSSSF | 5 | 10 (0) | 60 | 0 | 1 / 0 | Atlético-GO | RSSSF (classificação geral publicada) |
 | 1945 | RSSSF | 4 | 11 (0) | 35 | 0 | 0 / 0 | Goiânia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1946 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1947 | RSSSF | 8 | 42 (0) | 168 | 0 | 0 / 2 | Atlético-GO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -28,7 +28,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1950 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1951 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1952 | RSSSF | 6 | 30 (0) | 130 | 0 | 1 / 0 | Goiânia | RSSSF (classificação geral publicada) |
-| 1953 | RSSSF | 9 | 72 (0) | 285 | 0 | 0 / 2 | Goiânia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1953 | RSSSF | 9 | 72 (0) | 285 | 0 | 0 / 1 | Goiânia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1954 | RSSSF | 5 | 20 (0) | 63 | 61 | 1 / 1 | Goiânia | RSSSF (classificação geral publicada) |
 | 1955 | RSSSF | 8 | 56 (0) | 247 | 0 | 2 / 0 | Atlético-GO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1956 | RSSSF | 10 | 90 (0) | 401 | 0 | 1 / 1 | Goiânia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -37,16 +37,16 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1959 | RSSSF | 12 | 58 (0) | 234 | 0 | 0 / 4 | Goiânia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1960 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1961 | RSSSF | 6 | 30 (0) | 105 | 0 | 1 / 0 | Vila Nova-GO | RSSSF (classificação geral publicada) |
-| 1962 | RSSSF | 12 | 66 (0) | 256 | 0 | 0 / 2 | Vila Nova-GO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1962 | RSSSF | 12 | 66 (0) | 256 | 0 | 0 / 1 | Vila Nova-GO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1963 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1964 | RSSSF | 12 | 132 (0) | 436 | 0 | 0 / 1 | Atlético-GO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1965 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1966 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1967 | RSSSF | 10 | 86 (0) | 203 | 0 | 0 / 1 | CRAC | RSSSF (classificação geral publicada) |
-| 1968 | RSSSF | 10 | 90 (0) | 233 | 0 | 0 / 2 | Goiânia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1969 | RSSSF | 10 | 90 (0) | 285 | 0 | 0 / 2 | Vila Nova-GO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1968 | RSSSF | 10 | 90 (0) | 233 | 0 | 0 / 1 | Goiânia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1969 | RSSSF | 10 | 90 (0) | 285 | 0 | 0 / 1 | Vila Nova-GO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1970 | RSSSF | 13 | 144 (0) | 366 | 0 | 1 / 0 | Atlético-GO | RSSSF (classificação geral publicada) |
-| 1971 | RSSSF | 9 | 74 (0) | 176 | 0 | 3 / 0 | Goiás | RSSSF (classificação geral publicada) |
+| 1971 | RSSSF | 9 | 74 (0) | 176 | 0 | 2 / 0 | Goiás | RSSSF (classificação geral publicada) |
 | 1972 | RSSSF | 12 | 134 (0) | 287 | 0 | 3 / 0 | Goiás | RSSSF (classificação geral publicada) |
 | 1973 | RSSSF | 9 | 75 (0) | 187 | 0 | 3 / 0 | Vila Nova-GO | RSSSF (classificação geral publicada) |
 | 1974 | RSSSF | 9 | 66 (0) | 132 | 0 | 1 / 2 | Goiânia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -55,7 +55,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1977 | RSSSF | 10 | 96 (0) | 201 | 0 | 1 / 2 | Vila Nova-GO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1978 | RSSSF | 13 | 242 (0) | 533 | 0 | 1 / 3 | Vila Nova-GO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1979 | RSSSF | 10 | 80 (0) | 176 | 0 | 3 / 1 | Vila Nova-GO | RSSSF (classificação geral publicada) |
-| 1980 | RSSSF | 9 | 135 (0) | 293 | 0 | 7 / 1 | Vila Nova-GO | RSSSF (classificação geral publicada) |
+| 1980 | RSSSF | 9 | 135 (0) | 293 | 0 | 4 / 1 | Vila Nova-GO | RSSSF (classificação geral publicada) |
 | 1981 | RSSSF | 11 | 250 (0) | 504 | 0 | 1 / 5 | Goiás | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1982 | RSSSF | 12 | 202 (0) | 458 | 0 | 4 / 0 | Vila Nova-GO | RSSSF (classificação geral publicada) |
 | 1983 | RSSSF | 8 | 124 (0) | 256 | 0 | 0 / 5 | Goiás | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -69,38 +69,38 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1991 | RSSSF | 14 | 183 (0) | 379 | 0 | 2 / 0 | Goiás | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1992 | RSSSF | 16 | 276 (0) | 626 | 0 | 3 / 2 | Goiatuba EC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1993 | RSSSF | 18 | 337 (0) | 771 | 0 | 1 / 3 | Vila Nova-GO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1994 | RSSSF | 18 | 351 (0) | 826 | 2 | 12 / 2 | Goiás | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1994 | RSSSF | 18 | 351 (0) | 826 | 2 | 7 / 2 | Goiás | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1995 | RSSSF | 17 | 256 (0) | 616 | 0 | 0 / 0 | Vila Nova-GO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1996 | RSSSF | 12 | 167 (0) | 424 | 0 | 2 / 5 | Goiás | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1997 | RSSSF | 13 | 187 (0) | 506 | 0 | 5 / 0 | Goiás | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1998 | RSSSF | 12 | 156 (0) | 480 | 0 | 1 / 1 | Goiás | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1999 | RSSSF + ogol | 12 | 132 (132) | 364 | 3 | 0 / 2 | Goiás | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1999 | RSSSF + ogol | 12 | 132 (132) | 364 | 3 | 0 / 1 | Goiás | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2000 | RSSSF | 14 | 210 (0) | 636 | 0 | 1 / 5 | Goiás | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2001 | RSSSF + ogol | 14 | 108 (108) | 327 | 325 | 3 / 1 | Vila Nova-GO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2002 | RSSSF + ogol | 12 | 109 (108) | 322 | 315 | 5 / 0 | Goiás | RSSSF (classificação geral publicada) |
-| 2003 | RSSSF + ogol | 12 | 80 (79) | 253 | 253 | 2 / 1 | Goiás | RSSSF (classificação geral publicada) |
+| 2001 | RSSSF + ogol | 14 | 108 (108) | 327 | 325 | 2 / 1 | Vila Nova-GO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2002 | RSSSF + ogol | 12 | 109 (108) | 322 | 315 | 4 / 0 | Goiás | RSSSF (classificação geral publicada) |
+| 2003 | RSSSF + ogol | 12 | 80 (79) | 253 | 253 | 1 / 1 | Goiás | RSSSF (classificação geral publicada) |
 | 2004 | RSSSF + ogol | 12 | 108 (107) | 344 | 335 | 2 / 2 | CRAC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2005 | RSSSF + ogol | 12 | 108 (108) | 315 | 0 | 2 / 1 | Vila Nova-GO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2006 | RSSSF + ogol | 12 | 108 (108) | 328 | 0 | 1 / 1 | Goiás | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2007 | RSSSF + ogol | 12 | 108 (108) | 338 | 0 | 3 / 5 | Atlético-GO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2007 | RSSSF + ogol | 12 | 108 (108) | 338 | 0 | 2 / 3 | Atlético-GO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2008 | RSSSF + ogol | 12 | 108 (108) | 357 | 0 | 5 / 0 | Itumbiara | RSSSF (classificação geral publicada) |
-| 2009 | RSSSF + ogol | 12 | 108 (108) | 324 | 0 | 5 / 0 | Goiás | RSSSF (classificação geral publicada) |
-| 2010 | RSSSF + ogol | 10 | 96 (96) | 316 | 0 | 3 / 0 | Atlético-GO | RSSSF (classificação geral publicada) |
-| 2011 | RSSSF + ogol | 10 | 96 (96) | 310 | 0 | 3 / 0 | Atlético-GO | RSSSF (classificação geral publicada) |
-| 2012 | RSSSF + ogol | 10 | 96 (96) | 306 | 0 | 3 / 0 | Goiás | RSSSF (classificação geral publicada) |
-| 2013 | RSSSF + ogol | 10 | 96 (96) | 273 | 0 | 3 / 0 | Goiás | RSSSF (classificação geral publicada) |
-| 2014 | RSSSF + ogol | 10 | 76 (76) | 179 | 0 | 5 / 0 | Atlético-GO | RSSSF (classificação geral publicada) |
-| 2015 | RSSSF + ogol | 10 | 76 (76) | 166 | 0 | 5 / 0 | Goiás | RSSSF (classificação geral publicada) |
-| 2016 | RSSSF + ogol | 10 | 76 (76) | 146 | 146 | 5 / 0 | Goiás | RSSSF (classificação geral publicada) |
+| 2009 | RSSSF + ogol | 12 | 108 (108) | 324 | 0 | 3 / 0 | Goiás | RSSSF (classificação geral publicada) |
+| 2010 | RSSSF + ogol | 10 | 96 (96) | 316 | 0 | 2 / 0 | Atlético-GO | RSSSF (classificação geral publicada) |
+| 2011 | RSSSF + ogol | 10 | 96 (96) | 310 | 0 | 2 / 0 | Atlético-GO | RSSSF (classificação geral publicada) |
+| 2012 | RSSSF + ogol | 10 | 96 (96) | 306 | 0 | 2 / 0 | Goiás | RSSSF (classificação geral publicada) |
+| 2013 | RSSSF + ogol | 10 | 96 (96) | 273 | 0 | 2 / 0 | Goiás | RSSSF (classificação geral publicada) |
+| 2014 | RSSSF + ogol | 10 | 76 (76) | 179 | 0 | 3 / 0 | Atlético-GO | RSSSF (classificação geral publicada) |
+| 2015 | RSSSF + ogol | 10 | 76 (76) | 166 | 0 | 3 / 0 | Goiás | RSSSF (classificação geral publicada) |
+| 2016 | RSSSF + ogol | 10 | 76 (76) | 146 | 146 | 3 / 0 | Goiás | RSSSF (classificação geral publicada) |
 | 2017 | RSSSF + ogol | 10 | 76 (76) | 174 | 170 | 5 / 0 | Goiás | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2018 | RSSSF + ogol | 10 | 76 (75) | 170 | 60 | 2 / 0 | Goiás | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2019 | RSSSF + ogol | 12 | 86 (86) | 210 | 201 | 9 / 0 | Atlético-GO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2020 | RSSSF + ogol | 12 | 79 (79) | 187 | 179 | 2 / 1 | Atlético-GO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2021 | RSSSF + ogol | 12 | 74 (74) | 151 | 141 | 4 / 1 | Grêmio Anápolis | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2022 | RSSSF + ogol | 12 | 74 (74) | 177 | 177 | 5 / 0 | Atlético-GO | RSSSF (classificação geral publicada) |
-| 2023 | RSSSF + ogol | 12 | 80 (80) | 208 | 208 | 3 / 0 | Atlético-GO | RSSSF (classificação geral publicada) |
-| 2024 | RSSSF + ogol | 12 | 80 (80) | 187 | 186 | 2 / 1 | Atlético-GO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2025 | RSSSF + ogol | 12 | 80 (80) | 153 | 153 | 3 / 0 | Vila Nova-GO | RSSSF (classificação geral publicada) |
+| 2020 | RSSSF + ogol | 12 | 79 (79) | 187 | 179 | 1 / 1 | Atlético-GO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2021 | RSSSF + ogol | 12 | 74 (74) | 151 | 141 | 2 / 1 | Grêmio Anápolis | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2022 | RSSSF + ogol | 12 | 74 (74) | 177 | 177 | 3 / 0 | Atlético-GO | RSSSF (classificação geral publicada) |
+| 2023 | RSSSF + ogol | 12 | 80 (80) | 208 | 208 | 2 / 0 | Atlético-GO | RSSSF (classificação geral publicada) |
+| 2024 | RSSSF + ogol | 12 | 80 (80) | 187 | 186 | 1 / 1 | Atlético-GO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2025 | RSSSF + ogol | 12 | 80 (80) | 153 | 153 | 2 / 0 | Vila Nova-GO | RSSSF (classificação geral publicada) |
 | 2026 | ogol | 12 | 70 (70) | 176 | 0 | 0 / 0 | Goiás | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 
 ## Conferência e correções, ano a ano
@@ -205,9 +205,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1953
 
-- tabela publicada x jogos — Fase única / -: Goiás tabela [16, 11, 2, 3, 40, 20] jogos [16, 11, 2, 3, 39, 20] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase única / -: Atlético-GO tabela [16, 11, 1, 4, 40, 19] jogos [16, 10, 2, 4, 42, 22] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase única / -: Anapolina tabela [16, 3, 1, 12, 20, 43] jogos [16, 3, 2, 11, 23, 44] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase única / -: Goiás tabela [16, 11, 2, 3, 40, 20] jogos [16, 11, 2, 3, 39, 20] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase única / -: Atlético-GO tabela [16, 11, 1, 4, 40, 19] jogos [16, 10, 2, 4, 42, 22] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase única / -: Anapolina tabela [16, 3, 1, 12, 20, 43] jogos [16, 3, 2, 11, 23, 44] — há jogo do clube sem conferência no ogol
@@ -359,8 +356,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - tabela publicada x jogos — Fase única / -: Ferroviário-GO tabela [11, 5, 1, 5, 20, 17] jogos [11, 6, 1, 4, 20, 17] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase única / -: Campineira tabela [11, 3, 0, 8, 10, 34] jogos [11, 2, 0, 9, 10, 34] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase única / -: Ferroviário-GO tabela [11, 5, 1, 5, 20, 17] jogos [11, 6, 1, 4, 20, 17] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase única / -: Campineira tabela [11, 3, 0, 8, 10, 34] jogos [11, 2, 0, 9, 10, 34] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Anapolina
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Anápolis
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Botafogo/BA
@@ -447,8 +442,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - tabela publicada x jogos — Fase única / -: Vila Nova-GO tabela [18, 7, 6, 5, 28, 15] jogos [18, 8, 6, 4, 28, 15] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase única / -: Inhumas tabela [18, 5, 6, 7, 18, 29] jogos [18, 4, 6, 8, 18, 29] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase única / -: Vila Nova-GO tabela [18, 7, 6, 5, 28, 15] jogos [18, 8, 6, 4, 28, 15] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase única / -: Inhumas tabela [18, 5, 6, 7, 18, 29] jogos [18, 4, 6, 8, 18, 29] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Anapolina
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Anápolis
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): CRAC
@@ -474,8 +467,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1969
 
-- tabela publicada x jogos — Fase única / -: Vila Nova-GO tabela [18, 10, 6, 2, 32, 13] jogos [18, 9, 7, 2, 32, 13] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase única / -: CRAC tabela [18, 10, 6, 2, 32, 13] jogos [18, 11, 4, 3, 37, 22] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase única / -: Vila Nova-GO tabela [18, 10, 6, 2, 32, 13] jogos [18, 9, 7, 2, 32, 13] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase única / -: CRAC tabela [18, 10, 6, 2, 32, 13] jogos [18, 11, 4, 3, 37, 22] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Anapolina
@@ -1419,8 +1410,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - tabela publicada x jogos — Primeira fase / -: Atlético-GO tabela [22, 10, 6, 6, 28, 23] jogos [22, 9, 7, 6, 28, 23] — placar diverge entre RSSSF e ogol em Atlético-GO x Anápolis (0-0 x 0-2) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - tabela publicada x jogos — Primeira fase / -: Anápolis tabela [22, 4, 9, 9, 25, 35] jogos [22, 4, 10, 8, 25, 35] — placar diverge entre RSSSF e ogol em Atlético-GO x Anápolis (0-0 x 0-2) e nenhuma das versões fecha com a tabela; fica a RSSSF
-- tabela publicada x jogos — Primeira fase / -: Atlético-GO tabela [22, 10, 6, 6, 28, 23] jogos [22, 9, 7, 6, 28, 23] — placar diverge entre RSSSF e ogol em Atlético-GO x Anápolis (0-0 x 0-2) e nenhuma das versões fecha com a tabela; fica a RSSSF
-- tabela publicada x jogos — Primeira fase / -: Anápolis tabela [22, 4, 9, 9, 25, 35] jogos [22, 4, 10, 8, 25, 35] — placar diverge entre RSSSF e ogol em Atlético-GO x Anápolis (0-0 x 0-2) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - mando invertido no ogol — RSSSF Goiás 4-1 Atlético-GO, ogol Atlético-GO 1-4 Goiás (1999-04-18); fica a RSSSF
 - mando invertido no ogol — RSSSF Atlético-GO 3-3 Goiás, ogol Goiás 3-3 Atlético-GO (1999-06-13); fica a RSSSF
 - vice pela Wikipédia: Vila Nova-GO (Futebol Nacional (Vila Nova) e Wikipédia (Vila Nova); o 2º da tabela é o Atlético-GO)
@@ -1523,8 +1512,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2007
 
-- tabela publicada x jogos — Primeira fase / -: Rioverdense tabela [17, 4, 1, 12, 15, 37] jogos [17, 4, 1, 12, 15, 36] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Primeira fase / Grupo B: Goiânia tabela [17, 2, 7, 8, 19, 31] jogos [17, 2, 7, 8, 18, 31] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / -: Rioverdense tabela [17, 4, 1, 12, 15, 37] jogos [17, 4, 1, 12, 15, 36] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / Grupo B: Goiânia tabela [17, 2, 7, 8, 19, 31] jogos [17, 2, 7, 8, 18, 31] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase final / -: Rioverdense tabela [17, 4, 1, 12, 15, 37] jogos [17, 4, 1, 12, 15, 36] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada

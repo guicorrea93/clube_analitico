@@ -8,7 +8,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 - **Jogos:** 1376; **gols:** 3903; **gols com autor:** 1434 (37%); **cartões:** 0.
 - **Clubes:** 26; **artilheiros:** 34 temporadas com artilheiro (44 linhas, com empates).
 - **Classificação final:** 44 temporadas; **rodada a rodada:** 20 temporadas.
-- **Tabelas publicadas guardadas para conferência:** 580 linhas.
+- **Tabelas publicadas guardadas para conferência:** 530 linhas.
 - **No banco (`db/futebol.db`):** não.
 - **Observação da competição:** 1ª divisão do Amapá, de 1944 a 2026. 1944-1990: era amadora; profissional desde 1991. Edições sem página da RSSSF e sem jogos no ogol nem no Futebol Nacional entram só com campeão e vice.
 
@@ -22,7 +22,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 103 tabelas fecham com os jogos e 14 divergem (cada divergência é explicada no relatório, na temporada).
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 96 tabelas fecham com os jogos e 13 divergem (cada divergência é explicada no relatório, na temporada).
 - Temporadas com alguma tabela divergente: 1973, 1975, 1993, 1999, 2001, 2005, 2008, 2013, 2015.
 - Temporadas sem tabela para conferir: 1945, 1946, 1947, 1948, 1950, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1974, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 2010, 2012, 2021, 2024, 2025.
 - Temporadas com menos jogos do que o ogol: nenhuma.

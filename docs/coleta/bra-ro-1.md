@@ -24,15 +24,15 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | Ano | Fontes | Clubes | Jogos (ogol) | Gols | Gols c/ autor | Tabelas ok / div. | Campeão | Classificação |
 |---|---|---|---|---|---|---|---|---|
 | 1945 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1946 | RSSSF | 4 | 3 (0) | 11 | 7 | 2 / 0 | Ferroviário-RO | RSSSF (classificação geral publicada) |
+| 1946 | RSSSF | 4 | 3 (0) | 11 | 7 | 1 / 0 | Ferroviário-RO | RSSSF (classificação geral publicada) |
 | 1947 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1948 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1949 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1950 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1951 | RSSSF | 5 | 14 (0) | 79 | 0 | 2 / 0 | Ferroviário-RO | RSSSF (classificação geral publicada) |
+| 1951 | RSSSF | 5 | 14 (0) | 79 | 0 | 1 / 0 | Ferroviário-RO | RSSSF (classificação geral publicada) |
 | 1952 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1953 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1954 | RSSSF | 5 | 17 (0) | 78 | 0 | 0 / 2 | Moto Clube-RO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1954 | RSSSF | 5 | 17 (0) | 78 | 0 | 0 / 1 | Moto Clube-RO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1955 | RSSSF | 6 | 17 (0) | 73 | 7 | 2 / 0 | Ferroviário-RO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1956 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1957 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
@@ -62,9 +62,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1981 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1982 | RSSSF | 8 | 15 (0) | 41 | 5 | 0 / 0 | Flamengo-RO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1983 | RSSSF | 8 | 14 (0) | 34 | 0 | 0 / 0 | Flamengo-RO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1984 | RSSSF | 15 | 28 (0) | 62 | 19 | 0 / 0 | Ypiranga-RO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1985 | RSSSF | 9 | 64 (0) | 125 | 88 | 0 / 5 | Flamengo-RO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1986 | RSSSF | 7 | 46 (0) | 113 | 107 | 6 / 0 | Ferroviário-RO | RSSSF (classificação geral publicada) |
+| 1984 | RSSSF | 15 | 28 (0) | 62 | 26 | 0 / 0 | Ypiranga-RO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1985 | RSSSF | 9 | 64 (0) | 125 | 88 | 0 / 3 | Flamengo-RO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1986 | RSSSF | 7 | 46 (0) | 113 | 107 | 4 / 0 | Ferroviário-RO | RSSSF (classificação geral publicada) |
 | 1987 | RSSSF | 5 | 9 (0) | 25 | 9 | 0 / 0 | Ferroviário-RO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1988 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1989 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
@@ -85,13 +85,13 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2004 | RSSSF | 8 | 38 (0) | 137 | 0 | 2 / 1 | União Cacoalense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2005 | RSSSF | 7 | 47 (0) | 169 | 163 | 0 / 1 | Vilhena | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2006 | RSSSF | 7 | 48 (0) | 177 | 21 | 0 / 1 | Ulbra-RO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2007 | RSSSF + ogol | 7 | 48 (48) | 155 | 0 | 2 / 1 | Ulbra-RO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2008 | RSSSF + ogol | 8 | 62 (62) | 164 | 0 | 3 / 0 | Ulbra-RO | RSSSF (classificação geral publicada) |
-| 2009 | RSSSF + ogol | 8 | 62 (62) | 255 | 0 | 3 / 0 | Vilhena | RSSSF (classificação geral publicada) |
+| 2007 | RSSSF + ogol | 7 | 48 (48) | 155 | 0 | 1 / 1 | Ulbra-RO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2008 | RSSSF + ogol | 8 | 62 (62) | 164 | 0 | 2 / 0 | Ulbra-RO | RSSSF (classificação geral publicada) |
+| 2009 | RSSSF + ogol | 8 | 62 (62) | 255 | 0 | 2 / 0 | Vilhena | RSSSF (classificação geral publicada) |
 | 2010 | RSSSF + ogol | 8 | 62 (62) | 224 | 147 | 0 / 2 | Vilhena | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2011 | RSSSF + ogol | 6 | 36 (36) | 93 | 0 | 3 / 0 | Espigão | RSSSF (classificação geral publicada) |
-| 2012 | RSSSF + ogol | 8 | 62 (62) | 196 | 0 | 0 / 3 | Ji-Paraná | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2013 | RSSSF + ogol | 7 | 48 (48) | 139 | 0 | 3 / 0 | Vilhena | RSSSF (classificação geral publicada) |
+| 2011 | RSSSF + ogol | 6 | 36 (36) | 93 | 0 | 2 / 0 | Espigão | RSSSF (classificação geral publicada) |
+| 2012 | RSSSF + ogol | 8 | 62 (62) | 196 | 0 | 0 / 2 | Ji-Paraná | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2013 | RSSSF + ogol | 7 | 48 (48) | 139 | 0 | 2 / 0 | Vilhena | RSSSF (classificação geral publicada) |
 | 2014 | RSSSF + ogol | 7 | 48 (48) | 137 | 137 | 1 / 0 | Vilhena | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2015 | RSSSF + ogol | 5 | 26 (26) | 66 | 66 | 5 / 0 | Genus | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2016 | RSSSF + ogol | 8 | 60 (59) | 168 | 145 | 3 / 1 | Rondoniense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -146,8 +146,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1954
 
-- tabela publicada x jogos — Fase única / -: Ferroviário-RO tabela [8, 6, 0, 2, 26, 6] jogos [7, 6, 0, 1, 26, 6] — a tabela conta 8 jogos e as fontes trazem 7
-- tabela publicada x jogos — Fase única / -: Ypiranga-RO tabela [7, 4, 1, 2, 22, 14] jogos [6, 3, 1, 2, 22, 14] — a tabela conta 7 jogos e as fontes trazem 6
 - tabela publicada x jogos — Fase única / -: Ferroviário-RO tabela [8, 6, 0, 2, 26, 6] jogos [7, 6, 0, 1, 26, 6] — a tabela conta 8 jogos e as fontes trazem 7
 - tabela publicada x jogos — Fase única / -: Ypiranga-RO tabela [7, 4, 1, 2, 22, 14] jogos [6, 3, 1, 2, 22, 14] — a tabela conta 7 jogos e as fontes trazem 6
 
@@ -300,12 +298,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - tabela publicada x jogos — Primeira fase / -: Corinthians (Cacoal) tabela [7, 2, 3, 2, 8, 9] jogos [7, 2, 3, 2, 9, 10] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Primeira fase / -: Vera Cruz (Ji-Paraná) tabela [7, 1, 2, 4, 4, 8] jogos [7, 1, 2, 4, 5, 9] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Primeira fase / -: Corinthians (Cacoal) tabela [7, 2, 3, 2, 8, 9] jogos [7, 2, 3, 2, 9, 10] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Primeira fase / -: Vera Cruz (Ji-Paraná) tabela [7, 1, 2, 4, 4, 8] jogos [7, 1, 2, 4, 5, 9] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Segunda fase / -: Flamengo-RO tabela [8, 6, 1, 1, 14, 6] jogos [8, 6, 1, 1, 13, 5] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Segunda fase / -: Vera Cruz (Ji-Paraná) tabela [8, 3, 1, 4, 5, 4] jogos [8, 3, 1, 4, 4, 3] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Segunda fase / -: Corinthians (Cacoal) tabela [7, 1, 2, 4, 1, 7] jogos [6, 1, 2, 3, 1, 7] — a tabela conta 7 jogos e as fontes trazem 6
-- tabela publicada x jogos — Segunda fase / -: CAV tabela [8, 2, 0, 6, 0, 5] jogos [7, 1, 0, 6, 0, 5] — a tabela conta 8 jogos e as fontes trazem 7
 - tabela publicada x jogos — Segunda fase / -: Flamengo-RO tabela [8, 6, 1, 1, 14, 6] jogos [8, 6, 1, 1, 13, 5] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Segunda fase / -: Vera Cruz (Ji-Paraná) tabela [8, 3, 1, 4, 5, 4] jogos [8, 3, 1, 4, 4, 3] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Segunda fase / -: Corinthians (Cacoal) tabela [7, 1, 2, 4, 1, 7] jogos [6, 1, 2, 3, 1, 7] — a tabela conta 7 jogos e as fontes trazem 6
@@ -490,11 +482,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2012
 
-- tabela publicada x jogos — Primeira fase / -: Vilhena tabela [14, 9, 4, 1, 26, 7] jogos [14, 9, 4, 1, 23, 7] — placar diverge entre RSSSF e ogol em Vilhena x Rolim de Moura (2-0 x 2-1) e nenhuma das versões fecha com a tabela; fica a RSSSF
-- tabela publicada x jogos — Primeira fase / -: Ji-Paraná tabela [14, 6, 5, 3, 26, 18] jogos [14, 6, 5, 3, 23, 18] — placar diverge entre RSSSF e ogol em União Cacoalense x Ji-Paraná (None-None x 0-3) e nenhuma das versões fecha com a tabela; fica a RSSSF
-- tabela publicada x jogos — Primeira fase / -: Genus tabela [14, 5, 4, 5, 23, 17] jogos [14, 5, 4, 5, 20, 17] — placar diverge entre RSSSF e ogol em Genus x Rolim de Moura (4-0 x 3-1) e nenhuma das versões fecha com a tabela; fica a RSSSF
-- tabela publicada x jogos — Primeira fase / -: Moto Clube-RO tabela [14, 5, 3, 6, 28, 24] jogos [14, 5, 3, 6, 25, 24] — placar diverge entre RSSSF e ogol em União Cacoalense x Moto Clube-RO (None-None x 0-3) e nenhuma das versões fecha com a tabela; fica a RSSSF
-- tabela publicada x jogos — Primeira fase / -: União Cacoalense tabela [14, 1, 0, 13, 7, 53] jogos [14, 1, 0, 13, 7, 41] — placar diverge entre RSSSF e ogol em União Cacoalense x Rolim de Moura (2-1 x 2-0) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - tabela publicada x jogos — Primeira fase / -: Vilhena tabela [14, 9, 4, 1, 26, 7] jogos [14, 9, 4, 1, 23, 7] — placar diverge entre RSSSF e ogol em Vilhena x Rolim de Moura (2-0 x 2-1) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - tabela publicada x jogos — Primeira fase / -: Ji-Paraná tabela [14, 6, 5, 3, 26, 18] jogos [14, 6, 5, 3, 23, 18] — placar diverge entre RSSSF e ogol em União Cacoalense x Ji-Paraná (None-None x 0-3) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - tabela publicada x jogos — Primeira fase / -: Genus tabela [14, 5, 4, 5, 23, 17] jogos [14, 5, 4, 5, 20, 17] — placar diverge entre RSSSF e ogol em Genus x Rolim de Moura (4-0 x 3-1) e nenhuma das versões fecha com a tabela; fica a RSSSF

@@ -176,6 +176,9 @@ CARA_DE_JOGO = re.compile(r"^(?:\[[^\]\n]{3,22}\]\s+)?[^\d\[(\s][^\[(]*?[A-Za-z�
                           r"(?:\s+\d{1,2}\s*[-x]\s*\d{1,2}\*{0,2}){0,2}|W[O0]\s*[-x]?\s*\d?|\d\s*[-x]\s*W[O0]|"
                           r"won|bt|beat|awd|w\.o\.?)\s+[A-Za-zÀ-ú]", re.I)
 NAO_LIDOS: list[tuple[str, int, str]] = []
+# intervalo de datas da página ("[Feb 5-7]", "[Mar 31-Apr 2]", "[Feb 3-Mar 10]"): o jogo fica sem data (D-228)
+INTERVALO = re.compile(r"^\s*\[\s*(?P<m1>[A-Za-z]{3})[a-z]*\.?\s*(?P<d1>\d{1,2})\s*[-–]\s*(?:(?P<m2>[A-Za-z]{3})[a-z]*\.?\s*)?"
+                       r"(?P<d2>\d{1,2})(?:\s*,\s*(?P<ano>\d{4}))?\s*\]\s*$")
 # jogo com o resultado e sem o placar, e W.O. em outras grafias (revisão de 23/12, item 1): ligado nos estaduais. A linha vira
 # "A  awd  B  [score unknown; victory awarded to X]" (vitória de placar desconhecido, o modelo do Mineiro), "A  awd  B
 # [W.O.: victory awarded to X]" (W.O. ou pontos dados no tribunal) ou "A  emp  B  [score unknown; draw]" (empate de placar
@@ -558,9 +561,25 @@ def ler(ano: int, arquivo: str | None = None) -> tuple[list[Jogo], list[Tabela]]
     ficha = False   # dentro da ficha técnica de um jogo ("First leg (Dec 16, 1989):"): o placar ali repete o jogo
     CANCELADOS[ano] = []
 
+    intervalo = None   # "data entre ..." do intervalo de datas da página (D-228), para os jogos de baixo sem data
+    intervalo_da_linha: dict[int, str] = {}
+
     def ler_data(txt: str) -> bool:
         """Aplica a data de "[Sep 12]", "[Nov 04, 12]" (ida e volta), "[09 Outubro]", "[16 Oct]" ou "[xx Oct]"."""
-        nonlocal data, data2, ano_data, mes_ant, iniciou, virou
+        nonlocal data, data2, ano_data, mes_ant, iniciou, virou, intervalo
+        # intervalo de datas ("[Feb 5-7]", "[Mar 31-Apr 2]"): o jogo fica sem data, com "data entre ..." (D-228, 25/12: a
+        # regra de todas as coletas; antes, "[Mar 31-Apr 2]" e "[Feb 3-Mar 10]" davam o 1º dia)
+        if (mi := INTERVALO.match(txt)) and MESES.get(mi["m1"].lower()):
+            m1 = MESES[mi["m1"].lower()]
+            m2 = MESES.get((mi["m2"] or mi["m1"]).lower(), m1)
+            if mi["ano"]:
+                ano_data, virou = ano_escrito(int(mi["ano"]), ano, ano_data), False
+            elif mes_ant >= 10 and m1 <= 3 and not virou:
+                ano_data, virou = ano_data + 1, True
+            mes_ant, iniciou, data, data2 = m2, True, None, None
+            intervalo = (f"data entre {int(mi['d1']):02d}/{m1:02d} e {int(mi['d2']):02d}/{m2:02d} (a página dá só o "
+                         f"intervalo)")
+            return True
         explicito = False   # a data traz o ano: vale ele, e a virada recomeça dali
         m = DATA.match(txt)
         if m:
@@ -578,7 +597,7 @@ def ler(ano: int, arquivo: str | None = None) -> tuple[list[Jogo], list[Tabela]]
             if not (1 <= d_ <= 31 and 1 <= m_ <= 12):
                 return False
             ano_data = ano_escrito(a_, ano, ano_data)
-            mes_ant, iniciou, data2, virou = m_, True, None, False
+            mes_ant, iniciou, data2, virou, intervalo = m_, True, None, False, None
             data = f"{ano_data:04d}-{m_:02d}-{d_:02d}"
             return True
         else:
@@ -601,7 +620,7 @@ def ler(ano: int, arquivo: str | None = None) -> tuple[list[Jogo], list[Tabela]]
             # a página volta ao fim do ano anterior (o grupo seguinte recomeça em "[Nov 27]" depois de fevereiro: Paraense
             # 2006, cuja 1ª fase foi em nov-dez de 2005; BRPA1-002): o ano volta também
             ano_data, virou = ano_data - 1, False
-        mes_ant, iniciou = mes, True
+        mes_ant, iniciou, intervalo = mes, True, None
         data = f"{ano_data:04d}-{mes:02d}-{int(dia):02d}" if dia.isdigit() and 1 <= int(dia) <= 31 else None   # "[Mar 77]": não é dia
         data2 = None
         if dia2 and 1 <= int(dia2) <= 31:
@@ -613,6 +632,8 @@ def ler(ano: int, arquivo: str | None = None) -> tuple[list[Jogo], list[Tabela]]
         s = bruta.strip()
         if not s:
             continue
+        if intervalo:
+            intervalo_da_linha[n] = intervalo
         if re.match(r"^(first|second|third)\s+leg\s*\(|^jogo\s+(de\s+)?(ida|volta)\b|^(1st|2nd)\s+leg\s*\(", s, re.I):
             ficha = True   # ficha técnica: os placares abaixo repetem o confronto já lido
             continue
@@ -623,7 +644,7 @@ def ler(ano: int, arquivo: str | None = None) -> tuple[list[Jogo], list[Tabela]]
         if s.lower().startswith("about this document"):
             break
         if re.match(r"^\s*\[(unknown|\?+|date unknown|data desconhecida)\]\s*$", s, re.I):   # data desconhecida
-            data, data2, ultimo, ficha = None, None, None, False
+            data, data2, ultimo, ficha, intervalo = None, None, None, False, None
             continue
         if ler_data(bruta):   # linha só com a data
             ultimo, ficha = None, False
@@ -666,9 +687,9 @@ def ler(ano: int, arquivo: str | None = None) -> tuple[list[Jogo], list[Tabela]]
         if r and len(s) <= 60:   # "Round 3 [Aug 12-17]": o período tem cara de placar
             # a rodada sem data não herda a da rodada de cima (revisão de 23/12, item 5: DF, MS e SE 1997, RO 1999, RR
             # 2023); nenhuma página põe a data antes da linha da rodada
-            rodada, ultimo, iniciou, data, data2 = int(r.group(1) or r.group(2)), None, True, None, None
-            if (dr := re.search(r"\[[^\]]+\]", s)) and not re.search(r"\d-\d", dr[0]):   # "Round 1 [set 18]": a data vem junto
-                ler_data(dr[0])
+            rodada, ultimo, iniciou, data, data2, intervalo = int(r.group(1) or r.group(2)), None, True, None, None, None
+            if (dr := re.search(r"\[[^\]]+\]", s)) and (INTERVALO.match(dr[0]) or not re.search(r"\d-\d", dr[0])):
+                ler_data(dr[0])   # "Round 1 [set 18]": a data vem junto ("Round 2 [Jan 20-22]": o intervalo, D-228)
             continue
         # data na linha do título dos jogos de ida e volta ("First Leg [Jul 13]", "Leg 1 [Jan 24, 1954]"; revisão de 23/12,
         # item 5: BRSE1-006, BRDF1-010, BRMS1-005): a data vale para os jogos de baixo
@@ -789,7 +810,7 @@ def ler(ano: int, arquivo: str | None = None) -> tuple[list[Jogo], list[Tabela]]
                 grupo, rodada, data, tab = s, None, None, None; iniciou = True
                 continue
             if (FASE.search(s) or RODADA_COPA.search(s)) and not re.search(r"\(.*-[A-Z]{2}\)", s):
-                fase, grupo, rodada, ficha, data = s, "", None, False, None; iniciou = True
+                fase, grupo, rodada, ficha, data, intervalo = s, "", None, False, None, None; iniciou = True
                 if (dt := re.search(r"\[\s*([^\]]+?)\s*\]", s)):   # "First Round [ Jul 19 and Jul 22 ]": a data vem junto
                     ler_data(f"[{dt.group(1)}]")
                     fase = s[:dt.start()].strip() or s
@@ -799,7 +820,20 @@ def ler(ano: int, arquivo: str | None = None) -> tuple[list[Jogo], list[Tabela]]
             tabelas.append(tab)
     for j in jogos:
         conferir_data(j, ano)
-    return sem_repetidos(jogos, ano), tabelas
+        if j.data is None and (iv := intervalo_da_linha.get(j.linha)):
+            j.nota = "; ".join(x for x in (j.nota, iv) if x)
+    # a mesma tabela duas vezes na fase (a página a repete antes e depois dos jogos, Sul-Mato-Grossense 1980-1988 e 2011):
+    # fica a primeira (revisão de 23/12, item 9: tabelas_publicadas.csv repetia tabelas em 6 a 20 temporadas por estadual)
+    # ... e a tabela cujas linhas já estão todas noutra tabela da fase (a página corta a tabela e depois a repete inteira:
+    # Paranaense 1923, o 2º turno com os 4 primeiros duas vezes)
+    linhas_de = [{repr(r) for r in tb.linhas} for tb in tabelas]
+    unicas = []
+    for i, tb in enumerate(tabelas):
+        dentro = [j for j, outra in enumerate(tabelas) if j != i and outra.fase == tb.fase and tb.linhas
+                  and linhas_de[i] <= linhas_de[j] and (linhas_de[i] < linhas_de[j] or j < i)]
+        if not dentro:
+            unicas.append(tb)
+    return sem_repetidos(jogos, ano), unicas
 
 
 def sem_repetidos(jogos: list["Jogo"], ano: int, entre_fases: bool = False) -> list["Jogo"]:

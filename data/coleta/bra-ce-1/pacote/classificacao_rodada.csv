@@ -101,6 +101,96 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2000,Primeira fase,9,Ferroviário-CE,8,8,9,2,2,5,12,16,meio
 2000,Primeira fase,9,Quixadá,9,7,9,1,4,4,6,9,rebaixamento
 2000,Primeira fase,9,Crato,10,5,9,1,2,6,8,14,rebaixamento
+2000,Segunda fase,1,Fortaleza,1,3,1,1,0,0,2,0,meio
+2000,Segunda fase,1,Itapipoca,2,3,1,1,0,0,2,0,meio
+2000,Segunda fase,1,Quixadá,3,3,1,1,0,0,2,0,meio
+2000,Segunda fase,1,Guarany,4,3,1,1,0,0,2,1,meio
+2000,Segunda fase,1,Crato,5,1,1,0,1,0,1,1,meio
+2000,Segunda fase,1,Juazeiro-CE,6,1,1,0,1,0,1,1,meio
+2000,Segunda fase,1,Ceará,7,0,1,0,0,1,1,2,meio
+2000,Segunda fase,1,Atlético Cearense,8,0,1,0,0,1,0,2,meio
+2000,Segunda fase,1,Ferroviário-CE,9,0,1,0,0,1,0,2,rebaixamento
+2000,Segunda fase,1,Tiradentes-CE,10,0,1,0,0,1,0,2,rebaixamento
+2000,Segunda fase,2,Fortaleza,1,6,2,2,0,0,4,0,meio
+2000,Segunda fase,2,Itapipoca,2,6,2,2,0,0,3,0,meio
+2000,Segunda fase,2,Guarany,3,4,2,1,1,0,3,2,meio
+2000,Segunda fase,2,Ceará,4,3,2,1,0,1,3,2,meio
+2000,Segunda fase,2,Quixadá,5,3,2,1,0,1,3,2,meio
+2000,Segunda fase,2,Atlético Cearense,6,3,2,1,0,1,2,3,meio
+2000,Segunda fase,2,Juazeiro-CE,7,1,2,0,1,1,1,2,meio
+2000,Segunda fase,2,Crato,8,1,2,0,1,1,1,3,meio
+2000,Segunda fase,2,Tiradentes-CE,9,1,2,0,1,1,1,3,rebaixamento
+2000,Segunda fase,2,Ferroviário-CE,10,0,2,0,0,2,0,4,rebaixamento
+2000,Segunda fase,3,Fortaleza,1,9,3,3,0,0,6,1,meio
+2000,Segunda fase,3,Guarany,2,7,3,2,1,0,5,3,meio
+2000,Segunda fase,3,Ceará,3,6,3,2,0,1,6,2,meio
+2000,Segunda fase,3,Itapipoca,4,6,3,2,0,1,4,2,meio
+2000,Segunda fase,3,Atlético Cearense,5,6,3,2,0,1,5,5,meio
+2000,Segunda fase,3,Quixadá,6,3,3,1,0,2,4,4,meio
+2000,Segunda fase,3,Ferroviário-CE,7,3,3,1,0,2,2,5,meio
+2000,Segunda fase,3,Juazeiro-CE,8,1,3,0,1,2,3,5,meio
+2000,Segunda fase,3,Crato,9,1,3,0,1,2,2,5,rebaixamento
+2000,Segunda fase,3,Tiradentes-CE,10,1,3,0,1,2,1,6,rebaixamento
+2000,Segunda fase,4,Fortaleza,1,12,4,4,0,0,7,1,meio
+2000,Segunda fase,4,Guarany,2,8,4,2,2,0,6,4,meio
+2000,Segunda fase,4,Itapipoca,3,7,4,2,1,1,5,3,meio
+2000,Segunda fase,4,Atlético Cearense,4,7,4,2,1,1,7,7,meio
+2000,Segunda fase,4,Ceará,5,6,4,2,0,2,6,3,meio
+2000,Segunda fase,4,Quixadá,6,4,4,1,1,2,6,6,meio
+2000,Segunda fase,4,Juazeiro-CE,7,4,4,1,1,2,5,5,meio
+2000,Segunda fase,4,Ferroviário-CE,8,4,4,1,1,2,4,7,meio
+2000,Segunda fase,4,Crato,9,2,4,0,2,2,4,7,rebaixamento
+2000,Segunda fase,4,Tiradentes-CE,10,1,4,0,1,3,1,8,rebaixamento
+2000,Segunda fase,5,Fortaleza,1,13,5,4,1,0,9,3,meio
+2000,Segunda fase,5,Guarany,2,11,5,3,2,0,7,4,meio
+2000,Segunda fase,5,Itapipoca,3,10,5,3,1,1,8,5,meio
+2000,Segunda fase,5,Atlético Cearense,4,7,5,2,1,2,7,8,meio
+2000,Segunda fase,5,Ferroviário-CE,5,7,5,2,1,2,5,7,meio
+2000,Segunda fase,5,Ceará,6,6,5,2,0,3,7,5,meio
+2000,Segunda fase,5,Crato,7,5,5,1,2,2,6,8,meio
+2000,Segunda fase,5,Quixadá,8,4,5,1,1,3,8,9,meio
+2000,Segunda fase,5,Juazeiro-CE,9,4,5,1,1,3,5,6,rebaixamento
+2000,Segunda fase,5,Tiradentes-CE,10,2,5,0,2,3,3,10,rebaixamento
+2000,Segunda fase,6,Fortaleza,1,16,6,5,1,0,11,4,meio
+2000,Segunda fase,6,Guarany,2,14,6,4,2,0,12,4,meio
+2000,Segunda fase,6,Itapipoca,3,13,6,4,1,1,10,6,meio
+2000,Segunda fase,6,Atlético Cearense,4,10,6,3,1,2,9,9,meio
+2000,Segunda fase,6,Ceará,5,9,6,3,0,3,8,5,meio
+2000,Segunda fase,6,Ferroviário-CE,6,7,6,2,1,3,5,12,meio
+2000,Segunda fase,6,Crato,7,5,6,1,2,3,7,10,meio
+2000,Segunda fase,6,Quixadá,8,4,6,1,1,4,9,11,meio
+2000,Segunda fase,6,Juazeiro-CE,9,4,6,1,1,4,5,7,rebaixamento
+2000,Segunda fase,6,Tiradentes-CE,10,2,6,0,2,4,4,12,rebaixamento
+2000,Segunda fase,7,Fortaleza,1,19,7,6,1,0,13,4,meio
+2000,Segunda fase,7,Guarany,2,15,7,4,3,0,13,5,meio
+2000,Segunda fase,7,Itapipoca,3,14,7,4,2,1,11,7,meio
+2000,Segunda fase,7,Ceará,4,12,7,4,0,3,11,5,meio
+2000,Segunda fase,7,Atlético Cearense,5,11,7,3,2,2,10,10,meio
+2000,Segunda fase,7,Ferroviário-CE,6,7,7,2,1,4,5,14,meio
+2000,Segunda fase,7,Crato,7,6,7,1,3,3,8,11,meio
+2000,Segunda fase,7,Juazeiro-CE,8,5,7,1,2,4,6,8,meio
+2000,Segunda fase,7,Quixadá,9,4,7,1,1,5,9,14,rebaixamento
+2000,Segunda fase,7,Tiradentes-CE,10,3,7,0,3,4,5,13,rebaixamento
+2000,Segunda fase,8,Fortaleza,1,19,8,6,1,1,13,6,meio
+2000,Segunda fase,8,Guarany,2,18,8,5,3,0,15,5,meio
+2000,Segunda fase,8,Itapipoca,3,15,8,4,3,1,12,8,meio
+2000,Segunda fase,8,Ceará,4,13,8,4,1,3,12,6,meio
+2000,Segunda fase,8,Atlético Cearense,5,12,8,3,3,2,11,11,meio
+2000,Segunda fase,8,Quixadá,6,7,8,2,1,5,11,14,meio
+2000,Segunda fase,8,Ferroviário-CE,7,7,8,2,1,5,6,16,meio
+2000,Segunda fase,8,Crato,8,7,8,1,4,3,9,12,meio
+2000,Segunda fase,8,Tiradentes-CE,9,6,8,1,3,4,7,14,rebaixamento
+2000,Segunda fase,8,Juazeiro-CE,10,5,8,1,2,5,6,10,rebaixamento
+2000,Segunda fase,9,Fortaleza,1,20,9,6,2,1,13,6,meio
+2000,Segunda fase,9,Guarany,2,19,9,5,4,0,17,7,meio
+2000,Segunda fase,9,Itapipoca,3,15,9,4,3,2,14,11,meio
+2000,Segunda fase,9,Ceará,4,14,9,4,2,3,13,7,meio
+2000,Segunda fase,9,Atlético Cearense,5,13,9,3,4,2,12,12,meio
+2000,Segunda fase,9,Ferroviário-CE,6,10,9,3,1,5,7,16,meio
+2000,Segunda fase,9,Tiradentes-CE,7,9,9,2,3,4,10,16,meio
+2000,Segunda fase,9,Quixadá,8,8,9,2,2,5,13,16,meio
+2000,Segunda fase,9,Crato,9,7,9,1,4,4,9,13,rebaixamento
+2000,Segunda fase,9,Juazeiro-CE,10,6,9,1,3,5,6,10,rebaixamento
 2000,Terceira fase,1,Atlético Cearense,1,3,1,1,0,0,3,1,meio
 2000,Terceira fase,1,Ceará,2,3,1,1,0,0,2,0,meio
 2000,Terceira fase,1,Fortaleza,3,1,1,0,1,0,2,2,meio

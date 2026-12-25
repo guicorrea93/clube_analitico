@@ -8,7 +8,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 - **Jogos:** 8703; **gols:** 21226; **gols com autor:** 6055 (29%); **cartões:** 0.
 - **Clubes:** 379; **artilheiros:** 34 temporadas com artilheiro (46 linhas, com empates).
 - **Classificação final:** 39 temporadas; **rodada a rodada:** 0 temporadas.
-- **Tabelas publicadas guardadas para conferência:** 2117 linhas.
+- **Tabelas publicadas guardadas para conferência:** 1963 linhas.
 - **No banco (`db/futebol.db`):** sim (39 edições, 8703 jogos).
 - **Observação da competição:** Inclui a Taça de Bronze (1981) e, como edições não oficiais (coluna oficial = não em edicoes.csv; decisão D-10), 1987 (Módulos Azul e Branco da Copa União) e 2000 (Módulos Verde e Branco da Copa João Havelange), que a CBF, a RSSSF e a Wikipédia não contam como Série C.
 
@@ -20,7 +20,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 416 tabelas fecham com os jogos e 32 divergem (cada divergência é explicada no relatório, na temporada).
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 396 tabelas fecham com os jogos e 28 divergem (cada divergência é explicada no relatório, na temporada).
 - Temporadas com alguma tabela divergente: 1988, 1992, 1994, 1995, 1996, 1997, 1999, 2002, 2003, 2005, 2006, 2007, 2008, 2010, 2011, 2017.
 - Temporadas sem tabela para conferir: 2019, 2026.
 - Temporadas com menos jogos do que o ogol: nenhuma.

@@ -4,20 +4,20 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1921-0004,Grêmio,Lagarto,,,normal,RSSSF
 1921-0004,Brasil de Pelotas,Rosseli,,,normal,RSSSF
 1921-0005,Riograndense,Willy,,,normal,RSSSF
-1921-0005,Riograndense,Tica/OG,,,normal,RSSSF
-1921-0005,Brasil de Pelotas,Correia/OG,,,normal,RSSSF
+1921-0005,Riograndense,Tica,,,contra,RSSSF
+1921-0005,Brasil de Pelotas,Correia,,,contra,RSSSF
 1921-0006,Grêmio,Bruno,,,normal,RSSSF
 1922-0008,Grêmio,Ramão,,,normal,RSSSF
 1922-0008,Grêmio,Lagarto,,,normal,RSSSF
 1922-0008,Guarani de Alegrete,Alexandre,,,normal,RSSSF
 1928-0013,Gaúcho,Javel,,,normal,RSSSF
 1928-0013,Gaúcho,Javel,,,normal,RSSSF
-1928-0013,Nacional (São Leopoldo),?,,,normal,RSSSF
-1939-0006,FC Riograndense,?,,,normal,RSSSF
+1928-0013,Nacional (São Leopoldo),,,,normal,RSSSF
+1939-0006,FC Riograndense,,,,normal,RSSSF
 1939-0006,Pelotas,Pardal,,,normal,RSSSF
 1939-0006,Pelotas,Arruda,,,normal,RSSSF
-1939-0007,Pelotas,?,,,normal,RSSSF
-1939-0007,FC Riograndense,?,,,normal,RSSSF
+1939-0007,Pelotas,,,,normal,RSSSF
+1939-0007,FC Riograndense,,,,normal,RSSSF
 1939-0007,FC Riograndense,Piá,,,normal,RSSSF
 1939-0008,FC Riograndense,Carruira,,,normal,RSSSF
 1939-0008,Pelotas,Pedro Arruda,,,normal,RSSSF
@@ -80,11 +80,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1957-0009,Grêmio,Toquinho,,,normal,RSSSF
 1958-0008,Guarany de Bagé,Max,,,normal,RSSSF
 1958-0008,Guarany de Bagé,Juarez,,,normal,RSSSF
-1958-0008,14 de Julho,?,,,normal,RSSSF
+1958-0008,14 de Julho,,,,normal,RSSSF
 1958-0009,Guarany de Bagé,Max,,,normal,RSSSF
 1958-0010,Grêmio,Milton Kuelle,,,normal,RSSSF
 1958-0010,Grêmio,Milton Kuelle,,,normal,RSSSF
-1975-0315,Bagé,Tadeu/OG,84,,normal,RSSSF
+1975-0315,Bagé,Tadeu,84,,contra,RSSSF
 1975-0315,Bagé,Oly,86,,normal,RSSSF
 1975-0315,Alegrete,Ney,32,,normal,RSSSF
 1975-0315,Alegrete,Mariotti,55,,normal,RSSSF
@@ -1444,7 +1444,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0014,Caxias,Juliano,39,,normal,RSSSF
 2009-0014,Caxias,Vitor Hugo,56,,penalti,RSSSF
 2009-0014,Caxias,Edimar,66,,normal,RSSSF
-2009-0014,Caxias,Lino/OG,81,,normal,RSSSF
+2009-0014,Caxias,Lino,81,,contra,RSSSF
 2009-0014,Inter de Santa Maria,Alê Menezes,41,,normal,RSSSF
 2009-0014,Inter de Santa Maria,Warlei,90,1,normal,RSSSF
 2009-0016,Santa Cruz-RS,Roberto Jacaré,5,,normal,RSSSF
@@ -1723,7 +1723,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0105,São José-RS,Sandro Sotilli,43,,normal,RSSSF
 2009-0105,São José-RS,Sandro Sotilli,65,,normal,RSSSF
 2009-0106,Canoas,Jé,16,,normal,RSSSF
-2009-0106,Canoas,Sananduva/OG,40,,normal,RSSSF
+2009-0106,Canoas,Sananduva,40,,contra,RSSSF
 2009-0106,Santa Cruz-RS,Rafael Pati,33,,penalti,RSSSF
 2009-0107,São Luiz,Ronaldo Capixaba,71,,penalti,RSSSF
 2009-0107,Caxias,Rafael Crivelaro,46,,normal,RSSSF
@@ -1768,7 +1768,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0120,Caxias,Júlio Madureira,17,,normal,RSSSF
 2009-0121,Sapucaiense,Cirilo,35,,normal,RSSSF
 2009-0121,Sapucaiense,Ícaro,69,,normal,RSSSF
-2009-0121,Sapucaiense,Gavião/OG,75,,normal,RSSSF
+2009-0121,Sapucaiense,Gavião,75,,contra,RSSSF
 2009-0121,Sapucaiense,Rodrigo Galvão,90,3,normal,RSSSF
 2009-0121,Canoas,Léo Dias,10,,normal,RSSSF
 2009-0121,Canoas,Tatá,15,,normal,RSSSF
@@ -1922,7 +1922,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0039,Santa Cruz-RS,Alê Menezes,41,,normal,RSSSF
 2011-0039,Santa Cruz-RS,Maico Gaúcho,89,,normal,RSSSF
 2011-0039,Lajeadense,Paulo Rangel,40,,normal,RSSSF
-2011-0039,Lajeadense,Xipote/OG,80,,normal,RSSSF
+2011-0039,Lajeadense,Xipote,80,,contra,RSSSF
 2011-0040,Lajeadense,Ronaldo Capixaba,7,,normal,RSSSF
 2011-0040,Lajeadense,Paulo Rangel,17,,normal,RSSSF
 2011-0040,Lajeadense,Paulo Rangel,57,,normal,RSSSF
@@ -1987,7 +1987,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0061,Cruzeiro-RS,Jô,50,,normal,RSSSF
 2011-0061,Cruzeiro-RS,Claudinho,66,,normal,RSSSF
 2011-0062,Ypiranga-RS,Tiago Pereira,38,,normal,RSSSF
-2011-0062,Ypiranga-RS,Carlos Alberto/OG,40,,normal,RSSSF
+2011-0062,Ypiranga-RS,Carlos Alberto,40,,contra,RSSSF
 2011-0062,Ypiranga-RS,Cleiton,46,,normal,RSSSF
 2011-0062,Ypiranga-RS,João Paulo,64,,normal,RSSSF
 2011-0062,Veranópolis,Éber,2,,normal,RSSSF
@@ -2085,7 +2085,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0093,Juventude,Júlio Madureira,29,,normal,RSSSF
 2011-0094,Novo Hamburgo,Rodrigo Mendes,24,,normal,RSSSF
 2011-0095,São Luiz,Danilo,23,,normal,RSSSF
-2011-0095,São Luiz,Tiago Saletti/OG,44,,normal,RSSSF
+2011-0095,São Luiz,Tiago Saletti,44,,contra,RSSSF
 2011-0095,São Luiz,Sharlei,65,,normal,RSSSF
 2011-0095,Lajeadense,Paulo Rangel,27,,normal,RSSSF
 2011-0095,Lajeadense,Tiago Saletti,68,,normal,RSSSF
@@ -2096,7 +2096,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0098,Caxias,Lima,1,,normal,RSSSF
 2011-0098,Caxias,Lima,30,,normal,RSSSF
 2011-0098,Caxias,Lima,41,,normal,RSSSF
-2011-0098,Caxias,Leandro D'Amico/OG,84,,normal,RSSSF
+2011-0098,Caxias,Leandro D'Amico,84,,contra,RSSSF
 2011-0098,Canoas,Rodrigo Gallvão,9,,normal,RSSSF
 2011-0098,Canoas,Coringa,53,,normal,RSSSF
 2011-0098,Canoas,Rondinelli,80,,normal,RSSSF
@@ -2137,7 +2137,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0108,Santa Cruz-RS,Régis,4,,normal,RSSSF
 2011-0108,Santa Cruz-RS,Leonardo,43,,normal,RSSSF
 2011-0110,Juventude,Júlio Madureira,47,,normal,RSSSF
-2011-0110,Juventude,Gílson/OG,79,,normal,RSSSF
+2011-0110,Juventude,Gílson,79,,contra,RSSSF
 2011-0110,Juventude,Ramiro,89,,normal,RSSSF
 2011-0110,Grêmio,Borges,32,,normal,RSSSF
 2011-0110,Grêmio,Leandro,54,,normal,RSSSF

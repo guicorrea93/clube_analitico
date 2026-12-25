@@ -63,9 +63,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0017,Botafogo-PB,Sheba,77,,normal,RSSSF
 2003-0018,Auto Esporte,Marcelo Paraíba,,,normal,RSSSF
 2003-0018,Auto Esporte,Roberto Pilar,,,normal,RSSSF
-2003-0018,Auto Esporte,?,,,normal,RSSSF
+2003-0018,Auto Esporte,,,,normal,RSSSF
 2003-0018,Sousa,Marquinhos,,,normal,RSSSF
-2003-0019,Miramar-PB,?,,,normal,RSSSF
+2003-0019,Miramar-PB,,,,normal,RSSSF
 2003-0019,Campinense,Negreiros,,,normal,RSSSF
 2003-0020,Treze,Gobery,10,,normal,RSSSF
 2003-0020,Treze,Dinho,26,,normal,RSSSF
@@ -158,7 +158,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0062,Botafogo-PB,Nilson,,,normal,RSSSF
 2003-0062,Botafogo-PB,Nilson,,,normal,RSSSF
 2003-0062,Botafogo-PB,Miltinho,,,normal,RSSSF
-2003-0062,Perilima,?,,,normal,RSSSF
+2003-0062,Perilima,,,,normal,RSSSF
 2003-0063,Campinense,Rodrigo Tabata,,,normal,RSSSF
 2003-0063,Campinense,Rodrigo Tabata,,,normal,RSSSF
 2003-0063,Atlético-PB,Bia,,,normal,RSSSF
@@ -167,7 +167,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0064,Treze,Cinézio,,,normal,RSSSF
 2003-0065,América-PB,Sueldes,,,normal,RSSSF
 2003-0065,América-PB,Canú,,,normal,RSSSF
-2003-0065,Sousa,?,,,normal,RSSSF
+2003-0065,Sousa,,,,normal,RSSSF
 2003-0066,Miramar-PB,Clóvis,,,normal,RSSSF
 2003-0066,Miramar-PB,Quinho,,,normal,RSSSF
 2003-0066,Auto Esporte,Roberto Pilar,,,normal,RSSSF
@@ -218,7 +218,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0014,América-PB,Naldo,65,,normal,RSSSF
 2004-0015,Nacional-PB,Delano,,,normal,RSSSF
 2004-0015,Nacional-PB,Cheba,,,normal,RSSSF
-2004-0016,Campinense,Tobias/OG,,,normal,RSSSF
+2004-0016,Campinense,Tobias,,,contra,RSSSF
 2004-0016,Campinense,Eduardo Teles,,,normal,RSSSF
 2004-0017,Miramar-PB,Bilu,10,,normal,RSSSF
 2004-0017,América-PB,Marquinhos,64,,normal,RSSSF
@@ -230,7 +230,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0018,Botafogo-PB,Clóvis,,,normal,RSSSF
 2004-0018,Auto Esporte,Neném Ceará,,,normal,RSSSF
 2004-0018,Auto Esporte,Robertinho,48,,normal,RSSSF
-2004-0018,Auto Esporte,?,,,normal,RSSSF
+2004-0018,Auto Esporte,,,,normal,RSSSF
 2004-0019,Campinense,Beto,17,,normal,RSSSF
 2004-0019,Campinense,Beto,62,,normal,RSSSF
 2004-0019,Treze,Cristiano,30,,normal,RSSSF
@@ -665,7 +665,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0041,Campinense,Nilson,,,normal,RSSSF
 2011-0042,Treze,Warley,,,normal,RSSSF
 2011-0042,Treze,Cléo,,,normal,RSSSF
-2011-0042,Nacional-PB,Anderson/OG,,,normal,RSSSF
+2011-0042,Nacional-PB,Anderson,,,contra,RSSSF
 2011-0042,Nacional-PB,Eduardo Rato,,,normal,RSSSF
 2011-0043,Botafogo-PB,Henrique,,,normal,RSSSF
 2011-0043,Botafogo-PB,Tiririca,,,normal,RSSSF

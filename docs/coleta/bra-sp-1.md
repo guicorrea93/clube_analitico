@@ -38,13 +38,13 @@ como na RSSSF.
 | 1903 | RSSSF + ogol | 5 | 21 (21) | 64 | 0 | 1 / 0 | São Paulo Athletic | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 1904 | RSSSF + ogol | 6 | 31 (31) | 99 | 0 | 1 / 0 | São Paulo Athletic | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 1905 | RSSSF + ogol | 6 | 30 (30) | 118 | 0 | 1 / 0 | Paulistano-SP | RSSSF (classificação geral publicada) |
-| 1906 | RSSSF + ogol | 6 | 29 (23) | 81 | 0 | 0 / 2 | Germânia | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1907 | RSSSF + ogol | 6 | 30 (29) | 93 | 0 | 2 / 0 | SC Internacional-SP | RSSSF (classificação geral publicada) |
-| 1908 | RSSSF + ogol | 6 | 30 (30) | 88 | 0 | 0 / 2 | Paulistano-SP | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1909 | RSSSF + ogol | 6 | 31 (31) | 96 | 0 | 0 / 2 | AA das Palmeiras | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1910 | RSSSF + ogol | 6 | 30 (30) | 133 | 0 | 0 / 2 | AA das Palmeiras | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1911 | RSSSF + ogol | 6 | 24 (24) | 109 | 0 | 2 / 0 | São Paulo Athletic | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1912 | RSSSF + ogol | 7 | 42 (38) | 162 | 0 | 2 / 0 | Americano-SP | RSSSF (classificação geral publicada) |
+| 1906 | RSSSF + ogol | 6 | 29 (23) | 81 | 0 | 0 / 1 | Germânia | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 1907 | RSSSF + ogol | 6 | 30 (29) | 93 | 0 | 1 / 0 | SC Internacional-SP | RSSSF (classificação geral publicada) |
+| 1908 | RSSSF + ogol | 6 | 30 (30) | 88 | 0 | 0 / 1 | Paulistano-SP | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 1909 | RSSSF + ogol | 6 | 31 (31) | 96 | 0 | 0 / 1 | AA das Palmeiras | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 1910 | RSSSF + ogol | 6 | 30 (30) | 133 | 0 | 0 / 1 | AA das Palmeiras | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 1911 | RSSSF + ogol | 6 | 24 (24) | 109 | 0 | 1 / 0 | São Paulo Athletic | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 1912 | RSSSF + ogol | 7 | 42 (38) | 162 | 0 | 1 / 0 | Americano-SP | RSSSF (classificação geral publicada) |
 | 1913 LPF | RSSSF + ogol | 5 | 20 (24) | 65 | 0 | 1 / 0 | Americano-SP | RSSSF (classificação geral publicada) |
 | 1913 APEA | RSSSF + ogol | 3 | 9 (9) | 36 | 0 | 1 / 0 | Paulistano-SP | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 1914 LPF | RSSSF + ogol | 5 | 19 (32) | 70 | 0 | 1 / 0 | Corinthians | RSSSF (classificação geral publicada) |
@@ -138,35 +138,35 @@ como na RSSSF.
 | 1993 | RSSSF + ogol | 30 | 448 (448) | 1171 | 0 | 4 / 0 | Palmeiras | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 1994 | RSSSF + ogol | 16 | 240 (240) | 637 | 0 | 0 / 1 | Palmeiras | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 1995 | RSSSF + ogol | 17 | 266 (266) | 645 | 0 | 3 / 0 | Corinthians | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1996 | RSSSF + ogol | 16 | 240 (240) | 734 | 0 | 4 / 0 | Palmeiras | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1997 | RSSSF + ogol | 16 | 190 (190) | 611 | 0 | 5 / 3 | Corinthians | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 1996 | RSSSF + ogol | 16 | 240 (240) | 734 | 0 | 3 / 0 | Palmeiras | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 1997 | RSSSF + ogol | 16 | 190 (190) | 611 | 0 | 4 / 3 | Corinthians | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 1998 | RSSSF + ogol | 16 | 138 (126) | 480 | 0 | 5 / 0 | São Paulo | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1999 | RSSSF + ogol | 16 | 174 (174) | 589 | 3 | 7 / 1 | Corinthians | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2000 | RSSSF + ogol | 17 | 171 (170) | 535 | 15 | 16 / 0 | São Paulo | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 1999 | RSSSF + ogol | 16 | 174 (174) | 589 | 3 | 4 / 1 | Corinthians | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2000 | RSSSF + ogol | 17 | 171 (170) | 535 | 15 | 9 / 0 | São Paulo | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2001 | RSSSF + ogol | 16 | 126 (126) | 459 | 437 | 0 / 6 | Corinthians | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2002 | RSSSF + ogol | 13 | 134 (132) | 425 | 0 | 0 / 2 | Ituano | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2002 | RSSSF + ogol | 13 | 134 (132) | 425 | 0 | 0 / 1 | Ituano | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2003 | RSSSF + ogol | 22 | 111 (109) | 363 | 220 | 2 / 2 | Corinthians | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2004 | RSSSF + ogol | 21 | 111 (110) | 357 | 326 | 2 / 0 | São Caetano | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2005 | RSSSF + ogol | 20 | 190 (190) | 610 | 0 | 0 / 2 | São Paulo | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2006 | RSSSF + ogol | 20 | 190 (190) | 571 | 0 | 0 / 2 | Santos | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2005 | RSSSF + ogol | 20 | 190 (190) | 610 | 0 | 0 / 1 | São Paulo | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2006 | RSSSF + ogol | 20 | 190 (190) | 571 | 0 | 0 / 1 | Santos | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2007 | RSSSF + ogol | 20 | 196 (196) | 591 | 0 | 1 / 0 | Santos | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2008 | RSSSF + ogol | 20 | 196 (196) | 510 | 0 | 3 / 0 | Palmeiras | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2009 | RSSSF + ogol | 20 | 196 (202) | 560 | 546 | 3 / 0 | Corinthians | RSSSF (classificação geral publicada) |
-| 2010 | RSSSF + ogol | 20 | 196 (202) | 623 | 623 | 0 / 2 | Santos | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2011 | RSSSF + ogol | 20 | 198 (202) | 506 | 498 | 2 / 0 | Santos | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2012 | RSSSF + ogol | 20 | 198 (202) | 609 | 595 | 2 / 0 | Santos | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2013 | RSSSF + ogol | 20 | 198 (202) | 546 | 546 | 2 / 0 | Corinthians | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2008 | RSSSF + ogol | 20 | 196 (196) | 510 | 0 | 2 / 0 | Palmeiras | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2009 | RSSSF + ogol | 20 | 196 (202) | 560 | 546 | 2 / 0 | Corinthians | RSSSF (classificação geral publicada) |
+| 2010 | RSSSF + ogol | 20 | 196 (202) | 623 | 623 | 0 / 1 | Santos | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2011 | RSSSF + ogol | 20 | 198 (202) | 506 | 498 | 1 / 0 | Santos | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2012 | RSSSF + ogol | 20 | 198 (202) | 609 | 595 | 1 / 0 | Santos | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2013 | RSSSF + ogol | 20 | 198 (202) | 546 | 546 | 1 / 0 | Corinthians | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2014 | RSSSF + ogol | 20 | 158 (158) | 422 | 403 | 0 / 0 | Ituano | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2015 | RSSSF + ogol | 20 | 158 (158) | 374 | 364 | 4 / 0 | Santos | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2016 | RSSSF + ogol | 20 | 158 (158) | 411 | 405 | 9 / 1 | Santos | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2016 | RSSSF + ogol | 20 | 158 (158) | 411 | 405 | 5 / 1 | Santos | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2017 | RSSSF + ogol | 16 | 110 (121) | 280 | 273 | 11 / 0 | Corinthians | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2018 | RSSSF + ogol | 16 | 110 (121) | 219 | 82 | 12 / 0 | Corinthians | RSSSF (classificação geral publicada) |
 | 2019 | RSSSF + ogol | 16 | 110 (121) | 232 | 227 | 11 / 0 | Corinthians | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2020 | RSSSF + ogol | 16 | 104 (110) | 227 | 224 | 5 / 0 | Palmeiras | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2021 | RSSSF + ogol | 16 | 104 (109) | 235 | 232 | 9 / 0 | São Paulo | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2022 | RSSSF + ogol | 16 | 104 (109) | 246 | 84 | 9 / 1 | Palmeiras | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2021 | RSSSF + ogol | 16 | 104 (109) | 235 | 232 | 5 / 0 | São Paulo | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2022 | RSSSF + ogol | 16 | 104 (109) | 246 | 84 | 6 / 1 | Palmeiras | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2023 | RSSSF + ogol | 16 | 104 (109) | 230 | 222 | 5 / 0 | Palmeiras | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2024 | RSSSF + ogol | 16 | 104 (104) | 230 | 79 | 8 / 3 | Palmeiras | RSSSF (classificação geral publicada) |
+| 2024 | RSSSF + ogol | 16 | 104 (104) | 230 | 79 | 4 / 2 | Palmeiras | RSSSF (classificação geral publicada) |
 | 2025 | RSSSF + ogol | 16 | 104 (104) | 252 | 25 | 0 / 0 | Corinthians | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2026 | ogol | 16 | 72 (72) | 168 | 0 | 0 / 0 | Palmeiras | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 
@@ -193,9 +193,6 @@ como na RSSSF.
 - tabela publicada x jogos — Fase única / -: Germânia tabela [8, 6, 0, 2, 16, 8] jogos [10, 8, 0, 2, 25, 9] — a tabela conta 8 jogos e as fontes trazem 10
 - tabela publicada x jogos — Fase única / -: SC Internacional-SP tabela [8, 4, 0, 4, 12, 13] jogos [9, 5, 0, 4, 14, 13] — a tabela conta 8 jogos e as fontes trazem 9
 - tabela publicada x jogos — Fase única / -: Paulistano-SP tabela [8, 1, 1, 6, 8, 21] jogos [10, 3, 1, 6, 10, 21] — a tabela conta 8 jogos e as fontes trazem 10
-- tabela publicada x jogos — Fase única / -: Germânia tabela [8, 6, 0, 2, 16, 8] jogos [10, 8, 0, 2, 25, 9] — a tabela conta 8 jogos e as fontes trazem 10
-- tabela publicada x jogos — Fase única / -: SC Internacional-SP tabela [8, 4, 0, 4, 12, 13] jogos [9, 5, 0, 4, 14, 13] — a tabela conta 8 jogos e as fontes trazem 9
-- tabela publicada x jogos — Fase única / -: Paulistano-SP tabela [8, 1, 1, 6, 8, 21] jogos [10, 3, 1, 6, 10, 21] — a tabela conta 8 jogos e as fontes trazem 10
 - jogo cancelado fica de fora: São Paulo Athletic 1-9 SC Internacional-SP — o SPAC desistiu depois deste jogo e a LPF o cancelou, dando os pontos dos seguintes aos adversários (FN; QS-005)
 - jogo que faltava, sem placar: Mackenzie-SP x São Paulo Athletic (1906-08-09), pontos para o Mackenzie-SP — o SPAC desistiu e a LPF deu os pontos ao adversário (FN; QS-005)
 - jogo que faltava, sem placar: São Paulo Athletic x Paulistano-SP (1906-08-09), pontos para o Paulistano-SP — o SPAC desistiu e a LPF deu os pontos ao adversário (FN; QS-005)
@@ -216,8 +213,6 @@ como na RSSSF.
 
 - tabela publicada x jogos — Fase única / -: SC Internacional-SP tabela [10, 5, 3, 2, 20, 12] jogos [9, 4, 3, 2, 20, 12] — a tabela conta 10 jogos e as fontes trazem 9
 - tabela publicada x jogos — Fase única / -: CA Internacional-SP tabela [10, 0, 0, 10, 0, 14] jogos [9, 0, 0, 9, 0, 14] — a tabela conta 10 jogos e as fontes trazem 9
-- tabela publicada x jogos — Fase única / -: SC Internacional-SP tabela [10, 5, 3, 2, 20, 12] jogos [9, 4, 3, 2, 20, 12] — a tabela conta 10 jogos e as fontes trazem 9
-- tabela publicada x jogos — Fase única / -: CA Internacional-SP tabela [10, 0, 0, 10, 0, 14] jogos [9, 0, 0, 9, 0, 14] — a tabela conta 10 jogos e as fontes trazem 9
 
 ### 1909
 
@@ -225,14 +220,10 @@ como na RSSSF.
 - tabela publicada x jogos — Fase única / -: AA das Palmeiras tabela [10, 6, 2, 2, 18, 8] jogos [11, 7, 2, 2, 19, 10] — a tabela conta 10 jogos e as fontes trazem 11
 - tabela publicada x jogos — Fase única / -: Paulistano-SP tabela [10, 5, 4, 1, 26, 12] jogos [11, 5, 4, 2, 27, 14] — a tabela conta 10 jogos e as fontes trazem 11
 - tabela publicada x jogos — Fase única / -: Germânia tabela [10, 2, 1, 7, 11, 22] jogos [10, 2, 1, 7, 12, 21] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Fase única / -: AA das Palmeiras tabela [10, 6, 2, 2, 18, 8] jogos [10, 6, 2, 2, 17, 9] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Fase única / -: Germânia tabela [10, 2, 1, 7, 11, 22] jogos [10, 2, 1, 7, 12, 21] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - vice Paulistano-SP — o SC Internacional foi eliminado depois do jogo de 21/11/1909 (agressão de jogadores ao árbitro) e fica fora da tabela da RSSSF; vice pela RSSSF e pela Wikipédia (os W.O. de 1909, que agora contam, davam o 2º lugar ao Internacional)
 
 ### 1910
 
-- tabela publicada x jogos — Fase única / -: Americano-SP tabela [10, 8, 0, 2, 25, 18] jogos [10, 8, 0, 2, 24, 16] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Fase única / -: Paulistano-SP tabela [10, 3, 2, 5, 19, 17] jogos [10, 3, 2, 5, 17, 16] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase única / -: Americano-SP tabela [10, 8, 0, 2, 25, 18] jogos [10, 8, 0, 2, 24, 16] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase única / -: Paulistano-SP tabela [10, 3, 2, 5, 19, 17] jogos [10, 3, 2, 5, 17, 16] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 
@@ -1866,8 +1857,6 @@ como na RSSSF.
 - os clubes do Torneio Rio-São Paulo não jogaram o Paulista; o campeão é o Ituano. O Supercampeonato de 2002 (vencido pelo São Paulo) é outra competição e não entra
 - tabela publicada x jogos — Fase única / -: Juventus-SP tabela [22, 10, 7, 5, 38, 34] jogos [22, 10, 7, 5, 38, 35] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase única / -: União Barbarense tabela [22, 6, 10, 6, 33, 36] jogos [22, 6, 9, 7, 33, 36] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Fase única / -: Juventus-SP tabela [22, 10, 7, 5, 38, 34] jogos [22, 10, 7, 5, 38, 35] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Fase única / -: União Barbarense tabela [22, 6, 10, 6, 33, 36] jogos [22, 6, 9, 7, 33, 36] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Francana
 - Francana — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Francana)
 - só na RSSSF (não achado no ogol): Francana 2-2 Portuguesa Santista (2002-06-02)
@@ -1903,10 +1892,6 @@ como na RSSSF.
 - tabela publicada x jogos — Fase única / -: União Barbarense tabela [19, 5, 5, 9, 24, 30] jogos [19, 5, 5, 9, 25, 30] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase única / -: União São João tabela [19, 5, 5, 9, 31, 46] jogos [19, 5, 5, 9, 31, 47] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase única / -: Atlético Sorocaba tabela [19, 3, 4, 12, 26, 37] jogos [19, 4, 4, 11, 26, 37] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Fase única / -: Portuguesa tabela [19, 6, 5, 8, 19, 27] jogos [19, 6, 6, 7, 27, 32] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Fase única / -: União Barbarense tabela [19, 5, 5, 9, 24, 30] jogos [19, 5, 5, 9, 25, 30] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Fase única / -: União São João tabela [19, 5, 5, 9, 31, 46] jogos [19, 5, 5, 9, 31, 47] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase única / -: Atlético Sorocaba tabela [19, 3, 4, 12, 26, 37] jogos [19, 4, 4, 11, 26, 37] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - mando invertido no ogol — RSSSF Palmeiras 0-3 São Paulo, ogol São Paulo 3-0 Palmeiras (2005-02-20); fica a RSSSF
 - mando invertido no ogol — RSSSF São Paulo 5-0 Portuguesa Santista, ogol Portuguesa Santista 0-5 São Paulo (2005-02-24); fica a RSSSF
 - mando invertido no ogol — RSSSF Portuguesa Santista 3-2 Paulista, ogol Paulista 2-3 Portuguesa Santista (2005-02-27); fica a RSSSF
@@ -1916,7 +1901,6 @@ como na RSSSF.
 
 ### 2006
 
-- tabela publicada x jogos — Fase única / -: Portuguesa tabela [19, 5, 2, 12, 22, 38] jogos [19, 5, 3, 11, 21, 30] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase única / -: Portuguesa tabela [19, 5, 2, 12, 22, 38] jogos [19, 5, 3, 11, 21, 30] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - placar diferente no ogol — Bragantino x Ponte Preta (2006-04-09): RSSSF 0-1, ogol 0-0; fica o da RSSSF
 
@@ -1948,8 +1932,6 @@ como na RSSSF.
 
 ### 2010
 
-- tabela publicada x jogos — Primeira fase / -: São Caetano tabela [19, 8, 3, 8, 29, 25] jogos [19, 8, 3, 8, 30, 25] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Primeira fase / -: Rio Claro tabela [19, 5, 4, 10, 24, 33] jogos [19, 5, 4, 10, 24, 34] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / -: São Caetano tabela [19, 8, 3, 8, 29, 25] jogos [19, 8, 3, 8, 30, 25] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / -: Rio Claro tabela [19, 5, 4, 10, 24, 33] jogos [19, 5, 4, 10, 24, 34] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - jogo do Troféu do Interior no ogol (torneio à parte), fica de fora: Ponte Preta 0-0 Botafogo-SP (2010-04-10)
@@ -2124,7 +2106,6 @@ como na RSSSF.
 
 ### 2024
 
-- tabela publicada x jogos — Primeira fase / -: Ituano tabela [12, 1, 3, 8, 5, 18] jogos [12, 1, 3, 8, 5, 19] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / -: Ituano tabela [12, 1, 3, 8, 5, 18] jogos [12, 1, 3, 8, 5, 19] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Final / -: Ituano tabela [12, 1, 3, 8, 5, 18] jogos [12, 1, 3, 8, 5, 19] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - jogo só no ogol, incluído em Third Phase - Fase Semifinal: Santos 1-0 Palmeiras (2024-03-31)

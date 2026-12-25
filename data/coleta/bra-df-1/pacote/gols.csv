@@ -1295,7 +1295,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1979-0036,Taguatinga,Dario,,,normal,RSSSF
 1979-0036,Taguatinga,Warlan,,,normal,RSSSF
 1979-0036,Bandeirante-DF,Messias,,,normal,RSSSF
-1979-0036,Bandeirante-DF,Wanner/OG,,,normal,RSSSF
+1979-0036,Bandeirante-DF,Wanner,,,contra,RSSSF
 1979-0037,Guará,Rafael,,,normal,RSSSF
 1979-0037,Guará,Rafael,,,normal,RSSSF
 1979-0037,Guará,Antônio Carlos,,,normal,RSSSF
@@ -2563,7 +2563,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0032,Gama,Jacó,65,,normal,RSSSF
 2018-0033,Luziânia,Anjinho,63,,normal,RSSSF
 2018-0033,Luziânia,China,75,,normal,RSSSF
-2018-0034,Riacho City,Elivelto,33,,penalti,RSSSF
+2018-0034,Riacho City,Elivelto,33,,contra,RSSSF
 2018-0034,Ceilândia,Allann Delon,36,,falta,RSSSF
 2018-0034,Ceilândia,Cauê,39,,normal,RSSSF
 2018-0035,Unaí EC,Paulo Renê,31,,normal,RSSSF

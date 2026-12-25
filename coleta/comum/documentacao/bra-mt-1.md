@@ -5,10 +5,10 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 88, de 1936 a 2026; sem nenhum jogo: 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1975, 1981, 1982, 1989, 1992, 1993.
-- **Jogos:** 4027; **gols:** 10981; **gols com autor:** 2288 (21%); **cartões:** 0.
+- **Jogos:** 4027; **gols:** 10981; **gols com autor:** 2283 (21%); **cartões:** 0.
 - **Clubes:** 71; **artilheiros:** 67 temporadas com artilheiro (81 linhas, com empates).
 - **Classificação final:** 62 temporadas; **rodada a rodada:** 13 temporadas.
-- **Tabelas publicadas guardadas para conferência:** 1333 linhas.
+- **Tabelas publicadas guardadas para conferência:** 1072 linhas.
 - **No banco (`db/futebol.db`):** sim (88 edições, 4019 jogos).
 - **Observação da competição:** 1ª divisão de Mato Grosso, de 1936 a 2026 (não houve campeonato em 1939, 1940 e 1946). De 1936 a 1978 o estado ainda não estava dividido (os clubes de Campo Grande jogam aqui). 1944 não teve campeão. Edições sem página da RSSSF e sem jogos no ogol entram só com campeão e vice.
 
@@ -22,7 +22,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 194 tabelas fecham com os jogos e 69 divergem (cada divergência é explicada no relatório, na temporada).
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 152 tabelas fecham com os jogos e 58 divergem (cada divergência é explicada no relatório, na temporada).
 - Temporadas com alguma tabela divergente: 1942, 1953, 1976, 1977, 1979, 1980, 1988, 1990, 1991, 1994, 1996, 1998, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2012, 2013, 2018, 2019.
 - Temporadas sem tabela para conferir: 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1975, 1981, 1982, 1989, 1992, 1993, 1999, 2024, 2025.
 - Temporadas com menos jogos do que o ogol: nenhuma.

@@ -259,15 +259,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1991-0007,ABC,Odilon,,,normal,RSSSF
 1991-0007,ABC,Quinho,,,normal,RSSSF
 1991-0008,ABC,Leto,,,normal,RSSSF
-1991-0008,ABC,Jaílson/OG,,,normal,RSSSF
+1991-0008,ABC,Jaílson,,,contra,RSSSF
 1991-0008,Alecrim,Luizinho,,,normal,RSSSF
 1991-0009,Potiguar,Cacau,,,normal,RSSSF
-1991-0009,Potiguar,?,,,normal,RSSSF
+1991-0009,Potiguar,,,,normal,RSSSF
 1991-0009,Atlético Potiguar,Tarzan,,,normal,RSSSF
 1991-0011,Potiguar,Toinho,,,normal,RSSSF
 1991-0012,América-RN,Marquinhos,,,normal,RSSSF
 1991-0012,América-RN,Gito,,,normal,RSSSF
-1991-0012,Atlético Potiguar,?,,,normal,RSSSF
+1991-0012,Atlético Potiguar,,,,normal,RSSSF
 1991-0013,ABC,Odilon,,,normal,RSSSF
 1991-0013,ABC,Wamberto,,,normal,RSSSF
 1991-0013,ABC,Wanderley,,,normal,RSSSF
@@ -276,7 +276,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1991-0016,Alecrim,Djalminha,,,normal,RSSSF
 1991-0016,Alecrim,Sérgio,,,normal,RSSSF
 1991-0016,Alecrim,Chico Bala,,,normal,RSSSF
-1991-0017,Atlético Potiguar,?,,,normal,RSSSF
+1991-0017,Atlético Potiguar,,,,normal,RSSSF
 1991-0017,ABC,Leto,,,normal,RSSSF
 1991-0017,ABC,Odilon,,,normal,RSSSF
 1991-0017,ABC,Odilon,,,normal,RSSSF
@@ -309,12 +309,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1991-0032,América-RN,Baíca,,,normal,RSSSF
 1991-0032,América-RN,Marquinhos,,,normal,RSSSF
 1991-0032,América-RN,Erivandro,,,normal,RSSSF
-1991-0032,América-RN,Jair/OG,,,normal,RSSSF
+1991-0032,América-RN,Jair,,,contra,RSSSF
 1991-0035,América-RN,Baíca,,,normal,RSSSF
 1991-0036,Alecrim,Adalberto,,,normal,RSSSF
 1991-0036,Alecrim,Djalminha,,,normal,RSSSF
-1991-0036,Potyguar Seridoense,?,,,normal,RSSSF
-1991-0036,Potyguar Seridoense,?,,,normal,RSSSF
+1991-0036,Potyguar Seridoense,,,,normal,RSSSF
+1991-0036,Potyguar Seridoense,,,,normal,RSSSF
 1991-0037,Alecrim,Sérgio Cabral,,,normal,RSSSF
 1991-0037,Alecrim,sandoval,,,normal,RSSSF
 1991-0038,Potyguar Seridoense,Rítalo,,,normal,RSSSF
@@ -383,7 +383,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1991-0068,América-RN,Magno,,,normal,RSSSF
 1991-0068,América-RN,Magno,,,normal,RSSSF
 1991-0068,América-RN,Gito,,,normal,RSSSF
-1991-0068,Alecrim,?,,,normal,RSSSF
+1991-0068,Alecrim,,,,normal,RSSSF
 1991-0070,ABC,Dadinho,,,normal,RSSSF
 1991-0071,América-RN,Baíca,,,normal,RSSSF
 1991-0072,América-RN,Magno,,,normal,RSSSF
@@ -426,7 +426,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1994-0012,América-RN,Bebeto,,,normal,RSSSF
 1994-0012,Vênus-RN,Naldo,,,normal,RSSSF
 1994-0012,Vênus-RN,Agnaldo,,,normal,RSSSF
-1994-0012,Vênus-RN,?,,,normal,RSSSF
+1994-0012,Vênus-RN,,,,normal,RSSSF
 1994-0013,ABC,Odilon,,,normal,RSSSF
 1994-0015,Alecrim,Rocha,,,normal,RSSSF
 1994-0016,Desportiva Vale do Açu,Zé Ivaldo,,,normal,RSSSF
@@ -445,7 +445,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1994-0027,Alecrim,Rocha,,,normal,RSSSF
 1994-0027,Alecrim,Wildemar,,,normal,RSSSF
 1994-0027,Alecrim,Tostão,,,normal,RSSSF
-1994-0027,Alecrim,Zé Aírton/OG,,,normal,RSSSF
+1994-0027,Alecrim,Zé Aírton,,,contra,RSSSF
 1994-0028,América-RN,Matias,,,normal,RSSSF
 1994-0029,Caicó,Betinho Cruz,,,normal,RSSSF
 1994-0029,Caicó,Hélio,,,normal,RSSSF
@@ -480,7 +480,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1994-0038,ABC,Renílson,,,normal,RSSSF
 1994-0038,Currais Novos,Róbson,,,normal,RSSSF
 1994-0042,Caicó,Joãozinho,,,normal,RSSSF
-1994-0042,Coríntians-RN,Fábio/OG,,,normal,RSSSF
+1994-0042,Coríntians-RN,Fábio,,,contra,RSSSF
 1994-0043,Areia Branca,Binha,,,normal,RSSSF
 1994-0043,ABC,Valdo,,,normal,RSSSF
 1994-0043,ABC,Renílson,,,normal,RSSSF
@@ -589,7 +589,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1994-0089,Vênus-RN,Adalberto,,,normal,RSSSF
 1994-0089,Vênus-RN,Adalberto,,,normal,RSSSF
 1994-0089,Currais Novos,Daniel,,,normal,RSSSF
-1994-0089,Currais Novos,?,,,normal,RSSSF
+1994-0089,Currais Novos,,,,normal,RSSSF
 1994-0090,América-RN,Matias,,,normal,RSSSF
 1994-0091,Alecrim,André Marrom,,,normal,RSSSF
 1994-0091,Alecrim,Marquinhos,,,normal,RSSSF
@@ -609,12 +609,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1994-0100,América-RN,Bebeto,,,normal,RSSSF
 1994-0100,América-RN,Alcino,,,normal,RSSSF
 1994-0101,Potiguar,Toinho,,,normal,RSSSF
-1994-0101,Potiguar,?,,,normal,RSSSF
+1994-0101,Potiguar,,,,normal,RSSSF
 1994-0101,ABC,Renílson,,,normal,RSSSF
 1994-0101,ABC,Marinaldo,,,normal,RSSSF
 1994-0104,Desportiva Vale do Açu,Zé Ivaldo,,,normal,RSSSF
 1994-0104,Desportiva Vale do Açu,Jorge,,,normal,RSSSF
-1994-0104,Desportiva Vale do Açu,?,,,normal,RSSSF
+1994-0104,Desportiva Vale do Açu,,,,normal,RSSSF
 1994-0104,Vênus-RN,Adalberto,,,normal,RSSSF
 1994-0105,América-RN,Bebeto,,,normal,RSSSF
 1994-0105,América-RN,Bebeto,,,normal,RSSSF
@@ -630,7 +630,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1994-0117,ABC,Joãozinho,,,normal,RSSSF
 1994-0117,América-RN,Alcino,,,normal,RSSSF
 1994-0118,América-RN,Gito,,,normal,RSSSF
-1994-0118,América-RN,Romildo/OG,,,normal,RSSSF
+1994-0118,América-RN,Romildo,,,contra,RSSSF
 1994-0118,ABC,Renílson,,,normal,RSSSF
 1994-0123,ABC,Wininton,,,normal,RSSSF
 1994-0123,ABC,Gilmar,,,normal,RSSSF
@@ -792,7 +792,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0036,Alecrim,Alexandre,,,normal,RSSSF
 2004-0036,Potengi,Washington,,,normal,RSSSF
 2004-0038,Potyguar Seridoense,Claudinho,,,normal,RSSSF
-2004-0038,Potyguar Seridoense,Marcos Alemão/OG,,,normal,RSSSF
+2004-0038,Potyguar Seridoense,Marcos Alemão,,,contra,RSSSF
 2004-0039,Potyguar Seridoense,Nino Potiguar,,,normal,RSSSF
 2004-0040,América-RN,Luiz Fabiano,,,normal,RSSSF
 2004-0040,América-RN,Edinho,,,normal,RSSSF
@@ -886,7 +886,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0073,Coríntians-RN,Oliveira,,,normal,RSSSF
 2004-0073,Coríntians-RN,Jorge Efrain,,,normal,RSSSF
 2004-0073,Coríntians-RN,Paulinho Pernambucano,,,normal,RSSSF
-2004-0073,Pauferrense,?,,,normal,RSSSF
+2004-0073,Pauferrense,,,,normal,RSSSF
 2004-0074,Baraúnas,Edinho,,,normal,RSSSF
 2004-0074,Caicó,Fredson,,,normal,RSSSF
 2004-0074,Caicó,Nino Baiano,,,normal,RSSSF
@@ -1428,7 +1428,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0020,ABC,Adelino,,,normal,RSSSF
 2007-0020,ABC,Adelino,,,normal,RSSSF
 2007-0020,ABC,Márcio,,,normal,RSSSF
-2007-0020,ABC,Osvaldo/OG,,,normal,RSSSF
+2007-0020,ABC,Osvaldo,,,contra,RSSSF
 2007-0021,Alecrim,Bebeto,,,normal,RSSSF
 2007-0021,ASSU,Flaviano,,,normal,RSSSF
 2007-0022,Santa Cruz-RN,Julio Cesar,,,normal,RSSSF
@@ -1958,7 +1958,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0031,ABC,Gilmar,67,,normal,RSSSF
 2014-0032,Potiguar,Giovani Carioca,17,,normal,RSSSF
 2014-0032,Alecrim,Felipe Moreira,18,,normal,RSSSF
-2014-0032,Alecrim,?,,,normal,RSSSF
+2014-0032,Alecrim,,,,normal,RSSSF
 2014-0033,Alecrim,Felipe Moreira,13,,normal,RSSSF
 2014-0033,Alecrim,Diego Mipibu,41,,normal,RSSSF
 2014-0034,Baraúnas,Kaká,36,,normal,RSSSF

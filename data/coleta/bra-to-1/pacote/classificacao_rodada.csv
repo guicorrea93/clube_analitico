@@ -375,6 +375,127 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2005,Segunda fase,6,Colinas,2,11,6,3,2,1,8,5,meio
 2005,Segunda fase,6,Gurupi,3,8,6,2,2,2,9,13,meio
 2005,Segunda fase,6,Palmas,4,3,6,1,0,5,7,11,meio
+2006,Primeira fase,1,Tocantinópolis,1,3,1,1,0,0,4,0,meio
+2006,Primeira fase,1,Gurupi,2,3,1,1,0,0,2,1,meio
+2006,Primeira fase,1,Intercap,3,1,1,0,1,0,2,2,meio
+2006,Primeira fase,1,Miracema,4,1,1,0,1,0,2,2,meio
+2006,Primeira fase,1,Alvorada-TO,5,1,1,0,1,0,1,1,meio
+2006,Primeira fase,1,Colinas,6,1,1,0,1,0,1,1,meio
+2006,Primeira fase,1,Interporto,7,1,1,0,1,0,1,1,meio
+2006,Primeira fase,1,Tocantins Miracema,8,1,1,0,1,0,1,1,meio
+2006,Primeira fase,1,Palmas,9,0,0,0,0,0,0,0,meio
+2006,Primeira fase,1,Araguaína,10,0,1,0,0,1,1,2,meio
+2006,Primeira fase,1,Tocantins-TO,11,0,1,0,0,1,0,4,meio
+2006,Primeira fase,2,Tocantinópolis,1,6,2,2,0,0,5,0,meio
+2006,Primeira fase,2,Gurupi,2,6,2,2,0,0,4,1,meio
+2006,Primeira fase,2,Palmas,3,3,1,1,0,0,8,1,meio
+2006,Primeira fase,2,Intercap,4,2,2,0,2,0,3,3,meio
+2006,Primeira fase,2,Alvorada-TO,5,2,2,0,2,0,2,2,meio
+2006,Primeira fase,2,Interporto,6,2,2,0,2,0,2,2,meio
+2006,Primeira fase,2,Colinas,7,1,1,0,1,0,1,1,meio
+2006,Primeira fase,2,Araguaína,8,1,2,0,1,1,2,3,meio
+2006,Primeira fase,2,Tocantins Miracema,9,1,2,0,1,1,1,2,meio
+2006,Primeira fase,2,Miracema,10,1,2,0,1,1,2,4,meio
+2006,Primeira fase,2,Tocantins-TO,11,0,2,0,0,2,1,12,meio
+2006,Primeira fase,3,Tocantinópolis,1,6,3,2,0,1,5,1,meio
+2006,Primeira fase,3,Gurupi,2,6,3,2,0,1,6,4,meio
+2006,Primeira fase,3,Alvorada-TO,3,5,3,1,2,0,5,4,meio
+2006,Primeira fase,3,Interporto,4,5,3,1,2,0,3,2,meio
+2006,Primeira fase,3,Palmas,5,4,2,1,1,0,9,2,meio
+2006,Primeira fase,3,Araguaína,6,4,3,1,1,1,5,4,meio
+2006,Primeira fase,3,Miracema,7,4,3,1,1,1,5,5,meio
+2006,Primeira fase,3,Colinas,8,2,2,0,2,0,2,2,meio
+2006,Primeira fase,3,Intercap,9,2,3,0,2,1,4,6,meio
+2006,Primeira fase,3,Tocantins Miracema,10,1,2,0,1,1,1,2,meio
+2006,Primeira fase,3,Tocantins-TO,11,0,3,0,0,3,2,15,meio
+2006,Primeira fase,4,Tocantinópolis,1,9,4,3,0,1,7,2,meio
+2006,Primeira fase,4,Gurupi,2,9,4,3,0,1,8,5,meio
+2006,Primeira fase,4,Alvorada-TO,3,8,4,2,2,0,8,5,meio
+2006,Primeira fase,4,Palmas,4,7,3,2,1,0,12,4,meio
+2006,Primeira fase,4,Interporto,5,6,4,1,3,0,3,2,meio
+2006,Primeira fase,4,Araguaína,6,5,4,1,2,1,5,4,meio
+2006,Primeira fase,4,Miracema,7,4,3,1,1,1,5,5,meio
+2006,Primeira fase,4,Colinas,8,2,3,0,2,1,3,4,meio
+2006,Primeira fase,4,Intercap,9,2,4,0,2,2,6,9,meio
+2006,Primeira fase,4,Tocantins Miracema,10,1,3,0,1,2,2,4,meio
+2006,Primeira fase,4,Tocantins-TO,11,0,4,0,0,4,3,18,meio
+2006,Primeira fase,5,Palmas,1,10,4,3,1,0,13,4,meio
+2006,Primeira fase,5,Tocantinópolis,2,10,5,3,1,1,9,4,meio
+2006,Primeira fase,5,Gurupi,3,10,5,3,1,1,10,7,meio
+2006,Primeira fase,5,Interporto,4,9,5,2,3,0,7,3,meio
+2006,Primeira fase,5,Alvorada-TO,5,8,4,2,2,0,8,5,meio
+2006,Primeira fase,5,Araguaína,6,8,5,2,2,1,7,4,meio
+2006,Primeira fase,5,Intercap,7,5,5,1,2,2,8,10,meio
+2006,Primeira fase,5,Miracema,8,4,4,1,1,2,5,6,meio
+2006,Primeira fase,5,Colinas,9,2,4,0,2,2,3,6,meio
+2006,Primeira fase,5,Tocantins Miracema,10,1,4,0,1,3,3,6,meio
+2006,Primeira fase,5,Tocantins-TO,11,0,5,0,0,5,4,22,meio
+2006,Primeira fase,6,Interporto,1,12,6,3,3,0,9,3,meio
+2006,Primeira fase,6,Palmas,2,11,5,3,2,0,14,5,meio
+2006,Primeira fase,6,Araguaína,3,11,6,3,2,1,10,5,meio
+2006,Primeira fase,6,Gurupi,4,11,6,3,2,1,11,8,meio
+2006,Primeira fase,6,Tocantinópolis,5,10,5,3,1,1,9,4,meio
+2006,Primeira fase,6,Alvorada-TO,6,8,5,2,2,1,8,7,meio
+2006,Primeira fase,6,Colinas,7,5,5,1,2,2,6,7,meio
+2006,Primeira fase,6,Intercap,8,5,6,1,2,3,9,13,meio
+2006,Primeira fase,6,Tocantins Miracema,9,4,5,1,1,3,7,7,meio
+2006,Primeira fase,6,Miracema,10,4,5,1,1,3,6,10,meio
+2006,Primeira fase,6,Tocantins-TO,11,0,6,0,0,6,5,25,meio
+2006,Primeira fase,7,Palmas,1,14,6,4,2,0,15,5,meio
+2006,Primeira fase,7,Araguaína,2,14,7,4,2,1,12,5,meio
+2006,Primeira fase,7,Tocantinópolis,3,13,6,4,1,1,12,5,meio
+2006,Primeira fase,7,Interporto,4,12,7,3,3,1,10,5,meio
+2006,Primeira fase,7,Gurupi,5,11,6,3,2,1,11,8,meio
+2006,Primeira fase,7,Colinas,6,8,6,2,2,2,10,8,meio
+2006,Primeira fase,7,Alvorada-TO,7,8,6,2,2,2,8,8,meio
+2006,Primeira fase,7,Miracema,8,7,6,2,1,3,8,11,meio
+2006,Primeira fase,7,Intercap,9,5,7,1,2,4,10,16,meio
+2006,Primeira fase,7,Tocantins Miracema,10,4,6,1,1,4,7,9,meio
+2006,Primeira fase,7,Tocantins-TO,11,0,7,0,0,7,6,29,meio
+2006,Primeira fase,8,Araguaína,1,17,8,5,2,1,15,6,meio
+2006,Primeira fase,8,Tocantinópolis,2,16,7,5,1,1,15,6,meio
+2006,Primeira fase,8,Palmas,3,14,7,4,2,1,16,8,meio
+2006,Primeira fase,8,Gurupi,4,14,7,4,2,1,15,9,meio
+2006,Primeira fase,8,Interporto,5,12,8,3,3,2,11,9,meio
+2006,Primeira fase,8,Alvorada-TO,6,11,7,3,2,2,9,8,meio
+2006,Primeira fase,8,Colinas,7,9,7,2,3,2,11,9,meio
+2006,Primeira fase,8,Miracema,8,7,7,2,1,4,9,14,meio
+2006,Primeira fase,8,Tocantins Miracema,9,5,7,1,2,4,8,10,meio
+2006,Primeira fase,8,Intercap,10,5,8,1,2,5,10,17,meio
+2006,Primeira fase,8,Tocantins-TO,11,0,7,0,0,7,6,29,meio
+2006,Primeira fase,9,Tocantinópolis,1,19,8,6,1,1,20,7,meio
+2006,Primeira fase,9,Palmas,2,17,8,5,2,1,18,8,meio
+2006,Primeira fase,9,Araguaína,3,17,8,5,2,1,15,6,meio
+2006,Primeira fase,9,Gurupi,4,15,8,4,3,1,15,9,meio
+2006,Primeira fase,9,Colinas,5,12,8,3,3,2,15,9,meio
+2006,Primeira fase,9,Interporto,6,12,9,3,3,3,11,11,meio
+2006,Primeira fase,9,Alvorada-TO,7,11,8,3,2,3,10,13,meio
+2006,Primeira fase,9,Tocantins Miracema,8,8,8,2,2,4,9,10,meio
+2006,Primeira fase,9,Miracema,9,7,8,2,1,5,9,18,meio
+2006,Primeira fase,9,Intercap,10,6,9,1,3,5,10,17,meio
+2006,Primeira fase,9,Tocantins-TO,11,0,8,0,0,8,6,30,meio
+2006,Primeira fase,10,Tocantinópolis,1,20,9,6,2,1,20,7,meio
+2006,Primeira fase,10,Palmas,2,18,9,5,3,1,18,8,meio
+2006,Primeira fase,10,Araguaína,3,18,9,5,3,1,15,6,meio
+2006,Primeira fase,10,Colinas,4,15,9,4,3,2,16,9,meio
+2006,Primeira fase,10,Gurupi,5,15,9,4,3,2,15,10,meio
+2006,Primeira fase,10,Interporto,6,12,9,3,3,3,11,11,meio
+2006,Primeira fase,10,Alvorada-TO,7,12,9,3,3,3,10,13,meio
+2006,Primeira fase,10,Tocantins Miracema,8,9,9,2,3,4,9,10,meio
+2006,Primeira fase,10,Miracema,9,8,9,2,2,5,9,18,meio
+2006,Primeira fase,10,Intercap,10,7,10,1,4,5,11,18,meio
+2006,Primeira fase,10,Tocantins-TO,11,1,9,0,1,8,7,31,meio
+2006,Primeira fase,11,Tocantinópolis,1,23,10,7,2,1,28,7,meio
+2006,Primeira fase,11,Palmas,2,19,10,5,4,1,18,8,meio
+2006,Primeira fase,11,Araguaína,3,19,10,5,4,1,15,6,meio
+2006,Primeira fase,11,Colinas,4,18,10,5,3,2,22,9,meio
+2006,Primeira fase,11,Gurupi,5,18,10,5,3,2,21,10,meio
+2006,Primeira fase,11,Interporto,6,13,10,3,4,3,13,13,meio
+2006,Primeira fase,11,Alvorada-TO,7,12,10,3,3,4,10,19,meio
+2006,Primeira fase,11,Tocantins Miracema,8,10,10,2,4,4,11,12,meio
+2006,Primeira fase,11,Miracema,9,8,10,2,2,6,9,26,meio
+2006,Primeira fase,11,Intercap,10,7,10,1,4,5,11,18,meio
+2006,Primeira fase,11,Tocantins-TO,11,1,10,0,1,9,7,37,meio
 2007,Terceira fase,1,Palmas,1,3,1,1,0,0,3,1,meio
 2007,Terceira fase,1,Araguaína,2,3,1,1,0,0,2,1,meio
 2007,Terceira fase,1,Tocantins Miracema,3,0,1,0,0,1,1,2,meio

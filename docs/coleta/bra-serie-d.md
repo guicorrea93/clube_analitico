@@ -24,11 +24,11 @@ posição no grupo dela e a campanha toda. A ordem geral da RSSSF, quando existe
 
 | Ano | Fontes | Clubes | Jogos (ogol) | Gols | Gols c/ autor | Tabelas ok / div. | Campeão | Classificação |
 |---|---|---|---|---|---|---|---|---|
-| 2009 | RSSSF + ogol | 39 | 158 (158) | 418 | 383 | 18 / 3 | São Raimundo-PA | RSSSF (classificação geral publicada) |
+| 2009 | RSSSF + ogol | 39 | 158 (158) | 418 | 383 | 9 / 3 | São Raimundo-PA | RSSSF (classificação geral publicada) |
 | 2010 | RSSSF + ogol | 40 | 164 (164) | 433 | 397 | 9 / 2 | Guarany | RSSSF (classificação geral publicada) |
 | 2011 | RSSSF + ogol | 40 | 190 (190) | 493 | 483 | 10 / 0 | Tupi | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2012 | RSSSF + ogol | 40 | 190 (190) | 483 | 0 | 9 / 0 | Sampaio Corrêa | RSSSF (classificação geral publicada) |
-| 2013 | RSSSF + ogol | 40 | 190 (190) | 475 | 469 | 17 / 0 | Botafogo-PB | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2013 | RSSSF + ogol | 40 | 190 (190) | 475 | 469 | 9 / 0 | Botafogo-PB | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2014 | RSSSF + ogol | 41 | 200 (200) | 506 | 506 | 21 / 2 | Tombense | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2015 | RSSSF + ogol | 40 | 190 (190) | 427 | 423 | 23 / 0 | Botafogo-SP | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2016 | RSSSF + ogol | 68 | 266 (266) | 669 | 650 | 48 / 0 | Volta Redonda | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |

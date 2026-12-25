@@ -1334,6 +1334,66 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2000,2º Turno - Final,6,São Gonçalo-RN,2,8,6,2,2,2,5,6,meio
 2000,2º Turno - Final,6,Atlético Piranhas,3,7,6,2,1,3,5,8,meio
 2000,2º Turno - Final,6,América-RN,4,6,6,1,3,2,6,5,meio
+2002,Segunda fase,1,América-RN,1,3,1,1,0,0,4,0,meio
+2002,Segunda fase,1,Coríntians-RN,2,3,1,1,0,0,2,0,meio
+2002,Segunda fase,1,ABC,3,1,1,0,1,0,0,0,meio
+2002,Segunda fase,1,São Gonçalo-RN,4,1,1,0,1,0,0,0,meio
+2002,Segunda fase,1,Potiguar,5,0,1,0,0,1,0,2,meio
+2002,Segunda fase,1,Pauferrense,6,0,1,0,0,1,0,4,meio
+2002,Segunda fase,2,Coríntians-RN,1,6,2,2,0,0,4,1,meio
+2002,Segunda fase,2,ABC,2,4,2,1,1,0,4,0,meio
+2002,Segunda fase,2,América-RN,3,4,2,1,1,0,4,0,meio
+2002,Segunda fase,2,São Gonçalo-RN,4,1,2,0,1,1,1,2,meio
+2002,Segunda fase,2,Potiguar,5,1,2,0,1,1,0,2,meio
+2002,Segunda fase,2,Pauferrense,6,0,2,0,0,2,0,8,meio
+2002,Segunda fase,3,Coríntians-RN,1,9,3,3,0,0,6,1,meio
+2002,Segunda fase,3,ABC,2,5,3,1,2,0,5,1,meio
+2002,Segunda fase,3,América-RN,3,5,3,1,2,0,5,1,meio
+2002,Segunda fase,3,São Gonçalo-RN,4,4,3,1,1,1,3,2,meio
+2002,Segunda fase,3,Potiguar,5,1,3,0,1,2,0,4,meio
+2002,Segunda fase,3,Pauferrense,6,0,3,0,0,3,0,10,meio
+2002,Segunda fase,4,Coríntians-RN,1,9,4,3,0,1,9,5,meio
+2002,Segunda fase,4,América-RN,2,8,4,2,2,0,9,4,meio
+2002,Segunda fase,4,São Gonçalo-RN,3,7,4,2,1,1,7,4,meio
+2002,Segunda fase,4,ABC,4,6,4,1,3,0,5,1,meio
+2002,Segunda fase,4,Potiguar,5,2,4,0,2,2,0,4,meio
+2002,Segunda fase,4,Pauferrense,6,0,4,0,0,4,2,14,meio
+2002,Segunda fase,5,São Gonçalo-RN,1,10,5,3,1,1,9,5,meio
+2002,Segunda fase,5,Coríntians-RN,2,9,5,3,0,2,9,7,meio
+2002,Segunda fase,5,ABC,3,9,5,2,3,0,7,1,meio
+2002,Segunda fase,5,América-RN,4,8,5,2,2,1,10,6,meio
+2002,Segunda fase,5,Potiguar,5,3,5,0,3,2,1,5,meio
+2002,Segunda fase,5,Pauferrense,6,1,5,0,1,4,3,15,meio
+2002,Segunda fase,6,São Gonçalo-RN,1,13,6,4,1,1,12,7,meio
+2002,Segunda fase,6,Coríntians-RN,2,12,6,4,0,2,12,7,meio
+2002,Segunda fase,6,América-RN,3,11,6,3,2,1,12,7,meio
+2002,Segunda fase,6,ABC,4,9,6,2,3,1,9,4,meio
+2002,Segunda fase,6,Potiguar,5,3,6,0,3,3,1,8,meio
+2002,Segunda fase,6,Pauferrense,6,1,6,0,1,5,4,17,meio
+2002,Segunda fase,7,São Gonçalo-RN,1,16,7,5,1,1,14,8,meio
+2002,Segunda fase,7,América-RN,2,14,7,4,2,1,18,10,meio
+2002,Segunda fase,7,Coríntians-RN,3,12,7,4,0,3,13,9,meio
+2002,Segunda fase,7,ABC,4,9,7,2,3,2,10,6,meio
+2002,Segunda fase,7,Pauferrense,5,4,7,1,1,5,6,18,meio
+2002,Segunda fase,7,Potiguar,6,3,7,0,3,4,4,14,meio
+2002,Segunda fase,8,São Gonçalo-RN,1,19,8,6,1,1,15,8,meio
+2002,Segunda fase,8,América-RN,2,17,8,5,2,1,19,10,meio
+2002,Segunda fase,8,Coríntians-RN,3,15,8,5,0,3,17,11,meio
+2002,Segunda fase,8,ABC,4,9,8,2,3,3,10,7,meio
+2002,Segunda fase,8,Pauferrense,5,4,8,1,1,6,8,22,meio
+2002,Segunda fase,8,Potiguar,6,3,8,0,3,5,4,15,meio
+2002,Segunda fase,9,São Gonçalo-RN,1,20,9,6,2,1,16,9,meio
+2002,Segunda fase,9,Coríntians-RN,2,18,9,6,0,3,20,11,meio
+2002,Segunda fase,9,América-RN,3,18,9,5,3,1,20,11,meio
+2002,Segunda fase,9,ABC,4,9,9,2,3,4,10,10,meio
+2002,Segunda fase,9,Potiguar,5,6,9,1,3,5,5,15,meio
+2002,Segunda fase,9,Pauferrense,6,4,9,1,1,7,8,23,meio
+2002,Segunda fase,10,América-RN,1,21,10,6,3,1,21,11,meio
+2002,Segunda fase,10,São Gonçalo-RN,2,21,10,6,3,1,18,11,meio
+2002,Segunda fase,10,Coríntians-RN,3,18,10,6,0,4,20,12,meio
+2002,Segunda fase,10,ABC,4,12,10,3,3,4,11,10,meio
+2002,Segunda fase,10,Potiguar,5,6,10,1,3,6,5,16,meio
+2002,Segunda fase,10,Pauferrense,6,5,10,1,2,7,10,25,meio
 2003,Primeira fase,1,América-RN,1,3,1,1,0,0,3,2,meio
 2003,Primeira fase,1,Coríntians-RN,2,3,1,1,0,0,1,0,meio
 2003,Primeira fase,1,Pauferrense,3,3,1,1,0,0,1,0,meio

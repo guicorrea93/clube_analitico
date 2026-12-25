@@ -5,7 +5,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1946-0002,Ypiranga-RO,Brandão,12,,normal,RSSSF
 1946-0002,Ypiranga-RO,Passarinho,43,,normal,RSSSF
 1946-0002,Nacional-RO,Deraldo,7,,normal,RSSSF
-1946-0002,Nacional-RO,?',,,normal,RSSSF
+1946-0002,Nacional-RO,,,,normal,RSSSF
 1955-0003,Ypiranga-RO,Nézio,,,normal,RSSSF
 1955-0003,Bancrévea,Pará,,,normal,RSSSF
 1955-0007,Bancrévea,Félix,,,normal,RSSSF
@@ -32,6 +32,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1984-0021,Flamengo-RO,Maurino,86,,normal,RSSSF
 1984-0021,CAV,Roberto,14,,normal,RSSSF
 1984-0021,CAV,Farias,42,,normal,RSSSF
+1984-0026,Ypiranga-RO,Ivan,,,normal,RSSSF
+1984-0026,Ypiranga-RO,Gino,5,,normal,RSSSF
+1984-0026,Ypiranga-RO,Gino,40,,normal,RSSSF
+1984-0026,Ypiranga-RO,Dóris,81,,contra,RSSSF
+1984-0026,Ypiranga-RO,Said,,,normal,RSSSF
+1984-0026,Moto Clube-RO,Edu (2),,,normal,RSSSF
+1984-0026,Moto Clube-RO,Edu (2),43,,normal,RSSSF
 1984-0027,Rio Branco-RO,Carlindo,45,1,normal,RSSSF
 1984-0027,Ypiranga-RO,Pedro,28,,penalti,RSSSF
 1984-0027,Ypiranga-RO,Gílson,78,,normal,RSSSF
@@ -81,8 +88,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1985-0021,Flamengo-RO,Gino,59,,normal,RSSSF
 1985-0021,Ypiranga-RO,Said,,,normal,RSSSF
 1985-0022,Rio Branco-RO,Carlindo,,,normal,RSSSF
-1985-0022,Corinthians (Cacoal),?,,,normal,RSSSF
-1985-0023,Flamengo-RO,Waldecir/OG,,,normal,RSSSF
+1985-0022,Corinthians (Cacoal),,,,normal,RSSSF
+1985-0023,Flamengo-RO,Waldecir,,,contra,RSSSF
 1985-0023,Flamengo-RO,Ricardo Dante,69,,normal,RSSSF
 1985-0023,Flamengo-RO,Gílson,72,,normal,RSSSF
 1985-0023,Grêmio (Pimenta Bueno),Francisnei,37,,normal,RSSSF
@@ -122,7 +129,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1985-0059,Moto Clube-RO,Rodilha,,,normal,RSSSF
 1985-0063,Ypiranga-RO,Washington,20,,normal,RSSSF
 1985-0063,Flamengo-RO,Gílson,31,,normal,RSSSF
-1985-0064,Grêmio (Pimenta Bueno),?,,,normal,RSSSF
+1985-0064,Grêmio (Pimenta Bueno),,,,normal,RSSSF
 1985-0064,Moto Clube-RO,Marílton,,,normal,RSSSF
 1985-0064,Moto Clube-RO,Caetano,,,normal,RSSSF
 1986-0001,Flamengo-RO,Gílson,,,normal,RSSSF
@@ -133,7 +140,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1986-0003,Moto Clube-RO,Manoel,75,,normal,RSSSF
 1986-0003,Moto Clube-RO,Toinho,,,normal,RSSSF
 1986-0005,Ferroviário-RO,Coutinho,43,,normal,RSSSF
-1986-0005,Ferroviário-RO,?',,,normal,RSSSF
+1986-0005,Ferroviário-RO,,,,normal,RSSSF
 1986-0006,Moto Clube-RO,Caetano,,,normal,RSSSF
 1986-0006,Moto Clube-RO,Caetano,,,normal,RSSSF
 1986-0006,São Domingos-RO,Santos or Paulo,,,normal,RSSSF
@@ -207,7 +214,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1986-0033,Ferroviário-RO,Maurino,32,,penalti,RSSSF
 1986-0034,Botafogo-RO,Paraná,64,,normal,RSSSF
 1986-0035,Flamengo-RO,Carimbó,33,,normal,RSSSF
-1986-0035,Flamengo-RO,Jânio/OG,,,normal,RSSSF
+1986-0035,Flamengo-RO,Jânio,,,contra,RSSSF
 1986-0035,São Domingos-RO,Ribamar,50,,normal,RSSSF
 1986-0036,Mixto-RO,Oswaldo,,,normal,RSSSF
 1986-0036,Flamengo-RO,Gino,,,normal,RSSSF
@@ -220,7 +227,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1986-0039,Botafogo-RO,Paraná,25,,normal,RSSSF
 1986-0039,Botafogo-RO,Chaguinhas,83,,normal,RSSSF
 1986-0040,Moto Clube-RO,Dimas Júnior,,,normal,RSSSF
-1986-0040,Moto Clube-RO,?,,,normal,RSSSF
+1986-0040,Moto Clube-RO,,,,normal,RSSSF
 1986-0041,Ypiranga-RO,Fleming,18,,normal,RSSSF
 1986-0041,Ypiranga-RO,Nonato,80,,penalti,RSSSF
 1986-0041,São Domingos-RO,Torres,25,,normal,RSSSF
@@ -291,7 +298,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0019,CFA,Marcelo Souza,,,normal,RSSSF
 2003-0019,CFA,Bruno José,,,normal,RSSSF
 2003-0019,CFA,Gilmar,,,normal,RSSSF
-2003-0019,Genus,?,,,normal,RSSSF
+2003-0019,Genus,,,,normal,RSSSF
 2003-0022,Ji-Paraná,Ednaldo,,,normal,RSSSF
 2003-0022,Ji-Paraná,Jorge Ifrain,,,normal,RSSSF
 2003-0022,Ji-Paraná,Cezinha,,,normal,RSSSF
@@ -486,7 +493,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0046,Ji-Paraná,Cézar,54,,penalti,RSSSF
 2005-0046,Ji-Paraná,Toninho,71,,normal,RSSSF
 2005-0046,Vilhena,Jorge Efraim,26,,normal,RSSSF
-2005-0047,Vilhena,Tarobá/OG,11,,normal,RSSSF
+2005-0047,Vilhena,Tarobá,11,,contra,RSSSF
 2005-0047,Vilhena,Jorge Efraim,21,,penalti,RSSSF
 2005-0047,Vilhena,Miro,50,,normal,RSSSF
 2005-0047,Vilhena,Elinho,84,,normal,RSSSF
@@ -1526,7 +1533,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0010,Real Ariquemes,Diego Rosa,45,3,normal,RSSSF
 2021-0011,Real Ariquemes,Marcos Junior,7,,normal,RSSSF
 2021-0012,Rondoniense,Lucas,9,,normal,RSSSF
-2021-0012,Rondoniense,Samuel/OG,37,,normal,RSSSF
+2021-0012,Rondoniense,Samuel,37,,contra,RSSSF
 2021-0012,Rondoniense,Francisco,54,,normal,RSSSF
 2021-0012,Rondoniense,Jobert,78,,normal,RSSSF
 2021-0012,Rondoniense,Guarate,90,,normal,RSSSF
@@ -1566,7 +1573,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0029,Real Ariquemes,Alex,48,,normal,RSSSF
 2021-0029,Gazin Porto Velho EC,Sander,90,5,normal,RSSSF
 2021-0030,Gazin Porto Velho EC,Emerson,17,,normal,RSSSF
-2021-0030,Real Ariquemes,Wembley/OG,47,,normal,RSSSF
+2021-0030,Real Ariquemes,Wembley,47,,contra,RSSSF
 2022-0001,Real Ariquemes,Édson Amorim,30,,normal,RSSSF
 2022-0001,Real Ariquemes,Léo Mineiro,63,,normal,RSSSF
 2022-0001,Genus,Fábio Santos,90,,normal,RSSSF

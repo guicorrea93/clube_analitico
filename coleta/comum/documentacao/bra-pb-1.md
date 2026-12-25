@@ -8,9 +8,9 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 - **Jogos:** 7844; **gols:** 22155; **gols com autor:** 2599 (12%); **cartões:** 0.
 - **Clubes:** 76; **artilheiros:** 60 temporadas com artilheiro (61 linhas, com empates).
 - **Classificação final:** 98 temporadas; **rodada a rodada:** 44 temporadas.
-- **Tabelas publicadas guardadas para conferência:** 2855 linhas.
+- **Tabelas publicadas guardadas para conferência:** 2278 linhas.
 - **No banco (`db/futebol.db`):** sim (104 edições, 7779 jogos).
-- **Observação da competição:** 1ª divisão do Rio Grande do Norte, de 1919 a 2026 (sem 1918, não terminado, e 1942, cancelado pela guerra). Título dividido em 1925 (Alecrim e ABC). Edições sem página da RSSSF e sem jogos no ogol entram só com campeão e vice.
+- **Observação da competição:** 1ª divisão da Paraíba, de 1919 a 2026 (sem 1922, Torneio Centenário da Independência; 1930, abandonado pela Revolução; 1951, não realizado; e 1985, não concluído). Título dividido em 1975 (Treze, Campinense e Botafogo). Edições sem página da RSSSF e sem jogos no ogol nem no Futebol Nacional entram só com campeão e vice.
 
 ## 2. Fontes e regras
 
@@ -22,7 +22,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 287 tabelas fecham com os jogos e 133 divergem (cada divergência é explicada no relatório, na temporada).
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 223 tabelas fecham com os jogos e 113 divergem (cada divergência é explicada no relatório, na temporada).
 - Temporadas com alguma tabela divergente: 1931, 1933, 1935, 1937, 1938, 1939, 1940, 1941, 1942, 1944, 1947, 1948, 1949, 1950, 1953, 1956, 1957, 1958, 1959, 1960, 1964, 1965, 1967, 1968, 1972, 1974, 1976, 1977, 1979, 1980, 1981, 1982, 1983, 1984, 1986, 1987, 1988, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2004, 2005, 2006, 2007, 2008, 2011, 2020, 2022, 2023.
 - Temporadas sem tabela para conferir: 1919, 1920, 1921, 1924, 1925, 1926, 1927, 1929, 1932, 1934, 2025.
 - Temporadas com menos jogos do que o ogol: nenhuma.

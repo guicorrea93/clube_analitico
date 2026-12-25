@@ -30,7 +30,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1915-0015,Atlético-MG,Paula Dias,,,normal,RSSSF
 1915-0015,Atlético-MG,Meirelles,,,normal,RSSSF
 1915-0015,Atlético-MG,Mattos,,,normal,RSSSF
-1916-0001,Yale-MG,?,,,normal,RSSSF
+1916-0001,Yale-MG,,,,normal,RSSSF
 1916-0001,Atlético-MG,Moura Costa,,,normal,RSSSF
 1916-0002,Yale-MG,Américo,,,normal,RSSSF
 1916-0002,Yale-MG,Domingos,,,normal,RSSSF
@@ -215,17 +215,17 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1921-0006,Cruzeiro,Quiquino,,,normal,RSSSF
 1921-0006,Atlético-MG,Zica Filho,,,normal,RSSSF
 1921-0006,Atlético-MG,Zica Filho,,,normal,RSSSF
-1921-0009,Sete de Setembro-MG,?,,,normal,RSSSF
+1921-0009,Sete de Setembro-MG,,,,normal,RSSSF
 1921-0009,Atlético-MG,Zica Filho,,,normal,RSSSF
 1921-0009,Atlético-MG,Zica Filho,,,normal,RSSSF
 1921-0009,Atlético-MG,Titita,,,normal,RSSSF
-1921-0010,América-MG,?,,,normal,RSSSF
-1921-0010,América-MG,?,,,normal,RSSSF
+1921-0010,América-MG,,,,normal,RSSSF
+1921-0010,América-MG,,,,normal,RSSSF
 1921-0010,América-MG,Saint Clair,,,normal,RSSSF
-1921-0010,Luzitano-MG,?,,,normal,RSSSF
-1921-0010,Luzitano-MG,?,,,normal,RSSSF
-1921-0011,Guarany B. Horizonte,?,,,normal,RSSSF
-1921-0011,Guarany B. Horizonte,?,,,normal,RSSSF
+1921-0010,Luzitano-MG,,,,normal,RSSSF
+1921-0010,Luzitano-MG,,,,normal,RSSSF
+1921-0011,Guarany B. Horizonte,,,,normal,RSSSF
+1921-0011,Guarany B. Horizonte,,,,normal,RSSSF
 1921-0011,Atlético-MG,Zica,,,normal,RSSSF
 1921-0011,Atlético-MG,Zica,,,normal,RSSSF
 1921-0011,Atlético-MG,Doquina,,,normal,RSSSF
@@ -236,9 +236,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1921-0012,Sete de Setembro-MG,Porphírio,,,normal,RSSSF
 1921-0012,Sete de Setembro-MG,Oscarlino,,,normal,RSSSF
 1921-0013,Atlético-MG,Zica Filho,,,normal,RSSSF
-1921-0013,Luzitano-MG,?,,,normal,RSSSF
-1921-0013,Luzitano-MG,?,,,normal,RSSSF
-1921-0013,Luzitano-MG,?,,,normal,RSSSF
+1921-0013,Luzitano-MG,,,,normal,RSSSF
+1921-0013,Luzitano-MG,,,,normal,RSSSF
+1921-0013,Luzitano-MG,,,,normal,RSSSF
 1921-0014,Luzitano-MG,Osvaldo,,,normal,RSSSF
 1921-0014,Luzitano-MG,Osvaldo,,,normal,RSSSF
 1921-0014,Luzitano-MG,Alderico,,,normal,RSSSF
@@ -302,13 +302,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1921-0042,América-MG,Gerson,,,normal,RSSSF
 1921-0042,América-MG,Gerson,,,normal,RSSSF
 1921-0042,América-MG,Honório,,,normal,RSSSF
-1921-0043,Guarany B. Horizonte,?,,,normal,RSSSF
+1921-0043,Guarany B. Horizonte,,,,normal,RSSSF
 1921-0043,América-MG,Gerson,,,normal,RSSSF
 1921-0043,América-MG,Gerson,,,normal,RSSSF
 1921-0043,América-MG,Joel,,,normal,RSSSF
 1921-0043,América-MG,Honório,,,normal,RSSSF
 1921-0047,Atlético-MG,Moraes,,,normal,RSSSF
-1921-0047,América-MG,?,,,normal,RSSSF
+1921-0047,América-MG,,,,normal,RSSSF
 1922-0001,Cruzeiro,Nani,,,normal,RSSSF
 1922-0001,Cruzeiro,Nelo,,,normal,RSSSF
 1922-0001,Sete de Setembro-MG,Oscarlino,,,normal,RSSSF
@@ -366,11 +366,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1922-0036,América-MG,Satyro Taboada,,,normal,RSSSF
 1922-0036,América-MG,Satyro Taboada,,,normal,RSSSF
 1922-0036,América-MG,Joel,,,normal,RSSSF
-1922-0038,América-MG,?,,,normal,RSSSF
+1922-0038,América-MG,,,,normal,RSSSF
 1922-0038,Atlético-MG,Zica Filho,,,normal,RSSSF
 1922-0043,América-MG,Saint Clair,,,normal,RSSSF
 1922-0043,América-MG,Saint Clair,,,normal,RSSSF
-1922-0043,Cruzeiro,?,,,normal,RSSSF
+1922-0043,Cruzeiro,,,,normal,RSSSF
 1923-0004,Atlético-MG,Andrade,,,normal,RSSSF
 1923-0004,Atlético-MG,Andrade,,,normal,RSSSF
 1923-0004,Luzitano-MG,Fluminense,,,normal,RSSSF
@@ -390,9 +390,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1923-0010,Atlético-MG,Tula,,,normal,RSSSF
 1923-0012,Atlético-MG,Zica Filho,,,normal,RSSSF
 1923-0012,Atlético-MG,Tula,,,normal,RSSSF
-1923-0012,Palmeiras-MG,?,,,normal,RSSSF
+1923-0012,Palmeiras-MG,,,,normal,RSSSF
 1923-0016,Atlético-MG,Said,,,normal,RSSSF
-1923-0016,Yale-MG,?,,,normal,RSSSF
+1923-0016,Yale-MG,,,,normal,RSSSF
 1923-0019,Atlético-MG,Furtadinho,,,normal,RSSSF
 1923-0019,Atlético-MG,Dias Coelho,,,normal,RSSSF
 1925-0003,América-MG,Bolívar,,,normal,RSSSF
@@ -404,10 +404,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1927-0001,América-MG,Satyro,,,normal,RSSSF
 1927-0001,América-MG,Satyro,,,normal,RSSSF
 1927-0001,América-MG,Teixeira,,,normal,RSSSF
-1927-0001,América-MG,?,,,normal,RSSSF
-1927-0001,América-MG,?,,,normal,RSSSF
-1927-0001,América-MG,?,,,normal,RSSSF
-1927-0001,Guarany B. Horizonte,?,,,normal,RSSSF
+1927-0001,América-MG,,,,normal,RSSSF
+1927-0001,América-MG,,,,normal,RSSSF
+1927-0001,América-MG,,,,normal,RSSSF
+1927-0001,Guarany B. Horizonte,,,,normal,RSSSF
 1927-0002,Palmeiras-MG,Paulino,,,normal,RSSSF
 1927-0003,América-MG,Canhoto,,,normal,RSSSF
 1927-0003,América-MG,Canhoto,,,normal,RSSSF
@@ -426,7 +426,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1927-0004,Atlético-MG,Mário de Castro,,,normal,RSSSF
 1927-0004,Villa Nova-MG,Lêra,,,normal,RSSSF
 1927-0004,Villa Nova-MG,Lêra,,,normal,RSSSF
-1927-0006,Calafate,?,,,normal,RSSSF
+1927-0006,Calafate,,,,normal,RSSSF
 1927-0006,Palmeiras-MG,Saul,,,normal,RSSSF
 1927-0006,Palmeiras-MG,Álvaro,,,normal,RSSSF
 1927-0008,Guarany B. Horizonte,Unknow scorer,,,normal,RSSSF
@@ -10375,7 +10375,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1965-0115,Siderúrgica,Silvestre,,,normal,RSSSF
 1965-0115,Siderúrgica,Zé Emílio,,,normal,RSSSF
 1965-0116,América-MG,Eduardo,,,normal,RSSSF
-1965-0116,Valeriodoce,?,,,normal,RSSSF
+1965-0116,Valeriodoce,,,,normal,RSSSF
 1965-0117,Uberlândia,Zinho,,,normal,RSSSF
 1965-0117,Uberlândia,Neriberto,,,normal,RSSSF
 1965-0117,Uberaba,Sapucaia,,,normal,RSSSF
@@ -17864,7 +17864,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1986-0024,Fabril,Chicão,,,normal,RSSSF
 1986-0029,Caldense,Bittencourt,,,normal,RSSSF
 1986-0029,Caldense,Magu,,,normal,RSSSF
-1986-0029,Tupi,?,,,normal,RSSSF
+1986-0029,Tupi,,,,normal,RSSSF
 1986-0031,Cruzeiro,Carlos Alberto Seixas,,,normal,RSSSF
 1986-0031,Cruzeiro,Jorge Mendonça,,,normal,RSSSF
 1986-0032,Atlético-MG,Nunes,,,normal,RSSSF
@@ -17917,8 +17917,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1986-0074,Nacional Uberaba,Oriel,,,normal,RSSSF
 1986-0076,Caldense,Careca,,,normal,RSSSF
 1986-0076,Caldense,Magu,,,normal,RSSSF
-1986-0076,Democrata-SL,?,,,normal,RSSSF
-1986-0077,Esportivo-MG,?,,,normal,RSSSF
+1986-0076,Democrata-SL,,,,normal,RSSSF
+1986-0077,Esportivo-MG,,,,normal,RSSSF
 1986-0077,América-MG,Tepa,,,normal,RSSSF
 1986-0080,Villa Nova-MG,Pirulito,,,normal,RSSSF
 1986-0080,Villa Nova-MG,Adilson,,,normal,RSSSF
@@ -17943,11 +17943,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1986-0099,América-MG,Vito Capucho,,,normal,RSSSF
 1986-0104,Caldense,Magu,,,normal,RSSSF
 1986-0104,Caldense,Careca,,,normal,RSSSF
-1986-0104,Democrata-GV,?,,,normal,RSSSF
+1986-0104,Democrata-GV,,,,normal,RSSSF
 1986-0105,Cruzeiro,Carlos Alberto Seixas,,,normal,RSSSF
 1986-0105,Cruzeiro,Carlos Alberto Seixas,,,normal,RSSSF
 1986-0105,Esportivo-MG,Ivo,,,normal,RSSSF
-1986-0107,Guarani-MG,?,,,normal,RSSSF
+1986-0107,Guarani-MG,,,,normal,RSSSF
 1986-0107,América-MG,Adilson,,,normal,RSSSF
 1986-0108,Villa Nova-MG,Miguelzinho,,,normal,RSSSF
 1986-0108,Valeriodoce,Marcelo,,,normal,RSSSF
@@ -18005,10 +18005,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1986-0154,Villa Nova-MG,Felipe,,,normal,RSSSF
 1986-0154,Villa Nova-MG,Felipe,,,normal,RSSSF
 1986-0157,América-MG,Ramón,,,normal,RSSSF
-1986-0157,Democrata-GV,?,,,normal,RSSSF
+1986-0157,Democrata-GV,,,,normal,RSSSF
 1986-0160,Caldense,Salim,,,normal,RSSSF
 1986-0160,Caldense,Magu,,,normal,RSSSF
-1986-0160,XV Uber,?,,,normal,RSSSF
+1986-0160,XV Uber,,,,normal,RSSSF
 1986-0161,XV Uber,Zé Eduardo,,,normal,RSSSF
 1986-0161,Villa Nova-MG,Beto,,,normal,RSSSF
 1986-0162,Atlético-MG,Everton,,,normal,RSSSF
@@ -18019,7 +18019,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1986-0163,Cruzeiro,Jorge Mendonça,,,normal,RSSSF
 1986-0163,Cruzeiro,Quirino,,,normal,RSSSF
 1986-0165,Uberlândia,Vivinho,,,normal,RSSSF
-1986-0165,Uberlândia,?,,,normal,RSSSF
+1986-0165,Uberlândia,,,,normal,RSSSF
 1986-0169,Atlético-MG,Nelinho,,,normal,RSSSF
 1986-0176,Cruzeiro,Jorge Mendonça,,,normal,RSSSF
 1986-0176,Cruzeiro,Jorge Mendonça,,,normal,RSSSF
@@ -18069,7 +18069,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1986-0221,Fabril,Chicão,,,normal,RSSSF
 1986-0221,Villa Nova-MG,Felipe,,,normal,RSSSF
 1986-0223,Caldense,Bittencourt,,,normal,RSSSF
-1986-0223,Valeriodoce,?,,,normal,RSSSF
+1986-0223,Valeriodoce,,,,normal,RSSSF
 1986-0224,América-MG,Adilson,,,normal,RSSSF
 1986-0224,América-MG,Zé Carlos,,,normal,RSSSF
 1986-0226,América-MG,Vito Capucho,,,normal,RSSSF
@@ -18570,7 +18570,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1992-0076,América-MG,Flávio Lopes,,,normal,RSSSF
 1992-0076,América-MG,Gutemberg,,,normal,RSSSF
 1992-0079,Caldense,Dorival,,,normal,RSSSF
-1992-0079,Flamengo-MG,?,,,normal,RSSSF
+1992-0079,Flamengo-MG,,,,normal,RSSSF
 1992-0081,América-MG,Róbson,,,normal,RSSSF
 1992-0081,América-MG,Cleto,,,normal,RSSSF
 1992-0081,América-MG,Dênis,,,normal,RSSSF
@@ -18579,7 +18579,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1992-0095,América-MG,Robson,,,normal,RSSSF
 1992-0097,Caldense,Giovani,,,normal,RSSSF
 1992-0097,Caldense,Marquinho,,,normal,RSSSF
-1992-0097,Paraisense,?,,,normal,RSSSF
+1992-0097,Paraisense,,,,normal,RSSSF
 1992-0104,América-MG,Marcus Vinícius,,,normal,RSSSF
 1992-0104,América-MG,Marcus Vinícius,,,normal,RSSSF
 1992-0104,América-MG,Marcus Vinícius,,,normal,RSSSF
@@ -18588,7 +18588,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1992-0108,América-MG,Flávio Lopes,,,normal,RSSSF
 1992-0111,América-MG,Gutemberg,,,normal,RSSSF
 1992-0112,Caldense,Adriano,,,normal,RSSSF
-1992-0112,Trespontano,?,,,normal,RSSSF
+1992-0112,Trespontano,,,,normal,RSSSF
 1992-0113,Atlético-MG,Paulinho Goiano,,,normal,RSSSF
 1992-0115,Villa Nova-MG,Tita,,,normal,RSSSF
 1992-0120,Atlético-MG,Valdinei,,,normal,RSSSF
@@ -18666,17 +18666,17 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1992-0178,Trespontano,Helbert,,,normal,RSSSF
 1992-0178,Cruzeiro,Toto,,,normal,RSSSF
 1992-0178,Cruzeiro,Cleison,,,normal,RSSSF
-1992-0180,Uberaba,?,,,normal,RSSSF
+1992-0180,Uberaba,,,,normal,RSSSF
 1992-0180,América-MG,Robson,,,normal,RSSSF
 1992-0183,América-MG,Marcinho,,,normal,RSSSF
 1992-0183,América-MG,Marcinho,,,normal,RSSSF
 1992-0183,América-MG,Jorge Porto,,,normal,RSSSF
-1992-0183,Rio Branco-MG,?,,,normal,RSSSF
+1992-0183,Rio Branco-MG,,,,normal,RSSSF
 1992-0184,América-MG,Euller,,,normal,RSSSF
 1992-0184,América-MG,Marcus Vinícius,,,normal,RSSSF
 1992-0186,América-MG,Marcinho,,,normal,RSSSF
 1992-0186,América-MG,Ronaldo,,,normal,RSSSF
-1992-0186,Democrata-GV,?,,,normal,RSSSF
+1992-0186,Democrata-GV,,,,normal,RSSSF
 1992-0190,América-MG,Marcinho,,,normal,RSSSF
 1992-0190,América-MG,Euller,,,normal,RSSSF
 1992-0192,Esportivo-MG,Ronaldinho,,,normal,RSSSF
@@ -18745,12 +18745,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1993-0029,Democrata-SL,Mauro,,,normal,RSSSF
 1993-0029,Democrata-SL,Nequinha,,,normal,RSSSF
 1993-0031,Caldense,Jorginho,,,normal,RSSSF
-1993-0036,Flamengo-MG,?,,,normal,RSSSF
+1993-0036,Flamengo-MG,,,,normal,RSSSF
 1993-0036,Caldense,Romã,,,normal,RSSSF
 1993-0044,Caldense,Russo,,,normal,RSSSF
 1993-0046,Caldense,Tostão,,,normal,RSSSF
 1993-0046,Caldense,Rubinho,,,normal,RSSSF
-1993-0046,Trespontano,?,,,normal,RSSSF
+1993-0046,Trespontano,,,,normal,RSSSF
 1993-0049,Caldense,Tostão,,,normal,RSSSF
 1993-0103,Atlético-MG,Sérgio Araújo,,,normal,RSSSF
 1993-0103,Atlético-MG,Negrini,,,normal,RSSSF
@@ -18763,7 +18763,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1993-0107,Caldense,Luís Gustavo,,,normal,RSSSF
 1993-0107,Caldense,Luís Gustavo,,,normal,RSSSF
 1993-0107,Caldense,Brandão,,,normal,RSSSF
-1993-0107,Democrata-GV,?,,,normal,RSSSF
+1993-0107,Democrata-GV,,,,normal,RSSSF
 1993-0108,Cruzeiro,Nivaldo,,,normal,RSSSF
 1993-0108,Cruzeiro,Paulo Roberto,,,normal,RSSSF
 1993-0108,Cruzeiro,Cleison,,,normal,RSSSF
@@ -18799,10 +18799,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1993-0128,América-MG,Robson,,,normal,RSSSF
 1993-0130,América-MG,Hamílton,,,normal,RSSSF
 1993-0130,América-MG,Robson,,,normal,RSSSF
-1993-0132,URT,?,,,normal,RSSSF
+1993-0132,URT,,,,normal,RSSSF
 1993-0132,Caldense,Brandão,,,normal,RSSSF
 1993-0132,Caldense,MArquinhos,,,normal,RSSSF
-1993-0134,Valeriodoce,?,,,normal,RSSSF
+1993-0134,Valeriodoce,,,,normal,RSSSF
 1993-0134,Caldense,Brandão,,,normal,RSSSF
 1993-0137,Cruzeiro,Cleison,,,normal,RSSSF
 1993-0137,América-MG,Lelei,,,normal,RSSSF

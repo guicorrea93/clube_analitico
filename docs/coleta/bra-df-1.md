@@ -21,16 +21,16 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 |---|---|---|---|---|---|---|---|---|
 | 1959 | RSSSF | 12 | 23 (0) | 106 | 1 | 0 / 0 | Grêmio Brasiliense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1960 | RSSSF | 8 | 28 (0) | 137 | 0 | 3 / 0 | Defelê-DF | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1961 | RSSSF | 8 | 51 (0) | 170 | 0 | 5 / 0 | Defelê-DF | RSSSF (classificação geral publicada) |
-| 1962 | RSSSF | 10 | 66 (0) | 195 | 0 | 7 / 0 | Defelê-DF | RSSSF (classificação geral publicada) |
+| 1961 | RSSSF | 8 | 51 (0) | 170 | 0 | 3 / 0 | Defelê-DF | RSSSF (classificação geral publicada) |
+| 1962 | RSSSF | 10 | 66 (0) | 195 | 0 | 4 / 0 | Defelê-DF | RSSSF (classificação geral publicada) |
 | 1963 | RSSSF | 9 | 72 (0) | 228 | 19 | 1 / 0 | Cruzeiro do Sul-DF | RSSSF (classificação geral publicada) |
 | 1964 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1964 Amador |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1965 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1965 Amador |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1966 | RSSSF | 7 | 42 (0) | 148 | 0 | 2 / 0 | Rabello-DF | RSSSF (classificação geral publicada) |
+| 1966 | RSSSF | 7 | 42 (0) | 148 | 0 | 1 / 0 | Rabello-DF | RSSSF (classificação geral publicada) |
 | 1966 Amador |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1967 | RSSSF | 6 | 30 (0) | 92 | 0 | 2 / 0 | Rabello-DF | RSSSF (classificação geral publicada) |
+| 1967 | RSSSF | 6 | 30 (0) | 92 | 0 | 1 / 0 | Rabello-DF | RSSSF (classificação geral publicada) |
 | 1968 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1969 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1970 | RSSSF | 10 | 63 (0) | 171 | 167 | 0 / 1 | Grêmio Brasiliense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -60,22 +60,22 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1994 | RSSSF | 10 | 94 (0) | 205 | 0 | 3 / 0 | Gama | RSSSF (classificação geral publicada) |
 | 1995 | RSSSF | 10 | 108 (0) | 225 | 0 | 2 / 1 | Gama | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1996 | RSSSF | 14 | 134 (0) | 352 | 0 | 3 / 1 | Guará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1997 | RSSSF | 10 | 96 (0) | 273 | 0 | 2 / 0 | Gama | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1997 | RSSSF | 10 | 96 (0) | 273 | 0 | 1 / 0 | Gama | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1998 | RSSSF | 10 | 102 (0) | 243 | 0 | 0 / 4 | Gama | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1999 | RSSSF | 10 | 96 (0) | 260 | 0 | 2 / 0 | Gama | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2000 | RSSSF | 10 | 96 (0) | 233 | 0 | 2 / 0 | Gama | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2001 | RSSSF + ogol | 10 | 96 (96) | 238 | 0 | 2 / 0 | Gama | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1999 | RSSSF | 10 | 96 (0) | 260 | 0 | 1 / 0 | Gama | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2000 | RSSSF | 10 | 96 (0) | 233 | 0 | 1 / 0 | Gama | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2001 | RSSSF + ogol | 10 | 96 (96) | 238 | 0 | 1 / 0 | Gama | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2002 | RSSSF + ogol | 11 | 102 (102) | 279 | 0 | 2 / 0 | Candango EC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2003 | RSSSF + ogol | 12 | 72 (72) | 263 | 0 | 2 / 0 | Gama | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2003 | RSSSF + ogol | 12 | 72 (72) | 263 | 0 | 1 / 0 | Gama | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2004 | RSSSF + ogol | 12 | 72 (72) | 228 | 0 | 1 / 3 | Brasiliense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2005 | RSSSF + ogol | 12 | 72 (72) | 243 | 0 | 2 / 1 | Brasiliense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2006 | RSSSF + ogol | 10 | 52 (52) | 154 | 0 | 2 / 1 | Brasiliense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2007 | RSSSF + ogol | 8 | 56 (56) | 169 | 0 | 2 / 0 | Brasiliense | RSSSF (classificação geral publicada) |
-| 2008 | RSSSF + ogol | 8 | 56 (56) | 165 | 0 | 2 / 0 | Brasiliense | RSSSF (classificação geral publicada) |
-| 2009 | RSSSF + ogol | 8 | 70 (70) | 191 | 0 | 5 / 0 | Brasiliense | RSSSF (classificação geral publicada) |
-| 2010 | RSSSF + ogol | 8 | 70 (70) | 188 | 0 | 5 / 0 | Ceilândia | RSSSF (classificação geral publicada) |
-| 2011 | RSSSF + ogol | 8 | 70 (70) | 189 | 0 | 5 / 0 | Brasiliense | RSSSF (classificação geral publicada) |
-| 2012 | RSSSF + ogol | 12 | 80 (74) | 266 | 2 | 4 / 5 | Ceilândia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2007 | RSSSF + ogol | 8 | 56 (56) | 169 | 0 | 1 / 0 | Brasiliense | RSSSF (classificação geral publicada) |
+| 2008 | RSSSF + ogol | 8 | 56 (56) | 165 | 0 | 1 / 0 | Brasiliense | RSSSF (classificação geral publicada) |
+| 2009 | RSSSF + ogol | 8 | 70 (70) | 191 | 0 | 3 / 0 | Brasiliense | RSSSF (classificação geral publicada) |
+| 2010 | RSSSF + ogol | 8 | 70 (70) | 188 | 0 | 4 / 0 | Ceilândia | RSSSF (classificação geral publicada) |
+| 2011 | RSSSF + ogol | 8 | 70 (70) | 189 | 0 | 3 / 0 | Brasiliense | RSSSF (classificação geral publicada) |
+| 2012 | RSSSF + ogol | 12 | 80 (74) | 266 | 2 | 2 / 3 | Ceilândia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2013 | RSSSF + ogol | 12 | 76 (76) | 194 | 107 | 0 / 0 | Brasiliense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2014 | RSSSF + ogol | 12 | 80 (80) | 174 | 174 | 1 / 0 | Luziânia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2015 | RSSSF + ogol | 11 | 69 (69) | 143 | 143 | 4 / 1 | Gama | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -84,10 +84,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2018 | RSSSF + ogol | 12 | 80 (80) | 195 | 194 | 8 / 0 | Sobradinho | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2019 | RSSSF + ogol | 12 | 80 (80) | 188 | 185 | 8 / 0 | Gama | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2020 | RSSSF + ogol | 12 | 80 (80) | 261 | 261 | 8 / 0 | Gama | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2021 | RSSSF + ogol | 12 | 61 (61) | 176 | 176 | 9 / 0 | Brasiliense | RSSSF (classificação geral publicada) |
+| 2021 | RSSSF + ogol | 12 | 61 (61) | 176 | 176 | 6 / 0 | Brasiliense | RSSSF (classificação geral publicada) |
 | 2022 | RSSSF + ogol | 10 | 59 (59) | 178 | 178 | 0 / 0 | Brasiliense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2023 | RSSSF + ogol | 10 | 51 (51) | 135 | 135 | 3 / 0 | Real Brasília | RSSSF (classificação geral publicada) |
-| 2024 | RSSSF + ogol | 10 | 51 (51) | 141 | 141 | 3 / 0 | Ceilândia | RSSSF (classificação geral publicada) |
+| 2023 | RSSSF + ogol | 10 | 51 (51) | 135 | 135 | 2 / 0 | Real Brasília | RSSSF (classificação geral publicada) |
+| 2024 | RSSSF + ogol | 10 | 51 (51) | 141 | 141 | 2 / 0 | Ceilândia | RSSSF (classificação geral publicada) |
 | 2025 | ogol | 10 | 50 (50) | 109 | 0 | 0 / 0 | Gama | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2026 | RSSSF + ogol | 10 | 50 (50) | 128 | 128 | 3 / 0 | Gama | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 
@@ -661,12 +661,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — 2º Turno / Grupo A: Sobradinho tabela [5, 4, 1, 0, 16, 10] jogos [5, 4, 1, 0, 14, 5] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — 2º Turno / Grupo A: Legião tabela [5, 3, 0, 2, 9, 6] jogos [5, 3, 0, 2, 9, 4] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — 2º Turno / Grupo A: Brasiliense tabela [5, 2, 1, 2, 14, 7] jogos [5, 2, 1, 2, 10, 6] — placar diverge entre RSSSF e ogol em Luziânia x Brasiliense (3-0 x 3-1) e nenhuma das versões fecha com a tabela; fica a RSSSF
-- tabela publicada x jogos — 2º Turno / Grupo A: Sobradinho tabela [5, 4, 1, 0, 16, 10] jogos [5, 4, 1, 0, 14, 5] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — 2º Turno / Grupo A: Legião tabela [5, 3, 0, 2, 9, 6] jogos [5, 3, 0, 2, 9, 4] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — 2º Turno / Grupo A: Brasiliense tabela [5, 2, 1, 2, 14, 7] jogos [5, 2, 1, 2, 10, 6] — placar diverge entre RSSSF e ogol em Luziânia x Brasiliense (3-0 x 3-1) e nenhuma das versões fecha com a tabela; fica a RSSSF
-- tabela publicada x jogos — 2º Turno / Grupo B: Ceilândia tabela [5, 4, 1, 0, 18, 6] jogos [5, 4, 1, 0, 12, 5] — placar diverge entre RSSSF e ogol em Ceilandense x Ceilândia (2-2 x 2-1) e nenhuma das versões fecha com a tabela; fica a RSSSF
-- tabela publicada x jogos — 2º Turno / Grupo B: Capital CF tabela [5, 3, 1, 1, 9, 7] jogos [5, 3, 1, 1, 8, 6] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — 2º Turno / Grupo B: Gama tabela [5, 2, 0, 3, 7, 11] jogos [5, 2, 0, 3, 6, 7] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — 2º Turno / Grupo B: Ceilândia tabela [5, 4, 1, 0, 18, 6] jogos [5, 4, 1, 0, 12, 5] — placar diverge entre RSSSF e ogol em Ceilandense x Ceilândia (2-2 x 2-1) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - tabela publicada x jogos — 2º Turno / Grupo B: Capital CF tabela [5, 3, 1, 1, 9, 7] jogos [5, 3, 1, 1, 8, 6] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — 2º Turno / Grupo B: Gama tabela [5, 2, 0, 3, 7, 11] jogos [5, 2, 0, 3, 6, 7] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada

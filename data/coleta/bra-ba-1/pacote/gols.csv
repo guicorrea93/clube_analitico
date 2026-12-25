@@ -446,7 +446,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1991-0117,Bahia,Naldinho,54,,normal,RSSSF
 1991-0117,Bahia,Luís Henrique,61,,normal,RSSSF
 1991-0117,Bahia,Vandick,83,,normal,RSSSF
-1994-0006,Vitória,?,,,normal,RSSSF
+1994-0006,Vitória,,,,normal,RSSSF
 1994-0006,Bahia,Raudinei,90,1,normal,RSSSF
 2001-0094,Bahia,Ramos,38,,normal,RSSSF
 2001-0094,Juazeiro,Aílton,90,1,normal,RSSSF
@@ -527,8 +527,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0056,Catuense,Renna,,,normal,RSSSF
 2002-0056,Catuense,Kekel,,,normal,RSSSF
 2002-0057,Catuense,Kena,,,normal,RSSSF
-2002-0057,Catuense,?,,,normal,RSSSF
-2002-0057,Catuense,?,,,normal,RSSSF
+2002-0057,Catuense,,,,normal,RSSSF
+2002-0057,Catuense,,,,normal,RSSSF
 2002-0059,Atlético-BA,Tigre,,,normal,RSSSF
 2002-0059,Juazeiro,Cláudio,,,normal,RSSSF
 2002-0059,Juazeiro,Cláudio,,,normal,RSSSF
@@ -734,7 +734,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0036,Itabuna-BA,Samuel,50,,normal,RSSSF
 2004-0036,Itabuna-BA,Samuel,66,,normal,RSSSF
 2004-0049,Itabuna-BA,Luizinho,32,,normal,RSSSF
-2004-0049,Poções,Sandro/OG,30,,normal,RSSSF
+2004-0049,Poções,Sandro,30,,contra,RSSSF
 2004-0049,Poções,Itamar,85,,normal,RSSSF
 2004-0050,Colo Colo-BA,Z� M�rio,11,,normal,RSSSF
 2004-0050,Colo Colo-BA,Z� M�rio,28,,normal,RSSSF
@@ -1221,7 +1221,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0068,Vitória,José Junior,79,,normal,RSSSF
 2010-0068,Vitória,Ueliton,90,,normal,RSSSF
 2010-0070,Ipitanga,Sassá/PEN,14,,normal,RSSSF
-2010-0070,Vitória da Conquista,Léo/OG,10,,normal,RSSSF
+2010-0070,Vitória da Conquista,Léo,10,,contra,RSSSF
 2010-0070,Vitória da Conquista,Nildo Bode,77,,normal,RSSSF
 2010-0071,Madre de Deus,Ederson,39,,normal,RSSSF
 2010-0071,Feirense,Evanildo,27,,normal,RSSSF
@@ -2170,7 +2170,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0021,Jacuipense,Tiago Orobó,36,,normal,RSSSF
 2016-0021,Jacuipense,Tiago Orobó,51,,normal,RSSSF
 2016-0021,Bahia de Feira,Marclei,45,1,normal,RSSSF
-2016-0021,Bahia de Feira,Roni/OG,73,,normal,RSSSF
+2016-0021,Bahia de Feira,Roni,73,,contra,RSSSF
 2016-0021,Bahia de Feira,Peterson,75,,normal,RSSSF
 2016-0021,Bahia de Feira,Bruninho,78,,normal,RSSSF
 2016-0022,Juazeirense,Nino Guerreiro,72,,normal,RSSSF
@@ -2194,10 +2194,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0030,Bahia,Gustavo,39,,normal,RSSSF
 2016-0030,Bahia,Edigar Junio,51,,normal,RSSSF
 2016-0030,Bahia,Hayner,62,,normal,RSSSF
-2016-0031,Fluminense-BA,Guilherme/OG,13,,normal,RSSSF
+2016-0031,Fluminense-BA,Guilherme,13,,contra,RSSSF
 2016-0031,Fluminense-BA,Etinho,54,,normal,RSSSF
 2016-0031,Bahia de Feira,Bruninho,35,,normal,RSSSF
-2016-0031,Bahia de Feira,Zé Aquiraz/OG,72,,normal,RSSSF
+2016-0031,Bahia de Feira,Zé Aquiraz,72,,contra,RSSSF
 2016-0032,Feirense,João Pedro,74,,normal,RSSSF
 2016-0032,Galícia,Léo Breno,29,,normal,RSSSF
 2016-0032,Galícia,Chiquinho,35,,normal,RSSSF

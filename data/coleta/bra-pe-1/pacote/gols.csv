@@ -192,7 +192,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0064,Sport,Danilo Goiano,74,,normal,RSSSF
 2004-0066,Petrolina,Alan,24,,normal,RSSSF
 2004-0066,Petrolina,Joseílson,54,,normal,RSSSF
-2004-0066,Petrolina,?,,,normal,RSSSF
+2004-0066,Petrolina,,,,normal,RSSSF
 2004-0066,Sport,Nildo,35,,normal,RSSSF
 2004-0066,Sport,Everaldo,39,,normal,RSSSF
 2004-0066,Sport,Luciano,42,,normal,RSSSF
@@ -237,7 +237,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0078,Porto-PE,Fábian,85,,normal,RSSSF
 2004-0078,Sport,Leozinho,3,,normal,RSSSF
 2004-0078,Sport,Marcão,15,,normal,RSSSF
-2004-0078,Sport,?,,,normal,RSSSF
+2004-0078,Sport,,,,normal,RSSSF
 2004-0079,Santo Amaro-PE,Marcelo Conde,,,normal,RSSSF
 2004-0079,Itacuruba,Suedo,,,normal,RSSSF
 2004-0079,Itacuruba,Suedo,,,normal,RSSSF
@@ -309,7 +309,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0017,Vera Cruz-PE,Ricardo,34,,normal,RSSSF
 2010-0017,Vera Cruz-PE,Negrette,83,,normal,RSSSF
 2010-0017,Araripina,Péricles,20,,normal,RSSSF
-2010-0017,Araripina,?,,,normal,RSSSF
+2010-0017,Araripina,,,,normal,RSSSF
 2010-0017,Araripina,Fernandes,45,,normal,RSSSF
 2010-0018,Santa Cruz,Joelson,75,,normal,RSSSF
 2010-0018,Santa Cruz,Marcos Mendes,89,,normal,RSSSF
@@ -410,7 +410,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0076,Sete de Setembro-PE,Thiago Lima,21,,normal,RSSSF
 2010-0077,Ypiranga-PE,Saulo,47,,contra,RSSSF
 2010-0077,Ypiranga-PE,Fabricio,48,,normal,RSSSF
-2010-0078,Central,Rodrigo Mucapel ?p,,,normal,RSSSF
+2010-0078,Central,Rodrigo Mucapel,,,penalti,RSSSF
 2010-0091,Sport,Dairo,9,,normal,RSSSF
 2010-0091,Sport,Ciro,40,,normal,RSSSF
 2010-0091,Salgueiro,Vítor Caicó,19,,normal,RSSSF
@@ -462,7 +462,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0104,Náutico,Carlinhos Bala,90,2,normal,RSSSF
 2010-0104,Cabense,Márcio,7,,normal,RSSSF
 2010-0105,Ypiranga-PE,João Paulo,,,normal,RSSSF
-2010-0105,Ypiranga-PE,Fabrício ?p,,,normal,RSSSF
+2010-0105,Ypiranga-PE,Fabrício,,,penalti,RSSSF
 2010-0107,Sport,Ciro,39,,normal,RSSSF
 2010-0107,Sport,Eduardo Ramos,85,,penalti,RSSSF
 2010-0108,Salgueiro,França,,,normal,RSSSF
@@ -538,8 +538,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0139,Porto-PE,João Carlos,,,normal,RSSSF
 2010-0139,Ypiranga-PE,Fagner,,,normal,RSSSF
 2010-0139,Ypiranga-PE,Jair,,,normal,RSSSF
-2010-0140,Cabense,Kleberson ?c,,,normal,RSSSF
-2010-0140,Cabense,Aleandro ?p,,,normal,RSSSF
+2010-0140,Cabense,Kleberson,,,normal,RSSSF
+2010-0140,Cabense,Aleandro,,,penalti,RSSSF
 2010-0140,Salgueiro,Washington,,,contra,RSSSF
 2010-0141,Salgueiro,Branquinho,87,,normal,RSSSF
 2010-0142,Náutico,Rodrigo Dantas,11,,normal,RSSSF
@@ -1733,9 +1733,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0060,Sport,Pablo Pardal,78,,normal,RSSSF
 2018-0060,Sport,Léo Ortiz,74,,normal,RSSSF
 2018-0061,Central,Leandro Costa,58,,normal,RSSSF
-2018-0062,Náutico,Luiz Eduardo,40,,normal,RSSSF
+2018-0062,Náutico,Luiz Eduardo,40,,contra,RSSSF
 2018-0062,Náutico,Ortigoza,63,,normal,RSSSF
-2018-0062,Náutico,Maurício,90,,normal,RSSSF
+2018-0062,Náutico,Maurício,90,,contra,RSSSF
 2018-0062,Salgueiro,Dadá Belmonte,23,,penalti,RSSSF
 2018-0062,Salgueiro,Maurício,90,2,normal,RSSSF
 2018-0064,Náutico,Ortigoza,43,,normal,RSSSF

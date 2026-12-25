@@ -56,7 +56,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1972 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1973 | RSSSF | 9 | 35 (0) | 113 | 16 | 0 / 1 | Amapá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1974 | RSSSF | 8 | 15 (0) | 45 | 0 | 0 / 0 | Macapá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1975 | RSSSF | 8 | 38 (0) | 134 | 81 | 2 / 2 | Amapá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1975 | RSSSF | 8 | 38 (0) | 134 | 81 | 1 / 2 | Amapá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1976 | RSSSF | 10 | 16 (0) | 48 | 0 | 3 / 0 | Ypiranga-AP | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1977 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1978 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
@@ -87,11 +87,11 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2004 | RSSSF | 6 | 31 (0) | 113 | 51 | 3 / 0 | Ypiranga-AP | RSSSF (classificação geral publicada) |
 | 2005 | RSSSF | 6 | 32 (0) | 110 | 84 | 2 / 1 | São José-AP | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2006 | RSSSF | 6 | 34 (0) | 121 | 0 | 2 / 0 | São José-AP | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2007 | RSSSF | 6 | 34 (0) | 106 | 0 | 5 / 0 | Trem | RSSSF (classificação geral publicada) |
-| 2008 | RSSSF | 10 | 48 (0) | 138 | 0 | 0 / 3 | Cristal | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2007 | RSSSF | 6 | 34 (0) | 106 | 0 | 3 / 0 | Trem | RSSSF (classificação geral publicada) |
+| 2008 | RSSSF | 10 | 48 (0) | 138 | 0 | 0 / 2 | Cristal | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2009 | RSSSF | 11 | 46 (0) | 140 | 107 | 5 / 0 | São José-AP | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2010 | RSSSF | 5 | 20 (0) | 61 | 32 | 0 / 0 | Trem | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2011 | RSSSF | 10 | 53 (0) | 120 | 0 | 8 / 0 | Trem | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2011 | RSSSF | 10 | 53 (0) | 120 | 0 | 4 / 0 | Trem | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2012 | RSSSF + ogol | 8 | 44 (44) | 107 | 1 | 0 / 0 | Oratório | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2013 | RSSSF + ogol | 8 | 47 (47) | 124 | 114 | 3 / 1 | Santos-AP | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2014 | RSSSF + ogol | 4 | 14 (14) | 29 | 29 | 2 / 0 | Santos-AP | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -388,10 +388,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2008
 
-- tabela publicada x jogos — Primeira fase / -: Independente-AP tabela [9, 2, 5, 2, 9, 9] jogos [9, 2, 5, 2, 8, 9] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Primeira fase / -: São Paulo-AP tabela [9, 2, 3, 4, 14, 18] jogos [9, 3, 2, 4, 16, 17] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Primeira fase / -: Macapá tabela [9, 2, 3, 4, 10, 18] jogos [9, 2, 2, 5, 10, 19] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Primeira fase / -: Santos-AP tabela [9, 2, 2, 5, 15, 26] jogos [9, 2, 2, 5, 14, 26] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Primeira fase / -: Independente-AP tabela [9, 2, 5, 2, 9, 9] jogos [9, 2, 5, 2, 8, 9] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Primeira fase / -: São Paulo-AP tabela [9, 2, 3, 4, 14, 18] jogos [9, 3, 2, 4, 16, 17] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Primeira fase / -: Macapá tabela [9, 2, 3, 4, 10, 18] jogos [9, 2, 2, 5, 10, 19] — há jogo do clube sem conferência no ogol

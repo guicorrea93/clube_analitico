@@ -381,6 +381,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1980-0158,Volta Redonda,Amauri,89,,normal,RSSSF
 1980-0158,Volta Redonda,Marreta,90,,normal,RSSSF
 1980-0159,Fluminense,Edinho,67,,falta,RSSSF
+1993-0262,Madureira,Jun,27,,normal,RSSSF
 1995-0029,Flamengo,Romario,7,,penalti,RSSSF
 1995-0029,Flamengo,Romario,22,,normal,RSSSF
 1995-0029,Flamengo,Romario,82,,normal,RSSSF
@@ -568,7 +569,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0040,Americano-RJ,Ronaldo,,,normal,RSSSF
 2004-0040,Americano-RJ,Wederson,,,normal,RSSSF
 2004-0041,América-RJ,Marco Aur�lio,,,normal,RSSSF
-2004-0041,Olaria,?,,,normal,RSSSF
+2004-0041,Olaria,,,,normal,RSSSF
 2004-0043,Flamengo,Fl�vio,,,normal,RSSSF
 2004-0043,Bangu,Welington Monteiro,,,normal,RSSSF
 2004-0044,Fluminense,Ram�n,,,normal,RSSSF

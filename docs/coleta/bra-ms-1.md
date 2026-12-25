@@ -22,11 +22,11 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 |---|---|---|---|---|---|---|---|---|
 | 1979 | RSSSF | 9 | 45 (0) | 128 | 2 | 5 / 0 | Operário-MS | RSSSF (classificação geral publicada) |
 | 1980 | RSSSF | 8 | 68 (0) | 191 | 0 | 3 / 2 | Operário-MS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1981 | RSSSF | 5 | 32 (0) | 91 | 0 | 8 / 1 | Operário-MS | RSSSF (classificação geral publicada) |
-| 1982 | RSSSF | 7 | 56 (0) | 163 | 0 | 7 / 0 | Comercial-MS | RSSSF (classificação geral publicada) |
-| 1983 | RSSSF | 7 | 81 (0) | 182 | 5 | 7 / 2 | Operário-MS | RSSSF (classificação geral publicada) |
+| 1981 | RSSSF | 5 | 32 (0) | 91 | 0 | 5 / 1 | Operário-MS | RSSSF (classificação geral publicada) |
+| 1982 | RSSSF | 7 | 56 (0) | 163 | 0 | 4 / 0 | Comercial-MS | RSSSF (classificação geral publicada) |
+| 1983 | RSSSF | 7 | 81 (0) | 182 | 5 | 4 / 1 | Operário-MS | RSSSF (classificação geral publicada) |
 | 1984 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1985 | RSSSF | 8 | 64 (0) | 152 | 0 | 4 / 1 | Comercial-MS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1985 | RSSSF | 8 | 64 (0) | 152 | 0 | 2 / 1 | Comercial-MS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1986 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1987 | RSSSF | 8 | 67 (0) | 122 | 0 | 2 / 0 | Comercial-MS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1988 | RSSSF | 10 | 90 (0) | 150 | 0 | 0 / 1 | Operário-MS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -35,7 +35,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1991 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1992 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1993 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1994 | RSSSF | 11 | 116 (0) | 283 | 0 | 0 / 2 | Comercial-MS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1994 | RSSSF | 11 | 116 (0) | 283 | 0 | 0 / 1 | Comercial-MS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1995 | RSSSF | 11 | 98 (0) | 222 | 0 | 3 / 1 | SERC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1996 | RSSSF | 5 | 28 (0) | 77 | 0 | 2 / 0 | Operário-MS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1997 | RSSSF | 5 | 28 (0) | 69 | 0 | 2 / 0 | Operário-MS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -48,22 +48,22 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2004 | RSSSF | 10 | 90 (0) | 323 | 233 | 2 / 1 | CENE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2005 | RSSSF | 8 | 56 (0) | 220 | 99 | 0 / 1 | CENE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2006 | RSSSF | 10 | 96 (0) | 313 | 0 | 3 / 1 | Coxim | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2007 | RSSSF | 11 | 116 (0) | 416 | 0 | 7 / 3 | Águia Negra | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2008 | RSSSF + ogol | 16 | 178 (178) | 512 | 0 | 12 / 0 | Ivinhema | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2007 | RSSSF | 11 | 116 (0) | 416 | 0 | 4 / 2 | Águia Negra | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2008 | RSSSF + ogol | 16 | 178 (178) | 512 | 0 | 6 / 0 | Ivinhema | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2009 | RSSSF + ogol | 18 | 208 (208) | 627 | 227 | 9 / 0 | Naviraiense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2010 | RSSSF + ogol | 18 | 158 (158) | 484 | 4 | 7 / 1 | Comercial-MS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2011 | RSSSF + ogol | 16 | 126 (126) | 373 | 0 | 6 / 0 | CENE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2012 | RSSSF + ogol | 14 | 98 (98) | 281 | 0 | 2 / 4 | Águia Negra | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2013 | RSSSF + ogol | 14 | 98 (98) | 312 | 0 | 6 / 0 | CENE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2010 | RSSSF + ogol | 18 | 158 (158) | 484 | 4 | 4 / 1 | Comercial-MS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2011 | RSSSF + ogol | 16 | 126 (126) | 373 | 0 | 3 / 0 | CENE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2012 | RSSSF + ogol | 14 | 98 (98) | 281 | 0 | 1 / 2 | Águia Negra | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2013 | RSSSF + ogol | 14 | 98 (98) | 312 | 0 | 3 / 0 | CENE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2014 | RSSSF + ogol | 14 | 98 (96) | 272 | 267 | 3 / 0 | CENE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2015 | RSSSF + ogol | 12 | 74 (74) | 207 | 207 | 10 / 0 | Comercial-MS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2016 | RSSSF + ogol | 12 | 74 (74) | 168 | 165 | 8 / 0 | 7 de Setembro-MS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2016 | RSSSF + ogol | 12 | 74 (74) | 168 | 165 | 5 / 0 | 7 de Setembro-MS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2017 | RSSSF + ogol | 12 | 76 (76) | 207 | 207 | 10 / 0 | Corumbaense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2018 | RSSSF + ogol | 10 | 54 (54) | 125 | 121 | 10 / 0 | Operário-MS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2019 | RSSSF + ogol | 12 | 80 (80) | 216 | 216 | 8 / 0 | Águia Negra | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2020 | RSSSF + ogol | 10 | 59 (59) | 139 | 134 | 0 / 0 | Águia Negra | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2021 | RSSSF + ogol | 10 | 70 (70) | 206 | 0 | 7 / 0 | Costa Rica EC | RSSSF (classificação geral publicada) |
-| 2022 | RSSSF + ogol | 10 | 70 (70) | 180 | 0 | 7 / 0 | Operário-MS | RSSSF (classificação geral publicada) |
+| 2021 | RSSSF + ogol | 10 | 70 (70) | 206 | 0 | 4 / 0 | Costa Rica EC | RSSSF (classificação geral publicada) |
+| 2022 | RSSSF + ogol | 10 | 70 (70) | 180 | 0 | 4 / 0 | Operário-MS | RSSSF (classificação geral publicada) |
 | 2023 | RSSSF + ogol | 10 | 54 (54) | 135 | 131 | 0 / 0 | Costa Rica EC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2024 | RSSSF + ogol | 10 | 54 (54) | 134 | 123 | 9 / 0 | Operário-MS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2025 | RSSSF + ogol | 10 | 55 (55) | 158 | 152 | 0 / 0 | Operário-MS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -95,8 +95,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1983
 
-- tabela publicada x jogos — 1º Turno - Fase final / -: Operário-MS tabela [6, 4, 1, 1, 12, 4] jogos [6, 4, 1, 1, 14, 2] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — 1º Turno - Fase final / -: Taveirópolis tabela [6, 0, 1, 5, 3, 14] jogos [6, 0, 1, 5, 1, 16] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 1º Turno - Fase final / -: Operário-MS tabela [6, 4, 1, 1, 12, 4] jogos [6, 4, 1, 1, 14, 2] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 1º Turno - Fase final / -: Taveirópolis tabela [6, 0, 1, 5, 3, 14] jogos [6, 0, 1, 5, 1, 16] — há jogo do clube sem conferência no ogol
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Operário-MS
@@ -148,11 +146,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1994
 
-- tabela publicada x jogos — Primeira fase / -: Dourados EC tabela [20, 12, 5, 3, 36, 11] jogos [20, 12, 5, 3, 36, 13] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Primeira fase / -: Operário-MS tabela [20, 12, 3, 5, 37, 21] jogos [20, 12, 3, 5, 36, 21] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Primeira fase / -: Taveirópolis tabela [20, 5, 5, 10, 24, 30] jogos [20, 5, 4, 11, 23, 33] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Primeira fase / -: Maracaju tabela [19, 3, 6, 10, 14, 30] jogos [18, 2, 6, 10, 12, 30] — a tabela conta 19 jogos e as fontes trazem 18
-- tabela publicada x jogos — Primeira fase / -: Operário de Dourados tabela [19, 2, 5, 12, 13, 31] jogos [18, 2, 5, 11, 13, 29] — a tabela conta 19 jogos e as fontes trazem 18
 - tabela publicada x jogos — Primeira fase / -: Dourados EC tabela [20, 12, 5, 3, 36, 11] jogos [20, 12, 5, 3, 36, 13] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Primeira fase / -: Operário-MS tabela [20, 12, 3, 5, 37, 21] jogos [20, 12, 3, 5, 36, 21] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Primeira fase / -: Taveirópolis tabela [20, 5, 5, 10, 24, 30] jogos [20, 5, 4, 11, 23, 33] — há jogo do clube sem conferência no ogol
@@ -248,7 +241,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2007
 
 - tabela publicada x jogos — Segunda fase / -: SERC tabela [10, 6, 2, 2, 19, 16] jogos [10, 5, 2, 3, 19, 16] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Segunda fase / -: SERC tabela [10, 6, 2, 2, 19, 16] jogos [10, 5, 2, 3, 19, 16] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Segunda fase / -: SERC tabela [20, 11, 4, 5, 45, 30] jogos [20, 10, 4, 6, 45, 30] — há jogo do clube sem conferência no ogol
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Águia Negra
 - classificação geral da página: Coxim -6 ponto(s) no total (32 pontos com 12 V e 2 E)
@@ -281,10 +273,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Primeira fase / -: SERC tabela [12, 5, 5, 2, 18, 11] jogos [12, 6, 4, 2, 19, 12] — placar diverge entre RSSSF e ogol em SERC x Misto (4-3 x 4-2) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - tabela publicada x jogos — Primeira fase / -: Misto tabela [12, 5, 2, 5, 23, 17] jogos [12, 5, 2, 5, 24, 17] — placar diverge entre RSSSF e ogol em SERC x Misto (4-3 x 4-2) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - tabela publicada x jogos — Primeira fase / -: Maracaju tabela [12, 4, 3, 5, 12, 22] jogos [12, 4, 2, 6, 12, 23] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Primeira fase / -: SERC tabela [12, 5, 5, 2, 18, 11] jogos [12, 6, 4, 2, 19, 12] — placar diverge entre RSSSF e ogol em SERC x Misto (4-3 x 4-2) e nenhuma das versões fecha com a tabela; fica a RSSSF
-- tabela publicada x jogos — Primeira fase / -: Misto tabela [12, 5, 2, 5, 23, 17] jogos [12, 5, 2, 5, 24, 17] — placar diverge entre RSSSF e ogol em SERC x Misto (4-3 x 4-2) e nenhuma das versões fecha com a tabela; fica a RSSSF
-- tabela publicada x jogos — Primeira fase / -: Maracaju tabela [12, 4, 3, 5, 12, 22] jogos [12, 4, 2, 6, 12, 23] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Primeira fase / Grupo B: Colorado-MS tabela [12, 1, 6, 5, 13, 24] jogos [12, 1, 5, 6, 13, 25] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / Grupo B: Colorado-MS tabela [12, 1, 6, 5, 13, 24] jogos [12, 1, 5, 6, 13, 25] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - mando invertido no ogol — RSSSF Aquidauanense 1-3 Naviraiense, ogol Naviraiense 3-1 Aquidauanense (2012-04-12); fica a RSSSF
 - mando invertido no ogol — RSSSF Naviraiense 2-2 Aquidauanense, ogol Aquidauanense 2-2 Naviraiense (2012-04-14); fica a RSSSF

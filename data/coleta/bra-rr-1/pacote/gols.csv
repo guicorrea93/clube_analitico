@@ -155,10 +155,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1986-0016,Náutico-RR,Téo,81,,normal,RSSSF
 1986-0016,Progresso-RR,Zé Maria,65,,normal,RSSSF
 1986-0017,São Raimundo-RR,Edvaldo,5,,normal,RSSSF
-1986-0017,São Raimundo-RR,??,,,normal,RSSSF
+1986-0017,São Raimundo-RR,,,,normal,RSSSF
 1986-0017,São Raimundo-RR,Barezinho,65,,normal,RSSSF
 1986-0018,Atlético Roraima,Babá,9,,normal,RSSSF
-1986-0018,Atlético Roraima,??,,,normal,RSSSF
+1986-0018,Atlético Roraima,,,,normal,RSSSF
 1986-0018,Náutico-RR,Téo,56,,normal,RSSSF
 1986-0018,Náutico-RR,Téo,90,,normal,RSSSF
 1986-0020,Náutico-RR,Cléber,11,,normal,RSSSF
@@ -365,7 +365,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0004,River-RR,Toinho,50,,normal,RSSSF
 2005-0005,Baré,Naílson,17,,normal,RSSSF
 2005-0005,Baré,Naílson,63,,normal,RSSSF
-2005-0005,Baré,Rayleidson ??,,,normal,RSSSF
+2005-0005,Baré,Rayleidson,,,normal,RSSSF
 2005-0005,Baré,Betinho,69,,normal,RSSSF
 2005-0006,São Raimundo-RR,Garrincha,10,,normal,RSSSF
 2005-0006,São Raimundo-RR,Garrincha,68,,normal,RSSSF
@@ -401,7 +401,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0013,Baré,Rayleidson,72,,normal,RSSSF
 2005-0013,Baré,Betinho,85,,normal,RSSSF
 2005-0013,Rio Negro-RR,Júnior Vicente,44,,normal,RSSSF
-2005-0013,Rio Negro-RR,Edmundo ??,,,normal,RSSSF
+2005-0013,Rio Negro-RR,Edmundo,,,normal,RSSSF
 2005-0013,Rio Negro-RR,Joab,67,,normal,RSSSF
 2005-0014,São Raimundo-RR,Marcelo Bento,,,normal,RSSSF
 2005-0014,São Raimundo-RR,Stanley,,,normal,RSSSF
@@ -435,7 +435,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0018,Progresso-RR,Girlan,80,,normal,RSSSF
 2005-0019,Baré,Evandro Macuxi,19,,normal,RSSSF
 2005-0019,Baré,Cleiton,65,,normal,RSSSF
-2005-0019,Baré,Dumbo ??',,,normal,RSSSF
+2005-0019,Baré,Dumbo,,,normal,RSSSF
 2005-0019,River-RR,Josué,50,,normal,RSSSF
 2005-0019,River-RR,Josué,66,,normal,RSSSF
 2005-0020,Atlético Roraima,Evandro Gaúcho,12,,normal,RSSSF
@@ -463,7 +463,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0025,Baré,Anderson,55,,normal,RSSSF
 2005-0025,Baré,Anderson,80,,normal,RSSSF
 2005-0025,GAS,Gil,21,,normal,RSSSF
-2005-0025,GAS,Iroshi ??,,,normal,RSSSF
+2005-0025,GAS,Iroshi,,,normal,RSSSF
 2005-0027,Rio Negro-RR,Serginho,7,,normal,RSSSF
 2005-0027,Rio Negro-RR,Serginho,72,,normal,RSSSF
 2005-0027,Rio Negro-RR,Valdo,69,,normal,RSSSF

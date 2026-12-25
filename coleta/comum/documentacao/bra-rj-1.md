@@ -8,7 +8,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 - **Jogos:** 14088; **gols:** 44175; **gols com autor:** 3400 (8%); **cartões:** 0.
 - **Clubes:** 84; **artilheiros:** 119 temporadas com artilheiro (128 linhas, com empates).
 - **Classificação final:** 129 temporadas; **rodada a rodada:** 30 temporadas.
-- **Tabelas publicadas guardadas para conferência:** 2903 linhas.
+- **Tabelas publicadas guardadas para conferência:** 2559 linhas.
 - **No banco (`db/futebol.db`):** sim (129 edições, 14074 jogos).
 - **Observação da competição:** 1ª divisão do Rio de Janeiro, de 1906 a 2026: até 1959 o campeonato do Distrito Federal (a cidade do Rio), de 1960 a 1974 o do estado da Guanabara e, depois da fusão de 1975, o do estado do Rio de Janeiro. Nos anos de ligas rivais (1912, 1924, 1933-1936) cada torneio reconhecido é uma edição ("1933 AMEA", "1933 LCF"); 1979 teve o campeonato normal e o Especial.
 
@@ -22,7 +22,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 237 tabelas fecham com os jogos e 113 divergem (cada divergência é explicada no relatório, na temporada).
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 201 tabelas fecham com os jogos e 105 divergem (cada divergência é explicada no relatório, na temporada).
 - Temporadas com alguma tabela divergente: 1909, 1912 AFRJ, 1913, 1916, 1917, 1918, 1921, 1922, 1923, 1924 LMDT, 1926, 1928, 1929, 1930, 1931, 1932, 1933 AMEA, 1933 LCF, 1934 AMEA, 1935 FMD, 1935 LCF, 1936 FMD, 1938, 1941, 1945, 1946, 1948, 1953, 1955, 1958, 1961, 1963, 1970, 1971, 1973, 1974, 1975, 1976, 1977, 1979, 1979 Especial, 1981, 1983, 1985, 1986, 1987, 1988, 1990, 1991, 1992, 1993, 1995, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2009, 2010, 2011, 2012, 2013, 2022, 2024.
 - Temporadas sem tabela para conferir: 1911, 1912 LMSA, 1915, 1934 LCF, 1944, 1980, 2018, 2020, 2025, 2026.
 - Temporadas com menos jogos do que o ogol: 1912 AFRJ (27 de 30), 1924 LMDT (153 de 156), 1934 AMEA (39 de 41), 2011 (126 de 132), 2012 (128 de 134).

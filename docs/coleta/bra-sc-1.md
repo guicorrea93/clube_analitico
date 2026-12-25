@@ -71,7 +71,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1975 | RSSSF | 13 | 213 (0) | 498 | 0 | 0 / 0 | Avaí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1976 | RSSSF | 14 | 208 (0) | 411 | 1 | 0 / 0 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1977 | RSSSF | 20 | 373 (0) | 839 | 0 | 9 / 5 | Chapecoense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1978 | RSSSF | 17 | 347 (0) | 671 | 653 | 6 / 12 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1978 | RSSSF | 17 | 347 (0) | 671 | 653 | 4 / 6 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1979 | RSSSF | 14 | 298 (0) | 619 | 245 | 0 / 0 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1980 | RSSSF | 15 | 365 (0) | 790 | 4 | 0 / 0 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1981 | RSSSF | 13 | 237 (0) | 552 | 15 | 0 / 0 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -92,8 +92,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1996 | RSSSF | 10 | 105 (0) | 267 | 0 | 2 / 4 | Chapecoense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1997 | RSSSF | 10 | 108 (0) | 312 | 0 | 1 / 2 | Avaí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1998 | RSSSF | 10 | 115 (0) | 282 | 2 | 2 / 2 | Criciúma | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1999 | RSSSF | 12 | 164 (0) | 529 | 0 | 3 / 3 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2000 | RSSSF | 12 | 138 (0) | 400 | 0 | 2 / 3 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1999 | RSSSF | 12 | 164 (0) | 529 | 0 | 2 / 3 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2000 | RSSSF | 12 | 138 (0) | 400 | 0 | 1 / 2 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2001 | RSSSF + ogol | 13 | 162 (104) | 489 | 0 | 1 / 4 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2002 | RSSSF + ogol | 16 | 126 (90) | 398 | 0 | 1 / 6 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2003 | RSSSF + ogol | 12 | 66 (66) | 218 | 181 | 1 / 1 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -101,20 +101,20 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2005 | RSSSF + ogol | 12 | 90 (90) | 271 | 268 | 4 / 0 | Criciúma | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2006 | RSSSF + ogol | 12 | 90 (90) | 289 | 0 | 3 / 1 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2007 | RSSSF + ogol | 12 | 134 (134) | 433 | 422 | 2 / 1 | Chapecoense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2008 | RSSSF + ogol | 12 | 134 (134) | 478 | 0 | 2 / 3 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2009 | RSSSF + ogol | 10 | 104 (104) | 328 | 0 | 7 / 1 | Avaí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2010 | RSSSF + ogol | 10 | 98 (98) | 309 | 309 | 3 / 3 | Avaí | RSSSF (classificação geral publicada) |
-| 2011 | RSSSF + ogol | 10 | 98 (98) | 315 | 2 | 3 / 3 | Chapecoense | RSSSF (classificação geral publicada) |
-| 2012 | RSSSF + ogol | 10 | 96 (96) | 323 | 0 | 6 / 0 | Avaí | RSSSF (classificação geral publicada) |
-| 2013 | RSSSF + ogol | 10 | 96 (96) | 287 | 7 | 3 / 2 | Criciúma | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2008 | RSSSF + ogol | 12 | 134 (134) | 478 | 0 | 1 / 2 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2009 | RSSSF + ogol | 10 | 104 (104) | 328 | 0 | 4 / 1 | Avaí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2010 | RSSSF + ogol | 10 | 98 (98) | 309 | 309 | 2 / 2 | Avaí | RSSSF (classificação geral publicada) |
+| 2011 | RSSSF + ogol | 10 | 98 (98) | 315 | 2 | 2 / 2 | Chapecoense | RSSSF (classificação geral publicada) |
+| 2012 | RSSSF + ogol | 10 | 96 (96) | 323 | 0 | 4 / 0 | Avaí | RSSSF (classificação geral publicada) |
+| 2013 | RSSSF + ogol | 10 | 96 (96) | 287 | 7 | 2 / 1 | Criciúma | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2014 | RSSSF + ogol | 10 | 89 (89) | 230 | 0 | 3 / 0 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2015 | RSSSF + ogol | 10 | 89 (89) | 210 | 210 | 3 / 0 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2016 | RSSSF + ogol | 10 | 92 (92) | 246 | 186 | 2 / 2 | Chapecoense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2016 | RSSSF + ogol | 10 | 92 (92) | 246 | 186 | 1 / 2 | Chapecoense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2017 | RSSSF + ogol | 10 | 92 (92) | 251 | 251 | 3 / 0 | Chapecoense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2018 | RSSSF + ogol | 10 | 91 (91) | 212 | 212 | 1 / 0 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2019 | RSSSF + ogol | 10 | 93 (93) | 200 | 200 | 1 / 0 | Avaí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2020 | RSSSF + ogol | 10 | 61 (61) | 129 | 129 | 9 / 0 | Chapecoense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2021 | RSSSF + ogol | 12 | 81 (80) | 179 | 172 | 2 / 0 | Avaí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2021 | RSSSF + ogol | 12 | 81 (80) | 179 | 172 | 1 / 0 | Avaí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2022 | RSSSF + ogol | 12 | 80 (80) | 167 | 48 | 0 / 2 | Brusque | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2023 | RSSSF + ogol | 12 | 80 (80) | 145 | 0 | 1 / 0 | Criciúma | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2024 | ogol | 12 | 80 (80) | 203 | 0 | 0 / 0 | Criciúma | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -1117,31 +1117,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Primeira fase / -: Juventus de Rio do Sul tabela [22, 7, 6, 9, 22, 25] jogos [42, 15, 10, 17, 49, 52] — a tabela conta 22 jogos e as fontes trazem 42
 - tabela publicada x jogos — Primeira fase / Grupo C: Joaçaba EC tabela [22, 7, 10, 5, 20, 17] jogos [5, 4, 0, 1, 14, 3] — a tabela conta 22 jogos e as fontes trazem 5
 - tabela publicada x jogos — Primeira fase / Grupo C: Caçadorense tabela [22, 6, 5, 11, 19, 32] jogos [3, 0, 1, 2, 0, 6] — a tabela conta 22 jogos e as fontes trazem 3
-- tabela publicada x jogos — Primeira fase / -: Criciúma tabela [22, 12, 7, 3, 34, 12] jogos [58, 24, 18, 16, 73, 48] — a tabela conta 22 jogos e as fontes trazem 58
-- tabela publicada x jogos — Primeira fase / -: Marcílio Dias tabela [22, 9, 7, 6, 19, 15] jogos [49, 16, 16, 17, 43, 47] — a tabela conta 22 jogos e as fontes trazem 49
-- tabela publicada x jogos — Primeira fase / -: Paysandu-SC tabela [22, 6, 7, 9, 12, 20] jogos [42, 8, 11, 23, 24, 49] — a tabela conta 22 jogos e as fontes trazem 42
-- tabela publicada x jogos — Primeira fase / -: Carlos Renaux tabela [22, 2, 11, 9, 11, 23] jogos [42, 11, 18, 13, 34, 36] — a tabela conta 22 jogos e as fontes trazem 42
-- tabela publicada x jogos — Primeira fase / -: Avaí tabela [22, 1, 12, 9, 15, 28] jogos [49, 13, 22, 14, 47, 49] — a tabela conta 22 jogos e as fontes trazem 49
-- tabela publicada x jogos — Primeira fase / -: Blumenau tabela [22, 11, 7, 4, 25, 13] jogos [48, 20, 16, 12, 52, 38] — a tabela conta 22 jogos e as fontes trazem 48
-- tabela publicada x jogos — Primeira fase / -: Internacional-SC tabela [22, 8, 8, 6, 19, 14] jogos [57, 16, 23, 18, 41, 46] — a tabela conta 22 jogos e as fontes trazem 57
-- tabela publicada x jogos — Primeira fase / -: Operário-SC tabela [22, 9, 5, 8, 21, 20] jogos [52, 19, 10, 23, 57, 63] — a tabela conta 22 jogos e as fontes trazem 52
-- tabela publicada x jogos — Primeira fase / -: Juventus Jaraguá tabela [22, 8, 7, 7, 23, 21] jogos [41, 15, 14, 12, 41, 37] — a tabela conta 22 jogos e as fontes trazem 41
-- tabela publicada x jogos — Primeira fase / -: Juventus de Rio do Sul tabela [22, 7, 6, 9, 22, 25] jogos [42, 15, 10, 17, 49, 52] — a tabela conta 22 jogos e as fontes trazem 42
-- tabela publicada x jogos — Primeira fase / Grupo C: Joaçaba EC tabela [22, 7, 10, 5, 20, 17] jogos [5, 4, 0, 1, 14, 3] — a tabela conta 22 jogos e as fontes trazem 5
-- tabela publicada x jogos — Primeira fase / Grupo C: Caçadorense tabela [22, 6, 5, 11, 19, 32] jogos [3, 0, 1, 2, 0, 6] — a tabela conta 22 jogos e as fontes trazem 3
-- tabela publicada x jogos — Terceira fase / Winners' Group: Joinville tabela [18, 11, 5, 2, 22, 5] jogos [18, 11, 6, 1, 22, 5] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Terceira fase / Winners' Group: Figueirense tabela [18, 8, 6, 4, 21, 12] jogos [18, 7, 7, 4, 21, 12] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Terceira fase / Winners' Group: Joinville tabela [18, 11, 5, 2, 22, 5] jogos [18, 11, 6, 1, 22, 5] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Terceira fase / Winners' Group: Figueirense tabela [18, 8, 6, 4, 21, 12] jogos [18, 7, 7, 4, 21, 12] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Terceira fase / Requalifying Group: Juventus Jaraguá tabela [8, 3, 2, 3, 8, 7] jogos [7, 2, 2, 3, 6, 7] — a tabela conta 8 jogos e as fontes trazem 7
 - tabela publicada x jogos — Terceira fase / Requalifying Group: Juventus de Rio do Sul tabela [8, 3, 1, 4, 8, 10] jogos [9, 4, 1, 4, 10, 10] — a tabela conta 8 jogos e as fontes trazem 9
-- tabela publicada x jogos — Terceira fase / Requalifying Group: Juventus Jaraguá tabela [8, 3, 2, 3, 8, 7] jogos [7, 2, 2, 3, 6, 7] — a tabela conta 8 jogos e as fontes trazem 7
-- tabela publicada x jogos — Terceira fase / Requalifying Group: Juventus de Rio do Sul tabela [8, 3, 1, 4, 8, 10] jogos [9, 4, 1, 4, 10, 10] — a tabela conta 8 jogos e as fontes trazem 9
-- tabela publicada x jogos — Fase final / -: Joinville tabela [8, 3, 3, 2, 12, 8] jogos [10, 4, 3, 3, 14, 10] — a tabela conta 8 jogos e as fontes trazem 10
-- tabela publicada x jogos — Fase final / -: Criciúma tabela [8, 3, 3, 2, 12, 9] jogos [9, 3, 3, 3, 13, 11] — a tabela conta 8 jogos e as fontes trazem 9
-- tabela publicada x jogos — Fase final / -: Chapecoense tabela [8, 3, 3, 2, 9, 9] jogos [9, 4, 3, 2, 13, 10] — a tabela conta 8 jogos e as fontes trazem 9
-- tabela publicada x jogos — Fase final / -: Internacional-SC tabela [8, 2, 4, 2, 5, 6] jogos [10, 3, 5, 2, 7, 7] — a tabela conta 8 jogos e as fontes trazem 10
-- tabela publicada x jogos — Fase final / -: Joaçaba EC tabela [8, 1, 3, 4, 7, 13] jogos [9, 1, 3, 5, 8, 17] — a tabela conta 8 jogos e as fontes trazem 9
 - tabela publicada x jogos — Fase final / -: Joinville tabela [8, 3, 3, 2, 12, 8] jogos [10, 4, 3, 3, 14, 10] — a tabela conta 8 jogos e as fontes trazem 10
 - tabela publicada x jogos — Fase final / -: Criciúma tabela [8, 3, 3, 2, 12, 9] jogos [9, 3, 3, 3, 13, 11] — a tabela conta 8 jogos e as fontes trazem 9
 - tabela publicada x jogos — Fase final / -: Chapecoense tabela [8, 3, 3, 2, 9, 9] jogos [9, 4, 3, 2, 13, 10] — a tabela conta 8 jogos e as fontes trazem 9
@@ -1774,8 +1753,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - tabela publicada x jogos — Primeira fase / -: Marcílio Dias tabela [11, 6, 2, 3, 23, 16] jogos [11, 5, 2, 4, 23, 18] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Primeira fase / -: Fraiburgo tabela [11, 3, 2, 6, 11, 16] jogos [11, 4, 2, 5, 13, 16] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Primeira fase / -: Marcílio Dias tabela [11, 6, 2, 3, 23, 16] jogos [11, 5, 2, 4, 23, 18] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Primeira fase / -: Fraiburgo tabela [11, 3, 2, 6, 11, 16] jogos [11, 4, 2, 5, 13, 16] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Segunda fase / -: Marcílio Dias tabela [22, 12, 5, 5, 45, 29] jogos [22, 11, 5, 6, 45, 31] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Segunda fase / -: Fraiburgo tabela [22, 9, 5, 8, 27, 31] jogos [22, 10, 5, 7, 29, 31] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Brusque
@@ -1993,8 +1970,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - tabela publicada x jogos — Segunda fase / -: Avaí tabela [11, 7, 3, 1, 31, 9] jogos [11, 7, 3, 1, 30, 9] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Segunda fase / -: Hermann Aichinger tabela [11, 3, 3, 5, 16, 21] jogos [11, 3, 3, 5, 16, 19] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Segunda fase / -: Avaí tabela [11, 7, 3, 1, 31, 9] jogos [11, 7, 3, 1, 30, 9] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Segunda fase / -: Hermann Aichinger tabela [11, 3, 3, 5, 16, 21] jogos [11, 3, 3, 5, 16, 19] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase final / -: Figueirense tabela [24, 15, 4, 5, 60, 34] jogos [24, 15, 4, 5, 61, 34] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase final / -: Criciúma tabela [24, 15, 6, 3, 56, 30] jogos [24, 15, 6, 3, 56, 31] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: Avaí tabela [22, 14, 4, 4, 60, 20] jogos [22, 14, 4, 4, 59, 20] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
@@ -2033,16 +2008,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Primeira fase / -: Hermann Aichinger tabela [9, 2, 4, 3, 9, 13] jogos [19, 7, 6, 6, 24, 25] — a tabela conta 9 jogos e as fontes trazem 19
 - tabela publicada x jogos — Primeira fase / -: Chapecoense tabela [9, 1, 4, 4, 9, 15] jogos [18, 3, 6, 9, 23, 31] — a tabela conta 9 jogos e as fontes trazem 18
 - tabela publicada x jogos — Primeira fase / -: Juventus Jaraguá tabela [9, 2, 0, 7, 14, 24] jogos [18, 2, 2, 14, 20, 47] — a tabela conta 9 jogos e as fontes trazem 18
-- tabela publicada x jogos — Primeira fase / -: Avaí tabela [9, 6, 1, 2, 19, 8] jogos [18, 11, 4, 3, 39, 19] — a tabela conta 9 jogos e as fontes trazem 18
-- tabela publicada x jogos — Primeira fase / -: Figueirense tabela [9, 5, 3, 1, 24, 8] jogos [18, 9, 5, 4, 42, 22] — a tabela conta 9 jogos e as fontes trazem 18
-- tabela publicada x jogos — Primeira fase / -: Joinville tabela [9, 4, 3, 2, 16, 16] jogos [18, 10, 4, 4, 34, 28] — a tabela conta 9 jogos e as fontes trazem 18
-- tabela publicada x jogos — Primeira fase / -: Brusque tabela [9, 4, 2, 3, 17, 13] jogos [18, 7, 2, 9, 29, 30] — a tabela conta 9 jogos e as fontes trazem 18
-- tabela publicada x jogos — Primeira fase / -: Imbituba tabela [9, 3, 3, 3, 13, 15] jogos [18, 8, 3, 7, 29, 30] — a tabela conta 9 jogos e as fontes trazem 18
-- tabela publicada x jogos — Primeira fase / -: Criciúma tabela [9, 3, 3, 3, 9, 14] jogos [18, 6, 5, 7, 22, 30] — a tabela conta 9 jogos e as fontes trazem 18
-- tabela publicada x jogos — Primeira fase / -: Metropolitano tabela [9, 3, 1, 5, 14, 18] jogos [18, 8, 1, 9, 24, 26] — a tabela conta 9 jogos e as fontes trazem 18
-- tabela publicada x jogos — Primeira fase / -: Hermann Aichinger tabela [9, 2, 4, 3, 9, 13] jogos [18, 7, 6, 5, 24, 23] — a tabela conta 9 jogos e as fontes trazem 18
-- tabela publicada x jogos — Primeira fase / -: Chapecoense tabela [9, 1, 4, 4, 9, 15] jogos [18, 3, 6, 9, 23, 31] — a tabela conta 9 jogos e as fontes trazem 18
-- tabela publicada x jogos — Primeira fase / -: Juventus Jaraguá tabela [9, 2, 0, 7, 14, 24] jogos [18, 2, 2, 14, 20, 47] — a tabela conta 9 jogos e as fontes trazem 18
 
 ### 2011
 
@@ -2066,16 +2031,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Primeira fase / -: Concórdia tabela [9, 2, 2, 5, 9, 18] jogos [18, 3, 5, 10, 24, 45] — a tabela conta 9 jogos e as fontes trazem 18
 - tabela publicada x jogos — Primeira fase / -: Imbituba tabela [9, 1, 3, 5, 8, 22] jogos [18, 3, 6, 9, 20, 40] — a tabela conta 9 jogos e as fontes trazem 18
 - tabela publicada x jogos — Primeira fase / -: Marcílio Dias tabela [9, 1, 1, 7, 7, 15] jogos [18, 4, 5, 9, 22, 27] — a tabela conta 9 jogos e as fontes trazem 18
-- tabela publicada x jogos — Primeira fase / -: Chapecoense tabela [9, 7, 1, 1, 17, 7] jogos [18, 11, 4, 3, 35, 23] — a tabela conta 9 jogos e as fontes trazem 18
-- tabela publicada x jogos — Primeira fase / -: Figueirense tabela [9, 6, 2, 1, 22, 8] jogos [18, 10, 6, 2, 45, 20] — a tabela conta 9 jogos e as fontes trazem 18
-- tabela publicada x jogos — Primeira fase / -: Avaí tabela [9, 5, 1, 3, 19, 13] jogos [18, 8, 3, 7, 30, 28] — a tabela conta 9 jogos e as fontes trazem 18
-- tabela publicada x jogos — Primeira fase / -: Joinville tabela [9, 3, 5, 1, 18, 9] jogos [18, 7, 6, 5, 34, 29] — a tabela conta 9 jogos e as fontes trazem 18
-- tabela publicada x jogos — Primeira fase / -: Criciúma tabela [9, 3, 4, 2, 18, 15] jogos [18, 7, 7, 4, 36, 24] — a tabela conta 9 jogos e as fontes trazem 18
-- tabela publicada x jogos — Primeira fase / -: Brusque tabela [9, 3, 2, 4, 9, 12] jogos [18, 6, 5, 7, 27, 29] — a tabela conta 9 jogos e as fontes trazem 18
-- tabela publicada x jogos — Primeira fase / -: Metropolitano tabela [9, 2, 3, 4, 12, 20] jogos [18, 5, 5, 8, 24, 32] — a tabela conta 9 jogos e as fontes trazem 18
-- tabela publicada x jogos — Primeira fase / -: Concórdia tabela [9, 2, 2, 5, 9, 18] jogos [18, 3, 5, 10, 24, 45] — a tabela conta 9 jogos e as fontes trazem 18
-- tabela publicada x jogos — Primeira fase / -: Imbituba tabela [9, 1, 3, 5, 8, 22] jogos [18, 3, 6, 9, 20, 40] — a tabela conta 9 jogos e as fontes trazem 18
-- tabela publicada x jogos — Primeira fase / -: Marcílio Dias tabela [9, 1, 1, 7, 7, 15] jogos [18, 4, 5, 9, 22, 27] — a tabela conta 9 jogos e as fontes trazem 18
 - placar corrigido pelo ogol — Metropolitano x Avaí (2011-01-30): RSSSF 2-2, ogol 0-0; fica o do ogol, que fecha com a tabela publicada
 - placar corrigido pelo ogol — Marcílio Dias x Brusque (2011-01-30): RSSSF 0-0, ogol 2-2; fica o do ogol, que fecha com a tabela publicada
 - vencedor da final pelos jogos (Criciúma) diferente do campeão oficial (Chapecoense); fica o oficial
@@ -2087,10 +2042,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2013
 
-- tabela publicada x jogos — Segunda fase / -: Criciúma tabela [9, 5, 3, 1, 25, 11] jogos [11, 6, 3, 2, 28, 14] — a tabela conta 9 jogos e as fontes trazem 11
-- tabela publicada x jogos — Segunda fase / -: Avaí tabela [9, 5, 2, 2, 18, 14] jogos [11, 6, 2, 3, 21, 17] — a tabela conta 9 jogos e as fontes trazem 11
-- tabela publicada x jogos — Segunda fase / -: Figueirense tabela [9, 4, 3, 2, 16, 10] jogos [11, 4, 4, 3, 18, 13] — a tabela conta 9 jogos e as fontes trazem 11
-- tabela publicada x jogos — Segunda fase / -: Chapecoense tabela [9, 3, 4, 2, 6, 7] jogos [11, 4, 5, 2, 9, 9] — a tabela conta 9 jogos e as fontes trazem 11
 - tabela publicada x jogos — Segunda fase / -: Criciúma tabela [9, 5, 3, 1, 25, 11] jogos [11, 6, 3, 2, 28, 14] — a tabela conta 9 jogos e as fontes trazem 11
 - tabela publicada x jogos — Segunda fase / -: Avaí tabela [9, 5, 2, 2, 18, 14] jogos [11, 6, 2, 3, 21, 17] — a tabela conta 9 jogos e as fontes trazem 11
 - tabela publicada x jogos — Segunda fase / -: Figueirense tabela [9, 4, 3, 2, 16, 10] jogos [11, 4, 4, 3, 18, 13] — a tabela conta 9 jogos e as fontes trazem 11

@@ -54,7 +54,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1979-0018,Barra do Garças,Cabral,,,normal,RSSSF
 1979-0018,Mixto,Miro,,,normal,RSSSF
 1979-0020,Dom Bosco-MT,Barga,,,normal,RSSSF
-1979-0020,Dom Bosco-MT,Bideu/OG,,,normal,RSSSF
+1979-0020,Dom Bosco-MT,Bideu,,,contra,RSSSF
 1979-0021,Mixto,Toninho Campos,,,normal,RSSSF
 1979-0021,Mixto,Gonçalves,,,normal,RSSSF
 1979-0021,Dom Bosco-MT,Fidélis,,,normal,RSSSF
@@ -79,7 +79,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1979-0033,Barra do Garças,Paghetti,,,normal,RSSSF
 1979-0033,CEOV Operário,China,,,normal,RSSSF
 1979-0034,Mixto,Bife,,,normal,RSSSF
-1979-0034,Mixto,Paulo Alves/OG,,,normal,RSSSF
+1979-0034,Mixto,Paulo Alves,,,contra,RSSSF
 1979-0034,Mixto,Toninho Campos,,,normal,RSSSF
 1979-0034,Mixto,Pastoril,,,normal,RSSSF
 1979-0034,Barra do Garças,Dicarlos,,,normal,RSSSF
@@ -92,7 +92,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1979-0036,Dom Bosco-MT,Tuca,,,normal,RSSSF
 1979-0036,CEOV Operário,Marco Aurélio,,,normal,RSSSF
 1979-0036,CEOV Operário,Zé Mário,,,normal,RSSSF
-1979-0037,Mato Grosso EC,Paulo Alves/OG,,,normal,RSSSF
+1979-0037,Mato Grosso EC,Paulo Alves,,,contra,RSSSF
 1979-0037,Barra do Garças,Almir,,,normal,RSSSF
 1979-0037,Barra do Garças,Almir,,,normal,RSSSF
 1979-0037,Barra do Garças,Dicarlos,,,normal,RSSSF
@@ -224,8 +224,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0026,Luverdense,Dudé,,,normal,RSSSF
 2004-0026,Luverdense,Vandeco,,,normal,RSSSF
 2004-0026,Luverdense,Reinaldo,,,normal,RSSSF
-2004-0026,Atlético Sorriso,?,,,normal,RSSSF
-2004-0026,Atlético Sorriso,?,,,normal,RSSSF
+2004-0026,Atlético Sorriso,,,,normal,RSSSF
+2004-0026,Atlético Sorriso,,,,normal,RSSSF
 2004-0027,Parecis,Emerson,62,,normal,RSSSF
 2004-0027,Parecis,Danilo or Cícero,85,,normal,RSSSF
 2004-0027,Cuiabá,Ronaldo Paulista,25,,normal,RSSSF
@@ -243,7 +243,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0035,Luverdense,Jandílson,,,normal,RSSSF
 2004-0036,Atlético Sorriso,Ricardo,30,,normal,RSSSF
 2004-0036,Atlético Sorriso,Frank,,,normal,RSSSF
-2004-0036,Santa Cruz-MT,?,,,normal,RSSSF
+2004-0036,Santa Cruz-MT,,,,normal,RSSSF
 2004-0037,Cuiabá,Filhão,85,,normal,RSSSF
 2004-0038,Santa Cruz-MT,Adriano,,,normal,RSSSF
 2004-0038,Sinop,Barrinha,14,,normal,RSSSF
@@ -308,7 +308,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0055,Vila Aurora,Fernando Vila Nova,,,normal,RSSSF
 2004-0055,Vila Aurora,Fernando Vila Nova,,,normal,RSSSF
 2004-0055,Vila Aurora,Moreno,,,normal,RSSSF
-2004-0056,Grêmio Jaciara,Gera/OG,7,,normal,RSSSF
+2004-0056,Grêmio Jaciara,Gera,7,,contra,RSSSF
 2004-0056,Mixto,Adriano,19,,normal,RSSSF
 2004-0056,Mixto,Birinha,28,,normal,RSSSF
 2004-0057,União-MT,Diogo,40,,penalti,RSSSF
@@ -343,7 +343,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0073,Grêmio Jaciara,Jacozinho,77,,normal,RSSSF
 2004-0074,CEOV Operário,Serginho,20,,penalti,RSSSF
 2004-0074,CEOV Operário,Serginho,44,,normal,RSSSF
-2004-0074,CEOV Operário,Alisson/OG,45,,normal,RSSSF
+2004-0074,CEOV Operário,Alisson,45,,contra,RSSSF
 2004-0074,União-MT,Diogo,,,normal,RSSSF
 2004-0074,União-MT,Diogo,,,normal,RSSSF
 2004-0074,União-MT,Valteir,,,normal,RSSSF
@@ -365,15 +365,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0079,Dom Bosco-MT,Bira,46,,normal,RSSSF
 2004-0080,Mixto,Valdo,34,,normal,RSSSF
 2004-0080,Barra do Garças,Tatau,79,,normal,RSSSF
-2004-0081,Grêmio Jaciara,?,,,normal,RSSSF
+2004-0081,Grêmio Jaciara,,,,normal,RSSSF
 2004-0081,União-MT,Diogo,,,normal,RSSSF
 2004-0082,Vila Aurora,Moreno,65,,normal,RSSSF
 2004-0082,Vila Aurora,Zumbi,71,,normal,RSSSF
 2004-0083,CEOV Operário,Leonardo Goiano,9,,normal,RSSSF
 2004-0083,Grêmio Jaciara,Val Araguaia,54,,normal,RSSSF
 2004-0083,Grêmio Jaciara,Flávio,62,,normal,RSSSF
-2004-0084,Mixto,Valdo ??,,,normal,RSSSF
-2004-0084,Mixto,Valdo ??,89,,normal,RSSSF
+2004-0084,Mixto,Valdo,,,normal,RSSSF
+2004-0084,Mixto,Valdo,89,,normal,RSSSF
 2004-0084,Mixto,Birinha,74,,normal,RSSSF
 2004-0084,Mixto,Andrezinho,83,,normal,RSSSF
 2004-0084,Dom Bosco-MT,Luís André,,,normal,RSSSF
@@ -393,7 +393,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0090,Vila Aurora,Zumbi,89,,normal,RSSSF
 2004-0090,Luverdense,Michel,42,,normal,RSSSF
 2004-0091,Grêmio Jaciara,Jacozinho,,,normal,RSSSF
-2004-0091,Grêmio Jaciara,?,,,normal,RSSSF
+2004-0091,Grêmio Jaciara,,,,normal,RSSSF
 2004-0091,CEOV Operário,Leonardo Goiano,,,normal,RSSSF
 2004-0091,CEOV Operário,Leonardo Goiano,,,normal,RSSSF
 2004-0091,CEOV Operário,Michel,90,4,normal,RSSSF
@@ -474,8 +474,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0118,Barra do Garças,Betinho,55,,normal,RSSSF
 2004-0119,Dom Bosco-MT,Preto,10,,penalti,RSSSF
 2004-0119,Dom Bosco-MT,Alexandrinho,,,normal,RSSSF
-2004-0119,Dom Bosco-MT,Alexandre ??,,,normal,RSSSF
-2004-0119,Dom Bosco-MT,Alexandre ??,84,,normal,RSSSF
+2004-0119,Dom Bosco-MT,Alexandre,,,normal,RSSSF
+2004-0119,Dom Bosco-MT,Alexandre,84,,normal,RSSSF
 2004-0119,Mixto,Gera,30,,normal,RSSSF
 2004-0119,Mixto,Valdo,39,,normal,RSSSF
 2004-0119,Mixto,Cleysson,,,normal,RSSSF
@@ -526,11 +526,6 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0132,União-MT,Luciano,60,,normal,RSSSF
 2004-0132,União-MT,Diogo,90,9,normal,RSSSF
 2004-0137,União-MT,Diogo,,,normal,RSSSF
-2004-0138,Vila Aurora,Zumbi ?,,,normal,RSSSF
-2004-0138,Vila Aurora,?,,,normal,RSSSF
-2004-0138,Vila Aurora,?,90,3,normal,RSSSF
-2004-0138,CEOV Operário,Diego,82,,normal,RSSSF
-2004-0138,CEOV Operário,Odil,,,normal,RSSSF
 2004-0141,Cuiabá,Robinho,21,,normal,RSSSF
 2004-0141,Cuiabá,Ademir Bibiu,65,,normal,RSSSF
 2004-0141,Cuiabá,Ronaldo Paulista,72,,normal,RSSSF
@@ -605,7 +600,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0022,Berga,Érico,,,normal,RSSSF
 2005-0022,Berga,Érico,,,normal,RSSSF
 2005-0022,Berga,Simoney,,,normal,RSSSF
-2005-0022,Cuiabá,?,,,normal,RSSSF
+2005-0022,Cuiabá,,,,normal,RSSSF
 2005-0022,Cuiabá,Fábio,,,normal,RSSSF
 2005-0022,Cuiabá,Buiú,,,normal,RSSSF
 2005-0023,Operário-MT,Éder Grilo,,,normal,RSSSF
@@ -639,7 +634,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0039,Vila Aurora,Soares,,,normal,RSSSF
 2005-0039,União-MT,Ivan,,,normal,RSSSF
 2005-0040,Grêmio Jaciara,Matheus,,,normal,RSSSF
-2005-0040,Juventude-MT,???,,,normal,RSSSF
+2005-0040,Juventude-MT,,,,normal,RSSSF
 2005-0041,União-MT,Harley,,,normal,RSSSF
 2005-0041,União-MT,Harley,,,normal,RSSSF
 2005-0041,União-MT,Diney,,,normal,RSSSF
@@ -665,7 +660,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0054,Luverdense,Bombinha,,,normal,RSSSF
 2005-0054,Vila Aurora,Moreno,,,normal,RSSSF
 2005-0054,Vila Aurora,Moreno,,,normal,RSSSF
-2005-0054,Vila Aurora,??,,,normal,RSSSF
+2005-0054,Vila Aurora,,,,normal,RSSSF
 2005-0056,Grêmio Jaciara,Nequinha,,,normal,RSSSF
 2005-0056,Grêmio Jaciara,Laudenir,,,normal,RSSSF
 2005-0056,Grêmio Jaciara,Delei,,,normal,RSSSF
@@ -764,7 +759,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0112,Operário-MT,Gil,,,normal,RSSSF
 2005-0112,Grêmio Jaciara,Wender,,,normal,RSSSF
 2005-0112,Grêmio Jaciara,Wender,,,normal,RSSSF
-2005-0113,União-MT,?,,,normal,RSSSF
+2005-0113,União-MT,,,,normal,RSSSF
 2005-0113,Vila Aurora,Gustavo,,,normal,RSSSF
 2005-0113,Vila Aurora,Edimar,,,normal,RSSSF
 2005-0114,Operário-MT,Gil,51,,normal,RSSSF

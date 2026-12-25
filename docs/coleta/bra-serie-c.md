@@ -39,11 +39,11 @@ Guaratinguetá em 2016 e Luverdense em 2019, que não jogaram a D).
 | 1987 Branco |  | 24 | 92 (0) | 193 | 0 | 7 / 0 | Operário-MS | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 1988 | RSSSF + ogol | 43 | 202 (202) | 414 | 36 | 19 / 1 | União São João | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 1990 | RSSSF + ogol | 30 | 74 (74) | 143 | 38 | 7 / 0 | Atlético-GO | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1992 | RSSSF + ogol | 31 | 122 (122) | 254 | 25 | 10 / 6 | Tuna Luso | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 1992 | RSSSF + ogol | 31 | 122 (122) | 254 | 25 | 5 / 4 | Tuna Luso | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 1994 | RSSSF + ogol | 41 | 178 (178) | 397 | 0 | 11 / 1 | GE Novorizontino | RSSSF (classificação geral publicada) |
 | 1995 | RSSSF + ogol | 107 | 384 (384) | 863 | 0 | 32 / 2 | XV de Piracicaba | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 1996 | RSSSF + ogol | 59 | 227 (227) | 598 | 0 | 15 / 1 | Vila Nova-GO | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1997 | RSSSF + ogol | 64 | 260 (259) | 634 | 0 | 17 / 2 | Sampaio Corrêa | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 1997 | RSSSF + ogol | 64 | 260 (259) | 634 | 0 | 16 / 2 | Sampaio Corrêa | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 1998 | RSSSF + ogol | 65 | 388 (387) | 1035 | 0 | 15 / 0 | Avaí | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 1999 | RSSSF + ogol | 36 | 224 (224) | 615 | 174 | 5 / 2 | Fluminense | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2000 |  | 53 | 398 (0) | 1092 | 0 | 16 / 0 | J.Malucelli | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
@@ -54,14 +54,14 @@ Guaratinguetá em 2016 e Luverdense em 2019, que não jogaram a D).
 | 2005 | RSSSF + ogol | 63 | 254 (254) | 696 | 81 | 16 / 1 | Remo | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2006 | RSSSF + ogol | 63 | 386 (386) | 1059 | 37 | 27 / 2 | Criciúma | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2007 | RSSSF + ogol | 64 | 392 (392) | 1026 | 29 | 25 / 4 | Bragantino | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2008 | RSSSF + ogol | 63 | 386 (386) | 1065 | 0 | 28 / 2 | Atlético-GO | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2008 | RSSSF + ogol | 63 | 386 (386) | 1065 | 0 | 27 / 2 | Atlético-GO | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2009 | RSSSF + ogol | 20 | 94 (94) | 264 | 207 | 5 / 0 | América-MG | RSSSF (classificação geral publicada) |
-| 2010 | RSSSF + ogol | 20 | 94 (94) | 208 | 208 | 7 / 2 | ABC | RSSSF (classificação geral publicada) |
-| 2011 | RSSSF + ogol | 20 | 106 (106) | 289 | 0 | 8 / 2 | Joinville | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2012 | RSSSF + ogol | 20 | 194 (194) | 493 | 2 | 5 / 0 | Oeste | RSSSF (classificação geral publicada) |
-| 2013 | RSSSF + ogol | 21 | 214 (214) | 514 | 459 | 4 / 0 | Santa Cruz | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2014 | RSSSF + ogol | 20 | 194 (194) | 424 | 424 | 5 / 0 | Macaé | RSSSF (classificação geral publicada) |
-| 2015 | RSSSF + ogol | 20 | 194 (194) | 461 | 461 | 5 / 0 | Vila Nova-GO | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2010 | RSSSF + ogol | 20 | 94 (94) | 208 | 208 | 4 / 1 | ABC | RSSSF (classificação geral publicada) |
+| 2011 | RSSSF + ogol | 20 | 106 (106) | 289 | 0 | 5 / 1 | Joinville | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2012 | RSSSF + ogol | 20 | 194 (194) | 493 | 2 | 3 / 0 | Oeste | RSSSF (classificação geral publicada) |
+| 2013 | RSSSF + ogol | 21 | 214 (214) | 514 | 459 | 2 / 0 | Santa Cruz | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2014 | RSSSF + ogol | 20 | 194 (194) | 424 | 424 | 3 / 0 | Macaé | RSSSF (classificação geral publicada) |
+| 2015 | RSSSF + ogol | 20 | 194 (194) | 461 | 461 | 4 / 0 | Vila Nova-GO | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2016 | RSSSF + ogol | 20 | 194 (194) | 435 | 431 | 8 / 0 | Boa Esporte | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2017 | RSSSF + ogol + ESPN | 20 | 194 (194) | 415 | 408 | 7 / 1 | CSA | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2018 | RSSSF + ogol + ESPN | 20 | 194 (194) | 456 | 445 | 9 / 0 | Operário-PR | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
@@ -115,11 +115,6 @@ Guaratinguetá em 2016 e Luverdense em 2019, que não jogaram a D).
 - tabela publicada x jogos — Primeira fase / Grupo 1: Nacional-AM tabela [8, 3, 4, 1, 6, 3] jogos [8, 5, 2, 1, 8, 2] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Primeira fase / Grupo 1: Macapá tabela [8, 1, 7, 0, 7, 5] jogos [8, 1, 6, 1, 7, 7] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Primeira fase / Grupo 1: Ji-Paraná tabela [8, 2, 2, 4, 6, 13] jogos [8, 2, 1, 5, 5, 13] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Primeira fase / Grupo 1: Nacional-AM tabela [8, 3, 4, 1, 6, 3] jogos [8, 5, 2, 1, 8, 2] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Primeira fase / Grupo 1: Macapá tabela [8, 1, 7, 0, 7, 5] jogos [8, 1, 6, 1, 7, 7] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Primeira fase / Grupo 1: Ji-Paraná tabela [8, 2, 2, 4, 6, 13] jogos [8, 2, 1, 5, 5, 13] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Primeira fase / Grupo 6: São Bento tabela [6, 3, 2, 1, 8, 8] jogos [6, 3, 1, 2, 7, 8] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Primeira fase / Grupo 6: Rio Branco-MG tabela [6, 1, 1, 4, 5, 7] jogos [6, 2, 0, 4, 5, 6] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / Grupo 6: São Bento tabela [6, 3, 2, 1, 8, 8] jogos [6, 3, 1, 2, 7, 8] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / Grupo 6: Rio Branco-MG tabela [6, 1, 1, 4, 5, 7] jogos [6, 2, 0, 4, 5, 6] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Segunda fase / Grupo A: Auto Esporte tabela [4, 2, 0, 2, 4, 3] jogos [4, 1, 0, 3, 1, 5] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
@@ -319,7 +314,6 @@ Guaratinguetá em 2016 e Luverdense em 2019, que não jogaram a D).
 ### 2010
 
 - tabela publicada x jogos — Primeira fase / Grupo B: CRB tabela [8, 3, 2, 3, 9, 11] jogos [8, 3, 2, 3, 8, 11] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Primeira fase / Grupo B: CRB tabela [8, 3, 2, 3, 9, 11] jogos [8, 3, 2, 3, 8, 11] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Marília x Gama, ogol 2010-08-15); fica a do ogol
 - 2 datas corrigidas (datas_corrigidas.csv; ex.: Paysandu x Rio Branco-AC 2010-07-20 -> 2010-07-17, Bola n@ Área e transfermarkt (QC-002); ogol e Bola n@ Área contra a RSSSF (QC-006))
 
@@ -327,8 +321,6 @@ Guaratinguetá em 2016 e Luverdense em 2019, que não jogaram a D).
 
 - o Rio Branco-AC foi eliminado pelo STJD depois de recorrer à Justiça comum; a RSSSF mantém 3 jogos dele na 2ª fase, que o ogol não tem (ficam, com a fonte RSSSF)
 - sem os 3 jogos do Rio Branco-AC na 2ª fase (eliminado pelo STJD; o grupo E recomeçou com o Luverdense), o 3º é o Ipatinga, como na Wikipédia (revisão SC-003, SC-013). A edição fica com 106 jogos; o infobox da Wikipédia diz 105 (diferença não achada, revisão SC-021)
-- tabela publicada x jogos — Primeira fase / Grupo D: Chapecoense tabela [8, 5, 1, 2, 13, 6] jogos [8, 5, 1, 2, 13, 7] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Primeira fase / Grupo D: Joinville tabela [8, 4, 3, 1, 16, 11] jogos [8, 4, 3, 1, 17, 11] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / Grupo D: Chapecoense tabela [8, 5, 1, 2, 13, 6] jogos [8, 5, 1, 2, 13, 7] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / Grupo D: Joinville tabela [8, 4, 3, 1, 16, 11] jogos [8, 4, 3, 1, 17, 11] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - jogo da página que fica de fora (1): CRB 0-0 Rio Branco — Rio Branco-AC eliminado pelo STJD: os jogos da 2ª fase não contam (revisão SC-013)

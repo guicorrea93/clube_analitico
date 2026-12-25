@@ -8,7 +8,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 - **Jogos:** 4661; **gols:** 13251; **gols com autor:** 3593 (27%); **cartões:** 0.
 - **Clubes:** 67; **artilheiros:** 74 temporadas com artilheiro (84 linhas, com empates).
 - **Classificação final:** 76 temporadas; **rodada a rodada:** 31 temporadas.
-- **Tabelas publicadas guardadas para conferência:** 2250 linhas.
+- **Tabelas publicadas guardadas para conferência:** 1713 linhas.
 - **No banco (`db/futebol.db`):** sim (114 edições, 4659 jogos).
 - **Observação da competição:** 1ª divisão do Pará, de 1908 a 2026 (não houve campeonato em 1909, 1911, 1912, 1935 e 1946). Edições sem página da RSSSF e sem jogos no ogol entram só com campeão e vice.
 
@@ -22,7 +22,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 276 tabelas fecham com os jogos e 108 divergem (cada divergência é explicada no relatório, na temporada).
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 211 tabelas fecham com os jogos e 89 divergem (cada divergência é explicada no relatório, na temporada).
 - Temporadas com alguma tabela divergente: 1914, 1917, 1923, 1970, 1972, 1973, 1974, 1975, 1977, 1978, 1979, 1981, 1982, 1983, 1984, 1986, 1988, 1989, 1991, 1993, 1996, 1997, 1998, 1999, 2001, 2003, 2005, 2006, 2008, 2012, 2013, 2016, 2018.
 - Temporadas sem tabela para conferir: 1910, 1915, 1916, 1918, 1919, 1920, 1921, 1922, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1936, 1937, 1938, 1939, 1940, 1941, 1943, 1944, 1945, 1948, 1949, 1950, 1951, 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1967, 1971, 1992, 1994, 2000, 2025.
 - Temporadas com menos jogos do que o ogol: 2004 (101 de 102).

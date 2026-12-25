@@ -833,6 +833,138 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2000,Primeira fase,11,Avaí/Kindermann,10,9,11,2,3,6,13,26,meio
 2000,Primeira fase,11,Brusque,11,8,11,2,2,7,8,16,meio
 2000,Primeira fase,11,Lages,12,7,11,1,4,6,11,29,meio
+2000,Segunda fase,1,Criciúma,1,3,1,1,0,0,6,2,meio
+2000,Segunda fase,1,Joinville,2,3,1,1,0,0,3,1,meio
+2000,Segunda fase,1,Atlético Alto Vale,3,3,1,1,0,0,1,0,meio
+2000,Segunda fase,1,Fraiburgo,4,3,1,1,0,0,1,0,meio
+2000,Segunda fase,1,Figueirense,5,1,1,0,1,0,2,2,meio
+2000,Segunda fase,1,Marcílio Dias,6,1,1,0,1,0,2,2,meio
+2000,Segunda fase,1,Brusque,7,1,1,0,1,0,1,1,meio
+2000,Segunda fase,1,Chapecoense,8,1,1,0,1,0,1,1,meio
+2000,Segunda fase,1,Avaí,9,0,1,0,0,1,0,1,meio
+2000,Segunda fase,1,Tubarão FC,10,0,1,0,0,1,0,1,meio
+2000,Segunda fase,1,Avaí/Kindermann,11,0,1,0,0,1,1,3,meio
+2000,Segunda fase,1,Lages,12,0,1,0,0,1,2,6,meio
+2000,Segunda fase,2,Joinville,1,6,2,2,0,0,4,1,meio
+2000,Segunda fase,2,Fraiburgo,2,6,2,2,0,0,4,2,meio
+2000,Segunda fase,2,Marcílio Dias,3,4,2,1,1,0,5,2,meio
+2000,Segunda fase,2,Figueirense,4,4,2,1,1,0,4,3,meio
+2000,Segunda fase,2,Criciúma,5,3,2,1,0,1,7,5,meio
+2000,Segunda fase,2,Avaí,6,3,2,1,0,1,3,2,meio
+2000,Segunda fase,2,Tubarão FC,7,3,2,1,0,1,2,1,meio
+2000,Segunda fase,2,Atlético Alto Vale,8,3,2,1,0,1,2,2,meio
+2000,Segunda fase,2,Brusque,9,1,2,0,1,1,3,4,meio
+2000,Segunda fase,2,Chapecoense,10,1,2,0,1,1,1,4,meio
+2000,Segunda fase,2,Avaí/Kindermann,11,0,2,0,0,2,1,5,meio
+2000,Segunda fase,2,Lages,12,0,2,0,0,2,2,7,meio
+2000,Segunda fase,3,Fraiburgo,1,7,3,2,1,0,6,4,meio
+2000,Segunda fase,3,Criciúma,2,6,3,2,0,1,13,5,meio
+2000,Segunda fase,3,Tubarão FC,3,6,3,2,0,1,5,2,meio
+2000,Segunda fase,3,Avaí,4,6,3,2,0,1,4,2,meio
+2000,Segunda fase,3,Joinville,5,6,3,2,0,1,4,2,meio
+2000,Segunda fase,3,Atlético Alto Vale,6,6,3,2,0,1,3,2,meio
+2000,Segunda fase,3,Marcílio Dias,7,5,3,1,2,0,7,4,meio
+2000,Segunda fase,3,Figueirense,8,4,3,1,1,1,5,6,meio
+2000,Segunda fase,3,Avaí/Kindermann,9,3,3,1,0,2,3,6,meio
+2000,Segunda fase,3,Chapecoense,10,1,3,0,1,2,1,5,meio
+2000,Segunda fase,3,Brusque,11,1,3,0,1,2,3,10,meio
+2000,Segunda fase,3,Lages,12,0,3,0,0,3,3,9,meio
+2000,Segunda fase,4,Joinville,1,9,4,3,0,1,7,3,meio
+2000,Segunda fase,4,Avaí,2,9,4,3,0,1,6,2,meio
+2000,Segunda fase,4,Fraiburgo,3,8,4,2,2,0,6,4,meio
+2000,Segunda fase,4,Criciúma,4,7,4,2,1,1,14,6,meio
+2000,Segunda fase,4,Tubarão FC,5,7,4,2,1,1,5,2,meio
+2000,Segunda fase,4,Atlético Alto Vale,6,7,4,2,1,1,3,2,meio
+2000,Segunda fase,4,Marcílio Dias,7,6,4,1,3,0,8,5,meio
+2000,Segunda fase,4,Figueirense,8,5,4,1,2,1,7,8,meio
+2000,Segunda fase,4,Avaí/Kindermann,9,4,4,1,1,2,5,8,meio
+2000,Segunda fase,4,Chapecoense,10,2,4,0,2,2,1,5,meio
+2000,Segunda fase,4,Brusque,11,1,4,0,1,3,4,13,meio
+2000,Segunda fase,4,Lages,12,0,4,0,0,4,3,11,meio
+2000,Segunda fase,5,Joinville,1,12,5,4,0,1,10,3,meio
+2000,Segunda fase,5,Avaí,2,12,5,4,0,1,9,3,meio
+2000,Segunda fase,5,Criciúma,3,10,5,3,1,1,18,6,meio
+2000,Segunda fase,5,Fraiburgo,4,9,5,2,3,0,8,6,meio
+2000,Segunda fase,5,Tubarão FC,5,8,5,2,2,1,7,4,meio
+2000,Segunda fase,5,Atlético Alto Vale,6,7,5,2,1,2,3,6,meio
+2000,Segunda fase,5,Marcílio Dias,7,6,5,1,3,1,8,8,meio
+2000,Segunda fase,5,Figueirense,8,5,5,1,2,2,8,10,meio
+2000,Segunda fase,5,Chapecoense,9,5,5,1,2,2,3,6,meio
+2000,Segunda fase,5,Avaí/Kindermann,10,4,5,1,1,3,6,11,meio
+2000,Segunda fase,5,Brusque,11,4,5,1,1,3,7,14,meio
+2000,Segunda fase,5,Lages,12,0,5,0,0,5,4,14,meio
+2000,Segunda fase,6,Avaí,1,13,6,4,1,1,10,4,meio
+2000,Segunda fase,6,Joinville,2,12,6,4,0,2,11,5,meio
+2000,Segunda fase,6,Tubarão FC,3,11,6,3,2,1,8,4,meio
+2000,Segunda fase,6,Criciúma,4,10,6,3,1,2,18,7,meio
+2000,Segunda fase,6,Atlético Alto Vale,5,10,6,3,1,2,5,7,meio
+2000,Segunda fase,6,Marcílio Dias,6,9,6,2,3,1,11,9,meio
+2000,Segunda fase,6,Fraiburgo,7,9,6,2,3,1,9,12,meio
+2000,Segunda fase,6,Figueirense,8,8,6,2,2,2,14,11,meio
+2000,Segunda fase,6,Chapecoense,9,6,6,1,3,2,4,7,meio
+2000,Segunda fase,6,Avaí/Kindermann,10,5,6,1,2,3,7,12,meio
+2000,Segunda fase,6,Brusque,11,5,6,1,2,3,8,15,meio
+2000,Segunda fase,6,Lages,12,0,6,0,0,6,5,17,meio
+2000,Segunda fase,7,Joinville,1,15,7,5,0,2,12,5,meio
+2000,Segunda fase,7,Avaí,2,13,7,4,1,2,10,6,meio
+2000,Segunda fase,7,Atlético Alto Vale,3,13,7,4,1,2,6,7,meio
+2000,Segunda fase,7,Marcílio Dias,4,12,7,3,3,1,13,9,meio
+2000,Segunda fase,7,Fraiburgo,5,12,7,3,3,1,11,13,meio
+2000,Segunda fase,7,Criciúma,6,11,7,3,2,2,19,8,meio
+2000,Segunda fase,7,Tubarão FC,7,11,7,3,2,2,8,5,meio
+2000,Segunda fase,7,Figueirense,8,9,7,2,3,2,15,12,meio
+2000,Segunda fase,7,Brusque,9,8,7,2,2,3,9,15,meio
+2000,Segunda fase,7,Chapecoense,10,6,7,1,3,3,5,9,meio
+2000,Segunda fase,7,Avaí/Kindermann,11,5,7,1,2,4,7,13,meio
+2000,Segunda fase,7,Lages,12,0,7,0,0,7,5,18,meio
+2000,Segunda fase,8,Joinville,1,16,8,5,1,2,14,7,meio
+2000,Segunda fase,8,Atlético Alto Vale,2,16,8,5,1,2,7,7,meio
+2000,Segunda fase,8,Marcílio Dias,3,15,8,4,3,1,16,10,meio
+2000,Segunda fase,8,Fraiburgo,4,15,8,4,3,1,12,13,meio
+2000,Segunda fase,8,Criciúma,5,14,8,4,2,2,21,8,meio
+2000,Segunda fase,8,Tubarão FC,6,14,8,4,2,2,10,6,meio
+2000,Segunda fase,8,Avaí,7,13,8,4,1,3,10,7,meio
+2000,Segunda fase,8,Figueirense,8,10,8,2,4,2,17,14,meio
+2000,Segunda fase,8,Brusque,9,8,8,2,2,4,10,18,meio
+2000,Segunda fase,8,Chapecoense,10,6,8,1,3,4,5,11,meio
+2000,Segunda fase,8,Avaí/Kindermann,11,5,8,1,2,5,7,14,meio
+2000,Segunda fase,8,Lages,12,0,8,0,0,8,6,20,meio
+2000,Segunda fase,9,Atlético Alto Vale,1,19,9,6,1,2,9,8,meio
+2000,Segunda fase,9,Fraiburgo,2,18,9,5,3,1,14,13,meio
+2000,Segunda fase,9,Tubarão FC,3,17,9,5,2,2,18,6,meio
+2000,Segunda fase,9,Joinville,4,16,9,5,1,3,14,9,meio
+2000,Segunda fase,9,Criciúma,5,15,9,4,3,2,24,11,meio
+2000,Segunda fase,9,Marcílio Dias,6,15,9,4,3,2,17,12,meio
+2000,Segunda fase,9,Avaí,7,14,9,4,2,3,12,9,meio
+2000,Segunda fase,9,Figueirense,8,11,9,2,5,2,19,16,meio
+2000,Segunda fase,9,Chapecoense,9,9,9,2,3,4,8,12,meio
+2000,Segunda fase,9,Brusque,10,8,9,2,2,5,10,26,meio
+2000,Segunda fase,9,Avaí/Kindermann,11,6,9,1,3,5,10,17,meio
+2000,Segunda fase,9,Lages,12,0,9,0,0,9,7,23,meio
+2000,Segunda fase,10,Atlético Alto Vale,1,22,10,7,1,2,11,9,meio
+2000,Segunda fase,10,Joinville,2,19,10,6,1,3,16,9,meio
+2000,Segunda fase,10,Criciúma,3,18,10,5,3,2,26,11,meio
+2000,Segunda fase,10,Marcílio Dias,4,18,10,5,3,2,19,12,meio
+2000,Segunda fase,10,Fraiburgo,5,18,10,5,3,2,14,15,meio
+2000,Segunda fase,10,Tubarão FC,6,17,10,5,2,3,18,7,meio
+2000,Segunda fase,10,Avaí,7,17,10,5,2,3,13,9,meio
+2000,Segunda fase,10,Figueirense,8,14,10,3,5,2,22,17,meio
+2000,Segunda fase,10,Chapecoense,9,9,10,2,3,5,8,14,meio
+2000,Segunda fase,10,Brusque,10,8,10,2,2,6,11,28,meio
+2000,Segunda fase,10,Avaí/Kindermann,11,6,10,1,3,6,10,19,meio
+2000,Segunda fase,10,Lages,12,0,10,0,0,10,8,26,meio
+2000,Segunda fase,11,Atlético Alto Vale,1,23,11,7,2,2,12,10,meio
+2000,Segunda fase,11,Joinville,2,22,11,7,1,3,20,9,meio
+2000,Segunda fase,11,Marcílio Dias,3,21,11,6,3,2,22,13,meio
+2000,Segunda fase,11,Fraiburgo,4,21,11,6,3,2,16,15,meio
+2000,Segunda fase,11,Criciúma,5,18,11,5,3,3,26,15,meio
+2000,Segunda fase,11,Tubarão FC,6,17,11,5,2,4,19,10,meio
+2000,Segunda fase,11,Avaí,7,17,11,5,2,4,13,10,meio
+2000,Segunda fase,11,Figueirense,8,17,11,4,5,2,24,17,meio
+2000,Segunda fase,11,Chapecoense,9,12,11,3,3,5,9,14,meio
+2000,Segunda fase,11,Brusque,10,8,11,2,2,7,11,30,meio
+2000,Segunda fase,11,Avaí/Kindermann,11,7,11,1,4,6,11,20,meio
+2000,Segunda fase,11,Lages,12,0,11,0,0,11,8,28,meio
 2004,Segunda fase,1,Hermann Aichinger,1,3,1,1,0,0,2,0,titulo
 2004,Segunda fase,1,Figueirense,2,1,1,0,1,0,1,1,meio
 2004,Segunda fase,1,Guarani-SC,3,1,1,0,1,0,1,1,meio

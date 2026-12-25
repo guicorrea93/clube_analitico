@@ -102,21 +102,21 @@ O Oeste aparece com a cidade de hoje (Osasco); até 2016 o clube era de Itápoli
 | 1994 | RSSSF | 16 | 0 (0) | 0 | 0 | 0 / 0 | Araçatuba | RSSSF (tabela final publicada) |
 | 1995 | RSSSF | 16 | 345 (0) | 788 | 0 | 2 / 0 | Mogi Mirim | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 1996 | RSSSF | 16 | 252 (0) | 658 | 0 | 3 / 1 | Inter de Limeira | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1997 | RSSSF | 16 | 188 (0) | 578 | 0 | 2 / 2 | Matonense | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 1997 | RSSSF | 16 | 188 (0) | 578 | 0 | 1 / 2 | Matonense | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 1998 | RSSSF + ogol | 16 | 200 (200) | 569 | 0 | 2 / 1 | União Barbarense | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1999 | RSSSF + ogol | 16 | 214 (214) | 630 | 0 | 8 / 2 | América-SP | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2000 | RSSSF + ogol | 18 | 188 (188) | 528 | 0 | 10 / 0 | São Caetano | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2001 | RSSSF + ogol | 16 | 240 (240) | 774 | 0 | 0 / 2 | Paulista | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2002 | RSSSF + ogol | 16 | 126 (126) | 401 | 0 | 2 / 0 | Marília | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2003 | RSSSF + ogol | 16 | 118 (118) | 345 | 0 | 4 / 0 | Oeste | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 1999 | RSSSF + ogol | 16 | 214 (214) | 630 | 0 | 4 / 1 | América-SP | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2000 | RSSSF + ogol | 18 | 188 (188) | 528 | 0 | 7 / 0 | São Caetano | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2001 | RSSSF + ogol | 16 | 240 (240) | 774 | 0 | 0 / 1 | Paulista | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2002 | RSSSF + ogol | 16 | 126 (126) | 401 | 0 | 1 / 0 | Marília | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2003 | RSSSF + ogol | 16 | 118 (118) | 345 | 0 | 2 / 0 | Oeste | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2004 | RSSSF + ogol | 16 | 148 (148) | 419 | 0 | 5 / 0 | Inter de Limeira | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2005 | RSSSF + ogol | 20 | 205 (205) | 561 | 0 | 3 / 1 | Juventus-SP | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2006 | RSSSF + ogol | 20 | 205 (205) | 644 | 0 | 4 / 0 | Barueri | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2007 | RSSSF + ogol | 20 | 216 (216) | 602 | 0 | 3 / 1 | Portuguesa | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2008 | RSSSF + ogol | 20 | 216 (216) | 613 | 0 | 5 / 2 | Santo André | RSSSF (classificação geral publicada) |
-| 2009 | RSSSF + ogol | 20 | 216 (216) | 577 | 0 | 6 / 0 | Monte Azul | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2010 | RSSSF + ogol | 20 | 214 (214) | 644 | 0 | 7 / 0 | Linense | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2011 | RSSSF + ogol | 20 | 205 (205) | 566 | 0 | 9 / 0 | XV de Piracicaba | RSSSF (classificação geral publicada) |
+| 2008 | RSSSF + ogol | 20 | 216 (216) | 613 | 0 | 3 / 2 | Santo André | RSSSF (classificação geral publicada) |
+| 2009 | RSSSF + ogol | 20 | 216 (216) | 577 | 0 | 5 / 0 | Monte Azul | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2010 | RSSSF + ogol | 20 | 214 (214) | 644 | 0 | 4 / 0 | Linense | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2011 | RSSSF + ogol | 20 | 205 (205) | 566 | 0 | 5 / 0 | XV de Piracicaba | RSSSF (classificação geral publicada) |
 | 2012 | RSSSF + ogol | 20 | 216 (216) | 616 | 0 | 1 / 0 | São Bernardo | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2013 | RSSSF + ogol | 20 | 216 (216) | 516 | 283 | 4 / 0 | Portuguesa | RSSSF (classificação geral publicada) |
 | 2014 | RSSSF + ogol | 20 | 190 (190) | 463 | 448 | 0 / 0 | Capivariano | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
@@ -731,8 +731,7 @@ O Oeste aparece com a cidade de hoje (Osasco); até 2016 o clube era de Itápoli
 ### 1999
 
 - tabela publicada x jogos — Torneio de rebaixamento / -: Paraguaçuense tabela [6, 3, 1, 2, 10, 8] jogos [6, 3, 1, 2, 10, 6] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Torneio de rebaixamento / -: Paraguaçuense tabela [6, 3, 1, 2, 10, 8] jogos [6, 3, 1, 2, 10, 6] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 16 jogos (ex.: Francana x XV de Piracicaba, ogol 1999-04-04); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias) em 8 jogos (ex.: XV de Piracicaba x Corinthians Prudente, ogol 1999-05-18); fica a do ogol
 - jogo só no ogol, incluído em First Phase: Corinthians Prudente 0-0 Ponte Preta (1999-02-28)
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, América-SP
 
@@ -743,9 +742,6 @@ O Oeste aparece com a cidade de hoje (Osasco); até 2016 o clube era de Itápoli
 ### 2001
 
 - campeão: Etti Jundiaí, nome do Paulista FC de 1999 a 2001 (patrocínio)
-- tabela publicada x jogos — Fase única / -: América-SP tabela [30, 13, 6, 11, 54, 54] jogos [30, 13, 5, 12, 54, 54] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Fase única / -: Olímpia tabela [30, 13, 6, 11, 56, 46] jogos [30, 13, 5, 12, 56, 46] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Fase única / -: Bragantino tabela [30, 8, 10, 12, 41, 47] jogos [30, 8, 10, 12, 41, 46] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase única / -: América-SP tabela [30, 13, 6, 11, 54, 54] jogos [30, 13, 5, 12, 54, 54] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase única / -: Olímpia tabela [30, 13, 6, 11, 56, 46] jogos [30, 13, 5, 12, 56, 46] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase única / -: Bragantino tabela [30, 8, 10, 12, 41, 47] jogos [30, 8, 10, 12, 41, 46] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada

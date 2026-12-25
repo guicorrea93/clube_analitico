@@ -3,13 +3,13 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 1903,21,21,1,0,64,0,campeão São Paulo Athletic (RSSSF: São Paulo Athletic Club; Wikipédia: São Paulo Athletic Club)
 1904,31,31,1,0,99,0,campeão São Paulo Athletic (RSSSF: São Paulo Athletic Club; Wikipédia: São Paulo Athletic Club)
 1905,30,30,1,0,118,0,campeão Paulistano-SP (RSSSF: Clube Atlético Paulistano; Wikipédia: Club Athletico Paulistano)
-1906,29,23,0,2,81,0,campeão Germânia (RSSSF: Sport Club Germânia; Wikipédia: Sport Club Germânia); divergências explicadas no relatório
-1907,30,29,2,0,93,0,campeão SC Internacional-SP (RSSSF: Sport Club Internacional; Wikipédia: Sport Club Internacional)
-1908,30,30,0,2,88,0,campeão Paulistano-SP (RSSSF: Clube Atlético Paulistano; Wikipédia: Club Athletico Paulistano); divergências explicadas no relatório
-1909,31,31,0,2,96,0,campeão AA das Palmeiras (RSSSF: Associação Atlética das Palmeiras; Wikipédia: Associação Atlética das Palmeiras); divergências explicadas no relatório
-1910,30,30,0,2,133,0,campeão AA das Palmeiras (RSSSF: Associação Atlética das Palmeiras; Wikipédia: Associação Atlética das Palmeiras); divergências explicadas no relatório
-1911,24,24,2,0,109,0,campeão São Paulo Athletic (RSSSF: São Paulo Athletic Club; Wikipédia: São Paulo Athletic Club)
-1912,42,38,2,0,162,0,campeão Americano-SP (RSSSF: Sport Club Americano; Wikipédia: S.C. Americano)
+1906,29,23,0,1,81,0,campeão Germânia (RSSSF: Sport Club Germânia; Wikipédia: Sport Club Germânia); divergências explicadas no relatório
+1907,30,29,1,0,93,0,campeão SC Internacional-SP (RSSSF: Sport Club Internacional; Wikipédia: Sport Club Internacional)
+1908,30,30,0,1,88,0,campeão Paulistano-SP (RSSSF: Clube Atlético Paulistano; Wikipédia: Club Athletico Paulistano); divergências explicadas no relatório
+1909,31,31,0,1,96,0,campeão AA das Palmeiras (RSSSF: Associação Atlética das Palmeiras; Wikipédia: Associação Atlética das Palmeiras); divergências explicadas no relatório
+1910,30,30,0,1,133,0,campeão AA das Palmeiras (RSSSF: Associação Atlética das Palmeiras; Wikipédia: Associação Atlética das Palmeiras); divergências explicadas no relatório
+1911,24,24,1,0,109,0,campeão São Paulo Athletic (RSSSF: São Paulo Athletic Club; Wikipédia: São Paulo Athletic Club)
+1912,42,38,1,0,162,0,campeão Americano-SP (RSSSF: Sport Club Americano; Wikipédia: S.C. Americano)
 1913 LPF,20,24,1,0,65,0,campeão Americano-SP (RSSSF: Sport Club Americano; Wikipédia: S.C. Americano)
 1913 APEA,9,9,1,0,36,0,campeão Paulistano-SP (RSSSF: Clube Atlético Paulistano; Wikipédia: Club Athletico Paulistano)
 1914 LPF,19,32,1,0,70,0,campeão Corinthians (RSSSF: Sport Club Corinthians Paulista; Wikipédia: Corinthians)
@@ -47,7 +47,7 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 1937,60,60,1,1,216,0,campeão Corinthians (RSSSF: Sport Club Corinthians Paulista; Wikipédia: Corinthians); divergências explicadas no relatório
 1938,55,56,0,1,211,0,campeão Corinthians (RSSSF: Sport Club Corinthians Paulista; Wikipédia: Sociedade Esportiva Palmeiras); divergências explicadas no relatório
 1939,110,110,0,1,430,0,campeão Corinthians (RSSSF: Sport Club Corinthians Paulista; Wikipédia: Corinthians); divergências explicadas no relatório
-1940,110,110,0,0,481,0,campeão Palmeiras (RSSSF: Palestra Itália; Wikipédia: Sociedade Esportiva Palmeiras)
+1940,110,110,0,1,481,0,campeão Palmeiras (RSSSF: Palestra Itália; Wikipédia: Sociedade Esportiva Palmeiras); divergências explicadas no relatório
 1941,110,110,0,1,504,0,campeão Corinthians (RSSSF: Sport Club Corinthians Paulista; Wikipédia: Corinthians); divergências explicadas no relatório
 1942,110,100,0,1,571,0,campeão Palmeiras (RSSSF: Sociedade Esportiva Palmeiras; Wikipédia: Palmeiras); divergências explicadas no relatório
 1943,110,110,0,1,498,0,campeão São Paulo (RSSSF: São Paulo Futebol Clube; Wikipédia: São Paulo); divergências explicadas no relatório
@@ -103,34 +103,34 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 1993,448,448,4,0,1171,0,campeão Palmeiras (RSSSF: Sociedade Esportiva Palmeiras; Wikipédia: Palmeiras)
 1994,240,240,0,1,637,0,campeão Palmeiras (RSSSF: Sociedade Esportiva Palmeiras; Wikipédia: Palmeiras); divergências explicadas no relatório
 1995,266,266,3,0,645,0,campeão Corinthians (RSSSF: Sport Club Corinthians Paulista; Wikipédia: Corinthians)
-1996,240,240,4,0,734,0,campeão Palmeiras (RSSSF: Sociedade Esportiva Palmeiras; Wikipédia: Palmeiras)
-1997,190,190,5,3,611,0,campeão Corinthians (RSSSF: Sport Club Corinthians Paulista; Wikipédia: Corinthians); divergências explicadas no relatório
+1996,240,240,3,0,734,0,campeão Palmeiras (RSSSF: Sociedade Esportiva Palmeiras; Wikipédia: Palmeiras)
+1997,190,190,4,3,611,0,campeão Corinthians (RSSSF: Sport Club Corinthians Paulista; Wikipédia: Corinthians); divergências explicadas no relatório
 1998,138,126,5,0,480,0,campeão São Paulo (RSSSF: São Paulo Futebol Clube; Wikipédia: São Paulo)
-1999,174,174,7,1,589,3,campeão Corinthians (RSSSF: Sport Club Corinthians Paulista; Wikipédia: Corinthians); divergências explicadas no relatório
-2000,171,170,16,0,535,15,campeão São Paulo (RSSSF: São Paulo Futebol Clube; Wikipédia: São Paulo)
+1999,174,174,4,1,589,3,campeão Corinthians (RSSSF: Sport Club Corinthians Paulista; Wikipédia: Corinthians); divergências explicadas no relatório
+2000,171,170,9,0,535,15,campeão São Paulo (RSSSF: São Paulo Futebol Clube; Wikipédia: São Paulo)
 2001,126,126,0,6,459,437,campeão Corinthians (RSSSF: Sport Club Corinthians Paulista; Wikipédia: Corinthians); divergências explicadas no relatório
-2002,134,132,0,2,425,0,campeão Ituano (RSSSF: Ituano Futebol Clube; Wikipédia: Ituano); divergências explicadas no relatório
+2002,134,132,0,1,425,0,campeão Ituano (RSSSF: Ituano Futebol Clube; Wikipédia: Ituano); divergências explicadas no relatório
 2003,111,109,2,2,363,220,campeão Corinthians (RSSSF: Sport Club Corinthians Paulista; Wikipédia: Corinthians); divergências explicadas no relatório
 2004,111,110,2,0,357,326,campeão São Caetano (RSSSF: São Caetano Futebol Limitada; Wikipédia: Associação Desportiva São Caetano)
-2005,190,190,0,2,610,0,campeão São Paulo (RSSSF: São Paulo Futebol Clube; Wikipédia: São Paulo); divergências explicadas no relatório
-2006,190,190,0,2,571,0,campeão Santos (RSSSF: Santos Futebol Clube; Wikipédia: Santos); divergências explicadas no relatório
+2005,190,190,0,1,610,0,campeão São Paulo (RSSSF: São Paulo Futebol Clube; Wikipédia: São Paulo); divergências explicadas no relatório
+2006,190,190,0,1,571,0,campeão Santos (RSSSF: Santos Futebol Clube; Wikipédia: Santos); divergências explicadas no relatório
 2007,196,196,1,0,591,0,campeão Santos (RSSSF: Santos Futebol Clube; Wikipédia: Santos)
-2008,196,196,3,0,510,0,campeão Palmeiras (RSSSF: Sociedade Esportiva Palmeiras; Wikipédia: Palmeiras)
-2009,196,202,3,0,560,546,campeão Corinthians (RSSSF: Sport Club Corinthians Paulista; Wikipédia: Corinthians)
-2010,196,202,0,2,623,623,campeão Santos (RSSSF: Santos Futebol Clube; Wikipédia: Santos); divergências explicadas no relatório
-2011,198,202,2,0,506,498,campeão Santos (RSSSF: Santos Futebol Clube; Wikipédia: Santos)
-2012,198,202,2,0,609,595,campeão Santos (RSSSF: Santos Futebol Clube; Wikipédia: Santos)
-2013,198,202,2,0,546,546,campeão Corinthians (RSSSF: Sport Club Corinthians Paulista; Wikipédia: Corinthians)
+2008,196,196,2,0,510,0,campeão Palmeiras (RSSSF: Sociedade Esportiva Palmeiras; Wikipédia: Palmeiras)
+2009,196,202,2,0,560,546,campeão Corinthians (RSSSF: Sport Club Corinthians Paulista; Wikipédia: Corinthians)
+2010,196,202,0,1,623,623,campeão Santos (RSSSF: Santos Futebol Clube; Wikipédia: Santos); divergências explicadas no relatório
+2011,198,202,1,0,506,498,campeão Santos (RSSSF: Santos Futebol Clube; Wikipédia: Santos)
+2012,198,202,1,0,609,595,campeão Santos (RSSSF: Santos Futebol Clube; Wikipédia: Santos)
+2013,198,202,1,0,546,546,campeão Corinthians (RSSSF: Sport Club Corinthians Paulista; Wikipédia: Corinthians)
 2014,158,158,0,0,422,403,campeão Ituano (RSSSF: Ituano Futebol Clube; Wikipédia: Ituano)
 2015,158,158,4,0,374,364,campeão Santos (RSSSF: Santos Futebol Clube; Wikipédia: Santos)
-2016,158,158,9,1,411,405,campeão Santos (RSSSF: Santos Futebol Clube; Wikipédia: Santos); divergências explicadas no relatório
+2016,158,158,5,1,411,405,campeão Santos (RSSSF: Santos Futebol Clube; Wikipédia: Santos); divergências explicadas no relatório
 2017,110,121,11,0,280,273,campeão Corinthians (RSSSF: Sport Club Corinthians Paulista; Wikipédia: Corinthians)
 2018,110,121,12,0,219,82,campeão Corinthians (RSSSF: Sport Club Corinthians Paulista; Wikipédia: Corinthians)
 2019,110,121,11,0,232,227,campeão Corinthians (RSSSF: Sport Club Corinthians Paulista; Wikipédia: Corinthians)
 2020,104,110,5,0,227,224,campeão Palmeiras (RSSSF: Sociedade Esportiva Palmeiras; Wikipédia: Palmeiras)
-2021,104,109,9,0,235,232,campeão São Paulo (RSSSF: São Paulo Futebol Clube; Wikipédia: São Paulo)
-2022,104,109,9,1,246,84,campeão Palmeiras (RSSSF: Sociedade Esportiva Palmeiras; Wikipédia: Palmeiras); divergências explicadas no relatório
+2021,104,109,5,0,235,232,campeão São Paulo (RSSSF: São Paulo Futebol Clube; Wikipédia: São Paulo)
+2022,104,109,6,1,246,84,campeão Palmeiras (RSSSF: Sociedade Esportiva Palmeiras; Wikipédia: Palmeiras); divergências explicadas no relatório
 2023,104,109,5,0,230,222,campeão Palmeiras (RSSSF: Sociedade Esportiva Palmeiras; Wikipédia: Palmeiras)
-2024,104,104,8,3,230,79,campeão Palmeiras (RSSSF: Sociedade Esportiva Palmeiras; Wikipédia: Palmeiras); divergências explicadas no relatório
+2024,104,104,4,2,230,79,campeão Palmeiras (RSSSF: Sociedade Esportiva Palmeiras; Wikipédia: Palmeiras); divergências explicadas no relatório
 2025,104,104,0,0,252,25,campeão Corinthians (RSSSF: Sport Club Corinthians Paulista; Wikipédia: Corinthians)
 2026,72,72,0,0,168,0,campeão Palmeiras (RSSSF: -; Wikipédia: Palmeiras)

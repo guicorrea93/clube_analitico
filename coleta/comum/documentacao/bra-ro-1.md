@@ -5,10 +5,10 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 82, de 1945 a 2026; sem nenhum jogo: 1945, 1947, 1948, 1949, 1950, 1952, 1953, 1956, 1957, 1958, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1974, 1977, 1978, 1979, 1980, 1981, 1988, 1989, 1990.
-- **Jogos:** 2106; **gols:** 5823; **gols com autor:** 1997 (34%); **cartões:** 0.
+- **Jogos:** 2106; **gols:** 5823; **gols com autor:** 2004 (34%); **cartões:** 0.
 - **Clubes:** 67; **artilheiros:** 33 temporadas com artilheiro (46 linhas, com empates).
 - **Classificação final:** 49 temporadas; **rodada a rodada:** 20 temporadas.
-- **Tabelas publicadas guardadas para conferência:** 762 linhas.
+- **Tabelas publicadas guardadas para conferência:** 672 linhas.
 - **No banco (`db/futebol.db`):** não.
 - **Observação da competição:** 1ª divisão de Rondônia, de 1945 a 2026. 1945-1990: era amadora (até 1981, o campeonato da liga de Porto Velho, a lista de campeões rondonienses mais usada; de 1982 a 1990, o estadual amador); profissional desde 1991. Edições sem página da RSSSF e sem jogos no ogol nem no Futebol Nacional entram só com campeão e vice.
 
@@ -22,7 +22,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 114 tabelas fecham com os jogos e 32 divergem (cada divergência é explicada no relatório, na temporada).
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 105 tabelas fecham com os jogos e 28 divergem (cada divergência é explicada no relatório, na temporada).
 - Temporadas com alguma tabela divergente: 1954, 1975, 1976, 1985, 1991, 1999, 2001, 2003, 2004, 2005, 2006, 2007, 2010, 2012, 2016, 2018, 2020, 2021.
 - Temporadas sem tabela para conferir: 1945, 1947, 1948, 1949, 1950, 1952, 1953, 1956, 1957, 1958, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1987, 1988, 1989, 1990, 2023, 2025.
 - Temporadas com menos jogos do que o ogol: 2020 (52 de 56).
@@ -36,7 +36,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1940s | 3 | 100% | 0% | 0% | 0% | 0% | 0% | 64% | 0.0 |
 | 1950s | 48 | 100% | 0% | 65% | 0% | 0% | 0% | 3% | 0.0 |
 | 1970s | 122 | 98% | 0% | 79% | 0% | 0% | 0% | 0% | 0.0 |
-| 1980s | 176 | 98% | 0% | 36% | 0% | 0% | 0% | 57% | 0.0 |
+| 1980s | 176 | 98% | 0% | 36% | 0% | 0% | 0% | 59% | 0.0 |
 | 1990s | 490 | 100% | 0% | 9% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 481 | 94% | 22% | 77% | 0% | 0% | 0% | 17% | 0.0 |
 | 2010s | 513 | 100% | 89% | 88% | 0% | 0% | 0% | 62% | 0.0 |

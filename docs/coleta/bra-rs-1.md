@@ -98,7 +98,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1994 | RSSSF + ogol | 23 | 506 (506) | 1062 | 0 | 0 / 1 | Internacional | RSSSF (classificação geral publicada) |
 | 1995 | RSSSF + ogol | 24 | 320 (30) | 770 | 0 | 1 / 6 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1996 | RSSSF + ogol | 27 | 217 (117) | 542 | 0 | 4 / 10 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1997 | RSSSF + ogol | 28 | 275 (245) | 820 | 0 | 6 / 4 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1997 | RSSSF + ogol | 28 | 275 (245) | 820 | 0 | 4 / 3 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1998 | RSSSF + ogol | 27 | 189 (189) | 487 | 0 | 6 / 1 | Juventude | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1999 | RSSSF + ogol | 30 | 226 (225) | 582 | 0 | 11 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2000 | RSSSF + ogol | 17 | 142 (142) | 410 | 0 | 4 / 3 | Caxias | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -109,23 +109,23 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2005 | RSSSF + ogol | 18 | 116 (116) | 318 | 318 | 5 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2006 | RSSSF + ogol | 18 | 116 (116) | 337 | 0 | 6 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2007 | RSSSF + ogol | 18 | 152 (152) | 428 | 0 | 5 / 2 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2008 | RSSSF + ogol | 16 | 126 (126) | 376 | 0 | 6 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2009 | RSSSF + ogol | 16 | 134 (134) | 407 | 404 | 4 / 3 | Internacional | RSSSF (classificação geral publicada) |
-| 2010 | RSSSF + ogol | 16 | 136 (136) | 450 | 0 | 8 / 2 | Grêmio | RSSSF (classificação geral publicada) |
+| 2008 | RSSSF + ogol | 16 | 126 (126) | 376 | 0 | 4 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2009 | RSSSF + ogol | 16 | 134 (134) | 407 | 404 | 3 / 2 | Internacional | RSSSF (classificação geral publicada) |
+| 2010 | RSSSF + ogol | 16 | 136 (136) | 450 | 0 | 4 / 2 | Grêmio | RSSSF (classificação geral publicada) |
 | 2011 | RSSSF + ogol | 16 | 135 (136) | 408 | 389 | 4 / 1 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2012 | RSSSF + ogol | 16 | 136 (136) | 364 | 153 | 6 / 1 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2013 | RSSSF + ogol | 16 | 134 (134) | 285 | 112 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2014 | RSSSF + ogol | 16 | 128 (128) | 311 | 308 | 2 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2015 | RSSSF + ogol | 16 | 130 (130) | 268 | 0 | 3 / 0 | Internacional | RSSSF (classificação geral publicada) |
-| 2016 | RSSSF + ogol | 14 | 101 (101) | 255 | 251 | 3 / 0 | Internacional | RSSSF (classificação geral publicada) |
+| 2015 | RSSSF + ogol | 16 | 130 (130) | 268 | 0 | 2 / 0 | Internacional | RSSSF (classificação geral publicada) |
+| 2016 | RSSSF + ogol | 14 | 101 (101) | 255 | 251 | 2 / 0 | Internacional | RSSSF (classificação geral publicada) |
 | 2017 | RSSSF + ogol | 12 | 80 (80) | 168 | 168 | 8 / 0 | Novo Hamburgo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2018 | RSSSF + ogol | 12 | 80 (80) | 174 | 169 | 8 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2019 | RSSSF + ogol | 12 | 80 (80) | 179 | 174 | 8 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2020 | RSSSF + ogol | 12 | 74 (74) | 162 | 157 | 5 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2021 | RSSSF + ogol | 12 | 72 (72) | 180 | 173 | 2 / 0 | Grêmio | RSSSF (classificação geral publicada) |
 | 2022 | RSSSF + ogol | 12 | 72 (72) | 149 | 0 | 2 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2023 | RSSSF + ogol | 12 | 72 (72) | 158 | 158 | 3 / 0 | Grêmio | RSSSF (classificação geral publicada) |
-| 2024 | RSSSF + ogol | 12 | 76 (76) | 165 | 155 | 2 / 1 | Grêmio | RSSSF (classificação geral publicada) |
+| 2023 | RSSSF + ogol | 12 | 72 (72) | 158 | 158 | 2 / 0 | Grêmio | RSSSF (classificação geral publicada) |
+| 2024 | RSSSF + ogol | 12 | 76 (76) | 165 | 155 | 1 / 1 | Grêmio | RSSSF (classificação geral publicada) |
 | 2025 | ogol | 12 | 72 (72) | 165 | 0 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2026 | ogol | 12 | 64 (64) | 146 | 0 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 
@@ -2506,7 +2506,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 1997
 
 - tabela publicada x jogos — Primeira fase / Grupo A: Grêmio tabela [13, 2, 4, 7, 8, 26] jogos [13, 9, 3, 1, 31, 9] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Primeira fase / Grupo A: Grêmio tabela [13, 2, 4, 7, 8, 26] jogos [13, 9, 3, 1, 31, 9] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / Grupo 1: Novo Hamburgo tabela [12, 2, 3, 7, 10, 18] jogos [12, 2, 3, 7, 10, 19] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / Grupo 1: 14 de Julho tabela [12, 1, 3, 8, 8, 29] jogos [12, 1, 3, 8, 8, 28] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Torneio de rebaixamento / -: GA Guarany tabela [10, 3, 3, 4, 16, 16] jogos [9, 2, 3, 4, 13, 15] — a tabela conta 10 jogos e as fontes trazem 9
@@ -2649,8 +2648,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2009
 
 - tabela publicada x jogos — 1º Turno / Grupo 2: São Luiz tabela [8, 3, 2, 3, 8, 7] jogos [8, 3, 2, 3, 6, 7] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — 2º Turno / Grupo 2: Caxias tabela [7, 3, 2, 2, 15, 10] jogos [7, 3, 2, 2, 16, 10] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — 2º Turno / Grupo 2: São Luiz tabela [7, 1, 1, 5, 10, 17] jogos [7, 1, 1, 5, 5, 9] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — 2º Turno / Grupo 2: Caxias tabela [7, 3, 2, 2, 15, 10] jogos [7, 3, 2, 2, 16, 10] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — 2º Turno / Grupo 2: São Luiz tabela [7, 1, 1, 5, 10, 17] jogos [7, 1, 1, 5, 5, 9] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - placar corrigido pelo ogol — Internacional x Avenida (2009-04-02): RSSSF 4-0, ogol 3-0; fica o do ogol, que fecha com a tabela publicada

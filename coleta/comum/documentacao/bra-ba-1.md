@@ -6,9 +6,9 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 - **Edições:** 122, de 1905 a 2026; sem nenhum jogo: 1938, 1971, 1974, 1982.
 - **Jogos:** 8635; **gols:** 24430; **gols com autor:** 3170 (13%); **cartões:** 0.
-- **Clubes:** 82; **artilheiros:** 61 temporadas com artilheiro (69 linhas, com empates).
+- **Clubes:** 82; **artilheiros:** 60 temporadas com artilheiro (68 linhas, com empates).
 - **Classificação final:** 118 temporadas; **rodada a rodada:** 18 temporadas.
-- **Tabelas publicadas guardadas para conferência:** 1915 linhas.
+- **Tabelas publicadas guardadas para conferência:** 1825 linhas.
 - **No banco (`db/futebol.db`):** sim (122 edições, 8610 jogos).
 - **Observação da competição:** 1ª divisão da Bahia, de 1905 a 2026. Títulos divididos em 1938 (Bahia e Botafogo) e 1999 (Bahia e Vitória). Edições sem página da RSSSF e sem jogos no ogol entram só com campeão e vice.
 
@@ -22,7 +22,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 244 tabelas fecham com os jogos e 99 divergem (cada divergência é explicada no relatório, na temporada).
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 231 tabelas fecham com os jogos e 94 divergem (cada divergência é explicada no relatório, na temporada).
 - Temporadas com alguma tabela divergente: 1906, 1908, 1911, 1912, 1914, 1920, 1921, 1942, 1943, 1945, 1948, 1949, 1951, 1953, 1959, 1960, 1964, 1967, 1968, 1973, 1975, 1976, 1977, 1983, 1984, 1985, 1986, 1988, 1995, 1999, 2000, 2002, 2004, 2005, 2006, 2007, 2010, 2018.
 - Temporadas sem tabela para conferir: 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1938, 1950, 1954, 1956, 1961, 1962, 1963, 1969, 1970, 1971, 1974, 1980, 1981, 1982, 1987, 1990, 1991, 1992, 1994, 1996, 2022, 2026.
 - Temporadas com menos jogos do que o ogol: 2025 (50 de 51).

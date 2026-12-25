@@ -8,7 +8,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 - **Jogos:** 9329; **gols:** 29239; **gols com autor:** 2269 (8%); **cartões:** 0.
 - **Clubes:** 71; **artilheiros:** 89 temporadas com artilheiro (95 linhas, com empates).
 - **Classificação final:** 112 temporadas; **rodada a rodada:** 28 temporadas.
-- **Tabelas publicadas guardadas para conferência:** 2188 linhas.
+- **Tabelas publicadas guardadas para conferência:** 2067 linhas.
 - **No banco (`db/futebol.db`):** sim (112 edições, 9314 jogos).
 - **Observação da competição:** 1ª divisão de Pernambuco, de 1915 a 2026, disputada sem interrupção. Edições sem página da RSSSF e sem jogos no ogol entram só com campeão e vice.
 
@@ -22,7 +22,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 245 tabelas fecham com os jogos e 100 divergem (cada divergência é explicada no relatório, na temporada).
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 230 tabelas fecham com os jogos e 96 divergem (cada divergência é explicada no relatório, na temporada).
 - Temporadas com alguma tabela divergente: 1921, 1923, 1924, 1925, 1926, 1929, 1937, 1940, 1941, 1944, 1946, 1950, 1952, 1953, 1954, 1955, 1961, 1964, 1968, 1971, 1972, 1975, 1977, 1978, 1979, 1980, 1981, 1983, 1985, 1986, 1989, 1994, 1999, 2000, 2003, 2004, 2008, 2012, 2013, 2016, 2021, 2022.
 - Temporadas sem tabela para conferir: 1974, 1976, 1982, 1984, 1987, 1990, 1991, 1992, 1993, 1996, 1997, 1998.
 - Temporadas com menos jogos do que o ogol: nenhuma.

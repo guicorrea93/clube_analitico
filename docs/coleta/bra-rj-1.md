@@ -121,35 +121,35 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 | 1993 | RSSSF + ogol | 24 | 266 (135) | 557 | 1 | 3 / 1 | Vasco | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1994 | RSSSF + ogol | 12 | 79 (79) | 179 | 0 | 3 / 0 | Vasco | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1995 | RSSSF + ogol | 17 | 170 (169) | 447 | 5 | 6 / 1 | Fluminense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1996 | RSSSF + ogol | 12 | 132 (132) | 344 | 0 | 4 / 0 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1997 | RSSSF + ogol | 12 | 113 (112) | 293 | 1 | 3 / 4 | Botafogo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1996 | RSSSF + ogol | 12 | 132 (132) | 344 | 0 | 2 / 0 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1997 | RSSSF + ogol | 12 | 113 (112) | 293 | 1 | 1 / 3 | Botafogo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1998 | RSSSF + ogol | 12 | 85 (56) | 219 | 0 | 0 / 3 | Vasco | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1999 | RSSSF + ogol | 13 | 112 (92) | 290 | 3 | 4 / 2 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2000 | RSSSF + ogol | 14 | 153 (113) | 454 | 3 | 8 / 1 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2001 | RSSSF + ogol | 16 | 131 (101) | 397 | 0 | 5 / 1 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1999 | RSSSF + ogol | 13 | 112 (92) | 290 | 3 | 2 / 2 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2000 | RSSSF + ogol | 14 | 153 (113) | 454 | 3 | 4 / 1 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2001 | RSSSF + ogol | 16 | 131 (101) | 397 | 0 | 4 / 1 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2002 | RSSSF + ogol | 12 | 148 (146) | 468 | 0 | 4 / 1 | Fluminense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2003 | RSSSF + ogol | 12 | 72 (72) | 193 | 147 | 0 / 2 | Vasco | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2004 | RSSSF + ogol | 12 | 74 (74) | 206 | 41 | 5 / 1 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2005 | RSSSF + ogol | 12 | 75 (74) | 219 | 19 | 4 / 1 | Fluminense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2006 | RSSSF + ogol | 12 | 74 (74) | 248 | 0 | 3 / 2 | Botafogo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2007 | RSSSF + ogol | 12 | 76 (76) | 266 | 0 | 4 / 2 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2008 | RSSSF + ogol | 16 | 128 (128) | 421 | 0 | 9 / 0 | Flamengo | RSSSF (classificação geral publicada) |
-| 2009 | RSSSF + ogol | 16 | 128 (128) | 393 | 0 | 8 / 1 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2010 | RSSSF + ogol | 16 | 132 (132) | 403 | 399 | 2 / 8 | Botafogo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2011 | RSSSF + ogol | 16 | 126 (132) | 367 | 358 | 4 / 5 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2012 | RSSSF + ogol | 16 | 128 (134) | 369 | 361 | 6 / 5 | Fluminense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2013 | RSSSF + ogol | 16 | 126 (126) | 323 | 0 | 8 / 1 | Botafogo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2008 | RSSSF + ogol | 16 | 128 (128) | 421 | 0 | 5 / 0 | Flamengo | RSSSF (classificação geral publicada) |
+| 2009 | RSSSF + ogol | 16 | 128 (128) | 393 | 0 | 4 / 1 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2010 | RSSSF + ogol | 16 | 132 (132) | 403 | 399 | 1 / 5 | Botafogo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2011 | RSSSF + ogol | 16 | 126 (132) | 367 | 358 | 2 / 3 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2012 | RSSSF + ogol | 16 | 128 (134) | 369 | 361 | 3 / 3 | Fluminense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2013 | RSSSF + ogol | 16 | 126 (126) | 323 | 0 | 4 / 1 | Botafogo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2014 | RSSSF + ogol | 16 | 126 (126) | 340 | 340 | 2 / 0 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2015 | RSSSF + ogol | 16 | 128 (128) | 324 | 318 | 4 / 0 | Vasco | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2016 | RSSSF + ogol | 16 | 127 (127) | 314 | 0 | 9 / 0 | Vasco | RSSSF (classificação geral publicada) |
+| 2016 | RSSSF + ogol | 16 | 127 (127) | 314 | 0 | 6 / 0 | Vasco | RSSSF (classificação geral publicada) |
 | 2017 | RSSSF + ogol | 16 | 109 (109) | 287 | 287 | 6 / 0 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2018 | RSSSF + ogol | 16 | 103 (103) | 270 | 126 | 0 / 0 | Botafogo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2019 | RSSSF + ogol | 16 | 103 (103) | 231 | 214 | 6 / 0 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2020 | RSSSF + ogol | 16 | 107 (107) | 253 | 198 | 0 / 0 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2021 | RSSSF + ogol | 17 | 108 (108) | 283 | 0 | 6 / 0 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2021 | RSSSF + ogol | 17 | 108 (108) | 283 | 0 | 3 / 0 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2022 | RSSSF + ogol | 12 | 78 (78) | 189 | 0 | 2 / 2 | Fluminense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2023 | RSSSF + ogol | 12 | 78 (78) | 198 | 197 | 7 / 0 | Fluminense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2024 | RSSSF + ogol | 12 | 78 (78) | 200 | 0 | 2 / 1 | Flamengo | RSSSF (classificação geral publicada) |
+| 2024 | RSSSF + ogol | 12 | 78 (78) | 200 | 0 | 1 / 1 | Flamengo | RSSSF (classificação geral publicada) |
 | 2025 | ogol | 12 | 78 (78) | 170 | 0 | 0 / 0 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2026 | ogol | 12 | 62 (62) | 159 | 0 | 0 / 0 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 
@@ -2430,9 +2430,6 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 - tabela publicada x jogos — Terceira fase / -: Vasco tabela [5, 3, 2, 0, 10, 3] jogos [5, 3, 2, 0, 9, 3] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Terceira fase / -: Americano-RJ tabela [5, 2, 2, 1, 5, 4] jogos [5, 2, 2, 1, 4, 4] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Terceira fase / -: Flamengo tabela [5, 1, 1, 3, 2, 5] jogos [5, 1, 1, 3, 2, 3] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Terceira fase / -: Vasco tabela [5, 3, 2, 0, 10, 3] jogos [5, 3, 2, 0, 9, 3] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Terceira fase / -: Americano-RJ tabela [5, 2, 2, 1, 5, 4] jogos [5, 2, 2, 1, 4, 4] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Terceira fase / -: Flamengo tabela [5, 1, 1, 3, 2, 5] jogos [5, 1, 1, 3, 2, 3] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Final / -: Botafogo tabela [2, 1, 0, 1, 1, 1] jogos [3, 2, 0, 1, 2, 1] — a tabela conta 2 jogos e as fontes trazem 3
 - tabela publicada x jogos — Final / -: Vasco tabela [2, 1, 0, 1, 1, 1] jogos [3, 1, 0, 2, 1, 2] — a tabela conta 2 jogos e as fontes trazem 3
 - mando invertido no ogol — RSSSF América-RJ 1-1 Olaria, ogol Olaria 1-1 América-RJ (1997-01-11); fica a RSSSF
@@ -2761,10 +2758,7 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 ### 2010
 
 - tabela publicada x jogos — 1º Turno / Grupo A: Olaria tabela [7, 3, 3, 1, 12, 8] jogos [7, 3, 3, 1, 14, 10] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — 1º Turno / Grupo A: Olaria tabela [7, 3, 3, 1, 12, 8] jogos [7, 3, 3, 1, 14, 10] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — 1º Turno / Grupo B: América-RJ tabela [7, 3, 1, 3, 13, 12] jogos [7, 3, 1, 3, 13, 11] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — 1º Turno / Grupo B: América-RJ tabela [7, 3, 1, 3, 13, 12] jogos [7, 3, 1, 3, 13, 11] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — 2º Turno / Grupo A: Fluminense tabela [8, 6, 1, 1, 19, 8] jogos [8, 6, 1, 1, 19, 9] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — 2º Turno / Grupo A: Fluminense tabela [8, 6, 1, 1, 19, 8] jogos [8, 6, 1, 1, 19, 9] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Torneio de rebaixamento / -: Resende tabela [4, 0, 3, 1, 4, 5] jogos [4, 0, 3, 1, 3, 4] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase final / -: Botafogo tabela [15, 11, 2, 2, 35, 22] jogos [19, 15, 2, 2, 44, 26] — a tabela conta 15 jogos e as fontes trazem 19
@@ -2779,11 +2773,6 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 
 ### 2011
 
-- tabela publicada x jogos — 2º Turno / Grupo A: Resende tabela [8, 2, 2, 4, 12, 12] jogos [8, 2, 2, 4, 11, 12] — placar diverge entre RSSSF e ogol em Resende x Macaé (4-2 x 5-2) e nenhuma das versões fecha com a tabela; fica a RSSSF
-- tabela publicada x jogos — 2º Turno / Grupo A: América-RJ tabela [8, 1, 1, 6, 7, 15] jogos [8, 1, 1, 6, 6, 14] — placar diverge entre RSSSF e ogol em América-RJ x Duque de Caxias (0-1 x 1-2) e nenhuma das versões fecha com a tabela; fica a RSSSF
-- tabela publicada x jogos — 2º Turno / Grupo B: Madureira tabela [8, 4, 1, 3, 16, 15] jogos [8, 3, 2, 3, 16, 15] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — 2º Turno / Grupo B: Duque de Caxias tabela [8, 3, 2, 3, 10, 14] jogos [8, 3, 2, 3, 9, 13] — placar diverge entre RSSSF e ogol em América-RJ x Duque de Caxias (0-1 x 1-2) e nenhuma das versões fecha com a tabela; fica a RSSSF
-- tabela publicada x jogos — 2º Turno / Grupo B: Macaé tabela [8, 2, 2, 4, 11, 14] jogos [8, 2, 2, 4, 11, 13] — placar diverge entre RSSSF e ogol em Resende x Macaé (4-2 x 5-2) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - tabela publicada x jogos — 2º Turno / Grupo A: Resende tabela [8, 2, 2, 4, 12, 12] jogos [8, 2, 2, 4, 11, 12] — placar diverge entre RSSSF e ogol em Resende x Macaé (4-2 x 5-2) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - tabela publicada x jogos — 2º Turno / Grupo A: América-RJ tabela [8, 1, 1, 6, 7, 15] jogos [8, 1, 1, 6, 6, 14] — placar diverge entre RSSSF e ogol em América-RJ x Duque de Caxias (0-1 x 1-2) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - tabela publicada x jogos — 2º Turno / Grupo B: Madureira tabela [8, 4, 1, 3, 16, 15] jogos [8, 3, 2, 3, 16, 15] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
@@ -2813,8 +2802,6 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 
 ### 2012
 
-- tabela publicada x jogos — 2º Turno / Grupo A: Madureira tabela [8, 3, 1, 4, 11, 12] jogos [8, 3, 1, 4, 11, 13] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — 2º Turno / Grupo B: Vasco tabela [8, 4, 2, 2, 16, 10] jogos [8, 4, 2, 2, 17, 10] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — 2º Turno / Grupo A: Madureira tabela [8, 3, 1, 4, 11, 12] jogos [8, 3, 1, 4, 11, 13] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — 2º Turno / Grupo B: Vasco tabela [8, 4, 2, 2, 16, 10] jogos [8, 4, 2, 2, 17, 10] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Final / -: Fluminense tabela [15, 8, 2, 5, 30, 17] jogos [19, 11, 3, 5, 39, 20] — a tabela conta 15 jogos e as fontes trazem 19

@@ -75,7 +75,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1993-0079,Moto Club,Bacabal,,,normal,RSSSF
 1993-0079,Moto Club,Bacabal,,,normal,RSSSF
 1993-0079,Moto Club,Bacabal,,,normal,RSSSF
-1993-0079,Moto Club,?,,,normal,RSSSF
+1993-0079,Moto Club,,,,normal,RSSSF
 1993-0081,Sampaio Corrêa,Izoni,,,normal,RSSSF
 1993-0084,Sampaio Corrêa,Alencar,,,normal,RSSSF
 1993-0084,Sampaio Corrêa,Alencar,,,normal,RSSSF
@@ -106,7 +106,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1993-0121,Caxiense,Louro,,,normal,RSSSF
 1993-0124,Moto Club,Lobinho,,,normal,RSSSF
 1993-0124,Moto Club,Fuzuê,,,normal,RSSSF
-1993-0124,Maranhão,?,,,normal,RSSSF
+1993-0124,Maranhão,,,,normal,RSSSF
 1993-0125,Americano-MA,Oliveira,,,normal,RSSSF
 1993-0125,Americano-MA,Cabeça,,,normal,RSSSF
 1993-0125,Sampaio Corrêa,Luís Carlos,,,normal,RSSSF
@@ -143,8 +143,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1993-0148,Maranhão,Luís Carlos,,,normal,RSSSF
 1993-0148,Maranhão,Luís Carlos,,,normal,RSSSF
 1993-0148,Maranhão,Bosco,,,normal,RSSSF
-1993-0148,Maranhão,?,,,normal,RSSSF
-1993-0148,Americano-MA,?,,,normal,RSSSF
+1993-0148,Maranhão,,,,normal,RSSSF
+1993-0148,Americano-MA,,,,normal,RSSSF
 1993-0149,Sampaio Corrêa,Ismael,,,normal,RSSSF
 1993-0150,Moto Club,Fuzuê,,,normal,RSSSF
 1993-0150,Maranhão,Jackson,,,normal,RSSSF
@@ -582,10 +582,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0034,Bacabal,Edinho,,,normal,RSSSF
 2003-0035,Santa Inês,Adão,,,normal,RSSSF
 2003-0035,Falcão,Catê,,,normal,RSSSF
-2003-0036,Bacabal,?,3,,normal,RSSSF
+2003-0036,Bacabal,,3,,normal,RSSSF
 2003-0036,Imperatriz,Fabinho,7,,normal,RSSSF
 2003-0036,Imperatriz,Roberto Maranhense,,,normal,RSSSF
-2003-0038,Bacabal,?,39,,normal,RSSSF
+2003-0038,Bacabal,,39,,normal,RSSSF
 2003-0038,Falcão,Galván,70,,normal,RSSSF
 2003-0039,Falcão,Hamilton,22,,normal,RSSSF
 2003-0039,Santa Inês,Adão,11,,normal,RSSSF
@@ -600,7 +600,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0044,Moto Club,Marcos Gaúcho,19,,normal,RSSSF
 2003-0044,Chapadinha,Edinho/PEN,,,normal,RSSSF
 2003-0045,São Bento-MA,Hilton,10,,normal,RSSSF
-2003-0045,São Bento-MA,?,32,,normal,RSSSF
+2003-0045,São Bento-MA,,32,,normal,RSSSF
 2003-0045,Maranhão,Mazinho,6,,normal,RSSSF
 2003-0046,Santa Inês,Piza,67,,normal,RSSSF
 2003-0046,Sampaio Corrêa,Magno,97,,normal,RSSSF
@@ -731,7 +731,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0090,Lago Verde,Miúdo,87,,normal,RSSSF
 2003-0090,São Bento-MA,Hilton,17,,penalti,RSSSF
 2003-0090,São Bento-MA,Hilton,27,,normal,RSSSF
-2003-0090,São Bento-MA,?,,,normal,RSSSF
+2003-0090,São Bento-MA,,,,normal,RSSSF
 2003-0091,Caxiense,Pantica,76,,normal,RSSSF
 2003-0091,Santa Inês,Clayton Maranhense,10,,normal,RSSSF
 2003-0092,Viana,Serginho,72,,penalti,RSSSF
@@ -820,7 +820,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0021,Moto Club,Válbson,25,,normal,RSSSF
 2004-0021,Moto Club,Paulo César,49,,penalti,RSSSF
 2004-0021,Moto Club,William,63,,normal,RSSSF
-2004-0021,Lago Verde,Bilica/OG,,,normal,RSSSF
+2004-0021,Lago Verde,Bilica,,,contra,RSSSF
 2004-0022,Chapadinha,Toinho Cortês,90,2,normal,RSSSF
 2004-0022,Viana,Soares,65,,normal,RSSSF
 2004-0022,Viana,Mael,85,,normal,RSSSF
@@ -1229,7 +1229,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0026,Moto Club,Lenílson,60,,falta,RSSSF
 2007-0026,Moto Club,Carlão,78,,normal,RSSSF
 2007-0026,Chapadinha,Evandro,15,,penalti,RSSSF
-2007-0027,Luminense,Ivan ?/,1,,normal,RSSSF
+2007-0027,Luminense,Ivan,1,,normal,RSSSF
 2007-0027,Moto Club,Gabriel,67,,penalti,RSSSF
 2007-0030,Chapadinha,Mimica,8,,normal,RSSSF
 2007-0030,Chapadinha,Tony,54,,normal,RSSSF
@@ -1253,7 +1253,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0035,Chapadinha,Curuca,,,normal,RSSSF
 2007-0035,Chapadinha,Arnaldo Carioca,,,normal,RSSSF
 2007-0036,Imperatriz,Douglas,49,,normal,RSSSF
-2007-0036,Imperatriz,?,,,normal,RSSSF
+2007-0036,Imperatriz,,,,normal,RSSSF
 2007-0036,Imperatriz,Jacaré,71,,falta,RSSSF
 2007-0036,Imperatriz,Rubsen,85,,normal,RSSSF
 2007-0036,Chapadinha,Cosme,12,,normal,RSSSF
@@ -1345,10 +1345,26 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0070,Maranhão,Lúcio,70,,normal,RSSSF
 2007-0070,Maranhão,Serginho,80,,normal,RSSSF
 2007-0070,Comerciário,Miúdo,53,,normal,RSSSF
+2007-0071,Imperatriz,Lindoval,61,,normal,RSSSF
+2007-0071,Imperatriz,Lindoval,65,,normal,RSSSF
+2007-0071,Imperatriz,Aelson,86,,normal,RSSSF
+2007-0071,Imperatriz,Leandro Mineiro(2),,,normal,RSSSF
+2007-0071,Imperatriz,Leandro Mineiro(2),59,,normal,RSSSF
+2007-0071,Americano-MA,Diego,20,,normal,RSSSF
+2007-0071,Americano-MA,Maurício,67,,normal,RSSSF
 2007-0072,Comerciário,Israel,33,,normal,RSSSF
 2007-0072,Nacional-MA,Carlinhos,72,,normal,RSSSF
 2007-0072,Nacional-MA,Willis,79,,normal,RSSSF
 2007-0072,Nacional-MA,Andrezinho,86,,normal,RSSSF
+2007-0073,Americano-MA,Ernandes,,,normal,RSSSF
+2007-0073,Americano-MA,Diego,,,normal,RSSSF
+2007-0073,Americano-MA,Clayton,,,normal,RSSSF
+2007-0073,Americano-MA,Matinha(2),,,normal,RSSSF
+2007-0073,Americano-MA,,,,normal,RSSSF
+2007-0073,Luminense,Ivo,,,normal,RSSSF
+2007-0073,Luminense,Kélson,,,normal,RSSSF
+2007-0073,Luminense,Maurício Pantera,,,normal,RSSSF
+2007-0073,Luminense,Jarbas,,,normal,RSSSF
 2007-0074,Bacabal,Élber,71,,normal,RSSSF
 2007-0074,Maranhão,Michel,90,4,normal,RSSSF
 2007-0075,Chapadinha,Cosme,,,normal,RSSSF
@@ -1361,6 +1377,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0079,Chapadinha,Clayton,76,,normal,RSSSF
 2007-0080,Nacional-MA,Andrezinho,84,,penalti,RSSSF
 2007-0080,Sampaio Corrêa,Cláudio André,69,,normal,RSSSF
+2007-0081,Nacional-MA,Andrezinho,,,normal,RSSSF
+2007-0081,Imperatriz,Jacaré,,,normal,RSSSF
+2007-0081,Imperatriz,Rubsen(2),,,normal,RSSSF
+2007-0081,Imperatriz,,,,normal,RSSSF
 2007-0083,Americano-MA,Maurício,86,,normal,RSSSF
 2007-0083,Maranhão,Lúcio,3,,normal,RSSSF
 2007-0083,Maranhão,Lúcio,7,,normal,RSSSF
@@ -1817,7 +1837,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0055,São José-MA,Kaka,87,,penalti,RSSSF
 2009-0055,Sampaio Corrêa,Tico Mineiro,62,,penalti,RSSSF
 2009-0056,JV Lideral,Cosme,82,,penalti,RSSSF
-2009-0056,Sampaio Corrêa,Daniel Menezes/OG,17,,normal,RSSSF
+2009-0056,Sampaio Corrêa,Daniel Menezes,17,,contra,RSSSF
 2009-0057,Sampaio Corrêa,Tico Mineiro,8,,penalti,RSSSF
 2009-0057,Sampaio Corrêa,Tico Mineiro,58,,penalti,RSSSF
 2009-0057,Sampaio Corrêa,Joildo,38,,normal,RSSSF
@@ -1911,7 +1931,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0034,Sampaio Corrêa,Lucas.,90,5,normal,RSSSF
 2010-0035,Sampaio Corrêa,Elanardo,,,normal,RSSSF
 2010-0035,Luminense,Dacha,42,,normal,RSSSF
-2010-0035,Luminense,Quirino ?f,,,normal,RSSSF
+2010-0035,Luminense,Quirino,,,falta,RSSSF
 2010-0038,Viana,Didi Cearense,85,,normal,RSSSF
 2010-0039,IAPE,Robson,10,,normal,RSSSF
 2010-0039,IAPE,Paulo César,72,,normal,RSSSF

@@ -1,5 +1,5 @@
 partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
-1923-0026,Fortaleza,Nov ??,,,normal,RSSSF
+1923-0026,Fortaleza,Nov,,,normal,RSSSF
 1974-0018,Ceará,Reinaldo,10,,normal,RSSSF
 1974-0018,Ceará,Reinaldo,89,,normal,RSSSF
 1974-0018,Tiradentes-CE,Ramos,71,,normal,RSSSF
@@ -59,6 +59,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1974-0120,Fortaleza,Geraldo,29,,contra,RSSSF
 1974-0120,Ceará,Ivanildo,52,,normal,RSSSF
 1974-0120,Ceará,Ivanildo,82,,normal,RSSSF
+2000-0085,Guarany,*,1,,normal,RSSSF
+2000-0085,Guarany,resumed in Apr,17,,normal,RSSSF
 2002-0001,Boa Viagem,Rogério,77,,normal,RSSSF
 2002-0001,Boa Viagem,Airton,92,,normal,RSSSF
 2002-0002,Limoeiro,Fred,,,normal,RSSSF
@@ -2611,7 +2613,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0020,Maracanã,Dudu,47,,normal,RSSSF
 2022-0021,Maracanã,Lucão,10,,normal,RSSSF
 2022-0021,Maracanã,Nael,77,,normal,RSSSF
-2022-0021,Icasa,Nanin/OG,12,,normal,RSSSF
+2022-0021,Icasa,Nanin,12,,contra,RSSSF
 2022-0021,Icasa,Gustavo,15,,normal,RSSSF
 2022-0021,Icasa,Gustavo,51,,normal,RSSSF
 2022-0022,Atlético Cearense,Maicon,66,,normal,RSSSF
@@ -2619,7 +2621,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0023,Pacajus,Adilson Canga,81,,normal,RSSSF
 2022-0023,Ferroviário-CE,Édson Cariús,45,2,normal,RSSSF
 2022-0023,Ferroviário-CE,Roni,46,,normal,RSSSF
-2022-0023,Ferroviário-CE,Édson/OG,66,,normal,RSSSF
+2022-0023,Ferroviário-CE,Édson,66,,contra,RSSSF
 2022-0023,Ferroviário-CE,André Baumer,75,,normal,RSSSF
 2022-0024,Iguatu,Otacilio Marcos,88,,normal,RSSSF
 2022-0024,Caucaia,Vanderlan,59,,normal,RSSSF

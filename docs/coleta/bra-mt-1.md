@@ -20,21 +20,21 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 | Ano | Fontes | Clubes | Jogos (ogol) | Gols | Gols c/ autor | Tabelas ok / div. | Campeão | Classificação |
 |---|---|---|---|---|---|---|---|---|
-| 1936 | RSSSF | 7 | 21 (0) | 62 | 0 | 2 / 0 | Comércio-MT | RSSSF (classificação geral publicada) |
-| 1937 | RSSSF | 7 | 40 (0) | 190 | 0 | 2 / 0 | Mixto | RSSSF (classificação geral publicada) |
-| 1938 | RSSSF | 2 | 2 (0) | 4 | 0 | 2 / 0 | Americano-MT | RSSSF (classificação geral publicada) |
-| 1941 | RSSSF | 4 | 12 (0) | 56 | 0 | 2 / 0 | Americano-MT | RSSSF (classificação geral publicada) |
-| 1942 | RSSSF | 5 | 15 (0) | 68 | 0 | 0 / 2 | Americano-MT | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1943 | RSSSF | 5 | 30 (0) | 162 | 22 | 2 / 0 | Paulistano-MT | RSSSF (classificação geral publicada) |
+| 1936 | RSSSF | 7 | 21 (0) | 62 | 0 | 1 / 0 | Comércio-MT | RSSSF (classificação geral publicada) |
+| 1937 | RSSSF | 7 | 40 (0) | 190 | 0 | 1 / 0 | Mixto | RSSSF (classificação geral publicada) |
+| 1938 | RSSSF | 2 | 2 (0) | 4 | 0 | 1 / 0 | Americano-MT | RSSSF (classificação geral publicada) |
+| 1941 | RSSSF | 4 | 12 (0) | 56 | 0 | 1 / 0 | Americano-MT | RSSSF (classificação geral publicada) |
+| 1942 | RSSSF | 5 | 15 (0) | 68 | 0 | 0 / 1 | Americano-MT | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1943 | RSSSF | 5 | 30 (0) | 162 | 22 | 1 / 0 | Paulistano-MT | RSSSF (classificação geral publicada) |
 | 1944 | RSSSF | 4 | 6 (0) | 22 | 0 | 1 / 0 | ? | RSSSF (classificação geral publicada) |
-| 1945 | RSSSF | 4 | 9 (0) | 39 | 0 | 2 / 0 | Mixto | RSSSF (classificação geral publicada) |
-| 1947 | RSSSF | 5 | 20 (0) | 99 | 0 | 2 / 0 | Mixto | RSSSF (classificação geral publicada) |
-| 1948 | RSSSF | 5 | 17 (0) | 113 | 0 | 2 / 0 | Mixto | RSSSF (classificação geral publicada) |
-| 1949 | RSSSF | 6 | 30 (0) | 157 | 0 | 2 / 0 | Mixto | RSSSF (classificação geral publicada) |
-| 1950 | RSSSF | 6 | 30 (0) | 159 | 0 | 2 / 0 | Paulistano-MT | RSSSF (classificação geral publicada) |
-| 1951 | RSSSF | 4 | 18 (0) | 95 | 0 | 2 / 0 | Mixto | RSSSF (classificação geral publicada) |
+| 1945 | RSSSF | 4 | 9 (0) | 39 | 0 | 1 / 0 | Mixto | RSSSF (classificação geral publicada) |
+| 1947 | RSSSF | 5 | 20 (0) | 99 | 0 | 1 / 0 | Mixto | RSSSF (classificação geral publicada) |
+| 1948 | RSSSF | 5 | 17 (0) | 113 | 0 | 1 / 0 | Mixto | RSSSF (classificação geral publicada) |
+| 1949 | RSSSF | 6 | 30 (0) | 157 | 0 | 1 / 0 | Mixto | RSSSF (classificação geral publicada) |
+| 1950 | RSSSF | 6 | 30 (0) | 159 | 0 | 1 / 0 | Paulistano-MT | RSSSF (classificação geral publicada) |
+| 1951 | RSSSF | 4 | 18 (0) | 95 | 0 | 1 / 0 | Mixto | RSSSF (classificação geral publicada) |
 | 1952 | RSSSF | 5 | 20 (0) | 70 | 0 | 1 / 0 | Mixto | RSSSF (classificação geral publicada) |
-| 1953 | RSSSF | 5 | 20 (0) | 80 | 0 | 0 / 2 | Mixto | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1953 | RSSSF | 5 | 20 (0) | 80 | 0 | 0 / 1 | Mixto | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1954 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1955 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1956 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
@@ -60,8 +60,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1976 | RSSSF | 10 | 16 (0) | 39 | 0 | 0 / 1 | Operário-MS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1977 | RSSSF | 9 | 102 (0) | 263 | 0 | 1 / 1 | Operário-MS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1978 | RSSSF | 9 | 102 (0) | 273 | 0 | 2 / 0 | Operário-MS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1979 | RSSSF | 7 | 59 (0) | 131 | 128 | 8 / 2 | Mixto | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1980 | RSSSF | 7 | 73 (0) | 186 | 3 | 8 / 1 | Mixto | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1979 | RSSSF | 7 | 59 (0) | 131 | 128 | 5 / 1 | Mixto | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1980 | RSSSF | 7 | 73 (0) | 186 | 3 | 6 / 1 | Mixto | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1981 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1982 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1983 | RSSSF | 7 | 54 (0) | 109 | 0 | 2 / 0 | CEOV Operário | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -71,11 +71,11 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1987 | RSSSF | 8 | 68 (0) | 140 | 0 | 5 / 0 | CEOV Operário | RSSSF (classificação geral publicada) |
 | 1988 | RSSSF | 9 | 69 (0) | 113 | 0 | 0 / 2 | Mixto | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1989 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1990 | RSSSF | 12 | 116 (0) | 260 | 0 | 7 / 4 | Sinop | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1990 | RSSSF | 12 | 116 (0) | 260 | 0 | 3 / 4 | Sinop | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1991 | RSSSF | 12 | 138 (0) | 294 | 0 | 4 / 2 | Dom Bosco-MT | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1992 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1993 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1994 | RSSSF | 14 | 124 (0) | 270 | 0 | 2 / 7 | CEOV Operário | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1994 | RSSSF | 14 | 124 (0) | 270 | 0 | 1 / 4 | CEOV Operário | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1995 | RSSSF | 10 | 99 (0) | 241 | 0 | 2 / 0 | CEOV Operário | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1996 | RSSSF | 9 | 67 (0) | 160 | 0 | 3 / 2 | Mixto | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1997 | RSSSF | 8 | 62 (0) | 164 | 0 | 2 / 0 | EC Operário-MT | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -85,15 +85,15 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2001 | RSSSF | 10 | 83 (0) | 232 | 0 | 0 / 2 | Juventude-MT | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2002 | RSSSF + ogol | 12 | 54 (8) | 161 | 0 | 0 / 2 | EC Operário-MT | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2003 | RSSSF + ogol | 12 | 72 (72) | 229 | 0 | 2 / 1 | Cuiabá | RSSSF (classificação geral publicada) |
-| 2004 | RSSSF + ogol | 15 | 142 (140) | 430 | 385 | 0 / 7 | Cuiabá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2004 | RSSSF + ogol | 15 | 142 (140) | 430 | 380 | 0 / 7 | Cuiabá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2005 | RSSSF + ogol | 14 | 115 (115) | 377 | 238 | 2 / 4 | Vila Aurora | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2006 | RSSSF + ogol | 12 | 116 (115) | 323 | 0 | 3 / 3 | Operário-MT | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2007 | RSSSF + ogol | 12 | 112 (112) | 321 | 0 | 8 / 7 | Cacerense | RSSSF (classificação geral publicada) |
-| 2008 | RSSSF + ogol | 20 | 150 (150) | 467 | 0 | 18 / 1 | Mixto | RSSSF (classificação geral publicada) |
-| 2009 | RSSSF + ogol | 16 | 135 (135) | 386 | 0 | 4 / 5 | Luverdense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2010 | RSSSF + ogol | 15 | 112 (112) | 364 | 0 | 5 / 0 | União-MT | RSSSF (classificação geral publicada) |
+| 2007 | RSSSF + ogol | 12 | 112 (112) | 321 | 0 | 4 / 4 | Cacerense | RSSSF (classificação geral publicada) |
+| 2008 | RSSSF + ogol | 20 | 150 (150) | 467 | 0 | 9 / 1 | Mixto | RSSSF (classificação geral publicada) |
+| 2009 | RSSSF + ogol | 16 | 135 (135) | 386 | 0 | 2 / 3 | Luverdense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2010 | RSSSF + ogol | 15 | 112 (112) | 364 | 0 | 3 / 0 | União-MT | RSSSF (classificação geral publicada) |
 | 2011 | RSSSF + ogol | 12 | 74 (74) | 207 | 0 | 2 / 0 | Cuiabá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2012 | RSSSF + ogol | 10 | 96 (96) | 236 | 0 | 2 / 1 | Luverdense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2012 | RSSSF + ogol | 10 | 96 (96) | 236 | 0 | 1 / 1 | Luverdense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2013 | RSSSF + ogol | 9 | 78 (78) | 176 | 29 | 0 / 2 | Cuiabá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2014 | RSSSF + ogol | 9 | 46 (46) | 89 | 89 | 8 / 0 | Cuiabá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2015 | RSSSF + ogol | 10 | 64 (64) | 153 | 153 | 5 / 0 | Cuiabá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -102,9 +102,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2018 | RSSSF + ogol | 10 | 59 (59) | 154 | 154 | 7 / 1 | Cuiabá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2019 | RSSSF + ogol | 10 | 59 (59) | 140 | 118 | 7 / 1 | Cuiabá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2020 | RSSSF + ogol | 10 | 61 (61) | 148 | 148 | 9 / 0 | Nova Mutum | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2021 | RSSSF + ogol | 10 | 60 (60) | 154 | 139 | 2 / 0 | Cuiabá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2021 | RSSSF + ogol | 10 | 60 (60) | 154 | 139 | 1 / 0 | Cuiabá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2022 | RSSSF + ogol | 10 | 55 (55) | 137 | 127 | 6 / 0 | Cuiabá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2023 | RSSSF + ogol | 10 | 55 (55) | 133 | 125 | 4 / 0 | Cuiabá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2023 | RSSSF + ogol | 10 | 55 (55) | 133 | 125 | 2 / 0 | Cuiabá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2024 | ogol | 10 | 57 (57) | 140 | 0 | 0 / 0 | Cuiabá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2025 | ogol | 9 | 48 (48) | 112 | 0 | 0 / 0 | Primavera AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2026 | RSSSF + ogol | 10 | 53 (53) | 100 | 93 | 4 / 0 | Mixto | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -165,11 +165,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1942
 
-- tabela publicada x jogos — Fase única / -: Americano-MT tabela [7, 5, 1, 1, 19, 11] jogos [6, 4, 1, 1, 14, 9] — a tabela conta 7 jogos e as fontes trazem 6
-- tabela publicada x jogos — Fase única / -: Dom Bosco-MT tabela [7, 4, 0, 3, 20, 13] jogos [5, 2, 0, 3, 8, 11] — a tabela conta 7 jogos e as fontes trazem 5
-- tabela publicada x jogos — Fase única / -: Paulistano-MT tabela [8, 4, 0, 4, 22, 18] jogos [7, 3, 0, 4, 20, 18] — a tabela conta 8 jogos e as fontes trazem 7
-- tabela publicada x jogos — Fase única / -: Mixto tabela [8, 2, 4, 2, 20, 18] jogos [6, 2, 2, 2, 14, 12] — a tabela conta 8 jogos e as fontes trazem 6
-- tabela publicada x jogos — Fase única / -: Estado Novo tabela [7, 2, 1, 4, 13, 23] jogos [6, 2, 1, 3, 12, 18] — a tabela conta 7 jogos e as fontes trazem 6
 - tabela publicada x jogos — Fase única / -: Americano-MT tabela [7, 5, 1, 1, 19, 11] jogos [6, 4, 1, 1, 14, 9] — a tabela conta 7 jogos e as fontes trazem 6
 - tabela publicada x jogos — Fase única / -: Dom Bosco-MT tabela [7, 4, 0, 3, 20, 13] jogos [5, 2, 0, 3, 8, 11] — a tabela conta 7 jogos e as fontes trazem 5
 - tabela publicada x jogos — Fase única / -: Paulistano-MT tabela [8, 4, 0, 4, 22, 18] jogos [7, 3, 0, 4, 20, 18] — a tabela conta 8 jogos e as fontes trazem 7
@@ -294,8 +289,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1953
 
-- tabela publicada x jogos — Fase única / -: Atlético-MT tabela [8, 3, 2, 3, 13, 14] jogos [8, 2, 3, 3, 13, 14] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase única / -: Americano-MT tabela [8, 0, 1, 7, 4, 27] jogos [8, 0, 2, 6, 4, 27] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase única / -: Atlético-MT tabela [8, 3, 2, 3, 13, 14] jogos [8, 2, 3, 3, 13, 14] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase única / -: Americano-MT tabela [8, 0, 1, 7, 4, 27] jogos [8, 0, 2, 6, 4, 27] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Americano
@@ -435,7 +428,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1979
 
-- tabela publicada x jogos — Fase final / -: CEOV Operário tabela [6, 3, 3, 0, 8, 6] jogos [6, 2, 3, 1, 8, 6] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: CEOV Operário tabela [6, 3, 3, 0, 8, 6] jogos [6, 2, 3, 1, 8, 6] — há jogo do clube sem conferência no ogol
 - 1 tabelas da página com um jogo por clube (retrato parcial de mata-mata) ficam fora da conferência
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Dom Bosco
@@ -606,10 +598,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Primeira fase / Grupo A: Mixto tabela [12, 6, 3, 3, 15, 11] jogos [13, 6, 4, 3, 16, 12] — a tabela conta 12 jogos e as fontes trazem 13
 - tabela publicada x jogos — Primeira fase / Grupo A: Sorriso EC tabela [12, 6, 2, 4, 18, 13] jogos [12, 5, 3, 4, 18, 13] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Primeira fase / Grupo A: São José-MT tabela [12, 5, 3, 4, 13, 11] jogos [12, 5, 4, 3, 13, 11] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Primeira fase / Grupo A: Sorriso EC tabela [12, 6, 2, 4, 18, 13] jogos [12, 5, 3, 4, 18, 13] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Primeira fase / Grupo A: São José-MT tabela [12, 5, 3, 4, 13, 11] jogos [12, 5, 4, 3, 13, 11] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Segunda fase / -: Mixto tabela [8, 3, 2, 3, 7, 8] jogos [9, 3, 2, 4, 7, 10] — a tabela conta 8 jogos e as fontes trazem 9
-- tabela publicada x jogos — Segunda fase / -: Dom Bosco-MT tabela [8, 2, 4, 2, 7, 6] jogos [9, 3, 4, 2, 9, 6] — a tabela conta 8 jogos e as fontes trazem 9
 - tabela publicada x jogos — Segunda fase / -: Mixto tabela [8, 3, 2, 3, 7, 8] jogos [9, 3, 2, 4, 7, 10] — a tabela conta 8 jogos e as fontes trazem 9
 - tabela publicada x jogos — Segunda fase / -: Dom Bosco-MT tabela [8, 2, 4, 2, 7, 6] jogos [9, 3, 4, 2, 9, 6] — a tabela conta 8 jogos e as fontes trazem 9
 - tabela publicada x jogos — Fase final / -: CEOV Operário tabela [25, 16, 5, 4, 47, 21] jogos [25, 15, 6, 4, 47, 21] — há jogo do clube sem conferência no ogol
@@ -906,9 +894,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2007
 
 - tabela publicada x jogos — Segunda fase / -: Barra do Garças tabela [6, 2, 1, 3, 8, 9] jogos [6, 2, 1, 3, 9, 10] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Segunda fase / -: Barra do Garças tabela [6, 2, 1, 3, 8, 9] jogos [6, 2, 1, 3, 9, 10] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Repescagem / -: Sorriso EC tabela [6, 3, 0, 3, 13, 21] jogos [8, 3, 0, 5, 14, 27] — a tabela conta 6 jogos e as fontes trazem 8
-- tabela publicada x jogos — Repescagem / -: União-MT tabela [6, 4, 2, 0, 19, 4] jogos [8, 6, 2, 0, 25, 5] — a tabela conta 6 jogos e as fontes trazem 8
 - tabela publicada x jogos — Repescagem / -: Sorriso EC tabela [6, 3, 0, 3, 13, 21] jogos [8, 3, 0, 5, 14, 27] — a tabela conta 6 jogos e as fontes trazem 8
 - tabela publicada x jogos — Repescagem / -: União-MT tabela [6, 4, 2, 0, 19, 4] jogos [8, 6, 2, 0, 25, 5] — a tabela conta 6 jogos e as fontes trazem 8
 - tabela publicada x jogos — Fase final / -: Barra do Garças tabela [16, 5, 5, 6, 22, 21] jogos [16, 5, 5, 6, 23, 22] — há jogo do clube sem conferência no ogol
@@ -948,15 +933,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Primeira fase / Grupo B: Rondonópolis tabela [12, 3, 4, 5, 17, 20] jogos [13, 3, 4, 6, 17, 22] — a tabela conta 12 jogos e as fontes trazem 13
 - tabela publicada x jogos — Primeira fase / Grupo B: Cáceres tabela [12, 2, 3, 7, 13, 22] jogos [13, 3, 3, 7, 15, 23] — a tabela conta 12 jogos e as fontes trazem 13
 - tabela publicada x jogos — Primeira fase / Grupo B: Cacerense tabela [12, 1, 4, 7, 9, 23] jogos [13, 1, 4, 8, 9, 24] — a tabela conta 12 jogos e as fontes trazem 13
-- tabela publicada x jogos — Primeira fase / Grupo B: Barra do Garças tabela [12, 6, 6, 0, 28, 13] jogos [13, 7, 6, 0, 32, 13] — a tabela conta 12 jogos e as fontes trazem 13
-- tabela publicada x jogos — Primeira fase / Grupo B: Araguaia tabela [12, 6, 3, 3, 16, 14] jogos [13, 7, 3, 3, 17, 14] — a tabela conta 12 jogos e as fontes trazem 13
-- tabela publicada x jogos — Primeira fase / Grupo B: Vila Aurora tabela [12, 5, 4, 3, 17, 12] jogos [13, 5, 5, 3, 19, 14] — a tabela conta 12 jogos e as fontes trazem 13
-- tabela publicada x jogos — Primeira fase / Grupo B: União-MT tabela [12, 5, 4, 3, 14, 10] jogos [13, 5, 4, 4, 17, 14] — a tabela conta 12 jogos e as fontes trazem 13
-- tabela publicada x jogos — Primeira fase / Grupo B: Rondonópolis tabela [12, 3, 4, 5, 17, 20] jogos [13, 3, 4, 6, 17, 22] — a tabela conta 12 jogos e as fontes trazem 13
-- tabela publicada x jogos — Primeira fase / Grupo B: Cáceres tabela [12, 2, 3, 7, 13, 22] jogos [13, 3, 3, 7, 15, 23] — a tabela conta 12 jogos e as fontes trazem 13
-- tabela publicada x jogos — Primeira fase / Grupo B: Cacerense tabela [12, 1, 4, 7, 9, 23] jogos [13, 1, 4, 8, 9, 24] — a tabela conta 12 jogos e as fontes trazem 13
-- tabela publicada x jogos — Segunda fase / Grupo C: Luverdense tabela [6, 4, 0, 2, 14, 6] jogos [6, 4, 0, 2, 11, 6] — placar diverge entre RSSSF e ogol em Luverdense x Mixto (None-None x 3-0) e nenhuma das versões fecha com a tabela; fica a RSSSF
-- tabela publicada x jogos — Segunda fase / Grupo C: Mixto tabela [6, 2, 0, 4, 9, 17] jogos [6, 2, 0, 4, 9, 14] — placar diverge entre RSSSF e ogol em Luverdense x Mixto (None-None x 3-0) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - tabela publicada x jogos — Segunda fase / Grupo C: Luverdense tabela [6, 4, 0, 2, 14, 6] jogos [6, 4, 0, 2, 11, 6] — placar diverge entre RSSSF e ogol em Luverdense x Mixto (None-None x 3-0) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - tabela publicada x jogos — Segunda fase / Grupo C: Mixto tabela [6, 2, 0, 4, 9, 17] jogos [6, 2, 0, 4, 9, 14] — placar diverge entre RSSSF e ogol em Luverdense x Mixto (None-None x 3-0) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - tabela publicada x jogos — Fase final / -: Luverdense tabela [24, 14, 4, 6, 43, 22] jogos [24, 14, 4, 6, 40, 22] — placar diverge entre RSSSF e ogol em Luverdense x Mixto (None-None x 3-0) e nenhuma das versões fecha com a tabela; fica a RSSSF

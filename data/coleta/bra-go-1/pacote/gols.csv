@@ -2,24 +2,24 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1948-0001,Goiás,Padaria,5,,normal,RSSSF
 1948-0001,Goiás,Foca,21,,normal,RSSSF
 1948-0001,Goiás,Foca,25,,normal,RSSSF
-1948-0001,Goiás,??,,,normal,RSSSF
+1948-0001,Goiás,,,,normal,RSSSF
 1948-0001,Goiás,Didiu,35,,normal,RSSSF
 1948-0001,Goiás,Preto,51,,normal,RSSSF
 1948-0001,Goiás,Preto,54,,normal,RSSSF
-1948-0001,Goiás,??,,,normal,RSSSF
+1948-0001,Goiás,,,,normal,RSSSF
 1948-0003,Goiás,Goiá,8,,normal,RSSSF
 1948-0003,Goiás,Goiá,34,,normal,RSSSF
 1948-0003,Goiás,Goiá,40,,normal,RSSSF
 1948-0003,Goiás,Padaria,71,,normal,RSSSF
 1948-0003,Anapolina,Zeca,16,,normal,RSSSF
-1948-0003,Anapolina,Júlio ??,,,normal,RSSSF
+1948-0003,Anapolina,Júlio,,,normal,RSSSF
 1948-0003,Anapolina,Plínio,75,,normal,RSSSF
-1948-0007,Goiânia,Duduca ??,,,normal,RSSSF
+1948-0007,Goiânia,Duduca,,,normal,RSSSF
 1948-0007,Goiânia,Max,55,,normal,RSSSF
-1948-0007,Goiás,Goiá ??,,,normal,RSSSF
+1948-0007,Goiás,Goiá,,,normal,RSSSF
 1948-0012,Goiás,Palhaço,,,normal,RSSSF
 1948-0012,Goiás,Preto,,,normal,RSSSF
-1948-0012,Goiás,??,,,normal,RSSSF
+1948-0012,Goiás,,,,normal,RSSSF
 1948-0012,Botafogo de Goiânia,Zé do Egito,,,normal,RSSSF
 1948-0014,Goiás,Preto,77,,normal,RSSSF
 1948-0014,Goiás,Goiá,89,,normal,RSSSF
@@ -96,7 +96,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1954-0016,Goiás,Otacílio,,,normal,RSSSF
 1954-0016,Goiás,Tão Segurado,,,normal,RSSSF
 1954-0017,Goiânia,Élson,,,normal,RSSSF
-1954-0017,Goiás,Gilberto/OG,,,normal,RSSSF
+1954-0017,Goiás,Gilberto,,,contra,RSSSF
 1954-0018,Atlético-GO,Vitalino,,,normal,RSSSF
 1954-0018,Atlético-GO,Élbio,,,normal,RSSSF
 1954-0018,Atlético-GO,Élbio,,,normal,RSSSF
@@ -173,7 +173,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0019,Santa Helena,Sandro Viana,,,normal,RSSSF
 2001-0020,Goianésia,Rog�rio,,,normal,RSSSF
 2001-0020,Goianésia,Leivinha,,,normal,RSSSF
-2001-0020,Novo Horizonte,Fabiano/OG,,,normal,RSSSF
+2001-0020,Novo Horizonte,Fabiano,,,contra,RSSSF
 2001-0020,Novo Horizonte,Marcelo,,,normal,RSSSF
 2001-0020,Novo Horizonte,Anderson,,,normal,RSSSF
 2001-0021,Rioverdense,Gilberto,,,normal,RSSSF
@@ -241,7 +241,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0042,Vila Nova-GO,Glauco,,,normal,RSSSF
 2001-0042,Vila Nova-GO,T�lio,,,normal,RSSSF
 2001-0042,Vila Nova-GO,�nderson,,,normal,RSSSF
-2001-0042,Vila Nova-GO,Andr� Rocha/OG,,,normal,RSSSF
+2001-0042,Vila Nova-GO,Andr� Rocha,,,contra,RSSSF
 2001-0042,Novo Horizonte,Anderson,,,normal,RSSSF
 2001-0042,Novo Horizonte,F�bio Lopes,,,normal,RSSSF
 2001-0043,Vila Nova-GO,Serginho,,,normal,RSSSF
@@ -267,7 +267,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0049,União Inhumas,Sandro,,,normal,RSSSF
 2001-0049,União Inhumas,C�sar,,,normal,RSSSF
 2001-0049,União Inhumas,Cl�sio,,,normal,RSSSF
-2001-0050,Novo Horizonte,M�rio S�rgio/OG,,,normal,RSSSF
+2001-0050,Novo Horizonte,M�rio S�rgio,,,contra,RSSSF
 2001-0050,Novo Horizonte,Alair,,,normal,RSSSF
 2001-0050,Novo Horizonte,Anderson,,,normal,RSSSF
 2001-0050,Grêmio Anápolis,M�rio S�rgio,,,normal,RSSSF
@@ -413,7 +413,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0100,Grêmio Anápolis,Wesnalton,,,normal,RSSSF
 2001-0100,Grêmio Anápolis,Maur�cio K,,,normal,RSSSF
 2001-0100,Grêmio Anápolis,Luciano,,,normal,RSSSF
-2001-0100,Real-GO,Willian/OG,,,normal,RSSSF
+2001-0100,Real-GO,Willian,,,contra,RSSSF
 2001-0100,Real-GO,Carrara,,,normal,RSSSF
 2001-0101,Vila Nova-GO,T�lio,,,normal,RSSSF
 2001-0101,Vila Nova-GO,Finazzi,,,normal,RSSSF
@@ -656,7 +656,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0074,Rioverdense,Zinho,,,normal,RSSSF
 2002-0075,Anapolina,Leonardo,,,normal,RSSSF
 2002-0075,Anapolina,De Paula,,,normal,RSSSF
-2002-0075,Anapolina,Paulo Dama/OG,,,normal,RSSSF
+2002-0075,Anapolina,Paulo Dama,,,contra,RSSSF
 2002-0075,Anapolina,Paulo César,,,normal,RSSSF
 2002-0075,Anapolina,Zé Raimundo,,,normal,RSSSF
 2002-0076,Rioverdense,Zinho,,,normal,RSSSF
@@ -760,7 +760,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0001,Goiânia,Alexandre,,,normal,RSSSF
 2003-0002,Vila Nova-GO,Joel,,,normal,RSSSF
 2003-0003,Goiás,Fabão,,,normal,RSSSF
-2003-0004,Anápolis,Cléberton/OG,,,normal,RSSSF
+2003-0004,Anápolis,Cléberton,,,contra,RSSSF
 2003-0004,Anápolis,Leonardo Goiano,,,normal,RSSSF
 2003-0004,Anápolis,Leonardo Goiano,,,normal,RSSSF
 2003-0004,Anápolis,Marquinhos,,,normal,RSSSF
@@ -799,11 +799,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0013,Vila Nova-GO,Joel,,,normal,RSSSF
 2003-0013,Jataiense,Josué,,,normal,RSSSF
 2003-0013,Jataiense,Maikon,,,normal,RSSSF
-2003-0014,Goiânia,Fabão/OG,,,normal,RSSSF
+2003-0014,Goiânia,Fabão,,,contra,RSSSF
 2003-0014,Goiás,Tiago,,,normal,RSSSF
 2003-0014,Goiás,Fabão,,,normal,RSSSF
 2003-0015,Anapolina,Paulo César Jabuticaba,,,normal,RSSSF
-2003-0015,Anapolina,Luciano/OG,,,normal,RSSSF
+2003-0015,Anapolina,Luciano,,,contra,RSSSF
 2003-0015,Novo Horizonte,Émerson,,,normal,RSSSF
 2003-0016,Rioverdense,Zinho,,,normal,RSSSF
 2003-0016,Anápolis,Athos,,,normal,RSSSF
@@ -1332,7 +1332,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0102,CRAC,Celinho,28,,normal,RSSSF
 2004-0102,CRAC,Kemps,63,,normal,RSSSF
 2004-0102,CRAC,Cristiano,90,1,normal,RSSSF
-2004-0102,Anápolis,Cristiano/OG,44,,normal,RSSSF
+2004-0102,Anápolis,Cristiano,44,,contra,RSSSF
 2004-0103,CRAC,Cláudio,4,,normal,RSSSF
 2004-0103,CRAC,Cleiton,28,,normal,RSSSF
 2004-0103,CRAC,Sandro Oliveira,78,,normal,RSSSF
@@ -1342,7 +1342,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0104,Vila Nova-GO,Wando,66,,normal,RSSSF
 2004-0107,Vila Nova-GO,Heleno,39,,normal,RSSSF
 2004-0107,Vila Nova-GO,Mendes Baiano,66,,normal,RSSSF
-2004-0107,CRAC,Williams/OG,31,,normal,RSSSF
+2004-0107,CRAC,Williams,31,,contra,RSSSF
 2016-0002,Atlético-GO,Jorginho,45,,normal,RSSSF
 2016-0002,Atlético-GO,Gílson Alves,56,,normal,RSSSF
 2016-0003,Itumbiara,Lucas Rangel,34,,normal,RSSSF

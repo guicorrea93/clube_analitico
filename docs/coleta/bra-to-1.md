@@ -24,7 +24,7 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 
 | Ano | Fontes | Clubes | Jogos (ogol) | Gols | Gols c/ autor | Tabelas ok / div. | Campeão | Classificação |
 |---|---|---|---|---|---|---|---|---|
-| 1993 | RSSSF | 8 | 56 (0) | 122 | 0 | 2 / 0 | Tocantinópolis | RSSSF (classificação geral publicada) |
+| 1993 | RSSSF | 8 | 56 (0) | 122 | 0 | 1 / 0 | Tocantinópolis | RSSSF (classificação geral publicada) |
 | 1994 | RSSSF | 8 | 38 (0) | 86 | 0 | 5 / 0 | União Atlético | RSSSF (classificação geral publicada) |
 | 1995 | RSSSF | 8 | 70 (0) | 170 | 0 | 4 / 0 | Intercap | RSSSF (classificação geral publicada) |
 | 1996 | RSSSF | 7 | 56 (0) | 128 | 0 | 3 / 0 | Gurupi | RSSSF (classificação geral publicada) |
@@ -38,23 +38,23 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 | 2004 | RSSSF | 10 | 59 (0) | 175 | 157 | 2 / 0 | Palmas | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2005 | RSSSF | 10 | 104 (0) | 338 | 235 | 1 / 1 | Colinas | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2006 | RSSSF | 11 | 75 (0) | 226 | 0 | 0 / 3 | Araguaína | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2007 | RSSSF | 12 | 82 (0) | 223 | 0 | 7 / 0 | Palmas | RSSSF (classificação geral publicada) |
-| 2008 | RSSSF + ogol | 13 | 102 (102) | 261 | 0 | 9 / 0 | Tocantins-TO | RSSSF (classificação geral publicada) |
+| 2007 | RSSSF | 12 | 82 (0) | 223 | 0 | 4 / 0 | Palmas | RSSSF (classificação geral publicada) |
+| 2008 | RSSSF + ogol | 13 | 102 (102) | 261 | 0 | 5 / 0 | Tocantins-TO | RSSSF (classificação geral publicada) |
 | 2009 | RSSSF + ogol | 10 | 102 (102) | 253 | 138 | 0 / 0 | Araguaína | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2010 | RSSSF | 8 | 42 (0) | 131 | 5 | 5 / 0 | Gurupi | RSSSF (classificação geral publicada) |
-| 2011 | RSSSF + ogol | 8 | 42 (42) | 124 | 4 | 5 / 0 | Gurupi | RSSSF (classificação geral publicada) |
-| 2012 | RSSSF + ogol | 8 | 60 (60) | 210 | 0 | 5 / 0 | Gurupi | RSSSF (classificação geral publicada) |
+| 2010 | RSSSF | 8 | 42 (0) | 131 | 5 | 3 / 0 | Gurupi | RSSSF (classificação geral publicada) |
+| 2011 | RSSSF + ogol | 8 | 42 (42) | 124 | 4 | 3 / 0 | Gurupi | RSSSF (classificação geral publicada) |
+| 2012 | RSSSF + ogol | 8 | 60 (60) | 210 | 0 | 3 / 0 | Gurupi | RSSSF (classificação geral publicada) |
 | 2013 | RSSSF + ogol | 8 | 62 (62) | 160 | 90 | 4 / 0 | Interporto | RSSSF (classificação geral publicada) |
 | 2014 | RSSSF + ogol | 8 | 62 (62) | 180 | 174 | 1 / 0 | Interporto | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2015 | RSSSF + ogol | 8 | 62 (62) | 172 | 0 | 3 / 0 | Tocantinópolis | RSSSF (classificação geral publicada) |
+| 2015 | RSSSF + ogol | 8 | 62 (62) | 172 | 0 | 2 / 0 | Tocantinópolis | RSSSF (classificação geral publicada) |
 | 2016 | RSSSF + ogol | 8 | 62 (62) | 154 | 154 | 3 / 0 | Gurupi | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2017 | RSSSF + ogol | 8 | 30 (30) | 74 | 66 | 4 / 0 | Interporto | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2018 | RSSSF + ogol | 7 | 48 (48) | 97 | 97 | 2 / 1 | Palmas | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2019 | RSSSF + ogol | 9 | 44 (44) | 123 | 113 | 6 / 0 | Palmas | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2020 | RSSSF + ogol | 8 | 34 (34) | 91 | 87 | 2 / 0 | Palmas | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2021 | RSSSF + ogol | 8 | 34 (34) | 99 | 71 | 3 / 0 | Tocantinópolis | RSSSF (classificação geral publicada) |
-| 2022 | RSSSF + ogol | 10 | 51 (51) | 140 | 140 | 3 / 0 | Tocantinópolis | RSSSF (classificação geral publicada) |
-| 2023 | RSSSF + ogol | 8 | 34 (34) | 58 | 47 | 0 / 3 | Tocantinópolis | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2021 | RSSSF + ogol | 8 | 34 (34) | 99 | 71 | 2 / 0 | Tocantinópolis | RSSSF (classificação geral publicada) |
+| 2022 | RSSSF + ogol | 10 | 51 (51) | 140 | 140 | 2 / 0 | Tocantinópolis | RSSSF (classificação geral publicada) |
+| 2023 | RSSSF + ogol | 8 | 34 (34) | 58 | 47 | 0 / 2 | Tocantinópolis | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2024 | RSSSF + ogol | 8 | 34 (34) | 77 | 77 | 0 / 0 | União Atlético | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2025 | RSSSF + ogol | 8 | 34 (34) | 86 | 83 | 0 / 0 | Araguaína | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2026 | RSSSF + ogol | 8 | 34 (34) | 80 | 80 | 4 / 0 | Tocantinópolis | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -225,14 +225,6 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 ### 2023
 
 - O Palmas desistiu antes do começo: os 7 W.O. a página conta como 3-0; aqui são vitórias sem gols (D-15), por isso as três tabelas não fecham nos gols.
-- tabela publicada x jogos — Primeira fase / -: Tocantinópolis tabela [7, 4, 3, 0, 14, 1] jogos [7, 4, 3, 0, 11, 1] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Primeira fase / -: Bela Vista-TO tabela [7, 3, 3, 1, 9, 4] jogos [7, 3, 3, 1, 6, 4] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Primeira fase / -: Capital FC tabela [7, 2, 4, 1, 9, 5] jogos [7, 2, 4, 1, 6, 5] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Primeira fase / -: Tocantins Miracema tabela [7, 4, 0, 3, 7, 10] jogos [7, 4, 0, 3, 4, 10] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Primeira fase / -: Gurupi tabela [7, 2, 3, 2, 6, 6] jogos [7, 2, 3, 2, 3, 6] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Primeira fase / -: União Atlético tabela [7, 2, 4, 1, 6, 3] jogos [7, 2, 4, 1, 3, 3] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Primeira fase / -: Interporto tabela [7, 2, 1, 4, 5, 6] jogos [7, 2, 1, 4, 2, 6] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Primeira fase / -: Palmas tabela [7, 0, 0, 7, 0, 21] jogos [7, 0, 0, 7, 0, 0] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / -: Tocantinópolis tabela [7, 4, 3, 0, 14, 1] jogos [7, 4, 3, 0, 11, 1] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / -: Bela Vista-TO tabela [7, 3, 3, 1, 9, 4] jogos [7, 3, 3, 1, 6, 4] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / -: Capital FC tabela [7, 2, 4, 1, 9, 5] jogos [7, 2, 4, 1, 6, 5] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada

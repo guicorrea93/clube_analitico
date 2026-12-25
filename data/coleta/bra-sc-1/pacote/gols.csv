@@ -228,7 +228,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1978-0016,Criciúma,Dirceu,,,normal,RSSSF
 1978-0016,Criciúma,Dirceu,,,normal,RSSSF
 1978-0016,Criciúma,Osmar,,,normal,RSSSF
-1978-0016,Criciúma,Zé Carlos/OG,,,normal,RSSSF
+1978-0016,Criciúma,Zé Carlos,,,contra,RSSSF
 1978-0017,Joaçaba EC,Telo,,,normal,RSSSF
 1978-0017,Joaçaba EC,Telo,,,normal,RSSSF
 1978-0017,Joaçaba EC,Telo,,,normal,RSSSF
@@ -253,14 +253,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1978-0023,Operário-SC,Chiquinho,,,normal,RSSSF
 1978-0024,Internacional-SC,Tonho,,,normal,RSSSF
 1978-0025,Juventus de Rio do Sul,Arnaldo,,,normal,RSSSF
-1978-0025,Avaí,Léo/OG,,,normal,RSSSF
+1978-0025,Avaí,Léo,,,contra,RSSSF
 1978-0027,Criciúma,Taquito,28,,normal,RSSSF
 1978-0027,Criciúma,Haroldo,55,,normal,RSSSF
 1978-0027,Criciúma,Dirceu,75,,normal,RSSSF
 1978-0027,Juventus Jaraguá,Nelo,59,,normal,RSSSF
 1978-0028,Internacional-SC,Tonho,,,normal,RSSSF
 1978-0028,Internacional-SC,Vacaria,,,normal,RSSSF
-1978-0028,Internacional-SC,Menegazzo/OG,,,normal,RSSSF
+1978-0028,Internacional-SC,Menegazzo,,,contra,RSSSF
 1978-0028,Caçadorense,Zeca,,,normal,RSSSF
 1978-0029,Joaçaba EC,Paulo Roberto,,,normal,RSSSF
 1978-0029,Avaí,Cardosinho,,,normal,RSSSF
@@ -422,7 +422,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1978-0132,Criciúma,Ademir,,,normal,RSSSF
 1978-0132,Criciúma,Ademir,,,normal,RSSSF
 1978-0133,Carlos Renaux,Didi,,,normal,RSSSF
-1978-0133,Carlos Renaux,Baldissera/OG,,,normal,RSSSF
+1978-0133,Carlos Renaux,Baldissera,,,contra,RSSSF
 1978-0134,Criciúma,Ademir,,,normal,RSSSF
 1978-0134,Criciúma,Ademir,,,normal,RSSSF
 1978-0134,Criciúma,Laerte,,,normal,RSSSF
@@ -438,7 +438,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1978-0140,Joaçaba EC,Adeli,,,normal,RSSSF
 1978-0140,Joaçaba EC,Dirceu,,,normal,RSSSF
 1978-0140,Joaçaba EC,Paulo Roberto,,,normal,RSSSF
-1978-0140,Concordiense,Mário José/OG,,,normal,RSSSF
+1978-0140,Concordiense,Mário José,,,contra,RSSSF
 1978-0141,Guarani-SC,Sérgio,,,normal,RSSSF
 1978-0142,Juventus Jaraguá,Lara,65,,normal,RSSSF
 1978-0142,Guarani-SC,Sérgio,84,,normal,RSSSF
@@ -493,7 +493,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1978-0166,Internacional-SC,Tonho,,,normal,RSSSF
 1978-0167,Internacional-SC,Tangará,,,normal,RSSSF
 1978-0168,Joaçaba EC,Nilo,,,normal,RSSSF
-1978-0168,Joaçaba EC,Adair/OG,,,normal,RSSSF
+1978-0168,Joaçaba EC,Adair,,,contra,RSSSF
 1978-0170,Joinville,Fontan,,,normal,RSSSF
 1978-0171,Marcílio Dias,Edson,,,normal,RSSSF
 1978-0172,Joinville,Fontan,,,normal,RSSSF
@@ -509,7 +509,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1978-0182,Carlos Renaux,Paulo Sérgio,,,normal,RSSSF
 1978-0183,Operário-SC,Chiquinho,,,normal,RSSSF
 1978-0185,Carlos Renaux,Almir,,,normal,RSSSF
-1978-0185,Juventus Jaraguá,Paulo Queiroz/OG,,,normal,RSSSF
+1978-0185,Juventus Jaraguá,Paulo Queiroz,,,contra,RSSSF
 1978-0186,Operário-SC,Luiz,,,normal,RSSSF
 1978-0187,Operário-SC,Luis Antônio,,,normal,RSSSF
 1978-0189,Juventus de Rio do Sul,Valdeci,,,normal,RSSSF
@@ -607,7 +607,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1978-0232,Joinville,Italiano,,,normal,RSSSF
 1978-0232,Joinville,Italiano,,,normal,RSSSF
 1978-0232,Joinville,Wagner,,,normal,RSSSF
-1978-0232,Joinville,João Carlos/OG,,,normal,RSSSF
+1978-0232,Joinville,João Carlos,,,contra,RSSSF
 1978-0233,Marcílio Dias,Rinaldo,,,normal,RSSSF
 1978-0234,Internacional-SC,Jones,,,normal,RSSSF
 1978-0236,Chapecoense,Barbieri,,,normal,RSSSF
@@ -621,7 +621,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1978-0243,Joinville,Britinho,,,normal,RSSSF
 1978-0244,Marcílio Dias,Edson,,,normal,RSSSF
 1978-0244,Chapecoense,Foguinho,,,normal,RSSSF
-1978-0245,Caçadorense,Sony/OG,,,normal,RSSSF
+1978-0245,Caçadorense,Sony,,,contra,RSSSF
 1978-0245,Blumenau,Caio,,,normal,RSSSF
 1978-0245,Blumenau,Márcio,,,normal,RSSSF
 1978-0246,Joinville,Jorge Luiz,,,normal,RSSSF
@@ -638,7 +638,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1978-0252,Chapecoense,Jorge,,,normal,RSSSF
 1978-0252,Operário-SC,Maurício,,,normal,RSSSF
 1978-0254,Joinville,Zé Amaro,,,normal,RSSSF
-1978-0254,Blumenau,Paulinho/OG,,,normal,RSSSF
+1978-0254,Blumenau,Paulinho,,,contra,RSSSF
 1978-0256,Chapecoense,Jorge,,,normal,RSSSF
 1978-0256,Chapecoense,Valdir,,,normal,RSSSF
 1978-0256,Chapecoense,Wilsinho,,,normal,RSSSF
@@ -687,7 +687,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1978-0273,Operário-SC,Catarina,,,normal,RSSSF
 1978-0273,Operário-SC,Catarina,,,normal,RSSSF
 1978-0273,Operário-SC,Maurício,,,normal,RSSSF
-1978-0274,Marcílio Dias,Valmor/OG,,,normal,RSSSF
+1978-0274,Marcílio Dias,Valmor,,,contra,RSSSF
 1978-0275,Blumenau,Luiz Éverton,,,normal,RSSSF
 1978-0275,Chapecoense,Barbieri,,,normal,RSSSF
 1978-0276,Chapecoense,Jorge,,,normal,RSSSF
@@ -798,7 +798,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1978-0323,Joinville,Zé Amaro,,,normal,RSSSF
 1978-0324,Joaçaba EC,Nilo,,,normal,RSSSF
 1978-0324,Joaçaba EC,Nilo,,,normal,RSSSF
-1978-0325,Joinville,Veneza/OG,,,normal,RSSSF
+1978-0325,Joinville,Veneza,,,contra,RSSSF
 1978-0325,Criciúma,Zezinho,,,normal,RSSSF
 1978-0326,Internacional-SC,Jones,,,normal,RSSSF
 1978-0329,Chapecoense,Barbieri,,,normal,RSSSF
@@ -2236,7 +2236,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0114,Juventus Jaraguá,Leandro,24,,normal,RSSSF
 2007-0114,Juventus Jaraguá,Ivo,90,1,normal,RSSSF
 2007-0115,Próspera,Luizinho Vieira,47,,normal,RSSSF
-2007-0115,Próspera,?,,,normal,RSSSF
+2007-0115,Próspera,,,,normal,RSSSF
 2007-0115,Chapecoense,Maurício,38,,normal,RSSSF
 2007-0115,Chapecoense,Peter,40,,normal,RSSSF
 2007-0115,Chapecoense,Fábio Wesley,67,,normal,RSSSF
@@ -2606,7 +2606,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2013-0093,Criciúma,Tartá,3,,normal,RSSSF
 2013-0094,Chapecoense,Rodrigo Gral,3,,normal,RSSSF
 2013-0094,Chapecoense,Fabiano/PK,89,,normal,RSSSF
-2013-0094,Figueirense,Fabiano/OG,56,,normal,RSSSF
+2013-0094,Figueirense,Fabiano,56,,contra,RSSSF
 2013-0095,Criciúma,Marcel,20,,normal,RSSSF
 2013-0095,Criciúma,Marcel,30,,normal,RSSSF
 2013-0096,Chapecoense,Rafael Lima,12,,normal,RSSSF
@@ -3161,7 +3161,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0055,Chapecoense,Rossi,52,,normal,RSSSF
 2017-0055,Chapecoense,Túlio de Melo,59,,normal,RSSSF
 2017-0055,Chapecoense,Arthur,89,,normal,RSSSF
-2017-0056,Avaí,Lucas Costa,45,1,normal,RSSSF
+2017-0056,Avaí,Lucas Costa,45,1,contra,RSSSF
 2017-0056,Avaí,Marquinhos,80,,normal,RSSSF
 2017-0056,Avaí,Denílson,83,,normal,RSSSF
 2017-0056,Atlético Tubarão,Rafael Ratão,13,,normal,RSSSF

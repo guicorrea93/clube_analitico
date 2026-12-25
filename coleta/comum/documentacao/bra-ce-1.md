@@ -8,7 +8,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 - **Jogos:** 8603; **gols:** 24905; **gols com autor:** 2890 (12%); **cartões:** 0.
 - **Clubes:** 57; **artilheiros:** 103 temporadas com artilheiro (111 linhas, com empates).
 - **Classificação final:** 95 temporadas; **rodada a rodada:** 17 temporadas.
-- **Tabelas publicadas guardadas para conferência:** 1891 linhas.
+- **Tabelas publicadas guardadas para conferência:** 1745 linhas.
 - **No banco (`db/futebol.db`):** sim (112 edições, 8596 jogos).
 - **Observação da competição:** 1ª divisão do Ceará, de 1915 a 2026 (1915-1919: torneios da Liga Metropolitana, reconhecidos pela FCF em 2008). 17 edições sem jogos em nenhuma fonte entram só com campeão e vice. 1992 teve título dividido entre quatro clubes; em 2004 não houve final (o STJD deu o título ao Fortaleza).
 
@@ -22,7 +22,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 185 tabelas fecham com os jogos e 91 divergem (cada divergência é explicada no relatório, na temporada).
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 171 tabelas fecham com os jogos e 86 divergem (cada divergência é explicada no relatório, na temporada).
 - Temporadas com alguma tabela divergente: 1923, 1939, 1942, 1947, 1950, 1956, 1958, 1959, 1960, 1964, 1973, 1978, 1979, 1980, 1981, 1984, 1988, 1989, 1991, 1994, 1997, 1998, 2000, 2001, 2002, 2003, 2004, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2015, 2018, 2020, 2021, 2023.
 - Temporadas sem tabela para conferir: 1915, 1916, 1917, 1918, 1919, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1974, 1982, 1983, 1985, 1986, 1987, 1990, 1993, 1995, 1996, 1999, 2022, 2025, 2026.
 - Temporadas com menos jogos do que o ogol: 2012 (138 de 140), 2017 (61 de 62), 2022 (65 de 66).

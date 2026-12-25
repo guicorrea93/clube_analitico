@@ -105,8 +105,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1975-0052,1975,2º Turno,,6,1975-09-21,,Ypiranga-RO,Cruzeiro-RO,0,1,,,,,,,RSSSF Brasil,,,
 1975-0053,1975,2º Turno,,7,1975-09-24,,Botafogo-RO,EC Rondônia,0,0,,,,,,,RSSSF Brasil,,,
 1975-0054,1975,2º Turno,,7,1975-09-27,,São Domingos-RO,Flamengo-RO,0,2,,,,,,,RSSSF Brasil,,,
-1975-0055,1975,2º Turno,,7,1975-09-28,,Moto Clube-RO,Cruzeiro-RO,1,0,,,,,,,RSSSF Brasil,,"[1] Botafogo, Cruzeiro, Rondônia, São Domingos and Vasco da Gama held a meeting in which they signed a letter demanding changes on the local FA; since the federation chose to ignore their requests, they chose to forfait all of their matches in Rounds 8 and 9, and were also expelled from the league. [1] Botafogo, Cruzeiro, Rondônia, São Domingos e Vasco da Gama fizeram uma reunião na qual assinaram uma carta pedindo por mudanças na FRD; uma vez que a federação negou os pedidos dos signatários, eles decidiram abandonar seus jogos nas rodadas seguintes, e também foram expulsos do campeonato. Round 8",
-1975-0056,1975,2º Turno,,7,1975-10-04,,EC Rondônia,Ypiranga-RO,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Ypiranga-RO
+1975-0055,1975,2º Turno,,7,1975-09-28,,Moto Clube-RO,Cruzeiro-RO,1,0,,,,,,,RSSSF Brasil,,"[1] Botafogo, Cruzeiro, Rondônia, São Domingos and Vasco da Gama held a meeting",
+1975-0056,1975,2º Turno,,8,1975-10-04,,EC Rondônia,Ypiranga-RO,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Ypiranga-RO
 1975-0057,1975,2º Turno,,9,1975-10-08,,Moto Clube-RO,São Domingos-RO,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Moto Clube-RO
 1975-0058,1975,2º Turno,,9,1975-10-08,,Flamengo-RO,Botafogo-RO,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Flamengo-RO
 1975-0059,1975,2º Turno,,10,1975-10-12,,Moto Clube-RO,Ypiranga-RO,1,1,,,,,,,RSSSF Brasil,,,
@@ -226,7 +226,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1984-0023,1984,Semifinal,,,1984-11-28,,Flamengo-RO,Rio Branco-RO,0,1,,,,,,,Futebol Nacional,,,Erivélton
 1984-0024,1984,Semifinal,,,1984-12-02,,Rio Branco-RO,Flamengo-RO,1,1,,,,,,,Futebol Nacional,,,Erivélton | Mário Cléber ?p
 1984-0025,1984,Semifinal,,,1984-12-30,,Moto Clube-RO,Ypiranga-RO,0,0,,,,,,,Futebol Nacional,,,
-1984-0026,1984,Semifinal,,,1985-01-06,,Ypiranga-RO,Moto Clube-RO,5,2,,,,,,,Futebol Nacional,,"[Ivan, Gino (2) 05, 40, Dóris 81 (contra), Said ? ; Edu (2) ?, 43]",
+1984-0026,1984,Semifinal,,,1985-01-06,,Ypiranga-RO,Moto Clube-RO,5,2,,,,,,,Futebol Nacional,,,
 1984-0027,1984,Final,,,1985-01-13,,Rio Branco-RO,Ypiranga-RO,1,2,,,,,,,Futebol Nacional,,,
 1984-0028,1984,Final,,,1985-01-20,,Ypiranga-RO,Rio Branco-RO,1,1,,,,,,,Futebol Nacional,,,Ypiranga campeão
 1985-0001,1985,Primeira fase,,1,1985-04-21,,Corinthians (Cacoal),Moto Clube-RO,2,3,,,,,,,RSSSF Brasil,,,jogo em Pimenta Bueno

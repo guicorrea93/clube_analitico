@@ -2028,7 +2028,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0080,2001,Semifinal,,,2001-07-10,,Juventude-MT,Sinop,1,0,,,,,,,RSSSF Brasil,,,
 2001-0081,2001,Semifinal,,,2001-07-10,,Mixto,União-MT,1,0,,,,,,,RSSSF Brasil,,,
 2001-0082,2001,Final,,,2001-07-14,,Juventude-MT,Mixto,3,1,,,,,,,RSSSF Brasil,,,
-2001-0083,2001,Final,,,2001-07-25,,Mixto,Juventude-MT,,,,,awd,,,,RSSSF Brasil,,"[*] Mixto did not show up to play against Juventude; the match was awarded to the latter, which were therefore proclaimed the 2001 State champions. Also, Uni o became runners-up instead of Mixto. Topscorer: Fernando Vila Nova (Juventude), 11 goals ************** JUVENTUDE are Mato Grosso State Champions 2001 **************. 2000 2002 list of champions. list of topscorers",
+2001-0083,2001,Final,,,2001-07-25,,Mixto,Juventude-MT,,,,,awd,,,,RSSSF Brasil,,[*] Mixto did not show up to play against Juventude; the match was,
 2002-0001,2002,Primeira fase,Grupo A,,2002-02-17,,Barra do Garças,União-MT,3,1,,,,,,,RSSSF Brasil,,,
 2002-0002,2002,Primeira fase,Grupo A,,2002-02-17,,Nova Xavantina,EC Operário-MT,0,1,,,,,,,RSSSF Brasil,,,
 2002-0003,2002,Primeira fase,Grupo A,,2002-02-23,,EC Operário-MT,Vila Aurora,1,0,,,,,,,RSSSF Brasil,,,
@@ -2292,7 +2292,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-0135,2004,Semifinal,,5,2004-06-20,,União-MT,Vila Aurora,1,1,,,,,,,RSSSF Brasil,ogol:8762901,,
 2004-0136,2004,Semifinal,,5,2004-06-20,,Cuiabá,CEOV Operário,2,0,,,,,,,RSSSF Brasil,ogol:8762902,,
 2004-0137,2004,Semifinal,,6,2004-06-22,,Cuiabá,União-MT,0,1,,,,,,,RSSSF Brasil,ogol:8762903,,
-2004-0138,2004,Semifinal,,6,2004-06-22,,Vila Aurora,CEOV Operário,3,2,,,,,,,RSSSF Brasil,ogol:8762904,,"att 2,640"
+2004-0138,2004,Semifinal,,6,2004-06-22,,Vila Aurora,CEOV Operário,3,2,,,,,,,RSSSF Brasil,ogol:8762904,"[Zumbi ?,?,90'+3'; Diego 82', Odil]","att 2,640"
 2004-0139,2004,Fase final,,,2004-05-20,,Sorriso EC,Mixto,0,1,,,,,,,ogol,ogol:8762885,,
 2004-0140,2004,Fase final,,,2004-05-22,,Mixto,Sorriso EC,3,1,,,,,,,ogol,ogol:8762886,,
 2004-0141,2004,Fase final,,,2004-06-27,,Cuiabá,União-MT,3,3,,,,,,,RSSSF Brasil,ogol:8762905,,"att 4,367"

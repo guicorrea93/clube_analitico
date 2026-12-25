@@ -47,21 +47,21 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1973-0028,Santana,Sacaca,88,,normal,RSSSF
 1973-0028,Trem,Davi,65,,normal,RSSSF
 1975-0001,Amapá,Norberto,,,normal,RSSSF
-1975-0001,Amapá,??,,,normal,RSSSF
+1975-0001,Amapá,,,,normal,RSSSF
 1975-0002,Ypiranga-AP,Louremir,,,normal,RSSSF
 1975-0002,Ypiranga-AP,Louremir,,,normal,RSSSF
-1975-0002,Ypiranga-AP,??,,,normal,RSSSF
-1975-0002,Ypiranga-AP,??,,,normal,RSSSF
-1975-0002,Guarany-AP,??,,,normal,RSSSF
-1975-0002,Guarany-AP,??,,,normal,RSSSF
+1975-0002,Ypiranga-AP,,,,normal,RSSSF
+1975-0002,Ypiranga-AP,,,,normal,RSSSF
+1975-0002,Guarany-AP,,,,normal,RSSSF
+1975-0002,Guarany-AP,,,,normal,RSSSF
 1975-0003,Macapá,Marcos Antônio,,,normal,RSSSF
 1975-0003,Macapá,Marcos Antônio,,,normal,RSSSF
 1975-0003,Macapá,Marcos Antônio,,,normal,RSSSF
 1975-0003,Macapá,Barradas,,,normal,RSSSF
-1975-0003,Macapá,??,,,normal,RSSSF
+1975-0003,Macapá,,,,normal,RSSSF
 1975-0003,Santana,Antonio Trevisani,,,normal,RSSSF
-1975-0003,Santana,??,,,normal,RSSSF
-1975-0003,Santana,??,,,normal,RSSSF
+1975-0003,Santana,,,,normal,RSSSF
+1975-0003,Santana,,,,normal,RSSSF
 1975-0005,Amapá,Marambaia,78,,normal,RSSSF
 1975-0005,Amapá,Norberto,84,,normal,RSSSF
 1975-0005,Macapá,Barradas,20,,normal,RSSSF
@@ -136,7 +136,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0003,São Paulo-AP,Da Silva,,,normal,RSSSF
 2003-0004,Ypiranga-AP,Jan,,,normal,RSSSF
 2003-0005,São Paulo-AP,Bugrão,39,,normal,RSSSF
-2003-0005,São Paulo-AP,?,,,normal,RSSSF
+2003-0005,São Paulo-AP,,,,normal,RSSSF
 2003-0005,São Paulo-AP,Da Silva,,,normal,RSSSF
 2003-0005,Santos-AP,Cleberson Belém,,,normal,RSSSF
 2003-0011,Trem,Bruno Boca,,,normal,RSSSF
@@ -145,11 +145,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0012,Cristal,Jackson,,,normal,RSSSF
 2003-0013,São Paulo-AP,Iranilson,4,,normal,RSSSF
 2003-0013,São Paulo-AP,Bugrão,11,,normal,RSSSF
-2003-0013,São Paulo-AP,?,,,normal,RSSSF
+2003-0013,São Paulo-AP,,,,normal,RSSSF
 2003-0013,São Paulo-AP,Da Silva,90,3,normal,RSSSF
 2003-0013,Aliança-AP,Cristian,,,penalti,RSSSF
-2003-0014,Ypiranga-AP,Demir ?,,,normal,RSSSF
-2003-0014,Ypiranga-AP,Demir ?,70,,normal,RSSSF
+2003-0014,Ypiranga-AP,Demir,,,normal,RSSSF
+2003-0014,Ypiranga-AP,Demir,70,,normal,RSSSF
 2003-0015,Ypiranga-AP,Demir,,,normal,RSSSF
 2003-0035,Ypiranga-AP,Charles,69,,normal,RSSSF
 2003-0036,Ypiranga-AP,Denir,,,normal,RSSSF
@@ -326,7 +326,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0012,São Paulo-AP,André,,,normal,RSSSF
 2009-0012,São Paulo-AP,Zé Maria,,,normal,RSSSF
 2009-0013,Cristal,Paulinho Guerreiro,10,,normal,RSSSF
-2009-0013,Cristal,?,,,normal,RSSSF
+2009-0013,Cristal,,,,normal,RSSSF
 2009-0013,Cristal,Edivan,43,,normal,RSSSF
 2009-0013,Cristal,Demir,87,,normal,RSSSF
 2009-0014,Trem,Leandro Xavier,,,normal,RSSSF
@@ -349,13 +349,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0025,Independente-AP,Jean,,,normal,RSSSF
 2009-0025,Independente-AP,Diodai,,,normal,RSSSF
 2009-0025,Independente-AP,Diodai,,,normal,RSSSF
-2009-0025,Independente-AP,Miro ?p,,,normal,RSSSF
+2009-0025,Independente-AP,Miro,,,penalti,RSSSF
 2009-0026,Ypiranga-AP,Glauber,,,contra,RSSSF
 2009-0026,Ypiranga-AP,Soares,,,normal,RSSSF
 2009-0026,Ypiranga-AP,Garrinchinha,,,normal,RSSSF
 2009-0026,São Paulo-AP,André Barata,,,normal,RSSSF
-2009-0028,Santana,Marclésio ?p,,,normal,RSSSF
-2009-0028,Santana,Lecheva ?p,,,normal,RSSSF
+2009-0028,Santana,Marclésio,,,penalti,RSSSF
+2009-0028,Santana,Lecheva,,,penalti,RSSSF
 2009-0032,Mazagão,Sassá,89,,normal,RSSSF
 2009-0033,Santana,Gil,,,contra,RSSSF
 2009-0033,Mazagão,Daniel,,,normal,RSSSF
@@ -365,7 +365,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0035,Macapá,André Cabeça,,,normal,RSSSF
 2009-0035,Macapá,Ciel,,,normal,RSSSF
 2009-0035,Macapá,Ciel,,,normal,RSSSF
-2009-0035,Macapá,Azevedo ?f,,,normal,RSSSF
+2009-0035,Macapá,Azevedo,,,falta,RSSSF
 2009-0035,São Paulo-AP,Totti,,,normal,RSSSF
 2009-0036,Santana,Demir,45,1,normal,RSSSF
 2009-0036,Santana,Anderson Problema,85,,normal,RSSSF
@@ -376,7 +376,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0037,Santana,Santiago,,,normal,RSSSF
 2009-0037,São José-AP,Emerson Bala,,,normal,RSSSF
 2009-0037,São José-AP,Vitor,,,normal,RSSSF
-2009-0037,São José-AP,Patrick Anderson ?p,,,normal,RSSSF
+2009-0037,São José-AP,Patrick Anderson,,,penalti,RSSSF
 2009-0038,Macapá,André Cabeça,,,normal,RSSSF
 2009-0039,Mazagão,Roberto Cavalo,,,normal,RSSSF
 2009-0039,São Paulo-AP,Mocajuba,,,normal,RSSSF

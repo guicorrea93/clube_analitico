@@ -121,14 +121,16 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1992-0177,Cascavel,Fernando,,,normal,RSSSF
 1992-0177,Cascavel,Biro-Biro,,,normal,RSSSF
 1992-0177,Cascavel,Naldo,,,normal,RSSSF
-1992-0177,Goioerê,?,,,normal,RSSSF
-1992-0202,Cascavel,Lela,,,normal,RSSSF
-1992-0202,Batel,?,,,normal,RSSSF
+1992-0177,Goioerê,,,,normal,RSSSF
+1992-0189,Londrina,"a] O livro ""Futebol do Paraná -",100,,normal,RSSSF
+1992-0189,Londrina,Levi Mulford Chrestenzen,,,normal,RSSSF
+1992-0190,Cascavel,Lela,,,normal,RSSSF
+1992-0190,Batel,,,,normal,RSSSF
 2005-0011,Coritiba,Marciano,,,normal,RSSSF
 2005-0024,Coritiba,Marquinhos,,,normal,RSSSF
 2010-0001,J.Malucelli,Oliveira,,,normal,RSSSF
 2010-0001,J.Malucelli,Willian,,,normal,RSSSF
-2010-0001,Cianorte,Willian/OG,,,normal,RSSSF
+2010-0001,Cianorte,Willian,,,contra,RSSSF
 2010-0002,Coritiba,Rafinha,,,normal,RSSSF
 2010-0002,Coritiba,Ariel,,,normal,RSSSF
 2010-0003,Toledo,Leandro Bocão,,,normal,RSSSF
@@ -418,7 +420,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0109,Coritiba,Ariel,,,normal,RSSSF
 2010-0109,Coritiba,Renatinho,,,normal,RSSSF
 2010-0110,Iraty,Leandro,,,normal,RSSSF
-2010-0111,Paraná,Felipe/OG,,,normal,RSSSF
+2010-0111,Paraná,Felipe,,,contra,RSSSF
 2010-0112,Iraty,Renê,,,normal,RSSSF
 2010-0112,Paraná,Marcelo Toscano,,,normal,RSSSF
 2010-0113,Coritiba,Marcos Aurélio,,,normal,RSSSF
@@ -427,7 +429,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0115,Cascavel CR,Mineiro,,,normal,RSSSF
 2010-0115,Cascavel CR,Vágner,,,normal,RSSSF
 2010-0115,Cascavel CR,Irineu,,,normal,RSSSF
-2010-0115,Cascavel CR,Simon/OG,,,normal,RSSSF
+2010-0115,Cascavel CR,Simon,,,contra,RSSSF
 2010-0115,J.Malucelli,Oliveira,,,normal,RSSSF
 2010-0117,Paraná,Wellington Silva,,,normal,RSSSF
 2010-0117,Operário-PR,De Lazari,,,normal,RSSSF

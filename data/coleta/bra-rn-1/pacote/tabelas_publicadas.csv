@@ -15,11 +15,15 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1928,Fase única,,4,Paissandu,Paissandu,4,2,0,2,12,14,4,https://rsssfbrasil.com/tablesr/rn1928.htm
 1928,Fase única,,5,Santa Cruz,Santa Cruz Esporte e Cultura,4,1,0,3,5,17,2,https://rsssfbrasil.com/tablesr/rn1928.htm
 1928,Fase única,,6,Sport,Sport Club Natal,5,0,0,5,2,39,0,https://rsssfbrasil.com/tablesr/rn1928.htm
-1930,Fase única,,1,América,América-RN,7,6,0,1,22,9,12,https://rsssfbrasil.com/tablesr/rn1930.htm
-1930,Fase única,,2,ABC,ABC,7,4,0,3,28,11,8,https://rsssfbrasil.com/tablesr/rn1930.htm
-1930,Fase única,,3,Sport,Sport Club Natal,7,3,0,4,11,18,6,https://rsssfbrasil.com/tablesr/rn1930.htm
-1930,Fase única,,4,Alecrim,Alecrim,2,1,0,1,1,7,2,https://rsssfbrasil.com/tablesr/rn1930.htm
-1930,Fase única,,5,Santa Cruz,Santa Cruz Esporte e Cultura,4,0,0,4,1,19,0,https://rsssfbrasil.com/tablesr/rn1930.htm
+1930,Fase final,,1,América,América-RN,7,6,0,1,22,9,12,https://rsssfbrasil.com/tablesr/rn1930.htm
+1930,Fase final,,2,ABC,ABC,7,4,0,3,28,11,8,https://rsssfbrasil.com/tablesr/rn1930.htm
+1930,Fase final,,3,Sport,Sport Club Natal,7,3,0,4,11,18,6,https://rsssfbrasil.com/tablesr/rn1930.htm
+1930,Fase final,,4,Alecrim,Alecrim,2,1,0,1,1,7,2,https://rsssfbrasil.com/tablesr/rn1930.htm
+1930,Fase final,,5,Santa Cruz,Santa Cruz Esporte e Cultura,4,0,0,4,1,19,0,https://rsssfbrasil.com/tablesr/rn1930.htm
+1934,2º Turno,,1,ABC,ABC,6,6,0,0,24,5,12,https://rsssfbrasil.com/tablesr/rn1934.htm
+1934,2º Turno,,2,AMÉRICA,América-RN,5,3,0,2,13,8,6,https://rsssfbrasil.com/tablesr/rn1934.htm
+1934,2º Turno,,3,SPORT,Sport Club Natal,5,3,0,2,14,13,6,https://rsssfbrasil.com/tablesr/rn1934.htm
+1934,2º Turno,,4,FORÇA E LUZ,CS Força e Luz,6,1,0,5,4,29,2,https://rsssfbrasil.com/tablesr/rn1934.htm
 1943,1º Turno,,1,Santa Cruz/N,Santa Cruz Esporte e Cultura,5,3,1,1,7,8,7,https://rsssfbrasil.com/tablesr/rn1943.htm
 1943,1º Turno,,2,América,América-RN,5,3,1,1,20,12,7,https://rsssfbrasil.com/tablesr/rn1943.htm
 1943,1º Turno,,3,ABC,ABC,5,3,0,2,11,10,6,https://rsssfbrasil.com/tablesr/rn1943.htm
@@ -141,16 +145,6 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1954,Primeira fase,,4,Riachuelo,Riachuelo-RN,10,4,1,5,20,21,9,https://rsssfbrasil.com/tablesr/rn1954.htm
 1954,Primeira fase,,5,Santa Cruz,Santa Cruz Esporte e Cultura,10,4,0,6,23,30,8,https://rsssfbrasil.com/tablesr/rn1954.htm
 1954,Primeira fase,,6,Atlético,Atlético Potiguar,10,1,0,9,8,42,2,https://rsssfbrasil.com/tablesr/rn1954.htm
-1954,Primeira fase,,1,ABC,ABC,10,7,1,2,33,12,15,https://rsssfbrasil.com/tablesr/rn1954.htm
-1954,Primeira fase,,2,América,América-RN,10,7,0,3,25,13,14,https://rsssfbrasil.com/tablesr/rn1954.htm
-1954,Primeira fase,,3,Alecrim,Alecrim,10,6,0,4,22,13,12,https://rsssfbrasil.com/tablesr/rn1954.htm
-1954,Primeira fase,,4,Riachuelo,Riachuelo-RN,10,4,1,5,20,21,9,https://rsssfbrasil.com/tablesr/rn1954.htm
-1954,Primeira fase,,5,Santa Cruz,Santa Cruz Esporte e Cultura,10,4,0,6,23,30,8,https://rsssfbrasil.com/tablesr/rn1954.htm
-1954,Primeira fase,,6,Atlético,Atlético Potiguar,10,1,0,9,8,42,2,https://rsssfbrasil.com/tablesr/rn1954.htm
-1954,Segunda fase,,1,ABC,ABC,6,5,1,0,15,4,11,https://rsssfbrasil.com/tablesr/rn1954.htm
-1954,Segunda fase,,2,América,América-RN,6,4,1,1,13,5,9,https://rsssfbrasil.com/tablesr/rn1954.htm
-1954,Segunda fase,,3,Riachuelo,Riachuelo-RN,6,0,2,4,6,14,2,https://rsssfbrasil.com/tablesr/rn1954.htm
-1954,Segunda fase,,4,Alecrim,Alecrim,6,0,2,4,6,17,2,https://rsssfbrasil.com/tablesr/rn1954.htm
 1954,Segunda fase,,1,ABC,ABC,6,5,1,0,15,4,11,https://rsssfbrasil.com/tablesr/rn1954.htm
 1954,Segunda fase,,2,América,América-RN,6,4,1,1,13,5,9,https://rsssfbrasil.com/tablesr/rn1954.htm
 1954,Segunda fase,,3,Riachuelo,Riachuelo-RN,6,0,2,4,6,14,2,https://rsssfbrasil.com/tablesr/rn1954.htm
@@ -1236,17 +1230,6 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1991,1º Turno,,4,Alecrim,Alecrim,5,2,0,3,4,9,4,https://rsssfbrasil.com/tablesr/rn1991.htm
 1991,1º Turno,,5,Atlético,Atlético Potiguar,5,1,0,4,3,7,2,https://rsssfbrasil.com/tablesr/rn1991.htm
 1991,1º Turno,,6,Potyguar,Potyguar Seridoense,5,0,2,3,2,4,2,https://rsssfbrasil.com/tablesr/rn1991.htm
-1991,1º Turno,,1,América,América-RN,5,4,1,0,10,2,9,https://rsssfbrasil.com/tablesr/rn1991.htm
-1991,1º Turno,,2,ABC,ABC,5,4,0,1,9,3,8,https://rsssfbrasil.com/tablesr/rn1991.htm
-1991,1º Turno,,3,Potiguar,Potiguar,5,2,1,2,6,9,5,https://rsssfbrasil.com/tablesr/rn1991.htm
-1991,1º Turno,,4,Alecrim,Alecrim,5,2,0,3,4,9,4,https://rsssfbrasil.com/tablesr/rn1991.htm
-1991,1º Turno,,5,Atlético,Atlético Potiguar,5,1,0,4,3,7,2,https://rsssfbrasil.com/tablesr/rn1991.htm
-1991,1º Turno,,6,Potyguar,Potyguar Seridoense,5,0,2,3,2,4,2,https://rsssfbrasil.com/tablesr/rn1991.htm
-1991,1º Turno - Segunda fase,,1,América,América-RN,8,6,2,0,12,1,14,https://rsssfbrasil.com/tablesr/rn1991.htm
-1991,1º Turno - Segunda fase,,2,Potiguar,Potiguar,8,3,5,0,7,3,11,https://rsssfbrasil.com/tablesr/rn1991.htm
-1991,1º Turno - Segunda fase,,3,ABC,ABC,8,4,2,2,13,6,10,https://rsssfbrasil.com/tablesr/rn1991.htm
-1991,1º Turno - Segunda fase,,4,Alecrim,Alecrim,8,2,1,5,8,10,5,https://rsssfbrasil.com/tablesr/rn1991.htm
-1991,1º Turno - Segunda fase,,5,Atlético,Atlético Potiguar,8,0,0,8,4,24,0,https://rsssfbrasil.com/tablesr/rn1991.htm
 1991,1º Turno - Segunda fase,,1,América,América-RN,8,6,2,0,12,1,14,https://rsssfbrasil.com/tablesr/rn1991.htm
 1991,1º Turno - Segunda fase,,2,Potiguar,Potiguar,8,3,5,0,7,3,11,https://rsssfbrasil.com/tablesr/rn1991.htm
 1991,1º Turno - Segunda fase,,3,ABC,ABC,8,4,2,2,13,6,10,https://rsssfbrasil.com/tablesr/rn1991.htm
@@ -1258,17 +1241,6 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1991,2º Turno,,4,Potyguar,Potyguar Seridoense,5,1,2,2,7,7,4,https://rsssfbrasil.com/tablesr/rn1991.htm
 1991,2º Turno,,5,Potiguar,Potiguar,5,1,1,3,3,7,3,https://rsssfbrasil.com/tablesr/rn1991.htm
 1991,2º Turno,,6,Atlético,Atlético Potiguar,5,0,2,3,1,10,2,https://rsssfbrasil.com/tablesr/rn1991.htm
-1991,2º Turno,,1,ABC,ABC,5,5,0,0,8,1,10,https://rsssfbrasil.com/tablesr/rn1991.htm
-1991,2º Turno,,2,América,América-RN,5,3,0,2,8,2,6,https://rsssfbrasil.com/tablesr/rn1991.htm
-1991,2º Turno,,3,Alecrim,Alecrim,5,2,1,2,5,5,5,https://rsssfbrasil.com/tablesr/rn1991.htm
-1991,2º Turno,,4,Potyguar,Potyguar Seridoense,5,1,2,2,7,7,4,https://rsssfbrasil.com/tablesr/rn1991.htm
-1991,2º Turno,,5,Potiguar,Potiguar,5,1,1,3,3,7,3,https://rsssfbrasil.com/tablesr/rn1991.htm
-1991,2º Turno,,6,Atlético,Atlético Potiguar,5,0,2,3,1,10,2,https://rsssfbrasil.com/tablesr/rn1991.htm
-1991,2º Turno - Segunda fase,,1,ABC,ABC,8,6,2,0,13,4,14,https://rsssfbrasil.com/tablesr/rn1991.htm
-1991,2º Turno - Segunda fase,,2,Potiguar,Potiguar,8,4,3,1,9,5,11,https://rsssfbrasil.com/tablesr/rn1991.htm
-1991,2º Turno - Segunda fase,,3,América,América-RN,8,3,2,3,14,9,8,https://rsssfbrasil.com/tablesr/rn1991.htm
-1991,2º Turno - Segunda fase,,4,Alecrim,Alecrim,8,1,3,4,5,11,5,https://rsssfbrasil.com/tablesr/rn1991.htm
-1991,2º Turno - Segunda fase,,5,Potyguar,Potyguar Seridoense,8,0,2,6,4,16,2,https://rsssfbrasil.com/tablesr/rn1991.htm
 1991,2º Turno - Segunda fase,,1,ABC,ABC,8,6,2,0,13,4,14,https://rsssfbrasil.com/tablesr/rn1991.htm
 1991,2º Turno - Segunda fase,,2,Potiguar,Potiguar,8,4,3,1,9,5,11,https://rsssfbrasil.com/tablesr/rn1991.htm
 1991,2º Turno - Segunda fase,,3,América,América-RN,8,3,2,3,14,9,8,https://rsssfbrasil.com/tablesr/rn1991.htm
@@ -1309,14 +1281,6 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1993,1º Turno,,6,Currais Novos,Currais Novos,7,1,3,3,11,15,5,https://rsssfbrasil.com/tablesr/rn1993.htm
 1993,1º Turno,,7,Atlético,Atlético Potiguar,7,1,2,4,5,13,4,https://rsssfbrasil.com/tablesr/rn1993.htm
 1993,1º Turno,,8,Riachuelo,Riachuelo-RN,7,0,2,5,4,19,2,https://rsssfbrasil.com/tablesr/rn1993.htm
-1993,1º Turno,,1,ABC,ABC,7,5,1,1,23,6,11,https://rsssfbrasil.com/tablesr/rn1993.htm
-1993,1º Turno,,2,América,América-RN,7,5,1,1,17,7,11,https://rsssfbrasil.com/tablesr/rn1993.htm
-1993,1º Turno,,3,Desportiva,Desportiva Vale do Açu,7,4,1,2,11,9,9,https://rsssfbrasil.com/tablesr/rn1993.htm
-1993,1º Turno,,4,Coríntians,Coríntians-RN,7,3,2,2,5,5,8,https://rsssfbrasil.com/tablesr/rn1993.htm
-1993,1º Turno,,5,Alecrim,Alecrim,7,1,4,2,8,10,6,https://rsssfbrasil.com/tablesr/rn1993.htm
-1993,1º Turno,,6,Currais Novos,Currais Novos,7,1,3,3,11,15,5,https://rsssfbrasil.com/tablesr/rn1993.htm
-1993,1º Turno,,7,Atlético,Atlético Potiguar,7,1,2,4,5,13,4,https://rsssfbrasil.com/tablesr/rn1993.htm
-1993,1º Turno,,8,Riachuelo,Riachuelo-RN,7,0,2,5,4,19,2,https://rsssfbrasil.com/tablesr/rn1993.htm
 1993,1º Turno - Segunda fase,,1,América,América-RN,3,1,2,0,5,4,4,https://rsssfbrasil.com/tablesr/rn1993.htm
 1993,1º Turno - Segunda fase,,2,ABC,ABC,3,1,1,1,7,5,3,https://rsssfbrasil.com/tablesr/rn1993.htm
 1993,1º Turno - Segunda fase,,3,Desportiva,Desportiva Vale do Açu,3,1,1,1,1,3,3,https://rsssfbrasil.com/tablesr/rn1993.htm
@@ -1329,24 +1293,10 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1993,2º Turno,,6,Currais Novos,Currais Novos,7,2,1,4,10,8,5,https://rsssfbrasil.com/tablesr/rn1993.htm
 1993,2º Turno,,7,Riachuelo,Riachuelo-RN,7,1,3,3,6,6,5,https://rsssfbrasil.com/tablesr/rn1993.htm
 1993,2º Turno,,8,Atlético,Atlético Potiguar,7,0,0,7,5,25,0,https://rsssfbrasil.com/tablesr/rn1993.htm
-1993,2º Turno,,1,América,América-RN,7,6,1,0,9,3,13,https://rsssfbrasil.com/tablesr/rn1993.htm
-1993,2º Turno,,2,Coríntians,Coríntians-RN,7,5,2,0,13,3,12,https://rsssfbrasil.com/tablesr/rn1993.htm
-1993,2º Turno,,3,Desportiva,Desportiva Vale do Açu,7,4,0,3,14,12,8,https://rsssfbrasil.com/tablesr/rn1993.htm
-1993,2º Turno,,4,ABC,ABC,7,3,1,3,9,8,7,https://rsssfbrasil.com/tablesr/rn1993.htm
-1993,2º Turno,,5,Alecrim,Alecrim,7,2,2,3,6,7,6,https://rsssfbrasil.com/tablesr/rn1993.htm
-1993,2º Turno,,6,Currais Novos,Currais Novos,7,2,1,4,10,8,5,https://rsssfbrasil.com/tablesr/rn1993.htm
-1993,2º Turno,,7,Riachuelo,Riachuelo-RN,7,1,3,3,6,6,5,https://rsssfbrasil.com/tablesr/rn1993.htm
-1993,2º Turno,,8,Atlético,Atlético Potiguar,7,0,0,7,5,25,0,https://rsssfbrasil.com/tablesr/rn1993.htm
 1993,2º Turno - Segunda fase,,1,ABC,ABC,3,2,1,0,4,0,5,https://rsssfbrasil.com/tablesr/rn1993.htm
 1993,2º Turno - Segunda fase,,2,Coríntians,Coríntians-RN,3,1,2,0,4,1,4,https://rsssfbrasil.com/tablesr/rn1993.htm
 1993,2º Turno - Segunda fase,,3,América,América-RN,3,1,1,1,4,1,3,https://rsssfbrasil.com/tablesr/rn1993.htm
 1993,2º Turno - Segunda fase,,4,Desportiva,Desportiva Vale do Açu,3,0,0,3,1,11,0,https://rsssfbrasil.com/tablesr/rn1993.htm
-1993,3º Turno,,1,ABC,ABC,5,3,2,0,10,5,8,https://rsssfbrasil.com/tablesr/rn1993.htm
-1993,3º Turno,,2,América,América-RN,5,3,1,1,13,5,7,https://rsssfbrasil.com/tablesr/rn1993.htm
-1993,3º Turno,,3,Coríntians,Coríntians-RN,5,3,1,1,12,9,7,https://rsssfbrasil.com/tablesr/rn1993.htm
-1993,3º Turno,,4,Alecrim,Alecrim,5,2,0,3,6,6,4,https://rsssfbrasil.com/tablesr/rn1993.htm
-1993,3º Turno,,5,Desportiva,Desportiva Vale do Açu,5,2,0,3,4,8,4,https://rsssfbrasil.com/tablesr/rn1993.htm
-1993,3º Turno,,6,Currais Novos,Currais Novos,5,0,0,5,2,14,0,https://rsssfbrasil.com/tablesr/rn1993.htm
 1993,3º Turno,,1,ABC,ABC,5,3,2,0,10,5,8,https://rsssfbrasil.com/tablesr/rn1993.htm
 1993,3º Turno,,2,América,América-RN,5,3,1,1,13,5,7,https://rsssfbrasil.com/tablesr/rn1993.htm
 1993,3º Turno,,3,Coríntians,Coríntians-RN,5,3,1,1,12,9,7,https://rsssfbrasil.com/tablesr/rn1993.htm
@@ -1375,26 +1325,6 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1994,1º Turno,,3,Currais Novos,Currais Novos,10,1,7,2,12,13,9,https://rsssfbrasil.com/tablesr/rn1994.htm
 1994,1º Turno,,4,Desportiva,Desportiva Vale do Açu,10,2,4,4,11,21,8,https://rsssfbrasil.com/tablesr/rn1994.htm
 1994,1º Turno,,5,Areia Branca,Areia Branca,10,1,4,5,8,19,6,https://rsssfbrasil.com/tablesr/rn1994.htm
-1994,1º Turno,,1,ABC,ABC,10,7,2,1,30,11,16,https://rsssfbrasil.com/tablesr/rn1994.htm
-1994,1º Turno,,2,Coríntians,Coríntians-RN,10,4,5,1,12,6,13,https://rsssfbrasil.com/tablesr/rn1994.htm
-1994,1º Turno,,3,Alecrim,Alecrim,10,4,4,2,11,7,12,https://rsssfbrasil.com/tablesr/rn1994.htm
-1994,1º Turno,,4,Potiguar,Potiguar,10,2,5,3,11,11,9,https://rsssfbrasil.com/tablesr/rn1994.htm
-1994,1º Turno,,5,Vênus,Vênus-RN,10,1,5,4,14,21,7,https://rsssfbrasil.com/tablesr/rn1994.htm
-1994,1º Turno,,1,América,América-RN,10,4,2,4,12,9,10,https://rsssfbrasil.com/tablesr/rn1994.htm
-1994,1º Turno,,2,Caicó,Caicó,10,3,4,3,13,16,10,https://rsssfbrasil.com/tablesr/rn1994.htm
-1994,1º Turno,,3,Currais Novos,Currais Novos,10,1,7,2,12,13,9,https://rsssfbrasil.com/tablesr/rn1994.htm
-1994,1º Turno,,4,Desportiva,Desportiva Vale do Açu,10,2,4,4,11,21,8,https://rsssfbrasil.com/tablesr/rn1994.htm
-1994,1º Turno,,5,Areia Branca,Areia Branca,10,1,4,5,8,19,6,https://rsssfbrasil.com/tablesr/rn1994.htm
-1994,2º Turno,,1,América,América-RN,10,8,1,1,17,1,17,https://rsssfbrasil.com/tablesr/rn1994.htm
-1994,2º Turno,,2,Potiguar,Potiguar,10,4,4,2,14,17,12,https://rsssfbrasil.com/tablesr/rn1994.htm
-1994,2º Turno,,3,Vênus,Vênus-RN,10,3,4,3,11,13,10,https://rsssfbrasil.com/tablesr/rn1994.htm
-1994,2º Turno,,4,Coríntians,Coríntians-RN,10,3,4,3,11,14,10,https://rsssfbrasil.com/tablesr/rn1994.htm
-1994,2º Turno,,5,Alecrim,Alecrim,10,2,1,7,7,13,5,https://rsssfbrasil.com/tablesr/rn1994.htm
-1994,2º Turno,,1,ABC,ABC,10,5,2,3,16,7,12,https://rsssfbrasil.com/tablesr/rn1994.htm
-1994,2º Turno,,2,Caicó,Caicó,10,4,2,4,12,10,10,https://rsssfbrasil.com/tablesr/rn1994.htm
-1994,2º Turno,,3,Desportiva,Desportiva Vale do Açu,10,3,3,4,9,14,9,https://rsssfbrasil.com/tablesr/rn1994.htm
-1994,2º Turno,,4,Areia Branca,Areia Branca,10,3,3,4,10,15,9,https://rsssfbrasil.com/tablesr/rn1994.htm
-1994,2º Turno,,5,Currais Novos,Currais Novos,10,2,4,4,11,14,8,https://rsssfbrasil.com/tablesr/rn1994.htm
 1994,2º Turno,,1,América,América-RN,10,8,1,1,17,1,17,https://rsssfbrasil.com/tablesr/rn1994.htm
 1994,2º Turno,,2,Potiguar,Potiguar,10,4,4,2,14,17,12,https://rsssfbrasil.com/tablesr/rn1994.htm
 1994,2º Turno,,3,Vênus,Vênus-RN,10,3,4,3,11,13,10,https://rsssfbrasil.com/tablesr/rn1994.htm
@@ -1580,26 +1510,6 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2001,Primeira fase,,8,Pauferrense,Pauferrense,9,1,2,6,6,18,5,https://rsssfbrasil.com/tablesr/rn2001.htm
 2001,Primeira fase,,9,Alecrim,Alecrim,9,0,2,7,5,20,2,https://rsssfbrasil.com/tablesr/rn2001.htm
 2001,Primeira fase,,10,Baraúnas,Baraúnas,9,0,2,7,7,23,2,https://rsssfbrasil.com/tablesr/rn2001.htm
-2001,Primeira fase,,1,Coríntians,Coríntians-RN,9,7,2,0,22,5,23,https://rsssfbrasil.com/tablesr/rn2001.htm
-2001,Primeira fase,,2,ABC,ABC,9,5,3,1,24,8,18,https://rsssfbrasil.com/tablesr/rn2001.htm
-2001,Primeira fase,,3,São Gonçalo,São Gonçalo-RN,9,5,2,2,11,5,17,https://rsssfbrasil.com/tablesr/rn2001.htm
-2001,Primeira fase,,4,CAP,Atlético Piranhas,9,5,1,3,13,12,16,https://rsssfbrasil.com/tablesr/rn2001.htm
-2001,Primeira fase,,5,América,América-RN,9,4,4,1,11,6,16,https://rsssfbrasil.com/tablesr/rn2001.htm
-2001,Primeira fase,,6,Potiguar,Potiguar,9,4,3,2,14,9,15,https://rsssfbrasil.com/tablesr/rn2001.htm
-2001,Primeira fase,,7,Parnamirim,Parnamirim SC,9,2,3,4,10,15,9,https://rsssfbrasil.com/tablesr/rn2001.htm
-2001,Primeira fase,,8,Pauferrense,Pauferrense,9,1,2,6,6,18,5,https://rsssfbrasil.com/tablesr/rn2001.htm
-2001,Primeira fase,,9,Alecrim,Alecrim,9,0,2,7,5,20,2,https://rsssfbrasil.com/tablesr/rn2001.htm
-2001,Primeira fase,,10,Baraúnas,Baraúnas,9,0,2,7,7,23,2,https://rsssfbrasil.com/tablesr/rn2001.htm
-2001,Segunda fase,,1,Coríntians,Coríntians-RN,9,7,1,1,20,4,22,https://rsssfbrasil.com/tablesr/rn2001.htm
-2001,Segunda fase,,2,América,América-RN,9,7,0,2,22,7,21,https://rsssfbrasil.com/tablesr/rn2001.htm
-2001,Segunda fase,,3,ABC,ABC,9,6,3,0,21,7,21,https://rsssfbrasil.com/tablesr/rn2001.htm
-2001,Segunda fase,,4,São Gonçalo,São Gonçalo-RN,9,4,4,1,15,5,16,https://rsssfbrasil.com/tablesr/rn2001.htm
-2001,Segunda fase,,5,CAP,Atlético Piranhas,9,4,3,2,19,10,15,https://rsssfbrasil.com/tablesr/rn2001.htm
-2001,Segunda fase,,6,Potiguar,Potiguar,9,4,0,5,15,19,12,https://rsssfbrasil.com/tablesr/rn2001.htm
-2001,Segunda fase,,7,Pauferrense,Pauferrense,9,2,2,5,9,13,8,https://rsssfbrasil.com/tablesr/rn2001.htm
-2001,Segunda fase,,8,Alecrim,Alecrim,9,2,2,5,10,29,8,https://rsssfbrasil.com/tablesr/rn2001.htm
-2001,Segunda fase,,9,Parnamirim,Parnamirim SC,9,1,1,7,13,24,4,https://rsssfbrasil.com/tablesr/rn2001.htm
-2001,Segunda fase,,10,Baraúnas,Baraúnas,9,0,0,9,2,28,0,https://rsssfbrasil.com/tablesr/rn2001.htm
 2001,Segunda fase,,1,Coríntians,Coríntians-RN,9,7,1,1,20,4,22,https://rsssfbrasil.com/tablesr/rn2001.htm
 2001,Segunda fase,,2,América,América-RN,9,7,0,2,22,7,21,https://rsssfbrasil.com/tablesr/rn2001.htm
 2001,Segunda fase,,3,ABC,ABC,9,6,3,0,21,7,21,https://rsssfbrasil.com/tablesr/rn2001.htm
@@ -1726,36 +1636,12 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2008,Primeira fase,Grupo A,4,Potyguar/CN,Potyguar Seridoense,5,2,0,3,7,8,6,https://rsssfbrasil.com/tablesr/rn2008.htm
 2008,Primeira fase,Grupo A,5,Potiguar/P,Potiguar de Parnamirim,5,1,0,4,5,9,3,https://rsssfbrasil.com/tablesr/rn2008.htm
 2008,Primeira fase,Grupo A,6,São Gonçalo,São Gonçalo-RN,5,0,2,3,6,10,2,https://rsssfbrasil.com/tablesr/rn2008.htm
-2008,Primeira fase,Grupo A,1,ABC,ABC,5,4,1,0,11,3,13,https://rsssfbrasil.com/tablesr/rn2008.htm
-2008,Primeira fase,Grupo A,2,Santa Cruz,Santa Cruz-RN,5,3,1,1,10,8,10,https://rsssfbrasil.com/tablesr/rn2008.htm
-2008,Primeira fase,Grupo A,3,Potiguar/M,Potiguar,5,2,2,1,9,10,8,https://rsssfbrasil.com/tablesr/rn2008.htm
-2008,Primeira fase,Grupo A,4,Potyguar/CN,Potyguar Seridoense,5,2,0,3,7,8,6,https://rsssfbrasil.com/tablesr/rn2008.htm
-2008,Primeira fase,Grupo A,5,Potiguar/P,Potiguar de Parnamirim,5,1,0,4,5,9,3,https://rsssfbrasil.com/tablesr/rn2008.htm
-2008,Primeira fase,Grupo A,6,São Gonçalo,São Gonçalo-RN,5,0,2,3,6,10,2,https://rsssfbrasil.com/tablesr/rn2008.htm
 2008,Primeira fase,Grupo B,1,ASSU,ASSU,5,3,2,0,5,2,11,https://rsssfbrasil.com/tablesr/rn2008.htm
 2008,Primeira fase,Grupo B,2,Baraúnas,Baraúnas,5,2,2,1,6,3,8,https://rsssfbrasil.com/tablesr/rn2008.htm
 2008,Primeira fase,Grupo B,3,América,América-RN,5,2,2,1,5,4,8,https://rsssfbrasil.com/tablesr/rn2008.htm
 2008,Primeira fase,Grupo B,4,Alecrim,Alecrim,5,2,0,3,6,7,6,https://rsssfbrasil.com/tablesr/rn2008.htm
 2008,Primeira fase,Grupo B,5,Macau,Macau,5,1,1,3,2,4,4,https://rsssfbrasil.com/tablesr/rn2008.htm
 2008,Primeira fase,Grupo B,6,Coríntians,Coríntians-RN,5,1,1,3,3,7,4,https://rsssfbrasil.com/tablesr/rn2008.htm
-2008,Primeira fase,Grupo B,1,ASSU,ASSU,5,3,2,0,5,2,11,https://rsssfbrasil.com/tablesr/rn2008.htm
-2008,Primeira fase,Grupo B,2,Baraúnas,Baraúnas,5,2,2,1,6,3,8,https://rsssfbrasil.com/tablesr/rn2008.htm
-2008,Primeira fase,Grupo B,3,América,América-RN,5,2,2,1,5,4,8,https://rsssfbrasil.com/tablesr/rn2008.htm
-2008,Primeira fase,Grupo B,4,Alecrim,Alecrim,5,2,0,3,6,7,6,https://rsssfbrasil.com/tablesr/rn2008.htm
-2008,Primeira fase,Grupo B,5,Macau,Macau,5,1,1,3,2,4,4,https://rsssfbrasil.com/tablesr/rn2008.htm
-2008,Primeira fase,Grupo B,6,Coríntians,Coríntians-RN,5,1,1,3,3,7,4,https://rsssfbrasil.com/tablesr/rn2008.htm
-2008,Primeira fase,Grupo A,1,Potyguar/CN,Potyguar Seridoense,6,5,0,1,13,7,15,https://rsssfbrasil.com/tablesr/rn2008.htm
-2008,Primeira fase,Grupo A,2,Potiguar/M,Potiguar,6,4,1,1,11,4,13,https://rsssfbrasil.com/tablesr/rn2008.htm
-2008,Primeira fase,Grupo A,3,ABC,ABC,6,2,2,2,7,8,8,https://rsssfbrasil.com/tablesr/rn2008.htm
-2008,Primeira fase,Grupo A,4,Santa Cruz,Santa Cruz-RN,6,1,4,1,10,9,7,https://rsssfbrasil.com/tablesr/rn2008.htm
-2008,Primeira fase,Grupo A,5,São Gonçalo,São Gonçalo-RN,6,1,3,2,11,12,6,https://rsssfbrasil.com/tablesr/rn2008.htm
-2008,Primeira fase,Grupo A,6,Potiguar/P,Potiguar de Parnamirim,6,1,1,4,7,11,4,https://rsssfbrasil.com/tablesr/rn2008.htm
-2008,Primeira fase,Grupo B,1,Alecrim,Alecrim,6,3,2,1,8,6,11,https://rsssfbrasil.com/tablesr/rn2008.htm
-2008,Primeira fase,Grupo B,2,América,América-RN,6,2,3,1,10,8,9,https://rsssfbrasil.com/tablesr/rn2008.htm
-2008,Primeira fase,Grupo B,3,Baraúnas,Baraúnas,6,1,3,2,8,11,6,https://rsssfbrasil.com/tablesr/rn2008.htm
-2008,Primeira fase,Grupo B,4,Macau,Macau,6,1,2,3,6,9,5,https://rsssfbrasil.com/tablesr/rn2008.htm
-2008,Primeira fase,Grupo B,5,Coríntians,Coríntians-RN,6,1,1,4,4,10,4,https://rsssfbrasil.com/tablesr/rn2008.htm
-2008,Primeira fase,Grupo B,6,ASSU,ASSU,6,3,0,3,15,15,3,https://rsssfbrasil.com/tablesr/rn2008.htm
 2008,Primeira fase,Grupo A,1,Potyguar/CN,Potyguar Seridoense,6,5,0,1,13,7,15,https://rsssfbrasil.com/tablesr/rn2008.htm
 2008,Primeira fase,Grupo A,2,Potiguar/M,Potiguar,6,4,1,1,11,4,13,https://rsssfbrasil.com/tablesr/rn2008.htm
 2008,Primeira fase,Grupo A,3,ABC,ABC,6,2,2,2,7,8,8,https://rsssfbrasil.com/tablesr/rn2008.htm
@@ -1806,26 +1692,6 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2010,Primeira fase,,8,Potyguar/CN,Potyguar Seridoense,9,2,3,4,10,13,9,https://rsssfbrasil.com/tablesr/rn2010.htm
 2010,Primeira fase,,9,ASSU,ASSU,9,2,2,5,8,12,8,https://rsssfbrasil.com/tablesr/rn2010.htm
 2010,Primeira fase,,10,Centenário,Centenário Pauferrense,9,2,2,5,5,16,8,https://rsssfbrasil.com/tablesr/rn2010.htm
-2010,Primeira fase,,1,Coríntians,Coríntians-RN,9,5,3,1,15,11,18,https://rsssfbrasil.com/tablesr/rn2010.htm
-2010,Primeira fase,,2,América,América-RN,9,4,3,2,16,9,15,https://rsssfbrasil.com/tablesr/rn2010.htm
-2010,Primeira fase,,3,ABC,ABC,9,4,3,2,17,13,15,https://rsssfbrasil.com/tablesr/rn2010.htm
-2010,Primeira fase,,4,Alecrim,Alecrim,9,3,6,0,12,8,15,https://rsssfbrasil.com/tablesr/rn2010.htm
-2010,Primeira fase,,5,Baraúnas,Baraúnas,9,3,3,3,12,10,12,https://rsssfbrasil.com/tablesr/rn2010.htm
-2010,Primeira fase,,6,Potiguar/M,Potiguar,9,2,4,3,14,15,10,https://rsssfbrasil.com/tablesr/rn2010.htm
-2010,Primeira fase,,7,Santa Cruz,Santa Cruz-RN,9,2,3,4,11,13,9,https://rsssfbrasil.com/tablesr/rn2010.htm
-2010,Primeira fase,,8,Potyguar/CN,Potyguar Seridoense,9,2,3,4,10,13,9,https://rsssfbrasil.com/tablesr/rn2010.htm
-2010,Primeira fase,,9,ASSU,ASSU,9,2,2,5,8,12,8,https://rsssfbrasil.com/tablesr/rn2010.htm
-2010,Primeira fase,,10,Centenário,Centenário Pauferrense,9,2,2,5,5,16,8,https://rsssfbrasil.com/tablesr/rn2010.htm
-2010,Segunda fase,,1,ABC,ABC,9,7,2,0,27,8,23,https://rsssfbrasil.com/tablesr/rn2010.htm
-2010,Segunda fase,,2,América,América-RN,9,5,2,2,15,9,17,https://rsssfbrasil.com/tablesr/rn2010.htm
-2010,Segunda fase,,3,Santa Cruz,Santa Cruz-RN,9,5,1,3,16,10,16,https://rsssfbrasil.com/tablesr/rn2010.htm
-2010,Segunda fase,,4,Centenário,Centenário Pauferrense,9,5,0,4,15,12,15,https://rsssfbrasil.com/tablesr/rn2010.htm
-2010,Segunda fase,,5,Potiguar/M,Potiguar,9,4,2,3,12,7,14,https://rsssfbrasil.com/tablesr/rn2010.htm
-2010,Segunda fase,,6,Coríntians,Coríntians-RN,9,4,0,5,15,18,12,https://rsssfbrasil.com/tablesr/rn2010.htm
-2010,Segunda fase,,7,ASSU,ASSU,9,3,2,4,11,15,11,https://rsssfbrasil.com/tablesr/rn2010.htm
-2010,Segunda fase,,8,Baraúnas,Baraúnas,9,3,2,4,8,18,11,https://rsssfbrasil.com/tablesr/rn2010.htm
-2010,Segunda fase,,9,Alecrim,Alecrim,9,2,1,6,14,18,7,https://rsssfbrasil.com/tablesr/rn2010.htm
-2010,Segunda fase,,10,Potyguar/CN,Potyguar Seridoense,9,1,0,8,8,26,3,https://rsssfbrasil.com/tablesr/rn2010.htm
 2010,Segunda fase,,1,ABC,ABC,9,7,2,0,27,8,23,https://rsssfbrasil.com/tablesr/rn2010.htm
 2010,Segunda fase,,2,América,América-RN,9,5,2,2,15,9,17,https://rsssfbrasil.com/tablesr/rn2010.htm
 2010,Segunda fase,,3,Santa Cruz,Santa Cruz-RN,9,5,1,3,16,10,16,https://rsssfbrasil.com/tablesr/rn2010.htm
@@ -1856,26 +1722,6 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2011,Primeira fase,,8,ASSU,ASSU,9,3,0,6,6,17,9,https://rsssfbrasil.com/tablesr/rn2011.htm
 2011,Primeira fase,,9,Coríntians,Coríntians-RN,9,1,4,4,5,8,7,https://rsssfbrasil.com/tablesr/rn2011.htm
 2011,Primeira fase,,10,Centenário,Centenário Pauferrense,9,0,2,7,3,15,2,https://rsssfbrasil.com/tablesr/rn2011.htm
-2011,Primeira fase,,1,Santa Cruz,Santa Cruz-RN,9,8,1,0,16,5,25,https://rsssfbrasil.com/tablesr/rn2011.htm
-2011,Primeira fase,,2,ABC,ABC,9,8,0,1,26,5,24,https://rsssfbrasil.com/tablesr/rn2011.htm
-2011,Primeira fase,,3,América,América-RN,9,6,0,3,13,5,18,https://rsssfbrasil.com/tablesr/rn2011.htm
-2011,Primeira fase,,4,Palmeira,Palmeira do Potengi,9,4,1,4,10,10,13,https://rsssfbrasil.com/tablesr/rn2011.htm
-2011,Primeira fase,,5,Alecrim,Alecrim,9,3,2,4,7,12,11,https://rsssfbrasil.com/tablesr/rn2011.htm
-2011,Primeira fase,,6,Baraúnas,Baraúnas,9,3,1,5,5,7,10,https://rsssfbrasil.com/tablesr/rn2011.htm
-2011,Primeira fase,,7,Potiguar,Potiguar,9,2,3,4,5,12,9,https://rsssfbrasil.com/tablesr/rn2011.htm
-2011,Primeira fase,,8,ASSU,ASSU,9,3,0,6,6,17,9,https://rsssfbrasil.com/tablesr/rn2011.htm
-2011,Primeira fase,,9,Coríntians,Coríntians-RN,9,1,4,4,5,8,7,https://rsssfbrasil.com/tablesr/rn2011.htm
-2011,Primeira fase,,10,Centenário,Centenário Pauferrense,9,0,2,7,3,15,2,https://rsssfbrasil.com/tablesr/rn2011.htm
-2011,Primeira fase,,1,ABC,ABC,9,8,1,0,16,3,25,https://rsssfbrasil.com/tablesr/rn2011.htm
-2011,Primeira fase,,2,América,América-RN,9,6,1,2,22,4,19,https://rsssfbrasil.com/tablesr/rn2011.htm
-2011,Primeira fase,,3,Baraúnas,Baraúnas,9,4,2,3,16,11,14,https://rsssfbrasil.com/tablesr/rn2011.htm
-2011,Primeira fase,,4,Palmeira,Palmeira do Potengi,9,4,2,3,14,11,14,https://rsssfbrasil.com/tablesr/rn2011.htm
-2011,Primeira fase,,5,Santa Cruz,Santa Cruz-RN,9,3,3,3,14,11,12,https://rsssfbrasil.com/tablesr/rn2011.htm
-2011,Primeira fase,,6,Coríntians,Coríntians-RN,9,3,2,4,11,16,11,https://rsssfbrasil.com/tablesr/rn2011.htm
-2011,Primeira fase,,7,Centenário,Centenário Pauferrense,9,3,1,5,5,17,10,https://rsssfbrasil.com/tablesr/rn2011.htm
-2011,Primeira fase,,8,Potiguar,Potiguar,9,3,0,6,9,15,9,https://rsssfbrasil.com/tablesr/rn2011.htm
-2011,Primeira fase,,9,ASSU,ASSU,9,2,2,5,13,21,8,https://rsssfbrasil.com/tablesr/rn2011.htm
-2011,Primeira fase,,10,Alecrim,Alecrim,9,1,2,6,4,15,5,https://rsssfbrasil.com/tablesr/rn2011.htm
 2011,Primeira fase,,1,ABC,ABC,9,8,1,0,16,3,25,https://rsssfbrasil.com/tablesr/rn2011.htm
 2011,Primeira fase,,2,América,América-RN,9,6,1,2,22,4,19,https://rsssfbrasil.com/tablesr/rn2011.htm
 2011,Primeira fase,,3,Baraúnas,Baraúnas,9,4,2,3,16,11,14,https://rsssfbrasil.com/tablesr/rn2011.htm
@@ -1906,16 +1752,6 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2012,Primeira fase,,8,ASSU,ASSU,9,3,1,5,9,15,10,https://rsssfbrasil.com/tablesr/rn2012.htm
 2012,Primeira fase,,9,Caicó,Caicó,9,2,2,5,6,21,8,https://rsssfbrasil.com/tablesr/rn2012.htm
 2012,Primeira fase,,10,Alecrim,Alecrim,9,1,2,6,8,18,5,https://rsssfbrasil.com/tablesr/rn2012.htm
-2012,Primeira fase,,1,ABC,ABC,9,5,3,1,18,9,18,https://rsssfbrasil.com/tablesr/rn2012.htm
-2012,Primeira fase,,2,América,América-RN,9,5,1,3,22,10,16,https://rsssfbrasil.com/tablesr/rn2012.htm
-2012,Primeira fase,,3,Santa Cruz,Santa Cruz-RN,9,5,0,4,17,9,15,https://rsssfbrasil.com/tablesr/rn2012.htm
-2012,Primeira fase,,4,Coríntians,Coríntians-RN,9,4,3,2,11,6,15,https://rsssfbrasil.com/tablesr/rn2012.htm
-2012,Primeira fase,,5,Potiguar,Potiguar,9,4,1,4,12,14,13,https://rsssfbrasil.com/tablesr/rn2012.htm
-2012,Primeira fase,,6,Palmeira,Palmeira do Potengi,9,4,1,4,8,11,13,https://rsssfbrasil.com/tablesr/rn2012.htm
-2012,Primeira fase,,7,Baraúnas,Baraúnas,9,3,4,2,8,6,13,https://rsssfbrasil.com/tablesr/rn2012.htm
-2012,Primeira fase,,8,ASSU,ASSU,9,3,1,5,9,15,10,https://rsssfbrasil.com/tablesr/rn2012.htm
-2012,Primeira fase,,9,Caicó,Caicó,9,2,2,5,6,21,8,https://rsssfbrasil.com/tablesr/rn2012.htm
-2012,Primeira fase,,10,Alecrim,Alecrim,9,1,2,6,8,18,5,https://rsssfbrasil.com/tablesr/rn2012.htm
 2012,Primeira fase,,1,ABC,ABC,9,6,2,1,13,3,20,https://rsssfbrasil.com/tablesr/rn2012.htm
 2012,Primeira fase,,2,Baraúnas,Baraúnas,9,5,3,1,9,4,18,https://rsssfbrasil.com/tablesr/rn2012.htm
 2012,Primeira fase,,3,Santa Cruz,Santa Cruz-RN,9,4,3,2,12,5,15,https://rsssfbrasil.com/tablesr/rn2012.htm
@@ -1926,24 +1762,6 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2012,Primeira fase,,8,Coríntians,Coríntians-RN,9,1,5,3,9,12,8,https://rsssfbrasil.com/tablesr/rn2012.htm
 2012,Primeira fase,,9,Potiguar,Potiguar,9,1,3,5,4,8,6,https://rsssfbrasil.com/tablesr/rn2012.htm
 2012,Primeira fase,,10,Caicó,Caicó,9,1,2,6,6,20,5,https://rsssfbrasil.com/tablesr/rn2012.htm
-2012,Primeira fase,,1,ABC,ABC,9,6,2,1,13,3,20,https://rsssfbrasil.com/tablesr/rn2012.htm
-2012,Primeira fase,,2,Baraúnas,Baraúnas,9,5,3,1,9,4,18,https://rsssfbrasil.com/tablesr/rn2012.htm
-2012,Primeira fase,,3,Santa Cruz,Santa Cruz-RN,9,4,3,2,12,5,15,https://rsssfbrasil.com/tablesr/rn2012.htm
-2012,Primeira fase,,4,América,América-RN,9,4,2,3,14,10,14,https://rsssfbrasil.com/tablesr/rn2012.htm
-2012,Primeira fase,,5,ASSU,ASSU,9,4,2,3,10,9,14,https://rsssfbrasil.com/tablesr/rn2012.htm
-2012,Primeira fase,,6,Alecrim,Alecrim,9,4,1,4,12,17,13,https://rsssfbrasil.com/tablesr/rn2012.htm
-2012,Primeira fase,,7,Palmeira,Palmeira do Potengi,9,1,5,3,6,7,8,https://rsssfbrasil.com/tablesr/rn2012.htm
-2012,Primeira fase,,8,Coríntians,Coríntians-RN,9,1,5,3,9,12,8,https://rsssfbrasil.com/tablesr/rn2012.htm
-2012,Primeira fase,,9,Potiguar,Potiguar,9,1,3,5,4,8,6,https://rsssfbrasil.com/tablesr/rn2012.htm
-2012,Primeira fase,,10,Caicó,Caicó,9,1,2,6,6,20,5,https://rsssfbrasil.com/tablesr/rn2012.htm
-2013,Primeira fase,,1,Santa Cruz,Santa Cruz-RN,14,9,3,2,18,8,30,https://rsssfbrasil.com/tablesr/rn2013.htm
-2013,Primeira fase,,2,Potiguar/M,Potiguar,14,7,3,4,21,10,24,https://rsssfbrasil.com/tablesr/rn2013.htm
-2013,Primeira fase,,3,Baraúnas,Baraúnas,14,6,5,3,17,10,23,https://rsssfbrasil.com/tablesr/rn2013.htm
-2013,Primeira fase,,4,Alecrim,Alecrim,14,6,4,4,11,9,22,https://rsssfbrasil.com/tablesr/rn2013.htm
-2013,Primeira fase,,5,ASSU,ASSU,14,6,0,8,14,13,18,https://rsssfbrasil.com/tablesr/rn2013.htm
-2013,Primeira fase,,6,Coríntians,Coríntians-RN,14,4,4,6,13,16,16,https://rsssfbrasil.com/tablesr/rn2013.htm
-2013,Primeira fase,,7,Palmeira,Palmeira do Potengi,14,4,2,8,8,21,14,https://rsssfbrasil.com/tablesr/rn2013.htm
-2013,Primeira fase,,8,Potyguar/CN,Potyguar Seridoense,14,2,3,9,12,27,9,https://rsssfbrasil.com/tablesr/rn2013.htm
 2013,Primeira fase,,1,Santa Cruz,Santa Cruz-RN,14,9,3,2,18,8,30,https://rsssfbrasil.com/tablesr/rn2013.htm
 2013,Primeira fase,,2,Potiguar/M,Potiguar,14,7,3,4,21,10,24,https://rsssfbrasil.com/tablesr/rn2013.htm
 2013,Primeira fase,,3,Baraúnas,Baraúnas,14,6,5,3,17,10,23,https://rsssfbrasil.com/tablesr/rn2013.htm

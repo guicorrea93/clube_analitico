@@ -5,12 +5,12 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 103, de 1918 a 2026; sem nenhum jogo: 1920, 1921, 1922, 1923, 1924, 1927, 1928, 1929, 1932, 1933, 1934, 1935, 1936, 1937, 1939, 1940, 1941, 1942, 1955, 1962, 1963, 1964, 1965, 1966, 1967.
-- **Jogos:** 7186; **gols:** 18782; **gols com autor:** 3030 (16%); **cartões:** 0.
+- **Jogos:** 7186; **gols:** 18782; **gols com autor:** 3042 (16%); **cartões:** 0.
 - **Clubes:** 55; **artilheiros:** 46 temporadas com artilheiro (53 linhas, com empates).
 - **Classificação final:** 78 temporadas; **rodada a rodada:** 28 temporadas.
-- **Tabelas publicadas guardadas para conferência:** 2012 linhas.
+- **Tabelas publicadas guardadas para conferência:** 1750 linhas.
 - **No banco (`db/futebol.db`):** não.
-- **Observação da competição:** 1ª divisão do Rio Grande do Norte, de 1919 a 2026 (sem 1918, não terminado, e 1942, cancelado pela guerra). Título dividido em 1925 (Alecrim e ABC). Edições sem página da RSSSF e sem jogos no ogol entram só com campeão e vice.
+- **Observação da competição:** 1ª divisão de Sergipe, de 1918 a 2026 (sem 1919, 1925, 1926, 1930, 1931 e 1938, não disputados). Título dividido em 1982 (Itabaiana e Sergipe). Edições sem página da RSSSF e sem jogos no ogol nem no Futebol Nacional entram só com campeão e vice.
 
 ## 2. Fontes e regras
 
@@ -22,7 +22,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 181 tabelas fecham com os jogos e 125 divergem (cada divergência é explicada no relatório, na temporada).
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 151 tabelas fecham com os jogos e 117 divergem (cada divergência é explicada no relatório, na temporada).
 - Temporadas com alguma tabela divergente: 1945, 1947, 1948, 1949, 1953, 1954, 1956, 1957, 1958, 1959, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1994, 1995, 1996, 1997, 1998, 2000, 2002, 2003, 2004, 2005, 2006, 2008, 2009, 2011, 2012, 2014, 2018, 2022, 2024, 2026.
 - Temporadas sem tabela para conferir: 1918, 1920, 1921, 1922, 1923, 1924, 1927, 1928, 1929, 1932, 1933, 1934, 1935, 1936, 1937, 1939, 1940, 1941, 1942, 1955, 1962, 1963, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1999.
 - Temporadas com menos jogos do que o ogol: 2018 (61 de 62).
@@ -37,7 +37,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1940s | 305 | 100% | 0% | 71% | 0% | 0% | 0% | 0% | 0.0 |
 | 1950s | 559 | 100% | 0% | 56% | 0% | 0% | 0% | 1% | 0.0 |
 | 1960s | 356 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1970s | 1080 | 92% | 0% | 1% | 0% | 0% | 0% | 7% | 0.0 |
+| 1970s | 1080 | 92% | 0% | 1% | 0% | 0% | 0% | 8% | 0.0 |
 | 1980s | 1104 | 100% | 0% | 19% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 1376 | 99% | 0% | 42% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 1104 | 100% | 9% | 95% | 0% | 0% | 0% | 22% | 0.0 |
@@ -201,7 +201,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Confiança: 23
 - Itabaiana: 11
 - Cotinguiba: 6
-- Santa Cruz (Estância): 5
+- Santa Cruz-SE: 5
 - Vasco-SE: 4
 - Palestra-SE: 3
 - Pirambu: 3
@@ -304,6 +304,7 @@ Registradas nos módulos de `coleta/bra-se-1/`; cada uma também aparece no rela
 
 - **3333:** [J.Malucelli] o ogol escreve 'JMalucelli'; é o J. Malucelli do banco (Série A 2000)
 - **24836:** [Novorizontino] Grêmio Novorizontino (2010-); o banco separou o GE Novorizontino (1973-1999) em 20/11/2026
+- **rs-se1-santa-cruz-estancia:** [Santa Cruz-SE] o EC Santa Cruz de Estância, o mesmo clube da Taça Brasil de 1960 e 1961 no banco (BRSE1-001, revisão de 23/12, item 9)
 
 ### Nome de exibição de clube novo, dado à mão (`clubes_se1.MANUAL_NOVO`)
 

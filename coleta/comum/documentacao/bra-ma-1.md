@@ -5,12 +5,12 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 105, de 1918 a 2026; sem nenhum jogo: 1918, 1922, 1923, 1926, 1927, 1928, 1930, 1932, 1937, 1938, 1940, 1941, 1942, 1943, 1944, 1945, 1946, 1949, 1950, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1963, 1965, 1966, 1968, 1969, 1970, 1971, 1976.
-- **Jogos:** 4599; **gols:** 12258; **gols com autor:** 3236 (26%); **cartões:** 0.
+- **Jogos:** 4599; **gols:** 12258; **gols com autor:** 3256 (27%); **cartões:** 0.
 - **Clubes:** 70; **artilheiros:** 93 temporadas com artilheiro (109 linhas, com empates).
 - **Classificação final:** 67 temporadas; **rodada a rodada:** 13 temporadas.
-- **Tabelas publicadas guardadas para conferência:** 2003 linhas.
+- **Tabelas publicadas guardadas para conferência:** 1602 linhas.
 - **No banco (`db/futebol.db`):** não.
-- **Observação da competição:** 1ª divisão do Rio Grande do Norte, de 1919 a 2026 (sem 1918, não terminado, e 1942, cancelado pela guerra). Título dividido em 1925 (Alecrim e ABC). Edições sem página da RSSSF e sem jogos no ogol entram só com campeão e vice.
+- **Observação da competição:** 1ª divisão do Maranhão, de 1918 a 2026 (sem 1929, 1936 e 1939, não disputados, e 1931, suspenso). Edições sem página da RSSSF e sem jogos no ogol nem no Futebol Nacional entram só com campeão e vice.
 
 ## 2. Fontes e regras
 
@@ -22,7 +22,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 237 tabelas fecham com os jogos e 136 divergem (cada divergência é explicada no relatório, na temporada).
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 185 tabelas fecham com os jogos e 117 divergem (cada divergência é explicada no relatório, na temporada).
 - Temporadas com alguma tabela divergente: 1948, 1974, 1977, 1978, 1979, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2008, 2009, 2010, 2012, 2013, 2014, 2015, 2021, 2024.
 - Temporadas sem tabela para conferir: 1918, 1920, 1922, 1923, 1926, 1927, 1928, 1930, 1932, 1933, 1934, 1935, 1937, 1938, 1940, 1941, 1942, 1943, 1944, 1945, 1946, 1947, 1949, 1950, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1963, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1976, 2011, 2023, 2025.
 - Temporadas com menos jogos do que o ogol: nenhuma.
@@ -41,7 +41,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 359 | 90% | 0% | 2% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 916 | 86% | 0% | 1% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 1071 | 88% | 0% | 23% | 0% | 0% | 0% | 9% | 0.0 |
-| 2000s | 1109 | 100% | 6% | 56% | 0% | 0% | 0% | 50% | 0.0 |
+| 2000s | 1109 | 100% | 6% | 56% | 0% | 0% | 0% | 51% | 0.0 |
 | 2010s | 603 | 100% | 95% | 80% | 0% | 0% | 0% | 47% | 0.0 |
 | 2020s | 308 | 100% | 100% | 64% | 0% | 0% | 0% | 78% | 0.0 |
 

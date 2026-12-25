@@ -22,6 +22,10 @@ ART_EXTRA: dict[int, list[tuple[str, str, int]]] = {2018: [("Rômulo", "Avaí", 
 MINUSCULAS = {"de", "da", "do", "das", "dos", "e"}
 
 
+# artilheiro pela contagem dos gols numa edição sem o calendário do ogol: só quando outra fonte o confere (D-75):
+# temporada -> fonte
+CONTAGEM_CONFERIDA: dict[str, str] = {}
+
 def jogador(nome_j: str) -> str:
     """'DÊNIS MARQUES' (a RSSSF escreve em maiúsculas até 2011) -> 'Dênis Marques'."""
     if not nome_j.isupper():
@@ -156,9 +160,13 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
             for jog, clube, n in ART_EXTRA.get(ano, []):
                 linhas_art.append([str(ano), jog, clube, n, "Wikipédia (artigo da edição)"])
         else:
-            cont = Counter((g["jogador"], p.mandante if g["lado"] == "mandante" else p.visitante) for p in ps for g in p.gols if g["tipo"] != "contra")
+            # (o autor desconhecido, "?", não conta; e a contagem só vale com o calendário inteiro do ogol, a 2ª fonte dos
+            # jogos, ou com outra fonte que a confere: D-75; revisão de 23/12, item 9: RR 1970 e 1977, com só a final na
+            # página, davam artilheiros de 1 gol)
+            cont = Counter((g["jogador"], p.mandante if g["lado"] == "mandante" else p.visitante) for p in ps for g in p.gols
+                           if g["tipo"] != "contra" and g["jogador"])
             total = sum((p.gm or 0) + (p.gv or 0) for p in ps)
-            if cont and sum(len(p.gols) for p in ps) >= 0.95 * total:
+            if cont and sum(len(p.gols) for p in ps) >= 0.95 * total and (bool(e["og"]) or str(ano) in CONTAGEM_CONFERIDA):
                 topo = max(cont.values())
                 for (jog, c), n in cont.items():
                     if n == topo:

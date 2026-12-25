@@ -17,6 +17,7 @@ temporada,ordem,fase,tipo,num_grupos,formato_serie,criterio
 1950,1,Fase regional,grupos,3,pontos_corridos,
 1950,2,Final,mata_mata,,ida_volta,
 1951,1,Fase regional,grupos,3,pontos_corridos,
+1951,2,Final,mata_mata,,melhor_de_3,
 1952,1,Fase regional,liga,1,pontos_corridos,
 1952,2,Final,mata_mata,,ida_volta,
 1953,1,Fase regional,grupos,5,pontos_corridos,

@@ -44,11 +44,11 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1944 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1945 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1946 | RSSSF | 5 | 9 (0) | 62 | 16 | 1 / 0 | Rio Branco-AC | RSSSF (classificação geral publicada) |
-| 1947 | RSSSF | 5 | 20 (0) | 106 | 0 | 2 / 0 | Rio Branco-AC | RSSSF (classificação geral publicada) |
-| 1948 | RSSSF | 4 | 12 (0) | 68 | 0 | 2 / 0 | América-AC | RSSSF (classificação geral publicada) |
+| 1947 | RSSSF | 5 | 20 (0) | 106 | 0 | 1 / 0 | Rio Branco-AC | RSSSF (classificação geral publicada) |
+| 1948 | RSSSF | 4 | 12 (0) | 68 | 0 | 1 / 0 | América-AC | RSSSF (classificação geral publicada) |
 | 1949 | RSSSF | 2 | 1 (0) | 4 | 0 | 0 / 0 | América-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1950 | RSSSF | 6 | 25 (0) | 171 | 133 | 0 / 0 | Rio Branco-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1951 | RSSSF | 6 | 30 (0) | 96 | 0 | 2 / 0 | Rio Branco-AC | RSSSF (classificação geral publicada) |
+| 1950 | RSSSF | 6 | 25 (0) | 171 | 145 | 0 / 0 | Rio Branco-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1951 | RSSSF | 6 | 30 (0) | 96 | 0 | 1 / 0 | Rio Branco-AC | RSSSF (classificação geral publicada) |
 | 1952 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1953 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1954 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
@@ -74,7 +74,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1973 | RSSSF | 2 | 1 (0) | 3 | 3 | 0 / 0 | Rio Branco-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1974 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1975 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1976 | RSSSF | 8 | 43 (0) | 155 | 0 | 2 / 3 | Juventus-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1976 | RSSSF | 8 | 43 (0) | 155 | 0 | 1 / 2 | Juventus-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1977 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1978 | RSSSF | 3 | 2 (0) | 19 | 0 | 0 / 0 | Juventus-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1979 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
@@ -82,13 +82,13 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1981 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1982 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1983 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1984 | RSSSF | 10 | 28 (0) | 89 | 1 | 4 / 0 | Juventus-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1984 | RSSSF | 10 | 28 (0) | 89 | 1 | 2 / 0 | Juventus-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1985 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1986 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1987 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1988 | RSSSF | 2 | 1 (0) | 2 | 0 | 0 / 0 | Independência | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1989 | RSSSF | 6 | 33 (0) | 89 | 0 | 2 / 0 | Juventus-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1990 | RSSSF | 6 | 33 (0) | 79 | 0 | 8 / 0 | Juventus-AC | RSSSF (classificação geral publicada) |
+| 1990 | RSSSF | 6 | 33 (0) | 79 | 0 | 5 / 0 | Juventus-AC | RSSSF (classificação geral publicada) |
 | 1991 | RSSSF | 6 | 33 (0) | 76 | 0 | 2 / 0 | Atlético-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1992 | RSSSF | 5 | 9 (0) | 24 | 0 | 0 / 0 | Rio Branco-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1993 | RSSSF | 5 | 33 (0) | 86 | 0 | 0 / 0 | Independência | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -105,13 +105,13 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2004 | RSSSF + ogol | 7 | 44 (44) | 139 | 125 | 0 / 2 | Rio Branco-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2005 | RSSSF + ogol | 6 | 33 (33) | 103 | 103 | 2 / 0 | Rio Branco-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2006 | RSSSF + ogol | 8 | 34 (34) | 115 | 79 | 5 / 0 | ADESG | RSSSF (classificação geral publicada) |
-| 2007 | RSSSF + ogol | 7 | 42 (42) | 135 | 0 | 5 / 0 | Rio Branco-AC | RSSSF (classificação geral publicada) |
-| 2008 | RSSSF + ogol | 9 | 51 (51) | 189 | 0 | 4 / 0 | Rio Branco-AC | RSSSF (classificação geral publicada) |
-| 2009 | RSSSF + ogol | 10 | 51 (26) | 205 | 107 | 0 / 0 | Juventus-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2010 | RSSSF + ogol | 10 | 51 (50) | 192 | 0 | 3 / 0 | Rio Branco-AC | RSSSF (classificação geral publicada) |
-| 2011 | RSSSF + ogol | 8 | 62 (62) | 207 | 0 | 3 / 0 | Rio Branco-AC | RSSSF (classificação geral publicada) |
-| 2012 | RSSSF + ogol | 8 | 62 (62) | 223 | 0 | 0 / 3 | Rio Branco-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2013 | RSSSF + ogol | 8 | 62 (62) | 216 | 14 | 2 / 0 | Plácido de Castro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2007 | RSSSF + ogol | 7 | 42 (42) | 135 | 0 | 3 / 0 | Rio Branco-AC | RSSSF (classificação geral publicada) |
+| 2008 | RSSSF + ogol | 9 | 51 (51) | 189 | 0 | 3 / 0 | Rio Branco-AC | RSSSF (classificação geral publicada) |
+| 2009 | RSSSF + ogol | 10 | 51 (26) | 205 | 152 | 0 / 0 | Juventus-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2010 | RSSSF + ogol | 10 | 51 (50) | 192 | 0 | 2 / 0 | Rio Branco-AC | RSSSF (classificação geral publicada) |
+| 2011 | RSSSF + ogol | 8 | 62 (62) | 207 | 0 | 2 / 0 | Rio Branco-AC | RSSSF (classificação geral publicada) |
+| 2012 | RSSSF + ogol | 8 | 62 (62) | 223 | 0 | 0 / 2 | Rio Branco-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2013 | RSSSF + ogol | 8 | 62 (62) | 216 | 14 | 1 / 0 | Plácido de Castro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2014 | RSSSF + ogol | 8 | 62 (62) | 195 | 195 | 1 / 0 | Rio Branco-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2015 | RSSSF + ogol | 8 | 62 (62) | 213 | 210 | 3 / 0 | Rio Branco-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2016 | RSSSF + ogol | 8 | 45 (45) | 152 | 152 | 0 / 0 | Atlético-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -330,8 +330,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - tabela publicada x jogos — Primeira fase / -: Rio Branco-AC tabela [7, 5, 1, 1, 15, 4] jogos [7, 5, 2, 0, 16, 4] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Primeira fase / -: Juventus-AC tabela [7, 5, 0, 2, 15, 6] jogos [7, 4, 1, 2, 15, 7] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Primeira fase / -: Rio Branco-AC tabela [7, 5, 1, 1, 15, 4] jogos [7, 5, 2, 0, 16, 4] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Primeira fase / -: Juventus-AC tabela [7, 5, 0, 2, 15, 6] jogos [7, 4, 1, 2, 15, 7] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: Juventus-AC tabela [14, 11, 1, 2, 27, 9] jogos [14, 10, 2, 2, 27, 9] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: Rio Branco-AC tabela [12, 8, 2, 2, 28, 8] jogos [12, 8, 3, 1, 28, 8] — há jogo do clube sem conferência no ogol
 
@@ -497,8 +495,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2012
 
-- tabela publicada x jogos — Primeira fase / -: Rio Branco-AC tabela [14, 10, 4, 0, 48, 20] jogos [14, 10, 4, 0, 48, 21] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Primeira fase / -: Juventus-AC tabela [14, 5, 5, 4, 29, 22] jogos [14, 5, 5, 4, 30, 22] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / -: Rio Branco-AC tabela [14, 10, 4, 0, 48, 20] jogos [14, 10, 4, 0, 48, 21] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / -: Juventus-AC tabela [14, 5, 5, 4, 29, 22] jogos [14, 5, 5, 4, 30, 22] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase final / -: Rio Branco-AC tabela [18, 14, 4, 0, 60, 27] jogos [18, 14, 4, 0, 60, 28] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada

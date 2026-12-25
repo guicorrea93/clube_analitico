@@ -1,13 +1,13 @@
 temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols_com_autor,observacao
-1905,12,12,2,0,36,0,campeão Internacional de Cricket (RSSSF: Clube Internacional de Cricket; Wikipédia: Internacional de Cricket)
-1906,15,12,0,2,36,0,campeão São Salvador-BA (RSSSF: Clube de Natação e Regatas São Salvador; Wikipédia: São Salvador); divergências explicadas no relatório
-1907,12,12,2,0,43,0,campeão São Salvador-BA (RSSSF: Clube de Natação e Regatas São Salvador; Wikipédia: São Salvador)
-1908,6,,0,2,10,6,campeão Vitória (RSSSF: Esporte Clube Vitória; Wikipédia: Vitória); divergências explicadas no relatório
-1909,6,,2,0,10,0,campeão Vitória (RSSSF: Esporte Clube Vitória; Wikipédia: Vitória)
-1910,12,,2,0,24,0,campeão Santos Dumont (RSSSF: Sport Club Santos Dumont; Wikipédia: Santos Dumont)
-1911,20,,0,2,71,0,campeão Sport Club Bahia (RSSSF: Sport Club Bahia; Wikipédia: Sport Bahia); divergências explicadas no relatório
-1912,13,,0,2,34,0,campeão Santos Dumont (RSSSF: Santos Dumont; Wikipédia: Atlético FC); divergências explicadas no relatório
-1913,12,,2,0,32,0,campeão Fluminense de Salvador (RSSSF: Fluminense Futebol Clube; Wikipédia: Fluminense)
+1905,12,12,1,0,36,0,campeão Internacional de Cricket (RSSSF: Clube Internacional de Cricket; Wikipédia: Internacional de Cricket)
+1906,15,12,0,1,36,0,campeão São Salvador-BA (RSSSF: Clube de Natação e Regatas São Salvador; Wikipédia: São Salvador); divergências explicadas no relatório
+1907,12,12,1,0,43,0,campeão São Salvador-BA (RSSSF: Clube de Natação e Regatas São Salvador; Wikipédia: São Salvador)
+1908,6,,0,1,10,6,campeão Vitória (RSSSF: Esporte Clube Vitória; Wikipédia: Vitória); divergências explicadas no relatório
+1909,6,,1,0,10,0,campeão Vitória (RSSSF: Esporte Clube Vitória; Wikipédia: Vitória)
+1910,12,,1,0,24,0,campeão Santos Dumont (RSSSF: Sport Club Santos Dumont; Wikipédia: Santos Dumont)
+1911,20,,0,1,71,0,campeão Sport Club Bahia (RSSSF: Sport Club Bahia; Wikipédia: Sport Bahia); divergências explicadas no relatório
+1912,13,,0,1,34,0,campeão Santos Dumont (RSSSF: Santos Dumont; Wikipédia: Atlético FC); divergências explicadas no relatório
+1913,12,,1,0,32,0,campeão Fluminense de Salvador (RSSSF: Fluminense Futebol Clube; Wikipédia: Fluminense)
 1914,19,,0,1,27,0,campeão Internacional de Cricket (RSSSF: Sport Club Internacional; Wikipédia: Internacional); divergências explicadas no relatório
 1915,20,,1,0,38,0,campeão Fluminense de Salvador (RSSSF: Fluminense Futebol Clube; Wikipédia: Fluminense)
 1916,20,,1,0,62,0,campeão República-BA (RSSSF: Sport Club República; Wikipédia: República)
@@ -99,12 +99,12 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 2002,105,74,0,2,299,193,campeão Vitória (RSSSF: Esporte Clube Vitória; Wikipédia: Vitória); divergências explicadas no relatório
 2003,58,58,3,0,163,61,campeão Vitória (RSSSF: Esporte Clube Vitória; Wikipédia: Vitória)
 2004,58,58,2,1,153,52,campeão Vitória (RSSSF: Esporte Clube Vitória; Wikipédia: Vitória); divergências explicadas no relatório
-2005,68,68,4,2,186,0,campeão Vitória (RSSSF: Esporte Clube Vitória; Wikipédia: Vitória); divergências explicadas no relatório
+2005,68,68,2,1,186,0,campeão Vitória (RSSSF: Esporte Clube Vitória; Wikipédia: Vitória); divergências explicadas no relatório
 2006,162,162,1,5,515,0,campeão Colo Colo-BA (RSSSF: Colo-Colo de Futebol e Regatas; Wikipédia: Colo Colo); divergências explicadas no relatório
 2007,144,144,1,2,460,0,campeão Vitória (RSSSF: Esporte Clube Vitória; Wikipédia: Vitória); divergências explicadas no relatório
-2008,144,144,5,0,428,0,campeão Vitória (RSSSF: Esporte Clube Vitória; Wikipédia: Vitória)
+2008,144,144,3,0,428,0,campeão Vitória (RSSSF: Esporte Clube Vitória; Wikipédia: Vitória)
 2009,138,138,1,0,392,284,campeão Vitória (RSSSF: Esporte Clube Vitória; Wikipédia: Vitória)
-2010,114,114,6,1,319,282,campeão Vitória (RSSSF: Esporte Clube Vitória; Wikipédia: Vitória); divergências explicadas no relatório
+2010,114,114,4,1,319,282,campeão Vitória (RSSSF: Esporte Clube Vitória; Wikipédia: Vitória); divergências explicadas no relatório
 2011,114,114,6,0,316,7,campeão Bahia de Feira (RSSSF: Associação Desportiva Bahia de Feira; Wikipédia: Bahia de Feira)
 2012,140,140,1,0,405,313,campeão Bahia (RSSSF: Esporte Clube Bahia; Wikipédia: Bahia)
 2013,76,76,4,0,188,119,campeão Vitória (RSSSF: Esporte Clube Vitória; Wikipédia: Vitória)
@@ -115,9 +115,9 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 2018,51,51,3,1,135,135,campeão Bahia (RSSSF: Esporte Clube Bahia; Wikipédia: Bahia); divergências explicadas no relatório
 2019,51,51,4,0,142,142,campeão Bahia (RSSSF: Esporte Clube Bahia; Wikipédia: Bahia)
 2020,51,51,4,0,141,141,campeão Bahia (RSSSF: Esporte Clube Bahia; Wikipédia: Bahia)
-2021,51,51,3,0,111,111,campeão Atlético-BA (RSSSF: Alagoinhas Atlético Clube; Wikipédia: Atlético)
+2021,51,51,2,0,111,111,campeão Atlético-BA (RSSSF: Alagoinhas Atlético Clube; Wikipédia: Atlético)
 2022,51,51,0,0,110,0,campeão Atlético-BA (RSSSF: Alagoinhas Atlético Clube; Wikipédia: Atlético)
-2023,51,51,3,0,113,113,campeão Bahia (RSSSF: Esporte Clube Bahia; Wikipédia: Bahia)
+2023,51,51,2,0,113,113,campeão Bahia (RSSSF: Esporte Clube Bahia; Wikipédia: Bahia)
 2024,51,51,4,0,134,121,campeão Vitória (RSSSF: Esporte Clube Vitória; Wikipédia: Vitória)
 2025,50,51,1,0,116,37,campeão Bahia (RSSSF: Esporte Clube Bahia; Wikipédia: Bahia)
 2026,48,48,0,0,123,0,campeão Bahia (RSSSF: -; Wikipédia: Bahia)
