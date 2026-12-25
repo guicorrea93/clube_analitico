@@ -30,7 +30,7 @@ Gerado por `python coleta/blz-1/importar.py`. Pacote em `data/coleta/blz-1/pacot
 | 2003 | 8 | 68 (68) | 179 | 176 | 1 / 1 | Kulture Yabra | RSSSF (belize04 + jogos da fase final) |
 | 2004 | 8 | 62 (62) | 146 | 88 | 1 / 0 | Sagitún | RSSSF (belize04a + jogos da fase final) |
 | 2005 | 8 | 70 (70) | 167 | 126 | 1 / 0 | Juventus (Belize) | RSSSF (belize05 + jogos da fase final) |
-| 2005/06 | 14 | 107 (107) | 274 | 160 | 1 / 1 | New Site Erei | RSSSF (belize06 + jogos da fase final) |
+| 2005/06 | 14 | 107 (107) | 274 | 159 | 1 / 1 | New Site Erei | RSSSF (belize06 + jogos da fase final) |
 | 2006 | 10 | 64 (64) | 219 | 185 | 3 / 0 | New Site Erei | RSSSF (belize06a + jogos da fase final) |
 | 2006/07 | 6 | 36 (36) | 111 | 100 | 1 / 0 | FC Belize | RSSSF (belize07 + jogos da fase final) |
 | 2007 | 12 | 74 (74) | 200 | 200 | 2 / 0 | FC Belize | RSSSF (belize07a + jogos da fase final) |

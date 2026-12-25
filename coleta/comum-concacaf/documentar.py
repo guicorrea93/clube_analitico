@@ -261,8 +261,8 @@ PENDENCIAS: dict[str, list[str]] = {
         "(Vieux Fort North, pela RSSSF; o ogol diz \"FC Platinum Babonneau\") separado do FC Platinum de 2005/06 (Babonneau).",
         "Ficam de fora os campeões de 1980 a 1988 (a lista não sabe se eram nacionais) e a Semi-Professional League de 2024 "
         "em diante (seleções dos distritos). A ESPN não cobre a liga; o ogol só para os escudos (data/cache/ogol-lca-1/).",
-        "Aberto: LCA1-007 (os 8 \"bt\"/\"lt\" de 2000, 2003/04 e 2011 seguem como W.O., com a observação \"vitória do X sem "
-        "placar conhecido\", até o agente 1 criar o código de vitória sem placar). O ogol do cache tem 1 jogo de 2007/08 "
+        "Os 8 \"bt\"/\"lt\" de 2000, 2003/04 e 2011 entram com o código de vitória sem placar (\"vit_m\"/\"vit_v\", do painel "
+        "desde 24/12; LCA1-007), com a observação \"vitória do X sem placar conhecido\". O ogol do cache tem 1 jogo de 2007/08 "
         "(temporada 2007, 92717.json), sem ordem de importar.",
         "O \"Orion (Santa Lúcia)\" do pacote só chega ao banco com a recarga da lca-1; até lá, o \"Orion\" antigo trava o "
         "teste de carga da crc-1 (D-35). 2016: Ciceron Seagulls e Rovers United entram rebaixados no fim, sem posição. "
@@ -290,8 +290,8 @@ PENDENCIAS: dict[str, list[str]] = {
         "Predators of Fitz Hughes = North Leeward; a seleção sub-20 do país (\"SVG Under-20\") jogou o campeonato.",
         "Os campeonatos regionais da lista ficam de fora. A ESPN não cobre a liga; o ogol só para os escudos "
         "(data/cache/ogol-vin-1/).",
-        "Aberto: VIN1-009 (os 9 \"bt\"/\"lt\" de 2018/19 seguem como W.O., com a observação, até o agente 1 criar o código "
-        "de vitória sem placar). O jogo de 19/01/2014 já tem placar (0-3).",
+        "Os 9 \"bt\"/\"lt\" de 2018/19 entram com o código de vitória sem placar (\"vit_m\"/\"vit_v\"; VIN1-009). O jogo de "
+        "19/01/2014 já tem placar (0-3).",
     ],
     "grn-1": [
         "1962 a 1997 só o campeão (1986 só a tabela final; 1995 com o único jogo conhecido, QPR 1-0 Eagles, sem data); 1998 a "
@@ -334,8 +334,9 @@ PENDENCIAS: dict[str, list[str]] = {
         "1999: vice Youth Milan e 3º Paradise, pelo topo da tabela mais recente (D-213 A). 2019: a tabela do começo da página "
         "é anterior ao último jogo (07/05); a \"Final Tables\" fecha com os jogos (BRB1-019). 2020: abandonado, sem campeão; "
         "a classificação é a tabela da parada.",
-        "Abertos: BRB1-013 (sobram 3 jogos com gols_texto, que não dá para dividir sem inventar: 2010-0008, 2011-0086 e a "
-        "nota do jogo abandonado 2003-0009); BRB1-022 (2003: a página não diz quem caiu da 1ª e não há 2ª fonte).",
+        "BRB1-013: o 2010-0008 tem os autores separados pela própria página (Karl Cole pelo Paradise, Carlos Ward pelo "
+        "Silver Sands) e a nota do abandono do 2003-0009 vai para a observação; aberto o 2011-0086 (o \";\" da página fora "
+        "do lugar). Aberto: BRB1-022 (2003: a página não diz quem caiu da 1ª e não há 2ª fonte).",
         "Identidades: Weymouth Wales = New South Wales = Pan-Am Wales (como a RSSSF conta); BDF = Barbados Defence Force; a "
         "seleção sub-21 jogou em 2001 e 2002 (\"Barbados U-21\").",
         "Fora a liga da Challenge Cup de antes de 1937. A ESPN não cobre a liga; o ogol só para os escudos "
@@ -375,7 +376,7 @@ PENDENCIAS: dict[str, list[str]] = {
         "Sem página da RSSSF, 22 anos ficam só com o campeão (e o vice, quando a lista dá): 1938 a 1948 (menos 1942 e 1947), 1952/53, 1957, 1971/72, 1979, 1980, 1982, 1986 a 1988, 1992 e 1995 a 1997. Em 1930/31 e 1989 a página não tem resultados, e em 1944 o campeão é desconhecido (Aruba Juniors ou Hollandia). Fonte que resolveria: os jornais que a RSSSF usa (Amigoe di Curaçao, no Delpher; El Despertador e Arubaanse Courant, na Biblioteca Nacional de Aruba).",
         "21 edições têm só a tabela final: 1942, 1949, 1951, 1953/54, 1955/56, 1956, 1958, 1959 a 1970/71, 1973, 1974 e 1976. Outras 18 têm só parte dos jogos: 1933/34, 1975, 1977, 1978, 1981, 1983, 1984, 1990, 1991, 1993, 1994, 1998 a 2002, 2004/05 (só o 1º turno) e 2011/12. Nelas a classificação é a tabela da fase final, completada pela da fase regular (COMPLETA_COM no importar.py).",
         "Identidades decididas sem fonte que as ligue: Lasalle = La Salle (1964/65); o Arsenal de 1947-1953/54 (entrou no R.C.A.) separado do SV Arsenal de 1990-91; Jong San Nicolas e FC San Nicolas separados do San Nicolas Juniors; o Independiente Porto Caravel (fusão de 2018/19) separado do Independiente Caravel; \"Estrellas\" (2008/09) = Estrella. Homônimos renomeados pela D-35 (ARU1-003): \"Riverplate (Aruba)\", \"Sportboys (Aruba)\" e \"Pan Am (Aruba)\".",
-        "Rebaixados pela linha de corte (CORTE_REBAIXA) e pelas páginas (REBAIXADOS_OUTRAS_FONTES, NAO_REBAIXADOS). O corte marcou também 1949 La Fama e 2006/07 Juventud Tanki Leendert, que o revisor não listou: vale ele confirmar. Aberto (parte do ARU1-001): 2005/06 Sportboys e Estudiantes, 9º e 10º, sem texto nem linha de corte na página (não jogam 2006/07, e o Estudiantes aparece promovido na repescagem): falta uma 2ª fonte. A edição 2000 acaba em 2001 (final em março de 2001).",
+        "Rebaixados pela linha de corte (CORTE_REBAIXA) e pelas páginas (REBAIXADOS_OUTRAS_FONTES, NAO_REBAIXADOS). O corte marcou também 1949 La Fama e 2006/07 Juventud Tanki Leendert, que o revisor não listou: vale ele confirmar. 2005/06: Sportboys e Estudiantes, 9º e 10º, rebaixados pela página da temporada seguinte (aruba07, \"Second Level 2006/07, Division Uno\", tem os dois; RC5-184); a de 2005/06 não fala em rebaixamento. A edição 2000 acaba em 2001 (final em março de 2001).",
         "Ficam fora a LIPROF de 1990 (liga dissidente; jogos parciais em aruba90.html#liprof), o Torneo AVB 2021, o futebol da refinaria de Lago e a repescagem com a 2ª divisão. O ogol tem só a Division di Honor 2026/27 (/edicao/aruban-division-di-honor-2026-27/227247), em andamento: sem escudos pelo ogol (a página dessa edição traz o menu de temporadas da liga alemã).",
     ],
     "dma-1": [

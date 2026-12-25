@@ -26,7 +26,7 @@ temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,formato,camp
 1998,1998,1998,Campeonato São-Cristovense 1998,0,2,só o campeão,Newtown United,,,"só o campeão (lista da RSSSF, stkittschamp.html): a RSSSF não tem os jogos desta temporada"
 1999,1999,1999,Premier Division 1999,3,2,jogos incompletos; pontos corridos + mata-mata,St. Paul's United,Garden Hotspurs,RSSSF,jogos incompletos: a página da RSSSF não tem todos os jogos da fase de liga; a classificação é a tabela publicada
 2000/01,2000,2001,Premier Division 2000/01,7,2,jogos incompletos; pontos corridos + mata-mata,Garden Hotspurs,Village Superstars,RSSSF,jogos incompletos: a página da RSSSF não tem todos os jogos da fase de liga; a classificação é a tabela publicada
-2001/02,2001,2002,Premier Division 2001/02,7,3,jogos incompletos; pontos corridos + mata-mata,Cayon Rockets,Garden Hotspurs,RSSSF,jogos incompletos: a página da RSSSF não tem alguns jogos da fase de liga (a tabela publicada tem mais); a classificação é a tabela publicada
+2001/02,2001,2002,Premier Division 2001/02,7,3,jogos incompletos; pontos corridos + mata-mata,Cayon Rockets,Garden Hotspurs,RSSSF,"jogos incompletos: a página da RSSSF não tem alguns jogos da fase de liga e não tem a tabela final (a classificação fica com o campeão, o vice e o rebaixado); a página dá o Blackburns como rebaixado, mas ele jogou 2002/03 na 1ª divisão"
 2002/03,2002,2003,Premier Division 2002/03,7,3,jogos incompletos; pontos corridos + mata-mata,Village Superstars,Newtown United,RSSSF,jogos incompletos: a página da RSSSF não tem alguns jogos da fase de liga (a tabela publicada tem mais); a classificação é a tabela publicada
 2003/04,2003,2004,Premier Division 2003/04,7,3,pontos corridos + mata-mata,Newtown United,Village Superstars,RSSSF,
 2004/05,2004,2005,Premier Division 2004/05,7,3,jogos incompletos; pontos corridos + mata-mata,Village Superstars,St. Peter's,RSSSF,jogos incompletos: a página da RSSSF não tem todos os jogos da fase de liga; a classificação é a tabela publicada
@@ -43,9 +43,9 @@ temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,formato,camp
 2015/16,2015,2016,SKNFA Super League 2015/16,10,3,pontos corridos + mata-mata,Cayon Rockets,Conaree,RSSSF,
 2016/17,2016,2017,SKNFA Super League 2016/17,10,3,pontos corridos + mata-mata,Cayon Rockets,Garden Hotspurs,RSSSF,
 2017/18,2017,2018,SKNFA Super League 2017/18,10,3,pontos corridos + mata-mata,Village Superstars,Conaree,RSSSF,
-2019/20,2019,2020,SKNFA Premier League 2019/20,12,3,pontos corridos + mata-mata,St. Paul's United,Village Superstars,RSSSF,
-2021/22,2021,2022,SKNFA Premier League 2021/22,12,3,pontos corridos + mata-mata,St. Paul's United,Conaree,RSSSF,
-2023,2023,2023,SKNFA Premier League 2023,12,3,pontos corridos + mata-mata,Village Superstars,St. Paul's United,RSSSF,
-2024,2024,2024,SKNFA Premier League 2024,10,3,pontos corridos + mata-mata,St. Paul's United,St. Peter's,RSSSF,
-2025,2025,2025,SKNFA Premier League 2025,10,3,pontos corridos + mata-mata,St. Paul's United,Village Superstars,RSSSF,
-2025/26,2025,2026,SKNFA Premier League 2025/26,10,3,pontos corridos + mata-mata,United Old Road Jets,St. Peter's,RSSSF,
+2019/20,2019,2020,SKNFA Super League 2019/20,12,3,pontos corridos + mata-mata,St. Paul's United,Village Superstars,RSSSF,
+2021/22,2021,2022,SKNFA Super League 2021/22,12,3,pontos corridos + mata-mata,St. Paul's United,Conaree,RSSSF,
+2023,2023,2023,SKNFA Super League 2023,12,3,pontos corridos + mata-mata,Village Superstars,St. Paul's United,RSSSF,
+2024,2024,2024,SKNFA Super League 2024,10,3,pontos corridos + mata-mata,St. Paul's United,St. Peter's,RSSSF,
+2025,2025,2025,SKNFA Super League 2025,10,3,pontos corridos + mata-mata,St. Paul's United,Village Superstars,RSSSF,
+2025/26,2025,2026,SKNFA Super League 2025/26,10,3,pontos corridos + mata-mata,United Old Road Jets,St. Peter's,RSSSF,

@@ -30,9 +30,8 @@ CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
     ("cayman2020", 123): ("by a Bodden Town player; result stood]", "", _COLUNA),
     # (varredura do revisor, 22/12) blocos sem data certa que davam a data de cima (ou o 1º dia do intervalo) a todos os
     # jogos: clubes com dois jogos no mesmo dia; viram "[date unknown]", como na grn-1 ("[Jul 11-13]")
-    ("cayman72", 119): ("[Nov 27,28]", "[date unknown]", "jogos de dois dias (27 ou 28/11): o The Aliens jogou nos dois"),
-    ("cayman72", 129): ("[Dec 18,19]", "[date unknown]", "jogos de dois dias (18 ou 19/12): o Cable & Wireless jogou nos dois"),
-    ("cayman72", 139): ("[Jan 8,9]", "[date unknown]", "jogos de dois dias (8 ou 9/01): Cable & Wireless e Police jogaram nos dois"),
+    # (cayman72 "[Nov 27,28]", "[Dec 18,19]" e "[Jan 8,9]": o leitor comum já deixa sem data, com "data entre ..."; D-228,
+    # RC5-197)
     ("cayman74", 216): ("[w/o date]", "[date unknown]", "W.O. sem data (\"w/o date\"): não herda a data de cima"),
     ("cayman74", 231): ("[w/o date]", "[date unknown]", "W.O. sem data (\"w/o date\"): não herda a data de cima"),
     ("cayman86", 158): ("replayed May 10]", "", _COLUNA + " (a data de 23/03 não era lida e os jogos herdavam a de 12/03)"),

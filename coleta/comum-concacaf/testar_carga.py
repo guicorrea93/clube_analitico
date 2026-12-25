@@ -10,7 +10,8 @@ Antes, as travas (revisão de 24/12: SMN1-003, TCA1-002, ARU1-003, SXM1-001, GRN
   os dois na tela do clube e no escudo. O nome leva o país entre parênteses ("Riverplate (Aruba)").
 Com trava, a carga não é feita e o teste termina com "-> TRAVADO" (código de saída 1).
 
-Depois copia o banco para a pasta temporária, carrega o pacote com futebol/carregar_pacotes.py e mostra a conferência do
+Depois copia o banco para a pasta temporária (na cópia, a posição da classificação final aceita vazio: o rebaixado sem
+posição, RC5-193), carrega o pacote com futebol/carregar_pacotes.py e mostra a conferência do
 carregador ("mex-1: N edições, N jogos, ... -> OK"). Por fim a conferência do pacote (conferir_pacote.py): sai com código 1 se
 algum clube jogou na fase de liga e não está na classificação; e avisa a edição dada como "sem jogos" que tem jogos no ogol do
 cache da coleta (data/cache/ogol-<slug>/, baixado para os escudos: CAY1-007, GUF1-002).
@@ -111,6 +112,22 @@ def sem_jogos_com_ogol(slug: str) -> list[str]:
     return saida
 
 
+def _posicao_vazia(copia: sqlite3.Connection) -> None:
+    """Na CÓPIA do banco, a posição da classificação final passa a aceitar vazio: o rebaixado sem posição (D-38/D-134) vai
+    para o pacote sem número (RC5-193), e o agente 1 aceita isso no esquema dele. Enquanto o esquema do banco não mudar, o
+    teste refaz só a tabela da cópia."""
+    sql = copia.execute("select sql from sqlite_master where type = 'table' and name = 'classificacao_final'").fetchone()
+    novo = re.sub(r"(\bposicao\s+INTEGER)\s+NOT NULL", r"\1", sql[0], count=1) if sql else None
+    if not novo or novo == sql[0]:
+        return
+    extras = [s for (s,) in copia.execute("select sql from sqlite_master where tbl_name = 'classificacao_final' and "
+                                          "type in ('index', 'trigger') and sql is not null")]
+    copia.executescript("PRAGMA legacy_alter_table = ON;\n" +
+                        re.sub(r"CREATE TABLE\s+classificacao_final", "CREATE TABLE _cf_nova", novo, count=1) + ";\n"
+                        "INSERT INTO _cf_nova SELECT * FROM classificacao_final;\nDROP TABLE classificacao_final;\n"
+                        "ALTER TABLE _cf_nova RENAME TO classificacao_final;\n" + ";\n".join(extras) + (";" if extras else ""))
+
+
 def main() -> None:
     sys.stdout.reconfigure(encoding="utf-8")
     slug, pasta = sys.argv[1], Path(sys.argv[2])
@@ -130,6 +147,7 @@ def main() -> None:
     copia = sqlite3.connect(pasta / f"teste_{slug}.db")
     origem.backup(copia)
     origem.close()
+    _posicao_vazia(copia)
     import carregar_pacotes
     carregar_pacotes.carregar(copia, slug)
     copia.commit()

@@ -290,6 +290,12 @@ def linha_sem_posicao(c: str, nota: str, fonte: str = "RSSSF (rebaixado fora da 
             "ajuste": None, "obs": "relegated", "fonte": fonte, "nota": f"posição desconhecida; {nota}", "sem_posicao": True}
 
 
+def posicao_csv(r: dict) -> int | None:
+    """A posição que vai para o classificacao_final.csv: vazia na linha sem posição (RC5-193; o número de dentro, a última
+    posição + 1, só serve para a ordem e não vai para o banco: o painel mostra a linha no fim, sem número)."""
+    return None if r.get("sem_posicao") else r["pos"]
+
+
 def _itens(v) -> list[tuple[str, str]]:
     return [] if not v else [v] if isinstance(v, tuple) else list(v)
 
@@ -312,6 +318,9 @@ def listas_rebaixados(linhas: list[dict], e, clube, reb: dict | None = None, nao
     for nome, motivo in _itens((nao or {}).get(e.temporada)):
         c = clube(nome, e.ano_inicio) or nome
         r = next(r for r in linhas if r["clube"] == c)
+        if r.get("sem_posicao"):   # (a linha só existia pela marca: sem ela, sai; RC5-186, skn-1 2001/02 Blackburns)
+            linhas.remove(r)
+            continue
         r["obs"] = re.sub(r"\s*\(página da RSSSF\)", "", REBAIXADO.sub("", r.get("obs") or "")).strip()
         # (a nota genérica do comum sai: fica só o motivo da lista da liga, crc-1 1989/90)
         nota = re.sub(r"(;\s*)?não rebaixado: a página diz que foi mantido na divisão", "", r.get("nota") or "").strip("; ")

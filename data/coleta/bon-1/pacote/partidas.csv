@@ -34,7 +34,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1977-0011,1977,Fase final (2ª repetição),,,1977-12-04,,Juventus (Bonaire),Estrellas,1,0,,,,,,,RSSSF,rsssf:nedant77:342,,
 1983-0001,1983,Final,,,1983-11-11,,Estrellas,Uruguay (Bonaire),0,2,,,,,,,RSSSF,rsssf:nedant83:188,,
 1983-0002,1983,Final,,,1983-11-13,,Uruguay (Bonaire),Estrellas,3,0,,,,,,,RSSSF,rsssf:nedant83:191,,
-1988-0001,1988,Final,,,1988-10-09,,Juventus (Bonaire),Estrellas,,,,,wo,,,,RSSSF,rsssf:nedant88:103,,vitória do Estrellas sem placar conhecido (a página diz só quem venceu)
+1988-0001,1988,Final,,,1988-10-09,,Juventus (Bonaire),Estrellas,,,,,vit_v,,,,RSSSF,rsssf:nedant88:103,,vitória do Estrellas sem placar conhecido (a página diz só quem venceu)
 1997-0001,1997,Final,,,,,Real Rincon,Estrellas,1,0,,,,,,,RSSSF,rsssf:nedant97:16,,
 2001-02-0001,2001/02,Fase final,,,2001-08-21,,Atlétiko Tera Corá,Uruguay (Bonaire),,,,,n/p,,,,RSSSF,rsssf:nedant02:395,,jogo anulado (3-2)
 2001-02-0002,2001/02,Fase final,,,2001-08-21,,Estrellas,Real Rincon,0,1,,,,,,,RSSSF,rsssf:nedant02:396,,

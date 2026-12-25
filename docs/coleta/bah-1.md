@@ -184,7 +184,7 @@ Gerado por `python coleta/bah-1/importar.py`. Pacote em `data/coleta/bah-1/pacot
 - vitória do visitante sem placar conhecido — United FC Dynamos FC (2017-01-08)
 - empate sem placar conhecido — University of the Bahamas FC Baha Juniors FC (2016-12-11)
 - vitória do mandante sem placar conhecido — Western Warriors SC Bears FC (2017-02-05)
-- empate sem placar conhecido — Dynamos FC Bears FC (s/d)
+- empate sem placar conhecido — Dynamos FC Bears FC (s/d): jogado até 09/02/2017 (a página: "[until Feb 9]")
 - vitória do mandante sem placar conhecido — United FC Lyford Cay FC (s/d)
 - vitória do mandante sem placar conhecido — Dynamos FC Lyford Cay FC (s/d)
 

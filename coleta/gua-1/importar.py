@@ -367,7 +367,7 @@ def gravar(eds: list[dict]) -> None:
                                   "; ".join(o for o in obs if o)])
         # classificação final
         for r in d["final"]:
-            L["classificacao_final"].append([e.temporada, r["pos"], r["clube"], r["j"], r["v"], r["e"], r["d"], r["gp"], r["gc"],
+            L["classificacao_final"].append([e.temporada, classificacao_comum.posicao_csv(r), r["clube"], r["j"], r["v"], r["e"], r["d"], r["gp"], r["gc"],
                                              r["pts"], r["ajuste"], situacao(r, d["campeao"], r["pos"]), r["fonte"],
                                              classificacao_comum.nota_classificacao(r, situacao(r, d["campeao"], r["pos"]))])
             if r["clube"] in CLUBES and r["fonte"].startswith("lista de campeões"):   # clube só da lista de campeões (1912-1921)
@@ -405,7 +405,7 @@ def gravar(eds: list[dict]) -> None:
         # clubes da 1ª divisão: os da classificação (GUA1-009: os da repescagem que vêm da 2ª divisão não contam)
         n_clubes = len(final) if d["clubes"] else 0
         L["edicoes"].append([e.temporada, e.ano_inicio, e.ano_fim, e.nome_oficial, n_clubes, e.pontos_vitoria,
-                             (("sem jogos (só a tabela final)" if any(r.get("pts") is not None or r.get("j") is not None for r in final[1:]) else "só o campeão e o vice" if vice else "só o campeão") if e.sem_jogos else
+                             (("sem jogos (só a tabela final)" if any(r.get("pts") is not None or r.get("j") is not None for r in final[1:]) else "só o campeão e o vice" if vice else "só o campeão" if d["campeao"] else "sem campeão (só a nota)") if e.sem_jogos else
                               ("jogos incompletos; " if e.incompleta else "") + formato(ordem_f, L["fases"], e.temporada)),
                              d["campeao"] or "", vice,
                              "; ".join((["RSSSF"] if e.trechos or e.tabelas or e.hist else []) +

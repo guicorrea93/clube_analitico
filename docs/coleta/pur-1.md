@@ -387,6 +387,8 @@ Gerado por `python coleta/pur-1/importar.py`. Pacote em `data/coleta/pur-1/pacot
 
 - Campeonato Nacional ("National League Championship 2005"), da federação: grupos 1 e 2, 3º lugar e final; o grupo 3 (2º nível) e a Liga Mayor da mesma página ficam de fora
 - as rodadas 1 e 2 do grupo 2 vêm juntas e sem data ("Rounds 1-2 [inferred]"): ficam sem data e sem rodada; a rodada 1 do grupo 1 ("[Oct 23; inferred]", data deduzida) fica sem data (PUR1-010)
+- corrigido — Huracanes de Caguas x Mayagüez FC (None): data deduzida pela RSSSF, não publicada (RC5-205)
+- corrigido — Academia Quintana x Magic de San Juan (None): data deduzida pela RSSSF, não publicada (RC5-205)
 - vitória do mandante sem placar conhecido — Fraigcomar Gigantes de Carolina (s/d)
 
 ### 2006

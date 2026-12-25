@@ -17,7 +17,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-06-0004,2005/06,Final,,,2006-02-05,,New Vibes,Positive Vibes,4,2,,,,,,,RSSSF,rsssf:usamaagd06:25,,aet
 2006-07-0001,2006/07,Semifinal,,,2007-02-10,,Helenites,New Vibes,4,3,,,,,,,RSSSF,rsssf:usamaagd07:25,,
 2006-07-0002,2006/07,Semifinal,,,2007-02-10,,Positive Vibes,Chelsea United,1,1,4,3,,,,,RSSSF,rsssf:usamaagd07:26,,"aet, 4-3 pen"
-2006-07-0003,2006/07,Disputa do 3º lugar,,,2007-02-11,,New Vibes,Chelsea United,,,,,wo,,,,RSSSF,rsssf:usamaagd07:29,,vitória do New Vibes sem placar conhecido (a página diz só quem venceu)
+2006-07-0003,2006/07,Disputa do 3º lugar,,,2007-02-11,,New Vibes,Chelsea United,,,,,vit_m,,,,RSSSF,rsssf:usamaagd07:29,,vitória do New Vibes sem placar conhecido (a página diz só quem venceu)
 2006-07-0004,2006/07,Final,,,2007-02-11,,Helenites,Positive Vibes,1,0,,,,,,,RSSSF,rsssf:usamaagd07:32,,
 2007-08-0001,2007/08,Fase única,,1,2008-02-17,,Helenites,Chelsea United,6,2,,,,,,,RSSSF,rsssf:usamaagd08:20,"Lesmond Alderman (3) , ?, ?, ?; Sherville Huggins (2)",
 2007-08-0002,2007/08,Fase única,,1,2008-02-17,,Positive Vibes,New Vibes,1,1,,,,,,,RSSSF,rsssf:usamaagd08:22,,

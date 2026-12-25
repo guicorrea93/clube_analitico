@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 1625 (1605 com placar); **gols:** 4405; **gols com autor:** 397 (9%); **cartões:** 0.
 - **Clubes:** 52; **artilheiros:** 10 edições com artilheiro (11 linhas, com empates).
 - **Classificação final:** 48 edições; **tabelas publicadas guardadas para conferência:** 204 linhas.
-- **No banco:** sim; **último commit do pacote:** 56be6d253.
+- **No banco:** sim; **último commit do pacote:** cfdf9236b.
 - **Observação da competição:** 1ª divisão da República Dominicana de 1970 a 2025/26, uma edição por título, como a lista de campeões da RSSSF: o Campeonato Nacional de 1970 a 2000/01 (só o campeão; anos sem campeão conhecido sem edição), a Liga Mayor de 2001/02 a 2014 (e o Campeonato Nacional em 2005 e 2006, sem Liga Mayor) e a Liga Dominicana de Fútbol de 2015 a 2025/26.
 
 ## 2. Edições, fontes e regras
@@ -366,11 +366,6 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - Identidades pelas notas da RSSSF: Don Bosco (Moca) = Moca FC (os 13 títulos da nota de 2015); Don Bosco (Jarabacoa) = SDB Jarabacoa = Jarabacoa FC; Romana FC = Delfines del Este; Escuela Jorge Bauger = Bauger FC. Separados sem fonte de continuidade: San Cristóbal FC e Atlético San Cristóbal, Domingo Savio e Atlético Vega Real, Puerto Plata e Atlántico FC, Baninter e Jarabacoa FC.
 - A ESPN não cobre a liga; o ogol só para os escudos (data/cache/ogol-dom-1/).
 - A 2026/27 (domrep2027.html) entra depois da final.
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/dom-1.md`):
-
-- RC5-155 (baixa) E clubes / escudos (regressão do 56be6d25) — 2023 a 2025/26: o 'Don Bosco' do ogol (página 237269) joga CONTRA o Moca FC: cache data/cache/ogol-dom-1/179503.json, 19/03/2023 'Moca FC 2-0 Don Bosco' (mandante_id 36927 = Moca FC, visitante_id 237269); é o time que a RSSSF chama de J
-- RC5-156 (baixa) C datas (regressão do 56be6d25, código comum) — 2005: RSSSF domrep06: 'Semifinals [Dec 10,11]'. A decisão do Guilherme de 23/12 (intervalo de datas) manda deixar o jogo sem data COM 'data entre ... (a página dá só o intervalo)' na observação; o 3º lugar e a final da mesma p
 
 ## 10. Arquivos e comandos
 

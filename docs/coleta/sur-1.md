@@ -71,7 +71,7 @@ Gerado por `python coleta/sur-1/importar.py`. Pacote em `data/coleta/sur-1/pacot
 | 1988 | 10 | 19 (19) | 48 | 0 | 0 / 0 | Robinhood | RSSSF (suri88) |
 | 1989/90 | 10 | 18 (18) | 40 | 0 | 0 / 0 | Robinhood | RSSSF (suri89) |
 | 1990/91 | 6 | 7 (7) | 11 | 0 | 0 / 0 | Transvaal de Paramaribo | lista de campeões da RSSSF (campeão e vice) |
-| 1991/92 | 11 | 3 (3) | 6 | 0 | 0 / 0 | Transvaal de Paramaribo | RSSSF (suri91) |
+| 1991/92 | 10 | 2 (2) | 6 | 0 | 0 / 0 | Transvaal de Paramaribo | RSSSF (suri91) |
 | 1992/93 | 10 | 3 (3) | 11 | 0 | 0 / 0 | Leo Victor | RSSSF (suri92) |
 | 1993/94 | 10 | 1 (1) | 7 | 0 | 0 / 0 | Robinhood | RSSSF (suri93) |
 | 1994/95 | 10 | 0 (0) | 0 | 0 | 0 / 0 | Robinhood | RSSSF (suri95) |
@@ -416,7 +416,7 @@ Gerado por `python coleta/sur-1/importar.py`. Pacote em `data/coleta/sur-1/pacot
 
 ### 1991/92
 
-- empate sem placar conhecido — Robinhood Santos de Nickerie (1992-02-09): 7-8 pen
+- corrigido — Robinhood x Santos de Nickerie (1992-02-09): jogo da Cup Tournament 1992, não da liga (RC5-201)
 
 ### 1992/93
 

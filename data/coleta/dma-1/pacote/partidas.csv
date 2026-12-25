@@ -28,7 +28,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1964-0007,1964,Fase única,,,,,Blackburns (Dominica),Empire (Dominica),1,0,,,,,,,RSSSF,rsssf:domi64:28,,
 1964-0008,1964,Fase única,,,1964-10-04,,Cedar United,Spartans SC,2,1,,,,,,,RSSSF,rsssf:domi64:30,,
 1964-0009,1964,Fase única,,,,,Empire (Dominica),Blackburns (Dominica),1,0,,,,,,,RSSSF,rsssf:domi64:32,,
-1964-0010,1964,Fase única,,,1964-10-11,,Spartans SC,Empire (Dominica),,,,,wo,,,,RSSSF,rsssf:domi64:46,,vitória do Spartans SC sem placar conhecido (a página diz só quem venceu)
+1964-0010,1964,Fase única,,,1964-10-11,,Spartans SC,Empire (Dominica),,,,,vit_m,,,,RSSSF,rsssf:domi64:46,,vitória do Spartans SC sem placar conhecido (a página diz só quem venceu)
 1964-0011,1964,Fase única,,,1964-10-15,,Cedar United,Blackburns (Dominica),1,0,,,,,,,RSSSF,rsssf:domi64:48,,
 1964-0012,1964,Fase única,,,1964-10-24,,Cedar United,Spartans SC,1,0,,,,,,,RSSSF,rsssf:domi64:50,,
 1964-0013,1964,Fase única,,,1964-10-28,,Blackburns (Dominica),Dominica Grammar School,2,1,,,,,,,RSSSF,rsssf:domi64:52,,
@@ -43,7 +43,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1965-0008,1965,Fase única,,,1965-09-26,,Combermere SC,Dominica Grammar School,3,3,,,,,,,RSSSF,rsssf:domi65:31,,
 1965-0009,1965,Fase única,,,1965-10-10,,Empire (Dominica),Combermere SC,0,2,,,,,,,RSSSF,rsssf:domi65:33,,
 1965-0010,1965,Fase única,,,1965-10-10,,Cedar United,Spartans SC,1,1,,,,,,,RSSSF,rsssf:domi65:34,,
-1965-0011,1965,Fase única,,,1965-10-21,,Dominica Grammar School,Spartans SC,,,,,wo,,,,RSSSF,rsssf:domi65:36,,vitória do Spartans SC sem placar conhecido (a página diz só quem venceu)
+1965-0011,1965,Fase única,,,1965-10-21,,Dominica Grammar School,Spartans SC,,,,,vit_v,,,,RSSSF,rsssf:domi65:36,,vitória do Spartans SC sem placar conhecido (a página diz só quem venceu)
 1965-0012,1965,Fase única,,,1965-10-21,,Blackburns (Dominica),Combermere SC,,,,,emp,,,,RSSSF,rsssf:domi65:37,,empate sem placar conhecido (a página diz só drw)
 1965-0013,1965,Fase única,,,1965-10-28,,Blackburns (Dominica),Spartans SC,1,1,,,,,,,RSSSF,rsssf:domi65:39,,
 1965-0014,1965,Fase única,,,1965-11-01,,Spartans SC,Empire (Dominica),3,2,,,,,,,RSSSF,rsssf:domi65:41,,
@@ -105,8 +105,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1967-0035,1967,Fase única,,,1967-11-08,,Cedar United,Combermere SC,1,0,,,,,,,RSSSF,rsssf:domi67:81,,
 1967-0036,1967,Fase única,,,1967-11-09,,Dominica Grammar School,Blackburns (Dominica),0,4,,,,,,,RSSSF,rsssf:domi67:83,,
 1967-0037,1967,Fase única,,,1967-11-11,,Spartans SC,Combermere SC,0,0,,,,,,,RSSSF,rsssf:domi67:85,,
-1967-0038,1967,Fase única,,,,,Cedar United,Dominica Grammar School,,,,,wo,,,,RSSSF,rsssf:domi67:87,,vitória do Cedar United sem placar conhecido (a página diz só quem venceu)
-1967-0039,1967,Fase única,,,,,Blackburns (Dominica),Combermere SC,,,,,wo,,,,RSSSF,rsssf:domi67:88,,vitória do Combermere SC sem placar conhecido (a página diz só quem venceu)
+1967-0038,1967,Fase única,,,,,Cedar United,Dominica Grammar School,,,,,vit_m,,,,RSSSF,rsssf:domi67:87,,vitória do Cedar United sem placar conhecido (a página diz só quem venceu)
+1967-0039,1967,Fase única,,,,,Blackburns (Dominica),Combermere SC,,,,,vit_v,,,,RSSSF,rsssf:domi67:88,,vitória do Combermere SC sem placar conhecido (a página diz só quem venceu)
 1968-0001,1968,Fase única,,,1968-07-21,,Cedar United,Combermere SC,4,2,,,,,,,RSSSF,rsssf:domi68:18,,
 1969-0001,1969,Fase única,,,,,Saints SC,7up Crusaders,1,2,,,,,,,RSSSF,rsssf:domi69:19,,"data provável 19/07/1969 (a página: ""[Jul 19?]""; a data com interrogação não vale, RC5-059)"
 1969-0002,1969,Fase única,,,1969-07-24,,Spartans SC,Blackburns (Dominica),6,3,,,,,,,RSSSF,rsssf:domi69:21,,
@@ -144,7 +144,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1970-0016,1970,Fase única,,,1970-10-17,,Spartans SC,Los Santos,4,2,,,,,,,RSSSF,rsssf:domi70:45,,
 1970-0017,1970,Fase única,,,1970-10-22,,Combermere SC,Celtic United,2,0,,,,,,,RSSSF,rsssf:domi70:47,,
 1970-0018,1970,Fase única,,,1970-10-22,,Harlem United,Blackburns (Dominica),7,0,,,,,,,RSSSF,rsssf:domi70:48,,
-1970-0019,1970,Fase única,,,,,Harlem United,Combermere SC,,,,,wo,,,,RSSSF,rsssf:domi70:50,,vitória do Harlem United sem placar conhecido (a página diz só quem venceu)
+1970-0019,1970,Fase única,,,,,Harlem United,Combermere SC,,,,,vit_m,,,,RSSSF,rsssf:domi70:50,,vitória do Harlem United sem placar conhecido (a página diz só quem venceu)
 1971-0001,1971,Fase única,,,1971-08-14,,Harlem United,Celtic United,0,0,,,,,,,RSSSF,rsssf:domi71:17,,
 1971-0002,1971,Fase única,,,1971-08-20,,Saints SC,7up Crusaders,9,1,,,,,,,RSSSF,rsssf:domi71:19,,
 1971-0003,1971,Fase única,,,1971-08-21,,Blackburns (Dominica),Spartans SC,1,5,,,,,,,RSSSF,rsssf:domi71:21,,
@@ -171,7 +171,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1972-0009,1972,Fase única,,,1972-09-14,,Harlem United,Halcyon,1,0,,,,,,,RSSSF,rsssf:domi72:31,,
 1972-0010,1972,Fase única,,,,,Saints SC,Harlem United,1,1,,,,,,,RSSSF,rsssf:domi72:33,,replay
 1972-0011,1972,Fase única,,,,,Saints SC,Celtic United,0,0,,,,,,,RSSSF,rsssf:domi72:35,,
-1972-0012,1972,Fase única,,,,,Harlem United,Paragons,,,,,wo,,,,RSSSF,rsssf:domi72:37,,vitória do Harlem United sem placar conhecido (a página diz só quem venceu)
+1972-0012,1972,Fase única,,,,,Harlem United,Paragons,,,,,vit_m,,,,RSSSF,rsssf:domi72:37,,vitória do Harlem United sem placar conhecido (a página diz só quem venceu)
 1973-0001,1973,Fase única,,,1973-08-04,,Spartans SC,Halcyon,2,2,,,,,,,RSSSF,rsssf:domi73:17,,
 1973-0002,1973,Fase única,,,,,Kensborough United,Harlem United,1,2,,,,,,,RSSSF,rsssf:domi73:19,,
 1973-0003,1973,Fase única,,,,,Harlem United,Celtic United,5,2,,,,,,,RSSSF,rsssf:domi73:20,,
@@ -214,9 +214,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1974-0027,1974,Fase única,,,,,Spartans SC,Potters United,1,1,,,,,,,RSSSF,rsssf:domi74:62,,replay
 1974-0028,1974,Fase única,,,1974-08-28,,Gutter Crowns,Kensborough United,3,2,,,,,,,RSSSF,rsssf:domi74:64,,
 1974-0029,1974,Fase única,,,1974-09-06,,Harlem United,Celtic United,3,1,,,,,,,RSSSF,rsssf:domi74:66,,
-1974-0030,1974,Fase única,,,,,Harlem United,Potters United,,,,,wo,,,,RSSSF,rsssf:domi74:68,,vitória do Harlem United sem placar conhecido (a página diz só quem venceu)
-1974-0031,1974,Fase única,,,,,Kensborough United,Spartans SC,,,,,wo,,,,RSSSF,rsssf:domi74:69,,vitória do Kensborough United sem placar conhecido (a página diz só quem venceu)
-1974-0032,1974,Fase única,,,,,Kensborough United,Spurs,,,,,wo,,,,RSSSF,rsssf:domi74:70,,vitória do Kensborough United sem placar conhecido (a página diz só quem venceu)
+1974-0030,1974,Fase única,,,,,Harlem United,Potters United,,,,,vit_m,,,,RSSSF,rsssf:domi74:68,,vitória do Harlem United sem placar conhecido (a página diz só quem venceu)
+1974-0031,1974,Fase única,,,,,Kensborough United,Spartans SC,,,,,vit_m,,,,RSSSF,rsssf:domi74:69,,vitória do Kensborough United sem placar conhecido (a página diz só quem venceu)
+1974-0032,1974,Fase única,,,,,Kensborough United,Spurs,,,,,vit_m,,,,RSSSF,rsssf:domi74:70,,vitória do Kensborough United sem placar conhecido (a página diz só quem venceu)
 1975-0001,1975,Fase única,,,1975-08-31,,Harlem United,Kensborough United,2,1,,,,,,,RSSSF,rsssf:domi75:15,,
 1975-0002,1975,Fase única,,,1975-09-02,,Saints SC,Celtic United,2,0,,,,,,,RSSSF,rsssf:domi75:17,,
 1977-0001,1977,Fase única,,,1977-07-23,,Harlem United,Spurs,6,0,,,,,,,RSSSF,rsssf:domi77:17,,
@@ -260,7 +260,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1979-0003,1979,Fase única,,,,,Kensborough United,ACS Kens,1,0,,,,,,,RSSSF,rsssf:domi79:17,,
 1979-0004,1979,Fase única,,,1979-08-25,,Spartans SC,Harlem United,2,1,,,,,,,RSSSF,rsssf:domi79:19,,
 1979-0005,1979,Fase única,,,,,ACS Kens,Potters United,4,4,,,,,,,RSSSF,rsssf:domi79:21,,
-1979-0006,1979,Fase única,,,,,Saints SC,Kensborough United,,,,,wo,,,,RSSSF,rsssf:domi79:22,,vitória do Saints SC sem placar conhecido (a página diz só quem venceu)
+1979-0006,1979,Fase única,,,,,Saints SC,Kensborough United,,,,,vit_m,,,,RSSSF,rsssf:domi79:22,,vitória do Saints SC sem placar conhecido (a página diz só quem venceu)
 1979-0007,1979,Fase única,,,,,Harlem United,Saints SC,3,1,,,,,,,RSSSF,rsssf:domi79:23,,
 1979-0008,1979,Fase única,,,1979-10-21,,Harlem United,Kensborough United,2,3,,,,,,,RSSSF,rsssf:domi79:25,,
 1979-0009,1979,Fase única,,,,,Spartans SC,Potters United,8,3,,,,,,,RSSSF,rsssf:domi79:27,,
@@ -352,7 +352,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-07-0011,2006/07,Fase única,,7,2006-11-26,,Portsmouth Bombers,Bath Estate FC,3,1,,,,,,,RSSSF,rsssf:domi07:31,,
 2006-07-0012,2006/07,Fase única,,,,,Pointe Michel FC,South East FC,0,9,,,,,,,RSSSF,rsssf:domi07:34,,data entre 10/02/2007 e 11/02/2007 (a página dá só o intervalo)
 2006-07-0013,2006/07,Fase única,,,,,Portsmouth Bombers,Harlem United,2,1,,,,,,,RSSSF,rsssf:domi07:35,,data entre 10/02/2007 e 11/02/2007 (a página dá só o intervalo)
-2006-07-0014,2006/07,Fase única,,,,,Bath Estate FC,Portsmouth Bombers,,,,,wo,,,,RSSSF,rsssf:domi07:38,,vitória do Portsmouth Bombers sem placar conhecido (a página diz só quem venceu); data entre 17/02/2007 e 18/02/2007 (a página dá só o intervalo)
+2006-07-0014,2006/07,Fase única,,,,,Bath Estate FC,Portsmouth Bombers,,,,,vit_v,,,,RSSSF,rsssf:domi07:38,,vitória do Portsmouth Bombers sem placar conhecido (a página diz só quem venceu); data entre 17/02/2007 e 18/02/2007 (a página dá só o intervalo)
 2006-07-0015,2006/07,Fase única,,,2007-03-10,,ACS Zebians,Kensborough United,0,0,,,,,,,RSSSF,rsssf:domi07:43,,
 2006-07-0016,2006/07,Fase única,,,2007-03-11,,Bath Estate FC,South East FC,2,3,,,,,,,RSSSF,rsssf:domi07:45,,
 2006-07-0017,2006/07,Fase única,,,2007-03-11,,Portsmouth Bombers,Dublanc FC,0,1,,,,,,,RSSSF,rsssf:domi07:46,,
@@ -400,14 +400,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2011-12-0012,2011/12,Fase única,,3,2012-01-15,,Wacky Rollers,Aicons FC,1,4,,,,,,,RSSSF,rsssf:domi2012:65,,
 2011-12-0013,2011/12,Fase única,,4,2012-01-08,,Dublanc FC,Bath Estate FC,2,4,,,,,,,RSSSF,rsssf:domi2012:69,,
 2011-12-0014,2011/12,Fase única,,4,2012-01-15,,Kensborough United,Portsmouth Bombers,0,3,,,,,,,RSSSF,rsssf:domi2012:71,,
-2011-12-0015,2011/12,Fase única,,4,,,Harlem United,Wacky Rollers,,,,,wo,,,,RSSSF,rsssf:domi2012:73,,vitória do Harlem United sem placar conhecido (a página diz só quem venceu)
+2011-12-0015,2011/12,Fase única,,4,,,Harlem United,Wacky Rollers,,,,,vit_m,,,,RSSSF,rsssf:domi2012:73,,vitória do Harlem United sem placar conhecido (a página diz só quem venceu)
 2011-12-0016,2011/12,Fase única,,5,2012-01-21,,Kensborough United,Harlem United,1,1,,,,,,,RSSSF,rsssf:domi2012:78,,
 2011-12-0017,2011/12,Fase única,,5,2012-01-22,,Portsmouth Bombers,Wacky Rollers,0,2,,,,,,,RSSSF,rsssf:domi2012:80,,
 2011-12-0018,2011/12,Fase única,,5,2012-01-22,,Dublanc FC,Aicons FC,1,0,,,,,,,RSSSF,rsssf:domi2012:81,,
 2011-12-0019,2011/12,Fase única,,5,2012-01-22,,Bath Estate FC,South East FC,4,1,,,,,,,RSSSF,rsssf:domi2012:82,,
 2011-12-0020,2011/12,Fase única,,6,2012-01-29,,Dublanc FC,Wacky Rollers,1,2,,,,,,,RSSSF,rsssf:domi2012:86,,
 2011-12-0021,2011/12,Fase única,,6,2012-02-04,,Harlem United,Portsmouth Bombers,4,1,,,,,,,RSSSF,rsssf:domi2012:88,,
-2011-12-0022,2011/12,Fase única,,6,,,Bath Estate FC,Aicons FC,,,,,wo,,,,RSSSF,rsssf:domi2012:90,,vitória do Bath Estate FC sem placar conhecido (a página diz só quem venceu)
+2011-12-0022,2011/12,Fase única,,6,,,Bath Estate FC,Aicons FC,,,,,vit_m,,,,RSSSF,rsssf:domi2012:90,,vitória do Bath Estate FC sem placar conhecido (a página diz só quem venceu)
 2011-12-0023,2011/12,Fase única,,7,2012-02-12,,South East FC,Wacky Rollers,0,1,,,,,,,RSSSF,rsssf:domi2012:95,,
 2011-12-0024,2011/12,Fase única,,7,2012-02-26,,Bath Estate FC,Harlem United,1,1,,,,,,,RSSSF,rsssf:domi2012:98,,
 2012-13-0001,2012/13,Fase única,,,2012-08-26,,South East FC,Aicons FC,5,2,,,,,,,RSSSF,rsssf:domi2013:36,,"mando do ogol (Sagicor South East Utd em casa, https://www.ogol.com.br/jogo/2012-08-26-sagicor-south-east-utd-aicons/3286921); a página põe o Aicons FC primeiro (DMA1-011)"
@@ -438,7 +438,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2012-13-0026,2012/13,Fase única,,,2012-11-18,,South East FC,Kensborough United,0,1,,,,,,,RSSSF,rsssf:domi2013:75,,
 2012-13-0027,2012/13,Fase única,,,2012-11-18,,Wacky Rollers,Portsmouth Bombers,1,1,,,,,,,RSSSF,rsssf:domi2013:76,,
 2012-13-0028,2012/13,Fase única,,,2012-11-25,,Harlem United,South East FC,2,3,,,,,,,RSSSF,rsssf:domi2013:78,,
-2012-13-0029,2012/13,Fase única,,,2012-11-25,,Bath Estate FC,Pointe Michel FC,5,1,,,,,,,RSSSF,rsssf:domi2013:79,,
+2012-13-0029,2012/13,Fase única,,,2012-11-25,,Pointe Michel FC,Bath Estate FC,1,5,,,,,,,RSSSF,rsssf:domi2013:79,,"jogado no Poree, em Pointe Michel (Dominica News Online, 26/11/2012: ""trouncing Sam Martin Pointe Michel 5-1 at Poree in Pointe Michel""); a página e o ogol põem o Bath Estate primeiro (RC5-191)"
 2012-13-0030,2012/13,Fase única,,,2012-11-25,,Dublanc FC,Wacky Rollers,1,1,,,,,,,RSSSF,rsssf:domi2013:80,,
 2012-13-0031,2012/13,Fase única,,,2012-12-02,,South East FC,Wacky Rollers,3,3,,,,,,,RSSSF,rsssf:domi2013:82,,"mando do ogol (Sagicor South East Utd em casa, https://www.ogol.com.br/jogo/2012-12-02-sagicor-south-east-utd-wacky-rollers/3286953); a página põe o Wacky Rollers primeiro (DMA1-011)"
 2012-13-0032,2012/13,Fase única,,,2012-12-02,,Harlem United,Bath Estate FC,2,0,,,,,,,RSSSF,rsssf:domi2013:83,,
@@ -708,21 +708,20 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-17-0069,2016/17,Fase única,,14,2016-12-11,,South East FC,Harlem United,1,4,,,,,,,RSSSF,rsssf:domi2017:190,,
 2016-17-0070,2016/17,Fase única,,14,2016-12-11,,Exodus FC,Pointe Michel FC,2,0,,,,,,,RSSSF,rsssf:domi2017:191,,
 2016-17-0071,2016/17,Fase única,,15,2017-01-06,,Kensborough United,Middleham United,0,4,,,,,,,RSSSF,rsssf:domi2017:195,,
-2016-17-0072,2016/17,Fase única,,15,2017-01-07,,Pointe Michel FC,Portsmouth Bombers,,,,,n/p,,,,RSSSF,rsssf:domi2017:197,,postponed due to colour clash uniforms
-2016-17-0073,2016/17,Fase única,,15,2017-01-07,,Harlem United,Dublanc FC,0,1,,,,,,,RSSSF,rsssf:domi2017:198,,
-2016-17-0074,2016/17,Fase única,,15,2017-01-08,,Exodus FC,Bath Estate FC,3,2,,,,,,,RSSSF,rsssf:domi2017:200,,
-2016-17-0075,2016/17,Fase única,,15,2017-01-08,,Wacky Rollers,South East FC,1,2,,,,,,,RSSSF,rsssf:domi2017:201,,
-2016-17-0076,2016/17,Fase única,,15,2017-02-12,,Pointe Michel FC,Portsmouth Bombers,3,0,,,awd,,,,RSSSF,rsssf:domi2017:203,,decidido fora de campo; awarded 3-0; Bombers dns
-2016-17-0077,2016/17,Fase única,,16,2017-01-14,,South East FC,Exodus FC,,,,,emp,,,,RSSSF,rsssf:domi2017:209,,empate sem placar conhecido (a página diz só drw)
-2016-17-0078,2016/17,Fase única,,16,2017-01-15,,Middleham United,Dublanc FC,0,3,,,,,,,RSSSF,rsssf:domi2017:212,,
-2016-17-0079,2016/17,Fase única,,16,2017-01-15,,Kensborough United,Harlem United,0,3,,,awd,,,,RSSSF,rsssf:domi2017:213,,decidido fora de campo; awarded 0-3; Kensbro dns
-2016-17-0080,2016/17,Fase única,,17,2017-01-20,,Dublanc FC,Kensborough United,3,0,,,awd,,,,RSSSF,rsssf:domi2017:217,,decidido fora de campo; awarded 3-0; Kensbro dns
-2016-17-0081,2016/17,Fase única,,17,2017-01-21,,Bath Estate FC,Wacky Rollers,3,0,,,awd,,,,RSSSF,rsssf:domi2017:219,,decidido fora de campo; awarded 3-0; Wacky Rollers dns
-2016-17-0082,2016/17,Fase única,,17,2017-01-22,,South East FC,Pointe Michel FC,5,1,,,,,,,RSSSF,rsssf:domi2017:221,,
-2016-17-0083,2016/17,Fase única,,17,2017-01-22,,Exodus FC,Portsmouth Bombers,1,0,,,,,,,RSSSF,rsssf:domi2017:222,,
-2016-17-0084,2016/17,Fase única,,17,2017-02-12,,Harlem United,Middleham United,3,0,,,awd,,,,RSSSF,rsssf:domi2017:224,,decidido fora de campo; awarded 3-0; Middleham dns
-2016-17-0085,2016/17,Fase única,,18,2017-01-28,,Kensborough United,Pointe Michel FC,0,3,,,awd,,,,RSSSF,rsssf:domi2017:230,,decidido fora de campo; awarded 0-3; Kensbro dns
-2016-17-0086,2016/17,Fase única,,18,2017-02-19,,Harlem United,Exodus FC,3,0,,,,,,,RSSSF,rsssf:domi2017:235,,"last match of the season, deciding second place"
+2016-17-0072,2016/17,Fase única,,15,2017-01-07,,Harlem United,Dublanc FC,0,1,,,,,,,RSSSF,rsssf:domi2017:198,,
+2016-17-0073,2016/17,Fase única,,15,2017-01-08,,Exodus FC,Bath Estate FC,3,2,,,,,,,RSSSF,rsssf:domi2017:200,,
+2016-17-0074,2016/17,Fase única,,15,2017-01-08,,Wacky Rollers,South East FC,1,2,,,,,,,RSSSF,rsssf:domi2017:201,,
+2016-17-0075,2016/17,Fase única,,15,2017-02-12,,Pointe Michel FC,Portsmouth Bombers,3,0,,,awd,,,,RSSSF,rsssf:domi2017:203,,decidido fora de campo; awarded 3-0; Bombers dns; adiado em 07/01/2017 (choque de uniformes); dado ao Pointe Michel em 12/02 (RC5-190)
+2016-17-0076,2016/17,Fase única,,16,2017-01-14,,South East FC,Exodus FC,,,,,emp,,,,RSSSF,rsssf:domi2017:209,,empate sem placar conhecido (a página diz só drw)
+2016-17-0077,2016/17,Fase única,,16,2017-01-15,,Middleham United,Dublanc FC,0,3,,,,,,,RSSSF,rsssf:domi2017:212,,
+2016-17-0078,2016/17,Fase única,,16,2017-01-15,,Kensborough United,Harlem United,0,3,,,awd,,,,RSSSF,rsssf:domi2017:213,,decidido fora de campo; awarded 0-3; Kensbro dns
+2016-17-0079,2016/17,Fase única,,17,2017-01-20,,Dublanc FC,Kensborough United,3,0,,,awd,,,,RSSSF,rsssf:domi2017:217,,decidido fora de campo; awarded 3-0; Kensbro dns
+2016-17-0080,2016/17,Fase única,,17,2017-01-21,,Bath Estate FC,Wacky Rollers,3,0,,,awd,,,,RSSSF,rsssf:domi2017:219,,decidido fora de campo; awarded 3-0; Wacky Rollers dns
+2016-17-0081,2016/17,Fase única,,17,2017-01-22,,South East FC,Pointe Michel FC,5,1,,,,,,,RSSSF,rsssf:domi2017:221,,
+2016-17-0082,2016/17,Fase única,,17,2017-01-22,,Exodus FC,Portsmouth Bombers,1,0,,,,,,,RSSSF,rsssf:domi2017:222,,
+2016-17-0083,2016/17,Fase única,,17,2017-02-12,,Harlem United,Middleham United,3,0,,,awd,,,,RSSSF,rsssf:domi2017:224,,decidido fora de campo; awarded 3-0; Middleham dns
+2016-17-0084,2016/17,Fase única,,18,2017-01-28,,Kensborough United,Pointe Michel FC,0,3,,,awd,,,,RSSSF,rsssf:domi2017:230,,decidido fora de campo; awarded 0-3; Kensbro dns
+2016-17-0085,2016/17,Fase única,,18,2017-02-19,,Harlem United,Exodus FC,3,0,,,,,,,RSSSF,rsssf:domi2017:235,,"last match of the season, deciding second place"
 2017-18-0001,2017/18,Fase única,,1,2017-08-25,,Portsmouth Bombers,Bath Estate FC,2,1,,,,,,,RSSSF,rsssf:domi2018:36,,
 2017-18-0002,2017/18,Fase única,,1,2017-08-26,,South East FC,Pointe Michel FC,3,0,,,,,,,RSSSF,rsssf:domi2018:38,,
 2017-18-0003,2017/18,Fase única,,1,2017-08-26,,Harlem United,Wacky Rollers,4,1,,,,,,,RSSSF,rsssf:domi2018:39,,
@@ -749,26 +748,26 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-19-0007,2018/19,Fase única,,,2018-09-01,,Harlem United,Pointe Michel FC,3,1,,,,,,,RSSSF,rsssf:domi2019:47,,
 2018-19-0008,2018/19,Fase única,,,2018-09-02,,Dublanc FC,Portsmouth Bombers,1,1,,,,,,,RSSSF,rsssf:domi2019:49,,
 2018-19-0009,2018/19,Fase única,,,,,Exodus FC,Wacky Rollers,,,,,emp,,,,RSSSF,rsssf:domi2019:51,,"empate sem placar conhecido (a página diz só drw); data provável 02/09/2018 (a página: ""[Sep 2?]""; a data com interrogação não vale, RC5-059)"
-2018-19-0010,2018/19,Fase única,,,2018-09-08,,Portsmouth Bombers,Pointe Michel FC,,,,,wo,,,,RSSSF,rsssf:domi2019:54,,vitória do Pointe Michel FC sem placar conhecido (a página diz só quem venceu)
-2018-19-0011,2018/19,Fase única,,,2018-09-08,,Bath Estate FC,Exodus FC,,,,,wo,,,,RSSSF,rsssf:domi2019:55,,vitória do Bath Estate FC sem placar conhecido (a página diz só quem venceu)
-2018-19-0012,2018/19,Fase única,,,2018-09-09,,Wacky Rollers,Middleham United,,,,,wo,,,,RSSSF,rsssf:domi2019:57,,vitória do Middleham United sem placar conhecido (a página diz só quem venceu)
-2018-19-0013,2018/19,Fase única,,,2018-09-09,,Mahaut Soca Strikers,Dublanc FC,,,,,wo,,,,RSSSF,rsssf:domi2019:58,,vitória do Dublanc FC sem placar conhecido (a página diz só quem venceu)
+2018-19-0010,2018/19,Fase única,,,2018-09-08,,Portsmouth Bombers,Pointe Michel FC,,,,,vit_v,,,,RSSSF,rsssf:domi2019:54,,vitória do Pointe Michel FC sem placar conhecido (a página diz só quem venceu)
+2018-19-0011,2018/19,Fase única,,,2018-09-08,,Bath Estate FC,Exodus FC,,,,,vit_m,,,,RSSSF,rsssf:domi2019:55,,vitória do Bath Estate FC sem placar conhecido (a página diz só quem venceu)
+2018-19-0012,2018/19,Fase única,,,2018-09-09,,Wacky Rollers,Middleham United,,,,,vit_v,,,,RSSSF,rsssf:domi2019:57,,vitória do Middleham United sem placar conhecido (a página diz só quem venceu)
+2018-19-0013,2018/19,Fase única,,,2018-09-09,,Mahaut Soca Strikers,Dublanc FC,,,,,vit_v,,,,RSSSF,rsssf:domi2019:58,,vitória do Dublanc FC sem placar conhecido (a página diz só quem venceu)
 2018-19-0014,2018/19,Fase única,,,2018-09-09,,South East FC,Harlem United,0,0,,,,,,,RSSSF,rsssf:domi2019:59,,
-2018-19-0015,2018/19,Fase única,,,2018-09-15,,South East FC,Mahaut Soca Strikers,,,,,wo,,,,RSSSF,rsssf:domi2019:62,,vitória do South East FC sem placar conhecido (a página diz só quem venceu)
+2018-19-0015,2018/19,Fase única,,,2018-09-15,,South East FC,Mahaut Soca Strikers,,,,,vit_m,,,,RSSSF,rsssf:domi2019:62,,vitória do South East FC sem placar conhecido (a página diz só quem venceu)
 2018-19-0016,2018/19,Fase única,,,2018-09-15,,Harlem United,Bath Estate FC,1,2,,,,,,,RSSSF,rsssf:domi2019:63,,
 2018-19-0017,2018/19,Fase única,,,2018-09-16,,Portsmouth Bombers,Middleham United,4,0,,,,,,,RSSSF,rsssf:domi2019:65,,
 2018-19-0018,2018/19,Fase única,,,2018-09-16,,Dublanc FC,Exodus FC,1,0,,,,,,,RSSSF,rsssf:domi2019:66,,
-2018-19-0019,2018/19,Fase única,,,,,Pointe Michel FC,Wacky Rollers,,,,,wo,,,,RSSSF,rsssf:domi2019:68,,"vitória do Pointe Michel FC sem placar conhecido (a página diz só quem venceu); data provável 16/09/2018 (a página: ""[Sep 16?]""; a data com interrogação não vale, RC5-059)"
+2018-19-0019,2018/19,Fase única,,,,,Pointe Michel FC,Wacky Rollers,,,,,vit_m,,,,RSSSF,rsssf:domi2019:68,,"vitória do Pointe Michel FC sem placar conhecido (a página diz só quem venceu); data provável 16/09/2018 (a página: ""[Sep 16?]""; a data com interrogação não vale, RC5-059)"
 2018-19-0020,2018/19,Fase única,,,2018-09-22,,South East FC,Bath Estate FC,,,,,emp,,,,RSSSF,rsssf:domi2019:71,,empate sem placar conhecido (a página diz só drw)
-2018-19-0021,2018/19,Fase única,,,,,Dublanc FC,Wacky Rollers,,,,,wo,,,,RSSSF,rsssf:domi2019:73,,"vitória do Dublanc FC sem placar conhecido (a página diz só quem venceu); data provável 22/09/2018 (a página: ""[Sep 22?]""; a data com interrogação não vale, RC5-059)"
+2018-19-0021,2018/19,Fase única,,,,,Dublanc FC,Wacky Rollers,,,,,vit_m,,,,RSSSF,rsssf:domi2019:73,,"vitória do Dublanc FC sem placar conhecido (a página diz só quem venceu); data provável 22/09/2018 (a página: ""[Sep 22?]""; a data com interrogação não vale, RC5-059)"
 2018-19-0022,2018/19,Fase única,,,2018-09-23,,Harlem United,Middleham United,2,1,,,,,,,RSSSF,rsssf:domi2019:75,,
 2018-19-0023,2018/19,Fase única,,,2018-09-23,,Pointe Michel FC,Exodus FC,5,0,,,,,,,RSSSF,rsssf:domi2019:76,,
 2018-19-0024,2018/19,Fase única,,,2018-09-23,,Portsmouth Bombers,Mahaut Soca Strikers,3,0,,,,,,,RSSSF,rsssf:domi2019:77,,
 2018-19-0025,2018/19,Fase única,,,2018-09-29,,Pointe Michel FC,Mahaut Soca Strikers,3,0,,,,,,,RSSSF,rsssf:domi2019:80,,
-2018-19-0026,2018/19,Fase única,,,,,South East FC,Wacky Rollers,,,,,wo,,,,RSSSF,rsssf:domi2019:82,,"vitória do South East FC sem placar conhecido (a página diz só quem venceu); data provável 29/09/2018 (a página: ""[Sep 29?]""; a data com interrogação não vale, RC5-059)"
+2018-19-0026,2018/19,Fase única,,,,,South East FC,Wacky Rollers,,,,,vit_m,,,,RSSSF,rsssf:domi2019:82,,"vitória do South East FC sem placar conhecido (a página diz só quem venceu); data provável 29/09/2018 (a página: ""[Sep 29?]""; a data com interrogação não vale, RC5-059)"
 2018-19-0027,2018/19,Fase única,,,2018-09-30,,Dublanc FC,Harlem United,1,2,,,,,,,RSSSF,rsssf:domi2019:84,,
 2018-19-0028,2018/19,Fase única,,,2018-09-30,,Bath Estate FC,Middleham United,2,0,,,,,,,RSSSF,rsssf:domi2019:85,,also reported 2-1
-2018-19-0029,2018/19,Fase única,,,2018-09-30,,Portsmouth Bombers,Exodus FC,,,,,wo,,,,RSSSF,rsssf:domi2019:86,,vitória do Portsmouth Bombers sem placar conhecido (a página diz só quem venceu)
+2018-19-0029,2018/19,Fase única,,,2018-09-30,,Portsmouth Bombers,Exodus FC,,,,,vit_m,,,,RSSSF,rsssf:domi2019:86,,vitória do Portsmouth Bombers sem placar conhecido (a página diz só quem venceu)
 2018-19-0030,2018/19,Fase única,,,2018-10-06,,Harlem United,Wacky Rollers,3,0,,,awd,,,,RSSSF,rsssf:domi2019:89,,"decidido fora de campo; awarded 3-0, Wacky Rollers dns"
 2018-19-0031,2018/19,Fase única,,,2018-10-06,,Mahaut Soca Strikers,Exodus FC,1,0,,,,,,,RSSSF,rsssf:domi2019:90,,
 2018-19-0032,2018/19,Fase única,,,2018-10-07,,Portsmouth Bombers,South East FC,2,3,,,,,,,RSSSF,rsssf:domi2019:92,,
@@ -972,7 +971,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2021-0051,2021,Fase única,,11,2021-07-03,,Bath Estate FC,East Central FC,1,0,,,,,,,RSSSF,rsssf:domi2021:158,,
 2021-0052,2021,Fase única,,11,2021-07-03,,Dublanc FC,LA Stars,1,0,,,,,,,RSSSF,rsssf:domi2021:159,,
 2021-0053,2021,Fase única,,11,2021-07-04,,Harlem United,WE United,3,0,,,,,,,RSSSF,rsssf:domi2021:161,,
-2021-0054,2021,Fase única,,11,2021-07-04,,Portsmouth Bombers,Pointe Michel FC,1,1,,,,,,,RSSSF,rsssf:domi2021:162,,not played
+2021-0054,2021,Fase única,,11,2021-07-04,,Portsmouth Bombers,Pointe Michel FC,1,1,,,,,,,RSSSF,rsssf:domi2021:162,,
 2021-0055,2021,Fase única,,12,2021-07-09,,Dublanc FC,Middleham United,3,1,,,,,,,RSSSF,rsssf:domi2021:168,,
 2021-0056,2021,Fase única,,12,2021-07-10,,South East FC,Harlem United,1,0,,,,,,,RSSSF,rsssf:domi2021:170,,
 2021-0057,2021,Fase única,,12,2021-07-10,,Bath Estate FC,Portsmouth Bombers,1,0,,,,,,,RSSSF,rsssf:domi2021:171,,
@@ -984,7 +983,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2021-0063,2021,Fase única,,13,2021-07-18,,Portsmouth Bombers,Dublanc FC,0,2,,,,,,,RSSSF,rsssf:domi2021:183,,
 2021-0064,2021,Fase única,,13,2021-07-28,,South East FC,Pointe Michel FC,3,1,,,,,,,RSSSF,rsssf:domi2021:185,,
 2021-0065,2021,Fase única,,14,2021-07-24,,Portsmouth Bombers,WE United,1,5,,,,,,,RSSSF,rsssf:domi2021:189,,
-2021-0066,2021,Fase única,,14,2021-07-25,,Harlem United,Dublanc FC,0,3,,,,,,,RSSSF,rsssf:domi2021:191,,not played
+2021-0066,2021,Fase única,,14,2021-07-25,,Harlem United,Dublanc FC,0,3,,,,,,,RSSSF,rsssf:domi2021:191,,
 2023-0001,2023,Fase única,,1,2023-02-25,,East Central FC,Portsmouth Bombers,3,2,,,,,,,RSSSF,rsssf:domi2023:37,,
 2023-0002,2023,Fase única,,1,2023-02-25,,Harlem United,Middleham United,0,3,,,,,,,RSSSF,rsssf:domi2023:38,,
 2023-0003,2023,Fase única,,1,2023-02-26,,WE United,Pointe Michel FC,3,1,,,,,,,RSSSF,rsssf:domi2023:40,,

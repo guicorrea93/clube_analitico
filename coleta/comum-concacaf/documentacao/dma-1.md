@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 ## 1. O que temos
 
 - **Edições:** 62, de 1958 a 2026; 21 sem jogos.
-- **Jogos:** 1346 (1303 com placar); **gols:** 5048; **gols com autor:** 1 (0%); **cartões:** 0.
+- **Jogos:** 1345 (1303 com placar); **gols:** 5048; **gols com autor:** 1 (0%); **cartões:** 0.
 - **Clubes:** 50; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 61 edições; **tabelas publicadas guardadas para conferência:** 312 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 56be6d253.
+- **No banco:** ainda não; **último commit do pacote:** cfdf9236b.
 - **Observação da competição:** Liga nacional de Dominica (Division I até 1987; Premier League depois) de 1958 a 2026, uma edição por título da lista de campeões da RSSSF (59 títulos; 1985 dividido entre Kensborough United e Harlem Bombers), e 1975, 2017/18 e 2021, abandonados sem campeão. Até 2011/12 quase só o campeão, a tabela ou os jogos conhecidos; de 2012/13 em diante os jogos rodada a rodada das páginas da RSSSF.
 
 ## 2. Edições, fontes e regras
@@ -45,7 +45,7 @@ Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, 
 - **Edições sem tabela para conferir** (49): 1958, 1959, 1961, 1962, 1963, 1964, 1965, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1981, 1983, 1985, 1986, 1987, 1989, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2001/02, 2002/03, 2003/04, 2004/05, 2005/06, 2006/07, 2007/08, 2009, 2009/10, 2011/12, 2013/14, 2021.
 - **Edições com menos jogos que o esperado:** nenhuma.
 - **Edições só com parte dos jogos** (a página não traz todos; 27): 1962, 1963, 1964, 1965, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1977, 1978, 1979, 1986, 1999, 2000, 2002/03, 2004/05, 2005/06, 2006/07, 2009, 2009/10, 2011/12, 2013/14.
-- **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): 2016/17 (86 de 85).
+- **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): nenhuma.
 
 ## 4. Cobertura de cada campo, por década
 
@@ -59,7 +59,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1980s | 7 | 37 | 84% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 9 | 2 | 50% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 11 | 74 | 82% | 0% | 35% | 0% | 0% | 0% | 0% | 0.0 |
-| 2010s | 8 | 443 | 98% | 0% | 64% | 0% | 0% | 0% | 0% | 0.0 |
+| 2010s | 8 | 442 | 98% | 0% | 64% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 6 | 516 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na CONCACAF: nenhuma fonte em lote tem.
@@ -200,7 +200,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2009: jogos incompletos: a página da RSSSF tem só parte dos jogos, sem a tabela; mando nominal: a ordem da página (a RSSSF não diz quem jogou em casa, e boa parte dos jogos é em campo neutro; DMA1-011)
 - 2009/10: jogos incompletos: a página da RSSSF tem só parte dos jogos e o topo de duas tabelas do meio do campeonato; "Starrin and Sons St. Joseph" na página: ligado ao Kubuli All Stars pelo nome da vila (Saint Joseph) e do patrocinador (D-215); mando nominal: a ordem da página (a RSSSF não diz quem jogou em casa, e boa parte dos jogos é em campo neutro; DMA1-011)
 - 2011/12: jogos incompletos: a página da RSSSF tem só os jogos conhecidos ("Known results") e a tabela feita com eles; mando nominal: a ordem da página (a RSSSF não diz quem jogou em casa, e boa parte dos jogos é em campo neutro; DMA1-011)
-- 2012/13: mando do ogol onde ele tem o jogo (edição 65759; DMA1-011)
+- 2012/13: mando do ogol onde ele tem o jogo (edição 65759; DMA1-011); mesmo assim nominal (o ogol repete o mando em 23 pares; jogos em campo neutro; RC5-191)
 - 2013/14: jogos incompletos: a página da RSSSF tem os jogos das 9 primeiras rodadas e parte das outras 5, a tabela da 9ª rodada e só os dois primeiros da tabela final; mando nominal: a ordem da página (a RSSSF não diz quem jogou em casa, e boa parte dos jogos é em campo neutro; DMA1-011)
 - 2014/15: mando nominal: a ordem da página (a RSSSF não diz quem jogou em casa, e boa parte dos jogos é em campo neutro; DMA1-011)
 - 2015/16: mando nominal: a ordem da página (a RSSSF não diz quem jogou em casa, e boa parte dos jogos é em campo neutro; DMA1-011)
@@ -316,8 +316,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/dma-1/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 36)
+### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 37)
 
+- **domi2013 · 79:** «Bath Estate    5-1 Pointe Michel» → «Pointe Michel  1-5 Bath Estate»: mando pela imprensa: jogado em Pointe Michel
 - **domi67 · 34:** «o/w» → «l-w»: W.O. para o visitante ("o/w")
 - **domi2019 · 97:** «o/w» → «awd»: W.O. para o visitante ("o/w"), com o placar dado na nota ("awarded 0-3")
 - **domi97 · 22:** «C+M Motors Potters» → «C and M Motors Potters»: o "+" no nome impedia a leitura da linha da tabela
@@ -355,10 +356,11 @@ Registradas em `coleta/dma-1/explicacoes.py`; cada uma também aparece no relat�
 - **domi2025 · 163:** «due to an altercation» → «due to an altercation between two DS players; result stood (apparently)]»: nota do jogo quebrada em duas linhas; "result apparently stood" vira "result stood (apparently)", que o leitor comum entende (fica o placar do momento do abandono, como a tabela conta)
 - **domi2025 · 164:** «between two DS players; result apparently stood]» → «»: nota do jogo quebrada em duas linhas: o resto ia para a linha de baixo (data ou outro jogo) (a data "[Jul 11]" do jogo de baixo não era lida)
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 2)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 3)
 
 - **1979 · domi79:28:** [descartado] o mesmo jogo de 21/10 (Harlem Bombers 2-3 Kensborough United) repetido com o mando trocado e sem data; as tabelas da página contam um só
 - **2026 · domi2026:123:** [descartado] o jogo de 18/06, abandonado por falta de luz, é o mesmo que a página dá ao Harlem United em 01/07 (awd 3-0): fica um registro só (DMA1-009)
+- **2016/17 · domi2017:197:** [descartado] o jogo adiado de 07/01 é o mesmo que a página dá ao Pointe Michel em 12/02 (awd 3-0): fica um registro só (RC5-190)
 
 ### Divergências entre fontes já explicadas (`EXPLICACOES`, 62)
 
@@ -494,18 +496,9 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/dma-1.md`):
 
-- DMA1-001 (alta) B rebaixados — 1986; 2006/07; 2007/08: domi86 linha 19: "Relegated: Celtic United"; domi07 linhas 51-52: "7.Cable&Wireless Pointe Michel 14" e "8.ACS Zebbians 14 [1 pt behind] Relegated"; domi08 linha 15: "Relegated: RIC Kensbro". Nenhum dos três joga a 1ª no
-- DMA1-002 (media) C jogos (drw) — 1965; 2016/17; 2018/19: domi65 ("Blackburns drw Combermere"); domi2017 (16ª rodada, "South East drw Exodus", "[*] missing goals match round 16"); domi2019 linhas 46-47 ("[Sep 2?] Exodus drw Wacky Rollers") e 66-67 ("[Sep 22] South East drw Bath
-- DMA1-003 (media) D artilheiros — 2004/05: domi05: a página tem um jogo só (Dublanc 1-0 Bombers, 06/03/2005, gol de Kelly Peters aos 73) e não dá artilheiro; a contagem de 1 jogo não é o artilheiro da edição. A RSSSF dá artilheiro em 1986 (Earl White, Guinness St
-- DMA1-004 (media) A edições e títulos — 2010/11: The Sun (Dominica), 11/03/2013, "Premier League": "Sam Martin Pointe Michel beat the 2010-2011 champions Northern Concrete & Steel Bombers 2-1"; The Sun, 28/01/2013, "Harlem primed for 2013 campaign": "former champions a
-- DMA1-005 (media) E clubes (identidade) — 1987; 1988; 2009/10: Provas de que St. Joseph = Kubuli All Stars em 1997-2002: domi97 ("Kubuli All Stars - St. Joseph"), domi02 (campeão "St. Joseph") x domichamp (2002 "Kubuli All Stars FC (Saint Joseph)"). A favor de juntar 1987-88: a list
-- DMA1-006 (media) B classificação — 2005/06; 2006/07; 2009/10: domi06 linhas 83-86 ("Top of Final Table": 1.Harris Paints Harlem United 14 9 2 3 29 Champions; 2.Indian River Inn Bombers 14 8 4 2 28); domi07 linha 49 ("2.Fone Shack Bombers United 14 ... 29"); domi2010 linhas 49-52 ("
-- DMA1-007 (baixa) C datas — 2006/07; 2018/19: domi07 linha 35-36; domi2019 linhas 63-64, 68-69, 77-78. O ogol dá 16/09, 22/09 e 29/09/2018 para os três de 2018/19 (https://www.ogol.com.br/jogo/2018-09-16-pointe-michel-wacky-rollers/7450454 ; .../2018-09-22-gb-dublan
-- DMA1-008 (baixa) C jogos (rodada) — 2006/07: domi07 linhas 23-44: "Round 7" só sobre os jogos de 25 e 26/11/2006; os de fevereiro e março vêm só com a data, sem rodada | SUGESTÃO: rodada em branco nesses 6 jogos (Pointe Michel x South East e Portsmouth Bombers x Ha
-- DMA1-009 (baixa) C jogos (repetido) — 2026: domi2026 linhas 123 e 130: o jogo de 18/06 foi abandonado e depois dado ao Harlem United (3-0); é o mesmo jogo, decidido fora de campo | SUGESTÃO: um registro só, o de 01/07 (awd 3-0), com a observação "abandonado em 18/
-- DMA1-010 (baixa) B classificação — 1968: domi68 linhas 12-18: "only two clubs participated in Div. I"; "[Jul 21] Cedar United 4-2 L.I.A.T."; "'Champions': Cedar United" | SUGESTÃO: acrescentar Combermere SC em 2º (1 jogo, 0-0-1, 2-4, 0 pontos) e Cedar United co
-- DMA1-011 (baixa) C jogos (mando) — 2012/13; 2018/19; 2021 e outras: ogol (cache da coleta, 2012/13): 23 dos 72 jogos com o mando trocado, e cada par uma vez em casa de cada um (revisao/DMA1/dma_comparar_ogol.txt). Dominica News Online, 26/11/2012: o Bath Estate 5-1 Pointe Michel foi "at 
-- DMA1-012 (baixa) A textos — 1987; 1998; 1999; 2000; 2006/07: domi87 (tabela de 8 clubes); domichamp (só campeões); domi98 ("runners-up were Point Michel", sem final); domi99 (topo da tabela final, "2.Superwoods United"); domi00 (topo da tabela); domi07 (topo da tabela final) | SUG
+- RC5-189 (baixa) B classificação (ordem da tabela) — 1972: domi72: 5.Halcyon (Goodwill) e 6.Paragons (Roseau) (tabelas_publicadas.csv do pacote igual); o importar.py reordena por pontos e saldo com o gol em branco valendo 0 (linhas 235/246) | SUGESTÃO: 5 Halcyon e 6 Paragons, na
+- RC5-190 (baixa) C jogos (repetido) — 2016/17: domi2017:197 e :203 (fonte_id do pacote): '[Jan 7] Pointe Michel n/p Bombers [postponed due to colour clash uniforms]' e '[Feb 12] Pointe Michel awd Bombers [awarded 3-0; Bombers dns]': é o mesmo jogo, adiado e depois da
+- RC5-191 (baixa) C jogos (mando) — 2012/13: o ogol do cache (data/cache/ogol-dma-1/65759.json) também tem 23 pares com o mesmo mando duas vezes (ex.: Wacky Rollers em casa contra o Aicons em 02/09/2012 e 20/03/2013; revisao/RC6/CC15/mando_ogol_saida.txt), e a Domi
 
 ## 10. Arquivos e comandos
 

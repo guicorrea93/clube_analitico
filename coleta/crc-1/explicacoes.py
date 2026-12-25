@@ -44,6 +44,13 @@ NAO_REBAIXADOS: dict[str, tuple[str, str]] = {
 
 
 # motivo do ajuste de pontos que a página explica numa frase que a regra comum não lê: (temporada, clube) -> motivo
+# ordem final que a página dá e a regra não monta (RC5-202, 1988/89): os 6 do Hexagonal antes dos 2 que não se classificaram
+# (D-02), o Herediano em 2º (vice da lista); o Guanacasteca (9º, sem números) e o Ramonense (10º, rebaixado) com a posição da
+# página ("Regular Stage / Final Standings" de cos88)
+ORDEM_FINAL: dict[str, list[str]] = {
+    "1988/89": ["Saprissa", "Herediano", "Alajuelense", "Municipal Puntarenas", "Cartaginés", "Limón Northern",
+                "Uruguay de Coronado", "San Carlos", "Guanacasteca", "Ramonense"],
+}
 MOTIVO_AJUSTE: dict[tuple[str, str], str] = {
     # cos88 l.37 e l.44-45: "1.CD Saprissa 10 5 4 1 21- 7 15 [1,0]" e "NB: bonus for winning 9-match stages in regular season"
     ("1988/89", "Saprissa"): "bônus de pontos pelas etapas da fase regular («bonus for winning 9-match stages», RSSSF cos88)",

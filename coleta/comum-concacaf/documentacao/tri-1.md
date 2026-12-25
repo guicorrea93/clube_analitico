@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 ## 1. O que temos
 
 - **Edições:** 113, de 1908 a 2025/26; 90 sem jogos.
-- **Jogos:** 2578 (2564 com placar); **gols:** 8303; **gols com autor:** 265 (3%); **cartões:** 0.
+- **Jogos:** 2578 (2564 com placar); **gols:** 8303; **gols com autor:** 264 (3%); **cartões:** 0.
 - **Clubes:** 60; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 112 edições; **tabelas publicadas guardadas para conferência:** 335 linhas.
-- **No banco:** sim; **último commit do pacote:** 56be6d253.
+- **No banco:** sim; **último commit do pacote:** cfdf9236b.
 - **Observação da competição:** Port of Spain Football League (1908-1973), National League (1974-1995), Semi-Professional League (1996-1998) e Professional League / TT Premier League (1999-2025/26), como a contagem de títulos da RSSSF (112). Ficam fora a Tobago League, a Second League e as ligas locais.
 
 ## 2. Edições, fontes e regras
@@ -126,7 +126,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1946 a 1947: só o campeão e o vice
 - 1948: sem jogos (só a tabela final)
 - 1949 a 1970: só o campeão e o vice
-- 1971: só o campeão
+- 1971: sem campeão (só a nota)
 - 1972 a 1983: só o campeão e o vice
 - 1984: só o campeão
 - 1985 a 1995: só o campeão e o vice

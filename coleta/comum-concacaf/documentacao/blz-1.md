@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 ## 1. O que temos
 
 - **Edições:** 55, de 1991 a 2026 Apertura; 4 sem jogos.
-- **Jogos:** 2909 (2860 com placar); **gols:** 8729; **gols com autor:** 2098 (24%); **cartões:** 0.
+- **Jogos:** 2909 (2860 com placar); **gols:** 8729; **gols com autor:** 2097 (24%); **cartões:** 0.
 - **Clubes:** 61; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 55 edições; **tabelas publicadas guardadas para conferência:** 409 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 56be6d253.
+- **No banco:** ainda não; **último commit do pacote:** cfdf9236b.
 - **Observação da competição:** Liga nacional de Belize de 1991 (Semi-Pro League; depois BPFL, Premier Football League e Premier League of Belize) ao Apertura 2026, uma edição por título da lista de campeões da RSSSF (53 títulos, com o vice), e 2011 e 2020 Clausura, abandonados sem campeão. De 2009 em diante dois torneios por temporada (Apertura e Clausura). Até 1997/98 quase só o campeão; de 1998/99 em diante os jogos das páginas da RSSSF.
 
 ## 2. Edições, fontes e regras
@@ -476,18 +476,8 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/blz-1.md`):
 
-- BLZ1-001 (alta) B rebaixados — 2003: belize04a l.29 (página da temporada SEGUINTE): "Jacintoville United (Punta Gorda) Relegated 2003;". O leitor só procura na página da própria edição. | SUGESTÃO: marcar rebaixado; fonte: https://www.rsssf.org/tablesb/beli
-- BLZ1-002 (media) B rebaixados — 2001/02: belize02 l.21-32 e 286-306: "7.Lazio ... Relegation Playoff", "8.Acros Bombers ... Relegation Playoff", "League to be reduced to 8 teams 2002/03"; no "Relegation Tournament" o Lazio eliminou o Acros (3-2 e 3-0) e perdeu 
-- BLZ1-003 (media) E clubes — 1991-2002/03; 2008-2009 Apertura: RSSSF, lista de fundações: "1985 Nishee Corozal FC (Corozal Town) [founded as La Victoria FC]"; Wikipédia en, Nizhee Corozal: "La Victoria/Corozal Football Club ... was founded as La Victoria FC in 1985", títulos "1991–9
-- BLZ1-004 (media) E clubes — 2005/06; 2006; 2008; 2022 Apertura em diante: Wikipédia en, Benque D.C. United: "Benque Viejo del Carmen United ... founded in July, 2004 as Benque Viejo Del Carmen UNITED ... During the 2005–06 season, Benque DC UNITED competed in the RFG Insurance Cup and in 2008 
-- BLZ1-005 (media) E clubes — 2010 Apertura: RSSSF (página de 2010/11): "Toledo Ambassadors (possibly new name for Paradise Freedom Fighters)"; Wikipédia en: "Toledo Ambassadors" redireciona para Valley Pride Freedom Fighters (Punta Gorda, distrito de Toledo; funda
-- BLZ1-006 (media) D artilheiros — 2003; 2007; 2007/08: D-75 (duas fontes que se conferem). Em 2007/08 a página belize08 (l.283) dá "Topscorer: 16 Jeromy James (FC Belize)" (a contagem dá 17) e a Wikipédia en (Belize Premier Football League, "Top scorers") dá 2007–08 Daniel J
 - BLZ1-007 (media) C jogos — 2016 Apertura; 2017 Clausura: Wikipédia en, 2016–17 Premier League of Belize (matriz de resultados): Freedom Fighters 1-6 FC Belize e FC Belize 2-0 Freedom Fighters; Police 1-1 Belmopan e Belmopan 0-0 Police: o mando dos dois jogos de cada par está t
-- BLZ1-008 (baixa) A escopo — 2011 Clausura (e 2007 a 2011): Wikipédia en, Super League of Belize: liga de 2006 a 2011 "no affiliation with the national federation", com clubes semiprofissionais, que se fundiu com a BPFL para criar a Premier League of Belize; campeões 2007 Tex Mar
 - BLZ1-009 (baixa) A títulos — 1991; 1991/92: A Wikipédia en (Belize Premier Football League, "BPFL Champions") tem um título só, "1991–92: La Victoria", ligado à temporada de 1991, e começa a sequência com ele (o artigo Nizhee Corozal também conta 1991–92 e 1993–94
-- BLZ1-010 (baixa) D autores — 2004; 2011 Clausura: Nos outros jogos o mesmo jogador está como "Orlando Pinelo" e "Delwin Jones" (gols.csv); a página da RSSSF escreve "39 pk" e "[pen" depois do nome. | SUGESTÃO: "Orlando Pinelo", minuto 39, pênalti; "Delwin Jones", pênalt
-- BLZ1-011 (baixa) A edições — 2010 Apertura; 2013 Apertura; 2014 Apertura: partidas.csv do pacote (varredura: "data fora dos anos da edição", 27 jogos) | SUGESTÃO: ano_fim pelo último jogo (2011, 2014, 2015), sem mudar o rótulo; mexer em: coleta/blz-1/edicoes.py
-- BLZ1-012 (baixa) E clubes — vários: A lista de fundações da RSSSF diz outra coisa: "1982 San Pedro Dolphins FC [founded as San Pedro Turquoise]", "1992 Corozal Victory FC (Independence Village) [founded as Sagitun FC]" e "1974 Kulture Yabra SC [founded on 
 
 ## 10. Arquivos e comandos
 

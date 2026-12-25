@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 2909 (2873 com placar); **gols:** 8250; **gols com autor:** 964 (12%); **cartões:** 0.
 - **Clubes:** 50; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 93 edições; **tabelas publicadas guardadas para conferência:** 682 linhas.
-- **No banco:** sim; **último commit do pacote:** 56be6d253.
+- **No banco:** sim; **último commit do pacote:** cfdf9236b.
 - **Observação da competição:** Campeonato da federação de Curaçao (C.V.B., hoje F.F.K.) de 1921 a 2025/26, uma edição por temporada, como a lista da RSSSF (92 títulos); semiprofissional desde 1974 (Sekshon Pagá, depois Promé Divishon). Os torneios não terminados (1923/24, 1939, 1946, 2023/24) entram sem campeão. A Kopa Antiano (Antilhas Holandesas, 1960-2010) fica fora.
 
 ## 2. Edições, fontes e regras
@@ -125,7 +125,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1921: mata-mata
 - 1921/22: só o campeão
 - 1922/23: pontos corridos
-- 1923/24 a 1924/25: só o campeão
+- 1923/24: sem campeão (só a nota)
+- 1924/25: só o campeão
 - 1925/26: pontos corridos
 - 1926/27: só o campeão
 - 1928: só o campeão e o vice
@@ -135,9 +136,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1934/35 a 1936/37: sem jogos (só a tabela final)
 - 1937/38: pontos corridos
 - 1938: sem jogos (só a tabela final)
-- 1939: só o campeão
+- 1939: sem campeão (só a nota)
 - 1940 a 1944-46: só o campeão e o vice
-- 1946: só o campeão
+- 1946: sem campeão (só a nota)
 - 1947 a 1962/63: só o campeão e o vice
 - 1963/64: pontos corridos + desempate
 - 1964/65: só o campeão e o vice

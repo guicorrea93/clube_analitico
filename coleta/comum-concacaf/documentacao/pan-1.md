@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 ## 1. O que temos
 
 - **Edições:** 66, de 1988 a 2026 Clausura; 15 sem jogos.
-- **Jogos:** 4518 (4511 com placar); **gols:** 10940; **gols com autor:** 1665 (15%); **cartões:** 0.
+- **Jogos:** 4519 (4511 com placar); **gols:** 10940; **gols com autor:** 1665 (15%); **cartões:** 0.
 - **Clubes:** 34; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 66 edições; **tabelas publicadas guardadas para conferência:** 589 linhas.
-- **No banco:** sim; **último commit do pacote:** 56be6d253.
+- **No banco:** sim; **último commit do pacote:** cfdf9236b.
 - **Observação da competição:** ANAPROF (1988-2009) e Liga Panameña de Fútbol (2009 em diante) até o Clausura 2026, uma edição por título, como a lista da RSSSF: um campeão por temporada até 2000/01, Apertura e Clausura de 2001 em diante (dois Aperturas em 2009; Apertura 2020 sem campeão), mais as duas edições da LINFUNA (1994/95 e 1995/96, a liga paralela do racha). A final entre os campeões do Apertura e do Clausura (2002-2006) fica fora. Antes de 1988 fica fora.
 
 ## 2. Edições, fontes e regras
@@ -49,7 +49,7 @@ Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, 
 - **Edições sem tabela para conferir** (19): 1988, 1989, 1990, 1991, 1992, 1993, 1994/95, 1994/95 LINFUNA, 1995/96, 1995/96 LINFUNA, 1996/97, 1999/00, 2001 Apertura, 2001 Clausura, 2010 Apertura, 2011 Clausura, 2011 Apertura, 2012 Clausura, 2020 Apertura.
 - **Edições com menos jogos que o esperado:** nenhuma.
 - **Edições só com parte dos jogos** (a página não traz todos; 1): 1996/97.
-- **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): 2000/01 (112 de 111), 2004 Clausura (96 de 95), 2007 Apertura (96 de 95), 2007 Clausura (96 de 95), 2008 Clausura (96 de 95), 2015 Apertura (96 de 95).
+- **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): 2000/01 (112 de 111), 2004 Clausura (96 de 95), 2007 Apertura (97 de 95), 2007 Clausura (96 de 95), 2008 Clausura (96 de 95), 2015 Apertura (96 de 95).
 
 ## 4. Cobertura de cada campo, por década
 
@@ -59,7 +59,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1980s | 2 | 0 | — | — | — | — | — | — | — | — |
 | 1990s | 12 | 307 | 6% | 0% | 92% | 0% | 0% | 0% | 22% | 0.0 |
-| 2000s | 19 | 1459 | 82% | 0% | 94% | 0% | 0% | 0% | 37% | 0.0 |
+| 2000s | 19 | 1460 | 82% | 0% | 94% | 0% | 0% | 0% | 37% | 0.0 |
 | 2010s | 20 | 1527 | 100% | 0% | 94% | 0% | 0% | 0% | 1% | 0.0 |
 | 2020s | 13 | 1225 | 100% | 0% | 95% | 0% | 0% | 0% | 0% | 0.0 |
 
@@ -392,6 +392,10 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - A ESPN não cobre o Panamá: sem hora, estádio nem cartões.
 - Antes de 1988 fora (ligas da capital e de Colón; campeões nacionais de 1952 a 1987 desconhecidos).
 - Divergências de um jogo ou um gol da própria página em 1997/98, 2004 Apertura e 2008 Apertura (explicadas no relatório).
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/pan-1.md`):
+
+- RC5-203 (baixa) C jogo abandonado sumiu (regressão da nota inteira) — 2007 Apertura: RSSSF panama07 l.50-58: 'Plaza Amador abd Atl. Chiriquí [abandoned at 0-0 in 63' due to crowd trouble]' (02/03), '[Mar 23] Plaza Amador ann Atl. Chiriquí [annulled; originally 1-0 after remaining 27' behind closed doors]
 
 ## 10. Arquivos e comandos
 

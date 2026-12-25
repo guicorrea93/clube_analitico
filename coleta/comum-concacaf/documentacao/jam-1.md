@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 5673 (5650 com placar); **gols:** 13353; **gols com autor:** 2503 (19%); **cartões:** 0.
 - **Clubes:** 55; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 51 edições; **tabelas publicadas guardadas para conferência:** 451 linhas.
-- **No banco:** sim; **último commit do pacote:** 56be6d253.
+- **No banco:** sim; **último commit do pacote:** cfdf9236b.
 - **Observação da competição:** National League (hoje Jamaica Premier League) de 1973/74 a 2025/26, uma edição por temporada, como a lista da RSSSF (50 títulos; 1978/79 e 2019/20 abandonadas, sem campeão). Até 1996/97 só as finais (quando a página tem) ou só o campeão e o vice. O All-Island Championship (1933/34 e 1951/52) fica fora.
 
 ## 2. Edições, fontes e regras
@@ -99,7 +99,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1975/76: só o campeão e o vice
 - 1976/77: jogos incompletos; mata-mata
 - 1977/78: só o campeão e o vice
-- 1978/79: só o campeão
+- 1978/79: sem campeão (só a nota)
 - 1979/80 a 1982/83: só o campeão e o vice
 - 1983/84 a 1984/85: jogos incompletos; mata-mata
 - 1985/86 a 1995/96: só o campeão e o vice
@@ -356,10 +356,6 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - 1998/99 a 2002/03: jogos só com o resultado (sem placar) na página, fora dos jogos (menos o "drw" de 2002/03, que o código comum lê como empate sem placar conhecido); 2011/12 só com a tabela.
 - Hazard United de May Pen separado do Portmore United (regra do plano); a RSSSF conta os 8 títulos juntos.
 - A ESPN não cobre a liga; o ogol tem a liga (`/competicao/liga-jamaicana`) e pode completar hora e data num passo futuro.
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/jam-1.md`):
-
-- RC5-160 (baixa) C datas (rodada adiada: a data do título não vale) — 2001/02: RSSSF jam02 l.63 'Round 5 [Nov 4, ppd to Nov 13,14 due to hurricane Michelle]': a rodada foi adiada e jogada em 13 ou 14/11 | SUGESTÃO: sem data, com 'data entre 13/11/2001 e 14/11/2001 (a página dá só o intervalo)' e a 
 
 ## 10. Arquivos e comandos
 

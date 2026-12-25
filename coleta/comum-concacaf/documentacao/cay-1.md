@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 3170 (3025 com placar); **gols:** 11954; **gols com autor:** 409 (3%); **cartões:** 0.
 - **Clubes:** 75; **artilheiros:** 12 edições com artilheiro (13 linhas, com empates).
 - **Classificação final:** 55 edições; **tabelas publicadas guardadas para conferência:** 727 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 56be6d253.
+- **No banco:** ainda não; **último commit do pacote:** cfdf9236b.
 - **Observação da competição:** Liga nacional da CIFA de 1970/71 a 2025/26 (Soccer League, Division One, National League Division One, Foster's League, CIFA Premier League), uma edição por título da lista de campeões da RSSSF (55 títulos; 1982/83 não houve liga), com os playoffs de campeonato como fases. Até 2007/08 quase sempre só parte dos jogos (fonte de jornal); de 2008/09 em diante os jogos completos (os de 2011/12 do ogol), menos 2022, 2022/23 e 2024/25.
 
 ## 2. Edições, fontes e regras
@@ -297,7 +297,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/cay-1/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 20)
+### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 17)
 
 - **cayman71 · 158:** «scoreline of 4-4; possibly both matches finished» → «»: o fim da nota do jogo de cima, na coluna da direita, grudava neste jogo
 - **cayman71 · 159:** «2-2, or the match was played once and counted twice]» → «»: o fim da nota do jogo de cima, na coluna da direita, grudava neste jogo
@@ -306,9 +306,6 @@ Registradas em `coleta/cay-1/explicacoes.py`; cada uma também aparece no relat�
 - **cayman2017 · 101:** «Cayman Athletic refused to leave the playing area]» → «»: o fim da nota do jogo de cima, na coluna da direita, grudava neste jogo
 - **cayman2019 · 58:** «sent off following a fight]» → «»: o fim da nota do jogo de cima, na coluna da direita, grudava neste jogo
 - **cayman2020 · 123:** «by a Bodden Town player; result stood]» → «»: o fim da nota do jogo de cima, na coluna da direita, grudava neste jogo
-- **cayman72 · 119:** «[Nov 27,28]» → «[date unknown]»: jogos de dois dias (27 ou 28/11): o The Aliens jogou nos dois
-- **cayman72 · 129:** «[Dec 18,19]» → «[date unknown]»: jogos de dois dias (18 ou 19/12): o Cable & Wireless jogou nos dois
-- **cayman72 · 139:** «[Jan 8,9]» → «[date unknown]»: jogos de dois dias (8 ou 9/01): Cable & Wireless e Police jogaram nos dois
 - **cayman74 · 216:** «[w/o date]» → «[date unknown]»: W.O. sem data ("w/o date"): não herda a data de cima
 - **cayman74 · 231:** «[w/o date]» → «[date unknown]»: W.O. sem data ("w/o date"): não herda a data de cima
 - **cayman86 · 158:** «replayed May 10]» → «»: o fim da nota do jogo de cima, na coluna da direita, grudava neste jogo (a data de 23/03 não era lida e os jogos herdavam a de 12/03)
@@ -489,15 +486,7 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/cay-1.md`):
 
-- CAY1-001 (alta) B rebaixados — 1989/90: a nota da página diz "Soweto (ninth) relegated" (linha 105 do HTML); o Soweto United não joga a 1ª divisão de 1990/91 (só volta em 1998/99, promovido da 2ª divisão em 1997/98) | SUGESTÃO: marcar Soweto United como rebaix
-- CAY1-002 (alta) B rebaixados — 1990/91: a página dá, logo abaixo do "Top Final Table", "Relegated:" numa linha e os dois nomes nas linhas de baixo ("Hadsphaltic Eagles", "Ramoon Rangers"); nenhum dos dois joga 1991/92 (entram Hurlstone e East End, promovidos) 
-- CAY1-003 (alta) B rebaixados — 2013/14: a página diz "NB: Academy lost the relegation playoff against Cayman Brac" (linha 178), e a de 2014/15 traz "Promoted: Academy" (o Academy jogou a 2ª divisão em 2014/15 e não está na tabela da 1ª) | SUGESTÃO: marcar Acad
-- CAY1-004 (media) B rebaixados — 2008/09; 2016/17 (e notas em 1991/92, 2000/01, 2023/24): o rebaixamento foi desfeito depois: cayman2010 linha 247 "[*] Roma FC enter instead of Latinos FC as the latter failed to meet certain requirements"; cayman2017 linhas 192-194 "later Cayman Brac were promoted (along with
-- CAY1-005 (baixa) B classificação — 1989/90: a página diz "Nissan and Boca (tied for seventh) play off against eighth place and relegation" e o Boca ganhou (3-2): Boca 7º e Nissan 8º; os números da tabela de 19/01 são do meio da temporada | SUGESTÃO: Boca Juniors (
-- CAY1-006 (media) A edições (aviso) — 1974/75 a 1996/97 (17 edições), 2002/03, 2006/07, 2007/08; 1984/85: as tabelas usadas: 1974/75 Nov 4; 1975/76 Mar 11; 1976/77 Feb 22; 1977/78 Halfway (Feb 21); 1978/79 a tabela da divisão em duas ("Table at split"); 1979/80 Mar 11; 1980/81 Nov 11; 1981/82 Nov 25; 1983/84 Feb 13; 1984/85 
-- CAY1-007 (media) C jogos (fonte nova) — 2011/12: o ogol (cache da coleta, data/cache/ogol-cay-1/35022.json, baixado só para os escudos) tem os 84 jogos (8 clubes, 3 turnos, de 18/09/2011 a 09/05/2012); a soma dá a tabela da RSSSF em vitórias, empates, derrotas e pontos
-- CAY1-008 (media) D artilheiros — 2000/01, 2001/02, 2002/03, 2003/04, 2010/11, 2013/14, 2018/19, 2019/20, 2022/23, 2023/24, 2024/25, 2025/26: RSSSF e Wikipédia en (Top goalscorers) dão o mesmo artilheiro e os mesmos gols: 2000/01 Anthony Fogarty (George Town) 21; 2001/02 Gary Whittaker (George Town) 23; 2003/04 Michael Wilks (George Town) 12; 2010/11 Dwayne Wr
-- CAY1-009 (baixa) E clubes (cidade) — todas: a Wikipédia en (Clubs) dá George Town para Academy, Roma United e Sunset, e a es dá George Town para o 345 FC | SUGESTÃO: cidade George Town nos quatro (os outros 42 são de anos antigos, sem fonte); fonte: https://en.wik
+- RC5-197 (baixa) C datas (intervalo, decisão de 23/12) — 1971/72: cayman72 (linhas 117, 127 e 137 do HTML) dá os dois dias; na mesma página o "[Sep 4,5]" já vem com "data entre" (The Aliens 0-6 West Bay Lions). O CONSERTA_TEXTO da liga troca as três linhas por "[date unknown]" (motivo:
 
 ## 10. Arquivos e comandos
 

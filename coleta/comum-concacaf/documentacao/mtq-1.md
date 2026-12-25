@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 4461 (4433 com placar); **gols:** 12299; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 65; **artilheiros:** 4 edições com artilheiro (5 linhas, com empates).
 - **Classificação final:** 105 edições; **tabelas publicadas guardadas para conferência:** 458 linhas.
-- **No banco:** ainda não; **último commit do pacote:** fb33efef6.
+- **No banco:** ainda não; **último commit do pacote:** cfdf9236b.
 - **Observação da competição:** 1ª divisão de Martinica (departamento francês de ultramar; Ligue de Football de la Martinique), de 1919 à Régional 1 de 2025/26, uma edição por linha da lista de campeões da RSSSF (105 títulos; 1934 anulado; 1983 e 1986/87 com o campeão desconhecido). De 1923 a 1945 o título saía em geral da final entre o campeão de Fort-de-France e o do resto da ilha; de 1946 a 1950/51, três grupos e um playoff; desde 1951/52 a Division d'Honneur em liga única (Régional 1 desde 2017/18). 1996/97 é a liga das Antilhas, com 6 clubes de Guadalupe. Pontos 3-2-1 (vitória, empate, derrota) até 2008/09, menos 1996/97 a 2001/02, e 4-2-1 desde 2009/10. Até 1998/99 quase tudo só com o campeão, só com a tabela (muitas só com os pontos) ou com os resultados conhecidos; de 1999/00 em diante as rodadas das páginas da RSSSF. A Ligue des Antilles e as copas ficam de fora.
 
 ## 2. Edições, fontes e regras
@@ -149,7 +149,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1923 a 1926: jogos incompletos; mata-mata
 - 1927: jogos incompletos; pontos corridos
 - 1928 a 1933: jogos incompletos; mata-mata
-- 1934: só o campeão
+- 1934: sem campeão (só a nota)
 - 1935: jogos incompletos; pontos corridos
 - 1936 a 1938: só o campeão
 - 1939 a 1940: jogos incompletos; mata-mata
@@ -164,7 +164,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1976/77 a 1977/78: jogos incompletos; mata-mata
 - 1978/79: jogos incompletos; mata-mata + desempate
 - 1979/80: jogos incompletos; mata-mata
-- 1980/81 a 1986/87: só o campeão
+- 1980/81 a 1982: só o campeão
+- 1983: sem campeão (só a nota)
+- 1983/84 a 1985/86: só o campeão
+- 1986/87: sem campeão (só a nota)
 - 1987/88 a 1988/89: sem jogos (só a tabela final)
 - 1989/90 a 1990/91: só o campeão
 - 1991/92: jogos incompletos; pontos corridos
@@ -655,19 +658,6 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - Rebaixados (158): de 1951/52 a 1978/79 pela linha de corte da tabela (CORTE_REBAIXA) e mais 6 da página (1952/53, 1953/54 e 1957/58: tabelas cortadas por " ." e perdedores da repescagem); 2012/13 sem rebaixar Bélimois e Marinoise. Mando de 7 jogos (2011/12 a 2013/14) pelo ogol; em 8 jogos fica o placar da RSSSF, com o do ogol na observação.
 - Identidades a confirmar: o Essor (Le Robert) dos anos 1920 e 1930 contra o Essor-Préchotain; JA Trénelle (anos 1980 e 1990) contra CO Trénelle (2019/20 em diante); FR Durivage (1992/93) contra US Ducos; o Rapid Club de 1949 e 1949/50 como o Rapid Club Lorrain; Excelsior de Fort-de-France e de Schoelcher como um clube só. Os 6 clubes de Guadalupe de 1996/97 usam os nomes da glp-1, e a glp-1 usa os nomes daqui para os 6 da Martinica (Aiglon du Lamentin, RC Rivière-Pilote e Rapid Club Lorrain, acertados na integração de 23/12).
 - Ficam fora: a Ligue des Antilles (2004-2024, martinguadchamp.html), as copas, a 2ª divisão (e a liga local de 1996/97, que foi a 2ª divisão das Antilhas) e as repescagens. A ESPN não cobre a liga. O ogol tem a Liga Martinica de 1996/97 a 2026/27 (/competicao/liga-martinica; a edição 2025/26 é /edicao/liga-martinica-2025-26/206445, sem os clubes no HTML estático, e a 2026/27 redireciona com 301), só para os escudos, a baixar pelo agente principal.
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/mtq-1.md`):
-
-- MTQ1-001 (alta) B rebaixados (faltam: linha de corte) — 1951/52; 1955/56; 1956/57; 1958/59 a 1968/69; 1970/71 a 1978/79: RSSSF martinpre61 e martin79: as tabelas finais têm a linha "-----" de corte (ex.: 1968/69: "8.Stade Spiritain 18 32 / ---- / 9.Good Luck 18 31 / 10.US Robert 18 23"; de 1976/77 a 1978/79 dois grupos com a linha depois d
-- MTQ1-002 (alta) B rebaixados (a mais) — 2012/13: RSSSF frant2013 (Martinica, 2ª versão da tabela, no fim da página): "11.CS Bélimois ... 53 / 12.US Marinoise ... 50" sem "Relegated" e a nota "it was decided to keep 14 clubs in the league; therefore, Bélimois and Marino
-- MTQ1-003 (alta) A vice / B classificação (D-02) — 1947: RSSSF martinpre61, bloco de 1947: "Final Ranking 1.Aigle Sportif 2.Good Luck 3.Intrépide ..." é a do Groupe Centre; o título saiu do "Championship play-off: Aigle Sportif champions; Other participants: Assaut, Club Franc
-- MTQ1-004 (media) A campeão (edição sem campeão x 2ª fonte) — 1983; 1986/87: Wikipédia fr (Palmarès e Bilan par club): "1983 : Racing Club de Rivière-Pilote" (5 títulos: 1982, 1983, 2008, 2010 e 2012) e "1987 : Excelsior" (3 títulos: 1987, 1988 e 1989). Os artigos do RC Rivière-Pilote na fr (info
-- MTQ1-005 (media) C mando (ogol) — 2011/12; 2012/13; 2013/14: ogol (cache da coleta, só usado para os escudos): os jogos de 23/10/2011, 05/01/2013 e 04/12/2013 são Golden Lion x RC Rivière-Pilote, Aiglon x Golden Star e US Robert x RC Rivière-Pilote, o que desfaz os 3 mandos repeti
-- MTQ1-006 (media) C placar (ogol) — 2011/12; 2012/13; 2013/14; 2014/15; 2023/24: ogol: 4-2, 1-0, 1-0, 3-0; 3-1; 4-0; 4-1; 6-1. Dos 1.106 jogos casados (2011/12 a 2014/15, 2017/18 e 2021/22 a 2023/24), 1.095 têm o mesmo placar; dos 11 diferentes, 3 são W.O. que o ogol mostra com o placar de campo (202
-- MTQ1-007 (media) D artilheiros (D-75) — 1991/92: D-75: artilheiro só com duas fontes que se conferem. Os outros 4 anos têm a 2ª fonte e batem: Wikipédia fr (infobox "meilleur buteur") 2005/06 Patrick Louis 25, 2007/08 Patrick Louis 18, 2008/09 Patrick Louis e Léonel Pa
-- MTQ1-008 (media) B fases (grupos fundidos) — 1946; 1947; 1948; 1949; 1949/50: RSSSF martinpre61: cada ano de 1946 a 1950/51 tem "Groupe Nord", "Groupe Sud" e "Groupe Centre" com os resultados conhecidos e o "Championship play-off" dos campeões dos grupos (ex.: o bloco de 1948) | SUGESTÃO: "Primeir
-- MTQ1-009 (baixa) C datas (intervalo, decisão de 23/12) — 1999/00 a 2025/26 (cerca de 116 linhas de data): Decisão do Guilherme de 23/12 (docs/coleta/pedidos-concacaf.md, "Pendências da revisão", item 1): nas 41 ligas, o jogo fica sem data e com "data entre dd/mm/aaaa e dd/mm/aaaa (a página dá só o intervalo)" na observação. 
-- MTQ1-010 (baixa) B pontuação e textos — 1919 a 1945 e 1980/81 a 1998/99 (edições sem tabela); 1919; 1986/87; 1991/92; 1992/93: RSSSF martin92: "7.RC Arlesian 26 10 4 10 25-34 50" (10+4+10 = 24 jogos em 26: é a linha da página que não fecha, não um bônus); martin93: "6.Espoirs 25 11 4 11" (26 em 25); martinpre61: 1919 "3 clubs" | SUGESTÃO: pontua
 
 ## 10. Arquivos e comandos
 

@@ -6,47 +6,47 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 
 | Competição | Edições | Sem jogos | Jogos | Gols c/ autor | Cartões | Clubes | Edições ok / div. | No banco | Commit | Achados abertos | Ficha |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Campeonato Mexicano | 158 (1902/03–2026 Clausura) | 2 | 26598 | 72145 | 42825 | 92 | 119 / 30 | sim | 56be6d253 | 1 | [mex-1](mex-1.md) |
-| Campeonato Norte-Americano | 63 (1921/22–2025) | 35 | 8710 | 22417 | 30214 | 135 | 28 / 0 | sim | 56be6d253 | 0 | [usa-1](usa-1.md) |
-| Campeonato Costarriquenho | 123 (1921–2026 Clausura) | 74 | 7063 | 2995 | 0 | 57 | 40 / 4 | sim | 56be6d253 | 0 | [crc-1](crc-1.md) |
-| Campeonato Hondurenho | 89 (1965/66–2026 Clausura) | 35 | 5389 | 2585 | 0 | 54 | 48 / 4 | sim | 56be6d253 | 0 | [hon-1](hon-1.md) |
-| Campeonato Guatemalteco | 101 (1942/43–2026 Clausura) | 48 | 6799 | 3003 | 0 | 72 | 48 / 3 | sim | 56be6d253 | 0 | [gua-1](gua-1.md) |
-| Campeonato Salvadorenho | 111 (1926–2026 Clausura) | 52 | 6026 | 2796 | 0 | 73 | 51 / 1 | sim | 56be6d253 | 0 | [slv-1](slv-1.md) |
-| Campeonato Panamenho | 66 (1988–2026 Clausura) | 15 | 4518 | 1665 | 0 | 34 | 44 / 3 | sim | 56be6d253 | 0 | [pan-1](pan-1.md) |
-| Campeonato Canadense | 15 (1983–2026) | 0 | 922 | 3 | 0 | 28 | 7 / 0 | sim | 485507166 | 0 | [can-1](can-1.md) |
-| Campeonato Jamaicano | 52 (1973/74–2025/26) | 17 | 5673 | 2503 | 0 | 55 | 19 / 8 | sim | 56be6d253 | 1 | [jam-1](jam-1.md) |
-| Campeonato de Curaçao | 96 (1921–2025/26) | 60 | 2909 | 964 | 0 | 50 | 22 / 5 | sim | 56be6d253 | 0 | [cuw-1](cuw-1.md) |
-| Campeonato Haitiano | 70 (1932/33–2025/26 Clôture) | 29 | 4241 | 996 | 0 | 53 | 32 / 2 | sim | 56be6d253 | 0 | [hai-1](hai-1.md) |
-| Campeonato de Trinidad e Tobago | 113 (1908–2025/26) | 90 | 2578 | 265 | 0 | 60 | 18 / 3 | sim | 56be6d253 | 0 | [tri-1](tri-1.md) |
-| Campeonato Surinamês | 89 (1923/24–2025/26) | 8 | 4870 | 1472 | 0 | 102 | 29 / 2 | sim | 56be6d253 | 1 | [sur-1](sur-1.md) |
-| Campeonato Nicaraguense | 95 (1933–2026 Apertura) | 46 | 4776 | 3389 | 0 | 48 | 38 / 0 | sim | 81bd364e3 | 8 | [nca-1](nca-1.md) |
-| Campeonato Dominicano | 48 (1970–2025/26) | 29 | 1625 | 397 | 0 | 52 | 17 / 0 | sim | 56be6d253 | 2 | [dom-1](dom-1.md) |
-| Campeonato Guianense | 22 (1977/78–2025) | 4 | 1039 | 472 | 0 | 44 | 11 / 0 | sim | 56be6d253 | 0 | [guy-1](guy-1.md) |
-| Campeonato São-Cristovense | 50 (1951/52–2025/26) | 22 | 2329 | 970 | 0 | 34 | 17 / 0 | sim | 56be6d253 | 15 | [skn-1](skn-1.md) |
-| Campeonato Porto-Riquenho | 90 (1911–2026 Apertura) | 65 | 1228 | 223 | 0 | 78 | 21 / 1 | sim | 56be6d253 | 0 | [pur-1](pur-1.md) |
-| Campeonato Cubano | 107 (1912–2025) | 68 | 3758 | 3460 | 0 | 55 | 27 / 0 | sim | 56be6d253 | 1 | [cub-1](cub-1.md) |
-| Campeonato Santa-Lucense | 26 (1997–2023) | 5 | 537 | 155 | 0 | 52 | 5 / 0 | sim | 56be6d253 | 2 | [lca-1](lca-1.md) |
-| Campeonato Antiguano | 53 (1961–2025/26) | 26 | 2433 | 1367 | 0 | 46 | 20 / 2 | sim | 56be6d253 | 3 | [atg-1](atg-1.md) |
-| Campeonato Vicentino | 18 (1961–2026) | 2 | 839 | 229 | 0 | 35 | 7 / 0 | sim | 56be6d253 | 3 | [vin-1](vin-1.md) |
-| Campeonato Granadino | 35 (1962–2025) | 9 | 1642 | 0 | 0 | 35 | 16 / 1 | não | 56be6d253 | 17 | [grn-1](grn-1.md) |
-| Campeonato Bermudense | 63 (1963/64–2025/26) | 29 | 2337 | 1008 | 0 | 32 | 23 / 5 | não | 56be6d253 | 24 | [ber-1](ber-1.md) |
-| Campeonato Barbadiano | 67 (1937/38–2026) | 38 | 2251 | 1961 | 0 | 51 | 22 / 0 | não | 56be6d253 | 23 | [brb-1](brb-1.md) |
-| Campeonato Montserratense | 9 (1974–2016) | 7 | 3 | 0 | 0 | 7 | 0 / 0 | não | d7f51b4da | 1 | [msr-1](msr-1.md) |
-| Campeonato Belizenho | 55 (1991–2026 Apertura) | 4 | 2909 | 2098 | 0 | 61 | 42 / 3 | não | 56be6d253 | 12 | [blz-1](blz-1.md) |
-| Campeonato Arubano | 89 (1930/31–2025/26) | 45 | 2485 | 801 | 0 | 49 | 25 / 0 | não | 56be6d253 | 4 | [aru-1](aru-1.md) |
-| Campeonato Dominiquense | 62 (1958–2026) | 21 | 1346 | 1 | 0 | 50 | 12 / 1 | não | 56be6d253 | 12 | [dma-1](dma-1.md) |
-| Campeonato Caimanês | 55 (1970/71–2025/26) | 1 | 3170 | 409 | 0 | 75 | 19 / 2 | não | 56be6d253 | 9 | [cay-1](cay-1.md) |
-| Campeonato Turco-Caicense | 27 (1999–2025/26) | 1 | 886 | 21 | 0 | 45 | 23 / 1 | não | 970f7a5d7 | 3 | [tca-1](tca-1.md) |
-| Campeonato Virginense Americano | 19 (1997/98–2025) | 1 | 150 | 74 | 0 | 18 | 3 / 0 | não | 970f7a5d7 | 2 | [vir-1](vir-1.md) |
-| Campeonato Bahamense | 27 (1991/92–2025/26) | 6 | 919 | 122 | 0 | 29 | 11 / 1 | não | 970f7a5d7 | 2 | [bah-1](bah-1.md) |
-| Campeonato das Ilhas Virgens Britânicas | 16 (2009/10–2025/26) | 0 | 1035 | 618 | 0 | 18 | 11 / 0 | não | 56be6d253 | 2 | [vgb-1](vgb-1.md) |
-| Campeonato Anguilano | 27 (1997/98–2026) | 9 | 653 | 12 | 0 | 22 | 11 / 0 | não | 56be6d253 | 2 | [aia-1](aia-1.md) |
-| Campeonato Franco-Guianense | 63 (1962/63–2024/25) | 37 | 3226 | 0 | 0 | 45 | 18 / 3 | não | 56be6d253 | 6 | [guf-1](guf-1.md) |
-| Campeonato Guadalupense | 88 (1937–2025/26) | 62 | 3991 | 0 | 0 | 58 | 18 / 2 | não | 56be6d253 | 7 | [glp-1](glp-1.md) |
-| Campeonato Martinicano | 108 (1919–2025/26) | 42 | 4461 | 0 | 0 | 65 | 18 / 2 | não | fb33efef6 | 10 | [mtq-1](mtq-1.md) |
-| Campeonato de Sint Maarten | 15 (1975/76–2025/26) | 7 | 345 | 1 | 0 | 24 | 5 / 0 | não | 81bd364e3 | 2 | [sxm-1](sxm-1.md) |
-| Campeonato de Saint-Martin | 54 (1970–2024/25) | 40 | 310 | 0 | 0 | 22 | 4 / 1 | não | fb33efef6 | 3 | [smn-1](smn-1.md) |
-| Campeonato Bonairiano | 52 (1960/61–2024/25) | 28 | 1259 | 379 | 0 | 15 | 16 / 0 | não | 56be6d253 | 0 | [bon-1](bon-1.md) |
+| Campeonato Mexicano | 158 (1902/03–2026 Clausura) | 2 | 26598 | 72145 | 42825 | 92 | 119 / 30 | sim | cfdf9236b | 0 | [mex-1](mex-1.md) |
+| Campeonato Norte-Americano | 63 (1921/22–2025) | 35 | 8710 | 22417 | 30214 | 135 | 28 / 0 | sim | cfdf9236b | 1 | [usa-1](usa-1.md) |
+| Campeonato Costarriquenho | 123 (1921–2026 Clausura) | 74 | 7063 | 2995 | 0 | 57 | 40 / 4 | sim | cfdf9236b | 1 | [crc-1](crc-1.md) |
+| Campeonato Hondurenho | 89 (1965/66–2026 Clausura) | 35 | 5389 | 2585 | 0 | 54 | 48 / 4 | sim | cfdf9236b | 0 | [hon-1](hon-1.md) |
+| Campeonato Guatemalteco | 101 (1942/43–2026 Clausura) | 48 | 6799 | 3003 | 0 | 72 | 48 / 3 | sim | cfdf9236b | 0 | [gua-1](gua-1.md) |
+| Campeonato Salvadorenho | 111 (1926–2026 Clausura) | 52 | 6026 | 2796 | 0 | 73 | 51 / 1 | sim | cfdf9236b | 0 | [slv-1](slv-1.md) |
+| Campeonato Panamenho | 66 (1988–2026 Clausura) | 15 | 4519 | 1665 | 0 | 34 | 44 / 3 | sim | cfdf9236b | 1 | [pan-1](pan-1.md) |
+| Campeonato Canadense | 15 (1983–2026) | 0 | 922 | 3 | 0 | 28 | 7 / 0 | sim | cfdf9236b | 0 | [can-1](can-1.md) |
+| Campeonato Jamaicano | 52 (1973/74–2025/26) | 17 | 5673 | 2503 | 0 | 55 | 19 / 8 | sim | cfdf9236b | 0 | [jam-1](jam-1.md) |
+| Campeonato de Curaçao | 96 (1921–2025/26) | 60 | 2909 | 964 | 0 | 50 | 22 / 5 | sim | cfdf9236b | 0 | [cuw-1](cuw-1.md) |
+| Campeonato Haitiano | 70 (1932/33–2025/26 Clôture) | 29 | 4241 | 995 | 0 | 53 | 32 / 2 | sim | cfdf9236b | 1 | [hai-1](hai-1.md) |
+| Campeonato de Trinidad e Tobago | 113 (1908–2025/26) | 90 | 2578 | 264 | 0 | 60 | 18 / 3 | sim | cfdf9236b | 0 | [tri-1](tri-1.md) |
+| Campeonato Surinamês | 89 (1923/24–2025/26) | 8 | 4869 | 1472 | 0 | 102 | 29 / 2 | sim | cfdf9236b | 3 | [sur-1](sur-1.md) |
+| Campeonato Nicaraguense | 95 (1933–2026 Apertura) | 46 | 4776 | 3389 | 0 | 48 | 38 / 0 | sim | cfdf9236b | 0 | [nca-1](nca-1.md) |
+| Campeonato Dominicano | 48 (1970–2025/26) | 29 | 1625 | 397 | 0 | 52 | 17 / 0 | sim | cfdf9236b | 0 | [dom-1](dom-1.md) |
+| Campeonato Guianense | 22 (1977/78–2025) | 4 | 1039 | 472 | 0 | 44 | 11 / 0 | sim | cfdf9236b | 0 | [guy-1](guy-1.md) |
+| Campeonato São-Cristovense | 50 (1951/52–2025/26) | 22 | 2329 | 970 | 0 | 34 | 17 / 0 | sim | cfdf9236b | 2 | [skn-1](skn-1.md) |
+| Campeonato Porto-Riquenho | 90 (1911–2026 Apertura) | 65 | 1228 | 223 | 0 | 78 | 21 / 1 | sim | cfdf9236b | 1 | [pur-1](pur-1.md) |
+| Campeonato Cubano | 107 (1912–2025) | 68 | 3758 | 3460 | 0 | 55 | 27 / 0 | sim | cfdf9236b | 0 | [cub-1](cub-1.md) |
+| Campeonato Santa-Lucense | 26 (1997–2023) | 5 | 537 | 155 | 0 | 52 | 5 / 0 | sim | cfdf9236b | 1 | [lca-1](lca-1.md) |
+| Campeonato Antiguano | 53 (1961–2025/26) | 26 | 2433 | 1367 | 0 | 46 | 20 / 2 | sim | cfdf9236b | 0 | [atg-1](atg-1.md) |
+| Campeonato Vicentino | 18 (1961–2026) | 2 | 839 | 229 | 0 | 35 | 7 / 0 | sim | cfdf9236b | 1 | [vin-1](vin-1.md) |
+| Campeonato Granadino | 35 (1962–2025) | 9 | 1642 | 0 | 0 | 35 | 16 / 1 | não | cfdf9236b | 2 | [grn-1](grn-1.md) |
+| Campeonato Bermudense | 63 (1963/64–2025/26) | 29 | 2337 | 1008 | 0 | 32 | 23 / 5 | não | cfdf9236b | 1 | [ber-1](ber-1.md) |
+| Campeonato Barbadiano | 67 (1937/38–2026) | 38 | 2251 | 1963 | 0 | 51 | 22 / 0 | não | cfdf9236b | 3 | [brb-1](brb-1.md) |
+| Campeonato Montserratense | 9 (1974–2016) | 7 | 3 | 0 | 0 | 7 | 0 / 0 | não | cfdf9236b | 0 | [msr-1](msr-1.md) |
+| Campeonato Belizenho | 55 (1991–2026 Apertura) | 4 | 2909 | 2097 | 0 | 61 | 42 / 3 | não | cfdf9236b | 2 | [blz-1](blz-1.md) |
+| Campeonato Arubano | 89 (1930/31–2025/26) | 45 | 2485 | 801 | 0 | 49 | 25 / 0 | não | cfdf9236b | 1 | [aru-1](aru-1.md) |
+| Campeonato Dominiquense | 62 (1958–2026) | 21 | 1345 | 1 | 0 | 50 | 12 / 1 | não | cfdf9236b | 3 | [dma-1](dma-1.md) |
+| Campeonato Caimanês | 55 (1970/71–2025/26) | 1 | 3170 | 409 | 0 | 75 | 19 / 2 | não | cfdf9236b | 1 | [cay-1](cay-1.md) |
+| Campeonato Turco-Caicense | 27 (1999–2025/26) | 1 | 886 | 21 | 0 | 45 | 23 / 1 | não | cfdf9236b | 0 | [tca-1](tca-1.md) |
+| Campeonato Virginense Americano | 19 (1997/98–2025) | 1 | 150 | 74 | 0 | 18 | 3 / 0 | não | cfdf9236b | 0 | [vir-1](vir-1.md) |
+| Campeonato Bahamense | 27 (1991/92–2025/26) | 6 | 919 | 122 | 0 | 29 | 11 / 1 | não | cfdf9236b | 1 | [bah-1](bah-1.md) |
+| Campeonato das Ilhas Virgens Britânicas | 16 (2009/10–2025/26) | 0 | 1035 | 618 | 0 | 18 | 11 / 0 | não | cfdf9236b | 0 | [vgb-1](vgb-1.md) |
+| Campeonato Anguilano | 27 (1997/98–2026) | 9 | 653 | 12 | 0 | 22 | 11 / 0 | não | cfdf9236b | 0 | [aia-1](aia-1.md) |
+| Campeonato Franco-Guianense | 63 (1962/63–2024/25) | 37 | 3226 | 0 | 0 | 45 | 18 / 3 | não | cfdf9236b | 1 | [guf-1](guf-1.md) |
+| Campeonato Guadalupense | 88 (1937–2025/26) | 62 | 3991 | 0 | 0 | 58 | 18 / 2 | não | cfdf9236b | 0 | [glp-1](glp-1.md) |
+| Campeonato Martinicano | 108 (1919–2025/26) | 42 | 4461 | 0 | 0 | 65 | 18 / 2 | não | cfdf9236b | 0 | [mtq-1](mtq-1.md) |
+| Campeonato de Sint Maarten | 15 (1975/76–2025/26) | 7 | 345 | 1 | 0 | 24 | 5 / 0 | não | cfdf9236b | 0 | [sxm-1](sxm-1.md) |
+| Campeonato de Saint-Martin | 54 (1970–2024/25) | 40 | 310 | 0 | 0 | 22 | 4 / 1 | não | cfdf9236b | 0 | [smn-1](smn-1.md) |
+| Campeonato Bonairiano | 52 (1960/61–2024/25) | 28 | 1259 | 379 | 0 | 15 | 16 / 0 | não | cfdf9236b | 0 | [bon-1](bon-1.md) |
 
 ## Pendências de todas as competições
 
@@ -156,7 +156,7 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **lca-1:** 2000, 2003/04 e 2005/06: empate com gols vale 2 pontos e 0-0 vale 1 (ajuste de pontos). 2020: abandonado, sem campeão.
 - **lca-1:** Identidades: Northern United = Northern United All Stars; Elite Challengers (2005/06) = Challengers; Platinum FC (Vieux Fort North, pela RSSSF; o ogol diz "FC Platinum Babonneau") separado do FC Platinum de 2005/06 (Babonneau).
 - **lca-1:** Ficam de fora os campeões de 1980 a 1988 (a lista não sabe se eram nacionais) e a Semi-Professional League de 2024 em diante (seleções dos distritos). A ESPN não cobre a liga; o ogol só para os escudos (data/cache/ogol-lca-1/).
-- **lca-1:** Aberto: LCA1-007 (os 8 "bt"/"lt" de 2000, 2003/04 e 2011 seguem como W.O., com a observação "vitória do X sem placar conhecido", até o agente 1 criar o código de vitória sem placar). O ogol do cache tem 1 jogo de 2007/08 (temporada 2007, 92717.json), sem ordem de importar.
+- **lca-1:** Os 8 "bt"/"lt" de 2000, 2003/04 e 2011 entram com o código de vitória sem placar ("vit_m"/"vit_v", do painel desde 24/12; LCA1-007), com a observação "vitória do X sem placar conhecido". O ogol do cache tem 1 jogo de 2007/08 (temporada 2007, 92717.json), sem ordem de importar.
 - **lca-1:** O "Orion (Santa Lúcia)" do pacote só chega ao banco com a recarga da lca-1; até lá, o "Orion" antigo trava o teste de carga da crc-1 (D-35). 2016: Ciceron Seagulls e Rovers United entram rebaixados no fim, sem posição. 2000: a ida "drw" do Square United x Orion entra como empate sem placar conhecido (EXTRAS).
 - **atg-1:** 1961 a 1996/97 só o campeão (1974/75 só a tabela final); 1997/98, 1998/99, 2000/01 e 2001/02 com parte dos jogos; 2011/12 só a tabela. Fonte que resolveria: a ABFA (Antigua and Barbuda Football Association) ou o Antigua Sun / Antigua Observer da época.
 - **atg-1:** 2004/05 e 2005/06: tabelas que divergem dos jogos nos gols (placares que a página não fecha), explicadas. Em 1999/00 e 2002/03 os "drw" entram como empate sem placar conhecido, e as tabelas fecham. 2019/20: abandonado, sem campeão.
@@ -167,7 +167,7 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **vin-1:** 2003/04: a "System 3 National League" (só os jogos do System 3); 2005/06: o 1º turno pela grade de resultados (EXTRAS). 2007/08 e 2020/21: abandonados, sem campeão.
 - **vin-1:** Identidades: sem os nomes de patrocinador; BESCO Pastures = Pastures United (o ogol também); North Leeward Predators = Predators of Fitz Hughes = North Leeward; a seleção sub-20 do país ("SVG Under-20") jogou o campeonato.
 - **vin-1:** Os campeonatos regionais da lista ficam de fora. A ESPN não cobre a liga; o ogol só para os escudos (data/cache/ogol-vin-1/).
-- **vin-1:** Aberto: VIN1-009 (os 9 "bt"/"lt" de 2018/19 seguem como W.O., com a observação, até o agente 1 criar o código de vitória sem placar). O jogo de 19/01/2014 já tem placar (0-3).
+- **vin-1:** Os 9 "bt"/"lt" de 2018/19 entram com o código de vitória sem placar ("vit_m"/"vit_v"; VIN1-009). O jogo de 19/01/2014 já tem placar (0-3).
 - **grn-1:** 1962 a 1997 só o campeão (1986 só a tabela final; 1995 com o único jogo conhecido, QPR 1-0 Eagles, sem data); 1998 a 2006 e 2009 com parte dos jogos (2001 só a tabela). Fonte que resolveria: a GFA (Grenada Football Association) ou a The Grenadian Voice / Grenada Informer da época.
 - **grn-1:** 2004, 2009, 2010, 2016 e 2019/20 sem campeão (abandonados ou sem final; 2016 sem título, com a dúvida na observação, D-214 A). 2005: a tabela diverge dos jogos nos gols do Hurricanes e do Springs (o "lt" sem placar; o "drw" entra como empate sem placar conhecido), explicada. 2018/19: o "loss to both" conta derrota para os dois, e a tabela fecha. 2019/20: a classificação é a tabela da parada. 2021/22: vale a tabela de depois da punição ao Chantimelle.
 - **grn-1:** Identidades: sem os nomes de patrocinador; SAFL = St. Andrew's Football League (o campeão de 1999 da lista); GBSS = Grenada Boys Secondary School. Homônimos com o país (D-35): "Honved (Granada)" (pelo Honvéd da hun-1) e "Hard Rock (Granada)" (pelo Hardrock FC da zim-1).
@@ -180,7 +180,7 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **ber-1:** As ligas separadas de antes de 1963 (B.F.A., B.F.C., B.F.L.) ficam para depois, como competições próprias (as páginas já estão em data/coleta/ber-1/rsssf/). A ESPN não cobre a liga; o ogol só para os escudos (data/cache/ogol-ber-1/).
 - **brb-1:** Até 1997 quase só o campeão (1950, 1951, 1952, 1961, 1964, 1966 e 1967 com jogos ou a tabela da página); 1998, 1999, 2000, 2002 e 2004 com parte dos jogos. A 2001 está completa desde 24/12 (72 jogos e a tabela, BRB1-001). Fonte que resolveria: a BFA (Barbados Football Association) ou o Barbados Advocate / Nation da época (a RSSSF usa o Advocate).
 - **brb-1:** 1999: vice Youth Milan e 3º Paradise, pelo topo da tabela mais recente (D-213 A). 2019: a tabela do começo da página é anterior ao último jogo (07/05); a "Final Tables" fecha com os jogos (BRB1-019). 2020: abandonado, sem campeão; a classificação é a tabela da parada.
-- **brb-1:** Abertos: BRB1-013 (sobram 3 jogos com gols_texto, que não dá para dividir sem inventar: 2010-0008, 2011-0086 e a nota do jogo abandonado 2003-0009); BRB1-022 (2003: a página não diz quem caiu da 1ª e não há 2ª fonte).
+- **brb-1:** BRB1-013: o 2010-0008 tem os autores separados pela própria página (Karl Cole pelo Paradise, Carlos Ward pelo Silver Sands) e a nota do abandono do 2003-0009 vai para a observação; aberto o 2011-0086 (o ";" da página fora do lugar). Aberto: BRB1-022 (2003: a página não diz quem caiu da 1ª e não há 2ª fonte).
 - **brb-1:** Identidades: Weymouth Wales = New South Wales = Pan-Am Wales (como a RSSSF conta); BDF = Barbados Defence Force; a seleção sub-21 jogou em 2001 e 2002 ("Barbados U-21").
 - **brb-1:** Fora a liga da Challenge Cup de antes de 1937. A ESPN não cobre a liga; o ogol só para os escudos (data/cache/ogol-brb-1/).
 - **msr-1:** Só 8 títulos conhecidos (1974 a 2016) e 1996/97 abandonado; 2000 e 2001 com a tabela final, 2002/03 com um jogo e o topo da tabela, o resto só com o campeão. Fonte que resolveria: a MFA (Montserrat Football Association) ou o Montserrat Reporter da época.
@@ -194,7 +194,7 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **aru-1:** Sem página da RSSSF, 22 anos ficam só com o campeão (e o vice, quando a lista dá): 1938 a 1948 (menos 1942 e 1947), 1952/53, 1957, 1971/72, 1979, 1980, 1982, 1986 a 1988, 1992 e 1995 a 1997. Em 1930/31 e 1989 a página não tem resultados, e em 1944 o campeão é desconhecido (Aruba Juniors ou Hollandia). Fonte que resolveria: os jornais que a RSSSF usa (Amigoe di Curaçao, no Delpher; El Despertador e Arubaanse Courant, na Biblioteca Nacional de Aruba).
 - **aru-1:** 21 edições têm só a tabela final: 1942, 1949, 1951, 1953/54, 1955/56, 1956, 1958, 1959 a 1970/71, 1973, 1974 e 1976. Outras 18 têm só parte dos jogos: 1933/34, 1975, 1977, 1978, 1981, 1983, 1984, 1990, 1991, 1993, 1994, 1998 a 2002, 2004/05 (só o 1º turno) e 2011/12. Nelas a classificação é a tabela da fase final, completada pela da fase regular (COMPLETA_COM no importar.py).
 - **aru-1:** Identidades decididas sem fonte que as ligue: Lasalle = La Salle (1964/65); o Arsenal de 1947-1953/54 (entrou no R.C.A.) separado do SV Arsenal de 1990-91; Jong San Nicolas e FC San Nicolas separados do San Nicolas Juniors; o Independiente Porto Caravel (fusão de 2018/19) separado do Independiente Caravel; "Estrellas" (2008/09) = Estrella. Homônimos renomeados pela D-35 (ARU1-003): "Riverplate (Aruba)", "Sportboys (Aruba)" e "Pan Am (Aruba)".
-- **aru-1:** Rebaixados pela linha de corte (CORTE_REBAIXA) e pelas páginas (REBAIXADOS_OUTRAS_FONTES, NAO_REBAIXADOS). O corte marcou também 1949 La Fama e 2006/07 Juventud Tanki Leendert, que o revisor não listou: vale ele confirmar. Aberto (parte do ARU1-001): 2005/06 Sportboys e Estudiantes, 9º e 10º, sem texto nem linha de corte na página (não jogam 2006/07, e o Estudiantes aparece promovido na repescagem): falta uma 2ª fonte. A edição 2000 acaba em 2001 (final em março de 2001).
+- **aru-1:** Rebaixados pela linha de corte (CORTE_REBAIXA) e pelas páginas (REBAIXADOS_OUTRAS_FONTES, NAO_REBAIXADOS). O corte marcou também 1949 La Fama e 2006/07 Juventud Tanki Leendert, que o revisor não listou: vale ele confirmar. 2005/06: Sportboys e Estudiantes, 9º e 10º, rebaixados pela página da temporada seguinte (aruba07, "Second Level 2006/07, Division Uno", tem os dois; RC5-184); a de 2005/06 não fala em rebaixamento. A edição 2000 acaba em 2001 (final em março de 2001).
 - **aru-1:** Ficam fora a LIPROF de 1990 (liga dissidente; jogos parciais em aruba90.html#liprof), o Torneo AVB 2021, o futebol da refinaria de Lago e a repescagem com a 2ª divisão. O ogol tem só a Division di Honor 2026/27 (/edicao/aruban-division-di-honor-2026-27/227247), em andamento: sem escudos pelo ogol (a página dessa edição traz o menu de temporadas da liga alemã).
 - **dma-1:** 11 títulos só com o campeão, sem página da RSSSF (1961, 1981, 1983, 1985, 1989 e 1991 a 1996). Mais 6 páginas só com o campeão (1958, 1959, 1976, 1998, 2003/04 e 2007/08) e 4 só com a tabela (1987, 1997, 2001 e 2001/02). Fonte que resolveria: a DFA (Dominica Football Association) ou os jornais da época (The Chronicle, Dominica Star, The Sun).
 - **dma-1:** 27 edições com parte dos jogos: os 'Known results' de 1963 a 1979, os jogos soltos de 1962, 1968, 1975, 1986, 1999, 2000, 2002/03 e 2004/05, e 2005/06, 2006/07, 2009, 2009/10, 2011/12 e 2013/14. Os empates sem placar ('drw') entram como empate sem placar conhecido (DMA1-002), e a 2016/17 fecha com a tabela; a 2018/19 ainda diverge, nos gols dos 'bt'/'lt' sem placar. Só 1 gol com autor; hora, estádio e cartões não existem na fonte.

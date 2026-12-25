@@ -225,7 +225,7 @@ _DATA = re.compile(r"(?P<d1>\d{1,2})\s*(?:de\s+)?(?P<m1>[A-Za-z]{3,5})\.?(?:\s+(
 
 # o que vem depois do dia num intervalo de datas: "-30", ",28", " & 9", " and 9", ", Mar 1", "-Mar 2" (não um horário, "Apr 5,
 # 15:00"; o mês do outro lado conferido em _eh_intervalo; RC5-159)
-_INTERVALO0 = re.compile(r"^\s*(?:[-–]|,|&|and\b)\s*(?:(?P<mes>[A-Za-z]{3,9})\.?\s*)?\d{1,2}(?![\d:.])", re.I)
+_INTERVALO0 = re.compile(r"^\s*(?:[-–]|,|&|and\b)\s*(?:(?P<mes>[A-Za-z]{3,9})\.?\s*)?\d{1,2}(?![\d.]|:\d)", re.I)
 
 
 class _Intervalo:
@@ -317,7 +317,7 @@ def intervalo(s: str) -> tuple[int, int, int, int] | None:
             continue
         d2 = int(m.group(3))
         # o último dia da lista ("[Aug 31, Sep 1,5]": de 31/08 a 05/09; HON1, RC5-159)
-        if (mais := re.match(r"(?:\s*(?:[-–]|,|&|and\b)\s*\d{1,2}(?![\d:.]))+", s[m.end():], re.I)):
+        if (mais := re.match(r"(?:\s*(?:[-–]|,|&|and\b)\s*\d{1,2}(?![\d.]|:\d))+", s[m.end():], re.I)):
             d2 = int(re.findall(r"\d{1,2}", mais.group(0))[-1])
         if m.group(2):   # o mês do 2º dia escrito ("[Feb 28, Mar 1]", "[Feb 28-Mar 2]"; RC5-159, BER1-015)
             mes2 = _mes(m.group(2))
@@ -329,7 +329,7 @@ def intervalo(s: str) -> tuple[int, int, int, int] | None:
 
 # "Nov 26-30", "Aug 16-19" (também "[?, Aug 16-19]"), "Oct 2,3", "Jan 8 & 9", "Feb 28, Mar 1", "Feb 28-Mar 2"
 _DATA_INTERVALO = re.compile(r"(?<![A-Za-z])((?:[A-Za-z]{3,9}\.?\s+\d{1,2}|\d{1,2}\s+[A-Za-z]{3,9}\.?))\s*(?:[-–]|,|&|and\b)\s*"
-                             r"(?:([A-Za-z]{3,9})\.?\s*)?(\d{1,2})(?![\d:.])", re.I)
+                             r"(?:([A-Za-z]{3,9})\.?\s*)?(\d{1,2})(?![\d.]|:\d)", re.I)
 # linha que é só um intervalo de datas, entre colchetes ou parênteses: "(Oct 2,3)", "[Nov 27,28]", "[Jan 31, Feb 1]"
 _SO_INTERVALO = re.compile(r"^[\[(]?\s*[A-Za-z]{3,9}\.?\s+\d{1,2}(?:\s*(?:[-–]|,|&|and\b)\s*(?:[A-Za-z]{3,9}\.?\s*)?\d{1,2})+\s*[\])]?\s*:?\s*$", re.I)
 # linha que é só o mês ("[Oct]", "[Feb]", "Oct ?"): a página não dá o dia; os jogos de baixo ficam sem data (BER1-030)
@@ -617,7 +617,14 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
         if tab is not None and re.match(r"^[-=_\s]+$", s):
             continue   # traço dentro da tabela
         tab = None
-        if ult_jogo is not None and s.startswith("[") and (i - ult_l) <= 2:
+        # (colchete sozinho em cima de jogos sem placar é cabeçalho deles, não nota nem autores do jogo de cima: "PHC Zebras 3-1
+        # North Village Rams" + "[not played]" + "Saint George's Colts  -  Somerset Eagles"; RC5-195, e aia-1 2021, lca-1 2020)
+        prox = next((linhas[k] for k in range(i + 1, min(i + 3, len(linhas))) if linhas[k].strip()), "") if s.startswith("[") else ""
+        # (só colchete de nota, sem número: "[not played]", "[tba]"; o de autores fica com o jogo de cima, mex-1 1923/24)
+        cabecalho = bool(prox) and s.endswith("]") and s.count("[") == 1 and not re.search(r"\d", s) and \
+            (bool(_NOTA_KW.search(s)) or bool(re.fullmatch(r"\[\s*tba\s*\]", s, re.I))) and \
+            bool(re.match(r"^\S.*?\s+-\s+\S", prox.strip())) and not re.search(r"\d\s*-\s*\d", prox)
+        if ult_jogo is not None and s.startswith("[") and (i - ult_l) <= 2 and not cabecalho:
             # (colchete que começa por data é cabeçalho de data, com o motivo: "[Mar 15 (postponed on Mar 6 due to clash with
             # cricket matches)]" não é nota do jogo de cima; BRB1-008)
             com_data = bool((md0 := _DATA_INICIO.match(s.strip("[ "))) and achar_data(md0.group(1)))
@@ -667,8 +674,10 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
             # de um dia em que não houve jogo não vale ("Round 18 [not played on Mar 22]", BER1-014)
             if (mp := re.search(r"\b(?:ppd|postponed|moved|rescheduled|switched)\s+(?:to|until|till|for)\s+", resto, re.I)):
                 resto = "[" + resto[mp.end():]
-            elif re.search(r"\bnot\s+played\b|\bcancell?ed\b|\babandoned\b", resto, re.I):
-                resto = ""
+            elif (mc := re.search(r"\bnot\s+played\b|\bcancell?ed\b|\babandoned\b", resto, re.I)):
+                # a data marcada antes da palavra fica ("Round 27 [Sep 12 - cancelled after terrorist attacks Sep 11]": os n/p
+                # ficam com 12/09, como a rodada 28; RC5-204); a de depois não ("[not played on Mar 22]", BER1-014)
+                resto = resto[:mc.start()]
             md = achar_data(resto)
             data = fixa_data(md) if md else None
             iv_txt = texto_intervalo(iv) if not md and (iv := intervalo(resto)) else ""
@@ -682,6 +691,13 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
             continue
         if _SO_INTERVALO.match(s) and (iv := intervalo(s)):
             data, iv_txt = None, texto_intervalo(iv)
+            continue
+        if (mu := re.match(r"^\[\s*(?:dates?\s+unknown\s*[;,]\s*)?(until|till|by|before)\s+([^\]]+?)\s*\]\s*:?\s*$", s, re.I)) and \
+                (md := achar_data(mu.group(2))):
+            # "[until Feb 9]": a página dá só o limite; os jogos de baixo ficam sem data, com o limite na observação (RC5-185)
+            ate = fixa_data(md)
+            data, iv_txt = None, (f"jogado até {ate[8:10]}/{ate[5:7]}/{ate[:4]} (a página: \"[{mu.group(1)} {mu.group(2)}]\")"
+                                  if ate else "")
             continue
         if _linha_de_data(s):
             md = achar_data(s)
@@ -789,8 +805,13 @@ def _continuados(jogos: list[Jogo]) -> None:
 
 _MATA_MATA = {"Oitavas de final", "Quartas de final", "Semifinal", "Final", "Desempate do título", "Desempate do 2º lugar",
               "Desempate do rebaixamento"}
-_NOTA_KW = re.compile(r"suspend|abandon|award|won the points|annul|not played|replay|forfeit|walk ?over|deducted|lost the points|"
+_NOTA_KW = re.compile(r"suspend|abandon|\babd\b|award|won the points|annul|not played|replay|forfeit|walk ?over|deducted|lost the points|"
                       r"interrupt|continued|postponed|finished at|played (at|on)|was given", re.I)
+
+
+_DESFEITA = re.compile(r"\baward(?:ed)?\b[^;\]]{0,60}?\b(?:but|later|afterwards)\b[^;\]]{0,20}?\b(?:annull?ed|revoked|overturned|"
+                       r"cancell?ed)\b|\b(?:had been|earlier|initially|initailly)\s+awarded\b|"
+                       r"\bawarded\b[^;\]]{0,60};\s*(?:later\s+|afterwards\s+)?annull?ed\b", re.I)   # ("awarded 0-4, X forfeited; annulled")
 
 
 def oficial(j: Jogo) -> None:
@@ -810,6 +831,13 @@ def oficial(j: Jogo) -> None:
     m = re.search(r"(?:awarded|won the points|points? (?:were )?given|result(?:ed)? (?:as|in)|declared)\D{0,30}?\(?(\d{1,2})\s*[-:]\s*(\d{1,2})\)?",
                   j.nota, re.I)
     if m:
+        # decisão desfeita depois ("awarded 3-0 but annulled after round 2", "award later annulled", "had been awarded 0-3",
+        # jogo anulado): não é decidido fora de campo (RC5-161, RC5-208). Não desfaz a decisão que troca outra ("awarded 0-4
+        # after earlier 4-0 award was revoked", cay-1 1970/71) nem o gol anulado ("Glaría 27 (annulled)", mex-1 2001)
+        if j.especial == "anulado" or _DESFEITA.search(j.nota):
+            if j.especial == "awd" and j.gm is None and (mo := re.search(r"originally\s+(\d{1,2})\s*[-:]\s*(\d{1,2})", j.nota, re.I)):
+                j.especial, j.gm, j.gv = "", int(mo.group(1)), int(mo.group(2))   # volta a valer o placar de campo
+            return
         j.gm_of, j.gv_of = int(m.group(1)), int(m.group(2))
         if not j.especial:
             j.especial = "awd"

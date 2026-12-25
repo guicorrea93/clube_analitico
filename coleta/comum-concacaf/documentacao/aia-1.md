@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 653 (652 com placar); **gols:** 2898; **gols com autor:** 12 (0%); **cartões:** 0.
 - **Clubes:** 22; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 27 edições; **tabelas publicadas guardadas para conferência:** 128 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 56be6d253.
+- **No banco:** ainda não; **último commit do pacote:** cfdf9236b.
 - **Observação da competição:** Liga nacional de Anguila (AFA; League, AFA League Competition, National Football League, Premier League e AFA Football League) de 1997/98 a 2026, uma edição por título da lista de campeões da RSSSF (26 títulos), e 2019, abandonada sem campeão. 1999/00 não foi disputada (furacão Lenny). Até 2011/12 quase só o campeão e o topo da tabela; de 2012/13 em diante os jogos das páginas da RSSSF.
 
 ## 2. Edições, fontes e regras
@@ -321,11 +321,6 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - Identidade a confirmar: o ALHCS Spartans Int'l (2017/18 em diante) ficou como continuação do ALHCS Spartans (o time da escola Albena Lake-Hodge), separado do Spartans International campeão de 1997/98 e 2004. Se houve fusão, ligar os dois em clubes_aia.py (regras 'spartan').
 - Consertos e escolhas explicados no relatório: a linha do Attackers em 2026 (13-4-3 em 18 jogos, corrigida para 13-2-3); os 7 pontos do Caribbean All Stars em 2000/01 (a página duvida, "[8 points?]"); a tabela da parada de 2021 como final; 2016/17 sem vice (a tabela é de 4 rodadas).
 - Fora: as copas (Knock-Out, President's Cup, Soccerama, Commissioner's Cup), a Digicel Champions League 2020, a AFL Champions League e a Development League 2022, a Super Four 2026, o Preseason Tournament 2021 e o torneio Orlando Johnson. A ESPN não cobre a liga e o ogol não a tem (sem escudos pelo ogol).
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/aia-1.md`):
-
-- AIA1-001 (baixa) A pontuação da edição — 1998/99; 2000/01: aia-1 recado: "2000/01 5-3-0"; "1998/99 3-2-1 (empate com gols 2, 0-0 1)". A smn-1 e a glp-1 já têm as colunas pontos_empate e pontos_derrota | SUGESTÃO: pontos_empate 3 em 2000/01 (2 em 1998/99, com a nota do 0-0); font
-- AIA1-002 (baixa) D artilheiros — 2010/11: D-75: artilheiro só com duas fontes que se conferem; a Wikipédia en não dá o número de 2010/11 | SUGESTÃO: tirar até haver 2ª fonte (ou nota "uma fonte"); fonte: https://www.rsssf.org/tablesa/anguilla2011.html ; mexer em
 
 ## 10. Arquivos e comandos
 

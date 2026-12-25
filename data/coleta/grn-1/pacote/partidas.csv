@@ -41,7 +41,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0001,2000,Fase única,,1,2000-06-06,,SAFL,Fontenoy United,1,1,,,,,,,RSSSF,rsssf:grenada00:26,,
 2000-0002,2000,Fase única,,1,2000-06-06,,GBSS,Hard Rock (Granada),1,0,,,,,,,RSSSF,rsssf:grenada00:27,,
 2000-0003,2000,Fase única,,1,2000-06-06,,St. John's Sports,Springs,3,2,,,,,,,RSSSF,rsssf:grenada00:28,,
-2000-0004,2000,Fase única,,1,2000-06-06,,Paradise FC,Queens Park Rangers,,,,,wo,,,,RSSSF,rsssf:grenada00:29,,vitória do Queens Park Rangers sem placar conhecido (a página diz só quem venceu)
+2000-0004,2000,Fase única,,1,2000-06-06,,Paradise FC,Queens Park Rangers,,,,,vit_v,,,,RSSSF,rsssf:grenada00:29,,vitória do Queens Park Rangers sem placar conhecido (a página diz só quem venceu)
 2000-0005,2000,Fase única,,2,,,GBSS,Paradise FC,3,2,,,,,,,RSSSF,rsssf:grenada00:32,,
 2000-0006,2000,Fase única,,2,,,St. John's Sports,Queens Park Rangers,3,1,,,,,,,RSSSF,rsssf:grenada00:33,,
 2000-0007,2000,Fase única,,2,,,Hard Rock (Granada),SAFL,1,1,,,,,,,RSSSF,rsssf:grenada00:34,,
@@ -71,15 +71,15 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0019,2003,Fase única,,4,2003-06-03,,Carenage FC,Hard Rock (Granada),0,5,,,,,,,RSSSF,rsssf:grenada03:66,,
 2003-0020,2003,Fase única,,5,2003-06-08,,Carenage FC,Queens Park Rangers,,,,,emp,,,,RSSSF,rsssf:grenada03:75,,empate sem placar conhecido (a página diz só drw)
 2003-0021,2003,Fase única,,6,2003-06-14,,Queens Park Rangers,Springs,,,,,emp,,,,RSSSF,rsssf:grenada03:82,,empate sem placar conhecido (a página diz só drw)
-2003-0022,2003,Fase única,,6,2003-06-14,,Paradise FC,Carenage FC,,,,,wo,,,,RSSSF,rsssf:grenada03:83,,vitória do Paradise FC sem placar conhecido (a página diz só quem venceu)
-2003-0023,2003,Fase única,,7,2003-06-22,,Fontenoy United,Carenage FC,,,,,wo,,,,RSSSF,rsssf:grenada03:93,,vitória do Fontenoy United sem placar conhecido (a página diz só quem venceu)
+2003-0022,2003,Fase única,,6,2003-06-14,,Paradise FC,Carenage FC,,,,,vit_m,,,,RSSSF,rsssf:grenada03:83,,vitória do Paradise FC sem placar conhecido (a página diz só quem venceu)
+2003-0023,2003,Fase única,,7,2003-06-22,,Fontenoy United,Carenage FC,,,,,vit_m,,,,RSSSF,rsssf:grenada03:93,,vitória do Fontenoy United sem placar conhecido (a página diz só quem venceu)
 2003-0024,2003,Fase única,,7,2003-06-22,,Queens Park Rangers,GBSS,,,,,emp,,,,RSSSF,rsssf:grenada03:94,,empate sem placar conhecido (a página diz só drw)
 2003-0025,2003,Fase única,,7,2003-06-22,,SAFL,Hard Rock (Granada),1,1,,,,,,,RSSSF,rsssf:grenada03:95,,
 2003-0026,2003,Fase única,,7,2003-06-23,,Springs,Hurricanes FC,0,2,,,,,,,RSSSF,rsssf:grenada03:97,,
 2003-0027,2003,Fase única,,8,2003-06-28,,GBSS,Morne Jaloux,1,0,,,,,,,RSSSF,rsssf:grenada03:101,,
 2003-0028,2003,Fase única,,8,2003-06-29,,Hard Rock (Granada),Paradise FC,1,1,,,,,,,RSSSF,rsssf:grenada03:103,,
 2003-0029,2003,Fase única,,8,2003-06-29,,Fontenoy United,Queens Park Rangers,0,0,,,,,,,RSSSF,rsssf:grenada03:104,,
-2003-0030,2003,Fase única,,8,2003-06-30,,Carenage FC,Springs,,,,,wo,,,,RSSSF,rsssf:grenada03:106,,vitória do Springs sem placar conhecido (a página diz só quem venceu)
+2003-0030,2003,Fase única,,8,2003-06-30,,Carenage FC,Springs,,,,,vit_v,,,,RSSSF,rsssf:grenada03:106,,vitória do Springs sem placar conhecido (a página diz só quem venceu)
 2003-0031,2003,Fase única,,8,2003-06-30,,Hurricanes FC,SAFL,2,0,,,,,,,RSSSF,rsssf:grenada03:108,,
 2003-0032,2003,Fase única,,9,2003-07-12,,Morne Jaloux,Hard Rock (Granada),2,0,,,,,,,RSSSF,rsssf:grenada03:112,,
 2003-0033,2003,Fase única,,9,2003-07-12,,SAFL,Carenage FC,3,0,,,,,,,RSSSF,rsssf:grenada03:113,,
@@ -126,7 +126,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0074,2003,Fase única,,17,2003-11-02,,Hurricanes FC,Paradise FC,2,0,,,,,,,RSSSF,rsssf:grenada03:182,,
 2003-0075,2003,Fase única,,18,2003-11-08,,Carenage FC,Hurricanes FC,0,4,,,,,,,RSSSF,rsssf:grenada03:190,,
 2003-0076,2003,Fase única,,18,2003-11-09,,SAFL,Queens Park Rangers,2,4,,,,,,,RSSSF,rsssf:grenada03:192,,
-2003-0077,2003,Fase única,,18,,,GBSS,Hard Rock (Granada),,,,,wo,,,,RSSSF,rsssf:grenada03:195,,vitória do Hard Rock (Granada) sem placar conhecido (a página diz só quem venceu)
+2003-0077,2003,Fase única,,18,,,GBSS,Hard Rock (Granada),,,,,vit_v,,,,RSSSF,rsssf:grenada03:195,,vitória do Hard Rock (Granada) sem placar conhecido (a página diz só quem venceu)
 2004-0001,2004,Fase única,,5,2004-07-24,,Morne Jaloux,Paradise FC,0,1,,,,,,,RSSSF,rsssf:grenada04:16,,
 2004-0002,2004,Fase única,,5,2004-07-24,,Ball Dogs,St. John's Sports,2,2,,,,,,,RSSSF,rsssf:grenada04:17,,
 2004-0003,2004,Fase única,,5,2004-07-25,,Fontenoy United,GBSS,1,3,,,,,,,RSSSF,rsssf:grenada04:19,,
@@ -174,7 +174,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0040,2005,Fase única,,8,2005-07-10,,St. John's Sports,Morne Jaloux,1,5,,,,,,,RSSSF,rsssf:grenada05:109,,
 2005-0041,2005,Fase única,,9,2005-07-23,,Morne Jaloux,Paradise FC,1,5,,,,,,,RSSSF,rsssf:grenada05:113,,
 2005-0042,2005,Fase única,,9,2005-07-23,,Ball Dogs,Queens Park Rangers,1,0,,,,,,,RSSSF,rsssf:grenada05:114,,
-2005-0043,2005,Fase única,,9,2005-07-24,,Springs,Hurricanes FC,,,,,wo,,,,RSSSF,rsssf:grenada05:116,,vitória do Hurricanes FC sem placar conhecido (a página diz só quem venceu)
+2005-0043,2005,Fase única,,9,2005-07-24,,Springs,Hurricanes FC,,,,,vit_v,,,,RSSSF,rsssf:grenada05:116,,vitória do Hurricanes FC sem placar conhecido (a página diz só quem venceu)
 2005-0044,2005,Fase única,,9,2005-07-24,,St. John's Sports,Fontenoy United,0,1,,,,,,,RSSSF,rsssf:grenada05:117,,
 2005-0045,2005,Fase única,,9,2005-07-24,,Hard Rock (Granada),GBSS,0,0,,,,,,,RSSSF,rsssf:grenada05:118,,
 2005-0046,2005,Fase única,,10,,,Paradise FC,Morne Jaloux,2,1,,,,,,,RSSSF,rsssf:grenada05:124,,
@@ -244,7 +244,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-0021,2006,Fase única,,5,2006-06-22,,Police (Granada),Hurricanes FC,1,1,,,,,,,RSSSF,rsssf:grenada06:57,,
 2006-0022,2006,Fase única,,5,2006-07-01,,Morne Jaloux,Hard Rock (Granada),0,1,,,,,,,RSSSF,rsssf:grenada06:59,,
 2006-0023,2006,Fase única,,5,2006-07-05,,Queens Park Rangers,Springs,4,0,,,,,,,RSSSF,rsssf:grenada06:61,,
-2006-0024,2006,Fase única,,5,2006-07-05,,Eagles Super Strikers,GBSS,1,4,,,,,,,RSSSF,rsssf:grenada06:62,tba,
+2006-0024,2006,Fase única,,5,2006-07-05,,Eagles Super Strikers,GBSS,1,4,,,,,,,RSSSF,rsssf:grenada06:62,,
 2006-0025,2006,Fase única,,6,2006-07-08,,Police (Granada),Queens Park Rangers,1,1,,,,,,,RSSSF,rsssf:grenada06:68,,
 2006-0026,2006,Fase única,,6,2006-07-08,,Paradise FC,Morne Jaloux,4,1,,,,,,,RSSSF,rsssf:grenada06:69,,
 2006-0027,2006,Fase única,,6,2006-07-08,,Fontenoy United,Eagles Super Strikers,1,0,,,,,,,RSSSF,rsssf:grenada06:70,,
@@ -1640,4 +1640,4 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2025-0085,2025,Fase única,,18,2025-12-02,,Paradise FC,St. David's United,0,1,,,,,,,RSSSF,rsssf:grenada2025:216,,
 2025-0086,2025,Fase única,,17,2025-12-13,,Hard Rock (Granada),Hurricanes FC,2,3,,,,,,,RSSSF,rsssf:grenada2025:220,,
 2025-0087,2025,Fase única,,17,2025-12-14,,North Stars,Paradise FC,0,3,,,,,,,RSSSF,rsssf:grenada2025:222,,not yet homologated
-2025-0088,2025,Fase única,,17,2025-12-14,,St. David's United,St. John's Sports,2,7,,,,,,,RSSSF,rsssf:grenada2025:223,tba,
+2025-0088,2025,Fase única,,17,2025-12-14,,St. David's United,St. John's Sports,2,7,,,,,,,RSSSF,rsssf:grenada2025:223,,

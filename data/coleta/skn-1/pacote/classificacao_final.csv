@@ -47,7 +47,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1998,1,Newtown United,,,,,,,,,campeao,lista de campeões da RSSSF (stkittschamp.html; campeão e vice),
 1999,1,St. Paul's United,,,,,,,,,campeao,lista de campeões da RSSSF (stkittschamp.html; campeão e vice),
 1999,2,Garden Hotspurs,,,,,,,,,vice,lista de campeões da RSSSF (stkittschamp.html; campeão e vice),
-1999,3,St. Peter's,,,,,,,,,rebaixado,RSSSF (rebaixado fora da classificação parcial),"posição desconhecida; rebaixado: RSSSF stkitts00, abertura de 2000/01: ""Relegated to First Division: St. Peter's FC"""
+1999,,St. Peter's,,,,,,,,,rebaixado,RSSSF (rebaixado fora da classificação parcial),"posição desconhecida; rebaixado: RSSSF stkitts00, abertura de 2000/01: ""Relegated to First Division: St. Peter's FC"""
 2000/01,1,Garden Hotspurs,12,8,1,3,21,9,17,0,campeao,RSSSF (stkitts00),
 2000/01,2,Village Superstars,12,5,3,4,13,7,13,0,vice,RSSSF (stkitts00),
 2000/01,3,Newtown United,12,6,4,2,14,7,16,0,,RSSSF (stkitts00),
@@ -57,8 +57,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2000/01,7,Saddlers FC,12,2,2,8,3,18,6,0,rebaixado,RSSSF (stkitts00),
 2001/02,1,Cayon Rockets,,,,,,,,,campeao,lista de campeões da RSSSF (stkittschamp.html; campeão e vice),
 2001/02,2,Garden Hotspurs,,,,,,,,,vice,lista de campeões da RSSSF (stkittschamp.html; campeão e vice),
-2001/02,3,Blackburns,,,,,,,,,,RSSSF (rebaixado fora da classificação parcial),"posição desconhecida; a página dá como rebaixado; não rebaixado: a página dá rebaixado, mas jogou 2002/03 na 1ª divisão"
-2001/02,4,St. Peter's,,,,,,,,,rebaixado,RSSSF (rebaixado fora da classificação parcial),posição desconhecida; a página dá como rebaixado
+2001/02,,St. Peter's,,,,,,,,,rebaixado,RSSSF (rebaixado fora da classificação parcial),posição desconhecida; a página dá como rebaixado
 2002/03,1,Village Superstars,24,15,3,6,37,21,48,0,campeao,RSSSF (stkitts03 + jogos da fase final),
 2002/03,2,Newtown United,24,12,3,9,45,32,39,0,vice,RSSSF (stkitts03 + jogos da fase final),
 2002/03,3,Garden Hotspurs,21,9,5,7,34,28,32,0,,RSSSF (stkitts03 + jogos da fase final),

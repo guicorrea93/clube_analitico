@@ -246,10 +246,10 @@ Gerado por `python coleta/usa-1/importar.py`. Pacote em `data/coleta/usa-1/pacot
 
 ### 2001
 
-- não jogado — Colorado Rapids Columbus Crew (s/d)
-- não jogado — DC United FC Dallas (s/d)
-- não jogado — New York Red Bulls Miami Fusion (s/d)
-- não jogado — Los Angeles Galaxy San Jose Earthquakes (s/d)
+- não jogado — Colorado Rapids Columbus Crew (2001-09-12)
+- não jogado — DC United FC Dallas (2001-09-12)
+- não jogado — New York Red Bulls Miami Fusion (2001-09-12)
+- não jogado — Los Angeles Galaxy San Jose Earthquakes (2001-09-12)
 - não jogado — New England Revolution New York Red Bulls (2001-09-15)
 - não jogado — DC United Miami Fusion (2001-09-15)
 - não jogado — Columbus Crew Tampa Bay Mutiny (2001-09-15)

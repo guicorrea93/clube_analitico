@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 345 (323 com placar); **gols:** 1591; **gols com autor:** 1 (0%); **cartões:** 0.
 - **Clubes:** 24; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 14 edições; **tabelas publicadas guardadas para conferência:** 97 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 81bd364e3.
+- **No banco:** ainda não; **último commit do pacote:** cfdf9236b.
 - **Observação da competição:** Liga do lado holandês de São Martinho (S.M.S.A., depois SXMFF) de 1975/76 a 2025/26, uma edição por título da lista de campeões da RSSSF (14 títulos; 2002 e 2005 com "(?)"), mais a SMSF League de 2001, disputada, com o campeão desconhecido. Muitos anos sem campeão conhecido (1977 a 2000, 2003-04, 2008-10) ou sem liga (2011 a 2014, 2017/18 e 2019/20) ficam de fora. Até 2015 quase só o campeão; de 2016/17 em diante os jogos das páginas da RSSSF (2018/19 e 2022/23 com parte dos jogos, 2025/26 só com as tabelas). Copas e os torneios da ilha inteira (Division Excellence, SXM Elite) ficam de fora.
 
 ## 2. Edições, fontes e regras
@@ -82,7 +82,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 **Formato** (fases na ordem, do edicoes.csv):
 
 - 1975/76: jogos incompletos; pontos corridos
-- 2001 a 2005: só o campeão
+- 2001: sem campeão (só a nota)
+- 2002 a 2005: só o campeão
 - 2005/06: só o campeão e o vice
 - 2006/07 a 2015: só o campeão
 - 2016/17: pontos corridos
@@ -252,11 +253,6 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - Título a confirmar: 2005 (C&D, com "(?)") e 2005/06 (C&D) podem ser o mesmo título contado duas vezes; 2002 (Victory Boys) também tem "(?)". Decidir com o Guilherme ou com uma 3ª fonte; as duas edições ficam como na lista.
 - Identidades: o Flamingo de 1975/76 é de Saint-Martin (país SMN) e ficou como "Flamingo (Saint-Martin)", separado de um Flamingo da smn-1; o Hot Spurs se chama "Hot Spurs (Sint Maarten)" (D-35, pelo Hotspurs de Gana); Hot Spurs = "Veendam/Hot Spurs A" e Veendam = "Veendam/Hot Spurs B" em 2018/19, como a página diz ("aka"); A.R.C. e Shell com a cidade Cul de Sac, como na smn-1; o Jah Rebels de 2006/07 (participante) pode ser o campeão de Saint-Martin de 1997/98. 2018/19: o "drw" Young Strikers x Soualiga entra como empate sem placar conhecido.
 - Fora: as copas (Firgos-beker, SXMFF Cup, League Cup, Super Cup), o torneio de empresas de 2014, o torneio misto de 2001 e os torneios da ilha inteira (Division Excellence 2011/12 e 2012/13, SXM Elite 2022/23). A ESPN não cobre a liga; o ogol (/competicao/campeonato-de-sao-martinho-paises-baixos/2998, 10 edições de 2001/02 a 2022/23) só para os escudos; o endereço da edição de 2022 (181761) às vezes cai na lista de competições, e o baixar_ogol.py parte da 2020/21 (163993); nomes do ogol em 14 clubes (o "Veendam FC" posto à mão em 24/12). O ogol tem 1 jogo da 2005 (na 2005/06, 82947.json), sem ordem de importar.
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/sxm-1.md`):
-
-- SXM1-001 (media) E homônimos (D-35) — 2016/17 a 2022/23: Sem espaço e caixa (D-35) é igual ao "Hotspurs" de Gana (gha-1, no banco); por isso o da vin-1 virou "Hotspurs (São Vicente)" | SUGESTÃO: "Hot Spurs (Sint Maarten)"; fonte: revisao/SXM1/homonimos.txt; mexer em: coleta/sx
-- SXM1-003 (baixa) E escudos (nome do ogol) — 2016/17: ogol 2016/17 (edição 125620): "Veendam FC" tem 16 jogos com as mesmas datas, adversários e placares do Veendam (Sint Maarten) | SUGESTÃO: acrescentar "ogol:Veendam FC:2016" aos nomes_fonte (escudo); fonte: data/cache/ogo
 
 ## 10. Arquivos e comandos
 

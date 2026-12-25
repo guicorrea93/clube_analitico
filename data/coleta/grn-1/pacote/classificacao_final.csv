@@ -24,8 +24,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1999,4,Hard Rock (Granada),16,8,3,5,26,23,27,0,,RSSSF (grenada99),
 1999,5,St. John's Sports,17,7,5,5,33,29,26,0,,RSSSF (grenada99),
 1999,6,Queens Park Rangers,17,7,3,7,27,24,24,0,,RSSSF (grenada99),
-1999,7,Hurricanes FC,17,7,3,7,24,23,24,0,rebaixado,RSSSF (grenada99),
-1999,8,Happy Hill SC,16,7,3,6,25,26,24,0,rebaixado,RSSSF (grenada99),
+1999,7,Happy Hill SC,16,7,3,6,25,26,24,0,rebaixado,RSSSF (grenada99),
+1999,8,Hurricanes FC,17,7,3,7,24,23,24,0,rebaixado,RSSSF (grenada99),
 1999,9,Eagles Super Strikers,17,5,2,10,25,45,17,0,rebaixado,RSSSF (grenada99),
 1999,10,Police (Granada),16,1,2,13,14,52,5,0,rebaixado,RSSSF (grenada99),
 2000,1,GBSS,14,9,2,3,,,29,0,campeao,RSSSF (grenada00),
@@ -45,7 +45,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2001,7,St. John's Sports,14,2,4,8,11,25,10,0,,RSSSF (grenada01),
 2001,8,Springs,14,2,3,9,14,29,9,0,,RSSSF (grenada01),
 2002,1,Queens Park Rangers,,,,,,,,,campeao,lista de campeões da RSSSF (grenadachamp.html),
-2002,2,Eagles Super Strikers,,,,,,,,,rebaixado,RSSSF (rebaixado fora da classificação parcial),posição desconhecida; a página dá como rebaixado
+2002,,Eagles Super Strikers,,,,,,,,,rebaixado,RSSSF (rebaixado fora da classificação parcial),posição desconhecida; a página dá como rebaixado
 2003,1,Hurricanes FC,18,14,3,1,37,13,45,0,campeao,RSSSF (grenada03),
 2003,2,Paradise FC,17,12,3,2,42,20,39,0,vice,RSSSF (grenada03),
 2003,3,Fontenoy United,17,9,4,4,30,18,31,0,,RSSSF (grenada03),

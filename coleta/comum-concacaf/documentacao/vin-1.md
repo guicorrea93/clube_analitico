@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 839 (821 com placar); **gols:** 3030; **gols com autor:** 229 (8%); **cartões:** 0.
 - **Clubes:** 35; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 18 edições; **tabelas publicadas guardadas para conferência:** 201 linhas.
-- **No banco:** sim; **último commit do pacote:** 56be6d253.
+- **No banco:** sim; **último commit do pacote:** cfdf9236b.
 - **Observação da competição:** Campeonato nacional de clubes de São Vicente e Granadinas (Premier Division) de 1961 a 2026, uma edição por título (16 títulos: a lista de campeões da RSSSF, com 2003/04 e 2004/05 pela imprensa da época e sem a 2005/06, que é a liga de 2004/05), e os campeonatos de 2007/08 e 2020/21, abandonados sem campeão. Os campeonatos regionais da mesma lista ficam de fora.
 
 ## 2. Edições, fontes e regras
@@ -393,13 +393,11 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - 2003/04: a "System 3 National League" (só os jogos do System 3); 2005/06: o 1º turno pela grade de resultados (EXTRAS). 2007/08 e 2020/21: abandonados, sem campeão.
 - Identidades: sem os nomes de patrocinador; BESCO Pastures = Pastures United (o ogol também); North Leeward Predators = Predators of Fitz Hughes = North Leeward; a seleção sub-20 do país ("SVG Under-20") jogou o campeonato.
 - Os campeonatos regionais da lista ficam de fora. A ESPN não cobre a liga; o ogol só para os escudos (data/cache/ogol-vin-1/).
-- Aberto: VIN1-009 (os 9 "bt"/"lt" de 2018/19 seguem como W.O., com a observação, até o agente 1 criar o código de vitória sem placar). O jogo de 19/01/2014 já tem placar (0-3).
+- Os 9 "bt"/"lt" de 2018/19 entram com o código de vitória sem placar ("vit_m"/"vit_v"; VIN1-009). O jogo de 19/01/2014 já tem placar (0-3).
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/vin-1.md`):
 
 - VIN1-009 (baixa) C W.O. que são vitórias sem placar — 2013/14; 2018/19: A página escreve "bt"/"lt" (venceu/perdeu, placar não conhecido), não W.O.: é o CIV1-014/LCA1-007 herdado. O de 2014 tem placar no Searchlight (0-3, VIN1-004). Dois têm o placar provável na página ("[2-1?]" e "[2-4?]"). 
-- VIN1-014 (baixa) F textos da ficha — : O banco local já tem a vin-1 igual ao pacote (revisao/VIN1/pacote_banco_site.txt) e o commit é b4f244c8. A Wikipédia en dá Samba em 2003-04 (o pacote dá Hope): a conferência com ela não foi feita. 9 edições têm parte dos
-- RC5-154 (baixa) A número de clubes — 2003/04: Searchlight de 30/04/2004 e 07/05/2004 (citados na D-143): a '2004 Guinness National Club Championship' teve 28 clubes (fev. a abr. de 2004); em 2010/11 e 2014/15 a coleta já usa NUM_CLUBES pela imprensa | SUGESTÃO: num_
 
 ## 10. Arquivos e comandos
 

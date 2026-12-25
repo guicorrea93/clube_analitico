@@ -329,7 +329,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-01-0005,2000/01,Fase única,,2,,,North Village Community Club,Somerset Trojans,4,3,,,,,,,RSSSF,rsssf:berm01:34,,
 2000-01-0006,2000/01,Fase única,,2,,,PHC Zebras,Dandy Town Hornets,2,0,,,,,,,RSSSF,rsssf:berm01:35,,
 2000-01-0007,2000/01,Fase única,,2,,,Wolves SC,Southampton Rangers,5,1,,,,,,,RSSSF,rsssf:berm01:36,,
-2000-01-0008,2000/01,Fase única,,2,,,Devonshire Cougars,Devonshire Colts,,,,,wo,,,,RSSSF,rsssf:berm01:37,,vitória do Devonshire Colts sem placar conhecido (a página diz só quem venceu)
+2000-01-0008,2000/01,Fase única,,2,,,Devonshire Cougars,Devonshire Colts,,,,,vit_v,,,,RSSSF,rsssf:berm01:37,,vitória do Devonshire Colts sem placar conhecido (a página diz só quem venceu)
 2000-01-0009,2000/01,Fase única,,3,,,Somerset Trojans,Dandy Town Hornets,1,1,,,,,,,RSSSF,rsssf:berm01:40,,
 2000-01-0010,2000/01,Fase única,,3,,,Devonshire Colts,North Village Community Club,2,5,,,,,,,RSSSF,rsssf:berm01:41,,
 2000-01-0011,2000/01,Fase única,,3,,,Wolves SC,PHC Zebras,,,,,emp,,,,RSSSF,rsssf:berm01:42,,empate sem placar conhecido (a página diz só drw)
@@ -337,7 +337,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-01-0013,2000/01,Fase única,,4,,,Southampton Rangers,PHC Zebras,2,7,,,,,,,RSSSF,rsssf:berm01:46,,
 2000-01-0014,2000/01,Fase única,,4,,,Dandy Town Hornets,Devonshire Cougars,3,0,,,,,,,RSSSF,rsssf:berm01:47,,
 2000-01-0015,2000/01,Fase única,,4,,,North Village Community Club,Wolves SC,2,2,,,,,,,RSSSF,rsssf:berm01:48,,
-2000-01-0016,2000/01,Fase única,,4,,,Devonshire Colts,Somerset Trojans,,,,,wo,,,,RSSSF,rsssf:berm01:49,,vitória do Devonshire Colts sem placar conhecido (a página diz só quem venceu)
+2000-01-0016,2000/01,Fase única,,4,,,Devonshire Colts,Somerset Trojans,,,,,vit_m,,,,RSSSF,rsssf:berm01:49,,vitória do Devonshire Colts sem placar conhecido (a página diz só quem venceu)
 2000-01-0017,2000/01,Fase única,,5,,,PHC Zebras,Devonshire Cougars,2,3,,,,,,,RSSSF,rsssf:berm01:52,,data entre 08/12/2000 e 10/12/2000 (a página dá só o intervalo)
 2000-01-0018,2000/01,Fase única,,5,,,Wolves SC,Somerset Trojans,1,2,,,,,,,RSSSF,rsssf:berm01:53,,data entre 08/12/2000 e 10/12/2000 (a página dá só o intervalo)
 2000-01-0019,2000/01,Fase única,,5,,,North Village Community Club,Southampton Rangers,1,0,,,,,,,RSSSF,rsssf:berm01:54,,data entre 08/12/2000 e 10/12/2000 (a página dá só o intervalo)
@@ -354,21 +354,21 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-01-0030,2000/01,Fase única,,8,,,Somerset Trojans,PHC Zebras,2,0,,,,,,,RSSSF,rsssf:berm01:74,,
 2000-01-0031,2000/01,Fase única,,8,,,North Village Community Club,Devonshire Cougars,2,2,,,,,,,RSSSF,rsssf:berm01:75,,
 2000-01-0032,2000/01,Fase única,,8,,,Wolves SC,Dandy Town Hornets,0,5,,,,,,,RSSSF,rsssf:berm01:76,,
-2000-01-0033,2000/01,Fase única,,8,,,Devonshire Colts,Southampton Rangers,,,,,wo,,,,RSSSF,rsssf:berm01:77,,vitória do Devonshire Colts sem placar conhecido (a página diz só quem venceu)
+2000-01-0033,2000/01,Fase única,,8,,,Devonshire Colts,Southampton Rangers,,,,,vit_m,,,,RSSSF,rsssf:berm01:77,,vitória do Devonshire Colts sem placar conhecido (a página diz só quem venceu)
 2000-01-0034,2000/01,Fase única,,9,2001-01-14,,Somerset Trojans,North Village Community Club,1,1,,,,,,,RSSSF,rsssf:berm01:80,,
 2000-01-0035,2000/01,Fase única,,9,2001-01-14,,Devonshire Colts,Devonshire Cougars,2,2,,,,,,,RSSSF,rsssf:berm01:81,,
 2000-01-0036,2000/01,Fase única,,9,2001-01-14,,Dandy Town Hornets,PHC Zebras,3,0,,,,,,,RSSSF,rsssf:berm01:82,,
-2000-01-0037,2000/01,Fase única,,9,2001-01-14,,Southampton Rangers,Wolves SC,,,,,wo,,,,RSSSF,rsssf:berm01:83,,vitória do Wolves SC sem placar conhecido (a página diz só quem venceu)
+2000-01-0037,2000/01,Fase única,,9,2001-01-14,,Southampton Rangers,Wolves SC,,,,,vit_v,,,,RSSSF,rsssf:berm01:83,,vitória do Wolves SC sem placar conhecido (a página diz só quem venceu)
 2000-01-0038,2000/01,Fase única,,10,,,Dandy Town Hornets,Somerset Trojans,3,1,,,,,,,RSSSF,rsssf:berm01:86,,
 2000-01-0039,2000/01,Fase única,,10,,,North Village Community Club,Devonshire Colts,0,3,,,,,,,RSSSF,rsssf:berm01:87,,
 2000-01-0040,2000/01,Fase única,,10,,,PHC Zebras,Wolves SC,,,,,emp,,,,RSSSF,rsssf:berm01:88,,empate sem placar conhecido (a página diz só drw)
-2000-01-0041,2000/01,Fase única,,10,,,Devonshire Cougars,Southampton Rangers,,,,,wo,,,,RSSSF,rsssf:berm01:89,,vitória do Devonshire Cougars sem placar conhecido (a página diz só quem venceu)
+2000-01-0041,2000/01,Fase única,,10,,,Devonshire Cougars,Southampton Rangers,,,,,vit_m,,,,RSSSF,rsssf:berm01:89,,vitória do Devonshire Cougars sem placar conhecido (a página diz só quem venceu)
 2000-01-0042,2000/01,Fase única,,11,,,Wolves SC,North Village Community Club,0,2,,,,,,,RSSSF,rsssf:berm01:92,,
 2000-01-0043,2000/01,Fase única,,11,,,PHC Zebras,Southampton Rangers,2,1,,,,,,,RSSSF,rsssf:berm01:93,,
 2000-01-0044,2000/01,Fase única,,11,,,Devonshire Cougars,Dandy Town Hornets,1,1,,,,,,,RSSSF,rsssf:berm01:94,,
-2000-01-0045,2000/01,Fase única,,11,,,Somerset Trojans,Devonshire Colts,,,,,wo,,,,RSSSF,rsssf:berm01:95,,vitória do Devonshire Colts sem placar conhecido (a página diz só quem venceu)
+2000-01-0045,2000/01,Fase única,,11,,,Somerset Trojans,Devonshire Colts,,,,,vit_v,,,,RSSSF,rsssf:berm01:95,,vitória do Devonshire Colts sem placar conhecido (a página diz só quem venceu)
 2000-01-0046,2000/01,Fase única,,12,2001-02-18,,Dandy Town Hornets,North Village Community Club,0,0,,,,,,,RSSSF,rsssf:berm01:98,,
-2000-01-0047,2000/01,Fase única,,12,2001-02-18,,Southampton Rangers,Somerset Trojans,,,,,wo,,,,RSSSF,rsssf:berm01:99,,vitória do Somerset Trojans sem placar conhecido (a página diz só quem venceu)
+2000-01-0047,2000/01,Fase única,,12,2001-02-18,,Southampton Rangers,Somerset Trojans,,,,,vit_v,,,,RSSSF,rsssf:berm01:99,,vitória do Somerset Trojans sem placar conhecido (a página diz só quem venceu)
 2000-01-0048,2000/01,Fase única,,12,2001-02-18,,Devonshire Colts,PHC Zebras,,,,,emp,,,,RSSSF,rsssf:berm01:100,,empate sem placar conhecido (a página diz só drw)
 2000-01-0049,2000/01,Fase única,,12,2001-02-18,,Wolves SC,Devonshire Cougars,,,,,emp,,,,RSSSF,rsssf:berm01:101,,empate sem placar conhecido (a página diz só drw)
 2000-01-0050,2000/01,Fase única,,13,2001-03-18,,North Village Community Club,Southampton Rangers,4,2,,,,,,,RSSSF,rsssf:berm01:104,,
@@ -385,7 +385,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-02-0004,2001/02,Fase única,,1,,,Devonshire Colts,St. George's Colts,1,0,,,,,,,RSSSF,rsssf:berm02:34,,outubro de 2001 (a página dá só o mês)
 2001-02-0005,2001/02,Fase única,,2,,,PHC Zebras,Wolves SC,3,0,,,,,,,RSSSF,rsssf:berm02:37,,
 2001-02-0006,2001/02,Fase única,,2,,,St. George's Colts,Devonshire Cougars,0,2,,,,,,,RSSSF,rsssf:berm02:38,,
-2001-02-0007,2001/02,Fase única,,2,,,North Village Community Club,Devonshire Colts,,,,,wo,,,,RSSSF,rsssf:berm02:39,,vitória do North Village Community Club sem placar conhecido (a página diz só quem venceu)
+2001-02-0007,2001/02,Fase única,,2,,,North Village Community Club,Devonshire Colts,,,,,vit_m,,,,RSSSF,rsssf:berm02:39,,vitória do North Village Community Club sem placar conhecido (a página diz só quem venceu)
 2001-02-0008,2001/02,Fase única,,2,,,Dandy Town Hornets,Somerset Trojans,0,0,,,,,,,RSSSF,rsssf:berm02:40,,
 2001-02-0009,2001/02,Fase única,,3,,,Devonshire Cougars,Wolves SC,,,,,emp,,,,RSSSF,rsssf:berm02:43,,empate sem placar conhecido (a página diz só drw); inferred
 2001-02-0010,2001/02,Fase única,,3,2002-03-04,,Devonshire Colts,PHC Zebras,0,4,,,,,,,RSSSF,rsssf:berm02:45,,
@@ -396,9 +396,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-02-0015,2001/02,Fase única,,4,,,Somerset Trojans,Wolves SC,0,1,,,,,,,RSSSF,rsssf:berm02:52,,data entre 27/10/2001 e 28/10/2001 (a página dá só o intervalo)
 2001-02-0016,2001/02,Fase única,,4,,,Devonshire Colts,Dandy Town Hornets,2,1,,,,,,,RSSSF,rsssf:berm02:53,,data entre 27/10/2001 e 28/10/2001 (a página dá só o intervalo)
 2001-02-0017,2001/02,Fase única,,5,2001-11-03,,Devonshire Cougars,Somerset Trojans,1,1,,,,,,,RSSSF,rsssf:berm02:57,,
-2001-02-0018,2001/02,Fase única,,5,,,PHC Zebras,North Village Community Club,,,,,wo,,,,RSSSF,rsssf:berm02:59,,vitória do PHC Zebras sem placar conhecido (a página diz só quem venceu)
+2001-02-0018,2001/02,Fase única,,5,,,PHC Zebras,North Village Community Club,,,,,vit_m,,,,RSSSF,rsssf:berm02:59,,vitória do PHC Zebras sem placar conhecido (a página diz só quem venceu)
 2001-02-0019,2001/02,Fase única,,5,,,Devonshire Colts,Wolves SC,2,5,,,,,,,RSSSF,rsssf:berm02:60,,
-2001-02-0020,2001/02,Fase única,,5,,,St. George's Colts,Dandy Town Hornets,,,,,wo,,,,RSSSF,rsssf:berm02:61,,vitória do Dandy Town Hornets sem placar conhecido (a página diz só quem venceu)
+2001-02-0020,2001/02,Fase única,,5,,,St. George's Colts,Dandy Town Hornets,,,,,vit_v,,,,RSSSF,rsssf:berm02:61,,vitória do Dandy Town Hornets sem placar conhecido (a página diz só quem venceu)
 2001-02-0021,2001/02,Fase única,,6,,,Wolves SC,St. George's Colts,2,1,,,,,,,RSSSF,rsssf:berm02:64,,data entre 16/11/2001 e 18/11/2001 (a página dá só o intervalo)
 2001-02-0022,2001/02,Fase única,,6,,,Somerset Trojans,North Village Community Club,3,1,,,,,,,RSSSF,rsssf:berm02:65,,first win for Trojans; data entre 16/11/2001 e 18/11/2001 (a página dá só o intervalo)
 2001-02-0023,2001/02,Fase única,,6,,,Dandy Town Hornets,PHC Zebras,3,2,,,,,,,RSSSF,rsssf:berm02:66,,data entre 16/11/2001 e 18/11/2001 (a página dá só o intervalo)
@@ -406,13 +406,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-02-0025,2001/02,Fase única,,7,,,PHC Zebras,St. George's Colts,2,1,,,,,,,RSSSF,rsssf:berm02:70,,data entre 24/11/2001 e 25/11/2001 (a página dá só o intervalo)
 2001-02-0026,2001/02,Fase única,,7,,,Wolves SC,North Village Community Club,2,3,,,,,,,RSSSF,rsssf:berm02:71,,data entre 24/11/2001 e 25/11/2001 (a página dá só o intervalo)
 2001-02-0027,2001/02,Fase única,,7,,,Devonshire Colts,Somerset Trojans,2,1,,,,,,,RSSSF,rsssf:berm02:72,,data entre 24/11/2001 e 25/11/2001 (a página dá só o intervalo)
-2001-02-0028,2001/02,Fase única,,7,,,Dandy Town Hornets,Devonshire Cougars,,,,,wo,,,,RSSSF,rsssf:berm02:73,,vitória do Devonshire Cougars sem placar conhecido (a página diz só quem venceu); data entre 24/11/2001 e 25/11/2001 (a página dá só o intervalo)
-2001-02-0029,2001/02,Fase única,,8,2001-12-09,,North Village Community Club,Dandy Town Hornets,,,,,wo,,,,RSSSF,rsssf:berm02:77,,vitória do Dandy Town Hornets sem placar conhecido (a página diz só quem venceu)
+2001-02-0028,2001/02,Fase única,,7,,,Dandy Town Hornets,Devonshire Cougars,,,,,vit_v,,,,RSSSF,rsssf:berm02:73,,vitória do Devonshire Cougars sem placar conhecido (a página diz só quem venceu); data entre 24/11/2001 e 25/11/2001 (a página dá só o intervalo)
+2001-02-0029,2001/02,Fase única,,8,2001-12-09,,North Village Community Club,Dandy Town Hornets,,,,,vit_v,,,,RSSSF,rsssf:berm02:77,,vitória do Dandy Town Hornets sem placar conhecido (a página diz só quem venceu)
 2001-02-0030,2001/02,Fase única,,8,2001-12-09,,PHC Zebras,Devonshire Colts,,,,,emp,,,,RSSSF,rsssf:berm02:78,,empate sem placar conhecido (a página diz só drw); inferred
-2001-02-0031,2001/02,Fase única,,8,2001-12-09,,St. George's Colts,Somerset Trojans,,,,,wo,,,,RSSSF,rsssf:berm02:79,,vitória do Somerset Trojans sem placar conhecido (a página diz só quem venceu)
+2001-02-0031,2001/02,Fase única,,8,2001-12-09,,St. George's Colts,Somerset Trojans,,,,,vit_v,,,,RSSSF,rsssf:berm02:79,,vitória do Somerset Trojans sem placar conhecido (a página diz só quem venceu)
 2001-02-0032,2001/02,Fase única,,8,2002-03-04,,Wolves SC,Devonshire Cougars,0,4,,,,,,,RSSSF,rsssf:berm02:81,,
 2001-02-0033,2001/02,Fase única,,9,2002-01-06,,Somerset Trojans,PHC Zebras,3,0,,,,,,,RSSSF,rsssf:berm02:84,,
-2001-02-0034,2001/02,Fase única,,9,2002-01-06,,Devonshire Cougars,North Village Community Club,,,,,wo,,,,RSSSF,rsssf:berm02:85,,vitória do North Village Community Club sem placar conhecido (a página diz só quem venceu)
+2001-02-0034,2001/02,Fase única,,9,2002-01-06,,Devonshire Cougars,North Village Community Club,,,,,vit_v,,,,RSSSF,rsssf:berm02:85,,vitória do North Village Community Club sem placar conhecido (a página diz só quem venceu)
 2001-02-0035,2001/02,Fase única,,9,2002-01-06,,Wolves SC,Dandy Town Hornets,1,2,,,,,,,RSSSF,rsssf:berm02:86,,
 2001-02-0036,2001/02,Fase única,,9,2002-01-06,,Devonshire Colts,St. George's Colts,3,0,,,,,,,RSSSF,rsssf:berm02:87,,
 2001-02-0037,2001/02,Fase única,,10,2002-01-11,,Somerset Trojans,Dandy Town Hornets,0,0,,,,,,,RSSSF,rsssf:berm02:91,,
@@ -1864,7 +1864,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2020-21-0043,2020/21,Fase única,,9,2020-11-22,,North Village Community Club,Somerset Eagles,,,,,abd,,,,RSSSF,rsssf:berm2021:122,,abandonado ou suspenso; não vale na tabela; abandoned at 2-1 in 74' due to unplayable pitch
 2020-21-0044,2020/21,Fase única,,9,2020-11-22,,Devonshire Cougars,Robin Hood FC,0,1,,,,,,,RSSSF,rsssf:berm2021:123,,
 2020-21-0045,2020/21,Fase única,,9,2020-11-22,,Dandy Town Hornets,St. George's Colts,,,,,abd,,,,RSSSF,rsssf:berm2021:124,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 83' due to unplayable pitch
-2020-21-0046,2020/21,Fase única,,10,2020-12-05,,PHC Zebras,North Village Community Club,3,1,,,,,,,RSSSF,rsssf:berm2021:129,,not played
+2020-21-0046,2020/21,Fase única,,10,2020-12-05,,PHC Zebras,North Village Community Club,3,1,,,,,,,RSSSF,rsssf:berm2021:129,,
 2021-22-0001,2021/22,Fase única,,1,2021-10-30,,Dandy Town Hornets,Devonshire Cougars,1,0,,,,,,,RSSSF,rsssf:berm2022:39,,
 2021-22-0002,2021/22,Fase única,,1,2021-10-31,,Devonshire Colts,Somerset Trojans,0,4,,,,,,,RSSSF,rsssf:berm2022:41,,
 2021-22-0003,2021/22,Fase única,,1,2021-10-31,,North Village Community Club,St. George's Colts,3,1,,,,,,,RSSSF,rsssf:berm2022:42,,

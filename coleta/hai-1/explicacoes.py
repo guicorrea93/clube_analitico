@@ -12,13 +12,11 @@ EXTRAS: dict[str, list[dict]] = {}
 CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {}
 CORRIGE: dict[tuple[str, str], dict] = {
     # RC5-161: 2ª final de 2020/21 abandonada com 1-1; o 0-3 dado em 15/01 foi desfeito ("awarded 0-3 on Jan 15 but that
-    # decision was revoked on Feb 6 and a replay ordered", haiti2021 l.331-335): não é decidido fora de campo, e o replay de
-    # 24/02 é o jogo que vale
-    ("2020/21 Ouverture", "haiti2021:336"): {"gm_of": None, "gv_of": None,
-                                             "motivo": "o 0-3 dado ao Violette foi revogado e o jogo repetido em 24/02: fica só "
-                                                       "como abandonado (sem o rótulo de decidido fora de campo)"},
-    ("2020/21 Ouverture", "haiti2021:340"): {"extra": {"obs": "jogo repetido (o primeiro, de 10/01, foi abandonado com 1-1; o "
-                                                              "0-3 dado ao Violette foi revogado)"},
+    # decision was revoked on Feb 6 and a replay ordered", haiti2021 l.331-335): não é decidido fora de campo (agora pela
+    # regra comum, rsssf_concacaf.oficial, RC5-208), e o replay de 24/02 é o jogo que vale; o comum já põe "jogo repetido
+    # (o primeiro foi suspenso)" no replay, e a nota daqui só o completa
+    ("2020/21 Ouverture", "haiti2021:340"): {"extra": {"obs": "o primeiro, de 10/01, foi abandonado com 1-1; o 0-3 dado ao "
+                                                              "Violette foi revogado"},
                                              "motivo": "replay da 2ª final (\"Second Leg Replay [Feb 24 ...]\")"},
 }
 TABELAS_FORA: dict[tuple[str, str], str] = {}

@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 310 (285 com placar); **gols:** 1150; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 22; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 54 edições; **tabelas publicadas guardadas para conferência:** 108 linhas.
-- **No banco:** ainda não; **último commit do pacote:** fb33efef6.
+- **No banco:** ainda não; **último commit do pacote:** cfdf9236b.
 - **Observação da competição:** Liga do lado francês da ilha de São Martinho (Saint-Martin; Première Division, depois "Ligue") de 1970 a 2024/25, uma edição por título da lista de campeões da RSSSF (52 títulos de 1970/71 a 2024/25), mais 1970 (campeão desconhecido) e 2018/19 (interrompida, com o Junior Stars campeão declarado: D-225). 2017/18 (furacões Irma e Maria) e 2019/20 não foram disputadas. A liga de Saint-Barthélemy, a outra ilha da coletividade, é outra e fica de fora. Até 2008/09 quase só o campeão; de 1999/00 em diante as tabelas e parte dos jogos das páginas da RSSSF (completos em 2013/14, 2015/16, 2016/17 e na fase regular de 2020/21).
 
 ## 2. Edições, fontes e regras
@@ -430,12 +430,6 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - 2018/19: o Junior Stars é o campeão declarado, sem vice (D-225 A; Le Pélican, 03/12/2019), e a liga tem 53 títulos no pacote. 2015/16: o FC Concordia x Orléans Attackers que a página põe em duas rodadas fica duas vezes (DOBROS_OK). Os "drw" de 2010/11 e 2011/12 entram como empate sem placar conhecido. Os artilheiros de 2010/11 saíram (uma fonte só, D-75).
 - Consertos e escolhas explicados no relatório: a tabela de confrontos simétrica do quadrangular de 1999/00 (só a metade de cima, sem mando; o W.O. duplo de Jah Rebels x Orléans Attackers como não disputado); os dois "annulled?" de 2011/12 anulados (o FC Concordia terminou invicto); o "possibly annulled" de 2020/21 valendo (a tabela conta o jogo); 2009/10 e 2012/13 sem vice (tabelas da 6ª e da 3ª rodada); a linha do United Stars em 2018/19, que não fecha com os jogos.
 - Fora: a liga de Saint-Barthélemy, a Division d'Excellence (com Sint Maarten e Saint-Barthélemy), a Ligue du Nord 2008/09, as copas e a Rencontre des Champions 2023. A ESPN não cobre a liga; no ogol a liga é /competicao/liga-sao-martinho-franca/2869 (48 edições, as antigas só com o campeão, quase sem escudos), só para os escudos.
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/smn-1.md`):
-
-- SMN1-001 (alta) A campeões (edição abandonada) — 2018/19: Le Pélican (03/12/2019, sobre a Sxm Unity Champions League): "Les équipes engagées Saint-Martin : Junior Stars (Champion 2018/2019)"; a Wikipédia en lista o Junior Stars em 2018–19 com essa referência; a RSSSF diz que al
-- SMN1-002 (media) E homônimos (D-35) — 1970: Sem espaço e caixa (D-35) é igual ao "Pan Am" de Aruba (aru-1, 1933/34) | SUGESTÃO: "Panam (Saint-Martin)" (e "Pan Am (Aruba)", ARU1-003); fonte: revisao/SMN1/homonimos.txt; mexer em: coleta/smn-1/clubes_smn.py
-- SMN1-003 (baixa) C jogos (jogo em dobro) — 2015/16: frant2016 l.1040-1041 ("Round 5 ... [Mar 19] Concordia 3-0 Attackers") e l.1078-1079 ("Round 10 [Mar 19] Concordia awd Attackers [awarded 3-0, Attackers forfeited]"); os dois com o Concordia em casa num turno e returno: 
 
 ## 10. Arquivos e comandos
 

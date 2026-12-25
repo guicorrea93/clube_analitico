@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 1035 (1013 com placar); **gols:** 4545; **gols com autor:** 618 (14%); **cartões:** 0.
 - **Clubes:** 18; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 16 edições; **tabelas publicadas guardadas para conferência:** 172 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 56be6d253.
+- **No banco:** ainda não; **último commit do pacote:** cfdf9236b.
 - **Observação da competição:** Liga nacional das Ilhas Virgens Britânicas (Tortola e Virgin Gorda juntas) de 2009/10 a 2025/26, uma edição por título da lista de campeões da RSSSF (16 títulos; 2018/19 não foi disputado), com os torneios de 9 por lado de 2014/15 e 2015/16, que a lista põe na liga nacional. As ligas de Tortola (1968-2005) e de Virgin Gorda (1996-2008) ficam de fora. 2009/10, 2011/12, 2013/14 e os de 9 por lado com parte dos jogos; as outras temporadas com todos os jogos das páginas da RSSSF.
 
 ## 2. Edições, fontes e regras
@@ -291,11 +291,6 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - Autores dos gols só onde a página dá (618 gols com autor de 4.555): faltam quase todos de 2024/25 e 2025/26. Também faltam hora, estádio e cartões.
 - Identidades: Wolues FC em Road Town, Tortola (o "[from Tortola]" das páginas e a Wikipédia en contra a lista, VGB1-001); a ligação com o antigo VP Wolves de Tortola continua sem fonte. A confirmar: Panthers FC = HBA Panthers = Police Panthers (a lista junta, as páginas não dizem). 2015/16: o "drw" Ballstarz x Sugar Boys entra como empate sem placar conhecido.
 - Ficam fora do escopo A: a liga de Tortola (1968-2005, 27 títulos conhecidos e 2 abandonados) e a de Virgin Gorda (1996-2008). O ogol tem 2009/10 a 2025/26 (pelo menu da /edicao/bvifa-national-league-2026-27/228095), baixado só para os escudos (data/cache/ogol-vgb-1/), não para os jogos; o Rhe Vibe CT105 do ogol (2022/23) é o Positive FC (VGB1-002: os 19 jogos têm os mesmos adversários e placares).
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/vgb-1.md`):
-
-- VGB1-001 (baixa) E clubes (ilha) — 2009/10 a 2025/26: Wikipédia en (Wolues FC): "club based in Road Town" (Tortola) | SUGESTÃO: ilha Tortola, cidade Road Town (duas fontes contra uma); se é o antigo VP Wolves continua sem fonte; fonte: https://en.wikipedia.org/wiki/Wolues_F
-- VGB1-002 (baixa) E escudos (nome do ogol) — 2022/23: ogol 2022/23 (edição 184127): o "Rhe Vibe CT105" tem 17 jogos com as mesmas datas, adversários e placares do Positive FC | SUGESTÃO: "ogol:Rhe Vibe CT105:2022" nos nomes_fonte do Positive FC; fonte: data/cache/ogol-vgb-1
 
 ## 10. Arquivos e comandos
 

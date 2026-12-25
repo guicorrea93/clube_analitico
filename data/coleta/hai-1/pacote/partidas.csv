@@ -363,7 +363,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-ouverture-0073,2003 Ouverture,Primeira fase,,9,2003-04-02,,Zénith,Victory,2,1,,,,,,,RSSSF,rsssf:haiti03:158,,
 2003-ouverture-0074,2003 Ouverture,Primeira fase,,9,2003-04-03,,Racing Club Haïtien,AS Capoise,1,1,,,,,,,RSSSF,rsssf:haiti03:160,,
 2003-ouverture-0075,2003 Ouverture,Primeira fase,,10,2003-04-04,,Don Bosco,Tempête,3,0,,,,,,,RSSSF,rsssf:haiti03:164,,
-2003-ouverture-0076,2003 Ouverture,Primeira fase,,10,2003-04-05,,AS Capoise,Cavaly,,,,,n/p,,,,RSSSF,rsssf:haiti03:166,,"decidido fora de campo; não disputado; a ESPN registra 3-0; awarded 3-0 as Cavaly did not show, assuming they had been granted a postponement; Capoise did not know; award later annulled"
+2003-ouverture-0076,2003 Ouverture,Primeira fase,,10,2003-04-05,,AS Capoise,Cavaly,,,,,n/p,,,,RSSSF,rsssf:haiti03:166,,"awarded 3-0 as Cavaly did not show, assuming they had been granted a postponement; Capoise did not know; award later annulled"
 2003-ouverture-0077,2003 Ouverture,Primeira fase,,10,2003-04-05,,Carioca,Zénith,1,1,,,,,,,RSSSF,rsssf:haiti03:167,,
 2003-ouverture-0078,2003 Ouverture,Primeira fase,,10,2003-04-06,,Valencia de Léogâne,Roulado,0,0,,,,,,,RSSSF,rsssf:haiti03:169,,
 2003-ouverture-0079,2003 Ouverture,Primeira fase,,10,2003-04-06,,FICA,Violette,1,0,,,,,,,RSSSF,rsssf:haiti03:170,,
@@ -3769,7 +3769,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2019-cloture-0035,2019 Clôture,Fase única,,5,2019-09-22,,Triomphe,Cosmopolites,2,1,,,,,,,RSSSF,rsssf:haiti2019:382,,
 2019-cloture-0036,2019 Clôture,Fase única,,5,2019-09-22,,AS Mirebalais,América des Cayes,3,0,,,,,,,RSSSF,rsssf:haiti2019:383,,
 2019-cloture-0037,2019 Clôture,Fase única,,5,2019-09-22,,Real Hope,FICA,1,1,,,,,,,RSSSF,rsssf:haiti2019:384,,
-2019-cloture-0038,2019 Clôture,Fase única,,5,2019-09-22,,Baltimore,Arcahaie,0,0,,,,,,,RSSSF,rsssf:haiti2019:385,tba,
+2019-cloture-0038,2019 Clôture,Fase única,,5,2019-09-22,,Baltimore,Arcahaie,0,0,,,,,,,RSSSF,rsssf:haiti2019:385,,
 2020-ouverture-0001,2020 Ouverture,Fase única,,1,2020-02-29,,Cosmopolites,Cavaly,0,2,,,,,,,RSSSF,rsssf:haiti2020:51,,
 2020-ouverture-0002,2020 Ouverture,Fase única,,1,2020-03-01,,Triomphe,Real Hope,0,1,,,,,,,RSSSF,rsssf:haiti2020:53,,
 2020-ouverture-0003,2020 Ouverture,Fase única,,1,2020-03-01,,Ouanaminthe,AS Capoise,1,0,,,,,,,RSSSF,rsssf:haiti2020:54,,
@@ -3969,14 +3969,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2020-21-ouverture-0161,2020/21 Ouverture,Semifinal,,,2021-01-03,,Baltimore,Violette,0,1,,,,,,,RSSSF,rsssf:haiti2021:328,,
 2020-21-ouverture-0162,2020/21 Ouverture,Final,,,2021-01-06,,Violette,Arcahaie,2,1,,,,,,,RSSSF,rsssf:haiti2021:333,,
 2020-21-ouverture-0163,2020/21 Ouverture,Final,,,2021-01-10,,Arcahaie,Violette,,,,,abd,,,,RSSSF,rsssf:haiti2021:336,,abandonado ou suspenso; não vale na tabela; abandoned at 1-1 in 28' due to crowd trouble; awarded 0-3 on Jan 15 but that decision was revoked on Feb 6 and a replay ordered
-2020-21-ouverture-0164,2020/21 Ouverture,Final,,,2021-02-24,,Arcahaie,Violette,0,1,,,,,,,RSSSF,rsssf:haiti2021:340,,"jogo repetido (o primeiro, de 10/01, foi abandonado com 1-1; o 0-3 dado ao Violette foi revogado)"
+2020-21-ouverture-0164,2020/21 Ouverture,Final,,,2021-02-24,,Arcahaie,Violette,0,1,,,,,,,RSSSF,rsssf:haiti2021:340,,"jogo repetido (o primeiro foi suspenso); o primeiro, de 10/01, foi abandonado com 1-1; o 0-3 dado ao Violette foi revogado"
 2020-21-cloture-0001,2020/21 Clôture,Fase única,,1,2021-04-04,,Triomphe,Racing des Gonaïves,0,0,,,,,,,RSSSF,rsssf:haiti2021:374,,
 2020-21-cloture-0002,2020/21 Clôture,Fase única,,1,2021-04-04,,Ouanaminthe,Cavaly,0,0,,,,,,,RSSSF,rsssf:haiti2021:375,,
 2020-21-cloture-0003,2020/21 Clôture,Fase única,,1,2021-04-04,,FICA,Tempête,0,0,,,,,,,RSSSF,rsssf:haiti2021:376,,
 2020-21-cloture-0004,2020/21 Clôture,Fase única,,1,2021-05-19,,Violette,AS Capoise,1,0,,,,,,,RSSSF,rsssf:haiti2021:378,,
 2020-21-cloture-0005,2020/21 Clôture,Fase única,,1,2021-05-19,,Real Hope,AS Mirebalais,0,1,,,,,,,RSSSF,rsssf:haiti2021:379,,
 2020-21-cloture-0006,2020/21 Clôture,Fase única,,1,2021-05-20,,Baltimore,América des Cayes,3,1,,,,,,,RSSSF,rsssf:haiti2021:381,,
-2020-21-cloture-0007,2020/21 Clôture,Fase única,,1,2021-05-20,,Juventus des Cayes,US Rivartibonitienne,1,2,,,,,,,RSSSF,rsssf:haiti2021:382,tba,
+2020-21-cloture-0007,2020/21 Clôture,Fase única,,1,2021-05-20,,Juventus des Cayes,US Rivartibonitienne,1,2,,,,,,,RSSSF,rsssf:haiti2021:382,,
 2020-21-cloture-0008,2020/21 Clôture,Fase única,,2,2021-04-17,,Cosmopolites,FICA,0,3,,,,,,,RSSSF,rsssf:haiti2021:389,,
 2020-21-cloture-0009,2020/21 Clôture,Fase única,,2,2021-04-18,,Racing Club Haïtien,Ouanaminthe,0,2,,,,,,,RSSSF,rsssf:haiti2021:391,,
 2020-21-cloture-0010,2020/21 Clôture,Fase única,,2,2021-04-18,,AS Capoise,Baltimore,1,0,,,,,,,RSSSF,rsssf:haiti2021:392,,
@@ -4018,7 +4018,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2020-21-cloture-0046,2020/21 Clôture,Fase única,,6,2021-05-13,,Racing des Gonaïves,Violette,2,0,,,,,,,RSSSF,rsssf:haiti2021:447,,
 2020-21-cloture-0047,2020/21 Clôture,Fase única,,6,2021-05-13,,Racing Club Haïtien,Real Hope,4,0,,,,,,,RSSSF,rsssf:haiti2021:448,,
 2020-21-cloture-0048,2020/21 Clôture,Fase única,,6,2021-05-13,,FICA,Arcahaie,0,0,,,,,,,RSSSF,rsssf:haiti2021:449,,
-2020-21-cloture-0049,2020/21 Clôture,Fase única,,6,2021-05-13,,Tempête,Ouanaminthe,2,0,,,,,,,RSSSF,rsssf:haiti2021:450,tba,
+2020-21-cloture-0049,2020/21 Clôture,Fase única,,6,2021-05-13,,Tempête,Ouanaminthe,2,0,,,,,,,RSSSF,rsssf:haiti2021:450,,
 2020-21-cloture-0050,2020/21 Clôture,Fase única,,7,2021-04-28,,Cavaly,AS Mirebalais,1,1,,,,,,,RSSSF,rsssf:haiti2021:457,,
 2020-21-cloture-0051,2020/21 Clôture,Fase única,,7,2021-04-28,,Don Bosco,Juventus des Cayes,2,1,,,,,,,RSSSF,rsssf:haiti2021:458,,
 2020-21-cloture-0052,2020/21 Clôture,Fase única,,7,2021-05-15,,AS Capoise,Cosmopolites,2,0,,,,,,,RSSSF,rsssf:haiti2021:460,,
@@ -4034,7 +4034,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2020-21-cloture-0062,2020/21 Clôture,Fase única,,8,2021-05-23,,Racing Club Haïtien,AS Mirebalais,1,1,,,,,,,RSSSF,rsssf:haiti2021:474,,
 2020-21-cloture-0063,2020/21 Clôture,Fase única,,8,2021-05-23,,FICA,Violette,0,0,,,,,,,RSSSF,rsssf:haiti2021:475,,
 2020-21-cloture-0064,2020/21 Clôture,Fase única,,8,2021-05-23,,Tempête,Baltimore,1,1,,,,,,,RSSSF,rsssf:haiti2021:476,,
-2020-21-cloture-0065,2020/21 Clôture,Fase única,,8,2021-05-26,,US Rivartibonitienne,Don Bosco,0,0,,,,,,,RSSSF,rsssf:haiti2021:478,tba,
+2020-21-cloture-0065,2020/21 Clôture,Fase única,,8,2021-05-26,,US Rivartibonitienne,Don Bosco,0,0,,,,,,,RSSSF,rsssf:haiti2021:478,,
 2020-21-cloture-0066,2020/21 Clôture,Fase única,,9,2021-05-29,,Real Hope,US Rivartibonitienne,1,2,,,,,,,RSSSF,rsssf:haiti2021:485,,
 2020-21-cloture-0067,2020/21 Clôture,Fase única,,9,2021-05-30,,AS Mirebalais,Cosmopolites,1,1,,,,,,,RSSSF,rsssf:haiti2021:487,,
 2020-21-cloture-0068,2020/21 Clôture,Fase única,,9,2021-05-30,,América des Cayes,Racing des Gonaïves,4,0,,,,,,,RSSSF,rsssf:haiti2021:488,,
@@ -4159,8 +4159,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2025-special-0048,2025 Spécial,Primeira fase,Groupe D (Sud),,2025-05-17,,América des Cayes,Juventus des Cayes,0,2,,,,,,,RSSSF,rsssf:haiti2025:126,,
 2025-special-0049,2025 Spécial,Fase final,,1,2025-05-22,,América des Cayes,Don Bosco,1,1,,,,,,,RSSSF,rsssf:haiti2025:179,,
 2025-special-0050,2025 Spécial,Fase final,,1,2025-05-22,,Juventus des Cayes,Violette,1,0,,,,,,,RSSSF,rsssf:haiti2025:180,,
-2025-special-0051,2025 Spécial,Fase final,,1,2025-05-23,,AS Capoise,Tempête,,,,,n/p,,,,RSSSF,rsssf:haiti2025:182,,"decidido fora de campo; não disputado; a ESPN registra 3-0; Tempête dns, awarded 3-0 but annulled after round 2"
-2025-special-0052,2025 Spécial,Fase final,,1,2025-05-23,,FICA,Baltimore,,,,,n/p,,,,RSSSF,rsssf:haiti2025:183,,"decidido fora de campo; não disputado; a ESPN registra 3-0; Baltimore dns, awarded 3-0 but annulled after round 2"
+2025-special-0051,2025 Spécial,Fase final,,1,2025-05-23,,AS Capoise,Tempête,,,,,n/p,,,,RSSSF,rsssf:haiti2025:182,,"Tempête dns, awarded 3-0 but annulled after round 2"
+2025-special-0052,2025 Spécial,Fase final,,1,2025-05-23,,FICA,Baltimore,,,,,n/p,,,,RSSSF,rsssf:haiti2025:183,,"Baltimore dns, awarded 3-0 but annulled after round 2"
 2025-special-0053,2025 Spécial,Fase final,,2,2025-05-25,,América des Cayes,Juventus des Cayes,1,1,,,,,,,RSSSF,rsssf:haiti2025:186,,
 2025-special-0054,2025 Spécial,Fase final,,2,2025-05-25,,AS Capoise,FICA,1,1,,,,,,,RSSSF,rsssf:haiti2025:187,,
 2025-special-0055,2025 Spécial,Fase final,,2,2025-05-25,,Tempête,Baltimore,,,,,n/p,,,,RSSSF,rsssf:haiti2025:188,,

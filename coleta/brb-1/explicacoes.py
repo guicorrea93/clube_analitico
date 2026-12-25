@@ -13,6 +13,9 @@ from __future__ import annotations
 
 EXTRAS: dict[str, list[dict]] = {}
 CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
+    # BRB1-013: os dois autores sem o ";" entre os lados; a própria página da temporada os separa (barb2010.html, linha 111: Karl
+    # Cole pelo Paradise; linha 113: Carlos Ward pelo Silver Sands)
+    ("barb2010", 65): ("[Karl Cole 51, Carlos Ward 90+2]", "[Karl Cole 51; Carlos Ward 90+2]", "autores de cada lado (BRB1-013)"),
     # 2007: a linha de uma nota ("Tudor Bridge fielded a suspended player in a 1-1 draw with") era lida como jogo
     ("barb07", 314): ("in a 1-1 draw with", "in a 1 to 1 draw with", "nota lida como jogo"),
     # 2000 ("Postponed matches [May]") e 2004 ("Inferred Results [dates and home/away unknown; ...]"): os jogos sem data herdavam

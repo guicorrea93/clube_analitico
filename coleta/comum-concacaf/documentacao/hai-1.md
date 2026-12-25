@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 ## 1. O que temos
 
 - **Edições:** 70, de 1932/33 a 2025/26 Clôture; 29 sem jogos.
-- **Jogos:** 4241 (4184 com placar); **gols:** 7500; **gols com autor:** 996 (13%); **cartões:** 0.
+- **Jogos:** 4241 (4184 com placar); **gols:** 7500; **gols com autor:** 995 (13%); **cartões:** 0.
 - **Clubes:** 53; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 70 edições; **tabelas publicadas guardadas para conferência:** 669 linhas.
-- **No banco:** sim; **último commit do pacote:** 56be6d253.
+- **No banco:** sim; **último commit do pacote:** cfdf9236b.
 - **Observação da competição:** Coupe Vincent (1932/33 a 1971, o campeonato nacional entre os campeões regionais) e Championnat National (1987/88 a 2025/26, com os torneios de cada ano como edições à parte), como a lista da RSSSF. Ficam fora o Championnat de Port-au-Prince (liga da capital), o Trophée des Champions e o Super Huit.
 
 ## 2. Edições, fontes e regras
@@ -64,7 +64,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1990s | 8 | 36 | 72% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 17 | 1751 | 97% | 0% | 100% | 0% | 0% | 0% | 24% | 0.0 |
 | 2010s | 18 | 1966 | 100% | 0% | 96% | 0% | 0% | 0% | 7% | 0.0 |
-| 2020s | 7 | 470 | 100% | 0% | 87% | 0% | 0% | 0% | 1% | 0.0 |
+| 2020s | 7 | 470 | 100% | 0% | 87% | 0% | 0% | 0% | 0% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na CONCACAF: nenhuma fonte em lote tem.
 
@@ -360,10 +360,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/hai-1/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 2)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 1)
 
-- **2020/21 Ouverture · haiti2021:336:** [placar oficial None-None] o 0-3 dado ao Violette foi revogado e o jogo repetido em 24/02: fica só como abandonado (sem o rótulo de decidido fora de campo)
-- **2020/21 Ouverture · haiti2021:340:** [extra = {'obs': 'jogo repetido (o primeiro, de 10/01, foi abandonado com 1-1; o 0-3 dado ao Violette foi revogado)'}] replay da 2ª final ("Second Leg Replay [Feb 24 ...]")
+- **2020/21 Ouverture · haiti2021:340:** [extra = {'obs': 'o primeiro, de 10/01, foi abandonado com 1-1; o 0-3 dado ao Violette foi revogado'}] replay da 2ª final ("Second Leg Replay [Feb 24 ...]")
 
 ### Divergências entre fontes já explicadas (`EXPLICACOES`, 7)
 
@@ -410,6 +409,10 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - O Championnat de Port-au-Prince (1912-1989) fora do hai-1: liga da capital (regional), fase 4.
 - 2020/21 Ouverture: na final, a 2ª partida (10/01) foi abandonada com 1-1 e o 0-3 dado ao Violette foi revogado; vale o replay de 24/02 (Arcahaie 0-1 Violette).
 - A ESPN não cobre a liga do Haiti.
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/hai-1.md`):
+
+- RC5-208 (baixa) G rótulo 'decidido fora de campo' em decisão desfeita (resto do RC5-161) — hai-1 2003 Ouverture, 2025 Spécial; atg-1 2000/01: RC5-161 pediu tirar o rótulo quando a nota desfaz a decisão (revoked/annulled/overturned) no oficial() comum; a coleta fez só os 2 jogos citados, por CORRIGE na hai-1 e na sur-1 (recado seção 4: 'consertos que ficaram na
 
 ## 10. Arquivos e comandos
 

@@ -159,7 +159,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1975-0001,1975,Semifinal,,,1975-10-11,,Bubali,Racing Club Aruba,2,0,,,,,,,RSSSF,rsssf:nedant75:198,,
 1975-0002,1975,Semifinal,,,1975-10-14,,Dakota,S.C.A.,0,0,,,,,,,RSSSF,rsssf:nedant75:200,,
 1975-0003,1975,Semifinal,,,1975-10-18,,Racing Club Aruba,Bubali,1,0,,,,,,,RSSSF,rsssf:nedant75:204,,
-1975-0004,1975,Semifinal,,,1975-10-21,,S.C.A.,Dakota,,,,,wo,,,,RSSSF,rsssf:nedant75:206,,vitória do S.C.A. sem placar conhecido (a página diz só quem venceu)
+1975-0004,1975,Semifinal,,,1975-10-21,,S.C.A.,Dakota,,,,,vit_m,,,,RSSSF,rsssf:nedant75:206,,vitória do S.C.A. sem placar conhecido (a página diz só quem venceu)
 1975-0005,1975,Semifinal,,,1975-10-25,,Bubali,Racing Club Aruba,1,1,,,,,,,RSSSF,rsssf:nedant75:209,,aet
 1975-0006,1975,Final,,,1975-11-04,,Bubali,S.C.A.,2,0,,,,,,,RSSSF,rsssf:nedant75:216,,
 1975-0007,1975,Final,,,1975-11-08,,S.C.A.,Bubali,0,0,,,,,,,RSSSF,rsssf:nedant75:219,,
@@ -205,8 +205,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1984-0008,1984,Fase final,,,1984-12-02,,Racing Club Aruba,Dakota,1,1,,,,,,,RSSSF,rsssf:nedant84:71,,
 1984-0009,1984,Fase final,,,1984-12-04,,San Luis Deportivo,Dakota,2,1,,,,,,,RSSSF,rsssf:nedant84:73,,
 1984-0010,1984,Fase final,,,1984-12-06,,Racing Club Aruba,Estrella (Aruba),0,2,,,,,,,RSSSF,rsssf:nedant84:75,,
-1984-0011,1984,Fase final,,,1984-12-08,,Estrella (Aruba),Dakota,,,,,wo,,,,RSSSF,rsssf:nedant84:77,,vitória do Dakota sem placar conhecido (a página diz só quem venceu)
-1984-0012,1984,Fase final,,,1984-12-09,,San Luis Deportivo,Racing Club Aruba,,,,,wo,,,,RSSSF,rsssf:nedant84:79,,vitória do San Luis Deportivo sem placar conhecido (a página diz só quem venceu)
+1984-0011,1984,Fase final,,,1984-12-08,,Estrella (Aruba),Dakota,,,,,vit_v,,,,RSSSF,rsssf:nedant84:77,,vitória do Dakota sem placar conhecido (a página diz só quem venceu)
+1984-0012,1984,Fase final,,,1984-12-09,,San Luis Deportivo,Racing Club Aruba,,,,,vit_m,,,,RSSSF,rsssf:nedant84:79,,vitória do San Luis Deportivo sem placar conhecido (a página diz só quem venceu)
 1984-0013,1984,Final,,,1984-12-11,,San Luis Deportivo,Dakota,1,0,,,,,,,RSSSF,rsssf:nedant84:92,,
 1985-0001,1985,Primeira fase,,1,1985-04-27,,San Luis Deportivo,Universal (Aruba),2,2,,,,,,,RSSSF,rsssf:aruba85:27,,
 1985-0002,1985,Primeira fase,,1,1985-04-28,,Bubali,Dakota,2,1,,,,,,,RSSSF,rsssf:aruba85:29,,
@@ -277,7 +277,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1990-0012,1990,Fase final,,1,,,Jong San Nicolas,Jong Aruba,5,1,,,,,,,RSSSF,rsssf:aruba90:80,,data entre 01/09/1990 e 02/09/1990 (a página dá só o intervalo)
 1990-0013,1990,Fase final,,2,,,Estrella (Aruba),Jong San Nicolas,1,0,,,,,,,RSSSF,rsssf:aruba90:83,,data entre 08/09/1990 e 09/09/1990 (a página dá só o intervalo)
 1990-0014,1990,Fase final,,2,,,CD Rooi Afo,Jong Aruba,3,1,,,,,,,RSSSF,rsssf:aruba90:84,,data entre 08/09/1990 e 09/09/1990 (a página dá só o intervalo)
-1990-0015,1990,Fase final,,3,,,Estrella (Aruba),Jong Aruba,,,,,wo,,,,RSSSF,rsssf:aruba90:87,,vitória do Jong Aruba sem placar conhecido (a página diz só quem venceu)
+1990-0015,1990,Fase final,,3,,,Estrella (Aruba),Jong Aruba,,,,,vit_v,,,,RSSSF,rsssf:aruba90:87,,vitória do Jong Aruba sem placar conhecido (a página diz só quem venceu)
 1990-0016,1990,Fase final,,4,,,Jong San Nicolas,Jong Aruba,2,1,,,,,,,RSSSF,rsssf:aruba90:91,,
 1990-0017,1990,Fase final,,4,,,Estrella (Aruba),CD Rooi Afo,,,,,abd,,,,RSSSF,rsssf:aruba90:92,,abandonado ou suspenso; não vale na tabela; abandoned at 2-1 in 72' due to fighting
 1990-0018,1990,Fase final,,5,1990-09-25,,Jong Aruba,CD Rooi Afo,2,1,,,,,,,RSSSF,rsssf:aruba90:104,,
@@ -304,7 +304,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1991-0018,1991,Fase única,,,1991-10-05,,Dakota,Brazil Juniors,3,1,,,,,,,RSSSF,rsssf:aruba91:70,,
 1991-0019,1991,Fase única,,,1991-10-06,,San Luis Deportivo,CD Rooi Afo,4,0,,,,,,,RSSSF,rsssf:aruba91:72,,
 1991-0020,1991,Fase única,,,1991-10-08,,Dakota,SV Arsenal (Aruba),1,0,,,,,,,RSSSF,rsssf:aruba91:74,,
-1991-0021,1991,Fase única,,,1991-10-13,,La Fama,Jong San Nicolas,,,,,wo,,,,RSSSF,rsssf:aruba91:76,,vitória do La Fama sem placar conhecido (a página diz só quem venceu)
+1991-0021,1991,Fase única,,,1991-10-13,,La Fama,Jong San Nicolas,,,,,vit_m,,,,RSSSF,rsssf:aruba91:76,,vitória do La Fama sem placar conhecido (a página diz só quem venceu)
 1991-0022,1991,Fase única,,,1991-10-15,,Dakota,San Luis Deportivo,1,0,,,,,,,RSSSF,rsssf:aruba91:78,,
 1991-0023,1991,Fase única,,,1991-10-23,,CD Rooi Afo,Estrella (Aruba),1,0,,,,,,,RSSSF,rsssf:aruba91:80,,
 1991-0024,1991,Fase única,,,1991-10-29,,Dakota,Estrella (Aruba),2,1,,,,,,,RSSSF,rsssf:aruba91:82,,
@@ -327,7 +327,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-0004,1998,Fase final,,,,,Estrella (Aruba),Racing Club Aruba,2,0,,,,,,,RSSSF,rsssf:aruba98:23,,
 1998-0005,1998,Fase final,,,,,Deportivo Nacional (Aruba),Estrella (Aruba),1,0,,,,,,,RSSSF,rsssf:aruba98:24,,
 1998-0006,1998,Fase final,,,,,Estrella (Aruba),Racing Club Aruba,2,1,,,,,,,RSSSF,rsssf:aruba98:25,,
-1998-0007,1998,Fase final,,,,,Estrella (Aruba),Dakota,,,,,wo,,,,RSSSF,rsssf:aruba98:27,,vitória do Dakota sem placar conhecido (a página diz só quem venceu)
+1998-0007,1998,Fase final,,,,,Estrella (Aruba),Dakota,,,,,vit_v,,,,RSSSF,rsssf:aruba98:27,,vitória do Dakota sem placar conhecido (a página diz só quem venceu)
 1998-0008,1998,Fase final,,,,,Deportivo Nacional (Aruba),Dakota,,,,,emp,,,,RSSSF,rsssf:aruba98:28,,empate sem placar conhecido (a página diz só drw)
 1998-0009,1998,Fase final,,,,,Dakota,Racing Club Aruba,,,,,emp,,,,RSSSF,rsssf:aruba98:29,,empate sem placar conhecido (a página diz só drw)
 1998-0010,1998,Fase final,,,,,Deportivo Nacional (Aruba),Racing Club Aruba,,,,,emp,,,,RSSSF,rsssf:aruba98:30,,empate sem placar conhecido (a página diz só drw)
@@ -339,8 +339,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-0003,1999,Primeira fase,,,,,Racing Club Aruba,Deportivo Nacional (Aruba),4,1,,,,,,,RSSSF,rsssf:aruba99:18,,
 1999-0004,1999,Primeira fase,,,,,Deportivo Nacional (Aruba),Juventud Tanki Leendert,2,1,,,,,,,RSSSF,rsssf:aruba99:19,,
 1999-0005,1999,Primeira fase,,,,,Racing Club Aruba,Sportboys (Aruba),8,0,,,,,,,RSSSF,rsssf:aruba99:20,,
-1999-0006,1999,Primeira fase,,,,,Independiente Caravel,Estrella (Aruba),,,,,wo,,,,RSSSF,rsssf:aruba99:21,,vitória do Estrella (Aruba) sem placar conhecido (a página diz só quem venceu)
-1999-0007,1999,Primeira fase,,,,,Dakota,Estrella (Aruba),,,,,wo,,,,RSSSF,rsssf:aruba99:22,,vitória do Dakota sem placar conhecido (a página diz só quem venceu)
+1999-0006,1999,Primeira fase,,,,,Independiente Caravel,Estrella (Aruba),,,,,vit_v,,,,RSSSF,rsssf:aruba99:21,,vitória do Estrella (Aruba) sem placar conhecido (a página diz só quem venceu)
+1999-0007,1999,Primeira fase,,,,,Dakota,Estrella (Aruba),,,,,vit_m,,,,RSSSF,rsssf:aruba99:22,,vitória do Dakota sem placar conhecido (a página diz só quem venceu)
 1999-0008,1999,Primeira fase,,,1999-06-08,,Racing Club Aruba,Independiente Caravel,0,0,,,,,,,RSSSF,rsssf:aruba99:25,,
 1999-0009,1999,Primeira fase,,,,,Independiente Caravel,Racing Club Aruba,1,1,,,,,,,RSSSF,rsssf:aruba99:28,,
 1999-0010,1999,Primeira fase,,,,,Estrella (Aruba),Sportboys (Aruba),4,1,,,,,,,RSSSF,rsssf:aruba99:33,,
@@ -355,9 +355,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-0019,1999,Primeira fase,,,,,Racing Club Aruba,Riverplate (Aruba),3,1,,,,,,,RSSSF,rsssf:aruba99:58,,
 1999-0020,1999,Primeira fase,,,,,Deportivo Nacional (Aruba),Estrella (Aruba),0,1,,,,,,,RSSSF,rsssf:aruba99:59,,
 1999-0021,1999,Primeira fase,,,,,Riverplate (Aruba),Deportivo Nacional (Aruba),2,1,,,,,,,RSSSF,rsssf:aruba99:62,,
-1999-0022,1999,Primeira fase,,,,,Estrella (Aruba),Racing Club Aruba,,,,,wo,,,,RSSSF,rsssf:aruba99:63,,vitória do Estrella (Aruba) sem placar conhecido (a página diz só quem venceu)
+1999-0022,1999,Primeira fase,,,,,Estrella (Aruba),Racing Club Aruba,,,,,vit_m,,,,RSSSF,rsssf:aruba99:63,,vitória do Estrella (Aruba) sem placar conhecido (a página diz só quem venceu)
 1999-0023,1999,Primeira fase,,,,,Riverplate (Aruba),Estrella (Aruba),3,0,,,,,,,RSSSF,rsssf:aruba99:65,,
-1999-0024,1999,Primeira fase,,,,,Deportivo Nacional (Aruba),Racing Club Aruba,,,,,wo,,,,RSSSF,rsssf:aruba99:66,,vitória do Racing Club Aruba sem placar conhecido (a página diz só quem venceu)
+1999-0024,1999,Primeira fase,,,,,Deportivo Nacional (Aruba),Racing Club Aruba,,,,,vit_v,,,,RSSSF,rsssf:aruba99:66,,vitória do Racing Club Aruba sem placar conhecido (a página diz só quem venceu)
 1999-0025,1999,Primeira fase,,,1999-10-21,,Deportivo Nacional (Aruba),Estrella (Aruba),3,0,,,,,,,RSSSF,rsssf:aruba99:68,,
 1999-0026,1999,Primeira fase,,,,,Riverplate (Aruba),Racing Club Aruba,0,3,,,,,,,RSSSF,rsssf:aruba99:69,Stadion Guillermo Próspero Trinidad,
 1999-0027,1999,Primeira fase,,,1999-10-28,,Racing Club Aruba,Estrella (Aruba),2,3,,,,,,,RSSSF,rsssf:aruba99:72,,or 29
@@ -395,7 +395,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0004,2001,Primeira fase,,,,,Independiente Caravel,Brazil Juniors,2,0,,,,,,,RSSSF,rsssf:aruba01:22,,junho de 2001 (a página dá só o mês)
 2001-0005,2001,Primeira fase,,,,,Bubali,Deportivo Nacional (Aruba),2,2,,,,,,,RSSSF,rsssf:aruba01:23,,junho de 2001 (a página dá só o mês)
 2001-0006,2001,Primeira fase,,,,,Racing Club Aruba,Dakota,1,0,,,,,,,RSSSF,rsssf:aruba01:24,,junho de 2001 (a página dá só o mês)
-2001-0007,2001,Primeira fase,,,,,Estrella (Aruba),Juventud Tanki Leendert,,,,,wo,,,,RSSSF,rsssf:aruba01:25,,vitória do Estrella (Aruba) sem placar conhecido (a página diz só quem venceu); junho de 2001 (a página dá só o mês)
+2001-0007,2001,Primeira fase,,,,,Estrella (Aruba),Juventud Tanki Leendert,,,,,vit_m,,,,RSSSF,rsssf:aruba01:25,,vitória do Estrella (Aruba) sem placar conhecido (a página diz só quem venceu); junho de 2001 (a página dá só o mês)
 2001-0008,2001,Primeira fase,,,,,Deportivo Nacional (Aruba),Independiente Caravel,,,,,emp,,,,RSSSF,rsssf:aruba01:26,,empate sem placar conhecido (a página diz só drw); junho de 2001 (a página dá só o mês)
 2001-0009,2001,Primeira fase,,,,,Juventud Tanki Leendert,Dakota,1,0,,,,,,,RSSSF,rsssf:aruba01:27,,junho de 2001 (a página dá só o mês)
 2001-0010,2001,Primeira fase,,,,,Estrella (Aruba),Brazil Juniors,6,0,,,,,,,RSSSF,rsssf:aruba01:28,,junho de 2001 (a página dá só o mês)
@@ -409,7 +409,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0018,2001,Primeira fase,,,,,Estrella (Aruba),Bubali,8,0,,,,,,,RSSSF,rsssf:aruba01:41,,
 2001-0019,2001,Primeira fase,,,,,Deportivo Nacional (Aruba),Brazil Juniors,5,3,,,,,,,RSSSF,rsssf:aruba01:42,,
 2001-0020,2001,Primeira fase,,,,,Brazil Juniors,Dakota,1,0,,,,,,,RSSSF,rsssf:aruba01:44,,
-2001-0021,2001,Primeira fase,,,,,Estrella (Aruba),Racing Club Aruba,,,,,wo,,,,RSSSF,rsssf:aruba01:45,,vitória do Racing Club Aruba sem placar conhecido (a página diz só quem venceu)
+2001-0021,2001,Primeira fase,,,,,Estrella (Aruba),Racing Club Aruba,,,,,vit_v,,,,RSSSF,rsssf:aruba01:45,,vitória do Racing Club Aruba sem placar conhecido (a página diz só quem venceu)
 2001-0022,2001,Primeira fase,,,,,Racing Club Aruba,Juventud Tanki Leendert,6,1,,,,,,,RSSSF,rsssf:aruba01:47,,
 2001-0023,2001,Primeira fase,,,,,Dakota,Bubali,1,0,,,,,,,RSSSF,rsssf:aruba01:48,,
 2001-0024,2001,Primeira fase,,,,,Estrella (Aruba),Independiente Caravel,1,3,,,,,,,RSSSF,rsssf:aruba01:49,,
@@ -433,7 +433,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0042,2001,Fase final,,1,2001-10-08,,Racing Club Aruba,Deportivo Nacional (Aruba),2,1,,,,,,,RSSSF,rsssf:aruba01:99,,
 2001-0043,2001,Fase final,,2,2001-10-11,,Independiente Caravel,Racing Club Aruba,4,1,,,,,,,RSSSF,rsssf:aruba01:103,,
 2001-0044,2001,Fase final,,2,2001-10-27,,Deportivo Nacional (Aruba),Estrella (Aruba),2,0,,,,,,,RSSSF,rsssf:aruba01:105,,
-2001-0045,2001,Fase final,,3,,,Racing Club Aruba,Estrella (Aruba),,,,,wo,,,,RSSSF,rsssf:aruba01:115,,vitória do Racing Club Aruba sem placar conhecido (a página diz só quem venceu)
+2001-0045,2001,Fase final,,3,,,Racing Club Aruba,Estrella (Aruba),,,,,vit_m,,,,RSSSF,rsssf:aruba01:115,,vitória do Racing Club Aruba sem placar conhecido (a página diz só quem venceu)
 2001-0046,2001,Fase final,,3,2001-11-17,,Racing Club Aruba,Estrella (Aruba),2,2,,,,,,,RSSSF,rsssf:aruba01:120,,
 2001-0047,2001,Fase final,,3,2001-11-18,,Independiente Caravel,Deportivo Nacional (Aruba),1,0,,,,,,,RSSSF,rsssf:aruba01:122,,
 2001-0048,2001,Final,,,2001-11-24,,Racing Club Aruba,Deportivo Nacional (Aruba),1,3,,,,,,,RSSSF,rsssf:aruba01:135,,
@@ -444,7 +444,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-0004,2002,Primeira fase,,1,2002-05-25,,Sportboys (Aruba),Juventud Tanki Leendert,2,5,,,,,,,RSSSF,rsssf:aruba02:45,,
 2002-0005,2002,Primeira fase,,2,2002-05-26,,Britannia,Racing Club Aruba,1,4,,,,,,,RSSSF,rsssf:aruba02:49,,
 2002-0006,2002,Primeira fase,,2,,,Independiente Caravel,Brazil Juniors,2,0,,,,,,,RSSSF,rsssf:aruba02:51,,
-2002-0007,2002,Primeira fase,,3,,,Independiente Caravel,Juventud Tanki Leendert,,,,,wo,,,,RSSSF,rsssf:aruba02:54,,vitória do Independiente Caravel sem placar conhecido (a página diz só quem venceu)
+2002-0007,2002,Primeira fase,,3,,,Independiente Caravel,Juventud Tanki Leendert,,,,,vit_m,,,,RSSSF,rsssf:aruba02:54,,vitória do Independiente Caravel sem placar conhecido (a página diz só quem venceu)
 2002-0008,2002,Primeira fase,,4,2002-06-13,,Britannia,Independiente Caravel,1,1,,,,,,,RSSSF,rsssf:aruba02:59,,
 2002-0009,2002,Primeira fase,,4,2002-06-15,,Estrella (Aruba),Brazil Juniors,3,1,,,,,,,RSSSF,rsssf:aruba02:61,,
 2002-0010,2002,Primeira fase,,4,2002-06-15,,Dakota,Juventud Tanki Leendert,3,0,,,,,,,RSSSF,rsssf:aruba02:62,,

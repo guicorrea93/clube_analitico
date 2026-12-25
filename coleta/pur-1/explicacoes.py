@@ -42,7 +42,11 @@ CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
     ("p-rico2026", 119): ("San Juan            2-3 DS Edusoccer", "DS Edusoccer        3-2 San Juan",
                           "mando trocado (transfermarkt e ogol: Edusoccer em casa)"),
 }
-CORRIGE: dict[tuple[str, str], dict] = {}
+CORRIGE: dict[tuple[str, str], dict] = {
+    # RC5-205: a rodada 1 do grupo 1 fica sem data (PUR1-010), mas com a data que a página deduz na observação
+    **{("2005", f"p-rico05:{k}"): {"extra": {"obs": "data provável 23/10/2005 (a página: \"[Oct 23; inferred]\")"},
+                                   "motivo": "data deduzida pela RSSSF, não publicada (RC5-205)"} for k in (180, 181)},
+}
 TABELAS_FORA: dict[tuple[str, str], str] = {}
 _BT = ("vitória sem placar (\"bt\", \"beat\"): entra como vitória do primeiro clube, sem placar conhecido (como no sur-1)")
 EXPLICACOES: dict[str, list[str]] = {

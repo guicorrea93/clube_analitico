@@ -61,6 +61,9 @@ CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
     ("suri2010", 177): ("result reinstated after appeal]", "", "continuação da nota do jogo Inter Moengotapoe x WBC"),
 }
 CORRIGE: dict[tuple[str, str], dict] = {
+    # RC5-201: "Cup Tournament 1992 / Known result [Feb 9, 1992] / Robinhood drw Santos [7-8 pen]" vem depois da tabela da liga
+    # de 1991/92: é jogo da copa (o Santos foi promovido e não jogou a liga); entrou quando o comum passou a ler o "drw"
+    ("1991/92", "suri91:39"): {"descartar": True, "motivo": "jogo da Cup Tournament 1992, não da liga (RC5-201)"},
     # RC5-117: "Ajax awd Transvaal [annulled; awarded 5-0, Transvaal dns]": o Transvaal desistiu e todos os resultados dele
     # foram anulados ("-.Transvaal withdrew; all results annulled"); o 5-0 dado ao Ajax também (a tabela final não o conta)
     # (RC5-161: sem o placar dado, gm_of/gv_of, a observação não diz "decidido fora de campo" de uma decisão desfeita)
@@ -121,6 +124,8 @@ CLASSIFICACAO_CORRIGE: dict[tuple[str, str], dict] = {
 # and P.V.V. relegated" (suri55 l.179): a lista com vírgula antes do "and" só marca os dois últimos (RC5-118)
 REBAIXADOS_OUTRAS_FONTES: dict[tuple[str, str], str] = {
     ("1955/56", "Billiton"): "RSSSF suri55 («NB: Billiton S.C., N.A.K.S. and P.V.V. relegated; no clubs promoted»)",
+    ("1955/56", "N.A.K.S."): "RSSSF suri55 («NB: Billiton S.C., N.A.K.S. and P.V.V. relegated; no clubs promoted»)",
+    ("1955/56", "P.V.V."): "RSSSF suri55 («NB: Billiton S.C., N.A.K.S. and P.V.V. relegated; no clubs promoted»)",
     # revisão de 24/12: na mudança para a Suriname Major League de 2024 ficaram só 10 clubes; o leitor comum marca só o Santos
     # (pela nota da repescagem); a página dá os quatro ("SNL, Slee Junior, Santos and Sunny Point ... were effectively relegated")
     ("2023", "S.N.L."): "RSSSF suri2023 («SNL, Slee Junior, Santos and Sunny Point (who had won promotion) were effectively relegated»)",

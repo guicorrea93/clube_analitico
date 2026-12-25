@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 919 (884 com placar); **gols:** 4124; **gols com autor:** 122 (3%); **cartões:** 0.
 - **Clubes:** 29; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 27 edições; **tabelas publicadas guardadas para conferência:** 200 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 970f7a5d7.
+- **No banco:** ainda não; **último commit do pacote:** cfdf9236b.
 - **Observação da competição:** Títulos nacionais das Bahamas da lista de campeões da RSSSF (26, de 1991/92 a 2025/26) e 2020, abandonado sem campeão. De 1991/92 a 2002/03 o título saía de uma final entre os campeões da liga de New Providence (Nassau) e da de Grand Bahama: a edição é só essa final (o jogo em 5 anos; nos outros, só o campeão). De 2008/09 em diante a BFA Senior League, a liga nacional que nasceu da fusão das duas, com os jogos das páginas da RSSSF (2009/10, 2015/16 e 2016/17 com parte dos jogos).
 
 ## 2. Edições, fontes e regras
@@ -306,8 +306,7 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/bah-1.md`):
 
-- BAH1-001 (media) D artilheiros — 2000/01: A edição 2000/01 é só a final (1 jogo): a contagem dá os autores do jogo, não um artilheiro, e é uma fonte só (D-75; regra do PAN1-007: contagem só com 10 jogos ou mais; LCA1-003) | SUGESTÃO: tirar as 3 linhas; a Wikipéd
-- BAH1-002 (baixa) E escudos (nome do ogol) — 2008/09: ogol 2008/09 (edição 6301): o "Caledonia Celtic" tem 12 jogos, com as mesmas datas, adversários e placares dos 12 do Caledonia FC no pacote | SUGESTÃO: "ogol:Caledonia Celtic:2008" nos nomes_fonte do Caledonia FC; fonte:
+- RC5-185 (baixa) C jogos (data/intervalo) — 2016/17: bahama2017 l.152-157: 'Inferred Results: [Feb 5] Western Warriors bt Bears ... [until Feb 9] Dynamos drw Bears': a página dá o jogo até 09/02/2017; o código comum põe o intervalo dos bt/lt na observação, mas o '[until ..
 
 ## 10. Arquivos e comandos
 

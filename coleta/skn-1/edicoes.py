@@ -121,7 +121,9 @@ def _nome(t) -> str:
     """Nome por época, sem o patrocinador (SKN1-010): até 1998 o nome não é conhecido; Premier Division de 1999 a 2006/07
     (títulos das páginas da RSSSF); SKNFA Premier League em 2007/08 ("Bmobile SKNFA Premier League", stkitts08); SKNFA Super
     League de 2008/09 a 2018/19 ("SKNFA Digicel Super League", stkitts09 a stkitts2019; Wikipédia en "2015–16 SKNFA Super
-    League"); SKNFA Premier League de 2019/20 em diante (Wikipédia en, SKNFA Premier League)."""
+    League"); de 2019/20 em diante também SKNFA Super League: as páginas da RSSSF de 2019/20 a 2026/27 dizem "SKNFA Digicel
+    Super League" (stkitts2020 a stkitts2027), e nenhuma fonte data a volta do nome Premier League (a Wikipédia en chama a
+    liga assim, sem dar o ano; RC5-187)."""
     a = int(str(t)[:4])
     if a < 1999:
         return f"Campeonato São-Cristovense {t}"
@@ -129,9 +131,7 @@ def _nome(t) -> str:
         return f"Premier Division {t}"
     if a == 2007:
         return f"SKNFA Premier League {t}"
-    if a <= 2018:
-        return f"SKNFA Super League {t}"
-    return f"SKNFA Premier League {t}"
+    return f"SKNFA Super League {t}"
 
 
 EDICOES: list[Edicao] = []
@@ -186,6 +186,11 @@ for _x in EDICOES:
     if _x.temporada in ("2001/02", "2002/03", "2005/06", "2007/08") and not _x.incompleta:
         _x.incompleta = ("a página da RSSSF não tem alguns jogos da fase de liga (a tabela publicada tem mais); a classificação "
                          "é a tabela publicada")
+# 2001/02: a única tabela da página é a da 3ª rodada (SKN1-005), e a classificação fica só com campeão, vice e o rebaixado; o
+# Blackburns, que a página dá como rebaixado e jogou 2002/03 na 1ª divisão, sai da classificação e fica na observação (RC5-186)
+next(x for x in EDICOES if x.temporada == "2001/02").incompleta = (
+    "a página da RSSSF não tem alguns jogos da fase de liga e não tem a tabela final (a classificação fica com o campeão, o "
+    "vice e o rebaixado); a página dá o Blackburns como rebaixado, mas ele jogou 2002/03 na 1ª divisão")
 
 # 2000/01 e 2005/06: o "Championship Playoff" é o grupo dos quatro primeiros, antes da final (em 2003/04 é a própria final)
 for _x in EDICOES:

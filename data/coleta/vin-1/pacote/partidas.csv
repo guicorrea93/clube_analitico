@@ -250,7 +250,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2017-0008,2017,Fase única,,2,2017-04-09,,Hope International,Jebelle,0,0,,,,,,,RSSSF,rsssf:stvin2017:63,,
 2017-0009,2017,Fase única,,2,2017-04-09,,Sion Hill,Camdonia Chelsea,1,1,,,,,,,RSSSF,rsssf:stvin2017:64,,
 2017-0010,2017,Fase única,,2,2017-04-11,,SV United,BESCO Pastures,2,1,,,,,,,RSSSF,rsssf:stvin2017:66,,
-2017-0011,2017,Fase única,,2,,,Bequia United,Pride and Joy,7,1,,,,,,,RSSSF,rsssf:stvin2017:68,,
+2017-0011,2017,Fase única,,2,,,Bequia United,Pride and Joy,7,1,,,,,,,RSSSF,rsssf:stvin2017:68,,"jogado até 18/04/2017 (a página: ""[before Apr 18; inferred from standings for Apr 19]"")"
 2017-0012,2017,Fase única,,2,2017-04-21,,System 3,Avenues United,2,2,,,,,,,RSSSF,rsssf:stvin2017:70,,
 2017-0013,2017,Fase única,,3,2017-04-23,,Hope International,Avenues United,1,1,,,,,,,RSSSF,rsssf:stvin2017:74,,
 2017-0014,2017,Fase única,,3,2017-04-23,,Jebelle,Sion Hill,3,1,,,,,,,RSSSF,rsssf:stvin2017:75,,
@@ -270,7 +270,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2017-0028,2017,Fase única,,5,2017-05-14,,Greggs,Camdonia Chelsea,3,1,,,,,,,RSSSF,rsssf:stvin2017:104,,
 2017-0029,2017,Fase única,,5,2017-05-14,,Sion Hill,Pride and Joy,2,1,,,,,,,RSSSF,rsssf:stvin2017:105,,
 2017-0030,2017,Fase única,,5,2017-05-21,,Jebelle,Volcanoes,3,0,,,,,,,RSSSF,rsssf:stvin2017:107,,
-2017-0031,2017,Fase única,,6,,,Volcanoes,Pride and Joy,2,2,,,,,,,RSSSF,rsssf:stvin2017:111,,
+2017-0031,2017,Fase única,,6,,,Volcanoes,Pride and Joy,2,2,,,,,,,RSSSF,rsssf:stvin2017:111,,"jogado até 18/04/2017 (a página: ""[before Apr 18; inferred from standings for Apr 19]"")"
 2017-0032,2017,Fase única,,6,2017-04-28,,Jebelle,Bequia United,1,1,,,,,,,RSSSF,rsssf:stvin2017:113,,
 2017-0033,2017,Fase única,,6,2017-05-07,,SV United,Greggs,5,3,,,,,,,RSSSF,rsssf:stvin2017:115,,
 2017-0034,2017,Fase única,,6,2017-05-20,,System 3,BESCO Pastures,1,2,,,,,,,RSSSF,rsssf:stvin2017:117,,
@@ -361,9 +361,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-19-0053,2018/19,Fase única,,9,2019-01-13,,Largo Height,Avenues United,4,2,,,,,,,RSSSF,rsssf:stvin2018:152,,
 2018-19-0054,2018/19,Fase única,,9,2019-01-13,,Sion Hill,Camdonia Chelsea,1,0,,,,,,,RSSSF,rsssf:stvin2018:153,,
 2018-19-0055,2018/19,Fase única,,10,2019-01-18,,Largo Height,Hope International,2,2,,,,,,,RSSSF,rsssf:stvin2018:157,,
-2018-19-0056,2018/19,Fase única,,10,2019-01-18,,Avenues United,Jebelle,,,,,wo,,,,RSSSF,rsssf:stvin2018:158,,vitória do Jebelle sem placar conhecido (a página diz só quem venceu)
+2018-19-0056,2018/19,Fase única,,10,2019-01-18,,Avenues United,Jebelle,,,,,vit_v,,,,RSSSF,rsssf:stvin2018:158,,vitória do Jebelle sem placar conhecido (a página diz só quem venceu)
 2018-19-0057,2018/19,Fase única,,10,2019-01-19,,SV United,Sion Hill,0,3,,,,,,,RSSSF,rsssf:stvin2018:160,,
-2018-19-0058,2018/19,Fase única,,10,2019-01-20,,Pride and Joy,Camdonia Chelsea,,,,,wo,,,,RSSSF,rsssf:stvin2018:163,,vitória do Pride and Joy sem placar conhecido (a página diz só quem venceu)
+2018-19-0058,2018/19,Fase única,,10,2019-01-20,,Pride and Joy,Camdonia Chelsea,,,,,vit_m,,,,RSSSF,rsssf:stvin2018:163,,vitória do Pride and Joy sem placar conhecido (a página diz só quem venceu)
 2018-19-0059,2018/19,Fase única,,10,2019-01-20,,Bequia United,North Leeward Predators,0,2,,,,,,,RSSSF,rsssf:stvin2018:164,,
 2018-19-0060,2018/19,Fase única,,10,2019-01-20,,BESCO Pastures,System 3,1,0,,,,,,,RSSSF,rsssf:stvin2018:166,,
 2018-19-0061,2018/19,Fase única,,11,2019-01-25,,System 3,Sion Hill,1,1,,,,,,,RSSSF,rsssf:stvin2018:171,,
@@ -390,23 +390,23 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-19-0082,2018/19,Fase única,,14,2019-02-17,,Camdonia Chelsea,Avenues United,0,4,,,,,,,RSSSF,rsssf:stvin2018:235,,
 2018-19-0083,2018/19,Fase única,,14,2019-02-17,,BESCO Pastures,SV United,1,0,,,,,,,RSSSF,rsssf:stvin2018:237,,
 2018-19-0084,2018/19,Fase única,,14,2019-02-17,,Bequia United,Pride and Joy,5,1,,,,,,,RSSSF,rsssf:stvin2018:239,,
-2018-19-0085,2018/19,Fase única,,15,2019-02-21,,Pride and Joy,System 3,,,,,wo,,,,RSSSF,rsssf:stvin2018:262,,vitória do System 3 sem placar conhecido (a página diz só quem venceu)
+2018-19-0085,2018/19,Fase única,,15,2019-02-21,,Pride and Joy,System 3,,,,,vit_v,,,,RSSSF,rsssf:stvin2018:262,,vitória do System 3 sem placar conhecido (a página diz só quem venceu)
 2018-19-0086,2018/19,Fase única,,15,2019-02-23,,Sion Hill,Camdonia Chelsea,1,3,,,,,,,RSSSF,rsssf:stvin2018:264,,
 2018-19-0087,2018/19,Fase única,,15,2019-02-23,,SV United,Avenues United,2,1,,,,,,,RSSSF,rsssf:stvin2018:265,,
 2018-19-0088,2018/19,Fase única,,15,2019-02-24,,Largo Height,Hope International,0,3,,,,,,,RSSSF,rsssf:stvin2018:267,,
 2018-19-0089,2018/19,Fase única,,15,2019-02-24,,Jebelle,BESCO Pastures,1,1,,,,,,,RSSSF,rsssf:stvin2018:268,,
 2018-19-0090,2018/19,Fase única,,15,2019-02-24,,Bequia United,North Leeward Predators,0,0,,,,,,,RSSSF,rsssf:stvin2018:269,,
 2018-19-0091,2018/19,Fase única,,15,2019-03-09,,Camdonia Chelsea,Bequia United,,,,,emp,,,,RSSSF,rsssf:stvin2018:273,,empate sem placar conhecido (a página diz só que foi empate)
-2018-19-0092,2018/19,Fase única,,15,,,Sion Hill,System 3,,,,,wo,,,,RSSSF,rsssf:stvin2018:275,,vitória do Sion Hill sem placar conhecido (a página diz só quem venceu)
+2018-19-0092,2018/19,Fase única,,15,,,Sion Hill,System 3,,,,,vit_m,,,,RSSSF,rsssf:stvin2018:275,,vitória do Sion Hill sem placar conhecido (a página diz só quem venceu)
 2018-19-0093,2018/19,Fase única,,15,2019-03-13,,Avenues United,BESCO Pastures,0,2,,,,,,,RSSSF,rsssf:stvin2018:277,,
 2018-19-0094,2018/19,Fase única,,15,2019-03-13,,Jebelle,Largo Height,1,2,,,,,,,RSSSF,rsssf:stvin2018:279,,
-2018-19-0095,2018/19,Fase única,,15,2019-03-15,,Hope International,SV United,,,,,wo,,,,RSSSF,rsssf:stvin2018:282,,vitória do Hope International sem placar conhecido (a página diz só quem venceu)
+2018-19-0095,2018/19,Fase única,,15,2019-03-15,,Hope International,SV United,,,,,vit_m,,,,RSSSF,rsssf:stvin2018:282,,vitória do Hope International sem placar conhecido (a página diz só quem venceu)
 2018-19-0096,2018/19,Fase única,,16,2019-03-15,,Largo Height,System 3,2,2,,,,,,,RSSSF,rsssf:stvin2018:286,,
 2018-19-0097,2018/19,Fase única,,16,2019-03-16,,North Leeward Predators,Sion Hill,2,1,,,,,,,RSSSF,rsssf:stvin2018:288,,
-2018-19-0098,2018/19,Fase única,,16,2019-03-17,,Bequia United,BESCO Pastures,,,,,wo,,,,RSSSF,rsssf:stvin2018:290,,vitória do BESCO Pastures sem placar conhecido (a página diz só quem venceu)
-2018-19-0099,2018/19,Fase única,,16,2019-03-17,,SV United,Jebelle,,,,,wo,,,,RSSSF,rsssf:stvin2018:291,,vitória do SV United sem placar conhecido (a página diz só quem venceu)
-2018-19-0100,2018/19,Fase única,,16,2019-03-17,,Camdonia Chelsea,Pride and Joy,,,,,wo,,,,RSSSF,rsssf:stvin2018:292,,vitória do Camdonia Chelsea sem placar conhecido (a página diz só quem venceu)
-2018-19-0101,2018/19,Fase única,,16,2019-03-17,,Hope International,Avenues United,,,,,wo,,,,RSSSF,rsssf:stvin2018:293,,vitória do Avenues United sem placar conhecido (a página diz só quem venceu)
+2018-19-0098,2018/19,Fase única,,16,2019-03-17,,Bequia United,BESCO Pastures,,,,,vit_v,,,,RSSSF,rsssf:stvin2018:290,,vitória do BESCO Pastures sem placar conhecido (a página diz só quem venceu)
+2018-19-0099,2018/19,Fase única,,16,2019-03-17,,SV United,Jebelle,,,,,vit_m,,,,RSSSF,rsssf:stvin2018:291,,vitória do SV United sem placar conhecido (a página diz só quem venceu)
+2018-19-0100,2018/19,Fase única,,16,2019-03-17,,Camdonia Chelsea,Pride and Joy,,,,,vit_m,,,,RSSSF,rsssf:stvin2018:292,,vitória do Camdonia Chelsea sem placar conhecido (a página diz só quem venceu)
+2018-19-0101,2018/19,Fase única,,16,2019-03-17,,Hope International,Avenues United,,,,,vit_v,,,,RSSSF,rsssf:stvin2018:293,,vitória do Avenues United sem placar conhecido (a página diz só quem venceu)
 2018-19-0102,2018/19,Fase única,,17,2019-03-27,,BESCO Pastures,Pride and Joy,6,1,,,,,,,RSSSF,rsssf:stvin2018:297,,
 2018-19-0103,2018/19,Fase única,,17,2019-03-27,,Avenues United,Jebelle,2,2,,,,,,,RSSSF,rsssf:stvin2018:298,,
 2018-19-0104,2018/19,Fase única,,17,2019-03-29,,Camdonia Chelsea,Largo Height,1,1,,,,,,,RSSSF,rsssf:stvin2018:300,,inferred

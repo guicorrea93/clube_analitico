@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 26598 (26529 com placar); **gols:** 76512; **gols com autor:** 72145 (94%); **cartões:** 42825.
 - **Clubes:** 92; **artilheiros:** 150 edições com artilheiro (183 linhas, com empates).
 - **Classificação final:** 158 edições; **tabelas publicadas guardadas para conferência:** 2586 linhas.
-- **No banco:** sim; **último commit do pacote:** 56be6d253.
+- **No banco:** sim; **último commit do pacote:** cfdf9236b.
 - **Observação da competição:** 1ª divisão mexicana de 1902/03 ao Clausura 2026, uma edição por título: era amadora (Primera Fuerza e Liga Mayor do Distrito Federal, 1902/03-1942/43; 1920/21 e 1921/22 com duas ligas), profissional (1943/44-1995/96, com os torneios curtos México 70, Prode 85 e México 86), Invierno e Verano (1996-2002) e Apertura e Clausura (2002 em diante). O Clausura 2020 (pandemia) e a temporada 1930/31 (cancelada) não têm campeão.
 
 ## 2. Edições, fontes e regras
@@ -686,10 +686,6 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - Estádio só de 2002 em diante (ESPN) e nos jogos com "at X": as linhas de estádio das páginas da RSSSF ("Estadio Jalisco, Guadalajara", acima do jogo) ainda não são lidas.
 - Divergências de um gol ou de um resultado entre a página e a tabela dela em cerca de 30 edições: ficam como erro da página (o relatório diz qual clube e qual tabela).
 - 1919/20: a 1ª rodada e todos os jogos do Tigres (excluído) ficam como anulados (RC5-158); a classificação é a da tabela final (5 jogos por clube), com Tigres e España de Veracruz no fim, sem números (FIM_SEM_NUMEROS).
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/mex-1.md`):
-
-- RC5-158 (media) B classificação conta jogos anulados — 1919/20: RSSSF mex20 l.20 'Round 1 (annulled)', l.79 'NB: Tigres ejected after didn't show up for its last three matches; all its matches were annulled', l.131-141 'Final table: 1.Pachuca 5 3 2 0 7 2 8 / 2.Germania 5 2 3 0 8 4 7 
 
 ## 10. Arquivos e comandos
 

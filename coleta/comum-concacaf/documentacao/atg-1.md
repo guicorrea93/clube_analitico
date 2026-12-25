@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 ## 1. O que temos
 
 - **Edições:** 53, de 1961 a 2025/26; 26 sem jogos.
-- **Jogos:** 2433 (2353 com placar); **gols:** 7921; **gols com autor:** 1367 (17%); **cartões:** 0.
+- **Jogos:** 2433 (2353 com placar); **gols:** 7932; **gols com autor:** 1367 (17%); **cartões:** 0.
 - **Clubes:** 46; **artilheiros:** 7 edições com artilheiro (7 linhas, com empates).
 - **Classificação final:** 53 edições; **tabelas publicadas guardadas para conferência:** 329 linhas.
-- **No banco:** sim; **último commit do pacote:** 56be6d253.
+- **No banco:** sim; **último commit do pacote:** cfdf9236b.
 - **Observação da competição:** 1ª divisão de Antígua e Barbuda (Premier Division) de 1961 a 2025/26, uma edição por título da lista de campeões da RSSSF (52 títulos), e o campeonato de 2019/20, abandonado sem campeão. Até 1996/97 só o campeão (1974/75 com a tabela final); de 1997/98 em diante os jogos das páginas da RSSSF.
 
 ## 2. Edições, fontes e regras
@@ -51,7 +51,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 9 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 8 | 0 | — | — | — | — | — | — | — | — |
 | 1990s | 8 | 114 | 23% | 0% | 74% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 10 | 883 | 81% | 0% | 98% | 0% | 0% | 0% | 42% | 0.0 |
+| 2000s | 10 | 883 | 81% | 0% | 98% | 0% | 0% | 0% | 41% | 0.0 |
 | 2010s | 10 | 891 | 90% | 0% | 90% | 0% | 0% | 0% | 9% | 0.0 |
 | 2020s | 4 | 545 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 
@@ -363,12 +363,6 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - Empire (1983/84) e Tryum (1994/95) entram rebaixados no fim da classificação, sem posição nem números (ATG1-010).
 - Identidades (como a RSSSF): Parham FC = J and J Construction; Pan Am Jets = Arsenal; Liberta FC dos anos 1980 separado do Liberta Black Hawks (1991); Goldsmitty = Smitty = Celtics, um clube só, "Smitty" (D-137, 23/12); Villa Lions = Aston Villa, "Aston Villa (Antígua)" (D-138). Os "drw" entram como empate sem placar ("emp", ATG1-006).
 - Fora 1968 ("not awarded", sem dados) e 2026/27 (em andamento). A ESPN não cobre a liga; o ogol só para os escudos (data/cache/ogol-atg-1/).
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/atg-1.md`):
-
-- ATG1-003 (media) E clubes (identidade) — 1974/75; 1983/84 a 2010/11; 2018/19 a 2025/26: antig2017 (First Division 2016/17, nota da tabela): "[*] Villa Lions were renamed Aston Villa"; Wikipédia en "F.C. Aston Villa (Antigua and Barbuda)": "Football Club Aston Villa or Villa Lions ... founded in 1968 ... as 
-- ATG1-010 (media) A vices, 3º e rebaixados (edições só com o campeão) — 1983; 1983/84; 1984/85; 1985/86; 1994/95: antigchamp [*4]: "Empire finished runners-up 1983, losing out to Lion Hill Spliff on goal difference"; [*5]: Empire "were first relegated in 1984 but immediately returned after winning promotion in 1985" (fim de 1983/84)
-- RC5-153 (baixa) C datas (intervalo) nos W.O. 'bt/lt' — 2000/01; 2002/03: antig01 l.136 'Round 10 [Nov 17-20]', l.244 'Round 22 [Feb 17,18]' (e as rodadas 9, 13 e 17 com intervalo); antig03 '[Dec 7,8]' e '[Dec 14,15]': pela regra de 23/12 (decisão do Guilherme, ATG1-013) a data sai e entra 'da
 
 ## 10. Arquivos e comandos
 

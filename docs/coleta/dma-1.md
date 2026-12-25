@@ -67,7 +67,7 @@ Gerado por `python coleta/dma-1/importar.py`. Pacote em `data/coleta/dma-1/pacot
 | 2013/14 | 8 | 43 (43) | 163 | 0 | 0 / 0 | Portsmouth Bombers | RSSSF (domi2014) |
 | 2014/15 | 8 | 56 (56) | 194 | 0 | 1 / 0 | Exodus FC | RSSSF (domi2015) |
 | 2015/16 | 8 | 56 (56) | 200 | 0 | 1 / 0 | Dublanc FC | RSSSF (domi2016) |
-| 2016/17 | 10 | 86 (85) | 317 | 0 | 1 / 0 | Dublanc FC | RSSSF (domi2017) |
+| 2016/17 | 10 | 85 (85) | 317 | 0 | 1 / 0 | Dublanc FC | RSSSF (domi2017) |
 | 2017/18 | 10 | 17 (17) | 75 | 0 | 1 / 0 | None | RSSSF (domi2018) |
 | 2018/19 | 10 | 89 (89) | 295 | 0 | 0 / 1 | South East FC | RSSSF (domi2019) |
 | 2020 | 10 | 90 (90) | 290 | 0 | 1 / 0 | South East FC | RSSSF (domi2020) |
@@ -360,12 +360,12 @@ Gerado por `python coleta/dma-1/importar.py`. Pacote em `data/coleta/dma-1/pacot
 
 - o empate sem placar "South East drw Exodus" (16ª rodada) entra como empate sem placar conhecido (conta o empate, sem gols; revisão de 24/12, DMA1-002): a tabela da página ("based on known results") fecha com os jogos
 - o Kensbro foi suspenso depois de três W.O. seguidos e perdeu os outros jogos por W.O. ("awarded 3-0"); Pointe Michel x Bombers (7/1) não foi jogado ("postponed due to colour clash uniforms") e depois foi dado ao Pointe Michel
+- corrigido — Pointe Michel FC x Portsmouth Bombers (2017-01-07): o jogo adiado de 07/01 é o mesmo que a página dá ao Pointe Michel em 12/02 (awd 3-0): fica um registro só (RC5-190)
 - decidido fora de campo — Dublanc FC Kensborough United (2016-09-03): awarded 3-0, Kensbro dns
 - decidido fora de campo — Exodus FC Kensborough United (2016-09-25): awarded 3-0, Kensbro dns
 - decidido fora de campo — South East FC Kensborough United (2016-11-11): awarded 3-0, Kensbro dns
 - decidido fora de campo — Kensborough United 1-0 Bath Estate FC (2016-11-20): awarded 0-3; originally 1-0 but Kensbro fielded a number of ineligible players
 - decidido fora de campo — Pointe Michel FC Middleham United (2016-11-26): awarded 3-0; originally 1-3 but Middleham fielded five unregistered players
-- não jogado — Pointe Michel FC Portsmouth Bombers (2017-01-07): postponed due to colour clash uniforms
 - decidido fora de campo — Pointe Michel FC Portsmouth Bombers (2017-02-12): awarded 3-0; Bombers dns
 - empate sem placar conhecido — South East FC Exodus FC (2017-01-14)
 - decidido fora de campo — Kensborough United Harlem United (2017-01-15): awarded 0-3; Kensbro dns

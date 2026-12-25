@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 ## 1. O que temos
 
 - **Edições:** 67, de 1937/38 a 2026; 38 sem jogos.
-- **Jogos:** 2251 (2228 com placar); **gols:** 7662; **gols com autor:** 1961 (26%); **cartões:** 0.
+- **Jogos:** 2251 (2228 com placar); **gols:** 7662; **gols com autor:** 1963 (26%); **cartões:** 0.
 - **Clubes:** 51; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 67 edições; **tabelas publicadas guardadas para conferência:** 302 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 56be6d253.
+- **No banco:** ainda não; **último commit do pacote:** cfdf9236b.
 - **Observação da competição:** 1ª divisão de Barbados (Premier League / Premier Division) de 1937/38 a 2026, uma edição por título da lista de campeões da RSSSF (66 títulos), e 2020, abandonado sem campeão. Até 1997 quase só o campeão; de 1998 em diante os jogos das páginas da RSSSF.
 
 ## 2. Edições, fontes e regras
@@ -70,7 +70,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1952: 6 clubes
 - 1959 a 1960: 0 clubes
 - 1961: 11 clubes
-- 1962 a 1965: 0 clubes
+- 1962 a 1963: 0 clubes
+- 1964: 10 clubes
+- 1965: 0 clubes
 - 1966 a 1967: 10 clubes
 - 1968 a 1998: 0 clubes
 - 1999: 9 clubes
@@ -288,8 +290,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/brb-1/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 7)
+### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 8)
 
+- **barb2010 · 65:** «[Karl Cole 51, Carlos Ward 90+2]» → «[Karl Cole 51; Carlos Ward 90+2]»: autores de cada lado (BRB1-013)
 - **barb07 · 314:** «in a 1-1 draw with» → «in a 1 to 1 draw with»: nota lida como jogo
 - **barb00 · 105:** «Postponed matches [May]» → «[date unknown]»: jogos sem data (maio de 2000)
 - **barb04 · 105:** «Inferred Results [dates and home/away unknown; between Apr 10 and May 2]» → «[date unknown]»: jogos sem data nem mando (entre 10/04 e 02/05/2004)
@@ -362,35 +365,15 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 
 - Até 1997 quase só o campeão (1950, 1951, 1952, 1961, 1964, 1966 e 1967 com jogos ou a tabela da página); 1998, 1999, 2000, 2002 e 2004 com parte dos jogos. A 2001 está completa desde 24/12 (72 jogos e a tabela, BRB1-001). Fonte que resolveria: a BFA (Barbados Football Association) ou o Barbados Advocate / Nation da época (a RSSSF usa o Advocate).
 - 1999: vice Youth Milan e 3º Paradise, pelo topo da tabela mais recente (D-213 A). 2019: a tabela do começo da página é anterior ao último jogo (07/05); a "Final Tables" fecha com os jogos (BRB1-019). 2020: abandonado, sem campeão; a classificação é a tabela da parada.
-- Abertos: BRB1-013 (sobram 3 jogos com gols_texto, que não dá para dividir sem inventar: 2010-0008, 2011-0086 e a nota do jogo abandonado 2003-0009); BRB1-022 (2003: a página não diz quem caiu da 1ª e não há 2ª fonte).
+- BRB1-013: o 2010-0008 tem os autores separados pela própria página (Karl Cole pelo Paradise, Carlos Ward pelo Silver Sands) e a nota do abandono do 2003-0009 vai para a observação; aberto o 2011-0086 (o ";" da página fora do lugar). Aberto: BRB1-022 (2003: a página não diz quem caiu da 1ª e não há 2ª fonte).
 - Identidades: Weymouth Wales = New South Wales = Pan-Am Wales (como a RSSSF conta); BDF = Barbados Defence Force; a seleção sub-21 jogou em 2001 e 2002 ("Barbados U-21").
 - Fora a liga da Challenge Cup de antes de 1937. A ESPN não cobre a liga; o ogol só para os escudos (data/cache/ogol-brb-1/).
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/brb-1.md`):
 
-- BRB1-001 (alta) A campeão/vice — 2001: A página tem a 'Final Table' de 2001 (linhas 14-25 e 196-207): 1.Paradise 43, 2.Youth Milan 41, 3.Notre Dame 35, 4.Pride of Gall Hill 25, 5.Barbados U-21 24, 6.Haynesville 14, 7.Benfica 14, 8.Brittons Hill 13, linha de c
-- BRB1-002 (alta) B rebaixados — 1999: Página: 'Relegated: Mike's Trading (Clarke's Hill) and World of Nature Empire.' (linha 78, em linha à parte, fora da tabela) | SUGESTÃO: Clarke's Hill rebaixado em 1999; fonte: https://www.rsssf.org/tablesb/barb99.html ;
-- BRB1-003 (alta) A vice/B classificação — 1999: A página dá depois o 'Top of table' (após 16/05, linhas 59-63): 1.Notre Dame 27, 2.Youth Milan 26, 3.Paradise 24, e ainda os jogos de 23 e 30/05; o Gall Hill tinha 21 em abril e perdeu do Youth Milan em 16/05. A tabela d
-- BRB1-004 (alta) A vice/B classificação — 1951: A 'Final Table' da página (linhas 12-18 e 63-69): 1.Spartan 10 (1.22, quer dizer 2.22), 2.Notre Dame 10 (1.86), 3.Carlton 10 (1.58): desempate pelo goal average (gols pró/contra: 20/9, 13/7, 19/12) | SUGESTÃO: vice Notre
-- BRB1-005 (alta) A vice/B classificação — 1964: Página 'Barbados Division 1 1964, reportedly': 1.Notre Dame 29 [champion], 2.Everton 28, 3.Empire 24, 4.New South Wales 23, 5.Carlton 23, 6.Rangers 19, 7.Pickwick Rovers 11 [relegated], 8.Combermere 4, 9.College 4, 10.Lo
-- BRB1-006 (alta) B rebaixados — 2007: barb07 (linhas 310-315): 'on Feb 16, 2008, it was decided to admit Haggatt Hall to the 2008 top level'; barb08 (linha 27): 'Haggatt Hall readmitted on Feb 16, 2008'. A regra de 56be6d25 ('readmitted' não marca) não pegou
-- BRB1-007 (media) C datas — 2019: ogol (cache da coleta, edição 141631): os 36 jogos têm o mesmo placar e a data 365 dias antes (ex.: Porey Springs 2-2 Brittons Hill em 2018-10-21; pacote 2019-10-21); Wikipedia en 2018-19 Barbados Premier League: 'The se
-- BRB1-008 (media) C datas — 2011: Página: '[Mar 15 (postponed on Mar 6 due to clash with cricket matches)]', '[Mar 22 (postponed ...)]' e '[Mar 29 (postponed on Mar 8 due to incorrect marking of field]' (linhas 81, 84 e 97): o cabeçalho com texto não é l
-- BRB1-009 (media) B punição — 2018: Página: '6.Rendezvous 16 1 4 11 22-67 -5 [-12] Relegated' e 'NB: Rendezvous 12 points deducted' (linhas 43-45); Wikipedia en 2018 Barbados Premier League: startpoints_REN=-12. A linha com pontos negativos não é lida | SU
-- BRB1-010 (media) B classificação — 2016: A ordem da página contradiz os próprios pontos; a Wikipedia en (2016 Barbados Premier Division: team6=NOT, team7=BRI) e a soma dos jogos (pacote e ogol) dão Notre Dame 6º com 21 e Brittons Hill 7º com 20 | SUGESTÃO: Notr
-- BRB1-011 (media) D artilheiros — 2002, 2011: 2002: a página dá 'Topscorers: Kenroy Skinner (Youth Milan) 7, John Parris 5, Ryan Lucas 5' (o pacote tem só 12 dos 72 jogos); 2011: RSSSF 12, Wikipedia en 13. Defeito comum (LCA1-003, ZAM1-012, VIN1-007). D-75: só com 2
-- BRB1-012 (media) C jogos — 1999, 2000: Em 1999-2001 os empates iam aos pênaltis (2 pontos para quem ganha, 1 para quem perde: tabela de 2001, '13 2/ 0 1' = 43): esses jogos foram empates decididos nos pênaltis, não vitórias. O 'drw' some sem aviso (defeito co
 - BRB1-013 (baixa) D autores — 2001 a 2011: Causas: 'own goal'/'og' derruba o jogo inteiro (ex.: 2004-0011 'Ryan Lucas 3, 36, 88, own goal 49'; 2007-0032; 2011-0003); o formato de 2001 'Nome N' = N gols (2001-0001 'Kirk Cox 4'); minuto escrito como placar ('3-1');
-- BRB1-014 (baixa) C datas — 1999, 2000, 2003, 2004, 2024: Página de 2024 (linhas 72 e 83): '[date unknown, but played between Feb 22 and Mar 12]': a regra de intervalo de 56be6d25 não reconhece esse formato | SUGESTÃO: observação 'data provável dd/mm (a página põe ?)' nos 12, e
-- BRB1-015 (baixa) C W.O. — 2000: Página: 'Paradise awd Spooners Hill [Spooners Hill dns]' (rodada 10): vitória do Paradise por W.O. | SUGESTÃO: W.O. para o Paradise (resultado_especial wo, observação 'o Spooners Hill não compareceu'); fonte: https://www
-- BRB1-016 (baixa) B ajustes — 1966, 2003, 2005: As páginas não falam de punição: a de 1966 é 'reportedly' (pontos que não fecham com V/E/D) e as de 2003 e 2005 não têm nota | SUGESTÃO: observação 'os pontos da página não fecham com V/E/D; a página não explica', sem ch
-- BRB1-017 (baixa) C rodada — 2000, 2003, 2004: A página de 2004 só numera as rodadas 1 a 4; a de 2003 dá 'Third Place Match [Jun 1]' sem rodada | SUGESTÃO: rodada vazia onde a página não dá; fonte: https://www.rsssf.org/tablesb/barb04.html ; mexer em: coleta/comum-co
-- BRB1-018 (baixa) A formato — 1961, 1964, 1966, 1967, 2019: As páginas dão tabelas de liga ('Division 1 partial table', 'reportedly'); a final de 2019 é em 3 jogos ('First/Second/Third Leg' e 'Final Table') | SUGESTÃO: 'só a tabela; pontos corridos' e, em 2019, 'melhor de 3'; fon
-- BRB1-019 (baixa) B conferência — 2019: O jogo não é a mais: os 12 clubes têm 22 jogos no pacote, e a 'Final Tables' da página (linhas 294-316) conta o 1-1 (Weymouth 22 12 5 5 52-19 41; Empire 22 15 4 3 44-23 49). O que diverge é a tabela intermediária 'Tables
-- BRB1-020 (baixa) C mando — 2018: A página repete o mando (rodadas 2 e 10); o ogol dá o 2º como Silver Sands 1-6 Weymouth Wales em 20/05/2018 (https://www.ogol.com.br/jogo/2018-05-20-silver-sands-weymouth-wales/5892654) | SUGESTÃO: 2018-05-20 Silver Sand
-- BRB1-021 (baixa) B classificação — 2020: A página tem a 'Table at abandonment' (linhas 14-28), igual à ordem calculada e à da Wikipedia en (2020 Barbados Premier League); só não foi lida | SUGESTÃO: ler a tabela da parada (fonte RSSSF); fonte: https://www.rsssf
 - BRB1-022 (baixa) B rebaixados — 2003: A página de 2003 não diz quem caiu na 1ª (só 'Promoted: Beverley Hills and Eden Stars' na Division One); não achei 2ª fonte, e a regra é não marcar pela ausência | SUGESTÃO: deixar como está até achar fonte (Nation ou Ad
-- BRB1-023 (baixa) C jogos — 2004: Página: 'Inferred Results [dates and home/away unknown; between Apr 10 and May 2]' (linha 103); a explicação está só no relatório. Os outros jogos de 2004 não desfazem a dúvida (Notre Dame x Ellerton e Gall Hill x Eden S
+- RC5-194 (baixa) A num_clubes — 1964: barb64 l.11-20 dá 10 clubes (Notre Dame ... Lodge School) | SUGESTÃO: num_clubes 10 na edição 1964; fonte: https://www.rsssf.org/tablesb/barb64.html ; mexer em: coleta/brb-1/importar.py (num_clubes das edições com tabela
 
 ## 10. Arquivos e comandos
 

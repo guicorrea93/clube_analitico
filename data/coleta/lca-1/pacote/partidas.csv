@@ -7,12 +7,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0001,2000,Quartas de final,,,,,DCYO,Roots Alley Ballers,1,0,,,,,,,RSSSF,rsssf:stlucia00:36,,1st leg
 2000-0002,2000,Quartas de final,,,,,VSADC,Nyabinghi,1,2,,,,,,,RSSSF,rsssf:stlucia00:37,,ida e volta numa linha só
 2000-0003,2000,Quartas de final,,,,,Nyabinghi,VSADC,3,2,,,,,,,RSSSF,rsssf:stlucia00:37,,ida e volta numa linha só; mando da volta presumido
-2000-0004,2000,Quartas de final,,,,,Orion (Santa Lúcia),Square United,,,,,wo,,,,RSSSF,rsssf:stlucia00:38,,vitória do Square United sem placar conhecido (a página diz só quem venceu); ida e volta numa linha só; mando da volta presumido
+2000-0004,2000,Quartas de final,,,,,Orion (Santa Lúcia),Square United,,,,,vit_v,,,,RSSSF,rsssf:stlucia00:38,,vitória do Square United sem placar conhecido (a página diz só quem venceu); ida e volta numa linha só; mando da volta presumido
 2000-0005,2000,Quartas de final,,,,,Lancers,Northern United (Santa Lúcia),1,1,,,,,,,RSSSF,rsssf:stlucia00:39,,ida e volta numa linha só
 2000-0006,2000,Quartas de final,,,,,Northern United (Santa Lúcia),Lancers,2,1,,,,,,,RSSSF,rsssf:stlucia00:39,,ida e volta numa linha só; mando da volta presumido
 2000-0007,2000,Quartas de final,,,,,Square United,Orion (Santa Lúcia),,,,,emp,,,,RSSSF,rsssf:stlucia00:38 (ida),,"empate sem placar conhecido (a página diz só drw); ida e volta numa linha só (""drw  bt""): a ida, empatada sem placar conhecido"
-2000-0008,2000,Semifinal,,,,,Northern United (Santa Lúcia),Square United,,,,,wo,,,,RSSSF,rsssf:stlucia00:42,,vitória do Square United sem placar conhecido (a página diz só quem venceu)
-2000-0009,2000,Semifinal,,,,,Roots Alley Ballers,Nyabinghi,,,,,wo,,,,RSSSF,rsssf:stlucia00:43,,vitória do Roots Alley Ballers sem placar conhecido (a página diz só quem venceu)
+2000-0008,2000,Semifinal,,,,,Northern United (Santa Lúcia),Square United,,,,,vit_v,,,,RSSSF,rsssf:stlucia00:42,,vitória do Square United sem placar conhecido (a página diz só quem venceu)
+2000-0009,2000,Semifinal,,,,,Roots Alley Ballers,Nyabinghi,,,,,vit_m,,,,RSSSF,rsssf:stlucia00:43,,vitória do Roots Alley Ballers sem placar conhecido (a página diz só quem venceu)
 2000-0010,2000,Final,,,,,Roots Alley Ballers,Square United,2,0,,,,,,,RSSSF,rsssf:stlucia00:46,,
 2001-0001,2001,Quartas de final,,,2001-09-12,,Orion (Santa Lúcia),Roots Alley Ballers,2,0,,,,,,,RSSSF,rsssf:stlucia01:16,,
 2001-0002,2001,Semifinal,,,,,Orion (Santa Lúcia),GSYO,3,3,4,5,,,,,RSSSF,rsssf:stlucia01:20,,4-5 pen
@@ -24,7 +24,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-04-0002,2003/04,Fase única,,,,,Pioneers FC,Northern United (Santa Lúcia),1,1,,,,,,,RSSSF,rsssf:stlucia03:33,,
 2003-04-0003,2003/04,Fase única,,,,,Pakis,Lancers,3,2,,,,,,,RSSSF,rsssf:stlucia03:34,,
 2003-04-0004,2003/04,Fase única,,,,,VSADC,DCYO,4,0,,,,,,,RSSSF,rsssf:stlucia03:35,,
-2003-04-0005,2003/04,Fase única,,,,,GSYO,VSADC,,,,,wo,,,,RSSSF,rsssf:stlucia03:38,,vitória do GSYO sem placar conhecido (a página diz só quem venceu); data entre 15/11/2003 e 16/11/2003 (a página dá só o intervalo)
+2003-04-0005,2003/04,Fase única,,,,,GSYO,VSADC,,,,,vit_m,,,,RSSSF,rsssf:stlucia03:38,,vitória do GSYO sem placar conhecido (a página diz só quem venceu); data entre 15/11/2003 e 16/11/2003 (a página dá só o intervalo)
 2003-04-0006,2003/04,Fase única,,,2003-11-19,,Pioneers FC,VSADC,1,1,,,,,,,RSSSF,rsssf:stlucia03:41,,
 2003-04-0007,2003/04,Fase única,,,2003-11-19,,DCYO,Roots Alley Ballers,1,4,,,,,,,RSSSF,rsssf:stlucia03:42,,
 2003-04-0008,2003/04,Fase única,,,2003-11-19,,Northern United (Santa Lúcia),Square United,3,2,,,,,,,RSSSF,rsssf:stlucia03:43,,
@@ -36,7 +36,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-04-0014,2003/04,Fase única,,,,,Challengers,Pioneers FC,2,1,,,,,,,RSSSF,rsssf:stlucia03:73,,
 2003-04-0015,2003/04,Fase única,,,,,VSADC,Pioneers FC,1,1,,,,,,,RSSSF,rsssf:stlucia03:76,,pode ser repetição do Pioneers 1-1 VSADC de 19/11/2003 ou de 03/12/2003 (a página dá o mesmo placar três vezes)
 2003-04-0016,2003/04,Fase única,,,,,Nyabinghi,Lancers,2,2,,,,,,,RSSSF,rsssf:stlucia03:77,,
-2003-04-0017,2003/04,Fase única,,,,,Roots Alley Ballers,Nyabinghi,,,,,wo,,,,RSSSF,rsssf:stlucia03:79,,vitória do Roots Alley Ballers sem placar conhecido (a página diz só quem venceu)
+2003-04-0017,2003/04,Fase única,,,,,Roots Alley Ballers,Nyabinghi,,,,,vit_m,,,,RSSSF,rsssf:stlucia03:79,,vitória do Roots Alley Ballers sem placar conhecido (a página diz só quem venceu)
 2003-04-0018,2003/04,Fase única,,,,,Pakis,VSADC,2,1,,,,,,,RSSSF,rsssf:stlucia03:91,,
 2003-04-0019,2003/04,Fase única,,,,,Northern United (Santa Lúcia),GSYO,1,1,,,,,,,RSSSF,rsssf:stlucia03:92,,
 2003-04-0020,2003/04,Fase única,,,,,Roots Alley Ballers,Orion (Santa Lúcia),2,0,,,,,,,RSSSF,rsssf:stlucia03:93,,
@@ -258,16 +258,16 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2011-0025,2011,Fase única,,8,,,Northern United (Santa Lúcia),Big Players,0,1,,,,,,,RSSSF,rsssf:stlucia2012:85,,
 2011-0026,2011,Fase única,,9,,,Big Players,Square United,0,1,,,,,,,RSSSF,rsssf:stlucia2012:93,,
 2011-0027,2011,Fase única,,10,,,Big Players,Lancers,2,0,,,,,,,RSSSF,rsssf:stlucia2012:96,,
-2011-0028,2011,Fase única,,,2011-09-11,,Pakis,Big Players,,,,,wo,,,,RSSSF,rsssf:stlucia2012:100,,vitória do Pakis sem placar conhecido (a página diz só quem venceu)
+2011-0028,2011,Fase única,,,2011-09-11,,Pakis,Big Players,,,,,vit_m,,,,RSSSF,rsssf:stlucia2012:100,,vitória do Pakis sem placar conhecido (a página diz só quem venceu)
 2011-0029,2011,Fase única,,,2011-09-18,,Pakis,Lancers,2,1,,,,,,,RSSSF,rsssf:stlucia2012:103,,
 2011-0030,2011,Fase única,,,2011-09-18,,Square United,Challengers,2,0,,,,,,,RSSSF,rsssf:stlucia2012:104,,
 2011-0031,2011,Fase única,,,2011-09-21,,VSADC,Lancers,3,0,,,,,,,RSSSF,rsssf:stlucia2012:107,,
 2011-0032,2011,Fase única,,,2011-09-25,,Square United,Pakis,2,3,,,,,,,RSSSF,rsssf:stlucia2012:109,,
 2011-0033,2011,Fase única,,,2011-09-25,,Challengers,Northern United (Santa Lúcia),1,2,,,,,,,RSSSF,rsssf:stlucia2012:110,,
 2011-0034,2011,Fase única,,,2011-09-25,,Rovers United,Big Players,1,2,,,,,,,RSSSF,rsssf:stlucia2012:111,,
-2011-0035,2011,Fase única,,13,2011-10-02,,Northern United (Santa Lúcia),Square United,,,,,wo,,,,RSSSF,rsssf:stlucia2012:128,,vitória do Northern United (Santa Lúcia) sem placar conhecido (a página diz só quem venceu)
+2011-0035,2011,Fase única,,13,2011-10-02,,Northern United (Santa Lúcia),Square United,,,,,vit_m,,,,RSSSF,rsssf:stlucia2012:128,,vitória do Northern United (Santa Lúcia) sem placar conhecido (a página diz só quem venceu)
 2011-0036,2011,Fase única,,13,2011-10-02,,VSADC,Pakis,5,1,,,,,,,RSSSF,rsssf:stlucia2012:129,,
-2011-0037,2011,Fase única,,14,2011-10-08,,VSADC,Square United,,,,,wo,,,,RSSSF,rsssf:stlucia2012:141,,vitória do VSADC sem placar conhecido (a página diz só quem venceu)
+2011-0037,2011,Fase única,,14,2011-10-08,,VSADC,Square United,,,,,vit_m,,,,RSSSF,rsssf:stlucia2012:141,,vitória do VSADC sem placar conhecido (a página diz só quem venceu)
 2011-0038,2011,Fase única,,14,2011-10-23,,Rovers United,Northern United (Santa Lúcia),2,1,,,,,,,RSSSF,rsssf:stlucia2012:143,,
 2012-0001,2012,Fase única,,1,2012-04-01,,Square United,Aux Lyons United,0,4,,,,,,,RSSSF,rsssf:stlucia2012b:32,,
 2012-0002,2012,Fase única,,1,2012-04-01,,VSADC,Big Players,1,1,,,,,,,RSSSF,rsssf:stlucia2012b:33,,
@@ -409,7 +409,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2020-0005,2020,Fase única,,1,2020-03-04,,Platinum FC,VSADC,0,0,,,,,,,RSSSF,rsssf:stlucia2020:46,,
 2020-0006,2020,Fase única,,2,2020-03-04,,Monchy United,El Niños FC,1,0,,,,,,,RSSSF,rsssf:stlucia2020:50,,
 2020-0007,2020,Fase única,,2,2020-03-11,,Big Players,Ti Rocher,2,3,,,,,,,RSSSF,rsssf:stlucia2020:52,,
-2020-0008,2020,Fase única,,2,2020-03-11,,Knights SC,VSADC,1,0,,,,,,,RSSSF,rsssf:stlucia2020:53,,not played
+2020-0008,2020,Fase única,,2,2020-03-11,,Knights SC,VSADC,1,0,,,,,,,RSSSF,rsssf:stlucia2020:53,,
 2021-0001,2021,Fase única,,3,2021-07-11,,Northern United (Santa Lúcia),El Niños FC,2,1,,,,,,,RSSSF,rsssf:stlucia2021:42,,
 2021-0002,2021,Fase única,,3,2021-07-11,,Knights SC,GMC United,1,3,,,,,,,RSSSF,rsssf:stlucia2021:43,,
 2021-0003,2021,Fase única,,3,2021-07-11,,VSADC,Ti Rocher,3,2,,,,,,,RSSSF,rsssf:stlucia2021:44,,

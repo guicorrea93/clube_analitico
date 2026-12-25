@@ -15,7 +15,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-99-0014,1998/99,Fase única,,8,1999-01-31,,Sporting San Juan,Atléticos de Río Piedras,2,1,,,,,,,RSSSF,rsssf:p-rico99:39,,
 1998-99-0015,1998/99,Fase única,,11,,,Academia Quintana,Fraigcomar,7,2,,,,,,,RSSSF,rsssf:p-rico99:42,,
 1998-99-0016,1998/99,Fase única,,11,,,Nacional de Carolina,Guayacanes de Guayanilla,7,2,,,,,,,RSSSF,rsssf:p-rico99:43,,
-1998-99-0017,1998/99,Fase única,,11,,,Atléticos de Río Piedras,Piratas de Cabo Rojo,,,,,wo,,,,RSSSF,rsssf:p-rico99:44,,vitória do Atléticos de Río Piedras sem placar conhecido (a página diz só quem venceu)
+1998-99-0017,1998/99,Fase única,,11,,,Atléticos de Río Piedras,Piratas de Cabo Rojo,,,,,vit_m,,,,RSSSF,rsssf:p-rico99:44,,vitória do Atléticos de Río Piedras sem placar conhecido (a página diz só quem venceu)
 1998-99-0018,1998/99,Fase única,,11,,,Roosevelt FC,Vega Alta FC,2,1,,,,,,,RSSSF,rsssf:p-rico99:45,,
 1998-99-0019,1998/99,Fase única,,12,,,Sporting San Juan,Vega Alta FC,3,1,,,,,,,RSSSF,rsssf:p-rico99:48,,data entre 13/02/1999 e 14/02/1999 (a página dá só o intervalo)
 1998-99-0020,1998/99,Fase única,,12,,,Fraigcomar,Roosevelt FC,2,0,,,,,,,RSSSF,rsssf:p-rico99:49,,data entre 13/02/1999 e 14/02/1999 (a página dá só o intervalo)
@@ -83,8 +83,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-02-0054,2001/02,Fase única,,14,2002-02-03,,Atléticos de Río Piedras,Roosevelt FC,3,3,,,,,,,RSSSF,rsssf:p-rico02:127,,
 2001-02-0055,2001/02,Fase única,,14,2002-02-03,,Bayamón-Lincoln,CF Maunabo,2,3,,,,,,,RSSSF,rsssf:p-rico02:128,,
 2001-02-0056,2001/02,Fase única,,14,2002-02-06,,Academia Quintana,Nacional de Carolina,4,2,,,,,,,RSSSF,rsssf:p-rico02:130,,
-2005-0001,2005,Primeira fase,1,1,,,Huracanes de Caguas,Mayagüez FC,1,0,,,,,,,RSSSF,rsssf:p-rico05:180,,
-2005-0002,2005,Primeira fase,1,1,,,Academia Quintana,Magic de San Juan,1,0,,,,,,,RSSSF,rsssf:p-rico05:181,,
+2005-0001,2005,Primeira fase,1,1,,,Huracanes de Caguas,Mayagüez FC,1,0,,,,,,,RSSSF,rsssf:p-rico05:180,,"data provável 23/10/2005 (a página: ""[Oct 23; inferred]"")"
+2005-0002,2005,Primeira fase,1,1,,,Academia Quintana,Magic de San Juan,1,0,,,,,,,RSSSF,rsssf:p-rico05:181,,"data provável 23/10/2005 (a página: ""[Oct 23; inferred]"")"
 2005-0003,2005,Primeira fase,1,2,,,Huracanes de Caguas,Academia Quintana,1,0,,,,,,,RSSSF,rsssf:p-rico05:184,,
 2005-0004,2005,Primeira fase,1,2,,,Magic de San Juan,Mayagüez FC,3,0,,,,,,,RSSSF,rsssf:p-rico05:185,,
 2005-0005,2005,Primeira fase,1,3,2005-11-20,,Academia Quintana,Magic de San Juan,2,0,,,,,,,RSSSF,rsssf:p-rico05:188,,
@@ -93,7 +93,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0008,2005,Primeira fase,2,,,,Gigantes de Carolina,Atléticos de Levittown,3,1,,,,,,,RSSSF,rsssf:p-rico05:205,,
 2005-0009,2005,Primeira fase,2,,,,Fraigcomar,Bayamón FC,5,0,,,,,,,RSSSF,rsssf:p-rico05:206,,
 2005-0010,2005,Primeira fase,2,,,,Atléticos de Levittown,Bayamón FC,5,1,,,,,,,RSSSF,rsssf:p-rico05:207,,
-2005-0011,2005,Primeira fase,2,,,,Fraigcomar,Gigantes de Carolina,,,,,wo,,,,RSSSF,rsssf:p-rico05:208,,vitória do Fraigcomar sem placar conhecido (a página diz só quem venceu)
+2005-0011,2005,Primeira fase,2,,,,Fraigcomar,Gigantes de Carolina,,,,,vit_m,,,,RSSSF,rsssf:p-rico05:208,,vitória do Fraigcomar sem placar conhecido (a página diz só quem venceu)
 2005-0012,2005,Primeira fase,2,3,2005-11-20,,Bayamón FC,Gigantes de Carolina,1,4,,,,,,,RSSSF,rsssf:p-rico05:211,,
 2005-0013,2005,Primeira fase,2,3,2005-11-20,,Atléticos de Levittown,Fraigcomar,0,2,,,,,,,RSSSF,rsssf:p-rico05:212,,
 2005-0014,2005,Primeira fase,2,4,2005-11-27,,Gigantes de Carolina,Atléticos de Levittown,7,2,,,,,,,RSSSF,rsssf:p-rico05:215,,

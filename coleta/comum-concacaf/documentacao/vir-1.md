@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 150 (132 com placar); **gols:** 612; **gols com autor:** 74 (12%); **cartões:** 0.
 - **Clubes:** 18; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 19 edições; **tabelas publicadas guardadas para conferência:** 21 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 970f7a5d7.
+- **No banco:** ainda não; **último commit do pacote:** cfdf9236b.
 - **Observação da competição:** Título nacional das Ilhas Virgens Americanas, uma edição por título da seção "Overall championship" da lista de campeões da RSSSF (18 títulos de 1997/98 a 2025, com o vice), e 2019/20, abandonada pela covid-19. Só a fase nacional: até 2016/17, em 2022/23, 2024 e 2025 o quadrangular final entre os 2 primeiros da liga de Saint Croix e os 2 de Saint Thomas/Saint John (semifinais, 3º lugar e final); 2018/19 e 2019/20 a Premier League com clubes das duas ilhas. As ligas das ilhas ficam de fora; 1997/98 só com o campeão e o vice.
 
 ## 2. Edições, fontes e regras
@@ -254,11 +254,6 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - Dúvidas da própria página, explicadas no relatório: em 2004/05 o Rovers 4-1 Positive Vibes vem com "[1-4?]" (fica o 4-1, e os autores seguem a ordem da página); em 2006/07 o 3º lugar é "bt", sem placar; na 2019/20, abandonada, entram 26 jogos disputados e 15 "n/p".
 - Identidades: United We Stand = UWS Upsetters (como a lista conta); Helenites = Hellenites; Unique = Unique and Tropical; Laraza = LRVI. Ficam separados por falta de fonte: Positive Vibes, Haitian Victory e Positive Vibes Victory (2016/17), e também Haitian Stars.
 - Fora: as ligas de Saint Croix (1968/69 a 2025) e de Saint Thomas/Saint John (1971 a 2025), que podem virar competições regionais próprias (as páginas já estão em data/coleta/vir-1/rsssf/), e as copas. A ESPN não cobre a liga e o ogol não tem a liga (sem escudos pelo ogol).
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/vir-1.md`):
-
-- VIR1-001 (media) D artilheiros — 2008/09; 2013/14; 2015/16; 2018/19: As três primeiras edições têm 4 jogos (ou 2) da fase nacional: a contagem não é o artilheiro do campeonato e é uma fonte só (D-75; regra do PAN1-007: contagem só com 10 jogos ou mais; LCA1-003, VIN1-007). 2018/19: a Wiki
-- VIR1-002 (baixa) A edições (temporada incerta) — 1997/98: usamaagdchamp: "1  1997/98?   MI Roc Masters   Helenites" (com interrogação); a Wikipédia en põe o título em 1998–99 e dá 1997–98 como "not played" | SUGESTÃO: manter 1997/98 (a lista), com a observação "a lista marca a 
 
 ## 10. Arquivos e comandos
 

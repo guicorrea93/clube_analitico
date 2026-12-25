@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 2329 (2308 com placar); **gols:** 7305; **gols com autor:** 970 (13%); **cartões:** 0.
 - **Clubes:** 34; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 50 edições; **tabelas publicadas guardadas para conferência:** 336 linhas.
-- **No banco:** sim; **último commit do pacote:** 56be6d253.
+- **No banco:** sim; **último commit do pacote:** cfdf9236b.
 - **Observação da competição:** 1ª divisão de São Cristóvão e Névis (a liga de São Cristóvão, da SKNFA) de 1951/52 a 2025/26, uma edição por título, como a lista de campeões da RSSSF (50 títulos): até 1998 quase só o campeão (os anos sem campeão conhecido sem edição); de 1999 em diante a temporada com a fase final e a final em dois ou três jogos. A liga regional de Névis fica de fora.
 
 ## 2. Edições, fontes e regras
@@ -90,8 +90,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1951/52 a 1998: Campeonato São-Cristovense <ano>
 - 1999 a 2006/07: Premier Division <ano>
 - 2007/08: SKNFA Premier League <ano>
-- 2008/09 a 2017/18: SKNFA Super League <ano>
-- 2019/20 a 2025/26: SKNFA Premier League <ano>
+- 2008/09 a 2025/26: SKNFA Super League <ano>
 
 **Formato** (fases na ordem, do edicoes.csv):
 
@@ -179,7 +178,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1998: só o campeão (lista da RSSSF, stkittschamp.html): a RSSSF não tem os jogos desta temporada
 - 1999: jogos incompletos: a página da RSSSF não tem todos os jogos da fase de liga; a classificação é a tabela publicada
 - 2000/01: jogos incompletos: a página da RSSSF não tem todos os jogos da fase de liga; a classificação é a tabela publicada
-- 2001/02: jogos incompletos: a página da RSSSF não tem alguns jogos da fase de liga (a tabela publicada tem mais); a classificação é a tabela publicada
+- 2001/02: jogos incompletos: a página da RSSSF não tem alguns jogos da fase de liga e não tem a tabela final (a classificação fica com o campeão, o vice e o rebaixado); a página dá o Blackburns como rebaixado, mas ele jogou 2002/03 na 1ª divisão
 - 2002/03: jogos incompletos: a página da RSSSF não tem alguns jogos da fase de liga (a tabela publicada tem mais); a classificação é a tabela publicada
 - 2004/05: jogos incompletos: a página da RSSSF não tem todos os jogos da fase de liga; a classificação é a tabela publicada
 - 2005/06: jogos incompletos: a página da RSSSF não tem alguns jogos da fase de liga (a tabela publicada tem mais); a classificação é a tabela publicada
@@ -395,21 +394,8 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/skn-1.md`):
 
-- SKN1-001 (alta) B classificação (D-02) — 2002/03; 2004/05; 2005/06; 2010/11; 2012/13; 2015/16; 2023; 2019/20; 2021/22: Tabelas finais da fase final na página (Final Four / Super Six): 2002/03 3 Garden Hotspurs 1 pt 0-3, 4 Cayon 1 pt 2-6 (stkitts03 l.173); 2004/05 3 Garden 3 pts, 4 Newtown 3 (stkitts05 l.108); 2005/06 o SKNOC pôs o Garden
-- SKN1-002 (alta) B rebaixados (frase desfeita) — 2011/12: stkitts2012 l.40-43: "8.Cayon FC ... Relegated", "9.Mantab FC ... Relegated" e logo abaixo "NB: Cayon and Mantab were eventually retained for the top level"; stkitts2013 tem os dois na tabela de 2012/13. | SUGESTÃO: tira
-- SKN1-003 (alta) B rebaixados (frase da página) — 1999; 2001/02: stkitts00 l.12 (abertura de 2000/01): "Relegated to First Division: St. Peter's FC" (o St. Peter's não joga 2000/01); stkitts02 l.78: "Relegated: Blackburns FC and St. Peter's FC": o St. Peter's não joga 2002/03 e volta 
-- SKN1-004 (media) B rebaixados (sem frase) — 2008/09; 2006/07; 2003/04; 2002/03; 2009/10: 2008/09: na tabela da Super League a linha de corte está entre o 9º e o 10º (stkitts09 l.159-161), e o St. Thomas joga a Division One 2009/10 ("St. Thomas Strikers promoted", stkitts2010 l.743). 2006/07: Wikipédia en Cay
-- SKN1-005 (media) B classificação parcial — 2001/02: stkitts02 l.31: "1.Garden Hotspurs 3 3 0 0 10- 2 9" é a tabela depois da 3ª rodada, não a final; a Premier Division tinha 7 clubes (Blackburns, rebaixado, não tem jogo na página). | SUGESTÃO: vice sem números (sem_campan
-- SKN1-006 (media) C jogos (pré-temporada) — 2001/02: stkitts02 l.18-19: "Pre-Season Match ? [Sep 23]" (jogo de pré-temporada, antes da Round 1). | SUGESTÃO: tirar o jogo (CORRIGE com descartar); mexer em: coleta/skn-1/explicacoes.py (CORRIGE) ou ler_rsssf.py (seção "Pre-Se
-- SKN1-007 (media) C datas (cabeçalho na coluna da nota) — 2008/09; 2019/20: Na página, a linha do cabeçalho de data tem também o fim da nota do jogo de cima, na coluna da direita: stkitts09 l.266-267 "Challengers United 3-0 Parsons [not played;" / "[May 16]   apparently awarded]"; stkitts2020 l.
-- SKN1-008 (baixa) C observações (nota cortada) — 1996; 1997; 2008/09; 2010/11; 2013/14; 2025: Notas de 2 a 3 linhas na página: stkitts96 l.13-16 ("Cayon had beaten Newtown in the first half of the season; red card for Mickey Dunrod..."); stkitts97 l.14-16 ("...later points awarded to Cayon anyway"); stkitts09 l.3
-- SKN1-009 (baixa) C rodadas e texto — 2001/02: stkitts02 l.28-38 e l.53-59: os jogos de fevereiro vêm depois de uma tabela parcial, sem rodada; o Final Four tem "Round 1" e "Round 2"; a linha é "Garden Hotspurs 0-2 Cayon  Rockets" (dois espaços). | SUGESTÃO: rodada v
-- SKN1-010 (baixa) A nome oficial — 1951/52 a 2025/26: A liga se chamou Premier Division (RSSSF 1999 a 2007/08), SKNFA Digicel Super League (2008/09 a 2018/19: títulos das páginas stkitts09 a stkitts2019; Wikipédia en "2015–16 SKNFA Super League", "previously SKNFA Digicel S
-- SKN1-011 (media) E clubes (identidade) — 2012/13 a 2016/17; 2017/18 a 2023: Wikipédia en (artigo "SPD United FC"): "Saddlers United Football Club (formerly known as SPD United FC)"; a SKNFA chama os dois de "Fast Cash SPD United" (2015/16, 2016/17) e "Fast Cash Saddlers United" (2017/18 em diant
-- SKN1-012 (baixa) C placares (2ª fonte) — 2015/16; 2016/17; 2017/18; 2021/22; 2024: SKNFA (sknfa.com, eventos da Premier League): 4-2; UORJ 1-2 Village (o vencedor muda); 1-0; 3-0; 5-0; 11-0; 3-1. Nos outros 1.098 dos 1.107 jogos casados (2015/16 a 2025/26) o placar é igual (revisao/SKN1/cc_sknfa.py). |
-- SKN1-017 (media) A/B edição só com o campeão (a página tem a tabela e os jogos) — 1978; 1963: A página da coleta stkitts78.html ("St Kitts league championship 1978 (Carib football league) - First Division") tem 37 linhas de jogo (28 com placar, 6 "bt", 3 sem resultado) de 10/08 a 25/10/1978 e a tabela de 9 clubes
-- SKN1-018 (media) C jogos fora do pacote (empates "drw") — 2004/05: stkitts05 l.55-58 "[Feb 19, inferred] Newtown U. drw St Peter's" e l.64-65 "[Feb 27] St Paul's drw St Peter's". O ler_rsssf.py da skn-1 (copiado do guy-1) ainda diz "Os empates sem placar (drw) ficam de fora" (l.101): o 
-- SKN1-019 (baixa) D autores de gols — 2009/10; 2008/09: stkitts2010 l.161-162 '[Orlando "Mitchum 9, 84, ...' (aspas da página); stkitts09 l.428-430 "[Javien Blanchette (also credited to Rasheed Hodge) 2, / Rasheed Hodge 25, George Isaac 66]": o parêntese e a quebra de linha f
+- RC5-186 (media) B classificação (linha sem posição) — 2001/02: A linha só existe porque o comum põe no fim o rebaixado da frase "Relegated: Blackburns FC and St. Peter's FC" (stkitts02 l.78), pela linha_sem_posicao; o NAO_REBAIXADOS tirou a marca, mas deixou a linha. Sem a marca, na
+- RC5-187 (baixa) A nome oficial — 2019/20 a 2025/26: As páginas da RSSSF de 2019/20 a 2026/27 têm o título "SKNFA Digicel Super League <ano>" (stkitts2020, 2021, 2023, 2024, 2025, 2026 e 2027, l.14). A SKNFA (sknfa.com) chama a liga 19 de "Premier League" desde 2015, então
 
 ## 10. Arquivos e comandos
 

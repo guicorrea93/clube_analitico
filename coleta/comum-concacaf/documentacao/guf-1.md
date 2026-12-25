@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 3226 (3207 com placar); **gols:** 9896; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 45; **artilheiros:** 3 edições com artilheiro (3 linhas, com empates).
 - **Classificação final:** 63 edições; **tabelas publicadas guardadas para conferência:** 319 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 56be6d253.
+- **No banco:** ainda não; **último commit do pacote:** cfdf9236b.
 - **Observação da competição:** Liga da Ligue de Football de la Guyane (criada em 1962), a Division d'Honneur até 2016/17 e a Régional 1 desde 2017/18, de 1962/63 a 2024/25: uma edição por título da lista de campeões da RSSSF (61 títulos) e 2020/21 e 2021/22, abandonados sem campeão. Pontos corridos (2021/22 e 2022/23 em dois grupos; 2022/23 com o playoff do título). Pontuação de 4 por vitória, 2 por empate e 1 por derrota de 1996/97 em diante (3-2-1 em 1992/93). Até 1995/96 quase só o campeão (e algumas tabelas finais); jogos de 1996/97 em diante (sem 2000/01, 2001/02, 2019/20 e 2020/21; os de 2024/25 do ogol). Ficam de fora os títulos de antes da liga, as copas, as divisões de baixo e a 2025/26.
 
 ## 2. Edições, fontes e regras
@@ -474,12 +474,7 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/guf-1.md`):
 
-- GUF1-001 (alta) B rebaixados — 2001/02: a página da temporada diz "Champions: AJ Saint-Georges. No further data available. Relegated: US Macouria. Promoted: EF Iracoubo" (linhas 11-13); o US Macouria não joga 2002/03 e volta em 2003/04 ("Promoted: ASC Remire a
-- GUF1-002 (media) C jogos (fonte nova) — 2024/25 (e 2020/21): o ogol (cache da coleta, data/cache/ogol-guf-1/189053.json, baixado só para os escudos) tem os 112 jogos das rodadas 1 a 16 da 2024/25 com placar (as rodadas 17 a 26 vêm "ANU"); a soma dá a tabela da RSSSF em vitórias, e
-- GUF1-003 (media) E clubes (identidade e nome) — 1994/95 a 2000/01; 2008/09 a 2016/17: o nome certo é Javouhey (a aldeia de Javouhey, em Mana): Wikipédia fr e en ("AS Javouhey", "AS Javouhey Mana"), Soccerway ("AS Javouhey Mana") e ogol ("AO Javouhey de Mana"); "Jahouvey" é a grafia da RSSSF. E a Wikipédia
-- GUF1-004 (baixa) A edições (texto) — 1962/63 a 1995/96 (30 edições), 1985/86, 1988/89, 1990/91, 2000/01, 2001/02: a classificacao_final.csv tem 12 clubes em 1985/86, 1990/91 e 2000/01 (as páginas frguy86, frguy91 e frguy01 dão a tabela inteira) | SUGESTÃO: num_clubes 12 nas três (e vazio, não 0, onde não se sabe); formato "sem jogos
-- GUF1-005 (baixa) D artilheiros — 2004/05; 2006/07: a Wikipédia en (Top goalscorers) confirma só o 1º de cada ano: 2004/05 Saint-Ange Golitin (Saint-Georges) 20, 2005/06 Guy Diagne (Le Geldar) 23 e 2006/07 Anson "Hudson" (Macouria) 19 (a RSSSF escreve "Udson"); do 2º para
-- GUF1-006 (baixa) E clubes (cidade) — todas: a Wikipédia en (Clubs, 2022/23) dá Agouado = Apatou, Karib = Cayenne, Ouest = Saint-Laurent-du-Maroni, Loyola = Rémire-Montjoly, Dynamo de Soula = Macouria; a fr de 2016/17 dá Cosma Foot = Saint-Laurent-du-Maroni | SUGES
+- RC5-196 (baixa) C datas (intervalo, decisão de 23/12) — 2002/03 a 2023/24 (60 linhas de data nas páginas; 110 jogos com placar): frguy04 "Round 11 [Jan 17,18]", frguy03 "Round 22 [May 24,25]", frguy05 "Round 5 [Nov 27,28]": a decisão do Guilherme de 23/12 (docs/coleta/pedidos-concacaf.md, Pendências da revisão, item 1) manda, nas 41 ligas, deixar 
 
 ## 10. Arquivos e comandos
 

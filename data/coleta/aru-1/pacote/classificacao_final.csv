@@ -349,8 +349,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2005/06,6,Deportivo Nacional (Aruba),18,8,6,4,25,11,30,0,,RSSSF (aruba06),
 2005/06,7,Independiente Caravel,18,5,8,5,21,20,23,0,,RSSSF (aruba06),
 2005/06,8,Caiquetio,18,3,5,10,14,25,14,0,,RSSSF (aruba06),
-2005/06,9,Sportboys (Aruba),18,2,2,14,12,60,8,0,,RSSSF (aruba06),
-2005/06,10,Estudiantes (Aruba),18,1,2,15,11,44,5,0,,RSSSF (aruba06),
+2005/06,9,Sportboys (Aruba),18,2,2,14,12,60,8,0,rebaixado,RSSSF (aruba06),"rebaixado: a RSSSF põe o clube na Division Uno de 2006/07 (aruba07: ""4.SV Sportboys 17 7 4 6 28-25 25""); a página de 2005/06 não fala em rebaixamento"
+2005/06,10,Estudiantes (Aruba),18,1,2,15,11,44,5,0,rebaixado,RSSSF (aruba06),"rebaixado: a RSSSF põe o clube na Division Uno de 2006/07 (aruba07: ""2.SV Estudiantes 17 13 2 2 45-22 41""); a página de 2005/06 não fala em rebaixamento"
 2006/07,1,Deportivo Nacional (Aruba),27,14,7,6,61,25,49,0,campeao,RSSSF (aruba07 + jogos da fase final),
 2006/07,2,Racing Club Aruba,27,17,5,5,53,10,56,0,vice,RSSSF (aruba07 + jogos da fase final),
 2006/07,3,Britannia,24,17,5,2,77,27,56,0,,RSSSF (aruba07 + jogos da fase final),

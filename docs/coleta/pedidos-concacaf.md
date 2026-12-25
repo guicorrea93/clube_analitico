@@ -2802,3 +2802,121 @@ D-222). Vices novos ou trocados, todos por id: brb-1 1951, 1964, 1999 e 2001 (BR
   lca-1 2007/08, sur-1 2010/11 e 2011/12, sxm-1 2005, tri-1 2011/12, usa-1 1997 e 1998.
 
 Ao terminar a reconferência, o revisor fecha os ids no `docs/revisao/achados.csv`.
+
+## Reconferência da revisão de 25/12 (RC5-184 a RC5-208 e os abertos) — 25/12/2026
+
+Para o agente de revisão (reconferir) e para o agente 1 (banco e painel). Ordem do Guilherme (25/12): primeiro o que impede
+de subir ao site (RC5-184 e RC5-193 com o RC5-186), depois os médios e baixos. Só consertos: nada de campeonato novo.
+Commit: `Coleta CONCACAF: reconferência de 25/12 (RC5-184 a RC5-208, posição vazia e vitória sem placar)`.
+
+### 1. O que impede de subir ao site
+
+- **RC5-184 (alto, aru-1 2005/06):** feito. Sportboys (9º) e Estudiantes (10º) rebaixados pela
+  `REBAIXADOS_OUTRAS_FONTES` de `coleta/aru-1/explicacoes.py`, com a nota "a RSSSF põe o clube na Division Uno de 2006/07
+  (aruba07: ...); a página de 2005/06 não fala em rebaixamento". Rebaixados da aru-1: +2.
+- **RC5-193 (código comum + agente 1):** feito na coleta. Novo `classificacao_comum.posicao_csv(r)`: a linha sem posição
+  (D-38/D-134) vai para o `classificacao_final.csv` com a posição VAZIA; os 41 `importar.py` gravam por ele. O número de
+  dentro (última posição + 1) só serve para a ordem. São 46 linhas em 11 ligas: sur-1 23, ber-1 7, bon-1 3, atg-1 2,
+  dma-1 2, lca-1 2, mex-1 2 (1919/20 Tigres e España de Veracruz, os FIM_SEM_NUMEROS), skn-1 2, grn-1 1, guf-1 1, nca-1 1.
+  A crc-1 saiu da conta: o Ramonense agora tem a posição da página (10º, RC5-202). **Para o agente 1:** o esquema tem
+  `classificacao_final.posicao INTEGER NOT NULL`; a carga dessas 11 ligas precisa aceitar a posição vazia (e o painel
+  mostrar a linha no fim, sem número). O `testar_carga.py` da CONCACAF refaz a tabela só na CÓPIA do banco, sem o NOT NULL,
+  até o esquema mudar.
+- **RC5-186 (skn-1 2001/02):** feito, no comum: quando o `NAO_REBAIXADOS` desmarca uma linha sem posição, a linha sai
+  (`classificacao_comum.listas_rebaixados`). O Blackburns saiu da classificação; a observação da edição diz agora "a página
+  da RSSSF não tem alguns jogos da fase de liga e não tem a tabela final (a classificação fica com o campeão, o vice e o
+  rebaixado); a página dá o Blackburns como rebaixado, mas ele jogou 2002/03 na 1ª divisão" (sem o "a classificação é a
+  tabela publicada").
+
+### 2. Médios e baixos
+
+- **RC5-201 (sur-1 1991/92):** feito. O "Robinhood drw Santos [7-8 pen]" da Cup Tournament 1992 sai (`CORRIGE`
+  descartando suri91:39); num_clubes 11 -> 10.
+- **RC5-202 (crc-1 1988/89, no ar):** feito. Nova `ORDEM_FINAL` em `coleta/crc-1/explicacoes.py`: 1 Saprissa, 2 Herediano
+  (vice da lista), 3 Alajuelense, 4 Municipal Puntarenas, 5 Cartaginés, 6 Limón Northern, 7 Uruguay de Coronado, 8 San
+  Carlos, 9 Guanacasteca (novo, sem números) e 10 Ramonense (rebaixado, sem números, sem "posição desconhecida"); fonte
+  "RSSSF (cos88, Final Standings da fase regular, sem números)". num_clubes 8 -> 10.
+- **LCA1-007 e VIN1-009:** feitos, e a regra vale para todas: os "bt"/"lt" ("a página diz só quem venceu") saem como
+  `vit_m`/`vit_v` no lugar do "wo", com a mesma observação. 430 jogos em 27 ligas (cub-1 81, atg-1 56, cay-1 44, sur-1 43,
+  bah-1 19, sxm-1 19, smn-1 16, aru-1 14, ber-1 14, skn-1 14, dma-1 22, guy-1 11, brb-1 10, mtq-1 10, vin-1 9, lca-1 8,
+  blz-1 7, grn-1 6, dom-1 5, tca-1 5, nca-1 4, vgb-1 4, glp-1 3, guf-1 2, pur-1 2, bon-1 1, vir-1 1). O W.O. de verdade
+  ("W.O.: vitória do X", "dns", "awarded wp-lp") continua "wo".
+- **RC5-159 (blz-1 2002/03):** feito, no comum: o intervalo aceita os dois-pontos depois do último dia ("[Nov 30, Dec 1:
+  inferred]"; antes o "1:" parecia hora). Os 4 jogos da rodada 11 ficam sem data, com "data entre 30/11/2002 e 01/12/2002".
+- **RC5-196 (guf-1) e RC5-197 (cay-1 1971/72), pela D-228:** feitos. Saiu a troca do intervalo por "[date unknown]" no
+  `coleta/guf-1/ler_rsssf.py` e as 3 linhas do `CONSERTA_TEXTO` da cay-1 (cayman72 119, 129, 139). guf-1: 116 jogos
+  ganharam "data entre ..."; cay-1: os 9.
+- **RC5-185 (bah-1 2016/17):** feito, no comum: o "[until Feb 9]" (o leitor da bah-1 o deixa "[dates unknown; until Feb
+  9]") deixa os jogos de baixo sem data, com "jogado até 09/02/2017 (a página: "[until Feb 9]")". Dynamos x Bears e os 2
+  "bt" de baixo.
+- **RC5-187 (skn-1):** feito. De 2019/20 em diante o nome volta ao da RSSSF, "SKNFA Super League" (6 edições), com a fonte
+  na docstring de `edicoes._nome`.
+- **RC5-188 (grn-1 1999) e RC5-189 (dma-1 1972):** feitos. Tabela única (ou cortada em partes seguidas) fica na ordem da
+  página, como o BRB1-004: 7 Happy Hill SC, 8 Hurricanes FC; 5 Halcyon, 6 Paragons.
+- **RC5-190 (dma-1 2016/17):** feito. Sai o n/p de 07/01 (domi2017:197); o awd 3-0 de 12/02 leva "adiado em 07/01/2017
+  (choque de uniformes); dado ao Pointe Michel em 12/02". 86 -> 85 jogos (fecha com o esperado).
+- **RC5-191 (dma-1 2012/13):** feito. A obs da edição ganhou "mesmo assim nominal (o ogol repete o mando em 23 pares;
+  jogos em campo neutro)". O 25/11/2012 vira Pointe Michel FC 1-5 Bath Estate FC (`CONSERTA_TEXTO` domi2013:79 e
+  `MANDO_FIXO`, para o mando do ogol não desfazer), com a obs "jogado no Poree, em Pointe Michel (Dominica News Online,
+  26/11/2012 ...)".
+- **RC5-192 (grn-1 2019/20) e RC5-194 (brb-1 1964):** feitos. num_clubes pela classificação quando ela tem mais clubes com
+  números que os jogos (como o DMA1-012): 2 -> 8 e 0 -> 10.
+- **RC5-195 (ber-1 2020/21):** feito, no comum: colchete de nota sozinho, sem número ("[not played]", "[tba]"), em cima de
+  jogos sem placar ("A  -  B") é cabeçalho deles, não nota nem autores do jogo de cima. Saiu também de aia-1 2021 (3 jogos)
+  e lca-1 2020 (1 jogo), e 13 "tba" deixaram de ser gols_texto (grn-1, guy-1, hai-1, hon-1, jam-1, tca-1, tri-1).
+- **RC5-203 (pan-1 2007 Apertura):** feito. A regra "abd seguido do mesmo jogo com remaining" não tira o abd quando a
+  continuação foi anulada (`coleta/pan-1/ler_rsssf.py`): o abd de 02/03 volta (4518 -> 4519).
+- **RC5-204 (usa-1 2001):** feito, no comum: no título da rodada, a data antes de "cancelled"/"not played"/"abandoned"
+  fica ("Round 27 [Sep 12 - cancelled after terrorist attacks Sep 11]": os 4 n/p com 12/09/2001); a de depois não
+  ("[not played on Mar 22]", BER1-014).
+- **RC5-205 (pur-1 2005):** feito, pela PUR1-010 (sem data): os 2 jogos levam "data provável 23/10/2005 (a página: "[Oct
+  23; inferred]")" (`CORRIGE`).
+- **RC5-206:** feito. A edição sem campeão sem jogos tem o formato "sem campeão (só a nota)". 14 edições (as 7 do revisor e
+  mais aru-1 1944, glp-1 1945/46 e 1958/59, mtq-1 1934, 1983 e 1986/87, sxm-1 2001).
+- **RC5-207 (sur-1 1955/56):** feito. A nota da lista vai também quando a marca já existia, nas três linhas (Billiton,
+  N.A.K.S. e P.V.V.).
+- **RC5-208:** feito, no comum (`rsssf_concacaf.oficial` e o `_vitoria_dada` dos 41 leitores, pela mesma `_DESFEITA`):
+  sem "decidido fora de campo" quando a nota desfaz a decisão ("awarded 3-0 but annulled", "award later annulled", "had
+  been / earlier / initially awarded", "awarded ...; annulled") ou o jogo é anulado. Não vale para a decisão que troca outra
+  ("awarded 0-4 after earlier 4-0 award was revoked", cay-1 1970/71) nem para o gol anulado (mex-1 2001). Mudaram: hai-1
+  2003 Ouverture 05/04 e 2025 Spécial (2), tca-1 2014/15 e 2022/23 (4), cay-1 1970/71 George Town Wanderers x The Braves.
+  Nos n/p da hai-1 saiu também o "a ESPN registra 3-0": os jogos são só da RSSSF, e o 3-0 era a decisão revogada.
+  atg-1 2000/01: com "award apparently later revoked", volta o placar de campo (Empire 5-2 Bassa e 9-1 Lion Hill Spliff),
+  e é o que a tabela da página conta: Empire 19-1-2, 58 pontos (com os dois 0-3 seriam 16-1-4, 49). hai-1 2020/21: o
+  `CORRIGE` do RC5-161 ficou só no replay (o comum já tira o rótulo).
+- **BRB1-013:** feito em parte. 2010-0008: os autores separados pela própria página (Karl Cole pelo Paradise, Carlos Ward
+  pelo Silver Sands, `CONSERTA_TEXTO` barb2010:65); 2003-0009: a nota do abandono vai para a observação (o comum lê "abd"
+  como nota). Aberto: 2011-0086 ("Armando Lashley 8; Curtis Odle 10, 18" para 3-0 dado, 1-2 em campo: o ";" da página
+  está fora do lugar e não há outra fonte).
+
+### 3. Não feitos (com o motivo)
+
+- BRB1-022, BLZ1-007 e BLZ1-009: sem 3ª fonte (o revisor concorda).
+- BRB1-013, o 2011-0086: acima.
+- Do agente 1 (banco e painel): SKN1-013, BER1-023 e GRN1-023 (bandeiras e escudos), NCA1-008 (recarga) e NCA1-010 ("—"
+  no painel), e a parte dele do RC5-193 (aceitar a posição vazia).
+- Avisos do ogol nas edições "sem jogos" (D-78/D-139): seguem sem ordem de importar.
+
+### 4. Números e testes
+
+- As 41 reimportadas, sem erro. `testar_carga.py` OK nas 41 (sem trava, nenhum clube fora da classificação; os 18 avisos
+  do ogol de sempre, sem ordem de importar).
+- Números das 41 (cfdf9236 -> agora): edições 2.586 (iguais); jogos 138.238 -> 138.237 (sai o jogo da copa da sur-1 e o
+  adiado repetido da dma-1, volta o abd da pan-1); clubes 2.030 (iguais); rebaixados 1.408 -> 1.410 (os 2 da aru-1);
+  artilheiros 330 (iguais); linhas sem posição 0 -> 46; vit_m/vit_v 0 -> 430; "data entre" 2.798 -> 2.927.
+- Campeões: nenhum mudou. Vices: nenhum mudou. Pódio que muda: crc-1 1988/89 (3º Alajuelense no lugar do Uruguay de
+  Coronado, RC5-202) e as linhas sem posição que deixam de ocupar 2º ou 3º (RC5-193).
+- Ligas com o pacote mudado: 37 (todas menos can-1, gua-1, msr-1 e slv-1, que ficaram iguais).
+
+### 5. Para o agente 1
+
+- Recarregar as 37 que mudaram depois da reconferência, com o esquema aceitando a posição vazia (RC5-193). Sem isso, a
+  carga das 11 ligas com linha sem posição para no NOT NULL.
+- O `vit_m`/`vit_v` entra em 27 ligas (430 jogos).
+
+### 6. Para o revisor
+
+- Conferir a atg-1 2000/01 (o placar de campo de volta, pela tabela) e a dma-1 2012/13 (o mando trocado pela imprensa).
+- Ligas prontas para a 1ª revisão: nenhuma nova (as 41 já tiveram a 1ª revisão).
+
+Ao terminar a reconferência, o revisor fecha os ids no `docs/revisao/achados.csv`.

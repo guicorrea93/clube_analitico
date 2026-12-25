@@ -76,21 +76,21 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-17-0072,2016/17,Fase única,,,2017-04-09,,Hot Spurs (Sint Maarten),Reggae Lions,0,3,,,,,,,RSSSF,rsssf:stmaarten2017:166,,
 2018-19-0001,2018/19,Primeira fase,,1,2018-10-28,,Reggae Lions,Oualichi,8,0,,,,,,,RSSSF,rsssf:stmaarten2019:44,,
 2018-19-0002,2018/19,Primeira fase,,1,2018-10-28,,Flames United,Veendam (Sint Maarten),12,0,,,,,,,RSSSF,rsssf:stmaarten2019:45,,
-2018-19-0003,2018/19,Primeira fase,,1,2018-11-03,,C&D Connection,Hot Spurs (Sint Maarten),,,,,wo,,,,RSSSF,rsssf:stmaarten2019:47,,vitória do C&D Connection sem placar conhecido (a página diz só quem venceu)
+2018-19-0003,2018/19,Primeira fase,,1,2018-11-03,,C&D Connection,Hot Spurs (Sint Maarten),,,,,vit_m,,,,RSSSF,rsssf:stmaarten2019:47,,vitória do C&D Connection sem placar conhecido (a página diz só quem venceu)
 2018-19-0004,2018/19,Primeira fase,,1,,,Funmakers (Sint Maarten),United Super Stars,,,,,n/p,,,,RSSSF,rsssf:stmaarten2019:49,,jogo anulado
 2018-19-0005,2018/19,Primeira fase,,1,,,Young Strikers,Soualiga,,,,,emp,,,,RSSSF,rsssf:stmaarten2019:50,,empate sem placar conhecido (a página diz só drw)
 2018-19-0006,2018/19,Primeira fase,,1,2018-11-24,,Soualiga,United Super Stars,0,2,,,,,,,RSSSF,rsssf:stmaarten2019:54,,
 2018-19-0007,2018/19,Primeira fase,,1,2018-11-25,,C&D Connection,Funmakers (Sint Maarten),,,,,n/p,,,,RSSSF,rsssf:stmaarten2019:56,,jogo anulado (6-0); later annulled
 2018-19-0008,2018/19,Primeira fase,,1,2018-11-25,,Flames United,758 Boyz,2,3,,,,,,,RSSSF,rsssf:stmaarten2019:57,,
-2018-19-0009,2018/19,Primeira fase,,1,,,758 Boyz,Veendam (Sint Maarten),,,,,wo,,,,RSSSF,rsssf:stmaarten2019:60,,vitória do 758 Boyz sem placar conhecido (a página diz só quem venceu)
-2018-19-0010,2018/19,Primeira fase,,1,2018-12-09,,Oualichi,Young Strikers,,,,,wo,,,,RSSSF,rsssf:stmaarten2019:65,,vitória do Young Strikers sem placar conhecido (a página diz só quem venceu)
-2018-19-0011,2018/19,Primeira fase,,1,2018-12-15,,Oualichi,Flames United,,,,,wo,,,,RSSSF,rsssf:stmaarten2019:68,,vitória do Flames United sem placar conhecido (a página diz só quem venceu)
-2018-19-0012,2018/19,Primeira fase,,1,2018-12-22,,C&D Connection,Oualichi,,,,,wo,,,,RSSSF,rsssf:stmaarten2019:71,,vitória do C&D Connection sem placar conhecido (a página diz só quem venceu)
+2018-19-0009,2018/19,Primeira fase,,1,,,758 Boyz,Veendam (Sint Maarten),,,,,vit_m,,,,RSSSF,rsssf:stmaarten2019:60,,vitória do 758 Boyz sem placar conhecido (a página diz só quem venceu)
+2018-19-0010,2018/19,Primeira fase,,1,2018-12-09,,Oualichi,Young Strikers,,,,,vit_v,,,,RSSSF,rsssf:stmaarten2019:65,,vitória do Young Strikers sem placar conhecido (a página diz só quem venceu)
+2018-19-0011,2018/19,Primeira fase,,1,2018-12-15,,Oualichi,Flames United,,,,,vit_v,,,,RSSSF,rsssf:stmaarten2019:68,,vitória do Flames United sem placar conhecido (a página diz só quem venceu)
+2018-19-0012,2018/19,Primeira fase,,1,2018-12-22,,C&D Connection,Oualichi,,,,,vit_m,,,,RSSSF,rsssf:stmaarten2019:71,,vitória do C&D Connection sem placar conhecido (a página diz só quem venceu)
 2018-19-0013,2018/19,Primeira fase,,1,,,Flames United,Reggae Lions,5,1,,,,,,,RSSSF,rsssf:stmaarten2019:74,,
 2018-19-0014,2018/19,Primeira fase,,1,2019-01-26,,Oualichi,Veendam (Sint Maarten),2,1,,,,,,,RSSSF,rsssf:stmaarten2019:77,,
 2018-19-0015,2018/19,Primeira fase,,1,2019-01-27,,C&D Connection,Soualiga,1,2,,,,,,,RSSSF,rsssf:stmaarten2019:79,,
 2018-19-0016,2018/19,Primeira fase,,1,2019-02-02,,Soualiga,Flames United,1,0,,,,,,,RSSSF,rsssf:stmaarten2019:84,,
-2018-19-0017,2018/19,Primeira fase,,1,2019-02-02,,Veendam (Sint Maarten),C&D Connection,,,,,wo,,,,RSSSF,rsssf:stmaarten2019:85,,vitória do C&D Connection sem placar conhecido (a página diz só quem venceu)
+2018-19-0017,2018/19,Primeira fase,,1,2019-02-02,,Veendam (Sint Maarten),C&D Connection,,,,,vit_v,,,,RSSSF,rsssf:stmaarten2019:85,,vitória do C&D Connection sem placar conhecido (a página diz só quem venceu)
 2018-19-0018,2018/19,Primeira fase,,1,2019-02-03,,758 Boyz,Reggae Lions,3,2,,,,,,,RSSSF,rsssf:stmaarten2019:87,,
 2018-19-0019,2018/19,Primeira fase,,1,2019-02-03,,United Super Stars,Young Strikers,1,1,,,,,,,RSSSF,rsssf:stmaarten2019:88,,
 2018-19-0020,2018/19,Primeira fase,,1,2019-02-09,,Hot Spurs (Sint Maarten),Oualichi,4,0,,,,,,,RSSSF,rsssf:stmaarten2019:91,,
@@ -102,8 +102,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-19-0026,2018/19,Primeira fase,,1,2019-03-02,,Reggae Lions,Soualiga,1,2,,,,,,,RSSSF,rsssf:stmaarten2019:117,,
 2018-19-0027,2018/19,Primeira fase,,1,2019-03-03,,Flames United,Young Strikers,3,3,,,,,,,RSSSF,rsssf:stmaarten2019:119,,
 2018-19-0028,2018/19,Primeira fase,,1,2019-03-09,,Oualichi,Soualiga,0,13,,,,,,,RSSSF,rsssf:stmaarten2019:137,,
-2018-19-0029,2018/19,Primeira fase,,1,2019-03-10,,C&D Connection,Flames United,,,,,wo,,,,RSSSF,rsssf:stmaarten2019:139,,vitória do Flames United sem placar conhecido (a página diz só quem venceu)
-2018-19-0030,2018/19,Primeira fase,,1,,,United Super Stars,Veendam (Sint Maarten),,,,,wo,,,,RSSSF,rsssf:stmaarten2019:142,,vitória do United Super Stars sem placar conhecido (a página diz só quem venceu)
+2018-19-0029,2018/19,Primeira fase,,1,2019-03-10,,C&D Connection,Flames United,,,,,vit_v,,,,RSSSF,rsssf:stmaarten2019:139,,vitória do Flames United sem placar conhecido (a página diz só quem venceu)
+2018-19-0030,2018/19,Primeira fase,,1,,,United Super Stars,Veendam (Sint Maarten),,,,,vit_m,,,,RSSSF,rsssf:stmaarten2019:142,,vitória do United Super Stars sem placar conhecido (a página diz só quem venceu)
 2018-19-0031,2018/19,Primeira fase,,1,2019-03-16,,Flames United,Hot Spurs (Sint Maarten),3,1,,,,,,,RSSSF,rsssf:stmaarten2019:145,,
 2018-19-0032,2018/19,Primeira fase,,1,2019-03-16,,Soualiga,Reggae Lions,0,3,,,,,,,RSSSF,rsssf:stmaarten2019:146,,
 2018-19-0033,2018/19,Primeira fase,,1,2019-03-17,,Veendam (Sint Maarten),Oualichi,1,5,,,,,,,RSSSF,rsssf:stmaarten2019:148,,
@@ -121,8 +121,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-19-0045,2018/19,Primeira fase,,1,,,United Super Stars,C&D Connection,2,0,,,,,,,RSSSF,rsssf:stmaarten2019:192,,
 2018-19-0046,2018/19,Primeira fase,,1,,,Oualichi,758 Boyz,0,3,,,,,,,RSSSF,rsssf:stmaarten2019:193,,
 2018-19-0047,2018/19,Primeira fase,,1,2019-05-18,,Soualiga,Young Strikers,5,3,,,,,,,RSSSF,rsssf:stmaarten2019:196,,
-2018-19-0048,2018/19,Semifinal,,,2019-06-22,,Soualiga,Flames United,,,,,wo,,,,RSSSF,rsssf:stmaarten2019:219,,vitória do Soualiga sem placar conhecido (a página diz só quem venceu)
-2018-19-0049,2018/19,Semifinal,,,2019-06-22,,C&D Connection,758 Boyz,,,,,wo,,,,RSSSF,rsssf:stmaarten2019:220,,vitória do C&D Connection sem placar conhecido (a página diz só quem venceu)
+2018-19-0048,2018/19,Semifinal,,,2019-06-22,,Soualiga,Flames United,,,,,vit_m,,,,RSSSF,rsssf:stmaarten2019:219,,vitória do Soualiga sem placar conhecido (a página diz só quem venceu)
+2018-19-0049,2018/19,Semifinal,,,2019-06-22,,C&D Connection,758 Boyz,,,,,vit_m,,,,RSSSF,rsssf:stmaarten2019:220,,vitória do C&D Connection sem placar conhecido (a página diz só quem venceu)
 2018-19-0050,2018/19,Disputa do 3º lugar,,,2019-06-29,,Flames United,758 Boyz,3,2,,,,,,,RSSSF,rsssf:stmaarten2019:223,,
 2018-19-0051,2018/19,Final,,,2019-06-29,,C&D Connection,Soualiga,1,0,,,,,,,RSSSF,rsssf:stmaarten2019:226,,
 2020-21-0001,2020/21,Fase única,,1,2020-10-23,,C&D Connection,Reggae Lions,6,1,,,,,,,RSSSF,rsssf:stmaarten2021:37,,
@@ -263,15 +263,15 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2022-23-0004,2022/23,Fase única,,2,2022-10-29,,Hot Spurs (Sint Maarten),758 Boyz,0,4,,,,,,,RSSSF,rsssf:stmaarten2023:30,,
 2022-23-0005,2022/23,Fase única,,4,2022-11-19,,758 Boyz,Belvedere (Sint Maarten),3,0,,,,,,,RSSSF,rsssf:stmaarten2023:35,,
 2022-23-0006,2022/23,Fase única,,4,2022-11-19,,Hot Spurs (Sint Maarten),SCSA Eagles,0,4,,,,,,,RSSSF,rsssf:stmaarten2023:36,,
-2022-23-0007,2022/23,Fase única,,3,2022-11-26,,SCSA Eagles,Hot Spurs (Sint Maarten),,,,,wo,,,,RSSSF,rsssf:stmaarten2023:48,,vitória do SCSA Eagles sem placar conhecido (a página diz só quem venceu)
-2022-23-0008,2022/23,Fase única,,3,2022-11-26,,758 Boyz,Belvedere (Sint Maarten),,,,,wo,,,,RSSSF,rsssf:stmaarten2023:49,,vitória do 758 Boyz sem placar conhecido (a página diz só quem venceu)
-2022-23-0009,2022/23,Fase única,,5,2022-12-03,,758 Boyz,Hot Spurs (Sint Maarten),,,,,wo,,,,RSSSF,rsssf:stmaarten2023:52,,vitória do 758 Boyz sem placar conhecido (a página diz só quem venceu)
-2022-23-0010,2022/23,Fase única,,5,2022-12-03,,SCSA Eagles,Belvedere (Sint Maarten),,,,,wo,,,,RSSSF,rsssf:stmaarten2023:53,,vitória do SCSA Eagles sem placar conhecido (a página diz só quem venceu)
-2022-23-0011,2022/23,Fase única,,6,2022-12-17,,Belvedere (Sint Maarten),Hot Spurs (Sint Maarten),,,,,wo,,,,RSSSF,rsssf:stmaarten2023:57,,vitória do Hot Spurs (Sint Maarten) sem placar conhecido (a página diz só quem venceu)
-2022-23-0012,2022/23,Fase única,,7,,,Hot Spurs (Sint Maarten),Belvedere (Sint Maarten),,,,,wo,,,,RSSSF,rsssf:stmaarten2023:71,,vitória do Hot Spurs (Sint Maarten) sem placar conhecido (a página diz só quem venceu)
-2022-23-0013,2022/23,Fase única,,7,2023-01-14,,SCSA Eagles,758 Boyz,,,,,wo,,,,RSSSF,rsssf:stmaarten2023:73,,vitória do SCSA Eagles sem placar conhecido (a página diz só quem venceu)
-2022-23-0014,2022/23,Fase única,,8,2023-01-28,,Belvedere (Sint Maarten),SCSA Eagles,,,,,wo,,,,RSSSF,rsssf:stmaarten2023:76,,vitória do SCSA Eagles sem placar conhecido (a página diz só quem venceu)
-2022-23-0015,2022/23,Fase única,,8,2023-01-28,,Hot Spurs (Sint Maarten),758 Boyz,,,,,wo,,,,RSSSF,rsssf:stmaarten2023:77,,vitória do 758 Boyz sem placar conhecido (a página diz só quem venceu)
+2022-23-0007,2022/23,Fase única,,3,2022-11-26,,SCSA Eagles,Hot Spurs (Sint Maarten),,,,,vit_m,,,,RSSSF,rsssf:stmaarten2023:48,,vitória do SCSA Eagles sem placar conhecido (a página diz só quem venceu)
+2022-23-0008,2022/23,Fase única,,3,2022-11-26,,758 Boyz,Belvedere (Sint Maarten),,,,,vit_m,,,,RSSSF,rsssf:stmaarten2023:49,,vitória do 758 Boyz sem placar conhecido (a página diz só quem venceu)
+2022-23-0009,2022/23,Fase única,,5,2022-12-03,,758 Boyz,Hot Spurs (Sint Maarten),,,,,vit_m,,,,RSSSF,rsssf:stmaarten2023:52,,vitória do 758 Boyz sem placar conhecido (a página diz só quem venceu)
+2022-23-0010,2022/23,Fase única,,5,2022-12-03,,SCSA Eagles,Belvedere (Sint Maarten),,,,,vit_m,,,,RSSSF,rsssf:stmaarten2023:53,,vitória do SCSA Eagles sem placar conhecido (a página diz só quem venceu)
+2022-23-0011,2022/23,Fase única,,6,2022-12-17,,Belvedere (Sint Maarten),Hot Spurs (Sint Maarten),,,,,vit_v,,,,RSSSF,rsssf:stmaarten2023:57,,vitória do Hot Spurs (Sint Maarten) sem placar conhecido (a página diz só quem venceu)
+2022-23-0012,2022/23,Fase única,,7,,,Hot Spurs (Sint Maarten),Belvedere (Sint Maarten),,,,,vit_m,,,,RSSSF,rsssf:stmaarten2023:71,,vitória do Hot Spurs (Sint Maarten) sem placar conhecido (a página diz só quem venceu)
+2022-23-0013,2022/23,Fase única,,7,2023-01-14,,SCSA Eagles,758 Boyz,,,,,vit_m,,,,RSSSF,rsssf:stmaarten2023:73,,vitória do SCSA Eagles sem placar conhecido (a página diz só quem venceu)
+2022-23-0014,2022/23,Fase única,,8,2023-01-28,,Belvedere (Sint Maarten),SCSA Eagles,,,,,vit_v,,,,RSSSF,rsssf:stmaarten2023:76,,vitória do SCSA Eagles sem placar conhecido (a página diz só quem venceu)
+2022-23-0015,2022/23,Fase única,,8,2023-01-28,,Hot Spurs (Sint Maarten),758 Boyz,,,,,vit_v,,,,RSSSF,rsssf:stmaarten2023:77,,vitória do 758 Boyz sem placar conhecido (a página diz só quem venceu)
 2022-23-0016,2022/23,Fase única,,9,2023-02-11,,SCSA Eagles,Hot Spurs (Sint Maarten),6,1,,,,,,,RSSSF,rsssf:stmaarten2023:80,,
 2022-23-0017,2022/23,Fase única,,9,2023-02-11,,Belvedere (Sint Maarten),758 Boyz,0,4,,,,,,,RSSSF,rsssf:stmaarten2023:81,,
 2022-23-0018,2022/23,Fase única,,10,2023-02-25,,Hot Spurs (Sint Maarten),SCSA Eagles,1,7,,,,,,,RSSSF,rsssf:stmaarten2023:94,,

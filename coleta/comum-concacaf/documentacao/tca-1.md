@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 886 (855 com placar); **gols:** 4103; **gols com autor:** 21 (1%); **cartões:** 0.
 - **Clubes:** 45; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 27 edições; **tabelas publicadas guardadas para conferência:** 195 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 970f7a5d7.
+- **No banco:** ainda não; **último commit do pacote:** cfdf9236b.
 - **Observação da competição:** Liga de Turks e Caicos (a 1ª divisão, jogada em Providenciales: Western Union FL, MFL League e Super4s, WIV Provo Premier League e Provo Premier League) de 1999 a 2025/26, uma edição por título da lista de campeões da RSSSF (27 títulos; 2020/21 não teve campeonato). 2001 é a Micro Soccer League (jogos de menos de 30 minutos, com mata-mata) e 2002 o Men's Summer Tournament (grupos e mata-mata). De 2019/20 em diante Apertura, Clausura e a final da PPL, com um campeão por temporada. 2007/08 só com a tabela final.
 
 ## 2. Edições, fontes e regras
@@ -346,12 +346,6 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - Identidades: a lista da RSSSF soma AFC Academy, Academy e Academy Jaguars no Academy Eagles de hoje; o Academy Eagles júnior de 2018 a 2019/20 fica à parte ("Academy Eagles (2018)"), e o nome do ogol "Academy Eagles" fica só no Academy Eagles (D-226 B, 24/12: como está). Tropic All Stars, Caribbean All Stars e Provo Haitian Stars ficaram separados, e também Masters e RMC Master Hammer.
 - Tabela da página que não fecha com os jogos, explicada no relatório: 2002/03 (o 9-0 do Master Hammer tirado da tabela de um lado só). A 2001 fecha desde 24/12: o "drw" Allegro x Atlas entra como empate sem placar conhecido. 2012: os dois HAB x SWA Sharks de 07/04 ficam, com a observação da página (DOBROS_OK).
 - A ESPN não cobre a liga; o ogol tem 1998/99 a 2025/26 (pelo menu da edição 2026/27), baixado só para os escudos (data/cache/ogol-tca-1/): sem 2ª fonte dos jogos.
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/tca-1.md`):
-
-- TCA1-001 (media) E clubes (identidade e nome do ogol) — 2018 a 2025/26: ogol: em 2018 e 2019 há dois clubes, "AFC Academy" (id 62325, o campeão de 2010 a 2019) e "Academy Eagles" (id 224537, novo em 2018); de 2021/22 em diante só o 224537 joga. A RSSSF conta junto ("8 Academy Eagles (include
-- TCA1-002 (baixa) C jogos (jogo em dobro) — 2012: turkscaicos2012: "both matches between HAB and SWA Sharks FC were to be played at Apr 7 over one half of 45 minutes each ... HAB could not field a team and forfeited both fixtures": os dois jogos existem | SUGESTÃO: mant
-- TCA1-003 (baixa) E escudos (nome do ogol) — 2012; 2017: ogol 2012 (48642): "Hab" e "Pedagogue" têm 7 jogos cada, iguais aos do HAB FC e do Teachers FC (Pedagogue FC na página); ogol 2017 (103586): "Small World" tem 6 jogos, 4 casados com o Small World United FC, mesmas datas 
 
 ## 10. Arquivos e comandos
 

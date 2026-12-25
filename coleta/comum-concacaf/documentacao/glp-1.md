@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 3991 (3975 com placar); **gols:** 9165; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 58; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 87 edições; **tabelas publicadas guardadas para conferência:** 392 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 56be6d253.
+- **No banco:** ainda não; **último commit do pacote:** cfdf9236b.
 - **Observação da competição:** Campeonato de Guadalupe (Ligue Guadeloupéenne de Football) de 1937 a 2025/26: a Division d'Honneur e, de 2017/18 em diante, a Régional 1, uma edição por título da lista de campeões da RSSSF (86 títulos; 1945/46 e 1958/59 com o campeão desconhecido; 1938 não foi disputado). Até 1943 as ligas de Grande-Terre e de Basse-Terre e uma final; 1944/45 em dois grupos e uma final; de 1946/47 em diante, liga única, com grupos e playoff de 2020/21 a 2022/23. Pontuação de 4 pontos por vitória, 2 por empate e 1 por derrota de 1987/88 em diante (antes, as páginas só dão a de 1946/47, 2-1-0, e a de 1953/54, 3-2-1). 1996/97 foi a liga conjunta das Antilhas, com a Martinica: o campeão de Guadalupe é o Etoile, o clube de Guadalupe mais bem colocado (3º). Até 1998/99 quase só o campeão; de 1999/00 em diante os jogos das páginas da RSSSF (2019/20, 2020/21, 2024/25 e 2025/26 só com a tabela). A Ligue des Antilles, as copas e as divisões de baixo ficam de fora.
 
 ## 2. Edições, fontes e regras
@@ -114,12 +114,15 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1941: só o campeão e o vice
 - 1942 a 1943: só o campeão
 - 1944/45: jogos incompletos; mata-mata
-- 1945/46 a 1951/52: só o campeão
+- 1945/46: sem campeão (só a nota)
+- 1946/47 a 1951/52: só o campeão
 - 1952/53: só o campeão e o vice
 - 1953/54: jogos incompletos; pontos corridos
 - 1954/55: só o campeão
 - 1955/56 a 1956/57: só o campeão e o vice
-- 1957/58 a 1965/66: só o campeão
+- 1957/58: só o campeão
+- 1958/59: sem campeão (só a nota)
+- 1959/60 a 1965/66: só o campeão
 - 1966/67: só o campeão e o vice
 - 1967/68: só o campeão
 - 1968/69 a 1975/76: sem jogos (só a tabela final)
@@ -540,16 +543,6 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - Têm só parte dos jogos: 1944/45 (só a final), 1953/54 (só os jogos do Arsenal), 1996/97 (só os 83 jogos com clube de Guadalupe, D-218; faltam as rodadas 1, 7 e 13 da liga conjunta), 2000/01, 2002/03 (greve; a tabela só tem o saldo de gols; os 3 "drw" entram como empate sem placar conhecido) e 2021/22 (só as tabelas dos grupos e o playoff). Não há autores dos gols, hora, estádio nem cartões. Não há artilheiros: as listas das páginas de 2002/03, 2003/04 e 2005/06 são uma fonte só (D-75).
 - Identidades presumidas ou separadas por falta de fonte (clubes_glp.py): US Rosienne = USR; US Gosier = AS Gosier; Siroco (Gosier, 2000/01) = Siroco (Abymes); Arsenal (Grand-Bois, 1999/00) = Arsenal (Petit-Bourg). O AJCS (Terre-de-Haut) fica separado do AJSS (Les Saintes), e o Sporting de 1987/88 do SC Baie-Mahault. Em 1996/97, os 6 clubes da Martinica entram com país MTQ e o nome da página; os 12 clubes de 1996/97 têm o mesmo nome, país e cidade na glp-1 e na mtq-1, e os 83 jogos são iguais aos da mtq-1. O vice é o Red Star, "2º clube de Guadalupe; 4º na tabela conjunta das Antilhas" (D-218).
 - Ficam fora 1938 (não disputado), os campeões alternativos da Coupe D.O.M. (nota [*1]: Etoile em 1990 e 1992, Red Star em 1996), a Ligue des Antilles, as copas, as divisões de baixo e a 2ª divisão da liga conjunta de 1996/97. A ESPN não cobre a liga. O ogol tem a liga: 81 temporadas baixadas para os escudos (data/cache/ogol-glp-1/; o endereço /edicao/division-d-honneur-2026-27/223631 às vezes devolve a lista geral: conferir o título), 26 clubes com nome no ogol; o "USR Sainte-Rose" do ogol é o USR e o "AS Moulienne" é o AS Le Moule (outro clube que o CS Moulien), pelas regras de clubes_glp.py (GLP1-006); o CS Moulien tem 2 ids no ogol, 265390 e 265391.
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/glp-1.md`):
-
-- GLP1-001 (alta) B rebaixados (a mais) — 2012/13: RSSSF frant2013, Guadalupe: "3.Gauloise (Basse-Terre) 26 12 9 5 40-29 71" sem "Relegated"; caem só Stade Lamentinois, Evolucas e Phare. O "Relegated" lido é o de "13.Gauloise (Trinité) 26 4 6 16 29-53 44 Relegated", da P
-- GLP1-002 (media) D artilheiros (D-75) — 2002/03; 2003/04; 2005/06: D-75: artilheiro só com duas fontes que se conferem. A Wikipédia fr só tem páginas de temporada de 2008/09 em diante (e sem artilheiro); a en não tem; o ogol não tem esses anos. Nenhuma 2ª fonte achada | SUGESTÃO: tirar 
-- GLP1-003 (media) B 1996/97 (liga conjunta das Antilhas) — 1996/97: RSSSF guadchamp nota [*2]: "Etoile (Morne-á-l'Eau) finished highest (3rd) of the Guadeloupe clubs in the combined league with Martinique" (só o campeão; a lista não dá vice); martinguad97: a tabela conjunta "1.Club Franc
-- GLP1-004 (baixa) C observação (nota de várias linhas no jogo errado) — 2001/02; 2010/11: RSSSF guad02 (rodada 1 e rodada 22) e frant2011 (30/04/2011): a nota entre colchetes do jogo de cima continua na linha de baixo, recuada na coluna da direita ("Gosier awd Frégate [awarded 3-0; originally reported 0-0: / 
-- GLP1-005 (baixa) C datas (intervalo, decisão de 23/12) — 1999/00 a 2023/24 (cerca de 58 linhas de data): Decisão do Guilherme de 23/12 (docs/coleta/pedidos-concacaf.md, "Pendências da revisão", item 1): nas 41 ligas, o jogo fica sem data e com "data entre dd/mm/aaaa e dd/mm/aaaa (a página dá só o intervalo)" na observação. 
-- GLP1-006 (baixa) E nomes do ogol / clube excluído — 2015/16 a 2024/25: O ogol tem o "USR Sainte-Rose" nos calendários de 2017/18, 2018/19 e 2021/22 (o campeão de 2015/16 e 2016/17 na página do ogol) e o "AS Moulienne" com 26 jogos em 2024/25: são o USR (Sainte-Rose; Wikipédia fr "Unité sain
-- GLP1-007 (baixa) A textos da competição e das edições — 1945/46; 1987/88 em diante; 1996/97: RSSSF guad45: "Championship played by 12 teams (6 in 2 groups)" só em 1944/45; guad47: "first season played in single group (before there were separate leagues for Grande-Terre and Basse-Terre)"; não há página de 1945/46
 
 ## 10. Arquivos e comandos
 

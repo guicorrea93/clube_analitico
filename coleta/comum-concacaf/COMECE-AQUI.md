@@ -286,7 +286,20 @@ Os slugs das que faltam seguem o código FIFA (`<pais>-1`); conferir no banco an
    achados de varredura (eram 1.619 de manhã). Números do dia (antes -> depois): edições 2.586 (iguais), jogos 137.918 ->
    138.238, clubes 2.035 -> 2.030 (clubes juntados pelas D-210 a D-224), rebaixados 1.258 -> 1.408, artilheiros 328 ->
    330. Nenhum campeão mudou (só nomes: D-35, D-219, D-222); vices novos ou trocados só pelos ids (BRB1-001/003/004/005,
-   BER1-006, DMA1-010, SKN1-017, MTQ1-003, D-224). No GitHub cfdf9236 (25/12). Esperam a reconferência do revisor.
+   BER1-006, DMA1-010, SKN1-017, MTQ1-003, D-224). No GitHub cfdf9236 (25/12). Reconferido pelo revisor em 25/12 (173
+   corrigidos), com os ids novos do item 12.
+12. **Reconferência de 25/12 (RC5-184 a RC5-208 e os abertos; ordem do Guilherme: só consertos, primeiro o que segura o
+   site):** no comum, a linha sem posição vai para o pacote com a posição vazia (`classificacao_comum.posicao_csv`,
+   RC5-193; 46 linhas em 11 ligas; o `testar_carga.py` tira o NOT NULL só na cópia do banco até o agente 1 mudar o esquema)
+   e sai quando o `NAO_REBAIXADOS` a desmarca (RC5-186); "bt"/"lt" viram `vit_m`/`vit_v` (LCA1-007, VIN1-009; 430 jogos em
+   27 ligas); decisão desfeita sem "decidido fora de campo" (`rsssf_concacaf._DESFEITA`, no `oficial` e no `_vitoria_dada`
+   dos 41 leitores; RC5-208); datas: "[Nov 30, Dec 1: inferred]" é intervalo (RC5-159), "[until Feb 9]" (RC5-185), a data
+   antes do "cancelled" no título fica (RC5-204); colchete de nota sozinho em cima de jogos sem placar é cabeçalho deles
+   (RC5-195); "abd" é nota; edição sem campeão com formato "sem campeão (só a nota)" (RC5-206). Nas ligas: aru-1 (RC5-184),
+   sur-1 (RC5-201, RC5-207), crc-1 (`ORDEM_FINAL`, RC5-202), guf-1 e cay-1 (D-228, RC5-196/197), skn-1 (nome, RC5-187;
+   obs de 2001/02), grn-1 e dma-1 (ordem da página, RC5-188/189; num_clubes, RC5-192), dma-1 (RC5-190, RC5-191 com
+   `MANDO_FIXO`), brb-1 (RC5-194, BRB1-013 em parte), pan-1 (RC5-203), pur-1 (RC5-205), hai-1 (o RC5-161 agora pelo
+   comum). Recado no fim de `docs/coleta/pedidos-concacaf.md`.
 
 ## 4. Código comum (`coleta/comum-concacaf/`)
 
@@ -711,6 +724,9 @@ Mudanças no leitor comum (`rsssf_concacaf.py`) em 23/11, antes de qualquer liga
   - D-224 A (blz-1): Toledo Ambassadors (vice de 2010 Apertura) = Freedom Fighters, com a nota "possibly".
   - D-225 A (smn-1): 2018/19 com o Junior Stars campeão declarado, sem vice, com nota.
   - D-226 B (tca-1): como está; o nome do ogol "Academy Eagles" fica só no Academy Eagles, não no júnior de 2018.
+- **D-228 (25/12, `docs/revisao/decisoes-guilherme.md`):** jogo com intervalo de datas na página ("[Nov 1-2]", "[Apr 9-11]")
+  fica sem data, com "data entre ... (a página dá só o intervalo)", em todas as coletas. É a regra que o leitor comum já
+  usa; em 25/12 saíram as duas exceções de liga que a apagavam (guf-1, RC5-196; cay-1 1971/72, RC5-197).
 
   Identidades e nomes novos (24/12):
   - skn-1: em 1978, Del Monte Rovers = Rovers FC e Sun Island Chelsea = Chelsea; clube novo Soho (Electrofab Soho, de Sandy Point);

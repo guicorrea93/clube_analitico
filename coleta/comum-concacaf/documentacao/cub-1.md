@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 3758 (3607 com placar); **gols:** 8676; **gols com autor:** 3460 (40%); **cartões:** 0.
 - **Clubes:** 55; **artilheiros:** 40 edições com artilheiro (47 linhas, com empates).
 - **Classificação final:** 107 edições; **tabelas publicadas guardadas para conferência:** 478 linhas.
-- **No banco:** sim; **último commit do pacote:** 56be6d253.
+- **No banco:** sim; **último commit do pacote:** cfdf9236b.
 - **Observação da competição:** Campeonato Nacional de Fútbol de Cuba de 1912 a 2025, uma edição por título, como a lista de campeões da RSSSF (107 títulos): clubes até 1977 (quase só o campeão) e seleções das províncias de 1978 em diante. O Campeonato Cubano Profesional (1948 a 1956), liga paralela, fica de fora.
 
 ## 2. Edições, fontes e regras
@@ -621,10 +621,6 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - Identidades: Ciudad de La Habana = La Habana (a capital) e a antiga província de La Habana (até 2010) = Provincia de La Habana, como a RSSSF conta. O Campeonato Cubano Profesional (1948 a 1956) fica de fora. O "Industriales" dos anos 1960 e 1970 (D-111) se chama "Industriales (Cuba)" (D-35, pelo Industrial-ES do Brasil); o "Industriales (1999)" fica à parte.
 - Artilheiros (CUB1-013): 47 linhas em 40 temporadas, onde a lista da RSSSF (cubatops, em data/coleta/cub-1/rsssf/cubatops.html) e a Wikipédia es se conferem. 1978/79, 1988/89, 1989/90, 1990/91 e 1991/92 entraram além da nota do revisor (as duas fontes batem): a revisão deve conferir.
 - A ESPN não cobre a liga; o ogol só para os escudos (data/cache/ogol-cub-1/).
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/cub-1.md`):
-
-- CUB1-013 (media) D artilheiros — 2005/06; 2006; 2007/08; 2008/09; 2009/10; 2012: A página da temporada e as Wikipédias dão: 2006 Alexei Zuaznabar (Guantánamo) 15 (cuba07 l.493, es, en); 2007/08 Geovanni Ayala (Las Tunas) 22 (cuba08 l.758, en; a es diz 21); 2009/10 Sander Fernández 29 (cuba2010 l.739,
 
 ## 10. Arquivos e comandos
 

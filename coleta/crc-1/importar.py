@@ -23,7 +23,7 @@ import outras_fontes  # noqa: E402
 from clubes_crc import CLUBES, clube  # noqa: E402
 from conferir import conferir_tabelas, eh_mata, preparar, soma  # noqa: E402
 from edicoes import EDICOES, PACOTE, RELATORIO, SLUG, Edicao  # noqa: E402
-from explicacoes import CORRIGE, EXPLICACOES, EXTRAS, MOTIVO_AJUSTE, NAO_REBAIXADOS, VICES_OUTRAS_FONTES  # noqa: E402
+from explicacoes import CORRIGE, EXPLICACOES, EXTRAS, MOTIVO_AJUSTE, NAO_REBAIXADOS, ORDEM_FINAL, VICES_OUTRAS_FONTES  # noqa: E402
 from ler_rsssf import campeoes  # noqa: E402
 import classificacao_comum  # noqa: E402
 import nomes_ogol  # noqa: E402
@@ -188,6 +188,19 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
         gen = "não rebaixado: a página diz que foi mantido na divisão"
         if (r.get("nota") or "").count("não rebaixado:") > 1:
             r["nota"] = "; ".join(x for x in r["nota"].split("; ") if x != gen)
+    if e.temporada in ORDEM_FINAL:   # a ordem da página (RC5-202): quem não tem linha com números entra sem eles
+        por = {r["clube"]: r for r in linhas}
+        novas = []
+        for nome in ORDEM_FINAL[e.temporada]:
+            c = clube(nome, e.ano_inicio) or nome
+            r = por.pop(c, None) or {"clube": c, "pos_pagina": None, "j": None, "v": None, "e": None, "d": None, "gp": None,
+                                     "gc": None, "pts": None, "ajuste": None, "obs": "",
+                                     "fonte": "RSSSF (cos88, Final Standings da fase regular, sem números)"}
+            if r.pop("sem_posicao", None):   # (o rebaixado que a página põe na ordem tem a posição dela)
+                r["nota"] = re.sub(r"^posição desconhecida;\s*", "", r.get("nota") or "")
+                r["fonte"] = "RSSSF (cos88, Final Standings da fase regular, sem números)"
+            novas.append(r)
+        linhas = novas + list(por.values())
     for k, r in enumerate(linhas, 1):
         r["pos"] = k
     if e.sem_jogos or e.incompleta:   # só a tabela da página: a posição publicada, com os buracos dela (SUR1-001)
@@ -368,7 +381,7 @@ def gravar(eds: list[dict]) -> None:
                                   "; ".join(o for o in obs if o)])
         # classificação final
         for r in d["final"]:
-            L["classificacao_final"].append([e.temporada, r["pos"], r["clube"], r["j"], r["v"], r["e"], r["d"], r["gp"], r["gc"],
+            L["classificacao_final"].append([e.temporada, classificacao_comum.posicao_csv(r), r["clube"], r["j"], r["v"], r["e"], r["d"], r["gp"], r["gc"],
                                              r["pts"], r["ajuste"], situacao(r, d["campeao"], r["pos"]), r["fonte"],
                                              classificacao_comum.nota_classificacao(r, situacao(r, d["campeao"], r["pos"]))])
             if r["clube"] in CLUBES and r["fonte"].startswith("lista de campeões"):   # clube só da lista de campeões (1912-1921)
@@ -405,8 +418,10 @@ def gravar(eds: list[dict]) -> None:
         vice = next((r["clube"] for r in final if r["pos"] == 2 and not r.get("sem_posicao")), "") if d["campeao"] else ""   # edição sem campeão (2022 Clausura): sem vice
         # clubes: os dos jogos e tabelas lidas; na tabela só com pontos (1992/93, CRC1-010), os da classificação
         n_clubes = len(d["clubes"]) or (len(final) if any(r.get("pts") is not None for r in final) else 0)
+        if e.temporada in ORDEM_FINAL:   # (a ordem da página tem todos os clubes, também os sem números: RC5-202)
+            n_clubes = max(n_clubes, len(ORDEM_FINAL[e.temporada]))
         L["edicoes"].append([e.temporada, e.ano_inicio, e.ano_fim, e.nome_oficial, n_clubes, e.pontos_vitoria,
-                             (("sem jogos (só a tabela final)" if any(r.get("pts") is not None or r.get("j") is not None for r in final[1:]) else "só o campeão e o vice" if vice else "só o campeão") if e.sem_jogos else
+                             (("sem jogos (só a tabela final)" if any(r.get("pts") is not None or r.get("j") is not None for r in final[1:]) else "só o campeão e o vice" if vice else "só o campeão" if d["campeao"] else "sem campeão (só a nota)") if e.sem_jogos else
                               ("jogos incompletos; " if e.incompleta else "") + formato(ordem_f, L["fases"], e.temporada)),
                              d["campeao"] or "", vice,
                              "; ".join((["RSSSF"] if e.trechos or e.tabelas or e.hist else []) +

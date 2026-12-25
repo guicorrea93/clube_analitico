@@ -66,7 +66,7 @@ Gerado por `python coleta/brb-1/importar.py`. Pacote em `data/coleta/brb-1/pacot
 | 2007 | 10 | 90 (90) | 296 | 293 | 1 / 0 | Barbados Defence Force | RSSSF (barb07) |
 | 2008 | 11 | 115 (110) | 400 | 375 | 1 / 0 | Notre Dame SC | RSSSF (barb08) |
 | 2009 | 11 | 110 (110) | 353 | 336 | 1 / 0 | Brittons Hill | RSSSF (barb09) |
-| 2010 | 10 | 81 (81) | 205 | 190 | 1 / 0 | Notre Dame SC | RSSSF (barb2010) |
+| 2010 | 10 | 81 (81) | 205 | 192 | 1 / 0 | Notre Dame SC | RSSSF (barb2010) |
 | 2011 | 10 | 91 (90) | 273 | 270 | 1 / 0 | Youth Milan | RSSSF (barb2011) |
 | 2012 | 10 | 90 (90) | 260 | 0 | 1 / 0 | Weymouth Wales | RSSSF (barb2012) |
 | 2013 | 10 | 90 (90) | 304 | 0 | 1 / 0 | Barbados Defence Force | RSSSF (barb2013) |
@@ -284,7 +284,7 @@ Gerado por `python coleta/brb-1/importar.py`. Pacote em `data/coleta/brb-1/pacot
 
 ### 2003
 
-- abandonado/suspenso, sem valer — Barbados Defence Force Ellerton (2003-01-25)
+- abandonado/suspenso, sem valer — Barbados Defence Force Ellerton (2003-01-25): abd at 2-1 in 84' after Rondell Pollard (BDF) collapsed and died on
 
 ### 2004
 

@@ -56,8 +56,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1972,2,Saints SC,4,1,3,0,4,2,5,0,vice,RSSSF (domi72),
 1972,3,Spartans SC,4,2,1,1,7,7,5,0,,RSSSF (domi72),
 1972,4,Celtic United,4,1,1,2,3,5,3,0,,RSSSF (domi72),
-1972,5,Paragons,3,0,0,3,,,0,0,,RSSSF (domi72),
-1972,6,Halcyon,2,0,0,2,1,4,0,0,,RSSSF (domi72),
+1972,5,Halcyon,2,0,0,2,1,4,0,0,,RSSSF (domi72),
+1972,6,Paragons,3,0,0,3,,,0,0,,RSSSF (domi72),
 1973,1,Harlem United,3,3,0,0,11,3,6,0,campeao,RSSSF (domi73),
 1973,2,Kensborough United,3,2,0,1,10,3,4,0,vice,RSSSF (domi73),
 1973,3,Halcyon,4,2,2,0,11,3,6,0,,RSSSF (domi73),
@@ -102,7 +102,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1985,1,Kensborough United,,,,,,,,,campeao,lista de campeões da RSSSF (domichamp.html),
 1985,2,Harlem United,,,,,,,,,campeao,lista de campeões da RSSSF (domichamp.html; título dividido),
 1986,1,Saints SC,,,,,,,,,campeao,lista de campeões da RSSSF (domichamp.html),
-1986,2,Celtic United,,,,,,,,,rebaixado,RSSSF (rebaixado fora da classificação parcial),posição desconhecida; a página dá como rebaixado
+1986,,Celtic United,,,,,,,,,rebaixado,RSSSF (rebaixado fora da classificação parcial),posição desconhecida; a página dá como rebaixado
 1987,1,Guinness Stars,11,8,2,1,,,26,,campeao,"RSSSF (domi87, tabela parcial)",
 1987,2,Kensborough United,12,,,,,,22,,vice,"RSSSF (domi87, tabela parcial)",
 1987,3,Harlem United,11,,,,,,21,,,"RSSSF (domi87, tabela parcial)",
@@ -185,7 +185,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2006/07,7,Pointe Michel FC,14,,,,,,,,,"RSSSF (domi07, topo da tabela final)",
 2006/07,8,ACS Zebians,14,,,,,,,,rebaixado,"RSSSF (domi07, topo da tabela final)","1 ponto atrás do 7º (a página: ""[1 pt behind]"")"
 2007/08,1,Bath Estate FC,,,,,,,,,campeao,lista de campeões da RSSSF (domichamp.html),
-2007/08,2,Kensborough United,,,,,,,,,rebaixado,RSSSF (rebaixado fora da classificação parcial),"posição desconhecida; rebaixado: RSSSF (domi08: ""Relegated: RIC Kensbro"")"
+2007/08,,Kensborough United,,,,,,,,,rebaixado,RSSSF (rebaixado fora da classificação parcial),"posição desconhecida; rebaixado: RSSSF (domi08: ""Relegated: RIC Kensbro"")"
 2009,1,Bath Estate FC,,,,,,,,,campeao,lista de campeões da RSSSF (domichamp.html),
 2009/10,1,Bath Estate FC,,,,,,,,,campeao,lista de campeões da RSSSF (domichamp.html),
 2009/10,2,Harlem United,,,,,,,,,vice,"RSSSF (domi2010, texto da página: ""Runners-up"")",

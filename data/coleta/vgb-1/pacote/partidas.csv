@@ -202,8 +202,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-14-0009,2013/14,Fase única,,3,,,Wolues FC,Rebels FC,3,2,,,,,,,RSSSF,rsssf:brmaagd2014:56,,
 2013-14-0010,2013/14,Fase única,,4,2014-03-23,,Rebels FC,Islanders FC,1,2,,,,,,,RSSSF,rsssf:brmaagd2014:60,,
 2013-14-0011,2013/14,Fase única,,4,2014-03-23,,Sugar Boys FC,One Love United,0,1,,,,,,,RSSSF,rsssf:brmaagd2014:61,,
-2013-14-0012,2013/14,Fase única,,5,2014-03-30,,One Love United,Islanders FC,,,,,wo,,,,RSSSF,rsssf:brmaagd2014:77,,vitória do Islanders FC sem placar conhecido (a página diz só quem venceu)
-2013-14-0013,2013/14,Fase única,,5,2014-04-06,,Sugar Boys FC,Wolues FC,,,,,wo,,,,RSSSF,rsssf:brmaagd2014:81,,vitória do Sugar Boys FC sem placar conhecido (a página diz só quem venceu)
+2013-14-0012,2013/14,Fase única,,5,2014-03-30,,One Love United,Islanders FC,,,,,vit_v,,,,RSSSF,rsssf:brmaagd2014:77,,vitória do Islanders FC sem placar conhecido (a página diz só quem venceu)
+2013-14-0013,2013/14,Fase única,,5,2014-04-06,,Sugar Boys FC,Wolues FC,,,,,vit_m,,,,RSSSF,rsssf:brmaagd2014:81,,vitória do Sugar Boys FC sem placar conhecido (a página diz só quem venceu)
 2013-14-0014,2013/14,Fase única,,5,2014-05-11,,Wolues FC,One Love United,2,2,,,,,,,RSSSF,rsssf:brmaagd2014:84,,
 2013-14-0015,2013/14,Fase única,,5,2014-05-11,,Rebels FC,Sugar Boys FC,0,1,,,,,,,RSSSF,rsssf:brmaagd2014:85,,
 2013-14-0016,2013/14,Fase única,,5,2014-05-18,,Islanders FC,Rebels FC,4,0,,,,,,,RSSSF,rsssf:brmaagd2014:88,,
@@ -231,9 +231,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2015-16-0004,2015/16,Primeira fase,Group B,,2015-10-04,,Panthers FC,Islanders FC,1,1,,,,,,,RSSSF,rsssf:brmaagd2016:28,,
 2015-16-0005,2015/16,Primeira fase,Group B,,2015-10-04,,Old Madrid,Rebels FC,1,1,,,,,,,RSSSF,rsssf:brmaagd2016:29,,
 2015-16-0006,2015/16,Primeira fase,Group A,,2015-10-21,,Virgin Gorda United,Sugar Boys FC,2,4,,,,,,,RSSSF,rsssf:brmaagd2016:31,,
-2015-16-0007,2015/16,Primeira fase,Group A,,2015-10-25,,Wolues FC,VG Ballstars,,,,,wo,,,,RSSSF,rsssf:brmaagd2016:48,,vitória do Wolues FC sem placar conhecido (a página diz só quem venceu)
+2015-16-0007,2015/16,Primeira fase,Group A,,2015-10-25,,Wolues FC,VG Ballstars,,,,,vit_m,,,,RSSSF,rsssf:brmaagd2016:48,,vitória do Wolues FC sem placar conhecido (a página diz só quem venceu)
 2015-16-0008,2015/16,Primeira fase,Group A,,2015-10-28,,VG Ballstars,Sugar Boys FC,,,,,emp,,,,RSSSF,rsssf:brmaagd2016:51,,empate sem placar conhecido (a página diz só drw)
-2015-16-0009,2015/16,Primeira fase,Group B,,2015-11-01,,Rebels FC,Islanders FC,,,,,wo,,,,RSSSF,rsssf:brmaagd2016:54,,vitória do Islanders FC sem placar conhecido (a página diz só quem venceu)
+2015-16-0009,2015/16,Primeira fase,Group B,,2015-11-01,,Rebels FC,Islanders FC,,,,,vit_v,,,,RSSSF,rsssf:brmaagd2016:54,,vitória do Islanders FC sem placar conhecido (a página diz só quem venceu)
 2015-16-0010,2015/16,Primeira fase,Group A,,2015-11-04,,Virgin Gorda United,Wolues FC,2,6,,,,,,,RSSSF,rsssf:brmaagd2016:56,,
 2015-16-0011,2015/16,Primeira fase,Group B,,2015-11-08,,Panthers FC,Islanders FC,4,2,,,,,,,RSSSF,rsssf:brmaagd2016:58,,
 2015-16-0012,2015/16,Primeira fase,Group A,,2015-11-08,,Wolues FC,Sugar Boys FC,3,2,,,,,,,RSSSF,rsssf:brmaagd2016:59,,

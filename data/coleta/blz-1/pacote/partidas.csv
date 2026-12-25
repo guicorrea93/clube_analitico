@@ -8,14 +8,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1995-96-0004,1995/96,Fase final,,5,,,Juventus (Belize),San Pedro Dolphins,1,0,,,,,,,RSSSF,rsssf:belize96:35,,
 1995-96-0005,1995/96,Fase final,,5,,,Verdes FC,Acros,4,2,,,,,,,RSSSF,rsssf:belize96:36,,
 1995-96-0006,1995/96,Fase final,,6,,,Verdes FC,San Pedro Dolphins,0,0,,,,,,,RSSSF,rsssf:belize96:39,,
-1995-96-0007,1995/96,Fase final,,6,,,Juventus (Belize),Acros,,,,,wo,,,,RSSSF,rsssf:belize96:40,,vitória do Juventus (Belize) sem placar conhecido (a página diz só quem venceu)
+1995-96-0007,1995/96,Fase final,,6,,,Juventus (Belize),Acros,,,,,vit_m,,,,RSSSF,rsssf:belize96:40,,vitória do Juventus (Belize) sem placar conhecido (a página diz só quem venceu)
 1995-96-0008,1995/96,Final,,,1995-10-06,,Juventus (Belize),Verdes FC,4,1,,,,,,,RSSSF,rsssf:belize96:54,,
 1995-96-0009,1995/96,Final,,,1995-10-27,,Juventus (Belize),Verdes FC,1,1,4,3,,,,,RSSSF,rsssf:belize96:57,,"aet, 4-3 pen"
 1996-97-0001,1996/97,Fase única,,,1996-09-09,,San Pedro Dolphins,Nizhee Corozal,3,0,,,,,,,RSSSF,rsssf:belize97:16,,
 1996-97-0002,1996/97,Fase única,,,,,Acros,San Pedro Dolphins,1,1,,,,,,,RSSSF,rsssf:belize97:19,,
-1996-97-0003,1996/97,Fase única,,,,,Juventus (Belize),Nizhee Corozal,,,,,wo,,,,RSSSF,rsssf:belize97:20,,vitória do Juventus (Belize) sem placar conhecido (a página diz só quem venceu)
+1996-97-0003,1996/97,Fase única,,,,,Juventus (Belize),Nizhee Corozal,,,,,vit_m,,,,RSSSF,rsssf:belize97:20,,vitória do Juventus (Belize) sem placar conhecido (a página diz só quem venceu)
 1996-97-0004,1996/97,Fase única,,,,,Acros,San Pedro Dolphins,4,0,,,,,,,RSSSF,rsssf:belize97:32,,
-1996-97-0005,1996/97,Fase única,,,,,San Pedro Dolphins,Juventud Benqueña,,,,,wo,,,,RSSSF,rsssf:belize97:35,,vitória do San Pedro Dolphins sem placar conhecido (a página diz só quem venceu)
+1996-97-0005,1996/97,Fase única,,,,,San Pedro Dolphins,Juventud Benqueña,,,,,vit_m,,,,RSSSF,rsssf:belize97:35,,vitória do San Pedro Dolphins sem placar conhecido (a página diz só quem venceu)
 1997-98-0001,1997/98,Fase final,,,1998-01-11,,Acros,Juventud Benqueña,1,0,,,,,,,RSSSF,rsssf:belize98:39,,
 1997-98-0002,1997/98,Fase final,,,1998-01-11,,Belmopan Bandits,San Pedro Dolphins,0,3,,,,,,,RSSSF,rsssf:belize98:40,,
 1997-98-0003,1997/98,Fase final,,,1998-01-11,,Verdes FC,Juventus (Belize),2,1,,,,,,,RSSSF,rsssf:belize98:41,,
@@ -90,7 +90,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-99-0057,1998/99,Primeira fase,,12,,,Kulture Yabra,Juventus (Belize),1,1,,,,,,,RSSSF,rsssf:belize99:159,,
 1998-99-0058,1998/99,Primeira fase,,12,,,San Pedro Dolphins,Juventud Benqueña,3,2,,,,,,,RSSSF,rsssf:belize99:160,,
 1998-99-0059,1998/99,Primeira fase,,12,,,Verdes FC,Belmopan Bandits,2,3,,,,,,,RSSSF,rsssf:belize99:161,,
-1998-99-0060,1998/99,Primeira fase,,12,,,Griga United,Southern United (Belize),,,,,wo,,,,RSSSF,rsssf:belize99:162,,vitória do Griga United sem placar conhecido (a página diz só quem venceu)
+1998-99-0060,1998/99,Primeira fase,,12,,,Griga United,Southern United (Belize),,,,,vit_m,,,,RSSSF,rsssf:belize99:162,,vitória do Griga United sem placar conhecido (a página diz só quem venceu)
 1998-99-0061,1998/99,Primeira fase,,13,1998-12-06,,Acros,Verdes FC,1,1,,,,,,,RSSSF,rsssf:belize99:165,,
 1998-99-0062,1998/99,Primeira fase,,13,1998-12-06,,Juventus (Belize),Sagitún,1,0,,,,,,,RSSSF,rsssf:belize99:166,,
 1998-99-0063,1998/99,Primeira fase,,13,1998-12-06,,Belmopan Bandits,San Pedro Dolphins,2,1,,,,,,,RSSSF,rsssf:belize99:167,,
@@ -105,7 +105,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-99-0072,1998/99,Primeira fase,,15,,,Kulture Yabra,San Pedro Dolphins,,,,,wo,,,,RSSSF,rsssf:belize99:180,,W.O.: vitória do San Pedro Dolphins (a tabela conta a vitória sem gols); lt (0-4?)
 1998-99-0073,1998/99,Primeira fase,,15,,,Southern United (Belize),Juventud Benqueña,,,,,emp,,,,RSSSF,rsssf:belize99:181,,empate sem placar conhecido (a página diz só drw); (0-0?)
 1998-99-0074,1998/99,Primeira fase,,15,,,Verdes FC,Sagitún,,,,,wo,,,,RSSSF,rsssf:belize99:182,,W.O.: vitória do Sagitún (a tabela conta a vitória sem gols); lt (1-4?)
-1998-99-0075,1998/99,Primeira fase,,15,,,Griga United,Belmopan Bandits,,,,,wo,,,,RSSSF,rsssf:belize99:183,,vitória do Griga United sem placar conhecido (a página diz só quem venceu)
+1998-99-0075,1998/99,Primeira fase,,15,,,Griga United,Belmopan Bandits,,,,,vit_m,,,,RSSSF,rsssf:belize99:183,,vitória do Griga United sem placar conhecido (a página diz só quem venceu)
 1998-99-0076,1998/99,Primeira fase,,16,,,Sagitún,San Pedro Dolphins,1,0,,,,,,,RSSSF,rsssf:belize99:186,,
 1998-99-0077,1998/99,Primeira fase,,16,,,Belmopan Bandits,Kulture Yabra,2,1,,,,,,,RSSSF,rsssf:belize99:187,,
 1998-99-0078,1998/99,Primeira fase,,16,,,Griga United,Verdes FC,1,1,,,,,,,RSSSF,rsssf:belize99:188,,
@@ -565,10 +565,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-03-0038,2002/03,Primeira fase,,10,2002-11-23,,Belmopan Bandits,Juventus (Belize),1,0,,,,,,,RSSSF,rsssf:belize03:151,,
 2002-03-0039,2002/03,Primeira fase,,10,2002-11-24,,San Pedro Sea Hawks,Nizhee Corozal,1,0,,,,,,,RSSSF,rsssf:belize03:153,,
 2002-03-0040,2002/03,Primeira fase,,10,2002-11-24,,Verdes FC,Kulture Yabra,1,0,,,,,,,RSSSF,rsssf:belize03:154,,
-2002-03-0041,2002/03,Primeira fase,,11,2002-11-30,,Nizhee Corozal,Sagitún,1,1,,,,,,,RSSSF,rsssf:belize03:157,,
-2002-03-0042,2002/03,Primeira fase,,11,2002-11-30,,Griga United,Belmopan Bandits,1,3,,,,,,,RSSSF,rsssf:belize03:158,,1-2?
-2002-03-0043,2002/03,Primeira fase,,11,2002-11-30,,Verdes FC,San Pedro Sea Hawks,2,2,,,,,,,RSSSF,rsssf:belize03:159,,
-2002-03-0044,2002/03,Primeira fase,,11,2002-11-30,,Kulture Yabra,Juventus (Belize),2,1,,,,,,,RSSSF,rsssf:belize03:160,,3-2?
+2002-03-0041,2002/03,Primeira fase,,11,,,Nizhee Corozal,Sagitún,1,1,,,,,,,RSSSF,rsssf:belize03:157,,data entre 30/11/2002 e 01/12/2002 (a página dá só o intervalo)
+2002-03-0042,2002/03,Primeira fase,,11,,,Griga United,Belmopan Bandits,1,3,,,,,,,RSSSF,rsssf:belize03:158,,1-2?; data entre 30/11/2002 e 01/12/2002 (a página dá só o intervalo)
+2002-03-0043,2002/03,Primeira fase,,11,,,Verdes FC,San Pedro Sea Hawks,2,2,,,,,,,RSSSF,rsssf:belize03:159,,data entre 30/11/2002 e 01/12/2002 (a página dá só o intervalo)
+2002-03-0044,2002/03,Primeira fase,,11,,,Kulture Yabra,Juventus (Belize),2,1,,,,,,,RSSSF,rsssf:belize03:160,,3-2?; data entre 30/11/2002 e 01/12/2002 (a página dá só o intervalo)
 2002-03-0045,2002/03,Primeira fase,,12,2002-12-07,,San Pedro Sea Hawks,Sagitún,2,1,,,,,,,RSSSF,rsssf:belize03:164,,
 2002-03-0046,2002/03,Primeira fase,,12,2002-12-07,,Belmopan Bandits,Nizhee Corozal,5,0,,,,,,,RSSSF,rsssf:belize03:165,,
 2002-03-0047,2002/03,Primeira fase,,12,2002-12-07,,Verdes FC,Juventus (Belize),2,1,,,,,,,RSSSF,rsssf:belize03:166,,
@@ -768,7 +768,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0041,2005,Primeira fase,,11,2005-04-10,,Kremandala,Sagitún,0,4,,,,,,,RSSSF,rsssf:belize05:128,,
 2005-0042,2005,Primeira fase,,11,2005-04-10,,Cayo Avengers,San Pedro Sea Hawks,0,0,,,,,,,RSSSF,rsssf:belize05:130,,
 2005-0043,2005,Primeira fase,,11,2005-04-10,,Juventus (Belize),Kulture Yabra,3,0,,,,,,,RSSSF,rsssf:belize05:131,,
-2005-0044,2005,Primeira fase,,11,2005-05-05,,Griga United,Calcutta Bulls,,,,,wo,,,,RSSSF,rsssf:belize05:133,,vitória do Calcutta Bulls sem placar conhecido (a página diz só quem venceu)
+2005-0044,2005,Primeira fase,,11,2005-05-05,,Griga United,Calcutta Bulls,,,,,vit_v,,,,RSSSF,rsssf:belize05:133,,vitória do Calcutta Bulls sem placar conhecido (a página diz só quem venceu)
 2005-0045,2005,Primeira fase,,12,2005-04-16,,Sagitún,Juventus (Belize),3,2,,,,,,,RSSSF,rsssf:belize05:137,,
 2005-0046,2005,Primeira fase,,12,2005-04-17,,Kulture Yabra,San Pedro Sea Hawks,2,2,,,,,,,RSSSF,rsssf:belize05:139,,
 2005-0047,2005,Primeira fase,,12,2005-04-17,,Kremandala,Calcutta Bulls,,,,,wo,,,,RSSSF,rsssf:belize05:141,,"W.O.: vitória do Calcutta Bulls (a tabela conta a vitória sem gols); awarded win to Bulls, originally 2-2"
@@ -1387,7 +1387,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-clausura-0054,2010 Clausura,Primeira fase,,7,2010-05-01,,Belize Defence Force,Belmopan Blaze,3,1,,,,,,,RSSSF,rsssf:belize2010:182,,
 2010-clausura-0055,2010 Clausura,Primeira fase,,7,2010-05-02,,Freedom Fighters,San Pedro Sea Dogs,1,1,,,,,,,RSSSF,rsssf:belize2010:185,,
 2010-clausura-0056,2010 Clausura,Primeira fase,,7,2010-05-02,,Shanaiah Corozal,Verdes FC,0,15,,,,,,,RSSSF,rsssf:belize2010:187,"Marlon Meza 8, 43, ?,  Amin August 28, Daniel Jimenez 34, ?, ?, Trevor Lennon 41, 83, Julian Maldonado 50, 63, 88, Jose Monroy 58, Humberto Requena 80, Everald Trapp 88",
-2010-clausura-0057,2010 Clausura,Quartas de final,,,2010-05-05,,Freedom Fighters,Georgetown Ibayani,,,,,wo,,,,RSSSF,rsssf:belize2010:210,,vitória do Georgetown Ibayani sem placar conhecido (a página diz só quem venceu)
+2010-clausura-0057,2010 Clausura,Quartas de final,,,2010-05-05,,Freedom Fighters,Georgetown Ibayani,,,,,vit_v,,,,RSSSF,rsssf:belize2010:210,,vitória do Georgetown Ibayani sem placar conhecido (a página diz só quem venceu)
 2010-clausura-0058,2010 Clausura,Quartas de final,,,2010-05-05,,FC Belize,San Pedro Sea Dogs,1,1,4,3,,,,,RSSSF,rsssf:belize2010:211,,"aet, 4-3 pen"
 2010-clausura-0059,2010 Clausura,Semifinal,,,2010-05-08,,Georgetown Ibayani,Verdes FC,2,1,,,,,,,RSSSF,rsssf:belize2010:217,,
 2010-clausura-0060,2010 Clausura,Semifinal,,,2010-05-09,,FC Belize,Belize Defence Force,0,1,,,,,,,RSSSF,rsssf:belize2010:220,,

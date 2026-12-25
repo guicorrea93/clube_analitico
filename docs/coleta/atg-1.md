@@ -43,7 +43,7 @@ Gerado por `python coleta/atg-1/importar.py`. Pacote em `data/coleta/atg-1/pacot
 | 1997/98 | 10 | 23 (23) | 77 | 0 | 0 / 0 | Empire | RSSSF (antig98) |
 | 1998/99 | 10 | 17 (17) | 60 | 0 | 0 / 0 | Empire | lista de campeões da RSSSF (antigchamp.html) |
 | 1999/00 | 10 | 74 (74) | 165 | 0 | 3 / 0 | Empire | RSSSF (antig00 + jogos da fase final) |
-| 2000/01 | 12 | 109 (109) | 297 | 0 | 0 / 0 | Empire | RSSSF (antig01) |
+| 2000/01 | 12 | 109 (109) | 308 | 0 | 0 / 0 | Empire | RSSSF (antig01) |
 | 2001/02 | 12 | 91 (91) | 304 | 0 | 0 / 0 | Parham FC | RSSSF (antig02) |
 | 2002/03 | 10 | 90 (90) | 313 | 0 | 1 / 0 | Parham FC | RSSSF (antig03) |
 | 2003/04 | 8 | 56 (56) | 177 | 134 | 1 / 0 | Bassa | RSSSF (antig04) |
@@ -241,8 +241,6 @@ Gerado por `python coleta/atg-1/importar.py`. Pacote em `data/coleta/atg-1/pacot
 - vitória do mandante sem placar conhecido — English Harbour Lion Hill Spliff (s/d)
 - vitória do mandante sem placar conhecido — Bullets Lion Hill Spliff (2001-01-07)
 - vitória do mandante sem placar conhecido — Empire Parham FC (s/d)
-- decidido fora de campo — Empire Bassa (2001-02-15): awarded 0-3; originally 5-2; ineligible player Empire (C.Whyte); award apparently later revoked
-- decidido fora de campo — Empire Lion Hill Spliff (s/d): awarded 0-3; originally 9-1; ineligible player Empire (C.Whyte); award apparently later revoked; data entre 17/02/2001 e 18/02/2001 (a página dá só o intervalo)
 - vitória do visitante sem placar conhecido — Police (Antígua) Parham FC (s/d)
 - vitória do visitante sem placar conhecido — Jennings United Bassa (s/d)
 

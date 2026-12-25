@@ -79,7 +79,7 @@ Gerado por `python coleta/hai-1/importar.py`. Pacote em `data/coleta/hai-1/pacot
 | 2019 Clôture | 16 | 38 (38) | 65 | 0 | 0 / 0 | None | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 2020 Ouverture | 18 | 36 (36) | 53 | 0 | 0 / 0 | None | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 2020/21 Ouverture | 18 | 164 (164) | 300 | 0 | 1 / 0 | Violette | RSSSF (haiti2021 + jogos da fase final) |
-| 2020/21 Clôture | 18 | 74 (73) | 129 | 1 | 1 / 0 | None | RSSSF (haiti2021) |
+| 2020/21 Clôture | 18 | 74 (73) | 129 | 0 | 1 / 0 | None | RSSSF (haiti2021) |
 | 2024 Spécial | 15 | 65 (65) | 100 | 0 | 5 / 0 | Real Hope | RSSSF (haiti2024 + jogos da fase final) |
 | 2025 Spécial | 13 | 62 (62) | 108 | 4 | 6 / 0 | Juventus des Cayes | RSSSF (haiti2025 + jogos da fase final) |
 | 2025/26 Ouverture | 14 | 69 (69) | 126 | 0 | 4 / 0 | Violette | RSSSF (haiti2026 + jogos da fase final) |
@@ -449,7 +449,6 @@ Gerado por `python coleta/hai-1/importar.py`. Pacote em `data/coleta/hai-1/pacot
 
 ### 2020/21 Ouverture
 
-- corrigido — Arcahaie x Violette (2021-01-10): o 0-3 dado ao Violette foi revogado e o jogo repetido em 24/02: fica só como abandonado (sem o rótulo de decidido fora de campo)
 - corrigido — Arcahaie x Violette (2021-02-24): replay da 2ª final ("Second Leg Replay [Feb 24 ...]")
 - decidido fora de campo — Juventus des Cayes Ouanaminthe (2020-10-04): awarded 3-0; not played due to colour clash
 - abandonado/suspenso, sem valer — Arcahaie Violette (2021-01-10): abandoned at 1-1 in 28' due to crowd trouble; awarded 0-3 on Jan 15 but that decision was revoked on Feb 6 and a replay ordered

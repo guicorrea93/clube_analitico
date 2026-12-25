@@ -15,6 +15,8 @@ _NOTA = "nota do jogo quebrada em duas linhas: o resto ia para a linha de baixo 
 _STOOD = ("nota do jogo quebrada em duas linhas; \"result apparently stood\" vira \"result stood (apparently)\", que o leitor "
           "comum entende (fica o placar do momento do abandono, como a tabela conta)")
 CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
+    # RC5-191: Bath Estate 5-1 Pointe Michel de 25/11/2012 foi no Poree, em Pointe Michel (Dominica News Online, 26/11/2012)
+    ("domi2013", 79): ("Bath Estate    5-1 Pointe Michel", "Pointe Michel  1-5 Bath Estate", "mando pela imprensa: jogado em Pointe Michel"),
     # W.O. com "o/w" (o leitor só conhece "w/o"): 1967 a vitória é do visitante; 2018/19 tem o placar dado na nota
     ("domi67", 34): ("o/w", "l-w", "W.O. para o visitante (\"o/w\")"),
     ("domi2019", 97): ("o/w", "awd", "W.O. para o visitante (\"o/w\"), com o placar dado na nota (\"awarded 0-3\")"),
@@ -68,11 +70,20 @@ CORRIGE: dict[tuple[str, str], dict] = {
     # fora de campo; fica um registro só, o de 01/07 (DMA1-009; como o Soca Strikers x Harlem de 2018/19, abandonado e completado)
     ("2026", "domi2026:123"): {"descartar": True, "motivo": "o jogo de 18/06, abandonado por falta de luz, é o mesmo que a página dá "
                                                          "ao Harlem United em 01/07 (awd 3-0): fica um registro só (DMA1-009)"},
+    # RC5-190: 2016/17 Pointe Michel x Bombers adiado em 07/01 ("n/p [postponed due to colour clash uniforms]") e dado ao Pointe
+    # Michel em 12/02 ("awd [awarded 3-0; Bombers dns]"): é o mesmo jogo; fica o de 12/02 (como o DMA1-009)
+    ("2016/17", "domi2017:197"): {"descartar": True, "motivo": "o jogo adiado de 07/01 é o mesmo que a página dá ao Pointe Michel em "
+                                                            "12/02 (awd 3-0): fica um registro só (RC5-190)"},
 }
 # observação de um jogo, além das que o importar.py escreve: (temporada, "página:linha") -> texto
 OBS_JOGO: dict[tuple[str, str], str] = {
     ("2026", "domi2026:130"): "abandonado em 18/06/2026 por falta de luz; dado ao Harlem United em 01/07 (DMA1-009)",
+    ("2016/17", "domi2017:203"): "adiado em 07/01/2017 (choque de uniformes); dado ao Pointe Michel em 12/02 (RC5-190)",
+    ("2012/13", "domi2013:79"): "jogado no Poree, em Pointe Michel (Dominica News Online, 26/11/2012: \"trouncing Sam Martin "
+                                "Pointe Michel 5-1 at Poree in Pointe Michel\"); a página e o ogol põem o Bath Estate primeiro (RC5-191)",
 }
+# jogo com o mando de uma 3ª fonte (a imprensa): o mando do ogol (DMA1-011) não o troca (RC5-191)
+MANDO_FIXO: set[tuple[str, str]] = {("2012/13", "domi2013:79")}
 # jogo que herdava a rodada do cabeçalho de cima e não é dela: (temporada, "página:linha") (DMA1-008: em 2006/07 o "Round 7" fica
 # só sobre os jogos de 25 e 26/11/2006; os de fevereiro e março vêm só com a data)
 SEM_RODADA: set[tuple[str, str]] = {("2006/07", f"domi07:{k}") for k in (34, 35, 38, 43, 45, 46)}

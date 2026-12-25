@@ -629,21 +629,21 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-03-0115,2002/03,Fase única,,20,,,AJ Balata Abriba,ASC Le Geldar,0,2,,,,,,,RSSSF,rsssf:frguy03:184,,
 2002-03-0116,2002/03,Fase única,,20,,,CSC de Cayenne,EF Iracoubo,3,0,,,,,,,RSSSF,rsssf:frguy03:185,,
 2002-03-0117,2002/03,Fase única,,20,,,Cosma Foot,US Matoury,0,3,,,,,,,RSSSF,rsssf:frguy03:186,,
-2002-03-0118,2002/03,Fase única,,20,,,Olympique de Cayenne,US Sinnamary,,,,,wo,,,,RSSSF,rsssf:frguy03:187,,vitória do US Sinnamary sem placar conhecido (a página diz só quem venceu)
+2002-03-0118,2002/03,Fase única,,20,,,Olympique de Cayenne,US Sinnamary,,,,,vit_v,,,,RSSSF,rsssf:frguy03:187,,vitória do US Sinnamary sem placar conhecido (a página diz só quem venceu)
 2002-03-0119,2002/03,Fase única,,20,,,US Saint-Élie,AJ Saint-Georges,0,1,,,,,,,RSSSF,rsssf:frguy03:188,,
 2002-03-0120,2002/03,Fase única,,20,,,ASL Sport Guyanais,SC Kouroucien,1,2,,,,,,,RSSSF,rsssf:frguy03:189,,
 2002-03-0121,2002/03,Fase única,,21,,,AJ Balata Abriba,CSC de Cayenne,0,1,,,,,,,RSSSF,rsssf:frguy03:192,,
 2002-03-0122,2002/03,Fase única,,21,,,EF Iracoubo,ASC Le Geldar,1,3,,,,,,,RSSSF,rsssf:frguy03:193,,
 2002-03-0123,2002/03,Fase única,,21,,,SC Kouroucien,Cosma Foot,,,,,emp,,,,RSSSF,rsssf:frguy03:194,,empate sem placar conhecido (a página diz só drw)
-2002-03-0124,2002/03,Fase única,,21,,,US Saint-Élie,Olympique de Cayenne,,,,,wo,,,,RSSSF,rsssf:frguy03:195,,vitória do US Saint-Élie sem placar conhecido (a página diz só quem venceu)
+2002-03-0124,2002/03,Fase única,,21,,,US Saint-Élie,Olympique de Cayenne,,,,,vit_m,,,,RSSSF,rsssf:frguy03:195,,vitória do US Saint-Élie sem placar conhecido (a página diz só quem venceu)
 2002-03-0125,2002/03,Fase única,,21,,,AJ Saint-Georges,US Sinnamary,1,2,,,,,,,RSSSF,rsssf:frguy03:196,,
 2002-03-0126,2002/03,Fase única,,21,,,ASL Sport Guyanais,US Matoury,1,2,,,,,,,RSSSF,rsssf:frguy03:197,,
-2002-03-0127,2002/03,Fase única,,22,,,ASC Le Geldar,AJ Saint-Georges,6,0,,,,,,,RSSSF,rsssf:frguy03:200,,
-2002-03-0128,2002/03,Fase única,,22,,,US Sinnamary,AJ Balata Abriba,2,1,,,,,,,RSSSF,rsssf:frguy03:201,,
-2002-03-0129,2002/03,Fase única,,22,,,SC Kouroucien,Olympique de Cayenne,5,5,,,,,,,RSSSF,rsssf:frguy03:202,,
-2002-03-0130,2002/03,Fase única,,22,,,ASL Sport Guyanais,EF Iracoubo,0,2,,,,,,,RSSSF,rsssf:frguy03:203,,
-2002-03-0131,2002/03,Fase única,,22,,,US Matoury,CSC de Cayenne,2,1,,,,,,,RSSSF,rsssf:frguy03:204,,
-2002-03-0132,2002/03,Fase única,,22,,,Cosma Foot,US Saint-Élie,3,4,,,,,,,RSSSF,rsssf:frguy03:205,,
+2002-03-0127,2002/03,Fase única,,22,,,ASC Le Geldar,AJ Saint-Georges,6,0,,,,,,,RSSSF,rsssf:frguy03:200,,data entre 24/05/2003 e 25/05/2003 (a página dá só o intervalo)
+2002-03-0128,2002/03,Fase única,,22,,,US Sinnamary,AJ Balata Abriba,2,1,,,,,,,RSSSF,rsssf:frguy03:201,,data entre 24/05/2003 e 25/05/2003 (a página dá só o intervalo)
+2002-03-0129,2002/03,Fase única,,22,,,SC Kouroucien,Olympique de Cayenne,5,5,,,,,,,RSSSF,rsssf:frguy03:202,,data entre 24/05/2003 e 25/05/2003 (a página dá só o intervalo)
+2002-03-0130,2002/03,Fase única,,22,,,ASL Sport Guyanais,EF Iracoubo,0,2,,,,,,,RSSSF,rsssf:frguy03:203,,data entre 24/05/2003 e 25/05/2003 (a página dá só o intervalo)
+2002-03-0131,2002/03,Fase única,,22,,,US Matoury,CSC de Cayenne,2,1,,,,,,,RSSSF,rsssf:frguy03:204,,data entre 24/05/2003 e 25/05/2003 (a página dá só o intervalo)
+2002-03-0132,2002/03,Fase única,,22,,,Cosma Foot,US Saint-Élie,3,4,,,,,,,RSSSF,rsssf:frguy03:205,,data entre 24/05/2003 e 25/05/2003 (a página dá só o intervalo)
 2003-04-0001,2003/04,Fase única,,1,,,CSC de Cayenne,AJ Saint-Georges,,,,,wo,,,,RSSSF,rsssf:frguy04:30,,W.O.: vitória do AJ Saint-Georges (a tabela conta a vitória sem gols); reported 1-0 but apparently awarded win for St.-Georges
 2003-04-0002,2003/04,Fase única,,1,,,SC Kouroucien,ASC Le Geldar,0,2,,,,,,,RSSSF,rsssf:frguy04:31,,
 2003-04-0003,2003/04,Fase única,,1,,,EF Iracoubo,US Matoury,,,,,n/p,,,,RSSSF,rsssf:frguy04:32,,jogo anulado; originally 1-2; temporarily awarded win for Iracoubo but later replayed
@@ -696,11 +696,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-04-0050,2003/04,Fase única,,10,,,US Macouria,US Sinnamary,3,1,,,,,,,RSSSF,rsssf:frguy04:102,,
 2003-04-0051,2003/04,Fase única,,10,,,US Matoury,AJ Saint-Georges,0,0,,,,,,,RSSSF,rsssf:frguy04:103,,
 2003-04-0052,2003/04,Fase única,,10,,,ASC Remire,Cosma Foot,1,0,,,,,,,RSSSF,rsssf:frguy04:104,,
-2003-04-0053,2003/04,Fase única,,11,,,SC Kouroucien,AJ Saint-Georges,2,0,,,,,,,RSSSF,rsssf:frguy04:107,,
-2003-04-0054,2003/04,Fase única,,11,,,US Sinnamary,Cosma Foot,1,2,,,,,,,RSSSF,rsssf:frguy04:108,,
-2003-04-0055,2003/04,Fase única,,11,,,US Macouria,ASC Remire,3,0,,,,,,,RSSSF,rsssf:frguy04:109,,also reported 4-0
-2003-04-0056,2003/04,Fase única,,11,,,CSC de Cayenne,EF Iracoubo,0,0,,,,,,,RSSSF,rsssf:frguy04:110,,
-2003-04-0057,2003/04,Fase única,,11,,,ASC Le Geldar,US Matoury,1,1,,,,,,,RSSSF,rsssf:frguy04:111,,
+2003-04-0053,2003/04,Fase única,,11,,,SC Kouroucien,AJ Saint-Georges,2,0,,,,,,,RSSSF,rsssf:frguy04:107,,data entre 17/01/2004 e 18/01/2004 (a página dá só o intervalo)
+2003-04-0054,2003/04,Fase única,,11,,,US Sinnamary,Cosma Foot,1,2,,,,,,,RSSSF,rsssf:frguy04:108,,data entre 17/01/2004 e 18/01/2004 (a página dá só o intervalo)
+2003-04-0055,2003/04,Fase única,,11,,,US Macouria,ASC Remire,3,0,,,,,,,RSSSF,rsssf:frguy04:109,,also reported 4-0; data entre 17/01/2004 e 18/01/2004 (a página dá só o intervalo)
+2003-04-0056,2003/04,Fase única,,11,,,CSC de Cayenne,EF Iracoubo,0,0,,,,,,,RSSSF,rsssf:frguy04:110,,data entre 17/01/2004 e 18/01/2004 (a página dá só o intervalo)
+2003-04-0057,2003/04,Fase única,,11,,,ASC Le Geldar,US Matoury,1,1,,,,,,,RSSSF,rsssf:frguy04:111,,data entre 17/01/2004 e 18/01/2004 (a página dá só o intervalo)
 2003-04-0058,2003/04,Fase única,,12,,,Cosma Foot,EF Iracoubo,0,1,,,,,,,RSSSF,rsssf:frguy04:114,,
 2003-04-0059,2003/04,Fase única,,12,,,SC Kouroucien,US Matoury,3,0,,,,,,,RSSSF,rsssf:frguy04:115,,
 2003-04-0060,2003/04,Fase única,,12,,,ASC Remire,CSC de Cayenne,1,3,,,,,,,RSSSF,rsssf:frguy04:116,,
@@ -708,34 +708,34 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-04-0062,2003/04,Fase única,,12,,,US Sinnamary,ASC Le Geldar,0,4,,,,,,,RSSSF,rsssf:frguy04:118,,
 2003-04-0063,2003/04,Fase única,,13,2004-02-12,,ASC Le Geldar,CSC de Cayenne,1,2,,,,,,,RSSSF,rsssf:frguy04:122,,
 2003-04-0064,2003/04,Fase única,,13,2004-02-12,,SC Kouroucien,US Sinnamary,2,2,,,,,,,RSSSF,rsssf:frguy04:123,,
-2003-04-0065,2003/04,Fase única,,13,,,EF Iracoubo,ASC Remire,1,1,,,,,,,RSSSF,rsssf:frguy04:125,,
-2003-04-0066,2003/04,Fase única,,13,,,Cosma Foot,AJ Saint-Georges,0,0,,,,,,,RSSSF,rsssf:frguy04:126,,
-2003-04-0067,2003/04,Fase única,,13,,,US Matoury,US Macouria,0,1,,,,,,,RSSSF,rsssf:frguy04:127,,
+2003-04-0065,2003/04,Fase única,,13,,,EF Iracoubo,ASC Remire,1,1,,,,,,,RSSSF,rsssf:frguy04:125,,data entre 14/02/2004 e 15/02/2004 (a página dá só o intervalo)
+2003-04-0066,2003/04,Fase única,,13,,,Cosma Foot,AJ Saint-Georges,0,0,,,,,,,RSSSF,rsssf:frguy04:126,,data entre 14/02/2004 e 15/02/2004 (a página dá só o intervalo)
+2003-04-0067,2003/04,Fase única,,13,,,US Matoury,US Macouria,0,1,,,,,,,RSSSF,rsssf:frguy04:127,,data entre 14/02/2004 e 15/02/2004 (a página dá só o intervalo)
 2003-04-0068,2003/04,Fase única,,14,2004-03-04,,ASC Le Geldar,AJ Saint-Georges,2,1,,,,,,,RSSSF,rsssf:frguy04:131,,
 2003-04-0069,2003/04,Fase única,,14,2004-03-04,,CSC de Cayenne,US Sinnamary,0,1,,,,,,,RSSSF,rsssf:frguy04:132,,
-2003-04-0070,2003/04,Fase única,,14,,,US Matoury,Cosma Foot,1,0,,,,,,,RSSSF,rsssf:frguy04:134,,
-2003-04-0071,2003/04,Fase única,,14,,,ASC Remire,SC Kouroucien,1,2,,,,,,,RSSSF,rsssf:frguy04:135,,
-2003-04-0072,2003/04,Fase única,,14,,,EF Iracoubo,US Macouria,3,0,,,,,,,RSSSF,rsssf:frguy04:136,,
+2003-04-0070,2003/04,Fase única,,14,,,US Matoury,Cosma Foot,1,0,,,,,,,RSSSF,rsssf:frguy04:134,,data entre 06/03/2004 e 07/03/2004 (a página dá só o intervalo)
+2003-04-0071,2003/04,Fase única,,14,,,ASC Remire,SC Kouroucien,1,2,,,,,,,RSSSF,rsssf:frguy04:135,,data entre 06/03/2004 e 07/03/2004 (a página dá só o intervalo)
+2003-04-0072,2003/04,Fase única,,14,,,EF Iracoubo,US Macouria,3,0,,,,,,,RSSSF,rsssf:frguy04:136,,data entre 06/03/2004 e 07/03/2004 (a página dá só o intervalo)
 2003-04-0073,2003/04,Fase única,,15,2004-03-18,,SC Kouroucien,US Macouria,2,2,,,,,,,RSSSF,rsssf:frguy04:140,,
 2003-04-0074,2003/04,Fase única,,15,2004-03-18,,ASC Remire,ASC Le Geldar,0,6,,,,,,,RSSSF,rsssf:frguy04:141,,
-2003-04-0075,2003/04,Fase única,,15,,,Cosma Foot,CSC de Cayenne,3,2,,,,,,,RSSSF,rsssf:frguy04:143,,
-2003-04-0076,2003/04,Fase única,,15,,,AJ Saint-Georges,EF Iracoubo,2,1,,,,,,,RSSSF,rsssf:frguy04:144,,
-2003-04-0077,2003/04,Fase única,,15,,,US Matoury,US Sinnamary,0,0,,,,,,,RSSSF,rsssf:frguy04:145,,
+2003-04-0075,2003/04,Fase única,,15,,,Cosma Foot,CSC de Cayenne,3,2,,,,,,,RSSSF,rsssf:frguy04:143,,data entre 20/03/2004 e 21/03/2004 (a página dá só o intervalo)
+2003-04-0076,2003/04,Fase única,,15,,,AJ Saint-Georges,EF Iracoubo,2,1,,,,,,,RSSSF,rsssf:frguy04:144,,data entre 20/03/2004 e 21/03/2004 (a página dá só o intervalo)
+2003-04-0077,2003/04,Fase única,,15,,,US Matoury,US Sinnamary,0,0,,,,,,,RSSSF,rsssf:frguy04:145,,data entre 20/03/2004 e 21/03/2004 (a página dá só o intervalo)
 2003-04-0078,2003/04,Fase única,,16,,,SC Kouroucien,Cosma Foot,3,3,,,,,,,RSSSF,rsssf:frguy04:148,,
 2003-04-0079,2003/04,Fase única,,16,,,US Sinnamary,EF Iracoubo,2,1,,,,,,,RSSSF,rsssf:frguy04:149,,
 2003-04-0080,2003/04,Fase única,,16,,,ASC Le Geldar,US Macouria,4,1,,,,,,,RSSSF,rsssf:frguy04:150,,
 2003-04-0081,2003/04,Fase única,,16,,,CSC de Cayenne,US Matoury,2,0,,,,,,,RSSSF,rsssf:frguy04:151,,
 2003-04-0082,2003/04,Fase única,,16,,,AJ Saint-Georges,ASC Remire,2,1,,,,,,,RSSSF,rsssf:frguy04:152,,
-2003-04-0083,2003/04,Fase única,,17,,,Cosma Foot,ASC Le Geldar,0,2,,,,,,,RSSSF,rsssf:frguy04:155,,
-2003-04-0084,2003/04,Fase única,,17,,,US Sinnamary,AJ Saint-Georges,1,1,,,,,,,RSSSF,rsssf:frguy04:156,,
-2003-04-0085,2003/04,Fase única,,17,,,EF Iracoubo,SC Kouroucien,4,1,,,,,,,RSSSF,rsssf:frguy04:157,,
-2003-04-0086,2003/04,Fase única,,17,,,ASC Remire,US Matoury,0,4,,,,,,,RSSSF,rsssf:frguy04:158,,
-2003-04-0087,2003/04,Fase única,,17,,,US Macouria,CSC de Cayenne,1,2,,,,,,,RSSSF,rsssf:frguy04:159,,
-2003-04-0088,2003/04,Fase única,,18,,,Cosma Foot,US Macouria,1,7,,,,,,,RSSSF,rsssf:frguy04:162,,
-2003-04-0089,2003/04,Fase única,,18,,,ASC Le Geldar,SC Kouroucien,3,1,,,,,,,RSSSF,rsssf:frguy04:163,,
-2003-04-0090,2003/04,Fase única,,18,,,US Matoury,EF Iracoubo,1,2,,,,,,,RSSSF,rsssf:frguy04:164,,
-2003-04-0091,2003/04,Fase única,,18,,,AJ Saint-Georges,CSC de Cayenne,1,4,,,,,,,RSSSF,rsssf:frguy04:165,,
-2003-04-0092,2003/04,Fase única,,18,,,US Sinnamary,ASC Remire,4,0,,,,,,,RSSSF,rsssf:frguy04:166,,
+2003-04-0083,2003/04,Fase única,,17,,,Cosma Foot,ASC Le Geldar,0,2,,,,,,,RSSSF,rsssf:frguy04:155,,data entre 08/05/2004 e 09/05/2004 (a página dá só o intervalo)
+2003-04-0084,2003/04,Fase única,,17,,,US Sinnamary,AJ Saint-Georges,1,1,,,,,,,RSSSF,rsssf:frguy04:156,,data entre 08/05/2004 e 09/05/2004 (a página dá só o intervalo)
+2003-04-0085,2003/04,Fase única,,17,,,EF Iracoubo,SC Kouroucien,4,1,,,,,,,RSSSF,rsssf:frguy04:157,,data entre 08/05/2004 e 09/05/2004 (a página dá só o intervalo)
+2003-04-0086,2003/04,Fase única,,17,,,ASC Remire,US Matoury,0,4,,,,,,,RSSSF,rsssf:frguy04:158,,data entre 08/05/2004 e 09/05/2004 (a página dá só o intervalo)
+2003-04-0087,2003/04,Fase única,,17,,,US Macouria,CSC de Cayenne,1,2,,,,,,,RSSSF,rsssf:frguy04:159,,data entre 08/05/2004 e 09/05/2004 (a página dá só o intervalo)
+2003-04-0088,2003/04,Fase única,,18,,,Cosma Foot,US Macouria,1,7,,,,,,,RSSSF,rsssf:frguy04:162,,data entre 15/05/2004 e 16/05/2004 (a página dá só o intervalo)
+2003-04-0089,2003/04,Fase única,,18,,,ASC Le Geldar,SC Kouroucien,3,1,,,,,,,RSSSF,rsssf:frguy04:163,,data entre 15/05/2004 e 16/05/2004 (a página dá só o intervalo)
+2003-04-0090,2003/04,Fase única,,18,,,US Matoury,EF Iracoubo,1,2,,,,,,,RSSSF,rsssf:frguy04:164,,data entre 15/05/2004 e 16/05/2004 (a página dá só o intervalo)
+2003-04-0091,2003/04,Fase única,,18,,,AJ Saint-Georges,CSC de Cayenne,1,4,,,,,,,RSSSF,rsssf:frguy04:165,,data entre 15/05/2004 e 16/05/2004 (a página dá só o intervalo)
+2003-04-0092,2003/04,Fase única,,18,,,US Sinnamary,ASC Remire,4,0,,,,,,,RSSSF,rsssf:frguy04:166,,data entre 15/05/2004 e 16/05/2004 (a página dá só o intervalo)
 2004-05-0001,2004/05,Fase única,,1,,,Cosma Foot,ASC Le Geldar,0,0,,,,,,,RSSSF,rsssf:frguy05:34,,
 2004-05-0002,2004/05,Fase única,,1,,,AJ Balata Abriba,AJ Saint-Georges,1,2,,,,,,,RSSSF,rsssf:frguy05:35,,
 2004-05-0003,2004/05,Fase única,,1,,,CSC de Cayenne,ASC Agouado,5,1,,,,,,,RSSSF,rsssf:frguy05:36,,
@@ -756,46 +756,46 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-05-0018,2004/05,Fase única,,4,2005-01-22,,ASC Le Geldar,US Sinnamary,2,1,,,,,,,RSSSF,rsssf:frguy05:59,,
 2004-05-0019,2004/05,Fase única,,4,2005-01-22,,ASC Agouado,Cosma Foot,1,6,,,,,,,RSSSF,rsssf:frguy05:60,,
 2004-05-0020,2004/05,Fase única,,4,2005-01-22,,US Matoury,CSC de Cayenne,1,0,,,,,,,RSSSF,rsssf:frguy05:61,,
-2004-05-0021,2004/05,Fase única,,5,,,ASC Le Geldar,AJ Balata Abriba,6,0,,,,,,,RSSSF,rsssf:frguy05:64,,
-2004-05-0022,2004/05,Fase única,,5,,,US Matoury,AJ Saint-Georges,1,2,,,,,,,RSSSF,rsssf:frguy05:65,,
-2004-05-0023,2004/05,Fase única,,5,,,CSC de Cayenne,EF Iracoubo,2,1,,,,,,,RSSSF,rsssf:frguy05:66,,
-2004-05-0024,2004/05,Fase única,,5,,,ASC Agouado,US Macouria,1,2,,,,,,,RSSSF,rsssf:frguy05:67,,
-2004-05-0025,2004/05,Fase única,,5,,,US Sinnamary,Cosma Foot,2,1,,,,,,,RSSSF,rsssf:frguy05:68,,
-2004-05-0026,2004/05,Fase única,,6,,,US Macouria,CSC de Cayenne,1,0,,,,,,,RSSSF,rsssf:frguy05:71,,
-2004-05-0027,2004/05,Fase única,,6,,,AJ Saint-Georges,ASC Le Geldar,2,4,,,,,,,RSSSF,rsssf:frguy05:72,,
-2004-05-0028,2004/05,Fase única,,6,,,US Matoury,ASC Agouado,4,1,,,,,,,RSSSF,rsssf:frguy05:73,,
-2004-05-0029,2004/05,Fase única,,6,,,US Sinnamary,AJ Balata Abriba,4,2,,,,,,,RSSSF,rsssf:frguy05:74,,
-2004-05-0030,2004/05,Fase única,,6,,,Cosma Foot,EF Iracoubo,1,0,,,,,,,RSSSF,rsssf:frguy05:75,,
-2004-05-0031,2004/05,Fase única,,7,,,CSC de Cayenne,AJ Saint-Georges,2,0,,,,,,,RSSSF,rsssf:frguy05:78,,
-2004-05-0032,2004/05,Fase única,,7,,,ASC Le Geldar,EF Iracoubo,4,0,,,,,,,RSSSF,rsssf:frguy05:79,,
-2004-05-0033,2004/05,Fase única,,7,,,ASC Agouado,US Sinnamary,1,2,,,,,,,RSSSF,rsssf:frguy05:80,,
-2004-05-0034,2004/05,Fase única,,7,,,US Macouria,Cosma Foot,0,1,,,,,,,RSSSF,rsssf:frguy05:81,,award of 3-0 apparently revoked
-2004-05-0035,2004/05,Fase única,,7,,,AJ Balata Abriba,US Matoury,1,2,,,,,,,RSSSF,rsssf:frguy05:82,,
-2004-05-0036,2004/05,Fase única,,8,,,ASC Le Geldar,US Macouria,4,1,,,,,,,RSSSF,rsssf:frguy05:85,,
-2004-05-0037,2004/05,Fase única,,8,,,EF Iracoubo,AJ Saint-Georges,0,0,,,,,,,RSSSF,rsssf:frguy05:86,,
-2004-05-0038,2004/05,Fase única,,8,,,AJ Balata Abriba,ASC Agouado,2,1,,,,,,,RSSSF,rsssf:frguy05:87,,
-2004-05-0039,2004/05,Fase única,,8,,,Cosma Foot,US Matoury,0,4,,,,,,,RSSSF,rsssf:frguy05:88,,
-2004-05-0040,2004/05,Fase única,,8,,,CSC de Cayenne,US Sinnamary,2,1,,,,,,,RSSSF,rsssf:frguy05:89,,
+2004-05-0021,2004/05,Fase única,,5,,,ASC Le Geldar,AJ Balata Abriba,6,0,,,,,,,RSSSF,rsssf:frguy05:64,,data entre 27/11/2004 e 28/11/2004 (a página dá só o intervalo)
+2004-05-0022,2004/05,Fase única,,5,,,US Matoury,AJ Saint-Georges,1,2,,,,,,,RSSSF,rsssf:frguy05:65,,data entre 27/11/2004 e 28/11/2004 (a página dá só o intervalo)
+2004-05-0023,2004/05,Fase única,,5,,,CSC de Cayenne,EF Iracoubo,2,1,,,,,,,RSSSF,rsssf:frguy05:66,,data entre 27/11/2004 e 28/11/2004 (a página dá só o intervalo)
+2004-05-0024,2004/05,Fase única,,5,,,ASC Agouado,US Macouria,1,2,,,,,,,RSSSF,rsssf:frguy05:67,,data entre 27/11/2004 e 28/11/2004 (a página dá só o intervalo)
+2004-05-0025,2004/05,Fase única,,5,,,US Sinnamary,Cosma Foot,2,1,,,,,,,RSSSF,rsssf:frguy05:68,,data entre 27/11/2004 e 28/11/2004 (a página dá só o intervalo)
+2004-05-0026,2004/05,Fase única,,6,,,US Macouria,CSC de Cayenne,1,0,,,,,,,RSSSF,rsssf:frguy05:71,,data entre 04/12/2004 e 05/12/2004 (a página dá só o intervalo)
+2004-05-0027,2004/05,Fase única,,6,,,AJ Saint-Georges,ASC Le Geldar,2,4,,,,,,,RSSSF,rsssf:frguy05:72,,data entre 04/12/2004 e 05/12/2004 (a página dá só o intervalo)
+2004-05-0028,2004/05,Fase única,,6,,,US Matoury,ASC Agouado,4,1,,,,,,,RSSSF,rsssf:frguy05:73,,data entre 04/12/2004 e 05/12/2004 (a página dá só o intervalo)
+2004-05-0029,2004/05,Fase única,,6,,,US Sinnamary,AJ Balata Abriba,4,2,,,,,,,RSSSF,rsssf:frguy05:74,,data entre 04/12/2004 e 05/12/2004 (a página dá só o intervalo)
+2004-05-0030,2004/05,Fase única,,6,,,Cosma Foot,EF Iracoubo,1,0,,,,,,,RSSSF,rsssf:frguy05:75,,data entre 04/12/2004 e 05/12/2004 (a página dá só o intervalo)
+2004-05-0031,2004/05,Fase única,,7,,,CSC de Cayenne,AJ Saint-Georges,2,0,,,,,,,RSSSF,rsssf:frguy05:78,,data entre 11/12/2004 e 12/12/2004 (a página dá só o intervalo)
+2004-05-0032,2004/05,Fase única,,7,,,ASC Le Geldar,EF Iracoubo,4,0,,,,,,,RSSSF,rsssf:frguy05:79,,data entre 11/12/2004 e 12/12/2004 (a página dá só o intervalo)
+2004-05-0033,2004/05,Fase única,,7,,,ASC Agouado,US Sinnamary,1,2,,,,,,,RSSSF,rsssf:frguy05:80,,data entre 11/12/2004 e 12/12/2004 (a página dá só o intervalo)
+2004-05-0034,2004/05,Fase única,,7,,,US Macouria,Cosma Foot,0,1,,,,,,,RSSSF,rsssf:frguy05:81,,award of 3-0 apparently revoked; data entre 11/12/2004 e 12/12/2004 (a página dá só o intervalo)
+2004-05-0035,2004/05,Fase única,,7,,,AJ Balata Abriba,US Matoury,1,2,,,,,,,RSSSF,rsssf:frguy05:82,,data entre 11/12/2004 e 12/12/2004 (a página dá só o intervalo)
+2004-05-0036,2004/05,Fase única,,8,,,ASC Le Geldar,US Macouria,4,1,,,,,,,RSSSF,rsssf:frguy05:85,,data entre 18/12/2004 e 19/12/2004 (a página dá só o intervalo)
+2004-05-0037,2004/05,Fase única,,8,,,EF Iracoubo,AJ Saint-Georges,0,0,,,,,,,RSSSF,rsssf:frguy05:86,,data entre 18/12/2004 e 19/12/2004 (a página dá só o intervalo)
+2004-05-0038,2004/05,Fase única,,8,,,AJ Balata Abriba,ASC Agouado,2,1,,,,,,,RSSSF,rsssf:frguy05:87,,data entre 18/12/2004 e 19/12/2004 (a página dá só o intervalo)
+2004-05-0039,2004/05,Fase única,,8,,,Cosma Foot,US Matoury,0,4,,,,,,,RSSSF,rsssf:frguy05:88,,data entre 18/12/2004 e 19/12/2004 (a página dá só o intervalo)
+2004-05-0040,2004/05,Fase única,,8,,,CSC de Cayenne,US Sinnamary,2,1,,,,,,,RSSSF,rsssf:frguy05:89,,data entre 18/12/2004 e 19/12/2004 (a página dá só o intervalo)
 2004-05-0041,2004/05,Fase única,,9,2005-02-05,,US Macouria,AJ Balata Abriba,4,2,,,,,,,RSSSF,rsssf:frguy05:93,,
 2004-05-0042,2004/05,Fase única,,9,2005-02-05,,CSC de Cayenne,Cosma Foot,0,1,,,,,,,RSSSF,rsssf:frguy05:94,,
 2004-05-0043,2004/05,Fase única,,9,2005-02-05,,US Matoury,ASC Le Geldar,1,1,,,,,,,RSSSF,rsssf:frguy05:95,,
 2004-05-0044,2004/05,Fase única,,9,2005-02-05,,US Sinnamary,AJ Saint-Georges,3,4,,,,,,,RSSSF,rsssf:frguy05:96,,
 2004-05-0045,2004/05,Fase única,,9,2005-04-09,,ASC Agouado,EF Iracoubo,1,1,,,,,,,RSSSF,rsssf:frguy05:98,,
-2004-05-0046,2004/05,Fase única,,10,,,EF Iracoubo,US Matoury,0,3,,,,,,,RSSSF,rsssf:frguy05:101,,
-2004-05-0047,2004/05,Fase única,,10,,,CSC de Cayenne,ASC Le Geldar,0,5,,,,,,,RSSSF,rsssf:frguy05:102,,
-2004-05-0048,2004/05,Fase única,,10,,,US Sinnamary,US Macouria,4,3,,,,,,,RSSSF,rsssf:frguy05:103,,
-2004-05-0049,2004/05,Fase única,,10,,,AJ Balata Abriba,Cosma Foot,2,2,,,,,,,RSSSF,rsssf:frguy05:104,,
-2004-05-0050,2004/05,Fase única,,10,,,ASC Agouado,AJ Saint-Georges,2,1,,,,,,,RSSSF,rsssf:frguy05:105,,
-2004-05-0051,2004/05,Fase única,,11,,,Cosma Foot,AJ Saint-Georges,4,2,,,,,,,RSSSF,rsssf:frguy05:108,,
-2004-05-0052,2004/05,Fase única,,11,,,CSC de Cayenne,AJ Balata Abriba,4,1,,,,,,,RSSSF,rsssf:frguy05:109,,
-2004-05-0053,2004/05,Fase única,,11,,,US Macouria,EF Iracoubo,1,1,,,,,,,RSSSF,rsssf:frguy05:110,,
-2004-05-0054,2004/05,Fase única,,11,,,US Matoury,US Sinnamary,1,2,,,,,,,RSSSF,rsssf:frguy05:111,,
-2004-05-0055,2004/05,Fase única,,11,,,ASC Le Geldar,ASC Agouado,3,2,,,,,,,RSSSF,rsssf:frguy05:112,,
-2004-05-0056,2004/05,Fase única,,12,,,US Sinnamary,ASC Le Geldar,0,4,,,,,,,RSSSF,rsssf:frguy05:115,,
-2004-05-0057,2004/05,Fase única,,12,,,US Macouria,AJ Saint-Georges,3,3,,,,,,,RSSSF,rsssf:frguy05:116,,
-2004-05-0058,2004/05,Fase única,,12,,,AJ Balata Abriba,EF Iracoubo,1,2,,,,,,,RSSSF,rsssf:frguy05:117,,
-2004-05-0059,2004/05,Fase única,,12,,,Cosma Foot,ASC Agouado,3,1,,,,,,,RSSSF,rsssf:frguy05:118,,
-2004-05-0060,2004/05,Fase única,,12,,,CSC de Cayenne,US Matoury,1,4,,,,,,,RSSSF,rsssf:frguy05:119,,
+2004-05-0046,2004/05,Fase única,,10,,,EF Iracoubo,US Matoury,0,3,,,,,,,RSSSF,rsssf:frguy05:101,,data entre 19/02/2005 e 20/02/2005 (a página dá só o intervalo)
+2004-05-0047,2004/05,Fase única,,10,,,CSC de Cayenne,ASC Le Geldar,0,5,,,,,,,RSSSF,rsssf:frguy05:102,,data entre 19/02/2005 e 20/02/2005 (a página dá só o intervalo)
+2004-05-0048,2004/05,Fase única,,10,,,US Sinnamary,US Macouria,4,3,,,,,,,RSSSF,rsssf:frguy05:103,,data entre 19/02/2005 e 20/02/2005 (a página dá só o intervalo)
+2004-05-0049,2004/05,Fase única,,10,,,AJ Balata Abriba,Cosma Foot,2,2,,,,,,,RSSSF,rsssf:frguy05:104,,data entre 19/02/2005 e 20/02/2005 (a página dá só o intervalo)
+2004-05-0050,2004/05,Fase única,,10,,,ASC Agouado,AJ Saint-Georges,2,1,,,,,,,RSSSF,rsssf:frguy05:105,,data entre 19/02/2005 e 20/02/2005 (a página dá só o intervalo)
+2004-05-0051,2004/05,Fase única,,11,,,Cosma Foot,AJ Saint-Georges,4,2,,,,,,,RSSSF,rsssf:frguy05:108,,data entre 26/02/2005 e 27/02/2005 (a página dá só o intervalo)
+2004-05-0052,2004/05,Fase única,,11,,,CSC de Cayenne,AJ Balata Abriba,4,1,,,,,,,RSSSF,rsssf:frguy05:109,,data entre 26/02/2005 e 27/02/2005 (a página dá só o intervalo)
+2004-05-0053,2004/05,Fase única,,11,,,US Macouria,EF Iracoubo,1,1,,,,,,,RSSSF,rsssf:frguy05:110,,data entre 26/02/2005 e 27/02/2005 (a página dá só o intervalo)
+2004-05-0054,2004/05,Fase única,,11,,,US Matoury,US Sinnamary,1,2,,,,,,,RSSSF,rsssf:frguy05:111,,data entre 26/02/2005 e 27/02/2005 (a página dá só o intervalo)
+2004-05-0055,2004/05,Fase única,,11,,,ASC Le Geldar,ASC Agouado,3,2,,,,,,,RSSSF,rsssf:frguy05:112,,data entre 26/02/2005 e 27/02/2005 (a página dá só o intervalo)
+2004-05-0056,2004/05,Fase única,,12,,,US Sinnamary,ASC Le Geldar,0,4,,,,,,,RSSSF,rsssf:frguy05:115,,data entre 05/03/2005 e 06/03/2005 (a página dá só o intervalo)
+2004-05-0057,2004/05,Fase única,,12,,,US Macouria,AJ Saint-Georges,3,3,,,,,,,RSSSF,rsssf:frguy05:116,,data entre 05/03/2005 e 06/03/2005 (a página dá só o intervalo)
+2004-05-0058,2004/05,Fase única,,12,,,AJ Balata Abriba,EF Iracoubo,1,2,,,,,,,RSSSF,rsssf:frguy05:117,,data entre 05/03/2005 e 06/03/2005 (a página dá só o intervalo)
+2004-05-0059,2004/05,Fase única,,12,,,Cosma Foot,ASC Agouado,3,1,,,,,,,RSSSF,rsssf:frguy05:118,,data entre 05/03/2005 e 06/03/2005 (a página dá só o intervalo)
+2004-05-0060,2004/05,Fase única,,12,,,CSC de Cayenne,US Matoury,1,4,,,,,,,RSSSF,rsssf:frguy05:119,,data entre 05/03/2005 e 06/03/2005 (a página dá só o intervalo)
 2004-05-0061,2004/05,Fase única,,13,2005-03-19,,AJ Balata Abriba,ASC Le Geldar,0,1,,,,,,,RSSSF,rsssf:frguy05:122,,
 2004-05-0062,2004/05,Fase única,,13,2005-03-19,,AJ Saint-Georges,US Matoury,2,3,,,,,,,RSSSF,rsssf:frguy05:123,,
 2004-05-0063,2004/05,Fase única,,13,2005-03-19,,EF Iracoubo,CSC de Cayenne,1,3,,,,,,,RSSSF,rsssf:frguy05:124,,
@@ -962,18 +962,18 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-07-0022,2006/07,Fase única,,4,2006-10-28,,Cosma Foot,AJ Saint-Georges,4,1,,,,,,,RSSSF,rsssf:frguy07:68,,
 2006-07-0023,2006/07,Fase única,,4,2006-10-28,,US Matoury,EF Iracoubo,2,1,,,,,,,RSSSF,rsssf:frguy07:69,,
 2006-07-0024,2006/07,Fase única,,4,2006-10-28,,US Sinnamary,ASC Remire,1,1,,,,,,,RSSSF,rsssf:frguy07:70,,
-2006-07-0025,2006/07,Fase única,,5,,,ASC Remire,Cosma Foot,1,2,,,,,,,RSSSF,rsssf:frguy07:74,,
-2006-07-0026,2006/07,Fase única,,5,,,US Macouria,US Matoury,0,0,,,,,,,RSSSF,rsssf:frguy07:75,,
-2006-07-0027,2006/07,Fase única,,5,,,AS Oyapock,US Sinnamary,1,0,,,,,,,RSSSF,rsssf:frguy07:76,,
+2006-07-0025,2006/07,Fase única,,5,,,ASC Remire,Cosma Foot,1,2,,,,,,,RSSSF,rsssf:frguy07:74,,data entre 11/11/2006 e 12/11/2006 (a página dá só o intervalo)
+2006-07-0026,2006/07,Fase única,,5,,,US Macouria,US Matoury,0,0,,,,,,,RSSSF,rsssf:frguy07:75,,data entre 11/11/2006 e 12/11/2006 (a página dá só o intervalo)
+2006-07-0027,2006/07,Fase única,,5,,,AS Oyapock,US Sinnamary,1,0,,,,,,,RSSSF,rsssf:frguy07:76,,data entre 11/11/2006 e 12/11/2006 (a página dá só o intervalo)
 2006-07-0028,2006/07,Fase única,,5,2006-12-21,,CSC de Cayenne,ASC Le Geldar,0,2,,,,,,,RSSSF,rsssf:frguy07:78,,
 2006-07-0029,2006/07,Fase única,,5,2006-12-23,,ASC Agouado,AJ Saint-Georges,3,0,,,awd,,,,RSSSF,rsssf:frguy07:80,,"decidido fora de campo; awarded 3-0, St-Georges dns"
 2006-07-0030,2006/07,Fase única,,5,2006-12-23,,EF Iracoubo,AJ Balata Abriba,2,2,,,,,,,RSSSF,rsssf:frguy07:81,,
-2006-07-0031,2006/07,Fase única,,6,,,US Sinnamary,EF Iracoubo,2,1,,,,,,,RSSSF,rsssf:frguy07:84,,
-2006-07-0032,2006/07,Fase única,,6,,,AJ Saint-Georges,CSC de Cayenne,0,2,,,,,,,RSSSF,rsssf:frguy07:85,,
-2006-07-0033,2006/07,Fase única,,6,,,ASC Le Geldar,US Macouria,2,2,,,,,,,RSSSF,rsssf:frguy07:86,,
-2006-07-0034,2006/07,Fase única,,6,,,US Matoury,ASC Agouado,3,3,,,,,,,RSSSF,rsssf:frguy07:87,,
-2006-07-0035,2006/07,Fase única,,6,,,ASC Remire,AS Oyapock,1,0,,,,,,,RSSSF,rsssf:frguy07:88,,
-2006-07-0036,2006/07,Fase única,,6,,,Cosma Foot,AJ Balata Abriba,4,1,,,,,,,RSSSF,rsssf:frguy07:89,,
+2006-07-0031,2006/07,Fase única,,6,,,US Sinnamary,EF Iracoubo,2,1,,,,,,,RSSSF,rsssf:frguy07:84,,data entre 18/11/2006 e 19/11/2006 (a página dá só o intervalo)
+2006-07-0032,2006/07,Fase única,,6,,,AJ Saint-Georges,CSC de Cayenne,0,2,,,,,,,RSSSF,rsssf:frguy07:85,,data entre 18/11/2006 e 19/11/2006 (a página dá só o intervalo)
+2006-07-0033,2006/07,Fase única,,6,,,ASC Le Geldar,US Macouria,2,2,,,,,,,RSSSF,rsssf:frguy07:86,,data entre 18/11/2006 e 19/11/2006 (a página dá só o intervalo)
+2006-07-0034,2006/07,Fase única,,6,,,US Matoury,ASC Agouado,3,3,,,,,,,RSSSF,rsssf:frguy07:87,,data entre 18/11/2006 e 19/11/2006 (a página dá só o intervalo)
+2006-07-0035,2006/07,Fase única,,6,,,ASC Remire,AS Oyapock,1,0,,,,,,,RSSSF,rsssf:frguy07:88,,data entre 18/11/2006 e 19/11/2006 (a página dá só o intervalo)
+2006-07-0036,2006/07,Fase única,,6,,,Cosma Foot,AJ Balata Abriba,4,1,,,,,,,RSSSF,rsssf:frguy07:89,,data entre 18/11/2006 e 19/11/2006 (a página dá só o intervalo)
 2006-07-0037,2006/07,Fase única,,7,2006-12-02,,US Sinnamary,US Matoury,1,2,,,,,,,RSSSF,rsssf:frguy07:93,,
 2006-07-0038,2006/07,Fase única,,7,2006-12-02,,AJ Saint-Georges,ASC Remire,0,3,,,,,,,RSSSF,rsssf:frguy07:94,,
 2006-07-0039,2006/07,Fase única,,7,2006-12-02,,US Macouria,EF Iracoubo,1,1,,,,,,,RSSSF,rsssf:frguy07:95,,
@@ -1480,11 +1480,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-11-0010,2010/11,Fase única,,2,2010-10-23,,US Macouria,ASC Remire,1,2,,,,,,,RSSSF,rsssf:frguy2011:61,,
 2010-11-0011,2010/11,Fase única,,2,2010-10-23,,CSC de Cayenne,ASC Black Stars,0,0,,,,,,,RSSSF,rsssf:frguy2011:62,,
 2010-11-0012,2010/11,Fase única,,2,2010-10-23,,US Sinnamary,ASC Agouado,5,2,,,,,,,RSSSF,rsssf:frguy2011:63,,
-2010-11-0013,2010/11,Fase única,,3,,,AJ Balata Abriba,US Matoury,0,6,,,,,,,RSSSF,rsssf:frguy2011:67,,
-2010-11-0014,2010/11,Fase única,,3,,,ASC Le Geldar,AJ Saint-Georges,2,0,,,,,,,RSSSF,rsssf:frguy2011:68,,
-2010-11-0015,2010/11,Fase única,,3,,,ASC Agouado,EF Iracoubo,3,1,,,,,,,RSSSF,rsssf:frguy2011:69,,
-2010-11-0016,2010/11,Fase única,,3,,,Olympique de Cayenne,US Macouria,0,1,,,,,,,RSSSF,rsssf:frguy2011:70,,
-2010-11-0017,2010/11,Fase única,,3,,,US Sinnamary,ASC Black Stars,0,1,,,,,,,RSSSF,rsssf:frguy2011:71,,
+2010-11-0013,2010/11,Fase única,,3,,,AJ Balata Abriba,US Matoury,0,6,,,,,,,RSSSF,rsssf:frguy2011:67,,data entre 05/11/2010 e 06/11/2010 (a página dá só o intervalo)
+2010-11-0014,2010/11,Fase única,,3,,,ASC Le Geldar,AJ Saint-Georges,2,0,,,,,,,RSSSF,rsssf:frguy2011:68,,data entre 05/11/2010 e 06/11/2010 (a página dá só o intervalo)
+2010-11-0015,2010/11,Fase única,,3,,,ASC Agouado,EF Iracoubo,3,1,,,,,,,RSSSF,rsssf:frguy2011:69,,data entre 05/11/2010 e 06/11/2010 (a página dá só o intervalo)
+2010-11-0016,2010/11,Fase única,,3,,,Olympique de Cayenne,US Macouria,0,1,,,,,,,RSSSF,rsssf:frguy2011:70,,data entre 05/11/2010 e 06/11/2010 (a página dá só o intervalo)
+2010-11-0017,2010/11,Fase única,,3,,,US Sinnamary,ASC Black Stars,0,1,,,,,,,RSSSF,rsssf:frguy2011:71,,data entre 05/11/2010 e 06/11/2010 (a página dá só o intervalo)
 2010-11-0018,2010/11,Fase única,,3,2011-01-12,,ASC Remire,CSC de Cayenne,2,5,,,,,,,RSSSF,rsssf:frguy2011:73,,
 2010-11-0019,2010/11,Fase única,,4,2010-11-13,,US Matoury,ASC Le Geldar,0,3,,,,,,,RSSSF,rsssf:frguy2011:76,,
 2010-11-0020,2010/11,Fase única,,4,2010-11-13,,AJ Saint-Georges,US Macouria,1,1,,,,,,,RSSSF,rsssf:frguy2011:77,,
@@ -1498,24 +1498,24 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-11-0028,2010/11,Fase única,,5,2011-01-08,,US Macouria,CSC de Cayenne,4,0,,,,,,,RSSSF,rsssf:frguy2011:89,,
 2010-11-0029,2010/11,Fase única,,5,2011-01-08,,ASC Agouado,ASC Le Geldar,0,1,,,,,,,RSSSF,rsssf:frguy2011:90,,
 2010-11-0030,2010/11,Fase única,,5,2011-01-08,,EF Iracoubo,ASC Remire,1,1,,,,,,,RSSSF,rsssf:frguy2011:91,,
-2010-11-0031,2010/11,Fase única,,6,,,US Matoury,ASC Agouado,2,1,,,,,,,RSSSF,rsssf:frguy2011:94,,
-2010-11-0032,2010/11,Fase única,,6,,,AJ Saint-Georges,CSC de Cayenne,1,1,,,,,,,RSSSF,rsssf:frguy2011:95,,
-2010-11-0033,2010/11,Fase única,,6,,,AJ Balata Abriba,ASC Remire,0,2,,,,,,,RSSSF,rsssf:frguy2011:96,,
-2010-11-0034,2010/11,Fase única,,6,,,Olympique de Cayenne,EF Iracoubo,3,2,,,,,,,RSSSF,rsssf:frguy2011:97,,
-2010-11-0035,2010/11,Fase única,,6,,,US Sinnamary,US Macouria,1,0,,,,,,,RSSSF,rsssf:frguy2011:98,,
-2010-11-0036,2010/11,Fase única,,6,,,ASC Le Geldar,ASC Black Stars,0,0,,,,,,,RSSSF,rsssf:frguy2011:99,,
-2010-11-0037,2010/11,Fase única,,7,,,ASC Black Stars,ASC Agouado,1,1,,,,,,,RSSSF,rsssf:frguy2011:102,,
-2010-11-0038,2010/11,Fase única,,7,,,US Sinnamary,AJ Saint-Georges,1,3,,,,,,,RSSSF,rsssf:frguy2011:103,,
-2010-11-0039,2010/11,Fase única,,7,,,ASC Remire,US Matoury,0,4,,,,,,,RSSSF,rsssf:frguy2011:104,,
-2010-11-0040,2010/11,Fase única,,7,,,CSC de Cayenne,EF Iracoubo,1,1,,,,,,,RSSSF,rsssf:frguy2011:105,,
-2010-11-0041,2010/11,Fase única,,7,,,US Macouria,AJ Balata Abriba,2,0,,,,,,,RSSSF,rsssf:frguy2011:106,,
-2010-11-0042,2010/11,Fase única,,7,,,Olympique de Cayenne,ASC Le Geldar,2,2,,,,,,,RSSSF,rsssf:frguy2011:107,,
-2010-11-0043,2010/11,Fase única,,8,,,ASC Le Geldar,ASC Remire,1,0,,,,,,,RSSSF,rsssf:frguy2011:110,,
-2010-11-0044,2010/11,Fase única,,8,,,CSC de Cayenne,US Sinnamary,0,0,,,,,,,RSSSF,rsssf:frguy2011:111,,
-2010-11-0045,2010/11,Fase única,,8,,,US Matoury,ASC Black Stars,3,0,,,,,,,RSSSF,rsssf:frguy2011:112,,
-2010-11-0046,2010/11,Fase única,,8,,,EF Iracoubo,US Macouria,2,3,,,,,,,RSSSF,rsssf:frguy2011:113,,
-2010-11-0047,2010/11,Fase única,,8,,,AJ Balata Abriba,Olympique de Cayenne,1,3,,,,,,,RSSSF,rsssf:frguy2011:114,,
-2010-11-0048,2010/11,Fase única,,8,,,ASC Agouado,AJ Saint-Georges,3,2,,,,,,,RSSSF,rsssf:frguy2011:115,,
+2010-11-0031,2010/11,Fase única,,6,,,US Matoury,ASC Agouado,2,1,,,,,,,RSSSF,rsssf:frguy2011:94,,data entre 26/11/2010 e 27/11/2010 (a página dá só o intervalo)
+2010-11-0032,2010/11,Fase única,,6,,,AJ Saint-Georges,CSC de Cayenne,1,1,,,,,,,RSSSF,rsssf:frguy2011:95,,data entre 26/11/2010 e 27/11/2010 (a página dá só o intervalo)
+2010-11-0033,2010/11,Fase única,,6,,,AJ Balata Abriba,ASC Remire,0,2,,,,,,,RSSSF,rsssf:frguy2011:96,,data entre 26/11/2010 e 27/11/2010 (a página dá só o intervalo)
+2010-11-0034,2010/11,Fase única,,6,,,Olympique de Cayenne,EF Iracoubo,3,2,,,,,,,RSSSF,rsssf:frguy2011:97,,data entre 26/11/2010 e 27/11/2010 (a página dá só o intervalo)
+2010-11-0035,2010/11,Fase única,,6,,,US Sinnamary,US Macouria,1,0,,,,,,,RSSSF,rsssf:frguy2011:98,,data entre 26/11/2010 e 27/11/2010 (a página dá só o intervalo)
+2010-11-0036,2010/11,Fase única,,6,,,ASC Le Geldar,ASC Black Stars,0,0,,,,,,,RSSSF,rsssf:frguy2011:99,,data entre 26/11/2010 e 27/11/2010 (a página dá só o intervalo)
+2010-11-0037,2010/11,Fase única,,7,,,ASC Black Stars,ASC Agouado,1,1,,,,,,,RSSSF,rsssf:frguy2011:102,,data entre 03/12/2010 e 04/12/2010 (a página dá só o intervalo)
+2010-11-0038,2010/11,Fase única,,7,,,US Sinnamary,AJ Saint-Georges,1,3,,,,,,,RSSSF,rsssf:frguy2011:103,,data entre 03/12/2010 e 04/12/2010 (a página dá só o intervalo)
+2010-11-0039,2010/11,Fase única,,7,,,ASC Remire,US Matoury,0,4,,,,,,,RSSSF,rsssf:frguy2011:104,,data entre 03/12/2010 e 04/12/2010 (a página dá só o intervalo)
+2010-11-0040,2010/11,Fase única,,7,,,CSC de Cayenne,EF Iracoubo,1,1,,,,,,,RSSSF,rsssf:frguy2011:105,,data entre 03/12/2010 e 04/12/2010 (a página dá só o intervalo)
+2010-11-0041,2010/11,Fase única,,7,,,US Macouria,AJ Balata Abriba,2,0,,,,,,,RSSSF,rsssf:frguy2011:106,,data entre 03/12/2010 e 04/12/2010 (a página dá só o intervalo)
+2010-11-0042,2010/11,Fase única,,7,,,Olympique de Cayenne,ASC Le Geldar,2,2,,,,,,,RSSSF,rsssf:frguy2011:107,,data entre 03/12/2010 e 04/12/2010 (a página dá só o intervalo)
+2010-11-0043,2010/11,Fase única,,8,,,ASC Le Geldar,ASC Remire,1,0,,,,,,,RSSSF,rsssf:frguy2011:110,,data entre 10/12/2010 e 11/12/2010 (a página dá só o intervalo)
+2010-11-0044,2010/11,Fase única,,8,,,CSC de Cayenne,US Sinnamary,0,0,,,,,,,RSSSF,rsssf:frguy2011:111,,data entre 10/12/2010 e 11/12/2010 (a página dá só o intervalo)
+2010-11-0045,2010/11,Fase única,,8,,,US Matoury,ASC Black Stars,3,0,,,,,,,RSSSF,rsssf:frguy2011:112,,data entre 10/12/2010 e 11/12/2010 (a página dá só o intervalo)
+2010-11-0046,2010/11,Fase única,,8,,,EF Iracoubo,US Macouria,2,3,,,,,,,RSSSF,rsssf:frguy2011:113,,data entre 10/12/2010 e 11/12/2010 (a página dá só o intervalo)
+2010-11-0047,2010/11,Fase única,,8,,,AJ Balata Abriba,Olympique de Cayenne,1,3,,,,,,,RSSSF,rsssf:frguy2011:114,,data entre 10/12/2010 e 11/12/2010 (a página dá só o intervalo)
+2010-11-0048,2010/11,Fase única,,8,,,ASC Agouado,AJ Saint-Georges,3,2,,,,,,,RSSSF,rsssf:frguy2011:115,,data entre 10/12/2010 e 11/12/2010 (a página dá só o intervalo)
 2010-11-0049,2010/11,Fase única,,9,2010-12-17,,ASC Le Geldar,CSC de Cayenne,1,1,,,,,,,RSSSF,rsssf:frguy2011:119,,
 2010-11-0050,2010/11,Fase única,,9,2010-12-17,,US Sinnamary,AJ Balata Abriba,4,0,,,,,,,RSSSF,rsssf:frguy2011:120,,
 2010-11-0051,2010/11,Fase única,,9,2010-12-17,,US Matoury,US Macouria,0,0,,,,,,,RSSSF,rsssf:frguy2011:121,,
@@ -1540,24 +1540,24 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-11-0070,2010/11,Fase única,,12,2011-02-05,,ASC Black Stars,CSC de Cayenne,1,1,,,,,,,RSSSF,rsssf:frguy2011:149,,
 2010-11-0071,2010/11,Fase única,,12,2011-02-05,,US Matoury,EF Iracoubo,6,1,,,,,,,RSSSF,rsssf:frguy2011:150,,
 2010-11-0072,2010/11,Fase única,,12,2011-02-05,,ASC Agouado,US Sinnamary,2,4,,,,,,,RSSSF,rsssf:frguy2011:151,,
-2010-11-0073,2010/11,Fase única,,13,,,AJ Saint-Georges,ASC Le Geldar,1,2,,,,,,,RSSSF,rsssf:frguy2011:155,,
-2010-11-0074,2010/11,Fase única,,13,,,US Matoury,AJ Balata Abriba,5,0,,,,,,,RSSSF,rsssf:frguy2011:156,,
-2010-11-0075,2010/11,Fase única,,13,,,EF Iracoubo,ASC Agouado,4,2,,,,,,,RSSSF,rsssf:frguy2011:157,,
-2010-11-0076,2010/11,Fase única,,13,,,ASC Black Stars,US Sinnamary,2,0,,,,,,,RSSSF,rsssf:frguy2011:158,,
-2010-11-0077,2010/11,Fase única,,13,,,US Macouria,Olympique de Cayenne,0,0,,,,,,,RSSSF,rsssf:frguy2011:159,,
+2010-11-0073,2010/11,Fase única,,13,,,AJ Saint-Georges,ASC Le Geldar,1,2,,,,,,,RSSSF,rsssf:frguy2011:155,,data entre 18/02/2011 e 19/02/2011 (a página dá só o intervalo)
+2010-11-0074,2010/11,Fase única,,13,,,US Matoury,AJ Balata Abriba,5,0,,,,,,,RSSSF,rsssf:frguy2011:156,,data entre 18/02/2011 e 19/02/2011 (a página dá só o intervalo)
+2010-11-0075,2010/11,Fase única,,13,,,EF Iracoubo,ASC Agouado,4,2,,,,,,,RSSSF,rsssf:frguy2011:157,,data entre 18/02/2011 e 19/02/2011 (a página dá só o intervalo)
+2010-11-0076,2010/11,Fase única,,13,,,ASC Black Stars,US Sinnamary,2,0,,,,,,,RSSSF,rsssf:frguy2011:158,,data entre 18/02/2011 e 19/02/2011 (a página dá só o intervalo)
+2010-11-0077,2010/11,Fase única,,13,,,US Macouria,Olympique de Cayenne,0,0,,,,,,,RSSSF,rsssf:frguy2011:159,,data entre 18/02/2011 e 19/02/2011 (a página dá só o intervalo)
 2010-11-0078,2010/11,Fase única,,13,2011-03-03,,CSC de Cayenne,ASC Remire,1,1,,,,,,,RSSSF,rsssf:frguy2011:161,,
-2010-11-0079,2010/11,Fase única,,14,,,Olympique de Cayenne,CSC de Cayenne,0,3,,,,,,,RSSSF,rsssf:frguy2011:164,,
-2010-11-0080,2010/11,Fase única,,14,,,US Sinnamary,ASC Remire,1,1,,,,,,,RSSSF,rsssf:frguy2011:165,,
-2010-11-0081,2010/11,Fase única,,14,,,ASC Le Geldar,US Matoury,0,2,,,,,,,RSSSF,rsssf:frguy2011:166,,
-2010-11-0082,2010/11,Fase única,,14,,,EF Iracoubo,ASC Black Stars,1,2,,,,,,,RSSSF,rsssf:frguy2011:167,,
-2010-11-0083,2010/11,Fase única,,14,,,US Macouria,AJ Saint-Georges,0,0,,,,,,,RSSSF,rsssf:frguy2011:168,,
-2010-11-0084,2010/11,Fase única,,14,,,AJ Balata Abriba,ASC Agouado,4,3,,,,,,,RSSSF,rsssf:frguy2011:169,,
-2010-11-0085,2010/11,Fase única,,15,,,AJ Saint-Georges,US Matoury,1,4,,,,,,,RSSSF,rsssf:frguy2011:172,,
-2010-11-0086,2010/11,Fase única,,15,,,ASC Le Geldar,ASC Agouado,1,0,,,,,,,RSSSF,rsssf:frguy2011:173,,
-2010-11-0087,2010/11,Fase única,,15,,,ASC Remire,EF Iracoubo,5,1,,,,,,,RSSSF,rsssf:frguy2011:174,,
-2010-11-0088,2010/11,Fase única,,15,,,Olympique de Cayenne,US Sinnamary,0,0,,,,,,,RSSSF,rsssf:frguy2011:175,,
-2010-11-0089,2010/11,Fase única,,15,,,AJ Balata Abriba,ASC Black Stars,0,0,,,,,,,RSSSF,rsssf:frguy2011:176,,
-2010-11-0090,2010/11,Fase única,,15,,,CSC de Cayenne,US Macouria,3,0,,,,,,,RSSSF,rsssf:frguy2011:177,,
+2010-11-0079,2010/11,Fase única,,14,,,Olympique de Cayenne,CSC de Cayenne,0,3,,,,,,,RSSSF,rsssf:frguy2011:164,,data entre 25/02/2011 e 26/02/2011 (a página dá só o intervalo)
+2010-11-0080,2010/11,Fase única,,14,,,US Sinnamary,ASC Remire,1,1,,,,,,,RSSSF,rsssf:frguy2011:165,,data entre 25/02/2011 e 26/02/2011 (a página dá só o intervalo)
+2010-11-0081,2010/11,Fase única,,14,,,ASC Le Geldar,US Matoury,0,2,,,,,,,RSSSF,rsssf:frguy2011:166,,data entre 25/02/2011 e 26/02/2011 (a página dá só o intervalo)
+2010-11-0082,2010/11,Fase única,,14,,,EF Iracoubo,ASC Black Stars,1,2,,,,,,,RSSSF,rsssf:frguy2011:167,,data entre 25/02/2011 e 26/02/2011 (a página dá só o intervalo)
+2010-11-0083,2010/11,Fase única,,14,,,US Macouria,AJ Saint-Georges,0,0,,,,,,,RSSSF,rsssf:frguy2011:168,,data entre 25/02/2011 e 26/02/2011 (a página dá só o intervalo)
+2010-11-0084,2010/11,Fase única,,14,,,AJ Balata Abriba,ASC Agouado,4,3,,,,,,,RSSSF,rsssf:frguy2011:169,,data entre 25/02/2011 e 26/02/2011 (a página dá só o intervalo)
+2010-11-0085,2010/11,Fase única,,15,,,AJ Saint-Georges,US Matoury,1,4,,,,,,,RSSSF,rsssf:frguy2011:172,,data entre 17/03/2011 e 19/03/2011 (a página dá só o intervalo)
+2010-11-0086,2010/11,Fase única,,15,,,ASC Le Geldar,ASC Agouado,1,0,,,,,,,RSSSF,rsssf:frguy2011:173,,data entre 17/03/2011 e 19/03/2011 (a página dá só o intervalo)
+2010-11-0087,2010/11,Fase única,,15,,,ASC Remire,EF Iracoubo,5,1,,,,,,,RSSSF,rsssf:frguy2011:174,,data entre 17/03/2011 e 19/03/2011 (a página dá só o intervalo)
+2010-11-0088,2010/11,Fase única,,15,,,Olympique de Cayenne,US Sinnamary,0,0,,,,,,,RSSSF,rsssf:frguy2011:175,,data entre 17/03/2011 e 19/03/2011 (a página dá só o intervalo)
+2010-11-0089,2010/11,Fase única,,15,,,AJ Balata Abriba,ASC Black Stars,0,0,,,,,,,RSSSF,rsssf:frguy2011:176,,data entre 17/03/2011 e 19/03/2011 (a página dá só o intervalo)
+2010-11-0090,2010/11,Fase única,,15,,,CSC de Cayenne,US Macouria,3,0,,,,,,,RSSSF,rsssf:frguy2011:177,,data entre 17/03/2011 e 19/03/2011 (a página dá só o intervalo)
 2010-11-0091,2010/11,Fase única,,16,2011-03-26,,CSC de Cayenne,AJ Saint-Georges,2,0,,,,,,,RSSSF,rsssf:frguy2011:180,,
 2010-11-0092,2010/11,Fase única,,16,2011-03-26,,US Sinnamary,US Macouria,1,2,,,,,,,RSSSF,rsssf:frguy2011:181,,
 2010-11-0093,2010/11,Fase única,,16,2011-03-26,,ASC Remire,AJ Balata Abriba,1,2,,,,,,,RSSSF,rsssf:frguy2011:182,,
@@ -1679,8 +1679,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2011-12-0076,2011/12,Fase única,,13,2012-02-11,,AS Javouhey,Olympique de Cayenne,2,0,,,,,,,RSSSF,rsssf:frguy2012:176,,
 2011-12-0077,2011/12,Fase única,,13,2012-02-11,,US Matoury,ASC Agouado,0,0,,,,,,,RSSSF,rsssf:frguy2012:177,,
 2011-12-0078,2011/12,Fase única,,13,2012-02-11,,ASC Black Stars,AJ Saint-Georges,2,2,,,,,,,RSSSF,rsssf:frguy2012:178,,
-2011-12-0079,2011/12,Fase única,,14,,,ASC Le Geldar,US Macouria,1,0,,,,,,,RSSSF,rsssf:frguy2012:182,,
-2011-12-0080,2011/12,Fase única,,14,,,ASC Remire,US Matoury,0,1,,,,,,,RSSSF,rsssf:frguy2012:183,,
+2011-12-0079,2011/12,Fase única,,14,,,ASC Le Geldar,US Macouria,1,0,,,,,,,RSSSF,rsssf:frguy2012:182,,data entre 02/03/2012 e 03/03/2012 (a página dá só o intervalo)
+2011-12-0080,2011/12,Fase única,,14,,,ASC Remire,US Matoury,0,1,,,,,,,RSSSF,rsssf:frguy2012:183,,data entre 02/03/2012 e 03/03/2012 (a página dá só o intervalo)
 2011-12-0081,2011/12,Fase única,,14,2012-03-03,,EF Iracoubo,AS Oyapock,3,0,,,,,,,RSSSF,rsssf:frguy2012:185,,
 2011-12-0082,2011/12,Fase única,,14,2012-03-03,,ASC Agouado,AJ Saint-Georges,2,2,,,,,,,RSSSF,rsssf:frguy2012:186,,
 2011-12-0083,2011/12,Fase única,,14,2012-03-03,,CSC de Cayenne,AS Javouhey,2,0,,,,,,,RSSSF,rsssf:frguy2012:187,,

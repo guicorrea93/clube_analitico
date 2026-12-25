@@ -207,8 +207,7 @@ def linhas(pagina: str) -> tuple[str, ...]:
             if mp and re.match(r"^\s{2,}[A-Za-zÀ-ÿ][^\d\[]*?\S\s{2,}\d", ls[k]) and not re.search(r"\d\s*-\s*\d", ls[k]):
                 ls[k] = re.sub(r"^\s{2,}", f"{int(mp.group(1)):2d}.", ls[k])
         # data de dois ou três dias ou intervalo ("Round 22 [May 24,25]", "[Feb 14,15?]", "Round 15 [Mar 17-19]"): o leitor
-        # dava a todos os jogos o primeiro dia; não se sabe qual jogo foi em qual dia: fica sem data
-        ls = [re.sub(r"\[[A-Z][a-zA-Z]{2}\s+\d{1,2}\s*(?:[,-]\s*\d{1,2})+\s*\??\]", "[date unknown]", l) for l in ls]
+        # comum deixa o jogo sem data, com "data entre ..." (D-228; RC5-196: aqui era trocado por "[date unknown]", sem a nota)
         # "[played later]" (1998/99, 2003/04): o jogo foi jogado depois da rodada e não tem data na página; ficava com a data
         # da rodada
         ls = [l.replace("[played later]", "[date unknown; played later]") for l in ls]
@@ -340,6 +339,8 @@ def _torneios(ls: tuple[str, ...], ini: int, fim: int, fases: list[tuple[str, st
 def _vitoria_dada(x: rsssf_concacaf.Jogo) -> None:
     """"[awarded 3-0 win to Barcelona because ...]": pontos para um lado. Vira W.O. (wo_m/wo_v) com o placar de campo, como a
     tabela conta."""
+    if rsssf_concacaf._DESFEITA.search(x.nota or ""):   # decisão desfeita depois ("...; annulled"): não vale (RC5-208)
+        return
     # "[awd 3-0, Diriangén dns]" (nica00)
     if x.gm_of is None and x.especial == "awd" and (m := re.match(r"^\s*(?:awd|awarded)\s+(\d{1,2})\s*-\s*(\d{1,2})\b", x.nota)):
         x.gm_of, x.gv_of = int(m.group(1)), int(m.group(2))

@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 537 (519 com placar); **gols:** 1699; **gols com autor:** 155 (9%); **cartões:** 0.
 - **Clubes:** 52; **artilheiros:** 1 edições com artilheiro (1 linhas, com empates).
 - **Classificação final:** 26 edições; **tabelas publicadas guardadas para conferência:** 109 linhas.
-- **No banco:** sim; **último commit do pacote:** 56be6d253.
+- **No banco:** sim; **último commit do pacote:** cfdf9236b.
 - **Observação da competição:** 1ª divisão de Santa Lúcia de 1997 a 2023, uma edição por título da lista de campeões da RSSSF (25 títulos; 2014 não houve) e o campeonato de 2020, abandonado sem campeão: Premier League, Gold Division, National Football Championship e SLFA First Division (2015: a President's Cup). Ficam de fora os campeões de 1980 a 1988, que a lista não sabe se eram nacionais, e a Semi-Professional League de 2024 em diante, das seleções dos distritos.
 
 ## 2. Edições, fontes e regras
@@ -341,12 +341,11 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - 2000, 2003/04 e 2005/06: empate com gols vale 2 pontos e 0-0 vale 1 (ajuste de pontos). 2020: abandonado, sem campeão.
 - Identidades: Northern United = Northern United All Stars; Elite Challengers (2005/06) = Challengers; Platinum FC (Vieux Fort North, pela RSSSF; o ogol diz "FC Platinum Babonneau") separado do FC Platinum de 2005/06 (Babonneau).
 - Ficam de fora os campeões de 1980 a 1988 (a lista não sabe se eram nacionais) e a Semi-Professional League de 2024 em diante (seleções dos distritos). A ESPN não cobre a liga; o ogol só para os escudos (data/cache/ogol-lca-1/).
-- Aberto: LCA1-007 (os 8 "bt"/"lt" de 2000, 2003/04 e 2011 seguem como W.O., com a observação "vitória do X sem placar conhecido", até o agente 1 criar o código de vitória sem placar). O ogol do cache tem 1 jogo de 2007/08 (temporada 2007, 92717.json), sem ordem de importar.
+- Os 8 "bt"/"lt" de 2000, 2003/04 e 2011 entram com o código de vitória sem placar ("vit_m"/"vit_v", do painel desde 24/12; LCA1-007), com a observação "vitória do X sem placar conhecido". O ogol do cache tem 1 jogo de 2007/08 (temporada 2007, 92717.json), sem ordem de importar.
 - O "Orion (Santa Lúcia)" do pacote só chega ao banco com a recarga da lca-1; até lá, o "Orion" antigo trava o teste de carga da crc-1 (D-35). 2016: Ciceron Seagulls e Rovers United entram rebaixados no fim, sem posição. 2000: a ida "drw" do Square United x Orion entra como empate sem placar conhecido (EXTRAS).
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/lca-1.md`):
 
-- LCA1-001 (alta) B rebaixados — 2010; 2016: RSSSF stlucia2011 (2010), linha 92 do HTML: "Relegated: Roots Alley Ballers FC, GSYO FC"; RSSSF stlucia2016, linha 53: "Relegated: Ciceron Seagulls, Rovers United". Os 4 não jogam a edição seguinte (2011: os 8 da stlucia
 - LCA1-007 (baixa) C jogos — 2000; 2003/04; 2011: RSSSF stlucia00 (linhas 36, 40, 41), stlucia03 (36, 77), stlucia2012 (92, 120, 133): bt/lt = venceu/perdeu, placar não conhecido, não W.O. É o CIV1-014/CGO1-021 herdado | SUGESTÃO: um código próprio de "vitória sem placa
 
 ## 10. Arquivos e comandos

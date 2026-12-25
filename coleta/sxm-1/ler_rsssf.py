@@ -317,6 +317,8 @@ def _torneios(ls: tuple[str, ...], ini: int, fim: int, fases: list[tuple[str, st
 def _vitoria_dada(x: rsssf_concacaf.Jogo) -> None:
     """"[awarded 3-0 win to Barcelona because ...]": pontos para um lado. Vira W.O. (wo_m/wo_v) com o placar de campo, como a
     tabela conta."""
+    if rsssf_concacaf._DESFEITA.search(x.nota or ""):   # decisão desfeita depois ("...; annulled"): não vale (RC5-208)
+        return
     # "[awd 3-0, Diriangén dns]" (nica00)
     if x.gm_of is None and x.especial == "awd" and (m := re.match(r"^\s*(?:awd|awarded)\s+(\d{1,2})\s*-\s*(\d{1,2})\b", x.nota)):
         x.gm_of, x.gv_of = int(m.group(1)), int(m.group(2))

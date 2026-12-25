@@ -207,6 +207,8 @@ def _torneios(ls: tuple[str, ...], ini: int, fim: int, fases: list[tuple[str, st
 def _vitoria_dada(x: rsssf_concacaf.Jogo) -> None:
     """"[awarded 3-0 win to Barcelona because ...]": pontos para um lado. Vira W.O. (wo_m/wo_v) com o placar de campo, como a
     tabela conta."""
+    if rsssf_concacaf._DESFEITA.search(x.nota or ""):   # decisão desfeita depois ("...; annulled"): não vale (RC5-208)
+        return
     if x.gm_of is None and x.especial == "awd" and (m := re.match(r"^\s*(\d{1,2})\s*-\s*(\d{1,2}) to \w", x.nota)):
         x.gm_of, x.gv_of = int(m.group(1)), int(m.group(2))
         return
@@ -378,10 +380,12 @@ def ler(e: Edicao) -> tuple[list[rsssf_concacaf.Jogo], list[rsssf_concacaf.Tabel
                 x.gm_of, x.gv_of, x.especial = gm, gv, "awd"
             j.append(x)
         j.sort(key=lambda x: x.linha)
-        # jogo abandonado e completado depois ("abd" e, dias depois, o mesmo jogo com "[remaining 50']"): fica só a continuação
+        # jogo abandonado e completado depois ("abd" e, dias depois, o mesmo jogo com "[remaining 50']"): fica só a continuação.
+        # Não quando a continuação foi anulada ("ann [annulled; originally 1-0 after remaining 27' ...]", 2007 Apertura): o
+        # abandonado fica (RC5-203)
         for x in [x for x in j if x.especial == "abd"]:
             if any(y.mandante == x.mandante and y.visitante == x.visitante and re.search(r"remaining", y.nota, re.I) and y.linha > x.linha
-                   for y in j):
+                   and not re.search(r"\bannul", y.nota, re.I) for y in j):
                 j.remove(x)
         tor, gru, velha, ult = _torneios(ls, ini, fim, e.fases + FASES)
         if re.search(r"(Apertura|Clausura|Adecuación)$", e.temporada):   # a edição já é o torneio: o título não vira fase

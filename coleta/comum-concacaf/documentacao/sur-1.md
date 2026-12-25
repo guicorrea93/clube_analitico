@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 ## 1. O que temos
 
 - **Edições:** 89, de 1923/24 a 2025/26; 8 sem jogos.
-- **Jogos:** 4870 (4741 com placar); **gols:** 16448; **gols com autor:** 1472 (9%); **cartões:** 0.
+- **Jogos:** 4869 (4741 com placar); **gols:** 16448; **gols com autor:** 1472 (9%); **cartões:** 0.
 - **Clubes:** 102; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 86 edições; **tabelas publicadas guardadas para conferência:** 594 linhas.
-- **No banco:** sim; **último commit do pacote:** 56be6d253.
+- **No banco:** sim; **último commit do pacote:** cfdf9236b.
 - **Observação da competição:** A liga da federação oficial (S.V.B., filiada à FIFA), de 1923/24 a 2025/26, como a lista de campeões da RSSSF (83 títulos). Ficam fora as tentativas anteriores (1914/15 a 1921), os títulos da R.K.S.C. (1922 e 1923) e as ligas das federações rivais (K.V.B./N.G.V.B. 1924-1955, U.V.V. 1932/33).
 
 ## 2. Edições, fontes e regras
@@ -62,7 +62,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 10 | 335 | 87% | 0% | 16% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 9 | 333 | 94% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 10 | 196 | 99% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 9 | 524 | 2% | 0% | 97% | 0% | 0% | 0% | 0% | 0.0 |
+| 1990s | 9 | 523 | 2% | 0% | 98% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 9 | 1384 | 72% | 0% | 100% | 0% | 0% | 0% | 22% | 0.0 |
 | 2010s | 10 | 977 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 5 | 602 | 100% | 0% | 97% | 0% | 0% | 0% | 20% | 0.0 |
@@ -98,8 +98,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1987/88: 11 clubes
 - 1988 a 1989/90: 10 clubes
 - 1990/91: 6 clubes
-- 1991/92: 11 clubes
-- 1992/93 a 1998/99: 10 clubes
+- 1991/92 a 1998/99: 10 clubes
 - 1999/00: 14 clubes
 - 2001/02: 21 clubes
 - 2002/03: 14 clubes
@@ -137,11 +136,12 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1936/37 a 1937: jogos incompletos; pontos corridos
 - 1939/40: só o campeão
 - 1940/41: só o campeão e o vice
-- 1941/42 a 1946: só o campeão
+- 1941/42: sem campeão (só a nota)
+- 1946: só o campeão
 - 1947-50: jogos incompletos; pontos corridos
 - 1950/51: pontos corridos
 - 1952 a 1954/55: jogos incompletos; pontos corridos
-- 1955: só o campeão
+- 1955: sem campeão (só a nota)
 - 1955/56 a 1957/58: jogos incompletos; pontos corridos
 - 1958: pontos corridos + mata-mata
 - 1959: jogos incompletos; pontos corridos
@@ -447,8 +447,9 @@ Registradas em `coleta/sur-1/explicacoes.py`; cada uma também aparece no relat�
 - **suri2010 · 176:** «was annulled and WBC 3 points deducted;» → «»: continuação da nota do jogo Inter Moengotapoe x WBC (o resultado deste foi anulado e depois mantido na apelação): o leitor tomava Jai Hanuman 0-4 Robinhood por anulado
 - **suri2010 · 177:** «result reinstated after appeal]» → «»: continuação da nota do jogo Inter Moengotapoe x WBC
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 8)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 9)
 
+- **1991/92 · suri91:39:** [descartado] jogo da Cup Tournament 1992, não da liga (RC5-201)
 - **1926 · suri26:54:** [anulado, placar oficial None-None] o 5-0 dado ao Ajax foi anulado com os outros resultados do Transvaal, que desistiu («all results annulled»): fica fora da soma
 - **1958 · suri58:17:** [descartado] amistoso: a liga começou com dois amistosos entre os campeões e vices da 1ª e da 2ª divisão de 1957/58 (Voorwaarts x Robinhood)
 - **1958 · suri58:18:** [descartado] amistoso de abertura entre clubes da 2ª divisão (Coronie Boys x Rio Boys)
@@ -520,7 +521,9 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/sur-1.md`):
 
-- RC5-157 (media) A pódio / B classificação menor que a Top Final Table — 1971; 1964; 1965; 1968; 1980/81; 1981/82: RSSSF suri71 l.85-91 'Top Final Table: 1.Robinhood 16 10 4 2 41-16 24 Champions / 2.Transvaal / 3.Voorwaarts / . / 5.Tuna'; suri64 l.76-80, suri65 l.61-65, suri68 l.102-106 e suri80 l.82-86 '3.Leo Victor'; suri81 l.85-89
+- RC5-201 (media) C jogo de outra competição (regressão do drw) — 1991/92: RSSSF suri91 l.32-39: 'Promoted: Boxel, Santos' e, depois da tabela da liga, '<b>Cup Tournament 1992</b> / Known result [Feb 9, 1992] / Robinhood drw Santos [7-8 pen] / Winners: P.V.V.': é jogo da copa, e o Santos (promo
+- RC5-206 (baixa) F formato da edição sem campeão — jam-1 1978/79; tri-1 1971; sur-1 1941/42, 1955; cuw-1 1923/24, 1939, 1946: a observação dessas edições diz que não há campeão; o texto novo do formato (cfdf9236, item 6) é o das edições com só o campeão | SUGESTÃO: formato 'sem campeão (só a nota)' (ou 'sem título') quando sem_campeao; fonte: a
+- RC5-207 (baixa) B nota do rebaixado perdida — 1955/56: o recado (seção 1) diz que a nota da lista REBAIXADOS_OUTRAS_FONTES 'vai também quando a marca já existia'; coleta/sur-1/explicacoes.py l.123 ainda tem a entrada ('1955/56', 'Billiton') | SUGESTÃO: voltar a nota (nas trê
 
 ## 10. Arquivos e comandos
 

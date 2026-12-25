@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 1642 (1602 com placar); **gols:** 5197; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 35; **artilheiros:** 1 edições com artilheiro (1 linhas, com empates).
 - **Classificação final:** 34 edições; **tabelas publicadas guardadas para conferência:** 247 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 56be6d253.
+- **No banco:** ainda não; **último commit do pacote:** cfdf9236b.
 - **Observação da competição:** 1ª divisão de Granada (Premier League / Premier Division) de 1962 a 2025, uma edição por título da lista de campeões da RSSSF (30 títulos), e as 5 edições sem campeão que têm página (2004, 2009, 2010, 2016 e 2019/20). Até 1997 quase só o campeão; de 1998 em diante os jogos das páginas da RSSSF.
 
 ## 2. Edições, fontes e regras
@@ -75,7 +75,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2010 a 2016: 10 clubes
 - 2017/18: 11 clubes
 - 2018/19: 10 clubes
-- 2019/20: 2 clubes
+- 2019/20: 8 clubes
 - 2021/22 a 2025: 10 clubes
 
 **Pontos por vitória:**
@@ -309,23 +309,8 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/grn-1.md`):
 
-- GRN1-001 (alta) B rebaixados (faltam) — 1999; 2000; 2002; 2006; 2007; 2012; 2023/24: grenada99 l.97 "Paradise lt Hurricane [apparently Hurricane were relegated and Paradise promoted nevertheless]"; grenada00 l.56 "Promotion/Relegation Playoff 2000: Eagles bt Hard Rock" e grenada01 l.30 "Second Level ... 
-- GRN1-002 (alta) B rebaixados (a mais) — 2021/22: a marca vem da "Original Final Table" (grenada2021 l.219 "9.SAB Spartans SC ... Relegated"), que a coleta tirou da conferência (TABELAS_FORA). Na "Final Table" que vale (l.234) o SAB Spartans é 8º, sem marca; caem o Chan
-- GRN1-003 (media) C datas (ano errado) — 2021/22: grenada2021 l.51 "Round 2 [May 15]" ... l.137 "Round 11 [Aug 7]": a data está na linha do título, sem o ano; o CONSERTA_TEXTO só pôs o ano nas datas em linha própria ("[May 8]", "[Jul 10]"...). O ogol (cache da coleta, d
-- GRN1-004 (media) C jogos (empates "drw") — 1999; 2003; 2005: grenada99 l.30 e l.33; grenada03 l.75, l.82 e l.94; grenada05 l.163 (revisao/GRN1/cc_linhas.py). Em atg-1 e vin-1 o "drw" já entra como "emp" (ATG1-006, VIN1-008); o recado de 23/12 diz que nas outras ligas ainda fica fo
-- GRN1-005 (media) B classificação (D-02) — 2016: grenada2016 l.233-243 (semifinais; Paradise x Mount Rich n/p). D-02 A: "números = soma de todos os jogos da edição" e eliminados por fase alcançada | SUGESTÃO: Hard Rock 20 J 14-3-3 47-19, St. John's 20 J 9-6-5 40-33; a 
-- GRN1-006 (alta) A título 2016 (decisão) — 2016: a Wikipédia en da temporada diz "By default, Hard Rock won the league title after beating St. John's Sports 4-0 on aggregate in their semifinal series. St. John's was the default runner-up" (infobox: champions Hard Rock)
-- GRN1-007 (media) D artilheiros — 2005: duas fontes que se conferem (D-75): grenada05 l.220-221 "Topscorers: 15 Nigel Bishop (GBSS)" e a Wikipédia en GFA Premier League, "Top goalscorers": 2005 Nigel Bishop, GBSS, 15. Os de 2018/19 (Keno Alexander e Jose McInt
-- GRN1-008 (media) E homônimo no banco — 1986: o banco tem "Honvéd" (HUN, hun-1); a chave sem acento é a mesma ("honved", D-35) e o painel junta clubes pelo nome. O FC Honved de Granada segue ativo (GFA Premier League, "Current teams") | SUGESTÃO: "Honved (Granada)";
-- GRN1-009 (baixa) E homônimo noutro pacote — 1999 a 2025: o pacote do zim-1 tem "Hardrock FC" (ZIM): a chave sem espaço e caixa é a mesma ("hardrockfc"); nenhum dos dois está no banco ainda, mas vão se juntar na tela quando os dois entrarem | SUGESTÃO: "Hard Rock FC (Granada)" 
-- GRN1-010 (baixa) B classificação (abandonada) — 2019/20: grenada2020 l.19-28 "Table at abandonment" com os 8 clubes (Paradise 1 J 3 pts, SAB Spartans 1 J 0, os outros 6 com 0 J), como a classificação da dma-1 2021 e da atg-1 2019/20 | SUGESTÃO: a classificação é a tabela da pa
-- GRN1-011 (baixa) A edição (anos) — 2010: grenada2010 l.180 "[Jan 22]", antes do abandono | SUGESTÃO: ano_fim 2011 (o rótulo fica "2010", como a lista); fonte: https://www.rsssf.org/tablesg/grenada2010.html; mexer em: coleta/grn-1/edicoes.py
-- GRN1-012 (baixa) C jogos (resultado conhecido) — 1995: grenada95 l.10-13 "Known result [just before Oct 18]: Queens Park Rangers 1-0 Eagles Super Strikers; NB: both teams had been unbeaten prior to this match" (a dma-1 põe esses jogos soltos) | SUGESTÃO: entrar o jogo, sem d
-- GRN1-018 (media) C datas (erro da página) — 2014: grenada2014 tem "[Apr 24]" entre "[Aug 23]" e "[Sep 10]" na rodada 10 (erro de digitação); o ogol (edição 74995) dá 2014-08-24 aos dois jogos, com o mesmo placar. | SUGESTÃO: 2014-08-24; fonte: ogol https://www.ogol.com.
-- GRN1-019 (media) C derrota para os dois gravada como 0-0 — 2018/19: grenada2019: "Eagles Super Strikers awd Happy Hill [declared void; awarded as a 0-0 loss to both clubs; originally 5-4]"; a tabela conta derrota para os dois. Na guf-1 a mesma coleta gravou "awarded loss to both" como aw
-- GRN1-020 (baixa) C nota de várias linhas no jogo errado — 2005; 2016; 2018/19; 2023/24: Na página o fim da nota está à direita da linha do jogo seguinte (grenada05:123-124, grenada2016:140-141, grenada2019:60-61 e 89-90) ou depois de uma linha de data (grenada2023:162-163 "[Nov 5] ... result apparently stoo
-- GRN1-021 (baixa) C datas com "?" que o ogol dá — 2012; 2013; 2016: A página dá "[Jul 4?]" (2012), "[Aug 3?]" (2013) e "[Aug 17?]" (2016). O ogol: 2012-06-17, 2013-08-04 (os dois) e 2016-08-17, com os mesmos placares. | SUGESTÃO: 2016-08-17 (página e ogol iguais) e 2013-08-04 (ogol; a pá
-- GRN1-022 (baixa) E clubes / textos (fonte "wikipedia" e ficha) — 1962; 1997: Os dois nomes vêm da lista da RSSSF (grenadachamp.html). Mesmo defeito do VIN1-013 e do VIN1-014. | SUGESTÃO: "rsssf:Green Street:1962" e "rsssf:Seven Seas Rock City:1997"; texto da conferência sem a Wikipédia; docstring
+- RC5-188 (baixa) B classificação (ordem da tabela) — 1999: grenada99 'Final Table': ' 7.Sunshine Flour Happy Hill 16 7 3 6 25-26 24' e ' 8.Capital Bank Hurricane 17 7 3 7 24-23 24' (tabelas_publicadas.csv do pacote igual). O importar.py refaz a ordem da tabela única por pontos, 
+- RC5-192 (baixa) A edição (num_clubes) — 2019/20: grenada2020 'Table at abandonment' com 8 clubes (Paradise ... SAB Spartans) | SUGESTÃO: num_clubes 8; fonte: https://www.rsssf.org/tablesg/grenada2020.html ; mexer em: coleta/grn-1/importar.py (num_clubes pela classifica
 
 ## 10. Arquivos e comandos
 

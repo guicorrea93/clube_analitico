@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 4776 (4762 com placar); **gols:** 13970; **gols com autor:** 3389 (24%); **cartões:** 0.
 - **Clubes:** 48; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 95 edições; **tabelas publicadas guardadas para conferência:** 552 linhas.
-- **No banco:** sim; **último commit do pacote:** 81bd364e3.
+- **No banco:** sim; **último commit do pacote:** cfdf9236b.
 - **Observação da competição:** Campeonato Nacional da Nicarágua de 1933 ao Apertura 2026, uma edição por título, como a lista de campeões da RSSSF (95 títulos): um campeão por ano até 2002/03 (de 1933 a 1984 só o campeão; anos sem campeonato sem edição), Apertura e Clausura em 2003/04 e 2004/05, um título por temporada de 2005/06 a 2016/17 (final entre os campeões do Apertura e do Clausura) e Apertura e Clausura de 2017/18 em diante.
 
 ## 2. Edições, fontes e regras
@@ -490,17 +490,6 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - O Apertura 2026 (nica2027.html) entrou em 23/12, depois da final de 19/12 (Real Estelí nos pênaltis), nas pendências da revisão.
 - Abertos da revisão de 24/12: NCA1-007 (as tabelas da Wikipédia es de 2023 Apertura e 2025 Clausura divergem da RSSSF; falta uma 3ª fonte, e fica a RSSSF); NCA1-008 (recarga do banco e do painel: o pacote está pronto, o testar_carga dá OK); NCA1-010 (no painel, mostrar "–" onde o pacote não tem gols, 1997/98).
 - 1999/00: quem ganhou por W.O. a disputa do 3º lugar fica em 3º (San Marcos 3º, Real Estelí 4º). 2006/07: Scorpión em 10º, abaixo da linha (ABAIXO_DA_LINHA). 2026 Clausura: Real Madriz rebaixado pela La Prensa.
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/nca-1.md`):
-
-- NCA1-001 (alta) B rebaixados — 1998/99; 2006/07; 2007/08; 2013/14: nica99 l.243: "First six (after 27 rounds) qualify for Hexagonal, bottom team relegated" (o último é o Matagalpa; Bautista e Masachapa "apparently withdrew", não caíram); nica07 l.397-399: "-.Scorpión (Chinandega) 27 7 2
-- NCA1-002 (alta) B rebaixados — 2026 Clausura: A página nica2026 da RSSSF não tem tabela anual nem nota de rebaixamento, mas: La Prensa 26/04/2026 ("el Real Madriz descendió una temporada después de haber regresado a la máxima categoría"; "La UNAN quedó en el penúlti
-- NCA1-003 (media) B classificação — 2006/07: nica07 l.384-399 (Aggregate Table): "9.Deportivo Bluefields ... 23 Relegation Playoff" e, abaixo da linha, "-.Scorpión ... 23 Relegated"; "due to this, Bluefields (who had otherwise finished last on goal difference) will
-- NCA1-004 (media) C jogos — 2026 Apertura: Wikipédia es, Torneo Apertura 2026 (Nicaragua): matriz "partido_SMA_MAT = 0-0" e tabela (fonte ligaprimera.com, atualizada em 03/12/2026) com San Marcos 5-3-10 18-28 e Matagalpa 3-1-14 9-41, isto é, o 0-0 de campo; a RSS
-- NCA1-005 (media) D artilheiros — 2008/09; 2009/10; 2010/11; 2013/14: D-75: artilheiro só onde duas fontes se conferem. As páginas nica09, nica2010, nica2011 e nica2014 não têm lista de artilheiros; a Wikipédia es (Liga Primera de Nicaragua, "Máximo goleador") só tem de 2017 Apertura em di
-- NCA1-006 (baixa) A edições — 1951; 1956; 1961; 1965; 1977; 1980: Wikipédia es (Liga Primera de Nicaragua, tabela de campeões e Palmarés) e en (Liga Primera, List of champions) dão 1951-52, 1956-57, 1961-62, 1964-65, 1977-78 e 1979-80 para os mesmos campeões; a en "List of Liga Primera
-- NCA1-007 (baixa) C jogos — 2023 Apertura; 2025 Clausura: Wikipédia es (Torneo Apertura 2023 e Torneo Clausura 2025 (Nicaragua), tabelas com fonte ligaprimera.com): 2023 Apertura SF Masachapa 5-3-10 16-35, Real Estelí 13-2-3 37-10, Matagalpa 5-4-9 24-27; 2025 Clausura Sébaco 18
-- NCA1-009 (baixa) E clubes — várias (1933-1986): A coleta não usou a Wikipédia (só a RSSSF; não há data/coleta/nca-1/wikipedia/); o nome vem da lista da RSSSF (nicachamp.html). | SUGESTÃO: rótulo "rsssf-lista:" em vez de "wikipedia:"; mexer em: coleta/nca-1/importar.py
 
 ## 10. Arquivos e comandos
 

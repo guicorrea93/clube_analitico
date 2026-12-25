@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 3 (3 com placar); **gols:** 14; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 7; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 8 edições; **tabelas publicadas guardadas para conferência:** 9 linhas.
-- **No banco:** ainda não; **último commit do pacote:** d7f51b4da.
+- **No banco:** ainda não; **último commit do pacote:** cfdf9236b.
 - **Observação da competição:** 1ª divisão de Montserrat, uma edição por título conhecido da lista de campeões da RSSSF (8 títulos de 1974 a 2016), e 1996/97, abandonado depois da erupção do vulcão Soufrière Hills. Só 2000 e 2001 têm a tabela final; os outros anos quase só o campeão.
 
 ## 2. Edições, fontes e regras
@@ -171,10 +171,6 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - Só 8 títulos conhecidos (1974 a 2016) e 1996/97 abandonado; 2000 e 2001 com a tabela final, 2002/03 com um jogo e o topo da tabela, o resto só com o campeão. Fonte que resolveria: a MFA (Montserrat Football Association) ou o Montserrat Reporter da época.
 - Identidades como a RSSSF: o Police de 1974 separado do Royal Montserrat Police Force; Ideal SC = Ideal Boys = Ideal Printers.
 - A ESPN não cobre a liga; o ogol não tem a liga (sem escudos pelo ogol).
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/msr-1.md`):
-
-- MSR1-001 (baixa) D artilheiros — 2001; 2002/03: D-75: a Wikipédia en (Montserrat Championship, "Topscorers") dá os mesmos dois, mas cita montserrat00 e montserrat02 da RSSSF: é a mesma fonte | SUGESTÃO: tirar até haver 2ª fonte (ou nota "uma fonte"); fonte: https://en
 
 ## 10. Arquivos e comandos
 

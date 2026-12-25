@@ -499,7 +499,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-03-0032,2002/03,Fase única,,5,2002-09-25,,AS Dragon (Guadalupe),Cygne Noir,3,1,,,,,,,RSSSF,rsssf:guad03:81,,
 2002-03-0033,2002/03,Fase única,,5,2002-09-28,,Red Star (Guadalupe),Frégate,2,4,,,,,,,RSSSF,rsssf:guad03:83,,
 2002-03-0034,2002/03,Fase única,,5,2002-10-12,,Racing Club (Guadalupe),US Ansoise,9,1,,,,,,,RSSSF,rsssf:guad03:85,,
-2002-03-0035,2002/03,Fase única,,5,,,Etoile de Morne-à-l'Eau,Evolucas,,,,,wo,,,,RSSSF,rsssf:guad03:87,,vitória do Evolucas sem placar conhecido (a página diz só quem venceu)
+2002-03-0035,2002/03,Fase única,,5,,,Etoile de Morne-à-l'Eau,Evolucas,,,,,vit_v,,,,RSSSF,rsssf:guad03:87,,vitória do Evolucas sem placar conhecido (a página diz só quem venceu)
 2002-03-0036,2002/03,Fase única,,6,2002-10-09,,AS Gosier,Racing Club (Guadalupe),3,2,,,,,,,RSSSF,rsssf:guad03:91,,
 2002-03-0037,2002/03,Fase única,,6,2002-10-09,,Cygne Noir,CS Moulien,1,0,,,,,,,RSSSF,rsssf:guad03:92,,
 2002-03-0038,2002/03,Fase única,,6,2002-10-09,,US Ansoise,Red Star (Guadalupe),1,0,,,,,,,RSSSF,rsssf:guad03:93,,
@@ -619,8 +619,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-03-0152,2002/03,Fase única,,22,2003-05-18,,Phare du Canal,Cygne Noir,3,1,,,,,,,RSSSF,rsssf:guad03:259,,
 2002-03-0153,2002/03,Fase única,,23,,,Etoile de Morne-à-l'Eau,Racing Club (Guadalupe),,,,,emp,,,,RSSSF,rsssf:guad03:262,,empate sem placar conhecido (a página diz só drw)
 2002-03-0154,2002/03,Fase única,,23,,,Cygne Noir,Frégate,,,,,emp,,,,RSSSF,rsssf:guad03:263,,empate sem placar conhecido (a página diz só drw)
-2002-03-0155,2002/03,Fase única,,23,,,Arsenal (Guadalupe),Red Star (Guadalupe),,,,,wo,,,,RSSSF,rsssf:guad03:264,,vitória do Red Star (Guadalupe) sem placar conhecido (a página diz só quem venceu)
-2002-03-0156,2002/03,Fase única,,23,,,AS Dragon (Guadalupe),US Ansoise,,,,,wo,,,,RSSSF,rsssf:guad03:266,,vitória do AS Dragon (Guadalupe) sem placar conhecido (a página diz só quem venceu)
+2002-03-0155,2002/03,Fase única,,23,,,Arsenal (Guadalupe),Red Star (Guadalupe),,,,,vit_v,,,,RSSSF,rsssf:guad03:264,,vitória do Red Star (Guadalupe) sem placar conhecido (a página diz só quem venceu)
+2002-03-0156,2002/03,Fase única,,23,,,AS Dragon (Guadalupe),US Ansoise,,,,,vit_m,,,,RSSSF,rsssf:guad03:266,,vitória do AS Dragon (Guadalupe) sem placar conhecido (a página diz só quem venceu)
 2002-03-0157,2002/03,Fase única,,24,,,Racing Club (Guadalupe),Jeunesse Evolution,1,0,,,,,,,RSSSF,rsssf:guad03:272,,data entre 24/05/2003 e 25/05/2003 (a página dá só o intervalo)
 2002-03-0158,2002/03,Fase única,,24,,,Frégate,Siroco,1,0,,,,,,,RSSSF,rsssf:guad03:273,,data entre 24/05/2003 e 25/05/2003 (a página dá só o intervalo)
 2002-03-0159,2002/03,Fase única,,24,,,US Ansoise,Cygne Noir,1,0,,,,,,,RSSSF,rsssf:guad03:274,,data entre 24/05/2003 e 25/05/2003 (a página dá só o intervalo)

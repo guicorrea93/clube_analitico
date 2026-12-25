@@ -214,7 +214,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1935-0016,1935,Fase única,,,1935-04-12,,Jong Ajax,M.V.V. de Paramaribo,2,2,,,,,,,RSSSF,rsssf:suri35:67,,
 1935-0017,1935,Fase única,,,1935-04-14,,Voorwaarts,Go Ahead de Paramaribo,0,2,,,,,,,RSSSF,rsssf:suri35:69,,
 1935-0018,1935,Fase única,,,1935-04-16,,El Deportivo,P.V.V.,1,0,,,,,,,RSSSF,rsssf:suri35:71,,
-1935-0019,1935,Fase única,,,,,Cicerone,M.V.V. de Paramaribo,,,,,wo,,,,RSSSF,rsssf:suri35:87,,vitória do Cicerone sem placar conhecido (a página diz só quem venceu)
+1935-0019,1935,Fase única,,,,,Cicerone,M.V.V. de Paramaribo,,,,,vit_m,,,,RSSSF,rsssf:suri35:87,,vitória do Cicerone sem placar conhecido (a página diz só quem venceu)
 1935-0020,1935,Fase única,,,1935-05-31,,Cicerone,Paramount,2,0,,,,,,,RSSSF,rsssf:suri35:89,,
 1935-0021,1935,Fase única,,,1935-06-02,,Transvaal de Paramaribo,Go Ahead de Paramaribo,1,0,,,,,,,RSSSF,rsssf:suri35:91,,
 1935-0022,1935,Fase única,,,1935-06-04,,Cicerone,De Roode Duivels,5,0,,,,,,,RSSSF,rsssf:suri35:93,,
@@ -254,10 +254,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1936-37-0019,1936/37,Fase única,,,1937-12-06,,Voorwaarts,P.V.V.,3,1,,,,,,,RSSSF,rsssf:suri36:93,,
 1936-37-0020,1936/37,Fase única,,,1937-12-11,,Cicerone,P.V.V.,1,2,,,,,,,RSSSF,rsssf:suri36:95,,abandoned at 0-1 with 20 left; completed Dec 11; remaining 20 abandoned match Sep 22
 1936-37-0021,1936/37,Fase única,,,1937-12-15,,Cicerone,Voorwaarts,0,5,,,awd,,,,RSSSF,rsssf:suri36:112,,decidido fora de campo; Cicerone dns; presumably awarded 0-5
-1936-37-0022,1936/37,Fase única,,,1937-12-18,,M.V.V. de Paramaribo,Voorwaarts,,,,,wo,,,,RSSSF,rsssf:suri36:114,,vitória do Voorwaarts sem placar conhecido (a página diz só quem venceu)
+1936-37-0022,1936/37,Fase única,,,1937-12-18,,M.V.V. de Paramaribo,Voorwaarts,,,,,vit_v,,,,RSSSF,rsssf:suri36:114,,vitória do Voorwaarts sem placar conhecido (a página diz só quem venceu)
 1936-37-0023,1936/37,Fase única,,,1937-12-22,,Go Ahead de Paramaribo,P.V.V.,0,2,,,,,,,RSSSF,rsssf:suri36:116,,
 1936-37-0024,1936/37,Fase única,,,1937-12-27,,Go Ahead de Paramaribo,Paramount,,,,,emp,,,,RSSSF,rsssf:suri36:118,,empate sem placar conhecido (a página diz só drw)
-1936-37-0025,1936/37,Fase única,,,1937-12-29,,M.V.V. de Paramaribo,P.V.V.,,,,,wo,,,,RSSSF,rsssf:suri36:120,,vitória do M.V.V. de Paramaribo sem placar conhecido (a página diz só quem venceu)
+1936-37-0025,1936/37,Fase única,,,1937-12-29,,M.V.V. de Paramaribo,P.V.V.,,,,,vit_m,,,,RSSSF,rsssf:suri36:120,,vitória do M.V.V. de Paramaribo sem placar conhecido (a página diz só quem venceu)
 1936-37-0026,1936/37,Fase única,,,1937-01-12,,Transvaal de Paramaribo,M.V.V. de Paramaribo,2,1,,,,,,,RSSSF,rsssf:suri36:122,,
 1937-0001,1937,Primeira fase,,,1937-02-28,,P.V.V.,M.V.V. de Paramaribo,2,0,,,,,,,RSSSF,rsssf:suri37:15,,
 1937-0002,1937,Primeira fase,,,1937-04-13,,Paramount,Transvaal de Paramaribo,1,3,,,,,,,RSSSF,rsssf:suri37:17,,
@@ -270,7 +270,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1937-0009,1937,Primeira fase,,,1937-05-23,,Go Ahead de Paramaribo,Cicerone,2,1,,,,,,,RSSSF,rsssf:suri37:31,,
 1937-0010,1937,Primeira fase,,,1937-06-01,,Cicerone,Paramount,0,0,,,,,,,RSSSF,rsssf:suri37:33,,
 1937-0011,1937,Primeira fase,,,1937-06-06,,Paramount,Voorwaarts,0,7,,,,,,,RSSSF,rsssf:suri37:35,,
-1937-0012,1937,Primeira fase,,,1937-07-04,,Voorwaarts,Go Ahead de Paramaribo,,,,,wo,,,,RSSSF,rsssf:suri37:37,,vitória do Voorwaarts sem placar conhecido (a página diz só quem venceu)
+1937-0012,1937,Primeira fase,,,1937-07-04,,Voorwaarts,Go Ahead de Paramaribo,,,,,vit_m,,,,RSSSF,rsssf:suri37:37,,vitória do Voorwaarts sem placar conhecido (a página diz só quem venceu)
 1937-0013,1937,Primeira fase,,,1937-07-06,,Transvaal de Paramaribo,M.V.V. de Paramaribo,5,0,,,,,,,RSSSF,rsssf:suri37:60,,
 1937-0014,1937,Primeira fase,,,1937-07-09,,Remo de Nickerie,Transvaal de Paramaribo,,,,,n/p,,,,RSSSF,rsssf:suri37:62,,
 1937-0015,1937,Primeira fase,,,1937-07-13,,M.V.V. de Paramaribo,Voorwaarts,,,,,n/p,,,,RSSSF,rsssf:suri37:64,,jogo anulado (0-3); annulled; M.V.V. played under protest
@@ -392,13 +392,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1954-55-0003,1954/55,Fase única,,,1954-02-14,,P.V.V.,Transvaal de Paramaribo,3,1,,,,,,,RSSSF,rsssf:suri54:30,,
 1954-55-0004,1954/55,Fase única,,,1954-02-21,,P.V.V.,Billiton,,,,,emp,,,,RSSSF,rsssf:suri54:32,,empate sem placar conhecido (a página diz só drw)
 1954-55-0005,1954/55,Fase única,,,1954-02-28,,Robinhood,M.V.V. de Paramaribo,5,2,,,,,,,RSSSF,rsssf:suri54:34,,
-1954-55-0006,1954/55,Fase única,,,1954-03-07,,Voorwaarts,Transvaal de Paramaribo,,,,,wo,,,,RSSSF,rsssf:suri54:36,,vitória do Voorwaarts sem placar conhecido (a página diz só quem venceu)
+1954-55-0006,1954/55,Fase única,,,1954-03-07,,Voorwaarts,Transvaal de Paramaribo,,,,,vit_m,,,,RSSSF,rsssf:suri54:36,,vitória do Voorwaarts sem placar conhecido (a página diz só quem venceu)
 1954-55-0007,1954/55,Fase única,,,1954-03-14,,P.V.V.,Robinhood,1,3,,,,,,,RSSSF,rsssf:suri54:38,,
 1954-55-0008,1954/55,Fase única,,,1954-03-21,,M.V.V. de Paramaribo,Transvaal de Paramaribo,1,4,,,,,,,RSSSF,rsssf:suri54:40,,
 1954-55-0009,1954/55,Fase única,,,1954-03-28,,Voorwaarts,Billiton,5,1,,,,,,,RSSSF,rsssf:suri54:42,,
 1954-55-0010,1954/55,Fase única,,,1954-04-04,,Transvaal de Paramaribo,Billiton,4,1,,,,,,,RSSSF,rsssf:suri54:44,,
 1954-55-0011,1954/55,Fase única,,,1954-04-11,,P.V.V.,Voorwaarts,0,6,,,,,,,RSSSF,rsssf:suri54:46,,
-1954-55-0012,1954/55,Fase única,,,1954-04-25,,M.V.V. de Paramaribo,Billiton,,,,,wo,,,,RSSSF,rsssf:suri54:48,,vitória do M.V.V. de Paramaribo sem placar conhecido (a página diz só quem venceu)
+1954-55-0012,1954/55,Fase única,,,1954-04-25,,M.V.V. de Paramaribo,Billiton,,,,,vit_m,,,,RSSSF,rsssf:suri54:48,,vitória do M.V.V. de Paramaribo sem placar conhecido (a página diz só quem venceu)
 1954-55-0013,1954/55,Fase única,,,1954-05-09,,P.V.V.,M.V.V. de Paramaribo,3,7,,,,,,,RSSSF,rsssf:suri54:50,,
 1954-55-0014,1954/55,Fase única,,,1954-05-16,,Robinhood,Transvaal de Paramaribo,7,0,,,,,,,RSSSF,rsssf:suri54:52,,
 1954-55-0015,1954/55,Fase única,,,1954-06-13,,Robinhood,Voorwaarts,1,4,,,,,,,RSSSF,rsssf:suri54:54,,
@@ -502,18 +502,18 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1959-0007,1959,Fase única,,,1959-04-19,,Coronie Boys,Robinhood,2,1,,,,,,,RSSSF,rsssf:suri59:39,,
 1959-0008,1959,Fase única,,,1959-04-30,,Transvaal de Paramaribo,Sonny Boys,3,3,,,,,,,RSSSF,rsssf:suri59:41,,
 1959-0009,1959,Fase única,,,1959-05-03,,Robinhood,Voorwaarts,,,,,abd,,,,RSSSF,rsssf:suri59:43,,abandonado ou suspenso com 1-0; não vale na tabela; abandoned at 1-0 in 82; Voorwaarts walked off; result apparently stood
-1959-0010,1959,Fase única,,,1959-05-07,,Coronie Boys,M.V.V. de Paramaribo,,,,,wo,,,,RSSSF,rsssf:suri59:45,,vitória do Coronie Boys sem placar conhecido (a página diz só quem venceu)
+1959-0010,1959,Fase única,,,1959-05-07,,Coronie Boys,M.V.V. de Paramaribo,,,,,vit_m,,,,RSSSF,rsssf:suri59:45,,vitória do Coronie Boys sem placar conhecido (a página diz só quem venceu)
 1959-0011,1959,Fase única,,,1959-05-10,,Transvaal de Paramaribo,Robinhood,0,5,,,,,,,RSSSF,rsssf:suri59:47,,
 1959-0012,1959,Fase única,,,1959-05-18,,Coronie Boys,Leo Victor,0,0,,,,,,,RSSSF,rsssf:suri59:51,,
-1959-0013,1959,Fase única,,,,,Coronie Boys,Voorwaarts,,,,,wo,,,,RSSSF,rsssf:suri59:53,,vitória do Coronie Boys sem placar conhecido (a página diz só quem venceu)
-1959-0014,1959,Fase única,,,,,Coronie Boys,Sonny Boys,,,,,wo,,,,RSSSF,rsssf:suri59:54,,vitória do Coronie Boys sem placar conhecido (a página diz só quem venceu)
+1959-0013,1959,Fase única,,,,,Coronie Boys,Voorwaarts,,,,,vit_m,,,,RSSSF,rsssf:suri59:53,,vitória do Coronie Boys sem placar conhecido (a página diz só quem venceu)
+1959-0014,1959,Fase única,,,,,Coronie Boys,Sonny Boys,,,,,vit_m,,,,RSSSF,rsssf:suri59:54,,vitória do Coronie Boys sem placar conhecido (a página diz só quem venceu)
 1959-0015,1959,Fase única,,,1959-06-24,,Robinhood,Leo Victor,6,2,,,,,,,RSSSF,rsssf:suri59:63,,
 1959-0016,1959,Fase única,,,1959-06-28,,Sonny Boys,Coronie Boys,3,1,,,,,,,RSSSF,rsssf:suri59:65,,
 1959-0017,1959,Fase única,,,1959-07-05,,Robinhood,Voorwaarts,7,0,,,,,,,RSSSF,rsssf:suri59:67,,jogo repetido (o primeiro foi suspenso)
 1959-0018,1959,Fase única,,,1959-08-09,,Leo Victor,Coronie Boys,1,0,,,,,,,RSSSF,rsssf:suri59:69,,
 1959-0019,1959,Fase única,,,1959-08-12,,Voorwaarts,M.V.V. de Paramaribo,,,,,emp,,,,RSSSF,rsssf:suri59:71,,empate sem placar conhecido (a página diz só drw)
 1959-0020,1959,Fase única,,,1959-08-16,,Robinhood,Sonny Boys,4,3,,,,,,,RSSSF,rsssf:suri59:73,,
-1959-0021,1959,Fase única,,,1959-08-23,,Coronie Boys,Voorwaarts,,,,,wo,,,,RSSSF,rsssf:suri59:75,,vitória do Coronie Boys sem placar conhecido (a página diz só quem venceu)
+1959-0021,1959,Fase única,,,1959-08-23,,Coronie Boys,Voorwaarts,,,,,vit_m,,,,RSSSF,rsssf:suri59:75,,vitória do Coronie Boys sem placar conhecido (a página diz só quem venceu)
 1959-0022,1959,Fase única,,,1959-08-30,,Robinhood,Transvaal de Paramaribo,2,0,,,,,,,RSSSF,rsssf:suri59:91,,
 1959-0023,1959,Fase única,,,1959-09-09,,Robinhood,Coronie Boys,2,1,,,,,,,RSSSF,rsssf:suri59:93,,
 1959-0024,1959,Fase única,,,1959-09-13,,Voorwaarts,Leo Victor,6,0,,,,,,,RSSSF,rsssf:suri59:95,,
@@ -710,10 +710,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1963-64-0063,1963/64,Primeira fase,,,1964-12-08,,Leo Victor,Nautico de Paramaribo,6,0,,,,,,,RSSSF,rsssf:suri63:152,,
 1963-64-0064,1963/64,Primeira fase,,,1964-12-11,,M.V.V. de Paramaribo,Coronie Boys,4,4,,,,,,,RSSSF,rsssf:suri63:154,,abandoned at 1-0 in 87; finished on Jan 8
 1963-64-0065,1963/64,Primeira fase,,,1964-12-15,,Transvaal de Paramaribo,Robinhood,2,1,,,,,,,RSSSF,rsssf:suri63:156,,
-1963-64-0066,1963/64,Primeira fase,,,1964-12-18,,Leo Victor,N.A.K.S.,,,,,wo,,,,RSSSF,rsssf:suri63:189,,vitória do Leo Victor sem placar conhecido (a página diz só quem venceu)
+1963-64-0066,1963/64,Primeira fase,,,1964-12-18,,Leo Victor,N.A.K.S.,,,,,vit_m,,,,RSSSF,rsssf:suri63:189,,vitória do Leo Victor sem placar conhecido (a página diz só quem venceu)
 1963-64-0067,1963/64,Primeira fase,,,1964-12-25,,Robinhood,M.V.V. de Paramaribo,5,0,,,,,,,RSSSF,rsssf:suri63:193,,
 1963-64-0068,1963/64,Primeira fase,,,1964-12-29,,Leo Victor,Voorwaarts,4,1,,,,,,,RSSSF,rsssf:suri63:195,,
-1963-64-0069,1963/64,Primeira fase,,,,,Coronie Boys,N.A.K.S.,,,,,wo,,,,RSSSF,rsssf:suri63:197,,vitória do N.A.K.S. sem placar conhecido (a página diz só quem venceu)
+1963-64-0069,1963/64,Primeira fase,,,,,Coronie Boys,N.A.K.S.,,,,,vit_v,,,,RSSSF,rsssf:suri63:197,,vitória do N.A.K.S. sem placar conhecido (a página diz só quem venceu)
 1963-64-0070,1963/64,Primeira fase,,,1964-01-05,,M.V.V. de Paramaribo,Nautico de Paramaribo,3,2,,,,,,,RSSSF,rsssf:suri63:199,,
 1963-64-0071,1963/64,Primeira fase,,,1964-01-08,,Coronie Boys,Sonny Boys,4,2,,,,,,,RSSSF,rsssf:suri63:201,,remaining 40 from Aug 25
 1963-64-0072,1963/64,Primeira fase,,,1964-01-08,,Coronie Boys,M.V.V. de Paramaribo,1,1,,,,,,,RSSSF,rsssf:suri63:202,,remaining 3 from Jun 16
@@ -793,7 +793,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1967-0017,1967,Primeira fase,,,1967-10-29,,Robinhood,Transvaal de Paramaribo,1,2,,,,,,,RSSSF,rsssf:suri67:61,,
 1967-0018,1967,Desempate do 2º lugar,,,1967-11-05,,Robinhood,M.V.V. de Paramaribo,2,2,,,,,,,RSSSF,rsssf:suri67:75,,
 1967-0019,1967,Desempate do 2º lugar,,,1967-11-08,,Robinhood,Voorwaarts,0,1,,,,,,,RSSSF,rsssf:suri67:77,,
-1967-0020,1967,Desempate do 2º lugar,,,,,M.V.V. de Paramaribo,Voorwaarts,,,,,wo,,,,RSSSF,rsssf:suri67:79,,vitória do M.V.V. de Paramaribo sem placar conhecido (a página diz só quem venceu)
+1967-0020,1967,Desempate do 2º lugar,,,,,M.V.V. de Paramaribo,Voorwaarts,,,,,vit_m,,,,RSSSF,rsssf:suri67:79,,vitória do M.V.V. de Paramaribo sem placar conhecido (a página diz só quem venceu)
 1968-0001,1968,Primeira fase,,,1968-03-06,,Robinhood,M.V.V. de Paramaribo,2,1,,,,,,,RSSSF,rsssf:suri68:33,,
 1968-0002,1968,Primeira fase,,,1968-03-17,,Robinhood,Paramount,4,0,,,,,,,RSSSF,rsssf:suri68:35,,
 1968-0003,1968,Primeira fase,,,1968-03-20,,Transvaal de Paramaribo,Sonny Boys,3,0,,,,,,,RSSSF,rsssf:suri68:37,,
@@ -844,7 +844,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1969-0028,1969,Segunda fase,,,1969-09-03,,Transvaal de Paramaribo,Funmakers,0,1,,,,,,,RSSSF,rsssf:suri69:117,,
 1969-0029,1969,Segunda fase,,,1969-09-07,,Robinhood,M.V.V. de Paramaribo,0,0,,,,,,,RSSSF,rsssf:suri69:119,,
 1969-0030,1969,Segunda fase,,,1969-09-14,,Transvaal de Paramaribo,Robinhood,3,2,,,,,,,RSSSF,rsssf:suri69:121,,
-1969-0031,1969,Segunda fase,,,1969-09-28,,Sonny Boys,Funmakers,,,,,wo,,,,RSSSF,rsssf:suri69:133,,vitória do Sonny Boys sem placar conhecido (a página diz só quem venceu)
+1969-0031,1969,Segunda fase,,,1969-09-28,,Sonny Boys,Funmakers,,,,,vit_m,,,,RSSSF,rsssf:suri69:133,,vitória do Sonny Boys sem placar conhecido (a página diz só quem venceu)
 1969-0032,1969,Terceira fase,,,1969-10-12,,Robinhood,M.V.V. de Paramaribo,1,2,,,,,,,RSSSF,rsssf:suri69:142,,
 1969-0033,1969,Terceira fase,,,1969-10-15,,Transvaal de Paramaribo,Sonny Boys,7,2,,,,,,,RSSSF,rsssf:suri69:144,,
 1969-0034,1969,Terceira fase,,,1969-10-21,,Transvaal de Paramaribo,M.V.V. de Paramaribo,4,1,,,,,,,RSSSF,rsssf:suri69:146,,
@@ -933,16 +933,16 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1974-0001,1974,Primeira fase,,,1974-04-21,,Jai Hind,Indramaju,3,2,,,,,,,RSSSF,rsssf:suri74:45,,
 1974-0002,1974,Primeira fase,,,1974-04-24,,Shanti Del,Voorwaarts,3,1,,,,,,,RSSSF,rsssf:suri74:47,,
 1974-0003,1974,Primeira fase,,,1974-04-26,,Tuna,P.V.V.,3,2,,,,,,,RSSSF,rsssf:suri74:49,,
-1974-0004,1974,Primeira fase,,,1974-04-28,,Transvaal de Paramaribo,Leo Victor,,,,,wo,,,,RSSSF,rsssf:suri74:51,,vitória do Transvaal de Paramaribo sem placar conhecido (a página diz só quem venceu)
+1974-0004,1974,Primeira fase,,,1974-04-28,,Transvaal de Paramaribo,Leo Victor,,,,,vit_m,,,,RSSSF,rsssf:suri74:51,,vitória do Transvaal de Paramaribo sem placar conhecido (a página diz só quem venceu)
 1974-0005,1974,Primeira fase,,,1974-05-01,,Robinhood,M.V.V. de Paramaribo,4,0,,,,,,,RSSSF,rsssf:suri74:53,,
 1974-0006,1974,Primeira fase,,,1974-05-05,,Jai Hind,Voorwaarts,1,4,,,,,,,RSSSF,rsssf:suri74:55,,
 1974-0007,1974,Primeira fase,,,1974-05-08,,Shanti Del,Indramaju,2,0,,,,,,,RSSSF,rsssf:suri74:57,,
 1974-0008,1974,Primeira fase,,,1974-05-10,,Transvaal de Paramaribo,P.V.V.,4,2,,,,,,,RSSSF,rsssf:suri74:59,,
 1974-0009,1974,Primeira fase,,,1974-05-12,,Tuna,Leo Victor,1,1,,,,,,,RSSSF,rsssf:suri74:61,,
-1974-0010,1974,Primeira fase,,,1974-05-15,,Voorwaarts,M.V.V. de Paramaribo,,,,,wo,,,,RSSSF,rsssf:suri74:63,,vitória do Voorwaarts sem placar conhecido (a página diz só quem venceu)
+1974-0010,1974,Primeira fase,,,1974-05-15,,Voorwaarts,M.V.V. de Paramaribo,,,,,vit_m,,,,RSSSF,rsssf:suri74:63,,vitória do Voorwaarts sem placar conhecido (a página diz só quem venceu)
 1974-0011,1974,Primeira fase,,,1974-05-17,,Robinhood,Jai Hind,5,0,,,,,,,RSSSF,rsssf:suri74:65,,
 1974-0012,1974,Primeira fase,,,1974-05-23,,Indramaju,M.V.V. de Paramaribo,4,1,,,,,,,RSSSF,rsssf:suri74:67,,
-1974-0013,1974,Primeira fase,,,1974-05-29,,P.V.V.,Shanti Del,,,,,wo,,,,RSSSF,rsssf:suri74:69,,vitória do Shanti Del sem placar conhecido (a página diz só quem venceu)
+1974-0013,1974,Primeira fase,,,1974-05-29,,P.V.V.,Shanti Del,,,,,vit_v,,,,RSSSF,rsssf:suri74:69,,vitória do Shanti Del sem placar conhecido (a página diz só quem venceu)
 1974-0014,1974,Primeira fase,,,1974-05-31,,Voorwaarts,Tuna,,,,,emp,,,,RSSSF,rsssf:suri74:71,,empate sem placar conhecido (a página diz só drw)
 1974-0015,1974,Primeira fase,,,1974-06-02,,Transvaal de Paramaribo,Jai Hind,2,1,,,,,,,RSSSF,rsssf:suri74:73,,
 1974-0016,1974,Primeira fase,,,1974-06-05,,Robinhood,Leo Victor,1,1,,,,,,,RSSSF,rsssf:suri74:75,,
@@ -960,25 +960,25 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1974-0028,1974,Primeira fase,,,1974-07-10,,Leo Victor,Indramaju,8,1,,,,,,,RSSSF,rsssf:suri74:99,,
 1974-0029,1974,Primeira fase,,,1974-07-12,,Robinhood,Voorwaarts,4,2,,,,,,,RSSSF,rsssf:suri74:101,,
 1974-0030,1974,Primeira fase,,,1974-07-14,,Jai Hind,Shanti Del,4,0,,,,,,,RSSSF,rsssf:suri74:103,,
-1974-0031,1974,Primeira fase,,,1974-07-17,,M.V.V. de Paramaribo,Leo Victor,,,,,wo,,,,RSSSF,rsssf:suri74:105,,vitória do Leo Victor sem placar conhecido (a página diz só quem venceu)
+1974-0031,1974,Primeira fase,,,1974-07-17,,M.V.V. de Paramaribo,Leo Victor,,,,,vit_v,,,,RSSSF,rsssf:suri74:105,,vitória do Leo Victor sem placar conhecido (a página diz só quem venceu)
 1974-0032,1974,Primeira fase,,,1974-07-19,,Transvaal de Paramaribo,Indramaju,2,0,,,,,,,RSSSF,rsssf:suri74:107,,
 1974-0033,1974,Primeira fase,,,1974-07-21,,P.V.V.,Voorwaarts,,,,,abd,,,,RSSSF,rsssf:suri74:109,,abandonado ou suspenso; não vale na tabela; abandoned at 1-0 in 50 due to heavy rain; result may have stood
 1974-0034,1974,Primeira fase,,,1974-07-24,,Tuna,M.V.V. de Paramaribo,6,3,,,,,,,RSSSF,rsssf:suri74:111,,
 1974-0035,1974,Primeira fase,,,1974-07-26,,Robinhood,Indramaju,9,0,,,,,,,RSSSF,rsssf:suri74:113,,
-1974-0036,1974,Primeira fase,,,1974-07-31,,P.V.V.,Jai Hind,,,,,wo,,,,RSSSF,rsssf:suri74:115,,vitória do Jai Hind sem placar conhecido (a página diz só quem venceu)
-1974-0037,1974,Primeira fase,,,1974-08-02,,Tuna,Shanti Del,,,,,wo,,,,RSSSF,rsssf:suri74:117,,vitória do Tuna sem placar conhecido (a página diz só quem venceu)
+1974-0036,1974,Primeira fase,,,1974-07-31,,P.V.V.,Jai Hind,,,,,vit_v,,,,RSSSF,rsssf:suri74:115,,vitória do Jai Hind sem placar conhecido (a página diz só quem venceu)
+1974-0037,1974,Primeira fase,,,1974-08-02,,Tuna,Shanti Del,,,,,vit_m,,,,RSSSF,rsssf:suri74:117,,vitória do Tuna sem placar conhecido (a página diz só quem venceu)
 1974-0038,1974,Primeira fase,,,1974-08-07,,Leo Victor,Voorwaarts,3,2,,,,,,,RSSSF,rsssf:suri74:119,,
 1974-0039,1974,Primeira fase,,,1974-08-09,,Transvaal de Paramaribo,M.V.V. de Paramaribo,2,2,,,,,,,RSSSF,rsssf:suri74:121,,
 1974-0040,1974,Primeira fase,,,1974-08-11,,Jai Hind,Tuna,0,5,,,,,,,RSSSF,rsssf:suri74:123,,
-1974-0041,1974,Primeira fase,,,,,Indramaju,P.V.V.,,,,,wo,,,,RSSSF,rsssf:suri74:125,,vitória do Indramaju sem placar conhecido (a página diz só quem venceu)
-1974-0042,1974,Primeira fase,,,,,Jai Hind,M.V.V. de Paramaribo,,,,,wo,,,,RSSSF,rsssf:suri74:126,,vitória do Jai Hind sem placar conhecido (a página diz só quem venceu)
+1974-0041,1974,Primeira fase,,,,,Indramaju,P.V.V.,,,,,vit_m,,,,RSSSF,rsssf:suri74:125,,vitória do Indramaju sem placar conhecido (a página diz só quem venceu)
+1974-0042,1974,Primeira fase,,,,,Jai Hind,M.V.V. de Paramaribo,,,,,vit_m,,,,RSSSF,rsssf:suri74:126,,vitória do Jai Hind sem placar conhecido (a página diz só quem venceu)
 1974-0043,1974,Primeira fase,,,,,M.V.V. de Paramaribo,Shanti Del,,,,,emp,,,,RSSSF,rsssf:suri74:127,,empate sem placar conhecido (a página diz só drw)
 1974-0044,1974,Primeira fase,,,1974-08-16,,Leo Victor,P.V.V.,0,0,,,,,,,RSSSF,rsssf:suri74:145,,
 1974-0045,1974,Primeira fase,,,1974-08-18,,Robinhood,Transvaal de Paramaribo,1,2,,,,,,,RSSSF,rsssf:suri74:147,,
-1974-0046,1974,Primeira fase,,,1974-08-28,,Jai Hind,Indramaju,,,,,wo,,,,RSSSF,rsssf:suri74:165,,vitória do Jai Hind sem placar conhecido (a página diz só quem venceu)
+1974-0046,1974,Primeira fase,,,1974-08-28,,Jai Hind,Indramaju,,,,,vit_m,,,,RSSSF,rsssf:suri74:165,,vitória do Jai Hind sem placar conhecido (a página diz só quem venceu)
 1974-0047,1974,Primeira fase,,,1974-08-30,,Voorwaarts,Shanti Del,2,3,,,,,,,RSSSF,rsssf:suri74:167,,
 1974-0048,1974,Primeira fase,,,1974-09-01,,Robinhood,M.V.V. de Paramaribo,3,0,,,,,,,RSSSF,rsssf:suri74:169,,
-1974-0049,1974,Primeira fase,,,1974-09-04,,Tuna,P.V.V.,,,,,wo,,,,RSSSF,rsssf:suri74:171,,vitória do Tuna sem placar conhecido (a página diz só quem venceu)
+1974-0049,1974,Primeira fase,,,1974-09-04,,Tuna,P.V.V.,,,,,vit_m,,,,RSSSF,rsssf:suri74:171,,vitória do Tuna sem placar conhecido (a página diz só quem venceu)
 1974-0050,1974,Primeira fase,,,1974-09-06,,Transvaal de Paramaribo,Leo Victor,2,1,,,,,,,RSSSF,rsssf:suri74:173,,
 1974-0051,1974,Primeira fase,,,1974-09-08,,Jai Hind,Voorwaarts,2,1,,,,,,,RSSSF,rsssf:suri74:175,,
 1974-0052,1974,Primeira fase,,,1974-09-11,,Indramaju,Shanti Del,1,0,,,,,,,RSSSF,rsssf:suri74:177,,
@@ -999,9 +999,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1974-0067,1974,Primeira fase,,,1974-10-30,,Voorwaarts,P.V.V.,1,0,,,,,,,RSSSF,rsssf:suri74:207,,
 1974-0068,1974,Primeira fase,,,,,M.V.V. de Paramaribo,Indramaju,,,,,emp,,,,RSSSF,rsssf:suri74:209,,empate sem placar conhecido (a página diz só drw)
 1974-0069,1974,Primeira fase,,,,,M.V.V. de Paramaribo,Leo Victor,,,,,emp,,,,RSSSF,rsssf:suri74:210,,empate sem placar conhecido (a página diz só drw)
-1974-0070,1974,Primeira fase,,,,,Voorwaarts,Indramaju,,,,,wo,,,,RSSSF,rsssf:suri74:211,,vitória do Voorwaarts sem placar conhecido (a página diz só quem venceu)
-1974-0071,1974,Primeira fase,,,,,Tuna,Jai Hind,,,,,wo,,,,RSSSF,rsssf:suri74:212,,vitória do Tuna sem placar conhecido (a página diz só quem venceu)
-1974-0072,1974,Primeira fase,,,,,Transvaal de Paramaribo,P.V.V.,,,,,wo,,,,RSSSF,rsssf:suri74:213,,vitória do Transvaal de Paramaribo sem placar conhecido (a página diz só quem venceu)
+1974-0070,1974,Primeira fase,,,,,Voorwaarts,Indramaju,,,,,vit_m,,,,RSSSF,rsssf:suri74:211,,vitória do Voorwaarts sem placar conhecido (a página diz só quem venceu)
+1974-0071,1974,Primeira fase,,,,,Tuna,Jai Hind,,,,,vit_m,,,,RSSSF,rsssf:suri74:212,,vitória do Tuna sem placar conhecido (a página diz só quem venceu)
+1974-0072,1974,Primeira fase,,,,,Transvaal de Paramaribo,P.V.V.,,,,,vit_m,,,,RSSSF,rsssf:suri74:213,,vitória do Transvaal de Paramaribo sem placar conhecido (a página diz só quem venceu)
 1974-0073,1974,Primeira fase,,,1974-11-01,,Transvaal de Paramaribo,M.V.V. de Paramaribo,1,0,,,,,,,RSSSF,rsssf:suri74:233,,
 1974-0074,1974,Primeira fase,,,1974-11-03,,Leo Victor,Indramaju,2,0,,,,,,,RSSSF,rsssf:suri74:235,,
 1974-0075,1974,Primeira fase,,,1974-11-06,,Jai Hind,Shanti Del,1,0,,,,,,,RSSSF,rsssf:suri74:237,,
@@ -1024,7 +1024,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1974-0092,1974,Disputa do 3º lugar,,,1974-12-13,,Leo Victor,Tuna,1,0,,,,,,,RSSSF,rsssf:suri74:287,,
 1975-76-0001,1975/76,Fase única,,,1975-03-16,,Robinhood,Leo Victor,2,1,,,,,,,RSSSF,rsssf:suri75:32,,
 1975-76-0002,1975/76,Fase única,,,1975-03-19,,Paloeloe,Voorwaarts,0,1,,,,,,,RSSSF,rsssf:suri75:34,,
-1975-76-0003,1975/76,Fase única,,,1975-03-22,,Jai Hind,Santos de Nickerie,,,,,wo,,,,RSSSF,rsssf:suri75:36,,vitória do Jai Hind sem placar conhecido (a página diz só quem venceu)
+1975-76-0003,1975/76,Fase única,,,1975-03-22,,Jai Hind,Santos de Nickerie,,,,,vit_m,,,,RSSSF,rsssf:suri75:36,,vitória do Jai Hind sem placar conhecido (a página diz só quem venceu)
 1975-76-0004,1975/76,Fase única,,,1975-03-26,,Transvaal de Paramaribo,Tuna,5,1,,,,,,,RSSSF,rsssf:suri75:38,,
 1975-76-0005,1975/76,Fase única,,,,,Shanti Del,Fortuna,0,0,,,,,,,RSSSF,rsssf:suri75:40,,
 1975-76-0006,1975/76,Fase única,,,1975-04-06,,Paloeloe,Leo Victor,4,2,,,,,,,RSSSF,rsssf:suri75:42,,
@@ -1043,7 +1043,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1975-76-0019,1975/76,Fase única,,,1975-05-16,,Leo Victor,Tuna,,,,,emp,,,,RSSSF,rsssf:suri75:68,,empate sem placar conhecido (a página diz só drw)
 1975-76-0020,1975/76,Fase única,,,1975-05-18,,Santos de Nickerie,Shanti Del,0,1,,,,,,,RSSSF,rsssf:suri75:70,,
 1975-76-0021,1975/76,Fase única,,,1975-05-21,,Jai Hind,Transvaal de Paramaribo,1,2,,,,,,,RSSSF,rsssf:suri75:72,,
-1975-76-0022,1975/76,Fase única,,,1975-05-23,,Voorwaarts,Fortuna,,,,,wo,,,,RSSSF,rsssf:suri75:74,,vitória do Voorwaarts sem placar conhecido (a página diz só quem venceu)
+1975-76-0022,1975/76,Fase única,,,1975-05-23,,Voorwaarts,Fortuna,,,,,vit_m,,,,RSSSF,rsssf:suri75:74,,vitória do Voorwaarts sem placar conhecido (a página diz só quem venceu)
 1975-76-0023,1975/76,Fase única,,,1975-05-25,,Robinhood,Tuna,2,0,,,,,,,RSSSF,rsssf:suri75:76,,
 1975-76-0024,1975/76,Fase única,,,1975-05-28,,Paloeloe,Santos de Nickerie,3,2,,,,,,,RSSSF,rsssf:suri75:78,,
 1975-76-0025,1975/76,Fase única,,,1975-05-30,,Jai Hind,Leo Victor,1,4,,,,,,,RSSSF,rsssf:suri75:80,,
@@ -1055,7 +1055,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1975-76-0031,1975/76,Fase única,,,1975-06-13,,Fortuna,Tuna,1,3,,,,,,,RSSSF,rsssf:suri75:92,,
 1975-76-0032,1975/76,Fase única,,,1975-06-15,,Jai Hind,Shanti Del,3,1,,,,,,,RSSSF,rsssf:suri75:94,,
 1975-76-0033,1975/76,Fase única,,,,,Transvaal de Paramaribo,Shanti Del,2,0,,,,,,,RSSSF,rsssf:suri75:96,,
-1975-76-0034,1975/76,Fase única,,,,,Jai Hind,Tuna,,,,,wo,,,,RSSSF,rsssf:suri75:97,,vitória do Jai Hind sem placar conhecido (a página diz só quem venceu)
+1975-76-0034,1975/76,Fase única,,,,,Jai Hind,Tuna,,,,,vit_m,,,,RSSSF,rsssf:suri75:97,,vitória do Jai Hind sem placar conhecido (a página diz só quem venceu)
 1975-76-0035,1975/76,Fase única,,,1975-06-18,,Santos de Nickerie,Robinhood,0,4,,,,,,,RSSSF,rsssf:suri75:114,,
 1975-76-0036,1975/76,Fase única,,,1975-06-20,,Leo Victor,Transvaal de Paramaribo,1,5,,,,,,,RSSSF,rsssf:suri75:116,,
 1975-76-0037,1975/76,Fase única,,,1975-06-22,,Voorwaarts,Tuna,0,2,,,,,,,RSSSF,rsssf:suri75:118,,
@@ -1129,7 +1129,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1977-78-0012,1977/78,Primeira fase,B,,1977-11-18,,M.V.V. de Paramaribo,Santos de Nickerie,3,1,,,,,,,RSSSF,rsssf:suri77:78,,
 1977-78-0013,1977/78,Primeira fase,B,,,,Leo Victor,Transvaal de Paramaribo,2,2,,,,,,,RSSSF,rsssf:suri77:80,,
 1977-78-0014,1977/78,Fase final,,,1978-02-01,,Robinhood,M.V.V. de Paramaribo,4,0,,,,,,,RSSSF,rsssf:suri77:95,,
-1977-78-0015,1977/78,Fase final,,,,,Transvaal de Paramaribo,Voorwaarts,,,,,wo,,,,RSSSF,rsssf:suri77:97,,vitória do Transvaal de Paramaribo sem placar conhecido (a página diz só quem venceu)
+1977-78-0015,1977/78,Fase final,,,,,Transvaal de Paramaribo,Voorwaarts,,,,,vit_m,,,,RSSSF,rsssf:suri77:97,,vitória do Transvaal de Paramaribo sem placar conhecido (a página diz só quem venceu)
 1977-78-0016,1977/78,Fase final,,,1978-02-08,,Voorwaarts,M.V.V. de Paramaribo,1,0,,,,,,,RSSSF,rsssf:suri77:99,,
 1977-78-0017,1977/78,Fase final,,,1978-02-12,,M.V.V. de Paramaribo,Transvaal de Paramaribo,0,0,,,,,,,RSSSF,rsssf:suri77:101,,
 1977-78-0018,1977/78,Fase final,,,1978-02-15,,Robinhood,Transvaal de Paramaribo,1,2,,,,,,,RSSSF,rsssf:suri77:103,,
@@ -1391,7 +1391,6 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1990-91-0007,1990/91,Fase única,,,1991-04-07,,Transvaal de Paramaribo,Robinhood,0,0,4,3,,,,,RSSSF,rsssf:suri90:28,,4-3 pen
 1991-92-0001,1991/92,Fase única,,,1992-01-12,,Transvaal de Paramaribo,Remo de Nickerie,2,2,,,,,,,RSSSF,rsssf:suri91:17,,
 1991-92-0002,1991/92,Fase única,,,1992-01-12,,De Rest,Leo Victor,2,0,,,,,,,RSSSF,rsssf:suri91:18,,
-1991-92-0003,1991/92,Fase única,,,1992-02-09,,Robinhood,Santos de Nickerie,,,,,emp,,,,RSSSF,rsssf:suri91:39,,empate sem placar conhecido (a página diz só drw); 7-8 pen
 1992-93-0001,1992/93,Primeira fase,,,1992-10-04,,Transvaal de Paramaribo,S.N.L.,5,2,,,,,,,RSSSF,rsssf:suri92:15,,
 1992-93-0002,1992/93,Primeira fase,,,1992-10-18,,Leo Victor,Transvaal de Paramaribo,1,0,,,,,,,RSSSF,rsssf:suri92:17,,
 1992-93-0003,1992/93,Desempate do rebaixamento,,,,,Corona Boys,Tuna,2,1,,,,,,,RSSSF,rsssf:suri92:34,,
@@ -2062,10 +2061,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-02-0154,2001/02,Fase única,,25,,,Voorwaarts,HOB,2,0,,,,,,,RSSSF,rsssf:suri01:266,,
 2001-02-0155,2001/02,Fase única,,25,,,Young Rhythm,S.N.L.,2,4,,,,,,,RSSSF,rsssf:suri01:267,played later,
 2001-02-0156,2001/02,Fase única,,25,,,SV Moengotapoe,Inter Moengotapoe,4,2,,,,,,,RSSSF,rsssf:suri01:269,,
-2001-02-0157,2001/02,Fase única,,26,,,HOB,SV Moengotapoe,,,,,wo,,,,RSSSF,rsssf:suri01:272,,vitória do HOB sem placar conhecido (a página diz só quem venceu)
-2001-02-0158,2001/02,Fase única,,26,,,Ricanaumoffo,Leo Victor,,,,,wo,,,,RSSSF,rsssf:suri01:275,,vitória do Leo Victor sem placar conhecido (a página diz só quem venceu)
+2001-02-0157,2001/02,Fase única,,26,,,HOB,SV Moengotapoe,,,,,vit_m,,,,RSSSF,rsssf:suri01:272,,vitória do HOB sem placar conhecido (a página diz só quem venceu)
+2001-02-0158,2001/02,Fase única,,26,,,Ricanaumoffo,Leo Victor,,,,,vit_v,,,,RSSSF,rsssf:suri01:275,,vitória do Leo Victor sem placar conhecido (a página diz só quem venceu)
 2001-02-0159,2001/02,Fase única,,26,,,Royal'95,S.N.L.,1,1,,,,,,,RSSSF,rsssf:suri01:276,,
-2001-02-0160,2001/02,Fase única,,26,,,Transvaal de Paramaribo,FCS Nacional,,,,,wo,,,,RSSSF,rsssf:suri01:277,,vitória do FCS Nacional sem placar conhecido (a página diz só quem venceu)
+2001-02-0160,2001/02,Fase única,,26,,,Transvaal de Paramaribo,FCS Nacional,,,,,vit_v,,,,RSSSF,rsssf:suri01:277,,vitória do FCS Nacional sem placar conhecido (a página diz só quem venceu)
 2001-02-0161,2001/02,Fase única,,26,,,Voorwaarts,Robinhood,1,0,,,,,,,RSSSF,rsssf:suri01:278,,
 2001-02-0162,2001/02,Fase única,,1,,,Jai Hind,Boskamp,2,1,,,,,,,RSSSF,rsssf:suri01:319,,
 2001-02-0163,2001/02,Fase única,,1,,,Super Red Eagles,Cruzeiro de Paramaribo,10,1,,,,,,,RSSSF,rsssf:suri01:320,,
@@ -2629,11 +2628,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-06-0012,2005/06,Primeira fase,,2,2005-10-15,,Walking Bout Company,Takdier Boys,2,3,,,,,,,RSSSF,rsssf:suri06:73,,
 2005-06-0013,2005/06,Primeira fase,,2,2005-10-16,,Transvaal de Paramaribo,Randjiet Boys,4,1,,,,,,,RSSSF,rsssf:suri06:75,,
 2005-06-0014,2005/06,Primeira fase,,2,2005-10-19,,Robinhood,Voorwaarts,4,2,,,,,,,RSSSF,rsssf:suri06:77,,
-2005-06-0015,2005/06,Primeira fase,,3,2005-10-22,,Boma Star,Inter Moengotapoe,,,,,wo,,,,RSSSF,rsssf:suri06:81,,vitória do Inter Moengotapoe sem placar conhecido (a página diz só quem venceu)
-2005-06-0016,2005/06,Primeira fase,,3,2005-10-22,,Boskamp,Randjiet Boys,,,,,wo,,,,RSSSF,rsssf:suri06:82,,vitória do Randjiet Boys sem placar conhecido (a página diz só quem venceu)
-2005-06-0017,2005/06,Primeira fase,,3,2005-10-22,,FCS Nacional,Transvaal de Paramaribo,,,,,wo,,,,RSSSF,rsssf:suri06:83,,vitória do FCS Nacional sem placar conhecido (a página diz só quem venceu)
+2005-06-0015,2005/06,Primeira fase,,3,2005-10-22,,Boma Star,Inter Moengotapoe,,,,,vit_v,,,,RSSSF,rsssf:suri06:81,,vitória do Inter Moengotapoe sem placar conhecido (a página diz só quem venceu)
+2005-06-0016,2005/06,Primeira fase,,3,2005-10-22,,Boskamp,Randjiet Boys,,,,,vit_v,,,,RSSSF,rsssf:suri06:82,,vitória do Randjiet Boys sem placar conhecido (a página diz só quem venceu)
+2005-06-0017,2005/06,Primeira fase,,3,2005-10-22,,FCS Nacional,Transvaal de Paramaribo,,,,,vit_m,,,,RSSSF,rsssf:suri06:83,,vitória do FCS Nacional sem placar conhecido (a página diz só quem venceu)
 2005-06-0018,2005/06,Primeira fase,,3,2005-10-22,,Super Red Eagles,Walking Bout Company,0,3,,,,,,,RSSSF,rsssf:suri06:84,,
-2005-06-0019,2005/06,Primeira fase,,3,2005-10-23,,Voorwaarts,Takdier Boys,,,,,wo,,,,RSSSF,rsssf:suri06:86,,vitória do Voorwaarts sem placar conhecido (a página diz só quem venceu)
+2005-06-0019,2005/06,Primeira fase,,3,2005-10-23,,Voorwaarts,Takdier Boys,,,,,vit_m,,,,RSSSF,rsssf:suri06:86,,vitória do Voorwaarts sem placar conhecido (a página diz só quem venceu)
 2005-06-0020,2005/06,Primeira fase,,3,2005-10-23,,Cosmos de Paramaribo,Robinhood,2,4,,,,,,,RSSSF,rsssf:suri06:87,,
 2005-06-0021,2005/06,Primeira fase,,3,2005-10-26,,Leo Victor,Royal'95,2,2,,,,,,,RSSSF,rsssf:suri06:89,,
 2005-06-0022,2005/06,Primeira fase,,4,2005-10-28,,Randjiet Boys,Boma Star,3,2,,,,,,,RSSSF,rsssf:suri06:93,,
@@ -2650,7 +2649,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-06-0033,2005/06,Primeira fase,,5,2005-11-05,,Walking Bout Company,Voorwaarts,1,0,,,,,,,RSSSF,rsssf:suri06:111,,
 2005-06-0034,2005/06,Primeira fase,,5,2005-11-06,,Royal'95,Robinhood,0,1,,,,,,,RSSSF,rsssf:suri06:113,,
 2005-06-0035,2005/06,Primeira fase,,5,2005-11-06,,Super Red Eagles,Randjiet Boys,0,0,,,,,,,RSSSF,rsssf:suri06:114,,
-2005-06-0036,2005/06,Primeira fase,,6,2005-11-11,,Leo Victor,Boma Star,,,,,wo,,,,RSSSF,rsssf:suri06:118,,vitória do Leo Victor sem placar conhecido (a página diz só quem venceu)
+2005-06-0036,2005/06,Primeira fase,,6,2005-11-11,,Leo Victor,Boma Star,,,,,vit_m,,,,RSSSF,rsssf:suri06:118,,vitória do Leo Victor sem placar conhecido (a página diz só quem venceu)
 2005-06-0037,2005/06,Primeira fase,,6,2005-11-12,,Boskamp,Walking Bout Company,1,3,,,,,,,RSSSF,rsssf:suri06:120,,
 2005-06-0038,2005/06,Primeira fase,,6,2005-11-12,,FCS Nacional,Super Red Eagles,5,1,,,,,,,RSSSF,rsssf:suri06:121,,
 2005-06-0039,2005/06,Primeira fase,,6,2005-11-12,,Voorwaarts,Inter Moengotapoe,1,3,,,,,,,RSSSF,rsssf:suri06:122,,
@@ -2666,7 +2665,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-06-0049,2005/06,Primeira fase,,7,2005-11-20,,Takdier Boys,Boskamp,0,1,,,,,,,RSSSF,rsssf:suri06:139,,
 2005-06-0050,2005/06,Primeira fase,,8,2005-11-23,,Walking Bout Company,Transvaal de Paramaribo,4,0,,,,,,,RSSSF,rsssf:suri06:143,,
 2005-06-0051,2005/06,Primeira fase,,8,2005-11-26,,Boskamp,Cosmos de Paramaribo,,,,,emp,,,,RSSSF,rsssf:suri06:145,,empate sem placar conhecido (a página diz só drw); 2-2?
-2005-06-0052,2005/06,Primeira fase,,8,2005-11-26,,Inter Moengotapoe,FCS Nacional,,,,,wo,,,,RSSSF,rsssf:suri06:146,,vitória do Inter Moengotapoe sem placar conhecido (a página diz só quem venceu)
+2005-06-0052,2005/06,Primeira fase,,8,2005-11-26,,Inter Moengotapoe,FCS Nacional,,,,,vit_m,,,,RSSSF,rsssf:suri06:146,,vitória do Inter Moengotapoe sem placar conhecido (a página diz só quem venceu)
 2005-06-0053,2005/06,Primeira fase,,8,2005-11-26,,Takdier Boys,Leo Victor,,,,,emp,,,,RSSSF,rsssf:suri06:147,,empate sem placar conhecido (a página diz só drw); 1-1?
 2005-06-0054,2005/06,Primeira fase,,8,2005-11-26,,Voorwaarts,Royal'95,1,0,,,,,,,RSSSF,rsssf:suri06:148,,
 2005-06-0055,2005/06,Primeira fase,,8,2005-11-27,,Super Red Eagles,Boma Star,2,0,,,,,,,RSSSF,rsssf:suri06:150,,
@@ -2674,9 +2673,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-06-0057,2005/06,Primeira fase,,9,2005-12-02,,Leo Victor,Super Red Eagles,3,4,,,,,,,RSSSF,rsssf:suri06:156,,
 2005-06-0058,2005/06,Primeira fase,,9,2005-12-02,,Royal'95,Boma Star,4,1,,,,,,,RSSSF,rsssf:suri06:157,,
 2005-06-0059,2005/06,Primeira fase,,9,2005-12-03,,Cosmos de Paramaribo,Walking Bout Company,2,3,,,,,,,RSSSF,rsssf:suri06:159,,
-2005-06-0060,2005/06,Primeira fase,,9,2005-12-03,,FCS Nacional,Takdier Boys,,,,,wo,,,,RSSSF,rsssf:suri06:160,,vitória do FCS Nacional sem placar conhecido (a página diz só quem venceu)
-2005-06-0061,2005/06,Primeira fase,,9,2005-12-03,,Transvaal de Paramaribo,Boskamp,,,,,wo,,,,RSSSF,rsssf:suri06:161,,vitória do Transvaal de Paramaribo sem placar conhecido (a página diz só quem venceu)
-2005-06-0062,2005/06,Primeira fase,,9,2005-12-04,,Randjiet Boys,Voorwaarts,,,,,wo,,,,RSSSF,rsssf:suri06:163,,vitória do Voorwaarts sem placar conhecido (a página diz só quem venceu)
+2005-06-0060,2005/06,Primeira fase,,9,2005-12-03,,FCS Nacional,Takdier Boys,,,,,vit_m,,,,RSSSF,rsssf:suri06:160,,vitória do FCS Nacional sem placar conhecido (a página diz só quem venceu)
+2005-06-0061,2005/06,Primeira fase,,9,2005-12-03,,Transvaal de Paramaribo,Boskamp,,,,,vit_m,,,,RSSSF,rsssf:suri06:161,,vitória do Transvaal de Paramaribo sem placar conhecido (a página diz só quem venceu)
+2005-06-0062,2005/06,Primeira fase,,9,2005-12-04,,Randjiet Boys,Voorwaarts,,,,,vit_v,,,,RSSSF,rsssf:suri06:163,,vitória do Voorwaarts sem placar conhecido (a página diz só quem venceu)
 2005-06-0063,2005/06,Primeira fase,,9,2005-12-04,,Robinhood,Inter Moengotapoe,2,2,,,,,,,RSSSF,rsssf:suri06:164,,
 2005-06-0064,2005/06,Primeira fase,,10,2005-12-09,,Cosmos de Paramaribo,Super Red Eagles,1,3,,,,,,,RSSSF,rsssf:suri06:168,,
 2005-06-0065,2005/06,Primeira fase,,10,2005-12-10,,Boma Star,FCS Nacional,0,6,,,,,,,RSSSF,rsssf:suri06:170,,
@@ -4223,7 +4222,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2019-20-0032,2019/20,Fase única,,5,2020-01-25,,Santos de Nickerie,Robinhood,2,3,,,,,,,RSSSF,rsssf:suri2020:101,,
 2019-20-0033,2019/20,Fase única,,5,2020-01-26,,ACoconut,West United,2,2,,,,,,,RSSSF,rsssf:suri2020:103,,
 2019-20-0034,2019/20,Fase única,,5,2020-01-26,,S.N.L.,Bintang Lahir,0,2,,,,,,,RSSSF,rsssf:suri2020:104,,
-2019-20-0035,2019/20,Fase única,,5,2020-03-11,,Leo Victor,Inter Moengotapoe,3,4,,,,,,,RSSSF,rsssf:suri2020:106,,not played
+2019-20-0035,2019/20,Fase única,,5,2020-03-11,,Leo Victor,Inter Moengotapoe,3,4,,,,,,,RSSSF,rsssf:suri2020:106,,
 2019-20-0036,2019/20,Fase única,,6,2020-01-29,,S.N.L.,P.V.V.,2,1,,,,,,,RSSSF,rsssf:suri2020:112,,
 2019-20-0037,2019/20,Fase única,,6,2020-01-31,,Leo Victor,Notch,3,4,,,,,,,RSSSF,rsssf:suri2020:114,,
 2019-20-0038,2019/20,Fase única,,6,2020-02-01,,Inter Moengotapoe,Voorwaarts,1,1,,,,,,,RSSSF,rsssf:suri2020:116,,
@@ -4266,7 +4265,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2019-20-0075,2019/20,Fase única,,11,2020-03-07,,Broki,ACoconut,,,,,abd,,,,RSSSF,rsssf:suri2020:183,,abandonado ou suspenso; não vale na tabela; abandoned at 2-0 in 70
 2019-20-0076,2019/20,Fase única,,11,2020-03-07,,Santos de Nickerie,Transvaal de Paramaribo,3,5,,,,,,,RSSSF,rsssf:suri2020:184,,
 2019-20-0077,2019/20,Fase única,,11,2020-03-08,,Notch,Bintang Lahir,3,2,,,,,,,RSSSF,rsssf:suri2020:186,,
-2019-20-0078,2019/20,Fase única,,12,2020-03-13,,S.N.L.,Notch,2,3,,,,,,,RSSSF,rsssf:suri2020:190,,not played
+2019-20-0078,2019/20,Fase única,,12,2020-03-13,,S.N.L.,Notch,2,3,,,,,,,RSSSF,rsssf:suri2020:190,,
 2022-0001,2022,Fase única,,1,2022-02-25,,Broki,Inter Moengotapoe,1,4,,,,,,,RSSSF,rsssf:suri2022:41,,
 2022-0002,2022,Fase única,,1,2022-02-26,,Transvaal de Paramaribo,Santos de Nickerie,3,2,,,,,,,RSSSF,rsssf:suri2022:45,,
 2022-0003,2022,Fase única,,1,2022-02-26,,Leo Victor,Bintang Lahir,6,2,,,,,,,RSSSF,rsssf:suri2022:48,,

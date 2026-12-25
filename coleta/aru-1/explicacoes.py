@@ -210,6 +210,12 @@ EXPLICACOES: dict[str, list[str]] = {
 # rebaixados na repescagem com a 2ª divisão ("Promotion/Relegation Playoff", Silver League), que a tabela marca só como
 # "Relegation Playoff" (ARU1-001); nenhum deles joga a edição seguinte
 REBAIXADOS_OUTRAS_FONTES: dict[str, tuple[str, str] | list[tuple[str, str]]] = {
+    # RC5-184: a página de 2005/06 não fala em rebaixamento nem tem a linha de corte, mas a de 2006/07 (aruba07, "Second Level
+    # 2006/07, Division Uno") tem os dois na 2ª divisão, e a 1ª de 2006/07 tem 10 clubes sem eles
+    "2005/06": [("Sportboys", "a RSSSF põe o clube na Division Uno de 2006/07 (aruba07: \"4.SV Sportboys 17 7 4 6 28-25 25\"); "
+                              "a página de 2005/06 não fala em rebaixamento"),
+                ("Estudiantes", "a RSSSF põe o clube na Division Uno de 2006/07 (aruba07: \"2.SV Estudiantes 17 13 2 2 45-22 41\"); "
+                                "a página de 2005/06 não fala em rebaixamento")],
     "2009/10": [("Brazil Juniors", "rebaixado na repescagem com a 2ª divisão (RSSSF aruba2010: \"SV Brazil Juniors and SV Sportboys "
                                    "were both relegated from Division di Honor to Division Uno\")"),
                 ("Sportboys", "rebaixado na repescagem com a 2ª divisão (RSSSF aruba2010: \"SV Brazil Juniors and SV Sportboys were "

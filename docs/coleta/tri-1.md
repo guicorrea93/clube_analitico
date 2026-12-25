@@ -106,7 +106,7 @@ Gerado por `python coleta/tri-1/importar.py`. Pacote em `data/coleta/tri-1/pacot
 | 2000 | 8 | 0 (0) | 0 | 0 | 0 / 0 | W Connection | RSSSF (trin00) |
 | 2001 | 8 | 0 (0) | 0 | 0 | 0 / 0 | W Connection | RSSSF (trin01) |
 | 2002 | 8 | 112 (112) | 378 | 0 | 1 / 0 | San Juan Jabloteh | RSSSF (trin02) |
-| 2003 | 10 | 176 (180) | 593 | 1 | 0 / 1 | San Juan Jabloteh | RSSSF (trin03) |
+| 2003 | 10 | 176 (180) | 593 | 0 | 0 / 1 | San Juan Jabloteh | RSSSF (trin03) |
 | 2004 | 8 | 99 (99) | 398 | 0 | 2 / 0 | North East Stars | RSSSF (trin04 + jogos da fase final) |
 | 2005 | 7 | 78 (93) | 258 | 0 | 3 / 0 | W Connection | RSSSF (trin05) |
 | 2006 | 10 | 150 (150) | 422 | 0 | 2 / 1 | Joe Public | RSSSF (trin06 + jogos da fase final) |

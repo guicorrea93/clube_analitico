@@ -129,16 +129,16 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1949-0001,1949,Primeira fase,Nord,,,,US Robert,Assaut,2,0,,,,,,,RSSSF,rsssf:martinpre61:629,,
 1949-0002,1949,Primeira fase,Nord,,,,La Gauloise de Trinité,Samaritaine,6,0,,,,,,,RSSSF,rsssf:martinpre61:630,,
 1949-0003,1949,Primeira fase,Nord,,,,La Gauloise de Trinité,US Robert,2,1,,,,,,,RSSSF,rsssf:martinpre61:631,,
-1949-0004,1949,Primeira fase,Nord,,,,CS Case-Pilote,Renouveau,,,,,wo,,,,RSSSF,rsssf:martinpre61:632,,vitória do CS Case-Pilote sem placar conhecido (a página diz só quem venceu)
-1949-0005,1949,Primeira fase,Nord,,,,CS Case-Pilote,Rapid Club Lorrain,,,,,wo,,,,RSSSF,rsssf:martinpre61:633,,vitória do CS Case-Pilote sem placar conhecido (a página diz só quem venceu)
-1949-0006,1949,Primeira fase,Nord,,,,CS Case-Pilote,Samaritaine,,,,,wo,,,,RSSSF,rsssf:martinpre61:634,,vitória do CS Case-Pilote sem placar conhecido (a página diz só quem venceu)
-1949-0007,1949,Primeira fase,Nord,,,,CS Case-Pilote,US Robert,,,,,wo,,,,RSSSF,rsssf:martinpre61:635,,vitória do CS Case-Pilote sem placar conhecido (a página diz só quem venceu)
-1949-0008,1949,Primeira fase,Nord,,,,CS Case-Pilote,Essor-Préchotain,,,,,wo,,,,RSSSF,rsssf:martinpre61:636,,vitória do CS Case-Pilote sem placar conhecido (a página diz só quem venceu)
+1949-0004,1949,Primeira fase,Nord,,,,CS Case-Pilote,Renouveau,,,,,vit_m,,,,RSSSF,rsssf:martinpre61:632,,vitória do CS Case-Pilote sem placar conhecido (a página diz só quem venceu)
+1949-0005,1949,Primeira fase,Nord,,,,CS Case-Pilote,Rapid Club Lorrain,,,,,vit_m,,,,RSSSF,rsssf:martinpre61:633,,vitória do CS Case-Pilote sem placar conhecido (a página diz só quem venceu)
+1949-0006,1949,Primeira fase,Nord,,,,CS Case-Pilote,Samaritaine,,,,,vit_m,,,,RSSSF,rsssf:martinpre61:634,,vitória do CS Case-Pilote sem placar conhecido (a página diz só quem venceu)
+1949-0007,1949,Primeira fase,Nord,,,,CS Case-Pilote,US Robert,,,,,vit_m,,,,RSSSF,rsssf:martinpre61:635,,vitória do CS Case-Pilote sem placar conhecido (a página diz só quem venceu)
+1949-0008,1949,Primeira fase,Nord,,,,CS Case-Pilote,Essor-Préchotain,,,,,vit_m,,,,RSSSF,rsssf:martinpre61:636,,vitória do CS Case-Pilote sem placar conhecido (a página diz só quem venceu)
 1949-0009,1949,Primeira fase,Nord,,,,CS Case-Pilote,Assaut,1,1,,,,,,,RSSSF,rsssf:martinpre61:637,,
 1949-0010,1949,Primeira fase,Nord,,,,La Gauloise de Trinité,CS Case-Pilote,3,1,,,,,,,RSSSF,rsssf:martinpre61:638,,
 1949-0011,1949,Primeira fase,Sud,,,,Olympique (Martinica),Stade Spiritain,1,0,,,,,,,RSSSF,rsssf:martinpre61:642,,
 1949-0012,1949,Primeira fase,Sud,,,,Olympique (Martinica),Club Franciscain,6,1,,,,,,,RSSSF,rsssf:martinpre61:643,,
-1949-0013,1949,Primeira fase,Sud,,,,Club Franciscain,Stade Franciscain,,,,,wo,,,,RSSSF,rsssf:martinpre61:644,,vitória do Club Franciscain sem placar conhecido (a página diz só quem venceu)
+1949-0013,1949,Primeira fase,Sud,,,,Club Franciscain,Stade Franciscain,,,,,vit_m,,,,RSSSF,rsssf:martinpre61:644,,vitória do Club Franciscain sem placar conhecido (a página diz só quem venceu)
 1949-0014,1949,Primeira fase,Centre,,,,Good Luck,CAST,1,0,,,,,,,RSSSF,rsssf:martinpre61:648,,
 1949-0015,1949,Primeira fase,Centre,,,,Golden Star (Martinica),Intrépide,3,1,,,,,,,RSSSF,rsssf:martinpre61:649,,
 1949-0016,1949,Primeira fase,Centre,,,,Racing Club (Martinica),Club Colonial,1,2,,,,,,,RSSSF,rsssf:martinpre61:650,,
@@ -178,13 +178,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1952-53-0001,1952/53,Fase única,,,,,Golden Star (Martinica),Stade Spiritain,5,1,,,,,,,RSSSF,rsssf:martinpre61:769,,
 1952-53-0002,1952/53,Fase única,,,,,Good Luck,Golden Star (Martinica),2,5,,,,,,,RSSSF,rsssf:martinpre61:770,,
 1952-53-0003,1952/53,Fase única,,,,,Golden Star (Martinica),Intrépide,4,1,,,,,,,RSSSF,rsssf:martinpre61:771,,
-1952-53-0004,1952/53,Fase única,,,,,La Gauloise de Trinité,Club Colonial,,,,,wo,,,,RSSSF,rsssf:martinpre61:772,,vitória do La Gauloise de Trinité sem placar conhecido (a página diz só quem venceu)
+1952-53-0004,1952/53,Fase única,,,,,La Gauloise de Trinité,Club Colonial,,,,,vit_m,,,,RSSSF,rsssf:martinpre61:772,,vitória do La Gauloise de Trinité sem placar conhecido (a página diz só quem venceu)
 1952-53-0005,1952/53,Fase única,,,,,La Gauloise de Trinité,Racing Club (Martinica),4,0,,,,,,,RSSSF,rsssf:martinpre61:773,,
 1952-53-0006,1952/53,Fase única,,,,,La Gauloise de Trinité,Olympique (Martinica),7,1,,,,,,,RSSSF,rsssf:martinpre61:774,,
 1952-53-0007,1952/53,Fase única,,,,,La Gauloise de Trinité,Golden Star (Martinica),0,1,,,,,,,RSSSF,rsssf:martinpre61:775,,
 1952-53-0008,1952/53,Fase única,,,,,Golden Star (Martinica),Olympique (Martinica),7,0,,,,,,,RSSSF,rsssf:martinpre61:776,,
-1952-53-0009,1952/53,Fase única,,,,,Golden Star (Martinica),Racing Club (Martinica),,,,,wo,,,,RSSSF,rsssf:martinpre61:777,,vitória do Golden Star (Martinica) sem placar conhecido (a página diz só quem venceu)
-1952-53-0010,1952/53,Fase única,,,,,Golden Star (Martinica),Club Colonial,,,,,wo,,,,RSSSF,rsssf:martinpre61:778,,vitória do Golden Star (Martinica) sem placar conhecido (a página diz só quem venceu)
+1952-53-0009,1952/53,Fase única,,,,,Golden Star (Martinica),Racing Club (Martinica),,,,,vit_m,,,,RSSSF,rsssf:martinpre61:777,,vitória do Golden Star (Martinica) sem placar conhecido (a página diz só quem venceu)
+1952-53-0010,1952/53,Fase única,,,,,Golden Star (Martinica),Club Colonial,,,,,vit_m,,,,RSSSF,rsssf:martinpre61:778,,vitória do Golden Star (Martinica) sem placar conhecido (a página diz só quem venceu)
 1952-53-0011,1952/53,Fase única,,,,,Stade Spiritain,Golden Star (Martinica),1,4,,,,,,,RSSSF,rsssf:martinpre61:786,,
 1952-53-0012,1952/53,Fase única,,,,,Intrépide,Golden Star (Martinica),2,2,,,,,,,RSSSF,rsssf:martinpre61:787,,
 1952-53-0013,1952/53,Fase única,,,,,Club Colonial,Golden Star (Martinica),0,0,,,,,,,RSSSF,rsssf:martinpre61:788,,
@@ -639,7 +639,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-01-0007,2000/01,Fase única,,2,,,Aiglon du Lamentin,Santana (Martinica),0,1,,,,,,,RSSSF,rsssf:martin01:43,,
 2000-01-0008,2000/01,Fase única,,2,,,Rapid Club Lorrain,New Club (Martinica),2,1,,,,,,,RSSSF,rsssf:martin01:44,,
 2000-01-0009,2000/01,Fase única,,2,,,RC Rivière-Pilote,Assaut,,,,,emp,,,,RSSSF,rsssf:martin01:45,,empate sem placar conhecido (a página diz só drw)
-2000-01-0010,2000/01,Fase única,,2,,,RC Saint-Joseph,Golden Star (Martinica),,,,,wo,,,,RSSSF,rsssf:martin01:46,,vitória do Golden Star (Martinica) sem placar conhecido (a página diz só quem venceu)
+2000-01-0010,2000/01,Fase única,,2,,,RC Saint-Joseph,Golden Star (Martinica),,,,,vit_v,,,,RSSSF,rsssf:martin01:46,,vitória do Golden Star (Martinica) sem placar conhecido (a página diz só quem venceu)
 2000-01-0011,2000/01,Fase única,,2,,,CS Case-Pilote,Samaritaine,2,1,,,,,,,RSSSF,rsssf:martin01:47,,
 2000-01-0012,2000/01,Fase única,,2,,,US Marinoise,Club Franciscain,1,3,,,,,,,RSSSF,rsssf:martin01:48,,
 2000-01-0013,2000/01,Fase única,,2,,,US Robert,RC Arlésien,5,1,,,,,,,RSSSF,rsssf:martin01:49,,

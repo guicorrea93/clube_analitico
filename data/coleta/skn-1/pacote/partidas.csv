@@ -20,12 +20,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1978-0019,1978,Fase única,,,1978-09-17,,Benfica (São Cristóvão e Névis),Chelsea (São Cristóvão e Névis),5,1,,,,,,,RSSSF,rsssf:stkitts78:54,,
 1978-0020,1978,Fase única,,,1978-09-18,,Newtown United,Rivals,2,2,,,,,,,RSSSF,rsssf:stkitts78:56,,
 1978-0021,1978,Fase única,,,1978-09-21,,Rovers FC (São Cristóvão e Névis),Soho,1,0,,,,,,,RSSSF,rsssf:stkitts78:58,,
-1978-0022,1978,Fase única,,,1978-09-24,,Blackburns,Benfica (São Cristóvão e Névis),,,,,wo,,,,RSSSF,rsssf:stkitts78:60,,vitória do Blackburns sem placar conhecido (a página diz só quem venceu)
-1978-0023,1978,Fase única,,,1978-09-25,,Santos (São Cristóvão e Névis),Chelsea (São Cristóvão e Névis),,,,,wo,,,,RSSSF,rsssf:stkitts78:61,,vitória do Santos (São Cristóvão e Névis) sem placar conhecido (a página diz só quem venceu)
-1978-0024,1978,Fase única,,,1978-09-28,,Village Superstars,Rivals,,,,,wo,,,,RSSSF,rsssf:stkitts78:62,,vitória do Village Superstars sem placar conhecido (a página diz só quem venceu)
-1978-0025,1978,Fase única,,,1978-10-01,,Newtown United,Soho,,,,,wo,,,,RSSSF,rsssf:stkitts78:63,,vitória do Newtown United sem placar conhecido (a página diz só quem venceu)
-1978-0026,1978,Fase única,,,1978-10-02,,Rovers FC (São Cristóvão e Névis),Blackburns,,,,,wo,,,,RSSSF,rsssf:stkitts78:64,,vitória do Rovers FC (São Cristóvão e Névis) sem placar conhecido (a página diz só quem venceu)
-1978-0027,1978,Fase única,,,1978-10-05,,Rivals,Chelsea (São Cristóvão e Névis),,,,,wo,,,,RSSSF,rsssf:stkitts78:65,,vitória do Rivals sem placar conhecido (a página diz só quem venceu)
+1978-0022,1978,Fase única,,,1978-09-24,,Blackburns,Benfica (São Cristóvão e Névis),,,,,vit_m,,,,RSSSF,rsssf:stkitts78:60,,vitória do Blackburns sem placar conhecido (a página diz só quem venceu)
+1978-0023,1978,Fase única,,,1978-09-25,,Santos (São Cristóvão e Névis),Chelsea (São Cristóvão e Névis),,,,,vit_m,,,,RSSSF,rsssf:stkitts78:61,,vitória do Santos (São Cristóvão e Névis) sem placar conhecido (a página diz só quem venceu)
+1978-0024,1978,Fase única,,,1978-09-28,,Village Superstars,Rivals,,,,,vit_m,,,,RSSSF,rsssf:stkitts78:62,,vitória do Village Superstars sem placar conhecido (a página diz só quem venceu)
+1978-0025,1978,Fase única,,,1978-10-01,,Newtown United,Soho,,,,,vit_m,,,,RSSSF,rsssf:stkitts78:63,,vitória do Newtown United sem placar conhecido (a página diz só quem venceu)
+1978-0026,1978,Fase única,,,1978-10-02,,Rovers FC (São Cristóvão e Névis),Blackburns,,,,,vit_m,,,,RSSSF,rsssf:stkitts78:64,,vitória do Rovers FC (São Cristóvão e Névis) sem placar conhecido (a página diz só quem venceu)
+1978-0027,1978,Fase única,,,1978-10-05,,Rivals,Chelsea (São Cristóvão e Névis),,,,,vit_m,,,,RSSSF,rsssf:stkitts78:65,,vitória do Rivals sem placar conhecido (a página diz só quem venceu)
 1978-0028,1978,Fase única,,,1978-10-09,,Santos (São Cristóvão e Névis),Rivals,5,0,,,,,,,RSSSF,rsssf:stkitts78:66,,
 1978-0029,1978,Fase única,,,1978-10-11,,Village Superstars,Soho,4,0,,,,,,,RSSSF,rsssf:stkitts78:68,,
 1978-0030,1978,Fase única,,,1978-10-12,,Blackburns,Newtown United,2,3,,,,,,,RSSSF,rsssf:stkitts78:70,,
@@ -44,7 +44,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-01-0004,2000/01,Primeira fase,,11,,,Garden Hotspurs,Blackburns,3,1,,,,,,,RSSSF,rsssf:stkitts00:40,,
 2000-01-0005,2000/01,Primeira fase,,13,2000-10-18,,Village Superstars,St. Paul's United,3,0,,,,,,,RSSSF,rsssf:stkitts00:44,,
 2000-01-0006,2000/01,Primeira fase,,13,2000-10-18,,Cayon Rockets,Blackburns,0,1,,,,,,,RSSSF,rsssf:stkitts00:45,,
-2000-01-0007,2000/01,Primeira fase,,14,2000-10-25,,Saddlers FC,Village Superstars,,,,,wo,,,,RSSSF,rsssf:stkitts00:49,,vitória do Village Superstars sem placar conhecido (a página diz só quem venceu)
+2000-01-0007,2000/01,Primeira fase,,14,2000-10-25,,Saddlers FC,Village Superstars,,,,,vit_v,,,,RSSSF,rsssf:stkitts00:49,,vitória do Village Superstars sem placar conhecido (a página diz só quem venceu)
 2000-01-0008,2000/01,Primeira fase,,14,2000-10-25,,Cayon Rockets,St. Paul's United,1,0,,,,,,,RSSSF,rsssf:stkitts00:50,,
 2000-01-0009,2000/01,Primeira fase,,14,2000-10-25,,Newtown United,Garden Hotspurs,0,0,,,,,,,RSSSF,rsssf:stkitts00:51,,
 2000-01-0010,2000/01,Final,,,2000-12-14,,Garden Hotspurs,Village Superstars,3,0,,,,,,,RSSSF,rsssf:stkitts00:79,,
@@ -56,8 +56,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-02-0004,2001/02,Primeira fase,,,2002-02-23,,Garden Hotspurs,Village Superstars,2,0,,,,,,,RSSSF,rsssf:stkitts02:37,,
 2001-02-0005,2001/02,Primeira fase,,,2002-02-24,,Newtown United,St. Paul's United,2,0,,,,,,,RSSSF,rsssf:stkitts02:39,,
 2001-02-0006,2001/02,Primeira fase,,,2002-02-24,,Cayon Rockets,St. Peter's,5,2,,,,,,,RSSSF,rsssf:stkitts02:40,,
-2001-02-0007,2001/02,Fase final,,1,,,Cayon Rockets,Village Superstars,,,,,wo,,,,RSSSF,rsssf:stkitts02:56,,vitória do Cayon Rockets sem placar conhecido (a página diz só quem venceu)
-2001-02-0008,2001/02,Fase final,,1,,,Garden Hotspurs,Newtown United,,,,,wo,,,,RSSSF,rsssf:stkitts02:57,,vitória do Garden Hotspurs sem placar conhecido (a página diz só quem venceu)
+2001-02-0007,2001/02,Fase final,,1,,,Cayon Rockets,Village Superstars,,,,,vit_m,,,,RSSSF,rsssf:stkitts02:56,,vitória do Cayon Rockets sem placar conhecido (a página diz só quem venceu)
+2001-02-0008,2001/02,Fase final,,1,,,Garden Hotspurs,Newtown United,,,,,vit_m,,,,RSSSF,rsssf:stkitts02:57,,vitória do Garden Hotspurs sem placar conhecido (a página diz só quem venceu)
 2001-02-0009,2001/02,Fase final,,2,,,Garden Hotspurs,Cayon Rockets,0,2,,,,,,,RSSSF,rsssf:stkitts02:60,,
 2001-02-0010,2001/02,Fase final,,2,,,Village Superstars,Newtown United,2,2,,,,,,,RSSSF,rsssf:stkitts02:61,,
 2001-02-0011,2001/02,Final,,,2002-03-18,,Garden Hotspurs,Cayon Rockets,0,0,2,3,,,,,RSSSF,rsssf:stkitts02:72,,"aet, 2-3 pen"
@@ -214,20 +214,20 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-05-0007,2004/05,Primeira fase,,,2004-12-04,,Village Superstars,St. Thomas Trinity Strikers,1,2,,,,,,,RSSSF,rsssf:stkitts05:42,,
 2004-05-0008,2004/05,Primeira fase,,,2005-02-06,,Newtown United,Garden Hotspurs,0,1,,,,,,,RSSSF,rsssf:stkitts05:49,,
 2004-05-0009,2004/05,Primeira fase,,,2005-02-19,,Newtown United,St. Peter's,,,,,emp,,,,RSSSF,rsssf:stkitts05:58,,empate sem placar conhecido (a página diz só drw)
-2004-05-0010,2004/05,Primeira fase,,,2005-02-19,,Village Superstars,Garden Hotspurs,,,,,wo,,,,RSSSF,rsssf:stkitts05:59,,vitória do Garden Hotspurs sem placar conhecido (a página diz só quem venceu)
-2004-05-0011,2004/05,Primeira fase,,,2005-02-20,,Old Road United,St. Thomas Trinity Strikers,,,,,wo,,,,RSSSF,rsssf:stkitts05:61,,vitória do St. Thomas Trinity Strikers sem placar conhecido (a página diz só quem venceu)
-2004-05-0012,2004/05,Primeira fase,,,2005-02-26,,Garden Hotspurs,St. Thomas Trinity Strikers,,,,,wo,,,,RSSSF,rsssf:stkitts05:63,,vitória do Garden Hotspurs sem placar conhecido (a página diz só quem venceu)
+2004-05-0010,2004/05,Primeira fase,,,2005-02-19,,Village Superstars,Garden Hotspurs,,,,,vit_v,,,,RSSSF,rsssf:stkitts05:59,,vitória do Garden Hotspurs sem placar conhecido (a página diz só quem venceu)
+2004-05-0011,2004/05,Primeira fase,,,2005-02-20,,Old Road United,St. Thomas Trinity Strikers,,,,,vit_v,,,,RSSSF,rsssf:stkitts05:61,,vitória do St. Thomas Trinity Strikers sem placar conhecido (a página diz só quem venceu)
+2004-05-0012,2004/05,Primeira fase,,,2005-02-26,,Garden Hotspurs,St. Thomas Trinity Strikers,,,,,vit_m,,,,RSSSF,rsssf:stkitts05:63,,vitória do Garden Hotspurs sem placar conhecido (a página diz só quem venceu)
 2004-05-0013,2004/05,Primeira fase,,,2005-02-27,,St. Paul's United,St. Peter's,,,,,emp,,,,RSSSF,rsssf:stkitts05:65,,empate sem placar conhecido (a página diz só drw)
 2004-05-0014,2004/05,Primeira fase,,,2005-03-02,,St. Peter's,Village Superstars,2,1,,,,,,,RSSSF,rsssf:stkitts05:67,,
 2004-05-0015,2004/05,Primeira fase,,,2005-03-03,,St. Paul's United,Old Road United,1,1,,,,,,,RSSSF,rsssf:stkitts05:69,,
-2004-05-0016,2004/05,Primeira fase,,,2005-03-05,,Newtown United,Village Superstars,,,,,wo,,,,RSSSF,rsssf:stkitts05:71,,vitória do Village Superstars sem placar conhecido (a página diz só quem venceu)
+2004-05-0016,2004/05,Primeira fase,,,2005-03-05,,Newtown United,Village Superstars,,,,,vit_v,,,,RSSSF,rsssf:stkitts05:71,,vitória do Village Superstars sem placar conhecido (a página diz só quem venceu)
 2004-05-0017,2004/05,Fase final,,1,2005-03-12,,St. Peter's,Village Superstars,2,0,,,,,,,RSSSF,rsssf:stkitts05:90,,
 2004-05-0018,2004/05,Fase final,,1,2005-03-13,,Newtown United,Garden Hotspurs,3,1,,,,,,,RSSSF,rsssf:stkitts05:92,,
 2004-05-0019,2004/05,Fase final,,2,2005-03-16,,Newtown United,St. Peter's,0,2,,,,,,,RSSSF,rsssf:stkitts05:96,,
 2004-05-0020,2004/05,Fase final,,2,2005-03-17,,Village Superstars,Garden Hotspurs,2,1,,,,,,,RSSSF,rsssf:stkitts05:98,,
 2004-05-0021,2004/05,Fase final,,3,2005-03-20,,St. Peter's,Garden Hotspurs,0,4,,,,,,,RSSSF,rsssf:stkitts05:102,,
 2004-05-0022,2004/05,Fase final,,3,2005-03-23,,Newtown United,Village Superstars,0,2,,,,,,,RSSSF,rsssf:stkitts05:104,,
-2004-05-0023,2004/05,Final,,,2005-03-26,,St. Peter's,Village Superstars,,,,,wo,,,,RSSSF,rsssf:stkitts05:117,,vitória do St. Peter's sem placar conhecido (a página diz só quem venceu)
+2004-05-0023,2004/05,Final,,,2005-03-26,,St. Peter's,Village Superstars,,,,,vit_m,,,,RSSSF,rsssf:stkitts05:117,,vitória do St. Peter's sem placar conhecido (a página diz só quem venceu)
 2004-05-0024,2004/05,Final,,,2005-03-30,,Village Superstars,St. Peter's,1,0,,,,,,,RSSSF,rsssf:stkitts05:120,,
 2004-05-0025,2004/05,Final,,,2005-04-05,,St. Peter's,Village Superstars,1,2,,,,,,,RSSSF,rsssf:stkitts05:123,,0-3?
 2005-06-0001,2005/06,Primeira fase,,1,2005-10-16,,St. Paul's United,Newtown United,1,2,,,,,,,RSSSF,rsssf:stkitts06:43,,
@@ -528,7 +528,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-09-0062,2008/09,Primeira fase,,11,2009-06-20,,Challengers United,St. Peter's,2,1,,,,,,,RSSSF,rsssf:stkitts09:360,,
 2008-09-0063,2008/09,Primeira fase,,11,2009-06-20,,Mantab,Newtown United,1,2,,,,,,,RSSSF,rsssf:stkitts09:361,,
 2008-09-0064,2008/09,Primeira fase,,11,2009-06-21,,Parsons United,Conaree,0,2,,,,,,,RSSSF,rsssf:stkitts09:363,,
-2008-09-0065,2008/09,Primeira fase,,11,2009-06-21,,Lodge Patriots,St. Paul's United,0,3,,,,,,,RSSSF,rsssf:stkitts09:364,tba,
+2008-09-0065,2008/09,Primeira fase,,11,2009-06-21,,Lodge Patriots,St. Paul's United,0,3,,,,,,,RSSSF,rsssf:stkitts09:364,,
 2008-09-0066,2008/09,Primeira fase,,12,2009-06-27,,Parsons United,Washington Archibald High School,0,3,,,awd,,,,RSSSF,rsssf:stkitts09:371,,"decidido fora de campo; awarded 0-3, Parsons dns"
 2008-09-0067,2008/09,Primeira fase,,12,2009-06-28,,Conaree,Challengers United,1,1,,,,,,,RSSSF,rsssf:stkitts09:373,,
 2008-09-0068,2008/09,Primeira fase,,12,2009-06-28,,Cayon Rockets,St. Paul's United,1,1,,,,,,,RSSSF,rsssf:stkitts09:375,,
