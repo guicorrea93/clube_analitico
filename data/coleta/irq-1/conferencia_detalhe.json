@@ -29,7 +29,8 @@
 "tabela RSSSF x Wikipédia, Babil: 24 4-7-13 16-37 x 24 5-7-12 17-36"
 ],
 "obs": [
-"33 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando)"
+"33 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando)",
+"12 jogo(s) sem data: o cabeçalho da rodada na RSSSF dá vários dias (D-228; \"data entre ...\" na observação)"
 ],
 "conf": {
 "Wikipédia": [
@@ -90,16 +91,68 @@
 {
 "temporada": "1979/80",
 "difs": [
+"1979-09-21 Al-Minaa 0-3 Al-Talaba (Wikipédia 0-2)",
+"1979-12-22 Al-Talaba 2-0 Al-Minaa (Wikipédia 3-0)",
+"1979-09-27 Al-Zawraa 0-1 Al-Tijara (Wikipédia 1-0)",
+"1980-01-02 Al-Tijara 0-1 Al-Zawraa (Wikipédia 1-0)",
+"1979-09-28 Amanat Baghdad 1-3 Al-Minaa (Wikipédia 4-0)",
+"1980-01-03 Al-Minaa 0-4 Amanat Baghdad (Wikipédia 3-1)",
+"1979-09-29 Al-Shabab de Baghdad 0-1 Al-Quwa Al-Jawiya (Wikipédia 1-0)",
+"1980-01-04 Al-Quwa Al-Jawiya 0-1 Al-Shabab de Baghdad (Wikipédia 1-0)",
+"1979-10-08 Amanat Baghdad 0-0 Al-Shorta (Wikipédia 1-1)",
+"1980-01-16 Al-Shorta 1-1 Amanat Baghdad (Wikipédia 0-0)",
+"1979-10-13 Al-Bahri 1-3 Al-Shabab de Baghdad (Wikipédia 1-4)",
+"1980-01-18 Al-Shabab de Baghdad 4-1 Al-Bahri (Wikipédia 3-1)",
+"1979-10-15 Salahaddin 0-1 Amanat Baghdad (Wikipédia 0-4)",
+"1980-01-24 Amanat Baghdad 4-0 Salahaddin (Wikipédia 1-0)",
+"1979-10-24 Amanat Baghdad 1-1 Al-Jaish (Wikipédia 1-4)",
+"1980-02-03 Al-Jaish 4-1 Amanat Baghdad (Wikipédia 1-1)",
+"1979-10-25 Al-Bahri 0-0 Al-Tijara (Wikipédia 0-1)",
+"1980-02-04 Al-Tijara 1-0 Al-Bahri (Wikipédia 0-0)",
+"1979-11-12 Al-Sinaa 0-4 Al-Shorta (Wikipédia 0-0)",
+"1980-02-10 Al-Shorta 0-0 Al-Sinaa (Wikipédia 4-0)",
+"1979-11-12 Salahaddin 1-1 Al-Jaish (Wikipédia 1-2)",
+"1980-02-10 Al-Jaish 2-1 Salahaddin (Wikipédia 1-1)",
+"1979-11-14 Amanat Baghdad 1-2 Al-Shabab de Baghdad (Wikipédia 0-1)",
+"1980-02-11 Al-Shabab de Baghdad 1-0 Amanat Baghdad (Wikipédia 2-1)",
+"1979-11-17 Al-Jaish 0-5 Al-Shorta (Wikipédia 2-3)",
+"1980-04-18 Al-Shorta 3-2 Al-Jaish (Wikipédia 5-0)",
+"1979-11-21 Amanat Baghdad 0-0 Al-Zawraa (Wikipédia 1-2)",
+"1980-04-19 Al-Zawraa 2-1 Amanat Baghdad (Wikipédia 0-0)",
+"1979-11-26 Al-Jaish 0-0 Al-Shabab de Baghdad (Wikipédia 1-1)",
+"1980-04-22 Al-Shabab de Baghdad 1-1 Al-Jaish (Wikipédia 0-0)",
+"1979-11-26 Al-Minaa 1-2 Al-Sinaa (Wikipédia 4-1)",
+"1980-04-23 Al-Sinaa 1-4 Al-Minaa (Wikipédia 2-1)",
+"1979-11-26 Salahaddin 0-0 Al-Zawraa (Wikipédia 0-3)",
+"1980-04-24 Al-Zawraa 3-0 Salahaddin (Wikipédia 0-0)",
+"1979-12-05 Al-Bahri 1-4 Al-Minaa (Wikipédia 0-1)",
+"1980-04-27 Al-Minaa 1-0 Al-Bahri (Wikipédia 4-1)",
+"1979-12-06 Al-Jaish 0-1 Al-Zawraa (Wikipédia 1-2)",
+"1980-04-27 Al-Zawraa 2-1 Al-Jaish (Wikipédia 1-0)",
+"1979-12-11 Al-Quwa Al-Jawiya 0-0 Amanat Baghdad (Wikipédia 2-0)",
+"1980-04-28 Amanat Baghdad 0-2 Al-Quwa Al-Jawiya (Wikipédia 0-0)",
+"1979-12-14 Al-Shabab de Baghdad 1-3 Al-Zawraa (Wikipédia 1-1)",
+"1980-05-02 Al-Zawraa 1-1 Al-Shabab de Baghdad (Wikipédia 3-1)",
+"1980-05-03 Al-Bahri 0-0 Al-Talaba (Wikipédia 1-1)",
+"1979-12-18 Salahaddin 0-1 Al-Quwa Al-Jawiya (Wikipédia 1-2)",
+"1980-05-04 Al-Quwa Al-Jawiya 2-1 Salahaddin (Wikipédia 1-0)",
+"tabela, Al-Sinaa: RSSSF {'jogos': 22, 'vitorias': 6, 'empates': 10, 'derrotas': 6, 'gols_pro': 16, 'gols_contra': 27}, jogos {'jogos': 22, 'vitorias': 7, 'empates': 8, 'derrotas': 7, 'gols_pro': 16, 'gols_contra': 27}",
 "tabela RSSSF x Wikipédia, Al-Talaba: 22 11-5-6 27-13 x 22 11-5-6 28-14",
 "tabela RSSSF x Wikipédia, Al-Sinaa: 22 6-10-6 16-27 x 22 7-8-7 16-27",
 "tabela RSSSF x Wikipédia, Al-Bahri: 22 0-4-18 13-45 x 22 0-4-18 14-46"
 ],
 "obs": [
-"jogos da matriz de resultados da Wikipédia (a RSSSF e o ogol não têm os jogos), sem a data"
+"jogos da lista da RSSSF, com os dois jogos de cada par numa linha (as duas datas e os dois placares; o primeiro clube em casa no 1º jogo)",
+"em 22 dos 66 pares, a matriz de resultados da Wikipédia (en e ar, do arquivo de Ali Al-Sabti) dá os dois resultados com o mando trocado; fica o mando da RSSSF, que o diz (\"first team mentioned home in first match\") e dá as datas; Al-Bahri 0-0 Al-Talaba pela RSSSF (a matriz dá 1-1; a tabela da RSSSF fecha com 0-0)"
 ],
-"conf": {},
-"fonte_jogos": "Wikipédia",
-"formato": "pontos corridos, 12 clubes (jogos incompletos)"
+"conf": {
+"Wikipédia": [
+73,
+45
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 12 clubes"
 },
 {
 "temporada": "1980/81",
@@ -243,15 +296,22 @@
 {
 "temporada": "1989/90",
 "difs": [
+"1990-01-25 Samarra 0-1 Al-Shorta (Wikipédia 1-2)",
 "tabela RSSSF x Wikipédia, Al-Shorta: 26 15-6-5 31-13 x 26 15-6-5 32-14",
 "tabela RSSSF x Wikipédia, Samarra: 26 4-6-16 16-38 x 26 4-6-16 17-39"
 ],
 "obs": [
-"jogos da matriz de resultados da Wikipédia (a RSSSF e o ogol não têm os jogos), sem a data"
+"jogos da lista da RSSSF, com os dois jogos de cada par numa linha (as duas datas e os dois placares; o local na observação quando a RSSSF o dá); dois jogos sem a data (\"date ?\")",
+"Samarra 0-1 Al-Shorta (25/01/1990) pela RSSSF, que fecha a tabela dela (a matriz da Wikipédia dá 1-2)"
 ],
-"conf": {},
-"fonte_jogos": "Wikipédia",
-"formato": "pontos corridos, 14 clubes (jogos incompletos)"
+"conf": {
+"Wikipédia": [
+169,
+1
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 14 clubes"
 },
 {
 "temporada": "1990/91",
@@ -314,7 +374,8 @@
 ],
 "obs": [
 "a RSSSF avisa que na lista de jogos o mando nem sempre segue a ordem dos times; os jogos da lista ficam a 22 pontos de erro da tabela da RSSSF (8 clubes) e a matriz de resultados da Wikipédia, a 96: ficam os da lista",
-"2 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando)"
+"2 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando)",
+"370 jogo(s) sem data: o cabeçalho da rodada na RSSSF dá vários dias (D-228; \"data entre ...\" na observação)"
 ],
 "conf": {
 "Wikipédia": [
@@ -585,7 +646,7 @@
 "difs": [],
 "obs": [
 "só a primeira fase (4 grupos) foi jogada: o campeonato foi abandonado em maio de 2004 (RSSSF: \"presumably none of the missing matches was played\")",
-"Primeira fase Grupo 4 (Sul): 23 dos 24 jogos na RSSSF",
+"1 jogo(s) com o mando pela matriz de resultados da Wikipédia (a RSSSF põe o mesmo clube em casa nos dois jogos do par)",
 "classificação: cada fase, da última para a primeira, pela posição no grupo e pelos pontos"
 ],
 "conf": {},
@@ -601,8 +662,10 @@
 "obs": [
 "primeira fase, grupo 2: os jogos dão ao Karbala 24-18 e ao Al-Sinaa 23-20 de gols, e a tabela da RSSSF, 24-19 e 23-19 (um gol sofrido que muda de clube; os dois jogos entre eles não explicam): ficam os jogos",
 "primeira fase, grupo 2: a RSSSF dá a mesma data (03/03/2005) às rodadas 12 e 16, e o Al-Jaish e o Babil ficam com dois jogos no dia; sem outra fonte, fica assim",
-"primeira fase, grupo 3: o Al-Ramadi aparece como mandante nos dois jogos contra Al-Karkh, Al-Naft e Al-Kahrabaa (jogos em campo neutro, em Bagdá: \"[at Zawraa]\", \"[at Sinaa]\"); fica como na RSSSF",
-"classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)"
+"primeira fase, grupo 3: o Al-Ramadi aparece como mandante nos dois jogos contra Al-Karkh, Al-Naft e Al-Kahrabaa (jogos em campo neutro, em Bagdá: \"[at Zawraa]\", \"[at Sinaa]\"); o mando do 2º jogo, como nos outros pares com o mesmo clube em casa duas vezes, pela matriz de resultados da Wikipédia; Al-Kut x Al-Minaa (grupo 4, o Al-Kut em casa nos dois) fica como na RSSSF (a matriz não tem o par)",
+"8 jogo(s) com o mando pela matriz de resultados da Wikipédia (a RSSSF põe o mesmo clube em casa nos dois jogos do par)",
+"classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)",
+"14 jogo(s) sem data: o cabeçalho da rodada na RSSSF dá vários dias (D-228; \"data entre ...\" na observação)"
 ],
 "conf": {},
 "fonte_jogos": "RSSSF",
@@ -623,6 +686,7 @@
 "temporada": "2006/07",
 "difs": [],
 "obs": [
+"2 jogo(s) com o mando pela matriz de resultados da Wikipédia (a RSSSF põe o mesmo clube em casa nos dois jogos do par)",
 "classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)"
 ],
 "conf": {},
@@ -655,6 +719,7 @@
 "difs": [],
 "obs": [
 "a rodada de acesso de dezembro de 2009 (seis clubes por duas vagas) fica fora, como a repescagem; na primeira fase, clubes que saíram nas rodadas 12 e 13 voltaram depois (RSSSF)",
+"8 jogo(s) com o mando pela matriz de resultados da Wikipédia (a RSSSF põe o mesmo clube em casa nos dois jogos do par)",
 "classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)"
 ],
 "conf": {},
@@ -663,14 +728,12 @@
 },
 {
 "temporada": "2010/11",
-"difs": [
-"tabela, Fase de grupos Grupo Sul, Al-Diwaniya: RSSSF {'jogos': 26, 'vitorias': 5, 'empates': 6, 'derrotas': 15, 'gols_pro': 25, 'gols_contra': 45}, jogos {'jogos': 26, 'vitorias': 5, 'empates': 6, 'derrotas': 15, 'gols_pro': 25, 'gols_contra': 47}",
-"tabela, Fase de grupos Grupo Sul, Al-Hasanain: RSSSF {'jogos': 26, 'vitorias': 3, 'empates': 4, 'derrotas': 19, 'gols_pro': 7, 'gols_contra': 39}, jogos {'jogos': 26, 'vitorias': 3, 'empates': 4, 'derrotas': 19, 'gols_pro': 9, 'gols_contra': 39}"
-],
+"difs": [],
 "obs": [
-"grupo norte: o Erbil aparece como mandante nos dois jogos contra o Al-Jaish (5-0 em 10/12/2010 e 3-0 em 29/03/2011), sem o jogo na casa do Al-Jaish; fica como na RSSSF. Samarra x Zakho (o returno) não está na RSSSF",
-"grupo sul: o Diwaniya 3-2 Al-Hasanain tem os 5 autores dos gols, mas a tabela da RSSSF dá ao Hasanain 7 gols pró e ao Diwaniya 45 contra (os jogos, 9 e 47): fica o jogo",
-"Fase de grupos Grupo Norte: 181 dos 182 jogos na RSSSF",
+"grupo norte: a RSSSF põe o Erbil em casa nos dois jogos contra o Al-Jaish e não tem o returno Samarra x Zakho; grupo sul: o Al-Quwa Al-Jawiya em casa nos dois contra o Al-Zawraa e o Masafi nos dois contra o Naft Al-Basra; o mando e o Samarra 1-2 Zakho (sem a data) pela matriz de resultados da Wikipédia",
+"grupo sul: Al-Diwaniya 3-0 Al-Hasanain (29/04/2011), como a tabela da RSSSF e a matriz da Wikipédia; a lista da RSSSF dá 3-2, com cinco autores (na observação do jogo)",
+"3 jogo(s) com o mando pela matriz de resultados da Wikipédia (a RSSSF põe o mesmo clube em casa nos dois jogos do par)",
+"Samarra 1-2 Zakho: o returno que falta na RSSSF, da matriz de resultados da Wikipédia (sem a data); com ele os 182 jogos do grupo fecham a tabela da RSSSF",
 "classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)"
 ],
 "conf": {},
@@ -726,6 +789,7 @@
 "temporada": "2014/15",
 "difs": [],
 "obs": [
+"1 jogo(s) com o mando pela matriz de resultados da Wikipédia (a RSSSF põe o mesmo clube em casa nos dois jogos do par)",
 "classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)"
 ],
 "conf": {},
@@ -793,6 +857,10 @@
 "Wikipédia": [
 364,
 0
+],
+"transfermarkt": [
+380,
+0
 ]
 },
 "fonte_jogos": "RSSSF",
@@ -807,6 +875,10 @@
 "conf": {
 "Wikipédia": [
 30,
+0
+],
+"transfermarkt": [
+0,
 0
 ]
 },
@@ -839,6 +911,10 @@
 "Wikipédia": [
 362,
 1
+],
+"transfermarkt": [
+379,
+0
 ]
 },
 "fonte_jogos": "RSSSF",
@@ -848,7 +924,9 @@
 "temporada": "2021/22",
 "difs": [
 "2022-01-01 Al-Qasim 3-2 Naft Al-Basra (ogol 3-1)",
-"2022-01-10 Erbil 4-2 Newroz (Wikipédia 4-0)"
+"2022-01-10 Erbil 4-2 Newroz (Wikipédia 4-0)",
+"2021-11-21 Zakho 1-0 Erbil (transfermarkt 3-1)",
+"2022-04-30 Erbil 1-3 Zakho (transfermarkt 0-1)"
 ],
 "obs": [
 "jogos pela RSSSF (fecha a tabela final); o ogol confere os placares",
@@ -862,6 +940,10 @@
 "Wikipédia": [
 358,
 1
+],
+"transfermarkt": [
+373,
+2
 ]
 },
 "fonte_jogos": "RSSSF",
@@ -889,6 +971,10 @@
 "Wikipédia": [
 364,
 2
+],
+"transfermarkt": [
+374,
+0
 ]
 },
 "fonte_jogos": "RSSSF",
@@ -905,6 +991,7 @@
 ],
 "obs": [
 "jogos pela RSSSF (fecha a tabela final); o ogol confere os placares",
+"autores dos gols do transfermarkt em 9 jogo(s) (só onde os gols somam o placar, lado a lado)",
 "Al-Qasim: -3 ponto(s) na tabela (RSSSF; punição ou bônus)"
 ],
 "conf": {
@@ -915,6 +1002,10 @@
 "Wikipédia": [
 360,
 1
+],
+"transfermarkt": [
+377,
+0
 ]
 },
 "fonte_jogos": "RSSSF",
@@ -929,13 +1020,18 @@
 "2025-04-16 Diyala 2-1 Al-Quwa Al-Jawiya (Wikipédia 1-0)",
 "2025-06-14 Diyala 2-0 Al-Karkh (Wikipédia 2-1)",
 "2025-06-19 Al-Qasim 0-1 Diyala (Wikipédia 1-0)",
+"2025-01-07 Karbalaa 1-2 Duhok (transfermarkt 0-3)",
+"2025-02-08 Diyala 1-3 Al-Karkh (transfermarkt 2-0)",
+"2025-02-08 Al-Shorta 0-0 Al-Zawraa (transfermarkt 0-1)",
+"2025-05-01 Naft Al-Basra 0-1 Duhok (transfermarkt 0-3)",
 "tabela, Al-Najaf: RSSSF {'jogos': 38, 'vitorias': 12, 'empates': 12, 'derrotas': 14, 'gols_pro': 40, 'gols_contra': 36}, jogos {'jogos': 38, 'vitorias': 13, 'empates': 11, 'derrotas': 14, 'gols_pro': 43, 'gols_contra': 36}",
 "tabela, Naft Al-Basra: RSSSF {'jogos': 38, 'vitorias': 8, 'empates': 8, 'derrotas': 22, 'gols_pro': 32, 'gols_contra': 58}, jogos {'jogos': 38, 'vitorias': 8, 'empates': 7, 'derrotas': 23, 'gols_pro': 32, 'gols_contra': 61}"
 ],
 "obs": [
 "jogos pela RSSSF (fecha a tabela final); o ogol confere os placares",
 "11 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando)",
-"Al-Zawraa x Al-Minaa: data do ogol (2025-06-25; a RSSSF dá 2025-06-21)"
+"Al-Zawraa x Al-Minaa: data do ogol (2025-06-25; a RSSSF dá 2025-06-21)",
+"autores dos gols do transfermarkt em 330 jogo(s) (só onde os gols somam o placar, lado a lado)"
 ],
 "conf": {
 "ogol": [
@@ -945,6 +1041,10 @@
 "Wikipédia": [
 356,
 5
+],
+"transfermarkt": [
+371,
+4
 ]
 },
 "fonte_jogos": "RSSSF",
@@ -958,19 +1058,26 @@
 "2026-02-22 Al-Kahrabaa 5-0 Amanat Baghdad (Wikipédia 1-0)",
 "2026-04-09 Al-Quwa Al-Jawiya 5-0 Al-Qasim (Wikipédia 2-0)",
 "2026-04-26 Naft Maysan 2-2 Al-Shorta (Wikipédia 0-3)",
-"2026-05-15 Amanat Baghdad 0-1 Al-Kahrabaa (Wikipédia 0-5)"
+"2026-05-15 Amanat Baghdad 0-1 Al-Kahrabaa (Wikipédia 0-5)",
+"2025-09-20 Newroz 1-2 Naft Maysan (transfermarkt 2-0)",
+"2026-04-26 Naft Maysan 2-2 Al-Shorta (transfermarkt 0-3)"
 ],
 "obs": [
 "Diyala x Al-Minaa: placar da Wikipédia (o ogol dá 0-0)",
 "Al-Kahrabaa x Al-Qasim: placar da Wikipédia (o ogol dá 2-0)",
 "Al-Shorta x Diyala: placar da Wikipédia (o ogol dá 2-1)",
 "Al-Shorta x Al-Naft: placar da Wikipédia (o ogol dá 1-1)",
-"Al-Naft x Al-Qasim: placar da Wikipédia (o ogol dá 0-2)"
+"Al-Naft x Al-Qasim: placar da Wikipédia (o ogol dá 0-2)",
+"autores dos gols do transfermarkt em 331 jogo(s) (só onde os gols somam o placar, lado a lado)"
 ],
 "conf": {
 "Wikipédia": [
 351,
 6
+],
+"transfermarkt": [
+361,
+2
 ]
 },
 "fonte_jogos": "ogol",

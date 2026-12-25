@@ -10,7 +10,11 @@ escrita ("1974/75"; "2020" é a temporada curta de janeiro a junho de 2020).
   têm menos), com as notas entre colchetes tiradas da observação;
 - ogol(tp): jogos do calendário do ogol (2018/19 em diante; só a liga: R1, R2... ou a fase única "C"; sem os sem placar),
   com a hora passada para a de Bagdá (_hora);
-- wiki_tabela(tp), wiki_resultados(tp): a tabela e a matriz de resultados do artigo da temporada na Wikipédia (wiki.py).
+- wiki_tabela(tp), wiki_resultados(tp): a tabela e a matriz de resultados do artigo da temporada na Wikipédia (wiki.py);
+  wiki_todas(tp): as matrizes de todos os grupos (parte 2);
+- tm_gols(tp): as rodadas do transfermarkt com os autores dos gols (baixar_tm_gols.py; pendência de fonte de 25/12/2026).
+Nos jogos da RSSSF, "varios_dias" leva os dias do cabeçalho de vários dias (D-228) e "mando_nb", o mando dito pela página
+(1979/80 e 1989/90).
 """
 from __future__ import annotations
 
@@ -25,7 +29,7 @@ sys.path.insert(0, str(AQUI))
 import ler_rsssf  # noqa: E402
 import wiki  # noqa: E402
 from clubes_irq import clube  # noqa: E402
-from explicacoes import OGOL_CORRIGE  # noqa: E402
+from explicacoes import NO_FIM, OBS_RSSSF, OGOL_CORRIGE  # noqa: E402
 
 sys.path.insert(0, str(AQUI.parent / "comum-asia"))
 from ogol import hora_local  # noqa: E402
@@ -89,9 +93,14 @@ def rsssf_jogos(tp: str, p: dict | None = None, todos: bool = False) -> list[dic
         publico, autores = _publico(j.get("autores", ""))
         rod = re.match(r"(?i)round\s+(\d+)", j["secao"])
         saida.append(_novo(m, v, j["gm"], j["gv"], j["data"], "RSSSF", fid, publico=publico,
-                           rodada=int(rod.group(1)) if rod else None, autores=autores, obs_fonte=j["obs"],
-                           secao=j["secao"], bloco=j["bloco"], awd=j.get("awd", False), campo=j.get("campo"),
-                           perna=j.get("perna")))
+                           rodada=j.get("rodada") or (int(rod.group(1)) if rod else None), autores=autores,
+                           obs_fonte=j["obs"], secao=j["secao"], bloco=j["bloco"], awd=j.get("awd", False),
+                           campo=j.get("campo"), perna=j.get("perna"), varios_dias=j.get("varios"),
+                           mando_nb=j.get("mando_nb", False), obs=list(j.get("notas", []))))
+        saida[-1]["no_fim"] = (tp, m, v, j["data"]) in NO_FIM
+        nota = OBS_RSSSF.get((tp, m, v, j["data"]))
+        if nota:
+            saida[-1]["obs"].append(nota)
     # a tabela de confrontos completa as rodadas: (1) o mesmo mando e o mesmo placar é o mesmo jogo; (2) o jogo das
     # rodadas sem par na tabela que tem lá o mando e o placar invertidos é o mesmo jogo com o mando trocado na lista das
     # rodadas (1999/00): fica o mando da tabela; (3) o mesmo mando com outro placar é o mesmo jogo, fica o placar das
@@ -216,3 +225,17 @@ def wiki_tabela(tp: str) -> list[dict]:
 
 def wiki_resultados(tp: str) -> dict[tuple[str, str], tuple[int, int]]:
     return wiki.resultados(tp)
+
+
+def wiki_todas(tp: str) -> list[dict[tuple[str, str], tuple[int, int]]]:
+    """As matrizes de todos os grupos do artigo da temporada (parte 2: pares com o mesmo mando nos dois jogos)."""
+    return wiki.todas(tp)
+
+
+def tm_gols(tp: str) -> list[dict]:
+    """Jogos das rodadas do transfermarkt ({rodada, data, m, v, gm, gv, tm_id, lances}; baixar_tm_gols.py), com o nome do
+    transfermarkt. O saison_id é o ano em que a temporada começa (2024 = 2024/25)."""
+    if "/" not in tp:
+        return []
+    arq = DADOS / "transfermarkt" / f"gols_{tp[:4]}.json"
+    return json.loads(arq.read_text(encoding="utf-8")) if arq.exists() else []

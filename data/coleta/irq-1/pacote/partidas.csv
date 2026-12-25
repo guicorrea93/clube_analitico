@@ -209,12 +209,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 197576-0118,1975/76,Liga,,23,,,Al-Talaba,Al-Hilla,1,1,,,,,,,RSSSF,iraq76,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)
 197576-0119,1975/76,Liga,,23,,,Al-Samawa,Al-Sinaa,0,0,,,,,,,RSSSF,iraq76,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)
 197576-0120,1975/76,Liga,,23,,,Al-Jaish,Al-Zawraa,1,2,,,,,,,RSSSF,iraq76,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)
-197576-0121,1975/76,Liga,,13,1976-01-12,,Diyala,Al-Jaish,2,2,,,,,,,RSSSF,iraq76,,
-197576-0122,1975/76,Liga,,13,1976-01-12,,Al-Zawraa,Al-Samawa,1,1,,,,,,,RSSSF,iraq76,,
-197576-0123,1975/76,Liga,,13,1976-01-12,,Al-Shorta,Babil,5,0,,,,,,,RSSSF,iraq76,,
-197576-0124,1975/76,Liga,,13,1976-01-12,,Al-Talaba,Al-Minaa,0,2,,,,,,,RSSSF,iraq76,,
-197576-0125,1975/76,Liga,,13,1976-01-12,,Amanat Baghdad,Al-Sinaa,1,1,,,,,,,RSSSF,iraq76,,
-197576-0126,1975/76,Liga,,13,1976-01-12,,Al-Hilla,Al-Tijara,1,1,,,,,,,RSSSF,iraq76,,
+197576-0121,1975/76,Liga,,13,,,Diyala,Al-Jaish,2,2,,,,,,,RSSSF,iraq76,,data entre 12 e 13/01 (a página dá só o intervalo)
+197576-0122,1975/76,Liga,,13,,,Al-Zawraa,Al-Samawa,1,1,,,,,,,RSSSF,iraq76,,data entre 12 e 13/01 (a página dá só o intervalo)
+197576-0123,1975/76,Liga,,13,,,Al-Shorta,Babil,5,0,,,,,,,RSSSF,iraq76,,data entre 12 e 13/01 (a página dá só o intervalo)
+197576-0124,1975/76,Liga,,13,,,Al-Talaba,Al-Minaa,0,2,,,,,,,RSSSF,iraq76,,data entre 12 e 13/01 (a página dá só o intervalo)
+197576-0125,1975/76,Liga,,13,,,Amanat Baghdad,Al-Sinaa,1,1,,,,,,,RSSSF,iraq76,,data entre 12 e 13/01 (a página dá só o intervalo)
+197576-0126,1975/76,Liga,,13,,,Al-Hilla,Al-Tijara,1,1,,,,,,,RSSSF,iraq76,,data entre 12 e 13/01 (a página dá só o intervalo)
 197576-0127,1975/76,Liga,,14,1976-02-18,,Al-Quwa Al-Jawiya,Al-Zawraa,1,1,,,,,,,RSSSF,iraq76,,
 197576-0128,1975/76,Liga,,14,1976-02-18,,Al-Shorta,Al-Minaa,1,0,,,,,,,RSSSF,iraq76,,
 197576-0129,1975/76,Liga,,14,1976-02-18,,Al-Samawa,Amanat Baghdad,1,1,,,,,,,RSSSF,iraq76,,
@@ -239,12 +239,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 197576-0148,1975/76,Liga,,25,1976-07-06,,Al-Samawa,Al-Quwa Al-Jawiya,0,4,,,,,,,RSSSF,iraq76,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)
 197576-0149,1975/76,Liga,,25,1976-07-06,,Al-Talaba,Babil,0,0,,,,,,,RSSSF,iraq76,,
 197576-0150,1975/76,Liga,,25,1976-07-06,,Diyala,Al-Shorta,1,2,,,,,,,RSSSF,iraq76,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)
-197576-0151,1975/76,Liga,,26,1976-07-10,,Al-Jaish,Diyala,3,0,,,,,,,RSSSF,iraq76,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)
-197576-0152,1975/76,Liga,,26,1976-07-10,,Al-Samawa,Al-Zawraa,0,2,,,,,,,RSSSF,iraq76,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)
-197576-0153,1975/76,Liga,,26,1976-07-10,,Babil,Al-Shorta,0,3,,,,,,,RSSSF,iraq76,,
-197576-0154,1975/76,Liga,,26,1976-07-10,,Al-Minaa,Al-Talaba,2,1,,,,,,,RSSSF,iraq76,,
-197576-0155,1975/76,Liga,,26,1976-07-10,,Al-Sinaa,Amanat Baghdad,0,1,,,,,,,RSSSF,iraq76,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)
-197576-0156,1975/76,Liga,,26,1976-07-10,,Al-Tijara,Al-Hilla,4,1,,,,,,,RSSSF,iraq76,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)
+197576-0151,1975/76,Liga,,26,,,Al-Jaish,Diyala,3,0,,,,,,,RSSSF,iraq76,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando); data entre 10 e 13/07 (a página dá só o intervalo)
+197576-0152,1975/76,Liga,,26,,,Al-Samawa,Al-Zawraa,0,2,,,,,,,RSSSF,iraq76,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando); data entre 10 e 13/07 (a página dá só o intervalo)
+197576-0153,1975/76,Liga,,26,,,Babil,Al-Shorta,0,3,,,,,,,RSSSF,iraq76,,data entre 10 e 13/07 (a página dá só o intervalo)
+197576-0154,1975/76,Liga,,26,,,Al-Minaa,Al-Talaba,2,1,,,,,,,RSSSF,iraq76,,data entre 10 e 13/07 (a página dá só o intervalo)
+197576-0155,1975/76,Liga,,26,,,Al-Sinaa,Amanat Baghdad,0,1,,,,,,,RSSSF,iraq76,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando); data entre 10 e 13/07 (a página dá só o intervalo)
+197576-0156,1975/76,Liga,,26,,,Al-Tijara,Al-Hilla,4,1,,,,,,,RSSSF,iraq76,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando); data entre 10 e 13/07 (a página dá só o intervalo)
 197677-0001,1976/77,Liga,,1,,,Al-Zawraa,Al-Talaba,1,1,,,,,,,RSSSF,iraq77,,
 197677-0002,1976/77,Liga,,1,,,Babil,Al-Jaish,2,1,,,,,,,RSSSF,iraq77,,
 197677-0003,1976/77,Liga,,1,,,Al-Sinaa,Al-Quwa Al-Jawiya,1,1,,,,,,,RSSSF,iraq77,,
@@ -479,124 +479,138 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 197879-0076,1978/79,Liga,,13,,,Al-Shorta,Al-Shabab de Baghdad,3,1,,,,,,,RSSSF,iraq79,,
 197879-0077,1978/79,Liga,,13,,,Al-Quwa Al-Jawiya,Al-Tijara,2,0,,,,,,,RSSSF,iraq79,,
 197879-0078,1978/79,Liga,,13,,,Amanat Baghdad,Al-Thawra,3,1,,,,,,,RSSSF,iraq79,,
-197980-0001,1979/80,Liga,,,,,Amanat Baghdad,Al-Bahri,3,1,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0002,1979/80,Liga,,,,,Amanat Baghdad,Al-Jaish,1,4,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0003,1979/80,Liga,,,,,Amanat Baghdad,Al-Minaa,4,0,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0004,1979/80,Liga,,,,,Amanat Baghdad,Al-Shabab de Baghdad,0,1,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0005,1979/80,Liga,,,,,Amanat Baghdad,Al-Shorta,1,1,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0006,1979/80,Liga,,,,,Amanat Baghdad,Al-Sinaa,4,0,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0007,1979/80,Liga,,,,,Amanat Baghdad,Al-Talaba,0,2,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0008,1979/80,Liga,,,,,Amanat Baghdad,Al-Quwa Al-Jawiya,0,0,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0009,1979/80,Liga,,,,,Amanat Baghdad,Al-Tijara,0,0,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0010,1979/80,Liga,,,,,Amanat Baghdad,Al-Zawraa,1,2,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0011,1979/80,Liga,,,,,Amanat Baghdad,Salahaddin,1,0,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0012,1979/80,Liga,,,,,Al-Bahri,Amanat Baghdad,0,1,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0013,1979/80,Liga,,,,,Al-Bahri,Al-Jaish,0,1,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0014,1979/80,Liga,,,,,Al-Bahri,Al-Minaa,0,1,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0015,1979/80,Liga,,,,,Al-Bahri,Al-Shabab de Baghdad,1,4,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0016,1979/80,Liga,,,,,Al-Bahri,Al-Shorta,1,2,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0017,1979/80,Liga,,,,,Al-Bahri,Al-Sinaa,1,2,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0018,1979/80,Liga,,,,,Al-Bahri,Al-Talaba,1,1,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0019,1979/80,Liga,,,,,Al-Bahri,Al-Quwa Al-Jawiya,1,2,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0020,1979/80,Liga,,,,,Al-Bahri,Al-Tijara,0,1,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0021,1979/80,Liga,,,,,Al-Bahri,Al-Zawraa,2,3,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0022,1979/80,Liga,,,,,Al-Bahri,Salahaddin,1,1,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0023,1979/80,Liga,,,,,Al-Jaish,Amanat Baghdad,1,1,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0024,1979/80,Liga,,,,,Al-Jaish,Al-Bahri,3,1,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0025,1979/80,Liga,,,,,Al-Jaish,Al-Minaa,0,0,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0026,1979/80,Liga,,,,,Al-Jaish,Al-Shabab de Baghdad,1,1,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0027,1979/80,Liga,,,,,Al-Jaish,Al-Shorta,2,3,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0028,1979/80,Liga,,,,,Al-Jaish,Al-Sinaa,1,1,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0029,1979/80,Liga,,,,,Al-Jaish,Al-Talaba,0,1,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0030,1979/80,Liga,,,,,Al-Jaish,Al-Quwa Al-Jawiya,0,0,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0031,1979/80,Liga,,,,,Al-Jaish,Al-Tijara,1,0,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0032,1979/80,Liga,,,,,Al-Jaish,Al-Zawraa,1,2,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0033,1979/80,Liga,,,,,Al-Jaish,Salahaddin,1,1,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0034,1979/80,Liga,,,,,Al-Minaa,Amanat Baghdad,3,1,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0035,1979/80,Liga,,,,,Al-Minaa,Al-Bahri,4,1,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0036,1979/80,Liga,,,,,Al-Minaa,Al-Jaish,0,0,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0037,1979/80,Liga,,,,,Al-Minaa,Al-Shabab de Baghdad,0,1,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0038,1979/80,Liga,,,,,Al-Minaa,Al-Shorta,2,2,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0039,1979/80,Liga,,,,,Al-Minaa,Al-Sinaa,4,1,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0040,1979/80,Liga,,,,,Al-Minaa,Al-Talaba,0,2,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0041,1979/80,Liga,,,,,Al-Minaa,Al-Tijara,1,0,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0042,1979/80,Liga,,,,,Al-Minaa,Al-Zawraa,1,2,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0043,1979/80,Liga,,,,,Al-Minaa,Salahaddin,0,0,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0044,1979/80,Liga,,,,,Al-Shabab de Baghdad,Amanat Baghdad,2,1,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0045,1979/80,Liga,,,,,Al-Shabab de Baghdad,Al-Bahri,3,1,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0046,1979/80,Liga,,,,,Al-Shabab de Baghdad,Al-Jaish,0,0,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0047,1979/80,Liga,,,,,Al-Shabab de Baghdad,Al-Minaa,2,2,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0048,1979/80,Liga,,,,,Al-Shabab de Baghdad,Al-Shorta,1,1,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0049,1979/80,Liga,,,,,Al-Shabab de Baghdad,Al-Sinaa,2,1,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0050,1979/80,Liga,,,,,Al-Shabab de Baghdad,Al-Talaba,0,0,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0051,1979/80,Liga,,,,,Al-Shabab de Baghdad,Al-Quwa Al-Jawiya,1,0,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0052,1979/80,Liga,,,,,Al-Shabab de Baghdad,Al-Tijara,3,0,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0053,1979/80,Liga,,,,,Al-Shabab de Baghdad,Al-Zawraa,1,1,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0054,1979/80,Liga,,,,,Al-Shabab de Baghdad,Salahaddin,1,0,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0055,1979/80,Liga,,,,,Al-Shorta,Amanat Baghdad,0,0,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0056,1979/80,Liga,,,,,Al-Shorta,Al-Bahri,4,0,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0057,1979/80,Liga,,,,,Al-Shorta,Al-Jaish,5,0,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0058,1979/80,Liga,,,,,Al-Shorta,Al-Minaa,3,1,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0059,1979/80,Liga,,,,,Al-Shorta,Al-Shabab de Baghdad,2,1,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0060,1979/80,Liga,,,,,Al-Shorta,Al-Sinaa,4,0,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0061,1979/80,Liga,,,,,Al-Shorta,Al-Tijara,2,0,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0062,1979/80,Liga,,,,,Al-Shorta,Salahaddin,1,0,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0063,1979/80,Liga,,,,,Al-Sinaa,Amanat Baghdad,0,0,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0064,1979/80,Liga,,,,,Al-Sinaa,Al-Bahri,2,1,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0065,1979/80,Liga,,,,,Al-Sinaa,Al-Jaish,1,1,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0066,1979/80,Liga,,,,,Al-Sinaa,Al-Minaa,2,1,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0067,1979/80,Liga,,,,,Al-Sinaa,Al-Shabab de Baghdad,0,1,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0068,1979/80,Liga,,,,,Al-Sinaa,Al-Shorta,0,0,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0069,1979/80,Liga,,,,,Al-Sinaa,Al-Talaba,1,0,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0070,1979/80,Liga,,,,,Al-Sinaa,Al-Quwa Al-Jawiya,1,0,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0071,1979/80,Liga,,,,,Al-Sinaa,Al-Tijara,0,0,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0072,1979/80,Liga,,,,,Al-Sinaa,Al-Zawraa,0,1,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0073,1979/80,Liga,,,,,Al-Sinaa,Salahaddin,1,0,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0074,1979/80,Liga,,,,,Al-Talaba,Amanat Baghdad,4,1,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0075,1979/80,Liga,,,,,Al-Talaba,Al-Bahri,2,1,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0076,1979/80,Liga,,,,,Al-Talaba,Al-Jaish,1,0,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0077,1979/80,Liga,,,,,Al-Talaba,Al-Minaa,3,0,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0078,1979/80,Liga,,,,,Al-Talaba,Al-Shabab de Baghdad,2,0,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0079,1979/80,Liga,,,,,Al-Talaba,Al-Sinaa,0,1,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0080,1979/80,Liga,,,,,Al-Talaba,Al-Tijara,0,0,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0081,1979/80,Liga,,,,,Al-Talaba,Salahaddin,4,1,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0082,1979/80,Liga,,,,,Al-Quwa Al-Jawiya,Amanat Baghdad,2,0,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0083,1979/80,Liga,,,,,Al-Quwa Al-Jawiya,Al-Bahri,2,0,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0084,1979/80,Liga,,,,,Al-Quwa Al-Jawiya,Al-Jaish,1,2,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0085,1979/80,Liga,,,,,Al-Quwa Al-Jawiya,Al-Shabab de Baghdad,1,0,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0086,1979/80,Liga,,,,,Al-Quwa Al-Jawiya,Al-Sinaa,1,1,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0087,1979/80,Liga,,,,,Al-Quwa Al-Jawiya,Al-Tijara,5,3,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0088,1979/80,Liga,,,,,Al-Quwa Al-Jawiya,Salahaddin,1,0,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0089,1979/80,Liga,,,,,Al-Tijara,Amanat Baghdad,1,1,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0090,1979/80,Liga,,,,,Al-Tijara,Al-Bahri,0,0,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0091,1979/80,Liga,,,,,Al-Tijara,Al-Jaish,1,1,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0092,1979/80,Liga,,,,,Al-Tijara,Al-Minaa,1,1,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0093,1979/80,Liga,,,,,Al-Tijara,Al-Shabab de Baghdad,1,0,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0094,1979/80,Liga,,,,,Al-Tijara,Al-Shorta,0,2,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0095,1979/80,Liga,,,,,Al-Tijara,Al-Sinaa,0,0,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0096,1979/80,Liga,,,,,Al-Tijara,Al-Talaba,1,0,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0097,1979/80,Liga,,,,,Al-Tijara,Al-Quwa Al-Jawiya,2,0,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0098,1979/80,Liga,,,,,Al-Tijara,Al-Zawraa,1,0,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0099,1979/80,Liga,,,,,Al-Tijara,Salahaddin,1,0,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0100,1979/80,Liga,,,,,Al-Zawraa,Amanat Baghdad,0,0,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0101,1979/80,Liga,,,,,Al-Zawraa,Al-Bahri,4,0,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0102,1979/80,Liga,,,,,Al-Zawraa,Al-Jaish,1,0,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0103,1979/80,Liga,,,,,Al-Zawraa,Al-Minaa,1,0,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0104,1979/80,Liga,,,,,Al-Zawraa,Al-Shabab de Baghdad,3,1,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0105,1979/80,Liga,,,,,Al-Zawraa,Al-Sinaa,4,0,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0106,1979/80,Liga,,,,,Al-Zawraa,Al-Tijara,1,0,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0107,1979/80,Liga,,,,,Al-Zawraa,Salahaddin,0,0,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0108,1979/80,Liga,,,,,Salahaddin,Amanat Baghdad,0,4,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0109,1979/80,Liga,,,,,Salahaddin,Al-Bahri,0,0,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0110,1979/80,Liga,,,,,Salahaddin,Al-Jaish,1,2,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0111,1979/80,Liga,,,,,Salahaddin,Al-Minaa,1,0,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0112,1979/80,Liga,,,,,Salahaddin,Al-Shabab de Baghdad,1,0,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0113,1979/80,Liga,,,,,Salahaddin,Al-Shorta,0,2,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0114,1979/80,Liga,,,,,Salahaddin,Al-Sinaa,1,1,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0115,1979/80,Liga,,,,,Salahaddin,Al-Talaba,0,0,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0116,1979/80,Liga,,,,,Salahaddin,Al-Quwa Al-Jawiya,1,2,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0117,1979/80,Liga,,,,,Salahaddin,Al-Tijara,0,1,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
-197980-0118,1979/80,Liga,,,,,Salahaddin,Al-Zawraa,0,3,,,,,,,Wikipédia,wikipedia:1979/80,,da matriz de resultados da Wikipédia (sem a data)
+197980-0001,1979/80,Liga,,1,1979-09-21,,Al-Zawraa,Al-Shorta,1,1,,,,,,,RSSSF,iraq80,,
+197980-0002,1979/80,Liga,,1,1979-09-21,,Al-Minaa,Al-Talaba,0,3,,,,,,,RSSSF,iraq80,,
+197980-0003,1979/80,Liga,,1,1979-09-22,,Al-Shabab de Baghdad,Al-Tijara,3,0,,,,,,,RSSSF,iraq80,,
+197980-0004,1979/80,Liga,,1,1979-09-23,,Amanat Baghdad,Al-Bahri,3,1,,,,,,,RSSSF,iraq80,,
+197980-0005,1979/80,Liga,,1,1979-09-24,,Al-Jaish,Al-Quwa Al-Jawiya,0,0,,,,,,,RSSSF,iraq80,,
+197980-0006,1979/80,Liga,,1,1979-09-25,,Al-Sinaa,Salahaddin,1,0,,,,,,,RSSSF,iraq80,,
+197980-0007,1979/80,Liga,,2,1979-09-26,,Al-Talaba,Al-Shorta,2,0,,,,,,,RSSSF,iraq80,,
+197980-0008,1979/80,Liga,,2,1979-09-27,,Al-Zawraa,Al-Tijara,0,1,,,,,,,RSSSF,iraq80,,
+197980-0009,1979/80,Liga,,2,1979-09-28,,Amanat Baghdad,Al-Minaa,1,3,,,,,,,RSSSF,iraq80,,
+197980-0010,1979/80,Liga,,2,1979-09-29,,Al-Shabab de Baghdad,Al-Quwa Al-Jawiya,0,1,,,,,,,RSSSF,iraq80,,
+197980-0011,1979/80,Liga,,2,1979-09-29,,Salahaddin,Al-Bahri,0,0,,,,,,,RSSSF,iraq80,,
+197980-0012,1979/80,Liga,,2,1979-09-30,,Al-Jaish,Al-Sinaa,1,1,,,,,,,RSSSF,iraq80,,
+197980-0013,1979/80,Liga,,3,1979-10-03,,Al-Tijara,Al-Shorta,0,2,,,,,,,RSSSF,iraq80,,
+197980-0014,1979/80,Liga,,3,1979-10-04,,Al-Talaba,Amanat Baghdad,4,1,,,,,,,RSSSF,iraq80,,
+197980-0015,1979/80,Liga,,3,1979-10-05,,Al-Zawraa,Al-Quwa Al-Jawiya,1,1,,,,,,,RSSSF,iraq80,,
+197980-0016,1979/80,Liga,,3,1979-10-05,,Al-Minaa,Salahaddin,0,0,,,,,,,RSSSF,iraq80,,
+197980-0017,1979/80,Liga,,3,1979-10-06,,Al-Shabab de Baghdad,Al-Sinaa,2,1,,,,,,,RSSSF,iraq80,,
+197980-0018,1979/80,Liga,,3,1979-10-07,,Al-Jaish,Al-Bahri,3,1,,,,,,,RSSSF,iraq80,,
+197980-0019,1979/80,Liga,,4,1979-10-08,,Amanat Baghdad,Al-Shorta,0,0,,,,,,,RSSSF,iraq80,,
+197980-0020,1979/80,Liga,,4,1979-10-09,,Al-Tijara,Al-Quwa Al-Jawiya,2,0,,,,,,,RSSSF,iraq80,,
+197980-0021,1979/80,Liga,,4,1979-10-10,,Al-Talaba,Salahaddin,4,1,,,,,,,RSSSF,iraq80,,
+197980-0022,1979/80,Liga,,4,1979-10-11,,Al-Zawraa,Al-Sinaa,4,0,,,,,,,RSSSF,iraq80,,
+197980-0023,1979/80,Liga,,4,1979-10-12,,Al-Jaish,Al-Minaa,0,0,,,,,,,RSSSF,iraq80,,
+197980-0024,1979/80,Liga,,4,1979-10-13,,Al-Bahri,Al-Shabab de Baghdad,1,3,,,,,,,RSSSF,iraq80,,
+197980-0025,1979/80,Liga,,5,1979-10-15,,Al-Quwa Al-Jawiya,Al-Shorta,0,1,,,,,,,RSSSF,iraq80,,
+197980-0026,1979/80,Liga,,5,1979-10-15,,Salahaddin,Amanat Baghdad,0,1,,,,,,,RSSSF,iraq80,,
+197980-0027,1979/80,Liga,,5,1979-10-16,,Al-Tijara,Al-Sinaa,0,0,,,,,,,RSSSF,iraq80,,
+197980-0028,1979/80,Liga,,5,1979-10-17,,Al-Talaba,Al-Jaish,1,0,,,,,,,RSSSF,iraq80,,
+197980-0029,1979/80,Liga,,5,1979-10-18,,Al-Zawraa,Al-Bahri,4,0,,,,,,,RSSSF,iraq80,,
+197980-0030,1979/80,Liga,,5,1979-10-19,,Al-Minaa,Al-Shabab de Baghdad,0,1,,,,,,,RSSSF,iraq80,,
+197980-0031,1979/80,Liga,,6,1979-10-22,,Al-Shorta,Salahaddin,1,0,,,,,,,RSSSF,iraq80,,
+197980-0032,1979/80,Liga,,6,1979-10-23,,Al-Sinaa,Al-Quwa Al-Jawiya,1,0,,,,,,,RSSSF,iraq80,,
+197980-0033,1979/80,Liga,,6,1979-10-24,,Amanat Baghdad,Al-Jaish,1,1,,,,,,,RSSSF,iraq80,,
+197980-0034,1979/80,Liga,,6,1979-10-25,,Al-Bahri,Al-Tijara,0,0,,,,,,,RSSSF,iraq80,,
+197980-0035,1979/80,Liga,,6,1979-10-26,,Al-Talaba,Al-Shabab de Baghdad,2,0,,,,,,,RSSSF,iraq80,,
+197980-0036,1979/80,Liga,,6,1979-10-27,,Al-Zawraa,Al-Minaa,1,0,,,,,,,RSSSF,iraq80,,
+197980-0037,1979/80,Liga,,7,1979-11-12,,Al-Sinaa,Al-Shorta,0,4,,,,,,,RSSSF,iraq80,,
+197980-0038,1979/80,Liga,,7,1979-11-12,,Salahaddin,Al-Jaish,1,1,,,,,,,RSSSF,iraq80,,
+197980-0039,1979/80,Liga,,7,1979-11-13,,Al-Quwa Al-Jawiya,Al-Bahri,2,0,,,,,,,RSSSF,iraq80,,
+197980-0040,1979/80,Liga,,7,1979-11-14,,Amanat Baghdad,Al-Shabab de Baghdad,1,2,,,,,,,RSSSF,iraq80,,
+197980-0041,1979/80,Liga,,7,1979-11-14,,Al-Minaa,Al-Tijara,1,0,,,,,,,RSSSF,iraq80,,
+197980-0042,1979/80,Liga,,7,1979-11-15,,Al-Talaba,Al-Zawraa,1,2,,,,,,,RSSSF,iraq80,,
+197980-0043,1979/80,Liga,,8,1979-11-17,,Al-Jaish,Al-Shorta,0,5,,,,,,,RSSSF,iraq80,,
+197980-0044,1979/80,Liga,,8,1979-11-18,,Al-Bahri,Al-Sinaa,1,2,,,,,,,RSSSF,iraq80,,
+197980-0045,1979/80,Liga,,8,1979-11-19,,Al-Shabab de Baghdad,Salahaddin,1,0,,,,,,,RSSSF,iraq80,,
+197980-0046,1979/80,Liga,,8,1979-11-20,,Al-Quwa Al-Jawiya,Al-Minaa,2,4,,,,,,,RSSSF,iraq80,,
+197980-0047,1979/80,Liga,,8,1979-11-21,,Amanat Baghdad,Al-Zawraa,0,0,,,,,,,RSSSF,iraq80,,
+197980-0048,1979/80,Liga,,8,1979-11-22,,Al-Tijara,Al-Talaba,1,0,,,,,,,RSSSF,iraq80,,
+197980-0049,1979/80,Liga,,9,1979-11-25,,Al-Shorta,Al-Bahri,4,0,,,,,,,RSSSF,iraq80,,
+197980-0050,1979/80,Liga,,9,1979-11-26,,Al-Jaish,Al-Shabab de Baghdad,0,0,,,,,,,RSSSF,iraq80,,
+197980-0051,1979/80,Liga,,9,1979-11-26,,Al-Minaa,Al-Sinaa,1,2,,,,,,,RSSSF,iraq80,,
+197980-0052,1979/80,Liga,,9,1979-11-26,,Salahaddin,Al-Zawraa,0,0,,,,,,,RSSSF,iraq80,,
+197980-0053,1979/80,Liga,,9,1979-11-27,,Al-Quwa Al-Jawiya,Al-Talaba,0,0,,,,,,,RSSSF,iraq80,,
+197980-0054,1979/80,Liga,,9,1979-11-28,,Amanat Baghdad,Al-Tijara,0,0,,,,,,,RSSSF,iraq80,,
+197980-0055,1979/80,Liga,,10,1979-12-04,,Al-Shabab de Baghdad,Al-Shorta,1,1,,,,,,,RSSSF,iraq80,,
+197980-0056,1979/80,Liga,,10,1979-12-05,,Al-Bahri,Al-Minaa,1,4,,,,,,,RSSSF,iraq80,,
+197980-0057,1979/80,Liga,,10,1979-12-06,,Al-Jaish,Al-Zawraa,0,1,,,,,,,RSSSF,iraq80,,
+197980-0058,1979/80,Liga,,10,1979-12-07,,Al-Sinaa,Al-Talaba,1,0,,,,,,,RSSSF,iraq80,,
+197980-0059,1979/80,Liga,,10,1979-12-10,,Al-Tijara,Salahaddin,1,0,,,,,,,RSSSF,iraq80,,
+197980-0060,1979/80,Liga,,10,1979-12-11,,Al-Quwa Al-Jawiya,Amanat Baghdad,0,0,,,,,,,RSSSF,iraq80,,
+197980-0061,1979/80,Liga,,11,1979-12-14,,Al-Minaa,Al-Shorta,2,2,,,,,,,RSSSF,iraq80,,
+197980-0062,1979/80,Liga,,11,1979-12-14,,Al-Shabab de Baghdad,Al-Zawraa,1,3,,,,,,,RSSSF,iraq80,,
+197980-0063,1979/80,Liga,,11,1979-12-15,,Al-Talaba,Al-Bahri,2,1,,,,,,,RSSSF,iraq80,,
+197980-0064,1979/80,Liga,,11,1979-12-16,,Al-Jaish,Al-Tijara,1,0,,,,,,,RSSSF,iraq80,,
+197980-0065,1979/80,Liga,,11,1979-12-17,,Al-Sinaa,Amanat Baghdad,0,0,,,,,,,RSSSF,iraq80,,
+197980-0066,1979/80,Liga,,11,1979-12-18,,Salahaddin,Al-Quwa Al-Jawiya,0,1,,,,,,,RSSSF,iraq80,,
+197980-0067,1979/80,Liga,,12,1979-12-21,,Al-Shorta,Al-Zawraa,2,1,,,,,,,RSSSF,iraq80,,
+197980-0068,1979/80,Liga,,12,1979-12-22,,Al-Talaba,Al-Minaa,2,0,,,,,,,RSSSF,iraq80,,
+197980-0069,1979/80,Liga,,12,1979-12-23,,Al-Bahri,Amanat Baghdad,0,1,,,,,,,RSSSF,iraq80,,
+197980-0070,1979/80,Liga,,12,1979-12-24,,Al-Tijara,Al-Shabab de Baghdad,1,0,,,,,,,RSSSF,iraq80,,
+197980-0071,1979/80,Liga,,12,1979-12-25,,Al-Quwa Al-Jawiya,Al-Jaish,1,2,,,,,,,RSSSF,iraq80,,
+197980-0072,1979/80,Liga,,12,1979-12-27,,Salahaddin,Al-Sinaa,1,1,,,,,,,RSSSF,iraq80,,
+197980-0073,1979/80,Liga,,13,1980-01-01,,Al-Shorta,Al-Talaba,3,2,,,,,,,RSSSF,iraq80,,
+197980-0074,1979/80,Liga,,13,1980-01-02,,Al-Tijara,Al-Zawraa,0,1,,,,,,,RSSSF,iraq80,,
+197980-0075,1979/80,Liga,,13,1980-01-03,,Al-Minaa,Amanat Baghdad,0,4,,,,,,,RSSSF,iraq80,,
+197980-0076,1979/80,Liga,,13,1980-01-04,,Al-Quwa Al-Jawiya,Al-Shabab de Baghdad,0,1,,,,,,,RSSSF,iraq80,,
+197980-0077,1979/80,Liga,,13,1980-01-05,,Al-Bahri,Salahaddin,1,1,,,,,,,RSSSF,iraq80,,
+197980-0078,1979/80,Liga,,13,1980-01-07,,Al-Sinaa,Al-Jaish,1,1,,,,,,,RSSSF,iraq80,,
+197980-0079,1979/80,Liga,,14,1980-01-11,,Al-Shorta,Al-Tijara,2,0,,,,,,,RSSSF,iraq80,,
+197980-0080,1979/80,Liga,,14,1980-01-11,,Amanat Baghdad,Al-Talaba,0,2,,,,,,,RSSSF,iraq80,,
+197980-0081,1979/80,Liga,,14,1980-01-12,,Al-Quwa Al-Jawiya,Al-Zawraa,0,1,,,,,,,RSSSF,iraq80,,
+197980-0082,1979/80,Liga,,14,1980-01-12,,Salahaddin,Al-Minaa,1,0,,,,,,,RSSSF,iraq80,,
+197980-0083,1979/80,Liga,,14,1980-01-12,,Al-Sinaa,Al-Shabab de Baghdad,0,1,,,,,,,RSSSF,iraq80,,
+197980-0084,1979/80,Liga,,14,1980-01-13,,Al-Bahri,Al-Jaish,0,1,,,,,,,RSSSF,iraq80,,
+197980-0085,1979/80,Liga,,15,1980-01-16,,Al-Shorta,Amanat Baghdad,1,1,,,,,,,RSSSF,iraq80,,
+197980-0086,1979/80,Liga,,15,1980-01-16,,Al-Quwa Al-Jawiya,Al-Tijara,5,3,,,,,,,RSSSF,iraq80,,
+197980-0087,1979/80,Liga,,15,1980-01-16,,Salahaddin,Al-Talaba,0,0,,,,,,,RSSSF,iraq80,,
+197980-0088,1979/80,Liga,,15,1980-01-17,,Al-Sinaa,Al-Zawraa,0,1,,,,,,,RSSSF,iraq80,,
+197980-0089,1979/80,Liga,,15,1980-01-17,,Al-Minaa,Al-Jaish,0,0,,,,,,,RSSSF,iraq80,,
+197980-0090,1979/80,Liga,,15,1980-01-18,,Al-Shabab de Baghdad,Al-Bahri,4,1,,,,,,,RSSSF,iraq80,,
+197980-0091,1979/80,Liga,,16,1980-01-24,,Al-Shorta,Al-Quwa Al-Jawiya,0,0,,,,,,,RSSSF,iraq80,,
+197980-0092,1979/80,Liga,,16,1980-01-24,,Amanat Baghdad,Salahaddin,4,0,,,,,,,RSSSF,iraq80,,
+197980-0093,1979/80,Liga,,16,1980-01-25,,Al-Sinaa,Al-Tijara,0,0,,,,,,,RSSSF,iraq80,,
+197980-0094,1979/80,Liga,,16,1980-01-26,,Al-Jaish,Al-Talaba,0,1,,,,,,,RSSSF,iraq80,,
+197980-0095,1979/80,Liga,,16,1980-01-27,,Al-Bahri,Al-Zawraa,2,3,,,,,,,RSSSF,iraq80,,
+197980-0096,1979/80,Liga,,16,1980-01-28,,Al-Shabab de Baghdad,Al-Minaa,2,2,,,,,,,RSSSF,iraq80,,
+197980-0097,1979/80,Liga,,17,1980-02-03,,Salahaddin,Al-Shorta,0,2,,,,,,,RSSSF,iraq80,,
+197980-0098,1979/80,Liga,,17,1980-02-03,,Al-Quwa Al-Jawiya,Al-Sinaa,1,1,,,,,,,RSSSF,iraq80,,
+197980-0099,1979/80,Liga,,17,1980-02-03,,Al-Jaish,Amanat Baghdad,4,1,,,,,,,RSSSF,iraq80,,
+197980-0100,1979/80,Liga,,17,1980-02-04,,Al-Tijara,Al-Bahri,1,0,,,,,,,RSSSF,iraq80,,
+197980-0101,1979/80,Liga,,17,1980-02-04,,Al-Shabab de Baghdad,Al-Talaba,0,0,,,,,,,RSSSF,iraq80,,
+197980-0102,1979/80,Liga,,17,1980-02-04,,Al-Minaa,Al-Zawraa,1,2,,,,,,,RSSSF,iraq80,,
+197980-0103,1979/80,Liga,,18,1980-02-10,,Al-Shorta,Al-Sinaa,0,0,,,,,,,RSSSF,iraq80,,
+197980-0104,1979/80,Liga,,18,1980-02-10,,Al-Jaish,Salahaddin,2,1,,,,,,,RSSSF,iraq80,,
+197980-0105,1979/80,Liga,,18,1980-02-11,,Al-Bahri,Al-Quwa Al-Jawiya,1,2,,,,,,,RSSSF,iraq80,,
+197980-0106,1979/80,Liga,,18,1980-02-11,,Al-Shabab de Baghdad,Amanat Baghdad,1,0,,,,,,,RSSSF,iraq80,,
+197980-0107,1979/80,Liga,,18,1980-02-12,,Al-Tijara,Al-Minaa,1,1,,,,,,,RSSSF,iraq80,,
+197980-0108,1979/80,Liga,,18,1980-02-12,,Al-Zawraa,Al-Talaba,2,0,,,,,,,RSSSF,iraq80,,
+197980-0109,1979/80,Liga,,19,1980-04-18,,Al-Shorta,Al-Jaish,3,2,,,,,,,RSSSF,iraq80,,
+197980-0110,1979/80,Liga,,19,1980-04-18,,Al-Sinaa,Al-Bahri,2,1,,,,,,,RSSSF,iraq80,,
+197980-0111,1979/80,Liga,,19,1980-04-18,,Salahaddin,Al-Shabab de Baghdad,1,0,,,,,,,RSSSF,iraq80,,
+197980-0112,1979/80,Liga,,19,1980-04-18,,Al-Minaa,Al-Quwa Al-Jawiya,1,0,,,,,,,RSSSF,iraq80,,
+197980-0113,1979/80,Liga,,19,1980-04-19,,Al-Zawraa,Amanat Baghdad,2,1,,,,,,,RSSSF,iraq80,,
+197980-0114,1979/80,Liga,,19,1980-04-19,,Al-Talaba,Al-Tijara,0,0,,,,,,,RSSSF,iraq80,,
+197980-0115,1979/80,Liga,,20,1980-04-22,,Al-Bahri,Al-Shorta,1,2,,,,,,,RSSSF,iraq80,,
+197980-0116,1979/80,Liga,,20,1980-04-22,,Al-Shabab de Baghdad,Al-Jaish,1,1,,,,,,,RSSSF,iraq80,,
+197980-0117,1979/80,Liga,,20,1980-04-23,,Al-Sinaa,Al-Minaa,1,4,,,,,,,RSSSF,iraq80,,
+197980-0118,1979/80,Liga,,20,1980-04-24,,Al-Zawraa,Salahaddin,3,0,,,,,,,RSSSF,iraq80,,
+197980-0119,1979/80,Liga,,20,1980-04-24,,Al-Talaba,Al-Quwa Al-Jawiya,1,0,,,,,,,RSSSF,iraq80,,
+197980-0120,1979/80,Liga,,20,1980-04-25,,Al-Tijara,Amanat Baghdad,1,1,,,,,,,RSSSF,iraq80,,
+197980-0121,1979/80,Liga,,21,1980-04-27,,Al-Shorta,Al-Shabab de Baghdad,2,1,,,,,,,RSSSF,iraq80,,
+197980-0122,1979/80,Liga,,21,1980-04-27,,Al-Minaa,Al-Bahri,1,0,,,,,,,RSSSF,iraq80,,
+197980-0123,1979/80,Liga,,21,1980-04-27,,Al-Zawraa,Al-Jaish,2,1,,,,,,,RSSSF,iraq80,,
+197980-0124,1979/80,Liga,,21,1980-04-28,,Al-Talaba,Al-Sinaa,0,1,,,,,,,RSSSF,iraq80,,
+197980-0125,1979/80,Liga,,21,1980-04-28,,Salahaddin,Al-Tijara,0,1,,,,,,,RSSSF,iraq80,,
+197980-0126,1979/80,Liga,,21,1980-04-28,,Amanat Baghdad,Al-Quwa Al-Jawiya,0,2,,,,,,,RSSSF,iraq80,,
+197980-0127,1979/80,Liga,,22,1980-05-02,,Al-Shorta,Al-Minaa,3,1,,,,,,,RSSSF,iraq80,,
+197980-0128,1979/80,Liga,,22,1980-05-02,,Al-Zawraa,Al-Shabab de Baghdad,1,1,,,,,,,RSSSF,iraq80,,
+197980-0129,1979/80,Liga,,22,1980-05-03,,Al-Bahri,Al-Talaba,0,0,,,,,,,RSSSF,iraq80,,
+197980-0130,1979/80,Liga,,22,1980-05-03,,Al-Tijara,Al-Jaish,1,1,,,,,,,RSSSF,iraq80,,
+197980-0131,1979/80,Liga,,22,1980-05-04,,Amanat Baghdad,Al-Sinaa,4,0,,,,,,,RSSSF,iraq80,,
+197980-0132,1979/80,Liga,,22,1980-05-04,,Al-Quwa Al-Jawiya,Salahaddin,2,1,,,,,,,RSSSF,iraq80,,
 198081-0001,1980/81,Liga,,,,,Al-Talaba,Al-Shorta,1,2,,,,,,,RSSSF,iraq81,,
 198081-0002,1980/81,Liga,,,,,Al-Talaba,Al-Quwa Al-Jawiya,1,2,,,,,,,RSSSF,iraq81,,
 198081-0003,1980/81,Liga,,,,,Al-Talaba,Al-Shabab de Baghdad,1,0,,,,,,,RSSSF,iraq81,,
@@ -1961,176 +1975,188 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 198889-0132,1988/89,Semifinais,,,1989-04-26,,Al-Quwa Al-Jawiya,Al-Talaba,1,1,5,6,,,,,RSSSF,iraq89,Jawad Abdul Kadhim; Hussein Saeed,com prorrogação; Al-Talaba venceu nos pênaltis por 6-5
 198889-0133,1988/89,Disputa do 3º lugar,,,1989-04-27,,Al-Quwa Al-Jawiya,Al-Zawraa,4,1,,,,,,,RSSSF,iraq89,"Hatem Ibrahim, Khalil Allawi, Maad Ibrahim (2); Raed Khalil",
 198889-0134,1988/89,Final,,,1989-04-28,,Al-Rasheed,Al-Talaba,1,1,5,4,,,,,RSSSF,iraq89,Riyadh Abdul Abbas; Ali Hussein Shihab,com prorrogação; Al-Rasheed venceu nos pênaltis por 5-4
-198990-0001,1989/90,Liga,,,,,Al-Bahri,Al-Jaish,0,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0002,1989/90,Liga,,,,,Al-Bahri,Al-Naft,0,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0003,1989/90,Liga,,,,,Al-Bahri,Al-Najaf,1,3,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0004,1989/90,Liga,,,,,Al-Bahri,Al-Rasheed,0,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0005,1989/90,Liga,,,,,Al-Bahri,Al-Shabab de Baghdad,1,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0006,1989/90,Liga,,,,,Al-Bahri,Al-Shorta,0,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0007,1989/90,Liga,,,,,Al-Bahri,Al-Sinaa,0,0,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0008,1989/90,Liga,,,,,Al-Bahri,Al-Sulaikh,2,0,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0009,1989/90,Liga,,,,,Al-Bahri,Al-Talaba,0,3,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0010,1989/90,Liga,,,,,Al-Bahri,Al-Quwa Al-Jawiya,0,0,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0011,1989/90,Liga,,,,,Al-Bahri,Al-Zawraa,1,0,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0012,1989/90,Liga,,,,,Al-Bahri,Erbil,1,0,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0013,1989/90,Liga,,,,,Al-Bahri,Samarra,2,2,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0014,1989/90,Liga,,,,,Al-Jaish,Al-Bahri,1,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0015,1989/90,Liga,,,,,Al-Jaish,Al-Naft,0,0,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0016,1989/90,Liga,,,,,Al-Jaish,Al-Najaf,1,0,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0017,1989/90,Liga,,,,,Al-Jaish,Al-Rasheed,0,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0018,1989/90,Liga,,,,,Al-Jaish,Al-Shabab de Baghdad,1,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0019,1989/90,Liga,,,,,Al-Jaish,Al-Shorta,0,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0020,1989/90,Liga,,,,,Al-Jaish,Al-Sinaa,1,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0021,1989/90,Liga,,,,,Al-Jaish,Al-Sulaikh,1,0,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0022,1989/90,Liga,,,,,Al-Jaish,Al-Talaba,0,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0023,1989/90,Liga,,,,,Al-Jaish,Al-Quwa Al-Jawiya,0,2,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0024,1989/90,Liga,,,,,Al-Jaish,Al-Zawraa,1,0,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0025,1989/90,Liga,,,,,Al-Jaish,Erbil,1,0,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0026,1989/90,Liga,,,,,Al-Jaish,Samarra,1,0,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0027,1989/90,Liga,,,,,Al-Naft,Al-Bahri,1,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0028,1989/90,Liga,,,,,Al-Naft,Al-Jaish,0,0,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0029,1989/90,Liga,,,,,Al-Naft,Al-Najaf,0,0,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0030,1989/90,Liga,,,,,Al-Naft,Al-Rasheed,0,2,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0031,1989/90,Liga,,,,,Al-Naft,Al-Shabab de Baghdad,2,0,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0032,1989/90,Liga,,,,,Al-Naft,Al-Shorta,1,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0033,1989/90,Liga,,,,,Al-Naft,Al-Sinaa,1,0,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0034,1989/90,Liga,,,,,Al-Naft,Al-Sulaikh,1,0,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0035,1989/90,Liga,,,,,Al-Naft,Al-Talaba,1,2,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0036,1989/90,Liga,,,,,Al-Naft,Al-Quwa Al-Jawiya,0,2,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0037,1989/90,Liga,,,,,Al-Naft,Al-Zawraa,1,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0038,1989/90,Liga,,,,,Al-Naft,Erbil,3,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0039,1989/90,Liga,,,,,Al-Naft,Samarra,1,0,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0040,1989/90,Liga,,,,,Al-Najaf,Al-Bahri,1,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0041,1989/90,Liga,,,,,Al-Najaf,Al-Jaish,4,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0042,1989/90,Liga,,,,,Al-Najaf,Al-Naft,0,0,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0043,1989/90,Liga,,,,,Al-Najaf,Al-Rasheed,2,2,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0044,1989/90,Liga,,,,,Al-Najaf,Al-Shabab de Baghdad,3,2,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0045,1989/90,Liga,,,,,Al-Najaf,Al-Shorta,0,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0046,1989/90,Liga,,,,,Al-Najaf,Al-Sinaa,0,2,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0047,1989/90,Liga,,,,,Al-Najaf,Al-Sulaikh,1,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0048,1989/90,Liga,,,,,Al-Najaf,Al-Talaba,2,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0049,1989/90,Liga,,,,,Al-Najaf,Al-Quwa Al-Jawiya,0,2,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0050,1989/90,Liga,,,,,Al-Najaf,Al-Zawraa,0,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0051,1989/90,Liga,,,,,Al-Najaf,Erbil,4,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0052,1989/90,Liga,,,,,Al-Najaf,Samarra,4,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0053,1989/90,Liga,,,,,Al-Rasheed,Al-Bahri,6,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0054,1989/90,Liga,,,,,Al-Rasheed,Al-Jaish,2,0,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0055,1989/90,Liga,,,,,Al-Rasheed,Al-Naft,0,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0056,1989/90,Liga,,,,,Al-Rasheed,Al-Najaf,3,0,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0057,1989/90,Liga,,,,,Al-Rasheed,Al-Shabab de Baghdad,3,3,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0058,1989/90,Liga,,,,,Al-Rasheed,Al-Shorta,2,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0059,1989/90,Liga,,,,,Al-Rasheed,Al-Sinaa,0,0,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0060,1989/90,Liga,,,,,Al-Rasheed,Al-Sulaikh,0,0,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0061,1989/90,Liga,,,,,Al-Rasheed,Al-Talaba,1,0,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0062,1989/90,Liga,,,,,Al-Rasheed,Al-Quwa Al-Jawiya,1,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0063,1989/90,Liga,,,,,Al-Rasheed,Al-Zawraa,0,0,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0064,1989/90,Liga,,,,,Al-Rasheed,Erbil,2,0,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0065,1989/90,Liga,,,,,Al-Rasheed,Samarra,2,0,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0066,1989/90,Liga,,,,,Al-Shabab de Baghdad,Al-Bahri,1,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0067,1989/90,Liga,,,,,Al-Shabab de Baghdad,Al-Jaish,0,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0068,1989/90,Liga,,,,,Al-Shabab de Baghdad,Al-Naft,1,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0069,1989/90,Liga,,,,,Al-Shabab de Baghdad,Al-Najaf,1,0,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0070,1989/90,Liga,,,,,Al-Shabab de Baghdad,Al-Rasheed,1,2,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0071,1989/90,Liga,,,,,Al-Shabab de Baghdad,Al-Shorta,0,3,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0072,1989/90,Liga,,,,,Al-Shabab de Baghdad,Al-Sinaa,0,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0073,1989/90,Liga,,,,,Al-Shabab de Baghdad,Al-Sulaikh,1,2,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0074,1989/90,Liga,,,,,Al-Shabab de Baghdad,Al-Talaba,0,2,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0075,1989/90,Liga,,,,,Al-Shabab de Baghdad,Al-Quwa Al-Jawiya,0,3,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0076,1989/90,Liga,,,,,Al-Shabab de Baghdad,Al-Zawraa,1,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0077,1989/90,Liga,,,,,Al-Shabab de Baghdad,Erbil,4,0,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0078,1989/90,Liga,,,,,Al-Shabab de Baghdad,Samarra,4,0,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0079,1989/90,Liga,,,,,Al-Shorta,Al-Bahri,2,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0080,1989/90,Liga,,,,,Al-Shorta,Al-Jaish,0,0,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0081,1989/90,Liga,,,,,Al-Shorta,Al-Naft,2,0,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0082,1989/90,Liga,,,,,Al-Shorta,Al-Najaf,1,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0083,1989/90,Liga,,,,,Al-Shorta,Al-Rasheed,0,0,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0084,1989/90,Liga,,,,,Al-Shorta,Al-Shabab de Baghdad,1,0,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0085,1989/90,Liga,,,,,Al-Shorta,Al-Sinaa,3,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0086,1989/90,Liga,,,,,Al-Shorta,Al-Sulaikh,2,0,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0087,1989/90,Liga,,,,,Al-Shorta,Erbil,6,0,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0088,1989/90,Liga,,,,,Al-Shorta,Samarra,0,0,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0089,1989/90,Liga,,,,,Al-Sinaa,Al-Bahri,3,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0090,1989/90,Liga,,,,,Al-Sinaa,Al-Jaish,1,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0091,1989/90,Liga,,,,,Al-Sinaa,Al-Naft,0,2,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0092,1989/90,Liga,,,,,Al-Sinaa,Al-Najaf,0,0,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0093,1989/90,Liga,,,,,Al-Sinaa,Al-Rasheed,2,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0094,1989/90,Liga,,,,,Al-Sinaa,Al-Shabab de Baghdad,0,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0095,1989/90,Liga,,,,,Al-Sinaa,Al-Shorta,0,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0096,1989/90,Liga,,,,,Al-Sinaa,Al-Sulaikh,1,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0097,1989/90,Liga,,,,,Al-Sinaa,Al-Talaba,2,2,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0098,1989/90,Liga,,,,,Al-Sinaa,Al-Quwa Al-Jawiya,1,4,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0099,1989/90,Liga,,,,,Al-Sinaa,Al-Zawraa,0,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0100,1989/90,Liga,,,,,Al-Sinaa,Erbil,2,0,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0101,1989/90,Liga,,,,,Al-Sinaa,Samarra,0,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0102,1989/90,Liga,,,,,Al-Sulaikh,Al-Bahri,1,0,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0103,1989/90,Liga,,,,,Al-Sulaikh,Al-Jaish,2,2,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0104,1989/90,Liga,,,,,Al-Sulaikh,Al-Naft,0,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0105,1989/90,Liga,,,,,Al-Sulaikh,Al-Najaf,1,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0106,1989/90,Liga,,,,,Al-Sulaikh,Al-Rasheed,1,3,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0107,1989/90,Liga,,,,,Al-Sulaikh,Al-Shabab de Baghdad,2,2,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0108,1989/90,Liga,,,,,Al-Sulaikh,Al-Shorta,0,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0109,1989/90,Liga,,,,,Al-Sulaikh,Al-Sinaa,1,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0110,1989/90,Liga,,,,,Al-Sulaikh,Al-Talaba,0,2,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0111,1989/90,Liga,,,,,Al-Sulaikh,Al-Quwa Al-Jawiya,0,2,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0112,1989/90,Liga,,,,,Al-Sulaikh,Al-Zawraa,0,0,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0113,1989/90,Liga,,,,,Al-Sulaikh,Erbil,3,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0114,1989/90,Liga,,,,,Al-Sulaikh,Samarra,0,0,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0115,1989/90,Liga,,,,,Al-Talaba,Al-Bahri,0,0,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0116,1989/90,Liga,,,,,Al-Talaba,Al-Jaish,1,2,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0117,1989/90,Liga,,,,,Al-Talaba,Al-Naft,0,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0118,1989/90,Liga,,,,,Al-Talaba,Al-Najaf,3,0,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0119,1989/90,Liga,,,,,Al-Talaba,Al-Rasheed,1,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0120,1989/90,Liga,,,,,Al-Talaba,Al-Shabab de Baghdad,2,0,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0121,1989/90,Liga,,,,,Al-Talaba,Al-Sinaa,1,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0122,1989/90,Liga,,,,,Al-Talaba,Al-Sulaikh,3,2,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0123,1989/90,Liga,,,,,Al-Talaba,Erbil,2,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0124,1989/90,Liga,,,,,Al-Talaba,Samarra,1,0,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0125,1989/90,Liga,,,,,Al-Quwa Al-Jawiya,Al-Bahri,2,0,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0126,1989/90,Liga,,,,,Al-Quwa Al-Jawiya,Al-Jaish,1,0,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0127,1989/90,Liga,,,,,Al-Quwa Al-Jawiya,Al-Naft,2,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0128,1989/90,Liga,,,,,Al-Quwa Al-Jawiya,Al-Najaf,1,0,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0129,1989/90,Liga,,,,,Al-Quwa Al-Jawiya,Al-Rasheed,1,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0130,1989/90,Liga,,,,,Al-Quwa Al-Jawiya,Al-Shabab de Baghdad,4,0,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0131,1989/90,Liga,,,,,Al-Quwa Al-Jawiya,Al-Sinaa,1,0,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0132,1989/90,Liga,,,,,Al-Quwa Al-Jawiya,Al-Sulaikh,3,0,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0133,1989/90,Liga,,,,,Al-Quwa Al-Jawiya,Erbil,3,0,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0134,1989/90,Liga,,,,,Al-Quwa Al-Jawiya,Samarra,2,0,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0135,1989/90,Liga,,,,,Al-Zawraa,Al-Bahri,3,0,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0136,1989/90,Liga,,,,,Al-Zawraa,Al-Jaish,2,2,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0137,1989/90,Liga,,,,,Al-Zawraa,Al-Naft,0,0,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0138,1989/90,Liga,,,,,Al-Zawraa,Al-Najaf,3,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0139,1989/90,Liga,,,,,Al-Zawraa,Al-Rasheed,1,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0140,1989/90,Liga,,,,,Al-Zawraa,Al-Shabab de Baghdad,2,2,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0141,1989/90,Liga,,,,,Al-Zawraa,Al-Sinaa,2,0,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0142,1989/90,Liga,,,,,Al-Zawraa,Al-Sulaikh,0,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0143,1989/90,Liga,,,,,Al-Zawraa,Erbil,2,0,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0144,1989/90,Liga,,,,,Al-Zawraa,Samarra,2,0,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0145,1989/90,Liga,,,,,Erbil,Al-Bahri,0,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0146,1989/90,Liga,,,,,Erbil,Al-Jaish,0,2,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0147,1989/90,Liga,,,,,Erbil,Al-Naft,0,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0148,1989/90,Liga,,,,,Erbil,Al-Najaf,0,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0149,1989/90,Liga,,,,,Erbil,Al-Rasheed,0,4,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0150,1989/90,Liga,,,,,Erbil,Al-Shabab de Baghdad,1,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0151,1989/90,Liga,,,,,Erbil,Al-Shorta,0,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0152,1989/90,Liga,,,,,Erbil,Al-Sinaa,2,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0153,1989/90,Liga,,,,,Erbil,Al-Sulaikh,1,0,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0154,1989/90,Liga,,,,,Erbil,Al-Talaba,0,0,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0155,1989/90,Liga,,,,,Erbil,Al-Quwa Al-Jawiya,1,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0156,1989/90,Liga,,,,,Erbil,Al-Zawraa,1,2,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0157,1989/90,Liga,,,,,Erbil,Samarra,1,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0158,1989/90,Liga,,,,,Samarra,Al-Bahri,1,2,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0159,1989/90,Liga,,,,,Samarra,Al-Jaish,2,2,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0160,1989/90,Liga,,,,,Samarra,Al-Naft,1,3,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0161,1989/90,Liga,,,,,Samarra,Al-Najaf,0,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0162,1989/90,Liga,,,,,Samarra,Al-Rasheed,0,3,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0163,1989/90,Liga,,,,,Samarra,Al-Shabab de Baghdad,0,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0164,1989/90,Liga,,,,,Samarra,Al-Shorta,1,2,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0165,1989/90,Liga,,,,,Samarra,Al-Sinaa,2,3,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0166,1989/90,Liga,,,,,Samarra,Al-Sulaikh,2,0,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0167,1989/90,Liga,,,,,Samarra,Al-Talaba,1,0,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0168,1989/90,Liga,,,,,Samarra,Al-Quwa Al-Jawiya,0,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0169,1989/90,Liga,,,,,Samarra,Al-Zawraa,1,1,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
-198990-0170,1989/90,Liga,,,,,Samarra,Erbil,1,0,,,,,,,Wikipédia,wikipedia:1989/90,,da matriz de resultados da Wikipédia (sem a data)
+198990-0001,1989/90,Liga,,2,,,Al-Sinaa,Al-Rasheed,2,1,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Kashafa"""
+198990-0002,1989/90,Liga,,15,,,Al-Jaish,Al-Talaba,0,1,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Shaab""; nota da RSSSF: round 15 match played at Dec 29 at Jaish but abandoned at 0-0 at half-time due to attendance exceeding capacity and replayed at Shaab"
+198990-0003,1989/90,Liga,,1,1989-09-16,,Al-Zawraa,Al-Rasheed,1,1,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Shaab"""
+198990-0004,1989/90,Liga,,1,1989-09-22,,Al-Sulaikh,Al-Sinaa,1,1,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Kashafa"""
+198990-0005,1989/90,Liga,,1,1989-09-22,,Al-Shabab de Baghdad,Al-Naft,1,1,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Rasheed"""
+198990-0006,1989/90,Liga,,1,1989-09-22,,Erbil,Al-Quwa Al-Jawiya,1,1,,,,,,,RSSSF,iraq90,,
+198990-0007,1989/90,Liga,,1,1989-09-22,,Al-Bahri,Al-Shorta,0,1,,,,,,,RSSSF,iraq90,,
+198990-0008,1989/90,Liga,,1,1989-09-22,,Al-Talaba,Al-Najaf,3,0,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Zawraa"""
+198990-0009,1989/90,Liga,,1,1989-09-22,,Al-Jaish,Samarra,1,0,,,,,,,RSSSF,iraq90,,
+198990-0010,1989/90,Liga,,2,1989-09-28,,Al-Talaba,Al-Jaish,1,2,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Rasheed"""
+198990-0011,1989/90,Liga,,2,1989-09-29,,Al-Shabab de Baghdad,Al-Shorta,0,3,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Shaab"""
+198990-0012,1989/90,Liga,,2,1989-09-29,,Al-Zawraa,Al-Naft,0,0,,,,,,,RSSSF,iraq90,,
+198990-0013,1989/90,Liga,,2,1989-09-29,,Al-Sulaikh,Al-Quwa Al-Jawiya,0,2,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Jaish"""
+198990-0014,1989/90,Liga,,2,1989-09-29,,Al-Najaf,Erbil,4,1,,,,,,,RSSSF,iraq90,,
+198990-0015,1989/90,Liga,,2,1989-09-29,,Samarra,Al-Bahri,1,2,,,,,,,RSSSF,iraq90,,
+198990-0016,1989/90,Liga,,3,1989-10-05,,Al-Sinaa,Al-Quwa Al-Jawiya,1,4,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Kashafa"""
+198990-0017,1989/90,Liga,,3,1989-10-05,,Al-Sulaikh,Al-Najaf,1,1,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Jaish"""
+198990-0018,1989/90,Liga,,3,1989-10-05,,Al-Shabab de Baghdad,Samarra,4,0,,,,,,,RSSSF,iraq90,,
+198990-0019,1989/90,Liga,,3,1989-10-06,,Al-Bahri,Al-Talaba,0,3,,,,,,,RSSSF,iraq90,,
+198990-0020,1989/90,Liga,,3,1989-10-06,,Erbil,Al-Jaish,0,2,,,,,,,RSSSF,iraq90,,
+198990-0021,1989/90,Liga,,3,1989-10-06,,Al-Rasheed,Al-Naft,0,1,,,,,,,RSSSF,iraq90,,
+198990-0022,1989/90,Liga,,3,1989-10-06,,Al-Zawraa,Al-Shorta,1,0,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Shaab"""
+198990-0023,1989/90,Liga,,4,1989-10-12,,Samarra,Al-Zawraa,1,1,,,,,,,RSSSF,iraq90,,
+198990-0024,1989/90,Liga,,4,1989-10-12,,Al-Sulaikh,Al-Jaish,2,2,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Kashafa"""
+198990-0025,1989/90,Liga,,4,1989-10-12,,Al-Shabab de Baghdad,Al-Talaba,0,2,,,,,,,RSSSF,iraq90,,
+198990-0026,1989/90,Liga,,4,1989-10-13,,Al-Quwa Al-Jawiya,Al-Rasheed,1,1,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Shaab"""
+198990-0027,1989/90,Liga,,4,1989-10-13,,Al-Naft,Al-Shorta,1,1,,,,,,,RSSSF,iraq90,,
+198990-0028,1989/90,Liga,,4,1989-10-13,,Al-Najaf,Al-Sinaa,0,2,,,,,,,RSSSF,iraq90,,
+198990-0029,1989/90,Liga,,4,1989-10-13,,Erbil,Al-Bahri,0,1,,,,,,,RSSSF,iraq90,,
+198990-0030,1989/90,Liga,,5,1989-10-19,,Al-Rasheed,Al-Shorta,2,1,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Shaab"""
+198990-0031,1989/90,Liga,,5,1989-10-19,,Al-Quwa Al-Jawiya,Al-Najaf,1,0,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Kashafa"""
+198990-0032,1989/90,Liga,,5,1989-10-19,,Al-Naft,Samarra,1,0,,,,,,,RSSSF,iraq90,,
+198990-0033,1989/90,Liga,,5,1989-10-19,,Al-Shabab de Baghdad,Erbil,4,0,,,,,,,RSSSF,iraq90,,
+198990-0034,1989/90,Liga,,5,1989-10-20,,Al-Sinaa,Al-Jaish,1,1,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Shabab"""
+198990-0035,1989/90,Liga,,5,1989-10-20,,Al-Zawraa,Al-Talaba,0,1,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Shaab"""
+198990-0036,1989/90,Liga,,5,1989-10-20,,Al-Bahri,Al-Sulaikh,2,0,,,,,,,RSSSF,iraq90,,
+198990-0037,1989/90,Liga,,6,1989-10-26,,Al-Naft,Al-Talaba,1,2,,,,,,,RSSSF,iraq90,,
+198990-0038,1989/90,Liga,,6,1989-10-27,,Al-Najaf,Al-Rasheed,2,2,,,,,,,RSSSF,iraq90,,
+198990-0039,1989/90,Liga,,6,1989-10-27,,Erbil,Al-Zawraa,1,2,,,,,,,RSSSF,iraq90,,
+198990-0040,1989/90,Liga,,6,1989-10-27,,Al-Jaish,Al-Quwa Al-Jawiya,0,2,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Shaab"""
+198990-0041,1989/90,Liga,,6,1989-10-27,,Al-Sinaa,Al-Bahri,3,1,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Shabab"""
+198990-0042,1989/90,Liga,,6,1989-10-27,,Al-Shorta,Samarra,0,0,,,,,,,RSSSF,iraq90,,
+198990-0043,1989/90,Liga,,6,1989-10-27,,Al-Sulaikh,Al-Shabab de Baghdad,2,2,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Rasheed"""
+198990-0044,1989/90,Liga,,7,1989-11-02,,Al-Zawraa,Al-Sulaikh,0,1,,,,,,,RSSSF,iraq90,,
+198990-0045,1989/90,Liga,,7,1989-11-02,,Al-Najaf,Al-Jaish,4,1,,,,,,,RSSSF,iraq90,,
+198990-0046,1989/90,Liga,,7,1989-11-02,,Al-Naft,Erbil,3,1,,,,,,,RSSSF,iraq90,,
+198990-0047,1989/90,Liga,,7,1989-11-03,,Al-Rasheed,Samarra,2,0,,,,,,,RSSSF,iraq90,,
+198990-0048,1989/90,Liga,,7,1989-11-03,,Al-Shorta,Al-Talaba,1,3,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Shaab"""
+198990-0049,1989/90,Liga,,7,1989-11-03,,Al-Bahri,Al-Quwa Al-Jawiya,0,0,,,,,,,RSSSF,iraq90,,
+198990-0050,1989/90,Liga,,7,1989-11-03,,Al-Shabab de Baghdad,Al-Sinaa,0,1,,,,,,,RSSSF,iraq90,,
+198990-0051,1989/90,Liga,,8,1989-11-09,,Al-Bahri,Al-Najaf,1,3,,,,,,,RSSSF,iraq90,,
+198990-0052,1989/90,Liga,,8,1989-11-09,,Al-Naft,Al-Sulaikh,1,0,,,,,,,RSSSF,iraq90,,
+198990-0053,1989/90,Liga,,8,1989-11-09,,Al-Sinaa,Al-Zawraa,0,1,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Rasheed"""
+198990-0054,1989/90,Liga,,8,1989-11-10,,Al-Jaish,Al-Rasheed,0,1,,,,,,,RSSSF,iraq90,,
+198990-0055,1989/90,Liga,,8,1989-11-10,,Al-Talaba,Samarra,1,0,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Kashafa"""
+198990-0056,1989/90,Liga,,8,1989-11-10,,Erbil,Al-Shorta,0,1,,,,,,,RSSSF,iraq90,,
+198990-0057,1989/90,Liga,,8,1989-11-10,,Al-Quwa Al-Jawiya,Al-Shabab de Baghdad,4,0,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Shaab"""
+198990-0058,1989/90,Liga,,9,1989-11-16,,Al-Talaba,Al-Rasheed,1,1,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Shaab"""
+198990-0059,1989/90,Liga,,9,1989-11-16,,Al-Jaish,Al-Bahri,1,1,,,,,,,RSSSF,iraq90,,
+198990-0060,1989/90,Liga,,9,1989-11-16,,Al-Shorta,Al-Sulaikh,2,0,,,,,,,RSSSF,iraq90,,
+198990-0061,1989/90,Liga,,9,1989-11-17,,Samarra,Erbil,1,0,,,,,,,RSSSF,iraq90,,
+198990-0062,1989/90,Liga,,9,1989-11-17,,Al-Najaf,Al-Shabab de Baghdad,3,2,,,,,,,RSSSF,iraq90,,
+198990-0063,1989/90,Liga,,9,1989-11-17,,Al-Quwa Al-Jawiya,Al-Zawraa,2,3,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Shaab"""
+198990-0064,1989/90,Liga,,9,1989-11-17,,Al-Naft,Al-Sinaa,1,0,,,,,,,RSSSF,iraq90,,
+198990-0065,1989/90,Liga,,10,1989-11-23,,Al-Zawraa,Al-Najaf,3,1,,,,,,,RSSSF,iraq90,,
+198990-0066,1989/90,Liga,,10,1989-11-23,,Al-Sulaikh,Samarra,0,0,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Jaish"""
+198990-0067,1989/90,Liga,,10,1989-11-23,,Al-Shorta,Al-Sinaa,3,1,,,,,,,RSSSF,iraq90,,
+198990-0068,1989/90,Liga,,10,1989-11-24,,Al-Rasheed,Al-Bahri,6,1,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Shaab"""
+198990-0069,1989/90,Liga,,10,1989-11-24,,Erbil,Al-Talaba,0,0,,,,,,,RSSSF,iraq90,,
+198990-0070,1989/90,Liga,,10,1989-11-24,,Al-Jaish,Al-Shabab de Baghdad,1,1,,,,,,,RSSSF,iraq90,,
+198990-0071,1989/90,Liga,,10,1989-11-24,,Al-Quwa Al-Jawiya,Al-Naft,2,1,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Shaab"""
+198990-0072,1989/90,Liga,,11,1989-11-30,,Al-Jaish,Al-Zawraa,1,0,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Shaab"""
+198990-0073,1989/90,Liga,,11,1989-11-30,,Al-Shabab de Baghdad,Al-Bahri,1,1,,,,,,,RSSSF,iraq90,,
+198990-0074,1989/90,Liga,,11,1989-11-30,,Al-Najaf,Al-Naft,0,0,,,,,,,RSSSF,iraq90,,
+198990-0075,1989/90,Liga,,11,1989-12-01,,Al-Talaba,Al-Sulaikh,3,2,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Kashafa"""
+198990-0076,1989/90,Liga,,11,1989-12-01,,Al-Rasheed,Erbil,2,0,,,,,,,RSSSF,iraq90,,
+198990-0077,1989/90,Liga,,11,1989-12-01,,Samarra,Al-Sinaa,2,3,,,,,,,RSSSF,iraq90,,
+198990-0078,1989/90,Liga,,11,1989-12-01,,Al-Shorta,Al-Quwa Al-Jawiya,0,1,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Shaab"""
+198990-0079,1989/90,Liga,,12,1989-12-07,,Al-Quwa Al-Jawiya,Samarra,2,0,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Kashafa"""
+198990-0080,1989/90,Liga,,12,1989-12-07,,Al-Sinaa,Al-Talaba,2,2,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Kashafa"""
+198990-0081,1989/90,Liga,,12,1989-12-07,,Al-Jaish,Al-Naft,0,0,,,,,,,RSSSF,iraq90,,
+198990-0082,1989/90,Liga,,12,1989-12-08,,Erbil,Al-Sulaikh,1,0,,,,,,,RSSSF,iraq90,,
+198990-0083,1989/90,Liga,,12,1989-12-08,,Al-Shabab de Baghdad,Al-Rasheed,1,2,,,,,,,RSSSF,iraq90,,
+198990-0084,1989/90,Liga,,12,1989-12-08,,Al-Bahri,Al-Zawraa,1,0,,,,,,,RSSSF,iraq90,,
+198990-0085,1989/90,Liga,,12,1989-12-08,,Al-Shorta,Al-Najaf,1,1,,,,,,,RSSSF,iraq90,,
+198990-0086,1989/90,Liga,,13,1989-12-15,,Al-Quwa Al-Jawiya,Al-Talaba,0,0,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Shaab"""
+198990-0087,1989/90,Liga,,13,1989-12-15,,Al-Shabab de Baghdad,Al-Zawraa,1,1,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Shaab"""
+198990-0088,1989/90,Liga,,13,1989-12-15,,Al-Sinaa,Erbil,2,0,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Jaish"""
+198990-0089,1989/90,Liga,,13,1989-12-15,,Al-Naft,Al-Bahri,1,1,,,,,,,RSSSF,iraq90,,
+198990-0090,1989/90,Liga,,13,1989-12-15,,Al-Sulaikh,Al-Rasheed,1,3,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Kashafa"""
+198990-0091,1989/90,Liga,,13,1989-12-15,,Al-Jaish,Al-Shorta,0,1,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Kashafa"""
+198990-0092,1989/90,Liga,,13,1989-12-15,,Samarra,Al-Najaf,0,1,,,,,,,RSSSF,iraq90,,
+198990-0093,1989/90,Liga,,14,1989-12-21,,Al-Sinaa,Al-Sulaikh,1,1,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Jaish"""
+198990-0094,1989/90,Liga,,14,1989-12-21,,Al-Quwa Al-Jawiya,Erbil,3,0,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Rasheed"""
+198990-0095,1989/90,Liga,,14,1989-12-22,,Al-Rasheed,Al-Zawraa,0,0,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Shaab"""
+198990-0096,1989/90,Liga,,14,1989-12-22,,Al-Naft,Al-Shabab de Baghdad,2,0,,,,,,,RSSSF,iraq90,,
+198990-0097,1989/90,Liga,,14,1989-12-22,,Al-Shorta,Al-Bahri,2,1,,,,,,,RSSSF,iraq90,,
+198990-0098,1989/90,Liga,,14,1989-12-22,,Al-Najaf,Al-Talaba,2,1,,,,,,,RSSSF,iraq90,,
+198990-0099,1989/90,Liga,,14,1989-12-22,,Samarra,Al-Jaish,2,2,,,,,,,RSSSF,iraq90,,
+198990-0100,1989/90,Liga,,15,1989-12-28,,Al-Shorta,Al-Shabab de Baghdad,1,0,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Shaab"""
+198990-0101,1989/90,Liga,,15,1989-12-28,,Al-Rasheed,Al-Sinaa,0,0,,,,,,,RSSSF,iraq90,,
+198990-0102,1989/90,Liga,,15,1989-12-28,,Al-Bahri,Samarra,2,2,,,,,,,RSSSF,iraq90,,
+198990-0103,1989/90,Liga,,15,1989-12-29,,Al-Naft,Al-Zawraa,1,1,,,,,,,RSSSF,iraq90,,
+198990-0104,1989/90,Liga,,15,1989-12-29,,Al-Quwa Al-Jawiya,Al-Sulaikh,3,0,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Kashafa"""
+198990-0105,1989/90,Liga,,15,1989-12-29,,Erbil,Al-Najaf,0,1,,,,,,,RSSSF,iraq90,,
+198990-0106,1989/90,Liga,,16,1990-01-04,,Al-Quwa Al-Jawiya,Al-Sinaa,1,0,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Rasheed"""
+198990-0107,1989/90,Liga,,16,1990-01-04,,Al-Talaba,Al-Bahri,0,0,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Kashafa"""
+198990-0108,1989/90,Liga,,16,1990-01-04,,Al-Jaish,Erbil,1,0,,,,,,,RSSSF,iraq90,,
+198990-0109,1989/90,Liga,,16,1990-01-05,,Al-Najaf,Al-Sulaikh,1,1,,,,,,,RSSSF,iraq90,,
+198990-0110,1989/90,Liga,,16,1990-01-05,,Samarra,Al-Shabab de Baghdad,0,1,,,,,,,RSSSF,iraq90,,
+198990-0111,1989/90,Liga,,16,1990-01-05,,Al-Naft,Al-Rasheed,0,2,,,,,,,RSSSF,iraq90,,
+198990-0112,1989/90,Liga,,16,1990-01-05,,Al-Shorta,Al-Zawraa,0,2,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Shaab"""
+198990-0113,1989/90,Liga,,17,1990-01-11,,Al-Zawraa,Samarra,2,0,,,,,,,RSSSF,iraq90,,
+198990-0114,1989/90,Liga,,17,1990-01-11,,Al-Jaish,Al-Sulaikh,1,0,,,,,,,RSSSF,iraq90,,
+198990-0115,1989/90,Liga,,17,1990-01-11,,Al-Talaba,Al-Shabab de Baghdad,2,0,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Kashafa"""
+198990-0116,1989/90,Liga,,17,1990-01-12,,Al-Rasheed,Al-Quwa Al-Jawiya,1,1,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Shaab"""
+198990-0117,1989/90,Liga,,17,1990-01-12,,Al-Shorta,Al-Naft,2,0,,,,,,,RSSSF,iraq90,,
+198990-0118,1989/90,Liga,,17,1990-01-12,,Al-Sinaa,Al-Najaf,0,0,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Kashafa"""
+198990-0119,1989/90,Liga,,17,1990-01-12,,Al-Bahri,Erbil,1,0,,,,,,,RSSSF,iraq90,,
+198990-0120,1989/90,Liga,,18,1990-01-18,,Al-Shorta,Al-Rasheed,0,0,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Shaab"""
+198990-0121,1989/90,Liga,,18,1990-01-18,,Al-Najaf,Al-Quwa Al-Jawiya,0,2,,,,,,,RSSSF,iraq90,,
+198990-0122,1989/90,Liga,,18,1990-01-18,,Al-Jaish,Al-Sinaa,1,1,,,,,,,RSSSF,iraq90,,
+198990-0123,1989/90,Liga,,18,1990-01-19,,Samarra,Al-Naft,1,3,,,,,,,RSSSF,iraq90,,
+198990-0124,1989/90,Liga,,18,1990-01-19,,Al-Talaba,Al-Zawraa,1,2,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Shaab"""
+198990-0125,1989/90,Liga,,18,1990-01-19,,Al-Sulaikh,Al-Bahri,1,0,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Shabab"""
+198990-0126,1989/90,Liga,,18,1990-01-19,,Erbil,Al-Shabab de Baghdad,1,1,,,,,,,RSSSF,iraq90,,
+198990-0127,1989/90,Liga,,19,1990-01-25,,Al-Zawraa,Erbil,2,0,,,,,,,RSSSF,iraq90,,
+198990-0128,1989/90,Liga,,19,1990-01-25,,Samarra,Al-Shorta,0,1,,,,,,,RSSSF,iraq90,,
+198990-0129,1989/90,Liga,,19,1990-01-26,,Al-Bahri,Al-Sinaa,0,0,,,,,,,RSSSF,iraq90,,
+198990-0130,1989/90,Liga,,19,1990-01-26,,Al-Shabab de Baghdad,Al-Sulaikh,1,2,,,,,,,RSSSF,iraq90,,
+198990-0131,1989/90,Liga,,20,1990-02-02,,Al-Sulaikh,Al-Zawraa,0,0,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Rasheed"""
+198990-0132,1989/90,Liga,,20,1990-02-02,,Al-Jaish,Al-Najaf,1,0,,,,,,,RSSSF,iraq90,,
+198990-0133,1989/90,Liga,,20,1990-02-02,,Al-Talaba,Al-Shorta,0,1,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Shaab"""
+198990-0134,1989/90,Liga,,20,1990-02-02,,Erbil,Al-Naft,0,1,,,,,,,RSSSF,iraq90,,
+198990-0135,1989/90,Liga,,20,1990-02-02,,Al-Sinaa,Al-Shabab de Baghdad,0,1,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Kashafa"""
+198990-0136,1989/90,Liga,,21,1990-02-22,,Al-Rasheed,Al-Jaish,2,0,,,,,,,RSSSF,iraq90,,
+198990-0137,1989/90,Liga,,21,1990-02-22,,Al-Shorta,Erbil,6,0,,,,,,,RSSSF,iraq90,,
+198990-0138,1989/90,Liga,,21,1990-02-22,,Al-Sulaikh,Al-Naft,0,1,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Jaish"""
+198990-0139,1989/90,Liga,,21,1990-02-23,,Samarra,Al-Talaba,1,0,,,,,,,RSSSF,iraq90,,
+198990-0140,1989/90,Liga,,21,1990-02-23,,Al-Najaf,Al-Bahri,1,1,,,,,,,RSSSF,iraq90,,
+198990-0141,1989/90,Liga,,21,1990-02-23,,Al-Shabab de Baghdad,Al-Quwa Al-Jawiya,0,3,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Shaab"""
+198990-0142,1989/90,Liga,,21,1990-02-23,,Al-Zawraa,Al-Sinaa,2,0,,,,,,,RSSSF,iraq90,,
+198990-0143,1989/90,Liga,,22,1990-03-01,,Al-Rasheed,Al-Talaba,1,0,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Shaab"""
+198990-0144,1989/90,Liga,,22,1990-03-01,,Al-Shabab de Baghdad,Al-Najaf,1,0,,,,,,,RSSSF,iraq90,,
+198990-0145,1989/90,Liga,,22,1990-03-01,,Al-Sulaikh,Al-Shorta,0,1,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Kashafa"""
+198990-0146,1989/90,Liga,,22,1990-03-01,,Al-Sinaa,Al-Naft,0,2,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Jaish"""
+198990-0147,1989/90,Liga,,22,1990-03-02,,Al-Bahri,Al-Jaish,0,1,,,,,,,RSSSF,iraq90,,
+198990-0148,1989/90,Liga,,22,1990-03-02,,Erbil,Samarra,1,1,,,,,,,RSSSF,iraq90,,
+198990-0149,1989/90,Liga,,22,1990-03-02,,Al-Zawraa,Al-Quwa Al-Jawiya,0,0,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Shaab"""
+198990-0150,1989/90,Liga,,23,1990-03-08,,Al-Talaba,Erbil,2,1,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Kashafa"""
+198990-0151,1989/90,Liga,,23,1990-03-08,,Samarra,Al-Sulaikh,2,0,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Bakuba"""
+198990-0152,1989/90,Liga,,23,1990-03-08,,Al-Sinaa,Al-Shorta,0,1,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Shaab"""
+198990-0153,1989/90,Liga,,23,1990-03-08,,Al-Naft,Al-Quwa Al-Jawiya,0,2,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Shaab"""
+198990-0154,1989/90,Liga,,23,1990-03-09,,Al-Najaf,Al-Zawraa,0,1,,,,,,,RSSSF,iraq90,,
+198990-0155,1989/90,Liga,,23,1990-03-09,,Al-Bahri,Al-Rasheed,0,1,,,,,,,RSSSF,iraq90,,
+198990-0156,1989/90,Liga,,23,1990-03-09,,Al-Shabab de Baghdad,Al-Jaish,0,1,,,,,,,RSSSF,iraq90,,
+198990-0157,1989/90,Liga,,24,1990-03-15,,Al-Sulaikh,Al-Talaba,0,2,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Kashafa"""
+198990-0158,1989/90,Liga,,24,1990-03-15,,Al-Naft,Al-Najaf,0,0,,,,,,,RSSSF,iraq90,,
+198990-0159,1989/90,Liga,,24,1990-03-16,,Al-Bahri,Al-Shabab de Baghdad,1,1,,,,,,,RSSSF,iraq90,,
+198990-0160,1989/90,Liga,,24,1990-03-16,,Erbil,Al-Rasheed,0,4,,,,,,,RSSSF,iraq90,,
+198990-0161,1989/90,Liga,,24,1990-03-16,,Al-Sinaa,Samarra,0,1,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Jaish"""
+198990-0162,1989/90,Liga,,24,1990-03-16,,Al-Quwa Al-Jawiya,Al-Shorta,0,0,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Shaab"""
+198990-0163,1989/90,Liga,,25,1990-03-22,,Al-Sulaikh,Erbil,3,1,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Jaish"""
+198990-0164,1989/90,Liga,,25,1990-03-22,,Al-Zawraa,Al-Bahri,3,0,,,,,,,RSSSF,iraq90,,
+198990-0165,1989/90,Liga,,25,1990-03-23,,Samarra,Al-Quwa Al-Jawiya,0,1,,,,,,,RSSSF,iraq90,,
+198990-0166,1989/90,Liga,,25,1990-03-23,,Al-Rasheed,Al-Shabab de Baghdad,3,3,,,,,,,RSSSF,iraq90,,
+198990-0167,1989/90,Liga,,25,1990-03-23,,Al-Talaba,Al-Sinaa,1,1,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Shabab"""
+198990-0168,1989/90,Liga,,25,1990-03-23,,Al-Najaf,Al-Shorta,0,1,,,,,,,RSSSF,iraq90,,
+198990-0169,1989/90,Liga,,19,1990-03-27,,Al-Rasheed,Al-Najaf,3,0,,,,,,,RSSSF,iraq90,,
+198990-0170,1989/90,Liga,,19,1990-03-28,,Al-Quwa Al-Jawiya,Al-Jaish,1,0,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Shaab"""
+198990-0171,1989/90,Liga,,25,1990-03-29,,Al-Naft,Al-Jaish,0,0,,,,,,,RSSSF,iraq90,,
+198990-0172,1989/90,Liga,,26,1990-03-30,,Al-Talaba,Al-Quwa Al-Jawiya,0,0,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Shaab"""
+198990-0173,1989/90,Liga,,26,1990-03-30,,Al-Zawraa,Al-Shabab de Baghdad,2,2,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Shaab"""
+198990-0174,1989/90,Liga,,26,1990-03-30,,Erbil,Al-Sinaa,2,1,,,,,,,RSSSF,iraq90,,
+198990-0175,1989/90,Liga,,26,1990-03-30,,Al-Bahri,Al-Naft,0,1,,,,,,,RSSSF,iraq90,,
+198990-0176,1989/90,Liga,,26,1990-03-30,,Al-Rasheed,Al-Sulaikh,0,0,,,,,,,RSSSF,iraq90,,
+198990-0177,1989/90,Liga,,26,1990-03-30,,Al-Shorta,Al-Jaish,0,0,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Kashafa"""
+198990-0178,1989/90,Liga,,26,1990-03-30,,Al-Najaf,Samarra,4,1,,,,,,,RSSSF,iraq90,,
+198990-0179,1989/90,Liga,,19,1990-04-02,,Al-Talaba,Al-Naft,0,1,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Kashafa"""
+198990-0180,1989/90,Liga,,20,1990-04-03,,Al-Quwa Al-Jawiya,Al-Bahri,2,0,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Kashafa"""
+198990-0181,1989/90,Liga,,20,1990-04-04,,Samarra,Al-Rasheed,0,3,,,,,,,RSSSF,iraq90,,
+198990-0182,1989/90,Liga,,24,1990-04-15,,Al-Zawraa,Al-Jaish,2,2,,,,,,,RSSSF,iraq90,,"local na RSSSF: ""Shaab"""
 199091-0001,1990/91,Liga,,,,,Al-Zawraa,Al-Talaba,4,1,,,,,,,RSSSF,iraq91,,
 199091-0002,1990/91,Liga,,,,,Al-Zawraa,Al-Shorta,1,0,,,,,,,RSSSF,iraq91,,
 199091-0003,1990/91,Liga,,,,,Al-Zawraa,Al-Karkh,2,1,,,,,,,RSSSF,iraq91,,
@@ -2342,376 +2368,376 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 199091-0209,1990/91,Liga,,,,,Erbil,Al-Shabab de Baghdad,0,3,,,awd,,,,RSSSF,iraq91,,decidido fora de campo: placar dado (RSSSF: tabela de confrontos: 0a3)
 199091-0210,1990/91,Liga,,,,,Erbil,Al-Jaish,1,4,,,,,,,RSSSF,iraq91,,
 199091-0211,1990/91,Liga,,,1991-05-28,,Al-Quwa Al-Jawiya,Al-Zawraa,1,6,,,,,,,RSSSF,iraq91,"Ahmed Radhi 28pen, Ibrahim Abid Nadir 31, Laith Hussein 59, Karim Saddam 68, 76, Ali Hadi; Saad Abdul-Hamed 65pen",mando da tabela de confrontos da RSSSF (Al-Quwa Al-Jawiya 1-6 Al-Zawraa; a lista da rodada dá Al-Zawraa 6-1 Al-Quwa Al-Jawiya)
-199192-0001,1991/92,Liga,,1,1991-10-03,,Al-Zawraa,Al-Talaba,3,2,,,,,,,RSSSF,iraq92,"Ahmad Radi (3); Alaa Kadim, Mahdi Kadim",
-199192-0002,1991/92,Liga,,1,1991-10-03,,Al-Salam,Al-Shorta,0,1,,,,,,,RSSSF,iraq92,Saeed Nuri,
-199192-0003,1991/92,Liga,,1,1991-10-03,,Al-Tijara,Al-Shabab de Baghdad,1,2,,,,,,,RSSSF,iraq92,,
-199192-0004,1991/92,Liga,,1,1991-10-03,,Al-Sulaikh,Salahaddin,1,0,,,,,,,RSSSF,iraq92,,
-199192-0005,1991/92,Liga,,1,1991-10-03,,Al-Karkh,Erbil,3,1,,,,,,,RSSSF,iraq92,,
-199192-0006,1991/92,Liga,,1,1991-10-03,,Al-Najaf,Al-Naft,0,0,,,,,,,RSSSF,iraq92,,
-199192-0007,1991/92,Liga,,1,1991-10-03,,Samarra,Amanat Baghdad,2,0,,,,,,,RSSSF,iraq92,,
-199192-0008,1991/92,Liga,,1,1991-10-03,,Al-Khutoot,Al-Mosul,2,0,,,,,,,RSSSF,iraq92,,
-199192-0009,1991/92,Liga,,1,1991-10-03,,Al-Kut,Al-Sinaa,0,0,,,,,,,RSSSF,iraq92,,
-199192-0010,1991/92,Liga,,1,1991-10-03,,Al-Minaa,Al-Quwa Al-Jawiya,2,2,,,,,,,RSSSF,iraq92,1st Round match played Oct 7,
-199192-0011,1991/92,Liga,,2,1991-10-10,,Al-Shorta,Al-Talaba,1,1,,,,,,,RSSSF,iraq92,Yonis A. Ali (pen); Mahdi Kadim,
-199192-0012,1991/92,Liga,,2,1991-10-10,,Al-Salam,Amanat Baghdad,0,0,,,,,,,RSSSF,iraq92,,
-199192-0013,1991/92,Liga,,2,1991-10-10,,Samarra,Salahaddin,1,1,,,,,,,RSSSF,iraq92,,
-199192-0014,1991/92,Liga,,2,1991-10-10,,Al-Mosul,Al-Tijara,3,2,,,,,,,RSSSF,iraq92,,
-199192-0015,1991/92,Liga,,2,1991-10-10,,Al-Karkh,Al-Quwa Al-Jawiya,2,3,,,,,,,RSSSF,iraq92,,
-199192-0016,1991/92,Liga,,2,1991-10-10,,Al-Zawraa,Al-Naft,1,1,,,,,,,RSSSF,iraq92,I. Abid Nadir; Ghassan Raof (pen),
-199192-0017,1991/92,Liga,,2,1991-10-10,,Al-Shabab de Baghdad,Al-Najaf,0,0,,,,,,,RSSSF,iraq92,,
-199192-0018,1991/92,Liga,,2,1991-10-10,,Al-Sulaikh,Erbil,0,2,,,,,,,RSSSF,iraq92,,
-199192-0019,1991/92,Liga,,2,1991-10-10,,Al-Khutoot,Al-Kut,0,0,,,,,,,RSSSF,iraq92,,
-199192-0020,1991/92,Liga,,2,1991-10-10,,Al-Sinaa,Al-Minaa,1,0,,,,,,,RSSSF,iraq92,,
-199192-0021,1991/92,Liga,,3,1991-10-17,,Al-Naft,Al-Talaba,1,2,,,,,,,RSSSF,iraq92,,
-199192-0022,1991/92,Liga,,3,1991-10-17,,Al-Shorta,Amanat Baghdad,1,0,,,,,,,RSSSF,iraq92,,
-199192-0023,1991/92,Liga,,3,1991-10-17,,Al-Kut,Al-Tijara,1,3,,,,,,,RSSSF,iraq92,,
-199192-0024,1991/92,Liga,,3,1991-10-17,,Al-Minaa,Al-Khutoot,0,1,,,,,,,RSSSF,iraq92,,
-199192-0025,1991/92,Liga,,3,1991-10-17,,Al-Karkh,Al-Sinaa,0,0,,,,,,,RSSSF,iraq92,,
-199192-0026,1991/92,Liga,,3,1991-10-17,,Al-Zawraa,Al-Shabab de Baghdad,2,0,,,,,,,RSSSF,iraq92,A. Radi (2),
-199192-0027,1991/92,Liga,,3,1991-10-17,,Al-Salam,Salahaddin,2,2,,,,,,,RSSSF,iraq92,,
-199192-0028,1991/92,Liga,,3,1991-10-17,,Al-Najaf,Al-Mosul,3,0,,,,,,,RSSSF,iraq92,,
-199192-0029,1991/92,Liga,,3,1991-10-17,,Samarra,Erbil,1,0,,,,,,,RSSSF,iraq92,,
-199192-0030,1991/92,Liga,,3,1991-10-17,,Al-Sulaikh,Al-Quwa Al-Jawiya,1,0,,,,,,,RSSSF,iraq92,,
-199192-0031,1991/92,Liga,,4,1991-10-24,,Amanat Baghdad,Al-Talaba,0,0,,,,,,,RSSSF,iraq92,,
-199192-0032,1991/92,Liga,,4,1991-10-24,,Al-Naft,Al-Shabab de Baghdad,4,2,,,,,,,RSSSF,iraq92,,
-199192-0033,1991/92,Liga,,4,1991-10-24,,Al-Shorta,Salahaddin,1,0,,,,,,,RSSSF,iraq92,,
-199192-0034,1991/92,Liga,,4,1991-10-24,,Al-Mosul,Al-Zawraa,1,4,,,,,,,RSSSF,iraq92,"Haris Muhammad; Raid Khalil, A. Radi (2), Laith Hussain",
-199192-0035,1991/92,Liga,,4,1991-10-24,,Al-Quwa Al-Jawiya,Samarra,3,0,,,,,,,RSSSF,iraq92,,
-199192-0036,1991/92,Liga,,4,1991-10-24,,Al-Salam,Erbil,1,1,,,,,,,RSSSF,iraq92,,
-199192-0037,1991/92,Liga,,4,1991-10-24,,Al-Najaf,Al-Kut,2,2,,,,,,,RSSSF,iraq92,,
-199192-0038,1991/92,Liga,,4,1991-10-24,,Al-Tijara,Al-Minaa,0,1,,,,,,,RSSSF,iraq92,,
-199192-0039,1991/92,Liga,,4,1991-10-24,,Al-Sulaikh,Al-Sinaa,1,2,,,,,,,RSSSF,iraq92,,
-199192-0040,1991/92,Liga,,4,1991-10-24,,Al-Khutoot,Al-Karkh,1,3,,,,,,,RSSSF,iraq92,"?; Kareem Alawi, Saad Kais (2)",
-199192-0041,1991/92,Liga,,5,1991-10-31,,Al-Shabab de Baghdad,Al-Talaba,1,2,,,,,,,RSSSF,iraq92,"Ismaeel Muhammad (pen); Amer Kasim, Ali Hussain",
-199192-0042,1991/92,Liga,,5,1991-10-31,,Amanat Baghdad,Salahaddin,2,1,,,,,,,RSSSF,iraq92,,
-199192-0043,1991/92,Liga,,5,1991-10-31,,Al-Naft,Al-Mosul,0,0,,,,,,,RSSSF,iraq92,,
-199192-0044,1991/92,Liga,,5,1991-10-31,,Al-Shorta,Erbil,2,0,,,,,,,RSSSF,iraq92,,
-199192-0045,1991/92,Liga,,5,1991-10-31,,Al-Karkh,Al-Tijara,1,0,,,,,,,RSSSF,iraq92,,
-199192-0046,1991/92,Liga,,5,1991-10-31,,Al-Sulaikh,Al-Khutoot,0,0,,,,,,,RSSSF,iraq92,,
-199192-0047,1991/92,Liga,,5,1991-10-31,,Samarra,Al-Sinaa,1,3,,,,,,,RSSSF,iraq92,,
-199192-0048,1991/92,Liga,,5,1991-10-31,,Al-Minaa,Al-Najaf,0,0,,,,,,,RSSSF,iraq92,,
-199192-0049,1991/92,Liga,,5,1991-10-31,,Al-Salam,Al-Quwa Al-Jawiya,1,2,,,,,,,RSSSF,iraq92,,
-199192-0050,1991/92,Liga,,5,1991-10-31,,Al-Zawraa,Al-Kut,6,0,,,,,,,RSSSF,iraq92,,
-199192-0051,1991/92,Liga,,6,1991-11-07,,Al-Talaba,Salahaddin,3,0,,,,,,,RSSSF,iraq92,,
-199192-0052,1991/92,Liga,,6,1991-11-07,,Al-Shorta,Al-Quwa Al-Jawiya,0,0,,,,,,,RSSSF,iraq92,,
-199192-0053,1991/92,Liga,,6,1991-11-07,,Al-Salam,Al-Sinaa,4,0,,,,,,,RSSSF,iraq92,,
-199192-0054,1991/92,Liga,,6,1991-11-07,,Al-Najaf,Al-Karkh,1,0,,,,,,,RSSSF,iraq92,,
-199192-0055,1991/92,Liga,,6,1991-11-07,,Al-Tijara,Al-Sulaikh,2,0,,,,,,,RSSSF,iraq92,,
-199192-0056,1991/92,Liga,,6,1991-11-07,,Al-Mosul,Al-Shabab de Baghdad,1,1,,,,,,,RSSSF,iraq92,,
-199192-0057,1991/92,Liga,,6,1991-11-07,,Amanat Baghdad,Erbil,3,1,,,,,,,RSSSF,iraq92,,
-199192-0058,1991/92,Liga,,6,1991-11-07,,Al-Naft,Al-Kut,3,0,,,,,,,RSSSF,iraq92,,
-199192-0059,1991/92,Liga,,6,1991-11-07,,Al-Zawraa,Al-Minaa,5,2,,,,,,,RSSSF,iraq92,,
-199192-0060,1991/92,Liga,,6,1991-11-07,,Al-Khutoot,Samarra,2,2,,,,,,,RSSSF,iraq92,,
-199192-0061,1991/92,Liga,,7,1991-11-14,,Al-Kut,Al-Shabab de Baghdad,2,2,,,,,,,RSSSF,iraq92,,
-199192-0062,1991/92,Liga,,7,1991-11-14,,Amanat Baghdad,Al-Quwa Al-Jawiya,1,2,,,,,,,RSSSF,iraq92,,
-199192-0063,1991/92,Liga,,7,1991-11-14,,Al-Minaa,Al-Naft,0,3,,,,,,,RSSSF,iraq92,,
-199192-0064,1991/92,Liga,,7,1991-11-14,,Al-Shorta,Al-Sinaa,4,0,,,,,,,RSSSF,iraq92,"Ziad Tarik, Sadoon Yosif, Saeed Nori, Saad Najim",
-199192-0065,1991/92,Liga,,7,1991-11-14,,Al-Salam,Al-Khutoot,1,2,,,,,,,RSSSF,iraq92,,
-199192-0066,1991/92,Liga,,7,1991-11-14,,Al-Mosul,Al-Talaba,0,3,,,,,,,RSSSF,iraq92,,
-199192-0067,1991/92,Liga,,7,1991-11-14,,Salahaddin,Erbil,1,3,,,,,,,RSSSF,iraq92,,
-199192-0068,1991/92,Liga,,7,1991-11-14,,Al-Zawraa,Al-Karkh,2,3,,,,,,,RSSSF,iraq92,,
-199192-0069,1991/92,Liga,,7,1991-11-14,,Al-Sulaikh,Al-Najaf,0,0,,,,,,,RSSSF,iraq92,,
-199192-0070,1991/92,Liga,,7,1991-11-14,,Samarra,Al-Tijara,0,1,,,,,,,RSSSF,iraq92,,
-199192-0071,1991/92,Liga,,8,1991-11-21,,Al-Talaba,Erbil,4,1,,,,,,,RSSSF,iraq92,,
-199192-0072,1991/92,Liga,,8,1991-11-21,,Al-Quwa Al-Jawiya,Salahaddin,1,0,,,,,,,RSSSF,iraq92,Akrum Ammanueel,
-199192-0073,1991/92,Liga,,8,1991-11-21,,Amanat Baghdad,Al-Sinaa,1,1,,,,,,,RSSSF,iraq92,,
-199192-0074,1991/92,Liga,,8,1991-11-21,,Al-Naft,Al-Karkh,0,0,,,,,,,RSSSF,iraq92,,
-199192-0075,1991/92,Liga,,8,1991-11-21,,Al-Najaf,Samarra,0,0,,,,,,,RSSSF,iraq92,,
-199192-0076,1991/92,Liga,,8,1991-11-21,,Al-Kut,Al-Mosul,1,0,,,,,,,RSSSF,iraq92,,
-199192-0077,1991/92,Liga,,8,1991-11-21,,Al-Shabab de Baghdad,Al-Minaa,1,1,,,,,,,RSSSF,iraq92,,
-199192-0078,1991/92,Liga,,8,1991-11-21,,Al-Shorta,Al-Khutoot,0,0,,,,,,,RSSSF,iraq92,,
-199192-0079,1991/92,Liga,,8,1991-11-21,,Al-Zawraa,Al-Sulaikh,8,0,,,,,,,RSSSF,iraq92,"A. Radi (2), K. Sadam (2), L. Hussain (2), I. Abid Nadir, Raid Khalil",
-199192-0080,1991/92,Liga,,8,1991-11-21,,Al-Salam,Al-Tijara,3,2,,,,,,,RSSSF,iraq92,,
-199192-0081,1991/92,Liga,,9,1991-11-28,,Al-Quwa Al-Jawiya,Erbil,3,1,,,,,,,RSSSF,iraq92,,
-199192-0082,1991/92,Liga,,9,1991-11-28,,Al-Karkh,Al-Shabab de Baghdad,1,1,,,,,,,RSSSF,iraq92,Saad Kais; Alaa Abdul Jabbar,
-199192-0083,1991/92,Liga,,9,1991-11-28,,Al-Naft,Al-Sulaikh,1,0,,,,,,,RSSSF,iraq92,,
-199192-0084,1991/92,Liga,,9,1991-11-28,,Al-Shorta,Al-Tijara,2,0,,,,,,,RSSSF,iraq92,,
-199192-0085,1991/92,Liga,,9,1991-11-28,,Al-Najaf,Al-Salam,1,0,,,,,,,RSSSF,iraq92,,
-199192-0086,1991/92,Liga,,9,1991-11-28,,Al-Kut,Al-Talaba,0,0,,,,,,,RSSSF,iraq92,,
-199192-0087,1991/92,Liga,,9,1991-11-28,,Al-Mosul,Al-Minaa,4,1,,,,,,,RSSSF,iraq92,,
-199192-0088,1991/92,Liga,,9,1991-11-28,,Al-Sinaa,Salahaddin,0,0,,,,,,,RSSSF,iraq92,,
-199192-0089,1991/92,Liga,,9,1991-11-28,,Al-Zawraa,Samarra,4,0,,,,,,,RSSSF,iraq92,,
-199192-0090,1991/92,Liga,,9,1991-11-28,,Amanat Baghdad,Al-Khutoot,0,0,,,,,,,RSSSF,iraq92,,
-199192-0091,1991/92,Liga,,10,1991-12-05,,Al-Quwa Al-Jawiya,Al-Talaba,2,0,,,,,,,RSSSF,iraq92,,
-199192-0092,1991/92,Liga,,10,1991-12-05,,Al-Sinaa,Erbil,3,0,,,,,,,RSSSF,iraq92,,
-199192-0093,1991/92,Liga,,10,1991-12-05,,Al-Khutoot,Salahaddin,2,1,,,,,,,RSSSF,iraq92,,
-199192-0094,1991/92,Liga,,10,1991-12-05,,Al-Shabab de Baghdad,Al-Sulaikh,0,0,,,,,,,RSSSF,iraq92,,
-199192-0095,1991/92,Liga,,10,1991-12-05,,Samarra,Al-Naft,1,0,,,,,,,RSSSF,iraq92,,
-199192-0096,1991/92,Liga,,10,1991-12-05,,Al-Zawraa,Al-Salam,1,0,,,,,,,RSSSF,iraq92,L. Hussain,
-199192-0097,1991/92,Liga,,10,1991-12-05,,Al-Shorta,Al-Najaf,1,0,,,,,,,RSSSF,iraq92,,
-199192-0098,1991/92,Liga,,10,1991-12-05,,Amanat Baghdad,Al-Tijara,1,0,,,,,,,RSSSF,iraq92,,
-199192-0099,1991/92,Liga,,10,1991-12-05,,Al-Mosul,Al-Karkh,1,2,,,,,,,RSSSF,iraq92,,
-199192-0100,1991/92,Liga,,10,1991-12-05,,Al-Minaa,Al-Kut,1,0,,,,,,,RSSSF,iraq92,,
-199192-0101,1991/92,Liga,,11,1991-12-12,,Al-Talaba,Al-Minaa,3,0,,,,,,,RSSSF,iraq92,,
-199192-0102,1991/92,Liga,,11,1991-12-12,,Al-Khutoot,Erbil,5,1,,,,,,,RSSSF,iraq92,,
-199192-0103,1991/92,Liga,,11,1991-12-12,,Al-Tijara,Salahaddin,1,2,,,,,,,RSSSF,iraq92,,
-199192-0104,1991/92,Liga,,11,1991-12-12,,Al-Najaf,Amanat Baghdad,0,0,,,,,,,RSSSF,iraq92,,
-199192-0105,1991/92,Liga,,11,1991-12-12,,Al-Naft,Al-Salam,2,1,,,,,,,RSSSF,iraq92,,
-199192-0106,1991/92,Liga,,11,1991-12-12,,Al-Quwa Al-Jawiya,Al-Sinaa,2,0,,,,,,,RSSSF,iraq92,"Akrum Ammanueel, Sabah Ijair",
-199192-0107,1991/92,Liga,,11,1991-12-12,,Al-Kut,Al-Karkh,1,1,,,,,,,RSSSF,iraq92,,
-199192-0108,1991/92,Liga,,11,1991-12-12,,Al-Mosul,Al-Sulaikh,0,0,,,,,,,RSSSF,iraq92,,
-199192-0109,1991/92,Liga,,11,1991-12-12,,Al-Shabab de Baghdad,Samarra,3,3,,,,,,,RSSSF,iraq92,,
-199192-0110,1991/92,Liga,,11,1991-12-12,,Al-Shorta,Al-Zawraa,0,1,,,,,,,RSSSF,iraq92,,
-199192-0111,1991/92,Liga,,12,1991-12-19,,Al-Quwa Al-Jawiya,Al-Khutoot,1,1,,,,,,,RSSSF,iraq92,Sabah Ijair; Raheem Hameed 59,
-199192-0112,1991/92,Liga,,12,1991-12-19,,Al-Sulaikh,Al-Kut,0,0,,,,,,,RSSSF,iraq92,,
-199192-0113,1991/92,Liga,,12,1991-12-19,,Al-Tijara,Erbil,0,1,,,,,,,RSSSF,iraq92,,
-199192-0114,1991/92,Liga,,12,1991-12-19,,Al-Shabab de Baghdad,Al-Salam,1,1,,,,,,,RSSSF,iraq92,,
-199192-0115,1991/92,Liga,,12,1991-12-19,,Al-Shorta,Al-Naft,3,0,,,,,,,RSSSF,iraq92,,
-199192-0116,1991/92,Liga,,12,1991-12-19,,Al-Karkh,Al-Minaa,3,0,,,,,,,RSSSF,iraq92,,
-199192-0117,1991/92,Liga,,12,1991-12-19,,Al-Sinaa,Al-Talaba,0,1,,,,,,,RSSSF,iraq92,,
-199192-0118,1991/92,Liga,,12,1991-12-19,,Al-Mosul,Samarra,1,1,,,,,,,RSSSF,iraq92,,
-199192-0119,1991/92,Liga,,12,1991-12-19,,Al-Najaf,Salahaddin,0,0,,,,,,,RSSSF,iraq92,,
-199192-0120,1991/92,Liga,,12,1991-12-19,,Amanat Baghdad,Al-Zawraa,1,0,,,,,,,RSSSF,iraq92,,
-199192-0121,1991/92,Liga,,13,1991-12-26,,Al-Karkh,Al-Talaba,1,2,,,,,,,RSSSF,iraq92,,
-199192-0122,1991/92,Liga,,13,1991-12-26,,Al-Quwa Al-Jawiya,Al-Tijara,1,0,,,,,,,RSSSF,iraq92,A. Ammanueel (pen),
-199192-0123,1991/92,Liga,,13,1991-12-26,,Al-Mosul,Al-Salam,0,0,,,,,,,RSSSF,iraq92,,
-199192-0124,1991/92,Liga,,13,1991-12-26,,Al-Shorta,Al-Shabab de Baghdad,1,1,,,,,,,RSSSF,iraq92,,
-199192-0125,1991/92,Liga,,13,1991-12-26,,Al-Naft,Amanat Baghdad,3,1,,,,,,,RSSSF,iraq92,,
-199192-0126,1991/92,Liga,,13,1991-12-26,,Al-Sinaa,Al-Khutoot,1,2,,,,,,,RSSSF,iraq92,,
-199192-0127,1991/92,Liga,,13,1991-12-26,,Al-Minaa,Al-Sulaikh,0,0,,,,,,,RSSSF,iraq92,,
-199192-0128,1991/92,Liga,,13,1991-12-26,,Samarra,Al-Kut,3,0,,,,,,,RSSSF,iraq92,,
-199192-0129,1991/92,Liga,,13,1991-12-26,,Al-Najaf,Erbil,2,0,,,,,,,RSSSF,iraq92,,
-199192-0130,1991/92,Liga,,13,1991-12-26,,Al-Zawraa,Salahaddin,0,0,,,,,,,RSSSF,iraq92,,
-199192-0131,1991/92,Liga,,14,1992-01-02,,Al-Karkh,Al-Sulaikh,3,0,,,,,,,RSSSF,iraq92,,
-199192-0132,1991/92,Liga,,14,1992-01-02,,Al-Sinaa,Al-Tijara,0,0,,,,,,,RSSSF,iraq92,,
-199192-0133,1991/92,Liga,,14,1992-01-02,,Al-Kut,Al-Salam,0,2,,,,,,,RSSSF,iraq92,,
-199192-0134,1991/92,Liga,,14,1992-01-02,,Al-Zawraa,Erbil,2,1,,,,,,,RSSSF,iraq92,"L. Hussain, K. Sadam (pen); ?",
-199192-0135,1991/92,Liga,,14,1992-01-02,,Al-Naft,Salahaddin,0,0,,,,,,,RSSSF,iraq92,,
-199192-0136,1991/92,Liga,,14,1992-01-02,,Al-Khutoot,Al-Talaba,1,1,,,,,,,RSSSF,iraq92,Raheem Hameed; Alaa Kadim,
-199192-0137,1991/92,Liga,,14,1992-01-02,,Al-Minaa,Samarra,3,0,,,,,,,RSSSF,iraq92,,
-199192-0138,1991/92,Liga,,14,1992-01-02,,Al-Quwa Al-Jawiya,Al-Najaf,2,0,,,,,,,RSSSF,iraq92,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)
-199192-0139,1991/92,Liga,,14,1992-01-02,,Al-Mosul,Al-Shorta,1,0,,,,,,,RSSSF,iraq92,Muhammad Fathi,
-199192-0140,1991/92,Liga,,14,1992-01-02,,Al-Shabab de Baghdad,Amanat Baghdad,0,0,,,,,,,RSSSF,iraq92,,
-199192-0141,1991/92,Liga,,15,1992-01-09,,Al-Salam,Al-Talaba,0,2,,,,,,,RSSSF,iraq92,,
-199192-0142,1991/92,Liga,,15,1992-01-09,,Al-Naft,Al-Tijara,1,0,,,,,,,RSSSF,iraq92,,
-199192-0143,1991/92,Liga,,15,1992-01-09,,Al-Sulaikh,Amanat Baghdad,0,2,,,,,,,RSSSF,iraq92,,
-199192-0144,1991/92,Liga,,15,1992-01-09,,Al-Shabab de Baghdad,Al-Khutoot,1,0,,,,,,,RSSSF,iraq92,,
-199192-0145,1991/92,Liga,,15,1992-01-09,,Al-Karkh,Salahaddin,2,1,,,,,,,RSSSF,iraq92,,
-199192-0146,1991/92,Liga,,15,1992-01-09,,Al-Najaf,Al-Zawraa,1,4,,,,,,,RSSSF,iraq92,"Abdul Ameer Naji, L. Hussain, K. Sadam (2); Ali Hashim (pen)",
-199192-0147,1991/92,Liga,,15,1992-01-09,,Al-Shorta,Samarra,2,0,,,,,,,RSSSF,iraq92,,
-199192-0148,1991/92,Liga,,15,1992-01-09,,Al-Sinaa,Al-Mosul,1,1,,,,,,,RSSSF,iraq92,,
-199192-0149,1991/92,Liga,,15,1992-01-09,,Al-Minaa,Erbil,1,1,,,,,,,RSSSF,iraq92,,
-199192-0150,1991/92,Liga,,15,1992-01-09,,Al-Quwa Al-Jawiya,Al-Kut,3,1,,,,,,,RSSSF,iraq92,,
-199192-0151,1991/92,Liga,,19,1992-01-16,,Al-Khutoot,Al-Tijara,0,0,,,,,,,RSSSF,iraq92,,
-199192-0152,1991/92,Liga,,19,1992-01-16,,Al-Karkh,Samarra,3,1,,,,,,,RSSSF,iraq92,,
-199192-0153,1991/92,Liga,,19,1992-01-16,,Al-Salam,Al-Minaa,2,1,,,,,,,RSSSF,iraq92,,
-199192-0154,1991/92,Liga,,19,1992-01-16,,Al-Naft,Erbil,0,0,,,,,,,RSSSF,iraq92,,
-199192-0155,1991/92,Liga,,19,1992-01-16,,Al-Shabab de Baghdad,Salahaddin,1,3,,,,,,,RSSSF,iraq92,,
-199192-0156,1991/92,Liga,,19,1992-01-16,,Al-Sulaikh,Al-Talaba,1,3,,,,,,,RSSSF,iraq92,,
-199192-0157,1991/92,Liga,,19,1992-01-16,,Al-Sinaa,Al-Najaf,0,1,,,,,,,RSSSF,iraq92,,
-199192-0158,1991/92,Liga,,19,1992-01-16,,Al-Mosul,Amanat Baghdad,2,0,,,,,,,RSSSF,iraq92,,
-199192-0159,1991/92,Liga,,19,1992-01-16,,Al-Kut,Al-Shorta,1,0,,,,,,,RSSSF,iraq92,,
-199192-0160,1991/92,Liga,,19,1992-01-16,,Al-Quwa Al-Jawiya,Al-Zawraa,0,0,,,,,,,RSSSF,iraq92,,
-199192-0161,1991/92,Liga,,17,1992-01-23,,Al-Sulaikh,Al-Salam,0,0,,,,,,,RSSSF,iraq92,,
-199192-0162,1991/92,Liga,,17,1992-01-23,,Al-Karkh,Al-Shorta,2,0,,,,,,,RSSSF,iraq92,"Kareem Shakir, Munthir Khalaf",
-199192-0163,1991/92,Liga,,17,1992-01-23,,Al-Quwa Al-Jawiya,Al-Shabab de Baghdad,0,0,,,,,,,RSSSF,iraq92,,
-199192-0164,1991/92,Liga,,17,1992-01-23,,Al-Kut,Salahaddin,1,2,,,,,,,RSSSF,iraq92,,
-199192-0165,1991/92,Liga,,17,1992-01-23,,Al-Mosul,Erbil,1,0,,,,,,,RSSSF,iraq92,,
-199192-0166,1991/92,Liga,,17,1992-01-23,,Samarra,Al-Talaba,1,5,,,,,,,RSSSF,iraq92,,
-199192-0167,1991/92,Liga,,17,1992-01-23,,Al-Najaf,Al-Tijara,1,1,,,,,,,RSSSF,iraq92,,
-199192-0168,1991/92,Liga,,17,1992-01-23,,Al-Khutoot,Al-Zawraa,0,0,,,,,,,RSSSF,iraq92,,
-199192-0169,1991/92,Liga,,17,1992-01-23,,Al-Naft,Al-Sinaa,2,0,,,,,,,RSSSF,iraq92,,
-199192-0170,1991/92,Liga,,17,1992-01-23,,Amanat Baghdad,Al-Minaa,0,0,,,,,,,RSSSF,iraq92,,
-199192-0171,1991/92,Liga,,18,1992-01-30,,Al-Talaba,Al-Najaf,2,0,,,,,,,RSSSF,iraq92,,
-199192-0172,1991/92,Liga,,18,1992-01-30,,Samarra,Al-Salam,0,1,,,,,,,RSSSF,iraq92,,
-199192-0173,1991/92,Liga,,18,1992-01-30,,Al-Tijara,Al-Zawraa,0,2,,,,,,,RSSSF,iraq92,"K. Sadam (pen), Laith Hussain",
-199192-0174,1991/92,Liga,,18,1992-01-30,,Al-Karkh,Amanat Baghdad,1,0,,,,,,,RSSSF,iraq92,Saad Kais,
-199192-0175,1991/92,Liga,,18,1992-01-30,,Al-Shabab de Baghdad,Al-Sinaa,0,1,,,,,,,RSSSF,iraq92,,
-199192-0176,1991/92,Liga,,18,1992-01-30,,Al-Shorta,Al-Sulaikh,1,0,,,,,,,RSSSF,iraq92,,
-199192-0177,1991/92,Liga,,18,1992-01-30,,Al-Khutoot,Al-Naft,0,4,,,,,,,RSSSF,iraq92,,
-199192-0178,1991/92,Liga,,18,1992-01-30,,Al-Minaa,Salahaddin,0,0,,,,,,,RSSSF,iraq92,,
-199192-0179,1991/92,Liga,,18,1992-01-30,,Al-Quwa Al-Jawiya,Al-Mosul,2,0,,,,,,,RSSSF,iraq92,,
-199192-0180,1991/92,Liga,,18,1992-01-30,,Erbil,Al-Kut,2,2,,,,,,,RSSSF,iraq92,,
-199192-0181,1991/92,Liga,,16,1992-02-06,,Al-Tijara,Al-Talaba,0,2,,,,,,,RSSSF,iraq92,,
-199192-0182,1991/92,Liga,,16,1992-02-06,,Al-Sulaikh,Samarra,1,1,,,,,,,RSSSF,iraq92,,
-199192-0183,1991/92,Liga,,16,1992-02-06,,Al-Karkh,Al-Salam,0,1,,,,,,,RSSSF,iraq92,,
-199192-0184,1991/92,Liga,,16,1992-02-06,,Al-Sinaa,Al-Zawraa,1,4,,,,,,,RSSSF,iraq92,"Ali Hassan; K. Sadam, Naeem Sadam, A. Radi",
-199192-0185,1991/92,Liga,,16,1992-02-06,,Al-Shabab de Baghdad,Erbil,1,2,,,,,,,RSSSF,iraq92,,
-199192-0186,1991/92,Liga,,16,1992-02-06,,Al-Najaf,Al-Khutoot,0,0,,,,,,,RSSSF,iraq92,,
-199192-0187,1991/92,Liga,,16,1992-02-06,,Al-Minaa,Al-Shorta,2,2,,,,,,,RSSSF,iraq92,,
-199192-0188,1991/92,Liga,,16,1992-02-06,,Al-Quwa Al-Jawiya,Al-Naft,2,1,,,,,,,RSSSF,iraq92,,
-199192-0189,1991/92,Liga,,16,1992-02-06,,Al-Kut,Amanat Baghdad,0,0,,,,,,,RSSSF,iraq92,,
-199192-0190,1991/92,Liga,,16,1992-02-06,,Al-Mosul,Salahaddin,1,1,,,,,,,RSSSF,iraq92,,
-199192-0191,1991/92,Liga,,1,1992-02-20,,Al-Talaba,Al-Zawraa,2,3,,,,,,,RSSSF,iraq92,"I. Abid Nadir 8, Ali Hadi 34, A. Radi 58; Habib Jafar 15, Alaa Kadim 90",
-199192-0192,1991/92,Liga,,1,1992-02-20,,Al-Shorta,Al-Salam,1,0,,,,,,,RSSSF,iraq92,Saad Najim,
-199192-0193,1991/92,Liga,,1,1992-02-20,,Al-Shabab de Baghdad,Al-Tijara,0,0,,,,,,,RSSSF,iraq92,,
-199192-0194,1991/92,Liga,,1,1992-02-20,,Salahaddin,Al-Sulaikh,2,0,,,,,,,RSSSF,iraq92,,
-199192-0195,1991/92,Liga,,1,1992-02-20,,Erbil,Al-Karkh,2,2,,,,,,,RSSSF,iraq92,,
-199192-0196,1991/92,Liga,,1,1992-02-20,,Al-Naft,Al-Najaf,2,0,,,,,,,RSSSF,iraq92,,
-199192-0197,1991/92,Liga,,1,1992-02-20,,Amanat Baghdad,Samarra,0,0,,,,,,,RSSSF,iraq92,,
-199192-0198,1991/92,Liga,,1,1992-02-20,,Al-Mosul,Al-Khutoot,1,1,,,,,,,RSSSF,iraq92,,
-199192-0199,1991/92,Liga,,1,1992-02-20,,Al-Sinaa,Al-Kut,1,1,,,,,,,RSSSF,iraq92,,
-199192-0200,1991/92,Liga,,1,1992-02-20,,Al-Quwa Al-Jawiya,Al-Minaa,1,1,,,,,,,RSSSF,iraq92,"Amer Taha, Radi Ishnaishil (og); Majid Abbas, Akrum Ammanueel",
-199192-0201,1991/92,Liga,,2,1992-02-27,,Al-Talaba,Al-Shorta,0,1,,,,,,,RSSSF,iraq92,,
-199192-0202,1991/92,Liga,,2,1992-02-27,,Amanat Baghdad,Al-Salam,1,0,,,,,,,RSSSF,iraq92,,
-199192-0203,1991/92,Liga,,2,1992-02-27,,Salahaddin,Samarra,0,0,,,,,,,RSSSF,iraq92,,
-199192-0204,1991/92,Liga,,2,1992-02-27,,Al-Tijara,Al-Mosul,0,0,,,,,,,RSSSF,iraq92,,
-199192-0205,1991/92,Liga,,2,1992-02-27,,Al-Quwa Al-Jawiya,Al-Karkh,0,1,,,,,,,RSSSF,iraq92,,
-199192-0206,1991/92,Liga,,2,1992-02-27,,Al-Naft,Al-Zawraa,1,1,,,,,,,RSSSF,iraq92,A. Radi (pen); Shakir Abod,
-199192-0207,1991/92,Liga,,2,1992-02-27,,Al-Najaf,Al-Shabab de Baghdad,2,0,,,,,,,RSSSF,iraq92,,
-199192-0208,1991/92,Liga,,2,1992-02-27,,Erbil,Al-Sulaikh,0,0,,,,,,,RSSSF,iraq92,,
-199192-0209,1991/92,Liga,,2,1992-02-27,,Al-Kut,Al-Khutoot,0,0,,,,,,,RSSSF,iraq92,,
-199192-0210,1991/92,Liga,,2,1992-02-27,,Al-Minaa,Al-Sinaa,0,0,,,,,,,RSSSF,iraq92,,
-199192-0211,1991/92,Liga,,3,1992-03-05,,Al-Talaba,Al-Naft,0,0,,,,,,,RSSSF,iraq92,,
-199192-0212,1991/92,Liga,,3,1992-03-05,,Amanat Baghdad,Al-Shorta,0,0,,,,,,,RSSSF,iraq92,,
-199192-0213,1991/92,Liga,,3,1992-03-05,,Al-Tijara,Al-Kut,1,0,,,,,,,RSSSF,iraq92,,
-199192-0214,1991/92,Liga,,3,1992-03-05,,Al-Khutoot,Al-Minaa,0,0,,,,,,,RSSSF,iraq92,,
-199192-0215,1991/92,Liga,,3,1992-03-05,,Al-Sinaa,Al-Karkh,0,1,,,,,,,RSSSF,iraq92,,
-199192-0216,1991/92,Liga,,3,1992-03-05,,Al-Shabab de Baghdad,Al-Zawraa,0,3,,,,,,,RSSSF,iraq92,"Kareem Sadam, A. Radi (2)",
-199192-0217,1991/92,Liga,,3,1992-03-05,,Salahaddin,Al-Salam,0,0,,,,,,,RSSSF,iraq92,,
-199192-0218,1991/92,Liga,,3,1992-03-05,,Al-Mosul,Al-Najaf,1,0,,,,,,,RSSSF,iraq92,,
-199192-0219,1991/92,Liga,,3,1992-03-05,,Erbil,Samarra,3,1,,,,,,,RSSSF,iraq92,,
-199192-0220,1991/92,Liga,,3,1992-03-05,,Al-Quwa Al-Jawiya,Al-Sulaikh,0,1,,,,,,,RSSSF,iraq92,,
-199192-0221,1991/92,Liga,,4,1992-03-12,,Al-Talaba,Amanat Baghdad,2,0,,,,,,,RSSSF,iraq92,,
-199192-0222,1991/92,Liga,,4,1992-03-12,,Al-Shabab de Baghdad,Al-Naft,0,0,,,,,,,RSSSF,iraq92,,
-199192-0223,1991/92,Liga,,4,1992-03-12,,Salahaddin,Al-Shorta,1,1,,,,,,,RSSSF,iraq92,,
-199192-0224,1991/92,Liga,,4,1992-03-12,,Al-Zawraa,Al-Mosul,1,0,,,,,,,RSSSF,iraq92,Laith Hussain,
-199192-0225,1991/92,Liga,,4,1992-03-12,,Samarra,Al-Quwa Al-Jawiya,0,1,,,,,,,RSSSF,iraq92,,
-199192-0226,1991/92,Liga,,4,1992-03-12,,Erbil,Al-Salam,0,0,,,,,,,RSSSF,iraq92,,
-199192-0227,1991/92,Liga,,4,1992-03-12,,Al-Kut,Al-Najaf,1,2,,,,,,,RSSSF,iraq92,,
-199192-0228,1991/92,Liga,,4,1992-03-12,,Al-Minaa,Al-Tijara,2,2,,,,,,,RSSSF,iraq92,,
-199192-0229,1991/92,Liga,,4,1992-03-12,,Al-Sinaa,Al-Sulaikh,1,1,,,,,,,RSSSF,iraq92,,
-199192-0230,1991/92,Liga,,4,1992-03-12,,Al-Karkh,Al-Khutoot,1,0,,,,,,,RSSSF,iraq92,Saad Kais,
-199192-0231,1991/92,Liga,,5,1992-03-19,,Al-Talaba,Al-Shabab de Baghdad,1,0,,,,,,,RSSSF,iraq92,Habib Jafar,
-199192-0232,1991/92,Liga,,5,1992-03-19,,Salahaddin,Amanat Baghdad,2,1,,,,,,,RSSSF,iraq92,,
-199192-0233,1991/92,Liga,,5,1992-03-19,,Al-Mosul,Al-Naft,1,0,,,,,,,RSSSF,iraq92,,
-199192-0234,1991/92,Liga,,5,1992-03-19,,Erbil,Al-Shorta,0,1,,,,,,,RSSSF,iraq92,,
-199192-0235,1991/92,Liga,,5,1992-03-19,,Al-Tijara,Al-Karkh,1,4,,,,,,,RSSSF,iraq92,,
-199192-0236,1991/92,Liga,,5,1992-03-19,,Al-Khutoot,Al-Sulaikh,2,1,,,,,,,RSSSF,iraq92,,
-199192-0237,1991/92,Liga,,5,1992-03-19,,Al-Sinaa,Samarra,2,0,,,,,,,RSSSF,iraq92,,
-199192-0238,1991/92,Liga,,5,1992-03-19,,Al-Najaf,Al-Minaa,0,0,,,,,,,RSSSF,iraq92,,
-199192-0239,1991/92,Liga,,5,1992-03-19,,Al-Quwa Al-Jawiya,Al-Salam,3,2,,,,,,,RSSSF,iraq92,,
-199192-0240,1991/92,Liga,,5,1992-03-19,,Al-Kut,Al-Zawraa,0,1,,,,,,,RSSSF,iraq92,,
-199192-0241,1991/92,Liga,,6,1992-03-26,,Salahaddin,Al-Talaba,3,3,,,,,,,RSSSF,iraq92,,
-199192-0242,1991/92,Liga,,6,1992-03-26,,Al-Quwa Al-Jawiya,Al-Shorta,1,0,,,,,,,RSSSF,iraq92,,
-199192-0243,1991/92,Liga,,6,1992-03-26,,Al-Sinaa,Al-Salam,0,2,,,,,,,RSSSF,iraq92,,
-199192-0244,1991/92,Liga,,6,1992-03-26,,Al-Karkh,Al-Najaf,1,0,,,,,,,RSSSF,iraq92,,
-199192-0245,1991/92,Liga,,6,1992-03-26,,Al-Sulaikh,Al-Tijara,0,1,,,,,,,RSSSF,iraq92,,
-199192-0246,1991/92,Liga,,6,1992-03-26,,Al-Shabab de Baghdad,Al-Mosul,0,0,,,,,,,RSSSF,iraq92,,
-199192-0247,1991/92,Liga,,6,1992-03-26,,Erbil,Amanat Baghdad,1,3,,,,,,,RSSSF,iraq92,,
-199192-0248,1991/92,Liga,,6,1992-03-26,,Al-Kut,Al-Naft,2,1,,,,,,,RSSSF,iraq92,,
-199192-0249,1991/92,Liga,,6,1992-03-26,,Al-Minaa,Al-Zawraa,0,2,,,,,,,RSSSF,iraq92,,
-199192-0250,1991/92,Liga,,6,1992-03-26,,Samarra,Al-Khutoot,0,1,,,,,,,RSSSF,iraq92,,
-199192-0251,1991/92,Liga,,7,1992-04-02,,Al-Shabab de Baghdad,Al-Kut,0,2,,,,,,,RSSSF,iraq92,,
-199192-0252,1991/92,Liga,,7,1992-04-02,,Al-Quwa Al-Jawiya,Amanat Baghdad,1,0,,,,,,,RSSSF,iraq92,,
-199192-0253,1991/92,Liga,,7,1992-04-02,,Al-Naft,Al-Minaa,2,1,,,,,,,RSSSF,iraq92,,
-199192-0254,1991/92,Liga,,7,1992-04-02,,Al-Sinaa,Al-Shorta,0,1,,,,,,,RSSSF,iraq92,Ziad Tarik,
-199192-0255,1991/92,Liga,,7,1992-04-02,,Al-Khutoot,Al-Salam,0,0,,,,,,,RSSSF,iraq92,,
-199192-0256,1991/92,Liga,,7,1992-04-02,,Al-Talaba,Al-Mosul,2,0,,,,,,,RSSSF,iraq92,,
-199192-0257,1991/92,Liga,,7,1992-04-02,,Erbil,Salahaddin,2,4,,,,,,,RSSSF,iraq92,,
-199192-0258,1991/92,Liga,,7,1992-04-02,,Al-Karkh,Al-Zawraa,2,2,,,,,,,RSSSF,iraq92,,
-199192-0259,1991/92,Liga,,7,1992-04-02,,Al-Najaf,Al-Sulaikh,4,0,,,,,,,RSSSF,iraq92,,
-199192-0260,1991/92,Liga,,7,1992-04-02,,Al-Tijara,Samarra,1,1,,,,,,,RSSSF,iraq92,,
-199192-0261,1991/92,Liga,,8,1992-04-09,,Erbil,Al-Talaba,1,3,,,,,,,RSSSF,iraq92,,
-199192-0262,1991/92,Liga,,8,1992-04-09,,Salahaddin,Al-Quwa Al-Jawiya,1,0,,,,,,,RSSSF,iraq92,Maitham Kamal,
-199192-0263,1991/92,Liga,,8,1992-04-09,,Al-Sinaa,Amanat Baghdad,2,1,,,,,,,RSSSF,iraq92,,
-199192-0264,1991/92,Liga,,8,1992-04-09,,Al-Karkh,Al-Naft,3,1,,,,,,,RSSSF,iraq92,,
-199192-0265,1991/92,Liga,,8,1992-04-09,,Samarra,Al-Najaf,0,1,,,,,,,RSSSF,iraq92,,
-199192-0266,1991/92,Liga,,8,1992-04-09,,Al-Mosul,Al-Kut,0,0,,,,,,,RSSSF,iraq92,,
-199192-0267,1991/92,Liga,,8,1992-04-09,,Al-Minaa,Al-Shabab de Baghdad,3,1,,,,,,,RSSSF,iraq92,,
-199192-0268,1991/92,Liga,,8,1992-04-09,,Al-Khutoot,Al-Shorta,0,0,,,,,,,RSSSF,iraq92,,
-199192-0269,1991/92,Liga,,8,1992-04-09,,Al-Sulaikh,Al-Zawraa,0,2,,,,,,,RSSSF,iraq92,"Ali Hadi, Muhammad Jasim",
-199192-0270,1991/92,Liga,,8,1992-04-09,,Al-Tijara,Al-Salam,0,0,,,,,,,RSSSF,iraq92,,
-199192-0271,1991/92,Liga,,9,1992-04-16,,Erbil,Al-Quwa Al-Jawiya,0,3,,,,,,,RSSSF,iraq92,,
-199192-0272,1991/92,Liga,,9,1992-04-16,,Al-Shabab de Baghdad,Al-Karkh,1,1,,,,,,,RSSSF,iraq92,Salim Hussain; ?,
-199192-0273,1991/92,Liga,,9,1992-04-16,,Al-Sulaikh,Al-Naft,1,0,,,,,,,RSSSF,iraq92,Haider Najim,
-199192-0274,1991/92,Liga,,9,1992-04-16,,Al-Tijara,Al-Shorta,0,1,,,,,,,RSSSF,iraq92,,
-199192-0275,1991/92,Liga,,9,1992-04-16,,Al-Salam,Al-Najaf,0,1,,,,,,,RSSSF,iraq92,,
-199192-0276,1991/92,Liga,,9,1992-04-16,,Al-Talaba,Al-Kut,2,0,,,,,,,RSSSF,iraq92,,
-199192-0277,1991/92,Liga,,9,1992-04-16,,Al-Minaa,Al-Mosul,3,0,,,,,,,RSSSF,iraq92,,
-199192-0278,1991/92,Liga,,9,1992-04-16,,Salahaddin,Al-Sinaa,0,0,,,,,,,RSSSF,iraq92,,
-199192-0279,1991/92,Liga,,9,1992-04-16,,Samarra,Al-Zawraa,0,0,,,,,,,RSSSF,iraq92,,
-199192-0280,1991/92,Liga,,9,1992-04-16,,Al-Khutoot,Amanat Baghdad,0,0,,,,,,,RSSSF,iraq92,,
-199192-0281,1991/92,Liga,,10,1992-04-23,,Al-Talaba,Al-Quwa Al-Jawiya,0,2,,,,,,,RSSSF,iraq92,"Hazim Yasir, Majid Abbas",
-199192-0282,1991/92,Liga,,10,1992-04-23,,Erbil,Al-Sinaa,0,1,,,,,,,RSSSF,iraq92,,
-199192-0283,1991/92,Liga,,10,1992-04-23,,Salahaddin,Al-Khutoot,0,0,,,,,,,RSSSF,iraq92,,
-199192-0284,1991/92,Liga,,10,1992-04-23,,Al-Sulaikh,Al-Shabab de Baghdad,1,2,,,,,,,RSSSF,iraq92,,
-199192-0285,1991/92,Liga,,10,1992-04-23,,Al-Naft,Samarra,0,1,,,,,,,RSSSF,iraq92,,
-199192-0286,1991/92,Liga,,10,1992-04-23,,Al-Salam,Al-Zawraa,2,1,,,,,,,RSSSF,iraq92,"A. Radi (pen); Muhammad Tuma, Hassan Kamal",
-199192-0287,1991/92,Liga,,10,1992-04-23,,Al-Najaf,Al-Shorta,0,0,,,,,,,RSSSF,iraq92,,
-199192-0288,1991/92,Liga,,10,1992-04-23,,Al-Tijara,Amanat Baghdad,0,1,,,,,,,RSSSF,iraq92,,
-199192-0289,1991/92,Liga,,10,1992-04-23,,Al-Karkh,Al-Mosul,2,0,,,,,,,RSSSF,iraq92,,
-199192-0290,1991/92,Liga,,10,1992-04-23,,Al-Kut,Al-Minaa,0,1,,,,,,,RSSSF,iraq92,,
-199192-0291,1991/92,Liga,,11,1992-04-30,,Al-Minaa,Al-Talaba,2,0,,,,,,,RSSSF,iraq92,,
-199192-0292,1991/92,Liga,,11,1992-04-30,,Erbil,Al-Khutoot,2,1,,,,,,,RSSSF,iraq92,,
-199192-0293,1991/92,Liga,,11,1992-04-30,,Salahaddin,Al-Tijara,0,0,,,,,,,RSSSF,iraq92,,
-199192-0294,1991/92,Liga,,11,1992-04-30,,Amanat Baghdad,Al-Najaf,0,0,,,,,,,RSSSF,iraq92,,
-199192-0295,1991/92,Liga,,11,1992-04-30,,Al-Salam,Al-Naft,0,2,,,,,,,RSSSF,iraq92,,
-199192-0296,1991/92,Liga,,11,1992-04-30,,Al-Sinaa,Al-Quwa Al-Jawiya,0,3,,,,,,,RSSSF,iraq92,"Sabah Ijair, A. Ammanueel, own goal",
-199192-0297,1991/92,Liga,,11,1992-04-30,,Al-Karkh,Al-Kut,2,1,,,,,,,RSSSF,iraq92,,
-199192-0298,1991/92,Liga,,11,1992-04-30,,Al-Sulaikh,Al-Mosul,0,0,,,,,,,RSSSF,iraq92,,
-199192-0299,1991/92,Liga,,11,1992-04-30,,Samarra,Al-Shabab de Baghdad,0,0,,,,,,,RSSSF,iraq92,,
-199192-0300,1991/92,Liga,,11,1992-04-30,,Al-Zawraa,Al-Shorta,3,0,,,,,,,RSSSF,iraq92,,
-199192-0301,1991/92,Liga,,12,1992-05-07,,Al-Khutoot,Al-Quwa Al-Jawiya,0,2,,,,,,,RSSSF,iraq92,"Hazim Yasir, Ali Izgair",
-199192-0302,1991/92,Liga,,12,1992-05-07,,Al-Kut,Al-Sulaikh,1,0,,,,,,,RSSSF,iraq92,,
-199192-0303,1991/92,Liga,,12,1992-05-07,,Erbil,Al-Tijara,0,1,,,,,,,RSSSF,iraq92,,
-199192-0304,1991/92,Liga,,12,1992-05-07,,Al-Salam,Al-Shabab de Baghdad,0,0,,,,,,,RSSSF,iraq92,,
-199192-0305,1991/92,Liga,,12,1992-05-07,,Al-Naft,Al-Shorta,0,0,,,,,,,RSSSF,iraq92,,
-199192-0306,1991/92,Liga,,12,1992-05-07,,Al-Minaa,Al-Karkh,2,3,,,,,,,RSSSF,iraq92,,
-199192-0307,1991/92,Liga,,12,1992-05-07,,Al-Talaba,Al-Sinaa,5,0,,,,,,,RSSSF,iraq92,"Hisham Ali, Alaa Kadim (2), Ahmad Khalaf (2)",
-199192-0308,1991/92,Liga,,12,1992-05-07,,Samarra,Al-Mosul,1,0,,,,,,,RSSSF,iraq92,,
-199192-0309,1991/92,Liga,,12,1992-05-07,,Salahaddin,Al-Najaf,2,1,,,,,,,RSSSF,iraq92,,
-199192-0310,1991/92,Liga,,12,1992-05-07,,Al-Zawraa,Amanat Baghdad,2,0,,,,,,,RSSSF,iraq92,"A. Radi, K. Sadam",
-199192-0311,1991/92,Liga,,13,1992-05-14,,Al-Talaba,Al-Karkh,1,0,,,,,,,RSSSF,iraq92,,
-199192-0312,1991/92,Liga,,13,1992-05-14,,Al-Tijara,Al-Quwa Al-Jawiya,1,1,,,,,,,RSSSF,iraq92,Basil Fadil; Hassan Hilal,
-199192-0313,1991/92,Liga,,13,1992-05-14,,Al-Salam,Al-Mosul,3,1,,,,,,,RSSSF,iraq92,,
-199192-0314,1991/92,Liga,,13,1992-05-14,,Al-Shabab de Baghdad,Al-Shorta,0,0,,,,,,,RSSSF,iraq92,,
-199192-0315,1991/92,Liga,,13,1992-05-14,,Amanat Baghdad,Al-Naft,3,2,,,,,,,RSSSF,iraq92,,
-199192-0316,1991/92,Liga,,13,1992-05-14,,Al-Khutoot,Al-Sinaa,1,2,,,,,,,RSSSF,iraq92,,
-199192-0317,1991/92,Liga,,13,1992-05-14,,Al-Sulaikh,Al-Minaa,1,2,,,,,,,RSSSF,iraq92,,
-199192-0318,1991/92,Liga,,13,1992-05-14,,Al-Kut,Samarra,0,0,,,,,,,RSSSF,iraq92,,
-199192-0319,1991/92,Liga,,13,1992-05-14,,Erbil,Al-Najaf,0,4,,,,,,,RSSSF,iraq92,,
-199192-0320,1991/92,Liga,,13,1992-05-14,,Salahaddin,Al-Zawraa,1,4,,,,,,,RSSSF,iraq92,,
-199192-0321,1991/92,Liga,,14,1992-05-21,,Al-Sulaikh,Al-Karkh,0,4,,,,,,,RSSSF,iraq92,,
-199192-0322,1991/92,Liga,,14,1992-05-21,,Al-Tijara,Al-Sinaa,0,0,,,,,,,RSSSF,iraq92,,
-199192-0323,1991/92,Liga,,14,1992-05-21,,Al-Salam,Al-Kut,0,0,,,,,,,RSSSF,iraq92,,
-199192-0324,1991/92,Liga,,14,1992-05-21,,Erbil,Al-Zawraa,0,2,,,,,,,RSSSF,iraq92,"K. Sadam, A. Radi",
-199192-0325,1991/92,Liga,,14,1992-05-21,,Salahaddin,Al-Naft,2,3,,,,,,,RSSSF,iraq92,,
-199192-0326,1991/92,Liga,,14,1992-05-21,,Al-Talaba,Al-Khutoot,1,0,,,,,,,RSSSF,iraq92,,
-199192-0327,1991/92,Liga,,14,1992-05-21,,Samarra,Al-Minaa,1,0,,,,,,,RSSSF,iraq92,,
-199192-0328,1991/92,Liga,,14,1992-05-21,,Al-Najaf,Al-Quwa Al-Jawiya,0,0,,,,,,,RSSSF,iraq92,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)
-199192-0329,1991/92,Liga,,14,1992-05-21,,Al-Shorta,Al-Mosul,1,1,,,,,,,RSSSF,iraq92,Muhammad Fathi; Yonis Abid Ali (pen),
-199192-0330,1991/92,Liga,,14,1992-05-21,,Amanat Baghdad,Al-Shabab de Baghdad,1,1,,,,,,,RSSSF,iraq92,,
-199192-0331,1991/92,Liga,,15,1992-05-28,,Al-Talaba,Al-Salam,2,1,,,,,,,RSSSF,iraq92,"Muhammad Tuma 1; Ali Hussain 45, Kadim Jabir 77",
-199192-0332,1991/92,Liga,,15,1992-05-28,,Al-Tijara,Al-Naft,2,1,,,,,,,RSSSF,iraq92,,
-199192-0333,1991/92,Liga,,15,1992-05-28,,Amanat Baghdad,Al-Sulaikh,0,0,,,,,,,RSSSF,iraq92,,
-199192-0334,1991/92,Liga,,15,1992-05-28,,Al-Khutoot,Al-Shabab de Baghdad,1,1,,,,,,,RSSSF,iraq92,,
-199192-0335,1991/92,Liga,,15,1992-05-28,,Salahaddin,Al-Karkh,1,1,,,,,,,RSSSF,iraq92,,
-199192-0336,1991/92,Liga,,15,1992-05-28,,Al-Zawraa,Al-Najaf,2,0,,,,,,,RSSSF,iraq92,"A. Radi, K. Sadam",
-199192-0337,1991/92,Liga,,15,1992-05-28,,Samarra,Al-Shorta,1,0,,,,,,,RSSSF,iraq92,,
-199192-0338,1991/92,Liga,,15,1992-05-28,,Al-Mosul,Al-Sinaa,0,0,,,,,,,RSSSF,iraq92,,
-199192-0339,1991/92,Liga,,15,1992-05-28,,Erbil,Al-Minaa,0,3,,,,,,,RSSSF,iraq92,,
-199192-0340,1991/92,Liga,,15,1992-05-28,,Al-Kut,Al-Quwa Al-Jawiya,0,0,,,,,,,RSSSF,iraq92,,
-199192-0341,1991/92,Liga,,16,1992-06-04,,Al-Talaba,Al-Tijara,3,2,,,,,,,RSSSF,iraq92,,
-199192-0342,1991/92,Liga,,16,1992-06-04,,Samarra,Al-Sulaikh,2,1,,,,,,,RSSSF,iraq92,,
-199192-0343,1991/92,Liga,,16,1992-06-04,,Al-Salam,Al-Karkh,0,2,,,,,,,RSSSF,iraq92,,
-199192-0344,1991/92,Liga,,16,1992-06-04,,Al-Zawraa,Al-Sinaa,3,1,,,,,,,RSSSF,iraq92,"N. Sadam, K. Sadam, Abdul Ameer Naji; Khalid Obaid",
-199192-0345,1991/92,Liga,,16,1992-06-04,,Erbil,Al-Shabab de Baghdad,0,1,,,,,,,RSSSF,iraq92,,
-199192-0346,1991/92,Liga,,16,1992-06-04,,Al-Khutoot,Al-Najaf,2,0,,,,,,,RSSSF,iraq92,,
-199192-0347,1991/92,Liga,,16,1992-06-04,,Al-Shorta,Al-Minaa,1,0,,,,,,,RSSSF,iraq92,,
-199192-0348,1991/92,Liga,,16,1992-06-04,,Al-Naft,Al-Quwa Al-Jawiya,1,2,,,,,,,RSSSF,iraq92,,
-199192-0349,1991/92,Liga,,16,1992-06-04,,Amanat Baghdad,Al-Kut,3,0,,,,,,,RSSSF,iraq92,,
-199192-0350,1991/92,Liga,,16,1992-06-04,,Salahaddin,Al-Mosul,0,1,,,,,,,RSSSF,iraq92,,
-199192-0351,1991/92,Liga,,17,1992-06-11,,Al-Salam,Al-Sulaikh,1,0,,,,,,,RSSSF,iraq92,,
-199192-0352,1991/92,Liga,,17,1992-06-11,,Al-Shorta,Al-Karkh,2,3,,,,,,,RSSSF,iraq92,"Saad Kais, ?, Najah Mikhail; Yonis Adib Ali (2)",
-199192-0353,1991/92,Liga,,17,1992-06-11,,Al-Shabab de Baghdad,Al-Quwa Al-Jawiya,0,1,,,,,,,RSSSF,iraq92,,
-199192-0354,1991/92,Liga,,17,1992-06-11,,Salahaddin,Al-Kut,0,2,,,,,,,RSSSF,iraq92,,
-199192-0355,1991/92,Liga,,17,1992-06-11,,Erbil,Al-Mosul,0,3,,,,,,,RSSSF,iraq92,,
-199192-0356,1991/92,Liga,,17,1992-06-11,,Al-Talaba,Samarra,1,0,,,,,,,RSSSF,iraq92,Mahdi Kadim,
-199192-0357,1991/92,Liga,,17,1992-06-11,,Al-Tijara,Al-Najaf,1,2,,,,,,,RSSSF,iraq92,,
-199192-0358,1991/92,Liga,,17,1992-06-11,,Al-Zawraa,Al-Khutoot,3,1,,,,,,,RSSSF,iraq92,,
-199192-0359,1991/92,Liga,,17,1992-06-11,,Al-Sinaa,Al-Naft,0,0,,,,,,,RSSSF,iraq92,,
-199192-0360,1991/92,Liga,,17,1992-06-11,,Al-Minaa,Amanat Baghdad,2,0,,,,,,,RSSSF,iraq92,,
-199192-0361,1991/92,Liga,,18,1992-06-18,,Al-Najaf,Al-Talaba,0,1,,,,,,,RSSSF,iraq92,,
-199192-0362,1991/92,Liga,,18,1992-06-18,,Al-Salam,Samarra,1,1,,,,,,,RSSSF,iraq92,,
-199192-0363,1991/92,Liga,,18,1992-06-18,,Al-Zawraa,Al-Tijara,3,0,,,,,,,RSSSF,iraq92,"A. Radi (2), K. Sadam",
-199192-0364,1991/92,Liga,,18,1992-06-18,,Amanat Baghdad,Al-Karkh,0,3,,,,,,,RSSSF,iraq92,"Sharar Haider, ?, Najah Mikhail",
-199192-0365,1991/92,Liga,,18,1992-06-18,,Al-Sinaa,Al-Shabab de Baghdad,0,1,,,,,,,RSSSF,iraq92,,
-199192-0366,1991/92,Liga,,18,1992-06-18,,Al-Sulaikh,Al-Shorta,2,0,,,,,,,RSSSF,iraq92,"?, Muhanad Zaidan",
-199192-0367,1991/92,Liga,,18,1992-06-18,,Al-Naft,Al-Khutoot,1,2,,,,,,,RSSSF,iraq92,"Khalid Ghani, Kadim Muhsin, Ahmad Khudair",
-199192-0368,1991/92,Liga,,18,1992-06-18,,Salahaddin,Al-Minaa,0,1,,,,,,,RSSSF,iraq92,,
-199192-0369,1991/92,Liga,,18,1992-06-18,,Al-Mosul,Al-Quwa Al-Jawiya,0,1,,,,,,,RSSSF,iraq92,,
-199192-0370,1991/92,Liga,,18,1992-06-18,,Al-Kut,Erbil,2,1,,,,,,,RSSSF,iraq92,,
+199192-0001,1991/92,Liga,,1,,,Al-Zawraa,Al-Talaba,3,2,,,,,,,RSSSF,iraq92,"Ahmad Radi (3); Alaa Kadim, Mahdi Kadim",data entre 3 e 4/10 (a página dá só o intervalo)
+199192-0002,1991/92,Liga,,1,,,Al-Salam,Al-Shorta,0,1,,,,,,,RSSSF,iraq92,Saeed Nuri,data entre 3 e 4/10 (a página dá só o intervalo)
+199192-0003,1991/92,Liga,,1,,,Al-Tijara,Al-Shabab de Baghdad,1,2,,,,,,,RSSSF,iraq92,,data entre 3 e 4/10 (a página dá só o intervalo)
+199192-0004,1991/92,Liga,,1,,,Al-Sulaikh,Salahaddin,1,0,,,,,,,RSSSF,iraq92,,data entre 3 e 4/10 (a página dá só o intervalo)
+199192-0005,1991/92,Liga,,1,,,Al-Karkh,Erbil,3,1,,,,,,,RSSSF,iraq92,,data entre 3 e 4/10 (a página dá só o intervalo)
+199192-0006,1991/92,Liga,,1,,,Al-Najaf,Al-Naft,0,0,,,,,,,RSSSF,iraq92,,data entre 3 e 4/10 (a página dá só o intervalo)
+199192-0007,1991/92,Liga,,1,,,Samarra,Amanat Baghdad,2,0,,,,,,,RSSSF,iraq92,,data entre 3 e 4/10 (a página dá só o intervalo)
+199192-0008,1991/92,Liga,,1,,,Al-Khutoot,Al-Mosul,2,0,,,,,,,RSSSF,iraq92,,data entre 3 e 4/10 (a página dá só o intervalo)
+199192-0009,1991/92,Liga,,1,,,Al-Kut,Al-Sinaa,0,0,,,,,,,RSSSF,iraq92,,data entre 3 e 4/10 (a página dá só o intervalo)
+199192-0010,1991/92,Liga,,1,,,Al-Minaa,Al-Quwa Al-Jawiya,2,2,,,,,,,RSSSF,iraq92,1st Round match played Oct 7,data entre 3 e 4/10 (a página dá só o intervalo)
+199192-0011,1991/92,Liga,,2,,,Al-Shorta,Al-Talaba,1,1,,,,,,,RSSSF,iraq92,Yonis A. Ali (pen); Mahdi Kadim,data entre 10 e 11/10 (a página dá só o intervalo)
+199192-0012,1991/92,Liga,,2,,,Al-Salam,Amanat Baghdad,0,0,,,,,,,RSSSF,iraq92,,data entre 10 e 11/10 (a página dá só o intervalo)
+199192-0013,1991/92,Liga,,2,,,Samarra,Salahaddin,1,1,,,,,,,RSSSF,iraq92,,data entre 10 e 11/10 (a página dá só o intervalo)
+199192-0014,1991/92,Liga,,2,,,Al-Mosul,Al-Tijara,3,2,,,,,,,RSSSF,iraq92,,data entre 10 e 11/10 (a página dá só o intervalo)
+199192-0015,1991/92,Liga,,2,,,Al-Karkh,Al-Quwa Al-Jawiya,2,3,,,,,,,RSSSF,iraq92,,data entre 10 e 11/10 (a página dá só o intervalo)
+199192-0016,1991/92,Liga,,2,,,Al-Zawraa,Al-Naft,1,1,,,,,,,RSSSF,iraq92,I. Abid Nadir; Ghassan Raof (pen),data entre 10 e 11/10 (a página dá só o intervalo)
+199192-0017,1991/92,Liga,,2,,,Al-Shabab de Baghdad,Al-Najaf,0,0,,,,,,,RSSSF,iraq92,,data entre 10 e 11/10 (a página dá só o intervalo)
+199192-0018,1991/92,Liga,,2,,,Al-Sulaikh,Erbil,0,2,,,,,,,RSSSF,iraq92,,data entre 10 e 11/10 (a página dá só o intervalo)
+199192-0019,1991/92,Liga,,2,,,Al-Khutoot,Al-Kut,0,0,,,,,,,RSSSF,iraq92,,data entre 10 e 11/10 (a página dá só o intervalo)
+199192-0020,1991/92,Liga,,2,,,Al-Sinaa,Al-Minaa,1,0,,,,,,,RSSSF,iraq92,,data entre 10 e 11/10 (a página dá só o intervalo)
+199192-0021,1991/92,Liga,,3,,,Al-Naft,Al-Talaba,1,2,,,,,,,RSSSF,iraq92,,data entre 17 e 18/10 (a página dá só o intervalo)
+199192-0022,1991/92,Liga,,3,,,Al-Shorta,Amanat Baghdad,1,0,,,,,,,RSSSF,iraq92,,data entre 17 e 18/10 (a página dá só o intervalo)
+199192-0023,1991/92,Liga,,3,,,Al-Kut,Al-Tijara,1,3,,,,,,,RSSSF,iraq92,,data entre 17 e 18/10 (a página dá só o intervalo)
+199192-0024,1991/92,Liga,,3,,,Al-Minaa,Al-Khutoot,0,1,,,,,,,RSSSF,iraq92,,data entre 17 e 18/10 (a página dá só o intervalo)
+199192-0025,1991/92,Liga,,3,,,Al-Karkh,Al-Sinaa,0,0,,,,,,,RSSSF,iraq92,,data entre 17 e 18/10 (a página dá só o intervalo)
+199192-0026,1991/92,Liga,,3,,,Al-Zawraa,Al-Shabab de Baghdad,2,0,,,,,,,RSSSF,iraq92,A. Radi (2),data entre 17 e 18/10 (a página dá só o intervalo)
+199192-0027,1991/92,Liga,,3,,,Al-Salam,Salahaddin,2,2,,,,,,,RSSSF,iraq92,,data entre 17 e 18/10 (a página dá só o intervalo)
+199192-0028,1991/92,Liga,,3,,,Al-Najaf,Al-Mosul,3,0,,,,,,,RSSSF,iraq92,,data entre 17 e 18/10 (a página dá só o intervalo)
+199192-0029,1991/92,Liga,,3,,,Samarra,Erbil,1,0,,,,,,,RSSSF,iraq92,,data entre 17 e 18/10 (a página dá só o intervalo)
+199192-0030,1991/92,Liga,,3,,,Al-Sulaikh,Al-Quwa Al-Jawiya,1,0,,,,,,,RSSSF,iraq92,,data entre 17 e 18/10 (a página dá só o intervalo)
+199192-0031,1991/92,Liga,,4,,,Amanat Baghdad,Al-Talaba,0,0,,,,,,,RSSSF,iraq92,,data entre 24 e 25/10 (a página dá só o intervalo)
+199192-0032,1991/92,Liga,,4,,,Al-Naft,Al-Shabab de Baghdad,4,2,,,,,,,RSSSF,iraq92,,data entre 24 e 25/10 (a página dá só o intervalo)
+199192-0033,1991/92,Liga,,4,,,Al-Shorta,Salahaddin,1,0,,,,,,,RSSSF,iraq92,,data entre 24 e 25/10 (a página dá só o intervalo)
+199192-0034,1991/92,Liga,,4,,,Al-Mosul,Al-Zawraa,1,4,,,,,,,RSSSF,iraq92,"Haris Muhammad; Raid Khalil, A. Radi (2), Laith Hussain",data entre 24 e 25/10 (a página dá só o intervalo)
+199192-0035,1991/92,Liga,,4,,,Al-Quwa Al-Jawiya,Samarra,3,0,,,,,,,RSSSF,iraq92,,data entre 24 e 25/10 (a página dá só o intervalo)
+199192-0036,1991/92,Liga,,4,,,Al-Salam,Erbil,1,1,,,,,,,RSSSF,iraq92,,data entre 24 e 25/10 (a página dá só o intervalo)
+199192-0037,1991/92,Liga,,4,,,Al-Najaf,Al-Kut,2,2,,,,,,,RSSSF,iraq92,,data entre 24 e 25/10 (a página dá só o intervalo)
+199192-0038,1991/92,Liga,,4,,,Al-Tijara,Al-Minaa,0,1,,,,,,,RSSSF,iraq92,,data entre 24 e 25/10 (a página dá só o intervalo)
+199192-0039,1991/92,Liga,,4,,,Al-Sulaikh,Al-Sinaa,1,2,,,,,,,RSSSF,iraq92,,data entre 24 e 25/10 (a página dá só o intervalo)
+199192-0040,1991/92,Liga,,4,,,Al-Khutoot,Al-Karkh,1,3,,,,,,,RSSSF,iraq92,"?; Kareem Alawi, Saad Kais (2)",data entre 24 e 25/10 (a página dá só o intervalo)
+199192-0041,1991/92,Liga,,5,,,Al-Shabab de Baghdad,Al-Talaba,1,2,,,,,,,RSSSF,iraq92,"Ismaeel Muhammad (pen); Amer Kasim, Ali Hussain",data entre 31/10 e 01/11 (a página dá só o intervalo)
+199192-0042,1991/92,Liga,,5,,,Amanat Baghdad,Salahaddin,2,1,,,,,,,RSSSF,iraq92,,data entre 31/10 e 01/11 (a página dá só o intervalo)
+199192-0043,1991/92,Liga,,5,,,Al-Naft,Al-Mosul,0,0,,,,,,,RSSSF,iraq92,,data entre 31/10 e 01/11 (a página dá só o intervalo)
+199192-0044,1991/92,Liga,,5,,,Al-Shorta,Erbil,2,0,,,,,,,RSSSF,iraq92,,data entre 31/10 e 01/11 (a página dá só o intervalo)
+199192-0045,1991/92,Liga,,5,,,Al-Karkh,Al-Tijara,1,0,,,,,,,RSSSF,iraq92,,data entre 31/10 e 01/11 (a página dá só o intervalo)
+199192-0046,1991/92,Liga,,5,,,Al-Sulaikh,Al-Khutoot,0,0,,,,,,,RSSSF,iraq92,,data entre 31/10 e 01/11 (a página dá só o intervalo)
+199192-0047,1991/92,Liga,,5,,,Samarra,Al-Sinaa,1,3,,,,,,,RSSSF,iraq92,,data entre 31/10 e 01/11 (a página dá só o intervalo)
+199192-0048,1991/92,Liga,,5,,,Al-Minaa,Al-Najaf,0,0,,,,,,,RSSSF,iraq92,,data entre 31/10 e 01/11 (a página dá só o intervalo)
+199192-0049,1991/92,Liga,,5,,,Al-Salam,Al-Quwa Al-Jawiya,1,2,,,,,,,RSSSF,iraq92,,data entre 31/10 e 01/11 (a página dá só o intervalo)
+199192-0050,1991/92,Liga,,5,,,Al-Zawraa,Al-Kut,6,0,,,,,,,RSSSF,iraq92,,data entre 31/10 e 01/11 (a página dá só o intervalo)
+199192-0051,1991/92,Liga,,6,,,Al-Talaba,Salahaddin,3,0,,,,,,,RSSSF,iraq92,,data entre 7 e 8/11 (a página dá só o intervalo)
+199192-0052,1991/92,Liga,,6,,,Al-Shorta,Al-Quwa Al-Jawiya,0,0,,,,,,,RSSSF,iraq92,,data entre 7 e 8/11 (a página dá só o intervalo)
+199192-0053,1991/92,Liga,,6,,,Al-Salam,Al-Sinaa,4,0,,,,,,,RSSSF,iraq92,,data entre 7 e 8/11 (a página dá só o intervalo)
+199192-0054,1991/92,Liga,,6,,,Al-Najaf,Al-Karkh,1,0,,,,,,,RSSSF,iraq92,,data entre 7 e 8/11 (a página dá só o intervalo)
+199192-0055,1991/92,Liga,,6,,,Al-Tijara,Al-Sulaikh,2,0,,,,,,,RSSSF,iraq92,,data entre 7 e 8/11 (a página dá só o intervalo)
+199192-0056,1991/92,Liga,,6,,,Al-Mosul,Al-Shabab de Baghdad,1,1,,,,,,,RSSSF,iraq92,,data entre 7 e 8/11 (a página dá só o intervalo)
+199192-0057,1991/92,Liga,,6,,,Amanat Baghdad,Erbil,3,1,,,,,,,RSSSF,iraq92,,data entre 7 e 8/11 (a página dá só o intervalo)
+199192-0058,1991/92,Liga,,6,,,Al-Naft,Al-Kut,3,0,,,,,,,RSSSF,iraq92,,data entre 7 e 8/11 (a página dá só o intervalo)
+199192-0059,1991/92,Liga,,6,,,Al-Zawraa,Al-Minaa,5,2,,,,,,,RSSSF,iraq92,,data entre 7 e 8/11 (a página dá só o intervalo)
+199192-0060,1991/92,Liga,,6,,,Al-Khutoot,Samarra,2,2,,,,,,,RSSSF,iraq92,,data entre 7 e 8/11 (a página dá só o intervalo)
+199192-0061,1991/92,Liga,,7,,,Al-Kut,Al-Shabab de Baghdad,2,2,,,,,,,RSSSF,iraq92,,data entre 14 e 15/11 (a página dá só o intervalo)
+199192-0062,1991/92,Liga,,7,,,Amanat Baghdad,Al-Quwa Al-Jawiya,1,2,,,,,,,RSSSF,iraq92,,data entre 14 e 15/11 (a página dá só o intervalo)
+199192-0063,1991/92,Liga,,7,,,Al-Minaa,Al-Naft,0,3,,,,,,,RSSSF,iraq92,,data entre 14 e 15/11 (a página dá só o intervalo)
+199192-0064,1991/92,Liga,,7,,,Al-Shorta,Al-Sinaa,4,0,,,,,,,RSSSF,iraq92,"Ziad Tarik, Sadoon Yosif, Saeed Nori, Saad Najim",data entre 14 e 15/11 (a página dá só o intervalo)
+199192-0065,1991/92,Liga,,7,,,Al-Salam,Al-Khutoot,1,2,,,,,,,RSSSF,iraq92,,data entre 14 e 15/11 (a página dá só o intervalo)
+199192-0066,1991/92,Liga,,7,,,Al-Mosul,Al-Talaba,0,3,,,,,,,RSSSF,iraq92,,data entre 14 e 15/11 (a página dá só o intervalo)
+199192-0067,1991/92,Liga,,7,,,Salahaddin,Erbil,1,3,,,,,,,RSSSF,iraq92,,data entre 14 e 15/11 (a página dá só o intervalo)
+199192-0068,1991/92,Liga,,7,,,Al-Zawraa,Al-Karkh,2,3,,,,,,,RSSSF,iraq92,,data entre 14 e 15/11 (a página dá só o intervalo)
+199192-0069,1991/92,Liga,,7,,,Al-Sulaikh,Al-Najaf,0,0,,,,,,,RSSSF,iraq92,,data entre 14 e 15/11 (a página dá só o intervalo)
+199192-0070,1991/92,Liga,,7,,,Samarra,Al-Tijara,0,1,,,,,,,RSSSF,iraq92,,data entre 14 e 15/11 (a página dá só o intervalo)
+199192-0071,1991/92,Liga,,8,,,Al-Talaba,Erbil,4,1,,,,,,,RSSSF,iraq92,,data entre 21 e 22/11 (a página dá só o intervalo)
+199192-0072,1991/92,Liga,,8,,,Al-Quwa Al-Jawiya,Salahaddin,1,0,,,,,,,RSSSF,iraq92,Akrum Ammanueel,data entre 21 e 22/11 (a página dá só o intervalo)
+199192-0073,1991/92,Liga,,8,,,Amanat Baghdad,Al-Sinaa,1,1,,,,,,,RSSSF,iraq92,,data entre 21 e 22/11 (a página dá só o intervalo)
+199192-0074,1991/92,Liga,,8,,,Al-Naft,Al-Karkh,0,0,,,,,,,RSSSF,iraq92,,data entre 21 e 22/11 (a página dá só o intervalo)
+199192-0075,1991/92,Liga,,8,,,Al-Najaf,Samarra,0,0,,,,,,,RSSSF,iraq92,,data entre 21 e 22/11 (a página dá só o intervalo)
+199192-0076,1991/92,Liga,,8,,,Al-Kut,Al-Mosul,1,0,,,,,,,RSSSF,iraq92,,data entre 21 e 22/11 (a página dá só o intervalo)
+199192-0077,1991/92,Liga,,8,,,Al-Shabab de Baghdad,Al-Minaa,1,1,,,,,,,RSSSF,iraq92,,data entre 21 e 22/11 (a página dá só o intervalo)
+199192-0078,1991/92,Liga,,8,,,Al-Shorta,Al-Khutoot,0,0,,,,,,,RSSSF,iraq92,,data entre 21 e 22/11 (a página dá só o intervalo)
+199192-0079,1991/92,Liga,,8,,,Al-Zawraa,Al-Sulaikh,8,0,,,,,,,RSSSF,iraq92,"A. Radi (2), K. Sadam (2), L. Hussain (2), I. Abid Nadir, Raid Khalil",data entre 21 e 22/11 (a página dá só o intervalo)
+199192-0080,1991/92,Liga,,8,,,Al-Salam,Al-Tijara,3,2,,,,,,,RSSSF,iraq92,,data entre 21 e 22/11 (a página dá só o intervalo)
+199192-0081,1991/92,Liga,,9,,,Al-Quwa Al-Jawiya,Erbil,3,1,,,,,,,RSSSF,iraq92,,data entre 28 e 29/11 (a página dá só o intervalo)
+199192-0082,1991/92,Liga,,9,,,Al-Karkh,Al-Shabab de Baghdad,1,1,,,,,,,RSSSF,iraq92,Saad Kais; Alaa Abdul Jabbar,data entre 28 e 29/11 (a página dá só o intervalo)
+199192-0083,1991/92,Liga,,9,,,Al-Naft,Al-Sulaikh,1,0,,,,,,,RSSSF,iraq92,,data entre 28 e 29/11 (a página dá só o intervalo)
+199192-0084,1991/92,Liga,,9,,,Al-Shorta,Al-Tijara,2,0,,,,,,,RSSSF,iraq92,,data entre 28 e 29/11 (a página dá só o intervalo)
+199192-0085,1991/92,Liga,,9,,,Al-Najaf,Al-Salam,1,0,,,,,,,RSSSF,iraq92,,data entre 28 e 29/11 (a página dá só o intervalo)
+199192-0086,1991/92,Liga,,9,,,Al-Kut,Al-Talaba,0,0,,,,,,,RSSSF,iraq92,,data entre 28 e 29/11 (a página dá só o intervalo)
+199192-0087,1991/92,Liga,,9,,,Al-Mosul,Al-Minaa,4,1,,,,,,,RSSSF,iraq92,,data entre 28 e 29/11 (a página dá só o intervalo)
+199192-0088,1991/92,Liga,,9,,,Al-Sinaa,Salahaddin,0,0,,,,,,,RSSSF,iraq92,,data entre 28 e 29/11 (a página dá só o intervalo)
+199192-0089,1991/92,Liga,,9,,,Al-Zawraa,Samarra,4,0,,,,,,,RSSSF,iraq92,,data entre 28 e 29/11 (a página dá só o intervalo)
+199192-0090,1991/92,Liga,,9,,,Amanat Baghdad,Al-Khutoot,0,0,,,,,,,RSSSF,iraq92,,data entre 28 e 29/11 (a página dá só o intervalo)
+199192-0091,1991/92,Liga,,10,,,Al-Quwa Al-Jawiya,Al-Talaba,2,0,,,,,,,RSSSF,iraq92,,data entre 5 e 6/12 (a página dá só o intervalo)
+199192-0092,1991/92,Liga,,10,,,Al-Sinaa,Erbil,3,0,,,,,,,RSSSF,iraq92,,data entre 5 e 6/12 (a página dá só o intervalo)
+199192-0093,1991/92,Liga,,10,,,Al-Khutoot,Salahaddin,2,1,,,,,,,RSSSF,iraq92,,data entre 5 e 6/12 (a página dá só o intervalo)
+199192-0094,1991/92,Liga,,10,,,Al-Shabab de Baghdad,Al-Sulaikh,0,0,,,,,,,RSSSF,iraq92,,data entre 5 e 6/12 (a página dá só o intervalo)
+199192-0095,1991/92,Liga,,10,,,Samarra,Al-Naft,1,0,,,,,,,RSSSF,iraq92,,data entre 5 e 6/12 (a página dá só o intervalo)
+199192-0096,1991/92,Liga,,10,,,Al-Zawraa,Al-Salam,1,0,,,,,,,RSSSF,iraq92,L. Hussain,data entre 5 e 6/12 (a página dá só o intervalo)
+199192-0097,1991/92,Liga,,10,,,Al-Shorta,Al-Najaf,1,0,,,,,,,RSSSF,iraq92,,data entre 5 e 6/12 (a página dá só o intervalo)
+199192-0098,1991/92,Liga,,10,,,Amanat Baghdad,Al-Tijara,1,0,,,,,,,RSSSF,iraq92,,data entre 5 e 6/12 (a página dá só o intervalo)
+199192-0099,1991/92,Liga,,10,,,Al-Mosul,Al-Karkh,1,2,,,,,,,RSSSF,iraq92,,data entre 5 e 6/12 (a página dá só o intervalo)
+199192-0100,1991/92,Liga,,10,,,Al-Minaa,Al-Kut,1,0,,,,,,,RSSSF,iraq92,,data entre 5 e 6/12 (a página dá só o intervalo)
+199192-0101,1991/92,Liga,,11,,,Al-Talaba,Al-Minaa,3,0,,,,,,,RSSSF,iraq92,,data entre 12 e 13/12 (a página dá só o intervalo)
+199192-0102,1991/92,Liga,,11,,,Al-Khutoot,Erbil,5,1,,,,,,,RSSSF,iraq92,,data entre 12 e 13/12 (a página dá só o intervalo)
+199192-0103,1991/92,Liga,,11,,,Al-Tijara,Salahaddin,1,2,,,,,,,RSSSF,iraq92,,data entre 12 e 13/12 (a página dá só o intervalo)
+199192-0104,1991/92,Liga,,11,,,Al-Najaf,Amanat Baghdad,0,0,,,,,,,RSSSF,iraq92,,data entre 12 e 13/12 (a página dá só o intervalo)
+199192-0105,1991/92,Liga,,11,,,Al-Naft,Al-Salam,2,1,,,,,,,RSSSF,iraq92,,data entre 12 e 13/12 (a página dá só o intervalo)
+199192-0106,1991/92,Liga,,11,,,Al-Quwa Al-Jawiya,Al-Sinaa,2,0,,,,,,,RSSSF,iraq92,"Akrum Ammanueel, Sabah Ijair",data entre 12 e 13/12 (a página dá só o intervalo)
+199192-0107,1991/92,Liga,,11,,,Al-Kut,Al-Karkh,1,1,,,,,,,RSSSF,iraq92,,data entre 12 e 13/12 (a página dá só o intervalo)
+199192-0108,1991/92,Liga,,11,,,Al-Mosul,Al-Sulaikh,0,0,,,,,,,RSSSF,iraq92,,data entre 12 e 13/12 (a página dá só o intervalo)
+199192-0109,1991/92,Liga,,11,,,Al-Shabab de Baghdad,Samarra,3,3,,,,,,,RSSSF,iraq92,,data entre 12 e 13/12 (a página dá só o intervalo)
+199192-0110,1991/92,Liga,,11,,,Al-Shorta,Al-Zawraa,0,1,,,,,,,RSSSF,iraq92,,data entre 12 e 13/12 (a página dá só o intervalo)
+199192-0111,1991/92,Liga,,12,,,Al-Quwa Al-Jawiya,Al-Khutoot,1,1,,,,,,,RSSSF,iraq92,Sabah Ijair; Raheem Hameed 59,data entre 19 e 20/12 (a página dá só o intervalo)
+199192-0112,1991/92,Liga,,12,,,Al-Sulaikh,Al-Kut,0,0,,,,,,,RSSSF,iraq92,,data entre 19 e 20/12 (a página dá só o intervalo)
+199192-0113,1991/92,Liga,,12,,,Al-Tijara,Erbil,0,1,,,,,,,RSSSF,iraq92,,data entre 19 e 20/12 (a página dá só o intervalo)
+199192-0114,1991/92,Liga,,12,,,Al-Shabab de Baghdad,Al-Salam,1,1,,,,,,,RSSSF,iraq92,,data entre 19 e 20/12 (a página dá só o intervalo)
+199192-0115,1991/92,Liga,,12,,,Al-Shorta,Al-Naft,3,0,,,,,,,RSSSF,iraq92,,data entre 19 e 20/12 (a página dá só o intervalo)
+199192-0116,1991/92,Liga,,12,,,Al-Karkh,Al-Minaa,3,0,,,,,,,RSSSF,iraq92,,data entre 19 e 20/12 (a página dá só o intervalo)
+199192-0117,1991/92,Liga,,12,,,Al-Sinaa,Al-Talaba,0,1,,,,,,,RSSSF,iraq92,,data entre 19 e 20/12 (a página dá só o intervalo)
+199192-0118,1991/92,Liga,,12,,,Al-Mosul,Samarra,1,1,,,,,,,RSSSF,iraq92,,data entre 19 e 20/12 (a página dá só o intervalo)
+199192-0119,1991/92,Liga,,12,,,Al-Najaf,Salahaddin,0,0,,,,,,,RSSSF,iraq92,,data entre 19 e 20/12 (a página dá só o intervalo)
+199192-0120,1991/92,Liga,,12,,,Amanat Baghdad,Al-Zawraa,1,0,,,,,,,RSSSF,iraq92,,data entre 19 e 20/12 (a página dá só o intervalo)
+199192-0121,1991/92,Liga,,13,,,Al-Karkh,Al-Talaba,1,2,,,,,,,RSSSF,iraq92,,data entre 26 e 27/12 (a página dá só o intervalo)
+199192-0122,1991/92,Liga,,13,,,Al-Quwa Al-Jawiya,Al-Tijara,1,0,,,,,,,RSSSF,iraq92,A. Ammanueel (pen),data entre 26 e 27/12 (a página dá só o intervalo)
+199192-0123,1991/92,Liga,,13,,,Al-Mosul,Al-Salam,0,0,,,,,,,RSSSF,iraq92,,data entre 26 e 27/12 (a página dá só o intervalo)
+199192-0124,1991/92,Liga,,13,,,Al-Shorta,Al-Shabab de Baghdad,1,1,,,,,,,RSSSF,iraq92,,data entre 26 e 27/12 (a página dá só o intervalo)
+199192-0125,1991/92,Liga,,13,,,Al-Naft,Amanat Baghdad,3,1,,,,,,,RSSSF,iraq92,,data entre 26 e 27/12 (a página dá só o intervalo)
+199192-0126,1991/92,Liga,,13,,,Al-Sinaa,Al-Khutoot,1,2,,,,,,,RSSSF,iraq92,,data entre 26 e 27/12 (a página dá só o intervalo)
+199192-0127,1991/92,Liga,,13,,,Al-Minaa,Al-Sulaikh,0,0,,,,,,,RSSSF,iraq92,,data entre 26 e 27/12 (a página dá só o intervalo)
+199192-0128,1991/92,Liga,,13,,,Samarra,Al-Kut,3,0,,,,,,,RSSSF,iraq92,,data entre 26 e 27/12 (a página dá só o intervalo)
+199192-0129,1991/92,Liga,,13,,,Al-Najaf,Erbil,2,0,,,,,,,RSSSF,iraq92,,data entre 26 e 27/12 (a página dá só o intervalo)
+199192-0130,1991/92,Liga,,13,,,Al-Zawraa,Salahaddin,0,0,,,,,,,RSSSF,iraq92,,data entre 26 e 27/12 (a página dá só o intervalo)
+199192-0131,1991/92,Liga,,14,,,Al-Karkh,Al-Sulaikh,3,0,,,,,,,RSSSF,iraq92,,data entre 2 e 3/01 (a página dá só o intervalo)
+199192-0132,1991/92,Liga,,14,,,Al-Sinaa,Al-Tijara,0,0,,,,,,,RSSSF,iraq92,,data entre 2 e 3/01 (a página dá só o intervalo)
+199192-0133,1991/92,Liga,,14,,,Al-Kut,Al-Salam,0,2,,,,,,,RSSSF,iraq92,,data entre 2 e 3/01 (a página dá só o intervalo)
+199192-0134,1991/92,Liga,,14,,,Al-Zawraa,Erbil,2,1,,,,,,,RSSSF,iraq92,"L. Hussain, K. Sadam (pen); ?",data entre 2 e 3/01 (a página dá só o intervalo)
+199192-0135,1991/92,Liga,,14,,,Al-Naft,Salahaddin,0,0,,,,,,,RSSSF,iraq92,,data entre 2 e 3/01 (a página dá só o intervalo)
+199192-0136,1991/92,Liga,,14,,,Al-Khutoot,Al-Talaba,1,1,,,,,,,RSSSF,iraq92,Raheem Hameed; Alaa Kadim,data entre 2 e 3/01 (a página dá só o intervalo)
+199192-0137,1991/92,Liga,,14,,,Al-Minaa,Samarra,3,0,,,,,,,RSSSF,iraq92,,data entre 2 e 3/01 (a página dá só o intervalo)
+199192-0138,1991/92,Liga,,14,,,Al-Quwa Al-Jawiya,Al-Najaf,2,0,,,,,,,RSSSF,iraq92,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando); data entre 2 e 3/01 (a página dá só o intervalo)
+199192-0139,1991/92,Liga,,14,,,Al-Mosul,Al-Shorta,1,0,,,,,,,RSSSF,iraq92,Muhammad Fathi,data entre 2 e 3/01 (a página dá só o intervalo)
+199192-0140,1991/92,Liga,,14,,,Al-Shabab de Baghdad,Amanat Baghdad,0,0,,,,,,,RSSSF,iraq92,,data entre 2 e 3/01 (a página dá só o intervalo)
+199192-0141,1991/92,Liga,,15,,,Al-Salam,Al-Talaba,0,2,,,,,,,RSSSF,iraq92,,data entre 9 e 10/01 (a página dá só o intervalo)
+199192-0142,1991/92,Liga,,15,,,Al-Naft,Al-Tijara,1,0,,,,,,,RSSSF,iraq92,,data entre 9 e 10/01 (a página dá só o intervalo)
+199192-0143,1991/92,Liga,,15,,,Al-Sulaikh,Amanat Baghdad,0,2,,,,,,,RSSSF,iraq92,,data entre 9 e 10/01 (a página dá só o intervalo)
+199192-0144,1991/92,Liga,,15,,,Al-Shabab de Baghdad,Al-Khutoot,1,0,,,,,,,RSSSF,iraq92,,data entre 9 e 10/01 (a página dá só o intervalo)
+199192-0145,1991/92,Liga,,15,,,Al-Karkh,Salahaddin,2,1,,,,,,,RSSSF,iraq92,,data entre 9 e 10/01 (a página dá só o intervalo)
+199192-0146,1991/92,Liga,,15,,,Al-Najaf,Al-Zawraa,1,4,,,,,,,RSSSF,iraq92,"Abdul Ameer Naji, L. Hussain, K. Sadam (2); Ali Hashim (pen)",data entre 9 e 10/01 (a página dá só o intervalo)
+199192-0147,1991/92,Liga,,15,,,Al-Shorta,Samarra,2,0,,,,,,,RSSSF,iraq92,,data entre 9 e 10/01 (a página dá só o intervalo)
+199192-0148,1991/92,Liga,,15,,,Al-Sinaa,Al-Mosul,1,1,,,,,,,RSSSF,iraq92,,data entre 9 e 10/01 (a página dá só o intervalo)
+199192-0149,1991/92,Liga,,15,,,Al-Minaa,Erbil,1,1,,,,,,,RSSSF,iraq92,,data entre 9 e 10/01 (a página dá só o intervalo)
+199192-0150,1991/92,Liga,,15,,,Al-Quwa Al-Jawiya,Al-Kut,3,1,,,,,,,RSSSF,iraq92,,data entre 9 e 10/01 (a página dá só o intervalo)
+199192-0151,1991/92,Liga,,19,,,Al-Khutoot,Al-Tijara,0,0,,,,,,,RSSSF,iraq92,,data entre 16 e 17/01 (a página dá só o intervalo)
+199192-0152,1991/92,Liga,,19,,,Al-Karkh,Samarra,3,1,,,,,,,RSSSF,iraq92,,data entre 16 e 17/01 (a página dá só o intervalo)
+199192-0153,1991/92,Liga,,19,,,Al-Salam,Al-Minaa,2,1,,,,,,,RSSSF,iraq92,,data entre 16 e 17/01 (a página dá só o intervalo)
+199192-0154,1991/92,Liga,,19,,,Al-Naft,Erbil,0,0,,,,,,,RSSSF,iraq92,,data entre 16 e 17/01 (a página dá só o intervalo)
+199192-0155,1991/92,Liga,,19,,,Al-Shabab de Baghdad,Salahaddin,1,3,,,,,,,RSSSF,iraq92,,data entre 16 e 17/01 (a página dá só o intervalo)
+199192-0156,1991/92,Liga,,19,,,Al-Sulaikh,Al-Talaba,1,3,,,,,,,RSSSF,iraq92,,data entre 16 e 17/01 (a página dá só o intervalo)
+199192-0157,1991/92,Liga,,19,,,Al-Sinaa,Al-Najaf,0,1,,,,,,,RSSSF,iraq92,,data entre 16 e 17/01 (a página dá só o intervalo)
+199192-0158,1991/92,Liga,,19,,,Al-Mosul,Amanat Baghdad,2,0,,,,,,,RSSSF,iraq92,,data entre 16 e 17/01 (a página dá só o intervalo)
+199192-0159,1991/92,Liga,,19,,,Al-Kut,Al-Shorta,1,0,,,,,,,RSSSF,iraq92,,data entre 16 e 17/01 (a página dá só o intervalo)
+199192-0160,1991/92,Liga,,19,,,Al-Quwa Al-Jawiya,Al-Zawraa,0,0,,,,,,,RSSSF,iraq92,,data entre 16 e 17/01 (a página dá só o intervalo)
+199192-0161,1991/92,Liga,,17,,,Al-Sulaikh,Al-Salam,0,0,,,,,,,RSSSF,iraq92,,data entre 23 e 24/01 (a página dá só o intervalo)
+199192-0162,1991/92,Liga,,17,,,Al-Karkh,Al-Shorta,2,0,,,,,,,RSSSF,iraq92,"Kareem Shakir, Munthir Khalaf",data entre 23 e 24/01 (a página dá só o intervalo)
+199192-0163,1991/92,Liga,,17,,,Al-Quwa Al-Jawiya,Al-Shabab de Baghdad,0,0,,,,,,,RSSSF,iraq92,,data entre 23 e 24/01 (a página dá só o intervalo)
+199192-0164,1991/92,Liga,,17,,,Al-Kut,Salahaddin,1,2,,,,,,,RSSSF,iraq92,,data entre 23 e 24/01 (a página dá só o intervalo)
+199192-0165,1991/92,Liga,,17,,,Al-Mosul,Erbil,1,0,,,,,,,RSSSF,iraq92,,data entre 23 e 24/01 (a página dá só o intervalo)
+199192-0166,1991/92,Liga,,17,,,Samarra,Al-Talaba,1,5,,,,,,,RSSSF,iraq92,,data entre 23 e 24/01 (a página dá só o intervalo)
+199192-0167,1991/92,Liga,,17,,,Al-Najaf,Al-Tijara,1,1,,,,,,,RSSSF,iraq92,,data entre 23 e 24/01 (a página dá só o intervalo)
+199192-0168,1991/92,Liga,,17,,,Al-Khutoot,Al-Zawraa,0,0,,,,,,,RSSSF,iraq92,,data entre 23 e 24/01 (a página dá só o intervalo)
+199192-0169,1991/92,Liga,,17,,,Al-Naft,Al-Sinaa,2,0,,,,,,,RSSSF,iraq92,,data entre 23 e 24/01 (a página dá só o intervalo)
+199192-0170,1991/92,Liga,,17,,,Amanat Baghdad,Al-Minaa,0,0,,,,,,,RSSSF,iraq92,,data entre 23 e 24/01 (a página dá só o intervalo)
+199192-0171,1991/92,Liga,,18,,,Al-Talaba,Al-Najaf,2,0,,,,,,,RSSSF,iraq92,,data entre 30 e 31/01 (a página dá só o intervalo)
+199192-0172,1991/92,Liga,,18,,,Samarra,Al-Salam,0,1,,,,,,,RSSSF,iraq92,,data entre 30 e 31/01 (a página dá só o intervalo)
+199192-0173,1991/92,Liga,,18,,,Al-Tijara,Al-Zawraa,0,2,,,,,,,RSSSF,iraq92,"K. Sadam (pen), Laith Hussain",data entre 30 e 31/01 (a página dá só o intervalo)
+199192-0174,1991/92,Liga,,18,,,Al-Karkh,Amanat Baghdad,1,0,,,,,,,RSSSF,iraq92,Saad Kais,data entre 30 e 31/01 (a página dá só o intervalo)
+199192-0175,1991/92,Liga,,18,,,Al-Shabab de Baghdad,Al-Sinaa,0,1,,,,,,,RSSSF,iraq92,,data entre 30 e 31/01 (a página dá só o intervalo)
+199192-0176,1991/92,Liga,,18,,,Al-Shorta,Al-Sulaikh,1,0,,,,,,,RSSSF,iraq92,,data entre 30 e 31/01 (a página dá só o intervalo)
+199192-0177,1991/92,Liga,,18,,,Al-Khutoot,Al-Naft,0,4,,,,,,,RSSSF,iraq92,,data entre 30 e 31/01 (a página dá só o intervalo)
+199192-0178,1991/92,Liga,,18,,,Al-Minaa,Salahaddin,0,0,,,,,,,RSSSF,iraq92,,data entre 30 e 31/01 (a página dá só o intervalo)
+199192-0179,1991/92,Liga,,18,,,Al-Quwa Al-Jawiya,Al-Mosul,2,0,,,,,,,RSSSF,iraq92,,data entre 30 e 31/01 (a página dá só o intervalo)
+199192-0180,1991/92,Liga,,18,,,Erbil,Al-Kut,2,2,,,,,,,RSSSF,iraq92,,data entre 30 e 31/01 (a página dá só o intervalo)
+199192-0181,1991/92,Liga,,16,,,Al-Tijara,Al-Talaba,0,2,,,,,,,RSSSF,iraq92,,data entre 6 e 7/02 (a página dá só o intervalo)
+199192-0182,1991/92,Liga,,16,,,Al-Sulaikh,Samarra,1,1,,,,,,,RSSSF,iraq92,,data entre 6 e 7/02 (a página dá só o intervalo)
+199192-0183,1991/92,Liga,,16,,,Al-Karkh,Al-Salam,0,1,,,,,,,RSSSF,iraq92,,data entre 6 e 7/02 (a página dá só o intervalo)
+199192-0184,1991/92,Liga,,16,,,Al-Sinaa,Al-Zawraa,1,4,,,,,,,RSSSF,iraq92,"Ali Hassan; K. Sadam, Naeem Sadam, A. Radi",data entre 6 e 7/02 (a página dá só o intervalo)
+199192-0185,1991/92,Liga,,16,,,Al-Shabab de Baghdad,Erbil,1,2,,,,,,,RSSSF,iraq92,,data entre 6 e 7/02 (a página dá só o intervalo)
+199192-0186,1991/92,Liga,,16,,,Al-Najaf,Al-Khutoot,0,0,,,,,,,RSSSF,iraq92,,data entre 6 e 7/02 (a página dá só o intervalo)
+199192-0187,1991/92,Liga,,16,,,Al-Minaa,Al-Shorta,2,2,,,,,,,RSSSF,iraq92,,data entre 6 e 7/02 (a página dá só o intervalo)
+199192-0188,1991/92,Liga,,16,,,Al-Quwa Al-Jawiya,Al-Naft,2,1,,,,,,,RSSSF,iraq92,,data entre 6 e 7/02 (a página dá só o intervalo)
+199192-0189,1991/92,Liga,,16,,,Al-Kut,Amanat Baghdad,0,0,,,,,,,RSSSF,iraq92,,data entre 6 e 7/02 (a página dá só o intervalo)
+199192-0190,1991/92,Liga,,16,,,Al-Mosul,Salahaddin,1,1,,,,,,,RSSSF,iraq92,,data entre 6 e 7/02 (a página dá só o intervalo)
+199192-0191,1991/92,Liga,,1,,,Al-Talaba,Al-Zawraa,2,3,,,,,,,RSSSF,iraq92,"I. Abid Nadir 8, Ali Hadi 34, A. Radi 58; Habib Jafar 15, Alaa Kadim 90",data entre 20 e 21/02 (a página dá só o intervalo)
+199192-0192,1991/92,Liga,,1,,,Al-Shorta,Al-Salam,1,0,,,,,,,RSSSF,iraq92,Saad Najim,data entre 20 e 21/02 (a página dá só o intervalo)
+199192-0193,1991/92,Liga,,1,,,Al-Shabab de Baghdad,Al-Tijara,0,0,,,,,,,RSSSF,iraq92,,data entre 20 e 21/02 (a página dá só o intervalo)
+199192-0194,1991/92,Liga,,1,,,Salahaddin,Al-Sulaikh,2,0,,,,,,,RSSSF,iraq92,,data entre 20 e 21/02 (a página dá só o intervalo)
+199192-0195,1991/92,Liga,,1,,,Erbil,Al-Karkh,2,2,,,,,,,RSSSF,iraq92,,data entre 20 e 21/02 (a página dá só o intervalo)
+199192-0196,1991/92,Liga,,1,,,Al-Naft,Al-Najaf,2,0,,,,,,,RSSSF,iraq92,,data entre 20 e 21/02 (a página dá só o intervalo)
+199192-0197,1991/92,Liga,,1,,,Amanat Baghdad,Samarra,0,0,,,,,,,RSSSF,iraq92,,data entre 20 e 21/02 (a página dá só o intervalo)
+199192-0198,1991/92,Liga,,1,,,Al-Mosul,Al-Khutoot,1,1,,,,,,,RSSSF,iraq92,,data entre 20 e 21/02 (a página dá só o intervalo)
+199192-0199,1991/92,Liga,,1,,,Al-Sinaa,Al-Kut,1,1,,,,,,,RSSSF,iraq92,,data entre 20 e 21/02 (a página dá só o intervalo)
+199192-0200,1991/92,Liga,,1,,,Al-Quwa Al-Jawiya,Al-Minaa,1,1,,,,,,,RSSSF,iraq92,"Amer Taha, Radi Ishnaishil (og); Majid Abbas, Akrum Ammanueel",data entre 20 e 21/02 (a página dá só o intervalo)
+199192-0201,1991/92,Liga,,2,,,Al-Talaba,Al-Shorta,0,1,,,,,,,RSSSF,iraq92,,data entre 27 e 28/02 (a página dá só o intervalo)
+199192-0202,1991/92,Liga,,2,,,Amanat Baghdad,Al-Salam,1,0,,,,,,,RSSSF,iraq92,,data entre 27 e 28/02 (a página dá só o intervalo)
+199192-0203,1991/92,Liga,,2,,,Salahaddin,Samarra,0,0,,,,,,,RSSSF,iraq92,,data entre 27 e 28/02 (a página dá só o intervalo)
+199192-0204,1991/92,Liga,,2,,,Al-Tijara,Al-Mosul,0,0,,,,,,,RSSSF,iraq92,,data entre 27 e 28/02 (a página dá só o intervalo)
+199192-0205,1991/92,Liga,,2,,,Al-Quwa Al-Jawiya,Al-Karkh,0,1,,,,,,,RSSSF,iraq92,,data entre 27 e 28/02 (a página dá só o intervalo)
+199192-0206,1991/92,Liga,,2,,,Al-Naft,Al-Zawraa,1,1,,,,,,,RSSSF,iraq92,A. Radi (pen); Shakir Abod,data entre 27 e 28/02 (a página dá só o intervalo)
+199192-0207,1991/92,Liga,,2,,,Al-Najaf,Al-Shabab de Baghdad,2,0,,,,,,,RSSSF,iraq92,,data entre 27 e 28/02 (a página dá só o intervalo)
+199192-0208,1991/92,Liga,,2,,,Erbil,Al-Sulaikh,0,0,,,,,,,RSSSF,iraq92,,data entre 27 e 28/02 (a página dá só o intervalo)
+199192-0209,1991/92,Liga,,2,,,Al-Kut,Al-Khutoot,0,0,,,,,,,RSSSF,iraq92,,data entre 27 e 28/02 (a página dá só o intervalo)
+199192-0210,1991/92,Liga,,2,,,Al-Minaa,Al-Sinaa,0,0,,,,,,,RSSSF,iraq92,,data entre 27 e 28/02 (a página dá só o intervalo)
+199192-0211,1991/92,Liga,,3,,,Al-Talaba,Al-Naft,0,0,,,,,,,RSSSF,iraq92,,data entre 5 e 6/03 (a página dá só o intervalo)
+199192-0212,1991/92,Liga,,3,,,Amanat Baghdad,Al-Shorta,0,0,,,,,,,RSSSF,iraq92,,data entre 5 e 6/03 (a página dá só o intervalo)
+199192-0213,1991/92,Liga,,3,,,Al-Tijara,Al-Kut,1,0,,,,,,,RSSSF,iraq92,,data entre 5 e 6/03 (a página dá só o intervalo)
+199192-0214,1991/92,Liga,,3,,,Al-Khutoot,Al-Minaa,0,0,,,,,,,RSSSF,iraq92,,data entre 5 e 6/03 (a página dá só o intervalo)
+199192-0215,1991/92,Liga,,3,,,Al-Sinaa,Al-Karkh,0,1,,,,,,,RSSSF,iraq92,,data entre 5 e 6/03 (a página dá só o intervalo)
+199192-0216,1991/92,Liga,,3,,,Al-Shabab de Baghdad,Al-Zawraa,0,3,,,,,,,RSSSF,iraq92,"Kareem Sadam, A. Radi (2)",data entre 5 e 6/03 (a página dá só o intervalo)
+199192-0217,1991/92,Liga,,3,,,Salahaddin,Al-Salam,0,0,,,,,,,RSSSF,iraq92,,data entre 5 e 6/03 (a página dá só o intervalo)
+199192-0218,1991/92,Liga,,3,,,Al-Mosul,Al-Najaf,1,0,,,,,,,RSSSF,iraq92,,data entre 5 e 6/03 (a página dá só o intervalo)
+199192-0219,1991/92,Liga,,3,,,Erbil,Samarra,3,1,,,,,,,RSSSF,iraq92,,data entre 5 e 6/03 (a página dá só o intervalo)
+199192-0220,1991/92,Liga,,3,,,Al-Quwa Al-Jawiya,Al-Sulaikh,0,1,,,,,,,RSSSF,iraq92,,data entre 5 e 6/03 (a página dá só o intervalo)
+199192-0221,1991/92,Liga,,4,,,Al-Talaba,Amanat Baghdad,2,0,,,,,,,RSSSF,iraq92,,data entre 12 e 13/03 (a página dá só o intervalo)
+199192-0222,1991/92,Liga,,4,,,Al-Shabab de Baghdad,Al-Naft,0,0,,,,,,,RSSSF,iraq92,,data entre 12 e 13/03 (a página dá só o intervalo)
+199192-0223,1991/92,Liga,,4,,,Salahaddin,Al-Shorta,1,1,,,,,,,RSSSF,iraq92,,data entre 12 e 13/03 (a página dá só o intervalo)
+199192-0224,1991/92,Liga,,4,,,Al-Zawraa,Al-Mosul,1,0,,,,,,,RSSSF,iraq92,Laith Hussain,data entre 12 e 13/03 (a página dá só o intervalo)
+199192-0225,1991/92,Liga,,4,,,Samarra,Al-Quwa Al-Jawiya,0,1,,,,,,,RSSSF,iraq92,,data entre 12 e 13/03 (a página dá só o intervalo)
+199192-0226,1991/92,Liga,,4,,,Erbil,Al-Salam,0,0,,,,,,,RSSSF,iraq92,,data entre 12 e 13/03 (a página dá só o intervalo)
+199192-0227,1991/92,Liga,,4,,,Al-Kut,Al-Najaf,1,2,,,,,,,RSSSF,iraq92,,data entre 12 e 13/03 (a página dá só o intervalo)
+199192-0228,1991/92,Liga,,4,,,Al-Minaa,Al-Tijara,2,2,,,,,,,RSSSF,iraq92,,data entre 12 e 13/03 (a página dá só o intervalo)
+199192-0229,1991/92,Liga,,4,,,Al-Sinaa,Al-Sulaikh,1,1,,,,,,,RSSSF,iraq92,,data entre 12 e 13/03 (a página dá só o intervalo)
+199192-0230,1991/92,Liga,,4,,,Al-Karkh,Al-Khutoot,1,0,,,,,,,RSSSF,iraq92,Saad Kais,data entre 12 e 13/03 (a página dá só o intervalo)
+199192-0231,1991/92,Liga,,5,,,Al-Talaba,Al-Shabab de Baghdad,1,0,,,,,,,RSSSF,iraq92,Habib Jafar,data entre 19 e 20/03 (a página dá só o intervalo)
+199192-0232,1991/92,Liga,,5,,,Salahaddin,Amanat Baghdad,2,1,,,,,,,RSSSF,iraq92,,data entre 19 e 20/03 (a página dá só o intervalo)
+199192-0233,1991/92,Liga,,5,,,Al-Mosul,Al-Naft,1,0,,,,,,,RSSSF,iraq92,,data entre 19 e 20/03 (a página dá só o intervalo)
+199192-0234,1991/92,Liga,,5,,,Erbil,Al-Shorta,0,1,,,,,,,RSSSF,iraq92,,data entre 19 e 20/03 (a página dá só o intervalo)
+199192-0235,1991/92,Liga,,5,,,Al-Tijara,Al-Karkh,1,4,,,,,,,RSSSF,iraq92,,data entre 19 e 20/03 (a página dá só o intervalo)
+199192-0236,1991/92,Liga,,5,,,Al-Khutoot,Al-Sulaikh,2,1,,,,,,,RSSSF,iraq92,,data entre 19 e 20/03 (a página dá só o intervalo)
+199192-0237,1991/92,Liga,,5,,,Al-Sinaa,Samarra,2,0,,,,,,,RSSSF,iraq92,,data entre 19 e 20/03 (a página dá só o intervalo)
+199192-0238,1991/92,Liga,,5,,,Al-Najaf,Al-Minaa,0,0,,,,,,,RSSSF,iraq92,,data entre 19 e 20/03 (a página dá só o intervalo)
+199192-0239,1991/92,Liga,,5,,,Al-Quwa Al-Jawiya,Al-Salam,3,2,,,,,,,RSSSF,iraq92,,data entre 19 e 20/03 (a página dá só o intervalo)
+199192-0240,1991/92,Liga,,5,,,Al-Kut,Al-Zawraa,0,1,,,,,,,RSSSF,iraq92,,data entre 19 e 20/03 (a página dá só o intervalo)
+199192-0241,1991/92,Liga,,6,,,Salahaddin,Al-Talaba,3,3,,,,,,,RSSSF,iraq92,,data entre 26 e 27/03 (a página dá só o intervalo)
+199192-0242,1991/92,Liga,,6,,,Al-Quwa Al-Jawiya,Al-Shorta,1,0,,,,,,,RSSSF,iraq92,,data entre 26 e 27/03 (a página dá só o intervalo)
+199192-0243,1991/92,Liga,,6,,,Al-Sinaa,Al-Salam,0,2,,,,,,,RSSSF,iraq92,,data entre 26 e 27/03 (a página dá só o intervalo)
+199192-0244,1991/92,Liga,,6,,,Al-Karkh,Al-Najaf,1,0,,,,,,,RSSSF,iraq92,,data entre 26 e 27/03 (a página dá só o intervalo)
+199192-0245,1991/92,Liga,,6,,,Al-Sulaikh,Al-Tijara,0,1,,,,,,,RSSSF,iraq92,,data entre 26 e 27/03 (a página dá só o intervalo)
+199192-0246,1991/92,Liga,,6,,,Al-Shabab de Baghdad,Al-Mosul,0,0,,,,,,,RSSSF,iraq92,,data entre 26 e 27/03 (a página dá só o intervalo)
+199192-0247,1991/92,Liga,,6,,,Erbil,Amanat Baghdad,1,3,,,,,,,RSSSF,iraq92,,data entre 26 e 27/03 (a página dá só o intervalo)
+199192-0248,1991/92,Liga,,6,,,Al-Kut,Al-Naft,2,1,,,,,,,RSSSF,iraq92,,data entre 26 e 27/03 (a página dá só o intervalo)
+199192-0249,1991/92,Liga,,6,,,Al-Minaa,Al-Zawraa,0,2,,,,,,,RSSSF,iraq92,,data entre 26 e 27/03 (a página dá só o intervalo)
+199192-0250,1991/92,Liga,,6,,,Samarra,Al-Khutoot,0,1,,,,,,,RSSSF,iraq92,,data entre 26 e 27/03 (a página dá só o intervalo)
+199192-0251,1991/92,Liga,,7,,,Al-Shabab de Baghdad,Al-Kut,0,2,,,,,,,RSSSF,iraq92,,data entre 2 e 3/04 (a página dá só o intervalo)
+199192-0252,1991/92,Liga,,7,,,Al-Quwa Al-Jawiya,Amanat Baghdad,1,0,,,,,,,RSSSF,iraq92,,data entre 2 e 3/04 (a página dá só o intervalo)
+199192-0253,1991/92,Liga,,7,,,Al-Naft,Al-Minaa,2,1,,,,,,,RSSSF,iraq92,,data entre 2 e 3/04 (a página dá só o intervalo)
+199192-0254,1991/92,Liga,,7,,,Al-Sinaa,Al-Shorta,0,1,,,,,,,RSSSF,iraq92,Ziad Tarik,data entre 2 e 3/04 (a página dá só o intervalo)
+199192-0255,1991/92,Liga,,7,,,Al-Khutoot,Al-Salam,0,0,,,,,,,RSSSF,iraq92,,data entre 2 e 3/04 (a página dá só o intervalo)
+199192-0256,1991/92,Liga,,7,,,Al-Talaba,Al-Mosul,2,0,,,,,,,RSSSF,iraq92,,data entre 2 e 3/04 (a página dá só o intervalo)
+199192-0257,1991/92,Liga,,7,,,Erbil,Salahaddin,2,4,,,,,,,RSSSF,iraq92,,data entre 2 e 3/04 (a página dá só o intervalo)
+199192-0258,1991/92,Liga,,7,,,Al-Karkh,Al-Zawraa,2,2,,,,,,,RSSSF,iraq92,,data entre 2 e 3/04 (a página dá só o intervalo)
+199192-0259,1991/92,Liga,,7,,,Al-Najaf,Al-Sulaikh,4,0,,,,,,,RSSSF,iraq92,,data entre 2 e 3/04 (a página dá só o intervalo)
+199192-0260,1991/92,Liga,,7,,,Al-Tijara,Samarra,1,1,,,,,,,RSSSF,iraq92,,data entre 2 e 3/04 (a página dá só o intervalo)
+199192-0261,1991/92,Liga,,8,,,Erbil,Al-Talaba,1,3,,,,,,,RSSSF,iraq92,,data entre 9 e 10/04 (a página dá só o intervalo)
+199192-0262,1991/92,Liga,,8,,,Salahaddin,Al-Quwa Al-Jawiya,1,0,,,,,,,RSSSF,iraq92,Maitham Kamal,data entre 9 e 10/04 (a página dá só o intervalo)
+199192-0263,1991/92,Liga,,8,,,Al-Sinaa,Amanat Baghdad,2,1,,,,,,,RSSSF,iraq92,,data entre 9 e 10/04 (a página dá só o intervalo)
+199192-0264,1991/92,Liga,,8,,,Al-Karkh,Al-Naft,3,1,,,,,,,RSSSF,iraq92,,data entre 9 e 10/04 (a página dá só o intervalo)
+199192-0265,1991/92,Liga,,8,,,Samarra,Al-Najaf,0,1,,,,,,,RSSSF,iraq92,,data entre 9 e 10/04 (a página dá só o intervalo)
+199192-0266,1991/92,Liga,,8,,,Al-Mosul,Al-Kut,0,0,,,,,,,RSSSF,iraq92,,data entre 9 e 10/04 (a página dá só o intervalo)
+199192-0267,1991/92,Liga,,8,,,Al-Minaa,Al-Shabab de Baghdad,3,1,,,,,,,RSSSF,iraq92,,data entre 9 e 10/04 (a página dá só o intervalo)
+199192-0268,1991/92,Liga,,8,,,Al-Khutoot,Al-Shorta,0,0,,,,,,,RSSSF,iraq92,,data entre 9 e 10/04 (a página dá só o intervalo)
+199192-0269,1991/92,Liga,,8,,,Al-Sulaikh,Al-Zawraa,0,2,,,,,,,RSSSF,iraq92,"Ali Hadi, Muhammad Jasim",data entre 9 e 10/04 (a página dá só o intervalo)
+199192-0270,1991/92,Liga,,8,,,Al-Tijara,Al-Salam,0,0,,,,,,,RSSSF,iraq92,,data entre 9 e 10/04 (a página dá só o intervalo)
+199192-0271,1991/92,Liga,,9,,,Erbil,Al-Quwa Al-Jawiya,0,3,,,,,,,RSSSF,iraq92,,data entre 16 e 17/04 (a página dá só o intervalo)
+199192-0272,1991/92,Liga,,9,,,Al-Shabab de Baghdad,Al-Karkh,1,1,,,,,,,RSSSF,iraq92,Salim Hussain; ?,data entre 16 e 17/04 (a página dá só o intervalo)
+199192-0273,1991/92,Liga,,9,,,Al-Sulaikh,Al-Naft,1,0,,,,,,,RSSSF,iraq92,Haider Najim,data entre 16 e 17/04 (a página dá só o intervalo)
+199192-0274,1991/92,Liga,,9,,,Al-Tijara,Al-Shorta,0,1,,,,,,,RSSSF,iraq92,,data entre 16 e 17/04 (a página dá só o intervalo)
+199192-0275,1991/92,Liga,,9,,,Al-Salam,Al-Najaf,0,1,,,,,,,RSSSF,iraq92,,data entre 16 e 17/04 (a página dá só o intervalo)
+199192-0276,1991/92,Liga,,9,,,Al-Talaba,Al-Kut,2,0,,,,,,,RSSSF,iraq92,,data entre 16 e 17/04 (a página dá só o intervalo)
+199192-0277,1991/92,Liga,,9,,,Al-Minaa,Al-Mosul,3,0,,,,,,,RSSSF,iraq92,,data entre 16 e 17/04 (a página dá só o intervalo)
+199192-0278,1991/92,Liga,,9,,,Salahaddin,Al-Sinaa,0,0,,,,,,,RSSSF,iraq92,,data entre 16 e 17/04 (a página dá só o intervalo)
+199192-0279,1991/92,Liga,,9,,,Samarra,Al-Zawraa,0,0,,,,,,,RSSSF,iraq92,,data entre 16 e 17/04 (a página dá só o intervalo)
+199192-0280,1991/92,Liga,,9,,,Al-Khutoot,Amanat Baghdad,0,0,,,,,,,RSSSF,iraq92,,data entre 16 e 17/04 (a página dá só o intervalo)
+199192-0281,1991/92,Liga,,10,,,Al-Talaba,Al-Quwa Al-Jawiya,0,2,,,,,,,RSSSF,iraq92,"Hazim Yasir, Majid Abbas",data entre 23 e 24/04 (a página dá só o intervalo)
+199192-0282,1991/92,Liga,,10,,,Erbil,Al-Sinaa,0,1,,,,,,,RSSSF,iraq92,,data entre 23 e 24/04 (a página dá só o intervalo)
+199192-0283,1991/92,Liga,,10,,,Salahaddin,Al-Khutoot,0,0,,,,,,,RSSSF,iraq92,,data entre 23 e 24/04 (a página dá só o intervalo)
+199192-0284,1991/92,Liga,,10,,,Al-Sulaikh,Al-Shabab de Baghdad,1,2,,,,,,,RSSSF,iraq92,,data entre 23 e 24/04 (a página dá só o intervalo)
+199192-0285,1991/92,Liga,,10,,,Al-Naft,Samarra,0,1,,,,,,,RSSSF,iraq92,,data entre 23 e 24/04 (a página dá só o intervalo)
+199192-0286,1991/92,Liga,,10,,,Al-Salam,Al-Zawraa,2,1,,,,,,,RSSSF,iraq92,"A. Radi (pen); Muhammad Tuma, Hassan Kamal",data entre 23 e 24/04 (a página dá só o intervalo)
+199192-0287,1991/92,Liga,,10,,,Al-Najaf,Al-Shorta,0,0,,,,,,,RSSSF,iraq92,,data entre 23 e 24/04 (a página dá só o intervalo)
+199192-0288,1991/92,Liga,,10,,,Al-Tijara,Amanat Baghdad,0,1,,,,,,,RSSSF,iraq92,,data entre 23 e 24/04 (a página dá só o intervalo)
+199192-0289,1991/92,Liga,,10,,,Al-Karkh,Al-Mosul,2,0,,,,,,,RSSSF,iraq92,,data entre 23 e 24/04 (a página dá só o intervalo)
+199192-0290,1991/92,Liga,,10,,,Al-Kut,Al-Minaa,0,1,,,,,,,RSSSF,iraq92,,data entre 23 e 24/04 (a página dá só o intervalo)
+199192-0291,1991/92,Liga,,11,,,Al-Minaa,Al-Talaba,2,0,,,,,,,RSSSF,iraq92,,data entre 30/04 e 01/05 (a página dá só o intervalo)
+199192-0292,1991/92,Liga,,11,,,Erbil,Al-Khutoot,2,1,,,,,,,RSSSF,iraq92,,data entre 30/04 e 01/05 (a página dá só o intervalo)
+199192-0293,1991/92,Liga,,11,,,Salahaddin,Al-Tijara,0,0,,,,,,,RSSSF,iraq92,,data entre 30/04 e 01/05 (a página dá só o intervalo)
+199192-0294,1991/92,Liga,,11,,,Amanat Baghdad,Al-Najaf,0,0,,,,,,,RSSSF,iraq92,,data entre 30/04 e 01/05 (a página dá só o intervalo)
+199192-0295,1991/92,Liga,,11,,,Al-Salam,Al-Naft,0,2,,,,,,,RSSSF,iraq92,,data entre 30/04 e 01/05 (a página dá só o intervalo)
+199192-0296,1991/92,Liga,,11,,,Al-Sinaa,Al-Quwa Al-Jawiya,0,3,,,,,,,RSSSF,iraq92,"Sabah Ijair, A. Ammanueel, own goal",data entre 30/04 e 01/05 (a página dá só o intervalo)
+199192-0297,1991/92,Liga,,11,,,Al-Karkh,Al-Kut,2,1,,,,,,,RSSSF,iraq92,,data entre 30/04 e 01/05 (a página dá só o intervalo)
+199192-0298,1991/92,Liga,,11,,,Al-Sulaikh,Al-Mosul,0,0,,,,,,,RSSSF,iraq92,,data entre 30/04 e 01/05 (a página dá só o intervalo)
+199192-0299,1991/92,Liga,,11,,,Samarra,Al-Shabab de Baghdad,0,0,,,,,,,RSSSF,iraq92,,data entre 30/04 e 01/05 (a página dá só o intervalo)
+199192-0300,1991/92,Liga,,11,,,Al-Zawraa,Al-Shorta,3,0,,,,,,,RSSSF,iraq92,,data entre 30/04 e 01/05 (a página dá só o intervalo)
+199192-0301,1991/92,Liga,,12,,,Al-Khutoot,Al-Quwa Al-Jawiya,0,2,,,,,,,RSSSF,iraq92,"Hazim Yasir, Ali Izgair",data entre 7 e 8/05 (a página dá só o intervalo)
+199192-0302,1991/92,Liga,,12,,,Al-Kut,Al-Sulaikh,1,0,,,,,,,RSSSF,iraq92,,data entre 7 e 8/05 (a página dá só o intervalo)
+199192-0303,1991/92,Liga,,12,,,Erbil,Al-Tijara,0,1,,,,,,,RSSSF,iraq92,,data entre 7 e 8/05 (a página dá só o intervalo)
+199192-0304,1991/92,Liga,,12,,,Al-Salam,Al-Shabab de Baghdad,0,0,,,,,,,RSSSF,iraq92,,data entre 7 e 8/05 (a página dá só o intervalo)
+199192-0305,1991/92,Liga,,12,,,Al-Naft,Al-Shorta,0,0,,,,,,,RSSSF,iraq92,,data entre 7 e 8/05 (a página dá só o intervalo)
+199192-0306,1991/92,Liga,,12,,,Al-Minaa,Al-Karkh,2,3,,,,,,,RSSSF,iraq92,,data entre 7 e 8/05 (a página dá só o intervalo)
+199192-0307,1991/92,Liga,,12,,,Al-Talaba,Al-Sinaa,5,0,,,,,,,RSSSF,iraq92,"Hisham Ali, Alaa Kadim (2), Ahmad Khalaf (2)",data entre 7 e 8/05 (a página dá só o intervalo)
+199192-0308,1991/92,Liga,,12,,,Samarra,Al-Mosul,1,0,,,,,,,RSSSF,iraq92,,data entre 7 e 8/05 (a página dá só o intervalo)
+199192-0309,1991/92,Liga,,12,,,Salahaddin,Al-Najaf,2,1,,,,,,,RSSSF,iraq92,,data entre 7 e 8/05 (a página dá só o intervalo)
+199192-0310,1991/92,Liga,,12,,,Al-Zawraa,Amanat Baghdad,2,0,,,,,,,RSSSF,iraq92,"A. Radi, K. Sadam",data entre 7 e 8/05 (a página dá só o intervalo)
+199192-0311,1991/92,Liga,,13,,,Al-Talaba,Al-Karkh,1,0,,,,,,,RSSSF,iraq92,,data entre 14 e 15/05 (a página dá só o intervalo)
+199192-0312,1991/92,Liga,,13,,,Al-Tijara,Al-Quwa Al-Jawiya,1,1,,,,,,,RSSSF,iraq92,Basil Fadil; Hassan Hilal,data entre 14 e 15/05 (a página dá só o intervalo)
+199192-0313,1991/92,Liga,,13,,,Al-Salam,Al-Mosul,3,1,,,,,,,RSSSF,iraq92,,data entre 14 e 15/05 (a página dá só o intervalo)
+199192-0314,1991/92,Liga,,13,,,Al-Shabab de Baghdad,Al-Shorta,0,0,,,,,,,RSSSF,iraq92,,data entre 14 e 15/05 (a página dá só o intervalo)
+199192-0315,1991/92,Liga,,13,,,Amanat Baghdad,Al-Naft,3,2,,,,,,,RSSSF,iraq92,,data entre 14 e 15/05 (a página dá só o intervalo)
+199192-0316,1991/92,Liga,,13,,,Al-Khutoot,Al-Sinaa,1,2,,,,,,,RSSSF,iraq92,,data entre 14 e 15/05 (a página dá só o intervalo)
+199192-0317,1991/92,Liga,,13,,,Al-Sulaikh,Al-Minaa,1,2,,,,,,,RSSSF,iraq92,,data entre 14 e 15/05 (a página dá só o intervalo)
+199192-0318,1991/92,Liga,,13,,,Al-Kut,Samarra,0,0,,,,,,,RSSSF,iraq92,,data entre 14 e 15/05 (a página dá só o intervalo)
+199192-0319,1991/92,Liga,,13,,,Erbil,Al-Najaf,0,4,,,,,,,RSSSF,iraq92,,data entre 14 e 15/05 (a página dá só o intervalo)
+199192-0320,1991/92,Liga,,13,,,Salahaddin,Al-Zawraa,1,4,,,,,,,RSSSF,iraq92,,data entre 14 e 15/05 (a página dá só o intervalo)
+199192-0321,1991/92,Liga,,14,,,Al-Sulaikh,Al-Karkh,0,4,,,,,,,RSSSF,iraq92,,data entre 21 e 22/05 (a página dá só o intervalo)
+199192-0322,1991/92,Liga,,14,,,Al-Tijara,Al-Sinaa,0,0,,,,,,,RSSSF,iraq92,,data entre 21 e 22/05 (a página dá só o intervalo)
+199192-0323,1991/92,Liga,,14,,,Al-Salam,Al-Kut,0,0,,,,,,,RSSSF,iraq92,,data entre 21 e 22/05 (a página dá só o intervalo)
+199192-0324,1991/92,Liga,,14,,,Erbil,Al-Zawraa,0,2,,,,,,,RSSSF,iraq92,"K. Sadam, A. Radi",data entre 21 e 22/05 (a página dá só o intervalo)
+199192-0325,1991/92,Liga,,14,,,Salahaddin,Al-Naft,2,3,,,,,,,RSSSF,iraq92,,data entre 21 e 22/05 (a página dá só o intervalo)
+199192-0326,1991/92,Liga,,14,,,Al-Talaba,Al-Khutoot,1,0,,,,,,,RSSSF,iraq92,,data entre 21 e 22/05 (a página dá só o intervalo)
+199192-0327,1991/92,Liga,,14,,,Samarra,Al-Minaa,1,0,,,,,,,RSSSF,iraq92,,data entre 21 e 22/05 (a página dá só o intervalo)
+199192-0328,1991/92,Liga,,14,,,Al-Najaf,Al-Quwa Al-Jawiya,0,0,,,,,,,RSSSF,iraq92,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando); data entre 21 e 22/05 (a página dá só o intervalo)
+199192-0329,1991/92,Liga,,14,,,Al-Shorta,Al-Mosul,1,1,,,,,,,RSSSF,iraq92,Muhammad Fathi; Yonis Abid Ali (pen),data entre 21 e 22/05 (a página dá só o intervalo)
+199192-0330,1991/92,Liga,,14,,,Amanat Baghdad,Al-Shabab de Baghdad,1,1,,,,,,,RSSSF,iraq92,,data entre 21 e 22/05 (a página dá só o intervalo)
+199192-0331,1991/92,Liga,,15,,,Al-Talaba,Al-Salam,2,1,,,,,,,RSSSF,iraq92,"Muhammad Tuma 1; Ali Hussain 45, Kadim Jabir 77",data entre 28 e 29/05 (a página dá só o intervalo)
+199192-0332,1991/92,Liga,,15,,,Al-Tijara,Al-Naft,2,1,,,,,,,RSSSF,iraq92,,data entre 28 e 29/05 (a página dá só o intervalo)
+199192-0333,1991/92,Liga,,15,,,Amanat Baghdad,Al-Sulaikh,0,0,,,,,,,RSSSF,iraq92,,data entre 28 e 29/05 (a página dá só o intervalo)
+199192-0334,1991/92,Liga,,15,,,Al-Khutoot,Al-Shabab de Baghdad,1,1,,,,,,,RSSSF,iraq92,,data entre 28 e 29/05 (a página dá só o intervalo)
+199192-0335,1991/92,Liga,,15,,,Salahaddin,Al-Karkh,1,1,,,,,,,RSSSF,iraq92,,data entre 28 e 29/05 (a página dá só o intervalo)
+199192-0336,1991/92,Liga,,15,,,Al-Zawraa,Al-Najaf,2,0,,,,,,,RSSSF,iraq92,"A. Radi, K. Sadam",data entre 28 e 29/05 (a página dá só o intervalo)
+199192-0337,1991/92,Liga,,15,,,Samarra,Al-Shorta,1,0,,,,,,,RSSSF,iraq92,,data entre 28 e 29/05 (a página dá só o intervalo)
+199192-0338,1991/92,Liga,,15,,,Al-Mosul,Al-Sinaa,0,0,,,,,,,RSSSF,iraq92,,data entre 28 e 29/05 (a página dá só o intervalo)
+199192-0339,1991/92,Liga,,15,,,Erbil,Al-Minaa,0,3,,,,,,,RSSSF,iraq92,,data entre 28 e 29/05 (a página dá só o intervalo)
+199192-0340,1991/92,Liga,,15,,,Al-Kut,Al-Quwa Al-Jawiya,0,0,,,,,,,RSSSF,iraq92,,data entre 28 e 29/05 (a página dá só o intervalo)
+199192-0341,1991/92,Liga,,16,,,Al-Talaba,Al-Tijara,3,2,,,,,,,RSSSF,iraq92,,data entre 4 e 5/06 (a página dá só o intervalo)
+199192-0342,1991/92,Liga,,16,,,Samarra,Al-Sulaikh,2,1,,,,,,,RSSSF,iraq92,,data entre 4 e 5/06 (a página dá só o intervalo)
+199192-0343,1991/92,Liga,,16,,,Al-Salam,Al-Karkh,0,2,,,,,,,RSSSF,iraq92,,data entre 4 e 5/06 (a página dá só o intervalo)
+199192-0344,1991/92,Liga,,16,,,Al-Zawraa,Al-Sinaa,3,1,,,,,,,RSSSF,iraq92,"N. Sadam, K. Sadam, Abdul Ameer Naji; Khalid Obaid",data entre 4 e 5/06 (a página dá só o intervalo)
+199192-0345,1991/92,Liga,,16,,,Erbil,Al-Shabab de Baghdad,0,1,,,,,,,RSSSF,iraq92,,data entre 4 e 5/06 (a página dá só o intervalo)
+199192-0346,1991/92,Liga,,16,,,Al-Khutoot,Al-Najaf,2,0,,,,,,,RSSSF,iraq92,,data entre 4 e 5/06 (a página dá só o intervalo)
+199192-0347,1991/92,Liga,,16,,,Al-Shorta,Al-Minaa,1,0,,,,,,,RSSSF,iraq92,,data entre 4 e 5/06 (a página dá só o intervalo)
+199192-0348,1991/92,Liga,,16,,,Al-Naft,Al-Quwa Al-Jawiya,1,2,,,,,,,RSSSF,iraq92,,data entre 4 e 5/06 (a página dá só o intervalo)
+199192-0349,1991/92,Liga,,16,,,Amanat Baghdad,Al-Kut,3,0,,,,,,,RSSSF,iraq92,,data entre 4 e 5/06 (a página dá só o intervalo)
+199192-0350,1991/92,Liga,,16,,,Salahaddin,Al-Mosul,0,1,,,,,,,RSSSF,iraq92,,data entre 4 e 5/06 (a página dá só o intervalo)
+199192-0351,1991/92,Liga,,17,,,Al-Salam,Al-Sulaikh,1,0,,,,,,,RSSSF,iraq92,,data entre 11 e 12/06 (a página dá só o intervalo)
+199192-0352,1991/92,Liga,,17,,,Al-Shorta,Al-Karkh,2,3,,,,,,,RSSSF,iraq92,"Saad Kais, ?, Najah Mikhail; Yonis Adib Ali (2)",data entre 11 e 12/06 (a página dá só o intervalo)
+199192-0353,1991/92,Liga,,17,,,Al-Shabab de Baghdad,Al-Quwa Al-Jawiya,0,1,,,,,,,RSSSF,iraq92,,data entre 11 e 12/06 (a página dá só o intervalo)
+199192-0354,1991/92,Liga,,17,,,Salahaddin,Al-Kut,0,2,,,,,,,RSSSF,iraq92,,data entre 11 e 12/06 (a página dá só o intervalo)
+199192-0355,1991/92,Liga,,17,,,Erbil,Al-Mosul,0,3,,,,,,,RSSSF,iraq92,,data entre 11 e 12/06 (a página dá só o intervalo)
+199192-0356,1991/92,Liga,,17,,,Al-Talaba,Samarra,1,0,,,,,,,RSSSF,iraq92,Mahdi Kadim,data entre 11 e 12/06 (a página dá só o intervalo)
+199192-0357,1991/92,Liga,,17,,,Al-Tijara,Al-Najaf,1,2,,,,,,,RSSSF,iraq92,,data entre 11 e 12/06 (a página dá só o intervalo)
+199192-0358,1991/92,Liga,,17,,,Al-Zawraa,Al-Khutoot,3,1,,,,,,,RSSSF,iraq92,,data entre 11 e 12/06 (a página dá só o intervalo)
+199192-0359,1991/92,Liga,,17,,,Al-Sinaa,Al-Naft,0,0,,,,,,,RSSSF,iraq92,,data entre 11 e 12/06 (a página dá só o intervalo)
+199192-0360,1991/92,Liga,,17,,,Al-Minaa,Amanat Baghdad,2,0,,,,,,,RSSSF,iraq92,,data entre 11 e 12/06 (a página dá só o intervalo)
+199192-0361,1991/92,Liga,,18,,,Al-Najaf,Al-Talaba,0,1,,,,,,,RSSSF,iraq92,,data entre 18 e 19/06 (a página dá só o intervalo)
+199192-0362,1991/92,Liga,,18,,,Al-Salam,Samarra,1,1,,,,,,,RSSSF,iraq92,,data entre 18 e 19/06 (a página dá só o intervalo)
+199192-0363,1991/92,Liga,,18,,,Al-Zawraa,Al-Tijara,3,0,,,,,,,RSSSF,iraq92,"A. Radi (2), K. Sadam",data entre 18 e 19/06 (a página dá só o intervalo)
+199192-0364,1991/92,Liga,,18,,,Amanat Baghdad,Al-Karkh,0,3,,,,,,,RSSSF,iraq92,"Sharar Haider, ?, Najah Mikhail",data entre 18 e 19/06 (a página dá só o intervalo)
+199192-0365,1991/92,Liga,,18,,,Al-Sinaa,Al-Shabab de Baghdad,0,1,,,,,,,RSSSF,iraq92,,data entre 18 e 19/06 (a página dá só o intervalo)
+199192-0366,1991/92,Liga,,18,,,Al-Sulaikh,Al-Shorta,2,0,,,,,,,RSSSF,iraq92,"?, Muhanad Zaidan",data entre 18 e 19/06 (a página dá só o intervalo)
+199192-0367,1991/92,Liga,,18,,,Al-Naft,Al-Khutoot,1,2,,,,,,,RSSSF,iraq92,"Khalid Ghani, Kadim Muhsin, Ahmad Khudair",data entre 18 e 19/06 (a página dá só o intervalo)
+199192-0368,1991/92,Liga,,18,,,Salahaddin,Al-Minaa,0,1,,,,,,,RSSSF,iraq92,,data entre 18 e 19/06 (a página dá só o intervalo)
+199192-0369,1991/92,Liga,,18,,,Al-Mosul,Al-Quwa Al-Jawiya,0,1,,,,,,,RSSSF,iraq92,,data entre 18 e 19/06 (a página dá só o intervalo)
+199192-0370,1991/92,Liga,,18,,,Al-Kut,Erbil,2,1,,,,,,,RSSSF,iraq92,,data entre 18 e 19/06 (a página dá só o intervalo)
 199192-0371,1991/92,Liga,,19,1992-06-25,,Al-Tijara,Al-Khutoot,0,1,,,,,,,RSSSF,iraq92,,
 199192-0372,1991/92,Liga,,19,1992-06-25,,Samarra,Al-Karkh,0,2,,,,,,,RSSSF,iraq92,,
 199192-0373,1991/92,Liga,,19,1992-06-25,,Al-Minaa,Al-Salam,0,1,,,,,,,RSSSF,iraq92,,
@@ -7208,9 +7234,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200304-0066,2003/04,Primeira fase,Grupo 3 (Centro 2),7,2004-03-12,,Al-Sinaa,Al-Jaish,2,3,,,,,,,RSSSF,iraq04,"Qahtan Chathir 35pen, Samih Sabih 45+; Ahmad Rasul (2), Amin Abbas",
 200304-0067,2003/04,Primeira fase,Grupo 3 (Centro 2),8,2004-03-19,,Al-Naft,Al-Sinaa,0,2,,,,,,,RSSSF,iraq04,,
 200304-0068,2003/04,Primeira fase,Grupo 3 (Centro 2),9,2004-03-26,,Al-Sinaa,Samarra,2,2,,,,,,,RSSSF,iraq04,,
-200304-0069,2003/04,Primeira fase,Grupo 3 (Centro 2),,2004-04-02,,Al-Naft,Al-Jaish,1,0,,,,,,,RSSSF,iraq04,,
+200304-0069,2003/04,Primeira fase,Grupo 3 (Centro 2),,2004-04-02,,Al-Jaish,Al-Naft,0,1,,,,,,,RSSSF,iraq04,,mando pela matriz de resultados da Wikipédia (a RSSSF põe o Al-Naft em casa nos dois jogos)
 200304-0070,2003/04,Primeira fase,Grupo 4 (Sul),1,2004-01-09,,Al-Najaf,Basra,2,0,,,,,,,RSSSF,iraq04,"Fuwad Jawad, Karar Jassim",
-200304-0071,2003/04,Primeira fase,Grupo 4 (Sul),1,2004-01-09,,Karbalaa,Al-Nasiriya,2,0,,,,,,,RSSSF,iraq04,"Hussain Farhud, Saad Imshawi[ Al-Minaa          1-0 Samawa [Ihsan Hadi",
+200304-0071,2003/04,Primeira fase,Grupo 4 (Sul),1,2004-01-09,,Karbalaa,Al-Nasiriya,2,0,,,,,,,RSSSF,iraq04,"Hussain Farhud, Saad Imshawi",
 200304-0072,2003/04,Primeira fase,Grupo 4 (Sul),2,2004-01-16,,Al-Nasiriya,Al-Najaf,0,1,,,,,,,RSSSF,iraq04,Jassib Sultan (pen),
 200304-0073,2003/04,Primeira fase,Grupo 4 (Sul),2,2004-01-16,,Basra,Al-Samawa,3,3,,,,,,,RSSSF,iraq04,"Ali Jaber, Wajdi Salman, Hamid Dathar; Muhsin Taha, Ahmed Ali (2)",
 200304-0074,2003/04,Primeira fase,Grupo 4 (Sul),2,2004-01-16,,Karbalaa,Al-Minaa,1,0,,,,,,,RSSSF,iraq04,Hassan Farhud,
@@ -7232,6 +7258,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200304-0090,2003/04,Primeira fase,Grupo 4 (Sul),,2004-03-19,,Karbalaa,Basra,1,1,,,,,,,RSSSF,iraq04,,
 200304-0091,2003/04,Primeira fase,Grupo 4 (Sul),9,2004-03-26,,Al-Samawa,Karbalaa,0,2,,,,,,,RSSSF,iraq04,,
 200304-0092,2003/04,Primeira fase,Grupo 4 (Sul),,2004-04-02,,Al-Nasiriya,Al-Samawa,2,3,,,,,,,RSSSF,iraq04,,
+200304-0093,2003/04,Primeira fase,Grupo 4 (Sul),1,2004-01-09,,Al-Minaa,Al-Samawa,1,0,,,,,,,RSSSF,iraq04,Ihsan Hadi,
 200405-0001,2004/05,Primeira fase,Grupo 1 (Norte),1,2004-10-21,,Al-Quwa Al-Jawiya,Zakho,3,0,,,,,,,RSSSF,iraq05,,
 200405-0002,2004/05,Primeira fase,Grupo 1 (Norte),1,2004-10-21,,Pires,Sulaymaniya,0,0,,,,,,,RSSSF,iraq05,,
 200405-0003,2004/05,Primeira fase,Grupo 1 (Norte),1,2004-10-21,,Al-Mosul,Kirkuk,1,0,,,,,,,RSSSF,iraq05,,
@@ -7241,7 +7268,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200405-0007,2004/05,Primeira fase,Grupo 1 (Norte),2,2004-10-28,,Erbil,Duhok,2,2,,,,,,,RSSSF,iraq05,"Kusai Hashim, Udai Umran; Ali Mansour, Ahmad Chasib",
 200405-0008,2004/05,Primeira fase,Grupo 1 (Norte),2,2004-10-28,,Sirwan,Pires,2,1,,,,,,,RSSSF,iraq05,,
 200405-0009,2004/05,Primeira fase,Grupo 1 (Norte),3,2004-11-04,,Al-Quwa Al-Jawiya,Kirkuk,0,0,,,,,,,RSSSF,iraq05,,
-200405-0010,2004/05,Primeira fase,Grupo 1 (Norte),3,2004-11-04,,Erbil,Pires,3,0,,,,,,,RSSSF,iraq05,,
+200405-0010,2004/05,Primeira fase,Grupo 1 (Norte),3,2004-11-04,,Pires,Erbil,0,3,,,,,,,RSSSF,iraq05,,mando pela matriz de resultados da Wikipédia (a RSSSF põe o Erbil em casa nos dois jogos)
 200405-0011,2004/05,Primeira fase,Grupo 1 (Norte),3,2004-11-04,,Duhok,Al-Mosul,2,1,,,,,,,RSSSF,iraq05,"Khalid Mushir 17, Jassim M. Sulaiman 58; ? 30",
 200405-0012,2004/05,Primeira fase,Grupo 1 (Norte),3,2004-11-04,,Sulaymaniya,Sirwan,2,0,,,,,,,RSSSF,iraq05,Kurdistan Dahir (2),
 200405-0013,2004/05,Primeira fase,Grupo 1 (Norte),4,2004-12-27,,Sirwan,Al-Quwa Al-Jawiya,0,0,,,,,,,RSSSF,iraq05,,
@@ -7270,16 +7297,16 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200405-0036,2004/05,Primeira fase,Grupo 1 (Norte),10,2005-02-17,,Sirwan,Duhok,1,0,,,,,,,RSSSF,iraq05,,
 200405-0037,2004/05,Primeira fase,Grupo 1 (Norte),10,2005-02-18,,Sulaymaniya,Pires,0,3,,,,,,,RSSSF,iraq05,,
 200405-0038,2004/05,Primeira fase,Grupo 1 (Norte),10,2005-02-18,,Kirkuk,Al-Mosul,2,1,,,,,,,RSSSF,iraq05,,
-200405-0039,2004/05,Primeira fase,Grupo 1 (Norte),11,2005-02-24,,Al-Quwa Al-Jawiya,Sulaymaniya,2,0,,,,,,,RSSSF,iraq05,,
-200405-0040,2004/05,Primeira fase,Grupo 1 (Norte),11,2005-02-24,,Zakho,Kirkuk,1,0,,,,,,,RSSSF,iraq05,,
-200405-0041,2004/05,Primeira fase,Grupo 1 (Norte),11,2005-02-24,,Pires,Sirwan,0,0,,,,,,,RSSSF,iraq05,,
+200405-0039,2004/05,Primeira fase,Grupo 1 (Norte),11,,,Al-Quwa Al-Jawiya,Sulaymaniya,2,0,,,,,,,RSSSF,iraq05,,data entre 24 e 25/02 (a página dá só o intervalo)
+200405-0040,2004/05,Primeira fase,Grupo 1 (Norte),11,,,Zakho,Kirkuk,1,0,,,,,,,RSSSF,iraq05,,data entre 24 e 25/02 (a página dá só o intervalo)
+200405-0041,2004/05,Primeira fase,Grupo 1 (Norte),11,,,Pires,Sirwan,0,0,,,,,,,RSSSF,iraq05,,data entre 24 e 25/02 (a página dá só o intervalo)
 200405-0042,2004/05,Primeira fase,Grupo 1 (Norte),5,2005-02-28,,Sulaymaniya,Al-Mosul,1,0,,,,,,,RSSSF,iraq05,,
 200405-0043,2004/05,Primeira fase,Grupo 1 (Norte),12,2005-03-03,,Kirkuk,Al-Quwa Al-Jawiya,2,2,,,,,,,RSSSF,iraq05,,
-200405-0044,2004/05,Primeira fase,Grupo 1 (Norte),12,2005-03-03,,Sulaymaniya,Sirwan,0,0,,,,,,,RSSSF,iraq05,,
+200405-0044,2004/05,Primeira fase,Grupo 1 (Norte),12,2005-03-03,,Sirwan,Sulaymaniya,0,0,,,,,,,RSSSF,iraq05,,mando pela matriz de resultados da Wikipédia (a RSSSF põe o Sulaymaniya em casa nos dois jogos)
 200405-0045,2004/05,Primeira fase,Grupo 1 (Norte),12,2005-03-03,,Al-Mosul,Duhok,0,1,,,,,,,RSSSF,iraq05,,
 200405-0046,2004/05,Primeira fase,Grupo 1 (Norte),12,2005-03-04,,Erbil,Pires,1,1,,,,,,,RSSSF,iraq05,,
 200405-0047,2004/05,Primeira fase,Grupo 1 (Norte),13,2005-03-10,,Al-Quwa Al-Jawiya,Sirwan,2,1,,,,,,,RSSSF,iraq05,,
-200405-0048,2004/05,Primeira fase,Grupo 1 (Norte),13,2005-03-10,,Pires,Al-Mosul,1,1,,,,,,,RSSSF,iraq05,,
+200405-0048,2004/05,Primeira fase,Grupo 1 (Norte),13,2005-03-10,,Al-Mosul,Pires,1,1,,,,,,,RSSSF,iraq05,,mando pela matriz de resultados da Wikipédia (a RSSSF põe o Pires em casa nos dois jogos)
 200405-0049,2004/05,Primeira fase,Grupo 1 (Norte),14,2005-03-17,,Sirwan,Erbil,1,4,,,,,,,RSSSF,iraq05,"Saman Kamal 4; Ali wahib, Hussain Abdullah, Rafid Badir al-Deen, Haider Karman",
 200405-0050,2004/05,Primeira fase,Grupo 1 (Norte),14,2005-03-17,,Kirkuk,Duhok,0,3,,,,,,,RSSSF,iraq05,"Ali Mansour, Munim Yousif, Khalid Masir",
 200405-0051,2004/05,Primeira fase,Grupo 1 (Norte),14,2005-03-18,,Zakho,Pires,0,0,,,,,,,RSSSF,iraq05,,
@@ -7311,7 +7338,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200405-0077,2004/05,Primeira fase,Grupo 2 (Centro 1),2,2004-10-28,,Al-Najaf,Al-Shuala,1,0,,,,,,,RSSSF,iraq05,,
 200405-0078,2004/05,Primeira fase,Grupo 2 (Centro 1),2,2004-10-28,,Al-Kadhimiya,Al-Sinaa,1,1,,,,,,,RSSSF,iraq05,,
 200405-0079,2004/05,Primeira fase,Grupo 2 (Centro 1),2,2004-10-28,,Babil,Al-Difaa Al-Jawi,1,1,,,,,,,RSSSF,iraq05,,
-200405-0080,2004/05,Primeira fase,Grupo 2 (Centro 1),3,2004-11-04,,Al-Jaish,Al-Shuala,2,1,,,,,,,RSSSF,iraq05,,
+200405-0080,2004/05,Primeira fase,Grupo 2 (Centro 1),3,2004-11-04,,Al-Shuala,Al-Jaish,1,2,,,,,,,RSSSF,iraq05,,mando pela matriz de resultados da Wikipédia (a RSSSF põe o Al-Jaish em casa nos dois jogos)
 200405-0081,2004/05,Primeira fase,Grupo 2 (Centro 1),3,2004-11-04,,Al-Sinaa,Babil,2,1,,,,,,,RSSSF,iraq05,"Muhanad Yousif, Samih Sabah; Haider Tali",
 200405-0082,2004/05,Primeira fase,Grupo 2 (Centro 1),3,2004-11-04,,Al-Kadhimiya,Karbalaa,0,0,,,,,,,RSSSF,iraq05,,
 200405-0083,2004/05,Primeira fase,Grupo 2 (Centro 1),3,2004-11-06,,Al-Zawraa,Al-Najaf,0,0,,,,,,,RSSSF,iraq05,,
@@ -7345,10 +7372,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200405-0111,2004/05,Primeira fase,Grupo 2 (Centro 1),10,2005-02-17,,Al-Kadhimiya,Al-Zawraa,2,4,,,,,,,RSSSF,iraq05,"Haider Jihad 9, Zaid Khalaf; Omar Kadim 33, Alaa Sattar 40, Abbas Hasan 64, 70",
 200405-0112,2004/05,Primeira fase,Grupo 2 (Centro 1),10,2005-02-17,,Babil,Al-Jaish,2,0,,,,,,,RSSSF,iraq05,,
 200405-0113,2004/05,Primeira fase,Grupo 2 (Centro 1),14,2005-02-21,,Al-Difaa Al-Jawi,Al-Zawraa,0,0,,,,,,,RSSSF,iraq05,,
-200405-0114,2004/05,Primeira fase,Grupo 2 (Centro 1),11,2005-02-24,,Al-Sinaa,Al-Kadhimiya,1,1,,,,,,,RSSSF,iraq05,,
-200405-0115,2004/05,Primeira fase,Grupo 2 (Centro 1),11,2005-02-24,,Al-Difaa Al-Jawi,Babil,2,2,,,,,,,RSSSF,iraq05,,
-200405-0116,2004/05,Primeira fase,Grupo 2 (Centro 1),11,2005-02-24,,Al-Zawraa,Karbalaa,3,1,,,,,,,RSSSF,iraq05,,
-200405-0117,2004/05,Primeira fase,Grupo 2 (Centro 1),11,2005-02-24,,Al-Shuala,Al-Najaf,0,3,,,,,,,RSSSF,iraq05,,
+200405-0114,2004/05,Primeira fase,Grupo 2 (Centro 1),11,,,Al-Sinaa,Al-Kadhimiya,1,1,,,,,,,RSSSF,iraq05,,data entre 24 e 25/02 (a página dá só o intervalo)
+200405-0115,2004/05,Primeira fase,Grupo 2 (Centro 1),11,,,Al-Difaa Al-Jawi,Babil,2,2,,,,,,,RSSSF,iraq05,,data entre 24 e 25/02 (a página dá só o intervalo)
+200405-0116,2004/05,Primeira fase,Grupo 2 (Centro 1),11,,,Al-Zawraa,Karbalaa,3,1,,,,,,,RSSSF,iraq05,,data entre 24 e 25/02 (a página dá só o intervalo)
+200405-0117,2004/05,Primeira fase,Grupo 2 (Centro 1),11,,,Al-Shuala,Al-Najaf,0,3,,,,,,,RSSSF,iraq05,,data entre 24 e 25/02 (a página dá só o intervalo)
 200405-0118,2004/05,Primeira fase,Grupo 2 (Centro 1),10,2005-02-28,,Karbalaa,Al-Shuala,1,0,,,,,,,RSSSF,iraq05,,
 200405-0119,2004/05,Primeira fase,Grupo 2 (Centro 1),15,2005-02-28,,Al-Zawraa,Babil,6,0,,,,,,,RSSSF,iraq05,,
 200405-0120,2004/05,Primeira fase,Grupo 2 (Centro 1),16,2005-03-02,,Al-Shuala,Al-Sinaa,0,4,,,,,,,RSSSF,iraq05,,
@@ -7416,10 +7443,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200405-0182,2004/05,Primeira fase,Grupo 3 (Centro 2),10,2005-02-18,,Diyala,Salahaddin,1,0,,,,,,,RSSSF,iraq05,,
 200405-0183,2004/05,Primeira fase,Grupo 3 (Centro 2),10,2005-02-18,,Al-Naft,Balad,5,1,,,,,,,RSSSF,iraq05,,
 200405-0184,2004/05,Primeira fase,Grupo 3 (Centro 2),10,2005-02-18,,Samarra,Al-Kahrabaa,1,0,,,,,,,RSSSF,iraq05,,
-200405-0185,2004/05,Primeira fase,Grupo 3 (Centro 2),11,2005-02-24,,Balad,Al-Talaba,0,2,,,,,,,RSSSF,iraq05,,
-200405-0186,2004/05,Primeira fase,Grupo 3 (Centro 2),11,2005-02-24,,Salahaddin,Al-Naft,0,0,,,,,,,RSSSF,iraq05,,
-200405-0187,2004/05,Primeira fase,Grupo 3 (Centro 2),11,2005-02-24,,Diyala,Samarra,0,1,,,,,,,RSSSF,iraq05,,
-200405-0188,2004/05,Primeira fase,Grupo 3 (Centro 2),11,2005-02-24,,Al-Ramadi,Al-Karkh,0,1,,,,,,,RSSSF,iraq05,,
+200405-0185,2004/05,Primeira fase,Grupo 3 (Centro 2),11,,,Balad,Al-Talaba,0,2,,,,,,,RSSSF,iraq05,,data entre 24 e 25/02 (a página dá só o intervalo)
+200405-0186,2004/05,Primeira fase,Grupo 3 (Centro 2),11,,,Salahaddin,Al-Naft,0,0,,,,,,,RSSSF,iraq05,,data entre 24 e 25/02 (a página dá só o intervalo)
+200405-0187,2004/05,Primeira fase,Grupo 3 (Centro 2),11,,,Diyala,Samarra,0,1,,,,,,,RSSSF,iraq05,,data entre 24 e 25/02 (a página dá só o intervalo)
+200405-0188,2004/05,Primeira fase,Grupo 3 (Centro 2),11,,,Al-Karkh,Al-Ramadi,1,0,,,,,,,RSSSF,iraq05,,mando pela matriz de resultados da Wikipédia (a RSSSF põe o Al-Ramadi em casa nos dois jogos); data entre 24 e 25/02 (a página dá só o intervalo)
 200405-0189,2004/05,Primeira fase,Grupo 3 (Centro 2),12,2005-03-04,,Samarra,Salahaddin,1,0,,,,,,,RSSSF,iraq05,,
 200405-0190,2004/05,Primeira fase,Grupo 3 (Centro 2),12,2005-03-04,,Al-Talaba,Al-Naft,3,3,,,,,,,RSSSF,iraq05,"Muhammad Nasir 62, Haider Abdul Razzak83, Muhammad A.Judaiaa 93; Alaa Kalaf 13, 80, Muthana Khalid 22",
 200405-0191,2004/05,Primeira fase,Grupo 3 (Centro 2),12,2005-03-04,,Al-Ramadi,Balad,1,0,,,,,,,RSSSF,iraq05,,
@@ -7429,13 +7456,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200405-0195,2004/05,Primeira fase,Grupo 3 (Centro 2),14,2005-03-18,,Al-Ramadi,Al-Talaba,1,0,,,,,,,RSSSF,iraq05,,
 200405-0196,2004/05,Primeira fase,Grupo 3 (Centro 2),14,2005-03-18,,Samarra,Al-Karkh,1,0,,,,,,,RSSSF,iraq05,,
 200405-0197,2004/05,Primeira fase,Grupo 3 (Centro 2),14,2005-03-18,,Diyala,Balad,0,0,,,,,,,RSSSF,iraq05,,
-200405-0198,2004/05,Primeira fase,Grupo 3 (Centro 2),13,2005-03-21,,Al-Ramadi,Al-Naft,1,3,,,,,,,RSSSF,iraq05,"Ghazwan Mahmoud; Mushtak Kadim, Ali Salah (2)",
+200405-0198,2004/05,Primeira fase,Grupo 3 (Centro 2),13,2005-03-21,,Al-Naft,Al-Ramadi,3,1,,,,,,,RSSSF,iraq05,"Ghazwan Mahmoud; Mushtak Kadim, Ali Salah (2)",mando pela matriz de resultados da Wikipédia (a RSSSF põe o Al-Ramadi em casa nos dois jogos)
 200405-0199,2004/05,Primeira fase,Grupo 3 (Centro 2),13,2005-03-21,,Al-Karkh,Diyala,1,2,,,,,,,RSSSF,iraq05,"Ahmad Hasan; Iyad Ibrahim,  Ali M. Abdullah (pen)",
 200405-0200,2004/05,Primeira fase,Grupo 3 (Centro 2),15,2005-03-25,,Al-Ramadi,Salahaddin,1,1,,,,,,,RSSSF,iraq05,,
 200405-0201,2004/05,Primeira fase,Grupo 3 (Centro 2),15,2005-03-25,,Al-Naft,Diyala,2,0,,,,,,,RSSSF,iraq05,,
 200405-0202,2004/05,Primeira fase,Grupo 3 (Centro 2),15,2005-03-25,,Samarra,Balad,0,1,,,,,,,RSSSF,iraq05,Hussain Jassim,
 200405-0203,2004/05,Primeira fase,Grupo 3 (Centro 2),16,2005-04-02,,Al-Karkh,Salahaddin,3,0,,,,,,,RSSSF,iraq05,,
-200405-0204,2004/05,Primeira fase,Grupo 3 (Centro 2),16,2005-04-02,,Al-Ramadi,Al-Kahrabaa,0,4,,,,,,,RSSSF,iraq05,"Ahmad Hasan 45, Abbas 70, Abdul Salam Aboud (2)",
+200405-0204,2004/05,Primeira fase,Grupo 3 (Centro 2),16,2005-04-02,,Al-Kahrabaa,Al-Ramadi,4,0,,,,,,,RSSSF,iraq05,"Ahmad Hasan 45, Abbas 70, Abdul Salam Aboud (2)",mando pela matriz de resultados da Wikipédia (a RSSSF põe o Al-Ramadi em casa nos dois jogos)
 200405-0205,2004/05,Primeira fase,Grupo 3 (Centro 2),16,2005-04-02,,Diyala,Al-Talaba,1,0,,,,,,,RSSSF,iraq05,,
 200405-0206,2004/05,Primeira fase,Grupo 3 (Centro 2),14,2005-04-07,,Al-Kahrabaa,Al-Naft,0,1,,,,,,,RSSSF,iraq05,,
 200405-0207,2004/05,Primeira fase,Grupo 3 (Centro 2),15,2005-04-11,,Al-Talaba,Al-Kahrabaa,2,0,,,,,,,RSSSF,iraq05,,
@@ -7480,9 +7507,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200405-0246,2004/05,Primeira fase,Grupo 4 (Sul),10,2005-02-17,,Basra,Al-Nasiriya,2,4,,,,,,,RSSSF,iraq05,"Munir Humoud 25, Ali Jabbar; Khalid Harbi 44, 70, 75, Bassim Ubaid 60",
 200405-0247,2004/05,Primeira fase,Grupo 4 (Sul),10,2005-02-17,,Naft Al-Basra,Al-Shorta,1,1,,,,,,,RSSSF,iraq05,Ali Salman 30; Khalid Saad,
 200405-0248,2004/05,Primeira fase,Grupo 4 (Sul),14,2005-02-21,,Al-Shorta,Al-Nasiriya,3,0,,,awd,,,,RSSSF,iraq05,,"decidido fora de campo: placar dado (RSSSF: awarded 3-0, Nassriya dns)"
-200405-0249,2004/05,Primeira fase,Grupo 4 (Sul),11,2005-02-24,,Al-Minaa,Basra,4,0,,,,,,,RSSSF,iraq05,,
-200405-0250,2004/05,Primeira fase,Grupo 4 (Sul),11,2005-02-24,,Al-Nasiriya,Al-Samawa,0,1,,,,,,,RSSSF,iraq05,,
-200405-0251,2004/05,Primeira fase,Grupo 4 (Sul),11,2005-02-24,,Al-Kut,Al-Shorta,1,0,,,,,,,RSSSF,iraq05,,
+200405-0249,2004/05,Primeira fase,Grupo 4 (Sul),11,,,Al-Minaa,Basra,4,0,,,,,,,RSSSF,iraq05,,data entre 24 e 25/02 (a página dá só o intervalo)
+200405-0250,2004/05,Primeira fase,Grupo 4 (Sul),11,,,Al-Nasiriya,Al-Samawa,0,1,,,,,,,RSSSF,iraq05,,data entre 24 e 25/02 (a página dá só o intervalo)
+200405-0251,2004/05,Primeira fase,Grupo 4 (Sul),11,,,Al-Kut,Al-Shorta,1,0,,,,,,,RSSSF,iraq05,,data entre 24 e 25/02 (a página dá só o intervalo)
 200405-0252,2004/05,Primeira fase,Grupo 4 (Sul),12,2005-03-02,,Al-Samawa,Al-Minaa,0,1,,,,,,,RSSSF,iraq05,,
 200405-0253,2004/05,Primeira fase,Grupo 4 (Sul),12,2005-03-04,,Al-Nasiriya,Naft Al-Basra,0,1,,,,,,,RSSSF,iraq05,,
 200405-0254,2004/05,Primeira fase,Grupo 4 (Sul),12,2005-03-04,,Al-Shorta,Maysan,5,1,,,,,,,RSSSF,iraq05,"Iyad Abbas, Bashar Saad, Abbas Rahim, Hashim Rida (2); Muhammad Hashim",
@@ -7495,7 +7522,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200405-0261,2004/05,Primeira fase,Grupo 4 (Sul),15,2005-03-25,,Basra,Naft Al-Basra,1,1,,,,,,,RSSSF,iraq05,,
 200405-0262,2004/05,Primeira fase,Grupo 4 (Sul),15,2005-03-25,,Al-Minaa,Al-Shorta,1,0,,,,,,,RSSSF,iraq05,,
 200405-0263,2004/05,Primeira fase,Grupo 4 (Sul),16,2005-04-03,,Al-Nasiriya,Maysan,1,1,,,,,,,RSSSF,iraq05,,
-200405-0264,2004/05,Primeira fase,Grupo 4 (Sul),16,2005-04-03,,Al-Samawa,Naft Al-Basra,1,0,,,,,,,RSSSF,iraq05,,
+200405-0264,2004/05,Primeira fase,Grupo 4 (Sul),16,2005-04-03,,Naft Al-Basra,Al-Samawa,0,1,,,,,,,RSSSF,iraq05,,mando pela matriz de resultados da Wikipédia (a RSSSF põe o Al-Samawa em casa nos dois jogos)
 200405-0265,2004/05,Primeira fase,Grupo 4 (Sul),16,2005-04-03,,Al-Kut,Basra,2,0,,,,,,,RSSSF,iraq05,,
 200405-0266,2004/05,Primeira fase,Grupo 4 (Sul),17,2005-04-15,,Maysan,Naft Al-Basra,2,2,,,,,,,RSSSF,iraq05,,
 200405-0267,2004/05,Primeira fase,Grupo 4 (Sul),17,2005-04-15,,Al-Minaa,Al-Nasiriya,3,0,,,,,,,RSSSF,iraq05,,
@@ -7758,7 +7785,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200607-0025,2006/07,Primeira fase,Grupo 1 (Sul),9,2007-04-17,,Al-Furat,Naft Al-Basra,2,1,,,,,,,RSSSF,iraq07,,
 200607-0026,2006/07,Primeira fase,Grupo 1 (Sul),10,2007-04-20,,Karbalaa,Al-Furat,3,0,,,,,,,RSSSF,iraq07,"Adil Abid Zaid 65, Hashim Rida 86, Ali Jabbir90",
 200607-0027,2006/07,Primeira fase,Grupo 1 (Sul),10,2007-04-21,,Al-Minaa,Maysan,2,0,,,,,,,RSSSF,iraq07,,
-200607-0028,2006/07,Primeira fase,Grupo 1 (Sul),11,2007-04-23,,Al-Shatra,Al-Furat,1,2,,,,,,,RSSSF,iraq07,,
+200607-0028,2006/07,Primeira fase,Grupo 1 (Sul),11,2007-04-23,,Al-Furat,Al-Shatra,2,1,,,,,,,RSSSF,iraq07,,mando pela matriz de resultados da Wikipédia (a RSSSF põe o Al-Shatra em casa nos dois jogos)
 200607-0029,2006/07,Primeira fase,Grupo 1 (Sul),11,2007-04-24,,Maysan,Naft Al-Basra,1,1,,,,,,,RSSSF,iraq07,,
 200607-0030,2006/07,Primeira fase,Grupo 1 (Sul),12,2007-04-27,,Al-Furat,Al-Minaa,0,1,,,,,,,RSSSF,iraq07,,
 200607-0031,2006/07,Primeira fase,Grupo 1 (Sul),12,2007-04-27,,Karbalaa,Naft Al-Basra,1,1,,,,,,,RSSSF,iraq07,,
@@ -7799,7 +7826,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200607-0066,2006/07,Primeira fase,Grupo 2 (Norte),9,2007-03-16,,Sirwan,Sulaymaniya,1,2,,,,,,,RSSSF,iraq07,,
 200607-0067,2006/07,Primeira fase,Grupo 2 (Norte),9,2007-03-16,,Samarra,Duhok,1,1,,,,,,,RSSSF,iraq07,,
 200607-0068,2006/07,Primeira fase,Grupo 2 (Norte),10,2007-03-23,,Kirkuk,Duhok,0,1,,,,,,,RSSSF,iraq07,,
-200607-0069,2006/07,Primeira fase,Grupo 2 (Norte),10,2007-03-23,,Sirwan,Al-Mosul,1,0,,,,,,,RSSSF,iraq07,,
+200607-0069,2006/07,Primeira fase,Grupo 2 (Norte),10,2007-03-23,,Al-Mosul,Sirwan,0,1,,,,,,,RSSSF,iraq07,,mando pela matriz de resultados da Wikipédia (a RSSSF põe o Sirwan em casa nos dois jogos)
 200607-0070,2006/07,Primeira fase,Grupo 2 (Norte),10,2007-03-23,,Erbil,Sulaymaniya,0,0,,,,,,,RSSSF,iraq07,,
 200607-0071,2006/07,Primeira fase,Grupo 2 (Norte),8,2007-03-26,,Al-Mosul,Samarra,0,0,,,,,,,RSSSF,iraq07,,
 200607-0072,2006/07,Primeira fase,Grupo 2 (Norte),9,2007-03-26,,Erbil,Kirkuk,2,1,,,,,,,RSSSF,iraq07,,
@@ -8633,7 +8660,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200910-0090,2009/10,Primeira fase,Grupo A (Norte),11,2010-02-27,,Zakho,Al-Ramadi,0,1,,,,,,,RSSSF,iraq2010,,
 200910-0091,2009/10,Primeira fase,Grupo A (Norte),11,2010-02-27,,Amanat Baghdad,Al-Mosul,1,0,,,,,,,RSSSF,iraq2010,,
 200910-0092,2009/10,Primeira fase,Grupo A (Norte),11,2010-02-27,,Al-Kahrabaa,Al-Hindiya,3,1,,,,,,,RSSSF,iraq2010,,
-200910-0093,2009/10,Primeira fase,Grupo A (Norte),11,2010-02-28,,Al-Quwa Al-Jawiya,Samarra,3,0,,,,,,,RSSSF,iraq2010,,
+200910-0093,2009/10,Primeira fase,Grupo A (Norte),11,2010-02-28,,Samarra,Al-Quwa Al-Jawiya,0,3,,,,,,,RSSSF,iraq2010,,mando pela matriz de resultados da Wikipédia (a RSSSF põe o Al-Quwa Al-Jawiya em casa nos dois jogos)
 200910-0094,2009/10,Primeira fase,Grupo A (Norte),1,2010-03-03,,Al-Hindiya,Salahaddin,3,2,,,,,,,RSSSF,iraq2010,,
 200910-0095,2009/10,Primeira fase,Grupo A (Norte),1,2010-03-03,,Masafi Al-Janoob,Masafi Al-Wasat,0,0,,,,,,,RSSSF,iraq2010,,
 200910-0096,2009/10,Primeira fase,Grupo A (Norte),10,2010-03-03,,Al-Ramadi,Amanat Baghdad,1,0,,,,,,,RSSSF,iraq2010,,
@@ -8752,7 +8779,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200910-0209,2009/10,Primeira fase,Grupo A (Norte),24,2010-05-26,,Masafi Al-Wasat,Al-Kahrabaa,3,2,,,,,,,RSSSF,iraq2010,,
 200910-0210,2009/10,Primeira fase,Grupo A (Norte),25,2010-05-28,,Al-Shirqat,Al-Ramadi,0,0,,,,,,,RSSSF,iraq2010,,
 200910-0211,2009/10,Primeira fase,Grupo A (Norte),25,2010-05-28,,Al-Mosul,Erbil,1,0,,,,,,,RSSSF,iraq2010,,
-200910-0212,2009/10,Primeira fase,Grupo A (Norte),25,2010-05-28,,Al-Zawraa,Masafi Al-Janoob,1,0,,,,,,,RSSSF,iraq2010,,
+200910-0212,2009/10,Primeira fase,Grupo A (Norte),25,2010-05-28,,Masafi Al-Janoob,Al-Zawraa,0,1,,,,,,,RSSSF,iraq2010,,mando pela matriz de resultados da Wikipédia (a RSSSF põe o Al-Zawraa em casa nos dois jogos)
 200910-0213,2009/10,Primeira fase,Grupo A (Norte),25,2010-05-29,,Al-Kahrabaa,Duhok,1,1,,,,,,,RSSSF,iraq2010,,
 200910-0214,2009/10,Primeira fase,Grupo A (Norte),25,2010-05-29,,Kirkuk,Salahaddin,2,2,,,,,,,RSSSF,iraq2010,,
 200910-0215,2009/10,Primeira fase,Grupo A (Norte),25,2010-05-29,,Al-Hindiya,Masafi Al-Wasat,1,2,,,,,,,RSSSF,iraq2010,,
@@ -8850,14 +8877,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200910-0307,2009/10,Primeira fase,Grupo B (Sul),2,2010-01-06,,Al-Karkh,Al-Shorta,2,2,,,,,,,RSSSF,iraq2010,,
 200910-0308,2009/10,Primeira fase,Grupo B (Sul),3,2010-01-08,,Al-Samawa,Al-Najaf,0,3,,,,,,,RSSSF,iraq2010,,
 200910-0309,2009/10,Primeira fase,Grupo B (Sul),3,2010-01-08,,Al-Diwaniya,Al-Hudood,1,1,,,,,,,RSSSF,iraq2010,,
-200910-0310,2009/10,Primeira fase,Grupo B (Sul),3,2010-01-08,,Al-Naft,Al-Etisalat,0,1,,,,,,,RSSSF,iraq2010,,
+200910-0310,2009/10,Primeira fase,Grupo B (Sul),3,2010-01-08,,Al-Etisalat,Al-Naft,1,0,,,,,,,RSSSF,iraq2010,,mando pela matriz de resultados da Wikipédia (a RSSSF põe o Al-Naft em casa nos dois jogos)
 200910-0311,2009/10,Primeira fase,Grupo B (Sul),3,2010-01-09,,Al-Nasiriya,Karbalaa,1,1,,,,,,,RSSSF,iraq2010,,
 200910-0312,2009/10,Primeira fase,Grupo B (Sul),3,2010-01-09,,Maysan,Al-Kufa,1,0,,,,,,,RSSSF,iraq2010,,
 200910-0313,2009/10,Primeira fase,Grupo B (Sul),3,2010-01-09,,Naft Maysan,Al-Sinaa,0,0,,,,,,,RSSSF,iraq2010,,
 200910-0314,2009/10,Primeira fase,Grupo B (Sul),3,2010-01-09,,Al-Shorta,Al-Hasanain,2,2,,,,,,,RSSSF,iraq2010,,
 200910-0315,2009/10,Primeira fase,Grupo B (Sul),3,2010-01-10,,Naft Al-Basra,Al-Minaa,1,0,,,,,,,RSSSF,iraq2010,,
 200910-0316,2009/10,Primeira fase,Grupo B (Sul),3,2010-01-10,,Al-Talaba,Al-Karkh,1,0,,,,,,,RSSSF,iraq2010,,
-200910-0317,2009/10,Primeira fase,Grupo B (Sul),4,2010-01-15,,Al-Shorta,Karbalaa,0,1,,,,,,,RSSSF,iraq2010,,
+200910-0317,2009/10,Primeira fase,Grupo B (Sul),4,2010-01-15,,Karbalaa,Al-Shorta,1,0,,,,,,,RSSSF,iraq2010,,mando pela matriz de resultados da Wikipédia (a RSSSF põe o Al-Shorta em casa nos dois jogos)
 200910-0318,2009/10,Primeira fase,Grupo B (Sul),4,2010-01-15,,Al-Najaf,Al-Nasiriya,2,1,,,,,,,RSSSF,iraq2010,,
 200910-0319,2009/10,Primeira fase,Grupo B (Sul),4,2010-01-15,,Al-Naft,Maysan,2,0,,,,,,,RSSSF,iraq2010,,
 200910-0320,2009/10,Primeira fase,Grupo B (Sul),4,2010-01-15,,Al-Hudood,Al-Minaa,0,0,,,,,,,RSSSF,iraq2010,,
@@ -8950,7 +8977,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200910-0407,2009/10,Primeira fase,Grupo B (Sul),14,2010-03-30,,Al-Sinaa,Al-Karkh,2,1,,,,,,,RSSSF,iraq2010,,
 200910-0408,2009/10,Primeira fase,Grupo B (Sul),14,2010-03-30,,Al-Kufa,Al-Hudood,0,0,,,,,,,RSSSF,iraq2010,,
 200910-0409,2009/10,Primeira fase,Grupo B (Sul),14,2010-03-30,,Al-Etisalat,Al-Najaf,0,1,,,,,,,RSSSF,iraq2010,,
-200910-0410,2009/10,Primeira fase,Grupo B (Sul),14,2010-03-31,,Al-Diwaniya,Al-Samawa,1,0,,,,,,,RSSSF,iraq2010,,
+200910-0410,2009/10,Primeira fase,Grupo B (Sul),14,2010-03-31,,Al-Samawa,Al-Diwaniya,0,1,,,,,,,RSSSF,iraq2010,,mando pela matriz de resultados da Wikipédia (a RSSSF põe o Al-Diwaniya em casa nos dois jogos)
 200910-0411,2009/10,Primeira fase,Grupo B (Sul),14,2010-03-31,,Al-Naft,Al-Minaa,0,1,,,,,,,RSSSF,iraq2010,,
 200910-0412,2009/10,Primeira fase,Grupo B (Sul),15,2010-04-02,,Al-Najaf,Maysan,1,0,,,,,,,RSSSF,iraq2010,,
 200910-0413,2009/10,Primeira fase,Grupo B (Sul),15,2010-04-02,,Karbalaa,Naft Maysan,2,2,,,,,,,RSSSF,iraq2010,,
@@ -9034,7 +9061,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200910-0491,2009/10,Primeira fase,Grupo B (Sul),23,2010-05-22,,Al-Talaba,Al-Najaf,0,0,,,,,,,RSSSF,iraq2010,,
 200910-0492,2009/10,Primeira fase,Grupo B (Sul),23,2010-05-23,,Al-Sinaa,Al-Naft,2,1,,,,,,,RSSSF,iraq2010,,
 200910-0493,2009/10,Primeira fase,Grupo B (Sul),23,2010-05-23,,Al-Hudood,Al-Karkh,0,1,,,,,,,RSSSF,iraq2010,,
-200910-0494,2009/10,Primeira fase,Grupo B (Sul),23,2010-05-23,,Al-Samawa,Naft Maysan,0,0,,,,,,,RSSSF,iraq2010,,
+200910-0494,2009/10,Primeira fase,Grupo B (Sul),23,2010-05-23,,Naft Maysan,Al-Samawa,0,0,,,,,,,RSSSF,iraq2010,,mando pela matriz de resultados da Wikipédia (a RSSSF põe o Al-Samawa em casa nos dois jogos)
 200910-0495,2009/10,Primeira fase,Grupo B (Sul),23,2010-05-23,,Al-Kufa,Naft Al-Basra,2,1,,,,,,,RSSSF,iraq2010,,
 200910-0496,2009/10,Primeira fase,Grupo B (Sul),23,2010-05-23,,Maysan,Al-Nasiriya,1,1,,,,,,,RSSSF,iraq2010,,
 200910-0497,2009/10,Primeira fase,Grupo B (Sul),24,2010-05-26,,Al-Etisalat,Al-Talaba,0,1,,,,,,,RSSSF,iraq2010,,
@@ -9068,7 +9095,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200910-0525,2009/10,Primeira fase,Grupo B (Sul),27,2010-06-10,,Al-Hasanain,Karbalaa,1,0,,,,,,,RSSSF,iraq2010,,
 200910-0526,2009/10,Primeira fase,Grupo B (Sul),27,2010-06-10,,Al-Nasiriya,Al-Naft,3,1,,,,,,,RSSSF,iraq2010,,
 200910-0527,2009/10,Primeira fase,Grupo B (Sul),27,2010-06-10,,Al-Kufa,Al-Shorta,1,1,,,,,,,RSSSF,iraq2010,,
-200910-0528,2009/10,Primeira fase,Grupo B (Sul),27,2010-06-10,,Al-Minaa,Maysan,1,1,,,,,,,RSSSF,iraq2010,,
+200910-0528,2009/10,Primeira fase,Grupo B (Sul),27,2010-06-10,,Maysan,Al-Minaa,1,1,,,,,,,RSSSF,iraq2010,,mando pela matriz de resultados da Wikipédia (a RSSSF põe o Al-Minaa em casa nos dois jogos)
 200910-0529,2009/10,Primeira fase,Grupo B (Sul),27,2010-06-10,,Al-Sinaa,Al-Talaba,1,1,,,,,,,RSSSF,iraq2010,,
 200910-0530,2009/10,Primeira fase,Grupo B (Sul),27,2010-06-10,,Al-Hudood,Al-Etisalat,1,0,,,,,,,RSSSF,iraq2010,,
 200910-0531,2009/10,Primeira fase,Grupo B (Sul),27,2010-06-10,,Al-Karkh,Al-Najaf,2,2,,,,,,,RSSSF,iraq2010,,
@@ -9083,7 +9110,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200910-0540,2009/10,Primeira fase,Grupo B (Sul),28,2010-06-14,,Al-Samawa,Al-Nasiriya,0,2,,,,,,,RSSSF,iraq2010,,
 200910-0541,2009/10,Primeira fase,Grupo B (Sul),28,2010-06-14,,Al-Sinaa,Al-Diwaniya,2,1,,,,,,,RSSSF,iraq2010,,
 200910-0542,2009/10,Primeira fase,Grupo B (Sul),29,2010-06-17,,Al-Hasanain,Al-Etisalat,1,0,,,,,,,RSSSF,iraq2010,,
-200910-0543,2009/10,Primeira fase,Grupo B (Sul),29,2010-06-18,,Al-Nasiriya,Naft Al-Basra,0,0,,,,,,,RSSSF,iraq2010,,
+200910-0543,2009/10,Primeira fase,Grupo B (Sul),29,2010-06-18,,Naft Al-Basra,Al-Nasiriya,0,0,,,,,,,RSSSF,iraq2010,,mando pela matriz de resultados da Wikipédia (a RSSSF põe o Al-Nasiriya em casa nos dois jogos)
 200910-0544,2009/10,Primeira fase,Grupo B (Sul),29,2010-06-18,,Al-Naft,Al-Talaba,0,2,,,,,,,RSSSF,iraq2010,,
 200910-0545,2009/10,Primeira fase,Grupo B (Sul),29,2010-06-18,,Al-Shorta,Al-Samawa,1,1,,,,,,,RSSSF,iraq2010,,
 200910-0546,2009/10,Primeira fase,Grupo B (Sul),29,2010-06-18,,Al-Diwaniya,Al-Kufa,3,2,,,,,,,RSSSF,iraq2010,,
@@ -9284,7 +9311,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 201011-0104,2010/11,Fase de grupos,Grupo Norte,16,2011-03-28,,Samarra,Duhok,1,2,,,,,,,RSSSF,iraq2011,,
 201011-0105,2010/11,Fase de grupos,Grupo Norte,16,2011-03-28,,Al-Ramadi,Al-Mosul,1,3,,,,,,,RSSSF,iraq2011,,
 201011-0106,2010/11,Fase de grupos,Grupo Norte,16,2011-03-28,,Al-Kahrabaa,Peshmerga Sulaymaniya,4,1,,,,,,,RSSSF,iraq2011,"Harim Burhan 8og, Ahmed Kadhim Abbas 50, Rawad Arzeij 64, Ali Sabah 83",
-201011-0107,2010/11,Fase de grupos,Grupo Norte,16,2011-03-29,,Erbil,Al-Jaish,3,0,,,,,,,RSSSF,iraq2011,,
+201011-0107,2010/11,Fase de grupos,Grupo Norte,16,2011-03-29,,Al-Jaish,Erbil,0,3,,,,,,,RSSSF,iraq2011,,mando pela matriz de resultados da Wikipédia (a RSSSF põe o Erbil em casa nos dois jogos)
 201011-0108,2010/11,Fase de grupos,Grupo Norte,16,2011-03-29,,Al-Shorta,Zakho,0,0,,,,,,,RSSSF,iraq2011,,
 201011-0109,2010/11,Fase de grupos,Grupo Norte,6,2011-04-01,,Diyala,Erbil,0,0,,,,,,,RSSSF,iraq2011,,
 201011-0110,2010/11,Fase de grupos,Grupo Norte,17,2011-04-04,,Duhok,Al-Naft,1,2,,,,,,,RSSSF,iraq2011,,
@@ -9400,7 +9427,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 201011-0220,2010/11,Fase de grupos,Grupo Sul,6,2010-12-31,,Al-Zawraa,Al-Hasanain,2,1,,,,,,,RSSSF,iraq2011,,
 201011-0221,2010/11,Fase de grupos,Grupo Sul,6,2010-12-31,,Al-Nasiriya,Al-Diwaniya,3,1,,,,,,,RSSSF,iraq2011,,
 201011-0222,2010/11,Fase de grupos,Grupo Sul,6,2010-12-31,,Naft Maysan,Al-Minaa,1,3,,,,,,,RSSSF,iraq2011,,
-201011-0223,2010/11,Fase de grupos,Grupo Sul,6,2011-01-01,,Masafi Al-Wasat,Naft Al-Basra,1,3,,,,,,,RSSSF,iraq2011,,
+201011-0223,2010/11,Fase de grupos,Grupo Sul,6,2011-01-01,,Naft Al-Basra,Masafi Al-Wasat,3,1,,,,,,,RSSSF,iraq2011,,mando pela matriz de resultados da Wikipédia (a RSSSF põe o Masafi Al-Wasat em casa nos dois jogos)
 201011-0224,2010/11,Fase de grupos,Grupo Sul,7,2011-01-07,,Al-Hindiya,Karbalaa,0,2,,,,,,,RSSSF,iraq2011,,
 201011-0225,2010/11,Fase de grupos,Grupo Sul,7,2011-01-07,,Al-Diwaniya,Naft Maysan,1,0,,,,,,,RSSSF,iraq2011,,
 201011-0226,2010/11,Fase de grupos,Grupo Sul,7,2011-01-07,,Al-Minaa,Al-Hasanain,2,0,,,,,,,RSSSF,iraq2011,,
@@ -9457,7 +9484,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 201011-0277,2010/11,Fase de grupos,Grupo Sul,14,2011-03-13,,Amanat Baghdad,Al-Minaa,1,1,,,,,,,RSSSF,iraq2011,,
 201011-0278,2010/11,Fase de grupos,Grupo Sul,14,2011-03-13,,Al-Hasanain,Naft Maysan,0,0,,,,,,,RSSSF,iraq2011,,
 201011-0279,2010/11,Fase de grupos,Grupo Sul,14,2011-03-15,,Al-Diwaniya,Naft Al-Basra,1,1,,,,,,,RSSSF,iraq2011,,
-201011-0280,2010/11,Fase de grupos,Grupo Sul,15,2011-03-19,,Al-Quwa Al-Jawiya,Al-Zawraa,0,1,,,,,,,RSSSF,iraq2011,,
+201011-0280,2010/11,Fase de grupos,Grupo Sul,15,2011-03-19,,Al-Zawraa,Al-Quwa Al-Jawiya,1,0,,,,,,,RSSSF,iraq2011,,mando pela matriz de resultados da Wikipédia (a RSSSF põe o Al-Quwa Al-Jawiya em casa nos dois jogos)
 201011-0281,2010/11,Fase de grupos,Grupo Sul,15,2011-03-20,,Al-Minaa,Karbalaa,0,1,,,,,,,RSSSF,iraq2011,,
 201011-0282,2010/11,Fase de grupos,Grupo Sul,15,2011-03-20,,Al-Nasiriya,Masafi Al-Wasat,0,2,,,,,,,RSSSF,iraq2011,,
 201011-0283,2010/11,Fase de grupos,Grupo Sul,15,2011-03-20,,Naft Maysan,Al-Najaf,1,0,,,,,,,RSSSF,iraq2011,,
@@ -9488,7 +9515,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 201011-0308,2010/11,Fase de grupos,Grupo Sul,19,2011-04-15,,Al-Hindiya,Amanat Baghdad,1,1,,,,,,,RSSSF,iraq2011,,
 201011-0309,2010/11,Fase de grupos,Grupo Sul,19,2011-04-15,,Al-Quwa Al-Jawiya,Karbalaa,2,0,,,,,,,RSSSF,iraq2011,,
 201011-0310,2010/11,Fase de grupos,Grupo Sul,19,2011-04-15,,Al-Hasanain,Al-Zawraa,0,2,,,,,,,RSSSF,iraq2011,,
-201011-0311,2010/11,Fase de grupos,Grupo Sul,19,2011-04-15,,Naft Al-Basra,Masafi Al-Wasat,0,0,,,,,,,RSSSF,iraq2011,,
+201011-0311,2010/11,Fase de grupos,Grupo Sul,19,2011-04-15,,Masafi Al-Wasat,Naft Al-Basra,0,0,,,,,,,RSSSF,iraq2011,,
 201011-0312,2010/11,Fase de grupos,Grupo Sul,19,2011-04-16,,Al-Minaa,Naft Maysan,1,1,,,,,,,RSSSF,iraq2011,,
 201011-0313,2010/11,Fase de grupos,Grupo Sul,19,2011-04-20,,Al-Talaba,Al-Najaf,0,0,,,,,,,RSSSF,iraq2011,,
 201011-0314,2010/11,Fase de grupos,Grupo Sul,20,2011-04-22,,Naft Al-Basra,Al-Quwa Al-Jawiya,1,0,,,,,,,RSSSF,iraq2011,,
@@ -9498,7 +9525,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 201011-0318,2010/11,Fase de grupos,Grupo Sul,20,2011-04-24,,Naft Maysan,Al-Diwaniya,1,0,,,,,,,RSSSF,iraq2011,,
 201011-0319,2010/11,Fase de grupos,Grupo Sul,20,2011-04-26,,Al-Najaf,Al-Zawraa,1,1,,,,,,,RSSSF,iraq2011,,
 201011-0320,2010/11,Fase de grupos,Grupo Sul,21,2011-04-29,,Al-Nasiriya,Karbalaa,0,1,,,,,,,RSSSF,iraq2011,,
-201011-0321,2010/11,Fase de grupos,Grupo Sul,21,2011-04-29,,Al-Diwaniya,Al-Hasanain,3,2,,,,,,,RSSSF,iraq2011,,
+201011-0321,2010/11,Fase de grupos,Grupo Sul,21,2011-04-29,,Al-Diwaniya,Al-Hasanain,3,0,,,,,,,RSSSF,iraq2011,"Ahmed Sharshab 15 pen, 70, Ahmed Hassan 80; Maitham Khalid 55, Alaa Shaker 60","placar 3-0 (a RSSSF dá 3-2, com os autores Ahmed Sharshab 15 pen, 70, Ahmed Hassan 80; Maitham Khalid 55, Alaa Shaker 60; a tabela da RSSSF e a matriz da Wikipédia dão 3-0)"
 201011-0322,2010/11,Fase de grupos,Grupo Sul,21,2011-04-29,,Naft Maysan,Amanat Baghdad,0,1,,,,,,,RSSSF,iraq2011,,
 201011-0323,2010/11,Fase de grupos,Grupo Sul,21,2011-04-29,,Al-Quwa Al-Jawiya,Al-Hindiya,4,0,,,,,,,RSSSF,iraq2011,,
 201011-0324,2010/11,Fase de grupos,Grupo Sul,21,2011-05-02,,Al-Zawraa,Masafi Al-Wasat,3,0,,,,,,,RSSSF,iraq2011,,
@@ -9543,6 +9570,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 201011-0363,2010/11,Fase de grupos,Grupo Sul,,2011-08-05,,Amanat Baghdad,Al-Zawraa,0,1,,,,,,,RSSSF,iraq2011,,
 201011-0364,2010/11,Disputa do 3º lugar,,,2011-08-13,,Al-Sinaa,Al-Quwa Al-Jawiya,1,0,,,,,,,RSSSF,iraq2011,,
 201011-0365,2010/11,Final,,,2011-08-15,,Al-Zawraa,Erbil,0,0,5,4,,,,,RSSSF,iraq2011,,com prorrogação; Al-Zawraa venceu nos pênaltis por 5-4
+201011-0366,2010/11,Fase de grupos,Grupo Norte,,,,Samarra,Zakho,1,2,,,,,,,Wikipédia,wikipedia:2010/11,,"o returno que falta na RSSSF, da matriz de resultados da Wikipédia (sem a data); com ele os 182 jogos do grupo fecham a tabela da RSSSF"
 201112-0001,2011/12,Liga,,,,,Al-Hudood,Al-Kahrabaa,1,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
 201112-0002,2011/12,Liga,,,,,Al-Hudood,Al-Karkh,1,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
 201112-0003,2011/12,Liga,,,,,Al-Hudood,Masafi Al-Wasat,1,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
@@ -10503,7 +10531,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 201415-0110,2014/15,Primeira fase,Grupo 2,6,2014-11-25,,Al-Najaf,Amanat Baghdad,0,1,,,,,,,RSSSF,iraq2015,,
 201415-0111,2014/15,Primeira fase,Grupo 2,7,2014-11-29,,Al-Naft,Duhok,0,2,,,,,,,RSSSF,iraq2015,,
 201415-0112,2014/15,Primeira fase,Grupo 2,7,2014-11-30,,Al-Talaba,Amanat Baghdad,1,1,,,,,,,RSSSF,iraq2015,,
-201415-0113,2014/15,Primeira fase,Grupo 2,7,2014-12-01,,Al-Shorta,Al-Hudood,2,0,,,,,,,RSSSF,iraq2015,,
+201415-0113,2014/15,Primeira fase,Grupo 2,7,2014-12-01,,Al-Hudood,Al-Shorta,0,2,,,,,,,RSSSF,iraq2015,,mando pela matriz de resultados da Wikipédia (a RSSSF põe o Al-Shorta em casa nos dois jogos)
 201415-0114,2014/15,Primeira fase,Grupo 2,7,2014-12-01,,Al-Najaf,Naft Maysan,0,0,,,,,,,RSSSF,iraq2015,,
 201415-0115,2014/15,Primeira fase,Grupo 2,8,2014-12-06,,Naft Maysan,Al-Talaba,1,0,,,,,,,RSSSF,iraq2015,,
 201415-0116,2014/15,Primeira fase,Grupo 2,8,2014-12-06,,Al-Minaa,Al-Hudood,2,3,,,,,,,RSSSF,iraq2015,,

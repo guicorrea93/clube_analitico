@@ -183,7 +183,7 @@ REGRAS: list[tuple[str, str]] = [
     (r"^(nafit|naft) (al )?wass?at$", "Naft Al-Wasat"),
     (r"^(nafit|naft) m[ai]?ysan$", "Naft Maysan"),
     (r"^newroz$", "Newroz"),
-    (r"^sala?h?a?(ddin|l?deen|deen|eddin)$|^sala diln$|^salah deen$", "Salahaddin"),
+    (r"^sala?h?a?(ddin|l?deen|deen|eddin)$|^sala diln$|^salah deen$|^salah aldeen$", "Salahaddin"),   # "Salah Aldeen" (1979/80)
     (r"^sama?r+a?a?$|^samra a$|^samara a$", "Samarra"),
     (r"^sul[ai]ma?n?iy?a$|^sulaymaniya$|^sulaimani?y?a$", "Sulaymaniya"),
     (r"^zakho$", "Zakho"),

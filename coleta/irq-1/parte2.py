@@ -6,7 +6,9 @@ ler_rsssf.pagina(tp, trecho): as tabelas, as rodadas e as tabelas de confrontos.
 tabela é o título "Group ..." de cima (fica a última tabela de cada grupo, a final) e o de cada jogo é o dos dois clubes
 (as rodadas às vezes misturam os grupos, 2004/05 e 2010/11). Classificação: campeão e vice pela final, 3º e 4º pela
 disputa do 3º lugar (ou os semifinalistas), depois cada fase de grupos, da última para a primeira, pela posição no grupo e
-pelos pontos; os números somam as tabelas das fases de grupos (o mata-mata fica de fora).
+pelos pontos; os números somam as tabelas das fases de grupos (o mata-mata fica de fora). Pendências de fonte de
+25/12/2026: o mando dos pares com o mesmo clube em casa nos dois jogos pela matriz do grupo na Wikipédia
+(_mando_pela_matriz) e os jogos que faltam na RSSSF de outra fonte (explicacoes.JOGO_A_MAIS).
 
 Uso: chamado pelo importar.py (edicao(of, I), com I o módulo do importar).
 """
@@ -21,6 +23,7 @@ AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI))
 import fontes as F  # noqa: E402
 import ler_rsssf as L  # noqa: E402
+from explicacoes import JOGO_A_MAIS  # noqa: E402
 
 SF, TL, FI = "Semifinais", "Disputa do 3º lugar", "Final"
 FASES: dict[str, list[dict]] = {
@@ -205,6 +208,43 @@ def _penaltis_cruzada(tp: str, trecho: list[str], jogos: list[dict]) -> None:
             j["prorrogacao"] = True
 
 
+def _mando_pela_matriz(tp: str, jogos: list[dict], r: dict) -> None:
+    """Os pares com o mesmo clube em casa nos dois jogos (como na RSSSF): o mando pela matriz de resultados do grupo no
+    artigo da Wikipédia em inglês (a regra da liga onde a lista da RSSSF não dá o mando certo). Vale quando a matriz tem as
+    duas células e elas repetem os dois resultados com um jogo em cada casa; com os dois resultados iguais, o 2º jogo vira
+    (o returno). A matriz do grupo é a que tem mais jogos do grupo. Pendência de fonte de 25/12/2026."""
+    mats = F.wiki_todas(tp)
+    if not mats:
+        return
+    por_grupo = defaultdict(list)
+    for j in jogos:
+        if not j.get("cruzada"):   # o jogo dado conta no par (2004/05, 2009/10), mas não vira
+            por_grupo[j["grupo"]].append(j)
+    n = 0
+    for g, js in por_grupo.items():
+        m = max(mats, key=lambda x: sum(1 for j in js if (j["mandante"], j["visitante"]) in x))
+        por = defaultdict(list)
+        for j in js:
+            por[(j["mandante"], j["visitante"])].append(j)
+        for (a, b), dois in por.items():
+            if len(dois) != 2 or (b, a) in por or m.get((a, b)) is None or m.get((b, a)) is None:
+                continue
+            dois = sorted(dois, key=lambda j: j["data"] or "")
+            certos = [k for k in range(2) if (dois[k]["gm"], dois[k]["gv"]) == m[(a, b)]
+                      and (dois[1 - k]["gv"], dois[1 - k]["gm"]) == m[(b, a)]]
+            if not certos:
+                continue
+            vira = dois[1 - certos[0]]
+            if vira.get("awd"):
+                continue
+            vira.update(mandante=b, visitante=a, gm=vira["gv"], gv=vira["gm"], inverte_autores=True)
+            vira["obs"].append(f"mando pela matriz de resultados da Wikipédia (a RSSSF põe o {a} em casa nos dois jogos)")
+            n += 1
+    if n:
+        r["obs"].append(f"{n} jogo(s) com o mando pela matriz de resultados da Wikipédia (a RSSSF põe o mesmo clube em casa "
+                        "nos dois jogos do par)")
+
+
 def _mata_mata(tp: str, f: dict, p: dict, fid: str) -> list[dict]:
     saida = []
     for x in p["jogos"]:
@@ -214,6 +254,7 @@ def _mata_mata(tp: str, f: dict, p: dict, fid: str) -> list[dict]:
         pen = PEN.search(txt)
         publico, autores = F._publico(x.get("autores", ""))
         j = F._novo(m, v, x["gm"], x["gv"], x["data"], "RSSSF", fid, fase=f["fase"], perna=perna, publico=publico,
+                    varios_dias=x.get("varios"),
                     autores=autores, obs_fonte=x["obs"], secao=x["secao"], awd=x.get("awd", False), campo=x.get("campo"),
                     prorrogacao=bool(re.search(r"(?i)\baet\b|extra time", txt)) or bool(pen))
         if pen:
@@ -263,6 +304,12 @@ def edicao(of: dict, I) -> dict:
                 continue
             j.update(fase=f["fase"], grupo=gs.pop())
             r["jogos"].append(j)
+        _mando_pela_matriz(tp, [j for j in r["jogos"] if j["fase"] == f["fase"]], r)
+        for x in JOGO_A_MAIS.get(tp, []):   # o jogo que falta na RSSSF, de outra fonte (explicacoes.JOGO_A_MAIS)
+            if x["fase"] == f["fase"]:
+                r["jogos"].append(F._novo(x["mandante"], x["visitante"], x["gm"], x["gv"], None, "Wikipédia",
+                                          "wikipedia:" + tp, fase=x["fase"], grupo=x["grupo"], obs=[x["motivo"]], no_fim=True))
+                r["obs"].append(f"{x['mandante']} {x['gm']}-{x['gv']} {x['visitante']}: {x['motivo']}")
         # conferência de cada grupo: a tabela calculada dos jogos x a da RSSSF
         for g, t in tabs.items():
             pv = I.pontos_vitoria(t)

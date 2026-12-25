@@ -6,7 +6,11 @@ as ligas do Curdistão, a repescagem), que vão para `fora`. A liga vem em um ou
 - tabela final (" 1.Salahaddin    22  12 10  0  24- 6  34  Champions"; "Table at abandonment" nas abandonadas);
 - rodadas com os jogos ("Round 1 [Sep 18]", "Karkh   3-2 Sina'a"; autores na linha de baixo entre colchetes);
 - tabela de confrontos ("Cross-Table:", a matriz de resultados: o mandante na linha, o visitante na coluna, na mesma
-  ordem das linhas; "xxx" na diagonal; "---", "n/p" e "?-?" sem jogo), lida em `cruzadas`.
+  ordem das linhas; "xxx" na diagonal; "---", "n/p" e "?-?" sem jogo), lida em `cruzadas`;
+- 1979/80 e 1989/90: os dois jogos do par numa linha, com as duas datas na frente ("[Sep 21, Dec 21] Zawraa  1-1 1-2
+  Shurta", DUPLA: o primeiro em casa no 1º jogo; o 2º placar na ordem dos nomes; lidas desde 25/12/2026).
+D-228 (25/12/2026): no cabeçalho de vários dias ("Round 1 [Oct 3, 4]", "[Jan 12-13]"), o jogo leva em "varios" os dias
+("3 e 4/10"; intervalo()) e a data do 1º dia, que só serve para a ordem (o pacote grava a data vazia).
 O ano da data sem ano sai da janela da temporada (agosto a dezembro no primeiro ano; JANELA para as exceções).
 
 Uso como biblioteca: pagina(temporada) -> {"tabelas": [...], "jogos": [...], "cruzadas": [[{mandante, visitante,
@@ -45,6 +49,13 @@ FORA_DA_LIGA = re.compile(r"(?i)\bcups?\b|super ?cup|muthabara|umm al-?ma.?arik|
 # a linha dos autores sem colchetes (2010/11)
 AUTORES_SOLTOS = re.compile(r"^[A-Z][A-Za-z'. -]+(?:\s*\(o\.?g\.?\))?\s+\d{1,3}\b[\w\s,;.()'+-]*$")
 SEM_DATA = re.compile(r"^\[\s*(\?|date\s*\?|date unknown)\s*\]", flags=re.I)
+# 1979/80 e 1989/90: as duas datas e os dois placares do par na mesma linha ("[Sep 21, Dec 21] Zawraa  1-1 1-2 Shurta";
+# NB da página: o primeiro em casa no 1º jogo, o segundo no 2º; o 2º placar na ordem dos nomes; "[date ?, Dec 28]")
+DUPLA = re.compile(rf"^\[([^\]]*)\]\s+({NOME})\s+(\d+)-(\d+)\s+(\d+)-(\d+)\s+({NOME})(?:\s{{2,}}(.*))?$")
+# D-228 (25/12/2026): cabeçalho com vários dias ("[Jan 12-13]", "[Oct 3, 4]", "[Oct 31, Nov 1]", "[Feb 24,25?]")
+MES = r"(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?"
+INTERVALO = re.compile(rf"\[\s*{MES}\s+(\d{{1,2}})\s*(?:,|-|and|&|/)\s*(?:{MES}\s+)?(\d{{1,2}})(?!\d)\??\s*(?:[;\]])", re.I)
+MESES = {m: i + 1 for i, m in enumerate("jan feb mar apr may jun jul aug sep oct nov dec".split())}
 NAO_TITULO = re.compile(r"\s(bye|bt\.?|lt\.?|drw|w/o|o/w|ppd|abd|awd|n/p|\?\?\?)(\s|$)")
 CELULA = re.compile(r"^(xxx|---|n/p|\?-\?|-|\d+-\d+\*?|\d+-\d+\(?\w*\)?)$")
 
@@ -87,6 +98,48 @@ def _data(s: str, tp: str) -> str | None:
         return None
     mes, dia, ano_escrito = md
     return datetime.date(ano_escrito or ano_da_data(mes, tp), mes, dia).isoformat()
+
+
+def intervalo(s: str) -> str | None:
+    """D-228: o 1º colchete de data com vários dias -> "12 e 13/01" (o mesmo mês) ou "31/10 e 01/11" (o mês muda); None
+    quando é um dia só. O leitor comum (datas_rsssf.mes_dia) dá o 1º dia desses cabeçalhos: ele fica por dentro, para
+    ordenar os jogos (os ids não mudam), e o pacote grava a data vazia com a nota "data entre ..."."""
+    m = INTERVALO.search(s or "")
+    if not m or (mes_dia(s) or (None, None))[:2] != (MESES[m.group(1).lower()[:3]], int(m.group(2))):
+        return None
+    m1, d1, d2 = MESES[m.group(1).lower()[:3]], int(m.group(2)), int(m.group(4))
+    m2 = MESES[m.group(3).lower()[:3]] if m.group(3) else m1
+    if m2 == m1:
+        return f"{d1} e {d2}/{m1:02d}" if d2 > d1 else None
+    return f"{d1:02d}/{m1:02d} e {d2:02d}/{m2:02d}"
+
+
+def _dupla(m: re.Match, tp: str, secao: str, bloco: str) -> list[dict]:
+    """Os dois jogos de uma linha DUPLA, com as datas, as rodadas ("Round 1 and 12") e o local ("[both at Shaab]", "[1st
+    at Kashafa; 2nd at Jaish]") na observação."""
+    datas = []
+    for parte in m.group(1).split(","):
+        datas.append(_data("[" + parte.strip() + "]", tp))
+    datas = (datas + [None, None])[:2]
+    rod = re.match(r"(?i)round\s+(\d+)\s+and\s+(\d+)", secao)
+    nota = (m.group(8) or "").strip(" []")
+    locais = [None, None]
+    for k, rx in ((0, r"1st at ([^;,\]]+)"), (1, r"2nd at ([^;,\]]+)")):
+        x = re.search(rx, nota)
+        if x:
+            locais[k] = x.group(1).strip()
+    x = re.search(r"both at ([^;,\]]+)", nota)
+    if x:
+        locais = [x.group(1).strip()] * 2
+    a, b = m.group(2).strip(), m.group(7).strip()
+    g = [int(m.group(k)) for k in (3, 4, 5, 6)]
+    saida = []
+    for k, (mand, vis, gm, gv) in enumerate(((a, b, g[0], g[1]), (b, a, g[3], g[2]))):
+        saida.append({"secao": secao, "bloco": bloco, "fora": False, "data": datas[k], "mandante": mand, "visitante": vis,
+                      "obs": "", "linha": m.group(0), "autores": "", "gm": gm, "gv": gv, "awd": False, "campo": None,
+                      "mando_nb": True, "perna": k + 1, "rodada": int(rod.group(k + 1)) if rod else None,
+                      "notas": [f"local na RSSSF: \"{locais[k]}\""] if locais[k] else []})
+    return saida
 
 
 def autores(texto_: str, gm: int, gv: int) -> tuple[list, list] | None:
@@ -174,6 +227,8 @@ def pagina(tp: str, trecho: list[str] | None = None) -> dict:
         fim = [k for k, l in enumerate(linhas) if l.strip() == "Armed Forces League 1974/75"][-1]
         linhas = linhas[ini:fim]
     data2 = None   # 1991/92: a data da volta ("Round 4 [Oct 24, 25] and 23 [Mar 12, 13]")
+    varios = varios2 = None   # D-228: os dias do cabeçalho de vários dias ("3 e 4/10"), para a nota
+    ult_dupla: list[dict] = []
     i = 0
     while i < len(linhas):
         linha = linhas[i]
@@ -219,6 +274,7 @@ def pagina(tp: str, trecho: list[str] | None = None) -> dict:
             dado = re.search(r"awarded (\d+)\s*[-:]\s*(\d+)", txt)
             if dado:
                 jogos.append({"secao": secao, "bloco": bloco, "fora": fora, "data": _data(txt, tp) or data,
+                              "varios": None if _data(txt, tp) else varios,
                               "mandante": a.group(1).strip(), "visitante": a.group(2).strip(), "obs": txt.strip(" []"),
                               "linha": s, "autores": "", "gm": int(dado.group(1)), "gv": int(dado.group(2)), "awd": True,
                               "campo": None})
@@ -234,9 +290,9 @@ def pagina(tp: str, trecho: list[str] | None = None) -> dict:
             i = k
             base = {"secao": secao, "bloco": bloco, "fora": fora, "obs": j2.group(7).strip(), "linha": s, "awd": False,
                     "campo": None}
-            jogos.append(dict(base, data=data, mandante=j2.group(1).strip(), visitante=j2.group(6).strip(),
+            jogos.append(dict(base, data=data, varios=varios, mandante=j2.group(1).strip(), visitante=j2.group(6).strip(),
                               gm=int(j2.group(2)), gv=int(j2.group(3)), autores=aut[0] if len(aut) == 2 else "", perna=1))
-            jogos.append(dict(base, data=data2, mandante=j2.group(6).strip(), visitante=j2.group(1).strip(),
+            jogos.append(dict(base, data=data2, varios=varios2, mandante=j2.group(6).strip(), visitante=j2.group(1).strip(),
                               gm=int(j2.group(5)), gv=int(j2.group(4)), autores=aut[1] if len(aut) == 2 else "", perna=2))
             viu_liga = True
             continue
@@ -248,6 +304,7 @@ def pagina(tp: str, trecho: list[str] | None = None) -> dict:
             j = None
         if j and not re.match(r"^\s*\d+\.", linha):
             d = _data(j.group(5), tp) or data
+            vd = None if _data(j.group(5), tp) else varios
             aut, k = "", i
             while k < len(linhas) and not linhas[k].strip():
                 k += 1
@@ -269,16 +326,24 @@ def pagina(tp: str, trecho: list[str] | None = None) -> dict:
             dado = re.search(r"(?i)awarded (\d+)\s*-\s*(\d+)", aut + " " + obs)
             if dado and (int(dado.group(1)), int(dado.group(2))) != (gm, gv):
                 campo, gm, gv = (gm, gv), int(dado.group(1)), int(dado.group(2))
-            jogos.append({"secao": secao, "bloco": bloco, "fora": fora, "data": d, "mandante": j.group(1).strip(),
+            jogos.append({"secao": secao, "bloco": bloco, "fora": fora, "data": d, "varios": vd, "mandante": j.group(1).strip(),
                           "visitante": j.group(4).strip(), "obs": obs, "linha": s, "autores": "" if awd else aut,
                           "gm": gm, "gv": gv, "awd": awd, "campo": campo})
             viu_liga = viu_liga or not fora
             continue
+        du = DUPLA.match(s)
+        if du and not fora:   # 1979/80 e 1989/90: os dois jogos do par numa linha
+            ult_dupla = _dupla(du, tp, secao, bloco)
+            jogos += ult_dupla
+            viu_liga = True
+            continue
         d = _data(s, tp)
         if d:
             data = d
+            varios = intervalo(s)
             dd = re.search(r"\]\s*and\s+\d+\s*(\[[^\]]*\])", s)
             data2 = _data(dd.group(1), tp) if dd else None
+            varios2 = intervalo(dd.group(1)) if dd else None
             cab = re.sub(r"\[[^\]]*\]", "", s).strip()
             if cab and not cab.startswith("["):
                 secao = cab
@@ -286,9 +351,19 @@ def pagina(tp: str, trecho: list[str] | None = None) -> dict:
                     fora = True
             continue
         if SEM_DATA.match(s):
-            data = None
+            data = varios = None
             continue
         if s.startswith("["):
+            nr = re.match(r"(?i)\[round (\d+) match", s)
+            if nr and ult_dupla:   # 1989/90: a nota do jogo de volta repetido, na linha de baixo
+                txt, k = s, i
+                while "]" not in txt and k < len(linhas):
+                    txt += " " + linhas[k].strip()
+                    k += 1
+                i = k
+                for x in ult_dupla:
+                    if x["rodada"] == int(nr.group(1)):
+                        x["notas"].append("nota da RSSSF: " + re.sub(r"\s+", " ", txt.strip("[] ")))
             continue
         if (len(s) < 70 and not linha[:1].isspace() and not re.search(r"\d+\s*[-:]\s*\d+", s)
                 and not NAO_TITULO.search(s) and not re.search(r"[a-z]{3}[.;]$", s)
@@ -296,7 +371,7 @@ def pagina(tp: str, trecho: list[str] | None = None) -> dict:
                 and not s.startswith(("NB", "(", "*", "-", "=")) and (s[:1].isupper() or s[:1].isdigit())):
             secao = s
             if re.match(r"(?i)^(round|week|matchday|semi|quarter|final\b|first leg|second leg|playoff)", s):
-                data = None
+                data = varios = None
             if not re.match(r"(?i)^(round|week|first legs?|second legs?|final table|tables?|halfway|table at)", s):
                 bloco = s
             if FORA_DA_LIGA.search(s) and viu_liga and trecho is None:

@@ -122,6 +122,34 @@ def resultados(tp: str) -> dict[tuple[str, str], tuple[int, int]]:
     return saida
 
 
+def todas(tp: str) -> list[dict[tuple[str, str], tuple[int, int]]]:
+    """Todas as matrizes do artigo, uma por bloco ("sports results" e as "sports table" com "match_"): na parte 2, uma
+    por grupo. O placar pode vir num link ("[[Baghdad derbies|3–2]]"); clube sem regra fica de fora."""
+    t, saida = _texto(tp), []
+    for modulo in ("sports results", "sports table"):
+        inicio = 0
+        while True:
+            b = _bloco(t, modulo, inicio)
+            if not b:
+                break
+            inicio = t.find(b, inicio) + len(b)
+            nomes = {}
+            for cod, v in re.findall(r"\|\s*name_([^\s=|]+)\s*=\s*((?:\[\[[^\]]*\]\]|\{\{[^}]*\}\}|[^|\n])*)", b):
+                nome = re.sub(r"\[\[(?:[^|\]]*\|)?([^\]]*)\]\]", r"\1", v)
+                nome = re.sub(r"<[^>]*>|\{\{[^}]*\}\}|'''?", "", nome).strip()
+                if clube(nome, tp):
+                    nomes[cod] = clube(nome, tp)
+            m = {}
+            for a, c, val in re.findall(r"\|\s*match_([^\s_=|]+)_([^\s_=|]+)\s*=\s*([^\n]*)", b):
+                val = re.sub(r"\[\[(?:[^|\]]*\|)?([^\]]*)\]\]", r"\1", val)
+                x = re.match(r"\s*(\d+)\s*[–-]\s*(\d+)", val)
+                if x and a in nomes and c in nomes:
+                    m[(nomes[a], nomes[c])] = (int(x.group(1)), int(x.group(2)))
+            if m:
+                saida.append(m)
+    return saida
+
+
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     for x in tabela(sys.argv[1]):

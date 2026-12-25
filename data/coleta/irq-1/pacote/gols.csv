@@ -1892,9 +1892,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200405-0077,Al-Najaf,Muhammad Ali,85,,normal,RSSSF
 200405-0078,Al-Kadhimiya,Ali Kadim,31,,normal,RSSSF
 200405-0078,Al-Sinaa,Muaid Judi,79,,normal,RSSSF
+200405-0080,Al-Shuala,Raid Hamid,26,,normal,RSSSF
 200405-0080,Al-Jaish,Safaa Adnan,30,,normal,RSSSF
 200405-0080,Al-Jaish,Zaid Yasin,40,,normal,RSSSF
-200405-0080,Al-Shuala,Raid Hamid,26,,normal,RSSSF
 200405-0087,Al-Difaa Al-Jawi,Abbas Ali,90,2,penalti,RSSSF
 200405-0088,Al-Jaish,Muntadir Jamil,72,,normal,RSSSF
 200405-0088,Al-Zawraa,Hisham Muhammad,88,,normal,RSSSF
@@ -2701,9 +2701,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200607-0025,Naft Al-Basra,Muhammad Hashim,89,,normal,RSSSF
 200607-0027,Al-Minaa,Hussam Ibrahim,61,,normal,RSSSF
 200607-0027,Al-Minaa,Naïf Falah,73,,normal,RSSSF
-200607-0028,Al-Shatra,Khalid Harbi,54,,normal,RSSSF
 200607-0028,Al-Furat,Muhammad Mizhir,74,,normal,RSSSF
 200607-0028,Al-Furat,Hamid Hadi,77,,normal,RSSSF
+200607-0028,Al-Shatra,Khalid Harbi,54,,normal,RSSSF
 200607-0030,Al-Minaa,Hussam Ibrahim,36,,normal,RSSSF
 200607-0031,Karbalaa,Sahib Abbas,53,,normal,RSSSF
 200607-0031,Naft Al-Basra,Yousif Barrak,90,3,normal,RSSSF
@@ -4037,8 +4037,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200910-0526,Al-Naft,Alaa Shamil,72,,normal,RSSSF
 200910-0527,Al-Kufa,Wael Abdul-Hussein,65,,normal,RSSSF
 200910-0527,Al-Shorta,Ali Zuwaid,9,,normal,RSSSF
-200910-0528,Al-Minaa,Faisal Kadhim,14,,normal,RSSSF
 200910-0528,Maysan,Sattar Shahit,23,,penalti,RSSSF
+200910-0528,Al-Minaa,Faisal Kadhim,14,,normal,RSSSF
 200910-0529,Al-Sinaa,Ahmed Hussein,32,,normal,RSSSF
 200910-0529,Al-Talaba,Abdul-Wahab Abu Hail,62,,normal,RSSSF
 200910-0530,Al-Hudood,Abbas Fadhil,88,,normal,RSSSF
@@ -4729,10 +4729,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 201011-0222,Al-Minaa,Uday Ismail,22,,contra,RSSSF
 201011-0222,Al-Minaa,Hussam Ibrahim,23,,normal,RSSSF
 201011-0222,Al-Minaa,Ahsan Hadi,41,,normal,RSSSF
-201011-0223,Masafi Al-Wasat,Asaad Abdul-Nahbi,20,,normal,RSSSF
 201011-0223,Naft Al-Basra,Nassir Talaa,46,,normal,RSSSF
 201011-0223,Naft Al-Basra,Ali Jawad,79,,normal,RSSSF
 201011-0223,Naft Al-Basra,Amer Sahib,86,,normal,RSSSF
+201011-0223,Masafi Al-Wasat,Asaad Abdul-Nahbi,20,,normal,RSSSF
 201011-0224,Karbalaa,Sabah Abdul-Hassan,10,,normal,RSSSF
 201011-0224,Karbalaa,Karrar Salih,76,,normal,RSSSF
 201011-0225,Al-Diwaniya,Safa Jabar,89,,normal,RSSSF
@@ -4922,11 +4922,6 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 201011-0319,Al-Najaf,Karrar Tariq,43,,normal,RSSSF
 201011-0319,Al-Zawraa,Samar Saeed,75,,normal,RSSSF
 201011-0320,Karbalaa,Ali Malik,53,,normal,RSSSF
-201011-0321,Al-Diwaniya,Ahmed Sharshab,15,,penalti,RSSSF
-201011-0321,Al-Diwaniya,Ahmed Sharshab,70,,normal,RSSSF
-201011-0321,Al-Diwaniya,Ahmed Hassan,80,,normal,RSSSF
-201011-0321,Al-Hasanain,Maitham Khalid,55,,normal,RSSSF
-201011-0321,Al-Hasanain,Alaa Shaker,60,,normal,RSSSF
 201011-0322,Amanat Baghdad,Ali Mansour,42,,normal,RSSSF
 201011-0323,Al-Quwa Al-Jawiya,Hamadi Ahmed,2,,normal,RSSSF
 201011-0323,Al-Quwa Al-Jawiya,Hamadi Ahmed,46,,normal,RSSSF
@@ -5015,3 +5010,1738 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 201011-0362,Al-Quwa Al-Jawiya,Amjad Radhi,83,,normal,RSSSF
 201011-0363,Al-Zawraa,Ossama Ali,10,,normal,RSSSF
 201011-0364,Al-Sinaa,Ayad Shalan,79,,normal,RSSSF
+202324-0013,Al-Qasim,Messouke Oloumou,14,,normal,transfermarkt
+202324-0013,Erbil,Sherko Karim,21,,normal,transfermarkt
+202324-0013,Al-Qasim,Al-Hareth Hatam,64,,normal,transfermarkt
+202324-0022,Al-Zawraa,Collins Opare,,,normal,transfermarkt
+202324-0041,Al-Minaa,Hayder Salem,,,normal,transfermarkt
+202324-0058,Naft Maysan,Soualio Dabila Ouattara,,,normal,transfermarkt
+202324-0058,Naft Maysan,Benjamin Okoronkwo,,,normal,transfermarkt
+202324-0058,Naft Maysan,Benjamin Okoronkwo,,,normal,transfermarkt
+202324-0065,Erbil,Amjed Radhi,,,penalti,transfermarkt
+202324-0109,Zakho,Muhaiman Salim,,,normal,transfermarkt
+202324-0109,Al-Qasim,Alaa Muhaisn,,,normal,transfermarkt
+202324-0363,Amanat Baghdad,Jasim Mohammad,,,normal,transfermarkt
+202324-0363,Amanat Baghdad,Ayman Arzaij,,,normal,transfermarkt
+202324-0366,Al-Najaf,Dominique Mendy,,,normal,transfermarkt
+202324-0366,Naft Maysan,Sajjad Mohammed Mahdi,,,normal,transfermarkt
+202324-0366,Naft Maysan,Ali Lateef Raheem,,,normal,transfermarkt
+202324-0380,Duhok,Dhulfiqar Younis Al-Imari,,,normal,transfermarkt
+202324-0380,Duhok,Dhulfiqar Younis Al-Imari,,,normal,transfermarkt
+202324-0380,Naft Maysan,Ali Helo,,,normal,transfermarkt
+202324-0380,Naft Maysan,Ali Hussein,,,normal,transfermarkt
+202425-0001,Diyala,Benjamin Okoronkwo,8,,normal,transfermarkt
+202425-0001,Erbil,Sherko Karim,26,,normal,transfermarkt
+202425-0001,Erbil,Sherko Karim,83,,normal,transfermarkt
+202425-0002,Al-Zawraa,Hasan Abdulkareem,17,,normal,transfermarkt
+202425-0004,Naft Al-Basra,Ali Khalil,83,,normal,transfermarkt
+202425-0005,Al-Shorta,Hussein Ali,29,,normal,transfermarkt
+202425-0005,Al-Karma,Mohammed Adnan,32,,normal,transfermarkt
+202425-0005,Al-Shorta,Lucas Esquerdinha,46,,normal,transfermarkt
+202425-0005,Al-Karma,Abbas Qasim,88,,normal,transfermarkt
+202425-0006,Al-Najaf,Dominique Mendy,50,,normal,transfermarkt
+202425-0006,Al-Naft,Ahmed Sabri,90,1,normal,transfermarkt
+202425-0007,Al-Minaa,Hussein Jabbar Moutlk,17,,contra,transfermarkt
+202425-0007,Al-Minaa,Sumar Al-Madjed,51,,normal,transfermarkt
+202425-0007,Al-Hudood,Atheer Salih,54,,normal,transfermarkt
+202425-0008,Naft Maysan,Ali Lateef Raheem,71,,normal,transfermarkt
+202425-0008,Al-Qasim,Messouke Oloumou,87,,penalti,transfermarkt
+202425-0008,Naft Maysan,Ali Kute,90,,normal,transfermarkt
+202425-0011,Al-Naft,Ramses Donfack,7,,normal,transfermarkt
+202425-0011,Al-Naft,Ahmed Khaled,65,,normal,transfermarkt
+202425-0012,Al-Shorta,Mohanad Ali,14,,normal,transfermarkt
+202425-0012,Al-Shorta,Mohanad Ali,35,,normal,transfermarkt
+202425-0012,Al-Shorta,Mohanad Ali,45,3,normal,transfermarkt
+202425-0012,Al-Shorta,Mahmoud Al-Mawas,76,,normal,transfermarkt
+202425-0012,Al-Shorta,Mahmoud Al-Mawas,90,1,normal,transfermarkt
+202425-0012,Al-Shorta,Mohammed Dawood Yaseen,90,4,normal,transfermarkt
+202425-0013,Al-Zawraa,Ibrahim Ghazi,13,,penalti,transfermarkt
+202425-0013,Al-Karkh,Wakaa Rammdan,23,,normal,transfermarkt
+202425-0013,Al-Zawraa,Ibrahim Ghazi,90,,normal,transfermarkt
+202425-0014,Newroz,Ahamad Azzawi,7,,normal,transfermarkt
+202425-0014,Zakho,Amjad Attwan,90,7,penalti,transfermarkt
+202425-0015,Al-Minaa,Lolo Plá,23,,normal,transfermarkt
+202425-0015,Al-Quwa Al-Jawiya,Saad Abdulameer,86,,penalti,transfermarkt
+202425-0015,Al-Quwa Al-Jawiya,Mustafa Saadoon,90,4,normal,transfermarkt
+202425-0017,Erbil,Hélio,78,,normal,transfermarkt
+202425-0018,Karbalaa,Abdullah Hason,70,,normal,transfermarkt
+202425-0018,Al-Najaf,Ali Faez,90,7,penalti,transfermarkt
+202425-0019,Naft Maysan,Okiki Afolabi,45,3,normal,transfermarkt
+202425-0020,Al-Talaba,Shareef Abdulkadhim,90,,penalti,transfermarkt
+202425-0021,Al-Karma,Mohammed Mezher,4,,normal,transfermarkt
+202425-0021,Al-Hudood,Romuald Dacosta,31,,normal,transfermarkt
+202425-0021,Al-Karma,Mahmoud Khalil,45,3,normal,transfermarkt
+202425-0021,Al-Karma,Mohammed Adnan,78,,normal,transfermarkt
+202425-0022,Al-Minaa,André Al-Sanati,1,,normal,transfermarkt
+202425-0022,Al-Karkh,Christ Kouvouama,72,,normal,transfermarkt
+202425-0022,Al-Karkh,Ifeanyi Eze,81,,normal,transfermarkt
+202425-0023,Al-Zawraa,Kadhim Raad,19,,normal,transfermarkt
+202425-0023,Erbil,Sherko Karim,72,,normal,transfermarkt
+202425-0024,Zakho,Amjad Attwan,25,,penalti,transfermarkt
+202425-0024,Zakho,Ayoub Nanah,29,,normal,transfermarkt
+202425-0024,Zakho,Amjad Attwan,60,,normal,transfermarkt
+202425-0024,Zakho,Gustavo Henrique,73,,normal,transfermarkt
+202425-0024,Zakho,Gustavo Henrique,80,,normal,transfermarkt
+202425-0025,Al-Shorta,Mohammed Dawood Yaseen,90,3,normal,transfermarkt
+202425-0026,Al-Qasim,Saif Rasheed Hameed,68,,normal,transfermarkt
+202425-0028,Newroz,Cláudio Maradona,2,,normal,transfermarkt
+202425-0028,Al-Kahrabaa,Muntadher Adel Namma,13,,normal,transfermarkt
+202425-0028,Al-Kahrabaa,Murtadha Hedaib,21,,normal,transfermarkt
+202425-0029,Naft Al-Basra,Ali Khalil,35,,normal,transfermarkt
+202425-0029,Al-Quwa Al-Jawiya,Alaa Abbas,52,,normal,transfermarkt
+202425-0029,Al-Quwa Al-Jawiya,Saad Abdulameer,79,,penalti,transfermarkt
+202425-0030,Duhok,Charki El Bahri,67,,normal,transfermarkt
+202425-0031,Al-Shorta,Mohammad Abu Zrayq,52,,normal,transfermarkt
+202425-0032,Al-Qasim,Al-Hareth Hatam,37,,normal,transfermarkt
+202425-0032,Al-Qasim,Al-Hareth Hatam,47,,normal,transfermarkt
+202425-0032,Al-Qasim,Saif Rasheed Hameed,58,,normal,transfermarkt
+202425-0032,Al-Qasim,Karim Aboubakar,90,11,normal,transfermarkt
+202425-0033,Al-Naft,Ahmed Sabri,45,4,penalti,transfermarkt
+202425-0033,Al-Naft,Husam Jadallah Khalaf,90,,normal,transfermarkt
+202425-0034,Al-Talaba,Simon Msuva,40,,normal,transfermarkt
+202425-0034,Al-Talaba,Austin Amutu,45,3,normal,transfermarkt
+202425-0035,Naft Maysan,Usman Sale,33,,normal,transfermarkt
+202425-0035,Naft Maysan,Ali Lateef Raheem,72,,normal,transfermarkt
+202425-0036,Karbalaa,Abdulqader Tareq Azeez,9,,normal,transfermarkt
+202425-0037,Zakho,Amjad Attwan,11,,normal,transfermarkt
+202425-0037,Al-Zawraa,Ibrahim Ghazi,41,,penalti,transfermarkt
+202425-0037,Al-Zawraa,Ali Yousif,51,,normal,transfermarkt
+202425-0037,Zakho,Mahmoud Al-Aswad,53,,normal,transfermarkt
+202425-0037,Zakho,Gustavo Henrique,57,,normal,transfermarkt
+202425-0038,Newroz,Marwan Hussein,6,,normal,transfermarkt
+202425-0038,Newroz,Ahamad Azzawi,87,,normal,transfermarkt
+202425-0038,Al-Najaf,Mohammed Saleh,90,6,normal,transfermarkt
+202425-0040,Al-Quwa Al-Jawiya,Arnold Temanfo,25,,normal,transfermarkt
+202425-0040,Diyala,Benjamin Okoronkwo,90,5,normal,transfermarkt
+202425-0041,Al-Naft,Ahmed Sabri,45,4,normal,transfermarkt
+202425-0042,Al-Karma,Mohammed Mezher,5,,normal,transfermarkt
+202425-0042,Al-Karma,John Okoli,15,,normal,transfermarkt
+202425-0042,Al-Karma,Mohammed Adnan,28,,normal,transfermarkt
+202425-0042,Al-Karma,John Okoli,41,,normal,transfermarkt
+202425-0042,Al-Karma,Frank Cédric Abogo,90,4,normal,transfermarkt
+202425-0043,Al-Qasim,Al-Hareth Hatam,37,,normal,transfermarkt
+202425-0043,Al-Shorta,Mohanad Ali,48,,normal,transfermarkt
+202425-0043,Al-Shorta,Lucas Esquerdinha,74,,normal,transfermarkt
+202425-0043,Al-Qasim,Al-Hareth Hatam,90,3,normal,transfermarkt
+202425-0044,Newroz,Marwan Hussein,35,,normal,transfermarkt
+202425-0046,Al-Minaa,André Al-Sanati,26,,normal,transfermarkt
+202425-0047,Al-Quwa Al-Jawiya,Alaa Abbas,75,,penalti,transfermarkt
+202425-0047,Al-Karkh,Mushab Jamal,79,,normal,transfermarkt
+202425-0049,Al-Kahrabaa,Murtadha Hedaib,30,,normal,transfermarkt
+202425-0049,Al-Kahrabaa,Mashkor Kareem,42,,contra,transfermarkt
+202425-0049,Diyala,Ahmed Turky,69,,normal,transfermarkt
+202425-0050,Zakho,Amjad Attwan,35,,penalti,transfermarkt
+202425-0050,Zakho,Amjad Attwan,45,3,penalti,transfermarkt
+202425-0050,Duhok,Peter Gwargis,71,,normal,transfermarkt
+202425-0050,Duhok,Pashang Abdulla,83,,normal,transfermarkt
+202425-0051,Al-Shorta,Mohanad Ali,23,,normal,transfermarkt
+202425-0051,Al-Shorta,Mohammed Dawood Yaseen,45,3,normal,transfermarkt
+202425-0052,Karbalaa,Aws Mohammed,30,,normal,transfermarkt
+202425-0053,Al-Karma,Mahmoud Khalil,80,,normal,transfermarkt
+202425-0054,Al-Zawraa,Mamadou Soro,89,,normal,transfermarkt
+202425-0055,Al-Quwa Al-Jawiya,Alaa Abbas,21,,penalti,transfermarkt
+202425-0056,Al-Talaba,Simon Msuva,16,,normal,transfermarkt
+202425-0057,Duhok,Bayar Abubakir Othman,14,,normal,transfermarkt
+202425-0057,Al-Karkh,Jaafar Obeis,73,,normal,transfermarkt
+202425-0057,Al-Karkh,Ifeanyi Eze,77,,normal,transfermarkt
+202425-0057,Al-Karkh,Jaafar Obeis,81,,normal,transfermarkt
+202425-0058,Al-Najaf,Mohammed Qasim,70,,normal,transfermarkt
+202425-0058,Al-Najaf,Ahmed Maknzi,76,,normal,transfermarkt
+202425-0059,Al-Kahrabaa,Sajjad Khalil,70,,normal,transfermarkt
+202425-0060,Naft Al-Basra,Hussam Malek,,,penalti,transfermarkt
+202425-0060,Erbil,Collin Anderson,26,,normal,transfermarkt
+202425-0060,Erbil,Youssef Ben Souda,71,,normal,transfermarkt
+202425-0060,Erbil,Mustafa Qabeel,75,,normal,transfermarkt
+202425-0060,Erbil,Safin Mansor,90,6,normal,transfermarkt
+202425-0061,Al-Karma,John Okoli,50,,normal,transfermarkt
+202425-0061,Newroz,Marwan Hussein,70,,normal,transfermarkt
+202425-0061,Al-Karma,Mohammed Mezher,74,,normal,transfermarkt
+202425-0061,Al-Karma,John Okoli,90,1,normal,transfermarkt
+202425-0063,Al-Karkh,Mohannad Abu Taha,39,,normal,transfermarkt
+202425-0063,Al-Karkh,Mohannad Abu Taha,56,,normal,transfermarkt
+202425-0063,Karbalaa,Abdulqader Tareq Azeez,66,,normal,transfermarkt
+202425-0064,Al-Zawraa,Ali Yousif,45,2,normal,transfermarkt
+202425-0065,Diyala,Benjamin Okoronkwo,8,,normal,transfermarkt
+202425-0065,Al-Minaa,Lolo Plá,30,,penalti,transfermarkt
+202425-0066,Al-Najaf,Mohammed Qasim,23,,normal,transfermarkt
+202425-0067,Naft Al-Basra,Ismaïl Ouro-Agoro,38,,penalti,transfermarkt
+202425-0067,Al-Kahrabaa,Christian Pyagbara,65,,normal,transfermarkt
+202425-0067,Naft Al-Basra,Ismaïl Ouro-Agoro,81,,penalti,transfermarkt
+202425-0068,Zakho,Nasser Mohammedoh,26,,normal,transfermarkt
+202425-0068,Zakho,Nasser Mohammedoh,43,,normal,transfermarkt
+202425-0068,Erbil,Hélio,89,,normal,transfermarkt
+202425-0068,Zakho,Amjad Attwan,90,6,normal,transfermarkt
+202425-0070,Al-Naft,Ramses Donfack,27,,normal,transfermarkt
+202425-0071,Naft Al-Basra,Ismaïl Ouro-Agoro,64,,normal,transfermarkt
+202425-0072,Naft Maysan,Okiki Afolabi,20,,normal,transfermarkt
+202425-0072,Al-Najaf,Dominique Mendy,29,,normal,transfermarkt
+202425-0072,Al-Najaf,Mohammed Qasim,42,,normal,transfermarkt
+202425-0072,Al-Najaf,Dominique Mendy,43,,normal,transfermarkt
+202425-0072,Al-Najaf,Ahmed Maknzi,84,,penalti,transfermarkt
+202425-0073,Erbil,Youssef Ben Souda,14,,normal,transfermarkt
+202425-0073,Erbil,Collin Anderson,41,,normal,transfermarkt
+202425-0073,Al-Hudood,Shirwan Kurdistan,65,,normal,transfermarkt
+202425-0073,Erbil,Youssef Ben Souda,90,,normal,transfermarkt
+202425-0075,Karbalaa,Abdulqader Tareq Azeez,16,,normal,transfermarkt
+202425-0075,Diyala,Omar Abdul-Rahman,54,,normal,transfermarkt
+202425-0075,Karbalaa,Hussein Talib,76,,normal,transfermarkt
+202425-0075,Diyala,Sadiq Jamal Hamd,90,3,normal,transfermarkt
+202425-0076,Al-Karkh,Mohammed Mustafa,6,,normal,transfermarkt
+202425-0076,Al-Kahrabaa,Christian Pyagbara,51,,normal,transfermarkt
+202425-0077,Erbil,Sherko Karim,45,2,normal,transfermarkt
+202425-0077,Naft Maysan,Sajjad Jabbar,90,10,penalti,transfermarkt
+202425-0079,Al-Najaf,Mohammed Jawad,14,,normal,transfermarkt
+202425-0079,Al-Zawraa,Hasan Abdulkareem,51,,normal,transfermarkt
+202425-0081,Karbalaa,Aws Mohammed,11,,normal,transfermarkt
+202425-0081,Karbalaa,Abdulqader Tareq Azeez,61,,normal,transfermarkt
+202425-0081,Naft Al-Basra,Aristote Zeke Omwele,70,,normal,transfermarkt
+202425-0082,Zakho,Moisés Gaúcho,66,,normal,transfermarkt
+202425-0083,Al-Minaa,Alaa Abdulzahra,18,,normal,transfermarkt
+202425-0083,Al-Minaa,Muslim Mousa,59,,normal,transfermarkt
+202425-0083,Al-Minaa,Muslim Mousa,73,,normal,transfermarkt
+202425-0085,Al-Talaba,Louaï Al-Ani,63,,normal,transfermarkt
+202425-0086,Al-Karma,John Okoli,14,,penalti,transfermarkt
+202425-0086,Naft Maysan,Ali Kute,28,,normal,transfermarkt
+202425-0086,Naft Maysan,Usman Sale,71,,normal,transfermarkt
+202425-0088,Al-Najaf,Mohammed Qasim,61,,normal,transfermarkt
+202425-0089,Al-Hudood,Romuald Dacosta,15,,penalti,transfermarkt
+202425-0089,Al-Hudood,Mohamed Soueïd,58,,normal,transfermarkt
+202425-0089,Newroz,Abbas Yassin Mohamad,61,,normal,transfermarkt
+202425-0090,Zakho,Gustavo Henrique,57,,normal,transfermarkt
+202425-0091,Al-Quwa Al-Jawiya,Safaa Hadi,45,1,normal,transfermarkt
+202425-0092,Duhok,Pashang Abdulla,10,,normal,transfermarkt
+202425-0092,Duhok,Peter Gwargis,20,,normal,transfermarkt
+202425-0092,Diyala,Benjamin Okoronkwo,38,,penalti,transfermarkt
+202425-0092,Duhok,Pashang Abdulla,50,,normal,transfermarkt
+202425-0095,Al-Zawraa,Karar Nabeel,1,,normal,transfermarkt
+202425-0095,Karbalaa,Mustafa Radhi,67,,normal,transfermarkt
+202425-0095,Al-Zawraa,Maytham Jabbar,84,,normal,transfermarkt
+202425-0095,Al-Zawraa,Aziz Chtioui,90,1,normal,transfermarkt
+202425-0096,Naft Maysan,Daouda Diémé,43,,normal,transfermarkt
+202425-0097,Al-Karkh,Christ Kouvouama,37,,normal,transfermarkt
+202425-0097,Al-Shorta,Lucas Esquerdinha,65,,normal,transfermarkt
+202425-0097,Al-Shorta,Sajad Jassim,90,11,penalti,transfermarkt
+202425-0098,Erbil,Sherko Karim,8,,normal,transfermarkt
+202425-0098,Al-Kahrabaa,Mohammed Zamil,39,,penalti,transfermarkt
+202425-0098,Erbil,Collin Anderson,47,,normal,transfermarkt
+202425-0098,Erbil,Safin Mansor,58,,normal,transfermarkt
+202425-0098,Erbil,Mustafa Qabeel,65,,normal,transfermarkt
+202425-0098,Al-Kahrabaa,Christian Pyagbara,72,,normal,transfermarkt
+202425-0098,Al-Kahrabaa,Hussein Jassem Al-Tameeni,79,,normal,transfermarkt
+202425-0099,Duhok,Pashang Abdulla,34,,normal,transfermarkt
+202425-0099,Duhok,Peter Gwargis,45,4,penalti,transfermarkt
+202425-0099,Duhok,Yannick Zakri,50,,normal,transfermarkt
+202425-0099,Al-Hudood,Ali Kareem Hussein,78,,normal,transfermarkt
+202425-0099,Duhok,Gilbert Koomson,80,,normal,transfermarkt
+202425-0100,Al-Talaba,Louaï Al-Ani,45,5,penalti,transfermarkt
+202425-0101,Al-Naft,Ahmed Khaled,45,3,normal,transfermarkt
+202425-0101,Al-Naft,Ramses Donfack,81,,normal,transfermarkt
+202425-0102,Al-Quwa Al-Jawiya,Alaa Abbas,34,,penalti,transfermarkt
+202425-0103,Al-Quwa Al-Jawiya,Safaa Hadi,90,3,normal,transfermarkt
+202425-0105,Al-Quwa Al-Jawiya,Alaa Abbas,54,,normal,transfermarkt
+202425-0105,Al-Quwa Al-Jawiya,Alaa Abbas,90,2,penalti,transfermarkt
+202425-0106,Al-Shorta,Ahmed Yahya,29,,normal,transfermarkt
+202425-0107,Duhok,Charki El Bahri,55,,normal,transfermarkt
+202425-0107,Duhok,Karim Darwiche,72,,normal,transfermarkt
+202425-0108,Al-Hudood,Baqer Attwan,11,,normal,transfermarkt
+202425-0108,Al-Quwa Al-Jawiya,Mohammed Nassif,32,,normal,transfermarkt
+202425-0108,Al-Quwa Al-Jawiya,Alaa Abbas,42,,normal,transfermarkt
+202425-0108,Al-Hudood,Atheer Salih,52,,penalti,transfermarkt
+202425-0108,Al-Quwa Al-Jawiya,Ridha Fadhil,76,,normal,transfermarkt
+202425-0109,Newroz,Aso Rostam,18,,penalti,transfermarkt
+202425-0109,Newroz,Marwan Hussein,28,,normal,transfermarkt
+202425-0109,Newroz,Ahamad Azzawi,56,,normal,transfermarkt
+202425-0109,Duhok,Zana Allée,87,,normal,transfermarkt
+202425-0110,Al-Shorta,Mahmoud Al-Mawas,76,,normal,transfermarkt
+202425-0110,Al-Minaa,Mujtaba Ali,90,3,normal,transfermarkt
+202425-0113,Duhok,Karim Darwiche,89,,normal,transfermarkt
+202425-0114,Al-Minaa,Muslim Mousa,61,,normal,transfermarkt
+202425-0115,Newroz,Ahamad Azzawi,60,,normal,transfermarkt
+202425-0115,Newroz,Aso Rostam,90,2,penalti,transfermarkt
+202425-0115,Diyala,Ahmed Turky,90,12,normal,transfermarkt
+202425-0116,Al-Hudood,Atheer Salih,16,,normal,transfermarkt
+202425-0116,Al-Qasim,Saif Rasheed Hameed,39,,normal,transfermarkt
+202425-0116,Al-Qasim,Al-Hareth Hatam,40,,normal,transfermarkt
+202425-0116,Al-Qasim,Saif Rasheed Hameed,46,,normal,transfermarkt
+202425-0116,Al-Hudood,Paulo Victor,74,,normal,transfermarkt
+202425-0116,Al-Qasim,Hussain Abdulwahid Khalaf,88,,penalti,transfermarkt
+202425-0117,Zakho,Mahmoud Al-Aswad,8,,normal,transfermarkt
+202425-0117,Zakho,Gustavo Henrique,85,,normal,transfermarkt
+202425-0118,Al-Zawraa,Hasan Abdulkareem,7,,normal,transfermarkt
+202425-0118,Al-Quwa Al-Jawiya,Zaid Tahseen,23,,normal,transfermarkt
+202425-0118,Al-Zawraa,Ali Yousif,79,,normal,transfermarkt
+202425-0118,Al-Zawraa,Ali Yousif,90,8,penalti,transfermarkt
+202425-0119,Al-Shorta,Mohanad Ali,16,,normal,transfermarkt
+202425-0119,Al-Shorta,Mohanad Ali,47,,normal,transfermarkt
+202425-0119,Al-Shorta,Mohanad Ali,51,,normal,transfermarkt
+202425-0119,Erbil,Youssef Ben Souda,67,,normal,transfermarkt
+202425-0119,Al-Shorta,Lucas Esquerdinha,80,,normal,transfermarkt
+202425-0120,Al-Talaba,Louaï Al-Ani,45,5,penalti,transfermarkt
+202425-0120,Al-Talaba,Austin Amutu,69,,normal,transfermarkt
+202425-0120,Al-Najaf,Hassan Dakhel,90,6,normal,transfermarkt
+202425-0121,Al-Naft,Ahmed Sabri,86,,penalti,transfermarkt
+202425-0124,Naft Maysan,Daouda Diémé,15,,penalti,transfermarkt
+202425-0124,Naft Maysan,Sajjad Jabbar,53,,normal,transfermarkt
+202425-0124,Al-Hudood,Harlin Suárez,57,,normal,transfermarkt
+202425-0124,Naft Maysan,Alaa Saad,90,5,normal,transfermarkt
+202425-0125,Naft Al-Basra,Ali Khalil,59,,normal,transfermarkt
+202425-0125,Naft Al-Basra,Ismaïl Ouro-Agoro,90,6,normal,transfermarkt
+202425-0126,Zakho,Mohammed Ali Abbood,37,,normal,transfermarkt
+202425-0126,Zakho,Nasser Mohammedoh,47,,normal,transfermarkt
+202425-0126,Zakho,Gustavo Henrique,58,,normal,transfermarkt
+202425-0126,Zakho,Gustavo Henrique,90,,normal,transfermarkt
+202425-0126,Diyala,Anas Malek,90,6,normal,transfermarkt
+202425-0127,Al-Zawraa,Anouar Tarkhatt,75,,normal,transfermarkt
+202425-0128,Erbil,Youssef Ben Souda,51,,normal,transfermarkt
+202425-0128,Al-Karma,Frank Cédric Abogo,57,,normal,transfermarkt
+202425-0130,Al-Talaba,Shareef Abdulkadhim,37,,normal,transfermarkt
+202425-0130,Al-Quwa Al-Jawiya,Alaa Abbas,83,,normal,transfermarkt
+202425-0131,Al-Hudood,Hussein Dhia Abtan,53,,normal,transfermarkt
+202425-0132,Al-Qasim,Mohammed Al-Baqer,38,,normal,transfermarkt
+202425-0133,Al-Minaa,Mujtaba Ali,38,,normal,transfermarkt
+202425-0133,Al-Minaa,Mohanad Abdul-Rahim,74,,penalti,transfermarkt
+202425-0134,Newroz,Marwan Hussein,49,,normal,transfermarkt
+202425-0135,Naft Maysan,Sajjad Jabbar,21,,normal,transfermarkt
+202425-0135,Al-Shorta,Sajad Jassim,44,,normal,transfermarkt
+202425-0135,Naft Maysan,Daouda Diémé,58,,penalti,transfermarkt
+202425-0135,Al-Shorta,Mohanad Ali,65,,normal,transfermarkt
+202425-0135,Al-Shorta,Mahmoud Al-Mawas,84,,normal,transfermarkt
+202425-0135,Naft Maysan,Alaa Saad,90,9,penalti,transfermarkt
+202425-0136,Duhok,Pashang Abdulla,66,,normal,transfermarkt
+202425-0137,Erbil,Sherko Karim,15,,penalti,transfermarkt
+202425-0137,Al-Talaba,Austin Amutu,19,,normal,transfermarkt
+202425-0137,Al-Talaba,Shareef Abdulkadhim,48,,normal,transfermarkt
+202425-0138,Al-Karma,Ali Husni,23,,penalti,transfermarkt
+202425-0139,Al-Kahrabaa,Amoori Faisal,29,,normal,transfermarkt
+202425-0140,Al-Zawraa,Kadhim Raad,19,,normal,transfermarkt
+202425-0140,Al-Zawraa,Ali Yousif,38,,normal,transfermarkt
+202425-0140,Al-Naft,Ahmed Khaled,62,,normal,transfermarkt
+202425-0140,Al-Zawraa,Ali Yousif,88,,normal,transfermarkt
+202425-0141,Al-Shorta,Mohanad Ali,7,,normal,transfermarkt
+202425-0142,Al-Qasim,Mohammed Kofi,6,,normal,transfermarkt
+202425-0143,Erbil,Safin Mansor,14,,normal,transfermarkt
+202425-0143,Erbil,Safin Mansor,29,,normal,transfermarkt
+202425-0143,Al-Karkh,Omar Noori,45,5,normal,transfermarkt
+202425-0143,Erbil,Ivan Khalid,68,,normal,transfermarkt
+202425-0143,Al-Karkh,Ifeanyi Eze,72,,normal,transfermarkt
+202425-0143,Erbil,Youssef Ben Souda,86,,normal,transfermarkt
+202425-0145,Al-Najaf,Ahmed Maknzi,20,,normal,transfermarkt
+202425-0145,Al-Najaf,Iyayi Atiemwen,38,,normal,transfermarkt
+202425-0145,Al-Najaf,Bechir Ghariani,47,,normal,transfermarkt
+202425-0145,Al-Minaa,Lolo Plá,53,,normal,transfermarkt
+202425-0145,Al-Minaa,Mohanad Abdul-Rahim,79,,normal,transfermarkt
+202425-0146,Al-Zawraa,Karar Nabeel,40,,normal,transfermarkt
+202425-0146,Al-Hudood,Romuald Dacosta,53,,normal,transfermarkt
+202425-0146,Al-Zawraa,Saif Kareem Abd-Ridha,68,,contra,transfermarkt
+202425-0146,Al-Hudood,Ahmed Al-Sarori,90,,normal,transfermarkt
+202425-0146,Al-Zawraa,Ibrahim Tomiwa,90,2,normal,transfermarkt
+202425-0147,Al-Naft,Waleed Kareem,15,,normal,transfermarkt
+202425-0147,Newroz,Aso Rostam,77,,penalti,transfermarkt
+202425-0148,Duhok,Peter Gwargis,13,,normal,transfermarkt
+202425-0148,Duhok,Marlon Santos,15,,normal,transfermarkt
+202425-0149,Al-Kahrabaa,Amoori Faisal,5,,normal,transfermarkt
+202425-0149,Al-Talaba,Hassan Naeem,90,,normal,transfermarkt
+202425-0149,Al-Talaba,Hussein Ammar,90,3,normal,transfermarkt
+202425-0150,Zakho,Gustavo Henrique,38,,normal,transfermarkt
+202425-0150,Naft Al-Basra,Ismaïl Ouro-Agoro,62,,normal,transfermarkt
+202425-0150,Zakho,Gustavo Henrique,79,,normal,transfermarkt
+202425-0150,Naft Al-Basra,Aristote Zeke Omwele,84,,normal,transfermarkt
+202425-0150,Zakho,Amjad Attwan,90,7,penalti,transfermarkt
+202425-0151,Diyala,Nathaniel Nangolo,21,,normal,transfermarkt
+202425-0151,Al-Zawraa,Hasan Abdulkareem,41,,normal,transfermarkt
+202425-0152,Al-Karkh,Ifeanyi Eze,54,,normal,transfermarkt
+202425-0153,Karbalaa,Aws Mohammed,18,,normal,transfermarkt
+202425-0153,Erbil,Osama Rashid,35,,normal,transfermarkt
+202425-0153,Erbil,Youssef Ben Souda,42,,normal,transfermarkt
+202425-0153,Erbil,Sherko Karim,90,1,normal,transfermarkt
+202425-0154,Naft Maysan,Alaa Saad,71,,normal,transfermarkt
+202425-0154,Zakho,Amjad Attwan,85,,penalti,transfermarkt
+202425-0155,Al-Talaba,Simon Msuva,4,,normal,transfermarkt
+202425-0156,Al-Minaa,Mohanad Abdul-Rahim,47,,normal,transfermarkt
+202425-0156,Duhok,Ibrahim Ghazi,90,7,normal,transfermarkt
+202425-0157,Newroz,Marwan Hussein,34,,normal,transfermarkt
+202425-0157,Al-Shorta,Mohanad Ali,78,,normal,transfermarkt
+202425-0157,Al-Shorta,Wael Ben Othmane,87,,contra,transfermarkt
+202425-0157,Newroz,Gathouch Panom,90,3,normal,transfermarkt
+202425-0158,Al-Hudood,Dennis Antwi,11,,normal,transfermarkt
+202425-0158,Al-Kahrabaa,Ahmed Ayyed,23,,normal,transfermarkt
+202425-0158,Al-Hudood,Romuald Dacosta,45,1,normal,transfermarkt
+202425-0159,Al-Qasim,Saif Rasheed Hameed,21,,normal,transfermarkt
+202425-0159,Al-Qasim,Al-Hareth Hatam,30,,normal,transfermarkt
+202425-0159,Naft Al-Basra,Mahmoud Ahmed,84,,normal,transfermarkt
+202425-0160,Al-Najaf,Mohammed Qasim,8,,normal,transfermarkt
+202425-0160,Al-Najaf,Dominique Mendy,20,,penalti,transfermarkt
+202425-0160,Al-Najaf,Bechir Ghariani,36,,normal,transfermarkt
+202425-0160,Al-Najaf,Mohammed Qasim,81,,penalti,transfermarkt
+202425-0161,Erbil,Youssef Ben Souda,34,,normal,transfermarkt
+202425-0161,Erbil,Gielan Luqman,90,2,normal,transfermarkt
+202425-0162,Al-Zawraa,Hasan Abdulkareem,82,,penalti,transfermarkt
+202425-0163,Al-Qasim,Al-Hareth Hatam,37,,normal,transfermarkt
+202425-0163,Newroz,Marwan Hussein,89,,normal,transfermarkt
+202425-0164,Al-Talaba,Simon Msuva,18,,normal,transfermarkt
+202425-0164,Al-Talaba,Louaï Al-Ani,90,3,normal,transfermarkt
+202425-0165,Naft Al-Basra,Qasim Mohammed Khalif,90,2,normal,transfermarkt
+202425-0166,Duhok,Karim Darwiche,16,,normal,transfermarkt
+202425-0166,Al-Karma,Frank Cédric Abogo,40,,normal,transfermarkt
+202425-0166,Duhok,Siyaband Ageed,43,,normal,transfermarkt
+202425-0166,Duhok,Marlon Santos,60,,normal,transfermarkt
+202425-0167,Al-Hudood,Hasan Srour,28,,normal,transfermarkt
+202425-0167,Al-Karkh,Ifeanyi Eze,45,3,normal,transfermarkt
+202425-0168,Al-Minaa,Alaa Abdulzahra,23,,normal,transfermarkt
+202425-0168,Al-Kahrabaa,Nihad Muhammad,59,,normal,transfermarkt
+202425-0168,Al-Kahrabaa,Nihad Muhammad,90,5,normal,transfermarkt
+202425-0169,Zakho,Gustavo Henrique,40,,normal,transfermarkt
+202425-0170,Al-Shorta,Mohanad Ali,64,,normal,transfermarkt
+202425-0170,Al-Quwa Al-Jawiya,Alaa Abbas,80,,penalti,transfermarkt
+202425-0170,Al-Shorta,Mohanad Ali,83,,normal,transfermarkt
+202425-0171,Naft Maysan,Usman Sale,11,,normal,transfermarkt
+202425-0171,Diyala,Andrew Ikefe,16,,normal,transfermarkt
+202425-0171,Diyala,Collins Opare,29,,normal,transfermarkt
+202425-0171,Diyala,Mustafa Moyed,32,,normal,transfermarkt
+202425-0172,Al-Naft,Ramses Donfack,63,,normal,transfermarkt
+202425-0173,Al-Kahrabaa,Nihad Muhammad,80,,normal,transfermarkt
+202425-0173,Al-Karma,Alaa Al-Dali,90,8,penalti,transfermarkt
+202425-0174,Al-Qasim,Saif Rasheed Hameed,49,,normal,transfermarkt
+202425-0174,Al-Qasim,Saif Rasheed Hameed,60,,normal,transfermarkt
+202425-0175,Al-Hudood,Romuald Dacosta,45,3,normal,transfermarkt
+202425-0175,Zakho,Amjad Attwan,67,,penalti,transfermarkt
+202425-0175,Zakho,Ahmed Yasin,80,,normal,transfermarkt
+202425-0175,Zakho,Gustavo Henrique,86,,penalti,transfermarkt
+202425-0176,Newroz,Marwan Hussein,35,,normal,transfermarkt
+202425-0176,Newroz,Marwan Hussein,44,,normal,transfermarkt
+202425-0176,Newroz,Marwan Hussein,62,,normal,transfermarkt
+202425-0176,Newroz,Cláudio Maradona,64,,normal,transfermarkt
+202425-0176,Newroz,Aso Rostam,67,,normal,transfermarkt
+202425-0176,Al-Minaa,Lolo Plá,83,,penalti,transfermarkt
+202425-0177,Al-Karkh,Christ Kouvouama,55,,normal,transfermarkt
+202425-0178,Al-Quwa Al-Jawiya,Saad Abdulameer,37,,normal,transfermarkt
+202425-0178,Al-Quwa Al-Jawiya,Essam Al-Subhi,48,,normal,transfermarkt
+202425-0179,Naft Maysan,Alaa Saad,16,,normal,transfermarkt
+202425-0181,Al-Karma,Moamel Abdulridha,23,,normal,transfermarkt
+202425-0181,Al-Karma,Mohammed Adnan,83,,normal,transfermarkt
+202425-0183,Naft Al-Basra,Hussam Malek,57,,normal,transfermarkt
+202425-0183,Naft Al-Basra,Ismaïl Ouro-Agoro,67,,normal,transfermarkt
+202425-0183,Naft Al-Basra,Ali Khalil,73,,normal,transfermarkt
+202425-0183,Al-Hudood,Farouk Mohammed,78,,normal,transfermarkt
+202425-0184,Duhok,Lucas Turci,21,,normal,transfermarkt
+202425-0186,Zakho,Gustavo Henrique,7,,normal,transfermarkt
+202425-0186,Zakho,Patrick Marcelino,9,,normal,transfermarkt
+202425-0186,Zakho,Echeta Ugonna Deputy,13,,normal,transfermarkt
+202425-0186,Al-Qasim,Al-Hareth Hatam,25,,penalti,transfermarkt
+202425-0186,Zakho,Ahmed Yasin,28,,normal,transfermarkt
+202425-0186,Zakho,Gustavo Henrique,34,,normal,transfermarkt
+202425-0186,Zakho,Gustavo Henrique,61,,normal,transfermarkt
+202425-0186,Al-Qasim,Saif Rasheed Hameed,84,,penalti,transfermarkt
+202425-0187,Newroz,Marwan Hussein,52,,normal,transfermarkt
+202425-0187,Newroz,Cláudio Maradona,56,,normal,transfermarkt
+202425-0188,Al-Quwa Al-Jawiya,Essam Al-Subhi,51,,normal,transfermarkt
+202425-0189,Al-Karkh,Hasan Khalid,90,3,normal,transfermarkt
+202425-0190,Al-Shorta,Mohanad Ali,46,,normal,transfermarkt
+202425-0190,Al-Shorta,Mahmoud Al-Mawas,69,,normal,transfermarkt
+202425-0193,Al-Qasim,Haider Abd Al-Rahim,53,,normal,transfermarkt
+202425-0193,Al-Qasim,Al-Hareth Hatam,61,,normal,transfermarkt
+202425-0193,Duhok,Peter Gwargis,75,,penalti,transfermarkt
+202425-0195,Al-Zawraa,Wael Ben Othmane,57,,contra,transfermarkt
+202425-0195,Newroz,Aso Rostam,87,,normal,transfermarkt
+202425-0196,Al-Minaa,Alaa Abdulzahra,17,,penalti,transfermarkt
+202425-0196,Al-Hudood,Farouk Mohammed,23,,normal,transfermarkt
+202425-0196,Al-Minaa,Alaa Abdulzahra,44,,normal,transfermarkt
+202425-0196,Al-Hudood,Dennis Antwi,52,,normal,transfermarkt
+202425-0196,Al-Hudood,Dennis Antwi,87,,normal,transfermarkt
+202425-0197,Al-Karma,Youssouf Oumarou,55,,penalti,transfermarkt
+202425-0197,Al-Karma,Youssouf Oumarou,62,,normal,transfermarkt
+202425-0197,Al-Quwa Al-Jawiya,Alaa Abbas,90,9,penalti,transfermarkt
+202425-0198,Naft Maysan,Alaa Saad,45,3,penalti,transfermarkt
+202425-0198,Karbalaa,Abdullah Hason,49,,normal,transfermarkt
+202425-0198,Naft Maysan,Okiki Afolabi,83,,normal,transfermarkt
+202425-0198,Naft Maysan,Ali Lateef Raheem,89,,normal,transfermarkt
+202425-0199,Al-Kahrabaa,Mohamed Soueïd,45,,normal,transfermarkt
+202425-0199,Al-Kahrabaa,Nihad Muhammad,59,,normal,transfermarkt
+202425-0201,Erbil,Youssef Ben Souda,37,,normal,transfermarkt
+202425-0201,Al-Najaf,Dominique Mendy,45,2,normal,transfermarkt
+202425-0201,Erbil,Youssef Ben Souda,79,,normal,transfermarkt
+202425-0203,Zakho,Amjad Attwan,33,,normal,transfermarkt
+202425-0203,Al-Talaba,Austin Amutu,48,,normal,transfermarkt
+202425-0203,Zakho,Gustavo Henrique,78,,normal,transfermarkt
+202425-0204,Naft Maysan,Alaa Saad,27,,penalti,transfermarkt
+202425-0204,Al-Karma,Mohammed Mezher,37,,normal,transfermarkt
+202425-0204,Naft Maysan,Okiki Afolabi,43,,normal,transfermarkt
+202425-0204,Al-Karma,Alaa Al-Dali,45,3,normal,transfermarkt
+202425-0204,Naft Maysan,Daouda Diémé,45,5,normal,transfermarkt
+202425-0205,Newroz,Gathouch Panom,16,,normal,transfermarkt
+202425-0205,Newroz,Ahamad Azzawi,31,,normal,transfermarkt
+202425-0205,Newroz,Marwan Hussein,45,,normal,transfermarkt
+202425-0205,Diyala,Aymen Sfaxi,54,,normal,transfermarkt
+202425-0205,Newroz,Marwan Hussein,70,,normal,transfermarkt
+202425-0206,Al-Quwa Al-Jawiya,Saad Abdulameer,53,,normal,transfermarkt
+202425-0206,Al-Quwa Al-Jawiya,Mohammed Jawad,84,,normal,transfermarkt
+202425-0207,Al-Zawraa,Ibrahim Tomiwa,51,,normal,transfermarkt
+202425-0208,Al-Karkh,Benjamin Okoronkwo,19,,normal,transfermarkt
+202425-0208,Naft Maysan,Daouda Diémé,31,,normal,transfermarkt
+202425-0208,Al-Karkh,Ifeanyi Eze,68,,normal,transfermarkt
+202425-0211,Diyala,Aymen Sfaxi,7,,normal,transfermarkt
+202425-0211,Diyala,Mohammed Jaffal,45,1,penalti,transfermarkt
+202425-0212,Al-Najaf,Iyayi Atiemwen,19,,normal,transfermarkt
+202425-0212,Al-Qasim,Saif Rasheed Hameed,48,,normal,transfermarkt
+202425-0212,Al-Najaf,Ridha Mohammad,51,,normal,transfermarkt
+202425-0213,Zakho,Gustavo Henrique,77,,penalti,transfermarkt
+202425-0214,Al-Zawraa,Hasan Abdulkareem,8,,penalti,transfermarkt
+202425-0214,Al-Zawraa,Harwan Al-Zubaidi,41,,normal,transfermarkt
+202425-0214,Al-Zawraa,Hussein Falah,50,,normal,transfermarkt
+202425-0215,Al-Karma,Mohammed Dlawar,54,,contra,transfermarkt
+202425-0215,Al-Karma,Youssouf Oumarou,82,,normal,transfermarkt
+202425-0216,Al-Shorta,Mohanad Ali,45,2,normal,transfermarkt
+202425-0216,Al-Shorta,Mahmoud Al-Mawas,90,1,penalti,transfermarkt
+202425-0217,Al-Minaa,Karrar Jaafer,89,,normal,transfermarkt
+202425-0218,Al-Karkh,Jaafar Obeis,15,,normal,transfermarkt
+202425-0218,Zakho,Nasser Mohammedoh,81,,normal,transfermarkt
+202425-0219,Al-Kahrabaa,Muntadher Adel Namma,82,,normal,transfermarkt
+202425-0219,Diyala,Louis Pahama,88,,normal,transfermarkt
+202425-0220,Al-Zawraa,Hussein Falah,9,,normal,transfermarkt
+202425-0220,Al-Zawraa,Iyayi Atiemwen,42,,contra,transfermarkt
+202425-0220,Al-Najaf,Ali Faez,89,,penalti,transfermarkt
+202425-0221,Al-Karma,Youssouf Oumarou,25,,normal,transfermarkt
+202425-0221,Al-Karma,Mohammed Adnan,48,,normal,transfermarkt
+202425-0221,Al-Karma,Youssouf Oumarou,66,,normal,transfermarkt
+202425-0222,Al-Talaba,Simon Msuva,23,,normal,transfermarkt
+202425-0222,Al-Talaba,Simon Msuva,90,1,normal,transfermarkt
+202425-0223,Al-Shorta,Mohanad Ali,15,,normal,transfermarkt
+202425-0223,Al-Shorta,Ayoub Mouddane,43,,normal,transfermarkt
+202425-0223,Al-Shorta,Rewan Amin,74,,normal,transfermarkt
+202425-0223,Al-Shorta,Rewan Amin,79,,normal,transfermarkt
+202425-0224,Al-Quwa Al-Jawiya,Essam Al-Subhi,5,,normal,transfermarkt
+202425-0225,Al-Zawraa,Aziz Chtioui,34,,normal,transfermarkt
+202425-0225,Al-Zawraa,Kadhim Raad,48,,normal,transfermarkt
+202425-0225,Al-Zawraa,Ibrahim Tomiwa,74,,normal,transfermarkt
+202425-0225,Al-Zawraa,Ali Mohsin,77,,normal,transfermarkt
+202425-0226,Al-Minaa,Alaa Abdulzahra,7,,penalti,transfermarkt
+202425-0226,Al-Najaf,Mohammed Qasim,58,,normal,transfermarkt
+202425-0227,Al-Shorta,Mohanad Ali,32,,penalti,transfermarkt
+202425-0227,Al-Shorta,Mohanad Ali,54,,normal,transfermarkt
+202425-0227,Al-Shorta,Mohanad Ali,58,,normal,transfermarkt
+202425-0227,Al-Shorta,Mahmoud Al-Mawas,74,,normal,transfermarkt
+202425-0228,Al-Naft,Ramses Donfack,26,,normal,transfermarkt
+202425-0228,Zakho,Amjad Attwan,42,,penalti,transfermarkt
+202425-0228,Zakho,Echeta Ugonna Deputy,66,,normal,transfermarkt
+202425-0229,Al-Qasim,Saif Rasheed Hameed,15,,normal,transfermarkt
+202425-0229,Al-Qasim,Karim Aboubakar,42,,normal,transfermarkt
+202425-0229,Al-Hudood,Hussein Dhia Abtan,45,3,normal,transfermarkt
+202425-0229,Al-Qasim,Saif Rasheed Hameed,52,,normal,transfermarkt
+202425-0229,Al-Hudood,Dennis Antwi,61,,normal,transfermarkt
+202425-0230,Al-Kahrabaa,Wakaa Rammdan,13,,normal,transfermarkt
+202425-0230,Karbalaa,Hussein Talib,84,,normal,transfermarkt
+202425-0232,Al-Karkh,Benjamin Okoronkwo,45,,normal,transfermarkt
+202425-0233,Al-Talaba,Hussein Lawendy,5,,normal,transfermarkt
+202425-0233,Al-Talaba,Simon Msuva,59,,normal,transfermarkt
+202425-0233,Al-Talaba,Hussein Lawendy,71,,normal,transfermarkt
+202425-0233,Newroz,Aso Rostam,77,,normal,transfermarkt
+202425-0234,Al-Naft,Husam Jadallah Khalaf,90,2,normal,transfermarkt
+202425-0235,Al-Qasim,Haider Abd Al-Rahim,36,,normal,transfermarkt
+202425-0236,Karbalaa,Mohamed Ouattara,18,,normal,transfermarkt
+202425-0236,Al-Karkh,Mujtaba Saleh,52,,normal,transfermarkt
+202425-0238,Al-Minaa,Alaa Abdulzahra,2,,normal,transfermarkt
+202425-0238,Al-Minaa,Gerald Takwara,48,,normal,transfermarkt
+202425-0239,Al-Zawraa,Aziz Chtioui,10,,normal,transfermarkt
+202425-0239,Al-Talaba,Austin Amutu,23,,normal,transfermarkt
+202425-0239,Al-Zawraa,Hasan Abdulkareem,56,,penalti,transfermarkt
+202425-0240,Al-Hudood,Hussein Dhia Abtan,50,,normal,transfermarkt
+202425-0240,Al-Najaf,Younus Hammood,76,,normal,transfermarkt
+202425-0240,Al-Najaf,Younus Hammood,78,,normal,transfermarkt
+202425-0240,Al-Najaf,Dominique Mendy,90,5,normal,transfermarkt
+202425-0241,Duhok,Karim Darwiche,90,3,normal,transfermarkt
+202425-0242,Erbil,Gielan Luqman,11,,normal,transfermarkt
+202425-0242,Al-Kahrabaa,Ahmed Ayyed,39,,normal,transfermarkt
+202425-0242,Al-Kahrabaa,Mohamed Soueïd,62,,normal,transfermarkt
+202425-0242,Al-Kahrabaa,Wakaa Rammdan,68,,normal,transfermarkt
+202425-0243,Al-Shorta,Ayoub Ben Mcharek,11,,normal,transfermarkt
+202425-0243,Al-Shorta,Ruslan Hanoon,28,,contra,transfermarkt
+202425-0243,Al-Shorta,Hamoud Mashaan,65,,contra,transfermarkt
+202425-0243,Al-Shorta,Mohanad Ali,68,,normal,transfermarkt
+202425-0244,Naft Maysan,Ali Lateef Raheem,37,,normal,transfermarkt
+202425-0245,Diyala,Aymen Sfaxi,,,normal,transfermarkt
+202425-0247,Newroz,Rastgo Fariq,87,,normal,transfermarkt
+202425-0248,Al-Talaba,Ghaith Maaroufi,12,,normal,transfermarkt
+202425-0248,Al-Talaba,Habib Oueslati,16,,normal,transfermarkt
+202425-0248,Al-Talaba,Simon Msuva,51,,normal,transfermarkt
+202425-0248,Al-Hudood,Romuald Dacosta,54,,normal,transfermarkt
+202425-0249,Al-Quwa Al-Jawiya,Alaa Abbas,22,,normal,transfermarkt
+202425-0249,Al-Quwa Al-Jawiya,Zaid Tahseen,44,,normal,transfermarkt
+202425-0249,Naft Al-Basra,Ismaïl Ouro-Agoro,88,,penalti,transfermarkt
+202425-0250,Duhok,Peter Gwargis,35,,normal,transfermarkt
+202425-0250,Al-Zawraa,Ibrahim Tomiwa,55,,normal,transfermarkt
+202425-0250,Duhok,Yannick Zakri,67,,normal,transfermarkt
+202425-0251,Al-Qasim,Saif Rasheed Hameed,4,,normal,transfermarkt
+202425-0252,Naft Maysan,Okiki Afolabi,15,,normal,transfermarkt
+202425-0252,Naft Maysan,Soualio Dabila Ouattara,80,,normal,transfermarkt
+202425-0253,Al-Karkh,Ifeanyi Eze,90,2,normal,transfermarkt
+202425-0254,Zakho,Echeta Ugonna Deputy,21,,normal,transfermarkt
+202425-0254,Zakho,Amjad Attwan,90,7,normal,transfermarkt
+202425-0255,Al-Shorta,Mahmoud Al-Mawas,7,,normal,transfermarkt
+202425-0255,Al-Shorta,Hussein Ali,19,,normal,transfermarkt
+202425-0255,Naft Al-Basra,Hassan Dakhel,81,,penalti,transfermarkt
+202425-0255,Al-Shorta,Abdul Razaq Qassem,90,3,normal,transfermarkt
+202425-0256,Al-Naft,Waleed Kareem,89,,normal,transfermarkt
+202425-0256,Al-Naft,Sattar Yasin,90,3,normal,transfermarkt
+202425-0257,Al-Quwa Al-Jawiya,Messouke Oloumou,47,,normal,transfermarkt
+202425-0257,Al-Zawraa,Murad Mohammed,78,,normal,transfermarkt
+202425-0257,Al-Zawraa,Al-Mandhar Al-Alawi,90,1,normal,transfermarkt
+202425-0258,Erbil,Sherko Karim,78,,normal,transfermarkt
+202425-0259,Al-Qasim,Al-Hareth Hatam,48,,normal,transfermarkt
+202425-0259,Al-Karkh,Younis Ghani,69,,normal,transfermarkt
+202425-0260,Karbalaa,Noor Almustafa Ghanam,90,6,normal,transfermarkt
+202425-0261,Al-Karma,Richard Kassaga,61,,normal,transfermarkt
+202425-0261,Al-Talaba,Simon Msuva,76,,normal,transfermarkt
+202425-0262,Al-Kahrabaa,Haydeer Abdulkareem,54,,normal,transfermarkt
+202425-0262,Al-Kahrabaa,Wakaa Rammdan,74,,normal,transfermarkt
+202425-0263,Naft Maysan,Daouda Diémé,49,,normal,transfermarkt
+202425-0263,Newroz,Aso Rostam,78,,penalti,transfermarkt
+202425-0263,Newroz,Cláudio Maradona,90,1,normal,transfermarkt
+202425-0263,Naft Maysan,Usman Sale,90,7,normal,transfermarkt
+202425-0264,Al-Shorta,Sajad Jassim,2,,normal,transfermarkt
+202425-0265,Diyala,Aymen Sfaxi,37,,normal,transfermarkt
+202425-0265,Al-Quwa Al-Jawiya,Essam Al-Subhi,88,,normal,transfermarkt
+202425-0265,Diyala,Mustafa Moyed,90,3,normal,transfermarkt
+202425-0266,Naft Maysan,Daouda Diémé,19,,normal,transfermarkt
+202425-0267,Al-Zawraa,Ibrahim Tomiwa,25,,normal,transfermarkt
+202425-0267,Al-Zawraa,Al-Mandhar Al-Alawi,77,,normal,transfermarkt
+202425-0268,Al-Naft,Husam Jadallah Khalaf,39,,normal,transfermarkt
+202425-0268,Erbil,Frank Cédric Abogo,45,2,normal,transfermarkt
+202425-0268,Al-Naft,Ahmed Khaled,45,6,penalti,transfermarkt
+202425-0268,Al-Naft,Waleed Kareem,46,,normal,transfermarkt
+202425-0268,Erbil,Halo Fayaq,78,,normal,transfermarkt
+202425-0269,Al-Talaba,Simon Msuva,45,,normal,transfermarkt
+202425-0270,Karbalaa,Abdullah Hason,12,,normal,transfermarkt
+202425-0270,Al-Najaf,Nassim Sioud,20,,normal,transfermarkt
+202425-0270,Al-Najaf,Ridha Mohammad,40,,normal,transfermarkt
+202425-0270,Karbalaa,Abdullah Hason,42,,normal,transfermarkt
+202425-0270,Al-Najaf,Younus Hammood,90,2,normal,transfermarkt
+202425-0271,Al-Shorta,Hayder Salem,81,,contra,transfermarkt
+202425-0272,Al-Karkh,Benjamin Okoronkwo,13,,normal,transfermarkt
+202425-0272,Al-Karkh,Ifeanyi Eze,28,,normal,transfermarkt
+202425-0272,Newroz,Aso Rostam,47,,normal,transfermarkt
+202425-0272,Newroz,Marwan Hussein,79,,normal,transfermarkt
+202425-0273,Al-Qasim,Odeni George,25,,normal,transfermarkt
+202425-0273,Al-Qasim,Odeni George,52,,normal,transfermarkt
+202425-0273,Naft Al-Basra,Ismaïl Ouro-Agoro,57,,normal,transfermarkt
+202425-0273,Naft Al-Basra,Hussam Malek,82,,penalti,transfermarkt
+202425-0274,Al-Hudood,Stiwar Mena,60,,normal,transfermarkt
+202425-0274,Duhok,Ibrahim Ghazi,90,5,normal,transfermarkt
+202425-0276,Diyala,Collins Opare,71,,normal,transfermarkt
+202425-0277,Al-Quwa Al-Jawiya,Saad Abdulameer,10,,normal,transfermarkt
+202425-0277,Al-Quwa Al-Jawiya,Essam Al-Subhi,59,,normal,transfermarkt
+202425-0277,Al-Quwa Al-Jawiya,Mohammed Jawad,63,,normal,transfermarkt
+202425-0278,Karbalaa,Karim Benarif,21,,penalti,transfermarkt
+202425-0278,Karbalaa,Mohamed Ouattara,51,,normal,transfermarkt
+202425-0278,Al-Qasim,Saif Rasheed Hameed,57,,normal,transfermarkt
+202425-0278,Al-Qasim,Haider Abd Al-Rahim,85,,normal,transfermarkt
+202425-0278,Al-Qasim,Al-Hareth Hatam,87,,normal,transfermarkt
+202425-0278,Karbalaa,Hussein Talib,90,,normal,transfermarkt
+202425-0279,Al-Minaa,Tuisila Kisinda,49,,normal,transfermarkt
+202425-0280,Al-Zawraa,Murad Mohammed,74,,normal,transfermarkt
+202425-0281,Al-Hudood,Dennis Antwi,36,,normal,transfermarkt
+202425-0281,Al-Karkh,Ifeanyi Eze,67,,normal,transfermarkt
+202425-0281,Al-Hudood,Muhaiman Salim,87,,normal,transfermarkt
+202425-0282,Al-Karma,Alaa Al-Dali,53,,normal,transfermarkt
+202425-0283,Al-Kahrabaa,Muntadher Adel Namma,61,,normal,transfermarkt
+202425-0284,Al-Quwa Al-Jawiya,Mohammed Jawad,38,,normal,transfermarkt
+202425-0284,Al-Qasim,Hussain Abdulwahid Khalaf,55,,normal,transfermarkt
+202425-0285,Al-Zawraa,Ali Mohsin,59,,normal,transfermarkt
+202425-0285,Al-Zawraa,Ibrahim Tomiwa,75,,normal,transfermarkt
+202425-0285,Al-Zawraa,Ibrahim Tomiwa,79,,normal,transfermarkt
+202425-0286,Diyala,Collins Opare,72,,normal,transfermarkt
+202425-0287,Al-Karkh,Ifeanyi Eze,11,,normal,transfermarkt
+202425-0287,Al-Naft,Ahmed Sabri,35,,penalti,transfermarkt
+202425-0288,Al-Kahrabaa,Haydeer Abdulkareem,50,,normal,transfermarkt
+202425-0288,Al-Kahrabaa,Nihad Muhammad,58,,normal,transfermarkt
+202425-0290,Al-Hudood,Dennis Antwi,44,,normal,transfermarkt
+202425-0290,Newroz,Mohammad Zrieqat,58,,normal,transfermarkt
+202425-0290,Newroz,Ali Salah Jaber,81,,normal,transfermarkt
+202425-0291,Al-Karma,Jeferson Bahia,25,,normal,transfermarkt
+202425-0291,Al-Karma,Youssouf Oumarou,55,,normal,transfermarkt
+202425-0291,Al-Karma,Alaa Al-Dali,90,1,penalti,transfermarkt
+202425-0292,Al-Talaba,Simon Msuva,11,,normal,transfermarkt
+202425-0292,Naft Maysan,Usman Sale,46,,normal,transfermarkt
+202425-0293,Al-Shorta,Mohanad Ali,4,,normal,transfermarkt
+202425-0293,Al-Shorta,Mohanad Ali,67,,penalti,transfermarkt
+202425-0295,Al-Kahrabaa,Nihad Muhammad,19,,normal,transfermarkt
+202425-0295,Al-Quwa Al-Jawiya,Mohammed Jawad,27,,normal,transfermarkt
+202425-0295,Al-Kahrabaa,Murtadha Hedaib,45,4,normal,transfermarkt
+202425-0295,Al-Quwa Al-Jawiya,Essam Al-Subhi,56,,normal,transfermarkt
+202425-0296,Al-Karkh,Benjamin Okoronkwo,28,,normal,transfermarkt
+202425-0296,Al-Talaba,Louaï Al-Ani,43,,penalti,transfermarkt
+202425-0296,Al-Talaba,Karrar Al-Mukhtar,45,12,normal,transfermarkt
+202425-0296,Al-Talaba,Simon Msuva,53,,penalti,transfermarkt
+202425-0296,Al-Talaba,Shareef Abdulkadhim,60,,normal,transfermarkt
+202425-0298,Erbil,Gielan Luqman,9,,normal,transfermarkt
+202425-0298,Erbil,Mustafa Qabeel,68,,normal,transfermarkt
+202425-0300,Al-Naft,Waleed Kareem,29,,normal,transfermarkt
+202425-0300,Al-Naft,Sattar Yasin,40,,normal,transfermarkt
+202425-0301,Al-Qasim,Saif Rasheed Hameed,17,,normal,transfermarkt
+202425-0302,Al-Minaa,Hamid Abdulla Al-Taie,69,63,normal,transfermarkt
+202425-0303,Al-Shorta,Sajad Jassim,11,,penalti,transfermarkt
+202425-0304,Al-Naft,Ahmed Khaled,54,,normal,transfermarkt
+202425-0305,Al-Talaba,Austin Amutu,9,,normal,transfermarkt
+202425-0305,Al-Talaba,Austin Amutu,45,,normal,transfermarkt
+202425-0306,Naft Al-Basra,Mahmoud Ahmed,50,,normal,transfermarkt
+202425-0306,Naft Al-Basra,Qasim Mohammed Khalif,63,,normal,transfermarkt
+202425-0306,Naft Al-Basra,Mahmoud Ahmed,86,,normal,transfermarkt
+202425-0307,Erbil,Sherko Karim,12,,penalti,transfermarkt
+202425-0307,Naft Maysan,Dare Olatunji,26,,normal,transfermarkt
+202425-0307,Naft Maysan,Khaled Kourdoghli,60,,contra,transfermarkt
+202425-0307,Erbil,Mustafa Qabeel,63,,normal,transfermarkt
+202425-0307,Erbil,Hallysson Padilha,90,,normal,transfermarkt
+202425-0308,Al-Karma,Youssouf Oumarou,9,,normal,transfermarkt
+202425-0308,Al-Qasim,Haider Abd Al-Rahim,22,,normal,transfermarkt
+202425-0308,Al-Karma,Youssouf Oumarou,27,,normal,transfermarkt
+202425-0308,Al-Karma,Youssouf Oumarou,37,,normal,transfermarkt
+202425-0309,Zakho,Mahmoud Al-Aswad,26,,normal,transfermarkt
+202425-0309,Zakho,Nasser Mohammedoh,57,,normal,transfermarkt
+202425-0309,Zakho,Mahmoud Al-Aswad,79,,normal,transfermarkt
+202425-0310,Al-Minaa,Hamid Abdulla Al-Taie,14,,normal,transfermarkt
+202425-0310,Al-Quwa Al-Jawiya,Mohammed Jawad,32,,normal,transfermarkt
+202425-0310,Al-Minaa,Alaa Abdulzahra,40,,normal,transfermarkt
+202425-0310,Al-Quwa Al-Jawiya,Essam Al-Subhi,90,1,normal,transfermarkt
+202425-0311,Newroz,Marwan Hussein,41,,normal,transfermarkt
+202425-0312,Al-Zawraa,Mamadou Soro,90,7,normal,transfermarkt
+202425-0313,Al-Shorta,Mohanad Ali,10,,normal,transfermarkt
+202425-0315,Diyala,Collins Opare,86,,normal,transfermarkt
+202425-0316,Al-Qasim,Al-Hareth Hatam,79,,normal,transfermarkt
+202425-0316,Al-Kahrabaa,Ronald Ngah,86,,normal,transfermarkt
+202425-0316,Al-Kahrabaa,Nihad Muhammad,90,,normal,transfermarkt
+202425-0318,Al-Naft,Ahmed Khaled,84,,normal,transfermarkt
+202425-0319,Al-Quwa Al-Jawiya,Mohammed Jawad,7,,normal,transfermarkt
+202425-0319,Al-Quwa Al-Jawiya,Mohammed Jawad,72,,normal,transfermarkt
+202425-0319,Al-Quwa Al-Jawiya,Mohammed Jawad,80,,normal,transfermarkt
+202425-0319,Al-Quwa Al-Jawiya,Essam Al-Subhi,85,,normal,transfermarkt
+202425-0319,Karbalaa,Mohamed Ouattara,90,4,normal,transfermarkt
+202425-0320,Zakho,Mahmoud Al-Aswad,73,,normal,transfermarkt
+202425-0320,Zakho,Nasser Mohammedoh,85,,normal,transfermarkt
+202425-0320,Zakho,Mohammad Abu Hasheesh,88,,normal,transfermarkt
+202425-0320,Zakho,Echeta Ugonna Deputy,90,4,normal,transfermarkt
+202425-0321,Al-Shorta,Bassam Shakir,38,,normal,transfermarkt
+202425-0321,Al-Shorta,Mohanad Ali,62,,normal,transfermarkt
+202425-0321,Al-Shorta,Mohanad Ali,77,,normal,transfermarkt
+202425-0321,Al-Shorta,Ahmed Yahya,90,5,normal,transfermarkt
+202425-0322,Al-Zawraa,Ibrahim Tomiwa,15,,normal,transfermarkt
+202425-0322,Al-Zawraa,Al-Mandhar Al-Alawi,47,,normal,transfermarkt
+202425-0323,Al-Karkh,Benjamin Okoronkwo,58,,penalti,transfermarkt
+202425-0323,Al-Minaa,Alaa Abdulzahra,60,,normal,transfermarkt
+202425-0324,Duhok,Lucas Turci,82,,normal,transfermarkt
+202425-0326,Naft Al-Basra,Mahmoud Ahmed,25,,normal,transfermarkt
+202425-0326,Newroz,Ali Salah Jaber,29,,normal,transfermarkt
+202425-0327,Al-Shorta,Mohanad Ali,90,3,normal,transfermarkt
+202425-0328,Al-Karma,Montader Abdel Amir,9,,normal,transfermarkt
+202425-0329,Al-Najaf,Younus Hammood,32,,normal,transfermarkt
+202425-0329,Al-Najaf,Dominique Mendy,90,11,normal,transfermarkt
+202425-0330,Al-Quwa Al-Jawiya,Essam Al-Subhi,6,,normal,transfermarkt
+202425-0330,Al-Quwa Al-Jawiya,William Jebor,46,,normal,transfermarkt
+202425-0330,Al-Quwa Al-Jawiya,Saad Abdulameer,54,,penalti,transfermarkt
+202425-0330,Al-Quwa Al-Jawiya,Messouke Oloumou,75,,normal,transfermarkt
+202425-0331,Al-Minaa,Salim Ahmed,8,,normal,transfermarkt
+202425-0331,Al-Minaa,Hamid Ali,39,,normal,transfermarkt
+202425-0331,Karbalaa,Abdulqader Tareq Azeez,81,,normal,transfermarkt
+202425-0331,Al-Minaa,Alaa Abdulzahra,90,2,normal,transfermarkt
+202425-0332,Al-Zawraa,Hasan Abdulkareem,23,,normal,transfermarkt
+202425-0332,Al-Zawraa,Al-Mandhar Al-Alawi,62,,normal,transfermarkt
+202425-0333,Erbil,Youssef Ben Souda,70,,penalti,transfermarkt
+202425-0334,Zakho,Patrick Marcelino,45,2,normal,transfermarkt
+202425-0334,Zakho,Gustavo Henrique,45,4,normal,transfermarkt
+202425-0335,Al-Shorta,Abdoul Madjid Moumouni,11,,normal,transfermarkt
+202425-0335,Al-Shorta,Mahmoud Al-Mawas,27,,normal,transfermarkt
+202425-0335,Al-Shorta,Ayoub Mouddane,42,,normal,transfermarkt
+202425-0335,Duhok,Peter Gwargis,90,5,penalti,transfermarkt
+202425-0338,Diyala,Aymen Sfaxi,44,,penalti,transfermarkt
+202425-0338,Duhok,Siyaband Ageed,83,,normal,transfermarkt
+202425-0338,Diyala,Ali Al-Sajjad,89,,normal,transfermarkt
+202425-0339,Naft Maysan,Alaa Saad,13,,penalti,transfermarkt
+202425-0339,Naft Maysan,Okiki Afolabi,40,,normal,transfermarkt
+202425-0340,Al-Karma,Alaa Al-Dali,31,,penalti,transfermarkt
+202425-0340,Al-Karma,Mohammed Adnan,90,,normal,transfermarkt
+202425-0341,Duhok,Moisés Lucas,31,,normal,transfermarkt
+202425-0341,Al-Najaf,Mohammed Qasim,65,,normal,transfermarkt
+202425-0342,Diyala,Aymen Sfaxi,45,5,normal,transfermarkt
+202425-0342,Diyala,Collins Opare,48,,normal,transfermarkt
+202425-0343,Naft Al-Basra,Ismaïl Ouro-Agoro,10,,normal,transfermarkt
+202425-0343,Zakho,Nasser Mohammedoh,30,,penalti,transfermarkt
+202425-0343,Zakho,Yousef Al-Alousi,71,,normal,transfermarkt
+202425-0344,Newroz,Marwan Hussein,45,3,normal,transfermarkt
+202425-0345,Al-Hudood,Dennis Antwi,43,,penalti,transfermarkt
+202425-0345,Al-Hudood,Atheer Salih,77,,normal,transfermarkt
+202425-0345,Al-Kahrabaa,Wakaa Rammdan,84,,penalti,transfermarkt
+202425-0346,Al-Qasim,Mohammed Kofi,26,,normal,transfermarkt
+202425-0346,Al-Qasim,Saif Rasheed Hameed,28,,normal,transfermarkt
+202425-0346,Al-Zawraa,Mamadou Soro,50,,normal,transfermarkt
+202425-0347,Al-Shorta,Sajad Jassim,45,2,penalti,transfermarkt
+202425-0347,Al-Shorta,Mahmoud Al-Mawas,70,,normal,transfermarkt
+202425-0347,Al-Shorta,Ayoub Ben Mcharek,79,,normal,transfermarkt
+202425-0347,Al-Shorta,Ayoub Ben Mcharek,86,,normal,transfermarkt
+202425-0348,Al-Talaba,Louaï Al-Ani,45,6,penalti,transfermarkt
+202425-0348,Al-Quwa Al-Jawiya,Saad Abdulameer,58,,penalti,transfermarkt
+202425-0349,Duhok,Ibrahim Ghazi,31,,penalti,transfermarkt
+202425-0349,Al-Minaa,Alaa Abdulzahra,42,,normal,transfermarkt
+202425-0350,Al-Hudood,Romuald Dacosta,87,,normal,transfermarkt
+202425-0352,Newroz,Gathouch Panom,89,,normal,transfermarkt
+202425-0353,Diyala,Aymen Sfaxi,76,,penalti,transfermarkt
+202425-0354,Erbil,Halo Fayaq,19,,normal,transfermarkt
+202425-0354,Erbil,Mustafa Qabeel,50,,penalti,transfermarkt
+202425-0354,Al-Quwa Al-Jawiya,Essam Al-Subhi,64,,normal,transfermarkt
+202425-0356,Al-Zawraa,Murad Mohammed,14,,normal,transfermarkt
+202425-0356,Al-Karkh,Ifeanyi Eze,20,,normal,transfermarkt
+202425-0356,Al-Karkh,Mushab Jamal,87,,normal,transfermarkt
+202425-0357,Al-Shorta,Ahmed Yahya,35,,normal,transfermarkt
+202425-0357,Naft Al-Basra,Hassan Dakhel,47,,normal,transfermarkt
+202425-0357,Al-Shorta,Mohanad Ali,58,,normal,transfermarkt
+202425-0357,Al-Shorta,Mahmoud Al-Mawas,79,,normal,transfermarkt
+202425-0358,Al-Karma,Youssouf Oumarou,64,,normal,transfermarkt
+202425-0359,Al-Minaa,Tuisila Kisinda,10,,normal,transfermarkt
+202425-0359,Al-Talaba,Louaï Al-Ani,19,,penalti,transfermarkt
+202425-0359,Al-Talaba,Louaï Al-Ani,40,,normal,transfermarkt
+202425-0359,Al-Talaba,Habib Oueslati,50,,normal,transfermarkt
+202425-0359,Al-Minaa,Mohanad Abdul-Rahim,78,,normal,transfermarkt
+202425-0360,Al-Shorta,Bassam Shakir,35,,normal,transfermarkt
+202425-0360,Al-Shorta,Mohammed Dawood Yaseen,45,3,normal,transfermarkt
+202425-0360,Al-Hudood,Saif Kareem Abd-Ridha,48,,normal,transfermarkt
+202425-0360,Al-Shorta,Lucas Esquerdinha,82,,normal,transfermarkt
+202425-0361,Erbil,Mustafa Qabeel,50,,penalti,transfermarkt
+202425-0361,Duhok,Karim Darwiche,71,,normal,transfermarkt
+202425-0361,Erbil,Halo Fayaq,90,12,penalti,transfermarkt
+202425-0362,Al-Zawraa,Ibrahim Tomiwa,20,,penalti,transfermarkt
+202425-0362,Al-Minaa,Alaa Abdulzahra,23,,normal,transfermarkt
+202425-0362,Al-Zawraa,Murad Mohammed,49,,normal,transfermarkt
+202425-0363,Diyala,Alaa Muhaisn,22,,normal,transfermarkt
+202425-0363,Naft Al-Basra,Aristote Zeke Omwele,58,,normal,transfermarkt
+202425-0363,Naft Al-Basra,Ismaïl Ouro-Agoro,62,,normal,transfermarkt
+202425-0363,Diyala,Mohammed Jaffal,81,,penalti,transfermarkt
+202425-0364,Karbalaa,Hassan Hamza,3,,normal,transfermarkt
+202425-0364,Al-Naft,Sami Hien,11,,normal,transfermarkt
+202425-0364,Karbalaa,Mushtaq Talib,14,,normal,transfermarkt
+202425-0364,Al-Naft,Husam Jadallah Khalaf,72,,normal,transfermarkt
+202425-0364,Al-Naft,Ahmed Sabri,85,,normal,transfermarkt
+202425-0364,Al-Naft,Waleed Kareem,90,4,normal,transfermarkt
+202425-0365,Naft Maysan,Ali Lateef Raheem,2,,normal,transfermarkt
+202425-0365,Naft Maysan,Ali Lateef Raheem,23,,normal,transfermarkt
+202425-0365,Naft Maysan,Daouda Diémé,26,,normal,transfermarkt
+202425-0365,Al-Najaf,Iyayi Atiemwen,67,,normal,transfermarkt
+202425-0366,Al-Kahrabaa,Mueen Ahmed,52,,normal,transfermarkt
+202425-0366,Al-Kahrabaa,Wakaa Rammdan,66,,penalti,transfermarkt
+202425-0366,Al-Kahrabaa,Amoori Faisal,68,,normal,transfermarkt
+202425-0366,Al-Karma,Youssouf Oumarou,74,,normal,transfermarkt
+202425-0366,Al-Kahrabaa,Mohamed Soueïd,83,,normal,transfermarkt
+202425-0367,Zakho,Ahmed Yasin,33,,normal,transfermarkt
+202425-0367,Zakho,Ahmed Yasin,77,,normal,transfermarkt
+202425-0368,Al-Talaba,Ghaith Maaroufi,88,,normal,transfermarkt
+202425-0369,Erbil,Rawa Yousif,4,,normal,transfermarkt
+202425-0369,Al-Karkh,Omar Noori,42,,normal,transfermarkt
+202425-0369,Al-Karkh,Ifeanyi Eze,78,,normal,transfermarkt
+202425-0369,Al-Karkh,Ifeanyi Eze,84,,normal,transfermarkt
+202425-0370,Duhok,Hassan Emad,9,,normal,transfermarkt
+202425-0370,Newroz,Aso Rostam,33,,normal,transfermarkt
+202425-0370,Newroz,Gathouch Panom,73,,normal,transfermarkt
+202425-0370,Newroz,Marwan Hussein,87,,normal,transfermarkt
+202425-0370,Newroz,Alaeddine Dridi,90,1,normal,transfermarkt
+202425-0372,Al-Shorta,Mahmoud Al-Mawas,16,,penalti,transfermarkt
+202425-0372,Al-Shorta,Mohammed Dawood Yaseen,73,,normal,transfermarkt
+202425-0372,Al-Qasim,Haider Abd Al-Rahim,87,,normal,transfermarkt
+202425-0372,Al-Qasim,Hussain Abdulwahid Khalaf,90,8,normal,transfermarkt
+202425-0373,Al-Naft,Ahmed Sabri,23,,penalti,transfermarkt
+202425-0373,Al-Naft,Ahmed Sabri,49,,normal,transfermarkt
+202425-0373,Al-Zawraa,Hasan Abdulkareem,55,,normal,transfermarkt
+202425-0374,Al-Minaa,Mujtaba Ali,41,,normal,transfermarkt
+202425-0374,Al-Minaa,Mohanad Abdul-Rahim,68,,normal,transfermarkt
+202425-0374,Al-Minaa,Karrar Jaafer,79,,normal,transfermarkt
+202425-0375,Duhok,Marlon Santos,4,,normal,transfermarkt
+202425-0375,Al-Karkh,Benjamin Okoronkwo,15,,normal,transfermarkt
+202425-0375,Duhok,Pashang Abdulla,39,,normal,transfermarkt
+202425-0375,Duhok,Pashang Abdulla,48,,normal,transfermarkt
+202425-0375,Duhok,Karim Darwiche,58,,normal,transfermarkt
+202425-0375,Al-Karkh,Ifeanyi Eze,84,,normal,transfermarkt
+202425-0376,Al-Kahrabaa,Amoori Faisal,35,,normal,transfermarkt
+202425-0376,Newroz,Ibrahim Mohammed,60,,normal,transfermarkt
+202425-0377,Al-Quwa Al-Jawiya,Essam Al-Subhi,2,,normal,transfermarkt
+202425-0377,Al-Quwa Al-Jawiya,Mohammed Sami,17,,normal,transfermarkt
+202425-0377,Al-Quwa Al-Jawiya,Mohammed Jawad,20,,normal,transfermarkt
+202425-0377,Naft Maysan,Alaa Saad,39,,penalti,transfermarkt
+202425-0377,Al-Quwa Al-Jawiya,Ali Akbar Taher,58,,normal,transfermarkt
+202425-0377,Naft Maysan,Daouda Diémé,80,,normal,transfermarkt
+202425-0378,Al-Najaf,Karrar Saad,26,,contra,transfermarkt
+202425-0378,Al-Najaf,Iyayi Atiemwen,80,,normal,transfermarkt
+202425-0379,Al-Hudood,Muhaiman Salim,10,,normal,transfermarkt
+202425-0379,Al-Hudood,Shirwan Kurdistan,13,,normal,transfermarkt
+202425-0379,Al-Hudood,Shirwan Kurdistan,28,,normal,transfermarkt
+202425-0379,Karbalaa,Mustafa Radhi,76,,penalti,transfermarkt
+202425-0379,Karbalaa,Aws Mohammed,80,,normal,transfermarkt
+202425-0380,Naft Al-Basra,Qasim Mohammed Khalif,9,,penalti,transfermarkt
+202425-0380,Naft Al-Basra,Qasim Mohammed Khalif,16,,normal,transfermarkt
+202425-0380,Erbil,Gielan Luqman,20,,normal,transfermarkt
+202425-0380,Erbil,Safin Mansor,45,,penalti,transfermarkt
+202425-0380,Erbil,Moaid Safaa,51,,normal,transfermarkt
+202425-0380,Naft Al-Basra,Karrar Jomaa Jabbar,90,,normal,transfermarkt
+202425-0380,Naft Al-Basra,Ismaïl Ouro-Agoro,90,6,penalti,transfermarkt
+202526-0001,Diyala,Wakaa Rammdan,67,,normal,transfermarkt
+202526-0001,Amanat Baghdad,Thameur Salhi,80,,contra,transfermarkt
+202526-0001,Diyala,Aymen Mahmoud,84,,normal,transfermarkt
+202526-0002,Al-Talaba,Zaid Ismail,21,,normal,transfermarkt
+202526-0003,Newroz,Gaëtan Laura,5,,normal,transfermarkt
+202526-0003,Al-Kahrabaa,Lucas Esquerdinha,80,,penalti,transfermarkt
+202526-0003,Newroz,Mohammed Ridha Jalil,88,,normal,transfermarkt
+202526-0003,Newroz,Aso Rostam,90,6,penalti,transfermarkt
+202526-0003,Al-Kahrabaa,Muntadher Rahim,90,7,normal,transfermarkt
+202526-0004,Al-Minaa,Iyayi Atiemwen,7,,normal,transfermarkt
+202526-0004,Al-Minaa,Reda Majji,60,,normal,transfermarkt
+202526-0004,Al-Minaa,Iyayi Atiemwen,65,,normal,transfermarkt
+202526-0004,Naft Maysan,Daouda Diémé,85,,penalti,transfermarkt
+202526-0005,Al-Naft,Saif Kareem Abd-Ridha,28,,normal,transfermarkt
+202526-0005,Al-Naft,Ahmed Khaled,45,3,penalti,transfermarkt
+202526-0005,Al-Naft,Husam Jadallah Khalaf,51,,normal,transfermarkt
+202526-0006,Al-Karma,Louaï Al-Ani,3,,normal,transfermarkt
+202526-0007,Al-Gharraf,Austin Amutu,49,,normal,transfermarkt
+202526-0008,Al-Najaf,Ridha Fadhil,5,,normal,transfermarkt
+202526-0008,Erbil,Sherzod Temirov,14,,normal,transfermarkt
+202526-0008,Al-Najaf,Ahmed Zero,42,,contra,transfermarkt
+202526-0008,Erbil,Mustafa Qabeel,47,,normal,transfermarkt
+202526-0008,Erbil,Sherzod Temirov,76,,penalti,transfermarkt
+202526-0009,Al-Quwa Al-Jawiya,Al-Hareth Hatam,30,,normal,transfermarkt
+202526-0010,Diyala,Thameur Salhi,34,,normal,transfermarkt
+202526-0011,Al-Quwa Al-Jawiya,Al-Hareth Hatam,48,,normal,transfermarkt
+202526-0011,Zakho,Amjad Attwan,65,,normal,transfermarkt
+202526-0011,Zakho,Nasser Mohammedoh,76,,normal,transfermarkt
+202526-0013,Al-Karkh,Mohammed Kofi,73,,normal,transfermarkt
+202526-0013,Al-Qasim,Haider Abd Al-Rahim,80,,penalti,transfermarkt
+202526-0013,Al-Karkh,Younis Ghani,90,,normal,transfermarkt
+202526-0014,Erbil,Mustafa Qabeel,24,,normal,transfermarkt
+202526-0014,Erbil,Mustafa Qabeel,35,,normal,transfermarkt
+202526-0014,Erbil,Sherzod Temirov,59,,normal,transfermarkt
+202526-0014,Al-Minaa,Abbas Yas,81,,penalti,transfermarkt
+202526-0015,Al-Naft,Sattar Yasin,41,,normal,transfermarkt
+202526-0015,Al-Karma,Ali Olwan,82,,penalti,transfermarkt
+202526-0015,Al-Karma,Ali Olwan,89,,normal,transfermarkt
+202526-0016,Al-Mosul,Roche Foning,41,,normal,transfermarkt
+202526-0016,Al-Mosul,Bashiru Umar,50,,normal,transfermarkt
+202526-0016,Al-Mosul,Alaa Al-Dali,89,,penalti,transfermarkt
+202526-0017,Al-Shorta,Mahmoud Al-Mawas,9,,normal,transfermarkt
+202526-0017,Al-Shorta,Mahmoud Al-Mawas,40,,normal,transfermarkt
+202526-0018,Al-Gharraf,Kingsley Fidelis Kuku,20,,penalti,transfermarkt
+202526-0018,Al-Gharraf,Austin Amutu,34,,normal,transfermarkt
+202526-0018,Al-Kahrabaa,Isaac Mensah,45,2,normal,transfermarkt
+202526-0018,Al-Gharraf,Kingsley Fidelis Kuku,58,,normal,transfermarkt
+202526-0019,Al-Zawraa,Kadhim Raad,29,,normal,transfermarkt
+202526-0019,Al-Talaba,Karim Aribi,65,,normal,transfermarkt
+202526-0020,Diyala,Wakaa Rammdan,1,,normal,transfermarkt
+202526-0020,Diyala,Wakaa Rammdan,63,,normal,transfermarkt
+202526-0020,Zakho,Mohammed Ali Abbood,66,,normal,transfermarkt
+202526-0021,Newroz,Gaëtan Laura,3,,normal,transfermarkt
+202526-0021,Al-Shorta,Mustafa Saadoon,34,,normal,transfermarkt
+202526-0021,Al-Shorta,Dominique Mendy,39,,normal,transfermarkt
+202526-0021,Newroz,Aso Rostam,50,,normal,transfermarkt
+202526-0021,Al-Shorta,Mahmoud Al-Mawas,72,,penalti,transfermarkt
+202526-0022,Al-Gharraf,Haider Hussein,90,4,penalti,transfermarkt
+202526-0023,Amanat Baghdad,Pneu Flávio,79,,normal,transfermarkt
+202526-0024,Al-Mosul,Roche Foning,51,,normal,transfermarkt
+202526-0024,Al-Najaf,Nassim Sioud,76,,normal,transfermarkt
+202526-0024,Al-Mosul,Alaa Al-Dali,90,2,normal,transfermarkt
+202526-0026,Al-Quwa Al-Jawiya,Al-Hareth Hatam,5,,normal,transfermarkt
+202526-0028,Al-Karkh,Younus Hammood,12,,normal,transfermarkt
+202526-0028,Duhok,Karim Darwiche,56,,normal,transfermarkt
+202526-0028,Duhok,Léo Costa,67,,normal,transfermarkt
+202526-0028,Al-Karkh,Mohammed Kofi,79,,normal,transfermarkt
+202526-0028,Al-Karkh,Younis Ghani,90,15,normal,transfermarkt
+202526-0029,Al-Karkh,Mohammed Kofi,25,,normal,transfermarkt
+202526-0029,Al-Naft,Ahmed Khaled,44,,penalti,transfermarkt
+202526-0029,Al-Naft,Sadat Mohammed,45,3,normal,transfermarkt
+202526-0029,Al-Karkh,Mohammed Kofi,51,,normal,transfermarkt
+202526-0030,Erbil,Sherzod Temirov,26,,normal,transfermarkt
+202526-0030,Al-Karma,Moamel Abdulridha,44,,normal,transfermarkt
+202526-0030,Erbil,Mootez Zaddem,45,1,normal,transfermarkt
+202526-0031,Al-Talaba,Saif Rasheed Hameed,24,,normal,transfermarkt
+202526-0031,Al-Talaba,Simon Msuva,67,,penalti,transfermarkt
+202526-0031,Duhok,Karim Darwiche,69,,normal,transfermarkt
+202526-0033,Al-Shorta,Ahmed Yahya,90,4,normal,transfermarkt
+202526-0034,Zakho,Echeta Ugonna Deputy,3,,normal,transfermarkt
+202526-0034,Zakho,Sherko Karim,23,,normal,transfermarkt
+202526-0034,Zakho,Kristijan Tojcic,44,,contra,transfermarkt
+202526-0034,Zakho,Amjad Attwan,46,,normal,transfermarkt
+202526-0035,Amanat Baghdad,Soualio Dabila Ouattara,4,,contra,transfermarkt
+202526-0035,Amanat Baghdad,Kamal El Keraa,13,,normal,transfermarkt
+202526-0035,Naft Maysan,Alaa Saad,18,,penalti,transfermarkt
+202526-0035,Amanat Baghdad,Kamal El Keraa,43,,normal,transfermarkt
+202526-0035,Amanat Baghdad,Zidane Abdul Jabbar,49,,normal,transfermarkt
+202526-0036,Al-Minaa,Muslim Mousa,6,,normal,transfermarkt
+202526-0036,Al-Minaa,Mohanad Abdul-Rahim,18,,normal,transfermarkt
+202526-0036,Al-Minaa,Ahamad Azzawi,26,,normal,transfermarkt
+202526-0036,Al-Minaa,Mohanad Abdul-Rahim,46,,normal,transfermarkt
+202526-0036,Al-Najaf,Gathouch Panom,90,1,normal,transfermarkt
+202526-0036,Al-Najaf,Nassim Sioud,90,5,normal,transfermarkt
+202526-0037,Al-Quwa Al-Jawiya,Mohammed Jawad,6,,penalti,transfermarkt
+202526-0037,Al-Quwa Al-Jawiya,Haythem Jouini,62,,normal,transfermarkt
+202526-0038,Erbil,Sherzod Temirov,25,,normal,transfermarkt
+202526-0039,Al-Karma,Youssouf Oumarou,21,,normal,transfermarkt
+202526-0039,Al-Karma,Ahmed Maknzi,45,6,normal,transfermarkt
+202526-0039,Al-Karma,Ahmed Maknzi,52,,normal,transfermarkt
+202526-0039,Al-Karma,Ali Olwan,64,,normal,transfermarkt
+202526-0040,Duhok,Peter Gwargis,32,,normal,transfermarkt
+202526-0040,Duhok,Peter Gwargis,55,,normal,transfermarkt
+202526-0041,Al-Quwa Al-Jawiya,Mohammed Jawad,44,,normal,transfermarkt
+202526-0041,Al-Gharraf,Anes Al-Maari,48,,normal,transfermarkt
+202526-0043,Al-Naft,Waleed Kareem,45,,normal,transfermarkt
+202526-0043,Al-Naft,Waleed Kareem,52,,normal,transfermarkt
+202526-0043,Al-Naft,Amadou Moutari,57,,normal,transfermarkt
+202526-0044,Zakho,Yousef Al-Alousi,31,,normal,transfermarkt
+202526-0045,Al-Najaf,Ridha Fadhil,80,,normal,transfermarkt
+202526-0046,Al-Karkh,Younus Hammood,32,,normal,transfermarkt
+202526-0046,Naft Maysan,Hussein Talib,58,,normal,transfermarkt
+202526-0046,Al-Karkh,Younus Hammood,63,,normal,transfermarkt
+202526-0047,Al-Zawraa,Nizar Al-Rashdan,4,,normal,transfermarkt
+202526-0047,Al-Zawraa,Ibrahim Tomiwa,30,,normal,transfermarkt
+202526-0048,Al-Shorta,Bassam Shakir,20,,normal,transfermarkt
+202526-0049,Erbil,Ognjen Mrsic,81,,contra,transfermarkt
+202526-0051,Al-Najaf,Idrissa Niang,50,,normal,transfermarkt
+202526-0053,Al-Quwa Al-Jawiya,Saad Abdulameer,15,,normal,transfermarkt
+202526-0053,Al-Quwa Al-Jawiya,Al-Hareth Hatam,17,,normal,transfermarkt
+202526-0053,Diyala,Collins Opare,22,,normal,transfermarkt
+202526-0054,Al-Minaa,Ahamad Azzawi,23,,normal,transfermarkt
+202526-0054,Al-Minaa,Ahamad Azzawi,64,,normal,transfermarkt
+202526-0055,Al-Talaba,Mohammed Mezher,38,,normal,transfermarkt
+202526-0055,Al-Talaba,Saif Rasheed Hameed,77,,normal,transfermarkt
+202526-0055,Naft Maysan,Daouda Diémé,81,,normal,transfermarkt
+202526-0056,Al-Zawraa,Hasan Abdulkareem,22,,normal,transfermarkt
+202526-0056,Al-Zawraa,Mahdi Al-Humaidan,35,,normal,transfermarkt
+202526-0056,Al-Zawraa,Mahdi Al-Humaidan,58,,normal,transfermarkt
+202526-0056,Al-Mosul,Roche Foning,60,,normal,transfermarkt
+202526-0057,Al-Karkh,Mohammed Kofi,34,,normal,transfermarkt
+202526-0057,Al-Kahrabaa,Isaac Mensah,60,,penalti,transfermarkt
+202526-0058,Al-Shorta,Leonel Ateba,28,,normal,transfermarkt
+202526-0058,Al-Shorta,Leonel Ateba,75,,normal,transfermarkt
+202526-0058,Al-Shorta,Leonel Ateba,85,,normal,transfermarkt
+202526-0059,Al-Zawraa,Hasan Abdulkareem,63,,penalti,transfermarkt
+202526-0059,Newroz,Rawa Yousif,66,,normal,transfermarkt
+202526-0059,Al-Zawraa,Hasan Abdulkareem,74,,normal,transfermarkt
+202526-0060,Duhok,Muntadher Mohammed,38,,normal,transfermarkt
+202526-0060,Naft Maysan,Hussein Talib,54,,normal,transfermarkt
+202526-0060,Naft Maysan,Alaa Saad,79,,normal,transfermarkt
+202526-0060,Duhok,Peter Gwargis,90,8,penalti,transfermarkt
+202526-0061,Al-Naft,Waleed Kareem,38,,normal,transfermarkt
+202526-0061,Al-Mosul,Alaa Al-Dali,70,,penalti,transfermarkt
+202526-0061,Al-Mosul,Alaa Al-Dali,75,,normal,transfermarkt
+202526-0062,Al-Karma,Moamel Abdulridha,20,,normal,transfermarkt
+202526-0062,Al-Karma,Aymen Hussein,90,3,penalti,transfermarkt
+202526-0063,Al-Kahrabaa,Ismael Kouakou,35,,penalti,transfermarkt
+202526-0063,Diyala,Ibrahim Moussa Harouna,79,,normal,transfermarkt
+202526-0063,Diyala,Wakaa Rammdan,90,1,normal,transfermarkt
+202526-0064,Al-Quwa Al-Jawiya,Mohammed Jawad,11,,normal,transfermarkt
+202526-0064,Al-Quwa Al-Jawiya,Mohannad Abu Taha,48,,normal,transfermarkt
+202526-0065,Erbil,Sherzod Temirov,37,,normal,transfermarkt
+202526-0065,Al-Gharraf,Kingsley Fidelis Kuku,41,,normal,transfermarkt
+202526-0065,Erbil,Sherzod Temirov,90,7,penalti,transfermarkt
+202526-0066,Al-Talaba,Muntadher Adel Namma,8,,normal,transfermarkt
+202526-0066,Amanat Baghdad,Jabar Kareem,30,,penalti,transfermarkt
+202526-0066,Amanat Baghdad,Pneu Flávio,50,,normal,transfermarkt
+202526-0067,Zakho,Mohammed Ali Abbood,36,,normal,transfermarkt
+202526-0068,Al-Mosul,Roche Foning,39,,normal,transfermarkt
+202526-0068,Naft Maysan,Daouda Diémé,45,3,normal,transfermarkt
+202526-0069,Al-Karkh,Hassan Ali Barhi,40,,normal,transfermarkt
+202526-0070,Amanat Baghdad,Jabar Kareem,74,,normal,transfermarkt
+202526-0071,Diyala,Ayad Abd,7,,normal,transfermarkt
+202526-0071,Erbil,Sherzod Temirov,68,,penalti,transfermarkt
+202526-0074,Duhok,Bouly Junior Sambou,11,,normal,transfermarkt
+202526-0075,Al-Talaba,Habib Oueslati,62,,normal,transfermarkt
+202526-0077,Al-Zawraa,Haydeer Abdulkareem,38,,normal,transfermarkt
+202526-0077,Al-Zawraa,Haydeer Abdulkareem,80,,normal,transfermarkt
+202526-0078,Diyala,Aymen Mahmoud,26,,normal,transfermarkt
+202526-0078,Diyala,Aymen Sfaxi,36,,normal,transfermarkt
+202526-0078,Diyala,Ayad Abd,45,1,normal,transfermarkt
+202526-0079,Duhok,Peter Gwargis,8,,normal,transfermarkt
+202526-0079,Duhok,Peter Gwargis,33,,normal,transfermarkt
+202526-0080,Amanat Baghdad,Bakhtiyor Kosimov,8,,normal,transfermarkt
+202526-0080,Al-Shorta,Hussein Ali,34,,normal,transfermarkt
+202526-0080,Amanat Baghdad,Bakhtiyor Kosimov,52,,normal,transfermarkt
+202526-0081,Erbil,Sherzod Temirov,55,,normal,transfermarkt
+202526-0082,Zakho,Echeta Ugonna Deputy,10,,normal,transfermarkt
+202526-0082,Al-Karkh,Younus Hammood,69,,normal,transfermarkt
+202526-0084,Al-Karma,Youssouf Oumarou,56,,normal,transfermarkt
+202526-0086,Al-Minaa,Mohanad Abdul-Rahim,11,,normal,transfermarkt
+202526-0086,Newroz,Marwan Hussein,90,,normal,transfermarkt
+202526-0087,Al-Zawraa,Hasan Abdulkareem,41,,normal,transfermarkt
+202526-0088,Al-Karkh,Ali Qasim Yousef,17,,penalti,transfermarkt
+202526-0088,Al-Karkh,Mohammed Kofi,25,,penalti,transfermarkt
+202526-0088,Al-Mosul,Alaa Al-Dali,29,,penalti,transfermarkt
+202526-0088,Al-Mosul,Samer Muhsen,31,,normal,transfermarkt
+202526-0090,Al-Talaba,Masies Artien,10,,normal,transfermarkt
+202526-0090,Al-Talaba,Darío Pazmiño,51,,penalti,transfermarkt
+202526-0090,Al-Talaba,Hussein Amer Ojaimi,58,,normal,transfermarkt
+202526-0091,Duhok,Peter Gwargis,67,,normal,transfermarkt
+202526-0092,Al-Shorta,Mohammed Dawood Yaseen,9,,normal,transfermarkt
+202526-0093,Al-Kahrabaa,Nihad Muhammad,13,,normal,transfermarkt
+202526-0093,Al-Minaa,Abbas Yas,90,10,normal,transfermarkt
+202526-0093,Al-Kahrabaa,Hussein Naaim,90,12,normal,transfermarkt
+202526-0094,Naft Maysan,Daouda Diémé,3,,normal,transfermarkt
+202526-0094,Diyala,Thameur Salhi,90,5,normal,transfermarkt
+202526-0095,Newroz,Mohammed Dlawar,20,,normal,transfermarkt
+202526-0095,Newroz,Cláudio Maradona,73,,normal,transfermarkt
+202526-0096,Al-Karma,Ali Olwan,67,,penalti,transfermarkt
+202526-0096,Al-Karma,Jameel Al-Yahmadi,76,,normal,transfermarkt
+202526-0098,Al-Qasim,Mohammed Ali Attiya,4,,normal,transfermarkt
+202526-0098,Al-Shorta,Mahmoud Al-Mawas,10,,normal,transfermarkt
+202526-0098,Al-Shorta,Ahmed Farhan,45,1,normal,transfermarkt
+202526-0098,Al-Shorta,Leonel Ateba,65,,normal,transfermarkt
+202526-0098,Al-Shorta,Leonel Ateba,69,,normal,transfermarkt
+202526-0098,Al-Shorta,Dominique Mendy,72,,normal,transfermarkt
+202526-0098,Al-Shorta,Ahmed Farhan,88,,normal,transfermarkt
+202526-0098,Al-Shorta,Shareef Abdulkadhim,90,2,normal,transfermarkt
+202526-0099,Erbil,Sherzod Temirov,22,,normal,transfermarkt
+202526-0099,Erbil,Sherzod Temirov,62,,normal,transfermarkt
+202526-0100,Zakho,Echeta Ugonna Deputy,40,,normal,transfermarkt
+202526-0100,Amanat Baghdad,Ayman Arzaij,73,,normal,transfermarkt
+202526-0100,Amanat Baghdad,Milad Falah,89,,normal,transfermarkt
+202526-0100,Zakho,Amjad Attwan,90,9,penalti,transfermarkt
+202526-0101,Duhok,Bouly Junior Sambou,16,,normal,transfermarkt
+202526-0102,Al-Zawraa,Kadhim Raad,5,,normal,transfermarkt
+202526-0102,Naft Maysan,Alaa Saad,40,,penalti,transfermarkt
+202526-0102,Al-Zawraa,Ibrahim Tomiwa,52,,normal,transfermarkt
+202526-0102,Naft Maysan,Faqar Abd,70,,normal,transfermarkt
+202526-0103,Diyala,Aymen Sfaxi,12,,normal,transfermarkt
+202526-0103,Al-Naft,Waleed Kareem,25,,normal,transfermarkt
+202526-0103,Al-Naft,Husam Jadallah Khalaf,52,,normal,transfermarkt
+202526-0104,Al-Quwa Al-Jawiya,Haythem Jouini,66,,normal,transfermarkt
+202526-0105,Al-Karkh,Younus Hammood,66,,normal,transfermarkt
+202526-0105,Al-Karkh,Mushab Jamal,72,,normal,transfermarkt
+202526-0106,Newroz,Cláudio Maradona,90,,normal,transfermarkt
+202526-0107,Al-Talaba,Muntadher Adel Namma,60,,normal,transfermarkt
+202526-0107,Al-Talaba,Habib Oueslati,72,,normal,transfermarkt
+202526-0108,Al-Zawraa,Hasan Abdulkareem,80,,penalti,transfermarkt
+202526-0108,Diyala,Thameur Salhi,81,,normal,transfermarkt
+202526-0109,Al-Shorta,Shareef Abdulkadhim,21,,normal,transfermarkt
+202526-0109,Al-Shorta,Atheer Salih,54,,normal,transfermarkt
+202526-0109,Al-Shorta,Bassam Shakir,86,,normal,transfermarkt
+202526-0110,Al-Quwa Al-Jawiya,Daniel Ajibola,25,,normal,transfermarkt
+202526-0110,Al-Quwa Al-Jawiya,Saad Abdulameer,88,,normal,transfermarkt
+202526-0111,Al-Karma,Moamel Abdulridha,43,,normal,transfermarkt
+202526-0112,Erbil,Mustafa Qabeel,48,,normal,transfermarkt
+202526-0112,Duhok,Youssef Ben Souda,86,,normal,transfermarkt
+202526-0112,Erbil,Gielan Luqman,89,,normal,transfermarkt
+202526-0113,Al-Talaba,Zaid Ismail,81,,normal,transfermarkt
+202526-0114,Al-Gharraf,Kingsley Fidelis Kuku,54,,normal,transfermarkt
+202526-0114,Al-Gharraf,Kingsley Fidelis Kuku,61,,penalti,transfermarkt
+202526-0115,Zakho,Orinho,8,,normal,transfermarkt
+202526-0115,Zakho,Echeta Ugonna Deputy,45,,normal,transfermarkt
+202526-0115,Zakho,Echeta Ugonna Deputy,87,,normal,transfermarkt
+202526-0116,Al-Karkh,Younus Hammood,42,,normal,transfermarkt
+202526-0116,Al-Karkh,Younus Hammood,88,,penalti,transfermarkt
+202526-0117,Naft Maysan,Alaa Saad,10,,normal,transfermarkt
+202526-0117,Al-Najaf,Ridha Fadhil,21,,normal,transfermarkt
+202526-0117,Al-Najaf,Nassim Sioud,38,,normal,transfermarkt
+202526-0117,Naft Maysan,Alaa Saad,54,,normal,transfermarkt
+202526-0117,Naft Maysan,Daouda Diémé,74,,normal,transfermarkt
+202526-0117,Naft Maysan,Daouda Diémé,90,4,normal,transfermarkt
+202526-0118,Al-Zawraa,Murad Mohammed,68,,normal,transfermarkt
+202526-0119,Al-Quwa Al-Jawiya,Essam Al-Subhi,24,,normal,transfermarkt
+202526-0119,Al-Shorta,Mahmoud Al-Mawas,81,,normal,transfermarkt
+202526-0120,Duhok,André Al-Sanati,90,5,normal,transfermarkt
+202526-0121,Zakho,Amjad Attwan,33,,normal,transfermarkt
+202526-0121,Zakho,Hady Saleh Karim,49,,normal,transfermarkt
+202526-0122,Newroz,Mohammed Ridha Jalil,68,,normal,transfermarkt
+202526-0122,Newroz,Marwan Hussein,72,,normal,transfermarkt
+202526-0122,Newroz,Marwan Hussein,85,,normal,transfermarkt
+202526-0123,Al-Karkh,Mujtaba Saleh,71,,normal,transfermarkt
+202526-0123,Amanat Baghdad,Jabar Kareem,90,10,penalti,transfermarkt
+202526-0124,Al-Karma,Ali Olwan,1,,normal,transfermarkt
+202526-0124,Al-Mosul,Alaa Al-Dali,7,,normal,transfermarkt
+202526-0124,Al-Karma,Ahmed Maknzi,31,,penalti,transfermarkt
+202526-0124,Al-Karma,Halo Fayaq,44,,normal,transfermarkt
+202526-0125,Al-Gharraf,Kingsley Fidelis Kuku,66,,normal,transfermarkt
+202526-0125,Al-Gharraf,Kingsley Fidelis Kuku,70,,normal,transfermarkt
+202526-0125,Al-Gharraf,Ahmed Hadhri,90,2,normal,transfermarkt
+202526-0126,Al-Naft,Ahmed Khaled,29,,penalti,transfermarkt
+202526-0127,Al-Minaa,Mohanad Abdul-Rahim,3,,normal,transfermarkt
+202526-0127,Al-Minaa,Tuisila Kisinda,10,,normal,transfermarkt
+202526-0127,Al-Talaba,Karrar Al-Mukhtar,41,,penalti,transfermarkt
+202526-0129,Al-Karkh,Younus Hammood,35,,normal,transfermarkt
+202526-0129,Al-Karkh,Younus Hammood,45,10,normal,transfermarkt
+202526-0129,Al-Karkh,Ali Qasim Yousef,54,,normal,transfermarkt
+202526-0130,Al-Gharraf,Ahmed Nadhim,38,,normal,transfermarkt
+202526-0130,Diyala,Ibrahima Tandia,73,,normal,transfermarkt
+202526-0131,Amanat Baghdad,Kamal El Keraa,47,,normal,transfermarkt
+202526-0131,Al-Karma,Lamin Samateh,48,,contra,transfermarkt
+202526-0131,Al-Karma,Abdul Faisal,58,,normal,transfermarkt
+202526-0132,Al-Zawraa,Hasan Abdulkareem,74,,normal,transfermarkt
+202526-0132,Al-Zawraa,Youssef Aziz,84,,normal,transfermarkt
+202526-0133,Naft Maysan,Christ Kouvouama,63,,normal,transfermarkt
+202526-0133,Al-Naft,Husam Jadallah Khalaf,77,,penalti,transfermarkt
+202526-0133,Naft Maysan,Faqar Abd,90,,normal,transfermarkt
+202526-0134,Al-Mosul,Alaa Al-Dali,60,,penalti,transfermarkt
+202526-0135,Al-Talaba,Karim Aribi,3,,normal,transfermarkt
+202526-0135,Al-Talaba,Simon Msuva,90,9,normal,transfermarkt
+202526-0136,Al-Minaa,Mohammed Nassif,32,,normal,transfermarkt
+202526-0136,Al-Shorta,Leonel Ateba,54,,normal,transfermarkt
+202526-0137,Zakho,Echeta Ugonna Deputy,29,,normal,transfermarkt
+202526-0137,Duhok,Khadim Rassoul,72,,normal,transfermarkt
+202526-0138,Al-Gharraf,Kingsley Fidelis Kuku,15,,penalti,transfermarkt
+202526-0138,Amanat Baghdad,Murodbek Bobojonov,56,,normal,transfermarkt
+202526-0138,Amanat Baghdad,Bakhtiyor Kosimov,83,,normal,transfermarkt
+202526-0138,Al-Gharraf,Kingsley Fidelis Kuku,88,,penalti,transfermarkt
+202526-0138,Al-Gharraf,Kingsley Fidelis Kuku,90,5,penalti,transfermarkt
+202526-0139,Diyala,Ibrahima Tandia,45,8,normal,transfermarkt
+202526-0139,Al-Talaba,Ali Yousif,76,,normal,transfermarkt
+202526-0140,Erbil,Sherzod Temirov,7,,normal,transfermarkt
+202526-0140,Al-Karkh,Hussein Zayad,30,,normal,transfermarkt
+202526-0141,Al-Najaf,Ridha Fadhil,1,,normal,transfermarkt
+202526-0141,Zakho,Osama Rashid,43,,normal,transfermarkt
+202526-0141,Zakho,Aso Rostam,49,,normal,transfermarkt
+202526-0142,Al-Shorta,Leonel Ateba,22,,normal,transfermarkt
+202526-0142,Al-Shorta,Mahmoud Al-Mawas,35,,normal,transfermarkt
+202526-0142,Naft Maysan,Ridha Mohammad,90,6,normal,transfermarkt
+202526-0143,Al-Karma,Omar Abd Mjbas,87,,normal,transfermarkt
+202526-0145,Al-Qasim,Elie Sou,28,,normal,transfermarkt
+202526-0145,Al-Mosul,Alaa Al-Dali,40,,penalti,transfermarkt
+202526-0145,Al-Mosul,Ibrahim Ghazi,45,1,normal,transfermarkt
+202526-0145,Al-Mosul,Alaa Al-Dali,66,,normal,transfermarkt
+202526-0145,Al-Qasim,Elie Sou,90,4,penalti,transfermarkt
+202526-0148,Newroz,Cláudio Maradona,42,,normal,transfermarkt
+202526-0148,Diyala,Ibrahima Tandia,79,,normal,transfermarkt
+202526-0148,Newroz,Neto Acará,90,9,normal,transfermarkt
+202526-0149,Al-Talaba,Zaid Ismail,7,,normal,transfermarkt
+202526-0149,Al-Gharraf,Kingsley Fidelis Kuku,45,5,penalti,transfermarkt
+202526-0149,Al-Talaba,Habib Oueslati,54,,normal,transfermarkt
+202526-0149,Al-Talaba,Saif Rasheed Hameed,60,,normal,transfermarkt
+202526-0150,Al-Karma,Tiago Leonço,31,,normal,transfermarkt
+202526-0150,Al-Karkh,Rasul Ahmed,83,,normal,transfermarkt
+202526-0151,Al-Shorta,Leonel Ateba,45,4,normal,transfermarkt
+202526-0151,Al-Najaf,Sajad Raad,70,,normal,transfermarkt
+202526-0151,Al-Shorta,Leonel Ateba,90,14,normal,transfermarkt
+202526-0152,Duhok,Peter Gwargis,30,,normal,transfermarkt
+202526-0152,Duhok,Karar Ali Hassan,76,,contra,transfermarkt
+202526-0152,Duhok,Peter Gwargis,88,,normal,transfermarkt
+202526-0153,Al-Quwa Al-Jawiya,Akram Raheem,31,,contra,transfermarkt
+202526-0154,Al-Kahrabaa,Austin Amutu,58,,normal,transfermarkt
+202526-0154,Al-Kahrabaa,Lucas Esquerdinha,90,3,normal,transfermarkt
+202526-0156,Al-Minaa,Mohammed Nassif,28,,normal,transfermarkt
+202526-0156,Zakho,Endri Cekici,65,,penalti,transfermarkt
+202526-0157,Al-Shorta,Leonel Ateba,48,,normal,transfermarkt
+202526-0158,Diyala,Chiheb Salhi,90,2,normal,transfermarkt
+202526-0159,Al-Naft,Waleed Kareem,13,,normal,transfermarkt
+202526-0159,Erbil,Harwan Al-Zubaidi,53,,normal,transfermarkt
+202526-0159,Erbil,Mustafa Qabeel,90,3,normal,transfermarkt
+202526-0159,Erbil,Sherzod Temirov,90,8,normal,transfermarkt
+202526-0160,Al-Zawraa,Ibrahim Tomiwa,47,,normal,transfermarkt
+202526-0160,Al-Zawraa,Brayan Riascos,49,,normal,transfermarkt
+202526-0160,Al-Zawraa,Hasan Abdulkareem,58,,normal,transfermarkt
+202526-0160,Al-Zawraa,Ibrahim Tomiwa,63,,normal,transfermarkt
+202526-0160,Zakho,Aliyu Adam,80,,normal,transfermarkt
+202526-0160,Zakho,Shivan Jameel,89,,normal,transfermarkt
+202526-0161,Al-Karma,Jameel Al-Yahmadi,3,,normal,transfermarkt
+202526-0161,Al-Talaba,Habib Oueslati,15,,normal,transfermarkt
+202526-0162,Al-Kahrabaa,Ahmed Ayyed,64,,normal,transfermarkt
+202526-0162,Duhok,Peter Gwargis,90,1,penalti,transfermarkt
+202526-0164,Newroz,Neto Acará,16,,normal,transfermarkt
+202526-0164,Newroz,Neto Acará,55,,normal,transfermarkt
+202526-0165,Al-Quwa Al-Jawiya,Mohammed Jawad,11,,normal,transfermarkt
+202526-0165,Al-Quwa Al-Jawiya,Mohammed Jawad,50,,normal,transfermarkt
+202526-0165,Naft Maysan,Faqar Abd,74,,normal,transfermarkt
+202526-0166,Newroz,Neto Acará,45,1,normal,transfermarkt
+202526-0166,Al-Quwa Al-Jawiya,Essam Al-Subhi,59,,penalti,transfermarkt
+202526-0166,Al-Quwa Al-Jawiya,Eid Al-Rasheedi,64,,normal,transfermarkt
+202526-0167,Al-Gharraf,Ahmed Hadhri,6,,normal,transfermarkt
+202526-0169,Al-Talaba,Masies Artien,15,,normal,transfermarkt
+202526-0169,Al-Talaba,Muntadher Adel Namma,86,,normal,transfermarkt
+202526-0170,Naft Maysan,Faqar Abd,80,,normal,transfermarkt
+202526-0170,Al-Qasim,Ali Kareem Hussein,88,,normal,transfermarkt
+202526-0170,Naft Maysan,Mohammad Salam,90,8,normal,transfermarkt
+202526-0171,Zakho,Orinho,87,,normal,transfermarkt
+202526-0172,Diyala,Aymen Sfaxi,46,,normal,transfermarkt
+202526-0172,Al-Karma,Ahmed Maknzi,72,,normal,transfermarkt
+202526-0173,Al-Najaf,Ibrahim Moussa Harouna,45,12,penalti,transfermarkt
+202526-0173,Al-Kahrabaa,Ahmed Ayyed,57,,normal,transfermarkt
+202526-0173,Al-Kahrabaa,Austin Amutu,73,,normal,transfermarkt
+202526-0174,Newroz,Ibrahim Mohammed,80,,normal,transfermarkt
+202526-0174,Newroz,Mohammed Ridha Jalil,90,6,normal,transfermarkt
+202526-0175,Al-Gharraf,Kingsley Fidelis Kuku,42,,normal,transfermarkt
+202526-0175,Al-Gharraf,Bechir Ghariani,45,1,normal,transfermarkt
+202526-0175,Duhok,Youssef Ben Souda,45,5,normal,transfermarkt
+202526-0175,Al-Gharraf,Kingsley Fidelis Kuku,66,,normal,transfermarkt
+202526-0175,Al-Gharraf,Bechir Ghariani,79,,normal,transfermarkt
+202526-0175,Duhok,Karim Darwiche,80,,normal,transfermarkt
+202526-0175,Duhok,Peter Gwargis,85,,normal,transfermarkt
+202526-0176,Al-Quwa Al-Jawiya,Essam Al-Subhi,5,,normal,transfermarkt
+202526-0176,Al-Quwa Al-Jawiya,Mohammed Jawad,81,,normal,transfermarkt
+202526-0176,Al-Talaba,Alaa Abdulzahra,90,10,normal,transfermarkt
+202526-0177,Erbil,Sherzod Temirov,78,,normal,transfermarkt
+202526-0177,Erbil,Sherzod Temirov,80,,normal,transfermarkt
+202526-0179,Al-Mosul,Samer Muhsen,21,,normal,transfermarkt
+202526-0179,Al-Minaa,Mohammed Nassif,44,,normal,transfermarkt
+202526-0179,Al-Mosul,Alaa Al-Dali,61,,normal,transfermarkt
+202526-0180,Al-Karma,Jameel Al-Yahmadi,56,,normal,transfermarkt
+202526-0180,Al-Karma,Tiago Leonço,90,3,penalti,transfermarkt
+202526-0180,Al-Karma,Tiago Leonço,90,8,normal,transfermarkt
+202526-0181,Al-Karkh,Younus Hammood,12,,normal,transfermarkt
+202526-0181,Al-Karkh,Mohammed Kofi,62,,normal,transfermarkt
+202526-0181,Al-Karkh,Mushab Jamal,76,,normal,transfermarkt
+202526-0181,Al-Zawraa,Hasan Abdulkareem,87,,penalti,transfermarkt
+202526-0182,Zakho,Aso Rostam,27,,normal,transfermarkt
+202526-0182,Zakho,Echeta Ugonna Deputy,39,,normal,transfermarkt
+202526-0183,Al-Kahrabaa,Ahmed Ayyed,14,,normal,transfermarkt
+202526-0183,Al-Kahrabaa,Yannick Zakri,41,,normal,transfermarkt
+202526-0183,Al-Kahrabaa,Lucas Esquerdinha,73,,normal,transfermarkt
+202526-0183,Al-Kahrabaa,Lucas Esquerdinha,83,,normal,transfermarkt
+202526-0183,Al-Kahrabaa,Lucas Esquerdinha,90,2,normal,transfermarkt
+202526-0184,Al-Shorta,Leonel Ateba,11,,normal,transfermarkt
+202526-0184,Al-Zawraa,Mohammed Qasim,21,,normal,transfermarkt
+202526-0184,Al-Shorta,Leonel Ateba,68,,normal,transfermarkt
+202526-0185,Zakho,Orinho,53,,normal,transfermarkt
+202526-0185,Zakho,Amjad Attwan,75,,normal,transfermarkt
+202526-0186,Al-Karkh,Younus Hammood,43,,normal,transfermarkt
+202526-0186,Al-Karkh,Elie Sou,67,,contra,transfermarkt
+202526-0186,Al-Karkh,Suhaib Raad,71,,normal,transfermarkt
+202526-0187,Al-Talaba,Masies Artien,69,,normal,transfermarkt
+202526-0188,Al-Quwa Al-Jawiya,Mohammed Jawad,24,,normal,transfermarkt
+202526-0188,Al-Quwa Al-Jawiya,Essam Al-Subhi,49,,normal,transfermarkt
+202526-0189,Al-Naft,Sattar Yasin,4,,normal,transfermarkt
+202526-0189,Amanat Baghdad,Jabar Kareem,37,,normal,transfermarkt
+202526-0189,Al-Naft,Jaafar Obeis,60,,normal,transfermarkt
+202526-0190,Al-Minaa,Mohammed Nassif,43,,penalti,transfermarkt
+202526-0190,Al-Minaa,Yassin Samia,90,5,normal,transfermarkt
+202526-0191,Duhok,Mohammed Dawood Yaseen,54,,normal,transfermarkt
+202526-0191,Newroz,Neto Acará,79,,normal,transfermarkt
+202526-0191,Newroz,Marwan Hussein,90,1,penalti,transfermarkt
+202526-0192,Al-Shorta,Ahmed Farhan,36,,normal,transfermarkt
+202526-0192,Al-Shorta,Mahmoud Al-Mawas,81,,normal,transfermarkt
+202526-0193,Al-Zawraa,Brayan Riascos,21,,normal,transfermarkt
+202526-0193,Al-Mosul,Alaa Al-Dali,90,,penalti,transfermarkt
+202526-0194,Al-Minaa,Mohammed Nassif,27,,penalti,transfermarkt
+202526-0195,Al-Talaba,Simon Msuva,57,,normal,transfermarkt
+202526-0195,Al-Talaba,Alaa Abdulzahra,85,,normal,transfermarkt
+202526-0196,Amanat Baghdad,Kamal El Keraa,9,,normal,transfermarkt
+202526-0196,Naft Maysan,Hussein Mutar,41,,normal,transfermarkt
+202526-0196,Naft Maysan,Nassim Sioud,82,,normal,transfermarkt
+202526-0197,Al-Karkh,Suhaib Raad,60,,normal,transfermarkt
+202526-0198,Al-Quwa Al-Jawiya,Mohammed Jawad,55,,normal,transfermarkt
+202526-0198,Al-Gharraf,Hassan Dakhel,75,,normal,transfermarkt
+202526-0198,Al-Quwa Al-Jawiya,Wakaa Rammdan,90,,normal,transfermarkt
+202526-0199,Al-Kahrabaa,Lucas Esquerdinha,17,,normal,transfermarkt
+202526-0199,Al-Kahrabaa,Mustafa Salah,90,13,normal,transfermarkt
+202526-0200,Al-Zawraa,Akam Hashem,12,,normal,transfermarkt
+202526-0200,Newroz,Neto Acará,28,,normal,transfermarkt
+202526-0200,Al-Zawraa,Brayan Riascos,87,,normal,transfermarkt
+202526-0201,Duhok,Peter Gwargis,11,,normal,transfermarkt
+202526-0201,Al-Shorta,Leonel Ateba,71,,normal,transfermarkt
+202526-0201,Duhok,Josef Al-Imam,86,,normal,transfermarkt
+202526-0202,Al-Karma,Aymen Hussein,15,,penalti,transfermarkt
+202526-0202,Erbil,Sherzod Temirov,35,,normal,transfermarkt
+202526-0202,Erbil,Christopher John,51,,normal,transfermarkt
+202526-0202,Al-Karma,Aymen Hussein,69,,penalti,transfermarkt
+202526-0202,Erbil,Ali Shakhowan Omar,83,,normal,transfermarkt
+202526-0203,Al-Talaba,Karim Aribi,42,,normal,transfermarkt
+202526-0203,Al-Kahrabaa,Nihad Muhammad,48,,normal,transfermarkt
+202526-0203,Al-Talaba,Karrar Saad,52,,normal,transfermarkt
+202526-0204,Newroz,Hussam Malek,5,,normal,transfermarkt
+202526-0204,Newroz,Paul Komolafe,24,,normal,transfermarkt
+202526-0205,Al-Shorta,Mootez Zaddem,54,,normal,transfermarkt
+202526-0206,Al-Karma,Aymen Hussein,7,,normal,transfermarkt
+202526-0206,Al-Karma,Ahmed Abdelkader,36,,normal,transfermarkt
+202526-0206,Al-Karma,Magnime Agbotcho,79,,contra,transfermarkt
+202526-0207,Al-Naft,Joël Tchofo,36,,normal,transfermarkt
+202526-0207,Al-Najaf,Ibrahim Moussa Harouna,86,,penalti,transfermarkt
+202526-0208,Al-Quwa Al-Jawiya,Saad Abdulameer,90,6,normal,transfermarkt
+202526-0209,Al-Zawraa,Brayan Riascos,37,,normal,transfermarkt
+202526-0209,Naft Maysan,Alaa Saad,44,,normal,transfermarkt
+202526-0210,Al-Minaa,Mohanad Abdul-Rahim,4,,normal,transfermarkt
+202526-0210,Erbil,Sherzod Temirov,40,,normal,transfermarkt
+202526-0210,Erbil,Sherzod Temirov,74,,penalti,transfermarkt
+202526-0210,Al-Minaa,Murtadha Ali,87,,normal,transfermarkt
+202526-0210,Erbil,Sherzod Temirov,90,,normal,transfermarkt
+202526-0211,Duhok,Mohammed Dawood Yaseen,42,,normal,transfermarkt
+202526-0212,Zakho,Amjad Attwan,59,,normal,transfermarkt
+202526-0213,Al-Naft,Hussein Lawendy,50,,normal,transfermarkt
+202526-0213,Al-Naft,Hasan Khalid,61,,contra,transfermarkt
+202526-0213,Al-Kahrabaa,Sajjad Khalil,90,,normal,transfermarkt
+202526-0214,Al-Mosul,Cedric Ngah,16,,normal,transfermarkt
+202526-0214,Al-Mosul,Akram Raheem,31,,normal,transfermarkt
+202526-0214,Al-Najaf,Mohammed Jasim,67,,normal,transfermarkt
+202526-0215,Al-Quwa Al-Jawiya,Ahmed Noor,9,,contra,transfermarkt
+202526-0215,Al-Quwa Al-Jawiya,Mohannad Abu Taha,29,,normal,transfermarkt
+202526-0215,Al-Quwa Al-Jawiya,Aminu Umar,36,,normal,transfermarkt
+202526-0215,Amanat Baghdad,Hussein Talib,65,,normal,transfermarkt
+202526-0216,Al-Zawraa,Hiran Ahmed,30,,normal,transfermarkt
+202526-0217,Al-Talaba,Ghaith Maaroufi,12,,normal,transfermarkt
+202526-0217,Al-Shorta,Mootez Zaddem,17,,normal,transfermarkt
+202526-0217,Al-Shorta,Mootez Zaddem,45,3,normal,transfermarkt
+202526-0217,Al-Shorta,Hussein Ammar,69,,contra,transfermarkt
+202526-0217,Al-Talaba,Ali Yousif,84,,normal,transfermarkt
+202526-0217,Al-Talaba,Zaid Ismail,90,2,normal,transfermarkt
+202526-0218,Al-Karkh,Mamadou Soro,6,,normal,transfermarkt
+202526-0218,Naft Maysan,Nathaniel Nangolo,8,,normal,transfermarkt
+202526-0219,Diyala,Ahmed Zamil,9,,normal,transfermarkt
+202526-0219,Al-Minaa,Yassin Samia,57,,penalti,transfermarkt
+202526-0220,Erbil,Cristian Barco,67,,penalti,transfermarkt
+202526-0220,Erbil,Sherzod Temirov,84,,normal,transfermarkt
+202526-0221,Al-Karma,Ahmed Abdelkader,34,,normal,transfermarkt
+202526-0221,Zakho,Orinho,58,,normal,transfermarkt
+202526-0221,Al-Karma,Moamel Abdulridha,65,,normal,transfermarkt
+202526-0221,Zakho,Kerrar Amer,90,2,contra,transfermarkt
+202526-0222,Newroz,Paul Komolafe,9,,normal,transfermarkt
+202526-0222,Newroz,Mohammed Ridha Jalil,18,,normal,transfermarkt
+202526-0222,Al-Qasim,Abdullah Basim,27,,normal,transfermarkt
+202526-0224,Al-Zawraa,Brayan Riascos,10,,normal,transfermarkt
+202526-0224,Amanat Baghdad,Bakhtiyor Kosimov,31,,penalti,transfermarkt
+202526-0224,Al-Zawraa,Mohammed Qasim,45,,normal,transfermarkt
+202526-0224,Al-Zawraa,Abdallah Nasib,45,6,normal,transfermarkt
+202526-0224,Amanat Baghdad,Jabar Kareem,62,,normal,transfermarkt
+202526-0225,Al-Mosul,Cedric Ngah,77,,normal,transfermarkt
+202526-0225,Al-Mosul,Samer Muhsen,90,3,normal,transfermarkt
+202526-0226,Erbil,Maicol Cabrera,45,1,normal,transfermarkt
+202526-0226,Erbil,Maicol Cabrera,62,,normal,transfermarkt
+202526-0227,Duhok,Karim Darwiche,23,,normal,transfermarkt
+202526-0227,Al-Minaa,Mohammed Nassif,45,3,normal,transfermarkt
+202526-0228,Al-Naft,Sattar Yasin,20,,normal,transfermarkt
+202526-0228,Al-Naft,Sattar Yasin,40,,normal,transfermarkt
+202526-0229,Newroz,Neto Acará,30,,penalti,transfermarkt
+202526-0229,Al-Gharraf,Kingsley Fidelis Kuku,57,,normal,transfermarkt
+202526-0229,Newroz,Marwan Hussein,81,,normal,transfermarkt
+202526-0230,Al-Zawraa,Brayan Riascos,90,13,normal,transfermarkt
+202526-0231,Al-Talaba,Simon Msuva,20,,normal,transfermarkt
+202526-0231,Al-Talaba,Muntadher Adel Namma,34,,normal,transfermarkt
+202526-0231,Amanat Baghdad,Hussein Talib,76,,normal,transfermarkt
+202526-0232,Al-Shorta,Orinho,30,,contra,transfermarkt
+202526-0232,Al-Shorta,Atheer Salih,90,5,normal,transfermarkt
+202526-0233,Al-Quwa Al-Jawiya,Daniel Ajibola,82,,normal,transfermarkt
+202526-0234,Al-Mosul,Samer Muhsen,82,,normal,transfermarkt
+202526-0234,Al-Karma,Jameel Al-Yahmadi,88,,normal,transfermarkt
+202526-0236,Al-Najaf,Sajjad Alaa,22,,normal,transfermarkt
+202526-0236,Al-Najaf,Mohammed Jasim,40,,normal,transfermarkt
+202526-0236,Diyala,Hussein Younis,70,,normal,transfermarkt
+202526-0238,Al-Kahrabaa,Lucas Esquerdinha,20,,penalti,transfermarkt
+202526-0238,Al-Mosul,Ibrahim Ghazi,62,,normal,transfermarkt
+202526-0238,Al-Mosul,Alaa Al-Dali,76,,normal,transfermarkt
+202526-0239,Al-Karkh,Mamadou Soro,51,,normal,transfermarkt
+202526-0240,Zakho,Amjad Attwan,66,,penalti,transfermarkt
+202526-0241,Amanat Baghdad,Hayder Salem,31,,normal,transfermarkt
+202526-0241,Amanat Baghdad,Hussein Talib,66,,normal,transfermarkt
+202526-0241,Al-Karma,Ahmed Abdelkader,74,,normal,transfermarkt
+202526-0242,Newroz,Neto Acará,21,,penalti,transfermarkt
+202526-0242,Newroz,Mohammed Ridha Jalil,41,,normal,transfermarkt
+202526-0243,Erbil,Maicol Cabrera,53,,normal,transfermarkt
+202526-0243,Al-Zawraa,Brayan Riascos,72,,normal,transfermarkt
+202526-0244,Al-Shorta,Mahmoud Al-Mawas,10,,normal,transfermarkt
+202526-0244,Al-Shorta,Abdoul Madjid Moumouni,35,,normal,transfermarkt
+202526-0244,Al-Quwa Al-Jawiya,Wakaa Rammdan,71,,normal,transfermarkt
+202526-0244,Al-Shorta,Ahmed Farhan,72,,normal,transfermarkt
+202526-0244,Al-Quwa Al-Jawiya,Essam Al-Subhi,82,,penalti,transfermarkt
+202526-0244,Al-Quwa Al-Jawiya,Haythem Jouini,90,12,penalti,transfermarkt
+202526-0245,Diyala,Ayad Abd,39,,normal,transfermarkt
+202526-0245,Diyala,Collins Opare,53,,normal,transfermarkt
+202526-0245,Diyala,Collins Opare,60,,normal,transfermarkt
+202526-0245,Diyala,Abdul Majeed Sabarah,90,2,normal,transfermarkt
+202526-0246,Al-Gharraf,Magnime Agbotcho,67,,normal,transfermarkt
+202526-0247,Al-Karkh,Younis Ghani,15,,normal,transfermarkt
+202526-0247,Al-Mosul,Jhostín Medranda,20,,normal,transfermarkt
+202526-0247,Al-Karkh,Younis Ghani,50,,normal,transfermarkt
+202526-0248,Duhok,Karim Darwiche,55,,normal,transfermarkt
+202526-0249,Newroz,Paul Komolafe,38,,normal,transfermarkt
+202526-0249,Diyala,Ali Khalid Abd-Alruhman,67,,normal,transfermarkt
+202526-0251,Al-Shorta,Bassam Shakir,18,,normal,transfermarkt
+202526-0251,Al-Shorta,Ahmed Farhan,25,,normal,transfermarkt
+202526-0251,Al-Shorta,Bouly Junior Sambou,53,,normal,transfermarkt
+202526-0251,Al-Najaf,Ridha Fadhil,90,,normal,transfermarkt
+202526-0254,Naft Maysan,Faqar Abd,32,,normal,transfermarkt
+202526-0256,Al-Shorta,Mahmoud Al-Mawas,4,,normal,transfermarkt
+202526-0256,Al-Shorta,Leonel Ateba,20,,normal,transfermarkt
+202526-0256,Al-Shorta,Ahmed Farhan,51,,normal,transfermarkt
+202526-0256,Amanat Baghdad,Montader Abdel Amir,57,,penalti,transfermarkt
+202526-0256,Al-Shorta,Bassam Shakir,90,6,normal,transfermarkt
+202526-0257,Zakho,Aso Rostam,17,,normal,transfermarkt
+202526-0257,Al-Zawraa,Hasan Abdulkareem,79,,normal,transfermarkt
+202526-0259,Al-Najaf,Ridha Fadhil,5,,normal,transfermarkt
+202526-0259,Al-Talaba,Ngweni Ndasi,23,,normal,transfermarkt
+202526-0259,Al-Talaba,Habib Oueslati,44,,normal,transfermarkt
+202526-0260,Al-Karma,Moamel Abdulridha,19,,normal,transfermarkt
+202526-0260,Al-Karma,Aymen Hussein,25,,penalti,transfermarkt
+202526-0260,Al-Karma,Aymen Hussein,72,,normal,transfermarkt
+202526-0261,Erbil,Sherzod Temirov,3,,normal,transfermarkt
+202526-0261,Erbil,Sherzod Temirov,28,,penalti,transfermarkt
+202526-0261,Al-Mosul,Akram Raheem,68,,normal,transfermarkt
+202526-0261,Al-Mosul,Cedric Ngah,74,,penalti,transfermarkt
+202526-0262,Diyala,Muqtada Hassan,54,,normal,transfermarkt
+202526-0263,Al-Kahrabaa,Austin Amutu,64,,normal,transfermarkt
+202526-0263,Al-Kahrabaa,Nihad Muhammad,90,2,normal,transfermarkt
+202526-0266,Amanat Baghdad,Montader Abdel Amir,7,,penalti,transfermarkt
+202526-0266,Duhok,Safaa Hadi,45,2,normal,transfermarkt
+202526-0266,Amanat Baghdad,Montader Abdel Amir,60,,normal,transfermarkt
+202526-0267,Al-Karma,Aymen Hussein,44,,normal,transfermarkt
+202526-0267,Al-Karma,Aymen Hussein,81,,normal,transfermarkt
+202526-0267,Al-Karma,Omar Abd Mjbas,90,2,normal,transfermarkt
+202526-0268,Zakho,Matheus Lucas,59,,normal,transfermarkt
+202526-0268,Al-Talaba,Ahmed Suhail Samir,73,,normal,transfermarkt
+202526-0268,Al-Talaba,Ali Saad,80,,normal,transfermarkt
+202526-0269,Newroz,Mohammed Ridha Jalil,16,,normal,transfermarkt
+202526-0269,Newroz,Marwan Hussein,30,,normal,transfermarkt
+202526-0269,Newroz,Marwan Hussein,79,,normal,transfermarkt
+202526-0269,Newroz,Cláudio Maradona,82,,normal,transfermarkt
+202526-0269,Al-Minaa,Karrar Jaafer,90,4,normal,transfermarkt
+202526-0270,Al-Zawraa,Hiran Ahmed,22,,normal,transfermarkt
+202526-0270,Al-Zawraa,Hiran Ahmed,29,,normal,transfermarkt
+202526-0270,Al-Shorta,Leonel Ateba,69,,penalti,transfermarkt
+202526-0271,Naft Maysan,Daouda Diémé,36,,normal,transfermarkt
+202526-0271,Al-Mosul,Alaa Al-Dali,45,8,penalti,transfermarkt
+202526-0273,Diyala,Ali Raheem,47,,normal,transfermarkt
+202526-0273,Diyala,Ibrahima Tandia,90,8,normal,transfermarkt
+202526-0274,Erbil,Marlen Chobanov,45,2,normal,transfermarkt
+202526-0274,Erbil,Gielan Luqman,90,8,normal,transfermarkt
+202526-0275,Al-Qasim,Abdullah Basim,6,,normal,transfermarkt
+202526-0275,Al-Gharraf,Kingsley Fidelis Kuku,30,,normal,transfermarkt
+202526-0275,Al-Gharraf,Ahmed Hadhri,40,,normal,transfermarkt
+202526-0275,Al-Gharraf,Muqtada Saad,69,,normal,transfermarkt
+202526-0275,Al-Gharraf,Kingsley Fidelis Kuku,78,,normal,transfermarkt
+202526-0275,Al-Gharraf,Blnd Hassan,87,,normal,transfermarkt
+202526-0276,Amanat Baghdad,Pneu Flávio,54,,normal,transfermarkt
+202526-0276,Al-Mosul,Daham Ibreahim,89,,normal,transfermarkt
+202526-0277,Al-Shorta,Leonel Ateba,10,,penalti,transfermarkt
+202526-0277,Al-Karma,Aymen Hussein,39,,penalti,transfermarkt
+202526-0278,Newroz,Rastgo Fariq,61,,normal,transfermarkt
+202526-0278,Al-Najaf,Ridha Fadhil,88,,normal,transfermarkt
+202526-0278,Al-Najaf,Aymen Luay,90,,penalti,transfermarkt
+202526-0279,Erbil,Marlen Chobanov,42,,normal,transfermarkt
+202526-0279,Erbil,Marlen Chobanov,75,,normal,transfermarkt
+202526-0280,Diyala,Ayad Abd,45,4,normal,transfermarkt
+202526-0281,Al-Zawraa,Sajjad Mohammed Mahdi,60,,normal,transfermarkt
+202526-0281,Al-Zawraa,Hasan Abdulkareem,90,2,normal,transfermarkt
+202526-0281,Al-Zawraa,Murad Mohammed,90,8,normal,transfermarkt
+202526-0282,Duhok,Peter Gwargis,36,,normal,transfermarkt
+202526-0282,Al-Quwa Al-Jawiya,Essam Al-Subhi,45,4,normal,transfermarkt
+202526-0282,Al-Quwa Al-Jawiya,Mohammed Jawad,90,5,normal,transfermarkt
+202526-0283,Al-Gharraf,Hassan Dakhel,10,,normal,transfermarkt
+202526-0283,Al-Talaba,Simon Msuva,28,,normal,transfermarkt
+202526-0283,Al-Talaba,Ngweni Ndasi,69,,normal,transfermarkt
+202526-0283,Al-Talaba,Simon Msuva,85,,normal,transfermarkt
+202526-0284,Al-Minaa,Yassin Samia,48,,normal,transfermarkt
+202526-0284,Al-Minaa,Yassin Samia,72,,normal,transfermarkt
+202526-0284,Al-Minaa,Yassin Samia,77,,normal,transfermarkt
+202526-0284,Al-Minaa,Reda Majji,86,,normal,transfermarkt
+202526-0286,Al-Qasim,Alaa Muhaisn,22,,penalti,transfermarkt
+202526-0286,Al-Shorta,Manaf Younis,26,,normal,transfermarkt
+202526-0286,Al-Shorta,Leonel Ateba,86,,normal,transfermarkt
+202526-0286,Al-Shorta,Shareef Abdulkadhim,90,1,normal,transfermarkt
+202526-0287,Al-Talaba,Ali Yousif,45,1,normal,transfermarkt
+202526-0287,Newroz,Mohammed Ridha Jalil,62,,normal,transfermarkt
+202526-0287,Newroz,Marwan Hussein,66,,normal,transfermarkt
+202526-0287,Al-Talaba,Karrar Al-Mukhtar,90,,normal,transfermarkt
+202526-0288,Al-Zawraa,Amer Jamous,10,,normal,transfermarkt
+202526-0288,Al-Zawraa,Murad Mohammed,36,,normal,transfermarkt
+202526-0290,Duhok,Peter Gwargis,18,,penalti,transfermarkt
+202526-0290,Al-Gharraf,Moustapha Konaté,44,,normal,transfermarkt
+202526-0291,Zakho,Hady Saleh Karim,29,,normal,transfermarkt
+202526-0291,Al-Kahrabaa,Austin Amutu,45,1,normal,transfermarkt
+202526-0291,Zakho,Mohammed Sawlah,65,,normal,transfermarkt
+202526-0292,Erbil,Sherzod Temirov,29,,normal,transfermarkt
+202526-0292,Al-Quwa Al-Jawiya,Aminu Umar,60,,normal,transfermarkt
+202526-0293,Al-Karma,Omar Abd Mjbas,50,,normal,transfermarkt
+202526-0293,Al-Karma,Moamel Abdulridha,53,,normal,transfermarkt
+202526-0293,Al-Qasim,Abdulkhaleq Mohammad,90,,normal,transfermarkt
+202526-0293,Al-Qasim,Ameer Hassan,90,3,normal,transfermarkt
+202526-0295,Al-Mosul,Alaa Al-Dali,45,1,normal,transfermarkt
+202526-0295,Al-Mosul,Alaa Al-Dali,55,,normal,transfermarkt
+202526-0295,Al-Mosul,Alaa Al-Dali,74,,normal,transfermarkt
+202526-0295,Al-Mosul,Alaa Al-Dali,89,,normal,transfermarkt
+202526-0295,Diyala,Muqtada Hassan,90,4,penalti,transfermarkt
+202526-0296,Al-Zawraa,Mohammed Qasim,63,,normal,transfermarkt
+202526-0296,Amanat Baghdad,Jabar Kareem,66,,normal,transfermarkt
+202526-0296,Al-Zawraa,Youssef Aziz,77,,normal,transfermarkt
+202526-0296,Amanat Baghdad,Hussein Talib,90,4,normal,transfermarkt
+202526-0297,Al-Naft,Amadou Moutari,26,,normal,transfermarkt
+202526-0297,Zakho,Aso Rostam,59,,normal,transfermarkt
+202526-0298,Newroz,Ognjen Mrsic,17,,normal,transfermarkt
+202526-0298,Al-Quwa Al-Jawiya,Mohannad Abu Taha,67,,normal,transfermarkt
+202526-0299,Al-Karkh,Suhaib Raad,11,,normal,transfermarkt
+202526-0299,Al-Karkh,Mamadou Soro,26,,normal,transfermarkt
+202526-0299,Al-Karkh,Mamadou Soro,48,,normal,transfermarkt
+202526-0299,Al-Kahrabaa,Lucas Esquerdinha,78,,penalti,transfermarkt
+202526-0300,Duhok,Peter Gwargis,45,5,penalti,transfermarkt
+202526-0300,Al-Najaf,Aymen Luay,70,,normal,transfermarkt
+202526-0300,Duhok,Zhiyar Ibrahim,90,4,normal,transfermarkt
+202526-0301,Erbil,Maicol Cabrera,41,,normal,transfermarkt
+202526-0301,Erbil,Cristian Barco,63,,normal,transfermarkt
+202526-0301,Al-Talaba,Alaa Abdulzahra,68,,normal,transfermarkt
+202526-0301,Erbil,Sherzod Temirov,78,,normal,transfermarkt
+202526-0301,Al-Talaba,Simon Msuva,80,,normal,transfermarkt
+202526-0302,Al-Minaa,Yassin Samia,61,,normal,transfermarkt
+202526-0304,Naft Maysan,Christ Kouvouama,7,,normal,transfermarkt
+202526-0304,Zakho,Mohammed Sawlah,41,,normal,transfermarkt
+202526-0304,Zakho,Mahdi Kamil,51,,normal,transfermarkt
+202526-0304,Zakho,Amjad Attwan,59,,normal,transfermarkt
+202526-0305,Al-Talaba,Simon Msuva,22,,normal,transfermarkt
+202526-0306,Newroz,Paul Komolafe,90,10,penalti,transfermarkt
+202526-0307,Duhok,Al-Mandhar Al-Alawi,9,,normal,transfermarkt
+202526-0307,Al-Zawraa,Akam Hashem,11,,normal,transfermarkt
+202526-0307,Duhok,André Al-Sanati,73,,normal,transfermarkt
+202526-0307,Al-Zawraa,Murad Mohammed,88,,normal,transfermarkt
+202526-0308,Al-Gharraf,Muqtada Saad,27,,normal,transfermarkt
+202526-0308,Al-Mosul,Daham Ibreahim,90,9,normal,transfermarkt
+202526-0309,Amanat Baghdad,Pneu Flávio,10,,normal,transfermarkt
+202526-0309,Amanat Baghdad,Montader Abdel Amir,54,,normal,transfermarkt
+202526-0309,Al-Qasim,Alaa Muhaisn,76,,normal,transfermarkt
+202526-0309,Al-Qasim,Abdullah Basim,86,,normal,transfermarkt
+202526-0310,Erbil,Maicol Cabrera,61,,normal,transfermarkt
+202526-0311,Al-Quwa Al-Jawiya,Mohammed Jawad,25,,normal,transfermarkt
+202526-0311,Al-Quwa Al-Jawiya,Mohammed Jawad,60,,normal,transfermarkt
+202526-0312,Naft Maysan,Daouda Diémé,40,,normal,transfermarkt
+202526-0312,Duhok,Peter Gwargis,49,,normal,transfermarkt
+202526-0312,Duhok,Peter Gwargis,70,,normal,transfermarkt
+202526-0313,Al-Shorta,Mustafa Saadoon,45,5,normal,transfermarkt
+202526-0313,Al-Shorta,Ahmed Yahya,56,,normal,transfermarkt
+202526-0313,Al-Shorta,Bouly Junior Sambou,90,1,normal,transfermarkt
+202526-0314,Al-Zawraa,Hasan Abdulkareem,26,,normal,transfermarkt
+202526-0317,Al-Minaa,Iyayi Atiemwen,8,,normal,transfermarkt
+202526-0317,Al-Qasim,Abdullah Basim,14,,normal,transfermarkt
+202526-0317,Al-Minaa,Iyayi Atiemwen,17,,normal,transfermarkt
+202526-0317,Al-Qasim,Abdullah Basim,45,2,normal,transfermarkt
+202526-0317,Al-Minaa,Yassin Samia,51,,normal,transfermarkt
+202526-0317,Al-Qasim,Ahmed Ali Sakban,79,,normal,transfermarkt
+202526-0318,Al-Kahrabaa,Yannick Zakri,45,8,penalti,transfermarkt
+202526-0318,Al-Kahrabaa,Nihad Muhammad,65,,normal,transfermarkt
+202526-0318,Erbil,Sherzod Temirov,72,,normal,transfermarkt
+202526-0318,Erbil,Sherzod Temirov,90,9,penalti,transfermarkt
+202526-0319,Zakho,Hamid Haji,40,,normal,transfermarkt
+202526-0319,Al-Karkh,Younus Hammood,76,,penalti,transfermarkt
+202526-0319,Al-Karkh,Mamadou Soro,88,,penalti,transfermarkt
+202526-0319,Al-Karkh,Mamadou Soro,89,,normal,transfermarkt
+202526-0320,Al-Mosul,Alaa Al-Dali,15,,normal,transfermarkt
+202526-0320,Al-Quwa Al-Jawiya,Hussam Kadhim,87,,contra,transfermarkt
+202526-0320,Al-Quwa Al-Jawiya,Haythem Jouini,90,19,penalti,transfermarkt
+202526-0321,Al-Najaf,Ali Raheem wali Kenani,31,,normal,transfermarkt
+202526-0321,Amanat Baghdad,Hussein Talib,69,,normal,transfermarkt
+202526-0322,Al-Zawraa,Ibrahim Tomiwa,71,,normal,transfermarkt
+202526-0322,Al-Zawraa,Kadhim Raad,78,,penalti,transfermarkt
+202526-0323,Duhok,Karim Darwiche,74,,normal,transfermarkt
+202526-0323,Duhok,Mustafa Nawaf,82,,penalti,transfermarkt
+202526-0323,Al-Qasim,Alaa Muhaisn,90,1,penalti,transfermarkt
+202526-0324,Naft Maysan,Daouda Diémé,32,,penalti,transfermarkt
+202526-0324,Naft Maysan,Daouda Diémé,45,,penalti,transfermarkt
+202526-0324,Naft Maysan,Daouda Diémé,87,,normal,transfermarkt
+202526-0325,Al-Karma,Sajad Jassim,1,,normal,transfermarkt
+202526-0325,Al-Karma,Amoori Faisal,24,,normal,transfermarkt
+202526-0325,Al-Karma,Jameel Al-Yahmadi,45,3,normal,transfermarkt
+202526-0326,Al-Shorta,Abdul Razaq Qassem,6,,normal,transfermarkt
+202526-0327,Al-Kahrabaa,Lucas Esquerdinha,30,,penalti,transfermarkt
+202526-0327,Newroz,Ali Khalil,73,,normal,transfermarkt
+202526-0327,Al-Kahrabaa,Ameer Ayad,76,,normal,transfermarkt
+202526-0328,Amanat Baghdad,Montader Abdel Amir,25,,penalti,transfermarkt
+202526-0328,Al-Karkh,Younus Hammood,28,,normal,transfermarkt
+202526-0328,Al-Karkh,Younus Hammood,53,,normal,transfermarkt
+202526-0329,Erbil,Maicol Cabrera,6,,normal,transfermarkt
+202526-0329,Erbil,Sherzod Temirov,13,,penalti,transfermarkt
+202526-0329,Al-Najaf,Ali Raheem wali Kenani,24,,penalti,transfermarkt
+202526-0329,Erbil,Ali Shakhowan Omar,39,,normal,transfermarkt
+202526-0329,Erbil,Sherzod Temirov,68,,normal,transfermarkt
+202526-0330,Al-Talaba,Karrar Al-Mukhtar,33,,penalti,transfermarkt
+202526-0330,Al-Mosul,Ibrahim Ghazi,83,,penalti,transfermarkt
+202526-0330,Al-Mosul,Jhostín Medranda,90,15,penalti,transfermarkt
+202526-0330,Al-Talaba,Karrar Al-Mukhtar,90,26,penalti,transfermarkt
+202526-0331,Diyala,Ahmed Zamil,45,,normal,transfermarkt
+202526-0331,Zakho,Amjad Attwan,90,,penalti,transfermarkt
+202526-0331,Diyala,Collins Opare,90,5,normal,transfermarkt
+202526-0332,Naft Maysan,Mohammad Salam,28,,normal,transfermarkt
+202526-0332,Al-Karma,Ahmed Abdelkader,90,13,penalti,transfermarkt
+202526-0333,Al-Minaa,Mohanad Abdul-Rahim,70,,normal,transfermarkt
+202526-0333,Al-Naft,Mohammed Adnan,75,,normal,transfermarkt
+202526-0334,Al-Qasim,Abdulkhaleq Mohammad,23,,normal,transfermarkt
+202526-0334,Al-Zawraa,Brayan Riascos,39,,normal,transfermarkt
+202526-0335,Al-Gharraf,Ahmed Nadhim,12,,normal,transfermarkt
+202526-0335,Al-Karkh,Mamadou Soro,57,,normal,transfermarkt
+202526-0335,Al-Karkh,Zidane Abdul Jabbar,87,,normal,transfermarkt
+202526-0335,Al-Gharraf,Kingsley Fidelis Kuku,90,,penalti,transfermarkt
+202526-0336,Al-Mosul,Ibrahim Ghazi,8,,penalti,transfermarkt
+202526-0336,Duhok,Safaa Hadi,46,,normal,transfermarkt
+202526-0336,Duhok,Peter Gwargis,55,,penalti,transfermarkt
+202526-0336,Al-Mosul,Jhostín Medranda,72,,penalti,transfermarkt
+202526-0336,Duhok,Peter Gwargis,90,4,penalti,transfermarkt
+202526-0336,Al-Mosul,Bashiru Umar,90,12,normal,transfermarkt
+202526-0337,Al-Kahrabaa,Nihad Muhammad,10,,normal,transfermarkt
+202526-0338,Al-Quwa Al-Jawiya,Essam Al-Subhi,9,,penalti,transfermarkt
+202526-0338,Al-Quwa Al-Jawiya,Masies Artien,55,,contra,transfermarkt
+202526-0338,Al-Talaba,Saif Rasheed Hameed,90,9,normal,transfermarkt
+202526-0339,Al-Shorta,Ahmed Farhan,7,,normal,transfermarkt
+202526-0339,Al-Shorta,Hussein Ali,56,,normal,transfermarkt
+202526-0340,Zakho,Hasan Raed,10,,normal,transfermarkt
+202526-0340,Al-Najaf,Wilmar Cruz,88,,normal,transfermarkt
+202526-0341,Newroz,Mohammed Ridha Jalil,66,,normal,transfermarkt
+202526-0342,Al-Gharraf,Soumaila Ouattara,2,,contra,transfermarkt
+202526-0342,Al-Kahrabaa,Yannick Zakri,19,,penalti,transfermarkt
+202526-0342,Al-Gharraf,Abbas Fawzi,49,,normal,transfermarkt
+202526-0342,Al-Kahrabaa,Ahmed Ayyed,87,,normal,transfermarkt
+202526-0343,Amanat Baghdad,Milad Falah,6,,normal,transfermarkt
+202526-0343,Amanat Baghdad,Jabar Kareem,37,,normal,transfermarkt
+202526-0343,Amanat Baghdad,Montader Abdel Amir,53,,normal,transfermarkt
+202526-0343,Diyala,Abbas Yassin Mohamad,68,,contra,transfermarkt
+202526-0343,Amanat Baghdad,Murodbek Bobojonov,72,,normal,transfermarkt
+202526-0344,Al-Qasim,Abdullah Basim,8,,normal,transfermarkt
+202526-0344,Al-Qasim,Abdullah Basim,32,,normal,transfermarkt
+202526-0344,Naft Maysan,Ridha Mohammad,55,,normal,transfermarkt
+202526-0344,Naft Maysan,Faqar Abd,76,,normal,transfermarkt
+202526-0344,Naft Maysan,Daouda Diémé,83,,normal,transfermarkt
+202526-0344,Naft Maysan,Nassim Sioud,87,,normal,transfermarkt
+202526-0344,Naft Maysan,Nassim Sioud,90,3,normal,transfermarkt
+202526-0345,Al-Naft,Karrar Razzaq,90,5,penalti,transfermarkt
+202526-0345,Duhok,Peter Gwargis,90,10,penalti,transfermarkt
+202526-0346,Al-Talaba,Ibrahim Saadeh,32,,contra,transfermarkt
+202526-0346,Al-Karma,Ahmed Maknzi,54,,normal,transfermarkt
+202526-0347,Zakho,Hady Saleh Karim,21,,normal,transfermarkt
+202526-0347,Newroz,Mohammed Dlawar,55,,normal,transfermarkt
+202526-0347,Newroz,Mohammed Dlawar,75,,normal,transfermarkt
+202526-0348,Al-Karkh,Younus Hammood,6,,normal,transfermarkt
+202526-0348,Al-Karkh,Younus Hammood,12,,penalti,transfermarkt
+202526-0348,Al-Karkh,Younus Hammood,27,,normal,transfermarkt
+202526-0348,Al-Karkh,Younus Hammood,39,,normal,transfermarkt
+202526-0348,Al-Najaf,Aymen Luay,45,4,penalti,transfermarkt
+202526-0348,Al-Karkh,Mamadou Soro,63,,normal,transfermarkt
+202526-0348,Al-Najaf,Hussein Dhafir,90,2,normal,transfermarkt
+202526-0349,Al-Minaa,Zain Al-Abidin Jassim,56,,normal,transfermarkt
+202526-0350,Erbil,Marlen Chobanov,15,,normal,transfermarkt
+202526-0350,Erbil,Cristian Barco,66,,normal,transfermarkt
+202526-0351,Al-Zawraa,Hiran Ahmed,13,,normal,transfermarkt
+202526-0351,Al-Quwa Al-Jawiya,Mohammed Jawad,85,,normal,transfermarkt
+202526-0351,Al-Quwa Al-Jawiya,Mohammed Jawad,90,5,normal,transfermarkt
+202526-0352,Zakho,Hady Saleh Karim,52,,normal,transfermarkt
+202526-0352,Zakho,Hady Saleh Karim,63,,normal,transfermarkt
+202526-0352,Al-Minaa,Yassin Samia,69,,normal,transfermarkt
+202526-0352,Al-Minaa,Mohanad Abdul-Rahim,89,,normal,transfermarkt
+202526-0353,Naft Maysan,Daouda Diémé,18,,penalti,transfermarkt
+202526-0353,Naft Maysan,Daouda Diémé,50,,normal,transfermarkt
+202526-0353,Al-Najaf,Moamel Ahmed Ali,65,,normal,transfermarkt
+202526-0354,Al-Karma,Amoori Faisal,78,,normal,transfermarkt
+202526-0355,Al-Gharraf,Hussein Tareq,20,,normal,transfermarkt
+202526-0355,Al-Gharraf,Hassan Dakhel,32,,normal,transfermarkt
+202526-0355,Amanat Baghdad,Jabar Kareem,45,5,normal,transfermarkt
+202526-0355,Al-Gharraf,Hassan Dakhel,87,,normal,transfermarkt
+202526-0356,Al-Kahrabaa,Yannick Zakri,16,,normal,transfermarkt
+202526-0356,Duhok,Siyaband Ageed,79,,penalti,transfermarkt
+202526-0356,Al-Kahrabaa,Ali Mahdi,90,4,normal,transfermarkt
+202526-0357,Al-Mosul,Alaa Al-Dali,27,,normal,transfermarkt
+202526-0357,Newroz,Mohammed Ridha Jalil,50,,normal,transfermarkt
+202526-0358,Al-Naft,Mohammed Adnan,32,,normal,transfermarkt
+202526-0359,Al-Talaba,Simon Msuva,4,,normal,transfermarkt
+202526-0359,Al-Minaa,Karrar Jaafer,46,,normal,transfermarkt
+202526-0360,Al-Quwa Al-Jawiya,Ruslan Hanoon,84,,normal,transfermarkt
+202526-0360,Al-Quwa Al-Jawiya,Mohammed Jawad,90,4,normal,transfermarkt
+202526-0361,Al-Shorta,Abdoul Madjid Moumouni,37,,normal,transfermarkt
+202526-0361,Al-Shorta,Bouly Junior Sambou,88,,normal,transfermarkt
+202526-0362,Erbil,Cristian Barco,10,,normal,transfermarkt
+202526-0362,Erbil,Cristian Barco,61,,penalti,transfermarkt
+202526-0362,Zakho,Amjad Attwan,72,,normal,transfermarkt
+202526-0363,Al-Qasim,Abdullah Basim,5,,normal,transfermarkt
+202526-0363,Al-Najaf,Wilmar Cruz,73,,normal,transfermarkt
+202526-0363,Al-Najaf,Hussein Dhafir,90,9,normal,transfermarkt
+202526-0364,Diyala,Muntadher Abdulsada,66,,normal,transfermarkt
+202526-0365,Al-Naft,Husam Jadallah Khalaf,28,,normal,transfermarkt
+202526-0365,Al-Naft,Sattar Yasin,64,,normal,transfermarkt
+202526-0365,Newroz,Paul Komolafe,87,,normal,transfermarkt
+202526-0366,Al-Najaf,Moamel Ahmed Ali,38,,normal,transfermarkt
+202526-0367,Al-Talaba,Alaa Abdulzahra,27,,normal,transfermarkt
+202526-0367,Al-Karkh,Zidane Abdul Jabbar,80,,normal,transfermarkt
+202526-0368,Naft Maysan,Daouda Diémé,62,,normal,transfermarkt
+202526-0368,Naft Maysan,Daouda Diémé,88,,penalti,transfermarkt
+202526-0369,Erbil,Jiar Govand,62,,normal,transfermarkt
+202526-0369,Erbil,Christopher John,66,,normal,transfermarkt
+202526-0369,Erbil,Christopher John,80,,normal,transfermarkt
+202526-0369,Amanat Baghdad,Jabar Kareem,82,,normal,transfermarkt
+202526-0370,Al-Quwa Al-Jawiya,Essam Al-Subhi,9,,normal,transfermarkt
+202526-0370,Al-Quwa Al-Jawiya,Al-Hareth Hatam,19,,normal,transfermarkt
+202526-0370,Zakho,Hady Saleh Karim,63,,normal,transfermarkt
+202526-0370,Al-Quwa Al-Jawiya,Mustafa Walid,82,,normal,transfermarkt
+202526-0370,Zakho,Matheus Lucas,90,7,normal,transfermarkt

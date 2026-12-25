@@ -1,0 +1,332 @@
+[
+{
+"rodada": 1,
+"data": "2020-02-16",
+"m": "Amanat Baghdad",
+"v": "Naft Al-Wassat SC",
+"gm": 0,
+"gv": 1,
+"tm_id": "4953380",
+"lances": []
+},
+{
+"rodada": 1,
+"data": "2020-02-16",
+"m": "Al-Najaf FC",
+"v": "Al-Sinaat Al-Kahrabaiya SC",
+"gm": 3,
+"gv": 0,
+"tm_id": "4953381",
+"lances": []
+},
+{
+"rodada": 1,
+"data": "2020-02-16",
+"m": "Al-Zawraa SC",
+"v": "Al-Talaba SC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4953382",
+"lances": []
+},
+{
+"rodada": 1,
+"data": "2020-02-17",
+"m": "Al-Kahrbaa Club",
+"v": "Al-Naft SC",
+"gm": 0,
+"gv": 2,
+"tm_id": "4953383",
+"lances": []
+},
+{
+"rodada": 1,
+"data": "2020-02-17",
+"m": "Al-Mina'a SC",
+"v": "Naft Al-Basra SC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4953384",
+"lances": []
+},
+{
+"rodada": 1,
+"data": "2020-02-17",
+"m": "Al-Quwa Al-Jawiya",
+"v": "Naft Missan",
+"gm": 2,
+"gv": 1,
+"tm_id": "4953385",
+"lances": []
+},
+{
+"rodada": 1,
+"data": "2020-02-18",
+"m": "Erbil SC",
+"v": "Al-Hedod SC",
+"gm": 2,
+"gv": 1,
+"tm_id": "4953386",
+"lances": []
+},
+{
+"rodada": 2,
+"data": "2020-02-21",
+"m": "Al-Naft SC",
+"v": "Amanat Baghdad",
+"gm": 1,
+"gv": 1,
+"tm_id": "4953387",
+"lances": []
+},
+{
+"rodada": 2,
+"data": "2020-02-21",
+"m": "Al-Talaba SC",
+"v": "Al-Najaf FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "4953388",
+"lances": []
+},
+{
+"rodada": 2,
+"data": "2020-02-22",
+"m": "Al-Sinaat Al-Kahrabaiya SC",
+"v": "Al-Quwa Al-Jawiya",
+"gm": 0,
+"gv": 3,
+"tm_id": "4953389",
+"lances": []
+},
+{
+"rodada": 2,
+"data": "2020-02-22",
+"m": "Al-Kahrbaa Club",
+"v": "Al-Shorta SC",
+"gm": 3,
+"gv": 3,
+"tm_id": "4953390",
+"lances": []
+},
+{
+"rodada": 2,
+"data": "2020-02-22",
+"m": "Naft Al-Wassat SC",
+"v": "Al-Mina'a SC",
+"gm": 0,
+"gv": 1,
+"tm_id": "4953391",
+"lances": []
+},
+{
+"rodada": 2,
+"data": "2020-02-23",
+"m": "Naft Missan",
+"v": "Erbil SC",
+"gm": 0,
+"gv": 1,
+"tm_id": "4953392",
+"lances": []
+},
+{
+"rodada": 2,
+"data": "2020-02-23",
+"m": "Al-Hedod SC",
+"v": "Naft Al-Basra SC",
+"gm": 2,
+"gv": 0,
+"tm_id": "4953393",
+"lances": []
+},
+{
+"rodada": 3,
+"data": "2020-02-26",
+"m": "Al-Shorta SC",
+"v": "Amanat Baghdad",
+"gm": 3,
+"gv": 1,
+"tm_id": "4953394",
+"lances": []
+},
+{
+"rodada": 3,
+"data": "2020-02-27",
+"m": "Al-Hedod SC",
+"v": "Naft Al-Wassat SC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4953395",
+"lances": []
+},
+{
+"rodada": 3,
+"data": "2020-02-27",
+"m": "Al-Zawraa SC",
+"v": "Al-Kahrbaa Club",
+"gm": 1,
+"gv": 0,
+"tm_id": "4953396",
+"lances": []
+},
+{
+"rodada": 3,
+"data": "2020-02-27",
+"m": "Al-Mina'a SC",
+"v": "Al-Naft SC",
+"gm": 0,
+"gv": 2,
+"tm_id": "4953397",
+"lances": []
+},
+{
+"rodada": 3,
+"data": "2020-02-27",
+"m": "Naft Al-Basra SC",
+"v": "Erbil SC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4953398",
+"lances": []
+},
+{
+"rodada": 3,
+"data": "2020-02-28",
+"m": "Al-Quwa Al-Jawiya",
+"v": "Al-Talaba SC",
+"gm": 2,
+"gv": 1,
+"tm_id": "4953399",
+"lances": []
+},
+{
+"rodada": 3,
+"data": "2020-02-28",
+"m": "Al-Sinaat Al-Kahrabaiya SC",
+"v": "Naft Missan",
+"gm": 2,
+"gv": 0,
+"tm_id": "4953400",
+"lances": []
+},
+{
+"rodada": 4,
+"data": "2020-03-03",
+"m": "Amanat Baghdad",
+"v": "Al-Zawraa SC",
+"gm": 0,
+"gv": 0,
+"tm_id": "4953401",
+"lances": []
+},
+{
+"rodada": 4,
+"data": "2020-03-03",
+"m": "Al-Najaf FC",
+"v": "Al-Kahrbaa Club",
+"gm": 1,
+"gv": 0,
+"tm_id": "4953402",
+"lances": []
+},
+{
+"rodada": 4,
+"data": "2020-03-04",
+"m": "Al-Naft SC",
+"v": "Al-Hedod SC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4953403",
+"lances": []
+},
+{
+"rodada": 4,
+"data": "2020-03-04",
+"m": "Erbil SC",
+"v": "Al-Sinaat Al-Kahrabaiya SC",
+"gm": 2,
+"gv": 3,
+"tm_id": "4953404",
+"lances": []
+},
+{
+"rodada": 4,
+"data": "2020-03-05",
+"m": "Al-Talaba SC",
+"v": "Naft Missan",
+"gm": 2,
+"gv": 1,
+"tm_id": "4953405",
+"lances": []
+},
+{
+"rodada": 4,
+"data": "2020-03-05",
+"m": "Naft Al-Wassat SC",
+"v": "Naft Al-Basra SC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4953406",
+"lances": []
+},
+{
+"rodada": 4,
+"data": "2020-03-07",
+"m": "Al-Shorta SC",
+"v": "Al-Mina'a SC",
+"gm": 1,
+"gv": 1,
+"tm_id": "4953407",
+"lances": []
+},
+{
+"rodada": 5,
+"data": "2020-03-08",
+"m": "Al-Kahrbaa Club",
+"v": "Al-Quwa Al-Jawiya",
+"gm": 0,
+"gv": 0,
+"tm_id": "4953408",
+"lances": []
+},
+{
+"rodada": 5,
+"data": "2020-03-08",
+"m": "Al-Najaf FC",
+"v": "Amanat Baghdad",
+"gm": 0,
+"gv": 0,
+"tm_id": "4953409",
+"lances": []
+},
+{
+"rodada": 5,
+"data": "2020-03-09",
+"m": "Al-Talaba SC",
+"v": "Al-Sinaat Al-Kahrabaiya SC",
+"gm": 3,
+"gv": 1,
+"tm_id": "4953410",
+"lances": []
+},
+{
+"rodada": 5,
+"data": "2020-03-10",
+"m": "Naft Al-Basra SC",
+"v": "Al-Naft SC",
+"gm": 0,
+"gv": 0,
+"tm_id": "4953411",
+"lances": []
+},
+{
+"rodada": 5,
+"data": "2020-03-10",
+"m": "Naft Al-Wassat SC",
+"v": "Erbil SC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4953412",
+"lances": []
+}
+]

@@ -1,0 +1,3802 @@
+[
+{
+"rodada": 1,
+"data": "2022-10-09",
+"m": "Al-Hedod SC",
+"v": "Al-Diwaniya SC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4952187",
+"lances": []
+},
+{
+"rodada": 1,
+"data": "2022-10-09",
+"m": "Al-Talaba SC",
+"v": "Al-Qasim SC",
+"gm": 3,
+"gv": 1,
+"tm_id": "4952188",
+"lances": []
+},
+{
+"rodada": 1,
+"data": "2022-10-09",
+"m": "Al-Zawraa SC",
+"v": "Al-Sinaa SC",
+"gm": 2,
+"gv": 0,
+"tm_id": "4952189",
+"lances": []
+},
+{
+"rodada": 1,
+"data": "2022-10-09",
+"m": "Al-Kahrbaa Club",
+"v": "Naft Al-Wassat SC",
+"gm": 0,
+"gv": 0,
+"tm_id": "4954437",
+"lances": []
+},
+{
+"rodada": 1,
+"data": "2022-10-10",
+"m": "Al-Karkh SC",
+"v": "Zakho SC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4952191",
+"lances": []
+},
+{
+"rodada": 1,
+"data": "2022-10-10",
+"m": "Naft Missan",
+"v": "Al-Naft SC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4952192",
+"lances": []
+},
+{
+"rodada": 1,
+"data": "2022-10-10",
+"m": "Al-Quwa Al-Jawiya",
+"v": "Al-Najaf FC",
+"gm": 2,
+"gv": 0,
+"tm_id": "4952193",
+"lances": []
+},
+{
+"rodada": 1,
+"data": "2022-10-10",
+"m": "Duhok SC",
+"v": "Al-Shorta SC",
+"gm": 1,
+"gv": 1,
+"tm_id": "4952194",
+"lances": []
+},
+{
+"rodada": 1,
+"data": "2022-10-10",
+"m": "Karbala'a FC",
+"v": "Erbil SC",
+"gm": 2,
+"gv": 1,
+"tm_id": "4952195",
+"lances": []
+},
+{
+"rodada": 1,
+"data": "2022-10-10",
+"m": "Naft Al-Basra SC",
+"v": "Newroz SC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4952196",
+"lances": []
+},
+{
+"rodada": 2,
+"data": "2022-10-14",
+"m": "Al-Diwaniya SC",
+"v": "Duhok SC",
+"gm": 0,
+"gv": 1,
+"tm_id": "4952197",
+"lances": []
+},
+{
+"rodada": 2,
+"data": "2022-10-14",
+"m": "Al-Naft SC",
+"v": "Al-Hedod SC",
+"gm": 1,
+"gv": 2,
+"tm_id": "4952198",
+"lances": []
+},
+{
+"rodada": 2,
+"data": "2022-10-14",
+"m": "Al-Talaba SC",
+"v": "Karbala'a FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4952199",
+"lances": []
+},
+{
+"rodada": 2,
+"data": "2022-10-14",
+"m": "Al-Qasim SC",
+"v": "Al-Quwa Al-Jawiya",
+"gm": 1,
+"gv": 2,
+"tm_id": "4952200",
+"lances": []
+},
+{
+"rodada": 2,
+"data": "2022-10-14",
+"m": "Zakho SC",
+"v": "Al-Sinaa SC",
+"gm": 2,
+"gv": 1,
+"tm_id": "4952202",
+"lances": []
+},
+{
+"rodada": 2,
+"data": "2022-10-14",
+"m": "Naft Al-Wassat SC",
+"v": "Naft Missan",
+"gm": 0,
+"gv": 0,
+"tm_id": "4954438",
+"lances": []
+},
+{
+"rodada": 2,
+"data": "2022-10-15",
+"m": "Al-Shorta SC",
+"v": "Al-Zawraa SC",
+"gm": 2,
+"gv": 1,
+"tm_id": "4952203",
+"lances": []
+},
+{
+"rodada": 2,
+"data": "2022-10-15",
+"m": "Erbil SC",
+"v": "Al-Kahrbaa Club",
+"gm": 0,
+"gv": 1,
+"tm_id": "4952204",
+"lances": []
+},
+{
+"rodada": 2,
+"data": "2022-10-15",
+"m": "Al-Najaf FC",
+"v": "Naft Al-Basra SC",
+"gm": 1,
+"gv": 1,
+"tm_id": "4952205",
+"lances": []
+},
+{
+"rodada": 2,
+"data": "2022-10-15",
+"m": "Newroz SC",
+"v": "Al-Karkh SC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4952206",
+"lances": []
+},
+{
+"rodada": 3,
+"data": "2022-10-19",
+"m": "Al-Karkh SC",
+"v": "Al-Najaf FC",
+"gm": 0,
+"gv": 0,
+"tm_id": "4952207",
+"lances": []
+},
+{
+"rodada": 3,
+"data": "2022-10-19",
+"m": "Al-Zawraa SC",
+"v": "Zakho SC",
+"gm": 2,
+"gv": 1,
+"tm_id": "4952209",
+"lances": []
+},
+{
+"rodada": 3,
+"data": "2022-10-19",
+"m": "Duhok SC",
+"v": "Al-Naft SC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4952210",
+"lances": []
+},
+{
+"rodada": 3,
+"data": "2022-10-19",
+"m": "Al-Quwa Al-Jawiya",
+"v": "Karbala'a FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4952211",
+"lances": []
+},
+{
+"rodada": 3,
+"data": "2022-10-19",
+"m": "Al-Hedod SC",
+"v": "Naft Al-Wassat SC",
+"gm": 0,
+"gv": 0,
+"tm_id": "4954439",
+"lances": []
+},
+{
+"rodada": 3,
+"data": "2022-10-20",
+"m": "Al-Sinaa SC",
+"v": "Newroz SC",
+"gm": 0,
+"gv": 1,
+"tm_id": "4952212",
+"lances": []
+},
+{
+"rodada": 3,
+"data": "2022-10-20",
+"m": "Naft Al-Basra SC",
+"v": "Al-Qasim SC",
+"gm": 0,
+"gv": 1,
+"tm_id": "4952213",
+"lances": []
+},
+{
+"rodada": 3,
+"data": "2022-10-20",
+"m": "Naft Missan",
+"v": "Erbil SC",
+"gm": 2,
+"gv": 1,
+"tm_id": "4952214",
+"lances": []
+},
+{
+"rodada": 3,
+"data": "2022-10-20",
+"m": "Al-Kahrbaa Club",
+"v": "Al-Talaba SC",
+"gm": 0,
+"gv": 2,
+"tm_id": "4952215",
+"lances": []
+},
+{
+"rodada": 3,
+"data": "2022-10-20",
+"m": "Al-Shorta SC",
+"v": "Al-Diwaniya SC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4952216",
+"lances": []
+},
+{
+"rodada": 4,
+"data": "2022-10-24",
+"m": "Al-Diwaniya SC",
+"v": "Al-Zawraa SC",
+"gm": 0,
+"gv": 1,
+"tm_id": "4952217",
+"lances": []
+},
+{
+"rodada": 4,
+"data": "2022-10-24",
+"m": "Al-Naft SC",
+"v": "Al-Shorta SC",
+"gm": 1,
+"gv": 2,
+"tm_id": "4952218",
+"lances": []
+},
+{
+"rodada": 4,
+"data": "2022-10-24",
+"m": "Al-Kahrbaa Club",
+"v": "Al-Quwa Al-Jawiya",
+"gm": 1,
+"gv": 1,
+"tm_id": "4952220",
+"lances": []
+},
+{
+"rodada": 4,
+"data": "2022-10-24",
+"m": "Naft Al-Wassat SC",
+"v": "Duhok SC",
+"gm": 1,
+"gv": 1,
+"tm_id": "4954440",
+"lances": []
+},
+{
+"rodada": 4,
+"data": "2022-10-25",
+"m": "Al-Qasim SC",
+"v": "Al-Karkh SC",
+"gm": 0,
+"gv": 1,
+"tm_id": "4952221",
+"lances": []
+},
+{
+"rodada": 4,
+"data": "2022-10-25",
+"m": "Zakho SC",
+"v": "Newroz SC",
+"gm": 0,
+"gv": 2,
+"tm_id": "4952222",
+"lances": []
+},
+{
+"rodada": 4,
+"data": "2022-10-25",
+"m": "Al-Talaba SC",
+"v": "Naft Missan",
+"gm": 0,
+"gv": 1,
+"tm_id": "4952223",
+"lances": []
+},
+{
+"rodada": 4,
+"data": "2022-10-25",
+"m": "Al-Najaf FC",
+"v": "Al-Sinaa SC",
+"gm": 2,
+"gv": 0,
+"tm_id": "4952224",
+"lances": []
+},
+{
+"rodada": 4,
+"data": "2022-10-25",
+"m": "Erbil SC",
+"v": "Al-Hedod SC",
+"gm": 1,
+"gv": 1,
+"tm_id": "4952225",
+"lances": []
+},
+{
+"rodada": 4,
+"data": "2022-10-25",
+"m": "Karbala'a FC",
+"v": "Naft Al-Basra SC",
+"gm": 0,
+"gv": 0,
+"tm_id": "4952226",
+"lances": []
+},
+{
+"rodada": 5,
+"data": "2022-10-29",
+"m": "Al-Sinaa SC",
+"v": "Al-Qasim SC",
+"gm": 0,
+"gv": 0,
+"tm_id": "4952227",
+"lances": []
+},
+{
+"rodada": 5,
+"data": "2022-10-29",
+"m": "Al-Karkh SC",
+"v": "Karbala'a FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4952228",
+"lances": []
+},
+{
+"rodada": 5,
+"data": "2022-10-29",
+"m": "Al-Diwaniya SC",
+"v": "Al-Naft SC",
+"gm": 2,
+"gv": 2,
+"tm_id": "4952229",
+"lances": []
+},
+{
+"rodada": 5,
+"data": "2022-10-29",
+"m": "Al-Shorta SC",
+"v": "Naft Al-Wassat SC",
+"gm": 1,
+"gv": 1,
+"tm_id": "4954441",
+"lances": []
+},
+{
+"rodada": 5,
+"data": "2022-10-30",
+"m": "Naft Al-Basra SC",
+"v": "Al-Kahrbaa Club",
+"gm": 1,
+"gv": 2,
+"tm_id": "4952231",
+"lances": []
+},
+{
+"rodada": 5,
+"data": "2022-10-30",
+"m": "Newroz SC",
+"v": "Al-Zawraa SC",
+"gm": 2,
+"gv": 4,
+"tm_id": "4952232",
+"lances": []
+},
+{
+"rodada": 5,
+"data": "2022-10-30",
+"m": "Naft Missan",
+"v": "Al-Quwa Al-Jawiya",
+"gm": 0,
+"gv": 4,
+"tm_id": "4952233",
+"lances": []
+},
+{
+"rodada": 5,
+"data": "2022-10-30",
+"m": "Zakho SC",
+"v": "Al-Najaf FC",
+"gm": 0,
+"gv": 1,
+"tm_id": "4952234",
+"lances": []
+},
+{
+"rodada": 5,
+"data": "2022-10-30",
+"m": "Al-Hedod SC",
+"v": "Al-Talaba SC",
+"gm": 2,
+"gv": 0,
+"tm_id": "4952235",
+"lances": []
+},
+{
+"rodada": 5,
+"data": "2022-10-30",
+"m": "Duhok SC",
+"v": "Erbil SC",
+"gm": 0,
+"gv": 0,
+"tm_id": "4952236",
+"lances": []
+},
+{
+"rodada": 6,
+"data": "2022-11-24",
+"m": "Al-Talaba SC",
+"v": "Duhok SC",
+"gm": 2,
+"gv": 0,
+"tm_id": "4952237",
+"lances": []
+},
+{
+"rodada": 6,
+"data": "2022-11-24",
+"m": "Naft Al-Basra SC",
+"v": "Naft Missan",
+"gm": 2,
+"gv": 1,
+"tm_id": "4952239",
+"lances": []
+},
+{
+"rodada": 6,
+"data": "2022-11-24",
+"m": "Al-Najaf FC",
+"v": "Newroz SC",
+"gm": 2,
+"gv": 1,
+"tm_id": "4952240",
+"lances": []
+},
+{
+"rodada": 6,
+"data": "2022-11-24",
+"m": "Al-Quwa Al-Jawiya",
+"v": "Al-Hedod SC",
+"gm": 0,
+"gv": 0,
+"tm_id": "4952241",
+"lances": []
+},
+{
+"rodada": 6,
+"data": "2022-11-24",
+"m": "Naft Al-Wassat SC",
+"v": "Al-Diwaniya SC",
+"gm": 2,
+"gv": 0,
+"tm_id": "4954442",
+"lances": []
+},
+{
+"rodada": 6,
+"data": "2022-11-25",
+"m": "Al-Kahrbaa Club",
+"v": "Al-Karkh SC",
+"gm": 2,
+"gv": 1,
+"tm_id": "4952242",
+"lances": []
+},
+{
+"rodada": 6,
+"data": "2022-11-25",
+"m": "Erbil SC",
+"v": "Al-Shorta SC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4952243",
+"lances": []
+},
+{
+"rodada": 6,
+"data": "2022-11-25",
+"m": "Al-Qasim SC",
+"v": "Zakho SC",
+"gm": 0,
+"gv": 0,
+"tm_id": "4952244",
+"lances": []
+},
+{
+"rodada": 6,
+"data": "2022-11-25",
+"m": "Al-Zawraa SC",
+"v": "Al-Naft SC",
+"gm": 2,
+"gv": 2,
+"tm_id": "4952245",
+"lances": []
+},
+{
+"rodada": 6,
+"data": "2022-11-25",
+"m": "Karbala'a FC",
+"v": "Al-Sinaa SC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4952246",
+"lances": []
+},
+{
+"rodada": 7,
+"data": "2022-11-29",
+"m": "Al-Karkh SC",
+"v": "Naft Missan",
+"gm": 1,
+"gv": 2,
+"tm_id": "4952247",
+"lances": []
+},
+{
+"rodada": 7,
+"data": "2022-11-29",
+"m": "Newroz SC",
+"v": "Al-Qasim SC",
+"gm": 0,
+"gv": 3,
+"tm_id": "4952248",
+"lances": []
+},
+{
+"rodada": 7,
+"data": "2022-11-29",
+"m": "Al-Hedod SC",
+"v": "Naft Al-Basra SC",
+"gm": 0,
+"gv": 0,
+"tm_id": "4952249",
+"lances": []
+},
+{
+"rodada": 7,
+"data": "2022-11-29",
+"m": "Duhok SC",
+"v": "Al-Quwa Al-Jawiya",
+"gm": 0,
+"gv": 0,
+"tm_id": "4952250",
+"lances": []
+},
+{
+"rodada": 7,
+"data": "2022-11-29",
+"m": "Al-Naft SC",
+"v": "Naft Al-Wassat SC",
+"gm": 3,
+"gv": 3,
+"tm_id": "4954443",
+"lances": []
+},
+{
+"rodada": 7,
+"data": "2022-11-30",
+"m": "Al-Sinaa SC",
+"v": "Al-Kahrbaa Club",
+"gm": 0,
+"gv": 2,
+"tm_id": "4952252",
+"lances": []
+},
+{
+"rodada": 7,
+"data": "2022-11-30",
+"m": "Al-Diwaniya SC",
+"v": "Erbil SC",
+"gm": 0,
+"gv": 1,
+"tm_id": "4952253",
+"lances": []
+},
+{
+"rodada": 7,
+"data": "2022-11-30",
+"m": "Zakho SC",
+"v": "Karbala'a FC",
+"gm": 0,
+"gv": 0,
+"tm_id": "4952254",
+"lances": []
+},
+{
+"rodada": 7,
+"data": "2022-11-30",
+"m": "Al-Najaf FC",
+"v": "Al-Zawraa SC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4952255",
+"lances": []
+},
+{
+"rodada": 7,
+"data": "2022-11-30",
+"m": "Al-Shorta SC",
+"v": "Al-Talaba SC",
+"gm": 2,
+"gv": 2,
+"tm_id": "4952256",
+"lances": []
+},
+{
+"rodada": 8,
+"data": "2022-12-04",
+"m": "Naft Al-Basra SC",
+"v": "Duhok SC",
+"gm": 1,
+"gv": 1,
+"tm_id": "4952257",
+"lances": []
+},
+{
+"rodada": 8,
+"data": "2022-12-04",
+"m": "Al-Hedod SC",
+"v": "Al-Karkh SC",
+"gm": 1,
+"gv": 1,
+"tm_id": "4952258",
+"lances": []
+},
+{
+"rodada": 8,
+"data": "2022-12-04",
+"m": "Al-Qasim SC",
+"v": "Al-Najaf FC",
+"gm": 0,
+"gv": 1,
+"tm_id": "4952259",
+"lances": []
+},
+{
+"rodada": 8,
+"data": "2022-12-04",
+"m": "Al-Talaba SC",
+"v": "Al-Diwaniya SC",
+"gm": 2,
+"gv": 1,
+"tm_id": "4952260",
+"lances": []
+},
+{
+"rodada": 8,
+"data": "2022-12-05",
+"m": "Al-Kahrbaa Club",
+"v": "Zakho SC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4952261",
+"lances": []
+},
+{
+"rodada": 8,
+"data": "2022-12-05",
+"m": "Naft Missan",
+"v": "Al-Sinaa SC",
+"gm": 0,
+"gv": 0,
+"tm_id": "4952262",
+"lances": []
+},
+{
+"rodada": 8,
+"data": "2022-12-05",
+"m": "Erbil SC",
+"v": "Al-Naft SC",
+"gm": 2,
+"gv": 0,
+"tm_id": "4952263",
+"lances": []
+},
+{
+"rodada": 8,
+"data": "2022-12-05",
+"m": "Karbala'a FC",
+"v": "Newroz SC",
+"gm": 2,
+"gv": 0,
+"tm_id": "4952265",
+"lances": []
+},
+{
+"rodada": 8,
+"data": "2022-12-05",
+"m": "Al-Quwa Al-Jawiya",
+"v": "Al-Shorta SC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4952266",
+"lances": []
+},
+{
+"rodada": 8,
+"data": "2022-12-05",
+"m": "Al-Zawraa SC",
+"v": "Naft Al-Wassat SC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4954444",
+"lances": []
+},
+{
+"rodada": 9,
+"data": "2022-12-09",
+"m": "Al-Diwaniya SC",
+"v": "Al-Quwa Al-Jawiya",
+"gm": 0,
+"gv": 3,
+"tm_id": "4952267",
+"lances": []
+},
+{
+"rodada": 9,
+"data": "2022-12-09",
+"m": "Newroz SC",
+"v": "Al-Kahrbaa Club",
+"gm": 1,
+"gv": 2,
+"tm_id": "4952268",
+"lances": []
+},
+{
+"rodada": 9,
+"data": "2022-12-09",
+"m": "Duhok SC",
+"v": "Al-Karkh SC",
+"gm": 0,
+"gv": 2,
+"tm_id": "4952269",
+"lances": []
+},
+{
+"rodada": 9,
+"data": "2022-12-09",
+"m": "Al-Najaf FC",
+"v": "Karbala'a FC",
+"gm": 3,
+"gv": 2,
+"tm_id": "4952270",
+"lances": []
+},
+{
+"rodada": 9,
+"data": "2022-12-09",
+"m": "Al-Zawraa SC",
+"v": "Al-Qasim SC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4952271",
+"lances": []
+},
+{
+"rodada": 9,
+"data": "2022-12-10",
+"m": "Al-Sinaa SC",
+"v": "Al-Hedod SC",
+"gm": 0,
+"gv": 1,
+"tm_id": "4952272",
+"lances": []
+},
+{
+"rodada": 9,
+"data": "2022-12-10",
+"m": "Al-Naft SC",
+"v": "Al-Talaba SC",
+"gm": 1,
+"gv": 1,
+"tm_id": "4952273",
+"lances": []
+},
+{
+"rodada": 9,
+"data": "2022-12-10",
+"m": "Zakho SC",
+"v": "Naft Missan",
+"gm": 0,
+"gv": 0,
+"tm_id": "4952275",
+"lances": []
+},
+{
+"rodada": 9,
+"data": "2022-12-10",
+"m": "Al-Shorta SC",
+"v": "Naft Al-Basra SC",
+"gm": 1,
+"gv": 1,
+"tm_id": "4952276",
+"lances": []
+},
+{
+"rodada": 9,
+"data": "2022-12-10",
+"m": "Naft Al-Wassat SC",
+"v": "Erbil SC",
+"gm": 0,
+"gv": 0,
+"tm_id": "4954445",
+"lances": []
+},
+{
+"rodada": 10,
+"data": "2022-12-14",
+"m": "Al-Karkh SC",
+"v": "Al-Shorta SC",
+"gm": 2,
+"gv": 3,
+"tm_id": "4952277",
+"lances": []
+},
+{
+"rodada": 10,
+"data": "2022-12-14",
+"m": "Al-Sinaa SC",
+"v": "Duhok SC",
+"gm": 1,
+"gv": 3,
+"tm_id": "4952278",
+"lances": []
+},
+{
+"rodada": 10,
+"data": "2022-12-14",
+"m": "Al-Kahrbaa Club",
+"v": "Al-Najaf FC",
+"gm": 3,
+"gv": 1,
+"tm_id": "4952279",
+"lances": []
+},
+{
+"rodada": 10,
+"data": "2022-12-14",
+"m": "Karbala'a FC",
+"v": "Al-Qasim SC",
+"gm": 1,
+"gv": 1,
+"tm_id": "4952280",
+"lances": []
+},
+{
+"rodada": 10,
+"data": "2022-12-14",
+"m": "Al-Quwa Al-Jawiya",
+"v": "Al-Naft SC",
+"gm": 0,
+"gv": 0,
+"tm_id": "4952281",
+"lances": []
+},
+{
+"rodada": 10,
+"data": "2022-12-15",
+"m": "Al-Hedod SC",
+"v": "Zakho SC",
+"gm": 1,
+"gv": 1,
+"tm_id": "4952282",
+"lances": []
+},
+{
+"rodada": 10,
+"data": "2022-12-15",
+"m": "Naft Al-Basra SC",
+"v": "Al-Diwaniya SC",
+"gm": 1,
+"gv": 1,
+"tm_id": "4952283",
+"lances": []
+},
+{
+"rodada": 10,
+"data": "2022-12-15",
+"m": "Naft Missan",
+"v": "Newroz SC",
+"gm": 2,
+"gv": 1,
+"tm_id": "4952284",
+"lances": []
+},
+{
+"rodada": 10,
+"data": "2022-12-15",
+"m": "Erbil SC",
+"v": "Al-Zawraa SC",
+"gm": 0,
+"gv": 1,
+"tm_id": "4952285",
+"lances": []
+},
+{
+"rodada": 10,
+"data": "2022-12-15",
+"m": "Al-Talaba SC",
+"v": "Naft Al-Wassat SC",
+"gm": 1,
+"gv": 1,
+"tm_id": "4954446",
+"lances": []
+},
+{
+"rodada": 11,
+"data": "2022-12-19",
+"m": "Al-Najaf FC",
+"v": "Naft Missan",
+"gm": 5,
+"gv": 2,
+"tm_id": "4952287",
+"lances": []
+},
+{
+"rodada": 11,
+"data": "2022-12-19",
+"m": "Al-Qasim SC",
+"v": "Al-Kahrbaa Club",
+"gm": 2,
+"gv": 1,
+"tm_id": "4952288",
+"lances": []
+},
+{
+"rodada": 11,
+"data": "2022-12-19",
+"m": "Al-Shorta SC",
+"v": "Al-Sinaa SC",
+"gm": 4,
+"gv": 0,
+"tm_id": "4952289",
+"lances": []
+},
+{
+"rodada": 11,
+"data": "2022-12-20",
+"m": "Newroz SC",
+"v": "Al-Hedod SC",
+"gm": 3,
+"gv": 1,
+"tm_id": "4952290",
+"lances": []
+},
+{
+"rodada": 11,
+"data": "2022-12-20",
+"m": "Al-Diwaniya SC",
+"v": "Al-Karkh SC",
+"gm": 0,
+"gv": 3,
+"tm_id": "4952291",
+"lances": []
+},
+{
+"rodada": 11,
+"data": "2022-12-20",
+"m": "Al-Naft SC",
+"v": "Naft Al-Basra SC",
+"gm": 1,
+"gv": 2,
+"tm_id": "4952292",
+"lances": []
+},
+{
+"rodada": 11,
+"data": "2022-12-20",
+"m": "Erbil SC",
+"v": "Al-Talaba SC",
+"gm": 0,
+"gv": 2,
+"tm_id": "4952293",
+"lances": []
+},
+{
+"rodada": 11,
+"data": "2022-12-20",
+"m": "Zakho SC",
+"v": "Duhok SC",
+"gm": 1,
+"gv": 1,
+"tm_id": "4952294",
+"lances": []
+},
+{
+"rodada": 11,
+"data": "2022-12-20",
+"m": "Al-Zawraa SC",
+"v": "Karbala'a FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4952296",
+"lances": []
+},
+{
+"rodada": 11,
+"data": "2022-12-20",
+"m": "Naft Al-Wassat SC",
+"v": "Al-Quwa Al-Jawiya",
+"gm": 2,
+"gv": 1,
+"tm_id": "4954447",
+"lances": []
+},
+{
+"rodada": 12,
+"data": "2022-12-24",
+"m": "Al-Sinaa SC",
+"v": "Al-Diwaniya SC",
+"gm": 3,
+"gv": 2,
+"tm_id": "4952297",
+"lances": []
+},
+{
+"rodada": 12,
+"data": "2022-12-24",
+"m": "Naft Missan",
+"v": "Al-Qasim SC",
+"gm": 3,
+"gv": 1,
+"tm_id": "4952298",
+"lances": []
+},
+{
+"rodada": 12,
+"data": "2022-12-24",
+"m": "Al-Hedod SC",
+"v": "Al-Najaf FC",
+"gm": 0,
+"gv": 0,
+"tm_id": "4952299",
+"lances": []
+},
+{
+"rodada": 12,
+"data": "2022-12-25",
+"m": "Al-Karkh SC",
+"v": "Al-Naft SC",
+"gm": 0,
+"gv": 1,
+"tm_id": "4952300",
+"lances": []
+},
+{
+"rodada": 12,
+"data": "2022-12-25",
+"m": "Al-Quwa Al-Jawiya",
+"v": "Erbil SC",
+"gm": 2,
+"gv": 1,
+"tm_id": "4952301",
+"lances": []
+},
+{
+"rodada": 12,
+"data": "2022-12-25",
+"m": "Duhok SC",
+"v": "Newroz SC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4952303",
+"lances": []
+},
+{
+"rodada": 12,
+"data": "2022-12-25",
+"m": "Karbala'a FC",
+"v": "Al-Kahrbaa Club",
+"gm": 1,
+"gv": 1,
+"tm_id": "4952304",
+"lances": []
+},
+{
+"rodada": 12,
+"data": "2022-12-25",
+"m": "Al-Shorta SC",
+"v": "Zakho SC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4952305",
+"lances": []
+},
+{
+"rodada": 12,
+"data": "2022-12-25",
+"m": "Al-Talaba SC",
+"v": "Al-Zawraa SC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4952306",
+"lances": []
+},
+{
+"rodada": 12,
+"data": "2022-12-25",
+"m": "Naft Al-Basra SC",
+"v": "Naft Al-Wassat SC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4954473",
+"lances": []
+},
+{
+"rodada": 13,
+"data": "2023-01-26",
+"m": "Al-Naft SC",
+"v": "Al-Sinaa SC",
+"gm": 0,
+"gv": 0,
+"tm_id": "4952307",
+"lances": []
+},
+{
+"rodada": 13,
+"data": "2023-01-26",
+"m": "Naft Missan",
+"v": "Karbala'a FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "4952308",
+"lances": []
+},
+{
+"rodada": 13,
+"data": "2023-01-26",
+"m": "Al-Qasim SC",
+"v": "Al-Hedod SC",
+"gm": 0,
+"gv": 0,
+"tm_id": "4952309",
+"lances": []
+},
+{
+"rodada": 13,
+"data": "2023-01-26",
+"m": "Al-Kahrbaa Club",
+"v": "Al-Zawraa SC",
+"gm": 0,
+"gv": 0,
+"tm_id": "4952310",
+"lances": []
+},
+{
+"rodada": 13,
+"data": "2023-01-26",
+"m": "Al-Najaf FC",
+"v": "Duhok SC",
+"gm": 0,
+"gv": 1,
+"tm_id": "4952311",
+"lances": []
+},
+{
+"rodada": 13,
+"data": "2023-01-27",
+"m": "Al-Diwaniya SC",
+"v": "Zakho SC",
+"gm": 1,
+"gv": 5,
+"tm_id": "4952312",
+"lances": []
+},
+{
+"rodada": 13,
+"data": "2023-01-27",
+"m": "Al-Quwa Al-Jawiya",
+"v": "Al-Talaba SC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4952313",
+"lances": []
+},
+{
+"rodada": 13,
+"data": "2023-01-27",
+"m": "Naft Al-Basra SC",
+"v": "Al-Karkh SC",
+"gm": 0,
+"gv": 0,
+"tm_id": "4952315",
+"lances": []
+},
+{
+"rodada": 13,
+"data": "2023-01-27",
+"m": "Erbil SC",
+"v": "Naft Al-Wassat SC",
+"gm": 1,
+"gv": 1,
+"tm_id": "4954448",
+"lances": []
+},
+{
+"rodada": 13,
+"data": "2023-01-28",
+"m": "Newroz SC",
+"v": "Al-Shorta SC",
+"gm": 2,
+"gv": 2,
+"tm_id": "4952316",
+"lances": []
+},
+{
+"rodada": 14,
+"data": "2023-01-31",
+"m": "Al-Kahrbaa Club",
+"v": "Naft Missan",
+"gm": 2,
+"gv": 1,
+"tm_id": "4952317",
+"lances": []
+},
+{
+"rodada": 14,
+"data": "2023-01-31",
+"m": "Duhok SC",
+"v": "Al-Qasim SC",
+"gm": 2,
+"gv": 1,
+"tm_id": "4952319",
+"lances": []
+},
+{
+"rodada": 14,
+"data": "2023-01-31",
+"m": "Karbala'a FC",
+"v": "Al-Hedod SC",
+"gm": 2,
+"gv": 0,
+"tm_id": "4952320",
+"lances": []
+},
+{
+"rodada": 14,
+"data": "2023-01-31",
+"m": "Al-Zawraa SC",
+"v": "Al-Quwa Al-Jawiya",
+"gm": 0,
+"gv": 0,
+"tm_id": "4952321",
+"lances": []
+},
+{
+"rodada": 14,
+"data": "2023-01-31",
+"m": "Al-Sinaa SC",
+"v": "Naft Al-Wassat SC",
+"gm": 1,
+"gv": 2,
+"tm_id": "4954449",
+"lances": []
+},
+{
+"rodada": 14,
+"data": "2023-02-01",
+"m": "Al-Karkh SC",
+"v": "Erbil SC",
+"gm": 3,
+"gv": 1,
+"tm_id": "4952322",
+"lances": []
+},
+{
+"rodada": 14,
+"data": "2023-02-01",
+"m": "Zakho SC",
+"v": "Al-Naft SC",
+"gm": 3,
+"gv": 1,
+"tm_id": "4952323",
+"lances": []
+},
+{
+"rodada": 14,
+"data": "2023-02-01",
+"m": "Naft Al-Basra SC",
+"v": "Al-Talaba SC",
+"gm": 1,
+"gv": 2,
+"tm_id": "4952324",
+"lances": []
+},
+{
+"rodada": 14,
+"data": "2023-02-01",
+"m": "Newroz SC",
+"v": "Al-Diwaniya SC",
+"gm": 3,
+"gv": 1,
+"tm_id": "4952325",
+"lances": []
+},
+{
+"rodada": 14,
+"data": "2023-02-02",
+"m": "Al-Shorta SC",
+"v": "Al-Najaf FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4952326",
+"lances": []
+},
+{
+"rodada": 15,
+"data": "2023-02-05",
+"m": "Naft Missan",
+"v": "Al-Zawraa SC",
+"gm": 1,
+"gv": 3,
+"tm_id": "4952327",
+"lances": []
+},
+{
+"rodada": 15,
+"data": "2023-02-05",
+"m": "Karbala'a FC",
+"v": "Duhok SC",
+"gm": 0,
+"gv": 1,
+"tm_id": "4952328",
+"lances": []
+},
+{
+"rodada": 15,
+"data": "2023-02-05",
+"m": "Al-Hedod SC",
+"v": "Al-Kahrbaa Club",
+"gm": 1,
+"gv": 1,
+"tm_id": "4952329",
+"lances": []
+},
+{
+"rodada": 15,
+"data": "2023-02-06",
+"m": "Al-Naft SC",
+"v": "Newroz SC",
+"gm": 1,
+"gv": 1,
+"tm_id": "4952330",
+"lances": []
+},
+{
+"rodada": 15,
+"data": "2023-02-06",
+"m": "Erbil SC",
+"v": "Al-Sinaa SC",
+"gm": 0,
+"gv": 4,
+"tm_id": "4952332",
+"lances": []
+},
+{
+"rodada": 15,
+"data": "2023-02-06",
+"m": "Al-Talaba SC",
+"v": "Al-Karkh SC",
+"gm": 2,
+"gv": 0,
+"tm_id": "4952333",
+"lances": []
+},
+{
+"rodada": 15,
+"data": "2023-02-06",
+"m": "Al-Quwa Al-Jawiya",
+"v": "Naft Al-Basra SC",
+"gm": 0,
+"gv": 1,
+"tm_id": "4952334",
+"lances": []
+},
+{
+"rodada": 15,
+"data": "2023-02-06",
+"m": "Naft Al-Wassat SC",
+"v": "Zakho SC",
+"gm": 0,
+"gv": 1,
+"tm_id": "4954450",
+"lances": []
+},
+{
+"rodada": 15,
+"data": "2023-02-07",
+"m": "Al-Qasim SC",
+"v": "Al-Shorta SC",
+"gm": 0,
+"gv": 2,
+"tm_id": "4952335",
+"lances": []
+},
+{
+"rodada": 15,
+"data": "2023-02-07",
+"m": "Al-Najaf FC",
+"v": "Al-Diwaniya SC",
+"gm": 0,
+"gv": 0,
+"tm_id": "4952336",
+"lances": []
+},
+{
+"rodada": 16,
+"data": "2023-02-10",
+"m": "Al-Zawraa SC",
+"v": "Naft Al-Basra SC",
+"gm": 2,
+"gv": 2,
+"tm_id": "4952337",
+"lances": []
+},
+{
+"rodada": 16,
+"data": "2023-02-10",
+"m": "Al-Karkh SC",
+"v": "Al-Quwa Al-Jawiya",
+"gm": 1,
+"gv": 2,
+"tm_id": "4952338",
+"lances": []
+},
+{
+"rodada": 16,
+"data": "2023-02-10",
+"m": "Naft Missan",
+"v": "Al-Hedod SC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4952339",
+"lances": []
+},
+{
+"rodada": 16,
+"data": "2023-02-10",
+"m": "Al-Kahrbaa Club",
+"v": "Duhok SC",
+"gm": 3,
+"gv": 0,
+"tm_id": "4952340",
+"lances": []
+},
+{
+"rodada": 16,
+"data": "2023-02-11",
+"m": "Al-Sinaa SC",
+"v": "Al-Talaba SC",
+"gm": 0,
+"gv": 1,
+"tm_id": "4952341",
+"lances": []
+},
+{
+"rodada": 16,
+"data": "2023-02-11",
+"m": "Zakho SC",
+"v": "Erbil SC",
+"gm": 0,
+"gv": 0,
+"tm_id": "4952343",
+"lances": []
+},
+{
+"rodada": 16,
+"data": "2023-02-11",
+"m": "Al-Diwaniya SC",
+"v": "Al-Qasim SC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4952344",
+"lances": []
+},
+{
+"rodada": 16,
+"data": "2023-02-11",
+"m": "Al-Shorta SC",
+"v": "Karbala'a FC",
+"gm": 3,
+"gv": 1,
+"tm_id": "4952345",
+"lances": []
+},
+{
+"rodada": 16,
+"data": "2023-02-11",
+"m": "Al-Najaf FC",
+"v": "Al-Naft SC",
+"gm": 1,
+"gv": 2,
+"tm_id": "4952346",
+"lances": []
+},
+{
+"rodada": 16,
+"data": "2023-02-11",
+"m": "Newroz SC",
+"v": "Naft Al-Wassat SC",
+"gm": 2,
+"gv": 0,
+"tm_id": "4954451",
+"lances": []
+},
+{
+"rodada": 17,
+"data": "2023-02-18",
+"m": "Duhok SC",
+"v": "Naft Missan",
+"gm": 3,
+"gv": 1,
+"tm_id": "4952347",
+"lances": []
+},
+{
+"rodada": 17,
+"data": "2023-02-18",
+"m": "Erbil SC",
+"v": "Newroz SC",
+"gm": 0,
+"gv": 0,
+"tm_id": "4952348",
+"lances": []
+},
+{
+"rodada": 17,
+"data": "2023-02-18",
+"m": "Al-Kahrbaa Club",
+"v": "Al-Shorta SC",
+"gm": 1,
+"gv": 3,
+"tm_id": "4952349",
+"lances": []
+},
+{
+"rodada": 17,
+"data": "2023-02-18",
+"m": "Al-Quwa Al-Jawiya",
+"v": "Al-Sinaa SC",
+"gm": 4,
+"gv": 0,
+"tm_id": "4952350",
+"lances": []
+},
+{
+"rodada": 17,
+"data": "2023-02-19",
+"m": "Al-Qasim SC",
+"v": "Al-Naft SC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4952351",
+"lances": []
+},
+{
+"rodada": 17,
+"data": "2023-02-19",
+"m": "Al-Talaba SC",
+"v": "Zakho SC",
+"gm": 0,
+"gv": 1,
+"tm_id": "4952352",
+"lances": []
+},
+{
+"rodada": 17,
+"data": "2023-02-19",
+"m": "Naft Al-Basra SC",
+"v": "Al-Karkh SC",
+"gm": 0,
+"gv": 0,
+"tm_id": "4952353",
+"lances": []
+},
+{
+"rodada": 17,
+"data": "2023-02-19",
+"m": "Karbala'a FC",
+"v": "Al-Diwaniya SC",
+"gm": 3,
+"gv": 1,
+"tm_id": "4952354",
+"lances": []
+},
+{
+"rodada": 17,
+"data": "2023-02-19",
+"m": "Al-Zawraa SC",
+"v": "Al-Hedod SC",
+"gm": 2,
+"gv": 2,
+"tm_id": "4952356",
+"lances": []
+},
+{
+"rodada": 17,
+"data": "2023-02-19",
+"m": "Naft Al-Wassat SC",
+"v": "Al-Najaf FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "4954452",
+"lances": []
+},
+{
+"rodada": 18,
+"data": "2023-02-23",
+"m": "Al-Diwaniya SC",
+"v": "Al-Kahrbaa Club",
+"gm": 0,
+"gv": 2,
+"tm_id": "4952358",
+"lances": []
+},
+{
+"rodada": 18,
+"data": "2023-02-23",
+"m": "Al-Hedod SC",
+"v": "Duhok SC",
+"gm": 1,
+"gv": 1,
+"tm_id": "4952359",
+"lances": []
+},
+{
+"rodada": 18,
+"data": "2023-02-23",
+"m": "Al-Najaf FC",
+"v": "Erbil SC",
+"gm": 2,
+"gv": 3,
+"tm_id": "4952360",
+"lances": []
+},
+{
+"rodada": 18,
+"data": "2023-02-23",
+"m": "Al-Shorta SC",
+"v": "Naft Missan",
+"gm": 3,
+"gv": 0,
+"tm_id": "4952361",
+"lances": []
+},
+{
+"rodada": 18,
+"data": "2023-02-23",
+"m": "Naft Al-Wassat SC",
+"v": "Al-Qasim SC",
+"gm": 1,
+"gv": 1,
+"tm_id": "4954453",
+"lances": []
+},
+{
+"rodada": 18,
+"data": "2023-02-24",
+"m": "Al-Karkh SC",
+"v": "Al-Zawraa SC",
+"gm": 2,
+"gv": 2,
+"tm_id": "4952362",
+"lances": []
+},
+{
+"rodada": 18,
+"data": "2023-02-24",
+"m": "Al-Sinaa SC",
+"v": "Naft Al-Basra SC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4952363",
+"lances": []
+},
+{
+"rodada": 18,
+"data": "2023-02-24",
+"m": "Zakho SC",
+"v": "Al-Quwa Al-Jawiya",
+"gm": 0,
+"gv": 2,
+"tm_id": "4952364",
+"lances": []
+},
+{
+"rodada": 18,
+"data": "2023-02-24",
+"m": "Newroz SC",
+"v": "Al-Talaba SC",
+"gm": 1,
+"gv": 1,
+"tm_id": "4952365",
+"lances": []
+},
+{
+"rodada": 18,
+"data": "2023-02-24",
+"m": "Al-Naft SC",
+"v": "Karbala'a FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4952366",
+"lances": []
+},
+{
+"rodada": 19,
+"data": "2023-02-28",
+"m": "Al-Naft SC",
+"v": "Al-Kahrbaa Club",
+"gm": 0,
+"gv": 3,
+"tm_id": "4952367",
+"lances": []
+},
+{
+"rodada": 19,
+"data": "2023-02-28",
+"m": "Al-Karkh SC",
+"v": "Al-Sinaa SC",
+"gm": 2,
+"gv": 1,
+"tm_id": "4952368",
+"lances": []
+},
+{
+"rodada": 19,
+"data": "2023-02-28",
+"m": "Naft Missan",
+"v": "Al-Diwaniya SC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4952369",
+"lances": []
+},
+{
+"rodada": 19,
+"data": "2023-02-28",
+"m": "Al-Qasim SC",
+"v": "Erbil SC",
+"gm": 0,
+"gv": 0,
+"tm_id": "4952370",
+"lances": []
+},
+{
+"rodada": 19,
+"data": "2023-02-28",
+"m": "Al-Hedod SC",
+"v": "Al-Shorta SC",
+"gm": 2,
+"gv": 2,
+"tm_id": "4952371",
+"lances": []
+},
+{
+"rodada": 19,
+"data": "2023-03-01",
+"m": "Naft Al-Basra SC",
+"v": "Zakho SC",
+"gm": 3,
+"gv": 2,
+"tm_id": "4952372",
+"lances": []
+},
+{
+"rodada": 19,
+"data": "2023-03-01",
+"m": "Al-Quwa Al-Jawiya",
+"v": "Newroz SC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4952373",
+"lances": []
+},
+{
+"rodada": 19,
+"data": "2023-03-01",
+"m": "Duhok SC",
+"v": "Al-Zawraa SC",
+"gm": 1,
+"gv": 1,
+"tm_id": "4952375",
+"lances": []
+},
+{
+"rodada": 19,
+"data": "2023-03-01",
+"m": "Al-Talaba SC",
+"v": "Al-Najaf FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "4952376",
+"lances": []
+},
+{
+"rodada": 19,
+"data": "2023-03-01",
+"m": "Karbala'a FC",
+"v": "Naft Al-Wassat SC",
+"gm": 0,
+"gv": 0,
+"tm_id": "4954454",
+"lances": []
+},
+{
+"rodada": 20,
+"data": "2023-03-11",
+"m": "Al-Shorta SC",
+"v": "Duhok SC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4952377",
+"lances": []
+},
+{
+"rodada": 20,
+"data": "2023-03-11",
+"m": "Al-Qasim SC",
+"v": "Al-Talaba SC",
+"gm": 0,
+"gv": 2,
+"tm_id": "4952378",
+"lances": []
+},
+{
+"rodada": 20,
+"data": "2023-03-11",
+"m": "Naft Al-Wassat SC",
+"v": "Al-Kahrbaa Club",
+"gm": 1,
+"gv": 2,
+"tm_id": "4954455",
+"lances": []
+},
+{
+"rodada": 20,
+"data": "2023-03-12",
+"m": "Al-Diwaniya SC",
+"v": "Al-Hedod SC",
+"gm": 1,
+"gv": 3,
+"tm_id": "4952380",
+"lances": []
+},
+{
+"rodada": 20,
+"data": "2023-03-12",
+"m": "Al-Sinaa SC",
+"v": "Al-Zawraa SC",
+"gm": 0,
+"gv": 2,
+"tm_id": "4952381",
+"lances": []
+},
+{
+"rodada": 20,
+"data": "2023-03-12",
+"m": "Erbil SC",
+"v": "Karbala'a FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4952382",
+"lances": []
+},
+{
+"rodada": 20,
+"data": "2023-03-12",
+"m": "Newroz SC",
+"v": "Naft Al-Basra SC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4952383",
+"lances": []
+},
+{
+"rodada": 20,
+"data": "2023-03-12",
+"m": "Zakho SC",
+"v": "Al-Karkh SC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4952384",
+"lances": []
+},
+{
+"rodada": 20,
+"data": "2023-03-13",
+"m": "Al-Naft SC",
+"v": "Naft Missan",
+"gm": 1,
+"gv": 2,
+"tm_id": "4952385",
+"lances": []
+},
+{
+"rodada": 20,
+"data": "2023-03-30",
+"m": "Al-Najaf FC",
+"v": "Al-Quwa Al-Jawiya",
+"gm": 0,
+"gv": 2,
+"tm_id": "4952386",
+"lances": []
+},
+{
+"rodada": 21,
+"data": "2023-03-17",
+"m": "Al-Karkh SC",
+"v": "Newroz SC",
+"gm": 1,
+"gv": 1,
+"tm_id": "4952387",
+"lances": []
+},
+{
+"rodada": 21,
+"data": "2023-03-17",
+"m": "Al-Zawraa SC",
+"v": "Al-Shorta SC",
+"gm": 2,
+"gv": 1,
+"tm_id": "4952389",
+"lances": []
+},
+{
+"rodada": 21,
+"data": "2023-03-17",
+"m": "Duhok SC",
+"v": "Al-Diwaniya SC",
+"gm": 2,
+"gv": 0,
+"tm_id": "4952390",
+"lances": []
+},
+{
+"rodada": 21,
+"data": "2023-03-17",
+"m": "Karbala'a FC",
+"v": "Al-Talaba SC",
+"gm": 3,
+"gv": 1,
+"tm_id": "4952391",
+"lances": []
+},
+{
+"rodada": 21,
+"data": "2023-03-17",
+"m": "Naft Missan",
+"v": "Naft Al-Wassat SC",
+"gm": 0,
+"gv": 0,
+"tm_id": "4954456",
+"lances": []
+},
+{
+"rodada": 21,
+"data": "2023-03-18",
+"m": "Al-Hedod SC",
+"v": "Al-Naft SC",
+"gm": 4,
+"gv": 1,
+"tm_id": "4952392",
+"lances": []
+},
+{
+"rodada": 21,
+"data": "2023-03-18",
+"m": "Al-Quwa Al-Jawiya",
+"v": "Al-Qasim SC",
+"gm": 3,
+"gv": 4,
+"tm_id": "4952393",
+"lances": []
+},
+{
+"rodada": 21,
+"data": "2023-03-18",
+"m": "Al-Sinaa SC",
+"v": "Zakho SC",
+"gm": 0,
+"gv": 0,
+"tm_id": "4952394",
+"lances": []
+},
+{
+"rodada": 21,
+"data": "2023-03-18",
+"m": "Naft Al-Basra SC",
+"v": "Al-Najaf FC",
+"gm": 0,
+"gv": 2,
+"tm_id": "4952395",
+"lances": []
+},
+{
+"rodada": 21,
+"data": "2023-03-30",
+"m": "Al-Kahrbaa Club",
+"v": "Erbil SC",
+"gm": 1,
+"gv": 3,
+"tm_id": "4952396",
+"lances": []
+},
+{
+"rodada": 22,
+"data": "2023-04-02",
+"m": "Al-Diwaniya SC",
+"v": "Al-Shorta SC",
+"gm": 0,
+"gv": 3,
+"tm_id": "4952397",
+"lances": []
+},
+{
+"rodada": 22,
+"data": "2023-04-02",
+"m": "Newroz SC",
+"v": "Al-Sinaa SC",
+"gm": 3,
+"gv": 0,
+"tm_id": "4952398",
+"lances": []
+},
+{
+"rodada": 22,
+"data": "2023-04-02",
+"m": "Al-Naft SC",
+"v": "Duhok SC",
+"gm": 4,
+"gv": 0,
+"tm_id": "4952399",
+"lances": []
+},
+{
+"rodada": 22,
+"data": "2023-04-02",
+"m": "Al-Qasim SC",
+"v": "Naft Al-Basra SC",
+"gm": 0,
+"gv": 1,
+"tm_id": "4952400",
+"lances": []
+},
+{
+"rodada": 22,
+"data": "2023-04-02",
+"m": "Naft Al-Wassat SC",
+"v": "Al-Hedod SC",
+"gm": 0,
+"gv": 0,
+"tm_id": "4954457",
+"lances": []
+},
+{
+"rodada": 22,
+"data": "2023-04-03",
+"m": "Al-Talaba SC",
+"v": "Al-Kahrbaa Club",
+"gm": 1,
+"gv": 1,
+"tm_id": "4952402",
+"lances": []
+},
+{
+"rodada": 22,
+"data": "2023-04-03",
+"m": "Zakho SC",
+"v": "Al-Zawraa SC",
+"gm": 1,
+"gv": 1,
+"tm_id": "4952403",
+"lances": []
+},
+{
+"rodada": 22,
+"data": "2023-04-03",
+"m": "Al-Najaf FC",
+"v": "Al-Karkh SC",
+"gm": 2,
+"gv": 3,
+"tm_id": "4952404",
+"lances": []
+},
+{
+"rodada": 22,
+"data": "2023-04-04",
+"m": "Erbil SC",
+"v": "Naft Missan",
+"gm": 3,
+"gv": 1,
+"tm_id": "4952405",
+"lances": []
+},
+{
+"rodada": 22,
+"data": "2023-04-04",
+"m": "Karbala'a FC",
+"v": "Al-Quwa Al-Jawiya",
+"gm": 1,
+"gv": 2,
+"tm_id": "4952406",
+"lances": []
+},
+{
+"rodada": 23,
+"data": "2023-04-07",
+"m": "Al-Shorta SC",
+"v": "Al-Naft SC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4952408",
+"lances": []
+},
+{
+"rodada": 23,
+"data": "2023-04-07",
+"m": "Duhok SC",
+"v": "Naft Al-Wassat SC",
+"gm": 0,
+"gv": 0,
+"tm_id": "4954458",
+"lances": []
+},
+{
+"rodada": 23,
+"data": "2023-04-08",
+"m": "Al-Karkh SC",
+"v": "Al-Qasim SC",
+"gm": 2,
+"gv": 1,
+"tm_id": "4952409",
+"lances": []
+},
+{
+"rodada": 23,
+"data": "2023-04-08",
+"m": "Newroz SC",
+"v": "Zakho SC",
+"gm": 2,
+"gv": 1,
+"tm_id": "4952410",
+"lances": []
+},
+{
+"rodada": 23,
+"data": "2023-04-08",
+"m": "Al-Sinaa SC",
+"v": "Al-Najaf FC",
+"gm": 0,
+"gv": 1,
+"tm_id": "4952411",
+"lances": []
+},
+{
+"rodada": 23,
+"data": "2023-04-08",
+"m": "Al-Zawraa SC",
+"v": "Al-Diwaniya SC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4952412",
+"lances": []
+},
+{
+"rodada": 23,
+"data": "2023-04-09",
+"m": "Al-Hedod SC",
+"v": "Erbil SC",
+"gm": 1,
+"gv": 1,
+"tm_id": "4952413",
+"lances": []
+},
+{
+"rodada": 23,
+"data": "2023-04-09",
+"m": "Al-Quwa Al-Jawiya",
+"v": "Al-Kahrbaa Club",
+"gm": 2,
+"gv": 3,
+"tm_id": "4952414",
+"lances": []
+},
+{
+"rodada": 23,
+"data": "2023-04-09",
+"m": "Naft Al-Basra SC",
+"v": "Karbala'a FC",
+"gm": 0,
+"gv": 1,
+"tm_id": "4952415",
+"lances": []
+},
+{
+"rodada": 23,
+"data": "2023-04-09",
+"m": "Naft Missan",
+"v": "Al-Talaba SC",
+"gm": 2,
+"gv": 1,
+"tm_id": "4952416",
+"lances": []
+},
+{
+"rodada": 24,
+"data": "2023-04-17",
+"m": "Al-Qasim SC",
+"v": "Al-Sinaa SC",
+"gm": 0,
+"gv": 1,
+"tm_id": "4952417",
+"lances": []
+},
+{
+"rodada": 24,
+"data": "2023-04-18",
+"m": "Al-Naft SC",
+"v": "Al-Diwaniya SC",
+"gm": 1,
+"gv": 1,
+"tm_id": "4952418",
+"lances": []
+},
+{
+"rodada": 24,
+"data": "2023-04-18",
+"m": "Karbala'a FC",
+"v": "Al-Karkh SC",
+"gm": 2,
+"gv": 1,
+"tm_id": "4952419",
+"lances": []
+},
+{
+"rodada": 24,
+"data": "2023-04-18",
+"m": "Al-Najaf FC",
+"v": "Zakho SC",
+"gm": 3,
+"gv": 1,
+"tm_id": "4952420",
+"lances": []
+},
+{
+"rodada": 24,
+"data": "2023-04-19",
+"m": "Al-Talaba SC",
+"v": "Al-Hedod SC",
+"gm": 2,
+"gv": 2,
+"tm_id": "4952421",
+"lances": []
+},
+{
+"rodada": 24,
+"data": "2023-04-19",
+"m": "Al-Zawraa SC",
+"v": "Newroz SC",
+"gm": 3,
+"gv": 1,
+"tm_id": "4952422",
+"lances": []
+},
+{
+"rodada": 24,
+"data": "2023-04-19",
+"m": "Erbil SC",
+"v": "Duhok SC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4952423",
+"lances": []
+},
+{
+"rodada": 24,
+"data": "2023-04-19",
+"m": "Naft Al-Wassat SC",
+"v": "Al-Shorta SC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4954459",
+"lances": []
+},
+{
+"rodada": 24,
+"data": "2023-04-20",
+"m": "Al-Quwa Al-Jawiya",
+"v": "Naft Missan",
+"gm": 1,
+"gv": 1,
+"tm_id": "4952425",
+"lances": []
+},
+{
+"rodada": 24,
+"data": "2023-04-20",
+"m": "Al-Kahrbaa Club",
+"v": "Naft Al-Basra SC",
+"gm": 2,
+"gv": 2,
+"tm_id": "4952426",
+"lances": []
+},
+{
+"rodada": 25,
+"data": "2023-04-24",
+"m": "Al-Naft SC",
+"v": "Al-Zawraa SC",
+"gm": 1,
+"gv": 2,
+"tm_id": "4952427",
+"lances": []
+},
+{
+"rodada": 25,
+"data": "2023-04-24",
+"m": "Al-Sinaa SC",
+"v": "Karbala'a FC",
+"gm": 0,
+"gv": 0,
+"tm_id": "4952428",
+"lances": []
+},
+{
+"rodada": 25,
+"data": "2023-04-24",
+"m": "Duhok SC",
+"v": "Al-Talaba SC",
+"gm": 0,
+"gv": 2,
+"tm_id": "4952429",
+"lances": []
+},
+{
+"rodada": 25,
+"data": "2023-04-24",
+"m": "Newroz SC",
+"v": "Al-Najaf FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "4952430",
+"lances": []
+},
+{
+"rodada": 25,
+"data": "2023-04-24",
+"m": "Zakho SC",
+"v": "Al-Qasim SC",
+"gm": 1,
+"gv": 1,
+"tm_id": "4952431",
+"lances": []
+},
+{
+"rodada": 25,
+"data": "2023-04-25",
+"m": "Al-Hedod SC",
+"v": "Al-Quwa Al-Jawiya",
+"gm": 0,
+"gv": 2,
+"tm_id": "4952433",
+"lances": []
+},
+{
+"rodada": 25,
+"data": "2023-04-25",
+"m": "Al-Karkh SC",
+"v": "Al-Kahrbaa Club",
+"gm": 3,
+"gv": 1,
+"tm_id": "4952434",
+"lances": []
+},
+{
+"rodada": 25,
+"data": "2023-04-25",
+"m": "Naft Missan",
+"v": "Naft Al-Basra SC",
+"gm": 1,
+"gv": 1,
+"tm_id": "4952435",
+"lances": []
+},
+{
+"rodada": 25,
+"data": "2023-04-25",
+"m": "Al-Shorta SC",
+"v": "Erbil SC",
+"gm": 2,
+"gv": 1,
+"tm_id": "4952436",
+"lances": []
+},
+{
+"rodada": 25,
+"data": "2023-04-25",
+"m": "Al-Diwaniya SC",
+"v": "Naft Al-Wassat SC",
+"gm": 0,
+"gv": 2,
+"tm_id": "4954460",
+"lances": []
+},
+{
+"rodada": 26,
+"data": "2023-04-29",
+"m": "Al-Zawraa SC",
+"v": "Al-Najaf FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "4952437",
+"lances": []
+},
+{
+"rodada": 26,
+"data": "2023-04-29",
+"m": "Al-Qasim SC",
+"v": "Newroz SC",
+"gm": 1,
+"gv": 1,
+"tm_id": "4952438",
+"lances": []
+},
+{
+"rodada": 26,
+"data": "2023-04-29",
+"m": "Al-Kahrbaa Club",
+"v": "Al-Sinaa SC",
+"gm": 2,
+"gv": 0,
+"tm_id": "4952439",
+"lances": []
+},
+{
+"rodada": 26,
+"data": "2023-04-29",
+"m": "Karbala'a FC",
+"v": "Zakho SC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4952440",
+"lances": []
+},
+{
+"rodada": 26,
+"data": "2023-04-30",
+"m": "Naft Missan",
+"v": "Al-Karkh SC",
+"gm": 0,
+"gv": 0,
+"tm_id": "4952441",
+"lances": []
+},
+{
+"rodada": 26,
+"data": "2023-04-30",
+"m": "Al-Quwa Al-Jawiya",
+"v": "Duhok SC",
+"gm": 0,
+"gv": 0,
+"tm_id": "4952442",
+"lances": []
+},
+{
+"rodada": 26,
+"data": "2023-04-30",
+"m": "Al-Talaba SC",
+"v": "Al-Shorta SC",
+"gm": 0,
+"gv": 3,
+"tm_id": "4952443",
+"lances": []
+},
+{
+"rodada": 26,
+"data": "2023-04-30",
+"m": "Erbil SC",
+"v": "Al-Diwaniya SC",
+"gm": 3,
+"gv": 2,
+"tm_id": "4952444",
+"lances": []
+},
+{
+"rodada": 26,
+"data": "2023-04-30",
+"m": "Naft Al-Basra SC",
+"v": "Al-Hedod SC",
+"gm": 0,
+"gv": 0,
+"tm_id": "4952445",
+"lances": []
+},
+{
+"rodada": 26,
+"data": "2023-04-30",
+"m": "Naft Al-Wassat SC",
+"v": "Al-Naft SC",
+"gm": 0,
+"gv": 0,
+"tm_id": "4954461",
+"lances": []
+},
+{
+"rodada": 27,
+"data": "2023-05-05",
+"m": "Al-Shorta SC",
+"v": "Al-Quwa Al-Jawiya",
+"gm": 0,
+"gv": 0,
+"tm_id": "4952447",
+"lances": []
+},
+{
+"rodada": 27,
+"data": "2023-05-05",
+"m": "Al-Najaf FC",
+"v": "Al-Qasim SC",
+"gm": 0,
+"gv": 0,
+"tm_id": "4952449",
+"lances": []
+},
+{
+"rodada": 27,
+"data": "2023-05-05",
+"m": "Newroz SC",
+"v": "Karbala'a FC",
+"gm": 0,
+"gv": 1,
+"tm_id": "4952450",
+"lances": []
+},
+{
+"rodada": 27,
+"data": "2023-05-05",
+"m": "Zakho SC",
+"v": "Al-Kahrbaa Club",
+"gm": 2,
+"gv": 0,
+"tm_id": "4952451",
+"lances": []
+},
+{
+"rodada": 27,
+"data": "2023-05-05",
+"m": "Naft Al-Wassat SC",
+"v": "Al-Zawraa SC",
+"gm": 2,
+"gv": 2,
+"tm_id": "4954462",
+"lances": []
+},
+{
+"rodada": 27,
+"data": "2023-05-06",
+"m": "Al-Diwaniya SC",
+"v": "Al-Talaba SC",
+"gm": 2,
+"gv": 2,
+"tm_id": "4952452",
+"lances": []
+},
+{
+"rodada": 27,
+"data": "2023-05-06",
+"m": "Al-Karkh SC",
+"v": "Al-Hedod SC",
+"gm": 1,
+"gv": 2,
+"tm_id": "4952453",
+"lances": []
+},
+{
+"rodada": 27,
+"data": "2023-05-06",
+"m": "Al-Sinaa SC",
+"v": "Naft Missan",
+"gm": 3,
+"gv": 2,
+"tm_id": "4952454",
+"lances": []
+},
+{
+"rodada": 27,
+"data": "2023-05-06",
+"m": "Duhok SC",
+"v": "Naft Al-Basra SC",
+"gm": 2,
+"gv": 1,
+"tm_id": "4952455",
+"lances": []
+},
+{
+"rodada": 27,
+"data": "2023-05-07",
+"m": "Al-Naft SC",
+"v": "Erbil SC",
+"gm": 0,
+"gv": 2,
+"tm_id": "4952456",
+"lances": []
+},
+{
+"rodada": 28,
+"data": "2023-05-10",
+"m": "Al-Hedod SC",
+"v": "Al-Sinaa SC",
+"gm": 1,
+"gv": 2,
+"tm_id": "4952457",
+"lances": []
+},
+{
+"rodada": 28,
+"data": "2023-05-10",
+"m": "Al-Qasim SC",
+"v": "Al-Zawraa SC",
+"gm": 1,
+"gv": 1,
+"tm_id": "4952458",
+"lances": []
+},
+{
+"rodada": 28,
+"data": "2023-05-10",
+"m": "Al-Kahrbaa Club",
+"v": "Newroz SC",
+"gm": 0,
+"gv": 0,
+"tm_id": "4952459",
+"lances": []
+},
+{
+"rodada": 28,
+"data": "2023-05-10",
+"m": "Karbala'a FC",
+"v": "Al-Najaf FC",
+"gm": 0,
+"gv": 3,
+"tm_id": "4952460",
+"lances": []
+},
+{
+"rodada": 28,
+"data": "2023-05-11",
+"m": "Al-Karkh SC",
+"v": "Duhok SC",
+"gm": 0,
+"gv": 0,
+"tm_id": "4952461",
+"lances": []
+},
+{
+"rodada": 28,
+"data": "2023-05-11",
+"m": "Naft Missan",
+"v": "Zakho SC",
+"gm": 2,
+"gv": 2,
+"tm_id": "4952462",
+"lances": []
+},
+{
+"rodada": 28,
+"data": "2023-05-11",
+"m": "Al-Quwa Al-Jawiya",
+"v": "Al-Diwaniya SC",
+"gm": 9,
+"gv": 2,
+"tm_id": "4952463",
+"lances": []
+},
+{
+"rodada": 28,
+"data": "2023-05-11",
+"m": "Naft Al-Basra SC",
+"v": "Al-Shorta SC",
+"gm": 0,
+"gv": 2,
+"tm_id": "4952464",
+"lances": []
+},
+{
+"rodada": 28,
+"data": "2023-05-12",
+"m": "Al-Talaba SC",
+"v": "Al-Naft SC",
+"gm": 1,
+"gv": 2,
+"tm_id": "4952465",
+"lances": []
+},
+{
+"rodada": 28,
+"data": "2023-05-12",
+"m": "Erbil SC",
+"v": "Naft Al-Wassat SC",
+"gm": 0,
+"gv": 0,
+"tm_id": "4954463",
+"lances": []
+},
+{
+"rodada": 29,
+"data": "2023-05-17",
+"m": "Al-Qasim SC",
+"v": "Karbala'a FC",
+"gm": 3,
+"gv": 1,
+"tm_id": "4952467",
+"lances": []
+},
+{
+"rodada": 29,
+"data": "2023-05-17",
+"m": "Newroz SC",
+"v": "Naft Missan",
+"gm": 2,
+"gv": 1,
+"tm_id": "4952468",
+"lances": []
+},
+{
+"rodada": 29,
+"data": "2023-05-17",
+"m": "Al-Najaf FC",
+"v": "Al-Kahrbaa Club",
+"gm": 1,
+"gv": 0,
+"tm_id": "4952469",
+"lances": []
+},
+{
+"rodada": 29,
+"data": "2023-05-18",
+"m": "Duhok SC",
+"v": "Al-Sinaa SC",
+"gm": 2,
+"gv": 0,
+"tm_id": "4952470",
+"lances": []
+},
+{
+"rodada": 29,
+"data": "2023-05-18",
+"m": "Naft Al-Wassat SC",
+"v": "Al-Talaba SC",
+"gm": 1,
+"gv": 2,
+"tm_id": "4954464",
+"lances": []
+},
+{
+"rodada": 29,
+"data": "2023-05-19",
+"m": "Al-Diwaniya SC",
+"v": "Naft Al-Basra SC",
+"gm": 0,
+"gv": 4,
+"tm_id": "4952472",
+"lances": []
+},
+{
+"rodada": 29,
+"data": "2023-05-19",
+"m": "Al-Zawraa SC",
+"v": "Erbil SC",
+"gm": 3,
+"gv": 1,
+"tm_id": "4952473",
+"lances": []
+},
+{
+"rodada": 29,
+"data": "2023-05-19",
+"m": "Zakho SC",
+"v": "Al-Hedod SC",
+"gm": 2,
+"gv": 2,
+"tm_id": "4952474",
+"lances": []
+},
+{
+"rodada": 29,
+"data": "2023-05-20",
+"m": "Al-Naft SC",
+"v": "Al-Quwa Al-Jawiya",
+"gm": 0,
+"gv": 2,
+"tm_id": "4952475",
+"lances": []
+},
+{
+"rodada": 29,
+"data": "2023-05-20",
+"m": "Al-Shorta SC",
+"v": "Al-Karkh SC",
+"gm": 0,
+"gv": 1,
+"tm_id": "4952476",
+"lances": []
+},
+{
+"rodada": 30,
+"data": "2023-05-23",
+"m": "Naft Missan",
+"v": "Al-Najaf FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4952477",
+"lances": []
+},
+{
+"rodada": 30,
+"data": "2023-05-23",
+"m": "Al-Kahrbaa Club",
+"v": "Al-Qasim SC",
+"gm": 0,
+"gv": 0,
+"tm_id": "4952478",
+"lances": []
+},
+{
+"rodada": 30,
+"data": "2023-05-24",
+"m": "Al-Hedod SC",
+"v": "Newroz SC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4952479",
+"lances": []
+},
+{
+"rodada": 30,
+"data": "2023-05-24",
+"m": "Karbala'a FC",
+"v": "Al-Zawraa SC",
+"gm": 1,
+"gv": 1,
+"tm_id": "4952480",
+"lances": []
+},
+{
+"rodada": 30,
+"data": "2023-05-24",
+"m": "Al-Talaba SC",
+"v": "Erbil SC",
+"gm": 3,
+"gv": 1,
+"tm_id": "4952481",
+"lances": []
+},
+{
+"rodada": 30,
+"data": "2023-05-24",
+"m": "Duhok SC",
+"v": "Zakho SC",
+"gm": 1,
+"gv": 1,
+"tm_id": "4952482",
+"lances": []
+},
+{
+"rodada": 30,
+"data": "2023-05-25",
+"m": "Al-Sinaa SC",
+"v": "Al-Shorta SC",
+"gm": 0,
+"gv": 1,
+"tm_id": "4952483",
+"lances": []
+},
+{
+"rodada": 30,
+"data": "2023-05-25",
+"m": "Al-Karkh SC",
+"v": "Al-Diwaniya SC",
+"gm": 1,
+"gv": 1,
+"tm_id": "4952484",
+"lances": []
+},
+{
+"rodada": 30,
+"data": "2023-05-25",
+"m": "Naft Al-Basra SC",
+"v": "Al-Naft SC",
+"gm": 0,
+"gv": 3,
+"tm_id": "4952485",
+"lances": []
+},
+{
+"rodada": 30,
+"data": "2023-05-25",
+"m": "Al-Quwa Al-Jawiya",
+"v": "Naft Al-Wassat SC",
+"gm": 2,
+"gv": 1,
+"tm_id": "4954465",
+"lances": []
+},
+{
+"rodada": 31,
+"data": "2023-05-28",
+"m": "Al-Qasim SC",
+"v": "Naft Missan",
+"gm": 2,
+"gv": 1,
+"tm_id": "4952487",
+"lances": []
+},
+{
+"rodada": 31,
+"data": "2023-05-29",
+"m": "Al-Kahrbaa Club",
+"v": "Karbala'a FC",
+"gm": 0,
+"gv": 1,
+"tm_id": "4952488",
+"lances": []
+},
+{
+"rodada": 31,
+"data": "2023-05-29",
+"m": "Newroz SC",
+"v": "Duhok SC",
+"gm": 2,
+"gv": 1,
+"tm_id": "4952489",
+"lances": []
+},
+{
+"rodada": 31,
+"data": "2023-05-29",
+"m": "Al-Najaf FC",
+"v": "Al-Hedod SC",
+"gm": 0,
+"gv": 0,
+"tm_id": "4952490",
+"lances": []
+},
+{
+"rodada": 31,
+"data": "2023-05-29",
+"m": "Al-Zawraa SC",
+"v": "Al-Talaba SC",
+"gm": 0,
+"gv": 1,
+"tm_id": "4952491",
+"lances": []
+},
+{
+"rodada": 31,
+"data": "2023-05-30",
+"m": "Al-Naft SC",
+"v": "Al-Karkh SC",
+"gm": 3,
+"gv": 2,
+"tm_id": "4952492",
+"lances": []
+},
+{
+"rodada": 31,
+"data": "2023-05-30",
+"m": "Zakho SC",
+"v": "Al-Shorta SC",
+"gm": 0,
+"gv": 1,
+"tm_id": "4952494",
+"lances": []
+},
+{
+"rodada": 31,
+"data": "2023-05-30",
+"m": "Erbil SC",
+"v": "Al-Quwa Al-Jawiya",
+"gm": 2,
+"gv": 0,
+"tm_id": "4952495",
+"lances": []
+},
+{
+"rodada": 31,
+"data": "2023-05-30",
+"m": "Al-Diwaniya SC",
+"v": "Al-Sinaa SC",
+"gm": 2,
+"gv": 1,
+"tm_id": "4952496",
+"lances": []
+},
+{
+"rodada": 31,
+"data": "2023-05-30",
+"m": "Naft Al-Wassat SC",
+"v": "Naft Al-Basra SC",
+"gm": 0,
+"gv": 0,
+"tm_id": "4954475",
+"lances": []
+},
+{
+"rodada": 32,
+"data": "2023-06-03",
+"m": "Al-Hedod SC",
+"v": "Al-Qasim SC",
+"gm": 0,
+"gv": 0,
+"tm_id": "4952497",
+"lances": []
+},
+{
+"rodada": 32,
+"data": "2023-06-03",
+"m": "Duhok SC",
+"v": "Al-Najaf FC",
+"gm": 2,
+"gv": 4,
+"tm_id": "4952498",
+"lances": []
+},
+{
+"rodada": 32,
+"data": "2023-06-03",
+"m": "Karbala'a FC",
+"v": "Naft Missan",
+"gm": 1,
+"gv": 1,
+"tm_id": "4952499",
+"lances": []
+},
+{
+"rodada": 32,
+"data": "2023-06-03",
+"m": "Al-Zawraa SC",
+"v": "Al-Kahrbaa Club",
+"gm": 0,
+"gv": 1,
+"tm_id": "4952500",
+"lances": []
+},
+{
+"rodada": 32,
+"data": "2023-06-04",
+"m": "Al-Sinaa SC",
+"v": "Al-Naft SC",
+"gm": 3,
+"gv": 0,
+"tm_id": "4952502",
+"lances": []
+},
+{
+"rodada": 32,
+"data": "2023-06-04",
+"m": "Al-Shorta SC",
+"v": "Newroz SC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4952503",
+"lances": []
+},
+{
+"rodada": 32,
+"data": "2023-06-04",
+"m": "Zakho SC",
+"v": "Al-Diwaniya SC",
+"gm": 2,
+"gv": 1,
+"tm_id": "4952504",
+"lances": []
+},
+{
+"rodada": 32,
+"data": "2023-06-04",
+"m": "Naft Al-Basra SC",
+"v": "Erbil SC",
+"gm": 1,
+"gv": 3,
+"tm_id": "4952505",
+"lances": []
+},
+{
+"rodada": 32,
+"data": "2023-06-04",
+"m": "Al-Talaba SC",
+"v": "Al-Quwa Al-Jawiya",
+"gm": 1,
+"gv": 2,
+"tm_id": "4952506",
+"lances": []
+},
+{
+"rodada": 32,
+"data": "2023-06-04",
+"m": "Al-Karkh SC",
+"v": "Naft Al-Wassat SC",
+"gm": 0,
+"gv": 0,
+"tm_id": "4954466",
+"lances": []
+},
+{
+"rodada": 33,
+"data": "2023-06-23",
+"m": "Naft Al-Wassat SC",
+"v": "Al-Sinaa SC",
+"gm": 1,
+"gv": 1,
+"tm_id": "4954467",
+"lances": []
+},
+{
+"rodada": 33,
+"data": "2023-06-24",
+"m": "Al-Diwaniya SC",
+"v": "Newroz SC",
+"gm": 1,
+"gv": 3,
+"tm_id": "4952508",
+"lances": []
+},
+{
+"rodada": 33,
+"data": "2023-06-24",
+"m": "Al-Hedod SC",
+"v": "Karbala'a FC",
+"gm": 2,
+"gv": 4,
+"tm_id": "4952509",
+"lances": []
+},
+{
+"rodada": 33,
+"data": "2023-06-24",
+"m": "Naft Missan",
+"v": "Al-Kahrbaa Club",
+"gm": 2,
+"gv": 2,
+"tm_id": "4952510",
+"lances": []
+},
+{
+"rodada": 33,
+"data": "2023-06-24",
+"m": "Al-Quwa Al-Jawiya",
+"v": "Al-Zawraa SC",
+"gm": 0,
+"gv": 1,
+"tm_id": "4952511",
+"lances": []
+},
+{
+"rodada": 33,
+"data": "2023-06-24",
+"m": "Al-Qasim SC",
+"v": "Duhok SC",
+"gm": 0,
+"gv": 0,
+"tm_id": "4952512",
+"lances": []
+},
+{
+"rodada": 33,
+"data": "2023-06-25",
+"m": "Al-Naft SC",
+"v": "Zakho SC",
+"gm": 1,
+"gv": 1,
+"tm_id": "4952513",
+"lances": []
+},
+{
+"rodada": 33,
+"data": "2023-06-25",
+"m": "Al-Talaba SC",
+"v": "Naft Al-Basra SC",
+"gm": 2,
+"gv": 1,
+"tm_id": "4952514",
+"lances": []
+},
+{
+"rodada": 33,
+"data": "2023-06-25",
+"m": "Erbil SC",
+"v": "Al-Karkh SC",
+"gm": 0,
+"gv": 0,
+"tm_id": "4952515",
+"lances": []
+},
+{
+"rodada": 33,
+"data": "2023-06-25",
+"m": "Al-Najaf FC",
+"v": "Al-Shorta SC",
+"gm": 0,
+"gv": 5,
+"tm_id": "4952516",
+"lances": []
+},
+{
+"rodada": 34,
+"data": "2023-06-29",
+"m": "Al-Diwaniya SC",
+"v": "Al-Najaf FC",
+"gm": 1,
+"gv": 2,
+"tm_id": "4952517",
+"lances": []
+},
+{
+"rodada": 34,
+"data": "2023-06-29",
+"m": "Al-Zawraa SC",
+"v": "Naft Missan",
+"gm": 1,
+"gv": 2,
+"tm_id": "4952518",
+"lances": []
+},
+{
+"rodada": 34,
+"data": "2023-06-29",
+"m": "Duhok SC",
+"v": "Karbala'a FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "4952519",
+"lances": []
+},
+{
+"rodada": 34,
+"data": "2023-06-29",
+"m": "Al-Kahrbaa Club",
+"v": "Al-Hedod SC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4952520",
+"lances": []
+},
+{
+"rodada": 34,
+"data": "2023-06-30",
+"m": "Al-Karkh SC",
+"v": "Al-Talaba SC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4952521",
+"lances": []
+},
+{
+"rodada": 34,
+"data": "2023-06-30",
+"m": "Al-Shorta SC",
+"v": "Al-Qasim SC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4952522",
+"lances": []
+},
+{
+"rodada": 34,
+"data": "2023-06-30",
+"m": "Al-Sinaa SC",
+"v": "Erbil SC",
+"gm": 1,
+"gv": 2,
+"tm_id": "4952523",
+"lances": []
+},
+{
+"rodada": 34,
+"data": "2023-06-30",
+"m": "Naft Al-Basra SC",
+"v": "Al-Quwa Al-Jawiya",
+"gm": 1,
+"gv": 1,
+"tm_id": "4952524",
+"lances": []
+},
+{
+"rodada": 34,
+"data": "2023-06-30",
+"m": "Newroz SC",
+"v": "Al-Naft SC",
+"gm": 2,
+"gv": 2,
+"tm_id": "4952525",
+"lances": []
+},
+{
+"rodada": 34,
+"data": "2023-06-30",
+"m": "Zakho SC",
+"v": "Naft Al-Wassat SC",
+"gm": 2,
+"gv": 1,
+"tm_id": "4954468",
+"lances": []
+},
+{
+"rodada": 35,
+"data": "2023-07-03",
+"m": "Al-Hedod SC",
+"v": "Naft Missan",
+"gm": 3,
+"gv": 1,
+"tm_id": "4952527",
+"lances": []
+},
+{
+"rodada": 35,
+"data": "2023-07-04",
+"m": "Al-Talaba SC",
+"v": "Al-Sinaa SC",
+"gm": 2,
+"gv": 1,
+"tm_id": "4952528",
+"lances": []
+},
+{
+"rodada": 35,
+"data": "2023-07-04",
+"m": "Duhok SC",
+"v": "Al-Kahrbaa Club",
+"gm": 2,
+"gv": 2,
+"tm_id": "4952529",
+"lances": []
+},
+{
+"rodada": 35,
+"data": "2023-07-05",
+"m": "Al-Naft SC",
+"v": "Al-Najaf FC",
+"gm": 0,
+"gv": 0,
+"tm_id": "4952530",
+"lances": []
+},
+{
+"rodada": 35,
+"data": "2023-07-05",
+"m": "Al-Quwa Al-Jawiya",
+"v": "Al-Karkh SC",
+"gm": 2,
+"gv": 1,
+"tm_id": "4952531",
+"lances": []
+},
+{
+"rodada": 35,
+"data": "2023-07-05",
+"m": "Erbil SC",
+"v": "Zakho SC",
+"gm": 2,
+"gv": 1,
+"tm_id": "4952532",
+"lances": []
+},
+{
+"rodada": 35,
+"data": "2023-07-05",
+"m": "Karbala'a FC",
+"v": "Al-Shorta SC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4952533",
+"lances": []
+},
+{
+"rodada": 35,
+"data": "2023-07-05",
+"m": "Naft Al-Basra SC",
+"v": "Al-Zawraa SC",
+"gm": 0,
+"gv": 0,
+"tm_id": "4952534",
+"lances": []
+},
+{
+"rodada": 35,
+"data": "2023-07-05",
+"m": "Naft Al-Wassat SC",
+"v": "Newroz SC",
+"gm": 0,
+"gv": 2,
+"tm_id": "4954469",
+"lances": []
+},
+{
+"rodada": 35,
+"data": "2023-07-06",
+"m": "Al-Qasim SC",
+"v": "Al-Diwaniya SC",
+"gm": 3,
+"gv": 0,
+"tm_id": "4952536",
+"lances": []
+},
+{
+"rodada": 36,
+"data": "2023-07-09",
+"m": "Naft Missan",
+"v": "Duhok SC",
+"gm": 1,
+"gv": 1,
+"tm_id": "4952537",
+"lances": []
+},
+{
+"rodada": 36,
+"data": "2023-07-10",
+"m": "Al-Sinaa SC",
+"v": "Al-Quwa Al-Jawiya",
+"gm": 0,
+"gv": 2,
+"tm_id": "4952538",
+"lances": []
+},
+{
+"rodada": 36,
+"data": "2023-07-10",
+"m": "Newroz SC",
+"v": "Erbil SC",
+"gm": 2,
+"gv": 1,
+"tm_id": "4952539",
+"lances": []
+},
+{
+"rodada": 36,
+"data": "2023-07-10",
+"m": "Al-Hedod SC",
+"v": "Al-Zawraa SC",
+"gm": 0,
+"gv": 1,
+"tm_id": "4952540",
+"lances": []
+},
+{
+"rodada": 36,
+"data": "2023-07-10",
+"m": "Al-Diwaniya SC",
+"v": "Karbala'a FC",
+"gm": 1,
+"gv": 3,
+"tm_id": "4952541",
+"lances": []
+},
+{
+"rodada": 36,
+"data": "2023-07-10",
+"m": "Zakho SC",
+"v": "Al-Talaba SC",
+"gm": 1,
+"gv": 1,
+"tm_id": "4952542",
+"lances": []
+},
+{
+"rodada": 36,
+"data": "2023-07-10",
+"m": "Al-Shorta SC",
+"v": "Al-Kahrbaa Club",
+"gm": 2,
+"gv": 0,
+"tm_id": "4952543",
+"lances": []
+},
+{
+"rodada": 36,
+"data": "2023-07-11",
+"m": "Al-Karkh SC",
+"v": "Naft Al-Basra SC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4952544",
+"lances": []
+},
+{
+"rodada": 36,
+"data": "2023-07-11",
+"m": "Al-Naft SC",
+"v": "Al-Qasim SC",
+"gm": 2,
+"gv": 0,
+"tm_id": "4952546",
+"lances": []
+},
+{
+"rodada": 36,
+"data": "2023-07-11",
+"m": "Al-Najaf FC",
+"v": "Naft Al-Wassat SC",
+"gm": 3,
+"gv": 1,
+"tm_id": "4954470",
+"lances": []
+},
+{
+"rodada": 37,
+"data": "2023-07-15",
+"m": "Al-Talaba SC",
+"v": "Newroz SC",
+"gm": 2,
+"gv": 1,
+"tm_id": "4952547",
+"lances": []
+},
+{
+"rodada": 37,
+"data": "2023-07-15",
+"m": "Duhok SC",
+"v": "Al-Hedod SC",
+"gm": 0,
+"gv": 2,
+"tm_id": "4952548",
+"lances": []
+},
+{
+"rodada": 37,
+"data": "2023-07-15",
+"m": "Naft Missan",
+"v": "Al-Shorta SC",
+"gm": 0,
+"gv": 3,
+"tm_id": "4952549",
+"lances": []
+},
+{
+"rodada": 37,
+"data": "2023-07-15",
+"m": "Al-Kahrbaa Club",
+"v": "Al-Diwaniya SC",
+"gm": 5,
+"gv": 0,
+"tm_id": "4952550",
+"lances": []
+},
+{
+"rodada": 37,
+"data": "2023-07-15",
+"m": "Al-Quwa Al-Jawiya",
+"v": "Zakho SC",
+"gm": 2,
+"gv": 1,
+"tm_id": "4952551",
+"lances": []
+},
+{
+"rodada": 37,
+"data": "2023-07-16",
+"m": "Naft Al-Basra SC",
+"v": "Al-Sinaa SC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4952553",
+"lances": []
+},
+{
+"rodada": 37,
+"data": "2023-07-16",
+"m": "Karbala'a FC",
+"v": "Al-Naft SC",
+"gm": 0,
+"gv": 0,
+"tm_id": "4952554",
+"lances": []
+},
+{
+"rodada": 37,
+"data": "2023-07-16",
+"m": "Erbil SC",
+"v": "Al-Najaf FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4952555",
+"lances": []
+},
+{
+"rodada": 37,
+"data": "2023-07-16",
+"m": "Al-Zawraa SC",
+"v": "Al-Karkh SC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4952556",
+"lances": []
+},
+{
+"rodada": 37,
+"data": "2023-07-16",
+"m": "Al-Qasim SC",
+"v": "Naft Al-Wassat SC",
+"gm": 2,
+"gv": 1,
+"tm_id": "4954471",
+"lances": []
+},
+{
+"rodada": 38,
+"data": "2023-07-18",
+"m": "Al-Shorta SC",
+"v": "Al-Hedod SC",
+"gm": 2,
+"gv": 1,
+"tm_id": "4952557",
+"lances": []
+},
+{
+"rodada": 38,
+"data": "2023-07-20",
+"m": "Newroz SC",
+"v": "Al-Quwa Al-Jawiya",
+"gm": 0,
+"gv": 1,
+"tm_id": "4952558",
+"lances": []
+},
+{
+"rodada": 38,
+"data": "2023-07-20",
+"m": "Al-Diwaniya SC",
+"v": "Naft Missan",
+"gm": 0,
+"gv": 1,
+"tm_id": "4952559",
+"lances": []
+},
+{
+"rodada": 38,
+"data": "2023-07-20",
+"m": "Al-Zawraa SC",
+"v": "Duhok SC",
+"gm": 1,
+"gv": 1,
+"tm_id": "4952560",
+"lances": []
+},
+{
+"rodada": 38,
+"data": "2023-07-20",
+"m": "Naft Al-Wassat SC",
+"v": "Karbala'a FC",
+"gm": 0,
+"gv": 1,
+"tm_id": "4954472",
+"lances": []
+},
+{
+"rodada": 38,
+"data": "2023-07-21",
+"m": "Al-Sinaa SC",
+"v": "Al-Karkh SC",
+"gm": 1,
+"gv": 1,
+"tm_id": "4952562",
+"lances": []
+},
+{
+"rodada": 38,
+"data": "2023-07-21",
+"m": "Zakho SC",
+"v": "Naft Al-Basra SC",
+"gm": 2,
+"gv": 2,
+"tm_id": "4952563",
+"lances": []
+},
+{
+"rodada": 38,
+"data": "2023-07-21",
+"m": "Erbil SC",
+"v": "Al-Qasim SC",
+"gm": 3,
+"gv": 0,
+"tm_id": "4952564",
+"lances": []
+},
+{
+"rodada": 38,
+"data": "2023-07-21",
+"m": "Al-Najaf FC",
+"v": "Al-Talaba SC",
+"gm": 1,
+"gv": 2,
+"tm_id": "4952565",
+"lances": []
+},
+{
+"rodada": 38,
+"data": "2023-07-21",
+"m": "Al-Kahrbaa Club",
+"v": "Al-Naft SC",
+"gm": 0,
+"gv": 1,
+"tm_id": "4952566",
+"lances": []
+}
+]
