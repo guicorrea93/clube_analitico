@@ -484,6 +484,14 @@ PARTES = {"BRA": [
     ("", "Division d'Honneur de Grande Terre", "Super Ligue",
      "1ª fase do campeonato da Nova Caledônia de 2002 a 2011: os primeiros iam ao playoff do título com o campeão das ilhas "
      "(formato da ncl-1, decisão do Guilherme de 24/11/2026); no pacote ncl-1 é fase das edições.", True),
+    ("ILE", "Championnat des Îles", "Promotion d'Honneur",
+     "Grupo das ilhas (Lifou, Maré, Ouvéa) no 2º nível desde 2012: o vencedor vai ao acesso à Super Ligue; o pacote ncl-2 o "
+     "tem como grupo. De 2001 a 2011 dava a vaga das ilhas na fase nacional do título.", True, ""),
+],
+    "SAM": [
+    ("", "ANZ Cup", "Samoa National League",
+     "A edição de 2003 deu o título samoano desse ano (RSSSF, Wikipédia; o pacote sam-1 a conta como a edição de 2003); a de "
+     "2002 foi um torneio à parte dos clubes da Premier League, sem título.", True),
 ],
 }
 

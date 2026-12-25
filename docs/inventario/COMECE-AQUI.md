@@ -306,7 +306,7 @@ contas e acusa erro de JavaScript e rolagem lateral.
 
 ## 7. Onde parou
 
-**Etapa 3 (Oceania): feita em 25/12/2026.** A revisão das dúvidas ainda não foi feita.
+**Etapa 3 (Oceania): feita em 25/12/2026.** No GitHub: 53631feef. A revisão das dúvidas está descrita abaixo.
 - Frentes (workflow `docs/inventario/workflow-ofc.js`, 7 buscas e 1 conferência): as continentais da OFC, Nova Zelândia,
   Ilhas Salomão e Papua-Nova Guiné, Fiji, Nova Caledônia e Taiti, Vanuatu, Ilhas Cook e Samoa, Samoa Americana, Tonga,
   Tuvalu e Kiribati (13 países, pelo ranking da FIFA da seção 3 de `coleta/comum-oceania/COMECE-AQUI.md`).
@@ -322,8 +322,16 @@ contas e acusa erro de JavaScript e rolagem lateral.
 - Decisões da junção, a conferência e as dúvidas das frentes (127, mais 3 partes de confiança média) em `duvidas.md`,
   "Etapa 3, Oceania".
 
-**Próximo passo:** a revisão das dúvidas da Oceania (revisor e aplicador por frente, como na Europa); depois a etapa 4,
-**CONCACAF**, com o mesmo desenho.
+- **Revisão das dúvidas (25/12, revisor e aplicador por frente):** decisões em `ofc-decisoes.md`, resumo em `duvidas.md`,
+  "Revisão das dúvidas da Oceania": total 2.734 competições e 232 partes; Oceania com 206 competições e 10 partes. Saíram
+  dois torneios de convite da OFC, o sistema de clubes de Fiji fora da pirâmide (20 linhas) e os jogos multiesportivos de
+  Vanuatu e das Ilhas Cook; os nomes ficaram sem patrocinador. **A Oceania está fechada**; só restam as abertas sem fonte.
+- **Recado para a CONCACAF e a CAF:** a Coupe D.O.M. (Antilhas e Guiana) e as eliminatórias do Oceano Índico da copa
+  ultramarina francesa entram nessas etapas (detalhe em `duvidas.md`, "Recado para as próximas etapas").
+
+**Próximo passo:** a etapa 4, **CONCACAF**, com o mesmo desenho (frentes por país na ordem do ranking da seção 3 de
+`coleta/comum-concacaf/COMECE-AQUI.md`, conferência, junção, revisão das dúvidas). Antes, acrescente os países em `PAISES`,
+`CONFEDERACAO` e `PREPOSICAO` do `montar_inventario.py`; a página vai ser `inventario-concacaf.html`.
 
 **Etapa 2 (Europa), bloco 5: feito em 24/12/2026.** No GitHub: 9ae21cd6e. A revisão das dúvidas está descrita abaixo. **Com ele, a UEFA está
 completa na 1ª passada:** 1.594 competições e 81 partes, em 60 códigos de país (55 federações de hoje e YUG, URS, TCH, GDR,

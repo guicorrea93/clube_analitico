@@ -531,7 +531,6 @@ NZL;NRF;Northern (federação do Norte: Auckland e Northland);federação
 NZL;WBP;WaiBOP (federação de Waikato e Bay of Plenty);federação
 NZL;CAP;Capital (federação de Wellington, Hutt, Kapiti e Wairarapa);federação
 NZL;CEN;Central (federação de Manawatu, Whanganui, Taranaki, Hawke's Bay e Gisborne);federação
-NZL;MAI;Mainland (federação de Canterbury e, até 2021, Nelson e Marlborough);federação
 NZL;SOU;Southern (federação de Otago e Southland);federação
 NZL;AUK;Auckland;associação provincial
 NZL;NTL;Northland;associação provincial
@@ -556,7 +555,6 @@ NZL;FRN;Franklin;associação provincial
 SOL;CT;Honiara;cidade
 PNG;NCD;Port Moresby;cidade
 PNG;LAE;Lae;cidade
-PNG;LAHI;Lahi (associação de clubes de Lae);associação
 PNG;GKA;Goroka;cidade
 PNG;HGU;Mount Hagen;cidade
 PNG;KIM;Kimbe;cidade
@@ -566,21 +564,6 @@ PNG;WBG;Wabag;cidade
 PNG;EBR;Nova Bretanha Oriental;província
 PNG;MRL;Manus;província
 PNG;NSB;Bougainville;província
-FIJ;BA;Ba;distrito
-FIJ;LBS;Labasa;distrito
-FIJ;LEV;Levuka (Ovalau);distrito
-FIJ;LTK;Lautoka;distrito
-FIJ;NAD;Nadi;distrito
-FIJ;NAS;Nasinu;distrito
-FIJ;NAV;Navua;distrito
-FIJ;NDG;Nadogo;distrito
-FIJ;NDR;Nadroga;distrito
-FIJ;RWA;Rewa;distrito
-FIJ;SQQ;Seaqaqa;distrito
-FIJ;SUV;Suva;distrito
-FIJ;SVS;Savusavu;distrito
-FIJ;TAV;Tavua;distrito
-FIJ;TNS;Tailevu Naitasiri;distrito
 NCL;NOR;Província Norte;província
 NCL;SUD;Província Sul;província
 NCL;ILE;Ilhas Loyauté;província

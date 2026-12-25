@@ -1260,6 +1260,45 @@ reservas da Prva liga; a North Wales Football Combination.
 - **Ficaram para a revisão** as três partes de confiança média da conferência: o Championnat des Îles (NCL) na Promotion
   d'Honneur, e o Champ of Champs e a ANZ Cup (SAM) na Samoa National League (só alguns anos deram o título).
 
+### Revisão das dúvidas da Oceania (25/12/2026)
+
+Por frente, um revisor decidiu e um aplicador pôs as decisões no bruto (um workflow só). As decisões, uma por linha e com
+fonte, estão em `ofc-decisoes.md`, nesta pasta. O inventário foi de 2.757 para 2.734 competições, com 232 partes; a Oceania
+ficou com 206 competições e 10 partes.
+- **Saíram:**
+  - a OFC President's Cup (2014: só 2 das 6 vagas por direito, com convidados, um deles a seleção sub-23 de Singapura) e a
+    Melanesian Super Cup (organizada por uma empresa de eventos, sem critério de vaga): torneios de convite;
+  - em Fiji, as 15 ligas locais e os 5 knock-outs de distrito do sistema de clubes (amadores, fora da pirâmide dos
+    distritos, só dão vaga no National Club Championship, que fica como copa da federação);
+  - o Tournoi Inter-Îles do Taiti (sem critério de vaga), a liga rebelde da FFPNG (National Premier League), e os torneios de
+    futebol dos jogos multiesportivos de Vanuatu (Vanuatu National Games, Inter District Games) e das Ilhas Cook (Cook
+    Islands Games).
+- **Partes novas:** o Championnat des Îles (grupo das ilhas da Promotion d'Honneur, como no pacote ncl-2) e a ANZ Cup de
+  Samoa (a edição de 2003 deu o título; o pacote sam-1 a conta).
+- **Entraram:** as divisões de baixo das ligas regionais neozelandesas, uma linha por liga (no lugar das duas linhas que
+  juntavam ligas diferentes), e o North Otago Championship; a Première Division de Lifou (2000-2001); a Samoa Cup de
+  seleções de zonas.
+- **Nomes:** sem patrocinador, o Winfield Provincial Championship virou Provincial Championship, a VFF Bred Cup virou VFF
+  Cup (antecessora da VFF Champions League, sem unificação) e o BP Inter-District Championship de Tonga virou
+  Inter-District Championship; a FFAS Senior League virou FFAS National League (nome desde 2016); a Indian Reform League
+  virou Vriddhi Cup; a liga de Lahi virou Lahi Regional League, de Lae. Ficaram com o nome do patrocinador, por ser o único
+  conhecido: a Rothmans Cup, a Friendly Islands Biscuit Cup e a NBT Cup.
+- **Mantidas:** a Northern, a Central e a Southern League da Nova Zelândia com divisao 1 e sem parte_de (desde 2021 são a fase
+  regional da National League, mas o título delas é regional); a Coupe T.O.M. (OFC, internacional) separada da Coupe des
+  clubs champions de l'Outre-Mer, que fica MUNDO, mas com escopo internacional (é da FFF, não de confederações); a KIFF Pro
+  League como linha à parte, sem slug (o kir-1 é o Te Runga); os Tuvalu Games (a federação organiza o futebol dos jogos).
+- **Corrigidas:** 66 linhas, entre elas o fim em 2006 do National Club Championship de PNG e das ligas de associação que o
+  alimentam (depois disso, amador fora da pirâmide da PSL).
+
+**Continuam abertas:** na Nova Zelândia, as divisões de acesso das ligas provinciais antes de 1965 e as copas das federações
+(sem fonte). Para conferir numa próxima rodada: os jogos multiesportivos saíram em Vanuatu e nas Ilhas Cook, mas os de Tuvalu
+ficaram, porque a fonte diz que a federação organiza; vale olhar se o critério é o mesmo.
+
+**Recado para as próximas etapas:** a Coupe D.O.M. (Antilhas e Guiana, 1963 e 1989-2011, depois Éliminatoires
+Antilles-Guyane) entra no bruto da CONCACAF, com pais CONCACAF e escopo internacional; as Éliminatoires zone Océan Indien
+(Reunião x Mayotte, 2004-2007) entram no da CAF, com pais CAF. As duas citam na observação a linha MUNDO da Coupe des clubs
+champions de l'Outre-Mer, sem parte_de (fonte: https://rsssf.org/tablesf/franseaterrcuphist.html).
+
 ### Da conferência
 
 Nenhuma repetida. Problemas de formato e casos a decidir (a revisão das dúvidas decide):
