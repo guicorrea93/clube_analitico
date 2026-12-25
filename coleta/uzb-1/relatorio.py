@@ -55,7 +55,8 @@ discorda da RSSSF ou da matriz da Wikipédia, fica o placar que fecha a tabela d
 vale a que o transfermarkt confirma, e sem ele a da RSSSF quando a do ogol é a do dia seguinte ou põe um clube em dois
 jogos no dia; os autores e o público da RSSSF entram também nos jogos do ogol (mesmo placar). Em 1996, 1997, 1999, 2000
 e 2001 os jogos que a RSSSF não tem vêm da matriz de resultados da Wikipédia ru, sem data (D-136). Rodada com
-cabeçalho de vários dias na RSSSF (1997 e 1998): o jogo fica com o 1º dia, e a observação diz os dias. Correções com
+cabeçalho de vários dias na RSSSF (1997 e 1998): o jogo fica sem data, com "data entre ..." na observação (D-228,
+25/12/2026). Correções com
 prova em `coleta/uzb-1/explicacoes.py`. Classificação: a tabela final da RSSSF, com o campeão em cima; em 2018, a dos
 dois grupos da segunda fase. Pontos por vitória tirados da tabela (2 até 1994, 3 de 1995 em diante). Rebaixado:
 "Relegated" na tabela da RSSSF; "Relegation Playoff" só quando o clube não está na edição seguinte; readmitidos sem a
@@ -68,7 +69,8 @@ a RSSSF conta; em 2018, a da primeira fase); a tabela da RSSSF contra a da Wikip
 RSSSF e os que ficam contra a matriz da Wikipédia.
 
 **Edições sem jogos:** {sem_jogos}. **Jogos sem data:** os 90 da matriz da Wikipédia ru (1996 3, 1997 64, 1999 1,
-2000 10, 2001 12: os 11 que a RSSSF não tinha e o que ocupa o lugar da linha repetida da rodada 2) e alguns da RSSSF ("[?]" em 1995 e o jogo dado Nurafshon 0-3 Neftchi).
+2000 10, 2001 12: os 11 que a RSSSF não tinha e o que ocupa o lugar da linha repetida da rodada 2), os {n_intervalo} das
+rodadas de vários dias da RSSSF (D-228) e alguns da RSSSF ("[?]" em 1995 e o jogo dado Nurafshon 0-3 Neftchi).
 
 **Hora:** nenhuma. A do ogol não é a hora local (a diferença para a Wikipédia ru muda por temporada; UZB1-020) e saiu
 por decisão do Guilherme de 24/12/2026; volta quando houver fonte com a hora local conferida.
@@ -89,7 +91,8 @@ def main() -> None:
     por = Counter(p["temporada"] for p in part)
     sem = [e["temporada"] for e in ed if not por[e["temporada"]]]
     tit = Counter(e["campeao"] for e in ed if e["campeao"])
-    out = [CABECALHO.format(n_ed=len(ed), n_cl=len(clubes), n_j=len(part), n_g=len(gols),
+    n_intervalo = sum(1 for p in part if "data entre " in p["observacao"])
+    out = [CABECALHO.format(n_ed=len(ed), n_cl=len(clubes), n_j=len(part), n_g=len(gols), n_intervalo=n_intervalo,
                             titulos=", ".join(f"{c} {n}" for c, n in tit.most_common()),
                             sem_jogos=f"{len(sem)} ({', '.join(sem)})").strip(), "",
            "| Temporada | Clubes | Jogos | Gols | c/ autor | Fonte dos jogos | Campeão | Vice |", "|---|---|---|---|---|---|---|---|"]

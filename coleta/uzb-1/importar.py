@@ -8,7 +8,8 @@
   rebaixamento) vem da RSSSF. A liga nunca teve mata-mata (o da página é da copa); a repescagem contra a 2ª divisão fica
   de fora. Data do ogol x RSSSF: vale a que o transfermarkt confirma (1ª revisão de 16/12/2026, UZB1-006 e UZB1-007);
   sem o transfermarkt, a da RSSSF quando a do ogol é a do dia seguinte. Em 1996, 1997, 1999, 2000 e 2001 os jogos que
-  a RSSSF não tem vêm da matriz de resultados da Wikipédia ru, sem data (D-136, UZB1-014).
+  a RSSSF não tem vêm da matriz de resultados da Wikipédia ru, sem data (D-136, UZB1-014). Rodada com cabeçalho de
+  vários dias na RSSSF (1997 e 1998): o jogo fica sem data, com "data entre ..." na observação (D-228, 25/12/2026).
 - Classificação: a tabela final da RSSSF, com o campeão em cima; em 2018, a do grupo do título (1º a 6º) e a do grupo
   do rebaixamento (7º a 12º). Rebaixado: "Relegated" na tabela; "Relegation Playoff" só quando o clube não está na
   edição seguinte; os casos fora da regra (readmitidos, licença negada, desistências) em explicacoes.SITUACAO.
@@ -52,6 +53,13 @@ TEXTO_TEMPORADA = {
             "rebaixamento), em turno e returno, com os jogos da primeira fase entre os 6 contando na tabela do grupo; a "
             "classificação é a das tabelas finais dos grupos (RSSSF)",
 }
+
+
+def intervalo(dias: str) -> str:
+    """Os dias do cabeçalho em texto ("16 e 17/07", "4 a 6/09", "18, 19 e 20/03") -> o 1º e o último ("16 e 17/07",
+    "4 e 6/09", "18 e 20/03"), para a nota "data entre ..." da D-228."""
+    m = re.fullmatch(r"(\d{1,2})\D.*?(\d{1,2}/\d{2})", dias)
+    return f"{m.group(1)} e {m.group(2)}" if m else dias
 
 
 def tabela(jogos: list[dict], pv: int, sem_gols_awd: bool = False) -> dict[str, dict]:
@@ -544,8 +552,10 @@ def main() -> None:
         for k, j in enumerate(jogos, 1):
             pid = f"{tp.replace('/', '')}-{k:04d}"
             obs = list(j["obs"])
-            if j.get("varios_dias"):   # UZB1-009
-                obs.append(f"rodada de {j['varios_dias']} (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia")
+            data = j["data"]
+            if j.get("varios_dias"):   # UZB1-009 e D-228 (25/12/2026): sem data, com o intervalo na observação
+                data = ""
+                obs.append(f"data entre {intervalo(j['varios_dias'])} (a página dá só o intervalo)")
             if j["prorrogacao"]:
                 obs.append("com prorrogação")
             if j["pm"] is not None:
@@ -561,7 +571,7 @@ def main() -> None:
                 if not j.get("vencedor"):
                     obs.append("decidido fora de campo: placar dado" + (f"; {j['campo'][0]}-{j['campo'][1]} em campo" if j.get("campo") else "")
                                + (f" (RSSSF: {j['obs_fonte']})" if j.get("obs_fonte") else ""))
-            pa_l.append({"id": pid, "temporada": tp, "fase": j["fase"], "grupo": j["grupo"], "rodada": j["rodada"], "data": j["data"],
+            pa_l.append({"id": pid, "temporada": tp, "fase": j["fase"], "grupo": j["grupo"], "rodada": j["rodada"], "data": data,
                          "hora": j.get("hora"), "mandante": j["mandante"], "visitante": j["visitante"], "gols_mandante": j["gm"],
                          "gols_visitante": j["gv"], "penaltis_mandante": j["pm"], "penaltis_visitante": j["pv"],
                          "resultado_especial": esp, "estadio": None, "cidade": "", "publico": j.get("publico"),

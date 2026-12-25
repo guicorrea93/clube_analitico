@@ -91,8 +91,8 @@ VARIOS_DIAS = re.compile(r"\[\s*(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec
 
 def _varios_dias(s: str) -> str:
     """Os dias de um cabeçalho de vários dias, em texto: "Round 1 [Mar 18,19]" -> "18 e 19/03"; "[Sep 4-6]" -> "4 a 6/09".
-    A RSSSF não diz em qual deles foi cada jogo, e o jogo fica com o 1º dia (1ª revisão de 16/12/2026, UZB1-009, herdado
-    de RC5-129 e AUS1-032: a observação diz quais eram os dias)."""
+    A RSSSF não diz em qual deles foi cada jogo (1ª revisão de 16/12/2026, UZB1-009, herdado de RC5-129 e AUS1-032): o
+    leitor guarda o 1º dia, e o importar.py deixa o jogo sem data, com "data entre ..." na observação (D-228, 25/12/2026)."""
     m = VARIOS_DIAS.search(s)
     if not m:
         return ""

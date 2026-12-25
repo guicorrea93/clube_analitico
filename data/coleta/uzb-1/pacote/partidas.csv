@@ -1366,15 +1366,15 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-0133,1997,Liga,,8,1997-04-19,,Sogdiana Jizzakh,Traktor Tashkent,3,0,,,,,,,RSSSF,oez97,,
 1997-0134,1997,Liga,,8,1997-04-19,,Surkhon Termez,Bukhara,0,0,,,,,,,RSSSF,oez97,,
 1997-0135,1997,Liga,,8,1997-04-19,,Chilanzar,Zarafshon Navoiy,0,1,,,,,,,RSSSF,oez97,,
-1997-0136,1997,Liga,,16,1997-07-16,,Yangiyer,Dinamo Samarqand,3,1,,,,,,,RSSSF,oez97,,rodada de 16 e 17/07 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0137,1997,Liga,,16,1997-07-16,,Chilanzar,Sogdiana Jizzakh,4,0,,,,,,,RSSSF,oez97,,rodada de 16 e 17/07 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0138,1997,Liga,,16,1997-07-16,,Dustlik,Traktor Tashkent,2,2,,,,,,,RSSSF,oez97,,rodada de 16 e 17/07 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0139,1997,Liga,,16,1997-07-16,,Zarafshon Navoiy,Khorazm,3,1,,,,,,,RSSSF,oez97,,rodada de 16 e 17/07 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0140,1997,Liga,,16,1997-07-16,,Atlaschi,Kosonsoy,1,0,,,,,,,RSSSF,oez97,,rodada de 16 e 17/07 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0141,1997,Liga,,16,1997-07-16,,Andijon,Surkhon Termez,5,1,,,,,,,RSSSF,oez97,,rodada de 16 e 17/07 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0142,1997,Liga,,16,1997-07-16,,Pakhtakor,Neftchi Fergana,2,1,,,,,,,RSSSF,oez97,,rodada de 16 e 17/07 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0143,1997,Liga,,16,1997-07-16,,Navbahor Namangan,Bukhara,6,1,,,,,,,RSSSF,oez97,,rodada de 16 e 17/07 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0144,1997,Liga,,16,1997-07-16,,Nasaf,MHSK,2,4,,,,,,,RSSSF,oez97,,rodada de 16 e 17/07 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
+1997-0136,1997,Liga,,16,,,Yangiyer,Dinamo Samarqand,3,1,,,,,,,RSSSF,oez97,,data entre 16 e 17/07 (a página dá só o intervalo)
+1997-0137,1997,Liga,,16,,,Chilanzar,Sogdiana Jizzakh,4,0,,,,,,,RSSSF,oez97,,data entre 16 e 17/07 (a página dá só o intervalo)
+1997-0138,1997,Liga,,16,,,Dustlik,Traktor Tashkent,2,2,,,,,,,RSSSF,oez97,,data entre 16 e 17/07 (a página dá só o intervalo)
+1997-0139,1997,Liga,,16,,,Zarafshon Navoiy,Khorazm,3,1,,,,,,,RSSSF,oez97,,data entre 16 e 17/07 (a página dá só o intervalo)
+1997-0140,1997,Liga,,16,,,Atlaschi,Kosonsoy,1,0,,,,,,,RSSSF,oez97,,data entre 16 e 17/07 (a página dá só o intervalo)
+1997-0141,1997,Liga,,16,,,Andijon,Surkhon Termez,5,1,,,,,,,RSSSF,oez97,,data entre 16 e 17/07 (a página dá só o intervalo)
+1997-0142,1997,Liga,,16,,,Pakhtakor,Neftchi Fergana,2,1,,,,,,,RSSSF,oez97,,data entre 16 e 17/07 (a página dá só o intervalo)
+1997-0143,1997,Liga,,16,,,Navbahor Namangan,Bukhara,6,1,,,,,,,RSSSF,oez97,,data entre 16 e 17/07 (a página dá só o intervalo)
+1997-0144,1997,Liga,,16,,,Nasaf,MHSK,2,4,,,,,,,RSSSF,oez97,,data entre 16 e 17/07 (a página dá só o intervalo)
 1997-0145,1997,Liga,,17,1997-07-20,,Andijon,Yangiyer,6,3,,,,,,,RSSSF,oez97,,
 1997-0146,1997,Liga,,17,1997-07-20,,Dinamo Samarqand,Chilanzar,1,0,,,,,,,RSSSF,oez97,,
 1997-0147,1997,Liga,,17,1997-07-20,,Sogdiana Jizzakh,Pakhtakor,1,2,,,,,,,RSSSF,oez97,,
@@ -1410,61 +1410,61 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-0177,1997,Liga,,20,1997-08-16,,Atlaschi,Surkhon Termez,0,1,,,,,,,RSSSF,oez97,,
 1997-0178,1997,Liga,,20,1997-08-16,,Nasaf,Traktor Tashkent,5,1,,,,,,,RSSSF,oez97,,
 1997-0179,1997,Liga,,20,1997-08-16,,Pakhtakor,Bukhara,3,0,,,,,,,RSSSF,oez97,,
-1997-0180,1997,Liga,,21,1997-08-19,,Traktor Tashkent,Navbahor Namangan,1,2,,,,,,,RSSSF,oez97,,rodada de 19 e 20/08 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0181,1997,Liga,,21,1997-08-19,,Bukhara,Chilanzar,1,1,,,,,,,RSSSF,oez97,,rodada de 19 e 20/08 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0182,1997,Liga,,21,1997-08-19,,Khorazm,Nasaf,6,2,,,,,,,RSSSF,oez97,,rodada de 19 e 20/08 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0183,1997,Liga,,21,1997-08-19,,Kosonsoy,Dustlik,1,2,,,,,,,RSSSF,oez97,,rodada de 19 e 20/08 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0184,1997,Liga,,21,1997-08-19,,Atlaschi,Zarafshon Navoiy,1,4,,,,,,,RSSSF,oez97,,rodada de 19 e 20/08 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0185,1997,Liga,,21,1997-08-19,,Sogdiana Jizzakh,Andijon,1,1,,,,,,,RSSSF,oez97,,rodada de 19 e 20/08 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0186,1997,Liga,,21,1997-08-19,,Surkhon Termez,Dinamo Samarqand,8,0,,,,,,,RSSSF,oez97,,rodada de 19 e 20/08 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0187,1997,Liga,,21,1997-08-19,,Neftchi Fergana,Yangiyer,3,0,,,,,,,RSSSF,oez97,,rodada de 19 e 20/08 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0188,1997,Liga,,21,1997-08-19,,MHSK,Pakhtakor,1,2,,,,,,,RSSSF,oez97,,rodada de 19 e 20/08 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0189,1997,Liga,,22,1997-08-25,,Dinamo Samarqand,Sogdiana Jizzakh,3,1,,,,,,,RSSSF,oez97,,"rodada de 25, 26 e 27/08 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia"
-1997-0190,1997,Liga,,22,1997-08-25,,Yangiyer,Bukhara,1,2,,,,,,,RSSSF,oez97,,"rodada de 25, 26 e 27/08 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia"
-1997-0191,1997,Liga,,22,1997-08-25,,Navbahor Namangan,Khorazm,5,1,,,,,,,RSSSF,oez97,,"rodada de 25, 26 e 27/08 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia"
-1997-0192,1997,Liga,,22,1997-08-25,,Nasaf,Kosonsoy,4,0,,,,,,,RSSSF,oez97,,"rodada de 25, 26 e 27/08 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia"
-1997-0193,1997,Liga,,22,1997-08-25,,Pakhtakor,Traktor Tashkent,3,0,,,,,,,RSSSF,oez97,,"rodada de 25, 26 e 27/08 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia"
-1997-0194,1997,Liga,,22,1997-08-25,,Zarafshon Navoiy,Surkhon Termez,4,0,,,,,,,RSSSF,oez97,,"rodada de 25, 26 e 27/08 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia"
-1997-0195,1997,Liga,,22,1997-08-25,,Andijon,Neftchi Fergana,0,1,,,,,,,RSSSF,oez97,,"rodada de 25, 26 e 27/08 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia"
-1997-0196,1997,Liga,,22,1997-08-25,,Dustlik,Atlaschi,7,1,,,,,,,RSSSF,oez97,,"rodada de 25, 26 e 27/08 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia"
-1997-0197,1997,Liga,,22,1997-08-25,,Chilanzar,MHSK,0,3,,,awd,,,,RSSSF,oez97,,"rodada de 25, 26 e 27/08 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia; decidido fora de campo: placar dado (RSSSF: awarded 0:3 because Mavlyanov was ineligible to play; original score 5:5, scorers: Usmandiarov,Seytkamalov, Malchevskiy(2),Shoimkulov(own goal)-Khasanov(2),)"
+1997-0180,1997,Liga,,21,,,Traktor Tashkent,Navbahor Namangan,1,2,,,,,,,RSSSF,oez97,,data entre 19 e 20/08 (a página dá só o intervalo)
+1997-0181,1997,Liga,,21,,,Bukhara,Chilanzar,1,1,,,,,,,RSSSF,oez97,,data entre 19 e 20/08 (a página dá só o intervalo)
+1997-0182,1997,Liga,,21,,,Khorazm,Nasaf,6,2,,,,,,,RSSSF,oez97,,data entre 19 e 20/08 (a página dá só o intervalo)
+1997-0183,1997,Liga,,21,,,Kosonsoy,Dustlik,1,2,,,,,,,RSSSF,oez97,,data entre 19 e 20/08 (a página dá só o intervalo)
+1997-0184,1997,Liga,,21,,,Atlaschi,Zarafshon Navoiy,1,4,,,,,,,RSSSF,oez97,,data entre 19 e 20/08 (a página dá só o intervalo)
+1997-0185,1997,Liga,,21,,,Sogdiana Jizzakh,Andijon,1,1,,,,,,,RSSSF,oez97,,data entre 19 e 20/08 (a página dá só o intervalo)
+1997-0186,1997,Liga,,21,,,Surkhon Termez,Dinamo Samarqand,8,0,,,,,,,RSSSF,oez97,,data entre 19 e 20/08 (a página dá só o intervalo)
+1997-0187,1997,Liga,,21,,,Neftchi Fergana,Yangiyer,3,0,,,,,,,RSSSF,oez97,,data entre 19 e 20/08 (a página dá só o intervalo)
+1997-0188,1997,Liga,,21,,,MHSK,Pakhtakor,1,2,,,,,,,RSSSF,oez97,,data entre 19 e 20/08 (a página dá só o intervalo)
+1997-0189,1997,Liga,,22,,,Dinamo Samarqand,Sogdiana Jizzakh,3,1,,,,,,,RSSSF,oez97,,data entre 25 e 27/08 (a página dá só o intervalo)
+1997-0190,1997,Liga,,22,,,Yangiyer,Bukhara,1,2,,,,,,,RSSSF,oez97,,data entre 25 e 27/08 (a página dá só o intervalo)
+1997-0191,1997,Liga,,22,,,Navbahor Namangan,Khorazm,5,1,,,,,,,RSSSF,oez97,,data entre 25 e 27/08 (a página dá só o intervalo)
+1997-0192,1997,Liga,,22,,,Nasaf,Kosonsoy,4,0,,,,,,,RSSSF,oez97,,data entre 25 e 27/08 (a página dá só o intervalo)
+1997-0193,1997,Liga,,22,,,Pakhtakor,Traktor Tashkent,3,0,,,,,,,RSSSF,oez97,,data entre 25 e 27/08 (a página dá só o intervalo)
+1997-0194,1997,Liga,,22,,,Zarafshon Navoiy,Surkhon Termez,4,0,,,,,,,RSSSF,oez97,,data entre 25 e 27/08 (a página dá só o intervalo)
+1997-0195,1997,Liga,,22,,,Andijon,Neftchi Fergana,0,1,,,,,,,RSSSF,oez97,,data entre 25 e 27/08 (a página dá só o intervalo)
+1997-0196,1997,Liga,,22,,,Dustlik,Atlaschi,7,1,,,,,,,RSSSF,oez97,,data entre 25 e 27/08 (a página dá só o intervalo)
+1997-0197,1997,Liga,,22,,,Chilanzar,MHSK,0,3,,,awd,,,,RSSSF,oez97,,"data entre 25 e 27/08 (a página dá só o intervalo); decidido fora de campo: placar dado (RSSSF: awarded 0:3 because Mavlyanov was ineligible to play; original score 5:5, scorers: Usmandiarov,Seytkamalov, Malchevskiy(2),Shoimkulov(own goal)-Khasanov(2),)"
 1997-0198,1997,Liga,,20,1997-09-02,,Chilanzar,Neftchi Fergana,1,2,,,,,,,RSSSF,oez97,,
-1997-0199,1997,Liga,,23,1997-09-04,,Atlaschi,Nasaf,1,4,,,,,,,RSSSF,oez97,,rodada de 4 a 6/09 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0200,1997,Liga,,23,1997-09-04,,Zarafshon Navoiy,Dustlik,0,3,,,,,,,RSSSF,oez97,,rodada de 4 a 6/09 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0201,1997,Liga,,23,1997-09-04,,Khorazm,Pakhtakor,2,3,,,,,,,RSSSF,oez97,,rodada de 4 a 6/09 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0202,1997,Liga,,23,1997-09-04,,Kosonsoy,Navbahor Namangan,1,3,,,,,,,RSSSF,oez97,,rodada de 4 a 6/09 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0203,1997,Liga,,23,1997-09-04,,Bukhara,Andijon,1,1,,,,,,,RSSSF,oez97,,rodada de 4 a 6/09 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0204,1997,Liga,,23,1997-09-04,,Surkhon Termez,Sogdiana Jizzakh,1,1,,,,,,,RSSSF,oez97,,rodada de 4 a 6/09 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0205,1997,Liga,,23,1997-09-04,,Traktor Tashkent,Chilanzar,2,2,,,,,,,RSSSF,oez97,,rodada de 4 a 6/09 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0206,1997,Liga,,23,1997-09-04,,MHSK,Yangiyer,3,1,,,,,,,RSSSF,oez97,,rodada de 4 a 6/09 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0207,1997,Liga,,23,1997-09-04,,Neftchi Fergana,Dinamo Samarqand,8,0,,,,,,,RSSSF,oez97,,rodada de 4 a 6/09 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0208,1997,Liga,,24,1997-09-09,,Chilanzar,Khorazm,1,3,,,,,,,RSSSF,oez97,,rodada de 9 e 10/09 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0209,1997,Liga,,24,1997-09-09,,Yangiyer,Traktor Tashkent,1,1,,,,,,,RSSSF,oez97,,rodada de 9 e 10/09 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0210,1997,Liga,,24,1997-09-09,,Nasaf,Zarafshon Navoiy,3,1,,,,,,,RSSSF,oez97,,rodada de 9 e 10/09 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0211,1997,Liga,,24,1997-09-09,,Dinamo Samarqand,Bukhara,2,2,,,,,,,RSSSF,oez97,,rodada de 9 e 10/09 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0212,1997,Liga,,24,1997-09-09,,Surkhon Termez,Dustlik,2,1,,,,,,,RSSSF,oez97,,rodada de 9 e 10/09 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0213,1997,Liga,,24,1997-09-09,,Navbahor Namangan,Atlaschi,6,1,,,,,,,RSSSF,oez97,,rodada de 9 e 10/09 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0214,1997,Liga,,24,1997-09-09,,Andijon,MHSK,1,1,,,,,,,RSSSF,oez97,,rodada de 9 e 10/09 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0215,1997,Liga,,24,1997-09-09,,Sogdiana Jizzakh,Neftchi Fergana,2,0,,,,,,,RSSSF,oez97,,rodada de 9 e 10/09 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0216,1997,Liga,,24,1997-09-09,,Pakhtakor,Kosonsoy,0,1,,,,,,,RSSSF,oez97,,rodada de 9 e 10/09 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0217,1997,Liga,,25,1997-09-14,,Traktor Tashkent,Andijon,2,1,,,,,,,RSSSF,oez97,,rodada de 14 e 15/09 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0218,1997,Liga,,25,1997-09-14,,Atlaschi,Pakhtakor,1,5,,,,,,,RSSSF,oez97,,rodada de 14 e 15/09 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0219,1997,Liga,,25,1997-09-14,,Zarafshon Navoiy,Navbahor Namangan,0,3,,,awd,,,,RSSSF,oez97,,"rodada de 14 e 15/09 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia; decidido fora de campo: placar dado; 4-2 em campo (RSSSF: awarded 0:3 because Zarafshan used ineligible player; originally 4:2 (Zabirov(3),Akbarov-Andreev,Soliev)"
-1997-0220,1997,Liga,,25,1997-09-14,,Dustlik,Nasaf,1,2,,,,,,,RSSSF,oez97,,rodada de 14 e 15/09 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0221,1997,Liga,,25,1997-09-14,,Kosonsoy,Chilanzar,2,2,,,,,,,RSSSF,oez97,,rodada de 14 e 15/09 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0222,1997,Liga,,25,1997-09-14,,Bukhara,Sogdiana Jizzakh,0,0,,,,,,,RSSSF,oez97,,rodada de 14 e 15/09 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0223,1997,Liga,,25,1997-09-14,,Neftchi Fergana,Surkhon Termez,2,0,,,,,,,RSSSF,oez97,,rodada de 14 e 15/09 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0224,1997,Liga,,25,1997-09-14,,MHSK,Dinamo Samarqand,6,0,,,,,,,RSSSF,oez97,,rodada de 14 e 15/09 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0225,1997,Liga,,25,1997-09-14,,Khorazm,Yangiyer,5,0,,,,,,,RSSSF,oez97,,rodada de 14 e 15/09 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0226,1997,Liga,,26,1997-09-21,,Chilanzar,Atlaschi,8,1,,,,,,,RSSSF,oez97,,rodada de 21 e 22/09 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0227,1997,Liga,,26,1997-09-21,,Pakhtakor,Zarafshon Navoiy,0,2,,,,,,,RSSSF,oez97,,rodada de 21 e 22/09 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0228,1997,Liga,,26,1997-09-21,,Navbahor Namangan,Dustlik,3,0,,,,,,,RSSSF,oez97,,rodada de 21 e 22/09 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0229,1997,Liga,,26,1997-09-21,,Andijon,Khorazm,3,1,,,,,,,RSSSF,oez97,,rodada de 21 e 22/09 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0230,1997,Liga,,26,1997-09-21,,Yangiyer,Kosonsoy,5,1,,,,,,,RSSSF,oez97,,rodada de 21 e 22/09 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0231,1997,Liga,,26,1997-09-21,,Dinamo Samarqand,Traktor Tashkent,2,3,,,,,,,RSSSF,oez97,,rodada de 21 e 22/09 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0232,1997,Liga,,26,1997-09-21,,Surkhon Termez,Nasaf,0,0,,,,,,,RSSSF,oez97,,rodada de 21 e 22/09 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0233,1997,Liga,,26,1997-09-21,,Sogdiana Jizzakh,MHSK,2,2,,,,,,,RSSSF,oez97,,rodada de 21 e 22/09 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0234,1997,Liga,,26,1997-09-21,,Neftchi Fergana,Bukhara,4,0,,,,,,,RSSSF,oez97,,rodada de 21 e 22/09 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
+1997-0199,1997,Liga,,23,,,Atlaschi,Nasaf,1,4,,,,,,,RSSSF,oez97,,data entre 4 e 6/09 (a página dá só o intervalo)
+1997-0200,1997,Liga,,23,,,Zarafshon Navoiy,Dustlik,0,3,,,,,,,RSSSF,oez97,,data entre 4 e 6/09 (a página dá só o intervalo)
+1997-0201,1997,Liga,,23,,,Khorazm,Pakhtakor,2,3,,,,,,,RSSSF,oez97,,data entre 4 e 6/09 (a página dá só o intervalo)
+1997-0202,1997,Liga,,23,,,Kosonsoy,Navbahor Namangan,1,3,,,,,,,RSSSF,oez97,,data entre 4 e 6/09 (a página dá só o intervalo)
+1997-0203,1997,Liga,,23,,,Bukhara,Andijon,1,1,,,,,,,RSSSF,oez97,,data entre 4 e 6/09 (a página dá só o intervalo)
+1997-0204,1997,Liga,,23,,,Surkhon Termez,Sogdiana Jizzakh,1,1,,,,,,,RSSSF,oez97,,data entre 4 e 6/09 (a página dá só o intervalo)
+1997-0205,1997,Liga,,23,,,Traktor Tashkent,Chilanzar,2,2,,,,,,,RSSSF,oez97,,data entre 4 e 6/09 (a página dá só o intervalo)
+1997-0206,1997,Liga,,23,,,MHSK,Yangiyer,3,1,,,,,,,RSSSF,oez97,,data entre 4 e 6/09 (a página dá só o intervalo)
+1997-0207,1997,Liga,,23,,,Neftchi Fergana,Dinamo Samarqand,8,0,,,,,,,RSSSF,oez97,,data entre 4 e 6/09 (a página dá só o intervalo)
+1997-0208,1997,Liga,,24,,,Chilanzar,Khorazm,1,3,,,,,,,RSSSF,oez97,,data entre 9 e 10/09 (a página dá só o intervalo)
+1997-0209,1997,Liga,,24,,,Yangiyer,Traktor Tashkent,1,1,,,,,,,RSSSF,oez97,,data entre 9 e 10/09 (a página dá só o intervalo)
+1997-0210,1997,Liga,,24,,,Nasaf,Zarafshon Navoiy,3,1,,,,,,,RSSSF,oez97,,data entre 9 e 10/09 (a página dá só o intervalo)
+1997-0211,1997,Liga,,24,,,Dinamo Samarqand,Bukhara,2,2,,,,,,,RSSSF,oez97,,data entre 9 e 10/09 (a página dá só o intervalo)
+1997-0212,1997,Liga,,24,,,Surkhon Termez,Dustlik,2,1,,,,,,,RSSSF,oez97,,data entre 9 e 10/09 (a página dá só o intervalo)
+1997-0213,1997,Liga,,24,,,Navbahor Namangan,Atlaschi,6,1,,,,,,,RSSSF,oez97,,data entre 9 e 10/09 (a página dá só o intervalo)
+1997-0214,1997,Liga,,24,,,Andijon,MHSK,1,1,,,,,,,RSSSF,oez97,,data entre 9 e 10/09 (a página dá só o intervalo)
+1997-0215,1997,Liga,,24,,,Sogdiana Jizzakh,Neftchi Fergana,2,0,,,,,,,RSSSF,oez97,,data entre 9 e 10/09 (a página dá só o intervalo)
+1997-0216,1997,Liga,,24,,,Pakhtakor,Kosonsoy,0,1,,,,,,,RSSSF,oez97,,data entre 9 e 10/09 (a página dá só o intervalo)
+1997-0217,1997,Liga,,25,,,Traktor Tashkent,Andijon,2,1,,,,,,,RSSSF,oez97,,data entre 14 e 15/09 (a página dá só o intervalo)
+1997-0218,1997,Liga,,25,,,Atlaschi,Pakhtakor,1,5,,,,,,,RSSSF,oez97,,data entre 14 e 15/09 (a página dá só o intervalo)
+1997-0219,1997,Liga,,25,,,Zarafshon Navoiy,Navbahor Namangan,0,3,,,awd,,,,RSSSF,oez97,,"data entre 14 e 15/09 (a página dá só o intervalo); decidido fora de campo: placar dado; 4-2 em campo (RSSSF: awarded 0:3 because Zarafshan used ineligible player; originally 4:2 (Zabirov(3),Akbarov-Andreev,Soliev)"
+1997-0220,1997,Liga,,25,,,Dustlik,Nasaf,1,2,,,,,,,RSSSF,oez97,,data entre 14 e 15/09 (a página dá só o intervalo)
+1997-0221,1997,Liga,,25,,,Kosonsoy,Chilanzar,2,2,,,,,,,RSSSF,oez97,,data entre 14 e 15/09 (a página dá só o intervalo)
+1997-0222,1997,Liga,,25,,,Bukhara,Sogdiana Jizzakh,0,0,,,,,,,RSSSF,oez97,,data entre 14 e 15/09 (a página dá só o intervalo)
+1997-0223,1997,Liga,,25,,,Neftchi Fergana,Surkhon Termez,2,0,,,,,,,RSSSF,oez97,,data entre 14 e 15/09 (a página dá só o intervalo)
+1997-0224,1997,Liga,,25,,,MHSK,Dinamo Samarqand,6,0,,,,,,,RSSSF,oez97,,data entre 14 e 15/09 (a página dá só o intervalo)
+1997-0225,1997,Liga,,25,,,Khorazm,Yangiyer,5,0,,,,,,,RSSSF,oez97,,data entre 14 e 15/09 (a página dá só o intervalo)
+1997-0226,1997,Liga,,26,,,Chilanzar,Atlaschi,8,1,,,,,,,RSSSF,oez97,,data entre 21 e 22/09 (a página dá só o intervalo)
+1997-0227,1997,Liga,,26,,,Pakhtakor,Zarafshon Navoiy,0,2,,,,,,,RSSSF,oez97,,data entre 21 e 22/09 (a página dá só o intervalo)
+1997-0228,1997,Liga,,26,,,Navbahor Namangan,Dustlik,3,0,,,,,,,RSSSF,oez97,,data entre 21 e 22/09 (a página dá só o intervalo)
+1997-0229,1997,Liga,,26,,,Andijon,Khorazm,3,1,,,,,,,RSSSF,oez97,,data entre 21 e 22/09 (a página dá só o intervalo)
+1997-0230,1997,Liga,,26,,,Yangiyer,Kosonsoy,5,1,,,,,,,RSSSF,oez97,,data entre 21 e 22/09 (a página dá só o intervalo)
+1997-0231,1997,Liga,,26,,,Dinamo Samarqand,Traktor Tashkent,2,3,,,,,,,RSSSF,oez97,,data entre 21 e 22/09 (a página dá só o intervalo)
+1997-0232,1997,Liga,,26,,,Surkhon Termez,Nasaf,0,0,,,,,,,RSSSF,oez97,,data entre 21 e 22/09 (a página dá só o intervalo)
+1997-0233,1997,Liga,,26,,,Sogdiana Jizzakh,MHSK,2,2,,,,,,,RSSSF,oez97,,data entre 21 e 22/09 (a página dá só o intervalo)
+1997-0234,1997,Liga,,26,,,Neftchi Fergana,Bukhara,4,0,,,,,,,RSSSF,oez97,,data entre 21 e 22/09 (a página dá só o intervalo)
 1997-0235,1997,Liga,,27,1997-09-30,,Traktor Tashkent,Sogdiana Jizzakh,1,1,,,,,,,RSSSF,oez97,,
 1997-0236,1997,Liga,,27,1997-09-30,,Dustlik,Pakhtakor,3,1,,,,,,,RSSSF,oez97,,
 1997-0237,1997,Liga,,27,1997-09-30,,Atlaschi,Yangiyer,1,0,,,,,,,RSSSF,oez97,,
@@ -1474,23 +1474,23 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-0241,1997,Liga,,27,1997-09-30,,Khorazm,Dinamo Samarqand,1,0,,,,,,,RSSSF,oez97,,
 1997-0242,1997,Liga,,27,1997-09-30,,Bukhara,Surkhon Termez,3,0,,,,,,,RSSSF,oez97,,
 1997-0243,1997,Liga,,27,1997-09-30,,MHSK,Neftchi Fergana,3,2,,,,,,,RSSSF,oez97,,
-1997-0244,1997,Liga,,28,1997-10-04,,Chilanzar,Dustlik,3,3,,,,,,,RSSSF,oez97,,rodada de 4 e 5/10 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0245,1997,Liga,,28,1997-10-04,,Yangiyer,Zarafshon Navoiy,2,3,,,,,,,RSSSF,oez97,,rodada de 4 e 5/10 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0246,1997,Liga,,28,1997-10-04,,Andijon,Atlaschi,5,1,,,,,,,RSSSF,oez97,,rodada de 4 e 5/10 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0247,1997,Liga,,28,1997-10-04,,Dinamo Samarqand,Kosonsoy,1,2,,,,,,,RSSSF,oez97,,rodada de 4 e 5/10 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0248,1997,Liga,,28,1997-10-04,,Sogdiana Jizzakh,Khorazm,2,0,,,,,,,RSSSF,oez97,,rodada de 4 e 5/10 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0249,1997,Liga,,28,1997-10-04,,Surkhon Termez,Navbahor Namangan,1,0,,,,,,,RSSSF,oez97,,rodada de 4 e 5/10 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0250,1997,Liga,,28,1997-10-04,,Neftchi Fergana,Traktor Tashkent,4,2,,,,,,,RSSSF,oez97,,rodada de 4 e 5/10 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0251,1997,Liga,,28,1997-10-04,,Bukhara,MHSK,2,1,,,,,,,RSSSF,oez97,,rodada de 4 e 5/10 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0252,1997,Liga,,28,1997-10-04,,Pakhtakor,Nasaf,4,3,,,,,,,RSSSF,oez97,,rodada de 4 e 5/10 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0253,1997,Liga,,29,1997-10-13,,Kosonsoy,Sogdiana Jizzakh,1,4,,,,,,,RSSSF,oez97,,rodada de 13 e 14/10 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0254,1997,Liga,,29,1997-10-13,,Khorazm,Neftchi Fergana,1,2,,,,,,,RSSSF,oez97,,rodada de 13 e 14/10 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0255,1997,Liga,,29,1997-10-13,,Traktor Tashkent,Bukhara,1,2,,,,,,,RSSSF,oez97,,rodada de 13 e 14/10 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0256,1997,Liga,,29,1997-10-13,,Atlaschi,Dinamo Samarqand,0,2,,,,,,,RSSSF,oez97,,rodada de 13 e 14/10 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0257,1997,Liga,,29,1997-10-13,,MHSK,Surkhon Termez,3,1,,,,,,,RSSSF,oez97,,rodada de 13 e 14/10 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0258,1997,Liga,,29,1997-10-13,,Dustlik,Yangiyer,4,2,,,,,,,RSSSF,oez97,,rodada de 13 e 14/10 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0259,1997,Liga,,29,1997-10-13,,Nasaf,Chilanzar,1,2,,,,,,,RSSSF,oez97,,rodada de 13 e 14/10 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1997-0260,1997,Liga,,29,1997-10-13,,Zarafshon Navoiy,Andijon,2,0,,,,,,,RSSSF,oez97,,rodada de 13 e 14/10 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
+1997-0244,1997,Liga,,28,,,Chilanzar,Dustlik,3,3,,,,,,,RSSSF,oez97,,data entre 4 e 5/10 (a página dá só o intervalo)
+1997-0245,1997,Liga,,28,,,Yangiyer,Zarafshon Navoiy,2,3,,,,,,,RSSSF,oez97,,data entre 4 e 5/10 (a página dá só o intervalo)
+1997-0246,1997,Liga,,28,,,Andijon,Atlaschi,5,1,,,,,,,RSSSF,oez97,,data entre 4 e 5/10 (a página dá só o intervalo)
+1997-0247,1997,Liga,,28,,,Dinamo Samarqand,Kosonsoy,1,2,,,,,,,RSSSF,oez97,,data entre 4 e 5/10 (a página dá só o intervalo)
+1997-0248,1997,Liga,,28,,,Sogdiana Jizzakh,Khorazm,2,0,,,,,,,RSSSF,oez97,,data entre 4 e 5/10 (a página dá só o intervalo)
+1997-0249,1997,Liga,,28,,,Surkhon Termez,Navbahor Namangan,1,0,,,,,,,RSSSF,oez97,,data entre 4 e 5/10 (a página dá só o intervalo)
+1997-0250,1997,Liga,,28,,,Neftchi Fergana,Traktor Tashkent,4,2,,,,,,,RSSSF,oez97,,data entre 4 e 5/10 (a página dá só o intervalo)
+1997-0251,1997,Liga,,28,,,Bukhara,MHSK,2,1,,,,,,,RSSSF,oez97,,data entre 4 e 5/10 (a página dá só o intervalo)
+1997-0252,1997,Liga,,28,,,Pakhtakor,Nasaf,4,3,,,,,,,RSSSF,oez97,,data entre 4 e 5/10 (a página dá só o intervalo)
+1997-0253,1997,Liga,,29,,,Kosonsoy,Sogdiana Jizzakh,1,4,,,,,,,RSSSF,oez97,,data entre 13 e 14/10 (a página dá só o intervalo)
+1997-0254,1997,Liga,,29,,,Khorazm,Neftchi Fergana,1,2,,,,,,,RSSSF,oez97,,data entre 13 e 14/10 (a página dá só o intervalo)
+1997-0255,1997,Liga,,29,,,Traktor Tashkent,Bukhara,1,2,,,,,,,RSSSF,oez97,,data entre 13 e 14/10 (a página dá só o intervalo)
+1997-0256,1997,Liga,,29,,,Atlaschi,Dinamo Samarqand,0,2,,,,,,,RSSSF,oez97,,data entre 13 e 14/10 (a página dá só o intervalo)
+1997-0257,1997,Liga,,29,,,MHSK,Surkhon Termez,3,1,,,,,,,RSSSF,oez97,,data entre 13 e 14/10 (a página dá só o intervalo)
+1997-0258,1997,Liga,,29,,,Dustlik,Yangiyer,4,2,,,,,,,RSSSF,oez97,,data entre 13 e 14/10 (a página dá só o intervalo)
+1997-0259,1997,Liga,,29,,,Nasaf,Chilanzar,1,2,,,,,,,RSSSF,oez97,,data entre 13 e 14/10 (a página dá só o intervalo)
+1997-0260,1997,Liga,,29,,,Zarafshon Navoiy,Andijon,2,0,,,,,,,RSSSF,oez97,,data entre 13 e 14/10 (a página dá só o intervalo)
 1997-0261,1997,Liga,,30,1997-10-21,,Yangiyer,Nasaf,1,2,,,,,,,RSSSF,oez97,,
 1997-0262,1997,Liga,,30,1997-10-21,,Andijon,Dustlik,4,2,,,,,,,RSSSF,oez97,,
 1997-0263,1997,Liga,,30,1997-10-21,,Dinamo Samarqand,Zarafshon Navoiy,1,1,,,,,,,RSSSF,oez97,,
@@ -1537,22 +1537,22 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-0304,1997,Liga,,34,1997-11-13,,Bukhara,Dustlik,6,3,,,,,,,RSSSF,oez97,,
 1997-0305,1997,Liga,,34,1997-11-13,,MHSK,Zarafshon Navoiy,3,2,,,,,,,RSSSF,oez97,,
 1997-0306,1997,Liga,,34,1997-11-13,,Khorazm,Kosonsoy,4,1,,,,,,,RSSSF,oez97,,
-1998-0001,1998,Liga,,1,1998-03-18,,Navbahor Namangan,Pakhtakor,1,0,,,,,,,RSSSF,oez98,,rodada de 18 e 19/03 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0002,1998,Liga,,1,1998-03-18,,Zarafshon Navoiy,Nasaf,0,0,,,,,,,RSSSF,oez98,,rodada de 18 e 19/03 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0003,1998,Liga,,1,1998-03-18,,Metallurg Bekabad,Dustlik,0,1,,,,,,,RSSSF,oez98,,rodada de 18 e 19/03 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0004,1998,Liga,,1,1998-03-18,,Khorazm,Traktor Tashkent,0,1,,,,,,,RSSSF,oez98,,rodada de 18 e 19/03 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0005,1998,Liga,,1,1998-03-18,,Surkhon Termez,Neftchi Fergana,0,3,,,,,,,RSSSF,oez98,,rodada de 18 e 19/03 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0006,1998,Liga,,1,1998-03-18,,Sogdiana Jizzakh,Andijon,1,0,,,,,,,RSSSF,oez98,,rodada de 18 e 19/03 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0007,1998,Liga,,1,1998-03-18,,Bukhara,Kokand,1,0,,,,,,,RSSSF,oez98,,rodada de 18 e 19/03 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0008,1998,Liga,,1,1998-03-18,,Kosonsoy,MHSK,1,1,,,,,,,RSSSF,oez98,,rodada de 18 e 19/03 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0009,1998,Liga,,2,1998-03-22,,Pakhtakor,Kokand,4,2,,,,,,,RSSSF,oez98,,rodada de 22 e 23/03 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0010,1998,Liga,,2,1998-03-22,,Andijon,Bukhara,2,0,,,,,,,RSSSF,oez98,,rodada de 22 e 23/03 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0011,1998,Liga,,2,1998-03-22,,Neftchi Fergana,Sogdiana Jizzakh,2,0,,,,,,,RSSSF,oez98,,rodada de 22 e 23/03 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0012,1998,Liga,,2,1998-03-22,,Dustlik,Khorazm,0,0,,,,,,,RSSSF,oez98,,rodada de 22 e 23/03 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0013,1998,Liga,,2,1998-03-22,,Nasaf,Metallurg Bekabad,2,0,,,,,,,RSSSF,oez98,,rodada de 22 e 23/03 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0014,1998,Liga,,2,1998-03-22,,Traktor Tashkent,Surkhon Termez,2,1,,,,,,,RSSSF,oez98,,rodada de 22 e 23/03 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0015,1998,Liga,,2,1998-03-22,,MHSK,Zarafshon Navoiy,0,2,,,,,,,RSSSF,oez98,,rodada de 22 e 23/03 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0016,1998,Liga,,2,1998-03-22,,Navbahor Namangan,Kosonsoy,3,0,,,,,,,RSSSF,oez98,,rodada de 22 e 23/03 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
+1998-0001,1998,Liga,,1,,,Navbahor Namangan,Pakhtakor,1,0,,,,,,,RSSSF,oez98,,data entre 18 e 19/03 (a página dá só o intervalo)
+1998-0002,1998,Liga,,1,,,Zarafshon Navoiy,Nasaf,0,0,,,,,,,RSSSF,oez98,,data entre 18 e 19/03 (a página dá só o intervalo)
+1998-0003,1998,Liga,,1,,,Metallurg Bekabad,Dustlik,0,1,,,,,,,RSSSF,oez98,,data entre 18 e 19/03 (a página dá só o intervalo)
+1998-0004,1998,Liga,,1,,,Khorazm,Traktor Tashkent,0,1,,,,,,,RSSSF,oez98,,data entre 18 e 19/03 (a página dá só o intervalo)
+1998-0005,1998,Liga,,1,,,Surkhon Termez,Neftchi Fergana,0,3,,,,,,,RSSSF,oez98,,data entre 18 e 19/03 (a página dá só o intervalo)
+1998-0006,1998,Liga,,1,,,Sogdiana Jizzakh,Andijon,1,0,,,,,,,RSSSF,oez98,,data entre 18 e 19/03 (a página dá só o intervalo)
+1998-0007,1998,Liga,,1,,,Bukhara,Kokand,1,0,,,,,,,RSSSF,oez98,,data entre 18 e 19/03 (a página dá só o intervalo)
+1998-0008,1998,Liga,,1,,,Kosonsoy,MHSK,1,1,,,,,,,RSSSF,oez98,,data entre 18 e 19/03 (a página dá só o intervalo)
+1998-0009,1998,Liga,,2,,,Pakhtakor,Kokand,4,2,,,,,,,RSSSF,oez98,,data entre 22 e 23/03 (a página dá só o intervalo)
+1998-0010,1998,Liga,,2,,,Andijon,Bukhara,2,0,,,,,,,RSSSF,oez98,,data entre 22 e 23/03 (a página dá só o intervalo)
+1998-0011,1998,Liga,,2,,,Neftchi Fergana,Sogdiana Jizzakh,2,0,,,,,,,RSSSF,oez98,,data entre 22 e 23/03 (a página dá só o intervalo)
+1998-0012,1998,Liga,,2,,,Dustlik,Khorazm,0,0,,,,,,,RSSSF,oez98,,data entre 22 e 23/03 (a página dá só o intervalo)
+1998-0013,1998,Liga,,2,,,Nasaf,Metallurg Bekabad,2,0,,,,,,,RSSSF,oez98,,data entre 22 e 23/03 (a página dá só o intervalo)
+1998-0014,1998,Liga,,2,,,Traktor Tashkent,Surkhon Termez,2,1,,,,,,,RSSSF,oez98,,data entre 22 e 23/03 (a página dá só o intervalo)
+1998-0015,1998,Liga,,2,,,MHSK,Zarafshon Navoiy,0,2,,,,,,,RSSSF,oez98,,data entre 22 e 23/03 (a página dá só o intervalo)
+1998-0016,1998,Liga,,2,,,Navbahor Namangan,Kosonsoy,3,0,,,,,,,RSSSF,oez98,,data entre 22 e 23/03 (a página dá só o intervalo)
 1998-0017,1998,Liga,,3,1998-03-28,,Metallurg Bekabad,MHSK,3,1,,,,,,,RSSSF,oez98,,
 1998-0018,1998,Liga,,3,1998-03-28,,Khorazm,Nasaf,2,2,,,,,,,RSSSF,oez98,,
 1998-0019,1998,Liga,,3,1998-03-28,,Surkhon Termez,Dustlik,2,1,,,,,,,RSSSF,oez98,,
@@ -1561,14 +1561,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-0022,1998,Liga,,3,1998-03-28,,Kosonsoy,Pakhtakor,1,2,,,,,,,RSSSF,oez98,,
 1998-0023,1998,Liga,,3,1998-03-28,,Zarafshon Navoiy,Navbahor Namangan,1,4,,,,,,,RSSSF,oez98,,
 1998-0024,1998,Liga,,3,1998-03-28,,Bukhara,Neftchi Fergana,2,0,,,,,,,RSSSF,oez98,,
-1998-0025,1998,Liga,,4,1998-04-04,,Navbahor Namangan,Metallurg Bekabad,2,0,,,,,,,RSSSF,oez98,,rodada de 4 e 5/04 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0026,1998,Liga,,4,1998-04-04,,Pakhtakor,Andijon,5,1,,,,,,,RSSSF,oez98,,rodada de 4 e 5/04 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0027,1998,Liga,,4,1998-04-04,,Dustlik,Sogdiana Jizzakh,2,0,,,,,,,RSSSF,oez98,,rodada de 4 e 5/04 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0028,1998,Liga,,4,1998-04-04,,Neftchi Fergana,Kokand,4,2,,,,,,,RSSSF,oez98,,rodada de 4 e 5/04 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0029,1998,Liga,,4,1998-04-04,,Nasaf,Surkhon Termez,1,0,,,,,,,RSSSF,oez98,,rodada de 4 e 5/04 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0030,1998,Liga,,4,1998-04-04,,Kosonsoy,Zarafshon Navoiy,0,1,,,,,,,RSSSF,oez98,,rodada de 4 e 5/04 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0031,1998,Liga,,4,1998-04-04,,Traktor Tashkent,Bukhara,0,2,,,,,,,RSSSF,oez98,,rodada de 4 e 5/04 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0032,1998,Liga,,4,1998-04-04,,MHSK,Khorazm,1,4,,,,,,,RSSSF,oez98,,rodada de 4 e 5/04 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
+1998-0025,1998,Liga,,4,,,Navbahor Namangan,Metallurg Bekabad,2,0,,,,,,,RSSSF,oez98,,data entre 4 e 5/04 (a página dá só o intervalo)
+1998-0026,1998,Liga,,4,,,Pakhtakor,Andijon,5,1,,,,,,,RSSSF,oez98,,data entre 4 e 5/04 (a página dá só o intervalo)
+1998-0027,1998,Liga,,4,,,Dustlik,Sogdiana Jizzakh,2,0,,,,,,,RSSSF,oez98,,data entre 4 e 5/04 (a página dá só o intervalo)
+1998-0028,1998,Liga,,4,,,Neftchi Fergana,Kokand,4,2,,,,,,,RSSSF,oez98,,data entre 4 e 5/04 (a página dá só o intervalo)
+1998-0029,1998,Liga,,4,,,Nasaf,Surkhon Termez,1,0,,,,,,,RSSSF,oez98,,data entre 4 e 5/04 (a página dá só o intervalo)
+1998-0030,1998,Liga,,4,,,Kosonsoy,Zarafshon Navoiy,0,1,,,,,,,RSSSF,oez98,,data entre 4 e 5/04 (a página dá só o intervalo)
+1998-0031,1998,Liga,,4,,,Traktor Tashkent,Bukhara,0,2,,,,,,,RSSSF,oez98,,data entre 4 e 5/04 (a página dá só o intervalo)
+1998-0032,1998,Liga,,4,,,MHSK,Khorazm,1,4,,,,,,,RSSSF,oez98,,data entre 4 e 5/04 (a página dá só o intervalo)
 1998-0033,1998,Liga,,5,1998-04-12,,Zarafshon Navoiy,Pakhtakor,0,1,,,,,,,RSSSF,oez98,,
 1998-0034,1998,Liga,,5,1998-04-12,,Metallurg Bekabad,Kosonsoy,3,1,,,,,,,RSSSF,oez98,,
 1998-0035,1998,Liga,,5,1998-04-12,,Khorazm,Navbahor Namangan,1,0,,,,,,,RSSSF,oez98,,
@@ -1577,30 +1577,30 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-0038,1998,Liga,,5,1998-04-12,,Bukhara,Dustlik,3,1,,,,,,,RSSSF,oez98,,
 1998-0039,1998,Liga,,5,1998-04-12,,Kokand,Traktor Tashkent,2,0,,,,,,,RSSSF,oez98,,
 1998-0040,1998,Liga,,5,1998-04-12,,Andijon,Neftchi Fergana,0,2,,,,,,,RSSSF,oez98,,
-1998-0041,1998,Liga,,6,1998-04-18,,Pakhtakor,Neftchi Fergana,1,0,,,,,,,RSSSF,oez98,,rodada de 18 a 20/04 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0042,1998,Liga,,6,1998-04-18,,Dustlik,Kokand,6,1,,,,,,,RSSSF,oez98,,rodada de 18 a 20/04 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0043,1998,Liga,,6,1998-04-18,,Zarafshon Navoiy,Metallurg Bekabad,3,0,,,,,,,RSSSF,oez98,,rodada de 18 a 20/04 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0044,1998,Liga,,6,1998-04-18,,Navbahor Namangan,Surkhon Termez,5,0,,,,,,,RSSSF,oez98,,rodada de 18 a 20/04 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0045,1998,Liga,,6,1998-04-18,,Nasaf,Bukhara,0,0,,,,,,,RSSSF,oez98,,rodada de 18 a 20/04 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0046,1998,Liga,,6,1998-04-18,,Kosonsoy,Khorazm,3,0,,,,,,,RSSSF,oez98,,rodada de 18 a 20/04 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0047,1998,Liga,,6,1998-04-18,,MHSK,Sogdiana Jizzakh,0,4,,,,,,,RSSSF,oez98,,rodada de 18 a 20/04 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0048,1998,Liga,,6,1998-04-18,,Traktor Tashkent,Andijon,1,1,,,,,,,RSSSF,oez98,,rodada de 18 a 20/04 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0049,1998,Liga,,7,1998-04-26,,Metallurg Bekabad,Pakhtakor,0,3,,,,,,,RSSSF,oez98,,rodada de 26 e 27/04 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0050,1998,Liga,,7,1998-04-26,,Khorazm,Zarafshon Navoiy,2,0,,,,,,,RSSSF,oez98,,rodada de 26 e 27/04 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0051,1998,Liga,,7,1998-04-26,,Surkhon Termez,Kosonsoy,4,0,,,,,,,RSSSF,oez98,,rodada de 26 e 27/04 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0052,1998,Liga,,7,1998-04-26,,Bukhara,MHSK,2,2,,,,,,,RSSSF,oez98,,rodada de 26 e 27/04 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0053,1998,Liga,,7,1998-04-26,,Neftchi Fergana,Traktor Tashkent,4,1,,,,,,,RSSSF,oez98,,rodada de 26 e 27/04 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0054,1998,Liga,,7,1998-04-26,,Andijon,Dustlik,2,2,,,,,,,RSSSF,oez98,,rodada de 26 e 27/04 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0055,1998,Liga,,7,1998-04-26,,Kokand,Nasaf,1,0,,,,,,,RSSSF,oez98,,rodada de 26 e 27/04 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0056,1998,Liga,,7,1998-04-26,,Sogdiana Jizzakh,Navbahor Namangan,3,1,,,,,,,RSSSF,oez98,,rodada de 26 e 27/04 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0057,1998,Liga,,8,1998-05-02,,Kosonsoy,Sogdiana Jizzakh,1,3,,,,,,,RSSSF,oez98,,rodada de 2 e 3/05 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0058,1998,Liga,,8,1998-05-02,,Metallurg Bekabad,Khorazm,2,2,,,,,,,RSSSF,oez98,,rodada de 2 e 3/05 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0059,1998,Liga,,8,1998-05-02,,Nasaf,Andijon,4,1,,,,,,,RSSSF,oez98,,rodada de 2 e 3/05 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0060,1998,Liga,,8,1998-05-02,,Dustlik,Neftchi Fergana,2,2,,,,,,,RSSSF,oez98,,rodada de 2 e 3/05 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0061,1998,Liga,,8,1998-05-02,,MHSK,Kokand,2,4,,,,,,,RSSSF,oez98,,rodada de 2 e 3/05 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0062,1998,Liga,,8,1998-05-02,,Zarafshon Navoiy,Surkhon Termez,2,2,,,,,,,RSSSF,oez98,,rodada de 2 e 3/05 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0063,1998,Liga,,8,1998-05-02,,Pakhtakor,Traktor Tashkent,2,2,,,,,,,RSSSF,oez98,,rodada de 2 e 3/05 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0064,1998,Liga,,8,1998-05-02,,Navbahor Namangan,Bukhara,2,1,,,,,,,RSSSF,oez98,,rodada de 2 e 3/05 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
+1998-0041,1998,Liga,,6,,,Pakhtakor,Neftchi Fergana,1,0,,,,,,,RSSSF,oez98,,data entre 18 e 20/04 (a página dá só o intervalo)
+1998-0042,1998,Liga,,6,,,Dustlik,Kokand,6,1,,,,,,,RSSSF,oez98,,data entre 18 e 20/04 (a página dá só o intervalo)
+1998-0043,1998,Liga,,6,,,Zarafshon Navoiy,Metallurg Bekabad,3,0,,,,,,,RSSSF,oez98,,data entre 18 e 20/04 (a página dá só o intervalo)
+1998-0044,1998,Liga,,6,,,Navbahor Namangan,Surkhon Termez,5,0,,,,,,,RSSSF,oez98,,data entre 18 e 20/04 (a página dá só o intervalo)
+1998-0045,1998,Liga,,6,,,Nasaf,Bukhara,0,0,,,,,,,RSSSF,oez98,,data entre 18 e 20/04 (a página dá só o intervalo)
+1998-0046,1998,Liga,,6,,,Kosonsoy,Khorazm,3,0,,,,,,,RSSSF,oez98,,data entre 18 e 20/04 (a página dá só o intervalo)
+1998-0047,1998,Liga,,6,,,MHSK,Sogdiana Jizzakh,0,4,,,,,,,RSSSF,oez98,,data entre 18 e 20/04 (a página dá só o intervalo)
+1998-0048,1998,Liga,,6,,,Traktor Tashkent,Andijon,1,1,,,,,,,RSSSF,oez98,,data entre 18 e 20/04 (a página dá só o intervalo)
+1998-0049,1998,Liga,,7,,,Metallurg Bekabad,Pakhtakor,0,3,,,,,,,RSSSF,oez98,,data entre 26 e 27/04 (a página dá só o intervalo)
+1998-0050,1998,Liga,,7,,,Khorazm,Zarafshon Navoiy,2,0,,,,,,,RSSSF,oez98,,data entre 26 e 27/04 (a página dá só o intervalo)
+1998-0051,1998,Liga,,7,,,Surkhon Termez,Kosonsoy,4,0,,,,,,,RSSSF,oez98,,data entre 26 e 27/04 (a página dá só o intervalo)
+1998-0052,1998,Liga,,7,,,Bukhara,MHSK,2,2,,,,,,,RSSSF,oez98,,data entre 26 e 27/04 (a página dá só o intervalo)
+1998-0053,1998,Liga,,7,,,Neftchi Fergana,Traktor Tashkent,4,1,,,,,,,RSSSF,oez98,,data entre 26 e 27/04 (a página dá só o intervalo)
+1998-0054,1998,Liga,,7,,,Andijon,Dustlik,2,2,,,,,,,RSSSF,oez98,,data entre 26 e 27/04 (a página dá só o intervalo)
+1998-0055,1998,Liga,,7,,,Kokand,Nasaf,1,0,,,,,,,RSSSF,oez98,,data entre 26 e 27/04 (a página dá só o intervalo)
+1998-0056,1998,Liga,,7,,,Sogdiana Jizzakh,Navbahor Namangan,3,1,,,,,,,RSSSF,oez98,,data entre 26 e 27/04 (a página dá só o intervalo)
+1998-0057,1998,Liga,,8,,,Kosonsoy,Sogdiana Jizzakh,1,3,,,,,,,RSSSF,oez98,,data entre 2 e 3/05 (a página dá só o intervalo)
+1998-0058,1998,Liga,,8,,,Metallurg Bekabad,Khorazm,2,2,,,,,,,RSSSF,oez98,,data entre 2 e 3/05 (a página dá só o intervalo)
+1998-0059,1998,Liga,,8,,,Nasaf,Andijon,4,1,,,,,,,RSSSF,oez98,,data entre 2 e 3/05 (a página dá só o intervalo)
+1998-0060,1998,Liga,,8,,,Dustlik,Neftchi Fergana,2,2,,,,,,,RSSSF,oez98,,data entre 2 e 3/05 (a página dá só o intervalo)
+1998-0061,1998,Liga,,8,,,MHSK,Kokand,2,4,,,,,,,RSSSF,oez98,,data entre 2 e 3/05 (a página dá só o intervalo)
+1998-0062,1998,Liga,,8,,,Zarafshon Navoiy,Surkhon Termez,2,2,,,,,,,RSSSF,oez98,,data entre 2 e 3/05 (a página dá só o intervalo)
+1998-0063,1998,Liga,,8,,,Pakhtakor,Traktor Tashkent,2,2,,,,,,,RSSSF,oez98,,data entre 2 e 3/05 (a página dá só o intervalo)
+1998-0064,1998,Liga,,8,,,Navbahor Namangan,Bukhara,2,1,,,,,,,RSSSF,oez98,,data entre 2 e 3/05 (a página dá só o intervalo)
 1998-0065,1998,Liga,,9,1998-05-09,,Khorazm,Pakhtakor,0,0,,,,,,,RSSSF,oez98,,
 1998-0066,1998,Liga,,9,1998-05-09,,Surkhon Termez,Metallurg Bekabad,4,0,,,,,,,RSSSF,oez98,,
 1998-0067,1998,Liga,,9,1998-05-09,,Sogdiana Jizzakh,Zarafshon Navoiy,3,1,,,,,,,RSSSF,oez98,,
@@ -1609,14 +1609,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-0070,1998,Liga,,9,1998-05-09,,Andijon,MHSK,3,0,,,,,,,RSSSF,oez98,,
 1998-0071,1998,Liga,,9,1998-05-09,,Neftchi Fergana,Nasaf,1,1,,,,,,,RSSSF,oez98,,
 1998-0072,1998,Liga,,9,1998-05-09,,Traktor Tashkent,Dustlik,1,0,,,,,,,RSSSF,oez98,,
-1998-0073,1998,Liga,,10,1998-05-17,,Khorazm,Surkhon Termez,0,0,,,,,,,RSSSF,oez98,,rodada de 17 e 18/05 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0074,1998,Liga,,10,1998-05-17,,Pakhtakor,Dustlik,2,1,,,,,,,RSSSF,oez98,,rodada de 17 e 18/05 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0075,1998,Liga,,10,1998-05-17,,Metallurg Bekabad,Sogdiana Jizzakh,3,1,,,,,,,RSSSF,oez98,,rodada de 17 e 18/05 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0076,1998,Liga,,10,1998-05-17,,Zarafshon Navoiy,Bukhara,4,1,,,,,,,RSSSF,oez98,,rodada de 17 e 18/05 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0077,1998,Liga,,10,1998-05-17,,Kosonsoy,Kokand,2,2,,,,,,,RSSSF,oez98,,rodada de 17 e 18/05 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0078,1998,Liga,,10,1998-05-17,,Nasaf,Traktor Tashkent,5,0,,,,,,,RSSSF,oez98,,rodada de 17 e 18/05 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0079,1998,Liga,,10,1998-05-17,,Navbahor Namangan,Andijon,3,0,,,,,,,RSSSF,oez98,,rodada de 17 e 18/05 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0080,1998,Liga,,10,1998-05-17,,MHSK,Neftchi Fergana,0,0,,,,,,,RSSSF,oez98,,rodada de 17 e 18/05 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
+1998-0073,1998,Liga,,10,,,Khorazm,Surkhon Termez,0,0,,,,,,,RSSSF,oez98,,data entre 17 e 18/05 (a página dá só o intervalo)
+1998-0074,1998,Liga,,10,,,Pakhtakor,Dustlik,2,1,,,,,,,RSSSF,oez98,,data entre 17 e 18/05 (a página dá só o intervalo)
+1998-0075,1998,Liga,,10,,,Metallurg Bekabad,Sogdiana Jizzakh,3,1,,,,,,,RSSSF,oez98,,data entre 17 e 18/05 (a página dá só o intervalo)
+1998-0076,1998,Liga,,10,,,Zarafshon Navoiy,Bukhara,4,1,,,,,,,RSSSF,oez98,,data entre 17 e 18/05 (a página dá só o intervalo)
+1998-0077,1998,Liga,,10,,,Kosonsoy,Kokand,2,2,,,,,,,RSSSF,oez98,,data entre 17 e 18/05 (a página dá só o intervalo)
+1998-0078,1998,Liga,,10,,,Nasaf,Traktor Tashkent,5,0,,,,,,,RSSSF,oez98,,data entre 17 e 18/05 (a página dá só o intervalo)
+1998-0079,1998,Liga,,10,,,Navbahor Namangan,Andijon,3,0,,,,,,,RSSSF,oez98,,data entre 17 e 18/05 (a página dá só o intervalo)
+1998-0080,1998,Liga,,10,,,MHSK,Neftchi Fergana,0,0,,,,,,,RSSSF,oez98,,data entre 17 e 18/05 (a página dá só o intervalo)
 1998-0081,1998,Liga,,11,1998-05-24,,Sogdiana Jizzakh,Khorazm,4,0,,,,,,,RSSSF,oez98,,
 1998-0082,1998,Liga,,11,1998-05-24,,Surkhon Termez,Pakhtakor,3,5,,,,,,,RSSSF,oez98,,
 1998-0083,1998,Liga,,11,1998-05-24,,Dustlik,Nasaf,0,0,,,,,,,RSSSF,oez98,,
@@ -1625,14 +1625,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-0086,1998,Liga,,11,1998-05-24,,Andijon,Kosonsoy,0,0,,,,,,,RSSSF,oez98,,
 1998-0087,1998,Liga,,11,1998-05-24,,Traktor Tashkent,MHSK,6,1,,,,,,,RSSSF,oez98,,
 1998-0088,1998,Liga,,11,1998-05-24,,Neftchi Fergana,Navbahor Namangan,3,1,,,,,,,RSSSF,oez98,,
-1998-0089,1998,Liga,,12,1998-05-29,,Pakhtakor,Nasaf,3,1,,,,,,,RSSSF,oez98,,rodada de 29 e 30/05 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0090,1998,Liga,,12,1998-05-29,,Navbahor Namangan,Traktor Tashkent,1,0,,,,,,,RSSSF,oez98,,rodada de 29 e 30/05 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0091,1998,Liga,,12,1998-05-29,,MHSK,Dustlik,0,0,,,,,,,RSSSF,oez98,,rodada de 29 e 30/05 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0092,1998,Liga,,12,1998-05-29,,Kosonsoy,Neftchi Fergana,1,3,,,,,,,RSSSF,oez98,,rodada de 29 e 30/05 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0093,1998,Liga,,12,1998-05-29,,Zarafshon Navoiy,Andijon,3,0,,,,,,,RSSSF,oez98,,rodada de 29 e 30/05 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0094,1998,Liga,,12,1998-05-29,,Metallurg Bekabad,Kokand,1,1,,,,,,,RSSSF,oez98,,rodada de 29 e 30/05 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0095,1998,Liga,,12,1998-05-29,,Khorazm,Bukhara,2,1,,,,,,,RSSSF,oez98,,rodada de 29 e 30/05 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0096,1998,Liga,,12,1998-05-29,,Surkhon Termez,Sogdiana Jizzakh,1,0,,,,,,,RSSSF,oez98,,rodada de 29 e 30/05 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
+1998-0089,1998,Liga,,12,,,Pakhtakor,Nasaf,3,1,,,,,,,RSSSF,oez98,,data entre 29 e 30/05 (a página dá só o intervalo)
+1998-0090,1998,Liga,,12,,,Navbahor Namangan,Traktor Tashkent,1,0,,,,,,,RSSSF,oez98,,data entre 29 e 30/05 (a página dá só o intervalo)
+1998-0091,1998,Liga,,12,,,MHSK,Dustlik,0,0,,,,,,,RSSSF,oez98,,data entre 29 e 30/05 (a página dá só o intervalo)
+1998-0092,1998,Liga,,12,,,Kosonsoy,Neftchi Fergana,1,3,,,,,,,RSSSF,oez98,,data entre 29 e 30/05 (a página dá só o intervalo)
+1998-0093,1998,Liga,,12,,,Zarafshon Navoiy,Andijon,3,0,,,,,,,RSSSF,oez98,,data entre 29 e 30/05 (a página dá só o intervalo)
+1998-0094,1998,Liga,,12,,,Metallurg Bekabad,Kokand,1,1,,,,,,,RSSSF,oez98,,data entre 29 e 30/05 (a página dá só o intervalo)
+1998-0095,1998,Liga,,12,,,Khorazm,Bukhara,2,1,,,,,,,RSSSF,oez98,,data entre 29 e 30/05 (a página dá só o intervalo)
+1998-0096,1998,Liga,,12,,,Surkhon Termez,Sogdiana Jizzakh,1,0,,,,,,,RSSSF,oez98,,data entre 29 e 30/05 (a página dá só o intervalo)
 1998-0097,1998,Liga,,13,1998-06-08,,Sogdiana Jizzakh,Pakhtakor,1,1,,,,,,,RSSSF,oez98,,
 1998-0098,1998,Liga,,13,1998-06-08,,Dustlik,Navbahor Namangan,1,1,,,,,,,RSSSF,oez98,,
 1998-0099,1998,Liga,,13,1998-06-08,,Bukhara,Surkhon Termez,0,0,,,,,,,RSSSF,oez98,,
@@ -1657,30 +1657,30 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-0118,1998,Liga,,15,1998-06-21,,Dustlik,Zarafshon Navoiy,5,1,,,,,,,RSSSF,oez98,,
 1998-0119,1998,Liga,,15,1998-06-21,,Nasaf,Kosonsoy,3,1,,,,,,,RSSSF,oez98,,
 1998-0120,1998,Liga,,15,1998-06-21,,MHSK,Navbahor Namangan,1,5,,,,,,,RSSSF,oez98,,
-1998-0121,1998,Liga,,16,1998-08-14,,Metallurg Bekabad,Traktor Tashkent,3,3,,,,,,,RSSSF,oez98,,rodada de 14 e 15/08 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0122,1998,Liga,,16,1998-08-14,,Sogdiana Jizzakh,Kokand,5,2,,,,,,,RSSSF,oez98,,rodada de 14 e 15/08 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0123,1998,Liga,,16,1998-08-14,,Surkhon Termez,Andijon,3,1,,,,,,,RSSSF,oez98,,rodada de 14 e 15/08 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0124,1998,Liga,,16,1998-08-14,,Khorazm,Neftchi Fergana,1,3,,,,,,,RSSSF,oez98,,rodada de 14 e 15/08 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0125,1998,Liga,,16,1998-08-14,,Zarafshon Navoiy,Dustlik,3,1,,,,,,,RSSSF,oez98,,rodada de 14 e 15/08 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0126,1998,Liga,,16,1998-08-14,,Kosonsoy,Nasaf,0,1,,,,,,,RSSSF,oez98,,rodada de 14 e 15/08 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0127,1998,Liga,,16,1998-08-14,,Navbahor Namangan,MHSK,6,1,,,,,,,RSSSF,oez98,,rodada de 14 e 15/08 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0128,1998,Liga,,16,1998-08-14,,Pakhtakor,Bukhara,5,2,,,,,,,RSSSF,oez98,,rodada de 14 e 15/08 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0129,1998,Liga,,17,1998-08-19,,Bukhara,Sogdiana Jizzakh,0,1,,,,,,,RSSSF,oez98,,rodada de 19 e 20/08 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0130,1998,Liga,,17,1998-08-19,,MHSK,Pakhtakor,1,7,,,,,,,RSSSF,oez98,,rodada de 19 e 20/08 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0131,1998,Liga,,17,1998-08-19,,Neftchi Fergana,Metallurg Bekabad,2,0,,,,,,,RSSSF,oez98,,rodada de 19 e 20/08 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0132,1998,Liga,,17,1998-08-19,,Andijon,Khorazm,2,1,,,,,,,RSSSF,oez98,,rodada de 19 e 20/08 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0133,1998,Liga,,17,1998-08-19,,Kokand,Surkhon Termez,3,2,,,,,,,RSSSF,oez98,,rodada de 19 e 20/08 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0134,1998,Liga,,17,1998-08-19,,Dustlik,Kosonsoy,4,2,,,,,,,RSSSF,oez98,,rodada de 19 e 20/08 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0135,1998,Liga,,17,1998-08-19,,Traktor Tashkent,Zarafshon Navoiy,1,1,,,,,,,RSSSF,oez98,,rodada de 19 e 20/08 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0136,1998,Liga,,17,1998-08-19,,Nasaf,Navbahor Namangan,0,1,,,,,,,RSSSF,oez98,,rodada de 19 e 20/08 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0137,1998,Liga,,18,1998-08-27,,MHSK,Nasaf,2,3,,,,,,,RSSSF,oez98,,rodada de 27 e 28/08 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0138,1998,Liga,,18,1998-08-27,,Pakhtakor,Sogdiana Jizzakh,6,1,,,,,,,RSSSF,oez98,,rodada de 27 e 28/08 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0139,1998,Liga,,18,1998-08-27,,Metallurg Bekabad,Andijon,4,2,,,,,,,RSSSF,oez98,,rodada de 27 e 28/08 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0140,1998,Liga,,18,1998-08-27,,Kosonsoy,Traktor Tashkent,3,1,,,,,,,RSSSF,oez98,,rodada de 27 e 28/08 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0141,1998,Liga,,18,1998-08-27,,Surkhon Termez,Bukhara,3,1,,,,,,,RSSSF,oez98,,rodada de 27 e 28/08 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0142,1998,Liga,,18,1998-08-27,,Khorazm,Kokand,1,0,,,,,,,RSSSF,oez98,,rodada de 27 e 28/08 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0143,1998,Liga,,18,1998-08-27,,Navbahor Namangan,Dustlik,2,2,,,,,,,RSSSF,oez98,,rodada de 27 e 28/08 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0144,1998,Liga,,18,1998-08-27,,Zarafshon Navoiy,Neftchi Fergana,1,1,,,,,,,RSSSF,oez98,,rodada de 27 e 28/08 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
+1998-0121,1998,Liga,,16,,,Metallurg Bekabad,Traktor Tashkent,3,3,,,,,,,RSSSF,oez98,,data entre 14 e 15/08 (a página dá só o intervalo)
+1998-0122,1998,Liga,,16,,,Sogdiana Jizzakh,Kokand,5,2,,,,,,,RSSSF,oez98,,data entre 14 e 15/08 (a página dá só o intervalo)
+1998-0123,1998,Liga,,16,,,Surkhon Termez,Andijon,3,1,,,,,,,RSSSF,oez98,,data entre 14 e 15/08 (a página dá só o intervalo)
+1998-0124,1998,Liga,,16,,,Khorazm,Neftchi Fergana,1,3,,,,,,,RSSSF,oez98,,data entre 14 e 15/08 (a página dá só o intervalo)
+1998-0125,1998,Liga,,16,,,Zarafshon Navoiy,Dustlik,3,1,,,,,,,RSSSF,oez98,,data entre 14 e 15/08 (a página dá só o intervalo)
+1998-0126,1998,Liga,,16,,,Kosonsoy,Nasaf,0,1,,,,,,,RSSSF,oez98,,data entre 14 e 15/08 (a página dá só o intervalo)
+1998-0127,1998,Liga,,16,,,Navbahor Namangan,MHSK,6,1,,,,,,,RSSSF,oez98,,data entre 14 e 15/08 (a página dá só o intervalo)
+1998-0128,1998,Liga,,16,,,Pakhtakor,Bukhara,5,2,,,,,,,RSSSF,oez98,,data entre 14 e 15/08 (a página dá só o intervalo)
+1998-0129,1998,Liga,,17,,,Bukhara,Sogdiana Jizzakh,0,1,,,,,,,RSSSF,oez98,,data entre 19 e 20/08 (a página dá só o intervalo)
+1998-0130,1998,Liga,,17,,,MHSK,Pakhtakor,1,7,,,,,,,RSSSF,oez98,,data entre 19 e 20/08 (a página dá só o intervalo)
+1998-0131,1998,Liga,,17,,,Neftchi Fergana,Metallurg Bekabad,2,0,,,,,,,RSSSF,oez98,,data entre 19 e 20/08 (a página dá só o intervalo)
+1998-0132,1998,Liga,,17,,,Andijon,Khorazm,2,1,,,,,,,RSSSF,oez98,,data entre 19 e 20/08 (a página dá só o intervalo)
+1998-0133,1998,Liga,,17,,,Kokand,Surkhon Termez,3,2,,,,,,,RSSSF,oez98,,data entre 19 e 20/08 (a página dá só o intervalo)
+1998-0134,1998,Liga,,17,,,Dustlik,Kosonsoy,4,2,,,,,,,RSSSF,oez98,,data entre 19 e 20/08 (a página dá só o intervalo)
+1998-0135,1998,Liga,,17,,,Traktor Tashkent,Zarafshon Navoiy,1,1,,,,,,,RSSSF,oez98,,data entre 19 e 20/08 (a página dá só o intervalo)
+1998-0136,1998,Liga,,17,,,Nasaf,Navbahor Namangan,0,1,,,,,,,RSSSF,oez98,,data entre 19 e 20/08 (a página dá só o intervalo)
+1998-0137,1998,Liga,,18,,,MHSK,Nasaf,2,3,,,,,,,RSSSF,oez98,,data entre 27 e 28/08 (a página dá só o intervalo)
+1998-0138,1998,Liga,,18,,,Pakhtakor,Sogdiana Jizzakh,6,1,,,,,,,RSSSF,oez98,,data entre 27 e 28/08 (a página dá só o intervalo)
+1998-0139,1998,Liga,,18,,,Metallurg Bekabad,Andijon,4,2,,,,,,,RSSSF,oez98,,data entre 27 e 28/08 (a página dá só o intervalo)
+1998-0140,1998,Liga,,18,,,Kosonsoy,Traktor Tashkent,3,1,,,,,,,RSSSF,oez98,,data entre 27 e 28/08 (a página dá só o intervalo)
+1998-0141,1998,Liga,,18,,,Surkhon Termez,Bukhara,3,1,,,,,,,RSSSF,oez98,,data entre 27 e 28/08 (a página dá só o intervalo)
+1998-0142,1998,Liga,,18,,,Khorazm,Kokand,1,0,,,,,,,RSSSF,oez98,,data entre 27 e 28/08 (a página dá só o intervalo)
+1998-0143,1998,Liga,,18,,,Navbahor Namangan,Dustlik,2,2,,,,,,,RSSSF,oez98,,data entre 27 e 28/08 (a página dá só o intervalo)
+1998-0144,1998,Liga,,18,,,Zarafshon Navoiy,Neftchi Fergana,1,1,,,,,,,RSSSF,oez98,,data entre 27 e 28/08 (a página dá só o intervalo)
 1998-0145,1998,Liga,,19,1998-09-05,,Traktor Tashkent,Navbahor Namangan,2,3,,,,,,,RSSSF,oez98,,
 1998-0146,1998,Liga,,19,1998-09-05,,Kokand,Metallurg Bekabad,1,1,,,,,,,RSSSF,oez98,,
 1998-0147,1998,Liga,,19,1998-09-05,,Dustlik,MHSK,4,1,,,,,,,RSSSF,oez98,,
@@ -1688,14 +1688,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-0149,1998,Liga,,19,1998-09-05,,Neftchi Fergana,Kosonsoy,7,2,,,,,,,RSSSF,oez98,,
 1998-0150,1998,Liga,,19,1998-09-05,,Sogdiana Jizzakh,Surkhon Termez,1,2,,,,,,,RSSSF,oez98,,
 1998-0151,1998,Liga,,19,1998-09-05,,Bukhara,Khorazm,4,2,,,,,,,RSSSF,oez98,,
-1998-0152,1998,Liga,,20,1998-09-10,,Pakhtakor,Surkhon Termez,7,1,,,,,,,RSSSF,oez98,,rodada de 10 e 11/09 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0153,1998,Liga,,20,1998-09-10,,Navbahor Namangan,Neftchi Fergana,2,2,,,,,,,RSSSF,oez98,,rodada de 10 e 11/09 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0154,1998,Liga,,20,1998-09-10,,Nasaf,Dustlik,0,0,,,,,,,RSSSF,oez98,,rodada de 10 e 11/09 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0155,1998,Liga,,20,1998-09-10,,MHSK,Traktor Tashkent,0,2,,,,,,,RSSSF,oez98,,rodada de 10 e 11/09 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0156,1998,Liga,,20,1998-09-10,,Khorazm,Sogdiana Jizzakh,1,1,,,,,,,RSSSF,oez98,,rodada de 10 e 11/09 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0157,1998,Liga,,20,1998-09-10,,Kosonsoy,Andijon,2,4,,,,,,,RSSSF,oez98,,rodada de 10 e 11/09 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0158,1998,Liga,,20,1998-09-10,,Metallurg Bekabad,Bukhara,0,0,,,,,,,RSSSF,oez98,,rodada de 10 e 11/09 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0159,1998,Liga,,20,1998-09-10,,Zarafshon Navoiy,Kokand,2,3,,,,,,,RSSSF,oez98,,rodada de 10 e 11/09 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
+1998-0152,1998,Liga,,20,,,Pakhtakor,Surkhon Termez,7,1,,,,,,,RSSSF,oez98,,data entre 10 e 11/09 (a página dá só o intervalo)
+1998-0153,1998,Liga,,20,,,Navbahor Namangan,Neftchi Fergana,2,2,,,,,,,RSSSF,oez98,,data entre 10 e 11/09 (a página dá só o intervalo)
+1998-0154,1998,Liga,,20,,,Nasaf,Dustlik,0,0,,,,,,,RSSSF,oez98,,data entre 10 e 11/09 (a página dá só o intervalo)
+1998-0155,1998,Liga,,20,,,MHSK,Traktor Tashkent,0,2,,,,,,,RSSSF,oez98,,data entre 10 e 11/09 (a página dá só o intervalo)
+1998-0156,1998,Liga,,20,,,Khorazm,Sogdiana Jizzakh,1,1,,,,,,,RSSSF,oez98,,data entre 10 e 11/09 (a página dá só o intervalo)
+1998-0157,1998,Liga,,20,,,Kosonsoy,Andijon,2,4,,,,,,,RSSSF,oez98,,data entre 10 e 11/09 (a página dá só o intervalo)
+1998-0158,1998,Liga,,20,,,Metallurg Bekabad,Bukhara,0,0,,,,,,,RSSSF,oez98,,data entre 10 e 11/09 (a página dá só o intervalo)
+1998-0159,1998,Liga,,20,,,Zarafshon Navoiy,Kokand,2,3,,,,,,,RSSSF,oez98,,data entre 10 e 11/09 (a página dá só o intervalo)
 1998-0160,1998,Liga,,21,1998-09-19,,Traktor Tashkent,Nasaf,4,2,,,,,,,RSSSF,oez98,,
 1998-0161,1998,Liga,,21,1998-09-19,,Kokand,Kosonsoy,2,1,,,,,,,RSSSF,oez98,,
 1998-0162,1998,Liga,,21,1998-09-19,,Neftchi Fergana,MHSK,5,1,,,,,,,RSSSF,oez98,,
@@ -1703,14 +1703,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-0164,1998,Liga,,21,1998-09-19,,Sogdiana Jizzakh,Metallurg Bekabad,1,0,,,,,,,RSSSF,oez98,,
 1998-0165,1998,Liga,,21,1998-09-19,,Bukhara,Zarafshon Navoiy,1,2,,,,,,,RSSSF,oez98,,
 1998-0166,1998,Liga,,21,1998-09-19,,Andijon,Navbahor Namangan,1,2,,,,,,,RSSSF,oez98,,
-1998-0167,1998,Liga,,22,1998-09-23,,Pakhtakor,Khorazm,6,1,,,,,,,RSSSF,oez98,,rodada de 23 e 24/09 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0168,1998,Liga,,22,1998-09-23,,Navbahor Namangan,Kokand,4,2,,,,,,,RSSSF,oez98,,rodada de 23 e 24/09 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0169,1998,Liga,,22,1998-09-23,,Nasaf,Neftchi Fergana,0,1,,,,,,,RSSSF,oez98,,rodada de 23 e 24/09 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0170,1998,Liga,,22,1998-09-23,,Dustlik,Traktor Tashkent,0,0,,,,,,,RSSSF,oez98,,rodada de 23 e 24/09 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0171,1998,Liga,,22,1998-09-23,,Zarafshon Navoiy,Sogdiana Jizzakh,4,2,,,,,,,RSSSF,oez98,,rodada de 23 e 24/09 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0172,1998,Liga,,22,1998-09-23,,Metallurg Bekabad,Surkhon Termez,3,0,,,,,,,RSSSF,oez98,,rodada de 23 e 24/09 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0173,1998,Liga,,22,1998-09-23,,Kosonsoy,Bukhara,0,2,,,,,,,RSSSF,oez98,,rodada de 23 e 24/09 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0174,1998,Liga,,22,1998-09-23,,MHSK,Andijon,0,1,,,,,,,RSSSF,oez98,,rodada de 23 e 24/09 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
+1998-0167,1998,Liga,,22,,,Pakhtakor,Khorazm,6,1,,,,,,,RSSSF,oez98,,data entre 23 e 24/09 (a página dá só o intervalo)
+1998-0168,1998,Liga,,22,,,Navbahor Namangan,Kokand,4,2,,,,,,,RSSSF,oez98,,data entre 23 e 24/09 (a página dá só o intervalo)
+1998-0169,1998,Liga,,22,,,Nasaf,Neftchi Fergana,0,1,,,,,,,RSSSF,oez98,,data entre 23 e 24/09 (a página dá só o intervalo)
+1998-0170,1998,Liga,,22,,,Dustlik,Traktor Tashkent,0,0,,,,,,,RSSSF,oez98,,data entre 23 e 24/09 (a página dá só o intervalo)
+1998-0171,1998,Liga,,22,,,Zarafshon Navoiy,Sogdiana Jizzakh,4,2,,,,,,,RSSSF,oez98,,data entre 23 e 24/09 (a página dá só o intervalo)
+1998-0172,1998,Liga,,22,,,Metallurg Bekabad,Surkhon Termez,3,0,,,,,,,RSSSF,oez98,,data entre 23 e 24/09 (a página dá só o intervalo)
+1998-0173,1998,Liga,,22,,,Kosonsoy,Bukhara,0,2,,,,,,,RSSSF,oez98,,data entre 23 e 24/09 (a página dá só o intervalo)
+1998-0174,1998,Liga,,22,,,MHSK,Andijon,0,1,,,,,,,RSSSF,oez98,,data entre 23 e 24/09 (a página dá só o intervalo)
 1998-0175,1998,Liga,,23,1998-09-28,,Kokand,MHSK,2,0,,,,,,,RSSSF,oez98,,
 1998-0176,1998,Liga,,23,1998-09-28,,Sogdiana Jizzakh,Kosonsoy,2,1,,,,,,,RSSSF,oez98,,
 1998-0177,1998,Liga,,23,1998-09-28,,Khorazm,Metallurg Bekabad,2,0,,,,,,,RSSSF,oez98,,
@@ -1719,14 +1719,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-0180,1998,Liga,,23,1998-09-28,,Surkhon Termez,Zarafshon Navoiy,4,2,,,,,,,RSSSF,oez98,,
 1998-0181,1998,Liga,,23,1998-09-28,,Traktor Tashkent,Pakhtakor,1,3,,,,,,,RSSSF,oez98,,
 1998-0182,1998,Liga,,23,1998-09-28,,Bukhara,Navbahor Namangan,3,1,,,,,,,RSSSF,oez98,,
-1998-0183,1998,Liga,,24,1998-10-02,,Navbahor Namangan,Sogdiana Jizzakh,2,0,,,,,,,RSSSF,oez98,,rodada de 2 a 4/10 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0184,1998,Liga,,24,1998-10-02,,Pakhtakor,Metallurg Bekabad,5,1,,,,,,,RSSSF,oez98,,rodada de 2 a 4/10 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0185,1998,Liga,,24,1998-10-02,,Nasaf,Kokand,4,1,,,,,,,RSSSF,oez98,,rodada de 2 a 4/10 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0186,1998,Liga,,24,1998-10-02,,Dustlik,Andijon,6,4,,,,,,,RSSSF,oez98,,rodada de 2 a 4/10 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0187,1998,Liga,,24,1998-10-02,,Traktor Tashkent,Neftchi Fergana,0,3,,,,,,,RSSSF,oez98,,rodada de 2 a 4/10 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0188,1998,Liga,,24,1998-10-02,,Zarafshon Navoiy,Khorazm,3,2,,,,,,,RSSSF,oez98,,rodada de 2 a 4/10 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0189,1998,Liga,,24,1998-10-02,,Kosonsoy,Surkhon Termez,2,3,,,,,,,RSSSF,oez98,,rodada de 2 a 4/10 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0190,1998,Liga,,24,1998-10-02,,MHSK,Bukhara,2,6,,,,,,,RSSSF,oez98,,rodada de 2 a 4/10 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
+1998-0183,1998,Liga,,24,,,Navbahor Namangan,Sogdiana Jizzakh,2,0,,,,,,,RSSSF,oez98,,data entre 2 e 4/10 (a página dá só o intervalo)
+1998-0184,1998,Liga,,24,,,Pakhtakor,Metallurg Bekabad,5,1,,,,,,,RSSSF,oez98,,data entre 2 e 4/10 (a página dá só o intervalo)
+1998-0185,1998,Liga,,24,,,Nasaf,Kokand,4,1,,,,,,,RSSSF,oez98,,data entre 2 e 4/10 (a página dá só o intervalo)
+1998-0186,1998,Liga,,24,,,Dustlik,Andijon,6,4,,,,,,,RSSSF,oez98,,data entre 2 e 4/10 (a página dá só o intervalo)
+1998-0187,1998,Liga,,24,,,Traktor Tashkent,Neftchi Fergana,0,3,,,,,,,RSSSF,oez98,,data entre 2 e 4/10 (a página dá só o intervalo)
+1998-0188,1998,Liga,,24,,,Zarafshon Navoiy,Khorazm,3,2,,,,,,,RSSSF,oez98,,data entre 2 e 4/10 (a página dá só o intervalo)
+1998-0189,1998,Liga,,24,,,Kosonsoy,Surkhon Termez,2,3,,,,,,,RSSSF,oez98,,data entre 2 e 4/10 (a página dá só o intervalo)
+1998-0190,1998,Liga,,24,,,MHSK,Bukhara,2,6,,,,,,,RSSSF,oez98,,data entre 2 e 4/10 (a página dá só o intervalo)
 1998-0191,1998,Liga,,25,1998-10-08,,Kokand,Dustlik,1,0,,,,,,,RSSSF,oez98,,
 1998-0192,1998,Liga,,25,1998-10-08,,Khorazm,Kosonsoy,3,0,,,,,,,RSSSF,oez98,,
 1998-0193,1998,Liga,,25,1998-10-08,,Sogdiana Jizzakh,MHSK,4,2,,,,,,,RSSSF,oez98,,
@@ -1734,13 +1734,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-0195,1998,Liga,,25,1998-10-08,,Surkhon Termez,Navbahor Namangan,3,1,,,,,,,RSSSF,oez98,,
 1998-0196,1998,Liga,,25,1998-10-08,,Metallurg Bekabad,Zarafshon Navoiy,1,0,,,,,,,RSSSF,oez98,,
 1998-0197,1998,Liga,,25,1998-10-08,,Andijon,Traktor Tashkent,1,1,,,,,,,RSSSF,oez98,,
-1998-0198,1998,Liga,,26,1998-10-12,,Dustlik,Bukhara,5,1,,,,,,,RSSSF,oez98,,rodada de 12 a 14/10 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0199,1998,Liga,,26,1998-10-12,,MHSK,Surkhon Termez,2,1,,,,,,,RSSSF,oez98,,rodada de 12 a 14/10 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0200,1998,Liga,,26,1998-10-12,,Nasaf,Sogdiana Jizzakh,0,0,,,,,,,RSSSF,oez98,,rodada de 12 a 14/10 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0201,1998,Liga,,26,1998-10-12,,Traktor Tashkent,Kokand,3,0,,,,,,,RSSSF,oez98,,rodada de 12 a 14/10 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0202,1998,Liga,,26,1998-10-12,,Kosonsoy,Metallurg Bekabad,0,2,,,,,,,RSSSF,oez98,,rodada de 12 a 14/10 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0203,1998,Liga,,26,1998-10-12,,Pakhtakor,Zarafshon Navoiy,8,0,,,,,,,RSSSF,oez98,,rodada de 12 a 14/10 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0204,1998,Liga,,26,1998-10-12,,Neftchi Fergana,Andijon,3,2,,,,,,,RSSSF,oez98,,rodada de 12 a 14/10 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
+1998-0198,1998,Liga,,26,,,Dustlik,Bukhara,5,1,,,,,,,RSSSF,oez98,,data entre 12 e 14/10 (a página dá só o intervalo)
+1998-0199,1998,Liga,,26,,,MHSK,Surkhon Termez,2,1,,,,,,,RSSSF,oez98,,data entre 12 e 14/10 (a página dá só o intervalo)
+1998-0200,1998,Liga,,26,,,Nasaf,Sogdiana Jizzakh,0,0,,,,,,,RSSSF,oez98,,data entre 12 e 14/10 (a página dá só o intervalo)
+1998-0201,1998,Liga,,26,,,Traktor Tashkent,Kokand,3,0,,,,,,,RSSSF,oez98,,data entre 12 e 14/10 (a página dá só o intervalo)
+1998-0202,1998,Liga,,26,,,Kosonsoy,Metallurg Bekabad,0,2,,,,,,,RSSSF,oez98,,data entre 12 e 14/10 (a página dá só o intervalo)
+1998-0203,1998,Liga,,26,,,Pakhtakor,Zarafshon Navoiy,8,0,,,,,,,RSSSF,oez98,,data entre 12 e 14/10 (a página dá só o intervalo)
+1998-0204,1998,Liga,,26,,,Neftchi Fergana,Andijon,3,2,,,,,,,RSSSF,oez98,,data entre 12 e 14/10 (a página dá só o intervalo)
 1998-0205,1998,Liga,,27,1998-10-18,,Bukhara,Traktor Tashkent,2,0,,,,,,,RSSSF,oez98,,
 1998-0206,1998,Liga,,27,1998-10-18,,Kokand,Neftchi Fergana,2,3,,,,,,,RSSSF,oez98,,
 1998-0207,1998,Liga,,27,1998-10-18,,Surkhon Termez,Nasaf,1,1,,,,,,,RSSSF,oez98,,
@@ -1749,23 +1749,23 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-0210,1998,Liga,,27,1998-10-18,,Zarafshon Navoiy,Kosonsoy,3,1,,,,,,,RSSSF,oez98,,
 1998-0211,1998,Liga,,27,1998-10-18,,Khorazm,MHSK,4,1,,,,,,,RSSSF,oez98,,
 1998-0212,1998,Liga,,26,1998-10-24,,Navbahor Namangan,Khorazm,3,1,,,,,,,RSSSF,oez98,,
-1998-0213,1998,Liga,,28,1998-10-25,,Traktor Tashkent,Sogdiana Jizzakh,1,2,,,,,,,RSSSF,oez98,,rodada de 25 a 27/10 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0214,1998,Liga,,28,1998-10-25,,Pakhtakor,Kosonsoy,4,1,,,,,,,RSSSF,oez98,,rodada de 25 a 27/10 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0215,1998,Liga,,28,1998-10-25,,MHSK,Metallurg Bekabad,1,1,,,,,,,RSSSF,oez98,,rodada de 25 a 27/10 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0216,1998,Liga,,28,1998-10-25,,Dustlik,Surkhon Termez,5,0,,,,,,,RSSSF,oez98,,rodada de 25 a 27/10 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0217,1998,Liga,,28,1998-10-25,,Andijon,Kokand,3,2,,,,,,,RSSSF,oez98,,rodada de 25 a 27/10 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0218,1998,Liga,,28,1998-10-25,,Neftchi Fergana,Bukhara,4,0,,,,,,,RSSSF,oez98,,rodada de 25 a 27/10 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0219,1998,Liga,,28,1998-10-25,,Nasaf,Khorazm,4,0,,,,,,,RSSSF,oez98,,rodada de 25 a 27/10 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0220,1998,Liga,,28,1998-10-25,,Navbahor Namangan,Zarafshon Navoiy,1,0,,,,,,,RSSSF,oez98,,rodada de 25 a 27/10 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
+1998-0213,1998,Liga,,28,,,Traktor Tashkent,Sogdiana Jizzakh,1,2,,,,,,,RSSSF,oez98,,data entre 25 e 27/10 (a página dá só o intervalo)
+1998-0214,1998,Liga,,28,,,Pakhtakor,Kosonsoy,4,1,,,,,,,RSSSF,oez98,,data entre 25 e 27/10 (a página dá só o intervalo)
+1998-0215,1998,Liga,,28,,,MHSK,Metallurg Bekabad,1,1,,,,,,,RSSSF,oez98,,data entre 25 e 27/10 (a página dá só o intervalo)
+1998-0216,1998,Liga,,28,,,Dustlik,Surkhon Termez,5,0,,,,,,,RSSSF,oez98,,data entre 25 e 27/10 (a página dá só o intervalo)
+1998-0217,1998,Liga,,28,,,Andijon,Kokand,3,2,,,,,,,RSSSF,oez98,,data entre 25 e 27/10 (a página dá só o intervalo)
+1998-0218,1998,Liga,,28,,,Neftchi Fergana,Bukhara,4,0,,,,,,,RSSSF,oez98,,data entre 25 e 27/10 (a página dá só o intervalo)
+1998-0219,1998,Liga,,28,,,Nasaf,Khorazm,4,0,,,,,,,RSSSF,oez98,,data entre 25 e 27/10 (a página dá só o intervalo)
+1998-0220,1998,Liga,,28,,,Navbahor Namangan,Zarafshon Navoiy,1,0,,,,,,,RSSSF,oez98,,data entre 25 e 27/10 (a página dá só o intervalo)
 1998-0221,1998,Liga,,21,1998-10-29,,Dustlik,Pakhtakor,1,3,,,,,,,RSSSF,oez98,,
-1998-0222,1998,Liga,,29,1998-11-01,,Kosonsoy,Navbahor Namangan,0,2,,,,,,,RSSSF,oez98,,rodada de 1 e 2/11 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0223,1998,Liga,,29,1998-11-01,,Zarafshon Navoiy,MHSK,4,2,,,,,,,RSSSF,oez98,,rodada de 1 e 2/11 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0224,1998,Liga,,29,1998-11-01,,Surkhon Termez,Traktor Tashkent,2,0,,,,,,,RSSSF,oez98,,rodada de 1 e 2/11 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0225,1998,Liga,,29,1998-11-01,,Metallurg Bekabad,Nasaf,1,0,,,,,,,RSSSF,oez98,,rodada de 1 e 2/11 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0226,1998,Liga,,29,1998-11-01,,Sogdiana Jizzakh,Neftchi Fergana,1,1,,,,,,,RSSSF,oez98,,rodada de 1 e 2/11 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0227,1998,Liga,,29,1998-11-01,,Bukhara,Andijon,6,1,,,,,,,RSSSF,oez98,,rodada de 1 e 2/11 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0228,1998,Liga,,29,1998-11-01,,Khorazm,Dustlik,0,1,,,,,,,RSSSF,oez98,,rodada de 1 e 2/11 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
-1998-0229,1998,Liga,,29,1998-11-01,,Kokand,Pakhtakor,2,3,,,,,,,RSSSF,oez98,,rodada de 1 e 2/11 (RSSSF): o dia de cada jogo não é conhecido; fica o 1º dia
+1998-0222,1998,Liga,,29,,,Kosonsoy,Navbahor Namangan,0,2,,,,,,,RSSSF,oez98,,data entre 1 e 2/11 (a página dá só o intervalo)
+1998-0223,1998,Liga,,29,,,Zarafshon Navoiy,MHSK,4,2,,,,,,,RSSSF,oez98,,data entre 1 e 2/11 (a página dá só o intervalo)
+1998-0224,1998,Liga,,29,,,Surkhon Termez,Traktor Tashkent,2,0,,,,,,,RSSSF,oez98,,data entre 1 e 2/11 (a página dá só o intervalo)
+1998-0225,1998,Liga,,29,,,Metallurg Bekabad,Nasaf,1,0,,,,,,,RSSSF,oez98,,data entre 1 e 2/11 (a página dá só o intervalo)
+1998-0226,1998,Liga,,29,,,Sogdiana Jizzakh,Neftchi Fergana,1,1,,,,,,,RSSSF,oez98,,data entre 1 e 2/11 (a página dá só o intervalo)
+1998-0227,1998,Liga,,29,,,Bukhara,Andijon,6,1,,,,,,,RSSSF,oez98,,data entre 1 e 2/11 (a página dá só o intervalo)
+1998-0228,1998,Liga,,29,,,Khorazm,Dustlik,0,1,,,,,,,RSSSF,oez98,,data entre 1 e 2/11 (a página dá só o intervalo)
+1998-0229,1998,Liga,,29,,,Kokand,Pakhtakor,2,3,,,,,,,RSSSF,oez98,,data entre 1 e 2/11 (a página dá só o intervalo)
 1998-0230,1998,Liga,,30,1998-11-06,,Pakhtakor,Navbahor Namangan,2,0,,,,,,,RSSSF,oez98,,
 1998-0231,1998,Liga,,30,1998-11-06,,Nasaf,Zarafshon Navoiy,2,0,,,,,,,RSSSF,oez98,,
 1998-0232,1998,Liga,,30,1998-11-06,,Traktor Tashkent,Khorazm,2,1,,,,,,,RSSSF,oez98,,
