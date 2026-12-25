@@ -1,10 +1,13 @@
 """Jogos e tabelas de cada fonte da liga dos Emirados, já com o nome de exibição dos clubes (clubes_uae.py).
 
 - rsssf_jogos(fim): jogos da página da RSSSF do ano que são da 1ª divisão (fora as copas e a 2ª divisão), com o bloco
-  ("First Stage", "Championship Playoff", "Fifth Place Playoff"...) e a seção ("Round 3", "First Leg");
+  ("First Stage", "Championship Playoff", "Fifth Place Playoff"...) e a seção ("Round 3", "First Leg"); a rodada com
+  intervalo de datas ("[Sep 11-15]", "[Dec 5,6]") fica sem data, com "data entre ... (a página dá só o intervalo)" (D-228);
 - rsssf_confrontos(fim): jogos da tabela de confrontos que vem junto da classificação (só 1993/94);
 - rsssf_tabelas(fim): as tabelas da página (uma por grupo ou fase), sem as repetidas e sem a do meio do campeonato;
-- ogol(fim): jogos do calendário do ogol (2006/07 em diante; só a fase de liga, R1, R2...).
+- ogol(fim): jogos do calendário do ogol (2006/07 em diante; só a fase de liga, R1, R2...);
+- uaepl(fim): jogos do site oficial da liga (uaeproleague.ae, 2008/09 em diante; baixar_uaepl.py), com o estádio e, de
+  2018/19 em diante, os gols e os cartões da linha do tempo (com o clube).
 """
 from __future__ import annotations
 
@@ -52,7 +55,9 @@ def rsssf_jogos(fim: int) -> list[dict]:
             continue
         pm, pv = _penaltis(j["obs"])
         rod = re.match(r"(?i)(?:round|week)\s+(\d+)", j["secao"])
-        saida.append(_novo(m, v, j["gm"], j["gv"], j["data"], "RSSSF", f"uae{fim}", pm=pm, pv=pv,
+        ent = j.get("entre")   # D-228 (25/12/2026): intervalo de datas na página = sem data, com a nota
+        saida.append(_novo(m, v, j["gm"], j["gv"], None if ent else j["data"], "RSSSF", f"uae{fim}", pm=pm, pv=pv,
+                           obs=[ler_rsssf.entre(*ent)] if ent else [], data_ordem=ent[0] if ent else None,
                            prorrogacao=bool(re.search(r"(?i)aet|asdet|extra", j["obs"])),
                            rodada=int(rod.group(1)) if rod else None, autores=j.get("autores", ""), obs_fonte=j["obs"],
                            perna=j.get("perna") or (1 if re.match(r"(?i)first leg", j["secao"]) else
@@ -111,4 +116,43 @@ def ogol(fim: int) -> list[dict]:
             continue
         saida.append(_novo(_c(o["mandante"]), _c(o["visitante"]), o["gols_mandante"], o["gols_visitante"], o["data"], "ogol",
                            f"ogol:{o['id']}", rodada=o.get("rodada"), secao=o.get("fase")))
+    return saida
+
+
+# nomes do site oficial (a lista é fechada: nome novo é erro; "Al Orooba" é o de Fujairah, não o antigo Sharjah)
+SITE = {"Ajman": "Ajman", "Al Ain": "Al-Ain", "Al Bataeh": "Al-Bataeh", "Al Dhafra": "Al-Dhafra", "Al Jazira": "Al-Jazira",
+        "Al Nasr": "Al-Nasr de Dubai", "Al Orooba": "Al-Urooba de Fujairah", "Al Shaab": "Al-Shaab",
+        "Al Shabab": "Al-Shabab de Dubai", "Al Wahda": "Al-Wahda de Abu Dhabi", "Al Wasl": "Al-Wasl", "Bani Yas": "Baniyas",
+        "Dibba": "Dibba Al-Fujairah", "Dibba Al-Hisn": "Dibba Al-Hisn", "Dubai": "Dubai CSC", "Emirates": "Emirates Club",
+        "Fujairah": "Al-Fujairah", "Hatta": "Hatta", "Kalba": "Ittihad Kalba", "Khorfakkan": "Khor Fakkan",
+        "Shabab AlAhli": "Shabab Al-Ahli", "Sharjah": "Sharjah"}
+
+
+def _estadio(nome: str | None) -> str | None:
+    if not nome:
+        return None
+    return re.sub(r"\bstadium\b", "Stadium", re.sub(r"\s+", " ", nome).strip())
+
+
+def uaepl(fim: int) -> list[dict]:
+    """Jogos do site oficial: {mandante, visitante, gm, gv, data, hora, rodada, estadio, codigo, gols, cartoes, sem_lado}
+    (gols e cartões com o clube; None quando a página do jogo não tem linha do tempo)."""
+    arq = DADOS / "uaepl" / f"{fim}.json"
+    if not arq.exists():
+        return []
+    saida = []
+    for o in json.loads(arq.read_text(encoding="utf-8")):
+        if o.get("gm") is None:
+            continue
+        m, v = SITE[o["mandante"]], SITE[o["visitante"]]
+        ev = o.get("eventos")
+        lado = {"m": m, "v": v}
+        gols = cartoes = sem_lado = None
+        if ev and (ev["gols"] or ev["cartoes"] or ev["subs"]):
+            gols = [dict(g, clube=lado[g["lado"]]) for g in ev["gols"]]
+            cartoes = [dict(c, clube=lado[c["lado"]]) for c in ev["cartoes"]]
+            sem_lado = ev["sem_lado"]
+        saida.append({"mandante": m, "visitante": v, "gm": o["gm"], "gv": o["gv"], "data": o["data"], "hora": o["hora"],
+                      "rodada": o["rodada"], "estadio": _estadio(o["estadio"]), "codigo": o["codigo"], "gols": gols,
+                      "cartoes": cartoes, "sem_lado": sem_lado})
     return saida

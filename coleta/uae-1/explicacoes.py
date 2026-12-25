@@ -6,8 +6,60 @@
   "motivo"}.
 - TABELA_RSSSF: números da tabela da RSSSF trocados na classificação: chave (ano em que a temporada termina, clube) ->
   {campo da tabela: valor, "motivo"}. O tabelas_publicadas.csv continua com o número da RSSSF.
+- OGOL_MANDO: jogos do ogol com o mando trocado (pendências de fonte, 25/12/2026): chave (ano em que a temporada termina,
+  id do jogo no ogol) -> {"mandante", "visitante", "gm", "gv", "data" (se muda), "motivo"}. A prova é o site oficial da
+  liga (uaeproleague.ae, baixar_uaepl.py) com a RSSSF; o ogol repete o mando do 1º turno no 2º. Os pontos e os gols de
+  cada clube não mudam.
+- SITE_DIFERENTE: placares e mandos em que o site oficial discorda do pacote e o pacote fica (o motivo vai para o
+  relatório): mesma chave do OGOL_CORRIGE -> motivo.
 """
 from __future__ import annotations
+
+_SITE = "site oficial da liga (uaeproleague.ae)"
+OGOL_MANDO = {
+    (2009, 669759): {
+        "mandante": "Al-Wahda de Abu Dhabi", "visitante": "Al-Jazira", "gm": 1, "gv": 1, "data": "2008-09-20",
+        "motivo": f"o ogol e a RSSSF põem o Al-Jazira em casa nos dois turnos; o {_SITE} dá Al-Wahda 1-1 Al-Jazira em "
+                  "20/09/2008 no estádio Al Nahyan (o do Al-Wahda) e Al-Jazira 4-0 Al-Wahda no 2º turno; a RSSSF também "
+                  "dá 20/09 (o ogol, 19/09)"},
+    (2010, 957416): {
+        "mandante": "Ajman", "visitante": "Al-Dhafra", "gm": 4, "gv": 1,
+        "motivo": f"o ogol repete o mando do 1º turno (Al-Dhafra 1-4 Ajman); o {_SITE}, a RSSSF e a matriz da Wikipédia en "
+                  "dão Ajman 4-1 Al-Dhafra"},
+    (2010, 957414): {
+        "mandante": "Al-Shabab de Dubai", "visitante": "Al-Jazira", "gm": 1, "gv": 2,
+        "motivo": "o ogol põe o Al-Jazira em casa (2-1) nos dois turnos; a RSSSF dá Al-Shabab 1-2 Al-Jazira no 2º turno "
+                  f"(28/01/2010) e o 1º turno com o Al-Jazira em casa, como o ogol; o {_SITE} troca os dois mandos (o "
+                  "resultado de cada jogo é o mesmo)"},
+    (2010, 957415): {
+        "mandante": "Sharjah", "visitante": "Emirates Club", "gm": 1, "gv": 1,
+        "motivo": f"o ogol repete o mando do 1º turno (Emirates 1-1 Sharjah); o {_SITE}, a RSSSF e a matriz da Wikipédia en "
+                  "dão Sharjah 1-1 Emirates"},
+    (2010, 957417): {
+        "mandante": "Al-Nasr de Dubai", "visitante": "Al-Ain", "gm": 0, "gv": 2,
+        "motivo": f"o ogol repete o mando do 1º turno (Al-Ain 2-0 Al-Nasr); o {_SITE}, a RSSSF e a matriz da Wikipédia en "
+                  "dão Al-Nasr 0-2 Al-Ain"},
+    (2010, 957413): {
+        "mandante": "Baniyas", "visitante": "Al-Wasl", "gm": 2, "gv": 1,
+        "motivo": f"o ogol repete o mando do 1º turno (Al-Wasl 1-2 Baniyas); o {_SITE}, a RSSSF e a matriz da Wikipédia en "
+                  "dão Baniyas 2-1 Al-Wasl"},
+}
+
+SITE_DIFERENTE = {
+    (2009, "Al-Shabab de Dubai", "Al-Wahda de Abu Dhabi"): "fica o placar do ogol e da RSSSF (2-1), com que a tabela da "
+                                                           "RSSSF fecha",
+    (2009, "Al-Nasr de Dubai", "Al-Shaab"): "fica o placar do ogol e da RSSSF (1-3), com que a tabela da RSSSF fecha",
+    (2009, "Sharjah", "Al-Nasr de Dubai"): "fica o placar do ogol e da RSSSF (2-3), com que a tabela da RSSSF fecha",
+    (2010, "Shabab Al-Ahli", "Al-Wahda de Abu Dhabi"): "mando trocado no site e na RSSSF (Al-Wahda 3-1 em 28/09/2009, "
+                                                       "Shabab Al-Ahli 1-2 em 03/02/2010); fica o do ogol e da matriz da "
+                                                       "Wikipédia en; a tabela é a mesma",
+    (2010, "Al-Wahda de Abu Dhabi", "Shabab Al-Ahli"): "mando trocado no site e na RSSSF (ver o jogo do 1º turno)",
+    (2010, "Al-Jazira", "Al-Shabab de Dubai"): "o site troca os mandos dos dois jogos (ver OGOL_MANDO)",
+    (2010, "Al-Shabab de Dubai", "Al-Jazira"): "o site troca os mandos dos dois jogos (ver OGOL_MANDO)",
+    (2012, "Al-Ain", "Ajman"): "o ogol e o site põem o Al-Ain em casa nos dois turnos (4-1 na 11ª rodada, 4-0 na 22ª; o "
+                               "site dá a data de 26/05/2012 aos dois); a matriz da Wikipédia en dá Ajman 1-4 Al-Ain; sem "
+                               "segunda fonte do mando, fica o do ogol",
+}
 
 OGOL_CORRIGE = {
     (2011, "Ittihad Kalba", "Al-Nasr de Dubai"): {
@@ -24,8 +76,23 @@ AWD = {
 }
 
 TABELA_RSSSF = {
+    (1999, "Sharjah"): {"gc": 60, "motivo": "a tabela da RSSSF (e a da Wikipédia en, cópia dela) dá 58 gols contra, mas soma "
+                                            "657 gols pró e 655 contra; os 198 jogos da RSSSF dão 60, e os outros 11 clubes "
+                                            "fecham com a tabela: erro de digitação na tabela (pendências de fonte, 25/12/2026)"},
     (2023, "Al-Wasl"): {"gp": 53, "motivo": "a RSSSF conta o 2-0 de campo contra o Al-Nasr de Dubai; com o 3-0 dado, 53 "
                                             "gols pró, como na tabela da Wikipédia en (UAE1-004)"},
     (2023, "Al-Nasr de Dubai"): {"gc": 43, "motivo": "a RSSSF conta o 2-0 de campo contra o Al-Wasl; com o 3-0 dado, 43 "
                                                      "gols contra, como na tabela da Wikipédia en (UAE1-004)"},
+}
+
+# Artilheiro da ficha de cada temporada na Wikipédia en ("top_goalscorer"/"scorer"; 2016/17 com a fonte agleague.ae, a
+# liga): conferência do artilheiro do pacote, que é a soma dos gols com autor (pendências de fonte, 25/12/2026). Onde
+# discorda, a observação da edição diz; o pacote fica com a soma (os autores de cada jogo fecham com o placar).
+# Chave: ano em que a temporada termina -> (jogador, gols).
+ARTILHEIRO_WIKI = {
+    2009: ("Fernando Baiano", 25), 2010: ("José Sand", 23), 2011: ("André Senghor", 16), 2012: ("Asamoah Gyan", 22),
+    2013: ("Asamoah Gyan", 31), 2014: ("Asamoah Gyan", 29), 2015: ("Mirko Vučinić", 25), 2016: ("Sebastián Tagliabué", 25),
+    2017: ("Ali Mabkhout", 33), 2018: ("Marcus Berg", 25), 2019: ("Sebastián Tagliabué", 27), 2020: ("Kodjo Laba", 19),
+    2021: ("Ali Mabkhout", 25), 2022: ("Kodjo Laba", 26), 2023: ("Kodjo Laba", 28), 2024: ("Omar Khribin", 19),
+    2026: ("Kodjo Laba", 25),
 }

@@ -24,7 +24,7 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 1995/96,0,,0,0,0,0,
 1996/97,0,,0,0,0,0,
 1997/98,146,146,1,0,388,0,
-1998/99,198,198,1,1,657,592,"tabela, Sharjah: RSSSF {'jogos': 33, 'vitorias': 9, 'empates': 10, 'derrotas': 14, 'gols_pro': 43, 'gols_contra': 58, 'pontos': 37}, jogos {'jogos': 33, 'vitorias': 9, 'empates': 10, 'derrotas': 14, 'gols_pro': 43, 'gols_contra': 60, 'pontos': 37}"
+1998/99,198,198,1,0,657,592,
 1999/00,132,132,1,0,403,329,
 2000/01,132,132,1,0,436,430,
 2001/02,132,132,1,0,466,466,
@@ -34,21 +34,21 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 2005/06,133,132,1,0,472,144,
 2006/07,132,132,1,0,411,0,
 2007/08,132,132,1,0,462,0,
-2008/09,132,132,1,0,428,0,2008-09-19 Al-Jazira 1-1 Al-Wahda de Abu Dhabi (RSSSF 4-0)
-2009/10,132,132,1,0,499,0,2009-09-28 Shabab Al-Ahli 1-3 Al-Wahda de Abu Dhabi (RSSSF 1-2); 2010-01-28 Al-Dhafra 1-4 Ajman (RSSSF 4-2); 2010-01-29 Emirates Club 1-1 Sharjah (RSSSF 3-2)
-2010/11,132,132,1,0,445,0,
-2011/12,132,132,1,0,449,0,
-2012/13,182,182,1,0,634,0,
-2013/14,182,182,1,0,571,0,
-2014/15,182,182,1,0,562,0,
-2015/16,182,182,1,0,573,0,
-2016/17,182,182,1,0,571,0,
-2017/18,132,132,1,0,394,0,
-2018/19,182,182,1,0,644,0,
-2019/20,133,182,1,0,385,0,
-2020/21,182,182,1,0,567,0,
-2021/22,182,182,1,0,519,0,
-2022/23,182,182,1,0,551,0,
-2023/24,182,182,1,0,623,0,
-2024/25,182,182,1,0,582,0,
-2025/26,182,182,1,0,513,0,
+2008/09,132,132,1,0,428,0,"2008-12-05 Al-Shabab de Dubai 2-1 Al-Wahda de Abu Dhabi (site oficial 1-2; fica o placar do ogol e da RSSSF (2-1), com que a tabela da RSSSF fecha); 2009-02-22 Al-Nasr de Dubai 1-3 Al-Shaab (site oficial 3-1; fica o placar do ogol e da RSSSF (1-3), com que a tabela da RSSSF fecha); 2009-03-03 Sharjah 2-3 Al-Nasr de Dubai (site oficial 3-2; fica o placar do ogol e da RSSSF (2-3), com que a tabela da RSSSF fecha)"
+2009/10,132,132,1,0,499,0,"2009-09-25 Al-Jazira 2-1 Al-Shabab de Dubai (site oficial: mando trocado; o site troca os mandos dos dois jogos (ver OGOL_MANDO)); 2009-09-28 Shabab Al-Ahli 1-3 Al-Wahda de Abu Dhabi (site oficial: mando trocado; mando trocado no site e na RSSSF (Al-Wahda 3-1 em 28/09/2009, Shabab Al-Ahli 1-2 em 03/02/2010); fica o do ogol e da matriz da Wikipédia en; a tabela é a mesma); 2010-01-28 Al-Shabab de Dubai 1-2 Al-Jazira (site oficial: mando trocado; o site troca os mandos dos dois jogos (ver OGOL_MANDO))"
+2010/11,132,132,1,0,445,445,
+2011/12,132,132,1,0,449,431,"2012-01-14 Al-Ain 4-1 Ajman: data do site oficial 2012-05-26 (o ogol e o site põem o Al-Ain em casa nos dois turnos (4-1 na 11ª rodada, 4-0 na 22ª; o site dá a data de 26/05/2012 aos dois); a matriz da Wikipédia en dá Ajman 1-4 Al-Ain; sem segunda fonte do mando, fica o do ogol)"
+2012/13,182,182,1,0,634,628,
+2013/14,182,182,1,0,571,564,
+2014/15,182,182,1,0,562,562,
+2015/16,182,182,1,0,573,568,
+2016/17,182,182,1,0,571,571,
+2017/18,132,132,1,0,394,394,
+2018/19,182,182,1,0,644,644,
+2019/20,133,182,1,0,385,385,
+2020/21,182,182,1,0,567,564,
+2021/22,182,182,1,0,519,516,
+2022/23,182,182,1,0,551,548,
+2023/24,182,182,1,0,623,620,2023-09-22 Al-Wahda de Abu Dhabi 1-0 Hatta: data do site oficial 2023-09-24; 2023-09-22 Al-Wasl 3-2 Baniyas: data do site oficial 2023-09-24; 2023-09-28 Al-Jazira 3-1 Al-Bataeh: data do site oficial 2023-09-30
+2024/25,182,182,1,0,582,582,
+2025/26,182,182,1,0,513,513,

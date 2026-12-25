@@ -14,7 +14,14 @@ ficam de fora. Campeão e vice: a lista da Wikipédia em inglês ("UAE Pro Leagu
 **Fontes:** RSSSF (`data/coleta/uae-1/rsssf/`, pasta `tablesu/` do site: tabelas de vários anos de 1973/74 a 1996/97,
 a tabela de confrontos de 1993/94 e os jogos de 1997/98 a 2024/25, com autores dos gols até 2005/06); ogol (competição
 "liga-emiradense", jogos de 2006/07 a 2025/26: `data/coleta/uae-1/ogol/` e `data/cache/ogol-uae-1/`, para os escudos);
-Wikipédia em inglês (campeões e vices; identidade dos clubes). A ESPN não tem a liga.
+Wikipédia em inglês (campeões e vices; identidade dos clubes); site oficial da liga (uaeproleague.ae, 2008/09 em diante:
+`data/coleta/uae-1/uaepl/` e `data/cache/uaepl-uae-1/`, `baixar_uaepl.py`): estádio dos jogos de 2020/21 em diante (até
+2019/20 o site repete em todos os jogos o estádio de hoje de cada clube, como o Hazza bin Zayed, inaugurado em 2014, para
+o Al-Ain de 2008/09: fica sem), gols com autor e cartões de
+2018/19 em diante (a linha do tempo de cada jogo; antes as páginas vêm vazias) e conferência de placares, mandos e datas;
+transfermarkt (datas, `data/coleta/uae-1/transfermarkt/<ano>.json`, e as rodadas, `gols_<ano>.json` e `baixar_tm_gols.py`:
+autores dos gols de 2010/11 a 2017/18; o transfermarkt não tem a liga antes de 2010/11). A ESPN não tem a liga; o FBref
+e o worldfootball bloqueiam o download (403), e o Kooora novo não tem os anos antigos.
 
 **Clubes:** 23. Nome árabe com hífen, na grafia do ogol; homônimos com a cidade (Al-Wahda de Abu Dhabi, Al-Nasr de
 Dubai, Al-Shabab de Dubai, Al-Arabi de Umm Al Quwain, Al-Urooba de Fujairah). Identidade (decisão do Guilherme, 25/11):
@@ -24,18 +31,28 @@ Regras em `coleta/uae-1/clubes_uae.py`.
 
 **Regras:** placar oficial; jogo decidido fora de campo (`awd`) com o placar dado e o de campo na observação. Jogos: da
 RSSSF até 2005/06 e do ogol de 2006/07 em diante; onde os dois discordam, fica o placar que fecha a tabela da RSSSF (e o
-`awd` da RSSSF vale sobre o ogol). Classificação: a tabela da RSSSF, com o campeão e o vice oficiais em cima (1997/98: a
+`awd` da RSSSF vale sobre o ogol); mando corrigido onde o ogol põe o mesmo clube em casa nos dois turnos e o site oficial
+dá o outro (`OGOL_MANDO`: 1 jogo em 2008/09 e 5 em 2009/10; a RSSSF confirma 5); data do ogol trocada pela do site
+oficial quando a RSSSF dá a mesma (26 jogos de 2008/09). Rodada com intervalo de datas na RSSSF ("[Sep 11-15]",
+"[Dec 5,6]"; 1997/98 e 1999/00): jogo sem data, com "data entre ... (a página dá só o intervalo)" (D-228, 25/12/2026). Classificação: a tabela da RSSSF, com o campeão e o vice oficiais em cima (1997/98: a
 2ª fase e depois a 1ª; 2003/04: o grupo final e os playoffs de classificação). Pontos por vitória tirados da tabela: 2 até
 1994/95 (a tabela de 1987/88 fecha com 3) e 3 de 1995/96 em diante; bônus e punições em `ajuste_pontos`. Desempate do título
 (fase "Desempate do título", fora da tabela) em 1989/90, 1993/94 e 2005/06. Rebaixado: o marcado na tabela da RSSSF.
-Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor.
+Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor, conferida com a ficha da temporada na
+Wikipédia en (2008/09 em diante; a diferença vai para a observação da edição). 1998/99: a tabela da RSSSF dá 58 gols
+contra ao Sharjah e não soma (657 pró, 655 contra); a classificação fica com os 60 dos jogos (`TABELA_RSSSF`).
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF (só nas temporadas com a fase de liga completa); os
-placares do ogol contra os da RSSSF; o campeão e o vice em duas fontes.
+placares do ogol contra os da RSSSF e os do site oficial (2008/09 em diante); o campeão e o vice em duas fontes. Gols com
+autor do site oficial só nos jogos em que a linha do tempo soma o placar (o lado pelo ícone do gol; o gol contra pelo clube
+do jogador); cartões só nos jogos em que todos têm o clube (lista de jogadores e substituições da página, ou o clube do
+jogador na temporada). O site não marca o gol de pênalti nem dá o público. Gols com autor do transfermarkt só nos jogos
+em que somam o placar, lado a lado (o lado pelo placar depois de cada gol); os cartões do transfermarkt ficam fora (só
+tem os vermelhos).
 
 **Edições sem jogos:** 21 (1974/75, 1975/76, 1976/77, 1977/78, 1978/79, 1979/80, 1980/81, 1981/82, 1982/83, 1983/84, 1984/85, 1985/86, 1986/87, 1987/88, 1988/89, 1990/91, 1991/92, 1992/93, 1994/95, 1995/96, 1996/97).
 
-**Resumo:** 4581 jogos, 3158 gols com autor; sem cartões (nenhuma fonte acessível os tem).
+**Resumo:** 4581 jogos, 11693 gols com autor, 5209 cartões, 1092 jogos com estádio; sem público (nenhuma fonte acessível o tem).
 
 | Temporada | Clubes | Jogos | Gols | c/ autor | Fonte dos jogos | Campeão | Vice |
 |---|---|---|---|---|---|---|---|
@@ -76,22 +93,22 @@ placares do ogol contra os da RSSSF; o campeão e o vice em duas fontes.
 | 2007/08 | 12 | 132 | 462 | 0 | ogol | Al-Shabab de Dubai | Al-Jazira |
 | 2008/09 | 12 | 132 | 428 | 0 | ogol | Shabab Al-Ahli | Al-Jazira |
 | 2009/10 | 12 | 132 | 499 | 0 | ogol | Al-Wahda de Abu Dhabi | Al-Jazira |
-| 2010/11 | 12 | 132 | 445 | 0 | ogol | Al-Jazira | Baniyas |
-| 2011/12 | 12 | 132 | 449 | 0 | ogol | Al-Ain | Al-Nasr de Dubai |
-| 2012/13 | 14 | 182 | 634 | 0 | ogol | Al-Ain | Shabab Al-Ahli |
-| 2013/14 | 14 | 182 | 571 | 0 | ogol | Shabab Al-Ahli | Al-Wahda de Abu Dhabi |
-| 2014/15 | 14 | 182 | 562 | 0 | ogol | Al-Ain | Al-Jazira |
-| 2015/16 | 14 | 182 | 573 | 0 | ogol | Shabab Al-Ahli | Al-Ain |
-| 2016/17 | 14 | 182 | 571 | 0 | ogol | Al-Jazira | Al-Wasl |
-| 2017/18 | 12 | 132 | 394 | 0 | ogol | Al-Ain | Al-Wahda de Abu Dhabi |
-| 2018/19 | 14 | 182 | 644 | 0 | ogol | Sharjah | Shabab Al-Ahli |
-| 2019/20 | 14 | 133 | 385 | 0 | ogol | — | — |
-| 2020/21 | 14 | 182 | 567 | 0 | ogol | Al-Jazira | Baniyas |
-| 2021/22 | 14 | 182 | 519 | 0 | ogol | Al-Ain | Sharjah |
-| 2022/23 | 14 | 182 | 551 | 0 | ogol | Shabab Al-Ahli | Al-Ain |
-| 2023/24 | 14 | 182 | 623 | 0 | ogol | Al-Wasl | Shabab Al-Ahli |
-| 2024/25 | 14 | 182 | 582 | 0 | ogol | Shabab Al-Ahli | Sharjah |
-| 2025/26 | 14 | 182 | 513 | 0 | ogol | Al-Ain | Shabab Al-Ahli |
+| 2010/11 | 12 | 132 | 445 | 445 | ogol | Al-Jazira | Baniyas |
+| 2011/12 | 12 | 132 | 449 | 431 | ogol | Al-Ain | Al-Nasr de Dubai |
+| 2012/13 | 14 | 182 | 634 | 628 | ogol | Al-Ain | Shabab Al-Ahli |
+| 2013/14 | 14 | 182 | 571 | 564 | ogol | Shabab Al-Ahli | Al-Wahda de Abu Dhabi |
+| 2014/15 | 14 | 182 | 562 | 562 | ogol | Al-Ain | Al-Jazira |
+| 2015/16 | 14 | 182 | 573 | 568 | ogol | Shabab Al-Ahli | Al-Ain |
+| 2016/17 | 14 | 182 | 571 | 571 | ogol | Al-Jazira | Al-Wasl |
+| 2017/18 | 12 | 132 | 394 | 394 | ogol | Al-Ain | Al-Wahda de Abu Dhabi |
+| 2018/19 | 14 | 182 | 644 | 644 | ogol | Sharjah | Shabab Al-Ahli |
+| 2019/20 | 14 | 133 | 385 | 385 | ogol | — | — |
+| 2020/21 | 14 | 182 | 567 | 564 | ogol | Al-Jazira | Baniyas |
+| 2021/22 | 14 | 182 | 519 | 516 | ogol | Al-Ain | Sharjah |
+| 2022/23 | 14 | 182 | 551 | 548 | ogol | Shabab Al-Ahli | Al-Ain |
+| 2023/24 | 14 | 182 | 623 | 620 | ogol | Al-Wasl | Shabab Al-Ahli |
+| 2024/25 | 14 | 182 | 582 | 582 | ogol | Shabab Al-Ahli | Sharjah |
+| 2025/26 | 14 | 182 | 513 | 513 | ogol | Al-Ain | Shabab Al-Ahli |
 
 ## Conferência e observações, edição a edição
 
@@ -230,7 +247,6 @@ placares do ogol contra os da RSSSF; o campeão e o vice em duas fontes.
 
 - Formato: pontos corridos, 12 clubes.
 - Jogos: RSSSF.
-- Diferenças: tabela, Sharjah: RSSSF {'jogos': 33, 'vitorias': 9, 'empates': 10, 'derrotas': 14, 'gols_pro': 43, 'gols_contra': 58, 'pontos': 37}, jogos {'jogos': 33, 'vitorias': 9, 'empates': 10, 'derrotas': 14, 'gols_pro': 43, 'gols_contra': 60, 'pontos': 37}.
 
 ### 1999/00
 
@@ -296,27 +312,48 @@ placares do ogol contra os da RSSSF; o campeão e o vice em duas fontes.
 
 - Formato: pontos corridos, 12 clubes.
 - Jogos: ogol.
+- Al-Wahda de Abu Dhabi x Al-Jazira: mando corrigido (o ogol dá Al-Jazira 1-1 Al-Wahda de Abu Dhabi em 2008-09-19).
 - Al-Shabab de Dubai x Al-Wasl: placar da RSSSF (o ogol dá 3-2).
-- RSSSF: 131 placares iguais, 1 diferentes.
-- Diferenças: 2008-09-19 Al-Jazira 1-1 Al-Wahda de Abu Dhabi (RSSSF 4-0).
+- site oficial (uaeproleague.ae): estádio em 0 jogos (antes de 2020/21 o site repete o estádio de cada clube em todos os jogos dele: fica sem); datas iguais às do pacote em 92, a 1 dia em 11 e a 2 ou 3 dias em 3 (o pacote fica com as suas); 26 data(s) do ogol trocadas pela do site, igual à da RSSSF.
+- site oficial: 129 placares iguais, 3 diferentes.
+- RSSSF: 131 placares iguais, 0 diferentes.
+- Diferenças: 2008-12-05 Al-Shabab de Dubai 2-1 Al-Wahda de Abu Dhabi (site oficial 1-2; fica o placar do ogol e da RSSSF (2-1), com que a tabela da RSSSF fecha); 2009-02-22 Al-Nasr de Dubai 1-3 Al-Shaab (site oficial 3-1; fica o placar do ogol e da RSSSF (1-3), com que a tabela da RSSSF fecha); 2009-03-03 Sharjah 2-3 Al-Nasr de Dubai (site oficial 3-2; fica o placar do ogol e da RSSSF (2-3), com que a tabela da RSSSF fecha); 2009-04-12 Shabab Al-Ahli 3-2 Al-Wasl: data do site oficial 2009-03-14; 2009-04-12 Al-Shaab 0-0 Al-Jazira: data do site oficial 2009-03-14; 2009-04-12 Sharjah 1-2 Al-Wahda de Abu Dhabi: data do site oficial 2009-03-15.
 
 ### 2009/10
 
 - Formato: pontos corridos, 12 clubes.
 - Jogos: ogol.
+- Ajman x Al-Dhafra: mando corrigido (o ogol dá Al-Dhafra 1-4 Ajman).
+- Al-Shabab de Dubai x Al-Jazira: mando corrigido (o ogol dá Al-Jazira 2-1 Al-Shabab de Dubai).
+- Sharjah x Emirates Club: mando corrigido (o ogol dá Emirates Club 1-1 Sharjah).
+- Al-Nasr de Dubai x Al-Ain: mando corrigido (o ogol dá Al-Ain 2-0 Al-Nasr de Dubai).
+- Baniyas x Al-Wasl: mando corrigido (o ogol dá Al-Wasl 1-2 Baniyas).
 - Emirates Club x Al-Wasl: placar da RSSSF (o ogol dá 4-0).
-- RSSSF: 127 placares iguais, 5 diferentes.
-- Diferenças: 2009-09-28 Shabab Al-Ahli 1-3 Al-Wahda de Abu Dhabi (RSSSF 1-2); 2010-01-28 Al-Dhafra 1-4 Ajman (RSSSF 4-2); 2010-01-29 Emirates Club 1-1 Sharjah (RSSSF 3-2); 2010-01-30 Al-Wasl 1-2 Baniyas (RSSSF 3-3); 2010-02-03 Al-Wahda de Abu Dhabi 2-1 Shabab Al-Ahli (RSSSF 3-1).
+- site oficial (uaeproleague.ae): estádio em 0 jogos (antes de 2020/21 o site repete o estádio de cada clube em todos os jogos dele: fica sem); datas iguais às do pacote em 120, a 1 dia em 8 e a 2 ou 3 dias em 0 (o pacote fica com as suas).
+- site oficial: 128 placares iguais, 4 diferentes.
+- RSSSF: 130 placares iguais, 2 diferentes.
+- Diferenças: 2009-09-25 Al-Jazira 2-1 Al-Shabab de Dubai (site oficial: mando trocado; o site troca os mandos dos dois jogos (ver OGOL_MANDO)); 2009-09-28 Shabab Al-Ahli 1-3 Al-Wahda de Abu Dhabi (site oficial: mando trocado; mando trocado no site e na RSSSF (Al-Wahda 3-1 em 28/09/2009, Shabab Al-Ahli 1-2 em 03/02/2010); fica o do ogol e da matriz da Wikipédia en; a tabela é a mesma); 2010-01-28 Al-Shabab de Dubai 1-2 Al-Jazira (site oficial: mando trocado; o site troca os mandos dos dois jogos (ver OGOL_MANDO)); 2010-02-03 Al-Wahda de Abu Dhabi 2-1 Shabab Al-Ahli (site oficial: mando trocado; mando trocado no site e na RSSSF (ver o jogo do 1º turno)); 2009-09-28 Shabab Al-Ahli 1-3 Al-Wahda de Abu Dhabi (RSSSF 1-2); 2010-02-03 Al-Wahda de Abu Dhabi 2-1 Shabab Al-Ahli (RSSSF 3-1).
 
 ### 2010/11
 
 - Formato: pontos corridos, 12 clubes.
 - Jogos: ogol.
+- site oficial (uaeproleague.ae): estádio em 0 jogos (antes de 2020/21 o site repete o estádio de cada clube em todos os jogos dele: fica sem); datas iguais às do pacote em 132, a 1 dia em 0 e a 2 ou 3 dias em 0 (o pacote fica com as suas).
+- transfermarkt (rodadas): autores dos gols em 132 jogos.
+- artilheiro: a soma dos gols com autor dá 18 a André Senghor; a ficha da Wikipédia en dá André Senghor, 16.
+- site oficial: 132 placares iguais, 0 diferentes.
+- Artilheiro: André Senghor (Baniyas), 18.
 
 ### 2011/12
 
 - Formato: pontos corridos, 12 clubes.
 - Jogos: ogol.
+- site oficial (uaeproleague.ae): estádio em 0 jogos (antes de 2020/21 o site repete o estádio de cada clube em todos os jogos dele: fica sem); datas iguais às do pacote em 131, a 1 dia em 0 e a 2 ou 3 dias em 1 (o pacote fica com as suas).
+- transfermarkt (rodadas): autores dos gols em 127 jogos; 2 sem o jogo ou com outro placar; 3 em que os gols não somam o placar.
+- artilheiro: a soma dos gols com autor dá 19 a Asamoah Gyan; a ficha da Wikipédia en dá Asamoah Gyan, 22.
+- site oficial: 132 placares iguais, 0 diferentes.
+- Diferenças: 2012-01-14 Al-Ain 4-1 Ajman: data do site oficial 2012-05-26 (o ogol e o site põem o Al-Ain em casa nos dois turnos (4-1 na 11ª rodada, 4-0 na 22ª; o site dá a data de 26/05/2012 aos dois); a matriz da Wikipédia en dá Ajman 1-4 Al-Ain; sem segunda fonte do mando, fica o do ogol).
+- Artilheiro: Asamoah Gyan (Al-Ain), 19.
 
 ### 2012/13
 
@@ -324,7 +361,11 @@ placares do ogol contra os da RSSSF; o campeão e o vice em duas fontes.
 - Jogos: ogol.
 - 1 jogo(s) que faltam no ogol entraram pela RSSSF.
 - 1 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte).
+- site oficial (uaeproleague.ae): estádio em 0 jogos (antes de 2020/21 o site repete o estádio de cada clube em todos os jogos dele: fica sem); datas iguais às do pacote em 181, a 1 dia em 1 e a 2 ou 3 dias em 0 (o pacote fica com as suas).
+- transfermarkt (rodadas): autores dos gols em 180 jogos; 1 em que os gols não somam o placar.
+- site oficial: 182 placares iguais, 0 diferentes.
 - RSSSF: 181 placares iguais, 0 diferentes.
+- Artilheiro: Asamoah Gyan (Al-Ain), 31.
 
 ### 2013/14
 
@@ -332,38 +373,63 @@ placares do ogol contra os da RSSSF; o campeão e o vice em duas fontes.
 - Jogos: ogol.
 - 1 jogo(s) que faltam no ogol entraram pela RSSSF.
 - 1 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte).
+- site oficial (uaeproleague.ae): estádio em 0 jogos (antes de 2020/21 o site repete o estádio de cada clube em todos os jogos dele: fica sem); datas iguais às do pacote em 181, a 1 dia em 1 e a 2 ou 3 dias em 0 (o pacote fica com as suas).
+- transfermarkt (rodadas): autores dos gols em 179 jogos; 1 sem o jogo ou com outro placar; 1 em que os gols não somam o placar.
+- site oficial: 182 placares iguais, 0 diferentes.
 - RSSSF: 181 placares iguais, 0 diferentes.
+- Artilheiro: Asamoah Gyan (Al-Ain), 29.
 
 ### 2014/15
 
 - Formato: pontos corridos, 14 clubes.
 - Jogos: ogol.
+- site oficial (uaeproleague.ae): estádio em 0 jogos (antes de 2020/21 o site repete o estádio de cada clube em todos os jogos dele: fica sem); datas iguais às do pacote em 182, a 1 dia em 0 e a 2 ou 3 dias em 0 (o pacote fica com as suas).
+- transfermarkt (rodadas): autores dos gols em 182 jogos.
+- site oficial: 182 placares iguais, 0 diferentes.
 - RSSSF: 182 placares iguais, 0 diferentes.
+- Artilheiro: Mirko Vučinić (Al-Jazira), 25.
 
 ### 2015/16
 
 - Formato: pontos corridos, 14 clubes.
 - Jogos: ogol.
+- site oficial (uaeproleague.ae): estádio em 0 jogos (antes de 2020/21 o site repete o estádio de cada clube em todos os jogos dele: fica sem); datas iguais às do pacote em 182, a 1 dia em 0 e a 2 ou 3 dias em 0 (o pacote fica com as suas).
+- transfermarkt (rodadas): autores dos gols em 181 jogos; 1 em que os gols não somam o placar.
+- site oficial: 182 placares iguais, 0 diferentes.
 - RSSSF: 182 placares iguais, 0 diferentes.
+- Artilheiro: Sebastián Tagliabúe (Al-Wahda de Abu Dhabi), 25.
 
 ### 2016/17
 
 - Formato: pontos corridos, 14 clubes.
 - Jogos: ogol.
 - 3 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte).
+- site oficial (uaeproleague.ae): estádio em 0 jogos (antes de 2020/21 o site repete o estádio de cada clube em todos os jogos dele: fica sem); datas iguais às do pacote em 180, a 1 dia em 2 e a 2 ou 3 dias em 0 (o pacote fica com as suas).
+- transfermarkt (rodadas): autores dos gols em 182 jogos.
+- artilheiro: a soma dos gols com autor dá 31 a Ali Mabkhout; a ficha da Wikipédia en dá Ali Mabkhout, 33.
+- site oficial: 182 placares iguais, 0 diferentes.
 - RSSSF: 182 placares iguais, 0 diferentes.
+- Artilheiro: Ali Mabkhout (Al-Jazira), 31.
 
 ### 2017/18
 
 - Formato: pontos corridos, 12 clubes.
 - Jogos: ogol.
+- site oficial (uaeproleague.ae): estádio em 0 jogos (antes de 2020/21 o site repete o estádio de cada clube em todos os jogos dele: fica sem); datas iguais às do pacote em 132, a 1 dia em 0 e a 2 ou 3 dias em 0 (o pacote fica com as suas).
+- transfermarkt (rodadas): autores dos gols em 132 jogos.
+- site oficial: 132 placares iguais, 0 diferentes.
 - RSSSF: 132 placares iguais, 0 diferentes.
+- Artilheiro: Marcus Berg (Al-Ain), 25.
 
 ### 2018/19
 
 - Formato: pontos corridos, 14 clubes.
 - Jogos: ogol.
+- site oficial (uaeproleague.ae): estádio em 0 jogos (antes de 2020/21 o site repete o estádio de cada clube em todos os jogos dele: fica sem); datas iguais às do pacote em 182, a 1 dia em 0 e a 2 ou 3 dias em 0 (o pacote fica com as suas).
+- site oficial: linha do tempo em 182 jogos; gols com autor em 182 (onde a soma fecha com o placar) e cartões em 138 (onde todos têm o clube).
+- site oficial: 182 placares iguais, 0 diferentes.
 - RSSSF: 182 placares iguais, 0 diferentes.
+- Artilheiro: S. Tagliabúe (Al-Wahda de Abu Dhabi), 27.
 
 ### 2019/20
 
@@ -372,13 +438,22 @@ placares do ogol contra os da RSSSF; o campeão e o vice em duas fontes.
 - temporada abandonada pela covid (lista oficial: cancelada); jogos e tabela até a parada, sem campeão.
 - 0 jogo(s) que faltam no ogol entraram pela RSSSF.
 - 1 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte).
+- site oficial (uaeproleague.ae): estádio em 0 jogos (antes de 2020/21 o site repete o estádio de cada clube em todos os jogos dele: fica sem); datas iguais às do pacote em 132, a 1 dia em 1 e a 2 ou 3 dias em 0 (o pacote fica com as suas).
+- site oficial: linha do tempo em 133 jogos; gols com autor em 133 (onde a soma fecha com o placar) e cartões em 118 (onde todos têm o clube).
+- site oficial: 133 placares iguais, 0 diferentes.
 - RSSSF: 133 placares iguais, 0 diferentes.
+- Artilheiro: Laba Kodjo (Al-Ain), 19.
 
 ### 2020/21
 
 - Formato: pontos corridos, 14 clubes.
 - Jogos: ogol.
+- site oficial (uaeproleague.ae): estádio em 182 jogos; datas iguais às do pacote em 182, a 1 dia em 0 e a 2 ou 3 dias em 0 (o pacote fica com as suas).
+- site oficial: linha do tempo em 182 jogos; gols com autor em 181 (onde a soma fecha com o placar) e cartões em 173 (onde todos têm o clube).
+- artilheiro: a soma dos gols com autor dá 24 a Ali Mabkhout; a ficha da Wikipédia en dá Ali Mabkhout, 25.
+- site oficial: 182 placares iguais, 0 diferentes.
 - RSSSF: 182 placares iguais, 0 diferentes.
+- Artilheiro: Ali Mabkhout (Al-Jazira), 24.
 
 ### 2021/22
 
@@ -386,30 +461,53 @@ placares do ogol contra os da RSSSF; o campeão e o vice em duas fontes.
 - Jogos: ogol.
 - 1 jogo(s) que faltam no ogol entraram pela RSSSF.
 - 1 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte).
+- site oficial (uaeproleague.ae): estádio em 182 jogos; datas iguais às do pacote em 181, a 1 dia em 1 e a 2 ou 3 dias em 0 (o pacote fica com as suas).
+- site oficial: linha do tempo em 182 jogos; gols com autor em 181 (onde a soma fecha com o placar) e cartões em 173 (onde todos têm o clube).
+- site oficial: 182 placares iguais, 0 diferentes.
 - RSSSF: 181 placares iguais, 0 diferentes.
+- Artilheiro: Laba Kodjo (Al-Ain), 26.
 
 ### 2022/23
 
 - Formato: pontos corridos, 14 clubes.
 - Jogos: ogol.
 - 1 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte).
+- site oficial (uaeproleague.ae): estádio em 182 jogos; datas iguais às do pacote em 181, a 1 dia em 1 e a 2 ou 3 dias em 0 (o pacote fica com as suas).
+- site oficial: linha do tempo em 182 jogos; gols com autor em 181 (onde a soma fecha com o placar) e cartões em 172 (onde todos têm o clube).
+- artilheiro: a soma dos gols com autor dá 27 a Ali Mabkhout e Laba Kodjo; a ficha da Wikipédia en dá Kodjo Laba, 28.
+- site oficial: 182 placares iguais, 0 diferentes.
 - RSSSF: 181 placares iguais, 0 diferentes.
+- Artilheiro: Ali Mabkhout (Al-Jazira), 27; Laba Kodjo (Al-Ain), 27.
 
 ### 2023/24
 
 - Formato: pontos corridos, 14 clubes.
 - Jogos: ogol.
 - 28 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte).
+- site oficial (uaeproleague.ae): estádio em 182 jogos; datas iguais às do pacote em 154, a 1 dia em 19 e a 2 ou 3 dias em 9 (o pacote fica com as suas).
+- site oficial: linha do tempo em 182 jogos; gols com autor em 181 (onde a soma fecha com o placar) e cartões em 173 (onde todos têm o clube).
+- artilheiro: a soma dos gols com autor dá 18 a Omar Khribin; a ficha da Wikipédia en dá Omar Khribin, 19.
+- site oficial: 182 placares iguais, 0 diferentes.
 - RSSSF: 182 placares iguais, 0 diferentes.
+- Diferenças: 2023-09-22 Al-Wahda de Abu Dhabi 1-0 Hatta: data do site oficial 2023-09-24; 2023-09-22 Al-Wasl 3-2 Baniyas: data do site oficial 2023-09-24; 2023-09-28 Al-Jazira 3-1 Al-Bataeh: data do site oficial 2023-09-30; 2023-09-28 Khor Fakkan 3-3 Al-Wasl: data do site oficial 2023-09-30; 2023-10-06 Emirates Club 1-3 Sharjah: data do site oficial 2023-10-08; 2023-10-06 Al-Nasr de Dubai 1-0 Al-Ain: data do site oficial 2023-10-08; 2024-02-16 Al-Wahda de Abu Dhabi 1-1 Sharjah: data do site oficial 2024-02-13; 2024-02-16 Ittihad Kalba 1-1 Khor Fakkan: data do site oficial 2024-02-13; 2024-02-16 Al-Wasl 1-0 Al-Nasr de Dubai: data do site oficial 2024-02-13.
+- Artilheiro: Omar Khribin (Al-Wahda de Abu Dhabi), 18.
 
 ### 2024/25
 
 - Formato: pontos corridos, 14 clubes.
 - Jogos: ogol.
 - 4 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte).
+- site oficial (uaeproleague.ae): estádio em 182 jogos; datas iguais às do pacote em 178, a 1 dia em 4 e a 2 ou 3 dias em 0 (o pacote fica com as suas).
+- site oficial: linha do tempo em 182 jogos; gols com autor em 182 (onde a soma fecha com o placar) e cartões em 175 (onde todos têm o clube).
+- site oficial: 182 placares iguais, 0 diferentes.
 - RSSSF: 182 placares iguais, 0 diferentes.
+- Artilheiro: Laba Kodjo (Al-Ain), 20.
 
 ### 2025/26
 
 - Formato: pontos corridos, 14 clubes.
 - Jogos: ogol.
+- site oficial (uaeproleague.ae): estádio em 182 jogos; datas iguais às do pacote em 182, a 1 dia em 0 e a 2 ou 3 dias em 0 (o pacote fica com as suas).
+- site oficial: linha do tempo em 182 jogos; gols com autor em 182 (onde a soma fecha com o placar) e cartões em 171 (onde todos têm o clube).
+- site oficial: 182 placares iguais, 0 diferentes.
+- Artilheiro: Laba Kodjo (Al-Ain), 25.

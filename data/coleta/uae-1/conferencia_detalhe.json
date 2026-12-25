@@ -210,9 +210,7 @@
 },
 {
 "temporada": "1998/99",
-"difs": [
-"tabela, Sharjah: RSSSF {'jogos': 33, 'vitorias': 9, 'empates': 10, 'derrotas': 14, 'gols_pro': 43, 'gols_contra': 58, 'pontos': 37}, jogos {'jogos': 33, 'vitorias': 9, 'empates': 10, 'derrotas': 14, 'gols_pro': 43, 'gols_contra': 60, 'pontos': 37}"
-],
+"difs": [],
 "obs": [],
 "conf": {},
 "fonte_jogos": "RSSSF",
@@ -316,15 +314,26 @@
 {
 "temporada": "2008/09",
 "difs": [
-"2008-09-19 Al-Jazira 1-1 Al-Wahda de Abu Dhabi (RSSSF 4-0)"
+"2008-12-05 Al-Shabab de Dubai 2-1 Al-Wahda de Abu Dhabi (site oficial 1-2; fica o placar do ogol e da RSSSF (2-1), com que a tabela da RSSSF fecha)",
+"2009-02-22 Al-Nasr de Dubai 1-3 Al-Shaab (site oficial 3-1; fica o placar do ogol e da RSSSF (1-3), com que a tabela da RSSSF fecha)",
+"2009-03-03 Sharjah 2-3 Al-Nasr de Dubai (site oficial 3-2; fica o placar do ogol e da RSSSF (2-3), com que a tabela da RSSSF fecha)",
+"2009-04-12 Shabab Al-Ahli 3-2 Al-Wasl: data do site oficial 2009-03-14",
+"2009-04-12 Al-Shaab 0-0 Al-Jazira: data do site oficial 2009-03-14",
+"2009-04-12 Sharjah 1-2 Al-Wahda de Abu Dhabi: data do site oficial 2009-03-15"
 ],
 "obs": [
-"Al-Shabab de Dubai x Al-Wasl: placar da RSSSF (o ogol dá 3-2)"
+"Al-Wahda de Abu Dhabi x Al-Jazira: mando corrigido (o ogol dá Al-Jazira 1-1 Al-Wahda de Abu Dhabi em 2008-09-19)",
+"Al-Shabab de Dubai x Al-Wasl: placar da RSSSF (o ogol dá 3-2)",
+"site oficial (uaeproleague.ae): estádio em 0 jogos (antes de 2020/21 o site repete o estádio de cada clube em todos os jogos dele: fica sem); datas iguais às do pacote em 92, a 1 dia em 11 e a 2 ou 3 dias em 3 (o pacote fica com as suas); 26 data(s) do ogol trocadas pela do site, igual à da RSSSF"
 ],
 "conf": {
+"site oficial": [
+129,
+3
+],
 "RSSSF": [
 131,
-1
+0
 ]
 },
 "fonte_jogos": "ogol",
@@ -333,19 +342,30 @@
 {
 "temporada": "2009/10",
 "difs": [
+"2009-09-25 Al-Jazira 2-1 Al-Shabab de Dubai (site oficial: mando trocado; o site troca os mandos dos dois jogos (ver OGOL_MANDO))",
+"2009-09-28 Shabab Al-Ahli 1-3 Al-Wahda de Abu Dhabi (site oficial: mando trocado; mando trocado no site e na RSSSF (Al-Wahda 3-1 em 28/09/2009, Shabab Al-Ahli 1-2 em 03/02/2010); fica o do ogol e da matriz da Wikipédia en; a tabela é a mesma)",
+"2010-01-28 Al-Shabab de Dubai 1-2 Al-Jazira (site oficial: mando trocado; o site troca os mandos dos dois jogos (ver OGOL_MANDO))",
+"2010-02-03 Al-Wahda de Abu Dhabi 2-1 Shabab Al-Ahli (site oficial: mando trocado; mando trocado no site e na RSSSF (ver o jogo do 1º turno))",
 "2009-09-28 Shabab Al-Ahli 1-3 Al-Wahda de Abu Dhabi (RSSSF 1-2)",
-"2010-01-28 Al-Dhafra 1-4 Ajman (RSSSF 4-2)",
-"2010-01-29 Emirates Club 1-1 Sharjah (RSSSF 3-2)",
-"2010-01-30 Al-Wasl 1-2 Baniyas (RSSSF 3-3)",
 "2010-02-03 Al-Wahda de Abu Dhabi 2-1 Shabab Al-Ahli (RSSSF 3-1)"
 ],
 "obs": [
-"Emirates Club x Al-Wasl: placar da RSSSF (o ogol dá 4-0)"
+"Ajman x Al-Dhafra: mando corrigido (o ogol dá Al-Dhafra 1-4 Ajman)",
+"Al-Shabab de Dubai x Al-Jazira: mando corrigido (o ogol dá Al-Jazira 2-1 Al-Shabab de Dubai)",
+"Sharjah x Emirates Club: mando corrigido (o ogol dá Emirates Club 1-1 Sharjah)",
+"Al-Nasr de Dubai x Al-Ain: mando corrigido (o ogol dá Al-Ain 2-0 Al-Nasr de Dubai)",
+"Baniyas x Al-Wasl: mando corrigido (o ogol dá Al-Wasl 1-2 Baniyas)",
+"Emirates Club x Al-Wasl: placar da RSSSF (o ogol dá 4-0)",
+"site oficial (uaeproleague.ae): estádio em 0 jogos (antes de 2020/21 o site repete o estádio de cada clube em todos os jogos dele: fica sem); datas iguais às do pacote em 120, a 1 dia em 8 e a 2 ou 3 dias em 0 (o pacote fica com as suas)"
 ],
 "conf": {
+"site oficial": [
+128,
+4
+],
 "RSSSF": [
-127,
-5
+130,
+2
 ]
 },
 "fonte_jogos": "ogol",
@@ -354,16 +374,36 @@
 {
 "temporada": "2010/11",
 "difs": [],
-"obs": [],
-"conf": {},
+"obs": [
+"site oficial (uaeproleague.ae): estádio em 0 jogos (antes de 2020/21 o site repete o estádio de cada clube em todos os jogos dele: fica sem); datas iguais às do pacote em 132, a 1 dia em 0 e a 2 ou 3 dias em 0 (o pacote fica com as suas)",
+"transfermarkt (rodadas): autores dos gols em 132 jogos",
+"artilheiro: a soma dos gols com autor dá 18 a André Senghor; a ficha da Wikipédia en dá André Senghor, 16"
+],
+"conf": {
+"site oficial": [
+132,
+0
+]
+},
 "fonte_jogos": "ogol",
 "formato": "pontos corridos, 12 clubes"
 },
 {
 "temporada": "2011/12",
-"difs": [],
-"obs": [],
-"conf": {},
+"difs": [
+"2012-01-14 Al-Ain 4-1 Ajman: data do site oficial 2012-05-26 (o ogol e o site põem o Al-Ain em casa nos dois turnos (4-1 na 11ª rodada, 4-0 na 22ª; o site dá a data de 26/05/2012 aos dois); a matriz da Wikipédia en dá Ajman 1-4 Al-Ain; sem segunda fonte do mando, fica o do ogol)"
+],
+"obs": [
+"site oficial (uaeproleague.ae): estádio em 0 jogos (antes de 2020/21 o site repete o estádio de cada clube em todos os jogos dele: fica sem); datas iguais às do pacote em 131, a 1 dia em 0 e a 2 ou 3 dias em 1 (o pacote fica com as suas)",
+"transfermarkt (rodadas): autores dos gols em 127 jogos; 2 sem o jogo ou com outro placar; 3 em que os gols não somam o placar",
+"artilheiro: a soma dos gols com autor dá 19 a Asamoah Gyan; a ficha da Wikipédia en dá Asamoah Gyan, 22"
+],
+"conf": {
+"site oficial": [
+132,
+0
+]
+},
 "fonte_jogos": "ogol",
 "formato": "pontos corridos, 12 clubes"
 },
@@ -372,9 +412,15 @@
 "difs": [],
 "obs": [
 "1 jogo(s) que faltam no ogol entraram pela RSSSF",
-"1 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte)"
+"1 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte)",
+"site oficial (uaeproleague.ae): estádio em 0 jogos (antes de 2020/21 o site repete o estádio de cada clube em todos os jogos dele: fica sem); datas iguais às do pacote em 181, a 1 dia em 1 e a 2 ou 3 dias em 0 (o pacote fica com as suas)",
+"transfermarkt (rodadas): autores dos gols em 180 jogos; 1 em que os gols não somam o placar"
 ],
 "conf": {
+"site oficial": [
+182,
+0
+],
 "RSSSF": [
 181,
 0
@@ -388,9 +434,15 @@
 "difs": [],
 "obs": [
 "1 jogo(s) que faltam no ogol entraram pela RSSSF",
-"1 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte)"
+"1 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte)",
+"site oficial (uaeproleague.ae): estádio em 0 jogos (antes de 2020/21 o site repete o estádio de cada clube em todos os jogos dele: fica sem); datas iguais às do pacote em 181, a 1 dia em 1 e a 2 ou 3 dias em 0 (o pacote fica com as suas)",
+"transfermarkt (rodadas): autores dos gols em 179 jogos; 1 sem o jogo ou com outro placar; 1 em que os gols não somam o placar"
 ],
 "conf": {
+"site oficial": [
+182,
+0
+],
 "RSSSF": [
 181,
 0
@@ -402,8 +454,15 @@
 {
 "temporada": "2014/15",
 "difs": [],
-"obs": [],
+"obs": [
+"site oficial (uaeproleague.ae): estádio em 0 jogos (antes de 2020/21 o site repete o estádio de cada clube em todos os jogos dele: fica sem); datas iguais às do pacote em 182, a 1 dia em 0 e a 2 ou 3 dias em 0 (o pacote fica com as suas)",
+"transfermarkt (rodadas): autores dos gols em 182 jogos"
+],
 "conf": {
+"site oficial": [
+182,
+0
+],
 "RSSSF": [
 182,
 0
@@ -415,8 +474,15 @@
 {
 "temporada": "2015/16",
 "difs": [],
-"obs": [],
+"obs": [
+"site oficial (uaeproleague.ae): estádio em 0 jogos (antes de 2020/21 o site repete o estádio de cada clube em todos os jogos dele: fica sem); datas iguais às do pacote em 182, a 1 dia em 0 e a 2 ou 3 dias em 0 (o pacote fica com as suas)",
+"transfermarkt (rodadas): autores dos gols em 181 jogos; 1 em que os gols não somam o placar"
+],
 "conf": {
+"site oficial": [
+182,
+0
+],
 "RSSSF": [
 182,
 0
@@ -429,9 +495,16 @@
 "temporada": "2016/17",
 "difs": [],
 "obs": [
-"3 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte)"
+"3 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte)",
+"site oficial (uaeproleague.ae): estádio em 0 jogos (antes de 2020/21 o site repete o estádio de cada clube em todos os jogos dele: fica sem); datas iguais às do pacote em 180, a 1 dia em 2 e a 2 ou 3 dias em 0 (o pacote fica com as suas)",
+"transfermarkt (rodadas): autores dos gols em 182 jogos",
+"artilheiro: a soma dos gols com autor dá 31 a Ali Mabkhout; a ficha da Wikipédia en dá Ali Mabkhout, 33"
 ],
 "conf": {
+"site oficial": [
+182,
+0
+],
 "RSSSF": [
 182,
 0
@@ -443,8 +516,15 @@
 {
 "temporada": "2017/18",
 "difs": [],
-"obs": [],
+"obs": [
+"site oficial (uaeproleague.ae): estádio em 0 jogos (antes de 2020/21 o site repete o estádio de cada clube em todos os jogos dele: fica sem); datas iguais às do pacote em 132, a 1 dia em 0 e a 2 ou 3 dias em 0 (o pacote fica com as suas)",
+"transfermarkt (rodadas): autores dos gols em 132 jogos"
+],
 "conf": {
+"site oficial": [
+132,
+0
+],
 "RSSSF": [
 132,
 0
@@ -456,8 +536,15 @@
 {
 "temporada": "2018/19",
 "difs": [],
-"obs": [],
+"obs": [
+"site oficial (uaeproleague.ae): estádio em 0 jogos (antes de 2020/21 o site repete o estádio de cada clube em todos os jogos dele: fica sem); datas iguais às do pacote em 182, a 1 dia em 0 e a 2 ou 3 dias em 0 (o pacote fica com as suas)",
+"site oficial: linha do tempo em 182 jogos; gols com autor em 182 (onde a soma fecha com o placar) e cartões em 138 (onde todos têm o clube)"
+],
 "conf": {
+"site oficial": [
+182,
+0
+],
 "RSSSF": [
 182,
 0
@@ -472,9 +559,15 @@
 "obs": [
 "temporada abandonada pela covid (lista oficial: cancelada); jogos e tabela até a parada, sem campeão",
 "0 jogo(s) que faltam no ogol entraram pela RSSSF",
-"1 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte)"
+"1 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte)",
+"site oficial (uaeproleague.ae): estádio em 0 jogos (antes de 2020/21 o site repete o estádio de cada clube em todos os jogos dele: fica sem); datas iguais às do pacote em 132, a 1 dia em 1 e a 2 ou 3 dias em 0 (o pacote fica com as suas)",
+"site oficial: linha do tempo em 133 jogos; gols com autor em 133 (onde a soma fecha com o placar) e cartões em 118 (onde todos têm o clube)"
 ],
 "conf": {
+"site oficial": [
+133,
+0
+],
 "RSSSF": [
 133,
 0
@@ -486,8 +579,16 @@
 {
 "temporada": "2020/21",
 "difs": [],
-"obs": [],
+"obs": [
+"site oficial (uaeproleague.ae): estádio em 182 jogos; datas iguais às do pacote em 182, a 1 dia em 0 e a 2 ou 3 dias em 0 (o pacote fica com as suas)",
+"site oficial: linha do tempo em 182 jogos; gols com autor em 181 (onde a soma fecha com o placar) e cartões em 173 (onde todos têm o clube)",
+"artilheiro: a soma dos gols com autor dá 24 a Ali Mabkhout; a ficha da Wikipédia en dá Ali Mabkhout, 25"
+],
 "conf": {
+"site oficial": [
+182,
+0
+],
 "RSSSF": [
 182,
 0
@@ -501,9 +602,15 @@
 "difs": [],
 "obs": [
 "1 jogo(s) que faltam no ogol entraram pela RSSSF",
-"1 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte)"
+"1 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte)",
+"site oficial (uaeproleague.ae): estádio em 182 jogos; datas iguais às do pacote em 181, a 1 dia em 1 e a 2 ou 3 dias em 0 (o pacote fica com as suas)",
+"site oficial: linha do tempo em 182 jogos; gols com autor em 181 (onde a soma fecha com o placar) e cartões em 173 (onde todos têm o clube)"
 ],
 "conf": {
+"site oficial": [
+182,
+0
+],
 "RSSSF": [
 181,
 0
@@ -516,9 +623,16 @@
 "temporada": "2022/23",
 "difs": [],
 "obs": [
-"1 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte)"
+"1 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte)",
+"site oficial (uaeproleague.ae): estádio em 182 jogos; datas iguais às do pacote em 181, a 1 dia em 1 e a 2 ou 3 dias em 0 (o pacote fica com as suas)",
+"site oficial: linha do tempo em 182 jogos; gols com autor em 181 (onde a soma fecha com o placar) e cartões em 172 (onde todos têm o clube)",
+"artilheiro: a soma dos gols com autor dá 27 a Ali Mabkhout e Laba Kodjo; a ficha da Wikipédia en dá Kodjo Laba, 28"
 ],
 "conf": {
+"site oficial": [
+182,
+0
+],
 "RSSSF": [
 181,
 0
@@ -529,11 +643,28 @@
 },
 {
 "temporada": "2023/24",
-"difs": [],
+"difs": [
+"2023-09-22 Al-Wahda de Abu Dhabi 1-0 Hatta: data do site oficial 2023-09-24",
+"2023-09-22 Al-Wasl 3-2 Baniyas: data do site oficial 2023-09-24",
+"2023-09-28 Al-Jazira 3-1 Al-Bataeh: data do site oficial 2023-09-30",
+"2023-09-28 Khor Fakkan 3-3 Al-Wasl: data do site oficial 2023-09-30",
+"2023-10-06 Emirates Club 1-3 Sharjah: data do site oficial 2023-10-08",
+"2023-10-06 Al-Nasr de Dubai 1-0 Al-Ain: data do site oficial 2023-10-08",
+"2024-02-16 Al-Wahda de Abu Dhabi 1-1 Sharjah: data do site oficial 2024-02-13",
+"2024-02-16 Ittihad Kalba 1-1 Khor Fakkan: data do site oficial 2024-02-13",
+"2024-02-16 Al-Wasl 1-0 Al-Nasr de Dubai: data do site oficial 2024-02-13"
+],
 "obs": [
-"28 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte)"
+"28 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte)",
+"site oficial (uaeproleague.ae): estádio em 182 jogos; datas iguais às do pacote em 154, a 1 dia em 19 e a 2 ou 3 dias em 9 (o pacote fica com as suas)",
+"site oficial: linha do tempo em 182 jogos; gols com autor em 181 (onde a soma fecha com o placar) e cartões em 173 (onde todos têm o clube)",
+"artilheiro: a soma dos gols com autor dá 18 a Omar Khribin; a ficha da Wikipédia en dá Omar Khribin, 19"
 ],
 "conf": {
+"site oficial": [
+182,
+0
+],
 "RSSSF": [
 182,
 0
@@ -546,9 +677,15 @@
 "temporada": "2024/25",
 "difs": [],
 "obs": [
-"4 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte)"
+"4 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte)",
+"site oficial (uaeproleague.ae): estádio em 182 jogos; datas iguais às do pacote em 178, a 1 dia em 4 e a 2 ou 3 dias em 0 (o pacote fica com as suas)",
+"site oficial: linha do tempo em 182 jogos; gols com autor em 182 (onde a soma fecha com o placar) e cartões em 175 (onde todos têm o clube)"
 ],
 "conf": {
+"site oficial": [
+182,
+0
+],
 "RSSSF": [
 182,
 0
@@ -560,8 +697,16 @@
 {
 "temporada": "2025/26",
 "difs": [],
-"obs": [],
-"conf": {},
+"obs": [
+"site oficial (uaeproleague.ae): estádio em 182 jogos; datas iguais às do pacote em 182, a 1 dia em 0 e a 2 ou 3 dias em 0 (o pacote fica com as suas)",
+"site oficial: linha do tempo em 182 jogos; gols com autor em 182 (onde a soma fecha com o placar) e cartões em 171 (onde todos têm o clube)"
+],
+"conf": {
+"site oficial": [
+182,
+0
+]
+},
 "fonte_jogos": "ogol",
 "formato": "pontos corridos, 14 clubes"
 }

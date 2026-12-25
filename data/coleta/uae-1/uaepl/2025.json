@@ -1,0 +1,12508 @@
+[
+{
+"id": "abotl7847yrquqdzxv9h9xl3o",
+"codigo": "d7623791-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 1,
+"data": "2024-08-23",
+"hora": "18:00",
+"mandante": "Al Wahda",
+"visitante": "Ajman",
+"gm": 1,
+"gv": 0,
+"estado": "FT",
+"estadio": "Al Nahyan Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Milos Kosanovic",
+"minuto": 86,
+"tipo": "contra"
+}
+],
+"cartoes": [
+{
+"jogador": "Victor Henrique",
+"minuto": 78,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 8,
+"sem_lado": []
+}
+},
+{
+"id": "ac0apw5iu3ic9l8ocwn0dv4lw",
+"codigo": "d7623797-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 1,
+"data": "2024-08-23",
+"hora": "18:00",
+"mandante": "Al Orooba",
+"visitante": "Al Nasr",
+"gm": 1,
+"gv": 5,
+"estado": "FT",
+"estadio": "Dibba Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "A. Taarabt",
+"minuto": 8,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Moussa Ndiaye",
+"minuto": 20,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Marouan Azarkan",
+"minuto": 59,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "B. Trawally",
+"minuto": 68,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "A. Taarabt",
+"minuto": 73,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "M. Gabbiadini",
+"minuto": 92,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Leroy Johan Fer",
+"minuto": 38,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 10,
+"sem_lado": []
+}
+},
+{
+"id": "aabibq8z7obftjhxdzpf6gys4",
+"codigo": "d7623750-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 1,
+"data": "2024-08-23",
+"hora": "20:30",
+"mandante": "Kalba",
+"visitante": "Al Wasl",
+"gm": 2,
+"gv": 2,
+"estado": "FT",
+"estadio": "Kalba Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Fabio De Lima",
+"minuto": 52,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Mehdi Ghayedi",
+"minuto": 56,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Fabio De Lima",
+"minuto": 67,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Abdul Sallam Mohameed",
+"minuto": 99,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Ali Saleh",
+"minuto": 15,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Takashi Uchino",
+"minuto": 32,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 9,
+"sem_lado": [
+{
+"jogador": "F. Kiss",
+"minuto": 67,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": null
+}
+]
+}
+},
+{
+"id": "aapstbtc2ld67btamyxl177dg",
+"codigo": "d7623773-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 1,
+"data": "2024-08-24",
+"hora": "18:00",
+"mandante": "Bani Yas",
+"visitante": "Al Jazira",
+"gm": 2,
+"gv": 0,
+"estado": "FT",
+"estadio": "Bani Yas Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Juan Bauza",
+"minuto": 55,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Youssoufou Niakate",
+"minuto": 77,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Andrei Burca",
+"minuto": 27,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Bruno De Oliveira",
+"minuto": 46,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Youssoufou Niakate",
+"minuto": 47,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "zayed Sultan",
+"minuto": 72,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Abdallah Sultan Al Balushi",
+"minuto": 82,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Abdulla Idrees",
+"minuto": 96,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 7,
+"sem_lado": []
+}
+},
+{
+"id": "ab1d60t398gq0kerfd2yh2pec",
+"codigo": "d762377b-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 1,
+"data": "2024-08-24",
+"hora": "18:00",
+"mandante": "Shabab AlAhli",
+"visitante": "Al Bataeh",
+"gm": 2,
+"gv": 1,
+"estado": "FT",
+"estadio": "Rashid Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Anatole Bertrand",
+"minuto": 66,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Munas Dabbur",
+"minuto": 68,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Sardar Khalil Azmoum",
+"minuto": 92,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Edilson Alberto",
+"minuto": 34,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Renan Victor Da Silva",
+"minuto": 49,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Alvaro De Oliveira",
+"minuto": 51,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Hamad Mohammad",
+"minuto": 97,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 7,
+"sem_lado": []
+}
+},
+{
+"id": "abcywkg8ihl4m31bj4791w844",
+"codigo": "d7623782-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 1,
+"data": "2024-08-24",
+"hora": "20:30",
+"mandante": "Al Ain",
+"visitante": "Khorfakkan",
+"gm": 5,
+"gv": 1,
+"estado": "FT",
+"estadio": "Hazza bin Zayed Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Alejandro Romero",
+"minuto": 14,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Soufian Rahimi",
+"minuto": 42,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Laba Kodjo",
+"minuto": 55,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Laba Kodjo",
+"minuto": 61,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Jonathan Viera",
+"minuto": 66,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Laba Kodjo",
+"minuto": 73,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Bandar Al Ahbabi",
+"minuto": 8,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Lourency Do",
+"minuto": 12,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Mattheus Oliveira",
+"minuto": 44,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Mohamed Abbas",
+"minuto": 61,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 10,
+"sem_lado": []
+}
+},
+{
+"id": "acbuugm7wxv3qf5mxbmqwxixg",
+"codigo": "d7623799-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 1,
+"data": "2024-08-24",
+"hora": "20:30",
+"mandante": "Dibba Al-Hisn",
+"visitante": "Sharjah",
+"gm": 1,
+"gv": 4,
+"estado": "FT",
+"estadio": "Saqr bin Mohammad al Qassimi Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Caio Lucas",
+"minuto": 36,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Ousmane Camara",
+"minuto": 46,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Luan Pereira",
+"minuto": 49,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Ousmane Camara",
+"minuto": 72,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Joao Vitor",
+"minuto": 85,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "I. Cissé",
+"minuto": 22,
+"icone": "redCard.svg",
+"cor": "vermelho",
+"lado": "m"
+},
+{
+"jogador": "Haithem Jouini",
+"minuto": 27,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Ousmane Camara",
+"minuto": 33,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Witi",
+"minuto": 48,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Shaheen Abdalla",
+"minuto": 51,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 9,
+"sem_lado": []
+}
+},
+{
+"id": "20ibj48decifc0gtv7udmcmc4",
+"codigo": "d762379d-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 2,
+"data": "2024-08-29",
+"hora": "17:55",
+"mandante": "Al Jazira",
+"visitante": "Al Orooba",
+"gm": 2,
+"gv": 0,
+"estado": "FT",
+"estadio": "Mohammad bin Zayed Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "M Hammed Rabii",
+"minuto": 45,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Neeskens Kebano",
+"minuto": 96,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Hamid Yahya",
+"minuto": 13,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 7,
+"sem_lado": []
+}
+},
+{
+"id": "210adobb508uo04ham9dqjpjo",
+"codigo": "d76237a4-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 2,
+"data": "2024-08-29",
+"hora": "17:55",
+"mandante": "Al Wasl",
+"visitante": "Dibba Al-Hisn",
+"gm": 1,
+"gv": 0,
+"estado": "FT",
+"estadio": "Zabeel Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Caio Canedo",
+"minuto": 9,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Seunghyun Jung",
+"minuto": 70,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 9,
+"sem_lado": []
+}
+},
+{
+"id": "21edwcvy5qbu930okyffp9u6s",
+"codigo": "d76237a0-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 2,
+"data": "2024-08-29",
+"hora": "20:30",
+"mandante": "Al Nasr",
+"visitante": "Bani Yas",
+"gm": 4,
+"gv": 1,
+"estado": "FT",
+"estadio": "Al Maktoum Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "A. Taarabt",
+"minuto": 14,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Youssoufou Niakate",
+"minuto": 16,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Othmane Boussaid",
+"minuto": 53,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Ali Mabkhout",
+"minuto": 65,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Abdoulaye Toure",
+"minuto": 75,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Juan Bauza",
+"minuto": 23,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 10,
+"sem_lado": []
+}
+},
+{
+"id": "21si2ezmheqefknj532r77axg",
+"codigo": "d76237ab-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 2,
+"data": "2024-08-29",
+"hora": "20:30",
+"mandante": "Sharjah",
+"visitante": "Kalba",
+"gm": 1,
+"gv": 0,
+"estado": "FT",
+"estadio": "Khalid Bin Mohammed Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "M. Ben Alarbi",
+"minuto": 52,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Mehdi Ghayedi",
+"minuto": 42,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Luan Pereira",
+"minuto": 42,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Caio Eduardo Germano",
+"minuto": 45,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Habib Al Fardan",
+"minuto": 74,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Mohammad Abdulbasit",
+"minuto": 95,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 9,
+"sem_lado": []
+}
+},
+{
+"id": "226ig981nxv8dzr8g74rp2gpg",
+"codigo": "d76237a7-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 2,
+"data": "2024-08-30",
+"hora": "17:55",
+"mandante": "Khorfakkan",
+"visitante": "Al Wahda",
+"gm": 0,
+"gv": 1,
+"estado": "FT",
+"estadio": "Saqr bin Mohammad al Qassimi Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Ala Zhir",
+"minuto": 13,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Lucas Pimenta",
+"minuto": 56,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Ruben Filipe Canedo",
+"minuto": 58,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Abdullah Al Karbi",
+"minuto": 63,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Fabrício Yan",
+"minuto": 91,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 9,
+"sem_lado": []
+}
+},
+{
+"id": "22kjds9qjk8r4dkc7n7w07578",
+"codigo": "d76237bb-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 2,
+"data": "2024-08-30",
+"hora": "17:55",
+"mandante": "Al Bataeh",
+"visitante": "Al Ain",
+"gm": 3,
+"gv": 3,
+"estado": "FT",
+"estadio": "Khalid Bin Mohammed Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Laba Kodjo",
+"minuto": 9,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Mohammed Ahmed",
+"minuto": 12,
+"tipo": "contra"
+},
+{
+"lado": "v",
+"jogador": "Bandar Al Ahbabi",
+"minuto": 16,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Paulo Henrique",
+"minuto": 46,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Alvaro De Oliveira",
+"minuto": 58,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Anatole Bertrand",
+"minuto": 90,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Fabio Cardoso",
+"minuto": 67,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Azizjon Ganiev",
+"minuto": 101,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 8,
+"sem_lado": []
+}
+},
+{
+"id": "22yjv9q5n88i9ux57d9o9mdck",
+"codigo": "d76237af-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 2,
+"data": "2024-08-30",
+"hora": "20:30",
+"mandante": "Ajman",
+"visitante": "Shabab AlAhli",
+"gm": 1,
+"gv": 2,
+"estado": "FT",
+"estadio": "Rashid bin Saeed Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Bogdan Planic",
+"minuto": 26,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Sardar Khalil Azmoum",
+"minuto": 68,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Junior Flemmings",
+"minuto": 72,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Aleksandar Vasiljevic",
+"minuto": 4,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Milos Kosanovic",
+"minuto": 18,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Guilherme Da Silva",
+"minuto": 31,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 9,
+"sem_lado": []
+}
+},
+{
+"id": "277cbx92clk5unrba5a2jotg4",
+"codigo": "d76237c9-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 3,
+"data": "2024-09-20",
+"hora": "17:30",
+"mandante": "Bani Yas",
+"visitante": "Ajman",
+"gm": 3,
+"gv": 1,
+"estado": "FT",
+"estadio": "Bani Yas Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Fawaz Awana Almesabi",
+"minuto": 47,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Youssoufou Niakate",
+"minuto": 53,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Waleed Azaro",
+"minuto": 85,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Juan Bauza",
+"minuto": 91,
+"tipo": "normal"
+}
+],
+"cartoes": [],
+"subs": 8,
+"sem_lado": []
+}
+},
+{
+"id": "288m0dzvrkk6t3n4zwm4cio0k",
+"codigo": "d76237d2-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 3,
+"data": "2024-09-20",
+"hora": "20:00",
+"mandante": "Dibba Al-Hisn",
+"visitante": "Al Bataeh",
+"gm": 1,
+"gv": 2,
+"estado": "FT",
+"estadio": "Saqr bin Mohammad al Qassimi Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Mohammad Juma Eid",
+"minuto": 19,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Haithem Jouini",
+"minuto": 26,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Anatole Bertrand",
+"minuto": 93,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Paulo Henrique",
+"minuto": 42,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Ali Al Ansaari",
+"minuto": 42,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Anatole Bertrand",
+"minuto": 45,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Alvaro De Oliveira",
+"minuto": 69,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 9,
+"sem_lado": []
+}
+},
+{
+"id": "26uwy29liapssfpuo9kd2vv9w",
+"codigo": "d76237c6-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 3,
+"data": "2024-09-21",
+"hora": "17:30",
+"mandante": "Sharjah",
+"visitante": "Al Jazira",
+"gm": 4,
+"gv": 0,
+"estado": "FT",
+"estadio": "Khalid Bin Mohammed Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Luan Pereira",
+"minuto": 21,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "M. Ben Alarbi",
+"minuto": 30,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Ousmane Camara",
+"minuto": 49,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Caio Lucas",
+"minuto": 82,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Neeskens Kebano",
+"minuto": 13,
+"icone": "redCard.svg",
+"cor": "vermelho",
+"lado": "v"
+},
+{
+"jogador": "Marcus Vinicius",
+"minuto": 17,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 8,
+"sem_lado": []
+}
+},
+{
+"id": "27k1yc6myw5uws2myirvbhzpw",
+"codigo": "d76237cc-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 3,
+"data": "2024-09-21",
+"hora": "20:00",
+"mandante": "Al Wasl",
+"visitante": "Al Nasr",
+"gm": 3,
+"gv": 1,
+"estado": "FT",
+"estadio": "Zabeel Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "A. Taarabt",
+"minuto": 22,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Caio Canedo",
+"minuto": 53,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Ali Saleh",
+"minuto": 74,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Soufiane Bouftini",
+"minuto": 82,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Moussa Ndiaye",
+"minuto": 1,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Caio Canedo",
+"minuto": 54,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 9,
+"sem_lado": []
+}
+},
+{
+"id": "26igwdbmt14aalc6bad4kobv8",
+"codigo": "d76237c3-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 3,
+"data": "2024-09-22",
+"hora": "17:30",
+"mandante": "Shabab AlAhli",
+"visitante": "Al Wahda",
+"gm": 5,
+"gv": 4,
+"estado": "FT",
+"estadio": "Rashid Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Omar Khribin",
+"minuto": 3,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Sardar Khalil Azmoum",
+"minuto": 7,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Yuri Cesar",
+"minuto": 13,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Omar Khribin",
+"minuto": 33,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Sardar Khalil Azmoum",
+"minuto": 48,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Omar Khribin",
+"minuto": 81,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Munas Dabbur",
+"minuto": 87,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Munas Dabbur",
+"minuto": 90,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Lucas Pimenta",
+"minuto": 94,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "FEDERICO NICOLAS CARTABIA",
+"minuto": 38,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Luka Milivojevic",
+"minuto": 50,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Sardar Khalil Azmoum",
+"minuto": 78,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 9,
+"sem_lado": []
+}
+},
+{
+"id": "27wd86wr28bnnl0zxaju9pkpg",
+"codigo": "d76237cf-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 3,
+"data": "2024-09-22",
+"hora": "17:30",
+"mandante": "Al Orooba",
+"visitante": "Khorfakkan",
+"gm": 1,
+"gv": 2,
+"estado": "FT",
+"estadio": "Dibba Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Jonathan Viera",
+"minuto": 12,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "M. Azadi",
+"minuto": 47,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Saeed Ahmed",
+"minuto": 92,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Mohamed Jalal",
+"minuto": 21,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "O. Noureddine",
+"minuto": 46,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "P. Ulises",
+"minuto": 47,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Jonathan Viera",
+"minuto": 47,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Paulo Ricardo",
+"minuto": 87,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 9,
+"sem_lado": []
+}
+},
+{
+"id": "262rxa95ylrp4ccp6jnlnotg4",
+"codigo": "d76237bf-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 3,
+"data": "2024-12-11",
+"hora": "19:30",
+"mandante": "Kalba",
+"visitante": "Al Ain",
+"gm": 3,
+"gv": 3,
+"estado": "FT",
+"estadio": "Kalba Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Mehdi Ghayedi",
+"minuto": 24,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Shahriyar Moghanloo",
+"minuto": 54,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "S. Ghoddos",
+"minuto": 76,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Laba Kodjo",
+"minuto": 79,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Mateo Sanabria",
+"minuto": 81,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Mateo Sanabria",
+"minuto": 95,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Salim Rashid",
+"minuto": 61,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Rejan Alivoda",
+"minuto": 64,
+"icone": "redCard.svg",
+"cor": "vermelho",
+"lado": "m"
+},
+{
+"jogador": "Abdulaziz Hamad",
+"minuto": 65,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "KOUAME AUTONNE",
+"minuto": 69,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Mehdi Ghayedi",
+"minuto": 74,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Kouadjo Koffi",
+"minuto": 89,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 8,
+"sem_lado": []
+}
+},
+{
+"id": "b9z2z77t2r3qviyemftobmcyc",
+"codigo": "d76237e0-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 4,
+"data": "2024-09-26",
+"hora": "17:20",
+"mandante": "Al Bataeh",
+"visitante": "Sharjah",
+"gm": 0,
+"gv": 2,
+"estado": "FT",
+"estadio": "Khalid Bin Mohammed Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Caio Lucas",
+"minuto": 65,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "M. Ben Alarbi",
+"minuto": 67,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Marcus Vinicius",
+"minuto": 50,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 10,
+"sem_lado": []
+}
+},
+{
+"id": "baei61ygobf2y7if2nuh3vf9w",
+"codigo": "d76237e5-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 4,
+"data": "2024-09-26",
+"hora": "20:00",
+"mandante": "Al Ain",
+"visitante": "Al Wasl",
+"gm": 4,
+"gv": 2,
+"estado": "FT",
+"estadio": "Hazza bin Zayed Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Matias Palacios",
+"minuto": 22,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Bandar Al Ahbabi",
+"minuto": 30,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Caio Canedo",
+"minuto": 36,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Siaka Sidibe",
+"minuto": 40,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "KOUAME AUTONNE",
+"minuto": 49,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Soufian Rahimi",
+"minuto": 68,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Ali Saleh",
+"minuto": 7,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Abdelrahman Saleh",
+"minuto": 11,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Matias Palacios",
+"minuto": 56,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Soufiane Bouftini",
+"minuto": 57,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Soufiane Bouftini",
+"minuto": 74,
+"icone": "yellowred.png",
+"cor": "vermelho",
+"lado": "v"
+}
+],
+"subs": 9,
+"sem_lado": []
+}
+},
+{
+"id": "baqv1usmb9bz8kh4rlfapkb2s",
+"codigo": "d76237d5-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 4,
+"data": "2024-09-27",
+"hora": "17:20",
+"mandante": "Ajman",
+"visitante": "Dibba Al-Hisn",
+"gm": 5,
+"gv": 1,
+"estado": "FT",
+"estadio": "Rashid bin Saeed Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Waleed Azaro",
+"minuto": 22,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Haithem Jouini",
+"minuto": 39,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Bilal Yousif",
+"minuto": 48,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Junior Flemmings",
+"minuto": 52,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Lithierry Silva",
+"minuto": 53,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Junior Flemmings",
+"minuto": 61,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Ali Al Hosani",
+"minuto": 37,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Witiness Quembo",
+"minuto": 59,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Waleed Azaro",
+"minuto": 71,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Saoud Saeed",
+"minuto": 94,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 10,
+"sem_lado": []
+}
+},
+{
+"id": "bb32ua74dsbsxgovn51392n10",
+"codigo": "d76237f0-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 4,
+"data": "2024-09-27",
+"hora": "17:20",
+"mandante": "Al Orooba",
+"visitante": "Shabab AlAhli",
+"gm": 1,
+"gv": 4,
+"estado": "FT",
+"estadio": "Dibba Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Guilherme Da Silva",
+"minuto": 36,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Yuri Cesar",
+"minuto": 40,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Breno Cascardo Lemos",
+"minuto": 57,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "FEDERICO NICOLAS CARTABIA",
+"minuto": 65,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "G. Kack",
+"minuto": 74,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Salem Suleiman",
+"minuto": 64,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "G. Kack",
+"minuto": 77,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "P. Boumal",
+"minuto": 82,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "M. Azadi",
+"minuto": 94,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 10,
+"sem_lado": []
+}
+},
+{
+"id": "bbfjtidv5htstvsp3c6800duc",
+"codigo": "d76237ed-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 4,
+"data": "2024-09-27",
+"hora": "20:00",
+"mandante": "Al Wahda",
+"visitante": "Bani Yas",
+"gm": 2,
+"gv": 2,
+"estado": "FT",
+"estadio": "Al Nahyan Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Youssoufou Niakate",
+"minuto": 35,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Abdulla Hamad",
+"minuto": 47,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Omar Khribin",
+"minuto": 50,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Juan Bauza",
+"minuto": 64,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Bernardo Folha",
+"minuto": 37,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Joao Victor Wesner",
+"minuto": 47,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Fawaz Awana Almesabi",
+"minuto": 49,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Saile Samuel Souza",
+"minuto": 93,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 9,
+"sem_lado": []
+}
+},
+{
+"id": "bbrte20n28blo4f5ff9xxsw0k",
+"codigo": "d76237e8-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 4,
+"data": "2024-09-28",
+"hora": "17:20",
+"mandante": "Khorfakkan",
+"visitante": "Kalba",
+"gm": 0,
+"gv": 2,
+"estado": "FT",
+"estadio": "Saqr bin Mohammad al Qassimi Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Mehdi Ghayedi",
+"minuto": 43,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Shahriyar Moghanloo",
+"minuto": 74,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Dujae Won",
+"minuto": 17,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Waleed Rashid",
+"minuto": 37,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Daniel Bessa",
+"minuto": 88,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Cheickna Doumbia",
+"minuto": 90,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 7,
+"sem_lado": []
+}
+},
+{
+"id": "bc43qaxsrlcesu5zcybxamp04",
+"codigo": "d76237eb-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 4,
+"data": "2024-09-28",
+"hora": "20:00",
+"mandante": "Al Jazira",
+"visitante": "Al Nasr",
+"gm": 3,
+"gv": 1,
+"estado": "FT",
+"estadio": "Mohammad bin Zayed Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Nabil Fekir",
+"minuto": 5,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Bruno De Oliveira",
+"minuto": 37,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Bruno De Oliveira",
+"minuto": 51,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "A. Taarabt",
+"minuto": 54,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Glauber siqueira Lima",
+"minuto": 36,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Mayed Al Teneiji",
+"minuto": 46,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "M Hammed Rabii",
+"minuto": 57,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Richard Akonnor",
+"minuto": 93,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Mamadou Coulibaly",
+"minuto": 97,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Moussa Ndiaye",
+"minuto": 97,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 10,
+"sem_lado": []
+}
+},
+{
+"id": "bcgfp589fbukvct3oo9xqvwus",
+"codigo": "d76237f8-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 5,
+"data": "2024-10-05",
+"hora": "17:10",
+"mandante": "Dibba Al-Hisn",
+"visitante": "Al Jazira",
+"gm": 1,
+"gv": 6,
+"estado": "FT",
+"estadio": "Saqr bin Mohammad al Qassimi Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Vinicius Mello",
+"minuto": 5,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Bruno De Oliveira",
+"minuto": 12,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Ramon Mierez",
+"minuto": 15,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Ramon Mierez",
+"minuto": 23,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Bruno De Oliveira",
+"minuto": 51,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Mohamed Elneny",
+"minuto": 61,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Midana Bigna",
+"minuto": 67,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Oumar Traore",
+"minuto": 7,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Guilherme Matos",
+"minuto": 45,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 9,
+"sem_lado": []
+}
+},
+{
+"id": "bcsov0cgp6nn4p8ij4arvirdg",
+"codigo": "d762380c-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 5,
+"data": "2024-10-05",
+"hora": "17:10",
+"mandante": "Al Nasr",
+"visitante": "Ajman",
+"gm": 3,
+"gv": 1,
+"estado": "FT",
+"estadio": "Al Maktoum Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Waleed Azaro",
+"minuto": 29,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Abdoulaye Toure",
+"minuto": 47,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Ali Mabkhout",
+"minuto": 62,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Ali Mabkhout",
+"minuto": 73,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Yousef Al Ameri",
+"minuto": 21,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Junior Flemmings",
+"minuto": 35,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Lithierry Silva",
+"minuto": 38,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Hussain Mahdi Mohammed",
+"minuto": 45,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Isam Faiz",
+"minuto": 82,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Moussa Ndiaye",
+"minuto": 89,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 10,
+"sem_lado": []
+}
+},
+{
+"id": "bd4xqjk5xoe8kq0euwz371rtg",
+"codigo": "d7623804-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 5,
+"data": "2024-10-05",
+"hora": "19:45",
+"mandante": "Kalba",
+"visitante": "Al Bataeh",
+"gm": 3,
+"gv": 0,
+"estado": "FT",
+"estadio": "Kalba Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Mehdi Ghayedi",
+"minuto": 21,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "S. Ghoddos",
+"minuto": 46,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Leandro Spadacio leite",
+"minuto": 97,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Caio Eduardo Germano",
+"minuto": 10,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Abdulaziz Hussain H Mubarak",
+"minuto": 58,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Mehdi Ghayedi",
+"minuto": 91,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 10,
+"sem_lado": []
+}
+},
+{
+"id": "bdh7a477grzska18m1evbw4k4",
+"codigo": "d7623806-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 5,
+"data": "2024-10-05",
+"hora": "19:45",
+"mandante": "Al Wasl",
+"visitante": "Khorfakkan",
+"gm": 3,
+"gv": 4,
+"estado": "FT",
+"estadio": "Zabeel Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Aléxis Pérez",
+"minuto": 15,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Oumar Keita",
+"minuto": 19,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Nicolas Gimenez",
+"minuto": 22,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Abdalla Elrefaey",
+"minuto": 37,
+"tipo": "contra"
+},
+{
+"lado": "v",
+"jogador": "Pedro Pavlov",
+"minuto": 62,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Mattheus Oliveira",
+"minuto": 67,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Saeed Ahmed",
+"minuto": 82,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Malek Janeer",
+"minuto": 45,
+"icone": "redCard.svg",
+"cor": "vermelho",
+"lado": "m"
+},
+{
+"jogador": "Pedro Henrique",
+"minuto": 50,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Oumar Keita",
+"minuto": 54,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Ahmed Hamdan Alhosani",
+"minuto": 75,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Sultan Saeed Alshamsi",
+"minuto": 80,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Ali Saleh",
+"minuto": 90,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Pedro Pavlov",
+"minuto": 97,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 10,
+"sem_lado": []
+}
+},
+{
+"id": "bdtkccr93ksgqlpibxm48u9zo",
+"codigo": "d7623809-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 5,
+"data": "2024-10-06",
+"hora": "17:10",
+"mandante": "Bani Yas",
+"visitante": "Shabab AlAhli",
+"gm": 1,
+"gv": 5,
+"estado": "FT",
+"estadio": "Bani Yas Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Luka Milivojevic",
+"minuto": 34,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Youssoufou Niakate",
+"minuto": 50,
+"tipo": "contra"
+},
+{
+"lado": "m",
+"jogador": "Youssoufou Niakate",
+"minuto": 57,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Sardar Khalil Azmoum",
+"minuto": 63,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Munas Dabbur",
+"minuto": 87,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Saeid Ezatolahi",
+"minuto": 92,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Luka Milivojevic",
+"minuto": 6,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Fawaz Awana Almesabi",
+"minuto": 15,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Rikelme Hernandes Rocha",
+"minuto": 28,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Joao Victor Wesner",
+"minuto": 42,
+"icone": "redCard.svg",
+"cor": "vermelho",
+"lado": "m"
+}
+],
+"subs": 10,
+"sem_lado": []
+}
+},
+{
+"id": "be7accxj7ovep96c5fy4l2zo4",
+"codigo": "d76237f4-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 5,
+"data": "2024-10-06",
+"hora": "19:45",
+"mandante": "Sharjah",
+"visitante": "Al Orooba",
+"gm": 2,
+"gv": 1,
+"estado": "FT",
+"estadio": "Khalid Bin Mohammed Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Caio Lucas",
+"minuto": 58,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Caio Lucas",
+"minuto": 69,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Abdulla Anwar",
+"minuto": 84,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Khaled Ebraheim Aldhanhani",
+"minuto": 17,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "G. Kack",
+"minuto": 20,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Ousmane Camara",
+"minuto": 21,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "M. Azadi",
+"minuto": 30,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Adel Subeel",
+"minuto": 35,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Sinisa Jolacic",
+"minuto": 55,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "G. Kack",
+"minuto": 60,
+"icone": "yellowred.png",
+"cor": "vermelho",
+"lado": "v"
+}
+],
+"subs": 10,
+"sem_lado": []
+}
+},
+{
+"id": "bek25onwbc4abicxuv97vdbf8",
+"codigo": "d76237f6-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 5,
+"data": "2024-10-06",
+"hora": "19:45",
+"mandante": "Al Ain",
+"visitante": "Al Wahda",
+"gm": 1,
+"gv": 2,
+"estado": "FT",
+"estadio": "Hazza bin Zayed Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Soufian Rahimi",
+"minuto": 17,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Omar Khribin",
+"minuto": 40,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Facundo Daniel",
+"minuto": 64,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Soufian Rahimi",
+"minuto": 23,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Ruben Filipe Canedo",
+"minuto": 47,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Lucas Pimenta",
+"minuto": 80,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Matias Segovia",
+"minuto": 90,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Omar Khribin",
+"minuto": 93,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 7,
+"sem_lado": []
+}
+},
+{
+"id": "69fwp0wuuip6jnn67yvzizy8k",
+"codigo": "d7623811-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 6,
+"data": "2024-10-25",
+"hora": "16:55",
+"mandante": "Al Ain",
+"visitante": "Dibba Al-Hisn",
+"gm": 1,
+"gv": 1,
+"estado": "FT",
+"estadio": "Hazza bin Zayed Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "O. Haddadi",
+"minuto": 71,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Laba Kodjo",
+"minuto": 93,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Suhail Abdulla Ibrahim",
+"minuto": 97,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 9,
+"sem_lado": []
+}
+},
+{
+"id": "69v9cqvvwqxr75c6f305w9el0",
+"codigo": "d762381a-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 6,
+"data": "2024-10-25",
+"hora": "19:30",
+"mandante": "Al Wahda",
+"visitante": "Kalba",
+"gm": 3,
+"gv": 1,
+"estado": "FT",
+"estadio": "Al Nahyan Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Shahriyar Moghanloo",
+"minuto": 8,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Omar Khribin",
+"minuto": 32,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Omar Khribin",
+"minuto": 38,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Omar Khribin",
+"minuto": 60,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Lucas Pimenta",
+"minuto": 40,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Shahriyar Moghanloo",
+"minuto": 86,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Brahima Diarra",
+"minuto": 90,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Sasa Ivkovic",
+"minuto": 90,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 8,
+"sem_lado": []
+}
+},
+{
+"id": "6a7gbawneup58ep8diuusrhn8",
+"codigo": "d7623826-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 6,
+"data": "2024-10-26",
+"hora": "16:55",
+"mandante": "Al Orooba",
+"visitante": "Bani Yas",
+"gm": 1,
+"gv": 0,
+"estado": "FT",
+"estadio": "Dibba Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "M. Azadi",
+"minuto": 4,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Lucas Mezenga",
+"minuto": 72,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Y. Olatunji",
+"minuto": 98,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 10,
+"sem_lado": []
+}
+},
+{
+"id": "6ajgcspxxm8nexqn3q078cavo",
+"codigo": "d762380e-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 6,
+"data": "2024-10-26",
+"hora": "19:30",
+"mandante": "Ajman",
+"visitante": "Al Wasl",
+"gm": 0,
+"gv": 0,
+"estado": "FT",
+"estadio": "Rashid bin Saeed Stadium",
+"eventos": {
+"gols": [],
+"cartoes": [
+{
+"jogador": "Salem Al Azizi",
+"minuto": 14,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Waleed Azaro",
+"minuto": 48,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Adama Diallo",
+"minuto": 48,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "A. Sabiri",
+"minuto": 50,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "H. Chikhaoui",
+"minuto": 92,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Seunghyun Jung",
+"minuto": 96,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 9,
+"sem_lado": []
+}
+},
+{
+"id": "6avufjms1dnmq5cfa2skler6c",
+"codigo": "d7623815-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 6,
+"data": "2024-10-26",
+"hora": "19:30",
+"mandante": "Al Jazira",
+"visitante": "Khorfakkan",
+"gm": 4,
+"gv": 2,
+"estado": "FT",
+"estadio": "Mohammad bin Zayed Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Oumar Traore",
+"minuto": 7,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Mamadou Coulibaly",
+"minuto": 18,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Lourency Do",
+"minuto": 23,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "M Hammed Rabii",
+"minuto": 34,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Neeskens Kebano",
+"minuto": 63,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Lourency Do",
+"minuto": 78,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Abdullah Al Karbi",
+"minuto": 38,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Richard Akonnor",
+"minuto": 50,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Ali Khaseif",
+"minuto": 77,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Mattheus Oliveira",
+"minuto": 89,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 7,
+"sem_lado": []
+}
+},
+{
+"id": "6b7wpptvzxjjne8wc74urq39w",
+"codigo": "d7623824-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 6,
+"data": "2024-10-27",
+"hora": "16:55",
+"mandante": "Al Bataeh",
+"visitante": "Al Nasr",
+"gm": 3,
+"gv": 4,
+"estado": "FT",
+"estadio": "Khalid Bin Mohammed Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Alvaro De Oliveira",
+"minuto": 9,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Anatole Bertrand",
+"minuto": 43,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "M. Gabbiadini",
+"minuto": 49,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Edilson Alberto",
+"minuto": 66,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Saeed Juma",
+"minuto": 73,
+"tipo": "contra"
+},
+{
+"lado": "v",
+"jogador": "Ali Mabkhout",
+"minuto": 81,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Ali Mabkhout",
+"minuto": 97,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Mohammad Juma Eid",
+"minuto": 23,
+"icone": "redCard.svg",
+"cor": "vermelho",
+"lado": "m"
+},
+{
+"jogador": "Alvaro De Oliveira",
+"minuto": 27,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Nasser Ahmed",
+"minuto": 28,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Leroy Johan Fer",
+"minuto": 38,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Hamad Mohammad",
+"minuto": 98,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Anatole Bertrand",
+"minuto": 99,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 10,
+"sem_lado": []
+}
+},
+{
+"id": "6bk8rfls3uihnkwr9ymaog0es",
+"codigo": "d7623818-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 6,
+"data": "2024-10-27",
+"hora": "19:30",
+"mandante": "Shabab AlAhli",
+"visitante": "Sharjah",
+"gm": 2,
+"gv": 1,
+"estado": "FT",
+"estadio": "Rashid Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Sardar Khalil Azmoum",
+"minuto": 55,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "FEDERICO NICOLAS CARTABIA",
+"minuto": 87,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Guilherme Sucigan",
+"minuto": 97,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Yuri Cesar",
+"minuto": 11,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Ousmane Camara",
+"minuto": 20,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Bogdan Planic",
+"minuto": 22,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Khaled Ebraheim Aldhanhani",
+"minuto": 47,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Majed Hassan Ahmed",
+"minuto": 48,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Luan Pereira",
+"minuto": 57,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Marcus Vinicius",
+"minuto": 65,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Saeed Suleiman Salem",
+"minuto": 83,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Sardar Khalil Azmoum",
+"minuto": 92,
+"icone": "redCard.svg",
+"cor": "vermelho",
+"lado": "m"
+},
+{
+"jogador": "Mayed Muhsin",
+"minuto": 92,
+"icone": "redCard.svg",
+"cor": "vermelho",
+"lado": "v"
+},
+{
+"jogador": "Munas Dabbur",
+"minuto": 97,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Adel Alhosani",
+"minuto": 106,
+"icone": "redCard.svg",
+"cor": "vermelho",
+"lado": "v"
+},
+{
+"jogador": "Mateus Lima",
+"minuto": 108,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 10,
+"sem_lado": []
+}
+},
+{
+"id": "c484spvg3h5xhlqep1jgg0178",
+"codigo": "d7623833-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 7,
+"data": "2024-10-31",
+"hora": "16:50",
+"mandante": "Bani Yas",
+"visitante": "Sharjah",
+"gm": 1,
+"gv": 4,
+"estado": "FT",
+"estadio": "Bani Yas Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Guilherme Sucigan",
+"minuto": 12,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Mats Johan",
+"minuto": 22,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Luan Pereira",
+"minuto": 43,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Tyrone Conraad",
+"minuto": 81,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "David Petrovic",
+"minuto": 91,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Fawaz Awana Almesabi",
+"minuto": 17,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Arnaud Lusamba",
+"minuto": 71,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Majed Almherzi",
+"minuto": 71,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Fahad Mohamed Aldhanhani",
+"minuto": 84,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 10,
+"sem_lado": []
+}
+},
+{
+"id": "c4ntc5flxdxj89x7r6i5qvqj8",
+"codigo": "d762382f-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 7,
+"data": "2024-10-31",
+"hora": "19:30",
+"mandante": "Al Wasl",
+"visitante": "Al Jazira",
+"gm": 2,
+"gv": 2,
+"estado": "FT",
+"estadio": "Zabeel Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Vinicius Mello",
+"minuto": 7,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "H. Seferović",
+"minuto": 12,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Jonatas Santos",
+"minuto": 51,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Ramon Mierez",
+"minuto": 82,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Fabio De Lima",
+"minuto": 29,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Khalifa Alhammadi",
+"minuto": 41,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Srdan Mijailovic",
+"minuto": 55,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Vinicius Mello",
+"minuto": 96,
+"icone": "redCard.svg",
+"cor": "vermelho",
+"lado": "v"
+}
+],
+"subs": 8,
+"sem_lado": []
+}
+},
+{
+"id": "c506h9orjbsouw5o8yb6ecjys",
+"codigo": "d762382c-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 7,
+"data": "2024-11-01",
+"hora": "16:50",
+"mandante": "Kalba",
+"visitante": "Al Orooba",
+"gm": 3,
+"gv": 0,
+"estado": "FT",
+"estadio": "Kalba Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Leandro Spadacio leite",
+"minuto": 8,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Daniel Bessa",
+"minuto": 56,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Daniel Bessa",
+"minuto": 76,
+"tipo": "normal"
+}
+],
+"cartoes": [],
+"subs": 10,
+"sem_lado": []
+}
+},
+{
+"id": "c5cbma9qsjbzkjg9uf22vh0yc",
+"codigo": "d7623835-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 7,
+"data": "2024-11-01",
+"hora": "19:30",
+"mandante": "Al Nasr",
+"visitante": "Al Wahda",
+"gm": 0,
+"gv": 0,
+"estado": "FT",
+"estadio": "Al Maktoum Stadium",
+"eventos": {
+"gols": [],
+"cartoes": [
+{
+"jogador": "Leroy Johan Fer",
+"minuto": 11,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Nasser Ahmed",
+"minuto": 50,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 8,
+"sem_lado": []
+}
+},
+{
+"id": "c5ol3hk9n5q0lndirhhfahn9w",
+"codigo": "d7623837-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 7,
+"data": "2024-11-02",
+"hora": "16:50",
+"mandante": "Khorfakkan",
+"visitante": "Dibba Al-Hisn",
+"gm": 1,
+"gv": 1,
+"estado": "FT",
+"estadio": "Saqr bin Mohammad al Qassimi Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "N. Vujanović",
+"minuto": 24,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Abdulrahman Yousuf",
+"minuto": 84,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "KWON KYUNG",
+"minuto": 18,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Falah Waleed",
+"minuto": 35,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Hussain Abbas",
+"minuto": 43,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Oumar Keita",
+"minuto": 46,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Ali Al Dhanhani",
+"minuto": 60,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "D. Nsobila",
+"minuto": 73,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 7,
+"sem_lado": []
+}
+},
+{
+"id": "c614on87jvxc4sc8yz86a661g",
+"codigo": "d7623831-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 7,
+"data": "2024-11-02",
+"hora": "19:30",
+"mandante": "Ajman",
+"visitante": "Al Bataeh",
+"gm": 2,
+"gv": 1,
+"estado": "FT",
+"estadio": "Rashid bin Saeed Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "N. Clemente",
+"minuto": 38,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Junior Flemmings",
+"minuto": 41,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Junior Flemmings",
+"minuto": 90,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "A. Sabiri",
+"minuto": 11,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Edilson Alberto",
+"minuto": 32,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Rocky Marciano",
+"minuto": 93,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 8,
+"sem_lado": []
+}
+},
+{
+"id": "c6deulriff53b6vqxfa9b3tas",
+"codigo": "d7623829-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 7,
+"data": "2025-01-10",
+"hora": "19:45",
+"mandante": "Al Ain",
+"visitante": "Shabab AlAhli",
+"gm": 0,
+"gv": 1,
+"estado": "FT",
+"estadio": "Hazza bin Zayed Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Sardar Khalil Azmoum",
+"minuto": 34,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Saeid Ezatolahi",
+"minuto": 5,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Abdulkarim Trawri",
+"minuto": 14,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Sardar Khalil Azmoum",
+"minuto": 47,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Yongwoo Park",
+"minuto": 53,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Rikelme Hernandes Rocha",
+"minuto": 58,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Alejandro Romero",
+"minuto": 77,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Hamad Al Meqebaali",
+"minuto": 93,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Guilherme Da Silva",
+"minuto": 96,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 7,
+"sem_lado": []
+}
+},
+{
+"id": "c7rcxtc3qlo96ij228yy1pmac",
+"codigo": "d7623852-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 8,
+"data": "2024-11-21",
+"hora": "16:40",
+"mandante": "Al Bataeh",
+"visitante": "Khorfakkan",
+"gm": 1,
+"gv": 3,
+"estado": "FT",
+"estadio": "Khalid Bin Mohammed Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Pedro Henrique",
+"minuto": 14,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Lourency Do",
+"minuto": 60,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Mattheus Oliveira",
+"minuto": 79,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Ahmed Khalil Sebait",
+"minuto": 92,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Mohammed Ahmed",
+"minuto": 32,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "U. Meleke",
+"minuto": 48,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Saeed Juma",
+"minuto": 57,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Sultan Alzaabi",
+"minuto": 66,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Ahmed Suliman",
+"minuto": 94,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 8,
+"sem_lado": []
+}
+},
+{
+"id": "c8hda3pmpue9dmzesaqzf3x90",
+"codigo": "d762384d-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 8,
+"data": "2024-11-21",
+"hora": "19:30",
+"mandante": "Al Orooba",
+"visitante": "Al Ain",
+"gm": 2,
+"gv": 4,
+"estado": "FT",
+"estadio": "Dibba Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Soufian Rahimi",
+"minuto": 12,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Laba Kodjo",
+"minuto": 29,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Mohamed Awad Alla",
+"minuto": 44,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Laba Kodjo",
+"minuto": 62,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "M. Azadi",
+"minuto": 73,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "G. Kack",
+"minuto": 78,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "B. Trawally",
+"minuto": 67,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "G. Kack",
+"minuto": 81,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Mohamed Abbas",
+"minuto": 91,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 10,
+"sem_lado": []
+}
+},
+{
+"id": "c83o9jp6smzqxsqqerd1j7w9g",
+"codigo": "d762384b-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 8,
+"data": "2024-11-22",
+"hora": "16:40",
+"mandante": "Shabab AlAhli",
+"visitante": "Kalba",
+"gm": 0,
+"gv": 0,
+"estado": "FT",
+"estadio": "Rashid Stadium",
+"eventos": {
+"gols": [],
+"cartoes": [
+{
+"jogador": "Leandro Spadacio leite",
+"minuto": 9,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Salim Rashid",
+"minuto": 22,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Renan Victor Da Silva",
+"minuto": 29,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Kouadjo Koffi",
+"minuto": 37,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "FEDERICO NICOLAS CARTABIA",
+"minuto": 39,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Sultan Al Manthari",
+"minuto": 90,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Mateus Lima",
+"minuto": 97,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 9,
+"sem_lado": []
+}
+},
+{
+"id": "c8tl246fx36gupdqbdswesr2s",
+"codigo": "d7623850-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 8,
+"data": "2024-11-22",
+"hora": "16:40",
+"mandante": "Sharjah",
+"visitante": "Al Nasr",
+"gm": 3,
+"gv": 0,
+"estado": "FT",
+"estadio": "Sharjah Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Ousmane Camara",
+"minuto": 33,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Ousmane Camara",
+"minuto": 59,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Guilherme Sucigan",
+"minuto": 83,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Mohamed Al Maazmi",
+"minuto": 15,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Nasser Ahmed",
+"minuto": 30,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "David Petrovic",
+"minuto": 49,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Guilherme Sucigan",
+"minuto": 94,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 10,
+"sem_lado": []
+}
+},
+{
+"id": "c7evpywr5bdmzpwgxr9v7fqc4",
+"codigo": "d7623849-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 8,
+"data": "2024-11-22",
+"hora": "19:30",
+"mandante": "Al Wahda",
+"visitante": "Al Wasl",
+"gm": 2,
+"gv": 2,
+"estado": "FT",
+"estadio": "Al Nahyan Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "H. Seferović",
+"minuto": 19,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Brahima Diarra",
+"minuto": 31,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Ruben Filipe Canedo",
+"minuto": 67,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Seunghyun Jung",
+"minuto": 84,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Majid Surour",
+"minuto": 10,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Srdan Mijailovic",
+"minuto": 66,
+"icone": "redCard.svg",
+"cor": "vermelho",
+"lado": "v"
+},
+{
+"jogador": "Brahima Diarra",
+"minuto": 86,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Abdelrahman Saleh",
+"minuto": 86,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Ali Salmin",
+"minuto": 87,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 9,
+"sem_lado": []
+}
+},
+{
+"id": "c6pr3peaszh7zioztrsp7tams",
+"codigo": "d7623846-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 8,
+"data": "2024-11-23",
+"hora": "16:40",
+"mandante": "Dibba Al-Hisn",
+"visitante": "Bani Yas",
+"gm": 1,
+"gv": 0,
+"estado": "FT",
+"estadio": "Saqr bin Mohammad al Qassimi Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "N. Vujanović",
+"minuto": 32,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "I. Cissé",
+"minuto": 6,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Abdullah Khamis Juma",
+"minuto": 11,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Khamis Ahmed Al Mansoori",
+"minuto": 38,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Falah Waleed",
+"minuto": 51,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Haithem Jouini",
+"minuto": 63,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 8,
+"sem_lado": []
+}
+},
+{
+"id": "c722k0wpizjc7f25moisvjytw",
+"codigo": "d7623842-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 8,
+"data": "2024-11-23",
+"hora": "19:30",
+"mandante": "Al Jazira",
+"visitante": "Ajman",
+"gm": 4,
+"gv": 0,
+"estado": "FT",
+"estadio": "Mohammad bin Zayed Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Oumar Traore",
+"minuto": 27,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Nabil Fekir",
+"minuto": 31,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Jay Dee",
+"minuto": 41,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Oumar Traore",
+"minuto": 74,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Waleed Azaro",
+"minuto": 79,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Abdulrahman Rakan",
+"minuto": 82,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 9,
+"sem_lado": []
+}
+},
+{
+"id": "8ut40cmh0djakau14bo0p3xn8",
+"codigo": "d7623858-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 9,
+"data": "2024-12-07",
+"hora": "16:45",
+"mandante": "Al Wahda",
+"visitante": "Al Orooba",
+"gm": 3,
+"gv": 0,
+"estado": "FT",
+"estadio": "Al Nahyan Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Omar Khribin",
+"minuto": 34,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Ahmad Noorollah",
+"minuto": 38,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Brahima Diarra",
+"minuto": 82,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Sasa Ivkovic",
+"minuto": 30,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Tiecoura Traore",
+"minuto": 46,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "D. Salaudeen",
+"minuto": 75,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 8,
+"sem_lado": []
+}
+},
+{
+"id": "8v8fa8l5kvk4ze4ahl0arl9g4",
+"codigo": "d7623862-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 9,
+"data": "2024-12-07",
+"hora": "19:30",
+"mandante": "Kalba",
+"visitante": "Al Jazira",
+"gm": 1,
+"gv": 1,
+"estado": "FT",
+"estadio": "Kalba Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Mehdi Ghayedi",
+"minuto": 17,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Nabil Fekir",
+"minuto": 95,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Salim Rashid",
+"minuto": 18,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Mohamed Subil",
+"minuto": 41,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Nabil Fekir",
+"minuto": 57,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Miha Blazic",
+"minuto": 81,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Khalifa Alhammadi",
+"minuto": 86,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Sultan Al Manthari",
+"minuto": 94,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Khalid Ali Aldarmaki",
+"minuto": 97,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 6,
+"sem_lado": []
+}
+},
+{
+"id": "8vkhfmlghqt1dd1gqqvbjvdp0",
+"codigo": "d7623866-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 9,
+"data": "2024-12-07",
+"hora": "19:30",
+"mandante": "Al Ain",
+"visitante": "Bani Yas",
+"gm": 4,
+"gv": 0,
+"estado": "FT",
+"estadio": "Hazza bin Zayed Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Matias Segovia",
+"minuto": 33,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Laba Kodjo",
+"minuto": 44,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Laba Kodjo",
+"minuto": 75,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Laba Kodjo",
+"minuto": 88,
+"tipo": "normal"
+}
+],
+"cartoes": [],
+"subs": 10,
+"sem_lado": []
+}
+},
+{
+"id": "8vwrt7b86ewmebsuzchpgx72s",
+"codigo": "d7623864-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 9,
+"data": "2024-12-08",
+"hora": "16:45",
+"mandante": "Al Wasl",
+"visitante": "Al Bataeh",
+"gm": 3,
+"gv": 1,
+"estado": "FT",
+"estadio": "Zabeel Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "U. Meleke",
+"minuto": 3,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Fabio De Lima",
+"minuto": 45,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Caio Canedo",
+"minuto": 73,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Adama Diallo",
+"minuto": 79,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Jonatas Santos",
+"minuto": 29,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Aléxis Pérez",
+"minuto": 34,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Mohammad Juma Eid",
+"minuto": 40,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Azizjon Ganiev",
+"minuto": 43,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "U. Meleke",
+"minuto": 47,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Mohammed Ahmed",
+"minuto": 52,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Ali Salmin",
+"minuto": 70,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Soufiane Bouftini",
+"minuto": 92,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 10,
+"sem_lado": []
+}
+},
+{
+"id": "8w8zjupc8kzsvdxx8cl68287o",
+"codigo": "d7623869-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 9,
+"data": "2024-12-08",
+"hora": "16:45",
+"mandante": "Khorfakkan",
+"visitante": "Shabab AlAhli",
+"gm": 1,
+"gv": 1,
+"estado": "FT",
+"estadio": "Saqr bin Mohammad al Qassimi Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Kauan Santos Silva",
+"minuto": 37,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Lourency Do",
+"minuto": 97,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Omar Saeed",
+"minuto": 21,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "KWON KYUNG",
+"minuto": 49,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Guilherme Da Silva",
+"minuto": 66,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Bogdan Planic",
+"minuto": 73,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 7,
+"sem_lado": []
+}
+},
+{
+"id": "8wl48thd6vjmhi8rw98edfa50",
+"codigo": "d7623854-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 9,
+"data": "2024-12-08",
+"hora": "19:30",
+"mandante": "Al Nasr",
+"visitante": "Dibba Al-Hisn",
+"gm": 3,
+"gv": 2,
+"estado": "FT",
+"estadio": "Al Maktoum Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "A. Taarabt",
+"minuto": 7,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Ali Mabkhout",
+"minuto": 10,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Leroy Johan Fer",
+"minuto": 27,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Haithem Jouini",
+"minuto": 41,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Midana Bigna",
+"minuto": 57,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Glauber siqueira Lima",
+"minuto": 23,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Evans Ampofo",
+"minuto": 44,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Ahmed Mohammad Shambih",
+"minuto": 68,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Othmane Boussaid",
+"minuto": 87,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Ali Al Ansaari",
+"minuto": 88,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 10,
+"sem_lado": []
+}
+},
+{
+"id": "8wxcszo0qraf39d1i38uacnx0",
+"codigo": "d762386c-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 9,
+"data": "2024-12-08",
+"hora": "19:30",
+"mandante": "Ajman",
+"visitante": "Sharjah",
+"gm": 0,
+"gv": 1,
+"estado": "FT",
+"estadio": "Rashid bin Saeed Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Caio Lucas",
+"minuto": 68,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Junior Flemmings",
+"minuto": 6,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Bilal Yousif",
+"minuto": 49,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Lithierry Silva",
+"minuto": 60,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Isam Faiz",
+"minuto": 70,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Majed Almherzi",
+"minuto": 81,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 8,
+"sem_lado": []
+}
+},
+{
+"id": "8x9g67jilnw0ldf6e408g51ck",
+"codigo": "d7623873-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 10,
+"data": "2024-12-14",
+"hora": "16:45",
+"mandante": "Al Orooba",
+"visitante": "Ajman",
+"gm": 0,
+"gv": 2,
+"estado": "FT",
+"estadio": "Dibba Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Junior Flemmings",
+"minuto": 81,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "A. Sabiri",
+"minuto": 96,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "D. Salaudeen",
+"minuto": 15,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Victor Henrique",
+"minuto": 16,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Lucas Mezenga",
+"minuto": 23,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Isam Faiz",
+"minuto": 25,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "P. Boumal",
+"minuto": 53,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Abdulla Saleh",
+"minuto": 75,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 8,
+"sem_lado": []
+}
+},
+{
+"id": "8ya3au0naxuwrari7lta0y51w",
+"codigo": "d7623882-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 10,
+"data": "2024-12-14",
+"hora": "16:45",
+"mandante": "Bani Yas",
+"visitante": "Al Bataeh",
+"gm": 1,
+"gv": 1,
+"estado": "FT",
+"estadio": "Bani Yas Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Suhail Ahmed Alnoobi",
+"minuto": 27,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Mohammad Juma Eid",
+"minuto": 30,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Antonio Fialho",
+"minuto": 35,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Khamis Saleh AlHammadi",
+"minuto": 63,
+"icone": "redCard.svg",
+"cor": "vermelho",
+"lado": "m"
+},
+{
+"jogador": "Eissa Ahmed",
+"minuto": 70,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 9,
+"sem_lado": []
+}
+},
+{
+"id": "8xxt6mn0bx4yq84w8d05o5xqs",
+"codigo": "d762387f-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 10,
+"data": "2024-12-14",
+"hora": "19:30",
+"mandante": "Sharjah",
+"visitante": "Al Wahda",
+"gm": 2,
+"gv": 0,
+"estado": "FT",
+"estadio": "Sharjah Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Khaled Ebraheim Aldhanhani",
+"minuto": 34,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "M. Ben Alarbi",
+"minuto": 37,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Luan Pereira",
+"minuto": 8,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Marcus Vinicius",
+"minuto": 56,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Omar Khribin",
+"minuto": 61,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Abdulla Hamad",
+"minuto": 63,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 10,
+"sem_lado": []
+}
+},
+{
+"id": "8xlu7h4114jsk1yq1ojbzkems",
+"codigo": "d7623875-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 10,
+"data": "2024-12-15",
+"hora": "16:45",
+"mandante": "Dibba Al-Hisn",
+"visitante": "Kalba",
+"gm": 2,
+"gv": 2,
+"estado": "FT",
+"estadio": "Saqr bin Mohammad al Qassimi Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Haithem Jouini",
+"minuto": 14,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Mehdi Ghayedi",
+"minuto": 57,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Midana Bigna",
+"minuto": 74,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "S. Ghoddos",
+"minuto": 98,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "N. Vujanović",
+"minuto": 56,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Daniel Bessa",
+"minuto": 86,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Ideba James",
+"minuto": 96,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 8,
+"sem_lado": []
+}
+},
+{
+"id": "8ynkzg1vp8up6848cv7e4wg7o",
+"codigo": "d7623884-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 10,
+"data": "2024-12-15",
+"hora": "16:45",
+"mandante": "Al Nasr",
+"visitante": "Khorfakkan",
+"gm": 3,
+"gv": 1,
+"estado": "FT",
+"estadio": "Al Maktoum Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Pedro Henrique",
+"minuto": 18,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "A. Taarabt",
+"minuto": 37,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Ali Mabkhout",
+"minuto": 41,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "M. Gabbiadini",
+"minuto": 93,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Abdalla Elrefaey",
+"minuto": 35,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Gustavo Alex",
+"minuto": 54,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Abdalla Elrefaey",
+"minuto": 78,
+"icone": "yellowred.png",
+"cor": "vermelho",
+"lado": "v"
+},
+{
+"jogador": "Glauber siqueira Lima",
+"minuto": 83,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Abdalla Ali Hassan",
+"minuto": 85,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 11,
+"sem_lado": []
+}
+},
+{
+"id": "8yzuxt9fvhlgkklmohyjdxs7o",
+"codigo": "d762386f-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 10,
+"data": "2024-12-15",
+"hora": "19:30",
+"mandante": "Al Jazira",
+"visitante": "Al Ain",
+"gm": 1,
+"gv": 3,
+"estado": "FT",
+"estadio": "Mohammad bin Zayed Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Nabil Fekir",
+"minuto": 52,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Laba Kodjo",
+"minuto": 63,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Laba Kodjo",
+"minuto": 69,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Laba Kodjo",
+"minuto": 85,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "KOUAME AUTONNE",
+"minuto": 50,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Erik Jorgens",
+"minuto": 65,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Khalifa Alhammadi",
+"minuto": 71,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Yongwoo Park",
+"minuto": 83,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Soufian Rahimi",
+"minuto": 89,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Nabil Fekir",
+"minuto": 89,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 9,
+"sem_lado": []
+}
+},
+{
+"id": "8zbx4fv4v8vi3efmt7eujmg44",
+"codigo": "d7623871-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 10,
+"data": "2024-12-17",
+"hora": "19:30",
+"mandante": "Shabab AlAhli",
+"visitante": "Al Wasl",
+"gm": 3,
+"gv": 0,
+"estado": "FT",
+"estadio": "Rashid Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Munas Dabbur",
+"minuto": 13,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Guilherme Da Silva",
+"minuto": 39,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Saeid Ezatolahi",
+"minuto": 94,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Kauan Santos Silva",
+"minuto": 5,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Rodrigo Oliveira",
+"minuto": 16,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "FEDERICO NICOLAS CARTABIA",
+"minuto": 47,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Majid Surour",
+"minuto": 57,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Munas Dabbur",
+"minuto": 74,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Nicolas Gimenez",
+"minuto": 77,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 10,
+"sem_lado": []
+}
+},
+{
+"id": "c5n0eeprkf8sdzs8aic5rd4b8",
+"codigo": "d7623886-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 11,
+"data": "2025-01-05",
+"hora": "16:55",
+"mandante": "Shabab AlAhli",
+"visitante": "Al Nasr",
+"gm": 2,
+"gv": 0,
+"estado": "FT",
+"estadio": "Rashid Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Sardar Khalil Azmoum",
+"minuto": 76,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Saeid Ezatolahi",
+"minuto": 80,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Bogdan Planic",
+"minuto": 50,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Igor Gomes Silva",
+"minuto": 70,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Luka Milivojevic",
+"minuto": 70,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 10,
+"sem_lado": []
+}
+},
+{
+"id": "8znxyibylxl7mg0eym2lg9bf8",
+"codigo": "d762388d-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 11,
+"data": "2025-01-05",
+"hora": "16:55",
+"mandante": "Al Bataeh",
+"visitante": "Al Jazira",
+"gm": 0,
+"gv": 3,
+"estado": "FT",
+"estadio": "Khalid Bin Mohammed Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Vinicius Mello",
+"minuto": 39,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Mamadou Coulibaly",
+"minuto": 49,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Ravil Tagir",
+"minuto": 87,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Ahmed Suliman",
+"minuto": 37,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Hamdan Abdulrahman",
+"minuto": 55,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Rafael Pereira",
+"minuto": 57,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 9,
+"sem_lado": []
+}
+},
+{
+"id": "8zzzkecsogw3shijy5zfd0rv8",
+"codigo": "d7623889-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 11,
+"data": "2025-01-05",
+"hora": "19:45",
+"mandante": "Kalba",
+"visitante": "Ajman",
+"gm": 3,
+"gv": 2,
+"estado": "FT",
+"estadio": "Kalba Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "S. Ghoddos",
+"minuto": 5,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Shahriyar Moghanloo",
+"minuto": 8,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Victor Henrique",
+"minuto": 85,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Ali Al Hosani",
+"minuto": 93,
+"tipo": "contra"
+},
+{
+"lado": "v",
+"jogador": "Victor Henrique",
+"minuto": 95,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Caio Eduardo Germano",
+"minuto": 40,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "A. Sabiri",
+"minuto": 65,
+"icone": "redCard.svg",
+"cor": "vermelho",
+"lado": "v"
+},
+{
+"jogador": "Abdulaziz Hamad",
+"minuto": 77,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Daniel Bessa",
+"minuto": 96,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Saif Rashid",
+"minuto": 97,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Mohamed Nasser",
+"minuto": 100,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 9,
+"sem_lado": []
+}
+},
+{
+"id": "90c321ejgfch9ollr799vijh0",
+"codigo": "d762388f-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 11,
+"data": "2025-01-05",
+"hora": "19:45",
+"mandante": "Al Ain",
+"visitante": "Sharjah",
+"gm": 0,
+"gv": 0,
+"estado": "FT",
+"estadio": "Hazza bin Zayed Stadium",
+"eventos": {
+"gols": [],
+"cartoes": [
+{
+"jogador": "Abdulkarim Trawri",
+"minuto": 23,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Majed Hassan Ahmed",
+"minuto": 31,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Luan Pereira",
+"minuto": 33,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Ousmane Camara",
+"minuto": 51,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Bandar Al Ahbabi",
+"minuto": 55,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "M. Ben Alarbi",
+"minuto": 67,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Caio Lucas",
+"minuto": 89,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Guilherme Sucigan",
+"minuto": 92,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 8,
+"sem_lado": []
+}
+},
+{
+"id": "90obeffng9bljcdejhvv2sr2s",
+"codigo": "d762388b-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 11,
+"data": "2025-01-06",
+"hora": "16:55",
+"mandante": "Khorfakkan",
+"visitante": "Bani Yas",
+"gm": 5,
+"gv": 2,
+"estado": "FT",
+"estadio": "Saqr bin Mohammad al Qassimi Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Cheickna Doumbia",
+"minuto": 13,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Saile Samuel Souza",
+"minuto": 28,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Arnaud Lusamba",
+"minuto": 31,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Cheickna Doumbia",
+"minuto": 59,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Hamdan Humaid Hasan",
+"minuto": 62,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Hamdan Humaid Hasan",
+"minuto": 84,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Oumar Keita",
+"minuto": 88,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Khamis Ahmed Al Mansoori",
+"minuto": 9,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Mats Johan",
+"minuto": 33,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Cheickna Doumbia",
+"minuto": 51,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Sultan Alzaabi",
+"minuto": 55,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Joao Victor Wesner",
+"minuto": 66,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Pedro Pavlov",
+"minuto": 93,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Khamis Ahmed Al Mansoori",
+"minuto": 97,
+"icone": "redCard.svg",
+"cor": "vermelho",
+"lado": "v"
+}
+],
+"subs": 8,
+"sem_lado": []
+}
+},
+{
+"id": "91c8fbq51l9cc9c1868s2euxg",
+"codigo": "d7623892-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 11,
+"data": "2025-01-06",
+"hora": "19:45",
+"mandante": "Al Wahda",
+"visitante": "Dibba Al-Hisn",
+"gm": 4,
+"gv": 1,
+"estado": "FT",
+"estadio": "Al Nahyan Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Sasa Ivkovic",
+"minuto": 6,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "I. Cissé",
+"minuto": 34,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Omar Khribin",
+"minuto": 37,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Facundo Daniel",
+"minuto": 75,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Brahima Diarra",
+"minuto": 88,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Lucas Pimenta",
+"minuto": 22,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Hamdan Alkamali",
+"minuto": 50,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Ali Al Ansaari",
+"minuto": 90,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Pierre Kunde",
+"minuto": 92,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 9,
+"sem_lado": []
+}
+},
+{
+"id": "910aol6stzq1i7s9q143eq1w4",
+"codigo": "d762389c-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 11,
+"data": "2025-01-06",
+"hora": "19:45",
+"mandante": "Al Wasl",
+"visitante": "Al Orooba",
+"gm": 6,
+"gv": 0,
+"estado": "FT",
+"estadio": "Zabeel Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Ali Saleh",
+"minuto": 1,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Fabio De Lima",
+"minuto": 15,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Caio Canedo",
+"minuto": 35,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Jonatas Santos",
+"minuto": 41,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Lucas Mezenga",
+"minuto": 69,
+"tipo": "contra"
+},
+{
+"lado": "m",
+"jogador": "Fabio De Lima",
+"minuto": 92,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "P. Ulises",
+"minuto": 80,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 10,
+"sem_lado": [
+{
+"jogador": "Mohamed Al Junaibi",
+"minuto": 89,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": null
+}
+]
+}
+},
+{
+"id": "cs0le75a9fwzyylhofggfskk4",
+"codigo": "d76238ab-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 12,
+"data": "2025-01-10",
+"hora": "17:05",
+"mandante": "Al Nasr",
+"visitante": "Kalba",
+"gm": 3,
+"gv": 2,
+"estado": "FT",
+"estadio": "Al Maktoum Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Shahriyar Moghanloo",
+"minuto": 11,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Shahriyar Moghanloo",
+"minuto": 50,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Marouan Azarkan",
+"minuto": 58,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Ali Mabkhout",
+"minuto": 84,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Othmane Boussaid",
+"minuto": 91,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Abdulaziz Hamad",
+"minuto": 40,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "S. Ghoddos",
+"minuto": 44,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Mehdi Ghayedi",
+"minuto": 68,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Hamad Al Mansoori",
+"minuto": 72,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Rashed Essa Juma",
+"minuto": 77,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Othmane Boussaid",
+"minuto": 92,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 8,
+"sem_lado": []
+}
+},
+{
+"id": "csdbaa31xg1rwa21px0kqlkpg",
+"codigo": "d76238ad-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 12,
+"data": "2025-01-10",
+"hora": "17:05",
+"mandante": "Al Bataeh",
+"visitante": "Al Orooba",
+"gm": 1,
+"gv": 0,
+"estado": "FT",
+"estadio": "Khalid Bin Mohammed Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Anatole Bertrand",
+"minuto": 76,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Khalid Yahya",
+"minuto": 22,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "P. Boumal",
+"minuto": 45,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Ali Eid Ghumail",
+"minuto": 59,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 10,
+"sem_lado": []
+}
+},
+{
+"id": "cspu81d8fdiori4c0a0p2uwic",
+"codigo": "d762389e-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 12,
+"data": "2025-01-11",
+"hora": "17:05",
+"mandante": "Bani Yas",
+"visitante": "Al Wasl",
+"gm": 0,
+"gv": 0,
+"estado": "FT",
+"estadio": "Bani Yas Stadium",
+"eventos": {
+"gols": [],
+"cartoes": [
+{
+"jogador": "Jonatas Santos",
+"minuto": 44,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Joao Victor Wesner",
+"minuto": 46,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Lazar Markovic",
+"minuto": 77,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Srdan Mijailovic",
+"minuto": 78,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Salem Al Azizi",
+"minuto": 88,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 7,
+"sem_lado": []
+}
+},
+{
+"id": "ct2e6c2m12mgcqtdk9xn9icr8",
+"codigo": "d76238a8-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 12,
+"data": "2025-01-11",
+"hora": "17:05",
+"mandante": "Sharjah",
+"visitante": "Khorfakkan",
+"gm": 1,
+"gv": 0,
+"estado": "FT",
+"estadio": "Sharjah Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Tyrone Conraad",
+"minuto": 89,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Sultan Alzaabi",
+"minuto": 26,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Oumar Keita",
+"minuto": 28,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Shaheen Abdalla",
+"minuto": 36,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Abdalla Ali Hassan",
+"minuto": 41,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Caio Lucas",
+"minuto": 41,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "David Petrovic",
+"minuto": 78,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Ahmed Hamdan Alhosani",
+"minuto": 82,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 9,
+"sem_lado": []
+}
+},
+{
+"id": "cteyjd00hc8mnw11wlg7hr6dw",
+"codigo": "d76238a5-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 12,
+"data": "2025-01-11",
+"hora": "19:45",
+"mandante": "Al Jazira",
+"visitante": "Al Wahda",
+"gm": 0,
+"gv": 0,
+"estado": "FT",
+"estadio": "Mohammad bin Zayed Stadium",
+"eventos": {
+"gols": [],
+"cartoes": [
+{
+"jogador": "Ramon Mierez",
+"minuto": 30,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Mamadou Coulibaly",
+"minuto": 55,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Ali Khaseif",
+"minuto": 66,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Bernardo Folha",
+"minuto": 85,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Ala Zhir",
+"minuto": 90,
+"icone": "redCard.svg",
+"cor": "vermelho",
+"lado": "v"
+},
+{
+"jogador": "Lucas Pimenta",
+"minuto": 96,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 5,
+"sem_lado": []
+}
+},
+{
+"id": "crktyrt2yeii2f7gmxgyninf8",
+"codigo": "d76238a0-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 12,
+"data": "2025-01-15",
+"hora": "17:05",
+"mandante": "Ajman",
+"visitante": "Al Ain",
+"gm": 4,
+"gv": 2,
+"estado": "FT",
+"estadio": "Rashid bin Saeed Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Milos Kosanovic",
+"minuto": 8,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Laba Kodjo",
+"minuto": 12,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Khalid Eisa",
+"minuto": 37,
+"tipo": "contra"
+},
+{
+"lado": "v",
+"jogador": "Milos Kosanovic",
+"minuto": 80,
+"tipo": "contra"
+},
+{
+"lado": "m",
+"jogador": "Anas Mtitache",
+"minuto": 82,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Junior Flemmings",
+"minuto": 89,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Matias Palacios",
+"minuto": 51,
+"icone": "redCard.svg",
+"cor": "vermelho",
+"lado": "v"
+},
+{
+"jogador": "KOUAME AUTONNE",
+"minuto": 51,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Mateo Sanabria",
+"minuto": 94,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 7,
+"sem_lado": []
+}
+},
+{
+"id": "ctrpfgspfhjlar4b429hc7eok",
+"codigo": "d76238a2-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 12,
+"data": "2025-02-04",
+"hora": "17:15",
+"mandante": "Dibba Al-Hisn",
+"visitante": "Shabab AlAhli",
+"gm": 0,
+"gv": 3,
+"estado": "FT",
+"estadio": "Saqr bin Mohammad al Qassimi Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Mateus Lima",
+"minuto": 25,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Saeid Ezatolahi",
+"minuto": 59,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Mateus Lima",
+"minuto": 73,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Ali Al Ansaari",
+"minuto": 42,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Breno Cascardo Lemos",
+"minuto": 49,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 10,
+"sem_lado": []
+}
+},
+{
+"id": "cuh7bwqje2plzj1d9abkg2ej8",
+"codigo": "d76238ba-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 13,
+"data": "2025-01-21",
+"hora": "17:05",
+"mandante": "Shabab AlAhli",
+"visitante": "Al Jazira",
+"gm": 2,
+"gv": 1,
+"estado": "FT",
+"estadio": "Rashid Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "FEDERICO NICOLAS CARTABIA",
+"minuto": 36,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Khalifa Alhammadi",
+"minuto": 38,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Luka Milivojevic",
+"minuto": 46,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Mohamed Elneny",
+"minuto": 19,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Luka Milivojevic",
+"minuto": 20,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Bogdan Planic",
+"minuto": 37,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Yuri Cesar",
+"minuto": 48,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Rikelme Hernandes Rocha",
+"minuto": 77,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Nabil Fekir",
+"minuto": 85,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Yuri Cesar",
+"minuto": 92,
+"icone": "yellowred.png",
+"cor": "vermelho",
+"lado": "m"
+},
+{
+"jogador": "Hamdan Abdulrahman",
+"minuto": 93,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "M Hammed Rabii",
+"minuto": 94,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 7,
+"sem_lado": []
+}
+},
+{
+"id": "cu4bhqomsqsoc79egpsvsbnys",
+"codigo": "d76238c1-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 13,
+"data": "2025-01-21",
+"hora": "17:05",
+"mandante": "Khorfakkan",
+"visitante": "Ajman",
+"gm": 0,
+"gv": 2,
+"estado": "FT",
+"estadio": "Saqr bin Mohammad al Qassimi Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Pedro Pavlov",
+"minuto": 18,
+"tipo": "contra"
+},
+{
+"lado": "v",
+"jogador": "Waleed Azaro",
+"minuto": 87,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Mattheus Oliveira",
+"minuto": 20,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "KWON KYUNG",
+"minuto": 31,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Abdalla Ali Hassan",
+"minuto": 32,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Milos Kosanovic",
+"minuto": 34,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Isam Faiz",
+"minuto": 40,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Bilal Yousif",
+"minuto": 76,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Oumar Keita",
+"minuto": 89,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Mohamed Souboul",
+"minuto": 93,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Abdulrahman Rakan",
+"minuto": 94,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 6,
+"sem_lado": []
+}
+},
+{
+"id": "cutweton61datpxno1v6ccx04",
+"codigo": "d76238c3-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 13,
+"data": "2025-01-21",
+"hora": "20:00",
+"mandante": "Al Ain",
+"visitante": "Al Nasr",
+"gm": 4,
+"gv": 1,
+"estado": "FT",
+"estadio": "Hazza bin Zayed Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Alejandro Romero",
+"minuto": 12,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Soufian Rahimi",
+"minuto": 24,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Mohamed Awad Alla",
+"minuto": 72,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Soufian Rahimi",
+"minuto": 76,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Nasser Ahmed",
+"minuto": 87,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Gustavo Alex",
+"minuto": 27,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Leroy Johan Fer",
+"minuto": 41,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Hazim Abbas",
+"minuto": 61,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Ali Mabkhout",
+"minuto": 69,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 10,
+"sem_lado": []
+}
+},
+{
+"id": "cv6n7z81tid9srzc5mal3mwpg",
+"codigo": "d76238af-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 13,
+"data": "2025-01-22",
+"hora": "17:05",
+"mandante": "Kalba",
+"visitante": "Bani Yas",
+"gm": 0,
+"gv": 1,
+"estado": "FT",
+"estadio": "Kalba Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Andrei Burca",
+"minuto": 38,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Khalid Ali Aldarmaki",
+"minuto": 8,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Saile Samuel Souza",
+"minuto": 60,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Khamis Saleh AlHammadi",
+"minuto": 61,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 7,
+"sem_lado": []
+}
+},
+{
+"id": "cvkpggdaorabsn3jt7hhoz310",
+"codigo": "d76238bf-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 13,
+"data": "2025-01-22",
+"hora": "20:00",
+"mandante": "Al Wasl",
+"visitante": "Sharjah",
+"gm": 0,
+"gv": 1,
+"estado": "FT",
+"estadio": "Zabeel Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Caio Lucas",
+"minuto": 16,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Luan Pereira",
+"minuto": 29,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Soufiane Bouftini",
+"minuto": 62,
+"icone": "redCard.svg",
+"cor": "vermelho",
+"lado": "m"
+},
+{
+"jogador": "Majed Almherzi",
+"minuto": 74,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 9,
+"sem_lado": []
+}
+},
+{
+"id": "cvx5rine3o9hadm0fjhzrg8ic",
+"codigo": "d76238c5-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 13,
+"data": "2025-01-23",
+"hora": "17:05",
+"mandante": "Al Orooba",
+"visitante": "Dibba Al-Hisn",
+"gm": 1,
+"gv": 2,
+"estado": "FT",
+"estadio": "Dibba Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Pierre Kunde",
+"minuto": 66,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Haithem Jouini",
+"minuto": 72,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Abdulla Anwar",
+"minuto": 97,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Adel Subeel",
+"minuto": 5,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Abdullah Khamis Juma",
+"minuto": 56,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Ali Eid Ghumail",
+"minuto": 65,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "I. Cissé",
+"minuto": 89,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Lucas Mezenga",
+"minuto": 98,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 7,
+"sem_lado": []
+}
+},
+{
+"id": "cw9v5cerj733n93t8srju7384",
+"codigo": "d76238bd-3c73-11ef-a85d-06a3b37a59fe",
+"rodada": 13,
+"data": "2025-01-23",
+"hora": "20:00",
+"mandante": "Al Wahda",
+"visitante": "Al Bataeh",
+"gm": 0,
+"gv": 2,
+"estado": "FT",
+"estadio": "Al Nahyan Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Anatole Bertrand",
+"minuto": 69,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Anatole Bertrand",
+"minuto": 94,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Ruben Filipe Canedo",
+"minuto": 36,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Ahmad Noorollah",
+"minuto": 55,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Edilson Alberto",
+"minuto": 62,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Alvaro De Oliveira",
+"minuto": 73,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Goncalo De Oliveira",
+"minuto": 92,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 8,
+"sem_lado": []
+}
+},
+{
+"id": "9kwbrguy338yr5aa15fqr9rf8",
+"codigo": "d2a208d3-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 14,
+"data": "2025-01-30",
+"hora": "17:15",
+"mandante": "Al Bataeh",
+"visitante": "Shabab AlAhli",
+"gm": 1,
+"gv": 3,
+"estado": "FT",
+"estadio": "Khalid Bin Mohammed Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Mateus Lima",
+"minuto": 19,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Ivonei Junior",
+"minuto": 39,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Mateus Lima",
+"minuto": 47,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Bogdan Planic",
+"minuto": 68,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "U. Meleke",
+"minuto": 8,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Saeid Ezatolahi",
+"minuto": 13,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Alvaro De Oliveira",
+"minuto": 15,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Rashed Muhayer Alktebi",
+"minuto": 49,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Anatole Bertrand",
+"minuto": 61,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Paulo Henrique",
+"minuto": 94,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 8,
+"sem_lado": []
+}
+},
+{
+"id": "9kfyc4t9cus31q7k6ymc0h5hw",
+"codigo": "d2a208d9-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 14,
+"data": "2025-01-30",
+"hora": "17:15",
+"mandante": "Khorfakkan",
+"visitante": "Al Ain",
+"gm": 2,
+"gv": 2,
+"estado": "FT",
+"estadio": "Saqr bin Mohammad al Qassimi Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Hamdan Humaid Hasan",
+"minuto": 9,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Cheickna Doumbia",
+"minuto": 12,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Laba Kodjo",
+"minuto": 47,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Soufian Rahimi",
+"minuto": 58,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "KOUAME AUTONNE",
+"minuto": 15,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Hamdan Humaid Hasan",
+"minuto": 46,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Hazim Abbas",
+"minuto": 48,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Yongwoo Park",
+"minuto": 80,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 10,
+"sem_lado": []
+}
+},
+{
+"id": "9l901y9va77gnulywr14vtd04",
+"codigo": "d2a208ab-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 14,
+"data": "2025-01-30",
+"hora": "20:00",
+"mandante": "Al Wasl",
+"visitante": "Kalba",
+"gm": 1,
+"gv": 1,
+"estado": "FT",
+"estadio": "Zabeel Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Mehdi Ghayedi",
+"minuto": 61,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Joao Pedro",
+"minuto": 80,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Adama Diallo",
+"minuto": 9,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Caio Eduardo Germano",
+"minuto": 16,
+"icone": "redCard.svg",
+"cor": "vermelho",
+"lado": "v"
+},
+{
+"jogador": "Salim Rashid",
+"minuto": 20,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Mehdi Ghayedi",
+"minuto": 47,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Majid Surour",
+"minuto": 57,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Sultan Al Manthari",
+"minuto": 74,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 9,
+"sem_lado": []
+}
+},
+{
+"id": "9ly3ds1cxkfaweyy2ezulx8gk",
+"codigo": "d2a208ea-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 14,
+"data": "2025-01-31",
+"hora": "17:15",
+"mandante": "Ajman",
+"visitante": "Al Wahda",
+"gm": 4,
+"gv": 3,
+"estado": "FT",
+"estadio": "Rashid bin Saeed Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Victor Henrique",
+"minuto": 10,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Omar Khribin",
+"minuto": 43,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Lucas Pimenta",
+"minuto": 46,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Milos Kosanovic",
+"minuto": 55,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Milos Kosanovic",
+"minuto": 67,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Ali Madan",
+"minuto": 77,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Ahmad Noorollah",
+"minuto": 94,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Abdelaziz Mohamed Abdalla",
+"minuto": 13,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Victor Henrique",
+"minuto": 61,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Bernardo Folha",
+"minuto": 70,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 8,
+"sem_lado": []
+}
+},
+{
+"id": "9llhyetn9buskww16ksrmp4pg",
+"codigo": "d2a208f1-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 14,
+"data": "2025-01-31",
+"hora": "17:15",
+"mandante": "Sharjah",
+"visitante": "Dibba Al-Hisn",
+"gm": 1,
+"gv": 0,
+"estado": "FT",
+"estadio": "Sharjah Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Tyrone Conraad",
+"minuto": 4,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Hamdan Alkamali",
+"minuto": 25,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Shaheen Abdalla",
+"minuto": 31,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Khaled Ebraheim Aldhanhani",
+"minuto": 60,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "I. Cissé",
+"minuto": 83,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Yumin Cho",
+"minuto": 89,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 8,
+"sem_lado": []
+}
+},
+{
+"id": "9mn7sm75biqkm38w2yzmn6cyc",
+"codigo": "d2a208cb-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 14,
+"data": "2025-01-31",
+"hora": "20:00",
+"mandante": "Al Jazira",
+"visitante": "Bani Yas",
+"gm": 0,
+"gv": 1,
+"estado": "FT",
+"estadio": "Mohammad bin Zayed Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Lazar Markovic",
+"minuto": 12,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Mohamed Elneny",
+"minuto": 21,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "zayed Sultan",
+"minuto": 44,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Suhail Ahmed Alnoobi",
+"minuto": 67,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 9,
+"sem_lado": []
+}
+},
+{
+"id": "9makukfsbaoiu0tzs4tmwjaxg",
+"codigo": "d2a208ee-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 14,
+"data": "2025-01-31",
+"hora": "20:00",
+"mandante": "Al Nasr",
+"visitante": "Al Orooba",
+"gm": 2,
+"gv": 1,
+"estado": "FT",
+"estadio": "Al Maktoum Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Ahmed Mohammad Shambih",
+"minuto": 39,
+"tipo": "contra"
+},
+{
+"lado": "m",
+"jogador": "Marouan Azarkan",
+"minuto": 46,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Abdoulaye Toure",
+"minuto": 58,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Adel Subeel",
+"minuto": 44,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Y. Olatunji",
+"minuto": 75,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Nasser Ahmed",
+"minuto": 87,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 10,
+"sem_lado": []
+}
+},
+{
+"id": "9nce52639qy6kw79nep6p8mqc",
+"codigo": "d2a208ff-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 15,
+"data": "2025-02-06",
+"hora": "20:00",
+"mandante": "Kalba",
+"visitante": "Sharjah",
+"gm": 2,
+"gv": 1,
+"estado": "FT",
+"estadio": "Kalba Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Caio Lucas",
+"minuto": 82,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Mehdi Ghayedi",
+"minuto": 86,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Mehdi Ghayedi",
+"minuto": 96,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Khaled Ebraheim Aldhanhani",
+"minuto": 27,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Ali Hassan Salmin",
+"minuto": 44,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Shahriyar Moghanloo",
+"minuto": 84,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 8,
+"sem_lado": []
+}
+},
+{
+"id": "9mzw3ridia8ggx2v43v81tyqc",
+"codigo": "d2a208f4-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 15,
+"data": "2025-02-07",
+"hora": "20:00",
+"mandante": "Al Orooba",
+"visitante": "Al Jazira",
+"gm": 4,
+"gv": 5,
+"estado": "FT",
+"estadio": "Dibba Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "V. Solomon-Otabor",
+"minuto": 33,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Bruno De Oliveira",
+"minuto": 44,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Ravil Tagir",
+"minuto": 54,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Nabil Fekir",
+"minuto": 58,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Khalifa Alhammadi",
+"minuto": 62,
+"tipo": "contra"
+},
+{
+"lado": "v",
+"jogador": "Ahmed Fawzi",
+"minuto": 65,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Nabil Fekir",
+"minuto": 66,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Witiness Quembo",
+"minuto": 68,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Ali Eid Ghumail",
+"minuto": 93,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Paulo Ricardo",
+"minuto": 16,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Khalid Yahya",
+"minuto": 35,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Vinicius Mello",
+"minuto": 57,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Mohamed Al Junaibi",
+"minuto": 78,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "P. Boumal",
+"minuto": 81,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "M Hammed Rabii",
+"minuto": 86,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 10,
+"sem_lado": []
+}
+},
+{
+"id": "9nozi50tmyr36pqvyvslvei38",
+"codigo": "d2a2090d-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 15,
+"data": "2025-02-08",
+"hora": "17:20",
+"mandante": "Al Ain",
+"visitante": "Al Bataeh",
+"gm": 2,
+"gv": 1,
+"estado": "FT",
+"estadio": "Hazza bin Zayed Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Alejandro Romero",
+"minuto": 15,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Ahmed Suliman",
+"minuto": 18,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Mateo Sanabria",
+"minuto": 68,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Antonio Fialho",
+"minuto": 72,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Matias Palacios",
+"minuto": 82,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 10,
+"sem_lado": []
+}
+},
+{
+"id": "9o1fyxf1ue8yha515ymlql79w",
+"codigo": "d2a208fc-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 15,
+"data": "2025-02-08",
+"hora": "20:00",
+"mandante": "Al Wahda",
+"visitante": "Khorfakkan",
+"gm": 3,
+"gv": 1,
+"estado": "FT",
+"estadio": "Al Nahyan Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Cheickna Doumbia",
+"minuto": 16,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Brahima Diarra",
+"minuto": 35,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Omar Khribin",
+"minuto": 51,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Ahmad Noorollah",
+"minuto": 69,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Sultan Alzaabi",
+"minuto": 37,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Abdullah Al Karbi",
+"minuto": 40,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Drissa Coulibaly",
+"minuto": 43,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Cheickna Doumbia",
+"minuto": 51,
+"icone": "redCard.svg",
+"cor": "vermelho",
+"lado": "v"
+},
+{
+"jogador": "Saeed Ahmed",
+"minuto": 92,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 6,
+"sem_lado": []
+}
+},
+{
+"id": "9ofdceemufpsfrc6vdo3msgt0",
+"codigo": "d2a20902-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 15,
+"data": "2025-02-08",
+"hora": "20:00",
+"mandante": "Shabab AlAhli",
+"visitante": "Ajman",
+"gm": 3,
+"gv": 1,
+"estado": "FT",
+"estadio": "Rashid Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "FEDERICO NICOLAS CARTABIA",
+"minuto": 38,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Mateus Lima",
+"minuto": 42,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Guilherme Da Silva",
+"minuto": 44,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Rocky Marciano",
+"minuto": 89,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Luka Milivojevic",
+"minuto": 27,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Waleed Azaro",
+"minuto": 41,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Anas Mtitache",
+"minuto": 68,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 10,
+"sem_lado": []
+}
+},
+{
+"id": "9os26jzs5r3ukjqxpt3kqfoyc",
+"codigo": "d2a208fa-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 15,
+"data": "2025-02-09",
+"hora": "17:20",
+"mandante": "Dibba Al-Hisn",
+"visitante": "Al Wasl",
+"gm": 2,
+"gv": 3,
+"estado": "FT",
+"estadio": "Saqr bin Mohammad al Qassimi Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Midana Bigna",
+"minuto": 33,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Fabio De Lima",
+"minuto": 41,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Joao Pedro",
+"minuto": 64,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Ali Saleh",
+"minuto": 66,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Haithem Jouini",
+"minuto": 83,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Midana Bigna",
+"minuto": 32,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Haithem Jouini",
+"minuto": 34,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Takashi Uchino",
+"minuto": 75,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Jonatas Santos",
+"minuto": 87,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 10,
+"sem_lado": [
+{
+"jogador": "Adel Fadaq",
+"minuto": 54,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": null
+}
+]
+}
+},
+{
+"id": "9p4nhqzv1b5cn9hshpij38wlw",
+"codigo": "d2a208f7-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 15,
+"data": "2025-02-09",
+"hora": "20:00",
+"mandante": "Bani Yas",
+"visitante": "Al Nasr",
+"gm": 0,
+"gv": 0,
+"estado": "FT",
+"estadio": "Bani Yas Stadium",
+"eventos": {
+"gols": [],
+"cartoes": [
+{
+"jogador": "Glauber siqueira Lima",
+"minuto": 22,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Moussa Ndiaye",
+"minuto": 34,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Fawaz Awana Almesabi",
+"minuto": 49,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Marouan Azarkan",
+"minuto": 60,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Ali Mabkhout",
+"minuto": 93,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 7,
+"sem_lado": []
+}
+},
+{
+"id": "3e3oz7575v8ynhelww76qphck",
+"codigo": "d2a2091f-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 16,
+"data": "2025-02-13",
+"hora": "17:25",
+"mandante": "Khorfakkan",
+"visitante": "Al Orooba",
+"gm": 3,
+"gv": 0,
+"estado": "FT",
+"estadio": "Saqr bin Mohammad al Qassimi Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Hamdan Humaid Hasan",
+"minuto": 3,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Tarik Tissoudali",
+"minuto": 50,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Oumar Keita",
+"minuto": 88,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Abdalla Elrefaey",
+"minuto": 5,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Khalid Yahya",
+"minuto": 11,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Saeed Ahmed",
+"minuto": 93,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 10,
+"sem_lado": []
+}
+},
+{
+"id": "3ejfhd9n5n3agvglhfatetiqc",
+"codigo": "d2a20910-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 16,
+"data": "2025-02-13",
+"hora": "20:00",
+"mandante": "Al Ain",
+"visitante": "Kalba",
+"gm": 3,
+"gv": 1,
+"estado": "FT",
+"estadio": "Hazza bin Zayed Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Soufian Rahimi",
+"minuto": 23,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "KOUAME AUTONNE",
+"minuto": 40,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Alejandro Romero",
+"minuto": 44,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Mehdi Ghayedi",
+"minuto": 53,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Mohamed Subil",
+"minuto": 39,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Leandro Spadacio leite",
+"minuto": 46,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Mateo Sanabria",
+"minuto": 61,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Gustavo Silva De Oliveira",
+"minuto": 91,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 10,
+"sem_lado": []
+}
+},
+{
+"id": "3evrmah47kapdsec3zysf2590",
+"codigo": "d2a20919-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 16,
+"data": "2025-02-14",
+"hora": "17:25",
+"mandante": "Ajman",
+"visitante": "Bani Yas",
+"gm": 2,
+"gv": 3,
+"estado": "FT",
+"estadio": "Rashid bin Saeed Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Youssoufou Niakate",
+"minuto": 13,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Fawaz Awana Almesabi",
+"minuto": 18,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Lazar Markovic",
+"minuto": 73,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Milos Kosanovic",
+"minuto": 87,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Lithierry Silva",
+"minuto": 88,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Mohamed Nasser",
+"minuto": 3,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Abdulrahman Rakan",
+"minuto": 4,
+"icone": "redCard.svg",
+"cor": "vermelho",
+"lado": "m"
+},
+{
+"jogador": "Ali Madan",
+"minuto": 28,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Suhail Ahmed Alnoobi",
+"minuto": 33,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Khamis Ahmed Al Mansoori",
+"minuto": 37,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Andrei Burca",
+"minuto": 71,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Lithierry Silva",
+"minuto": 82,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 10,
+"sem_lado": []
+}
+},
+{
+"id": "3f8cmquopfntxz7p6mjoozzf8",
+"codigo": "d2a20922-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 16,
+"data": "2025-02-14",
+"hora": "17:25",
+"mandante": "Al Bataeh",
+"visitante": "Dibba Al-Hisn",
+"gm": 2,
+"gv": 2,
+"estado": "FT",
+"estadio": "Khalid Bin Mohammed Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Midana Bigna",
+"minuto": 3,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Edilson Alberto",
+"minuto": 23,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Anatole Bertrand",
+"minuto": 38,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Alioune Ndour",
+"minuto": 95,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Alvaro De Oliveira",
+"minuto": 7,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Alioune Ndour",
+"minuto": 76,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 9,
+"sem_lado": []
+}
+},
+{
+"id": "3fkx8l26czz0m5ryjsrg8drtg",
+"codigo": "d2a2091c-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 16,
+"data": "2025-02-14",
+"hora": "20:00",
+"mandante": "Al Nasr",
+"visitante": "Al Wasl",
+"gm": 0,
+"gv": 1,
+"estado": "FT",
+"estadio": "Al Maktoum Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Nicolas Gimenez",
+"minuto": 42,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Rashed Essa Juma",
+"minuto": 3,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Joao Pedro",
+"minuto": 22,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Haris Seferovic",
+"minuto": 24,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Majid Surour",
+"minuto": 46,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Moussa Ndiaye",
+"minuto": 63,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Rashed Omar",
+"minuto": 66,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 10,
+"sem_lado": []
+}
+},
+{
+"id": "3fxekddl7h9zvbo3gnpcsxxxw",
+"codigo": "d2a20916-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 16,
+"data": "2025-04-27",
+"hora": "18:00",
+"mandante": "Al Jazira",
+"visitante": "Sharjah",
+"gm": 1,
+"gv": 1,
+"estado": "FT",
+"estadio": "Mohammad bin Zayed Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Neeskens Kebano",
+"minuto": 10,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "M. Ben Alarbi",
+"minuto": 49,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Shaheen Abdalla",
+"minuto": 87,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Shaheen Abdalla",
+"minuto": 95,
+"icone": "yellowred.png",
+"cor": "vermelho",
+"lado": "v"
+},
+{
+"jogador": "Vinicius Mello",
+"minuto": 95,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Khaled Ebraheim Aldhanhani",
+"minuto": 96,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 7,
+"sem_lado": []
+}
+},
+{
+"id": "3g9smnuyr89ecbob5phgnt53o",
+"codigo": "d2a20913-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 16,
+"data": "2025-04-27",
+"hora": "20:45",
+"mandante": "Al Wahda",
+"visitante": "Shabab AlAhli",
+"gm": 2,
+"gv": 2,
+"estado": "FT",
+"estadio": "Al Nahyan Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Kevin Andres Agudelo",
+"minuto": 11,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Sasa Ivkovic",
+"minuto": 40,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Saeid Ezatolahi",
+"minuto": 47,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Sardar Khalil Azmoum",
+"minuto": 54,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Kevin Andres Agudelo",
+"minuto": 35,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Igor Gomes Silva",
+"minuto": 62,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Facundo Daniel",
+"minuto": 68,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Ala Zhir",
+"minuto": 70,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Guilherme Da Silva",
+"minuto": 70,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Luka Milivojevic",
+"minuto": 77,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Lucas Pimenta",
+"minuto": 92,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Mohammad Rasoul",
+"minuto": 95,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 8,
+"sem_lado": []
+}
+},
+{
+"id": "3gm8t6hi6wpvzttfghmcifndg",
+"codigo": "d2a20924-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 17,
+"data": "2025-02-22",
+"hora": "17:30",
+"mandante": "Dibba Al-Hisn",
+"visitante": "Ajman",
+"gm": 0,
+"gv": 1,
+"estado": "FT",
+"estadio": "Saqr bin Mohammad al Qassimi Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Waleed Azaro",
+"minuto": 34,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Ali Al Ansaari",
+"minuto": 9,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Masoud Sulaiman Alhammadi",
+"minuto": 25,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Isam Faiz",
+"minuto": 52,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Aleksandar Vasiljevic",
+"minuto": 80,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 7,
+"sem_lado": []
+}
+},
+{
+"id": "3gykq7p67hav9domchqbs1qtw",
+"codigo": "d2a20936-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 17,
+"data": "2025-02-22",
+"hora": "17:30",
+"mandante": "Kalba",
+"visitante": "Khorfakkan",
+"gm": 0,
+"gv": 1,
+"estado": "FT",
+"estadio": "Kalba Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "B. Ramírez",
+"minuto": 54,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Pedro Pavlov",
+"minuto": 76,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Abdalla Elrefaey",
+"minuto": 94,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Miha Blazic",
+"minuto": 97,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 10,
+"sem_lado": []
+}
+},
+{
+"id": "3haswzo3f27qk3u9mwrwhnqc4",
+"codigo": "d2a20932-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 17,
+"data": "2025-02-22",
+"hora": "20:15",
+"mandante": "Al Wasl",
+"visitante": "Al Ain",
+"gm": 1,
+"gv": 0,
+"estado": "FT",
+"estadio": "Zabeel Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Fabio De Lima",
+"minuto": 46,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Soufiane Bouftini",
+"minuto": 46,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Erik Jorgens",
+"minuto": 70,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Majid Surour",
+"minuto": 85,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Khaled Saif Alsenaani",
+"minuto": 93,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Caio Canedo",
+"minuto": 94,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 6,
+"sem_lado": []
+}
+},
+{
+"id": "3hn84k9pfj91o0oe9phpmkis4",
+"codigo": "d2a2092f-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 17,
+"data": "2025-02-23",
+"hora": "17:30",
+"mandante": "Sharjah",
+"visitante": "Al Bataeh",
+"gm": 0,
+"gv": 1,
+"estado": "FT",
+"estadio": "Sharjah Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Anatole Bertrand",
+"minuto": 43,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Edilson Alberto",
+"minuto": 34,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Anatole Bertrand",
+"minuto": 36,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Shaheen Abdalla",
+"minuto": 36,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Maro Katinic",
+"minuto": 53,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Ibrahim Essa Al Balooshi",
+"minuto": 82,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 9,
+"sem_lado": []
+}
+},
+{
+"id": "3i14ehnoahcnl1c6j2ng2pqtw",
+"codigo": "d2a2093e-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 17,
+"data": "2025-02-23",
+"hora": "17:30",
+"mandante": "Shabab AlAhli",
+"visitante": "Al Orooba",
+"gm": 2,
+"gv": 0,
+"estado": "FT",
+"estadio": "Rashid Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Guilherme Da Silva",
+"minuto": 54,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Sardar Khalil Azmoum",
+"minuto": 82,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "FEDERICO NICOLAS CARTABIA",
+"minuto": 30,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 10,
+"sem_lado": []
+}
+},
+{
+"id": "3idy9y00tslp85erglakhg07o",
+"codigo": "d2a20938-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 17,
+"data": "2025-02-23",
+"hora": "20:15",
+"mandante": "Al Nasr",
+"visitante": "Al Jazira",
+"gm": 2,
+"gv": 3,
+"estado": "FT",
+"estadio": "Al Maktoum Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Ramon Mierez",
+"minuto": 22,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Nabil Fekir",
+"minuto": 40,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Neeskens Kebano",
+"minuto": 60,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Ali Mabkhout",
+"minuto": 71,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Glauber siqueira Lima",
+"minuto": 81,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Vinicius Mello",
+"minuto": 12,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Ramon Mierez",
+"minuto": 31,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Moussa Ndiaye",
+"minuto": 67,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 8,
+"sem_lado": []
+}
+},
+{
+"id": "3iqbi0as7g64zy5ciff3y13is",
+"codigo": "d2a2093b-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 17,
+"data": "2025-02-23",
+"hora": "20:15",
+"mandante": "Bani Yas",
+"visitante": "Al Wahda",
+"gm": 0,
+"gv": 3,
+"estado": "FT",
+"estadio": "Bani Yas Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Facundo Daniel",
+"minuto": 37,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Kevin Andres Agudelo",
+"minuto": 41,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Kevin Andres Agudelo",
+"minuto": 72,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Goncalo De Oliveira",
+"minuto": 22,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 9,
+"sem_lado": []
+}
+},
+{
+"id": "cd52ybqmcm5hwhlge7d2lhvdg",
+"codigo": "d2a20953-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 18,
+"data": "2025-02-26",
+"hora": "20:15",
+"mandante": "Khorfakkan",
+"visitante": "Al Wasl",
+"gm": 2,
+"gv": 1,
+"estado": "FT",
+"estadio": "Saqr bin Mohammad al Qassimi Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "B. Ramírez",
+"minuto": 33,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Soufiane Bouftini",
+"minuto": 55,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "KWON KYUNG",
+"minuto": 94,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Abdalla Ali Hassan",
+"minuto": 24,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Abdullah Al Karbi",
+"minuto": 73,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 9,
+"sem_lado": []
+}
+},
+{
+"id": "ccpnh2yng2qlu7zfszcc7lbtg",
+"codigo": "d2a20950-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 18,
+"data": "2025-02-27",
+"hora": "17:35",
+"mandante": "Al Bataeh",
+"visitante": "Kalba",
+"gm": 0,
+"gv": 0,
+"estado": "FT",
+"estadio": "Khalid Bin Mohammed Stadium",
+"eventos": {
+"gols": [],
+"cartoes": [
+{
+"jogador": "Salim Rashid",
+"minuto": 56,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 6,
+"sem_lado": []
+}
+},
+{
+"id": "cdhiu4t21ey5mlibsvzlritqs",
+"codigo": "d2a20943-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 18,
+"data": "2025-02-27",
+"hora": "20:15",
+"mandante": "Al Wahda",
+"visitante": "Al Ain",
+"gm": 2,
+"gv": 1,
+"estado": "FT",
+"estadio": "Al Nahyan Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Abdulkarim Trawri",
+"minuto": 28,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Facundo Daniel",
+"minuto": 68,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Brahima Diarra",
+"minuto": 95,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "KOUAME AUTONNE",
+"minuto": 24,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Fabio Cardoso",
+"minuto": 30,
+"icone": "redCard.svg",
+"cor": "vermelho",
+"lado": "v"
+},
+{
+"jogador": "Ala Zhir",
+"minuto": 47,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Alejandro Romero",
+"minuto": 68,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Bandar Al Ahbabi",
+"minuto": 90,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Brahima Diarra",
+"minuto": 96,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 8,
+"sem_lado": []
+}
+},
+{
+"id": "cdts1jee96jieqegsgx4icefo",
+"codigo": "d2a20958-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 18,
+"data": "2025-02-27",
+"hora": "20:15",
+"mandante": "Ajman",
+"visitante": "Al Nasr",
+"gm": 2,
+"gv": 1,
+"estado": "FT",
+"estadio": "Rashid bin Saeed Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Milos Kosanovic",
+"minuto": 11,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Milos Kosanovic",
+"minuto": 83,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Mame Balla Gning",
+"minuto": 85,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Leroy Johan Fer",
+"minuto": 9,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Rashed Essa Juma",
+"minuto": 13,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Junior Flemmings",
+"minuto": 34,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Lithierry Silva",
+"minuto": 48,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Victor Henrique",
+"minuto": 49,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 9,
+"sem_lado": []
+}
+},
+{
+"id": "ce5xrqzozmhjbdmi0e7rqlc0k",
+"codigo": "d2a20940-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 18,
+"data": "2025-02-28",
+"hora": "17:35",
+"mandante": "Al Orooba",
+"visitante": "Sharjah",
+"gm": 0,
+"gv": 1,
+"estado": "FT",
+"estadio": "Dibba Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Caio Lucas",
+"minuto": 77,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Adel Taarabt",
+"minuto": 67,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 10,
+"sem_lado": [
+{
+"jogador": "Witiness Quembo",
+"minuto": 52,
+"icone": "redCard.svg",
+"cor": "vermelho",
+"lado": null
+}
+]
+}
+},
+{
+"id": "cei5nl2xwu7xiahe357ovh5p0",
+"codigo": "d2a20946-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 18,
+"data": "2025-02-28",
+"hora": "17:35",
+"mandante": "Al Jazira",
+"visitante": "Dibba Al-Hisn",
+"gm": 1,
+"gv": 0,
+"estado": "FT",
+"estadio": "Mohammad bin Zayed Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Vinicius Mello",
+"minuto": 95,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Falah Waleed",
+"minuto": 44,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Abdullah Khamis Juma",
+"minuto": 93,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 6,
+"sem_lado": []
+}
+},
+{
+"id": "ceuhxflknijddid7epx3z2590",
+"codigo": "d2a20956-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 18,
+"data": "2025-02-28",
+"hora": "20:15",
+"mandante": "Shabab AlAhli",
+"visitante": "Bani Yas",
+"gm": 2,
+"gv": 0,
+"estado": "FT",
+"estadio": "Rashid Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Renan Victor Da Silva",
+"minuto": 26,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Yuri Cesar",
+"minuto": 84,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Guilherme Da Silva",
+"minuto": 15,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Andrei Burca",
+"minuto": 32,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Youssoufou Niakate",
+"minuto": 60,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Fawaz Awana Almesabi",
+"minuto": 68,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 5,
+"sem_lado": []
+}
+},
+{
+"id": "cf6zqsze7v0eqd6d8ft17ihw4",
+"codigo": "d2a2096f-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 19,
+"data": "2025-03-27",
+"hora": "22:00",
+"mandante": "Al Nasr",
+"visitante": "Al Bataeh",
+"gm": 0,
+"gv": 1,
+"estado": "FT",
+"estadio": "Al Maktoum Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Mohammad Juma Eid",
+"minuto": 35,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Moussa Ndiaye",
+"minuto": 11,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Edilson Alberto",
+"minuto": 32,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Glauber siqueira Lima",
+"minuto": 69,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Mohammad Juma Eid",
+"minuto": 91,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 9,
+"sem_lado": []
+}
+},
+{
+"id": "cfjdcvwf8qq74xlpmdq9758no",
+"codigo": "d2a20972-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 19,
+"data": "2025-03-27",
+"hora": "22:00",
+"mandante": "Bani Yas",
+"visitante": "Al Orooba",
+"gm": 2,
+"gv": 1,
+"estado": "FT",
+"estadio": "Bani Yas Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Youssoufou Niakate",
+"minuto": 14,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "V. Solomon-Otabor",
+"minuto": 27,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Youssoufou Niakate",
+"minuto": 77,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "F. Kiss",
+"minuto": 40,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "V. Solomon-Otabor",
+"minuto": 63,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Khalid Yahya",
+"minuto": 72,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Suhail Ahmed Alnoobi",
+"minuto": 86,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 7,
+"sem_lado": [
+{
+"jogador": "Michel",
+"minuto": 89,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": null
+}
+]
+}
+},
+{
+"id": "cglpqc7hcic880h67iy0i6s5w",
+"codigo": "d2a2095a-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 19,
+"data": "2025-03-28",
+"hora": "22:00",
+"mandante": "Al Wasl",
+"visitante": "Ajman",
+"gm": 2,
+"gv": 0,
+"estado": "FT",
+"estadio": "Zabeel Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Joao Pedro",
+"minuto": 27,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Fabio De Lima",
+"minuto": 74,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Jonatas Santos",
+"minuto": 63,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Ali Al Hosani",
+"minuto": 73,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Abdelrahman Saleh",
+"minuto": 94,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 10,
+"sem_lado": []
+}
+},
+{
+"id": "cfvs0p4l8lab9d91utmv64xsk",
+"codigo": "d2a2095f-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 19,
+"data": "2025-03-28",
+"hora": "22:00",
+"mandante": "Khorfakkan",
+"visitante": "Al Jazira",
+"gm": 1,
+"gv": 0,
+"estado": "FT",
+"estadio": "Saqr bin Mohammad al Qassimi Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Tarik Tissoudali",
+"minuto": 38,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Nabil Fekir",
+"minuto": 16,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Sultan Alzaabi",
+"minuto": 94,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Oumar Keita",
+"minuto": 97,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 9,
+"sem_lado": []
+}
+},
+{
+"id": "cha5zfhb5w387zzeqi2bmblzo",
+"codigo": "d2a20962-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 19,
+"data": "2025-03-28",
+"hora": "22:00",
+"mandante": "Sharjah",
+"visitante": "Shabab AlAhli",
+"gm": 0,
+"gv": 0,
+"estado": "FT",
+"estadio": "Sharjah Stadium",
+"eventos": {
+"gols": [],
+"cartoes": [
+{
+"jogador": "Luka Milivojevic",
+"minuto": 43,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Khaled Ebraheim Aldhanhani",
+"minuto": 68,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Marcus Vinicius",
+"minuto": 70,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Adel Taarabt",
+"minuto": 78,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Renan Victor Da Silva",
+"minuto": 83,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 10,
+"sem_lado": []
+}
+},
+{
+"id": "cgxv27veis6c2pdni2zwehyc4",
+"codigo": "d2a2095d-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 19,
+"data": "2025-03-29",
+"hora": "22:00",
+"mandante": "Dibba Al-Hisn",
+"visitante": "Al Ain",
+"gm": 3,
+"gv": 2,
+"estado": "FT",
+"estadio": "Saqr bin Mohammad al Qassimi Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Pierre Kunde",
+"minuto": 45,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Joao Vitor",
+"minuto": 49,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Soufian Rahimi",
+"minuto": 55,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Laba Kodjo",
+"minuto": 82,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Pierre Kunde",
+"minuto": 87,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Pierre Kunde",
+"minuto": 13,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Matias Palacios",
+"minuto": 24,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Amadu Niang",
+"minuto": 42,
+"icone": "redCard.svg",
+"cor": "vermelho",
+"lado": "v"
+},
+{
+"jogador": "Joao Vitor",
+"minuto": 72,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "antonio junior",
+"minuto": 95,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Ideba James",
+"minuto": 96,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 8,
+"sem_lado": []
+}
+},
+{
+"id": "cg82vtezyebzrn5bvfqvsp6ok",
+"codigo": "d2a20964-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 19,
+"data": "2025-03-29",
+"hora": "22:00",
+"mandante": "Kalba",
+"visitante": "Al Wahda",
+"gm": 0,
+"gv": 1,
+"estado": "FT",
+"estadio": "Kalba Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Ahmad Noorollah",
+"minuto": 45,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Abdulaziz Hamad",
+"minuto": 59,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Abdulaziz Hamad",
+"minuto": 74,
+"icone": "yellowred.png",
+"cor": "vermelho",
+"lado": "m"
+},
+{
+"jogador": "Mohammad Rasoul",
+"minuto": 78,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Mohamed Subil",
+"minuto": 97,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 8,
+"sem_lado": []
+}
+},
+{
+"id": "2gda5dlzc0se37rps39ful1qs",
+"codigo": "d2a20984-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 20,
+"data": "2025-04-04",
+"hora": "17:50",
+"mandante": "Dibba Al-Hisn",
+"visitante": "Khorfakkan",
+"gm": 0,
+"gv": 1,
+"estado": "FT",
+"estadio": "Saqr bin Mohammad al Qassimi Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Tarik Tissoudali",
+"minuto": 61,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Pedro Pavlov",
+"minuto": 56,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 9,
+"sem_lado": []
+}
+},
+{
+"id": "2fn4xejfx19ncp9ogturnrxn8",
+"codigo": "d2a20982-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 20,
+"data": "2025-04-04",
+"hora": "20:30",
+"mandante": "Al Wahda",
+"visitante": "Al Nasr",
+"gm": 2,
+"gv": 2,
+"estado": "FT",
+"estadio": "Al Nahyan Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Omar Khribin",
+"minuto": 26,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Hussain Mahdi Mohammed",
+"minuto": 67,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Facundo Daniel",
+"minuto": 73,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Ali Mabkhout",
+"minuto": 79,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Ruben Filipe Canedo",
+"minuto": 55,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Omar Khribin",
+"minuto": 56,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Facundo Daniel",
+"minuto": 61,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 6,
+"sem_lado": []
+}
+},
+{
+"id": "2h3af5aygr85e8m9m7eiisidw",
+"codigo": "d2a20978-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 20,
+"data": "2025-04-05",
+"hora": "17:50",
+"mandante": "Al Orooba",
+"visitante": "Kalba",
+"gm": 2,
+"gv": 1,
+"estado": "FT",
+"estadio": "Dibba Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Abdul Sallam Mohameed",
+"minuto": 31,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Mohamed Al Junaibi",
+"minuto": 36,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Sinisa Jolacic",
+"minuto": 74,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "P. Boumal",
+"minuto": 59,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Héber",
+"minuto": 86,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 8,
+"sem_lado": []
+}
+},
+{
+"id": "2gq9zg9s763e0os41uptr5tzo",
+"codigo": "d2a2097c-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 20,
+"data": "2025-04-05",
+"hora": "20:30",
+"mandante": "Al Bataeh",
+"visitante": "Ajman",
+"gm": 1,
+"gv": 1,
+"estado": "FT",
+"estadio": "Khalid Bin Mohammed Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Anatole Bertrand",
+"minuto": 26,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Lithierry Silva",
+"minuto": 53,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Anas Mtitache",
+"minuto": 44,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Azizjon Ganiev",
+"minuto": 55,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Abdulrahman Rakan",
+"minuto": 89,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 8,
+"sem_lado": []
+}
+},
+{
+"id": "2hg6tamik9xi67kmt150oh0r8",
+"codigo": "d2a2097a-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 20,
+"data": "2025-04-07",
+"hora": "17:50",
+"mandante": "Al Jazira",
+"visitante": "Al Wasl",
+"gm": 0,
+"gv": 5,
+"estado": "FT",
+"estadio": "Mohammad bin Zayed Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Joao Pedro",
+"minuto": 7,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Jonatas Santos",
+"minuto": 47,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Joao Pedro",
+"minuto": 64,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Joao Pedro",
+"minuto": 73,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Tahnoon Alzaabi",
+"minuto": 81,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Neeskens Kebano",
+"minuto": 22,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Adama Diallo",
+"minuto": 25,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Seunghyun Jung",
+"minuto": 48,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Mohamed Elneny",
+"minuto": 51,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Nabil Fekir",
+"minuto": 71,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Nikola Vukic",
+"minuto": 90,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 10,
+"sem_lado": []
+}
+},
+{
+"id": "2g0boijznodp2efxbhr4x24us",
+"codigo": "d2a20975-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 20,
+"data": "2025-04-07",
+"hora": "20:30",
+"mandante": "Shabab AlAhli",
+"visitante": "Al Ain",
+"gm": 0,
+"gv": 0,
+"estado": "FT",
+"estadio": "Rashid Stadium",
+"eventos": {
+"gols": [],
+"cartoes": [
+{
+"jogador": "Kauan Santos Silva",
+"minuto": 5,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Saeid Ezatolahi",
+"minuto": 9,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Sergio Damian Garcia",
+"minuto": 89,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Mohamed Abbas",
+"minuto": 92,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 9,
+"sem_lado": []
+}
+},
+{
+"id": "2f6rw58u3mz7gba7l3hg8kmc4",
+"codigo": "d2a2097f-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 20,
+"data": "2025-05-01",
+"hora": "19:30",
+"mandante": "Sharjah",
+"visitante": "Bani Yas",
+"gm": 1,
+"gv": 2,
+"estado": "FT",
+"estadio": "Sharjah Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Saile Samuel Souza",
+"minuto": 35,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Youssoufou Niakate",
+"minuto": 38,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Caio Lucas",
+"minuto": 69,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Salem Sultan",
+"minuto": 8,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Fawaz Awana Almesabi",
+"minuto": 14,
+"icone": "redCard.svg",
+"cor": "vermelho",
+"lado": "v"
+},
+{
+"jogador": "Suhail Ahmed Alnoobi",
+"minuto": 49,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Hasan Al Muharrami",
+"minuto": 89,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Maro Katinic",
+"minuto": 94,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Andrei Burca",
+"minuto": 96,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 7,
+"sem_lado": []
+}
+},
+{
+"id": "7nnppyoev1y1o192jojcx785w",
+"codigo": "d2a2098e-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 21,
+"data": "2025-04-11",
+"hora": "17:55",
+"mandante": "Ajman",
+"visitante": "Al Jazira",
+"gm": 1,
+"gv": 1,
+"estado": "FT",
+"estadio": "Rashid bin Saeed Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Bruno De Oliveira",
+"minuto": 8,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Rocky Marciano",
+"minuto": 75,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Mamadou Coulibaly",
+"minuto": 14,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Waleed Azaro",
+"minuto": 27,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Junior Flemmings",
+"minuto": 33,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 10,
+"sem_lado": []
+}
+},
+{
+"id": "7o3fyx0fu635xt7y2kilagq38",
+"codigo": "d2a20991-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 21,
+"data": "2025-04-11",
+"hora": "17:55",
+"mandante": "Bani Yas",
+"visitante": "Dibba Al-Hisn",
+"gm": 2,
+"gv": 4,
+"estado": "FT",
+"estadio": "Bani Yas Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Youssoufou Niakate",
+"minuto": 3,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Youssoufou Niakate",
+"minuto": 52,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Pierre Kunde",
+"minuto": 58,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Pierre Kunde",
+"minuto": 68,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Joao Vitor",
+"minuto": 72,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Alioune Ndour",
+"minuto": 94,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Arnaud Lusamba",
+"minuto": 5,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Midana Bigna",
+"minuto": 57,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Adham Khalid",
+"minuto": 75,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 7,
+"sem_lado": []
+}
+},
+{
+"id": "7ofq7101wm77xhvev66hp7f9w",
+"codigo": "d2a20996-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 21,
+"data": "2025-04-11",
+"hora": "20:30",
+"mandante": "Kalba",
+"visitante": "Shabab AlAhli",
+"gm": 1,
+"gv": 2,
+"estado": "FT",
+"estadio": "Kalba Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "FEDERICO NICOLAS CARTABIA",
+"minuto": 65,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Shahriyar Moghanloo",
+"minuto": 91,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Igor Gomes Silva",
+"minuto": 100,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Luka Milivojevic",
+"minuto": 34,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Harib Abdalla Suhail",
+"minuto": 47,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "S. Ghoddos",
+"minuto": 54,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Sultan Al Manthari",
+"minuto": 58,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Hamad Abdullah Almeqbaali",
+"minuto": 83,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Saeid Ezatolahi",
+"minuto": 90,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Shahriyar Moghanloo",
+"minuto": 92,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Bader Nasser Abaelaziz Mohammad",
+"minuto": 94,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 9,
+"sem_lado": []
+}
+},
+{
+"id": "7os472twd18ottnxajdnzg3ro",
+"codigo": "d2a20999-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 21,
+"data": "2025-04-12",
+"hora": "17:55",
+"mandante": "Al Ain",
+"visitante": "Al Orooba",
+"gm": 3,
+"gv": 0,
+"estado": "FT",
+"estadio": "Hazza bin Zayed Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Laba Kodjo",
+"minuto": 48,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Matias Palacios",
+"minuto": 53,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Sekou Baba",
+"minuto": 64,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Fabio Cardoso",
+"minuto": 89,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 10,
+"sem_lado": []
+}
+},
+{
+"id": "7p4jwrwx0ubk4ekxl6yj77tw4",
+"codigo": "d2a2099d-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 21,
+"data": "2025-04-12",
+"hora": "17:55",
+"mandante": "Khorfakkan",
+"visitante": "Al Bataeh",
+"gm": 1,
+"gv": 1,
+"estado": "FT",
+"estadio": "Saqr bin Mohammad al Qassimi Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Tarik Tissoudali",
+"minuto": 18,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Antonio Fialho",
+"minuto": 47,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Tarik Tissoudali",
+"minuto": 29,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Oumar Keita",
+"minuto": 34,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Sultan Alzaabi",
+"minuto": 58,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Alvaro De Oliveira",
+"minuto": 73,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 9,
+"sem_lado": []
+}
+},
+{
+"id": "7pgutf1f3ocellbl9fs7lswt0",
+"codigo": "d2a20993-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 21,
+"data": "2025-04-12",
+"hora": "20:30",
+"mandante": "Al Wasl",
+"visitante": "Al Wahda",
+"gm": 2,
+"gv": 2,
+"estado": "FT",
+"estadio": "Zabeel Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Joao Pedro",
+"minuto": 20,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Joao Pedro",
+"minuto": 45,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Ruben Filipe Canedo",
+"minuto": 47,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Goncalo De Oliveira",
+"minuto": 86,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Abdelrahman Saleh",
+"minuto": 25,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Ali Saleh",
+"minuto": 74,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Sasa Ivkovic",
+"minuto": 91,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 8,
+"sem_lado": []
+}
+},
+{
+"id": "7pt6g4cl2vux1tj9msjo2b66s",
+"codigo": "d2a2099b-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 21,
+"data": "2025-04-18",
+"hora": "20:30",
+"mandante": "Al Nasr",
+"visitante": "Sharjah",
+"gm": 2,
+"gv": 1,
+"estado": "FT",
+"estadio": "Al Maktoum Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Mattheus De Andrade",
+"minuto": 13,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Tyrone Conraad",
+"minuto": 68,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Haris Seferovic",
+"minuto": 93,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Mohammad Abdulbasit",
+"minuto": 26,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Luan Pereira",
+"minuto": 72,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Moussa Ndiaye",
+"minuto": 88,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Guilherme Sucigan",
+"minuto": 92,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 9,
+"sem_lado": []
+}
+},
+{
+"id": "7cyu9td189in8pjaxuos44nx0",
+"codigo": "d2a209a2-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 22,
+"data": "2025-04-22",
+"hora": "17:55",
+"mandante": "Al Orooba",
+"visitante": "Al Wahda",
+"gm": 1,
+"gv": 1,
+"estado": "FT",
+"estadio": "Dibba Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Lucas Pimenta",
+"minuto": 73,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Lucas Mezenga",
+"minuto": 90,
+"tipo": "normal"
+}
+],
+"cartoes": [],
+"subs": 5,
+"sem_lado": []
+}
+},
+{
+"id": "7ck4p56rwyph8zbtyov35qd5g",
+"codigo": "d2a209b6-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 22,
+"data": "2025-04-22",
+"hora": "17:55",
+"mandante": "Sharjah",
+"visitante": "Ajman",
+"gm": 4,
+"gv": 0,
+"estado": "FT",
+"estadio": "Sharjah Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Shaheen Abdalla",
+"minuto": 39,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Adel Taarabt",
+"minuto": 44,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Luan Pereira",
+"minuto": 62,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Majed Hassan Ahmed",
+"minuto": 77,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Majed Almherzi",
+"minuto": 22,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Bilal Yousif",
+"minuto": 38,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Milos Kosanovic",
+"minuto": 47,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Luan Pereira",
+"minuto": 47,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "David Petrovic",
+"minuto": 52,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Marcus Vinicius",
+"minuto": 56,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 10,
+"sem_lado": []
+}
+},
+{
+"id": "7dmkkvr8ewx9era055ohddzis",
+"codigo": "d2a2099f-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 22,
+"data": "2025-04-22",
+"hora": "20:45",
+"mandante": "Dibba Al-Hisn",
+"visitante": "Al Nasr",
+"gm": 0,
+"gv": 1,
+"estado": "FT",
+"estadio": "Saqr bin Mohammad al Qassimi Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Glauber siqueira Lima",
+"minuto": 88,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Hussain Mahdi Mohammed",
+"minuto": 22,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Samir Memisevic",
+"minuto": 29,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Ideba James",
+"minuto": 33,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Leroy Johan Fer",
+"minuto": 67,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Moussa Ndiaye",
+"minuto": 71,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 8,
+"sem_lado": []
+}
+},
+{
+"id": "7daupdxenv8l89nymia7varro",
+"codigo": "d2a209b1-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 22,
+"data": "2025-04-22",
+"hora": "20:45",
+"mandante": "Bani Yas",
+"visitante": "Al Ain",
+"gm": 0,
+"gv": 3,
+"estado": "FT",
+"estadio": "Bani Yas Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Alejandro Romero",
+"minuto": 18,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Mohamed Awad Alla",
+"minuto": 87,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Mohamed Awad Alla",
+"minuto": 94,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Hasan Al Muharrami",
+"minuto": 11,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Suhail Ahmed Alnoobi",
+"minuto": 31,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Fabio Cardoso",
+"minuto": 72,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 8,
+"sem_lado": []
+}
+},
+{
+"id": "7dyfnuo67iti7zhon41t7f2ms",
+"codigo": "d2a209ad-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 22,
+"data": "2025-04-23",
+"hora": "17:55",
+"mandante": "Al Jazira",
+"visitante": "Kalba",
+"gm": 1,
+"gv": 2,
+"estado": "FT",
+"estadio": "Mohammad bin Zayed Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Vinicius Mello",
+"minuto": 24,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Mehdi Ghayedi",
+"minuto": 47,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Mehdi Ghayedi",
+"minuto": 86,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Hamdan Abdulrahman",
+"minuto": 34,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 10,
+"sem_lado": []
+}
+},
+{
+"id": "7eacyd04bda2fpu8cn4l5pj4k",
+"codigo": "d2a209af-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 22,
+"data": "2025-04-23",
+"hora": "17:55",
+"mandante": "Al Bataeh",
+"visitante": "Al Wasl",
+"gm": 1,
+"gv": 3,
+"estado": "FT",
+"estadio": "Khalid Bin Mohammed Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "U. Meleke",
+"minuto": 5,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Siaka Sidibe",
+"minuto": 38,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Fabio De Lima",
+"minuto": 43,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Caio Canedo",
+"minuto": 91,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Soufiane Bouftini",
+"minuto": 17,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "G. Poblete",
+"minuto": 42,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Antonio Fialho",
+"minuto": 78,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 9,
+"sem_lado": []
+}
+},
+{
+"id": "7em6jmsi7jsfobegc8bmldqtw",
+"codigo": "d2a209b4-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 22,
+"data": "2025-04-23",
+"hora": "20:45",
+"mandante": "Shabab AlAhli",
+"visitante": "Khorfakkan",
+"gm": 4,
+"gv": 0,
+"estado": "FT",
+"estadio": "Rashid Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Munas Dabbur",
+"minuto": 38,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Sardar Khalil Azmoum",
+"minuto": 64,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Kauan Santos Silva",
+"minuto": 66,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "FEDERICO NICOLAS CARTABIA",
+"minuto": 80,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Mohamed Shaker",
+"minuto": 18,
+"icone": "redCard.svg",
+"cor": "vermelho",
+"lado": "v"
+},
+{
+"jogador": "Harib Abdalla Suhail",
+"minuto": 55,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Abdalla Elrefaey",
+"minuto": 76,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 9,
+"sem_lado": []
+}
+},
+{
+"id": "7exz2uja5wahqm0zkdyiooys4",
+"codigo": "d2a209be-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 23,
+"data": "2025-05-03",
+"hora": "18:05",
+"mandante": "Kalba",
+"visitante": "Dibba Al-Hisn",
+"gm": 2,
+"gv": 1,
+"estado": "FT",
+"estadio": "Kalba Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Pierre Kunde",
+"minuto": 42,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Mehdi Ghayedi",
+"minuto": 57,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Daniel Bessa",
+"minuto": 77,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Alioune Ndour",
+"minuto": 72,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Caio Eduardo Germano",
+"minuto": 86,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Haithem Jouini",
+"minuto": 92,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 7,
+"sem_lado": []
+}
+},
+{
+"id": "7f9p3j9xay835kwb2mbkukxsk",
+"codigo": "d2a209cd-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 23,
+"data": "2025-05-03",
+"hora": "18:05",
+"mandante": "Khorfakkan",
+"visitante": "Al Nasr",
+"gm": 3,
+"gv": 3,
+"estado": "FT",
+"estadio": "Saqr bin Mohammad al Qassimi Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Lourency Do",
+"minuto": 21,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Lourency Do",
+"minuto": 34,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Marouan Azarkan",
+"minuto": 36,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Marouan Azarkan",
+"minuto": 43,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Aylton Filipe",
+"minuto": 53,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Ahmed Abdalla Mohamad",
+"minuto": 67,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Mattheus De Andrade",
+"minuto": 33,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Mame Balla Gning",
+"minuto": 64,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 10,
+"sem_lado": []
+}
+},
+{
+"id": "7flj50mnq002gm1edbdi5hlw4",
+"codigo": "d2a209ba-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 23,
+"data": "2025-05-03",
+"hora": "20:45",
+"mandante": "Al Wasl",
+"visitante": "Shabab AlAhli",
+"gm": 2,
+"gv": 1,
+"estado": "FT",
+"estadio": "Zabeel Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Nicolas Gimenez",
+"minuto": 20,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Fabio De Lima",
+"minuto": 48,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Saeid Ezatolahi",
+"minuto": 79,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Bader Nasser Abaelaziz Mohammad",
+"minuto": 2,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Luka Milivojevic",
+"minuto": 43,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Rikelme Hernandes Rocha",
+"minuto": 52,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Fabio De Lima",
+"minuto": 53,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Siaka Sidibe",
+"minuto": 62,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Mohamed Ali",
+"minuto": 92,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 9,
+"sem_lado": []
+}
+},
+{
+"id": "7gxvfi4075l032f2ohblae6fo",
+"codigo": "d2a209c8-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 23,
+"data": "2025-05-04",
+"hora": "18:05",
+"mandante": "Al Wahda",
+"visitante": "Sharjah",
+"gm": 3,
+"gv": 0,
+"estado": "FT",
+"estadio": "Al Nahyan Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Facundo Daniel",
+"minuto": 28,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Jadsom Da Silva",
+"minuto": 34,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Brahima Diarra",
+"minuto": 87,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Mohammad Abdulbasit",
+"minuto": 37,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Shaheen Abdalla",
+"minuto": 86,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 9,
+"sem_lado": []
+}
+},
+{
+"id": "7ga8extnun0gnmem8yjo83ris",
+"codigo": "d2a209b8-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 23,
+"data": "2025-05-04",
+"hora": "20:45",
+"mandante": "Al Ain",
+"visitante": "Al Jazira",
+"gm": 1,
+"gv": 1,
+"estado": "FT",
+"estadio": "Hazza bin Zayed Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Nabil Fekir",
+"minuto": 46,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Soufian Rahimi",
+"minuto": 60,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Yahia Nader",
+"minuto": 50,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 7,
+"sem_lado": []
+}
+},
+{
+"id": "7gm0m779g97u51cmjn0kzcx78",
+"codigo": "d2a209cb-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 23,
+"data": "2025-05-05",
+"hora": "18:05",
+"mandante": "Al Bataeh",
+"visitante": "Bani Yas",
+"gm": 1,
+"gv": 0,
+"estado": "FT",
+"estadio": "Khalid Bin Mohammed Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Azizjon Ganiev",
+"minuto": 55,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Antonio Fialho",
+"minuto": 46,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Rashed Muhayer Alktebi",
+"minuto": 95,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 8,
+"sem_lado": []
+}
+},
+{
+"id": "7fxakxy46l2dqdcv4bxat395g",
+"codigo": "d2a209bc-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 23,
+"data": "2025-05-05",
+"hora": "20:45",
+"mandante": "Ajman",
+"visitante": "Al Orooba",
+"gm": 2,
+"gv": 3,
+"estado": "FT",
+"estadio": "Rashid bin Saeed Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Junior Flemmings",
+"minuto": 41,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Junior Flemmings",
+"minuto": 57,
+"tipo": "contra"
+},
+{
+"lado": "m",
+"jogador": "Junior Flemmings",
+"minuto": 65,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Héber",
+"minuto": 85,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "V. Solomon-Otabor",
+"minuto": 92,
+"tipo": "normal"
+}
+],
+"cartoes": [],
+"subs": 9,
+"sem_lado": []
+}
+},
+{
+"id": "48b4egd5u4xv62yq6e6yz9zbo",
+"codigo": "d2a209d3-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 24,
+"data": "2025-05-12",
+"hora": "18:10",
+"mandante": "Bani Yas",
+"visitante": "Khorfakkan",
+"gm": 3,
+"gv": 3,
+"estado": "FT",
+"estadio": "Bani Yas Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Youssoufou Niakate",
+"minuto": 12,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Kayque Soares Campos",
+"minuto": 16,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Youssoufou Niakate",
+"minuto": 38,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Lazar Markovic",
+"minuto": 58,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Cheickna Doumbia",
+"minuto": 60,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Tarik Tissoudali",
+"minuto": 98,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Khalaf Alhosani",
+"minuto": 21,
+"icone": "redCard.svg",
+"cor": "vermelho",
+"lado": "m"
+},
+{
+"jogador": "Abdulrahman Saleh",
+"minuto": 39,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Lazar Markovic",
+"minuto": 39,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Abdalla Ali Hassan",
+"minuto": 49,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Joao Victor Wesner",
+"minuto": 52,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Abdalla Ali Hassan",
+"minuto": 55,
+"icone": "yellowred.png",
+"cor": "vermelho",
+"lado": "v"
+},
+{
+"jogador": "O. Noureddine",
+"minuto": 82,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 8,
+"sem_lado": []
+}
+},
+{
+"id": "47v4s9qooy0ibfxo7q4bddrmc",
+"codigo": "d2a209da-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 24,
+"data": "2025-05-12",
+"hora": "18:10",
+"mandante": "Dibba Al-Hisn",
+"visitante": "Al Wahda",
+"gm": 0,
+"gv": 2,
+"estado": "FT",
+"estadio": "Saqr bin Mohammad al Qassimi Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Facundo Daniel",
+"minuto": 53,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Omar Khribin",
+"minuto": 90,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Lucas Pimenta",
+"minuto": 45,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Jadsom Da Silva",
+"minuto": 60,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Alioune Ndour",
+"minuto": 67,
+"icone": "redCard.svg",
+"cor": "vermelho",
+"lado": "m"
+},
+{
+"jogador": "Masoud Sulaiman Alhammadi",
+"minuto": 72,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 8,
+"sem_lado": []
+}
+},
+{
+"id": "48o1xyd4pwxmsh8e8zn9rnnkk",
+"codigo": "d2a209d8-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 24,
+"data": "2025-05-12",
+"hora": "21:00",
+"mandante": "Sharjah",
+"visitante": "Al Ain",
+"gm": 0,
+"gv": 3,
+"estado": "FT",
+"estadio": "Sharjah Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Soufian Rahimi",
+"minuto": 33,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Laba Kodjo",
+"minuto": 50,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Mohamed Awad Alla",
+"minuto": 92,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "M. Ben Alarbi",
+"minuto": 25,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Maro Katinic",
+"minuto": 48,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Maro Katinic",
+"minuto": 75,
+"icone": "yellowred.png",
+"cor": "vermelho",
+"lado": "m"
+},
+{
+"jogador": "Abdulkarim Trawri",
+"minuto": 75,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Guilherme Sucigan",
+"minuto": 85,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 10,
+"sem_lado": []
+}
+},
+{
+"id": "49dp2omevqxbzrrlkxl5gxmvo",
+"codigo": "d2a209d5-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 24,
+"data": "2025-05-13",
+"hora": "18:10",
+"mandante": "Al Jazira",
+"visitante": "Al Bataeh",
+"gm": 2,
+"gv": 0,
+"estado": "FT",
+"estadio": "Mohammad bin Zayed Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Jay Dee",
+"minuto": 5,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Ramon Mierez",
+"minuto": 49,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Mohammad Juma Eid",
+"minuto": 20,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Vinicius Mello",
+"minuto": 21,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Jay Dee",
+"minuto": 22,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Edilson Alberto",
+"minuto": 86,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 10,
+"sem_lado": []
+}
+},
+{
+"id": "490vm3u4d19f07pvhm6635us4",
+"codigo": "d2a209e4-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 24,
+"data": "2025-05-13",
+"hora": "18:10",
+"mandante": "Al Orooba",
+"visitante": "Al Wasl",
+"gm": 1,
+"gv": 2,
+"estado": "FT",
+"estadio": "Dibba Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Héber",
+"minuto": 32,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Fabio De Lima",
+"minuto": 36,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Siaka Sidibe",
+"minuto": 43,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Lucas Mezenga",
+"minuto": 62,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 10,
+"sem_lado": []
+}
+},
+{
+"id": "4a3j3e1hn0s7d7rahabyj5ez8",
+"codigo": "d2a209cf-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 24,
+"data": "2025-05-13",
+"hora": "21:00",
+"mandante": "Al Nasr",
+"visitante": "Shabab AlAhli",
+"gm": 1,
+"gv": 1,
+"estado": "FT",
+"estadio": "Al Maktoum Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Abdoulaye Toure",
+"minuto": 54,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Munas Dabbur",
+"minuto": 74,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Moussa Ndiaye",
+"minuto": 83,
+"icone": "redCard.svg",
+"cor": "vermelho",
+"lado": "m"
+},
+{
+"jogador": "Eid Khamis Eid",
+"minuto": 94,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 8,
+"sem_lado": []
+}
+},
+{
+"id": "49qhcb4ceohgfumt0zq8t9vro",
+"codigo": "d2a209d1-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 24,
+"data": "2025-05-13",
+"hora": "21:00",
+"mandante": "Ajman",
+"visitante": "Kalba",
+"gm": 2,
+"gv": 3,
+"estado": "FT",
+"estadio": "Rashid bin Saeed Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Mehdi Ghayedi",
+"minuto": 3,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Salim Rashid",
+"minuto": 17,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Mehdi Ghayedi",
+"minuto": 42,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Milos Kosanovic",
+"minuto": 59,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Milos Kosanovic",
+"minuto": 67,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Victor Henrique",
+"minuto": 6,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Bilal Yousif",
+"minuto": 35,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Salim Rashid",
+"minuto": 46,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Ismail Moumene",
+"minuto": 70,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Caio Eduardo Germano",
+"minuto": 80,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Mohamed Nasser",
+"minuto": 94,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 10,
+"sem_lado": []
+}
+},
+{
+"id": "3vmo9g7rmniemzodczce5tq1g",
+"codigo": "d2a209e8-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 25,
+"data": "2025-05-19",
+"hora": "18:10",
+"mandante": "Al Ain",
+"visitante": "Ajman",
+"gm": 0,
+"gv": 0,
+"estado": "FT",
+"estadio": "Hazza bin Zayed Stadium",
+"eventos": {
+"gols": [],
+"cartoes": [
+{
+"jogador": "Waleed Azaro",
+"minuto": 27,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Erik Jorgens",
+"minuto": 53,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Mohamed Nasser",
+"minuto": 64,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Yahia Nader",
+"minuto": 66,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Yongwoo Park",
+"minuto": 78,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Abdulla Saleh",
+"minuto": 79,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Lithierry Silva",
+"minuto": 91,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 8,
+"sem_lado": []
+}
+},
+{
+"id": "3w3rqoong8p8jtu8j0thf6ihg",
+"codigo": "d2a209f1-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 25,
+"data": "2025-05-19",
+"hora": "18:10",
+"mandante": "Kalba",
+"visitante": "Al Nasr",
+"gm": 2,
+"gv": 3,
+"estado": "FT",
+"estadio": "Kalba Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Samir Memisevic",
+"minuto": 3,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Mattheus De Andrade",
+"minuto": 13,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Haris Seferovic",
+"minuto": 46,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Daniel Bessa",
+"minuto": 48,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Ali Hassan Salmin",
+"minuto": 83,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Gustavo Alex",
+"minuto": 16,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Ali Hassan Salmin",
+"minuto": 36,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "S. Ghoddos",
+"minuto": 39,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Leroy Johan Fer",
+"minuto": 47,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Mattheus De Andrade",
+"minuto": 50,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Salim Rashid",
+"minuto": 59,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Samir Memisevic",
+"minuto": 85,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 9,
+"sem_lado": []
+}
+},
+{
+"id": "3wg76evq7bhvla246z0mv687o",
+"codigo": "d2a209ec-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 25,
+"data": "2025-05-19",
+"hora": "21:00",
+"mandante": "Al Wahda",
+"visitante": "Al Jazira",
+"gm": 2,
+"gv": 2,
+"estado": "FT",
+"estadio": "Al Nahyan Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "N. Chadli",
+"minuto": 4,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Mohammad Rasoul",
+"minuto": 39,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Ramon Mierez",
+"minuto": 54,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Omar Khribin",
+"minuto": 83,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Mamadou Coulibaly",
+"minuto": 2,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Bruno De Oliveira",
+"minuto": 44,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Mohammad Rasoul",
+"minuto": 52,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Ali Khaseif",
+"minuto": 55,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Mohamed Elneny",
+"minuto": 55,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Omar Khribin",
+"minuto": 69,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Sasa Ivkovic",
+"minuto": 75,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Hojimat Erkinov",
+"minuto": 93,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Ilyess Lagrimi",
+"minuto": 95,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Ramon Mierez",
+"minuto": 95,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 8,
+"sem_lado": []
+}
+},
+{
+"id": "3wtq8gez9zp721325arga7384",
+"codigo": "d2a209e6-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 25,
+"data": "2025-05-20",
+"hora": "18:10",
+"mandante": "Al Wasl",
+"visitante": "Bani Yas",
+"gm": 3,
+"gv": 1,
+"estado": "FT",
+"estadio": "Zabeel Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Joao Victor Wesner",
+"minuto": 12,
+"tipo": "contra"
+},
+{
+"lado": "m",
+"jogador": "Siaka Sidibe",
+"minuto": 52,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Lazar Markovic",
+"minuto": 60,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Joao Pedro",
+"minuto": 87,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Hasan Al Muharrami",
+"minuto": 28,
+"icone": "redCard.svg",
+"cor": "vermelho",
+"lado": "v"
+},
+{
+"jogador": "Suhail Ahmed Alnoobi",
+"minuto": 93,
+"icone": "redCard.svg",
+"cor": "vermelho",
+"lado": "v"
+},
+{
+"jogador": "Fawaz Awana Almesabi",
+"minuto": 93,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 8,
+"sem_lado": []
+}
+},
+{
+"id": "3xjilfxb09i16pj5us9f6m8es",
+"codigo": "d2a209ea-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 25,
+"data": "2025-05-20",
+"hora": "21:00",
+"mandante": "Shabab AlAhli",
+"visitante": "Dibba Al-Hisn",
+"gm": 3,
+"gv": 2,
+"estado": "FT",
+"estadio": "Rashid Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "B. Planić",
+"minuto": 5,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "H. Jouini",
+"minuto": 32,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Damián García",
+"minuto": 52,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "P. Kunde",
+"minuto": 65,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Sultan Adil",
+"minuto": 71,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Abdullah Khamis Juma",
+"minuto": 19,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "O. Haddadi",
+"minuto": 27,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "H. Jouini",
+"minuto": 42,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Mateus Henrique",
+"minuto": 59,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Kauan Santos",
+"minuto": 92,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "I. Elemiike",
+"minuto": 93,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 9,
+"sem_lado": [
+{
+"jogador": "S. Azmoun",
+"minuto": 42,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": null
+}
+]
+}
+},
+{
+"id": "3x7222ppopotts4q5f51tp1qs",
+"codigo": "d2a209f4-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 25,
+"data": "2025-05-20",
+"hora": "21:00",
+"mandante": "Al Orooba",
+"visitante": "Al Bataeh",
+"gm": 1,
+"gv": 3,
+"estado": "FT",
+"estadio": "Dibba Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "S. Jolacić",
+"minuto": 26,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Rafael Pereira",
+"minuto": 50,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Álvaro de Oliveira",
+"minuto": 75,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "A. Gʻaniyev",
+"minuto": 84,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Rafael Pereira",
+"minuto": 19,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "P. Boumal",
+"minuto": 44,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Ahmed Sulaiman",
+"minuto": 48,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Lucas Mezenga",
+"minuto": 59,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Álvaro de Oliveira",
+"minuto": 76,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 9,
+"sem_lado": [
+{
+"jogador": "Diney Borges",
+"minuto": 25,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": null
+}
+]
+}
+},
+{
+"id": "3xx5xzzz5ai72cu5f7chs5atw",
+"codigo": "d2a209ef-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 25,
+"data": "2025-05-22",
+"hora": "19:40",
+"mandante": "Khorfakkan",
+"visitante": "Sharjah",
+"gm": 2,
+"gv": 4,
+"estado": "FT",
+"estadio": "Saqr bin Mohammad al Qassimi Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Aylton Filipe",
+"minuto": 6,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Tarik Tissoudali",
+"minuto": 32,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Luan Pereira",
+"minuto": 54,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "M. Ben Alarbi",
+"minuto": 82,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Luan Pereira",
+"minuto": 85,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Ousmane Camara",
+"minuto": 97,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "KWON KYUNG",
+"minuto": 17,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Abdullah Al Karbi",
+"minuto": 27,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Caio Lucas",
+"minuto": 97,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 10,
+"sem_lado": []
+}
+},
+{
+"id": "ed8u02opoudv9nmx1xqjtiy38",
+"codigo": "d2a20a0c-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 26,
+"data": "2025-05-23",
+"hora": "19:45",
+"mandante": "Al Nasr",
+"visitante": "Al Ain",
+"gm": 0,
+"gv": 2,
+"estado": "FT",
+"estadio": "Al Maktoum Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Laba Kodjo",
+"minuto": 15,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Alejandro Romero",
+"minuto": 18,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Ahmed Abdalla Mohamad",
+"minuto": 42,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Rashed Omar",
+"minuto": 91,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Mateo Sanabria",
+"minuto": 92,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+}
+],
+"subs": 10,
+"sem_lado": []
+}
+},
+{
+"id": "edplcndpfchctvj2lw62evcb8",
+"codigo": "d2a20a0f-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 26,
+"data": "2025-05-24",
+"hora": "18:10",
+"mandante": "Dibba Al-Hisn",
+"visitante": "Al Orooba",
+"gm": 1,
+"gv": 2,
+"estado": "FT",
+"estadio": "Saqr bin Mohammad al Qassimi Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Héber",
+"minuto": 72,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Tiecoura Traore",
+"minuto": 78,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Joao Vitor",
+"minuto": 80,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Witiness Quembo",
+"minuto": 83,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Joao Vitor",
+"minuto": 95,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 10,
+"sem_lado": []
+}
+},
+{
+"id": "ee306r6wjs75y3a9gev054hec",
+"codigo": "d2a209f7-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 26,
+"data": "2025-05-24",
+"hora": "20:00",
+"mandante": "Bani Yas",
+"visitante": "Kalba",
+"gm": 2,
+"gv": 2,
+"estado": "FT",
+"estadio": "Bani Yas Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Mehdi Ghayedi",
+"minuto": 25,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Fawaz Awana Almesabi",
+"minuto": 55,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "B. Faye",
+"minuto": 68,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Shahriyar Moghanloo",
+"minuto": 75,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Lazar Markovic",
+"minuto": 6,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Mats Johan",
+"minuto": 24,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Shahriyar Moghanloo",
+"minuto": 83,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "B. Faye",
+"minuto": 94,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 7,
+"sem_lado": []
+}
+},
+{
+"id": "eetvnucs1wbhk0ctcw2gqwdg4",
+"codigo": "d2a20a05-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 26,
+"data": "2025-05-25",
+"hora": "18:10",
+"mandante": "Al Bataeh",
+"visitante": "Al Wahda",
+"gm": 1,
+"gv": 3,
+"estado": "FT",
+"estadio": "Khalid Bin Mohammed Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "v",
+"jogador": "Ahmad Noorollah",
+"minuto": 11,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Omar Khribin",
+"minuto": 21,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Alvaro De Oliveira",
+"minuto": 23,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Ahmad Noorollah",
+"minuto": 43,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Alvaro De Oliveira",
+"minuto": 38,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Ahmad Noorollah",
+"minuto": 53,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Azizjon Ganiev",
+"minuto": 56,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 8,
+"sem_lado": []
+}
+},
+{
+"id": "eegg75e5ochdnnposnjmmp5hw",
+"codigo": "d2a20a07-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 26,
+"data": "2025-05-25",
+"hora": "18:10",
+"mandante": "Sharjah",
+"visitante": "Al Wasl",
+"gm": 4,
+"gv": 1,
+"estado": "FT",
+"estadio": "Sharjah Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Caio Lucas",
+"minuto": 53,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Caio Lucas",
+"minuto": 56,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Luan Pereira",
+"minuto": 65,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Shaheen Abdalla",
+"minuto": 68,
+"tipo": "contra"
+},
+{
+"lado": "m",
+"jogador": "Ousmane Camara",
+"minuto": 83,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Marcus Vinicius",
+"minuto": 23,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Majed Hassan Ahmed",
+"minuto": 26,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Caio Lucas",
+"minuto": 43,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Aléxis Pérez",
+"minuto": 49,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Salem Al Azizi",
+"minuto": 51,
+"icone": "redCard.svg",
+"cor": "vermelho",
+"lado": "v"
+},
+{
+"jogador": "Soufiane Bouftini",
+"minuto": 74,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Adel Taarabt",
+"minuto": 86,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Fabio De Lima",
+"minuto": 91,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Mohammad Abdulbasit",
+"minuto": 91,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 10,
+"sem_lado": []
+}
+},
+{
+"id": "efl6e3gxgi3wniozm2q3kfnro",
+"codigo": "d2a20a03-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 26,
+"data": "2025-05-25",
+"hora": "20:00",
+"mandante": "Al Jazira",
+"visitante": "Shabab AlAhli",
+"gm": 1,
+"gv": 2,
+"estado": "FT",
+"estadio": "Mohammad bin Zayed Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Bruno De Oliveira",
+"minuto": 5,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Luka Milivojevic",
+"minuto": 54,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Munas Dabbur",
+"minuto": 62,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Nabil Fekir",
+"minuto": 22,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Bogdan Planic",
+"minuto": 22,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "v"
+},
+{
+"jogador": "Vinicius Mello",
+"minuto": 39,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Mohamed Elneny",
+"minuto": 42,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Richard Akonnor",
+"minuto": 52,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+}
+],
+"subs": 9,
+"sem_lado": []
+}
+},
+{
+"id": "ef7g6dwymu3i2wwj2vuo59b84",
+"codigo": "d2a20a0a-a330-11ef-a85d-06a3b37a59fe",
+"rodada": 26,
+"data": "2025-05-25",
+"hora": "20:00",
+"mandante": "Ajman",
+"visitante": "Khorfakkan",
+"gm": 4,
+"gv": 1,
+"estado": "FT",
+"estadio": "Rashid bin Saeed Stadium",
+"eventos": {
+"gols": [
+{
+"lado": "m",
+"jogador": "Waleed Azaro",
+"minuto": 47,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Aylton Filipe",
+"minuto": 51,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Ismail Moumene",
+"minuto": 72,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Ismail Moumene",
+"minuto": 75,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Junior Flemmings",
+"minuto": 79,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"jogador": "Abdulla Saleh",
+"minuto": 19,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Abdulla Al Balooshi",
+"minuto": 69,
+"icone": "yellowCard.svg",
+"cor": "amarelo",
+"lado": "m"
+},
+{
+"jogador": "Abdulrahman Rakan",
+"minuto": 90,
+"icone": "redCard.svg",
+"cor": "vermelho",
+"lado": "m"
+}
+],
+"subs": 10,
+"sem_lado": []
+}
+}
+]

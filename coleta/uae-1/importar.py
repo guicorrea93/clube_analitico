@@ -12,6 +12,14 @@ docs/coleta/uae-1.md.
 - Conferência: a tabela calculada dos jogos contra a da RSSSF; RSSSF x ogol nos placares.
 - Correções com a prova (revisão de 03/12/2026) em explicacoes.py: placar do ogol, jogo decidido fora de campo que a
   RSSSF não marca e a linha da tabela que muda com ele.
+- Site oficial da liga (uaeproleague.ae, 2008/09 em diante; pendências de fonte de 25/12/2026; baixar_uaepl.py): estádio
+  dos jogos de 2020/21 em diante (antes o site repete o estádio de hoje de cada clube), gols com autor e cartões de 2018/19 em diante e conferência de placares e datas (site()); o mando trocado do
+  ogol em 2008/09 e 2009/10 é corrigido com ele e a RSSSF (explicacoes.OGOL_MANDO); a data do ogol dá lugar à do site
+  quando a RSSSF dá a mesma (2008/09).
+- Transfermarkt, rodadas (baixar_tm_gols.py; 2010/11 a 2017/18): autores dos gols nos jogos ainda sem autor, quando somam
+  o placar lado a lado (autores_tm()).
+- 1998/99: a tabela da RSSSF dá 58 gols contra ao Sharjah e não soma (657 pró, 655 contra); os jogos dão 60
+  (explicacoes.TABELA_RSSSF).
 
 Uso: python coleta/uae-1/importar.py [fim ...]   (fim = ano em que a temporada termina)
 """
@@ -21,6 +29,7 @@ import csv
 import json
 import re
 import sys
+import unicodedata
 from collections import Counter, defaultdict
 from datetime import date
 from pathlib import Path
@@ -115,6 +124,13 @@ def edicao(of: dict) -> dict:
     liga_r = [j for j in rj if j["fase"] != "Desempate do título"]
     desempate = [j for j in rj if j["fase"] == "Desempate do título"]
     og = F.ogol(fim)
+    for j in og:   # mando trocado no ogol (OGOL_MANDO, com a prova do site oficial e da RSSSF)
+        cor = E.OGOL_MANDO.get((fim, int(j["fonte_id"].split(":")[1])))
+        if cor:
+            antes = f"{j['mandante']} {j['gm']}-{j['gv']} {j['visitante']}" + (f" em {j['data']}" if cor.get("data") else "")
+            j.update(mandante=cor["mandante"], visitante=cor["visitante"], gm=cor["gm"], gv=cor["gv"], data=cor.get("data", j["data"]))
+            j["obs"].append(f"mando corrigido (o ogol dá {antes}): {cor['motivo']}")
+            r["obs"].append(f"{j['mandante']} x {j['visitante']}: mando corrigido (o ogol dá {antes})")
     n = len({x["clube"] for x in tabs[0]}) if tabs else 0
     esperados = {1974: 3, 1998: 146, 1999: 198, 2004: 80}.get(fim, n * (n - 1) if n else None)   # 1973/74: triangular
     r["esperados"] = esperados
@@ -218,6 +234,11 @@ def edicao(of: dict) -> dict:
         for fonte, qtd in trocadas.items():
             r["obs"].append(f"{qtd} data(s) do {fonte} no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da "
                             "rodada seguinte)")
+    # site oficial da liga (uaeproleague.ae, 2008/09 em diante; pendências de fonte de 25/12/2026): estádio de cada jogo,
+    # gols e cartões da linha do tempo (2018/19 em diante) e conferência de placares e datas
+    if r["fonte_jogos"] == "ogol":
+        site(fim, liga, liga_r, r)
+        autores_tm(fim, liga, r)
     # placares RSSSF x ogol
     if r["fonte_jogos"] == "ogol" and liga_r:
         idx = {(x["mandante"], x["visitante"]): x for x in liga_r}
@@ -267,6 +288,166 @@ def edicao(of: dict) -> dict:
     r["jogos"] = jogos
     r["formato"] = formato(fim, n, r)
     return r
+
+
+def _dias(a: str, b: str) -> int:
+    return abs((date.fromisoformat(a) - date.fromisoformat(b)).days)
+
+
+def _minuto(m: int | None) -> tuple[int | None, int | None]:
+    return (90, m - 90) if m is not None and m > 90 else (m, None)
+
+
+# O site dá o estádio de cada jogo só de 2020/21 em diante: até 2019/20 cada clube tem um estádio só em todos os jogos da
+# temporada, o de hoje (o Al-Ain no Hazza bin Zayed já em 2008/09; o estádio foi inaugurado em 2014). Antes, sem estádio.
+ESTADIO_DESDE = 2021
+
+
+def site(fim: int, liga: list[dict], liga_r: list[dict], r: dict) -> None:
+    """Site oficial da liga (fontes.uaepl): estádio dos jogos que ele tem (mesmo mando, data a até 3 dias; de 2020/21 em
+    diante, ESTADIO_DESDE); gols com autor
+    quando a linha do tempo soma o placar do pacote e o do site; cartões quando todos têm o clube (pela lista de jogadores
+    da página); conferência de placares e datas. O placar não muda por ele (a diferença vai para o relatório); a data do
+    ogol muda só quando o site e a RSSSF dão a mesma outra data (duas fontes contra o ogol)."""
+    sj = F.uaepl(fim)
+    if not sj:
+        return
+    por_rsssf = {(x["mandante"], x["visitante"]): x for x in liga_r if x["data"]}
+    por_par = defaultdict(list)
+    for s in sj:
+        por_par[(s["mandante"], s["visitante"])].append(s)
+    usados, ok, dif, datas = set(), 0, 0, Counter()
+    n_est = n_tl = n_gols = n_cart = 0
+    for j in liga:
+        if not j["data"]:
+            continue
+        cands = [s for s in por_par.get((j["mandante"], j["visitante"]), []) if id(s) not in usados]
+        s = min(cands, key=lambda s: (_dias(s["data"], j["data"]), s["rodada"] != j["rodada"],
+                                      (s["gm"], s["gv"]) != (j["gm"], j["gv"]))) if cands else None
+        if s is not None and _dias(s["data"], j["data"]) > 3 and (s["rodada"], s["gm"], s["gv"]) != (j["rodada"], j["gm"], j["gv"]):
+            s = None   # longe da data: só vale com a mesma rodada e o mesmo placar (data errada no site)
+        motivo = E.SITE_DIFERENTE.get((fim, j["mandante"], j["visitante"]))
+        txt = f"{j['data']} {j['mandante']} {j['gm']}-{j['gv']} {j['visitante']}"
+        if s is None:
+            inv = [x for x in por_par.get((j["visitante"], j["mandante"]), []) if _dias(x["data"], j["data"]) <= 3]
+            dif += 1
+            r["difs"].append(f"{txt} (site oficial: {'mando trocado' if inv else 'sem o jogo nessa data'}"
+                             + (f"; {motivo}" if motivo else "") + ")")
+            continue
+        usados.add(id(s))
+        if s["estadio"] and fim >= ESTADIO_DESDE:
+            j["estadio"] = s["estadio"]
+            n_est += 1
+        campo = tuple(j["campo"]) if j.get("awd") and j.get("campo") else None
+        if (s["gm"], s["gv"]) in ((j["gm"], j["gv"]), campo):
+            ok += 1
+        else:
+            dif += 1
+            r["difs"].append(f"{txt} (site oficial {s['gm']}-{s['gv']}" + (f"; {motivo}" if motivo else "") + ")")
+        d = _dias(s["data"], j["data"])
+        x_r = por_rsssf.get((j["mandante"], j["visitante"]))
+        if (d and j["fonte"] == "ogol" and x_r and x_r["data"] == s["data"]
+                and not any(o.startswith("data do transfermarkt") for o in j["obs"])):
+            # o site e a RSSSF dão a mesma data e o ogol outra (o dia seguinte nos jogos da noite, 2008/09 e 2009/10,
+            # anos sem o transfermarkt; ou a rodada inteira 2 ou 3 dias depois, 2008/09)
+            j["obs"].append(f"data do site oficial e da RSSSF (o ogol dá {j['data']})")
+            j["data"] = s["data"]
+            datas["trocadas"] += 1
+            d = 0
+        datas["iguais" if d == 0 else "a 1 dia" if d == 1 else "a 2 ou 3 dias"] += 1
+        if d > 1:
+            r["difs"].append(f"{txt}: data do site oficial {s['data']}" + (f" ({motivo})" if motivo else ""))
+        if s["gols"] is None:   # página sem linha do tempo
+            continue
+        n_tl += 1
+        sem_gol = [x for x in s["sem_lado"] if "tipo" in x or "Goal" in x.get("texto", "")]
+        lados = (sum(1 for g in s["gols"] if g["clube"] == j["mandante"]), sum(1 for g in s["gols"] if g["clube"] == j["visitante"]))
+        if not sem_gol and lados == (j["gm"], j["gv"]) == (s["gm"], s["gv"]):
+            j["gols"] = [{"clube": g["clube"], "jogador": g["jogador"], "minuto": _minuto(g["minuto"])[0],
+                          "acrescimo": _minuto(g["minuto"])[1], "tipo": g["tipo"], "fonte": "site oficial"} for g in s["gols"]]
+            n_gols += 1
+        if not [x for x in s["sem_lado"] if "cor" in x]:
+            j["cartoes"] = [{"clube": c["clube"], "jogador": c["jogador"], "minuto": _minuto(c["minuto"])[0],
+                             "acrescimo": _minuto(c["minuto"])[1], "cor": c["cor"], "fonte": "site oficial"} for c in s["cartoes"]]
+            n_cart += 1
+    r["conf"]["site oficial"] = (ok, dif)
+    r["obs"].append(f"site oficial (uaeproleague.ae): estádio em {n_est} jogos"
+                    + ("" if fim >= ESTADIO_DESDE else " (antes de 2020/21 o site repete o estádio de cada clube em todos os "
+                       "jogos dele: fica sem)") + "; datas iguais às do pacote em "
+                    f"{datas['iguais'] - datas['trocadas']}, a 1 dia em {datas['a 1 dia']} e a 2 ou 3 dias em "
+                    f"{datas['a 2 ou 3 dias']} (o pacote fica com as suas)"
+                    + (f"; {datas['trocadas']} data(s) do ogol trocadas pela do site, igual à da RSSSF" if datas["trocadas"] else ""))
+    if n_tl:
+        r["obs"].append(f"site oficial: linha do tempo em {n_tl} jogos; gols com autor em {n_gols} (onde a soma fecha com o "
+                        f"placar) e cartões em {n_cart} (onde todos têm o clube)")
+
+
+TIPO_TM = {"Goal": "normal", "Penalty goal": "penalti", "Own goal": "contra", "Own-goal": "contra"}
+
+
+def autores_tm(fim: int, liga: list[dict], r: dict) -> None:
+    """Autores dos gols das rodadas do transfermarkt (baixar_tm_gols.py; 2010/11 a 2017/18) nos jogos ainda sem autor.
+    Os nomes do transfermarkt são ligados aos do pacote por votos (mesmo placar, data a até 1 dia); o jogo é o mesmo par
+    mandante x visitante (uma vez só na página) com o mesmo placar. O lado de cada gol vem do placar depois do gol (vale
+    também para o gol contra), e só entra o jogo em que os gols somam o placar, lado a lado."""
+    arq = DADOS / "transfermarkt" / f"gols_{fim - 1}.json"
+    if not arq.exists():
+        return
+    tm = [t for t in json.loads(arq.read_text(encoding="utf-8")) if t["data"]]
+    votos = defaultdict(Counter)
+    for t in tm:
+        for j in liga:
+            if j["data"] and (t["gm"], t["gv"]) == (j["gm"], j["gv"]) and _dias(t["data"], j["data"]) <= 1:
+                votos[t["m"]][j["mandante"]] += 1
+                votos[t["v"]][j["visitante"]] += 1
+    mapa = {k: v.most_common(1)[0][0] for k, v in votos.items() if v.most_common(1)[0][1] >= 3}
+    por_par = defaultdict(list)
+    for t in tm:
+        por_par[(mapa.get(t["m"]), mapa.get(t["v"]))].append(t)
+    n = sem_par = nao_soma = 0
+    for j in liga:
+        if j["gols"] or j.get("awd"):
+            continue
+        ts = por_par.get((j["mandante"], j["visitante"]), [])
+        if len(ts) != 1 or (ts[0]["gm"], ts[0]["gv"]) != (j["gm"], j["gv"]):
+            sem_par += 1
+            continue
+        gols, antes = [], (0, 0)
+        for l in ts[0]["lances"]:
+            if not l["placar"]:
+                continue
+            depois = tuple(l["placar"])
+            lado = 0 if depois == (antes[0] + 1, antes[1]) else 1 if depois == (antes[0], antes[1] + 1) else None
+            antes = depois
+            if lado is None or l["tipo"] not in TIPO_TM or not l["jogador"]:
+                gols = None
+                break
+            mi, ac = l["minuto"], l["acrescimo"]
+            if mi == 0:   # "0'": minuto desconhecido no transfermarkt
+                mi, ac = None, None
+            if mi is not None and mi > 90 and ac is None:
+                mi, ac = 90, mi - 90
+            gols.append({"clube": (j["mandante"], j["visitante"])[lado], "jogador": l["jogador"], "minuto": mi, "acrescimo": ac,
+                         "tipo": TIPO_TM[l["tipo"]], "fonte": "transfermarkt"})
+        if gols is None or antes != (j["gm"], j["gv"]) or len(gols) != j["gm"] + j["gv"]:
+            nao_soma += 1
+            continue
+        j["gols"] = gols
+        n += 1
+    r["obs"].append(f"transfermarkt (rodadas): autores dos gols em {n} jogos" +
+                    (f"; {sem_par} sem o jogo ou com outro placar" if sem_par else "") +
+                    (f"; {nao_soma} em que os gols não somam o placar" if nao_soma else ""))
+
+
+def _mesmo_jogador(a: str, b: str) -> bool:
+    """O mesmo nome com grafias do transfermarkt, do site e da Wikipédia ("Sebastián Tagliabué" = "S. Tagliabúe";
+    "Kodjo Laba" = "Laba Kodjo"): os sobrenomes sem acento."""
+    def palavras(x: str) -> set[str]:
+        x = unicodedata.normalize("NFKD", x).encode("ascii", "ignore").decode().lower()
+        return {w for w in re.findall(r"[a-z]{3,}", x)}
+    pa, pb = palavras(a), palavras(b)
+    comuns = {"ali", "mohammed", "mohamed", "mohammad", "ahmed", "omar", "khalid", "abdullah", "saeed", "salem"}
+    return bool((pa & pb) - comuns) and (pa <= pb or pb <= pa or max(len(pa), len(pb)) <= 2)
 
 
 def autores(j: dict) -> tuple[list[dict], str]:
@@ -364,7 +545,7 @@ def main() -> None:
     PACOTE.mkdir(parents=True, exist_ok=True)
     so = {int(a) for a in sys.argv[1:]}
     res = [edicao(o) for o in lista() if not so or o["fim"] in so]
-    ed_l, fa_l, pa_l, go_l, cf_l, pu_l, ar_l, co_l = [], [], [], [], [], [], [], []
+    ed_l, fa_l, pa_l, go_l, cf_l, pu_l, ar_l, co_l, ca_l = [], [], [], [], [], [], [], [], []
     usados, nomes_fonte = set(), defaultdict(lambda: defaultdict(set))
     for r in res:
         of, fim, tp = r["of"], r["fim"], r["of"]["temporada"]
@@ -383,7 +564,8 @@ def main() -> None:
                          "criterio": "pontos, saldo de gols, gols pró" if tipo != "mata_mata" else
                                      "gols no agregado, pênaltis" if serie == "ida_volta" else "prorrogação e pênaltis"})
         gols_ed = autores_ed = 0
-        jogos = sorted(r["jogos"], key=lambda j: (ORDEM_FASE[j["fase"]], j["data"] or "", j.get("rodada") or 0))
+        jogos = sorted(r["jogos"], key=lambda j: (ORDEM_FASE[j["fase"]], j["data"] or j.get("data_ordem") or "",
+                                                  j.get("rodada") or 0))
         for k, j in enumerate(jogos, 1):
             pid = f"{fim}-{k:04d}"
             obs = list(j["obs"])
@@ -397,7 +579,8 @@ def main() -> None:
             pa_l.append({"id": pid, "temporada": tp, "fase": j["fase"], "grupo": j["grupo"], "rodada": j["rodada"], "data": j["data"],
                          "hora": None, "mandante": j["mandante"], "visitante": j["visitante"], "gols_mandante": j["gm"],
                          "gols_visitante": j["gv"], "penaltis_mandante": j["pm"], "penaltis_visitante": j["pv"],
-                         "resultado_especial": "awd" if j.get("awd") else "", "estadio": None, "cidade": "", "publico": None,
+                         "resultado_especial": "awd" if j.get("awd") else "", "estadio": j.get("estadio"), "cidade": "",
+                         "publico": None,
                          "fonte": j["fonte"], "fonte_id": j["fonte_id"], "gols_texto": j.get("gols_texto", ""),
                          "observacao": "; ".join(obs)})
             usados |= {j["mandante"], j["visitante"]}
@@ -405,6 +588,8 @@ def main() -> None:
             for g in j["gols"]:
                 go_l.append(dict(g, partida_id=pid))
                 autores_ed += 1
+            for c in j["cartoes"]:
+                ca_l.append(dict(c, partida_id=pid))
         for c in r["clf"]:
             cf_l.append(dict(c, temporada=tp))
             usados.add(c["clube"])
@@ -424,6 +609,14 @@ def main() -> None:
                     if sum(c.values()) == topo:
                         ar_l.append({"temporada": tp, "jogador": p_, "clube": c.most_common(1)[0][0], "gols": topo,
                                      "fonte": f"soma dos gols com autor ({autores_ed} de {gols_ed})"})
+                wk = E.ARTILHEIRO_WIKI.get(fim)
+                meus = [p_ for p_, c in por.items() if sum(c.values()) == topo]
+                if wk and (wk[1] != topo or not any(_mesmo_jogador(wk[0], p_) for p_ in meus)):
+                    msg = (f"artilheiro: a soma dos gols com autor dá {topo} a {' e '.join(meus)}; a ficha da Wikipédia en dá "
+                           f"{wk[0]}, {wk[1]}" + (f" (a soma dá {sum(por[x].values())} a ele)" if (x := next(
+                               (p_ for p_ in por if _mesmo_jogador(wk[0], p_)), None)) and x not in meus else ""))
+                    r["obs"].append(msg)
+                    ed_l[-1]["observacao"] = "; ".join(o for o in (ed_l[-1]["observacao"], msg) if o)
         co_l.append({"temporada": tp, "jogos": len(jogos), "jogos_esperados": (r["esperados"] or "") if r["jogos"] else "",
                      "tabelas_conferidas": 1 if any(True for _ in r["pub"]) and r["jogos"] and fim not in (2004,) else 0,
                      "tabelas_divergentes": 1 if any(d.startswith("tabela") for d in r["difs"]) else 0, "gols": gols_ed,
@@ -460,7 +653,7 @@ def main() -> None:
                           "gols_visitante", "penaltis_mandante", "penaltis_visitante", "resultado_especial", "estadio", "cidade",
                           "publico", "fonte", "fonte_id", "gols_texto", "observacao"], pa_l)
     escrever("gols", ["partida_id", "clube", "jogador", "minuto", "acrescimo", "tipo", "fonte"], go_l)
-    escrever("cartoes", ["partida_id", "clube", "jogador", "minuto", "acrescimo", "cor", "fonte"], [])
+    escrever("cartoes", ["partida_id", "clube", "jogador", "minuto", "acrescimo", "cor", "fonte"], ca_l)
     escrever("classificacao_final", ["temporada", "posicao", "clube", "jogos", "vitorias", "empates", "derrotas", "gols_pro",
                                      "gols_contra", "pontos", "ajuste_pontos", "situacao", "fonte", "observacao"], cf_l)
     escrever("classificacao_rodada", ["temporada", "rodada", "clube", "posicao", "pontos", "jogos", "vitorias", "empates",
@@ -470,7 +663,7 @@ def main() -> None:
     escrever("artilheiros", ["temporada", "jogador", "clube", "gols", "fonte"], ar_l)
     escrever("conferencia", ["temporada", "jogos", "jogos_esperados", "tabelas_conferidas", "tabelas_divergentes", "gols",
                              "gols_com_autor", "observacao"], co_l)
-    print(f"{len(ed_l)} edições, {len(pa_l)} jogos, {len(go_l)} gols com autor, {len(cl_l)} clubes")
+    print(f"{len(ed_l)} edições, {len(pa_l)} jogos, {len(go_l)} gols com autor, {len(ca_l)} cartões, {len(cl_l)} clubes")
     for r in res:
         print(r["of"]["temporada"], "|", r["fonte_jogos"], "| jogos", len(r["jogos"]), "esp", r["esperados"], "| pv", r["pv"],
               "| conf", r["conf"], "| difs", len(r["difs"]), r["difs"][:2], "|", "; ".join(r["obs"])[:90])
