@@ -218,7 +218,7 @@ python -X utf8 futebol/montar_inventario.py
 ```
 
 Ele gera uma página por confederação (`docs/inventario/inventario-<confederação>.html`: `inventario-mundo.html`,
-`inventario-conmebol.html`, `inventario-uefa.html`...) e o índice `docs/inventario/inventario.html`, com os totais de cada
+`inventario-conmebol.html`, `inventario-uefa.html`, `inventario-ofc.html`...) e o índice `docs/inventario/inventario.html`, com os totais de cada
 confederação e o link da página dela (divisão feita em 24/12/2026, quando a página única chegou a 4,2 MB). O que já existe
 e deve ser mantido em cada página:
 - os totais (partes contadas à parte);
@@ -306,6 +306,25 @@ contas e acusa erro de JavaScript e rolagem lateral.
 
 ## 7. Onde parou
 
+**Etapa 3 (Oceania): feita em 25/12/2026.** A revisão das dúvidas ainda não foi feita.
+- Frentes (workflow `docs/inventario/workflow-ofc.js`, 7 buscas e 1 conferência): as continentais da OFC, Nova Zelândia,
+  Ilhas Salomão e Papua-Nova Guiné, Fiji, Nova Caledônia e Taiti, Vanuatu, Ilhas Cook e Samoa, Samoa Americana, Tonga,
+  Tuvalu e Kiribati (13 países, pelo ranking da FIFA da seção 3 de `coleta/comum-oceania/COMECE-AQUI.md`).
+- Regras próprias da Oceania: quase tudo é amador, e a liga nacional, as divisões de acesso, as ligas de ilha ou de
+  distrito que alimentam o nacional e as copas da federação entram mesmo amadoras; a Austrália é da AFC desde 2006 e fica com
+  a etapa da Ásia (também a NSL e a A-League, onde jogam clubes neozelandeses); os nomes vão sem o patrocinador.
+- 7 arquivos: `ofc`, `nzl`, `sol-png`, `fij`, `ncl-tah`, `van-cok-sam` e `asa-tga-tuv-kir` (238 linhas). Por país
+  (competições / partes): OFC 6/0 (e uma linha MUNDO, a Coupe des clubs champions de l'Outre-Mer), Nova Zelândia 73/6,
+  Ilhas Salomão 7/1, Fiji 33/0, Nova Caledônia 24/1, Taiti 15/0, Vanuatu 20/0, Papua-Nova Guiné 18/0, Ilhas Cook 6/0,
+  Samoa 6/0, Samoa Americana 3/0, Tonga 8/0, Tuvalu 7/0, Kiribati 3/0.
+- Os 31 pacotes da coleta da Oceania ganharam o slug (os de copa e alguns de 1ª e 2ª à mão, em `SLUGS`).
+- Total do inventário: 2.987 linhas, com 2.757 competições e 230 partes. Página da OFC: 0,6 MB.
+- Decisões da junção, a conferência e as dúvidas das frentes (127, mais 3 partes de confiança média) em `duvidas.md`,
+  "Etapa 3, Oceania".
+
+**Próximo passo:** a revisão das dúvidas da Oceania (revisor e aplicador por frente, como na Europa); depois a etapa 4,
+**CONCACAF**, com o mesmo desenho.
+
 **Etapa 2 (Europa), bloco 5: feito em 24/12/2026.** No GitHub: 9ae21cd6e. A revisão das dúvidas está descrita abaixo. **Com ele, a UEFA está
 completa na 1ª passada:** 1.594 competições e 81 partes, em 60 códigos de país (55 federações de hoje e YUG, URS, TCH, GDR,
 SAA).
@@ -319,14 +338,11 @@ SAA).
 - Total do inventário: 2.756 linhas, com 2.534 competições e 222 partes. Páginas: UEFA 4,2 MB (perto do limite de 5 MB:
   se crescer na revisão, dividir a UEFA em duas páginas), CONMEBOL 2,1 MB.
 - Decisões da junção e as 98 dúvidas em `duvidas.md`, "Etapa 2, Europa, bloco 5".
-- **Revisão das dúvidas (24/12, revisor e aplicador por frente):** decisões em `europa-bloco5-decisoes.md`, resumo em
+- **Revisão das dúvidas (24/12, revisor e aplicador por frente; no GitHub: 671bc59a2):** decisões em `europa-bloco5-decisoes.md`, resumo em
   `duvidas.md`, "Revisão das dúvidas do bloco 5": total 2.527 competições e 222 partes; UEFA com 1.587 competições e 81
   partes, página de 4,3 MB. **A Europa está fechada** (os 5 blocos e as 5 revisões); só restam as abertas sem fonte. A conferência não
   achou repetidas; os campeonatos antigos da Estônia e da Lituânia viraram partes, e saíram uma liga amadora lituana e uma
   copa de caridade de Belfast.
-
-**Próximo passo:** a etapa 3, **Oceania** (ordem nova do Guilherme, 24/12), com o mesmo desenho: frentes por país na ordem
-do ranking, conferência, junção, revisão das dúvidas. A página da OFC vai ser `inventario-ofc.html`.
 
 **Etapa 2 (Europa), bloco 4: feito em 24/12/2026.** No GitHub: f9e3e02fc. A revisão das dúvidas está descrita abaixo.
 - Frentes (workflow `docs/inventario/workflow-europa-bloco4.js`): Sérvia e Iugoslávia, Rússia e URSS, Islândia e Irlanda,

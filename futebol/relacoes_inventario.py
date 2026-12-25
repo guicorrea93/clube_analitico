@@ -19,7 +19,23 @@ SLUGS = {"BRA": {("", "Campeonato Brasileiro Série A"): "bra-serie-a", ("", "Ca
          "PAR": {("", "Copa Paraguay"): "par-copa"},
          "URU": {("", "Copa AUF Uruguay"): "uru-copa"},
          "VEN": {("", "Copa Venezuela"): "ven-copa"},
-         "BOL": {("", "Copa Bolivia (Ascenso)"): "bol-3"}}
+         "BOL": {("", "Copa Bolivia (Ascenso)"): "bol-3"},
+         # Oceania: as copas, as 2ªs que não são liga nacional e as 1ªs em que o pacote é outra linha
+         "NZL": {("", "Chatham Cup"): "nzl-copa", ("", "Northern League"): "nzl-2"},
+         "SOL": {("", "Knockout Championship"): "sol-copa"},
+         "FIJ": {("", "Fiji FA Cup Tournament"): "fij-copa"},
+         "NCL": {("", "Coupe de Calédonie"): "ncl-copa"},
+         "TAH": {("", "Coupe de Polynésie"): "tah-copa"},
+         # o pacote png-1 é a NSL / Premier Soccer League desde 2006, não o National Club Championship
+         "PNG": {("", "Papua New Guinea Premier Soccer League"): "png-1"},
+         "VAN": {("PVL", "Port Vila Football League"): "van-2"},
+         "COK": {("", "Cook Islands Cup"): "cok-copa"},
+         "SAM": {("", "Samoa Cup"): "sam-copa"},
+         "ASA": {("", "FFAS President's Cup"): "asa-copa"},
+         "TGA": {("", "Tonga Cup"): "tga-copa"},
+         "TUV": {("", "Independence Cup"): "tuv-copa"},
+         # o pacote kir-1 é o Te Runga (seleções de ilha, desde 1984); a KIFF Pro League (2026) fica sem slug
+         "KIR": {("", "Te Runga"): "kir-1"}}
 
 # repetidas: (escopo da que sai, nome da que sai) -> (UF, nome da que fica, nota para a observação da que fica)
 REPETIDAS = {"BRA": {
@@ -438,6 +454,36 @@ PARTES = {"BRA": [
      "Grupo regional da apygarda de Klaipėda no campeonato lituano (1924-1930): o campeão ia ao torneio final do título.", False, ""),
     ("SA", "Šiaulių apygardos pirmenybės", "Lietuvos futbolo pirmenybės",
      "Grupo regional da apygarda de Šiauliai no campeonato lituano (1925-1930): o campeão ia ao torneio final do título.", False, ""),
+],
+    # Oceania (etapa 3, 25/12/2026): as formas antigas do campeonato neozelandês, que a NZF conta numa lista só de campeões
+    "NZL": [
+    ("", "National Soccer League", "New Zealand National League",
+     "Campeonato nacional de 1970 a 1992; a NZF põe os campeões numa lista só com os da National League, sem unificação "
+     "formal, e o pacote nzl-1 já tem essas edições.", True),
+    ("", "Superclub League", "New Zealand National League",
+     "Campeonato nacional de 1993 a 1995 (campeão pelo mata-mata), na lista única de campeões da NZF; edições do pacote nzl-1.",
+     True),
+    ("", "National Summer Soccer League", "New Zealand National League",
+     "Campeonato nacional de verão de 1996 a 1997-98, na lista única de campeões da NZF; edições do pacote nzl-1.", True),
+    ("", "New Zealand Island Soccer Leagues", "New Zealand National League",
+     "Campeonato nacional de 1999 (as ligas das duas ilhas como grupos, mais a final), na lista única de campeões da NZF; "
+     "edição do pacote nzl-1.", True),
+    ("", "National Club Championship", "New Zealand National League",
+     "Campeonato nacional de 2000 a 2003 (também chamado National Soccer League), na lista única de campeões da NZF; "
+     "edições do pacote nzl-1.", True),
+    ("", "New Zealand Football Championship", "New Zealand National League",
+     "Campeonato nacional de franquias de 2004-05 a 2020-21 (campeão pela Grand Final), na lista única de campeões da NZF; "
+     "edições do pacote nzl-1.", True),
+],
+    "SOL": [
+    ("", "Solomon Islands National Club Championship", "Solomon Islands S-League",
+     "Campeonato nacional de 2000 a 2009-10, antes da S-League; a RSSSF dá uma lista só de campeões nacionais e o pacote "
+     "sol-1 junta as duas (decisão do Guilherme de 25/11/2026).", True),
+],
+    "NCL": [
+    ("", "Division d'Honneur de Grande Terre", "Super Ligue",
+     "1ª fase do campeonato da Nova Caledônia de 2002 a 2011: os primeiros iam ao playoff do título com o campeão das ilhas "
+     "(formato da ncl-1, decisão do Guilherme de 24/11/2026); no pacote ncl-1 é fase das edições.", True),
 ],
 }
 

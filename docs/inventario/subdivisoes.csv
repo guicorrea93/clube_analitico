@@ -527,3 +527,73 @@ WAL;GWE;Associação do Condado de Gwent (Gwent County FA);área
 WAL;NEW;Associação do Nordeste de Gales (North East Wales FA);área
 WAL;WWA;Associação do Oeste de Gales (West Wales FA);área
 WAL;SWA;Associação do Sul de Gales (South Wales FA, antes South Wales and Monmouthshire FA);área
+NZL;NRF;Northern (federação do Norte: Auckland e Northland);federação
+NZL;WBP;WaiBOP (federação de Waikato e Bay of Plenty);federação
+NZL;CAP;Capital (federação de Wellington, Hutt, Kapiti e Wairarapa);federação
+NZL;CEN;Central (federação de Manawatu, Whanganui, Taranaki, Hawke's Bay e Gisborne);federação
+NZL;MAI;Mainland (federação de Canterbury e, até 2021, Nelson e Marlborough);federação
+NZL;SOU;Southern (federação de Otago e Southland);federação
+NZL;AUK;Auckland;associação provincial
+NZL;NTL;Northland;associação provincial
+NZL;WKO;Waikato;associação provincial
+NZL;BOP;Bay of Plenty;associação provincial
+NZL;GIS;Gisborne (Poverty Bay);associação provincial
+NZL;HKB;Hawke's Bay;associação provincial
+NZL;TKI;Taranaki;associação provincial
+NZL;MWT;Manawatu;associação provincial
+NZL;WGI;Whanganui;associação provincial
+NZL;WGN;Wellington;associação provincial
+NZL;WRP;Wairarapa;associação provincial
+NZL;NSN;Nelson;associação provincial
+NZL;MBH;Marlborough;associação provincial
+NZL;CAN;Canterbury;associação provincial
+NZL;SCA;South Canterbury;associação provincial
+NZL;OTA;Otago;associação provincial
+NZL;STL;Southland;associação provincial
+NZL;WTC;West Coast;associação provincial
+NZL;BUL;Buller;associação provincial
+NZL;FRN;Franklin;associação provincial
+SOL;CT;Honiara;cidade
+PNG;NCD;Port Moresby;cidade
+PNG;LAE;Lae;cidade
+PNG;LAHI;Lahi (associação de clubes de Lae);associação
+PNG;GKA;Goroka;cidade
+PNG;HGU;Mount Hagen;cidade
+PNG;KIM;Kimbe;cidade
+PNG;MAG;Madang;cidade
+PNG;WAU;Wau e Bulolo;cidade
+PNG;WBG;Wabag;cidade
+PNG;EBR;Nova Bretanha Oriental;província
+PNG;MRL;Manus;província
+PNG;NSB;Bougainville;província
+FIJ;BA;Ba;distrito
+FIJ;LBS;Labasa;distrito
+FIJ;LEV;Levuka (Ovalau);distrito
+FIJ;LTK;Lautoka;distrito
+FIJ;NAD;Nadi;distrito
+FIJ;NAS;Nasinu;distrito
+FIJ;NAV;Navua;distrito
+FIJ;NDG;Nadogo;distrito
+FIJ;NDR;Nadroga;distrito
+FIJ;RWA;Rewa;distrito
+FIJ;SQQ;Seaqaqa;distrito
+FIJ;SUV;Suva;distrito
+FIJ;SVS;Savusavu;distrito
+FIJ;TAV;Tavua;distrito
+FIJ;TNS;Tailevu Naitasiri;distrito
+NCL;NOR;Província Norte;província
+NCL;SUD;Província Sul;província
+NCL;ILE;Ilhas Loyauté;província
+NCL;LIF;Lifou;ilha
+NCL;MAR;Maré;ilha
+NCL;OUV;Ouvéa;ilha
+NCL;NOU;Nouméa;cidade
+TAH;MOO;Mooréa;ilha
+VAN;PVL;Port Vila;cidade
+VAN;LUG;Luganville;cidade
+VAN;SEE;Shefa (sem Port Vila);província
+VAN;SAM;Sanma (sem Luganville);província
+VAN;MAP;Malampa;província
+VAN;PAM;Penama;província
+VAN;TAE;Tafea;província
+VAN;TOB;Torba;província
