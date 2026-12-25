@@ -27,7 +27,8 @@ participantes de 2005/06 (stmartin06) dá a cidade de cada clube:
   A.R.C. (Antillian Racing Club, fundado em abril de 1970, "continued to play in the league of Saint Martin until at least
   1973") e o Shell, os dois de Cul de Sac: ficam com o país SXM (a liga de Sint Maarten é a sxm-1, de outro agente);
 - homônimo de clube do banco (ou de outra liga nova) leva o lugar: Sporting Club (Saint-Martin), Tigers (Saint-Martin) (há um
-  Tigers FC nas Ilhas Cayman), Jeunesse (Saint-Martin), Dynamo (Saint-Martin), Shell (Sint Maarten).
+  Tigers FC nas Ilhas Cayman), Jeunesse (Saint-Martin), Dynamo (Saint-Martin), Shell (Sint Maarten), Panam (Saint-Martin)
+  (o "Pan Am" de Aruba, aru-1, tem a mesma chave da D-35: SMN1-002, revisão de 24/12).
 
 REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último ano), a primeira que casa vale.
 """
@@ -48,7 +49,7 @@ CLUBES: dict[str, tuple[str | None, str | None, str]] = {
     "Juventus de Saint-Martin": _N("Marigot"), "Sporting Club (Saint-Martin)": _N("Marigot"), "Jah Rebels": _N("Marigot"),
     "United Stars": _N("Grand-Case"), "Tigers (Saint-Martin)": _N("Marigot"), "Mixte Stars": _N(), "FC Flamingo": _N(),
     "Phoenicks": _N(),
-    "Jeunesse (Saint-Martin)": _N(), "Panam": _N(), "Red Star SS": _N(), "La Flèche": _N(), "Dynamo (Saint-Martin)": _N(),
+    "Jeunesse (Saint-Martin)": _N(), "Panam (Saint-Martin)": _N(), "Red Star SS": _N(), "La Flèche": _N(), "Dynamo (Saint-Martin)": _N(),
     "Apollo Stars": _N(),
     "Antillian Racing Club": _H("Cul de Sac"), "Shell (Sint Maarten)": _H("Cul de Sac"),
 }
@@ -69,7 +70,7 @@ REGRAS: list[tuple[str, str, int, int]] = [
     (r"(fc )?flamingo", "FC Flamingo", 1950, 2100),
     (r"phoenicks", "Phoenicks", 1950, 2100),
     (r"jeunesse", "Jeunesse (Saint-Martin)", 1950, 2100),
-    (r"panam", "Panam", 1950, 2100),
+    (r"panam", "Panam (Saint-Martin)", 1950, 2100),
     (r"red star ss", "Red Star SS", 1950, 2100),
     (r"la fleche", "La Flèche", 1950, 2100),
     (r"dynamo", "Dynamo (Saint-Martin)", 1950, 2100),

@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 ## 1. O que temos
 
 - **Edições:** 52, de 1960/61 a 2024/25; 28 sem jogos.
-- **Jogos:** 1258 (1242 com placar); **gols:** 4696; **gols com autor:** 379 (8%); **cartões:** 0.
+- **Jogos:** 1259 (1242 com placar); **gols:** 4696; **gols com autor:** 379 (8%); **cartões:** 0.
 - **Clubes:** 15; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 52 edições; **tabelas publicadas guardadas para conferência:** 318 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 56be6d25.
+- **No banco:** ainda não; **último commit do pacote:** 56be6d253.
 - **Observação da competição:** Liga da B.V.B. (Bonairiaanse Voetbal Bond; F.F.B., Federashon di Futbòl Bonairiano, desde 1988) de 1960/61 a 2024/25, uma edição por título oficial da lista de campeões da RSSSF (51 títulos, com o vice desde 1967/68), e 2019/20, abandonado sem campeão (covid-19). Até 2012 muitos anos só com o campeão (e o vice), só com a tabela ou com parte dos jogos; de 1967 a 2010 a liga está nas páginas das Antilhas Holandesas; de 2003/04 em diante (menos 2004/05 e 2012) os jogos da RSSSF, rodada a rodada. Ficam de fora os três torneios de transição (2000/01, 2002/03 e 2005/06), a liga dissidente da FDF de 2008 e a 2025/26, suspensa sem campeão.
 
 ## 2. Edições, fontes e regras
@@ -38,12 +38,13 @@ fundada em 31/05/1960; F.F.B., Federashon di Futbòl Bonairiano, desde 1988), de
 
 ## 3. Conferência
 
-Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
+Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da RSSSF (e a imprensa ou a Wikipédia onde a edição diz; a fonte de cada linha está na classificação) (VIN1-014, GRN1-022).
 
 - **Edições em que todas as tabelas fecham com os jogos:** 16.
 - **Edições com alguma tabela divergente** (0; motivo no relatório, na edição): nenhuma.
 - **Edições sem tabela para conferir** (36): 1960/61, 1961/62, 1962/63, 1963/64, 1965/66, 1967/68, 1969/70, 1970/71, 1971/72, 1973, 1974/75, 1976, 1977, 1978, 1979, 1980/81, 1983, 1984, 1984/85, 1986, 1987, 1988, 1989, 1990/91, 1992, 1993, 1994, 1995, 1996, 1997, 1998/99, 1999/00, 2001/02, 2004/05, 2012, 2019/20.
 - **Edições com menos jogos que o esperado:** nenhuma.
+- **Edições só com parte dos jogos** (a página não traz todos; 7): 1976, 1977, 1983, 1988, 1997, 2001/02, 2004/05.
 - **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): 1968/69 (19 de 18), 2018/19 (56 de 55), 2021 (53 de 52).
 
 ## 4. Cobertura de cada campo, por década
@@ -53,7 +54,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1960s | 8 | 19 | 74% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1970s | 8 | 13 | 77% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1970s | 8 | 14 | 71% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 8 | 3 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 9 | 1 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 6 | 321 | 92% | 0% | 90% | 0% | 0% | 0% | 35% | 0.0 |
@@ -99,23 +100,28 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Formato** (fases na ordem, do edicoes.csv):
 
-- 1960/61 a 1967/68: sem jogos (só a tabela final)
+- 1960/61 a 1965/66: só o campeão
+- 1967/68: só o campeão e o vice
 - 1968/69: pontos corridos
-- 1969/70 a 1974/75: sem jogos (só a tabela final)
+- 1969/70: só o campeão e o vice
+- 1970/71: só o campeão
+- 1971/72: só o campeão e o vice
+- 1973 a 1974/75: sem jogos (só a tabela final)
 - 1976: jogos incompletos; pontos corridos + desempate
 - 1977: jogos incompletos; pontos corridos
-- 1978 a 1980/81: sem jogos (só a tabela final)
+- 1978 a 1980/81: só o campeão e o vice
 - 1983: jogos incompletos; mata-mata
-- 1984 a 1987: sem jogos (só a tabela final)
+- 1984 a 1987: só o campeão e o vice
 - 1988: jogos incompletos; mata-mata
-- 1989 a 1996: sem jogos (só a tabela final)
+- 1989 a 1996: só o campeão e o vice
 - 1997: jogos incompletos; mata-mata
-- 1998/99 a 1999/00: sem jogos (só a tabela final)
+- 1998/99: só o campeão
+- 1999/00: sem jogos (só a tabela final)
 - 2001/02: jogos incompletos; pontos corridos + mata-mata
 - 2003/04: pontos corridos + mata-mata
 - 2004/05: jogos incompletos; pontos corridos + mata-mata
 - 2006/07 a 2010: pontos corridos + mata-mata
-- 2012: sem jogos (só a tabela final)
+- 2012: só o campeão e o vice
 - 2013 a 2017/18: pontos corridos + mata-mata
 - 2018/19 a 2019/20: pontos corridos
 - 2021 a 2024/25: pontos corridos + mata-mata
@@ -256,7 +262,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2023/24 | Real Rincon | Vespo |
 | 2024/25 | Real Rincon | Atlétiko Flamingo |
 
-**Rebaixados marcados na classificação:** 1 em 1 edições (só onde a tabela publicada marca a queda); quem mais caiu: Teach United (1).
+**Rebaixados marcados na classificação:** 4 em 2 edições (só onde a tabela publicada marca a queda); quem mais caiu: Flamingo (Bonaire) (1), Uruguay (Bonaire) (1), Vespo (1), Teach United (1).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -319,13 +325,13 @@ Registradas em `coleta/bon-1/explicacoes.py`; cada uma também aparece no relat�
 ### Divergências entre fontes já explicadas (`EXPLICACOES`, 29)
 
 - **1960/61:** a 1ª liga da B.V.B. atual (fundada em 31/05/1960 por oito clubes; a lista: "its first league competition finished in 1961"); as federações de mesmo nome de 1933-37 e 1954 não deixaram dados
-- **1967/68:** só a ordem dos quatro primeiros ("Top Final Table", sem números): a liga de Bonaire numa seção da página das Antilhas Holandesas (Curaçao, Aruba e a Kopa Antiano ficam de fora) (aruba67); os outros três (Flamingo, Vespo e Uruguay) caíram para a nova B-Klasse e ficam fora da classificação
+- **1967/68:** só a ordem dos quatro primeiros ("Top Final Table", sem números): a liga de Bonaire numa seção da página das Antilhas Holandesas (Curaçao, Aruba e a Kopa Antiano ficam de fora) (aruba67); os outros três (Flamingo, Vespo e Uruguay) caíram para a nova B-Klasse ("the other 3 participants (Flamingo, Vespo, Uruguay) were relegated to the new B-Klasse") e entram no fim da classificação, sem posição conhecida entre eles, como rebaixados
 - **1968/69:** A liga de Bonaire numa seção da página das Antilhas Holandesas (Curaçao, Aruba e a Kopa Antiano ficam de fora) (aruba68): os quatro clubes do Hoofdklasse em três turnos (18 jogos); S.U.N.T. x Vitesse foi abandonado com 1-1 ("due to darkness") e o 1-1 seguinte é o jogo de novo ou a homologação do placar (a página não sabe: "replay or homologation abandoned match?"), como a tabela conta; o A-Klasse, de baixo, fica fora
 - **1969/70:** o vice é o Estrellas: o Real Rincon foi o 2º até um protesto do Estrellas ser aceito, os dois ficaram empatados e o Real Rincon não quis jogar o desempate (a nota da nedant70)
 - **1973:** só a tabela: a liga de Bonaire numa seção da página das Antilhas Holandesas (Curaçao, Aruba e a Kopa Antiano ficam de fora) (nedant73); a tabela dá 6 pontos ao S.U.N.T. (3 vitórias e 2 empates dariam 8), sem nota na página: fica o publicado
 - **1974/75:** só a tabela: a liga de Bonaire numa seção da página das Antilhas Holandesas (Curaçao, Aruba e a Kopa Antiano ficam de fora) (nedant75)
 - **1976:** A liga de Bonaire numa seção da página das Antilhas Holandesas (Curaçao, Aruba e a Kopa Antiano ficam de fora) (nedant76): só o 1º jogo do campeonato (Estrellas 1-0 Vespo) e a decisão do título entre o Juventus e o Real Rincon, empatados em pontos ("Championship Playoff": 3-2 e 2-1 para o Juventus); sem tabela, a classificação são o campeão e o vice da lista
-- **1977:** A liga de Bonaire numa seção da página das Antilhas Holandesas (Curaçao, Aruba e a Kopa Antiano ficam de fora) (nedant77): a tabela de 7 de outubro, os dois jogos que faltavam e a tabela final da fase regular (sem os gols); os três primeiros jogaram três triangulares pelo título: os dois primeiros só com empates (o "Real Rincon drw Juventus" de 20/11, sem placar, fica fora); o 3º, com prorrogação e pênaltis previstos para os empates, foi ganho pelo Juventus (duas vitórias); a classificação é a tabela do 3º triangular e, depois, a da fase regular
+- **1977:** A liga de Bonaire numa seção da página das Antilhas Holandesas (Curaçao, Aruba e a Kopa Antiano ficam de fora) (nedant77): a tabela de 7 de outubro, os dois jogos que faltavam e a tabela final da fase regular (sem os gols); os três primeiros jogaram três triangulares pelo título: os dois primeiros só com empates (o "Real Rincon drw Juventus" do 2º, sem placar, entra como empate sem gols conhecidos e sem data: a página dá "[Nov 20?]"); o 3º, com prorrogação e pênaltis previstos para os empates, foi ganho pelo Juventus (duas vitórias); a classificação é a tabela do 3º triangular e, depois, a da fase regular
 - **1983:** A liga de Bonaire numa seção da página das Antilhas Holandesas (Curaçao, Aruba e a Kopa Antiano ficam de fora) (nedant83): só uma tabela de 5 de outubro (2 a 4 jogos por clube, turno único) e a final (Uruguay 2-0 e 3-0 Estrellas); a classificação é o campeão e o vice e, depois, a ordem dessa tabela
 - **1988:** A liga de Bonaire numa seção da página das Antilhas Holandesas (Curaçao, Aruba e a Kopa Antiano ficam de fora) (nedant88): a tabela da fase regular, a do desempate do 2º lugar ("Second Place Playoff", com o Flamingo admitido "for unclear reasons") e a final, sem placar ("Juventus lt Estrellas": o Estrellas venceu); a classificação é o campeão e o vice e, depois, a ordem da tabela da fase regular
 - **1996:** a lista dá o placar da final (Real Rincon 0-0 e 1-0 Vespo), sem datas nem mando: os jogos ficam fora

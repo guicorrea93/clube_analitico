@@ -55,8 +55,8 @@ Gerado por `python coleta/mtq-1/importar.py`. Pacote em `data/coleta/mtq-1/pacot
 | 1956/57 | 5 | 3 (3) | 9 | 0 | 0 / 0 | Good Luck | RSSSF (martinpre61, tabela parcial) |
 | 1957/58 | 10 | 15 (15) | 49 | 0 | 0 / 0 | Golden Star (Martinica) | RSSSF (martinpre61, tabela parcial) |
 | 1958/59 | 10 | 22 (22) | 49 | 0 | 0 / 0 | Golden Star (Martinica) | RSSSF (martinpre61, tabela parcial) |
-| 1959/60 | 10 | 16 (16) | 32 | 0 | 0 / 0 | Stade Spiritain | RSSSF (martinpre61, tabela parcial) |
-| 1960/61 | 10 | 31 (31) | 84 | 0 | 0 / 0 | Stade Spiritain | RSSSF (martinpre61, tabela parcial) |
+| 1959/60 | 10 | 17 (17) | 32 | 0 | 0 / 0 | Stade Spiritain | RSSSF (martinpre61, tabela parcial) |
+| 1960/61 | 10 | 36 (36) | 84 | 0 | 0 / 0 | Stade Spiritain | RSSSF (martinpre61, tabela parcial) |
 | 1961/62 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Golden Star (Martinica) | RSSSF (martinpre61, tabela parcial) |
 | 1962/63 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Assaut | RSSSF (martinpre61, tabela parcial) |
 | 1963/64 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Club Colonial | RSSSF (martinpre61, tabela parcial) |
@@ -96,7 +96,7 @@ Gerado por `python coleta/mtq-1/importar.py`. Pacote em `data/coleta/mtq-1/pacot
 | 1997/98 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Aiglon du Lamentin | lista de campeões da RSSSF (martinchamp.html) |
 | 1998/99 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Club Franciscain | lista de campeões da RSSSF (martinchamp.html) |
 | 1999/00 | 14 | 166 (166) | 486 | 0 | 0 / 0 | Club Franciscain | RSSSF (martin00) |
-| 2000/01 | 14 | 158 (158) | 450 | 0 | 0 / 0 | Club Franciscain | RSSSF (martin01) |
+| 2000/01 | 14 | 159 (159) | 450 | 0 | 0 / 0 | Club Franciscain | RSSSF (martin01) |
 | 2001/02 | 14 | 183 (182) | 511 | 0 | 1 / 0 | Club Franciscain | RSSSF (martin02) |
 | 2002/03 | 14 | 183 (182) | 423 | 0 | 1 / 0 | Club Franciscain | RSSSF (martin03) |
 | 2003/04 | 14 | 184 (182) | 490 | 0 | 1 / 0 | Club Franciscain | RSSSF (martin04) |
@@ -245,6 +245,8 @@ Gerado por `python coleta/mtq-1/importar.py`. Pacote em `data/coleta/mtq-1/pacot
 ### 1947
 
 - três grupos (Nord, Sud e Centre) e o "Championship play-off" entre os campeões dos grupos; a página tem só os resultados conhecidos dos grupos e os jogos do playoff: a classificação são os do playoff, pelos pontos dele, e depois a tabela que houver de algum grupo; os clubes que só aparecem nos resultados conhecidos ficam fora da classificação
+- o vice não é conhecido: o play-off do título ("Championship play-off: Aigle Sportif champions; Other participants: Assaut, Club Franciscain") não tem os jogos; o Assaut e o Club Franciscain (campeões dos grupos Nord e Sud) ficam logo abaixo do campeão, sem ordem e sem ser vice, e depois o Groupe Centre ("Final Ranking"), com o Good Luck, que não jogou o play-off (revisão de 24/12, MTQ1-003; D-02 e D-31)
+- vice não definido: o play-off do título teve Aigle Sportif, Assaut e Club Franciscain, sem os resultados ("Other participants: Assaut, Club Franciscain")
 
 ### 1948
 
@@ -310,10 +312,16 @@ Gerado por `python coleta/mtq-1/importar.py`. Pacote em `data/coleta/mtq-1/pacot
 ### 1959/60
 
 - Division d'Honneur em liga única; a página tem só os resultados conhecidos ("Known results") e a tabela final, só com os jogos e os pontos (3-2-1): a classificação é a tabela; a repescagem com os campeões da 1ère Division fica de fora
+- empate sem placar conhecido — New Club (Martinica) Aiglon du Lamentin (s/d)
 
 ### 1960/61
 
 - Division d'Honneur em liga única; a página tem só os resultados conhecidos ("Known results") e a tabela final, só com os jogos e os pontos (3-2-1): a classificação é a tabela; a repescagem com os campeões da 1ère Division fica de fora
+- empate sem placar conhecido — Stade Spiritain Renouveau (s/d)
+- empate sem placar conhecido — Good Luck La Gauloise de Trinité (s/d)
+- empate sem placar conhecido — Good Luck Stade Spiritain (s/d)
+- empate sem placar conhecido — Aiglon du Lamentin Excelsior (Martinica) (s/d)
+- empate sem placar conhecido — Aiglon du Lamentin Club Colonial (s/d)
 
 ### 1961/62
 
@@ -417,8 +425,7 @@ Gerado por `python coleta/mtq-1/importar.py`. Pacote em `data/coleta/mtq-1/pacot
 
 ### 1983
 
-- campeão desconhecido ("not known"): é a outra das duas temporadas de 1981/82 e 1982/83 (a de "1982" é do RC Rivière-Pilote); sem jogos e sem classificação
-- campeão desconhecido: a lista dá o RC Rivière-Pilote em "1982" (1981/82 ou 1982/83) e "not known" em 1983, a outra das duas temporadas
+- campeão desconhecido ("not known"): é a outra das duas temporadas de 1981/82 e 1982/83 (a de "1982" é do RC Rivière-Pilote); sem jogos e sem classificação; a Wikipédia fr e o ogol dão o RC Rivière-Pilote, que fica na observação (D-217 A)
 
 ### 1983/84
 
@@ -434,8 +441,7 @@ Gerado por `python coleta/mtq-1/importar.py`. Pacote em `data/coleta/mtq-1/pacot
 
 ### 1986/87
 
-- campeão desconhecido ("not known"): sem jogos e sem classificação
-- só o campeão (lista da RSSSF, martinchamp.html): a RSSSF não tem os jogos desta temporada
+- campeão desconhecido ("not known"): sem jogos e sem classificação; a Wikipédia fr e o ogol dão o Excelsior, que fica na observação (D-217 A)
 
 ### 1987/88
 
@@ -458,10 +464,11 @@ Gerado por `python coleta/mtq-1/importar.py`. Pacote em `data/coleta/mtq-1/pacot
 ### 1991/92
 
 - a página tem só a 26ª rodada e a tabela final completa ("3 points for win, 2 for draw, 1 for loss")
+- a linha do RC Arlésien ("7.RC Arlesian 26 10 4 10 25-34 50") soma 24 jogos em 26: é a linha da página que não fecha, e não um bônus de pontos; fica sem ajuste, com a nota (MTQ1-010)
 
 ### 1992/93
 
-- só a tabela final completa (3-2-1); o Espoir com 25 jogos
+- só a tabela final completa (3-2-1); a linha do Espoir ("6.Espoirs 25 11 4 11") soma 26 jogos em 25, que fica na nota (MTQ1-010)
 - só a tabela: a página da RSSSF não tem os jogos
 
 ### 1993/94
@@ -496,12 +503,13 @@ Gerado por `python coleta/mtq-1/importar.py`. Pacote em `data/coleta/mtq-1/pacot
 ### 2000/01
 
 - a página não tem a 22ª rodada ("missing") nem os placares de parte dos jogos (adiados, "ppd", ou sem resultado): são 158 dos 182 jogos; a tabela final é a do campeonato inteiro (26 jogos): a classificação é ela
+- empate sem placar conhecido — RC Rivière-Pilote Assaut (s/d)
 - vitória do visitante sem placar conhecido — RC Saint-Joseph Golden Star (Martinica) (s/d)
 
 ### 2001/02
 
 - Rapid Club Lorrain x US Robert (2-0) foi anulado e jogado de novo (1-1); Stade Spiritain x US Ducos e Emulation x US Robert foram dados sem gols ("awarded 0-0 win"), como a tabela conta
-- W.O./pontos para o mandante — Stade Spiritain 0-0 US Ducos (s/d): awarded 0-0 win to Stade, originally 0-0
+- W.O./pontos para o mandante — Stade Spiritain 0-0 US Ducos (s/d): awarded 0-0 win to Stade, originally 0-0; data entre 19/10/2001 e 21/10/2001 (a página dá só o intervalo)
 - não jogado — Rapid Club Lorrain US Robert (2001-10-28): annulled, originally 2-0
 - W.O./pontos para o visitante — Emulation 0-0 US Robert (s/d): awarded 0-0 win to Robert, originally 1-0
 
@@ -564,15 +572,20 @@ Gerado por `python coleta/mtq-1/importar.py`. Pacote em `data/coleta/mtq-1/pacot
 
 ### 2011/12
 
-- sem ocorrências
+- mando pelo ogol (jogo 2025066) — Golden Lion x RC Rivière-Pilote (2011-10-22): a RSSSF dá o inverso
 
 ### 2012/13
 
+- mando pelo ogol (jogo 2513148) — Good Luck x RC Rivière-Pilote (2012-11-04): a RSSSF dá o inverso
+- mando pelo ogol (jogo 2513278) — Aiglon du Lamentin x Golden Star (Martinica) (2013-01-05): a RSSSF dá o inverso
+- mando pelo ogol (jogo 2513237) — RC Rivière-Pilote x Good Luck (2013-03-21): a RSSSF dá o inverso
 - decidido fora de campo — Essor-Préchotain Club Colonial (2013-02-23): awarded 0-3; abandoned after racial abuse towards referee
 
 ### 2013/14
 
-- sem ocorrências
+- mando pelo ogol (jogo 3287557) — Golden Lion x US Marinoise (2013-09-28): a RSSSF dá o inverso
+- mando pelo ogol (jogo 3287608) — US Robert x RC Rivière-Pilote (2013-12-04): a RSSSF dá o inverso
+- mando pelo ogol (jogo 3287649) — US Marinoise x Golden Lion (2014-03-01): a RSSSF dá o inverso
 
 ### 2014/15
 

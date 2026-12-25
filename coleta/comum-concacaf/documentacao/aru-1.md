@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 ## 1. O que temos
 
 - **Edições:** 89, de 1930/31 a 2025/26; 45 sem jogos.
-- **Jogos:** 2481 (2414 com placar); **gols:** 8715; **gols com autor:** 802 (9%); **cartões:** 0.
+- **Jogos:** 2485 (2414 com placar); **gols:** 8715; **gols com autor:** 801 (9%); **cartões:** 0.
 - **Clubes:** 49; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 88 edições; **tabelas publicadas guardadas para conferência:** 642 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 56be6d25.
+- **No banco:** ainda não; **último commit do pacote:** 56be6d253.
 - **Observação da competição:** Liga da A.V.B. (Arubaanse Voetbal Bond) de 1930/31 (o Escudo Rodger) a 2025/26 (a Division di Honor), uma edição por título da lista de campeões da RSSSF (87 títulos, com o vice; 1944 com o campeão desconhecido), e 1933/34 e 2019/20, abandonados sem campeão. De 1960 a 1985 o campeão e o vice iam para a Kopa Antiano das Antilhas Holandesas; até 1974 pontos corridos, depois fase regular e playoffs. Até 2002 muitos anos só com o campeão, só com a tabela ou com parte dos jogos; de 2003/04 em diante os jogos das páginas da RSSSF. A LIPROF de 1990 (liga dissidente) e o Torneo AVB 2021 ficam de fora.
 
 ## 2. Edições, fontes e regras
@@ -37,12 +37,13 @@ desconhecido: Aruba Juniors ou Hollandia) e os 2 campeonatos abandonados sem cam
 
 ## 3. Conferência
 
-Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
+Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da RSSSF (e a imprensa ou a Wikipédia onde a edição diz; a fonte de cada linha está na classificação) (VIN1-014, GRN1-022).
 
 - **Edições em que todas as tabelas fecham com os jogos:** 25.
 - **Edições com alguma tabela divergente** (0; motivo no relatório, na edição): nenhuma.
 - **Edições sem tabela para conferir** (64): 1930/31, 1933/34, 1938, 1939, 1940, 1941, 1942, 1943, 1944, 1945, 1946, 1948, 1949, 1951, 1952/53, 1953/54, 1955/56, 1956, 1957, 1958, 1959, 1960, 1961, 1962/63, 1963/64, 1964/65, 1965/66, 1966/67, 1967/68, 1969/70, 1970/71, 1971/72, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2004/05, 2011/12, 2019/20.
 - **Edições com menos jogos que o esperado:** nenhuma.
+- **Edições só com parte dos jogos** (a página não traz todos; 18): 1933/34, 1975, 1977, 1978, 1981, 1983, 1984, 1990, 1991, 1993, 1994, 1998, 1999, 2000, 2001, 2002, 2004/05, 2011/12.
 - **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): 2010/11 (105 de 104), 2022/23 (83 de 82).
 
 ## 4. Cobertura de cada campo, por década
@@ -57,8 +58,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 10 | 56 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 9 | 23 | 100% | 0% | 52% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 10 | 84 | 100% | 0% | 61% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 10 | 96 | 43% | 0% | 9% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 10 | 798 | 86% | 0% | 90% | 0% | 0% | 0% | 23% | 0.0 |
+| 1990s | 10 | 99 | 42% | 0% | 9% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 10 | 799 | 86% | 0% | 90% | 0% | 0% | 0% | 23% | 0.0 |
 | 2010s | 10 | 890 | 100% | 0% | 97% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 5 | 433 | 100% | 0% | 99% | 0% | 0% | 0% | 10% | 0.0 |
 
@@ -118,34 +119,45 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Formato** (fases na ordem, do edicoes.csv):
 
-- 1930/31: sem jogos (só a tabela final)
+- 1930/31: só o campeão
 - 1933/34: jogos incompletos; pontos corridos
 - 1934/35: pontos corridos + mata-mata
-- 1938 a 1946: sem jogos (só a tabela final)
+- 1938 a 1941: só o campeão
+- 1942: sem jogos (só a tabela final)
+- 1943: só o campeão e o vice
+- 1944 a 1946: só o campeão
 - 1947: pontos corridos
-- 1948 a 1949: sem jogos (só a tabela final)
+- 1948: só o campeão
+- 1949: sem jogos (só a tabela final)
 - 1950: pontos corridos
-- 1951 a 1953/54: sem jogos (só a tabela final)
+- 1951: sem jogos (só a tabela final)
+- 1952/53: só o campeão e o vice
+- 1953/54: sem jogos (só a tabela final)
 - 1954: pontos corridos + desempate
-- 1955/56 a 1967/68: sem jogos (só a tabela final)
+- 1955/56 a 1956: sem jogos (só a tabela final)
+- 1957: só o campeão e o vice
+- 1958 a 1967/68: sem jogos (só a tabela final)
 - 1968/69: pontos corridos
-- 1969/70 a 1974: sem jogos (só a tabela final)
+- 1969/70 a 1970/71: sem jogos (só a tabela final)
+- 1971/72: só o campeão e o vice
+- 1973 a 1974: sem jogos (só a tabela final)
 - 1975: jogos incompletos; mata-mata
 - 1976: sem jogos (só a tabela final)
 - 1977: jogos incompletos; pontos corridos
 - 1978: jogos incompletos; mata-mata
-- 1979 a 1980: sem jogos (só a tabela final)
+- 1979 a 1980: só o campeão e o vice
 - 1981: jogos incompletos; pontos corridos
-- 1982: sem jogos (só a tabela final)
+- 1982: só o campeão e o vice
 - 1983: jogos incompletos; mata-mata
 - 1984: jogos incompletos; pontos corridos + mata-mata
 - 1985: pontos corridos + mata-mata
-- 1986 a 1989: sem jogos (só a tabela final)
+- 1986 a 1988: só o campeão e o vice
+- 1989: só o campeão
 - 1990: jogos incompletos; pontos corridos + mata-mata
 - 1991: jogos incompletos; pontos corridos
-- 1992: sem jogos (só a tabela final)
+- 1992: só o campeão e o vice
 - 1993 a 1994: jogos incompletos; mata-mata
-- 1995 a 1997: sem jogos (só a tabela final)
+- 1995 a 1997: só o campeão e o vice
 - 1998 a 2001: jogos incompletos; pontos corridos + mata-mata
 - 2002: jogos incompletos; pontos corridos
 - 2003/04: pontos corridos + desempate + mata-mata
@@ -274,7 +286,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Deportivo Nacional (Aruba): 5
 - Aruba Juniors: 4
 - Hollandia (Aruba): 2
-- Riverplate: 2
+- Riverplate (Aruba): 2
 - Lago FC: 1
 - Bubali: 1
 - San Luis Deportivo: 1
@@ -342,11 +354,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1990 | Estrella (Aruba) | Jong San Nicolas |
 | 1991 | Racing Club Aruba | Dakota |
 | 1992 | Estrella (Aruba) | Racing Club Aruba |
-| 1993 | Riverplate | Racing Club Aruba |
+| 1993 | Riverplate (Aruba) | Racing Club Aruba |
 | 1994 | Racing Club Aruba | Deportivo Nacional (Aruba) |
 | 1995 | Dakota | Estrella (Aruba) |
 | 1996 | Estrella (Aruba) | Racing Club Aruba |
-| 1997 | Riverplate | Racing Club Aruba |
+| 1997 | Riverplate (Aruba) | Racing Club Aruba |
 | 1998 | Estrella (Aruba) | Dakota |
 | 1999 | Estrella (Aruba) | Deportivo Nacional (Aruba) |
 | 2000 | Deportivo Nacional (Aruba) | Dakota |
@@ -375,7 +387,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2024/25 | Britannia | Dakota |
 | 2025/26 | Britannia | Sporting (Aruba) |
 
-**Rebaixados marcados na classificação:** 45 em 37 edições (só onde a tabela publicada marca a queda); quem mais caiu: Jong Aruba (6), La Fama (3), San Nicolas Juniors (3), Aruba Juniors (3), Sportboys (3).
+**Rebaixados marcados na classificação:** 54 em 40 edições (só onde a tabela publicada marca a queda); quem mais caiu: Jong Aruba (6), La Fama (4), Sportboys (Aruba) (4), Juventud Tanki Leendert (4), Caiquetio (4).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -385,17 +397,14 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1953/54: Arsenal (Aruba) -2
 - 1953/54: Hollandia (Aruba) -4
 - 1953/54: Bubali -2
-- 1953/54: San Nicolas Juniors -5
+- 1953/54: San Nicolas Juniors -10
 - 1960: San Nicolas Juniors -1
 - 1961: Jong Aruba -1
 - 1962/63: Aruba Juniors -1
-- 1962/63: Riverplate -1
+- 1962/63: Riverplate (Aruba) -1
 - 1963/64: Tropical -1
 - 1967/68: San Nicolas Juniors -1
 - 1970/71: San Nicolas Juniors -1
-- 2002: Estrella (Aruba) +24
-- 2002: Independiente Caravel +22
-- 2002: Dakota +12
 - 2009/10: Bubali -1
 - 2015/16: Bubali -1
 - 2016/17: Independiente Caravel -1
@@ -441,7 +450,7 @@ Registradas em `coleta/aru-1/explicacoes.py`; cada uma também aparece no relat�
 - **1934/35 · aruba35:34:** tabela de 3 de setembro de 1934 ("Table (Sep 3)"), no meio do campeonato, com o Republiek e o Velocitas, que desistiram depois
 - **2025/26 · aruba2026:263:** tabela da Calle 4 de 17 de junho ("Final Table (Jun 17)"), com os placares de campo, antes dos recursos de 14 de julho; a de 15 de julho fecha com os jogos
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 62)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 67)
 
 - **1930/31:** a 1ª edição do Escudo Rodger, antes da fundação da A.V.B. (1932); a página tem só os participantes (Lago FC, campeão, Hollandia, Vitesse, Pan Am SA, Eagle FC e Nederlandse Mariniers)
 - **1933/34:** campeonato abandonado ("competition apparently abandoned as a new competition started on Jun 17"), sem campeão; a página tem 23 jogos e duas tabelas (9 de abril e 21 de maio de 1934): a classificação é a de 21 de maio, que tem mais jogos do que a página
@@ -452,7 +461,7 @@ Registradas em `coleta/aru-1/explicacoes.py`; cada uma também aparece no relat�
 - **1944:** campeão desconhecido: a lista diz que foi o Aruba Juniors ou o Hollandia (nota [*2]); a edição fica sem campeão, sem vice e sem classificação
 - **1947:** o Jong Holland desistiu depois de dois jogos, anulados; o Trappers não apareceu ("dns") em três jogos, dados ao adversário sem gols ("awarded 0-0 win"), como a tabela conta
 - **1947:** Aruba Juniors 2-2 R.C.A. foi abandonado faltando 10 minutos, e o placar valeu ("result stood")
-- **1949:** só a tabela; o La Fama iria à repescagem com o Ajax, que não foi jogada (o A-Klasse foi reduzido a seis clubes)
+- **1949:** só a tabela; o La Fama iria à repescagem com o Ajax, que não foi jogada (o A-Klasse foi reduzido a seis clubes): o La Fama, abaixo da linha de corte e fora de 1950, fica como rebaixado (a regra da linha de corte, revisão de 24/12)
 - **1950:** o Aruba Juniors foi expulso em 17 de outubro (jogadores do San Nicolas Juniors) e o Arsenal desistiu: os resultados dos dois foram anulados; o San Nicolas Juniors desistiu sem jogar; a classificação são os três que ficaram, e o Aruba Juniors fica de fora
 - **1951:** tabela sem os gols; o Hollandia e o Volharding perderam todos os pontos por abandonar jogos; o San Nicolas Juniors desistiu ou foi excluído (fica fora)
 - **1953/54:** o A-Klasse ainda era a 1ª divisão; os cinco primeiros foram para a nova Hoofdklasse de 1954
@@ -490,20 +499,25 @@ Registradas em `coleta/aru-1/explicacoes.py`; cada uma também aparece no relat�
 - **1994:** a classificação é a tabela da fase semifinal ("Play-off Semi Final") e, depois, a da fase regular
 - **1998:** só a fase semifinal ("Partial Results"; a tabela sem os gols) e a final, em jogo único
 - **1999:** só os jogos conhecidos; a tabela da fase final tem gols faltando ("missing goals of 1 match")
-- **2000:** dois jogos da fase semifinal foram dados ao adversário do Estrella por jogador irregular (as notas da página); a final teve três jogos (1-1, 1-1 e Nacional 1-0), em março de 2001
+- **2000:** dois jogos da fase semifinal foram dados ao adversário do Estrella por jogador irregular (as notas da página); a final teve três jogos (1-1, 1-1 e Nacional 1-0), em março de 2001: a edição acaba em 2001 (o rótulo "2000" fica, como a lista; ARU1-005)
 - **2001:** só os jogos conhecidos; a tabela da fase regular é a dos jogos conhecidos ("based on known results"), e a da fase final tem só a ordem: a classificação é essa ordem
 - **2002:** a fase semifinal ("Buelta di 6") e a fase final levam os pontos da fase regular; a classificação é a tabela da fase final, depois a da fase semifinal e, depois, a da fase regular
+- **2002:** a tabela da fase semifinal repete os pontos da fase regular (Estrella 35, Caravel 32, Dakota 22): na classificação o 4º, o 5º e o 6º ficam com os pontos da fase semifinal (11, 10 e 10), sem ajuste, com a nota (ARU1-002)
 - **2003/04:** Caravel x Estrella (0-0) foi dado 0-2 ao Estrella, depois de recursos; o Britannia e o Estrella, empatados em 2º na fase final, jogaram um desempate de três jogos ("'Additional Playoff'") pela vaga na final
 - **2003/04:** a página põe a data na frente do jogo, com o ano de dois dígitos (às vezes errado, "11-07-06"): fica o dia e o mês, com o ano da temporada
+- **2003/04:** o Riverplate, 10º abaixo da linha de corte da tabela e fora de 2004/05, fica como rebaixado (ARU1-001); o Sportboys, 9º, joga 2004/05
 - **2004/05:** a página tem só o 1º turno da fase regular (9 rodadas; "Round 10 start Feb 25") e a final (Britannia 2-1 e 1-0 R.C.A.); a página diz que o Nacional foi o 3º e o Dakota o 4º ("Third Place: Nacional"), ao contrário da tabela do 1º turno: fica a ordem da tabela
 - **2005/06:** a tabela da fase regular tem os gols em dúvida para o Dakota e o Sportboys ("[31-18?]", "[12-61?]"); a final teve três jogos
 - **2009/10:** Bubali 1-2 Sportboys foi abandonado aos 90', mas o placar valeu e o Bubali perdeu 1 ponto
+- **2009/10:** o Brazil Juniors e o Sportboys caíram na repescagem com a 2ª divisão ("SV Brazil Juniors and SV Sportboys were both relegated from Division di Honor to Division Uno"; ARU1-001)
+- **2006/07:** o Juventud Tanki Leendert, 10º abaixo da linha de corte da tabela e fora de 2007/08, fica como rebaixado; o Caiquetio caiu na repescagem ("Relegated" na tabela dela)
+- **2013/14:** o Caiquetio jogou a repescagem com a 2ª divisão e não ficou ("SV Bubali and FC San Nicolas qualified for Division di Honor 2014/15"): rebaixado (ARU1-001)
 - **2010/11:** Sporting x Bubali não foi jogado, por não valer mais nada ("not played due to irrelevance")
 - **2011/12:** a página tem só as tabelas e a final: a classificação é a tabela da fase final e, depois, a da fase regular
 - **2012/13:** o Sporting desistiu e os jogos dele foram anulados (fica fora); a fase regular é seguida da Calle 6, da Calle 4 e da final
 - **2016/17:** o Jong Aruba desistiu depois de nove jogos, que foram anulados (fica fora)
 - **2019/20:** campeonato abandonado (pandemia de covid-19), sem campeão: a classificação é a tabela da parada ("Table at abandonment", 11 rodadas)
-- **2022/23:** Nacional x Dakota foi abandonado com 1-1 aos 81' (falta de luz) e jogado de novo; depois da fase regular, a Gold League (os seis primeiros), a Calle 4 e a final; a Silver League (os quatro últimos com clubes da Division Uno) é a repescagem e fica fora
+- **2022/23:** Nacional x Dakota foi abandonado com 1-1 aos 81' (falta de luz) e jogado de novo; depois da fase regular, a Gold League (os seis primeiros), a Calle 4 e a final; a Silver League (os quatro últimos com clubes da Division Uno) é a repescagem e fica fora; o SC United e o Independiente Porto Caravel, abaixo da linha de corte e fora de 2023/24, ficam como rebaixados (Wikipédia en: "relegated: Caravel, United"; ARU1-001)
 - **2025/26:** dois jogos da Calle 4 foram dados ao adversário depois de recursos (14 de julho), o que trocou os finalistas: a tabela de 17 de junho, com os placares de campo, fica fora da conferência
 
 ### Identidade dos clubes
@@ -535,7 +549,9 @@ das páginas de 2003/04 em diante, que trazem o nome completo e o bairro ("SV Br
 - separados por falta de fonte que os ligue: Jong San Nicolas (1990, 1991) e San Nicolas Juniors; FC San Nicolas ("San
   Nicolas", 2014/15 e 2015/16) e os dois; o Arsenal de 1990 e 1991 (SV Arsenal) e o Arsenal que entrou no R.C.A. em 1954;
 - homônimo de clube do banco leva o país: Estrella, Deportivo Nacional, Hollandia, Trappers, Republiek, Jong Holland,
-  Volharding, Velocitas, Atomic, Lasalle, Universal, Estudiantes, Sporting e os dois Arsenal (Aruba); os de Curaçao e Bonaire
+  Volharding, Velocitas, Atomic, Lasalle, Universal, Estudiantes, Sporting e os dois Arsenal (Aruba); e, pela D-35 (nome
+  único sem acento, caixa, pontuação e espaço; ARU1-003, revisão de 24/12), Riverplate (= River Plate da Argentina), Sportboys
+  (= Sport Boys do Peru) e Pan Am (= Panam de Saint-Martin) (Aruba); os de Curaçao e Bonaire
   com o mesmo nome (Hollandia, Trappers, Republiek, Jong Holland, Volharding, Velocitas) são outros clubes.
 
 REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último ano), a primeira que casa vale.
@@ -553,8 +569,16 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 
 - Sem página da RSSSF, 22 anos ficam só com o campeão (e o vice, quando a lista dá): 1938 a 1948 (menos 1942 e 1947), 1952/53, 1957, 1971/72, 1979, 1980, 1982, 1986 a 1988, 1992 e 1995 a 1997. Em 1930/31 e 1989 a página não tem resultados, e em 1944 o campeão é desconhecido (Aruba Juniors ou Hollandia). Fonte que resolveria: os jornais que a RSSSF usa (Amigoe di Curaçao, no Delpher; El Despertador e Arubaanse Courant, na Biblioteca Nacional de Aruba).
 - 21 edições têm só a tabela final: 1942, 1949, 1951, 1953/54, 1955/56, 1956, 1958, 1959 a 1970/71, 1973, 1974 e 1976. Outras 18 têm só parte dos jogos: 1933/34, 1975, 1977, 1978, 1981, 1983, 1984, 1990, 1991, 1993, 1994, 1998 a 2002, 2004/05 (só o 1º turno) e 2011/12. Nelas a classificação é a tabela da fase final, completada pela da fase regular (COMPLETA_COM no importar.py).
-- Identidades decididas sem fonte que as ligue: Lasalle = La Salle (1964/65); o Arsenal de 1947-1953/54 (entrou no R.C.A.) separado do SV Arsenal de 1990-91; Jong San Nicolas e FC San Nicolas separados do San Nicolas Juniors; o Independiente Porto Caravel (fusão de 2018/19) separado do Independiente Caravel; "Estrellas" (2008/09) = Estrella.
+- Identidades decididas sem fonte que as ligue: Lasalle = La Salle (1964/65); o Arsenal de 1947-1953/54 (entrou no R.C.A.) separado do SV Arsenal de 1990-91; Jong San Nicolas e FC San Nicolas separados do San Nicolas Juniors; o Independiente Porto Caravel (fusão de 2018/19) separado do Independiente Caravel; "Estrellas" (2008/09) = Estrella. Homônimos renomeados pela D-35 (ARU1-003): "Riverplate (Aruba)", "Sportboys (Aruba)" e "Pan Am (Aruba)".
+- Rebaixados pela linha de corte (CORTE_REBAIXA) e pelas páginas (REBAIXADOS_OUTRAS_FONTES, NAO_REBAIXADOS). O corte marcou também 1949 La Fama e 2006/07 Juventud Tanki Leendert, que o revisor não listou: vale ele confirmar. Aberto (parte do ARU1-001): 2005/06 Sportboys e Estudiantes, 9º e 10º, sem texto nem linha de corte na página (não jogam 2006/07, e o Estudiantes aparece promovido na repescagem): falta uma 2ª fonte. A edição 2000 acaba em 2001 (final em março de 2001).
 - Ficam fora a LIPROF de 1990 (liga dissidente; jogos parciais em aruba90.html#liprof), o Torneo AVB 2021, o futebol da refinaria de Lago e a repescagem com a 2ª divisão. O ogol tem só a Division di Honor 2026/27 (/edicao/aruban-division-di-honor-2026-27/227247), em andamento: sem escudos pelo ogol (a página dessa edição traz o menu de temporadas da liga alemã).
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/aru-1.md`):
+
+- ARU1-001 (alta) B rebaixados (repescagem) — 2009/10; 2011/12; 2013/14; 2022/23: aruba2010 l.359-364: "both SV Juventud Tanki Leendert and SV Sporting were promoted ... while SV Brazil Juniors and SV Sportboys were both relegated"; aruba2012: "(after promotion/relegation playoff in which SV Independi
+- ARU1-002 (media) B classificação (ajuste de pontos) — 2002: aruba02, "Semifinal Phase - Final Table": a coluna de pontos repete a da fase regular (RCA 47, Nacional 33, Britannia 27, Estrella 35, Caravel 32, Dakota 22, os mesmos números da tabela de 18 jogos); não há punição nem b
+- ARU1-004 (baixa) B classificação (ajuste de pontos) — 1951; 1953/54: aruba53: "10.San Nicolas Juniors ... 0 [-10]" e "withdrew from the league before their last match (after failing to honour four earlier fixtures)"; aruba51: "Hollandia and Volharding had all their points deducted for aba
+- ARU1-005 (baixa) A edições (anos) — 2000: aruba00: "First Leg [Mar 6, 2001] ... Deportivo Nacional champions 2000 (2000/01)" | SUGESTÃO: ano_fim 2001 (o rótulo "2000" fica, como a lista); fonte: https://www.rsssf.org/tablesa/aruba00.html ; mexer em: coleta/aru-1
 
 ## 10. Arquivos e comandos
 

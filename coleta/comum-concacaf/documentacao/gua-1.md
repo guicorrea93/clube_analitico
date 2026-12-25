@@ -6,9 +6,9 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 
 - **Edições:** 101, de 1942/43 a 2026 Clausura; 48 sem jogos.
 - **Jogos:** 6799 (6796 com placar); **gols:** 17463; **gols com autor:** 3003 (17%); **cartões:** 0.
-- **Clubes:** 72; **artilheiros:** 1 edições com artilheiro (1 linhas, com empates).
+- **Clubes:** 72; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 101 edições; **tabelas publicadas guardadas para conferência:** 1386 linhas.
-- **No banco:** sim; **último commit do pacote:** 56be6d25.
+- **No banco:** sim; **último commit do pacote:** 56be6d253.
 - **Observação da competição:** Liga Nacional da Guatemala de 1942/43 ao Clausura 2026, uma edição por título, como a contagem oficial e a lista da RSSSF: um campeão por temporada até 1998/99, Apertura e Clausura de 1999/00 em diante (2001: Reordenamiento; Clausura 2020 sem campeão). Até 1995/96 só as tabelas. A Liga Capitalina (1919-1941) fica fora.
 
 ## 2. Edições, fontes e regras
@@ -38,12 +38,13 @@ a página tem menos de 90% dos jogos.
 
 ## 3. Conferência
 
-Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
+Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da RSSSF (e a imprensa ou a Wikipédia onde a edição diz; a fonte de cada linha está na classificação) (VIN1-014, GRN1-022).
 
 - **Edições em que todas as tabelas fecham com os jogos:** 48.
 - **Edições com alguma tabela divergente** (3; motivo no relatório, na edição): 1996/97, 1999 Apertura, 2000 Apertura.
 - **Edições sem tabela para conferir** (50): 1942/43, 1943, 1944/45, 1947, 1950/51, 1952/53, 1954/55, 1956, 1957/58, 1959/60, 1961/62, 1963/64, 1964, 1965/66, 1966, 1967/68, 1968/69, 1969/70, 1970/71, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979/80, 1980, 1981, 1982, 1983, 1984, 1985/86, 1986, 1987, 1988/89, 1989/90, 1990/91, 1991/92, 1992/93, 1993/94, 1994/95, 1995/96, 2009 Clausura, 2010 Apertura, 2011 Clausura, 2011 Apertura, 2012 Clausura, 2020 Clausura.
 - **Edições com menos jogos que o esperado:** 1999 Apertura (145 de 146).
+- **Edições só com parte dos jogos** (a página não traz todos; 0): nenhuma.
 - **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): 2001 Clausura (147 de 146), 2015 Clausura (143 de 142).
 
 ## 4. Cobertura de cada campo, por década
@@ -57,7 +58,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 8 | 0 | — | — | — | — | — | — | — | — |
 | 1970s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 10 | 0 | — | — | — | — | — | — | — | — |
-| 1990s | 10 | 654 | 50% | 0% | 97% | 0% | 0% | 0% | 0% | 0.0 |
+| 1990s | 10 | 654 | 48% | 0% | 97% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 20 | 2227 | 100% | 31% | 90% | 23% | 3% | 0% | 24% | 0.0 |
 | 2010s | 20 | 2289 | 100% | 93% | 92% | 69% | 32% | 0% | 27% | 0.0 |
 | 2020s | 13 | 1629 | 100% | 99% | 90% | 99% | 99% | 0% | 0% | 0.0 |
@@ -458,11 +459,6 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - Apertura 2010 a Clausura 2012 só com as tabelas (a página da RSSSF não tem a fase regular).
 - A lista de campeões não traz o vice: o vice é o 2º da classificação (conferir com outra fonte).
 - 1998/99: parte dos jogos do grupo do rebaixamento só com o resultado (sem placar).
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/gua-1.md`):
-
-- RC5-110 (media) B rebaixados (escapou no tribunal) — 2008 Clausura: guat08 l.494-497: 'NB: Universidad promoted, Heredia relegated; however, Heredia had protested against Universidad's use of two suspended players in the first leg and had it awarded 3-0 to them, thereby escaping relegati
-- RC5-111 (media) B classificação (grupo do rebaixamento fora da soma; regressão) — 1998/99: guat99 l.316-388 'Relegation Playoff', tabela acumulada de 32 jogos: 7.Cobán 44, 8.Escuintla 40, 9.Carchá 38, 10.Sacachispas 37, 11.Suchitepéquez 34, 12.Xelajú MC 26 Relegated. À parte (já em 773deb0b): a fase 'Semifinal
 
 ## 10. Arquivos e comandos
 

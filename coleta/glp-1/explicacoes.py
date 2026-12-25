@@ -100,7 +100,10 @@ EXPLICACOES: dict[str, list[str]] = {
                 "de Guadalupe o Etoile, o clube de Guadalupe mais bem colocado (3º; nota [*2])",
                 "a classificação são os 6 clubes de Guadalupe na ordem da tabela conjunta (a posição nela vai na observação); "
                 "os 6 da Martinica (Club Franciscain, Aiglon du Lamentin, Rapid Club Lorrain, RC Rivière-Pilote, US Robert e CS Vauclinois) ficam só nos "
-                "jogos, como adversários (país MTQ)",
+                "jogos, como adversários (país MTQ); o vice é o Red Star, 2º clube de Guadalupe (4º na tabela conjunta; D-218 b A)",
+                "jogos: só os 83 com pelo menos um clube de Guadalupe (60 contra clubes da Martinica e 23 entre dois de Guadalupe); "
+                "os 24 entre dois clubes da Martinica ficam só no campeonato da Martinica (mtq-1), que tem a liga inteira (D-218 a "
+                "B)",
                 "a página não tem as rodadas 1, 7 e 13, e seis jogos adiados ficam sem placar; a tabela só dá os pontos (o "
                 "Club Franciscain com 72 em 22 jogos, o que só fecha com 4 por vitória); a 2ª divisão de Guadalupe (o grupo "
                 "1 da 2ª divisão das Antilhas, campeão o Phare) fica de fora"],

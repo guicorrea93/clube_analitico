@@ -27,7 +27,7 @@ Gerado por `python coleta/bon-1/importar.py`. Pacote em `data/coleta/bon-1/pacot
 | 1973 | 6 | 0 (0) | 0 | 0 | 0 / 0 | Real Rincon | RSSSF (nedant73) |
 | 1974/75 | 6 | 0 (0) | 0 | 0 | 0 / 0 | Estrellas | RSSSF (nedant75) |
 | 1976 | 4 | 3 (3) | 9 | 0 | 0 / 0 | Juventus (Bonaire) | lista de campeões da RSSSF (bonairechamp.html) |
-| 1977 | 5 | 10 (10) | 29 | 0 | 0 / 0 | Juventus (Bonaire) | RSSSF (nedant77) |
+| 1977 | 5 | 11 (11) | 29 | 0 | 0 / 0 | Juventus (Bonaire) | RSSSF (nedant77) |
 | 1978 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Estrellas | lista de campeões da RSSSF (bonairechamp.html) |
 | 1979 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Real Rincon | lista de campeões da RSSSF (bonairechamp.html) |
 | 1980/81 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Vitesse (Bonaire) | lista de campeões da RSSSF (bonairechamp.html) |
@@ -92,7 +92,7 @@ Gerado por `python coleta/bon-1/importar.py`. Pacote em `data/coleta/bon-1/pacot
 
 ### 1967/68
 
-- só a ordem dos quatro primeiros ("Top Final Table", sem números): a liga de Bonaire numa seção da página das Antilhas Holandesas (Curaçao, Aruba e a Kopa Antiano ficam de fora) (aruba67); os outros três (Flamingo, Vespo e Uruguay) caíram para a nova B-Klasse e ficam fora da classificação
+- só a ordem dos quatro primeiros ("Top Final Table", sem números): a liga de Bonaire numa seção da página das Antilhas Holandesas (Curaçao, Aruba e a Kopa Antiano ficam de fora) (aruba67); os outros três (Flamingo, Vespo e Uruguay) caíram para a nova B-Klasse ("the other 3 participants (Flamingo, Vespo, Uruguay) were relegated to the new B-Klasse") e entram no fim da classificação, sem posição conhecida entre eles, como rebaixados
 - só a tabela: a página da RSSSF não tem os jogos
 
 ### 1968/69
@@ -129,7 +129,8 @@ Gerado por `python coleta/bon-1/importar.py`. Pacote em `data/coleta/bon-1/pacot
 
 ### 1977
 
-- A liga de Bonaire numa seção da página das Antilhas Holandesas (Curaçao, Aruba e a Kopa Antiano ficam de fora) (nedant77): a tabela de 7 de outubro, os dois jogos que faltavam e a tabela final da fase regular (sem os gols); os três primeiros jogaram três triangulares pelo título: os dois primeiros só com empates (o "Real Rincon drw Juventus" de 20/11, sem placar, fica fora); o 3º, com prorrogação e pênaltis previstos para os empates, foi ganho pelo Juventus (duas vitórias); a classificação é a tabela do 3º triangular e, depois, a da fase regular
+- A liga de Bonaire numa seção da página das Antilhas Holandesas (Curaçao, Aruba e a Kopa Antiano ficam de fora) (nedant77): a tabela de 7 de outubro, os dois jogos que faltavam e a tabela final da fase regular (sem os gols); os três primeiros jogaram três triangulares pelo título: os dois primeiros só com empates (o "Real Rincon drw Juventus" do 2º, sem placar, entra como empate sem gols conhecidos e sem data: a página dá "[Nov 20?]"); o 3º, com prorrogação e pênaltis previstos para os empates, foi ganho pelo Juventus (duas vitórias); a classificação é a tabela do 3º triangular e, depois, a da fase regular
+- empate sem placar conhecido — Real Rincon Juventus (Bonaire) (s/d)
 
 ### 1978
 

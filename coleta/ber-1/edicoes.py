@@ -156,10 +156,15 @@ next(x for x in EDICOES if x.temporada == "2020/21").sem_campeao = (
 
 # só parte dos jogos na página (as tabelas são a classificação): 1963/64 a 1976/77 (as páginas têm a tabela final e poucos
 # jogos), 1997/98 (até a 9ª rodada), 1998/99 (a tabela e 4 jogos; a grade dos "known scores", sem mando, fica de fora),
-# 1999/00 e 2010/11
+# 1999/00 (2010/11 saiu da lista: a página tem os 90 jogos, os 9 do "Saint David's" em casa entram desde 24/12; BER1-005)
 for _x in EDICOES:
-    if _x.ano_inicio < 1977 or _x.temporada in ("1997/98", "1998/99", "1999/00", "2010/11"):
+    if _x.ano_inicio < 1977 or _x.temporada in ("1997/98", "1998/99", "1999/00"):
         if _x.trechos:
             _x.incompleta = "a página da RSSSF tem só parte dos jogos"
 _x = next(x for x in EDICOES if x.temporada == "1998/99")
 _x.trechos = [(_x.trechos[0][0], _x.trechos[0][1], _linha("berm99", r"Cross-Table of known scores.*", 8))]
+_x.obs = ("a tabela é parcial (16 e 17 jogos): a ordem final do 8º ao 10º não é conhecida; rebaixados Devonshire Cougars "
+          "(na 2ª divisão em 1999/00) e Hamilton Parish (BER1-002)")
+next(x for x in EDICOES if x.temporada == "1990/91").obs = (
+    "só o campeão e o vice (lista da RSSSF, bermchamp.html): a RSSSF não tem os jogos desta temporada; vice duvidoso na lista "
+    "da RSSSF (\"Hamilton International (?)\") (BER1-020)")

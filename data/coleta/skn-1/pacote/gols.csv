@@ -1,4 +1,65 @@
 partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+1978-0001,Blackburns,Tut Jeffers,,,normal,RSSSF
+1978-0001,Chelsea (São Cristóvão e Névis),James Webbe,,,normal,RSSSF
+1978-0001,Chelsea (São Cristóvão e Névis),'Mem' Caines,,,normal,RSSSF
+1978-0003,Soho,Carl Allen,,,normal,RSSSF
+1978-0003,Soho,James Buchanan,,,normal,RSSSF
+1978-0003,Santos (São Cristóvão e Névis),Ellis Byron,,,normal,RSSSF
+1978-0003,Santos (São Cristóvão e Névis),Arthurton,,,normal,RSSSF
+1978-0004,Rovers FC (São Cristóvão e Névis),Cecil McMaster,,,normal,RSSSF
+1978-0004,Village Superstars,Luther Kelly,,,normal,RSSSF
+1978-0005,Village Superstars,Christopher Dasent pen,,,normal,RSSSF
+1978-0005,Village Superstars,Livingstone Ward,,,normal,RSSSF
+1978-0006,Blackburns,Tut Jeffers,,,normal,RSSSF
+1978-0006,Blackburns,James Lynch,,,normal,RSSSF
+1978-0006,Rivals,Ponteen,,,normal,RSSSF
+1978-0007,Santos (São Cristóvão e Névis),Vincent Demming,,,normal,RSSSF
+1978-0007,Santos (São Cristóvão e Névis),Vincent Demming,,,normal,RSSSF
+1978-0007,Santos (São Cristóvão e Névis),Ellis Byron,,,normal,RSSSF
+1978-0009,Village Superstars,Lascelle Gumbs,,,normal,RSSSF
+1978-0009,Village Superstars,Luther Kelly,,,normal,RSSSF
+1978-0010,Newtown United,Rudolph Greaux,,,normal,RSSSF
+1978-0010,Newtown United,R.Ritchin,,,normal,RSSSF
+1978-0010,Rovers FC (São Cristóvão e Névis),Warner,,,normal,RSSSF
+1978-0010,Rovers FC (São Cristóvão e Névis),Woodley,,,normal,RSSSF
+1978-0011,Rivals,Carl McMahon,,,normal,RSSSF
+1978-0011,Rivals,Carl McMahon,,,normal,RSSSF
+1978-0011,Rivals,Al Jones,,,normal,RSSSF
+1978-0011,Rivals,Al Jones,,,normal,RSSSF
+1978-0011,Rivals,Brian Leader,,,normal,RSSSF
+1978-0011,Soho,Carl Allen,,,normal,RSSSF
+1978-0012,Santos (São Cristóvão e Névis),Charles Wilkin,,,normal,RSSSF
+1978-0012,Santos (São Cristóvão e Névis),L.Arthurton,,,normal,RSSSF
+1978-0012,Blackburns,Eustace Jeffers,,,normal,RSSSF
+1978-0014,Benfica (São Cristóvão e Névis),Val Payne,,,normal,RSSSF
+1978-0014,Newtown United,R.Ritchin pen,,,normal,RSSSF
+1978-0014,Newtown United,R.Weekes,,,normal,RSSSF
+1978-0017,Blackburns,Paul Trotman,,,normal,RSSSF
+1978-0017,Blackburns,James Lynch,,,normal,RSSSF
+1978-0017,Soho,Reuben Richardson,,,normal,RSSSF
+1978-0018,Santos (São Cristóvão e Névis),Vincent Demming,,,normal,RSSSF
+1978-0018,Santos (São Cristóvão e Névis),L.Arthurton,,,normal,RSSSF
+1978-0018,Santos (São Cristóvão e Névis),Antonio McMaster,,,normal,RSSSF
+1978-0018,Village Superstars,Luther Kelly,,,normal,RSSSF
+1978-0020,Newtown United,Rudolph Greaux,,,normal,RSSSF
+1978-0020,Newtown United,Rudolph Greaux,,,normal,RSSSF
+1978-0020,Rivals,Al Jones,,,normal,RSSSF
+1978-0020,Rivals,M.Williams,,,normal,RSSSF
+1978-0021,Rovers FC (São Cristóvão e Névis),Gumbs,,,normal,RSSSF
+1978-0028,Santos (São Cristóvão e Névis),L.Arthurton,,,normal,RSSSF
+1978-0028,Santos (São Cristóvão e Névis),L.Arthurton,,,normal,RSSSF
+1978-0028,Santos (São Cristóvão e Névis),Anthony Maynard,,,normal,RSSSF
+1978-0028,Santos (São Cristóvão e Névis),Anthony Maynard,,,normal,RSSSF
+1978-0028,Santos (São Cristóvão e Névis),Vincent Demming,,,normal,RSSSF
+1978-0029,Village Superstars,I.Greene,,,normal,RSSSF
+1978-0029,Village Superstars,Luther Kelly,,,normal,RSSSF
+1978-0029,Village Superstars,Livingstone Ward,,,normal,RSSSF
+1978-0029,Village Superstars,Livingstone Ward,,,normal,RSSSF
+1978-0030,Blackburns,Paul Trotman,,,normal,RSSSF
+1978-0030,Blackburns,Eustace Jeffers,,,normal,RSSSF
+1978-0030,Newtown United,R.Ritchin,,,normal,RSSSF
+1978-0030,Newtown United,R.Ritchin,,,normal,RSSSF
+1978-0030,Newtown United,Rudolph Greaux,,,normal,RSSSF
 2003-04-0001,Village Superstars,Kayu Hendrickson,25,,normal,RSSSF
 2003-04-0001,Village Superstars,Jevon Francis,36,,normal,RSSSF
 2003-04-0001,Village Superstars,Jevon Francis,44,,normal,RSSSF
@@ -293,6 +354,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-09-0076,St. Paul's United,Kishorn Ward,75,,normal,RSSSF
 2008-09-0076,Parsons United,Kenston Alford,54,,normal,RSSSF
 2008-09-0078,Washington Archibald High School,Kurvin Benjamin,42,,normal,RSSSF
+2008-09-0079,St. Paul's United,Javien Blanchette,2,,normal,RSSSF
+2008-09-0079,St. Paul's United,Rasheed Hodge,25,,normal,RSSSF
+2008-09-0079,St. Paul's United,George Isaac,66,,normal,RSSSF
 2008-09-0080,Washington Archibald High School,Devaughn Elliott,76,,normal,RSSSF
 2008-09-0080,Garden Hotspurs,Austin Huggins,58,,normal,RSSSF
 2008-09-0080,Garden Hotspurs,Stephen Clarke,83,,normal,RSSSF
@@ -413,8 +477,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-10-0036,Challengers United,Sheldon Doyling,26,,normal,RSSSF
 2009-10-0036,St. Peter's,Trevon James,57,,contra,RSSSF
 2009-10-0036,St. Peter's,Kenyatha Morton,84,,normal,RSSSF
-2009-10-0037,Newtown United,"Orlando ""Mitchum",9,,normal,RSSSF
-2009-10-0037,Newtown United,"Orlando ""Mitchum",84,,normal,RSSSF
+2009-10-0037,Newtown United,Orlando Mitchum,9,,normal,RSSSF
+2009-10-0037,Newtown United,Orlando Mitchum,84,,normal,RSSSF
 2009-10-0037,Newtown United,Ian Lake,30,,penalti,RSSSF
 2009-10-0037,Newtown United,Ian Lake,43,,normal,RSSSF
 2009-10-0037,Newtown United,Ian Lake,44,,normal,RSSSF

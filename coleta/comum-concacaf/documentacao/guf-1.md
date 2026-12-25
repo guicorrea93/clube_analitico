@@ -4,12 +4,12 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 
 ## 1. O que temos
 
-- **Edições:** 63, de 1962/63 a 2024/25; 38 sem jogos.
-- **Jogos:** 3113 (3095 com placar); **gols:** 9469; **gols com autor:** 0 (0%); **cartões:** 0.
-- **Clubes:** 46; **artilheiros:** 3 edições com artilheiro (9 linhas, com empates).
+- **Edições:** 63, de 1962/63 a 2024/25; 37 sem jogos.
+- **Jogos:** 3226 (3207 com placar); **gols:** 9896; **gols com autor:** 0 (0%); **cartões:** 0.
+- **Clubes:** 45; **artilheiros:** 3 edições com artilheiro (3 linhas, com empates).
 - **Classificação final:** 63 edições; **tabelas publicadas guardadas para conferência:** 319 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 56be6d25.
-- **Observação da competição:** Liga da Ligue de Football de la Guyane (criada em 1962), a Division d'Honneur até 2016/17 e a Régional 1 desde 2017/18, de 1962/63 a 2024/25: uma edição por título da lista de campeões da RSSSF (61 títulos) e 2020/21 e 2021/22, abandonados sem campeão. Pontos corridos (2021/22 e 2022/23 em dois grupos; 2022/23 com o playoff do título). Pontuação de 4 por vitória, 2 por empate e 1 por derrota de 1996/97 em diante (3-2-1 em 1992/93). Até 1995/96 quase só o campeão (e algumas tabelas finais); jogos de 1996/97 em diante (sem 2000/01, 2001/02, 2019/20, 2020/21 e 2024/25). Ficam de fora os títulos de antes da liga, as copas, as divisões de baixo e a 2025/26.
+- **No banco:** ainda não; **último commit do pacote:** 56be6d253.
+- **Observação da competição:** Liga da Ligue de Football de la Guyane (criada em 1962), a Division d'Honneur até 2016/17 e a Régional 1 desde 2017/18, de 1962/63 a 2024/25: uma edição por título da lista de campeões da RSSSF (61 títulos) e 2020/21 e 2021/22, abandonados sem campeão. Pontos corridos (2021/22 e 2022/23 em dois grupos; 2022/23 com o playoff do título). Pontuação de 4 por vitória, 2 por empate e 1 por derrota de 1996/97 em diante (3-2-1 em 1992/93). Até 1995/96 quase só o campeão (e algumas tabelas finais); jogos de 1996/97 em diante (sem 2000/01, 2001/02, 2019/20 e 2020/21; os de 2024/25 do ogol). Ficam de fora os títulos de antes da liga, as copas, as divisões de baixo e a 2025/26.
 
 ## 2. Edições, fontes e regras
 
@@ -40,16 +40,17 @@ Pontuação (conferida nas tabelas): 4 por vitória, 2 por empate e 1 por derrot
 
 **Edições:** 63, uma por título da Ligue de Guyane, como a lista de campeões da RSSSF (`frguychamp.html`, 61 títulos de 1962/63 a 2024/25), e 2020/21 e 2021/22, abandonados sem campeão. Escopo aprovado pelo Guilherme em 23/12/2026 (opção A): a era da liga, criada em 1962 (a Division d'Honneur até 2016/17 e a Régional 1 desde 2017/18). 2019/20 entra como título (Olympique de Cayenne, o 1º da tabela da parada). Ficam de fora os 5 títulos de antes da liga (1936/37? a 1957/58, todos do ASL Le Sport Guyanais, com o ano incerto), as copas (Coupe de Guyane, Coupe de France, UNAF, Coupe des Savanes, Coupe Municipale de Cayenne), a 2ª divisão (Promotion d'Honneur / Régional 2, e a "Première Division" de 1972/73 e 1988/89), a Régional 3, a repescagem contra o clube da 2ª divisão e a 2025/26, que não está na RSSSF.
 
-**Clubes:** nomes e identidades no começo de `coleta/guf-1/clubes_guf.py` (CSC de Cayenne = AS Club Colonial = CSCC, renomeado em 2006/07; ASL Sport Guyanais = ASL Le Sport Guyanais; ASC Le Geldar = Geldar; SC Kouroucien = SC Kourou; AS Jahouvey = ASJ Mana; o AOJ Mana, o AS Etoile Matoury, o Kourou FC, o AS Oyapock e o FC Oyapock separados...).
+**Clubes:** nomes e identidades no começo de `coleta/guf-1/clubes_guf.py` (CSC de Cayenne = AS Club Colonial = CSCC, renomeado em 2006/07; ASL Sport Guyanais = ASL Le Sport Guyanais; ASC Le Geldar = Geldar; SC Kouroucien = SC Kourou; AS Javouhey = AS Jahouvey (a grafia da RSSSF) = ASJ Mana = AOJ Mana, pela D-219; o AS Etoile Matoury, o Kourou FC, o AS Oyapock e o FC Oyapock separados...).
 
 ## 3. Conferência
 
-Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
+Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da RSSSF (e a imprensa ou a Wikipédia onde a edição diz; a fonte de cada linha está na classificação) (VIN1-014, GRN1-022).
 
 - **Edições em que todas as tabelas fecham com os jogos:** 18.
 - **Edições com alguma tabela divergente** (3; motivo no relatório, na edição): 2002/03, 2005/06, 2008/09.
 - **Edições sem tabela para conferir** (42): 1962/63, 1963/64, 1964/65, 1965/66, 1966/67, 1967/68, 1968/69, 1969/70, 1970/71, 1971/72, 1972/73, 1973/74, 1974/75, 1975/76, 1976/77, 1977/78, 1978/79, 1979/80, 1980/81, 1981/82, 1982/83, 1983/84, 1984/85, 1985/86, 1986/87, 1987/88, 1988/89, 1989/90, 1990/91, 1991/92, 1992/93, 1993/94, 1994/95, 1995/96, 1996/97, 1997/98, 1998/99, 2000/01, 2001/02, 2019/20, 2020/21, 2024/25.
-- **Edições com menos jogos que o esperado:** 2002/03 (131 de 132).
+- **Edições com menos jogos que o esperado:** nenhuma.
+- **Edições só com parte dos jogos** (a página não traz todos; 4): 1981/82, 1996/97, 1997/98, 1998/99.
 - **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): 2003/04 (92 de 90), 2004/05 (92 de 90), 2007/08 (134 de 132), 2010/11 (133 de 132), 2013/14 (133 de 132), 2014/15 (133 de 132).
 
 ## 4. Cobertura de cada campo, por década
@@ -62,9 +63,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 10 | 12 | 0% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 10 | 501 | 66% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 10 | 955 | 73% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 10 | 956 | 73% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2010s | 10 | 1215 | 97% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
-| 2020s | 5 | 430 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 2020s | 5 | 542 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na CONCACAF: nenhuma fonte em lote tem.
 
@@ -72,13 +73,17 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Número de clubes:**
 
-- 1962/63 a 1980/81: 0 clubes
+- 1962/63 a 1980/81:  clubes
 - 1981/82: 12 clubes
-- 1982/83 a 1991/92: 0 clubes
+- 1982/83 a 1984/85:  clubes
+- 1985/86: 12 clubes
+- 1986/87 a 1989/90:  clubes
+- 1990/91: 12 clubes
+- 1991/92:  clubes
 - 1992/93: 12 clubes
-- 1993/94 a 1995/96: 0 clubes
-- 1996/97 a 1999/00: 12 clubes
-- 2000/01 a 2001/02: 0 clubes
+- 1993/94 a 1995/96:  clubes
+- 1996/97 a 2000/01: 12 clubes
+- 2001/02:  clubes
 - 2002/03: 12 clubes
 - 2003/04 a 2004/05: 10 clubes
 - 2005/06: 11 clubes
@@ -105,18 +110,29 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Formato** (fases na ordem, do edicoes.csv):
 
-- 1962/63 a 1980/81: sem jogos (só a tabela final)
+- 1962/63 a 1980/81: só o campeão
 - 1981/82: jogos incompletos; pontos corridos
-- 1982/83 a 1995/96: sem jogos (só a tabela final)
+- 1982/83 a 1983/84: só o campeão
+- 1984/85: só o campeão e o vice
+- 1985/86: sem jogos (só a tabela final)
+- 1986/87 a 1987/88: só o campeão
+- 1988/89: sem jogos (só a tabela final)
+- 1989/90: só o campeão
+- 1990/91: sem jogos (só a tabela final)
+- 1991/92: só o campeão
+- 1992/93: sem jogos (só a tabela final)
+- 1993/94: só o campeão
+- 1994/95: só o campeão e o vice
+- 1995/96: só o campeão
 - 1996/97 a 1998/99: jogos incompletos; pontos corridos
 - 1999/00: pontos corridos
-- 2000/01 a 2001/02: sem jogos (só a tabela final)
+- 2000/01: sem jogos (só a tabela final)
+- 2001/02: só o campeão
 - 2002/03 a 2018/19: pontos corridos
 - 2019/20 a 2020/21: sem jogos (só a tabela final)
 - 2021/22: 2 grupos
 - 2022/23: 2 grupos + mata-mata
-- 2023/24: pontos corridos
-- 2024/25: sem jogos (só a tabela final)
+- 2023/24 a 2024/25: pontos corridos
 
 **Fases e grupos de cada edição com mais de uma fase:**
 
@@ -171,7 +187,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2019/20: só a tabela da parada ("Table at abandonment"; pandemia de covid-19): o campeão é o 1º dela (lista da RSSSF)
 - 2020/21: só as tabelas dos dois grupos na parada ("Tables at abandonment"): a página da RSSSF não tem os jogos; campeonato abandonado (pandemia de covid-19; lista da RSSSF: "abandoned"; a página: "no title awarded, no relegation"), sem título; a classificação são as tabelas dos dois grupos na parada
 - 2021/22: campeonato abandonado (lista da RSSSF: "abandoned"; a página: "league appears to have been abandoned"), sem título
-- 2024/25: só a tabela: a página da RSSSF não tem os jogos; as 10 últimas rodadas foram canceladas ("the remaining 10 rounds were cancelled") e o campeão é o 1º da tabela
+- 2024/25: a página da RSSSF tem só a tabela: os jogos das rodadas 1 a 16 vêm do ogol (D-220); as 10 últimas rodadas foram canceladas ("the remaining 10 rounds were cancelled") e o campeão é o 1º da tabela
 
 ## 6. Campeões, rebaixados e ajustes de pontos
 
@@ -184,7 +200,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - AJ Saint-Georges: 6
 - USL Montjoly: 5
 - US Sinnamary: 4
-- AS Jahouvey: 2
+- AS Javouhey: 2
 - AS Etoile Matoury: 2
 - Racing Club (Guiana Francesa): 1
 - SC Kouroucien: 1
@@ -229,10 +245,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1991/92 | CSC de Cayenne | — |
 | 1992/93 | US Sinnamary | Régina |
 | 1993/94 | US Sinnamary | — |
-| 1994/95 | AS Jahouvey | US Sinnamary |
+| 1994/95 | AS Javouhey | US Sinnamary |
 | 1995/96 | CSC de Cayenne | — |
 | 1996/97 | US Sinnamary | ASC Le Geldar |
-| 1997/98 | AS Jahouvey | US Matoury |
+| 1997/98 | AS Javouhey | US Matoury |
 | 1998/99 | AJ Saint-Georges | EF Iracoubo |
 | 1999/00 | AJ Saint-Georges | SC Kouroucien |
 | 2000/01 | ASC Le Geldar | US Sinnamary |
@@ -261,7 +277,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2023/24 | AS Etoile Matoury | ASC Le Geldar |
 | 2024/25 | US Sinnamary | AS Etoile Matoury |
 
-**Rebaixados marcados na classificação:** 56 em 25 edições (só onde a tabela publicada marca a queda); quem mais caiu: Olympique de Cayenne (7), EF Iracoubo (6), AJ Balata Abriba (4), SC Kouroucien (4), USL Montjoly (3).
+**Rebaixados marcados na classificação:** 57 em 26 edições (só onde a tabela publicada marca a queda); quem mais caiu: Olympique de Cayenne (7), EF Iracoubo (6), AJ Balata Abriba (4), SC Kouroucien (4), USL Montjoly (3).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -365,7 +381,7 @@ Registradas em `coleta/guf-1/explicacoes.py`; cada uma também aparece no relat�
 - **2022/23 · frguy2023:336:** [decidido fora de campo, gm = None, gv = None, ambos = (0, 0, 0, 5)] o jogo refeito (5-0) valeu para o AJ Saint-Georges, que perdeu, e foi dado como derrota por 0-0 ao Agouado ("awarded 0-0 loss to Agouado; result stood for St.-Georges"): a tabela conta as duas derrotas
 - **2022/23 · frguy2023:353:** [decidido fora de campo, gm = None, gv = None, ambos = (0, 0, 0, 0)] derrota por 0-0 dada aos dois clubes ("awarded 0-0 loss against both"), como a tabela conta
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 24)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 25)
 
 - **1981/82:** a página tem só a tabela final, com os jogos e os pontos (sem vitórias, empates, derrotas e gols), e os jogos das duas últimas rodadas (21 e 22), sem data; a pontuação não se sabe (o campeão fez 56 pontos em 22 jogos); o "Transit" é o Transit Macouria e o "KC Kourou" fica à parte (não se sabe qual clube de Kourou é)
 - **1985/86:** a classificação é a tabela da página, só com os pontos, que a própria página não sabe se é a final ("Table (unclear whether final)", da fonte [Par 88]); o topo da tabela final ("Top Final Table": Sport Guyanais e Geldar) bate com ela; o AS Sinnamary, o Mana SMA, o AS Matoury, o AC Macouria e o FC Montsinery ficam à parte (sem fonte que os ligue a outro clube)
@@ -373,11 +389,11 @@ Registradas em `coleta/guf-1/explicacoes.py`; cada uma também aparece no relat�
 - **1990/91:** a página tem só a tabela final, com os jogos e os pontos; o "Maroni" e o "Saint-Laurent" ficam como na página (não se sabe o nome completo)
 - **1992/93:** a página tem só a tabela final, completa; pela conta dela a pontuação era de 3 por vitória, 2 por empate e 1 por derrota; o ED Matoury e o Régina ficam à parte
 - **1996/97:** a página não tem datas; faltam quatro jogos da 14ª rodada (Spatial x Mana, Montjoly x Club Colonial e Matoury x Sinnamary adiados; Saint-Georges x Kouroucien sem resultado); a tabela final, só com os pontos, põe o Geldar em 1º (67), mas a própria página diz que ela não está certa ("apparently the above table is not correct, as Sinnamary won the championship"): o Sinnamary, campeão pela lista, fica em 1º e o Geldar em 2º; a conta dos jogos da página com 4-2-1 dá os pontos da tabela de 7 dos 12 clubes (os outros 5 têm jogos faltando)
-- **1997/98:** a tabela da página não é a final (18 a 21 jogos por clube; "Champions: probably ASJ Mana") e fecha com os jogos da página; as rodadas 17 a 21 não têm data; o ASJ Mana é o AS Jahouvey da lista
+- **1997/98:** a tabela da página não é a final (18 a 21 jogos por clube; "Champions: probably ASJ Mana") e fecha com os jogos da página; as rodadas 17 a 21 não têm data; o ASJ Mana é o AS Jahouvey da lista (o AS Javouhey, D-219)
 - **1998/99:** faltam a 21ª rodada ("missing") e dois jogos adiados ("ppd"); a tabela é a dos jogos conhecidos (fecha com eles, menos os gols sofridos do Red Star: 46 na tabela, 43 nos jogos) e traz entre colchetes o que seriam os pontos finais ("[69?]"), que dão a ordem da página; dois jogos "played later" ficam sem data
 - **1999/00:** dois jogos da 12ª rodada não têm resultado (SC Kouroucien x ASJ Mana; Iracoubo x Club Colonial, "[home win?]") e ficam de fora: a tabela também não os conta (21 jogos para os quatro clubes), e entre colchetes traz os pontos da France Football; dois jogos adiados da 19ª rodada estão em 7 de maio, o mesmo dia da 20ª (Sinnamary, Agouado, Balata e Matoury com dois jogos no dia): fica como a página
 - **2000/01:** a página tem só a tabela final, com os jogos e os pontos, sem os resultados; pontuação 4-2-1 presumida (a das páginas de antes e de depois)
-- **2002/03:** Kouroucien x Cosma Foot (21ª rodada) vem só como empate ("drw"), sem placar: fica fora dos jogos, e a tabela conta o empate ("w/o goals"); Olympique x Sinnamary e Saint-Elie x Olympique vêm só com o vencedor ("lt", "bt"), sem placar; os gols do Sinnamary na tabela (43-26) têm um a mais pró e contra que os jogos (42-25), e a página não diz em qual jogo; quatro clubes caíram
+- **2002/03:** Kouroucien x Cosma Foot (21ª rodada) vem só como empate ("drw"), sem placar: entra como empate sem placar conhecido, e a tabela conta o empate sem gols ("w/o goals"); Olympique x Sinnamary e Saint-Elie x Olympique vêm só com o vencedor ("lt", "bt"), sem placar; os gols do Sinnamary na tabela (43-26) têm um a mais pró e contra que os jogos (42-25), e a página não diz em qual jogo; quatro clubes caíram
 - **2003/04:** Club Colonial x Saint-Georges (rodada 1) foi dado ao Saint-Georges, sem gols na tabela; Iracoubo x Matoury e Matoury x Geldar foram dados a um lado e depois jogados de novo: ficam anulados, e valem os jogos refeitos; várias rodadas em dois dias ("[Jan 17,18]") e jogos "played later" ficam sem data
 - **2004/05:** Iracoubo x Sinnamary (18ª rodada, 1-3) foi anulado e jogado de novo (3-1, em setembro?): por isso só um clube caiu, e a liga seguinte teve 11 clubes; Agouado x Matoury foi abandonado aos 48' (campo impraticável) e jogado de novo
 - **2005/06:** a tabela dá ao Cosma Foot 8 vitórias, 6 empates e 6 derrotas (50 pontos); os jogos da página dão 7, 8 e 5, com os mesmos gols, e os adversários fecham: a página não diz em qual jogo está a diferença; depois da temporada a 1ª divisão passou a 12 clubes, e o Iracoubo e o Saint-Georges escaparam do rebaixamento
@@ -391,6 +407,7 @@ Registradas em `coleta/guf-1/explicacoes.py`; cada uma também aparece no relat�
 - **2021/22:** dois grupos (A e B); o campeonato foi abandonado ("league appears to have been abandoned"); os jogos sem resultado (a marcar, "tba", ou sob protesto) ficam de fora; Geldar x Agouado não foi jogado ("n/p")
 - **2022/23:** dois grupos (A e B) e o playoff do título entre os primeiros (AS Etoile Matoury 3-0 ASC Le Geldar); dois jogos do grupo B foram dados como derrota aos dois clubes ("awarded losses against both"), como a tabela conta
 - **2024/25:** as 10 últimas rodadas foram canceladas: a tabela é a de 16 rodadas; o AJ Saint-Georges e o USC Montsinery foram excluídos ("Excluded") e ficam no fim; o SC Kouroucien perdeu a repescagem com o Cosma Foot, da 2ª divisão (fica fora), e caiu
+- **2024/25:** os jogos são os 112 das rodadas 1 a 16 do ogol (data/cache/ogol-guf-1/189053.json; D-220, GUF1-002), com o placar de campo; a RSSSF não tem os jogos, e a classificação continua a tabela dela (frguy2025), com os pontos tirados e os jogos dados pela liga; ficam de fora as rodadas 17 a 26 ("ANU" no ogol), inclusive 3 jogos da 20ª rodada que o ogol traz com placar em 23/06/2025, depois do cancelamento (a tabela da RSSSF dá 16 jogos a todos); a soma dos jogos dá a tabela da RSSSF em vitórias, empates e derrotas em 9 dos 14 clubes; as diferenças maiores são do SC Kouroucien (-13 pontos na tabela) e do USC Montsinery (-4), punidos pela liga
 
 ### Identidade dos clubes
 
@@ -414,9 +431,12 @@ o nome curto ("Geldar", "St-Georges"):
   clube); o KC Kourou de 1981/82, o Kourou FC (2014/15 em diante) e o Geldar são outros clubes;
 - AJ Saint-Georges (Cayenne) = Saint-Georges = St-Georges = St.-Georges = St Georges = AJ St-Georges = AJ St George = ASJ Saint
   Georges (1996/97); não é o AS Oyapock nem o FC Oyapock, de Saint-Georges-de-l'Oyapock;
-- AS Jahouvey (Mana) = ASJ Mana (a lista dá "AS Jahouvey (Mana)" no título de 1997/98, que a página dá ao ASJ Mana) = "Mana"
-  até 2001 (1990/91 e 1992/93, presumido: o único clube de Mana na 1ª divisão nesses anos); "Mana" de 2010 em diante é o AOJ
-  Mana; o "Mana SMA" de 1985/86 fica à parte;
+- AS Javouhey (Mana) = AS Jahouvey (a grafia da RSSSF: "AS Jahouvey (Mana)" na lista, no título de 1997/98, que a página dá ao
+  ASJ Mana) = ASJ Mana = AOJ Mana (Association omnisports Javouhey de Mana; "AO Javouhey de Mana" no ogol) = "Mana" (1990/91,
+  1992/93 e de 2005 em diante): um clube só pela D-219 (opção A, 24/12/2026; GUF1-003): a Wikipédia fr tem um artigo só
+  ("Association omnisports Javouhey de Mana", com os títulos de 1994/95 e 1997/98) e o ogol dá ao AOJ Mana o nome "Javouhey";
+  o nome certo é Javouhey (a aldeia de Javouhey, em Mana: Wikipédia fr e en, Soccerway, ogol); o "Mana SMA" de 1985/86 e o
+  FC Charvein (de Mana) ficam à parte;
 - US Matoury = Matoury = "Mantoury" (1997/98, erro de digitação); o ED Matoury (1992/93), o AS Matoury (1985/86) e o AS Etoile
   Matoury (2015/16 em diante) ficam à parte;
 - US Macouria = Macouria = "US Marcouria" (1996/97, erro de digitação); o Transit Macouria (= "Transit", 1981/82) e o AC
@@ -428,15 +448,18 @@ o nome curto ("Geldar", "St-Georges"):
   (1999/00); Cosma Foot = Cosma; ASC Agouado = Agouado; ASC Black Stars = Black Stars; ASU Grand Santi = Grand Santi; AS
   Awala = Awala; FC Spatial = Spatial; Olympique de Cayenne = Olympique = Olympique Cayenne; AS Oyapock (2005/06 a 2011/12) e
   FC Oyapock (2018/19 em diante) separados, sem fonte que ligue os dois;
-- homônimo de clube do banco leva o país: Racing Club e Red Star (Guiana Francesa).
+- homônimo de clube do banco leva o país: Racing Club e Red Star (Guiana Francesa);
+- cidades da Wikipédia en (Clubs, 2022/23) e fr (2016/17) (GUF1-006, revisão de 24/12): ASC Agouado = Apatou, ASC Karib =
+  Cayenne, ASC Ouest = Saint-Laurent-du-Maroni, Loyola OC = Remire-Montjoly, Dynamo de Soula = Macouria, Cosma Foot =
+  Saint-Laurent-du-Maroni.
 
 REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último ano), a primeira que casa vale.
 ```
 
 ## 8. O que não deu para coletar
 
-- **Edições sem jogos (38) e com parte dos jogos (4):** 28 só com o campeão (26 sem página; 1964/65 e 2001/02 com página só com o campeão); 1984/85 e 1994/95 só com o campeão e o vice (os dois primeiros da tabela); 1985/86, 1988/89 (os seis primeiros), 1990/91, 1992/93, 2000/01, 2019/20, 2020/21 e 2024/25 só com a tabela; 1981/82 (a tabela e as duas últimas rodadas), 1996/97, 1997/98 e 1998/99 com parte dos jogos. Das 21 edições com todos os jogos, 18 fecham com as tabelas da página; 2002/03, 2005/06 e 2008/09 têm uma diferença da própria página (explicada abaixo).
-- **Edições sem jogos** (38): 1962/63, 1963/64, 1964/65, 1965/66, 1966/67, 1967/68, 1968/69, 1969/70, 1970/71, 1971/72, 1972/73, 1973/74, 1974/75, 1975/76, 1976/77, 1977/78, 1978/79, 1979/80, 1980/81, 1982/83, 1983/84, 1984/85, 1985/86, 1986/87, 1987/88, 1988/89, 1989/90, 1990/91, 1991/92, 1992/93, 1993/94, 1994/95, 1995/96, 2000/01, 2001/02, 2019/20, 2020/21, 2024/25.
+- **Edições sem jogos (38) e com parte dos jogos (4):** 28 só com o campeão (26 sem página; 1964/65 e 2001/02 com página só com o campeão); 1984/85 e 1994/95 só com o campeão e o vice (os dois primeiros da tabela); 1985/86, 1988/89 (os seis primeiros), 1990/91, 1992/93, 2000/01, 2019/20 e 2020/21 só com a tabela; 2024/25 com a tabela da RSSSF e os 112 jogos do ogol (D-220); 1981/82 (a tabela e as duas últimas rodadas), 1996/97, 1997/98 e 1998/99 com parte dos jogos. Das 21 edições com todos os jogos, 18 fecham com as tabelas da página; 2002/03, 2005/06 e 2008/09 têm uma diferença da própria página (explicada abaixo).
+- **Edições sem jogos** (37): 1962/63, 1963/64, 1964/65, 1965/66, 1966/67, 1967/68, 1968/69, 1969/70, 1970/71, 1971/72, 1972/73, 1973/74, 1974/75, 1975/76, 1976/77, 1977/78, 1978/79, 1979/80, 1980/81, 1982/83, 1983/84, 1984/85, 1985/86, 1986/87, 1987/88, 1988/89, 1989/90, 1990/91, 1991/92, 1992/93, 1993/94, 1994/95, 1995/96, 2000/01, 2001/02, 2019/20, 2020/21.
 - **Décadas com menos da metade dos gols com autor:** 1980s, 1990s, 2000s, 2010s, 2020s.
 - **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1980s, 1990s, 2000s, 2010s, 2020s.
 - Árbitro e estatísticas de jogo: nenhuma fonte em lote.
@@ -444,9 +467,19 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 ## 9. Pendências e próximos passos
 
 - Sem página da RSSSF, 26 títulos ficam só com o campeão: 1962/63, 1963/64, 1965/66 a 1980/81, 1982/83, 1983/84, 1986/87, 1987/88, 1989/90, 1991/92, 1993/94 e 1995/96. Mais 2 têm página só com o campeão (1964/65 e 2001/02) e 2 só com os dois primeiros da tabela (1984/85 e 1994/95). Fonte que resolveria: a Ligue de Football de la Guyane, o France-Guyane da época ou a France Football, que a página de 1999/00 cita.
-- 8 edições têm só a tabela: 1985/86 (só pontos, e a página não sabe se é a final), 1988/89 (os seis primeiros), 1990/91 e 2000/01 (só pontos), 1992/93, 2019/20 e 2020/21 (na parada) e 2024/25. Outras 4 têm só parte dos jogos: 1981/82 (as rodadas 21 e 22), 1996/97, 1997/98 e 1998/99. Nos anos antigos a pontuação fica vazia (só 1992/93, com 3-2-1, deixa conferir); 0 gols com autor; artilheiros só de 2004/05 a 2006/07.
-- Identidades decididas sem fonte que as ligue: "Mana" de 1990/91 e 1992/93 = AS Jahouvey (ASJ Mana); US Saint-Élie = AS Saint-Elie. Ficam separados: AS Sinnamary (1985/86) do US Sinnamary, AS Oyapock do FC Oyapock, KC Kourou do SC Kouroucien e do Kourou FC, Mana SMA, AS Matoury, AC Macouria e FC Montsinery.
+- 7 edições têm só a tabela: 1985/86 (só pontos, e a página não sabe se é a final), 1988/89 (os seis primeiros), 1990/91 e 2000/01 (só pontos), 1992/93, 2019/20 e 2020/21 (na parada). A 2020/21 fica só com a tabela: os 60 jogos do ogol do cache (150135.json) ficam fora (D-220). A 2024/25 tem os 112 jogos das rodadas 1 a 16 do ogol (D-220 A, 189053.json), e a classificação é a tabela da RSSSF. Outras 4 têm só parte dos jogos: 1981/82 (as rodadas 21 e 22), 1996/97, 1997/98 e 1998/99. Nos anos antigos a pontuação fica vazia (só 1992/93, com 3-2-1, deixa conferir); 0 gols com autor; artilheiros só o 1º de cada ano, de 2004/05 a 2006/07 (RSSSF + Wikipédia en, D-75).
+- Identidades: AS Javouhey = ASJ Mana = AOJ Mana = "AO Javouhey de Mana" (ogol) = "Mana" (D-219 A; o "AOJ Mana" deixou de ser clube à parte, e a grafia "Jahouvey" fica nos nomes da fonte); US Saint-Élie = AS Saint-Elie. Ficam separados: AS Sinnamary (1985/86) do US Sinnamary, AS Oyapock do FC Oyapock, KC Kourou do SC Kouroucien e do Kourou FC, Mana SMA, FC Charvein, AS Matoury, AC Macouria e FC Montsinery.
+- Rebaixados: US Macouria em 2001/02, no fim, sem posição (frguy02); o Olympique de Cayenne de 2010/11 e 2011/12 fica rebaixado, com a nota de que jogou a seguinte. 2002/03: o "drw" Kouroucien x Cosma Foot entra como empate sem placar conhecido.
 - Ficam fora os 5 títulos de antes de 1962, as copas, a Promotion d'Honneur/Régional 2 e 3, a repescagem e a 2025/26, que não está na RSSSF. Escudos: o ogol tem a liga (competição 1738, edição /edicao/liga-da-guiana-francesa-2026-27/222067), mas às vezes devolve a página de outra competição no mesmo endereço; conferir o <title> antes de usar. 67 temporadas baixadas (data/cache/ogol-guf-1/), 28 clubes com nome no ogol.
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/guf-1.md`):
+
+- GUF1-001 (alta) B rebaixados — 2001/02: a página da temporada diz "Champions: AJ Saint-Georges. No further data available. Relegated: US Macouria. Promoted: EF Iracoubo" (linhas 11-13); o US Macouria não joga 2002/03 e volta em 2003/04 ("Promoted: ASC Remire a
+- GUF1-002 (media) C jogos (fonte nova) — 2024/25 (e 2020/21): o ogol (cache da coleta, data/cache/ogol-guf-1/189053.json, baixado só para os escudos) tem os 112 jogos das rodadas 1 a 16 da 2024/25 com placar (as rodadas 17 a 26 vêm "ANU"); a soma dá a tabela da RSSSF em vitórias, e
+- GUF1-003 (media) E clubes (identidade e nome) — 1994/95 a 2000/01; 2008/09 a 2016/17: o nome certo é Javouhey (a aldeia de Javouhey, em Mana): Wikipédia fr e en ("AS Javouhey", "AS Javouhey Mana"), Soccerway ("AS Javouhey Mana") e ogol ("AO Javouhey de Mana"); "Jahouvey" é a grafia da RSSSF. E a Wikipédia
+- GUF1-004 (baixa) A edições (texto) — 1962/63 a 1995/96 (30 edições), 1985/86, 1988/89, 1990/91, 2000/01, 2001/02: a classificacao_final.csv tem 12 clubes em 1985/86, 1990/91 e 2000/01 (as páginas frguy86, frguy91 e frguy01 dão a tabela inteira) | SUGESTÃO: num_clubes 12 nas três (e vazio, não 0, onde não se sabe); formato "sem jogos
+- GUF1-005 (baixa) D artilheiros — 2004/05; 2006/07: a Wikipédia en (Top goalscorers) confirma só o 1º de cada ano: 2004/05 Saint-Ange Golitin (Saint-Georges) 20, 2005/06 Guy Diagne (Le Geldar) 23 e 2006/07 Anson "Hudson" (Macouria) 19 (a RSSSF escreve "Udson"); do 2º para
+- GUF1-006 (baixa) E clubes (cidade) — todas: a Wikipédia en (Clubs, 2022/23) dá Agouado = Apatou, Karib = Cayenne, Ouest = Saint-Laurent-du-Maroni, Loyola = Rémire-Montjoly, Dynamo de Soula = Macouria; a fr de 2016/17 dá Cosma Foot = Saint-Laurent-du-Maroni | SUGES
 
 ## 10. Arquivos e comandos
 

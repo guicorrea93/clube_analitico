@@ -91,10 +91,11 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1952,4,Transvaal de Paramaribo,7,4,1,2,,,9,0,,RSSSF (suri52),
 1952,5,Xerxes de Paramaribo,7,2,1,4,9,23,5,0,,RSSSF (suri52),
 1952,6,Mariniers,7,2,0,5,,,2,-2,,RSSSF (suri52),punição/bônus de pontos (tabela publicada)
-1952,7,P.V.V.,7,1,0,6,,,2,0,,RSSSF (suri52),
+1952,7,P.V.V.,7,1,0,6,,,2,0,rebaixado,RSSSF (suri52),
 1952,8,Spes Patriae,7,0,1,6,5,21,1,0,rebaixado,RSSSF (suri52),
 1953,1,Robinhood,10,7,1,2,37,15,15,0,campeao,RSSSF (suri53),
 1953,2,M.V.V. de Paramaribo,,,,,,,,,vice,lista de campeões (RSSSF e Wikipédia),
+1953,3,Xerxes de Paramaribo,,,,,,,,,rebaixado,RSSSF (rebaixado fora da classificação parcial),posição desconhecida; a página dá como rebaixado
 1954/55,1,Robinhood,10,8,0,2,43,12,16,0,campeao,RSSSF (suri54),
 1954/55,2,Voorwaarts,10,7,1,2,,,15,0,vice,RSSSF (suri54),
 1954/55,3,Transvaal de Paramaribo,10,5,1,4,,,11,0,,RSSSF (suri54),
@@ -109,7 +110,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1955/56,6,M.V.V. de Paramaribo,3,1,2,0,9,8,4,0,,RSSSF (suri55),
 1955/56,7,N.A.K.S.,4,1,2,1,7,15,4,0,rebaixado,RSSSF (suri55),
 1955/56,8,P.V.V.,5,0,1,4,9,17,1,0,rebaixado,RSSSF (suri55),
-1955/56,9,Billiton,5,0,0,5,5,22,0,0,rebaixado,RSSSF (suri55),"rebaixado: RSSSF suri55 («NB: Billiton S.C., N.A.K.S. and P.V.V. relegated; no clubs promoted»)"
+1955/56,9,Billiton,5,0,0,5,5,22,0,0,rebaixado,RSSSF (suri55),
 1956,1,Robinhood,5,5,0,0,,,10,0,campeao,"RSSSF (suri56, tabela parcial)",ordem do meio do campeonato (tabela «at halfway stage» da suri56); a página não diz quem foi o vice
 1956,2,Voorwaarts,5,4,0,1,,,8,0,,"RSSSF (suri56, tabela parcial)",ordem do meio do campeonato (tabela «at halfway stage» da suri56); a página não diz quem foi o vice
 1956,3,Transvaal de Paramaribo,,,,,,,,,,"RSSSF (suri56, tabela parcial)",ordem do meio do campeonato (tabela «at halfway stage» da suri56); a página não diz quem foi o vice
@@ -140,7 +141,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1960,3,Coronie Boys,4,2,1,1,7,10,5,0,,"calculada (fase alcançada, pontos, saldo, gols pró)",
 1960,4,Transvaal de Paramaribo,4,2,0,2,7,6,4,0,,"calculada (fase alcançada, pontos, saldo, gols pró)",
 1960,5,Voorwaarts,2,0,1,1,2,4,1,0,,"calculada (fase alcançada, pontos, saldo, gols pró)",
-1960,6,M.V.V. de Paramaribo,0,0,0,0,0,0,0,0,,"calculada (fase alcançada, pontos, saldo, gols pró)",
+1960,6,M.V.V. de Paramaribo,0,0,0,0,0,0,0,0,,"calculada (fase alcançada, pontos, saldo, gols pró)","não rebaixado: o campeonato de 1960 foi anulado e não houve rebaixamento; o M.V.V., que tinha desistido, voltou à 1ª divisão em 1961 (suri60: «no relegation took place, and M.V.V. were allowed to enter the Hoofdklasse in 1961»)"
 1960,7,Sonny Boys,3,0,0,3,2,10,0,0,,"calculada (fase alcançada, pontos, saldo, gols pró)",
 1961,1,Leo Victor,16,9,4,3,34,23,22,0,campeao,RSSSF (suri61),
 1961,2,Transvaal de Paramaribo,16,8,6,2,26,10,22,0,vice,RSSSF (suri61),
@@ -170,15 +171,25 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1963/64,9,N.A.K.S.,16,2,0,14,19,53,4,0,rebaixado,calculada (soma dos jogos: o clube não está na tabela publicada),
 1964,1,Robinhood,16,13,3,0,61,16,29,0,campeao,RSSSF (suri64),
 1964,2,Transvaal de Paramaribo,,,,,,,,,vice,lista de campeões (RSSSF e Wikipédia),
+1964,3,Leo Victor,,,,,,,,,,"RSSSF (suri64, Top Final Table)",
+1964,4,Hercules de Paramaribo,,,,,,,,,rebaixado,RSSSF (rebaixado fora da classificação parcial),posição desconhecida; a página dá como rebaixado
+1964,5,Uruguay,,,,,,,,,rebaixado,RSSSF (rebaixado fora da classificação parcial),posição desconhecida; a página dá como rebaixado
 1965,1,Transvaal de Paramaribo,,,,,,,,,campeao,lista de campeões (RSSSF e Wikipédia),
 1965,2,Robinhood,16,12,3,1,48,20,27,0,vice,RSSSF (suri65),
+1965,3,Leo Victor,,,,,,,,,,"RSSSF (suri65, Top Final Table)",
+1965,4,Sonny Boys,,,,,,,,,rebaixado,RSSSF (rebaixado fora da classificação parcial),posição desconhecida; a página dá como rebaixado
 1966,1,Transvaal de Paramaribo,,,,,,,,,campeao,lista de campeões (RSSSF e Wikipédia),
 1966,6,Robinhood,16,6,4,6,36,28,16,0,,RSSSF (suri66),
+1966,7,Barcelona de Paramaribo,,,,,,,,,rebaixado,RSSSF (rebaixado fora da classificação parcial),posição desconhecida; a página dá como rebaixado
+1966,8,Nautico de Paramaribo,,,,,,,,,rebaixado,RSSSF (rebaixado fora da classificação parcial),posição desconhecida; a página dá como rebaixado
 1967,1,Transvaal de Paramaribo,,,,,,,,,campeao,lista de campeões (RSSSF e Wikipédia),
 1967,2,M.V.V. de Paramaribo,,,,,,,,,vice,lista de campeões (RSSSF e Wikipédia),
 1967,3,Robinhood,16,11,1,4,45,16,23,0,,RSSSF (suri67),
+1967,4,N.A.K.S.,,,,,,,,,rebaixado,RSSSF (rebaixado fora da classificação parcial),posição desconhecida; a página dá como rebaixado
 1968,1,Transvaal de Paramaribo,,,,,,,,,campeao,lista de campeões (RSSSF e Wikipédia),
 1968,2,Robinhood,17,11,2,4,40,21,24,0,vice,RSSSF (suri68),
+1968,3,Leo Victor,,,,,,,,,,"RSSSF (suri68, Top Final Table)",
+1968,4,Paramount,,,,,,,,,rebaixado,RSSSF (rebaixado fora da classificação parcial),posição desconhecida; a página dá como rebaixado
 1969,1,Transvaal de Paramaribo,17,13,2,2,56,23,28,0,campeao,RSSSF (suri69),
 1969,2,M.V.V. de Paramaribo,17,10,3,4,49,30,23,0,vice,RSSSF (suri69),
 1969,3,Leo Victor,17,9,4,4,35,18,22,0,,RSSSF (suri69),
@@ -198,14 +209,14 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1970,8,Funmakers,9,1,3,5,9,18,5,0,rebaixado,RSSSF (suri70),
 1970,9,Sonny Boys,9,1,2,6,13,26,4,0,rebaixado,RSSSF (suri70),
 1971,1,Robinhood,16,10,4,2,41,16,24,0,campeao,"RSSSF (suri71, Top Final Table)",
-1971,2,Transvaal de Paramaribo,2,1,0,1,5,5,2,0,vice,RSSSF (suri71),
-1971,3,Coronie Boys,2,1,1,0,3,2,3,0,,RSSSF (suri71),
-1971,4,M.V.V. de Paramaribo,2,1,0,1,5,3,2,0,,RSSSF (suri71),
-1971,5,P.V.V.,1,1,0,0,3,2,2,0,,RSSSF (suri71),
-1971,6,Voorwaarts,2,0,2,0,0,0,2,0,,RSSSF (suri71),
-1971,7,Jai Hind,1,0,1,0,2,2,1,0,,RSSSF (suri71),
-1971,8,Leo Victor,2,0,1,1,1,3,1,0,,RSSSF (suri71),
-1971,9,Tuna,2,0,0,2,2,6,0,0,,RSSSF (suri71),
+1971,2,Transvaal de Paramaribo,2,1,0,1,5,5,2,0,vice,RSSSF (suri71),posição pela Top Final Table (suri71); os números são de uma tabela de antes do fim
+1971,3,Voorwaarts,2,0,2,0,0,0,2,0,,RSSSF (suri71),posição pela Top Final Table (suri71); os números são de uma tabela de antes do fim
+1971,4,Coronie Boys,2,1,1,0,3,2,3,0,,RSSSF (suri71),"posição desconhecida (a Top Final Table da página só dá 1º, 2º, 3º, 5º); na ordem da tabela de antes do fim"
+1971,5,Tuna,2,0,0,2,2,6,0,0,,RSSSF (suri71),posição pela Top Final Table (suri71); os números são de uma tabela de antes do fim
+1971,6,M.V.V. de Paramaribo,2,1,0,1,5,3,2,0,,RSSSF (suri71),"posição desconhecida (a Top Final Table da página só dá 1º, 2º, 3º, 5º); na ordem da tabela de antes do fim"
+1971,7,P.V.V.,1,1,0,0,3,2,2,0,,RSSSF (suri71),"posição desconhecida (a Top Final Table da página só dá 1º, 2º, 3º, 5º); na ordem da tabela de antes do fim"
+1971,8,Jai Hind,1,0,1,0,2,2,1,0,,RSSSF (suri71),"posição desconhecida (a Top Final Table da página só dá 1º, 2º, 3º, 5º); na ordem da tabela de antes do fim"
+1971,9,Leo Victor,2,0,1,1,1,3,1,0,,RSSSF (suri71),"posição desconhecida (a Top Final Table da página só dá 1º, 2º, 3º, 5º); na ordem da tabela de antes do fim"
 1973/74,1,Transvaal de Paramaribo,18,14,3,1,,,31,0,campeao,RSSSF (suri73),
 1973/74,2,Robinhood,18,11,1,6,31,23,23,0,vice,RSSSF (suri73),
 1973/74,3,M.V.V. de Paramaribo,18,,,,,,21,,,"RSSSF (suri73, tabela parcial)",
@@ -229,7 +240,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1975/76,1,Robinhood,19,16,2,1,56,16,34,0,campeao,"RSSSF (suri75, Top Final Table)",
 1975/76,2,Voorwaarts,16,12,1,3,39,20,25,0,vice,RSSSF (suri75),
 1975/76,3,Transvaal de Paramaribo,14,8,2,4,34,17,18,0,,RSSSF (suri75),
-1975/76,4,Leo Victor,15,6,4,5,32,33,14,-2,,RSSSF (suri75),punição/bônus de pontos (tabela publicada)
+1975/76,4,Leo Victor,15,6,4,5,32,33,14,-2,,RSSSF (suri75),os números da página não fecham com os pontos (a página não fala em punição)
 1975/76,5,Jai Hind,16,4,3,9,19,34,11,0,,RSSSF (suri75),
 1975/76,6,Paloeloe,16,4,3,9,16,32,11,0,,RSSSF (suri75),
 1975/76,7,Tuna,9,3,1,5,12,17,7,,,"RSSSF (suri75, tabela de outro momento)",
@@ -268,24 +279,41 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1978,10,Paramount,9,0,1,8,6,31,1,0,rebaixado,RSSSF (suri78),
 1979/80,1,Robinhood,10,8,0,2,26,10,16,0,campeao,RSSSF (suri79),
 1979/80,2,Transvaal de Paramaribo,,,,,,,,,vice,lista de campeões (RSSSF e Wikipédia),
+1979/80,3,Indramaju,,,,,,,,,rebaixado,RSSSF (rebaixado fora da classificação parcial),posição desconhecida; a página dá como rebaixado
 1980/81,1,Robinhood,10,7,2,1,18,4,16,0,campeao,RSSSF (suri80),
 1980/81,2,Transvaal de Paramaribo,,,,,,,,,vice,lista de campeões (RSSSF e Wikipédia),
+1980/81,3,Leo Victor,,,,,,,,,,"RSSSF (suri80, Top Final Table)",
+1980/81,4,Fortuna,,,,,,,,,rebaixado,RSSSF (rebaixado fora da classificação parcial),posição desconhecida; a página dá como rebaixado
 1981/82,1,Robinhood,10,6,3,1,20,5,15,0,campeao,RSSSF (suri81),
 1981/82,2,Transvaal de Paramaribo,,,,,,,,,vice,lista de campeões (RSSSF e Wikipédia),
+1981/82,3,Voorwaarts,,,,,,,,,,"RSSSF (suri81, Top Final Table)",
+1981/82,4,Paloeloe,,,,,,,,,rebaixado,RSSSF (rebaixado fora da classificação parcial),posição desconhecida; a página dá como rebaixado
 1982/83,1,Leo Victor,,,,,,,,,campeao,lista de campeões (RSSSF e Wikipédia),
 1982/83,2,Robinhood,10,7,2,1,15,7,16,0,vice,RSSSF (suri82),
+1982/83,3,Boxel,,,,,,,,,rebaixado,RSSSF (rebaixado fora da classificação parcial),posição desconhecida; a página dá como rebaixado
 1983/84,1,Robinhood,10,6,2,2,20,6,14,0,campeao,RSSSF (suri83),
 1983/84,2,Transvaal de Paramaribo,,,,,,,,,vice,lista de campeões (RSSSF e Wikipédia),
+1983/84,3,Paraguay,,,,,,,,,rebaixado,RSSSF (rebaixado fora da classificação parcial),posição desconhecida; a página dá como rebaixado
+1983/84,4,Takdier Boys,,,,,,,,,rebaixado,RSSSF (rebaixado fora da classificação parcial),posição desconhecida; a página dá como rebaixado
 1984,1,Robinhood,10,7,1,2,16,6,15,0,campeao,RSSSF (suri84),
 1984,2,Transvaal de Paramaribo,,,,,,,,,vice,lista de campeões (RSSSF e Wikipédia),
+1984,3,Producers,,,,,,,,,rebaixado,RSSSF (rebaixado fora da classificação parcial),posição desconhecida; a página dá como rebaixado
 1985/86,1,Robinhood,18,13,4,1,45,16,30,0,campeao,RSSSF (suri85),
 1985/86,2,Transvaal de Paramaribo,,,,,,,,,vice,lista de campeões (RSSSF e Wikipédia),
+1985/86,3,Jai Hind,,,,,,,,,rebaixado,RSSSF (rebaixado fora da classificação parcial),posição desconhecida; a página dá como rebaixado
+1985/86,4,Leo Victor,,,,,,,,,rebaixado,RSSSF (rebaixado fora da classificação parcial),posição desconhecida; a página dá como rebaixado
 1986,1,Robinhood,10,8,1,1,25,4,17,0,campeao,RSSSF (suri86),
 1986,2,Paloeloe,,,,,,,,,vice,lista de campeões (RSSSF e Wikipédia),
+1986,3,Producers,,,,,,,,,rebaixado,RSSSF (rebaixado fora da classificação parcial),posição desconhecida; a página dá como rebaixado
+1986,4,Real Moengotapoe,,,,,,,,,rebaixado,RSSSF (rebaixado fora da classificação parcial),posição desconhecida; a página dá como rebaixado
 1987/88,1,Robinhood,20,16,1,3,70,21,33,0,campeao,RSSSF (suri87),
 1987/88,2,Leo Victor,,,,,,,,,vice,lista de campeões (RSSSF e Wikipédia),
+1987/88,3,Santos de Nickerie,,,,,,,,,rebaixado,RSSSF (rebaixado fora da classificação parcial),posição desconhecida; a página dá como rebaixado
+1987/88,4,Voorwaarts,,,,,,,,,rebaixado,RSSSF (rebaixado fora da classificação parcial),posição desconhecida; a página dá como rebaixado
 1988,1,Robinhood,18,14,2,2,38,10,30,0,campeao,RSSSF (suri88),
 1988,2,Transvaal de Paramaribo,,,,,,,,,vice,lista de campeões (RSSSF e Wikipédia),
+1988,3,Jai Hind,,,,,,,,,rebaixado,RSSSF (rebaixado fora da classificação parcial),posição desconhecida; a página dá como rebaixado
+1988,4,P.V.V.,,,,,,,,,rebaixado,RSSSF (rebaixado fora da classificação parcial),posição desconhecida; a página dá como rebaixado
 1989/90,1,Robinhood,18,12,5,1,33,7,29,0,campeao,RSSSF (suri89),
 1989/90,2,Transvaal de Paramaribo,,,,,,,,,vice,lista de campeões (RSSSF e Wikipédia),
 1990/91,1,Transvaal de Paramaribo,,,,,,,,,campeao,lista de campeões da RSSSF (campeão e vice),
@@ -385,7 +413,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2001/02,9,FCS Nacional,26,7,8,11,31,36,29,0,,RSSSF (suri01),
 2001/02,10,Leo Victor,26,7,7,12,44,49,28,0,,RSSSF (suri01),
 2001/02,11,Ricanaumoffo,26,6,8,12,23,40,26,0,,RSSSF (suri01),
-2001/02,12,DEGO,26,6,4,16,29,45,23,1,,RSSSF (suri01),punição/bônus de pontos (tabela publicada)
+2001/02,12,DEGO,26,6,4,16,29,45,23,1,,RSSSF (suri01),os números da página não fecham com os pontos (a página não fala em punição)
 2001/02,13,Young Rhythm,26,5,6,15,31,56,21,0,rebaixado,RSSSF (suri01),
 2001/02,14,SV Moengotapoe,26,2,3,21,20,81,9,0,rebaixado,RSSSF (suri01),
 2002/03,1,FCS Nacional,24,16,4,4,61,21,52,0,campeao,RSSSF (suri03),
@@ -624,11 +652,11 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2023,6,Transvaal de Paramaribo,24,12,5,7,53,37,41,0,,RSSSF (suri2023),
 2023,7,Voorwaarts,24,10,6,8,31,29,36,0,,RSSSF (suri2023),
 2023,8,Broki,24,9,3,12,38,52,30,0,,RSSSF (suri2023),
-2023,9,S.N.L.,24,7,5,12,35,51,26,0,,RSSSF (suri2023),
+2023,9,S.N.L.,24,7,5,12,35,51,26,0,rebaixado,RSSSF (suri2023),"rebaixado: RSSSF suri2023 («SNL, Slee Junior, Santos and Sunny Point (who had won promotion) were effectively relegated»)"
 2023,10,Flora,24,6,6,12,36,57,24,0,,RSSSF (suri2023),
-2023,11,Slee Junior,24,6,5,13,46,51,23,0,,RSSSF (suri2023),
+2023,11,Slee Junior,24,6,5,13,46,51,23,0,rebaixado,RSSSF (suri2023),"rebaixado: RSSSF suri2023 («SNL, Slee Junior, Santos and Sunny Point (who had won promotion) were effectively relegated»)"
 2023,12,Inter Wanica,24,5,3,16,30,66,18,0,,RSSSF (suri2023),
-2023,13,Santos de Nickerie,24,1,3,20,20,104,6,0,,RSSSF (suri2023),
+2023,13,Santos de Nickerie,24,1,3,20,20,104,6,0,rebaixado,RSSSF (suri2023),
 2024,1,Robinhood,21,14,7,0,56,17,49,0,campeao,RSSSF (suri2024 + jogos da fase final),
 2024,2,Transvaal de Paramaribo,21,14,4,3,48,12,46,0,vice,RSSSF (suri2024 + jogos da fase final),
 2024,3,Voorwaarts,20,10,6,4,23,13,36,0,,RSSSF (suri2024 + jogos da fase final),

@@ -41,3 +41,10 @@ NAO_REBAIXADOS: dict[str, tuple[str, str]] = {
     # do RC5-108, achado na conferência de 23/12)
     "1989/90": ("Palmares", "marcado 'Relegated' na tabela, mas foi mantido na 1ª divisão porque a edição de 1990 foi cancelada (RSSSF cos89)"),
 }
+
+
+# motivo do ajuste de pontos que a página explica numa frase que a regra comum não lê: (temporada, clube) -> motivo
+MOTIVO_AJUSTE: dict[tuple[str, str], str] = {
+    # cos88 l.37 e l.44-45: "1.CD Saprissa 10 5 4 1 21- 7 15 [1,0]" e "NB: bonus for winning 9-match stages in regular season"
+    ("1988/89", "Saprissa"): "bônus de pontos pelas etapas da fase regular («bonus for winning 9-match stages», RSSSF cos88)",
+}

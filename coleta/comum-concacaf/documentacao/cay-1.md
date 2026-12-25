@@ -4,12 +4,12 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 
 ## 1. O que temos
 
-- **Edições:** 55, de 1970/71 a 2025/26; 2 sem jogos.
-- **Jogos:** 3074 (2941 com placar); **gols:** 11681; **gols com autor:** 409 (4%); **cartões:** 0.
-- **Clubes:** 75; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
+- **Edições:** 55, de 1970/71 a 2025/26; 1 sem jogos.
+- **Jogos:** 3170 (3025 com placar); **gols:** 11954; **gols com autor:** 409 (3%); **cartões:** 0.
+- **Clubes:** 75; **artilheiros:** 12 edições com artilheiro (13 linhas, com empates).
 - **Classificação final:** 55 edições; **tabelas publicadas guardadas para conferência:** 727 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 56be6d25.
-- **Observação da competição:** Liga nacional da CIFA de 1970/71 a 2025/26 (Soccer League, Division One, National League Division One, Foster's League, CIFA Premier League), uma edição por título da lista de campeões da RSSSF (55 títulos; 1982/83 não houve liga), com os playoffs de campeonato como fases. Até 2007/08 quase sempre só parte dos jogos (fonte de jornal); de 2008/09 em diante os jogos completos, menos 2011/12, 2022, 2022/23 e 2024/25.
+- **No banco:** ainda não; **último commit do pacote:** 56be6d253.
+- **Observação da competição:** Liga nacional da CIFA de 1970/71 a 2025/26 (Soccer League, Division One, National League Division One, Foster's League, CIFA Premier League), uma edição por título da lista de campeões da RSSSF (55 títulos; 1982/83 não houve liga), com os playoffs de campeonato como fases. Até 2007/08 quase sempre só parte dos jogos (fonte de jornal); de 2008/09 em diante os jogos completos (os de 2011/12 do ogol), menos 2022, 2022/23 e 2024/25.
 
 ## 2. Edições, fontes e regras
 
@@ -38,12 +38,13 @@ houve liga), com os playoffs de campeonato como fases da edição:
 
 ## 3. Conferência
 
-Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
+Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da RSSSF (e a imprensa ou a Wikipédia onde a edição diz; a fonte de cada linha está na classificação) (VIN1-014, GRN1-022).
 
 - **Edições em que todas as tabelas fecham com os jogos:** 19.
-- **Edições com alguma tabela divergente** (1; motivo no relatório, na edição): 2018/19.
-- **Edições sem tabela para conferir** (35): 1974/75, 1975/76, 1976/77, 1977/78, 1978/79, 1979/80, 1980/81, 1981/82, 1983/84, 1984/85, 1985/86, 1987, 1988/89, 1989/90, 1990/91, 1991/92, 1992/93, 1993/94, 1994/95, 1995/96, 1996/97, 1997/98, 1998/99, 1999/00, 2000/01, 2002/03, 2003/04, 2004/05, 2005/06, 2006/07, 2007/08, 2011/12, 2022, 2022/23, 2024/25.
+- **Edições com alguma tabela divergente** (2; motivo no relatório, na edição): 2011/12, 2018/19.
+- **Edições sem tabela para conferir** (34): 1974/75, 1975/76, 1976/77, 1977/78, 1978/79, 1979/80, 1980/81, 1981/82, 1983/84, 1984/85, 1985/86, 1987, 1988/89, 1989/90, 1990/91, 1991/92, 1992/93, 1993/94, 1994/95, 1995/96, 1996/97, 1997/98, 1998/99, 1999/00, 2000/01, 2002/03, 2003/04, 2004/05, 2005/06, 2006/07, 2007/08, 2022, 2022/23, 2024/25.
 - **Edições com menos jogos que o esperado:** nenhuma.
+- **Edições só com parte dos jogos** (a página não traz todos; 34): 1974/75, 1975/76, 1976/77, 1977/78, 1978/79, 1979/80, 1980/81, 1981/82, 1983/84, 1984/85, 1985/86, 1987, 1988/89, 1989/90, 1990/91, 1991/92, 1992/93, 1993/94, 1994/95, 1995/96, 1996/97, 1997/98, 1998/99, 1999/00, 2000/01, 2002/03, 2003/04, 2004/05, 2005/06, 2006/07, 2007/08, 2022, 2022/23, 2024/25.
 - **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): 2009/10 (85 de 84), 2015/16 (85 de 84), 2023/24 (57 de 56).
 
 ## 4. Cobertura de cada campo, por década
@@ -53,10 +54,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1970s | 10 | 542 | 67% | 0% | 70% | 0% | 0% | 0% | 0% | 0.0 |
-| 1980s | 9 | 320 | 92% | 0% | 9% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 10 | 451 | 80% | 0% | 49% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 10 | 656 | 69% | 0% | 61% | 0% | 0% | 0% | 19% | 0.0 |
-| 2010s | 10 | 753 | 99% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 1980s | 9 | 321 | 93% | 0% | 9% | 0% | 0% | 0% | 0% | 0.0 |
+| 1990s | 10 | 456 | 80% | 0% | 49% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 10 | 662 | 70% | 0% | 60% | 0% | 0% | 0% | 19% | 0.0 |
+| 2010s | 10 | 837 | 99% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 6 | 352 | 97% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na CONCACAF: nenhuma fonte em lote tem.
@@ -123,12 +124,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2004/05: jogos incompletos; 2 grupos + mata-mata
 - 2005/06 a 2006/07: jogos incompletos; pontos corridos + mata-mata
 - 2007/08: jogos incompletos; pontos corridos
-- 2008/09 a 2010/11: pontos corridos
-- 2011/12: jogos incompletos; mata-mata
-- 2012/13 a 2020/21: pontos corridos
+- 2008/09 a 2020/21: pontos corridos
 - 2022 a 2022/23: jogos incompletos; pontos corridos
 - 2023/24: pontos corridos
-- 2024/25: jogos incompletos; mata-mata
+- 2024/25: jogos incompletos; pontos corridos (só a tabela)
 - 2025/26: pontos corridos
 
 **Fases e grupos de cada edição com mais de uma fase:**
@@ -151,27 +150,27 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Observações das edições:**
 
-- 1974/75: jogos incompletos: a página da RSSSF tem só parte dos jogos (fonte de jornal)
-- 1975/76: jogos incompletos: a página da RSSSF tem só parte dos jogos (fonte de jornal)
-- 1976/77: jogos incompletos: a página da RSSSF tem só parte dos jogos (fonte de jornal)
-- 1977/78: jogos incompletos: a página da RSSSF tem só parte dos jogos (fonte de jornal)
-- 1978/79: jogos incompletos: a página da RSSSF tem só parte dos jogos (fonte de jornal)
-- 1979/80: jogos incompletos: a página da RSSSF tem só parte dos jogos (fonte de jornal)
-- 1980/81: jogos incompletos: a página da RSSSF tem só parte dos jogos (fonte de jornal)
-- 1981/82: jogos incompletos: a página da RSSSF tem só parte dos jogos (fonte de jornal)
-- 1983/84: jogos incompletos: a página da RSSSF tem só parte dos jogos (fonte de jornal)
-- 1984/85: jogos incompletos: a página da RSSSF tem só parte dos jogos (fonte de jornal)
+- 1974/75: jogos incompletos: a página da RSSSF tem só parte dos jogos (fonte de jornal); classificação: a posição dos 2 primeiros é a do topo da tabela final ("Top Final Table"); os números de todos e a ordem dos outros são da tabela de 04/11/1974, do meio da temporada (4 a 7 jogos por clube)
+- 1975/76: jogos incompletos: a página da RSSSF tem só parte dos jogos (fonte de jornal); classificação: a posição dos 2 primeiros é a do topo da tabela final ("Top Final Table"); os números de todos e a ordem dos outros são da tabela de 11/03/1976, de antes do fim (13 a 18 jogos por clube)
+- 1976/77: jogos incompletos: a página da RSSSF tem só parte dos jogos (fonte de jornal); classificação: a posição é a da ordem final da página ("Final Standings"); os números são da tabela de 22/02/1977, de antes do fim (11 a 13 jogos por clube)
+- 1977/78: jogos incompletos: a página da RSSSF tem só parte dos jogos (fonte de jornal); classificação: a posição e os números são da tabela da metade do campeonato ("Halfway Table", 21/02/1978; 11 jogos por clube); a página não tem a tabela final
+- 1978/79: jogos incompletos: a página da RSSSF tem só parte dos jogos (fonte de jornal); classificação: a posição dos 2 primeiros é a do topo da tabela final ("Top Final Table"); os números de todos e a ordem dos outros são da tabela da divisão da liga em duas, depois do 1º turno ("Table at split", 11 jogos por clube)
+- 1979/80: jogos incompletos: a página da RSSSF tem só parte dos jogos (fonte de jornal); classificação: os 3 primeiros com a posição e os números do topo da tabela final ("Top Final Table"); os outros 7 com a ordem e os números da tabela de 11/03/1980, de antes do fim (13 a 18 jogos por clube)
+- 1980/81: jogos incompletos: a página da RSSSF tem só parte dos jogos (fonte de jornal); classificação: a posição e os números são da tabela de 11/11/1980, do começo do campeonato (2 a 5 jogos por clube); a página não tem a tabela final
+- 1981/82: jogos incompletos: a página da RSSSF tem só parte dos jogos (fonte de jornal); classificação: a posição dos 4 primeiros é a do topo da tabela final ("Top Final Table"); os números de todos e a ordem dos outros são da tabela de 25/11/1981, do meio da temporada (5 a 7 jogos por clube)
+- 1983/84: jogos incompletos: a página da RSSSF tem só parte dos jogos (fonte de jornal); classificação: a posição dos 2 primeiros é a do topo da tabela final ("Top Final Table"); os números de todos e a ordem dos outros são da tabela de 13/02/1984, do meio da temporada (7 a 9 jogos por clube)
+- 1984/85: jogos incompletos: a página da RSSSF tem só parte dos jogos (fonte de jornal); classificação: só os 3 primeiros têm posição (o topo da tabela final, "Top Final Table": o campeão com a campanha, o 2º e o 3º só com a posição); os outros 10 clubes jogaram (estão nos jogos) e ficam fora da classificação (D-38)
 - 1985/86: jogos incompletos: a página da RSSSF tem só parte dos jogos (fonte de jornal)
 - 1987: jogos incompletos: a página da RSSSF tem só parte dos jogos (fonte de jornal)
-- 1988/89: jogos incompletos: a página da RSSSF tem só parte dos jogos (fonte de jornal)
-- 1989/90: jogos incompletos: a página da RSSSF tem só parte dos jogos (fonte de jornal)
-- 1990/91: jogos incompletos: a página da RSSSF tem só parte dos jogos (fonte de jornal)
+- 1988/89: jogos incompletos: a página da RSSSF tem só parte dos jogos (fonte de jornal); classificação: a posição dos 2 primeiros é a do topo da tabela final ("Top Final Table"); os números de todos e a ordem dos outros são da tabela de 17/02/1989, do meio da temporada (7 a 9 jogos por clube)
+- 1989/90: jogos incompletos: a página da RSSSF tem só parte dos jogos (fonte de jornal); classificação: a posição dos 4 primeiros é a do quadrangular final ("Final Four"); a dos outros, a da tabela de 19/01/1990, do meio da fase de liga (4 a 7 jogos por clube), de onde são os números de todos; 7º e 8º pelo desempate do rebaixamento
+- 1990/91: jogos incompletos: a página da RSSSF tem só parte dos jogos (fonte de jornal); classificação: a posição dos 3 primeiros é a do topo da tabela final ("Top Final Table"); os números de todos e a ordem dos outros são da tabela da metade do campeonato ("Reported Halfway Table", 27/12/1990; 7 jogos por clube): por isso o campeão CNB aparece com 9 pontos, atrás de dois clubes com 10
 - 1991/92: jogos incompletos: a página da RSSSF tem só parte dos jogos (fonte de jornal)
-- 1992/93: jogos incompletos: a página da RSSSF tem só parte dos jogos (fonte de jornal)
-- 1993/94: jogos incompletos: a página da RSSSF tem só parte dos jogos (fonte de jornal)
+- 1992/93: jogos incompletos: a página da RSSSF tem só parte dos jogos (fonte de jornal); classificação: a posição e os números são da tabela de 25/01/1993 (11 a 12 jogos por clube), que já dá o campeão; a página não tem a tabela final
+- 1993/94: jogos incompletos: a página da RSSSF tem só parte dos jogos (fonte de jornal); classificação: a posição dos 2 primeiros é a do topo da tabela final ("Top Final Table"); os números de todos e a ordem dos outros são da tabela da metade do campeonato ("Halfway Table", 20/10/1993; 6 jogos por clube)
 - 1994/95: jogos incompletos: a página da RSSSF tem só parte dos jogos (fonte de jornal)
-- 1995/96: jogos incompletos: a página da RSSSF tem só parte dos jogos (fonte de jornal)
-- 1996/97: jogos incompletos: a página da RSSSF tem só parte dos jogos (fonte de jornal)
+- 1995/96: jogos incompletos: a página da RSSSF tem só parte dos jogos (fonte de jornal); classificação: a posição e os números são da tabela de 05/03/1996 ("Reported Table"; 13 a 14 jogos por clube), a última da página, que não a dá como final
+- 1996/97: jogos incompletos: a página da RSSSF tem só parte dos jogos (fonte de jornal); classificação: a posição e os números são da tabela de 17/03/1997 (13 a 14 jogos por clube), a última da página, que não a dá como final
 - 1997/98: jogos incompletos: a página da RSSSF tem só parte dos jogos (fonte de jornal); pontuação: empate decidido nos pênaltis: 3 pontos por vitória, 2 pelo empate com vitória nos pênaltis e 1 pelo empate com derrota nos pênaltis (a classificação é a tabela publicada)
 - 1998/99: jogos incompletos: a página da RSSSF tem só parte dos jogos (fonte de jornal); pontuação: empate decidido nos pênaltis: 3 pontos por vitória, 2 pelo empate com vitória nos pênaltis e 1 pelo empate com derrota nos pênaltis (a classificação é a tabela publicada)
 - 1999/00: jogos incompletos: a página da RSSSF tem só parte dos jogos (fonte de jornal); pontuação: empate decidido nos pênaltis: 3 pontos por vitória, 2 pelo empate com vitória nos pênaltis e 1 pelo empate com derrota nos pênaltis (a classificação é a tabela publicada)
@@ -180,9 +179,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2003/04: jogos incompletos: a página da RSSSF tem só parte dos jogos (fonte de jornal)
 - 2004/05: jogos incompletos: a página da RSSSF tem só parte dos jogos (fonte de jornal)
 - 2005/06: jogos incompletos: a página da RSSSF tem só parte dos jogos (fonte de jornal)
-- 2006/07: jogos incompletos: a página da RSSSF tem só parte dos jogos (fonte de jornal)
-- 2007/08: jogos incompletos: a página da RSSSF tem só parte dos jogos (fonte de jornal)
-- 2011/12: jogos incompletos: a página da RSSSF tem só a tabela final (nenhum jogo da 1ª divisão)
+- 2006/07: jogos incompletos: a página da RSSSF tem só parte dos jogos (fonte de jornal); classificação: a fase alcançada e, dentro dela, as tabelas das zonas de 03/04/2007 (16 a 18 jogos por clube), as últimas da página, que não as dá como finais
+- 2007/08: jogos incompletos: a página da RSSSF tem só parte dos jogos (fonte de jornal); classificação: a posição e os números são da tabela de 23/05/2008 (a de 08/05 completada pela página com os jogos seguintes; 19 a 20 jogos por clube), que não é dada como final
+- 2011/12: a classificação é a tabela final da página (cayman2012), que não tem os jogos; os 84 jogos (8 clubes, 3 turnos, de 18/09/2011 a 09/05/2012) vêm do ogol, com a data do ogol (nas outras temporadas ele dá o mesmo dia da RSSSF ou o seguinte) (regra da D-78/D-139); a soma deles dá a tabela em vitórias, empates, derrotas e pontos nos 8 clubes e nos gols em 5: Elite SC (49-16 na tabela, 52-19 nos jogos), Bodden Town FC (56-28 x 55-29) e Future SC (14-50 x 18-52) diferem; fica a tabela da RSSSF
 - 2022: jogos incompletos: a página da RSSSF tem só parte dos jogos (fonte de jornal)
 - 2022/23: jogos incompletos: a página da RSSSF tem só parte dos jogos (fonte de jornal)
 - 2024/25: jogos incompletos: a página da RSSSF tem só a tabela final (nenhum jogo)
@@ -268,7 +267,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2024/25 | Elite SC | 345 FC |
 | 2025/26 | Elite SC | Academy SC |
 
-**Rebaixados marcados na classificação:** 33 em 25 edições (só onde a tabela publicada marca a queda); quem mais caiu: East End United (5), Roma United (5), Sunset FC (3), Future SC (3), Naya Sporting (2).
+**Rebaixados marcados na classificação:** 35 em 25 edições (só onde a tabela publicada marca a queda); quem mais caiu: East End United (5), Roma United (4), Sunset FC (3), Future SC (3), Naya Sporting (2).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -321,8 +320,10 @@ Registradas em `coleta/cay-1/explicacoes.py`; cada uma também aparece no relat�
 - **cayman04 · 133:** «Week 22» → «Week 22 [date unknown]»: rodada sem data: não herda a de 27/01
 - **cayman04 · 158:** «[Mar ?]» → «[date unknown]»: data só com o mês e "?": não herda a de 07/03
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 8)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 10)
 
+- **1970/71 · cayman71:90:** [vale o placar de campo, gm = 2, gv = 2, obs_extra = a página dá só "drw" (empate); o 2-2 vem da tabela de confrontos ("2?2") e da nota (os dois empates somaram 4-4)] "drw" sem placar; 2-2 pela tabela de confrontos ("2?2") e pela nota (4-4 nos dois)
+- **1970/71 · cayman71:157:** [vale o placar de campo, gm = 2, gv = 2, obs_extra = a página dá só "drw" (empate); o 2-2 vem da tabela de confrontos ("2?2") e da nota (os dois empates somaram 4-4)] "drw" sem placar; 2-2 pela tabela de confrontos ("2?2") e pela nota (4-4 nos dois)
 - **1970/71 · cayman71:133:** [anulado] o George Town Wanderers desistiu e todos os jogos dele foram anulados ("awarded 0-4, Wanderers forfeited; annulled")
 - **2018/19 · cayman2019:56:** [decidido fora de campo, gm = None, gv = None] derrota por 0-3 dada aos dois clubes ("awarded a 0-3 loss against both"; a briga com 10 expulsões): sem vencedor; a tabela conta a derrota para os dois
 - **2005/06 · cayman06:191:** [descartado] jogo depois da final que a página diz não ser da liga
@@ -332,11 +333,6 @@ Registradas em `coleta/cay-1/explicacoes.py`; cada uma também aparece no relat�
 - **2006/07 · cayman07:101:** [anulado] o WD United foi expulso em 16/03 e todos os jogos dele foram anulados ("all their results were annulled"); a página não marca este
 - **1993/94 · cayman94:42:** [descartado] jogo da 2ª divisão ("National League Division Two", 21/09, o mesmo placar): West Bay United e Soweto United não estão nas tabelas da 1ª
 
-### Jogos acrescentados à mão (a página traz em texto corrido) (`EXTRAS`, 2)
-
-- **1970/71:** Scotia 2-2 Police (Ilhas Cayman) (, rsssf:cayman71:90) a página dá só "drw" (empate); o 2-2 vem da tabela de confrontos ("2?2") e da nota (os dois empates somaram 4-4)
-- **1970/71:** Police (Ilhas Cayman) 2-2 Scotia (, rsssf:cayman71:157) a página dá só "drw" (empate); o 2-2 vem da tabela de confrontos ("2?2") e da nota (os dois empates somaram 4-4)
-
 ### Tabelas da página que não são da edição (`TABELAS_FORA`, 4)
 
 - **2001/02 · cayman02:24:** campanha do East End FC até desistir ("record"): os jogos dele foram anulados
@@ -344,11 +340,11 @@ Registradas em `coleta/cay-1/explicacoes.py`; cada uma também aparece no relat�
 - **2006/07 · cayman07:153:** tabela da zona leste em 26/02, do meio da temporada (vale a de 03/04)
 - **2006/07 · cayman07:163:** tabela da zona oeste em 26/02, do meio da temporada e ainda com o WD United, expulso em 16/03 (vale a de 03/04)
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 74)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 76)
 
 - **1970/71:** a 1ª temporada da liga da CIFA (fundada em agosto de 1970)
 - **1970/71:** o George Town Wanderers desistiu na 14ª rodada e todos os jogos dele foram anulados ("[annulled]"): ficam nos jogos, sem valer, e fora da classificação
-- **1970/71:** os dois empates Scotia x Police vêm sem placar ("drw"); a nota da página diz que somaram 4-4 e a tabela de confrontos dá "2?2" nos dois: entram como 2-2 (EXTRAS), e a tabela fecha
+- **1970/71:** os dois empates Scotia x Police vêm sem placar ("drw"); a nota da página diz que somaram 4-4 e a tabela de confrontos dá "2?2" nos dois: entram como 2-2 (CORRIGE nos dois jogos lidos, uma linha por jogo), e a tabela fecha
 - **1970/71:** os 4-0 "probably awarded" (provavelmente pontos dados, a página não confirma) ficam como placar, como a tabela conta; a tabela de confrontos (que repete os jogos) sai da leitura
 - **1970/71:** Royal Eagles é o Hadsphaltic Eagles (o mesmo clube: Royal Eagles, Eagles United, Hadsphaltic Eagles)
 - **1971/72:** o The Braves e o West Bay United desistiram e os jogos deles foram anulados (ficam nos jogos, sem valer, e fora da classificação), como o "Extra Match" de 16/10; Royal Eagles virou Eagles United no fim de setembro
@@ -380,7 +376,9 @@ Registradas em `coleta/cay-1/explicacoes.py`; cada uma também aparece no relat�
 - **1988/89:** fonte de jornal (Caymanian Weekly e Cayman Compass): a página tem parte dos jogos (alguns sem placar, " - ") e tabelas de outros momentos; a classificação é a tabela mais completa da página; o topo da tabela final ("Top Final Table") vai por cima, na ordem da página
 - **1988/89:** o CNB está na tabela sem a campanha ("no record given") e fica fora da classificação; o McAlpine desistiu antes da temporada
 - **1989/90:** fonte de jornal (Caymanian Weekly e Cayman Compass): a página tem parte dos jogos (alguns sem placar, " - ") e tabelas de outros momentos; a classificação é a tabela mais completa da página; o quadrangular final ("Final Four") dá a ordem dos quatro primeiros, com os números da tabela da fase de liga (19/01)
-- **1989/90:** o empate Scholars x Strikers do quadrangular vem sem placar ("drw") e fica de fora; o desempate do rebaixamento (Boca Juniors 3-2 Nissan United) é entre clubes da 1ª divisão e entra como fase
+- **1989/90:** o empate Scholars x Strikers do quadrangular vem sem placar ("drw") e entra como empate sem placar conhecido (a tabela do quadrangular também não tem os gols dele: "missing goals match Apr 29"); o desempate do rebaixamento (Boca Juniors 3-2 Nissan United) é entre clubes da 1ª divisão e entra como fase
+- **1989/90:** Boca Juniors 7º e Nissan United 8º pelo desempate do rebaixamento ("Nissan and Boca (tied for seventh) play off against eighth place and relegation"; Boca 3-2, 06/06), com os números da tabela de 19/01 (CAY1-005)
+- **1989/90:** o Soweto United, 9º, caiu ("Soweto (ninth) relegated"); o Nissan United perdeu o desempate mas ficou na 1ª ("relegated but reprieved")
 - **1990/91:** fonte de jornal (Caymanian Weekly e Cayman Compass): a página tem parte dos jogos (alguns sem placar, " - ") e tabelas de outros momentos; a classificação é a tabela mais completa da página; o topo da tabela final ("Top Final Table") vai por cima, na ordem da página (tabela da metade do campeonato, 27/12)
 - **1991/92:** fonte de jornal (Caymanian Weekly e Cayman Compass): a página tem parte dos jogos (alguns sem placar, " - ") e tabelas de outros momentos; a classificação é a tabela mais completa da página (a tabela final)
 - **1992/93:** fonte de jornal (Caymanian Weekly e Cayman Compass): a página tem parte dos jogos (alguns sem placar, " - ") e tabelas de outros momentos; a classificação é a tabela mais completa da página (a tabela de 25/01, já com o campeão); o Boca Juniors desistiu
@@ -409,7 +407,7 @@ Registradas em `coleta/cay-1/explicacoes.py`; cada uma também aparece no relat�
 - **2006/07:** Scholars campeão na final, 2-2 e 6-5 nos pênaltis
 - **2007/08:** fonte de jornal (Caymanian Weekly e Cayman Compass): a página tem parte dos jogos (alguns sem placar, " - ") e tabelas de outros momentos; a classificação é a tabela mais completa da página (a tabela de 23/05, a de 08/05 completada pela página com os jogos seguintes)
 - **2009/10:** Elite x Roma foi abandonado (briga) e jogado de novo (1-0): fica o 2º jogo
-- **2011/12:** a página tem só a tabela final (nenhum jogo da 1ª divisão)
+- **2011/12:** a página tem só a tabela final (nenhum jogo da 1ª divisão): os 84 jogos vêm do ogol (CAY1-007, regra da D-78/D-139) e a tabela da RSSSF é a classificação; ela diverge dos jogos nos gols de três clubes (abaixo)
 - **2015/16:** Scholars x Sunset foi abandonado (chuva) e jogado de novo (4-0): fica o 2º jogo
 - **2017/18:** a 1ª e a 2ª divisão juntas num turno único de 14 clubes (13 jogos cada)
 - **2018/19:** Tigers x North Side (04/11/2018) foi abandonado depois de uma briga (10 expulsos) e a derrota por 0-3 foi dada aos dois ("awarded a 0-3 loss against both"): o jogo fica sem vencedor e a tabela da página, que conta a derrota para os dois, é a classificação (por isso a tabela diverge em um jogo para os dois clubes)
@@ -476,17 +474,30 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 
 ## 8. O que não deu para coletar
 
-- **Edições sem jogos** (2): 2011/12, 2024/25.
+- **Edições sem jogos** (1): 2024/25.
 - **Décadas com menos da metade dos gols com autor:** 1970s, 1980s, 1990s, 2000s, 2010s, 2020s.
 - **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1970s, 1980s, 1990s, 2000s, 2010s, 2020s.
 - Árbitro e estatísticas de jogo: nenhuma fonte em lote.
 
 ## 9. Pendências e próximos passos
 
-- Ilhas Cayman (cay-1): 35 das 55 edições têm só parte dos jogos. A fonte da RSSSF até 2007/08 é o jornal (Caymanian Weekly, Cayman Compass), com jogos sem placar e tabelas do meio do campeonato; 2000/01, 2011/12 e 2024/25 têm só a tabela final, e 2002/03 só 14 jogos.
-- Fonte que resolveria: o arquivo do Cayman Compass (Cayman Compass Archives, que a RSSSF já usa) e a CIFA. Para 2022, 2022/23 e 2024/25, o site da CIFA ou o ogol (1970/71 a 2025/26, baixado só para os escudos, em data/cache/ogol-cay-1/).
+- Ilhas Cayman (cay-1): 34 das 55 edições têm só parte dos jogos. A fonte da RSSSF até 2007/08 é o jornal (Caymanian Weekly, Cayman Compass), com jogos sem placar e tabelas do meio do campeonato (a observação "classificação: ..." diz de onde vêm a posição e os números, em 19 edições); 2000/01 (um jogo) e 2024/25 têm só a tabela final, e 2002/03 só 14 jogos. A 2011/12 tem os 84 jogos do ogol desde 24/12 (CAY1-007, D-78/D-139); a classificação é a tabela da RSSSF, e os gols de Elite, Bodden Town e Future diferem dos jogos.
+- Fonte que resolveria: o arquivo do Cayman Compass (Cayman Compass Archives, que a RSSSF já usa) e a CIFA. Para 2022 e 2022/23, o site da CIFA ou o ogol (1970/71 a 2025/26, em data/cache/ogol-cay-1/). A 2024/25 do ogol (77 jogos, 193332.json) não serve: a página mistura jogos de 2023/24 (CAY1-012), e fica fora.
 - Identidades presumidas ou separadas por falta de fonte: Bodden Town Nissan = Nissan United; PC East End = East End United; o Commodity Strikers (1978/79) separado do Strikers FC; o Cable & Wireless (1971/72) separado do Cable & Wireless Exiles (1978/79); o Barclays, o Barclays Eagles e o West Bay Eagles à parte.
-- Ficaram fora: as copas, a 2ª divisão, as ligas de Cayman Brac e das comunidades, a CIFA Master League 2006 e a 2026/27 (entra depois do fim da temporada). Não há hora, estádio nem cartões; os artilheiros das páginas ("Topscorers") não foram lidos; os gols com autor são só de 2007/08 a 2009/10.
+- Ficaram fora: as copas, a 2ª divisão, as ligas de Cayman Brac e das comunidades, a CIFA Master League 2006 e a 2026/27 (entra depois do fim da temporada). Não há hora, estádio nem cartões; os gols com autor são só de 2007/08 a 2009/10. Artilheiros em 12 temporadas, de 2000/01 a 2025/26 (13 linhas), onde a RSSSF e a Wikipédia en se conferem (CAY1-008, D-75); o de 2002/03 vai com o clube da página (FC International).
+- Rebaixados: Roma United 2008/09 e Cayman Athletic SC 2016/17 sem a marca (NAO_REBAIXADOS); East End 1991/92, Sunset 2000/01 e Future 2023/24 ficam rebaixados, com a nota de que jogaram a edição seguinte. 1989/90: Boca Juniors 7º e Nissan United 8º pelo desempate.
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/cay-1.md`):
+
+- CAY1-001 (alta) B rebaixados — 1989/90: a nota da página diz "Soweto (ninth) relegated" (linha 105 do HTML); o Soweto United não joga a 1ª divisão de 1990/91 (só volta em 1998/99, promovido da 2ª divisão em 1997/98) | SUGESTÃO: marcar Soweto United como rebaix
+- CAY1-002 (alta) B rebaixados — 1990/91: a página dá, logo abaixo do "Top Final Table", "Relegated:" numa linha e os dois nomes nas linhas de baixo ("Hadsphaltic Eagles", "Ramoon Rangers"); nenhum dos dois joga 1991/92 (entram Hurlstone e East End, promovidos) 
+- CAY1-003 (alta) B rebaixados — 2013/14: a página diz "NB: Academy lost the relegation playoff against Cayman Brac" (linha 178), e a de 2014/15 traz "Promoted: Academy" (o Academy jogou a 2ª divisão em 2014/15 e não está na tabela da 1ª) | SUGESTÃO: marcar Acad
+- CAY1-004 (media) B rebaixados — 2008/09; 2016/17 (e notas em 1991/92, 2000/01, 2023/24): o rebaixamento foi desfeito depois: cayman2010 linha 247 "[*] Roma FC enter instead of Latinos FC as the latter failed to meet certain requirements"; cayman2017 linhas 192-194 "later Cayman Brac were promoted (along with
+- CAY1-005 (baixa) B classificação — 1989/90: a página diz "Nissan and Boca (tied for seventh) play off against eighth place and relegation" e o Boca ganhou (3-2): Boca 7º e Nissan 8º; os números da tabela de 19/01 são do meio da temporada | SUGESTÃO: Boca Juniors (
+- CAY1-006 (media) A edições (aviso) — 1974/75 a 1996/97 (17 edições), 2002/03, 2006/07, 2007/08; 1984/85: as tabelas usadas: 1974/75 Nov 4; 1975/76 Mar 11; 1976/77 Feb 22; 1977/78 Halfway (Feb 21); 1978/79 a tabela da divisão em duas ("Table at split"); 1979/80 Mar 11; 1980/81 Nov 11; 1981/82 Nov 25; 1983/84 Feb 13; 1984/85 
+- CAY1-007 (media) C jogos (fonte nova) — 2011/12: o ogol (cache da coleta, data/cache/ogol-cay-1/35022.json, baixado só para os escudos) tem os 84 jogos (8 clubes, 3 turnos, de 18/09/2011 a 09/05/2012); a soma dá a tabela da RSSSF em vitórias, empates, derrotas e pontos
+- CAY1-008 (media) D artilheiros — 2000/01, 2001/02, 2002/03, 2003/04, 2010/11, 2013/14, 2018/19, 2019/20, 2022/23, 2023/24, 2024/25, 2025/26: RSSSF e Wikipédia en (Top goalscorers) dão o mesmo artilheiro e os mesmos gols: 2000/01 Anthony Fogarty (George Town) 21; 2001/02 Gary Whittaker (George Town) 23; 2003/04 Michael Wilks (George Town) 12; 2010/11 Dwayne Wr
+- CAY1-009 (baixa) E clubes (cidade) — todas: a Wikipédia en (Clubs) dá George Town para Academy, Roma United e Sunset, e a es dá George Town para o 345 FC | SUGESTÃO: cidade George Town nos quatro (os outros 42 são de anos antigos, sem fonte); fonte: https://en.wik
 
 ## 10. Arquivos e comandos
 

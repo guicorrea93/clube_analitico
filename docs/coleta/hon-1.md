@@ -315,7 +315,7 @@ Gerado por `python coleta/hon-1/importar.py`. Pacote em `data/coleta/hon-1/pacot
 ### 2007 Clausura
 
 - ESPN: 79 jogos casados
-- não jogado — Atlético Olanchano Olimpia de Tegucigalpa (2007-02-11): annulled; originally 2-0 but
+- não jogado — Atlético Olanchano Olimpia de Tegucigalpa (2007-02-11): annulled; originally 2-0 but Olanchano fielded ineligible player
 - decidido fora de campo — Atlético Olanchano Olimpia de Tegucigalpa (2007-04-04): replay, behind closed doors; awarded 0-2, Olanchano dns
 - não jogado — Platense de Puerto Cortés Universidad (2007-04-29)
 - não jogado — Victoria Atlético Olanchano (2007-04-29)
@@ -416,7 +416,7 @@ Gerado por `python coleta/hon-1/importar.py`. Pacote em `data/coleta/hon-1/pacot
 ### 2018 Apertura
 
 - ESPN: 100 jogos casados
-- decidido fora de campo — Juticalpa Marathón (2018-08-15): awarded 0-3; originally 1-1, Juticalpa
+- decidido fora de campo — Juticalpa Marathón (2018-08-15): awarded 0-3; originally 1-1, Juticalpa fielded suspended player
 
 ### 2019 Clausura
 

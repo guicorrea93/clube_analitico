@@ -192,8 +192,11 @@ for _t in _TEMPORADAS:
 _POR = {x.temporada: x for x in EDICOES}
 _POR["1970"].sem_campeao = ("campeão desconhecido (lista da RSSSF: \"not known\"; a página: \"eventual champions not "
                             "known\"; os grupos iam até 14/07, e depois vinham as semifinais)")
-_POR["2018/19"].sem_campeao = ("campeonato abandonado (lista da RSSSF: \"abandoned\"), sem título; a página: \"according to "
-                               "some sources Junior were declared champions\", sem confirmação")
+# 2018/19: o Junior Stars é o campeão declarado (D-225, opção A; SMN1-001), sem vice (importar.SEM_VICE)
+_POR["2018/19"].campeao_rsssf = "Junior Stars"
+_POR["2018/19"].obs = ("campeonato interrompido; campeão declarado (Le Pélican, 03/12/2019: \"Junior Stars (Champion "
+                       "2018/2019)\"; a página da RSSSF: \"according to some sources Junior were declared champions\"; a lista "
+                       "da RSSSF: \"abandoned\")")
 for _t in ("1999/00", "2000/01"):
     _POR[_t].pts_vitoria, _POR[_t].pts_empate, _POR[_t].pts_derrota = 3, 2, 1
 for _x in EDICOES:   # (2021/22 e 2023/24, só com o campeão, ficam com a pontuação da época)

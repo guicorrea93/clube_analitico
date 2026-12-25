@@ -7,14 +7,17 @@ e 2010/11):
 - Islanders FC (Tortola) = Islanders;
 - Sugar Boys FC (Virgin Gorda) = Sugar Boys = Sugar Boyz;
 - St Lucian Stars (Virgin Gorda) = Lucian Stars (2010/11 em diante);
-- Wolues FC = Wolues (assim mesmo, com "u", em todas as páginas). A página de 2009/10 e a tabela de 2010/11 dizem "[from
-  Tortola]", a lista diz "Wolues (Virgin Gorda)": a ilha fica em branco. Pode ser o antigo VP Wolves / Virgin Programmers
+- Wolues FC (Road Town, Tortola) = Wolues (assim mesmo, com "u", em todas as páginas). A página de 2009/10 e a tabela de
+  2010/11 dizem "[from Tortola]", a lista diz "Wolues (Virgin Gorda)"; a Wikipédia en (Wolues FC: "club based in Road Town")
+  desempata: Tortola, duas fontes contra uma (revisão de 24/12, VGB1-001). Pode ser o antigo VP Wolves / Virgin Programmers
   Wolves da liga de Tortola, mas nenhuma fonte liga os dois;
 - VG Ballstars (Virgin Gorda) = Virgin Gorda Ballstars = Ballstars = Ballstarz = Ball Stars = Ball Starz = VG Ball Stars;
 - Virgin Gorda United = VG United (campeão de 2024/25: "VG United (Virgin Gorda)" na lista);
 - Panthers FC (Tortola) = Panthers = HBA Panthers = Police Panthers (a lista: "HBA Panthers", campeão de Tortola);
 - One Love United (Virgin Gorda) = One Love United FC = One Love;
-- Haitian Stars = Haitians Stars; Rebels FC = Rebels; FC Sea Argo = Sea Argo; Positive FC = Positive; Avengers FC = Avengers;
+- Haitian Stars = Haitians Stars; Rebels FC = Rebels; FC Sea Argo = Sea Argo; Positive FC = Positive (no ogol de 2022/23,
+  edição 184127, "Rhe Vibe CT105": os 19 jogos com os mesmos adversários e placares, 17 nas mesmas datas e 2 com o ano trocado
+  no ogol; revisão de 24/12, VGB1-002); Avengers FC = Avengers;
   East End Eagles = East End; Old Madrid (Tortola); One Caribbean; Hairoun Stars (Virgin Gorda; só 2009/10);
 - homônimo de clube do banco leva o país: Haitian Stars (Ilhas Virgens Britânicas; há outro nas Ilhas Virgens Americanas,
   vir-1, 22/12/2026); Lion Heart (Ilhas Virgens Britânicas) (o Lion Heart do banco é de Samoa
@@ -36,7 +39,7 @@ _V = ("Virgin Gorda", "Virgin Gorda", "VGB")
 _N = (None, None, "VGB")
 _P = " (Ilhas Virgens Britânicas)"
 CLUBES: dict[str, tuple[str | None, str | None, str]] = {
-    "Islanders FC": _T, "Sugar Boys FC": _V, "St Lucian Stars": _V, "Wolues FC": _N, "VG Ballstars": _V,
+    "Islanders FC": _T, "Sugar Boys FC": _V, "St Lucian Stars": _V, "Wolues FC": ("Road Town", "Tortola", "VGB"), "VG Ballstars": _V,
     "Virgin Gorda United": _V, "Panthers FC": _T, "One Love United": _V, "Hairoun Stars": _V, "Old Madrid": _T,
     "Haitian Stars" + _P: _N, "Rebels FC": _N, "East End Eagles": _T, "FC Sea Argo": _N, "One Caribbean": _N,
     "Lion Heart" + _P: _T, "Positive FC": _N, "Avengers FC": _N,
@@ -60,6 +63,7 @@ REGRAS: list[tuple[str, str, int, int]] = [
     (r"one caribbean", "One Caribbean", 1950, 2100),
     (r"lion heart( fc)?", "Lion Heart" + _P, 1950, 2100),
     (r"positive( fc)?", "Positive FC", 1950, 2100),
+    (r"rhe vibe( ct ?105)?", "Positive FC", 2022, 2023),   # o nome do ogol de 2022/23 (VGB1-002)
     (r"avengers( fc)?", "Avengers FC", 1950, 2100),
 ]
 

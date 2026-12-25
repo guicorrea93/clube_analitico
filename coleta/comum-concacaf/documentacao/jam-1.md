@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 ## 1. O que temos
 
 - **Edições:** 52, de 1973/74 a 2025/26; 17 sem jogos.
-- **Jogos:** 5672 (5651 com placar); **gols:** 13356; **gols com autor:** 2503 (19%); **cartões:** 0.
-- **Clubes:** 55; **artilheiros:** 2 edições com artilheiro (2 linhas, com empates).
+- **Jogos:** 5673 (5650 com placar); **gols:** 13353; **gols com autor:** 2503 (19%); **cartões:** 0.
+- **Clubes:** 55; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 51 edições; **tabelas publicadas guardadas para conferência:** 451 linhas.
-- **No banco:** sim; **último commit do pacote:** 56be6d25.
+- **No banco:** sim; **último commit do pacote:** 56be6d253.
 - **Observação da competição:** National League (hoje Jamaica Premier League) de 1973/74 a 2025/26, uma edição por temporada, como a lista da RSSSF (50 títulos; 1978/79 e 2019/20 abandonadas, sem campeão). Até 1996/97 só as finais (quando a página tem) ou só o campeão e o vice. O All-Island Championship (1933/34 e 1951/52) fica fora.
 
 ## 2. Edições, fontes e regras
@@ -38,12 +38,13 @@ página ficam só com o campeão e o vice. Atenção: a página jam83 traz a tem
 
 ## 3. Conferência
 
-Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
+Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da RSSSF (e a imprensa ou a Wikipédia onde a edição diz; a fonte de cada linha está na classificação) (VIN1-014, GRN1-022).
 
 - **Edições em que todas as tabelas fecham com os jogos:** 19.
 - **Edições com alguma tabela divergente** (8; motivo no relatório, na edição): 1998/99, 1999/00, 2000/01, 2002/03, 2003/04, 2004/05, 2009/10, 2022/23.
 - **Edições sem tabela para conferir** (25): 1973/74, 1974/75, 1975/76, 1976/77, 1977/78, 1978/79, 1979/80, 1980/81, 1982/83, 1983/84, 1984/85, 1985/86, 1986/87, 1987/88, 1988/89, 1989/90, 1990/91, 1991/92, 1992/93, 1993/94, 1994/95, 1995/96, 1996/97, 1997/98, 2019/20.
-- **Edições com menos jogos que o esperado:** 1998/99 (130 de 134), 1999/00 (130 de 167), 2000/01 (146 de 286), 2001/02 (149 de 198), 2002/03 (195 de 252), 2003/04 (200 de 260), 2004/05 (206 de 404).
+- **Edições com menos jogos que o esperado:** 1998/99 (130 de 134), 1999/00 (130 de 167), 2000/01 (146 de 286), 2001/02 (149 de 198), 2002/03 (196 de 253), 2003/04 (200 de 260), 2004/05 (206 de 404).
+- **Edições só com parte dos jogos** (a página não traz todos; 7): 1973/74, 1974/75, 1976/77, 1983/84, 1984/85, 1996/97, 1997/98.
 - **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): 2008/09 (233 de 230), 2014/15 (205 de 203), 2015/16 (204 de 203), 2016/17 (212 de 207), 2025/26 (284 de 283).
 
 ## 4. Cobertura de cada campo, por década
@@ -55,7 +56,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 7 | 3 | 33% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 9 | 6 | 33% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 10 | 415 | 78% | 0% | 92% | 0% | 0% | 0% | 1% | 0.0 |
-| 2000s | 10 | 1990 | 99% | 0% | 98% | 1% | 0% | 0% | 53% | 0.0 |
+| 2000s | 10 | 1991 | 98% | 0% | 98% | 1% | 0% | 0% | 53% | 0.0 |
 | 2010s | 10 | 2100 | 100% | 0% | 96% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 6 | 1158 | 100% | 0% | 95% | 0% | 0% | 0% | 0% | 0.0 |
 
@@ -95,11 +96,13 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 **Formato** (fases na ordem, do edicoes.csv):
 
 - 1973/74 a 1974/75: jogos incompletos; mata-mata
-- 1975/76: sem jogos (só a tabela final)
+- 1975/76: só o campeão e o vice
 - 1976/77: jogos incompletos; mata-mata
-- 1977/78 a 1982/83: sem jogos (só a tabela final)
+- 1977/78: só o campeão e o vice
+- 1978/79: só o campeão
+- 1979/80 a 1982/83: só o campeão e o vice
 - 1983/84 a 1984/85: jogos incompletos; mata-mata
-- 1985/86 a 1995/96: sem jogos (só a tabela final)
+- 1985/86 a 1995/96: só o campeão e o vice
 - 1996/97: jogos incompletos; mata-mata
 - 1997/98: jogos incompletos; pontos corridos + desempate + mata-mata
 - 1998/99 a 1999/00: pontos corridos + mata-mata
@@ -259,7 +262,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2024/25 | Cavalier | Mount Pleasant |
 | 2025/26 | Portmore United | Cavalier |
 
-**Rebaixados marcados na classificação:** 50 em 25 edições (só onde a tabela publicada marca a queda); quem mais caiu: Montego Bay United (4), Reno (4), Rivoli United (3), August Town (3), Constant Spring (2).
+**Rebaixados marcados na classificação:** 52 em 25 edições (só onde a tabela publicada marca a queda); quem mais caiu: Montego Bay United (4), Reno (4), Rivoli United (3), August Town (3), Constant Spring (2).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -294,9 +297,14 @@ Registradas em `coleta/jam-1/explicacoes.py`; cada uma também aparece no relat�
 
 - **jam01 · 308:** «bt      Seba U.         [inferred (awarded 0-0 win?)]» → «awd     Seba U.         [awarded to Hazard U. (inferred)]»: "bt" (venceu) sem placar, com a nota da RSSSF de que a vitória foi dada fora de campo (inferida): vira jogo decidido a favor do Hazard United; o leitor lia a nota como clube
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 1)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 6)
 
 - **1997/98 · jam98:258:** [descartado] "Constant 3-0 Waterside": o Waterside não é da liga (a tabela publicada tem 14 clubes, sem ele); provável erro da página, a conferir no Gleaner
+- **2001/02 · jam02:64:** [obs = rodada adiada de 04/11/2001 por causa do furacão Michelle] rodada 5 adiada ("ppd to Nov 13,14 due to hurricane Michelle")
+- **2001/02 · jam02:65:** [obs = rodada adiada de 04/11/2001 por causa do furacão Michelle] rodada 5 adiada ("ppd to Nov 13,14 due to hurricane Michelle")
+- **2001/02 · jam02:66:** [obs = rodada adiada de 04/11/2001 por causa do furacão Michelle] rodada 5 adiada ("ppd to Nov 13,14 due to hurricane Michelle")
+- **2001/02 · jam02:67:** [obs = rodada adiada de 04/11/2001 por causa do furacão Michelle] rodada 5 adiada ("ppd to Nov 13,14 due to hurricane Michelle")
+- **2001/02 · jam02:68:** [obs = rodada adiada de 04/11/2001 por causa do furacão Michelle] rodada 5 adiada ("ppd to Nov 13,14 due to hurricane Michelle")
 
 ### Divergências entre fontes já explicadas (`EXPLICACOES`, 11)
 
@@ -345,9 +353,13 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 ## 9. Pendências e próximos passos
 
 - 1973/74 a 1996/97: só as finais (6 anos) ou só o campeão e o vice; a RSSSF não tem a fase de liga (e não tem página de 1985/86 a 1995/96). Fonte que resolveria: Gleaner / Jamaica Observer da época ou a JFF.
-- 1998/99 a 2002/03: jogos só com o resultado (sem placar) na página, fora dos jogos; 2011/12 só com a tabela.
+- 1998/99 a 2002/03: jogos só com o resultado (sem placar) na página, fora dos jogos (menos o "drw" de 2002/03, que o código comum lê como empate sem placar conhecido); 2011/12 só com a tabela.
 - Hazard United de May Pen separado do Portmore United (regra do plano); a RSSSF conta os 8 títulos juntos.
 - A ESPN não cobre a liga; o ogol tem a liga (`/competicao/liga-jamaicana`) e pode completar hora e data num passo futuro.
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/jam-1.md`):
+
+- RC5-160 (baixa) C datas (rodada adiada: a data do título não vale) — 2001/02: RSSSF jam02 l.63 'Round 5 [Nov 4, ppd to Nov 13,14 due to hurricane Michelle]': a rodada foi adiada e jogada em 13 ou 14/11 | SUGESTÃO: sem data, com 'data entre 13/11/2001 e 14/11/2001 (a página dá só o intervalo)' e a 
 
 ## 10. Arquivos e comandos
 

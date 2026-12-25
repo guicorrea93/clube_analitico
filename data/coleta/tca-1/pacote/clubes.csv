@@ -1,7 +1,7 @@
 clube,regiao,cidade,pais,nomes_fonte
 AFC National,Providenciales,Providenciales,TCA,ogol:AFC National:2010|rsssf:AFC National:2009-2010
 Academy Eagles,Providenciales,Providenciales,TCA,ogol:AFC Academy:2010-2018|ogol:Academy Eagles:2017-2025|rsssf:AFC Academy:2008-2014|rsssf:Academy:2014-2017|rsssf:Academy Eagles:2021-2025|rsssf:Academy Jaguars:2018-2019
-Academy Eagles (2018),Providenciales,Providenciales,TCA,ogol:Academy Eagles:2018|rsssf:Academy Eagles:2018-2019
+Academy Eagles (2018),Providenciales,Providenciales,TCA,rsssf:Academy Eagles:2018-2019
 Academy Falcons,Providenciales,Providenciales,TCA,rsssf:Academy Falcons:2019
 Allegro,Providenciales,Providenciales,TCA,rsssf:Allegro:2001
 Atlas FC,Providenciales,Providenciales,TCA,rsssf:Atlas:2001
@@ -21,7 +21,7 @@ Flamingo FC,Providenciales,Providenciales,TCA,ogol:Flamingo:2018-2025|rsssf:Flam
 Fleches Rapides,Providenciales,Providenciales,TCA,rsssf:Fleches Rapides:1999
 Full Physic FC,Providenciales,Providenciales,TCA,ogol:Full Physic:2015-2017|rsssf:Full Physic:2016-2018
 Grand Turk United FC,Cockburn Town,Cockburn Town,TCA,ogol:Gran Turk United:2015|rsssf:Grand Turk United:2016
-HAB FC,Providenciales,Providenciales,TCA,rsssf:HAB FC:2012
+HAB FC,Providenciales,Providenciales,TCA,ogol:Hab:2012|rsssf:HAB FC:2012
 Johnston,Providenciales,Providenciales,TCA,rsssf:Johnston:2001
 Masters,Providenciales,Providenciales,TCA,rsssf:Masters:2000
 OHS Express,Providenciales,Providenciales,TCA,rsssf:OHS Express:2008
@@ -38,8 +38,8 @@ RMC Master Hammer FC,Providenciales,Providenciales,TCA,rsssf:Master Hammer:2002|
 Rozo FC,Providenciales,Providenciales,TCA,ogol:Rozo:2012-2014|rsssf:Rozo:2013-2014
 SWA Sharks FC,Providenciales,Providenciales,TCA,ogol:SWA Sharks FC:2010-2025|rsssf:SWA Sharks:2001-2025|rsssf:SWA Sharks FC:2002-2012|rsssf:Sharks:2002-2014
 Sans Complex,Providenciales,Providenciales,TCA,rsssf:Sans Complex:2000
-Small World United FC,Providenciales,Providenciales,TCA,rsssf:Small World United:2017|rsssf:Small World Utd:2017
-Teachers FC,Providenciales,Providenciales,TCA,ogol:Teachers:2012-2025|rsssf:Pedagogue FC:2012|rsssf:Teachers:2013-2023|rsssf:Teachers FC:2024-2025
+Small World United FC,Providenciales,Providenciales,TCA,ogol:Small World:2017|rsssf:Small World United:2017|rsssf:Small World Utd:2017
+Teachers FC,Providenciales,Providenciales,TCA,ogol:Pedagogue:2012|ogol:Teachers:2012-2025|rsssf:Pedagogue FC:2012|rsssf:Teachers:2013-2023|rsssf:Teachers FC:2024-2025
 Teachers Young Strikers,Providenciales,Providenciales,TCA,ogol:Teachers YS:2024-2025|rsssf:Teachers YS:2024-2025
 Team TCIFA,Providenciales,Providenciales,TCA,rsssf:Team TCIFA:2001
 Trailblazers FC,Providenciales,Providenciales,TCA,ogol:Trailblazers:2013|rsssf:MR Trailblazers:2014|rsssf:Trailblazers:2014

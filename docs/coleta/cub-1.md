@@ -8,7 +8,7 @@ Gerado por `python coleta/cub-1/importar.py`. Pacote em `data/coleta/cub-1/pacot
 
 **Fonte:** RSSSF (`data/coleta/cub-1/rsssf/`). A ESPN não cobre a liga.
 
-**Clubes:** nomes e identidades no começo de `coleta/cub-1/clubes_cub.py` (Ciudad de La Habana = La Habana, a capital; a antiga província de La Habana até 2010 = Provincia de La Habana; Real Iberia; Industriales).
+**Clubes:** nomes e identidades no começo de `coleta/cub-1/clubes_cub.py` (Ciudad de La Habana = La Habana, a capital; a antiga província de La Habana até 2010 = Provincia de La Habana; Real Iberia; Industriales (Cuba), dos anos 1960 e 1970, e Industriales (1999), separados pela D-111).
 
 **Pontos:** 2 por vitória até 1998 e 3 de 1999/00 em diante.
 
@@ -63,16 +63,16 @@ Gerado por `python coleta/cub-1/importar.py`. Pacote em `data/coleta/cub-1/pacot
 | 1959 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Deportivo Mordazo | lista de campeões da RSSSF (cubachamp.html; campeão e vice) |
 | 1960 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Cerro (Cuba) | lista de campeões da RSSSF (cubachamp.html; campeão e vice) |
 | 1961 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Deportivo Mordazo | lista de campeões da RSSSF (cubachamp.html; campeão e vice) |
-| 1963 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Industriales | lista de campeões da RSSSF (cubachamp.html; campeão e vice) |
-| 1964 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Industriales | lista de campeões da RSSSF (cubachamp.html; campeão e vice) |
+| 1963 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Industriales (Cuba) | lista de campeões da RSSSF (cubachamp.html; campeão e vice) |
+| 1964 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Industriales (Cuba) | lista de campeões da RSSSF (cubachamp.html; campeão e vice) |
 | 1965 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Habana (seleção provincial) | lista de campeões da RSSSF (cubachamp.html; campeão e vice) |
 | 1966 | 12 | 37 (37) | 162 | 0 | 3 / 0 | Habana (seleção provincial) | RSSSF (cuba66 + jogos da fase final) |
 | 1967 | 6 | 30 (30) | 80 | 0 | 1 / 0 | Habana (seleção provincial) | RSSSF (cuba67) |
 | 1968 | 6 | 30 (30) | 67 | 0 | 1 / 0 | Granjeros | RSSSF (cuba68) |
 | 1969 | 6 | 29 (29) | 80 | 0 | 1 / 0 | Granjeros | RSSSF (cuba69) |
 | 1970/71 | 10 | 42 (42) | 120 | 0 | 1 / 0 | Granjeros | RSSSF (cuba70) |
-| 1972 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Industriales | lista de campeões da RSSSF (cubachamp.html; campeão e vice) |
-| 1973 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Industriales | lista de campeões da RSSSF (cubachamp.html; campeão e vice) |
+| 1972 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Industriales (Cuba) | lista de campeões da RSSSF (cubachamp.html; campeão e vice) |
+| 1973 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Industriales (Cuba) | lista de campeões da RSSSF (cubachamp.html; campeão e vice) |
 | 1974 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Azucareros (Cuba) | lista de campeões da RSSSF (cubachamp.html; campeão e vice) |
 | 1975 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Granjeros | lista de campeões da RSSSF (cubachamp.html; campeão e vice) |
 | 1976 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Azucareros (Cuba) | lista de campeões da RSSSF (cubachamp.html; campeão e vice) |
@@ -97,12 +97,12 @@ Gerado por `python coleta/cub-1/importar.py`. Pacote em `data/coleta/cub-1/pacot
 | 1995 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Pinar del Río | lista de campeões da RSSSF (cubachamp.html; campeão e vice) |
 | 1996 | 2 | 2 (2) | 9 | 0 | 0 / 0 | Villa Clara | lista de campeões da RSSSF (cubachamp.html; campeão e vice) |
 | 1997 | 6 | 8 (8) | 11 | 0 | 0 / 0 | Villa Clara | RSSSF (cuba97, tabela do hexagonal final, só os pontos) |
-| 1998 | 6 | 40 (40) | 65 | 0 | 0 / 0 | La Habana | RSSSF (cuba98) |
+| 1998 | 6 | 43 (43) | 65 | 0 | 0 / 0 | La Habana | RSSSF (cuba98) |
 | 1999/00 | 16 | 176 (176) | 412 | 56 | 3 / 0 | Pinar del Río | RSSSF (cuba00: tabelas dos grupos da 1ª fase e da 2ª fase + jogos da fase final) |
-| 2000/01 | 16 | 111 (111) | 191 | 7 | 0 / 0 | La Habana | RSSSF (cuba01: tabelas dos grupos da 1ª fase e da 2ª fase + jogos da fase final) |
-| 2001/02 | 16 | 203 (203) | 358 | 7 | 0 / 0 | Ciego de Ávila | RSSSF (cuba02: tabelas dos grupos da 1ª fase e da 2ª fase + jogos da fase final) |
-| 2002/03 | 16 | 194 (194) | 428 | 13 | 4 / 0 | Villa Clara | RSSSF (cuba03 + jogos da fase final) |
-| 2003 | 16 | 182 (182) | 397 | 8 | 1 / 0 | Ciego de Ávila | RSSSF (cuba03a: tabela da 2ª fase + jogos da fase final; a 1ª fase fica fora dos números: a página só tem parte dela) |
+| 2000/01 | 16 | 115 (115) | 191 | 7 | 0 / 0 | La Habana | RSSSF (cuba01: tabelas dos grupos da 1ª fase e da 2ª fase + jogos da fase final) |
+| 2001/02 | 16 | 209 (209) | 358 | 7 | 0 / 0 | Ciego de Ávila | RSSSF (cuba02: tabelas dos grupos da 1ª fase e da 2ª fase + jogos da fase final) |
+| 2002/03 | 16 | 202 (202) | 428 | 13 | 4 / 0 | Villa Clara | RSSSF (cuba03 + jogos da fase final) |
+| 2003 | 16 | 190 (190) | 397 | 8 | 1 / 0 | Ciego de Ávila | RSSSF (cuba03a: tabela da 2ª fase + jogos da fase final; a 1ª fase fica fora dos números: a página só tem parte dela) |
 | 2004/05 | 16 | 209 (209) | 459 | 431 | 5 / 0 | Villa Clara | RSSSF (cuba04 + jogos da fase final) |
 | 2005/06 | 15 | 148 (148) | 320 | 309 | 4 / 0 | Holguín | RSSSF (cuba05 + jogos da fase final) |
 | 2006 | 15 | 150 (150) | 336 | 327 | 4 / 0 | Pinar del Río | RSSSF (cuba07 + jogos da fase final) |
@@ -350,7 +350,7 @@ Gerado por `python coleta/cub-1/importar.py`. Pacote em `data/coleta/cub-1/pacot
 
 ### 1968
 
-- vitória do mandante sem placar conhecido — Industriales Centrales (1968-11-14)
+- vitória do mandante sem placar conhecido — Industriales (Cuba) Centrales (1968-11-14)
 - vitória do mandante sem placar conhecido — Granjeros Orientales (1968-11-14)
 - vitória do mandante sem placar conhecido — Occidentales Azucareros (Cuba) (1968-11-14)
 - vitória do mandante sem placar conhecido — Occidentales Centrales (1968-11-21)
@@ -485,11 +485,14 @@ Gerado por `python coleta/cub-1/importar.py`. Pacote em `data/coleta/cub-1/pacot
 - vitória do mandante sem placar conhecido — Cienfuegos Pinar del Río (s/d)
 - vitória do mandante sem placar conhecido — Villa Clara Cienfuegos (s/d)
 - vitória do mandante sem placar conhecido — Villa Clara Pinar del Río (s/d)
+- empate sem placar conhecido — Cienfuegos La Habana (s/d)
 - vitória do visitante sem placar conhecido — Santiago de Cuba Villa Clara (s/d)
 - vitória do visitante sem placar conhecido — Camagüey Cienfuegos (s/d)
+- empate sem placar conhecido — Villa Clara La Habana (s/d)
 - vitória do mandante sem placar conhecido — Villa Clara Pinar del Río (s/d)
 - vitória do mandante sem placar conhecido — Camagüey Santiago de Cuba (s/d)
 - vitória do mandante sem placar conhecido — La Habana Cienfuegos (s/d)
+- empate sem placar conhecido — Camagüey Pinar del Río (s/d)
 - vitória do visitante sem placar conhecido — La Habana Villa Clara (s/d)
 - vitória do visitante sem placar conhecido — Santiago de Cuba Cienfuegos (s/d)
 - vitória do visitante sem placar conhecido — Pinar del Río Cienfuegos (s/d)
@@ -524,16 +527,20 @@ Gerado por `python coleta/cub-1/importar.py`. Pacote em `data/coleta/cub-1/pacot
 - vitória do visitante sem placar conhecido — Ciego de Ávila Sancti Spíritus (s/d)
 - vitória do visitante sem placar conhecido — Matanzas Cienfuegos (s/d)
 - vitória do visitante sem placar conhecido — Camagüey Las Tunas (s/d)
+- empate sem placar conhecido — Holguín Guantánamo (s/d): Holguin on pen
 - vitória do visitante sem placar conhecido — Ciego de Ávila Pinar del Río (2000-11-08)
 - vitória do mandante sem placar conhecido — Sancti Spíritus La Habana (2000-11-08)
 - vitória do mandante sem placar conhecido — Santiago de Cuba Industriales (1999) (2000-11-08)
 - vitória do mandante sem placar conhecido — Cienfuegos Villa Clara (2000-11-08)
 - vitória do mandante sem placar conhecido — Camagüey Sancti Spíritus (2000-11-19)
+- empate sem placar conhecido — Ciego de Ávila Holguín (2000-12-02): Holguín on pen
 - vitória do mandante sem placar conhecido — Cienfuegos Camagüey (2000-12-02)
 - vitória do visitante sem placar conhecido — Camagüey La Habana (s/d)
 - vitória do mandante sem placar conhecido — Industriales (1999) Pinar del Río (s/d)
 - vitória do mandante sem placar conhecido — Sancti Spíritus Ciego de Ávila (s/d)
 - vitória do mandante sem placar conhecido — Holguín Cienfuegos (s/d)
+- empate sem placar conhecido — Camagüey Pinar del Río (s/d): Pinar del Río on pen
+- empate sem placar conhecido — Industriales (1999) La Habana (s/d): Ciudad La Habana on pen
 - vitória do mandante sem placar conhecido — Ciego de Ávila Sancti Spíritus (s/d)
 
 ### 2001/02
@@ -555,13 +562,18 @@ Gerado por `python coleta/cub-1/importar.py`. Pacote em `data/coleta/cub-1/pacot
 - tabela cuba02:214 fora da conferência: tabela repetida do grupo D
 - tabela cuba02:225 fora da conferência: 2ª fase: faltam jogos na página
 - tabela cuba02:390 fora da conferência: tabela repetida da 2ª fase
+- empate sem placar conhecido — Matanzas Industriales (1999) (s/d): MTZ on pen
 - vitória do visitante sem placar conhecido — Isla de la Juventud Pinar del Río (s/d)
 - decidido fora de campo — Cienfuegos Matanzas (s/d): awarded 1-0 (?) to CFG
 - W.O./pontos para o mandante — Holguín Guantánamo (s/d): awarded to HOL (GTM?)
 - abandonado/suspenso, sem valer — Pinar del Río 3-1 Cienfuegos (2001-09-12): abandoned due to rain; replayed Oct
+- empate sem placar conhecido — Provincia de La Habana Villa Clara (2001-09-12): 1-3 pen
 - vitória do mandante sem placar conhecido — Isla de la Juventud Matanzas (2001-09-12)
+- empate sem placar conhecido — Ciego de Ávila Holguín (2001-09-12): HOL on pen
 - W.O./pontos para o mandante — Sancti Spíritus Granma (2001-09-12): awarded to SSP, GRM showed late
 - vitória do visitante sem placar conhecido — La Habana Industriales (1999) (2001-09-15)
+- empate sem placar conhecido — Camagüey Santiago de Cuba (2001-09-15): SCU on pen
+- empate sem placar conhecido — Sancti Spíritus Granma (2001-09-15): SSP on pen
 - decidido fora de campo — Cienfuegos La Habana (2001-09-19): abandoned, awarded 0-3
 - vitória do mandante sem placar conhecido — Industriales (1999) Isla de la Juventud (2001-09-19)
 - vitória do visitante sem placar conhecido — Cienfuegos La Habana (2001-09-22)
@@ -570,6 +582,7 @@ Gerado por `python coleta/cub-1/importar.py`. Pacote em `data/coleta/cub-1/pacot
 - vitória do mandante sem placar conhecido — Sancti Spíritus Guantánamo (s/d)
 - vitória do visitante sem placar conhecido — Isla de la Juventud Villa Clara (s/d)
 - vitória do mandante sem placar conhecido — Cienfuegos Isla de la Juventud (2001-10-03)
+- empate sem placar conhecido — La Habana Villa Clara (2001-10-03): CHA on pen
 - vitória do mandante sem placar conhecido — Industriales (1999) Provincia de La Habana (2001-10-03)
 - vitória do mandante sem placar conhecido — Pinar del Río Matanzas (2001-10-03)
 - vitória do visitante sem placar conhecido — Ciego de Ávila Guantánamo (2001-10-03)
@@ -591,17 +604,25 @@ Gerado por `python coleta/cub-1/importar.py`. Pacote em `data/coleta/cub-1/pacot
 - tabela cuba03:459 fora da conferência: tabela repetida da 2ª fase
 - decidido fora de campo — Villa Clara Cienfuegos (2002-10-12): awarded 3-0 to Villa Clara
 - decidido fora de campo — Camagüey Granma (2002-10-23): awarded 3-0 to Camagüey
+- empate sem placar conhecido — Sancti Spíritus Pinar del Río (s/d): 5-6 pen
 - vitória do visitante sem placar conhecido — Ciego de Ávila Camagüey (s/d)
 - vitória do mandante sem placar conhecido — Granma Pinar del Río (2002-11-06)
+- empate sem placar conhecido — Holguín La Habana (2002-11-06): HOL on pen
+- empate sem placar conhecido — Camagüey Villa Clara (2002-11-06): CMG on pen
 - vitória do mandante sem placar conhecido — Ciego de Ávila Cienfuegos (2002-11-06)
 - decidido fora de campo — Pinar del Río Holguín (s/d): awarded 0-3
 - vitória do visitante sem placar conhecido — Camagüey La Habana (2002-11-16)
+- empate sem placar conhecido — Granma Sancti Spíritus (2002-11-16): SSP on pen
+- empate sem placar conhecido — Holguín Provincia de La Habana (2002-11-16): HOL on pen
+- empate sem placar conhecido — Villa Clara Pinar del Río (2002-11-20): VCL on pen
 - vitória do mandante sem placar conhecido — Cienfuegos La Habana (2002-11-20)
 - vitória do mandante sem placar conhecido — Ciego de Ávila Sancti Spíritus (2002-11-20)
 - vitória do mandante sem placar conhecido — Camagüey Provincia de La Habana (2002-11-20)
+- empate sem placar conhecido — La Habana Sancti Spíritus (2002-12-21): SSP on pen
 - vitória do mandante sem placar conhecido — Pinar del Río Provincia de La Habana (2002-12-21)
 - vitória do mandante sem placar conhecido — Villa Clara Granma (2002-12-21)
 - vitória do mandante sem placar conhecido — Cienfuegos Holguín (2002-12-21)
+- empate sem placar conhecido — Pinar del Río Granma (2003-01-11): GRM on pen
 - vitória do mandante sem placar conhecido — Sancti Spíritus Provincia de La Habana (2003-01-11)
 
 ### 2003
@@ -614,18 +635,26 @@ Gerado por `python coleta/cub-1/importar.py`. Pacote em `data/coleta/cub-1/pacot
 - tabela cuba03a:175 fora da conferência: tabela do grupo D da 1ª fase (a página só tem parte dos resultados da 1ª fase)
 - tabela cuba03a:177 fora da conferência: tabela do grupo D da 1ª fase (a página só tem parte dos resultados da 1ª fase)
 - W.O./pontos para o mandante — Santiago de Cuba Las Tunas (s/d): Las Tunas dns; replayed or awarded; data entre 20/08/2003 e 23/08/2003 (a página dá só o intervalo)
+- empate sem placar conhecido — Ciego de Ávila Guantánamo (2003-09-04)
+- empate sem placar conhecido — Villa Clara La Habana (s/d): data entre 06/09/2003 e 07/09/2003 (a página dá só o intervalo)
+- empate sem placar conhecido — Ciego de Ávila Guantánamo (s/d): data entre 06/09/2003 e 07/09/2003 (a página dá só o intervalo)
 - vitória do mandante sem placar conhecido — Santiago de Cuba Sancti Spíritus (s/d)
 - vitória do visitante sem placar conhecido — Industriales (1999) Provincia de La Habana (s/d)
 - vitória do mandante sem placar conhecido — Matanzas Pinar del Río (s/d)
 - vitória do mandante sem placar conhecido — Cienfuegos Isla de la Juventud (s/d)
 - vitória do visitante sem placar conhecido — Las Tunas Holguín (s/d)
+- empate sem placar conhecido — Las Tunas Sancti Spíritus (2003-09-10)
 - vitória do mandante sem placar conhecido — La Habana Provincia de La Habana (2003-09-13)
+- empate sem placar conhecido — Isla de la Juventud Pinar del Río (2003-09-13)
 - vitória do mandante sem placar conhecido — Matanzas Villa Clara (2003-09-13)
 - vitória do visitante sem placar conhecido — Industriales (1999) Cienfuegos (2003-09-13)
+- empate sem placar conhecido — Las Tunas Ciego de Ávila (2003-09-13)
 - vitória do visitante sem placar conhecido — Granma Holguín (2003-09-13)
 - vitória do visitante sem placar conhecido — Guantánamo Santiago de Cuba (2003-09-13)
 - vitória do visitante sem placar conhecido — Santiago de Cuba Granma (2003-09-17)
+- empate sem placar conhecido — Guantánamo Holguín (2003-09-17)
 - vitória do visitante sem placar conhecido — Cienfuegos Matanzas (2003-09-17)
+- empate sem placar conhecido — Villa Clara Industriales (1999) (2003-09-17)
 - vitória do visitante sem placar conhecido — Ciego de Ávila Sancti Spíritus (2003-09-17)
 - decidido fora de campo — La Habana Camagüey (2003-10-08): abandoned at 2-0; awarded as 0-3 win to Camagüey
 - não jogado — Camagüey Holguín (2003-10-18): postponed because of rain and not played later due to irrelevance

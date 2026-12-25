@@ -2,7 +2,7 @@
 (tabless/stkittschamp.html, "Saint Kitts"). Escopo aprovado pelo Guilherme em 16/12/2026 (opção A: os 50 títulos da lista):
 
 - 1951/52 a 1998: um campeão por ano (os anos "unknown" sem edição); só o campeão, com o vice quando a lista dá; 1976 com a
-  tabela da página (stkitts76); 1996 e 1997 com o jogo que a página traz.
+  tabela da página (stkitts76); 1978 com a tabela e os jogos (stkitts78, SKN1-017); 1996 e 1997 com o jogo que a página traz.
 - 1999 a 2025/26: a página de cada temporada (Premier Division, Premier League, Super League), com a fase final ("Super Four",
   "Final Four", "Super Six") e a final em dois ou três jogos; 2008/09 só a Super League 2009 (a Premier League da temporada
   foi anulada); 2018/19 abandonada e 2020/21 não disputada não têm edição.
@@ -118,6 +118,19 @@ def _da_pagina(t, a0, a1, pagina, ini=0, fim=None, nome="", **kw) -> Edicao:
 
 
 def _nome(t) -> str:
+    """Nome por época, sem o patrocinador (SKN1-010): até 1998 o nome não é conhecido; Premier Division de 1999 a 2006/07
+    (títulos das páginas da RSSSF); SKNFA Premier League em 2007/08 ("Bmobile SKNFA Premier League", stkitts08); SKNFA Super
+    League de 2008/09 a 2018/19 ("SKNFA Digicel Super League", stkitts09 a stkitts2019; Wikipédia en "2015–16 SKNFA Super
+    League"); SKNFA Premier League de 2019/20 em diante (Wikipédia en, SKNFA Premier League)."""
+    a = int(str(t)[:4])
+    if a < 1999:
+        return f"Campeonato São-Cristovense {t}"
+    if a <= 2006:
+        return f"Premier Division {t}"
+    if a == 2007:
+        return f"SKNFA Premier League {t}"
+    if a <= 2018:
+        return f"SKNFA Super League {t}"
     return f"SKNFA Premier League {t}"
 
 
@@ -129,6 +142,10 @@ for _a in _ANTIGOS:
     if _a == 1976:   # a tabela da página (final ou quase)
         EDICOES.append(_e("1976", 1976, 1976, [], _nome(1976), tabelas=[("stkitts76", 11, 23)],
                           obs="só a tabela da página (\"final standings or almost\"), sem os jogos"))
+    elif _a == 1978:   # a tabela de 9 clubes e os jogos (faltam 3 resultados e 9 placares; SKN1-017)
+        EDICOES.append(_e("1978", 1978, 1978, [("stkitts78", 14, 92)], _nome(1978),
+                          incompleta="a página da RSSSF não tem 3 resultados e 9 placares (\"table missing three results and "
+                                     "nine scores\"); a classificação é a tabela da página"))
     elif _a in (1996, 1997):   # um jogo
         _pg = f"stkitts{_a % 100}"
         EDICOES.append(_e(str(_a), _a, _a, [(_pg, 11, _fim(_pg, 11))], _nome(_a),

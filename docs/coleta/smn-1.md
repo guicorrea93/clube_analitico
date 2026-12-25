@@ -2,9 +2,9 @@
 
 Gerado por `python coleta/smn-1/importar.py`. Pacote em `data/coleta/smn-1/pacote/`.
 
-**Edições:** 54, uma por título da liga de Saint-Martin, como a lista de campeões da RSSSF (`stmartinchamp.html`, seção "Saint-Martin": 52 títulos de 1970/71 a 2024/25, sem o vice), mais 1970 (campeão desconhecido, "not known", com as tabelas dos dois grupos) e 2018/19 (abandonada, sem campeão). Escopo aprovado pelo Guilherme em 23/12/2026 (opção A): 2017/18 (furacões Irma e Maria) e 2019/20 não foram disputadas; depois de 2021/22 a temporada passa a ser por ano ("2023", de janeiro a abril; o ogol a chama de 2022/23); em 1999/00 o título saiu de um quadrangular final, em 2014/15 e 2020/21 de semifinais e final e em 2015/16 do "SMFA Playoff", todos depois da fase regular. Ficam de fora a liga de Saint-Barthélemy (a outra ilha da coletividade, com campeonato próprio), a Division d'Excellence (2011/12 a 2013/14, com clubes de Sint Maarten e Saint-Barthélemy), a Ligue du Nord de 2008/09 (só o registro dos clubes), as copas (Coupe de Saint-Martin, Coupe de Noël, Coupe des Îles du Nord/CCISM, Trophée des Clubs Champions), a Rencontre des Champions 2023 e a 2ª divisão.
+**Edições:** 54, uma por título da liga de Saint-Martin, como a lista de campeões da RSSSF (`stmartinchamp.html`, seção "Saint-Martin": 52 títulos de 1970/71 a 2024/25, sem o vice), mais 1970 (campeão desconhecido, "not known", com as tabelas dos dois grupos) e 2018/19 (interrompida; o Junior Stars é o campeão declarado pela D-225, de 24/12/2026, sem vice). Escopo aprovado pelo Guilherme em 23/12/2026 (opção A): 2017/18 (furacões Irma e Maria) e 2019/20 não foram disputadas; depois de 2021/22 a temporada passa a ser por ano ("2023", de janeiro a abril; o ogol a chama de 2022/23); em 1999/00 o título saiu de um quadrangular final, em 2014/15 e 2020/21 de semifinais e final e em 2015/16 do "SMFA Playoff", todos depois da fase regular. Ficam de fora a liga de Saint-Barthélemy (a outra ilha da coletividade, com campeonato próprio), a Division d'Excellence (2011/12 a 2013/14, com clubes de Sint Maarten e Saint-Barthélemy), a Ligue du Nord de 2008/09 (só o registro dos clubes), as copas (Coupe de Saint-Martin, Coupe de Noël, Coupe des Îles du Nord/CCISM, Trophée des Clubs Champions), a Rencontre des Champions 2023 e a 2ª divisão.
 
-**Edições sem jogos (40) e com parte dos jogos (9):** 1970/71 a 1998/99, 2001/02, 2003/04 a 2007/08, 2021/22 e 2023/24 só o campeão; 1970 só as tabelas dos grupos (sem números quase); 2000/01 e 2024/25 só a tabela final; 1999/00 (o quadrangular final), 2002/03, 2008/09 a 2012/13, 2014/15 e 2023 com parte dos jogos. Completos: 2013/14, 2015/16, 2016/17 e a fase regular de 2020/21; 2018/19, abandonada, com os 5 jogos conhecidos.
+**Edições sem jogos (40) e com parte dos jogos (9):** 1970/71 a 1998/99, 2001/02, 2003/04 a 2007/08, 2021/22 e 2023/24 só o campeão; 1970 só as tabelas dos grupos (sem números quase); 2000/01 e 2024/25 só a tabela final; 1999/00 (o quadrangular final), 2002/03, 2008/09 a 2012/13, 2014/15 e 2023 com parte dos jogos. Completos: 2013/14, 2015/16, 2016/17 e a fase regular de 2020/21; 2018/19, interrompida, com os 5 jogos conhecidos.
 
 **Fonte:** RSSSF (`data/coleta/smn-1/rsssf/`: as páginas `tabless/stmartinAA.html` até 2008/09 e, de 2009/10 em diante, a seção de Saint-Martin das páginas das Antilhas Francesas `tablesf/frantAAAA.html`, que também servem à glp-1 e à mtq-1). A ESPN não cobre a liga; o ogol fica só para os escudos.
 
@@ -55,14 +55,14 @@ Gerado por `python coleta/smn-1/importar.py`. Pacote em `data/coleta/smn-1/pacot
 | 2007/08 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Orléans Attackers | lista de campeões da RSSSF (stmartinchamp.html) |
 | 2008/09 | 10 | 10 (10) | 38 | 0 | 0 / 0 | Saint-Louis Stars | RSSSF (stmartin09) |
 | 2009/10 | 6 | 9 (9) | 22 | 0 | 0 / 0 | Orléans Attackers | RSSSF (frant2010, tabela parcial) |
-| 2010/11 | 7 | 35 (35) | 101 | 0 | 0 / 0 | Junior Stars | RSSSF (frant2011: o topo da tabela final ("Top Final Table", sem números)) |
-| 2011/12 | 7 | 33 (33) | 97 | 0 | 0 / 0 | FC Concordia | RSSSF (frant2012: o topo da tabela final ("Top Final Table") e a tabela dos outros pelos jogos conhecidos, sem os gols) |
+| 2010/11 | 7 | 36 (36) | 101 | 0 | 0 / 0 | Junior Stars | RSSSF (frant2011: o topo da tabela final ("Top Final Table", sem números)) |
+| 2011/12 | 7 | 34 (34) | 97 | 0 | 0 / 0 | FC Concordia | RSSSF (frant2012: o topo da tabela final ("Top Final Table") e a tabela dos outros pelos jogos conhecidos, sem os gols) |
 | 2012/13 | 8 | 10 (10) | 35 | 0 | 0 / 0 | Orléans Attackers | RSSSF (frant2013) |
 | 2013/14 | 7 | 63 (63) | 234 | 0 | 1 / 0 | Junior Stars | RSSSF (frant2014) |
 | 2014/15 | 6 | 24 (24) | 89 | 0 | 0 / 0 | Orléans Attackers | RSSSF (frant2015) |
 | 2015/16 | 6 | 37 (37) | 130 | 0 | 2 / 0 | FC Concordia | RSSSF (frant2016 + jogos da fase final) |
 | 2016/17 | 7 | 42 (42) | 250 | 0 | 1 / 0 | FC Marigot | RSSSF (frant2017) |
-| 2018/19 | 7 | 5 (5) | 21 | 0 | 0 / 1 | None | RSSSF (frant2019) |
+| 2018/19 | 7 | 5 (5) | 21 | 0 | 0 / 1 | Junior Stars | RSSSF (frant2019) |
 | 2020/21 | 6 | 32 (32) | 110 | 0 | 1 / 0 | Junior Stars | RSSSF (frant2021 + jogos da fase final) |
 | 2021/22 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Junior Stars | lista de campeões da RSSSF (stmartinchamp.html) |
 | 2023 | 6 | 1 (1) | 7 | 0 | 0 / 0 | Junior Stars | lista de campeões da RSSSF (stmartinchamp.html) |
@@ -260,9 +260,9 @@ Gerado por `python coleta/smn-1/importar.py`. Pacote em `data/coleta/smn-1/pacot
 ### 2010/11
 
 - a classificação é o topo da tabela final ("Top Final Table": Junior Stars, Juventus de Saint-Martin, FC Marigot, sem números) e, depois, os outros na ordem da tabela dos jogos conhecidos ("based on known results", sem os gols de parte dos jogos); as rodadas 12 a 14 estão quase todas sem placar
-- parte dos jogos vem só com o vencedor ("bt"/"lt"; a diferença de gols que alguns trazem, "by 3 goals", não entra) e um foi W.O. ("Attackers w/o St-Louis Stars"); Attackers x FC Marigot ("drw", empate sem placar) fica de fora
+- parte dos jogos vem só com o vencedor ("bt"/"lt"; a diferença de gols que alguns trazem, "by 3 goals", não entra) e um foi W.O. ("Attackers w/o St-Louis Stars"); Attackers x FC Marigot ("drw") entra como empate sem placar conhecido
 - "Note that the point system in Saint-Martin and Saint-Barthélemy is 4/win, 2/draw, 1/loss" (a página); 5 datas em dúvida ("[Jan 29,30]", "[Mar 25?]", "[Mar ?]", "[May ?]", "[May 26?]") ficam sem data
-- artilheiros: John Addi "Cham" e Ryan Steward (Junior Stars), 14 gols ("Topscorers", a página)
+- artilheiros: a página dá John Addi "Cham" e Ryan Steward (Junior Stars), 14 gols ("Topscorers"); ficam fora do pacote, por serem de uma fonte só (D-75; a Wikipédia en não tem 2010-11: revisão de 24/12)
 - a Coupe de Noël e a Coupe CCISM ficam de fora
 - corrigido — Orléans Attackers x Saint-Louis Stars (None): "Attackers w/o St-Louis Stars": W.O. a favor do Attackers (o Saint-Louis Stars perdeu todos os jogos menos um empate)
 - vitória do mandante sem placar conhecido — FC Marigot FC Concordia (s/d)
@@ -271,6 +271,7 @@ Gerado por `python coleta/smn-1/importar.py`. Pacote em `data/coleta/smn-1/pacot
 - vitória do visitante sem placar conhecido — FC Marigot Juventus de Saint-Martin (2011-03-18)
 - vitória do visitante sem placar conhecido — Saint-Louis Stars FC Concordia (2011-04-08)
 - vitória do mandante sem placar conhecido — Juventus de Saint-Martin United Stars (2011-04-09)
+- empate sem placar conhecido — Orléans Attackers FC Marigot (2011-04-10)
 - vitória do visitante sem placar conhecido — Saint-Louis Stars FC Marigot (2011-04-29)
 - vitória do visitante sem placar conhecido — Juventus de Saint-Martin FC Marigot (2011-04-26)
 - vitória do visitante sem placar conhecido — FC Concordia Junior Stars (2011-04-27)
@@ -280,13 +281,14 @@ Gerado por `python coleta/smn-1/importar.py`. Pacote em `data/coleta/smn-1/pacot
 
 - a classificação é o topo final ("Top Final Table": FC Concordia 42 pontos e Attackers 39, os dois com 12 jogos) e os outros pela tabela dos jogos conhecidos ("Table with other know results", 6 ou 7 jogos), sem os gols; o FC Marigot perdeu 1 ponto ("FC Marigot 1 point deducted")
 - Attackers 3-0 FC Concordia e FC Concordia 3-5 Attackers vêm com "[annulled?]" e ficam anulados: o FC Concordia terminou sem derrota (9 vitórias e 3 empates), como a tabela final mostra
-- FC Marigot x FC Concordia ("awarded 0-4 (inferred)") e Junior Stars x United Stars ("awarded 4-0") foram decididos fora de campo; parte dos jogos vem só com o vencedor ("bt"/"lt"), e o empate sem placar ("drw") fica de fora; não há as rodadas 12 e 13
+- FC Marigot x FC Concordia ("awarded 0-4 (inferred)") e Junior Stars x United Stars ("awarded 4-0") foram decididos fora de campo; parte dos jogos vem só com o vencedor ("bt"/"lt"), e o empate sem placar ("drw") entra como empate sem placar conhecido; não há as rodadas 12 e 13
 - os dois primeiros foram à Division d'Excellence 2012/13 (com clubes de Sint Maarten e Saint-Barthélemy), que fica de fora, como o Trophée des Clubs Champions, a Coupe de Saint-Martin, a Coupe CCISM e a Coupe des Îles du Nord
 - decidido fora de campo — FC Marigot FC Concordia (2011-11-18): awarded 0-4 (inferred)
 - decidido fora de campo — Junior Stars United Stars (s/d): awarded 4-0
 - anulado — Orléans Attackers 3-0 FC Concordia (s/d): annulled?
 - vitória do mandante sem placar conhecido — Orléans Attackers FC Marigot (s/d)
 - vitória do visitante sem placar conhecido — United Stars Juventus de Saint-Martin (s/d)
+- empate sem placar conhecido — Saint-Louis Stars Juventus de Saint-Martin (2012-01-13)
 - anulado — FC Concordia 3-5 Orléans Attackers (2012-04-01): annulled?
 
 ### 2012/13
@@ -326,8 +328,10 @@ Gerado por `python coleta/smn-1/importar.py`. Pacote em `data/coleta/smn-1/pacot
 - o título saiu do "SMFA Playoff" (grupos, semifinais, disputa do 3º lugar e final: FC Concordia 3-1 FC Marigot) depois da fase regular, que o FC Marigot venceu: a lista dá o FC Concordia
 - o grupo 2 do playoff não tem resultados ("Junior Stars and Saint-Louis Stars qualified for semifinals"); FC Marigot x Junior Stars (semifinal) vem só com o vencedor e a disputa do 3º lugar foi W.O. ("Saint-Louis forfeited")
 - a fase regular fecha com a tabela final; o Orléans Attackers, com 5 W.O., tem 6 pontos a menos que a conta e o Saint-Louis Stars, com 1, tem 1 a menos ("[-6]", "[-1]")
-- FC Concordia x Orléans Attackers aparece duas vezes em 19/03/2016, na 5ª rodada (3-0) e na 10ª (W.O. de 3-0), as duas com o Concordia em casa: as duas contam na tabela e ficam como a página dá
+- FC Concordia x Orléans Attackers aparece duas vezes em 19/03/2016, na 5ª rodada (3-0) e na 10ª (W.O. de 3-0), as duas com o Concordia em casa: as duas contam na tabela e ficam como a página dá, com a observação "a página lista o jogo em duas rodadas" (provavelmente a página repete o jogo da 10ª rodada na 5ª, mas não há outra fonte; SMN1-003)
 - "Jun 23" na 3ª rodada é erro de digitação por 23/01 (corrigido)
+- corrigido — FC Concordia x Orléans Attackers (2016-03-19): o jogo aparece também na 10ª rodada (SMN1-003): fica, com a observação
+- corrigido — FC Concordia x Orléans Attackers (2016-03-19): o jogo aparece também na 5ª rodada (SMN1-003): fica, com a observação
 - corrigido — Junior Stars x Saint-Louis Stars (2016-05-22): "w/o" na disputa do 3º lugar: W.O. a favor do Junior Stars ("Saint-Louis forfeited")
 - decidido fora de campo — Orléans Attackers FC Marigot (2016-01-10): awarded 0-3, Attackers forfeited
 - decidido fora de campo — United Stars Orléans Attackers (2016-01-17): awarded 3-0, Attackers forfeited
@@ -348,9 +352,10 @@ Gerado por `python coleta/smn-1/importar.py`. Pacote em `data/coleta/smn-1/pacot
 
 ### 2018/19
 
-- campeonato abandonado (a lista: "abandoned"; a página: "according to some sources Junior were declared champions"): sem campeão nem vice; a página tem só 5 jogos de janeiro e fevereiro de 2019 e uma tabela
+- campeonato interrompido (a lista: "abandoned"); o Junior Stars é o campeão declarado (D-225, opção A; SMN1-001): o Le Pélican de 03/12/2019 ("Les équipes engagées Saint-Martin : Junior Stars (Champion 2018/2019)") e a Wikipédia en (Saint-Martin Senior League) dão o título a ele, e a página diz "according to some sources Junior were declared champions"; sem vice; a página tem só 5 jogos de janeiro e fevereiro de 2019 e uma tabela
 - a tabela não traz o FC Flamingo (6-0 no United Stars em 27/01), que entra na classificação pela soma do jogo; a linha do United Stars (2 jogos, 1-9 nos gols) não fecha com os jogos (1-3 e 0-2 dão 1-5; com o 0-6 seriam 3 jogos e 1-11): a divergência é da página
 - "Junior" é o Junior Stars ("formerly Junior Stars")
+- campeonato interrompido; campeão declarado (Le Pélican, 03/12/2019: "Junior Stars (Champion 2018/2019)"; a página da RSSSF: "according to some sources Junior were declared champions"; a lista da RSSSF: "abandoned")
 - tabela publicada x jogos — frant2019:1165: United Stars tabela [2, 0, 0, 2, 1, 9] jogos [2, 0, 0, 2, 1, 5] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - corrigido — FC Concordia x FC Marigot (2019-02-02): "[forfeit Marigot]": W.O. do FC Marigot, com o placar dado de 3-0 (a tabela conta os gols)
 - decidido fora de campo — FC Concordia 3-0 FC Marigot (2019-02-02): forfeit Marigot

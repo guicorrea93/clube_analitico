@@ -18,6 +18,11 @@ CORRIGE: dict[tuple[str, str], dict] = {
     # JAM1-003: "Waterside" não é clube da liga de 1997/98 (só aparece nesta linha dos jogos adiados; a tabela tem 14 clubes,
     # sem ele): provável erro da página (talvez o Waterhouse, que jogou no mesmo fim de semana); fica fora até conferir no Gleaner
     ("1997/98", "jam98:258"): {"descartar": True, "motivo": "\"Constant 3-0 Waterside\": o Waterside não é da liga (a tabela publicada tem 14 clubes, sem ele); provável erro da página, a conferir no Gleaner"},
+    # RC5-160: "Round 5 [Nov 4, ppd to Nov 13,14 due to hurricane Michelle]" (jam02 l.63): a data fica a de depois (código
+    # comum, "data entre 13/11 e 14/11"); a nota do adiamento vai na observação
+    **{("2001/02", f"jam02:{k}"): {"obs": "rodada adiada de 04/11/2001 por causa do furacão Michelle",
+                                   "motivo": "rodada 5 adiada (\"ppd to Nov 13,14 due to hurricane Michelle\")"}
+       for k in range(64, 69)},
 }
 TABELAS_FORA: dict[tuple[str, str], str] = {}
 _SO_RESULTADO = ("a página traz jogos só com o resultado (\"bt\", \"lt\", \"[away win]\", \"[draw]\") ou sem resultado nenhum; "

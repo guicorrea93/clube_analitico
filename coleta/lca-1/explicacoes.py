@@ -12,14 +12,23 @@
 """
 from __future__ import annotations
 
-EXTRAS: dict[str, list[dict]] = {}
+# 2000, quartas de final (revisão de 24/12: o "drw" entra como empate sem placar conhecido): a ida do Square United x Orion,
+# "drw" na mesma linha da volta ("drw  bt"), entra à mão; a linha fica com a volta (abaixo, CONSERTA_TEXTO)
+EXTRAS: dict[str, list[dict]] = {
+    "2000": [{"mandante": "Square United", "visitante": "Orion (Santa Lúcia)", "gm": None, "gv": None, "fase": "Quartas de final",
+              "esp": "emp", "fonte_id": "rsssf:stlucia00:38 (ida)",
+              "obs": "ida e volta numa linha só (\"drw  bt\"): a ida, empatada sem placar conhecido"}],
+}
 CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
-    # 2000, quartas de final: ida e volta numa linha só, com a volta (ou a ida) sem placar ("1-0  lt", "drw  bt"): fica o jogo
-    # que a página diz (o outro não tem placar nem quem ganhou)
+    # 2000, quartas de final: ida e volta numa linha só, com a volta (ou a ida) sem placar ("1-0  lt", "drw  bt"). "1-0  lt":
+    # fica a ida (a volta não tem placar). "drw  bt": a linha fica com a volta (vitória do Square United sem placar, mando do
+    # Orion presumido, como nas outras voltas), e a ida "drw" entra pelo EXTRAS
     ("stlucia00", 36): ("1-0  l-w  Roots Alley Ballers (Vieux Fort)  [lt]", "1-0  Roots Alley Ballers (Vieux Fort)  [1st leg]",
                         "ida e volta numa linha só, a volta sem placar"),
-    ("stlucia00", 38): ("drw  w-l  Orion (Gros Ilet)  [bt]", "w-l  Orion (Gros Ilet)  [bt]",
-                        "ida e volta numa linha só, a ida empatada sem placar"),
+    ("stlucia00", 38): ("Square United (Vieux Fort)      drw  w-l  Orion (Gros Ilet)  [bt]",
+                        "Orion (Gros Ilet)      l-w  Square United (Vieux Fort)  [lt; ida e volta numa linha só; mando da volta "
+                        "presumido]",
+                        "ida e volta numa linha só, a ida empatada sem placar (entra pelo EXTRAS)"),
     # 2005/06: o nome da final em minúscula ("canaries  2-2 Anse La Raye"): o leitor não pegava o jogo
     ("stlucia05", 358): ("canaries ", "Canaries ", "nome em minúscula"),
     # 2017: a tabela final só com a ordem, o 3º lugar dividido sem número (" .Ti Rocher", " .VSADC") e o Survivals, que não
@@ -54,6 +63,10 @@ CORRIGE: dict[tuple[str, str], dict] = {
     ("2016", "stlucia2016:53"): {"obs": _WIKI_2016.format(""), "motivo": "data divergente na Wikipédia en (LCA1-012)"},
     ("2016", "stlucia2016:54"): {"obs": _WIKI_2016.format(" e dá este jogo nesse dia (\"Platinum 3-0 RV Juniors (8 Dec 2016)\")"),
                                  "motivo": "data divergente na Wikipédia en (LCA1-012)"},
+    # 2005/06: "[Nov 19 (replay Aug 27?)]": o leitor comum (revisão de 24/12) lê a data (19/11) e o parêntese se perde; antes
+    # ele ia, como nota, para o jogo de cima (Rovers United x Vieux Fort South)
+    ("2005/06", "stlucia05:299"): {"obs": "a página dá a data como \"Nov 19 (replay Aug 27?)\"",
+                                   "motivo": "o resto da data da página, que o leitor não guarda"},
     # 2002 (LCA1-014): o único jogo é do Group B da fase de grupos (os grupos A e B, "top-2 qualify")
     ("2002", "stlucia02:40"): {"fase": "Primeira fase", "motivo": "jogo do Group B da fase de grupos (LCA1-014)"},
 }
@@ -89,8 +102,9 @@ EXPLICACOES: dict[str, list[str]] = {
     "1997": ["a página só tem a final e a disputa do 3º lugar"],
     "1999": ["a página tem a tabela final só com os pontos (todos os clubes com 11 jogos) e três resultados"],
     "2000": ["dos grupos só as tabelas; as quartas de final em ida e volta (duas na mesma linha): do DCYO x Roots Alley "
-             "Ballers só a ida (1-0; a volta, que o Roots Alley Ballers ganhou, sem placar) e do Square United x Orion só a "
-             "volta (vitória do Square United sem placar; a ida empatada sem placar); o vice é o perdedor da final",
+             "Ballers só a ida (1-0; a volta, que o Roots Alley Ballers ganhou, sem placar); do Square United x Orion a ida "
+             "\"drw\" (empate sem placar conhecido, à mão) e a volta (vitória do Square United sem placar, mando do Orion "
+             "presumido); o vice é o perdedor da final",
              "empate com gols: 2 pontos; 0-0: 1 ponto (a tabela dá \"empates com gols/0-0\")"],
     "2001": ["a página só tem um jogo das quartas de final, as semifinais, o 3º lugar e a final"],
     "2002": ["a página só tem os grupos (sem tabela), um jogo e o campeão"],
@@ -111,8 +125,8 @@ EXPLICACOES: dict[str, list[str]] = {
              "a ordem final da página"],
     "2016": ["a página tem parte dos jogos e só os 3 primeiros da tabela final (a Wikipédia en: \"It is unknown who finished 4th "
              "through 8th\"); rebaixados pela página: Ciceron Seagulls e Rovers United (\"Relegated: Ciceron Seagulls, Rovers "
-             "United\"), sem posição: ficam na observação da edição (D-134; o Rovers United não tem jogo com placar, e a marca de "
-             "rebaixado na lista da D-38 depende do painel)"],
+             "United\"), sem posição: entram rebaixados no fim da classificação, sem números (D-134, D-38; LCA1-001; o Rovers "
+             "United não tem jogo com placar)"],
     "2017": ["a página tem 2 jogos e a tabela final só com a ordem (3º lugar dividido entre Ti Rocher e VSADC); o "
              "Survivals, campeão de 2016, não jogou"],
 }

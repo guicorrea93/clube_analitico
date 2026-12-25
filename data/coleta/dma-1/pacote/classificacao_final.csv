@@ -34,7 +34,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1967,5,Celtic United,10,3,1,6,,,7,0,,RSSSF (domi67),
 1967,6,Blackburns (Dominica),11,3,0,8,,,6,0,,RSSSF (domi67),
 1967,7,Dominica Grammar School,10,0,0,10,,,0,0,,RSSSF (domi67),
-1968,1,Cedar United,,,,,,,,,campeao,lista de campeões da RSSSF (domichamp.html),
+1968,1,Cedar United,1,1,0,0,4,2,2,0,campeao,"calculada (o único jogo da edição, na página da temporada)",
+1968,2,Combermere SC,1,0,0,1,2,4,0,0,vice,"calculada (o único jogo da edição, na página da temporada)",a página não chama de vice: só dois clubes jogaram a Division I (D-02)
 1969,1,Spartans SC,5,5,0,0,32,5,10,0,campeao,RSSSF (domi69),
 1969,2,Combermere SC,5,3,0,2,13,13,6,0,vice,RSSSF (domi69),
 1969,3,Blackburns (Dominica),5,2,0,3,18,16,4,0,,RSSSF (domi69),
@@ -76,7 +77,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1974,9,Potters United,6,1,2,3,,,4,0,,RSSSF (domi74),
 1976,1,Kensborough United,,,,,,,,,campeao,lista de campeões da RSSSF (domichamp.html),
 1977,1,Kensborough United,7,3,1,3,,,7,0,campeao,RSSSF (domi77),
-1977,2,ACS Kens,8,3,4,1,18,13,11,1,vice,RSSSF (domi77),punição/bônus de pontos (tabela publicada)
+1977,2,ACS Kens,8,3,4,1,18,13,11,1,vice,RSSSF (domi77),os números da página não fecham com os pontos (a página não fala em punição)
 1977,3,Spartans SC,8,4,2,2,,,10,0,,RSSSF (domi77),
 1977,4,Gutter Crowns/Potters United,8,2,2,4,12,24,6,0,,RSSSF (domi77),
 1977,5,Harlem United,4,2,1,1,,,5,0,,RSSSF (domi77),
@@ -101,18 +102,19 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1985,1,Kensborough United,,,,,,,,,campeao,lista de campeões da RSSSF (domichamp.html),
 1985,2,Harlem United,,,,,,,,,campeao,lista de campeões da RSSSF (domichamp.html; título dividido),
 1986,1,Saints SC,,,,,,,,,campeao,lista de campeões da RSSSF (domichamp.html),
+1986,2,Celtic United,,,,,,,,,rebaixado,RSSSF (rebaixado fora da classificação parcial),posição desconhecida; a página dá como rebaixado
 1987,1,Guinness Stars,11,8,2,1,,,26,,campeao,"RSSSF (domi87, tabela parcial)",
 1987,2,Kensborough United,12,,,,,,22,,vice,"RSSSF (domi87, tabela parcial)",
 1987,3,Harlem United,11,,,,,,21,,,"RSSSF (domi87, tabela parcial)",
 1987,4,Bath Estate FC,12,,,,,,21,,,"RSSSF (domi87, tabela parcial)",
-1987,5,Kubuli All Stars,12,,,,,,13,,,"RSSSF (domi87, tabela parcial)",
+1987,5,Kubuli All Stars,12,,,,,,13,,,"RSSSF (domi87, tabela parcial)","""Bottlers Saint Joseph"" na página: ligado ao Kubuli All Stars pelo nome da vila (Saint Joseph) e do patrocinador (D-215)"
 1987,6,Saints SC,11,,,,,,11,,,"RSSSF (domi87, tabela parcial)",
 1987,7,Pointe Michel FC,11,,,,,,10,,,"RSSSF (domi87, tabela parcial)",
 1987,8,CJ Harve Stars,12,,,,,,8,,,"RSSSF (domi87, tabela parcial)",
 1988,1,Kensborough United,8,5,2,1,13,5,17,0,campeao,RSSSF (domi88),
 1988,2,Guinness Stars,8,5,1,2,18,10,16,0,vice,RSSSF (domi88),
 1988,3,Saints SC,8,5,1,2,13,10,16,0,,RSSSF (domi88),
-1988,4,Kubuli All Stars,8,4,1,3,14,12,13,0,,RSSSF (domi88),
+1988,4,Kubuli All Stars,8,4,1,3,14,12,13,0,,RSSSF (domi88),"""Bottlers Saint Joseph"" na página: ligado ao Kubuli All Stars pelo nome da vila (Saint Joseph) e do patrocinador (D-215)"
 1988,5,Pointe Michel FC,8,3,3,2,6,7,12,0,,RSSSF (domi88),
 1988,6,JD Rocks,8,3,2,3,11,11,11,0,,RSSSF (domi88),
 1988,7,Harlem United,8,3,1,4,15,13,10,0,,RSSSF (domi88),
@@ -135,11 +137,11 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1997,8,Saints SC,8,1,1,6,6,17,4,0,,RSSSF (domi97),
 1997,9,Grand Fond,8,1,1,6,6,18,4,0,,RSSSF (domi97),
 1998,1,ACS Zebians,,,,,,,,,campeao,lista de campeões da RSSSF (domichamp.html),
-1998,2,Pointe Michel FC,,,,,,,,,vice,"RSSSF (o vice da final, na página da temporada)",
-1999,1,Harlem United,16,14,2,0,57,12,46,2,campeao,RSSSF (domi99),punição/bônus de pontos (tabela publicada)
-1999,2,Superwoods United,,,,,,,,,vice,lista de campeões da RSSSF (domichamp.html),
+1998,2,Pointe Michel FC,,,,,,,,,vice,"RSSSF (domi98, texto da página)",
+1999,1,Harlem United,16,14,2,0,57,12,46,2,campeao,RSSSF (domi99),os números da página não fecham com os pontos (a página não fala em punição)
+1999,2,Superwoods United,,,,,,,,,vice,"RSSSF (domi99, topo da tabela final)",
 2000,1,Harlem United,,,,,,,,,campeao,lista de campeões da RSSSF (domichamp.html),
-2000,2,Dublanc FC,,,,,,,,,vice,"RSSSF (o vice da final, na página da temporada)",
+2000,2,Dublanc FC,,,,,,,,,vice,"RSSSF (domi00, topo da tabela)",
 2001,1,Harlem United,9,7,1,1,25,11,22,0,campeao,RSSSF (domi01),
 2001,2,Dublanc FC,9,7,1,1,18,7,22,0,vice,RSSSF (domi01),
 2001,3,South East FC,9,6,1,2,19,11,19,0,,RSSSF (domi01),
@@ -170,21 +172,23 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2004/05,6,Harlem United,14,4,4,6,26,17,16,0,,RSSSF (domi05),
 2004/05,7,Itassi,13,3,1,9,25,44,10,0,,RSSSF (domi05),
 2004/05,8,Bath Estate FC,14,1,0,13,14,49,3,0,rebaixado,RSSSF (domi05),
-2005/06,1,Harlem United,10,7,0,3,,,21,0,campeao,RSSSF (domi06),
-2005/06,2,Portsmouth Bombers,11,7,3,1,,,24,0,vice,RSSSF (domi06),
-2005/06,3,ACS Zebians,11,5,3,3,,,18,0,,RSSSF (domi06),
-2005/06,4,South East FC,10,5,2,3,,,17,0,,RSSSF (domi06),
-2005/06,5,Pointe Michel FC,12,4,3,5,,,15,0,,RSSSF (domi06),
-2005/06,6,Kensborough United,11,3,2,6,,,11,0,,RSSSF (domi06),
-2005/06,7,Dublanc FC,11,3,1,7,,,10,0,,RSSSF (domi06),
-2005/06,8,Itassi,10,2,0,8,,,6,0,,RSSSF (domi06),
-2006/07,1,South East FC,14,9,4,1,,,31,0,campeao,RSSSF (domi07),
-2006/07,2,Portsmouth Bombers,,,,,,,,,vice,lista de campeões da RSSSF (domichamp.html),
+2005/06,1,Harlem United,14,9,2,3,,,29,0,campeao,"RSSSF (domi06, topo da tabela final)",
+2005/06,2,Portsmouth Bombers,14,8,4,2,,,28,0,vice,"RSSSF (domi06, topo da tabela final)",
+2005/06,3,ACS Zebians,11,5,3,3,,,18,0,,RSSSF (domi06),números da 2ª tabela do meio do campeonato (depois dos jogos de 4 e 5/2/2006): a página dá só os dois primeiros da tabela final
+2005/06,4,South East FC,10,5,2,3,,,17,0,,RSSSF (domi06),números da 2ª tabela do meio do campeonato (depois dos jogos de 4 e 5/2/2006): a página dá só os dois primeiros da tabela final
+2005/06,5,Pointe Michel FC,12,4,3,5,,,15,0,,RSSSF (domi06),números da 2ª tabela do meio do campeonato (depois dos jogos de 4 e 5/2/2006): a página dá só os dois primeiros da tabela final
+2005/06,6,Kensborough United,11,3,2,6,,,11,0,,RSSSF (domi06),números da 2ª tabela do meio do campeonato (depois dos jogos de 4 e 5/2/2006): a página dá só os dois primeiros da tabela final
+2005/06,7,Dublanc FC,11,3,1,7,,,10,0,,RSSSF (domi06),números da 2ª tabela do meio do campeonato (depois dos jogos de 4 e 5/2/2006): a página dá só os dois primeiros da tabela final
+2005/06,8,Itassi,10,2,0,8,,,6,0,,RSSSF (domi06),números da 2ª tabela do meio do campeonato (depois dos jogos de 4 e 5/2/2006): a página dá só os dois primeiros da tabela final
+2006/07,1,South East FC,14,9,4,1,,,31,0,campeao,"RSSSF (domi07, topo da tabela final)",
+2006/07,2,Portsmouth Bombers,14,,,,,,29,,vice,"RSSSF (domi07, topo da tabela final)",
+2006/07,7,Pointe Michel FC,14,,,,,,,,,"RSSSF (domi07, topo da tabela final)",
+2006/07,8,ACS Zebians,14,,,,,,,,rebaixado,"RSSSF (domi07, topo da tabela final)","1 ponto atrás do 7º (a página: ""[1 pt behind]"")"
 2007/08,1,Bath Estate FC,,,,,,,,,campeao,lista de campeões da RSSSF (domichamp.html),
+2007/08,2,Kensborough United,,,,,,,,,rebaixado,RSSSF (rebaixado fora da classificação parcial),"posição desconhecida; rebaixado: RSSSF (domi08: ""Relegated: RIC Kensbro"")"
 2009,1,Bath Estate FC,,,,,,,,,campeao,lista de campeões da RSSSF (domichamp.html),
 2009/10,1,Bath Estate FC,,,,,,,,,campeao,lista de campeões da RSSSF (domichamp.html),
-2009/10,2,Harlem United,3,3,0,0,7,1,9,0,vice,RSSSF (domi2010),
-2009/10,3,Portsmouth Bombers,3,2,0,1,7,3,6,0,,RSSSF (domi2010),
+2009/10,2,Harlem United,,,,,,,,,vice,"RSSSF (domi2010, texto da página: ""Runners-up"")",
 2011/12,1,Harlem United,7,5,2,0,12,4,17,0,campeao,RSSSF (domi2012),
 2011/12,2,Bath Estate FC,7,4,2,1,13,7,14,0,vice,RSSSF (domi2012),
 2011/12,3,Wacky Rollers,7,4,1,2,9,7,13,0,,RSSSF (domi2012),

@@ -592,7 +592,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0206,2000,Semifinal de conferência,,,2000-10-03,,Los Angeles Galaxy,Sporting Kansas City,2,1,,,,,,,RSSSF,rsssf:usa00:449,,asdet
 2000-0207,2000,Semifinal de conferência,,,2000-10-06,,Chicago Fire,New York Red Bulls,3,2,,,,,,,RSSSF,rsssf:usa00:452,,
 2000-0208,2000,Semifinal de conferência,,,2000-10-06,,Sporting Kansas City,Los Angeles Galaxy,1,0,,,,,,,RSSSF,rsssf:usa00:453,,
-2000-0209,2000,Semifinal de conferência,,,2000-10-06,,Sporting Kansas City,Los Angeles Galaxy,1,0,,,,,,,RSSSF,rsssf:usa00:455,,
+2000-0209,2000,Semifinal de conferência,,,2000-10-06,,Sporting Kansas City,Los Angeles Galaxy,1,0,,,,,,,RSSSF,rsssf:usa00:455,,"minijogo de desempate da série, no mesmo dia do 3º jogo (a página: ""Third Leg Minigame"")"
 2000-0210,2000,Final,,,2000-10-15,,Sporting Kansas City,Chicago Fire,1,0,,,,,,,RSSSF,rsssf:usa00:459,,
 2001-0001,2001,Primeira fase,,1,2001-04-07,,Columbus Crew,Chicago Fire,1,1,,,,,,,RSSSF,rsssf:usa01:35,,
 2001-0002,2001,Primeira fase,,1,2001-04-07,,FC Dallas,Tampa Bay Mutiny,2,4,,,,,,,RSSSF,rsssf:usa01:36,,
@@ -752,10 +752,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0156,2001,Primeira fase,,26,2001-09-08,,Sporting Kansas City,San Jose Earthquakes,1,0,,,,,,,RSSSF,rsssf:usa01:278,,
 2001-0157,2001,Primeira fase,,26,2001-09-08,,Colorado Rapids,Los Angeles Galaxy,0,2,,,,,,,RSSSF,rsssf:usa01:279,,
 2001-0158,2001,Primeira fase,,26,2001-09-09,,Tampa Bay Mutiny,Columbus Crew,1,2,,,,,,,RSSSF,rsssf:usa01:281,,
-2001-0159,2001,Primeira fase,,27,2001-09-12,,Colorado Rapids,Columbus Crew,,,,,n/p,,,,RSSSF,rsssf:usa01:284,,
-2001-0160,2001,Primeira fase,,27,2001-09-12,,DC United,FC Dallas,,,,,n/p,,,,RSSSF,rsssf:usa01:285,,
-2001-0161,2001,Primeira fase,,27,2001-09-12,,New York Red Bulls,Miami Fusion,,,,,n/p,,,,RSSSF,rsssf:usa01:286,,
-2001-0162,2001,Primeira fase,,27,2001-09-12,,Los Angeles Galaxy,San Jose Earthquakes,,,,,n/p,,,,RSSSF,rsssf:usa01:287,,
+2001-0159,2001,Primeira fase,,27,,,Colorado Rapids,Columbus Crew,,,,,n/p,,,,RSSSF,rsssf:usa01:284,,
+2001-0160,2001,Primeira fase,,27,,,DC United,FC Dallas,,,,,n/p,,,,RSSSF,rsssf:usa01:285,,
+2001-0161,2001,Primeira fase,,27,,,New York Red Bulls,Miami Fusion,,,,,n/p,,,,RSSSF,rsssf:usa01:286,,
+2001-0162,2001,Primeira fase,,27,,,Los Angeles Galaxy,San Jose Earthquakes,,,,,n/p,,,,RSSSF,rsssf:usa01:287,,
 2001-0163,2001,Primeira fase,,28,2001-09-15,,New England Revolution,New York Red Bulls,,,,,n/p,,,,RSSSF,rsssf:usa01:291,,
 2001-0164,2001,Primeira fase,,28,2001-09-15,,DC United,Miami Fusion,,,,,n/p,,,,RSSSF,rsssf:usa01:292,,
 2001-0165,2001,Primeira fase,,28,2001-09-15,,Columbus Crew,Tampa Bay Mutiny,,,,,n/p,,,,RSSSF,rsssf:usa01:293,,
@@ -6936,8 +6936,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2022-0306,2022,Primeira fase,,,2022-07-30,19:30,CF Montréal,New York City FC,0,0,,,,Stade Saputo,Montreal,19619,RSSSF,rsssf:usa2022:452 espn:623474,,
 2022-0307,2022,Primeira fase,,,2022-07-30,19:30,Philadelphia Union,Houston Dynamo,6,0,,,,Subaru Park,"Chester, Pennsylvania",19089,RSSSF,rsssf:usa2022:453 espn:623473,,
 2022-0308,2022,Primeira fase,,,2022-07-30,20:00,Inter Miami,FC Cincinnati,4,4,,,,Chase Stadium,"Fort Lauderdale, Florida",13026,RSSSF,rsssf:usa2022:454 espn:623475,,
-2022-0309,2022,Primeira fase,,,2022-07-30,,Charlotte FC,Columbus Crew,,,,,abd,,,,RSSSF,rsssf:usa2022:455,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 16' due to
-2022-0310,2022,Primeira fase,,,2022-07-30,20:00,Nashville SC,Vancouver Whitecaps,1,1,,,,GEODIS Park,"Nashville, Tennessee",26578,RSSSF,rsssf:usa2022:456 espn:623476,,lightning]
+2022-0309,2022,Primeira fase,,,2022-07-30,,Charlotte FC,Columbus Crew,,,,,abd,,,,RSSSF,rsssf:usa2022:455,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 16' due to lightning
+2022-0310,2022,Primeira fase,,,2022-07-30,20:00,Nashville SC,Vancouver Whitecaps,1,1,,,,GEODIS Park,"Nashville, Tennessee",26578,RSSSF,rsssf:usa2022:456 espn:623476,,
 2022-0311,2022,Primeira fase,,,2022-07-30,20:00,New England Revolution,Toronto FC,0,0,,,,Gillette Stadium,"Foxborough, Massachusetts",29097,RSSSF,rsssf:usa2022:457 espn:623477,,
 2022-0312,2022,Primeira fase,,,2022-07-30,20:30,Sporting Kansas City,Austin FC,0,2,,,,Children's Mercy Park,"Kansas City, Kansas",17287,RSSSF,rsssf:usa2022:458 espn:623478,,
 2022-0313,2022,Primeira fase,,,2022-07-30,21:00,FC Dallas,Los Angeles Galaxy,1,0,,,,Toyota Stadium,Toyota Stadium,19096,RSSSF,rsssf:usa2022:459 espn:623479,,
@@ -7089,8 +7089,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2022-0459,2022,Primeira fase,,,2022-10-02,15:00,Portland Timbers,Los Angeles FC,1,2,,,,Providence Park,"Portland, Oregon",25218,RSSSF,rsssf:usa2022:648 espn:623622,,
 2022-0460,2022,Primeira fase,,,2022-10-02,17:00,Sporting Kansas City,Seattle Sounders,1,0,,,,Children's Mercy Park,"Kansas City, Kansas",19439,RSSSF,rsssf:usa2022:649 espn:623623,,
 2022-0461,2022,Primeira fase,,,2022-10-02,20:30,Nashville SC,Houston Dynamo,1,2,,,,GEODIS Park,"Nashville, Tennessee",28720,RSSSF,rsssf:usa2022:650 espn:623624,,
-2022-0462,2022,Primeira fase,,,2022-10-05,19:00,Charlotte FC,Columbus Crew,2,2,,,,Bank of America Stadium,"Charlotte, North Carolina",34122,RSSSF,rsssf:usa2022:653 espn:623471,,remaining 74' (match abandoned; jogo repetido (o primeiro foi suspenso)
-2022-0463,2022,Primeira fase,,,2022-10-05,20:00,Inter Miami,Orlando City,4,1,,,,Chase Stadium,"Fort Lauderdale, Florida",15228,RSSSF,rsssf:usa2022:654 espn:623567,,on Jul 30)]
+2022-0462,2022,Primeira fase,,,2022-10-05,19:00,Charlotte FC,Columbus Crew,2,2,,,,Bank of America Stadium,"Charlotte, North Carolina",34122,RSSSF,rsssf:usa2022:653 espn:623471,,remaining 74' (match abandoned on Jul 30); jogo repetido (o primeiro foi suspenso)
+2022-0463,2022,Primeira fase,,,2022-10-05,20:00,Inter Miami,Orlando City,4,1,,,,Chase Stadium,"Fort Lauderdale, Florida",15228,RSSSF,rsssf:usa2022:654 espn:623567,,
 2022-0464,2022,Primeira fase,,,2022-10-09,14:30,Atlanta United,New York City FC,1,2,,,,Mercedes-Benz Stadium,"Atlanta, Georgia",43312,RSSSF,rsssf:usa2022:657 espn:623625,,
 2022-0465,2022,Primeira fase,,,2022-10-09,14:30,Chicago Fire,New England Revolution,1,1,,,,SeatGeek Stadium,"Bridgeview, Illinois",14357,RSSSF,rsssf:usa2022:658 espn:623631,,
 2022-0466,2022,Primeira fase,,,2022-10-09,14:30,DC United,FC Cincinnati,2,5,,,,Audi Field,"Washington, District of Columbia",19325,RSSSF,rsssf:usa2022:659 espn:623630,,
@@ -7414,8 +7414,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2023-0294,2023,Primeira fase,,,2023-07-02,16:00,Atlanta United,Philadelphia Union,2,0,,,,Mercedes-Benz Stadium,"Atlanta, Georgia",43527,RSSSF,rsssf:usa2023:417 espn:659872,,
 2023-0295,2023,Primeira fase,,,2023-07-04,19:30,Inter Miami,Columbus Crew,2,2,,,,Chase Stadium,"Fort Lauderdale, Florida",14072,RSSSF,rsssf:usa2023:420 espn:659873,,
 2023-0296,2023,Primeira fase,,,2023-07-04,19:30,Orlando City,Toronto FC,4,0,,,,Inter&Co Stadium,"Orlando, Florida",17604,RSSSF,rsssf:usa2023:421 espn:659874,,
-2023-0297,2023,Primeira fase,,,2023-07-04,,Colorado Rapids,Portland Timbers,,,,,abd,,,,RSSSF,rsssf:usa2023:422,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 at half-time due to
-2023-0298,2023,Primeira fase,,,2023-07-04,20:30,FC Dallas,DC United,0,1,,,,Toyota Stadium,Toyota Stadium,19096,RSSSF,rsssf:usa2023:423 espn:659875,,inclement weather]
+2023-0297,2023,Primeira fase,,,2023-07-04,,Colorado Rapids,Portland Timbers,,,,,abd,,,,RSSSF,rsssf:usa2023:422,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 at half-time due to inclement weather
+2023-0298,2023,Primeira fase,,,2023-07-04,20:30,FC Dallas,DC United,0,1,,,,Toyota Stadium,Toyota Stadium,19096,RSSSF,rsssf:usa2023:423 espn:659875,,
 2023-0299,2023,Primeira fase,,,2023-07-04,22:30,Los Angeles Galaxy,Los Angeles FC,2,1,,,,Rose Bowl,"Pasadena, California",82110,RSSSF,rsssf:usa2023:424 espn:659586,,
 2023-0300,2023,Primeira fase,,,2023-07-05,19:30,New York City FC,Charlotte FC,1,1,,,,Citi Field,"New York, New York",15122,RSSSF,rsssf:usa2023:426 espn:659878,,
 2023-0301,2023,Primeira fase,,,2023-07-12,21:00,Colorado Rapids,Portland Timbers,0,0,,,,Dick's Sporting Goods Park,"Commerce City, Colorado",17426,RSSSF,rsssf:usa2023:428 espn:659876,,second half; jogo repetido (o primeiro foi suspenso)
@@ -7676,8 +7676,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2024-0028,2024,Primeira fase,,,2024-03-02,22:30,Seattle Sounders,Austin FC,0,0,,,,Lumen Field,"Seattle, Washington",30067,RSSSF,rsssf:usa2024:96 espn:692631,,
 2024-0029,2024,Primeira fase,,,2024-03-03,14:00,New England Revolution,Toronto FC,0,1,,,,Gillette Stadium,"Foxborough, Massachusetts",29293,RSSSF,rsssf:usa2024:98 espn:692632,,
 2024-0030,2024,Primeira fase,,,2024-03-08,20:30,Austin FC,St. Louis City SC,2,2,,,,Q2 Stadium,"Austin, Texas",20738,RSSSF,rsssf:usa2024:101 espn:692640,,
-2024-0031,2024,Primeira fase,,,2024-03-09,,Philadelphia Union,Seattle Sounders,,,,,abd,,,,RSSSF,rsssf:usa2024:103,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 6' due to
-2024-0032,2024,Primeira fase,,,2024-03-09,14:00,New York City FC,Portland Timbers,1,2,,,,Yankee Stadium,New York City,24774,RSSSF,rsssf:usa2024:104 espn:692633,,waterlogged pitch]
+2024-0031,2024,Primeira fase,,,2024-03-09,,Philadelphia Union,Seattle Sounders,,,,,abd,,,,RSSSF,rsssf:usa2024:103,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 6' due to waterlogged pitch
+2024-0032,2024,Primeira fase,,,2024-03-09,14:00,New York City FC,Portland Timbers,1,2,,,,Yankee Stadium,New York City,24774,RSSSF,rsssf:usa2024:104 espn:692633,,
 2024-0033,2024,Primeira fase,,,2024-03-09,14:00,Toronto FC,Charlotte FC,1,0,,,,BMO Field,Toronto,26345,RSSSF,rsssf:usa2024:105 espn:692634,,
 2024-0034,2024,Primeira fase,,,2024-03-09,19:30,Atlanta United,New England Revolution,4,1,,,,Mercedes-Benz Stadium,"Atlanta, Georgia",67727,RSSSF,rsssf:usa2024:106 espn:692635,,
 2024-0035,2024,Primeira fase,,,2024-03-09,19:30,Columbus Crew,Chicago Fire,2,1,,,,ScottsMiracle-Gro Field,"Columbus, Ohio",20327,RSSSF,rsssf:usa2024:107 espn:692637,,

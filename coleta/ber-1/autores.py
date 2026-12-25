@@ -64,6 +64,11 @@ def _lado(lado: str) -> list[dict] | None:
         # Cuba: apóstrofo ou crase antes do minuto ("Oliver Matos '64", "Hensi Muñoz `53"), "tba" depois ("Linares '90 tba"),
         # "p" de pênalti ("Carrazana 31p") e o minuto colado no nome ("Osmany Montero75")
         item = re.sub(r"\s+tba$", "", item)
+        # Bermudas 2003/04: "Shannon Burgess ?pen", ", ?pen,": pênalti sem o minuto (BER1-022)
+        if item == "?pen" and ultimo:
+            gols.append({**ultimo, "minuto": None, "acrescimo": None, "tipo": "penalti"})
+            continue
+        item = re.sub(r"\s\?pen$", " (pen)", item)
         item = re.sub(r"\s['`´](\d)", r" \1", item)
         item = re.sub(r"(\d)p$", r"\1pen", item)
         item = re.sub(r"([a-zà-ÿ])(\d{1,3})$", r"\1 \2", item)

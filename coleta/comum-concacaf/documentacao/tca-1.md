@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 ## 1. O que temos
 
 - **Edições:** 27, de 1999 a 2025/26; 1 sem jogos.
-- **Jogos:** 885 (855 com placar); **gols:** 4103; **gols com autor:** 21 (1%); **cartões:** 0.
+- **Jogos:** 886 (855 com placar); **gols:** 4103; **gols com autor:** 21 (1%); **cartões:** 0.
 - **Clubes:** 45; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 27 edições; **tabelas publicadas guardadas para conferência:** 195 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 970f7a5d.
+- **No banco:** ainda não; **último commit do pacote:** 970f7a5d7.
 - **Observação da competição:** Liga de Turks e Caicos (a 1ª divisão, jogada em Providenciales: Western Union FL, MFL League e Super4s, WIV Provo Premier League e Provo Premier League) de 1999 a 2025/26, uma edição por título da lista de campeões da RSSSF (27 títulos; 2020/21 não teve campeonato). 2001 é a Micro Soccer League (jogos de menos de 30 minutos, com mata-mata) e 2002 o Men's Summer Tournament (grupos e mata-mata). De 2019/20 em diante Apertura, Clausura e a final da PPL, com um campeão por temporada. 2007/08 só com a tabela final.
 
 ## 2. Edições, fontes e regras
@@ -40,12 +40,13 @@ turkscaicos2021 é 2021/22, turkscaicos2023 é 2022/23).
 
 ## 3. Conferência
 
-Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
+Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da RSSSF (e a imprensa ou a Wikipédia onde a edição diz; a fonte de cada linha está na classificação) (VIN1-014, GRN1-022).
 
-- **Edições em que todas as tabelas fecham com os jogos:** 22.
-- **Edições com alguma tabela divergente** (2; motivo no relatório, na edição): 2001, 2002/03.
+- **Edições em que todas as tabelas fecham com os jogos:** 23.
+- **Edições com alguma tabela divergente** (1; motivo no relatório, na edição): 2002/03.
 - **Edições sem tabela para conferir** (3): 2000, 2005/06, 2007/08.
-- **Edições com menos jogos que o esperado:** 2001 (52 de 53).
+- **Edições com menos jogos que o esperado:** nenhuma.
+- **Edições só com parte dos jogos** (a página não traz todos; 2): 2000, 2005/06.
 - **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): 2002/03 (31 de 30), 2003/04 (30 de 29), 2014 (43 de 42), 2014/15 (44 de 30), 2021/22 (61 de 60), 2022/23 (45 de 34).
 
 ## 4. Cobertura de cada campo, por década
@@ -55,7 +56,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1990s | 1 | 12 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 11 | 289 | 94% | 0% | 55% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 11 | 290 | 94% | 0% | 55% | 0% | 0% | 0% | 0% | 0.0 |
 | 2010s | 10 | 346 | 99% | 0% | 75% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 5 | 238 | 100% | 0% | 81% | 0% | 0% | 0% | 1% | 0.0 |
 
@@ -252,7 +253,7 @@ Registradas em `coleta/tca-1/explicacoes.py`; cada uma também aparece no relat�
 - **2022/23 · turkscaicos2023:62:** [anulado] o Blue Hills desistiu do Apertura e todos os jogos dele foram anulados ("withdrew; all results annulled"); antes, o jogo tinha sido dado ao adversário
 - **2022/23 · turkscaicos2023:67:** [anulado] o Blue Hills desistiu do Apertura e todos os jogos dele foram anulados ("withdrew; all results annulled"); antes, o jogo tinha sido dado ao adversário
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 38)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 39)
 
 - **1999:** a primeira liga ("National Western Union Football League"); o Tropic All Stars era um time só de haitianos (a página)
 - **2000:** a página tem 9 dos 12 jogos; os outros 3 (Beaches x Sans Complex, Masters x Beaches, Provo x Sans Complex) só com um placar provável entre colchetes ("[7-0?]", "[8-2?]", "[3-3?]"), que fica de fora; a própria página avisa que a tabela final não fecha com os resultados conhecidos ("final table cannot be made to fit"): a classificação é a tabela da página
@@ -292,6 +293,7 @@ Registradas em `coleta/tca-1/explicacoes.py`; cada uma também aparece no relat�
 - **2022/23:** Academy Eagles x Beaches (Clausura) não foi jogado ("not refixtured due to irrelevance")
 - **2023/24:** a final da PPL foi cancelada: o Academy Eagles ganhou o Apertura e o Clausura; o Flamingo saiu antes do Clausura ("withdrew or excluded")
 - **2024/25:** a final da PPL terminou 3-3 na prorrogação e o SWA Sharks ganhou nos pênaltis (5-4)
+- **2012:** HAB FC x SWA Sharks FC e SWA Sharks FC x HAB FC, os dois em 7/4 e os dois W.O. do HAB, existem: a página marcou os dois jogos para o mesmo dia, em dois tempos de 45 minutos ("both matches ... were to be played at Apr 7 over one half of 45 minutes each"); ficam os dois, com a observação, e a exceção na trava do jogo em dobro (DOBROS_OK; TCA1-002)
 
 ### Identidade dos clubes
 
@@ -308,7 +310,8 @@ Turk United (Cockburn Town, ilha Grand Turk):
   side of Academy were renamed Academy Jaguars") = Academy Eagles (de 2021/22 em diante), como a lista ("8 Academy Eagles
   (includes AFC Academy, Academy Jaguars)"); o time júnior que estreou em 2018 com o nome Academy Eagles ("their junior
   side, new entrants Academy Eagles") e jogou junto com o Jaguars em 2018, 2019 e 2019/20 é outro clube, "Academy Eagles
-  (2018)"; o Academy Falcons (2019/20) e o AFC National (2009/10 e 2010/11) também são outros clubes;
+  (2018)"; o Academy Falcons (2019/20) e o AFC National (2009/10 e 2010/11) também são outros clubes (D-226, opção B, 24/12:
+  fica como está; o nome do ogol "Academy Eagles" fica só no Academy Eagles, não no júnior: TCA1-001);
 - PWC Athletic = KPMG United FC (2002 a 2005/06; a lista: "PWC Athletic (includes KPMG United FC)"; "KPMS United" é erro de
   digitação de 2002/03);
 - SWA Sharks FC = Sharks FC = Sharks (SWA = Simon Wood Associates, o patrocinador: a nota de 2010/11);
@@ -340,9 +343,15 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 ## 9. Pendências e próximos passos
 
 - 2000 com 9 dos 12 jogos (os outros 3 só com um placar provável) e uma tabela que a própria página diz que não fecha; 2005/06 só até a 9ª rodada; 2007/08 só a tabela final; em 2001, 5 jogos só com o vencedor e um empate sem placar. Fonte que resolveria: a TCIFA (Turks and Caicos Islands Football Association) ou os jornais da época (Turks and Caicos Weekly News, Turks and Caicos Sun).
-- Identidades a confirmar com uma 2ª fonte: a lista da RSSSF soma AFC Academy, Academy e Academy Jaguars no Academy Eagles de hoje; o Academy Eagles júnior de 2018 a 2019/20 ficou à parte ("Academy Eagles (2018)"), mas pode ter sido ele quem seguiu de 2021/22 em diante. Tropic All Stars, Caribbean All Stars e Provo Haitian Stars ficaram separados, e também Masters e RMC Master Hammer.
-- Tabelas da página que não fecham com os jogos, explicadas no relatório: 2001 (o "drw" sem placar Allegro x Atlas; a tabela sem os gols sofridos ficou com os gols dos resultados conhecidos) e 2002/03 (o 9-0 do Master Hammer tirado da tabela de um lado só).
+- Identidades: a lista da RSSSF soma AFC Academy, Academy e Academy Jaguars no Academy Eagles de hoje; o Academy Eagles júnior de 2018 a 2019/20 fica à parte ("Academy Eagles (2018)"), e o nome do ogol "Academy Eagles" fica só no Academy Eagles (D-226 B, 24/12: como está). Tropic All Stars, Caribbean All Stars e Provo Haitian Stars ficaram separados, e também Masters e RMC Master Hammer.
+- Tabela da página que não fecha com os jogos, explicada no relatório: 2002/03 (o 9-0 do Master Hammer tirado da tabela de um lado só). A 2001 fecha desde 24/12: o "drw" Allegro x Atlas entra como empate sem placar conhecido. 2012: os dois HAB x SWA Sharks de 07/04 ficam, com a observação da página (DOBROS_OK).
 - A ESPN não cobre a liga; o ogol tem 1998/99 a 2025/26 (pelo menu da edição 2026/27), baixado só para os escudos (data/cache/ogol-tca-1/): sem 2ª fonte dos jogos.
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/tca-1.md`):
+
+- TCA1-001 (media) E clubes (identidade e nome do ogol) — 2018 a 2025/26: ogol: em 2018 e 2019 há dois clubes, "AFC Academy" (id 62325, o campeão de 2010 a 2019) e "Academy Eagles" (id 224537, novo em 2018); de 2021/22 em diante só o 224537 joga. A RSSSF conta junto ("8 Academy Eagles (include
+- TCA1-002 (baixa) C jogos (jogo em dobro) — 2012: turkscaicos2012: "both matches between HAB and SWA Sharks FC were to be played at Apr 7 over one half of 45 minutes each ... HAB could not field a team and forfeited both fixtures": os dois jogos existem | SUGESTÃO: mant
+- TCA1-003 (baixa) E escudos (nome do ogol) — 2012; 2017: ogol 2012 (48642): "Hab" e "Pedagogue" têm 7 jogos cada, iguais aos do HAB FC e do Teachers FC (Pedagogue FC na página); ogol 2017 (103586): "Small World" tem 6 jogos, 4 casados com o Small World United FC, mesmas datas 
 
 ## 10. Arquivos e comandos
 

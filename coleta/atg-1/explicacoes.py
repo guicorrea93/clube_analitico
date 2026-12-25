@@ -100,12 +100,13 @@ EXPLICACOES: dict[str, list[str]] = {
     "1983": ["vice: Empire (\"[*4] Empire finished runners-up 1983, losing out to Lion Hill Spliff on goal difference\", "
              "lista de campeões)"],
     "1983/84": ["a lista de campeões diz que o Empire caiu pela primeira vez em 1984 (\"[*5] ... they were first relegated in "
-                "1984 but immediately returned\"); a posição dele não é conhecida e fica fora da classificação (o banco pede a "
-                "posição)"],
+                "1984 but immediately returned\"): entra rebaixado no fim da classificação, sem posição nem números (a "
+                "posição não é conhecida; ATG1-010)"],
     "1984/85": ["3º: Tryum (antig85, \"Tryum FC finished third in their first ever top flight season\")"],
     "1985/86": ["Tryum 9º de 10, rebaixado (antig86, \"Tryum FC finished ninth (from 10) and were relegated\")"],
     "1994/95": ["a página diz que o Tryum caiu (antig95, \"Tryum FC were relegated in spite of winning their first three "
-                "matches\"); a posição não é conhecida e fica fora da classificação (o banco pede a posição)"],
+                "matches\"): entra rebaixado no fim da classificação, sem posição nem números (a posição não é conhecida; "
+                "ATG1-010)"],
     "1997/98": ["a página começa na 11ª rodada: só parte dos jogos; a classificação é a tabela final da página, com as linhas "
                 "que têm posição (1º a 4º, 9º e 10º; o English Harbour, 2º, e o Swamp e o Hoppers só com jogos e pontos); "
                 "Parham, Liberta, Glanvilles e Old Road, entre a 5ª e a 8ª posições sem número, ficam na lista dos que jogaram "
@@ -166,7 +167,18 @@ REBAIXADOS_OUTRAS_FONTES: dict[str, list[tuple[str, str]]] = {
                     "tabela; a repescagem só manteve o Bassa e a 1ª de 2003/04 não tem o clube")
                 for n in ("Freemansville", "Villa Lions", "Liberta", "Lion Hill Spliff")],
     "2022/23": [("Liberta", "antig2023 (\"the bottom-2 are relegated\"): o 16º e último")],
+    # ATG1-010: edições só com o campeão; o rebaixado da nota entra no fim da classificação, sem posição nem números
+    # (listas_rebaixados do código comum, revisão de 24/12; D-38/D-134)
+    "1983/84": [("Empire", "lista de campeões da RSSSF (antigchamp, [*5]: \"they were first relegated in 1984 but immediately "
+                           "returned\")")],
+    "1994/95": [("Tryum", "antig95 (\"Tryum FC were relegated in spite of winning their first three matches\")")],
 }
+# nota de uma linha da classificação: temporada -> [(nome como a página escreve, nota)]
+# ATG1-003 (D-138 b, opção A): a dúvida do Aston Villa de 1974/75, que fica no clube do Villa Lions / Aston Villa de hoje
+AV_1974 = ("o Aston Villa desta tabela fica no mesmo clube do Villa Lions / Aston Villa (Antígua) de hoje (D-138 b), com "
+           "dúvida: a Wikipédia en dá o clube como fundado em 1968, como Villa Lions, mas nenhuma fonte liga o Aston Villa de "
+           "1974/75 a ele")
+NOTAS_CLASSIFICACAO: dict[str, list[tuple[str, str]]] = {"1974/75": [("Aston Villa", AV_1974)]}
 # rebaixamento que a página marca e depois desfaz: temporada -> [(nome, motivo)]
 NAO_REBAIXADOS: dict[str, list[tuple[str, str]]] = {
     "1999/00": [("Bassa", "a página diz \"Bassa and Liberta relegated\", mas o Bassa voltou pela Qualifying Playoff de 2000 "

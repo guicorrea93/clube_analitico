@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 ## 1. O que temos
 
 - **Edições:** 70, de 1932/33 a 2025/26 Clôture; 29 sem jogos.
-- **Jogos:** 4241 (4182 com placar); **gols:** 7497; **gols com autor:** 992 (13%); **cartões:** 0.
+- **Jogos:** 4241 (4184 com placar); **gols:** 7500; **gols com autor:** 996 (13%); **cartões:** 0.
 - **Clubes:** 53; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 70 edições; **tabelas publicadas guardadas para conferência:** 669 linhas.
-- **No banco:** sim; **último commit do pacote:** 56be6d25.
+- **No banco:** sim; **último commit do pacote:** 56be6d253.
 - **Observação da competição:** Coupe Vincent (1932/33 a 1971, o campeonato nacional entre os campeões regionais) e Championnat National (1987/88 a 2025/26, com os torneios de cada ano como edições à parte), como a lista da RSSSF. Ficam fora o Championnat de Port-au-Prince (liga da capital), o Trophée des Champions e o Super Huit.
 
 ## 2. Edições, fontes e regras
@@ -40,12 +40,13 @@ Fontes: as páginas de temporada da RSSSF (haitiAA.html, haitiAAAA.html); o trec
 
 ## 3. Conferência
 
-Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
+Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da RSSSF (e a imprensa ou a Wikipédia onde a edição diz; a fonte de cada linha está na classificação) (VIN1-014, GRN1-022).
 
-- **Edições em que todas as tabelas fecham com os jogos:** 31.
-- **Edições com alguma tabela divergente** (3; motivo no relatório, na edição): 2003 Ouverture, 2003 Clôture, 2005/06 Fermeture.
+- **Edições em que todas as tabelas fecham com os jogos:** 32.
+- **Edições com alguma tabela divergente** (2; motivo no relatório, na edição): 2003 Ouverture, 2005/06 Fermeture.
 - **Edições sem tabela para conferir** (36): 1932/33, 1937, 1937/38, 1939, 1941, 1942, 1944, 1945, 1947, 1949, 1950, 1951/52, 1954, 1955/56, 1960, 1962, 1970, 1971, 1987/88, 1988/89, 1990, 1992/93, 1993/94, 1994/95, 1996, 1997, 1998, 1999, 2000, 2001, 2011 Ouverture, 2011 Clôture, 2012, 2019 Clôture, 2020 Ouverture, 2025/26 Clôture.
 - **Edições com menos jogos que o esperado:** nenhuma.
+- **Edições só com parte dos jogos** (a página não traz todos; 5): 1988/89, 1990, 1992/93, 1993/94, 1997.
 - **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): 2002 Ouverture (113 de 112), 2002 Clôture (122 de 120), 2003 Ouverture (125 de 122), 2004/05 Fermeture (122 de 120), 2005/06 Troisième phase (122 de 120), 2007 Ouverture (121 de 120), 2008 Ouverture (93 de 91), 2009 Ouverture (121 de 120), 2009 Clôture (122 de 120), 2010/11 Ouverture (121 de 120), 2013 (195 de 192), 2015 Ouverture (198 de 196), 2016 Clôture (160 de 159), 2017 Ouverture (132 de 130), 2017 Clôture (131 de 130), 2018 Ouverture (131 de 130), 2018 Clôture (135 de 131), 2020/21 Clôture (74 de 73).
 
 ## 4. Cobertura de cada campo, por década
@@ -144,14 +145,20 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Formato** (fases na ordem, do edicoes.csv):
 
-- 1932/33 a 1987/88: sem jogos (só a tabela final)
+- 1932/33 a 1942: só o campeão
+- 1944: só o campeão e o vice
+- 1945 a 1954: só o campeão
+- 1955/56: só o campeão e o vice
+- 1960 a 1971: só o campeão
+- 1987/88: só o campeão e o vice
 - 1988/89: jogos incompletos; pontos corridos + mata-mata
 - 1990: jogos incompletos; mata-mata
 - 1992/93: jogos incompletos; pontos corridos + mata-mata
 - 1993/94: jogos incompletos; mata-mata
-- 1994/95 a 1996: sem jogos (só a tabela final)
+- 1994/95 a 1996: só o campeão
 - 1997: jogos incompletos; mata-mata
-- 1998 a 2001: sem jogos (só a tabela final)
+- 1998: só o campeão e o vice
+- 1999 a 2001: sem jogos (só a tabela final)
 - 2002 Ouverture a 2010/11 Clôture: pontos corridos
 - 2011 Ouverture a 2012: sem jogos (só a tabela final)
 - 2013 a 2014 Clôture: pontos corridos
@@ -162,7 +169,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2024 Spécial: pontos corridos + mata-mata
 - 2025 Spécial: 4 grupos + pontos corridos + mata-mata
 - 2025/26 Ouverture: pontos corridos + mata-mata
-- 2025/26 Clôture: sem jogos (só a tabela final)
+- 2025/26 Clôture: só o campeão e o vice
 
 **Fases e grupos de cada edição com mais de uma fase:**
 
@@ -353,6 +360,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/hai-1/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 2)
+
+- **2020/21 Ouverture · haiti2021:336:** [placar oficial None-None] o 0-3 dado ao Violette foi revogado e o jogo repetido em 24/02: fica só como abandonado (sem o rótulo de decidido fora de campo)
+- **2020/21 Ouverture · haiti2021:340:** [extra = {'obs': 'jogo repetido (o primeiro, de 10/01, foi abandonado com 1-1; o 0-3 dado ao Violette foi revogado)'}] replay da 2ª final ("Second Leg Replay [Feb 24 ...]")
+
 ### Divergências entre fontes já explicadas (`EXPLICACOES`, 7)
 
 - **2017 Clôture:** o "Playoff" de 17/12 (Racing G 2-0 Mirebalais) desempatou a semifinal, cuja volta foi abandonada: é jogo da semifinal e entra na soma (RC5-113)
@@ -396,11 +408,8 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - Coupe Vincent (1932/33-1971) só com o campeão (e o vice em 1944 e 1955/56): a RSSSF não tem os jogos.
 - 1987/88 a 1997 só com o campeão ou com parte dos jogos (1992/93: só os do grupo do FICA); 1999 a 2001, 2011 e 2012 só com as tabelas. Fonte que resolveria: Le Nouvelliste da época ou a FHF.
 - O Championnat de Port-au-Prince (1912-1989) fora do hai-1: liga da capital (regional), fase 4.
+- 2020/21 Ouverture: na final, a 2ª partida (10/01) foi abandonada com 1-1 e o 0-3 dado ao Violette foi revogado; vale o replay de 24/02 (Arcahaie 0-1 Violette).
 - A ESPN não cobre a liga do Haiti.
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/hai-1.md`):
-
-- RC5-113 (baixa) B classificação (D-02, jogo fora da soma) — 2017 Clôture; 2018 Clôture: RSSSF haiti2018 l.545-547 'Playoff [Dec 27] Arcahaie 1-2 Don Bosco' (a 2ª final foi abandonada); haiti2017 l.527-528 'Playoff [Dec 17] Racing G 2-0 Mirebalais' (desempate da semifinal): são jogos do mata-mata, não bônus 
 
 ## 10. Arquivos e comandos
 

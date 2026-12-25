@@ -26,14 +26,14 @@ Gerado por `python coleta/bah-1/importar.py`. Pacote em `data/coleta/bah-1/pacot
 | 2000/01 | 2 | 1 (1) | 3 | 3 | 0 / 0 | Cavalier FC | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 2002/03 | 2 | 1 (1) | 3 | 0 | 0 / 0 | Bears FC | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 2008/09 | 7 | 42 (42) | 186 | 106 | 1 / 0 | Bears FC | RSSSF (bahama09) |
-| 2009/10 | 9 | 47 (47) | 147 | 0 | 0 / 0 | Bears FC | RSSSF (bahama2010) |
+| 2009/10 | 9 | 48 (48) | 147 | 0 | 0 / 0 | Bears FC | RSSSF (bahama2010) |
 | 2011 | 7 | 42 (42) | 200 | 13 | 1 / 0 | Bears FC | RSSSF (bahama2011) |
 | 2011/12 | 8 | 56 (56) | 214 | 0 | 1 / 0 | Bears FC | RSSSF (bahama2012) |
 | 2013 | 10 | 35 (35) | 142 | 0 | 1 / 0 | Bears FC | RSSSF (bahama2013) |
 | 2013/14 | 11 | 96 (101) | 454 | 0 | 0 / 1 | Lyford Cay FC | RSSSF (bahama2014) |
 | 2014/15 | 13 | 36 (36) | 166 | 0 | 2 / 0 | Western Warriors SC | RSSSF (bahama2015) |
 | 2015/16 | 8 | 6 (6) | 31 | 0 | 0 / 0 | Bears FC | RSSSF (bahama2016) |
-| 2016/17 | 10 | 23 (23) | 62 | 0 | 0 / 0 | Western Warriors SC | RSSSF (bahama2017: a ordem das tabelas das duas divisões da fase final; números de todos os jogos que a página tem) |
+| 2016/17 | 10 | 25 (25) | 62 | 0 | 0 / 0 | Western Warriors SC | RSSSF (bahama2017: a ordem das tabelas das duas divisões da fase final; números de todos os jogos que a página tem) |
 | 2017/18 | 11 | 49 (49) | 224 | 0 | 1 / 0 | University of the Bahamas FC | RSSSF (bahama2018) |
 | 2018/19 | 11 | 84 (84) | 369 | 0 | 2 / 0 | Dynamos FC | RSSSF (bahama2019 + jogos da fase final) |
 | 2020 | 10 | 27 (27) | 124 | 0 | 0 / 0 | None | RSSSF (bahama2020) |
@@ -101,7 +101,7 @@ Gerado por `python coleta/bah-1/importar.py`. Pacote em `data/coleta/bah-1/pacot
 
 ### 2009/10
 
-- a página tem 47 dos 72 jogos: em 13 diz só quem venceu ("bt"/"lt", às vezes com os placares possíveis), 23 vêm sem resultado ("-") e o empate sem placar United x Cavalier ("drw", "3-3 or 4-4") fica de fora; a classificação é a tabela final da página
+- a página tem 48 dos 72 jogos: em 13 diz só quem venceu ("bt"/"lt", às vezes com os placares possíveis), 23 vêm sem resultado ("-") e United x Cavalier é empate sem placar ("drw", "3-3 or 4-4"), que entra como empate sem gols conhecidos; a classificação é a tabela final da página
 - o Sharks FC desistiu depois do jogo com o IM Bears e os jogos que faltavam foram dados aos adversários ("all their remaining matches were awarded 0-3 against them")
 - vitória do mandante sem placar conhecido — Sharks FC FC Nassau (2010-01-03)
 - vitória do mandante sem placar conhecido — Lyford Cay FC Baha Juniors FC (2010-01-03)
@@ -109,6 +109,7 @@ Gerado por `python coleta/bah-1/importar.py`. Pacote em `data/coleta/bah-1/pacot
 - vitória do mandante sem placar conhecido — Baha Juniors FC Cavalier FC (2010-01-10)
 - vitória do visitante sem placar conhecido — University of the Bahamas FC Sharks FC (2010-01-10)
 - vitória do visitante sem placar conhecido — United FC Lyford Cay FC (2010-01-13)
+- empate sem placar conhecido — United FC Cavalier FC (2010-01-17): 3-3 or 4-4
 - vitória do mandante sem placar conhecido — Dynamos FC University of the Bahamas FC (2010-01-17)
 - vitória do mandante sem placar conhecido — Sharks FC Baha Juniors FC (2010-01-27)
 - vitória do visitante sem placar conhecido — Baha Juniors FC Dynamos FC (2010-02-03)
@@ -177,11 +178,13 @@ Gerado por `python coleta/bah-1/importar.py`. Pacote em `data/coleta/bah-1/pacot
 
 ### 2016/17
 
-- a página avisa que a federação não publicou nada consistente ("unable to report with any sort of consistency"): a 1ª fase tem os jogos (em 2 só quem venceu; o empate sem placar COB x Baha Juniors fica de fora) e tabelas noticiadas com gols errados; a 2ª fase (Championship Division e Shield Division) tem só 5 jogos e as tabelas de 9/02/2017, que a página diz matematicamente impossíveis; o Western Warriors foi noticiado campeão em 26/03/2017
+- a página avisa que a federação não publicou nada consistente ("unable to report with any sort of consistency"): a 1ª fase tem os jogos (em 2 só quem venceu; o empate sem placar COB x Baha Juniors, "drw", entra como empate sem gols conhecidos) e tabelas noticiadas com gols errados; a 2ª fase (Championship Division e Shield Division) tem só 5 jogos (um deles o empate sem placar Dynamos x Bears, "drw", que também entra) e as tabelas de 9/02/2017, que a página diz matematicamente impossíveis; o Western Warriors foi noticiado campeão em 26/03/2017
 - a classificação é a ordem das tabelas de 9/02 da 2ª fase (Championship, depois Shield, que a página numera do 6º ao 10º), com o campeão no topo e sem vice; os números são os dos jogos que a página tem
 - vitória do visitante sem placar conhecido — Breezes Eagles Bears FC (2017-01-08)
 - vitória do visitante sem placar conhecido — United FC Dynamos FC (2017-01-08)
+- empate sem placar conhecido — University of the Bahamas FC Baha Juniors FC (2016-12-11)
 - vitória do mandante sem placar conhecido — Western Warriors SC Bears FC (2017-02-05)
+- empate sem placar conhecido — Dynamos FC Bears FC (s/d)
 - vitória do mandante sem placar conhecido — United FC Lyford Cay FC (s/d)
 - vitória do mandante sem placar conhecido — Dynamos FC Lyford Cay FC (s/d)
 

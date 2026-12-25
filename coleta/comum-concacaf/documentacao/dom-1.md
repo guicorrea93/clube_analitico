@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 ## 1. O que temos
 
 - **Edições:** 48, de 1970 a 2025/26; 29 sem jogos.
-- **Jogos:** 1623 (1605 com placar); **gols:** 4405; **gols com autor:** 397 (9%); **cartões:** 0.
+- **Jogos:** 1625 (1605 com placar); **gols:** 4405; **gols com autor:** 397 (9%); **cartões:** 0.
 - **Clubes:** 52; **artilheiros:** 10 edições com artilheiro (11 linhas, com empates).
 - **Classificação final:** 48 edições; **tabelas publicadas guardadas para conferência:** 204 linhas.
-- **No banco:** sim; **último commit do pacote:** 56be6d25.
+- **No banco:** sim; **último commit do pacote:** 56be6d253.
 - **Observação da competição:** 1ª divisão da República Dominicana de 1970 a 2025/26, uma edição por título, como a lista de campeões da RSSSF: o Campeonato Nacional de 1970 a 2000/01 (só o campeão; anos sem campeão conhecido sem edição), a Liga Mayor de 2001/02 a 2014 (e o Campeonato Nacional em 2005 e 2006, sem Liga Mayor) e a Liga Dominicana de Fútbol de 2015 a 2025/26.
 
 ## 2. Edições, fontes e regras
@@ -34,13 +34,14 @@ Edições da 1ª divisão da República Dominicana (dom-1), uma por título, com
 
 ## 3. Conferência
 
-Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
+Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da RSSSF (e a imprensa ou a Wikipédia onde a edição diz; a fonte de cada linha está na classificação) (VIN1-014, GRN1-022).
 
-- **Edições em que todas as tabelas fecham com os jogos:** 16.
-- **Edições com alguma tabela divergente** (1; motivo no relatório, na edição): 2007.
+- **Edições em que todas as tabelas fecham com os jogos:** 17.
+- **Edições com alguma tabela divergente** (0; motivo no relatório, na edição): nenhuma.
 - **Edições sem tabela para conferir** (31): 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1981, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1997, 1998, 1999, 2000/01, 2001/02, 2002/03, 2004/05, 2005, 2006.
 - **Edições com menos jogos que o esperado:** nenhuma.
-- **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): 2007 (81 de 80), 2010 (84 de 79), 2011/12 (30 de 29), 2015 (96 de 95), 2024 (121 de 120).
+- **Edições só com parte dos jogos** (a página não traz todos; 2): 2005, 2006.
+- **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): 2007 (82 de 80), 2010 (84 de 79), 2011/12 (30 de 29), 2015 (96 de 95), 2024 (121 de 120).
 
 ## 4. Cobertura de cada campo, por década
 
@@ -51,7 +52,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 9 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 7 | 0 | — | — | — | — | — | — | — | — |
 | 1990s | 9 | 0 | — | — | — | — | — | — | — | — |
-| 2000s | 8 | 206 | 86% | 0% | 93% | 0% | 0% | 0% | 41% | 0.0 |
+| 2000s | 8 | 208 | 86% | 0% | 93% | 0% | 0% | 0% | 41% | 0.0 |
 | 2010s | 9 | 796 | 100% | 0% | 95% | 0% | 0% | 0% | 6% | 0.0 |
 | 2020s | 6 | 621 | 100% | 0% | 94% | 0% | 0% | 0% | 1% | 0.0 |
 
@@ -94,7 +95,12 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Formato** (fases na ordem, do edicoes.csv):
 
-- 1970 a 2004/05: sem jogos (só a tabela final)
+- 1970 a 1993: só o campeão
+- 1994: só o campeão e o vice
+- 1995 a 2000/01: só o campeão
+- 2001/02: só o campeão e o vice
+- 2002/03: só o campeão
+- 2004/05: só o campeão e o vice
 - 2005 a 2006: jogos incompletos; pontos corridos + mata-mata
 - 2007 a 2012/13: pontos corridos
 - 2014: 2 grupos + mata-mata
@@ -269,7 +275,7 @@ Registradas em `coleta/dom-1/explicacoes.py`; cada uma também aparece no relat�
 - **2005 · domrep06:44:** tabela da Zona Norte depois da 2ª rodada
 - **2005 · domrep06:53:** tabela da Zona Sur depois da 2ª rodada
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 20)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 21)
 
 - **1975:** campeão Moca FC pela lista da RSSSF; a mesma página da RSSSF também diz que o Moca foi 3º em 1975 ("Moca, who finished 4th in 1972, 2nd in 1973 and 3rd in 1975"); a Wikipédia es (Moca FC) conta o título de 1975 nos 13 do clube, e a en dá 1975 como "Unknown"
 - **1984:** campeão Moca FC pela lista da RSSSF e pela Wikipédia es (Moca FC, 13 títulos); a Wikipédia en dá 1984 como "Unknown"
@@ -278,12 +284,13 @@ Registradas em `coleta/dom-1/explicacoes.py`; cada uma também aparece no relat�
 - **1994:** campeão e vice pela lista da RSSSF ("Bancredicard bt Baninter": a final, sem placar)
 - **2005:** Campeonato Nacional (XXXVI Torneo Nacional): sem Liga Mayor em 2005, a competição mais alta do ano (nota da lista da RSSSF); 1ª fase por zonas (Norte e Sur), quartas, semifinais, 3º lugar e final
 - **2005:** a página não tem todos os jogos da Zona Sur ("Sporting and Bayaguana apparently have various matches in hand") e as tabelas finais só têm os pontos: as tabelas depois da 2ª rodada ficam fora da conferência
-- **2005:** semifinais Jarabacoa bt Sporting e Bayaguana bt La Romana: vitória sem placar ("bt", "beat"): entra como vitória do primeiro clube, sem placar conhecido (como no sur-1)
+- **2005:** semifinais Jarabacoa bt Sporting e Bayaguana bt La Romana: vitória sem placar ("bt", "beat"): entra como vitória do primeiro clube, sem placar conhecido (como no sur-1); a página dá só o intervalo ("Semifinals [Dec 10,11]"): os dois ficam sem data, com "data entre ..." na observação (RC5-156)
+- **2005:** Domingo Savio x Salcedo "drw" (5ª rodada, 02/10): empate sem placar conhecido
 - **2006:** Campeonato Nacional (XXXVII Torneo Nacional): sem Liga Mayor em 2006, a competição mais alta do ano; a página tem só três rodadas e algumas datas da 1ª fase (por zona, sem tabelas) e o mata-mata; a classificação é o campeão (La Vega) e o vice da final (San Cristóbal)
 - **2006:** "Under-17" (Zona Este) é a seleção sub-17 da República Dominicana
 - **2006:** equipes das províncias (D-84, DOM1-007): nenhuma se liga a clube; San Cristóbal, La Romana, Puerto Plata, Bayaguana, Salcedo e Castillo, que têm o nome de um clube de outro ano, ficam em cadastros "(seleção provincial)"
 - **2006:** campeão: a RSSSF (lista e página) dá "La Vega", a Wikipédia es "La Vega (selección provincial)"; a Wikipédia en dá o título ao Domingo Savio (La Vega): fica o da RSSSF
-- **2007:** Moca x Jarabacoa "drw" (empate sem placar): fica de fora (os empates sem placar não entram), e a tabela publicada, que conta o jogo, diverge do Moca FC e do Jarabacoa FC em um empate
+- **2007:** Moca x Jarabacoa "drw" (21/06): entra como empate sem placar conhecido (o leitor comum, revisão de 24/12), e a tabela publicada, que conta o jogo, fecha com os jogos
 - **2007:** Casa España bt Dep. Pantoja e Barcelona bt Jarabacoa: vitória sem placar ("bt", "beat"): entra como vitória do primeiro clube, sem placar conhecido (como no sur-1)
 - **2007:** campeão Barcelona FC, vice Deportivo Pantoja ("Runners-Up" da página e a tabela)
 - **2010:** "remaining matches not played due to irrelevance": os jogos que faltavam não foram jogados (n/p)
@@ -362,24 +369,8 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/dom-1.md`):
 
-- DOM1-001 (alta) E clubes / A títulos — 2005; 2007; 2009; 2010; 2012/13; 2014: a Wikipédia en "Don Bosco Jarabacoa FC" abre com "Not to be confused with Jarabacoa FC": fundado em 1986, hoje nas ligas amadoras, e jogou contra o Jarabacoa FC sub-23 em 30/09/2026 (LDF 2da Expansión); a Wikipédia es: J
-- DOM1-002 (alta) B classificação (D-02) — 2019: a D-02 manda a fase alcançada: o Atlético San Cristóbal foi finalista do Clausura (perdeu para o Cibao), Jarabacoa e Moca semifinalistas do Apertura, Vega Real e Atlántico do Clausura; a Universidad O&M não passou da fas
-- DOM1-003 (media) B punição — 2019: RSSSF: Clausura "8.Moca FC 10 3 5 2 9-10 13 [-1]" e "NB: Moca 1 point deducted for incidents at semifinal Apertura" (Tabla Anual 29 [-1]); a Wikipédia es 2019 também dá 13 no Clausura | SUGESTÃO: Moca FC 30 pts, ajuste_p
-- DOM1-004 (alta) B rebaixados — 2025/26: RSSSF domrep2025: "NB: Atlético San Cristóbal excluded by FIFA for match fixing" (os jogos que faltavam dados 3-0 aos adversários) e domrep2027: "Atlético San Cristóbal expelled"; Wikipédia en (LDF): "Atlético San Cristó
-- DOM1-005 (media) E clubes — 1991; 1992; 1994 (e 2007, 2016): Wikipédia es "CBA Santo Domingo Fútbol Club": "fundado en marzo de 1989 ... El club se llamaría Bancredicard FC ... en 2004, al desaparecer Bancrédito ... se cambiaría su nombre a Club Barcelona Atlético (CBA)"; a Primer
-- DOM1-006 (media) E clubes — 2005; 2006; 2007: a RSSSF só liga o Romana FC de 2014 ao Delfines ("Romana FC were renamed Delfines del Este", domrep2015); a Wikipédia es: Delfines del Este "fundado en el año 2014 ... se estableció en 2014 después de que la FDF anunciar
-- DOM1-007 (media) E clubes / A vice — 2006: RSSSF domrep07: as zonas de 2006 são de províncias ("Zona Surcentral: Distrito Nacional, San Cristóbal, ... Azua"); a Wikipédia en (Primera División) dá o título de 2006 ao "Domingo Savio (La Vega)" | SUGESTÃO: em 2006, 
-- DOM1-008 (media) C jogos (mando) — 2015; 2016; 2018; 2023; 2024: o transfermarkt inverte os 12; a Wikipédia es inverte 9 (com o estádio do mandante: Moca x Bauger no Bragaña García, casa do Moca); em 7 a própria página fica com o mesmo mando duas vezes na fase (varredura). Em 2016 o M
-- DOM1-009 (media) C datas — 2018; 2024: a página da RSSSF escreve "{Sep 16]", "{Sep 18]" (domrep2018) e "{May 5]" (domrep2024) com chave no lugar do colchete, e o leitor não reconhece a data (o jogo herda a de cima ou fica sem). Transfermarkt: 16/09/2018 e 05/
-- DOM1-010 (media) A vice — 2001/02; 2004/05: Wikipédia es (Primera División, tabela de campeões da Liga Mayor): 2001-02 Baninter Jarabacoa, subcampeón Moca FC; 2004-05 Deportivo Pantoja, subcampeón Moca FC (a RSSSF não dá vice) | SUGESTÃO: vice Moca FC nas duas, co
-- DOM1-011 (media) D artilheiros — 2001/02 a 2025/26: a Wikipédia es (LDF, "Campeones de la LDF") dá o artilheiro das 11 edições da LDF: 2015 Jonathan Faña (Bauger) 17; 2016 Anderson Arias (Barcelona Atlético) 11; 2017 Armando Maita (Pantoja) 11; 2018 Fredys Arrieta (Atléti
-- DOM1-012 (baixa) A títulos — 1975; 1984: a própria lista da RSSSF diz "Moca, who finished 4th in 1972, 2nd in 1973 and 3rd in 1975"; a Wikipédia en (Primera División) dá 1975 e 1984 como "Unknown"; a Wikipédia es (Moca FC) conta os dois nos 13 títulos | SUGESTÃ
-- DOM1-013 (baixa) B classificação (fonte) — 2020: a página tem as duas tabelas finais ("Final Tables: Zona Norte ... Zona Sur"); os números do pacote estão certos (iguais à Wikipédia es 2020) | SUGESTÃO: guardar as duas tabelas e a fonte "RSSSF (domrep2020 + jogos da fa
-- DOM1-014 (baixa) B tabelas publicadas — 2018; 2021 a 2025/26: na página é a tabela da "Liguilla" (fase "Fase final" no partidas.csv) | SUGESTÃO: fase "Fase final" nessas tabelas e grupo vazio quando não há grupo; fonte: https://www.rsssf.org/tablesd/domrep2021.html ; mexer em: cole
-- DOM1-015 (baixa) F ficha — 2007; 2010; 2011/12; 2015; 2024: conferencia.csv: jogos > jogos_esperados nessas cinco | SUGESTÃO: rótulo "Edições com número de jogos diferente do esperado" e rodar o documentar.py de novo; mexer em: coleta/comum-concacaf/documentar.py (seção 3, "incom
-- DOM1-016 (baixa) E clubes — 1994; 2001/02; 2002/03: a Wikipédia es (Primera División, "Títulos por equipo") dá os títulos de 2001-02 e 2002-03 ao "SDB Jarabacoa"; o banco Baninter quebrou em 2003 e em 2004/05 a Liga Mayor tem um "Jarabacoa" (rebaixado, nota da lista da RS
-- DOM1-017 (baixa) E clubes — 2005; 2006 x 2025/26: a Wikipédia es (LDF, Equipos participantes) dá ao Salcedo FC a fundação em 1992; o Salcedo de 2005 jogou um Nacional de clubes (o de 2006 era de províncias) | SUGESTÃO: decisão do Guilherme; rec.: manter separado (a data
-- DOM1-018 (baixa) E escudos — 2018 a 2025/26: o Don Bosco Jarabacoa é outro clube (DOM1-001): o escudo baixado pelo nome "Don Bosco" pode ser o dele | SUGESTÃO: baixar o escudo do Jarabacoa FC pela página "Jarabacoa FC" do ogol e conferir na folha de escudos; mexer 
+- RC5-155 (baixa) E clubes / escudos (regressão do 56be6d25) — 2023 a 2025/26: o 'Don Bosco' do ogol (página 237269) joga CONTRA o Moca FC: cache data/cache/ogol-dom-1/179503.json, 19/03/2023 'Moca FC 2-0 Don Bosco' (mandante_id 36927 = Moca FC, visitante_id 237269); é o time que a RSSSF chama de J
+- RC5-156 (baixa) C datas (regressão do 56be6d25, código comum) — 2005: RSSSF domrep06: 'Semifinals [Dec 10,11]'. A decisão do Guilherme de 23/12 (intervalo de datas) manda deixar o jogo sem data COM 'data entre ... (a página dá só o intervalo)' na observação; o 3º lugar e a final da mesma p
 
 ## 10. Arquivos e comandos
 

@@ -67,8 +67,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1998/99,8,Constant Spring,22,7,5,10,34,34,26,0,rebaixado,RSSSF (jam99),
 1998/99,9,Montego Bay United,19,5,9,5,20,21,24,0,,RSSSF (jam99),
 1998/99,10,Hazard United,21,5,8,8,13,20,23,0,rebaixado,RSSSF (jam99),
-1998/99,11,White Horses,21,3,2,16,11,46,11,0,,RSSSF (jam99),
-1998/99,12,Legend,21,1,3,17,12,57,6,0,,RSSSF (jam99),
+1998/99,11,White Horses,21,3,2,16,11,46,11,0,rebaixado,RSSSF (jam99),
+1998/99,12,Legend,21,1,3,17,12,57,6,0,rebaixado,RSSSF (jam99),
 1999/00,1,Harbour View,31,14,10,7,36,27,52,0,campeao,RSSSF (jam00 + jogos da fase final),
 1999/00,2,Waterhouse,30,11,11,8,40,34,44,0,vice,RSSSF (jam00 + jogos da fase final),
 1999/00,3,Tivoli Gardens,28,14,10,4,49,23,52,0,,RSSSF (jam00 + jogos da fase final),
@@ -76,7 +76,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1999/00,5,Olympic Gardens,25,9,11,5,26,17,38,0,,RSSSF (jam00 + jogos da fase final),
 1999/00,6,Montego Bay United,26,9,9,8,29,28,36,0,,RSSSF (jam00 + jogos da fase final),
 1999/00,7,Arnett Gardens,24,8,8,8,34,29,32,0,,RSSSF (jam00 + jogos da fase final),
-1999/00,8,Reno,23,6,7,10,20,27,26,1,,RSSSF (jam00 + jogos da fase final),punição/bônus de pontos (tabela publicada)
+1999/00,8,Reno,23,6,7,10,20,27,26,1,,RSSSF (jam00 + jogos da fase final),os números da página não fecham com os pontos (a página não fala em punição)
 1999/00,9,Galaxy United,25,6,7,12,25,34,25,0,rebaixado,RSSSF (jam00 + jogos da fase final),
 1999/00,10,Jamaica Defence Force,22,0,3,19,10,55,3,0,rebaixado,RSSSF (jam00 + jogos da fase final),
 2000/01,1,Arnett Gardens,32,12,10,10,41,32,49,3,campeao,RSSSF (jam01 + jogos da fase final),punição/bônus de pontos (tabela publicada)
@@ -99,7 +99,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2001/02,8,Wadadah,28,9,9,10,33,41,36,0,,RSSSF (jam02),
 2001/02,9,Reno,28,6,8,14,27,39,26,0,rebaixado,RSSSF (jam02),
 2001/02,10,Duhaney Park,28,2,3,23,13,59,9,0,rebaixado,RSSSF (jam02),
-2002/03,1,Portmore United,36,23,10,3,67,22,82,3,campeao,RSSSF (jam03 + jogos da fase final),punição/bônus de pontos (tabela publicada)
+2002/03,1,Portmore United,36,23,10,3,67,22,82,3,campeao,RSSSF (jam03 + jogos da fase final),os números da página não fecham com os pontos (a página não fala em punição)
 2002/03,2,Arnett Gardens,35,17,13,5,57,32,67,3,vice,RSSSF (jam03 + jogos da fase final),punição/bônus de pontos (tabela publicada)
 2002/03,3,Harbour View,34,18,7,9,70,41,62,1,,RSSSF (jam03 + jogos da fase final),punição/bônus de pontos (tabela publicada)
 2002/03,4,Village United,34,15,12,7,46,31,57,0,,RSSSF (jam03 + jogos da fase final),
@@ -107,7 +107,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2002/03,6,Waterhouse,33,12,8,13,37,38,45,1,,RSSSF (jam03 + jogos da fase final),punição/bônus de pontos (tabela publicada)
 2002/03,7,Montego Bay United,31,10,10,11,28,32,40,0,,RSSSF (jam03),
 2002/03,8,Rivoli United,32,11,6,15,37,51,39,0,,RSSSF (jam03),
-2002/03,9,Constant Spring,32,6,13,13,28,34,33,2,,RSSSF (jam03),punição/bônus de pontos (tabela publicada)
+2002/03,9,Constant Spring,32,6,13,13,28,34,33,2,,RSSSF (jam03),os números da página não fecham com os pontos (a página não fala em punição)
 2002/03,10,Reno,30,6,14,10,26,32,32,0,,RSSSF (jam03),
 2002/03,11,Bull Bay,32,4,9,19,19,57,19,-2,rebaixado,RSSSF (jam03),punição/bônus de pontos (tabela publicada)
 2002/03,12,Wadadah,31,3,5,23,22,79,14,0,rebaixado,RSSSF (jam03),
@@ -339,7 +339,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2022,11,Molynes United,22,4,3,15,23,44,15,0,,RSSSF (jam2022),
 2022,12,Montego Bay United,22,2,6,14,15,41,12,0,,RSSSF (jam2022),
 2022/23,1,Mount Pleasant,31,15,12,4,59,24,57,0,campeao,RSSSF (jam2023 + jogos da fase final),
-2022/23,2,Cavalier,29,19,4,6,54,23,61,0,vice,RSSSF (jam2023 + jogos da fase final),
+2022/23,2,Cavalier,28,18,4,6,51,23,58,0,vice,RSSSF (jam2023 + jogos da fase final),
 2022/23,3,Arnett Gardens,29,17,8,4,52,26,59,0,,RSSSF (jam2023 + jogos da fase final),
 2022/23,4,Harbour View,31,13,8,10,38,28,47,0,,RSSSF (jam2023 + jogos da fase final),
 2022/23,5,Humble Lion,28,12,9,7,30,19,45,0,,RSSSF (jam2023 + jogos da fase final),

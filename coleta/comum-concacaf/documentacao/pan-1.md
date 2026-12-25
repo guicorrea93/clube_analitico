@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 ## 1. O que temos
 
 - **Edições:** 66, de 1988 a 2026 Clausura; 15 sem jogos.
-- **Jogos:** 4519 (4511 com placar); **gols:** 10940; **gols com autor:** 1665 (15%); **cartões:** 0.
-- **Clubes:** 34; **artilheiros:** 3 edições com artilheiro (3 linhas, com empates).
+- **Jogos:** 4518 (4511 com placar); **gols:** 10940; **gols com autor:** 1665 (15%); **cartões:** 0.
+- **Clubes:** 34; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 66 edições; **tabelas publicadas guardadas para conferência:** 589 linhas.
-- **No banco:** sim; **último commit do pacote:** 56be6d25.
+- **No banco:** sim; **último commit do pacote:** 56be6d253.
 - **Observação da competição:** ANAPROF (1988-2009) e Liga Panameña de Fútbol (2009 em diante) até o Clausura 2026, uma edição por título, como a lista da RSSSF: um campeão por temporada até 2000/01, Apertura e Clausura de 2001 em diante (dois Aperturas em 2009; Apertura 2020 sem campeão), mais as duas edições da LINFUNA (1994/95 e 1995/96, a liga paralela do racha). A final entre os campeões do Apertura e do Clausura (2002-2006) fica fora. Antes de 1988 fica fora.
 
 ## 2. Edições, fontes e regras
@@ -42,13 +42,14 @@ Fonte de cada edição: a página da temporada da RSSSF (o título diz a tempora
 
 ## 3. Conferência
 
-Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
+Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da RSSSF (e a imprensa ou a Wikipédia onde a edição diz; a fonte de cada linha está na classificação) (VIN1-014, GRN1-022).
 
 - **Edições em que todas as tabelas fecham com os jogos:** 44.
 - **Edições com alguma tabela divergente** (3; motivo no relatório, na edição): 1997/98, 2004 Apertura, 2008 Apertura.
 - **Edições sem tabela para conferir** (19): 1988, 1989, 1990, 1991, 1992, 1993, 1994/95, 1994/95 LINFUNA, 1995/96, 1995/96 LINFUNA, 1996/97, 1999/00, 2001 Apertura, 2001 Clausura, 2010 Apertura, 2011 Clausura, 2011 Apertura, 2012 Clausura, 2020 Apertura.
 - **Edições com menos jogos que o esperado:** nenhuma.
-- **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): 2000/01 (112 de 111), 2004 Clausura (96 de 95), 2007 Apertura (97 de 95), 2007 Clausura (96 de 95), 2008 Clausura (96 de 95), 2015 Apertura (96 de 95).
+- **Edições só com parte dos jogos** (a página não traz todos; 1): 1996/97.
+- **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): 2000/01 (112 de 111), 2004 Clausura (96 de 95), 2007 Apertura (96 de 95), 2007 Clausura (96 de 95), 2008 Clausura (96 de 95), 2015 Apertura (96 de 95).
 
 ## 4. Cobertura de cada campo, por década
 
@@ -57,8 +58,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1980s | 2 | 0 | — | — | — | — | — | — | — | — |
-| 1990s | 12 | 307 | 8% | 0% | 92% | 0% | 0% | 0% | 22% | 0.0 |
-| 2000s | 19 | 1460 | 82% | 0% | 94% | 0% | 0% | 0% | 37% | 0.0 |
+| 1990s | 12 | 307 | 6% | 0% | 92% | 0% | 0% | 0% | 22% | 0.0 |
+| 2000s | 19 | 1459 | 82% | 0% | 94% | 0% | 0% | 0% | 37% | 0.0 |
 | 2010s | 20 | 1527 | 100% | 0% | 94% | 0% | 0% | 0% | 1% | 0.0 |
 | 2020s | 13 | 1225 | 100% | 0% | 95% | 0% | 0% | 0% | 0% | 0.0 |
 
@@ -145,15 +146,15 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Formato** (fases na ordem, do edicoes.csv):
 
-- 1988 a 1994/95: sem jogos (só a tabela final)
+- 1988 a 1994/95: só o campeão e o vice
 - 1994/95 LINFUNA: mata-mata
-- 1995/96: sem jogos (só a tabela final)
+- 1995/96: só o campeão e o vice
 - 1995/96 LINFUNA: mata-mata
 - 1996/97: jogos incompletos; pontos corridos + mata-mata
 - 1997/98 a 1998/99: pontos corridos + mata-mata
 - 1999/00: sem jogos (só a tabela final)
 - 2000/01: pontos corridos + mata-mata
-- 2001 Apertura a 2001 Clausura: sem jogos (só a tabela final)
+- 2001 Apertura a 2001 Clausura: só o campeão e o vice
 - 2002 Apertura a 2010 Clausura: pontos corridos + mata-mata
 - 2010 Apertura a 2012 Clausura: sem jogos (só a tabela final)
 - 2012 Apertura a 2019 Apertura: pontos corridos + mata-mata

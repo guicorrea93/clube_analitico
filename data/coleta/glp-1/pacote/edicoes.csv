@@ -1,34 +1,34 @@
 temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,pontos_empate,pontos_derrota,formato,campeao,vice,fontes,observacao
-1937,1937,1937,Campeonato Guadalupense 1937,0,,,,sem jogos (só a tabela final),Racing Club (Guadalupe),,,"só o campeão (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada"
-1939,1939,1939,Campeonato Guadalupense 1939,0,,,,sem jogos (só a tabela final),Racing Club (Guadalupe),AS Redoutable,,"só o campeão e o vice (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada"
-1940,1940,1940,Campeonato Guadalupense 1940,0,,,,sem jogos (só a tabela final),AS Redoutable,,,"só o campeão (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada"
-1941,1941,1941,Campeonato Guadalupense 1941,0,,,,sem jogos (só a tabela final),Cygne Noir,AS Redoutable,,"só o campeão e o vice (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada"
-1942,1942,1942,Campeonato Guadalupense 1942,0,,,,sem jogos (só a tabela final),AS Redoutable,,,"só o campeão (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada"
-1943,1943,1943,Campeonato Guadalupense 1943,0,,,,sem jogos (só a tabela final),Racing Club (Guadalupe),,,"só o campeão (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada"
+1937,1937,1937,Campeonato Guadalupense 1937,0,,,,só o campeão,Racing Club (Guadalupe),,,"só o campeão (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada"
+1939,1939,1939,Campeonato Guadalupense 1939,0,,,,só o campeão e o vice,Racing Club (Guadalupe),AS Redoutable,,"só o campeão e o vice (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada"
+1940,1940,1940,Campeonato Guadalupense 1940,0,,,,só o campeão,AS Redoutable,,,"só o campeão (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada"
+1941,1941,1941,Campeonato Guadalupense 1941,0,,,,só o campeão e o vice,Cygne Noir,AS Redoutable,,"só o campeão e o vice (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada"
+1942,1942,1942,Campeonato Guadalupense 1942,0,,,,só o campeão,AS Redoutable,,,"só o campeão (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada"
+1943,1943,1943,Campeonato Guadalupense 1943,0,,,,só o campeão,Racing Club (Guadalupe),,,"só o campeão (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada"
 1944/45,1944,1945,Campeonato Guadalupense 1944/45,2,,,,jogos incompletos; mata-mata,CS Moulien,Racing Club (Guadalupe),RSSSF,jogos incompletos: a página tem só a final entre os vencedores dos dois grupos (CS Moulien 6-3 Racing Club)
-1945/46,1945,1946,Campeonato Guadalupense 1945/46,0,,,,sem jogos (só a tabela final),,,,"só o campeão (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada; campeão desconhecido (lista da RSSSF: ""unknown"")"
-1946/47,1946,1947,Campeonato Guadalupense 1946/47,0,2,1,0,sem jogos (só a tabela final),CS Moulien,,,"só o campeão: a página (guad47) tem só o 1º (CS Moulien, 14 jogos, 11 vitórias e 3 empates, 25 pontos) e o 5º (Juventus)"
-1947/48,1947,1948,Campeonato Guadalupense 1947/48,0,,,,sem jogos (só a tabela final),CS Moulien,,,"só o campeão (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada"
-1948/49,1948,1949,Campeonato Guadalupense 1948/49,0,,,,sem jogos (só a tabela final),CS Moulien,,,"só o campeão (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada"
-1949/50,1949,1950,Campeonato Guadalupense 1949/50,0,,,,sem jogos (só a tabela final),Racing Club (Guadalupe),,,só o campeão: a página (guad50) diz só o campeão
-1950/51,1950,1951,Campeonato Guadalupense 1950/51,0,,,,sem jogos (só a tabela final),CS Moulien,,,"só o campeão (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada"
-1951/52,1951,1952,Campeonato Guadalupense 1951/52,0,,,,sem jogos (só a tabela final),Red Star (Guadalupe),,,só o campeão: a página (guad52) tem só os participantes e o campeão
-1952/53,1952,1953,Campeonato Guadalupense 1952/53,0,,,,sem jogos (só a tabela final),CS Moulien,AS Redoutable,,"só o campeão: a página (guad53) tem só o 1º, o 2º, o 7º e o 8º da tabela final, sem números"
+1945/46,1945,1946,Campeonato Guadalupense 1945/46,0,,,,só o campeão,,,,"campeão desconhecido (lista da RSSSF: ""unknown [CS Moulien finished 4th]""); o CS Moulien foi o 4º (lista da RSSSF)"
+1946/47,1946,1947,Campeonato Guadalupense 1946/47,0,2,1,0,só o campeão,CS Moulien,,,"só o campeão: a página (guad47) tem só o 1º (CS Moulien, 14 jogos, 11 vitórias e 3 empates, 25 pontos) e o 5º (Juventus)"
+1947/48,1947,1948,Campeonato Guadalupense 1947/48,0,,,,só o campeão,CS Moulien,,,"só o campeão (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada"
+1948/49,1948,1949,Campeonato Guadalupense 1948/49,0,,,,só o campeão,CS Moulien,,,"só o campeão (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada"
+1949/50,1949,1950,Campeonato Guadalupense 1949/50,0,,,,só o campeão,Racing Club (Guadalupe),,,só o campeão: a página (guad50) diz só o campeão
+1950/51,1950,1951,Campeonato Guadalupense 1950/51,0,,,,só o campeão,CS Moulien,,,"só o campeão (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada"
+1951/52,1951,1952,Campeonato Guadalupense 1951/52,0,,,,só o campeão,Red Star (Guadalupe),,,só o campeão: a página (guad52) tem só os participantes e o campeão
+1952/53,1952,1953,Campeonato Guadalupense 1952/53,0,,,,só o campeão e o vice,CS Moulien,AS Redoutable,,"só o campeão: a página (guad53) tem só o 1º, o 2º, o 7º e o 8º da tabela final, sem números"
 1953/54,1953,1954,Campeonato Guadalupense 1953/54,8,3,2,1,jogos incompletos; pontos corridos,Arsenal (Guadalupe),,RSSSF,"jogos incompletos: a página tem só os 14 jogos do campeão, o Arsenal, e o topo da tabela"
-1954/55,1954,1955,Campeonato Guadalupense 1954/55,0,,,,sem jogos (só a tabela final),CS Moulien,,,só o campeão: a página (guad55) diz só o campeão e que o Juventus foi o 3º
-1955/56,1955,1956,Campeonato Guadalupense 1955/56,0,,,,sem jogos (só a tabela final),CS Moulien,Juventus (Guadalupe),,"só o campeão: a página (guad56) tem só os dois primeiros, sem números"
-1956/57,1956,1957,Campeonato Guadalupense 1956/57,0,,,,sem jogos (só a tabela final),CS Capesterrien,Juventus (Guadalupe),,"só o campeão: a página (guad57) tem só os dois primeiros, sem números"
-1957/58,1957,1958,Campeonato Guadalupense 1957/58,0,,,,sem jogos (só a tabela final),Juventus (Guadalupe),,,só o campeão: a página (guad58) diz só o campeão
-1958/59,1958,1959,Campeonato Guadalupense 1958/59,0,,,,sem jogos (só a tabela final),,,,"só o campeão (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada; campeão desconhecido (lista da RSSSF: ""unknown"")"
-1959/60,1959,1960,Campeonato Guadalupense 1959/60,0,,,,sem jogos (só a tabela final),La Gauloise de Basse-Terre,,,só o campeão: a página (guad60) diz só o campeão
-1960/61,1960,1961,Campeonato Guadalupense 1960/61,0,,,,sem jogos (só a tabela final),Juventus (Guadalupe),,,só o campeão: a página (guad61) diz só o campeão
-1961/62,1961,1962,Campeonato Guadalupense 1961/62,0,,,,sem jogos (só a tabela final),CS Capesterrien,,,"só o campeão (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada"
-1962/63,1962,1963,Campeonato Guadalupense 1962/63,0,,,,sem jogos (só a tabela final),Cygne Noir,,,"só o campeão (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada"
-1963/64,1963,1964,Campeonato Guadalupense 1963/64,0,,,,sem jogos (só a tabela final),CS Capesterrien,,,"só o campeão (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada"
-1964/65,1964,1965,Campeonato Guadalupense 1964/65,0,,,,sem jogos (só a tabela final),CS Moulien,,,"só o campeão (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada"
-1965/66,1965,1966,Campeonato Guadalupense 1965/66,0,,,,sem jogos (só a tabela final),Red Star (Guadalupe),,,"só o campeão (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada"
-1966/67,1966,1967,Campeonato Guadalupense 1966/67,0,,,,sem jogos (só a tabela final),Juventus (Guadalupe),Etoile de Morne-à-l'Eau,,"só o campeão: a página do Etoile de Morne-à-l'Eau (guadetoile, ""1966-81 (various data)"") dá o campeão e algumas posições, sem os jogos"
-1967/68,1967,1968,Campeonato Guadalupense 1967/68,0,,,,sem jogos (só a tabela final),Racing Club (Guadalupe),,,"só o campeão: a página do Etoile de Morne-à-l'Eau (guadetoile, ""1966-81 (various data)"") dá o campeão e algumas posições, sem os jogos"
+1954/55,1954,1955,Campeonato Guadalupense 1954/55,0,,,,só o campeão,CS Moulien,,,só o campeão: a página (guad55) diz só o campeão e que o Juventus foi o 3º
+1955/56,1955,1956,Campeonato Guadalupense 1955/56,0,,,,só o campeão e o vice,CS Moulien,Juventus (Guadalupe),,"só o campeão: a página (guad56) tem só os dois primeiros, sem números"
+1956/57,1956,1957,Campeonato Guadalupense 1956/57,0,,,,só o campeão e o vice,CS Capesterrien,Juventus (Guadalupe),,"só o campeão: a página (guad57) tem só os dois primeiros, sem números"
+1957/58,1957,1958,Campeonato Guadalupense 1957/58,0,,,,só o campeão,Juventus (Guadalupe),,,só o campeão: a página (guad58) diz só o campeão
+1958/59,1958,1959,Campeonato Guadalupense 1958/59,0,,,,só o campeão,,,,"só o campeão (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada; campeão desconhecido (lista da RSSSF: ""unknown"")"
+1959/60,1959,1960,Campeonato Guadalupense 1959/60,0,,,,só o campeão,La Gauloise de Basse-Terre,,,só o campeão: a página (guad60) diz só o campeão
+1960/61,1960,1961,Campeonato Guadalupense 1960/61,0,,,,só o campeão,Juventus (Guadalupe),,,só o campeão: a página (guad61) diz só o campeão
+1961/62,1961,1962,Campeonato Guadalupense 1961/62,0,,,,só o campeão,CS Capesterrien,,,"só o campeão (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada"
+1962/63,1962,1963,Campeonato Guadalupense 1962/63,0,,,,só o campeão,Cygne Noir,,,"só o campeão (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada"
+1963/64,1963,1964,Campeonato Guadalupense 1963/64,0,,,,só o campeão,CS Capesterrien,,,"só o campeão (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada"
+1964/65,1964,1965,Campeonato Guadalupense 1964/65,0,,,,só o campeão,CS Moulien,,,"só o campeão (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada"
+1965/66,1965,1966,Campeonato Guadalupense 1965/66,0,,,,só o campeão,Red Star (Guadalupe),,,"só o campeão (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada"
+1966/67,1966,1967,Campeonato Guadalupense 1966/67,0,,,,só o campeão e o vice,Juventus (Guadalupe),Etoile de Morne-à-l'Eau,,"só o campeão: a página do Etoile de Morne-à-l'Eau (guadetoile, ""1966-81 (various data)"") dá o campeão e algumas posições, sem os jogos"
+1967/68,1967,1968,Campeonato Guadalupense 1967/68,0,,,,só o campeão,Racing Club (Guadalupe),,,"só o campeão: a página do Etoile de Morne-à-l'Eau (guadetoile, ""1966-81 (various data)"") dá o campeão e algumas posições, sem os jogos"
 1968/69,1968,1969,Campeonato Guadalupense 1968/69,0,,,,sem jogos (só a tabela final),Juventus (Guadalupe),US Baie-Mahault,,"só o campeão: a página do Etoile de Morne-à-l'Eau (guadetoile, ""1966-81 (various data)"") dá o campeão e algumas posições, sem os jogos"
 1969/70,1969,1970,Campeonato Guadalupense 1969/70,0,,,,sem jogos (só a tabela final),Red Star (Guadalupe),Etoile de Morne-à-l'Eau,,"só o campeão: a página do Etoile de Morne-à-l'Eau (guadetoile, ""1966-81 (various data)"") dá o campeão e algumas posições, sem os jogos"
 1970/71,1970,1971,Campeonato Guadalupense 1970/71,0,,,,sem jogos (só a tabela final),La Gauloise de Basse-Terre,US Baie-Mahault,,"só o campeão: a página do Etoile de Morne-à-l'Eau (guadetoile, ""1966-81 (various data)"") dá o campeão e algumas posições, sem os jogos"
@@ -37,33 +37,33 @@ temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,pontos_empat
 1973/74,1973,1974,Campeonato Guadalupense 1973/74,0,,,,sem jogos (só a tabela final),Juventus (Guadalupe),Etoile de Morne-à-l'Eau,,"só o campeão: a página do Etoile de Morne-à-l'Eau (guadetoile, ""1966-81 (various data)"") dá o campeão e algumas posições, sem os jogos"
 1974/75,1974,1975,Campeonato Guadalupense 1974/75,0,,,,sem jogos (só a tabela final),Juventus (Guadalupe),Etoile de Morne-à-l'Eau,,"só o campeão: a página do Etoile de Morne-à-l'Eau (guadetoile, ""1966-81 (various data)"") dá o campeão e algumas posições, sem os jogos"
 1975/76,1975,1976,Campeonato Guadalupense 1975/76,0,,,,sem jogos (só a tabela final),Juventus (Guadalupe),US Baie-Mahault,,"só o campeão: a página do Etoile de Morne-à-l'Eau (guadetoile, ""1966-81 (various data)"") dá o campeão e algumas posições, sem os jogos"
-1976/77,1976,1977,Campeonato Guadalupense 1976/77,0,,,,sem jogos (só a tabela final),La Gauloise de Basse-Terre,,,"só o campeão (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada"
+1976/77,1976,1977,Campeonato Guadalupense 1976/77,0,,,,só o campeão,La Gauloise de Basse-Terre,,,"só o campeão (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada"
 1977/78,1977,1978,Campeonato Guadalupense 1977/78,0,,,,sem jogos (só a tabela final),La Gauloise de Basse-Terre,Etoile de Morne-à-l'Eau,,"só o campeão: a página do Etoile de Morne-à-l'Eau (guadetoile, ""1966-81 (various data)"") dá o campeão e algumas posições, sem os jogos"
 1978/79,1978,1979,Campeonato Guadalupense 1978/79,0,,,,sem jogos (só a tabela final),Juventus (Guadalupe),Etoile de Morne-à-l'Eau,,"só o campeão: a página do Etoile de Morne-à-l'Eau (guadetoile, ""1966-81 (various data)"") dá o campeão e algumas posições, sem os jogos"
 1979/80,1979,1980,Campeonato Guadalupense 1979/80,0,,,,sem jogos (só a tabela final),Etoile de Morne-à-l'Eau,CS Moulien,,"só o campeão: a página do Etoile de Morne-à-l'Eau (guadetoile, ""1966-81 (various data)"") dá o campeão e algumas posições, sem os jogos"
-1980/81,1980,1981,Campeonato Guadalupense 1980/81,0,,,,sem jogos (só a tabela final),Etoile de Morne-à-l'Eau,,,"só o campeão: a página do Etoile de Morne-à-l'Eau (guadetoile, ""1966-81 (various data)"") dá o campeão e algumas posições, sem os jogos"
-1981/82,1981,1982,Campeonato Guadalupense 1981/82,0,,,,sem jogos (só a tabela final),Etoile de Morne-à-l'Eau,,,"só o campeão (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada"
-1982/83,1982,1983,Campeonato Guadalupense 1982/83,0,,,,sem jogos (só a tabela final),Cygne Noir,,,"só o campeão (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada"
-1983/84,1983,1984,Campeonato Guadalupense 1983/84,0,,,,sem jogos (só a tabela final),JS Capesterre,,,"só o campeão (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada"
-1984/85,1984,1985,Campeonato Guadalupense 1984/85,0,,,,sem jogos (só a tabela final),CS Moulien,,,"só o campeão (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada"
-1985/86,1985,1986,Campeonato Guadalupense 1985/86,0,,,,sem jogos (só a tabela final),US Ansoise,,,"só o campeão (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada"
-1986/87,1986,1987,Campeonato Guadalupense 1986/87,0,,,,sem jogos (só a tabela final),US Ansoise,,,"só o campeão (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada"
+1980/81,1980,1981,Campeonato Guadalupense 1980/81,0,,,,só o campeão,Etoile de Morne-à-l'Eau,,,"só o campeão: a página do Etoile de Morne-à-l'Eau (guadetoile, ""1966-81 (various data)"") dá o campeão e algumas posições, sem os jogos"
+1981/82,1981,1982,Campeonato Guadalupense 1981/82,0,,,,só o campeão,Etoile de Morne-à-l'Eau,,,"só o campeão (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada"
+1982/83,1982,1983,Campeonato Guadalupense 1982/83,0,,,,só o campeão,Cygne Noir,,,"só o campeão (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada"
+1983/84,1983,1984,Campeonato Guadalupense 1983/84,0,,,,só o campeão,JS Capesterre,,,"só o campeão (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada"
+1984/85,1984,1985,Campeonato Guadalupense 1984/85,0,,,,só o campeão,CS Moulien,,,"só o campeão (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada"
+1985/86,1985,1986,Campeonato Guadalupense 1985/86,0,,,,só o campeão,US Ansoise,,,"só o campeão (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada"
+1986/87,1986,1987,Campeonato Guadalupense 1986/87,0,,,,só o campeão,US Ansoise,,,"só o campeão (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada"
 1987/88,1987,1988,Campeonato Guadalupense 1987/88,0,4,2,1,sem jogos (só a tabela final),Solidarité Scolaire,Etoile de Morne-à-l'Eau,RSSSF,só a tabela: a página da RSSSF não tem os jogos
 1988/89,1988,1989,Campeonato Guadalupense 1988/89,0,4,2,1,sem jogos (só a tabela final),Zénith (Guadalupe),La Gauloise de Basse-Terre,RSSSF,só a tabela: a página da RSSSF não tem os jogos
-1989/90,1989,1990,Campeonato Guadalupense 1989/90,0,,,,sem jogos (só a tabela final),Solidarité Scolaire,,,"só o campeão (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada"
-1990/91,1990,1991,Campeonato Guadalupense 1990/91,0,,,,sem jogos (só a tabela final),Solidarité Scolaire,,,"só o campeão (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada"
-1991/92,1991,1992,Campeonato Guadalupense 1991/92,0,,,,sem jogos (só a tabela final),Solidarité Scolaire,,,só o campeão: a página (guad92) tem só o topo de uma tabela antes da última rodada
-1992/93,1992,1993,Campeonato Guadalupense 1992/93,0,,,,sem jogos (só a tabela final),Solidarité Scolaire,,,"só o campeão (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada"
-1993/94,1993,1994,Campeonato Guadalupense 1993/94,0,,,,sem jogos (só a tabela final),CS Moulien,Arsenal (Guadalupe),,"só o campeão e o vice (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada"
-1994/95,1994,1995,Campeonato Guadalupense 1994/95,0,,,,sem jogos (só a tabela final),Arsenal (Guadalupe),,,"só o campeão (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada"
-1995/96,1995,1996,Campeonato Guadalupense 1995/96,0,,,,sem jogos (só a tabela final),Etoile de Morne-à-l'Eau,,,"só o campeão (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada"
-1996/97,1996,1997,Campeonato Guadalupense 1996/97,12,4,2,1,jogos incompletos; pontos corridos,Etoile de Morne-à-l'Eau,Red Star (Guadalupe),RSSSF,"jogos incompletos: a página não tem as rodadas 1, 7 e 13 e seis jogos adiados da liga conjunta das Antilhas"
-1997/98,1997,1998,Campeonato Guadalupense 1997/98,0,,,,sem jogos (só a tabela final),Etoile de Morne-à-l'Eau,,,"só o campeão (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada"
-1998/99,1998,1999,Campeonato Guadalupense 1998/99,0,,,,sem jogos (só a tabela final),Racing Club (Guadalupe),,,"só o campeão (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada"
+1989/90,1989,1990,Campeonato Guadalupense 1989/90,0,,,,só o campeão,Solidarité Scolaire,,,"só o campeão (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada"
+1990/91,1990,1991,Campeonato Guadalupense 1990/91,0,,,,só o campeão,Solidarité Scolaire,,,"só o campeão (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada"
+1991/92,1991,1992,Campeonato Guadalupense 1991/92,0,,,,só o campeão,Solidarité Scolaire,,,só o campeão: a página (guad92) tem só o topo de uma tabela antes da última rodada
+1992/93,1992,1993,Campeonato Guadalupense 1992/93,0,,,,só o campeão,Solidarité Scolaire,,,"só o campeão (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada"
+1993/94,1993,1994,Campeonato Guadalupense 1993/94,0,,,,só o campeão e o vice,CS Moulien,Arsenal (Guadalupe),,"só o campeão e o vice (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada"
+1994/95,1994,1995,Campeonato Guadalupense 1994/95,0,,,,só o campeão,Arsenal (Guadalupe),,,"só o campeão (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada"
+1995/96,1995,1996,Campeonato Guadalupense 1995/96,0,,,,só o campeão,Etoile de Morne-à-l'Eau,,,"só o campeão (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada"
+1996/97,1996,1997,Campeonato Guadalupense 1996/97,6,4,2,1,jogos incompletos; pontos corridos,Etoile de Morne-à-l'Eau,Red Star (Guadalupe),RSSSF,"jogos incompletos: a página não tem as rodadas 1, 7 e 13 e seis jogos adiados da liga conjunta das Antilhas"
+1997/98,1997,1998,Campeonato Guadalupense 1997/98,0,,,,só o campeão,Etoile de Morne-à-l'Eau,,,"só o campeão (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada"
+1998/99,1998,1999,Campeonato Guadalupense 1998/99,0,,,,só o campeão,Racing Club (Guadalupe),,,"só o campeão (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada"
 1999/00,1999,2000,Campeonato Guadalupense 1999/00,12,4,2,1,pontos corridos,Juventus (Guadalupe),Racing Club (Guadalupe),RSSSF,
 2000/01,2000,2001,Campeonato Guadalupense 2000/01,12,4,2,1,jogos incompletos; pontos corridos,Etoile de Morne-à-l'Eau,Arsenal (Guadalupe),RSSSF,"jogos incompletos: a página não tem parte dos jogos (""missing"", ""ppd"" e ""-"")"
 2001/02,2001,2002,Campeonato Guadalupense 2001/02,12,4,2,1,pontos corridos,Etoile de Morne-à-l'Eau,AS Gosier,RSSSF,
-2002/03,2002,2003,Campeonato Guadalupense 2002/03,14,4,2,1,jogos incompletos; pontos corridos,Phare du Canal,Etoile de Morne-à-l'Eau,RSSSF,"jogos incompletos: a página não tem parte dos jogos (adiados e cancelados na greve dos funcionários municipais, ""drw"" e ""bt""/""lt"" sem placar)"
+2002/03,2002,2003,Campeonato Guadalupense 2002/03,14,4,2,1,jogos incompletos; pontos corridos,Phare du Canal,Etoile de Morne-à-l'Eau,RSSSF,"jogos incompletos: a página não tem parte dos jogos (adiados e cancelados na greve dos funcionários municipais); os ""drw"" (empate) e os ""bt""/""lt"" (vitória) entram sem placar"
 2003/04,2003,2004,Campeonato Guadalupense 2003/04,14,4,2,1,pontos corridos,Racing Club (Guadalupe),AS Gosier,RSSSF,
 2004/05,2004,2005,Campeonato Guadalupense 2004/05,14,4,2,1,pontos corridos,AS Gosier,Evolucas,RSSSF,
 2005/06,2005,2006,Campeonato Guadalupense 2005/06,14,4,2,1,pontos corridos,JS Vieux-Habitants,Etoile de Morne-à-l'Eau,RSSSF,
@@ -85,5 +85,5 @@ temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,pontos_empat
 2021/22,2021,2022,Campeonato Guadalupense 2021/22,20,4,2,1,jogos incompletos; desempate + mata-mata,Solidarité Scolaire,La Gauloise de Basse-Terre,RSSSF,jogos incompletos: a página tem só as tabelas dos dois grupos e os jogos do playoff
 2022/23,2022,2023,Campeonato Guadalupense 2022/23,18,4,2,1,2 grupos + pontos corridos,CS Moulien,La Gauloise de Basse-Terre,RSSSF,
 2023/24,2023,2024,Campeonato Guadalupense 2023/24,15,4,2,1,pontos corridos,CS Moulien,Siroco,RSSSF,
-2024/25,2024,2025,Campeonato Guadalupense 2024/25,13,4,2,1,sem jogos (só a tabela final),CS Moulien,AS Gosier,RSSSF,só a tabela: a página da RSSSF não tem os jogos
+2024/25,2024,2025,Campeonato Guadalupense 2024/25,13,4,2,1,sem jogos (só a tabela final),CS Moulien,AS Gosier,RSSSF,"só a tabela: a página da RSSSF não tem os jogos; o US Cambrefort foi excluído (""excluded""; a página não dá os números) e fica fora da classificação"
 2025/26,2025,2026,Campeonato Guadalupense 2025/26,14,4,2,1,sem jogos (só a tabela final),Siroco,CS Moulien,RSSSF,só a tabela: a página da RSSSF não tem os jogos

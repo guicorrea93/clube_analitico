@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 ## 1. O que temos
 
 - **Edições:** 26, de 1997 a 2023; 5 sem jogos.
-- **Jogos:** 536 (519 com placar); **gols:** 1699; **gols com autor:** 155 (9%); **cartões:** 0.
+- **Jogos:** 537 (519 com placar); **gols:** 1699; **gols com autor:** 155 (9%); **cartões:** 0.
 - **Clubes:** 52; **artilheiros:** 1 edições com artilheiro (1 linhas, com empates).
 - **Classificação final:** 26 edições; **tabelas publicadas guardadas para conferência:** 109 linhas.
-- **No banco:** sim; **último commit do pacote:** 56be6d25.
+- **No banco:** sim; **último commit do pacote:** 56be6d253.
 - **Observação da competição:** 1ª divisão de Santa Lúcia de 1997 a 2023, uma edição por título da lista de campeões da RSSSF (25 títulos; 2014 não houve) e o campeonato de 2020, abandonado sem campeão: Premier League, Gold Division, National Football Championship e SLFA First Division (2015: a President's Cup). Ficam de fora os campeões de 1980 a 1988, que a lista não sabe se eram nacionais, e a Semi-Professional League de 2024 em diante, das seleções dos distritos.
 
 ## 2. Edições, fontes e regras
@@ -35,12 +35,13 @@ Edições da 1ª divisão de Santa Lúcia (lca-1), uma por título, como na list
 
 ## 3. Conferência
 
-Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
+Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da RSSSF (e a imprensa ou a Wikipédia onde a edição diz; a fonte de cada linha está na classificação) (VIN1-014, GRN1-022).
 
 - **Edições em que todas as tabelas fecham com os jogos:** 5.
 - **Edições com alguma tabela divergente** (0; motivo no relatório, na edição): nenhuma.
 - **Edições sem tabela para conferir** (21): 1997, 1998, 1999, 2000, 2001, 2002, 2003/04, 2004/05, 2005/06, 2006/07, 2007/08, 2008, 2009, 2010, 2011, 2012, 2013, 2015, 2016, 2017, 2020.
 - **Edições com menos jogos que o esperado:** nenhuma.
+- **Edições só com parte dos jogos** (a página não traz todos; 16): 1997, 1999, 2000, 2001, 2002, 2003/04, 2005/06, 2006/07, 2010, 2011, 2012, 2013, 2015, 2016, 2017, 2020.
 - **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): nenhuma.
 
 ## 4. Cobertura de cada campo, por década
@@ -50,7 +51,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1990s | 3 | 5 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 10 | 220 | 38% | 0% | 0% | 0% | 0% | 0% | 1% | 0.0 |
+| 2000s | 10 | 221 | 38% | 0% | 0% | 0% | 0% | 0% | 1% | 0.0 |
 | 2010s | 9 | 177 | 97% | 0% | 78% | 0% | 0% | 0% | 16% | 0.0 |
 | 2020s | 4 | 134 | 100% | 0% | 66% | 0% | 0% | 0% | 13% | 0.0 |
 
@@ -91,15 +92,15 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 **Formato** (fases na ordem, do edicoes.csv):
 
 - 1997: jogos incompletos; mata-mata
-- 1998: sem jogos (só a tabela final)
+- 1998: só o campeão
 - 1999: jogos incompletos; pontos corridos
 - 2000 a 2001: jogos incompletos; mata-mata
 - 2002: jogos incompletos; 2 grupos
 - 2003/04: jogos incompletos; pontos corridos
-- 2004/05: sem jogos (só a tabela final)
+- 2004/05: só o campeão
 - 2005/06: jogos incompletos; 2 grupos + mata-mata
 - 2006/07: jogos incompletos; mata-mata
-- 2007/08 a 2009: sem jogos (só a tabela final)
+- 2007/08 a 2009: só o campeão
 - 2010: jogos incompletos; pontos corridos + mata-mata
 - 2011 a 2013: jogos incompletos; pontos corridos
 - 2015: jogos incompletos; mata-mata
@@ -199,7 +200,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2022 | B1 FC | Platinum FC |
 | 2023 | BAYS FC | Monchy United |
 
-**Rebaixados marcados na classificação:** 23 em 7 edições (só onde a tabela publicada marca a queda); quem mais caiu: Knights SC (2), Vieux Fort South (1), Gros Islet (1), Lancers (1), Square United (1).
+**Rebaixados marcados na classificação:** 25 em 8 edições (só onde a tabela publicada marca a queda); quem mais caiu: Knights SC (2), Vieux Fort South (1), Gros Islet (1), Lancers (1), Square United (1).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -239,13 +240,13 @@ Registradas em `coleta/lca-1/explicacoes.py`; cada uma também aparece no relat�
 ### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 6)
 
 - **stlucia00 · 36:** «1-0  l-w  Roots Alley Ballers (Vieux Fort)  [lt]» → «1-0  Roots Alley Ballers (Vieux Fort)  [1st leg]»: ida e volta numa linha só, a volta sem placar
-- **stlucia00 · 38:** «drw  w-l  Orion (Gros Ilet)  [bt]» → «w-l  Orion (Gros Ilet)  [bt]»: ida e volta numa linha só, a ida empatada sem placar
+- **stlucia00 · 38:** «Square United (Vieux Fort)      drw  w-l  Orion (Gros Ilet)  [bt]» → «Orion (Gros Ilet)      l-w  Square United (Vieux Fort)  [lt; ida e volta numa linha só; mando da volta presumido]»: ida e volta numa linha só, a ida empatada sem placar (entra pelo EXTRAS)
 - **stlucia05 · 358:** «canaries» → «Canaries»: nome em minúscula
 - **stlucia2017 · 36:** «.Ti Rocher» → «3.Ti Rocher»: 3º lugar dividido sem número
 - **stlucia2017 · 37:** «.VSADC» → «3.VSADC»: 3º lugar dividido sem número
 - **stlucia2017 · 42:** «-.Survivals» → «[Survivals did not enter]»: clube que não jogou, na tabela
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 11)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 12)
 
 - **2003/04 · stlucia03:74:** [descartado] repete o Orion 3-0 Pakis do "[Nov 29,30]" (linha 58), mesmo placar e mando (LCA1-005)
 - **2003/04 · stlucia03:75:** [descartado] repete o Northern United 4-0 Nyabinghi do "[Nov 29,30]" (linha 57), mesmo placar e mando (LCA1-005)
@@ -257,7 +258,12 @@ Registradas em `coleta/lca-1/explicacoes.py`; cada uma também aparece no relat�
 - **2016 · stlucia2016:43:** [wo_m, gm = None, gv = None] "n/p" com "[Ciceron dns]": o Ciceron Seagulls não apareceu, W.O. para o Platinum FC (LCA1-008)
 - **2016 · stlucia2016:53:** [obs = a Wikipédia en (2016 SLFA First Division) diz que a temporada terminou em 08/12/2016; fica a data da RSSSF ("[Dec 14]") até uma 3ª fonte] data divergente na Wikipédia en (LCA1-012)
 - **2016 · stlucia2016:54:** [obs = a Wikipédia en (2016 SLFA First Division) diz que a temporada terminou em 08/12/2016 e dá este jogo nesse dia ("Platinum 3-0 RV Juniors (8 Dec 2016)"); fica a data da RSSSF ("[Dec 14]") até uma 3ª fonte] data divergente na Wikipédia en (LCA1-012)
+- **2005/06 · stlucia05:299:** [obs = a página dá a data como "Nov 19 (replay Aug 27?)"] o resto da data da página, que o leitor não guarda
 - **2002 · stlucia02:40:** [fase = Primeira fase] jogo do Group B da fase de grupos (LCA1-014)
+
+### Jogos acrescentados à mão (a página traz em texto corrido) (`EXTRAS`, 1)
+
+- **2000:** Square United None-None Orion (Santa Lúcia) (Quartas de final, rsssf:stlucia00:38 (ida)) ida e volta numa linha só ("drw  bt"): a ida, empatada sem placar conhecido
 
 ### Tabelas da página que não são da edição (`TABELAS_FORA`, 6)
 
@@ -272,7 +278,7 @@ Registradas em `coleta/lca-1/explicacoes.py`; cada uma também aparece no relat�
 
 - **1997:** a página só tem a final e a disputa do 3º lugar
 - **1999:** a página tem a tabela final só com os pontos (todos os clubes com 11 jogos) e três resultados
-- **2000:** dos grupos só as tabelas; as quartas de final em ida e volta (duas na mesma linha): do DCYO x Roots Alley Ballers só a ida (1-0; a volta, que o Roots Alley Ballers ganhou, sem placar) e do Square United x Orion só a volta (vitória do Square United sem placar; a ida empatada sem placar); o vice é o perdedor da final
+- **2000:** dos grupos só as tabelas; as quartas de final em ida e volta (duas na mesma linha): do DCYO x Roots Alley Ballers só a ida (1-0; a volta, que o Roots Alley Ballers ganhou, sem placar); do Square United x Orion a ida "drw" (empate sem placar conhecido, à mão) e a volta (vitória do Square United sem placar, mando do Orion presumido); o vice é o perdedor da final
 - **2000:** empate com gols: 2 pontos; 0-0: 1 ponto (a tabela dá "empates com gols/0-0")
 - **2001:** a página só tem um jogo das quartas de final, as semifinais, o 3º lugar e a final
 - **2002:** a página só tem os grupos (sem tabela), um jogo e o campeão
@@ -283,7 +289,7 @@ Registradas em `coleta/lca-1/explicacoes.py`; cada uma também aparece no relat�
 - **2010:** a página tem 2 jogos da fase de liga, a tabela de 23/08 (6 das 14 rodadas: fora da conferência), as semifinais, o 3º lugar e a final; a classificação vai pela fase alcançada (D-02): do 1º ao 4º pelo mata-mata e do 5º ao 8º os eliminados na 1ª fase, na ordem da tabela de 23/08 (D-134; Roots Alley Ballers e GSYO rebaixados pela página: "Relegated: Roots Alley Ballers FC, GSYO FC")
 - **2011:** a página tem parte dos jogos (a maioria das 14 rodadas) e tabelas do meio do campeonato; a classificação é o campeão e o vice da última tabela ("Top of Table", com 13 jogos)
 - **2015:** a President's Cup, o título da lista: das fases de zona a página só tem os participantes; do quadrangular final, as quartas de final e as semifinais (do 1º ao 4º e do 5º ao 8º lugar), sem a final; a classificação é a ordem final da página
-- **2016:** a página tem parte dos jogos e só os 3 primeiros da tabela final (a Wikipédia en: "It is unknown who finished 4th through 8th"); rebaixados pela página: Ciceron Seagulls e Rovers United ("Relegated: Ciceron Seagulls, Rovers United"), sem posição: ficam na observação da edição (D-134; o Rovers United não tem jogo com placar, e a marca de rebaixado na lista da D-38 depende do painel)
+- **2016:** a página tem parte dos jogos e só os 3 primeiros da tabela final (a Wikipédia en: "It is unknown who finished 4th through 8th"); rebaixados pela página: Ciceron Seagulls e Rovers United ("Relegated: Ciceron Seagulls, Rovers United"), sem posição: entram rebaixados no fim da classificação, sem números (D-134, D-38; LCA1-001; o Rovers United não tem jogo com placar)
 - **2017:** a página tem 2 jogos e a tabela final só com a ordem (3º lugar dividido entre Ti Rocher e VSADC); o Survivals, campeão de 2016, não jogou
 
 ### Identidade dos clubes
@@ -335,24 +341,13 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - 2000, 2003/04 e 2005/06: empate com gols vale 2 pontos e 0-0 vale 1 (ajuste de pontos). 2020: abandonado, sem campeão.
 - Identidades: Northern United = Northern United All Stars; Elite Challengers (2005/06) = Challengers; Platinum FC (Vieux Fort North, pela RSSSF; o ogol diz "FC Platinum Babonneau") separado do FC Platinum de 2005/06 (Babonneau).
 - Ficam de fora os campeões de 1980 a 1988 (a lista não sabe se eram nacionais) e a Semi-Professional League de 2024 em diante (seleções dos distritos). A ESPN não cobre a liga; o ogol só para os escudos (data/cache/ogol-lca-1/).
+- Aberto: LCA1-007 (os 8 "bt"/"lt" de 2000, 2003/04 e 2011 seguem como W.O., com a observação "vitória do X sem placar conhecido", até o agente 1 criar o código de vitória sem placar). O ogol do cache tem 1 jogo de 2007/08 (temporada 2007, 92717.json), sem ordem de importar.
+- O "Orion (Santa Lúcia)" do pacote só chega ao banco com a recarga da lca-1; até lá, o "Orion" antigo trava o teste de carga da crc-1 (D-35). 2016: Ciceron Seagulls e Rovers United entram rebaixados no fim, sem posição. 2000: a ida "drw" do Square United x Orion entra como empate sem placar conhecido (EXTRAS).
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/lca-1.md`):
 
 - LCA1-001 (alta) B rebaixados — 2010; 2016: RSSSF stlucia2011 (2010), linha 92 do HTML: "Relegated: Roots Alley Ballers FC, GSYO FC"; RSSSF stlucia2016, linha 53: "Relegated: Ciceron Seagulls, Rovers United". Os 4 não jogam a edição seguinte (2011: os 8 da stlucia
-- LCA1-002 (media) D artilheiros — 2021; 2018: 2021: RSSSF stlucia2021, linha 116: "Topscorer: 7 Sherwin Simon (Northern United)"; Wikipédia en (SLFA First Division, Top goalscorers): 2021 Sherwin Simon, Northern United, 7: duas fontes que se conferem (D-75). 2018: R
-- LCA1-003 (media) D artilheiros — 2017: a página stlucia2017 tem só 2 jogos da temporada (RV Junior 1-4 Ti Rocher, 04/11; Northern United 0-0 Platinum, 21/11); os 3 gols são de um jogo só. A regra do importar.py conta quando 95% dos gols têm autor, mas não olh
-- LCA1-004 (media) E clubes — 2000; 2001; 2003/04: no banco já existe "Orión" (CRC, crc-1); pela chave sem acento e caixa (D-35) os dois nomes são o mesmo, e o painel junta clubes pelo nome (caso "Nautico") | SUGESTÃO: "Orion (Santa Lúcia)", como Northern United, Police 
-- LCA1-005 (media) C jogos — 2003/04: RSSSF stlucia03: o bloco "[Dec ?]" (linhas 69-79) repete placar e mando de jogos já listados em "[Nov 29,30]" (linhas 55-56) e o 1-1 de Pioneers x VSADC aparece em 19/11, 03/12 e no "[Dec ?]". Turno e returno não repetem
-- LCA1-006 (media) E clubes — 2005/06 | 2015-2023: as fontes discordam. Pelo de Vieux Fort: lista de campeões da RSSSF ("Platinum FC (Vieux Fort North)"), RSSSF 2015 (Platinum FC na Southern Zone), Wikipédia en (Platinum FC "based in Vieux Fort", Philip Marcellin Grounds
 - LCA1-007 (baixa) C jogos — 2000; 2003/04; 2011: RSSSF stlucia00 (linhas 36, 40, 41), stlucia03 (36, 77), stlucia2012 (92, 120, 133): bt/lt = venceu/perdeu, placar não conhecido, não W.O. É o CIV1-014/CGO1-021 herdado | SUGESTÃO: um código próprio de "vitória sem placa
-- LCA1-008 (baixa) C jogos — 2016: RSSSF stlucia2016, linha 34: "Platinum FC n/p Ciceron Seagulls [Ciceron dns]": o Ciceron não apareceu, W.O. para o Platinum (como o GUY1-004) | SUGESTÃO: W.O. a favor do Platinum FC, sem placar; fonte: https://www.rsssf.
-- LCA1-009 (baixa) B classificação (texto) — 2000; 2005/06; 2003/04; 1999: RSSSF stlucia00/stlucia05: "score draws yield 2 points" (empate com gols), não pênaltis; stlucia99 linha 28: "it is assumed score draws gave 2 points" | SUGESTÃO: observação "empate com gols vale 2 pontos e 0-0 vale 1 (o
-- LCA1-010 (baixa) C jogos (rodada) — 2011; 2016: RSSSF stlucia2012 linha 90 ("Round ? [Sep 11]") e stlucia2016 linhas 27-45 ("Round 2 [Oct 26]" sem jogos, depois só datas) | SUGESTÃO: rodada vazia nesses jogos; fonte: https://www.rsssf.org/tabless/stlucia2012.html ; ht
-- LCA1-011 (baixa) C datas — 2011: RSSSF stlucia2012 linha 36: "Round 4 [Jul 9-10]"; a Wikipédia en (2011 Saint Lucia Gold Division, Round 4) separa: 9 July Northern United 5-2 Pakis e VSADC 2-1 Challengers; 10 July Big Players 1-1 Square United e Lancers
-- LCA1-012 (baixa) C datas — 2016: RSSSF stlucia2016 linha 43 "[Dec 14]"; a Wikipédia en (2016 SLFA First Division) diz que a temporada "concluded on 8 December 2016" e dá "Platinum 3-0 RV Juniors (8 Dec 2016)"; a nota da SLFA do campeão é de 08/12/2016 (
-- LCA1-013 (baixa) B classificação — 2017: RSSSF stlucia2017 linhas 29-30: " .Ti Rocher" e " .VSADC" (3º lugar dividido, como a própria coleta escreveu no CONSERTA_TEXTO); o Young Roots está abaixo da linha de corte (linha 33) e não joga a 2018 (os 8 da stlucia20
-- LCA1-014 (baixa) B fases — 2002: RSSSF stlucia02 linhas 12-38: "Qualifying Rounds", Group A e Group B ("top-2 qualify for league stage"); Northern United e Challengers são do Group B | SUGESTÃO: fase "Primeira fase", grupo "Grupo B"; fonte: https://www.
-- LCA1-015 (baixa) E clubes (cidade) — vários: RSSSF stluciafound: 1987 All Stars (Anse-la-Raye), Allez (Anse-la-Raye), B1 FC (Marchand), T-Valley FC (Bois Dinde Jacmel), Fire Strikers (Desruisseaux); RSSSF stlucia2019 linhas 349-350: GMC United (Gros Islet), Knights
 
 ## 10. Arquivos e comandos
 

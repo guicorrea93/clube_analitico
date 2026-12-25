@@ -1,9 +1,9 @@
 id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_visitante,penaltis_mandante,penaltis_visitante,resultado_especial,estadio,cidade,publico,fonte,fonte_id,gols_texto,observacao
-1996-97-0001,1996/97,Primeira fase,,1,1996-08-31,,Independiente de Honduras,Marathón,0,1,,,,,,,RSSSF,rsssf:hond97:50,,
-1996-97-0002,1996/97,Primeira fase,,1,1996-08-31,,Real Maya,Platense de Puerto Cortés,0,2,,,,,,,RSSSF,rsssf:hond97:51,,
-1996-97-0003,1996/97,Primeira fase,,1,1996-08-31,,Vida,Motagua,2,1,,,,,,,RSSSF,rsssf:hond97:52,,
-1996-97-0004,1996/97,Primeira fase,,1,1996-08-31,,Universidad,Olimpia de Tegucigalpa,1,2,,,,,,,RSSSF,rsssf:hond97:53,,
-1996-97-0005,1996/97,Primeira fase,,1,1996-08-31,,Victoria,Real España,2,1,,,,,,,RSSSF,rsssf:hond97:54,,
+1996-97-0001,1996/97,Primeira fase,,1,,,Independiente de Honduras,Marathón,0,1,,,,,,,RSSSF,rsssf:hond97:50,,data entre 31/08/1996 e 05/09/1996 (a página dá só o intervalo)
+1996-97-0002,1996/97,Primeira fase,,1,,,Real Maya,Platense de Puerto Cortés,0,2,,,,,,,RSSSF,rsssf:hond97:51,,data entre 31/08/1996 e 05/09/1996 (a página dá só o intervalo)
+1996-97-0003,1996/97,Primeira fase,,1,,,Vida,Motagua,2,1,,,,,,,RSSSF,rsssf:hond97:52,,data entre 31/08/1996 e 05/09/1996 (a página dá só o intervalo)
+1996-97-0004,1996/97,Primeira fase,,1,,,Universidad,Olimpia de Tegucigalpa,1,2,,,,,,,RSSSF,rsssf:hond97:53,,data entre 31/08/1996 e 05/09/1996 (a página dá só o intervalo)
+1996-97-0005,1996/97,Primeira fase,,1,,,Victoria,Real España,2,1,,,,,,,RSSSF,rsssf:hond97:54,,data entre 31/08/1996 e 05/09/1996 (a página dá só o intervalo)
 1996-97-0006,1996/97,Primeira fase,,2,,,Olimpia de Tegucigalpa,Real España,0,0,,,,,,,RSSSF,rsssf:hond97:57,,data entre 07/09/1996 e 08/09/1996 (a página dá só o intervalo)
 1996-97-0007,1996/97,Primeira fase,,2,,,Marathón,Universidad,4,0,,,,,,,RSSSF,rsssf:hond97:58,,data entre 07/09/1996 e 08/09/1996 (a página dá só o intervalo)
 1996-97-0008,1996/97,Primeira fase,,2,,,Victoria,Independiente de Honduras,1,0,,,,,,,RSSSF,rsssf:hond97:59,,data entre 07/09/1996 e 08/09/1996 (a página dá só o intervalo)
@@ -24,20 +24,20 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1996-97-0023,1996/97,Primeira fase,,5,1996-09-29,,Platense de Puerto Cortés,Real España,2,1,,,,,,,RSSSF,rsssf:hond97:80,,
 1996-97-0024,1996/97,Primeira fase,,5,1996-09-29,,Motagua,Real Maya,1,2,,,,,,,RSSSF,rsssf:hond97:81,,
 1996-97-0025,1996/97,Primeira fase,,5,1996-09-29,,Universidad,Independiente de Honduras,1,1,,,,,,,RSSSF,rsssf:hond97:82,,
-1996-97-0026,1996/97,Primeira fase,,6,,,Real España,Universidad,2,1,,,,,,,RSSSF,rsssf:hond97:85,,data entre 05/10/1996 e 06/10/1996 (a página dá só o intervalo)
-1996-97-0027,1996/97,Primeira fase,,6,,,Vida,Victoria,0,1,,,,,,,RSSSF,rsssf:hond97:86,,data entre 05/10/1996 e 06/10/1996 (a página dá só o intervalo)
-1996-97-0028,1996/97,Primeira fase,,6,,,Olimpia de Tegucigalpa,Motagua,0,0,,,,,,,RSSSF,rsssf:hond97:87,,data entre 05/10/1996 e 06/10/1996 (a página dá só o intervalo)
-1996-97-0029,1996/97,Primeira fase,,6,,,Real Maya,Marathón,1,1,,,,,,,RSSSF,rsssf:hond97:88,,data entre 05/10/1996 e 06/10/1996 (a página dá só o intervalo)
-1996-97-0030,1996/97,Primeira fase,,6,,,Independiente de Honduras,Platense de Puerto Cortés,0,0,,,,,,,RSSSF,rsssf:hond97:89,,data entre 05/10/1996 e 06/10/1996 (a página dá só o intervalo)
-1996-97-0031,1996/97,Primeira fase,,7,,,Marathón,Olimpia de Tegucigalpa,1,2,,,,,,,RSSSF,rsssf:hond97:92,,data entre 12/10/1996 e 13/10/1996 (a página dá só o intervalo)
-1996-97-0032,1996/97,Primeira fase,,7,,,Independiente de Honduras,Real Maya,2,0,,,,,,,RSSSF,rsssf:hond97:93,,data entre 12/10/1996 e 13/10/1996 (a página dá só o intervalo)
-1996-97-0033,1996/97,Primeira fase,,7,,,Platense de Puerto Cortés,Vida,1,1,,,,,,,RSSSF,rsssf:hond97:94,,data entre 12/10/1996 e 13/10/1996 (a página dá só o intervalo)
-1996-97-0034,1996/97,Primeira fase,,7,,,Universidad,Victoria,1,1,,,,,,,RSSSF,rsssf:hond97:95,,data entre 12/10/1996 e 13/10/1996 (a página dá só o intervalo)
-1996-97-0035,1996/97,Primeira fase,,7,,,Motagua,Real España,0,1,,,,,,,RSSSF,rsssf:hond97:96,,data entre 12/10/1996 e 13/10/1996 (a página dá só o intervalo)
-1996-97-0036,1996/97,Primeira fase,,8,,,Victoria,Platense de Puerto Cortés,1,0,,,,,,,RSSSF,rsssf:hond97:99,,data entre 19/10/1996 e 20/10/1996 (a página dá só o intervalo)
-1996-97-0037,1996/97,Primeira fase,,8,,,Olimpia de Tegucigalpa,Real Maya,1,0,,,,,,,RSSSF,rsssf:hond97:100,,data entre 19/10/1996 e 20/10/1996 (a página dá só o intervalo)
-1996-97-0038,1996/97,Primeira fase,,8,,,Motagua,Universidad,1,0,,,,,,,RSSSF,rsssf:hond97:101,,data entre 19/10/1996 e 20/10/1996 (a página dá só o intervalo)
-1996-97-0039,1996/97,Primeira fase,,8,,,Vida,Marathón,1,1,,,,,,,RSSSF,rsssf:hond97:102,,data entre 19/10/1996 e 20/10/1996 (a página dá só o intervalo)
+1996-97-0026,1996/97,Primeira fase,,6,,,Real España,Universidad,2,1,,,,,,,RSSSF,rsssf:hond97:85,,data entre 05/10/1996 e 09/10/1996 (a página dá só o intervalo)
+1996-97-0027,1996/97,Primeira fase,,6,,,Vida,Victoria,0,1,,,,,,,RSSSF,rsssf:hond97:86,,data entre 05/10/1996 e 09/10/1996 (a página dá só o intervalo)
+1996-97-0028,1996/97,Primeira fase,,6,,,Olimpia de Tegucigalpa,Motagua,0,0,,,,,,,RSSSF,rsssf:hond97:87,,data entre 05/10/1996 e 09/10/1996 (a página dá só o intervalo)
+1996-97-0029,1996/97,Primeira fase,,6,,,Real Maya,Marathón,1,1,,,,,,,RSSSF,rsssf:hond97:88,,data entre 05/10/1996 e 09/10/1996 (a página dá só o intervalo)
+1996-97-0030,1996/97,Primeira fase,,6,,,Independiente de Honduras,Platense de Puerto Cortés,0,0,,,,,,,RSSSF,rsssf:hond97:89,,data entre 05/10/1996 e 09/10/1996 (a página dá só o intervalo)
+1996-97-0031,1996/97,Primeira fase,,7,,,Marathón,Olimpia de Tegucigalpa,1,2,,,,,,,RSSSF,rsssf:hond97:92,,data entre 12/10/1996 e 15/10/1996 (a página dá só o intervalo)
+1996-97-0032,1996/97,Primeira fase,,7,,,Independiente de Honduras,Real Maya,2,0,,,,,,,RSSSF,rsssf:hond97:93,,data entre 12/10/1996 e 15/10/1996 (a página dá só o intervalo)
+1996-97-0033,1996/97,Primeira fase,,7,,,Platense de Puerto Cortés,Vida,1,1,,,,,,,RSSSF,rsssf:hond97:94,,data entre 12/10/1996 e 15/10/1996 (a página dá só o intervalo)
+1996-97-0034,1996/97,Primeira fase,,7,,,Universidad,Victoria,1,1,,,,,,,RSSSF,rsssf:hond97:95,,data entre 12/10/1996 e 15/10/1996 (a página dá só o intervalo)
+1996-97-0035,1996/97,Primeira fase,,7,,,Motagua,Real España,0,1,,,,,,,RSSSF,rsssf:hond97:96,,data entre 12/10/1996 e 15/10/1996 (a página dá só o intervalo)
+1996-97-0036,1996/97,Primeira fase,,8,,,Victoria,Platense de Puerto Cortés,1,0,,,,,,,RSSSF,rsssf:hond97:99,,data entre 19/10/1996 e 21/10/1996 (a página dá só o intervalo)
+1996-97-0037,1996/97,Primeira fase,,8,,,Olimpia de Tegucigalpa,Real Maya,1,0,,,,,,,RSSSF,rsssf:hond97:100,,data entre 19/10/1996 e 21/10/1996 (a página dá só o intervalo)
+1996-97-0038,1996/97,Primeira fase,,8,,,Motagua,Universidad,1,0,,,,,,,RSSSF,rsssf:hond97:101,,data entre 19/10/1996 e 21/10/1996 (a página dá só o intervalo)
+1996-97-0039,1996/97,Primeira fase,,8,,,Vida,Marathón,1,1,,,,,,,RSSSF,rsssf:hond97:102,,data entre 19/10/1996 e 21/10/1996 (a página dá só o intervalo)
 1996-97-0040,1996/97,Primeira fase,,8,1996-11-03,,Real España,Independiente de Honduras,1,0,,,,,,,RSSSF,rsssf:hond97:103,,
 1996-97-0041,1996/97,Primeira fase,,9,,,Victoria,Real Maya,1,1,,,,,,,RSSSF,rsssf:hond97:106,,data entre 26/10/1996 e 27/10/1996 (a página dá só o intervalo)
 1996-97-0042,1996/97,Primeira fase,,9,,,Motagua,Independiente de Honduras,4,1,,,,,,,RSSSF,rsssf:hond97:107,,data entre 26/10/1996 e 27/10/1996 (a página dá só o intervalo)
@@ -89,11 +89,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1996-97-0088,1996/97,Primeira fase,,18,,,Victoria,Real Maya,1,0,,,,,,,RSSSF,rsssf:hond97:189,,data entre 11/01/1997 e 12/01/1997 (a página dá só o intervalo)
 1996-97-0089,1996/97,Primeira fase,,18,1997-01-15,,Independiente de Honduras,Motagua,0,1,,,,,,,RSSSF,rsssf:hond97:190,,
 1996-97-0090,1996/97,Primeira fase,,18,1997-01-15,,Universidad,Vida,0,0,,,,,,,RSSSF,rsssf:hond97:191,,
-1996-97-0091,1996/97,Primeira fase,,19,,,Real Maya,Platense de Puerto Cortés,0,1,,,,,,,RSSSF,rsssf:hond97:194,,data entre 02/02/1997 e 04/02/1997 (a página dá só o intervalo)
-1996-97-0092,1996/97,Primeira fase,,19,,,Vida,Motagua,0,2,,,,,,,RSSSF,rsssf:hond97:195,,data entre 02/02/1997 e 04/02/1997 (a página dá só o intervalo)
-1996-97-0093,1996/97,Primeira fase,,19,,,Marathón,Independiente de Honduras,3,0,,,,,,,RSSSF,rsssf:hond97:196,,data entre 02/02/1997 e 04/02/1997 (a página dá só o intervalo)
-1996-97-0094,1996/97,Primeira fase,,19,,,Universidad,Olimpia de Tegucigalpa,2,2,,,,,,,RSSSF,rsssf:hond97:197,,data entre 02/02/1997 e 04/02/1997 (a página dá só o intervalo)
-1996-97-0095,1996/97,Primeira fase,,19,,,Victoria,Real España,2,1,,,,,,,RSSSF,rsssf:hond97:198,,data entre 02/02/1997 e 04/02/1997 (a página dá só o intervalo)
+1996-97-0091,1996/97,Primeira fase,,19,,,Real Maya,Platense de Puerto Cortés,0,1,,,,,,,RSSSF,rsssf:hond97:194,,data entre 02/02/1997 e 05/02/1997 (a página dá só o intervalo)
+1996-97-0092,1996/97,Primeira fase,,19,,,Vida,Motagua,0,2,,,,,,,RSSSF,rsssf:hond97:195,,data entre 02/02/1997 e 05/02/1997 (a página dá só o intervalo)
+1996-97-0093,1996/97,Primeira fase,,19,,,Marathón,Independiente de Honduras,3,0,,,,,,,RSSSF,rsssf:hond97:196,,data entre 02/02/1997 e 05/02/1997 (a página dá só o intervalo)
+1996-97-0094,1996/97,Primeira fase,,19,,,Universidad,Olimpia de Tegucigalpa,2,2,,,,,,,RSSSF,rsssf:hond97:197,,data entre 02/02/1997 e 05/02/1997 (a página dá só o intervalo)
+1996-97-0095,1996/97,Primeira fase,,19,,,Victoria,Real España,2,1,,,,,,,RSSSF,rsssf:hond97:198,,data entre 02/02/1997 e 05/02/1997 (a página dá só o intervalo)
 1996-97-0096,1996/97,Primeira fase,,20,,,Marathón,Universidad,1,0,,,,,,,RSSSF,rsssf:hond97:201,,data entre 08/02/1997 e 09/02/1997 (a página dá só o intervalo)
 1996-97-0097,1996/97,Primeira fase,,20,,,Victoria,Independiente de Honduras,1,0,,,,,,,RSSSF,rsssf:hond97:202,,data entre 08/02/1997 e 09/02/1997 (a página dá só o intervalo)
 1996-97-0098,1996/97,Primeira fase,,20,,,Olimpia de Tegucigalpa,Real España,2,0,,,,,,,RSSSF,rsssf:hond97:203,,data entre 08/02/1997 e 09/02/1997 (a página dá só o intervalo)
@@ -407,11 +407,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-0013,1999,Primeira fase,,3,,,Real España,Motagua,1,0,,,,,,,RSSSF,rsssf:hond99:48,,data entre 22/01/1999 e 24/01/1999 (a página dá só o intervalo)
 1999-0014,1999,Primeira fase,,3,,,Victoria,Real Maya,2,1,,,,,,,RSSSF,rsssf:hond99:49,,data entre 22/01/1999 e 24/01/1999 (a página dá só o intervalo)
 1999-0015,1999,Primeira fase,,3,,,Broncos,Universidad,0,2,,,,,,,RSSSF,rsssf:hond99:50,,data entre 22/01/1999 e 24/01/1999 (a página dá só o intervalo)
-1999-0016,1999,Primeira fase,,4,1999-01-30,,Real España,Victoria,3,1,,,,,,,RSSSF,rsssf:hond99:53,,
-1999-0017,1999,Primeira fase,,4,1999-01-30,,Broncos,Olimpia de Tegucigalpa,2,0,,,,,,,RSSSF,rsssf:hond99:54,,
-1999-0018,1999,Primeira fase,,4,1999-01-30,,Universidad,Vida,4,1,,,,,,,RSSSF,rsssf:hond99:55,,
-1999-0019,1999,Primeira fase,,4,1999-01-30,,Marathón,Real Maya,0,0,,,,,,,RSSSF,rsssf:hond99:56,,
-1999-0020,1999,Primeira fase,,4,1999-01-30,,Motagua,Platense de Puerto Cortés,4,1,,,,,,,RSSSF,rsssf:hond99:57,,
+1999-0016,1999,Primeira fase,,4,,,Real España,Victoria,3,1,,,,,,,RSSSF,rsssf:hond99:53,,data entre 30/01/1999 e 03/02/1999 (a página dá só o intervalo)
+1999-0017,1999,Primeira fase,,4,,,Broncos,Olimpia de Tegucigalpa,2,0,,,,,,,RSSSF,rsssf:hond99:54,,data entre 30/01/1999 e 03/02/1999 (a página dá só o intervalo)
+1999-0018,1999,Primeira fase,,4,,,Universidad,Vida,4,1,,,,,,,RSSSF,rsssf:hond99:55,,data entre 30/01/1999 e 03/02/1999 (a página dá só o intervalo)
+1999-0019,1999,Primeira fase,,4,,,Marathón,Real Maya,0,0,,,,,,,RSSSF,rsssf:hond99:56,,data entre 30/01/1999 e 03/02/1999 (a página dá só o intervalo)
+1999-0020,1999,Primeira fase,,4,,,Motagua,Platense de Puerto Cortés,4,1,,,,,,,RSSSF,rsssf:hond99:57,,data entre 30/01/1999 e 03/02/1999 (a página dá só o intervalo)
 1999-0021,1999,Primeira fase,,5,,,Olimpia de Tegucigalpa,Universidad,2,1,,,,,,,RSSSF,rsssf:hond99:60,,data entre 06/02/1999 e 07/02/1999 (a página dá só o intervalo)
 1999-0022,1999,Primeira fase,,5,,,Real Maya,Real España,0,0,,,,,,,RSSSF,rsssf:hond99:61,,data entre 06/02/1999 e 07/02/1999 (a página dá só o intervalo)
 1999-0023,1999,Primeira fase,,5,,,Marathón,Broncos,1,1,,,,,,,RSSSF,rsssf:hond99:62,,data entre 06/02/1999 e 07/02/1999 (a página dá só o intervalo)
@@ -452,11 +452,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-0058,1999,Primeira fase,,12,,,Vida,Platense de Puerto Cortés,3,1,,,,,,,RSSSF,rsssf:hond99:111,,data entre 27/03/1999 e 31/03/1999 (a página dá só o intervalo)
 1999-0059,1999,Primeira fase,,12,,,Universidad,Broncos,1,1,,,,,,,RSSSF,rsssf:hond99:112,,data entre 27/03/1999 e 31/03/1999 (a página dá só o intervalo)
 1999-0060,1999,Primeira fase,,12,1999-05-16,,Motagua,Real España,0,0,,,,,,,RSSSF,rsssf:hond99:114,,
-1999-0061,1999,Primeira fase,,13,1999-03-31,,Real Maya,Marathón,1,1,,,,,,,RSSSF,rsssf:hond99:117,,
-1999-0062,1999,Primeira fase,,13,1999-03-31,,Victoria,Real España,2,4,,,,,,,RSSSF,rsssf:hond99:118,,
-1999-0063,1999,Primeira fase,,13,1999-03-31,,Vida,Universidad,2,0,,,,,,,RSSSF,rsssf:hond99:119,,
-1999-0064,1999,Primeira fase,,13,1999-03-31,,Olimpia de Tegucigalpa,Broncos,4,0,,,,,,,RSSSF,rsssf:hond99:120,,
-1999-0065,1999,Primeira fase,,13,1999-03-31,,Platense de Puerto Cortés,Motagua,2,1,,,,,,,RSSSF,rsssf:hond99:121,,
+1999-0061,1999,Primeira fase,,13,,,Real Maya,Marathón,1,1,,,,,,,RSSSF,rsssf:hond99:117,,data entre 31/03/1999 e 07/04/1999 (a página dá só o intervalo)
+1999-0062,1999,Primeira fase,,13,,,Victoria,Real España,2,4,,,,,,,RSSSF,rsssf:hond99:118,,data entre 31/03/1999 e 07/04/1999 (a página dá só o intervalo)
+1999-0063,1999,Primeira fase,,13,,,Vida,Universidad,2,0,,,,,,,RSSSF,rsssf:hond99:119,,data entre 31/03/1999 e 07/04/1999 (a página dá só o intervalo)
+1999-0064,1999,Primeira fase,,13,,,Olimpia de Tegucigalpa,Broncos,4,0,,,,,,,RSSSF,rsssf:hond99:120,,data entre 31/03/1999 e 07/04/1999 (a página dá só o intervalo)
+1999-0065,1999,Primeira fase,,13,,,Platense de Puerto Cortés,Motagua,2,1,,,,,,,RSSSF,rsssf:hond99:121,,data entre 31/03/1999 e 07/04/1999 (a página dá só o intervalo)
 1999-0066,1999,Primeira fase,,14,,,Real España,Real Maya,3,2,,,,,,,RSSSF,rsssf:hond99:124,,data entre 10/04/1999 e 14/04/1999 (a página dá só o intervalo)
 1999-0067,1999,Primeira fase,,14,,,Victoria,Platense de Puerto Cortés,3,0,,,,,,,RSSSF,rsssf:hond99:125,,data entre 10/04/1999 e 14/04/1999 (a página dá só o intervalo)
 1999-0068,1999,Primeira fase,,14,,,Broncos,Marathón,0,0,,,,,,,RSSSF,rsssf:hond99:126,,data entre 10/04/1999 e 14/04/1999 (a página dá só o intervalo)
@@ -1721,7 +1721,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-apertura-0070,2005 Apertura,Primeira fase,,15,2005-11-06,,Olimpia de Tegucigalpa,Motagua,1,0,,,,,,,RSSSF,rsssf:hond06:160,,
 2005-apertura-0071,2005 Apertura,Primeira fase,,14,2005-11-09,,Vida,Municipal Valencia,0,1,,,,,,,RSSSF,rsssf:hond06:164,,
 2005-apertura-0072,2005 Apertura,Primeira fase,,14,2005-11-09,,Marathón,Platense de Puerto Cortés,2,2,,,,,,,RSSSF,rsssf:hond06:165,,
-2005-apertura-0073,2005 Apertura,Primeira fase,,14,2005-11-09,,Universidad,Hispano,1,0,,,,,,,RSSSF,rsssf:hond06:167,,Oscar García was hit by a stone from the crowd]
+2005-apertura-0073,2005 Apertura,Primeira fase,,14,2005-11-09,,Universidad,Hispano,1,0,,,,,,,RSSSF,rsssf:hond06:167,,
 2005-apertura-0074,2005 Apertura,Primeira fase,,14,2005-11-09,,Motagua,Victoria,0,2,,,,,,,RSSSF,rsssf:hond06:168,,
 2005-apertura-0075,2005 Apertura,Primeira fase,,14,2005-11-10,,Real España,Olimpia de Tegucigalpa,0,2,,,,,,,RSSSF,rsssf:hond06:170,,remaining 32'; jogo repetido (o primeiro foi suspenso)
 2005-apertura-0076,2005 Apertura,Primeira fase,,16,2005-11-12,,Universidad,Platense de Puerto Cortés,1,2,,,,,,,RSSSF,rsssf:hond06:174,,
@@ -1964,8 +1964,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-clausura-0025,2007 Clausura,Primeira fase,,5,2007-02-03,15:30,Motagua,Real España,0,1,,,,Nacional Tiburcio Carias Andino,,,RSSSF,rsssf:hond07:295 espn:213280,,
 2007-clausura-0026,2007 Clausura,Primeira fase,,6,2007-02-10,19:30,Vida,Platense de Puerto Cortés,1,0,,,,Nilmo Edwards,,,RSSSF,rsssf:hond07:299 espn:213582,,
 2007-clausura-0027,2007 Clausura,Primeira fase,,6,2007-02-10,19:30,Real España,Marathón,1,0,,,,Francisco Morazan,,,RSSSF,rsssf:hond07:300 espn:213581,,
-2007-clausura-0028,2007 Clausura,Primeira fase,,6,2007-02-11,14:00,Atlético Olanchano,Olimpia de Tegucigalpa,,,,,n/p,Ruben Guifarro,,,RSSSF,rsssf:hond07:302 espn:213585,,annulled; originally 2-0 but
-2007-clausura-0029,2007 Clausura,Primeira fase,,6,2007-02-11,15:00,Hispano,Victoria,2,1,,,,,,,RSSSF,rsssf:hond07:303 espn:213586,,Olanchano fielded ineligible player]
+2007-clausura-0028,2007 Clausura,Primeira fase,,6,2007-02-11,14:00,Atlético Olanchano,Olimpia de Tegucigalpa,,,,,n/p,Ruben Guifarro,,,RSSSF,rsssf:hond07:302 espn:213585,,annulled; originally 2-0 but Olanchano fielded ineligible player
+2007-clausura-0029,2007 Clausura,Primeira fase,,6,2007-02-11,15:00,Hispano,Victoria,2,1,,,,,,,RSSSF,rsssf:hond07:303 espn:213586,,
 2007-clausura-0030,2007 Clausura,Primeira fase,,6,2007-02-11,15:30,Motagua,Universidad,1,0,,,,Nacional Tiburcio Carias Andino,,,RSSSF,rsssf:hond07:304 espn:213587,,
 2007-clausura-0031,2007 Clausura,Primeira fase,,6,2007-04-04,,Atlético Olanchano,Olimpia de Tegucigalpa,0,2,,,awd,,,,RSSSF,rsssf:hond07:306,,"decidido fora de campo; replay, behind closed doors; awarded 0-2, Olanchano dns"
 2007-clausura-0032,2007 Clausura,Primeira fase,,7,2007-02-17,15:00,Universidad,Atlético Olanchano,0,0,,,,Roberto Martinez Avila,,,RSSSF,rsssf:hond07:310 espn:214069,,
@@ -2036,7 +2036,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-clausura-0097,2007 Clausura,Final,,,2007-05-20,,Real España,Marathón,3,1,,,,,,,RSSSF,rsssf:hond07:454,,
 2007-apertura-0001,2007 Apertura,Primeira fase,,1,2007-08-11,19:30,Marathón,Deportes Savio,2,2,,,,Estadio Olimpico,,,RSSSF,rsssf:hond08:32 espn:224711,,
 2007-apertura-0002,2007 Apertura,Primeira fase,,1,2007-08-11,,Hispano,Real España,0,1,,,,,,,RSSSF,rsssf:hond08:33,,
-2007-apertura-0003,2007 Apertura,Primeira fase,,1,2007-08-12,16:00,Motagua,Atlético Olanchano,2,0,,,,Nacional Tiburcio Carias Andino,,,RSSSF,rsssf:hond08:36 espn:224714,,waterlogged pitch]
+2007-apertura-0003,2007 Apertura,Primeira fase,,1,2007-08-12,16:00,Motagua,Atlético Olanchano,2,0,,,,Nacional Tiburcio Carias Andino,,,RSSSF,rsssf:hond08:36 espn:224714,,
 2007-apertura-0004,2007 Apertura,Primeira fase,,1,2007-08-12,16:00,Platense de Puerto Cortés,Victoria,0,0,,,,Excelsior,,,RSSSF,rsssf:hond08:37 espn:224715,,
 2007-apertura-0005,2007 Apertura,Primeira fase,,1,2007-08-13,12:00,Vida,Olimpia de Tegucigalpa,1,1,,,,Nilmo Edwards,,,RSSSF,rsssf:hond08:39 espn:224712,,remaining 25'; jogo repetido (o primeiro foi suspenso)
 2007-apertura-0006,2007 Apertura,Primeira fase,,2,2007-08-18,19:30,Marathón,Platense de Puerto Cortés,1,0,,,,Estadio Olimpico,,,RSSSF,rsssf:hond08:43 espn:225275,,
@@ -2228,8 +2228,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-clausura-0096,2008 Clausura,Final,,,2008-05-24,19:00,Olimpia de Tegucigalpa,Marathón,1,0,,,,Nacional Tiburcio Carias Andino,,,RSSSF,rsssf:hond08:447 espn:241477,,
 2008-apertura-0001,2008 Apertura,Primeira fase,,1,2008-07-26,19:30,Victoria,Motagua,0,4,,,,Nilmo Edwards,,,RSSSF,rsssf:hond09:36 espn:251922,,
 2008-apertura-0002,2008 Apertura,Primeira fase,,1,2008-07-26,19:30,Marathón,Platense de Puerto Cortés,2,1,,,,Estadio Olimpico,,,RSSSF,rsssf:hond09:37 espn:251921,,
-2008-apertura-0003,2008 Apertura,Primeira fase,,1,2008-07-27,15:00,Deportes Savio,Real España,1,1,,,,,,,RSSSF,rsssf:hond09:39 espn:251924,,3 points awarded to España due
-2008-apertura-0004,2008 Apertura,Primeira fase,,1,2008-07-27,14:00,Real Juventud,Vida,0,1,,,,,,,RSSSF,rsssf:hond09:40 espn:251923,,to ineligible player Savio]
+2008-apertura-0003,2008 Apertura,Primeira fase,,1,2008-07-27,15:00,Deportes Savio,Real España,1,1,,,,,,,RSSSF,rsssf:hond09:39 espn:251924,,3 points awarded to España due to ineligible player Savio
+2008-apertura-0004,2008 Apertura,Primeira fase,,1,2008-07-27,14:00,Real Juventud,Vida,0,1,,,,,,,RSSSF,rsssf:hond09:40 espn:251923,,
 2008-apertura-0005,2008 Apertura,Primeira fase,,1,2008-07-27,15:00,Olimpia de Tegucigalpa,Hispano,0,0,,,,Nacional Tiburcio Carias Andino,,,RSSSF,rsssf:hond09:41 espn:251925,,
 2008-apertura-0006,2008 Apertura,Primeira fase,,2,2008-07-30,19:00,Deportes Savio,Olimpia de Tegucigalpa,0,1,,,,,,,RSSSF,rsssf:hond09:45 espn:251927,,
 2008-apertura-0007,2008 Apertura,Primeira fase,,2,2008-07-30,18:00,Platense de Puerto Cortés,Victoria,2,1,,,,Excelsior,,,RSSSF,rsssf:hond09:46 espn:251926,,
@@ -2525,8 +2525,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-clausura-0009,2010 Clausura,Primeira fase,,2,2010-02-03,19:30,Real España,Platense de Puerto Cortés,3,1,,,,Francisco Morazan,,,RSSSF,rsssf:hond2010:278 espn:287471,,
 2010-clausura-0010,2010 Clausura,Primeira fase,,2,2010-02-03,18:30,Motagua,Real Juventud,3,1,,,,Nacional Tiburcio Carias Andino,,,RSSSF,rsssf:hond2010:279 espn:287470,,
 2010-clausura-0011,2010 Clausura,Primeira fase,,3,2010-02-06,19:30,Platense de Puerto Cortés,Vida,1,1,,,,Excelsior,,,RSSSF,rsssf:hond2010:283 espn:287476,,
-2010-clausura-0012,2010 Clausura,Primeira fase,,3,2010-02-06,19:00,Victoria,Hispano,1,2,,,,Nilmo Edwards,,,RSSSF,rsssf:hond2010:284 espn:287474,,abandoned at 1-2 in 70' due to
-2010-clausura-0013,2010 Clausura,Primeira fase,,3,2010-02-06,19:30,Marathón,Motagua,3,4,,,,Estadio Olímpico Metropolitano,San Pedro Sula,,RSSSF,rsssf:hond2010:285 espn:287475,,attack on linesman; result stood]
+2010-clausura-0012,2010 Clausura,Primeira fase,,3,2010-02-06,19:00,Victoria,Hispano,1,2,,,,Nilmo Edwards,,,RSSSF,rsssf:hond2010:284 espn:287474,,abandoned at 1-2 in 70' due to attack on linesman; result stood
+2010-clausura-0013,2010 Clausura,Primeira fase,,3,2010-02-06,19:30,Marathón,Motagua,3,4,,,,Estadio Olímpico Metropolitano,San Pedro Sula,,RSSSF,rsssf:hond2010:285 espn:287475,,
 2010-clausura-0014,2010 Clausura,Primeira fase,,3,2010-02-07,15:00,Real Juventud,Deportes Savio,3,2,,,,,,,RSSSF,rsssf:hond2010:287 espn:287477,,
 2010-clausura-0015,2010 Clausura,Primeira fase,,3,2010-02-07,15:30,Olimpia de Tegucigalpa,Real España,2,0,,,,Nacional Tiburcio Carias Andino,,,RSSSF,rsssf:hond2010:288 espn:287478,,
 2010-clausura-0016,2010 Clausura,Primeira fase,,4,2010-02-13,19:30,Real España,Vida,1,2,,,,Francisco Morazan,,,RSSSF,rsssf:hond2010:292 espn:287479,,
@@ -3825,8 +3825,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-apertura-0013,2018 Apertura,Primeira fase,,3,2018-08-12,16:00,Motagua,Real España,1,0,,,,Estadio José de la Paz Herrera Uclés,Estadio Nacional Chelato Uclés,,RSSSF,rsssf:hond2019:66 espn:520930,,
 2018-apertura-0014,2018 Apertura,Primeira fase,,3,2018-08-12,16:00,Platense de Puerto Cortés,Lobos UPNFM,0,0,,,,Estadio Excelsior,Estadio Nacional Chelato Uclés,,RSSSF,rsssf:hond2019:67 espn:520931,,
 2018-apertura-0015,2018 Apertura,Primeira fase,,3,2018-08-12,15:00,Real de Minas,Vida,0,2,,,,Estadio El Birichiche,,,RSSSF,rsssf:hond2019:68 espn:520932,,
-2018-apertura-0016,2018 Apertura,Primeira fase,,4,2018-08-15,19:00,Juticalpa,Marathón,0,3,,,awd,Estadio Juan Ramón Brevé Vargas,Juticalpa,,RSSSF,rsssf:hond2019:71 espn:520929,,"decidido fora de campo; awarded 0-3; originally 1-1, Juticalpa"
-2018-apertura-0017,2018 Apertura,Primeira fase,,4,2018-08-15,19:00,Olimpia de Tegucigalpa,Lobos UPNFM,1,0,,,,Estadio José de la Paz Herrera Uclés,Estadio Nacional Chelato Uclés,,RSSSF,rsssf:hond2019:72 espn:520928,,fielded suspended player]
+2018-apertura-0016,2018 Apertura,Primeira fase,,4,2018-08-15,19:00,Juticalpa,Marathón,0,3,,,awd,Estadio Juan Ramón Brevé Vargas,Juticalpa,,RSSSF,rsssf:hond2019:71 espn:520929,,"decidido fora de campo; awarded 0-3; originally 1-1, Juticalpa fielded suspended player"
+2018-apertura-0017,2018 Apertura,Primeira fase,,4,2018-08-15,19:00,Olimpia de Tegucigalpa,Lobos UPNFM,1,0,,,,Estadio José de la Paz Herrera Uclés,Estadio Nacional Chelato Uclés,,RSSSF,rsssf:hond2019:72 espn:520928,,
 2018-apertura-0018,2018 Apertura,Primeira fase,,4,2018-08-15,19:15,Platense de Puerto Cortés,Real de Minas,4,1,,,,Estadio Excelsior,Estadio Nacional Chelato Uclés,,RSSSF,rsssf:hond2019:73 espn:520925,,
 2018-apertura-0019,2018 Apertura,Primeira fase,,4,2018-08-15,19:00,Real España,Honduras Progreso,3,2,,,,Estadio Francisco Morazán,San Pedro Sula,,RSSSF,rsssf:hond2019:74 espn:520927,,
 2018-apertura-0020,2018 Apertura,Primeira fase,,4,2018-08-15,19:00,Vida,Motagua,1,2,,,,Estadio Municipal Ceibeño Nilmo Edwards,La Ceiba,,RSSSF,rsssf:hond2019:75 espn:520926,,
@@ -5108,7 +5108,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2025-clausura-0066,2025 Clausura,Primeira fase,,14,2025-04-06,15:00,Génesis,Olancho FC,3,3,,,,Estadio Municipal Carlos Miranda,Comayagua,,RSSSF,rsssf:hond2025:402 espn:729646,,
 2025-clausura-0067,2025 Clausura,Primeira fase,,14,2025-04-06,17:15,Marathón,Real España,1,0,,,,Estadio Olímpico Metropolitano,San Pedro Sula,,RSSSF,rsssf:hond2025:403 espn:729647,,
 2025-clausura-0068,2025 Clausura,Primeira fase,,14,2025-04-06,19:30,Olimpia de Tegucigalpa,Real Sociedad de Tocoa,1,1,,,,Estadio José de la Paz Herrera Uclés,Estadio Nacional Chelato Uclés,,RSSSF,rsssf:hond2025:404 espn:729649,,
-2025-clausura-0069,2025 Clausura,Primeira fase,,14,2025-04-07,19:15,Lobos UPNFM,Motagua,2,1,,,,Estadio Emilio Williams Agasse,Choluteca,,RSSSF,rsssf:hond2025:407 espn:729648,,problems]
+2025-clausura-0069,2025 Clausura,Primeira fase,,14,2025-04-07,19:15,Lobos UPNFM,Motagua,2,1,,,,Estadio Emilio Williams Agasse,Choluteca,,RSSSF,rsssf:hond2025:407 espn:729648,,
 2025-clausura-0070,2025 Clausura,Primeira fase,,14,2025-04-08,10:00,Juticalpa,Victoria,1,2,,,,Estadio Óscar Peralta,San Francisco de la Paz,,RSSSF,rsssf:hond2025:409 espn:729645,,remaining 20'; jogo repetido (o primeiro foi suspenso)
 2025-clausura-0071,2025 Clausura,Primeira fase,,15,2025-04-11,19:00,Victoria,Olimpia de Tegucigalpa,1,1,,,,Estadio Francisco Morazán,San Pedro Sula,,RSSSF,rsssf:hond2025:413 espn:729654,,
 2025-clausura-0072,2025 Clausura,Primeira fase,,15,2025-04-12,17:15,Olancho FC,Marathón,0,1,,,,Marcelo Tinoco,Danlí,,RSSSF,rsssf:hond2025:415 espn:729652,,

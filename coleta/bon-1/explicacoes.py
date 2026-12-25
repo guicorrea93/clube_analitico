@@ -92,7 +92,9 @@ EXPLICACOES: dict[str, list[str]] = {
     "1960/61": ["a 1ª liga da B.V.B. atual (fundada em 31/05/1960 por oito clubes; a lista: \"its first league competition "
                 "finished in 1961\"); as federações de mesmo nome de 1933-37 e 1954 não deixaram dados"],
     "1967/68": ["só a ordem dos quatro primeiros (\"Top Final Table\", sem números): " + _ANTILHAS + " (aruba67); os outros "
-                "três (Flamingo, Vespo e Uruguay) caíram para a nova B-Klasse e ficam fora da classificação"],
+                "três (Flamingo, Vespo e Uruguay) caíram para a nova B-Klasse (\"the other 3 participants (Flamingo, Vespo, "
+                "Uruguay) were relegated to the new B-Klasse\") e entram no fim da classificação, sem posição conhecida entre "
+                "eles, como rebaixados"],
     "1968/69": [_ANTILHAS_M + " (aruba68): os quatro clubes do Hoofdklasse em três turnos (18 jogos); S.U.N.T. x Vitesse foi "
                 "abandonado com 1-1 (\"due to darkness\") e o 1-1 seguinte é o jogo de novo ou a homologação do placar (a página "
                 "não sabe: \"replay or homologation abandoned match?\"), como a tabela conta; o A-Klasse, de baixo, fica fora"],
@@ -106,7 +108,8 @@ EXPLICACOES: dict[str, list[str]] = {
              "a classificação são o campeão e o vice da lista"],
     "1977": [_ANTILHAS_M + " (nedant77): a tabela de 7 de outubro, os dois jogos que faltavam e a tabela final da fase "
              "regular (sem os gols); os três primeiros jogaram três triangulares pelo título: os dois primeiros só com empates "
-             "(o \"Real Rincon drw Juventus\" de 20/11, sem placar, fica fora); o 3º, com prorrogação e pênaltis previstos "
+             "(o \"Real Rincon drw Juventus\" do 2º, sem placar, entra como empate sem gols conhecidos e sem data: a "
+             "página dá \"[Nov 20?]\"); o 3º, com prorrogação e pênaltis previstos "
              "para os empates, foi ganho pelo Juventus (duas vitórias); a classificação é a tabela do 3º triangular e, depois, a da fase regular"],
     "1983": [_ANTILHAS_M + " (nedant83): só uma tabela de 5 de outubro (2 a 4 jogos por clube, turno único) e a final "
              "(Uruguay 2-0 e 3-0 Estrellas); a classificação é o campeão e o vice e, depois, a ordem dessa tabela"],

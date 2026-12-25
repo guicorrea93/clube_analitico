@@ -183,8 +183,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-99-0018,1998/99,Primeira fase,,3,1998-11-02,,Montego Bay United,Legend,1,0,,,,,,,RSSSF,rsssf:jam99:61,,
 1998-99-0019,1998/99,Primeira fase,,4,1998-11-04,,Montego Bay United,Tivoli Gardens,3,1,,,,,,,RSSSF,rsssf:jam99:64,,
 1998-99-0020,1998/99,Primeira fase,,4,1998-11-04,,Waterhouse,Arnett Gardens,2,1,,,,,,,RSSSF,rsssf:jam99:65,,
-1998-99-0021,1998/99,Primeira fase,,4,1998-11-04,,White Horses,Wadadah,,,,,wo,,,,RSSSF,rsssf:jam99:66,,W.O.: vitória do Wadadah (a tabela conta a vitória sem gols); originally 1-0 but awarded to Wadadah due
-1998-99-0022,1998/99,Primeira fase,,4,1998-11-04,,Hazard United,Legend,2,1,,,,,,,RSSSF,rsssf:jam99:67,,to ineligible player White Horses]
+1998-99-0021,1998/99,Primeira fase,,4,1998-11-04,,White Horses,Wadadah,,,,,awd,,,,RSSSF,rsssf:jam99:66,,originally 1-0 but awarded to Wadadah due to ineligible player White Horses
+1998-99-0022,1998/99,Primeira fase,,4,1998-11-04,,Hazard United,Legend,2,1,,,,,,,RSSSF,rsssf:jam99:67,,
 1998-99-0023,1998/99,Primeira fase,,4,1998-11-04,,Harbour View,Jamaica Defence Force,2,1,,,,,,,RSSSF,rsssf:jam99:68,,
 1998-99-0024,1998/99,Primeira fase,,4,1998-11-04,,Constant Spring,Olympic Gardens,0,2,,,,,,,RSSSF,rsssf:jam99:69,,
 1998-99-0025,1998/99,Primeira fase,,5,1998-11-08,,Waterhouse,White Horses,1,0,,,,,,,RSSSF,rsssf:jam99:72,,
@@ -220,8 +220,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-99-0055,1998/99,Primeira fase,,10,1998-12-06,,Wadadah,Legend,0,1,,,,,,,RSSSF,rsssf:jam99:116,,
 1998-99-0056,1998/99,Primeira fase,,10,1998-12-06,,Arnett Gardens,Tivoli Gardens,0,0,,,,,,,RSSSF,rsssf:jam99:117,,
 1998-99-0057,1998/99,Primeira fase,,10,1998-12-06,,Waterhouse,Olympic Gardens,1,0,,,,,,,RSSSF,rsssf:jam99:118,,
-1998-99-0058,1998/99,Primeira fase,,10,1998-12-06,,White Horses,Jamaica Defence Force,,,,,wo,,,,RSSSF,rsssf:jam99:119,,W.O.: vitória do Jamaica Defence Force (a tabela conta a vitória sem gols); originally 4-1 but awarded to JDF due to
-1998-99-0059,1998/99,Primeira fase,,10,1998-12-06,,Hazard United,Montego Bay United,2,1,,,,,,,RSSSF,rsssf:jam99:120,,ineligible player White Horses]
+1998-99-0058,1998/99,Primeira fase,,10,1998-12-06,,White Horses,Jamaica Defence Force,,,,,awd,,,,RSSSF,rsssf:jam99:119,,originally 4-1 but awarded to JDF due to ineligible player White Horses
+1998-99-0059,1998/99,Primeira fase,,10,1998-12-06,,Hazard United,Montego Bay United,2,1,,,,,,,RSSSF,rsssf:jam99:120,,
 1998-99-0060,1998/99,Primeira fase,,10,1998-12-09,,Constant Spring,Harbour View,2,2,,,,,,,RSSSF,rsssf:jam99:121,,
 1998-99-0061,1998/99,Primeira fase,,11,1998-12-13,,Waterhouse,Montego Bay United,0,0,,,,,,,RSSSF,rsssf:jam99:124,,
 1998-99-0062,1998/99,Primeira fase,,11,1998-12-13,,Tivoli Gardens,White Horses,3,1,,,,,,,RSSSF,rsssf:jam99:125,,
@@ -319,8 +319,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-00-0024,1999/00,Primeira fase,,5,,,Olympic Gardens,Wadadah,2,2,,,,,,,RSSSF,rsssf:jam00:70,,
 1999-00-0025,1999/00,Primeira fase,,5,,,Galaxy United,Waterhouse,0,0,,,,,,,RSSSF,rsssf:jam00:71,,
 1999-00-0026,1999/00,Primeira fase,,6,1999-10-13,,Montego Bay United,Wadadah,2,1,,,,,,,RSSSF,rsssf:jam00:74,,
-1999-00-0027,1999/00,Primeira fase,,6,1999-10-13,,Jamaica Defence Force,Reno,0,2,,,awd,,,,RSSSF,rsssf:jam00:75,,decidido fora de campo; awarded 0-2; both teams showed up at the
-1999-00-0028,1999/00,Primeira fase,,6,1999-10-13,,Harbour View,Galaxy United,2,0,,,,,,,RSSSF,rsssf:jam00:76,,other's ground]
+1999-00-0027,1999/00,Primeira fase,,6,1999-10-13,,Jamaica Defence Force,Reno,0,2,,,awd,,,,RSSSF,rsssf:jam00:75,,decidido fora de campo; awarded 0-2; both teams showed up at the other's ground
+1999-00-0028,1999/00,Primeira fase,,6,1999-10-13,,Harbour View,Galaxy United,2,0,,,,,,,RSSSF,rsssf:jam00:76,,
 1999-00-0029,1999/00,Primeira fase,,6,1999-10-13,,Waterhouse,Arnett Gardens,1,1,,,,,,,RSSSF,rsssf:jam00:77,,
 1999-00-0030,1999/00,Primeira fase,,6,1999-10-13,,Tivoli Gardens,Olympic Gardens,1,1,,,,,,,RSSSF,rsssf:jam00:78,,
 1999-00-0031,1999/00,Primeira fase,,7,1999-10-17,,Tivoli Gardens,Montego Bay United,5,2,,,,,,,RSSSF,rsssf:jam00:81,,
@@ -589,11 +589,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-02-0018,2001/02,Primeira fase,,4,2001-10-28,,Wadadah,Tivoli Gardens,1,1,,,,,,,RSSSF,rsssf:jam02:59,,
 2001-02-0019,2001/02,Primeira fase,,4,2001-10-28,,Portmore United,Village United,1,0,,,,,,,RSSSF,rsssf:jam02:60,,
 2001-02-0020,2001/02,Primeira fase,,4,2001-10-28,,Duhaney Park,Reno,0,1,,,,,,,RSSSF,rsssf:jam02:61,,
-2001-02-0021,2001/02,Primeira fase,,5,2001-11-04,,Portmore United,Harbour View,1,0,,,,,,,RSSSF,rsssf:jam02:64,,
-2001-02-0022,2001/02,Primeira fase,,5,2001-11-04,,Reno,Wadadah,1,1,,,,,,,RSSSF,rsssf:jam02:65,,
-2001-02-0023,2001/02,Primeira fase,,5,2001-11-04,,Arnett Gardens,Waterhouse,2,0,,,,,,,RSSSF,rsssf:jam02:66,,
-2001-02-0024,2001/02,Primeira fase,,5,2001-11-04,,Village United,Constant Spring,0,1,,,,,,,RSSSF,rsssf:jam02:67,,
-2001-02-0025,2001/02,Primeira fase,,5,2001-11-04,,Duhaney Park,Tivoli Gardens,0,0,,,,,,,RSSSF,rsssf:jam02:68,,
+2001-02-0021,2001/02,Primeira fase,,5,,,Portmore United,Harbour View,1,0,,,,,,,RSSSF,rsssf:jam02:64,,data entre 13/11/2001 e 14/11/2001 (a página dá só o intervalo); rodada adiada de 04/11/2001 por causa do furacão Michelle
+2001-02-0022,2001/02,Primeira fase,,5,,,Reno,Wadadah,1,1,,,,,,,RSSSF,rsssf:jam02:65,,data entre 13/11/2001 e 14/11/2001 (a página dá só o intervalo); rodada adiada de 04/11/2001 por causa do furacão Michelle
+2001-02-0023,2001/02,Primeira fase,,5,,,Arnett Gardens,Waterhouse,2,0,,,,,,,RSSSF,rsssf:jam02:66,,data entre 13/11/2001 e 14/11/2001 (a página dá só o intervalo); rodada adiada de 04/11/2001 por causa do furacão Michelle
+2001-02-0024,2001/02,Primeira fase,,5,,,Village United,Constant Spring,0,1,,,,,,,RSSSF,rsssf:jam02:67,,data entre 13/11/2001 e 14/11/2001 (a página dá só o intervalo); rodada adiada de 04/11/2001 por causa do furacão Michelle
+2001-02-0025,2001/02,Primeira fase,,5,,,Duhaney Park,Tivoli Gardens,0,0,,,,,,,RSSSF,rsssf:jam02:68,,data entre 13/11/2001 e 14/11/2001 (a página dá só o intervalo); rodada adiada de 04/11/2001 por causa do furacão Michelle
 2001-02-0026,2001/02,Primeira fase,,6,2001-11-17,,Waterhouse,Tivoli Gardens,1,0,,,,,,,RSSSF,rsssf:jam02:72,,
 2001-02-0027,2001/02,Primeira fase,,6,2001-11-17,,Reno,Village United,2,0,,,,,,,RSSSF,rsssf:jam02:73,,
 2001-02-0028,2001/02,Primeira fase,,6,2001-11-17,,Duhaney Park,Constant Spring,0,1,,,,,,,RSSSF,rsssf:jam02:74,,
@@ -608,8 +608,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-02-0037,2001/02,Primeira fase,,8,2001-11-25,,Reno,Arnett Gardens,0,2,,,,,,,RSSSF,rsssf:jam02:89,,
 2001-02-0038,2001/02,Primeira fase,,8,2001-11-25,,Tivoli Gardens,Portmore United,2,2,,,,,,,RSSSF,rsssf:jam02:90,,
 2001-02-0039,2001/02,Primeira fase,,8,2001-11-25,,Wadadah,Waterhouse,,,,,abd,,,,RSSSF,rsssf:jam02:91,,abandonado ou suspenso; não vale na tabela; abd at 0-0 in 29'
-2001-02-0040,2001/02,Primeira fase,,8,2001-11-25,,Village United,Duhaney Park,0,1,,,,,,,RSSSF,rsssf:jam02:92,,"Dec 4, replay"
-2001-02-0041,2001/02,Primeira fase,,8,2001-11-25,,Wadadah,Waterhouse,0,0,,,,,,,RSSSF,rsssf:jam02:94,,
+2001-02-0040,2001/02,Primeira fase,,8,2001-11-25,,Village United,Duhaney Park,0,1,,,,,,,RSSSF,rsssf:jam02:92,,
+2001-02-0041,2001/02,Primeira fase,,8,2001-12-04,,Wadadah,Waterhouse,0,0,,,,,,,RSSSF,rsssf:jam02:94,,
 2001-02-0042,2001/02,Primeira fase,,9,2001-12-02,,Waterhouse,Duhaney Park,0,0,,,,,,,RSSSF,rsssf:jam02:98,,
 2001-02-0043,2001/02,Primeira fase,,9,2001-12-02,,Constant Spring,Reno,2,1,,,,,,,RSSSF,rsssf:jam02:99,,
 2001-02-0044,2001/02,Primeira fase,,9,2001-12-02,,Harbour View,Village United,2,1,,,,,,,RSSSF,rsssf:jam02:100,,
@@ -802,23 +802,23 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-03-0082,2002/03,Primeira fase,,14,2002-12-11,,Village United,Montego Bay United,0,1,,,,,,,RSSSF,rsssf:jam03:180,,
 2002-03-0083,2002/03,Primeira fase,,14,2002-12-11,,Wadadah,Bull Bay,3,0,,,,,,,RSSSF,rsssf:jam03:181,,
 2002-03-0084,2002/03,Primeira fase,,14,2002-12-11,,Reno,Portmore United,0,2,,,,,,,RSSSF,rsssf:jam03:182,,
-2002-03-0085,2002/03,Primeira fase,,15,2002-12-05,,Harbour View,Waterhouse,3,0,,,awd,,,,RSSSF,rsssf:jam03:186,,"decidido fora de campo; awarded 3-0, originally 2-1;"
+2002-03-0085,2002/03,Primeira fase,,15,2002-12-05,,Harbour View,Waterhouse,3,0,,,awd,,,,RSSSF,rsssf:jam03:186,,"decidido fora de campo; awarded 3-0, originally 2-1; Roger Rodney (W) ineligible"
 2002-03-0086,2002/03,Primeira fase,,15,2002-12-15,,Portmore United,Rivoli United,3,0,,,,,,,RSSSF,rsssf:jam03:188,,
 2002-03-0087,2002/03,Primeira fase,,15,2002-12-15,,Bull Bay,Constant Spring,0,4,,,,,,,RSSSF,rsssf:jam03:189,,
 2002-03-0088,2002/03,Primeira fase,,15,2002-12-15,,Arnett Gardens,Wadadah,0,0,,,,,,,RSSSF,rsssf:jam03:190,,
 2002-03-0089,2002/03,Primeira fase,,15,2002-12-15,,Montego Bay United,Reno,3,3,,,,,,,RSSSF,rsssf:jam03:191,,
 2002-03-0090,2002/03,Primeira fase,,15,2002-12-15,,Village United,Tivoli Gardens,0,0,,,,,,,RSSSF,rsssf:jam03:192,,
-2002-03-0091,2002/03,Primeira fase,,16,2002-12-18,,Harbour View,Village United,3,0,,,awd,,,,RSSSF,rsssf:jam03:196,,"decidido fora de campo; awarded 3-0, originally 3-2;"
-2002-03-0092,2002/03,Primeira fase,,16,2002-12-18,,Constant Spring,Reno,1,2,,,,,,,RSSSF,rsssf:jam03:197,,Jermaine Anderson (V) ineligible]
-2002-03-0093,2002/03,Primeira fase,,16,2002-12-18,,Rivoli United,Wadadah,3,0,,,awd,,,,RSSSF,rsssf:jam03:198,,decidido fora de campo; awarded 3-0; originally 3-3;
-2002-03-0094,2002/03,Primeira fase,,16,2002-12-18,,Portmore United,Tivoli Gardens,4,1,,,,,,,RSSSF,rsssf:jam03:199,,Dwight Heron (W) ineligible]
+2002-03-0091,2002/03,Primeira fase,,16,2002-12-18,,Harbour View,Village United,3,0,,,awd,,,,RSSSF,rsssf:jam03:196,,"decidido fora de campo; awarded 3-0, originally 3-2; Jermaine Anderson (V) ineligible"
+2002-03-0092,2002/03,Primeira fase,,16,2002-12-18,,Constant Spring,Reno,1,2,,,,,,,RSSSF,rsssf:jam03:197,,
+2002-03-0093,2002/03,Primeira fase,,16,2002-12-18,,Rivoli United,Wadadah,3,0,,,awd,,,,RSSSF,rsssf:jam03:198,,decidido fora de campo; awarded 3-0; originally 3-3; Dwight Heron (W) ineligible
+2002-03-0094,2002/03,Primeira fase,,16,2002-12-18,,Portmore United,Tivoli Gardens,4,1,,,,,,,RSSSF,rsssf:jam03:199,,
 2002-03-0095,2002/03,Primeira fase,,16,2002-12-18,,Waterhouse,Montego Bay United,1,0,,,,,,,RSSSF,rsssf:jam03:200,,
 2002-03-0096,2002/03,Primeira fase,,16,2002-12-19,,Bull Bay,Arnett Gardens,1,1,,,,,,,RSSSF,rsssf:jam03:202,,
 2002-03-0097,2002/03,Primeira fase,,17,2002-12-22,,Waterhouse,Tivoli Gardens,0,2,,,,,,,RSSSF,rsssf:jam03:205,,
 2002-03-0098,2002/03,Primeira fase,,17,2002-12-22,,Reno,Bull Bay,3,0,,,,,,,RSSSF,rsssf:jam03:206,,
 2002-03-0099,2002/03,Primeira fase,,17,2002-12-22,,Harbour View,Rivoli United,3,1,,,,,,,RSSSF,rsssf:jam03:207,,
-2002-03-0100,2002/03,Primeira fase,,17,2002-12-22,,Wadadah,Montego Bay United,0,3,,,awd,,,,RSSSF,rsssf:jam03:208,,decidido fora de campo; awarded 0-3; originally 0-0;
-2002-03-0101,2002/03,Primeira fase,,17,2002-12-22,,Village United,Arnett Gardens,1,0,,,,,,,RSSSF,rsssf:jam03:209,,Oneil Robinson (W) ineligible]
+2002-03-0100,2002/03,Primeira fase,,17,2002-12-22,,Wadadah,Montego Bay United,0,3,,,awd,,,,RSSSF,rsssf:jam03:208,,decidido fora de campo; awarded 0-3; originally 0-0; Oneil Robinson (W) ineligible
+2002-03-0101,2002/03,Primeira fase,,17,2002-12-22,,Village United,Arnett Gardens,1,0,,,,,,,RSSSF,rsssf:jam03:209,,
 2002-03-0102,2002/03,Primeira fase,,17,2002-12-22,,Portmore United,Constant Spring,5,0,,,,,,,RSSSF,rsssf:jam03:210,,
 2002-03-0103,2002/03,Primeira fase,,18,2002-12-29,,Arnett Gardens,Waterhouse,0,1,,,,,,,RSSSF,rsssf:jam03:213,,
 2002-03-0104,2002/03,Primeira fase,,18,2002-12-29,,Wadadah,Portmore United,1,4,,,,,,,RSSSF,rsssf:jam03:214,,
@@ -885,34 +885,35 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-03-0165,2002/03,Terceira fase,,28,2003-04-20,,Montego Bay United,Constant Spring,0,1,,,,,,,RSSSF,rsssf:jam03:356,,
 2002-03-0166,2002/03,Terceira fase,,28,2003-04-20,,Harbour View,Arnett Gardens,0,0,,,,,,,RSSSF,rsssf:jam03:358,,
 2002-03-0167,2002/03,Terceira fase,,28,2003-04-20,,Tivoli Gardens,Wadadah,1,0,,,,,,,RSSSF,rsssf:jam03:359,,
-2002-03-0168,2002/03,Terceira fase,,29,2003-04-23,,Village United,Montego Bay United,3,1,,,,,,,RSSSF,rsssf:jam03:364,,
-2002-03-0169,2002/03,Terceira fase,,29,2003-04-23,,Bull Bay,Constant Spring,1,1,,,,,,,RSSSF,rsssf:jam03:365,,
-2002-03-0170,2002/03,Terceira fase,,29,2003-04-23,,Portmore United,Waterhouse,2,0,,,,,,,RSSSF,rsssf:jam03:366,,
-2002-03-0171,2002/03,Terceira fase,,29,2003-04-23,,Arnett Gardens,Tivoli Gardens,1,0,,,,,,,RSSSF,rsssf:jam03:368,,
-2002-03-0172,2002/03,Terceira fase,,29,2003-04-23,,Reno,Harbour View,1,0,,,,,,,RSSSF,rsssf:jam03:369,,
-2002-03-0173,2002/03,Terceira fase,,29,2003-04-23,,Wadadah,Rivoli United,0,1,,,,,,,RSSSF,rsssf:jam03:370,,
-2002-03-0174,2002/03,Terceira fase,,30,2003-04-27,,Village United,Waterhouse,4,2,,,,,,,RSSSF,rsssf:jam03:374,,
-2002-03-0175,2002/03,Terceira fase,,30,2003-04-27,,Montego Bay United,Bull Bay,2,2,,,,,,,RSSSF,rsssf:jam03:375,,
-2002-03-0176,2002/03,Terceira fase,,30,2003-04-27,,Constant Spring,Portmore United,1,1,,,,,,,RSSSF,rsssf:jam03:376,,
-2002-03-0177,2002/03,Terceira fase,,30,2003-04-27,,Arnett Gardens,Reno,2,1,,,,,,,RSSSF,rsssf:jam03:378,,
-2002-03-0178,2002/03,Terceira fase,,30,2003-04-27,,Harbour View,Wadadah,4,2,,,,,,,RSSSF,rsssf:jam03:379,,
-2002-03-0179,2002/03,Terceira fase,,30,2003-04-27,,Rivoli United,Tivoli Gardens,2,0,,,,,,,RSSSF,rsssf:jam03:380,,
-2002-03-0180,2002/03,Terceira fase,,31,2003-05-01,,Portmore United,Bull Bay,3,0,,,,,,,RSSSF,rsssf:jam03:384,,
-2002-03-0181,2002/03,Terceira fase,,31,2003-05-01,,Waterhouse,Montego Bay United,0,0,,,,,,,RSSSF,rsssf:jam03:385,,
-2002-03-0182,2002/03,Terceira fase,,31,2003-05-01,,Village United,Constant Spring,2,2,,,,,,,RSSSF,rsssf:jam03:386,,
-2002-03-0183,2002/03,Terceira fase,,31,2003-05-01,,Harbour View,Rivoli United,5,0,,,,,,,RSSSF,rsssf:jam03:388,,
-2002-03-0184,2002/03,Terceira fase,,31,2003-05-01,,Tivoli Gardens,Reno,1,1,,,,,,,RSSSF,rsssf:jam03:389,,
-2002-03-0185,2002/03,Terceira fase,,31,2003-05-01,,Arnett Gardens,Wadadah,6,1,,,,,,,RSSSF,rsssf:jam03:390,,
-2002-03-0186,2002/03,Terceira fase,,32,2003-05-04,,Bull Bay,Village United,1,1,,,,,,,RSSSF,rsssf:jam03:394,,
-2002-03-0187,2002/03,Terceira fase,,32,2003-05-04,,Constant Spring,Waterhouse,3,1,,,,,,,RSSSF,rsssf:jam03:395,,
-2002-03-0188,2002/03,Terceira fase,,32,2003-05-04,,Tivoli Gardens,Harbour View,2,1,,,,,,,RSSSF,rsssf:jam03:398,,
-2002-03-0189,2002/03,Terceira fase,,32,2003-05-04,,Rivoli United,Arnett Gardens,2,1,,,,,,,RSSSF,rsssf:jam03:399,,
-2002-03-0190,2002/03,Semifinal,,,2003-05-08,,Arnett Gardens,Harbour View,2,1,,,,,,,RSSSF,rsssf:jam03:451,,
-2002-03-0191,2002/03,Semifinal,,,2003-05-08,,Portmore United,Village United,2,0,,,,,,,RSSSF,rsssf:jam03:452,,
-2002-03-0192,2002/03,Semifinal,,,2003-05-10,,Village United,Portmore United,4,4,,,,,,,RSSSF,rsssf:jam03:455,,
-2002-03-0193,2002/03,Semifinal,,,2003-05-10,,Harbour View,Arnett Gardens,0,3,,,,,,,RSSSF,rsssf:jam03:456,,
-2002-03-0194,2002/03,Final,,,2003-05-18,,Arnett Gardens,Portmore United,1,1,,,,,,,RSSSF,rsssf:jam03:462,,
-2002-03-0195,2002/03,Final,,,2003-06-01,,Portmore United,Arnett Gardens,3,2,,,,,,,RSSSF,rsssf:jam03:466,"Omar Daley 9, Wolry Wolfe 26, Roen Nelson 86; Everton Bunsie 62, Cornel Chin-Sue 83 Hazard: Shawn Sawyers - Tyrone Sawyers, Anthony Modeste, Kevin Deerr",
+2002-03-0168,2002/03,Terceira fase,,28,2003-04-20,,Reno,Rivoli United,,,,,emp,,,,RSSSF,rsssf:jam03:360,,empate sem placar conhecido (a página diz só drw)
+2002-03-0169,2002/03,Terceira fase,,29,2003-04-23,,Village United,Montego Bay United,3,1,,,,,,,RSSSF,rsssf:jam03:364,,
+2002-03-0170,2002/03,Terceira fase,,29,2003-04-23,,Bull Bay,Constant Spring,1,1,,,,,,,RSSSF,rsssf:jam03:365,,
+2002-03-0171,2002/03,Terceira fase,,29,2003-04-23,,Portmore United,Waterhouse,2,0,,,,,,,RSSSF,rsssf:jam03:366,,
+2002-03-0172,2002/03,Terceira fase,,29,2003-04-23,,Arnett Gardens,Tivoli Gardens,1,0,,,,,,,RSSSF,rsssf:jam03:368,,
+2002-03-0173,2002/03,Terceira fase,,29,2003-04-23,,Reno,Harbour View,1,0,,,,,,,RSSSF,rsssf:jam03:369,,
+2002-03-0174,2002/03,Terceira fase,,29,2003-04-23,,Wadadah,Rivoli United,0,1,,,,,,,RSSSF,rsssf:jam03:370,,
+2002-03-0175,2002/03,Terceira fase,,30,2003-04-27,,Village United,Waterhouse,4,2,,,,,,,RSSSF,rsssf:jam03:374,,
+2002-03-0176,2002/03,Terceira fase,,30,2003-04-27,,Montego Bay United,Bull Bay,2,2,,,,,,,RSSSF,rsssf:jam03:375,,
+2002-03-0177,2002/03,Terceira fase,,30,2003-04-27,,Constant Spring,Portmore United,1,1,,,,,,,RSSSF,rsssf:jam03:376,,
+2002-03-0178,2002/03,Terceira fase,,30,2003-04-27,,Arnett Gardens,Reno,2,1,,,,,,,RSSSF,rsssf:jam03:378,,
+2002-03-0179,2002/03,Terceira fase,,30,2003-04-27,,Harbour View,Wadadah,4,2,,,,,,,RSSSF,rsssf:jam03:379,,
+2002-03-0180,2002/03,Terceira fase,,30,2003-04-27,,Rivoli United,Tivoli Gardens,2,0,,,,,,,RSSSF,rsssf:jam03:380,,
+2002-03-0181,2002/03,Terceira fase,,31,2003-05-01,,Portmore United,Bull Bay,3,0,,,,,,,RSSSF,rsssf:jam03:384,,
+2002-03-0182,2002/03,Terceira fase,,31,2003-05-01,,Waterhouse,Montego Bay United,0,0,,,,,,,RSSSF,rsssf:jam03:385,,
+2002-03-0183,2002/03,Terceira fase,,31,2003-05-01,,Village United,Constant Spring,2,2,,,,,,,RSSSF,rsssf:jam03:386,,
+2002-03-0184,2002/03,Terceira fase,,31,2003-05-01,,Harbour View,Rivoli United,5,0,,,,,,,RSSSF,rsssf:jam03:388,,
+2002-03-0185,2002/03,Terceira fase,,31,2003-05-01,,Tivoli Gardens,Reno,1,1,,,,,,,RSSSF,rsssf:jam03:389,,
+2002-03-0186,2002/03,Terceira fase,,31,2003-05-01,,Arnett Gardens,Wadadah,6,1,,,,,,,RSSSF,rsssf:jam03:390,,
+2002-03-0187,2002/03,Terceira fase,,32,2003-05-04,,Bull Bay,Village United,1,1,,,,,,,RSSSF,rsssf:jam03:394,,
+2002-03-0188,2002/03,Terceira fase,,32,2003-05-04,,Constant Spring,Waterhouse,3,1,,,,,,,RSSSF,rsssf:jam03:395,,
+2002-03-0189,2002/03,Terceira fase,,32,2003-05-04,,Tivoli Gardens,Harbour View,2,1,,,,,,,RSSSF,rsssf:jam03:398,,
+2002-03-0190,2002/03,Terceira fase,,32,2003-05-04,,Rivoli United,Arnett Gardens,2,1,,,,,,,RSSSF,rsssf:jam03:399,,
+2002-03-0191,2002/03,Semifinal,,,2003-05-08,,Arnett Gardens,Harbour View,2,1,,,,,,,RSSSF,rsssf:jam03:451,,
+2002-03-0192,2002/03,Semifinal,,,2003-05-08,,Portmore United,Village United,2,0,,,,,,,RSSSF,rsssf:jam03:452,,
+2002-03-0193,2002/03,Semifinal,,,2003-05-10,,Village United,Portmore United,4,4,,,,,,,RSSSF,rsssf:jam03:455,,
+2002-03-0194,2002/03,Semifinal,,,2003-05-10,,Harbour View,Arnett Gardens,0,3,,,,,,,RSSSF,rsssf:jam03:456,,
+2002-03-0195,2002/03,Final,,,2003-05-18,,Arnett Gardens,Portmore United,1,1,,,,,,,RSSSF,rsssf:jam03:462,,
+2002-03-0196,2002/03,Final,,,2003-06-01,,Portmore United,Arnett Gardens,3,2,,,,,,,RSSSF,rsssf:jam03:466,"Omar Daley 9, Wolry Wolfe 26, Roen Nelson 86; Everton Bunsie 62, Cornel Chin-Sue 83 Hazard: Shawn Sawyers - Tyrone Sawyers, Anthony Modeste, Kevin Deerr",
 2003-04-0001,2003/04,Primeira fase,,1,2003-09-14,,Portmore United,Star Cosmos,3,0,,,,,,,RSSSF,rsssf:jam04:45,,
 2003-04-0002,2003/04,Primeira fase,,1,2003-09-14,,Waterhouse,Rivoli United,1,1,,,,,,,RSSSF,rsssf:jam04:47,,
 2003-04-0003,2003/04,Primeira fase,,1,2003-09-14,,Arnett Gardens,Invaders United,3,1,,,,,,,RSSSF,rsssf:jam04:49,"Garth Boota 53, Rae Graham 66, Cornel Chin-Sue 76; Gregg Taylor 75; red card: Wayne Ellis (A) 85",
@@ -1075,8 +1076,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-04-0160,2003/04,Terceira fase,,27,2004-03-14,,Harbour View,Waterhouse,3,1,,,,,,,RSSSF,rsssf:jam04:474,,
 2003-04-0161,2003/04,Terceira fase,,27,2004-03-14,,Portmore United,Village United,0,2,,,,,,,RSSSF,rsssf:jam04:475,,
 2003-04-0162,2003/04,Terceira fase,,27,2004-03-14,,Reno,Rivoli United,1,1,,,,,,,RSSSF,rsssf:jam04:476,,
-2003-04-0163,2003/04,Terceira fase,,27,2004-03-14,,Star Cosmos,Arnett Gardens,0,2,,,awd,,,,RSSSF,rsssf:jam04:477,,decidido fora de campo; awarded 0-2; originally 2-2; Star
-2003-04-0164,2003/04,Terceira fase,,27,2004-03-14,,Tivoli Gardens,Montego Bay United,3,1,,,,,,,RSSSF,rsssf:jam04:478,,Cosmos fielded ineligible players]
+2003-04-0163,2003/04,Terceira fase,,27,2004-03-14,,Star Cosmos,Arnett Gardens,0,2,,,awd,,,,RSSSF,rsssf:jam04:477,,decidido fora de campo; awarded 0-2; originally 2-2; Star Cosmos fielded ineligible players
+2003-04-0164,2003/04,Terceira fase,,27,2004-03-14,,Tivoli Gardens,Montego Bay United,3,1,,,,,,,RSSSF,rsssf:jam04:478,,
 2003-04-0165,2003/04,Terceira fase,,28,2004-03-24,,Arnett Gardens,Rivoli United,0,0,,,,,,,RSSSF,rsssf:jam04:482,,
 2003-04-0166,2003/04,Terceira fase,,28,2004-03-24,,Constant Spring,Village United,0,3,,,,,,,RSSSF,rsssf:jam04:483,,
 2003-04-0167,2003/04,Terceira fase,,28,2004-03-24,,Harbour View,Reno,1,0,,,,,,,RSSSF,rsssf:jam04:484,,
@@ -1092,7 +1093,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-04-0177,2003/04,Terceira fase,,30,2004-04-14,,Waterhouse,Rivoli United,3,1,,,,,,,RSSSF,rsssf:jam04:502,,
 2003-04-0178,2003/04,Terceira fase,,30,2004-04-14,,Village United,Tivoli Gardens,1,0,,,,,,,RSSSF,rsssf:jam04:505,,
 2003-04-0179,2003/04,Terceira fase,,30,2004-04-14,,Portmore United,Constant Spring,3,0,,,,,,,RSSSF,rsssf:jam04:507,,
-2003-04-0180,2003/04,Terceira fase,,30,2004-04-14,,Star Cosmos,Harbour View,0,2,,,awd,,,,RSSSF,rsssf:jam04:509,Andre Lawson 37; Luton Shelton 70,decidido fora de campo; awarded 0-2; originally 1-1; Star
+2003-04-0180,2003/04,Terceira fase,,30,2004-04-14,,Star Cosmos,Harbour View,0,2,,,awd,,,,RSSSF,rsssf:jam04:509,Andre Lawson 37; Luton Shelton 70,decidido fora de campo; awarded 0-2; originally 1-1; Star Cosmos fielded ineligible players
 2003-04-0181,2003/04,Terceira fase,,30,2004-04-14,,Arnett Gardens,Reno,5,1,,,,,,,RSSSF,rsssf:jam04:511,,
 2003-04-0182,2003/04,Terceira fase,,30,2004-04-14,,Montego Bay United,Invaders United,0,2,,,,,,,RSSSF,rsssf:jam04:514,,
 2003-04-0183,2003/04,Terceira fase,,31,2004-04-18,,Waterhouse,Arnett Gardens,1,2,,,,,,,RSSSF,rsssf:jam04:518,,
@@ -1449,8 +1450,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-06-0128,2005/06,Primeira fase,,22,2006-01-11,,Constant Spring,Village United,2,1,,,,,,,RSSSF,rsssf:jam06:358,,
 2005-06-0129,2005/06,Primeira fase,,22,2006-01-11,,Portmore United,Arnett Gardens,2,0,,,,,,,RSSSF,rsssf:jam06:359,,
 2005-06-0130,2005/06,Primeira fase,,22,2006-01-12,,Boys' Town,Waterhouse,2,2,,,,,,,RSSSF,rsssf:jam06:361,,
-2005-06-0131,2005/06,Primeira fase,,22,2006-01-12,,Reno,Montego Bay United,0,3,,,awd,,,,RSSSF,rsssf:jam06:362,,decidido fora de campo; awarded 0-3; abandoned at 0-0 in
-2005-06-0132,2005/06,Primeira fase,,22,2006-01-12,,Tivoli Gardens,Harbour View,3,2,,,,,,,RSSSF,rsssf:jam06:363,,45' due to insufficient security]
+2005-06-0131,2005/06,Primeira fase,,22,2006-01-12,,Reno,Montego Bay United,0,3,,,awd,,,,RSSSF,rsssf:jam06:362,,decidido fora de campo; awarded 0-3; abandoned at 0-0 in 45' due to insufficient security
+2005-06-0132,2005/06,Primeira fase,,22,2006-01-12,,Tivoli Gardens,Harbour View,3,2,,,,,,,RSSSF,rsssf:jam06:363,,
 2005-06-0133,2005/06,Primeira fase,,23,2006-01-29,,Montego Bay United,Rivoli United,1,1,,,,,,,RSSSF,rsssf:jam06:385,,
 2005-06-0134,2005/06,Primeira fase,,23,2006-01-29,,Wadadah,Village United,3,2,,,,,,,RSSSF,rsssf:jam06:386,,
 2005-06-0135,2005/06,Primeira fase,,23,2006-01-29,,Reno,Portmore United,0,0,,,,,,,RSSSF,rsssf:jam06:387,,
@@ -1605,7 +1606,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-07-0084,2006/07,Primeira fase,,14,2007-02-18,,Arnett Gardens,Boys' Town,0,1,,,,,,,RSSSF,rsssf:jam07:281,,
 2006-07-0085,2006/07,Primeira fase,,15,2007-01-03,,Village United,Portmore United,0,0,,,,,,,RSSSF,rsssf:jam07:286,,
 2006-07-0086,2006/07,Primeira fase,,15,2007-01-03,,Harbour View,Montego Bay United,4,1,,,,,,,RSSSF,rsssf:jam07:287,,
-2006-07-0087,2006/07,Primeira fase,,15,2007-01-03,,Tivoli Gardens,Arnett Gardens,1,0,,,,,,,RSSSF,rsssf:jam07:291,,due to gunshots from
+2006-07-0087,2006/07,Primeira fase,,15,2007-01-03,,Tivoli Gardens,Arnett Gardens,1,0,,,,,,,RSSSF,rsssf:jam07:291,,
 2006-07-0088,2006/07,Primeira fase,,15,2007-01-03,,Naggo Head,Waterhouse,0,4,,,,,,,RSSSF,rsssf:jam07:293,,
 2006-07-0089,2006/07,Primeira fase,,15,2007-02-15,,Boys' Town,Reno,1,1,,,,,,,RSSSF,rsssf:jam07:297,,remaining 43'; jogo repetido (o primeiro foi suspenso)
 2006-07-0090,2006/07,Primeira fase,,15,2007-02-18,,Wadadah,August Town,0,2,,,,,,,RSSSF,rsssf:jam07:300,,
@@ -1965,13 +1966,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-09-0014,2008/09,Primeira fase,,3,2008-09-28,,Arnett Gardens,Waterhouse,0,1,,,,,,,RSSSF,rsssf:jam09:64,,
 2008-09-0015,2008/09,Primeira fase,,3,2008-09-28,,Rivoli United,Sporting Central Academy,1,0,,,,,,,RSSSF,rsssf:jam09:65,,
 2008-09-0016,2008/09,Primeira fase,,3,2008-09-28,,Saint George's,Tivoli Gardens,0,0,,,,,,,RSSSF,rsssf:jam09:66,,
-2008-09-0017,2008/09,Primeira fase,,3,2008-09-28,,Reno,Boys' Town,,,,,abd,,,,RSSSF,rsssf:jam09:67,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 17'
-2008-09-0018,2008/09,Primeira fase,,3,2008-09-28,,Village United,Portmore United,1,1,,,,,,,RSSSF,rsssf:jam09:68,,due to storm]
+2008-09-0017,2008/09,Primeira fase,,3,2008-09-28,,Reno,Boys' Town,,,,,abd,,,,RSSSF,rsssf:jam09:67,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 17' due to storm
+2008-09-0018,2008/09,Primeira fase,,3,2008-09-28,,Village United,Portmore United,1,1,,,,,,,RSSSF,rsssf:jam09:68,,
 2008-09-0019,2008/09,Primeira fase,,3,2008-10-09,,Reno,Boys' Town,1,1,,,,,,,RSSSF,rsssf:jam09:70,,replay; jogo repetido (o primeiro foi suspenso)
 2008-09-0020,2008/09,Primeira fase,,4,2008-10-05,,Tivoli Gardens,Village United,1,0,,,,,,,RSSSF,rsssf:jam09:74,,
 2008-09-0021,2008/09,Primeira fase,,4,2008-10-05,,Sporting Central Academy,Arnett Gardens,2,1,,,,,,,RSSSF,rsssf:jam09:75,,
 2008-09-0022,2008/09,Primeira fase,,4,2008-10-05,,Harbour View,Rivoli United,1,0,,,,,,,RSSSF,rsssf:jam09:76,,
-2008-09-0023,2008/09,Primeira fase,,4,2008-10-05,,Boys' Town,Saint George's,,,,,abd,,,,RSSSF,rsssf:jam09:77,,abandonado ou suspenso; não vale na tabela; abandoned at 1-1 in 55'
+2008-09-0023,2008/09,Primeira fase,,4,2008-10-05,,Boys' Town,Saint George's,,,,,abd,,,,RSSSF,rsssf:jam09:77,,abandonado ou suspenso; não vale na tabela; abandoned at 1-1 in 55' due to heavy rain
 2008-09-0024,2008/09,Primeira fase,,4,2008-10-08,,Waterhouse,Meadhaven United,3,1,,,,,,,RSSSF,rsssf:jam09:79,,
 2008-09-0025,2008/09,Primeira fase,,4,2008-10-16,,Boys' Town,Saint George's,2,1,,,,,,,RSSSF,rsssf:jam09:81,,replay; jogo repetido (o primeiro foi suspenso)
 2008-09-0026,2008/09,Primeira fase,,4,2008-10-16,,Portmore United,Reno,1,1,,,,,,,RSSSF,rsssf:jam09:82,,
@@ -2016,7 +2017,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-09-0065,2008/09,Primeira fase,,11,2008-11-16,,Village United,Saint George's,0,2,,,,,,,RSSSF,rsssf:jam09:140,,
 2008-09-0066,2008/09,Primeira fase,,11,2008-11-16,,Meadhaven United,Reno,2,1,,,,,,,RSSSF,rsssf:jam09:141,,
 2008-09-0067,2008/09,Primeira fase,,11,2008-11-16,,Rivoli United,Arnett Gardens,1,0,,,,,,,RSSSF,rsssf:jam09:142,,
-2008-09-0068,2008/09,Primeira fase,,11,2008-11-16,,Sporting Central Academy,Waterhouse,,,,,abd,,,,RSSSF,rsssf:jam09:143,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 6' due
+2008-09-0068,2008/09,Primeira fase,,11,2008-11-16,,Sporting Central Academy,Waterhouse,,,,,abd,,,,RSSSF,rsssf:jam09:143,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 6' due to waterlogged pitch
 2008-09-0069,2008/09,Primeira fase,,11,,,Sporting Central Academy,Waterhouse,0,1,,,,,,,RSSSF,rsssf:jam09:145,,replay; jogo repetido (o primeiro foi suspenso)
 2008-09-0070,2008/09,Primeira fase,,12,2008-11-30,,Arnett Gardens,Boys' Town,0,1,,,,,,,RSSSF,rsssf:jam09:168,,
 2008-09-0071,2008/09,Primeira fase,,12,2008-11-30,,Meadhaven United,Tivoli Gardens,0,2,,,,,,,RSSSF,rsssf:jam09:169,,
@@ -2199,13 +2200,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-10-0015,2009/10,Primeira fase,,3,2009-09-16,,Humble Lion,Portmore United,2,2,,,,,,,RSSSF,rsssf:jam2010:78,,
 2009-10-0016,2009/10,Primeira fase,,3,2009-09-16,,Rivoli United,Boys' Town,0,0,,,,,,,RSSSF,rsssf:jam2010:81,,
 2009-10-0017,2009/10,Primeira fase,,3,2009-09-16,,Tivoli Gardens,August Town,4,0,,,,,,,RSSSF,rsssf:jam2010:82,,
-2009-10-0018,2009/10,Primeira fase,,3,2009-09-16,,Village United,Waterhouse,3,0,,,awd,,,,RSSSF,rsssf:jam2010:84,"Troy Smith 77, 85; Irvino English 27 Waterhouse used ineligible player Desmond Breakenridge",placar em campo 2-1; awarded 3-0;
+2009-10-0018,2009/10,Primeira fase,,3,2009-09-16,,Village United,Waterhouse,3,0,,,awd,,,,RSSSF,rsssf:jam2010:84,"Troy Smith 77, 85; Irvino English 27 Waterhouse used ineligible player Desmond Breakenridge",placar em campo 2-1; awarded 3-0; originally 2-1
 2009-10-0019,2009/10,Primeira fase,,4,2009-09-20,,Arnett Gardens,Tivoli Gardens,1,2,,,,,,,RSSSF,rsssf:jam2010:89,,
 2009-10-0020,2009/10,Primeira fase,,4,2009-09-20,,Boys' Town,Portmore United,0,0,,,,,,,RSSSF,rsssf:jam2010:91,,
 2009-10-0021,2009/10,Primeira fase,,4,2009-09-20,,August Town,Saint George's,0,2,,,,,,,RSSSF,rsssf:jam2010:92,,
 2009-10-0022,2009/10,Primeira fase,,4,2009-09-20,,Sporting Central Academy,Humble Lion,3,0,,,,,,,RSSSF,rsssf:jam2010:94,,
 2009-10-0023,2009/10,Primeira fase,,4,2009-09-20,,Village United,Rivoli United,1,1,,,,,,,RSSSF,rsssf:jam2010:96,,
-2009-10-0024,2009/10,Primeira fase,,4,2009-09-20,,Waterhouse,Harbour View,0,3,,,awd,,,,RSSSF,rsssf:jam2010:98,Nicholy Findlayson 70; Andre Fagan 3 Waterhouse used ineligible player Desmond Breakenridge,decidido fora de campo; awarded 0-3;
+2009-10-0024,2009/10,Primeira fase,,4,2009-09-20,,Waterhouse,Harbour View,0,3,,,awd,,,,RSSSF,rsssf:jam2010:98,Nicholy Findlayson 70; Andre Fagan 3 Waterhouse used ineligible player Desmond Breakenridge,decidido fora de campo; awarded 0-3; originally 1-1
 2009-10-0025,2009/10,Primeira fase,,5,2009-09-27,,Humble Lion,Boys' Town,1,0,,,,,,,RSSSF,rsssf:jam2010:103,,
 2009-10-0026,2009/10,Primeira fase,,5,2009-09-27,,August Town,Harbour View,0,1,,,,,,,RSSSF,rsssf:jam2010:105,,
 2009-10-0027,2009/10,Primeira fase,,5,2009-09-27,,Portmore United,Village United,0,0,,,,,,,RSSSF,rsssf:jam2010:107,,
@@ -2384,7 +2385,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-10-0200,2009/10,Desempate - final de turno,,,2010-01-17,,Waterhouse,Harbour View,0,1,,,,,,,RSSSF,rsssf:jam2010:390,,
 2009-10-0201,2009/10,Grupo do rebaixamento,,34,2010-04-11,,Portmore United,August Town,0,0,,,,,,,RSSSF,rsssf:jam2010:627,,
 2009-10-0202,2009/10,Grupo do rebaixamento,,34,2010-04-11,,Rivoli United,Humble Lion,1,1,,,,,,,RSSSF,rsssf:jam2010:628,,
-2009-10-0203,2009/10,Grupo do rebaixamento,,34,2010-04-11,,Sporting Central Academy,Arnett Gardens,,,,,abd,,,,RSSSF,rsssf:jam2010:629,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 58'
+2009-10-0203,2009/10,Grupo do rebaixamento,,34,2010-04-11,,Sporting Central Academy,Arnett Gardens,,,,,abd,,,,RSSSF,rsssf:jam2010:629,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 58' due to heavy rain
 2009-10-0204,2009/10,Grupo do rebaixamento,,34,2010-04-14,,Sporting Central Academy,Arnett Gardens,1,1,,,,,,,RSSSF,rsssf:jam2010:631,,replay; jogo repetido (o primeiro foi suspenso)
 2009-10-0205,2009/10,Grupo do rebaixamento,,35,2010-04-25,,Arnett Gardens,Rivoli United,0,0,,,,,,,RSSSF,rsssf:jam2010:634,,
 2009-10-0206,2009/10,Grupo do rebaixamento,,35,2010-04-25,,Humble Lion,August Town,4,1,,,,,,,RSSSF,rsssf:jam2010:635,,
@@ -3448,7 +3449,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2014-15-0142,2014/15,Primeira fase,,24,2015-02-18,,Cavalier,Reno,2,0,,,,,,,RSSSF,rsssf:jam2015:289,,
 2014-15-0143,2014/15,Primeira fase,,24,2015-02-19,,Tivoli Gardens,Barbican,3,2,,,,,,,RSSSF,rsssf:jam2015:291,,
 2014-15-0144,2014/15,Primeira fase,,24,2015-02-19,,Arnett Gardens,Waterhouse,1,0,,,,,,,RSSSF,rsssf:jam2015:292,,
-2014-15-0145,2014/15,Primeira fase,,24,2015-02-19,,Harbour View,Sporting Central Academy,,,,,abd,,,,RSSSF,rsssf:jam2015:293,,abandonado ou suspenso; não vale na tabela; abandoned at 1-0 at half-time due
+2014-15-0145,2014/15,Primeira fase,,24,2015-02-19,,Harbour View,Sporting Central Academy,,,,,abd,,,,RSSSF,rsssf:jam2015:293,,abandonado ou suspenso; não vale na tabela; abandoned at 1-0 at half-time due to power outage
 2014-15-0146,2014/15,Primeira fase,,24,2015-03-04,,Harbour View,Sporting Central Academy,2,0,,,,,,,RSSSF,rsssf:jam2015:295,,replay; jogo repetido (o primeiro foi suspenso)
 2014-15-0147,2014/15,Primeira fase,,25,2015-02-22,,Sporting Central Academy,Cavalier,1,0,,,,,,,RSSSF,rsssf:jam2015:299,,
 2014-15-0148,2014/15,Primeira fase,,25,2015-02-22,,Reno,Boys' Town,0,2,,,,,,,RSSSF,rsssf:jam2015:300,,
@@ -3672,8 +3673,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2015-16-0161,2015/16,Primeira fase,,28,2016-02-29,,Harbour View,Rivoli United,1,1,,,,,,,RSSSF,rsssf:jam2016:318,,
 2015-16-0162,2015/16,Primeira fase,,28,2016-03-10,,Arnett Gardens,Waterhouse,0,1,,,,,,,RSSSF,rsssf:jam2016:320,,
 2015-16-0163,2015/16,Primeira fase,,29,2016-02-18,,Montego Bay United,Tivoli Gardens,2,0,,,,,,,RSSSF,rsssf:jam2016:324,,
-2015-16-0164,2015/16,Primeira fase,,29,2016-03-06,,Boys' Town,Reno,,,,,abd,,,,RSSSF,rsssf:jam2016:326,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 15' due to
-2015-16-0165,2015/16,Primeira fase,,29,2016-03-06,,Rivoli United,UWI,4,3,,,,,,,RSSSF,rsssf:jam2016:327,,waterlogged field]
+2015-16-0164,2015/16,Primeira fase,,29,2016-03-06,,Boys' Town,Reno,,,,,abd,,,,RSSSF,rsssf:jam2016:326,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 15' due to waterlogged field
+2015-16-0165,2015/16,Primeira fase,,29,2016-03-06,,Rivoli United,UWI,4,3,,,,,,,RSSSF,rsssf:jam2016:327,,
 2015-16-0166,2015/16,Primeira fase,,29,2016-03-06,,Waterhouse,Harbour View,1,2,,,,,,,RSSSF,rsssf:jam2016:328,,
 2015-16-0167,2015/16,Primeira fase,,29,2016-03-07,,Cavalier,Portmore United,0,1,,,,,,,RSSSF,rsssf:jam2016:330,,
 2015-16-0168,2015/16,Primeira fase,,29,2016-03-10,,Boys' Town,Reno,3,0,,,,,,,RSSSF,rsssf:jam2016:332,,jogo repetido (o primeiro foi suspenso)
@@ -3873,8 +3874,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-17-0158,2016/17,Primeira fase,,26,2017-03-06,,UWI,Tivoli Gardens,4,0,,,,,,,RSSSF,rsssf:jam2017:274,,
 2016-17-0159,2016/17,Primeira fase,,26,2017-03-06,,Portmore United,Boys' Town,4,0,,,,,,,RSSSF,rsssf:jam2017:275,,
 2016-17-0160,2016/17,Primeira fase,,26,2017-03-30,,Montego Bay United,Reno,1,1,,,,,,,RSSSF,rsssf:jam2017:277,,
-2016-17-0161,2016/17,Primeira fase,,27,2017-03-08,,Maverley/Hughenden,Waterhouse,,,,,abd,,,,RSSSF,rsssf:jam2017:281,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 at half-time due
-2016-17-0162,2016/17,Primeira fase,,27,2017-03-08,,Humble Lion,Harbour View,3,0,,,,,,,RSSSF,rsssf:jam2017:282,,to heavy rain]
+2016-17-0161,2016/17,Primeira fase,,27,2017-03-08,,Maverley/Hughenden,Waterhouse,,,,,abd,,,,RSSSF,rsssf:jam2017:281,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 at half-time due to heavy rain
+2016-17-0162,2016/17,Primeira fase,,27,2017-03-08,,Humble Lion,Harbour View,3,0,,,,,,,RSSSF,rsssf:jam2017:282,,
 2016-17-0163,2016/17,Primeira fase,,27,2017-03-09,,Boys' Town,UWI,0,0,,,,,,,RSSSF,rsssf:jam2017:284,,
 2016-17-0164,2016/17,Primeira fase,,27,2017-03-09,,Tivoli Gardens,Jamalco,2,0,,,,,,,RSSSF,rsssf:jam2017:285,,
 2016-17-0165,2016/17,Primeira fase,,27,2017-03-09,,Arnett Gardens,Montego Bay United,1,2,,,,,,,RSSSF,rsssf:jam2017:286,,
@@ -4100,8 +4101,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2017-18-0173,2017/18,Primeira fase,,29,2018-02-25,,Tivoli Gardens,Montego Bay United,0,1,,,,,,,RSSSF,rsssf:jam2018:338,,
 2017-18-0174,2017/18,Primeira fase,,29,2018-02-26,,Waterhouse,Sandals South Coast,2,1,,,,,,,RSSSF,rsssf:jam2018:340,,
 2017-18-0175,2017/18,Primeira fase,,30,2018-03-04,,Montego Bay United,Arnett Gardens,1,1,,,,,,,RSSSF,rsssf:jam2018:344,,
-2017-18-0176,2017/18,Primeira fase,,30,2018-03-04,,Portmore United,Reno,3,0,,,awd,,,,RSSSF,rsssf:jam2018:345,,"decidido fora de campo; awarded 3-0, originally 2-0; Reno had"
-2017-18-0177,2017/18,Primeira fase,,30,2018-03-04,,Sandals South Coast,Humble Lion,0,3,,,,,,,RSSSF,rsssf:jam2018:346,,fielded suspended player (Omar Johnson)]
+2017-18-0176,2017/18,Primeira fase,,30,2018-03-04,,Portmore United,Reno,3,0,,,awd,,,,RSSSF,rsssf:jam2018:345,,"decidido fora de campo; awarded 3-0, originally 2-0; Reno had fielded suspended player (Omar Johnson)"
+2017-18-0177,2017/18,Primeira fase,,30,2018-03-04,,Sandals South Coast,Humble Lion,0,3,,,,,,,RSSSF,rsssf:jam2018:346,,
 2017-18-0178,2017/18,Primeira fase,,30,2018-03-04,,Tivoli Gardens,Waterhouse,0,1,,,,,,,RSSSF,rsssf:jam2018:347,,
 2017-18-0179,2017/18,Primeira fase,,30,2018-03-04,,Harbour View,UWI,1,0,,,,,,,RSSSF,rsssf:jam2018:348,,
 2017-18-0180,2017/18,Primeira fase,,30,2018-03-05,,Cavalier,Boys' Town,1,1,,,,,,,RSSSF,rsssf:jam2018:350,,
@@ -4175,7 +4176,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-19-0041,2018/19,Primeira fase,,7,2018-10-28,,Waterhouse,Arnett Gardens,1,1,,,,,,,RSSSF,rsssf:jam2019:113,,
 2018-19-0042,2018/19,Primeira fase,,7,2018-10-29,,Montego Bay United,Reno,0,0,,,,,,,RSSSF,rsssf:jam2019:115,,
 2018-19-0043,2018/19,Primeira fase,,8,2018-11-04,,Humble Lion,Harbour View,2,0,,,,,,,RSSSF,rsssf:jam2019:119,,
-2018-19-0044,2018/19,Primeira fase,,8,2018-11-04,,Portmore United,Tivoli Gardens,0,1,,,,,,,RSSSF,rsssf:jam2019:121,,waterlogged pitch]
+2018-19-0044,2018/19,Primeira fase,,8,2018-11-04,,Portmore United,Tivoli Gardens,0,1,,,,,,,RSSSF,rsssf:jam2019:121,,
 2018-19-0045,2018/19,Primeira fase,,8,2018-11-04,,Reno,Dunbeholden,2,1,,,,,,,RSSSF,rsssf:jam2019:122,,
 2018-19-0046,2018/19,Primeira fase,,8,2018-11-04,,Cavalier,Mount Pleasant,1,1,,,,,,,RSSSF,rsssf:jam2019:123,,
 2018-19-0047,2018/19,Primeira fase,,8,2018-11-05,,Arnett Gardens,Montego Bay United,0,0,,,,,,,RSSSF,rsssf:jam2019:125,,
@@ -4493,8 +4494,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2019-20-0151,2019/20,Fase única,,26,2020-02-16,,Vere United,Dunbeholden,1,1,,,,,,,RSSSF,rsssf:jam2020:300,,
 2019-20-0152,2019/20,Fase única,,26,2020-02-16,,Mount Pleasant,UWI,3,0,,,,,,,RSSSF,rsssf:jam2020:301,,
 2019-20-0153,2019/20,Fase única,,26,2020-02-16,,Waterhouse,Humble Lion,1,0,,,,,,,RSSSF,rsssf:jam2020:302,,
-2019-20-0154,2019/20,Fase única,,26,2020-02-16,,Arnett Gardens,Molynes United,0,3,,,awd,,,,RSSSF,rsssf:jam2020:303,,"decidido fora de campo; awarded 0-3; originally 2-2, Feb 17]                                               Arnett fielded suspended player"
-2019-20-0155,2019/20,Fase única,,26,2020-02-16,,Cavalier,Tivoli Gardens,1,1,,,,,,,RSSSF,rsssf:jam2020:305,,
+2019-20-0154,2019/20,Fase única,,26,2020-02-16,,Arnett Gardens,Molynes United,0,3,,,awd,,,,RSSSF,rsssf:jam2020:303,,"decidido fora de campo; awarded 0-3; originally 2-2, Arnett fielded suspended player"
+2019-20-0155,2019/20,Fase única,,26,2020-02-17,,Cavalier,Tivoli Gardens,1,1,,,,,,,RSSSF,rsssf:jam2020:305,,
 2019-20-0156,2019/20,Fase única,,26,2020-03-05,,Portmore United,Harbour View,0,0,,,,,,,RSSSF,rsssf:jam2020:307,,
 2019-20-0157,2019/20,Fase única,,27,2020-02-23,,Molynes United,Dunbeholden,2,4,,,,,,,RSSSF,rsssf:jam2020:311,,
 2019-20-0158,2019/20,Fase única,,27,2020-02-23,,Tivoli Gardens,Waterhouse,4,3,,,,,,,RSSSF,rsssf:jam2020:312,,
@@ -4884,10 +4885,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2022-23-0162,2022/23,Primeira fase,,24,2023-04-23,,Molynes United,Tivoli Gardens,4,3,,,,,,,RSSSF,rsssf:jam2023:325,,
 2022-23-0163,2022/23,Primeira fase,,24,2023-04-23,,Faulkland,Arnett Gardens,0,2,,,,,,,RSSSF,rsssf:jam2023:326,,
 2022-23-0164,2022/23,Primeira fase,,24,2023-04-23,,Portmore United,Humble Lion,1,1,,,,,,,RSSSF,rsssf:jam2023:327,,
-2022-23-0165,2022/23,Primeira fase,,24,2023-04-23,,Waterhouse,Cavalier,0,3,,,awd,,,,RSSSF,rsssf:jam2023:328,,"decidido fora de campo; awarded 0-3 loss against both,"
-2022-23-0166,2022/23,Primeira fase,,24,2023-04-23,,Montego Bay United,Harbour View,0,1,,,,,,,RSSSF,rsssf:jam2023:329,,originally 1-0; both fielded a Apr 24]                                               suspended player
-2022-23-0167,2022/23,Primeira fase,,24,2023-04-23,,Dunbeholden,Vere United,3,1,,,,,,,RSSSF,rsssf:jam2023:331,,
-2022-23-0168,2022/23,Primeira fase,,24,2023-04-23,,Mount Pleasant,Chapelton Maroons,7,0,,,,,,,RSSSF,rsssf:jam2023:332,,
+2022-23-0165,2022/23,Primeira fase,,24,2023-04-23,,Waterhouse,Cavalier,,,,,awd,,,,RSSSF,rsssf:jam2023:328,,"awarded 0-3 loss against both, originally 1-0; both fielded a suspended player"
+2022-23-0166,2022/23,Primeira fase,,24,2023-04-23,,Montego Bay United,Harbour View,0,1,,,,,,,RSSSF,rsssf:jam2023:329,,
+2022-23-0167,2022/23,Primeira fase,,24,2023-04-24,,Dunbeholden,Vere United,3,1,,,,,,,RSSSF,rsssf:jam2023:331,,
+2022-23-0168,2022/23,Primeira fase,,24,2023-04-24,,Mount Pleasant,Chapelton Maroons,7,0,,,,,,,RSSSF,rsssf:jam2023:332,,
 2022-23-0169,2022/23,Primeira fase,,25,2023-04-30,,Humble Lion,Mount Pleasant,1,1,,,,,,,RSSSF,rsssf:jam2023:336,,
 2022-23-0170,2022/23,Primeira fase,,25,2023-04-30,,Tivoli Gardens,Montego Bay United,5,2,,,,,,,RSSSF,rsssf:jam2023:337,,
 2022-23-0171,2022/23,Primeira fase,,25,2023-04-30,,Vere United,Faulkland,1,1,,,,,,,RSSSF,rsssf:jam2023:338,,
@@ -5041,9 +5042,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2023-24-0127,2023/24,Primeira fase,,19,2024-02-18,,Lime Hall Academy,Dunbeholden,1,4,,,,,,,RSSSF,rsssf:jam2024:260,,
 2023-24-0128,2023/24,Primeira fase,,19,2024-02-18,,Mount Pleasant,Tivoli Gardens,1,0,,,,,,,RSSSF,rsssf:jam2024:261,,
 2023-24-0129,2023/24,Primeira fase,,19,2024-02-18,,Portmore United,Harbour View,1,0,,,,,,,RSSSF,rsssf:jam2024:262,,
-2023-24-0130,2023/24,Primeira fase,,19,2024-02-18,,Montego Bay United,Humble Lion,3,0,,,awd,,,,RSSSF,rsssf:jam2024:263,,"decidido fora de campo; awarded 3-0, originally 1-2;"
-2023-24-0131,2023/24,Primeira fase,,19,2024-02-18,,Treasure Beach,Molynes United,2,2,,,,,,,RSSSF,rsssf:jam2024:264,,Humble Lion fielded suspended
-2023-24-0132,2023/24,Primeira fase,,19,2024-02-18,,Waterhouse,Arnett Gardens,0,0,,,,,,,RSSSF,rsssf:jam2024:265,,player]
+2023-24-0130,2023/24,Primeira fase,,19,2024-02-18,,Montego Bay United,Humble Lion,3,0,,,awd,,,,RSSSF,rsssf:jam2024:263,,"decidido fora de campo; awarded 3-0, originally 1-2; Humble Lion fielded suspended player"
+2023-24-0131,2023/24,Primeira fase,,19,2024-02-18,,Treasure Beach,Molynes United,2,2,,,,,,,RSSSF,rsssf:jam2024:264,,
+2023-24-0132,2023/24,Primeira fase,,19,2024-02-18,,Waterhouse,Arnett Gardens,0,0,,,,,,,RSSSF,rsssf:jam2024:265,,
 2023-24-0133,2023/24,Primeira fase,,19,2024-02-18,,Cavalier,Vere United,2,0,,,,,,,RSSSF,rsssf:jam2024:266,,
 2023-24-0134,2023/24,Primeira fase,,20,2024-02-25,,Molynes United,Dunbeholden,2,4,,,,,,,RSSSF,rsssf:jam2024:270,,
 2023-24-0135,2023/24,Primeira fase,,20,2024-02-25,,Mount Pleasant,Montego Bay United,1,1,,,,,,,RSSSF,rsssf:jam2024:271,,
@@ -5605,8 +5606,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2025-26-0216,2025/26,Primeira fase,,31,2026-03-30,,Waterhouse,Spanish Town Police,5,1,,,,,,,RSSSF,rsssf:jam2026:395,,
 2025-26-0217,2025/26,Primeira fase,,31,2026-03-30,,Arnett Gardens,Mount Pleasant,1,1,,,,,,,RSSSF,rsssf:jam2026:396,,
 2025-26-0218,2025/26,Primeira fase,,32,2026-04-05,,Portmore United,Montego Bay United,2,2,,,,,,,RSSSF,rsssf:jam2026:400,,
-2025-26-0219,2025/26,Primeira fase,,32,2026-04-05,,Treasure Beach,Tivoli Gardens,,,,,abd,,,,RSSSF,rsssf:jam2026:401,,abandonado ou suspenso; não vale na tabela; abandoned at 2-1 at half-time due
-2025-26-0220,2025/26,Primeira fase,,32,2026-04-05,,Harbour View,Chapelton Maroons,1,1,,,,,,,RSSSF,rsssf:jam2026:402,,to heavy rain]
+2025-26-0219,2025/26,Primeira fase,,32,2026-04-05,,Treasure Beach,Tivoli Gardens,,,,,abd,,,,RSSSF,rsssf:jam2026:401,,abandonado ou suspenso; não vale na tabela; abandoned at 2-1 at half-time due to heavy rain
+2025-26-0220,2025/26,Primeira fase,,32,2026-04-05,,Harbour View,Chapelton Maroons,1,1,,,,,,,RSSSF,rsssf:jam2026:402,,
 2025-26-0221,2025/26,Primeira fase,,32,2026-04-05,,Cavalier,Molynes United,2,0,,,,,,,RSSSF,rsssf:jam2026:403,,
 2025-26-0222,2025/26,Primeira fase,,32,2026-04-05,,Spanish Town Police,Dunbeholden,4,1,,,,,,,RSSSF,rsssf:jam2026:404,,
 2025-26-0223,2025/26,Primeira fase,,32,2026-04-05,,Waterhouse,Arnett Gardens,1,1,,,,,,,RSSSF,rsssf:jam2026:405,,

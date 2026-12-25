@@ -36,6 +36,8 @@ def soma(jogos: list, clubes: set[str]) -> dict[str, list[int]]:
         if j["m"] not in clubes or j["v"] not in clubes or j["esp"] in ("anulado", "n/p", "abd"):
             continue
         gm, gv = j["gm"], j["gv"]
+        if j["esp"] == "emp":   # empate sem placar conhecido ("drw"): conta o empate, sem gols (revisão de 24/12)
+            gm = gv = 0
         if j["esp"] in ("wo_m", "wo_v"):   # W.O. ou pontos dados pelo tribunal: a tabela conta os gols do campo (sem placar, nenhum)
             res = 1 if j["esp"] == "wo_m" else -1
             if gm is None:
@@ -113,7 +115,10 @@ def preparar(e: Edicao) -> dict:
         desempate = bool(re.search(r"won more points|points won|Article \d|against the team|top (three|five|two)|first (three|five) teams|"
                                    r"teams with (they )?tied|goal average in the accum", acima, re.I))
         # tabela da metade do campeonato ("Halfway Table"): parcial, fora da conferência
-        parcial = bool(re.search(r"Halfway|Half-way|Table after|First half|at the end of Round|as of|at abandonment|at the moment|at suspension", " ".join(linhas_pag(pag0)[max(0, t.linha - 3):t.linha]) if pag0 else "", re.I))
+        acima3 = " ".join(linhas_pag(pag0)[max(0, t.linha - 3):t.linha]) if pag0 else ""
+        parcial = bool(re.search(r"Halfway|Half-way|Table after|First half|at the end of Round|as of|at abandonment|at the moment|at suspension", acima3, re.I))
+        if parcial and e.sem_campeao and re.search(r"Table at (abandonment|suspension)", acima3, re.I):
+            parcial = False   # campeonato abandonado (2020/21): a tabela da parada é a final da edição (BER1-021)
         tabelas.append({"t": t, "linhas": linhas, "fonte": pag0 or t.secao, "desempate": desempate, "parcial": parcial})
     # grupos da fase: as conferências e divisões são só de classificação (os clubes jogam contra os das outras):
     # jogo entre clubes de grupos diferentes na fase -> a fase não tem grupo nos jogos. Quando todos os jogos são dentro do

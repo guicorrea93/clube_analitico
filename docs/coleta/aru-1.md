@@ -71,15 +71,15 @@ Gerado por `python coleta/aru-1/importar.py`. Pacote em `data/coleta/aru-1/pacot
 | 1990 | 6 | 21 (21) | 63 | 0 | 0 / 0 | Estrella (Aruba) | RSSSF (aruba90, tabela parcial) |
 | 1991 | 11 | 32 (32) | 112 | 0 | 0 / 0 | Racing Club Aruba | RSSSF (aruba91) |
 | 1992 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Estrella (Aruba) | lista de campeões da RSSSF (arubachamp.html) |
-| 1993 | 8 | 3 (3) | 11 | 0 | 0 / 0 | Riverplate | RSSSF (aruba93) |
+| 1993 | 8 | 3 (3) | 11 | 0 | 0 / 0 | Riverplate (Aruba) | RSSSF (aruba93) |
 | 1994 | 8 | 2 (2) | 7 | 0 | 0 / 0 | Racing Club Aruba | RSSSF (aruba94) |
 | 1995 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Dakota | lista de campeões da RSSSF (arubachamp.html) |
 | 1996 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Estrella (Aruba) | lista de campeões da RSSSF (arubachamp.html) |
-| 1997 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Riverplate | lista de campeões da RSSSF (arubachamp.html) |
-| 1998 | 4 | 10 (10) | 21 | 0 | 0 / 0 | Estrella (Aruba) | RSSSF (aruba98) |
+| 1997 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Riverplate (Aruba) | lista de campeões da RSSSF (arubachamp.html) |
+| 1998 | 4 | 13 (13) | 21 | 0 | 0 / 0 | Estrella (Aruba) | RSSSF (aruba98) |
 | 1999 | 8 | 28 (28) | 97 | 0 | 0 / 0 | Estrella (Aruba) | RSSSF (aruba99) |
 | 2000 | 8 | 27 (27) | 90 | 11 | 0 / 0 | Deportivo Nacional (Aruba) | RSSSF (aruba00) |
-| 2001 | 8 | 48 (48) | 149 | 1 | 0 / 0 | Deportivo Nacional (Aruba) | RSSSF (aruba01) |
+| 2001 | 8 | 49 (49) | 149 | 0 | 0 / 0 | Deportivo Nacional (Aruba) | RSSSF (aruba01) |
 | 2002 | 10 | 45 (45) | 157 | 0 | 0 / 0 | Racing Club Aruba | RSSSF (aruba02) |
 | 2003/04 | 10 | 107 (107) | 386 | 0 | 2 / 0 | Deportivo Nacional (Aruba) | RSSSF (aruba03 + jogos da fase final) |
 | 2004/05 | 10 | 47 (47) | 156 | 0 | 0 / 0 | Britannia | RSSSF (aruba05) |
@@ -188,7 +188,7 @@ Gerado por `python coleta/aru-1/importar.py`. Pacote em `data/coleta/aru-1/pacot
 
 ### 1949
 
-- só a tabela; o La Fama iria à repescagem com o Ajax, que não foi jogada (o A-Klasse foi reduzido a seis clubes)
+- só a tabela; o La Fama iria à repescagem com o Ajax, que não foi jogada (o A-Klasse foi reduzido a seis clubes): o La Fama, abaixo da linha de corte e fora de 1950, fica como rebaixado (a regra da linha de corte, revisão de 24/12)
 - só a tabela: a página da RSSSF não tem os jogos
 
 ### 1950
@@ -438,6 +438,9 @@ Gerado por `python coleta/aru-1/importar.py`. Pacote em `data/coleta/aru-1/pacot
 
 - só a fase semifinal ("Partial Results"; a tabela sem os gols) e a final, em jogo único
 - vitória do visitante sem placar conhecido — Estrella (Aruba) Dakota (s/d)
+- empate sem placar conhecido — Deportivo Nacional (Aruba) Dakota (s/d)
+- empate sem placar conhecido — Dakota Racing Club Aruba (s/d)
+- empate sem placar conhecido — Deportivo Nacional (Aruba) Racing Club Aruba (s/d)
 
 ### 1999
 
@@ -449,7 +452,7 @@ Gerado por `python coleta/aru-1/importar.py`. Pacote em `data/coleta/aru-1/pacot
 
 ### 2000
 
-- dois jogos da fase semifinal foram dados ao adversário do Estrella por jogador irregular (as notas da página); a final teve três jogos (1-1, 1-1 e Nacional 1-0), em março de 2001
+- dois jogos da fase semifinal foram dados ao adversário do Estrella por jogador irregular (as notas da página); a final teve três jogos (1-1, 1-1 e Nacional 1-0), em março de 2001: a edição acaba em 2001 (o rótulo "2000" fica, como a lista; ARU1-005)
 - corrigido — Estrella (Aruba) x Dakota (2000-10-28): pontos para o Dakota: jogador irregular do Estrella ("Eddy Landbrug (Estrella) ineligible; awarded to Dakota")
 - corrigido — Deportivo Nacional (Aruba) x Estrella (Aruba) (2000-10-31): pontos para o Nacional: jogador irregular do Estrella ("awarded to Nacional")
 - W.O./pontos para o visitante — Estrella (Aruba) 4-2 Dakota (2000-10-28): NB: Eddy Landbrug (Estrella) ineligible; awarded to Dakota
@@ -459,18 +462,21 @@ Gerado por `python coleta/aru-1/importar.py`. Pacote em `data/coleta/aru-1/pacot
 
 - só os jogos conhecidos; a tabela da fase regular é a dos jogos conhecidos ("based on known results"), e a da fase final tem só a ordem: a classificação é essa ordem
 - vitória do mandante sem placar conhecido — Estrella (Aruba) Juventud Tanki Leendert (s/d)
+- empate sem placar conhecido — Deportivo Nacional (Aruba) Independiente Caravel (s/d): junho de 2001 (a página dá só o mês)
 - vitória do visitante sem placar conhecido — Estrella (Aruba) Racing Club Aruba (s/d)
 - vitória do mandante sem placar conhecido — Racing Club Aruba Estrella (Aruba) (s/d)
 
 ### 2002
 
 - a fase semifinal ("Buelta di 6") e a fase final levam os pontos da fase regular; a classificação é a tabela da fase final, depois a da fase semifinal e, depois, a da fase regular
+- a tabela da fase semifinal repete os pontos da fase regular (Estrella 35, Caravel 32, Dakota 22): na classificação o 4º, o 5º e o 6º ficam com os pontos da fase semifinal (11, 10 e 10), sem ajuste, com a nota (ARU1-002)
 - vitória do mandante sem placar conhecido — Independiente Caravel Juventud Tanki Leendert (s/d)
 
 ### 2003/04
 
 - Caravel x Estrella (0-0) foi dado 0-2 ao Estrella, depois de recursos; o Britannia e o Estrella, empatados em 2º na fase final, jogaram um desempate de três jogos ("'Additional Playoff'") pela vaga na final
 - a página põe a data na frente do jogo, com o ano de dois dígitos (às vezes errado, "11-07-06"): fica o dia e o mês, com o ano da temporada
+- o Riverplate, 10º abaixo da linha de corte da tabela e fora de 2004/05, fica como rebaixado (ARU1-001); o Sportboys, 9º, joga 2004/05
 - decidido fora de campo — Independiente Caravel Estrella (Aruba) (2003-11-18): originally 0-0; then awarded 0-2 as Caravel fielded Jonathan Wernet
 
 ### 2004/05
@@ -480,15 +486,15 @@ Gerado por `python coleta/aru-1/importar.py`. Pacote em `data/coleta/aru-1/pacot
 ### 2005/06
 
 - a tabela da fase regular tem os gols em dúvida para o Dakota e o Sportboys ("[31-18?]", "[12-61?]"); a final teve três jogos
-- decidido fora de campo — Estudiantes (Aruba) Sportboys (s/d): awarded 0-2
+- decidido fora de campo — Estudiantes (Aruba) Sportboys (Aruba) (s/d): awarded 0-2
 
 ### 2006/07
 
-- sem ocorrências
+- o Juventud Tanki Leendert, 10º abaixo da linha de corte da tabela e fora de 2007/08, fica como rebaixado; o Caiquetio caiu na repescagem ("Relegated" na tabela dela)
 
 ### 2007/08
 
-- decidido fora de campo — Deportivo Nacional (Aruba) Estudiantes (Aruba) (2008-04-27): awarded 2-0, Estudiantes showed with
+- decidido fora de campo — Deportivo Nacional (Aruba) Estudiantes (Aruba) (2008-04-27): awarded 2-0, Estudiantes showed with only 7 players
 
 ### 2008/09
 
@@ -497,7 +503,8 @@ Gerado por `python coleta/aru-1/importar.py`. Pacote em `data/coleta/aru-1/pacot
 ### 2009/10
 
 - Bubali 1-2 Sportboys foi abandonado aos 90', mas o placar valeu e o Bubali perdeu 1 ponto
-- corrigido — Bubali x Sportboys (2009-10-18): abandonado aos 90', mas o placar valeu ("result stood")
+- o Brazil Juniors e o Sportboys caíram na repescagem com a 2ª divisão ("SV Brazil Juniors and SV Sportboys were both relegated from Division di Honor to Division Uno"; ARU1-001)
+- corrigido — Bubali x Sportboys (Aruba) (2009-10-18): abandonado aos 90', mas o placar valeu ("result stood")
 
 ### 2010/11
 
@@ -521,6 +528,7 @@ Gerado por `python coleta/aru-1/importar.py`. Pacote em `data/coleta/aru-1/pacot
 
 ### 2013/14
 
+- o Caiquetio jogou a repescagem com a 2ª divisão e não ficou ("SV Bubali and FC San Nicolas qualified for Division di Honor 2014/15"): rebaixado (ARU1-001)
 - decidido fora de campo — Caiquetio Independiente Caravel (2013-10-02): awarded 2-0, originally 1-1
 - decidido fora de campo — Estrella (Aruba) Deportivo Nacional (Aruba) (2013-11-20): awarded 0-2, originally 4-0
 - decidido fora de campo — La Fama Bubali (2014-03-23): awarded 2-0, originally 1-1
@@ -532,7 +540,7 @@ Gerado por `python coleta/aru-1/importar.py`. Pacote em `data/coleta/aru-1/pacot
 
 ### 2015/16
 
-- decidido fora de campo — Riverplate Bubali (2015-10-24): awarded 2-0, Bubali dns
+- decidido fora de campo — Riverplate (Aruba) Bubali (2015-10-24): awarded 2-0, Bubali dns
 - decidido fora de campo — Deportivo Nacional (Aruba) Britannia (2016-05-29): awarded 0-2; originally 1-1
 
 ### 2016/17
@@ -540,7 +548,7 @@ Gerado por `python coleta/aru-1/importar.py`. Pacote em `data/coleta/aru-1/pacot
 - o Jong Aruba desistiu depois de nove jogos, que foram anulados (fica fora)
 - anulado — Britannia 3-1 Jong Aruba (2016-10-08): annulled
 - anulado — Jong Aruba 1-1 Bubali (2016-10-16): annulled
-- anulado — Riverplate 4-0 Jong Aruba (2016-10-21): annulled
+- anulado — Riverplate (Aruba) 4-0 Jong Aruba (2016-10-21): annulled
 - anulado — Jong Aruba 1-4 Estrella (Aruba) (2016-10-29): annulled
 - anulado — La Fama 5-1 Jong Aruba (2016-11-12): annulled
 - anulado — Racing Club Aruba 8-0 Jong Aruba (2016-11-18): annulled
@@ -566,8 +574,8 @@ Gerado por `python coleta/aru-1/importar.py`. Pacote em `data/coleta/aru-1/pacot
 
 ### 2022/23
 
-- Nacional x Dakota foi abandonado com 1-1 aos 81' (falta de luz) e jogado de novo; depois da fase regular, a Gold League (os seis primeiros), a Calle 4 e a final; a Silver League (os quatro últimos com clubes da Division Uno) é a repescagem e fica fora
-- abandonado/suspenso, sem valer — Deportivo Nacional (Aruba) Dakota (2022-11-05): abandoned at 1-1 in 81' due to
+- Nacional x Dakota foi abandonado com 1-1 aos 81' (falta de luz) e jogado de novo; depois da fase regular, a Gold League (os seis primeiros), a Calle 4 e a final; a Silver League (os quatro últimos com clubes da Division Uno) é a repescagem e fica fora; o SC United e o Independiente Porto Caravel, abaixo da linha de corte e fora de 2023/24, ficam como rebaixados (Wikipédia en: "relegated: Caravel, United"; ARU1-001)
+- abandonado/suspenso, sem valer — Deportivo Nacional (Aruba) Dakota (2022-11-05): abandoned at 1-1 in 81' due to light failure
 
 ### 2023/24
 

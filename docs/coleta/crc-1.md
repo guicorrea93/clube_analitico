@@ -462,7 +462,7 @@ Gerado por `python coleta/crc-1/importar.py`. Pacote em `data/coleta/crc-1/pacot
 - tabela publicada x jogos — cos01:19: Limonense tabela [22, 5, 3, 14, 30, 35] jogos [22, 6, 3, 13, 31, 30] — a outra tabela publicada (cos01) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — cos01:263: Pérez Zeledón tabela [10, 3, 3, 5, 18, 19] jogos [10, 3, 3, 4, 18, 19] — a outra tabela publicada (cos01) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — cos01:272: Limonense tabela [10, 3, 1, 5, 11, 19] jogos [10, 3, 2, 5, 11, 19] — a outra tabela publicada (cos01) fecha com os jogos: o erro é desta tabela
-- decidido fora de campo — Osa 5-1 Limonense (2000-09-10): temporarily awarded 0-2 due to Osa fielding Evance
+- decidido fora de campo — Osa 5-1 Limonense (2000-09-10): temporarily awarded 0-2 due to Osa fielding Evance Benwell; later reverted to original score
 
 ### 2001/02
 
@@ -476,7 +476,7 @@ Gerado por `python coleta/crc-1/importar.py`. Pacote em `data/coleta/crc-1/pacot
 - decidido fora de campo — Herediano Osa (s/d): awarded 5-0, originally 5-3
 - decidido fora de campo — Guanacasteca Saprissa (s/d): awarded 2-0, originally 2-2
 - decidido fora de campo — Carmelita Santos de Guápiles (s/d): awarded 1-0, originally 1-1
-- decidido fora de campo — San Carlos Herediano (s/d): awarded goalless loss to both teams;
+- decidido fora de campo — San Carlos Herediano (s/d): awarded goalless loss to both teams; actual result 1-2
 - decidido fora de campo — Pérez Zeledón Municipal Liberia (s/d): awarded 2-0, originally 2-1
 
 ### 2003/04
@@ -514,7 +514,7 @@ Gerado por `python coleta/crc-1/importar.py`. Pacote em `data/coleta/crc-1/pacot
 ### 2009 Clausura
 
 - ESPN: 66 jogos casados
-- abandonado/suspenso, sem valer — Ramonense Herediano (2009-05-06): abandoned at 0-0 at half-time due
+- abandonado/suspenso, sem valer — Ramonense Herediano (2009-05-06): abandoned at 0-0 at half-time due to power failure
 
 ### 2009 Apertura
 
@@ -612,7 +612,7 @@ Gerado por `python coleta/crc-1/importar.py`. Pacote em `data/coleta/crc-1/pacot
 - decidido fora de campo — Guadalupe Grecia (2020-02-08): awarded 3-0; Grecia suspended because of licensing problems
 - decidido fora de campo — Grecia Limón FC (2020-02-12): awarded 0-3; Grecia suspended because of licensing problems
 - decidido fora de campo — Grecia Saprissa (2020-02-15): awarded 0-3; Grecia suspended because of licensing problems
-- não jogado — Santos de Guápiles Limón FC (2020-06-10): not played due to health concerns in Pococí region
+- não jogado — Santos de Guápiles Limón FC (2020-06-10): not played due to health concerns in Pococí region and irrelevance of the match
 
 ### 2020 Apertura
 
@@ -651,7 +651,7 @@ Gerado por `python coleta/crc-1/importar.py`. Pacote em `data/coleta/crc-1/pacot
 ### 2024 Apertura
 
 - ESPN: 140 jogos casados
-- decidido fora de campo — Guanacasteca San Carlos (2024-07-19): awarded 0-3; not played as Guanacasteca
+- decidido fora de campo — Guanacasteca San Carlos (2024-07-19): awarded 0-3; not played as Guanacasteca was temporarily suspended
 
 ### 2025 Clausura
 

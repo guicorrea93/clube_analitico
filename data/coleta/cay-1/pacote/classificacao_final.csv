@@ -102,7 +102,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1980/81,5,East End United,2,1,0,1,6,7,2,0,,"RSSSF (cayman81, Table (Nov 11))",
 1980/81,6,West Bay Lions,3,1,0,2,7,10,2,0,,"RSSSF (cayman81, Table (Nov 11))",
 1980/81,7,Strikers FC (Ilhas Cayman),4,1,0,3,6,11,2,0,,"RSSSF (cayman81, Table (Nov 11))",
-1980/81,8,Pearls,4,1,0,3,6,14,0,-2,,"RSSSF (cayman81, Table (Nov 11))",punição/bônus de pontos (tabela publicada)
+1980/81,8,Pearls,4,1,0,3,6,14,0,-2,,"RSSSF (cayman81, Table (Nov 11))",os números da página não fecham com os pontos (a página não fala em punição)
 1980/81,9,Kiwanis,3,0,0,3,0,17,0,0,,"RSSSF (cayman81, Table (Nov 11))",
 1981/82,1,Scholars International,6,5,0,1,19,9,10,0,campeao,"RSSSF (cayman82, Top Final Table: a posição; os números são de cayman82, Reported Table (Nov 25))",
 1981/82,2,McAlpine,5,4,0,1,27,6,8,0,vice,"RSSSF (cayman82, Top Final Table: a posição; os números são de cayman82, Reported Table (Nov 25))",
@@ -178,17 +178,17 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1989/90,4,Ramoon's Rangers,7,4,1,2,15,10,9,0,,"RSSSF (cayman90, Final Table: a posição; os números são de cayman90, Table (Jan 19))",
 1989/90,5,Cayman National Bank,7,2,2,3,7,8,6,0,,"RSSSF (cayman90, Table (Jan 19))",
 1989/90,6,East End United,5,2,1,2,8,8,5,0,,"RSSSF (cayman90, Table (Jan 19))",
-1989/90,7,Nissan United,7,2,1,4,5,14,5,0,,"RSSSF (cayman90, Table (Jan 19))",
-1989/90,8,Boca Juniors (Ilhas Cayman),6,1,1,4,6,10,3,0,,"RSSSF (cayman90, Table (Jan 19))",
-1989/90,9,Soweto United,4,0,2,2,2,4,2,0,,"RSSSF (cayman90, Table (Jan 19))",
+1989/90,7,Boca Juniors (Ilhas Cayman),6,1,1,4,6,10,3,0,,"RSSSF (cayman90, Table (Jan 19))","7º e 8º pelo desempate do rebaixamento (Boca Juniors 3-2 Nissan United, 06/06/1990); os números são da tabela de 19/01"
+1989/90,8,Nissan United,7,2,1,4,5,14,5,0,,"RSSSF (cayman90, Table (Jan 19))","7º e 8º pelo desempate do rebaixamento (Boca Juniors 3-2 Nissan United, 06/06/1990); os números são da tabela de 19/01"
+1989/90,9,Soweto United,4,0,2,2,2,4,2,0,rebaixado,"RSSSF (cayman90, Table (Jan 19))",
 1990/91,1,Cayman National Bank,7,4,1,2,16,6,9,0,campeao,"RSSSF (cayman91, Top Final Table: a posição; os números são de cayman91, Reported Halfway Table (Dec 27))",
 1990/91,2,Scholars International,7,4,2,1,13,7,10,0,vice,"RSSSF (cayman91, Top Final Table: a posição; os números são de cayman91, Reported Halfway Table (Dec 27))",
 1990/91,3,Strikers FC (Ilhas Cayman),7,5,0,2,23,6,10,0,,"RSSSF (cayman91, Top Final Table: a posição; os números são de cayman91, Reported Halfway Table (Dec 27))",
 1990/91,4,Boca Juniors (Ilhas Cayman),7,3,4,0,12,7,10,0,,"RSSSF (cayman91, Reported Halfway Table (Dec 27))",
 1990/91,5,Yobbo Rangers,7,2,3,2,13,10,7,0,,"RSSSF (cayman91, Reported Halfway Table (Dec 27))",
 1990/91,6,Nissan United,7,2,2,3,12,18,6,0,,"RSSSF (cayman91, Reported Halfway Table (Dec 27))",
-1990/91,7,Hadsphaltic Eagles,7,1,2,4,5,11,4,0,,"RSSSF (cayman91, Reported Halfway Table (Dec 27))",
-1990/91,8,Ramoon's Rangers,7,0,0,7,5,33,0,0,,"RSSSF (cayman91, Reported Halfway Table (Dec 27))",
+1990/91,7,Hadsphaltic Eagles,7,1,2,4,5,11,4,0,rebaixado,"RSSSF (cayman91, Reported Halfway Table (Dec 27))",
+1990/91,8,Ramoon's Rangers,7,0,0,7,5,33,0,0,rebaixado,"RSSSF (cayman91, Reported Halfway Table (Dec 27))",
 1991/92,1,Strikers FC (Ilhas Cayman),14,9,5,0,29,9,23,0,campeao,"RSSSF (cayman92, Final Table)",
 1991/92,2,Scholars International,14,10,2,2,38,10,22,0,vice,"RSSSF (cayman92, Final Table)",
 1991/92,3,Boca Juniors (Ilhas Cayman),14,8,4,2,35,12,20,0,,"RSSSF (cayman92, Final Table)",
@@ -196,7 +196,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1991/92,5,Yobbo Rangers,14,5,3,6,22,19,13,0,,"RSSSF (cayman92, Final Table)",
 1991/92,6,Cayman National Bank,14,4,0,10,14,26,8,0,,"RSSSF (cayman92, Final Table)",
 1991/92,7,Hurlstone FC,14,3,2,9,12,33,8,0,,"RSSSF (cayman92, Final Table)",
-1991/92,8,East End United,14,1,2,11,12,44,4,0,rebaixado,"RSSSF (cayman92, Final Table)",
+1991/92,8,East End United,14,1,2,11,12,44,4,0,rebaixado,"RSSSF (cayman92, Final Table)","joga a 1ª divisão de 1992/93 (a página marca ""Relegated"" e não explica: a liga seguinte tem os mesmos 8 clubes, sem o Hurlstone FC e com o Bodden Town)"
 1992/93,1,Strikers FC (Ilhas Cayman),12,11,1,0,47,12,23,0,campeao,"RSSSF (cayman93, Table (Jan 25))",
 1992/93,2,Yobbo Rangers,11,5,4,2,24,17,14,0,vice,"RSSSF (cayman93, Table (Jan 25))",
 1992/93,3,Scholars International,11,4,3,4,29,22,11,0,,"RSSSF (cayman93, Table (Jan 25))",
@@ -266,7 +266,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2000/01,5,Bodden Town FC,14,5,3,6,24,28,18,0,,"RSSSF (cayman01, Final Table)",
 2000/01,6,Western Union FC,14,4,3,7,24,29,15,0,,"RSSSF (cayman01, Final Table)",
 2000/01,7,FC International,14,4,1,9,28,47,13,0,,"RSSSF (cayman01, Final Table)",
-2000/01,8,Sunset FC,14,2,0,12,18,43,6,0,rebaixado,"RSSSF (cayman01, Final Table)",
+2000/01,8,Sunset FC,14,2,0,12,18,43,6,0,rebaixado,"RSSSF (cayman01, Final Table)","joga a 1ª divisão de 2001/02 (liga ampliada: de 8 para 13 clubes, em duas zonas)"
 2001/02,1,George Town SC,19,17,1,1,74,18,52,0,campeao,RSSSF (cayman02 + jogos da fase final),
 2001/02,2,Future SC,20,12,1,7,40,37,37,0,vice,RSSSF (cayman02 + jogos da fase final),
 2001/02,3,Scholars International,19,12,3,4,50,24,39,0,,RSSSF (cayman02 + jogos da fase final),
@@ -305,7 +305,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2004/05,2,Scholars International,6,5,0,1,12,3,15,0,vice,"RSSSF (cayman05, Tables)",
 2004/05,3,George Town SC,6,4,2,0,14,2,14,0,,"RSSSF (cayman05, Tables)",
 2004/05,4,Latinos FC,5,3,0,2,9,7,9,0,,"RSSSF (cayman05, Tables)",
-2004/05,5,FC International,6,3,2,1,13,5,9,-2,,"RSSSF (cayman05, Tables)",punição/bônus de pontos (tabela publicada)
+2004/05,5,FC International,6,3,2,1,13,5,9,-2,,"RSSSF (cayman05, Tables)",os números da página não fecham com os pontos (a página não fala em punição)
 2004/05,6,Roma United,5,2,1,2,5,7,7,0,,"RSSSF (cayman05, Tables)",
 2004/05,7,Sunset FC,6,2,1,3,7,10,7,0,,"RSSSF (cayman05, Tables)",
 2004/05,8,Tigers FC,6,2,1,3,4,7,7,0,,"RSSSF (cayman05, Tables)",
@@ -358,7 +358,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2008/09,5,Latinos FC,21,6,8,7,31,34,26,0,,RSSSF (cayman09),
 2008/09,6,Future SC,21,6,5,10,28,32,23,0,,RSSSF (cayman09),
 2008/09,7,Tigers FC,21,5,5,11,39,51,20,0,,RSSSF (cayman09),
-2008/09,8,Roma United,21,5,4,12,24,37,19,0,rebaixado,RSSSF (cayman09),
+2008/09,8,Roma United,21,5,4,12,24,37,19,0,,RSSSF (cayman09),"não rebaixado: a página de 2009/10 diz ""Roma FC enter instead of Latinos FC as the latter failed to meet certain requirements of the football association"" (cayman2010): jogou a 1ª divisão de 2009/10"
 2009/10,1,Scholars International,21,12,4,5,52,30,40,0,campeao,RSSSF (cayman2010),
 2009/10,2,Bodden Town FC,21,9,7,5,43,33,34,0,vice,RSSSF (cayman2010),
 2009/10,3,George Town SC,21,9,7,5,39,31,34,0,,RSSSF (cayman2010),
@@ -397,7 +397,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2013/14,4,Sunset FC,21,7,7,7,32,30,28,0,,RSSSF (cayman2014),
 2013/14,5,Elite SC,21,6,8,7,51,33,26,0,,RSSSF (cayman2014),
 2013/14,6,Cayman Athletic SC,21,6,5,10,35,41,23,0,,RSSSF (cayman2014),
-2013/14,7,Academy SC,21,3,5,13,29,63,14,0,,RSSSF (cayman2014),
+2013/14,7,Academy SC,21,3,5,13,29,63,14,0,rebaixado,RSSSF (cayman2014),perdeu a repescagem (página da RSSSF)
 2013/14,8,North Side SC,21,1,4,16,20,77,7,0,rebaixado,RSSSF (cayman2014),
 2014/15,1,Scholars International,21,12,7,2,45,21,43,0,campeao,RSSSF (cayman2015),
 2014/15,2,Elite SC,21,10,5,6,43,33,35,0,vice,RSSSF (cayman2015),
@@ -422,7 +422,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2016/17,5,Latinos FC,21,5,9,7,27,27,24,0,,RSSSF (cayman2017),
 2016/17,6,Roma United,21,8,3,10,28,31,24,-3,,RSSSF (cayman2017),punição/bônus de pontos (tabela publicada)
 2016/17,7,Sunset FC,21,7,1,13,26,45,22,0,,RSSSF (cayman2017),
-2016/17,8,Cayman Athletic SC,21,4,4,13,22,39,16,0,rebaixado,RSSSF (cayman2017),
+2016/17,8,Cayman Athletic SC,21,4,4,13,22,39,16,0,,RSSSF (cayman2017),"não rebaixado: a página diz ""later Cayman Brac were promoted (along with all other second level clubs and relegated Cayman Athletic) as the top level was extended to 14 clubs"" (cayman2017): jogou a 1ª divisão de 2017/18"
 2017/18,1,Scholars International,13,10,2,1,39,10,32,0,campeao,RSSSF (cayman2018),
 2017/18,2,Roma United,13,10,1,2,36,8,31,0,vice,RSSSF (cayman2018),
 2017/18,3,Elite SC,13,8,3,2,43,12,27,0,,RSSSF (cayman2018),
@@ -496,7 +496,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2023/24,5,Elite SC,14,6,3,5,32,17,21,0,,RSSSF (cayman2024),
 2023/24,6,Alliance FC,14,5,2,7,29,49,17,0,,RSSSF (cayman2024),
 2023/24,7,Roma United,14,3,1,10,23,44,10,0,rebaixado,RSSSF (cayman2024),
-2023/24,8,Future SC,14,0,1,13,11,64,1,0,rebaixado,RSSSF (cayman2024),
+2023/24,8,Future SC,14,0,1,13,11,64,1,0,rebaixado,RSSSF (cayman2024),"joga a 1ª divisão de 2024/25 (liga ampliada: de 8 para 10 clubes, com Tigers, East End e Sunset promovidos)"
 2024/25,1,Elite SC,20,17,1,2,74,15,52,0,campeao,"RSSSF (cayman2025, Final Table)",
 2024/25,2,345 FC,20,13,4,3,80,20,43,0,vice,"RSSSF (cayman2025, Final Table)",
 2024/25,3,Academy SC,20,12,5,3,61,22,41,0,,"RSSSF (cayman2025, Final Table)",

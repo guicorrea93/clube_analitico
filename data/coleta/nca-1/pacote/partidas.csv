@@ -335,7 +335,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-00-0120,1999/00,Semifinal,,,2000-07-16,,Real Estelí,Diriangén,1,1,,,,,,,RSSSF,rsssf:nica00:260,,
 1999-00-0121,1999/00,Semifinal,,,,,Walter Ferretti,San Marcos FC,1,0,,,,,,,RSSSF,rsssf:nica00:263,,
 1999-00-0122,1999/00,Semifinal,,,,,Diriangén,Real Estelí,2,1,,,,,,,RSSSF,rsssf:nica00:264,,
-1999-00-0123,1999/00,Disputa do 3º lugar,,,,,San Marcos FC,Real Estelí,,,,,awd,,,,RSSSF,rsssf:nica00:267,,Estelí dns
+1999-00-0123,1999/00,Disputa do 3º lugar,,,,,San Marcos FC,Real Estelí,,,,,wo,,,,RSSSF,rsssf:nica00:267,,W.O.: vitória do San Marcos FC (a tabela conta a vitória sem gols); Estelí dns
 1999-00-0124,1999/00,Final,,,,,Diriangén,Walter Ferretti,1,0,,,,,,,RSSSF,rsssf:nica00:270,,asdet
 2000-01-0001,2000/01,Primeira fase,,1,2000-10-01,,Walter Ferretti,Deportivo Bluefields,1,0,,,,,,,RSSSF,rsssf:nica01:34,,
 2000-01-0002,2000/01,Primeira fase,,1,2000-10-01,,Deportivo Jalapa,Real Madriz,1,1,,,,,,,RSSSF,rsssf:nica01:35,,
@@ -681,8 +681,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-03-0081,2002/03,Primeira fase,,17,2002-12-08,,San Marcos FC,Real Madriz,4,1,,,,,,,RSSSF,rsssf:nica03:164,,
 2002-03-0082,2002/03,Primeira fase,,17,2002-12-08,,Diriangén,Deportivo Jalapa,2,5,,,,,,,RSSSF,rsssf:nica03:165,,
 2002-03-0083,2002/03,Primeira fase,,17,2002-12-08,,Deportivo Masachapa,Deportivo Bluefields,2,0,,,,,,,RSSSF,rsssf:nica03:166,,
-2002-03-0084,2002/03,Primeira fase,,17,2002-12-08,,Real Estelí,Barrio Cuba,3,0,,,awd,,,,RSSSF,rsssf:nica03:167,,"decidido fora de campo; awarded 3-0, Barrio Cuba dns"
-2002-03-0085,2002/03,Primeira fase,,17,2002-12-08,,Walter Ferretti,Parmalat,1,1,,,,,,,RSSSF,rsssf:nica03:168,,due to transport problems]
+2002-03-0084,2002/03,Primeira fase,,17,2002-12-08,,Real Estelí,Barrio Cuba,3,0,,,awd,,,,RSSSF,rsssf:nica03:167,,"decidido fora de campo; awarded 3-0, Barrio Cuba dns due to transport problems"
+2002-03-0085,2002/03,Primeira fase,,17,2002-12-08,,Walter Ferretti,Parmalat,1,1,,,,,,,RSSSF,rsssf:nica03:168,,
 2002-03-0086,2002/03,Primeira fase,,18,2002-12-15,,Walter Ferretti,Diriangén,2,1,,,,,,,RSSSF,rsssf:nica03:171,,
 2002-03-0087,2002/03,Primeira fase,,18,2002-12-15,,Barrio Cuba,Deportivo Masachapa,1,3,,,,,,,RSSSF,rsssf:nica03:172,,
 2002-03-0088,2002/03,Primeira fase,,18,2002-12-15,,San Marcos FC,Parmalat,0,0,,,,,,,RSSSF,rsssf:nica03:173,,
@@ -1276,10 +1276,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-07-0086,2006/07,Apertura,,17,2006-11-12,,Diriangén,Deportivo Jalapa,5,1,,,,,,,RSSSF,rsssf:nica07:162,,
 2006-07-0087,2006/07,Apertura,,18,2006-11-19,,Deportivo Jalapa,Real Estelí,0,3,,,,,,,RSSSF,rsssf:nica07:165,,
 2006-07-0088,2006/07,Apertura,,18,2006-11-19,,Deportivo Bluefields,Diriangén,3,0,,,awd,,,,RSSSF,rsssf:nica07:166,,"decidido fora de campo; awarded 3-0, Diriangén dns"
-2006-07-0089,2006/07,Apertura,,18,2006-11-19,,Walter Ferretti,Scorpión,3,0,,,awd,,,,RSSSF,rsssf:nica07:167,,"decidido fora de campo; awarded 3-0, Scorpión showed with"
-2006-07-0090,2006/07,Apertura,,18,2006-11-19,,San Marcos FC,Real Madriz,1,2,,,,,,,RSSSF,rsssf:nica07:168,,six players]
+2006-07-0089,2006/07,Apertura,,18,2006-11-19,,Walter Ferretti,Scorpión,3,0,,,awd,,,,RSSSF,rsssf:nica07:167,,"decidido fora de campo; awarded 3-0, Scorpión showed with six players"
+2006-07-0090,2006/07,Apertura,,18,2006-11-19,,San Marcos FC,Real Madriz,1,2,,,,,,,RSSSF,rsssf:nica07:168,,
 2006-07-0091,2006/07,Apertura,,18,2006-11-19,,América de Managua,Masatepe,0,2,,,,,,,RSSSF,rsssf:nica07:169,,
-2006-07-0092,2006/07,Semifinal do Apertura,,,2006-11-25,,Real Madriz,Diriangén,3,0,,,awd,,,,RSSSF,rsssf:nica07:193,,"decidido fora de campo; awarded 3-0, originally 1-0; Diriangén Juan Pablo Pauth 63]               fielded suspended player (Milton Bustos)"
+2006-07-0092,2006/07,Semifinal do Apertura,,,2006-11-25,,Real Madriz,Diriangén,3,0,,,awd,,,,RSSSF,rsssf:nica07:193,Juan Pablo Pauth 63,"decidido fora de campo; awarded 3-0, originally 1-0; Diriangén fielded suspended player (Milton Bustos)"
 2006-07-0093,2006/07,Semifinal do Apertura,,,2006-11-26,,Masatepe,Real Estelí,1,2,,,,,,,RSSSF,rsssf:nica07:196,,
 2006-07-0094,2006/07,Semifinal do Apertura,,,2006-12-03,,Diriangén,Real Madriz,4,1,,,,,,,RSSSF,rsssf:nica07:200,,
 2006-07-0095,2006/07,Semifinal do Apertura,,,2006-12-03,,Real Estelí,Masatepe,1,0,,,,,,,RSSSF,rsssf:nica07:202,,
@@ -1292,7 +1292,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-07-0102,2006/07,Clausura,,1,2007-01-28,,Real Madriz,Deportivo Bluefields,3,0,,,,,,,RSSSF,rsssf:nica07:239,,
 2006-07-0103,2006/07,Clausura,,2,2007-02-04,,Scorpión,Masatepe,2,3,,,,,,,RSSSF,rsssf:nica07:243,,
 2006-07-0104,2006/07,Clausura,,2,2007-02-04,,Walter Ferretti,Real Madriz,1,1,,,,,,,RSSSF,rsssf:nica07:244,,
-2006-07-0105,2006/07,Clausura,,2,2007-02-04,,América de Managua,San Marcos FC,0,3,,,awd,,,,RSSSF,rsssf:nica07:245,,"decidido fora de campo; awarded 0-3, originally 0-1; América"
+2006-07-0105,2006/07,Clausura,,2,2007-02-04,,América de Managua,San Marcos FC,0,3,,,awd,,,,RSSSF,rsssf:nica07:245,,"decidido fora de campo; awarded 0-3, originally 0-1; América played in unauthorised uniforms"
 2006-07-0106,2006/07,Clausura,,2,2007-03-07,,Deportivo Jalapa,Diriangén,3,2,,,,,,,RSSSF,rsssf:nica07:247,,
 2006-07-0107,2006/07,Clausura,,2,2007-03-14,,Deportivo Bluefields,Real Estelí,1,1,,,,,,,RSSSF,rsssf:nica07:249,,
 2006-07-0108,2006/07,Clausura,,3,2007-02-18,,Diriangén,Real Estelí,1,0,,,,,,,RSSSF,rsssf:nica07:252,,
@@ -1662,8 +1662,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-09-0117,2008/09,Clausura,,5,2009-02-15,,Xilotepelt,Managua FC,3,2,,,,,,,RSSSF,rsssf:nica09:409,,
 2008-09-0118,2008/09,Clausura,,5,2009-02-15,,Real Madriz,Masatepe,2,0,,,,,,,RSSSF,rsssf:nica09:412,,
 2008-09-0119,2008/09,Clausura,,5,2009-02-15,,Real Estelí,Deportivo Bluefields,4,0,,,,,,,RSSSF,rsssf:nica09:414,,
-2008-09-0120,2008/09,Clausura,,5,2009-02-15,,Diriangén,Deportivo Ocotal,0,0,,,,,,,RSSSF,rsssf:nica09:416,,abandoned at 0-0 in 80' due
-2008-09-0121,2008/09,Clausura,,5,2009-02-15,,Walter Ferretti,VCP Chinandega,0,0,,,,,,,RSSSF,rsssf:nica09:417,,to bee colony near goal;
+2008-09-0120,2008/09,Clausura,,5,2009-02-15,,Diriangén,Deportivo Ocotal,0,0,,,,,,,RSSSF,rsssf:nica09:416,,abandoned at 0-0 in 80' due to bee colony near goal; result stood
+2008-09-0121,2008/09,Clausura,,5,2009-02-15,,Walter Ferretti,VCP Chinandega,0,0,,,,,,,RSSSF,rsssf:nica09:417,,
 2008-09-0122,2008/09,Clausura,,6,2009-02-21,,Deportivo Bluefields,Xilotepelt,0,1,,,,,,,RSSSF,rsssf:nica09:421,,in Jinotepe
 2008-09-0123,2008/09,Clausura,,6,2009-02-22,,Masatepe,Walter Ferretti,0,2,,,,,,,RSSSF,rsssf:nica09:424,,
 2008-09-0124,2008/09,Clausura,,6,2009-02-22,,Managua FC,Real Madriz,2,0,,,,,,,RSSSF,rsssf:nica09:426,,
@@ -2133,7 +2133,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2012-13-0137,2012/13,Fase final do Clausura,,6,2013-05-26,,Managua FC,Walter Ferretti,0,4,,,,,,,RSSSF,rsssf:nica2013:389,,
 2012-13-0138,2012/13,Fase final do Clausura,,6,2013-05-26,,Diriangén,Real Estelí,2,1,,,,,,,RSSSF,rsssf:nica2013:390,,
 2012-13-0139,2012/13,Final do Clausura,,,2013-06-01,,Real Estelí,Walter Ferretti,3,0,,,,,,,RSSSF,rsssf:nica2013:403,,
-2012-13-0140,2012/13,Final do Clausura,,,2013-06-08,,Walter Ferretti,Real Estelí,0,1,,,awd,,,,RSSSF,rsssf:nica2013:407,Wilbert Sánchez 5,decidido fora de campo; awarded to Real Estelí; abandoned at 0-1 in 67' due to
+2012-13-0140,2012/13,Final do Clausura,,,2013-06-08,,Walter Ferretti,Real Estelí,0,1,,,awd,,,,RSSSF,rsssf:nica2013:407,Wilbert Sánchez 5,decidido fora de campo; awarded to Real Estelí; abandoned at 0-1 in 67' due to crowd trouble
 2013-14-0001,2013/14,Apertura,,1,2013-08-03,,Real Estelí,Juventus de Managua,2,1,,,,,,,RSSSF,rsssf:nica2014:45,,
 2013-14-0002,2013/14,Apertura,,1,2013-08-03,,Walter Ferretti,ART Jalapa,1,2,,,,,,,RSSSF,rsssf:nica2014:47,,
 2013-14-0003,2013/14,Apertura,,1,2013-08-04,,Diriangén,Chinandega FC,3,1,,,,,,,RSSSF,rsssf:nica2014:50,,
@@ -2556,7 +2556,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2015-16-0033,2015/16,Apertura,,7,2015-09-27,,Deportivo Ocotal,UNAN Managua,1,3,,,,,,,RSSSF,rsssf:nica2016:132,,
 2015-16-0034,2015/16,Apertura,,7,2015-09-27,,Diriangén,Walter Ferretti,0,1,,,,,,,RSSSF,rsssf:nica2016:134,,
 2015-16-0035,2015/16,Apertura,,7,2015-11-04,,Real Estelí,ART Jalapa,4,0,,,,,,,RSSSF,rsssf:nica2016:137,,
-2015-16-0036,2015/16,Apertura,,8,2015-09-30,,Walter Ferretti,Chinandega FC,0,3,,,awd,,,,RSSSF,rsssf:nica2016:141,"Bernardo Laureiro 50pen,              used too many (6) foreign players","decidido fora de campo; awarded 0-3; originally 2-1, Ferretti"
+2015-16-0036,2015/16,Apertura,,8,2015-09-30,,Walter Ferretti,Chinandega FC,0,3,,,awd,,,,RSSSF,rsssf:nica2016:141,"Bernardo Laureiro 50pen, Gonzalo Ancheta 72; Erick Alcazar 34pen","decidido fora de campo; awarded 0-3; originally 2-1, Ferretti used too many (6) foreign players"
 2015-16-0037,2015/16,Apertura,,8,2015-09-30,,Real Madriz,Real Estelí,2,5,,,,,,,RSSSF,rsssf:nica2016:144,,
 2015-16-0038,2015/16,Apertura,,8,2015-09-30,,UNAN Managua,Juventus de Managua,1,0,,,,,,,RSSSF,rsssf:nica2016:146,,
 2015-16-0039,2015/16,Apertura,,8,2015-09-30,,Managua FC,Diriangén,3,1,,,,,,,RSSSF,rsssf:nica2016:148,,
@@ -3480,7 +3480,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2020-clausura-0075,2020 Clausura,Primeira fase,,15,2020-04-08,,Real Estelí,Juventus de Managua,0,0,,,,,,,RSSSF,rsssf:nica2020:425,,
 2020-clausura-0076,2020 Clausura,Primeira fase,,16,2020-04-11,,ART Jalapa,Diriangén,0,0,,,,,,,RSSSF,rsssf:nica2020:429,,
 2020-clausura-0077,2020 Clausura,Primeira fase,,16,2020-04-11,,Las Sabanas,Managua FC,0,1,,,,,,,RSSSF,rsssf:nica2020:430,,
-2020-clausura-0078,2020 Clausura,Primeira fase,,16,2020-04-11,,Juventus de Managua,Real Madriz,3,0,,,awd,,,,RSSSF,rsssf:nica2020:431,,decidido fora de campo; awarded 3-0; abandoned at 2-0 in 75';
+2020-clausura-0078,2020 Clausura,Primeira fase,,16,2020-04-11,,Juventus de Managua,Real Madriz,3,0,,,awd,,,,RSSSF,rsssf:nica2020:431,,decidido fora de campo; awarded 3-0; abandoned at 2-0 in 75'; Madriz walked off
 2020-clausura-0079,2020 Clausura,Primeira fase,,16,2020-04-12,,Chinandega FC,Real Estelí,1,3,,,,,,,RSSSF,rsssf:nica2020:433,,
 2020-clausura-0080,2020 Clausura,Primeira fase,,16,2020-04-12,,Deportivo Ocotal,Walter Ferretti,0,1,,,,,,,RSSSF,rsssf:nica2020:434,,
 2020-clausura-0081,2020 Clausura,Primeira fase,,17,2020-04-15,,Walter Ferretti,Las Sabanas,2,0,,,,,,,RSSSF,rsssf:nica2020:437,,
@@ -3953,8 +3953,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2022-apertura-0058,2022 Apertura,Primeira fase,,12,2022-10-02,,Diriangén,Deportivo Ocotal,6,1,,,,,,,RSSSF,rsssf:nica2023:155,,
 2022-apertura-0059,2022 Apertura,Primeira fase,,12,2022-10-02,,Real Estelí,Club Sport Sébaco,3,1,,,,,,,RSSSF,rsssf:nica2023:156,,
 2022-apertura-0060,2022 Apertura,Primeira fase,,12,2022-10-05,,UNAN Managua,ART Jalapa,2,2,,,,,,,RSSSF,rsssf:nica2023:158,,
-2022-apertura-0061,2022 Apertura,Primeira fase,,13,2022-10-22,,ART Jalapa,Managua FC,0,3,,,awd,,,,RSSSF,rsssf:nica2023:162,,"decidido fora de campo; awarded 0-3; originally 1-1, Jalapa"
-2022-apertura-0062,2022 Apertura,Primeira fase,,13,2022-10-22,,Deportivo Ocotal,UNAN Managua,2,3,,,,,,,RSSSF,rsssf:nica2023:163,,fielded ineligible player]
+2022-apertura-0061,2022 Apertura,Primeira fase,,13,2022-10-22,,ART Jalapa,Managua FC,0,3,,,awd,,,,RSSSF,rsssf:nica2023:162,,"decidido fora de campo; awarded 0-3; originally 1-1, Jalapa fielded ineligible player"
+2022-apertura-0062,2022 Apertura,Primeira fase,,13,2022-10-22,,Deportivo Ocotal,UNAN Managua,2,3,,,,,,,RSSSF,rsssf:nica2023:163,,
 2022-apertura-0063,2022 Apertura,Primeira fase,,13,2022-10-23,,Club Sport Sébaco,Matagalpa FC,2,1,,,,,,,RSSSF,rsssf:nica2023:165,,
 2022-apertura-0064,2022 Apertura,Primeira fase,,13,2022-10-23,,Juventus de Managua,Diriangén,2,4,,,,,,,RSSSF,rsssf:nica2023:166,,
 2022-apertura-0065,2022 Apertura,Primeira fase,,13,2022-10-23,,Walter Ferretti,Real Estelí,2,1,,,,,,,RSSSF,rsssf:nica2023:167,,
@@ -4742,7 +4742,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2026-apertura-0063,2026 Apertura,Primeira fase,,13,2026-10-18,,Club Sport Sébaco,ART Jalapa,1,4,,,,,,,RSSSF,rsssf:nica2027:166,,
 2026-apertura-0064,2026 Apertura,Primeira fase,,13,2026-10-18,,Walter Ferretti,Real Estelí,3,1,,,,,,,RSSSF,rsssf:nica2027:167,,
 2026-apertura-0065,2026 Apertura,Primeira fase,,13,2026-10-18,,Rancho Santana,Diriangén,0,1,,,,,,,RSSSF,rsssf:nica2027:168,,
-2026-apertura-0066,2026 Apertura,Primeira fase,,14,2026-10-24,,San Marcos FC,Matagalpa FC,0,3,,,awd,,,,RSSSF,rsssf:nica2027:172,,decidido fora de campo; awarded 0-3; originally 0-0
+2026-apertura-0066,2026 Apertura,Primeira fase,,14,2026-10-24,,San Marcos FC,Matagalpa FC,0,3,,,awd,,,,RSSSF,rsssf:nica2027:172,,"decidido fora de campo; awarded 0-3; originally 0-0; a Liga Primera (tabela de 03/12/2026, na Wikipédia es) conta 0-0, o placar de campo"
 2026-apertura-0067,2026 Apertura,Primeira fase,,14,2026-10-24,,Walter Ferretti,Rancho Santana,4,1,,,,,,,RSSSF,rsssf:nica2027:173,,
 2026-apertura-0068,2026 Apertura,Primeira fase,,14,2026-10-25,,ART Jalapa,UNAN Managua,2,0,,,,,,,RSSSF,rsssf:nica2027:175,,
 2026-apertura-0069,2026 Apertura,Primeira fase,,14,2026-10-25,,Diriangén,Club Sport Sébaco,3,1,,,,,,,RSSSF,rsssf:nica2027:176,,

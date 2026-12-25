@@ -66,7 +66,7 @@ EXPLICACOES: dict[str, list[str]] = {
     "2005": ["a lista dá o C&D com \"(?)\" e dá de novo o C&D em 2005/06: pode ser o mesmo título contado duas vezes (a "
              "RSSSF não tem página de 2005); as duas edições ficam, como na lista, até uma 3ª fonte decidir"],
     "2005/06": ["a página tem só a final (25 de fevereiro): C&D x NAGICO (National General Insurance Corporation), empate "
-                "sem placar (\"drw\") e 3-1 nos pênaltis; o jogo fica de fora (sem placar), e o NAGICO entra como vice; a "
+                "sem placar (\"drw\") e 3-1 nos pênaltis; a edição fica só com o campeão e o vice (o NAGICO), sem o jogo da final; a "
                 "nota da página: o FC Para Boys ficou em 3º (e foi o campeão da copa)"],
     "2006/07": ["a página tem só os 8 participantes e o campeão (D&P Connection FC, de Philipsburg; não é o C&D Connection)",
                 "o Jah Rebels de 2006/07 pode ser o campeão de Saint-Martin de 1997/98 (smn-1): a página não diz"],
@@ -77,7 +77,8 @@ EXPLICACOES: dict[str, list[str]] = {
                 "a tabela final aparece duas vezes na página (no começo e no fim) e conta uma vez; a \"Halfway Table\" é "
                 "parcial"],
     "2018/19": ["a página tem só parte dos jogos da fase regular (\"Available results and fixtures\"): muitos só com o "
-                "vencedor (\"bt\"/\"lt\", vitória sem placar conhecido), os empates sem placar (\"drw\") ficam de fora, "
+                "vencedor (\"bt\"/\"lt\", vitória sem placar conhecido), os empates sem placar (\"drw\") entram como empate sem "
+                "placar conhecido, "
                 "\"ppd\" e os jogos sem resultado também; a classificação da fase regular (\"Final Standings\") vem sem os "
                 "gols",
                 "o Funmakers desistiu depois de 5 jogos e os resultados dele foram anulados (fora da tabela); o jogo que "

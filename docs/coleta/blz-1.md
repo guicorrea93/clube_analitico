@@ -2,27 +2,27 @@
 
 Gerado por `python coleta/blz-1/importar.py`. Pacote em `data/coleta/blz-1/pacote/`.
 
-**Edições:** 55, uma por título da liga nacional, como a lista de campeões da RSSSF (`belizechamp.html`, 53 títulos de 1991 ao Opening 2026/27, com o vice), e 2011 e 2020 Clausura, abandonados sem campeão. Escopo aprovado pelo Guilherme em 22/12/2026 (opção A): de 2002/03 a 2004 a BPFL (a liga dissidente, com os clubes da liga nacional); 2021 Apertura e 2022 Clausura o FFB Top League, que substituiu a Premier League; de 2009 em diante o Fall/Opening é "AAAA Apertura" e o Spring/Closing "AAAA Clausura"; o "2006" da BPFL (agosto a dezembro) é "2006/07", como a página. Ficam de fora a liga de Belize City (1919/20 a 1978/79), a Inter-District (1952 a 1979/80), o torneio "A" da federação (2002/03 e 2003/04), as copas, a 2ª divisão (Super League) e o Clausura 2026/27, em andamento.
+**Edições:** 55, uma por título da liga nacional, como a lista de campeões da RSSSF (`belizechamp.html`, 53 títulos de 1991 ao Opening 2026/27, com o vice), e 2011 e 2020 Clausura, abandonados sem campeão. Escopo aprovado pelo Guilherme em 22/12/2026 (opção A): de 2002/03 a 2004 a BPFL (a liga dissidente, com os clubes da liga nacional); 2021 Apertura e 2022 Clausura o FFB Top League, que substituiu a Premier League; de 2009 em diante o Fall/Opening é "AAAA Apertura" e o Spring/Closing "AAAA Clausura"; o "2006" da BPFL (agosto a dezembro) é "2006/07", como a página. Ficam de fora a liga de Belize City (1919/20 a 1978/79), a Inter-District (1952 a 1979/80), o torneio "A" da federação (2002/03 e 2003/04), as copas, a Super League of Belize (liga não filiada à federação, de 2006 a 2011; D-221 B) e o Clausura 2026/27, em andamento.
 
 **Edições sem jogos (4) e com parte dos jogos (5):** 1991/92 a 1994/95 só o campeão (e o vice); 1991 e 1995/96 a 1997/98 com parte dos jogos.
 
 **Fonte:** RSSSF (`data/coleta/blz-1/rsssf/`). A ESPN não cobre a liga.
 
-**Clubes:** nomes e identidades no começo de `coleta/blz-1/clubes_blz.py` (Verdes = Real Verdes = Hankook Verdes; Belmopan Bandits = Internacional FC = Belmopan FC; Griga United = Dangriga Jaguars = Grigamandala; San Pedro Sea Hawks = Ambergris Turquoise...).
+**Clubes:** nomes e identidades no começo de `coleta/blz-1/clubes_blz.py` (Verdes = Real Verdes = Hankook Verdes; Belmopan Bandits = Internacional FC = Belmopan FC; Griga United = Dangriga Jaguars = Grigamandala; San Pedro Sea Hawks = Ambergris Turquoise...; decisões de 24/12/2026: Nizhee Corozal = La Victoria (D-222), Benque Viejo DC United = o Benque Viejo United de 2005/06 e 2006, com o de 2022 em diante à parte (D-223), Freedom Fighters = Toledo Ambassadors, que a RSSSF dá como "possibly" o mesmo (D-224)).
 
 **Pontos:** 3 por vitória.
 
 | Temporada | Clubes | Jogos (esperados) | Gols | c/ autor | Tabelas ok / div. | Campeão | Classificação |
 |---|---|---|---|---|---|---|---|
-| 1991 | 3 | 3 (3) | 5 | 4 | 0 / 0 | La Victoria | lista de campeões da RSSSF (belizechamp.html) |
-| 1991/92 | 0 | 0 (0) | 0 | 0 | 0 / 0 | La Victoria | lista de campeões da RSSSF (belizechamp.html) |
+| 1991 | 3 | 3 (3) | 5 | 4 | 0 / 0 | Nizhee Corozal | lista de campeões da RSSSF (belizechamp.html) |
+| 1991/92 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Nizhee Corozal | lista de campeões da RSSSF (belizechamp.html) |
 | 1992/93 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Acros | lista de campeões da RSSSF (belizechamp.html) |
-| 1993/94 | 0 | 0 (0) | 0 | 0 | 0 / 0 | La Victoria | lista de campeões da RSSSF (belizechamp.html) |
+| 1993/94 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Nizhee Corozal | lista de campeões da RSSSF (belizechamp.html) |
 | 1994/95 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Acros | lista de campeões da RSSSF (belizechamp.html) |
 | 1995/96 | 7 | 9 (9) | 25 | 0 | 0 / 0 | Juventus (Belize) | RSSSF (belize96) |
 | 1996/97 | 5 | 5 (5) | 9 | 0 | 0 / 0 | Juventus (Belize) | lista de campeões da RSSSF (belizechamp.html) |
 | 1997/98 | 6 | 15 (15) | 46 | 17 | 0 / 0 | Juventus (Belize) | lista de campeões da RSSSF (belizechamp.html) |
-| 1998/99 | 10 | 103 (104) | 298 | 3 | 0 / 1 | Juventus (Belize) | RSSSF (belize99 + jogos da fase final) |
+| 1998/99 | 10 | 104 (104) | 298 | 3 | 1 / 0 | Juventus (Belize) | RSSSF (belize99 + jogos da fase final) |
 | 1999/00 | 10 | 122 (122) | 347 | 7 | 1 / 0 | Sagitún | RSSSF (belize00 + jogos da fase final) |
 | 2000/01 | 12 | 164 (164) | 487 | 0 | 0 / 1 | Kulture Yabra | RSSSF (belize01 + jogos da fase final) |
 | 2001/02 | 10 | 104 (104) | 301 | 0 | 2 / 0 | Kulture Yabra | RSSSF (belize02 + jogos da fase final) |
@@ -75,9 +75,11 @@ Gerado por `python coleta/blz-1/importar.py`. Pacote em `data/coleta/blz-1/pacot
 ### 1991
 
 - a 1ª temporada semiprofissional: a página tem só a semifinal e a final
+- o La Victoria (hoje Nizhee Corozal, D-222) é campeão de 1991 (final com o Cemcol Milpros, 15/12/1991) e de 1991/92 (final com o Yabra SC), como a RSSSF (belizechamp e belize91: duas finais, com adversários diferentes); a Wikipédia en (Belize Premier Football League) tem um título só, "1991–92"; ficam as duas edições da RSSSF (BLZ1-009; falta conferir no Amandala de dez/1991 e de 1992)
 
 ### 1991/92
 
+- o La Victoria campeão de 1991 e de 1991/92, como a RSSSF; a Wikipédia en conta um título só ("1991–92"): ver 1991 (BLZ1-009)
 - só o campeão (lista da RSSSF, belizechamp.html): a RSSSF não tem os jogos desta temporada
 
 ### 1992/93
@@ -98,7 +100,7 @@ Gerado por `python coleta/blz-1/importar.py`. Pacote em `data/coleta/blz-1/pacot
 
 ### 1996/97
 
-- vitória do mandante sem placar conhecido — Juventus (Belize) La Victoria (s/d)
+- vitória do mandante sem placar conhecido — Juventus (Belize) Nizhee Corozal (s/d)
 - vitória do mandante sem placar conhecido — San Pedro Dolphins Juventud Benqueña (s/d)
 
 ### 1997/98
@@ -107,20 +109,19 @@ Gerado por `python coleta/blz-1/importar.py`. Pacote em `data/coleta/blz-1/pacot
 
 ### 1998/99
 
-- o empate sem placar "Southern U. drw Juventud (0-0?)" fica de fora (como na nca-1): a tabela da página tem um jogo e um empate a mais para os dois
+- o empate sem placar "Southern U. drw Juventud (0-0?)" entra como empate sem placar conhecido ("emp"; a conferência conta o empate sem gols), e a tabela da página fecha com os jogos
 - a página avisa que a sua tabela tem erros nos gols ("there is an obvious mistake in the goals against"): fica a tabela calculada pela página ("Overall Table"), que fecha com os jogos
 - "La Victoria Dolphins" é o San Pedro Dolphins, que mudou para Corozal; "Midsouth FC" é o Sagitún da 1ª rodada (as notas da página)
-- tabela publicada x jogos — belize99:230: Juventud Benqueña tabela [18, 5, 6, 7, 26, 34] jogos [17, 5, 5, 7, 26, 34] — faltam 1 jogo(s) do clube na página
-- tabela publicada x jogos — belize99:230: Southern United (Belize) tabela [18, 4, 3, 11, 14, 28] jogos [17, 4, 2, 11, 14, 28] — faltam 1 jogo(s) do clube na página
 - corrigido — Verdes FC x Juventud Benqueña (1998-09-06): pontos dados ao Juventud ("awarded to Juventud; originally 3-2")
 - corrigido — San Pedro Dolphins x Acros (1998-09-13): pontos dados ao Acros ("awarded to Acros; originally 2-2")
 - corrigido — Southern United (Belize) x Verdes FC (None): W.O. para o Southern United ("Verdes dns due to transport problems")
 - corrigido — Juventus (Belize) x Southern United (Belize) (1999-01-10): W.O. para o Juventus ("Juventus won by default")
-- W.O./pontos para o visitante — Verdes FC Juventud Benqueña (1998-09-06): awarded to Juventud; originally 3-2 but
-- W.O./pontos para o visitante — San Pedro Dolphins Acros (1998-09-13): awarded to Acros; originally 2-2 but La
+- W.O./pontos para o visitante — Verdes FC Juventud Benqueña (1998-09-06): awarded to Juventud; originally 3-2 but Verdes fielded ineligible player
+- W.O./pontos para o visitante — San Pedro Dolphins Acros (1998-09-13): awarded to Acros; originally 2-2 but La Victoria fielded too many foreigners
 - vitória do mandante sem placar conhecido — Griga United Southern United (Belize) (s/d)
 - W.O./pontos para o mandante — Juventus (Belize) Acros (s/d): bt (4-1?)
 - W.O./pontos para o visitante — Kulture Yabra San Pedro Dolphins (s/d): lt (0-4?)
+- empate sem placar conhecido — Southern United (Belize) Juventud Benqueña (s/d): (0-0?)
 - W.O./pontos para o visitante — Verdes FC Sagitún (s/d): lt (1-4?)
 - vitória do mandante sem placar conhecido — Griga United Belmopan Bandits (s/d)
 - W.O./pontos para o mandante — Southern United (Belize) Verdes FC (s/d): Verdes dns due to transport problems
@@ -130,7 +131,7 @@ Gerado por `python coleta/blz-1/importar.py`. Pacote em `data/coleta/blz-1/pacot
 
 - o Belmopan Bandits tem dois jogos em 18/11/1999 na página (o adiado da 6ª rodada e o da 7ª): ficam as datas da página
 - o quadrangular final ("Playoffs", 10 jogos por clube) dá 3 pontos à vitória no tempo normal, 2 na morte súbita e 1 nos pênaltis (a página); a final teve um 3º jogo ("Playoff [Jun 18]") depois de 2-0 e 0-2
-- W.O./pontos para o visitante — La Victoria San Pedro Dolphins (2000-05-28): awarded to San Pedro; Victoria dns
+- W.O./pontos para o visitante — Nizhee Corozal San Pedro Dolphins (2000-05-28): awarded to San Pedro; Victoria dns
 
 ### 2000/01
 
@@ -170,8 +171,9 @@ Gerado por `python coleta/blz-1/importar.py`. Pacote em `data/coleta/blz-1/pacot
 
 ### 2005
 
+- corrigido — Kremandala x Calcutta Bulls (2005-04-17): vitória dada ao Calcutta Bulls ("awarded win to Bulls, originally 2-2"); a tabela da página conta o jogo sem gols
 - vitória do visitante sem placar conhecido — Griga United Calcutta Bulls (2005-05-05)
-- W.O./pontos para o visitante — Kremandala Calcutta Bulls (2005-04-17): awarded win to Bulls,
+- W.O./pontos para o visitante — Kremandala 2-2 Calcutta Bulls (2005-04-17): awarded win to Bulls, originally 2-2
 - W.O./pontos para o mandante — Griga United Kulture Yabra (2005-04-24): awarded to Griga; Yabra dns
 
 ### 2005/06
@@ -188,14 +190,14 @@ Gerado por `python coleta/blz-1/importar.py`. Pacote em `data/coleta/blz-1/pacot
 - corrigido — Belmopan United x Juventus (Belize) (2005-11-13): o Juventus desistiu: pontos ao Belmopan United
 - corrigido — Mango Creek FC x Juventus (Belize) (2005-11-27): o Juventus desistiu: pontos ao Mango Creek
 - corrigido — New Site Erei x Juventus (Belize) (2005-12-04): o Juventus desistiu: pontos ao New Site Erei
-- W.O./pontos para o visitante — Juventus (Belize) Mango Creek FC (2005-10-10): Juventus withdrew, awarded
-- W.O./pontos para o mandante — New Site Erei Juventus (Belize) (2005-10-16): Juventus withdrew, awarded
-- W.O./pontos para o mandante — Calcutta Bulls Juventus (Belize) (2005-10-23): Juventus withdrew, awarded
-- W.O./pontos para o mandante — San Pedro Sea Hawks Juventus (Belize) (2005-10-30): Juventus withdrew, awarded
-- W.O./pontos para o mandante — Wagiya Juventus (Belize) (2005-11-06): Juventus withdrew, awarded
-- W.O./pontos para o mandante — Belmopan United Juventus (Belize) (2005-11-13): Juventus withdrew, awarded
-- W.O./pontos para o mandante — Mango Creek FC Juventus (Belize) (2005-11-27): Juventus withdrew, awarded
-- W.O./pontos para o mandante — New Site Erei Juventus (Belize) (2005-12-04): Juventus withdrew, awarded
+- W.O./pontos para o visitante — Juventus (Belize) Mango Creek FC (2005-10-10): Juventus withdrew, awarded to Mango Creek
+- W.O./pontos para o mandante — New Site Erei Juventus (Belize) (2005-10-16): Juventus withdrew, awarded to New Site Erei
+- W.O./pontos para o mandante — Calcutta Bulls Juventus (Belize) (2005-10-23): Juventus withdrew, awarded to Calcutta Bulls
+- W.O./pontos para o mandante — San Pedro Sea Hawks Juventus (Belize) (2005-10-30): Juventus withdrew, awarded to San Pedro Seahawks
+- W.O./pontos para o mandante — Wagiya Juventus (Belize) (2005-11-06): Juventus withdrew, awarded to Wagiya
+- W.O./pontos para o mandante — Belmopan United Juventus (Belize) (2005-11-13): Juventus withdrew, awarded to Belmopan United
+- W.O./pontos para o mandante — Mango Creek FC Juventus (Belize) (2005-11-27): Juventus withdrew, awarded to Mango Creek FC
+- W.O./pontos para o mandante — New Site Erei Juventus (Belize) (2005-12-04): Juventus withdrew, awarded to New Site Erei
 
 ### 2006
 
@@ -211,7 +213,7 @@ Gerado por `python coleta/blz-1/importar.py`. Pacote em `data/coleta/blz-1/pacot
 
 ### 2007/08
 
-- decidido fora de campo — San Pedro Dolphins Revolutionary Conquerors (2008-02-10): awarded 3-0,
+- decidido fora de campo — San Pedro Dolphins Revolutionary Conquerors (2008-02-10): awarded 3-0, Conquerors dns
 
 ### 2008
 
@@ -229,24 +231,25 @@ Gerado por `python coleta/blz-1/importar.py`. Pacote em `data/coleta/blz-1/pacot
 - não jogado — Belize Defence Force Nizhee Corozal (2009-10-03): Nizhee withdrew
 - anulado — FC Belize 0-2 Nizhee Corozal (2009-09-13): annulled
 - anulado — Nizhee Corozal 2-0 Wagiya (2009-09-20): annulled
-- anulado — Nizhee Corozal Verdes FC (2009-09-27): Verdes walked off at
-- decidido fora de campo — Wagiya Verdes FC (2009-11-08): awarded 0-3, Wagiya
+- anulado — Nizhee Corozal Verdes FC (2009-09-27): Verdes walked off at 1-0; result stood; annulled
+- decidido fora de campo — Wagiya Verdes FC (2009-11-08): awarded 0-3, Wagiya forfeited for lack of police security
 
 ### 2010 Clausura
 
-- decidido fora de campo — FC Belize Belmopan Blaze (2010-02-13): awarded 0-3;
+- decidido fora de campo — FC Belize Belmopan Blaze (2010-02-13): awarded 0-3; originally 2-1
 - não jogado — San Pedro Sea Dogs Georgetown Ibayani (2010-04-28)
-- decidido fora de campo — Georgetown Ibayani Shanaiah Corozal (2010-04-03): awarded 3-0; Shanaiah
+- decidido fora de campo — Georgetown Ibayani Shanaiah Corozal (2010-04-03): awarded 3-0; Shanaiah Corozal dns
 - vitória do visitante sem placar conhecido — Freedom Fighters Georgetown Ibayani (2010-05-05)
 - decidido fora de campo — Belize Defence Force FC Belize (2010-05-16): awarded 3-0; FC Belize walked off at 0-0
 
 ### 2010 Apertura
 
+- o vice "Toledo Ambassadors" é o Freedom Fighters (D-224 A): a página diz "possibly new name for Paradise Freedom Fighters" (provável, não certo), e na Wikipédia en o nome redireciona para o Valley Pride Freedom Fighters
 - decidido fora de campo — Verdes FC San Pedro Sea Dogs (2010-10-16): awarded 3-0, forfeit Sea Dogs
 - decidido fora de campo — Belmopan Blaze San Pedro Sea Dogs (2010-11-27): awarded 3-0
 - decidido fora de campo — San Pedro Sea Dogs Verdes FC (2010-12-05): awarded 0-3
 - decidido fora de campo — San Pedro Sea Dogs San Felipe Barcelona (2010-12-12): awarded 0-3
-- decidido fora de campo — Toledo Ambassadors San Pedro Sea Dogs (2010-12-19): awarded 3-0
+- decidido fora de campo — Freedom Fighters San Pedro Sea Dogs (2010-12-19): awarded 3-0
 - decidido fora de campo — San Pedro Sea Dogs Griga United (2010-12-23): awarded 0-3
 
 ### 2011 Clausura
@@ -349,7 +352,7 @@ Gerado por `python coleta/blz-1/importar.py`. Pacote em `data/coleta/blz-1/pacot
 - decidido fora de campo — Verdes FC Port Layola (2023-01-29): awarded 3-0, Port Layola fielded ineligible player
 - decidido fora de campo — San Pedro Pirates Belmopan Bandits (2023-03-18): awarded 3-0, Internacional dns
 - abandonado/suspenso, sem valer — Port Layola Verdes FC (2023-03-19): abandoned at 0-0 at half-time due to heavy rain
-- não jogado — San Pedro Pirates Verdes FC (2023-04-08): match not played as hosts failed to
+- não jogado — San Pedro Pirates Verdes FC (2023-04-08): match not played as hosts failed to provide accommodation for all referees
 
 ### 2023 Apertura
 

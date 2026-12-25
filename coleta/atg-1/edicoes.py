@@ -156,7 +156,10 @@ for _t in _TEMPORADAS:
     EDICOES.append(_e(_t, _a0, _a1, [(_pg, _ini, _fim(_pg, _ini, _FIM_PREMIER))], _nome(_t)))
 # 1974/75: só a tabela final da página (antig74), sem os jogos
 EDICOES[next(i for i, x in enumerate(EDICOES) if x.temporada == "1974/75")] = _e(
-    "1974/75", 1974, 1975, [], _nome("1974/75"), tabelas=[("antig74", 12, 24)], obs="só a tabela final da página (antig74), sem os jogos")
+    "1974/75", 1974, 1975, [], _nome("1974/75"), tabelas=[("antig74", 12, 24)],
+    obs="só a tabela final da página (antig74), sem os jogos; o Aston Villa da tabela fica no mesmo clube do Villa Lions / "
+        "Aston Villa (Antígua) de hoje (D-138 b), com dúvida: a Wikipédia en dá o clube como fundado em 1968, como Villa "
+        "Lions, mas nenhuma fonte liga o Aston Villa de 1974/75 a ele (ATG1-003)")
 
 # 2019/20: abandonado pela pandemia de covid-19, sem campeão (lista da RSSSF: "abandoned")
 next(x for x in EDICOES if x.temporada == "2019/20").sem_campeao = (
@@ -180,7 +183,8 @@ EDICOES[_i] = _e("2011/12", 2011, 2012, [], _nome("2011/12"), tabelas=EDICOES[_i
                      "com o placar (D-139; as datas do ogol nas temporadas antigas erram um dia); a soma deles dá a tabela em 7 "
                      "dos 10 clubes, e All Saints United, Willikies e Empire diferem em um gol")
 
-# 1983/84 e 1994/95 (ATG1-010): o rebaixado que a nota dá, sem a posição (o banco pede a posição: fica só na observação)
+# 1983/84 e 1994/95 (ATG1-010): o rebaixado que a nota dá, sem a posição (entra no fim da classificação, sem números, pela
+# explicacoes.REBAIXADOS_OUTRAS_FONTES; a observação da edição repete a frase)
 next(x for x in EDICOES if x.temporada == "1983/84").obs += (
     "; o Empire caiu (lista de campeões, [*5]: \"they were first relegated in 1984 but immediately returned\"), em posição que "
     "a página não dá")

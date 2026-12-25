@@ -1,4 +1,9 @@
 partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+2001-0001,Notre Dame SC,KIrk Cox,,,normal,RSSSF
+2001-0001,Notre Dame SC,KIrk Cox,,,normal,RSSSF
+2001-0001,Notre Dame SC,KIrk Cox,,,normal,RSSSF
+2001-0001,Notre Dame SC,KIrk Cox,,,normal,RSSSF
+2001-0001,Notre Dame SC,Troy Callender,,,normal,RSSSF
 2001-0002,Youth Milan,Paul Lovell,,,normal,RSSSF
 2001-0002,Paradise (Barbados),Kenroy Skinner,,,normal,RSSSF
 2001-0003,Pride of Gall Hill,Dylan Marius,,,normal,RSSSF
@@ -6,19 +11,63 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0003,Pride of Gall Hill,Julian Mottley,,,normal,RSSSF
 2001-0003,Brittons Hill,Rivierre Williams,,,normal,RSSSF
 2001-0004,Barbados U-21,Romelle Burgess,,,normal,RSSSF
+2001-0005,Youth Milan,Michael Forde,,,normal,RSSSF
+2001-0005,Youth Milan,Michael Forde,,,normal,RSSSF
+2001-0005,Youth Milan,Michael Forde,,,normal,RSSSF
+2001-0005,Youth Milan,Norman Forde,,,normal,RSSSF
+2001-0005,Youth Milan,Norman Forde,,,normal,RSSSF
+2001-0005,Youth Milan,Kenroy Skinner,,,normal,RSSSF
 2001-0006,Pride of Gall Hill,Julian Thorington,,,normal,RSSSF
 2001-0006,Pride of Gall Hill,Richard Dixon,,,normal,RSSSF
+2001-0007,Brittons Hill,Troy Proverbs,,,normal,RSSSF
+2001-0007,Brittons Hill,Rivierre Williams,,,normal,RSSSF
+2001-0007,Notre Dame SC,Ryan Lucas,,,normal,RSSSF
+2001-0007,Notre Dame SC,Ryan Lucas,,,normal,RSSSF
+2001-0007,Notre Dame SC,Troy Callender,,,normal,RSSSF
+2001-0007,Notre Dame SC,Troy Callender,,,normal,RSSSF
+2001-0007,Notre Dame SC,Kirk Cox,,,normal,RSSSF
+2001-0007,Notre Dame SC,Wayne Sobers,,,normal,RSSSF
+2001-0008,Paradise (Barbados),Paul Lovell,,,normal,RSSSF
+2001-0008,Paradise (Barbados),Paul Lovell,,,normal,RSSSF
+2001-0008,Paradise (Barbados),Peter Stoute,,,normal,RSSSF
+2001-0009,Youth Milan,Kenroy Skinner,,,normal,RSSSF
+2001-0009,Youth Milan,Kenroy Skinner,,,normal,RSSSF
+2001-0009,Youth Milan,Kenroy Skinner,,,normal,RSSSF
+2001-0009,Youth Milan,Kirk Babb,,,normal,RSSSF
+2001-0009,Brittons Hill,Willis Pilgrim,,,normal,RSSSF
 2001-0010,Haynesville United,Troy Jones,,,normal,RSSSF
 2001-0010,Haynesville United,Henderson Jones,,,normal,RSSSF
 2001-0010,Benfica (Barbados),Emmerson Webster,,,normal,RSSSF
+2001-0011,Pride of Gall Hill,Seon Brathwaite,,,normal,RSSSF
+2001-0011,Pride of Gall Hill,Kenny Sealy,,,normal,RSSSF
+2001-0011,Paradise (Barbados),Peter Stoute,,,normal,RSSSF
+2001-0011,Paradise (Barbados),Peter Stoute,,,normal,RSSSF
+2001-0011,Paradise (Barbados),Ryan Brewster,,,normal,RSSSF
+2001-0012,Benfica (Barbados),Adrian Walters,,,normal,RSSSF
+2001-0012,Benfica (Barbados),,,,normal,RSSSF
+2001-0012,Benfica (Barbados),,,,normal,RSSSF
+2001-0012,Barbados U-21,Curtis Odle,,,normal,RSSSF
+2001-0012,Barbados U-21,Curtis Odle,,,normal,RSSSF
+2001-0012,Barbados U-21,Shane Cox,,,normal,RSSSF
+2001-0012,Barbados U-21,Angus Doyle,,,normal,RSSSF
 2001-0013,Notre Dame SC,Ryan Lucas,,,normal,RSSSF
 2001-0013,Notre Dame SC,Llewellyn Riley,,,normal,RSSSF
 2001-0013,Pinelands,Anderson Mayers,,,normal,RSSSF
+2001-0014,Brittons Hill,Rivierre Williams,,,normal,RSSSF
+2001-0014,Brittons Hill,Rivierre Williams,,,normal,RSSSF
+2001-0014,Brittons Hill,Jeffrey Williams,,,normal,RSSSF
+2001-0014,Haynesville United,Terry Odle,,,normal,RSSSF
+2001-0014,Haynesville United,Troy Carew,,,normal,RSSSF
+2001-0014,Haynesville United,Marcus Best,,,normal,RSSSF
 2001-0015,Pinelands,Anderson Mayers,,,normal,RSSSF
 2001-0015,Pinelands,Michael Harewood,,,normal,RSSSF
 2001-0016,Brittons Hill,Troy Proverbs,,,normal,RSSSF
 2001-0016,Barbados U-21,Shane Cox,,,normal,RSSSF
 2001-0016,Barbados U-21,Neil Harvey,,,normal,RSSSF
+2001-0017,Notre Dame SC,Llewellyn Riley,,,normal,RSSSF
+2001-0017,Notre Dame SC,,,,normal,RSSSF
+2001-0017,Barbados U-21,Angus Doyle,,,normal,RSSSF
+2001-0017,Barbados U-21,Neil Harvey,,,normal,RSSSF
 2001-0018,Pinelands,Andrew Tudor,,,normal,RSSSF
 2001-0018,Youth Milan,Michael Forde,,,normal,RSSSF
 2001-0018,Youth Milan,Norman Forde,,,normal,RSSSF
@@ -27,18 +76,43 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0020,Brittons Hill,Russell Norville,,,normal,RSSSF
 2001-0020,Paradise (Barbados),Peter Stoute,,,normal,RSSSF
 2001-0020,Paradise (Barbados),Dwayne Gale,,,normal,RSSSF
+2001-0021,Paradise (Barbados),Peter Stoute,,,normal,RSSSF
+2001-0021,Paradise (Barbados),Peter Stoute,,,normal,RSSSF
+2001-0021,Paradise (Barbados),Dwayne Gale,,,normal,RSSSF
+2001-0021,Paradise (Barbados),Dwayne Gale,,,normal,RSSSF
 2001-0023,Paradise (Barbados),Dwayne Gale,,,normal,RSSSF
 2001-0023,Paradise (Barbados),Ryan Brewster,,,normal,RSSSF
 2001-0023,Notre Dame SC,Ryan Lucas,,,normal,RSSSF
 2001-0026,Haynesville United,Chasley Jones,,,normal,RSSSF
 2001-0026,Haynesville United,Troy Charles,,,normal,RSSSF
 2001-0026,Pride of Gall Hill,Dylan Marius,,,normal,RSSSF
+2001-0027,Paradise (Barbados),Dwayne Gale,,,normal,RSSSF
+2001-0027,Paradise (Barbados),Dwayne Gale,,,normal,RSSSF
+2001-0027,Paradise (Barbados),Dwayne Gale,,,normal,RSSSF
+2001-0027,Benfica (Barbados),Robert Lashley,,,normal,RSSSF
 2001-0028,Pinelands,Rohan Hall,,,normal,RSSSF
 2001-0028,Brittons Hill,Albert Mapp,,,normal,RSSSF
 2001-0029,Youth Milan,Wayne Hunte,,,normal,RSSSF
+2001-0030,Notre Dame SC,Ryan Lucas,,,normal,RSSSF
+2001-0030,Notre Dame SC,Ryan Lucas,,,normal,RSSSF
 2001-0031,Paradise (Barbados),Peter Stoute,,,normal,RSSSF
 2001-0031,Paradise (Barbados),Randy Burrowes,,,normal,RSSSF
 2001-0031,Paradise (Barbados),Lesron DeFreitas,,,normal,RSSSF
+2001-0032,Youth Milan,Rommel Corbin,,,normal,RSSSF
+2001-0032,Youth Milan,Norman Forde,,,normal,RSSSF
+2001-0032,Youth Milan,Norman Forde,,,normal,RSSSF
+2001-0032,Youth Milan,Wayne Hunte,,,normal,RSSSF
+2001-0032,Youth Milan,Michael Forde,,,normal,RSSSF
+2001-0032,Youth Milan,Dwayne Griffith,,,normal,RSSSF
+2001-0032,Haynesville United,Terry Odle,,,normal,RSSSF
+2001-0033,Benfica (Barbados),Robert Lashley,,,normal,RSSSF
+2001-0033,Benfica (Barbados),,,,normal,RSSSF
+2001-0034,Haynesville United,Troy Charles,,,normal,RSSSF
+2001-0034,Barbados U-21,Curtis Odle,,,normal,RSSSF
+2001-0034,Barbados U-21,Curtis Odle,,,normal,RSSSF
+2001-0034,Barbados U-21,Elvis DeFreitas,,,normal,RSSSF
+2001-0034,Barbados U-21,Jamal Newton,,,normal,RSSSF
+2001-0034,Barbados U-21,Dwayne Sandford,,,normal,RSSSF
 2001-0035,Notre Dame SC,Ryan Lucas,,,normal,RSSSF
 2001-0035,Youth Milan,Michael Forde,,,normal,RSSSF
 2002-0001,Notre Dame SC,Llewellyn Riley,19,,normal,RSSSF
@@ -142,7 +216,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0016,Paradise (Barbados),Ryan Brewster,30,,normal,RSSSF
 2003-0016,Paradise (Barbados),Ryan Brewster,81,,normal,RSSSF
 2003-0016,Brittons Hill,Anthony Cumberbatch,45,,normal,RSSSF
+2003-0017,Ivy Rovers,,23,,contra,RSSSF
+2003-0017,Ivy Rovers,Kerry Lovell,33,,normal,RSSSF
 2003-0018,Barbados Defence Force,Adrian Forde,71,,normal,RSSSF
+2003-0019,Youth Milan,Michael Forde,25,,normal,RSSSF
+2003-0019,Youth Milan,Michael Forde,39,,normal,RSSSF
+2003-0019,Youth Milan,,75,,contra,RSSSF
+2003-0019,Benfica (Barbados),Rommel Gittens,35,,normal,RSSSF
+2003-0019,Benfica (Barbados),Malcolm Marshall,78,,normal,RSSSF
 2003-0020,Barbados Defence Force,Ramuel Miller,11,,normal,RSSSF
 2003-0020,Barbados Defence Force,Adrian Forde,46,,normal,RSSSF
 2003-0020,Barbados Defence Force,Chastley Jones,73,,normal,RSSSF
@@ -199,6 +280,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0035,Notre Dame SC,Ryan Lucas,86,,normal,RSSSF
 2003-0035,Ivy Rovers,Tyrone Davis,68,,normal,RSSSF
 2003-0035,Ivy Rovers,Rufus Boyce,89,,normal,RSSSF
+2003-0050,Barbados Defence Force,,5,,contra,RSSSF
+2003-0050,Barbados Defence Force,Azaard Weekes,30,,normal,RSSSF
+2003-0050,Barbados Defence Force,Adrian Forde,35,,normal,RSSSF
+2003-0050,Barbados Defence Force,Henderson Forde,64,,normal,RSSSF
+2003-0050,Benfica (Barbados),Shavar Jones,82,,normal,RSSSF
 2003-0051,Paradise (Barbados),Dwayne Gale,5,,normal,RSSSF
 2003-0051,Paradise (Barbados),Dwayne Gale,28,,normal,RSSSF
 2003-0051,Paradise (Barbados),Dwayne Gale,62,,normal,RSSSF
@@ -217,6 +303,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0054,Haynesville United,David Henry,,,normal,RSSSF
 2003-0054,Haynesville United,Richard Dixon,,,normal,RSSSF
 2003-0055,Silver Sands,Peter Stoute,88,,normal,RSSSF
+2003-0062,Notre Dame SC,Llewellyn Riley,7,,normal,RSSSF
+2003-0062,Notre Dame SC,,20,,contra,RSSSF
+2003-0062,Notre Dame SC,Ryan James,58,,normal,RSSSF
+2003-0062,Notre Dame SC,Christopher Holmes,72,,normal,RSSSF
+2003-0062,Youth Milan,Kenroy Skinner,27,,normal,RSSSF
+2003-0063,Paradise (Barbados),Dwayne Gale,51,,normal,RSSSF
+2003-0063,Paradise (Barbados),,59,,contra,RSSSF
+2003-0063,Barbados Defence Force,Sean Greenidge,48,,normal,RSSSF
+2003-0063,Barbados Defence Force,Barry Skeete,83,,normal,RSSSF
 2004-0001,Barbados Defence Force,Adrian Forde,15,,normal,RSSSF
 2004-0002,Eden Stars,Ishmael Primus,18,,normal,RSSSF
 2004-0004,Silver Sands,Victor Ward,23,,normal,RSSSF
@@ -238,6 +333,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0010,Beverley Hills,Ryan Wickham,28,,normal,RSSSF
 2004-0010,Beverley Hills,Dwayne Standford,40,,normal,RSSSF
 2004-0010,Youth Milan,Michael forde,17,,normal,RSSSF
+2004-0011,Notre Dame SC,Ryan Lucas,3,,normal,RSSSF
+2004-0011,Notre Dame SC,Ryan Lucas,36,,normal,RSSSF
+2004-0011,Notre Dame SC,Ryan Lucas,88,,normal,RSSSF
+2004-0011,Notre Dame SC,,49,,contra,RSSSF
 2004-0012,Pride of Gall Hill,Quincy Atherley,42,,normal,RSSSF
 2004-0012,Pride of Gall Hill,Quincy Atherley,78,,normal,RSSSF
 2004-0012,Pride of Gall Hill,Andrew “Roberto Carlos” Tudor,45,,normal,RSSSF
@@ -258,6 +357,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0019,Ivy Rovers,Troy Dixon,24,,normal,RSSSF
 2004-0019,Ivy Rovers,Dylan Marius,85,,normal,RSSSF
 2004-0019,St. John Sonnets,Ryan Hurdle,68,,normal,RSSSF
+2004-0020,Beverley Hills,Dwayne Standford,50,,normal,RSSSF
+2004-0020,Beverley Hills,Dwayne Standford,,,normal,RSSSF
+2004-0020,Beverley Hills,Ryan Wickham,64,,penalti,RSSSF
+2004-0020,Ellerton,Basil Burke,5,,normal,RSSSF
 2004-0021,Barbados Defence Force,Barry Skeete,10,,normal,RSSSF
 2004-0021,Barbados Defence Force,Adrian Forde,59,,normal,RSSSF
 2004-0022,Pride of Gall Hill,Ryan Griffith,75,,normal,RSSSF
@@ -311,6 +414,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0040,Tudor Bridge,Terrance Lewis,48,,normal,RSSSF
 2006-0040,Tudor Bridge,Renaldo Fenty,75,,normal,RSSSF
 2006-0040,Barbados Defence Force,Jonathan Straker,22,,normal,RSSSF
+2006-0041,Beverley Hills,Carlos Nicholls,40,,normal,RSSSF
+2006-0041,Beverley Hills,,49,,contra,RSSSF
+2006-0041,Beverley Hills,Dwayne Stanford,58,,normal,RSSSF
+2006-0041,Beverley Hills,Dwayne Stanford,68,,normal,RSSSF
 2006-0043,Tudor Bridge,Orlando Jilgeous,45,,normal,RSSSF
 2006-0044,Silver Sands,Jason Blackman,24,,normal,RSSSF
 2006-0044,Silver Sands,Ryan Brewster,33,,normal,RSSSF
@@ -334,6 +441,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0053,Notre Dame SC,Llewellyn Riley,79,,normal,RSSSF
 2006-0062,Pride of Gall Hill,Quincy Atherley,40,,normal,RSSSF
 2006-0062,Pride of Gall Hill,Lionel Paul,66,,normal,RSSSF
+2006-0063,Notre Dame SC,Dwayne Gale,30,,normal,RSSSF
+2006-0063,Notre Dame SC,Terry Odle,44,,normal,RSSSF
+2006-0063,Notre Dame SC,Llewellyn Riley,89,,normal,RSSSF
+2006-0063,Eden Stars,,10,,normal,RSSSF
 2006-0066,Notre Dame SC,Dwayne Gale,18,,normal,RSSSF
 2006-0066,Notre Dame SC,Gregory Richardson,36,,normal,RSSSF
 2006-0066,Notre Dame SC,John Parris,70,,normal,RSSSF
@@ -392,6 +503,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0003,Brittons Hill,Travis Coppin,81,,normal,RSSSF
 2007-0003,Brittons Hill,Travis Coppin,85,,normal,RSSSF
 2007-0004,Pride of Gall Hill,Oscar Nero,65,,normal,RSSSF
+2007-0005,Tudor Bridge,Sherwin Cadogan,21,,normal,RSSSF
+2007-0005,Tudor Bridge,Sherwin Cadogan,39,,normal,RSSSF
+2007-0005,Tudor Bridge,Orlando Jilgeous,35,,penalti,RSSSF
+2007-0005,Notre Dame SC,Jeffrey Williams,24,,normal,RSSSF
+2007-0005,Notre Dame SC,Jeffrey Williams,44,,normal,RSSSF
+2007-0005,Notre Dame SC,,67,,contra,RSSSF
 2007-0006,Technico,Jason Smith,14,,normal,RSSSF
 2007-0006,Brittons Hill,Rondell Vaughn,27,,normal,RSSSF
 2007-0006,Brittons Hill,Dwayne Lynch,41,,normal,RSSSF
@@ -485,6 +602,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0030,Notre Dame SC,Terry Odle,58,,normal,RSSSF
 2007-0030,Notre Dame SC,Terry Odle,67,,normal,RSSSF
 2007-0030,Notre Dame SC,Curtis Odle,65,,normal,RSSSF
+2007-0031,Eden Stars,Nicholas King,3,,normal,RSSSF
+2007-0031,Eden Stars,Deomaji Samuels,10,,normal,RSSSF
+2007-0031,Eden Stars,Ishmael Primus,63,,normal,RSSSF
+2007-0031,Youth Milan,,18,,contra,RSSSF
+2007-0031,Youth Milan,Troy Johnson,45,,normal,RSSSF
+2007-0031,Youth Milan,Kenroy Skinner,62,,normal,RSSSF
+2007-0031,Youth Milan,Kenroy Skinner,81,,normal,RSSSF
+2007-0031,Youth Milan,Jason Blackman,84,,normal,RSSSF
+2007-0032,Technico,,67,,contra,RSSSF
 2007-0033,Notre Dame SC,John Hawkesworth,11,,normal,RSSSF
 2007-0033,Notre Dame SC,Rudi Grosvenor,37,,normal,RSSSF
 2007-0033,Notre Dame SC,John Parris,76,,normal,RSSSF
@@ -494,6 +620,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0035,Tudor Bridge,Rohan Johnson,12,,normal,RSSSF
 2007-0035,Brittons Hill,Anthony Cumberbatch,48,,normal,RSSSF
 2007-0035,Brittons Hill,Walton Burrowes,84,,normal,RSSSF
+2007-0036,Haggatt Hall,,32,,contra,RSSSF
 2007-0037,Eden Stars,Deomaji Samuels,44,,normal,RSSSF
 2007-0037,Pride of Gall Hill,Kevin Moore,14,,normal,RSSSF
 2007-0037,Pride of Gall Hill,Kevin Moore,30,,normal,RSSSF
@@ -511,6 +638,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0041,Eden Stars,Deomaji Samuels,90,3,normal,RSSSF
 2007-0042,Technico,Lloyd Wilkinson,41,,normal,RSSSF
 2007-0042,Technico,Lloyd Wilkinson,75,,normal,RSSSF
+2007-0044,Youth Milan,Michael Forde,78,,normal,RSSSF
+2007-0044,Youth Milan,Norman Forde,85,,normal,RSSSF
+2007-0044,Barbados Defence Force,,21,,contra,RSSSF
+2007-0044,Barbados Defence Force,Riverre Williams,30,,normal,RSSSF
+2007-0044,Barbados Defence Force,Riverre Williams,85,,normal,RSSSF
 2007-0045,Pride of Gall Hill,Carlos Nicholls,52,,normal,RSSSF
 2007-0045,Pride of Gall Hill,Andrew Tudor,87,,normal,RSSSF
 2007-0045,Pride of Gall Hill,Jason Goodridge,90,2,normal,RSSSF
@@ -624,6 +756,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0083,Technico,Donovan Lavine,83,,normal,RSSSF
 2007-0083,Notre Dame SC,John Parris,13,,normal,RSSSF
 2007-0083,Notre Dame SC,John Parris,90,,normal,RSSSF
+2007-0084,Silver Sands,Paul Lovell,33,,normal,RSSSF
+2007-0084,Silver Sands,Paul Lovell,43,,normal,RSSSF
+2007-0084,Barbados Defence Force,Jermaine Boyce,22,,normal,RSSSF
+2007-0084,Barbados Defence Force,Dwayne McClean,26,,normal,RSSSF
+2007-0084,Barbados Defence Force,,29,,contra,RSSSF
 2007-0085,Brittons Hill,Dwayne Lynch,19,,normal,RSSSF
 2007-0085,Brittons Hill,Dwayne Lynch,57,,normal,RSSSF
 2007-0085,Brittons Hill,Dwayne Lynch,73,,normal,RSSSF
@@ -644,6 +781,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0088,Pride of Gall Hill,Andrew Tudor,80,,normal,RSSSF
 2007-0089,Brittons Hill,Travis Coppin,31,,normal,RSSSF
 2007-0089,Brittons Hill,Rondelle Vaughn,86,,normal,RSSSF
+2007-0090,Barbados Defence Force,,6,,contra,RSSSF
+2007-0090,Barbados Defence Force,Jamar watson,50,,normal,RSSSF
+2007-0090,Barbados Defence Force,Dwayne McClean,54,,normal,RSSSF
+2007-0090,Barbados Defence Force,Dwayne McClean,56,,normal,RSSSF
+2007-0090,Barbados Defence Force,Jermaine Boyce,82,,normal,RSSSF
 2008-0006,Notre Dame SC,Norman Forde,27,,normal,RSSSF
 2008-0006,Notre Dame SC,Norman Forde,89,,penalti,RSSSF
 2008-0006,Notre Dame SC,Jeffrey Williams,90,1,normal,RSSSF
@@ -657,6 +799,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0009,Technico,Maradona Lavine,82,,penalti,RSSSF
 2008-0010,Barbados Defence Force,Carl Joseph,56,,normal,RSSSF
 2008-0011,Maxwell,Shane Cox,80,,normal,RSSSF
+2008-0012,Silver Sands,Paul Lovell,40,,normal,RSSSF
+2008-0012,Silver Sands,Timothy Walton,52,,normal,RSSSF
+2008-0012,Silver Sands,Troy Callender,54,,normal,RSSSF
+2008-0012,Brittons Hill,,18,,contra,RSSSF
+2008-0012,Brittons Hill,Omar Archer,65,,normal,RSSSF
+2008-0012,Brittons Hill,Walton Burrowes,88,,normal,RSSSF
 2008-0013,Notre Dame SC,John Parris,38,,normal,RSSSF
 2008-0013,Barbados Defence Force,Greg Belle,90,,normal,RSSSF
 2008-0014,Paradise (Barbados),Mustaffa Haqq,33,,normal,RSSSF
@@ -881,6 +1029,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0081,Pride of Gall Hill,Carlos Nicholls,77,,normal,RSSSF
 2008-0081,Pride of Gall Hill,Sherwin Success,90,1,normal,RSSSF
 2008-0082,Youth Milan,Angus Doyle,10,,normal,RSSSF
+2008-0083,Technico,Lloyd Wilkinson,60,,normal,RSSSF
+2008-0083,Notre Dame SC,,26,,contra,RSSSF
 2008-0084,Paradise (Barbados),Randy Burrowes,23,,normal,RSSSF
 2008-0085,Haggatt Hall,Marlon Headly,10,,normal,RSSSF
 2008-0085,Silver Sands,Jamar Harewood,49,,normal,RSSSF
@@ -916,6 +1066,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0094,Barbados Defence Force,Rohan Hall,8,,normal,RSSSF
 2008-0094,Barbados Defence Force,Riviere Williams,85,,normal,RSSSF
 2008-0095,Notre Dame SC,Llewellyn Riley,34,,normal,RSSSF
+2008-0096,Barbados Defence Force,Robert Charles,8,,normal,RSSSF
+2008-0096,Barbados Defence Force,Riviere Williams,13,,normal,RSSSF
+2008-0096,Barbados Defence Force,Mario Harte,15,,normal,RSSSF
+2008-0096,Barbados Defence Force,Jamar Watson,19,,normal,RSSSF
+2008-0096,Barbados Defence Force,Jamar Watson,20,,normal,RSSSF
 2008-0097,Pride of Gall Hill,Ryan Griffith,15,,normal,RSSSF
 2008-0097,Pride of Gall Hill,Ryan Griffith,56,,normal,RSSSF
 2008-0097,Pride of Gall Hill,Sherwin Success,43,,normal,RSSSF
@@ -926,6 +1081,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0098,Notre Dame SC,John Parris,47,,normal,RSSSF
 2008-0098,Notre Dame SC,John Parris,60,,normal,RSSSF
 2008-0098,Brittons Hill,Omar Archer,45,,normal,RSSSF
+2008-0099,Technico,Donovan Lavine,28,,normal,RSSSF
+2008-0099,Technico,Lloyd Wilkinson,50,,normal,RSSSF
+2008-0099,Haggatt Hall,,84,,contra,RSSSF
 2008-0101,Notre Dame SC,Llewellyn Riley,6,,normal,RSSSF
 2008-0101,Notre Dame SC,Llewellyn Riley,19,,normal,RSSSF
 2008-0101,Notre Dame SC,Llewellyn Riley,90,,normal,RSSSF
@@ -954,7 +1112,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0105,Paradise (Barbados),Shane Callender,61,,normal,RSSSF
 2008-0105,Paradise (Barbados),Jamal Chandler,57,,normal,RSSSF
 2008-0105,Paradise (Barbados),Jamal Chandler,84,,normal,RSSSF
-2008-0105,Paradise (Barbados),one scorer not known,,,normal,RSSSF
+2008-0105,Paradise (Barbados),,,,normal,RSSSF
 2008-0106,Barbados Defence Force,Mario Harte,5,,normal,RSSSF
 2008-0106,Barbados Defence Force,Mario Harte,6,,normal,RSSSF
 2008-0106,Barbados Defence Force,Mario Harte,28,,normal,RSSSF
@@ -1023,6 +1181,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0007,Brittons Hill,Gregory Goodridge,,,normal,RSSSF
 2009-0007,Brittons Hill,Edwin Brereton,,,normal,RSSSF
 2009-0007,Brittons Hill,Henderson Richards,,,normal,RSSSF
+2009-0008,Eden Stars,,,,contra,RSSSF
+2009-0008,Pride of Gall Hill,Andrew Butcher,,,normal,RSSSF
+2009-0008,Pride of Gall Hill,Jason Goodridge,,,normal,RSSSF
 2009-0009,Youth Milan,Damien William,11,,normal,RSSSF
 2009-0009,Youth Milan,Rommell Corbin,58,,normal,RSSSF
 2009-0009,Technico,Donovan Lavine,35,,normal,RSSSF
@@ -1043,6 +1204,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0014,Weymouth Wales,Corey Griffith,44,,normal,RSSSF
 2009-0014,Weymouth Wales,Shane Welch,49,,normal,RSSSF
 2009-0014,Weymouth Wales,Shane Welch,51,,normal,RSSSF
+2009-0015,Barbados Defence Force,Mario Harte,,,normal,RSSSF
+2009-0015,Brittons Hill,Gregory Goodridge,,,normal,RSSSF
+2009-0015,Brittons Hill,Henderson Richards,,,normal,RSSSF
 2009-0016,Silver Sands,Lloyd Wilkinson,66,,normal,RSSSF
 2009-0017,Pride of Gall Hill,Ryan Griffith,35,,normal,RSSSF
 2009-0017,Barbados Defence Force,Mario Harte,85,,normal,RSSSF
@@ -1054,6 +1218,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0021,Technico,Maradona Lavine,89,,normal,RSSSF
 2009-0021,Silver Sands,Paul Lovell,50,,normal,RSSSF
 2009-0021,Silver Sands,Lloyd Wilkinson,56,,normal,RSSSF
+2009-0022,Paradise (Barbados),Carl Cole,21,,normal,RSSSF
+2009-0022,Paradise (Barbados),Shane Callender,25,,normal,RSSSF
+2009-0022,Paradise (Barbados),Jamal Chandler,,,normal,RSSSF
+2009-0022,Paradise (Barbados),Jamal Chandler,,,normal,RSSSF
+2009-0022,Maxwell,Nicholas Jacobs,83,,normal,RSSSF
 2009-0023,Barbados Defence Force,Mario Harte,73,,normal,RSSSF
 2009-0024,Pride of Gall Hill,Sherwin Success,79,,normal,RSSSF
 2009-0025,Brittons Hill,Henderson Richards,1,,normal,RSSSF
@@ -1121,6 +1290,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0045,Brittons Hill,Edwin Brereton,,,normal,RSSSF
 2009-0045,Brittons Hill,Edwin Brereton,,,normal,RSSSF
 2009-0046,Weymouth Wales,Dario Pilgrim,,,normal,RSSSF
+2009-0048,Pride of Gall Hill,Sherwin Success,,,normal,RSSSF
+2009-0048,Pride of Gall Hill,Sherwin Success,,,normal,RSSSF
+2009-0048,Pride of Gall Hill,Curtis Odle,,,normal,RSSSF
+2009-0048,Pride of Gall Hill,,,,contra,RSSSF
 2009-0049,Youth Milan,Kenroy Skinner,20,,normal,RSSSF
 2009-0049,Youth Milan,Jermaine Boyce,83,,normal,RSSSF
 2009-0049,Paradise (Barbados),Mustafa Haqq,40,,penalti,RSSSF
@@ -1133,12 +1306,21 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0052,Weymouth Wales,Randy Brathwaite,86,,normal,RSSSF
 2009-0053,Eden Stars,Andre Pinder,24,,normal,RSSSF
 2009-0053,Eden Stars,Andre Pinder,56,,normal,RSSSF
+2009-0054,Brittons Hill,,,,contra,RSSSF
+2009-0054,Brittons Hill,Sherwin Success,,,normal,RSSSF
+2009-0054,Brittons Hill,Andre Philips,,,normal,RSSSF
+2009-0054,Pride of Gall Hill,Walton Burrowes,,,normal,RSSSF
+2009-0054,Pride of Gall Hill,Walton Burrowes,,,normal,RSSSF
 2009-0055,Barbados Defence Force,Barry Skeete,56,,normal,RSSSF
 2009-0055,Notre Dame SC,Danny Seals,63,,normal,RSSSF
 2009-0055,Notre Dame SC,Carl Joseph,79,,normal,RSSSF
 2009-0056,Paradise (Barbados),Mustaff Haqq,,,normal,RSSSF
 2009-0056,Paradise (Barbados),Shane Callendar,,,normal,RSSSF
 2009-0056,Brittons Hill,Rondell Vaughn,45,,normal,RSSSF
+2009-0057,Silver Sands,Dwayne McClean,,,normal,RSSSF
+2009-0057,Silver Sands,Dwayne McClean,,,normal,RSSSF
+2009-0057,Silver Sands,,,,normal,RSSSF
+2009-0057,Weymouth Wales,,,,normal,RSSSF
 2009-0059,Maxwell,Troy Speed,,,normal,RSSSF
 2009-0060,Youth Milan,Kenroy Skinner,,,normal,RSSSF
 2009-0061,Barbados Defence Force,Kevin Padmore,28,,normal,RSSSF
@@ -1172,6 +1354,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0067,Paradise (Barbados),Mustafa Haqq,50,,normal,RSSSF
 2009-0067,Paradise (Barbados),Karl Cole,51,,normal,RSSSF
 2009-0068,Youth Milan,Norman Forde,45,,normal,RSSSF
+2009-0069,Weymouth Wales,Jabar Greene,51,,normal,RSSSF
+2009-0069,Weymouth Wales,Shane Cox,54,,normal,RSSSF
+2009-0069,Weymouth Wales,Shane Cox,,,normal,RSSSF
+2009-0069,Eden Stars,Andre Pinder,65,,penalti,RSSSF
+2009-0069,Eden Stars,Michael Forde,67,,normal,RSSSF
 2009-0070,Brittons Hill,Hendy Richards,33,,normal,RSSSF
 2009-0070,Brittons Hill,Rondelle Vaughan,50,,normal,RSSSF
 2009-0070,Brittons Hill,Adrian Davis,,,normal,RSSSF
@@ -1248,6 +1435,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0095,Silver Sands,Lloyd Myron Wilkinson,8,,normal,RSSSF
 2009-0095,Barbados Defence Force,Kevin Padmore,12,,normal,RSSSF
 2009-0095,Barbados Defence Force,Kemar Dottin,76,,normal,RSSSF
+2009-0096,Pride of Gall Hill,Andre Phillip,48,,penalti,RSSSF
+2009-0096,Pride of Gall Hill,Ryan Griffith,52,,normal,RSSSF
+2009-0096,Pride of Gall Hill,,82,,contra,RSSSF
 2009-0097,Eden Stars,Ishmael Primus,47,,normal,RSSSF
 2009-0097,Eden Stars,Ishmael Primus,69,,normal,RSSSF
 2009-0097,Eden Stars,Andre Pinder,58,,normal,RSSSF
@@ -1307,6 +1497,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0109,Barbados Defence Force,Riviere Williams,90,,penalti,RSSSF
 2009-0109,Barbados Defence Force,Barry Skeete,71,,normal,RSSSF
 2009-0110,Brittons Hill,Edwin Brereton,76,,normal,RSSSF
+2010-0001,Notre Dame SC,Ryan Lucas,38,,normal,RSSSF
+2010-0001,Notre Dame SC,,42,,contra,RSSSF
 2010-0002,Pinelands,Devon Browne,25,,normal,RSSSF
 2010-0002,Silver Sands,Jason Sealy,2,,normal,RSSSF
 2010-0002,Silver Sands,Travis McPherson,22,,normal,RSSSF
@@ -1347,6 +1539,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0020,Pride of Gall Hill,Curtis Odle,80,,normal,RSSSF
 2010-0021,Pinelands,Damian Welch,49,,normal,RSSSF
 2010-0022,Pride of Gall Hill,Rico Baptiste,90,3,normal,RSSSF
+2010-0023,Youth Milan,Jamar Watson,44,,normal,RSSSF
+2010-0023,Youth Milan,Jamar Watson,58,,normal,RSSSF
+2010-0023,Youth Milan,Norman Forde,71,,normal,RSSSF
+2010-0023,Youth Milan,Norman Forde,72,,normal,RSSSF
+2010-0023,Youth Milan,Troy Johnson,,,normal,RSSSF
+2010-0023,Youth Milan,,,,normal,RSSSF
 2010-0024,Silver Sands,Jarvis Forde,6,,normal,RSSSF
 2010-0024,Silver Sands,Jarvis Forde,41,,normal,RSSSF
 2010-0024,Silver Sands,Dwayne McClean,71,,normal,RSSSF
@@ -1478,6 +1676,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0074,Notre Dame SC,Dicarlo Jemmott,,,normal,RSSSF
 2010-0075,Ellerton,Chad Parris,1,,normal,RSSSF
 2010-0075,Weymouth Wales,Ryan Grimes,55,,normal,RSSSF
+2010-0078,Silver Sands,Damian Small,4,,normal,RSSSF
+2010-0078,Youth Milan,Norman Forde,8,,normal,RSSSF
+2010-0078,Youth Milan,Norman Forde,,,normal,RSSSF
+2010-0078,Youth Milan,Kenroy Skinner,29,,normal,RSSSF
+2010-0078,Youth Milan,Jamar Watson,31,,normal,RSSSF
+2010-0078,Youth Milan,Troy Johnson,69,,normal,RSSSF
+2010-0078,Youth Milan,Corey Barrow,80,,normal,RSSSF
 2010-0079,Paradise (Barbados),Marcus Marshall,19,,normal,RSSSF
 2010-0079,Brittons Hill,Riviere Williams,50,,normal,RSSSF
 2010-0079,Brittons Hill,Riviere Williams,71,,normal,RSSSF
@@ -1485,6 +1690,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0002,Brittons Hill,Omar Archer,86,,normal,RSSSF
 2011-0002,St. John Sonnets,Diego Ward,27,,normal,RSSSF
 2011-0002,St. John Sonnets,Bernard Howell,64,,normal,RSSSF
+2011-0003,Bagatelle,,,,contra,RSSSF
+2011-0003,Notre Dame SC,John Parris,82,,normal,RSSSF
+2011-0003,Notre Dame SC,Rudy Grosvenor,90,2,normal,RSSSF
 2011-0004,Pride of Gall Hill,Ryan Griffith,5,,normal,RSSSF
 2011-0004,Pride of Gall Hill,Andre Phillips,34,,normal,RSSSF
 2011-0005,Youth Milan,Ramuel Miller,55,,normal,RSSSF
@@ -1625,6 +1833,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0050,Brittons Hill,Walton Burrowes,87,,normal,RSSSF
 2011-0051,Notre Dame SC,David Forde,90,,normal,RSSSF
 2011-0051,Bagatelle,Zaeechaeus Polius,37,,normal,RSSSF
+2011-0052,Weymouth Wales,,41,,contra,RSSSF
 2011-0053,Brittons Hill,Riverre Williams,52,,normal,RSSSF
 2011-0053,Brittons Hill,Riverre Williams,68,,normal,RSSSF
 2011-0054,Paradise (Barbados),Marcus Marshall,19,,normal,RSSSF

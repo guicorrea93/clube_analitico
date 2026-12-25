@@ -3,8 +3,8 @@
 Regras (docs/agentes-internacionais-COMECE-AQUI.md, seção 4), decididas em 23/12/2026 com a lista de campeões da RSSSF
 (tablesg/guadchamp.html, em data/coleta/glp-1/rsssf/: o nome e a cidade de cada campeão) e as tabelas das páginas de 1999/00
 em diante, que trazem a cidade ("Etoile (Morne-à-l'Eau)", "CSM (Moule)"):
-- CS Moulien (Le Moule) = CSM = CS Moule = Moule = Le Moule; é outro clube que o AS Le Moule (2024/25), o Dynamo (Le Moule)
-  e o AS Nénuphars (Le Moule);
+- CS Moulien (Le Moule) = CSM = CS Moule = Moule = Le Moule; é outro clube que o AS Le Moule (2024/25; "AS Moulienne" no
+  ogol, com os 26 jogos dele em 2024/25: revisão de 24/12, GLP1-006), o Dynamo (Le Moule) e o AS Nénuphars (Le Moule);
 - Juventus (Guadalupe) = ASG Juventus = Juventus de Sainte-Anne; é outro clube que o Juventa (Abymes) e o Intrépide
   (Sainte-Anne);
 - Etoile de Morne-à-l'Eau = Etoile = "Etoile Morne" e "Etoile Mome" (2000/01, erro de digitação); é outro que o Zénith e o
@@ -22,7 +22,8 @@ em diante, que trazem a cidade ("Etoile (Morne-à-l'Eau)", "CSM (Moule)"):
 - Olympic Marie-Galante (Olympic MG) e Olympic Morne-à-l'Eau (Olympic MAL, Olympique) são clubes diferentes;
 - Phare du Canal (Petit-Canal) = Phare = "Phare du Cana", "Phare de Canal"; Siroco (Abymes) = Sirocco = "Siroco (Gosier)"
   (2000/01, presumido o mesmo); AS Redoutable = Redoutable = Redoubtable; JS Vieux-Habitants = JSVH; USR (Sainte-Rose) = US
-  Ste.-Rose = US Rosienne (2000/01: "Union Sportive Rosienne", presumido o mesmo); US Ansoise (Anse-Bertrand; a lista
+  Ste.-Rose = US Rosienne (2000/01: "Union Sportive Rosienne", presumido o mesmo) = "USR Sainte-Rose" (ogol, 2017/18 a
+  2021/22; GLP1-006); US Ansoise (Anse-Bertrand; a lista
   escreve "Anse-Betrand") = Ansoise; AS Gosier = Gosier = "US Gosier" (2000/01, presumido o mesmo); AS Dragon (Guadalupe,
   Gosier) = Dragon; Evolucas (Lamentin; Petit-Bourg de 2009/10 em diante) = "Evoculas" (erro de digitação); Jeunesse
   Evolution (Abymes) = Evolution = Jeunesse (2002/03); AO Gourbeyrienne = Gourbeyrienne; USC Bananier = USCB; Stade
@@ -89,7 +90,7 @@ REGRAS: list[tuple[str, str, int, int]] = [
     (r"(us )?ansoise", "US Ansoise", 1900, 2100), (r"solidarite( sc| scolaire)?|scolaire", "Solidarité Scolaire", 1900, 2100),
     (r"phare( d[ue] (c|cana|canal))?", "Phare du Canal", 1900, 2100), (r"(as |us )?gosier", "AS Gosier", 1900, 2100),
     (r"jsvh|js vieux habitants", "JS Vieux-Habitants", 1900, 2100), (r"evo(lucas|culas)", "Evolucas", 1900, 2100),
-    (r"a ?j ?s ?s", "AJSS", 1900, 2100), (r"usr|us ste rose|us rosienne", "USR", 1900, 2100),
+    (r"a ?j ?s ?s", "AJSS", 1900, 2100), (r"usr( sainte rose)?|us ste rose|us rosienne", "USR", 1900, 2100),
     (r"amical( club)?", "Amical Club", 1900, 2100), (r"sir+oc+o", "Siroco", 1900, 2100),
     (r"stade l(amentinoise?)?", "Stade Lamentinois", 1900, 2100), (r"(a?as )?dragon", "AS Dragon" + _P, 1900, 2100),
     (r"(la )?fregate", "Frégate", 1900, 2100), (r"intrepide( ste a)?", "Intrépide (Guadalupe)", 1900, 2100),
@@ -102,7 +103,7 @@ REGRAS: list[tuple[str, str, int, int]] = [
     (r"usbm|us baie mahault", "US Baie-Mahault", 1900, 2100), (r"unar", "UNAR", 1900, 2100),
     (r"(ao )?gourbeyrienne", "AO Gourbeyrienne", 1900, 2100), (r"cerfa", "CERFA", 1900, 2100),
     (r"dynamo", "Dynamo", 1900, 2100), (r"club sport( de saint francois)?", "Club Sport de Saint-François", 1900, 2100),
-    (r"usc bananiers?|uscb", "USC Bananier", 1900, 2100), (r"as le moule", "AS Le Moule", 1900, 2100),
+    (r"usc bananiers?|uscb", "USC Bananier", 1900, 2100), (r"as le moule|as moulienne", "AS Le Moule", 1900, 2100),
     (r"us cambrefort", "US Cambrefort", 1900, 2100), (r"(cs )?bouillante", "CS Bouillante", 1900, 2100),
     (r"(as )?nenuphars", "AS Nénuphars", 1900, 2100), (r"ajcs", "AJCS", 1900, 2100), (r"az (83|eighty three)", "AZ 83", 1900, 2100),
     (r"indomptable", "Indomptable", 1900, 2100), (r"sporting", "Sporting" + _P, 1900, 2100),

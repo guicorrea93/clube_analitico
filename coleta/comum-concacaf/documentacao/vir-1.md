@@ -6,9 +6,9 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 
 - **Edições:** 19, de 1997/98 a 2025; 1 sem jogos.
 - **Jogos:** 150 (132 com placar); **gols:** 612; **gols com autor:** 74 (12%); **cartões:** 0.
-- **Clubes:** 18; **artilheiros:** 4 edições com artilheiro (5 linhas, com empates).
+- **Clubes:** 18; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 19 edições; **tabelas publicadas guardadas para conferência:** 21 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 970f7a5d.
+- **No banco:** ainda não; **último commit do pacote:** 970f7a5d7.
 - **Observação da competição:** Título nacional das Ilhas Virgens Americanas, uma edição por título da seção "Overall championship" da lista de campeões da RSSSF (18 títulos de 1997/98 a 2025, com o vice), e 2019/20, abandonada pela covid-19. Só a fase nacional: até 2016/17, em 2022/23, 2024 e 2025 o quadrangular final entre os 2 primeiros da liga de Saint Croix e os 2 de Saint Thomas/Saint John (semifinais, 3º lugar e final); 2018/19 e 2019/20 a Premier League com clubes das duas ilhas. As ligas das ilhas ficam de fora; 1997/98 só com o campeão e o vice.
 
 ## 2. Edições, fontes e regras
@@ -37,12 +37,13 @@ numeradas da lista, de 1997/98 a 2025 (18 títulos e a 2019/20, abandonada pela 
 
 ## 3. Conferência
 
-Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
+Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da RSSSF (e a imprensa ou a Wikipédia onde a edição diz; a fonte de cada linha está na classificação) (VIN1-014, GRN1-022).
 
 - **Edições em que todas as tabelas fecham com os jogos:** 3.
 - **Edições com alguma tabela divergente** (0; motivo no relatório, na edição): nenhuma.
 - **Edições sem tabela para conferir** (16): 1997/98, 1999/00, 2001/02, 2004/05, 2005/06, 2006/07, 2008/09, 2011/12, 2012/13, 2013/14, 2014/15, 2015/16, 2016/17, 2022/23, 2024, 2025.
 - **Edições com menos jogos que o esperado:** nenhuma.
+- **Edições só com parte dos jogos** (a página não traz todos; 0): nenhuma.
 - **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): 2019/20 (41 de 26).
 
 ## 4. Cobertura de cada campo, por década
@@ -88,7 +89,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Formato** (fases na ordem, do edicoes.csv):
 
-- 1997/98: sem jogos (só a tabela final)
+- 1997/98: só o campeão e o vice
 - 1999/00 a 2001/02: mata-mata
 - 2004/05: pontos corridos + mata-mata
 - 2005/06 a 2006/07: mata-mata
@@ -124,7 +125,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Observações das edições:**
 
-- 1997/98: só o campeão e o vice (lista da RSSSF, usamaagdchamp.html): a página da temporada (usamaagd98) tem só jogos da liga de Saint Thomas, nenhum da fase nacional
+- 1997/98: só o campeão e o vice (lista da RSSSF, usamaagdchamp.html): a página da temporada (usamaagd98) tem só jogos da liga de Saint Thomas, nenhum da fase nacional; temporada incerta: a lista marca a temporada com "?" ("1997/98?"); a Wikipédia en (USVISF Premier League) dá o título em 1998/99 e a 1997/98 como "not played" (revisão de 24/12, VIR1-002)
 - 2019/20: campeonato abandonado (pandemia de covid-19; lista da RSSSF: "abandoned"), sem título; a classificação é a tabela da página no momento da parada
 
 ## 6. Campeões, rebaixados e ajustes de pontos
@@ -249,10 +250,15 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 
 ## 9. Pendências e próximos passos
 
-- Só a fase nacional: 4 jogos por edição na maioria (semifinais, 3º lugar e final). A 1997/98 tem só o campeão e o vice da lista, e na 2001/02 a disputa do 3º lugar está sem clubes e sem placar. Fonte que resolveria: a USVISA (U.S. Virgin Islands Soccer Association) ou o Virgin Islands Daily News / St. Croix Avis da época.
+- Só a fase nacional: 4 jogos por edição na maioria (semifinais, 3º lugar e final). A 1997/98 tem só o campeão e o vice da lista (temporada incerta: a lista põe "1997/98?", e a Wikipédia en dá o título em 1998/99), e na 2001/02 a disputa do 3º lugar está sem clubes e sem placar. Fonte que resolveria: a USVISA (U.S. Virgin Islands Soccer Association) ou o Virgin Islands Daily News / St. Croix Avis da época.
 - Dúvidas da própria página, explicadas no relatório: em 2004/05 o Rovers 4-1 Positive Vibes vem com "[1-4?]" (fica o 4-1, e os autores seguem a ordem da página); em 2006/07 o 3º lugar é "bt", sem placar; na 2019/20, abandonada, entram 26 jogos disputados e 15 "n/p".
 - Identidades: United We Stand = UWS Upsetters (como a lista conta); Helenites = Hellenites; Unique = Unique and Tropical; Laraza = LRVI. Ficam separados por falta de fonte: Positive Vibes, Haitian Victory e Positive Vibes Victory (2016/17), e também Haitian Stars.
 - Fora: as ligas de Saint Croix (1968/69 a 2025) e de Saint Thomas/Saint John (1971 a 2025), que podem virar competições regionais próprias (as páginas já estão em data/coleta/vir-1/rsssf/), e as copas. A ESPN não cobre a liga e o ogol não tem a liga (sem escudos pelo ogol).
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/vir-1.md`):
+
+- VIR1-001 (media) D artilheiros — 2008/09; 2013/14; 2015/16; 2018/19: As três primeiras edições têm 4 jogos (ou 2) da fase nacional: a contagem não é o artilheiro do campeonato e é uma fonte só (D-75; regra do PAN1-007: contagem só com 10 jogos ou mais; LCA1-003, VIN1-007). 2018/19: a Wiki
+- VIR1-002 (baixa) A edições (temporada incerta) — 1997/98: usamaagdchamp: "1  1997/98?   MI Roc Masters   Helenites" (com interrogação); a Wikipédia en põe o título em 1998–99 e dá 1997–98 como "not played" | SUGESTÃO: manter 1997/98 (a lista), com a observação "a lista marca a 
 
 ## 10. Arquivos e comandos
 

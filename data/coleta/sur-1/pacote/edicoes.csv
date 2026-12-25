@@ -11,16 +11,16 @@ temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,formato,camp
 1935,1935,1935,Campeonato Surinamês 1935,10,2,pontos corridos,Cicerone,Go Ahead de Paramaribo,RSSSF,
 1936/37,1936,1937,Campeonato Surinamês 1936/37,9,2,jogos incompletos; pontos corridos,Voorwaarts,Cicerone,RSSSF,jogos incompletos: faltam jogos na página (Go Ahead e Paramount com um a menos); a tabela final não tem os gols
 1937,1937,1937,Campeonato Surinamês 1937,9,2,jogos incompletos; pontos corridos,Transvaal de Paramaribo,Voorwaarts,RSSSF,jogos incompletos: a liga parou com cerca de um terço dos jogos sem disputa (Transvaal e Voorwaarts decidiram o título num desempate); a página não tem todos os resultados
-1939/40,1939,1940,Campeonato Surinamês 1939/40,0,2,sem jogos (só a tabela final),Arsenal de Paramaribo,,,sem página da RSSSF: só o campeão e o vice da lista
-1940/41,1940,1941,Campeonato Surinamês 1940/41,0,2,sem jogos (só a tabela final),Voorwaarts,Transvaal de Paramaribo,,sem página da RSSSF: só o campeão e o vice da lista
-1941/42,1941,1942,Campeonato Surinamês 1941/42,0,2,sem jogos (só a tabela final),,,,"sem página da RSSSF: só o campeão e o vice da lista; torneio não terminado, anulado ou sem título atribuído"
-1946,1946,1946,Campeonato Surinamês 1946,0,2,sem jogos (só a tabela final),M.V.V. de Paramaribo,,,a página da RSSSF só tem o campeão
+1939/40,1939,1940,Campeonato Surinamês 1939/40,0,2,só o campeão,Arsenal de Paramaribo,,,sem página da RSSSF: só o campeão e o vice da lista
+1940/41,1940,1941,Campeonato Surinamês 1940/41,0,2,só o campeão e o vice,Voorwaarts,Transvaal de Paramaribo,,sem página da RSSSF: só o campeão e o vice da lista
+1941/42,1941,1942,Campeonato Surinamês 1941/42,0,2,só o campeão,,,,"sem página da RSSSF: só o campeão e o vice da lista; torneio não terminado, anulado ou sem título atribuído"
+1946,1946,1946,Campeonato Surinamês 1946,0,2,só o campeão,M.V.V. de Paramaribo,,,a página da RSSSF só tem o campeão
 1947-50,1947,1950,Campeonato Surinamês 1947-50,17,2,jogos incompletos; pontos corridos,M.V.V. de Paramaribo,Robinhood,RSSSF,jogos incompletos: a página da RSSSF só traz parte dos jogos: a classificação é a da página
 1950/51,1950,1951,Campeonato Surinamês 1950/51,7,2,pontos corridos,Transvaal de Paramaribo,Robinhood,RSSSF,
 1952,1952,1952,Campeonato Surinamês 1952,8,2,jogos incompletos; pontos corridos,Voorwaarts,Robinhood,RSSSF,"jogos incompletos: a página só traz parte dos jogos (M.V.V., Transvaal, Mariniers e P.V.V. com dois ou três a menos)"
 1953,1953,1953,Campeonato Surinamês 1953,6,2,jogos incompletos; pontos corridos,Robinhood,M.V.V. de Paramaribo,RSSSF,jogos incompletos: a página da RSSSF só traz parte dos jogos: a classificação é a da página
 1954/55,1954,1955,Campeonato Surinamês 1954/55,6,2,jogos incompletos; pontos corridos,Robinhood,Voorwaarts,RSSSF,"jogos incompletos: falta na página um jogo, o empate entre P.V.V. e Billiton"
-1955,1955,1955,Campeonato Surinamês 1955,0,2,sem jogos (só a tabela final),,,,"sem página da RSSSF: só o campeão e o vice da lista; torneio não terminado, anulado ou sem título atribuído"
+1955,1955,1955,Campeonato Surinamês 1955,0,2,só o campeão,,,,"sem página da RSSSF: só o campeão e o vice da lista; torneio não terminado, anulado ou sem título atribuído"
 1955/56,1955,1956,Campeonato Surinamês 1955/56,10,2,jogos incompletos; pontos corridos,Robinhood,Voorwaarts,RSSSF,"jogos incompletos: a página da RSSSF só traz os resultados conhecidos (""Known results"") e a tabela final só do campeão: a classificação é a da página"
 1956,1956,1956,Campeonato Surinamês 1956,6,2,jogos incompletos; pontos corridos,Robinhood,,RSSSF,jogos incompletos: a página da RSSSF só traz parte dos jogos: a classificação é a da página
 1957/58,1957,1958,Campeonato Surinamês 1957/58,6,2,jogos incompletos; pontos corridos,Voorwaarts,Robinhood,RSSSF,jogos incompletos: a página da RSSSF só traz parte dos jogos: a classificação é a da página
@@ -56,7 +56,7 @@ temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,formato,camp
 1988,1988,1988,Campeonato Surinamês 1988,10,2,jogos incompletos; pontos corridos + desempate,Robinhood,Transvaal de Paramaribo,RSSSF,jogos incompletos: a página da RSSSF só traz parte dos jogos: a classificação é a da página
 1989/90,1989,1990,Campeonato Surinamês 1989/90,10,2,jogos incompletos; pontos corridos,Robinhood,Transvaal de Paramaribo,RSSSF,jogos incompletos: a página da RSSSF só traz parte dos jogos: a classificação é a da página
 1990/91,1990,1991,Campeonato Surinamês 1990/91,6,2,jogos incompletos; pontos corridos,Transvaal de Paramaribo,Robinhood,RSSSF,jogos incompletos: a página da RSSSF só traz parte dos jogos: a classificação é a da página
-1991/92,1991,1992,Campeonato Surinamês 1991/92,10,2,jogos incompletos; pontos corridos,Transvaal de Paramaribo,Robinhood,RSSSF,jogos incompletos: a página da RSSSF só traz parte dos jogos: a classificação é a da página
+1991/92,1991,1992,Campeonato Surinamês 1991/92,11,2,jogos incompletos; pontos corridos,Transvaal de Paramaribo,Robinhood,RSSSF,jogos incompletos: a página da RSSSF só traz parte dos jogos: a classificação é a da página
 1992/93,1992,1993,Campeonato Surinamês 1992/93,10,2,jogos incompletos; pontos corridos + desempate,Leo Victor,Robinhood,RSSSF,jogos incompletos: a página da RSSSF só traz parte dos jogos: a classificação é a da página
 1993/94,1993,1994,Campeonato Surinamês 1993/94,10,2,jogos incompletos; pontos corridos,Robinhood,Leo Victor,RSSSF,jogos incompletos: a página da RSSSF só traz parte dos jogos: a classificação é a da página
 1994/95,1994,1995,Campeonato Surinamês 1994/95,10,2,sem jogos (só a tabela final),Robinhood,Corona Boys,RSSSF,só a tabela: a página da RSSSF não tem os jogos da fase regular (os da fase final ficam de fora)

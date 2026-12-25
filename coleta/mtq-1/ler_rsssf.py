@@ -118,6 +118,15 @@ FECHA = (r"^(Championship Final|Aggregate Table|Overall Table|Tabla Acumulada|Na
 _GRUPO = r"^(?:(?:Grupo|Groupe?|Poule)\s+[“\"]?([A-Z0-9]\w*)\b(?!\s*\()|((?:North|South|East|West)\w* Zone)$|(inter-group)$|Zone ([A-Z0-9]{1,2})$)"
 
 # páginas de colunas fixas: (início da coluna do visitante, início da coluna do placar)
+# linha de corte da tabela ("-----"): quem fica abaixo dela e não joga a temporada seguinte caiu (revisão de 24/12, MTQ1-001,
+# BER1-002; classificacao_comum.rebaixados_do_ano)
+CORTE_REBAIXA = True
+
+# fim da Martinica nas páginas das Antilhas (frant): o título de outro território ou da 2ª divisão (GLP1-001, o mesmo caso;
+# classificacao_comum.rebaixados_do_ano)
+FIM_REBAIXADOS = r"^(?:Guadeloupe|Saint-Barth|Saint-Martin|St\.? Martin|French Guyane|Guyane|Promotion d'Honneur)\b"
+
+
 COLUNAS: dict[str, tuple[int, int]] = {}
 
 
@@ -154,7 +163,8 @@ def linhas(pagina: str) -> tuple[str, ...]:
         ls = [re.sub(r"^([A-Za-z][A-Za-z .']*?)-([A-Za-z][A-Za-z .']*?)\s+(\d{1,2})-(\d{1,2})\s*$", r"\1  \3-\4  \2", l) for l in ls]
     # "América  bt  Diriangén" (1988), "Jalapa  bt  Matagalpa  [score unknown]" (1998/99): só quem venceu, sem placar
     # (como no sur-1): vira "w-l"/"l-w" com a nota "[bt]"/"[lt]". Com a nota de W.O. ("[forfeit]", "[Estelí dns]",
-    # "[forfeit; Matagalpa did not show]") fica a nota: é W.O. Os empates sem placar ("drw") ficam de fora
+    # "[forfeit; Matagalpa did not show]") fica a nota: é W.O. Os empates sem placar ("drw") o leitor comum lê como "emp"
+    # (empate sem placar conhecido; revisão de 24/12)
     def _so_vencedor(l):
         # (Martinica: os resultados conhecidos da martinpre61 vêm com recuo, "    CS Case-Pilote bt  Renouveau")
         m = re.match(r"^\s*([A-Za-zÀ-ÿ][^\[]*?\S)\s+(bt|lt)\s+(\S[^\[]*?\S)\s*(\[.*)?$", l)
@@ -250,14 +260,17 @@ _MES3 = r"(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)"
 
 def _datas_martinica(ls: list[str]) -> list[str]:
     """Martinica (martin*, frant*): datas que o leitor comum lê pela metade e que fariam os jogos herdarem a data errada.
-    - dois dias ou um intervalo ("[Jan 25,26]", "Round 5 [Oct 4-6]", "[Feb 28-Mar 2]", "[Feb 21 or 22, replay]", "[Oct
-      15-17?]"), a data com outra entre parênteses ("[Nov 22 (Oct 22?)]") e só os meses ("[Dec/Jan]"): a página não diz o dia
-      de cada jogo -> "[date unknown]";
+    - dois dias ou um intervalo ("[Jan 25,26]", "Round 5 [Oct 4-6]", "[Feb 28-Mar 2]", "[Feb 21 or 22, replay]"): ficam para
+      o leitor comum, que deixa o jogo sem data e com "data entre ... (a página dá só o intervalo)" na observação (decisão do
+      Guilherme de 23/12; revisão de 24/12, MTQ1-009); o "or" vira "," e o ", replay" sai, que é a forma que o comum lê;
+    - o intervalo com interrogação ("[Oct 15-17?]"), a data com outra entre parênteses ("[Nov 22 (Oct 22?)]") e só os meses
+      ("[Dec/Jan]"): a página não tem certeza nem do intervalo -> "[date unknown]";
     - "[May 2, replay]": a data é o dia 2 (o "replay" vai embora);
     - a data ou o jogo numa linha que continua a nota do jogo de cima ("[Oct 31]      deducted for use ineligible", a nota na
       coluna da direita): a continuação vai para a linha da nota e a data fica sozinha (o leitor não lia a data)."""
-    dois = re.compile(rf"\[{_MES3} \d{{1,2}}(?:\s*(?:,|-|or)\s*(?:{_MES3} )?\d{{1,2}})+\??(?:, replay)?\]|"
-                      rf"\[{_MES3} \d{{1,2}} \({_MES3} \d{{1,2}}\?\)\]|\[{_MES3}/{_MES3}\]")
+    incerta = re.compile(rf"\[{_MES3} \d{{1,2}}(?:\s*(?:,|-|or)\s*(?:{_MES3} )?\d{{1,2}})+\?(?:, replay)?\]|"
+                         rf"\[{_MES3} \d{{1,2}} \({_MES3} \d{{1,2}}\?\)\]|\[{_MES3}/{_MES3}\]")
+    dois = re.compile(rf"\[({_MES3} \d{{1,2}}(?:\s*(?:,|-|or)\s*(?:{_MES3} )?\d{{1,2}})+)(?:, replay)?\]")
     # a nota do jogo que quebra em várias linhas na coluna da direita ("Essor  awd Réveil Sportif  [awarded 0-1; originally" /
     # "Samaritaine  6-0 Anses d'Arlet   4-1, Essor fielded" / "Aiglon  1-0 Golden Star   ineligible player]"): a
     # continuação volta para a linha da nota (senão vira a nota do jogo de baixo, ou a data da linha não é lida)
@@ -274,7 +287,8 @@ def _datas_martinica(ls: list[str]) -> list[str]:
                 aberta = None
             continue
         aberta = k if l.count("[") > l.count("]") else None
-    ls = [dois.sub("[date unknown]", l) for l in ls]
+    ls = [incerta.sub("[date unknown]", l) for l in ls]
+    ls = [dois.sub(lambda m: "[" + re.sub(r"\s+or\s+", ",", m.group(1)) + "]", l) for l in ls]
     ls = [re.sub(rf"\[({_MES3} \d{{1,2}}), replay\]", r"[\1]", l) for l in ls]
     return ls
 

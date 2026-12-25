@@ -66,11 +66,11 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1959,1,Deportivo Mordazo,,,,,,,,,campeao,lista de campeões da RSSSF (cubachamp.html; campeão e vice),
 1960,1,Cerro (Cuba),,,,,,,,,campeao,lista de campeões da RSSSF (cubachamp.html; campeão e vice),
 1961,1,Deportivo Mordazo,,,,,,,,,campeao,lista de campeões da RSSSF (cubachamp.html; campeão e vice),
-1963,1,Industriales,,,,,,,,,campeao,lista de campeões da RSSSF (cubachamp.html; campeão e vice),
-1964,1,Industriales,,,,,,,,,campeao,lista de campeões da RSSSF (cubachamp.html; campeão e vice),
+1963,1,Industriales (Cuba),,,,,,,,,campeao,lista de campeões da RSSSF (cubachamp.html; campeão e vice),
+1964,1,Industriales (Cuba),,,,,,,,,campeao,lista de campeões da RSSSF (cubachamp.html; campeão e vice),
 1965,1,Habana (seleção provincial),,,,,,,,,campeao,lista de campeões da RSSSF (cubachamp.html; campeão e vice),
 1966,1,Habana (seleção provincial),8,6,2,0,20,5,14,0,campeao,RSSSF (cuba66 + jogos da fase final),
-1966,2,Industriales,8,6,2,0,16,1,14,0,vice,RSSSF (cuba66 + jogos da fase final),
+1966,2,Industriales (Cuba),8,6,2,0,16,1,14,0,vice,RSSSF (cuba66 + jogos da fase final),
 1966,3,Camagüey,8,5,1,2,22,3,11,0,,RSSSF (cuba66 + jogos da fase final),
 1966,4,Oriente,8,3,1,4,19,15,7,0,,RSSSF (cuba66 + jogos da fase final),
 1966,5,Las Villas,5,3,0,2,24,8,6,0,,RSSSF (cuba66),
@@ -89,7 +89,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1967,6,Las Villas,10,1,1,8,13,32,3,0,,RSSSF (cuba67),
 1968,1,Granjeros,10,7,2,1,14,7,16,0,campeao,RSSSF (cuba68),
 1968,2,Orientales,10,4,3,3,16,10,11,0,vice,RSSSF (cuba68),
-1968,3,Industriales,10,4,3,3,10,9,11,0,,RSSSF (cuba68),
+1968,3,Industriales (Cuba),10,4,3,3,10,9,11,0,,RSSSF (cuba68),
 1968,4,Azucareros (Cuba),10,3,4,3,10,9,10,0,,RSSSF (cuba68),
 1968,5,Occidentales,10,3,3,4,8,13,9,0,,RSSSF (cuba68),
 1968,6,Centrales,10,1,1,8,9,19,3,0,,RSSSF (cuba68),
@@ -101,7 +101,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1969,6,Centrales,10,2,0,8,7,23,4,0,,RSSSF (cuba69),
 1970/71,1,Granjeros,9,7,2,0,22,2,16,0,campeao,RSSSF (cuba70),
 1970/71,2,Habana (seleção provincial),9,5,4,0,17,5,14,0,vice,RSSSF (cuba70),
-1970/71,3,Industriales,9,4,5,0,26,6,13,0,,RSSSF (cuba70),
+1970/71,3,Industriales (Cuba),9,4,5,0,26,6,13,0,,RSSSF (cuba70),
 1970/71,4,Oriente,9,5,2,2,14,9,12,0,,RSSSF (cuba70),
 1970/71,5,Camagüey,9,4,2,3,9,16,10,0,,RSSSF (cuba70),
 1970/71,6,Azucareros (Cuba),7,1,5,1,8,4,7,0,,RSSSF (cuba70),
@@ -109,8 +109,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1970/71,8,Las Villas,9,1,2,6,7,15,4,0,,RSSSF (cuba70),
 1970/71,9,Matanzas,8,1,1,6,7,27,3,0,,RSSSF (cuba70),
 1970/71,10,Pinar del Río,7,0,0,7,2,27,0,0,,RSSSF (cuba70),
-1972,1,Industriales,,,,,,,,,campeao,lista de campeões da RSSSF (cubachamp.html; campeão e vice),
-1973,1,Industriales,,,,,,,,,campeao,lista de campeões da RSSSF (cubachamp.html; campeão e vice),
+1972,1,Industriales (Cuba),,,,,,,,,campeao,lista de campeões da RSSSF (cubachamp.html; campeão e vice),
+1973,1,Industriales (Cuba),,,,,,,,,campeao,lista de campeões da RSSSF (cubachamp.html; campeão e vice),
 1974,1,Azucareros (Cuba),,,,,,,,,campeao,lista de campeões da RSSSF (cubachamp.html; campeão e vice),
 1975,1,Granjeros,,,,,,,,,campeao,lista de campeões da RSSSF (cubachamp.html; campeão e vice),
 1976,1,Azucareros (Cuba),,,,,,,,,campeao,lista de campeões da RSSSF (cubachamp.html; campeão e vice),
@@ -248,16 +248,16 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2001/02,14,Provincia de La Habana,14,2,4,8,9,24,12,2,,RSSSF (cuba02: tabela do grupo da 1ª fase),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
 2001/02,15,Isla de la Juventud,14,2,0,12,5,30,6,0,,RSSSF (cuba02: tabela do grupo da 1ª fase),
 2001/02,16,Guantánamo,14,1,1,12,4,34,4,0,,RSSSF (cuba02: tabela do grupo da 1ª fase),
-2002/03,1,Villa Clara,34,26,6,2,80,13,84,0,campeao,RSSSF (cuba03 + jogos da fase final),
-2002/03,2,La Habana,34,16,6,12,44,36,57,3,vice,RSSSF (cuba03 + jogos da fase final),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
+2002/03,1,Villa Clara,36,26,8,2,80,13,86,0,campeao,RSSSF (cuba03 + jogos da fase final),
+2002/03,2,La Habana,36,16,8,12,44,36,59,3,vice,RSSSF (cuba03 + jogos da fase final),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
 2002/03,3,Cienfuegos,32,15,4,13,38,25,51,2,,RSSSF (cuba03 + jogos da fase final),"pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005); 3º lugar pela lista de campeões da RSSSF e pela página (cuba03: ""Cienfuegos finished third, presumably after defeating Pinar del Río""; o jogo não está na página)"
-2002/03,4,Pinar del Río,30,15,7,8,40,20,53,1,,RSSSF (cuba03 + jogos da fase final),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
-2002/03,5,Camagüey,31,14,10,7,26,20,57,5,,RSSSF (cuba03 + jogos da fase final),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
+2002/03,4,Pinar del Río,33,15,10,8,40,20,56,1,,RSSSF (cuba03 + jogos da fase final),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
+2002/03,5,Camagüey,32,14,11,7,26,20,58,5,,RSSSF (cuba03 + jogos da fase final),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
 2002/03,6,Ciego de Ávila,31,11,9,11,36,28,46,4,,RSSSF (cuba03 + jogos da fase final),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
-2002/03,7,Granma,29,10,11,8,29,34,41,0,,RSSSF (cuba03 + jogos da fase final),
-2002/03,8,Holguín,30,10,7,13,22,23,39,2,,RSSSF (cuba03 + jogos da fase final),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
-2002/03,9,Sancti Spíritus,29,8,8,13,23,31,36,4,,RSSSF (cuba03 + jogos da fase final),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
-2002/03,10,Provincia de La Habana,30,9,2,19,25,60,29,0,,RSSSF (cuba03 + jogos da fase final),
+2002/03,7,Granma,31,10,13,8,29,34,43,0,,RSSSF (cuba03 + jogos da fase final),
+2002/03,8,Holguín,32,10,9,13,22,23,41,2,,RSSSF (cuba03 + jogos da fase final),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
+2002/03,9,Sancti Spíritus,32,8,11,13,23,31,39,4,,RSSSF (cuba03 + jogos da fase final),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
+2002/03,10,Provincia de La Habana,31,9,3,19,25,60,30,0,,RSSSF (cuba03 + jogos da fase final),
 2002/03,11,Matanzas,14,4,3,7,15,26,16,1,,RSSSF (cuba03),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
 2002/03,12,Guantánamo,13,2,7,4,11,15,15,2,,RSSSF (cuba03),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
 2002/03,13,Las Tunas,14,2,6,6,11,17,14,2,,RSSSF (cuba03),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)

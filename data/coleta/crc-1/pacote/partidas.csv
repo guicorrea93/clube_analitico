@@ -223,12 +223,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1996-97-0222,1996/97,Final,,,1997-07-06,,Alajuelense,Saprissa,1,0,,,,,,,RSSSF,rsssf:cos97:469,,
 1996-97-0223,1996/97,Final,,,1997-07-13,,Saprissa,Alajuelense,2,3,,,,,,,RSSSF,rsssf:cos97:479,"2' Mahia, 6' Drummond; 14' Miso, 17' and 27' Mullins",
 1996-97-0224,1996/97,Final,,,1997-07-16,,Alajuelense,Saprissa,1,1,,,,,,,RSSSF,rsssf:cos97:483,,
-1997-98-0001,1997/98,Apertura,,1,,,Pérez Zeledón,Belén,0,0,,,,,,,RSSSF,rsssf:cos98:48,,data entre 16/08/1997 e 17/08/1997 (a página dá só o intervalo)
-1997-98-0002,1997/98,Apertura,,1,,,Municipal Puntarenas,Saprissa,1,1,,,,,,,RSSSF,rsssf:cos98:49,,data entre 16/08/1997 e 17/08/1997 (a página dá só o intervalo)
-1997-98-0003,1997/98,Apertura,,1,,,Ramonense,Herediano,1,1,,,,,,,RSSSF,rsssf:cos98:50,,data entre 16/08/1997 e 17/08/1997 (a página dá só o intervalo)
-1997-98-0004,1997/98,Apertura,,1,,,Alajuelense,Goicoechea,2,1,,,,,,,RSSSF,rsssf:cos98:51,,data entre 16/08/1997 e 17/08/1997 (a página dá só o intervalo)
-1997-98-0005,1997/98,Apertura,,1,,,Santa Bárbara,San Carlos,2,1,,,,,,,RSSSF,rsssf:cos98:52,,data entre 16/08/1997 e 17/08/1997 (a página dá só o intervalo)
-1997-98-0006,1997/98,Apertura,,1,,,Cartaginés,Carmelita,3,2,,,,,,,RSSSF,rsssf:cos98:53,,data entre 16/08/1997 e 17/08/1997 (a página dá só o intervalo)
+1997-98-0001,1997/98,Apertura,,1,,,Pérez Zeledón,Belén,0,0,,,,,,,RSSSF,rsssf:cos98:48,,data entre 16/08/1997 e 20/08/1997 (a página dá só o intervalo)
+1997-98-0002,1997/98,Apertura,,1,,,Municipal Puntarenas,Saprissa,1,1,,,,,,,RSSSF,rsssf:cos98:49,,data entre 16/08/1997 e 20/08/1997 (a página dá só o intervalo)
+1997-98-0003,1997/98,Apertura,,1,,,Ramonense,Herediano,1,1,,,,,,,RSSSF,rsssf:cos98:50,,data entre 16/08/1997 e 20/08/1997 (a página dá só o intervalo)
+1997-98-0004,1997/98,Apertura,,1,,,Alajuelense,Goicoechea,2,1,,,,,,,RSSSF,rsssf:cos98:51,,data entre 16/08/1997 e 20/08/1997 (a página dá só o intervalo)
+1997-98-0005,1997/98,Apertura,,1,,,Santa Bárbara,San Carlos,2,1,,,,,,,RSSSF,rsssf:cos98:52,,data entre 16/08/1997 e 20/08/1997 (a página dá só o intervalo)
+1997-98-0006,1997/98,Apertura,,1,,,Cartaginés,Carmelita,3,2,,,,,,,RSSSF,rsssf:cos98:53,,data entre 16/08/1997 e 20/08/1997 (a página dá só o intervalo)
 1997-98-0007,1997/98,Apertura,,2,,,Herediano,Santa Bárbara,2,1,,,,,,,RSSSF,rsssf:cos98:56,,data entre 23/08/1997 e 24/08/1997 (a página dá só o intervalo)
 1997-98-0008,1997/98,Apertura,,2,,,Carmelita,Alajuelense,0,0,,,,,,,RSSSF,rsssf:cos98:57,,data entre 23/08/1997 e 24/08/1997 (a página dá só o intervalo)
 1997-98-0009,1997/98,Apertura,,2,,,Belén,Cartaginés,0,0,,,,,,,RSSSF,rsssf:cos98:58,,data entre 23/08/1997 e 24/08/1997 (a página dá só o intervalo)
@@ -349,12 +349,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-98-0124,1997/98,Clausura,,5,,,Belén,Santa Bárbara,4,0,,,,,,,RSSSF,rsssf:cos98:311,,data entre 21/02/1998 e 22/02/1998 (a página dá só o intervalo)
 1997-98-0125,1997/98,Clausura,,5,,,Cartaginés,Ramonense,1,0,,,,,,,RSSSF,rsssf:cos98:312,,data entre 21/02/1998 e 22/02/1998 (a página dá só o intervalo)
 1997-98-0126,1997/98,Clausura,,5,,,Saprissa,Goicoechea,1,0,,,,,,,RSSSF,rsssf:cos98:313,,data entre 21/02/1998 e 22/02/1998 (a página dá só o intervalo)
-1997-98-0127,1997/98,Clausura,,6,1998-02-28,,Pérez Zeledón,Herediano,1,1,,,,,,,RSSSF,rsssf:cos98:316,,
-1997-98-0128,1997/98,Clausura,,6,1998-02-28,,Municipal Puntarenas,Belén,1,0,,,,,,,RSSSF,rsssf:cos98:317,,
-1997-98-0129,1997/98,Clausura,,6,1998-02-28,,Santa Bárbara,Cartaginés,0,0,,,,,,,RSSSF,rsssf:cos98:318,,
-1997-98-0130,1997/98,Clausura,,6,1998-02-28,,Ramonense,Alajuelense,1,5,,,,,,,RSSSF,rsssf:cos98:319,,
-1997-98-0131,1997/98,Clausura,,6,1998-02-28,,Goicoechea,San Carlos,1,1,,,,,,,RSSSF,rsssf:cos98:320,,
-1997-98-0132,1997/98,Clausura,,6,1998-02-28,,Saprissa,Carmelita,1,1,,,,,,,RSSSF,rsssf:cos98:321,,
+1997-98-0127,1997/98,Clausura,,6,,,Pérez Zeledón,Herediano,1,1,,,,,,,RSSSF,rsssf:cos98:316,,data entre 28/02/1998 e 01/03/1998 (a página dá só o intervalo)
+1997-98-0128,1997/98,Clausura,,6,,,Municipal Puntarenas,Belén,1,0,,,,,,,RSSSF,rsssf:cos98:317,,data entre 28/02/1998 e 01/03/1998 (a página dá só o intervalo)
+1997-98-0129,1997/98,Clausura,,6,,,Santa Bárbara,Cartaginés,0,0,,,,,,,RSSSF,rsssf:cos98:318,,data entre 28/02/1998 e 01/03/1998 (a página dá só o intervalo)
+1997-98-0130,1997/98,Clausura,,6,,,Ramonense,Alajuelense,1,5,,,,,,,RSSSF,rsssf:cos98:319,,data entre 28/02/1998 e 01/03/1998 (a página dá só o intervalo)
+1997-98-0131,1997/98,Clausura,,6,,,Goicoechea,San Carlos,1,1,,,,,,,RSSSF,rsssf:cos98:320,,data entre 28/02/1998 e 01/03/1998 (a página dá só o intervalo)
+1997-98-0132,1997/98,Clausura,,6,,,Saprissa,Carmelita,1,1,,,,,,,RSSSF,rsssf:cos98:321,,data entre 28/02/1998 e 01/03/1998 (a página dá só o intervalo)
 1997-98-0133,1997/98,Clausura,,7,,,Ramonense,Pérez Zeledón,1,0,,,,,,,RSSSF,rsssf:cos98:324,,data entre 04/03/1998 e 05/03/1998 (a página dá só o intervalo)
 1997-98-0134,1997/98,Clausura,,7,,,Municipal Puntarenas,Cartaginés,0,1,,,,,,,RSSSF,rsssf:cos98:325,,data entre 04/03/1998 e 05/03/1998 (a página dá só o intervalo)
 1997-98-0135,1997/98,Clausura,,7,,,Alajuelense,Santa Bárbara,2,0,,,,,,,RSSSF,rsssf:cos98:326,,data entre 04/03/1998 e 05/03/1998 (a página dá só o intervalo)
@@ -999,8 +999,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-01-0024,2000/01,Apertura,,4,2000-10-12,,Limonense,Alajuelense,1,1,,,,,,,RSSSF,rsssf:cos01:71,,
 2000-01-0025,2000/01,Apertura,,5,2000-09-08,,Alajuelense,San Carlos,2,1,,,,,,,RSSSF,rsssf:cos01:75,,
 2000-01-0026,2000/01,Apertura,,5,2000-09-09,,Santos de Guápiles,Cartaginés,2,2,,,,,,,RSSSF,rsssf:cos01:77,,
-2000-01-0027,2000/01,Apertura,,5,2000-09-10,,Osa,Limonense,0,2,,,awd,,,,RSSSF,rsssf:cos01:79,,placar em campo 5-1; temporarily awarded 0-2 due to Osa fielding Evance
-2000-01-0028,2000/01,Apertura,,5,2000-09-10,,Herediano,Saprissa,1,2,,,,,,,RSSSF,rsssf:cos01:80,,Benwell; later reverted to original score]
+2000-01-0027,2000/01,Apertura,,5,2000-09-10,,Osa,Limonense,0,2,,,awd,,,,RSSSF,rsssf:cos01:79,,placar em campo 5-1; temporarily awarded 0-2 due to Osa fielding Evance Benwell; later reverted to original score
+2000-01-0028,2000/01,Apertura,,5,2000-09-10,,Herediano,Saprissa,1,2,,,,,,,RSSSF,rsssf:cos01:80,,
 2000-01-0029,2000/01,Apertura,,5,2000-09-10,,Pérez Zeledón,Santa Bárbara,1,0,,,,,,,RSSSF,rsssf:cos01:81,,
 2000-01-0030,2000/01,Apertura,,5,2000-09-10,,Municipal Puntarenas,Carmelita,1,2,,,,,,,RSSSF,rsssf:cos01:82,,
 2000-01-0031,2000/01,Apertura,,6,2000-09-16,,Limonense,Pérez Zeledón,2,1,,,,,,,RSSSF,rsssf:cos01:86,,
@@ -1470,7 +1470,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-02-0265,2001/02,Clausura,,22,2002-05-01,,Carmelita,Santos de Guápiles,2,1,,,,,,,RSSSF,rsssf:cos02:497,,
 2001-02-0266,2001/02,Final,,,2002-05-04,,Santos de Guápiles,Alajuelense,2,2,,,,,,,RSSSF,rsssf:cos02:518,,
 2001-02-0267,2001/02,Final,,,2002-05-07,,Alajuelense,Santos de Guápiles,4,0,,,,,,,RSSSF,rsssf:cos02:522,,
-2002-03-0001,2002/03,Apertura,,1,,,San Carlos,Alajuelense,3,2,,,,,,,RSSSF,rsssf:cos03:33,,"Luis Martínez, Pedro Bonilla, Julio Víquez (pen);; data entre 03/08/2002 e 04/08/2002 (a página dá só o intervalo) Pablo Chinchilla, Steven Bryce"
+2002-03-0001,2002/03,Apertura,,1,,,San Carlos,Alajuelense,3,2,,,,,,,RSSSF,rsssf:cos03:33,,"Luis Martínez, Pedro Bonilla, Julio Víquez (pen); Pablo Chinchilla, Steven Bryce; data entre 03/08/2002 e 04/08/2002 (a página dá só o intervalo)"
 2002-03-0002,2002/03,Apertura,,1,,,Guanacasteca,Municipal Liberia,2,1,,,,,,,RSSSF,rsssf:cos03:35,,"John Quiñones, Rodolfo Arnáez; William Vargas; data entre 03/08/2002 e 04/08/2002 (a página dá só o intervalo)"
 2002-03-0003,2002/03,Apertura,,1,,,Osa,Pérez Zeledón,0,0,,,,,,,RSSSF,rsssf:cos03:36,,data entre 03/08/2002 e 04/08/2002 (a página dá só o intervalo)
 2002-03-0004,2002/03,Apertura,,1,,,Cartaginés,Santos de Guápiles,1,0,,,,,,,RSSSF,rsssf:cos03:37,,Danny Fonseca (pen); data entre 03/08/2002 e 04/08/2002 (a página dá só o intervalo)
@@ -1488,41 +1488,41 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-03-0016,2002/03,Apertura,,3,2002-08-18,,Santa Bárbara,Municipal Liberia,2,2,,,,,,,RSSSF,rsssf:cos03:58,,"Wálter Cordero, José Torres; Pércibal Piggot, Randall Row"
 2002-03-0017,2002/03,Apertura,,3,2002-08-18,,Guanacasteca,Pérez Zeledón,0,3,,,,,,,RSSSF,rsssf:cos03:60,,"Michael Myers (2, 1 pen), ?"
 2002-03-0018,2002/03,Apertura,,3,2002-08-18,,Carmelita,Alajuelense,0,1,,,,,,,RSSSF,rsssf:cos03:61,,Erick Scott
-2002-03-0019,2002/03,Apertura,,4,,,Herediano,Santos de Guápiles,5,1,,,,,,,RSSSF,rsssf:cos03:64,,"Mauricio Alpízar, Mínor Díaz (2), William Sunsing (pen),; data entre 24/08/2002 e 25/08/2002 (a página dá só o intervalo) Daniel Vallejos; Roberto Wong"
-2002-03-0020,2002/03,Apertura,,4,,,Alajuelense,Santa Bárbara,4,1,,,,,,,RSSSF,rsssf:cos03:66,,"Erick Jiménez, Sandro Alfaro (2, 1 pen),; data entre 24/08/2002 e 25/08/2002 (a página dá só o intervalo) Erick Scott; Roy Ramírez"
+2002-03-0019,2002/03,Apertura,,4,,,Herediano,Santos de Guápiles,5,1,,,,,,,RSSSF,rsssf:cos03:64,,"Mauricio Alpízar, Mínor Díaz (2), William Sunsing (pen), Daniel Vallejos; Roberto Wong; data entre 24/08/2002 e 25/08/2002 (a página dá só o intervalo)"
+2002-03-0020,2002/03,Apertura,,4,,,Alajuelense,Santa Bárbara,4,1,,,,,,,RSSSF,rsssf:cos03:66,,"Erick Jiménez, Sandro Alfaro (2, 1 pen), Erick Scott; Roy Ramírez; data entre 24/08/2002 e 25/08/2002 (a página dá só o intervalo)"
 2002-03-0021,2002/03,Apertura,,4,,,Saprissa,Osa,1,0,,,,,,,RSSSF,rsssf:cos03:68,,Hernán Medford; data entre 24/08/2002 e 25/08/2002 (a página dá só o intervalo)
 2002-03-0022,2002/03,Apertura,,4,,,Municipal Liberia,Cartaginés,1,2,,,,,,,RSSSF,rsssf:cos03:69,,"Rándall Row; Claudio Ciccia, Allan Oviedo; data entre 24/08/2002 e 25/08/2002 (a página dá só o intervalo)"
 2002-03-0023,2002/03,Apertura,,4,,,San Carlos,Guanacasteca,0,1,,,,,,,RSSSF,rsssf:cos03:70,,Bernard Mullings; data entre 24/08/2002 e 25/08/2002 (a página dá só o intervalo)
-2002-03-0024,2002/03,Apertura,,4,,,Pérez Zeledón,Carmelita,1,3,,,,,,,RSSSF,rsssf:cos03:71,,"Michael Myers; Freddy Gutiérrez, Richard Smith,; data entre 24/08/2002 e 25/08/2002 (a página dá só o intervalo) Marvin Calvo"
-2002-03-0025,2002/03,Apertura,,5,2002-08-31,,Saprissa,Herediano,1,3,,,,,,,RSSSF,rsssf:cos03:75,,"Marco Cardoso; William Sunsing, Austin Berry (pen), Kurt Bernard"
-2002-03-0026,2002/03,Apertura,,5,2002-08-31,,Cartaginés,Alajuelense,0,1,,,,,,,RSSSF,rsssf:cos03:77,,Érick Jiménez
-2002-03-0027,2002/03,Apertura,,5,2002-08-31,,Santos de Guápiles,Municipal Liberia,2,1,,,,,,,RSSSF,rsssf:cos03:78,,"Reyner Robinson, Andy Herron; Pércibal Piggot"
-2002-03-0028,2002/03,Apertura,,5,2002-08-31,,Carmelita,San Carlos,1,0,,,,,,,RSSSF,rsssf:cos03:79,,José Luis González
-2002-03-0029,2002/03,Apertura,,5,2002-08-31,,Osa,Guanacasteca,0,0,,,,,,,RSSSF,rsssf:cos03:80,,
-2002-03-0030,2002/03,Apertura,,5,2002-08-31,,Santa Bárbara,Pérez Zeledón,2,2,,,,,,,RSSSF,rsssf:cos03:81,,"Osman López, Kenneth Vargas; Henry Fajardo, Táylor Morales"
+2002-03-0024,2002/03,Apertura,,4,,,Pérez Zeledón,Carmelita,1,3,,,,,,,RSSSF,rsssf:cos03:71,,"Michael Myers; Freddy Gutiérrez, Richard Smith, Marvin Calvo; data entre 24/08/2002 e 25/08/2002 (a página dá só o intervalo)"
+2002-03-0025,2002/03,Apertura,,5,,,Saprissa,Herediano,1,3,,,,,,,RSSSF,rsssf:cos03:75,,"Marco Cardoso; William Sunsing, Austin Berry (pen), Kurt Bernard; data entre 31/08/2002 e 01/09/2002 (a página dá só o intervalo)"
+2002-03-0026,2002/03,Apertura,,5,,,Cartaginés,Alajuelense,0,1,,,,,,,RSSSF,rsssf:cos03:77,,Érick Jiménez; data entre 31/08/2002 e 01/09/2002 (a página dá só o intervalo)
+2002-03-0027,2002/03,Apertura,,5,,,Santos de Guápiles,Municipal Liberia,2,1,,,,,,,RSSSF,rsssf:cos03:78,,"Reyner Robinson, Andy Herron; Pércibal Piggot; data entre 31/08/2002 e 01/09/2002 (a página dá só o intervalo)"
+2002-03-0028,2002/03,Apertura,,5,,,Carmelita,San Carlos,1,0,,,,,,,RSSSF,rsssf:cos03:79,,José Luis González; data entre 31/08/2002 e 01/09/2002 (a página dá só o intervalo)
+2002-03-0029,2002/03,Apertura,,5,,,Osa,Guanacasteca,0,0,,,,,,,RSSSF,rsssf:cos03:80,,data entre 31/08/2002 e 01/09/2002 (a página dá só o intervalo)
+2002-03-0030,2002/03,Apertura,,5,,,Santa Bárbara,Pérez Zeledón,2,2,,,,,,,RSSSF,rsssf:cos03:81,,"Osman López, Kenneth Vargas; Henry Fajardo, Táylor Morales; data entre 31/08/2002 e 01/09/2002 (a página dá só o intervalo)"
 2002-03-0031,2002/03,Apertura,,6,,,Herediano,Osa,2,1,,,,,,,RSSSF,rsssf:cos03:85,,"Kurt Bernard, José Humberto Ugarte; Austin Berry (OG); data entre 07/09/2002 e 08/09/2002 (a página dá só o intervalo)"
 2002-03-0032,2002/03,Apertura,,6,,,Guanacasteca,Carmelita,1,0,,,,,,,RSSSF,rsssf:cos03:86,,Román Vargas; data entre 07/09/2002 e 08/09/2002 (a página dá só o intervalo)
-2002-03-0033,2002/03,Apertura,,6,,,Alajuelense,Santos de Guápiles,4,0,,,,,,,RSSSF,rsssf:cos03:87,,"Luis Marín, Pablo Chinchilla, Steven Bryce,; data entre 07/09/2002 e 08/09/2002 (a página dá só o intervalo) Pablo Izaguirre"
-2002-03-0034,2002/03,Apertura,,6,,,Municipal Liberia,Saprissa,2,2,,,,,,,RSSSF,rsssf:cos03:89,,"Mario Víquez, Johnatan Bolaños (pen);; data entre 07/09/2002 e 08/09/2002 (a página dá só o intervalo) Marco Cardoso, Gerald Drummond"
+2002-03-0033,2002/03,Apertura,,6,,,Alajuelense,Santos de Guápiles,4,0,,,,,,,RSSSF,rsssf:cos03:87,,"Luis Marín, Pablo Chinchilla, Steven Bryce, Pablo Izaguirre; data entre 07/09/2002 e 08/09/2002 (a página dá só o intervalo)"
+2002-03-0034,2002/03,Apertura,,6,,,Municipal Liberia,Saprissa,2,2,,,,,,,RSSSF,rsssf:cos03:89,,"Mario Víquez, Johnatan Bolaños (pen); Marco Cardoso, Gerald Drummond; data entre 07/09/2002 e 08/09/2002 (a página dá só o intervalo)"
 2002-03-0035,2002/03,Apertura,,6,,,Pérez Zeledón,Cartaginés,0,4,,,,,,,RSSSF,rsssf:cos03:91,,"Claudio Ciccia (2), Olman Oviedo, Sergio Martínez; data entre 07/09/2002 e 08/09/2002 (a página dá só o intervalo)"
 2002-03-0036,2002/03,Apertura,,6,,,San Carlos,Santa Bárbara,2,1,,,,,,,RSSSF,rsssf:cos03:92,,"Wílberth Castro, Luis Martínez; Nelson Fonseca; data entre 07/09/2002 e 08/09/2002 (a página dá só o intervalo)"
 2002-03-0037,2002/03,Apertura,,7,,,Saprissa,Alajuelense,0,1,,,,,,,RSSSF,rsssf:cos03:96,,Erick Scott; data entre 14/09/2002 e 15/09/2002 (a página dá só o intervalo)
-2002-03-0038,2002/03,Apertura,,7,,,Cartaginés,San Carlos,3,1,,,,,,,RSSSF,rsssf:cos03:97,,"Danny Fonseca (pen), Greivin Portuguez,; data entre 14/09/2002 e 15/09/2002 (a página dá só o intervalo) Claudio Ciccia; Andrey Campos"
+2002-03-0038,2002/03,Apertura,,7,,,Cartaginés,San Carlos,3,1,,,,,,,RSSSF,rsssf:cos03:97,,"Danny Fonseca (pen), Greivin Portuguez, Claudio Ciccia; Andrey Campos; data entre 14/09/2002 e 15/09/2002 (a página dá só o intervalo)"
 2002-03-0039,2002/03,Apertura,,7,,,Santos de Guápiles,Pérez Zeledón,1,0,,,,,,,RSSSF,rsssf:cos03:99,,José F. Alfaro; data entre 14/09/2002 e 15/09/2002 (a página dá só o intervalo)
-2002-03-0040,2002/03,Apertura,,7,,,Santa Bárbara,Guanacasteca,2,2,,,,,,,RSSSF,rsssf:cos03:100,,"Kenneth Vargas, Osman López; Andrés Mercury,; data entre 14/09/2002 e 15/09/2002 (a página dá só o intervalo) Freiman Zúñiga"
+2002-03-0040,2002/03,Apertura,,7,,,Santa Bárbara,Guanacasteca,2,2,,,,,,,RSSSF,rsssf:cos03:100,,"Kenneth Vargas, Osman López; Andrés Mercury, Freiman Zúñiga; data entre 14/09/2002 e 15/09/2002 (a página dá só o intervalo)"
 2002-03-0041,2002/03,Apertura,,7,,,Osa,Carmelita,1,2,,,,,,,RSSSF,rsssf:cos03:102,,"Alessandro Moreira; Alfredo Alves, Dennis Valverde; data entre 14/09/2002 e 15/09/2002 (a página dá só o intervalo)"
 2002-03-0042,2002/03,Apertura,,7,2002-09-25,,Herediano,Municipal Liberia,3,0,,,,,,,RSSSF,rsssf:cos03:104,,"Kurt Bernard, Rodrigo Cordero, Mario Peralta"
 2002-03-0043,2002/03,Apertura,,8,,,Alajuelense,Herediano,0,0,,,,,,,RSSSF,rsssf:cos03:107,,data entre 21/09/2002 e 22/09/2002 (a página dá só o intervalo)
 2002-03-0044,2002/03,Apertura,,8,,,San Carlos,Santos de Guápiles,0,0,,,,,,,RSSSF,rsssf:cos03:108,,data entre 21/09/2002 e 22/09/2002 (a página dá só o intervalo)
-2002-03-0045,2002/03,Apertura,,8,,,Pérez Zeledón,Saprissa,3,4,,,,,,,RSSSF,rsssf:cos03:109,,"Taylor Morales 2, Jorge Ramírez; Douglas Sequeira,; data entre 21/09/2002 e 22/09/2002 (a página dá só o intervalo) Marco Cardoso 2 (1pen), Gerald Drummond"
-2002-03-0046,2002/03,Apertura,,8,,,Guanacasteca,Cartaginés,1,4,,,,,,,RSSSF,rsssf:cos03:111,,"Vinicio Alvarado; Allan Oviedo, Danny Fonseca (pen),; data entre 21/09/2002 e 22/09/2002 (a página dá só o intervalo) Claudio Ciccia, Hugo Madrigal"
+2002-03-0045,2002/03,Apertura,,8,,,Pérez Zeledón,Saprissa,3,4,,,,,,,RSSSF,rsssf:cos03:109,,"Taylor Morales 2, Jorge Ramírez; Douglas Sequeira, Marco Cardoso 2 (1pen), Gerald Drummond; data entre 21/09/2002 e 22/09/2002 (a página dá só o intervalo)"
+2002-03-0046,2002/03,Apertura,,8,,,Guanacasteca,Cartaginés,1,4,,,,,,,RSSSF,rsssf:cos03:111,,"Vinicio Alvarado; Allan Oviedo, Danny Fonseca (pen), Claudio Ciccia, Hugo Madrigal; data entre 21/09/2002 e 22/09/2002 (a página dá só o intervalo)"
 2002-03-0047,2002/03,Apertura,,8,,,Municipal Liberia,Osa,2,0,,,,,,,RSSSF,rsssf:cos03:113,,"Mario Víquez, Evaristo Contreras; data entre 21/09/2002 e 22/09/2002 (a página dá só o intervalo)"
 2002-03-0048,2002/03,Apertura,,8,,,Carmelita,Santa Bárbara,1,2,,,,,,,RSSSF,rsssf:cos03:114,,"Richard Smith; Pablo Tiscornia, Pablo Gabas; data entre 21/09/2002 e 22/09/2002 (a página dá só o intervalo)"
 2002-03-0049,2002/03,Apertura,,9,,,Herediano,Pérez Zeledón,3,0,,,,,,,RSSSF,rsssf:cos03:117,,"Mario Peralta, Tray Bennett, Mínor Díaz; data entre 28/09/2002 e 29/09/2002 (a página dá só o intervalo)"
 2002-03-0050,2002/03,Apertura,,9,,,Municipal Liberia,Alajuelense,0,3,,,,,,,RSSSF,rsssf:cos03:118,,"Pablo Izaguirre (2), Erick Scott; data entre 28/09/2002 e 29/09/2002 (a página dá só o intervalo)"
-2002-03-0051,2002/03,Apertura,,9,,,Saprissa,San Carlos,3,2,,,,,,,RSSSF,rsssf:cos03:119,,"Nimrod Medina, Álvaro Saborío, Víctor Núñez;; data entre 28/09/2002 e 29/09/2002 (a página dá só o intervalo) Evance Benwell (2)"
-2002-03-0052,2002/03,Apertura,,9,,,Santos de Guápiles,Guanacasteca,3,3,,,,,,,RSSSF,rsssf:cos03:121,,"Ronald Rodríguez, Jacob Sloth, Richard Mahoney;; data entre 28/09/2002 e 29/09/2002 (a página dá só o intervalo) Mauricio Méndez, Berny Peña, Rodolfo Arnáez"
-2002-03-0053,2002/03,Apertura,,9,,,Cartaginés,Carmelita,5,0,,,,,,,RSSSF,rsssf:cos03:123,,"Danny Fonseca, Claudio Ciccia,; data entre 28/09/2002 e 29/09/2002 (a página dá só o intervalo) Kenneth Paniagua (2), Olman Oviedo"
+2002-03-0051,2002/03,Apertura,,9,,,Saprissa,San Carlos,3,2,,,,,,,RSSSF,rsssf:cos03:119,,"Nimrod Medina, Álvaro Saborío, Víctor Núñez; Evance Benwell (2); data entre 28/09/2002 e 29/09/2002 (a página dá só o intervalo)"
+2002-03-0052,2002/03,Apertura,,9,,,Santos de Guápiles,Guanacasteca,3,3,,,,,,,RSSSF,rsssf:cos03:121,,"Ronald Rodríguez, Jacob Sloth, Richard Mahoney; Mauricio Méndez, Berny Peña, Rodolfo Arnáez; data entre 28/09/2002 e 29/09/2002 (a página dá só o intervalo)"
+2002-03-0053,2002/03,Apertura,,9,,,Cartaginés,Carmelita,5,0,,,,,,,RSSSF,rsssf:cos03:123,,"Danny Fonseca, Claudio Ciccia, Kenneth Paniagua (2), Olman Oviedo; data entre 28/09/2002 e 29/09/2002 (a página dá só o intervalo)"
 2002-03-0054,2002/03,Apertura,,9,,,Osa,Santa Bárbara,1,2,,,,,,,RSSSF,rsssf:cos03:125,,"Luis Quirós; Luis Venegas,  Osman López; data entre 28/09/2002 e 29/09/2002 (a página dá só o intervalo)"
 2002-03-0055,2002/03,Apertura,,10,,,San Carlos,Herediano,1,0,,,,,,,RSSSF,rsssf:cos03:128,,Juan José Rodríguez; data entre 05/10/2002 e 06/10/2002 (a página dá só o intervalo)
 2002-03-0056,2002/03,Apertura,,10,,,Osa,Alajuelense,0,1,,,,,,,RSSSF,rsssf:cos03:129,,Vicente Rocela; data entre 05/10/2002 e 06/10/2002 (a página dá só o intervalo)
@@ -1690,8 +1690,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-03-0218,2002/03,Clausura,,15,2003-04-23,,Saprissa,Osa,6,2,,,,,,,RSSSF,rsssf:cos03:399,,
 2002-03-0219,2002/03,Clausura,,15,2003-04-23,,San Carlos,Guanacasteca,2,2,,,,,,,RSSSF,rsssf:cos03:400,,
 2002-03-0220,2002/03,Clausura,,15,2003-04-23,,Pérez Zeledón,Carmelita,2,1,,,,,,,RSSSF,rsssf:cos03:401,,
-2002-03-0221,2002/03,Clausura,,15,2003-04-23,,Municipal Liberia,Cartaginés,0,2,,,,,,,RSSSF,rsssf:cos03:402,May,
-2002-03-0222,2002/03,Clausura,,15,2003-04-23,,Alajuelense,Santa Bárbara,3,1,,,,,,,RSSSF,rsssf:cos03:404,,
+2002-03-0221,2002/03,Clausura,,15,2003-04-23,,Municipal Liberia,Cartaginés,0,2,,,,,,,RSSSF,rsssf:cos03:402,,
+2002-03-0222,2002/03,Clausura,,15,,,Alajuelense,Santa Bárbara,3,1,,,,,,,RSSSF,rsssf:cos03:404,,maio de 2003 (a página dá só o mês)
 2002-03-0223,2002/03,Clausura,,16,2003-04-26,,Cartaginés,Alajuelense,1,3,,,,,,,RSSSF,rsssf:cos03:408,,
 2002-03-0224,2002/03,Clausura,,16,2003-04-26,,Saprissa,Herediano,2,1,,,,,,,RSSSF,rsssf:cos03:409,,
 2002-03-0225,2002/03,Clausura,,16,2003-04-27,,Santa Bárbara,Pérez Zeledón,1,1,,,,,,,RSSSF,rsssf:cos03:411,,
@@ -1724,8 +1724,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-03-0252,2002/03,Clausura,,20,,,Herediano,Pérez Zeledón,1,1,,,,,,,RSSSF,rsssf:cos03:449,,
 2002-03-0253,2002/03,Clausura,,21,,,Guanacasteca,Saprissa,2,0,,,awd,,,,RSSSF,rsssf:cos03:452,,"decidido fora de campo; awarded 2-0, originally 2-2"
 2002-03-0254,2002/03,Clausura,,21,,,Carmelita,Santos de Guápiles,1,0,,,awd,,,,RSSSF,rsssf:cos03:453,,"decidido fora de campo; awarded 1-0, originally 1-1"
-2002-03-0255,2002/03,Clausura,,21,,,San Carlos,Herediano,,,,,awd,,,,RSSSF,rsssf:cos03:454,,awarded goalless loss to both teams;
-2002-03-0256,2002/03,Clausura,,21,,,Osa,Alajuelense,1,3,,,,,,,RSSSF,rsssf:cos03:455,,actual result 1-2]
+2002-03-0255,2002/03,Clausura,,21,,,San Carlos,Herediano,,,,,awd,,,,RSSSF,rsssf:cos03:454,,awarded goalless loss to both teams; actual result 1-2
+2002-03-0256,2002/03,Clausura,,21,,,Osa,Alajuelense,1,3,,,,,,,RSSSF,rsssf:cos03:455,,
 2002-03-0257,2002/03,Clausura,,21,,,Santa Bárbara,Cartaginés,2,3,,,,,,,RSSSF,rsssf:cos03:456,,
 2002-03-0258,2002/03,Clausura,,21,,,Pérez Zeledón,Municipal Liberia,2,0,,,awd,,,,RSSSF,rsssf:cos03:457,,"decidido fora de campo; awarded 2-0, originally 2-1"
 2002-03-0259,2002/03,Clausura,,22,,,Alajuelense,Pérez Zeledón,4,1,,,,,,,RSSSF,rsssf:cos03:461,,
@@ -3041,8 +3041,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-clausura-0094,2009 Clausura,Primeira fase,,16,2009-05-03,11:00,Saprissa,Cartaginés,0,0,,,,Estadio Ricardo Saprissa,,,RSSSF,rsssf:cos09:448 espn:260192,,
 2009-clausura-0095,2009 Clausura,Primeira fase,,16,2009-05-03,11:00,Pérez Zeledón,Universidad de Costa Rica,4,0,,,,Estadio Otto Urena,,,RSSSF,rsssf:cos09:449 espn:260194,,
 2009-clausura-0096,2009 Clausura,Primeira fase,,16,2009-05-03,11:00,San Carlos,Herediano,3,0,,,,Estadio Carlos Ugalde Alvarez,,,RSSSF,rsssf:cos09:450 espn:260195,,
-2009-clausura-0097,2009 Clausura,Quartas de final,,,2009-05-06,,Ramonense,Herediano,,,,,abd,,,,RSSSF,rsssf:cos09:478,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 at half-time due
-2009-clausura-0098,2009 Clausura,Quartas de final,,,2009-05-06,,Pérez Zeledón,Municipal Liberia,1,2,,,,,,,RSSSF,rsssf:cos09:479,,to power failure]
+2009-clausura-0097,2009 Clausura,Quartas de final,,,2009-05-06,,Ramonense,Herediano,,,,,abd,,,,RSSSF,rsssf:cos09:478,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 at half-time due to power failure
+2009-clausura-0098,2009 Clausura,Quartas de final,,,2009-05-06,,Pérez Zeledón,Municipal Liberia,1,2,,,,,,,RSSSF,rsssf:cos09:479,,
 2009-clausura-0099,2009 Clausura,Quartas de final,,,2009-05-07,,Ramonense,Herediano,0,1,,,,,,,RSSSF,rsssf:cos09:481,,second half; jogo repetido (o primeiro foi suspenso)
 2009-clausura-0100,2009 Clausura,Quartas de final,,,2009-05-10,11:00,Herediano,Ramonense,2,2,,,,Estadio Rosabal Cordero,,,RSSSF,rsssf:cos09:484 espn:266945,,
 2009-clausura-0101,2009 Clausura,Quartas de final,,,2009-05-10,,Municipal Liberia,Pérez Zeledón,1,0,,,,,,,RSSSF,rsssf:cos09:485,,
@@ -5088,7 +5088,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-apertura-0096,2018 Apertura,Primeira fase,,16,2018-10-14,16:00,Saprissa,Pérez Zeledón,2,2,,,,Estadio Ricardo Saprissa,Estadio Nacional de Costa Rica,,RSSSF,rsssf:cos2019:199 espn:511513,,
 2018-apertura-0097,2018 Apertura,Primeira fase,,17,2018-10-17,14:00,Pérez Zeledón,Universidad de Costa Rica,2,0,,,,Estadio Jorge Hernán Cuty Monge,Desamparados,,RSSSF,rsssf:cos2019:203 espn:511507,,
 2018-apertura-0098,2018 Apertura,Primeira fase,,17,2018-10-17,15:00,Carmelita,San Carlos,2,4,,,,Estadio Rafael Bolaños,Alajuela,,RSSSF,rsssf:cos2019:204 espn:511506,,
-2018-apertura-0099,2018 Apertura,Primeira fase,,17,2018-10-17,20:00,Cartaginés,Herediano,3,2,,,,Estadio José Rafael Fello Meza Ivankovich,Cartago,,RSSSF,rsssf:cos2019:206 espn:511502,,waterlogged pitch]
+2018-apertura-0099,2018 Apertura,Primeira fase,,17,2018-10-17,20:00,Cartaginés,Herediano,3,2,,,,Estadio José Rafael Fello Meza Ivankovich,Cartago,,RSSSF,rsssf:cos2019:206 espn:511502,,
 2018-apertura-0100,2018 Apertura,Primeira fase,,17,2018-10-17,20:05,Alajuelense,Santos de Guápiles,1,0,,,,Alejandro Morera Soto,Alajuela,,RSSSF,rsssf:cos2019:207 espn:511504,,
 2018-apertura-0101,2018 Apertura,Primeira fase,,17,2018-10-18,20:05,Guadalupe,Saprissa,0,2,,,,Estadio José Joaquín Colleya Fonseca,Estadio Nacional de Costa Rica,,RSSSF,rsssf:cos2019:209 espn:511505,,
 2018-apertura-0102,2018 Apertura,Primeira fase,,17,2018-10-18,15:05,Limón FC,Grecia,2,1,,,,Estadio Juan Gobán Quirós,Limón,,RSSSF,rsssf:cos2019:210 espn:511503,,remaining 65'; jogo repetido (o primeiro foi suspenso)
@@ -5538,8 +5538,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2020-clausura-0128,2020 Clausura,Primeira fase,,22,2020-06-10,15:00,Herediano,Pérez Zeledón,1,1,,,,Estadio Eladio Rosabal Cordero,Heredia,,RSSSF,rsssf:cos2020:563 espn:563230,,
 2020-clausura-0129,2020 Clausura,Primeira fase,,22,2020-06-10,15:00,Jicaral,Alajuelense,2,2,,,,Asociación Cívica Jicaraleña,Puntarenas,,RSSSF,rsssf:cos2020:564 espn:563227,,
 2020-clausura-0130,2020 Clausura,Primeira fase,,22,2020-06-10,18:30,Universidad de Costa Rica,Saprissa,2,0,,,,Estadio Jorge Hernán Cuty Monge,Desamparados,,RSSSF,rsssf:cos2020:565 espn:563232,,
-2020-clausura-0131,2020 Clausura,Primeira fase,,22,2020-06-10,,Santos de Guápiles,Limón FC,,,,,n/p,,,,RSSSF,rsssf:cos2020:566,,not played due to health concerns in Pococí region
-2020-clausura-0132,2020 Clausura,Primeira fase,,22,2020-06-10,20:00,Cartaginés,Guadalupe,0,0,,,,Estadio José Rafael Fello Meza Ivankovich,Cartago,,RSSSF,rsssf:cos2020:567 espn:563228,,and irrelevance of the match]
+2020-clausura-0131,2020 Clausura,Primeira fase,,22,2020-06-10,,Santos de Guápiles,Limón FC,,,,,n/p,,,,RSSSF,rsssf:cos2020:566,,not played due to health concerns in Pococí region and irrelevance of the match
+2020-clausura-0132,2020 Clausura,Primeira fase,,22,2020-06-10,20:00,Cartaginés,Guadalupe,0,0,,,,Estadio José Rafael Fello Meza Ivankovich,Cartago,,RSSSF,rsssf:cos2020:567 espn:563228,,
 2020-clausura-0133,2020 Clausura,Semifinal,,,2020-06-14,11:00,Cartaginés,Saprissa,0,4,,,,Estadio José Rafael Fello Meza Ivankovich,Cartago,,RSSSF,rsssf:cos2020:592 espn:571142,,
 2020-clausura-0134,2020 Clausura,Semifinal,,,2020-06-14,19:00,Alajuelense,Herediano,2,0,,,,Alejandro Morera Soto,Alajuela,,RSSSF,rsssf:cos2020:593 espn:571141,,
 2020-clausura-0135,2020 Clausura,Semifinal,,,2020-06-17,17:00,Saprissa,Cartaginés,2,3,,,,Estadio Ricardo Saprissa,Estadio Nacional de Costa Rica,,RSSSF,rsssf:cos2020:596 espn:571140,,
@@ -6590,8 +6590,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2024-clausura-0136,2024 Clausura,Semifinal,,,2024-05-19,17:00,Saprissa,San Carlos,4,0,,,,Estadio Ricardo Saprissa,Estadio Nacional de Costa Rica,,RSSSF,rsssf:cos2024:613 espn:702492,,
 2024-clausura-0137,2024 Clausura,Final,,,2024-05-22,20:00,Alajuelense,Saprissa,1,0,,,,Alejandro Morera Soto,Alajuela,,RSSSF,rsssf:cos2024:618 espn:702651,,
 2024-clausura-0138,2024 Clausura,Final,,,2024-05-26,16:00,Saprissa,Alajuelense,3,0,,,,Estadio Ricardo Saprissa,Estadio Nacional de Costa Rica,,RSSSF,rsssf:cos2024:621 espn:702652,,
-2024-apertura-0001,2024 Apertura,Primeira fase,,1,2024-07-19,19:00,Guanacasteca,San Carlos,0,3,,,awd,Estadio Chorotega,Nicoya,,RSSSF,rsssf:cos2025:46 espn:705917,,decidido fora de campo; awarded 0-3; not played as Guanacasteca
-2024-apertura-0002,2024 Apertura,Primeira fase,,1,2024-07-19,20:00,Puntarenas FC,Municipal Liberia,0,0,,,,Estadio Lito Pérez,Puntarenas,,RSSSF,rsssf:cos2025:47 espn:705916,,was temporarily suspended]
+2024-apertura-0001,2024 Apertura,Primeira fase,,1,2024-07-19,19:00,Guanacasteca,San Carlos,0,3,,,awd,Estadio Chorotega,Nicoya,,RSSSF,rsssf:cos2025:46 espn:705917,,decidido fora de campo; awarded 0-3; not played as Guanacasteca was temporarily suspended
+2024-apertura-0002,2024 Apertura,Primeira fase,,1,2024-07-19,20:00,Puntarenas FC,Municipal Liberia,0,0,,,,Estadio Lito Pérez,Puntarenas,,RSSSF,rsssf:cos2025:47 espn:705916,,
 2024-apertura-0003,2024 Apertura,Primeira fase,,1,2024-07-20,17:00,Cartaginés,Santa Ana,4,0,,,,Estadio José Rafael Fello Meza Ivankovich,Cartago,,RSSSF,rsssf:cos2025:49 espn:705915,,
 2024-apertura-0004,2024 Apertura,Primeira fase,,1,2024-07-20,18:00,Sporting de San José,Saprissa,3,1,,,,Estadio Ernesto Rohrmoser Lahmann,Estadio Nacional de Costa Rica,,RSSSF,rsssf:cos2025:50 espn:705913,,
 2024-apertura-0005,2024 Apertura,Primeira fase,,1,2024-07-20,20:00,Pérez Zeledón,Herediano,0,0,,,,Estadio Municipal Pérez Zeledón,San Isidro de El General,,RSSSF,rsssf:cos2025:51 espn:705914,,

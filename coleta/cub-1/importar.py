@@ -85,7 +85,34 @@ TOPS: dict[str, list] = {
     "2006": [("Alexei Zuaznabar", "Guantánamo", 15)],
     "2009/10": [("Sander Fernández", "Ciego de Ávila", 29)],
     "2014": [("Yoandri Puga", "Villa Clara", 13)],
+    # CUB1-013 (reconferência de 24/12): a lista de artilheiros da RSSSF (tablesc/cubatops.html, a que a Wikipédia en cita;
+    # baixada pelo revisor, cópia em data/coleta/cub-1/rsssf/cubatops.html) conferida com a Wikipédia es. Ficam de fora
+    # 2007/08 (cubatops e es 21, cuba08 e en 22), 1980 (cubatops só Delgado, es Delgado e Núñez), 1938-1940, 1954/55, 1958 e
+    # 2011 (sem os gols ou sem a es)
+    "1941": [("Juan Tuñas", "Juventud Asturiana", 28)],
+    "1944": [("Antonio Dagoberto Vinyets Rojas", "Juventud Asturiana", 12)],
+    "1975": [("Ramón Núñez", "Mineros", 9)], "1976": [("Ramón Núñez", "Mineros", 11)], "1977": [("Ramón Núñez", "Mineros", 13)],
+    "1978/79": [("Urbano Ankle", "Las Tunas", 14)],
+    "1979": [("Carlos Azcuy", "Ciudad de La Habana", 7), ("Regino Delgado", "Villa Clara", 7),
+             ("Roberto Pereira", "Villa Clara", 7), ("Ramón Núñez", "Las Tunas", 7)],
+    "1981": [("Agustín Pérez", "Camagüey", 8)], "1983": [("Frank Pérez Espinosa", "Cienfuegos", 9)],
+    "1984": [("Andrés Roldán", "Cienfuegos", 14)], "1985": [("Roberto Pereira", "Villa Clara", 19)],
+    "1986": [("Osvaldo Alonso", "Pinar del Río", 19)], "1987": [("Guillermo Matos", "Cienfuegos", 14)],
+    "1988/89": [("Raimundo García", "Pinar del Río", 6), ("Frank Pérez Espinosa", "Cienfuegos", 6)],
+    "1989/90": [("Raúl Depestre", "Villa Clara", 7)],
+    "1990/91": [("Camilo Kindelán", "Ciudad de La Habana", 5), ("William Sánchez", "Santiago de Cuba", 5)],
+    "1991/92": [("Raimundo García", "Pinar del Río", 5)], "1992": [("Ariel Betancourt", "Villa Clara", 8)],
+    "1993": [("Reemberto Piedra", "Ciego de Ávila", 5)], "1994": [("Raimundo García", "Pinar del Río", 7)],
+    "1995": [("Raimundo García", "Pinar del Río", 4)], "1996": [("Osmín Hernández", "Pinar del Río", 7)],
+    "1997": [("Osmín Hernández", "Pinar del Río", 5)], "1998": [("Ariel Betancourt", "Villa Clara", 14)],
+    "2005/06": [("Yordanis Tielves", "Matanzas", 11)],
+    "2008/09": [("Maikel Celada", "Las Tunas", 16), ("Osmani Montero", "Camagüey", 16)],
+    "2012": [("Roberto Linares", "Villa Clara", 12)], "2013": [("Yénier Márquez", "Villa Clara", 16)],
+    "2015": [("Sander Fernández", "Ciego de Ávila", 15)], "2016": [("Sander Fernández", "Ciego de Ávila", 16)],
 }
+# grafia da cubatops quando é outra (a do pacote é a da Wikipédia es)
+_GRAFIA_CUBATOPS = {"1944": "Antonio Dagoberto 'Ñico' Vinyets Rojas", "1984": "Andrés Roldán Sr.", "1996": "Osmin Hernández",
+                    "1997": "Osmin Hernández", "2013": "Yenier Márquez"}
 TOPS_FONTE: dict[str, str] = {
     "1982": f"RSSSF (cuba82, \"Topscorers: Pereira (Villa Clara), Lara (Cienfuegos) 8 goals\") e {_ES}",
     "1999/00": f"RSSSF (cuba00, lista final de artilheiros) e {_ES}",
@@ -98,6 +125,10 @@ TOPS_FONTE: dict[str, str] = {
     "2009/10": f"RSSSF (cuba2010) e {_ES}",
     "2014": f"RSSSF (cuba2014) e {_ES} (\"Yoandir Puga\")",
 }
+for _t in TOPS:   # CUB1-013: as temporadas da cubatops
+    if _t not in TOPS_FONTE:
+        TOPS_FONTE[_t] = ("RSSSF (cubatops, lista de artilheiros" +
+                          (f": \"{_GRAFIA_CUBATOPS[_t]}\"" if _t in _GRAFIA_CUBATOPS else "") + f") e {_ES}")
 
 
 def nome_fase(f: str, fases: set[str]) -> str:
@@ -111,7 +142,7 @@ def id_edicao(e: Edicao) -> str:
 
 
 def especial(esp: str) -> str:
-    return {"wo_m": "wo", "wo_v": "wo", "awd": "awd", "abd": "abd", "anulado": "n/p", "n/p": "n/p"}.get(esp, "")
+    return {"wo_m": "wo", "wo_v": "wo", "awd": "awd", "abd": "abd", "anulado": "n/p", "n/p": "n/p", "emp": "emp"}.get(esp, "")
 
 
 def montar(e: Edicao, cps: dict[str, str]) -> dict:
@@ -332,19 +363,12 @@ def _fim(e: Edicao, p: dict, linhas: list[dict], campeao: str | None, clubes: li
                            "fonte": "RSSSF (cuba56: eliminado na semifinal do Torneo Nacional de dezembro de 1955)"})
         empatados = set(semis)
     classificacao_comum.rebaixados_do_ano(linhas, p["tabelas"], e, EDICOES, clube)
-    for nome, fonte in REBAIXADOS_OUTRAS_FONTES.get(e.temporada, []):   # rebaixado que a página não marca na tabela (CUB1-002)
-        r = next(r for r in linhas if r["clube"] == clube(nome, e.ano_inicio))
-        if not classificacao_comum.REBAIXADO.search(r.get("obs") or ""):
-            r["obs"] = f"{r.get('obs') or ''} relegated".strip()
-            r["nota"] = "; ".join(x for x in (r.get("nota"), f"rebaixado: {fonte}") if x)
+    # rebaixados e não rebaixados das listas da liga (um ou vários clubes por edição; quem não está na classificação
+    # entra no fim, sem números: revisão de 24/12)
+    classificacao_comum.listas_rebaixados(linhas, e, clube, REBAIXADOS_OUTRAS_FONTES, NAO_REBAIXADOS)
     for nome, nota in NOTAS_CLASSIFICACAO.get(e.temporada, []):   # nota da linha (Cienfuegos 2009/10, que voltou pela repescagem)
         r = next(r for r in linhas if r["clube"] == clube(nome, e.ano_inicio))
         r["nota"] = "; ".join(x for x in (r.get("nota"), nota) if x)
-    if e.temporada in NAO_REBAIXADOS:   # rebaixamento desfeito depois (a página marca na tabela)
-        nome, motivo = NAO_REBAIXADOS[e.temporada]
-        r = next(r for r in linhas if r["clube"] == clube(nome, e.ano_inicio))
-        r["obs"] = classificacao_comum.REBAIXADO.sub("", r.get("obs") or "").strip()
-        r["nota"] = f"não rebaixado: {motivo}"
     for k, r in enumerate(linhas, 1):
         r["pos"] = k
     if e.sem_jogos or e.incompleta:   # só a tabela da página: a posição publicada, com os buracos dela (SUR1-001)
@@ -361,7 +385,7 @@ def _fim(e: Edicao, p: dict, linhas: list[dict], campeao: str | None, clubes: li
 def situacao(r: dict, campeao: str | None, k: int) -> str:
     if r["clube"] == campeao:
         return "campeao"
-    if k == 2 and campeao:   # edição sem campeão não tem vice (D-31; MEX1-001, CUW1-002)
+    if k == 2 and campeao and not r.get("sem_posicao"):   # edição sem campeão não tem vice (D-31; MEX1-001, CUW1-002)
         return "vice"
     if classificacao_comum.REBAIXADO.search(r.get("obs") or ""):   # não quem só foi à repescagem (item 7, revisão de 03/12)
         return "rebaixado"
@@ -451,11 +475,16 @@ def gravar(eds: list[dict]) -> None:
                     esp = "awd"
                 elif x and x.nota in ("bt", "lt"):   # "A bt B": a página diz só quem venceu (como no sur-1)
                     obs.append(f"vitória do {venc} sem placar conhecido (a página diz só quem venceu)")
+                    if x.intervalo:   # a data de um intervalo, que o leitor comum guarda à parte nos "bt"/"lt" (RC5-153, RC5-156)
+                        obs.append(x.intervalo)
                 else:
                     obs.append(f"W.O.: vitória do {venc} (a tabela conta a vitória sem gols)")
                 gm = gv = None
             if x and x.gm_of is not None and (x.gm, x.gv) != (x.gm_of, x.gv_of):
                 obs.append(f"placar em campo {x.gm}-{x.gv}" if x.gm is not None else "decidido fora de campo")
+            if j["esp"] == "emp":   # "A drw B": empate sem placar conhecido (leitor comum; revisão de 24/12, como ATG1-006)
+                obs.append("empate sem placar conhecido (a página diz só drw)")
+                gm = gv = None
             if j["esp"] == "abd":
                 obs.append(f"abandonado ou suspenso{f' com {x.gm}-{x.gv}' if x and x.gm is not None else ''}; não vale na tabela")
                 gm = gv = None
@@ -568,9 +597,9 @@ def gravar(eds: list[dict]) -> None:
         # (sem a lista: nenhum artilheiro; a contagem dos gols com autor é uma fonte só, contra a D-75; CUB1-013)
         # edição
         final = d["final"]
-        vice = next((r["clube"] for r in final if r["pos"] == 2), "") if d["campeao"] else ""   # edição sem campeão (2022 Clausura): sem vice
+        vice = next((r["clube"] for r in final if r["pos"] == 2 and not r.get("sem_posicao")), "") if d["campeao"] else ""   # edição sem campeão (2022 Clausura): sem vice
         L["edicoes"].append([e.temporada, e.ano_inicio, e.ano_fim, e.nome_oficial, len(d["clubes"]), e.pontos_vitoria,
-                             ("sem jogos (só a tabela final)" if e.sem_jogos else
+                             (("sem jogos (só a tabela final)" if any(r.get("pts") is not None or r.get("j") is not None for r in final[1:]) else "só o campeão e o vice" if vice else "só o campeão") if e.sem_jogos else
                               ("jogos incompletos; " if e.incompleta else "") + formato(ordem_f, L["fases"], e.temporada)),
                              d["campeao"] or "", vice,
                              "; ".join((["RSSSF"] if e.trechos or e.tabelas or e.hist else []) +
@@ -648,6 +677,8 @@ def formato(ordem_f: list[str], linhas_fases: list[list], temporada: str) -> str
             t = "desempate"
         if not desc or desc[-1] != t:
             desc.append(t)
+    if not desc:   # sem fases (só a tabela da página): all([]) dava "mata-mata" (BER1-019)
+        return "pontos corridos (só a tabela)"
     return "mata-mata" if all(x == "mata-mata" for x in desc) else " + ".join(desc)
 
 
@@ -698,7 +729,7 @@ def relatorio(eds: list[dict]) -> None:
               "(só a tabela), 1992 e 1996 (só a final).", "",
               "**Fonte:** RSSSF (`data/coleta/cub-1/rsssf/`). A ESPN não cobre a liga.", "",
               "**Clubes:** nomes e identidades no começo de `coleta/cub-1/clubes_cub.py` (Ciudad de La Habana = La Habana, "
-              "a capital; a antiga província de La Habana até 2010 = Provincia de La Habana; Real Iberia; Industriales).", "",
+              "a capital; a antiga província de La Habana até 2010 = Provincia de La Habana; Real Iberia; Industriales (Cuba), dos anos 1960 e 1970, e Industriales (1999), separados pela D-111).", "",
               "**Pontos:** 2 por vitória até 1998 e 3 de 1999/00 em diante.", "",
               "| Temporada | Clubes | Jogos (esperados) | Gols | c/ autor | Tabelas ok / div. | Campeão | Classificação |",
               "|---|---|---|---|---|---|---|---|"]
@@ -714,9 +745,10 @@ def relatorio(eds: list[dict]) -> None:
         especiais = []
         for j in d["p"]["jogos"]:
             x = j["j"]
-            if x and j["esp"] in ("wo_m", "wo_v", "awd", "abd", "anulado", "n/p"):
+            if x and j["esp"] in ("wo_m", "wo_v", "awd", "abd", "anulado", "n/p", "emp"):
                 rot = {"wo_m": "W.O./pontos para o mandante", "wo_v": "W.O./pontos para o visitante", "awd": "decidido fora de campo",
-                       "abd": "abandonado/suspenso, sem valer", "anulado": "anulado", "n/p": "não jogado"}[j["esp"]]
+                       "abd": "abandonado/suspenso, sem valer", "anulado": "anulado", "n/p": "não jogado",
+                       "emp": "empate sem placar conhecido"}[j["esp"]]
                 if x.nota in ("bt", "lt"):   # "A bt B": a página diz só quem venceu
                     rot = f"vitória do {'mandante' if j['esp'] == 'wo_m' else 'visitante'} sem placar conhecido"
                 placar = f" {x.gm}-{x.gv}" if x.gm is not None else ""

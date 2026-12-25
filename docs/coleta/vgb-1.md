@@ -20,7 +20,7 @@ Gerado por `python coleta/vgb-1/importar.py`. Pacote em `data/coleta/vgb-1/pacot
 | 2012/13 | 12 | 63 (63) | 205 | 12 | 2 / 0 | Islanders FC | RSSSF (brmaagd2013 + jogos da fase final) |
 | 2013/14 | 6 | 23 (23) | 72 | 0 | 0 / 0 | Islanders FC | RSSSF (brmaagd2014) |
 | 2014/15 | 8 | 11 (11) | 32 | 0 | 0 / 0 | Islanders FC | RSSSF (brmaagd2015) |
-| 2015/16 | 8 | 16 (16) | 57 | 0 | 0 / 0 | Sugar Boys FC | RSSSF (brmaagd2016) |
+| 2015/16 | 8 | 17 (17) | 57 | 0 | 0 / 0 | Sugar Boys FC | RSSSF (brmaagd2016) |
 | 2016/17 | 8 | 57 (56) | 209 | 28 | 1 / 0 | Islanders FC | RSSSF (brmaagd2017) |
 | 2018 | 9 | 72 (71) | 299 | 23 | 1 / 0 | One Love United | RSSSF (brmaagd2018) |
 | 2019/20 | 11 | 100 (100) | 394 | 172 | 1 / 0 | Islanders FC | RSSSF (brmaagd2020) |
@@ -104,10 +104,11 @@ Gerado por `python coleta/vgb-1/importar.py`. Pacote em `data/coleta/vgb-1/pacot
 
 ### 2015/16
 
-- torneio de 9 por lado ("Nine a Side Tournament"), que a lista põe no BVI Championship: as tabelas dos grupos da página são da metade da fase; dos jogos de depois, 2 vêm sem placar e Ballstarz "drw" Sugar Boys (empate sem placar) fica de fora; as semifinais, a disputa do 3º lugar e a final estão completas; a classificação é pela fase alcançada
+- torneio de 9 por lado ("Nine a Side Tournament"), que a lista põe no BVI Championship: as tabelas dos grupos da página são da metade da fase; dos jogos de depois, 2 vêm sem placar e Ballstarz "drw" Sugar Boys (empate sem placar) entra como empate sem gols conhecidos; as semifinais, a disputa do 3º lugar e a final estão completas; a classificação é pela fase alcançada
 - a Virgin Gorda Football League 2015, no fim da página, é a liga local e fica de fora
 - torneio de 9 jogadores por lado ("Nine a Side Tournament"), que a lista da RSSSF põe no BVI Championship com a nota "(9-a-side)"; a contagem de títulos da RSSSF (14) o deixa de fora
 - vitória do mandante sem placar conhecido — Wolues FC VG Ballstars (2015-10-25)
+- empate sem placar conhecido — VG Ballstars Sugar Boys FC (2015-10-28)
 - vitória do visitante sem placar conhecido — Rebels FC Islanders FC (2015-11-01)
 
 ### 2016/17

@@ -1,13 +1,13 @@
 temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,formato,campeao,vice,fontes,observacao
-1962,1962,1962,Campeonato de Granada 1962,0,2,sem jogos (só a tabela final),Green Street,,,"só o campeão (lista da RSSSF, grenadachamp.html): a RSSSF não tem os jogos desta temporada"
-1975/76,1975,1976,Campeonato de Granada 1975/76,0,2,sem jogos (só a tabela final),Queens Park Rangers,,,"só o campeão (lista da RSSSF, grenadachamp.html): a RSSSF não tem os jogos desta temporada"
-1982,1982,1982,Campeonato de Granada 1982,0,2,sem jogos (só a tabela final),Queens Park Rangers,,,"só o campeão (lista da RSSSF, grenadachamp.html): a RSSSF não tem os jogos desta temporada"
-1984,1984,1984,Campeonato de Granada 1984,0,2,sem jogos (só a tabela final),Queens Park Rangers,,,"só o campeão (lista da RSSSF, grenadachamp.html): a RSSSF não tem os jogos desta temporada"
-1986,1986,1986,Campeonato de Granada 1986,9,2,sem jogos (só a tabela final),Carenage FC,Honved,RSSSF,"só a tabela final da página (grenada86), sem os jogos"
-1994,1994,1994,Campeonato de Granada 1994,0,3,sem jogos (só a tabela final),Queens Park Rangers,,,"só o campeão (lista da RSSSF, grenadachamp.html): a RSSSF não tem os jogos desta temporada"
-1995,1995,1995,Campeonato de Granada 1995,0,3,sem jogos (só a tabela final),Queens Park Rangers,,,"só o campeão (lista da RSSSF, grenadachamp.html): a RSSSF não tem os jogos desta temporada"
-1996,1996,1996,Campeonato de Granada 1996,0,3,sem jogos (só a tabela final),Queens Park Rangers,,,"só o campeão (lista da RSSSF, grenadachamp.html): a RSSSF não tem os jogos desta temporada"
-1997,1997,1997,Campeonato de Granada 1997,0,3,sem jogos (só a tabela final),Seven Seas Rock City,,,"só o campeão (lista da RSSSF, grenadachamp.html): a RSSSF não tem os jogos desta temporada"
+1962,1962,1962,Campeonato de Granada 1962,0,2,só o campeão,Green Street,,,"só o campeão (lista da RSSSF, grenadachamp.html): a RSSSF não tem os jogos desta temporada"
+1975/76,1975,1976,Campeonato de Granada 1975/76,0,2,só o campeão,Queens Park Rangers,,,"só o campeão (lista da RSSSF, grenadachamp.html): a RSSSF não tem os jogos desta temporada"
+1982,1982,1982,Campeonato de Granada 1982,0,2,só o campeão,Queens Park Rangers,,,"só o campeão (lista da RSSSF, grenadachamp.html): a RSSSF não tem os jogos desta temporada"
+1984,1984,1984,Campeonato de Granada 1984,0,2,só o campeão,Queens Park Rangers,,,"só o campeão (lista da RSSSF, grenadachamp.html): a RSSSF não tem os jogos desta temporada"
+1986,1986,1986,Campeonato de Granada 1986,9,2,sem jogos (só a tabela final),Carenage FC,Honved (Granada),RSSSF,"só a tabela final da página (grenada86), sem os jogos"
+1994,1994,1994,Campeonato de Granada 1994,0,3,só o campeão,Queens Park Rangers,,,"só o campeão (lista da RSSSF, grenadachamp.html): a RSSSF não tem os jogos desta temporada"
+1995,1995,1995,Campeonato de Granada 1995,2,3,jogos incompletos; pontos corridos,Queens Park Rangers,,RSSSF,jogos incompletos: a página da RSSSF tem só parte dos jogos
+1996,1996,1996,Campeonato de Granada 1996,0,3,só o campeão,Queens Park Rangers,,,"só o campeão (lista da RSSSF, grenadachamp.html): a RSSSF não tem os jogos desta temporada"
+1997,1997,1997,Campeonato de Granada 1997,0,3,só o campeão,Seven Seas Rock City,,,"só o campeão (lista da RSSSF, grenadachamp.html): a RSSSF não tem os jogos desta temporada"
 1998,1998,1998,Campeonato de Granada 1998,2,3,jogos incompletos; mata-mata,Fontenoy United,SAFL,RSSSF,jogos incompletos: a página da RSSSF tem só parte dos jogos
 1999,1999,1999,Campeonato de Granada 1999,10,3,jogos incompletos; pontos corridos,SAFL,Fontenoy United,RSSSF,jogos incompletos: a página da RSSSF tem só parte dos jogos
 2000,2000,2000,Campeonato de Granada 2000,8,3,jogos incompletos; pontos corridos,GBSS,St. John's Sports,RSSSF,jogos incompletos: a página da RSSSF tem só parte dos jogos
@@ -20,13 +20,13 @@ temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,formato,camp
 2007,2007,2007,Campeonato de Granada 2007,10,3,pontos corridos,Paradise FC,Hurricanes FC,RSSSF,
 2008,2008,2008,Campeonato de Granada 2008,10,3,pontos corridos,Hurricanes FC,Eagles Super Strikers,RSSSF,
 2009,2009,2009,Campeonato de Granada 2009,6,3,jogos incompletos; pontos corridos,,,RSSSF,"jogos incompletos: a página da RSSSF tem só parte dos jogos; campeonato abandonado (lista da RSSSF: ""abandoned""), sem título"
-2010,2010,2010,Campeonato de Granada 2010,10,3,pontos corridos,,,RSSSF,"campeonato abandonado (lista da RSSSF: ""abandoned""; o Paradise ficou com o prêmio do 1º lugar), sem título"
-2011,2011,2011,Campeonato de Granada 2011,10,3,pontos corridos,Hard Rock FC,Paradise FC,RSSSF,
-2012,2012,2012,Campeonato de Granada 2012,10,3,pontos corridos,Hard Rock FC,Paradise FC,RSSSF,
-2013,2013,2013,Campeonato de Granada 2013,10,3,pontos corridos,Hard Rock FC,Paradise FC,RSSSF,
+2010,2010,2011,Campeonato de Granada 2010,10,3,pontos corridos,,,RSSSF,"campeonato abandonado (lista da RSSSF: ""abandoned""; o Paradise ficou com o prêmio do 1º lugar), sem título"
+2011,2011,2011,Campeonato de Granada 2011,10,3,pontos corridos,Hard Rock (Granada),Paradise FC,RSSSF,
+2012,2012,2012,Campeonato de Granada 2012,10,3,pontos corridos,Hard Rock (Granada),Paradise FC,RSSSF,
+2013,2013,2013,Campeonato de Granada 2013,10,3,pontos corridos,Hard Rock (Granada),Paradise FC,RSSSF,
 2014,2014,2014,Campeonato de Granada 2014,10,3,pontos corridos,Paradise FC,Hurricanes FC,RSSSF,
 2015,2015,2015,Campeonato de Granada 2015,10,3,pontos corridos,Hurricanes FC,Paradise FC,RSSSF,
-2016,2016,2016,Campeonato de Granada 2016,10,3,pontos corridos + mata-mata,,,RSSSF,"campeonato sem final (lista da RSSSF: ""not finished"": só dois dos quatro primeiros jogaram a decisão; não se sabe se o título foi do Paradise, do Hard Rock ou de ninguém), sem título"
+2016,2016,2016,Campeonato de Granada 2016,10,3,pontos corridos + mata-mata,,,RSSSF,"campeonato sem final (lista da RSSSF: ""not finished"": só dois dos quatro primeiros jogaram a decisão; não se sabe se o título foi do Paradise, do Hard Rock ou de ninguém), sem título (D-214); a Wikipédia en da temporada diz ""By default, Hard Rock won the league title after beating St. John's Sports 4-0 on aggregate in their semifinal series. St. John's was the default runner-up"", sem citar fonte, e a lista da mesma Wikipédia dá ""not finished"""
 2017/18,2017,2018,Campeonato de Granada 2017/18,11,3,pontos corridos,Hurricanes FC,Paradise FC,RSSSF,
 2018/19,2018,2019,Campeonato de Granada 2018/19,10,3,pontos corridos,Paradise FC,St. John's Sports,RSSSF,
 2019/20,2019,2020,Campeonato de Granada 2019/20,2,3,pontos corridos,,,RSSSF,"campeonato abandonado depois de um jogo (lista da RSSSF: ""abandoned""; no lugar houve a GFA Club Championship, que fica de fora), sem título"

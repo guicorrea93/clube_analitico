@@ -65,6 +65,11 @@ def _lado(lado: str) -> list[dict] | None:
         item = re.sub(r"^~(?=\d)", "", item)   # República Dominicana: minuto aproximado sozinho ("Ambriorix 66pen, ~85pen")
         item = re.sub(r"(\d)\+(?=(pen|og)?$)", r"\1", item)
         item = re.sub(r"\s*\([^()]*\?\)", "", item)
+        # SKN1-019: aspas soltas da página ('Orlando "Mitchum 9'); "(also credited to Rasheed Hodge)": o gol fica com o
+        # primeiro nome (a dúvida vai na observação do jogo, explicacoes.OBS_JOGO)
+        item = item.replace('"', "").strip()
+        item = re.sub(r"\s*\(also credited to [^()]*\)", "", item, flags=re.I)
+        item = re.sub(r"\s+x(\d)$", r" (\1)", item)   # 1978: "Vincent Demming x2" (SKN1-017)
         item = re.sub(r"\s+\?$", "", item)
         item = re.sub(r"(\d)s$", r"\1", item)
         # páginas uruguaias: pênalti e gol contra grudados no minuto ("Cabrera 77pen", "Álvez 31og", "Carboni 14pen, 73pen")
@@ -132,6 +137,8 @@ def separar(texto: str, gm: int | None, gv: int | None) -> tuple[list[dict], lis
         casa, fora = t.split(";", 1)
     elif re.search(r"\s[-–]\s", t):
         casa, fora = re.split(r"\s[-–]\s", t, maxsplit=1)
+    elif re.search(r"\s/\s", t):   # 1978: "Tut Jeffers / James Webbe, 'Mem' Caines" (SKN1-017)
+        casa, fora = re.split(r"\s/\s", t, maxsplit=1)
     elif gv == 0:
         casa, fora = t, ""
     elif gm == 0:

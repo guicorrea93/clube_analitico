@@ -242,10 +242,10 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1972,8,Adler,18,3,8,7,21,28,14,0,rebaixado,RSSSF (elsalhist),
 1972,9,Sonsonate FC,18,5,4,9,15,23,14,0,,RSSSF (elsalhist),
 1972,10,Atlético Marte,18,4,5,9,19,29,13,0,,RSSSF (elsalhist),
-1973,1,Juventud Olímpica,18,8,6,4,26,17,21,-1,campeao,RSSSF (elsalhist),punição/bônus de pontos (tabela publicada)
+1973,1,Juventud Olímpica,18,8,6,4,26,17,21,-1,campeao,RSSSF (elsalhist),os números da página não fecham com os pontos (a página não fala em punição)
 1973,2,Alianza de El Salvador,18,7,4,7,17,22,18,0,vice,RSSSF (elsalhist),
 1973,3,Águila,18,8,9,1,27,12,25,0,,RSSSF (elsalhist),
-1973,4,Atlético Marte,18,8,8,2,19,12,23,-1,,RSSSF (elsalhist),punição/bônus de pontos (tabela publicada)
+1973,4,Atlético Marte,18,8,8,2,19,12,23,-1,,RSSSF (elsalhist),os números da página não fecham com os pontos (a página não fala em punição)
 1973,5,FAS,18,7,5,6,22,17,19,0,,RSSSF (elsalhist),
 1973,6,Universidad de El Salvador,18,7,5,6,17,16,19,0,,RSSSF (elsalhist),
 1973,7,Luis Ángel Firpo,18,5,5,8,22,27,15,0,,RSSSF (elsalhist),
@@ -286,16 +286,16 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1976/77,10,Juventud Olímpica,33,8,9,15,49,62,25,0,,RSSSF (elsalhist),
 1976/77,11,Universidad de El Salvador,33,7,6,19,43,65,20,0,,RSSSF (elsalhist),
 1976/77,12,Fuerte Aguilares,33,7,6,19,38,66,20,0,rebaixado,RSSSF (elsalhist),
-1977/78,1,FAS,22,12,6,4,36,20,34,4,campeao,RSSSF (elsalhist),punição/bônus de pontos (tabela publicada)
-1977/78,2,Once Municipal,22,12,7,3,41,25,35,4,vice,RSSSF (elsalhist),punição/bônus de pontos (tabela publicada)
-1977/78,3,Alianza de El Salvador,22,11,6,5,42,32,32,4,,RSSSF (elsalhist),punição/bônus de pontos (tabela publicada)
-1977/78,4,Atlético Marte,22,9,7,6,36,28,27,2,,RSSSF (elsalhist),punição/bônus de pontos (tabela publicada)
-1977/78,5,Águila,22,9,6,7,33,26,26,2,,RSSSF (elsalhist),punição/bônus de pontos (tabela publicada)
-1977/78,6,Dragón,22,8,8,6,26,26,26,2,,RSSSF (elsalhist),punição/bônus de pontos (tabela publicada)
-1977/78,7,Platense de Zacatecoluca,22,8,7,7,25,25,25,2,,RSSSF (elsalhist),punição/bônus de pontos (tabela publicada)
+1977/78,1,FAS,22,12,6,4,36,20,34,4,campeao,RSSSF (elsalhist),os números da página não fecham com os pontos (a página não fala em punição)
+1977/78,2,Once Municipal,22,12,7,3,41,25,35,4,vice,RSSSF (elsalhist),os números da página não fecham com os pontos (a página não fala em punição)
+1977/78,3,Alianza de El Salvador,22,11,6,5,42,32,32,4,,RSSSF (elsalhist),os números da página não fecham com os pontos (a página não fala em punição)
+1977/78,4,Atlético Marte,22,9,7,6,36,28,27,2,,RSSSF (elsalhist),os números da página não fecham com os pontos (a página não fala em punição)
+1977/78,5,Águila,22,9,6,7,33,26,26,2,,RSSSF (elsalhist),os números da página não fecham com os pontos (a página não fala em punição)
+1977/78,6,Dragón,22,8,8,6,26,26,26,2,,RSSSF (elsalhist),os números da página não fecham com os pontos (a página não fala em punição)
+1977/78,7,Platense de Zacatecoluca,22,8,7,7,25,25,25,2,,RSSSF (elsalhist),os números da página não fecham com os pontos (a página não fala em punição)
 1977/78,8,Juventud Olímpica,22,5,9,8,29,26,19,0,,RSSSF (elsalhist),
 1977/78,9,Universidad de El Salvador,22,7,4,11,27,37,18,0,,RSSSF (elsalhist),
-1977/78,10,Independiente de San Vicente,22,6,2,14,24,36,16,2,,RSSSF (elsalhist),punição/bônus de pontos (tabela publicada)
+1977/78,10,Independiente de San Vicente,22,6,2,14,24,36,16,2,,RSSSF (elsalhist),os números da página não fecham com os pontos (a página não fala em punição)
 1977/78,11,Sonsonate FC,22,4,7,11,21,30,15,0,,RSSSF (elsalhist),
 1977/78,12,Luis Ángel Firpo,22,4,5,13,12,41,13,0,,RSSSF (elsalhist),
 1978/79,1,FAS,23,17,4,2,45,24,38,0,campeao,RSSSF (elsalhist),
@@ -322,7 +322,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1979/80,9,Chalatenango,22,8,2,12,32,36,18,0,,RSSSF (elsalhist),
 1979/80,10,Dragón,22,6,6,10,23,36,18,0,,RSSSF (elsalhist),
 1979/80,11,Universidad de El Salvador,22,5,4,13,17,43,14,0,rebaixado,RSSSF (elsalhist),
-1979/80,12,Once Municipal,22,3,4,15,24,55,8,-2,rebaixado,RSSSF (elsalhist),punição/bônus de pontos (tabela publicada)
+1979/80,12,Once Municipal,22,3,4,15,24,55,8,-2,rebaixado,RSSSF (elsalhist),os números da página não fecham com os pontos (a página não fala em punição)
 1980/81,1,Atlético Marte,20,10,6,4,42,24,26,0,campeao,RSSSF (elsalhist),
 1980/81,2,Santiagueño,20,12,2,6,51,25,26,0,vice,RSSSF (elsalhist),
 1980/81,3,Alianza de El Salvador,20,10,4,6,39,26,24,0,,RSSSF (elsalhist),
@@ -358,7 +358,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1983,1,Águila,18,6,7,5,22,19,19,0,campeao,RSSSF (elsalhist),
 1983,2,FAS,18,11,5,2,33,11,27,0,vice,RSSSF (elsalhist),
 1983,3,Independiente de San Vicente,18,8,6,4,23,14,22,0,,RSSSF (elsalhist),
-1983,4,Atlético Marte,18,8,7,3,26,12,21,-2,,RSSSF (elsalhist),punição/bônus de pontos (tabela publicada)
+1983,4,Atlético Marte,18,8,7,3,26,12,21,-2,,RSSSF (elsalhist),os números da página não fecham com os pontos (a página não fala em punição)
 1983,5,Luis Ángel Firpo,18,6,8,4,18,16,20,0,,RSSSF (elsalhist),
 1983,6,Once Lobos,18,7,5,6,18,16,19,0,,RSSSF (elsalhist),
 1983,7,Alianza de El Salvador,18,4,7,7,21,28,15,0,,RSSSF (elsalhist),
@@ -467,14 +467,14 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1993/94,8,Águila,36,10,12,14,57,63,32,0,,RSSSF (elsal94),
 1993/94,9,Cojutepeque,36,8,12,16,42,64,28,0,,RSSSF (elsal94),
 1993/94,10,Apaneca,36,6,13,17,30,54,25,0,rebaixado,RSSSF (elsal94),
-1994/95,1,FAS,36,20,11,5,65,35,54,3,campeao,RSSSF (elsal95),punição/bônus de pontos (tabela publicada)
-1994/95,2,Luis Ángel Firpo,36,20,14,2,74,27,56,2,vice,RSSSF (elsal95),punição/bônus de pontos (tabela publicada)
-1994/95,3,Águila,36,12,15,9,54,34,42,3,,RSSSF (elsal95),punição/bônus de pontos (tabela publicada)
-1994/95,4,Atlético Marte,36,14,13,9,58,44,42,1,,RSSSF (elsal95),punição/bônus de pontos (tabela publicada)
-1994/95,5,El Roble,36,10,14,12,39,40,35,1,,RSSSF (elsal95),punição/bônus de pontos (tabela publicada)
-1994/95,6,ADET,36,11,11,14,49,55,34,1,,RSSSF (elsal95),punição/bônus de pontos (tabela publicada)
-1994/95,7,Tiburones de El Salvador,36,8,16,12,42,48,33,1,,RSSSF (elsal95),punição/bônus de pontos (tabela publicada)
-1994/95,8,Alianza de El Salvador,36,10,10,16,51,54,31,1,,RSSSF (elsal95),punição/bônus de pontos (tabela publicada)
+1994/95,1,FAS,36,20,11,5,65,35,54,3,campeao,RSSSF (elsal95),os números da página não fecham com os pontos (a página não fala em punição)
+1994/95,2,Luis Ángel Firpo,36,20,14,2,74,27,56,2,vice,RSSSF (elsal95),os números da página não fecham com os pontos (a página não fala em punição)
+1994/95,3,Águila,36,12,15,9,54,34,42,3,,RSSSF (elsal95),os números da página não fecham com os pontos (a página não fala em punição)
+1994/95,4,Atlético Marte,36,14,13,9,58,44,42,1,,RSSSF (elsal95),os números da página não fecham com os pontos (a página não fala em punição)
+1994/95,5,El Roble,36,10,14,12,39,40,35,1,,RSSSF (elsal95),os números da página não fecham com os pontos (a página não fala em punição)
+1994/95,6,ADET,36,11,11,14,49,55,34,1,,RSSSF (elsal95),os números da página não fecham com os pontos (a página não fala em punição)
+1994/95,7,Tiburones de El Salvador,36,8,16,12,42,48,33,1,,RSSSF (elsal95),os números da página não fecham com os pontos (a página não fala em punição)
+1994/95,8,Alianza de El Salvador,36,10,10,16,51,54,31,1,,RSSSF (elsal95),os números da página não fecham com os pontos (a página não fala em punição)
 1994/95,9,Municipal Limeño,36,4,20,12,34,52,28,0,,RSSSF (elsal95),
 1994/95,10,Cojutepeque,36,4,10,22,34,111,18,0,rebaixado,RSSSF (elsal95),
 1995/96,1,FAS,36,21,5,10,66,36,68,0,campeao,RSSSF (elsal96),

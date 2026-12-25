@@ -6,9 +6,9 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 
 - **Edições:** 27, de 1997/98 a 2026; 9 sem jogos.
 - **Jogos:** 653 (652 com placar); **gols:** 2898; **gols com autor:** 12 (0%); **cartões:** 0.
-- **Clubes:** 22; **artilheiros:** 1 edições com artilheiro (1 linhas, com empates).
+- **Clubes:** 22; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 27 edições; **tabelas publicadas guardadas para conferência:** 128 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 56be6d25.
+- **No banco:** ainda não; **último commit do pacote:** 56be6d253.
 - **Observação da competição:** Liga nacional de Anguila (AFA; League, AFA League Competition, National Football League, Premier League e AFA Football League) de 1997/98 a 2026, uma edição por título da lista de campeões da RSSSF (26 títulos), e 2019, abandonada sem campeão. 1999/00 não foi disputada (furacão Lenny). Até 2011/12 quase só o campeão e o topo da tabela; de 2012/13 em diante os jogos das páginas da RSSSF.
 
 ## 2. Edições, fontes e regras
@@ -38,12 +38,13 @@ a temporada 2019, abandonada e sem campeão:
 
 ## 3. Conferência
 
-Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
+Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da RSSSF (e a imprensa ou a Wikipédia onde a edição diz; a fonte de cada linha está na classificação) (VIN1-014, GRN1-022).
 
 - **Edições em que todas as tabelas fecham com os jogos:** 11.
 - **Edições com alguma tabela divergente** (0; motivo no relatório, na edição): nenhuma.
 - **Edições sem tabela para conferir** (16): 1997/98, 1998/99, 2000/01, 2001/02, 2002/03, 2004, 2005/06, 2006/07, 2007/08, 2008/09, 2009/10, 2010/11, 2011/12, 2013/14, 2016/17, 2019.
 - **Edições com menos jogos que o esperado:** nenhuma.
+- **Edições só com parte dos jogos** (a página não traz todos; 8): 2004, 2005/06, 2006/07, 2007/08, 2008/09, 2009/10, 2016/17, 2019.
 - **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): 2024 (73 de 72).
 
 ## 4. Cobertura de cada campo, por década
@@ -94,13 +95,17 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Formato** (fases na ordem, do edicoes.csv):
 
-- 1997/98 a 2002/03: sem jogos (só a tabela final)
+- 1997/98: só o campeão
+- 1998/99: só o campeão e o vice
+- 2000/01 a 2001/02: sem jogos (só a tabela final)
+- 2002/03: só o campeão
 - 2004: jogos incompletos; final única (o resto da temporada não é conhecido)
 - 2005/06: jogos incompletos; pontos corridos + final (mata-mata)
 - 2006/07 a 2009/10: jogos incompletos; pontos corridos
-- 2010/11 a 2011/12: sem jogos (só a tabela final)
+- 2010/11: sem jogos (só a tabela final)
+- 2011/12: só o campeão
 - 2012/13: pontos corridos
-- 2013/14: sem jogos (só a tabela final)
+- 2013/14: só o campeão
 - 2014/15 a 2015/16: pontos corridos
 - 2016/17: jogos incompletos; pontos corridos
 - 2018: pontos corridos
@@ -236,7 +241,7 @@ Registradas em `coleta/aia-1/explicacoes.py`; cada uma também aparece no relat�
 - **2009/10:** a página tem 2 jogos (14/02/2010, com os autores dos gols) e o topo da tabela final (Roaring Lions, Kicks United, Attackers); os outros participantes (Doc's United, Strikers, Salsa Ballers e Spartan FC) não têm posição na página
 - **2009/10:** a Knock-out Cup e o torneio de bairros Orlando Johnson ficam de fora
 - **2010/11:** participantes (7, a página): Roaring Lions, Attackers, Doc's United, Spartans FC, Strikers, Salsa Ballers e Kicks United; só os 3 primeiros têm posição
-- **2010/11:** artilheiro: Glenville Allen (Kicks United), 14 gols ("Topscorer", a página)
+- **2010/11:** a página dá o artilheiro ("Topscorer": Glenville Allen, do Kicks United, 14 gols), mas é uma fonte só e ele fica fora do artilheiros.csv (D-75; revisão de 24/12, AIA1-002)
 - **2010/11:** a Soccerama 2010 e a final da Knock-out (Kicks United venceu o Roaring Lions, sem placar) ficam de fora
 - **2011/12:** participantes (7, a página): Spartans International, Attackers, Doc's United, Salsa Ballers, Strikers, Kicks United e Roaring Lions; a página tem só os jogos do Attackers nas 6 primeiras rodadas, sem placar
 - **2012/13:** a tabela final aparece duas vezes na página (no começo e no fim): conta uma vez
@@ -316,6 +321,11 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - Identidade a confirmar: o ALHCS Spartans Int'l (2017/18 em diante) ficou como continuação do ALHCS Spartans (o time da escola Albena Lake-Hodge), separado do Spartans International campeão de 1997/98 e 2004. Se houve fusão, ligar os dois em clubes_aia.py (regras 'spartan').
 - Consertos e escolhas explicados no relatório: a linha do Attackers em 2026 (13-4-3 em 18 jogos, corrigida para 13-2-3); os 7 pontos do Caribbean All Stars em 2000/01 (a página duvida, "[8 points?]"); a tabela da parada de 2021 como final; 2016/17 sem vice (a tabela é de 4 rodadas).
 - Fora: as copas (Knock-Out, President's Cup, Soccerama, Commissioner's Cup), a Digicel Champions League 2020, a AFL Champions League e a Development League 2022, a Super Four 2026, o Preseason Tournament 2021 e o torneio Orlando Johnson. A ESPN não cobre a liga e o ogol não a tem (sem escudos pelo ogol).
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/aia-1.md`):
+
+- AIA1-001 (baixa) A pontuação da edição — 1998/99; 2000/01: aia-1 recado: "2000/01 5-3-0"; "1998/99 3-2-1 (empate com gols 2, 0-0 1)". A smn-1 e a glp-1 já têm as colunas pontos_empate e pontos_derrota | SUGESTÃO: pontos_empate 3 em 2000/01 (2 em 1998/99, com a nota do 0-0); font
+- AIA1-002 (baixa) D artilheiros — 2010/11: D-75: artilheiro só com duas fontes que se conferem; a Wikipédia en não dá o número de 2010/11 | SUGESTÃO: tirar até haver 2ª fonte (ou nota "uma fonte"); fonte: https://www.rsssf.org/tablesa/anguilla2011.html ; mexer em
 
 ## 10. Arquivos e comandos
 

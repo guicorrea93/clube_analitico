@@ -44,7 +44,7 @@ Gerado por `python coleta/jam-1/importar.py`. Pacote em `data/coleta/jam-1/pacot
 | 1999/00 | 10 | 130 (167) | 307 | 9 | 2 / 1 | Harbour View | RSSSF (jam00 + jogos da fase final) |
 | 2000/01 | 10 | 146 (286) | 309 | 0 | 1 / 2 | Arnett Gardens | RSSSF (jam01 + jogos da fase final) |
 | 2001/02 | 10 | 149 (198) | 345 | 2 | 3 / 0 | Arnett Gardens | RSSSF (jam02 + jogos da fase final) |
-| 2002/03 | 12 | 195 (252) | 484 | 2 | 0 / 3 | Portmore United | RSSSF (jam03 + jogos da fase final) |
+| 2002/03 | 12 | 196 (253) | 484 | 2 | 1 / 2 | Portmore United | RSSSF (jam03 + jogos da fase final) |
 | 2003/04 | 12 | 200 (260) | 486 | 389 | 0 / 3 | Tivoli Gardens | RSSSF (jam04 + jogos da fase final) |
 | 2004/05 | 12 | 206 (404) | 554 | 510 | 0 / 1 | Portmore United | RSSSF (jam05 + jogos da fase final) |
 | 2005/06 | 12 | 200 (200) | 530 | 227 | 1 / 0 | Waterhouse | RSSSF (jam06) |
@@ -64,7 +64,7 @@ Gerado por `python coleta/jam-1/importar.py`. Pacote em `data/coleta/jam-1/pacot
 | 2019/20 | 12 | 173 (173) | 419 | 0 | 0 / 0 | None | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 2021 | 11 | 65 (65) | 149 | 0 | 1 / 0 | Cavalier | RSSSF (jam2021 + jogos da fase final) |
 | 2022 | 12 | 142 (142) | 344 | 0 | 1 / 0 | Harbour View | RSSSF (jam2022 + jogos da fase final) |
-| 2022/23 | 14 | 192 (192) | 473 | 0 | 0 / 1 | Mount Pleasant | RSSSF (jam2023 + jogos da fase final) |
+| 2022/23 | 14 | 192 (192) | 470 | 0 | 0 / 1 | Mount Pleasant | RSSSF (jam2023 + jogos da fase final) |
 | 2023/24 | 14 | 192 (192) | 503 | 0 | 1 / 0 | Cavalier | RSSSF (jam2024 + jogos da fase final) |
 | 2024/25 | 14 | 283 (283) | 723 | 0 | 1 / 0 | Cavalier | RSSSF (jam2025 + jogos da fase final) |
 | 2025/26 | 14 | 284 (283) | 749 | 0 | 1 / 0 | Portmore United | RSSSF (jam2026 + jogos da fase final) |
@@ -178,14 +178,14 @@ Gerado por `python coleta/jam-1/importar.py`. Pacote em `data/coleta/jam-1/pacot
 - tabela publicada x jogos — jam99:17: Waterhouse tabela [22, 13, 7, 2, 35, 17] jogos [21, 12, 7, 2, 35, 17] — faltam 1 jogo(s) do clube na página
 - tabela publicada x jogos — jam99:17: Tivoli Gardens tabela [22, 13, 6, 3, 44, 20] jogos [21, 13, 5, 3, 44, 20] — faltam 1 jogo(s) do clube na página
 - tabela publicada x jogos — jam99:17: Harbour View tabela [22, 11, 5, 6, 33, 23] jogos [20, 10, 4, 6, 33, 23] — faltam 2 jogo(s) do clube na página
-- tabela publicada x jogos — jam99:17: Wadadah tabela [21, 10, 4, 7, 36, 27] jogos [20, 10, 4, 6, 36, 27] — a diferença vem de White Horses x Wadadah (1998-11-04), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — jam99:17: Jamaica Defence Force tabela [22, 8, 4, 10, 37, 35] jogos [21, 8, 4, 9, 37, 35] — a diferença vem de White Horses x Jamaica Defence Force (1998-12-06), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — jam99:17: Wadadah tabela [21, 10, 4, 7, 36, 27] jogos [19, 9, 4, 6, 36, 27] — a diferença vem de White Horses x Wadadah (1998-11-04), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — jam99:17: Jamaica Defence Force tabela [22, 8, 4, 10, 37, 35] jogos [20, 7, 4, 9, 37, 35] — a diferença vem de White Horses x Jamaica Defence Force (1998-12-06), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — jam99:17: Olympic Gardens tabela [22, 8, 4, 10, 25, 33] jogos [19, 5, 4, 10, 25, 33] — a diferença vem de Olympic Gardens x Jamaica Defence Force (1999-02-14), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — jam99:17: White Horses tabela [21, 3, 2, 16, 11, 46] jogos [20, 3, 2, 15, 11, 46] — a diferença vem de White Horses x Wadadah (1998-11-04), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — jam99:17: White Horses tabela [21, 3, 2, 16, 11, 46] jogos [18, 3, 2, 13, 11, 46] — a diferença vem de White Horses x Wadadah (1998-11-04), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — jam99:17: Legend tabela [21, 1, 3, 17, 12, 57] jogos [20, 1, 3, 16, 12, 57] — faltam 1 jogo(s) do clube na página
-- W.O./pontos para o visitante — White Horses Wadadah (1998-11-04): originally 1-0 but awarded to Wadadah due
+- decidido fora de campo — White Horses Wadadah (1998-11-04): originally 1-0 but awarded to Wadadah due to ineligible player White Horses
 - W.O./pontos para o visitante — White Horses Hazard United (1998-11-25): won by White Horses but awarded to Hazard due to ineligible player White Horses
-- W.O./pontos para o visitante — White Horses Jamaica Defence Force (1998-12-06): originally 4-1 but awarded to JDF due to
+- decidido fora de campo — White Horses Jamaica Defence Force (1998-12-06): originally 4-1 but awarded to JDF due to ineligible player White Horses
 - abandonado/suspenso, sem valer — Olympic Gardens Jamaica Defence Force (1999-02-14): abandoned at 0-0; later home win
 
 ### 1999/00
@@ -196,7 +196,7 @@ Gerado por `python coleta/jam-1/importar.py`. Pacote em `data/coleta/jam-1/pacot
 - tabela publicada x jogos — jam00:374: Harbour View tabela [26, 11, 8, 7, 31, 25] jogos [27, 12, 8, 7, 32, 25] — a outra tabela publicada (jam00) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — jam00:374: Montego Bay United tabela [25, 9, 9, 7, 29, 27] jogos [26, 9, 9, 8, 29, 28] — a outra tabela publicada (jam00) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — jam00:374: Galaxy United tabela [24, 6, 7, 11, 25, 33] jogos [25, 6, 7, 12, 25, 34] — a outra tabela publicada (jam00) fecha com os jogos: o erro é desta tabela
-- decidido fora de campo — Jamaica Defence Force Reno (1999-10-13): awarded 0-2; both teams showed up at the
+- decidido fora de campo — Jamaica Defence Force Reno (1999-10-13): awarded 0-2; both teams showed up at the other's ground
 
 ### 2000/01
 
@@ -215,6 +215,11 @@ Gerado por `python coleta/jam-1/importar.py`. Pacote em `data/coleta/jam-1/pacot
 
 ### 2001/02
 
+- corrigido — Portmore United x Harbour View (None): rodada 5 adiada ("ppd to Nov 13,14 due to hurricane Michelle")
+- corrigido — Reno x Wadadah (None): rodada 5 adiada ("ppd to Nov 13,14 due to hurricane Michelle")
+- corrigido — Arnett Gardens x Waterhouse (None): rodada 5 adiada ("ppd to Nov 13,14 due to hurricane Michelle")
+- corrigido — Village United x Constant Spring (None): rodada 5 adiada ("ppd to Nov 13,14 due to hurricane Michelle")
+- corrigido — Duhaney Park x Tivoli Gardens (None): rodada 5 adiada ("ppd to Nov 13,14 due to hurricane Michelle")
 - abandonado/suspenso, sem valer — Wadadah Waterhouse (2001-11-25): abd at 0-0 in 29'
 
 ### 2002/03
@@ -223,19 +228,16 @@ Gerado por `python coleta/jam-1/importar.py`. Pacote em `data/coleta/jam-1/pacot
 - tabela publicada x jogos — jam03:17: Portmore United tabela [31, 21, 7, 3, 57, 15] jogos [32, 21, 8, 3, 57, 15] — sobram 1 jogo(s) do clube na página
 - tabela publicada x jogos — jam03:17: Waterhouse tabela [32, 12, 7, 13, 37, 38] jogos [33, 12, 8, 13, 37, 38] — sobram 1 jogo(s) do clube na página
 - tabela publicada x jogos — jam03:17: Montego Bay United tabela [31, 10, 10, 11, 28, 32] jogos [30, 9, 11, 10, 28, 29] — faltam 1 jogo(s) do clube na página
-- tabela publicada x jogos — jam03:17: Rivoli United tabela [32, 11, 6, 15, 37, 51] jogos [31, 11, 5, 15, 37, 51] — faltam 1 jogo(s) do clube na página
 - tabela publicada x jogos — jam03:17: Constant Spring tabela [32, 6, 13, 13, 28, 34] jogos [32, 7, 11, 14, 28, 37] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — jam03:17: Reno tabela [30, 6, 14, 10, 26, 32] jogos [29, 6, 13, 10, 26, 32] — faltam 1 jogo(s) do clube na página
 - tabela publicada x jogos — jam03:17: Bull Bay tabela [32, 4, 9, 19, 19, 57] jogos [31, 3, 10, 18, 19, 57] — faltam 1 jogo(s) do clube na página
 - tabela publicada x jogos — jam03:405: Constant Spring tabela [10, 3, 5, 2, 10, 8] jogos [10, 3, 4, 3, 10, 11] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — jam03:405: Montego Bay United tabela [9, 1, 3, 5, 5, 12] jogos [9, 1, 4, 4, 5, 9] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — jam03:413: Rivoli United tabela [10, 6, 2, 2, 12, 11] jogos [9, 6, 1, 2, 12, 11] — faltam 1 jogo(s) do clube na página
-- tabela publicada x jogos — jam03:413: Reno tabela [8, 1, 5, 2, 5, 6] jogos [7, 1, 4, 2, 5, 6] — faltam 1 jogo(s) do clube na página
-- decidido fora de campo — Harbour View Waterhouse (2002-12-05): awarded 3-0, originally 2-1;
-- decidido fora de campo — Harbour View Village United (2002-12-18): awarded 3-0, originally 3-2;
-- decidido fora de campo — Rivoli United Wadadah (2002-12-18): awarded 3-0; originally 3-3;
-- decidido fora de campo — Wadadah Montego Bay United (2002-12-22): awarded 0-3; originally 0-0;
+- decidido fora de campo — Harbour View Waterhouse (2002-12-05): awarded 3-0, originally 2-1; Roger Rodney (W) ineligible
+- decidido fora de campo — Harbour View Village United (2002-12-18): awarded 3-0, originally 3-2; Jermaine Anderson (V) ineligible
+- decidido fora de campo — Rivoli United Wadadah (2002-12-18): awarded 3-0; originally 3-3; Dwight Heron (W) ineligible
+- decidido fora de campo — Wadadah Montego Bay United (2002-12-22): awarded 0-3; originally 0-0; Oneil Robinson (W) ineligible
 - decidido fora de campo — Tivoli Gardens Reno (2003-01-12): awarded 3-0; Reno dns
+- empate sem placar conhecido — Reno Rivoli United (2003-04-20)
 
 ### 2003/04
 
@@ -251,8 +253,8 @@ Gerado por `python coleta/jam-1/importar.py`. Pacote em `data/coleta/jam-1/pacot
 - decidido fora de campo — Reno Montego Bay United (2003-11-19): awarded 2-0; abandoned at 2-2 in 85'
 - decidido fora de campo — Constant Spring 1-1 Village United (2004-02-01): awarded 2-0?
 - decidido fora de campo — Star Cosmos 0-0 Waterhouse (2004-02-01): awarded 0-2?
-- decidido fora de campo — Star Cosmos Arnett Gardens (2004-03-14): awarded 0-2; originally 2-2; Star
-- decidido fora de campo — Star Cosmos Harbour View (2004-04-14): awarded 0-2; originally 1-1; Star
+- decidido fora de campo — Star Cosmos Arnett Gardens (2004-03-14): awarded 0-2; originally 2-2; Star Cosmos fielded ineligible players
+- decidido fora de campo — Star Cosmos Harbour View (2004-04-14): awarded 0-2; originally 1-1; Star Cosmos fielded ineligible players
 
 ### 2004/05
 
@@ -262,7 +264,7 @@ Gerado por `python coleta/jam-1/importar.py`. Pacote em `data/coleta/jam-1/pacot
 
 ### 2005/06
 
-- decidido fora de campo — Reno Montego Bay United (2006-01-12): awarded 0-3; abandoned at 0-0 in
+- decidido fora de campo — Reno Montego Bay United (2006-01-12): awarded 0-3; abandoned at 0-0 in 45' due to insufficient security
 
 ### 2006/07
 
@@ -275,9 +277,9 @@ Gerado por `python coleta/jam-1/importar.py`. Pacote em `data/coleta/jam-1/pacot
 ### 2008/09
 
 - Portmore United e Rivoli United: um jogo a menos nos jogos da página do que na tabela (com um empate)
-- abandonado/suspenso, sem valer — Reno Boys' Town (2008-09-28): abandoned at 0-0 in 17'
-- abandonado/suspenso, sem valer — Boys' Town Saint George's (2008-10-05): abandoned at 1-1 in 55'
-- abandonado/suspenso, sem valer — Sporting Central Academy Waterhouse (2008-11-16): abandoned at 0-0 in 6' due
+- abandonado/suspenso, sem valer — Reno Boys' Town (2008-09-28): abandoned at 0-0 in 17' due to storm
+- abandonado/suspenso, sem valer — Boys' Town Saint George's (2008-10-05): abandoned at 1-1 in 55' due to heavy rain
+- abandonado/suspenso, sem valer — Sporting Central Academy Waterhouse (2008-11-16): abandoned at 0-0 in 6' due to waterlogged pitch
 - decidido fora de campo — Rivoli United Reno (2009-01-25): awarded 0-3, originally 2-2
 
 ### 2009/10
@@ -285,9 +287,9 @@ Gerado por `python coleta/jam-1/importar.py`. Pacote em `data/coleta/jam-1/pacot
 - Arnett Gardens e August Town: um resultado invertido entre os jogos da página e a tabela do grupo do rebaixamento
 - tabela publicada x jogos — jam2010:617: Arnett Gardens tabela [38, 10, 15, 13, 36, 38] jogos [38, 9, 15, 14, 32, 42] — a outra tabela publicada (jam2010) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — jam2010:617: August Town tabela [38, 9, 9, 20, 28, 54] jogos [38, 10, 9, 19, 32, 50] — a outra tabela publicada (jam2010) fecha com os jogos: o erro é desta tabela
-- decidido fora de campo — Village United 2-1 Waterhouse (2009-09-16): awarded 3-0;
-- decidido fora de campo — Waterhouse Harbour View (2009-09-20): awarded 0-3;
-- abandonado/suspenso, sem valer — Sporting Central Academy Arnett Gardens (2010-04-11): abandoned at 0-0 in 58'
+- decidido fora de campo — Village United 2-1 Waterhouse (2009-09-16): awarded 3-0; originally 2-1
+- decidido fora de campo — Waterhouse Harbour View (2009-09-20): awarded 0-3; originally 1-1
+- abandonado/suspenso, sem valer — Sporting Central Academy Arnett Gardens (2010-04-11): abandoned at 0-0 in 58' due to heavy rain
 
 ### 2010/11
 
@@ -312,12 +314,12 @@ Gerado por `python coleta/jam-1/importar.py`. Pacote em `data/coleta/jam-1/pacot
 ### 2014/15
 
 - abandonado/suspenso, sem valer — Montego Bay United Rivoli United (2014-10-19): abandoned at 0-1 in 65' due to storm
-- abandonado/suspenso, sem valer — Harbour View Sporting Central Academy (2015-02-19): abandoned at 1-0 at half-time due
+- abandonado/suspenso, sem valer — Harbour View Sporting Central Academy (2015-02-19): abandoned at 1-0 at half-time due to power outage
 
 ### 2015/16
 
 - decidido fora de campo — Humble Lion Portmore United (2016-01-24): awarded 0-3; originally 3-1
-- abandonado/suspenso, sem valer — Boys' Town Reno (2016-03-06): abandoned at 0-0 in 15' due to
+- abandonado/suspenso, sem valer — Boys' Town Reno (2016-03-06): abandoned at 0-0 in 15' due to waterlogged field
 
 ### 2016/17
 
@@ -325,12 +327,12 @@ Gerado por `python coleta/jam-1/importar.py`. Pacote em `data/coleta/jam-1/pacot
 - abandonado/suspenso, sem valer — Boys' Town Tivoli Gardens (2016-10-23): abandoned due to waterlogged pitch
 - abandonado/suspenso, sem valer — Montego Bay United Arnett Gardens (2016-10-27): abandoned at 0-1 due to waterlogged pitch
 - abandonado/suspenso, sem valer — Humble Lion Portmore United (2016-11-27): abandoned at 0-0 in 9' due to waterlogged pitch
-- abandonado/suspenso, sem valer — Maverley/Hughenden Waterhouse (2017-03-08): abandoned at 0-0 at half-time due
+- abandonado/suspenso, sem valer — Maverley/Hughenden Waterhouse (2017-03-08): abandoned at 0-0 at half-time due to heavy rain
 
 ### 2017/18
 
 - decidido fora de campo — UWI Humble Lion (2018-01-28): awarded 0-3, originally 0-1
-- decidido fora de campo — Portmore United Reno (2018-03-04): awarded 3-0, originally 2-0; Reno had
+- decidido fora de campo — Portmore United Reno (2018-03-04): awarded 3-0, originally 2-0; Reno had fielded suspended player (Omar Johnson)
 
 ### 2018/19
 
@@ -338,7 +340,7 @@ Gerado por `python coleta/jam-1/importar.py`. Pacote em `data/coleta/jam-1/pacot
 
 ### 2019/20
 
-- decidido fora de campo — Arnett Gardens Molynes United (2020-02-16): awarded 0-3; originally 2-2, Feb 17]                                               Arnett fielded suspended player
+- decidido fora de campo — Arnett Gardens Molynes United (2020-02-16): awarded 0-3; originally 2-2, Arnett fielded suspended player
 - decidido fora de campo — Harbour View Vere United (2020-02-24): awarded 3-0; originally 2-0
 
 ### 2021
@@ -352,13 +354,14 @@ Gerado por `python coleta/jam-1/importar.py`. Pacote em `data/coleta/jam-1/pacot
 ### 2022/23
 
 - Cavalier: um resultado diferente entre os jogos da página e a tabela (vitória a mais e três gols)
-- tabela publicada x jogos — jam2023:26: Cavalier tabela [26, 16, 4, 6, 47, 24] jogos [26, 17, 4, 5, 50, 21] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- tabela publicada x jogos — jam2023:26: Cavalier tabela [26, 16, 4, 6, 47, 24] jogos [25, 16, 4, 5, 47, 21] — a diferença vem de Waterhouse x Cavalier (2023-04-23), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — jam2023:26: Waterhouse tabela [26, 11, 6, 9, 26, 22] jogos [25, 11, 6, 8, 26, 19] — a diferença vem de Waterhouse x Cavalier (2023-04-23), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - decidido fora de campo — Chapelton Maroons Mount Pleasant (2023-01-22): awarded 0-3, Maroons dns
-- decidido fora de campo — Waterhouse Cavalier (2023-04-23): awarded 0-3 loss against both,
+- decidido fora de campo — Waterhouse Cavalier (2023-04-23): awarded 0-3 loss against both, originally 1-0; both fielded a suspended player
 
 ### 2023/24
 
-- decidido fora de campo — Montego Bay United Humble Lion (2024-02-18): awarded 3-0, originally 1-2;
+- decidido fora de campo — Montego Bay United Humble Lion (2024-02-18): awarded 3-0, originally 1-2; Humble Lion fielded suspended player
 
 ### 2024/25
 
@@ -366,5 +369,5 @@ Gerado por `python coleta/jam-1/importar.py`. Pacote em `data/coleta/jam-1/pacot
 
 ### 2025/26
 
-- abandonado/suspenso, sem valer — Treasure Beach Tivoli Gardens (2026-04-05): abandoned at 2-1 at half-time due
+- abandonado/suspenso, sem valer — Treasure Beach Tivoli Gardens (2026-04-05): abandoned at 2-1 at half-time due to heavy rain
 

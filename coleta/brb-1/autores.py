@@ -48,11 +48,31 @@ def _partes(lado: str) -> list[str]:
     return [s.strip() for s in saida if s.strip()]
 
 
-def _lado(lado: str) -> list[dict] | None:
+def _lado(lado: str, contagem: bool = False) -> list[dict] | None:
+    """contagem: o número depois do nome é a quantidade de gols, não o minuto (Barbados 2001: "Kirk Cox 4, Troy Callender" =
+    4 gols do Kirk Cox e 1 do Troy Callender; BRB1-013)."""
     gols: list[dict] = []
     ultimo: dict | None = None
     for item in _partes(lado):
         item = item.strip(" .;")
+        # Barbados (BRB1-013): o autor não conhecido ("?", "? 10", "? 5og", "one scorer not known") é gol sem autor; o placar
+        # no lugar do minuto, sozinho depois de outro gol ("Dwayne Standford 50, 3-1", "Jamal Chandler 3-0, 4-0"), é outro
+        # gol do mesmo jogador, sem minuto
+        if re.fullmatch(r"\d{1,2}-\d{1,2}", item) and ultimo:
+            gols.append({**ultimo, "minuto": None, "acrescimo": None})
+            continue
+        item = re.sub(r"^(\?)\s+\d{1,2}-\d{1,2}$", r"?", item)   # "? 0-6": o placar no lugar do minuto
+        if re.fullmatch(r"(\?|one scorer (not )?(known|unknown))(\s+\d{1,3}(\+\d{1,2})?)?\s*(pen|og)?", item, re.I):
+            mm = re.search(r"\s(\d{1,3})(?:\+(\d{1,2}))?\s*(pen|og)?$", item)
+            gols.append({"jogador": "", "minuto": int(mm.group(1)) if mm else None, "acrescimo": None,
+                         "tipo": "contra" if item.endswith("og") else "penalti" if item.endswith("pen") else "normal"})
+            ultimo = None
+            continue
+        if contagem and (mc := re.fullmatch(r"(.*[A-Za-zÀ-ÿ].*?)\s+(\d)", item)):
+            nome = re.sub(r"\s+", " ", mc.group(1)).strip()
+            gols += [{"jogador": nome, "minuto": None, "acrescimo": None, "tipo": "normal"} for _ in range(int(mc.group(2)))]
+            ultimo = {"jogador": nome, "tipo": "normal"}
+            continue
         # RC5-070 (a limpeza do PAN1-006): placar parcial no lugar do minuto ("Garvin Grant 1-1": o gol fica sem minuto); minuto
         # aproximado ("Ricardo Charles ~60"); acréscimo sem número ("Kevin Lamey 90+", "Collie Hercules 90+pen": fica 90);
         # dúvida no nome ("Fabian Taylor ?", "Fabian Dawkins (Newton Sterling?) 67": fica o primeiro); "Andre Allen 31s"
@@ -111,6 +131,10 @@ def _lado(lado: str) -> list[dict] | None:
             pens = qtd if qtd == 1 else max(pens, 1)
             item = re.sub(r"\((pen|p|pk|penalty)\.?\)", "", item, flags=re.I)
         nome = re.sub(r"\s+", " ", item).strip(" .-()")
+        if not nome and tipo == "contra":   # "own goal 49", "og 23": gol contra sem o nome de quem fez (BRB1-013)
+            gols.append({"jogador": "", "minuto": minuto, "acrescimo": acr, "tipo": "contra"})
+            ultimo = None
+            continue
         if not nome or not re.search(r"[A-Za-zÀ-ÿ]{2}", nome) or len(nome) > 40:
             return None
         for k in range(qtd):
@@ -137,6 +161,8 @@ def separar(texto: str, gm: int | None, gv: int | None) -> tuple[list[dict], lis
         casa, fora = re.split(r"\]\s*\[", t, maxsplit=1)
     elif ";" in t:
         casa, fora = t.split(";", 1)
+    elif t.count(":") == 1 and re.search(r"[A-Za-zÀ-ÿ]:\s", t):   # dois-pontos no lugar do ";" ("Mario Harte: Gregory Goodridge, ..."; BRB1-013)
+        casa, fora = t.split(":", 1)
     elif re.search(r"\s[-–]\s", t):
         casa, fora = re.split(r"\s[-–]\s", t, maxsplit=1)
     elif gv == 0:
@@ -145,8 +171,9 @@ def separar(texto: str, gm: int | None, gv: int | None) -> tuple[list[dict], lis
         casa, fora = "", t
     else:
         return None
-    a = _lado(casa.strip(" []")) if casa.strip(" []-") else []
-    b = _lado(fora.strip(" []")) if fora.strip(" []-") else []
-    if a is None or b is None or len(a) != gm or len(b) != gv:
-        return None
-    return a, b
+    for contagem in (False, True):   # o número depois do nome é o minuto; se a soma não bate, a quantidade de gols (2001)
+        a = _lado(casa.strip(" []"), contagem) if casa.strip(" []-") else []
+        b = _lado(fora.strip(" []"), contagem) if fora.strip(" []-") else []
+        if a is not None and b is not None and len(a) == gm and len(b) == gv:
+            return a, b
+    return None

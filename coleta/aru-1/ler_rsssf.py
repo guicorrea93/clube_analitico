@@ -108,6 +108,10 @@ FECHA = (r"^(Championship Final|Aggregate Table|Overall Table|Tabla Acumulada|Na
 # entre clubes dos dois grupos)
 _GRUPO = r"^(?:(?:Grupo|Group)\s+[“\"]?([A-Z0-9]\w*)\b(?!\s*\()|((?:North|South|East|West)\w* Zone)$|(inter-group)$|Zone ([A-Z0-9]{1,2})$)"
 
+# linha de corte da tabela ("-----"): quem fica abaixo dela e não joga a temporada seguinte caiu (revisão de 24/12, ARU1-001:
+# 2003/04 Riverplate, 10º abaixo da linha e fora de 2004/05; classificacao_comum.rebaixados_do_ano)
+CORTE_REBAIXA = True
+
 # páginas de colunas fixas: (início da coluna do visitante, início da coluna do placar)
 COLUNAS: dict[str, tuple[int, int]] = {}
 

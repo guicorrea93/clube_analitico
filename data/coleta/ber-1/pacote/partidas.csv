@@ -3,17 +3,17 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1963-64-0002,1963/64,Fase única,,,1963-11-10,,Pembroke Juniors,Dock Hill Rangers,2,1,,,,,,,RSSSF,rsssf:berm64:38,,
 1963-64-0003,1963/64,Fase única,,,1963-11-10,,Southampton Rangers,National SC,3,1,,,,,,,RSSSF,rsssf:berm64:39,,
 1963-64-0004,1963/64,Fase única,,,1963-11-10,,Wellington Rovers,BAA,1,2,,,,,,,RSSSF,rsssf:berm64:40,,
-1963-64-0005,1963/64,Fase única,,,1963-11-10,,West End Rovers,Police RC,5,2,,,,,,,RSSSF,rsssf:berm64:41,,
+1963-64-0005,1963/64,Fase única,,,1963-11-10,,Somerset Trojans,Police RC,5,2,,,,,,,RSSSF,rsssf:berm64:41,,
 1963-64-0006,1963/64,Fase única,,,1963-11-10,,Casuals SC,Wolves SC,5,2,,,,,,,RSSSF,rsssf:berm64:42,,
 1963-64-0007,1963/64,Fase única,,,,,Young Men's Social Club,Dock Hill Rangers,3,3,,,,,,,RSSSF,rsssf:berm64:45,,
 1963-64-0008,1963/64,Fase única,,,,,PHC Zebras,Southampton Rangers,1,0,,,,,,,RSSSF,rsssf:berm64:46,,
 1963-64-0009,1963/64,Fase única,,,,,Wolves SC,National SC,3,1,,,,,,,RSSSF,rsssf:berm64:47,,
-1963-64-0010,1963/64,Fase única,,,,,West End Rovers,Casuals SC,4,2,,,,,,,RSSSF,rsssf:berm64:48,,
+1963-64-0010,1963/64,Fase única,,,,,Somerset Trojans,Casuals SC,4,2,,,,,,,RSSSF,rsssf:berm64:48,,
 1963-64-0011,1963/64,Fase única,,,,,Police RC,Wellington Rovers,3,1,,,,,,,RSSSF,rsssf:berm64:49,,
 1963-64-0012,1963/64,Fase única,,,,,BAA,Pembroke Juniors,2,1,,,,,,,RSSSF,rsssf:berm64:50,,
 1963-64-0013,1963/64,Fase única,,,1964-03-28,,Young Men's Social Club,BAA,1,0,,,,,,,RSSSF,rsssf:berm64:68,,
 1963-64-0014,1963/64,Fase única,,,1964-03-28,,Southampton Rangers,National SC,4,1,,,,,,,RSSSF,rsssf:berm64:69,,
-1963-64-0015,1963/64,Fase única,,,1964-03-28,,West End Rovers,Wellington Rovers,1,0,,,,,,,RSSSF,rsssf:berm64:70,,
+1963-64-0015,1963/64,Fase única,,,1964-03-28,,Somerset Trojans,Wellington Rovers,1,0,,,,,,,RSSSF,rsssf:berm64:70,,
 1963-64-0016,1963/64,Fase única,,,1964-03-28,,PHC Zebras,Wolves SC,4,1,,,,,,,RSSSF,rsssf:berm64:71,,
 1964-65-0001,1964/65,Fase única,,22,1965-04-25,,Wolves SC,Southampton Rangers,3,1,,,,,,,RSSSF,rsssf:berm65:17,,
 1972-73-0001,1972/73,Fase única,,,,,Warwick,Devonshire Cougars,2,3,,,,,,,RSSSF,rsssf:berm73:17,,
@@ -39,22 +39,20 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1974-75-0018,1974/75,Fase única,,,,,BAA,PHC Zebras,0,3,,,,,,,RSSSF,rsssf:berm75:40,,ida e volta numa linha só; mando da volta presumido
 1974-75-0019,1974/75,Fase única,,,,,Young Men's Social Club,North Village Community Club,2,1,,,,,,,RSSSF,rsssf:berm75:41,,ida e volta numa linha só
 1974-75-0020,1974/75,Fase única,,,,,North Village Community Club,Young Men's Social Club,0,1,,,,,,,RSSSF,rsssf:berm75:41,,ida e volta numa linha só; mando da volta presumido
-1974-75-0021,1974/75,Fase única,,,,,Young Men's Social Club,Devonshire Cougars,0,4,,,,,,,RSSSF,rsssf:berm75:42,,ida e volta numa linha só
-1974-75-0022,1974/75,Fase única,,,,,Devonshire Cougars,Young Men's Social Club,1,0,,,,,,,RSSSF,rsssf:berm75:42,,ida e volta numa linha só; mando da volta presumido
+1974-75-0021,1974/75,Fase única,,,,,Young Men's Social Club,Devonshire Cougars,0,4,,,,,,,RSSSF,rsssf:berm75:42,,ida e volta numa linha só; a página põe o YMSC x Devonshire Cougars duas vezes (l.42 e l.47) e não tem o YMSC x Devonshire Colts: um dos pares é provavelmente contra o Devonshire Colts (BER1-009)
+1974-75-0022,1974/75,Fase única,,,,,Devonshire Cougars,Young Men's Social Club,1,0,,,,,,,RSSSF,rsssf:berm75:42,,ida e volta numa linha só; mando da volta presumido; a página põe o YMSC x Devonshire Cougars duas vezes (l.42 e l.47) e não tem o YMSC x Devonshire Colts: um dos pares é provavelmente contra o Devonshire Colts (BER1-009)
 1974-75-0023,1974/75,Fase única,,,,,Young Men's Social Club,Somerset Trojans,1,4,,,,,,,RSSSF,rsssf:berm75:43,,ida e volta numa linha só
 1974-75-0024,1974/75,Fase única,,,,,Somerset Trojans,Young Men's Social Club,0,3,,,,,,,RSSSF,rsssf:berm75:43,,ida e volta numa linha só; mando da volta presumido
 1974-75-0025,1974/75,Fase única,,,,,Young Men's Social Club,Southampton Rangers,4,2,,,,,,,RSSSF,rsssf:berm75:44,,ida e volta numa linha só
 1974-75-0026,1974/75,Fase única,,,,,Southampton Rangers,Young Men's Social Club,0,2,,,,,,,RSSSF,rsssf:berm75:44,,ida e volta numa linha só; mando da volta presumido
 1974-75-0027,1974/75,Fase única,,,,,Young Men's Social Club,Hotels International,3,1,,,,,,,RSSSF,rsssf:berm75:45,,ida e volta numa linha só
 1974-75-0028,1974/75,Fase única,,,,,Hotels International,Young Men's Social Club,2,1,,,,,,,RSSSF,rsssf:berm75:45,,ida e volta numa linha só; mando da volta presumido
-1974-75-0029,1974/75,Fase única,,,,,Young Men's Social Club,PHC Zebras,1,1,,,,,,,RSSSF,rsssf:berm75:46,,ida e volta numa linha só
-1974-75-0030,1974/75,Fase única,,,,,PHC Zebras,Young Men's Social Club,1,1,,,,,,,RSSSF,rsssf:berm75:46,,ida e volta numa linha só; mando da volta presumido
-1974-75-0031,1974/75,Fase única,,,,,Young Men's Social Club,Devonshire Cougars,2,4,,,,,,,RSSSF,rsssf:berm75:47,,ida e volta numa linha só
-1974-75-0032,1974/75,Fase única,,,,,Devonshire Cougars,Young Men's Social Club,2,1,,,,,,,RSSSF,rsssf:berm75:47,,ida e volta numa linha só; mando da volta presumido
-1974-75-0033,1974/75,Fase única,,,,,Young Men's Social Club,Warwick,3,4,,,,,,,RSSSF,rsssf:berm75:48,,ida e volta numa linha só
-1974-75-0034,1974/75,Fase única,,,,,Warwick,Young Men's Social Club,0,0,,,,,,,RSSSF,rsssf:berm75:48,,ida e volta numa linha só; mando da volta presumido
-1974-75-0035,1974/75,Fase única,,,,,Young Men's Social Club,BAA,3,0,,,,,,,RSSSF,rsssf:berm75:49,,ida e volta numa linha só
-1974-75-0036,1974/75,Fase única,,,,,BAA,Young Men's Social Club,1,2,,,,,,,RSSSF,rsssf:berm75:49,,ida e volta numa linha só; mando da volta presumido
+1974-75-0029,1974/75,Fase única,,,,,Young Men's Social Club,Devonshire Cougars,2,4,,,,,,,RSSSF,rsssf:berm75:47,,ida e volta numa linha só; a página põe o YMSC x Devonshire Cougars duas vezes (l.42 e l.47) e não tem o YMSC x Devonshire Colts: um dos pares é provavelmente contra o Devonshire Colts (BER1-009)
+1974-75-0030,1974/75,Fase única,,,,,Devonshire Cougars,Young Men's Social Club,2,1,,,,,,,RSSSF,rsssf:berm75:47,,ida e volta numa linha só; mando da volta presumido; a página põe o YMSC x Devonshire Cougars duas vezes (l.42 e l.47) e não tem o YMSC x Devonshire Colts: um dos pares é provavelmente contra o Devonshire Colts (BER1-009)
+1974-75-0031,1974/75,Fase única,,,,,Young Men's Social Club,Warwick,3,4,,,,,,,RSSSF,rsssf:berm75:48,,ida e volta numa linha só
+1974-75-0032,1974/75,Fase única,,,,,Warwick,Young Men's Social Club,0,0,,,,,,,RSSSF,rsssf:berm75:48,,ida e volta numa linha só; mando da volta presumido
+1974-75-0033,1974/75,Fase única,,,,,Young Men's Social Club,BAA,3,0,,,,,,,RSSSF,rsssf:berm75:49,,ida e volta numa linha só
+1974-75-0034,1974/75,Fase única,,,,,BAA,Young Men's Social Club,1,2,,,,,,,RSSSF,rsssf:berm75:49,,ida e volta numa linha só; mando da volta presumido
 1995-96-0001,1995/96,Fase única,,1,,,Southampton Rangers,Vasco da Gama (Bermudas),1,3,,,,,,,RSSSF,rsssf:berm96:32,,
 1995-96-0002,1995/96,Fase única,,1,,,PHC Zebras,Somerset Trojans,0,3,,,,,,,RSSSF,rsssf:berm96:33,,
 1995-96-0003,1995/96,Fase única,,1,,,Devonshire Colts,Somerset Eagles,0,1,,,,,,,RSSSF,rsssf:berm96:34,,
@@ -121,8 +119,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1995-96-0064,1995/96,Fase única,,13,,,Southampton Rangers,Somerset Eagles,3,0,,,,,,,RSSSF,rsssf:berm96:119,,
 1995-96-0065,1995/96,Fase única,,13,,,Boulevard Blazers,Dandy Town Hornets,4,1,,,,,,,RSSSF,rsssf:berm96:120,,
 1995-96-0066,1995/96,Fase única,,14,,,PHC Zebras,Vasco da Gama (Bermudas),0,3,,,,,,,RSSSF,rsssf:berm96:123,,
-1995-96-0067,1995/96,Fase única,,14,,,Somerset Trojans,Somerset Eagles,1,3,,,,,,,RSSSF,rsssf:berm96:124,,
-1995-96-0068,1995/96,Fase única,,14,,,Somerset Eagles,North Village Community Club,1,4,,,,,,,RSSSF,rsssf:berm96:125,,
+1995-96-0067,1995/96,Fase única,,14,,,Somerset Trojans,Somerset Eagles,1,3,,,,,,,RSSSF,rsssf:berm96:124,,a página põe o Somerset Eagles duas vezes na rodada 14 (ver o Somerset Eagles x North Village)
+1995-96-0068,1995/96,Fase única,,14,,,Somerset Eagles,North Village Community Club,1,4,,,,,,,RSSSF,rsssf:berm96:125,,a página põe o Somerset Eagles duas vezes na rodada 14 (Trojans-Eagles e Eagles-N Village) e não tem o St. George's Colts: provavelmente é St. George's Colts x North Village
 1995-96-0069,1995/96,Fase única,,14,,,Devonshire Colts,Dandy Town Hornets,4,1,,,,,,,RSSSF,rsssf:berm96:126,,
 1995-96-0070,1995/96,Fase única,,14,,,Boulevard Blazers,Southampton Rangers,0,1,,,,,,,RSSSF,rsssf:berm96:127,,
 1995-96-0071,1995/96,Fase única,,15,,,Somerset Trojans,Vasco da Gama (Bermudas),0,2,,,,,,,RSSSF,rsssf:berm96:130,,
@@ -152,8 +150,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1996-97-0005,1996/97,Fase única,,1,,,North Village Community Club,PHC Zebras,3,2,,,,,,,RSSSF,rsssf:berm97:32,,
 1996-97-0006,1996/97,Fase única,,2,,,Southampton Rangers,Devonshire Cougars,3,2,,,,,,,RSSSF,rsssf:berm97:35,,
 1996-97-0007,1996/97,Fase única,,2,,,St. David's,North Village Community Club,1,3,,,,,,,RSSSF,rsssf:berm97:36,,
-1996-97-0008,1996/97,Fase única,,2,,,PHC Zebras,St. George's Colts,4,0,,,,,,,RSSSF,rsssf:berm97:37,,Zebras used 4 subs; match void; Zebras 3 pts
-1996-97-0009,1996/97,Fase única,,2,,,Devonshire Colts,Vasco da Gama (Bermudas),0,1,,,,,,,RSSSF,rsssf:berm97:38,,deducted; later decision reversed]
+1996-97-0008,1996/97,Fase única,,2,,,PHC Zebras,St. George's Colts,4,0,,,,,,,RSSSF,rsssf:berm97:37,,Zebras used 4 subs; match void; Zebras 3 pts deducted; later decision reversed
+1996-97-0009,1996/97,Fase única,,2,,,Devonshire Colts,Vasco da Gama (Bermudas),0,1,,,,,,,RSSSF,rsssf:berm97:38,,
 1996-97-0010,1996/97,Fase única,,2,,,Dandy Town Hornets,Boulevard Blazers,1,3,,,,,,,RSSSF,rsssf:berm97:39,,
 1996-97-0011,1996/97,Fase única,,3,,,Devonshire Cougars,PHC Zebras,0,6,,,,,,,RSSSF,rsssf:berm97:42,,
 1996-97-0012,1996/97,Fase única,,3,,,Vasco da Gama (Bermudas),North Village Community Club,3,1,,,,,,,RSSSF,rsssf:berm97:43,,
@@ -210,11 +208,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1996-97-0063,1996/97,Fase única,,13,,,Boulevard Blazers,PHC Zebras,3,1,,,,,,,RSSSF,rsssf:berm97:114,,data entre 07/02/1997 e 11/02/1997 (a página dá só o intervalo)
 1996-97-0064,1996/97,Fase única,,13,,,St. George's Colts,North Village Community Club,2,2,,,,,,,RSSSF,rsssf:berm97:115,,data entre 07/02/1997 e 11/02/1997 (a página dá só o intervalo)
 1996-97-0065,1996/97,Fase única,,13,1997-03-04,,Vasco da Gama (Bermudas),Dandy Town Hornets,2,1,,,,,,,RSSSF,rsssf:berm97:116,,
-1996-97-0066,1996/97,Fase única,,14,1997-02-28,,PHC Zebras,Devonshire Colts,0,3,,,,,,,RSSSF,rsssf:berm97:119,,
-1996-97-0067,1996/97,Fase única,,14,1997-02-28,,Southampton Rangers,Dandy Town Hornets,1,1,,,,,,,RSSSF,rsssf:berm97:120,,
-1996-97-0068,1996/97,Fase única,,14,1997-02-28,,North Village Community Club,Devonshire Cougars,5,0,,,,,,,RSSSF,rsssf:berm97:121,,
-1996-97-0069,1996/97,Fase única,,14,1997-02-28,,St. George's Colts,Vasco da Gama (Bermudas),0,6,,,,,,,RSSSF,rsssf:berm97:122,,
-1996-97-0070,1996/97,Fase única,,14,1997-02-28,,Boulevard Blazers,St. David's,3,2,,,,,,,RSSSF,rsssf:berm97:123,,
+1996-97-0066,1996/97,Fase única,,14,,,PHC Zebras,Devonshire Colts,0,3,,,,,,,RSSSF,rsssf:berm97:119,,data entre 28/02/1997 e 02/03/1997 (a página dá só o intervalo)
+1996-97-0067,1996/97,Fase única,,14,,,Southampton Rangers,Dandy Town Hornets,1,1,,,,,,,RSSSF,rsssf:berm97:120,,data entre 28/02/1997 e 02/03/1997 (a página dá só o intervalo)
+1996-97-0068,1996/97,Fase única,,14,,,North Village Community Club,Devonshire Cougars,5,0,,,,,,,RSSSF,rsssf:berm97:121,,data entre 28/02/1997 e 02/03/1997 (a página dá só o intervalo)
+1996-97-0069,1996/97,Fase única,,14,,,St. George's Colts,Vasco da Gama (Bermudas),0,6,,,,,,,RSSSF,rsssf:berm97:122,,data entre 28/02/1997 e 02/03/1997 (a página dá só o intervalo)
+1996-97-0070,1996/97,Fase única,,14,,,Boulevard Blazers,St. David's,3,2,,,,,,,RSSSF,rsssf:berm97:123,,data entre 28/02/1997 e 02/03/1997 (a página dá só o intervalo)
 1996-97-0071,1996/97,Fase única,,15,,,St. David's,Devonshire Colts,0,3,,,,,,,RSSSF,rsssf:berm97:126,,data entre 07/03/1997 e 09/03/1997 (a página dá só o intervalo)
 1996-97-0072,1996/97,Fase única,,15,,,Vasco da Gama (Bermudas),Southampton Rangers,2,2,,,,,,,RSSSF,rsssf:berm97:127,,data entre 07/03/1997 e 09/03/1997 (a página dá só o intervalo)
 1996-97-0073,1996/97,Fase única,,15,,,Boulevard Blazers,North Village Community Club,0,2,,,,,,,RSSSF,rsssf:berm97:128,,data entre 07/03/1997 e 09/03/1997 (a página dá só o intervalo)
@@ -283,46 +281,47 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-00-0002,1999/00,Fase única,,6,,,Devonshire Colts,Boulevard Blazers,5,1,,,,,,,RSSSF,rsssf:berm00:31,,
 1999-00-0003,1999/00,Fase única,,6,,,North Village Community Club,Somerset Trojans,1,0,,,,,,,RSSSF,rsssf:berm00:32,,
 1999-00-0004,1999/00,Fase única,,6,,,Wolves SC,Dandy Town Hornets,1,1,,,,,,,RSSSF,rsssf:berm00:33,,
-1999-00-0005,1999/00,Fase única,,11,,,PHC Zebras,Dandy Town Hornets,0,2,,,,,,,RSSSF,rsssf:berm00:37,,
-1999-00-0006,1999/00,Fase única,,11,,,Somerset Trojans,Vasco da Gama (Bermudas),2,0,,,,,,,RSSSF,rsssf:berm00:38,,
-1999-00-0007,1999/00,Fase única,,11,,,Southampton Rangers,Boulevard Blazers,3,1,,,,,,,RSSSF,rsssf:berm00:39,,
-1999-00-0008,1999/00,Fase única,,11,,,North Village Community Club,Devonshire Colts,2,0,,,,,,,RSSSF,rsssf:berm00:40,,
-1999-00-0009,1999/00,Fase única,,11,,,St. David's,Wolves SC,1,5,,,,,,,RSSSF,rsssf:berm00:41,,
-1999-00-0010,1999/00,Fase única,,12,2000-01-30,,Dandy Town Hornets,Wolves SC,3,2,,,,,,,RSSSF,rsssf:berm00:44,,
-1999-00-0011,1999/00,Fase única,,12,2000-01-30,,Boulevard Blazers,PHC Zebras,0,2,,,,,,,RSSSF,rsssf:berm00:45,,
-1999-00-0012,1999/00,Fase única,,12,2000-01-30,,Devonshire Colts,Somerset Trojans,1,0,,,,,,,RSSSF,rsssf:berm00:46,,
-1999-00-0013,1999/00,Fase única,,12,2000-01-30,,North Village Community Club,St. David's,6,2,,,,,,,RSSSF,rsssf:berm00:47,,
-1999-00-0014,1999/00,Fase única,,12,2000-01-30,,Southampton Rangers,Vasco da Gama (Bermudas),1,4,,,,,,,RSSSF,rsssf:berm00:48,,
-1999-00-0015,1999/00,Fase única,,13,2000-02-06,,Vasco da Gama (Bermudas),Boulevard Blazers,0,0,,,,,,,RSSSF,rsssf:berm00:51,,
-1999-00-0016,1999/00,Fase única,,13,2000-02-06,,St. David's,Devonshire Colts,2,4,,,,,,,RSSSF,rsssf:berm00:52,,
-1999-00-0017,1999/00,Fase única,,13,2000-02-06,,PHC Zebras,Southampton Rangers,3,2,,,,,,,RSSSF,rsssf:berm00:53,,
-1999-00-0018,1999/00,Fase única,,13,2000-02-06,,North Village Community Club,Dandy Town Hornets,3,0,,,,,,,RSSSF,rsssf:berm00:54,,
-1999-00-0019,1999/00,Fase única,,13,2000-02-06,,Wolves SC,Somerset Trojans,2,0,,,,,,,RSSSF,rsssf:berm00:55,,
-1999-00-0020,1999/00,Fase única,,14,2000-02-13,,Somerset Trojans,Boulevard Blazers,0,0,,,,,,,RSSSF,rsssf:berm00:58,,
-1999-00-0021,1999/00,Fase única,,14,2000-02-13,,Devonshire Colts,Vasco da Gama (Bermudas),1,3,,,,,,,RSSSF,rsssf:berm00:59,,
-1999-00-0022,1999/00,Fase única,,14,2000-02-13,,St. David's,PHC Zebras,0,2,,,,,,,RSSSF,rsssf:berm00:60,,
-1999-00-0023,1999/00,Fase única,,14,2000-02-13,,Southampton Rangers,Dandy Town Hornets,0,1,,,,,,,RSSSF,rsssf:berm00:61,,
-1999-00-0024,1999/00,Fase única,,14,2000-02-13,,North Village Community Club,Wolves SC,0,1,,,,,,,RSSSF,rsssf:berm00:62,,
-1999-00-0025,1999/00,Fase única,,15,2000-02-28,,Boulevard Blazers,Devonshire Colts,1,0,,,,,,,RSSSF,rsssf:berm00:65,,
-1999-00-0026,1999/00,Fase única,,15,2000-02-28,,PHC Zebras,Vasco da Gama (Bermudas),3,2,,,,,,,RSSSF,rsssf:berm00:66,,
-1999-00-0027,1999/00,Fase única,,15,2000-02-28,,Dandy Town Hornets,St. David's,5,1,,,,,,,RSSSF,rsssf:berm00:67,,
-1999-00-0028,1999/00,Fase única,,15,2000-02-28,,Southampton Rangers,Wolves SC,2,3,,,,,,,RSSSF,rsssf:berm00:68,,
-1999-00-0029,1999/00,Fase única,,15,2000-02-28,,North Village Community Club,Somerset Trojans,1,3,,,,,,,RSSSF,rsssf:berm00:69,,
-1999-00-0030,1999/00,Fase única,,16,2000-03-13,,Vasco da Gama (Bermudas),Dandy Town Hornets,1,3,,,,,,,RSSSF,rsssf:berm00:72,,
-1999-00-0031,1999/00,Fase única,,16,2000-03-13,,Somerset Trojans,St. David's,2,3,,,,,,,RSSSF,rsssf:berm00:73,,
-1999-00-0032,1999/00,Fase única,,16,2000-03-13,,Boulevard Blazers,Wolves SC,2,2,,,,,,,RSSSF,rsssf:berm00:74,,
-1999-00-0033,1999/00,Fase única,,16,2000-03-13,,North Village Community Club,Southampton Rangers,2,0,,,,,,,RSSSF,rsssf:berm00:75,,
-1999-00-0034,1999/00,Fase única,,16,2000-03-13,,Devonshire Colts,PHC Zebras,0,0,,,,,,,RSSSF,rsssf:berm00:76,,
-1999-00-0035,1999/00,Fase única,,17,,,PHC Zebras,Somerset Trojans,5,0,,,,,,,RSSSF,rsssf:berm00:79,,3-0?
-1999-00-0036,1999/00,Fase única,,17,,,North Village Community Club,Vasco da Gama (Bermudas),4,3,,,,,,,RSSSF,rsssf:berm00:80,,5-4?
-1999-00-0037,1999/00,Fase única,,17,,,Southampton Rangers,St. David's,5,0,,,,,,,RSSSF,rsssf:berm00:81,,5-1?
-1999-00-0038,1999/00,Fase única,,17,,,Wolves SC,Devonshire Colts,3,4,,,,,,,RSSSF,rsssf:berm00:82,,
-1999-00-0039,1999/00,Fase única,,17,,,Dandy Town Hornets,Boulevard Blazers,1,0,,,,,,,RSSSF,rsssf:berm00:83,,2-1?
-1999-00-0040,1999/00,Fase única,,18,2000-04-02,,Somerset Trojans,Southampton Rangers,1,0,,,,,,,RSSSF,rsssf:berm00:87,,
-1999-00-0041,1999/00,Fase única,,18,2000-04-02,,PHC Zebras,Wolves SC,3,1,,,,,,,RSSSF,rsssf:berm00:88,inferred,
-1999-00-0042,1999/00,Fase única,,18,2000-04-02,,St. David's,Vasco da Gama (Bermudas),0,3,,,,,,,RSSSF,rsssf:berm00:90,,1-3?
-1999-00-0043,1999/00,Fase única,,18,2000-04-02,,Boulevard Blazers,North Village Community Club,1,3,,,,,,,RSSSF,rsssf:berm00:91,,0-2?
-1999-00-0044,1999/00,Fase única,,18,2000-04-02,,Devonshire Colts,Dandy Town Hornets,2,0,,,,,,,RSSSF,rsssf:berm00:92,,2-1?
+1999-00-0005,1999/00,Fase única,,6,,,Southampton Rangers,St. David's,,,,,emp,,,,RSSSF,rsssf:berm00:34,,empate sem placar conhecido (a página diz só drw)
+1999-00-0006,1999/00,Fase única,,11,,,PHC Zebras,Dandy Town Hornets,0,2,,,,,,,RSSSF,rsssf:berm00:37,,
+1999-00-0007,1999/00,Fase única,,11,,,Somerset Trojans,Vasco da Gama (Bermudas),2,0,,,,,,,RSSSF,rsssf:berm00:38,,
+1999-00-0008,1999/00,Fase única,,11,,,Southampton Rangers,Boulevard Blazers,3,1,,,,,,,RSSSF,rsssf:berm00:39,,
+1999-00-0009,1999/00,Fase única,,11,,,North Village Community Club,Devonshire Colts,2,0,,,,,,,RSSSF,rsssf:berm00:40,,
+1999-00-0010,1999/00,Fase única,,11,,,St. David's,Wolves SC,1,5,,,,,,,RSSSF,rsssf:berm00:41,,
+1999-00-0011,1999/00,Fase única,,12,2000-01-30,,Dandy Town Hornets,Wolves SC,3,2,,,,,,,RSSSF,rsssf:berm00:44,,
+1999-00-0012,1999/00,Fase única,,12,2000-01-30,,Boulevard Blazers,PHC Zebras,0,2,,,,,,,RSSSF,rsssf:berm00:45,,
+1999-00-0013,1999/00,Fase única,,12,2000-01-30,,Devonshire Colts,Somerset Trojans,1,0,,,,,,,RSSSF,rsssf:berm00:46,,
+1999-00-0014,1999/00,Fase única,,12,2000-01-30,,North Village Community Club,St. David's,6,2,,,,,,,RSSSF,rsssf:berm00:47,,
+1999-00-0015,1999/00,Fase única,,12,2000-01-30,,Southampton Rangers,Vasco da Gama (Bermudas),1,4,,,,,,,RSSSF,rsssf:berm00:48,,
+1999-00-0016,1999/00,Fase única,,13,2000-02-06,,Vasco da Gama (Bermudas),Boulevard Blazers,0,0,,,,,,,RSSSF,rsssf:berm00:51,,
+1999-00-0017,1999/00,Fase única,,13,2000-02-06,,St. David's,Devonshire Colts,2,4,,,,,,,RSSSF,rsssf:berm00:52,,
+1999-00-0018,1999/00,Fase única,,13,2000-02-06,,PHC Zebras,Southampton Rangers,3,2,,,,,,,RSSSF,rsssf:berm00:53,,
+1999-00-0019,1999/00,Fase única,,13,2000-02-06,,North Village Community Club,Dandy Town Hornets,3,0,,,,,,,RSSSF,rsssf:berm00:54,,
+1999-00-0020,1999/00,Fase única,,13,2000-02-06,,Wolves SC,Somerset Trojans,2,0,,,,,,,RSSSF,rsssf:berm00:55,,
+1999-00-0021,1999/00,Fase única,,14,2000-02-13,,Somerset Trojans,Boulevard Blazers,0,0,,,,,,,RSSSF,rsssf:berm00:58,,
+1999-00-0022,1999/00,Fase única,,14,2000-02-13,,Devonshire Colts,Vasco da Gama (Bermudas),1,3,,,,,,,RSSSF,rsssf:berm00:59,,
+1999-00-0023,1999/00,Fase única,,14,2000-02-13,,St. David's,PHC Zebras,0,2,,,,,,,RSSSF,rsssf:berm00:60,,
+1999-00-0024,1999/00,Fase única,,14,2000-02-13,,Southampton Rangers,Dandy Town Hornets,0,1,,,,,,,RSSSF,rsssf:berm00:61,,
+1999-00-0025,1999/00,Fase única,,14,2000-02-13,,North Village Community Club,Wolves SC,0,1,,,,,,,RSSSF,rsssf:berm00:62,,
+1999-00-0026,1999/00,Fase única,,15,2000-02-28,,Boulevard Blazers,Devonshire Colts,1,0,,,,,,,RSSSF,rsssf:berm00:65,,
+1999-00-0027,1999/00,Fase única,,15,2000-02-28,,PHC Zebras,Vasco da Gama (Bermudas),3,2,,,,,,,RSSSF,rsssf:berm00:66,,
+1999-00-0028,1999/00,Fase única,,15,2000-02-28,,Dandy Town Hornets,St. David's,5,1,,,,,,,RSSSF,rsssf:berm00:67,,
+1999-00-0029,1999/00,Fase única,,15,2000-02-28,,Southampton Rangers,Wolves SC,2,3,,,,,,,RSSSF,rsssf:berm00:68,,
+1999-00-0030,1999/00,Fase única,,15,2000-02-28,,North Village Community Club,Somerset Trojans,1,3,,,,,,,RSSSF,rsssf:berm00:69,,
+1999-00-0031,1999/00,Fase única,,16,2000-03-13,,Vasco da Gama (Bermudas),Dandy Town Hornets,1,3,,,,,,,RSSSF,rsssf:berm00:72,,
+1999-00-0032,1999/00,Fase única,,16,2000-03-13,,Somerset Trojans,St. David's,2,3,,,,,,,RSSSF,rsssf:berm00:73,,
+1999-00-0033,1999/00,Fase única,,16,2000-03-13,,Boulevard Blazers,Wolves SC,2,2,,,,,,,RSSSF,rsssf:berm00:74,,
+1999-00-0034,1999/00,Fase única,,16,2000-03-13,,North Village Community Club,Southampton Rangers,2,0,,,,,,,RSSSF,rsssf:berm00:75,,
+1999-00-0035,1999/00,Fase única,,16,2000-03-13,,Devonshire Colts,PHC Zebras,0,0,,,,,,,RSSSF,rsssf:berm00:76,,
+1999-00-0036,1999/00,Fase única,,17,,,PHC Zebras,Somerset Trojans,5,0,,,,,,,RSSSF,rsssf:berm00:79,,3-0?
+1999-00-0037,1999/00,Fase única,,17,,,North Village Community Club,Vasco da Gama (Bermudas),4,3,,,,,,,RSSSF,rsssf:berm00:80,,5-4?
+1999-00-0038,1999/00,Fase única,,17,,,Southampton Rangers,St. David's,5,0,,,,,,,RSSSF,rsssf:berm00:81,,5-1?
+1999-00-0039,1999/00,Fase única,,17,,,Wolves SC,Devonshire Colts,3,4,,,,,,,RSSSF,rsssf:berm00:82,,
+1999-00-0040,1999/00,Fase única,,17,,,Dandy Town Hornets,Boulevard Blazers,1,0,,,,,,,RSSSF,rsssf:berm00:83,,2-1?
+1999-00-0041,1999/00,Fase única,,18,2000-04-02,,Somerset Trojans,Southampton Rangers,1,0,,,,,,,RSSSF,rsssf:berm00:87,,
+1999-00-0042,1999/00,Fase única,,18,2000-04-02,,PHC Zebras,Wolves SC,3,1,,,,,,,RSSSF,rsssf:berm00:88,inferred,
+1999-00-0043,1999/00,Fase única,,18,2000-04-02,,St. David's,Vasco da Gama (Bermudas),0,3,,,,,,,RSSSF,rsssf:berm00:90,,1-3?
+1999-00-0044,1999/00,Fase única,,18,2000-04-02,,Boulevard Blazers,North Village Community Club,1,3,,,,,,,RSSSF,rsssf:berm00:91,,0-2?
+1999-00-0045,1999/00,Fase única,,18,2000-04-02,,Devonshire Colts,Dandy Town Hornets,2,0,,,,,,,RSSSF,rsssf:berm00:92,,2-1?
 2000-01-0001,2000/01,Fase única,,1,2000-10-01,,Wolves SC,Dandy Town Hornets,1,1,,,,,,,RSSSF,rsssf:berm01:28,,
 2000-01-0002,2000/01,Fase única,,1,2000-10-01,,North Village Community Club,Devonshire Cougars,2,0,,,,,,,RSSSF,rsssf:berm01:29,,
 2000-01-0003,2000/01,Fase única,,1,2000-10-01,,Somerset Trojans,PHC Zebras,2,3,,,,,,,RSSSF,rsssf:berm01:30,,
@@ -333,103 +332,109 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-01-0008,2000/01,Fase única,,2,,,Devonshire Cougars,Devonshire Colts,,,,,wo,,,,RSSSF,rsssf:berm01:37,,vitória do Devonshire Colts sem placar conhecido (a página diz só quem venceu)
 2000-01-0009,2000/01,Fase única,,3,,,Somerset Trojans,Dandy Town Hornets,1,1,,,,,,,RSSSF,rsssf:berm01:40,,
 2000-01-0010,2000/01,Fase única,,3,,,Devonshire Colts,North Village Community Club,2,5,,,,,,,RSSSF,rsssf:berm01:41,,
-2000-01-0011,2000/01,Fase única,,3,,,Southampton Rangers,Devonshire Cougars,0,1,,,,,,,RSSSF,rsssf:berm01:43,,
-2000-01-0012,2000/01,Fase única,,4,,,Southampton Rangers,PHC Zebras,2,7,,,,,,,RSSSF,rsssf:berm01:46,,
-2000-01-0013,2000/01,Fase única,,4,,,Dandy Town Hornets,Devonshire Cougars,3,0,,,,,,,RSSSF,rsssf:berm01:47,,
-2000-01-0014,2000/01,Fase única,,4,,,North Village Community Club,Wolves SC,2,2,,,,,,,RSSSF,rsssf:berm01:48,,
-2000-01-0015,2000/01,Fase única,,4,,,Devonshire Colts,Somerset Trojans,,,,,wo,,,,RSSSF,rsssf:berm01:49,,vitória do Devonshire Colts sem placar conhecido (a página diz só quem venceu)
-2000-01-0016,2000/01,Fase única,,5,,,PHC Zebras,Devonshire Cougars,2,3,,,,,,,RSSSF,rsssf:berm01:52,,data entre 08/12/2000 e 10/12/2000 (a página dá só o intervalo)
-2000-01-0017,2000/01,Fase única,,5,,,Wolves SC,Somerset Trojans,1,2,,,,,,,RSSSF,rsssf:berm01:53,,data entre 08/12/2000 e 10/12/2000 (a página dá só o intervalo)
-2000-01-0018,2000/01,Fase única,,5,,,North Village Community Club,Southampton Rangers,1,0,,,,,,,RSSSF,rsssf:berm01:54,,data entre 08/12/2000 e 10/12/2000 (a página dá só o intervalo)
-2000-01-0019,2000/01,Fase única,,5,,,Dandy Town Hornets,Devonshire Colts,2,2,,,,,,,RSSSF,rsssf:berm01:55,,data entre 08/12/2000 e 10/12/2000 (a página dá só o intervalo)
-2000-01-0020,2000/01,Fase única,,6,2000-12-12,,Devonshire Cougars,Wolves SC,1,3,,,,,,,RSSSF,rsssf:berm01:59,,
-2000-01-0021,2000/01,Fase única,,6,2000-12-12,,PHC Zebras,Devonshire Colts,1,1,,,,,,,RSSSF,rsssf:berm01:60,,
-2000-01-0022,2000/01,Fase única,,6,2000-12-12,,Somerset Trojans,Southampton Rangers,1,3,,,,,,,RSSSF,rsssf:berm01:61,,
-2000-01-0023,2000/01,Fase única,,6,2000-12-15,,Dandy Town Hornets,North Village Community Club,,,,,abd,,,,RSSSF,rsssf:berm01:63,,abandonado ou suspenso; não vale na tabela; abandoned at 1-1 in halftime due to floodlight
-2000-01-0024,2000/01,Fase única,,6,,,Dandy Town Hornets,North Village Community Club,3,2,,,,,,,RSSSF,rsssf:berm01:65,,jogo repetido (o primeiro foi suspenso)
-2000-01-0025,2000/01,Fase única,,7,2000-12-17,,Dandy Town Hornets,Southampton Rangers,4,2,,,,,,,RSSSF,rsssf:berm01:68,,
-2000-01-0026,2000/01,Fase única,,7,2000-12-17,,Devonshire Cougars,Somerset Trojans,1,2,,,,,,,RSSSF,rsssf:berm01:69,,
-2000-01-0027,2000/01,Fase única,,7,2000-12-17,,Devonshire Colts,Wolves SC,3,1,,,,,,,RSSSF,rsssf:berm01:70,,
-2000-01-0028,2000/01,Fase única,,7,2000-12-17,,North Village Community Club,PHC Zebras,2,0,,,,,,,RSSSF,rsssf:berm01:71,,
-2000-01-0029,2000/01,Fase única,,8,,,Somerset Trojans,PHC Zebras,2,0,,,,,,,RSSSF,rsssf:berm01:74,,
-2000-01-0030,2000/01,Fase única,,8,,,North Village Community Club,Devonshire Cougars,2,2,,,,,,,RSSSF,rsssf:berm01:75,,
-2000-01-0031,2000/01,Fase única,,8,,,Wolves SC,Dandy Town Hornets,0,5,,,,,,,RSSSF,rsssf:berm01:76,,
-2000-01-0032,2000/01,Fase única,,8,,,Devonshire Colts,Southampton Rangers,,,,,wo,,,,RSSSF,rsssf:berm01:77,,vitória do Devonshire Colts sem placar conhecido (a página diz só quem venceu)
-2000-01-0033,2000/01,Fase única,,9,2001-01-14,,Somerset Trojans,North Village Community Club,1,1,,,,,,,RSSSF,rsssf:berm01:80,,
-2000-01-0034,2000/01,Fase única,,9,2001-01-14,,Devonshire Colts,Devonshire Cougars,2,2,,,,,,,RSSSF,rsssf:berm01:81,,
-2000-01-0035,2000/01,Fase única,,9,2001-01-14,,Dandy Town Hornets,PHC Zebras,3,0,,,,,,,RSSSF,rsssf:berm01:82,,
-2000-01-0036,2000/01,Fase única,,9,2001-01-14,,Southampton Rangers,Wolves SC,,,,,wo,,,,RSSSF,rsssf:berm01:83,,vitória do Wolves SC sem placar conhecido (a página diz só quem venceu)
-2000-01-0037,2000/01,Fase única,,10,,,Dandy Town Hornets,Somerset Trojans,3,1,,,,,,,RSSSF,rsssf:berm01:86,,
-2000-01-0038,2000/01,Fase única,,10,,,North Village Community Club,Devonshire Colts,0,3,,,,,,,RSSSF,rsssf:berm01:87,,
-2000-01-0039,2000/01,Fase única,,10,,,Devonshire Cougars,Southampton Rangers,,,,,wo,,,,RSSSF,rsssf:berm01:89,,vitória do Devonshire Cougars sem placar conhecido (a página diz só quem venceu)
-2000-01-0040,2000/01,Fase única,,11,,,Wolves SC,North Village Community Club,0,2,,,,,,,RSSSF,rsssf:berm01:92,,
-2000-01-0041,2000/01,Fase única,,11,,,PHC Zebras,Southampton Rangers,2,1,,,,,,,RSSSF,rsssf:berm01:93,,
-2000-01-0042,2000/01,Fase única,,11,,,Devonshire Cougars,Dandy Town Hornets,1,1,,,,,,,RSSSF,rsssf:berm01:94,,
-2000-01-0043,2000/01,Fase única,,11,,,Somerset Trojans,Devonshire Colts,,,,,wo,,,,RSSSF,rsssf:berm01:95,,vitória do Devonshire Colts sem placar conhecido (a página diz só quem venceu)
-2000-01-0044,2000/01,Fase única,,12,2001-02-18,,Dandy Town Hornets,North Village Community Club,0,0,,,,,,,RSSSF,rsssf:berm01:98,,
-2000-01-0045,2000/01,Fase única,,12,2001-02-18,,Southampton Rangers,Somerset Trojans,,,,,wo,,,,RSSSF,rsssf:berm01:99,,vitória do Somerset Trojans sem placar conhecido (a página diz só quem venceu)
-2000-01-0046,2000/01,Fase única,,13,2001-03-18,,North Village Community Club,Southampton Rangers,4,2,,,,,,,RSSSF,rsssf:berm01:104,,
-2000-01-0047,2000/01,Fase única,,13,2001-03-18,,Devonshire Colts,Dandy Town Hornets,2,3,,,,,,,RSSSF,rsssf:berm01:105,,
-2000-01-0048,2000/01,Fase única,,13,2001-03-18,,Somerset Trojans,Wolves SC,0,0,,,,,,,RSSSF,rsssf:berm01:106,,
-2000-01-0049,2000/01,Fase única,,13,2001-03-18,,Devonshire Cougars,PHC Zebras,0,0,,,,,,,RSSSF,rsssf:berm01:107,,
-2000-01-0050,2000/01,Fase única,,14,2001-03-25,,North Village Community Club,PHC Zebras,4,2,,,,,,,RSSSF,rsssf:berm01:110,,
-2000-01-0051,2000/01,Fase única,,14,2001-03-25,,Somerset Trojans,Devonshire Cougars,1,2,,,,,,,RSSSF,rsssf:berm01:111,,
-2000-01-0052,2000/01,Fase única,,14,2001-03-25,,Wolves SC,Devonshire Colts,1,2,,,,,,,RSSSF,rsssf:berm01:112,,
-2000-01-0053,2000/01,Fase única,,14,2001-03-25,,Southampton Rangers,Dandy Town Hornets,0,5,,,,,,,RSSSF,rsssf:berm01:113,,
+2000-01-0011,2000/01,Fase única,,3,,,Wolves SC,PHC Zebras,,,,,emp,,,,RSSSF,rsssf:berm01:42,,empate sem placar conhecido (a página diz só drw)
+2000-01-0012,2000/01,Fase única,,3,,,Southampton Rangers,Devonshire Cougars,0,1,,,,,,,RSSSF,rsssf:berm01:43,,
+2000-01-0013,2000/01,Fase única,,4,,,Southampton Rangers,PHC Zebras,2,7,,,,,,,RSSSF,rsssf:berm01:46,,
+2000-01-0014,2000/01,Fase única,,4,,,Dandy Town Hornets,Devonshire Cougars,3,0,,,,,,,RSSSF,rsssf:berm01:47,,
+2000-01-0015,2000/01,Fase única,,4,,,North Village Community Club,Wolves SC,2,2,,,,,,,RSSSF,rsssf:berm01:48,,
+2000-01-0016,2000/01,Fase única,,4,,,Devonshire Colts,Somerset Trojans,,,,,wo,,,,RSSSF,rsssf:berm01:49,,vitória do Devonshire Colts sem placar conhecido (a página diz só quem venceu)
+2000-01-0017,2000/01,Fase única,,5,,,PHC Zebras,Devonshire Cougars,2,3,,,,,,,RSSSF,rsssf:berm01:52,,data entre 08/12/2000 e 10/12/2000 (a página dá só o intervalo)
+2000-01-0018,2000/01,Fase única,,5,,,Wolves SC,Somerset Trojans,1,2,,,,,,,RSSSF,rsssf:berm01:53,,data entre 08/12/2000 e 10/12/2000 (a página dá só o intervalo)
+2000-01-0019,2000/01,Fase única,,5,,,North Village Community Club,Southampton Rangers,1,0,,,,,,,RSSSF,rsssf:berm01:54,,data entre 08/12/2000 e 10/12/2000 (a página dá só o intervalo)
+2000-01-0020,2000/01,Fase única,,5,,,Dandy Town Hornets,Devonshire Colts,2,2,,,,,,,RSSSF,rsssf:berm01:55,,data entre 08/12/2000 e 10/12/2000 (a página dá só o intervalo)
+2000-01-0021,2000/01,Fase única,,6,2000-12-12,,Devonshire Cougars,Wolves SC,1,3,,,,,,,RSSSF,rsssf:berm01:59,,
+2000-01-0022,2000/01,Fase única,,6,2000-12-12,,PHC Zebras,Devonshire Colts,1,1,,,,,,,RSSSF,rsssf:berm01:60,,
+2000-01-0023,2000/01,Fase única,,6,2000-12-12,,Somerset Trojans,Southampton Rangers,1,3,,,,,,,RSSSF,rsssf:berm01:61,,
+2000-01-0024,2000/01,Fase única,,6,2000-12-15,,Dandy Town Hornets,North Village Community Club,,,,,abd,,,,RSSSF,rsssf:berm01:63,,abandonado ou suspenso; não vale na tabela; abandoned at 1-1 in halftime due to floodlight
+2000-01-0025,2000/01,Fase única,,6,,,Dandy Town Hornets,North Village Community Club,3,2,,,,,,,RSSSF,rsssf:berm01:65,,jogo repetido (o primeiro foi suspenso)
+2000-01-0026,2000/01,Fase única,,7,2000-12-17,,Dandy Town Hornets,Southampton Rangers,4,2,,,,,,,RSSSF,rsssf:berm01:68,,
+2000-01-0027,2000/01,Fase única,,7,2000-12-17,,Devonshire Cougars,Somerset Trojans,1,2,,,,,,,RSSSF,rsssf:berm01:69,,
+2000-01-0028,2000/01,Fase única,,7,2000-12-17,,Devonshire Colts,Wolves SC,3,1,,,,,,,RSSSF,rsssf:berm01:70,,
+2000-01-0029,2000/01,Fase única,,7,2000-12-17,,North Village Community Club,PHC Zebras,2,0,,,,,,,RSSSF,rsssf:berm01:71,,
+2000-01-0030,2000/01,Fase única,,8,,,Somerset Trojans,PHC Zebras,2,0,,,,,,,RSSSF,rsssf:berm01:74,,
+2000-01-0031,2000/01,Fase única,,8,,,North Village Community Club,Devonshire Cougars,2,2,,,,,,,RSSSF,rsssf:berm01:75,,
+2000-01-0032,2000/01,Fase única,,8,,,Wolves SC,Dandy Town Hornets,0,5,,,,,,,RSSSF,rsssf:berm01:76,,
+2000-01-0033,2000/01,Fase única,,8,,,Devonshire Colts,Southampton Rangers,,,,,wo,,,,RSSSF,rsssf:berm01:77,,vitória do Devonshire Colts sem placar conhecido (a página diz só quem venceu)
+2000-01-0034,2000/01,Fase única,,9,2001-01-14,,Somerset Trojans,North Village Community Club,1,1,,,,,,,RSSSF,rsssf:berm01:80,,
+2000-01-0035,2000/01,Fase única,,9,2001-01-14,,Devonshire Colts,Devonshire Cougars,2,2,,,,,,,RSSSF,rsssf:berm01:81,,
+2000-01-0036,2000/01,Fase única,,9,2001-01-14,,Dandy Town Hornets,PHC Zebras,3,0,,,,,,,RSSSF,rsssf:berm01:82,,
+2000-01-0037,2000/01,Fase única,,9,2001-01-14,,Southampton Rangers,Wolves SC,,,,,wo,,,,RSSSF,rsssf:berm01:83,,vitória do Wolves SC sem placar conhecido (a página diz só quem venceu)
+2000-01-0038,2000/01,Fase única,,10,,,Dandy Town Hornets,Somerset Trojans,3,1,,,,,,,RSSSF,rsssf:berm01:86,,
+2000-01-0039,2000/01,Fase única,,10,,,North Village Community Club,Devonshire Colts,0,3,,,,,,,RSSSF,rsssf:berm01:87,,
+2000-01-0040,2000/01,Fase única,,10,,,PHC Zebras,Wolves SC,,,,,emp,,,,RSSSF,rsssf:berm01:88,,empate sem placar conhecido (a página diz só drw)
+2000-01-0041,2000/01,Fase única,,10,,,Devonshire Cougars,Southampton Rangers,,,,,wo,,,,RSSSF,rsssf:berm01:89,,vitória do Devonshire Cougars sem placar conhecido (a página diz só quem venceu)
+2000-01-0042,2000/01,Fase única,,11,,,Wolves SC,North Village Community Club,0,2,,,,,,,RSSSF,rsssf:berm01:92,,
+2000-01-0043,2000/01,Fase única,,11,,,PHC Zebras,Southampton Rangers,2,1,,,,,,,RSSSF,rsssf:berm01:93,,
+2000-01-0044,2000/01,Fase única,,11,,,Devonshire Cougars,Dandy Town Hornets,1,1,,,,,,,RSSSF,rsssf:berm01:94,,
+2000-01-0045,2000/01,Fase única,,11,,,Somerset Trojans,Devonshire Colts,,,,,wo,,,,RSSSF,rsssf:berm01:95,,vitória do Devonshire Colts sem placar conhecido (a página diz só quem venceu)
+2000-01-0046,2000/01,Fase única,,12,2001-02-18,,Dandy Town Hornets,North Village Community Club,0,0,,,,,,,RSSSF,rsssf:berm01:98,,
+2000-01-0047,2000/01,Fase única,,12,2001-02-18,,Southampton Rangers,Somerset Trojans,,,,,wo,,,,RSSSF,rsssf:berm01:99,,vitória do Somerset Trojans sem placar conhecido (a página diz só quem venceu)
+2000-01-0048,2000/01,Fase única,,12,2001-02-18,,Devonshire Colts,PHC Zebras,,,,,emp,,,,RSSSF,rsssf:berm01:100,,empate sem placar conhecido (a página diz só drw)
+2000-01-0049,2000/01,Fase única,,12,2001-02-18,,Wolves SC,Devonshire Cougars,,,,,emp,,,,RSSSF,rsssf:berm01:101,,empate sem placar conhecido (a página diz só drw)
+2000-01-0050,2000/01,Fase única,,13,2001-03-18,,North Village Community Club,Southampton Rangers,4,2,,,,,,,RSSSF,rsssf:berm01:104,,
+2000-01-0051,2000/01,Fase única,,13,2001-03-18,,Devonshire Colts,Dandy Town Hornets,2,3,,,,,,,RSSSF,rsssf:berm01:105,,
+2000-01-0052,2000/01,Fase única,,13,2001-03-18,,Somerset Trojans,Wolves SC,0,0,,,,,,,RSSSF,rsssf:berm01:106,,
+2000-01-0053,2000/01,Fase única,,13,2001-03-18,,Devonshire Cougars,PHC Zebras,0,0,,,,,,,RSSSF,rsssf:berm01:107,,
+2000-01-0054,2000/01,Fase única,,14,2001-03-25,,North Village Community Club,PHC Zebras,4,2,,,,,,,RSSSF,rsssf:berm01:110,,
+2000-01-0055,2000/01,Fase única,,14,2001-03-25,,Somerset Trojans,Devonshire Cougars,1,2,,,,,,,RSSSF,rsssf:berm01:111,,
+2000-01-0056,2000/01,Fase única,,14,2001-03-25,,Wolves SC,Devonshire Colts,1,2,,,,,,,RSSSF,rsssf:berm01:112,,
+2000-01-0057,2000/01,Fase única,,14,2001-03-25,,Southampton Rangers,Dandy Town Hornets,0,5,,,,,,,RSSSF,rsssf:berm01:113,,
 2001-02-0001,2001/02,Fase única,,1,2001-09-30,,Dandy Town Hornets,Wolves SC,2,3,,,,,,,RSSSF,rsssf:berm02:30,,
 2001-02-0002,2001/02,Fase única,,1,2001-09-30,,Devonshire Cougars,North Village Community Club,1,2,,,,,,,RSSSF,rsssf:berm02:31,,
-2001-02-0003,2001/02,Fase única,,1,2001-09-30,,Somerset Trojans,PHC Zebras,1,2,,,,,,,RSSSF,rsssf:berm02:32,Oct,
-2001-02-0004,2001/02,Fase única,,1,2001-09-30,,Devonshire Colts,St. George's Colts,1,0,,,,,,,RSSSF,rsssf:berm02:34,,
+2001-02-0003,2001/02,Fase única,,1,2001-09-30,,Somerset Trojans,PHC Zebras,1,2,,,,,,,RSSSF,rsssf:berm02:32,,
+2001-02-0004,2001/02,Fase única,,1,,,Devonshire Colts,St. George's Colts,1,0,,,,,,,RSSSF,rsssf:berm02:34,,outubro de 2001 (a página dá só o mês)
 2001-02-0005,2001/02,Fase única,,2,,,PHC Zebras,Wolves SC,3,0,,,,,,,RSSSF,rsssf:berm02:37,,
 2001-02-0006,2001/02,Fase única,,2,,,St. George's Colts,Devonshire Cougars,0,2,,,,,,,RSSSF,rsssf:berm02:38,,
 2001-02-0007,2001/02,Fase única,,2,,,North Village Community Club,Devonshire Colts,,,,,wo,,,,RSSSF,rsssf:berm02:39,,vitória do North Village Community Club sem placar conhecido (a página diz só quem venceu)
 2001-02-0008,2001/02,Fase única,,2,,,Dandy Town Hornets,Somerset Trojans,0,0,,,,,,,RSSSF,rsssf:berm02:40,,
-2001-02-0009,2001/02,Fase única,,3,2002-03-04,,Devonshire Colts,PHC Zebras,0,4,,,,,,,RSSSF,rsssf:berm02:45,,
-2001-02-0010,2001/02,Fase única,,3,2002-03-04,,St. George's Colts,Somerset Trojans,1,2,,,,,,,RSSSF,rsssf:berm02:46,,
-2001-02-0011,2001/02,Fase única,,3,2002-03-04,,Dandy Town Hornets,North Village Community Club,2,1,,,,,,,RSSSF,rsssf:berm02:47,,
-2001-02-0012,2001/02,Fase única,,4,,,Devonshire Cougars,PHC Zebras,3,1,,,,,,,RSSSF,rsssf:berm02:50,,data entre 27/10/2001 e 28/10/2001 (a página dá só o intervalo)
-2001-02-0013,2001/02,Fase única,,4,,,North Village Community Club,St. George's Colts,0,1,,,,,,,RSSSF,rsssf:berm02:51,,data entre 27/10/2001 e 28/10/2001 (a página dá só o intervalo)
-2001-02-0014,2001/02,Fase única,,4,,,Somerset Trojans,Wolves SC,0,1,,,,,,,RSSSF,rsssf:berm02:52,,data entre 27/10/2001 e 28/10/2001 (a página dá só o intervalo)
-2001-02-0015,2001/02,Fase única,,4,,,Devonshire Colts,Dandy Town Hornets,2,1,,,,,,,RSSSF,rsssf:berm02:53,,data entre 27/10/2001 e 28/10/2001 (a página dá só o intervalo)
-2001-02-0016,2001/02,Fase única,,5,2001-11-03,,Devonshire Cougars,Somerset Trojans,1,1,,,,,,,RSSSF,rsssf:berm02:57,,
-2001-02-0017,2001/02,Fase única,,5,,,PHC Zebras,North Village Community Club,,,,,wo,,,,RSSSF,rsssf:berm02:59,,vitória do PHC Zebras sem placar conhecido (a página diz só quem venceu)
-2001-02-0018,2001/02,Fase única,,5,,,Devonshire Colts,Wolves SC,2,5,,,,,,,RSSSF,rsssf:berm02:60,,
-2001-02-0019,2001/02,Fase única,,5,,,St. George's Colts,Dandy Town Hornets,,,,,wo,,,,RSSSF,rsssf:berm02:61,,vitória do Dandy Town Hornets sem placar conhecido (a página diz só quem venceu)
-2001-02-0020,2001/02,Fase única,,6,,,Wolves SC,St. George's Colts,2,1,,,,,,,RSSSF,rsssf:berm02:64,,data entre 16/11/2001 e 18/11/2001 (a página dá só o intervalo)
-2001-02-0021,2001/02,Fase única,,6,,,Somerset Trojans,North Village Community Club,3,1,,,,,,,RSSSF,rsssf:berm02:65,,first win for Trojans; data entre 16/11/2001 e 18/11/2001 (a página dá só o intervalo)
-2001-02-0022,2001/02,Fase única,,6,,,Dandy Town Hornets,PHC Zebras,3,2,,,,,,,RSSSF,rsssf:berm02:66,,data entre 16/11/2001 e 18/11/2001 (a página dá só o intervalo)
-2001-02-0023,2001/02,Fase única,,6,,,Devonshire Colts,Devonshire Cougars,2,0,,,,,,,RSSSF,rsssf:berm02:67,,data entre 16/11/2001 e 18/11/2001 (a página dá só o intervalo)
-2001-02-0024,2001/02,Fase única,,7,,,PHC Zebras,St. George's Colts,2,1,,,,,,,RSSSF,rsssf:berm02:70,,data entre 24/11/2001 e 25/11/2001 (a página dá só o intervalo)
-2001-02-0025,2001/02,Fase única,,7,,,Wolves SC,North Village Community Club,2,3,,,,,,,RSSSF,rsssf:berm02:71,,data entre 24/11/2001 e 25/11/2001 (a página dá só o intervalo)
-2001-02-0026,2001/02,Fase única,,7,,,Devonshire Colts,Somerset Trojans,2,1,,,,,,,RSSSF,rsssf:berm02:72,,data entre 24/11/2001 e 25/11/2001 (a página dá só o intervalo)
-2001-02-0027,2001/02,Fase única,,7,,,Dandy Town Hornets,Devonshire Cougars,,,,,wo,,,,RSSSF,rsssf:berm02:73,,vitória do Devonshire Cougars sem placar conhecido (a página diz só quem venceu)
-2001-02-0028,2001/02,Fase única,,8,2001-12-09,,North Village Community Club,Dandy Town Hornets,,,,,wo,,,,RSSSF,rsssf:berm02:77,,vitória do Dandy Town Hornets sem placar conhecido (a página diz só quem venceu)
-2001-02-0029,2001/02,Fase única,,8,2001-12-09,,St. George's Colts,Somerset Trojans,,,,,wo,,,,RSSSF,rsssf:berm02:79,,vitória do Somerset Trojans sem placar conhecido (a página diz só quem venceu)
-2001-02-0030,2001/02,Fase única,,8,2002-03-04,,Wolves SC,Devonshire Cougars,0,4,,,,,,,RSSSF,rsssf:berm02:81,,
-2001-02-0031,2001/02,Fase única,,9,2002-01-06,,Somerset Trojans,PHC Zebras,3,0,,,,,,,RSSSF,rsssf:berm02:84,,
-2001-02-0032,2001/02,Fase única,,9,2002-01-06,,Devonshire Cougars,North Village Community Club,,,,,wo,,,,RSSSF,rsssf:berm02:85,,vitória do North Village Community Club sem placar conhecido (a página diz só quem venceu)
-2001-02-0033,2001/02,Fase única,,9,2002-01-06,,Wolves SC,Dandy Town Hornets,1,2,,,,,,,RSSSF,rsssf:berm02:86,,
-2001-02-0034,2001/02,Fase única,,9,2002-01-06,,Devonshire Colts,St. George's Colts,3,0,,,,,,,RSSSF,rsssf:berm02:87,,
-2001-02-0035,2001/02,Fase única,,10,2002-01-11,,Somerset Trojans,Dandy Town Hornets,0,0,,,,,,,RSSSF,rsssf:berm02:91,,
-2001-02-0036,2001/02,Fase única,,10,2002-01-11,,Wolves SC,PHC Zebras,1,2,,,,,,,RSSSF,rsssf:berm02:92,,
-2001-02-0037,2001/02,Fase única,,10,2002-01-11,,Devonshire Colts,North Village Community Club,0,5,,,,,,,RSSSF,rsssf:berm02:93,,
-2001-02-0038,2001/02,Fase única,,10,2002-01-15,,Devonshire Cougars,St. George's Colts,2,0,,,,,,,RSSSF,rsssf:berm02:95,,
-2001-02-0039,2001/02,Fase única,,11,,,PHC Zebras,Devonshire Cougars,2,2,,,,,,,RSSSF,rsssf:berm02:98,,data entre 26/01/2002 e 27/01/2002 (a página dá só o intervalo)
-2001-02-0040,2001/02,Fase única,,11,,,Dandy Town Hornets,Devonshire Colts,1,1,,,,,,,RSSSF,rsssf:berm02:99,,data entre 26/01/2002 e 27/01/2002 (a página dá só o intervalo)
-2001-02-0041,2001/02,Fase única,,11,,,St. George's Colts,North Village Community Club,1,2,,,,,,,RSSSF,rsssf:berm02:100,,data entre 26/01/2002 e 27/01/2002 (a página dá só o intervalo)
-2001-02-0042,2001/02,Fase única,,11,,,Wolves SC,Somerset Trojans,0,1,,,,,,,RSSSF,rsssf:berm02:101,,data entre 26/01/2002 e 27/01/2002 (a página dá só o intervalo)
-2001-02-0043,2001/02,Fase única,,12,2002-02-01,,Dandy Town Hornets,St. George's Colts,1,1,,,,,,,RSSSF,rsssf:berm02:105,,
-2001-02-0044,2001/02,Fase única,,12,2002-02-02,,North Village Community Club,PHC Zebras,2,0,,,,,,,RSSSF,rsssf:berm02:107,,
-2001-02-0045,2001/02,Fase única,,12,2002-02-02,,Somerset Trojans,Devonshire Cougars,3,3,,,,,,,RSSSF,rsssf:berm02:108,,4-4?
-2001-02-0046,2001/02,Fase única,,12,2002-02-13,,Wolves SC,Devonshire Colts,0,1,,,,,,,RSSSF,rsssf:berm02:110,,
-2001-02-0047,2001/02,Fase única,,13,2002-02-15,,Devonshire Cougars,Devonshire Colts,6,0,,,,,,,RSSSF,rsssf:berm02:114,,
-2001-02-0048,2001/02,Fase única,,13,2002-02-18,,Somerset Trojans,North Village Community Club,1,3,,,,,,,RSSSF,rsssf:berm02:116,,
-2001-02-0049,2001/02,Fase única,,13,2002-02-18,,Wolves SC,St. George's Colts,3,0,,,,,,,RSSSF,rsssf:berm02:117,Feb,
-2001-02-0050,2001/02,Fase única,,13,2002-02-18,,PHC Zebras,Dandy Town Hornets,3,3,,,,,,,RSSSF,rsssf:berm02:119,,
-2001-02-0051,2001/02,Fase única,,14,2002-02-22,,Devonshire Cougars,Dandy Town Hornets,1,3,,,,,,,RSSSF,rsssf:berm02:123,,
-2001-02-0052,2001/02,Fase única,,14,2002-02-24,,Somerset Trojans,Devonshire Colts,4,0,,,,,,,RSSSF,rsssf:berm02:125,,
-2001-02-0053,2001/02,Fase única,,14,2002-02-24,,North Village Community Club,Wolves SC,2,1,,,,,,,RSSSF,rsssf:berm02:126,,
-2001-02-0054,2001/02,Fase única,,14,2002-02-24,,St. George's Colts,PHC Zebras,1,0,,,,,,,RSSSF,rsssf:berm02:127,,
+2001-02-0009,2001/02,Fase única,,3,,,Devonshire Cougars,Wolves SC,,,,,emp,,,,RSSSF,rsssf:berm02:43,,empate sem placar conhecido (a página diz só drw); inferred
+2001-02-0010,2001/02,Fase única,,3,2002-03-04,,Devonshire Colts,PHC Zebras,0,4,,,,,,,RSSSF,rsssf:berm02:45,,
+2001-02-0011,2001/02,Fase única,,3,2002-03-04,,St. George's Colts,Somerset Trojans,1,2,,,,,,,RSSSF,rsssf:berm02:46,,
+2001-02-0012,2001/02,Fase única,,3,2002-03-04,,Dandy Town Hornets,North Village Community Club,2,1,,,,,,,RSSSF,rsssf:berm02:47,,
+2001-02-0013,2001/02,Fase única,,4,,,Devonshire Cougars,PHC Zebras,3,1,,,,,,,RSSSF,rsssf:berm02:50,,data entre 27/10/2001 e 28/10/2001 (a página dá só o intervalo)
+2001-02-0014,2001/02,Fase única,,4,,,North Village Community Club,St. George's Colts,0,1,,,,,,,RSSSF,rsssf:berm02:51,,data entre 27/10/2001 e 28/10/2001 (a página dá só o intervalo)
+2001-02-0015,2001/02,Fase única,,4,,,Somerset Trojans,Wolves SC,0,1,,,,,,,RSSSF,rsssf:berm02:52,,data entre 27/10/2001 e 28/10/2001 (a página dá só o intervalo)
+2001-02-0016,2001/02,Fase única,,4,,,Devonshire Colts,Dandy Town Hornets,2,1,,,,,,,RSSSF,rsssf:berm02:53,,data entre 27/10/2001 e 28/10/2001 (a página dá só o intervalo)
+2001-02-0017,2001/02,Fase única,,5,2001-11-03,,Devonshire Cougars,Somerset Trojans,1,1,,,,,,,RSSSF,rsssf:berm02:57,,
+2001-02-0018,2001/02,Fase única,,5,,,PHC Zebras,North Village Community Club,,,,,wo,,,,RSSSF,rsssf:berm02:59,,vitória do PHC Zebras sem placar conhecido (a página diz só quem venceu)
+2001-02-0019,2001/02,Fase única,,5,,,Devonshire Colts,Wolves SC,2,5,,,,,,,RSSSF,rsssf:berm02:60,,
+2001-02-0020,2001/02,Fase única,,5,,,St. George's Colts,Dandy Town Hornets,,,,,wo,,,,RSSSF,rsssf:berm02:61,,vitória do Dandy Town Hornets sem placar conhecido (a página diz só quem venceu)
+2001-02-0021,2001/02,Fase única,,6,,,Wolves SC,St. George's Colts,2,1,,,,,,,RSSSF,rsssf:berm02:64,,data entre 16/11/2001 e 18/11/2001 (a página dá só o intervalo)
+2001-02-0022,2001/02,Fase única,,6,,,Somerset Trojans,North Village Community Club,3,1,,,,,,,RSSSF,rsssf:berm02:65,,first win for Trojans; data entre 16/11/2001 e 18/11/2001 (a página dá só o intervalo)
+2001-02-0023,2001/02,Fase única,,6,,,Dandy Town Hornets,PHC Zebras,3,2,,,,,,,RSSSF,rsssf:berm02:66,,data entre 16/11/2001 e 18/11/2001 (a página dá só o intervalo)
+2001-02-0024,2001/02,Fase única,,6,,,Devonshire Colts,Devonshire Cougars,2,0,,,,,,,RSSSF,rsssf:berm02:67,,data entre 16/11/2001 e 18/11/2001 (a página dá só o intervalo)
+2001-02-0025,2001/02,Fase única,,7,,,PHC Zebras,St. George's Colts,2,1,,,,,,,RSSSF,rsssf:berm02:70,,data entre 24/11/2001 e 25/11/2001 (a página dá só o intervalo)
+2001-02-0026,2001/02,Fase única,,7,,,Wolves SC,North Village Community Club,2,3,,,,,,,RSSSF,rsssf:berm02:71,,data entre 24/11/2001 e 25/11/2001 (a página dá só o intervalo)
+2001-02-0027,2001/02,Fase única,,7,,,Devonshire Colts,Somerset Trojans,2,1,,,,,,,RSSSF,rsssf:berm02:72,,data entre 24/11/2001 e 25/11/2001 (a página dá só o intervalo)
+2001-02-0028,2001/02,Fase única,,7,,,Dandy Town Hornets,Devonshire Cougars,,,,,wo,,,,RSSSF,rsssf:berm02:73,,vitória do Devonshire Cougars sem placar conhecido (a página diz só quem venceu); data entre 24/11/2001 e 25/11/2001 (a página dá só o intervalo)
+2001-02-0029,2001/02,Fase única,,8,2001-12-09,,North Village Community Club,Dandy Town Hornets,,,,,wo,,,,RSSSF,rsssf:berm02:77,,vitória do Dandy Town Hornets sem placar conhecido (a página diz só quem venceu)
+2001-02-0030,2001/02,Fase única,,8,2001-12-09,,PHC Zebras,Devonshire Colts,,,,,emp,,,,RSSSF,rsssf:berm02:78,,empate sem placar conhecido (a página diz só drw); inferred
+2001-02-0031,2001/02,Fase única,,8,2001-12-09,,St. George's Colts,Somerset Trojans,,,,,wo,,,,RSSSF,rsssf:berm02:79,,vitória do Somerset Trojans sem placar conhecido (a página diz só quem venceu)
+2001-02-0032,2001/02,Fase única,,8,2002-03-04,,Wolves SC,Devonshire Cougars,0,4,,,,,,,RSSSF,rsssf:berm02:81,,
+2001-02-0033,2001/02,Fase única,,9,2002-01-06,,Somerset Trojans,PHC Zebras,3,0,,,,,,,RSSSF,rsssf:berm02:84,,
+2001-02-0034,2001/02,Fase única,,9,2002-01-06,,Devonshire Cougars,North Village Community Club,,,,,wo,,,,RSSSF,rsssf:berm02:85,,vitória do North Village Community Club sem placar conhecido (a página diz só quem venceu)
+2001-02-0035,2001/02,Fase única,,9,2002-01-06,,Wolves SC,Dandy Town Hornets,1,2,,,,,,,RSSSF,rsssf:berm02:86,,
+2001-02-0036,2001/02,Fase única,,9,2002-01-06,,Devonshire Colts,St. George's Colts,3,0,,,,,,,RSSSF,rsssf:berm02:87,,
+2001-02-0037,2001/02,Fase única,,10,2002-01-11,,Somerset Trojans,Dandy Town Hornets,0,0,,,,,,,RSSSF,rsssf:berm02:91,,
+2001-02-0038,2001/02,Fase única,,10,2002-01-11,,Wolves SC,PHC Zebras,1,2,,,,,,,RSSSF,rsssf:berm02:92,,
+2001-02-0039,2001/02,Fase única,,10,2002-01-11,,Devonshire Colts,North Village Community Club,0,5,,,,,,,RSSSF,rsssf:berm02:93,,
+2001-02-0040,2001/02,Fase única,,10,2002-01-15,,Devonshire Cougars,St. George's Colts,2,0,,,,,,,RSSSF,rsssf:berm02:95,,
+2001-02-0041,2001/02,Fase única,,11,,,PHC Zebras,Devonshire Cougars,2,2,,,,,,,RSSSF,rsssf:berm02:98,,data entre 26/01/2002 e 27/01/2002 (a página dá só o intervalo)
+2001-02-0042,2001/02,Fase única,,11,,,Dandy Town Hornets,Devonshire Colts,1,1,,,,,,,RSSSF,rsssf:berm02:99,,data entre 26/01/2002 e 27/01/2002 (a página dá só o intervalo)
+2001-02-0043,2001/02,Fase única,,11,,,St. George's Colts,North Village Community Club,1,2,,,,,,,RSSSF,rsssf:berm02:100,,data entre 26/01/2002 e 27/01/2002 (a página dá só o intervalo)
+2001-02-0044,2001/02,Fase única,,11,,,Wolves SC,Somerset Trojans,0,1,,,,,,,RSSSF,rsssf:berm02:101,,data entre 26/01/2002 e 27/01/2002 (a página dá só o intervalo)
+2001-02-0045,2001/02,Fase única,,12,2002-02-01,,Dandy Town Hornets,St. George's Colts,1,1,,,,,,,RSSSF,rsssf:berm02:105,,
+2001-02-0046,2001/02,Fase única,,12,2002-02-02,,North Village Community Club,PHC Zebras,2,0,,,,,,,RSSSF,rsssf:berm02:107,,
+2001-02-0047,2001/02,Fase única,,12,2002-02-02,,Somerset Trojans,Devonshire Cougars,3,3,,,,,,,RSSSF,rsssf:berm02:108,,4-4?
+2001-02-0048,2001/02,Fase única,,12,2002-02-13,,Wolves SC,Devonshire Colts,0,1,,,,,,,RSSSF,rsssf:berm02:110,,
+2001-02-0049,2001/02,Fase única,,13,2002-02-15,,Devonshire Cougars,Devonshire Colts,6,0,,,,,,,RSSSF,rsssf:berm02:114,,
+2001-02-0050,2001/02,Fase única,,13,2002-02-18,,Somerset Trojans,North Village Community Club,1,3,,,,,,,RSSSF,rsssf:berm02:116,,
+2001-02-0051,2001/02,Fase única,,13,2002-02-18,,Wolves SC,St. George's Colts,3,0,,,,,,,RSSSF,rsssf:berm02:117,,
+2001-02-0052,2001/02,Fase única,,13,,,PHC Zebras,Dandy Town Hornets,3,3,,,,,,,RSSSF,rsssf:berm02:119,,fevereiro de 2002 (a página dá só o mês)
+2001-02-0053,2001/02,Fase única,,14,2002-02-22,,Devonshire Cougars,Dandy Town Hornets,1,3,,,,,,,RSSSF,rsssf:berm02:123,,
+2001-02-0054,2001/02,Fase única,,14,2002-02-24,,Somerset Trojans,Devonshire Colts,4,0,,,,,,,RSSSF,rsssf:berm02:125,,
+2001-02-0055,2001/02,Fase única,,14,2002-02-24,,North Village Community Club,Wolves SC,2,1,,,,,,,RSSSF,rsssf:berm02:126,,
+2001-02-0056,2001/02,Fase única,,14,2002-02-24,,St. George's Colts,PHC Zebras,1,0,,,,,,,RSSSF,rsssf:berm02:127,,
 2002-03-0001,2002/03,Fase única,,1,2002-10-07,,North Village Community Club,Devonshire Colts,0,0,,,,,,,RSSSF,rsssf:berm03:27,,
 2002-03-0002,2002/03,Fase única,,1,2002-10-07,,Somerset Eagles,Devonshire Cougars,1,2,,,,,,,RSSSF,rsssf:berm03:28,,
 2002-03-0003,2002/03,Fase única,,1,2002-10-07,,Somerset Trojans,Boulevard Blazers,1,0,,,,,,,RSSSF,rsssf:berm03:29,,
@@ -501,7 +506,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-04-0013,2003/04,Fase única,,4,2003-11-09,,Hamilton Parish,Boulevard Blazers,1,0,,,,,,,RSSSF,rsssf:berm04:61,,
 2003-04-0014,2003/04,Fase única,,4,2003-11-23,,Dandy Town Hornets,North Village Community Club,2,1,,,,,,,RSSSF,rsssf:berm04:64,,
 2003-04-0015,2003/04,Fase única,,4,2003-11-23,,Somerset Eagles,Devonshire Cougars,0,2,,,,,,,RSSSF,rsssf:berm04:66,,
-2003-04-0016,2003/04,Fase única,,4,2003-11-23,,Southampton Rangers,Devonshire Colts,2,3,,,,,,,RSSSF,rsssf:berm04:68,,
+2003-04-0016,2003/04,Fase única,,4,2003-11-23,,Southampton Rangers,Devonshire Colts,2,3,,,,,,,RSSSF,rsssf:berm04:68,,"gol de pênalti do Shannon Burgess sem o minuto (a página: ""?pen"")"
 2003-04-0017,2003/04,Fase única,,5,2003-11-30,,Boulevard Blazers,Devonshire Cougars,3,1,,,,,,,RSSSF,rsssf:berm04:73,,
 2003-04-0018,2003/04,Fase única,,5,2003-11-30,,Somerset Eagles,Hamilton Parish,2,1,,,,,,,RSSSF,rsssf:berm04:75,,
 2003-04-0019,2003/04,Fase única,,5,2003-11-30,,Southampton Rangers,Dandy Town Hornets,1,2,,,,,,,RSSSF,rsssf:berm04:77,,
@@ -540,8 +545,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-04-0052,2003/04,Fase única,,13,2004-03-23,,Dandy Town Hornets,Hamilton Parish,4,2,,,,,,,RSSSF,rsssf:berm04:170,,
 2003-04-0053,2003/04,Fase única,,13,2004-04-07,,Southampton Rangers,North Village Community Club,1,1,,,,,,,RSSSF,rsssf:berm04:174,,
 2003-04-0054,2003/04,Fase única,,14,2004-03-28,,Devonshire Colts,North Village Community Club,0,0,,,,,,,RSSSF,rsssf:berm04:177,,
-2003-04-0055,2003/04,Fase única,,14,2004-03-28,,Somerset Eagles,Hamilton Parish,8,1,,,,,,,RSSSF,rsssf:berm04:178,,Hamilton walked off in
-2003-04-0056,2003/04,Fase única,,14,2004-03-28,,Devonshire Cougars,Boulevard Blazers,3,2,,,,,,,RSSSF,rsssf:berm04:179,"Mark Smith 62, ?, Heys Wolfe 68; Chae Simmons, Michael Parsons",51' at 8-1; result stood]
+2003-04-0055,2003/04,Fase única,,14,2004-03-28,,Somerset Eagles,Hamilton Parish,8,1,,,,,,,RSSSF,rsssf:berm04:178,,Hamilton walked off in 51' at 8-1; result stood
+2003-04-0056,2003/04,Fase única,,14,2004-03-28,,Devonshire Cougars,Boulevard Blazers,3,2,,,,,,,RSSSF,rsssf:berm04:179,"Mark Smith 62, ?, Heys Wolfe 68; Chae Simmons, Michael Parsons",
 2003-04-0057,2003/04,Fase única,,14,2004-03-28,,Southampton Rangers,Dandy Town Hornets,2,1,,,,,,,RSSSF,rsssf:berm04:181,,
 2004-05-0001,2004/05,Fase única,,1,2004-10-03,,North Village Community Club,Devonshire Cougars,0,3,,,,,,,RSSSF,rsssf:berm05:33,,
 2004-05-0002,2004/05,Fase única,,1,2004-10-03,,Boulevard Blazers,Southampton Rangers,4,1,,,,,,,RSSSF,rsssf:berm05:34,,
@@ -921,79 +926,88 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-11-0006,2010/11,Fase única,,2,2010-10-08,,Devonshire Cougars,St. George's Colts,1,3,,,,,,,RSSSF,rsssf:berm2011:47,,
 2010-11-0007,2010/11,Fase única,,2,2010-10-10,,North Village Community Club,Dandy Town Hornets,1,2,,,,,,,RSSSF,rsssf:berm2011:49,,
 2010-11-0008,2010/11,Fase única,,2,2010-10-10,,PHC Zebras,Devonshire Colts,4,1,,,,,,,RSSSF,rsssf:berm2011:50,,
-2010-11-0009,2010/11,Fase única,,2,2010-10-10,,Somerset Eagles,Boulevard Blazers,0,1,,,,,,,RSSSF,rsssf:berm2011:52,,
-2010-11-0010,2010/11,Fase única,,3,2010-10-16,,Boulevard Blazers,Dandy Town Hornets,1,1,,,,,,,RSSSF,rsssf:berm2011:56,,
-2010-11-0011,2010/11,Fase única,,3,2010-10-17,,North Village Community Club,Southampton Rangers,2,0,,,,,,,RSSSF,rsssf:berm2011:58,,
-2010-11-0012,2010/11,Fase única,,3,2010-10-17,,PHC Zebras,Devonshire Cougars,2,1,,,,,,,RSSSF,rsssf:berm2011:59,,
-2010-11-0013,2010/11,Fase única,,3,2010-12-01,,Somerset Eagles,Devonshire Colts,6,1,,,,,,,RSSSF,rsssf:berm2011:62,,
-2010-11-0014,2010/11,Fase única,,4,2010-10-22,,Devonshire Cougars,St. David's,7,1,,,,,,,RSSSF,rsssf:berm2011:66,,
-2010-11-0015,2010/11,Fase única,,4,2010-10-24,,Southampton Rangers,Boulevard Blazers,0,2,,,,,,,RSSSF,rsssf:berm2011:68,,
-2010-11-0016,2010/11,Fase única,,4,2010-10-24,,St. George's Colts,North Village Community Club,0,1,,,,,,,RSSSF,rsssf:berm2011:69,,
-2010-11-0017,2010/11,Fase única,,4,2010-10-24,,Dandy Town Hornets,Devonshire Colts,1,0,,,,,,,RSSSF,rsssf:berm2011:70,,
-2010-11-0018,2010/11,Fase única,,4,2010-12-08,,Somerset Eagles,PHC Zebras,2,2,,,,,,,RSSSF,rsssf:berm2011:72,,
-2010-11-0019,2010/11,Fase única,,5,2010-10-31,,North Village Community Club,Devonshire Cougars,4,2,,,,,,,RSSSF,rsssf:berm2011:76,,
-2010-11-0020,2010/11,Fase única,,5,2010-10-31,,Southampton Rangers,Devonshire Colts,1,0,,,,,,,RSSSF,rsssf:berm2011:77,,
-2010-11-0021,2010/11,Fase única,,5,2010-10-31,,St. George's Colts,Boulevard Blazers,1,1,,,,,,,RSSSF,rsssf:berm2011:78,,
-2010-11-0022,2010/11,Fase única,,5,2010-10-31,,Dandy Town Hornets,Somerset Eagles,3,3,,,,,,,RSSSF,rsssf:berm2011:79,,
-2010-11-0023,2010/11,Fase única,,5,2010-12-01,,PHC Zebras,St. David's,2,1,,,,,,,RSSSF,rsssf:berm2011:81,,
-2010-11-0024,2010/11,Fase única,,6,2010-11-14,,Boulevard Blazers,North Village Community Club,1,2,,,,,,,RSSSF,rsssf:berm2011:84,,
-2010-11-0025,2010/11,Fase única,,6,2010-11-14,,PHC Zebras,Southampton Rangers,2,0,,,,,,,RSSSF,rsssf:berm2011:85,,
-2010-11-0026,2010/11,Fase única,,6,2010-11-14,,Dandy Town Hornets,St. George's Colts,3,1,,,,,,,RSSSF,rsssf:berm2011:87,,
-2010-11-0027,2010/11,Fase única,,6,2010-11-14,,Somerset Eagles,Devonshire Cougars,1,1,,,,,,,RSSSF,rsssf:berm2011:88,,
-2010-11-0028,2010/11,Fase única,,7,2010-11-18,,St. George's Colts,Devonshire Colts,4,1,,,,,,,RSSSF,rsssf:berm2011:92,,
-2010-11-0029,2010/11,Fase única,,7,2010-11-18,,Devonshire Cougars,Boulevard Blazers,1,1,,,,,,,RSSSF,rsssf:berm2011:93,,
-2010-11-0030,2010/11,Fase única,,7,2010-11-24,,Southampton Rangers,Somerset Eagles,2,1,,,,,,,RSSSF,rsssf:berm2011:95,,
-2010-11-0031,2010/11,Fase única,,7,2010-11-25,,North Village Community Club,St. David's,7,0,,,,,,,RSSSF,rsssf:berm2011:97,,
-2010-11-0032,2010/11,Fase única,,7,2010-11-25,,PHC Zebras,Dandy Town Hornets,2,1,,,,,,,RSSSF,rsssf:berm2011:98,,
-2010-11-0033,2010/11,Fase única,,8,2010-12-05,,Boulevard Blazers,St. David's,2,3,,,,,,,RSSSF,rsssf:berm2011:101,,
-2010-11-0034,2010/11,Fase única,,8,2010-12-05,,North Village Community Club,PHC Zebras,7,1,,,,,,,RSSSF,rsssf:berm2011:102,,
-2010-11-0035,2010/11,Fase única,,8,2010-12-05,,Devonshire Cougars,Devonshire Colts,2,3,,,,,,,RSSSF,rsssf:berm2011:103,,
-2010-11-0036,2010/11,Fase única,,8,2010-12-05,,Southampton Rangers,Dandy Town Hornets,1,3,,,,,,,RSSSF,rsssf:berm2011:104,,
-2010-11-0037,2010/11,Fase única,,8,2010-12-05,,Somerset Eagles,St. George's Colts,2,2,,,,,,,RSSSF,rsssf:berm2011:105,,
-2010-11-0038,2010/11,Fase única,,9,2010-12-12,,North Village Community Club,Devonshire Colts,4,2,,,,,,,RSSSF,rsssf:berm2011:108,,
-2010-11-0039,2010/11,Fase única,,9,2010-12-12,,Devonshire Cougars,Dandy Town Hornets,3,0,,,,,,,RSSSF,rsssf:berm2011:109,,
-2010-11-0040,2010/11,Fase única,,9,2010-12-12,,PHC Zebras,Boulevard Blazers,4,1,,,,,,,RSSSF,rsssf:berm2011:110,,
-2010-11-0041,2010/11,Fase única,,9,2010-12-12,,St. George's Colts,Southampton Rangers,1,0,,,,,,,RSSSF,rsssf:berm2011:112,,
-2010-11-0042,2010/11,Fase única,,10,2011-01-09,,North Village Community Club,Somerset Eagles,3,0,,,,,,,RSSSF,rsssf:berm2011:116,,
-2010-11-0043,2010/11,Fase única,,10,2011-01-09,,Devonshire Colts,Boulevard Blazers,0,3,,,,,,,RSSSF,rsssf:berm2011:117,,
-2010-11-0044,2010/11,Fase única,,10,2011-01-09,,PHC Zebras,St. George's Colts,1,3,,,,,,,RSSSF,rsssf:berm2011:118,,
-2010-11-0045,2010/11,Fase única,,10,2011-01-10,,Devonshire Cougars,Southampton Rangers,3,1,,,,,,,RSSSF,rsssf:berm2011:121,,
-2010-11-0046,2010/11,Fase única,,11,2011-01-16,,Devonshire Colts,PHC Zebras,0,3,,,,,,,RSSSF,rsssf:berm2011:125,,
-2010-11-0047,2010/11,Fase única,,11,2011-01-16,,Southampton Rangers,St. David's,4,0,,,,,,,RSSSF,rsssf:berm2011:126,,
-2010-11-0048,2010/11,Fase única,,11,2011-01-16,,St. George's Colts,Devonshire Cougars,1,1,,,,,,,RSSSF,rsssf:berm2011:127,,
-2010-11-0049,2010/11,Fase única,,11,2011-01-16,,Dandy Town Hornets,North Village Community Club,2,1,,,,,,,RSSSF,rsssf:berm2011:128,,
-2010-11-0050,2010/11,Fase única,,11,2011-01-29,,Boulevard Blazers,Somerset Eagles,2,3,,,,,,,RSSSF,rsssf:berm2011:130,,
-2010-11-0051,2010/11,Fase única,,12,2011-01-21,,Devonshire Cougars,PHC Zebras,3,0,,,,,,,RSSSF,rsssf:berm2011:134,,
-2010-11-0052,2010/11,Fase única,,12,2011-01-23,,Devonshire Colts,Somerset Eagles,0,2,,,,,,,RSSSF,rsssf:berm2011:136,,
-2010-11-0053,2010/11,Fase única,,12,2011-01-23,,Southampton Rangers,North Village Community Club,0,3,,,,,,,RSSSF,rsssf:berm2011:137,,
-2010-11-0054,2010/11,Fase única,,12,2011-01-23,,St. George's Colts,St. David's,4,0,,,,,,,RSSSF,rsssf:berm2011:138,,
-2010-11-0055,2010/11,Fase única,,12,2011-01-23,,Dandy Town Hornets,Boulevard Blazers,2,2,,,,,,,RSSSF,rsssf:berm2011:139,,
-2010-11-0056,2010/11,Fase única,,13,2011-02-05,,Boulevard Blazers,Southampton Rangers,2,1,,,,,,,RSSSF,rsssf:berm2011:143,,
-2010-11-0057,2010/11,Fase única,,13,2011-02-06,,North Village Community Club,St. George's Colts,1,1,,,,,,,RSSSF,rsssf:berm2011:145,,
-2010-11-0058,2010/11,Fase única,,13,2011-02-06,,Devonshire Colts,Dandy Town Hornets,1,3,,,,,,,RSSSF,rsssf:berm2011:146,,
-2010-11-0059,2010/11,Fase única,,13,2011-02-06,,PHC Zebras,Somerset Eagles,2,0,,,,,,,RSSSF,rsssf:berm2011:147,,
-2010-11-0060,2010/11,Fase única,,14,2011-02-13,,Boulevard Blazers,St. George's Colts,2,1,,,,,,,RSSSF,rsssf:berm2011:151,,
-2010-11-0061,2010/11,Fase única,,14,2011-02-13,,Devonshire Cougars,North Village Community Club,0,1,,,,,,,RSSSF,rsssf:berm2011:152,,
-2010-11-0062,2010/11,Fase única,,14,2011-02-13,,Devonshire Colts,Southampton Rangers,0,3,,,,,,,RSSSF,rsssf:berm2011:153,,
-2010-11-0063,2010/11,Fase única,,14,2011-02-13,,Somerset Eagles,Dandy Town Hornets,1,5,,,,,,,RSSSF,rsssf:berm2011:155,,
-2010-11-0064,2010/11,Fase única,,15,2011-02-20,,North Village Community Club,Boulevard Blazers,3,0,,,,,,,RSSSF,rsssf:berm2011:158,,
-2010-11-0065,2010/11,Fase única,,15,2011-02-20,,Devonshire Cougars,Somerset Eagles,3,1,,,,,,,RSSSF,rsssf:berm2011:159,,
-2010-11-0066,2010/11,Fase única,,15,2011-02-20,,Devonshire Colts,St. David's,0,2,,,,,,,RSSSF,rsssf:berm2011:160,,
-2010-11-0067,2010/11,Fase única,,15,2011-02-20,,Southampton Rangers,PHC Zebras,2,3,,,,,,,RSSSF,rsssf:berm2011:161,,
-2010-11-0068,2010/11,Fase única,,15,2011-02-20,,St. George's Colts,Dandy Town Hornets,1,4,,,,,,,RSSSF,rsssf:berm2011:162,,
-2010-11-0069,2010/11,Fase única,,16,2011-03-06,,Boulevard Blazers,Devonshire Cougars,1,2,,,,,,,RSSSF,rsssf:berm2011:165,,
-2010-11-0070,2010/11,Fase única,,16,2011-03-06,,Devonshire Colts,St. George's Colts,1,1,,,,,,,RSSSF,rsssf:berm2011:166,,
-2010-11-0071,2010/11,Fase única,,16,2011-03-06,,Dandy Town Hornets,PHC Zebras,2,0,,,,,,,RSSSF,rsssf:berm2011:168,,
-2010-11-0072,2010/11,Fase única,,16,2011-03-06,,Somerset Eagles,Southampton Rangers,1,3,,,,,,,RSSSF,rsssf:berm2011:169,,
-2010-11-0073,2010/11,Fase única,,17,2011-03-13,,Devonshire Cougars,Devonshire Colts,5,0,,,,,,,RSSSF,rsssf:berm2011:172,,
-2010-11-0074,2010/11,Fase única,,17,2011-03-13,,PHC Zebras,North Village Community Club,2,1,,,,,,,RSSSF,rsssf:berm2011:173,,
-2010-11-0075,2010/11,Fase única,,17,2011-03-13,,St. George's Colts,Somerset Eagles,3,0,,,,,,,RSSSF,rsssf:berm2011:175,,
-2010-11-0076,2010/11,Fase única,,17,2011-03-13,,Dandy Town Hornets,Southampton Rangers,1,4,,,,,,,RSSSF,rsssf:berm2011:176,,
-2010-11-0077,2010/11,Fase única,,18,2011-03-27,,Boulevard Blazers,PHC Zebras,0,4,,,,,,,RSSSF,rsssf:berm2011:179,,
-2010-11-0078,2010/11,Fase única,,18,2011-03-27,,Devonshire Colts,North Village Community Club,0,0,,,,,,,RSSSF,rsssf:berm2011:180,,
-2010-11-0079,2010/11,Fase única,,18,2011-03-27,,Southampton Rangers,St. George's Colts,1,0,,,,,,,RSSSF,rsssf:berm2011:181,,
-2010-11-0080,2010/11,Fase única,,18,2011-03-27,,Dandy Town Hornets,Devonshire Cougars,0,3,,,,,,,RSSSF,rsssf:berm2011:182,,
-2010-11-0081,2010/11,Fase única,,18,2011-03-27,,Somerset Eagles,St. David's,3,1,,,,,,,RSSSF,rsssf:berm2011:183,,
+2010-11-0009,2010/11,Fase única,,2,2010-10-10,,St. David's,Southampton Rangers,2,0,,,,,,,RSSSF,rsssf:berm2011:51,,
+2010-11-0010,2010/11,Fase única,,2,2010-10-10,,Somerset Eagles,Boulevard Blazers,0,1,,,,,,,RSSSF,rsssf:berm2011:52,,
+2010-11-0011,2010/11,Fase única,,3,2010-10-16,,Boulevard Blazers,Dandy Town Hornets,1,1,,,,,,,RSSSF,rsssf:berm2011:56,,
+2010-11-0012,2010/11,Fase única,,3,2010-10-17,,North Village Community Club,Southampton Rangers,2,0,,,,,,,RSSSF,rsssf:berm2011:58,,
+2010-11-0013,2010/11,Fase única,,3,2010-10-17,,PHC Zebras,Devonshire Cougars,2,1,,,,,,,RSSSF,rsssf:berm2011:59,,
+2010-11-0014,2010/11,Fase única,,3,2010-10-17,,St. David's,St. George's Colts,0,3,,,,,,,RSSSF,rsssf:berm2011:60,,
+2010-11-0015,2010/11,Fase única,,3,2010-12-01,,Somerset Eagles,Devonshire Colts,6,1,,,,,,,RSSSF,rsssf:berm2011:62,,
+2010-11-0016,2010/11,Fase única,,4,2010-10-22,,Devonshire Cougars,St. David's,7,1,,,,,,,RSSSF,rsssf:berm2011:66,,
+2010-11-0017,2010/11,Fase única,,4,2010-10-24,,Southampton Rangers,Boulevard Blazers,0,2,,,,,,,RSSSF,rsssf:berm2011:68,,
+2010-11-0018,2010/11,Fase única,,4,2010-10-24,,St. George's Colts,North Village Community Club,0,1,,,,,,,RSSSF,rsssf:berm2011:69,,
+2010-11-0019,2010/11,Fase única,,4,2010-10-24,,Dandy Town Hornets,Devonshire Colts,1,0,,,,,,,RSSSF,rsssf:berm2011:70,,
+2010-11-0020,2010/11,Fase única,,4,2010-12-08,,Somerset Eagles,PHC Zebras,2,2,,,,,,,RSSSF,rsssf:berm2011:72,,
+2010-11-0021,2010/11,Fase única,,5,2010-10-31,,North Village Community Club,Devonshire Cougars,4,2,,,,,,,RSSSF,rsssf:berm2011:76,,
+2010-11-0022,2010/11,Fase única,,5,2010-10-31,,Southampton Rangers,Devonshire Colts,1,0,,,,,,,RSSSF,rsssf:berm2011:77,,
+2010-11-0023,2010/11,Fase única,,5,2010-10-31,,St. George's Colts,Boulevard Blazers,1,1,,,,,,,RSSSF,rsssf:berm2011:78,,
+2010-11-0024,2010/11,Fase única,,5,2010-10-31,,Dandy Town Hornets,Somerset Eagles,3,3,,,,,,,RSSSF,rsssf:berm2011:79,,
+2010-11-0025,2010/11,Fase única,,5,2010-12-01,,PHC Zebras,St. David's,2,1,,,,,,,RSSSF,rsssf:berm2011:81,,
+2010-11-0026,2010/11,Fase única,,6,2010-11-14,,Boulevard Blazers,North Village Community Club,1,2,,,,,,,RSSSF,rsssf:berm2011:84,,
+2010-11-0027,2010/11,Fase única,,6,2010-11-14,,PHC Zebras,Southampton Rangers,2,0,,,,,,,RSSSF,rsssf:berm2011:85,,
+2010-11-0028,2010/11,Fase única,,6,2010-11-14,,St. David's,Devonshire Colts,2,1,,,,,,,RSSSF,rsssf:berm2011:86,,
+2010-11-0029,2010/11,Fase única,,6,2010-11-14,,Dandy Town Hornets,St. George's Colts,3,1,,,,,,,RSSSF,rsssf:berm2011:87,,
+2010-11-0030,2010/11,Fase única,,6,2010-11-14,,Somerset Eagles,Devonshire Cougars,1,1,,,,,,,RSSSF,rsssf:berm2011:88,,
+2010-11-0031,2010/11,Fase única,,7,2010-11-18,,St. George's Colts,Devonshire Colts,4,1,,,,,,,RSSSF,rsssf:berm2011:92,,
+2010-11-0032,2010/11,Fase única,,7,2010-11-18,,Devonshire Cougars,Boulevard Blazers,1,1,,,,,,,RSSSF,rsssf:berm2011:93,,
+2010-11-0033,2010/11,Fase única,,7,2010-11-24,,Southampton Rangers,Somerset Eagles,2,1,,,,,,,RSSSF,rsssf:berm2011:95,,
+2010-11-0034,2010/11,Fase única,,7,2010-11-25,,North Village Community Club,St. David's,7,0,,,,,,,RSSSF,rsssf:berm2011:97,,
+2010-11-0035,2010/11,Fase única,,7,2010-11-25,,PHC Zebras,Dandy Town Hornets,2,1,,,,,,,RSSSF,rsssf:berm2011:98,,
+2010-11-0036,2010/11,Fase única,,8,2010-12-05,,Boulevard Blazers,St. David's,2,3,,,,,,,RSSSF,rsssf:berm2011:101,,
+2010-11-0037,2010/11,Fase única,,8,2010-12-05,,North Village Community Club,PHC Zebras,7,1,,,,,,,RSSSF,rsssf:berm2011:102,,
+2010-11-0038,2010/11,Fase única,,8,2010-12-05,,Devonshire Cougars,Devonshire Colts,2,3,,,,,,,RSSSF,rsssf:berm2011:103,,
+2010-11-0039,2010/11,Fase única,,8,2010-12-05,,Southampton Rangers,Dandy Town Hornets,1,3,,,,,,,RSSSF,rsssf:berm2011:104,,
+2010-11-0040,2010/11,Fase única,,8,2010-12-05,,Somerset Eagles,St. George's Colts,2,2,,,,,,,RSSSF,rsssf:berm2011:105,,
+2010-11-0041,2010/11,Fase única,,9,2010-12-12,,North Village Community Club,Devonshire Colts,4,2,,,,,,,RSSSF,rsssf:berm2011:108,,
+2010-11-0042,2010/11,Fase única,,9,2010-12-12,,Devonshire Cougars,Dandy Town Hornets,3,0,,,,,,,RSSSF,rsssf:berm2011:109,,
+2010-11-0043,2010/11,Fase única,,9,2010-12-12,,PHC Zebras,Boulevard Blazers,4,1,,,,,,,RSSSF,rsssf:berm2011:110,,
+2010-11-0044,2010/11,Fase única,,9,2010-12-12,,St. David's,Somerset Eagles,2,1,,,,,,,RSSSF,rsssf:berm2011:111,,
+2010-11-0045,2010/11,Fase única,,9,2010-12-12,,St. George's Colts,Southampton Rangers,1,0,,,,,,,RSSSF,rsssf:berm2011:112,,
+2010-11-0046,2010/11,Fase única,,10,2011-01-09,,North Village Community Club,Somerset Eagles,3,0,,,,,,,RSSSF,rsssf:berm2011:116,,
+2010-11-0047,2010/11,Fase única,,10,2011-01-09,,Devonshire Colts,Boulevard Blazers,0,3,,,,,,,RSSSF,rsssf:berm2011:117,,
+2010-11-0048,2010/11,Fase única,,10,2011-01-09,,PHC Zebras,St. George's Colts,1,3,,,,,,,RSSSF,rsssf:berm2011:118,,
+2010-11-0049,2010/11,Fase única,,10,2011-01-09,,St. David's,Dandy Town Hornets,1,2,,,,,,,RSSSF,rsssf:berm2011:119,,
+2010-11-0050,2010/11,Fase única,,10,2011-01-10,,Devonshire Cougars,Southampton Rangers,3,1,,,,,,,RSSSF,rsssf:berm2011:121,,
+2010-11-0051,2010/11,Fase única,,11,2011-01-16,,Devonshire Colts,PHC Zebras,0,3,,,,,,,RSSSF,rsssf:berm2011:125,,
+2010-11-0052,2010/11,Fase única,,11,2011-01-16,,Southampton Rangers,St. David's,4,0,,,,,,,RSSSF,rsssf:berm2011:126,,
+2010-11-0053,2010/11,Fase única,,11,2011-01-16,,St. George's Colts,Devonshire Cougars,1,1,,,,,,,RSSSF,rsssf:berm2011:127,,
+2010-11-0054,2010/11,Fase única,,11,2011-01-16,,Dandy Town Hornets,North Village Community Club,2,1,,,,,,,RSSSF,rsssf:berm2011:128,,
+2010-11-0055,2010/11,Fase única,,11,2011-01-29,,Boulevard Blazers,Somerset Eagles,2,3,,,,,,,RSSSF,rsssf:berm2011:130,,
+2010-11-0056,2010/11,Fase única,,12,2011-01-21,,Devonshire Cougars,PHC Zebras,3,0,,,,,,,RSSSF,rsssf:berm2011:134,,
+2010-11-0057,2010/11,Fase única,,12,2011-01-23,,Devonshire Colts,Somerset Eagles,0,2,,,,,,,RSSSF,rsssf:berm2011:136,,
+2010-11-0058,2010/11,Fase única,,12,2011-01-23,,Southampton Rangers,North Village Community Club,0,3,,,,,,,RSSSF,rsssf:berm2011:137,,
+2010-11-0059,2010/11,Fase única,,12,2011-01-23,,St. George's Colts,St. David's,4,0,,,,,,,RSSSF,rsssf:berm2011:138,,
+2010-11-0060,2010/11,Fase única,,12,2011-01-23,,Dandy Town Hornets,Boulevard Blazers,2,2,,,,,,,RSSSF,rsssf:berm2011:139,,
+2010-11-0061,2010/11,Fase única,,13,2011-02-05,,Boulevard Blazers,Southampton Rangers,2,1,,,,,,,RSSSF,rsssf:berm2011:143,,
+2010-11-0062,2010/11,Fase única,,13,2011-02-06,,North Village Community Club,St. George's Colts,1,1,,,,,,,RSSSF,rsssf:berm2011:145,,
+2010-11-0063,2010/11,Fase única,,13,2011-02-06,,Devonshire Colts,Dandy Town Hornets,1,3,,,,,,,RSSSF,rsssf:berm2011:146,,
+2010-11-0064,2010/11,Fase única,,13,2011-02-06,,PHC Zebras,Somerset Eagles,2,0,,,,,,,RSSSF,rsssf:berm2011:147,,
+2010-11-0065,2010/11,Fase única,,13,2011-02-06,,St. David's,Devonshire Cougars,2,4,,,,,,,RSSSF,rsssf:berm2011:148,,
+2010-11-0066,2010/11,Fase única,,14,2011-02-13,,Boulevard Blazers,St. George's Colts,2,1,,,,,,,RSSSF,rsssf:berm2011:151,,
+2010-11-0067,2010/11,Fase única,,14,2011-02-13,,Devonshire Cougars,North Village Community Club,0,1,,,,,,,RSSSF,rsssf:berm2011:152,,
+2010-11-0068,2010/11,Fase única,,14,2011-02-13,,Devonshire Colts,Southampton Rangers,0,3,,,,,,,RSSSF,rsssf:berm2011:153,,
+2010-11-0069,2010/11,Fase única,,14,2011-02-13,,St. David's,PHC Zebras,0,2,,,,,,,RSSSF,rsssf:berm2011:154,,
+2010-11-0070,2010/11,Fase única,,14,2011-02-13,,Somerset Eagles,Dandy Town Hornets,1,5,,,,,,,RSSSF,rsssf:berm2011:155,,
+2010-11-0071,2010/11,Fase única,,15,2011-02-20,,North Village Community Club,Boulevard Blazers,3,0,,,,,,,RSSSF,rsssf:berm2011:158,,
+2010-11-0072,2010/11,Fase única,,15,2011-02-20,,Devonshire Cougars,Somerset Eagles,3,1,,,,,,,RSSSF,rsssf:berm2011:159,,
+2010-11-0073,2010/11,Fase única,,15,2011-02-20,,Devonshire Colts,St. David's,0,2,,,,,,,RSSSF,rsssf:berm2011:160,,
+2010-11-0074,2010/11,Fase única,,15,2011-02-20,,Southampton Rangers,PHC Zebras,2,3,,,,,,,RSSSF,rsssf:berm2011:161,,
+2010-11-0075,2010/11,Fase única,,15,2011-02-20,,St. George's Colts,Dandy Town Hornets,1,4,,,,,,,RSSSF,rsssf:berm2011:162,,
+2010-11-0076,2010/11,Fase única,,16,2011-03-06,,Boulevard Blazers,Devonshire Cougars,1,2,,,,,,,RSSSF,rsssf:berm2011:165,,
+2010-11-0077,2010/11,Fase única,,16,2011-03-06,,Devonshire Colts,St. George's Colts,1,1,,,,,,,RSSSF,rsssf:berm2011:166,,
+2010-11-0078,2010/11,Fase única,,16,2011-03-06,,St. David's,North Village Community Club,1,3,,,,,,,RSSSF,rsssf:berm2011:167,,
+2010-11-0079,2010/11,Fase única,,16,2011-03-06,,Dandy Town Hornets,PHC Zebras,2,0,,,,,,,RSSSF,rsssf:berm2011:168,,
+2010-11-0080,2010/11,Fase única,,16,2011-03-06,,Somerset Eagles,Southampton Rangers,1,3,,,,,,,RSSSF,rsssf:berm2011:169,,
+2010-11-0081,2010/11,Fase única,,17,2011-03-13,,Devonshire Cougars,Devonshire Colts,5,0,,,,,,,RSSSF,rsssf:berm2011:172,,
+2010-11-0082,2010/11,Fase única,,17,2011-03-13,,PHC Zebras,North Village Community Club,2,1,,,,,,,RSSSF,rsssf:berm2011:173,,
+2010-11-0083,2010/11,Fase única,,17,2011-03-13,,St. David's,Boulevard Blazers,5,1,,,,,,,RSSSF,rsssf:berm2011:174,,
+2010-11-0084,2010/11,Fase única,,17,2011-03-13,,St. George's Colts,Somerset Eagles,3,0,,,,,,,RSSSF,rsssf:berm2011:175,,
+2010-11-0085,2010/11,Fase única,,17,2011-03-13,,Dandy Town Hornets,Southampton Rangers,1,4,,,,,,,RSSSF,rsssf:berm2011:176,,
+2010-11-0086,2010/11,Fase única,,18,2011-03-27,,Boulevard Blazers,PHC Zebras,0,4,,,,,,,RSSSF,rsssf:berm2011:179,,
+2010-11-0087,2010/11,Fase única,,18,2011-03-27,,Devonshire Colts,North Village Community Club,0,0,,,,,,,RSSSF,rsssf:berm2011:180,,
+2010-11-0088,2010/11,Fase única,,18,2011-03-27,,Southampton Rangers,St. George's Colts,1,0,,,,,,,RSSSF,rsssf:berm2011:181,,
+2010-11-0089,2010/11,Fase única,,18,2011-03-27,,Dandy Town Hornets,Devonshire Cougars,0,3,,,,,,,RSSSF,rsssf:berm2011:182,,
+2010-11-0090,2010/11,Fase única,,18,2011-03-27,,Somerset Eagles,St. David's,3,1,,,,,,,RSSSF,rsssf:berm2011:183,,
 2011-12-0001,2011/12,Fase única,,1,2011-09-24,,Robin Hood FC,St. David's,2,0,,,,,,,RSSSF,rsssf:berm2012:38,,
 2011-12-0002,2011/12,Fase única,,1,2011-09-25,,North Village Community Club,Devonshire Cougars,2,0,,,,,,,RSSSF,rsssf:berm2012:41,,
 2011-12-0003,2011/12,Fase única,,1,2011-09-25,,PHC Zebras,Somerset Trojans,3,0,,,,,,,RSSSF,rsssf:berm2012:43,,
@@ -1234,19 +1248,19 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-14-0058,2013/14,Fase única,,12,2014-01-26,,PHC Zebras,Flanagan's Onions,2,2,,,,,,,RSSSF,rsssf:berm2014:142,,
 2013-14-0059,2013/14,Fase única,,12,2014-01-26,,St. David's,Devonshire Cougars,0,2,,,,,,,RSSSF,rsssf:berm2014:143,,
 2013-14-0060,2013/14,Fase única,,12,2014-01-26,,Hamilton Parish,Dandy Town Hornets,2,1,,,,,,,RSSSF,rsssf:berm2014:144,,
-2013-14-0061,2013/14,Fase única,,31,2014-01-31,,Devonshire Cougars,Somerset Trojans,1,1,,,,,,,RSSSF,rsssf:berm2014:148,,
-2013-14-0062,2013/14,Fase única,,31,2014-02-01,,Flanagan's Onions,Hamilton Parish,1,0,,,,,,,RSSSF,rsssf:berm2014:150,,
-2013-14-0063,2013/14,Fase única,,31,2014-02-02,,North Village Community Club,St. David's,2,0,,,,,,,RSSSF,rsssf:berm2014:152,,
-2013-14-0064,2013/14,Fase única,,31,2014-02-02,,Southampton Rangers,PHC Zebras,1,2,,,,,,,RSSSF,rsssf:berm2014:153,,
-2013-14-0065,2013/14,Fase única,,31,2014-02-02,,Dandy Town Hornets,Wolves SC,3,1,,,,,,,RSSSF,rsssf:berm2014:154,,
+2013-14-0061,2013/14,Fase única,,13,2014-01-31,,Devonshire Cougars,Somerset Trojans,1,1,,,,,,,RSSSF,rsssf:berm2014:148,,
+2013-14-0062,2013/14,Fase única,,13,2014-02-01,,Flanagan's Onions,Hamilton Parish,1,0,,,,,,,RSSSF,rsssf:berm2014:150,,
+2013-14-0063,2013/14,Fase única,,13,2014-02-02,,North Village Community Club,St. David's,2,0,,,,,,,RSSSF,rsssf:berm2014:152,,
+2013-14-0064,2013/14,Fase única,,13,2014-02-02,,Southampton Rangers,PHC Zebras,1,2,,,,,,,RSSSF,rsssf:berm2014:153,,
+2013-14-0065,2013/14,Fase única,,13,2014-02-02,,Dandy Town Hornets,Wolves SC,3,1,,,,,,,RSSSF,rsssf:berm2014:154,,
 2013-14-0066,2013/14,Fase única,,14,2014-02-15,,Flanagan's Onions,Wolves SC,5,2,,,,,,,RSSSF,rsssf:berm2014:158,,
 2013-14-0067,2013/14,Fase única,,14,2014-02-16,,Hamilton Parish,Southampton Rangers,3,1,,,,,,,RSSSF,rsssf:berm2014:160,,
 2013-14-0068,2013/14,Fase única,,14,2014-02-16,,Dandy Town Hornets,Somerset Trojans,1,2,,,,,,,RSSSF,rsssf:berm2014:161,,
 2013-14-0069,2013/14,Fase única,,14,2014-02-16,,PHC Zebras,St. David's,5,0,,,,,,,RSSSF,rsssf:berm2014:162,,
 2013-14-0070,2013/14,Fase única,,14,2014-02-17,,Devonshire Cougars,North Village Community Club,1,1,,,,,,,RSSSF,rsssf:berm2014:164,,
 2013-14-0071,2013/14,Fase única,,15,2014-02-22,,Somerset Trojans,North Village Community Club,0,1,,,,,,,RSSSF,rsssf:berm2014:168,,
-2013-14-0072,2013/14,Fase única,,15,2014-02-23,,Wolves SC,Southampton Rangers,2,2,,,,,,,RSSSF,rsssf:berm2014:170,,abandoned at 2-2 in 81' due to
-2013-14-0073,2013/14,Fase única,,15,2014-02-23,,PHC Zebras,Devonshire Cougars,2,2,,,,,,,RSSSF,rsssf:berm2014:171,,unplayable pitch; result stood]
+2013-14-0072,2013/14,Fase única,,15,2014-02-23,,Wolves SC,Southampton Rangers,2,2,,,,,,,RSSSF,rsssf:berm2014:170,,abandoned at 2-2 in 81' due to unplayable pitch; result stood
+2013-14-0073,2013/14,Fase única,,15,2014-02-23,,PHC Zebras,Devonshire Cougars,2,2,,,,,,,RSSSF,rsssf:berm2014:171,,
 2013-14-0074,2013/14,Fase única,,15,2014-02-23,,St. David's,Hamilton Parish,1,4,,,,,,,RSSSF,rsssf:berm2014:172,,
 2013-14-0075,2013/14,Fase única,,15,2014-02-23,,Flanagan's Onions,Dandy Town Hornets,1,3,,,,,,,RSSSF,rsssf:berm2014:173,,
 2013-14-0076,2013/14,Fase única,,16,2014-03-02,,Wolves SC,St. David's,1,2,,,,,,,RSSSF,rsssf:berm2014:177,,
@@ -1259,11 +1273,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-14-0083,2013/14,Fase única,,17,2014-03-09,,St. David's,Dandy Town Hornets,1,2,,,,,,,RSSSF,rsssf:berm2014:190,,
 2013-14-0084,2013/14,Fase única,,17,2014-03-09,,Southampton Rangers,Flanagan's Onions,1,2,,,,,,,RSSSF,rsssf:berm2014:191,,
 2013-14-0085,2013/14,Fase única,,17,2014-03-09,,North Village Community Club,Hamilton Parish,6,0,,,,,,,RSSSF,rsssf:berm2014:192,,
-2013-14-0086,2013/14,Fase única,,17,2014-03-30,,St. David's,Flanagan's Onions,2,0,,,,,,,RSSSF,rsssf:berm2014:195,,
-2013-14-0087,2013/14,Fase única,,17,2014-03-30,,Dandy Town Hornets,Devonshire Cougars,7,2,,,,,,,RSSSF,rsssf:berm2014:196,,
-2013-14-0088,2013/14,Fase única,,17,2014-03-30,,Wolves SC,North Village Community Club,2,1,,,,,,,RSSSF,rsssf:berm2014:197,,
-2013-14-0089,2013/14,Fase única,,17,2014-03-30,,Southampton Rangers,Somerset Trojans,3,2,,,,,,,RSSSF,rsssf:berm2014:198,,
-2013-14-0090,2013/14,Fase única,,17,2014-03-30,,Hamilton Parish,PHC Zebras,4,2,,,,,,,RSSSF,rsssf:berm2014:199,,
+2013-14-0086,2013/14,Fase única,,18,2014-03-30,,St. David's,Flanagan's Onions,2,0,,,,,,,RSSSF,rsssf:berm2014:195,,
+2013-14-0087,2013/14,Fase única,,18,2014-03-30,,Dandy Town Hornets,Devonshire Cougars,7,2,,,,,,,RSSSF,rsssf:berm2014:196,,
+2013-14-0088,2013/14,Fase única,,18,2014-03-30,,Wolves SC,North Village Community Club,2,1,,,,,,,RSSSF,rsssf:berm2014:197,,
+2013-14-0089,2013/14,Fase única,,18,2014-03-30,,Southampton Rangers,Somerset Trojans,3,2,,,,,,,RSSSF,rsssf:berm2014:198,,
+2013-14-0090,2013/14,Fase única,,18,2014-03-30,,Hamilton Parish,PHC Zebras,4,2,,,,,,,RSSSF,rsssf:berm2014:199,,
 2014-15-0001,2014/15,Fase única,,1,2014-09-19,,Devonshire Cougars,Flanagan's Onions,3,1,,,,,,,RSSSF,rsssf:berm2015:38,,
 2014-15-0002,2014/15,Fase única,,1,2014-09-20,,Robin Hood FC,Somerset Trojans,1,1,,,,,,,RSSSF,rsssf:berm2015:40,,
 2014-15-0003,2014/15,Fase única,,1,2014-09-21,,North Village Community Club,Hamilton Parish,2,0,,,,,,,RSSSF,rsssf:berm2015:42,,
@@ -1280,7 +1294,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2014-15-0014,2014/15,Fase única,,3,2014-10-05,,Hamilton Parish,Flanagan's Onions,3,2,,,,,,,RSSSF,rsssf:berm2015:63,,
 2014-15-0015,2014/15,Fase única,,3,2014-10-05,,Dandy Town Hornets,Somerset Trojans,2,3,,,,,,,RSSSF,rsssf:berm2015:64,,
 2014-15-0016,2014/15,Fase única,,4,2014-10-10,,Devonshire Cougars,St. George's Colts,2,1,,,,,,,RSSSF,rsssf:berm2015:68,,
-2014-15-0017,2014/15,Fase única,,4,2014-10-11,,Flanagan's Onions,Somerset Trojans,,,,,abd,,,,RSSSF,rsssf:berm2015:70,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 at half-time
+2014-15-0017,2014/15,Fase única,,4,2014-10-11,,Flanagan's Onions,Somerset Trojans,,,,,abd,,,,RSSSF,rsssf:berm2015:70,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 at half-time due to unplayable pitch
 2014-15-0018,2014/15,Fase única,,4,2014-12-06,,Flanagan's Onions,Somerset Trojans,2,0,,,,,,,RSSSF,rsssf:berm2015:72,,replay; jogo repetido (o primeiro foi suspenso)
 2014-15-0019,2014/15,Fase única,,4,2014-12-07,,Dandy Town Hornets,North Village Community Club,1,2,,,,,,,RSSSF,rsssf:berm2015:74,,
 2014-15-0020,2014/15,Fase única,,4,2014-12-07,,PHC Zebras,Robin Hood FC,4,2,,,,,,,RSSSF,rsssf:berm2015:75,,
@@ -1520,7 +1534,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-17-0073,2016/17,Fase única,,15,2017-02-26,,Flanagan's Onions,Somerset Eagles,1,1,,,,,,,RSSSF,rsssf:berm2017:185,,
 2016-17-0074,2016/17,Fase única,,15,2017-02-26,,Devonshire Cougars,Devonshire Colts,2,1,,,,,,,RSSSF,rsssf:berm2017:186,,
 2016-17-0075,2016/17,Fase única,,15,2017-03-08,,Dandy Town Hornets,North Village Community Club,3,2,,,,,,,RSSSF,rsssf:berm2017:188,,
-2016-17-0076,2016/17,Fase única,,16,2017-03-04,,Somerset Trojans,Robin Hood FC,0,3,,,,,,,RSSSF,rsssf:berm2017:192,,abandoned at 0-3 in 88' due to fighting;
+2016-17-0076,2016/17,Fase única,,16,2017-03-04,,Somerset Trojans,Robin Hood FC,0,3,,,,,,,RSSSF,rsssf:berm2017:192,,abandoned at 0-3 in 88' due to fighting; result stood
 2016-17-0077,2016/17,Fase única,,16,2017-03-05,,Boulevard Blazers,Flanagan's Onions,1,3,,,,,,,RSSSF,rsssf:berm2017:194,,
 2016-17-0078,2016/17,Fase única,,16,2017-03-05,,Somerset Eagles,PHC Zebras,1,2,,,,,,,RSSSF,rsssf:berm2017:195,,
 2016-17-0079,2016/17,Fase única,,16,2017-03-05,,North Village Community Club,Devonshire Cougars,1,0,,,,,,,RSSSF,rsssf:berm2017:196,,
@@ -1717,8 +1731,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-19-0090,2018/19,Fase única,,18,2019-04-07,,North Village Community Club,Boulevard Blazers,2,4,,,,,,,RSSSF,rsssf:berm2019:218,,
 2019-20-0001,2019/20,Fase única,,1,2019-09-22,,PHC Zebras,Somerset Trojans,3,2,,,,,,,RSSSF,rsssf:berm2020:41,,
 2019-20-0002,2019/20,Fase única,,1,2019-09-22,,Devonshire Cougars,Boulevard Blazers,2,0,,,,,,,RSSSF,rsssf:berm2020:42,,
-2019-20-0003,2019/20,Fase única,,1,2019-09-22,,Southampton Rangers,X'roads Warriors,0,3,,,awd,,,,RSSSF,rsssf:berm2020:43,,"decidido fora de campo; awarded 0-3; originally 5-0,"
-2019-20-0004,2019/20,Fase única,,1,2019-09-22,,Somerset Eagles,Dandy Town Hornets,1,0,,,,,,,RSSSF,rsssf:berm2020:44,,Rangers fielded ineligible
+2019-20-0003,2019/20,Fase única,,1,2019-09-22,,Southampton Rangers,X'roads Warriors,0,3,,,awd,,,,RSSSF,rsssf:berm2020:43,,"decidido fora de campo; awarded 0-3; originally 5-0, Rangers fielded ineligible player (Kieshon Wilson)"
+2019-20-0004,2019/20,Fase única,,1,2019-09-22,,Somerset Eagles,Dandy Town Hornets,1,0,,,,,,,RSSSF,rsssf:berm2020:44,,
 2019-20-0005,2019/20,Fase única,,1,2019-12-11,,Robin Hood FC,North Village Community Club,2,1,,,,,,,RSSSF,rsssf:berm2020:46,,
 2019-20-0006,2019/20,Fase única,,2,2019-09-28,,Boulevard Blazers,PHC Zebras,0,2,,,,,,,RSSSF,rsssf:berm2020:50,,
 2019-20-0007,2019/20,Fase única,,2,2019-09-29,,Southampton Rangers,Devonshire Cougars,2,3,,,,,,,RSSSF,rsssf:berm2020:52,,
@@ -1791,20 +1805,20 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2019-20-0074,2019/20,Fase única,,15,2020-02-23,,Dandy Town Hornets,Devonshire Cougars,5,2,,,,,,,RSSSF,rsssf:berm2020:174,,
 2019-20-0075,2019/20,Fase única,,15,2020-02-23,,Boulevard Blazers,Somerset Eagles,1,1,,,,,,,RSSSF,rsssf:berm2020:175,,
 2019-20-0076,2019/20,Fase única,,16,2020-02-29,,PHC Zebras,Dandy Town Hornets,1,3,,,,,,,RSSSF,rsssf:berm2020:179,,
-2019-20-0077,2019/20,Fase única,,16,2020-03-01,,Somerset Trojans,Southampton Rangers,3,0,,,awd,,,,RSSSF,rsssf:berm2020:181,,decidido fora de campo; awarded 3-0; abandoned at 0-1 in 67'
-2019-20-0078,2019/20,Fase única,,16,2020-03-01,,North Village Community Club,Somerset Eagles,2,1,,,,,,,RSSSF,rsssf:berm2020:182,,due to fighting among Southampton
-2019-20-0079,2019/20,Fase única,,16,2020-03-01,,Devonshire Cougars,Robin Hood FC,3,1,,,,,,,RSSSF,rsssf:berm2020:183,,Rangers players]
+2019-20-0077,2019/20,Fase única,,16,2020-03-01,,Somerset Trojans,Southampton Rangers,3,0,,,awd,,,,RSSSF,rsssf:berm2020:181,,decidido fora de campo; awarded 3-0; abandoned at 0-1 in 67' due to fighting among Southampton Rangers players
+2019-20-0078,2019/20,Fase única,,16,2020-03-01,,North Village Community Club,Somerset Eagles,2,1,,,,,,,RSSSF,rsssf:berm2020:182,,
+2019-20-0079,2019/20,Fase única,,16,2020-03-01,,Devonshire Cougars,Robin Hood FC,3,1,,,,,,,RSSSF,rsssf:berm2020:183,,
 2019-20-0080,2019/20,Fase única,,16,2020-03-01,,X'roads Warriors,Boulevard Blazers,10,1,,,,,,,RSSSF,rsssf:berm2020:184,,
 2019-20-0081,2019/20,Fase única,,17,2020-03-14,,Robin Hood FC,PHC Zebras,1,2,,,,,,,RSSSF,rsssf:berm2020:188,,
 2019-20-0082,2019/20,Fase única,,17,2020-03-15,,Southampton Rangers,North Village Community Club,4,0,,,,,,,RSSSF,rsssf:berm2020:190,,
 2019-20-0083,2019/20,Fase única,,17,2020-03-15,,Boulevard Blazers,Dandy Town Hornets,0,3,,,,,,,RSSSF,rsssf:berm2020:191,,
 2019-20-0084,2019/20,Fase única,,17,2020-03-15,,Somerset Eagles,Devonshire Cougars,2,1,,,,,,,RSSSF,rsssf:berm2020:192,,
 2019-20-0085,2019/20,Fase única,,17,2020-03-15,,X'roads Warriors,Somerset Trojans,0,1,,,,,,,RSSSF,rsssf:berm2020:193,,
-2019-20-0086,2019/20,Fase única,,18,2020-03-22,,Boulevard Blazers,Somerset Trojans,0,0,,,awd,,,,RSSSF,rsssf:berm2020:199,,decidido fora de campo; awarded 0-0 on May 27
-2019-20-0087,2019/20,Fase única,,18,2020-03-22,,Dandy Town Hornets,Southampton Rangers,0,0,,,awd,,,,RSSSF,rsssf:berm2020:200,,decidido fora de campo; awarded 0-0 on May 27
-2019-20-0088,2019/20,Fase única,,18,2020-03-22,,Devonshire Cougars,X'roads Warriors,0,0,,,awd,,,,RSSSF,rsssf:berm2020:201,,decidido fora de campo; awarded 0-0 on May 27
-2019-20-0089,2019/20,Fase única,,18,2020-03-22,,PHC Zebras,North Village Community Club,0,0,,,awd,,,,RSSSF,rsssf:berm2020:202,,decidido fora de campo; awarded 0-0 on May 27
-2019-20-0090,2019/20,Fase única,,18,2020-03-22,,Somerset Eagles,Robin Hood FC,0,0,,,awd,,,,RSSSF,rsssf:berm2020:203,,decidido fora de campo; awarded 0-0 on May 27
+2019-20-0086,2019/20,Fase única,,18,,,Boulevard Blazers,Somerset Trojans,0,0,,,awd,,,,RSSSF,rsssf:berm2020:199,,decidido fora de campo; awarded 0-0 on May 27; não jogado; 0-0 dado em 27/05/2020 (a última rodada foi cancelada na pandemia)
+2019-20-0087,2019/20,Fase única,,18,,,Dandy Town Hornets,Southampton Rangers,0,0,,,awd,,,,RSSSF,rsssf:berm2020:200,,decidido fora de campo; awarded 0-0 on May 27; não jogado; 0-0 dado em 27/05/2020 (a última rodada foi cancelada na pandemia)
+2019-20-0088,2019/20,Fase única,,18,,,Devonshire Cougars,X'roads Warriors,0,0,,,awd,,,,RSSSF,rsssf:berm2020:201,,decidido fora de campo; awarded 0-0 on May 27; não jogado; 0-0 dado em 27/05/2020 (a última rodada foi cancelada na pandemia)
+2019-20-0089,2019/20,Fase única,,18,,,PHC Zebras,North Village Community Club,0,0,,,awd,,,,RSSSF,rsssf:berm2020:202,,decidido fora de campo; awarded 0-0 on May 27; não jogado; 0-0 dado em 27/05/2020 (a última rodada foi cancelada na pandemia)
+2019-20-0090,2019/20,Fase única,,18,,,Somerset Eagles,Robin Hood FC,0,0,,,awd,,,,RSSSF,rsssf:berm2020:203,,decidido fora de campo; awarded 0-0 on May 27; não jogado; 0-0 dado em 27/05/2020 (a última rodada foi cancelada na pandemia)
 2020-21-0001,2020/21,Fase única,,2,2020-09-26,,Dandy Town Hornets,Devonshire Cougars,2,0,,,,,,,RSSSF,rsssf:berm2021:39,,
 2020-21-0002,2020/21,Fase única,,2,2020-09-27,,Devonshire Colts,Somerset Trojans,1,2,,,,,,,RSSSF,rsssf:berm2021:41,,
 2020-21-0003,2020/21,Fase única,,2,2020-09-27,,North Village Community Club,St. George's Colts,1,0,,,,,,,RSSSF,rsssf:berm2021:42,,
@@ -1917,8 +1931,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2021-22-0064,2021/22,Fase única,,13,2022-02-22,,Robin Hood FC,Somerset Eagles,6,3,,,,,,,RSSSF,rsssf:berm2022:172,,
 2021-22-0065,2021/22,Fase única,,13,2022-02-23,,Somerset Trojans,St. George's Colts,3,1,,,,,,,RSSSF,rsssf:berm2022:174,,
 2021-22-0066,2021/22,Fase única,,14,2022-01-30,,St. George's Colts,North Village Community Club,1,0,,,,,,,RSSSF,rsssf:berm2022:179,,
-2021-22-0067,2021/22,Fase única,,14,2022-01-30,,Southampton Rangers,X'roads Warriors,1,4,,,,,,,RSSSF,rsssf:berm2022:180,,abandoned at 1-4 in 75'; Rangers
-2021-22-0068,2021/22,Fase única,,14,2022-01-30,,Somerset Trojans,Devonshire Colts,0,1,,,,,,,RSSSF,rsssf:berm2022:181,,"walked off, result stood]"
+2021-22-0067,2021/22,Fase única,,14,2022-01-30,,Southampton Rangers,X'roads Warriors,1,4,,,,,,,RSSSF,rsssf:berm2022:180,,"abandoned at 1-4 in 75'; Rangers walked off, result stood"
+2021-22-0068,2021/22,Fase única,,14,2022-01-30,,Somerset Trojans,Devonshire Colts,0,1,,,,,,,RSSSF,rsssf:berm2022:181,,
 2021-22-0069,2021/22,Fase única,,14,2022-01-30,,Devonshire Cougars,Dandy Town Hornets,2,2,,,,,,,RSSSF,rsssf:berm2022:182,,
 2021-22-0070,2021/22,Fase única,,14,2022-02-09,,Robin Hood FC,PHC Zebras,2,3,,,,,,,RSSSF,rsssf:berm2022:184,,
 2021-22-0071,2021/22,Fase única,,15,2022-02-05,,Dandy Town Hornets,Somerset Trojans,2,0,,,,,,,RSSSF,rsssf:berm2022:189,,
@@ -1935,7 +1949,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2021-22-0082,2021/22,Fase única,,17,2022-02-26,,Somerset Trojans,Somerset Eagles,4,1,,,,,,,RSSSF,rsssf:berm2022:211,,
 2021-22-0083,2021/22,Fase única,,17,2022-03-12,,St. George's Colts,X'roads Warriors,0,1,,,,,,,RSSSF,rsssf:berm2022:213,,
 2021-22-0084,2021/22,Fase única,,17,2022-03-16,,Dandy Town Hornets,North Village Community Club,3,1,,,,,,,RSSSF,rsssf:berm2022:215,,
-2021-22-0085,2021/22,Fase única,,17,2022-03-22,,PHC Zebras,Southampton Rangers,12,0,,,,,,,RSSSF,rsssf:berm2022:217,,abandoned at 12-0 in 70' due
+2021-22-0085,2021/22,Fase única,,17,2022-03-22,,PHC Zebras,Southampton Rangers,12,0,,,,,,,RSSSF,rsssf:berm2022:217,,abandoned at 12-0 in 70' due to head injury Rangers player; result stood
 2021-22-0086,2021/22,Fase única,,18,2022-03-05,,North Village Community Club,Robin Hood FC,2,3,,,,,,,RSSSF,rsssf:berm2022:222,,
 2021-22-0087,2021/22,Fase única,,18,2022-03-05,,Dandy Town Hornets,Southampton Rangers,4,0,,,,,,,RSSSF,rsssf:berm2022:223,,
 2021-22-0088,2021/22,Fase única,,18,2022-03-06,,X'roads Warriors,Somerset Eagles,1,1,,,,,,,RSSSF,rsssf:berm2022:225,,

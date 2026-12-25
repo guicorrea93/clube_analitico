@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 6026 (6015 com placar); **gols:** 15505; **gols com autor:** 2796 (18%); **cartões:** 0.
 - **Clubes:** 73; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 111 edições; **tabelas publicadas guardadas para conferência:** 1209 linhas.
-- **No banco:** sim; **último commit do pacote:** 56be6d25.
+- **No banco:** sim; **último commit do pacote:** 56be6d253.
 - **Observação da competição:** Primera División de El Salvador de 1926 ao Clausura 2026, uma edição por título, como a lista da RSSSF (110 títulos): de 1926 a 1946 o campeonato nacional entre os campeões das zonas (final ou quadrangular); um campeão por temporada de 1948/49 a 1998/99; Apertura e Clausura de 1999/00 em diante (Clausura 2023 sem campeão). Até 1995/96 só as tabelas e as finais. Ficam fora 1924-25 (não oficiais), os títulos só da Zona Central (1931-36, 1939-41, 1944-45) e a Copa Pilsener 1998/99.
 
 ## 2. Edições, fontes e regras
@@ -40,12 +40,13 @@ tabelas quando o trecho tem menos de 90% dos jogos.
 
 ## 3. Conferência
 
-Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
+Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da RSSSF (e a imprensa ou a Wikipédia onde a edição diz; a fonte de cada linha está na classificação) (VIN1-014, GRN1-022).
 
 - **Edições em que todas as tabelas fecham com os jogos:** 51.
 - **Edições com alguma tabela divergente** (1; motivo no relatório, na edição): 2002 Clausura.
 - **Edições sem tabela para conferir** (59): 1926, 1927, 1928, 1929/30, 1937, 1938, 1942, 1943, 1946, 1948/49, 1950/51, 1951/52, 1952/53, 1953/54, 1955, 1955/56, 1956/57, 1957/58, 1959, 1960/61, 1961/62, 1962, 1963/64, 1964, 1965/66, 1966/67, 1967/68, 1968/69, 1970, 1971, 1972, 1973, 1974/75, 1975/76, 1976/77, 1977/78, 1978/79, 1979/80, 1980/81, 1981, 1982, 1983, 1984, 1985, 1986/87, 1987/88, 1988/89, 1989/90, 1990/91, 1991/92, 1992/93, 1993/94, 1994/95, 1995/96, 2009 Clausura, 2010 Apertura, 2011 Clausura, 2011 Apertura, 2012 Clausura.
 - **Edições com menos jogos que o esperado:** nenhuma.
+- **Edições só com parte dos jogos** (a página não traz todos; 0): nenhuma.
 - **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): 2000 Apertura (96 de 95), 2009 Apertura (97 de 96), 2014 Apertura (96 de 95), 2023 Apertura (146 de 145), 2025 Apertura (146 de 145).
 
 ## 4. Cobertura de cada campo, por década
@@ -61,7 +62,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 9 | 0 | — | — | — | — | — | — | — | — |
 | 1970s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 10 | 0 | — | — | — | — | — | — | — | — |
-| 1990s | 10 | 515 | 65% | 0% | 95% | 0% | 0% | 0% | 1% | 0.0 |
+| 1990s | 10 | 515 | 63% | 0% | 95% | 0% | 0% | 0% | 1% | 0.0 |
 | 2000s | 20 | 1908 | 90% | 28% | 95% | 20% | 0% | 0% | 27% | 0.0 |
 | 2010s | 20 | 1971 | 100% | 96% | 92% | 79% | 46% | 0% | 28% | 0.0 |
 | 2020s | 13 | 1617 | 100% | 98% | 91% | 98% | 91% | 0% | 0% | 0.0 |
@@ -554,11 +555,6 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - 2002 Clausura: um gol de diferença entre os jogos e a tabela do Atlético Balboa (explicado no relatório).
 - Títulos só da Zona Central (1931-36, 1939-41, 1944-45) fora do slv-1 (decisão de 24/11); a tradição às vezes os conta como nacionais.
 - 2020/21 (pandemia, duas fases de grupos): a classificação junta os dois grupos da segunda fase (10 jogos por clube).
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/slv-1.md`):
-
-- RC5-107 (media) B rebaixados (regra nova; regressão) — 1989/90: elsalhist, seção 1989/90 (l.1546-1587): só '10.Chalatenango ... Relegated'. A 1989/90 é a última edição lida da elsalhist (1990/91 em diante têm página própria) e rebaixados_do_ano() lê 'o resto da página' até um título 
-- RC5-108 (media) B rebaixados (regra nova; frase negada) — 1981: elsalhist l.1200-1201: 'CD Águila and Luis Àngel Firpo to be relegated but reprieved after accepting a points deduction for the 1982 season'; 1982 l.1251 'CD Àguila and Luis Ángel Firpo accepted a points deduction in ord
 
 ## 10. Arquivos e comandos
 

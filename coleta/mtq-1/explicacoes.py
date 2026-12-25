@@ -105,7 +105,11 @@ EXPLICACOES: dict[str, list[str]] = {
     "1943": ["grupos A (6 clubes) e B (3; o grupo C foi cancelado, \"cancelled due to transportation problems\"); a página tem "
              "parte dos jogos e só a linha do 1º de cada grupo; a final foi W.O. para o Club Colonial (\"Gauloise unable to "
              "raise a team\"): a classificação são os dois finalistas, e os outros clubes dos jogos conhecidos ficam fora"],
-    **{t: [_GRUPOS] for t in ("1946", "1947", "1948", "1949", "1949/50")},
+    **{t: [_GRUPOS] for t in ("1946", "1948", "1949", "1949/50")},
+    "1947": [_GRUPOS, "o vice não é conhecido: o play-off do título (\"Championship play-off: Aigle Sportif champions; Other "
+             "participants: Assaut, Club Franciscain\") não tem os jogos; o Assaut e o Club Franciscain (campeões dos grupos Nord "
+             "e Sud) ficam logo abaixo do campeão, sem ordem e sem ser vice, e depois o Groupe Centre (\"Final Ranking\"), com "
+             "o Good Luck, que não jogou o play-off (revisão de 24/12, MTQ1-003; D-02 e D-31)"],
     "1950/51": [_GRUPOS, "a tabela do Groupe Centre tem os números só do 1º, os gols dos três primeiros e os pontos de todos, "
                 "com um erro que a própria página aponta (\"point totals apparently contain error\")"],
     **{t: [_DH] for t in ("1951/52", "1952/53", "1955/56", "1956/57", "1958/59", "1959/60", "1960/61")},
@@ -130,13 +134,18 @@ EXPLICACOES: dict[str, list[str]] = {
     "1982": ["a lista dá o RC Rivière-Pilote em \"1982\", sem saber se é 1981/82 ou 1982/83 (\"[1981/82 or 1982/83?]\"); a "
              "página tem só os participantes"],
     "1983": ["campeão desconhecido (\"not known\"): é a outra das duas temporadas de 1981/82 e 1982/83 (a de \"1982\" é do RC "
-             "Rivière-Pilote); sem jogos e sem classificação"],
-    "1986/87": ["campeão desconhecido (\"not known\"): sem jogos e sem classificação"],
+             "Rivière-Pilote); sem jogos e sem classificação; a Wikipédia fr e o ogol dão o RC Rivière-Pilote, que fica na "
+             "observação (D-217 A)"],
+    "1986/87": ["campeão desconhecido (\"not known\"): sem jogos e sem classificação; a Wikipédia fr e o ogol dão o Excelsior, "
+                "que fica na observação (D-217 A)"],
     "1987/88": ["só a tabela depois de 25 das 26 rodadas, só com os jogos e os pontos, com posições empatadas sem número; a "
                 "página: \"NB: Excelsior won championship\""],
     "1988/89": ["só a tabela final, só com os jogos e os pontos"],
-    "1991/92": ["a página tem só a 26ª rodada e a tabela final completa (\"3 points for win, 2 for draw, 1 for loss\")"],
-    "1992/93": ["só a tabela final completa (3-2-1); o Espoir com 25 jogos"],
+    "1991/92": ["a página tem só a 26ª rodada e a tabela final completa (\"3 points for win, 2 for draw, 1 for loss\")",
+                "a linha do RC Arlésien (\"7.RC Arlesian 26 10 4 10 25-34 50\") soma 24 jogos em 26: é a linha da página que "
+                "não fecha, e não um bônus de pontos; fica sem ajuste, com a nota (MTQ1-010)"],
+    "1992/93": ["só a tabela final completa (3-2-1); a linha do Espoir (\"6.Espoirs 25 11 4 11\") soma 26 jogos em 25, que fica "
+                "na nota (MTQ1-010)"],
     "1996/97": ["o título da lista (Club Franciscain) é o da liga das Antilhas (\"combined first level of Guadeloupe and "
                 "Martinique\"), com 6 clubes de Martinica e 6 de Guadalupe (Arsenal, Etoile, Racing, Red Star, Siroco e CS "
                 "Bouillante); a liga local de Martinica foi a 2ª divisão (\"Antilles Second Division Group 2\") e fica de "
@@ -181,5 +190,51 @@ EXPLICACOES: dict[str, list[str]] = {
     "2023/24": ["Aiglon x RC Saint-Joseph (18/05/2024) foi abandonado com 0-1 aos 85'; a tabela da página conta o 0-1 "
                 "(\"under assumption result of abandoned match May 18 stood\")"],
 }
-REBAIXADOS_OUTRAS_FONTES: dict[str, tuple[str, str]] = {}
+# rebaixados que a linha de corte do comum (CORTE_REBAIXA) não pega (revisão de 24/12, MTQ1-001): a tabela da página vem
+# cortada por uma linha só com o ponto ou com empatados sem posição (" .Club Colonial, Gauloise, Stade Spiritain", " .") e o
+# comum só lê a linha de corte dentro de um bloco de linhas "N.Nome"; e o que fica entre as duas linhas de corte e perde a
+# repescagem ("Promotion play-off") com o campeão da 1ère Division. Todos estão fora da edição seguinte da página
+_NAO_JOGA = "não joga a {}"
+REBAIXADOS_OUTRAS_FONTES: dict[str, tuple[str, str] | list[tuple[str, str]]] = {
+    # 1952/53: " 6.Intrépide" entre as duas linhas de corte; "Promotion play-off: Renouveau 1-0 Intrépide / Renouveau
+    # promoted"; a 1953/54 tem o Renouveau, o Club Franciscain e o Excelsior, sem o Intrépide
+    "1952/53": [("Intrépide", "perdeu a repescagem com o Renouveau (\"Promotion play-off: Renouveau 1-0 Intrépide\"), entre as "
+                              "duas linhas de corte da tabela da RSSSF; " + _NAO_JOGA.format("1953/54"))],
+    # 1953/54: " 6.Renouveau" entre as linhas e " 7.Club Franciscain", " 8.Excelsior" abaixo da 2ª (a tabela começa com
+    # " .Club Colonial, Gauloise, Stade Spiritain", empatados sem posição); "Promotion play-off: US Robert 4-1 Renouveau / US
+    # Robert promoted"; a 1954/55 tem US Robert, Aigle Sportif e Aiglon no lugar dos três
+    "1953/54": [("Renouveau", "perdeu a repescagem com o US Robert (\"Promotion play-off: US Robert 4-1 Renouveau\"), entre as "
+                              "duas linhas de corte da tabela da RSSSF; " + _NAO_JOGA.format("1954/55")),
+                ("Club Franciscain", "abaixo da linha de corte da tabela da RSSSF; " + _NAO_JOGA.format("1954/55")),
+                ("Excelsior", "abaixo da linha de corte da tabela da RSSSF; " + _NAO_JOGA.format("1954/55"))],
+    # 1957/58: "Final placings" só com o 1º, o 5º e, abaixo da linha de corte, " 9.Gauloise" e "10.Excelsior"; a 1958/59 não
+    # tem os dois (o Excelsior é o campeão Nord da 1ère Division de 1958/59: "Nord Champions: Excelsior (promoted) (2nd -
+    # Gauloise)")
+    "1957/58": [("Gauloise", "abaixo da linha de corte da tabela da RSSSF; " + _NAO_JOGA.format("1958/59")),
+                ("Excelsior", "abaixo da linha de corte da tabela da RSSSF; " + _NAO_JOGA.format("1958/59"))],
+}
 NAO_REBAIXADOS: dict[str, tuple[str, str]] = {}
+# mando trocado pelo ogol (revisão de 24/12, MTQ1-005): (temporada, "página:linha") -> id do jogo no ogol. Nos três primeiros a
+# página dá o mesmo mando nos dois turnos e o ogol desfaz a repetição; nos dois pares o ogol dá o mando invertido nos dois
+# turnos. O placar é o mesmo nas duas fontes (só muda o lado)
+MANDO_OGOL: dict[tuple[str, str], int] = {
+    ("2011/12", "frant2012:725"): 2025066,   # Golden Lion x RC Rivière-Pilote (23/10/2011; a página repete o mando na r20)
+    ("2012/13", "frant2013:803"): 2513278,   # Aiglon du Lamentin x Golden Star (05/01/2013; a página repete o mando na r21)
+    ("2013/14", "frant2014:763"): 3287608,   # US Robert x RC Rivière-Pilote (04/12/2013; a página repete o mando na r17)
+    ("2012/13", "frant2013:744"): 2513148,   # Good Luck x RC Rivière-Pilote (r3)
+    ("2012/13", "frant2013:881"): 2513237,   # RC Rivière-Pilote x Good Luck (r16)
+    ("2013/14", "frant2014:738"): 3287557,   # Golden Lion x US Marinoise (r2)
+    ("2013/14", "frant2014:910"): 3287649,   # US Marinoise x Golden Lion (r15)
+}
+# placar diferente no ogol (revisão de 24/12, MTQ1-006): fica o da RSSSF, com que a tabela da página fecha (a Wikipédia fr copia
+# a RSSSF: não há 3ª fonte), e a observação diz o do ogol. (temporada, "página:linha") -> (placar do ogol na ordem do jogo, id)
+PLACAR_OGOL: dict[tuple[str, str], tuple[str, int]] = {
+    ("2011/12", "frant2012:669"): ("4-2", 2025023),   # Club Colonial x Essor-Préchotain
+    ("2011/12", "frant2012:685"): ("1-0", 2025035),   # Essor-Préchotain x Etoile de Basse-Pointe
+    ("2011/12", "frant2012:882"): ("1-0", 2025169),   # Golden Star x Essor-Préchotain
+    ("2011/12", "frant2012:898"): ("3-0", 2025185),   # US Diamantinoise x Essor-Préchotain
+    ("2012/13", "frant2013:839"): ("3-1", 2513209),   # Aiglon du Lamentin x Good Luck
+    ("2013/14", "frant2014:818"): ("4-0", 3287603),   # US Marinoise x Essor-Préchotain
+    ("2014/15", "frant2015:950"): ("4-1", 4447750),   # Aiglon du Lamentin x Samaritaine
+    ("2023/24", "frant2024:928"): ("6-1", 10302917),  # US Riveraine x Club Péléen
+}

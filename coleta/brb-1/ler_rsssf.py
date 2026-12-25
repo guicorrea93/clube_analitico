@@ -121,6 +121,13 @@ def linhas(pagina: str) -> tuple[str, ...]:
             return l
         wl = "w-l" if m.group(2) == "bt" else "l-w"
         nota = m.group(4) or ""
+        # Barbados 1999-2000: "Britton's Hill bt Paradise [5-4 on pen]", "Brittons Hill lt Gall Hill [on pen]": os empates iam
+        # aos pênaltis; é empate sem placar conhecido, decidido nos pênaltis (não vitória; BRB1-012). Vira "drw", e a nota
+        # guarda quem venceu (ler() a reescreve)
+        if re.search(r"\bon pen\b", nota):
+            venc = m.group(1) if m.group(2) == "bt" else m.group(3)
+            pk = re.search(r"(\d{1,2})-(\d{1,2})", nota)
+            return f"{m.group(1)}  drw  {m.group(3)}  [{venc.strip()} on pen{f' {pk.group(1)}-{pk.group(2)}' if pk else ''} /{m.group(2)}]"
         if re.search(r"forfeit|dns|did not show|w/o", nota, re.I):
             return f"{m.group(1)}  {wl}  {m.group(3)}  {nota}"
         return f"{m.group(1)}  {wl}  {m.group(3)}  [{m.group(2)}]"
@@ -158,6 +165,12 @@ def linhas(pagina: str) -> tuple[str, ...]:
     # de empates vira a soma (a pontuação vai em edicoes.pontos_fora)
     if pagina == "guyana2013":
         ls = [re.sub(r"^(\s*\d+\.\D+?\s+\d+\s+\d+\s+)(\d+)/(\d+)(?=\s)",
+                     lambda m: f"{m.group(1)}{int(m.group(2)) + int(m.group(3))}  ", l) for l in ls]
+    # Barbados 2001: empates decididos nos pênaltis (2 pontos para quem ganha, 1 para quem perde); a "Final Table" dá os
+    # empates ganhos/perdidos nos pênaltis ("16 13  2/ 0  1" = 13x3 + 2x2 + 0x1 = 43; BRB1-001): a coluna de empates vira a
+    # soma (a pontuação vai em edicoes.pontos_fora). O nome pode ter número ("Barbados U-21")
+    if pagina == "barb01":
+        ls = [re.sub(r"^(\s*\d+\.[^\d\s].*?\s+\d+\s+\d+\s+)(\d+)/\s?(\d+)(?=\s)",
                      lambda m: f"{m.group(1)}{int(m.group(2)) + int(m.group(3))}  ", l) for l in ls]
     # a página de 2011/12 está em UTF-16: cada letra vem com um caractere nulo
     ls = [l.replace("\x00", "") for l in ls]
@@ -385,6 +398,10 @@ def tabelas_texto(pagina: str, ini: int, fim: int) -> list[rsssf_concacaf.Tabela
         corpo = re.sub(r"^\s*\d{1,2}\s*\.\s*", "", s).strip()
         corpo = re.split(r"\s\.\d{3}\b|\s\d\.\d{2}\b", corpo)[0]          # aproveitamento e público
         corpo = re.sub(r"(\d{1,3})\s*-\s*(\d{1,3})", r"\1 \2", corpo)   # "57-35"
+        # pontos negativos depois da punição ("22-67  -5 [-12] Relegated", 2018; BRB1-009): o sinal volta depois da leitura
+        negativo = bool(re.search(r"(?<=\s)-\d{1,3}(?=\s+\[-\d{1,3}\])", corpo))
+        if negativo:
+            corpo = re.sub(r"(?<=\s)-(\d{1,3})(?=\s+\[-\d{1,3}\])", r"\1", corpo)
         m = rsssf_concacaf.nome_e_numeros(corpo, cols, s)   # nome com número, posição sem ponto, soma errada (revisão de 03/12)
         if not m or re.match(r"^(Round|Bye|Playoff|CHAMPION|Semi|Final|Div|Conf|Soccer Bowl)", st, re.I):
             if not re.match(r"^[-=_\s]+$", st):
@@ -405,6 +422,8 @@ def tabelas_texto(pagina: str, ini: int, fim: int) -> list[rsssf_concacaf.Tabela
         if len(nums) != len(cs):
             continue
         r = dict(zip(cs, nums))
+        if negativo and "pts" in r:
+            r["pts"] = -r["pts"]
         e_ = r.get("e", 0) + r.get("ws", 0) + r.get("ls", 0)
         if r["v"] + e_ + r["d"] != r["j"] and not m.soma_aceita:
             continue
@@ -422,6 +441,48 @@ def tabelas_texto(pagina: str, ini: int, fim: int) -> list[rsssf_concacaf.Tabela
             saida.append(tab)
         tab.linhas.append(linha)
     return saida
+
+
+# trechos sem rodada na página (o leitor comum herda a do último "Round N"; BRB1-017): página -> [(linha inicial, final)]
+# 2004: a página só numera as rodadas 1 a 4 (de "[Apr 15]" em diante, sem rodada); 2000: os adiados de maio, depois da
+# rodada 13
+SEM_RODADA: dict[str, list[tuple[int, int]]] = {"barb04": [(97, 197)], "barb00": [(105, 109)]}
+_MESES = {m: k for k, m in enumerate(("Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"), 1)}
+
+
+def _rodada_e_data(ls, ini: int, jogos: list, e: Edicao) -> None:
+    """Rodada herdada e data com "?" (BRB1-014, BRB1-017):
+    - jogo sem rodada na página (SEM_RODADA) ou de uma fase de mata-mata aberta depois do último "Round N" (2003: "Third
+      Place Match [Jun 1]" herdava a rodada 10): fica sem rodada;
+    - jogo sem data cujo cabeçalho de data tem "?" ("[Mar 14?]", "Round 2 [Jan 22?]"): continua sem data, com a data provável
+      na nota."""
+    pg = jogos[0].texto.split(":")[0] if jogos else ""
+    titulo_fase = lambda s: any(re.search(rx, s, re.I) for rx, _ in FASES)
+    for x in jogos:
+        if x.rodada and any(a <= x.linha < b for a, b in SEM_RODADA.get(pg, [])):
+            x.rodada = None
+        if x.rodada and x.fase:
+            for k in range(x.linha, ini - 1, -1):
+                s = ls[k].strip()
+                if re.match(r"^Round\b", s, re.I):
+                    break
+                if titulo_fase(s):
+                    x.rodada = None
+                    break
+        if x.data is None and not x.intervalo and "data entre" not in (x.nota or ""):
+            for k in range(x.linha - 1, ini - 1, -1):
+                s = ls[k].strip()
+                if not (s.startswith("[") or re.match(r"^Round\b.*\[", s)):
+                    continue
+                if (md := re.fullmatch(r"(?:Round \S+\s*)?\[([A-Z][a-z]{2})\s+(\d{1,2})\s*\?\]", s)) and md.group(1) in _MESES:
+                    mes = _MESES[md.group(1)]
+                    ano = e.ano_inicio if e.ano_inicio == e.ano_fim or mes >= 7 else e.ano_fim
+                    txt = f"data provável {int(md.group(2)):02d}/{mes:02d}/{ano} (a página põe \"?\")"
+                    if x.nota in ("bt", "lt"):   # "A bt B": a nota marca o W.O. sem placar; a data vai à parte (o importar junta)
+                        x.intervalo = txt
+                    else:
+                        x.nota = "; ".join(v for v in (x.nota, txt) if v)
+                break
 
 
 def ler(e: Edicao) -> tuple[list[rsssf_concacaf.Jogo], list[rsssf_concacaf.Tabela]]:
@@ -472,11 +533,17 @@ def ler(e: Edicao) -> tuple[list[rsssf_concacaf.Jogo], list[rsssf_concacaf.Tabel
             x.texto = f"{pagina}:{x.linha}"
             _vitoria_dada(x)
             _dado_a(x)
+            # empate sem placar decidido nos pênaltis ("Paradise drw Notre Dame [Notre Dame on pen]", e os "bt"/"lt" com
+            # "[on pen]" que _so_vencedor fez "drw"; BRB1-012): a nota diz quem venceu nos pênaltis
+            if x.especial == "emp" and (mp := re.fullmatch(r"\s*(.+?) on pen(?: (\d{1,2}-\d{1,2}))?(?: /(bt|lt))?\s*", x.nota or "")):
+                x.nota = (f"decidido nos pênaltis: venceu o {mp.group(1)}{f' ({mp.group(2)})' if mp.group(2) else ''}" +
+                          (f" (a página diz só quem venceu: \"{mp.group(3)}\" com \"on pen\")" if mp.group(3) else ""))
             if not x.fase and ult.get(x.linha, "").startswith("Desempate"):
                 x.fase = ult[x.linha]   # desempate com "Round 1", "Round 2": o leitor comum volta à fase de liga a cada rodada
             x.fase = _fase("" if velha.get(x.linha) else x.fase, tor.get(x.linha, ""))
             if not x.grupo and gru.get(x.linha) and x.fase in COM_GRUPO:
                 x.grupo = gru[x.linha]
+        _rodada_e_data(ls, ini, j, e)
         for x in t:
             x.fase = _fase("" if velha.get(x.linha) else x.fase, tor.get(x.linha, ""))
             x.grupo = x.grupo or (gru.get(x.linha, "") if x.fase in COM_GRUPO else "")

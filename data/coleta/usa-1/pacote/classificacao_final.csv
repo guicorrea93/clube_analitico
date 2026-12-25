@@ -34,7 +34,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1924/25,9,Indiana Flooring,43,16,6,21,68,69,38,0,,RSSSF (asli),
 1924/25,10,Fleisher Yarn,39,11,6,22,68,114,28,0,,RSSSF (asli),
 1924/25,11,Newark Skeeters,39,8,3,28,39,104,19,0,,RSSSF (asli),
-1924/25,12,Philadelphia Field Club,42,2,6,34,27,146,8,-2,,RSSSF (asli),punição/bônus de pontos (tabela publicada)
+1924/25,12,Philadelphia Field Club,42,2,6,34,27,146,8,-2,,RSSSF (asli),os números da página não fecham com os pontos (a página não fala em punição)
 1925/26,1,Fall River Marksmen,44,30,12,2,143,52,72,0,campeao,RSSSF (asli),
 1925/26,2,New Bedford Whalers,44,28,5,11,119,70,61,0,vice,RSSSF (asli),
 1925/26,3,Boston Wonder Workers,43,23,7,13,100,65,53,0,,RSSSF (asli),
@@ -46,7 +46,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1925/26,9,New York Giants (1923),37,13,6,18,76,90,32,0,,RSSSF (asli),
 1925/26,10,Shawsheen Indians,44,11,3,30,33,89,25,0,,RSSSF (asli),
 1925/26,11,Philadelphia Field Club,44,8,3,33,41,150,19,0,,RSSSF (asli),
-1925/26,12,Newark Skeeters,38,5,6,27,30,124,15,-1,,RSSSF (asli),punição/bônus de pontos (tabela publicada)
+1925/26,12,Newark Skeeters,38,5,6,27,30,124,15,-1,,RSSSF (asli),os números da página não fecham com os pontos (a página não fala em punição)
 1926/27,1,Bethlehem Steel,44,29,8,7,114,52,66,0,campeao,RSSSF (asli),
 1926/27,2,Boston Wonder Workers,44,25,7,12,90,59,57,0,vice,RSSSF (asli),
 1926/27,3,Fall River Marksmen,44,24,8,12,98,72,56,0,,RSSSF (asli),
@@ -81,7 +81,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1928/29,8,J&P Coats,28,4,7,17,28,69,15,0,,RSSSF (asli),
 1928/29,9,New York Giants (1923),8,3,2,3,15,17,8,0,,RSSSF (asli),
 1928/29,10,Bethlehem Steel,6,3,0,3,12,8,6,0,,RSSSF (asli),
-1928/29,11,Newark Skeeters,7,0,1,6,7,30,0,-1,,RSSSF (asli),punição/bônus de pontos (tabela publicada)
+1928/29,11,Newark Skeeters,7,0,1,6,7,30,0,-1,,RSSSF (asli),os números da página não fecham com os pontos (a página não fala em punição)
 1928/29,12,Jersey City,7,2,0,5,11,23,4,0,,RSSSF (asli),
 1929,1,Fall River Marksmen,22,15,3,4,65,40,33,0,campeao,RSSSF (asli),
 1929,2,Providence Gold Bugs,22,14,2,6,50,34,30,0,vice,RSSSF (asli),
@@ -110,7 +110,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1930,5,New York Giants (1923),27,12,3,12,51,55,27,0,,RSSSF (asli),
 1930,6,Providence Gold Bugs,29,12,3,14,46,29,27,0,,RSSSF (asli),
 1930,7,Brooklyn Wanderers,30,10,7,13,57,58,27,0,,RSSSF (asli),
-1930,8,New York Nationals,31,9,7,15,64,86,27,2,,RSSSF (asli),punição/bônus de pontos (tabela publicada)
+1930,8,New York Nationals,31,9,7,15,64,86,27,2,,RSSSF (asli),os números da página não fecham com os pontos (a página não fala em punição)
 1930,9,J&P Coats,31,9,8,14,54,26,26,0,,RSSSF (asli),
 1931,1,New York Nationals,17,10,2,5,42,28,22,0,campeao,RSSSF (asli),
 1931,2,New Bedford Whalers,11,3,2,6,18,22,8,0,vice,RSSSF (asli),
@@ -124,18 +124,18 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1931,10,New York Americans,20,3,3,14,32,69,9,0,,RSSSF (asli),
 1932,1,New Bedford Whalers,6,3,2,1,,,8,0,campeao,RSSSF (asli),
 1932,2,Hakoah All-Stars,6,3,1,2,,,7,0,vice,RSSSF (asli),
-1932,3,Boston Wonder Workers,6,1,4,1,,,5,-1,,RSSSF (asli),punição/bônus de pontos (tabela publicada)
+1932,3,Boston Wonder Workers,6,1,4,1,,,5,-1,,RSSSF (asli),os números da página não fecham com os pontos (a página não fala em punição)
 1932,4,J&P Coats,6,0,3,3,,,3,0,,RSSSF (asli),
 1932,5,New York Americans,1,0,1,0,,,1,0,,RSSSF (asli),
 1932,6,New York Nationals,0,0,0,0,,,0,0,,RSSSF (asli),
 1932,7,Newark Americans,0,0,0,0,,,0,0,,RSSSF (asli),
 1932/33,1,Fall River FC (1932),19,10,7,2,,,27,0,campeao,RSSSF (asli),
 1932/33,2,J&P Coats,19,10,5,4,,,25,0,vice,RSSSF (asli),
-1932/33,3,New York Americans,11,6,3,3,,,14,-1,,RSSSF (asli),punição/bônus de pontos (tabela publicada)
+1932/33,3,New York Americans,11,6,3,3,,,14,-1,,RSSSF (asli),os números da página não fecham com os pontos (a página não fala em punição)
 1932/33,4,New York Field Club,11,5,1,5,,,11,0,,RSSSF (asli),
 1932/33,5,Brooklyn Wanderers,15,5,2,8,,,12,0,,RSSSF (asli),
 1932/33,6,Hakoah All-Stars,15,4,4,7,,,12,0,,RSSSF (asli),
-1932/33,7,Queens Bohemians,9,2,3,4,,,5,-2,,RSSSF (asli),punição/bônus de pontos (tabela publicada)
+1932/33,7,Queens Bohemians,9,2,3,4,,,5,-2,,RSSSF (asli),os números da página não fecham com os pontos (a página não fala em punição)
 1932/33,8,New Bedford Whalers,6,2,0,4,,,4,0,,RSSSF (asli),
 1932/33,9,Boston Wonder Workers,11,2,2,7,,,6,0,,RSSSF (asli),
 1932/33,10,Brookhattan,6,4,1,1,11,7,9,0,,RSSSF (asli),

@@ -98,7 +98,9 @@ def _nome(t) -> str:
 
 EDICOES: list[Edicao] = []
 _SO_PODIO = ("só o campeão e o vice (lista da RSSSF, usamaagdchamp.html): a página da temporada (usamaagd98) tem só jogos da "
-             "liga de Saint Thomas, nenhum da fase nacional")
+             "liga de Saint Thomas, nenhum da fase nacional; temporada incerta: a lista marca a temporada com \"?\" "
+             "(\"1997/98?\"); a Wikipédia en (USVISF Premier League) dá o título em 1998/99 e a 1997/98 como \"not played\" "
+             "(revisão de 24/12, VIR1-002)")
 
 # fim da fase nacional na página: o título da competição seguinte (as ligas das ilhas, as copas, o rodapé)
 FIM_VIR = (r"^((St\.? ?Croix|Saint Croix)( Soccer League| League| \d{4}(/\d{2})?| cup competitions \d{4})?|"

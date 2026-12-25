@@ -8,7 +8,8 @@ Turk United (Cockburn Town, ilha Grand Turk):
   side of Academy were renamed Academy Jaguars") = Academy Eagles (de 2021/22 em diante), como a lista ("8 Academy Eagles
   (includes AFC Academy, Academy Jaguars)"); o time júnior que estreou em 2018 com o nome Academy Eagles ("their junior
   side, new entrants Academy Eagles") e jogou junto com o Jaguars em 2018, 2019 e 2019/20 é outro clube, "Academy Eagles
-  (2018)"; o Academy Falcons (2019/20) e o AFC National (2009/10 e 2010/11) também são outros clubes;
+  (2018)"; o Academy Falcons (2019/20) e o AFC National (2009/10 e 2010/11) também são outros clubes (D-226, opção B, 24/12:
+  fica como está; o nome do ogol "Academy Eagles" fica só no Academy Eagles, não no júnior: TCA1-001);
 - PWC Athletic = KPMG United FC (2002 a 2005/06; a lista: "PWC Athletic (includes KPMG United FC)"; "KPMS United" é erro de
   digitação de 2002/03);
 - SWA Sharks FC = Sharks FC = Sharks (SWA = Simon Wood Associates, o patrocinador: a nota de 2010/11);

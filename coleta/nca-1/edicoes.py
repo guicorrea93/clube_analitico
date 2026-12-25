@@ -130,6 +130,8 @@ EDICOES: list[Edicao] = []
 
 _SO_CAMPEAO = "só o campeão (lista da RSSSF, nicachamp.html): a RSSSF não tem tabelas nem jogos desta época"
 _NAO = {1935, 1936, 1937, 1938, 1952, 1957, 1962, 1963, 1964, 1978, 1979}
+# Wikipédia es (Liga Primera de Nicaragua) e en (Liga Primera, List of champions): os mesmos campeões, com outro rótulo
+_ROTULO_WIKI = {1951: "1951-52", 1956: "1956-57", 1961: "1961-62", 1965: "1964-65", 1977: "1977-78", 1980: "1979-80"}
 for _a in [1933, 1934] + list(range(1939, 1985)):
     if _a in _NAO:
         continue
@@ -145,6 +147,9 @@ for _a in [1933, 1934] + list(range(1939, 1985)):
                 "três jogos em Managua e perdeu por W.O.; Ferrocarril campeão; sem tabela completa nem jogos")
     elif _a == 1981:
         _obs = "RSSSF nica81: Liguilla com Conarca e Diriangén (uma vitória cada); Diriangén campeão; sem tabela nem jogos"
+    if _a in _ROTULO_WIKI:   # o rótulo é o da lista da RSSSF; a Wikipédia es/en chama de outro jeito (NCA1-006)
+        _obs += (f"; a Wikipédia es/en chama esta edição de {_ROTULO_WIKI[_a]} (mesmo campeão); fica o rótulo da lista da "
+                 "RSSSF")
     EDICOES.append(_e(str(_a), _a, _a, [], _nome(_a), obs=_obs))
 
 # ---------------------------------------------------------------------------------------------------- 1985-1996/97

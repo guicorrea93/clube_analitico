@@ -297,8 +297,18 @@ for _t in ("1936", "1937", "1938"):
     _POR[_t].obs = ("só o campeão (lista da RSSSF): a página tem só a 2ª divisão e a repescagem com ela, que ficam de fora")
 _POR["1982"].obs = ("só o campeão (lista da RSSSF; a página martin82 tem só a lista dos participantes e diz \"unclear whether "
                     "season is 1981/82 or 1982/83\"; a lista: \"[1981/82 or 1982/83?]\")")
-_POR["1983"].obs = ("campeão desconhecido: a lista dá o RC Rivière-Pilote em \"1982\" (1981/82 ou 1982/83) e \"not known\" em "
-                    "1983, a outra das duas temporadas")
+# 1983 e 1986/87: campeão desconhecido, com a alternativa da Wikipédia fr e do ogol na observação (D-217 A, 24/12/2026; MTQ1-004;
+# a observação diz só "campeão desconhecido", sem o "só o campeão" das edições com campeão: MTQ1-010)
+_POR["1983"].obs = ""
+_POR["1983"].sem_campeao = ("campeão desconhecido (lista da RSSSF: \"not known\"; a lista dá o RC Rivière-Pilote em \"1982\", "
+                            "1981/82 ou 1982/83, e esta é a outra das duas temporadas); a Wikipédia fr e o ogol dão o RC "
+                            "Rivière-Pilote, que a RSSSF não confirma")
+_POR["1986/87"].obs = ""
+_POR["1986/87"].sem_campeao = ("campeão desconhecido (lista da RSSSF: \"not known\"); a Wikipédia fr e o ogol dão o Excelsior, "
+                               "que a RSSSF não confirma")
+# 1947: o play-off do título sem os jogos: vice não definido (MTQ1-003)
+_POR["1947"].obs = ("vice não definido: o play-off do título teve Aigle Sportif, Assaut e Club Franciscain, sem os resultados "
+                    "(\"Other participants: Assaut, Club Franciscain\")")
 _POR["2019/20"].sem_campeao = ""   # abandonado com o campeão dado (Samaritaine, a lista)
 
 # fases da edição (antes das gerais do ler_rsssf)

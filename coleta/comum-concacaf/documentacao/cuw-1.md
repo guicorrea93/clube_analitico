@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 ## 1. O que temos
 
 - **Edições:** 96, de 1921 a 2025/26; 60 sem jogos.
-- **Jogos:** 2906 (2871 com placar); **gols:** 8246; **gols com autor:** 964 (12%); **cartões:** 0.
+- **Jogos:** 2909 (2873 com placar); **gols:** 8250; **gols com autor:** 964 (12%); **cartões:** 0.
 - **Clubes:** 50; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 93 edições; **tabelas publicadas guardadas para conferência:** 682 linhas.
-- **No banco:** sim; **último commit do pacote:** 56be6d25.
+- **No banco:** sim; **último commit do pacote:** 56be6d253.
 - **Observação da competição:** Campeonato da federação de Curaçao (C.V.B., hoje F.F.K.) de 1921 a 2025/26, uma edição por temporada, como a lista da RSSSF (92 títulos); semiprofissional desde 1974 (Sekshon Pagá, depois Promé Divishon). Os torneios não terminados (1923/24, 1939, 1946, 2023/24) entram sem campeão. A Kopa Antiano (Antilhas Holandesas, 1960-2010) fica fora.
 
 ## 2. Edições, fontes e regras
@@ -40,12 +40,13 @@ dos jogos.
 
 ## 3. Conferência
 
-Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
+Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da RSSSF (e a imprensa ou a Wikipédia onde a edição diz; a fonte de cada linha está na classificação) (VIN1-014, GRN1-022).
 
-- **Edições em que todas as tabelas fecham com os jogos:** 21.
-- **Edições com alguma tabela divergente** (6; motivo no relatório, na edição): 1966/67, 1969/70, 2003/04, 2004/05, 2006/07, 2009/10.
+- **Edições em que todas as tabelas fecham com os jogos:** 22.
+- **Edições com alguma tabela divergente** (5; motivo no relatório, na edição): 1966/67, 1969/70, 2003/04, 2004/05, 2009/10.
 - **Edições sem tabela para conferir** (69): 1921, 1921/22, 1923/24, 1924/25, 1925/26, 1926/27, 1928, 1929, 1930, 1931, 1932, 1934/35, 1935/36, 1936/37, 1937/38, 1938, 1939, 1940, 1940-42, 1942/43, 1943/44, 1944-46, 1946, 1947, 1948/49, 1949/50, 1950/51, 1951/52, 1952/53, 1953/54, 1955/56, 1956, 1958/59, 1959/60, 1960/61, 1961/62, 1962/63, 1964/65, 1967/68, 1968/69, 1971/72, 1973, 1974/75, 1976, 1976/77, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990/91, 1991, 1992, 1993, 1994, 1995/96, 1996, 1997, 1998/99, 2000, 2012, 2023/24.
-- **Edições com menos jogos que o esperado:** 2001/02 (113 de 203), 2002/03 (111 de 201), 2005/06 (92 de 182), 2006/07 (110 de 199), 2007/08 (97 de 187).
+- **Edições com menos jogos que o esperado:** 2001/02 (113 de 203), 2002/03 (111 de 201), 2005/06 (92 de 182), 2006/07 (111 de 200), 2007/08 (97 de 187).
+- **Edições só com parte dos jogos** (a página não traz todos; 5): 1980, 1993, 1994, 1997, 2000.
 - **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): 1963/64 (59 de 57), 1965/66 (57 de 56), 1966/67 (57 de 56), 1969/70 (69 de 68), 2009 (154 de 153), 2009/10 (132 de 131).
 
 ## 4. Cobertura de cada campo, por década
@@ -54,7 +55,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 | Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1920s | 9 | 54 | 46% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1920s | 9 | 55 | 45% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1930s | 10 | 108 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1940s | 9 | 0 | — | — | — | — | — | — | — | — |
 | 1950s | 8 | 0 | — | — | — | — | — | — | — | — |
@@ -62,7 +63,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 7 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 10 | 6 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 9 | 8 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 10 | 1071 | 95% | 0% | 99% | 0% | 0% | 0% | 24% | 0.0 |
+| 2000s | 10 | 1073 | 95% | 0% | 99% | 0% | 0% | 0% | 24% | 0.0 |
 | 2010s | 10 | 1010 | 100% | 0% | 99% | 0% | 0% | 0% | 1% | 0.0 |
 | 2020s | 4 | 407 | 100% | 0% | 99% | 0% | 0% | 0% | 22% | 0.0 |
 
@@ -122,25 +123,34 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 **Formato** (fases na ordem, do edicoes.csv):
 
 - 1921: mata-mata
-- 1921/22: sem jogos (só a tabela final)
+- 1921/22: só o campeão
 - 1922/23: pontos corridos
-- 1923/24 a 1924/25: sem jogos (só a tabela final)
+- 1923/24 a 1924/25: só o campeão
 - 1925/26: pontos corridos
-- 1926/27 a 1932: sem jogos (só a tabela final)
+- 1926/27: só o campeão
+- 1928: só o campeão e o vice
+- 1929 a 1930: só o campeão
+- 1931 a 1932: sem jogos (só a tabela final)
 - 1933: pontos corridos
 - 1934/35 a 1936/37: sem jogos (só a tabela final)
 - 1937/38: pontos corridos
-- 1938 a 1962/63: sem jogos (só a tabela final)
+- 1938: sem jogos (só a tabela final)
+- 1939: só o campeão
+- 1940 a 1944-46: só o campeão e o vice
+- 1946: só o campeão
+- 1947 a 1962/63: só o campeão e o vice
 - 1963/64: pontos corridos + desempate
-- 1964/65: sem jogos (só a tabela final)
+- 1964/65: só o campeão e o vice
 - 1965/66 a 1966/67: pontos corridos
-- 1967/68 a 1968/69: sem jogos (só a tabela final)
+- 1967/68 a 1968/69: só o campeão e o vice
 - 1969/70: pontos corridos
 - 1971/72 a 1979: sem jogos (só a tabela final)
 - 1980: jogos incompletos; mata-mata
-- 1981 a 1992: sem jogos (só a tabela final)
+- 1981: só o campeão e o vice
+- 1982 a 1985: sem jogos (só a tabela final)
+- 1986 a 1992: só o campeão e o vice
 - 1993 a 1994: jogos incompletos; mata-mata
-- 1995/96 a 1996: sem jogos (só a tabela final)
+- 1995/96 a 1996: só o campeão e o vice
 - 1997: jogos incompletos; pontos corridos
 - 1998/99: sem jogos (só a tabela final)
 - 2000: jogos incompletos; pontos corridos
@@ -306,7 +316,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1931 | Volharding de Willemstad | Transvaal |
 | 1932 | Jong Holland | Volharding de Willemstad |
 | 1933 | Transvaal | Jong Holland |
-| 1934/35 | Asiento | Hercules |
+| 1934/35 | Asiento | Hercules (Curaçao) |
 | 1935/36 | Jong Holland | Bismarck |
 | 1936/37 | R.C.C. | Jong Holland |
 | 1937/38 | Jong Holland | Volharding de Willemstad |
@@ -422,6 +432,10 @@ Registradas em `coleta/cuw-1/explicacoes.py`; cada uma também aparece no relat�
 - **nedant23 · 111:** «Leonidas       0-2 0-2 2-0 0-1 xxx 0-1» → «»: tabela de confrontos de 1922/23: repete os jogos que a página já lista rodada a rodada, com notação própria ("0x0" = jogo anulado contra o Juliana; a primeira partida acima da diagonal): fica fora da leitura
 - **nedant23 · 112:** «Asiento        0-1 0-5 0-4 1-1 0-4 xxx 1x2» → «»: tabela de confrontos de 1922/23: repete os jogos que a página já lista rodada a rodada, com notação própria ("0x0" = jogo anulado contra o Juliana; a primeira partida acima da diagonal): fica fora da leitura
 
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 1)
+
+- **1925/26 · nedant26:62:** [anulado] jogo do Sparta, que desistiu e teve todos os resultados anulados («withdrew; all results annulled»): fora da soma
+
 ### Tabelas da página que não são da edição (`TABELAS_FORA`, 5)
 
 - **2015 · curacao2015:141:** parte de baixo da tabela de meia temporada ("Halfway Table"), separada da de cima pela linha divisória: parcial
@@ -458,7 +472,8 @@ Regras (docs/coleta/plano-de-coleta.md, seção 2.2), decididas em 02/12/2026:
   Hubentut Fortuna;
 - nome que já existe no banco ou em outro pacote (conferido em 02/12): a cidade (Veendam, Progreso, Stormvogels, Ajax,
   P.S.V., Arsenal, Independiente, Juliana, Volharding e Deportivo Portugués "de Willemstad"); o Santa Cruz (vila de Santa Cruz, em Curaçao) leva
-  a ilha: "Santa Cruz de Curaçao".
+  a ilha: "Santa Cruz de Curaçao"; o Hercules (anos 1920 a 1940) leva o país, "Hercules (Curaçao)", por causa do Hércules
+  da Espanha (trava da D-35, sem acento e caixa, revisão de 24/12).
 
 REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último ano), a primeira que casa vale.
 ```
@@ -476,11 +491,8 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - 60 edições sem jogos: anos sem página da RSSSF (só o campeão e o vice) e anos em que a página só tem as tabelas. Fonte que resolveria: Amigoe di Curaçao (Delpher) e a F.F.K.
 - 1980, 1993, 1994, 1997 e 2000 com jogos incompletos (só a fase final, ou boa parte dos jogos sem placar).
 - A Kopa Antiano (Antilhas Holandesas, 1960-2010) fora do cuw-1: torneio regional, fase 4.
+- Homônimo com o país: "Hercules (Curaçao)" (anos 1920 a 1940; D-35, pelo Hércules da Espanha). 1925/26: o Sparta x Stormvogels "drw" fica anulado (o Sparta desistiu e teve todos os resultados anulados).
 - A ESPN não cobre a liga de Curaçao.
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/cuw-1.md`):
-
-- RC5-055 (media) C rebaixados (regressão) — 1932; 1969/70; 1976; 2001/02; 2003/04; 2004/05; 2014; 2015; 2016: RSSSF: nedant32 'NB: Bismarck promoted, M.S.Z. relegated'; nedant70, tabela da repescagem: 'Wacker ... Relegated'; nedant76 'NB: Victory Boys promoted' (o Portugués perdeu e desistiu); nedant04 'NB: Inter Willemstad rele
 
 ## 10. Arquivos e comandos
 

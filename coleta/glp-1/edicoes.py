@@ -5,7 +5,8 @@ campeão desconhecido (1945/46 e 1958/59), 88 edições:
 - 1937 a 1943: os campeonatos antes e logo depois da fusão das ligas de Grande-Terre (1931) e de Basse-Terre (1933) na
   Fédération Sportive de Guadeloupe (1939); 1939 foi uma final (Racing Club bt AS Redoutable); 1941 foi o primeiro
   campeonato da ilha inteira (nota [*4] da lista);
-- 1944/45 e 1945/46: dois grupos e uma final;
+- 1944/45: dois grupos e uma final ("Championship played by 12 teams (6 in 2 groups)"); 1945/46: só a lista (campeão
+  desconhecido, o CS Moulien em 4º);
 - 1946/47 a 2025/26: a liga única, Division d'Honneur e, de 2017/18 em diante, Régional 1 (4 pontos por vitória, 2 por
   empate e 1 por derrota nas páginas de 1987/88 em diante); 2020/21 a 2022/23 com grupos e playoff;
 - 1996/97: a liga conjunta das Antilhas (6 clubes de Guadalupe e 6 da Martinica, tablesm/martinguad97.html); a lista dá
@@ -190,8 +191,8 @@ _INCOMPLETAS = {
     "1953/54": "a página tem só os 14 jogos do campeão, o Arsenal, e o topo da tabela",
     "1996/97": "a página não tem as rodadas 1, 7 e 13 e seis jogos adiados da liga conjunta das Antilhas",
     "2000/01": "a página não tem parte dos jogos (\"missing\", \"ppd\" e \"-\")",
-    "2002/03": "a página não tem parte dos jogos (adiados e cancelados na greve dos funcionários municipais, \"drw\" e "
-               "\"bt\"/\"lt\" sem placar)",
+    "2002/03": "a página não tem parte dos jogos (adiados e cancelados na greve dos funcionários municipais); os \"drw\" "
+               "(empate) e os \"bt\"/\"lt\" (vitória) entram sem placar",
     "2019/20": "a página tem só a tabela da parada (\"Table at abandonment\")",
     "2020/21": "a página tem só as tabelas dos dois grupos e as do playoff do título e do rebaixamento, na parada",
     "2021/22": "a página tem só as tabelas dos dois grupos e os jogos do playoff",
@@ -255,3 +256,10 @@ _POR["1946/47"].pontos_dados = (2, 1, 0)
 # 1996/97: a tabela da liga conjunta só dá os pontos; 72 pontos do Club Franciscain em 22 jogos só fecham com 4 por vitória
 # (com 3, no máximo 66), como nas outras páginas de Guadalupe ("[4-2-1 point system]", 1987/88 em diante)
 _POR["1996/97"].pontos_dados = (4, 2, 1)
+# 1945/46: a lista dá só "unknown [CS Moulien finished 4th]"; sem página da temporada, a observação diz só isso (GLP1-007)
+_POR["1945/46"].obs = ""
+_POR["1945/46"].sem_campeao = ("campeão desconhecido (lista da RSSSF: \"unknown [CS Moulien finished 4th]\"); o CS Moulien foi o "
+                               "4º (lista da RSSSF)")
+# 2024/25: o US Cambrefort foi excluído ("-.US Cambrefort excluded", sem números) e fica fora da classificação (GLP1-006)
+_POR["2024/25"].obs = ("só a tabela: a página da RSSSF não tem os jogos; o US Cambrefort foi excluído (\"excluded\"; a página "
+                       "não dá os números) e fica fora da classificação")

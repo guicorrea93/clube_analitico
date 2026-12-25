@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 8710 (8690 com placar); **gols:** 24865; **gols com autor:** 22417 (90%); **cartões:** 30214.
 - **Clubes:** 135; **artilheiros:** 30 edições com artilheiro (37 linhas, com empates).
 - **Classificação final:** 63 edições; **tabelas publicadas guardadas para conferência:** 981 linhas.
-- **No banco:** sim; **último commit do pacote:** 56be6d25.
+- **No banco:** sim; **último commit do pacote:** 56be6d253.
 - **Observação da competição:** 1ª divisão dos EUA, uma edição por título, como a lista "Division I" da RSSSF: ASL I (1921/22-1932/33, só tabelas), as duas ligas de 1967 (United Soccer Association e NPSL), NASL (1968-1984, só tabelas) e MLS (1996-2025; campeão = MLS Cup). Sem 1ª divisão de 1985 a 1995. Clubes do Canadá com país CAN.
 
 ## 2. Edições, fontes e regras
@@ -41,12 +41,13 @@ ligas de 2º nível de 1985-1995 (APSL, A-League), a US Open Cup e a Leagues Cup
 
 ## 3. Conferência
 
-Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
+Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da RSSSF (e a imprensa ou a Wikipédia onde a edição diz; a fonte de cada linha está na classificação) (VIN1-014, GRN1-022).
 
 - **Edições em que todas as tabelas fecham com os jogos:** 28.
 - **Edições com alguma tabela divergente** (0; motivo no relatório, na edição): nenhuma.
 - **Edições sem tabela para conferir** (35): 1921/22, 1922/23, 1923/24, 1924/25, 1925/26, 1926/27, 1927/28, 1928/29, 1929, 1929/30, 1930, 1931, 1932, 1932/33, 1967 USA, 1967 NPSL, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1997, 1998.
 - **Edições com menos jogos que o esperado:** nenhuma.
+- **Edições só com parte dos jogos** (a página não traz todos; 0): nenhuma.
 - **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): nenhuma.
 
 ## 4. Cobertura de cada campo, por década
@@ -351,6 +352,10 @@ Registradas em `coleta/usa-1/explicacoes.py`; cada uma também aparece no relat�
 - **usa01 · 317:** «36-47  21» → «36-47  23»: Colorado Rapids 2001: 23 pontos (5V 8E), não 21
 - **asli · 355:** «31   0   8  14» → «31   9   8  14»: Pawtucket Rangers (J&P Coats) 1930: 9 V (a página traz 0; 9 pela soma dos jogos e pelos pontos)
 
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 1)
+
+- **2000 · usa00:455:** [extra = {'obs': 'minijogo de desempate da série, no mesmo dia do 3º jogo (a página: "Third Leg Minigame")'}] minijogo de desempate ("Third Leg Minigame"), jogo à parte no dia do 3º jogo
+
 ### Jogos acrescentados à mão (a página traz em texto corrido) (`EXTRAS`, 2)
 
 - **2004:** New York Red Bulls 0-1 DC United (, transfermarkt:MLS1/2003) jogo que a ESPN não tem: MetroStars 0-1 D.C. United (transfermarkt, gesamtspielplan MLS1 2004; a data no fuso do site)
@@ -420,7 +425,8 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 ## 9. Pendências e próximos passos
 
 - ASL I (1921/22-1932/33), 1967 e NASL (1968-1984) só com as tabelas: a RSSSF não tem os jogos (os playoffs só em texto). Fonte que resolveria: os livros de Colin Jose ("NASL: A Complete Record", "The American Soccer League 1921-1931") ou jornais da época.
-- MLS 1997 e 1998 só com as tabelas: a RSSSF não tem os jogos e a ESPN começa em 2002. Fonte que resolveria: os arquivos de jogos da MLS (mlssoccer.com) ou a Wikipédia de cada temporada.
+- MLS 1997 e 1998 só com as tabelas: a RSSSF não tem os jogos e a ESPN começa em 2002. O ogol do cache tem 173 jogos de 1997 e 176 de 1998, sem ordem de importar (D-78/D-139). Fonte que resolveria: os arquivos de jogos da MLS (mlssoccer.com), a Wikipédia de cada temporada ou o ogol, se o Guilherme mandar.
+- 2000: o minijogo de desempate da semifinal (Kansas City 1-0 Los Angeles, no mesmo dia do 3º jogo, 06/10) é jogo de verdade (DOBROS_OK).
 - 2004: falta um DC United x New York Red Bulls (a ESPN não tem; a RSSSF só tem as tabelas).
 - Temporada 2026 da MLS: entra depois da final (18/12/2026).
 - Identidades a conferir pela revisão: Philadelphia Field Club de 1921/22 = Bethlehem Steel; os dois New York Giants da ASL (New York Soccer Club e New York Giants); os clubes da NASL separados dos da MLS com o mesmo nome.

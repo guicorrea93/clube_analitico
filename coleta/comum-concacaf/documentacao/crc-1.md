@@ -6,9 +6,9 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 
 - **Edições:** 123, de 1921 a 2026 Clausura; 74 sem jogos.
 - **Jogos:** 7063 (7059 com placar); **gols:** 19004; **gols com autor:** 2995 (16%); **cartões:** 0.
-- **Clubes:** 57; **artilheiros:** 2 edições com artilheiro (2 linhas, com empates).
+- **Clubes:** 57; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 123 edições; **tabelas publicadas guardadas para conferência:** 1333 linhas.
-- **No banco:** sim; **último commit do pacote:** 56be6d25.
+- **No banco:** sim; **último commit do pacote:** 56be6d253.
 - **Observação da competição:** 1ª divisão da Costa Rica de 1921 ao Clausura 2026, uma edição por título, como a contagem oficial da UNAFUT (lista da RSSSF): um campeão por ano até 2006/07 (1961 com duas entidades rivais; 1954 e 1956 sem campeonato), Apertura e Clausura de 2007/08 em diante. Até 1995/96 quase só tabelas.
 
 ## 2. Edições, fontes e regras
@@ -40,12 +40,13 @@ regular vem da ESPN.
 
 ## 3. Conferência
 
-Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
+Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da RSSSF (e a imprensa ou a Wikipédia onde a edição diz; a fonte de cada linha está na classificação) (VIN1-014, GRN1-022).
 
 - **Edições em que todas as tabelas fecham com os jogos:** 40.
 - **Edições com alguma tabela divergente** (4; motivo no relatório, na edição): 1998/99, 2000/01, 2002/03, 2003/04.
 - **Edições sem tabela para conferir** (79): 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939, 1940, 1941, 1942, 1943, 1944, 1945, 1946, 1947, 1948, 1949, 1950, 1951, 1952, 1953, 1955, 1957, 1958, 1959, 1960, 1961 Asofútbol, 1961 Federación, 1962, 1963, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986/87, 1987/88, 1988/89, 1989/90, 1990/91, 1991/92, 1992/93, 1993/94, 1994/95, 1995/96, 1996/97, 2010 Apertura, 2011 Clausura, 2011 Apertura, 2012 Clausura.
 - **Edições com menos jogos que o esperado:** 1997/98 (222 de 318), 2003/04 (265 de 266).
+- **Edições só com parte dos jogos** (a página não traz todos; 4): 2010 Apertura, 2011 Clausura, 2011 Apertura, 2012 Clausura.
 - **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): 2001/02 (267 de 266), 2020 Clausura (138 de 137).
 
 ## 4. Cobertura de cada campo, por década
@@ -61,7 +62,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 11 | 0 | — | — | — | — | — | — | — | — |
 | 1970s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 10 | 0 | — | — | — | — | — | — | — | — |
-| 1990s | 10 | 974 | 70% | 0% | 96% | 0% | 0% | 0% | 0% | 0.0 |
+| 1990s | 10 | 974 | 69% | 0% | 96% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 12 | 2185 | 85% | 22% | 95% | 18% | 1% | 0% | 25% | 0.0 |
 | 2010s | 20 | 2250 | 100% | 98% | 94% | 88% | 32% | 0% | 25% | 0.0 |
 | 2020s | 13 | 1654 | 100% | 100% | 95% | 100% | 100% | 0% | 0% | 0.0 |
@@ -167,7 +168,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Formato** (fases na ordem, do edicoes.csv):
 
-- 1921 a 1995/96: sem jogos (só a tabela final)
+- 1921 a 1990/91: sem jogos (só a tabela final)
+- 1991/92: só o campeão e o vice
+- 1992/93: sem jogos (só a tabela final)
+- 1993/94: só o campeão e o vice
+- 1994/95 a 1995/96: sem jogos (só a tabela final)
 - 1996/97 a 1997/98: pontos corridos + mata-mata
 - 1998/99 a 1999/00: pontos corridos
 - 2000/01 a 2001/02: pontos corridos + mata-mata
@@ -466,7 +471,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2025 Apertura | Alajuelense | Saprissa |
 | 2026 Clausura | Herediano | Saprissa |
 
-**Rebaixados marcados na classificação:** 63 em 57 edições (só onde a tabela publicada marca a queda); quem mais caiu: Turrialba (5), San Carlos (5), Universidad de Costa Rica (4), Uruguay de Coronado (4), Orión (3).
+**Rebaixados marcados na classificação:** 64 em 58 edições (só onde a tabela publicada marca a queda); quem mais caiu: Turrialba (5), San Carlos (5), Universidad de Costa Rica (4), Uruguay de Coronado (4), Ramonense (4).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -523,10 +528,8 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - Apertura 2010 a Clausura 2012: fase regular só com a tabela; a ESPN desses anos tem jogos adiados repetidos e jogos faltando.
 - Autores dos gols e cartões: a RSSSF quase não traz autores e a ESPN (crc.1) só traz gols, e em poucos anos; não há cartões. Fonte que resolveria: o site da UNAFUT ou o ogol.
 - Erros de um resultado na própria página em 1998/99 e 2000/01; derrota para os dois clubes em 2002/03 (San Carlos x Herediano); um jogo faltando em 2003/04: explicados no relatório.
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/crc-1.md`):
-
-- RC5-109 (media) B rebaixados (perdedor da repescagem readmitido) — 1949: cos49 l.41-52: repescagem La Libertad 1-0 Uruguay, Uruguay 4-3 e 4-2 no desempate, e 'NB: Uruguay promoted; La Libertad were readmitted to the first level'. A regra do perdedor sem frase (_perdedor_playoff) não olha a no
+- Teste de carga travado pela D-35 (Orión x Orion): fica "Orión" aqui (a liga mais antiga), e o pacote da lca-1 já usa "Orion (Santa Lúcia)"; mas o banco ainda tem o "Orion" antigo da lca-1. A trava some com a recarga da lca-1 (sem ela, a carga da crc-1 dá OK).
+- 1988/89: o bônus do Saprissa ("[1,0]", "bonus for winning 9-match stages") leva o motivo da página (MOTIVO_AJUSTE).
 
 ## 10. Arquivos e comandos
 

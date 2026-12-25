@@ -6,9 +6,9 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 
 - **Edições:** 95, de 1933 a 2026 Apertura; 46 sem jogos.
 - **Jogos:** 4776 (4762 com placar); **gols:** 13970; **gols com autor:** 3389 (24%); **cartões:** 0.
-- **Clubes:** 48; **artilheiros:** 4 edições com artilheiro (4 linhas, com empates).
+- **Clubes:** 48; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 95 edições; **tabelas publicadas guardadas para conferência:** 552 linhas.
-- **No banco:** sim; **último commit do pacote:** 56be6d25.
+- **No banco:** sim; **último commit do pacote:** 81bd364e3.
 - **Observação da competição:** Campeonato Nacional da Nicarágua de 1933 ao Apertura 2026, uma edição por título, como a lista de campeões da RSSSF (95 títulos): um campeão por ano até 2002/03 (de 1933 a 1984 só o campeão; anos sem campeonato sem edição), Apertura e Clausura em 2003/04 e 2004/05, um título por temporada de 2005/06 a 2016/17 (final entre os campeões do Apertura e do Clausura) e Apertura e Clausura de 2017/18 em diante.
 
 ## 2. Edições, fontes e regras
@@ -37,12 +37,13 @@ RSSSF (tablesn/nicachamp.html, 95 títulos). Escopo aprovado pelo Guilherme em 1
 
 ## 3. Conferência
 
-Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
+Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da RSSSF (e a imprensa ou a Wikipédia onde a edição diz; a fonte de cada linha está na classificação) (VIN1-014, GRN1-022).
 
 - **Edições em que todas as tabelas fecham com os jogos:** 38.
 - **Edições com alguma tabela divergente** (0; motivo no relatório, na edição): nenhuma.
 - **Edições sem tabela para conferir** (57): 1933, 1934, 1939, 1940, 1941, 1942, 1943, 1944, 1945, 1946, 1947, 1948, 1949, 1950, 1951, 1953, 1954, 1955, 1956, 1958, 1959, 1960, 1961, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1994/95, 1995/96, 1996/97, 1997/98, 1998/99, 2011/12.
 - **Edições com menos jogos que o esperado:** nenhuma.
+- **Edições só com parte dos jogos** (a página não traz todos; 10): 1985, 1987, 1988, 1989, 1990, 1991, 1995/96, 1996/97, 1997/98, 2011/12.
 - **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): 2004 Apertura (96 de 95), 2006/07 (163 de 162), 2010/11 (143 de 142), 2013/14 (193 de 192).
 
 ## 4. Cobertura de cada campo, por década
@@ -120,13 +121,16 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Formato** (fases na ordem, do edicoes.csv):
 
-- 1933 a 1984: sem jogos (só a tabela final)
+- 1933 a 1947: só o campeão
+- 1948: só o campeão e o vice
+- 1949 a 1984: só o campeão
 - 1985: jogos incompletos; mata-mata
-- 1986: sem jogos (só a tabela final)
+- 1986: só o campeão
 - 1987 a 1988: jogos incompletos; mata-mata
 - 1989 a 1990: jogos incompletos; pontos corridos + mata-mata
 - 1991: jogos incompletos; mata-mata
-- 1992 a 1994/95: sem jogos (só a tabela final)
+- 1992 a 1994: só o campeão
+- 1994/95: só o campeão e o vice
 - 1995/96: jogos incompletos; pontos corridos + mata-mata
 - 1996/97: jogos incompletos; mata-mata
 - 1997/98: jogos incompletos; pontos corridos + mata-mata
@@ -208,16 +212,16 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1948: RSSSF nica48: Ferrocarril e Diriangén terminaram empatados em pontos; o Diriangén não aceitou o desempate em três jogos em Managua e perdeu por W.O.; Ferrocarril campeão; sem tabela completa nem jogos
 - 1949: só o campeão (lista da RSSSF, nicachamp.html): a RSSSF não tem tabelas nem jogos desta época
 - 1950: só o campeão (lista da RSSSF, nicachamp.html): a RSSSF não tem tabelas nem jogos desta época
-- 1951: só o campeão (lista da RSSSF, nicachamp.html): a RSSSF não tem tabelas nem jogos desta época
+- 1951: só o campeão (lista da RSSSF, nicachamp.html): a RSSSF não tem tabelas nem jogos desta época; a Wikipédia es/en chama esta edição de 1951-52 (mesmo campeão); fica o rótulo da lista da RSSSF
 - 1953: só o campeão (lista da RSSSF, nicachamp.html): a RSSSF não tem tabelas nem jogos desta época
 - 1954: só o campeão (lista da RSSSF, nicachamp.html): a RSSSF não tem tabelas nem jogos desta época
 - 1955: só o campeão (lista da RSSSF, nicachamp.html): a RSSSF não tem tabelas nem jogos desta época
-- 1956: só o campeão (lista da RSSSF, nicachamp.html): a RSSSF não tem tabelas nem jogos desta época
+- 1956: só o campeão (lista da RSSSF, nicachamp.html): a RSSSF não tem tabelas nem jogos desta época; a Wikipédia es/en chama esta edição de 1956-57 (mesmo campeão); fica o rótulo da lista da RSSSF
 - 1958: só o campeão (lista da RSSSF, nicachamp.html): a RSSSF não tem tabelas nem jogos desta época
 - 1959: só o campeão (lista da RSSSF, nicachamp.html): a RSSSF não tem tabelas nem jogos desta época
 - 1960: só o campeão (lista da RSSSF, nicachamp.html): a RSSSF não tem tabelas nem jogos desta época
-- 1961: só o campeão (lista da RSSSF, nicachamp.html): a RSSSF não tem tabelas nem jogos desta época
-- 1965: só o campeão (lista da RSSSF, nicachamp.html): a RSSSF não tem tabelas nem jogos desta época
+- 1961: só o campeão (lista da RSSSF, nicachamp.html): a RSSSF não tem tabelas nem jogos desta época; a Wikipédia es/en chama esta edição de 1961-62 (mesmo campeão); fica o rótulo da lista da RSSSF
+- 1965: só o campeão (lista da RSSSF, nicachamp.html): a RSSSF não tem tabelas nem jogos desta época; a Wikipédia es/en chama esta edição de 1964-65 (mesmo campeão); fica o rótulo da lista da RSSSF
 - 1966: só o campeão (lista da RSSSF, nicachamp.html): a RSSSF não tem tabelas nem jogos desta época
 - 1967: só o campeão (lista da RSSSF, nicachamp.html): a RSSSF não tem tabelas nem jogos desta época
 - 1968: só o campeão (lista da RSSSF, nicachamp.html): a RSSSF não tem tabelas nem jogos desta época
@@ -229,8 +233,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1974: só o campeão (lista da RSSSF, nicachamp.html): a RSSSF não tem tabelas nem jogos desta época
 - 1975: só o campeão (lista da RSSSF, nicachamp.html): a RSSSF não tem tabelas nem jogos desta época
 - 1976: só o campeão (lista da RSSSF, nicachamp.html): a RSSSF não tem tabelas nem jogos desta época
-- 1977: só o campeão (lista da RSSSF, nicachamp.html): a RSSSF não tem tabelas nem jogos desta época
-- 1980: só o campeão (lista da RSSSF, nicachamp.html): a RSSSF não tem tabelas nem jogos desta época
+- 1977: só o campeão (lista da RSSSF, nicachamp.html): a RSSSF não tem tabelas nem jogos desta época; a Wikipédia es/en chama esta edição de 1977-78 (mesmo campeão); fica o rótulo da lista da RSSSF
+- 1980: só o campeão (lista da RSSSF, nicachamp.html): a RSSSF não tem tabelas nem jogos desta época; a Wikipédia es/en chama esta edição de 1979-80 (mesmo campeão); fica o rótulo da lista da RSSSF
 - 1981: RSSSF nica81: Liguilla com Conarca e Diriangén (uma vitória cada); Diriangén campeão; sem tabela nem jogos
 - 1982: só o campeão (lista da RSSSF, nicachamp.html): a RSSSF não tem tabelas nem jogos desta época
 - 1983: só o campeão (lista da RSSSF, nicachamp.html): a RSSSF não tem tabelas nem jogos desta época
@@ -376,7 +380,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2026 Clausura | Real Estelí | Diriangén |
 | 2026 Apertura | Real Estelí | Managua FC |
 
-**Rebaixados marcados na classificação:** 32 em 25 edições (só onde a tabela publicada marca a queda); quem mais caiu: Chinandega FC (4), Barrio Cuba (2), San Marcos FC (2), Xilotepelt (2), Real Madriz (2).
+**Rebaixados marcados na classificação:** 38 em 29 edições (só onde a tabela publicada marca a queda); quem mais caiu: Chinandega FC (4), Xilotepelt (3), San Marcos FC (3), Real Madriz (3), Barrio Cuba (2).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -410,7 +414,7 @@ Registradas em `coleta/nca-1/explicacoes.py`; cada uma também aparece no relat�
 - **1998/99 · nica99:18:** tabela depois da 25ª rodada (a página a repete na linha 216; as rodadas 26 e 27 vêm depois)
 - **1998/99 · nica99:218:** tabela depois da 25ª rodada (as rodadas 26 e 27 vêm depois, linha 238)
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 21)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 25)
 
 - **1988:** final América bt Diriangén: vitória sem placar ("bt", "beat"): entra como vitória do primeiro clube, sem placar conhecido (como no sur-1)
 - **1989:** a página nica89 põe na final "América bt Walter Ferretti", a mesma linha da página de 1990; a lista de campeões da RSSSF dá o Diriangén campeão de 1989: vale a lista, e a final de nica89 sai (CORRIGE)
@@ -423,9 +427,13 @@ Registradas em `coleta/nca-1/explicacoes.py`; cada uma também aparece no relat�
 - **1998/99:** a tabela da página é a da 25ª rodada (as rodadas 26 e 27 vêm depois, e três jogos ficaram sem placar: "Chinandega - Jalapa", "San Marcos - Barrio Cuba", "Matagalpa - Jalapa"); a classificação é calculada (D-02: fase alcançada e todos os jogos)
 - **1998/99:** "FC Carazo (San Marcos)" da tabela é o San Marcos dos jogos (San Marcos FC)
 - **1999/00:** Chinandega: a tabela marca "Relegated", mas a página diz "Chinandega's relegation apparently revoked" (jogou 2000/01): não conta como rebaixado
+- **1999/00:** disputa do 3º lugar "San Marcos w/o Estelí [Estelí dns]": W.O. para o San Marcos (entra na conta dos dois clubes); o San Marcos fica em 3º e o Real Estelí em 4º
 - **2005/06:** América x Real Estelí de 30/10/2005 (Apertura, rodada 15): não jogado por choque de uniformes; o árbitro deu 3-0 ao América, mas a federação mandou jogar de novo: vale o jogo de 16/11 (Real Estelí 1-0), e o de 30/10 sai
 - **2005/06:** título decidido na "Overall Championship Final" entre o campeão do Apertura (Diriangén) e o do Clausura (Real Estelí): Diriangén pelo gol fora
 - **2006/07:** a página não traz final entre os campeões: a final do Clausura (Real Estelí x Real Madriz) é seguida de "Champions: Real Estelí"; campeão e vice pela lista
+- **2006/07:** Scorpión rebaixado à força ("NB: Scorpión forcibly relegated to third level"): fica no fim, abaixo do Bluefields, como na tabela acumulada ("-.Scorpión", abaixo da linha; NCA1-003)
+- **2026 Apertura:** San Marcos x Matagalpa de 24/10/2026: a RSSSF dá W.O. 0-3 ("awarded 0-3; originally 0-0"), e a tabela da Liga Primera de 03/12 (na Wikipédia es) conta o 0-0 de campo; fica a RSSSF, com a divergência na observação do jogo (a ordem final não muda; NCA1-004)
+- **2026 Clausura:** Real Madriz rebaixado pela La Prensa (26/04/2026) e pela Wikipédia es: a página nica2026 não traz nota de rebaixamento (NCA1-002)
 - **2007/08:** Real Estelí ganhou o Apertura e o Clausura: campeão sem final
 - **2008/09:** Real Estelí ganhou o Apertura e o Clausura: campeão sem final
 - **2009/10:** a "Grand Final" (Real Estelí x Walter Ferretti) vem depois da tabela acumulada na página: entra como a final da temporada
@@ -480,6 +488,19 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - Identidades pela lista de fundações da RSSSF (nicafound.html): Indígenas de Matagalpa = Matagalpa FC; San Francisco FC = Masachapa FC; Deportivo Jalapa e ART Jalapa, Deportivo Masachapa e San Francisco Masachapa separados. Club de Sébaco (2001/02) e Deportivo Sébaco (2014-2018) separados sem fonte que diga se são o mesmo clube.
 - A ESPN não cobre a liga; o ogol só para os escudos (data/cache/ogol-nca-1/).
 - O Apertura 2026 (nica2027.html) entrou em 23/12, depois da final de 19/12 (Real Estelí nos pênaltis), nas pendências da revisão.
+- Abertos da revisão de 24/12: NCA1-007 (as tabelas da Wikipédia es de 2023 Apertura e 2025 Clausura divergem da RSSSF; falta uma 3ª fonte, e fica a RSSSF); NCA1-008 (recarga do banco e do painel: o pacote está pronto, o testar_carga dá OK); NCA1-010 (no painel, mostrar "–" onde o pacote não tem gols, 1997/98).
+- 1999/00: quem ganhou por W.O. a disputa do 3º lugar fica em 3º (San Marcos 3º, Real Estelí 4º). 2006/07: Scorpión em 10º, abaixo da linha (ABAIXO_DA_LINHA). 2026 Clausura: Real Madriz rebaixado pela La Prensa.
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/nca-1.md`):
+
+- NCA1-001 (alta) B rebaixados — 1998/99; 2006/07; 2007/08; 2013/14: nica99 l.243: "First six (after 27 rounds) qualify for Hexagonal, bottom team relegated" (o último é o Matagalpa; Bautista e Masachapa "apparently withdrew", não caíram); nica07 l.397-399: "-.Scorpión (Chinandega) 27 7 2
+- NCA1-002 (alta) B rebaixados — 2026 Clausura: A página nica2026 da RSSSF não tem tabela anual nem nota de rebaixamento, mas: La Prensa 26/04/2026 ("el Real Madriz descendió una temporada después de haber regresado a la máxima categoría"; "La UNAN quedó en el penúlti
+- NCA1-003 (media) B classificação — 2006/07: nica07 l.384-399 (Aggregate Table): "9.Deportivo Bluefields ... 23 Relegation Playoff" e, abaixo da linha, "-.Scorpión ... 23 Relegated"; "due to this, Bluefields (who had otherwise finished last on goal difference) will
+- NCA1-004 (media) C jogos — 2026 Apertura: Wikipédia es, Torneo Apertura 2026 (Nicaragua): matriz "partido_SMA_MAT = 0-0" e tabela (fonte ligaprimera.com, atualizada em 03/12/2026) com San Marcos 5-3-10 18-28 e Matagalpa 3-1-14 9-41, isto é, o 0-0 de campo; a RSS
+- NCA1-005 (media) D artilheiros — 2008/09; 2009/10; 2010/11; 2013/14: D-75: artilheiro só onde duas fontes se conferem. As páginas nica09, nica2010, nica2011 e nica2014 não têm lista de artilheiros; a Wikipédia es (Liga Primera de Nicaragua, "Máximo goleador") só tem de 2017 Apertura em di
+- NCA1-006 (baixa) A edições — 1951; 1956; 1961; 1965; 1977; 1980: Wikipédia es (Liga Primera de Nicaragua, tabela de campeões e Palmarés) e en (Liga Primera, List of champions) dão 1951-52, 1956-57, 1961-62, 1964-65, 1977-78 e 1979-80 para os mesmos campeões; a en "List of Liga Primera
+- NCA1-007 (baixa) C jogos — 2023 Apertura; 2025 Clausura: Wikipédia es (Torneo Apertura 2023 e Torneo Clausura 2025 (Nicaragua), tabelas com fonte ligaprimera.com): 2023 Apertura SF Masachapa 5-3-10 16-35, Real Estelí 13-2-3 37-10, Matagalpa 5-4-9 24-27; 2025 Clausura Sébaco 18
+- NCA1-009 (baixa) E clubes — várias (1933-1986): A coleta não usou a Wikipédia (só a RSSSF; não há data/coleta/nca-1/wikipedia/); o nome vem da lista da RSSSF (nicachamp.html). | SUGESTÃO: rótulo "rsssf-lista:" em vez de "wikipedia:"; mexer em: coleta/nca-1/importar.py
 
 ## 10. Arquivos e comandos
 

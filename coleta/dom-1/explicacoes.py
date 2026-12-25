@@ -64,7 +64,9 @@ EXPLICACOES: dict[str, list[str]] = {
              "lista da RSSSF); 1ª fase por zonas (Norte e Sur), quartas, semifinais, 3º lugar e final",
              "a página não tem todos os jogos da Zona Sur (\"Sporting and Bayaguana apparently have various matches in "
              "hand\") e as tabelas finais só têm os pontos: as tabelas depois da 2ª rodada ficam fora da conferência",
-             f"semifinais Jarabacoa bt Sporting e Bayaguana bt La Romana: {_BT}"],
+             f"semifinais Jarabacoa bt Sporting e Bayaguana bt La Romana: {_BT}; a página dá só o intervalo "
+             "(\"Semifinals [Dec 10,11]\"): os dois ficam sem data, com \"data entre ...\" na observação (RC5-156)",
+             "Domingo Savio x Salcedo \"drw\" (5ª rodada, 02/10): empate sem placar conhecido"],
     "2006": ["Campeonato Nacional (XXXVII Torneo Nacional): sem Liga Mayor em 2006, a competição mais alta do ano; a página "
              "tem só três rodadas e algumas datas da 1ª fase (por zona, sem tabelas) e o mata-mata; a classificação é o "
              "campeão (La Vega) e o vice da final (San Cristóbal)",
@@ -74,8 +76,8 @@ EXPLICACOES: dict[str, list[str]] = {
              "provincial)\"",
              "campeão: a RSSSF (lista e página) dá \"La Vega\", a Wikipédia es \"La Vega (selección provincial)\"; a Wikipédia en "
              "dá o título ao Domingo Savio (La Vega): fica o da RSSSF"],
-    "2007": ["Moca x Jarabacoa \"drw\" (empate sem placar): fica de fora (os empates sem placar não entram), e a tabela "
-             "publicada, que conta o jogo, diverge do Moca FC e do Jarabacoa FC em um empate",
+    "2007": ["Moca x Jarabacoa \"drw\" (21/06): entra como empate sem placar conhecido (o leitor comum, revisão de 24/12), e "
+             "a tabela publicada, que conta o jogo, fecha com os jogos",
              f"Casa España bt Dep. Pantoja e Barcelona bt Jarabacoa: {_BT}",
              "campeão Barcelona FC, vice Deportivo Pantoja (\"Runners-Up\" da página e a tabela)"],
     "2010": ["\"remaining matches not played due to irrelevance\": os jogos que faltavam não foram jogados (n/p)"],

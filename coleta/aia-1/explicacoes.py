@@ -86,7 +86,8 @@ EXPLICACOES: dict[str, list[str]] = {
                 "a Knock-out Cup e o torneio de bairros Orlando Johnson ficam de fora"],
     "2010/11": ["participantes (7, a página): Roaring Lions, Attackers, Doc's United, Spartans FC, Strikers, Salsa Ballers e "
                 "Kicks United; só os 3 primeiros têm posição",
-                "artilheiro: Glenville Allen (Kicks United), 14 gols (\"Topscorer\", a página)",
+                "a página dá o artilheiro (\"Topscorer\": Glenville Allen, do Kicks United, 14 gols), mas é uma fonte só e ele "
+                "fica fora do artilheiros.csv (D-75; revisão de 24/12, AIA1-002)",
                 "a Soccerama 2010 e a final da Knock-out (Kicks United venceu o Roaring Lions, sem placar) ficam de fora"],
     "2011/12": ["participantes (7, a página): Spartans International, Attackers, Doc's United, Salsa Ballers, Strikers, Kicks "
                 "United e Roaring Lions; a página tem só os jogos do Attackers nas 6 primeiras rodadas, sem placar"],

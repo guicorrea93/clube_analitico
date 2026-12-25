@@ -1,4 +1,4 @@
-"""Casa os jogos da RSSSF com outras fontes (copiado de coleta/hon-1/). Em Antígua e Barbuda não há 2ª fonte dos jogos: a ESPN não
+"""Casa os jogos da RSSSF com outras fontes (copiado de coleta/hon-1/). Em Barbados não há 2ª fonte dos jogos: a ESPN não
 cobre a liga e o ogol fica só para os escudos (data/cache/ogol-brb-1/); as funções ficam para quando houver.
 """
 from __future__ import annotations

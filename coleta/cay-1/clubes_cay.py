@@ -56,16 +56,18 @@ from rsssf_concacaf import chave  # noqa: E402
 
 _N = lambda c=None: (c, c, "CAY")   # noqa: E731
 _P = " (Ilhas Cayman)"
+# cidades: George Town para Academy SC, Roma United e Sunset FC pela Wikipédia en (Clubs) e para o 345 FC pela es
+# (CAY1-009, revisão de 24/12)
 CLUBES: dict[str, tuple[str | None, str | None, str]] = {
     "Scholars International": _N("West Bay"), "By-Rite Stars": _N("George Town"), "By-Rite Stars B": _N("George Town"),
     "Hadsphaltic Eagles": _N(), "Hadsphaltic Mets": _N(), "West Bay Lions": _N("West Bay"), "West Bay Lions B": _N("West Bay"),
     "McAlpine": _N("George Town"), "Cayman National Bank": _N("George Town"), "West Bay United": _N("West Bay"),
     "Strikers FC" + _P: _N("George Town"), "Commodity Strikers": _N(), "Innkeepers": _N(), "George Town SC": _N("George Town"),
     "Western Union FC": _N("George Town"), "East End United": _N("East End"), "Nissan United": _N("Bodden Town"),
-    "Bodden Town FC": _N("Bodden Town"), "Cayman Turtle Farm": _N(), "Roma United": _N(), "Tigers FC": _N("Savannah"),
-    "Elite SC": _N("West Bay"), "Future SC": _N("West Bay"), "Sunset FC": _N(), "North Side SC": _N("North Side"),
-    "Academy SC": _N(), "Cayman Athletic SC": _N(), "Latinos FC": _N("George Town"), "FC International": _N("George Town"),
-    "Naya Sporting": _N(), "Alliance FC": _N(), "Cayman Brac FC": _N("Cayman Brac"), "345 FC": _N(),
+    "Bodden Town FC": _N("Bodden Town"), "Cayman Turtle Farm": _N(), "Roma United": _N("George Town"), "Tigers FC": _N("Savannah"),
+    "Elite SC": _N("West Bay"), "Future SC": _N("West Bay"), "Sunset FC": _N("George Town"), "North Side SC": _N("North Side"),
+    "Academy SC": _N("George Town"), "Cayman Athletic SC": _N(), "Latinos FC": _N("George Town"), "FC International": _N("George Town"),
+    "Naya Sporting": _N(), "Alliance FC": _N(), "Cayman Brac FC": _N("Cayman Brac"), "345 FC": _N("George Town"),
     "Police" + _P: _N("George Town"), "Ramoon's Rangers": _N(), "Roper's Rovers": _N(), "Her Majesty's Prison": _N(),
     "Traffic United": _N(), "West Bay Dodgers": _N("West Bay"), "Kiwanis": _N("North Side"), "Cable & Wireless" + _P: _N(),
     "Aliens and Exiles": _N(), "Cable & Wireless Exiles": _N(), "The Aliens": _N(), "Juventus" + _P: _N(),

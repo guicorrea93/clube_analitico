@@ -10,7 +10,8 @@ Regras (docs/coleta/plano-de-coleta.md, seção 2.2), decididas em 02/12/2026:
   Hubentut Fortuna;
 - nome que já existe no banco ou em outro pacote (conferido em 02/12): a cidade (Veendam, Progreso, Stormvogels, Ajax,
   P.S.V., Arsenal, Independiente, Juliana, Volharding e Deportivo Portugués "de Willemstad"); o Santa Cruz (vila de Santa Cruz, em Curaçao) leva
-  a ilha: "Santa Cruz de Curaçao".
+  a ilha: "Santa Cruz de Curaçao"; o Hercules (anos 1920 a 1940) leva o país, "Hercules (Curaçao)", por causa do Hércules
+  da Espanha (trava da D-35, sem acento e caixa, revisão de 24/12).
 
 REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último ano), a primeira que casa vale.
 """
@@ -34,7 +35,7 @@ _N = {  # nome de exibição -> cidade (região: Curaçao)
     "Sparta": W, "Juliana de Willemstad": W, "Volharding de Willemstad": W, "Leonidas": W, "Progreso de Willemstad": W, "Asiento": W,
     "Bismarck": W, "D.F.C.": W, "Paramaribo": W, "Stormvogels de Willemstad": W, "R.C.C.": W, "Transvaal": W,
     "Trappers": W, "Trekvogels": W, "M.V.V.": W, "Go Ahead": W, "Republiek": W, "M.S.Z.": W,
-    "Hercules": W, "M.S.V.": W, "Ajax de Willemstad": W, "Atletico": W, "Be Quick": W,
+    "Hercules (Curaçao)": W, "M.S.V.": W, "Ajax de Willemstad": W, "Atletico": W, "Be Quick": W,
     "Feijenoord": W, "D.D.V.O.": W, "P.S.V. de Willemstad": W, "Hilversum": W, "Hollandia": W,
     "D.C.C.": W, "Jong Curaçao": W, "Arsenal de Willemstad": W, "Atlantico": W, "Independiente de Willemstad": W,
     "Les Etrangers": W, "Nemesis": W, "Three Stars": W,
@@ -61,7 +62,7 @@ REGRAS: list[tuple[str, str, int, int]] = [
     (r"stormvogels", "Stormvogels de Willemstad", 1920, 1935), (r"r ?c ?c", "R.C.C.", 1925, 1945),
     (r"transvaal", "Transvaal", 1925, 1955), (r"trappers", "Trappers", 1925, 1940), (r"trekvogels", "Trekvogels", 1925, 1940),
     (r"m ?v ?v", "M.V.V.", 1925, 1940), (r"go ahead", "Go Ahead", 1925, 1940),
-    (r"republiek", "Republiek", 1925, 1940), (r"m ?s ?z", "M.S.Z.", 1925, 1940), (r"hercules", "Hercules", 1925, 1945),
+    (r"republiek", "Republiek", 1925, 1940), (r"m ?s ?z", "M.S.Z.", 1925, 1940), (r"hercules", "Hercules (Curaçao)", 1925, 1945),
     (r"m ?s ?v", "M.S.V.", 1925, 1940), (r"ajax", "Ajax de Willemstad", 1925, 1940), (r"atletico", "Atletico", 1930, 1945),
     (r"be quick", "Be Quick", 1930, 1945), (r"fe(ij|y|ĳ)enoord", "Feijenoord", 1930, 1945),
     (r"d ?d ?v ?o|d ?v ?v ?o", "D.D.V.O.", 1930, 1945), (r"p ?s ?v", "P.S.V. de Willemstad", 1930, 1955),

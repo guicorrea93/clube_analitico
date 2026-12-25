@@ -63,8 +63,10 @@ CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
 CORRIGE: dict[tuple[str, str], dict] = {
     # RC5-117: "Ajax awd Transvaal [annulled; awarded 5-0, Transvaal dns]": o Transvaal desistiu e todos os resultados dele
     # foram anulados ("-.Transvaal withdrew; all results annulled"); o 5-0 dado ao Ajax também (a tabela final não o conta)
-    ("1926", "suri26:54"): {"esp": "anulado", "motivo": "o 5-0 dado ao Ajax foi anulado com os outros resultados do Transvaal, que "
-                                                        "desistiu («all results annulled»): fica fora da soma"},
+    # (RC5-161: sem o placar dado, gm_of/gv_of, a observação não diz "decidido fora de campo" de uma decisão desfeita)
+    ("1926", "suri26:54"): {"esp": "anulado", "gm_of": None, "gv_of": None,
+                            "motivo": "o 5-0 dado ao Ajax foi anulado com os outros resultados do Transvaal, que "
+                                      "desistiu («all results annulled»): fica fora da soma"},
     ("1958", "suri58:17"): {"descartar": True, "motivo": "amistoso: a liga começou com dois amistosos entre os campeões e vices "
                                                          "da 1ª e da 2ª divisão de 1957/58 (Voorwaarts x Robinhood)"},
     ("1958", "suri58:18"): {"descartar": True, "motivo": "amistoso de abertura entre clubes da 2ª divisão (Coronie Boys x Rio Boys)"},
@@ -84,7 +86,8 @@ TABELAS_FORA: dict[tuple[str, str], str] = {
     ("2025/26", "suri2026:128"): _PERIODO, ("2025/26", "suri2026:226"): _PERIODO, ("2025/26", "suri2026:332"): _PERIODO,
 }
 EXPLICACOES: dict[str, list[str]] = {
-    "1926": ["o empate Blauw-Wit x M.V.V. de 7 de novembro não tem placar na página (\"drw\"): fica fora; a tabela o conta",
+    "1926": ["o empate Blauw-Wit x M.V.V. de 7 de novembro não tem placar na página (\"drw\"): entra como empate sem placar "
+             "conhecido (a tabela o conta; revisão de 24/12)",
              "Excelsior e Transvaal desistiram e tiveram todos os resultados anulados (o 5-0 dado ao Ajax sobre o Transvaal "
              "também): ficam no fim, sem números e sem a marca de rebaixado, pois foram readmitidos em abril de 1927 (RC5-117)"],
     "1932": ["Cicerone e Transvaal com dois gols de diferença entre os jogos e a tabela: a página dá Transvaal 1-5 Cicerone e a "
@@ -118,6 +121,10 @@ CLASSIFICACAO_CORRIGE: dict[tuple[str, str], dict] = {
 # and P.V.V. relegated" (suri55 l.179): a lista com vírgula antes do "and" só marca os dois últimos (RC5-118)
 REBAIXADOS_OUTRAS_FONTES: dict[tuple[str, str], str] = {
     ("1955/56", "Billiton"): "RSSSF suri55 («NB: Billiton S.C., N.A.K.S. and P.V.V. relegated; no clubs promoted»)",
+    # revisão de 24/12: na mudança para a Suriname Major League de 2024 ficaram só 10 clubes; o leitor comum marca só o Santos
+    # (pela nota da repescagem); a página dá os quatro ("SNL, Slee Junior, Santos and Sunny Point ... were effectively relegated")
+    ("2023", "S.N.L."): "RSSSF suri2023 («SNL, Slee Junior, Santos and Sunny Point (who had won promotion) were effectively relegated»)",
+    ("2023", "Slee Junior"): "RSSSF suri2023 («SNL, Slee Junior, Santos and Sunny Point (who had won promotion) were effectively relegated»)",
 }
 
 # rebaixamento que a página marca (frase, linha da tabela ou repescagem) e depois desfaz: (temporada, clube) -> motivo.
@@ -130,6 +137,11 @@ NAO_REBAIXADOS: dict[tuple[str, str], str] = {
     # RC5-114: perdeu a repescagem (1ª partida 5-4 para o Xerxes; a 2ª sem resultado), mas ficou na 1ª divisão
     ("1950/51", "P.V.V."): ("foi à repescagem com o Xerxes, que subiu, mas ficou na 1ª divisão (suri51: «Xerxes were promoted but "
                             "P.V.V. remained at the top level»; joga 1952)"),
+    # revisão de 24/12: a tabela de 28/07 marca "-.M.V.V. withdrew Relegated", mas o campeonato foi anulado e "no relegation
+    # took place, and M.V.V. were allowed to enter the Hoofdklasse in 1961" (suri60 l.64-70)
+    ("1960", "M.V.V. de Paramaribo"): ("o campeonato de 1960 foi anulado e não houve rebaixamento; o M.V.V., que tinha desistido, "
+                                       "voltou à 1ª divisão em 1961 (suri60: «no relegation took place, and M.V.V. were allowed "
+                                       "to enter the Hoofdklasse in 1961»)"),
 }
 
 # edição só com parte dos jogos em que a página não diz quem foi o vice (a lista surichamp só dá o campeão e a única tabela

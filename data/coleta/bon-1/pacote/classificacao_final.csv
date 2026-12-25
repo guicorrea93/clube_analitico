@@ -8,6 +8,9 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1967/68,2,Estrellas,,,,,,,,,vice,"RSSSF (aruba67, tabela parcial)",
 1967/68,3,Real Rincon,,,,,,,,,,"RSSSF (aruba67, tabela parcial)",
 1967/68,4,S.U.N.T.,,,,,,,,,,"RSSSF (aruba67, tabela parcial)",
+1967/68,5,Flamingo (Bonaire),,,,,,,,,rebaixado,RSSSF (rebaixado fora da classificação parcial),posição desconhecida; a página dá como rebaixado
+1967/68,6,Uruguay (Bonaire),,,,,,,,,rebaixado,RSSSF (rebaixado fora da classificação parcial),posição desconhecida; a página dá como rebaixado
+1967/68,7,Vespo,,,,,,,,,rebaixado,RSSSF (rebaixado fora da classificação parcial),posição desconhecida; a página dá como rebaixado
 1968/69,1,Vitesse (Bonaire),9,5,3,1,17,7,13,0,campeao,RSSSF (aruba68),
 1968/69,2,Real Rincon,9,5,1,3,20,15,11,0,vice,RSSSF (aruba68),
 1968/69,3,Estrellas,9,3,2,4,12,13,8,0,,RSSSF (aruba68),
@@ -21,7 +24,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1973,2,Vitesse (Bonaire),15,11,1,3,44,11,23,0,vice,RSSSF (nedant73),
 1973,3,Estrellas,15,8,2,5,38,25,18,0,,RSSSF (nedant73),
 1973,4,Vespo,15,6,4,5,42,27,16,0,,RSSSF (nedant73),
-1973,5,S.U.N.T.,15,3,2,10,22,34,6,-2,,RSSSF (nedant73),punição/bônus de pontos (tabela publicada)
+1973,5,S.U.N.T.,15,3,2,10,22,34,6,-2,,RSSSF (nedant73),os números da página não fecham com os pontos (a página não fala em punição)
 1973,6,Teach United,15,0,0,15,5,87,0,0,rebaixado,RSSSF (nedant73),
 1974/75,1,Estrellas,10,8,2,0,25,8,18,0,campeao,RSSSF (nedant75),
 1974/75,2,Real Rincon,10,6,0,4,19,12,12,0,vice,RSSSF (nedant75),
@@ -117,7 +120,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2006/07,5,Uruguay (Bonaire),18,6,4,8,27,32,22,0,,RSSSF (nedant07),
 2006/07,6,Vitesse (Bonaire),18,4,3,11,24,47,15,0,,RSSSF (nedant07),
 2006/07,7,Atlétiko Tera Corá,18,0,1,17,12,64,1,0,,RSSSF (nedant07),
-2007/08,1,Juventus (Bonaire),20,14,1,5,51,21,46,3,campeao,RSSSF (nedant08 + jogos da fase final),punição/bônus de pontos (tabela publicada)
+2007/08,1,Juventus (Bonaire),20,14,1,5,51,21,46,3,campeao,RSSSF (nedant08 + jogos da fase final),os números da página não fecham com os pontos (a página não fala em punição)
 2007/08,2,Real Rincon,20,14,3,3,42,14,45,0,vice,RSSSF (nedant08 + jogos da fase final),
 2007/08,3,Estrellas,19,9,6,4,43,25,33,0,,RSSSF (nedant08 + jogos da fase final),
 2007/08,4,Uruguay (Bonaire),19,9,3,7,33,33,30,0,,RSSSF (nedant08 + jogos da fase final),

@@ -7,6 +7,7 @@
 - EXPLICACOES: o que o relatório diz de cada edição (divergências que ficam, decisões).
 - REBAIXADOS_OUTRAS_FONTES: rebaixado que a página não marca: temporada -> (nome, fonte).
 - NAO_REBAIXADOS: rebaixamento que a página marca e depois desfaz: temporada -> (nome, motivo).
+- DOBROS_OK: jogo em dobro que fica (a página dá os dois): [(temporada, data, mandante, visitante, motivo)] (testar_carga.py).
 """
 from __future__ import annotations
 
@@ -54,6 +55,15 @@ CORRIGE: dict[tuple[str, str], dict] = {
     ("2010/11", "frant2011:1466"): {"esp": "wo_m", "gm": None, "gv": None,
                                     "motivo": "\"Attackers w/o St-Louis Stars\": W.O. a favor do Attackers (o Saint-Louis Stars "
                                               "perdeu todos os jogos menos um empate)"},
+    # 2015/16 (SMN1-003, revisão de 24/12): FC Concordia x Orléans Attackers em 19/03/2016 na 5ª rodada (3-0) e na 10ª (W.O.
+    # de 3-0), os dois com o Concordia em casa; a tabela final conta os dois e não há outra fonte (o ogol de 2015/16 tem só um
+    # jogo): ficam os dois, com a observação (e em DOBROS_OK)
+    ("2015/16", "frant2016:1084"): {"obs_extra": "a página lista o jogo em duas rodadas (5ª, 3-0, e 10ª, W.O. de 3-0, as duas em "
+                                                 "19/03/2016 e com o FC Concordia em casa); a tabela final conta os dois",
+                                    "motivo": "o jogo aparece também na 10ª rodada (SMN1-003): fica, com a observação"},
+    ("2015/16", "frant2016:1122"): {"obs_extra": "a página lista o jogo em duas rodadas (5ª, 3-0, e 10ª, W.O. de 3-0, as duas em "
+                                                 "19/03/2016 e com o FC Concordia em casa); a tabela final conta os dois",
+                                    "motivo": "o jogo aparece também na 5ª rodada (SMN1-003): fica, com a observação"},
     ("2015/16", "frant2016:1171"): {"esp": "wo_m", "gm": None, "gv": None,
                                     "motivo": "\"w/o\" na disputa do 3º lugar: W.O. a favor do Junior Stars (\"Saint-Louis "
                                               "forfeited\")"},
@@ -114,11 +124,12 @@ EXPLICACOES: dict[str, list[str]] = {
                 "Marigot, sem números) e, depois, os outros na ordem da tabela dos jogos conhecidos (\"based on known results\", "
                 "sem os gols de parte dos jogos); as rodadas 12 a 14 estão quase todas sem placar",
                 "parte dos jogos vem só com o vencedor (\"bt\"/\"lt\"; a diferença de gols que alguns trazem, \"by 3 goals\", "
-                "não entra) e um foi W.O. (\"Attackers w/o St-Louis Stars\"); Attackers x FC Marigot (\"drw\", empate sem "
-                "placar) fica de fora",
+                "não entra) e um foi W.O. (\"Attackers w/o St-Louis Stars\"); Attackers x FC Marigot (\"drw\") entra como "
+                "empate sem placar conhecido",
                 "\"Note that the point system in Saint-Martin and Saint-Barthélemy is 4/win, 2/draw, 1/loss\" (a página); 5 "
                 "datas em dúvida (\"[Jan 29,30]\", \"[Mar 25?]\", \"[Mar ?]\", \"[May ?]\", \"[May 26?]\") ficam sem data",
-                "artilheiros: John Addi \"Cham\" e Ryan Steward (Junior Stars), 14 gols (\"Topscorers\", a página)",
+                "artilheiros: a página dá John Addi \"Cham\" e Ryan Steward (Junior Stars), 14 gols (\"Topscorers\"); ficam fora "
+                "do pacote, por serem de uma fonte só (D-75; a Wikipédia en não tem 2010-11: revisão de 24/12)",
                 "a Coupe de Noël e a Coupe CCISM ficam de fora"],
     "2011/12": ["a classificação é o topo final (\"Top Final Table\": FC Concordia 42 pontos e Attackers 39, os dois com 12 "
                 "jogos) e os outros pela tabela dos jogos conhecidos (\"Table with other know results\", 6 ou 7 jogos), sem os "
@@ -127,7 +138,7 @@ EXPLICACOES: dict[str, list[str]] = {
                 "Concordia terminou sem derrota (9 vitórias e 3 empates), como a tabela final mostra",
                 "FC Marigot x FC Concordia (\"awarded 0-4 (inferred)\") e Junior Stars x United Stars (\"awarded 4-0\") foram "
                 "decididos fora de campo; parte dos jogos vem só com o vencedor (\"bt\"/\"lt\"), e o empate sem placar (\"drw\") "
-                "fica de fora; não há as rodadas 12 e 13",
+                "entra como empate sem placar conhecido; não há as rodadas 12 e 13",
                 "os dois primeiros foram à Division d'Excellence 2012/13 (com clubes de Sint Maarten e Saint-Barthélemy), que "
                 "fica de fora, como o Trophée des Clubs Champions, a Coupe de Saint-Martin, a Coupe CCISM e a Coupe des Îles "
                 "du Nord"],
@@ -159,15 +170,20 @@ EXPLICACOES: dict[str, list[str]] = {
                 "a fase regular fecha com a tabela final; o Orléans Attackers, com 5 W.O., tem 6 pontos a menos que a conta e o "
                 "Saint-Louis Stars, com 1, tem 1 a menos (\"[-6]\", \"[-1]\")",
                 "FC Concordia x Orléans Attackers aparece duas vezes em 19/03/2016, na 5ª rodada (3-0) e na 10ª (W.O. de 3-0), "
-                "as duas com o Concordia em casa: as duas contam na tabela e ficam como a página dá",
+                "as duas com o Concordia em casa: as duas contam na tabela e ficam como a página dá, com a observação \"a "
+                "página lista o jogo em duas rodadas\" (provavelmente a página repete o jogo da 10ª rodada na 5ª, mas não há "
+                "outra fonte; SMN1-003)",
                 "\"Jun 23\" na 3ª rodada é erro de digitação por 23/01 (corrigido)"],
     "2016/17": ["a tabela final fecha com os 42 jogos (turno duplo de 7 clubes); o FC Marigot teve dois times, o A (o campeão, que "
                 "fica como FC Marigot) e o B (FC Marigot B, à parte)",
                 "Saint-Louis Stars e Junior Stars empatam com 32 pontos: o Saint-Louis fica em 2º pelo confronto direto, que a "
                 "página dá entre colchetes",
                 "a tabela da metade (\"Halfway Table\") fica fora da conferência"],
-    "2018/19": ["campeonato abandonado (a lista: \"abandoned\"; a página: \"according to some sources Junior were declared "
-                "champions\"): sem campeão nem vice; a página tem só 5 jogos de janeiro e fevereiro de 2019 e uma tabela",
+    "2018/19": ["campeonato interrompido (a lista: \"abandoned\"); o Junior Stars é o campeão declarado (D-225, opção A; "
+                "SMN1-001): o Le Pélican de 03/12/2019 (\"Les équipes engagées Saint-Martin : Junior Stars (Champion "
+                "2018/2019)\") e a Wikipédia en (Saint-Martin Senior League) dão o título a ele, e a página diz \"according to "
+                "some sources Junior were declared champions\"; sem vice; a página tem só 5 jogos de janeiro e fevereiro de "
+                "2019 e uma tabela",
                 "a tabela não traz o FC Flamingo (6-0 no United Stars em 27/01), que entra na classificação pela soma do jogo; a "
                 "linha do United Stars (2 jogos, 1-9 nos gols) não fecha com os jogos (1-3 e 0-2 dão 1-5; com o 0-6 seriam 3 "
                 "jogos e 1-11): a divergência é da página",
@@ -189,3 +205,8 @@ EXPLICACOES: dict[str, list[str]] = {
 REBAIXADOS_OUTRAS_FONTES: dict[str, tuple[str, str]] = {}
 # rebaixamento que a página marca na tabela e depois desfaz: temporada -> (nome, motivo)
 NAO_REBAIXADOS: dict[str, tuple[str, str]] = {}
+# jogo em dobro que fica (testar_carga.py): os 4 primeiros campos aparecem no texto da trava
+DOBROS_OK: list[tuple[str, str, str, str, str]] = [
+    ("2015/16", "2016-03-19", "FC Concordia", "Orléans Attackers",
+     "a página lista o jogo em duas rodadas (5ª, 3-0, e 10ª, W.O. de 3-0), e a tabela final conta os dois (SMN1-003)"),
+]

@@ -7,12 +7,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0001,2000,Quartas de final,,,,,DCYO,Roots Alley Ballers,1,0,,,,,,,RSSSF,rsssf:stlucia00:36,,1st leg
 2000-0002,2000,Quartas de final,,,,,VSADC,Nyabinghi,1,2,,,,,,,RSSSF,rsssf:stlucia00:37,,ida e volta numa linha só
 2000-0003,2000,Quartas de final,,,,,Nyabinghi,VSADC,3,2,,,,,,,RSSSF,rsssf:stlucia00:37,,ida e volta numa linha só; mando da volta presumido
-2000-0004,2000,Quartas de final,,,,,Square United,Orion (Santa Lúcia),,,,,wo,,,,RSSSF,rsssf:stlucia00:38,,vitória do Square United sem placar conhecido (a página diz só quem venceu)
+2000-0004,2000,Quartas de final,,,,,Orion (Santa Lúcia),Square United,,,,,wo,,,,RSSSF,rsssf:stlucia00:38,,vitória do Square United sem placar conhecido (a página diz só quem venceu); ida e volta numa linha só; mando da volta presumido
 2000-0005,2000,Quartas de final,,,,,Lancers,Northern United (Santa Lúcia),1,1,,,,,,,RSSSF,rsssf:stlucia00:39,,ida e volta numa linha só
 2000-0006,2000,Quartas de final,,,,,Northern United (Santa Lúcia),Lancers,2,1,,,,,,,RSSSF,rsssf:stlucia00:39,,ida e volta numa linha só; mando da volta presumido
-2000-0007,2000,Semifinal,,,,,Northern United (Santa Lúcia),Square United,,,,,wo,,,,RSSSF,rsssf:stlucia00:42,,vitória do Square United sem placar conhecido (a página diz só quem venceu)
-2000-0008,2000,Semifinal,,,,,Roots Alley Ballers,Nyabinghi,,,,,wo,,,,RSSSF,rsssf:stlucia00:43,,vitória do Roots Alley Ballers sem placar conhecido (a página diz só quem venceu)
-2000-0009,2000,Final,,,,,Roots Alley Ballers,Square United,2,0,,,,,,,RSSSF,rsssf:stlucia00:46,,
+2000-0007,2000,Quartas de final,,,,,Square United,Orion (Santa Lúcia),,,,,emp,,,,RSSSF,rsssf:stlucia00:38 (ida),,"empate sem placar conhecido (a página diz só drw); ida e volta numa linha só (""drw  bt""): a ida, empatada sem placar conhecido"
+2000-0008,2000,Semifinal,,,,,Northern United (Santa Lúcia),Square United,,,,,wo,,,,RSSSF,rsssf:stlucia00:42,,vitória do Square United sem placar conhecido (a página diz só quem venceu)
+2000-0009,2000,Semifinal,,,,,Roots Alley Ballers,Nyabinghi,,,,,wo,,,,RSSSF,rsssf:stlucia00:43,,vitória do Roots Alley Ballers sem placar conhecido (a página diz só quem venceu)
+2000-0010,2000,Final,,,,,Roots Alley Ballers,Square United,2,0,,,,,,,RSSSF,rsssf:stlucia00:46,,
 2001-0001,2001,Quartas de final,,,2001-09-12,,Orion (Santa Lúcia),Roots Alley Ballers,2,0,,,,,,,RSSSF,rsssf:stlucia01:16,,
 2001-0002,2001,Semifinal,,,,,Orion (Santa Lúcia),GSYO,3,3,4,5,,,,,RSSSF,rsssf:stlucia01:20,,4-5 pen
 2001-0003,2001,Semifinal,,,,,VSADC,Lancers,6,1,,,,,,,RSSSF,rsssf:stlucia01:21,,
@@ -23,7 +24,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-04-0002,2003/04,Fase única,,,,,Pioneers FC,Northern United (Santa Lúcia),1,1,,,,,,,RSSSF,rsssf:stlucia03:33,,
 2003-04-0003,2003/04,Fase única,,,,,Pakis,Lancers,3,2,,,,,,,RSSSF,rsssf:stlucia03:34,,
 2003-04-0004,2003/04,Fase única,,,,,VSADC,DCYO,4,0,,,,,,,RSSSF,rsssf:stlucia03:35,,
-2003-04-0005,2003/04,Fase única,,,,,GSYO,VSADC,,,,,wo,,,,RSSSF,rsssf:stlucia03:38,,vitória do GSYO sem placar conhecido (a página diz só quem venceu)
+2003-04-0005,2003/04,Fase única,,,,,GSYO,VSADC,,,,,wo,,,,RSSSF,rsssf:stlucia03:38,,vitória do GSYO sem placar conhecido (a página diz só quem venceu); data entre 15/11/2003 e 16/11/2003 (a página dá só o intervalo)
 2003-04-0006,2003/04,Fase única,,,2003-11-19,,Pioneers FC,VSADC,1,1,,,,,,,RSSSF,rsssf:stlucia03:41,,
 2003-04-0007,2003/04,Fase única,,,2003-11-19,,DCYO,Roots Alley Ballers,1,4,,,,,,,RSSSF,rsssf:stlucia03:42,,
 2003-04-0008,2003/04,Fase única,,,2003-11-19,,Northern United (Santa Lúcia),Square United,3,2,,,,,,,RSSSF,rsssf:stlucia03:43,,
@@ -208,8 +209,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-06-0163,2005/06,Primeira fase,Southern Zone,,,,GSYO,Vieux Fort North,3,0,,,,,,,RSSSF,rsssf:stlucia05:293,,
 2005-06-0164,2005/06,Primeira fase,Southern Zone,,,,Mon Repos,GSYO,0,1,,,,,,,RSSSF,rsssf:stlucia05:294,,
 2005-06-0165,2005/06,Primeira fase,Southern Zone,,,,Desruisseaux,Roots Alley Ballers,0,3,,,awd,,,,RSSSF,rsssf:stlucia05:295,,decidido fora de campo; awarded 0-3
-2005-06-0166,2005/06,Primeira fase,Southern Zone,,,,Rovers United,Vieux Fort South,3,0,,,,,,,RSSSF,rsssf:stlucia05:296,,Nov 19 (replay Aug 27?)
-2005-06-0167,2005/06,Primeira fase,Southern Zone,,,,GSYO,Roots Alley Ballers,2,1,,,,,,,RSSSF,rsssf:stlucia05:299,,
+2005-06-0166,2005/06,Primeira fase,Southern Zone,,,,Rovers United,Vieux Fort South,3,0,,,,,,,RSSSF,rsssf:stlucia05:296,,
+2005-06-0167,2005/06,Primeira fase,Southern Zone,,2005-11-19,,GSYO,Roots Alley Ballers,2,1,,,,,,,RSSSF,rsssf:stlucia05:299,,"a página dá a data como ""Nov 19 (replay Aug 27?)"""
 2005-06-0168,2005/06,Primeira fase,Southern Zone,,,,Vieux Fort South,Roots Alley Ballers,1,1,,,,,,,RSSSF,rsssf:stlucia05:302,,
 2005-06-0169,2005/06,Primeira fase,Southern Zone,,2005-11-05,,Canaries,Pakis,2,1,,,,,,,RSSSF,rsssf:stlucia05:305,,
 2005-06-0170,2005/06,Primeira fase,Southern Zone,,2005-11-06,,Desruisseaux,Mabouya Valley,0,3,,,awd,,,,RSSSF,rsssf:stlucia05:307,,decidido fora de campo; awarded 0-3

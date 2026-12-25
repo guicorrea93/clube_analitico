@@ -35,7 +35,7 @@ Gerado por `python coleta/mex-1/importar.py`. Pacote em `data/coleta/mex-1/pacot
 | 1916/17 | 6 | 0 (0) | 0 | 0 | 0 / 0 | Real Club España | RSSSF (mexhist) |
 | 1917/18 | 7 | 33 (33) | 43 | 23 | 1 / 0 | Pachuca | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1918/19 | 8 | 40 (40) | 84 | 22 | 0 / 1 | Real Club España | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1919/20 | 8 | 22 (22) | 46 | 2 | 1 / 0 | Pachuca | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1919/20 | 8 | 22 (22) | 33 | 2 | 1 / 0 | Pachuca | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1920/21 Liga Mexicana | 5 | 15 (15) | 20 | 6 | 0 / 0 | Asturias | RSSSF (mexhist) |
 | 1920/21 Liga Nacional | 5 | 18 (18) | 27 | 14 | 0 / 0 | Real Club España | RSSSF (mexhist) |
 | 1921/22 Liga Mexicana | 4 | 11 (11) | 6 | 3 | 0 / 0 | Germania FV | RSSSF (mexhist) |
@@ -293,10 +293,20 @@ Gerado por `python coleta/mex-1/importar.py`. Pacote em `data/coleta/mex-1/pacot
 
 ### 1919/20
 
+- a 1ª rodada (Club México 1-3 España de Veracruz) e os jogos do Tigres, excluído (os três W.O. dados aos adversários também), foram anulados e ficam fora da soma: a classificação fecha com a tabela final da página (5 jogos por clube); Tigres e España de Veracruz no fim, sem números (RC5-158)
+- corrigido — Club México x España de Veracruz (1919-10-26): 1ª rodada anulada (mex20 l.17: «Round 1 (annulled)»; o España de Veracruz desistiu): fora da soma (RC5-158)
+- corrigido — Tigres (1918) x Asturias (1919-11-02): o Tigres foi excluído depois de não comparecer aos três últimos jogos e todos os jogos dele foram anulados (mex20 l.76: «Tigres ejected ...; all its matches were annulled»): fora da soma; a tabela final da página tem 5 jogos por clube (RC5-158)
+- corrigido — Pachuca x Tigres (1918) (1919-11-16): o Tigres foi excluído depois de não comparecer aos três últimos jogos e todos os jogos dele foram anulados (mex20 l.76: «Tigres ejected ...; all its matches were annulled»): fora da soma; a tabela final da página tem 5 jogos por clube (RC5-158)
+- corrigido — América do México x Tigres (1918) (1919-12-21): W.O. dado ao adversário do Tigres e depois anulado ("awarded match ... 1-0; afterwards annulled"; mex20 l.76: todos os jogos do Tigres foram anulados): fora da soma, sem o placar dado (RC5-158)
+- corrigido — Deportivo Español de México x Tigres (1918) (1920-01-04): W.O. dado ao adversário do Tigres e depois anulado ("awarded match ... 1-0; afterwards annulled"; mex20 l.76: todos os jogos do Tigres foram anulados): fora da soma, sem o placar dado (RC5-158)
+- corrigido — Club México x Tigres (1918) (1920-01-18): W.O. dado ao adversário do Tigres e depois anulado ("awarded match ... 1-0; afterwards annulled"; mex20 l.76: todos os jogos do Tigres foram anulados): fora da soma, sem o placar dado (RC5-158)
+- anulado — Club México 1-3 España de Veracruz (1919-10-26): in Parque España
+- anulado — Tigres (1918) 0-0 Asturias (1919-11-02)
+- anulado — Pachuca 6-0 Tigres (1918) (1919-11-16): in Campo del Velódromo
 - anulado — Germania FV 2-0 Tigres (1918) (1919-11-23): annulled
-- decidido fora de campo — América do México Tigres (1918) (1919-12-21): Tigres dns; awarded match to Centro Unión 1-0; afterwards annulled
-- decidido fora de campo — Deportivo Español de México Tigres (1918) (1920-01-04): Tigres dns; awarded match to Deportivo Español 1-0; afterwards annulled
-- decidido fora de campo — Club México Tigres (1918) (1920-01-18): Tigres dns, awarded match to Club México 1-0; afterwards annulled
+- anulado — América do México Tigres (1918) (1919-12-21): Tigres dns; awarded match to Centro Unión 1-0; afterwards annulled
+- anulado — Deportivo Español de México Tigres (1918) (1920-01-04): Tigres dns; awarded match to Deportivo Español 1-0; afterwards annulled
+- anulado — Club México Tigres (1918) (1920-01-18): Tigres dns, awarded match to Club México 1-0; afterwards annulled
 
 ### 1920/21 Liga Mexicana
 
@@ -771,7 +781,7 @@ Gerado por `python coleta/mex-1/importar.py`. Pacote em `data/coleta/mex-1/pacot
 ### 2007 Clausura
 
 - ESPN: 170 jogos casados
-- decidido fora de campo — Pachuca Cruz Azul (2007-05-20): Cruz Azul suspended for one match for
+- decidido fora de campo — Pachuca Cruz Azul (2007-05-20): Cruz Azul suspended for one match for fielding Salvador Carmona in first leg
 
 ### 2007 Apertura
 
@@ -895,8 +905,8 @@ Gerado por `python coleta/mex-1/importar.py`. Pacote em `data/coleta/mex-1/pacot
 ### 2022 Clausura
 
 - ESPN: 171 jogos casados
-- decidido fora de campo — Querétaro Atlas (2022-03-05): awarded 0-3; abandoned at 0-1 in 62'
-- decidido fora de campo — Tigres Atlas (2022-05-21): awarded 0-2; originally 4-2, Tigres
+- decidido fora de campo — Querétaro Atlas (2022-03-05): awarded 0-3; abandoned at 0-1 in 62' due to crowd trouble
+- decidido fora de campo — Tigres Atlas (2022-05-21): awarded 0-2; originally 4-2, Tigres fielded 9 foreign players
 
 ### 2022 Apertura
 

@@ -101,7 +101,9 @@ EXPLICACOES: dict[str, list[str]] = {
     "1947": ["o Jong Holland desistiu depois de dois jogos, anulados; o Trappers não apareceu (\"dns\") em três jogos, dados ao "
              "adversário sem gols (\"awarded 0-0 win\"), como a tabela conta",
              "Aruba Juniors 2-2 R.C.A. foi abandonado faltando 10 minutos, e o placar valeu (\"result stood\")"],
-    "1949": ["só a tabela; o La Fama iria à repescagem com o Ajax, que não foi jogada (o A-Klasse foi reduzido a seis clubes)"],
+    "1949": ["só a tabela; o La Fama iria à repescagem com o Ajax, que não foi jogada (o A-Klasse foi reduzido a seis clubes): "
+             "o La Fama, abaixo da linha de corte e fora de 1950, fica como rebaixado (a regra da linha de corte, revisão de "
+             "24/12)"],
     "1950": ["o Aruba Juniors foi expulso em 17 de outubro (jogadores do San Nicolas Juniors) e o Arsenal desistiu: os "
              "resultados dos dois foram anulados; o San Nicolas Juniors desistiu sem jogar; a classificação são os três que "
              "ficaram, e o Aruba Juniors fica de fora"],
@@ -165,21 +167,32 @@ EXPLICACOES: dict[str, list[str]] = {
     "1998": ["só a fase semifinal (\"Partial Results\"; a tabela sem os gols) e a final, em jogo único"],
     "1999": ["só os jogos conhecidos; a tabela da fase final tem gols faltando (\"missing goals of 1 match\")"],
     "2000": ["dois jogos da fase semifinal foram dados ao adversário do Estrella por jogador irregular (as notas da página); a "
-             "final teve três jogos (1-1, 1-1 e Nacional 1-0), em março de 2001"],
+             "final teve três jogos (1-1, 1-1 e Nacional 1-0), em março de 2001: a edição acaba em 2001 (o rótulo \"2000\" "
+             "fica, como a lista; ARU1-005)"],
     "2001": ["só os jogos conhecidos; a tabela da fase regular é a dos jogos conhecidos (\"based on known results\"), e a da "
              "fase final tem só a ordem: a classificação é essa ordem"],
     "2002": ["a fase semifinal (\"Buelta di 6\") e a fase final levam os pontos da fase regular; a classificação é a tabela "
-             "da fase final, depois a da fase semifinal e, depois, a da fase regular"],
+             "da fase final, depois a da fase semifinal e, depois, a da fase regular",
+             "a tabela da fase semifinal repete os pontos da fase regular (Estrella 35, Caravel 32, Dakota 22): na classificação "
+             "o 4º, o 5º e o 6º ficam com os pontos da fase semifinal (11, 10 e 10), sem ajuste, com a nota (ARU1-002)"],
     "2003/04": ["Caravel x Estrella (0-0) foi dado 0-2 ao Estrella, depois de recursos; o Britannia e o Estrella, empatados em "
                 "2º na fase final, jogaram um desempate de três jogos (\"'Additional Playoff'\") pela vaga na final",
                 "a página põe a data na frente do jogo, com o ano de dois dígitos (às vezes errado, \"11-07-06\"): fica o dia "
-                "e o mês, com o ano da temporada"],
+                "e o mês, com o ano da temporada",
+                "o Riverplate, 10º abaixo da linha de corte da tabela e fora de 2004/05, fica como rebaixado (ARU1-001); o "
+                "Sportboys, 9º, joga 2004/05"],
     "2004/05": ["a página tem só o 1º turno da fase regular (9 rodadas; \"Round 10 start Feb 25\") e a final (Britannia 2-1 e "
                 "1-0 R.C.A.); a página diz que o Nacional foi o 3º e o Dakota o 4º (\"Third Place: Nacional\"), ao contrário da "
                 "tabela do 1º turno: fica a ordem da tabela"],
     "2005/06": ["a tabela da fase regular tem os gols em dúvida para o Dakota e o Sportboys (\"[31-18?]\", \"[12-61?]\"); a "
                 "final teve três jogos"],
-    "2009/10": ["Bubali 1-2 Sportboys foi abandonado aos 90', mas o placar valeu e o Bubali perdeu 1 ponto"],
+    "2009/10": ["Bubali 1-2 Sportboys foi abandonado aos 90', mas o placar valeu e o Bubali perdeu 1 ponto",
+                "o Brazil Juniors e o Sportboys caíram na repescagem com a 2ª divisão (\"SV Brazil Juniors and SV Sportboys were "
+                "both relegated from Division di Honor to Division Uno\"; ARU1-001)"],
+    "2006/07": ["o Juventud Tanki Leendert, 10º abaixo da linha de corte da tabela e fora de 2007/08, fica como rebaixado; o "
+                "Caiquetio caiu na repescagem (\"Relegated\" na tabela dela)"],
+    "2013/14": ["o Caiquetio jogou a repescagem com a 2ª divisão e não ficou (\"SV Bubali and FC San Nicolas qualified for "
+                "Division di Honor 2014/15\"): rebaixado (ARU1-001)"],
     "2010/11": ["Sporting x Bubali não foi jogado, por não valer mais nada (\"not played due to irrelevance\")"],
     "2011/12": ["a página tem só as tabelas e a final: a classificação é a tabela da fase final e, depois, a da fase regular"],
     "2012/13": ["o Sporting desistiu e os jogos dele foram anulados (fica fora); a fase regular é seguida da Calle 6, da Calle "
@@ -189,9 +202,25 @@ EXPLICACOES: dict[str, list[str]] = {
                 "abandonment\", 11 rodadas)"],
     "2022/23": ["Nacional x Dakota foi abandonado com 1-1 aos 81' (falta de luz) e jogado de novo; depois da fase regular, a "
                 "Gold League (os seis primeiros), a Calle 4 e a final; a Silver League (os quatro últimos com clubes da Division "
-                "Uno) é a repescagem e fica fora"],
+                "Uno) é a repescagem e fica fora; o SC United e o Independiente Porto Caravel, abaixo da linha de corte e fora de "
+                "2023/24, ficam como rebaixados (Wikipédia en: \"relegated: Caravel, United\"; ARU1-001)"],
     "2025/26": ["dois jogos da Calle 4 foram dados ao adversário depois de recursos (14 de julho), o que trocou os finalistas: a "
                 "tabela de 17 de junho, com os placares de campo, fica fora da conferência"],
 }
-REBAIXADOS_OUTRAS_FONTES: dict[str, tuple[str, str]] = {}
-NAO_REBAIXADOS: dict[str, tuple[str, str]] = {}
+# rebaixados na repescagem com a 2ª divisão ("Promotion/Relegation Playoff", Silver League), que a tabela marca só como
+# "Relegation Playoff" (ARU1-001); nenhum deles joga a edição seguinte
+REBAIXADOS_OUTRAS_FONTES: dict[str, tuple[str, str] | list[tuple[str, str]]] = {
+    "2009/10": [("Brazil Juniors", "rebaixado na repescagem com a 2ª divisão (RSSSF aruba2010: \"SV Brazil Juniors and SV Sportboys "
+                                   "were both relegated from Division di Honor to Division Uno\")"),
+                ("Sportboys", "rebaixado na repescagem com a 2ª divisão (RSSSF aruba2010: \"SV Brazil Juniors and SV Sportboys were "
+                              "both relegated from Division di Honor to Division Uno\")")],
+    "2013/14": ("Caiquetio", "rebaixado na repescagem com a 2ª divisão (RSSSF aruba2014: \"SV Bubali and FC San Nicolas qualified "
+                             "for Division di Honor 2014/15\"; o Caiquetio jogou a repescagem e não ficou)"),
+}
+# rebaixamento que a página marca (ou a linha de corte dá, CORTE_REBAIXA) e depois desfaz: temporada -> (nome, motivo)
+NAO_REBAIXADOS: dict[str, tuple[str, str] | list[tuple[str, str]]] = {
+    "2023/24": ("Atletico Santa Fe", "ficou na 1ª pela repescagem (RSSSF aruba2024: \"Santa Fe remain at first level\") e depois "
+                                     "desistiu da Division di Honor 2024/25 (\"Santa Fe withdrawing\"): não caiu (ARU1-001)"),
+    "2024/25": ("SC United", "ficou na 1ª pela repescagem e depois desistiu da Division di Honor 2025/26 (RSSSF aruba2025: \"after "
+                             "the season, United withdrew from the Division Honor for 2025/26\"): não caiu (ARU1-001)"),
+}

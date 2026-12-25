@@ -11,7 +11,8 @@ Regras (docs/agentes-internacionais-COMECE-AQUI.md, seção 4), decididas em 16/
   prova); D-110 (CUB1-015): o Azucareros de 2004/05, 2º time da província de Villa Clara, criado para a vaga do Guantánamo
   (cuba03a: "replaced by Azucareros (2nd team from Villa Clara province)"), passa a "Azucareros (2004)", e o campeão de 1974
   e 1976 fica "Azucareros (Cuba)"; D-111 (CUB1-016): o Industriales dos anos 1960 e 1970 (campeão de 1963, 1964, 1972 e
-  1973) fica "Industriales", e o Industriales (La Habana) de 1999/00 a 2009/10 passa a "Industriales (1999)", até uma 2ª
+  1973) fica "Industriales (Cuba)" (o país pela D-35: "Industriales" tem a mesma chave do Industrial-ES do Brasil,
+  bra-es-1; revisão de 24/12), e o Industriales (La Habana) de 1999/00 a 2009/10 passa a "Industriales (1999)", até uma 2ª
   fonte (só a Wikipédia en, sem fonte, liga os dois);
 - clubes que só aparecem nas páginas de 1912, 1948 e 1949 (CUB1-011, CUB1-018): Euskeria SC (1912), Deportivo España e
   Universidad de La Habana (1948; o "Deportivo España" de Havana não é o Deportivo Español de Santiago de Cuba), Juventud
@@ -24,8 +25,8 @@ Regras (docs/agentes-internacionais-COMECE-AQUI.md, seção 4), decididas em 16/
 - separados: Granjeros (Camagüey) e Camagüey; Azucareros e Villa Clara; os times das regiões dos anos 1960 (Occidentales,
   Centrales, Orientales, Oriente, Las Villas, Mineros, Henequeneros, Vegueros) e as províncias de 1978 em diante, menos
   Pinar del Río, Matanzas e Camagüey, que têm o mesmo nome nas duas épocas;
-- homônimo de clube do banco leva o país: Olimpia SC, Deportivo Español, Cerro, Racing, Azucareros e Deportivo España
-  (Cuba) (o Deportivo España da Venezuela já está no banco).
+- homônimo de clube do banco leva o país: Olimpia SC, Deportivo Español, Cerro, Racing, Azucareros, Deportivo España
+  (o Deportivo España da Venezuela já está no banco) e Industriales (Cuba).
 
 REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último ano), a primeira que casa vale.
 """
@@ -49,7 +50,7 @@ CLUBES: dict[str, tuple[str, str, str]] = {
     "Universidad de La Habana": _N(*LH), "Juventud Social Ceiba": _N(None, "La Habana"),
     "CD Centro Gallego": _N(*LH), "Deportivo Puentes Grandes": _N(*LH), "Diablos Rojos (Santiago de Cuba)": _N("Santiago de Cuba"),
     "Deportivo San Francisco": _N(*LH), "Casino Español": _N(*LH), "Deportivo Mordazo": _N(*LH), "Cerro" + _P: _N(*LH),
-    "Industriales": _N(*LH), "Industriales (1999)": _N(*LH), "Granjeros": _N("Camagüey"),
+    "Industriales" + _P: _N(*LH), "Industriales (1999)": _N(*LH), "Granjeros": _N("Camagüey"),
     "Azucareros" + _P: _N("Santa Clara", "Villa Clara"), "Azucareros (2004)": _N("Santa Clara", "Villa Clara"), "Racing" + _P: _N(*LH),
     "Deportivo Minas": _N(None, None), "Juventud Católica de Placetas": _N("Placetas", "Villa Clara"),
     # anos 1960 (regiões)
@@ -81,7 +82,7 @@ REGRAS: list[tuple[str, str, int, int]] = [
     (r"diablos rojos", "Diablos Rojos (Santiago de Cuba)", 1940, 1960),
     (r"deportivo san francisco", "Deportivo San Francisco", 1940, 1960), (r"casino espanol", "Casino Español", 1940, 1960),
     (r"deportivo mordazo", "Deportivo Mordazo", 1950, 1970), (r"cerro", "Cerro" + _P, 1950, 1970),
-    (r"industriales( la habana)?", "Industriales", 1960, 1977), (r"industriales( la habana)?", "Industriales (1999)", 1999, 2100),
+    (r"industriales( la habana)?", "Industriales" + _P, 1960, 1977), (r"industriales( la habana)?", "Industriales (1999)", 1999, 2100),
     (r"granjeros", "Granjeros", 1960, 1980),
     (r"azucareros", "Azucareros" + _P, 1960, 1980), (r"azucareros", "Azucareros (2004)", 2000, 2100), (r"racing", "Racing" + _P, 1910, 1930), (r"deportivo minas", "Deportivo Minas", 1950, 1960),
     (r"juventud catolica de placetas", "Juventud Católica de Placetas", 1950, 1960),

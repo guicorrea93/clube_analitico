@@ -16,7 +16,7 @@ Gerado por `python coleta/tca-1/importar.py`. Pacote em `data/coleta/tca-1/pacot
 |---|---|---|---|---|---|---|---|
 | 1999 | 4 | 12 (12) | 71 | 0 | 1 / 0 | Tropic All Stars | RSSSF (turkscaicos99) |
 | 2000 | 4 | 9 (9) | 49 | 0 | 0 / 0 | Masters | RSSSF (turkscaicos00) |
-| 2001 | 10 | 52 (53) | 120 | 2 | 0 / 1 | SWA Sharks FC | RSSSF (turkscaicos01 + jogos da fase final) |
+| 2001 | 10 | 53 (53) | 120 | 2 | 1 / 0 | SWA Sharks FC | RSSSF (turkscaicos01 + jogos da fase final) |
 | 2002 | 8 | 31 (31) | 131 | 0 | 2 / 0 | Beaches FC | RSSSF (turkscaicos02 + jogos da fase final) |
 | 2002/03 | 5 | 31 (30) | 149 | 0 | 0 / 1 | Caribbean All Stars FC | RSSSF (turkscaicos03) |
 | 2003/04 | 5 | 30 (29) | 146 | 0 | 1 / 0 | PWC Athletic | RSSSF (turkscaicos04) |
@@ -60,8 +60,7 @@ Gerado por `python coleta/tca-1/importar.py`. Pacote em `data/coleta/tca-1/pacot
 - o empate sem placar "Allegro drw Atlas [0-3?]" (1ª rodada) fica de fora: a tabela da página tem um jogo e um empate a mais para os dois
 - a tabela não traz os gols sofridos de quem teve vitória sem placar ("goals against not listed") e conta nos gols pró os dessas vitórias: ficam os gols dos resultados conhecidos, que a página dá entre colchetes
 - Coxco e Allegro dividiram o 3º lugar ("both teams share third place", 0-0 na disputa): o Coxco fica em 3º pela fase de liga
-- tabela publicada x jogos — turkscaicos01:42: Allegro tabela [9, 5, 2, 2, 16, 7] jogos [8, 5, 1, 2, 16, 7] — faltam 1 jogo(s) do clube na página
-- tabela publicada x jogos — turkscaicos01:42: Atlas FC tabela [9, 4, 1, 4, 11, 8] jogos [8, 4, 0, 4, 11, 8] — faltam 1 jogo(s) do clube na página
+- empate sem placar conhecido — Allegro Atlas FC (2001-01-13): 0-3?
 - vitória do visitante sem placar conhecido — Johnston Coxco (2001-01-27)
 - vitória do mandante sem placar conhecido — Pogue Mahone Atlas FC (2001-01-27)
 - vitória do mandante sem placar conhecido — Allegro BWIC (2001-01-27)
@@ -127,6 +126,7 @@ Gerado por `python coleta/tca-1/importar.py`. Pacote em `data/coleta/tca-1/pacot
 
 ### 2012
 
+- HAB FC x SWA Sharks FC e SWA Sharks FC x HAB FC, os dois em 7/4 e os dois W.O. do HAB, existem: a página marcou os dois jogos para o mesmo dia, em dois tempos de 45 minutos ("both matches ... were to be played at Apr 7 over one half of 45 minutes each"); ficam os dois, com a observação, e a exceção na trava do jogo em dobro (DOBROS_OK; TCA1-002)
 - decidido fora de campo — HAB FC SWA Sharks FC (2012-04-07): awarded 0-3, HAB dns
 - decidido fora de campo — SWA Sharks FC HAB FC (2012-04-07): awarded 3-0, HAB dns
 

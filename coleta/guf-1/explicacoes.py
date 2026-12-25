@@ -7,6 +7,7 @@
 - EXPLICACOES: o que o relatório diz de cada edição (divergências que ficam, decisões).
 - REBAIXADOS_OUTRAS_FONTES: rebaixado que a página não marca: temporada -> (nome, fonte).
 - NAO_REBAIXADOS: rebaixamento que a página marca e depois desfaz: temporada -> (nome, motivo).
+- NOTAS_CLASSIFICACAO: nota de uma linha da classificação: (temporada, clube) -> nota.
 """
 from __future__ import annotations
 
@@ -84,7 +85,7 @@ EXPLICACOES: dict[str, list[str]] = {
                 "Sinnamary won the championship\"): o Sinnamary, campeão pela lista, fica em 1º e o Geldar em 2º; a conta dos "
                 "jogos da página com 4-2-1 dá os pontos da tabela de 7 dos 12 clubes (os outros 5 têm jogos faltando)"],
     "1997/98": ["a tabela da página não é a final (18 a 21 jogos por clube; \"Champions: probably ASJ Mana\") e fecha com os "
-                "jogos da página; as rodadas 17 a 21 não têm data; o ASJ Mana é o AS Jahouvey da lista"],
+                "jogos da página; as rodadas 17 a 21 não têm data; o ASJ Mana é o AS Jahouvey da lista (o AS Javouhey, D-219)"],
     "1998/99": ["faltam a 21ª rodada (\"missing\") e dois jogos adiados (\"ppd\"); a tabela é a dos jogos conhecidos (fecha "
                 "com eles, menos os gols sofridos do Red Star: 46 na tabela, 43 nos jogos) e traz entre colchetes o que seriam "
                 "os pontos finais (\"[69?]\"), que dão a ordem da página; dois jogos \"played later\" ficam sem data"],
@@ -94,8 +95,8 @@ EXPLICACOES: dict[str, list[str]] = {
                 "(Sinnamary, Agouado, Balata e Matoury com dois jogos no dia): fica como a página"],
     "2000/01": ["a página tem só a tabela final, com os jogos e os pontos, sem os resultados; pontuação 4-2-1 presumida (a das "
                 "páginas de antes e de depois)"],
-    "2002/03": ["Kouroucien x Cosma Foot (21ª rodada) vem só como empate (\"drw\"), sem placar: fica fora dos jogos, e a "
-                "tabela conta o empate (\"w/o goals\"); Olympique x Sinnamary e Saint-Elie x Olympique vêm só com o "
+    "2002/03": ["Kouroucien x Cosma Foot (21ª rodada) vem só como empate (\"drw\"), sem placar: entra como empate sem placar "
+                "conhecido, e a tabela conta o empate sem gols (\"w/o goals\"); Olympique x Sinnamary e Saint-Elie x Olympique vêm só com o "
                 "vencedor (\"lt\", \"bt\"), sem placar; os gols do Sinnamary na tabela (43-26) têm um a mais pró e contra que os "
                 "jogos (42-25), e a página não diz em qual jogo; quatro clubes caíram"],
     "2003/04": ["Club Colonial x Saint-Georges (rodada 1) foi dado ao Saint-Georges, sem gols na tabela; Iracoubo x Matoury e "
@@ -132,13 +133,30 @@ EXPLICACOES: dict[str, list[str]] = {
                 "do grupo B foram dados como derrota aos dois clubes (\"awarded losses against both\"), como a tabela conta"],
     "2024/25": ["as 10 últimas rodadas foram canceladas: a tabela é a de 16 rodadas; o AJ Saint-Georges e o USC Montsinery foram "
                 "excluídos (\"Excluded\") e ficam no fim; o SC Kouroucien perdeu a repescagem com o Cosma Foot, da 2ª divisão "
-                "(fica fora), e caiu"],
+                "(fica fora), e caiu",
+                "os jogos são os 112 das rodadas 1 a 16 do ogol (data/cache/ogol-guf-1/189053.json; D-220, GUF1-002), com o placar "
+                "de campo; a RSSSF não tem os jogos, e a classificação continua a tabela dela (frguy2025), com os pontos tirados e "
+                "os jogos dados pela liga; ficam de fora as rodadas 17 a 26 (\"ANU\" no ogol), inclusive 3 jogos da 20ª rodada "
+                "que o ogol traz com placar em 23/06/2025, depois do cancelamento (a tabela da RSSSF dá 16 jogos a todos); "
+                "a soma dos jogos dá a tabela da RSSSF em vitórias, empates e derrotas em 9 dos 14 clubes; as diferenças "
+                "maiores são do SC Kouroucien (-13 pontos na tabela) e do USC Montsinery (-4), punidos pela liga"],
 }
 REBAIXADOS_OUTRAS_FONTES: dict[str, tuple[str, str]] = {
+    # GUF1-001: a página só tem o campeão; o US Macouria não joga 2002/03 e volta em 2003/04 ("Promoted: ASC Remire and US
+    # Macouria", frguy03): entra no fim, sem números (D-38, D-134)
+    "2001/02": ("US Macouria", "a página da temporada (frguy02: \"Relegated: US Macouria\")"),
     "2009/10": ("AS Oyapock", "a nota da página (\"eventually Oyapock were relegated instead of Olympique\")"),
 }
 NAO_REBAIXADOS: dict[str, tuple[str, str]] = {
     "2009/10": ("Olympique Cayenne", "a nota da página (\"eventually Oyapock were relegated instead of Olympique\")"),
     "2015/16": ("Cosma Foot", "a nota da página (\"it is unclear why Cosma Foot remained at the top level and EF Iracoubo were "
                               "relegated\")"),
+}
+# o Olympique de Cayenne é dado como rebaixado pela tabela de 2010/11 e de 2011/12 ("Relegated") e joga a 1ª divisão seguinte:
+# a marca fica (é a da página), com a nota da página da temporada seguinte (revisão de 24/12)
+NOTAS_CLASSIFICACAO: dict[tuple[str, str], str] = {
+    ("2010/11", "Olympique de Cayenne"): "rebaixado pela tabela, mas jogou a 1ª divisão de 2011/12 (frguy2012: \"it is not "
+                                         "clear why Olympique played DH instead of Sinnamary\")",
+    ("2011/12", "Olympique de Cayenne"): "rebaixado pela tabela, mas jogou a 1ª divisão de 2012/13 (frguy2013: \"it is not "
+                                         "clear why Olympique play DH instead of ASCJ Originaires\")",
 }

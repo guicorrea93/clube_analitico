@@ -41,7 +41,7 @@ Gerado por `python coleta/pan-1/importar.py`. Pacote em `data/coleta/pan-1/pacot
 | 2005 Clausura | 9 | 77 (77) | 226 | 2 | 1 / 0 | San Francisco | RSSSF (panama05 + jogos da fase final) |
 | 2006 Apertura | 10 | 95 (95) | 215 | 0 | 1 / 0 | San Francisco | RSSSF (panama06 + jogos da fase final) |
 | 2006 Clausura | 10 | 95 (95) | 262 | 11 | 1 / 0 | Tauro | RSSSF (panama06 + jogos da fase final) |
-| 2007 Apertura | 10 | 97 (95) | 263 | 7 | 1 / 0 | Tauro | RSSSF (panama07 + jogos da fase final) |
+| 2007 Apertura | 10 | 96 (95) | 263 | 7 | 1 / 0 | Tauro | RSSSF (panama07 + jogos da fase final) |
 | 2007 Clausura | 10 | 96 (95) | 250 | 216 | 1 / 0 | San Francisco | RSSSF (panama07 + jogos da fase final) |
 | 2008 Apertura | 10 | 70 (70) | 184 | 171 | 1 / 2 | San Francisco | RSSSF (panama08 + jogos da fase final) |
 | 2008 Clausura | 10 | 96 (95) | 273 | 265 | 1 / 0 | Árabe Unido | RSSSF (panama08 + jogos da fase final) |
@@ -199,8 +199,7 @@ Gerado por `python coleta/pan-1/importar.py`. Pacote em `data/coleta/pan-1/pacot
 
 ### 2007 Apertura
 
-- abandonado/suspenso, sem valer — Plaza Amador Atlético Chiriquí (2007-03-02): abandoned at 0-0 in 63' due
-- não jogado — Plaza Amador Atlético Chiriquí (2007-03-23): annulled; originally 1-0 after; jogo repetido (o primeiro foi suspenso)
+- não jogado — Plaza Amador Atlético Chiriquí (2007-03-23): annulled; originally 1-0 after remaining 27' behind closed doors; jogo repetido (o primeiro foi suspenso)
 
 ### 2007 Clausura
 
@@ -292,11 +291,11 @@ Gerado por `python coleta/pan-1/importar.py`. Pacote em `data/coleta/pan-1/pacot
 
 ### 2018 Clausura
 
-- decidido fora de campo — Alianza de Panamá Tauro (2018-02-03): awarded 3-0, originally 3-3; the licenses
+- decidido fora de campo — Alianza de Panamá Tauro (2018-02-03): awarded 3-0, originally 3-3; the licenses of two trainers of Tauro had expired
 
 ### 2018 Apertura
 
-- decidido fora de campo — Costa del Este CAI La Chorrera (2018-08-26): awarded 3-0, originally 1-2; C.A.I. used
+- decidido fora de campo — Costa del Este CAI La Chorrera (2018-08-26): awarded 3-0, originally 1-2; C.A.I. used unlicensed assistant trainer
 
 ### 2019 Clausura
 
@@ -349,7 +348,7 @@ Gerado por `python coleta/pan-1/importar.py`. Pacote em `data/coleta/pan-1/pacot
 
 - corrigido — Alianza de Panamá x Plaza Amador (2024-02-03): mando trocado na RSSSF (PAN1-008): o transfermarkt (gesamtspielplan PN1A) e o ogol (edição 182028) dão o outro clube como mandante
 - corrigido — Plaza Amador x Alianza de Panamá (2024-04-14): mando trocado na RSSSF (PAN1-008): o transfermarkt (gesamtspielplan PN1A) e o ogol (edição 182028) dão o outro clube como mandante
-- decidido fora de campo — Sporting San Miguelito Árabe Unido (2024-01-20): awarded 0-3, originally 2-2; Sporting
+- decidido fora de campo — Sporting San Miguelito Árabe Unido (2024-01-20): awarded 0-3, originally 2-2; Sporting fielded ineligible player
 
 ### 2024 Clausura
 

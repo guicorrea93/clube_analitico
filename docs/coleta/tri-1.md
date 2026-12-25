@@ -102,7 +102,7 @@ Gerado por `python coleta/tri-1/importar.py`. Pacote em `data/coleta/tri-1/pacot
 | 1996 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Defence Force | lista de campeões da RSSSF |
 | 1997 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Defence Force | lista de campeões da RSSSF |
 | 1998 | 12 | 90 (90) | 318 | 0 | 0 / 0 | Joe Public | RSSSF (trin98, tabela parcial) |
-| 1999 | 8 | 41 (41) | 143 | 0 | 0 / 0 | Defence Force | RSSSF (trin99, tabela parcial) |
+| 1999 | 8 | 42 (42) | 143 | 0 | 0 / 0 | Defence Force | RSSSF (trin99, tabela parcial) |
 | 2000 | 8 | 0 (0) | 0 | 0 | 0 / 0 | W Connection | RSSSF (trin00) |
 | 2001 | 8 | 0 (0) | 0 | 0 | 0 / 0 | W Connection | RSSSF (trin01) |
 | 2002 | 8 | 112 (112) | 378 | 0 | 1 / 0 | San Juan Jabloteh | RSSSF (trin02) |
@@ -485,6 +485,7 @@ Gerado por `python coleta/tri-1/importar.py`. Pacote em `data/coleta/tri-1/pacot
 ### 1999
 
 - a página traz jogos só com o resultado ("bt", "drw") ou sem resultado ("-"); ficam fora, e a tabela publicada os conta: clubes com um ou dois jogos a menos
+- empate sem placar conhecido — San Juan Jabloteh Point Fortin Civic (s/d)
 
 ### 2000
 
@@ -512,7 +513,7 @@ Gerado por `python coleta/tri-1/importar.py`. Pacote em `data/coleta/tri-1/pacot
 - decidido fora de campo — Tobago United Defence Force (2003-06-29): awarded 0-3 by default
 - decidido fora de campo — Arima Fire 2-2 Defence Force (2003-08-03): awarded 3-0?
 - decidido fora de campo — Tobago United 0-3 Caledonia AIA (2003-07-27): awarded?; 1-4,0-1?
-- abandonado/suspenso, sem valer — South West Institute of Football Tobago United (2003-11-30): abandoned at 2-2
+- abandonado/suspenso, sem valer — South West Institute of Football Tobago United (2003-11-30): abandoned at 2-2 in 50' due to bad weather
 
 ### 2004
 
@@ -530,11 +531,11 @@ Gerado por `python coleta/tri-1/importar.py`. Pacote em `data/coleta/tri-1/pacot
 - tabela publicada x jogos — trin06:18: Caledonia AIA tabela [27, 14, 4, 9, 44, 35] jogos [27, 14, 4, 9, 45, 36] — a outra tabela publicada (trin06) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — trin06:18: St. Ann's Rangers tabela [27, 10, 7, 10, 35, 42] jogos [27, 11, 6, 10, 36, 42] — a outra tabela publicada (trin06) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — trin06:18: Starworld Strikers tabela [27, 5, 4, 18, 27, 55] jogos [27, 5, 3, 19, 26, 55] — a outra tabela publicada (trin06) fecha com os jogos: o erro é desta tabela
-- decidido fora de campo — Tobago United St. Ann's Rangers (2006-08-12): awarded 0-3, Tobago U. failed to
+- decidido fora de campo — Tobago United St. Ann's Rangers (2006-08-12): awarded 0-3, Tobago U. failed to pay a fee to the league in time and were suspended
 
 ### 2007
 
-- não jogado — Tobago United United Petrotrin (2007-04-21): annulled due to technical error
+- não jogado — Tobago United United Petrotrin (2007-04-21): annulled due to technical error by referee; originally 0-0
 
 ### 2008
 
@@ -607,7 +608,7 @@ Gerado por `python coleta/tri-1/importar.py`. Pacote em `data/coleta/tri-1/pacot
 
 ### 2024/25
 
-- decidido fora de campo — Central FC AC Port of Spain (2025-04-11): awarded 3-0, AC Port of Spain
+- decidido fora de campo — Central FC AC Port of Spain (2025-04-11): awarded 3-0, AC Port of Spain forfeited
 
 ### 2025/26
 

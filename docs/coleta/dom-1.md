@@ -43,9 +43,9 @@ Gerado por `python coleta/dom-1/importar.py`. Pacote em `data/coleta/dom-1/pacot
 | 2001/02 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Baninter | lista de campeões da RSSSF (domrepchamp.html; campeão e vice) |
 | 2002/03 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Baninter | lista de campeões da RSSSF (domrepchamp.html; campeão e vice) |
 | 2004/05 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Atlético Pantoja | lista de campeões da RSSSF (domrepchamp.html; campeão e vice) |
-| 2005 | 13 | 49 (49) | 148 | 1 | 0 / 0 | Don Bosco Jarabacoa | RSSSF (domrep06) |
+| 2005 | 13 | 50 (50) | 148 | 1 | 0 / 0 | Don Bosco Jarabacoa | RSSSF (domrep06) |
 | 2006 | 17 | 34 (34) | 157 | 6 | 0 / 0 | La Vega | lista de campeões da RSSSF (domrepchamp.html; campeão e vice) |
-| 2007 | 8 | 81 (80) | 230 | 183 | 0 / 1 | Barcelona Atlético | RSSSF (domrep07a) |
+| 2007 | 8 | 82 (80) | 230 | 183 | 1 / 0 | Barcelona Atlético | RSSSF (domrep07a) |
 | 2009 | 7 | 42 (42) | 109 | 75 | 1 / 0 | Atlético Pantoja | RSSSF (domrep09) |
 | 2010 | 8 | 84 (79) | 208 | 0 | 1 / 0 | Moca FC | RSSSF (domrep2010) |
 | 2011/12 | 5 | 30 (29) | 114 | 100 | 1 / 0 | Atlético Pantoja | RSSSF (domrep2011) |
@@ -190,12 +190,14 @@ Gerado por `python coleta/dom-1/importar.py`. Pacote em `data/coleta/dom-1/pacot
 
 - Campeonato Nacional (XXXVI Torneo Nacional): sem Liga Mayor em 2005, a competição mais alta do ano (nota da lista da RSSSF); 1ª fase por zonas (Norte e Sur), quartas, semifinais, 3º lugar e final
 - a página não tem todos os jogos da Zona Sur ("Sporting and Bayaguana apparently have various matches in hand") e as tabelas finais só têm os pontos: as tabelas depois da 2ª rodada ficam fora da conferência
-- semifinais Jarabacoa bt Sporting e Bayaguana bt La Romana: vitória sem placar ("bt", "beat"): entra como vitória do primeiro clube, sem placar conhecido (como no sur-1)
+- semifinais Jarabacoa bt Sporting e Bayaguana bt La Romana: vitória sem placar ("bt", "beat"): entra como vitória do primeiro clube, sem placar conhecido (como no sur-1); a página dá só o intervalo ("Semifinals [Dec 10,11]"): os dois ficam sem data, com "data entre ..." na observação (RC5-156)
+- Domingo Savio x Salcedo "drw" (5ª rodada, 02/10): empate sem placar conhecido
 - tabela domrep06:44 fora da conferência: tabela da Zona Norte depois da 2ª rodada
 - tabela domrep06:53 fora da conferência: tabela da Zona Sur depois da 2ª rodada
 - decidido fora de campo — Bayaguana La Romana (2005-09-04): awarded 0-2, Bayaguana dns
 - abandonado/suspenso, sem valer — Flamingo de Mendoza Bayaguana (2005-09-11): abandoned at 2-2, Flamingo protested referee decision, who then abandoned
 - vitória do mandante sem placar conhecido — San Cristóbal FC (República Dominicana) Flamingo de Mendoza (2005-09-18)
+- empate sem placar conhecido — Domingo Savio Salcedo (2005-10-02)
 - abandonado/suspenso, sem valer — Salcedo Don Bosco Jarabacoa (2005-10-16): abandoned at 0-1 due to rain
 - decidido fora de campo — Sporting (República Dominicana) UCE (s/d): awarded 3-0, UCE dns; data entre 26/11/2005 e 27/11/2005 (a página dá só o intervalo)
 - vitória do mandante sem placar conhecido — Don Bosco Jarabacoa Sporting (República Dominicana) (s/d)
@@ -210,11 +212,10 @@ Gerado por `python coleta/dom-1/importar.py`. Pacote em `data/coleta/dom-1/pacot
 
 ### 2007
 
-- Moca x Jarabacoa "drw" (empate sem placar): fica de fora (os empates sem placar não entram), e a tabela publicada, que conta o jogo, diverge do Moca FC e do Jarabacoa FC em um empate
+- Moca x Jarabacoa "drw" (21/06): entra como empate sem placar conhecido (o leitor comum, revisão de 24/12), e a tabela publicada, que conta o jogo, fecha com os jogos
 - Casa España bt Dep. Pantoja e Barcelona bt Jarabacoa: vitória sem placar ("bt", "beat"): entra como vitória do primeiro clube, sem placar conhecido (como no sur-1)
 - campeão Barcelona FC, vice Deportivo Pantoja ("Runners-Up" da página e a tabela)
-- tabela publicada x jogos — domrep07a:19: Moca FC tabela [20, 10, 6, 4, 41, 22] jogos [19, 10, 5, 4, 41, 22] — faltam 1 jogo(s) do clube na página
-- tabela publicada x jogos — domrep07a:19: Don Bosco Jarabacoa tabela [20, 9, 4, 7, 29, 21] jogos [19, 9, 3, 7, 29, 21] — faltam 1 jogo(s) do clube na página
+- empate sem placar conhecido — Moca FC Don Bosco Jarabacoa (2007-06-21)
 - vitória do mandante sem placar conhecido — Casa de España Atlético Pantoja (s/d)
 - vitória do mandante sem placar conhecido — Barcelona Atlético Don Bosco Jarabacoa (2007-08-29)
 - não jogado — Casa de España Montellano (2007-10-07): Montellano dns
@@ -227,7 +228,7 @@ Gerado por `python coleta/dom-1/importar.py`. Pacote em `data/coleta/dom-1/pacot
 ### 2010
 
 - "remaining matches not played due to irrelevance": os jogos que faltavam não foram jogados (n/p)
-- decidido fora de campo — San Cristóbal FC (República Dominicana) Universidad O&M (2010-06-20): apparently awarded 0-2;
+- decidido fora de campo — San Cristóbal FC (República Dominicana) Universidad O&M (2010-06-20): apparently awarded 0-2; originally 2-2
 - não jogado — Bauger FC Atlético Pantoja (2010-09-22)
 - não jogado — Bauger FC Don Bosco Jarabacoa (2010-10-31)
 - não jogado — San Cristóbal FC (República Dominicana) Barcelona Atlético (2010-10-31)
@@ -296,13 +297,13 @@ Gerado por `python coleta/dom-1/importar.py`. Pacote em `data/coleta/dom-1/pacot
 ### 2024
 
 - corrigido — Universidad O&M x Moca FC (2024-03-09): o transfermarkt e a Wikipédia (es) dão o mando ao outro clube, e a página fica com o mesmo mando nos dois turnos
-- abandonado/suspenso, sem valer — Atlético Vega Real Atlético Pantoja (2024-04-26): abandoned in 36' due to
-- decidido fora de campo — Atlántico FC Universidad O&M (2024-06-15): awarded 0-3; abandoned at 0-1 in 45+3'
+- abandonado/suspenso, sem valer — Atlético Vega Real Atlético Pantoja (2024-04-26): abandoned in 36' due to heavy rain
+- decidido fora de campo — Atlántico FC Universidad O&M (2024-06-15): awarded 0-3; abandoned at 0-1 in 45+3' due to crowd trouble
 
 ### 2025/26
 
 - Atlético San Cristóbal excluído pela FIFA (manipulação de resultados) no meio da temporada: os jogos que faltavam foram dados aos adversários (3-0); rebaixado à LDF Expansión (DOM1-004)
-- decidido fora de campo — Jarabacoa FC Atlético Pantoja (2025-08-29): awarded 0-2; originally 0-4, Jarabacoa
+- decidido fora de campo — Jarabacoa FC Atlético Pantoja (2025-08-29): awarded 0-2; originally 0-4, Jarabacoa did not field a youth player for the entire duration of the match
 - decidido fora de campo — Moca FC Atlético San Cristóbal (República Dominicana) (2025-11-22): awarded 3-0
 - decidido fora de campo — Atlántico FC Atlético San Cristóbal (República Dominicana) (2025-11-29): awarded 3-0
 - decidido fora de campo — Atlético San Cristóbal (República Dominicana) Universidad O&M (2025-12-07): awarded 0-3

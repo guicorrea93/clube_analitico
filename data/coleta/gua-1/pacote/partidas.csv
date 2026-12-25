@@ -1,10 +1,10 @@
 id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_visitante,penaltis_mandante,penaltis_visitante,resultado_especial,estadio,cidade,publico,fonte,fonte_id,gols_texto,observacao
-1996-97-0001,1996/97,Primeira fase,,1,,,Comunicaciones,Suchitepéquez,0,1,,,,,,,RSSSF,rsssf:guat97:30,,data entre 15/09/1996 e 16/09/1996 (a página dá só o intervalo)
-1996-97-0002,1996/97,Primeira fase,,1,,,Amatitlán,Tally Juca,3,1,,,,,,,RSSSF,rsssf:guat97:31,,data entre 15/09/1996 e 16/09/1996 (a página dá só o intervalo)
-1996-97-0003,1996/97,Primeira fase,,1,,,Aurora de Guatemala,Municipal,0,0,,,,,,,RSSSF,rsssf:guat97:32,,data entre 15/09/1996 e 16/09/1996 (a página dá só o intervalo)
-1996-97-0004,1996/97,Primeira fase,,1,,,Izabal JC,Azucareros,1,1,,,,,,,RSSSF,rsssf:guat97:33,,data entre 15/09/1996 e 16/09/1996 (a página dá só o intervalo)
-1996-97-0005,1996/97,Primeira fase,,1,,,Xelajú MC,Sacachispas,1,0,,,,,,,RSSSF,rsssf:guat97:34,,data entre 15/09/1996 e 16/09/1996 (a página dá só o intervalo)
-1996-97-0006,1996/97,Primeira fase,,1,,,Escuintla,Zacapa,1,3,,,,,,,RSSSF,rsssf:guat97:35,,data entre 15/09/1996 e 16/09/1996 (a página dá só o intervalo)
+1996-97-0001,1996/97,Primeira fase,,1,,,Comunicaciones,Suchitepéquez,0,1,,,,,,,RSSSF,rsssf:guat97:30,,data entre 15/09/1996 e 19/09/1996 (a página dá só o intervalo)
+1996-97-0002,1996/97,Primeira fase,,1,,,Amatitlán,Tally Juca,3,1,,,,,,,RSSSF,rsssf:guat97:31,,data entre 15/09/1996 e 19/09/1996 (a página dá só o intervalo)
+1996-97-0003,1996/97,Primeira fase,,1,,,Aurora de Guatemala,Municipal,0,0,,,,,,,RSSSF,rsssf:guat97:32,,data entre 15/09/1996 e 19/09/1996 (a página dá só o intervalo)
+1996-97-0004,1996/97,Primeira fase,,1,,,Izabal JC,Azucareros,1,1,,,,,,,RSSSF,rsssf:guat97:33,,data entre 15/09/1996 e 19/09/1996 (a página dá só o intervalo)
+1996-97-0005,1996/97,Primeira fase,,1,,,Xelajú MC,Sacachispas,1,0,,,,,,,RSSSF,rsssf:guat97:34,,data entre 15/09/1996 e 19/09/1996 (a página dá só o intervalo)
+1996-97-0006,1996/97,Primeira fase,,1,,,Escuintla,Zacapa,1,3,,,,,,,RSSSF,rsssf:guat97:35,,data entre 15/09/1996 e 19/09/1996 (a página dá só o intervalo)
 1996-97-0007,1996/97,Primeira fase,,2,1996-09-22,,Municipal,Comunicaciones,1,0,,,,,,,RSSSF,rsssf:guat97:38,,
 1996-97-0008,1996/97,Primeira fase,,2,1996-09-22,,Suchitepéquez,Amatitlán,1,1,,,,,,,RSSSF,rsssf:guat97:39,,
 1996-97-0009,1996/97,Primeira fase,,2,1996-09-22,,Azucareros,Aurora de Guatemala,0,0,,,,,,,RSSSF,rsssf:guat97:40,,
@@ -59,12 +59,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1996-97-0058,1996/97,Primeira fase,,10,,,Izabal JC,Suchitepéquez,1,1,,,,,,,RSSSF,rsssf:guat97:105,,data entre 23/11/1996 e 24/11/1996 (a página dá só o intervalo)
 1996-97-0059,1996/97,Primeira fase,,10,,,Azucareros,Sacachispas,4,3,,,,,,,RSSSF,rsssf:guat97:106,,data entre 23/11/1996 e 24/11/1996 (a página dá só o intervalo)
 1996-97-0060,1996/97,Primeira fase,,10,1996-11-27,,Comunicaciones,Zacapa,3,2,,,,,,,RSSSF,rsssf:guat97:107,,
-1996-97-0061,1996/97,Primeira fase,,11,1996-11-30,,Azucareros,Xelajú MC,1,1,,,,,,,RSSSF,rsssf:guat97:110,,
-1996-97-0062,1996/97,Primeira fase,,11,1996-11-30,,Municipal,Izabal JC,1,0,,,,,,,RSSSF,rsssf:guat97:111,,
-1996-97-0063,1996/97,Primeira fase,,11,1996-11-30,,Zacapa,Amatitlán,2,2,,,,,,,RSSSF,rsssf:guat97:112,,
-1996-97-0064,1996/97,Primeira fase,,11,1996-11-30,,Suchitepéquez,Aurora de Guatemala,3,2,,,,,,,RSSSF,rsssf:guat97:113,,
-1996-97-0065,1996/97,Primeira fase,,11,1996-11-30,,Tally Juca,Comunicaciones,2,1,,,,,,,RSSSF,rsssf:guat97:114,,
-1996-97-0066,1996/97,Primeira fase,,11,1996-11-30,,Sacachispas,Escuintla,2,0,,,,,,,RSSSF,rsssf:guat97:115,,
+1996-97-0061,1996/97,Primeira fase,,11,,,Azucareros,Xelajú MC,1,1,,,,,,,RSSSF,rsssf:guat97:110,,data entre 30/11/1996 e 01/12/1996 (a página dá só o intervalo)
+1996-97-0062,1996/97,Primeira fase,,11,,,Municipal,Izabal JC,1,0,,,,,,,RSSSF,rsssf:guat97:111,,data entre 30/11/1996 e 01/12/1996 (a página dá só o intervalo)
+1996-97-0063,1996/97,Primeira fase,,11,,,Zacapa,Amatitlán,2,2,,,,,,,RSSSF,rsssf:guat97:112,,data entre 30/11/1996 e 01/12/1996 (a página dá só o intervalo)
+1996-97-0064,1996/97,Primeira fase,,11,,,Suchitepéquez,Aurora de Guatemala,3,2,,,,,,,RSSSF,rsssf:guat97:113,,data entre 30/11/1996 e 01/12/1996 (a página dá só o intervalo)
+1996-97-0065,1996/97,Primeira fase,,11,,,Tally Juca,Comunicaciones,2,1,,,,,,,RSSSF,rsssf:guat97:114,,data entre 30/11/1996 e 01/12/1996 (a página dá só o intervalo)
+1996-97-0066,1996/97,Primeira fase,,11,,,Sacachispas,Escuintla,2,0,,,,,,,RSSSF,rsssf:guat97:115,,data entre 30/11/1996 e 01/12/1996 (a página dá só o intervalo)
 1996-97-0067,1996/97,Primeira fase,,12,,,Suchitepéquez,Comunicaciones,1,1,,,,,,,RSSSF,rsssf:guat97:118,,data entre 07/12/1996 e 08/12/1996 (a página dá só o intervalo)
 1996-97-0068,1996/97,Primeira fase,,12,,,Sacachispas,Xelajú MC,1,1,,,,,,,RSSSF,rsssf:guat97:119,,data entre 07/12/1996 e 08/12/1996 (a página dá só o intervalo)
 1996-97-0069,1996/97,Primeira fase,,12,,,Azucareros,Izabal JC,1,0,,,,,,,RSSSF,rsssf:guat97:120,,data entre 07/12/1996 e 08/12/1996 (a página dá só o intervalo)
@@ -77,12 +77,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1996-97-0076,1996/97,Primeira fase,,13,,,Escuintla,Tally Juca,2,1,,,,,,,RSSSF,rsssf:guat97:129,,data entre 15/12/1996 e 16/12/1996 (a página dá só o intervalo)
 1996-97-0077,1996/97,Primeira fase,,13,,,Amatitlán,Suchitepéquez,1,0,,,,,,,RSSSF,rsssf:guat97:130,,data entre 15/12/1996 e 16/12/1996 (a página dá só o intervalo)
 1996-97-0078,1996/97,Primeira fase,,13,,,Izabal JC,Xelajú MC,1,0,,,,,,,RSSSF,rsssf:guat97:131,,data entre 15/12/1996 e 16/12/1996 (a página dá só o intervalo)
-1996-97-0079,1996/97,Primeira fase,,14,,,Suchitepéquez,Escuintla,1,0,,,,,,,RSSSF,rsssf:guat97:134,,data entre 20/12/1996 e 21/12/1996 (a página dá só o intervalo)
-1996-97-0080,1996/97,Primeira fase,,14,,,Municipal,Amatitlán,2,1,,,,,,,RSSSF,rsssf:guat97:135,,data entre 20/12/1996 e 21/12/1996 (a página dá só o intervalo)
-1996-97-0081,1996/97,Primeira fase,,14,,,Xelajú MC,Aurora de Guatemala,3,3,,,,,,,RSSSF,rsssf:guat97:136,,data entre 20/12/1996 e 21/12/1996 (a página dá só o intervalo)
-1996-97-0082,1996/97,Primeira fase,,14,,,Tally Juca,Zacapa,1,1,,,,,,,RSSSF,rsssf:guat97:137,,data entre 20/12/1996 e 21/12/1996 (a página dá só o intervalo)
-1996-97-0083,1996/97,Primeira fase,,14,,,Sacachispas,Izabal JC,1,0,,,,,,,RSSSF,rsssf:guat97:138,,data entre 20/12/1996 e 21/12/1996 (a página dá só o intervalo)
-1996-97-0084,1996/97,Primeira fase,,14,,,Azucareros,Comunicaciones,0,2,,,,,,,RSSSF,rsssf:guat97:139,,data entre 20/12/1996 e 21/12/1996 (a página dá só o intervalo)
+1996-97-0079,1996/97,Primeira fase,,14,,,Suchitepéquez,Escuintla,1,0,,,,,,,RSSSF,rsssf:guat97:134,,data entre 20/12/1996 e 23/12/1996 (a página dá só o intervalo)
+1996-97-0080,1996/97,Primeira fase,,14,,,Municipal,Amatitlán,2,1,,,,,,,RSSSF,rsssf:guat97:135,,data entre 20/12/1996 e 23/12/1996 (a página dá só o intervalo)
+1996-97-0081,1996/97,Primeira fase,,14,,,Xelajú MC,Aurora de Guatemala,3,3,,,,,,,RSSSF,rsssf:guat97:136,,data entre 20/12/1996 e 23/12/1996 (a página dá só o intervalo)
+1996-97-0082,1996/97,Primeira fase,,14,,,Tally Juca,Zacapa,1,1,,,,,,,RSSSF,rsssf:guat97:137,,data entre 20/12/1996 e 23/12/1996 (a página dá só o intervalo)
+1996-97-0083,1996/97,Primeira fase,,14,,,Sacachispas,Izabal JC,1,0,,,,,,,RSSSF,rsssf:guat97:138,,data entre 20/12/1996 e 23/12/1996 (a página dá só o intervalo)
+1996-97-0084,1996/97,Primeira fase,,14,,,Azucareros,Comunicaciones,0,2,,,,,,,RSSSF,rsssf:guat97:139,,data entre 20/12/1996 e 23/12/1996 (a página dá só o intervalo)
 1996-97-0085,1996/97,Primeira fase,,15,,,Comunicaciones,Xelajú MC,3,1,,,,,,,RSSSF,rsssf:guat97:142,,data entre 27/12/1996 e 28/12/1996 (a página dá só o intervalo)
 1996-97-0086,1996/97,Primeira fase,,15,,,Escuintla,Municipal,1,0,,,,,,,RSSSF,rsssf:guat97:143,,data entre 27/12/1996 e 28/12/1996 (a página dá só o intervalo)
 1996-97-0087,1996/97,Primeira fase,,15,,,Amatitlán,Azucareros,0,5,,,,,,,RSSSF,rsssf:guat97:144,,data entre 27/12/1996 e 28/12/1996 (a página dá só o intervalo)
@@ -295,9 +295,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-98-0130,1997/98,Primeira fase,,22,1998-02-22,,Tally Juca,Municipal,2,1,,,,,,,RSSSF,rsssf:guat98:202,,
 1997-98-0131,1997/98,Primeira fase,,22,1998-02-22,,Sacachispas,Escuintla,1,1,,,,,,,RSSSF,rsssf:guat98:203,,
 1997-98-0132,1997/98,Primeira fase,,22,1998-02-22,,Xelajú MC,Zacapa,1,1,,,,,,,RSSSF,rsssf:guat98:204,,
-1997-98-0133,1997/98,Fase final,,22,1998-02-28,,Suchitepéquez,Municipal,2,0,,,,,,,RSSSF,rsssf:guat98:225,,
-1997-98-0134,1997/98,Fase final,,22,1998-02-28,,Xelajú MC,Comunicaciones,0,3,,,,,,,RSSSF,rsssf:guat98:226,,
-1997-98-0135,1997/98,Fase final,,22,1998-02-28,,Aurora de Guatemala,Cobán Imperial,1,0,,,,,,,RSSSF,rsssf:guat98:227,,
+1997-98-0133,1997/98,Fase final,,22,,,Suchitepéquez,Municipal,2,0,,,,,,,RSSSF,rsssf:guat98:225,,data entre 28/02/1998 e 02/03/1998 (a página dá só o intervalo)
+1997-98-0134,1997/98,Fase final,,22,,,Xelajú MC,Comunicaciones,0,3,,,,,,,RSSSF,rsssf:guat98:226,,data entre 28/02/1998 e 02/03/1998 (a página dá só o intervalo)
+1997-98-0135,1997/98,Fase final,,22,,,Aurora de Guatemala,Cobán Imperial,1,0,,,,,,,RSSSF,rsssf:guat98:227,,data entre 28/02/1998 e 02/03/1998 (a página dá só o intervalo)
 1997-98-0136,1997/98,Fase final,,2,,,Aurora de Guatemala,Comunicaciones,0,1,,,,,,,RSSSF,rsssf:guat98:230,,data entre 07/03/1998 e 08/03/1998 (a página dá só o intervalo)
 1997-98-0137,1997/98,Fase final,,2,,,Xelajú MC,Suchitepéquez,3,0,,,,,,,RSSSF,rsssf:guat98:231,,data entre 07/03/1998 e 08/03/1998 (a página dá só o intervalo)
 1997-98-0138,1997/98,Fase final,,2,1998-03-18,,Cobán Imperial,Municipal,0,0,,,,,,,RSSSF,rsssf:guat98:232,,
@@ -674,9 +674,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-clausura-0019,2000 Clausura,Primeira fase,,4,2000-01-22,,Aurora de Guatemala,Suchitepéquez,2,0,,,,,,,RSSSF,rsssf:guat00:344,,
 2000-clausura-0020,2000 Clausura,Primeira fase,,4,2000-01-23,,Cobán Imperial,Municipal,2,3,,,,,,,RSSSF,rsssf:guat00:346,,
 2000-clausura-0021,2000 Clausura,Primeira fase,,4,2000-01-23,,Comunicaciones,Carchá,3,2,,,,,,,RSSSF,rsssf:guat00:347,,
-2000-clausura-0022,2000 Clausura,Primeira fase,,4,2000-01-23,,Santa Lucía Cotzumalguapa,Sacachispas,0,3,,,awd,,,,RSSSF,rsssf:guat00:348,,decidido fora de campo; awarded 0-3; orginally 4-3;
-2000-clausura-0023,2000 Clausura,Primeira fase,,4,2000-01-23,,Antigua GFC,Escuintla,4,0,,,,,,,RSSSF,rsssf:guat00:349,,Sta. Lucia fielded ineligible
-2000-clausura-0024,2000 Clausura,Primeira fase,,4,2000-01-23,,Zacapa,USAC,1,0,,,,,,,RSSSF,rsssf:guat00:350,,player (Fabian Cueno)]
+2000-clausura-0022,2000 Clausura,Primeira fase,,4,2000-01-23,,Santa Lucía Cotzumalguapa,Sacachispas,0,3,,,awd,,,,RSSSF,rsssf:guat00:348,,decidido fora de campo; awarded 0-3; orginally 4-3; Sta. Lucia fielded ineligible player (Fabian Cueno)
+2000-clausura-0023,2000 Clausura,Primeira fase,,4,2000-01-23,,Antigua GFC,Escuintla,4,0,,,,,,,RSSSF,rsssf:guat00:349,,
+2000-clausura-0024,2000 Clausura,Primeira fase,,4,2000-01-23,,Zacapa,USAC,1,0,,,,,,,RSSSF,rsssf:guat00:350,,
 2000-clausura-0025,2000 Clausura,Primeira fase,,5,2000-01-29,,USAC,Antigua GFC,2,0,,,,,,,RSSSF,rsssf:guat00:354,,
 2000-clausura-0026,2000 Clausura,Primeira fase,,5,2000-01-30,,Suchitepéquez,Comunicaciones,0,1,,,,,,,RSSSF,rsssf:guat00:356,,
 2000-clausura-0027,2000 Clausura,Primeira fase,,5,2000-01-30,,Carchá,Santa Lucía Cotzumalguapa,3,2,,,,,,,RSSSF,rsssf:guat00:357,,
@@ -1048,7 +1048,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-clausura-0101,2001 Clausura,Primeira fase,,17,2001-04-04,,Municipal,USAC,1,0,,,,,,,RSSSF,rsssf:guat01:475,,
 2001-clausura-0102,2001 Clausura,Primeira fase,,17,2001-04-04,,Comunicaciones,Xelajú MC,2,0,,,,,,,RSSSF,rsssf:guat01:476,,
 2001-clausura-0103,2001 Clausura,Primeira fase,,18,2001-04-07,,Comunicaciones,Zacapa,2,0,,,,,,,RSSSF,rsssf:guat01:480,,
-2001-clausura-0104,2001 Clausura,Primeira fase,,18,2001-04-07,,USAC,Aurora de Guatemala,,,,,abd,,,,RSSSF,rsssf:guat01:481,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 33' when Universidad fans
+2001-clausura-0104,2001 Clausura,Primeira fase,,18,2001-04-07,,USAC,Aurora de Guatemala,,,,,abd,,,,RSSSF,rsssf:guat01:481,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 33' when Universidad fans started throwing objects on the pitch
 2001-clausura-0105,2001 Clausura,Primeira fase,,18,2001-04-08,,Marquense,Municipal,0,0,,,,,,,RSSSF,rsssf:guat01:483,,
 2001-clausura-0106,2001 Clausura,Primeira fase,,18,2001-04-08,,Achuapa,Carchá,3,1,,,,,,,RSSSF,rsssf:guat01:484,,
 2001-clausura-0107,2001 Clausura,Primeira fase,,18,2001-04-08,,Cobán Imperial,Antigua GFC,4,1,,,,,,,RSSSF,rsssf:guat01:485,,
@@ -1244,8 +1244,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-clausura-0004,2002 Clausura,Primeira fase,,,2002-02-10,,Antigua GFC,Marquense,1,2,,,,,,,RSSSF,rsssf:guat02:327,,
 2002-clausura-0005,2002 Clausura,Primeira fase,,,2002-02-10,,Zacapa,Aurora de Guatemala,1,1,,,,,,,RSSSF,rsssf:guat02:328,,
 2002-clausura-0006,2002 Clausura,Primeira fase,,2,2002-02-16,,Antigua GFC,Comunicaciones,1,3,,,,,,,RSSSF,rsssf:guat02:332,,
-2002-clausura-0007,2002 Clausura,Primeira fase,,2,2002-02-17,,Cobán Imperial,Zacapa,0,1,,,awd,,,,RSSSF,rsssf:guat02:334,,decidido fora de campo; awarded 0-1; originally 5-1 but Coban
-2002-clausura-0008,2002 Clausura,Primeira fase,,2,2002-02-17,,Aurora de Guatemala,Xelajú MC,2,0,,,,,,,RSSSF,rsssf:guat02:335,,fielded suspended player (Eddy Cabrera)]
+2002-clausura-0007,2002 Clausura,Primeira fase,,2,2002-02-17,,Cobán Imperial,Zacapa,0,1,,,awd,,,,RSSSF,rsssf:guat02:334,,decidido fora de campo; awarded 0-1; originally 5-1 but Coban fielded suspended player (Eddy Cabrera)
+2002-clausura-0008,2002 Clausura,Primeira fase,,2,2002-02-17,,Aurora de Guatemala,Xelajú MC,2,0,,,,,,,RSSSF,rsssf:guat02:335,,
 2002-clausura-0009,2002 Clausura,Primeira fase,,2,2002-02-17,,Teculután,Jalapa,1,2,,,,,,,RSSSF,rsssf:guat02:336,,
 2002-clausura-0010,2002 Clausura,Primeira fase,,2,2002-02-19,,Marquense,Municipal,0,1,,,,,,,RSSSF,rsssf:guat02:338,,
 2002-clausura-0011,2002 Clausura,Primeira fase,,3,2002-02-23,,Aurora de Guatemala,Cobán Imperial,3,1,,,,,,,RSSSF,rsssf:guat02:342,,
@@ -1341,8 +1341,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-apertura-0001,2002 Apertura,Primeira fase,,1,2002-08-03,,Aurora de Guatemala,Antigua GFC,1,2,,,,,,,RSSSF,rsssf:guat03:29,,
 2002-apertura-0002,2002 Apertura,Primeira fase,,1,2002-08-04,,Juventud Retalteca,Municipal,1,2,,,,,,,RSSSF,rsssf:guat03:31,,
 2002-apertura-0003,2002 Apertura,Primeira fase,,1,2002-08-04,,Zacapa,Marquense,2,0,,,,,,,RSSSF,rsssf:guat03:32,,
-2002-apertura-0004,2002 Apertura,Primeira fase,,1,2002-08-04,,Xelajú MC,Cobán Imperial,0,3,,,awd,,,,RSSSF,rsssf:guat03:33,,decidido fora de campo; awarded 0-3; originally 2-1 but
-2002-apertura-0005,2002 Apertura,Primeira fase,,1,2002-08-04,,Comunicaciones,Teculután,3,0,,,,,,,RSSSF,rsssf:guat03:34,,Xelajú fielded suspended player]
+2002-apertura-0004,2002 Apertura,Primeira fase,,1,2002-08-04,,Xelajú MC,Cobán Imperial,0,3,,,awd,,,,RSSSF,rsssf:guat03:33,,decidido fora de campo; awarded 0-3; originally 2-1 but Xelajú fielded suspended player
+2002-apertura-0005,2002 Apertura,Primeira fase,,1,2002-08-04,,Comunicaciones,Teculután,3,0,,,,,,,RSSSF,rsssf:guat03:34,,
 2002-apertura-0006,2002 Apertura,Primeira fase,,2,2002-08-11,,Marquense,Juventud Retalteca,2,1,,,,,,,RSSSF,rsssf:guat03:37,,
 2002-apertura-0007,2002 Apertura,Primeira fase,,2,2002-08-11,,Municipal,Aurora de Guatemala,2,1,,,,,,,RSSSF,rsssf:guat03:38,,
 2002-apertura-0008,2002 Apertura,Primeira fase,,2,2002-08-11,,Cobán Imperial,Zacapa,5,1,,,,,,,RSSSF,rsssf:guat03:39,,
@@ -1566,8 +1566,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-apertura-0026,2003 Apertura,Primeira fase,,6,2003-09-06,,Xelajú MC,Antigua GFC,2,0,,,,,,,RSSSF,rsssf:guat04:74,,
 2003-apertura-0027,2003 Apertura,Primeira fase,,6,2003-09-07,,Cobán Imperial,Marquense,3,1,,,,,,,RSSSF,rsssf:guat04:76,,
 2003-apertura-0028,2003 Apertura,Primeira fase,,6,2003-09-07,,Teculután,Aurora de Guatemala,2,0,,,,,,,RSSSF,rsssf:guat04:77,,
-2003-apertura-0029,2003 Apertura,Primeira fase,,6,2003-09-07,,Jalapa,Zacapa,3,0,,,awd,,,,RSSSF,rsssf:guat04:78,,decidido fora de campo; awarded 3-0; abandoned at 1-1 in
-2003-apertura-0030,2003 Apertura,Primeira fase,,6,2003-09-07,,Municipal,Comunicaciones,4,2,,,,,,,RSSSF,rsssf:guat04:79,,79' when Zacapa had only 5 players
+2003-apertura-0029,2003 Apertura,Primeira fase,,6,2003-09-07,,Jalapa,Zacapa,3,0,,,awd,,,,RSSSF,rsssf:guat04:78,,decidido fora de campo; awarded 3-0; abandoned at 1-1 in 79' when Zacapa had only 5 players left
+2003-apertura-0030,2003 Apertura,Primeira fase,,6,2003-09-07,,Municipal,Comunicaciones,4,2,,,,,,,RSSSF,rsssf:guat04:79,,
 2003-apertura-0031,2003 Apertura,Primeira fase,,7,2003-09-13,,Aurora de Guatemala,Cobán Imperial,0,0,,,,,,,RSSSF,rsssf:guat04:83,,
 2003-apertura-0032,2003 Apertura,Primeira fase,,7,2003-09-14,,Antigua GFC,Jalapa,2,1,,,,,,,RSSSF,rsssf:guat04:85,,
 2003-apertura-0033,2003 Apertura,Primeira fase,,7,2003-09-14,,Marquense,Xelajú MC,1,3,,,,,,,RSSSF,rsssf:guat04:86,,
@@ -2080,8 +2080,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-clausura-0040,2006 Clausura,Primeira fase,,8,2006-03-12,,Municipal,Heredia,4,0,,,,,,,RSSSF,rsssf:guat06:323,,
 2006-clausura-0041,2006 Clausura,Primeira fase,,9,2006-03-18,,Antigua GFC,Jalapa,0,0,,,,,,,RSSSF,rsssf:guat06:327,,
 2006-clausura-0042,2006 Clausura,Primeira fase,,9,2006-03-18,,Marquense,Municipal,1,1,,,,,,,RSSSF,rsssf:guat06:328,,
-2006-clausura-0043,2006 Clausura,Primeira fase,,9,2006-03-19,,Suchitepéquez,Petapa,0,2,,,,,,,RSSSF,rsssf:guat06:330,,abandoned at 0-2 in 89' due to
-2006-clausura-0044,2006 Clausura,Primeira fase,,9,2006-03-19,,Heredia,Xelajú MC,0,0,,,,,,,RSSSF,rsssf:guat06:331,,crowd trouble; result stood]
+2006-clausura-0043,2006 Clausura,Primeira fase,,9,2006-03-19,,Suchitepéquez,Petapa,0,2,,,,,,,RSSSF,rsssf:guat06:330,,abandoned at 0-2 in 89' due to crowd trouble; result stood
+2006-clausura-0044,2006 Clausura,Primeira fase,,9,2006-03-19,,Heredia,Xelajú MC,0,0,,,,,,,RSSSF,rsssf:guat06:331,,
 2006-clausura-0045,2006 Clausura,Primeira fase,,9,2006-03-19,,Comunicaciones,Cobán Imperial,1,1,,,,,,,RSSSF,rsssf:guat06:332,,
 2006-clausura-0046,2006 Clausura,Primeira fase,,10,2006-03-25,,Antigua GFC,Marquense,3,2,,,,,,,RSSSF,rsssf:guat06:336,,
 2006-clausura-0047,2006 Clausura,Primeira fase,,10,2006-03-25,,Xelajú MC,Municipal,2,2,,,,,,,RSSSF,rsssf:guat06:337,,
@@ -4879,7 +4879,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-apertura-0134,2018 Apertura,Quartas de final,,,2018-11-29,19:00,Cobán Imperial,Malacateco,2,2,,,,Estadio Verapaz Jose Angel Rossi,Cobán,,RSSSF,rsssf:guat2019:297 espn:528808,,
 2018-apertura-0135,2018 Apertura,Quartas de final,,,2018-12-02,12:00,Malacateco,Cobán Imperial,2,3,,,,Estadio Municipal Santa Lucía,Malacatán,,RSSSF,rsssf:guat2019:300 espn:528807,,
 2018-apertura-0136,2018 Apertura,Quartas de final,,,2018-12-02,18:00,Comunicaciones,Antigua GFC,0,0,,,,Estadio Cementos Progreso,Estadio Cementos Progreso,,RSSSF,rsssf:guat2019:301 espn:528806,,
-2018-apertura-0137,2018 Apertura,Semifinal,,,2018-12-05,19:00,Cobán Imperial,Guastatoya,0,3,,,awd,Estadio Verapaz Jose Angel Rossi,Cobán,,RSSSF,rsssf:guat2019:307 espn:529100,,decidido fora de campo; awarded 0-3; abandoned at 0-0 in 85'
+2018-apertura-0137,2018 Apertura,Semifinal,,,2018-12-05,19:00,Cobán Imperial,Guastatoya,0,3,,,awd,Estadio Verapaz Jose Angel Rossi,Cobán,,RSSSF,rsssf:guat2019:307 espn:529100,,decidido fora de campo; awarded 0-3; abandoned at 0-0 in 85' after referee was hit by a bottle
 2018-apertura-0138,2018 Apertura,Semifinal,,,2018-12-06,20:00,Comunicaciones,Xelajú MC,4,1,,,,Estadio Nacional Mateo Flores,Estadio Cementos Progreso,,RSSSF,rsssf:guat2019:309 espn:529099,,
 2018-apertura-0139,2018 Apertura,Semifinal,,,2018-12-08,14:30,Guastatoya,Cobán Imperial,0,0,,,,Estadio David Cordón Hichos,Guastatoya,,RSSSF,rsssf:guat2019:313 espn:529098,,
 2018-apertura-0140,2018 Apertura,Semifinal,,,2018-12-09,18:00,Xelajú MC,Comunicaciones,2,0,,,,Estadio Mario Camposeco,Quetzaltenango,,RSSSF,rsssf:guat2019:315 espn:529097,,
@@ -4912,8 +4912,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2019-clausura-0025,2019 Clausura,Primeira fase,,5,2019-02-02,13:00,Iztapa,Petapa,2,0,,,,Estadio Municipal El Morón,Puerto Iztapa,,RSSSF,rsssf:guat2019:392 espn:530954,,
 2019-clausura-0026,2019 Clausura,Primeira fase,,5,2019-02-02,15:00,Municipal,Guastatoya,2,1,,,,Estadio El Trébol,Estadio Cementos Progreso,,RSSSF,rsssf:guat2019:393 espn:530953,,
 2019-clausura-0027,2019 Clausura,Primeira fase,,5,2019-02-02,20:00,Xelajú MC,Antigua GFC,1,2,,,,Estadio Mario Camposeco,Quetzaltenango,,RSSSF,rsssf:guat2019:394 espn:530950,,
-2019-clausura-0028,2019 Clausura,Primeira fase,,5,2019-02-03,11:00,Sanarate,Siquinalá,0,3,,,awd,Estadio Municipal de Sanarate,Sanarate,,RSSSF,rsssf:guat2019:396 espn:530955,,"decidido fora de campo; awarded 0-3; originally 1-0, Sanarate"
-2019-clausura-0029,2019 Clausura,Primeira fase,,5,2019-02-03,12:00,Malacateco,Comunicaciones,2,1,,,,Estadio Municipal Santa Lucía,Malacatán,,RSSSF,rsssf:guat2019:397 espn:530952,,ignored suspension of a staff member]
+2019-clausura-0028,2019 Clausura,Primeira fase,,5,2019-02-03,11:00,Sanarate,Siquinalá,0,3,,,awd,Estadio Municipal de Sanarate,Sanarate,,RSSSF,rsssf:guat2019:396 espn:530955,,"decidido fora de campo; awarded 0-3; originally 1-0, Sanarate ignored suspension of a staff member"
+2019-clausura-0029,2019 Clausura,Primeira fase,,5,2019-02-03,12:00,Malacateco,Comunicaciones,2,1,,,,Estadio Municipal Santa Lucía,Malacatán,,RSSSF,rsssf:guat2019:397 espn:530952,,
 2019-clausura-0030,2019 Clausura,Primeira fase,,5,2019-02-03,13:30,Chiantla,Cobán Imperial,1,1,,,,Estadio Los Cuchumatanes,Huehuetenango,,RSSSF,rsssf:guat2019:398 espn:530951,,
 2019-clausura-0031,2019 Clausura,Primeira fase,,7,2019-02-08,20:00,Petapa,Xelajú MC,1,0,,,,Estadio Julio Armando Cóbar,,,RSSSF,rsssf:guat2019:402 espn:530949,,
 2019-clausura-0032,2019 Clausura,Primeira fase,,7,2019-02-09,12:00,Siquinalá,Malacateco,2,1,,,,Estadio Municipal Mateo Sicay Paz,,,RSSSF,rsssf:guat2019:404 espn:530948,,
@@ -5232,19 +5232,19 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2020-clausura-0061,2020 Clausura,Fase única,,11,2020-03-06,19:00,Siquinalá,Antigua GFC,2,1,,,,Estadio Municipal El Morón,Puerto Iztapa,,RSSSF,rsssf:guat2020:432 espn:565666,,
 2020-clausura-0062,2020 Clausura,Fase única,,11,2020-03-07,15:00,Municipal,Malacateco,1,1,,,,Estadio El Trébol,Estadio Cementos Progreso,,RSSSF,rsssf:guat2020:434 espn:565671,,
 2020-clausura-0063,2020 Clausura,Fase única,,11,2020-03-07,20:00,Xelajú MC,Cobán Imperial,1,0,,,,Estadio Mario Camposeco,Quetzaltenango,,RSSSF,rsssf:guat2020:435 espn:565667,,
-2020-clausura-0064,2020 Clausura,Fase única,,11,2020-03-08,11:00,Sanarate,Mixco,0,3,,,awd,Estadio Municipal de Sanarate,Sanarate,,RSSSF,rsssf:guat2020:437 espn:565669,,decidido fora de campo; awarded 0-3; originally 2-1; Sanarate
-2020-clausura-0065,2020 Clausura,Fase única,,11,2020-03-08,12:00,Santa Lucía Cotzumalguapa,Comunicaciones,1,3,,,,Estadio Municipal Santa Lucía Cotzumalguapa,Santa Lucía Cotzumalguapa,,RSSSF,rsssf:guat2020:438 espn:565668,,fielded 4 ineligible players]
+2020-clausura-0064,2020 Clausura,Fase única,,11,2020-03-08,11:00,Sanarate,Mixco,0,3,,,awd,Estadio Municipal de Sanarate,Sanarate,,RSSSF,rsssf:guat2020:437 espn:565669,,decidido fora de campo; awarded 0-3; originally 2-1; Sanarate fielded 4 ineligible players
+2020-clausura-0065,2020 Clausura,Fase única,,11,2020-03-08,12:00,Santa Lucía Cotzumalguapa,Comunicaciones,1,3,,,,Estadio Municipal Santa Lucía Cotzumalguapa,Santa Lucía Cotzumalguapa,,RSSSF,rsssf:guat2020:438 espn:565668,,
 2020-clausura-0066,2020 Clausura,Fase única,,11,2020-03-08,15:00,Guastatoya,Iztapa,2,0,,,,Estadio David Cordón Hichos,Guastatoya,,RSSSF,rsssf:guat2020:439 espn:565670,,
 2020-clausura-0067,2020 Clausura,Fase única,,12,2020-03-11,12:30,Municipal,Cobán Imperial,3,0,,,,Estadio El Trébol,Estadio Cementos Progreso,,RSSSF,rsssf:guat2020:442 espn:565661,,
 2020-clausura-0068,2020 Clausura,Fase única,,12,2020-03-11,13:00,Iztapa,Antigua GFC,2,1,,,,Estadio Municipal El Morón,Puerto Iztapa,,RSSSF,rsssf:guat2020:443 espn:565660,,
 2020-clausura-0069,2020 Clausura,Fase única,,12,2020-03-11,15:00,Santa Lucía Cotzumalguapa,Mixco,2,0,,,,Estadio Municipal Santa Lucía Cotzumalguapa,Santa Lucía Cotzumalguapa,,RSSSF,rsssf:guat2020:444 espn:565663,,
 2020-clausura-0070,2020 Clausura,Fase única,,12,2020-03-11,15:30,Guastatoya,Malacateco,3,2,,,,Estadio David Cordón Hichos,Guastatoya,,RSSSF,rsssf:guat2020:445 espn:565664,,
-2020-clausura-0071,2020 Clausura,Fase única,,12,2020-03-11,15:30,Sanarate,Siquinalá,1,0,,,,Estadio Municipal de Sanarate,Sanarate,,RSSSF,rsssf:guat2020:446 espn:565665,,protest Siquinalá on ineligible player
-2020-clausura-0072,2020 Clausura,Fase única,,12,2020-03-11,20:00,Xelajú MC,Comunicaciones,2,2,,,,Estadio Mario Camposeco,Quetzaltenango,,RSSSF,rsssf:guat2020:447 espn:565662,,Sanarate pending]
+2020-clausura-0071,2020 Clausura,Fase única,,12,2020-03-11,15:30,Sanarate,Siquinalá,1,0,,,,Estadio Municipal de Sanarate,Sanarate,,RSSSF,rsssf:guat2020:446 espn:565665,,protest Siquinalá on ineligible player Sanarate pending
+2020-clausura-0072,2020 Clausura,Fase única,,12,2020-03-11,20:00,Xelajú MC,Comunicaciones,2,2,,,,Estadio Mario Camposeco,Quetzaltenango,,RSSSF,rsssf:guat2020:447 espn:565662,,
 2020-clausura-0073,2020 Clausura,Fase única,,13,2020-03-14,19:00,Mixco,Xelajú MC,1,0,,,,Estadio Santo Domingo de Guzmán,Mixco,,RSSSF,rsssf:guat2020:451 espn:565659,,
-2020-clausura-0074,2020 Clausura,Fase única,,13,2020-03-15,11:30,Antigua GFC,Sanarate,3,0,,,awd,Estadio Pensativo,Antigua Guatemala,,RSSSF,rsssf:guat2020:453 espn:565654,,decidido fora de campo; awarded 3-0; originally 2-1; Sanarate
-2020-clausura-0075,2020 Clausura,Fase única,,13,2020-03-15,12:00,Malacateco,Iztapa,1,1,,,,Estadio Municipal Santa Lucía,Malacatán,,RSSSF,rsssf:guat2020:454 espn:565656,,fielded 6 ineligible players; Sanarate
-2020-clausura-0076,2020 Clausura,Fase única,,13,2020-03-15,13:30,Siquinalá,Santa Lucía Cotzumalguapa,3,3,,,,Estadio Armando Barillas,,,RSSSF,rsssf:guat2020:455 espn:565658,,3 points deducted]
+2020-clausura-0074,2020 Clausura,Fase única,,13,2020-03-15,11:30,Antigua GFC,Sanarate,3,0,,,awd,Estadio Pensativo,Antigua Guatemala,,RSSSF,rsssf:guat2020:453 espn:565654,,decidido fora de campo; awarded 3-0; originally 2-1; Sanarate fielded 6 ineligible players; Sanarate 3 points deducted
+2020-clausura-0075,2020 Clausura,Fase única,,13,2020-03-15,12:00,Malacateco,Iztapa,1,1,,,,Estadio Municipal Santa Lucía,Malacatán,,RSSSF,rsssf:guat2020:454 espn:565656,,
+2020-clausura-0076,2020 Clausura,Fase única,,13,2020-03-15,13:30,Siquinalá,Santa Lucía Cotzumalguapa,3,3,,,,Estadio Armando Barillas,,,RSSSF,rsssf:guat2020:455 espn:565658,,
 2020-clausura-0077,2020 Clausura,Fase única,,13,2020-03-15,15:30,Cobán Imperial,Guastatoya,2,0,,,,Estadio Verapaz Jose Angel Rossi,Cobán,,RSSSF,rsssf:guat2020:456 espn:565655,,
 2020-clausura-0078,2020 Clausura,Fase única,,13,2020-03-15,17:00,Comunicaciones,Municipal,3,0,,,,Estadio Nacional Mateo Flores,Estadio Cementos Progreso,,RSSSF,rsssf:guat2020:457 espn:565657,,
 2020-apertura-0001,2020 Apertura,Primeira fase,,1,2020-08-29,11:00,Comunicaciones,Xelajú MC,4,2,,,,Estadio Nacional Mateo Flores,Estadio Cementos Progreso,,RSSSF,rsssf:guat2021:50 espn:577834,,
@@ -5462,7 +5462,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2021-clausura-0103,2021 Clausura,Quartas de final,,,2021-05-09,11:00,Municipal,Iztapa,0,0,,,,Estadio El Trébol,Estadio Cementos Progreso,,RSSSF,rsssf:guat2021:492 espn:602103,,
 2021-clausura-0104,2021 Clausura,Quartas de final,,,2021-05-09,14:00,Santa Lucía Cotzumalguapa,Cobán Imperial,3,0,,,,Estadio Municipal Santa Lucía Cotzumalguapa,Santa Lucía Cotzumalguapa,,RSSSF,rsssf:guat2021:493 espn:602102,,
 2021-clausura-0105,2021 Clausura,Semifinal,,,2021-05-12,12:00,Iztapa,Comunicaciones,2,2,,,,Estadio Municipal El Morón,Puerto Iztapa,,RSSSF,rsssf:guat2021:499 espn:602640,,
-2021-clausura-0106,2021 Clausura,Semifinal,,,2021-05-13,,Santa Lucía Cotzumalguapa,Guastatoya,,,,,abd,,,,RSSSF,rsssf:guat2021:501,,abandonado ou suspenso; não vale na tabela; abandoned at 1-0 at half-time due to
+2021-clausura-0106,2021 Clausura,Semifinal,,,2021-05-13,,Santa Lucía Cotzumalguapa,Guastatoya,,,,,abd,,,,RSSSF,rsssf:guat2021:501,,abandonado ou suspenso; não vale na tabela; abandoned at 1-0 at half-time due to heavy rain
 2021-clausura-0107,2021 Clausura,Semifinal,,,2021-05-14,11:00,Santa Lucía Cotzumalguapa,Guastatoya,1,0,,,,Estadio Municipal Santa Lucía Cotzumalguapa,Santa Lucía Cotzumalguapa,,RSSSF,rsssf:guat2021:503 espn:602639,,second half; jogo repetido (o primeiro foi suspenso)
 2021-clausura-0108,2021 Clausura,Semifinal,,,2021-05-15,18:00,Comunicaciones,Iztapa,1,1,,,,Estadio Nacional Mateo Flores,Estadio Cementos Progreso,,RSSSF,rsssf:guat2021:507 espn:602638,,
 2021-clausura-0109,2021 Clausura,Semifinal,,,2021-05-16,15:00,Guastatoya,Santa Lucía Cotzumalguapa,1,2,,,,Estadio David Cordón Hichos,Guastatoya,,RSSSF,rsssf:guat2021:509 espn:602637,,
@@ -6255,7 +6255,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2024-clausura-0091,2024 Clausura,Primeira fase,,16,2024-04-21,15:00,Coatepeque,Municipal,0,4,,,,Estadio Israel Barrios,Coatepeque,,RSSSF,rsssf:guat2024:466 espn:698522,,
 2024-clausura-0092,2024 Clausura,Primeira fase,,16,2024-04-21,15:00,Cobán Imperial,Guastatoya,3,3,,,,Estadio Verapaz Jose Angel Rossi,Cobán,,RSSSF,rsssf:guat2024:467 espn:698520,,
 2024-clausura-0093,2024 Clausura,Primeira fase,,16,2024-04-21,15:00,Comunicaciones,Achuapa,1,3,,,,Estadio Cementos Progreso,Estadio Cementos Progreso,,RSSSF,rsssf:guat2024:468 espn:698519,,
-2024-clausura-0094,2024 Clausura,Primeira fase,,16,2024-04-21,15:00,Xelajú MC,Mixco,1,0,,,,Estadio Mario Camposeco,Quetzaltenango,,RSSSF,rsssf:guat2024:470 espn:698517,,unfavourable weather conditions]
+2024-clausura-0094,2024 Clausura,Primeira fase,,16,2024-04-21,15:00,Xelajú MC,Mixco,1,0,,,,Estadio Mario Camposeco,Quetzaltenango,,RSSSF,rsssf:guat2024:470 espn:698517,,
 2024-clausura-0095,2024 Clausura,Primeira fase,,16,2024-04-21,15:00,Xinabajul,Antigua GFC,2,0,,,,Estadio Los Cuchumatanes,Huehuetenango,,RSSSF,rsssf:guat2024:471 espn:698521,,
 2024-clausura-0096,2024 Clausura,Primeira fase,,16,2024-04-22,10:00,Malacateco,Zacapa,2,1,,,,Estadio Municipal Santa Lucía,Malacatán,,RSSSF,rsssf:guat2024:473 espn:698518,,remaining 54'; jogo repetido (o primeiro foi suspenso)
 2024-clausura-0097,2024 Clausura,Quartas de final,,,2024-04-24,15:00,Achuapa,Mixco,0,2,,,,Estadio Winston Pineda,Jutiapa,,RSSSF,rsssf:guat2024:500 espn:702156,,

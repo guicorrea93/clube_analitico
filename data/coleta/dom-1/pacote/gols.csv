@@ -1,5 +1,5 @@
 partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
-2005-0049,Don Bosco Jarabacoa,Neuris Ortiz,48,,normal,RSSSF
+2005-0050,Don Bosco Jarabacoa,Neuris Ortiz,48,,normal,RSSSF
 2006-0033,Bayaguana (seleção provincial),Welinton Saint,29,,normal,RSSSF
 2006-0033,Bayaguana (seleção provincial),Kelvin Severino,54,,normal,RSSSF
 2006-0033,Nagua,Joan Peña,50,,normal,RSSSF
@@ -45,150 +45,150 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0023,La Romana,Teddy Molina,62,,normal,RSSSF
 2007-0023,San Cristóbal FC (República Dominicana),Wilson Sarilus,65,,normal,RSSSF
 2007-0023,San Cristóbal FC (República Dominicana),Julio Pérez,83,,normal,RSSSF
-2007-0027,Atlético Pantoja,"Manuel ""Arletti"" Pérez",29,,normal,RSSSF
-2007-0027,Atlético Pantoja,"Manuel ""Arletti"" Pérez",44,,normal,RSSSF
-2007-0027,Atlético Pantoja,"Manuel ""Arletti"" Pérez",47,,normal,RSSSF
-2007-0028,San Cristóbal FC (República Dominicana),Roberto Miliano,10,,normal,RSSSF
-2007-0028,Barcelona Atlético,Carlos Minaya,19,,normal,RSSSF
-2007-0028,Barcelona Atlético,Ramón Mariano,52,,normal,RSSSF
-2007-0029,Don Bosco Jarabacoa,Noel Pichardo,12,,normal,RSSSF
-2007-0030,Moca FC,Jhovanny Paniagua,40,,normal,RSSSF
-2007-0030,Moca FC,Miguel Rodríguez,,,normal,RSSSF
-2007-0032,Atlético Pantoja,Luis Corporán,44,,penalti,RSSSF
-2007-0033,Montellano,Neston Nova,,,penalti,RSSSF
-2007-0033,San Cristóbal FC (República Dominicana),Wilson Zaruylu,57,,normal,RSSSF
-2007-0033,San Cristóbal FC (República Dominicana),Wilson Zaruylu,80,,normal,RSSSF
-2007-0033,San Cristóbal FC (República Dominicana),Wilson Zaruylu,82,,normal,RSSSF
-2007-0034,Barcelona Atlético,Luis Sánchez,70,,normal,RSSSF
-2007-0034,Barcelona Atlético,Carlos Minaya,80,,normal,RSSSF
-2007-0034,Moca FC,Francisco Pérez,87,,normal,RSSSF
-2007-0037,Atlético Pantoja,Manuel Arletti Pérez,15,,normal,RSSSF
-2007-0038,Don Bosco Jarabacoa,Noel Pichardo,83,,normal,RSSSF
-2007-0038,Casa de España,Inocent Joan,18,,normal,RSSSF
-2007-0039,Barcelona Atlético,Wilmore Aubour,87,,normal,RSSSF
-2007-0040,Casa de España,Brian Gómez,7,,normal,RSSSF
-2007-0042,Montellano,José Aneudy Batista,89,,normal,RSSSF
-2007-0042,Barcelona Atlético,Babak Pishdadian,31,,normal,RSSSF
-2007-0042,Barcelona Atlético,Babak Pishdadian,40,,normal,RSSSF
-2007-0042,Barcelona Atlético,Widmaes Aubourg,34,,normal,RSSSF
-2007-0043,Don Bosco Jarabacoa,José Díaz,10,,normal,RSSSF
-2007-0043,Don Bosco Jarabacoa,José Díaz,78,,normal,RSSSF
-2007-0043,Don Bosco Jarabacoa,Mario Pérez,24,,normal,RSSSF
-2007-0043,Don Bosco Jarabacoa,Joan Sánchez,47,,normal,RSSSF
-2007-0043,La Romana,Roberto Rosario,88,,normal,RSSSF
-2007-0044,Barcelona Atlético,Carlos Fernández,29,,normal,RSSSF
-2007-0045,Moca FC,Jonathan Rosario,1,,normal,RSSSF
-2007-0045,Moca FC,Miguelo Rosario,90,,normal,RSSSF
-2007-0045,Casa de España,Pablo Morillo,46,,normal,RSSSF
-2007-0046,San Cristóbal FC (República Dominicana),Wilson Sarilú,5,,normal,RSSSF
-2007-0046,Don Bosco Jarabacoa,Mario Pérez,17,,normal,RSSSF
-2007-0046,Don Bosco Jarabacoa,Mario Pérez,28,,normal,RSSSF
-2007-0047,La Romana,Johnny de la Rosa,54,,normal,RSSSF
-2007-0047,Montellano,Juan Lantigua,7,,normal,RSSSF
-2007-0047,Montellano,Juan Lantigua,54,,normal,RSSSF
-2007-0047,Montellano,Jowandy López,33,,normal,RSSSF
-2007-0047,Montellano,Néstor Nova,83,,normal,RSSSF
-2007-0048,Don Bosco Jarabacoa,Mario Pérez,39,,normal,RSSSF
-2007-0048,Don Bosco Jarabacoa,José Carrasco,76,,normal,RSSSF
-2007-0048,Don Bosco Jarabacoa,José Carrasco,84,,normal,RSSSF
-2007-0048,Moca FC,Manuel Reynoso,7,,normal,RSSSF
-2007-0048,Moca FC,Oscar Mejía,56,,normal,RSSSF
-2007-0048,Moca FC,Julio Len,70,,normal,RSSSF
-2007-0048,Moca FC,Jovannny Paniagua,80,,normal,RSSSF
-2007-0049,Casa de España,Wilkin Tejeda,53,,normal,RSSSF
-2007-0049,Casa de España,Steve Jean,84,,normal,RSSSF
-2007-0049,Barcelona Atlético,Filman,4,,normal,RSSSF
-2007-0049,Barcelona Atlético,Luis Ángel Ramírez,67,,normal,RSSSF
-2007-0050,Atlético Pantoja,Manuel Pérez,43,,normal,RSSSF
-2007-0051,La Romana,Paulo Caballos,37,,normal,RSSSF
-2007-0051,San Cristóbal FC (República Dominicana),Wilson Sarilú,21,,normal,RSSSF
-2007-0051,San Cristóbal FC (República Dominicana),Juan Ferreras,82,,normal,RSSSF
-2007-0053,Moca FC,Fernando Paredes,32,,normal,RSSSF
-2007-0053,Moca FC,Yovanny Paniagua,34,,normal,RSSSF
-2007-0053,Moca FC,Jonathan Rosario,68,,normal,RSSSF
-2007-0053,San Cristóbal FC (República Dominicana),Wilson Sarilus,81,,normal,RSSSF
-2007-0054,Atlético Pantoja,Pablo Reyes,83,,normal,RSSSF
-2007-0056,San Cristóbal FC (República Dominicana),Wilson Sariluz,30,,normal,RSSSF
-2007-0056,San Cristóbal FC (República Dominicana),Inoel Pichardo,32,,normal,RSSSF
-2007-0057,Don Bosco Jarabacoa,Pedro Estévez,89,,normal,RSSSF
-2007-0058,Atlético Pantoja,Luís Jean Marx,,,normal,RSSSF
-2007-0058,Atlético Pantoja,Manuel Pérez,,,normal,RSSSF
-2007-0059,Moca FC,Manuel Reinoso,6,,normal,RSSSF
-2007-0059,Moca FC,Manuel Reinoso,23,,normal,RSSSF
-2007-0059,Moca FC,Manuel Reinoso,50,,normal,RSSSF
-2007-0059,Moca FC,Manuel Reinoso,57,,normal,RSSSF
-2007-0059,Moca FC,Fernando Paredes,10,,normal,RSSSF
-2007-0059,Moca FC,Julio de Leon,28,,normal,RSSSF
-2007-0059,Moca FC,Junior Mejia,35,,normal,RSSSF
-2007-0059,Moca FC,Jonathan Reynoso,43,,normal,RSSSF
-2007-0059,Moca FC,Víctor Orione,70,,normal,RSSSF
-2007-0059,Moca FC,Jose Diaz,73,,normal,RSSSF
-2007-0060,Don Bosco Jarabacoa,José Lora,41,,normal,RSSSF
-2007-0060,Don Bosco Jarabacoa,Pedro Estévez,75,,normal,RSSSF
-2007-0061,San Cristóbal FC (República Dominicana),Leonel Puello,26,,normal,RSSSF
-2007-0061,Montellano,Nestor Nova,72,,normal,RSSSF
-2007-0062,Moca FC,Oscar Junior Mejía,74,,normal,RSSSF
-2007-0062,Barcelona Atlético,Ángel David López,92,,normal,RSSSF
-2007-0063,Casa de España,Rafael Leonidas,18,,normal,RSSSF
-2007-0063,Casa de España,Pablo Morillo,51,,penalti,RSSSF
-2007-0063,Casa de España,Pablo Morillo,65,,penalti,RSSSF
-2007-0063,Casa de España,Rey Hernández,71,,normal,RSSSF
-2007-0063,La Romana,Rafael Medina,11,,normal,RSSSF
-2007-0063,La Romana,Rafael Medina,14,,normal,RSSSF
-2007-0064,Montellano,Nelson Nova,24,,penalti,RSSSF
-2007-0064,Moca FC,Jonathan Faña,40,,normal,RSSSF
-2007-0064,Moca FC,Jonathan Faña,64,,normal,RSSSF
-2007-0064,Moca FC,Jonathan Faña,86,,normal,RSSSF
-2007-0064,Moca FC,Rafael Díaz,43,,normal,RSSSF
-2007-0065,Atlético Pantoja,Manuel Alberti Pérez,24,,normal,RSSSF
-2007-0066,Casa de España,Pablo Morillo,4,,normal,RSSSF
-2007-0066,Don Bosco Jarabacoa,Mario Pérez,38,,normal,RSSSF
-2007-0066,Don Bosco Jarabacoa,José Rodríguez,77,,normal,RSSSF
-2007-0067,Barcelona Atlético,Manuel Rodríguez,35,,normal,RSSSF
-2007-0067,Barcelona Atlético,Ramón de los Santos,38,,normal,RSSSF
-2007-0067,Barcelona Atlético,Anderson Jeremil,85,,normal,RSSSF
-2007-0070,Barcelona Atlético,Jean Luis,65,,normal,RSSSF
-2007-0070,Barcelona Atlético,Widmacs Aubouug,70,,normal,RSSSF
-2007-0072,Atlético Pantoja,Dimitri Jean,18,,normal,RSSSF
-2007-0072,Atlético Pantoja,Manuel Alexis Pérez,31,,normal,RSSSF
-2007-0072,Atlético Pantoja,Carlos Reyes,46,,normal,RSSSF
-2007-0072,Barcelona Atlético,Wilkinson Saint Louis,17,,normal,RSSSF
-2007-0072,Barcelona Atlético,Jean Louis Max,44,,normal,RSSSF
-2007-0072,Barcelona Atlético,Jean Louis Max,58,,normal,RSSSF
-2007-0072,Barcelona Atlético,Kelvin Rodríguez,72,,normal,RSSSF
-2007-0073,Moca FC,Manuel Reynoso,21,,normal,RSSSF
-2007-0073,Moca FC,Jonathan Faña,33,,normal,RSSSF
-2007-0073,Moca FC,Amaury Batista,77,,normal,RSSSF
-2007-0073,Moca FC,Junior Mejía,80,,normal,RSSSF
-2007-0074,Don Bosco Jarabacoa,José Mora,25,,normal,RSSSF
-2007-0074,Don Bosco Jarabacoa,Joan Gutiérrez,40,,normal,RSSSF
-2007-0074,San Cristóbal FC (República Dominicana),Winston Sarilux,75,,normal,RSSSF
-2007-0074,San Cristóbal FC (República Dominicana),Winston Sarilux,84,,normal,RSSSF
-2007-0074,San Cristóbal FC (República Dominicana),Félix Valenzuela,,,normal,RSSSF
-2007-0075,La Romana,Yovanni Francisco,4,,normal,RSSSF
-2007-0075,La Romana,Yovanni Francisco,48,,normal,RSSSF
-2007-0075,Montellano,Néstor Nova,19,,normal,RSSSF
-2007-0075,Montellano,Juan Lantigua,58,,normal,RSSSF
-2007-0075,Montellano,Yovanni López,75,,normal,RSSSF
-2007-0076,Moca FC,Omar Reynoso,17,,normal,RSSSF
-2007-0076,Moca FC,Rafael Rosario,68,,normal,RSSSF
-2007-0076,Don Bosco Jarabacoa,José Rodríguez,42,,normal,RSSSF
-2007-0077,Barcelona Atlético,Delbi Rodríguez,36,,normal,RSSSF
-2007-0077,Barcelona Atlético,Jean Louis,81,,normal,RSSSF
-2007-0077,Casa de España,Inocent Jean,26,,normal,RSSSF
-2007-0077,Casa de España,Inocent Jean,49,,normal,RSSSF
-2007-0077,Casa de España,Mario Cury,38,,normal,RSSSF
-2007-0078,Atlético Pantoja,Pablo Medina,56,,normal,RSSSF
-2007-0079,San Cristóbal FC (República Dominicana),Wilton Sarilux,1,,normal,RSSSF
-2007-0079,San Cristóbal FC (República Dominicana),Wilton Sarilux,24,,normal,RSSSF
-2007-0079,San Cristóbal FC (República Dominicana),Wilton Sarilux,69,,normal,RSSSF
-2007-0079,San Cristóbal FC (República Dominicana),Wilton Sarilux,89,,normal,RSSSF
-2007-0079,San Cristóbal FC (República Dominicana),José García,49,,normal,RSSSF
-2007-0079,San Cristóbal FC (República Dominicana),Marco Victorino,51,,normal,RSSSF
-2007-0079,San Cristóbal FC (República Dominicana),Robert Rosario,,,contra,RSSSF
-2007-0079,La Romana,Robert Rosario,26,,normal,RSSSF
-2007-0079,La Romana,Robert Rosario,81,,normal,RSSSF
-2007-0079,La Romana,Yoel Joseph,78,,normal,RSSSF
+2007-0028,Atlético Pantoja,"Manuel ""Arletti"" Pérez",29,,normal,RSSSF
+2007-0028,Atlético Pantoja,"Manuel ""Arletti"" Pérez",44,,normal,RSSSF
+2007-0028,Atlético Pantoja,"Manuel ""Arletti"" Pérez",47,,normal,RSSSF
+2007-0029,San Cristóbal FC (República Dominicana),Roberto Miliano,10,,normal,RSSSF
+2007-0029,Barcelona Atlético,Carlos Minaya,19,,normal,RSSSF
+2007-0029,Barcelona Atlético,Ramón Mariano,52,,normal,RSSSF
+2007-0030,Don Bosco Jarabacoa,Noel Pichardo,12,,normal,RSSSF
+2007-0031,Moca FC,Jhovanny Paniagua,40,,normal,RSSSF
+2007-0031,Moca FC,Miguel Rodríguez,,,normal,RSSSF
+2007-0033,Atlético Pantoja,Luis Corporán,44,,penalti,RSSSF
+2007-0034,Montellano,Neston Nova,,,penalti,RSSSF
+2007-0034,San Cristóbal FC (República Dominicana),Wilson Zaruylu,57,,normal,RSSSF
+2007-0034,San Cristóbal FC (República Dominicana),Wilson Zaruylu,80,,normal,RSSSF
+2007-0034,San Cristóbal FC (República Dominicana),Wilson Zaruylu,82,,normal,RSSSF
+2007-0035,Barcelona Atlético,Luis Sánchez,70,,normal,RSSSF
+2007-0035,Barcelona Atlético,Carlos Minaya,80,,normal,RSSSF
+2007-0035,Moca FC,Francisco Pérez,87,,normal,RSSSF
+2007-0038,Atlético Pantoja,Manuel Arletti Pérez,15,,normal,RSSSF
+2007-0039,Don Bosco Jarabacoa,Noel Pichardo,83,,normal,RSSSF
+2007-0039,Casa de España,Inocent Joan,18,,normal,RSSSF
+2007-0040,Barcelona Atlético,Wilmore Aubour,87,,normal,RSSSF
+2007-0041,Casa de España,Brian Gómez,7,,normal,RSSSF
+2007-0043,Montellano,José Aneudy Batista,89,,normal,RSSSF
+2007-0043,Barcelona Atlético,Babak Pishdadian,31,,normal,RSSSF
+2007-0043,Barcelona Atlético,Babak Pishdadian,40,,normal,RSSSF
+2007-0043,Barcelona Atlético,Widmaes Aubourg,34,,normal,RSSSF
+2007-0044,Don Bosco Jarabacoa,José Díaz,10,,normal,RSSSF
+2007-0044,Don Bosco Jarabacoa,José Díaz,78,,normal,RSSSF
+2007-0044,Don Bosco Jarabacoa,Mario Pérez,24,,normal,RSSSF
+2007-0044,Don Bosco Jarabacoa,Joan Sánchez,47,,normal,RSSSF
+2007-0044,La Romana,Roberto Rosario,88,,normal,RSSSF
+2007-0045,Barcelona Atlético,Carlos Fernández,29,,normal,RSSSF
+2007-0046,Moca FC,Jonathan Rosario,1,,normal,RSSSF
+2007-0046,Moca FC,Miguelo Rosario,90,,normal,RSSSF
+2007-0046,Casa de España,Pablo Morillo,46,,normal,RSSSF
+2007-0047,San Cristóbal FC (República Dominicana),Wilson Sarilú,5,,normal,RSSSF
+2007-0047,Don Bosco Jarabacoa,Mario Pérez,17,,normal,RSSSF
+2007-0047,Don Bosco Jarabacoa,Mario Pérez,28,,normal,RSSSF
+2007-0048,La Romana,Johnny de la Rosa,54,,normal,RSSSF
+2007-0048,Montellano,Juan Lantigua,7,,normal,RSSSF
+2007-0048,Montellano,Juan Lantigua,54,,normal,RSSSF
+2007-0048,Montellano,Jowandy López,33,,normal,RSSSF
+2007-0048,Montellano,Néstor Nova,83,,normal,RSSSF
+2007-0049,Don Bosco Jarabacoa,Mario Pérez,39,,normal,RSSSF
+2007-0049,Don Bosco Jarabacoa,José Carrasco,76,,normal,RSSSF
+2007-0049,Don Bosco Jarabacoa,José Carrasco,84,,normal,RSSSF
+2007-0049,Moca FC,Manuel Reynoso,7,,normal,RSSSF
+2007-0049,Moca FC,Oscar Mejía,56,,normal,RSSSF
+2007-0049,Moca FC,Julio Len,70,,normal,RSSSF
+2007-0049,Moca FC,Jovannny Paniagua,80,,normal,RSSSF
+2007-0050,Casa de España,Wilkin Tejeda,53,,normal,RSSSF
+2007-0050,Casa de España,Steve Jean,84,,normal,RSSSF
+2007-0050,Barcelona Atlético,Filman,4,,normal,RSSSF
+2007-0050,Barcelona Atlético,Luis Ángel Ramírez,67,,normal,RSSSF
+2007-0051,Atlético Pantoja,Manuel Pérez,43,,normal,RSSSF
+2007-0052,La Romana,Paulo Caballos,37,,normal,RSSSF
+2007-0052,San Cristóbal FC (República Dominicana),Wilson Sarilú,21,,normal,RSSSF
+2007-0052,San Cristóbal FC (República Dominicana),Juan Ferreras,82,,normal,RSSSF
+2007-0054,Moca FC,Fernando Paredes,32,,normal,RSSSF
+2007-0054,Moca FC,Yovanny Paniagua,34,,normal,RSSSF
+2007-0054,Moca FC,Jonathan Rosario,68,,normal,RSSSF
+2007-0054,San Cristóbal FC (República Dominicana),Wilson Sarilus,81,,normal,RSSSF
+2007-0055,Atlético Pantoja,Pablo Reyes,83,,normal,RSSSF
+2007-0057,San Cristóbal FC (República Dominicana),Wilson Sariluz,30,,normal,RSSSF
+2007-0057,San Cristóbal FC (República Dominicana),Inoel Pichardo,32,,normal,RSSSF
+2007-0058,Don Bosco Jarabacoa,Pedro Estévez,89,,normal,RSSSF
+2007-0059,Atlético Pantoja,Luís Jean Marx,,,normal,RSSSF
+2007-0059,Atlético Pantoja,Manuel Pérez,,,normal,RSSSF
+2007-0060,Moca FC,Manuel Reinoso,6,,normal,RSSSF
+2007-0060,Moca FC,Manuel Reinoso,23,,normal,RSSSF
+2007-0060,Moca FC,Manuel Reinoso,50,,normal,RSSSF
+2007-0060,Moca FC,Manuel Reinoso,57,,normal,RSSSF
+2007-0060,Moca FC,Fernando Paredes,10,,normal,RSSSF
+2007-0060,Moca FC,Julio de Leon,28,,normal,RSSSF
+2007-0060,Moca FC,Junior Mejia,35,,normal,RSSSF
+2007-0060,Moca FC,Jonathan Reynoso,43,,normal,RSSSF
+2007-0060,Moca FC,Víctor Orione,70,,normal,RSSSF
+2007-0060,Moca FC,Jose Diaz,73,,normal,RSSSF
+2007-0061,Don Bosco Jarabacoa,José Lora,41,,normal,RSSSF
+2007-0061,Don Bosco Jarabacoa,Pedro Estévez,75,,normal,RSSSF
+2007-0062,San Cristóbal FC (República Dominicana),Leonel Puello,26,,normal,RSSSF
+2007-0062,Montellano,Nestor Nova,72,,normal,RSSSF
+2007-0063,Moca FC,Oscar Junior Mejía,74,,normal,RSSSF
+2007-0063,Barcelona Atlético,Ángel David López,92,,normal,RSSSF
+2007-0064,Casa de España,Rafael Leonidas,18,,normal,RSSSF
+2007-0064,Casa de España,Pablo Morillo,51,,penalti,RSSSF
+2007-0064,Casa de España,Pablo Morillo,65,,penalti,RSSSF
+2007-0064,Casa de España,Rey Hernández,71,,normal,RSSSF
+2007-0064,La Romana,Rafael Medina,11,,normal,RSSSF
+2007-0064,La Romana,Rafael Medina,14,,normal,RSSSF
+2007-0065,Montellano,Nelson Nova,24,,penalti,RSSSF
+2007-0065,Moca FC,Jonathan Faña,40,,normal,RSSSF
+2007-0065,Moca FC,Jonathan Faña,64,,normal,RSSSF
+2007-0065,Moca FC,Jonathan Faña,86,,normal,RSSSF
+2007-0065,Moca FC,Rafael Díaz,43,,normal,RSSSF
+2007-0066,Atlético Pantoja,Manuel Alberti Pérez,24,,normal,RSSSF
+2007-0067,Casa de España,Pablo Morillo,4,,normal,RSSSF
+2007-0067,Don Bosco Jarabacoa,Mario Pérez,38,,normal,RSSSF
+2007-0067,Don Bosco Jarabacoa,José Rodríguez,77,,normal,RSSSF
+2007-0068,Barcelona Atlético,Manuel Rodríguez,35,,normal,RSSSF
+2007-0068,Barcelona Atlético,Ramón de los Santos,38,,normal,RSSSF
+2007-0068,Barcelona Atlético,Anderson Jeremil,85,,normal,RSSSF
+2007-0071,Barcelona Atlético,Jean Luis,65,,normal,RSSSF
+2007-0071,Barcelona Atlético,Widmacs Aubouug,70,,normal,RSSSF
+2007-0073,Atlético Pantoja,Dimitri Jean,18,,normal,RSSSF
+2007-0073,Atlético Pantoja,Manuel Alexis Pérez,31,,normal,RSSSF
+2007-0073,Atlético Pantoja,Carlos Reyes,46,,normal,RSSSF
+2007-0073,Barcelona Atlético,Wilkinson Saint Louis,17,,normal,RSSSF
+2007-0073,Barcelona Atlético,Jean Louis Max,44,,normal,RSSSF
+2007-0073,Barcelona Atlético,Jean Louis Max,58,,normal,RSSSF
+2007-0073,Barcelona Atlético,Kelvin Rodríguez,72,,normal,RSSSF
+2007-0074,Moca FC,Manuel Reynoso,21,,normal,RSSSF
+2007-0074,Moca FC,Jonathan Faña,33,,normal,RSSSF
+2007-0074,Moca FC,Amaury Batista,77,,normal,RSSSF
+2007-0074,Moca FC,Junior Mejía,80,,normal,RSSSF
+2007-0075,Don Bosco Jarabacoa,José Mora,25,,normal,RSSSF
+2007-0075,Don Bosco Jarabacoa,Joan Gutiérrez,40,,normal,RSSSF
+2007-0075,San Cristóbal FC (República Dominicana),Winston Sarilux,75,,normal,RSSSF
+2007-0075,San Cristóbal FC (República Dominicana),Winston Sarilux,84,,normal,RSSSF
+2007-0075,San Cristóbal FC (República Dominicana),Félix Valenzuela,,,normal,RSSSF
+2007-0076,La Romana,Yovanni Francisco,4,,normal,RSSSF
+2007-0076,La Romana,Yovanni Francisco,48,,normal,RSSSF
+2007-0076,Montellano,Néstor Nova,19,,normal,RSSSF
+2007-0076,Montellano,Juan Lantigua,58,,normal,RSSSF
+2007-0076,Montellano,Yovanni López,75,,normal,RSSSF
+2007-0077,Moca FC,Omar Reynoso,17,,normal,RSSSF
+2007-0077,Moca FC,Rafael Rosario,68,,normal,RSSSF
+2007-0077,Don Bosco Jarabacoa,José Rodríguez,42,,normal,RSSSF
+2007-0078,Barcelona Atlético,Delbi Rodríguez,36,,normal,RSSSF
+2007-0078,Barcelona Atlético,Jean Louis,81,,normal,RSSSF
+2007-0078,Casa de España,Inocent Jean,26,,normal,RSSSF
+2007-0078,Casa de España,Inocent Jean,49,,normal,RSSSF
+2007-0078,Casa de España,Mario Cury,38,,normal,RSSSF
+2007-0079,Atlético Pantoja,Pablo Medina,56,,normal,RSSSF
+2007-0080,San Cristóbal FC (República Dominicana),Wilton Sarilux,1,,normal,RSSSF
+2007-0080,San Cristóbal FC (República Dominicana),Wilton Sarilux,24,,normal,RSSSF
+2007-0080,San Cristóbal FC (República Dominicana),Wilton Sarilux,69,,normal,RSSSF
+2007-0080,San Cristóbal FC (República Dominicana),Wilton Sarilux,89,,normal,RSSSF
+2007-0080,San Cristóbal FC (República Dominicana),José García,49,,normal,RSSSF
+2007-0080,San Cristóbal FC (República Dominicana),Marco Victorino,51,,normal,RSSSF
+2007-0080,San Cristóbal FC (República Dominicana),Robert Rosario,,,contra,RSSSF
+2007-0080,La Romana,Robert Rosario,26,,normal,RSSSF
+2007-0080,La Romana,Robert Rosario,81,,normal,RSSSF
+2007-0080,La Romana,Yoel Joseph,78,,normal,RSSSF
 2009-0001,Barcelona Atlético,Ramòn Mariano,44,,normal,RSSSF
 2009-0001,Barcelona Atlético,Jean Wilde Lowis,67,,normal,RSSSF
 2009-0002,San Cristóbal FC (República Dominicana),Erick Junior,12,,normal,RSSSF

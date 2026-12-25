@@ -15,9 +15,12 @@ o nome curto ("Geldar", "St-Georges"):
   clube); o KC Kourou de 1981/82, o Kourou FC (2014/15 em diante) e o Geldar são outros clubes;
 - AJ Saint-Georges (Cayenne) = Saint-Georges = St-Georges = St.-Georges = St Georges = AJ St-Georges = AJ St George = ASJ Saint
   Georges (1996/97); não é o AS Oyapock nem o FC Oyapock, de Saint-Georges-de-l'Oyapock;
-- AS Jahouvey (Mana) = ASJ Mana (a lista dá "AS Jahouvey (Mana)" no título de 1997/98, que a página dá ao ASJ Mana) = "Mana"
-  até 2001 (1990/91 e 1992/93, presumido: o único clube de Mana na 1ª divisão nesses anos); "Mana" de 2010 em diante é o AOJ
-  Mana; o "Mana SMA" de 1985/86 fica à parte;
+- AS Javouhey (Mana) = AS Jahouvey (a grafia da RSSSF: "AS Jahouvey (Mana)" na lista, no título de 1997/98, que a página dá ao
+  ASJ Mana) = ASJ Mana = AOJ Mana (Association omnisports Javouhey de Mana; "AO Javouhey de Mana" no ogol) = "Mana" (1990/91,
+  1992/93 e de 2005 em diante): um clube só pela D-219 (opção A, 24/12/2026; GUF1-003): a Wikipédia fr tem um artigo só
+  ("Association omnisports Javouhey de Mana", com os títulos de 1994/95 e 1997/98) e o ogol dá ao AOJ Mana o nome "Javouhey";
+  o nome certo é Javouhey (a aldeia de Javouhey, em Mana: Wikipédia fr e en, Soccerway, ogol); o "Mana SMA" de 1985/86 e o
+  FC Charvein (de Mana) ficam à parte;
 - US Matoury = Matoury = "Mantoury" (1997/98, erro de digitação); o ED Matoury (1992/93), o AS Matoury (1985/86) e o AS Etoile
   Matoury (2015/16 em diante) ficam à parte;
 - US Macouria = Macouria = "US Marcouria" (1996/97, erro de digitação); o Transit Macouria (= "Transit", 1981/82) e o AC
@@ -29,7 +32,10 @@ o nome curto ("Geldar", "St-Georges"):
   (1999/00); Cosma Foot = Cosma; ASC Agouado = Agouado; ASC Black Stars = Black Stars; ASU Grand Santi = Grand Santi; AS
   Awala = Awala; FC Spatial = Spatial; Olympique de Cayenne = Olympique = Olympique Cayenne; AS Oyapock (2005/06 a 2011/12) e
   FC Oyapock (2018/19 em diante) separados, sem fonte que ligue os dois;
-- homônimo de clube do banco leva o país: Racing Club e Red Star (Guiana Francesa).
+- homônimo de clube do banco leva o país: Racing Club e Red Star (Guiana Francesa);
+- cidades da Wikipédia en (Clubs, 2022/23) e fr (2016/17) (GUF1-006, revisão de 24/12): ASC Agouado = Apatou, ASC Karib =
+  Cayenne, ASC Ouest = Saint-Laurent-du-Maroni, Loyola OC = Remire-Montjoly, Dynamo de Soula = Macouria, Cosma Foot =
+  Saint-Laurent-du-Maroni.
 
 REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último ano), a primeira que casa vale.
 """
@@ -47,18 +53,19 @@ _P = " (Guiana Francesa)"
 CLUBES: dict[str, tuple[str | None, str | None, str]] = {
     "Racing Club" + _P: _N("Cayenne"), "ASL Sport Guyanais": _N("Cayenne"), "AJ Saint-Georges": _N("Cayenne"),
     "USL Montjoly": _N("Remire-Montjoly"), "CSC de Cayenne": _N("Cayenne"), "ASC Le Geldar": _N("Kourou"),
-    "SC Kouroucien": _N("Kourou"), "US Sinnamary": _N("Sinnamary"), "AS Jahouvey": _N("Mana"), "US Matoury": _N("Matoury"),
-    "US Macouria": _N("Macouria"), "ASC Agouado": _N(), "Olympique de Cayenne": _N("Cayenne"),
+    "SC Kouroucien": _N("Kourou"), "US Sinnamary": _N("Sinnamary"), "AS Javouhey": _N("Mana"), "US Matoury": _N("Matoury"),
+    "US Macouria": _N("Macouria"), "ASC Agouado": _N("Apatou"), "Olympique de Cayenne": _N("Cayenne"),
     "AS Etoile Matoury": _N("Matoury"), "Red Star" + _P: _N("Cayenne"), "EF Iracoubo": _N("Iracoubo"),
     "Transit Macouria": _N("Macouria"), "AC Macouria": _N("Macouria"), "KC Kourou": _N("Kourou"),
     "Saint-Laurent" + _P: _N("Saint-Laurent-du-Maroni"), "Maroni": _N(), "Régina": _N("Régina"),
     "ED Matoury": _N("Matoury"), "AS Matoury": _N("Matoury"), "Mana SMA": _N("Mana"), "AS Sinnamary": _N("Sinnamary"),
     "FC Montsinery": _N("Montsinéry-Tonnegrande"), "US Saint-Élie": _N("Saint-Élie"), "FC Spatial": _N(),
     "AS Awala": _N("Awala-Yalimapo"), "ASC Remire": _N("Remire-Montjoly"), "AJ Balata Abriba": _N("Matoury"),
-    "Cosma Foot": _N(), "AS Oyapock": _N("Saint-Georges-de-l'Oyapock"), "FC Oyapock": _N("Saint-Georges-de-l'Oyapock"),
-    "ASC Black Stars": _N(), "AOJ Mana": _N("Mana"), "ASU Grand Santi": _N("Grand-Santi"), "Kourou FC": _N("Kourou"),
-    "ASC Ouest": _N(), "ASC Karib": _N(), "ASC Arc en Ciel": _N(), "Dynamo de Soula": _N(), "FC Charvein": _N("Mana"),
-    "Loyola OC": _N(), "USC Montsinery": _N("Montsinéry-Tonnegrande"),
+    "Cosma Foot": _N("Saint-Laurent-du-Maroni"), "AS Oyapock": _N("Saint-Georges-de-l'Oyapock"), "FC Oyapock": _N("Saint-Georges-de-l'Oyapock"),
+    "ASC Black Stars": _N(), "ASU Grand Santi": _N("Grand-Santi"), "Kourou FC": _N("Kourou"),
+    "ASC Ouest": _N("Saint-Laurent-du-Maroni"), "ASC Karib": _N("Cayenne"), "ASC Arc en Ciel": _N(),
+    "Dynamo de Soula": _N("Macouria"), "FC Charvein": _N("Mana"),
+    "Loyola OC": _N("Remire-Montjoly"), "USC Montsinery": _N("Montsinéry-Tonnegrande"),
 }
 
 REGRAS: list[tuple[str, str, int, int]] = [
@@ -69,8 +76,9 @@ REGRAS: list[tuple[str, str, int, int]] = [
     (r"(sc )?kouroucien( kourou)?|sc kourou", "SC Kouroucien", 1900, 2100),
     (r"kc kourou", "KC Kourou", 1900, 2100), (r"kourou fc", "Kourou FC", 1900, 2100),
     (r"(asj? |aj )?(saint|st) ?georges?( cayenne)?", "AJ Saint-Georges", 1900, 2100),
-    (r"(as )?jahouvey( mana)?|asj mana", "AS Jahouvey", 1900, 2100),
-    (r"mana", "AS Jahouvey", 1900, 2004), (r"(aoj )?mana", "AOJ Mana", 2005, 2100), (r"mana sma", "Mana SMA", 1900, 2100),
+    # D-219 (GUF1-003): AS Jahouvey (RSSSF) = AS Javouhey = ASJ Mana = AOJ Mana = AO Javouhey de Mana (ogol) = "Mana"
+    (r"(asj? |aoj? )?(jahouvey|javouhey)( de)?( mana)?|asj mana|(aoj )?mana", "AS Javouhey", 1900, 2100),
+    (r"mana sma", "Mana SMA", 1900, 2100),
     (r"as etoile matoury|etoile matoury", "AS Etoile Matoury", 1900, 2100),
     (r"ed matoury", "ED Matoury", 1900, 2100), (r"as matoury", "AS Matoury", 1900, 2100),
     (r"(us )?(matoury|mantoury)", "US Matoury", 1900, 2100),

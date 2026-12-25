@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 ## 1. O que temos
 
 - **Edições:** 27, de 1991/92 a 2025/26; 6 sem jogos.
-- **Jogos:** 916 (884 com placar); **gols:** 4124; **gols com autor:** 122 (3%); **cartões:** 0.
-- **Clubes:** 29; **artilheiros:** 1 edições com artilheiro (3 linhas, com empates).
+- **Jogos:** 919 (884 com placar); **gols:** 4124; **gols com autor:** 122 (3%); **cartões:** 0.
+- **Clubes:** 29; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 27 edições; **tabelas publicadas guardadas para conferência:** 200 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 970f7a5d.
+- **No banco:** ainda não; **último commit do pacote:** 970f7a5d7.
 - **Observação da competição:** Títulos nacionais das Bahamas da lista de campeões da RSSSF (26, de 1991/92 a 2025/26) e 2020, abandonado sem campeão. De 1991/92 a 2002/03 o título saía de uma final entre os campeões da liga de New Providence (Nassau) e da de Grand Bahama: a edição é só essa final (o jogo em 5 anos; nos outros, só o campeão). De 2008/09 em diante a BFA Senior League, a liga nacional que nasceu da fusão das duas, com os jogos das páginas da RSSSF (2009/10, 2015/16 e 2016/17 com parte dos jogos).
 
 ## 2. Edições, fontes e regras
@@ -38,12 +38,13 @@ abandonado sem campeão (27 edições):
 
 ## 3. Conferência
 
-Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
+Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da RSSSF (e a imprensa ou a Wikipédia onde a edição diz; a fonte de cada linha está na classificação) (VIN1-014, GRN1-022).
 
 - **Edições em que todas as tabelas fecham com os jogos:** 11.
 - **Edições com alguma tabela divergente** (1; motivo no relatório, na edição): 2013/14.
 - **Edições sem tabela para conferir** (15): 1991/92, 1992/93, 1993/94, 1994/95, 1995/96, 1996/97, 1997/98, 1998/99, 1999/00, 2000/01, 2002/03, 2009/10, 2015/16, 2016/17, 2020.
 - **Edições com menos jogos que o esperado:** 2013/14 (96 de 101).
+- **Edições só com parte dos jogos** (a página não traz todos; 3): 2009/10, 2015/16, 2016/17.
 - **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): 2025/26 (72 de 64).
 
 ## 4. Cobertura de cada campo, por década
@@ -53,8 +54,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1990s | 9 | 3 | 67% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 4 | 91 | 92% | 0% | 52% | 0% | 0% | 1% | 32% | 0.0 |
-| 2010s | 9 | 427 | 99% | 0% | 8% | 0% | 0% | 0% | 1% | 0.0 |
+| 2000s | 4 | 92 | 92% | 0% | 52% | 0% | 0% | 1% | 32% | 0.0 |
+| 2010s | 9 | 429 | 99% | 0% | 8% | 0% | 0% | 0% | 1% | 0.0 |
 | 2020s | 5 | 395 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na CONCACAF: nenhuma fonte em lote tem.
@@ -95,9 +96,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 **Formato** (fases na ordem, do edicoes.csv):
 
 - 1991/92: mata-mata
-- 1992/93 a 1994/95: sem jogos (só a tabela final)
+- 1992/93 a 1994/95: só o campeão
 - 1995/96: mata-mata
-- 1996/97 a 1998/99: sem jogos (só a tabela final)
+- 1996/97 a 1998/99: só o campeão
 - 1999/00 a 2002/03: mata-mata
 - 2008/09: pontos corridos
 - 2009/10: jogos incompletos; pontos corridos
@@ -227,7 +228,7 @@ Registradas em `coleta/bah-1/explicacoes.py`; cada uma também aparece no relat�
 - **2000/01:** o título nacional saía de uma final entre o campeão da liga de New Providence (Nassau) e o da liga de Grand Bahama: a edição é só essa final; as duas ligas, que a página também traz, ficam de fora (a final foi para a prorrogação)
 - **2002/03:** o título nacional saía de uma final entre o campeão da liga de New Providence (Nassau) e o da liga de Grand Bahama: a edição é só essa final; as duas ligas, que a página também traz, ficam de fora (2-1 com gol de ouro na prorrogação: "asdet")
 - **2008/09:** a 1ª temporada da BFA Senior League, a liga nacional que nasceu da fusão das ligas de New Providence e de Grand Bahama ("formerly New Providence Football League"); a liga juvenil de Grand Bahama, no fim da página, fica de fora
-- **2009/10:** a página tem 47 dos 72 jogos: em 13 diz só quem venceu ("bt"/"lt", às vezes com os placares possíveis), 23 vêm sem resultado ("-") e o empate sem placar United x Cavalier ("drw", "3-3 or 4-4") fica de fora; a classificação é a tabela final da página
+- **2009/10:** a página tem 48 dos 72 jogos: em 13 diz só quem venceu ("bt"/"lt", às vezes com os placares possíveis), 23 vêm sem resultado ("-") e United x Cavalier é empate sem placar ("drw", "3-3 or 4-4"), que entra como empate sem gols conhecidos; a classificação é a tabela final da página
 - **2009/10:** o Sharks FC desistiu depois do jogo com o IM Bears e os jogos que faltavam foram dados aos adversários ("all their remaining matches were awarded 0-3 against them")
 - **2011:** a lista e a página chamam de "2011" a temporada 2010/11 (página bahama2011)
 - **2011:** o Sharks FC desistiu antes de jogar ("Sharks FC withdrew")
@@ -239,7 +240,7 @@ Registradas em `coleta/bah-1/explicacoes.py`; cada uma também aparece no relat�
 - **2014/15:** a fase de grupos está completa; os playoffs não têm jogos na página ("results not available") e o Western Warriors foi noticiado campeão em 27/04/2015: a classificação junta os dois grupos por pontos, com o campeão no topo e sem vice
 - **2014/15:** a última rodada do grupo A tem os resultados deduzidos pela página ("results inferred")
 - **2015/16:** a página tem só 6 jogos ("Known Results") e a tabela final noticiada ("Reported Final Table", que soma saldo -5): a classificação é essa tabela
-- **2016/17:** a página avisa que a federação não publicou nada consistente ("unable to report with any sort of consistency"): a 1ª fase tem os jogos (em 2 só quem venceu; o empate sem placar COB x Baha Juniors fica de fora) e tabelas noticiadas com gols errados; a 2ª fase (Championship Division e Shield Division) tem só 5 jogos e as tabelas de 9/02/2017, que a página diz matematicamente impossíveis; o Western Warriors foi noticiado campeão em 26/03/2017
+- **2016/17:** a página avisa que a federação não publicou nada consistente ("unable to report with any sort of consistency"): a 1ª fase tem os jogos (em 2 só quem venceu; o empate sem placar COB x Baha Juniors, "drw", entra como empate sem gols conhecidos) e tabelas noticiadas com gols errados; a 2ª fase (Championship Division e Shield Division) tem só 5 jogos (um deles o empate sem placar Dynamos x Bears, "drw", que também entra) e as tabelas de 9/02/2017, que a página diz matematicamente impossíveis; o Western Warriors foi noticiado campeão em 26/03/2017
 - **2016/17:** a classificação é a ordem das tabelas de 9/02 da 2ª fase (Championship, depois Shield, que a página numera do 6º ao 10º), com o campeão no topo e sem vice; os números são os dos jogos que a página tem
 - **2017/18:** o Kickers FC desistiu e os jogos dele foram anulados ("withdrew; results annulled"): fica fora da classificação
 - **2017/18:** o College of the Bahamas FC passou a se chamar University of the Bahamas FC, e o Lyford Cay FC, Westside SC-Renegades FC (a página)
@@ -279,7 +280,8 @@ Regras (docs/agentes-internacionais-COMECE-AQUI.md, seção 4), decididas em 22/
 - Inter Nassau FC U-17 = Seventeen FC (2023/24: "Seventeen FC were renamed Inter Nassau FC U-17"); o Inter Nassau BLS é outro;
 - Breezes Eagles = Breezes FC; Future Stars = Future Stars FC; Abacom United (Marsh Harbour, em Abaco; jogava a liga de Grand
   Bahama);
-- separados por falta de fonte que os ligue: Caledonia FC (2008/09) e os Caledonia Celtic/Thistle/United da NPFL (fora daqui);
+- separados por falta de fonte que os ligue: Caledonia FC (2008/09) e os Caledonia Celtic/Thistle/United da NPFL (fora daqui;
+  o "Caledonia Celtic" do ogol de 2008/09 é só o nome do ogol do Caledonia FC, com os mesmos 12 jogos: BAH1-002);
   Super Stars FC (Nassau) e os Superstars de Grand Bahama; Future Titans FC (2020) e Future Stars; IM Cubs (2014/15) e Bears;
 - homônimo de clube do banco leva o país: Boca FC (Bahamas), Future Stars (Bahamas; o de Antígua e Barbuda já está no banco) e
   University of the West Indies (Bahamas; o de Barbados está na brb-1, 22/12/2026).
@@ -297,10 +299,15 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 
 ## 9. Pendências e próximos passos
 
-- Quatro edições da era da final nacional têm só o campeão, sem página da RSSSF: 1993/94, 1994/95, 1996/97 e 1997/98; nas de 1992/93 e 1998/99 a página não traz a final, e a de 1995/96 vem sem data. Também falta parte dos jogos de 2009/10 (47 de 72), 2015/16 (6 jogos) e 2016/17 (a 2ª fase quase toda), além dos playoffs de 2014/15. Fonte que resolveria: a BFA (Bahamas Football Association), os jornais The Tribune e The Nassau Guardian, e o ogol para 1991/92 a 2002/03.
+- Quatro edições da era da final nacional têm só o campeão, sem página da RSSSF: 1993/94, 1994/95, 1996/97 e 1997/98; nas de 1992/93 e 1998/99 a página não traz a final, e a de 1995/96 vem sem data. Também falta parte dos jogos de 2009/10 (48 de 72, com o "drw" United x Cavalier como empate sem placar conhecido), 2015/16 (6 jogos) e 2016/17 (a 2ª fase quase toda), além dos playoffs de 2014/15. Fonte que resolveria: a BFA (Bahamas Football Association), os jornais The Tribune e The Nassau Guardian, e o ogol para 1991/92 a 2002/03.
 - A tabela final de 2013/14 não fecha com os jogos: depois de 23/03/2014 faltam uns 4 jogos, há 2 sem resultado ('unk') e o abandonado COB x Lyford Cay FC não tem destino. A classificação é a tabela final da página, ordenada por pontos por jogo.
 - Identidades das notas da RSSSF: Bears FC = IM Bears = Beck's Bears = Tropigas; United FC = JS Johnson United = Britam United ('apparently'); University of the Bahamas FC = College of the Bahamas = UB Mingoes; Lyford Cay FC = Westside SC-Renegades; Western Warriors SC = Western Warriors Titans. Ficam separados por falta de fonte: Future Titans FC (2020) e Future Stars, IM Cubs e Bears, Caledonia FC e os Caledonia da NPFL.
-- Ficam de fora: as 5 temporadas sem final nacional (2001/02, 2003/04, 2005, 2005/06 e 2007), que têm a tabela e os jogos da NPFL (escopo B); a Grand Bahama FL; a NPFL antiga; a liga de Abaco; e 2026/27, em andamento. A ESPN não cobre a liga. O ogol tem 1991/92 a 2023 (/competicao/liga-bahamas/589), baixado só para os escudos (data/cache/ogol-bah-1/); o Caledonia Celtic do ogol (2008) ficou sem clube: nada o liga ao Caledonia FC de 2008/09.
+- Ficam de fora: as 5 temporadas sem final nacional (2001/02, 2003/04, 2005, 2005/06 e 2007), que têm a tabela e os jogos da NPFL (escopo B); a Grand Bahama FL; a NPFL antiga; a liga de Abaco; e 2026/27, em andamento. A ESPN não cobre a liga. O ogol tem 1991/92 a 2023 (/competicao/liga-bahamas/589), baixado só para os escudos (data/cache/ogol-bah-1/); o Caledonia Celtic do ogol (2008/09) é o Caledonia FC (BAH1-002: os 12 jogos têm as mesmas datas, adversários e placares; a regra vale só em 2008 e 2009, e os Caledonia da NPFL continuam separados).
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/bah-1.md`):
+
+- BAH1-001 (media) D artilheiros — 2000/01: A edição 2000/01 é só a final (1 jogo): a contagem dá os autores do jogo, não um artilheiro, e é uma fonte só (D-75; regra do PAN1-007: contagem só com 10 jogos ou mais; LCA1-003) | SUGESTÃO: tirar as 3 linhas; a Wikipéd
+- BAH1-002 (baixa) E escudos (nome do ogol) — 2008/09: ogol 2008/09 (edição 6301): o "Caledonia Celtic" tem 12 jogos, com as mesmas datas, adversários e placares dos 12 do Caledonia FC no pacote | SUGESTÃO: "ogol:Caledonia Celtic:2008" nos nomes_fonte do Caledonia FC; fonte:
 
 ## 10. Arquivos e comandos
 

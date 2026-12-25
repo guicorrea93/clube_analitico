@@ -51,8 +51,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1942,4,Intrépide,4,2,0,2,,,8,0,,RSSSF (martinpre61),
 1942,5,Golden Star (Martinica),4,1,1,2,,,7,0,,RSSSF (martinpre61),
 1942,6,US Robert,3,1,2,0,,,7,0,,RSSSF (martinpre61),
-1942,7,Club Franciscain,3,0,2,1,,,6,1,,RSSSF (martinpre61),punição/bônus de pontos (tabela publicada)
-1942,8,Stade Spiritain,3,0,2,1,,,6,1,,RSSSF (martinpre61),punição/bônus de pontos (tabela publicada)
+1942,7,Club Franciscain,3,0,2,1,,,6,1,,RSSSF (martinpre61),os números da página não fecham com os pontos (a página não fala em punição)
+1942,8,Stade Spiritain,3,0,2,1,,,6,1,,RSSSF (martinpre61),os números da página não fecham com os pontos (a página não fala em punição)
 1942,9,Good Luck,4,0,1,3,,,5,0,,RSSSF (martinpre61),
 1943,1,Club Colonial,5,4,0,1,23,5,13,0,campeao,RSSSF (martinpre61),
 1943,2,La Gauloise de Trinité,5,4,0,1,12,2,13,0,vice,RSSSF (martinpre61),
@@ -68,11 +68,13 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1946,6,Club Colonial,,,,,,,,,,"RSSSF (martinpre61, tabela parcial)",
 1946,7,Intrépide,,,,,,,,,,"RSSSF (martinpre61, tabela parcial)",
 1947,1,Aigle Sportif,,,,,,,,,campeao,"RSSSF (martinpre61, tabela parcial)",
-1947,2,Good Luck,,,,,,,,,vice,"RSSSF (martinpre61, tabela parcial)",
-1947,3,Intrépide,,,,,,,,,,"RSSSF (martinpre61, tabela parcial)",
-1947,4,Golden Star (Martinica),,,,,,,,,,"RSSSF (martinpre61, tabela parcial)",
-1947,5,Club Colonial,,,,,,,,,,"RSSSF (martinpre61, tabela parcial)",
-1947,6,Excelsior (Martinica),,,,,,,,,,"RSSSF (martinpre61, tabela parcial)",
+1947,2,Assaut,,,,,,,,,,"RSSSF (martinpre61: ""Other participants"" do play-off do título)","jogou o play-off do título (""Championship play-off"") com o Aigle Sportif, campeão, e o Club Franciscain; a página não dá os resultados: 2º ou 3º, sem ordem conhecida (o vice não é conhecido)"
+1947,3,Club Franciscain,,,,,,,,,,"RSSSF (martinpre61: ""Other participants"" do play-off do título)","jogou o play-off do título (""Championship play-off"") com o Aigle Sportif, campeão, e o Assaut; a página não dá os resultados: 2º ou 3º, sem ordem conhecida (o vice não é conhecido)"
+1947,4,Good Luck,,,,,,,,,,"RSSSF (martinpre61, tabela parcial)",
+1947,5,Intrépide,,,,,,,,,,"RSSSF (martinpre61, tabela parcial)",
+1947,6,Golden Star (Martinica),,,,,,,,,,"RSSSF (martinpre61, tabela parcial)",
+1947,7,Club Colonial,,,,,,,,,,"RSSSF (martinpre61, tabela parcial)",
+1947,8,Excelsior (Martinica),,,,,,,,,,"RSSSF (martinpre61, tabela parcial)",
 1948,1,Golden Star (Martinica),,,,,,,,,campeao,"RSSSF (martinpre61, tabela parcial)",
 1948,2,Assaut,,,,,,,,,vice,RSSSF (o mata-mata da página: a fase alcançada),
 1948,3,Club Franciscain,,,,,,,,,,"RSSSF (martinpre61, tabela parcial)",
@@ -100,24 +102,24 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1951/52,4,La Gauloise de Trinité,,,,,,,15,,,"RSSSF (martinpre61, tabela parcial)",
 1951/52,5,Racing Club (Martinica),,,,,,,13,,,"RSSSF (martinpre61, tabela parcial)",
 1951/52,6,Stade Spiritain,,,,,,,11,,,"RSSSF (martinpre61, tabela parcial)",
-1951/52,7,Club Franciscain,,,,,,,9,,,"RSSSF (martinpre61, tabela parcial)",
-1951/52,8,Samaritaine,,,,,,,8,,,"RSSSF (martinpre61, tabela parcial)",
+1951/52,7,Club Franciscain,,,,,,,9,,rebaixado,"RSSSF (martinpre61, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1952/53
+1951/52,8,Samaritaine,,,,,,,8,,rebaixado,"RSSSF (martinpre61, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1952/53
 1952/53,1,Golden Star (Martinica),14,10,4,0,,,38,0,campeao,"RSSSF (martinpre61, tabela parcial)",
 1952/53,2,Good Luck,14,,,,,,31,,vice,"RSSSF (martinpre61, tabela parcial)",
 1952/53,3,La Gauloise de Trinité,,,,,,,,,,"RSSSF (martinpre61, tabela parcial)",
 1952/53,4,Club Colonial,,,,,,,,,,"RSSSF (martinpre61, tabela parcial)",
 1952/53,5,Stade Spiritain,,,,,,,,,,"RSSSF (martinpre61, tabela parcial)",
-1952/53,6,Intrépide,,,,,,,,,,"RSSSF (martinpre61, tabela parcial)",
-1952/53,7,Olympique (Martinica),,,,,,,,,,"RSSSF (martinpre61, tabela parcial)",
-1952/53,8,Racing Club (Martinica),,,,,,,,,,"RSSSF (martinpre61, tabela parcial)",
+1952/53,6,Intrépide,,,,,,,,,rebaixado,"RSSSF (martinpre61, tabela parcial)","rebaixado: perdeu a repescagem com o Renouveau (""Promotion play-off: Renouveau 1-0 Intrépide""), entre as duas linhas de corte da tabela da RSSSF; não joga a 1953/54"
+1952/53,7,Olympique (Martinica),,,,,,,,,rebaixado,"RSSSF (martinpre61, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1953/54
+1952/53,8,Racing Club (Martinica),,,,,,,,,rebaixado,"RSSSF (martinpre61, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1953/54
 1953/54,1,Golden Star (Martinica),,,,,,,,,campeao,"RSSSF (martinpre61, tabela parcial)",
 1953/54,2,Good Luck,,,,,,,,,vice,"RSSSF (martinpre61, tabela parcial)",
 1953/54,3,Club Colonial,,,,,,,,,,"RSSSF (martinpre61, tabela parcial)",
 1953/54,4,La Gauloise de Trinité,,,,,,,,,,"RSSSF (martinpre61, tabela parcial)",
 1953/54,5,Stade Spiritain,,,,,,,,,,"RSSSF (martinpre61, tabela parcial)",
-1953/54,6,Renouveau,,,,,,,,,,"RSSSF (martinpre61, tabela parcial)",
-1953/54,7,Club Franciscain,,,,,,,,,,"RSSSF (martinpre61, tabela parcial)",
-1953/54,8,Excelsior (Martinica),,,,,,,,,,"RSSSF (martinpre61, tabela parcial)",
+1953/54,6,Renouveau,,,,,,,,,rebaixado,"RSSSF (martinpre61, tabela parcial)","rebaixado: perdeu a repescagem com o US Robert (""Promotion play-off: US Robert 4-1 Renouveau""), entre as duas linhas de corte da tabela da RSSSF; não joga a 1954/55"
+1953/54,7,Club Franciscain,,,,,,,,,rebaixado,"RSSSF (martinpre61, tabela parcial)",rebaixado: abaixo da linha de corte da tabela da RSSSF; não joga a 1954/55
+1953/54,8,Excelsior (Martinica),,,,,,,,,rebaixado,"RSSSF (martinpre61, tabela parcial)",rebaixado: abaixo da linha de corte da tabela da RSSSF; não joga a 1954/55
 1954/55,1,La Gauloise de Trinité,14,,,,,,35,,campeao,"RSSSF (martinpre61, tabela parcial)",
 1954/55,2,Golden Star (Martinica),14,,,,,,34,,vice,"RSSSF (martinpre61, tabela parcial)",
 1954/55,3,Good Luck,14,,,,,,33,,,"RSSSF (martinpre61, tabela parcial)",
@@ -134,9 +136,9 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1955/56,6,US Robert,20,,,,,,41,,,"RSSSF (martinpre61, tabela parcial)",
 1955/56,7,Renouveau,20,,,,,,39,,,"RSSSF (martinpre61, tabela parcial)",
 1955/56,8,Stade Spiritain,20,,,,,,38,,,"RSSSF (martinpre61, tabela parcial)",
-1955/56,9,Olympique (Martinica),20,,,,,,37,,,"RSSSF (martinpre61, tabela parcial)",
-1955/56,10,Aiglon du Lamentin,20,,,,,,27,,,"RSSSF (martinpre61, tabela parcial)",
-1955/56,11,Aigle Sportif,20,,,,,,24,,,"RSSSF (martinpre61, tabela parcial)",
+1955/56,9,Olympique (Martinica),20,,,,,,37,,rebaixado,"RSSSF (martinpre61, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1956/57
+1955/56,10,Aiglon du Lamentin,20,,,,,,27,,rebaixado,"RSSSF (martinpre61, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1956/57
+1955/56,11,Aigle Sportif,20,,,,,,24,,rebaixado,"RSSSF (martinpre61, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1956/57
 1956/57,1,Good Luck,18,,,,,,49,,campeao,"RSSSF (martinpre61, tabela parcial)",
 1956/57,2,La Gauloise de Trinité,18,,,,,,45,,vice,"RSSSF (martinpre61, tabela parcial)",
 1956/57,3,Stade Spiritain,18,,,,,,40,,,"RSSSF (martinpre61, tabela parcial)",
@@ -145,12 +147,12 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1956/57,6,Assaut,18,,,,,,34,,,"RSSSF (martinpre61, tabela parcial)",
 1956/57,7,US Robert,18,,,,,,34,,,"RSSSF (martinpre61, tabela parcial)",
 1956/57,8,Intrépide,18,,,,,,30,,,"RSSSF (martinpre61, tabela parcial)",
-1956/57,9,Club Franciscain,18,,,,,,30,,,"RSSSF (martinpre61, tabela parcial)",
-1956/57,10,Renouveau,18,,,,,,24,,,"RSSSF (martinpre61, tabela parcial)",
+1956/57,9,Club Franciscain,18,,,,,,30,,rebaixado,"RSSSF (martinpre61, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1957/58
+1956/57,10,Renouveau,18,,,,,,24,,rebaixado,"RSSSF (martinpre61, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1957/58
 1957/58,1,Golden Star (Martinica),,,,,,,,,campeao,"RSSSF (martinpre61, tabela parcial)",
 1957/58,5,Club Colonial,,,,,,,,,,"RSSSF (martinpre61, tabela parcial)",
-1957/58,9,La Gauloise de Trinité,,,,,,,,,,"RSSSF (martinpre61, tabela parcial)",
-1957/58,10,Excelsior (Martinica),,,,,,,,,,"RSSSF (martinpre61, tabela parcial)",
+1957/58,9,La Gauloise de Trinité,,,,,,,,,rebaixado,"RSSSF (martinpre61, tabela parcial)",rebaixado: abaixo da linha de corte da tabela da RSSSF; não joga a 1958/59
+1957/58,10,Excelsior (Martinica),,,,,,,,,rebaixado,"RSSSF (martinpre61, tabela parcial)",rebaixado: abaixo da linha de corte da tabela da RSSSF; não joga a 1958/59
 1958/59,1,Golden Star (Martinica),18,,,,,,45,,campeao,"RSSSF (martinpre61, tabela parcial)",
 1958/59,2,Stade Spiritain,18,,,,,,45,,vice,"RSSSF (martinpre61, tabela parcial)",
 1958/59,3,Aiglon du Lamentin,18,,,,,,38,,,"RSSSF (martinpre61, tabela parcial)",
@@ -159,8 +161,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1958/59,6,Club Colonial,18,,,,,,34,,,"RSSSF (martinpre61, tabela parcial)",
 1958/59,7,Intrépide,18,,,,,,33,,,"RSSSF (martinpre61, tabela parcial)",
 1958/59,8,Assaut,18,,,,,,32,,,"RSSSF (martinpre61, tabela parcial)",
-1958/59,9,Olympique (Martinica),18,,,,,,32,,,"RSSSF (martinpre61, tabela parcial)",
-1958/59,10,US Robert,18,,,,,,30,,,"RSSSF (martinpre61, tabela parcial)",
+1958/59,9,Olympique (Martinica),18,,,,,,32,,rebaixado,"RSSSF (martinpre61, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1959/60
+1958/59,10,US Robert,18,,,,,,30,,rebaixado,"RSSSF (martinpre61, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1959/60
 1959/60,1,Stade Spiritain,18,,,,,,42,,campeao,"RSSSF (martinpre61, tabela parcial)",
 1959/60,2,Aiglon du Lamentin,18,,,,,,41,,vice,"RSSSF (martinpre61, tabela parcial)",
 1959/60,3,Club Colonial,18,,,,,,40,,,"RSSSF (martinpre61, tabela parcial)",
@@ -169,8 +171,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1959/60,6,Good Luck,18,,,,,,37,,,"RSSSF (martinpre61, tabela parcial)",
 1959/60,7,Renouveau,18,,,,,,36,,,"RSSSF (martinpre61, tabela parcial)",
 1959/60,8,Excelsior (Martinica),18,,,,,,34,,,"RSSSF (martinpre61, tabela parcial)",
-1959/60,9,Intrépide,18,,,,,,27,,,"RSSSF (martinpre61, tabela parcial)",
-1959/60,10,New Club (Martinica),18,,,,,,23,,,"RSSSF (martinpre61, tabela parcial)",
+1959/60,9,Intrépide,18,,,,,,27,,rebaixado,"RSSSF (martinpre61, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1960/61
+1959/60,10,New Club (Martinica),18,,,,,,23,,rebaixado,"RSSSF (martinpre61, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1960/61
 1960/61,1,Stade Spiritain,18,,,,,,41,,campeao,"RSSSF (martinpre61, tabela parcial)",
 1960/61,2,Golden Star (Martinica),18,,,,,,40,,vice,"RSSSF (martinpre61, tabela parcial)",
 1960/61,3,Good Luck,18,,,,,,36,,,"RSSSF (martinpre61, tabela parcial)",
@@ -179,8 +181,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1960/61,6,Club Colonial,18,,,,,,34,,,"RSSSF (martinpre61, tabela parcial)",
 1960/61,7,Assaut,18,,,,,,34,,,"RSSSF (martinpre61, tabela parcial)",
 1960/61,8,Excelsior (Martinica),18,,,,,,31,,,"RSSSF (martinpre61, tabela parcial)",
-1960/61,9,La Gauloise de Trinité,18,,,,,,31,,,"RSSSF (martinpre61, tabela parcial)",
-1960/61,10,Renouveau,18,,,,,,29,,,"RSSSF (martinpre61, tabela parcial)",
+1960/61,9,La Gauloise de Trinité,18,,,,,,31,,rebaixado,"RSSSF (martinpre61, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1961/62
+1960/61,10,Renouveau,18,,,,,,29,,rebaixado,"RSSSF (martinpre61, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1961/62
 1961/62,1,Golden Star (Martinica),18,,,,,,45,,campeao,"RSSSF (martinpre61, tabela parcial)",
 1961/62,2,US Robert,18,,,,,,41,,vice,"RSSSF (martinpre61, tabela parcial)",
 1961/62,3,Stade Spiritain,18,,,,,,39,,,"RSSSF (martinpre61, tabela parcial)",
@@ -189,8 +191,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1961/62,6,Good Luck,18,,,,,,35,,,"RSSSF (martinpre61, tabela parcial)",
 1961/62,7,Club Colonial,18,,,,,,34,,,"RSSSF (martinpre61, tabela parcial)",
 1961/62,8,Club Franciscain,18,,,,,,33,,,"RSSSF (martinpre61, tabela parcial)",
-1961/62,9,Excelsior (Martinica),18,,,,,,32,,,"RSSSF (martinpre61, tabela parcial)",
-1961/62,10,Olympique (Martinica),18,,,,,,20,,,"RSSSF (martinpre61, tabela parcial)",
+1961/62,9,Excelsior (Martinica),18,,,,,,32,,rebaixado,"RSSSF (martinpre61, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1962/63
+1961/62,10,Olympique (Martinica),18,,,,,,20,,rebaixado,"RSSSF (martinpre61, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1962/63
 1962/63,1,Assaut,18,,,,,,44,,campeao,"RSSSF (martinpre61, tabela parcial)",
 1962/63,2,Stade Spiritain,18,,,,,,42,,vice,"RSSSF (martinpre61, tabela parcial)",
 1962/63,3,Aiglon du Lamentin,18,,,,,,39,,,"RSSSF (martinpre61, tabela parcial)",
@@ -199,8 +201,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1962/63,6,Good Luck,18,,,,,,34,,,"RSSSF (martinpre61, tabela parcial)",
 1962/63,7,Club Colonial,18,,,,,,33,,,"RSSSF (martinpre61, tabela parcial)",
 1962/63,8,Golden Star (Martinica),18,,,,,,33,,,"RSSSF (martinpre61, tabela parcial)",
-1962/63,9,Club Franciscain,18,,,,,,33,,,"RSSSF (martinpre61, tabela parcial)",
-1962/63,10,SC Lamentinois,18,,,,,,27,,,"RSSSF (martinpre61, tabela parcial)",
+1962/63,9,Club Franciscain,18,,,,,,33,,rebaixado,"RSSSF (martinpre61, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1963/64
+1962/63,10,SC Lamentinois,18,,,,,,27,,rebaixado,"RSSSF (martinpre61, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1963/64
 1963/64,1,Club Colonial,18,,,,,,47,,campeao,"RSSSF (martinpre61, tabela parcial)",
 1963/64,2,Assaut,18,,,,,,41,,vice,"RSSSF (martinpre61, tabela parcial)",
 1963/64,3,Golden Star (Martinica),18,,,,,,41,,,"RSSSF (martinpre61, tabela parcial)",
@@ -209,8 +211,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1963/64,6,La Gauloise de Trinité,18,,,,,,32,,,"RSSSF (martinpre61, tabela parcial)",
 1963/64,7,Good Luck,18,,,,,,31,,,"RSSSF (martinpre61, tabela parcial)",
 1963/64,8,US Robert,18,,,,,,31,,,"RSSSF (martinpre61, tabela parcial)",
-1963/64,9,RC Rivière-Pilote,18,,,,,,28,,,"RSSSF (martinpre61, tabela parcial)",
-1963/64,10,Stade Spiritain,18,,,,,,27,,,"RSSSF (martinpre61, tabela parcial)",
+1963/64,9,RC Rivière-Pilote,18,,,,,,28,,rebaixado,"RSSSF (martinpre61, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1964/65
+1963/64,10,Stade Spiritain,18,,,,,,27,,rebaixado,"RSSSF (martinpre61, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1964/65
 1964/65,1,Club Colonial,18,,,,,,43,,campeao,"RSSSF (martinpre61, tabela parcial)",
 1964/65,2,Golden Star (Martinica),18,,,,,,42,,vice,"RSSSF (martinpre61, tabela parcial)",
 1964/65,3,Aiglon du Lamentin,18,,,,,,42,,,"RSSSF (martinpre61, tabela parcial)",
@@ -219,8 +221,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1964/65,6,Good Luck,18,,,,,,34,,,"RSSSF (martinpre61, tabela parcial)",
 1964/65,7,Excelsior (Martinica),18,,,,,,33,,,"RSSSF (martinpre61, tabela parcial)",
 1964/65,8,US Robert,18,,,,,,31,,,"RSSSF (martinpre61, tabela parcial)",
-1964/65,9,Samaritaine,18,,,,,,30,,,"RSSSF (martinpre61, tabela parcial)",
-1964/65,10,SC Lamentinois,18,,,,,,28,,,"RSSSF (martinpre61, tabela parcial)",
+1964/65,9,Samaritaine,18,,,,,,30,,rebaixado,"RSSSF (martinpre61, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1965/66
+1964/65,10,SC Lamentinois,18,,,,,,28,,rebaixado,"RSSSF (martinpre61, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1965/66
 1965/66,1,Assaut,18,,,,,,42,,campeao,"RSSSF (martinpre61, tabela parcial)",
 1965/66,2,Club Colonial,18,,,,,,40,,vice,"RSSSF (martinpre61, tabela parcial)",
 1965/66,3,Club Franciscain,18,,,,,,39,,,"RSSSF (martinpre61, tabela parcial)",
@@ -229,8 +231,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1965/66,6,Eclair (Martinica),18,,,,,,35,,,"RSSSF (martinpre61, tabela parcial)",
 1965/66,7,La Gauloise de Trinité,18,,,,,,34,,,"RSSSF (martinpre61, tabela parcial)",
 1965/66,8,Good Luck,18,,,,,,34,,,"RSSSF (martinpre61, tabela parcial)",
-1965/66,9,US Robert,18,,,,,,32,,,"RSSSF (martinpre61, tabela parcial)",
-1965/66,10,Excelsior (Martinica),18,,,,,,29,,,"RSSSF (martinpre61, tabela parcial)",
+1965/66,9,US Robert,18,,,,,,32,,rebaixado,"RSSSF (martinpre61, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1966/67
+1965/66,10,Excelsior (Martinica),18,,,,,,29,,rebaixado,"RSSSF (martinpre61, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1966/67
 1966/67,1,Assaut,18,,,,,,45,,campeao,"RSSSF (martinpre61, tabela parcial)",
 1966/67,2,Club Franciscain,18,,,,,,42,,vice,"RSSSF (martinpre61, tabela parcial)",
 1966/67,3,Club Colonial,18,,,,,,39,,,"RSSSF (martinpre61, tabela parcial)",
@@ -239,8 +241,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1966/67,6,Golden Star (Martinica),18,,,,,,36,,,"RSSSF (martinpre61, tabela parcial)",
 1966/67,7,Eclair (Martinica),18,,,,,,35,,,"RSSSF (martinpre61, tabela parcial)",
 1966/67,8,Aiglon du Lamentin,18,,,,,,33,,,"RSSSF (martinpre61, tabela parcial)",
-1966/67,9,Rapid Club Lorrain,18,,,,,,27,,,"RSSSF (martinpre61, tabela parcial)",
-1966/67,10,La Gauloise de Trinité,18,,,,,,26,,,"RSSSF (martinpre61, tabela parcial)",
+1966/67,9,Rapid Club Lorrain,18,,,,,,27,,rebaixado,"RSSSF (martinpre61, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1967/68
+1966/67,10,La Gauloise de Trinité,18,,,,,,26,,rebaixado,"RSSSF (martinpre61, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1967/68
 1967/68,1,Assaut,18,,,,,,48,,campeao,"RSSSF (martinpre61, tabela parcial)",
 1967/68,2,Golden Star (Martinica),18,,,,,,42,,vice,"RSSSF (martinpre61, tabela parcial)",
 1967/68,3,Good Luck,18,,,,,,37,,,"RSSSF (martinpre61, tabela parcial)",
@@ -249,8 +251,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1967/68,6,Aiglon du Lamentin,18,,,,,,35,,,"RSSSF (martinpre61, tabela parcial)",
 1967/68,7,Club Colonial,18,,,,,,34,,,"RSSSF (martinpre61, tabela parcial)",
 1967/68,8,CS Vauclinois,18,,,,,,31,,,"RSSSF (martinpre61, tabela parcial)",
-1967/68,9,Excelsior (Martinica),18,,,,,,29,,,"RSSSF (martinpre61, tabela parcial)",
-1967/68,10,Olympique (Martinica),18,,,,,,24,,,"RSSSF (martinpre61, tabela parcial)",
+1967/68,9,Excelsior (Martinica),18,,,,,,29,,rebaixado,"RSSSF (martinpre61, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1968/69
+1967/68,10,Olympique (Martinica),18,,,,,,24,,rebaixado,"RSSSF (martinpre61, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1968/69
 1968/69,1,Eclair (Martinica),18,,,,,,45,,campeao,"RSSSF (martinpre61, tabela parcial)",
 1968/69,2,Assaut,18,,,,,,43,,vice,"RSSSF (martinpre61, tabela parcial)",
 1968/69,3,CS Vauclinois,18,,,,,,40,,,"RSSSF (martinpre61, tabela parcial)",
@@ -259,8 +261,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1968/69,6,Aiglon du Lamentin,18,,,,,,37,,,"RSSSF (martinpre61, tabela parcial)",
 1968/69,7,Golden Star (Martinica),18,,,,,,34,,,"RSSSF (martinpre61, tabela parcial)",
 1968/69,8,Stade Spiritain,18,,,,,,32,,,"RSSSF (martinpre61, tabela parcial)",
-1968/69,9,Good Luck,18,,,,,,31,,,"RSSSF (martinpre61, tabela parcial)",
-1968/69,10,US Robert,18,,,,,,23,,,"RSSSF (martinpre61, tabela parcial)",
+1968/69,9,Good Luck,18,,,,,,31,,rebaixado,"RSSSF (martinpre61, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1969/70
+1968/69,10,US Robert,18,,,,,,23,,rebaixado,"RSSSF (martinpre61, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1969/70
 1969/70,1,Club Franciscain,,,,,,,26,,campeao,"RSSSF (martinpre61, tabela parcial)",
 1969/70,2,Assaut,,,,,,,21,,vice,"RSSSF (martinpre61, tabela parcial)",
 1969/70,3,Golden Star (Martinica),,,,,,,19,,,"RSSSF (martinpre61, tabela parcial)",
@@ -278,13 +280,13 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1970/71,9,Renaissance (Martinica),,,,,,,52,,,"RSSSF (martinpre61, tabela parcial)",
 1970/71,10,Stade Spiritain,,,,,,,51,,,"RSSSF (martinpre61, tabela parcial)",
 1970/71,11,Excelsior (Martinica),,,,,,,49,,,"RSSSF (martinpre61, tabela parcial)",
-1970/71,12,Samaritaine,,,,,,,49,,,"RSSSF (martinpre61, tabela parcial)",
-1970/71,13,US Robert,,,,,,,48,,,"RSSSF (martinpre61, tabela parcial)",
+1970/71,12,Samaritaine,,,,,,,49,,rebaixado,"RSSSF (martinpre61, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1971/72
+1970/71,13,US Robert,,,,,,,48,,rebaixado,"RSSSF (martinpre61, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1971/72
 1970/71,14,CS Case-Pilote,,,,,,,46,,,"RSSSF (martinpre61, tabela parcial)",
-1970/71,15,Good Luck,,,,,,,43,,,"RSSSF (martinpre61, tabela parcial)",
-1970/71,16,Golden Lion,,,,,,,43,,,"RSSSF (martinpre61, tabela parcial)",
-1970/71,17,Renouveau,,,,,,,43,,,"RSSSF (martinpre61, tabela parcial)",
-1970/71,18,Eclair (Martinica),,,,,,,41,,,"RSSSF (martinpre61, tabela parcial)",
+1970/71,15,Good Luck,,,,,,,43,,rebaixado,"RSSSF (martinpre61, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1971/72
+1970/71,16,Golden Lion,,,,,,,43,,rebaixado,"RSSSF (martinpre61, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1971/72
+1970/71,17,Renouveau,,,,,,,43,,rebaixado,"RSSSF (martinpre61, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1971/72
+1970/71,18,Eclair (Martinica),,,,,,,41,,rebaixado,"RSSSF (martinpre61, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1971/72
 1971/72,1,Club Colonial,22,,,,,,51,,campeao,"RSSSF (martinpre61, tabela parcial)",
 1971/72,2,Club Franciscain,22,,,,,,49,,vice,"RSSSF (martinpre61, tabela parcial)",
 1971/72,3,CS Vauclinois,22,,,,,,48,,,"RSSSF (martinpre61, tabela parcial)",
@@ -294,9 +296,9 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1971/72,7,Golden Star (Martinica),22,,,,,,45,,,"RSSSF (martinpre61, tabela parcial)",
 1971/72,8,Olympique (Martinica),22,,,,,,44,,,"RSSSF (martinpre61, tabela parcial)",
 1971/72,9,Renaissance (Martinica),22,,,,,,42,,,"RSSSF (martinpre61, tabela parcial)",
-1971/72,10,CS Case-Pilote,22,,,,,,40,,,"RSSSF (martinpre61, tabela parcial)",
-1971/72,11,Stade Spiritain,22,,,,,,38,,,"RSSSF (martinpre61, tabela parcial)",
-1971/72,12,Excelsior (Martinica),22,,,,,,31,,,"RSSSF (martinpre61, tabela parcial)",
+1971/72,10,CS Case-Pilote,22,,,,,,40,,rebaixado,"RSSSF (martinpre61, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1972/73
+1971/72,11,Stade Spiritain,22,,,,,,38,,rebaixado,"RSSSF (martinpre61, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1972/73
+1971/72,12,Excelsior (Martinica),22,,,,,,31,,rebaixado,"RSSSF (martinpre61, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1972/73
 1972/73,1,Assaut,22,,,,,,51,,campeao,"RSSSF (martinpre61, tabela parcial)",
 1972/73,2,CS Vauclinois,22,,,,,,50,,vice,"RSSSF (martinpre61, tabela parcial)",
 1972/73,3,Club Colonial,22,,,,,,49,,,"RSSSF (martinpre61, tabela parcial)",
@@ -306,9 +308,9 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1972/73,7,Essor-Préchotain,22,,,,,,43,,,"RSSSF (martinpre61, tabela parcial)",
 1972/73,8,Olympique (Martinica),22,,,,,,42,,,"RSSSF (martinpre61, tabela parcial)",
 1972/73,9,Golden Star (Martinica),22,,,,,,42,,,"RSSSF (martinpre61, tabela parcial)",
-1972/73,10,La Gauloise de Trinité,22,,,,,,40,,,"RSSSF (martinpre61, tabela parcial)",
-1972/73,11,Good Luck,22,,,,,,40,,,"RSSSF (martinpre61, tabela parcial)",
-1972/73,12,Eclair (Martinica),22,,,,,,38,,,"RSSSF (martinpre61, tabela parcial)",
+1972/73,10,La Gauloise de Trinité,22,,,,,,40,,rebaixado,"RSSSF (martinpre61, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1973/74
+1972/73,11,Good Luck,22,,,,,,40,,rebaixado,"RSSSF (martinpre61, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1973/74
+1972/73,12,Eclair (Martinica),22,,,,,,38,,rebaixado,"RSSSF (martinpre61, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1973/74
 1973/74,1,CS Vauclinois,22,,,,,,55,,campeao,"RSSSF (martinpre61, tabela parcial)",
 1973/74,2,Assaut,22,,,,,,53,,vice,"RSSSF (martinpre61, tabela parcial)",
 1973/74,3,Renaissance (Martinica),22,,,,,,46,,,"RSSSF (martinpre61, tabela parcial)",
@@ -318,9 +320,9 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1973/74,7,Olympique (Martinica),22,,,,,,44,,,"RSSSF (martinpre61, tabela parcial)",
 1973/74,8,Renouveau,22,,,,,,42,,,"RSSSF (martinpre61, tabela parcial)",
 1973/74,9,AC Vert-Pré,22,,,,,,41,,,"RSSSF (martinpre61, tabela parcial)",
-1973/74,10,Club Franciscain,22,,,,,,40,,,"RSSSF (martinpre61, tabela parcial)",
-1973/74,11,Stade Spiritain,22,,,,,,38,,,"RSSSF (martinpre61, tabela parcial)",
-1973/74,12,Essor-Préchotain,22,,,,,,34,,,"RSSSF (martinpre61, tabela parcial)",
+1973/74,10,Club Franciscain,22,,,,,,40,,rebaixado,"RSSSF (martinpre61, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1974/75
+1973/74,11,Stade Spiritain,22,,,,,,38,,rebaixado,"RSSSF (martinpre61, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1974/75
+1973/74,12,Essor-Préchotain,22,,,,,,34,,rebaixado,"RSSSF (martinpre61, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1974/75
 1974/75,1,Samaritaine,22,,,,,,51,,campeao,"RSSSF (martinpre61, tabela parcial)",
 1974/75,2,Good Luck,22,,,,,,48,,vice,"RSSSF (martinpre61, tabela parcial)",
 1974/75,3,Club Colonial,22,,,,,,47,,,"RSSSF (martinpre61, tabela parcial)",
@@ -330,9 +332,9 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1974/75,7,RC Rivière-Pilote,22,,,,,,44,,,"RSSSF (martinpre61, tabela parcial)",
 1974/75,8,Assaut,22,,,,,,44,,,"RSSSF (martinpre61, tabela parcial)",
 1974/75,9,Renaissance (Martinica),22,,,,,,42,,,"RSSSF (martinpre61, tabela parcial)",
-1974/75,10,CS Vauclinois,22,,,,,,42,,,"RSSSF (martinpre61, tabela parcial)",
-1974/75,11,Aiglon du Lamentin,22,,,,,,37,,,"RSSSF (martinpre61, tabela parcial)",
-1974/75,12,AC Vert-Pré,22,,,,,,37,,,"RSSSF (martinpre61, tabela parcial)",
+1974/75,10,CS Vauclinois,22,,,,,,42,,rebaixado,"RSSSF (martinpre61, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1975/76
+1974/75,11,Aiglon du Lamentin,22,,,,,,37,,rebaixado,"RSSSF (martinpre61, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1975/76
+1974/75,12,AC Vert-Pré,22,,,,,,37,,rebaixado,"RSSSF (martinpre61, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1975/76
 1975/76,1,Golden Star (Martinica),22,,,,,,48,,campeao,"RSSSF (martinpre61, tabela parcial)",
 1975/76,2,RC Rivière-Pilote,22,,,,,,47,,vice,"RSSSF (martinpre61, tabela parcial)",
 1975/76,3,Renaissance (Martinica),22,,,,,,45,,,"RSSSF (martinpre61, tabela parcial)",
@@ -341,10 +343,10 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1975/76,6,Samaritaine,22,,,,,,43,,,"RSSSF (martinpre61, tabela parcial)",
 1975/76,7,Olympique (Martinica),22,,,,,,42,,,"RSSSF (martinpre61, tabela parcial)",
 1975/76,8,Excelsior (Martinica),22,,,,,,42,,,"RSSSF (martinpre61, tabela parcial)",
-1975/76,9,Good Luck,22,,,,,,41,,,"RSSSF (martinpre61, tabela parcial)",
-1975/76,10,Club Franciscain,22,,,,,,40,,,"RSSSF (martinpre61, tabela parcial)",
-1975/76,11,Club Colonial,22,,,,,,36,,,"RSSSF (martinpre61, tabela parcial)",
-1975/76,12,Renouveau,22,,,,,,32,,,"RSSSF (martinpre61, tabela parcial)",
+1975/76,9,Good Luck,22,,,,,,41,,rebaixado,"RSSSF (martinpre61, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1976/77
+1975/76,10,Club Franciscain,22,,,,,,40,,rebaixado,"RSSSF (martinpre61, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1976/77
+1975/76,11,Club Colonial,22,,,,,,36,,rebaixado,"RSSSF (martinpre61, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1976/77
+1975/76,12,Renouveau,22,,,,,,32,,rebaixado,"RSSSF (martinpre61, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1976/77
 1976/77,1,Renaissance (Martinica),18,,,,,,49,,campeao,"RSSSF (martinpre61, tabela parcial)",
 1976/77,2,RC Rivière-Pilote,18,,,,,,48,,vice,"RSSSF (martinpre61, tabela parcial)",
 1976/77,3,Golden Star (Martinica),18,,,,,,45,,,"RSSSF (martinpre61, tabela parcial)",
@@ -361,10 +363,10 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1976/77,14,AC Vert-Pré,18,,,,,,33,,,"RSSSF (martinpre61, tabela parcial)",
 1976/77,15,Eclair (Martinica),18,,,,,,31,,,"RSSSF (martinpre61, tabela parcial)",
 1976/77,16,Stade Spiritain,18,,,,,,30,,,"RSSSF (martinpre61, tabela parcial)",
-1976/77,17,FC Schoelcher,18,,,,,,28,,,"RSSSF (martinpre61, tabela parcial)",
-1976/77,18,SC Lamentinois,18,,,,,,26,,,"RSSSF (martinpre61, tabela parcial)",
-1976/77,19,US Riveraine,18,,,,,,23,,,"RSSSF (martinpre61, tabela parcial)",
-1976/77,20,Etoile de Basse-Pointe,18,,,,,,22,,,"RSSSF (martinpre61, tabela parcial)",
+1976/77,17,FC Schoelcher,18,,,,,,28,,rebaixado,"RSSSF (martinpre61, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1977/78
+1976/77,18,SC Lamentinois,18,,,,,,26,,rebaixado,"RSSSF (martinpre61, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1977/78
+1976/77,19,US Riveraine,18,,,,,,23,,rebaixado,"RSSSF (martinpre61, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1977/78
+1976/77,20,Etoile de Basse-Pointe,18,,,,,,22,,rebaixado,"RSSSF (martinpre61, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1977/78
 1977/78,1,Renaissance (Martinica),18,,,,,,44,,campeao,"RSSSF (martinpre61, tabela parcial)",
 1977/78,2,Golden Star (Martinica),18,,,,,,42,,vice,"RSSSF (martinpre61, tabela parcial)",
 1977/78,3,Samaritaine,18,,,,,,42,,,"RSSSF (martinpre61, tabela parcial)",
@@ -377,14 +379,14 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1977/78,10,Club Colonial,18,,,,,,37,,,"RSSSF (martinpre61, tabela parcial)",
 1977/78,11,Aiglon du Lamentin,18,,,,,,35,,,"RSSSF (martinpre61, tabela parcial)",
 1977/78,12,RC Rivière-Pilote,18,,,,,,35,,,"RSSSF (martinpre61, tabela parcial)",
-1977/78,13,CS Case-Pilote,18,,,,,,34,,,"RSSSF (martinpre61, tabela parcial)",
+1977/78,13,CS Case-Pilote,18,,,,,,34,,rebaixado,"RSSSF (martinpre61, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1978/79
 1977/78,14,Assaut,18,,,,,,34,,,"RSSSF (martinpre61, tabela parcial)",
 1977/78,15,Eclair (Martinica),18,,,,,,34,,,"RSSSF (martinpre61, tabela parcial)",
 1977/78,16,Renouveau,18,,,,,,33,,,"RSSSF (martinpre61, tabela parcial)",
 1977/78,17,Etendard,18,,,,,,32,,,"RSSSF (martinpre61, tabela parcial)",
-1977/78,18,US Robert,18,,,,,,32,,,"RSSSF (martinpre61, tabela parcial)",
-1977/78,19,Stade Spiritain,18,,,,,,30,,,"RSSSF (martinpre61, tabela parcial)",
-1977/78,20,AC Vert-Pré,18,,,,,,20,,,"RSSSF (martinpre61, tabela parcial)",
+1977/78,18,US Robert,18,,,,,,32,,rebaixado,"RSSSF (martinpre61, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1978/79
+1977/78,19,Stade Spiritain,18,,,,,,30,,rebaixado,"RSSSF (martinpre61, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1978/79
+1977/78,20,AC Vert-Pré,18,,,,,,20,,rebaixado,"RSSSF (martinpre61, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1978/79
 1978/79,1,Renaissance (Martinica),18,,,,,,42,,campeao,"RSSSF (martin79, tabela parcial)",
 1978/79,2,RC Rivière-Pilote,18,,,,,,44,,vice,"RSSSF (martin79, tabela parcial)",
 1978/79,3,La Gauloise de Trinité,18,,,,,,43,,,"RSSSF (martin79, tabela parcial)",
@@ -401,10 +403,10 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1978/79,14,CS Vauclinois,18,,,,,,33,,,"RSSSF (martin79, tabela parcial)",
 1978/79,15,Club Franciscain,18,,,,,,33,,,"RSSSF (martin79, tabela parcial)",
 1978/79,16,Espoir de Sainte-Luce,18,,,,,,33,,,"RSSSF (martin79, tabela parcial)",
-1978/79,17,Etendard,18,,,,,,33,,,"RSSSF (martin79, tabela parcial)",
-1978/79,18,Réveil Sportif,18,,,,,,32,,,"RSSSF (martin79, tabela parcial)",
-1978/79,19,Aiglon du Lamentin,18,,,,,,26,,,"RSSSF (martin79, tabela parcial)",
-1978/79,20,SC Lamentinois,18,,,,,,26,,,"RSSSF (martin79, tabela parcial)",
+1978/79,17,Etendard,18,,,,,,33,,rebaixado,"RSSSF (martin79, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1979/80
+1978/79,18,Réveil Sportif,18,,,,,,32,,rebaixado,"RSSSF (martin79, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1979/80
+1978/79,19,Aiglon du Lamentin,18,,,,,,26,,rebaixado,"RSSSF (martin79, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1979/80
+1978/79,20,SC Lamentinois,18,,,,,,26,,rebaixado,"RSSSF (martin79, tabela parcial)",abaixo da linha de corte da tabela da RSSSF; não joga a 1979/80
 1979/80,1,La Gauloise de Trinité,18,,,,,,44,,campeao,"RSSSF (martin80, tabela parcial)",
 1979/80,2,Réal Tartane,18,,,,,,44,,vice,"RSSSF (martin80, tabela parcial)",
 1979/80,3,Club Colonial,18,,,,,,42,,,"RSSSF (martin80, tabela parcial)",
@@ -466,7 +468,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1991/92,4,JA Trénelle,26,13,6,7,38,29,58,0,,RSSSF (martin92),
 1991/92,5,Olympique (Martinica),26,11,10,5,24,19,58,0,,RSSSF (martin92),
 1991/92,6,US Marinoise,26,10,9,7,31,24,55,0,,RSSSF (martin92),
-1991/92,7,RC Arlésien,26,10,4,10,25,34,50,2,,RSSSF (martin92),punição/bônus de pontos (tabela publicada)
+1991/92,7,RC Arlésien,26,10,4,10,25,34,50,,,RSSSF (martin92),"a linha da página (""7.RC Arlesian 26 10 4 10 25-34 50"") soma 24 jogos em 26: os números não fecham com os pontos, sem ajuste"
 1991/92,8,Réal Tartane,26,7,9,10,26,28,49,0,,RSSSF (martin92),
 1991/92,9,RC Rivière-Pilote,26,5,13,8,20,27,49,0,,RSSSF (martin92),
 1991/92,10,Réveil Sportif,26,8,7,11,25,33,49,0,,RSSSF (martin92),
@@ -479,7 +481,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1992/93,3,US Marinoise,26,13,7,6,38,31,59,0,,RSSSF (martin93),
 1992/93,4,Aiglon du Lamentin,26,11,10,5,48,37,58,0,,RSSSF (martin93),
 1992/93,5,RC Rivière-Pilote,26,10,8,8,26,26,54,0,,RSSSF (martin93),
-1992/93,6,Espoir de Sainte-Luce,25,11,4,11,41,37,52,0,,RSSSF (martin93),
+1992/93,6,Espoir de Sainte-Luce,25,11,4,11,41,37,52,0,,RSSSF (martin93),"a linha da página (""6.Espoirs 25 11 4 11"") soma 26 jogos em 25"
 1992/93,7,Excelsior (Martinica),26,9,7,10,28,38,51,0,,RSSSF (martin93),
 1992/93,8,Rapid Club Lorrain,26,8,8,10,38,38,50,0,,RSSSF (martin93),
 1992/93,9,La Gauloise de Trinité,26,8,8,10,33,41,50,0,,RSSSF (martin93),
@@ -513,7 +515,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1999/00,6,Assaut,24,9,7,8,36,24,58,0,,RSSSF (martin00),
 1999/00,7,RC Rivière-Pilote,24,9,5,10,32,35,56,0,,RSSSF (martin00),
 1999/00,8,US Marinoise,23,6,8,9,28,33,49,0,,RSSSF (martin00),
-1999/00,9,Rapid Club Lorrain,24,7,6,11,32,41,49,-2,,RSSSF (martin00),punição/bônus de pontos (tabela publicada)
+1999/00,9,Rapid Club Lorrain,24,7,6,11,32,41,49,-2,,RSSSF (martin00),os números da página não fecham com os pontos (a página não fala em punição)
 1999/00,10,Santana (Martinica),23,5,9,9,24,34,47,0,,RSSSF (martin00),
 1999/00,11,CS Case-Pilote,24,6,7,11,32,47,49,0,,RSSSF (martin00),
 1999/00,12,Club Colonial,23,6,3,14,19,35,44,0,,RSSSF (martin00),
@@ -586,7 +588,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2004/05,9,Club Péléen,26,8,9,9,31,29,51,0,,RSSSF (martin05),
 2004/05,10,US Robert,26,6,13,7,29,33,51,0,,RSSSF (martin05),
 2004/05,11,Santana (Martinica),26,8,9,9,25,31,51,0,rebaixado,RSSSF (martin05),
-2004/05,12,Etoile de Basse-Pointe,26,5,7,14,24,42,44,1,rebaixado,RSSSF (martin05),punição/bônus de pontos (tabela publicada)
+2004/05,12,Etoile de Basse-Pointe,26,5,7,14,24,42,44,1,rebaixado,RSSSF (martin05),os números da página não fecham com os pontos (a página não fala em punição)
 2004/05,13,Olympique (Martinica),26,4,6,16,24,46,40,0,rebaixado,RSSSF (martin05),
 2004/05,14,La Gauloise de Trinité,26,1,6,19,20,58,34,0,rebaixado,RSSSF (martin05),
 2005/06,1,Club Franciscain,26,18,6,2,61,17,68,0,campeao,RSSSF (martin06),
@@ -697,8 +699,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2012/13,8,Good Luck,26,6,11,9,37,35,55,0,,RSSSF (frant2013),
 2012/13,9,Golden Star (Martinica),26,7,8,11,21,32,55,0,,RSSSF (frant2013),
 2012/13,10,Essor-Préchotain,26,6,10,10,36,45,53,-1,,RSSSF (frant2013),punição/bônus de pontos (tabela publicada)
-2012/13,11,CS Bélimois,26,7,6,13,34,43,53,0,rebaixado,RSSSF (frant2013),
-2012/13,12,US Marinoise,26,6,6,14,25,42,50,0,rebaixado,RSSSF (frant2013),
+2012/13,11,CS Bélimois,26,7,6,13,34,43,53,0,,RSSSF (frant2013),não rebaixado: a página diz que foi mantido na divisão
+2012/13,12,US Marinoise,26,6,6,14,25,42,50,0,,RSSSF (frant2013),não rebaixado: a página diz que foi mantido na divisão
 2012/13,13,Etoile de Basse-Pointe,26,5,7,14,22,45,48,0,rebaixado,RSSSF (frant2013),
 2012/13,14,Assaut,26,3,5,18,23,52,40,0,rebaixado,RSSSF (frant2013),
 2013/14,1,Club Franciscain,26,16,8,2,57,23,82,0,campeao,RSSSF (frant2014),

@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 ## 1. O que temos
 
 - **Edições:** 108, de 1919 a 2025/26; 42 sem jogos.
-- **Jogos:** 4454 (4433 com placar); **gols:** 12299; **gols com autor:** 0 (0%); **cartões:** 0.
-- **Clubes:** 65; **artilheiros:** 5 edições com artilheiro (6 linhas, com empates).
+- **Jogos:** 4461 (4433 com placar); **gols:** 12299; **gols com autor:** 0 (0%); **cartões:** 0.
+- **Clubes:** 65; **artilheiros:** 4 edições com artilheiro (5 linhas, com empates).
 - **Classificação final:** 105 edições; **tabelas publicadas guardadas para conferência:** 458 linhas.
-- **No banco:** ainda não; **último commit do pacote:** fb33efef.
+- **No banco:** ainda não; **último commit do pacote:** fb33efef6.
 - **Observação da competição:** 1ª divisão de Martinica (departamento francês de ultramar; Ligue de Football de la Martinique), de 1919 à Régional 1 de 2025/26, uma edição por linha da lista de campeões da RSSSF (105 títulos; 1934 anulado; 1983 e 1986/87 com o campeão desconhecido). De 1923 a 1945 o título saía em geral da final entre o campeão de Fort-de-France e o do resto da ilha; de 1946 a 1950/51, três grupos e um playoff; desde 1951/52 a Division d'Honneur em liga única (Régional 1 desde 2017/18). 1996/97 é a liga das Antilhas, com 6 clubes de Guadalupe. Pontos 3-2-1 (vitória, empate, derrota) até 2008/09, menos 1996/97 a 2001/02, e 4-2-1 desde 2009/10. Até 1998/99 quase tudo só com o campeão, só com a tabela (muitas só com os pontos) ou com os resultados conhecidos; de 1999/00 em diante as rodadas das páginas da RSSSF. A Ligue des Antilles e as copas ficam de fora.
 
 ## 2. Edições, fontes e regras
@@ -44,12 +44,13 @@ e as seções de Martinica das páginas das Antilhas Francesas (tablesf/frantAAA
 
 ## 3. Conferência
 
-Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
+Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da RSSSF (e a imprensa ou a Wikipédia onde a edição diz; a fonte de cada linha está na classificação) (VIN1-014, GRN1-022).
 
 - **Edições em que todas as tabelas fecham com os jogos:** 18.
 - **Edições com alguma tabela divergente** (2; motivo no relatório, na edição): 2005/06, 2006/07.
 - **Edições sem tabela para conferir** (88): 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939, 1940, 1941, 1942, 1943, 1944, 1945, 1946, 1947, 1948, 1949, 1949/50, 1950/51, 1951/52, 1952/53, 1953/54, 1954/55, 1955/56, 1956/57, 1957/58, 1958/59, 1959/60, 1960/61, 1961/62, 1962/63, 1963/64, 1964/65, 1965/66, 1966/67, 1967/68, 1968/69, 1969/70, 1970/71, 1971/72, 1972/73, 1973/74, 1974/75, 1975/76, 1976/77, 1977/78, 1978/79, 1979/80, 1980/81, 1982, 1983, 1983/84, 1984/85, 1985/86, 1986/87, 1987/88, 1988/89, 1989/90, 1990/91, 1991/92, 1992/93, 1993/94, 1994/95, 1995/96, 1996/97, 1997/98, 1998/99, 1999/00, 2000/01, 2019/20, 2020/21, 2021/22, 2024/25, 2025/26.
 - **Edições com menos jogos que o esperado:** nenhuma.
+- **Edições só com parte dos jogos** (a página não traz todos; 46): 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1935, 1939, 1940, 1941, 1942, 1943, 1944, 1945, 1946, 1947, 1948, 1949, 1949/50, 1950/51, 1951/52, 1952/53, 1953/54, 1954/55, 1955/56, 1956/57, 1957/58, 1958/59, 1959/60, 1960/61, 1970/71, 1976/77, 1977/78, 1978/79, 1979/80, 1991/92, 1996/97, 1999/00, 2000/01, 2020/21, 2021/22.
 - **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): 2001/02 (183 de 182), 2002/03 (183 de 182), 2003/04 (184 de 182), 2005/06 (183 de 182), 2006/07 (184 de 182).
 
 ## 4. Cobertura de cada campo, por década
@@ -62,12 +63,12 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1920s | 10 | 9 | 44% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1930s | 10 | 9 | 11% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1940s | 11 | 147 | 1% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1950s | 10 | 139 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1960s | 10 | 31 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1950s | 10 | 140 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1960s | 10 | 36 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 10 | 15 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1990s | 10 | 275 | 60% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 10 | 1803 | 73% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 10 | 1804 | 73% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2010s | 10 | 1638 | 97% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 6 | 388 | 98% | 0% | 98% | 0% | 0% | 0% | 0% | 0.0 |
 
@@ -77,7 +78,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Número de clubes:**
 
-- 1919: 1 clubes
+- 1919: 3 clubes
 - 1920 a 1922: 0 clubes
 - 1923 a 1926: 2 clubes
 - 1927: 3 clubes
@@ -118,10 +119,22 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Pontos por vitória:**
 
-- 1919 a 1969/70: 3
+- 1919 a 1922: 
+- 1923 a 1933: 3
+- 1934: 
+- 1935: 3
+- 1936 a 1938: 
+- 1939 a 1969/70: 3
 - 1970/71: 2
-- 1971/72 a 1995/96: 3
-- 1996/97 a 2001/02: 4
+- 1971/72 a 1979/80: 3
+- 1980/81 a 1986/87: 
+- 1987/88 a 1988/89: 3
+- 1989/90 a 1990/91: 
+- 1991/92 a 1992/93: 3
+- 1993/94 a 1995/96: 
+- 1996/97: 4
+- 1997/98 a 1998/99: 
+- 1999/00 a 2001/02: 4
 - 2002/03 a 2008/09: 3
 - 2009/10 a 2025/26: 4
 
@@ -131,29 +144,34 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Formato** (fases na ordem, do edicoes.csv):
 
-- 1919 a 1922: sem jogos (só a tabela final)
+- 1919: só o campeão e o vice
+- 1920 a 1922: só o campeão
 - 1923 a 1926: jogos incompletos; mata-mata
 - 1927: jogos incompletos; pontos corridos
 - 1928 a 1933: jogos incompletos; mata-mata
-- 1934: sem jogos (só a tabela final)
+- 1934: só o campeão
 - 1935: jogos incompletos; pontos corridos
-- 1936 a 1938: sem jogos (só a tabela final)
+- 1936 a 1938: só o campeão
 - 1939 a 1940: jogos incompletos; mata-mata
 - 1941: jogos incompletos; pontos corridos
 - 1942 a 1943: jogos incompletos; pontos corridos + mata-mata
 - 1944 a 1945: jogos incompletos; mata-mata
-- 1946 a 1960/61: jogos incompletos; pontos corridos
+- 1946 a 1949/50: jogos incompletos; 3 grupos + pontos corridos
+- 1950/51 a 1960/61: jogos incompletos; pontos corridos
 - 1961/62 a 1969/70: sem jogos (só a tabela final)
 - 1970/71: jogos incompletos; pontos corridos
 - 1971/72 a 1975/76: sem jogos (só a tabela final)
 - 1976/77 a 1977/78: jogos incompletos; mata-mata
 - 1978/79: jogos incompletos; mata-mata + desempate
 - 1979/80: jogos incompletos; mata-mata
-- 1980/81 a 1990/91: sem jogos (só a tabela final)
+- 1980/81 a 1986/87: só o campeão
+- 1987/88 a 1988/89: sem jogos (só a tabela final)
+- 1989/90 a 1990/91: só o campeão
 - 1991/92: jogos incompletos; pontos corridos
-- 1992/93 a 1995/96: sem jogos (só a tabela final)
+- 1992/93: sem jogos (só a tabela final)
+- 1993/94 a 1995/96: só o campeão
 - 1996/97: jogos incompletos; pontos corridos
-- 1997/98 a 1998/99: sem jogos (só a tabela final)
+- 1997/98 a 1998/99: só o campeão
 - 1999/00 a 2000/01: jogos incompletos; pontos corridos
 - 2001/02 a 2018/19: pontos corridos
 - 2019/20: sem jogos (só a tabela final)
@@ -167,10 +185,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 - 1942: Primeira fase (liga); Final (mata_mata, ida_volta)
 - 1943: Primeira fase (liga); Final (mata_mata, jogo_unico)
-- 1946: Primeira fase (liga); Fase final (liga)
-- 1948: Primeira fase (liga); Fase final (liga)
-- 1949: Primeira fase (liga); Fase final (liga)
-- 1949/50: Primeira fase (liga); Fase final (liga)
+- 1946: Primeira fase (grupos, 3 grupos); Fase final (liga)
+- 1947: Primeira fase (grupos, 3 grupos); Fase final (liga)
+- 1948: Primeira fase (grupos, 3 grupos); Fase final (liga)
+- 1949: Primeira fase (grupos, 3 grupos); Fase final (liga)
+- 1949/50: Primeira fase (grupos, 3 grupos); Fase final (liga)
 - 1978/79: Final (mata_mata, ida_volta); Desempate do título (mata_mata, jogo_unico)
 - 2021/22: Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
 - 2022/23: Primeira fase (grupos, 2 grupos); Grupo do rebaixamento (liga); Fase final (liga)
@@ -210,7 +229,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1944: jogos incompletos: a página tem só a final do campeonato da Martinica (o campeão de Fort-de-France contra o campeão do resto da ilha); os resultados soltos dos campeonatos regionais ficam de fora
 - 1945: jogos incompletos: a página tem só a final do campeonato da Martinica (o campeão de Fort-de-France contra o campeão do resto da ilha); os resultados soltos dos campeonatos regionais ficam de fora
 - 1946: jogos incompletos: a página tem só os resultados conhecidos dos três grupos ("Known results") e os jogos do "Championship play-off"
-- 1947: jogos incompletos: a página tem só os resultados conhecidos dos três grupos ("Known results") e os jogos do "Championship play-off"
+- 1947: vice não definido: o play-off do título teve Aigle Sportif, Assaut e Club Franciscain, sem os resultados ("Other participants: Assaut, Club Franciscain"); jogos incompletos: a página tem só os resultados conhecidos dos três grupos ("Known results") e os jogos do "Championship play-off"
 - 1948: jogos incompletos: a página tem só os resultados conhecidos dos três grupos ("Known results") e os jogos do "Championship play-off"
 - 1949: jogos incompletos: a página tem só os resultados conhecidos dos três grupos ("Known results") e os jogos do "Championship play-off"
 - 1949/50: jogos incompletos: a página tem só os resultados conhecidos dos três grupos ("Known results") e os jogos do "Championship play-off"
@@ -246,11 +265,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1979/80: jogos incompletos: a página tem só as tabelas dos dois grupos (só os pontos; o grupo II só com a ordem do 5º em diante) e a final
 - 1980/81: só o campeão (lista da RSSSF, martinchamp.html): a RSSSF não tem os jogos desta temporada
 - 1982: só o campeão (lista da RSSSF; a página martin82 tem só a lista dos participantes e diz "unclear whether season is 1981/82 or 1982/83"; a lista: "[1981/82 or 1982/83?]")
-- 1983: campeão desconhecido: a lista dá o RC Rivière-Pilote em "1982" (1981/82 ou 1982/83) e "not known" em 1983, a outra das duas temporadas; campeão desconhecido (lista da RSSSF: "not known")
+- 1983: campeão desconhecido (lista da RSSSF: "not known"; a lista dá o RC Rivière-Pilote em "1982", 1981/82 ou 1982/83, e esta é a outra das duas temporadas); a Wikipédia fr e o ogol dão o RC Rivière-Pilote, que a RSSSF não confirma
 - 1983/84: só o campeão (lista da RSSSF, martinchamp.html): a RSSSF não tem os jogos desta temporada
 - 1984/85: só o campeão (lista da RSSSF, martinchamp.html): a RSSSF não tem os jogos desta temporada
 - 1985/86: só o campeão (lista da RSSSF, martinchamp.html): a RSSSF não tem os jogos desta temporada
-- 1986/87: só o campeão (lista da RSSSF, martinchamp.html): a RSSSF não tem os jogos desta temporada; campeão desconhecido (lista da RSSSF: "not known")
+- 1986/87: campeão desconhecido (lista da RSSSF: "not known"); a Wikipédia fr e o ogol dão o Excelsior, que a RSSSF não confirma
 - 1987/88: só a tabela: a página da RSSSF não tem os jogos
 - 1988/89: só a tabela: a página da RSSSF não tem os jogos
 - 1989/90: só o campeão (lista da RSSSF, martinchamp.html): a RSSSF não tem os jogos desta temporada
@@ -330,7 +349,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1944 | La Gauloise de Trinité | Club Colonial |
 | 1945 | Good Luck | La Gauloise de Trinité |
 | 1946 | Aigle Sportif | La Gauloise de Trinité |
-| 1947 | Aigle Sportif | Good Luck |
+| 1947 | Aigle Sportif | — |
 | 1948 | Golden Star (Martinica) | Assaut |
 | 1949 | Club Colonial | La Gauloise de Trinité |
 | 1949/50 | La Gauloise de Trinité | Golden Star (Martinica) |
@@ -411,13 +430,12 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2024/25 | RC Saint-Joseph | Club Franciscain |
 | 2025/26 | RC Saint-Joseph | Club Franciscain |
 
-**Rebaixados marcados na classificação:** 89 em 25 edições (só onde a tabela publicada marca a queda); quem mais caiu: Emulation (5), Assaut (5), US Diamantinoise (5), New Club (Martinica) (4), US Robert (4).
+**Rebaixados marcados na classificação:** 158 em 51 edições (só onde a tabela publicada marca a queda); quem mais caiu: US Robert (9), Good Luck (8), Olympique (Martinica) (7), Excelsior (Martinica) (7), Stade Spiritain (7).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
 - 1942: Club Franciscain +1
 - 1942: Stade Spiritain +1
-- 1991/92: RC Arlésien +2
 - 1999/00: Rapid Club Lorrain -2
 - 2004/05: Etoile de Basse-Pointe +1
 - 2008/09: Essor-Préchotain -1
@@ -483,7 +501,7 @@ Registradas em `coleta/mtq-1/explicacoes.py`; cada uma também aparece no relat�
 - **1944:** La Gauloise de Trinité 2-1 Club Colonial (Final, rsssf:martinpre61:422) 
 - **1945:** Good Luck 2-0 La Gauloise de Trinité (Final, rsssf:martinpre61:472) 
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 87)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 89)
 
 - **1919:** só os clubes de Fort-de-France ("3 clubs"); a página tem só "Final: Intrépide beat Club Colonial", sem o placar: o Club Colonial é o vice
 - **1923:** o título saiu da final entre o campeão de Fort-de-France (Championnat de la Ville) e o do resto da ilha (Championnat de la Commune): a edição tem só a final ("Martinique Final"); os resultados soltos dos dois campeonatos regionais ficam de fora
@@ -510,10 +528,11 @@ Registradas em `coleta/mtq-1/explicacoes.py`; cada uma também aparece no relat�
 - **1942:** dois grupos da 1ª divisão (West e East) e a final entre os campeões (1-1 e Club Colonial 2-0 no desempate); a página tem 6 jogos do grupo West, as tabelas dos dois grupos (a do West sem os gols; a do East com os gols só dos dois primeiros) e a final: a classificação são os finalistas e depois os dois grupos juntos, pelos pontos
 - **1943:** grupos A (6 clubes) e B (3; o grupo C foi cancelado, "cancelled due to transportation problems"); a página tem parte dos jogos e só a linha do 1º de cada grupo; a final foi W.O. para o Club Colonial ("Gauloise unable to raise a team"): a classificação são os dois finalistas, e os outros clubes dos jogos conhecidos ficam fora
 - **1946:** três grupos (Nord, Sud e Centre) e o "Championship play-off" entre os campeões dos grupos; a página tem só os resultados conhecidos dos grupos e os jogos do playoff: a classificação são os do playoff, pelos pontos dele, e depois a tabela que houver de algum grupo; os clubes que só aparecem nos resultados conhecidos ficam fora da classificação
-- **1947:** três grupos (Nord, Sud e Centre) e o "Championship play-off" entre os campeões dos grupos; a página tem só os resultados conhecidos dos grupos e os jogos do playoff: a classificação são os do playoff, pelos pontos dele, e depois a tabela que houver de algum grupo; os clubes que só aparecem nos resultados conhecidos ficam fora da classificação
 - **1948:** três grupos (Nord, Sud e Centre) e o "Championship play-off" entre os campeões dos grupos; a página tem só os resultados conhecidos dos grupos e os jogos do playoff: a classificação são os do playoff, pelos pontos dele, e depois a tabela que houver de algum grupo; os clubes que só aparecem nos resultados conhecidos ficam fora da classificação
 - **1949:** três grupos (Nord, Sud e Centre) e o "Championship play-off" entre os campeões dos grupos; a página tem só os resultados conhecidos dos grupos e os jogos do playoff: a classificação são os do playoff, pelos pontos dele, e depois a tabela que houver de algum grupo; os clubes que só aparecem nos resultados conhecidos ficam fora da classificação
 - **1949/50:** três grupos (Nord, Sud e Centre) e o "Championship play-off" entre os campeões dos grupos; a página tem só os resultados conhecidos dos grupos e os jogos do playoff: a classificação são os do playoff, pelos pontos dele, e depois a tabela que houver de algum grupo; os clubes que só aparecem nos resultados conhecidos ficam fora da classificação
+- **1947:** três grupos (Nord, Sud e Centre) e o "Championship play-off" entre os campeões dos grupos; a página tem só os resultados conhecidos dos grupos e os jogos do playoff: a classificação são os do playoff, pelos pontos dele, e depois a tabela que houver de algum grupo; os clubes que só aparecem nos resultados conhecidos ficam fora da classificação
+- **1947:** o vice não é conhecido: o play-off do título ("Championship play-off: Aigle Sportif champions; Other participants: Assaut, Club Franciscain") não tem os jogos; o Assaut e o Club Franciscain (campeões dos grupos Nord e Sud) ficam logo abaixo do campeão, sem ordem e sem ser vice, e depois o Groupe Centre ("Final Ranking"), com o Good Luck, que não jogou o play-off (revisão de 24/12, MTQ1-003; D-02 e D-31)
 - **1950/51:** três grupos (Nord, Sud e Centre) e o "Championship play-off" entre os campeões dos grupos; a página tem só os resultados conhecidos dos grupos e os jogos do playoff: a classificação são os do playoff, pelos pontos dele, e depois a tabela que houver de algum grupo; os clubes que só aparecem nos resultados conhecidos ficam fora da classificação
 - **1950/51:** a tabela do Groupe Centre tem os números só do 1º, os gols dos três primeiros e os pontos de todos, com um erro que a própria página aponta ("point totals apparently contain error")
 - **1951/52:** Division d'Honneur em liga única; a página tem só os resultados conhecidos ("Known results") e a tabela final, só com os jogos e os pontos (3-2-1): a classificação é a tabela; a repescagem com os campeões da 1ère Division fica de fora
@@ -550,12 +569,13 @@ Registradas em `coleta/mtq-1/explicacoes.py`; cada uma também aparece no relat�
 - **1978/79:** dois grupos de 10 e a final de ida e volta entre os campeões dos grupos; a página tem só as tabelas dos grupos (só com os pontos) e a final: a classificação são os finalistas e depois os dois grupos juntos, pelos pontos
 - **1978/79:** os dois jogos da final terminaram 1-1, e o jogo extra ("Playoff") também, decidido nos pênaltis (Renaissance 4-3)
 - **1982:** a lista dá o RC Rivière-Pilote em "1982", sem saber se é 1981/82 ou 1982/83 ("[1981/82 or 1982/83?]"); a página tem só os participantes
-- **1983:** campeão desconhecido ("not known"): é a outra das duas temporadas de 1981/82 e 1982/83 (a de "1982" é do RC Rivière-Pilote); sem jogos e sem classificação
-- **1986/87:** campeão desconhecido ("not known"): sem jogos e sem classificação
+- **1983:** campeão desconhecido ("not known"): é a outra das duas temporadas de 1981/82 e 1982/83 (a de "1982" é do RC Rivière-Pilote); sem jogos e sem classificação; a Wikipédia fr e o ogol dão o RC Rivière-Pilote, que fica na observação (D-217 A)
+- **1986/87:** campeão desconhecido ("not known"): sem jogos e sem classificação; a Wikipédia fr e o ogol dão o Excelsior, que fica na observação (D-217 A)
 - **1987/88:** só a tabela depois de 25 das 26 rodadas, só com os jogos e os pontos, com posições empatadas sem número; a página: "NB: Excelsior won championship"
 - **1988/89:** só a tabela final, só com os jogos e os pontos
 - **1991/92:** a página tem só a 26ª rodada e a tabela final completa ("3 points for win, 2 for draw, 1 for loss")
-- **1992/93:** só a tabela final completa (3-2-1); o Espoir com 25 jogos
+- **1991/92:** a linha do RC Arlésien ("7.RC Arlesian 26 10 4 10 25-34 50") soma 24 jogos em 26: é a linha da página que não fecha, e não um bônus de pontos; fica sem ajuste, com a nota (MTQ1-010)
+- **1992/93:** só a tabela final completa (3-2-1); a linha do Espoir ("6.Espoirs 25 11 4 11") soma 26 jogos em 25, que fica na nota (MTQ1-010)
 - **1996/97:** o título da lista (Club Franciscain) é o da liga das Antilhas ("combined first level of Guadeloupe and Martinique"), com 6 clubes de Martinica e 6 de Guadalupe (Arsenal, Etoile, Racing, Red Star, Siroco e CS Bouillante); a liga local de Martinica foi a 2ª divisão ("Antilles Second Division Group 2") e fica de fora, como a 2ª divisão de Guadalupe
 - **1996/97:** a página não tem as rodadas 1, 7 e 13, tem só 2 jogos da 3ª e não tem o placar de 10 jogos adiados; a tabela final só tem os pontos: a classificação é ela; a pontuação 4-2-1 é presumida (a de Guadalupe e a da Martinica de 1999/00 a 2001/02)
 - **1999/00:** a página não tem os placares das rodadas 13 e 14 ("[home win?]", "[draw?]") nem os de 2 jogos adiados; a tabela da página fecha com os jogos conhecidos e vem na ordem dos totais da France Football (entre colchetes, "[87]"): a classificação é a ordem da tabela
@@ -630,10 +650,24 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 
 ## 9. Pendências e próximos passos
 
-- Sem jogos: 22 edições só com o campeão (1919 a 1922, 1936 a 1938, 1980/81 a 1986/87, 1989/90, 1990/91, 1993/94 a 1995/96, 1997/98 e 1998/99; 1934 anulado; 1983 e 1986/87 com o campeão desconhecido) e 20 só com a tabela final, quase todas só com os jogos e os pontos (1961/62 a 1975/76 menos 1970/71, 1987/88, 1988/89, 1992/93, 2019/20, 2024/25 e 2025/26). Fonte que resolveria: a Ligue de Football de la Martinique, o France-Antilles da época (Archives de Martinique) ou a France Football, que a página de 1999/00 já cita.
-- Com parte dos jogos (46 edições): as 15 finais Ville x Commune (1923 a 1945, sem os campeonatos regionais), os resultados conhecidos de 1935 a 1960/61, as finais e os playoffs de 1970/71 e 1976/77 a 1979/80, 1991/92 (só a última rodada), 1996/97 (sem as rodadas 1, 7 e 13), 1999/00, 2000/01 e as fases finais de 2020/21 e 2021/22. As tabelas só com pontos são lidas por tabelas_ordem (ler_rsssf.py) e _tabela_pagina (importar.py). Não há gols com autor, hora, estádio nem cartões; os artilheiros vêm das linhas 'Topscorer' (1991/92, 2005/06, 2007/08, 2008/09 e 2021/22).
+- Sem jogos: 22 edições só com o campeão (1919 a 1922, 1936 a 1938, 1980/81 a 1986/87, 1989/90, 1990/91, 1993/94 a 1995/96, 1997/98 e 1998/99; 1934 anulado; 1983 e 1986/87 com o campeão desconhecido, e a alternativa da Wikipédia fr e do ogol na observação, D-217 A) e 20 só com a tabela final, quase todas só com os jogos e os pontos (1961/62 a 1975/76 menos 1970/71, 1987/88, 1988/89, 1992/93, 2019/20, 2024/25 e 2025/26). O ogol do cache tem 182 jogos de 2024/25 e 177 de 2025/26, sem ordem de importar. Fonte que resolveria: a Ligue de Football de la Martinique, o France-Antilles da época (Archives de Martinique) ou a France Football, que a página de 1999/00 já cita.
+- Com parte dos jogos (46 edições): as 15 finais Ville x Commune (1923 a 1945, sem os campeonatos regionais), os resultados conhecidos de 1935 a 1960/61, as finais e os playoffs de 1970/71 e 1976/77 a 1979/80, 1991/92 (só a última rodada), 1996/97 (sem as rodadas 1, 7 e 13), 1999/00, 2000/01 e as fases finais de 2020/21 e 2021/22. As tabelas só com pontos são lidas por tabelas_ordem (ler_rsssf.py) e _tabela_pagina (importar.py). Não há gols com autor, hora, estádio nem cartões; os artilheiros vêm das linhas 'Topscorer' de 2005/06, 2007/08, 2008/09 e 2021/22, conferidas com a Wikipédia fr (o de 1991/92 saiu: uma fonte só, D-75). 1946 a 1949/50: os jogos levam o grupo da página (Nord, Sud, Centre). 1947: sem vice (o play-off do título não tem os jogos). Os "drw" entram como empate sem placar conhecido, e as datas com intervalo ficam com "data entre ...".
+- Rebaixados (158): de 1951/52 a 1978/79 pela linha de corte da tabela (CORTE_REBAIXA) e mais 6 da página (1952/53, 1953/54 e 1957/58: tabelas cortadas por " ." e perdedores da repescagem); 2012/13 sem rebaixar Bélimois e Marinoise. Mando de 7 jogos (2011/12 a 2013/14) pelo ogol; em 8 jogos fica o placar da RSSSF, com o do ogol na observação.
 - Identidades a confirmar: o Essor (Le Robert) dos anos 1920 e 1930 contra o Essor-Préchotain; JA Trénelle (anos 1980 e 1990) contra CO Trénelle (2019/20 em diante); FR Durivage (1992/93) contra US Ducos; o Rapid Club de 1949 e 1949/50 como o Rapid Club Lorrain; Excelsior de Fort-de-France e de Schoelcher como um clube só. Os 6 clubes de Guadalupe de 1996/97 usam os nomes da glp-1, e a glp-1 usa os nomes daqui para os 6 da Martinica (Aiglon du Lamentin, RC Rivière-Pilote e Rapid Club Lorrain, acertados na integração de 23/12).
 - Ficam fora: a Ligue des Antilles (2004-2024, martinguadchamp.html), as copas, a 2ª divisão (e a liga local de 1996/97, que foi a 2ª divisão das Antilhas) e as repescagens. A ESPN não cobre a liga. O ogol tem a Liga Martinica de 1996/97 a 2026/27 (/competicao/liga-martinica; a edição 2025/26 é /edicao/liga-martinica-2025-26/206445, sem os clubes no HTML estático, e a 2026/27 redireciona com 301), só para os escudos, a baixar pelo agente principal.
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/mtq-1.md`):
+
+- MTQ1-001 (alta) B rebaixados (faltam: linha de corte) — 1951/52; 1955/56; 1956/57; 1958/59 a 1968/69; 1970/71 a 1978/79: RSSSF martinpre61 e martin79: as tabelas finais têm a linha "-----" de corte (ex.: 1968/69: "8.Stade Spiritain 18 32 / ---- / 9.Good Luck 18 31 / 10.US Robert 18 23"; de 1976/77 a 1978/79 dois grupos com a linha depois d
+- MTQ1-002 (alta) B rebaixados (a mais) — 2012/13: RSSSF frant2013 (Martinica, 2ª versão da tabela, no fim da página): "11.CS Bélimois ... 53 / 12.US Marinoise ... 50" sem "Relegated" e a nota "it was decided to keep 14 clubs in the league; therefore, Bélimois and Marino
+- MTQ1-003 (alta) A vice / B classificação (D-02) — 1947: RSSSF martinpre61, bloco de 1947: "Final Ranking 1.Aigle Sportif 2.Good Luck 3.Intrépide ..." é a do Groupe Centre; o título saiu do "Championship play-off: Aigle Sportif champions; Other participants: Assaut, Club Franc
+- MTQ1-004 (media) A campeão (edição sem campeão x 2ª fonte) — 1983; 1986/87: Wikipédia fr (Palmarès e Bilan par club): "1983 : Racing Club de Rivière-Pilote" (5 títulos: 1982, 1983, 2008, 2010 e 2012) e "1987 : Excelsior" (3 títulos: 1987, 1988 e 1989). Os artigos do RC Rivière-Pilote na fr (info
+- MTQ1-005 (media) C mando (ogol) — 2011/12; 2012/13; 2013/14: ogol (cache da coleta, só usado para os escudos): os jogos de 23/10/2011, 05/01/2013 e 04/12/2013 são Golden Lion x RC Rivière-Pilote, Aiglon x Golden Star e US Robert x RC Rivière-Pilote, o que desfaz os 3 mandos repeti
+- MTQ1-006 (media) C placar (ogol) — 2011/12; 2012/13; 2013/14; 2014/15; 2023/24: ogol: 4-2, 1-0, 1-0, 3-0; 3-1; 4-0; 4-1; 6-1. Dos 1.106 jogos casados (2011/12 a 2014/15, 2017/18 e 2021/22 a 2023/24), 1.095 têm o mesmo placar; dos 11 diferentes, 3 são W.O. que o ogol mostra com o placar de campo (202
+- MTQ1-007 (media) D artilheiros (D-75) — 1991/92: D-75: artilheiro só com duas fontes que se conferem. Os outros 4 anos têm a 2ª fonte e batem: Wikipédia fr (infobox "meilleur buteur") 2005/06 Patrick Louis 25, 2007/08 Patrick Louis 18, 2008/09 Patrick Louis e Léonel Pa
+- MTQ1-008 (media) B fases (grupos fundidos) — 1946; 1947; 1948; 1949; 1949/50: RSSSF martinpre61: cada ano de 1946 a 1950/51 tem "Groupe Nord", "Groupe Sud" e "Groupe Centre" com os resultados conhecidos e o "Championship play-off" dos campeões dos grupos (ex.: o bloco de 1948) | SUGESTÃO: "Primeir
+- MTQ1-009 (baixa) C datas (intervalo, decisão de 23/12) — 1999/00 a 2025/26 (cerca de 116 linhas de data): Decisão do Guilherme de 23/12 (docs/coleta/pedidos-concacaf.md, "Pendências da revisão", item 1): nas 41 ligas, o jogo fica sem data e com "data entre dd/mm/aaaa e dd/mm/aaaa (a página dá só o intervalo)" na observação. 
+- MTQ1-010 (baixa) B pontuação e textos — 1919 a 1945 e 1980/81 a 1998/99 (edições sem tabela); 1919; 1986/87; 1991/92; 1992/93: RSSSF martin92: "7.RC Arlesian 26 10 4 10 25-34 50" (10+4+10 = 24 jogos em 26: é a linha da página que não fecha, não um bônus); martin93: "6.Espoirs 25 11 4 11" (26 em 25); martinpre61: 1919 "3 clubs" | SUGESTÃO: pontua
 
 ## 10. Arquivos e comandos
 

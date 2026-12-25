@@ -170,7 +170,7 @@ Gerado por `python coleta/nca-1/importar.py`. Pacote em `data/coleta/nca-1/pacot
 
 ### 1951
 
-- só o campeão (lista da RSSSF, nicachamp.html): a RSSSF não tem tabelas nem jogos desta época
+- só o campeão (lista da RSSSF, nicachamp.html): a RSSSF não tem tabelas nem jogos desta época; a Wikipédia es/en chama esta edição de 1951-52 (mesmo campeão); fica o rótulo da lista da RSSSF
 
 ### 1953
 
@@ -186,7 +186,7 @@ Gerado por `python coleta/nca-1/importar.py`. Pacote em `data/coleta/nca-1/pacot
 
 ### 1956
 
-- só o campeão (lista da RSSSF, nicachamp.html): a RSSSF não tem tabelas nem jogos desta época
+- só o campeão (lista da RSSSF, nicachamp.html): a RSSSF não tem tabelas nem jogos desta época; a Wikipédia es/en chama esta edição de 1956-57 (mesmo campeão); fica o rótulo da lista da RSSSF
 
 ### 1958
 
@@ -202,11 +202,11 @@ Gerado por `python coleta/nca-1/importar.py`. Pacote em `data/coleta/nca-1/pacot
 
 ### 1961
 
-- só o campeão (lista da RSSSF, nicachamp.html): a RSSSF não tem tabelas nem jogos desta época
+- só o campeão (lista da RSSSF, nicachamp.html): a RSSSF não tem tabelas nem jogos desta época; a Wikipédia es/en chama esta edição de 1961-62 (mesmo campeão); fica o rótulo da lista da RSSSF
 
 ### 1965
 
-- só o campeão (lista da RSSSF, nicachamp.html): a RSSSF não tem tabelas nem jogos desta época
+- só o campeão (lista da RSSSF, nicachamp.html): a RSSSF não tem tabelas nem jogos desta época; a Wikipédia es/en chama esta edição de 1964-65 (mesmo campeão); fica o rótulo da lista da RSSSF
 
 ### 1966
 
@@ -254,11 +254,11 @@ Gerado por `python coleta/nca-1/importar.py`. Pacote em `data/coleta/nca-1/pacot
 
 ### 1977
 
-- só o campeão (lista da RSSSF, nicachamp.html): a RSSSF não tem tabelas nem jogos desta época
+- só o campeão (lista da RSSSF, nicachamp.html): a RSSSF não tem tabelas nem jogos desta época; a Wikipédia es/en chama esta edição de 1977-78 (mesmo campeão); fica o rótulo da lista da RSSSF
 
 ### 1980
 
-- só o campeão (lista da RSSSF, nicachamp.html): a RSSSF não tem tabelas nem jogos desta época
+- só o campeão (lista da RSSSF, nicachamp.html): a RSSSF não tem tabelas nem jogos desta época; a Wikipédia es/en chama esta edição de 1979-80 (mesmo campeão); fica o rótulo da lista da RSSSF
 
 ### 1981
 
@@ -355,9 +355,10 @@ Gerado por `python coleta/nca-1/importar.py`. Pacote em `data/coleta/nca-1/pacot
 ### 1999/00
 
 - Chinandega: a tabela marca "Relegated", mas a página diz "Chinandega's relegation apparently revoked" (jogou 2000/01): não conta como rebaixado
+- disputa do 3º lugar "San Marcos w/o Estelí [Estelí dns]": W.O. para o San Marcos (entra na conta dos dois clubes); o San Marcos fica em 3º e o Real Estelí em 4º
 - decidido fora de campo — Deportivo Jalapa Diriangén (1999-12-26): awd 3-0, Diriangén dns
 - decidido fora de campo — Chinandega FC Barrio Cuba (2000-02-27): awd 3-0, Barrio dns
-- decidido fora de campo — San Marcos FC Real Estelí (s/d): Estelí dns
+- W.O./pontos para o mandante — San Marcos FC Real Estelí (s/d): Estelí dns
 
 ### 2000/01
 
@@ -374,7 +375,7 @@ Gerado por `python coleta/nca-1/importar.py`. Pacote em `data/coleta/nca-1/pacot
 
 ### 2002/03
 
-- decidido fora de campo — Real Estelí Barrio Cuba (2002-12-08): awarded 3-0, Barrio Cuba dns
+- decidido fora de campo — Real Estelí Barrio Cuba (2002-12-08): awarded 3-0, Barrio Cuba dns due to transport problems
 - decidido fora de campo — Deportivo Bluefields 3-0 Deportivo Jalapa (2002-12-15): awarded 3-0, Jalapa dns
 
 ### 2003 Apertura
@@ -414,13 +415,14 @@ Gerado por `python coleta/nca-1/importar.py`. Pacote em `data/coleta/nca-1/pacot
 ### 2006/07
 
 - a página não traz final entre os campeões: a final do Clausura (Real Estelí x Real Madriz) é seguida de "Champions: Real Estelí"; campeão e vice pela lista
+- Scorpión rebaixado à força ("NB: Scorpión forcibly relegated to third level"): fica no fim, abaixo do Bluefields, como na tabela acumulada ("-.Scorpión", abaixo da linha; NCA1-003)
 - decidido fora de campo — Diriangén Deportivo Bluefields (2006-09-14): awarded 3-0, Bluefields dns
 - decidido fora de campo — Deportivo Bluefields Deportivo Jalapa (2006-10-22): awarded 3-0, Jalapa dns
 - não jogado — Masatepe Scorpión (2006-10-29): Scorpión dns due to traffic jams
 - decidido fora de campo — Deportivo Bluefields Diriangén (2006-11-19): awarded 3-0, Diriangén dns
-- decidido fora de campo — Walter Ferretti Scorpión (2006-11-19): awarded 3-0, Scorpión showed with
-- decidido fora de campo — Real Madriz Diriangén (2006-11-25): awarded 3-0, originally 1-0; Diriangén Juan Pablo Pauth 63]               fielded suspended player (Milton Bustos)
-- decidido fora de campo — América de Managua San Marcos FC (2007-02-04): awarded 0-3, originally 0-1; América
+- decidido fora de campo — Walter Ferretti Scorpión (2006-11-19): awarded 3-0, Scorpión showed with six players
+- decidido fora de campo — Real Madriz Diriangén (2006-11-25): awarded 3-0, originally 1-0; Diriangén fielded suspended player (Milton Bustos)
+- decidido fora de campo — América de Managua San Marcos FC (2007-02-04): awarded 0-3, originally 0-1; América played in unauthorised uniforms
 - decidido fora de campo — Deportivo Jalapa San Marcos FC (2007-02-21): awarded 3-0, San Marcos dns
 - decidido fora de campo — Diriangén Scorpión (2007-03-25): awarded 3-0, Scorpión dns
 
@@ -464,7 +466,7 @@ Gerado por `python coleta/nca-1/importar.py`. Pacote em `data/coleta/nca-1/pacot
 ### 2012/13
 
 - Real Estelí ganhou o Apertura e o Clausura: campeão sem final
-- decidido fora de campo — Walter Ferretti Real Estelí (2013-06-08): awarded to Real Estelí; abandoned at 0-1 in 67' due to
+- decidido fora de campo — Walter Ferretti Real Estelí (2013-06-08): awarded to Real Estelí; abandoned at 0-1 in 67' due to crowd trouble
 
 ### 2013/14
 
@@ -477,7 +479,7 @@ Gerado por `python coleta/nca-1/importar.py`. Pacote em `data/coleta/nca-1/pacot
 
 ### 2015/16
 
-- decidido fora de campo — Walter Ferretti Chinandega FC (2015-09-30): awarded 0-3; originally 2-1, Ferretti
+- decidido fora de campo — Walter Ferretti Chinandega FC (2015-09-30): awarded 0-3; originally 2-1, Ferretti used too many (6) foreign players
 
 ### 2016/17
 
@@ -507,7 +509,7 @@ Gerado por `python coleta/nca-1/importar.py`. Pacote em `data/coleta/nca-1/pacot
 
 ### 2020 Clausura
 
-- decidido fora de campo — Juventus de Managua Real Madriz (2020-04-11): awarded 3-0; abandoned at 2-0 in 75';
+- decidido fora de campo — Juventus de Managua Real Madriz (2020-04-11): awarded 3-0; abandoned at 2-0 in 75'; Madriz walked off
 
 ### 2020 Apertura
 
@@ -529,7 +531,7 @@ Gerado por `python coleta/nca-1/importar.py`. Pacote em `data/coleta/nca-1/pacot
 ### 2022 Apertura
 
 - decidido fora de campo — ART Jalapa Deportivo Ocotal (2022-08-13): awarded 0-3, originally 1-0
-- decidido fora de campo — ART Jalapa Managua FC (2022-10-22): awarded 0-3; originally 1-1, Jalapa
+- decidido fora de campo — ART Jalapa Managua FC (2022-10-22): awarded 0-3; originally 1-1, Jalapa fielded ineligible player
 
 ### 2023 Clausura
 
@@ -557,10 +559,11 @@ Gerado por `python coleta/nca-1/importar.py`. Pacote em `data/coleta/nca-1/pacot
 
 ### 2026 Clausura
 
-- sem ocorrências
+- Real Madriz rebaixado pela La Prensa (26/04/2026) e pela Wikipédia es: a página nica2026 não traz nota de rebaixamento (NCA1-002)
 
 ### 2026 Apertura
 
+- San Marcos x Matagalpa de 24/10/2026: a RSSSF dá W.O. 0-3 ("awarded 0-3; originally 0-0"), e a tabela da Liga Primera de 03/12 (na Wikipédia es) conta o 0-0 de campo; fica a RSSSF, com a divergência na observação do jogo (a ordem final não muda; NCA1-004)
 - decidido fora de campo — Diriangén San Marcos FC (2026-07-17): awarded 3-0, originally 1-1
 - decidido fora de campo — San Marcos FC Matagalpa FC (2026-10-24): awarded 0-3; originally 0-0
 

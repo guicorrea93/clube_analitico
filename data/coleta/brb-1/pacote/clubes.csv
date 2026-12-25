@@ -1,7 +1,7 @@
 clube,regiao,cidade,pais,nomes_fonte
 Bagatelle,,,BRB,ogol:Bagatelle FC:2011-2026|rsssf:Bagatelle:2011-2026
 Barbados Defence Force,Paragon,Paragon,BRB,ogol:Barbados Defence Force:2006-2023|rsssf:BDF:2002-2023
-Barbados Soccer Academy,,,BRB,ogol:Barbados Soccer Academy:2019-2024|rsssf:Barbados Soccer Acad:2024|rsssf:Barbados Soccer Academy:2019-2024
+Barbados Soccer Academy,,,BRB,ogol:Barbados Soccer Academy:2019-2024|rsssf:Barbados Soccer Acad:2024|rsssf:Barbados Soccer Academy:2018-2024
 Barbados U-21,,,BRB,rsssf:Barbados U-21:2002|rsssf:Under 21:2001
 Belfield,,,BRB,ogol:Belfield:2016-2017|rsssf:Belfield:2016-2017
 Benfica (Barbados),Ivy,Ivy,BRB,rsssf:Benfica:1999-2003
@@ -33,20 +33,20 @@ Oxley United,Oxley,Oxley,BRB,rsssf:Oxley U:2005|rsssf:Oxley United:2005
 Paradise (Barbados),Dover,Dover,BRB,ogol:Paradise SC:2006-2026|rsssf:Paradise:1999-2026
 Pickwick Rovers,,,BRB,rsssf:Pickwick Rovers:1950-1951
 Pinelands,Pinelands,Pinelands,BRB,ogol:Pinelands United:2010-2016|rsssf:Pinelands:1999-2016
-Porey Springs,,,BRB,ogol:Porey Springs United:2018-2019|rsssf:Porey Springs:2018-2019
+Porey Springs,,,BRB,ogol:Porey Springs United:2018-2019|rsssf:Porey Springs:2018
 Pride of Gall Hill,Gall Hill,Gall Hill,BRB,ogol:Pride Of Gall Hill FC:2006-2026|rsssf:Gall Hill:1999-2015|rsssf:Pride of Gall Hill:2025-2026
-Rangers (Barbados),,,BRB,rsssf:Rangers:1961-1966|rsssf:Rangers (Barbados):1961-1966
+Rangers (Barbados),,,BRB,rsssf:Rangers:1961-1966
 Rendezvous,,,BRB,ogol:Rendezvous:2015-2018|rsssf:Rendezvous:2015-2018
-Rovers (Barbados),Kensington,Kensington,BRB,wikipedia:Rovers (Barbados):1937
-Silver Sands,,,BRB,ogol:Silver Sands:2006-2025|rsssf:Silver Sands:2003-2025
+Rovers (Barbados),Kensington,Kensington,BRB,rsssf:Rovers (Barbados):1937
+Silver Sands,,,BRB,ogol:Silver Sands:2006-2025|rsssf:Silver Sands:2003-2025|rsssf:Weymouth Wales:2018
 Spartan,Bridgetown,Bridgetown,BRB,rsssf:Spartan:1950-1952
 Spooners Hill,,,BRB,rsssf:Spooners Hill:2000
-St. Andrew Lions,,,BRB,ogol:St. Andrews Lions:2019-2026|rsssf:Saint Andrew Lions:2019-2023|rsssf:St. Andrew Lions:2026
+St. Andrew Lions,,,BRB,ogol:St. Andrews Lions:2019-2026|rsssf:Saint Andrew Lions:2018-2023|rsssf:St. Andrew Lions:2026
 St. John Sonnets,,,BRB,ogol:S. Johns Sonnets:2011-2013|rsssf:Saint John's Sonnets:2013|rsssf:Sonnets:2003-2004|rsssf:St John Sonnets:2011|rsssf:St John's Sonnets:2004|rsssf:St John’s Sonnets:2004
 Technico,,,BRB,ogol:Technico:2007-2009|rsssf:Technico:2007-2009
 Tudor Bridge,,,BRB,rsssf:Tudor Bridge:2006-2008
 University of the West Indies,Cave Hill,Cave Hill,BRB,ogol:UWI Blackbirds:2015-2026|rsssf:UWI:2015-2023|rsssf:UWI Blackbirds:2024-2026
 Waterford Compton,,,BRB,ogol:Waterford Compton:2017-2018|rsssf:Waterford Compton:2017-2018
-Weymouth Wales,Bridgetown,Bridgetown,BRB,ogol:Weymouth Wales:2009-2026|rsssf:Wales:2011-2012|rsssf:Weymouth Wales:2009-2026
+Weymouth Wales,Bridgetown,Bridgetown,BRB,ogol:Weymouth Wales:2009-2026|rsssf:Silver Sands:2018|rsssf:Wales:2011-2012|rsssf:Weymouth Wales:2009-2026
 Wotton,,,BRB,ogol:Wotton FC:2020-2026|rsssf:Wotton:2020-2026
-Youth Milan,Checker Hall,Checker Hall,BRB,ogol:Youth Milan FC:2006-2019|rsssf:Milan:2003|rsssf:Youth Milan:1999-2019
+Youth Milan,Checker Hall,Checker Hall,BRB,ogol:Youth Milan FC:2006-2019|rsssf:Milan:2003|rsssf:Youth Milan:1999-2018

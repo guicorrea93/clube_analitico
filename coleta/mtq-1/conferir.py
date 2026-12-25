@@ -22,6 +22,9 @@ import re  # noqa: E402
 import rsssf_concacaf  # noqa: E402
 
 CONTA = ("j", "v", "e", "d", "gp", "gc")
+# 1946 a 1949/50: três grupos (Nord, Sud e Centre), com os resultados conhecidos de cada um sob o título dele e sem tabela de
+# grupo que deixe a conferência achar os grupos; o grupo do jogo é o do título (revisão de 24/12, MTQ1-008)
+GRUPOS_DA_PAGINA = {"1946", "1947", "1948", "1949", "1949/50"}
 
 
 def eh_mata(f: str) -> bool:
@@ -36,6 +39,8 @@ def soma(jogos: list, clubes: set[str]) -> dict[str, list[int]]:
         if j["m"] not in clubes or j["v"] not in clubes or j["esp"] in ("anulado", "n/p", "abd"):
             continue
         gm, gv = j["gm"], j["gv"]
+        if j["esp"] == "emp":   # empate sem placar conhecido ("drw"): conta o empate, sem gols (revisão de 24/12)
+            gm = gv = 0
         if j["esp"] in ("wo_m", "wo_v"):   # W.O. ou pontos dados pelo tribunal: a tabela conta os gols do campo (sem placar, nenhum)
             res = 1 if j["esp"] == "wo_m" else -1
             if gm is None:
@@ -129,6 +134,8 @@ def preparar(e: Edicao) -> dict:
         if len(zonas) >= 2 and all(de(jg["m"]) and de(jg["m"]) == de(jg["v"]) for jg in js):
             for jg in js:
                 jg["grupo"] = de(jg["m"])
+        elif e.temporada in GRUPOS_DA_PAGINA and f == "" and all(jg["grupo"] for jg in js):
+            pass   # os grupos dos títulos da página ("Groupe Nord", "Groupe Sud", "Groupe Centre"), sem tabela: ficam (MTQ1-008)
         elif not eh_mata(f):
             for jg in js:
                 jg["grupo"] = ""

@@ -125,6 +125,7 @@ _FIM_PREMIER = (r"^(Promotion/Relegation Playoff.*|Cup Tournaments?.*|Cup Compet
 # temporada -> (página, título do começo, procurar depois da linha); nas páginas de 2010 em diante o título vem duas vezes (a 1ª
 # é o índice do começo da página)
 _PAGINAS = {
+    "1995": ("grenada95", r"Known result \[just before Oct 18\]", 8),   # o único resultado conhecido (GRN1-012)
     "1998": ("grenada98", r"Heineken League", 8), "1999": ("grenada99", r"First Level \(Premier League\)", 8),
     "2000": ("grenada00", r"First Level \(Premier League\)", 8), "2001": ("grenada01", r"First Level \(Premier League\)", 8),
     "2002": ("grenada02", r"Premier League", 8), "2003": ("grenada03", r"Premier Division", 8),
@@ -142,9 +143,11 @@ for _t, _pg in (("2010", "grenada2010"), ("2011", "grenada2011"), ("2012", "gren
 _TEMPORADAS = ["1962", "1975/76", "1982", "1984", "1986", "1994", "1995", "1996", "1997", "1998", "1999", "2000", "2001", "2002",
                "2003", "2004", "2005", "2006", "2007", "2008", "2009", "2010", "2011", "2012", "2013", "2014", "2015", "2016",
                "2017/18", "2018/19", "2019/20", "2021/22", "2023/24", "2024/25", "2025"]
+# 2010: os últimos jogos são de 22 e 23/01/2011 ("[Jan 22]", antes do abandono): o rótulo "2010" da lista fica (GRN1-011)
+_ANO_FIM = {"2010": 2011}
 for _t in _TEMPORADAS:
     _a0 = int(_t[:4])
-    _a1 = _a0 + 1 if "/" in _t else _a0
+    _a1 = _ANO_FIM.get(_t, _a0 + 1 if "/" in _t else _a0)
     if _t not in _PAGINAS:
         EDICOES.append(_e(_t, _a0, _a1, [], _nome(_t), obs=_SO_CAMPEAO))
         continue
@@ -161,7 +164,9 @@ _SEM = {
     "2009": "campeonato abandonado (lista da RSSSF: \"abandoned\"), sem título",
     "2010": "campeonato abandonado (lista da RSSSF: \"abandoned\"; o Paradise ficou com o prêmio do 1º lugar), sem título",
     "2016": "campeonato sem final (lista da RSSSF: \"not finished\": só dois dos quatro primeiros jogaram a decisão; não se sabe "
-            "se o título foi do Paradise, do Hard Rock ou de ninguém), sem título",
+            "se o título foi do Paradise, do Hard Rock ou de ninguém), sem título (D-214); a Wikipédia en da temporada diz "
+            "\"By default, Hard Rock won the league title after beating St. John's Sports 4-0 on aggregate in their semifinal "
+            "series. St. John's was the default runner-up\", sem citar fonte, e a lista da mesma Wikipédia dá \"not finished\"",
     "2019/20": "campeonato abandonado depois de um jogo (lista da RSSSF: \"abandoned\"; no lugar houve a GFA Club Championship, "
                "que fica de fora), sem título",
 }
@@ -172,7 +177,7 @@ for _x in EDICOES:
 # só parte dos jogos na página (as tabelas são a classificação): 1998 (a final), 1999, 2000, 2002 (uma rodada), 2003, 2004, 2006 e
 # 2009; 2001: só a tabela final
 for _x in EDICOES:
-    if _x.temporada in ("1998", "1999", "2000", "2002", "2003", "2004", "2006", "2009"):
+    if _x.temporada in ("1995", "1998", "1999", "2000", "2002", "2003", "2004", "2006", "2009"):
         _x.incompleta = "a página da RSSSF tem só parte dos jogos"
 _i = next(i for i, x in enumerate(EDICOES) if x.temporada == "2001")
 EDICOES[_i] = _e("2001", 2001, 2001, [], _nome("2001"), tabelas=EDICOES[_i].trechos,

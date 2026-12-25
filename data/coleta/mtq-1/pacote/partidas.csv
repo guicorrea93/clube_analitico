@@ -44,123 +44,123 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1943-0009,1943,Final,,,,,Club Colonial,La Gauloise de Trinité,,,,,wo,,,,RSSSF,rsssf:martinpre61:407,,"W.O.: vitória do Club Colonial (a tabela conta a vitória sem gols); W.O.: a Gauloise não conseguiu formar um time (""Gauloise unable to raise a team"")"
 1944-0001,1944,Final,,,,,La Gauloise de Trinité,Club Colonial,2,1,,,,,,,RSSSF,rsssf:martinpre61:422,,
 1945-0001,1945,Final,,,,,Good Luck,La Gauloise de Trinité,2,0,,,,,,,RSSSF,rsssf:martinpre61:472,,
-1946-0001,1946,Primeira fase,,,,,La Gauloise de Trinité,Samaritaine,2,1,,,,,,,RSSSF,rsssf:martinpre61:480,,
-1946-0002,1946,Primeira fase,,,,,Assaut,Good Luck,4,0,,,,,,,RSSSF,rsssf:martinpre61:481,,
-1946-0003,1946,Primeira fase,,,,,Assaut,CS Case-Pilote,3,1,,,,,,,RSSSF,rsssf:martinpre61:482,,
-1946-0004,1946,Primeira fase,,,,,US Robert,CS Case-Pilote,4,2,,,,,,,RSSSF,rsssf:martinpre61:483,,
-1946-0005,1946,Primeira fase,,,,,La Gauloise de Trinité,Assaut,1,1,,,,,,,RSSSF,rsssf:martinpre61:484,,
-1946-0006,1946,Primeira fase,,,,,US Robert,Assaut,3,1,,,,,,,RSSSF,rsssf:martinpre61:485,,
-1946-0007,1946,Primeira fase,,,,,La Gauloise de Trinité,US Robert,2,1,,,,,,,RSSSF,rsssf:martinpre61:486,,
-1946-0008,1946,Primeira fase,,,,,CAST,Club Franciscain,3,2,,,,,,,RSSSF,rsssf:martinpre61:491,,
-1946-0009,1946,Primeira fase,,,,,Club Franciscain,Olympique (Martinica),9,0,,,,,,,RSSSF,rsssf:martinpre61:492,,
-1946-0010,1946,Primeira fase,,,,,Club Franciscain,Eclair (Martinica),8,3,,,,,,,RSSSF,rsssf:martinpre61:493,,
-1946-0011,1946,Primeira fase,,,,,Club Franciscain,CS Vauclinois,2,0,,,,,,,RSSSF,rsssf:martinpre61:494,,
-1946-0012,1946,Primeira fase,,,,,CAST,Olympique (Martinica),5,1,,,,,,,RSSSF,rsssf:martinpre61:495,,
+1946-0001,1946,Primeira fase,Nord,,,,La Gauloise de Trinité,Samaritaine,2,1,,,,,,,RSSSF,rsssf:martinpre61:480,,
+1946-0002,1946,Primeira fase,Nord,,,,Assaut,Good Luck,4,0,,,,,,,RSSSF,rsssf:martinpre61:481,,
+1946-0003,1946,Primeira fase,Nord,,,,Assaut,CS Case-Pilote,3,1,,,,,,,RSSSF,rsssf:martinpre61:482,,
+1946-0004,1946,Primeira fase,Nord,,,,US Robert,CS Case-Pilote,4,2,,,,,,,RSSSF,rsssf:martinpre61:483,,
+1946-0005,1946,Primeira fase,Nord,,,,La Gauloise de Trinité,Assaut,1,1,,,,,,,RSSSF,rsssf:martinpre61:484,,
+1946-0006,1946,Primeira fase,Nord,,,,US Robert,Assaut,3,1,,,,,,,RSSSF,rsssf:martinpre61:485,,
+1946-0007,1946,Primeira fase,Nord,,,,La Gauloise de Trinité,US Robert,2,1,,,,,,,RSSSF,rsssf:martinpre61:486,,
+1946-0008,1946,Primeira fase,Sud,,,,CAST,Club Franciscain,3,2,,,,,,,RSSSF,rsssf:martinpre61:491,,
+1946-0009,1946,Primeira fase,Sud,,,,Club Franciscain,Olympique (Martinica),9,0,,,,,,,RSSSF,rsssf:martinpre61:492,,
+1946-0010,1946,Primeira fase,Sud,,,,Club Franciscain,Eclair (Martinica),8,3,,,,,,,RSSSF,rsssf:martinpre61:493,,
+1946-0011,1946,Primeira fase,Sud,,,,Club Franciscain,CS Vauclinois,2,0,,,,,,,RSSSF,rsssf:martinpre61:494,,
+1946-0012,1946,Primeira fase,Sud,,,,CAST,Olympique (Martinica),5,1,,,,,,,RSSSF,rsssf:martinpre61:495,,
 1946-0013,1946,Fase final,,,,,Aigle Sportif,CAST,5,1,,,,,,,RSSSF,rsssf:martinpre61:510,,
 1946-0014,1946,Fase final,,,,,Aigle Sportif,La Gauloise de Trinité,3,0,,,,,,,RSSSF,rsssf:martinpre61:511,,
 1946-0015,1946,Fase final,,,,,La Gauloise de Trinité,CAST,5,1,,,,,,,RSSSF,rsssf:martinpre61:512,,
-1947-0001,1947,Fase única,,,,,La Gauloise de Trinité,Samaritaine,5,3,,,,,,,RSSSF,rsssf:martinpre61:519,,
-1947-0002,1947,Fase única,,,,,Assaut,Emulation,10,0,,,,,,,RSSSF,rsssf:martinpre61:520,,
-1947-0003,1947,Fase única,,,,,CS Case-Pilote,Samaritaine,0,0,,,,,,,RSSSF,rsssf:martinpre61:521,,
-1947-0004,1947,Fase única,,,,,Club Franciscain,Stade Spiritain,4,0,,,,,,,RSSSF,rsssf:martinpre61:525,,
-1947-0005,1947,Fase única,,,,,Stade Spiritain,CAST,1,2,,,,,,,RSSSF,rsssf:martinpre61:526,,
-1947-0006,1947,Fase única,,,,,Good Luck,Club Colonial,6,1,,,,,,,RSSSF,rsssf:martinpre61:530,,
-1947-0007,1947,Fase única,,,,,Club Colonial,Golden Star (Martinica),0,0,,,,,,,RSSSF,rsssf:martinpre61:531,,
-1947-0008,1947,Fase única,,,,,Club Colonial,Aigle Sportif,2,1,,,,,,,RSSSF,rsssf:martinpre61:532,,
-1947-0009,1947,Fase única,,,,,Club Colonial,Excelsior (Martinica),4,1,,,,,,,RSSSF,rsssf:martinpre61:533,,
-1947-0010,1947,Fase única,,,,,Golden Star (Martinica),Intrépide,3,0,,,,,,,RSSSF,rsssf:martinpre61:534,,
-1947-0011,1947,Fase única,,,,,Golden Star (Martinica),Aigle Sportif,2,1,,,,,,,RSSSF,rsssf:martinpre61:535,,
-1947-0012,1947,Fase única,,,,,Golden Star (Martinica),Good Luck,1,0,,,,,,,RSSSF,rsssf:martinpre61:536,,
-1947-0013,1947,Fase única,,,,,Intrépide,Excelsior (Martinica),7,0,,,,,,,RSSSF,rsssf:martinpre61:537,,
-1947-0014,1947,Fase única,,,,,Intrépide,Golden Star (Martinica),3,0,,,,,,,RSSSF,rsssf:martinpre61:538,,
-1947-0015,1947,Fase única,,,,,Aigle Sportif,Good Luck,2,1,,,,,,,RSSSF,rsssf:martinpre61:539,,
-1947-0016,1947,Fase única,,,,,Good Luck,Excelsior (Martinica),4,1,,,,,,,RSSSF,rsssf:martinpre61:540,,
-1947-0017,1947,Fase única,,,,,Aigle Sportif,Excelsior (Martinica),0,0,,,,,,,RSSSF,rsssf:martinpre61:541,,
-1947-0018,1947,Fase única,,,,,Excelsior (Martinica),Intrépide,1,0,,,,,,,RSSSF,rsssf:martinpre61:542,,
-1947-0019,1947,Fase única,,,,,Aigle Sportif,Golden Star (Martinica),3,4,,,,,,,RSSSF,rsssf:martinpre61:543,,
-1947-0020,1947,Fase única,,,,,Golden Star (Martinica),Club Colonial,2,0,,,,,,,RSSSF,rsssf:martinpre61:544,,
-1947-0021,1947,Fase única,,,,,Club Colonial,Good Luck,2,1,,,,,,,RSSSF,rsssf:martinpre61:545,,
-1947-0022,1947,Fase única,,,,,Good Luck,Golden Star (Martinica),0,0,,,,,,,RSSSF,rsssf:martinpre61:546,,
-1947-0023,1947,Fase única,,,,,Intrépide,Aigle Sportif,3,3,,,,,,,RSSSF,rsssf:martinpre61:547,,
-1947-0024,1947,Fase única,,,,,Intrépide,Club Colonial,1,1,,,,,,,RSSSF,rsssf:martinpre61:548,,
-1947-0025,1947,Fase única,,,,,Excelsior (Martinica),Good Luck,1,10,,,,,,,RSSSF,rsssf:martinpre61:549,,
-1948-0001,1948,Primeira fase,,,,,CS Case-Pilote,La Gauloise de Trinité,2,2,,,,,,,RSSSF,rsssf:martinpre61:567,,
-1948-0002,1948,Primeira fase,,,,,CS Case-Pilote,US Robert,0,0,,,,,,,RSSSF,rsssf:martinpre61:568,,
-1948-0003,1948,Primeira fase,,,,,CS Case-Pilote,Assaut,4,1,,,,,,,RSSSF,rsssf:martinpre61:569,,
-1948-0004,1948,Primeira fase,,,,,Assaut,Samaritaine,1,1,,,,,,,RSSSF,rsssf:martinpre61:570,,
-1948-0005,1948,Primeira fase,,,,,La Gauloise de Trinité,Emulation,6,0,,,,,,,RSSSF,rsssf:martinpre61:571,,
-1948-0006,1948,Primeira fase,,,,,La Gauloise de Trinité,Renouveau,6,1,,,,,,,RSSSF,rsssf:martinpre61:572,,
-1948-0007,1948,Primeira fase,,,,,Renouveau,Emulation,1,0,,,,,,,RSSSF,rsssf:martinpre61:573,,
-1948-0008,1948,Primeira fase,,,,,Renouveau,Samaritaine,3,1,,,,,,,RSSSF,rsssf:martinpre61:574,,
-1948-0009,1948,Primeira fase,,,,,Renouveau,CS Case-Pilote,1,1,,,,,,,RSSSF,rsssf:martinpre61:575,,
-1948-0010,1948,Primeira fase,,,,,Emulation,Renouveau,2,5,,,,,,,RSSSF,rsssf:martinpre61:576,,
-1948-0011,1948,Primeira fase,,,,,Club Franciscain,Avenir (Martinica),3,0,,,,,,,RSSSF,rsssf:martinpre61:580,,
-1948-0012,1948,Primeira fase,,,,,CS Vauclinois,Stade Spiritain,2,1,,,,,,,RSSSF,rsssf:martinpre61:581,,
-1948-0013,1948,Primeira fase,,,,,Olympique (Martinica),Stade Spiritain,3,3,,,,,,,RSSSF,rsssf:martinpre61:582,,
-1948-0014,1948,Primeira fase,,,,,Club Franciscain,Eclair (Martinica),5,2,,,,,,,RSSSF,rsssf:martinpre61:583,,
-1948-0015,1948,Primeira fase,,,,,Avenir (Martinica),Club Franciscain,0,9,,,,,,,RSSSF,rsssf:martinpre61:584,,
-1948-0016,1948,Primeira fase,,,,,Club Franciscain,Stade Spiritain,2,1,,,,,,,RSSSF,rsssf:martinpre61:585,,
-1948-0017,1948,Primeira fase,,,,,Eclair (Martinica),Club Franciscain,1,3,,,,,,,RSSSF,rsssf:martinpre61:586,,
-1948-0018,1948,Primeira fase,,,,,Club Franciscain,Olympique (Martinica),2,1,,,,,,,RSSSF,rsssf:martinpre61:587,,
-1948-0019,1948,Primeira fase,,,,,Stade Spiritain,Olympique (Martinica),2,2,,,,,,,RSSSF,rsssf:martinpre61:588,,
-1948-0020,1948,Primeira fase,,,,,Stade Spiritain,Club Franciscain,2,1,,,,,,,RSSSF,rsssf:martinpre61:589,,
-1948-0021,1948,Primeira fase,,,,,Club Colonial,Excelsior (Martinica),5,1,,,,,,,RSSSF,rsssf:martinpre61:596,,
-1948-0022,1948,Primeira fase,,,,,Aigle Sportif,Intrépide,1,0,,,,,,,RSSSF,rsssf:martinpre61:597,,
-1948-0023,1948,Primeira fase,,,,,Club Colonial,Aigle Sportif,2,1,,,,,,,RSSSF,rsssf:martinpre61:598,,
-1948-0024,1948,Primeira fase,,,,,Aigle Sportif,Excelsior (Martinica),3,1,,,,,,,RSSSF,rsssf:martinpre61:599,,
-1948-0025,1948,Primeira fase,,,,,Aigle Sportif,Golden Star (Martinica),2,1,,,,,,,RSSSF,rsssf:martinpre61:600,,
-1948-0026,1948,Primeira fase,,,,,Aigle Sportif,CAST,2,0,,,,,,,RSSSF,rsssf:martinpre61:601,,
-1948-0027,1948,Primeira fase,,,,,Good Luck,Intrépide,1,2,,,,,,,RSSSF,rsssf:martinpre61:602,,
-1948-0028,1948,Primeira fase,,,,,Aigle Sportif,Good Luck,3,1,,,,,,,RSSSF,rsssf:martinpre61:603,,
-1948-0029,1948,Primeira fase,,,,,Intrépide,CAST,2,1,,,,,,,RSSSF,rsssf:martinpre61:604,,
-1948-0030,1948,Primeira fase,,,,,Intrépide,Golden Star (Martinica),6,3,,,,,,,RSSSF,rsssf:martinpre61:605,,
-1948-0031,1948,Primeira fase,,,,,Intrépide,Club Colonial,1,1,,,,,,,RSSSF,rsssf:martinpre61:606,,
-1948-0032,1948,Primeira fase,,,,,Excelsior (Martinica),Aigle Sportif,2,1,,,,,,,RSSSF,rsssf:martinpre61:607,,
-1948-0033,1948,Primeira fase,,,,,Intrépide,Aigle Sportif,2,2,,,,,,,RSSSF,rsssf:martinpre61:608,,
-1948-0034,1948,Primeira fase,,,,,Intrépide,Excelsior (Martinica),6,1,,,,,,,RSSSF,rsssf:martinpre61:609,,
-1948-0035,1948,Primeira fase,,,,,Golden Star (Martinica),Intrépide,0,5,,,,,,,RSSSF,rsssf:martinpre61:610,,
-1948-0036,1948,Primeira fase,,,,,Club Colonial,Aigle Sportif,2,1,,,,,,,RSSSF,rsssf:martinpre61:611,,
-1948-0037,1948,Primeira fase,,,,,CAST,Intrépide,0,1,,,,,,,RSSSF,rsssf:martinpre61:612,,
-1948-0038,1948,Primeira fase,,,,,Club Colonial,CAST,1,1,,,,,,,RSSSF,rsssf:martinpre61:613,,
-1948-0039,1948,Primeira fase,,,,,Golden Star (Martinica),Good Luck,0,0,,,,,,,RSSSF,rsssf:martinpre61:614,,
+1947-0001,1947,Primeira fase,Nord,,,,La Gauloise de Trinité,Samaritaine,5,3,,,,,,,RSSSF,rsssf:martinpre61:519,,
+1947-0002,1947,Primeira fase,Nord,,,,Assaut,Emulation,10,0,,,,,,,RSSSF,rsssf:martinpre61:520,,
+1947-0003,1947,Primeira fase,Nord,,,,CS Case-Pilote,Samaritaine,0,0,,,,,,,RSSSF,rsssf:martinpre61:521,,
+1947-0004,1947,Primeira fase,Sud,,,,Club Franciscain,Stade Spiritain,4,0,,,,,,,RSSSF,rsssf:martinpre61:525,,
+1947-0005,1947,Primeira fase,Sud,,,,Stade Spiritain,CAST,1,2,,,,,,,RSSSF,rsssf:martinpre61:526,,
+1947-0006,1947,Primeira fase,Centre,,,,Good Luck,Club Colonial,6,1,,,,,,,RSSSF,rsssf:martinpre61:530,,
+1947-0007,1947,Primeira fase,Centre,,,,Club Colonial,Golden Star (Martinica),0,0,,,,,,,RSSSF,rsssf:martinpre61:531,,
+1947-0008,1947,Primeira fase,Centre,,,,Club Colonial,Aigle Sportif,2,1,,,,,,,RSSSF,rsssf:martinpre61:532,,
+1947-0009,1947,Primeira fase,Centre,,,,Club Colonial,Excelsior (Martinica),4,1,,,,,,,RSSSF,rsssf:martinpre61:533,,
+1947-0010,1947,Primeira fase,Centre,,,,Golden Star (Martinica),Intrépide,3,0,,,,,,,RSSSF,rsssf:martinpre61:534,,
+1947-0011,1947,Primeira fase,Centre,,,,Golden Star (Martinica),Aigle Sportif,2,1,,,,,,,RSSSF,rsssf:martinpre61:535,,
+1947-0012,1947,Primeira fase,Centre,,,,Golden Star (Martinica),Good Luck,1,0,,,,,,,RSSSF,rsssf:martinpre61:536,,
+1947-0013,1947,Primeira fase,Centre,,,,Intrépide,Excelsior (Martinica),7,0,,,,,,,RSSSF,rsssf:martinpre61:537,,
+1947-0014,1947,Primeira fase,Centre,,,,Intrépide,Golden Star (Martinica),3,0,,,,,,,RSSSF,rsssf:martinpre61:538,,
+1947-0015,1947,Primeira fase,Centre,,,,Aigle Sportif,Good Luck,2,1,,,,,,,RSSSF,rsssf:martinpre61:539,,
+1947-0016,1947,Primeira fase,Centre,,,,Good Luck,Excelsior (Martinica),4,1,,,,,,,RSSSF,rsssf:martinpre61:540,,
+1947-0017,1947,Primeira fase,Centre,,,,Aigle Sportif,Excelsior (Martinica),0,0,,,,,,,RSSSF,rsssf:martinpre61:541,,
+1947-0018,1947,Primeira fase,Centre,,,,Excelsior (Martinica),Intrépide,1,0,,,,,,,RSSSF,rsssf:martinpre61:542,,
+1947-0019,1947,Primeira fase,Centre,,,,Aigle Sportif,Golden Star (Martinica),3,4,,,,,,,RSSSF,rsssf:martinpre61:543,,
+1947-0020,1947,Primeira fase,Centre,,,,Golden Star (Martinica),Club Colonial,2,0,,,,,,,RSSSF,rsssf:martinpre61:544,,
+1947-0021,1947,Primeira fase,Centre,,,,Club Colonial,Good Luck,2,1,,,,,,,RSSSF,rsssf:martinpre61:545,,
+1947-0022,1947,Primeira fase,Centre,,,,Good Luck,Golden Star (Martinica),0,0,,,,,,,RSSSF,rsssf:martinpre61:546,,
+1947-0023,1947,Primeira fase,Centre,,,,Intrépide,Aigle Sportif,3,3,,,,,,,RSSSF,rsssf:martinpre61:547,,
+1947-0024,1947,Primeira fase,Centre,,,,Intrépide,Club Colonial,1,1,,,,,,,RSSSF,rsssf:martinpre61:548,,
+1947-0025,1947,Primeira fase,Centre,,,,Excelsior (Martinica),Good Luck,1,10,,,,,,,RSSSF,rsssf:martinpre61:549,,
+1948-0001,1948,Primeira fase,Nord,,,,CS Case-Pilote,La Gauloise de Trinité,2,2,,,,,,,RSSSF,rsssf:martinpre61:567,,
+1948-0002,1948,Primeira fase,Nord,,,,CS Case-Pilote,US Robert,0,0,,,,,,,RSSSF,rsssf:martinpre61:568,,
+1948-0003,1948,Primeira fase,Nord,,,,CS Case-Pilote,Assaut,4,1,,,,,,,RSSSF,rsssf:martinpre61:569,,
+1948-0004,1948,Primeira fase,Nord,,,,Assaut,Samaritaine,1,1,,,,,,,RSSSF,rsssf:martinpre61:570,,
+1948-0005,1948,Primeira fase,Nord,,,,La Gauloise de Trinité,Emulation,6,0,,,,,,,RSSSF,rsssf:martinpre61:571,,
+1948-0006,1948,Primeira fase,Nord,,,,La Gauloise de Trinité,Renouveau,6,1,,,,,,,RSSSF,rsssf:martinpre61:572,,
+1948-0007,1948,Primeira fase,Nord,,,,Renouveau,Emulation,1,0,,,,,,,RSSSF,rsssf:martinpre61:573,,
+1948-0008,1948,Primeira fase,Nord,,,,Renouveau,Samaritaine,3,1,,,,,,,RSSSF,rsssf:martinpre61:574,,
+1948-0009,1948,Primeira fase,Nord,,,,Renouveau,CS Case-Pilote,1,1,,,,,,,RSSSF,rsssf:martinpre61:575,,
+1948-0010,1948,Primeira fase,Nord,,,,Emulation,Renouveau,2,5,,,,,,,RSSSF,rsssf:martinpre61:576,,
+1948-0011,1948,Primeira fase,Sud,,,,Club Franciscain,Avenir (Martinica),3,0,,,,,,,RSSSF,rsssf:martinpre61:580,,
+1948-0012,1948,Primeira fase,Sud,,,,CS Vauclinois,Stade Spiritain,2,1,,,,,,,RSSSF,rsssf:martinpre61:581,,
+1948-0013,1948,Primeira fase,Sud,,,,Olympique (Martinica),Stade Spiritain,3,3,,,,,,,RSSSF,rsssf:martinpre61:582,,
+1948-0014,1948,Primeira fase,Sud,,,,Club Franciscain,Eclair (Martinica),5,2,,,,,,,RSSSF,rsssf:martinpre61:583,,
+1948-0015,1948,Primeira fase,Sud,,,,Avenir (Martinica),Club Franciscain,0,9,,,,,,,RSSSF,rsssf:martinpre61:584,,
+1948-0016,1948,Primeira fase,Sud,,,,Club Franciscain,Stade Spiritain,2,1,,,,,,,RSSSF,rsssf:martinpre61:585,,
+1948-0017,1948,Primeira fase,Sud,,,,Eclair (Martinica),Club Franciscain,1,3,,,,,,,RSSSF,rsssf:martinpre61:586,,
+1948-0018,1948,Primeira fase,Sud,,,,Club Franciscain,Olympique (Martinica),2,1,,,,,,,RSSSF,rsssf:martinpre61:587,,
+1948-0019,1948,Primeira fase,Sud,,,,Stade Spiritain,Olympique (Martinica),2,2,,,,,,,RSSSF,rsssf:martinpre61:588,,
+1948-0020,1948,Primeira fase,Sud,,,,Stade Spiritain,Club Franciscain,2,1,,,,,,,RSSSF,rsssf:martinpre61:589,,
+1948-0021,1948,Primeira fase,Centre,,,,Club Colonial,Excelsior (Martinica),5,1,,,,,,,RSSSF,rsssf:martinpre61:596,,
+1948-0022,1948,Primeira fase,Centre,,,,Aigle Sportif,Intrépide,1,0,,,,,,,RSSSF,rsssf:martinpre61:597,,
+1948-0023,1948,Primeira fase,Centre,,,,Club Colonial,Aigle Sportif,2,1,,,,,,,RSSSF,rsssf:martinpre61:598,,
+1948-0024,1948,Primeira fase,Centre,,,,Aigle Sportif,Excelsior (Martinica),3,1,,,,,,,RSSSF,rsssf:martinpre61:599,,
+1948-0025,1948,Primeira fase,Centre,,,,Aigle Sportif,Golden Star (Martinica),2,1,,,,,,,RSSSF,rsssf:martinpre61:600,,
+1948-0026,1948,Primeira fase,Centre,,,,Aigle Sportif,CAST,2,0,,,,,,,RSSSF,rsssf:martinpre61:601,,
+1948-0027,1948,Primeira fase,Centre,,,,Good Luck,Intrépide,1,2,,,,,,,RSSSF,rsssf:martinpre61:602,,
+1948-0028,1948,Primeira fase,Centre,,,,Aigle Sportif,Good Luck,3,1,,,,,,,RSSSF,rsssf:martinpre61:603,,
+1948-0029,1948,Primeira fase,Centre,,,,Intrépide,CAST,2,1,,,,,,,RSSSF,rsssf:martinpre61:604,,
+1948-0030,1948,Primeira fase,Centre,,,,Intrépide,Golden Star (Martinica),6,3,,,,,,,RSSSF,rsssf:martinpre61:605,,
+1948-0031,1948,Primeira fase,Centre,,,,Intrépide,Club Colonial,1,1,,,,,,,RSSSF,rsssf:martinpre61:606,,
+1948-0032,1948,Primeira fase,Centre,,,,Excelsior (Martinica),Aigle Sportif,2,1,,,,,,,RSSSF,rsssf:martinpre61:607,,
+1948-0033,1948,Primeira fase,Centre,,,,Intrépide,Aigle Sportif,2,2,,,,,,,RSSSF,rsssf:martinpre61:608,,
+1948-0034,1948,Primeira fase,Centre,,,,Intrépide,Excelsior (Martinica),6,1,,,,,,,RSSSF,rsssf:martinpre61:609,,
+1948-0035,1948,Primeira fase,Centre,,,,Golden Star (Martinica),Intrépide,0,5,,,,,,,RSSSF,rsssf:martinpre61:610,,
+1948-0036,1948,Primeira fase,Centre,,,,Club Colonial,Aigle Sportif,2,1,,,,,,,RSSSF,rsssf:martinpre61:611,,
+1948-0037,1948,Primeira fase,Centre,,,,CAST,Intrépide,0,1,,,,,,,RSSSF,rsssf:martinpre61:612,,
+1948-0038,1948,Primeira fase,Centre,,,,Club Colonial,CAST,1,1,,,,,,,RSSSF,rsssf:martinpre61:613,,
+1948-0039,1948,Primeira fase,Centre,,,,Golden Star (Martinica),Good Luck,0,0,,,,,,,RSSSF,rsssf:martinpre61:614,,
 1948-0040,1948,Fase final,,,,,Golden Star (Martinica),Club Franciscain,5,3,,,,,,,RSSSF,rsssf:martinpre61:620,,
 1948-0041,1948,Fase final,,,,,Assaut,Club Franciscain,3,1,,,,,,,RSSSF,rsssf:martinpre61:621,,
 1948-0042,1948,Fase final,,,,,Golden Star (Martinica),Assaut,1,0,,,,,,,RSSSF,rsssf:martinpre61:622,,
-1949-0001,1949,Primeira fase,,,,,US Robert,Assaut,2,0,,,,,,,RSSSF,rsssf:martinpre61:629,,
-1949-0002,1949,Primeira fase,,,,,La Gauloise de Trinité,Samaritaine,6,0,,,,,,,RSSSF,rsssf:martinpre61:630,,
-1949-0003,1949,Primeira fase,,,,,La Gauloise de Trinité,US Robert,2,1,,,,,,,RSSSF,rsssf:martinpre61:631,,
-1949-0004,1949,Primeira fase,,,,,CS Case-Pilote,Renouveau,,,,,wo,,,,RSSSF,rsssf:martinpre61:632,,vitória do CS Case-Pilote sem placar conhecido (a página diz só quem venceu)
-1949-0005,1949,Primeira fase,,,,,CS Case-Pilote,Rapid Club Lorrain,,,,,wo,,,,RSSSF,rsssf:martinpre61:633,,vitória do CS Case-Pilote sem placar conhecido (a página diz só quem venceu)
-1949-0006,1949,Primeira fase,,,,,CS Case-Pilote,Samaritaine,,,,,wo,,,,RSSSF,rsssf:martinpre61:634,,vitória do CS Case-Pilote sem placar conhecido (a página diz só quem venceu)
-1949-0007,1949,Primeira fase,,,,,CS Case-Pilote,US Robert,,,,,wo,,,,RSSSF,rsssf:martinpre61:635,,vitória do CS Case-Pilote sem placar conhecido (a página diz só quem venceu)
-1949-0008,1949,Primeira fase,,,,,CS Case-Pilote,Essor-Préchotain,,,,,wo,,,,RSSSF,rsssf:martinpre61:636,,vitória do CS Case-Pilote sem placar conhecido (a página diz só quem venceu)
-1949-0009,1949,Primeira fase,,,,,CS Case-Pilote,Assaut,1,1,,,,,,,RSSSF,rsssf:martinpre61:637,,
-1949-0010,1949,Primeira fase,,,,,La Gauloise de Trinité,CS Case-Pilote,3,1,,,,,,,RSSSF,rsssf:martinpre61:638,,
-1949-0011,1949,Primeira fase,,,,,Olympique (Martinica),Stade Spiritain,1,0,,,,,,,RSSSF,rsssf:martinpre61:642,,
-1949-0012,1949,Primeira fase,,,,,Olympique (Martinica),Club Franciscain,6,1,,,,,,,RSSSF,rsssf:martinpre61:643,,
-1949-0013,1949,Primeira fase,,,,,Club Franciscain,Stade Franciscain,,,,,wo,,,,RSSSF,rsssf:martinpre61:644,,vitória do Club Franciscain sem placar conhecido (a página diz só quem venceu)
-1949-0014,1949,Primeira fase,,,,,Good Luck,CAST,1,0,,,,,,,RSSSF,rsssf:martinpre61:648,,
-1949-0015,1949,Primeira fase,,,,,Golden Star (Martinica),Intrépide,3,1,,,,,,,RSSSF,rsssf:martinpre61:649,,
-1949-0016,1949,Primeira fase,,,,,Racing Club (Martinica),Club Colonial,1,2,,,,,,,RSSSF,rsssf:martinpre61:650,,
-1949-0017,1949,Primeira fase,,,,,Golden Star (Martinica),Intrépide,4,1,,,,,,,RSSSF,rsssf:martinpre61:651,,
-1949-0018,1949,Primeira fase,,,,,Excelsior (Martinica),Aigle Sportif,4,2,,,,,,,RSSSF,rsssf:martinpre61:652,,
-1949-0019,1949,Primeira fase,,,,,Golden Star (Martinica),Racing Club (Martinica),2,0,,,,,,,RSSSF,rsssf:martinpre61:653,,
-1949-0020,1949,Primeira fase,,,,,Aigle Sportif,Club Colonial,2,0,,,,,,,RSSSF,rsssf:martinpre61:654,,
-1949-0021,1949,Primeira fase,,,,,Good Luck,Intrépide,1,0,,,,,,,RSSSF,rsssf:martinpre61:655,,
-1949-0022,1949,Primeira fase,,,,,Good Luck,Excelsior (Martinica),2,1,,,,,,,RSSSF,rsssf:martinpre61:656,,
-1949-0023,1949,Primeira fase,,,,,CAST,Good Luck,1,3,,,,,,,RSSSF,rsssf:martinpre61:657,,
+1949-0001,1949,Primeira fase,Nord,,,,US Robert,Assaut,2,0,,,,,,,RSSSF,rsssf:martinpre61:629,,
+1949-0002,1949,Primeira fase,Nord,,,,La Gauloise de Trinité,Samaritaine,6,0,,,,,,,RSSSF,rsssf:martinpre61:630,,
+1949-0003,1949,Primeira fase,Nord,,,,La Gauloise de Trinité,US Robert,2,1,,,,,,,RSSSF,rsssf:martinpre61:631,,
+1949-0004,1949,Primeira fase,Nord,,,,CS Case-Pilote,Renouveau,,,,,wo,,,,RSSSF,rsssf:martinpre61:632,,vitória do CS Case-Pilote sem placar conhecido (a página diz só quem venceu)
+1949-0005,1949,Primeira fase,Nord,,,,CS Case-Pilote,Rapid Club Lorrain,,,,,wo,,,,RSSSF,rsssf:martinpre61:633,,vitória do CS Case-Pilote sem placar conhecido (a página diz só quem venceu)
+1949-0006,1949,Primeira fase,Nord,,,,CS Case-Pilote,Samaritaine,,,,,wo,,,,RSSSF,rsssf:martinpre61:634,,vitória do CS Case-Pilote sem placar conhecido (a página diz só quem venceu)
+1949-0007,1949,Primeira fase,Nord,,,,CS Case-Pilote,US Robert,,,,,wo,,,,RSSSF,rsssf:martinpre61:635,,vitória do CS Case-Pilote sem placar conhecido (a página diz só quem venceu)
+1949-0008,1949,Primeira fase,Nord,,,,CS Case-Pilote,Essor-Préchotain,,,,,wo,,,,RSSSF,rsssf:martinpre61:636,,vitória do CS Case-Pilote sem placar conhecido (a página diz só quem venceu)
+1949-0009,1949,Primeira fase,Nord,,,,CS Case-Pilote,Assaut,1,1,,,,,,,RSSSF,rsssf:martinpre61:637,,
+1949-0010,1949,Primeira fase,Nord,,,,La Gauloise de Trinité,CS Case-Pilote,3,1,,,,,,,RSSSF,rsssf:martinpre61:638,,
+1949-0011,1949,Primeira fase,Sud,,,,Olympique (Martinica),Stade Spiritain,1,0,,,,,,,RSSSF,rsssf:martinpre61:642,,
+1949-0012,1949,Primeira fase,Sud,,,,Olympique (Martinica),Club Franciscain,6,1,,,,,,,RSSSF,rsssf:martinpre61:643,,
+1949-0013,1949,Primeira fase,Sud,,,,Club Franciscain,Stade Franciscain,,,,,wo,,,,RSSSF,rsssf:martinpre61:644,,vitória do Club Franciscain sem placar conhecido (a página diz só quem venceu)
+1949-0014,1949,Primeira fase,Centre,,,,Good Luck,CAST,1,0,,,,,,,RSSSF,rsssf:martinpre61:648,,
+1949-0015,1949,Primeira fase,Centre,,,,Golden Star (Martinica),Intrépide,3,1,,,,,,,RSSSF,rsssf:martinpre61:649,,
+1949-0016,1949,Primeira fase,Centre,,,,Racing Club (Martinica),Club Colonial,1,2,,,,,,,RSSSF,rsssf:martinpre61:650,,
+1949-0017,1949,Primeira fase,Centre,,,,Golden Star (Martinica),Intrépide,4,1,,,,,,,RSSSF,rsssf:martinpre61:651,,
+1949-0018,1949,Primeira fase,Centre,,,,Excelsior (Martinica),Aigle Sportif,4,2,,,,,,,RSSSF,rsssf:martinpre61:652,,
+1949-0019,1949,Primeira fase,Centre,,,,Golden Star (Martinica),Racing Club (Martinica),2,0,,,,,,,RSSSF,rsssf:martinpre61:653,,
+1949-0020,1949,Primeira fase,Centre,,,,Aigle Sportif,Club Colonial,2,0,,,,,,,RSSSF,rsssf:martinpre61:654,,
+1949-0021,1949,Primeira fase,Centre,,,,Good Luck,Intrépide,1,0,,,,,,,RSSSF,rsssf:martinpre61:655,,
+1949-0022,1949,Primeira fase,Centre,,,,Good Luck,Excelsior (Martinica),2,1,,,,,,,RSSSF,rsssf:martinpre61:656,,
+1949-0023,1949,Primeira fase,Centre,,,,CAST,Good Luck,1,3,,,,,,,RSSSF,rsssf:martinpre61:657,,
 1949-0024,1949,Fase final,,,,,La Gauloise de Trinité,Club Franciscain,2,1,,,,,,,RSSSF,rsssf:martinpre61:660,,
 1949-0025,1949,Fase final,,,,,Club Colonial,Club Franciscain,3,0,,,,,,,RSSSF,rsssf:martinpre61:661,,
 1949-0026,1949,Fase final,,,,,Club Colonial,La Gauloise de Trinité,0,0,,,,,,,RSSSF,rsssf:martinpre61:662,,
-1949-50-0001,1949/50,Primeira fase,,,,,La Gauloise de Trinité,Assaut,3,2,,,,,,,RSSSF,rsssf:martinpre61:669,,
-1949-50-0002,1949/50,Primeira fase,,,,,La Gauloise de Trinité,US Robert,6,0,,,,,,,RSSSF,rsssf:martinpre61:670,,
-1949-50-0003,1949/50,Primeira fase,,,,,La Gauloise de Trinité,Rapid Club Lorrain,7,1,,,,,,,RSSSF,rsssf:martinpre61:671,,
-1949-50-0004,1949/50,Primeira fase,,,,,La Gauloise de Trinité,Samaritaine,5,2,,,,,,,RSSSF,rsssf:martinpre61:672,,
-1949-50-0005,1949/50,Primeira fase,,,,,Eclair (Martinica),Stade Spiritain,3,2,,,,,,,RSSSF,rsssf:martinpre61:676,,
-1949-50-0006,1949/50,Primeira fase,,,,,Golden Star (Martinica),Intrépide,3,1,,,,,,,RSSSF,rsssf:martinpre61:680,,
-1949-50-0007,1949/50,Primeira fase,,,,,Golden Star (Martinica),Racing Club (Martinica),5,0,,,,,,,RSSSF,rsssf:martinpre61:681,,
-1949-50-0008,1949/50,Primeira fase,,,,,Golden Star (Martinica),Excelsior (Martinica),9,1,,,,,,,RSSSF,rsssf:martinpre61:682,,
-1949-50-0009,1949/50,Primeira fase,,,,,Golden Star (Martinica),Aigle Sportif,5,1,,,,,,,RSSSF,rsssf:martinpre61:683,,
+1949-50-0001,1949/50,Primeira fase,Nord,,,,La Gauloise de Trinité,Assaut,3,2,,,,,,,RSSSF,rsssf:martinpre61:669,,
+1949-50-0002,1949/50,Primeira fase,Nord,,,,La Gauloise de Trinité,US Robert,6,0,,,,,,,RSSSF,rsssf:martinpre61:670,,
+1949-50-0003,1949/50,Primeira fase,Nord,,,,La Gauloise de Trinité,Rapid Club Lorrain,7,1,,,,,,,RSSSF,rsssf:martinpre61:671,,
+1949-50-0004,1949/50,Primeira fase,Nord,,,,La Gauloise de Trinité,Samaritaine,5,2,,,,,,,RSSSF,rsssf:martinpre61:672,,
+1949-50-0005,1949/50,Primeira fase,Sud,,,,Eclair (Martinica),Stade Spiritain,3,2,,,,,,,RSSSF,rsssf:martinpre61:676,,
+1949-50-0006,1949/50,Primeira fase,Centre,,,,Golden Star (Martinica),Intrépide,3,1,,,,,,,RSSSF,rsssf:martinpre61:680,,
+1949-50-0007,1949/50,Primeira fase,Centre,,,,Golden Star (Martinica),Racing Club (Martinica),5,0,,,,,,,RSSSF,rsssf:martinpre61:681,,
+1949-50-0008,1949/50,Primeira fase,Centre,,,,Golden Star (Martinica),Excelsior (Martinica),9,1,,,,,,,RSSSF,rsssf:martinpre61:682,,
+1949-50-0009,1949/50,Primeira fase,Centre,,,,Golden Star (Martinica),Aigle Sportif,5,1,,,,,,,RSSSF,rsssf:martinpre61:683,,
 1949-50-0010,1949/50,Fase final,,,,,La Gauloise de Trinité,Eclair (Martinica),8,2,,,,,,,RSSSF,rsssf:martinpre61:686,,
 1949-50-0011,1949/50,Fase final,,,,,La Gauloise de Trinité,Golden Star (Martinica),3,1,,,,,,,RSSSF,rsssf:martinpre61:687,,
 1949-50-0012,1949/50,Fase final,,,,,Golden Star (Martinica),Eclair (Martinica),5,2,,,,,,,RSSSF,rsssf:martinpre61:688,,
@@ -290,56 +290,62 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1959-60-0001,1959/60,Fase única,,,,,Club Colonial,Assaut,1,0,,,,,,,RSSSF,rsssf:martinpre61:1090,,
 1959-60-0002,1959/60,Fase única,,,,,Assaut,Golden Star (Martinica),1,0,,,,,,,RSSSF,rsssf:martinpre61:1091,,
 1959-60-0003,1959/60,Fase única,,,,,Renouveau,Aiglon du Lamentin,2,0,,,,,,,RSSSF,rsssf:martinpre61:1092,,
-1959-60-0004,1959/60,Fase única,,,,,Assaut,Aiglon du Lamentin,1,2,,,,,,,RSSSF,rsssf:martinpre61:1094,,
-1959-60-0005,1959/60,Fase única,,,,,Club Colonial,Good Luck,2,0,,,,,,,RSSSF,rsssf:martinpre61:1095,,
-1959-60-0006,1959/60,Fase única,,,,,Renouveau,Club Colonial,1,1,,,,,,,RSSSF,rsssf:martinpre61:1096,,
-1959-60-0007,1959/60,Fase única,,,,,Club Colonial,Excelsior (Martinica),2,1,,,,,,,RSSSF,rsssf:martinpre61:1097,,
-1959-60-0008,1959/60,Fase única,,,,,Club Colonial,New Club (Martinica),4,1,,,,,,,RSSSF,rsssf:martinpre61:1098,,
-1959-60-0009,1959/60,Fase única,,,,,Aiglon du Lamentin,Renouveau,0,0,,,,,,,RSSSF,rsssf:martinpre61:1099,,
-1959-60-0010,1959/60,Fase única,,,,,Aiglon du Lamentin,Club Colonial,2,1,,,,,,,RSSSF,rsssf:martinpre61:1100,,
-1959-60-0011,1959/60,Fase única,,,,,Aiglon du Lamentin,New Club (Martinica),4,0,,,,,,,RSSSF,rsssf:martinpre61:1101,,
-1959-60-0012,1959/60,Fase única,,,,,Aiglon du Lamentin,Good Luck,1,0,,,,,,,RSSSF,rsssf:martinpre61:1102,,
-1959-60-0013,1959/60,Fase única,,,,,Stade Spiritain,Aiglon du Lamentin,1,0,,,,,,,RSSSF,rsssf:martinpre61:1103,,
-1959-60-0014,1959/60,Fase única,,,,,Excelsior (Martinica),Club Colonial,1,0,,,,,,,RSSSF,rsssf:martinpre61:1104,,
-1959-60-0015,1959/60,Fase única,,,,,Intrépide,Aiglon du Lamentin,0,0,,,,,,,RSSSF,rsssf:martinpre61:1105,,
-1959-60-0016,1959/60,Fase única,,,,,Stade Spiritain,Renouveau,3,0,,,,,,,RSSSF,rsssf:martinpre61:1106,,
+1959-60-0004,1959/60,Fase única,,,,,New Club (Martinica),Aiglon du Lamentin,,,,,emp,,,,RSSSF,rsssf:martinpre61:1093,,empate sem placar conhecido (a página diz só drw)
+1959-60-0005,1959/60,Fase única,,,,,Assaut,Aiglon du Lamentin,1,2,,,,,,,RSSSF,rsssf:martinpre61:1094,,
+1959-60-0006,1959/60,Fase única,,,,,Club Colonial,Good Luck,2,0,,,,,,,RSSSF,rsssf:martinpre61:1095,,
+1959-60-0007,1959/60,Fase única,,,,,Renouveau,Club Colonial,1,1,,,,,,,RSSSF,rsssf:martinpre61:1096,,
+1959-60-0008,1959/60,Fase única,,,,,Club Colonial,Excelsior (Martinica),2,1,,,,,,,RSSSF,rsssf:martinpre61:1097,,
+1959-60-0009,1959/60,Fase única,,,,,Club Colonial,New Club (Martinica),4,1,,,,,,,RSSSF,rsssf:martinpre61:1098,,
+1959-60-0010,1959/60,Fase única,,,,,Aiglon du Lamentin,Renouveau,0,0,,,,,,,RSSSF,rsssf:martinpre61:1099,,
+1959-60-0011,1959/60,Fase única,,,,,Aiglon du Lamentin,Club Colonial,2,1,,,,,,,RSSSF,rsssf:martinpre61:1100,,
+1959-60-0012,1959/60,Fase única,,,,,Aiglon du Lamentin,New Club (Martinica),4,0,,,,,,,RSSSF,rsssf:martinpre61:1101,,
+1959-60-0013,1959/60,Fase única,,,,,Aiglon du Lamentin,Good Luck,1,0,,,,,,,RSSSF,rsssf:martinpre61:1102,,
+1959-60-0014,1959/60,Fase única,,,,,Stade Spiritain,Aiglon du Lamentin,1,0,,,,,,,RSSSF,rsssf:martinpre61:1103,,
+1959-60-0015,1959/60,Fase única,,,,,Excelsior (Martinica),Club Colonial,1,0,,,,,,,RSSSF,rsssf:martinpre61:1104,,
+1959-60-0016,1959/60,Fase única,,,,,Intrépide,Aiglon du Lamentin,0,0,,,,,,,RSSSF,rsssf:martinpre61:1105,,
+1959-60-0017,1959/60,Fase única,,,,,Stade Spiritain,Renouveau,3,0,,,,,,,RSSSF,rsssf:martinpre61:1106,,
 1960-61-0001,1960/61,Fase única,,,,,Stade Spiritain,US Robert,3,2,,,,,,,RSSSF,rsssf:martinpre61:1133,,
 1960-61-0002,1960/61,Fase única,,,,,Stade Spiritain,Excelsior (Martinica),3,0,,,,,,,RSSSF,rsssf:martinpre61:1134,,
 1960-61-0003,1960/61,Fase única,,,,,Stade Spiritain,Club Colonial,1,0,,,,,,,RSSSF,rsssf:martinpre61:1135,,
-1960-61-0004,1960/61,Fase única,,,,,Stade Spiritain,Assaut,1,1,,,,,,,RSSSF,rsssf:martinpre61:1137,,
-1960-61-0005,1960/61,Fase única,,,,,Stade Spiritain,Good Luck,0,0,,,,,,,RSSSF,rsssf:martinpre61:1138,,
-1960-61-0006,1960/61,Fase única,,,,,Good Luck,Excelsior (Martinica),3,2,,,,,,,RSSSF,rsssf:martinpre61:1139,,
-1960-61-0007,1960/61,Fase única,,,,,Good Luck,Aiglon du Lamentin,2,1,,,,,,,RSSSF,rsssf:martinpre61:1140,,
-1960-61-0008,1960/61,Fase única,,,,,Good Luck,Assaut,3,2,,,,,,,RSSSF,rsssf:martinpre61:1141,,
-1960-61-0009,1960/61,Fase única,,,,,Good Luck,Renouveau,3,2,,,,,,,RSSSF,rsssf:martinpre61:1142,,
-1960-61-0010,1960/61,Fase única,,,,,Good Luck,Golden Star (Martinica),1,1,,,,,,,RSSSF,rsssf:martinpre61:1144,,
-1960-61-0011,1960/61,Fase única,,,,,US Robert,Good Luck,2,0,,,,,,,RSSSF,rsssf:martinpre61:1146,,
-1960-61-0012,1960/61,Fase única,,,,,Club Colonial,Good Luck,2,1,,,,,,,RSSSF,rsssf:martinpre61:1147,,
-1960-61-0013,1960/61,Fase única,,,,,Golden Star (Martinica),Stade Spiritain,1,0,,,,,,,RSSSF,rsssf:martinpre61:1148,,
-1960-61-0014,1960/61,Fase única,,,,,Golden Star (Martinica),La Gauloise de Trinité,4,0,,,,,,,RSSSF,rsssf:martinpre61:1149,,
-1960-61-0015,1960/61,Fase única,,,,,Golden Star (Martinica),Assaut,4,2,,,,,,,RSSSF,rsssf:martinpre61:1150,,
-1960-61-0016,1960/61,Fase única,,,,,Golden Star (Martinica),Excelsior (Martinica),1,0,,,,,,,RSSSF,rsssf:martinpre61:1151,,
-1960-61-0017,1960/61,Fase única,,,,,Golden Star (Martinica),Club Colonial,2,2,,,,,,,RSSSF,rsssf:martinpre61:1152,,
-1960-61-0018,1960/61,Fase única,,,,,Golden Star (Martinica),Aiglon du Lamentin,2,2,,,,,,,RSSSF,rsssf:martinpre61:1153,,
-1960-61-0019,1960/61,Fase única,,,,,Aiglon du Lamentin,Renouveau,3,1,,,,,,,RSSSF,rsssf:martinpre61:1154,,
-1960-61-0020,1960/61,Fase única,,,,,Aiglon du Lamentin,La Gauloise de Trinité,2,1,,,,,,,RSSSF,rsssf:martinpre61:1155,,
-1960-61-0021,1960/61,Fase única,,,,,Aiglon du Lamentin,US Robert,3,0,,,,,,,RSSSF,rsssf:martinpre61:1156,,
-1960-61-0022,1960/61,Fase única,,,,,Aiglon du Lamentin,Assaut,2,1,,,,,,,RSSSF,rsssf:martinpre61:1157,,
-1960-61-0023,1960/61,Fase única,,,,,Stade Spiritain,Aiglon du Lamentin,1,0,,,,,,,RSSSF,rsssf:martinpre61:1160,,
-1960-61-0024,1960/61,Fase única,,,,,Stade Spiritain,La Gauloise de Trinité,0,0,,,,,,,RSSSF,rsssf:martinpre61:1161,,
-1960-61-0025,1960/61,Fase única,,,,,Golden Star (Martinica),Good Luck,1,0,,,,,,,RSSSF,rsssf:martinpre61:1162,,
-1960-61-0026,1960/61,Fase única,,,,,Club Colonial,Stade Spiritain,1,1,,,,,,,RSSSF,rsssf:martinpre61:1163,,
-1960-61-0027,1960/61,Fase única,,,,,US Robert,Golden Star (Martinica),1,0,,,,,,,RSSSF,rsssf:martinpre61:1164,,
-1960-61-0028,1960/61,Fase única,,,,,Renouveau,Good Luck,1,1,,,,,,,RSSSF,rsssf:martinpre61:1165,,
-1960-61-0029,1960/61,Fase única,,,,,Good Luck,Stade Spiritain,2,0,,,,,,,RSSSF,rsssf:martinpre61:1166,,
-1960-61-0030,1960/61,Fase única,,,,,Excelsior (Martinica),Golden Star (Martinica),2,0,,,,,,,RSSSF,rsssf:martinpre61:1167,,
-1960-61-0031,1960/61,Fase única,,,,,Good Luck,Stade Spiritain,2,2,,,,,,,RSSSF,rsssf:martinpre61:1168,,
-1970-71-0001,1970/71,Fase final,,,,,CS Vauclinois,Aiglon du Lamentin,2,1,,,,,,,RSSSF,rsssf:martinpre61:1482,,
-1970-71-0002,1970/71,Fase final,,,,,Assaut,Club Colonial,2,1,,,,,,,RSSSF,rsssf:martinpre61:1483,,
-1970-71-0003,1970/71,Fase final,,,,,CS Vauclinois,Assaut,1,0,,,,,,,RSSSF,rsssf:martinpre61:1484,,
-1970-71-0004,1970/71,Fase final,,,,,Club Colonial,Aiglon du Lamentin,3,1,,,,,,,RSSSF,rsssf:martinpre61:1485,,
-1970-71-0005,1970/71,Fase final,,,,,CS Vauclinois,Club Colonial,2,2,,,,,,,RSSSF,rsssf:martinpre61:1486,,
-1970-71-0006,1970/71,Fase final,,,,,Assaut,Aiglon du Lamentin,2,0,,,,,,,RSSSF,rsssf:martinpre61:1487,,
+1960-61-0004,1960/61,Fase única,,,,,Stade Spiritain,Renouveau,,,,,emp,,,,RSSSF,rsssf:martinpre61:1136,,empate sem placar conhecido (a página diz só drw)
+1960-61-0005,1960/61,Fase única,,,,,Stade Spiritain,Assaut,1,1,,,,,,,RSSSF,rsssf:martinpre61:1137,,
+1960-61-0006,1960/61,Fase única,,,,,Stade Spiritain,Good Luck,0,0,,,,,,,RSSSF,rsssf:martinpre61:1138,,
+1960-61-0007,1960/61,Fase única,,,,,Good Luck,Excelsior (Martinica),3,2,,,,,,,RSSSF,rsssf:martinpre61:1139,,
+1960-61-0008,1960/61,Fase única,,,,,Good Luck,Aiglon du Lamentin,2,1,,,,,,,RSSSF,rsssf:martinpre61:1140,,
+1960-61-0009,1960/61,Fase única,,,,,Good Luck,Assaut,3,2,,,,,,,RSSSF,rsssf:martinpre61:1141,,
+1960-61-0010,1960/61,Fase única,,,,,Good Luck,Renouveau,3,2,,,,,,,RSSSF,rsssf:martinpre61:1142,,
+1960-61-0011,1960/61,Fase única,,,,,Good Luck,La Gauloise de Trinité,,,,,emp,,,,RSSSF,rsssf:martinpre61:1143,,empate sem placar conhecido (a página diz só drw)
+1960-61-0012,1960/61,Fase única,,,,,Good Luck,Golden Star (Martinica),1,1,,,,,,,RSSSF,rsssf:martinpre61:1144,,
+1960-61-0013,1960/61,Fase única,,,,,Good Luck,Stade Spiritain,,,,,emp,,,,RSSSF,rsssf:martinpre61:1145,,empate sem placar conhecido (a página diz só drw)
+1960-61-0014,1960/61,Fase única,,,,,US Robert,Good Luck,2,0,,,,,,,RSSSF,rsssf:martinpre61:1146,,
+1960-61-0015,1960/61,Fase única,,,,,Club Colonial,Good Luck,2,1,,,,,,,RSSSF,rsssf:martinpre61:1147,,
+1960-61-0016,1960/61,Fase única,,,,,Golden Star (Martinica),Stade Spiritain,1,0,,,,,,,RSSSF,rsssf:martinpre61:1148,,
+1960-61-0017,1960/61,Fase única,,,,,Golden Star (Martinica),La Gauloise de Trinité,4,0,,,,,,,RSSSF,rsssf:martinpre61:1149,,
+1960-61-0018,1960/61,Fase única,,,,,Golden Star (Martinica),Assaut,4,2,,,,,,,RSSSF,rsssf:martinpre61:1150,,
+1960-61-0019,1960/61,Fase única,,,,,Golden Star (Martinica),Excelsior (Martinica),1,0,,,,,,,RSSSF,rsssf:martinpre61:1151,,
+1960-61-0020,1960/61,Fase única,,,,,Golden Star (Martinica),Club Colonial,2,2,,,,,,,RSSSF,rsssf:martinpre61:1152,,
+1960-61-0021,1960/61,Fase única,,,,,Golden Star (Martinica),Aiglon du Lamentin,2,2,,,,,,,RSSSF,rsssf:martinpre61:1153,,
+1960-61-0022,1960/61,Fase única,,,,,Aiglon du Lamentin,Renouveau,3,1,,,,,,,RSSSF,rsssf:martinpre61:1154,,
+1960-61-0023,1960/61,Fase única,,,,,Aiglon du Lamentin,La Gauloise de Trinité,2,1,,,,,,,RSSSF,rsssf:martinpre61:1155,,
+1960-61-0024,1960/61,Fase única,,,,,Aiglon du Lamentin,US Robert,3,0,,,,,,,RSSSF,rsssf:martinpre61:1156,,
+1960-61-0025,1960/61,Fase única,,,,,Aiglon du Lamentin,Assaut,2,1,,,,,,,RSSSF,rsssf:martinpre61:1157,,
+1960-61-0026,1960/61,Fase única,,,,,Aiglon du Lamentin,Excelsior (Martinica),,,,,emp,,,,RSSSF,rsssf:martinpre61:1158,,empate sem placar conhecido (a página diz só drw)
+1960-61-0027,1960/61,Fase única,,,,,Aiglon du Lamentin,Club Colonial,,,,,emp,,,,RSSSF,rsssf:martinpre61:1159,,empate sem placar conhecido (a página diz só drw)
+1960-61-0028,1960/61,Fase única,,,,,Stade Spiritain,Aiglon du Lamentin,1,0,,,,,,,RSSSF,rsssf:martinpre61:1160,,
+1960-61-0029,1960/61,Fase única,,,,,Stade Spiritain,La Gauloise de Trinité,0,0,,,,,,,RSSSF,rsssf:martinpre61:1161,,
+1960-61-0030,1960/61,Fase única,,,,,Golden Star (Martinica),Good Luck,1,0,,,,,,,RSSSF,rsssf:martinpre61:1162,,
+1960-61-0031,1960/61,Fase única,,,,,Club Colonial,Stade Spiritain,1,1,,,,,,,RSSSF,rsssf:martinpre61:1163,,
+1960-61-0032,1960/61,Fase única,,,,,US Robert,Golden Star (Martinica),1,0,,,,,,,RSSSF,rsssf:martinpre61:1164,,
+1960-61-0033,1960/61,Fase única,,,,,Renouveau,Good Luck,1,1,,,,,,,RSSSF,rsssf:martinpre61:1165,,
+1960-61-0034,1960/61,Fase única,,,,,Good Luck,Stade Spiritain,2,0,,,,,,,RSSSF,rsssf:martinpre61:1166,,
+1960-61-0035,1960/61,Fase única,,,,,Excelsior (Martinica),Golden Star (Martinica),2,0,,,,,,,RSSSF,rsssf:martinpre61:1167,,
+1960-61-0036,1960/61,Fase única,,,,,Good Luck,Stade Spiritain,2,2,,,,,,,RSSSF,rsssf:martinpre61:1168,,
+1970-71-0001,1970/71,Fase final,,,,,CS Vauclinois,Aiglon du Lamentin,2,1,,,,,,,RSSSF,rsssf:martinpre61:1482,,data entre 16/05/1971 e 23/05/1971 (a página dá só o intervalo)
+1970-71-0002,1970/71,Fase final,,,,,Assaut,Club Colonial,2,1,,,,,,,RSSSF,rsssf:martinpre61:1483,,data entre 16/05/1971 e 23/05/1971 (a página dá só o intervalo)
+1970-71-0003,1970/71,Fase final,,,,,CS Vauclinois,Assaut,1,0,,,,,,,RSSSF,rsssf:martinpre61:1484,,data entre 16/05/1971 e 23/05/1971 (a página dá só o intervalo)
+1970-71-0004,1970/71,Fase final,,,,,Club Colonial,Aiglon du Lamentin,3,1,,,,,,,RSSSF,rsssf:martinpre61:1485,,data entre 16/05/1971 e 23/05/1971 (a página dá só o intervalo)
+1970-71-0005,1970/71,Fase final,,,,,CS Vauclinois,Club Colonial,2,2,,,,,,,RSSSF,rsssf:martinpre61:1486,,data entre 16/05/1971 e 23/05/1971 (a página dá só o intervalo)
+1970-71-0006,1970/71,Fase final,,,,,Assaut,Aiglon du Lamentin,2,0,,,,,,,RSSSF,rsssf:martinpre61:1487,,data entre 16/05/1971 e 23/05/1971 (a página dá só o intervalo)
 1976-77-0001,1976/77,Final,,,,,Renaissance (Martinica),RC Rivière-Pilote,2,0,,,,,,,RSSSF,rsssf:martinpre61:1651,,ida e volta numa linha só
 1976-77-0002,1976/77,Final,,,,,RC Rivière-Pilote,Renaissance (Martinica),0,0,,,,,,,RSSSF,rsssf:martinpre61:1651,,ida e volta numa linha só; mando da volta presumido
 1977-78-0001,1977/78,Final,,,,,Renaissance (Martinica),Golden Star (Martinica),1,0,,,,,,,RSSSF,rsssf:martinpre61:1688,,ida e volta numa linha só
@@ -632,156 +638,157 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-01-0006,2000/01,Fase única,,1,,,Santana (Martinica),RC Rivière-Pilote,1,0,,,,,,,RSSSF,rsssf:martin01:40,,
 2000-01-0007,2000/01,Fase única,,2,,,Aiglon du Lamentin,Santana (Martinica),0,1,,,,,,,RSSSF,rsssf:martin01:43,,
 2000-01-0008,2000/01,Fase única,,2,,,Rapid Club Lorrain,New Club (Martinica),2,1,,,,,,,RSSSF,rsssf:martin01:44,,
-2000-01-0009,2000/01,Fase única,,2,,,RC Saint-Joseph,Golden Star (Martinica),,,,,wo,,,,RSSSF,rsssf:martin01:46,,vitória do Golden Star (Martinica) sem placar conhecido (a página diz só quem venceu)
-2000-01-0010,2000/01,Fase única,,2,,,CS Case-Pilote,Samaritaine,2,1,,,,,,,RSSSF,rsssf:martin01:47,,
-2000-01-0011,2000/01,Fase única,,2,,,US Marinoise,Club Franciscain,1,3,,,,,,,RSSSF,rsssf:martin01:48,,
-2000-01-0012,2000/01,Fase única,,2,,,US Robert,RC Arlésien,5,1,,,,,,,RSSSF,rsssf:martin01:49,,
-2000-01-0013,2000/01,Fase única,,3,,,Club Franciscain,RC Saint-Joseph,1,2,,,,,,,RSSSF,rsssf:martin01:52,,
-2000-01-0014,2000/01,Fase única,,3,,,New Club (Martinica),Samaritaine,4,0,,,,,,,RSSSF,rsssf:martin01:53,,
-2000-01-0015,2000/01,Fase única,,3,,,RC Arlésien,US Marinoise,1,2,,,,,,,RSSSF,rsssf:martin01:54,,
-2000-01-0016,2000/01,Fase única,,3,,,Assaut,Aiglon du Lamentin,4,0,,,,,,,RSSSF,rsssf:martin01:55,,
-2000-01-0017,2000/01,Fase única,,3,,,Golden Star (Martinica),CS Case-Pilote,2,0,,,,,,,RSSSF,rsssf:martin01:56,,
-2000-01-0018,2000/01,Fase única,,3,,,Santana (Martinica),US Robert,0,0,,,,,,,RSSSF,rsssf:martin01:58,,
-2000-01-0019,2000/01,Fase única,,4,,,Aiglon du Lamentin,Rapid Club Lorrain,4,3,,,,,,,RSSSF,rsssf:martin01:61,,
-2000-01-0020,2000/01,Fase única,,4,,,RC Rivière-Pilote,New Club (Martinica),3,1,,,,,,,RSSSF,rsssf:martin01:62,,
-2000-01-0021,2000/01,Fase única,,4,,,RC Saint-Joseph,RC Arlésien,1,4,,,,,,,RSSSF,rsssf:martin01:63,,
-2000-01-0022,2000/01,Fase única,,4,,,Samaritaine,Golden Star (Martinica),2,2,,,,,,,RSSSF,rsssf:martin01:64,,
-2000-01-0023,2000/01,Fase única,,4,,,CS Case-Pilote,Club Franciscain,1,2,,,,,,,RSSSF,rsssf:martin01:65,,
-2000-01-0024,2000/01,Fase única,,4,,,US Marinoise,Santana (Martinica),1,1,,,,,,,RSSSF,rsssf:martin01:66,,
-2000-01-0025,2000/01,Fase única,,4,,,US Robert,Assaut,2,0,,,,,,,RSSSF,rsssf:martin01:67,,
-2000-01-0026,2000/01,Fase única,,6,,,Aiglon du Lamentin,New Club (Martinica),1,1,,,,,,,RSSSF,rsssf:martin01:79,,
-2000-01-0027,2000/01,Fase única,,6,,,RC Saint-Joseph,Assaut,0,0,,,,,,,RSSSF,rsssf:martin01:80,,
-2000-01-0028,2000/01,Fase única,,6,,,Samaritaine,RC Arlésien,0,2,,,,,,,RSSSF,rsssf:martin01:81,,
-2000-01-0029,2000/01,Fase única,,6,,,US Marinoise,Rapid Club Lorrain,4,2,,,,,,,RSSSF,rsssf:martin01:82,,
-2000-01-0030,2000/01,Fase única,,6,,,Golden Star (Martinica),Club Franciscain,2,4,,,,,,,RSSSF,rsssf:martin01:83,,
-2000-01-0031,2000/01,Fase única,,7,,,Aiglon du Lamentin,US Robert,1,0,,,,,,,RSSSF,rsssf:martin01:88,,
-2000-01-0032,2000/01,Fase única,,7,,,Assaut,CS Case-Pilote,1,1,,,,,,,RSSSF,rsssf:martin01:90,,
-2000-01-0033,2000/01,Fase única,,7,,,New Club (Martinica),Club Franciscain,0,1,,,,,,,RSSSF,rsssf:martin01:91,,
-2000-01-0034,2000/01,Fase única,,7,,,Rapid Club Lorrain,RC Saint-Joseph,1,1,,,,,,,RSSSF,rsssf:martin01:92,,
-2000-01-0035,2000/01,Fase única,,7,,,RC Rivière-Pilote,US Marinoise,2,1,,,,,,,RSSSF,rsssf:martin01:93,,
-2000-01-0036,2000/01,Fase única,,7,,,Santana (Martinica),Samaritaine,0,2,,,,,,,RSSSF,rsssf:martin01:94,,
-2000-01-0037,2000/01,Fase única,,8,,,Club Franciscain,RC Arlésien,2,1,,,,,,,RSSSF,rsssf:martin01:97,,
-2000-01-0038,2000/01,Fase única,,8,,,Golden Star (Martinica),Santana (Martinica),1,0,,,,,,,RSSSF,rsssf:martin01:98,,
-2000-01-0039,2000/01,Fase única,,8,,,Samaritaine,Assaut,0,1,,,,,,,RSSSF,rsssf:martin01:100,,
-2000-01-0040,2000/01,Fase única,,8,,,CS Case-Pilote,Rapid Club Lorrain,2,1,,,,,,,RSSSF,rsssf:martin01:101,,
-2000-01-0041,2000/01,Fase única,,8,,,US Marinoise,Aiglon du Lamentin,3,2,,,,,,,RSSSF,rsssf:martin01:102,,
-2000-01-0042,2000/01,Fase única,,8,,,US Robert,New Club (Martinica),0,0,,,,,,,RSSSF,rsssf:martin01:103,,
-2000-01-0043,2000/01,Fase única,,9,,,Aiglon du Lamentin,RC Saint-Joseph,0,3,,,,,,,RSSSF,rsssf:martin01:106,,
-2000-01-0044,2000/01,Fase única,,9,,,Assaut,Golden Star (Martinica),2,4,,,,,,,RSSSF,rsssf:martin01:107,,
-2000-01-0045,2000/01,Fase única,,9,,,New Club (Martinica),RC Arlésien,4,1,,,,,,,RSSSF,rsssf:martin01:108,,
-2000-01-0046,2000/01,Fase única,,9,,,Rapid Club Lorrain,Samaritaine,1,1,,,,,,,RSSSF,rsssf:martin01:109,,
-2000-01-0047,2000/01,Fase única,,9,,,RC Rivière-Pilote,CS Case-Pilote,1,2,,,,,,,RSSSF,rsssf:martin01:110,,
-2000-01-0048,2000/01,Fase única,,9,,,Santana (Martinica),Club Franciscain,1,3,,,,,,,RSSSF,rsssf:martin01:111,,
-2000-01-0049,2000/01,Fase única,,9,,,US Robert,US Marinoise,1,1,,,,,,,RSSSF,rsssf:martin01:112,,
-2000-01-0050,2000/01,Fase única,,10,,,RC Arlésien,Santana (Martinica),4,4,,,,,,,RSSSF,rsssf:martin01:115,,
-2000-01-0051,2000/01,Fase única,,10,,,Club Franciscain,Assaut,2,0,,,,,,,RSSSF,rsssf:martin01:116,,
-2000-01-0052,2000/01,Fase única,,10,,,Golden Star (Martinica),Rapid Club Lorrain,2,1,,,,,,,RSSSF,rsssf:martin01:117,,
-2000-01-0053,2000/01,Fase única,,10,,,RC Saint-Joseph,US Robert,1,2,,,,,,,RSSSF,rsssf:martin01:118,,
-2000-01-0054,2000/01,Fase única,,10,,,Samaritaine,RC Rivière-Pilote,0,0,,,,,,,RSSSF,rsssf:martin01:119,,
-2000-01-0055,2000/01,Fase única,,10,,,CS Case-Pilote,Aiglon du Lamentin,0,2,,,,,,,RSSSF,rsssf:martin01:120,,
-2000-01-0056,2000/01,Fase única,,10,,,US Marinoise,New Club (Martinica),2,2,,,,,,,RSSSF,rsssf:martin01:121,,
-2000-01-0057,2000/01,Fase única,,11,,,Aiglon du Lamentin,Samaritaine,1,1,,,,,,,RSSSF,rsssf:martin01:124,,
-2000-01-0058,2000/01,Fase única,,11,,,Assaut,RC Arlésien,2,1,,,,,,,RSSSF,rsssf:martin01:125,,
-2000-01-0059,2000/01,Fase única,,11,,,New Club (Martinica),Santana (Martinica),2,1,,,,,,,RSSSF,rsssf:martin01:126,,
-2000-01-0060,2000/01,Fase única,,11,,,Rapid Club Lorrain,Club Franciscain,0,0,,,,,,,RSSSF,rsssf:martin01:127,,
-2000-01-0061,2000/01,Fase única,,11,,,RC Rivière-Pilote,Golden Star (Martinica),1,0,,,,,,,RSSSF,rsssf:martin01:128,,
-2000-01-0062,2000/01,Fase única,,11,,,US Marinoise,RC Saint-Joseph,0,1,,,,,,,RSSSF,rsssf:martin01:129,,
-2000-01-0063,2000/01,Fase única,,11,,,US Robert,CS Case-Pilote,1,1,,,,,,,RSSSF,rsssf:martin01:130,,
-2000-01-0064,2000/01,Fase única,,12,,,RC Arlésien,Rapid Club Lorrain,3,1,,,,,,,RSSSF,rsssf:martin01:133,,
-2000-01-0065,2000/01,Fase única,,12,,,Club Franciscain,RC Rivière-Pilote,4,1,,,,,,,RSSSF,rsssf:martin01:134,,
-2000-01-0066,2000/01,Fase única,,12,,,Golden Star (Martinica),Aiglon du Lamentin,3,3,,,,,,,RSSSF,rsssf:martin01:135,,
-2000-01-0067,2000/01,Fase única,,12,,,New Club (Martinica),RC Saint-Joseph,2,0,,,,,,,RSSSF,rsssf:martin01:136,,
-2000-01-0068,2000/01,Fase única,,12,,,Samaritaine,US Robert,1,0,,,,,,,RSSSF,rsssf:martin01:137,,
-2000-01-0069,2000/01,Fase única,,12,,,Santana (Martinica),Assaut,0,0,,,,,,,RSSSF,rsssf:martin01:138,,
-2000-01-0070,2000/01,Fase única,,12,,,CS Case-Pilote,US Marinoise,3,1,,,,,,,RSSSF,rsssf:martin01:139,,
-2000-01-0071,2000/01,Fase única,,13,,,Aiglon du Lamentin,Club Franciscain,1,4,,,,,,,RSSSF,rsssf:martin01:142,,
-2000-01-0072,2000/01,Fase única,,13,,,Rapid Club Lorrain,Santana (Martinica),4,1,,,,,,,RSSSF,rsssf:martin01:143,,
-2000-01-0073,2000/01,Fase única,,13,,,RC Rivière-Pilote,RC Arlésien,4,1,,,,,,,RSSSF,rsssf:martin01:144,,
-2000-01-0074,2000/01,Fase única,,13,,,RC Saint-Joseph,CS Case-Pilote,1,1,,,,,,,RSSSF,rsssf:martin01:145,,
-2000-01-0075,2000/01,Fase única,,13,,,US Robert,Golden Star (Martinica),0,0,,,,,,,RSSSF,rsssf:martin01:146,,
-2000-01-0076,2000/01,Fase única,,14,,,Aiglon du Lamentin,RC Arlésien,1,2,,,,,,,RSSSF,rsssf:martin01:151,,
-2000-01-0077,2000/01,Fase única,,14,,,Rapid Club Lorrain,Assaut,1,1,,,,,,,RSSSF,rsssf:martin01:152,,
-2000-01-0078,2000/01,Fase única,,14,,,RC Saint-Joseph,Samaritaine,0,0,,,,,,,RSSSF,rsssf:martin01:153,,
-2000-01-0079,2000/01,Fase única,,14,,,CS Case-Pilote,New Club (Martinica),4,2,,,,,,,RSSSF,rsssf:martin01:154,,
-2000-01-0080,2000/01,Fase única,,14,,,US Marinoise,Golden Star (Martinica),3,2,,,,,,,RSSSF,rsssf:martin01:155,,
-2000-01-0081,2000/01,Fase única,,14,,,US Robert,Club Franciscain,0,2,,,,,,,RSSSF,rsssf:martin01:156,,
-2000-01-0082,2000/01,Fase única,,15,,,RC Arlésien,US Robert,0,1,,,,,,,RSSSF,rsssf:martin01:160,,
-2000-01-0083,2000/01,Fase única,,15,,,Assaut,RC Rivière-Pilote,2,1,,,,,,,RSSSF,rsssf:martin01:161,,
-2000-01-0084,2000/01,Fase única,,15,,,Club Franciscain,US Marinoise,3,1,,,,,,,RSSSF,rsssf:martin01:162,,
-2000-01-0085,2000/01,Fase única,,15,,,Golden Star (Martinica),RC Saint-Joseph,0,0,,,,,,,RSSSF,rsssf:martin01:163,,
-2000-01-0086,2000/01,Fase única,,15,,,New Club (Martinica),Rapid Club Lorrain,1,2,,,,,,,RSSSF,rsssf:martin01:164,,
-2000-01-0087,2000/01,Fase única,,15,,,Samaritaine,CS Case-Pilote,2,1,,,,,,,RSSSF,rsssf:martin01:165,,
-2000-01-0088,2000/01,Fase única,,15,,,Santana (Martinica),Aiglon du Lamentin,0,1,,,,,,,RSSSF,rsssf:martin01:166,,
-2000-01-0089,2000/01,Fase única,,16,,,Aiglon du Lamentin,Assaut,2,1,,,,,,,RSSSF,rsssf:martin01:169,,
-2000-01-0090,2000/01,Fase única,,16,,,RC Rivière-Pilote,Rapid Club Lorrain,1,1,,,,,,,RSSSF,rsssf:martin01:170,,
-2000-01-0091,2000/01,Fase única,,16,,,RC Saint-Joseph,Club Franciscain,1,3,,,,,,,RSSSF,rsssf:martin01:171,,
-2000-01-0092,2000/01,Fase única,,16,,,Samaritaine,New Club (Martinica),1,0,,,,,,,RSSSF,rsssf:martin01:172,,
-2000-01-0093,2000/01,Fase única,,16,,,CS Case-Pilote,Golden Star (Martinica),0,0,,,,,,,RSSSF,rsssf:martin01:173,,
-2000-01-0094,2000/01,Fase única,,16,,,US Marinoise,RC Arlésien,3,2,,,,,,,RSSSF,rsssf:martin01:174,,
-2000-01-0095,2000/01,Fase única,,16,,,US Robert,Santana (Martinica),0,1,,,,,,,RSSSF,rsssf:martin01:175,,
-2000-01-0096,2000/01,Fase única,,17,,,RC Arlésien,RC Saint-Joseph,0,3,,,,,,,RSSSF,rsssf:martin01:178,,
-2000-01-0097,2000/01,Fase única,,17,,,Assaut,US Robert,0,1,,,,,,,RSSSF,rsssf:martin01:179,,
-2000-01-0098,2000/01,Fase única,,17,,,Club Franciscain,CS Case-Pilote,0,0,,,,,,,RSSSF,rsssf:martin01:180,,
-2000-01-0099,2000/01,Fase única,,17,,,Golden Star (Martinica),Samaritaine,2,2,,,,,,,RSSSF,rsssf:martin01:181,,
-2000-01-0100,2000/01,Fase única,,17,,,New Club (Martinica),RC Rivière-Pilote,1,0,,,,,,,RSSSF,rsssf:martin01:182,,
-2000-01-0101,2000/01,Fase única,,17,,,Rapid Club Lorrain,Aiglon du Lamentin,4,1,,,,,,,RSSSF,rsssf:martin01:183,,
-2000-01-0102,2000/01,Fase única,,17,,,Santana (Martinica),US Marinoise,2,0,,,,,,,RSSSF,rsssf:martin01:184,,
-2000-01-0103,2000/01,Fase única,,18,,,Aiglon du Lamentin,RC Rivière-Pilote,1,1,,,,,,,RSSSF,rsssf:martin01:187,,
-2000-01-0104,2000/01,Fase única,,18,,,Golden Star (Martinica),New Club (Martinica),1,4,,,,,,,RSSSF,rsssf:martin01:188,,
-2000-01-0105,2000/01,Fase única,,18,,,RC Saint-Joseph,Santana (Martinica),0,0,,,,,,,RSSSF,rsssf:martin01:189,,
-2000-01-0106,2000/01,Fase única,,18,,,Samaritaine,Club Franciscain,1,2,,,,,,,RSSSF,rsssf:martin01:190,,
-2000-01-0107,2000/01,Fase única,,18,,,CS Case-Pilote,RC Arlésien,5,0,,,,,,,RSSSF,rsssf:martin01:191,,
-2000-01-0108,2000/01,Fase única,,18,,,US Marinoise,Assaut,1,1,,,,,,,RSSSF,rsssf:martin01:192,,
-2000-01-0109,2000/01,Fase única,,18,,,US Robert,Rapid Club Lorrain,1,3,,,,,,,RSSSF,rsssf:martin01:193,,
-2000-01-0110,2000/01,Fase única,,19,,,RC Arlésien,Samaritaine,0,1,,,,,,,RSSSF,rsssf:martin01:196,,
-2000-01-0111,2000/01,Fase única,,19,,,Assaut,RC Saint-Joseph,0,2,,,,,,,RSSSF,rsssf:martin01:197,,
-2000-01-0112,2000/01,Fase única,,19,,,Club Franciscain,Golden Star (Martinica),2,1,,,,,,,RSSSF,rsssf:martin01:198,,
-2000-01-0113,2000/01,Fase única,,19,,,New Club (Martinica),Aiglon du Lamentin,2,1,,,,,,,RSSSF,rsssf:martin01:199,,
-2000-01-0114,2000/01,Fase única,,19,,,Rapid Club Lorrain,US Marinoise,1,1,,,,,,,RSSSF,rsssf:martin01:200,,
-2000-01-0115,2000/01,Fase única,,19,,,RC Rivière-Pilote,US Robert,1,0,,,,,,,RSSSF,rsssf:martin01:201,,
-2000-01-0116,2000/01,Fase única,,19,,,Santana (Martinica),CS Case-Pilote,2,3,,,,,,,RSSSF,rsssf:martin01:202,,
-2000-01-0117,2000/01,Fase única,,20,,,Aiglon du Lamentin,US Marinoise,4,0,,,,,,,RSSSF,rsssf:martin01:205,,
-2000-01-0118,2000/01,Fase única,,20,,,RC Arlésien,Club Franciscain,1,2,,,,,,,RSSSF,rsssf:martin01:206,,
-2000-01-0119,2000/01,Fase única,,20,,,Assaut,Samaritaine,1,1,,,,,,,RSSSF,rsssf:martin01:207,,
-2000-01-0120,2000/01,Fase única,,20,,,New Club (Martinica),US Robert,4,1,,,,,,,RSSSF,rsssf:martin01:208,,
-2000-01-0121,2000/01,Fase única,,20,,,Rapid Club Lorrain,CS Case-Pilote,1,3,,,,,,,RSSSF,rsssf:martin01:209,,
-2000-01-0122,2000/01,Fase única,,20,,,RC Rivière-Pilote,RC Saint-Joseph,0,0,,,,,,,RSSSF,rsssf:martin01:210,,
-2000-01-0123,2000/01,Fase única,,20,,,Santana (Martinica),Golden Star (Martinica),1,2,,,,,,,RSSSF,rsssf:martin01:211,,
-2000-01-0124,2000/01,Fase única,,21,,,Club Franciscain,New Club (Martinica),1,0,,,,,,,RSSSF,rsssf:martin01:214,,
-2000-01-0125,2000/01,Fase única,,21,,,Golden Star (Martinica),RC Arlésien,2,1,,,,,,,RSSSF,rsssf:martin01:215,,
-2000-01-0126,2000/01,Fase única,,21,,,RC Saint-Joseph,Rapid Club Lorrain,1,1,,,,,,,RSSSF,rsssf:martin01:216,,
-2000-01-0127,2000/01,Fase única,,21,,,Samaritaine,Santana (Martinica),2,0,,,,,,,RSSSF,rsssf:martin01:217,,
-2000-01-0128,2000/01,Fase única,,21,,,CS Case-Pilote,Assaut,1,0,,,,,,,RSSSF,rsssf:martin01:218,,
-2000-01-0129,2000/01,Fase única,,21,,,US Marinoise,RC Rivière-Pilote,5,1,,,,,,,RSSSF,rsssf:martin01:219,,
-2000-01-0130,2000/01,Fase única,,21,,,US Robert,Aiglon du Lamentin,1,1,,,,,,,RSSSF,rsssf:martin01:220,,
-2000-01-0131,2000/01,Fase única,,23,,,Aiglon du Lamentin,CS Case-Pilote,0,0,,,,,,,RSSSF,rsssf:martin01:226,,
-2000-01-0132,2000/01,Fase única,,23,,,Assaut,Club Franciscain,1,1,,,,,,,RSSSF,rsssf:martin01:227,,
-2000-01-0133,2000/01,Fase única,,23,,,New Club (Martinica),US Marinoise,3,1,,,,,,,RSSSF,rsssf:martin01:228,,
-2000-01-0134,2000/01,Fase única,,23,,,Rapid Club Lorrain,Golden Star (Martinica),3,1,,,,,,,RSSSF,rsssf:martin01:229,,
-2000-01-0135,2000/01,Fase única,,23,,,RC Rivière-Pilote,Samaritaine,1,1,,,,,,,RSSSF,rsssf:martin01:230,,
-2000-01-0136,2000/01,Fase única,,23,,,Santana (Martinica),RC Arlésien,0,0,,,,,,,RSSSF,rsssf:martin01:231,,
-2000-01-0137,2000/01,Fase única,,23,,,US Robert,RC Saint-Joseph,1,0,,,,,,,RSSSF,rsssf:martin01:232,,
-2000-01-0138,2000/01,Fase única,,24,,,RC Arlésien,Assaut,0,3,,,,,,,RSSSF,rsssf:martin01:235,,
-2000-01-0139,2000/01,Fase única,,24,,,Club Franciscain,Rapid Club Lorrain,3,3,,,,,,,RSSSF,rsssf:martin01:236,,
-2000-01-0140,2000/01,Fase única,,24,,,Golden Star (Martinica),RC Rivière-Pilote,3,2,,,,,,,RSSSF,rsssf:martin01:237,,
-2000-01-0141,2000/01,Fase única,,24,,,RC Saint-Joseph,US Marinoise,1,1,,,,,,,RSSSF,rsssf:martin01:238,,
-2000-01-0142,2000/01,Fase única,,24,,,Samaritaine,Aiglon du Lamentin,0,0,,,,,,,RSSSF,rsssf:martin01:239,,
-2000-01-0143,2000/01,Fase única,,24,,,Santana (Martinica),New Club (Martinica),2,2,,,,,,,RSSSF,rsssf:martin01:240,,
-2000-01-0144,2000/01,Fase única,,24,,,CS Case-Pilote,US Robert,1,0,,,,,,,RSSSF,rsssf:martin01:241,,
-2000-01-0145,2000/01,Fase única,,25,,,Aiglon du Lamentin,Golden Star (Martinica),3,2,,,,,,,RSSSF,rsssf:martin01:244,,
-2000-01-0146,2000/01,Fase única,,25,,,Assaut,Santana (Martinica),1,1,,,,,,,RSSSF,rsssf:martin01:245,,
-2000-01-0147,2000/01,Fase única,,25,,,Rapid Club Lorrain,RC Arlésien,1,0,,,,,,,RSSSF,rsssf:martin01:246,,
-2000-01-0148,2000/01,Fase única,,25,,,RC Rivière-Pilote,Club Franciscain,3,1,,,,,,,RSSSF,rsssf:martin01:247,,
-2000-01-0149,2000/01,Fase única,,25,,,RC Saint-Joseph,New Club (Martinica),1,1,,,,,,,RSSSF,rsssf:martin01:248,,
-2000-01-0150,2000/01,Fase única,,25,,,US Marinoise,CS Case-Pilote,5,6,,,,,,,RSSSF,rsssf:martin01:249,,
-2000-01-0151,2000/01,Fase única,,25,,,US Robert,Samaritaine,1,3,,,,,,,RSSSF,rsssf:martin01:250,,
-2000-01-0152,2000/01,Fase única,,26,,,Club Franciscain,Aiglon du Lamentin,8,1,,,,,,,RSSSF,rsssf:martin01:253,,
-2000-01-0153,2000/01,Fase única,,26,,,Santana (Martinica),Rapid Club Lorrain,2,1,,,,,,,RSSSF,rsssf:martin01:254,,
-2000-01-0154,2000/01,Fase única,,26,,,Golden Star (Martinica),US Robert,0,2,,,,,,,RSSSF,rsssf:martin01:255,,
-2000-01-0155,2000/01,Fase única,,26,,,New Club (Martinica),Assaut,0,0,,,,,,,RSSSF,rsssf:martin01:256,,
-2000-01-0156,2000/01,Fase única,,26,,,Samaritaine,US Marinoise,2,2,,,,,,,RSSSF,rsssf:martin01:257,,
-2000-01-0157,2000/01,Fase única,,26,,,CS Case-Pilote,RC Saint-Joseph,1,1,,,,,,,RSSSF,rsssf:martin01:258,,
-2000-01-0158,2000/01,Fase única,,26,,,RC Arlésien,RC Rivière-Pilote,2,3,,,,,,,RSSSF,rsssf:martin01:259,,
+2000-01-0009,2000/01,Fase única,,2,,,RC Rivière-Pilote,Assaut,,,,,emp,,,,RSSSF,rsssf:martin01:45,,empate sem placar conhecido (a página diz só drw)
+2000-01-0010,2000/01,Fase única,,2,,,RC Saint-Joseph,Golden Star (Martinica),,,,,wo,,,,RSSSF,rsssf:martin01:46,,vitória do Golden Star (Martinica) sem placar conhecido (a página diz só quem venceu)
+2000-01-0011,2000/01,Fase única,,2,,,CS Case-Pilote,Samaritaine,2,1,,,,,,,RSSSF,rsssf:martin01:47,,
+2000-01-0012,2000/01,Fase única,,2,,,US Marinoise,Club Franciscain,1,3,,,,,,,RSSSF,rsssf:martin01:48,,
+2000-01-0013,2000/01,Fase única,,2,,,US Robert,RC Arlésien,5,1,,,,,,,RSSSF,rsssf:martin01:49,,
+2000-01-0014,2000/01,Fase única,,3,,,Club Franciscain,RC Saint-Joseph,1,2,,,,,,,RSSSF,rsssf:martin01:52,,
+2000-01-0015,2000/01,Fase única,,3,,,New Club (Martinica),Samaritaine,4,0,,,,,,,RSSSF,rsssf:martin01:53,,
+2000-01-0016,2000/01,Fase única,,3,,,RC Arlésien,US Marinoise,1,2,,,,,,,RSSSF,rsssf:martin01:54,,
+2000-01-0017,2000/01,Fase única,,3,,,Assaut,Aiglon du Lamentin,4,0,,,,,,,RSSSF,rsssf:martin01:55,,
+2000-01-0018,2000/01,Fase única,,3,,,Golden Star (Martinica),CS Case-Pilote,2,0,,,,,,,RSSSF,rsssf:martin01:56,,
+2000-01-0019,2000/01,Fase única,,3,,,Santana (Martinica),US Robert,0,0,,,,,,,RSSSF,rsssf:martin01:58,,
+2000-01-0020,2000/01,Fase única,,4,,,Aiglon du Lamentin,Rapid Club Lorrain,4,3,,,,,,,RSSSF,rsssf:martin01:61,,
+2000-01-0021,2000/01,Fase única,,4,,,RC Rivière-Pilote,New Club (Martinica),3,1,,,,,,,RSSSF,rsssf:martin01:62,,
+2000-01-0022,2000/01,Fase única,,4,,,RC Saint-Joseph,RC Arlésien,1,4,,,,,,,RSSSF,rsssf:martin01:63,,
+2000-01-0023,2000/01,Fase única,,4,,,Samaritaine,Golden Star (Martinica),2,2,,,,,,,RSSSF,rsssf:martin01:64,,
+2000-01-0024,2000/01,Fase única,,4,,,CS Case-Pilote,Club Franciscain,1,2,,,,,,,RSSSF,rsssf:martin01:65,,
+2000-01-0025,2000/01,Fase única,,4,,,US Marinoise,Santana (Martinica),1,1,,,,,,,RSSSF,rsssf:martin01:66,,
+2000-01-0026,2000/01,Fase única,,4,,,US Robert,Assaut,2,0,,,,,,,RSSSF,rsssf:martin01:67,,
+2000-01-0027,2000/01,Fase única,,6,,,Aiglon du Lamentin,New Club (Martinica),1,1,,,,,,,RSSSF,rsssf:martin01:79,,
+2000-01-0028,2000/01,Fase única,,6,,,RC Saint-Joseph,Assaut,0,0,,,,,,,RSSSF,rsssf:martin01:80,,
+2000-01-0029,2000/01,Fase única,,6,,,Samaritaine,RC Arlésien,0,2,,,,,,,RSSSF,rsssf:martin01:81,,
+2000-01-0030,2000/01,Fase única,,6,,,US Marinoise,Rapid Club Lorrain,4,2,,,,,,,RSSSF,rsssf:martin01:82,,
+2000-01-0031,2000/01,Fase única,,6,,,Golden Star (Martinica),Club Franciscain,2,4,,,,,,,RSSSF,rsssf:martin01:83,,
+2000-01-0032,2000/01,Fase única,,7,,,Aiglon du Lamentin,US Robert,1,0,,,,,,,RSSSF,rsssf:martin01:88,,
+2000-01-0033,2000/01,Fase única,,7,,,Assaut,CS Case-Pilote,1,1,,,,,,,RSSSF,rsssf:martin01:90,,
+2000-01-0034,2000/01,Fase única,,7,,,New Club (Martinica),Club Franciscain,0,1,,,,,,,RSSSF,rsssf:martin01:91,,
+2000-01-0035,2000/01,Fase única,,7,,,Rapid Club Lorrain,RC Saint-Joseph,1,1,,,,,,,RSSSF,rsssf:martin01:92,,
+2000-01-0036,2000/01,Fase única,,7,,,RC Rivière-Pilote,US Marinoise,2,1,,,,,,,RSSSF,rsssf:martin01:93,,
+2000-01-0037,2000/01,Fase única,,7,,,Santana (Martinica),Samaritaine,0,2,,,,,,,RSSSF,rsssf:martin01:94,,
+2000-01-0038,2000/01,Fase única,,8,,,Club Franciscain,RC Arlésien,2,1,,,,,,,RSSSF,rsssf:martin01:97,,
+2000-01-0039,2000/01,Fase única,,8,,,Golden Star (Martinica),Santana (Martinica),1,0,,,,,,,RSSSF,rsssf:martin01:98,,
+2000-01-0040,2000/01,Fase única,,8,,,Samaritaine,Assaut,0,1,,,,,,,RSSSF,rsssf:martin01:100,,
+2000-01-0041,2000/01,Fase única,,8,,,CS Case-Pilote,Rapid Club Lorrain,2,1,,,,,,,RSSSF,rsssf:martin01:101,,
+2000-01-0042,2000/01,Fase única,,8,,,US Marinoise,Aiglon du Lamentin,3,2,,,,,,,RSSSF,rsssf:martin01:102,,
+2000-01-0043,2000/01,Fase única,,8,,,US Robert,New Club (Martinica),0,0,,,,,,,RSSSF,rsssf:martin01:103,,
+2000-01-0044,2000/01,Fase única,,9,,,Aiglon du Lamentin,RC Saint-Joseph,0,3,,,,,,,RSSSF,rsssf:martin01:106,,
+2000-01-0045,2000/01,Fase única,,9,,,Assaut,Golden Star (Martinica),2,4,,,,,,,RSSSF,rsssf:martin01:107,,
+2000-01-0046,2000/01,Fase única,,9,,,New Club (Martinica),RC Arlésien,4,1,,,,,,,RSSSF,rsssf:martin01:108,,
+2000-01-0047,2000/01,Fase única,,9,,,Rapid Club Lorrain,Samaritaine,1,1,,,,,,,RSSSF,rsssf:martin01:109,,
+2000-01-0048,2000/01,Fase única,,9,,,RC Rivière-Pilote,CS Case-Pilote,1,2,,,,,,,RSSSF,rsssf:martin01:110,,
+2000-01-0049,2000/01,Fase única,,9,,,Santana (Martinica),Club Franciscain,1,3,,,,,,,RSSSF,rsssf:martin01:111,,
+2000-01-0050,2000/01,Fase única,,9,,,US Robert,US Marinoise,1,1,,,,,,,RSSSF,rsssf:martin01:112,,
+2000-01-0051,2000/01,Fase única,,10,,,RC Arlésien,Santana (Martinica),4,4,,,,,,,RSSSF,rsssf:martin01:115,,
+2000-01-0052,2000/01,Fase única,,10,,,Club Franciscain,Assaut,2,0,,,,,,,RSSSF,rsssf:martin01:116,,
+2000-01-0053,2000/01,Fase única,,10,,,Golden Star (Martinica),Rapid Club Lorrain,2,1,,,,,,,RSSSF,rsssf:martin01:117,,
+2000-01-0054,2000/01,Fase única,,10,,,RC Saint-Joseph,US Robert,1,2,,,,,,,RSSSF,rsssf:martin01:118,,
+2000-01-0055,2000/01,Fase única,,10,,,Samaritaine,RC Rivière-Pilote,0,0,,,,,,,RSSSF,rsssf:martin01:119,,
+2000-01-0056,2000/01,Fase única,,10,,,CS Case-Pilote,Aiglon du Lamentin,0,2,,,,,,,RSSSF,rsssf:martin01:120,,
+2000-01-0057,2000/01,Fase única,,10,,,US Marinoise,New Club (Martinica),2,2,,,,,,,RSSSF,rsssf:martin01:121,,
+2000-01-0058,2000/01,Fase única,,11,,,Aiglon du Lamentin,Samaritaine,1,1,,,,,,,RSSSF,rsssf:martin01:124,,
+2000-01-0059,2000/01,Fase única,,11,,,Assaut,RC Arlésien,2,1,,,,,,,RSSSF,rsssf:martin01:125,,
+2000-01-0060,2000/01,Fase única,,11,,,New Club (Martinica),Santana (Martinica),2,1,,,,,,,RSSSF,rsssf:martin01:126,,
+2000-01-0061,2000/01,Fase única,,11,,,Rapid Club Lorrain,Club Franciscain,0,0,,,,,,,RSSSF,rsssf:martin01:127,,
+2000-01-0062,2000/01,Fase única,,11,,,RC Rivière-Pilote,Golden Star (Martinica),1,0,,,,,,,RSSSF,rsssf:martin01:128,,
+2000-01-0063,2000/01,Fase única,,11,,,US Marinoise,RC Saint-Joseph,0,1,,,,,,,RSSSF,rsssf:martin01:129,,
+2000-01-0064,2000/01,Fase única,,11,,,US Robert,CS Case-Pilote,1,1,,,,,,,RSSSF,rsssf:martin01:130,,
+2000-01-0065,2000/01,Fase única,,12,,,RC Arlésien,Rapid Club Lorrain,3,1,,,,,,,RSSSF,rsssf:martin01:133,,
+2000-01-0066,2000/01,Fase única,,12,,,Club Franciscain,RC Rivière-Pilote,4,1,,,,,,,RSSSF,rsssf:martin01:134,,
+2000-01-0067,2000/01,Fase única,,12,,,Golden Star (Martinica),Aiglon du Lamentin,3,3,,,,,,,RSSSF,rsssf:martin01:135,,
+2000-01-0068,2000/01,Fase única,,12,,,New Club (Martinica),RC Saint-Joseph,2,0,,,,,,,RSSSF,rsssf:martin01:136,,
+2000-01-0069,2000/01,Fase única,,12,,,Samaritaine,US Robert,1,0,,,,,,,RSSSF,rsssf:martin01:137,,
+2000-01-0070,2000/01,Fase única,,12,,,Santana (Martinica),Assaut,0,0,,,,,,,RSSSF,rsssf:martin01:138,,
+2000-01-0071,2000/01,Fase única,,12,,,CS Case-Pilote,US Marinoise,3,1,,,,,,,RSSSF,rsssf:martin01:139,,
+2000-01-0072,2000/01,Fase única,,13,,,Aiglon du Lamentin,Club Franciscain,1,4,,,,,,,RSSSF,rsssf:martin01:142,,
+2000-01-0073,2000/01,Fase única,,13,,,Rapid Club Lorrain,Santana (Martinica),4,1,,,,,,,RSSSF,rsssf:martin01:143,,
+2000-01-0074,2000/01,Fase única,,13,,,RC Rivière-Pilote,RC Arlésien,4,1,,,,,,,RSSSF,rsssf:martin01:144,,
+2000-01-0075,2000/01,Fase única,,13,,,RC Saint-Joseph,CS Case-Pilote,1,1,,,,,,,RSSSF,rsssf:martin01:145,,
+2000-01-0076,2000/01,Fase única,,13,,,US Robert,Golden Star (Martinica),0,0,,,,,,,RSSSF,rsssf:martin01:146,,
+2000-01-0077,2000/01,Fase única,,14,,,Aiglon du Lamentin,RC Arlésien,1,2,,,,,,,RSSSF,rsssf:martin01:151,,
+2000-01-0078,2000/01,Fase única,,14,,,Rapid Club Lorrain,Assaut,1,1,,,,,,,RSSSF,rsssf:martin01:152,,
+2000-01-0079,2000/01,Fase única,,14,,,RC Saint-Joseph,Samaritaine,0,0,,,,,,,RSSSF,rsssf:martin01:153,,
+2000-01-0080,2000/01,Fase única,,14,,,CS Case-Pilote,New Club (Martinica),4,2,,,,,,,RSSSF,rsssf:martin01:154,,
+2000-01-0081,2000/01,Fase única,,14,,,US Marinoise,Golden Star (Martinica),3,2,,,,,,,RSSSF,rsssf:martin01:155,,
+2000-01-0082,2000/01,Fase única,,14,,,US Robert,Club Franciscain,0,2,,,,,,,RSSSF,rsssf:martin01:156,,
+2000-01-0083,2000/01,Fase única,,15,,,RC Arlésien,US Robert,0,1,,,,,,,RSSSF,rsssf:martin01:160,,
+2000-01-0084,2000/01,Fase única,,15,,,Assaut,RC Rivière-Pilote,2,1,,,,,,,RSSSF,rsssf:martin01:161,,
+2000-01-0085,2000/01,Fase única,,15,,,Club Franciscain,US Marinoise,3,1,,,,,,,RSSSF,rsssf:martin01:162,,
+2000-01-0086,2000/01,Fase única,,15,,,Golden Star (Martinica),RC Saint-Joseph,0,0,,,,,,,RSSSF,rsssf:martin01:163,,
+2000-01-0087,2000/01,Fase única,,15,,,New Club (Martinica),Rapid Club Lorrain,1,2,,,,,,,RSSSF,rsssf:martin01:164,,
+2000-01-0088,2000/01,Fase única,,15,,,Samaritaine,CS Case-Pilote,2,1,,,,,,,RSSSF,rsssf:martin01:165,,
+2000-01-0089,2000/01,Fase única,,15,,,Santana (Martinica),Aiglon du Lamentin,0,1,,,,,,,RSSSF,rsssf:martin01:166,,
+2000-01-0090,2000/01,Fase única,,16,,,Aiglon du Lamentin,Assaut,2,1,,,,,,,RSSSF,rsssf:martin01:169,,
+2000-01-0091,2000/01,Fase única,,16,,,RC Rivière-Pilote,Rapid Club Lorrain,1,1,,,,,,,RSSSF,rsssf:martin01:170,,
+2000-01-0092,2000/01,Fase única,,16,,,RC Saint-Joseph,Club Franciscain,1,3,,,,,,,RSSSF,rsssf:martin01:171,,
+2000-01-0093,2000/01,Fase única,,16,,,Samaritaine,New Club (Martinica),1,0,,,,,,,RSSSF,rsssf:martin01:172,,
+2000-01-0094,2000/01,Fase única,,16,,,CS Case-Pilote,Golden Star (Martinica),0,0,,,,,,,RSSSF,rsssf:martin01:173,,
+2000-01-0095,2000/01,Fase única,,16,,,US Marinoise,RC Arlésien,3,2,,,,,,,RSSSF,rsssf:martin01:174,,
+2000-01-0096,2000/01,Fase única,,16,,,US Robert,Santana (Martinica),0,1,,,,,,,RSSSF,rsssf:martin01:175,,
+2000-01-0097,2000/01,Fase única,,17,,,RC Arlésien,RC Saint-Joseph,0,3,,,,,,,RSSSF,rsssf:martin01:178,,
+2000-01-0098,2000/01,Fase única,,17,,,Assaut,US Robert,0,1,,,,,,,RSSSF,rsssf:martin01:179,,
+2000-01-0099,2000/01,Fase única,,17,,,Club Franciscain,CS Case-Pilote,0,0,,,,,,,RSSSF,rsssf:martin01:180,,
+2000-01-0100,2000/01,Fase única,,17,,,Golden Star (Martinica),Samaritaine,2,2,,,,,,,RSSSF,rsssf:martin01:181,,
+2000-01-0101,2000/01,Fase única,,17,,,New Club (Martinica),RC Rivière-Pilote,1,0,,,,,,,RSSSF,rsssf:martin01:182,,
+2000-01-0102,2000/01,Fase única,,17,,,Rapid Club Lorrain,Aiglon du Lamentin,4,1,,,,,,,RSSSF,rsssf:martin01:183,,
+2000-01-0103,2000/01,Fase única,,17,,,Santana (Martinica),US Marinoise,2,0,,,,,,,RSSSF,rsssf:martin01:184,,
+2000-01-0104,2000/01,Fase única,,18,,,Aiglon du Lamentin,RC Rivière-Pilote,1,1,,,,,,,RSSSF,rsssf:martin01:187,,
+2000-01-0105,2000/01,Fase única,,18,,,Golden Star (Martinica),New Club (Martinica),1,4,,,,,,,RSSSF,rsssf:martin01:188,,
+2000-01-0106,2000/01,Fase única,,18,,,RC Saint-Joseph,Santana (Martinica),0,0,,,,,,,RSSSF,rsssf:martin01:189,,
+2000-01-0107,2000/01,Fase única,,18,,,Samaritaine,Club Franciscain,1,2,,,,,,,RSSSF,rsssf:martin01:190,,
+2000-01-0108,2000/01,Fase única,,18,,,CS Case-Pilote,RC Arlésien,5,0,,,,,,,RSSSF,rsssf:martin01:191,,
+2000-01-0109,2000/01,Fase única,,18,,,US Marinoise,Assaut,1,1,,,,,,,RSSSF,rsssf:martin01:192,,
+2000-01-0110,2000/01,Fase única,,18,,,US Robert,Rapid Club Lorrain,1,3,,,,,,,RSSSF,rsssf:martin01:193,,
+2000-01-0111,2000/01,Fase única,,19,,,RC Arlésien,Samaritaine,0,1,,,,,,,RSSSF,rsssf:martin01:196,,
+2000-01-0112,2000/01,Fase única,,19,,,Assaut,RC Saint-Joseph,0,2,,,,,,,RSSSF,rsssf:martin01:197,,
+2000-01-0113,2000/01,Fase única,,19,,,Club Franciscain,Golden Star (Martinica),2,1,,,,,,,RSSSF,rsssf:martin01:198,,
+2000-01-0114,2000/01,Fase única,,19,,,New Club (Martinica),Aiglon du Lamentin,2,1,,,,,,,RSSSF,rsssf:martin01:199,,
+2000-01-0115,2000/01,Fase única,,19,,,Rapid Club Lorrain,US Marinoise,1,1,,,,,,,RSSSF,rsssf:martin01:200,,
+2000-01-0116,2000/01,Fase única,,19,,,RC Rivière-Pilote,US Robert,1,0,,,,,,,RSSSF,rsssf:martin01:201,,
+2000-01-0117,2000/01,Fase única,,19,,,Santana (Martinica),CS Case-Pilote,2,3,,,,,,,RSSSF,rsssf:martin01:202,,
+2000-01-0118,2000/01,Fase única,,20,,,Aiglon du Lamentin,US Marinoise,4,0,,,,,,,RSSSF,rsssf:martin01:205,,
+2000-01-0119,2000/01,Fase única,,20,,,RC Arlésien,Club Franciscain,1,2,,,,,,,RSSSF,rsssf:martin01:206,,
+2000-01-0120,2000/01,Fase única,,20,,,Assaut,Samaritaine,1,1,,,,,,,RSSSF,rsssf:martin01:207,,
+2000-01-0121,2000/01,Fase única,,20,,,New Club (Martinica),US Robert,4,1,,,,,,,RSSSF,rsssf:martin01:208,,
+2000-01-0122,2000/01,Fase única,,20,,,Rapid Club Lorrain,CS Case-Pilote,1,3,,,,,,,RSSSF,rsssf:martin01:209,,
+2000-01-0123,2000/01,Fase única,,20,,,RC Rivière-Pilote,RC Saint-Joseph,0,0,,,,,,,RSSSF,rsssf:martin01:210,,
+2000-01-0124,2000/01,Fase única,,20,,,Santana (Martinica),Golden Star (Martinica),1,2,,,,,,,RSSSF,rsssf:martin01:211,,
+2000-01-0125,2000/01,Fase única,,21,,,Club Franciscain,New Club (Martinica),1,0,,,,,,,RSSSF,rsssf:martin01:214,,
+2000-01-0126,2000/01,Fase única,,21,,,Golden Star (Martinica),RC Arlésien,2,1,,,,,,,RSSSF,rsssf:martin01:215,,
+2000-01-0127,2000/01,Fase única,,21,,,RC Saint-Joseph,Rapid Club Lorrain,1,1,,,,,,,RSSSF,rsssf:martin01:216,,
+2000-01-0128,2000/01,Fase única,,21,,,Samaritaine,Santana (Martinica),2,0,,,,,,,RSSSF,rsssf:martin01:217,,
+2000-01-0129,2000/01,Fase única,,21,,,CS Case-Pilote,Assaut,1,0,,,,,,,RSSSF,rsssf:martin01:218,,
+2000-01-0130,2000/01,Fase única,,21,,,US Marinoise,RC Rivière-Pilote,5,1,,,,,,,RSSSF,rsssf:martin01:219,,
+2000-01-0131,2000/01,Fase única,,21,,,US Robert,Aiglon du Lamentin,1,1,,,,,,,RSSSF,rsssf:martin01:220,,
+2000-01-0132,2000/01,Fase única,,23,,,Aiglon du Lamentin,CS Case-Pilote,0,0,,,,,,,RSSSF,rsssf:martin01:226,,
+2000-01-0133,2000/01,Fase única,,23,,,Assaut,Club Franciscain,1,1,,,,,,,RSSSF,rsssf:martin01:227,,
+2000-01-0134,2000/01,Fase única,,23,,,New Club (Martinica),US Marinoise,3,1,,,,,,,RSSSF,rsssf:martin01:228,,
+2000-01-0135,2000/01,Fase única,,23,,,Rapid Club Lorrain,Golden Star (Martinica),3,1,,,,,,,RSSSF,rsssf:martin01:229,,
+2000-01-0136,2000/01,Fase única,,23,,,RC Rivière-Pilote,Samaritaine,1,1,,,,,,,RSSSF,rsssf:martin01:230,,
+2000-01-0137,2000/01,Fase única,,23,,,Santana (Martinica),RC Arlésien,0,0,,,,,,,RSSSF,rsssf:martin01:231,,
+2000-01-0138,2000/01,Fase única,,23,,,US Robert,RC Saint-Joseph,1,0,,,,,,,RSSSF,rsssf:martin01:232,,
+2000-01-0139,2000/01,Fase única,,24,,,RC Arlésien,Assaut,0,3,,,,,,,RSSSF,rsssf:martin01:235,,
+2000-01-0140,2000/01,Fase única,,24,,,Club Franciscain,Rapid Club Lorrain,3,3,,,,,,,RSSSF,rsssf:martin01:236,,
+2000-01-0141,2000/01,Fase única,,24,,,Golden Star (Martinica),RC Rivière-Pilote,3,2,,,,,,,RSSSF,rsssf:martin01:237,,
+2000-01-0142,2000/01,Fase única,,24,,,RC Saint-Joseph,US Marinoise,1,1,,,,,,,RSSSF,rsssf:martin01:238,,
+2000-01-0143,2000/01,Fase única,,24,,,Samaritaine,Aiglon du Lamentin,0,0,,,,,,,RSSSF,rsssf:martin01:239,,
+2000-01-0144,2000/01,Fase única,,24,,,Santana (Martinica),New Club (Martinica),2,2,,,,,,,RSSSF,rsssf:martin01:240,,
+2000-01-0145,2000/01,Fase única,,24,,,CS Case-Pilote,US Robert,1,0,,,,,,,RSSSF,rsssf:martin01:241,,
+2000-01-0146,2000/01,Fase única,,25,,,Aiglon du Lamentin,Golden Star (Martinica),3,2,,,,,,,RSSSF,rsssf:martin01:244,,
+2000-01-0147,2000/01,Fase única,,25,,,Assaut,Santana (Martinica),1,1,,,,,,,RSSSF,rsssf:martin01:245,,
+2000-01-0148,2000/01,Fase única,,25,,,Rapid Club Lorrain,RC Arlésien,1,0,,,,,,,RSSSF,rsssf:martin01:246,,
+2000-01-0149,2000/01,Fase única,,25,,,RC Rivière-Pilote,Club Franciscain,3,1,,,,,,,RSSSF,rsssf:martin01:247,,
+2000-01-0150,2000/01,Fase única,,25,,,RC Saint-Joseph,New Club (Martinica),1,1,,,,,,,RSSSF,rsssf:martin01:248,,
+2000-01-0151,2000/01,Fase única,,25,,,US Marinoise,CS Case-Pilote,5,6,,,,,,,RSSSF,rsssf:martin01:249,,
+2000-01-0152,2000/01,Fase única,,25,,,US Robert,Samaritaine,1,3,,,,,,,RSSSF,rsssf:martin01:250,,
+2000-01-0153,2000/01,Fase única,,26,,,Club Franciscain,Aiglon du Lamentin,8,1,,,,,,,RSSSF,rsssf:martin01:253,,
+2000-01-0154,2000/01,Fase única,,26,,,Santana (Martinica),Rapid Club Lorrain,2,1,,,,,,,RSSSF,rsssf:martin01:254,,
+2000-01-0155,2000/01,Fase única,,26,,,Golden Star (Martinica),US Robert,0,2,,,,,,,RSSSF,rsssf:martin01:255,,
+2000-01-0156,2000/01,Fase única,,26,,,New Club (Martinica),Assaut,0,0,,,,,,,RSSSF,rsssf:martin01:256,,
+2000-01-0157,2000/01,Fase única,,26,,,Samaritaine,US Marinoise,2,2,,,,,,,RSSSF,rsssf:martin01:257,,
+2000-01-0158,2000/01,Fase única,,26,,,CS Case-Pilote,RC Saint-Joseph,1,1,,,,,,,RSSSF,rsssf:martin01:258,,
+2000-01-0159,2000/01,Fase única,,26,,,RC Arlésien,RC Rivière-Pilote,2,3,,,,,,,RSSSF,rsssf:martin01:259,,
 2001-02-0001,2001/02,Fase única,,1,,,Samaritaine,Club Péléen,2,3,,,,,,,RSSSF,rsssf:martin02:37,,
 2001-02-0002,2001/02,Fase única,,1,,,US Ducos,US Robert,1,2,,,,,,,RSSSF,rsssf:martin02:38,,
 2001-02-0003,2001/02,Fase única,,1,,,Assaut,Rapid Club Lorrain,0,1,,,,,,,RSSSF,rsssf:martin02:39,,
@@ -803,13 +810,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-02-0019,2001/02,Fase única,,3,2001-10-06,,Assaut,US Robert,0,1,,,,,,,RSSSF,rsssf:martin02:63,,
 2001-02-0020,2001/02,Fase única,,3,2001-10-06,,Samaritaine,RC Saint-Joseph,1,2,,,,,,,RSSSF,rsssf:martin02:64,,
 2001-02-0021,2001/02,Fase única,,3,2001-10-07,,Rapid Club Lorrain,Golden Star (Martinica),2,2,,,,,,,RSSSF,rsssf:martin02:66,,
-2001-02-0022,2001/02,Fase única,,4,,,Golden Star (Martinica),Samaritaine,3,3,,,,,,,RSSSF,rsssf:martin02:69,,
-2001-02-0023,2001/02,Fase única,,4,,,RC Saint-Joseph,CS Case-Pilote,1,1,,,,,,,RSSSF,rsssf:martin02:70,,
-2001-02-0024,2001/02,Fase única,,4,,,US Robert,Club Franciscain,0,2,,,,,,,RSSSF,rsssf:martin02:71,,
-2001-02-0025,2001/02,Fase única,,4,,,Stade Spiritain,US Ducos,,,,,awd,,,,RSSSF,rsssf:martin02:72,,"pontos para o Stade Spiritain (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Stade, originally 0-0"
-2001-02-0026,2001/02,Fase única,,4,,,Club Péléen,RC Rivière-Pilote,1,0,,,,,,,RSSSF,rsssf:martin02:73,,
-2001-02-0027,2001/02,Fase única,,4,,,Emulation,Rapid Club Lorrain,0,0,,,,,,,RSSSF,rsssf:martin02:74,,
-2001-02-0028,2001/02,Fase única,,4,,,New Club (Martinica),Assaut,2,1,,,,,,,RSSSF,rsssf:martin02:75,,
+2001-02-0022,2001/02,Fase única,,4,,,Golden Star (Martinica),Samaritaine,3,3,,,,,,,RSSSF,rsssf:martin02:69,,data entre 19/10/2001 e 21/10/2001 (a página dá só o intervalo)
+2001-02-0023,2001/02,Fase única,,4,,,RC Saint-Joseph,CS Case-Pilote,1,1,,,,,,,RSSSF,rsssf:martin02:70,,data entre 19/10/2001 e 21/10/2001 (a página dá só o intervalo)
+2001-02-0024,2001/02,Fase única,,4,,,US Robert,Club Franciscain,0,2,,,,,,,RSSSF,rsssf:martin02:71,,data entre 19/10/2001 e 21/10/2001 (a página dá só o intervalo)
+2001-02-0025,2001/02,Fase única,,4,,,Stade Spiritain,US Ducos,,,,,awd,,,,RSSSF,rsssf:martin02:72,,"pontos para o Stade Spiritain (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Stade, originally 0-0; data entre 19/10/2001 e 21/10/2001 (a página dá só o intervalo)"
+2001-02-0026,2001/02,Fase única,,4,,,Club Péléen,RC Rivière-Pilote,1,0,,,,,,,RSSSF,rsssf:martin02:73,,data entre 19/10/2001 e 21/10/2001 (a página dá só o intervalo)
+2001-02-0027,2001/02,Fase única,,4,,,Emulation,Rapid Club Lorrain,0,0,,,,,,,RSSSF,rsssf:martin02:74,,data entre 19/10/2001 e 21/10/2001 (a página dá só o intervalo)
+2001-02-0028,2001/02,Fase única,,4,,,New Club (Martinica),Assaut,2,1,,,,,,,RSSSF,rsssf:martin02:75,,data entre 19/10/2001 e 21/10/2001 (a página dá só o intervalo)
 2001-02-0029,2001/02,Fase única,,5,2001-10-28,,RC Rivière-Pilote,Stade Spiritain,1,0,,,,,,,RSSSF,rsssf:martin02:79,,
 2001-02-0030,2001/02,Fase única,,5,2001-10-28,,CS Case-Pilote,Samaritaine,2,2,,,,,,,RSSSF,rsssf:martin02:80,,
 2001-02-0031,2001/02,Fase única,,5,2001-10-28,,Rapid Club Lorrain,US Robert,,,,,n/p,,,,RSSSF,rsssf:martin02:81,,"annulled, originally 2-0"
@@ -994,13 +1001,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-03-0027,2002/03,Fase única,,4,2002-09-22,,CS Case-Pilote,Golden Star (Martinica),2,1,,,,,,,RSSSF,rsssf:martin03:67,,
 2002-03-0028,2002/03,Fase única,,4,2002-09-22,,Réveil Sportif,Eclair (Martinica),0,2,,,,,,,RSSSF,rsssf:martin03:68,,
 2002-03-0029,2002/03,Fase única,,4,2002-09-22,,Stade Spiritain,Club Péléen,1,1,,,,,,,RSSSF,rsssf:martin03:69,,
-2002-03-0030,2002/03,Fase única,,5,,,Golden Star (Martinica),Club Franciscain,1,4,,,,,,,RSSSF,rsssf:martin03:72,,
-2002-03-0031,2002/03,Fase única,,5,,,Aiglon du Lamentin,Stade Spiritain,2,1,,,,,,,RSSSF,rsssf:martin03:73,,
-2002-03-0032,2002/03,Fase única,,5,,,New Star (Martinica),RC Rivière-Pilote,3,1,,,,,,,RSSSF,rsssf:martin03:74,,
-2002-03-0033,2002/03,Fase única,,5,,,Eclair (Martinica),New Club (Martinica),0,1,,,,,,,RSSSF,rsssf:martin03:75,,
-2002-03-0034,2002/03,Fase única,,5,,,Club Péléen,Réveil Sportif,1,1,,,,,,,RSSSF,rsssf:martin03:76,,
-2002-03-0035,2002/03,Fase única,,5,,,Samaritaine,Assaut,1,0,,,,,,,RSSSF,rsssf:martin03:77,,
-2002-03-0036,2002/03,Fase única,,5,,,US Robert,CS Case-Pilote,0,1,,,,,,,RSSSF,rsssf:martin03:78,,
+2002-03-0030,2002/03,Fase única,,5,,,Golden Star (Martinica),Club Franciscain,1,4,,,,,,,RSSSF,rsssf:martin03:72,,data entre 04/10/2002 e 06/10/2002 (a página dá só o intervalo)
+2002-03-0031,2002/03,Fase única,,5,,,Aiglon du Lamentin,Stade Spiritain,2,1,,,,,,,RSSSF,rsssf:martin03:73,,data entre 04/10/2002 e 06/10/2002 (a página dá só o intervalo)
+2002-03-0032,2002/03,Fase única,,5,,,New Star (Martinica),RC Rivière-Pilote,3,1,,,,,,,RSSSF,rsssf:martin03:74,,data entre 04/10/2002 e 06/10/2002 (a página dá só o intervalo)
+2002-03-0033,2002/03,Fase única,,5,,,Eclair (Martinica),New Club (Martinica),0,1,,,,,,,RSSSF,rsssf:martin03:75,,data entre 04/10/2002 e 06/10/2002 (a página dá só o intervalo)
+2002-03-0034,2002/03,Fase única,,5,,,Club Péléen,Réveil Sportif,1,1,,,,,,,RSSSF,rsssf:martin03:76,,data entre 04/10/2002 e 06/10/2002 (a página dá só o intervalo)
+2002-03-0035,2002/03,Fase única,,5,,,Samaritaine,Assaut,1,0,,,,,,,RSSSF,rsssf:martin03:77,,data entre 04/10/2002 e 06/10/2002 (a página dá só o intervalo)
+2002-03-0036,2002/03,Fase única,,5,,,US Robert,CS Case-Pilote,0,1,,,,,,,RSSSF,rsssf:martin03:78,,data entre 04/10/2002 e 06/10/2002 (a página dá só o intervalo)
 2002-03-0037,2002/03,Fase única,,6,2002-10-20,,New Club (Martinica),Club Péléen,3,1,,,,,,,RSSSF,rsssf:martin03:81,,
 2002-03-0038,2002/03,Fase única,,6,2002-10-20,,RC Rivière-Pilote,Samaritaine,1,0,,,,,,,RSSSF,rsssf:martin03:82,,
 2002-03-0039,2002/03,Fase única,,6,2002-10-20,,Stade Spiritain,CS Case-Pilote,3,3,,,,,,,RSSSF,rsssf:martin03:83,,
@@ -1050,69 +1057,69 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-03-0083,2002/03,Fase única,,12,2003-01-12,,New Star (Martinica),CS Case-Pilote,0,2,,,,,,,RSSSF,rsssf:martin03:149,,
 2002-03-0084,2002/03,Fase única,,12,2003-01-12,,RC Rivière-Pilote,Stade Spiritain,0,0,,,,,,,RSSSF,rsssf:martin03:150,,
 2002-03-0085,2002/03,Fase única,,12,2003-01-12,,Eclair (Martinica),Club Péléen,1,1,,,,,,,RSSSF,rsssf:martin03:151,,
-2002-03-0086,2002/03,Fase única,,13,,,New Club (Martinica),Assaut,0,2,,,,,,,RSSSF,rsssf:martin03:155,,
-2002-03-0087,2002/03,Fase única,,13,,,Club Péléen,Golden Star (Martinica),3,2,,,,,,,RSSSF,rsssf:martin03:156,,
-2002-03-0088,2002/03,Fase única,,13,,,Aiglon du Lamentin,Eclair (Martinica),0,0,,,,,,,RSSSF,rsssf:martin03:157,,
-2002-03-0089,2002/03,Fase única,,13,,,CS Case-Pilote,Samaritaine,1,1,,,,,,,RSSSF,rsssf:martin03:158,,
-2002-03-0090,2002/03,Fase única,,13,,,US Robert,New Star (Martinica),0,1,,,,,,,RSSSF,rsssf:martin03:159,,
-2002-03-0091,2002/03,Fase única,,13,,,Réveil Sportif,RC Rivière-Pilote,0,1,,,,,,,RSSSF,rsssf:martin03:160,,
+2002-03-0086,2002/03,Fase única,,13,,,New Club (Martinica),Assaut,0,2,,,,,,,RSSSF,rsssf:martin03:155,,data entre 25/01/2003 e 26/01/2003 (a página dá só o intervalo)
+2002-03-0087,2002/03,Fase única,,13,,,Club Péléen,Golden Star (Martinica),3,2,,,,,,,RSSSF,rsssf:martin03:156,,data entre 25/01/2003 e 26/01/2003 (a página dá só o intervalo)
+2002-03-0088,2002/03,Fase única,,13,,,Aiglon du Lamentin,Eclair (Martinica),0,0,,,,,,,RSSSF,rsssf:martin03:157,,data entre 25/01/2003 e 26/01/2003 (a página dá só o intervalo)
+2002-03-0089,2002/03,Fase única,,13,,,CS Case-Pilote,Samaritaine,1,1,,,,,,,RSSSF,rsssf:martin03:158,,data entre 25/01/2003 e 26/01/2003 (a página dá só o intervalo)
+2002-03-0090,2002/03,Fase única,,13,,,US Robert,New Star (Martinica),0,1,,,,,,,RSSSF,rsssf:martin03:159,,data entre 25/01/2003 e 26/01/2003 (a página dá só o intervalo)
+2002-03-0091,2002/03,Fase única,,13,,,Réveil Sportif,RC Rivière-Pilote,0,1,,,,,,,RSSSF,rsssf:martin03:160,,data entre 25/01/2003 e 26/01/2003 (a página dá só o intervalo)
 2002-03-0092,2002/03,Fase única,,13,2003-02-01,,Stade Spiritain,Club Franciscain,2,2,,,,,,,RSSSF,rsssf:martin03:162,,
-2002-03-0093,2002/03,Fase única,,14,,,Aiglon du Lamentin,Club Péléen,2,0,,,,,,,RSSSF,rsssf:martin03:165,,
-2002-03-0094,2002/03,Fase única,,14,,,Assaut,Golden Star (Martinica),1,1,,,,,,,RSSSF,rsssf:martin03:166,,
-2002-03-0095,2002/03,Fase única,,14,,,Réveil Sportif,Club Franciscain,2,2,,,,,,,RSSSF,rsssf:martin03:167,,
-2002-03-0096,2002/03,Fase única,,14,,,CS Case-Pilote,Eclair (Martinica),1,0,,,,,,,RSSSF,rsssf:martin03:168,,
-2002-03-0097,2002/03,Fase única,,14,,,New Club (Martinica),RC Rivière-Pilote,0,1,,,,,,,RSSSF,rsssf:martin03:169,,
-2002-03-0098,2002/03,Fase única,,14,,,Stade Spiritain,New Star (Martinica),1,1,,,,,,,RSSSF,rsssf:martin03:170,,
-2002-03-0099,2002/03,Fase única,,14,,,US Robert,Samaritaine,1,2,,,,,,,RSSSF,rsssf:martin03:171,,
-2002-03-0100,2002/03,Fase única,,15,,,Eclair (Martinica),US Robert,0,0,,,,,,,RSSSF,rsssf:martin03:174,,
-2002-03-0101,2002/03,Fase única,,15,,,New Star (Martinica),Réveil Sportif,1,1,,,,,,,RSSSF,rsssf:martin03:175,,
-2002-03-0102,2002/03,Fase única,,15,,,Samaritaine,Stade Spiritain,3,1,,,,,,,RSSSF,rsssf:martin03:176,,
-2002-03-0103,2002/03,Fase única,,15,,,Golden Star (Martinica),Aiglon du Lamentin,1,3,,,,,,,RSSSF,rsssf:martin03:177,,
-2002-03-0104,2002/03,Fase única,,15,,,Club Franciscain,New Club (Martinica),3,2,,,,,,,RSSSF,rsssf:martin03:178,,
-2002-03-0105,2002/03,Fase única,,15,,,Club Péléen,CS Case-Pilote,0,1,,,,,,,RSSSF,rsssf:martin03:179,,
-2002-03-0106,2002/03,Fase única,,15,,,RC Rivière-Pilote,Assaut,1,0,,,,,,,RSSSF,rsssf:martin03:180,,
+2002-03-0093,2002/03,Fase única,,14,,,Aiglon du Lamentin,Club Péléen,2,0,,,,,,,RSSSF,rsssf:martin03:165,,data entre 08/02/2003 e 09/02/2003 (a página dá só o intervalo)
+2002-03-0094,2002/03,Fase única,,14,,,Assaut,Golden Star (Martinica),1,1,,,,,,,RSSSF,rsssf:martin03:166,,data entre 08/02/2003 e 09/02/2003 (a página dá só o intervalo)
+2002-03-0095,2002/03,Fase única,,14,,,Réveil Sportif,Club Franciscain,2,2,,,,,,,RSSSF,rsssf:martin03:167,,data entre 08/02/2003 e 09/02/2003 (a página dá só o intervalo)
+2002-03-0096,2002/03,Fase única,,14,,,CS Case-Pilote,Eclair (Martinica),1,0,,,,,,,RSSSF,rsssf:martin03:168,,data entre 08/02/2003 e 09/02/2003 (a página dá só o intervalo)
+2002-03-0097,2002/03,Fase única,,14,,,New Club (Martinica),RC Rivière-Pilote,0,1,,,,,,,RSSSF,rsssf:martin03:169,,data entre 08/02/2003 e 09/02/2003 (a página dá só o intervalo)
+2002-03-0098,2002/03,Fase única,,14,,,Stade Spiritain,New Star (Martinica),1,1,,,,,,,RSSSF,rsssf:martin03:170,,data entre 08/02/2003 e 09/02/2003 (a página dá só o intervalo)
+2002-03-0099,2002/03,Fase única,,14,,,US Robert,Samaritaine,1,2,,,,,,,RSSSF,rsssf:martin03:171,,data entre 08/02/2003 e 09/02/2003 (a página dá só o intervalo)
+2002-03-0100,2002/03,Fase única,,15,,,Eclair (Martinica),US Robert,0,0,,,,,,,RSSSF,rsssf:martin03:174,,data entre 15/02/2003 e 16/02/2003 (a página dá só o intervalo)
+2002-03-0101,2002/03,Fase única,,15,,,New Star (Martinica),Réveil Sportif,1,1,,,,,,,RSSSF,rsssf:martin03:175,,data entre 15/02/2003 e 16/02/2003 (a página dá só o intervalo)
+2002-03-0102,2002/03,Fase única,,15,,,Samaritaine,Stade Spiritain,3,1,,,,,,,RSSSF,rsssf:martin03:176,,data entre 15/02/2003 e 16/02/2003 (a página dá só o intervalo)
+2002-03-0103,2002/03,Fase única,,15,,,Golden Star (Martinica),Aiglon du Lamentin,1,3,,,,,,,RSSSF,rsssf:martin03:177,,data entre 15/02/2003 e 16/02/2003 (a página dá só o intervalo)
+2002-03-0104,2002/03,Fase única,,15,,,Club Franciscain,New Club (Martinica),3,2,,,,,,,RSSSF,rsssf:martin03:178,,data entre 15/02/2003 e 16/02/2003 (a página dá só o intervalo)
+2002-03-0105,2002/03,Fase única,,15,,,Club Péléen,CS Case-Pilote,0,1,,,,,,,RSSSF,rsssf:martin03:179,,data entre 15/02/2003 e 16/02/2003 (a página dá só o intervalo)
+2002-03-0106,2002/03,Fase única,,15,,,RC Rivière-Pilote,Assaut,1,0,,,,,,,RSSSF,rsssf:martin03:180,,data entre 15/02/2003 e 16/02/2003 (a página dá só o intervalo)
 2002-03-0107,2002/03,Fase única,,16,2003-02-19,,Assaut,Club Franciscain,1,4,,,,,,,RSSSF,rsssf:martin03:184,,
-2002-03-0108,2002/03,Fase única,,16,,,Stade Spiritain,Eclair (Martinica),0,0,,,,,,,RSSSF,rsssf:martin03:186,,
-2002-03-0109,2002/03,Fase única,,16,,,RC Rivière-Pilote,Golden Star (Martinica),0,0,,,,,,,RSSSF,rsssf:martin03:187,,
-2002-03-0110,2002/03,Fase única,,16,,,Réveil Sportif,Samaritaine,1,0,,,,,,,RSSSF,rsssf:martin03:188,,
-2002-03-0111,2002/03,Fase única,,16,,,New Club (Martinica),New Star (Martinica),0,0,,,,,,,RSSSF,rsssf:martin03:189,,
-2002-03-0112,2002/03,Fase única,,16,,,US Robert,Club Péléen,2,1,,,,,,,RSSSF,rsssf:martin03:190,,
-2002-03-0113,2002/03,Fase única,,16,,,CS Case-Pilote,Aiglon du Lamentin,0,2,,,,,,,RSSSF,rsssf:martin03:191,,
-2002-03-0114,2002/03,Fase única,,17,,,Club Franciscain,RC Rivière-Pilote,3,0,,,,,,,RSSSF,rsssf:martin03:194,,
-2002-03-0115,2002/03,Fase única,,17,,,New Star (Martinica),Assaut,0,0,,,,,,,RSSSF,rsssf:martin03:195,,
-2002-03-0116,2002/03,Fase única,,17,,,Samaritaine,New Club (Martinica),2,0,,,,,,,RSSSF,rsssf:martin03:196,,
-2002-03-0117,2002/03,Fase única,,17,,,Aiglon du Lamentin,US Robert,2,1,,,,,,,RSSSF,rsssf:martin03:197,,
-2002-03-0118,2002/03,Fase única,,17,,,Golden Star (Martinica),CS Case-Pilote,0,1,,,,,,,RSSSF,rsssf:martin03:198,,
-2002-03-0119,2002/03,Fase única,,17,,,Eclair (Martinica),Réveil Sportif,1,1,,,,,,,RSSSF,rsssf:martin03:199,,
-2002-03-0120,2002/03,Fase única,,17,,,Club Péléen,Stade Spiritain,1,2,,,,,,,RSSSF,rsssf:martin03:200,,
-2002-03-0121,2002/03,Fase única,,18,,,Assaut,Samaritaine,1,1,,,,,,,RSSSF,rsssf:martin03:203,,
-2002-03-0122,2002/03,Fase única,,18,,,Club Franciscain,Golden Star (Martinica),3,1,,,,,,,RSSSF,rsssf:martin03:204,,
-2002-03-0123,2002/03,Fase única,,18,,,New Club (Martinica),Eclair (Martinica),0,0,,,,,,,RSSSF,rsssf:martin03:205,,
-2002-03-0124,2002/03,Fase única,,18,,,Stade Spiritain,Aiglon du Lamentin,0,2,,,,,,,RSSSF,rsssf:martin03:206,,
-2002-03-0125,2002/03,Fase única,,18,,,Réveil Sportif,Club Péléen,0,1,,,,,,,RSSSF,rsssf:martin03:207,,
-2002-03-0126,2002/03,Fase única,,18,,,CS Case-Pilote,US Robert,2,0,,,,,,,RSSSF,rsssf:martin03:208,,
-2002-03-0127,2002/03,Fase única,,18,,,RC Rivière-Pilote,New Star (Martinica),3,1,,,,,,,RSSSF,rsssf:martin03:209,,
-2002-03-0128,2002/03,Fase única,,19,,,US Robert,Golden Star (Martinica),1,0,,,,,,,RSSSF,rsssf:martin03:212,,
-2002-03-0129,2002/03,Fase única,,19,,,Samaritaine,RC Rivière-Pilote,3,1,,,,,,,RSSSF,rsssf:martin03:213,,
-2002-03-0130,2002/03,Fase única,,19,,,CS Case-Pilote,Stade Spiritain,1,0,,,,,,,RSSSF,rsssf:martin03:214,,
-2002-03-0131,2002/03,Fase única,,19,,,Club Péléen,New Club (Martinica),2,1,,,,,,,RSSSF,rsssf:martin03:215,,
-2002-03-0132,2002/03,Fase única,,19,,,Eclair (Martinica),Assaut,1,1,,,,,,,RSSSF,rsssf:martin03:216,,
-2002-03-0133,2002/03,Fase única,,19,,,Aiglon du Lamentin,Réveil Sportif,3,1,,,,,,,RSSSF,rsssf:martin03:217,,
-2002-03-0134,2002/03,Fase única,,19,,,New Star (Martinica),Club Franciscain,1,2,,,,,,,RSSSF,rsssf:martin03:218,,
-2002-03-0135,2002/03,Fase única,,20,,,Stade Spiritain,US Robert,0,0,,,,,,,RSSSF,rsssf:martin03:221,,
-2002-03-0136,2002/03,Fase única,,20,,,New Club (Martinica),Aiglon du Lamentin,1,1,,,,,,,RSSSF,rsssf:martin03:222,,
-2002-03-0137,2002/03,Fase única,,20,,,Réveil Sportif,CS Case-Pilote,0,0,,,,,,,RSSSF,rsssf:martin03:223,,
-2002-03-0138,2002/03,Fase única,,20,,,Club Franciscain,Samaritaine,2,1,,,,,,,RSSSF,rsssf:martin03:224,,
-2002-03-0139,2002/03,Fase única,,20,,,Golden Star (Martinica),New Star (Martinica),1,2,,,,,,,RSSSF,rsssf:martin03:225,,2-3?
-2002-03-0140,2002/03,Fase única,,20,,,Assaut,Club Péléen,0,0,,,,,,,RSSSF,rsssf:martin03:226,,
-2002-03-0141,2002/03,Fase única,,20,,,RC Rivière-Pilote,Eclair (Martinica),2,0,,,,,,,RSSSF,rsssf:martin03:227,,
-2002-03-0142,2002/03,Fase única,,21,,,Club Péléen,RC Rivière-Pilote,1,3,,,,,,,RSSSF,rsssf:martin03:230,,
-2002-03-0143,2002/03,Fase única,,21,,,Eclair (Martinica),Club Franciscain,0,1,,,,,,,RSSSF,rsssf:martin03:231,,
-2002-03-0144,2002/03,Fase única,,21,,,Aiglon du Lamentin,Assaut,3,1,,,,,,,RSSSF,rsssf:martin03:232,,
-2002-03-0145,2002/03,Fase única,,21,,,Samaritaine,New Star (Martinica),3,0,,,,,,,RSSSF,rsssf:martin03:233,,
-2002-03-0146,2002/03,Fase única,,21,,,CS Case-Pilote,New Club (Martinica),3,0,,,,,,,RSSSF,rsssf:martin03:234,,
-2002-03-0147,2002/03,Fase única,,21,,,US Robert,Réveil Sportif,2,2,,,,,,,RSSSF,rsssf:martin03:235,,
-2002-03-0148,2002/03,Fase única,,21,,,Stade Spiritain,Golden Star (Martinica),1,1,,,,,,,RSSSF,rsssf:martin03:236,,
+2002-03-0108,2002/03,Fase única,,16,,,Stade Spiritain,Eclair (Martinica),0,0,,,,,,,RSSSF,rsssf:martin03:186,,data entre 22/02/2003 e 23/02/2003 (a página dá só o intervalo)
+2002-03-0109,2002/03,Fase única,,16,,,RC Rivière-Pilote,Golden Star (Martinica),0,0,,,,,,,RSSSF,rsssf:martin03:187,,data entre 22/02/2003 e 23/02/2003 (a página dá só o intervalo)
+2002-03-0110,2002/03,Fase única,,16,,,Réveil Sportif,Samaritaine,1,0,,,,,,,RSSSF,rsssf:martin03:188,,data entre 22/02/2003 e 23/02/2003 (a página dá só o intervalo)
+2002-03-0111,2002/03,Fase única,,16,,,New Club (Martinica),New Star (Martinica),0,0,,,,,,,RSSSF,rsssf:martin03:189,,data entre 22/02/2003 e 23/02/2003 (a página dá só o intervalo)
+2002-03-0112,2002/03,Fase única,,16,,,US Robert,Club Péléen,2,1,,,,,,,RSSSF,rsssf:martin03:190,,data entre 22/02/2003 e 23/02/2003 (a página dá só o intervalo)
+2002-03-0113,2002/03,Fase única,,16,,,CS Case-Pilote,Aiglon du Lamentin,0,2,,,,,,,RSSSF,rsssf:martin03:191,,data entre 22/02/2003 e 23/02/2003 (a página dá só o intervalo)
+2002-03-0114,2002/03,Fase única,,17,,,Club Franciscain,RC Rivière-Pilote,3,0,,,,,,,RSSSF,rsssf:martin03:194,,data entre 28/02/2003 e 02/03/2003 (a página dá só o intervalo)
+2002-03-0115,2002/03,Fase única,,17,,,New Star (Martinica),Assaut,0,0,,,,,,,RSSSF,rsssf:martin03:195,,data entre 28/02/2003 e 02/03/2003 (a página dá só o intervalo)
+2002-03-0116,2002/03,Fase única,,17,,,Samaritaine,New Club (Martinica),2,0,,,,,,,RSSSF,rsssf:martin03:196,,data entre 28/02/2003 e 02/03/2003 (a página dá só o intervalo)
+2002-03-0117,2002/03,Fase única,,17,,,Aiglon du Lamentin,US Robert,2,1,,,,,,,RSSSF,rsssf:martin03:197,,data entre 28/02/2003 e 02/03/2003 (a página dá só o intervalo)
+2002-03-0118,2002/03,Fase única,,17,,,Golden Star (Martinica),CS Case-Pilote,0,1,,,,,,,RSSSF,rsssf:martin03:198,,data entre 28/02/2003 e 02/03/2003 (a página dá só o intervalo)
+2002-03-0119,2002/03,Fase única,,17,,,Eclair (Martinica),Réveil Sportif,1,1,,,,,,,RSSSF,rsssf:martin03:199,,data entre 28/02/2003 e 02/03/2003 (a página dá só o intervalo)
+2002-03-0120,2002/03,Fase única,,17,,,Club Péléen,Stade Spiritain,1,2,,,,,,,RSSSF,rsssf:martin03:200,,data entre 28/02/2003 e 02/03/2003 (a página dá só o intervalo)
+2002-03-0121,2002/03,Fase única,,18,,,Assaut,Samaritaine,1,1,,,,,,,RSSSF,rsssf:martin03:203,,data entre 08/03/2003 e 09/03/2003 (a página dá só o intervalo)
+2002-03-0122,2002/03,Fase única,,18,,,Club Franciscain,Golden Star (Martinica),3,1,,,,,,,RSSSF,rsssf:martin03:204,,data entre 08/03/2003 e 09/03/2003 (a página dá só o intervalo)
+2002-03-0123,2002/03,Fase única,,18,,,New Club (Martinica),Eclair (Martinica),0,0,,,,,,,RSSSF,rsssf:martin03:205,,data entre 08/03/2003 e 09/03/2003 (a página dá só o intervalo)
+2002-03-0124,2002/03,Fase única,,18,,,Stade Spiritain,Aiglon du Lamentin,0,2,,,,,,,RSSSF,rsssf:martin03:206,,data entre 08/03/2003 e 09/03/2003 (a página dá só o intervalo)
+2002-03-0125,2002/03,Fase única,,18,,,Réveil Sportif,Club Péléen,0,1,,,,,,,RSSSF,rsssf:martin03:207,,data entre 08/03/2003 e 09/03/2003 (a página dá só o intervalo)
+2002-03-0126,2002/03,Fase única,,18,,,CS Case-Pilote,US Robert,2,0,,,,,,,RSSSF,rsssf:martin03:208,,data entre 08/03/2003 e 09/03/2003 (a página dá só o intervalo)
+2002-03-0127,2002/03,Fase única,,18,,,RC Rivière-Pilote,New Star (Martinica),3,1,,,,,,,RSSSF,rsssf:martin03:209,,data entre 08/03/2003 e 09/03/2003 (a página dá só o intervalo)
+2002-03-0128,2002/03,Fase única,,19,,,US Robert,Golden Star (Martinica),1,0,,,,,,,RSSSF,rsssf:martin03:212,,data entre 05/04/2003 e 06/04/2003 (a página dá só o intervalo)
+2002-03-0129,2002/03,Fase única,,19,,,Samaritaine,RC Rivière-Pilote,3,1,,,,,,,RSSSF,rsssf:martin03:213,,data entre 05/04/2003 e 06/04/2003 (a página dá só o intervalo)
+2002-03-0130,2002/03,Fase única,,19,,,CS Case-Pilote,Stade Spiritain,1,0,,,,,,,RSSSF,rsssf:martin03:214,,data entre 05/04/2003 e 06/04/2003 (a página dá só o intervalo)
+2002-03-0131,2002/03,Fase única,,19,,,Club Péléen,New Club (Martinica),2,1,,,,,,,RSSSF,rsssf:martin03:215,,data entre 05/04/2003 e 06/04/2003 (a página dá só o intervalo)
+2002-03-0132,2002/03,Fase única,,19,,,Eclair (Martinica),Assaut,1,1,,,,,,,RSSSF,rsssf:martin03:216,,data entre 05/04/2003 e 06/04/2003 (a página dá só o intervalo)
+2002-03-0133,2002/03,Fase única,,19,,,Aiglon du Lamentin,Réveil Sportif,3,1,,,,,,,RSSSF,rsssf:martin03:217,,data entre 05/04/2003 e 06/04/2003 (a página dá só o intervalo)
+2002-03-0134,2002/03,Fase única,,19,,,New Star (Martinica),Club Franciscain,1,2,,,,,,,RSSSF,rsssf:martin03:218,,data entre 05/04/2003 e 06/04/2003 (a página dá só o intervalo)
+2002-03-0135,2002/03,Fase única,,20,,,Stade Spiritain,US Robert,0,0,,,,,,,RSSSF,rsssf:martin03:221,,data entre 11/04/2003 e 12/04/2003 (a página dá só o intervalo)
+2002-03-0136,2002/03,Fase única,,20,,,New Club (Martinica),Aiglon du Lamentin,1,1,,,,,,,RSSSF,rsssf:martin03:222,,data entre 11/04/2003 e 12/04/2003 (a página dá só o intervalo)
+2002-03-0137,2002/03,Fase única,,20,,,Réveil Sportif,CS Case-Pilote,0,0,,,,,,,RSSSF,rsssf:martin03:223,,data entre 11/04/2003 e 12/04/2003 (a página dá só o intervalo)
+2002-03-0138,2002/03,Fase única,,20,,,Club Franciscain,Samaritaine,2,1,,,,,,,RSSSF,rsssf:martin03:224,,data entre 11/04/2003 e 12/04/2003 (a página dá só o intervalo)
+2002-03-0139,2002/03,Fase única,,20,,,Golden Star (Martinica),New Star (Martinica),1,2,,,,,,,RSSSF,rsssf:martin03:225,,2-3?; data entre 11/04/2003 e 12/04/2003 (a página dá só o intervalo)
+2002-03-0140,2002/03,Fase única,,20,,,Assaut,Club Péléen,0,0,,,,,,,RSSSF,rsssf:martin03:226,,data entre 11/04/2003 e 12/04/2003 (a página dá só o intervalo)
+2002-03-0141,2002/03,Fase única,,20,,,RC Rivière-Pilote,Eclair (Martinica),2,0,,,,,,,RSSSF,rsssf:martin03:227,,data entre 11/04/2003 e 12/04/2003 (a página dá só o intervalo)
+2002-03-0142,2002/03,Fase única,,21,,,Club Péléen,RC Rivière-Pilote,1,3,,,,,,,RSSSF,rsssf:martin03:230,,data entre 03/05/2003 e 04/05/2003 (a página dá só o intervalo)
+2002-03-0143,2002/03,Fase única,,21,,,Eclair (Martinica),Club Franciscain,0,1,,,,,,,RSSSF,rsssf:martin03:231,,data entre 03/05/2003 e 04/05/2003 (a página dá só o intervalo)
+2002-03-0144,2002/03,Fase única,,21,,,Aiglon du Lamentin,Assaut,3,1,,,,,,,RSSSF,rsssf:martin03:232,,data entre 03/05/2003 e 04/05/2003 (a página dá só o intervalo)
+2002-03-0145,2002/03,Fase única,,21,,,Samaritaine,New Star (Martinica),3,0,,,,,,,RSSSF,rsssf:martin03:233,,data entre 03/05/2003 e 04/05/2003 (a página dá só o intervalo)
+2002-03-0146,2002/03,Fase única,,21,,,CS Case-Pilote,New Club (Martinica),3,0,,,,,,,RSSSF,rsssf:martin03:234,,data entre 03/05/2003 e 04/05/2003 (a página dá só o intervalo)
+2002-03-0147,2002/03,Fase única,,21,,,US Robert,Réveil Sportif,2,2,,,,,,,RSSSF,rsssf:martin03:235,,data entre 03/05/2003 e 04/05/2003 (a página dá só o intervalo)
+2002-03-0148,2002/03,Fase única,,21,,,Stade Spiritain,Golden Star (Martinica),1,1,,,,,,,RSSSF,rsssf:martin03:236,,data entre 03/05/2003 e 04/05/2003 (a página dá só o intervalo)
 2002-03-0149,2002/03,Fase única,,22,2003-05-08,,New Club (Martinica),US Robert,0,0,,,,,,,RSSSF,rsssf:martin03:239,,
 2002-03-0150,2002/03,Fase única,,22,2003-05-08,,Club Franciscain,Club Péléen,2,1,,,,,,,RSSSF,rsssf:martin03:240,,
 2002-03-0151,2002/03,Fase única,,22,2003-05-08,,Golden Star (Martinica),Samaritaine,1,1,,,,,,,RSSSF,rsssf:martin03:241,,
@@ -1120,20 +1127,20 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-03-0153,2002/03,Fase única,,22,2003-05-08,,New Star (Martinica),Eclair (Martinica),2,0,,,,,,,RSSSF,rsssf:martin03:243,,
 2002-03-0154,2002/03,Fase única,,22,2003-05-08,,RC Rivière-Pilote,Aiglon du Lamentin,0,0,,,,,,,RSSSF,rsssf:martin03:244,,
 2002-03-0155,2002/03,Fase única,,22,2003-05-08,,Assaut,CS Case-Pilote,0,0,,,,,,,RSSSF,rsssf:martin03:245,,
-2002-03-0156,2002/03,Fase única,,23,,,Aiglon du Lamentin,Club Franciscain,1,2,,,,,,,RSSSF,rsssf:martin03:248,,
-2002-03-0157,2002/03,Fase única,,23,,,US Robert,Assaut,1,1,,,,,,,RSSSF,rsssf:martin03:249,,
-2002-03-0158,2002/03,Fase única,,23,,,Club Péléen,New Star (Martinica),1,1,,,,,,,RSSSF,rsssf:martin03:250,,
-2002-03-0159,2002/03,Fase única,,23,,,Réveil Sportif,Golden Star (Martinica),0,2,,,,,,,RSSSF,rsssf:martin03:251,,
-2002-03-0160,2002/03,Fase única,,23,,,Stade Spiritain,New Club (Martinica),1,0,,,,,,,RSSSF,rsssf:martin03:252,,
-2002-03-0161,2002/03,Fase única,,23,,,CS Case-Pilote,RC Rivière-Pilote,3,3,,,,,,,RSSSF,rsssf:martin03:253,,
-2002-03-0162,2002/03,Fase única,,23,,,Eclair (Martinica),Samaritaine,1,2,,,,,,,RSSSF,rsssf:martin03:254,,
-2002-03-0163,2002/03,Fase única,,24,,,Assaut,Stade Spiritain,3,1,,,,,,,RSSSF,rsssf:martin03:257,,
-2002-03-0164,2002/03,Fase única,,24,,,RC Rivière-Pilote,US Robert,0,0,,,,,,,RSSSF,rsssf:martin03:258,,
-2002-03-0165,2002/03,Fase única,,24,,,Club Franciscain,CS Case-Pilote,0,0,,,,,,,RSSSF,rsssf:martin03:259,,
-2002-03-0166,2002/03,Fase única,,24,,,New Star (Martinica),Aiglon du Lamentin,0,1,,,,,,,RSSSF,rsssf:martin03:260,,
-2002-03-0167,2002/03,Fase única,,24,,,Golden Star (Martinica),Eclair (Martinica),2,0,,,,,,,RSSSF,rsssf:martin03:261,,
-2002-03-0168,2002/03,Fase única,,24,,,New Club (Martinica),Réveil Sportif,4,2,,,,,,,RSSSF,rsssf:martin03:262,,
-2002-03-0169,2002/03,Fase única,,24,,,Samaritaine,Club Péléen,1,1,,,,,,,RSSSF,rsssf:martin03:263,,
+2002-03-0156,2002/03,Fase única,,23,,,Aiglon du Lamentin,Club Franciscain,1,2,,,,,,,RSSSF,rsssf:martin03:248,,data entre 10/05/2003 e 11/05/2003 (a página dá só o intervalo)
+2002-03-0157,2002/03,Fase única,,23,,,US Robert,Assaut,1,1,,,,,,,RSSSF,rsssf:martin03:249,,data entre 10/05/2003 e 11/05/2003 (a página dá só o intervalo)
+2002-03-0158,2002/03,Fase única,,23,,,Club Péléen,New Star (Martinica),1,1,,,,,,,RSSSF,rsssf:martin03:250,,data entre 10/05/2003 e 11/05/2003 (a página dá só o intervalo)
+2002-03-0159,2002/03,Fase única,,23,,,Réveil Sportif,Golden Star (Martinica),0,2,,,,,,,RSSSF,rsssf:martin03:251,,data entre 10/05/2003 e 11/05/2003 (a página dá só o intervalo)
+2002-03-0160,2002/03,Fase única,,23,,,Stade Spiritain,New Club (Martinica),1,0,,,,,,,RSSSF,rsssf:martin03:252,,data entre 10/05/2003 e 11/05/2003 (a página dá só o intervalo)
+2002-03-0161,2002/03,Fase única,,23,,,CS Case-Pilote,RC Rivière-Pilote,3,3,,,,,,,RSSSF,rsssf:martin03:253,,data entre 10/05/2003 e 11/05/2003 (a página dá só o intervalo)
+2002-03-0162,2002/03,Fase única,,23,,,Eclair (Martinica),Samaritaine,1,2,,,,,,,RSSSF,rsssf:martin03:254,,data entre 10/05/2003 e 11/05/2003 (a página dá só o intervalo)
+2002-03-0163,2002/03,Fase única,,24,,,Assaut,Stade Spiritain,3,1,,,,,,,RSSSF,rsssf:martin03:257,,data entre 24/05/2003 e 25/05/2003 (a página dá só o intervalo)
+2002-03-0164,2002/03,Fase única,,24,,,RC Rivière-Pilote,US Robert,0,0,,,,,,,RSSSF,rsssf:martin03:258,,data entre 24/05/2003 e 25/05/2003 (a página dá só o intervalo)
+2002-03-0165,2002/03,Fase única,,24,,,Club Franciscain,CS Case-Pilote,0,0,,,,,,,RSSSF,rsssf:martin03:259,,data entre 24/05/2003 e 25/05/2003 (a página dá só o intervalo)
+2002-03-0166,2002/03,Fase única,,24,,,New Star (Martinica),Aiglon du Lamentin,0,1,,,,,,,RSSSF,rsssf:martin03:260,,data entre 24/05/2003 e 25/05/2003 (a página dá só o intervalo)
+2002-03-0167,2002/03,Fase única,,24,,,Golden Star (Martinica),Eclair (Martinica),2,0,,,,,,,RSSSF,rsssf:martin03:261,,data entre 24/05/2003 e 25/05/2003 (a página dá só o intervalo)
+2002-03-0168,2002/03,Fase única,,24,,,New Club (Martinica),Réveil Sportif,4,2,,,,,,,RSSSF,rsssf:martin03:262,,data entre 24/05/2003 e 25/05/2003 (a página dá só o intervalo)
+2002-03-0169,2002/03,Fase única,,24,,,Samaritaine,Club Péléen,1,1,,,,,,,RSSSF,rsssf:martin03:263,,data entre 24/05/2003 e 25/05/2003 (a página dá só o intervalo)
 2002-03-0170,2002/03,Fase única,,25,2003-05-29,,US Robert,Club Franciscain,0,1,,,,,,,RSSSF,rsssf:martin03:266,,
 2002-03-0171,2002/03,Fase única,,25,2003-05-29,,Aiglon du Lamentin,Samaritaine,2,3,,,,,,,RSSSF,rsssf:martin03:267,,
 2002-03-0172,2002/03,Fase única,,25,2003-05-29,,Réveil Sportif,Assaut,0,2,,,,,,,RSSSF,rsssf:martin03:268,,
@@ -1177,13 +1184,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-04-0027,2003/04,Fase única,,4,2003-09-20,,Etoile de Basse-Pointe,Aiglon du Lamentin,1,6,,,,,,,RSSSF,rsssf:martin04:78,,
 2003-04-0028,2003/04,Fase única,,4,2003-09-20,,Club Péléen,US Robert,0,1,,,,,,,RSSSF,rsssf:martin04:79,,
 2003-04-0029,2003/04,Fase única,,4,2003-10-23,,Club Franciscain,CS Vauclinois,0,0,,,,,,,RSSSF,rsssf:martin04:81,,
-2003-04-0030,2003/04,Fase única,,5,,,Assaut,RC Rivière-Pilote,1,1,,,,,,,RSSSF,rsssf:martin04:84,,
-2003-04-0031,2003/04,Fase única,,5,,,Aiglon du Lamentin,Club Péléen,1,1,,,,,,,RSSSF,rsssf:martin04:85,,
-2003-04-0032,2003/04,Fase única,,5,,,Golden Star (Martinica),Club Colonial,1,1,,,,,,,RSSSF,rsssf:martin04:86,,
-2003-04-0033,2003/04,Fase única,,5,,,CS Vauclinois,US Robert,1,1,,,,,,,RSSSF,rsssf:martin04:87,,
-2003-04-0034,2003/04,Fase única,,5,,,New Club (Martinica),Etoile de Basse-Pointe,1,1,,,,,,,RSSSF,rsssf:martin04:88,,
-2003-04-0035,2003/04,Fase única,,5,,,Samaritaine,Santana (Martinica),2,3,,,,,,,RSSSF,rsssf:martin04:89,,
-2003-04-0036,2003/04,Fase única,,5,,,Club Franciscain,CS Case-Pilote,1,1,,,,,,,RSSSF,rsssf:martin04:90,,
+2003-04-0030,2003/04,Fase única,,5,,,Assaut,RC Rivière-Pilote,1,1,,,,,,,RSSSF,rsssf:martin04:84,,data entre 27/09/2003 e 28/09/2003 (a página dá só o intervalo)
+2003-04-0031,2003/04,Fase única,,5,,,Aiglon du Lamentin,Club Péléen,1,1,,,,,,,RSSSF,rsssf:martin04:85,,data entre 27/09/2003 e 28/09/2003 (a página dá só o intervalo)
+2003-04-0032,2003/04,Fase única,,5,,,Golden Star (Martinica),Club Colonial,1,1,,,,,,,RSSSF,rsssf:martin04:86,,data entre 27/09/2003 e 28/09/2003 (a página dá só o intervalo)
+2003-04-0033,2003/04,Fase única,,5,,,CS Vauclinois,US Robert,1,1,,,,,,,RSSSF,rsssf:martin04:87,,data entre 27/09/2003 e 28/09/2003 (a página dá só o intervalo)
+2003-04-0034,2003/04,Fase única,,5,,,New Club (Martinica),Etoile de Basse-Pointe,1,1,,,,,,,RSSSF,rsssf:martin04:88,,data entre 27/09/2003 e 28/09/2003 (a página dá só o intervalo)
+2003-04-0035,2003/04,Fase única,,5,,,Samaritaine,Santana (Martinica),2,3,,,,,,,RSSSF,rsssf:martin04:89,,data entre 27/09/2003 e 28/09/2003 (a página dá só o intervalo)
+2003-04-0036,2003/04,Fase única,,5,,,Club Franciscain,CS Case-Pilote,1,1,,,,,,,RSSSF,rsssf:martin04:90,,data entre 27/09/2003 e 28/09/2003 (a página dá só o intervalo)
 2003-04-0037,2003/04,Fase única,,6,2003-10-11,,Club Péléen,New Club (Martinica),6,0,,,,,,,RSSSF,rsssf:martin04:93,,
 2003-04-0038,2003/04,Fase única,,6,2003-10-11,,CS Case-Pilote,CS Vauclinois,3,1,,,,,,,RSSSF,rsssf:martin04:94,,
 2003-04-0039,2003/04,Fase única,,6,2003-10-11,,Club Colonial,Samaritaine,2,2,,,,,,,RSSSF,rsssf:martin04:95,,
@@ -1226,7 +1233,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-04-0076,2003/04,Fase única,,11,2003-12-06,,CS Case-Pilote,Club Péléen,1,1,,,,,,,RSSSF,rsssf:martin04:147,,
 2003-04-0077,2003/04,Fase única,,11,2003-12-06,,Santana (Martinica),Club Colonial,,,,,n/p,,,,RSSSF,rsssf:martin04:148,,originally 0-0 but annulled due to ineligible player Colonial due to error LFM
 2003-04-0078,2003/04,Fase única,,11,2003-12-06,,Club Franciscain,US Robert,0,0,,,,,,,RSSSF,rsssf:martin04:149,,
-2003-04-0079,2003/04,Fase única,,11,,,Santana (Martinica),Club Colonial,2,1,,,,,,,RSSSF,rsssf:martin04:151,,
+2003-04-0079,2003/04,Fase única,,11,,,Santana (Martinica),Club Colonial,2,1,,,,,,,RSSSF,rsssf:martin04:151,,data entre 21/02/2004 e 22/02/2004 (a página dá só o intervalo)
 2003-04-0080,2003/04,Fase única,,12,2003-12-13,,Aiglon du Lamentin,Club Franciscain,5,1,,,,,,,RSSSF,rsssf:martin04:154,,
 2003-04-0081,2003/04,Fase única,,12,2003-12-13,,CS Vauclinois,Club Colonial,3,2,,,,,,,RSSSF,rsssf:martin04:155,,
 2003-04-0082,2003/04,Fase única,,12,2003-12-13,,US Robert,CS Case-Pilote,3,0,,,,,,,RSSSF,rsssf:martin04:156,,
@@ -1234,13 +1241,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-04-0084,2003/04,Fase única,,12,2003-12-13,,New Club (Martinica),Assaut,1,0,,,,,,,RSSSF,rsssf:martin04:158,,
 2003-04-0085,2003/04,Fase única,,12,2003-12-13,,Club Péléen,RC Rivière-Pilote,1,1,,,,,,,RSSSF,rsssf:martin04:159,,
 2003-04-0086,2003/04,Fase única,,12,2003-12-13,,Etoile de Basse-Pointe,Santana (Martinica),0,1,,,,,,,RSSSF,rsssf:martin04:160,,
-2003-04-0087,2003/04,Fase única,,13,,,Club Franciscain,New Club (Martinica),5,1,,,,,,,RSSSF,rsssf:martin04:163,,
-2003-04-0088,2003/04,Fase única,,13,,,Assaut,Golden Star (Martinica),3,0,,,,,,,RSSSF,rsssf:martin04:164,,
-2003-04-0089,2003/04,Fase única,,13,,,RC Rivière-Pilote,US Robert,4,2,,,,,,,RSSSF,rsssf:martin04:165,,
-2003-04-0090,2003/04,Fase única,,13,,,Club Colonial,Etoile de Basse-Pointe,1,2,,,,,,,RSSSF,rsssf:martin04:166,,inferred; 2-1?
-2003-04-0091,2003/04,Fase única,,13,,,CS Case-Pilote,Aiglon du Lamentin,4,1,,,,,,,RSSSF,rsssf:martin04:167,,
-2003-04-0092,2003/04,Fase única,,13,,,Santana (Martinica),Club Péléen,2,1,,,,,,,RSSSF,rsssf:martin04:168,,
-2003-04-0093,2003/04,Fase única,,13,,,Samaritaine,CS Vauclinois,0,0,,,,,,,RSSSF,rsssf:martin04:169,,
+2003-04-0087,2003/04,Fase única,,13,,,Club Franciscain,New Club (Martinica),5,1,,,,,,,RSSSF,rsssf:martin04:163,,data entre 20/12/2003 e 21/12/2003 (a página dá só o intervalo)
+2003-04-0088,2003/04,Fase única,,13,,,Assaut,Golden Star (Martinica),3,0,,,,,,,RSSSF,rsssf:martin04:164,,data entre 20/12/2003 e 21/12/2003 (a página dá só o intervalo)
+2003-04-0089,2003/04,Fase única,,13,,,RC Rivière-Pilote,US Robert,4,2,,,,,,,RSSSF,rsssf:martin04:165,,data entre 20/12/2003 e 21/12/2003 (a página dá só o intervalo)
+2003-04-0090,2003/04,Fase única,,13,,,Club Colonial,Etoile de Basse-Pointe,1,2,,,,,,,RSSSF,rsssf:martin04:166,,inferred; 2-1?; data entre 20/12/2003 e 21/12/2003 (a página dá só o intervalo)
+2003-04-0091,2003/04,Fase única,,13,,,CS Case-Pilote,Aiglon du Lamentin,4,1,,,,,,,RSSSF,rsssf:martin04:167,,data entre 20/12/2003 e 21/12/2003 (a página dá só o intervalo)
+2003-04-0092,2003/04,Fase única,,13,,,Santana (Martinica),Club Péléen,2,1,,,,,,,RSSSF,rsssf:martin04:168,,data entre 20/12/2003 e 21/12/2003 (a página dá só o intervalo)
+2003-04-0093,2003/04,Fase única,,13,,,Samaritaine,CS Vauclinois,0,0,,,,,,,RSSSF,rsssf:martin04:169,,data entre 20/12/2003 e 21/12/2003 (a página dá só o intervalo)
 2003-04-0094,2003/04,Fase única,,14,2004-01-17,,CS Case-Pilote,New Club (Martinica),3,1,,,,,,,RSSSF,rsssf:martin04:172,,
 2003-04-0095,2003/04,Fase única,,14,2004-01-17,,Etoile de Basse-Pointe,CS Vauclinois,2,1,,,,,,,RSSSF,rsssf:martin04:173,,
 2003-04-0096,2003/04,Fase única,,14,2004-01-17,,Club Franciscain,Golden Star (Martinica),2,1,,,,,,,RSSSF,rsssf:martin04:174,,
@@ -1261,7 +1268,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-04-0111,2003/04,Fase única,,16,2004-02-02,,RC Rivière-Pilote,Golden Star (Martinica),1,0,,,,,,,RSSSF,rsssf:martin04:197,,
 2003-04-0112,2003/04,Fase única,,16,2004-02-02,,Club Franciscain,Assaut,2,0,,,,,,,RSSSF,rsssf:martin04:198,,
 2003-04-0113,2003/04,Fase única,,16,2004-02-02,,Club Colonial,Aiglon du Lamentin,1,2,,,,,,,RSSSF,rsssf:martin04:199,,
-2003-04-0114,2003/04,Fase única,,16,,,CS Case-Pilote,Samaritaine,0,0,,,,,,,RSSSF,rsssf:martin04:201,,
+2003-04-0114,2003/04,Fase única,,16,,,CS Case-Pilote,Samaritaine,0,0,,,,,,,RSSSF,rsssf:martin04:201,,data entre 21/02/2004 e 22/02/2004 (a página dá só o intervalo)
 2003-04-0115,2003/04,Fase única,,17,2004-02-07,,Samaritaine,RC Rivière-Pilote,1,1,,,,,,,RSSSF,rsssf:martin04:205,,
 2003-04-0116,2003/04,Fase única,,17,2004-02-07,,CS Vauclinois,Club Franciscain,1,2,,,,,,,RSSSF,rsssf:martin04:206,,
 2003-04-0117,2003/04,Fase única,,17,2004-02-07,,US Robert,Club Péléen,1,0,,,,,,,RSSSF,rsssf:martin04:207,,
@@ -1269,18 +1276,18 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-04-0119,2003/04,Fase única,,17,2004-02-08,,Aiglon du Lamentin,Etoile de Basse-Pointe,0,0,,,,,,,RSSSF,rsssf:martin04:210,,
 2003-04-0120,2003/04,Fase única,,17,2004-02-08,,Assaut,CS Case-Pilote,1,3,,,,,,,RSSSF,rsssf:martin04:211,,
 2003-04-0121,2003/04,Fase única,,17,2004-02-08,,Golden Star (Martinica),Santana (Martinica),0,0,,,,,,,RSSSF,rsssf:martin04:212,,
-2003-04-0122,2003/04,Fase única,,18,,,Club Colonial,Golden Star (Martinica),2,0,,,,,,,RSSSF,rsssf:martin04:216,,
-2003-04-0123,2003/04,Fase única,,18,,,Santana (Martinica),Samaritaine,3,2,,,,,,,RSSSF,rsssf:martin04:217,,
-2003-04-0124,2003/04,Fase única,,18,,,US Robert,CS Vauclinois,1,0,,,,,,,RSSSF,rsssf:martin04:218,,
-2003-04-0125,2003/04,Fase única,,18,,,Etoile de Basse-Pointe,New Club (Martinica),1,0,,,,,,,RSSSF,rsssf:martin04:219,,
+2003-04-0122,2003/04,Fase única,,18,,,Club Colonial,Golden Star (Martinica),2,0,,,,,,,RSSSF,rsssf:martin04:216,,data entre 06/03/2004 e 07/03/2004 (a página dá só o intervalo)
+2003-04-0123,2003/04,Fase única,,18,,,Santana (Martinica),Samaritaine,3,2,,,,,,,RSSSF,rsssf:martin04:217,,data entre 06/03/2004 e 07/03/2004 (a página dá só o intervalo)
+2003-04-0124,2003/04,Fase única,,18,,,US Robert,CS Vauclinois,1,0,,,,,,,RSSSF,rsssf:martin04:218,,data entre 06/03/2004 e 07/03/2004 (a página dá só o intervalo)
+2003-04-0125,2003/04,Fase única,,18,,,Etoile de Basse-Pointe,New Club (Martinica),1,0,,,,,,,RSSSF,rsssf:martin04:219,,data entre 06/03/2004 e 07/03/2004 (a página dá só o intervalo)
 2003-04-0126,2003/04,Fase única,,18,2004-03-10,,Club Péléen,Aiglon du Lamentin,0,0,,,,,,,RSSSF,rsssf:martin04:221,,
 2003-04-0127,2003/04,Fase única,,18,2004-03-10,,RC Rivière-Pilote,Assaut,1,1,,,,,,,RSSSF,rsssf:martin04:222,,
 2003-04-0128,2003/04,Fase única,,18,2004-03-13,,CS Case-Pilote,Club Franciscain,0,1,,,,,,,RSSSF,rsssf:martin04:224,,
-2003-04-0129,2003/04,Fase única,,19,,,New Club (Martinica),Club Péléen,0,1,,,,,,,RSSSF,rsssf:martin04:228,,
-2003-04-0130,2003/04,Fase única,,19,,,Golden Star (Martinica),Etoile de Basse-Pointe,1,3,,,,,,,RSSSF,rsssf:martin04:229,,
-2003-04-0131,2003/04,Fase única,,19,,,Samaritaine,Club Colonial,2,3,,,,,,,RSSSF,rsssf:martin04:230,,
-2003-04-0132,2003/04,Fase única,,19,,,Assaut,Santana (Martinica),0,1,,,,,,,RSSSF,rsssf:martin04:231,,
-2003-04-0133,2003/04,Fase única,,19,,,Aiglon du Lamentin,US Robert,1,0,,,,,,,RSSSF,rsssf:martin04:232,,
+2003-04-0129,2003/04,Fase única,,19,,,New Club (Martinica),Club Péléen,0,1,,,,,,,RSSSF,rsssf:martin04:228,,data entre 13/03/2004 e 14/03/2004 (a página dá só o intervalo)
+2003-04-0130,2003/04,Fase única,,19,,,Golden Star (Martinica),Etoile de Basse-Pointe,1,3,,,,,,,RSSSF,rsssf:martin04:229,,data entre 13/03/2004 e 14/03/2004 (a página dá só o intervalo)
+2003-04-0131,2003/04,Fase única,,19,,,Samaritaine,Club Colonial,2,3,,,,,,,RSSSF,rsssf:martin04:230,,data entre 13/03/2004 e 14/03/2004 (a página dá só o intervalo)
+2003-04-0132,2003/04,Fase única,,19,,,Assaut,Santana (Martinica),0,1,,,,,,,RSSSF,rsssf:martin04:231,,data entre 13/03/2004 e 14/03/2004 (a página dá só o intervalo)
+2003-04-0133,2003/04,Fase única,,19,,,Aiglon du Lamentin,US Robert,1,0,,,,,,,RSSSF,rsssf:martin04:232,,data entre 13/03/2004 e 14/03/2004 (a página dá só o intervalo)
 2003-04-0134,2003/04,Fase única,,19,2004-04-10,,Club Franciscain,RC Rivière-Pilote,1,0,,,,,,,RSSSF,rsssf:martin04:234,,
 2003-04-0135,2003/04,Fase única,,19,,,CS Vauclinois,CS Case-Pilote,1,2,,,,,,,RSSSF,rsssf:martin04:236,,inferred
 2003-04-0136,2003/04,Fase única,,20,2004-03-20,,Club Colonial,Assaut,5,0,,,,,,,RSSSF,rsssf:martin04:239,,
@@ -1430,13 +1437,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-05-0096,2004/05,Fase única,,14,2005-02-19,,Club Franciscain,Olympique (Martinica),4,0,,,,,,,RSSSF,rsssf:martin05:184,,
 2004-05-0097,2004/05,Fase única,,14,2005-02-19,,CS Case-Pilote,La Gauloise de Trinité,2,2,,,,,,,RSSSF,rsssf:martin05:185,,
 2004-05-0098,2004/05,Fase única,,14,2005-02-19,,Etoile de Basse-Pointe,RC Saint-Joseph,0,0,,,,,,,RSSSF,rsssf:martin05:186,,
-2004-05-0099,2004/05,Fase única,,15,,,Club Colonial,Eclair (Martinica),2,2,,,,,,,RSSSF,rsssf:martin05:189,,
-2004-05-0100,2004/05,Fase única,,15,,,RC Rivière-Pilote,Etoile de Basse-Pointe,0,0,,,,,,,RSSSF,rsssf:martin05:190,,
-2004-05-0101,2004/05,Fase única,,15,,,Club Péléen,Aiglon du Lamentin,1,1,,,,,,,RSSSF,rsssf:martin05:191,,
-2004-05-0102,2004/05,Fase única,,15,,,RC Saint-Joseph,CS Case-Pilote,1,1,,,,,,,RSSSF,rsssf:martin05:192,,
-2004-05-0103,2004/05,Fase única,,15,,,US Robert,Santana (Martinica),1,1,,,,,,,RSSSF,rsssf:martin05:193,,
-2004-05-0104,2004/05,Fase única,,15,,,La Gauloise de Trinité,Club Franciscain,0,3,,,,,,,RSSSF,rsssf:martin05:194,,
-2004-05-0105,2004/05,Fase única,,15,,,Olympique (Martinica),Samaritaine,2,0,,,,,,,RSSSF,rsssf:martin05:195,,
+2004-05-0099,2004/05,Fase única,,15,,,Club Colonial,Eclair (Martinica),2,2,,,,,,,RSSSF,rsssf:martin05:189,,data entre 26/02/2005 e 27/02/2005 (a página dá só o intervalo)
+2004-05-0100,2004/05,Fase única,,15,,,RC Rivière-Pilote,Etoile de Basse-Pointe,0,0,,,,,,,RSSSF,rsssf:martin05:190,,data entre 26/02/2005 e 27/02/2005 (a página dá só o intervalo)
+2004-05-0101,2004/05,Fase única,,15,,,Club Péléen,Aiglon du Lamentin,1,1,,,,,,,RSSSF,rsssf:martin05:191,,data entre 26/02/2005 e 27/02/2005 (a página dá só o intervalo)
+2004-05-0102,2004/05,Fase única,,15,,,RC Saint-Joseph,CS Case-Pilote,1,1,,,,,,,RSSSF,rsssf:martin05:192,,data entre 26/02/2005 e 27/02/2005 (a página dá só o intervalo)
+2004-05-0103,2004/05,Fase única,,15,,,US Robert,Santana (Martinica),1,1,,,,,,,RSSSF,rsssf:martin05:193,,data entre 26/02/2005 e 27/02/2005 (a página dá só o intervalo)
+2004-05-0104,2004/05,Fase única,,15,,,La Gauloise de Trinité,Club Franciscain,0,3,,,,,,,RSSSF,rsssf:martin05:194,,data entre 26/02/2005 e 27/02/2005 (a página dá só o intervalo)
+2004-05-0105,2004/05,Fase única,,15,,,Olympique (Martinica),Samaritaine,2,0,,,,,,,RSSSF,rsssf:martin05:195,,data entre 26/02/2005 e 27/02/2005 (a página dá só o intervalo)
 2004-05-0106,2004/05,Fase única,,16,2005-03-04,,Eclair (Martinica),Club Péléen,2,0,,,,,,,RSSSF,rsssf:martin05:199,,
 2004-05-0107,2004/05,Fase única,,16,2005-03-05,,Olympique (Martinica),US Robert,1,1,,,,,,,RSSSF,rsssf:martin05:201,,
 2004-05-0108,2004/05,Fase única,,16,2005-03-05,,Etoile de Basse-Pointe,Club Colonial,1,2,,,,,,,RSSSF,rsssf:martin05:202,,
@@ -1444,12 +1451,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-05-0110,2004/05,Fase única,,16,,,Club Franciscain,RC Saint-Joseph,3,1,,,,,,,RSSSF,rsssf:martin05:205,,
 2004-05-0111,2004/05,Fase única,,16,,,CS Case-Pilote,RC Rivière-Pilote,1,1,,,,,,,RSSSF,rsssf:martin05:206,,
 2004-05-0112,2004/05,Fase única,,16,2005-04-20,,Aiglon du Lamentin,Santana (Martinica),1,1,,,,,,,RSSSF,rsssf:martin05:208,,
-2004-05-0113,2004/05,Fase única,,17,,,Club Colonial,CS Case-Pilote,1,0,,,,,,,RSSSF,rsssf:martin05:212,,
-2004-05-0114,2004/05,Fase única,,17,,,Club Péléen,Etoile de Basse-Pointe,3,2,,,,,,,RSSSF,rsssf:martin05:213,,
-2004-05-0115,2004/05,Fase única,,17,,,RC Saint-Joseph,Samaritaine,4,0,,,,,,,RSSSF,rsssf:martin05:214,,
-2004-05-0116,2004/05,Fase única,,17,,,Santana (Martinica),Eclair (Martinica),0,0,,,,,,,RSSSF,rsssf:martin05:215,,
-2004-05-0117,2004/05,Fase única,,17,,,La Gauloise de Trinité,Olympique (Martinica),2,3,,,,,,,RSSSF,rsssf:martin05:216,,
-2004-05-0118,2004/05,Fase única,,17,,,US Robert,Aiglon du Lamentin,0,3,,,,,,,RSSSF,rsssf:martin05:217,,
+2004-05-0113,2004/05,Fase única,,17,,,Club Colonial,CS Case-Pilote,1,0,,,,,,,RSSSF,rsssf:martin05:212,,data entre 13/03/2005 e 14/03/2005 (a página dá só o intervalo)
+2004-05-0114,2004/05,Fase única,,17,,,Club Péléen,Etoile de Basse-Pointe,3,2,,,,,,,RSSSF,rsssf:martin05:213,,data entre 13/03/2005 e 14/03/2005 (a página dá só o intervalo)
+2004-05-0115,2004/05,Fase única,,17,,,RC Saint-Joseph,Samaritaine,4,0,,,,,,,RSSSF,rsssf:martin05:214,,data entre 13/03/2005 e 14/03/2005 (a página dá só o intervalo)
+2004-05-0116,2004/05,Fase única,,17,,,Santana (Martinica),Eclair (Martinica),0,0,,,,,,,RSSSF,rsssf:martin05:215,,data entre 13/03/2005 e 14/03/2005 (a página dá só o intervalo)
+2004-05-0117,2004/05,Fase única,,17,,,La Gauloise de Trinité,Olympique (Martinica),2,3,,,,,,,RSSSF,rsssf:martin05:216,,data entre 13/03/2005 e 14/03/2005 (a página dá só o intervalo)
+2004-05-0118,2004/05,Fase única,,17,,,US Robert,Aiglon du Lamentin,0,3,,,,,,,RSSSF,rsssf:martin05:217,,data entre 13/03/2005 e 14/03/2005 (a página dá só o intervalo)
 2004-05-0119,2004/05,Fase única,,17,2005-03-16,,RC Rivière-Pilote,Club Franciscain,1,0,,,,,,,RSSSF,rsssf:martin05:219,,
 2004-05-0120,2004/05,Fase única,,18,2005-03-18,,CS Case-Pilote,Club Péléen,0,1,,,,,,,RSSSF,rsssf:martin05:223,,
 2004-05-0121,2004/05,Fase única,,18,2005-03-19,,Club Colonial,Club Franciscain,1,0,,,,,,,RSSSF,rsssf:martin05:225,,
@@ -1528,31 +1535,31 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-06-0012,2005/06,Fase única,,2,2005-09-17,,US Diamantinoise,Samaritaine,2,3,,,,,,,RSSSF,rsssf:martin06:57,,
 2005-06-0013,2005/06,Fase única,,2,2005-09-17,,RC Saint-Joseph,Golden Star (Martinica),0,3,,,,,,,RSSSF,rsssf:martin06:58,,
 2005-06-0014,2005/06,Fase única,,2,2005-09-17,,RC Rivière-Pilote,Club Péléen,4,0,,,,,,,RSSSF,rsssf:martin06:59,,
-2005-06-0015,2005/06,Fase única,,3,,,Golden Star (Martinica),Aiglon du Lamentin,1,3,,,,,,,RSSSF,rsssf:martin06:62,,
-2005-06-0016,2005/06,Fase única,,3,,,Club Péléen,Club Franciscain,2,2,,,,,,,RSSSF,rsssf:martin06:63,,
-2005-06-0017,2005/06,Fase única,,3,,,CS Case-Pilote,Club Colonial,1,1,,,,,,,RSSSF,rsssf:martin06:64,,
-2005-06-0018,2005/06,Fase única,,3,,,US Diamantinoise,RC Saint-Joseph,0,1,,,,,,,RSSSF,rsssf:martin06:65,,
-2005-06-0019,2005/06,Fase única,,3,,,CS Vauclinois,RC Rivière-Pilote,1,2,,,,,,,RSSSF,rsssf:martin06:66,,
-2005-06-0020,2005/06,Fase única,,3,,,Samaritaine,Eclair (Martinica),2,0,,,,,,,RSSSF,rsssf:martin06:67,,
-2005-06-0021,2005/06,Fase única,,3,,,US Robert,Silver Star,4,1,,,,,,,RSSSF,rsssf:martin06:68,,
-2005-06-0022,2005/06,Fase única,,4,,,Silver Star,Golden Star (Martinica),1,2,,,,,,,RSSSF,rsssf:martin06:71,,
-2005-06-0023,2005/06,Fase única,,4,,,RC Rivière-Pilote,US Robert,3,1,,,,,,,RSSSF,rsssf:martin06:72,,
-2005-06-0024,2005/06,Fase única,,4,,,Aiglon du Lamentin,US Diamantinoise,2,2,,,,,,,RSSSF,rsssf:martin06:73,,
-2005-06-0025,2005/06,Fase única,,4,,,Club Colonial,Club Péléen,0,1,,,,,,,RSSSF,rsssf:martin06:74,,
-2005-06-0026,2005/06,Fase única,,4,,,Club Franciscain,CS Vauclinois,1,0,,,,,,,RSSSF,rsssf:martin06:75,,
-2005-06-0027,2005/06,Fase única,,4,,,Eclair (Martinica),CS Case-Pilote,2,1,,,,,,,RSSSF,rsssf:martin06:76,,
-2005-06-0028,2005/06,Fase única,,4,,,RC Saint-Joseph,Samaritaine,2,1,,,,,,,RSSSF,rsssf:martin06:77,,
-2005-06-0029,2005/06,Fase única,,5,,,Golden Star (Martinica),RC Rivière-Pilote,0,0,,,,,,,RSSSF,rsssf:martin06:81,,
-2005-06-0030,2005/06,Fase única,,5,,,US Robert,Club Franciscain,1,1,,,,,,,RSSSF,rsssf:martin06:82,,
-2005-06-0031,2005/06,Fase única,,5,,,US Diamantinoise,Silver Star,3,0,,,,,,,RSSSF,rsssf:martin06:83,,
-2005-06-0032,2005/06,Fase única,,5,,,CS Vauclinois,Club Colonial,0,2,,,,,,,RSSSF,rsssf:martin06:84,,
-2005-06-0033,2005/06,Fase única,,5,,,Samaritaine,CS Case-Pilote,1,1,,,,,,,RSSSF,rsssf:martin06:85,,
+2005-06-0015,2005/06,Fase única,,3,,,Golden Star (Martinica),Aiglon du Lamentin,1,3,,,,,,,RSSSF,rsssf:martin06:62,,data entre 08/10/2005 e 09/10/2005 (a página dá só o intervalo)
+2005-06-0016,2005/06,Fase única,,3,,,Club Péléen,Club Franciscain,2,2,,,,,,,RSSSF,rsssf:martin06:63,,data entre 08/10/2005 e 09/10/2005 (a página dá só o intervalo)
+2005-06-0017,2005/06,Fase única,,3,,,CS Case-Pilote,Club Colonial,1,1,,,,,,,RSSSF,rsssf:martin06:64,,data entre 08/10/2005 e 09/10/2005 (a página dá só o intervalo)
+2005-06-0018,2005/06,Fase única,,3,,,US Diamantinoise,RC Saint-Joseph,0,1,,,,,,,RSSSF,rsssf:martin06:65,,data entre 08/10/2005 e 09/10/2005 (a página dá só o intervalo)
+2005-06-0019,2005/06,Fase única,,3,,,CS Vauclinois,RC Rivière-Pilote,1,2,,,,,,,RSSSF,rsssf:martin06:66,,data entre 08/10/2005 e 09/10/2005 (a página dá só o intervalo)
+2005-06-0020,2005/06,Fase única,,3,,,Samaritaine,Eclair (Martinica),2,0,,,,,,,RSSSF,rsssf:martin06:67,,data entre 08/10/2005 e 09/10/2005 (a página dá só o intervalo)
+2005-06-0021,2005/06,Fase única,,3,,,US Robert,Silver Star,4,1,,,,,,,RSSSF,rsssf:martin06:68,,data entre 08/10/2005 e 09/10/2005 (a página dá só o intervalo)
+2005-06-0022,2005/06,Fase única,,4,,,Silver Star,Golden Star (Martinica),1,2,,,,,,,RSSSF,rsssf:martin06:71,,data entre 15/10/2005 e 16/10/2005 (a página dá só o intervalo)
+2005-06-0023,2005/06,Fase única,,4,,,RC Rivière-Pilote,US Robert,3,1,,,,,,,RSSSF,rsssf:martin06:72,,data entre 15/10/2005 e 16/10/2005 (a página dá só o intervalo)
+2005-06-0024,2005/06,Fase única,,4,,,Aiglon du Lamentin,US Diamantinoise,2,2,,,,,,,RSSSF,rsssf:martin06:73,,data entre 15/10/2005 e 16/10/2005 (a página dá só o intervalo)
+2005-06-0025,2005/06,Fase única,,4,,,Club Colonial,Club Péléen,0,1,,,,,,,RSSSF,rsssf:martin06:74,,data entre 15/10/2005 e 16/10/2005 (a página dá só o intervalo)
+2005-06-0026,2005/06,Fase única,,4,,,Club Franciscain,CS Vauclinois,1,0,,,,,,,RSSSF,rsssf:martin06:75,,data entre 15/10/2005 e 16/10/2005 (a página dá só o intervalo)
+2005-06-0027,2005/06,Fase única,,4,,,Eclair (Martinica),CS Case-Pilote,2,1,,,,,,,RSSSF,rsssf:martin06:76,,data entre 15/10/2005 e 16/10/2005 (a página dá só o intervalo)
+2005-06-0028,2005/06,Fase única,,4,,,RC Saint-Joseph,Samaritaine,2,1,,,,,,,RSSSF,rsssf:martin06:77,,data entre 15/10/2005 e 16/10/2005 (a página dá só o intervalo)
+2005-06-0029,2005/06,Fase única,,5,,,Golden Star (Martinica),RC Rivière-Pilote,0,0,,,,,,,RSSSF,rsssf:martin06:81,,data entre 22/10/2005 e 23/10/2005 (a página dá só o intervalo)
+2005-06-0030,2005/06,Fase única,,5,,,US Robert,Club Franciscain,1,1,,,,,,,RSSSF,rsssf:martin06:82,,data entre 22/10/2005 e 23/10/2005 (a página dá só o intervalo)
+2005-06-0031,2005/06,Fase única,,5,,,US Diamantinoise,Silver Star,3,0,,,,,,,RSSSF,rsssf:martin06:83,,data entre 22/10/2005 e 23/10/2005 (a página dá só o intervalo)
+2005-06-0032,2005/06,Fase única,,5,,,CS Vauclinois,Club Colonial,0,2,,,,,,,RSSSF,rsssf:martin06:84,,data entre 22/10/2005 e 23/10/2005 (a página dá só o intervalo)
+2005-06-0033,2005/06,Fase única,,5,,,Samaritaine,CS Case-Pilote,1,1,,,,,,,RSSSF,rsssf:martin06:85,,data entre 22/10/2005 e 23/10/2005 (a página dá só o intervalo)
 2005-06-0034,2005/06,Fase única,,5,2005-10-28,,RC Saint-Joseph,Aiglon du Lamentin,2,2,,,,,,,RSSSF,rsssf:martin06:87,,
 2005-06-0035,2005/06,Fase única,,5,2005-10-28,,Club Péléen,Eclair (Martinica),2,0,,,,,,,RSSSF,rsssf:martin06:88,,
-2005-06-0036,2005/06,Fase única,,7,,,Club Péléen,Samaritaine,1,0,,,,,,,RSSSF,rsssf:martin06:92,,
-2005-06-0037,2005/06,Fase única,,7,,,Aiglon du Lamentin,Silver Star,3,0,,,,,,,RSSSF,rsssf:martin06:93,,
-2005-06-0038,2005/06,Fase única,,7,,,US Robert,Eclair (Martinica),1,1,,,,,,,RSSSF,rsssf:martin06:94,,
-2005-06-0039,2005/06,Fase única,,7,,,CS Vauclinois,CS Case-Pilote,0,1,,,,,,,RSSSF,rsssf:martin06:95,,
+2005-06-0036,2005/06,Fase única,,7,,,Club Péléen,Samaritaine,1,0,,,,,,,RSSSF,rsssf:martin06:92,,data entre 05/11/2005 e 06/11/2005 (a página dá só o intervalo)
+2005-06-0037,2005/06,Fase única,,7,,,Aiglon du Lamentin,Silver Star,3,0,,,,,,,RSSSF,rsssf:martin06:93,,data entre 05/11/2005 e 06/11/2005 (a página dá só o intervalo)
+2005-06-0038,2005/06,Fase única,,7,,,US Robert,Eclair (Martinica),1,1,,,,,,,RSSSF,rsssf:martin06:94,,data entre 05/11/2005 e 06/11/2005 (a página dá só o intervalo)
+2005-06-0039,2005/06,Fase única,,7,,,CS Vauclinois,CS Case-Pilote,0,1,,,,,,,RSSSF,rsssf:martin06:95,,data entre 05/11/2005 e 06/11/2005 (a página dá só o intervalo)
 2005-06-0040,2005/06,Fase única,,7,2005-12-21,,RC Saint-Joseph,RC Rivière-Pilote,0,1,,,,,,,RSSSF,rsssf:martin06:97,,
 2005-06-0041,2005/06,Fase única,,7,,,Club Colonial,Golden Star (Martinica),1,0,,,,,,,RSSSF,rsssf:martin06:99,,
 2005-06-0042,2005/06,Fase única,,7,2006-02-12,,Club Franciscain,US Diamantinoise,3,2,,,,,,,RSSSF,rsssf:martin06:101,,
@@ -1577,20 +1584,20 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-06-0061,2005/06,Fase única,,9,2005-11-20,,Golden Star (Martinica),CS Case-Pilote,0,1,,,,,,,RSSSF,rsssf:martin06:131,,
 2005-06-0062,2005/06,Fase única,,9,2005-11-20,,Silver Star,RC Rivière-Pilote,0,3,,,,,,,RSSSF,rsssf:martin06:132,,
 2005-06-0063,2005/06,Fase única,,9,2005-12-21,,Aiglon du Lamentin,Club Franciscain,2,5,,,,,,,RSSSF,rsssf:martin06:134,,
-2005-06-0064,2005/06,Fase única,,10,,,Club Colonial,Aiglon du Lamentin,0,0,,,,,,,RSSSF,rsssf:martin06:137,,inferred; reported 0-1
-2005-06-0065,2005/06,Fase única,,10,,,Club Franciscain,Silver Star,2,1,,,,,,,RSSSF,rsssf:martin06:138,,
-2005-06-0066,2005/06,Fase única,,10,,,Club Péléen,Golden Star (Martinica),1,0,,,,,,,RSSSF,rsssf:martin06:139,,
-2005-06-0067,2005/06,Fase única,,10,,,CS Case-Pilote,US Diamantinoise,0,1,,,,,,,RSSSF,rsssf:martin06:140,,
-2005-06-0068,2005/06,Fase única,,10,,,CS Vauclinois,US Robert,2,3,,,,,,,RSSSF,rsssf:martin06:141,,
-2005-06-0069,2005/06,Fase única,,10,,,Eclair (Martinica),RC Saint-Joseph,2,2,,,,,,,RSSSF,rsssf:martin06:142,,
-2005-06-0070,2005/06,Fase única,,10,,,Samaritaine,RC Rivière-Pilote,1,3,,,,,,,RSSSF,rsssf:martin06:143,,
-2005-06-0071,2005/06,Fase única,,11,,,Golden Star (Martinica),CS Vauclinois,1,0,,,,,,,RSSSF,rsssf:martin06:146,,
-2005-06-0072,2005/06,Fase única,,11,,,RC Saint-Joseph,CS Case-Pilote,0,3,,,,,,,RSSSF,rsssf:martin06:147,,
-2005-06-0073,2005/06,Fase única,,11,,,US Robert,Samaritaine,0,1,,,,,,,RSSSF,rsssf:martin06:148,,
-2005-06-0074,2005/06,Fase única,,11,,,US Diamantinoise,Club Péléen,1,1,,,,,,,RSSSF,rsssf:martin06:149,,
-2005-06-0075,2005/06,Fase única,,11,,,Silver Star,Club Colonial,3,0,,,,,,,RSSSF,rsssf:martin06:150,,
-2005-06-0076,2005/06,Fase única,,11,,,Aiglon du Lamentin,Eclair (Martinica),0,1,,,,,,,RSSSF,rsssf:martin06:151,,
-2005-06-0077,2005/06,Fase única,,11,,,RC Rivière-Pilote,Club Franciscain,1,0,,,,,,,RSSSF,rsssf:martin06:152,,awarded to Franciscain revoked on appeal
+2005-06-0064,2005/06,Fase única,,10,,,Club Colonial,Aiglon du Lamentin,0,0,,,,,,,RSSSF,rsssf:martin06:137,,inferred; reported 0-1; data entre 26/11/2005 e 27/11/2005 (a página dá só o intervalo)
+2005-06-0065,2005/06,Fase única,,10,,,Club Franciscain,Silver Star,2,1,,,,,,,RSSSF,rsssf:martin06:138,,data entre 26/11/2005 e 27/11/2005 (a página dá só o intervalo)
+2005-06-0066,2005/06,Fase única,,10,,,Club Péléen,Golden Star (Martinica),1,0,,,,,,,RSSSF,rsssf:martin06:139,,data entre 26/11/2005 e 27/11/2005 (a página dá só o intervalo)
+2005-06-0067,2005/06,Fase única,,10,,,CS Case-Pilote,US Diamantinoise,0,1,,,,,,,RSSSF,rsssf:martin06:140,,data entre 26/11/2005 e 27/11/2005 (a página dá só o intervalo)
+2005-06-0068,2005/06,Fase única,,10,,,CS Vauclinois,US Robert,2,3,,,,,,,RSSSF,rsssf:martin06:141,,data entre 26/11/2005 e 27/11/2005 (a página dá só o intervalo)
+2005-06-0069,2005/06,Fase única,,10,,,Eclair (Martinica),RC Saint-Joseph,2,2,,,,,,,RSSSF,rsssf:martin06:142,,data entre 26/11/2005 e 27/11/2005 (a página dá só o intervalo)
+2005-06-0070,2005/06,Fase única,,10,,,Samaritaine,RC Rivière-Pilote,1,3,,,,,,,RSSSF,rsssf:martin06:143,,data entre 26/11/2005 e 27/11/2005 (a página dá só o intervalo)
+2005-06-0071,2005/06,Fase única,,11,,,Golden Star (Martinica),CS Vauclinois,1,0,,,,,,,RSSSF,rsssf:martin06:146,,data entre 03/12/2005 e 04/12/2005 (a página dá só o intervalo)
+2005-06-0072,2005/06,Fase única,,11,,,RC Saint-Joseph,CS Case-Pilote,0,3,,,,,,,RSSSF,rsssf:martin06:147,,data entre 03/12/2005 e 04/12/2005 (a página dá só o intervalo)
+2005-06-0073,2005/06,Fase única,,11,,,US Robert,Samaritaine,0,1,,,,,,,RSSSF,rsssf:martin06:148,,data entre 03/12/2005 e 04/12/2005 (a página dá só o intervalo)
+2005-06-0074,2005/06,Fase única,,11,,,US Diamantinoise,Club Péléen,1,1,,,,,,,RSSSF,rsssf:martin06:149,,data entre 03/12/2005 e 04/12/2005 (a página dá só o intervalo)
+2005-06-0075,2005/06,Fase única,,11,,,Silver Star,Club Colonial,3,0,,,,,,,RSSSF,rsssf:martin06:150,,data entre 03/12/2005 e 04/12/2005 (a página dá só o intervalo)
+2005-06-0076,2005/06,Fase única,,11,,,Aiglon du Lamentin,Eclair (Martinica),0,1,,,,,,,RSSSF,rsssf:martin06:151,,data entre 03/12/2005 e 04/12/2005 (a página dá só o intervalo)
+2005-06-0077,2005/06,Fase única,,11,,,RC Rivière-Pilote,Club Franciscain,1,0,,,,,,,RSSSF,rsssf:martin06:152,,awarded to Franciscain revoked on appeal; data entre 03/12/2005 e 04/12/2005 (a página dá só o intervalo)
 2005-06-0078,2005/06,Fase única,,12,2005-12-10,,Club Colonial,RC Rivière-Pilote,1,3,,,,,,,RSSSF,rsssf:martin06:156,,inferred; reported 1-2
 2005-06-0079,2005/06,Fase única,,12,2005-12-10,,Club Péléen,RC Saint-Joseph,2,2,,,,,,,RSSSF,rsssf:martin06:157,,
 2005-06-0080,2005/06,Fase única,,12,2005-12-10,,CS Vauclinois,US Diamantinoise,2,3,,,,,,,RSSSF,rsssf:martin06:158,,
@@ -1598,13 +1605,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-06-0082,2005/06,Fase única,,12,2005-12-10,,CS Case-Pilote,Aiglon du Lamentin,0,2,,,,,,,RSSSF,rsssf:martin06:160,,
 2005-06-0083,2005/06,Fase única,,12,2005-12-10,,Eclair (Martinica),Silver Star,1,1,,,,,,,RSSSF,rsssf:martin06:161,,
 2005-06-0084,2005/06,Fase única,,12,2005-12-14,,Club Franciscain,Samaritaine,5,0,,,,,,,RSSSF,rsssf:martin06:163,,
-2005-06-0085,2005/06,Fase única,,13,,,Club Franciscain,Club Colonial,0,0,,,,,,,RSSSF,rsssf:martin06:166,,
-2005-06-0086,2005/06,Fase única,,13,,,Aiglon du Lamentin,Club Péléen,1,1,,,,,,,RSSSF,rsssf:martin06:167,,
-2005-06-0087,2005/06,Fase única,,13,,,US Diamantinoise,US Robert,2,0,,,,,,,RSSSF,rsssf:martin06:168,,
-2005-06-0088,2005/06,Fase única,,13,,,Silver Star,CS Case-Pilote,0,1,,,,,,,RSSSF,rsssf:martin06:169,,
-2005-06-0089,2005/06,Fase única,,13,,,RC Rivière-Pilote,Eclair (Martinica),2,0,,,,,,,RSSSF,rsssf:martin06:170,,
-2005-06-0090,2005/06,Fase única,,13,,,Golden Star (Martinica),Samaritaine,0,1,,,,,,,RSSSF,rsssf:martin06:171,,
-2005-06-0091,2005/06,Fase única,,13,,,RC Saint-Joseph,CS Vauclinois,1,1,,,,,,,RSSSF,rsssf:martin06:172,,
+2005-06-0085,2005/06,Fase única,,13,,,Club Franciscain,Club Colonial,0,0,,,,,,,RSSSF,rsssf:martin06:166,,data entre 17/12/2005 e 18/12/2005 (a página dá só o intervalo)
+2005-06-0086,2005/06,Fase única,,13,,,Aiglon du Lamentin,Club Péléen,1,1,,,,,,,RSSSF,rsssf:martin06:167,,data entre 17/12/2005 e 18/12/2005 (a página dá só o intervalo)
+2005-06-0087,2005/06,Fase única,,13,,,US Diamantinoise,US Robert,2,0,,,,,,,RSSSF,rsssf:martin06:168,,data entre 17/12/2005 e 18/12/2005 (a página dá só o intervalo)
+2005-06-0088,2005/06,Fase única,,13,,,Silver Star,CS Case-Pilote,0,1,,,,,,,RSSSF,rsssf:martin06:169,,data entre 17/12/2005 e 18/12/2005 (a página dá só o intervalo)
+2005-06-0089,2005/06,Fase única,,13,,,RC Rivière-Pilote,Eclair (Martinica),2,0,,,,,,,RSSSF,rsssf:martin06:170,,data entre 17/12/2005 e 18/12/2005 (a página dá só o intervalo)
+2005-06-0090,2005/06,Fase única,,13,,,Golden Star (Martinica),Samaritaine,0,1,,,,,,,RSSSF,rsssf:martin06:171,,data entre 17/12/2005 e 18/12/2005 (a página dá só o intervalo)
+2005-06-0091,2005/06,Fase única,,13,,,RC Saint-Joseph,CS Vauclinois,1,1,,,,,,,RSSSF,rsssf:martin06:172,,data entre 17/12/2005 e 18/12/2005 (a página dá só o intervalo)
 2005-06-0092,2005/06,Fase única,,14,2006-01-07,,Silver Star,Club Péléen,0,0,,,,,,,RSSSF,rsssf:martin06:176,,
 2005-06-0093,2005/06,Fase única,,14,2006-01-07,,US Diamantinoise,Golden Star (Martinica),1,1,,,,,,,RSSSF,rsssf:martin06:177,,
 2005-06-0094,2005/06,Fase única,,14,2006-01-07,,RC Saint-Joseph,US Robert,2,1,,,,,,,RSSSF,rsssf:martin06:178,,
@@ -1704,17 +1711,17 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-07-0005,2006/07,Fase única,,1,2006-09-02,,Assaut,Golden Star (Martinica),2,2,,,,,,,RSSSF,rsssf:martin07:43,,
 2006-07-0006,2006/07,Fase única,,1,2006-09-02,,US Diamantinoise,CS Case-Pilote,0,0,,,,,,,RSSSF,rsssf:martin07:44,,
 2006-07-0007,2006/07,Fase única,,1,2006-09-02,,Aiglon du Lamentin,Good Luck,0,1,,,,,,,RSSSF,rsssf:martin07:45,,
-2006-07-0008,2006/07,Fase única,,2,,,Golden Star (Martinica),Aiglon du Lamentin,1,1,,,,,,,RSSSF,rsssf:martin07:48,,
-2006-07-0009,2006/07,Fase única,,2,,,Gri-Gri,RC Rivière-Pilote,2,2,,,,,,,RSSSF,rsssf:martin07:49,,
-2006-07-0010,2006/07,Fase única,,2,,,Club Franciscain,US Diamantinoise,3,1,,,,,,,RSSSF,rsssf:martin07:50,,
-2006-07-0011,2006/07,Fase única,,2,,,Club Péléen,Samaritaine,1,8,,,,,,,RSSSF,rsssf:martin07:51,,
-2006-07-0012,2006/07,Fase única,,2,,,Good Luck,RC Saint-Joseph,1,0,,,,,,,RSSSF,rsssf:martin07:52,,
-2006-07-0013,2006/07,Fase única,,2,,,CS Case-Pilote,Club Colonial,1,0,,,,,,,RSSSF,rsssf:martin07:53,,
-2006-07-0014,2006/07,Fase única,,2,,,Réveil Sportif,Assaut,0,0,,,,,,,RSSSF,rsssf:martin07:54,,
+2006-07-0008,2006/07,Fase única,,2,,,Golden Star (Martinica),Aiglon du Lamentin,1,1,,,,,,,RSSSF,rsssf:martin07:48,,data entre 06/09/2006 e 10/09/2006 (a página dá só o intervalo)
+2006-07-0009,2006/07,Fase única,,2,,,Gri-Gri,RC Rivière-Pilote,2,2,,,,,,,RSSSF,rsssf:martin07:49,,data entre 06/09/2006 e 10/09/2006 (a página dá só o intervalo)
+2006-07-0010,2006/07,Fase única,,2,,,Club Franciscain,US Diamantinoise,3,1,,,,,,,RSSSF,rsssf:martin07:50,,data entre 06/09/2006 e 10/09/2006 (a página dá só o intervalo)
+2006-07-0011,2006/07,Fase única,,2,,,Club Péléen,Samaritaine,1,8,,,,,,,RSSSF,rsssf:martin07:51,,data entre 06/09/2006 e 10/09/2006 (a página dá só o intervalo)
+2006-07-0012,2006/07,Fase única,,2,,,Good Luck,RC Saint-Joseph,1,0,,,,,,,RSSSF,rsssf:martin07:52,,data entre 06/09/2006 e 10/09/2006 (a página dá só o intervalo)
+2006-07-0013,2006/07,Fase única,,2,,,CS Case-Pilote,Club Colonial,1,0,,,,,,,RSSSF,rsssf:martin07:53,,data entre 06/09/2006 e 10/09/2006 (a página dá só o intervalo)
+2006-07-0014,2006/07,Fase única,,2,,,Réveil Sportif,Assaut,0,0,,,,,,,RSSSF,rsssf:martin07:54,,data entre 06/09/2006 e 10/09/2006 (a página dá só o intervalo)
 2006-07-0015,2006/07,Fase única,,3,2006-09-30,,US Diamantinoise,Good Luck,2,1,,,,,,,RSSSF,rsssf:martin07:58,,
 2006-07-0016,2006/07,Fase única,,3,2006-09-30,,RC Saint-Joseph,Golden Star (Martinica),2,3,,,,,,,RSSSF,rsssf:martin07:59,,
 2006-07-0017,2006/07,Fase única,,3,2006-09-30,,Gri-Gri,Club Péléen,1,3,,,,,,,RSSSF,rsssf:martin07:60,,
-2006-07-0018,2006/07,Fase única,,3,,,Samaritaine,CS Case-Pilote,3,0,,,,,,,RSSSF,rsssf:martin07:62,,
+2006-07-0018,2006/07,Fase única,,3,,,Samaritaine,CS Case-Pilote,3,0,,,,,,,RSSSF,rsssf:martin07:62,,data entre 18/11/2006 e 19/11/2006 (a página dá só o intervalo)
 2006-07-0019,2006/07,Fase única,,3,2006-11-25,,Club Franciscain,Club Colonial,3,1,,,,,,,RSSSF,rsssf:martin07:64,,
 2006-07-0020,2006/07,Fase única,,3,2006-11-29,,Aiglon du Lamentin,Réveil Sportif,1,0,,,,,,,RSSSF,rsssf:martin07:66,,
 2006-07-0021,2006/07,Fase única,,3,2006-12-13,,RC Rivière-Pilote,Assaut,4,1,,,,,,,RSSSF,rsssf:martin07:68,,
@@ -1732,34 +1739,34 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-07-0033,2006/07,Fase única,,5,,,Samaritaine,Good Luck,3,0,,,,,,,RSSSF,rsssf:martin07:84,,
 2006-07-0034,2006/07,Fase única,,5,,,US Diamantinoise,Réveil Sportif,0,2,,,,,,,RSSSF,rsssf:martin07:85,,
 2006-07-0035,2006/07,Fase única,,5,,,Club Colonial,Golden Star (Martinica),0,2,,,,,,,RSSSF,rsssf:martin07:86,,
-2006-07-0036,2006/07,Fase única,,6,,,RC Rivière-Pilote,US Diamantinoise,3,0,,,,,,,RSSSF,rsssf:martin07:90,,
-2006-07-0037,2006/07,Fase única,,6,,,Réveil Sportif,Club Colonial,0,0,,,,,,,RSSSF,rsssf:martin07:91,,
-2006-07-0038,2006/07,Fase única,,6,,,Assaut,RC Saint-Joseph,3,0,,,,,,,RSSSF,rsssf:martin07:92,,
-2006-07-0039,2006/07,Fase única,,6,,,Good Luck,Club Péléen,2,1,,,,,,,RSSSF,rsssf:martin07:93,,
-2006-07-0040,2006/07,Fase única,,6,,,Aiglon du Lamentin,Gri-Gri,1,1,,,,,,,RSSSF,rsssf:martin07:94,,
+2006-07-0036,2006/07,Fase única,,6,,,RC Rivière-Pilote,US Diamantinoise,3,0,,,,,,,RSSSF,rsssf:martin07:90,,data entre 18/11/2006 e 19/11/2006 (a página dá só o intervalo)
+2006-07-0037,2006/07,Fase única,,6,,,Réveil Sportif,Club Colonial,0,0,,,,,,,RSSSF,rsssf:martin07:91,,data entre 18/11/2006 e 19/11/2006 (a página dá só o intervalo)
+2006-07-0038,2006/07,Fase única,,6,,,Assaut,RC Saint-Joseph,3,0,,,,,,,RSSSF,rsssf:martin07:92,,data entre 18/11/2006 e 19/11/2006 (a página dá só o intervalo)
+2006-07-0039,2006/07,Fase única,,6,,,Good Luck,Club Péléen,2,1,,,,,,,RSSSF,rsssf:martin07:93,,data entre 18/11/2006 e 19/11/2006 (a página dá só o intervalo)
+2006-07-0040,2006/07,Fase única,,6,,,Aiglon du Lamentin,Gri-Gri,1,1,,,,,,,RSSSF,rsssf:martin07:94,,data entre 18/11/2006 e 19/11/2006 (a página dá só o intervalo)
 2006-07-0041,2006/07,Fase única,,6,2006-11-29,,Club Franciscain,CS Case-Pilote,1,0,,,,,,,RSSSF,rsssf:martin07:96,,
 2006-07-0042,2006/07,Fase única,,6,2006-11-29,,Golden Star (Martinica),Samaritaine,1,1,,,,,,,RSSSF,rsssf:martin07:97,,
 2006-07-0043,2006/07,Fase única,,7,2006-11-22,,Gri-Gri,Club Franciscain,1,2,,,,,,,RSSSF,rsssf:martin07:101,,
 2006-07-0044,2006/07,Fase única,,7,2006-11-22,,Club Colonial,RC Rivière-Pilote,1,2,,,,,,,RSSSF,rsssf:martin07:102,,
-2006-07-0045,2006/07,Fase única,,7,,,Samaritaine,Réveil Sportif,1,0,,,,,,,RSSSF,rsssf:martin07:104,,
-2006-07-0046,2006/07,Fase única,,7,,,US Diamantinoise,Assaut,1,2,,,,,,,RSSSF,rsssf:martin07:105,,
-2006-07-0047,2006/07,Fase única,,7,,,CS Case-Pilote,Good Luck,1,1,,,,,,,RSSSF,rsssf:martin07:106,,
-2006-07-0048,2006/07,Fase única,,7,,,Club Péléen,Golden Star (Martinica),1,2,,,,,,,RSSSF,rsssf:martin07:107,,
+2006-07-0045,2006/07,Fase única,,7,,,Samaritaine,Réveil Sportif,1,0,,,,,,,RSSSF,rsssf:martin07:104,,data entre 25/11/2006 e 26/11/2006 (a página dá só o intervalo)
+2006-07-0046,2006/07,Fase única,,7,,,US Diamantinoise,Assaut,1,2,,,,,,,RSSSF,rsssf:martin07:105,,data entre 25/11/2006 e 26/11/2006 (a página dá só o intervalo)
+2006-07-0047,2006/07,Fase única,,7,,,CS Case-Pilote,Good Luck,1,1,,,,,,,RSSSF,rsssf:martin07:106,,data entre 25/11/2006 e 26/11/2006 (a página dá só o intervalo)
+2006-07-0048,2006/07,Fase única,,7,,,Club Péléen,Golden Star (Martinica),1,2,,,,,,,RSSSF,rsssf:martin07:107,,data entre 25/11/2006 e 26/11/2006 (a página dá só o intervalo)
 2006-07-0049,2006/07,Fase única,,7,2006-12-13,,RC Saint-Joseph,Aiglon du Lamentin,1,0,,,,,,,RSSSF,rsssf:martin07:109,,
-2006-07-0050,2006/07,Fase única,,8,,,Golden Star (Martinica),CS Case-Pilote,1,2,,,,,,,RSSSF,rsssf:martin07:113,,
-2006-07-0051,2006/07,Fase única,,8,,,RC Rivière-Pilote,Samaritaine,2,1,,,,,,,RSSSF,rsssf:martin07:114,,
-2006-07-0052,2006/07,Fase única,,8,,,Assaut,Club Colonial,1,2,,,,,,,RSSSF,rsssf:martin07:115,,
-2006-07-0053,2006/07,Fase única,,8,,,RC Saint-Joseph,Gri-Gri,0,2,,,,,,,RSSSF,rsssf:martin07:116,,
-2006-07-0054,2006/07,Fase única,,8,,,Réveil Sportif,Club Péléen,5,1,,,,,,,RSSSF,rsssf:martin07:117,,
-2006-07-0055,2006/07,Fase única,,8,,,Aiglon du Lamentin,US Diamantinoise,1,1,,,,,,,RSSSF,rsssf:martin07:118,,
+2006-07-0050,2006/07,Fase única,,8,,,Golden Star (Martinica),CS Case-Pilote,1,2,,,,,,,RSSSF,rsssf:martin07:113,,data entre 02/12/2006 e 03/12/2006 (a página dá só o intervalo)
+2006-07-0051,2006/07,Fase única,,8,,,RC Rivière-Pilote,Samaritaine,2,1,,,,,,,RSSSF,rsssf:martin07:114,,data entre 02/12/2006 e 03/12/2006 (a página dá só o intervalo)
+2006-07-0052,2006/07,Fase única,,8,,,Assaut,Club Colonial,1,2,,,,,,,RSSSF,rsssf:martin07:115,,data entre 02/12/2006 e 03/12/2006 (a página dá só o intervalo)
+2006-07-0053,2006/07,Fase única,,8,,,RC Saint-Joseph,Gri-Gri,0,2,,,,,,,RSSSF,rsssf:martin07:116,,data entre 02/12/2006 e 03/12/2006 (a página dá só o intervalo)
+2006-07-0054,2006/07,Fase única,,8,,,Réveil Sportif,Club Péléen,5,1,,,,,,,RSSSF,rsssf:martin07:117,,data entre 02/12/2006 e 03/12/2006 (a página dá só o intervalo)
+2006-07-0055,2006/07,Fase única,,8,,,Aiglon du Lamentin,US Diamantinoise,1,1,,,,,,,RSSSF,rsssf:martin07:118,,data entre 02/12/2006 e 03/12/2006 (a página dá só o intervalo)
 2006-07-0056,2006/07,Fase única,,8,2006-12-06,,Good Luck,Club Franciscain,1,0,,,,,,,RSSSF,rsssf:martin07:120,,
-2006-07-0057,2006/07,Fase única,,9,,,Club Franciscain,Golden Star (Martinica),1,1,,,,,,,RSSSF,rsssf:martin07:123,,
-2006-07-0058,2006/07,Fase única,,9,,,Club Péléen,RC Rivière-Pilote,1,2,,,,,,,RSSSF,rsssf:martin07:124,,
-2006-07-0059,2006/07,Fase única,,9,,,Samaritaine,Assaut,3,0,,,,,,,RSSSF,rsssf:martin07:125,,
-2006-07-0060,2006/07,Fase única,,9,,,US Diamantinoise,RC Saint-Joseph,0,1,,,,,,,RSSSF,rsssf:martin07:126,,
-2006-07-0061,2006/07,Fase única,,9,,,CS Case-Pilote,Réveil Sportif,1,2,,,,,,,RSSSF,rsssf:martin07:127,,
-2006-07-0062,2006/07,Fase única,,9,,,Club Colonial,Aiglon du Lamentin,1,0,,,,,,,RSSSF,rsssf:martin07:128,,
-2006-07-0063,2006/07,Fase única,,9,,,Gri-Gri,Good Luck,1,1,,,,,,,RSSSF,rsssf:martin07:129,,
+2006-07-0057,2006/07,Fase única,,9,,,Club Franciscain,Golden Star (Martinica),1,1,,,,,,,RSSSF,rsssf:martin07:123,,data entre 09/12/2006 e 10/12/2006 (a página dá só o intervalo)
+2006-07-0058,2006/07,Fase única,,9,,,Club Péléen,RC Rivière-Pilote,1,2,,,,,,,RSSSF,rsssf:martin07:124,,data entre 09/12/2006 e 10/12/2006 (a página dá só o intervalo)
+2006-07-0059,2006/07,Fase única,,9,,,Samaritaine,Assaut,3,0,,,,,,,RSSSF,rsssf:martin07:125,,data entre 09/12/2006 e 10/12/2006 (a página dá só o intervalo)
+2006-07-0060,2006/07,Fase única,,9,,,US Diamantinoise,RC Saint-Joseph,0,1,,,,,,,RSSSF,rsssf:martin07:126,,data entre 09/12/2006 e 10/12/2006 (a página dá só o intervalo)
+2006-07-0061,2006/07,Fase única,,9,,,CS Case-Pilote,Réveil Sportif,1,2,,,,,,,RSSSF,rsssf:martin07:127,,data entre 09/12/2006 e 10/12/2006 (a página dá só o intervalo)
+2006-07-0062,2006/07,Fase única,,9,,,Club Colonial,Aiglon du Lamentin,1,0,,,,,,,RSSSF,rsssf:martin07:128,,data entre 09/12/2006 e 10/12/2006 (a página dá só o intervalo)
+2006-07-0063,2006/07,Fase única,,9,,,Gri-Gri,Good Luck,1,1,,,,,,,RSSSF,rsssf:martin07:129,,data entre 09/12/2006 e 10/12/2006 (a página dá só o intervalo)
 2006-07-0064,2006/07,Fase única,,10,2006-12-17,,Golden Star (Martinica),Good Luck,1,0,,,,,,,RSSSF,rsssf:martin07:132,,
 2006-07-0065,2006/07,Fase única,,10,2006-12-17,,RC Rivière-Pilote,CS Case-Pilote,1,0,,,,,,,RSSSF,rsssf:martin07:133,,
 2006-07-0066,2006/07,Fase única,,10,2006-12-17,,Assaut,Club Péléen,2,1,,,,,,,RSSSF,rsssf:martin07:134,,
@@ -1774,13 +1781,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-07-0075,2006/07,Fase única,,11,2006-12-25,,Good Luck,Réveil Sportif,1,2,,,,,,,RSSSF,rsssf:martin07:146,,
 2006-07-0076,2006/07,Fase única,,11,2007-01-28,,Samaritaine,RC Saint-Joseph,2,1,,,,,,,RSSSF,rsssf:martin07:148,,
 2006-07-0077,2006/07,Fase única,,11,2007-01-31,,Club Franciscain,RC Rivière-Pilote,1,0,,,,,,,RSSSF,rsssf:martin07:150,,
-2006-07-0078,2006/07,Fase única,,12,,,Aiglon du Lamentin,CS Case-Pilote,1,0,,,,,,,RSSSF,rsssf:martin07:153,,
-2006-07-0079,2006/07,Fase única,,12,,,Assaut,Club Franciscain,1,1,,,,,,,RSSSF,rsssf:martin07:154,,
-2006-07-0080,2006/07,Fase única,,12,,,Réveil Sportif,Golden Star (Martinica),1,1,,,,,,,RSSSF,rsssf:martin07:155,,
-2006-07-0081,2006/07,Fase única,,12,,,US Diamantinoise,Samaritaine,0,1,,,,,,,RSSSF,rsssf:martin07:156,,
-2006-07-0082,2006/07,Fase única,,12,,,Club Colonial,Gri-Gri,0,0,,,,,,,RSSSF,rsssf:martin07:157,,
-2006-07-0083,2006/07,Fase única,,12,,,RC Rivière-Pilote,Good Luck,1,0,,,,,,,RSSSF,rsssf:martin07:158,,
-2006-07-0084,2006/07,Fase única,,12,,,RC Saint-Joseph,Club Péléen,0,0,,,,,,,RSSSF,rsssf:martin07:159,,
+2006-07-0078,2006/07,Fase única,,12,,,Aiglon du Lamentin,CS Case-Pilote,1,0,,,,,,,RSSSF,rsssf:martin07:153,,data entre 03/02/2007 e 04/02/2007 (a página dá só o intervalo)
+2006-07-0079,2006/07,Fase única,,12,,,Assaut,Club Franciscain,1,1,,,,,,,RSSSF,rsssf:martin07:154,,data entre 03/02/2007 e 04/02/2007 (a página dá só o intervalo)
+2006-07-0080,2006/07,Fase única,,12,,,Réveil Sportif,Golden Star (Martinica),1,1,,,,,,,RSSSF,rsssf:martin07:155,,data entre 03/02/2007 e 04/02/2007 (a página dá só o intervalo)
+2006-07-0081,2006/07,Fase única,,12,,,US Diamantinoise,Samaritaine,0,1,,,,,,,RSSSF,rsssf:martin07:156,,data entre 03/02/2007 e 04/02/2007 (a página dá só o intervalo)
+2006-07-0082,2006/07,Fase única,,12,,,Club Colonial,Gri-Gri,0,0,,,,,,,RSSSF,rsssf:martin07:157,,data entre 03/02/2007 e 04/02/2007 (a página dá só o intervalo)
+2006-07-0083,2006/07,Fase única,,12,,,RC Rivière-Pilote,Good Luck,1,0,,,,,,,RSSSF,rsssf:martin07:158,,data entre 03/02/2007 e 04/02/2007 (a página dá só o intervalo)
+2006-07-0084,2006/07,Fase única,,12,,,RC Saint-Joseph,Club Péléen,0,0,,,,,,,RSSSF,rsssf:martin07:159,,data entre 03/02/2007 e 04/02/2007 (a página dá só o intervalo)
 2006-07-0085,2006/07,Fase única,,13,2007-02-06,,CS Case-Pilote,RC Saint-Joseph,1,0,,,,,,,RSSSF,rsssf:martin07:163,,
 2006-07-0086,2006/07,Fase única,,13,2007-02-06,,Club Franciscain,Aiglon du Lamentin,1,1,,,,,,,RSSSF,rsssf:martin07:164,,
 2006-07-0087,2006/07,Fase única,,13,2007-02-06,,Gri-Gri,Réveil Sportif,0,3,,,,,,,RSSSF,rsssf:martin07:165,,
@@ -1839,16 +1846,16 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-07-0140,2006/07,Fase única,,20,2007-04-07,,Assaut,US Diamantinoise,1,0,,,,,,,RSSSF,rsssf:martin07:253,,
 2006-07-0141,2006/07,Fase única,,20,2007-04-07,,Réveil Sportif,Samaritaine,1,1,,,,,,,RSSSF,rsssf:martin07:254,,
 2006-07-0142,2006/07,Fase única,,20,2007-04-07,,Good Luck,CS Case-Pilote,1,2,,,,,,,RSSSF,rsssf:martin07:255,,
-2006-07-0143,2006/07,Fase única,,21,,,Club Franciscain,Good Luck,1,1,,,,,,,RSSSF,rsssf:martin07:258,,
-2006-07-0144,2006/07,Fase única,,21,,,US Diamantinoise,Aiglon du Lamentin,4,2,,,,,,,RSSSF,rsssf:martin07:259,,
-2006-07-0145,2006/07,Fase única,,21,,,Club Colonial,Assaut,1,1,,,,,,,RSSSF,rsssf:martin07:260,,
-2006-07-0146,2006/07,Fase única,,21,,,Samaritaine,RC Rivière-Pilote,0,2,,,,,,,RSSSF,rsssf:martin07:261,,
-2006-07-0147,2006/07,Fase única,,21,,,CS Case-Pilote,Golden Star (Martinica),3,2,,,,,,,RSSSF,rsssf:martin07:262,,
-2006-07-0148,2006/07,Fase única,,21,,,Gri-Gri,RC Saint-Joseph,1,1,,,,,,,RSSSF,rsssf:martin07:263,,
-2006-07-0149,2006/07,Fase única,,21,,,Club Péléen,Réveil Sportif,3,1,,,,,,,RSSSF,rsssf:martin07:264,,
-2006-07-0150,2006/07,Fase única,,22,,,RC Saint-Joseph,US Diamantinoise,2,1,,,,,,,RSSSF,rsssf:martin07:268,,
-2006-07-0151,2006/07,Fase única,,22,,,Réveil Sportif,CS Case-Pilote,1,0,,,,,,,RSSSF,rsssf:martin07:269,,
-2006-07-0152,2006/07,Fase única,,22,,,Good Luck,Gri-Gri,1,1,,,,,,,RSSSF,rsssf:martin07:270,,
+2006-07-0143,2006/07,Fase única,,21,,,Club Franciscain,Good Luck,1,1,,,,,,,RSSSF,rsssf:martin07:258,,data entre 14/04/2007 e 15/04/2007 (a página dá só o intervalo)
+2006-07-0144,2006/07,Fase única,,21,,,US Diamantinoise,Aiglon du Lamentin,4,2,,,,,,,RSSSF,rsssf:martin07:259,,data entre 14/04/2007 e 15/04/2007 (a página dá só o intervalo)
+2006-07-0145,2006/07,Fase única,,21,,,Club Colonial,Assaut,1,1,,,,,,,RSSSF,rsssf:martin07:260,,data entre 14/04/2007 e 15/04/2007 (a página dá só o intervalo)
+2006-07-0146,2006/07,Fase única,,21,,,Samaritaine,RC Rivière-Pilote,0,2,,,,,,,RSSSF,rsssf:martin07:261,,data entre 14/04/2007 e 15/04/2007 (a página dá só o intervalo)
+2006-07-0147,2006/07,Fase única,,21,,,CS Case-Pilote,Golden Star (Martinica),3,2,,,,,,,RSSSF,rsssf:martin07:262,,data entre 14/04/2007 e 15/04/2007 (a página dá só o intervalo)
+2006-07-0148,2006/07,Fase única,,21,,,Gri-Gri,RC Saint-Joseph,1,1,,,,,,,RSSSF,rsssf:martin07:263,,data entre 14/04/2007 e 15/04/2007 (a página dá só o intervalo)
+2006-07-0149,2006/07,Fase única,,21,,,Club Péléen,Réveil Sportif,3,1,,,,,,,RSSSF,rsssf:martin07:264,,data entre 14/04/2007 e 15/04/2007 (a página dá só o intervalo)
+2006-07-0150,2006/07,Fase única,,22,,,RC Saint-Joseph,US Diamantinoise,2,1,,,,,,,RSSSF,rsssf:martin07:268,,data entre 21/04/2007 e 22/04/2007 (a página dá só o intervalo)
+2006-07-0151,2006/07,Fase única,,22,,,Réveil Sportif,CS Case-Pilote,1,0,,,,,,,RSSSF,rsssf:martin07:269,,data entre 21/04/2007 e 22/04/2007 (a página dá só o intervalo)
+2006-07-0152,2006/07,Fase única,,22,,,Good Luck,Gri-Gri,1,1,,,,,,,RSSSF,rsssf:martin07:270,,data entre 21/04/2007 e 22/04/2007 (a página dá só o intervalo)
 2006-07-0153,2006/07,Fase única,,22,2007-04-24,,Golden Star (Martinica),Club Franciscain,2,4,,,,,,,RSSSF,rsssf:martin07:272,,
 2006-07-0154,2006/07,Fase única,,22,2007-04-24,,Aiglon du Lamentin,Club Colonial,1,0,,,,,,,RSSSF,rsssf:martin07:273,,
 2006-07-0155,2006/07,Fase única,,22,2007-04-24,,Assaut,Samaritaine,0,0,,,,,,,RSSSF,rsssf:martin07:274,,
@@ -2154,13 +2161,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-09-0089,2008/09,Fase única,,13,2009-02-07,,Emulation,CS Case-Pilote,0,2,,,,,,,RSSSF,rsssf:martin09:173,,
 2008-09-0090,2008/09,Fase única,,13,2009-02-07,,US Diamantinoise,AC Vert-Pré,1,1,,,,,,,RSSSF,rsssf:martin09:174,,
 2008-09-0091,2008/09,Fase única,,13,2009-02-07,,Samaritaine,Golden Star (Martinica),1,1,,,,,,,RSSSF,rsssf:martin09:175,,
-2008-09-0092,2008/09,Fase única,,14,,,RC Rivière-Pilote,Anses d'Arlet FC,4,0,,,,,,,RSSSF,rsssf:martin09:178,,
-2008-09-0093,2008/09,Fase única,,14,,,Aiglon du Lamentin,CS Case-Pilote,1,1,,,,,,,RSSSF,rsssf:martin09:179,,
-2008-09-0094,2008/09,Fase única,,14,,,US Diamantinoise,Club Franciscain,1,1,,,,,,,RSSSF,rsssf:martin09:180,,
-2008-09-0095,2008/09,Fase única,,14,,,Emulation,Golden Star (Martinica),2,1,,,,,,,RSSSF,rsssf:martin09:181,,
-2008-09-0096,2008/09,Fase única,,14,,,Samaritaine,New Club (Martinica),2,0,,,,,,,RSSSF,rsssf:martin09:182,,
-2008-09-0097,2008/09,Fase única,,14,,,Essor-Préchotain,US Robert,2,1,,,,,,,RSSSF,rsssf:martin09:183,,
-2008-09-0098,2008/09,Fase única,,14,,,AC Vert-Pré,Réveil Sportif,0,1,,,,,,,RSSSF,rsssf:martin09:184,,
+2008-09-0092,2008/09,Fase única,,14,,,RC Rivière-Pilote,Anses d'Arlet FC,4,0,,,,,,,RSSSF,rsssf:martin09:178,,data entre 20/03/2009 e 21/03/2009 (a página dá só o intervalo)
+2008-09-0093,2008/09,Fase única,,14,,,Aiglon du Lamentin,CS Case-Pilote,1,1,,,,,,,RSSSF,rsssf:martin09:179,,data entre 20/03/2009 e 21/03/2009 (a página dá só o intervalo)
+2008-09-0094,2008/09,Fase única,,14,,,US Diamantinoise,Club Franciscain,1,1,,,,,,,RSSSF,rsssf:martin09:180,,data entre 20/03/2009 e 21/03/2009 (a página dá só o intervalo)
+2008-09-0095,2008/09,Fase única,,14,,,Emulation,Golden Star (Martinica),2,1,,,,,,,RSSSF,rsssf:martin09:181,,data entre 20/03/2009 e 21/03/2009 (a página dá só o intervalo)
+2008-09-0096,2008/09,Fase única,,14,,,Samaritaine,New Club (Martinica),2,0,,,,,,,RSSSF,rsssf:martin09:182,,data entre 20/03/2009 e 21/03/2009 (a página dá só o intervalo)
+2008-09-0097,2008/09,Fase única,,14,,,Essor-Préchotain,US Robert,2,1,,,,,,,RSSSF,rsssf:martin09:183,,data entre 20/03/2009 e 21/03/2009 (a página dá só o intervalo)
+2008-09-0098,2008/09,Fase única,,14,,,AC Vert-Pré,Réveil Sportif,0,1,,,,,,,RSSSF,rsssf:martin09:184,,data entre 20/03/2009 e 21/03/2009 (a página dá só o intervalo)
 2008-09-0099,2008/09,Fase única,,15,2009-03-25,,Anses d'Arlet FC,Samaritaine,0,3,,,,,,,RSSSF,rsssf:martin09:188,,
 2008-09-0100,2008/09,Fase única,,15,2009-03-25,,CS Case-Pilote,US Diamantinoise,1,0,,,,,,,RSSSF,rsssf:martin09:189,,
 2008-09-0101,2008/09,Fase única,,15,2009-03-27,,New Club (Martinica),Emulation,1,0,,,,,,,RSSSF,rsssf:martin09:191,,
@@ -2483,13 +2490,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-11-0054,2010/11,Fase única,,9,2011-01-15,,Emulation,Golden Star (Martinica),0,2,,,,,,,RSSSF,rsssf:frant2011:815,,
 2010-11-0055,2010/11,Fase única,,9,2011-01-15,,Etoile de Basse-Pointe,Samaritaine,2,1,,,,,,,RSSSF,rsssf:frant2011:816,,
 2010-11-0056,2010/11,Fase única,,9,2011-01-15,,AC Vert-Pré,Rapid Club Lorrain,3,1,,,,,,,RSSSF,rsssf:frant2011:817,,
-2010-11-0057,2010/11,Fase única,,6,,,CS Case-Pilote,Golden Lion,1,1,,,,,,,RSSSF,rsssf:frant2011:820,,
-2010-11-0058,2010/11,Fase única,,6,,,Essor-Préchotain,Club Colonial,1,0,,,,,,,RSSSF,rsssf:frant2011:821,,
-2010-11-0059,2010/11,Fase única,,6,,,Aiglon du Lamentin,Samaritaine,2,2,,,,,,,RSSSF,rsssf:frant2011:822,,
-2010-11-0060,2010/11,Fase única,,6,,,RC Rivière-Pilote,Rapid Club Lorrain,4,0,,,,,,,RSSSF,rsssf:frant2011:823,,
-2010-11-0061,2010/11,Fase única,,6,,,AC Vert-Pré,Emulation,1,1,,,,,,,RSSSF,rsssf:frant2011:824,,
-2010-11-0062,2010/11,Fase única,,6,,,Club Franciscain,US Robert,2,0,,,,,,,RSSSF,rsssf:frant2011:825,,
-2010-11-0063,2010/11,Fase única,,6,,,Golden Star (Martinica),Etoile de Basse-Pointe,3,2,,,,,,,RSSSF,rsssf:frant2011:826,,
+2010-11-0057,2010/11,Fase única,,6,,,CS Case-Pilote,Golden Lion,1,1,,,,,,,RSSSF,rsssf:frant2011:820,,data entre 18/01/2011 e 19/01/2011 (a página dá só o intervalo)
+2010-11-0058,2010/11,Fase única,,6,,,Essor-Préchotain,Club Colonial,1,0,,,,,,,RSSSF,rsssf:frant2011:821,,data entre 18/01/2011 e 19/01/2011 (a página dá só o intervalo)
+2010-11-0059,2010/11,Fase única,,6,,,Aiglon du Lamentin,Samaritaine,2,2,,,,,,,RSSSF,rsssf:frant2011:822,,data entre 18/01/2011 e 19/01/2011 (a página dá só o intervalo)
+2010-11-0060,2010/11,Fase única,,6,,,RC Rivière-Pilote,Rapid Club Lorrain,4,0,,,,,,,RSSSF,rsssf:frant2011:823,,data entre 18/01/2011 e 19/01/2011 (a página dá só o intervalo)
+2010-11-0061,2010/11,Fase única,,6,,,AC Vert-Pré,Emulation,1,1,,,,,,,RSSSF,rsssf:frant2011:824,,data entre 18/01/2011 e 19/01/2011 (a página dá só o intervalo)
+2010-11-0062,2010/11,Fase única,,6,,,Club Franciscain,US Robert,2,0,,,,,,,RSSSF,rsssf:frant2011:825,,data entre 18/01/2011 e 19/01/2011 (a página dá só o intervalo)
+2010-11-0063,2010/11,Fase única,,6,,,Golden Star (Martinica),Etoile de Basse-Pointe,3,2,,,,,,,RSSSF,rsssf:frant2011:826,,data entre 18/01/2011 e 19/01/2011 (a página dá só o intervalo)
 2010-11-0064,2010/11,Fase única,,10,2011-01-22,,Rapid Club Lorrain,Golden Lion,0,1,,,,,,,RSSSF,rsssf:frant2011:829,,
 2010-11-0065,2010/11,Fase única,,10,2011-01-22,,Samaritaine,Club Colonial,0,2,,,,,,,RSSSF,rsssf:frant2011:830,,
 2010-11-0066,2010/11,Fase única,,10,2011-01-22,,US Robert,Etoile de Basse-Pointe,1,0,,,,,,,RSSSF,rsssf:frant2011:831,,
@@ -2614,7 +2621,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2011-12-0003,2011/12,Fase única,,1,2011-08-27,,Golden Star (Martinica),CS Case-Pilote,1,0,,,,,,,RSSSF,rsssf:frant2012:666,,
 2011-12-0004,2011/12,Fase única,,1,2011-08-27,,US Diamantinoise,Emulation,3,2,,,,,,,RSSSF,rsssf:frant2012:667,,
 2011-12-0005,2011/12,Fase única,,1,2011-08-27,,Aiglon du Lamentin,Etoile de Basse-Pointe,2,1,,,,,,,RSSSF,rsssf:frant2012:668,,
-2011-12-0006,2011/12,Fase única,,1,2011-08-27,,Club Colonial,Essor-Préchotain,3,2,,,,,,,RSSSF,rsssf:frant2012:669,,
+2011-12-0006,2011/12,Fase única,,1,2011-08-27,,Club Colonial,Essor-Préchotain,3,2,,,,,,,RSSSF,rsssf:frant2012:669 ogol:2025023,,"o ogol dá 4-2; fica o placar da RSSSF, com que a tabela da página fecha"
 2011-12-0007,2011/12,Fase única,,1,2011-11-09,,Golden Lion,La Gauloise de Trinité,3,0,,,,,,,RSSSF,rsssf:frant2012:671,,
 2011-12-0008,2011/12,Fase única,,2,2011-09-03,,US Marinoise,Golden Star (Martinica),0,1,,,,,,,RSSSF,rsssf:frant2012:674,,
 2011-12-0009,2011/12,Fase única,,2,2011-09-03,,Emulation,Golden Lion,0,2,,,,,,,RSSSF,rsssf:frant2012:675,,
@@ -2624,7 +2631,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2011-12-0013,2011/12,Fase única,,2,2011-09-03,,Essor-Préchotain,Club Franciscain,1,1,,,,,,,RSSSF,rsssf:frant2012:679,,
 2011-12-0014,2011/12,Fase única,,2,2011-09-03,,US Robert,US Diamantinoise,2,1,,,,,,,RSSSF,rsssf:frant2012:680,,
 2011-12-0015,2011/12,Fase única,,3,2011-09-11,,Aiglon du Lamentin,Emulation,5,0,,,,,,,RSSSF,rsssf:frant2012:684,,
-2011-12-0016,2011/12,Fase única,,3,2011-09-11,,Essor-Préchotain,Etoile de Basse-Pointe,1,2,,,,,,,RSSSF,rsssf:frant2012:685,,
+2011-12-0016,2011/12,Fase única,,3,2011-09-11,,Essor-Préchotain,Etoile de Basse-Pointe,1,2,,,,,,,RSSSF,rsssf:frant2012:685 ogol:2025035,,"o ogol dá 1-0; fica o placar da RSSSF, com que a tabela da página fecha"
 2011-12-0017,2011/12,Fase única,,3,2011-09-11,,US Diamantinoise,CS Case-Pilote,5,1,,,,,,,RSSSF,rsssf:frant2012:686,,
 2011-12-0018,2011/12,Fase única,,3,2011-09-13,,Golden Lion,US Robert,2,1,,,,,,,RSSSF,rsssf:frant2012:688,,
 2011-12-0019,2011/12,Fase única,,3,2011-09-13,,Club Colonial,La Gauloise de Trinité,1,1,,,,,,,RSSSF,rsssf:frant2012:689,,
@@ -2652,7 +2659,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2011-12-0041,2011/12,Fase única,,6,2011-10-15,,Emulation,Etoile de Basse-Pointe,2,0,,,,,,,RSSSF,rsssf:frant2012:720,,
 2011-12-0042,2011/12,Fase única,,6,2011-10-15,,CS Case-Pilote,Club Colonial,0,1,,,,,,,RSSSF,rsssf:frant2012:721,,
 2011-12-0043,2011/12,Fase única,,7,2011-10-22,,Club Franciscain,US Diamantinoise,2,0,,,,,,,RSSSF,rsssf:frant2012:724,,
-2011-12-0044,2011/12,Fase única,,7,2011-10-22,,RC Rivière-Pilote,Golden Lion,1,0,,,,,,,RSSSF,rsssf:frant2012:725,,
+2011-12-0044,2011/12,Fase única,,7,2011-10-22,,Golden Lion,RC Rivière-Pilote,0,1,,,,,,,RSSSF,rsssf:frant2012:725 ogol:2025066,,mando pelo ogol; a RSSSF dá o inverso
 2011-12-0045,2011/12,Fase única,,7,2011-10-22,,Aiglon du Lamentin,Golden Star (Martinica),2,1,,,,,,,RSSSF,rsssf:frant2012:726,,
 2011-12-0046,2011/12,Fase única,,7,2011-10-22,,La Gauloise de Trinité,Emulation,3,1,,,,,,,RSSSF,rsssf:frant2012:727,,
 2011-12-0047,2011/12,Fase única,,7,2011-10-22,,Essor-Préchotain,CS Case-Pilote,3,0,,,,,,,RSSSF,rsssf:frant2012:728,,
@@ -2756,21 +2763,21 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2011-12-0145,2011/12,Fase única,,20,2012-03-24,,US Marinoise,Club Colonial,0,2,,,,,,,RSSSF,rsssf:frant2012:874,,
 2011-12-0146,2011/12,Fase única,,20,2012-03-24,,US Diamantinoise,Club Franciscain,2,2,,,,,,,RSSSF,rsssf:frant2012:875,,
 2011-12-0147,2011/12,Fase única,,20,2012-03-24,,Golden Star (Martinica),Aiglon du Lamentin,1,2,,,,,,,RSSSF,rsssf:frant2012:876,,
-2011-12-0148,2011/12,Fase única,,22,,,US Robert,Emulation,3,2,,,,,,,RSSSF,rsssf:frant2012:879,,
-2011-12-0149,2011/12,Fase única,,22,,,RC Rivière-Pilote,Club Colonial,2,0,,,,,,,RSSSF,rsssf:frant2012:880,,
-2011-12-0150,2011/12,Fase única,,22,,,CS Case-Pilote,La Gauloise de Trinité,1,1,,,,,,,RSSSF,rsssf:frant2012:881,,
-2011-12-0151,2011/12,Fase única,,22,,,Golden Star (Martinica),Essor-Préchotain,1,1,,,,,,,RSSSF,rsssf:frant2012:882,,
-2011-12-0152,2011/12,Fase única,,22,,,US Marinoise,Etoile de Basse-Pointe,0,2,,,,,,,RSSSF,rsssf:frant2012:883,,
-2011-12-0153,2011/12,Fase única,,22,,,Golden Lion,Club Franciscain,1,2,,,,,,,RSSSF,rsssf:frant2012:884,,
-2011-12-0154,2011/12,Fase única,,22,,,US Diamantinoise,Aiglon du Lamentin,0,2,,,,,,,RSSSF,rsssf:frant2012:885,,
-2011-12-0155,2011/12,Fase única,,23,,,Emulation,CS Case-Pilote,1,6,,,,,,,RSSSF,rsssf:frant2012:888,,
-2011-12-0156,2011/12,Fase única,,23,,,Club Colonial,US Diamantinoise,2,1,,,,,,,RSSSF,rsssf:frant2012:889,,
-2011-12-0157,2011/12,Fase única,,23,,,La Gauloise de Trinité,US Marinoise,1,0,,,,,,,RSSSF,rsssf:frant2012:890,,
-2011-12-0158,2011/12,Fase única,,23,,,Essor-Préchotain,RC Rivière-Pilote,1,1,,,,,,,RSSSF,rsssf:frant2012:891,,
-2011-12-0159,2011/12,Fase única,,23,,,Etoile de Basse-Pointe,Golden Star (Martinica),1,2,,,,,,,RSSSF,rsssf:frant2012:892,,
-2011-12-0160,2011/12,Fase única,,23,,,Club Franciscain,US Robert,1,2,,,,,,,RSSSF,rsssf:frant2012:893,,
-2011-12-0161,2011/12,Fase única,,23,,,Aiglon du Lamentin,Golden Lion,0,2,,,,,,,RSSSF,rsssf:frant2012:894,,
-2011-12-0162,2011/12,Fase única,,24,2012-05-06,,US Diamantinoise,Essor-Préchotain,2,0,,,,,,,RSSSF,rsssf:frant2012:898,,
+2011-12-0148,2011/12,Fase única,,22,,,US Robert,Emulation,3,2,,,,,,,RSSSF,rsssf:frant2012:879,,data entre 14/04/2012 e 15/04/2012 (a página dá só o intervalo)
+2011-12-0149,2011/12,Fase única,,22,,,RC Rivière-Pilote,Club Colonial,2,0,,,,,,,RSSSF,rsssf:frant2012:880,,data entre 14/04/2012 e 15/04/2012 (a página dá só o intervalo)
+2011-12-0150,2011/12,Fase única,,22,,,CS Case-Pilote,La Gauloise de Trinité,1,1,,,,,,,RSSSF,rsssf:frant2012:881,,data entre 14/04/2012 e 15/04/2012 (a página dá só o intervalo)
+2011-12-0151,2011/12,Fase única,,22,,,Golden Star (Martinica),Essor-Préchotain,1,1,,,,,,,RSSSF,rsssf:frant2012:882 ogol:2025169,,"data entre 14/04/2012 e 15/04/2012 (a página dá só o intervalo); o ogol dá 1-0; fica o placar da RSSSF, com que a tabela da página fecha"
+2011-12-0152,2011/12,Fase única,,22,,,US Marinoise,Etoile de Basse-Pointe,0,2,,,,,,,RSSSF,rsssf:frant2012:883,,data entre 14/04/2012 e 15/04/2012 (a página dá só o intervalo)
+2011-12-0153,2011/12,Fase única,,22,,,Golden Lion,Club Franciscain,1,2,,,,,,,RSSSF,rsssf:frant2012:884,,data entre 14/04/2012 e 15/04/2012 (a página dá só o intervalo)
+2011-12-0154,2011/12,Fase única,,22,,,US Diamantinoise,Aiglon du Lamentin,0,2,,,,,,,RSSSF,rsssf:frant2012:885,,data entre 14/04/2012 e 15/04/2012 (a página dá só o intervalo)
+2011-12-0155,2011/12,Fase única,,23,,,Emulation,CS Case-Pilote,1,6,,,,,,,RSSSF,rsssf:frant2012:888,,data entre 28/04/2012 e 29/04/2012 (a página dá só o intervalo)
+2011-12-0156,2011/12,Fase única,,23,,,Club Colonial,US Diamantinoise,2,1,,,,,,,RSSSF,rsssf:frant2012:889,,data entre 28/04/2012 e 29/04/2012 (a página dá só o intervalo)
+2011-12-0157,2011/12,Fase única,,23,,,La Gauloise de Trinité,US Marinoise,1,0,,,,,,,RSSSF,rsssf:frant2012:890,,data entre 28/04/2012 e 29/04/2012 (a página dá só o intervalo)
+2011-12-0158,2011/12,Fase única,,23,,,Essor-Préchotain,RC Rivière-Pilote,1,1,,,,,,,RSSSF,rsssf:frant2012:891,,data entre 28/04/2012 e 29/04/2012 (a página dá só o intervalo)
+2011-12-0159,2011/12,Fase única,,23,,,Etoile de Basse-Pointe,Golden Star (Martinica),1,2,,,,,,,RSSSF,rsssf:frant2012:892,,data entre 28/04/2012 e 29/04/2012 (a página dá só o intervalo)
+2011-12-0160,2011/12,Fase única,,23,,,Club Franciscain,US Robert,1,2,,,,,,,RSSSF,rsssf:frant2012:893,,data entre 28/04/2012 e 29/04/2012 (a página dá só o intervalo)
+2011-12-0161,2011/12,Fase única,,23,,,Aiglon du Lamentin,Golden Lion,0,2,,,,,,,RSSSF,rsssf:frant2012:894,,data entre 28/04/2012 e 29/04/2012 (a página dá só o intervalo)
+2011-12-0162,2011/12,Fase única,,24,2012-05-06,,US Diamantinoise,Essor-Préchotain,2,0,,,,,,,RSSSF,rsssf:frant2012:898 ogol:2025185,,"o ogol dá 3-0; fica o placar da RSSSF, com que a tabela da página fecha"
 2011-12-0163,2011/12,Fase única,,24,2012-05-06,,US Marinoise,Emulation,2,0,,,,,,,RSSSF,rsssf:frant2012:899,,
 2011-12-0164,2011/12,Fase única,,24,2012-05-06,,RC Rivière-Pilote,Etoile de Basse-Pointe,4,0,,,,,,,RSSSF,rsssf:frant2012:900,,
 2011-12-0165,2011/12,Fase única,,24,2012-05-06,,Golden Star (Martinica),La Gauloise de Trinité,5,1,,,,,,,RSSSF,rsssf:frant2012:901,,
@@ -2809,7 +2816,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2012-13-0016,2012/13,Fase única,,3,2012-11-04,,US Robert,Club Franciscain,2,1,,,,,,,RSSSF,rsssf:frant2013:741,,
 2012-13-0017,2012/13,Fase única,,3,2012-11-04,,Golden Lion,US Diamantinoise,0,0,,,,,,,RSSSF,rsssf:frant2013:742,,
 2012-13-0018,2012/13,Fase única,,3,2012-11-04,,Essor-Préchotain,US Marinoise,2,1,,,,,,,RSSSF,rsssf:frant2013:743,,
-2012-13-0019,2012/13,Fase única,,3,2012-11-04,,RC Rivière-Pilote,Good Luck,1,1,,,,,,,RSSSF,rsssf:frant2013:744,,
+2012-13-0019,2012/13,Fase única,,3,2012-11-04,,Good Luck,RC Rivière-Pilote,1,1,,,,,,,RSSSF,rsssf:frant2013:744 ogol:2513148,,mando pelo ogol; a RSSSF dá o inverso
 2012-13-0020,2012/13,Fase única,,3,2012-11-14,,Aiglon du Lamentin,CS Bélimois,2,1,,,,,,,RSSSF,rsssf:frant2013:746,,
 2012-13-0021,2012/13,Fase única,,3,2013-02-16,,Golden Star (Martinica),Club Colonial,0,1,,,,,,,RSSSF,rsssf:frant2013:748,,
 2012-13-0022,2012/13,Fase única,,4,2012-11-08,,Club Colonial,US Robert,1,1,,,,,,,RSSSF,rsssf:frant2013:752,,
@@ -2844,7 +2851,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2012-13-0051,2012/13,Fase única,,8,2012-12-21,,CS Bélimois,US Diamantinoise,2,1,,,,,,,RSSSF,rsssf:frant2013:798,,
 2012-13-0052,2012/13,Fase única,,8,2012-12-21,,Club Colonial,US Marinoise,2,1,,,,,,,RSSSF,rsssf:frant2013:799,,
 2012-13-0053,2012/13,Fase única,,8,2012-12-22,,Etoile de Basse-Pointe,Golden Lion,1,2,,,,,,,RSSSF,rsssf:frant2013:801,,
-2012-13-0054,2012/13,Fase única,,8,2013-01-05,,Golden Star (Martinica),Aiglon du Lamentin,1,2,,,,,,,RSSSF,rsssf:frant2013:803,,
+2012-13-0054,2012/13,Fase única,,8,2013-01-05,,Aiglon du Lamentin,Golden Star (Martinica),2,1,,,,,,,RSSSF,rsssf:frant2013:803 ogol:2513278,,mando pelo ogol; a RSSSF dá o inverso
 2012-13-0055,2012/13,Fase única,,8,,,US Robert,Essor-Préchotain,2,2,,,,,,,RSSSF,rsssf:frant2013:805,,
 2012-13-0056,2012/13,Fase única,,8,2013-02-16,,Club Franciscain,RC Rivière-Pilote,3,0,,,,,,,RSSSF,rsssf:frant2013:807,,
 2012-13-0057,2012/13,Fase única,,9,2013-01-08,,US Diamantinoise,Club Franciscain,1,4,,,,,,,RSSSF,rsssf:frant2013:811,,
@@ -2854,13 +2861,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2012-13-0061,2012/13,Fase única,,9,2013-01-09,,US Marinoise,Assaut,0,2,,,,,,,RSSSF,rsssf:frant2013:816,,
 2012-13-0062,2012/13,Fase única,,9,2013-01-09,,Golden Lion,Golden Star (Martinica),3,0,,,,,,,RSSSF,rsssf:frant2013:817,,
 2012-13-0063,2012/13,Fase única,,9,2013-01-09,,Essor-Préchotain,CS Bélimois,1,1,,,,,,,RSSSF,rsssf:frant2013:818,,
-2012-13-0064,2012/13,Fase única,,10,,,Aiglon du Lamentin,Essor-Préchotain,3,1,,,,,,,RSSSF,rsssf:frant2013:821,,
-2012-13-0065,2012/13,Fase única,,10,,,Assaut,RC Rivière-Pilote,0,2,,,,,,,RSSSF,rsssf:frant2013:822,,
-2012-13-0066,2012/13,Fase única,,10,,,Golden Star (Martinica),Good Luck,2,1,,,,,,,RSSSF,rsssf:frant2013:823,,
-2012-13-0067,2012/13,Fase única,,10,,,Club Colonial,US Diamantinoise,2,1,,,,,,,RSSSF,rsssf:frant2013:824,,
-2012-13-0068,2012/13,Fase única,,10,,,Etoile de Basse-Pointe,US Marinoise,1,0,,,,,,,RSSSF,rsssf:frant2013:825,,
-2012-13-0069,2012/13,Fase única,,10,,,Club Franciscain,CS Bélimois,1,0,,,,,,,RSSSF,rsssf:frant2013:826,,
-2012-13-0070,2012/13,Fase única,,10,,,US Robert,Golden Lion,0,0,,,,,,,RSSSF,rsssf:frant2013:827,,
+2012-13-0064,2012/13,Fase única,,10,,,Aiglon du Lamentin,Essor-Préchotain,3,1,,,,,,,RSSSF,rsssf:frant2013:821,,data entre 15/01/2013 e 16/01/2013 (a página dá só o intervalo)
+2012-13-0065,2012/13,Fase única,,10,,,Assaut,RC Rivière-Pilote,0,2,,,,,,,RSSSF,rsssf:frant2013:822,,data entre 15/01/2013 e 16/01/2013 (a página dá só o intervalo)
+2012-13-0066,2012/13,Fase única,,10,,,Golden Star (Martinica),Good Luck,2,1,,,,,,,RSSSF,rsssf:frant2013:823,,data entre 15/01/2013 e 16/01/2013 (a página dá só o intervalo)
+2012-13-0067,2012/13,Fase única,,10,,,Club Colonial,US Diamantinoise,2,1,,,,,,,RSSSF,rsssf:frant2013:824,,data entre 15/01/2013 e 16/01/2013 (a página dá só o intervalo)
+2012-13-0068,2012/13,Fase única,,10,,,Etoile de Basse-Pointe,US Marinoise,1,0,,,,,,,RSSSF,rsssf:frant2013:825,,data entre 15/01/2013 e 16/01/2013 (a página dá só o intervalo)
+2012-13-0069,2012/13,Fase única,,10,,,Club Franciscain,CS Bélimois,1,0,,,,,,,RSSSF,rsssf:frant2013:826,,data entre 15/01/2013 e 16/01/2013 (a página dá só o intervalo)
+2012-13-0070,2012/13,Fase única,,10,,,US Robert,Golden Lion,0,0,,,,,,,RSSSF,rsssf:frant2013:827,,data entre 15/01/2013 e 16/01/2013 (a página dá só o intervalo)
 2012-13-0071,2012/13,Fase única,,11,2013-02-02,,US Diamantinoise,Assaut,3,2,,,,,,,RSSSF,rsssf:frant2013:830,,
 2012-13-0072,2012/13,Fase única,,11,2013-02-02,,CS Bélimois,Club Colonial,1,2,,,,,,,RSSSF,rsssf:frant2013:831,,
 2012-13-0073,2012/13,Fase única,,11,2013-02-02,,US Marinoise,Golden Star (Martinica),0,0,,,,,,,RSSSF,rsssf:frant2013:832,,
@@ -2868,7 +2875,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2012-13-0075,2012/13,Fase única,,11,2013-02-02,,Essor-Préchotain,Club Franciscain,2,3,,,,,,,RSSSF,rsssf:frant2013:834,,
 2012-13-0076,2012/13,Fase única,,11,2013-02-02,,RC Rivière-Pilote,Etoile de Basse-Pointe,1,1,,,,,,,RSSSF,rsssf:frant2013:835,,
 2012-13-0077,2012/13,Fase única,,11,2013-02-02,,Golden Lion,Aiglon du Lamentin,2,1,,,,,,,RSSSF,rsssf:frant2013:836,,
-2012-13-0078,2012/13,Fase única,,12,2013-02-09,,Aiglon du Lamentin,Good Luck,3,0,,,,,,,RSSSF,rsssf:frant2013:839,,
+2012-13-0078,2012/13,Fase única,,12,2013-02-09,,Aiglon du Lamentin,Good Luck,3,0,,,,,,,RSSSF,rsssf:frant2013:839 ogol:2513209,,"o ogol dá 3-1; fica o placar da RSSSF, com que a tabela da página fecha"
 2012-13-0079,2012/13,Fase única,,12,2013-02-09,,Assaut,CS Bélimois,4,0,,,,,,,RSSSF,rsssf:frant2013:840,,
 2012-13-0080,2012/13,Fase única,,12,2013-02-09,,Club Colonial,Club Franciscain,0,1,,,,,,,RSSSF,rsssf:frant2013:841,,
 2012-13-0081,2012/13,Fase única,,12,2013-02-09,,US Robert,US Marinoise,0,0,,,,,,,RSSSF,rsssf:frant2013:842,,
@@ -2896,7 +2903,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2012-13-0103,2012/13,Fase única,,15,2013-03-15,,Golden Star (Martinica),Club Franciscain,0,2,,,,,,,RSSSF,rsssf:frant2013:874,,
 2012-13-0104,2012/13,Fase única,,15,2013-03-16,,US Robert,CS Bélimois,2,1,,,,,,,RSSSF,rsssf:frant2013:876,,
 2012-13-0105,2012/13,Fase única,,15,2013-03-16,,Etoile de Basse-Pointe,Club Colonial,0,0,,,,,,,RSSSF,rsssf:frant2013:877,,
-2012-13-0106,2012/13,Fase única,,16,2013-03-21,,Good Luck,RC Rivière-Pilote,0,0,,,,,,,RSSSF,rsssf:frant2013:881,,
+2012-13-0106,2012/13,Fase única,,16,2013-03-21,,RC Rivière-Pilote,Good Luck,0,0,,,,,,,RSSSF,rsssf:frant2013:881 ogol:2513237,,mando pelo ogol; a RSSSF dá o inverso
 2012-13-0107,2012/13,Fase única,,16,2013-03-22,,Assaut,Etoile de Basse-Pointe,0,1,,,,,,,RSSSF,rsssf:frant2013:883,,
 2012-13-0108,2012/13,Fase única,,16,2013-03-22,,US Diamantinoise,Golden Lion,0,0,,,,,,,RSSSF,rsssf:frant2013:884,,
 2012-13-0109,2012/13,Fase única,,16,2013-03-22,,CS Bélimois,Aiglon du Lamentin,0,2,,,,,,,RSSSF,rsssf:frant2013:885,,
@@ -2986,7 +2993,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-14-0011,2013/14,Fase única,,2,2013-09-28,,Club Franciscain,Samaritaine,1,0,,,,,,,RSSSF,rsssf:frant2014:735,,
 2013-14-0012,2013/14,Fase única,,2,2013-09-28,,US Robert,Good Luck,2,0,,,,,,,RSSSF,rsssf:frant2014:736,,
 2013-14-0013,2013/14,Fase única,,2,2013-09-28,,Essor-Préchotain,Club Colonial,1,1,,,,,,,RSSSF,rsssf:frant2014:737,,
-2013-14-0014,2013/14,Fase única,,2,2013-09-28,,US Marinoise,Golden Lion,0,3,,,,,,,RSSSF,rsssf:frant2014:738,,
+2013-14-0014,2013/14,Fase única,,2,2013-09-28,,Golden Lion,US Marinoise,3,0,,,,,,,RSSSF,rsssf:frant2014:738 ogol:3287557,,mando pelo ogol; a RSSSF dá o inverso
 2013-14-0015,2013/14,Fase única,,3,2013-10-11,,US Diamantinoise,Golden Lion,2,3,,,,,,,RSSSF,rsssf:frant2014:742,,
 2013-14-0016,2013/14,Fase única,,3,2013-10-12,,Samaritaine,Aiglon du Lamentin,0,3,,,,,,,RSSSF,rsssf:frant2014:744,,
 2013-14-0017,2013/14,Fase única,,3,2013-10-30,,CS Bélimois,US Robert,1,1,,,,,,,RSSSF,rsssf:frant2014:746,,
@@ -2998,7 +3005,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-14-0023,2013/14,Fase única,,4,2013-10-18,,Aiglon du Lamentin,Club Colonial,2,1,,,,,,,RSSSF,rsssf:frant2014:758,,
 2013-14-0024,2013/14,Fase única,,4,2013-10-18,,Golden Lion,Samaritaine,0,0,,,,,,,RSSSF,rsssf:frant2014:759,,
 2013-14-0025,2013/14,Fase única,,4,2013-11-27,,Golden Star (Martinica),CS Bélimois,3,1,,,,,,,RSSSF,rsssf:frant2014:761,,
-2013-14-0026,2013/14,Fase única,,4,2013-12-04,,RC Rivière-Pilote,US Robert,2,1,,,,,,,RSSSF,rsssf:frant2014:763,,
+2013-14-0026,2013/14,Fase única,,4,2013-12-04,,US Robert,RC Rivière-Pilote,1,2,,,,,,,RSSSF,rsssf:frant2014:763 ogol:3287608,,mando pelo ogol; a RSSSF dá o inverso
 2013-14-0027,2013/14,Fase única,,4,2013-12-04,,Essor-Préchotain,Good Luck,2,2,,,,,,,RSSSF,rsssf:frant2014:764,,
 2013-14-0028,2013/14,Fase única,,4,2014-01-08,,Club Franciscain,US Riveraine,3,0,,,,,,,RSSSF,rsssf:frant2014:766,,
 2013-14-0029,2013/14,Fase única,,5,2013-10-26,,US Marinoise,US Robert,1,1,,,,,,,RSSSF,rsssf:frant2014:769,,
@@ -3033,7 +3040,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-14-0058,2013/14,Fase única,,9,2013-11-29,,Good Luck,Samaritaine,0,1,,,,,,,RSSSF,rsssf:frant2014:814,,
 2013-14-0059,2013/14,Fase única,,9,2013-11-30,,Golden Star (Martinica),Club Franciscain,1,3,,,,,,,RSSSF,rsssf:frant2014:816,,
 2013-14-0060,2013/14,Fase única,,9,2013-11-30,,US Riveraine,Club Colonial,0,0,,,,,,,RSSSF,rsssf:frant2014:817,,
-2013-14-0061,2013/14,Fase única,,9,2013-11-30,,US Marinoise,Essor-Préchotain,4,2,,,,,,,RSSSF,rsssf:frant2014:818,,
+2013-14-0061,2013/14,Fase única,,9,2013-11-30,,US Marinoise,Essor-Préchotain,4,2,,,,,,,RSSSF,rsssf:frant2014:818 ogol:3287603,,"o ogol dá 4-0; fica o placar da RSSSF, com que a tabela da página fecha"
 2013-14-0062,2013/14,Fase única,,9,2013-11-30,,US Robert,Aiglon du Lamentin,0,2,,,,,,,RSSSF,rsssf:frant2014:819,,
 2013-14-0063,2013/14,Fase única,,9,2013-11-30,,CS Bélimois,US Diamantinoise,1,2,,,,,,,RSSSF,rsssf:frant2014:820,,
 2013-14-0064,2013/14,Fase única,,10,2013-12-06,,Aiglon du Lamentin,Golden Star (Martinica),3,0,,,,,,,RSSSF,rsssf:frant2014:824,,
@@ -3091,7 +3098,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-14-0116,2013/14,Fase única,,15,2014-03-01,,US Riveraine,Golden Star (Martinica),1,0,,,,,,,RSSSF,rsssf:frant2014:907,,
 2013-14-0117,2013/14,Fase única,,15,2014-03-01,,Samaritaine,Club Franciscain,1,1,,,,,,,RSSSF,rsssf:frant2014:908,,
 2013-14-0118,2013/14,Fase única,,15,2014-03-01,,US Diamantinoise,Aiglon du Lamentin,0,3,,,,,,,RSSSF,rsssf:frant2014:909,,
-2013-14-0119,2013/14,Fase única,,15,2014-03-01,,Golden Lion,US Marinoise,1,0,,,,,,,RSSSF,rsssf:frant2014:910,,
+2013-14-0119,2013/14,Fase única,,15,2014-03-01,,US Marinoise,Golden Lion,0,1,,,,,,,RSSSF,rsssf:frant2014:910 ogol:3287649,,mando pelo ogol; a RSSSF dá o inverso
 2013-14-0120,2013/14,Fase única,,18,2014-03-14,,Aiglon du Lamentin,US Riveraine,1,3,,,,,,,RSSSF,rsssf:frant2014:914,,
 2013-14-0121,2013/14,Fase única,,18,2014-03-14,,Golden Star (Martinica),RC Rivière-Pilote,2,3,,,,,,,RSSSF,rsssf:frant2014:915,,
 2013-14-0122,2013/14,Fase única,,18,2014-03-15,,Essor-Préchotain,CS Bélimois,0,0,,,,,,,RSSSF,rsssf:frant2014:917,,
@@ -3303,7 +3310,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2014-15-0146,2014/15,Fase única,,21,2015-04-18,,US Robert,Aiglon du Lamentin,1,0,,,,,,,RSSSF,rsssf:frant2015:943,,
 2014-15-0147,2014/15,Fase única,,21,2015-04-29,,Samaritaine,Emulation,1,1,,,,,,,RSSSF,rsssf:frant2015:945,,
 2014-15-0148,2014/15,Fase única,,22,2015-04-24,,Golden Star (Martinica),US Robert,1,1,,,,,,,RSSSF,rsssf:frant2015:949,,
-2014-15-0149,2014/15,Fase única,,22,2015-04-24,,Aiglon du Lamentin,Samaritaine,4,2,,,,,,,RSSSF,rsssf:frant2015:950,,
+2014-15-0149,2014/15,Fase única,,22,2015-04-24,,Aiglon du Lamentin,Samaritaine,4,2,,,,,,,RSSSF,rsssf:frant2015:950 ogol:4447750,,"o ogol dá 4-1; fica o placar da RSSSF, com que a tabela da página fecha"
 2014-15-0150,2014/15,Fase única,,22,2015-04-25,,Réal Tartane,Club Colonial,1,3,,,,,,,RSSSF,rsssf:frant2015:952,,
 2014-15-0151,2014/15,Fase única,,22,2015-04-25,,Emulation,CS Case-Pilote,0,1,,,,,,,RSSSF,rsssf:frant2015:953,,
 2014-15-0152,2014/15,Fase única,,22,2015-04-25,,US Marinoise,RC Rivière-Pilote,0,0,,,,,,,RSSSF,rsssf:frant2015:954,,
@@ -4065,15 +4072,15 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-19-0180,2018/19,Fase única,,26,2019-06-01,,Assaut,Golden Lion,0,6,,,,,,,RSSSF,rsssf:frant2019:903,,
 2018-19-0181,2018/19,Fase única,,26,2019-06-01,,Essor-Préchotain,Rapid Club Lorrain,1,1,,,,,,,RSSSF,rsssf:frant2019:904,,
 2018-19-0182,2018/19,Fase única,,26,2019-06-01,,RC Saint-Joseph,Club Franciscain,1,1,,,,,,,RSSSF,rsssf:frant2019:905,,
-2020-21-0001,2020/21,Fase final,,1,,,Golden Lion,Essor-Préchotain,5,0,,,,,,,RSSSF,rsssf:frant2021:329,,
-2020-21-0002,2020/21,Fase final,,1,,,Samaritaine,Club Colonial,2,0,,,,,,,RSSSF,rsssf:frant2021:330,,
-2020-21-0003,2020/21,Fase final,,1,,,Club Franciscain,RC Saint-Joseph,2,0,,,,,,,RSSSF,rsssf:frant2021:331,,
-2020-21-0004,2020/21,Fase final,,2,,,Golden Lion,Club Colonial,2,1,,,,,,,RSSSF,rsssf:frant2021:334,,
-2020-21-0005,2020/21,Fase final,,2,,,Club Franciscain,Samaritaine,3,3,,,,,,,RSSSF,rsssf:frant2021:335,,
-2020-21-0006,2020/21,Fase final,,2,,,Essor-Préchotain,RC Saint-Joseph,1,1,,,,,,,RSSSF,rsssf:frant2021:336,,
-2020-21-0007,2020/21,Fase final,,3,,,Golden Lion,Club Franciscain,2,0,,,,,,,RSSSF,rsssf:frant2021:339,,
-2020-21-0008,2020/21,Fase final,,3,,,Club Colonial,RC Saint-Joseph,2,0,,,,,,,RSSSF,rsssf:frant2021:340,,
-2020-21-0009,2020/21,Fase final,,3,,,Samaritaine,Essor-Préchotain,3,2,,,,,,,RSSSF,rsssf:frant2021:341,,
+2020-21-0001,2020/21,Fase final,,1,,,Golden Lion,Essor-Préchotain,5,0,,,,,,,RSSSF,rsssf:frant2021:329,,data entre 04/06/2021 e 05/06/2021 (a página dá só o intervalo)
+2020-21-0002,2020/21,Fase final,,1,,,Samaritaine,Club Colonial,2,0,,,,,,,RSSSF,rsssf:frant2021:330,,data entre 04/06/2021 e 05/06/2021 (a página dá só o intervalo)
+2020-21-0003,2020/21,Fase final,,1,,,Club Franciscain,RC Saint-Joseph,2,0,,,,,,,RSSSF,rsssf:frant2021:331,,data entre 04/06/2021 e 05/06/2021 (a página dá só o intervalo)
+2020-21-0004,2020/21,Fase final,,2,,,Golden Lion,Club Colonial,2,1,,,,,,,RSSSF,rsssf:frant2021:334,,data entre 11/06/2021 e 12/06/2021 (a página dá só o intervalo)
+2020-21-0005,2020/21,Fase final,,2,,,Club Franciscain,Samaritaine,3,3,,,,,,,RSSSF,rsssf:frant2021:335,,data entre 11/06/2021 e 12/06/2021 (a página dá só o intervalo)
+2020-21-0006,2020/21,Fase final,,2,,,Essor-Préchotain,RC Saint-Joseph,1,1,,,,,,,RSSSF,rsssf:frant2021:336,,data entre 11/06/2021 e 12/06/2021 (a página dá só o intervalo)
+2020-21-0007,2020/21,Fase final,,3,,,Golden Lion,Club Franciscain,2,0,,,,,,,RSSSF,rsssf:frant2021:339,,data entre 18/06/2021 e 19/06/2021 (a página dá só o intervalo)
+2020-21-0008,2020/21,Fase final,,3,,,Club Colonial,RC Saint-Joseph,2,0,,,,,,,RSSSF,rsssf:frant2021:340,,data entre 18/06/2021 e 19/06/2021 (a página dá só o intervalo)
+2020-21-0009,2020/21,Fase final,,3,,,Samaritaine,Essor-Préchotain,3,2,,,,,,,RSSSF,rsssf:frant2021:341,,data entre 18/06/2021 e 19/06/2021 (a página dá só o intervalo)
 2021-22-0001,2021/22,Quartas de final,,,2022-06-14,,Club Franciscain,US Robert,3,0,,,,,,,RSSSF,rsssf:frant2022:387,,
 2021-22-0002,2021/22,Quartas de final,,,2022-06-15,,CO Trénelle,Aiglon du Lamentin,0,1,,,,,,,RSSSF,rsssf:frant2022:389,,
 2021-22-0003,2021/22,Semifinal,,,2022-06-17,,Club Colonial,Club Franciscain,0,1,,,,,,,RSSSF,rsssf:frant2022:393,,
@@ -4415,7 +4422,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2023-24-0142,2023/24,Fase única,,21,2024-04-12,,Golden Star (Martinica),CS Vauclinois,6,3,,,,,,,RSSSF,rsssf:frant2024:924,,
 2023-24-0143,2023/24,Fase única,,21,2024-04-12,,New Club (Martinica),RC Saint-Joseph,2,1,,,,,,,RSSSF,rsssf:frant2024:925,,
 2023-24-0144,2023/24,Fase única,,21,2024-04-12,,Stade Spiritain,Aiglon du Lamentin,0,6,,,,,,,RSSSF,rsssf:frant2024:926,,
-2023-24-0145,2023/24,Fase única,,21,2024-04-13,,US Riveraine,Club Péléen,1,0,,,,,,,RSSSF,rsssf:frant2024:928,,
+2023-24-0145,2023/24,Fase única,,21,2024-04-13,,US Riveraine,Club Péléen,1,0,,,,,,,RSSSF,rsssf:frant2024:928 ogol:10302917,,"o ogol dá 6-1; fica o placar da RSSSF, com que a tabela da página fecha"
 2023-24-0146,2023/24,Fase única,,21,2024-04-13,,US Diamantinoise,Samaritaine,0,3,,,,,,,RSSSF,rsssf:frant2024:929,,
 2023-24-0147,2023/24,Fase única,,21,2024-04-13,,Golden Lion,CS Case-Pilote,6,1,,,,,,,RSSSF,rsssf:frant2024:930,,
 2023-24-0148,2023/24,Fase única,,22,2024-04-19,,Golden Lion,US Riveraine,6,1,,,,,,,RSSSF,rsssf:frant2024:934,,

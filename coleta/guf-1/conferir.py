@@ -44,6 +44,8 @@ def soma(jogos: list, clubes: set[str]) -> dict[str, list[int]]:
                 x[5] += gc
             continue
         gm, gv = j["gm"], j["gv"]
+        if j["esp"] == "emp":   # empate sem placar conhecido ("drw"): conta o empate, sem gols (revisão de 24/12)
+            gm = gv = 0
         if j["esp"] in ("wo_m", "wo_v"):   # W.O. ou pontos dados pelo tribunal: a tabela conta os gols do campo (sem placar, nenhum)
             res = 1 if j["esp"] == "wo_m" else -1
             if gm is None:

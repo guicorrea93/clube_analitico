@@ -141,9 +141,12 @@ for _a in range(2023, 2027):
 _TEMPORADAS = (["1937/38", "1938/39", "1947/48"] + [str(a) for a in range(1949, 1953)] + [str(a) for a in range(1959, 1977)] +
                ["1978", "1981", "1982", "1984", "1985", "1986", "1987", "1988", "1989", "1990", "1992", "1993"] +
                [str(a) for a in range(1995, 2021)] + ["2023", "2024", "2025", "2026"])
+# 2019: a temporada começou em 21/10/2018 (Wikipedia en "2018-19 Barbados Premier League"; ogol, edição 141631): o rótulo
+# "2019" da lista fica, e os jogos de out-dez ficam em 2018 (BRB1-007)
+_ANO_INICIO = {"2019": 2018}
 for _t in _TEMPORADAS:
-    _a0 = int(_t[:4])
-    _a1 = _a0 + 1 if "/" in _t else _a0
+    _a1 = int(_t[:4]) + (1 if "/" in _t else 0)
+    _a0 = _ANO_INICIO.get(_t, int(_t[:4]))
     if _t not in _PAGINAS:
         EDICOES.append(_e(_t, _a0, _a1, [], _nome(_t), obs=_SO_CAMPEAO))
         continue
@@ -156,5 +159,10 @@ next(x for x in EDICOES if x.temporada == "2020").sem_campeao = (
     "página no momento da parada")
 # só parte dos jogos na página (as tabelas são a classificação): os anos antigos com página, 1998 a 2002 e 2004
 for _x in EDICOES:
-    if _x.trechos and (_x.ano_inicio < 1997 or _x.temporada in ("1998", "1999", "2000", "2001", "2002", "2004")):
+    if _x.trechos and (_x.ano_inicio < 1997 or _x.temporada in ("1998", "1999", "2000", "2002", "2004")):
         _x.incompleta = "a página da RSSSF tem só parte dos jogos (ou só a tabela)"
+# 2001: a página tem os 72 jogos e a "Final Table" (BRB1-001); os empates iam aos pênaltis: 2 pontos para quem ganha e 1
+# para quem perde
+next(x for x in EDICOES if x.temporada == "2001").pontos_fora = (
+    "empate decidido nos pênaltis: 2 pontos para quem ganha e 1 para quem perde (a \"Final Table\" dá os empates ganhos e "
+    "perdidos nos pênaltis)")

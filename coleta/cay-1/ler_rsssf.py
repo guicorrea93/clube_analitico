@@ -142,7 +142,8 @@ def linhas(pagina: str) -> tuple[str, ...]:
                 ls[n] = ""
     # "América  bt  Diriangén" (1988), "Jalapa  bt  Matagalpa  [score unknown]" (1998/99): só quem venceu, sem placar
     # (como no sur-1): vira "w-l"/"l-w" com a nota "[bt]"/"[lt]". Com a nota de W.O. ("[forfeit]", "[Estelí dns]",
-    # "[forfeit; Matagalpa did not show]") fica a nota: é W.O. Os empates sem placar ("drw") ficam de fora
+    # "[forfeit; Matagalpa did not show]") fica a nota: é W.O. Os empates sem placar ("drw") o leitor comum lê como "emp" (empate
+    # sem placar conhecido; revisão de 24/12)
     def _so_vencedor(l):
         m = re.match(r"^([A-Za-zÀ-ÿ][^\[]*?\S)\s+(bt|lt)\s+(\S[^\[]*?\S)\s*(\[.*)?$", l)
         if not m:

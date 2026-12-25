@@ -72,13 +72,13 @@ Gerado por `python coleta/glp-1/importar.py`. Pacote em `data/coleta/glp-1/pacot
 | 1993/94 | 0 | 0 (0) | 0 | 0 | 0 / 0 | CS Moulien | lista de campeões da RSSSF (guadchamp.html) |
 | 1994/95 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Arsenal (Guadalupe) | lista de campeões da RSSSF (guadchamp.html) |
 | 1995/96 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Etoile de Morne-à-l'Eau | lista de campeões da RSSSF (guadchamp.html) |
-| 1996/97 | 12 | 107 (107) | 245 | 0 | 0 / 0 | Etoile de Morne-à-l'Eau | RSSSF (martinguad97, tabela parcial) |
+| 1996/97 | 12 | 83 (83) | 184 | 0 | 0 / 0 | Etoile de Morne-à-l'Eau | RSSSF (martinguad97, tabela parcial) |
 | 1997/98 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Etoile de Morne-à-l'Eau | lista de campeões da RSSSF (guadchamp.html) |
 | 1998/99 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Racing Club (Guadalupe) | lista de campeões da RSSSF (guadchamp.html) |
 | 1999/00 | 12 | 130 (130) | 274 | 0 | 1 / 0 | Juventus (Guadalupe) | RSSSF (guad00) |
 | 2000/01 | 12 | 103 (103) | 220 | 0 | 0 / 0 | Etoile de Morne-à-l'Eau | RSSSF (guad01) |
 | 2001/02 | 12 | 132 (132) | 297 | 0 | 1 / 0 | Etoile de Morne-à-l'Eau | RSSSF (guad02) |
-| 2002/03 | 14 | 159 (159) | 344 | 0 | 0 / 0 | Phare du Canal | RSSSF (guad03) |
+| 2002/03 | 14 | 162 (162) | 344 | 0 | 0 / 0 | Phare du Canal | RSSSF (guad03) |
 | 2003/04 | 14 | 182 (182) | 459 | 0 | 0 / 1 | Racing Club (Guadalupe) | RSSSF (guad04) |
 | 2004/05 | 14 | 183 (182) | 403 | 0 | 1 / 0 | AS Gosier | RSSSF (guad05) |
 | 2005/06 | 14 | 182 (182) | 350 | 0 | 1 / 0 | JS Vieux-Habitants | RSSSF (guad06) |
@@ -139,7 +139,6 @@ Gerado por `python coleta/glp-1/importar.py`. Pacote em `data/coleta/glp-1/pacot
 ### 1945/46
 
 - campeão desconhecido (lista: "unknown"); a lista diz que o CS Moulien foi o 4º, que fica na classificação com essa posição
-- só o campeão (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada
 
 ### 1946/47
 
@@ -377,8 +376,10 @@ Gerado por `python coleta/glp-1/importar.py`. Pacote em `data/coleta/glp-1/pacot
 ### 1996/97
 
 - a liga conjunta das Antilhas ("combined first level of Guadeloupe and Martinique"; tablesm/martinguad97): 6 clubes de Guadalupe e 6 da Martinica; o campeão foi o Club Franciscain (Martinica), e a lista dá como campeão de Guadalupe o Etoile, o clube de Guadalupe mais bem colocado (3º; nota [*2])
-- a classificação são os 6 clubes de Guadalupe na ordem da tabela conjunta (a posição nela vai na observação); os 6 da Martinica (Club Franciscain, Aiglon du Lamentin, Rapid Club Lorrain, RC Rivière-Pilote, US Robert e CS Vauclinois) ficam só nos jogos, como adversários (país MTQ)
+- a classificação são os 6 clubes de Guadalupe na ordem da tabela conjunta (a posição nela vai na observação); os 6 da Martinica (Club Franciscain, Aiglon du Lamentin, Rapid Club Lorrain, RC Rivière-Pilote, US Robert e CS Vauclinois) ficam só nos jogos, como adversários (país MTQ); o vice é o Red Star, 2º clube de Guadalupe (4º na tabela conjunta; D-218 b A)
+- jogos: só os 83 com pelo menos um clube de Guadalupe (60 contra clubes da Martinica e 23 entre dois de Guadalupe); os 24 entre dois clubes da Martinica ficam só no campeonato da Martinica (mtq-1), que tem a liga inteira (D-218 a B)
 - a página não tem as rodadas 1, 7 e 13, e seis jogos adiados ficam sem placar; a tabela só dá os pontos (o Club Franciscain com 72 em 22 jogos, o que só fecha com 4 por vitória); a 2ª divisão de Guadalupe (o grupo 1 da 2ª divisão das Antilhas, campeão o Phare) fica de fora
+- liga conjunta: 24 jogos entre dois clubes de fora de Guadalupe ficam só na mtq-1 (D-218)
 
 ### 1997/98
 
@@ -401,21 +402,24 @@ Gerado por `python coleta/glp-1/importar.py`. Pacote em `data/coleta/glp-1/pacot
 ### 2001/02
 
 - os pontos da tabela têm descontos: Arsenal "presumably 1 point deducted", Racing Club, Frégate (a página marca [-1], mas os números dão 2 a menos) e Juventus [-1], Phare "6 points deducted?"; o AS Dragon entrou no lugar do US Rosienne ("replacing US Rosienne?")
-- decidido fora de campo — AS Gosier Frégate (2001-09-09): awarded 3-0; originally reported 0-0:
+- decidido fora de campo — AS Gosier Frégate (2001-09-09): awarded 3-0; originally reported 0-0: possibly Frégate dns
 - decidido fora de campo — Racing Club (Guadalupe) Siroco (2002-01-13): awarded 0-3, Racing dns
 - decidido fora de campo — Juventus (Guadalupe) Red Star (Guadalupe) (s/d): awarded 0-3, originally 2-2, Juventus fielded ineligble player
-- decidido fora de campo — Arsenal (Guadalupe) Etoile de Morne-à-l'Eau (2002-05-05): awarded 0-3, originally 2-2; Arsenal
+- decidido fora de campo — Arsenal (Guadalupe) Etoile de Morne-à-l'Eau (2002-05-05): awarded 0-3, originally 2-2; Arsenal knowingly played a suspended player
 
 ### 2002/03
 
 - a greve dos funcionários municipais cancelou parte da rodada 16 e de outras; a tabela final tem 24 jogos por clube (23 para o Red Star e o Evolucas) e só o saldo de gols (o saldo vai na observação); a classificação é essa tabela, sem conferência
 - a nota da página: "total goal difference +2; apparently various matches were awarded, in particular involving Evolucas, and the 3 points deduction for Jeunesse Evolution was revoked"
 - corrigido — Phare du Canal x Arsenal (Guadalupe) (None): linha repetida da rodada 18 ("Phare 2-1 Arsenal" duas vezes; a rodada tem os 14 clubes sem ela)
-- decidido fora de campo — Jeunesse Evolution Etoile de Morne-à-l'Eau (s/d): awarded 0-1 to Etoile - originally 1-0
+- decidido fora de campo — Jeunesse Evolution Etoile de Morne-à-l'Eau (s/d): awarded 0-1 to Etoile - originally 1-0; data entre 30/08/2002 e 31/08/2002 (a página dá só o intervalo)
 - vitória do visitante sem placar conhecido — Etoile de Morne-à-l'Eau Evolucas (s/d)
 - abandonado/suspenso, sem valer — Evolucas Jeunesse Evolution (2002-10-09)
+- empate sem placar conhecido — Racing Club (Guadalupe) Evolucas (s/d)
 - W.O./pontos para o mandante — Red Star (Guadalupe) Siroco (s/d): bt (1-0 or 2-0)
 - não jogado — Evolucas Siroco (2003-05-18)
+- empate sem placar conhecido — Etoile de Morne-à-l'Eau Racing Club (Guadalupe) (s/d)
+- empate sem placar conhecido — Cygne Noir Frégate (s/d)
 - vitória do visitante sem placar conhecido — Arsenal (Guadalupe) Red Star (Guadalupe) (s/d)
 - vitória do mandante sem placar conhecido — AS Dragon (Guadalupe) US Ansoise (s/d)
 
@@ -430,7 +434,7 @@ Gerado por `python coleta/glp-1/importar.py`. Pacote em `data/coleta/glp-1/pacot
 - decidido fora de campo — CS Capesterrien JS Capesterre (2003-11-29): awarded 3-0, originally 0-1; inferred
 - decidido fora de campo — Red Star (Guadalupe) Phare du Canal (2003-11-29): awarded 3-0, originally 2-3; inferred
 - decidido fora de campo — Phare du Canal Siroco (2003-12-06): awarded 0-3, originally 2-0; inferred
-- decidido fora de campo — Fumerolles CS Moulien (s/d): awarded 0-3, originally 2-1
+- decidido fora de campo — Fumerolles CS Moulien (s/d): awarded 0-3, originally 2-1; data entre 28/02/2004 e 29/02/2004 (a página dá só o intervalo)
 
 ### 2004/05
 
@@ -465,7 +469,7 @@ Gerado por `python coleta/glp-1/importar.py`. Pacote em `data/coleta/glp-1/pacot
 ### 2010/11
 
 - a página dá 18 de março a dois jogos do CS Moulien e do AS Dragon (CSM 0-1 AS Dragon, da rodada 18, e Juventus 0-1 CSM e AS Dragon 1-0 Gauloise, da 19): fica como na página
-- decidido fora de campo — JS Vieux-Habitants Evolucas (2011-04-30): awarded 3-0; abandoned
+- decidido fora de campo — JS Vieux-Habitants Evolucas (2011-04-30): awarded 3-0; abandoned after Evolucas players attacked referee
 
 ### 2011/12
 
@@ -542,7 +546,7 @@ Gerado por `python coleta/glp-1/importar.py`. Pacote em `data/coleta/glp-1/pacot
 ### 2024/25
 
 - só a tabela final; o US Cambrefort foi excluído ("excluded", sem números) e fica fora da classificação; o CERFA é isento de rebaixamento
-- só a tabela: a página da RSSSF não tem os jogos
+- só a tabela: a página da RSSSF não tem os jogos; o US Cambrefort foi excluído ("excluded"; a página não dá os números) e fica fora da classificação
 
 ### 2025/26
 

@@ -34,7 +34,19 @@ CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
     # RC5-058: 9 + 8 + 14 = 31 jogos e 2x9 + 8 = 26 pontos (o .419 = 26/62 confere); o "0" é erro de digitação de 9
     ("asli", 355): ("31   0   8  14", "31   9   8  14", "Pawtucket Rangers (J&P Coats) 1930: 9 V (a página traz 0; 9 pela soma dos jogos e pelos pontos)"),
 }
-CORRIGE: dict[tuple[str, str], dict] = {}
+CORRIGE: dict[tuple[str, str], dict] = {
+    # trava de jogo em dobro (revisão de 24/12): a semifinal do Oeste de 2000 empatou em pontos nos três jogos e teve no
+    # mesmo dia o "Third Leg Minigame" (usa00 l.451-452: "Third Leg Minigame [Oct 6] / Kansas City 1-0 Los Angeles"), um
+    # jogo à parte, depois do 3º jogo (também 1-0)
+    ("2000", "usa00:455"): {"extra": {"obs": "minijogo de desempate da série, no mesmo dia do 3º jogo (a página: \"Third "
+                                              "Leg Minigame\")"},
+                            "motivo": "minijogo de desempate (\"Third Leg Minigame\"), jogo à parte no dia do 3º jogo"},
+}
+# jogo em dobro que existe de verdade (trava do testar_carga): (temporada, data, mandante, visitante, motivo)
+DOBROS_OK: list[tuple[str, str, str, str, str]] = [
+    ("2000", "2000-10-06", "Sporting Kansas City", "Los Angeles Galaxy",
+     "3º jogo da semifinal (1-0) e o minijogo de desempate (\"Third Leg Minigame [Oct 6]\", 1-0) no mesmo dia: usa00 l.448-452"),
+]
 TABELAS_FORA: dict[tuple[str, str], str] = {
     ("2020", "usa2020:107"): "tabela de quando a liga parou pela pandemia (março de 2020, duas rodadas)",
     ("2020", "usa2020:124"): "tabela de quando a liga parou pela pandemia (março de 2020, duas rodadas)",

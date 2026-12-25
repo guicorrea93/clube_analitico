@@ -5,8 +5,10 @@
 - CORRIGE: jogo lido -> correção, com o motivo. Chave: (temporada, "página:linha").
 - TABELAS_FORA: tabelas da página que não são da edição: (temporada, "página:linha") -> motivo.
 - EXPLICACOES: o que o relatório diz de cada edição (divergências que ficam, decisões).
-- REBAIXADOS_OUTRAS_FONTES: rebaixado que a página não marca: temporada -> (nome, fonte).
+- REBAIXADOS_OUTRAS_FONTES: rebaixado que a página não marca: temporada -> (nome, fonte) ou [(nome, fonte), ...].
 - NAO_REBAIXADOS: rebaixamento que a página marca e depois desfaz: temporada -> (nome, motivo).
+- ABAIXO_DA_LINHA: clube que a tabela da página põe abaixo da linha ("-.Clube"): vai para o fim: temporada -> [(nome, nota)].
+- OBS_JOGO: observação de um jogo (divergência com outra fonte que não muda o jogo): (temporada, "página:linha") -> texto.
 """
 from __future__ import annotations
 
@@ -64,13 +66,22 @@ EXPLICACOES: dict[str, list[str]] = {
                 "(D-02: fase alcançada e todos os jogos)",
                 "\"FC Carazo (San Marcos)\" da tabela é o San Marcos dos jogos (San Marcos FC)"],
     "1999/00": ["Chinandega: a tabela marca \"Relegated\", mas a página diz \"Chinandega's relegation apparently revoked\" (jogou "
-                "2000/01): não conta como rebaixado"],
+                "2000/01): não conta como rebaixado",
+                "disputa do 3º lugar \"San Marcos w/o Estelí [Estelí dns]\": W.O. para o San Marcos (entra na conta dos dois "
+                "clubes); o San Marcos fica em 3º e o Real Estelí em 4º"],
     "2005/06": ["América x Real Estelí de 30/10/2005 (Apertura, rodada 15): não jogado por choque de uniformes; o árbitro deu "
                 "3-0 ao América, mas a federação mandou jogar de novo: vale o jogo de 16/11 (Real Estelí 1-0), e o de 30/10 sai",
                 "título decidido na \"Overall Championship Final\" entre o campeão do Apertura (Diriangén) e o do Clausura (Real "
                 "Estelí): Diriangén pelo gol fora"],
     "2006/07": ["a página não traz final entre os campeões: a final do Clausura (Real Estelí x Real Madriz) é seguida de "
-                "\"Champions: Real Estelí\"; campeão e vice pela lista"],
+                "\"Champions: Real Estelí\"; campeão e vice pela lista",
+                "Scorpión rebaixado à força (\"NB: Scorpión forcibly relegated to third level\"): fica no fim, abaixo do "
+                "Bluefields, como na tabela acumulada (\"-.Scorpión\", abaixo da linha; NCA1-003)"],
+    "2026 Apertura": ["San Marcos x Matagalpa de 24/10/2026: a RSSSF dá W.O. 0-3 (\"awarded 0-3; originally 0-0\"), e a tabela "
+                      "da Liga Primera de 03/12 (na Wikipédia es) conta o 0-0 de campo; fica a RSSSF, com a divergência na "
+                      "observação do jogo (a ordem final não muda; NCA1-004)"],
+    "2026 Clausura": ["Real Madriz rebaixado pela La Prensa (26/04/2026) e pela Wikipédia es: a página nica2026 não traz nota "
+                      "de rebaixamento (NCA1-002)"],
     "2007/08": ["Real Estelí ganhou o Apertura e o Clausura: campeão sem final"],
     "2008/09": ["Real Estelí ganhou o Apertura e o Clausura: campeão sem final"],
     "2009/10": ["a \"Grand Final\" (Real Estelí x Walter Ferretti) vem depois da tabela acumulada na página: entra como a final da "
@@ -84,7 +95,22 @@ EXPLICACOES: dict[str, list[str]] = {
                 "Clausura) pelos pontos"],
     "2016/17": ["Real Estelí ganhou o Apertura e o Clausura: campeão sem final"],
 }
-REBAIXADOS_OUTRAS_FONTES: dict[str, tuple[str, str]] = {}
+REBAIXADOS_OUTRAS_FONTES: dict[str, tuple[str, str] | list[tuple[str, str]]] = {
+    # a página nica2026 não tem tabela anual nem nota de rebaixamento (NCA1-002)
+    "2026 Clausura": ("Real Madriz", "La Prensa, 26/04/2026 (\"el Real Madriz descendió una temporada después de haber "
+                                     "regresado a la máxima categoría\"); Wikipédia es, Torneo Apertura 2026 (Nicaragua): "
+                                     "\"Descendidos a Segunda División: 10.° Real Madriz\"; não joga o 2026 Apertura"),
+}
+# clube que a página põe abaixo da linha da tabela ("-.Clube ... Relegated"): vai para o fim da classificação (NCA1-003)
+ABAIXO_DA_LINHA: dict[str, list[tuple[str, str]]] = {
+    "2006/07": [("Scorpión", "rebaixado à força ao 3º nível por não comparecer a 2 jogos (19/11 e 25/03); a tabela acumulada "
+                             "da nica07 o põe abaixo da linha (\"-.Scorpión ... Relegated\"), depois do Bluefields")],
+}
+# observação de um jogo (divergência com outra fonte que não muda o jogo): (temporada, "página:linha") -> texto
+OBS_JOGO: dict[tuple[str, str], str] = {
+    # NCA1-004: a RSSSF dá W.O. ("awarded 0-3; originally 0-0"); fica a RSSSF (a ordem final não muda)
+    ("2026 Apertura", "nica2027:172"): "a Liga Primera (tabela de 03/12/2026, na Wikipédia es) conta 0-0, o placar de campo",
+}
 # rebaixamento que a página marca na tabela e depois desfaz: temporada -> (nome, motivo)
 NAO_REBAIXADOS: dict[str, tuple[str, str]] = {
     "1999/00": ("Chinandega", "RSSSF nica00: \"Chinandega's relegation apparently revoked\" (jogou a 1ª divisão de 2000/01)"),

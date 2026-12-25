@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 922 (922 com placar); **gols:** 2525; **gols com autor:** 3 (0%); **cartões:** 0.
 - **Clubes:** 28; **artilheiros:** 8 edições com artilheiro (9 linhas, com empates).
 - **Classificação final:** 15 edições; **tabelas publicadas guardadas para conferência:** 111 linhas.
-- **No banco:** sim; **último commit do pacote:** 48550716.
+- **No banco:** sim; **último commit do pacote:** 485507166.
 - **Observação da competição:** As três ligas profissionais nacionais do Canadá, como a lista da RSSSF: Canadian Professional Soccer League (1983), Canadian Soccer League (1987-1992) e Canadian Premier League (2019-2026). Ficam fora a National Soccer League e as que a seguiram (regionais, de Toronto) e os clubes canadenses da MLS (no usa-1).
 
 ## 2. Edições, fontes e regras
@@ -40,12 +40,13 @@ tem os jogos); 2026 só o ogol (a RSSSF ainda não tem a página).
 
 ## 3. Conferência
 
-Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
+Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da RSSSF (e a imprensa ou a Wikipédia onde a edição diz; a fonte de cada linha está na classificação) (VIN1-014, GRN1-022).
 
 - **Edições em que todas as tabelas fecham com os jogos:** 7.
 - **Edições com alguma tabela divergente** (0; motivo no relatório, na edição): nenhuma.
 - **Edições sem tabela para conferir** (8): 1983, 1987, 1988, 1989, 1990, 1991, 1992, 2026.
 - **Edições com menos jogos que o esperado:** 2019 (100 de 198).
+- **Edições só com parte dos jogos** (a página não traz todos; 7): 1983, 1987, 1988, 1989, 1990, 1991, 1992.
 - **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): nenhuma.
 
 ## 4. Cobertura de cada campo, por década

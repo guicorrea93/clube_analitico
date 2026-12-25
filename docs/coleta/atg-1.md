@@ -108,7 +108,7 @@ Gerado por `python coleta/atg-1/importar.py`. Pacote em `data/coleta/atg-1/pacot
 
 - só a tabela final da página (antig74), com os nomes dos patrocinadores (Instrade Empire, National Supastars, Seejay Hoppers...); 2 pontos por vitória
 - o Aston Villa da tabela fica no mesmo clube do Villa Lions / Aston Villa de hoje (D-138 b, opção A): a Wikipédia en dá o clube como fundado em 1968, como Villa Lions; nenhuma fonte cita o de 1974/75
-- só a tabela final da página (antig74), sem os jogos
+- só a tabela final da página (antig74), sem os jogos; o Aston Villa da tabela fica no mesmo clube do Villa Lions / Aston Villa (Antígua) de hoje (D-138 b), com dúvida: a Wikipédia en dá o clube como fundado em 1968, como Villa Lions, mas nenhuma fonte liga o Aston Villa de 1974/75 a ele (ATG1-003)
 
 ### 1975/76
 
@@ -133,7 +133,7 @@ Gerado por `python coleta/atg-1/importar.py`. Pacote em `data/coleta/atg-1/pacot
 
 ### 1983/84
 
-- a lista de campeões diz que o Empire caiu pela primeira vez em 1984 ("[*5] ... they were first relegated in 1984 but immediately returned"); a posição dele não é conhecida e fica fora da classificação (o banco pede a posição)
+- a lista de campeões diz que o Empire caiu pela primeira vez em 1984 ("[*5] ... they were first relegated in 1984 but immediately returned"): entra rebaixado no fim da classificação, sem posição nem números (a posição não é conhecida; ATG1-010)
 - só o campeão (lista da RSSSF, antigchamp.html): a RSSSF não tem os jogos desta temporada; o Empire caiu (lista de campeões, [*5]: "they were first relegated in 1984 but immediately returned"), em posição que a página não dá
 
 ### 1984/85
@@ -172,7 +172,7 @@ Gerado por `python coleta/atg-1/importar.py`. Pacote em `data/coleta/atg-1/pacot
 
 ### 1994/95
 
-- a página diz que o Tryum caiu (antig95, "Tryum FC were relegated in spite of winning their first three matches"); a posição não é conhecida e fica fora da classificação (o banco pede a posição)
+- a página diz que o Tryum caiu (antig95, "Tryum FC were relegated in spite of winning their first three matches"): entra rebaixado no fim da classificação, sem posição nem números (a posição não é conhecida; ATG1-010)
 - só o campeão (lista da RSSSF, antigchamp.html): a RSSSF não tem os jogos desta temporada; o Tryum caiu (antig95: "Tryum FC were relegated in spite of winning their first three matches"), em posição que a página não dá
 
 ### 1995/96
@@ -209,7 +209,7 @@ Gerado por `python coleta/atg-1/importar.py`. Pacote em `data/coleta/atg-1/pacot
 - vitória do visitante sem placar conhecido — Bassa Parham FC (1999-10-17)
 - vitória do visitante sem placar conhecido — Aston Villa (Antígua) Lion Hill Spliff (s/d)
 - W.O./pontos para o mandante — Parham FC Liberta Black Hawks (s/d): players of Liberta were mostly in dressing room at time of kick-off, claiming to have been informed of other kick-off time; data entre 06/11/1999 e 07/11/1999 (a página dá só o intervalo)
-- vitória do mandante sem placar conhecido — English Harbour Parham FC (1999-12-02)
+- vitória do mandante sem placar conhecido — English Harbour Parham FC (s/d)
 - vitória do mandante sem placar conhecido — Empire Parham FC (s/d)
 - vitória do mandante sem placar conhecido — English Harbour Jennings United (s/d)
 - abandonado/suspenso, sem valer — Empire English Harbour (1999-12-26): abandoned at 1-1 in 90' due to darkness; to be replayed
@@ -242,7 +242,7 @@ Gerado por `python coleta/atg-1/importar.py`. Pacote em `data/coleta/atg-1/pacot
 - vitória do mandante sem placar conhecido — Bullets Lion Hill Spliff (2001-01-07)
 - vitória do mandante sem placar conhecido — Empire Parham FC (s/d)
 - decidido fora de campo — Empire Bassa (2001-02-15): awarded 0-3; originally 5-2; ineligible player Empire (C.Whyte); award apparently later revoked
-- decidido fora de campo — Empire Lion Hill Spliff (s/d): awarded 0-3; originally 9-1; ineligible; data entre 17/02/2001 e 18/02/2001 (a página dá só o intervalo) player Empire (C.Whyte); award apparently later revoked
+- decidido fora de campo — Empire Lion Hill Spliff (s/d): awarded 0-3; originally 9-1; ineligible player Empire (C.Whyte); award apparently later revoked; data entre 17/02/2001 e 18/02/2001 (a página dá só o intervalo)
 - vitória do visitante sem placar conhecido — Police (Antígua) Parham FC (s/d)
 - vitória do visitante sem placar conhecido — Jennings United Bassa (s/d)
 

@@ -14,7 +14,20 @@ CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
     ("mex02", 145): ("U.N.A.M:", "U.N.A.M ", "dois-pontos depois do nome do mandante (U.N.A.M. 5-0 Celaya)"),
     ("mex81", 1152): ("U.A.G   .", "U.A.G.   ", "ponto solto depois do nome do mandante (U.A.G. 0-0 Cruz Azul, grupo semifinal)"),
 }
+_TIGRES20 = ("o Tigres foi excluído depois de não comparecer aos três últimos jogos e todos os jogos dele foram anulados "
+             "(mex20 l.76: «Tigres ejected ...; all its matches were annulled»): fora da soma; a tabela final da página tem 5 "
+             "jogos por clube (RC5-158)")
+_W_O_ANULADO20 = ("W.O. dado ao adversário do Tigres e depois anulado (\"awarded match ... 1-0; afterwards annulled\"; mex20 l.76: "
+                  "todos os jogos do Tigres foram anulados): fora da soma, sem o placar dado (RC5-158)")
 CORRIGE: dict[tuple[str, str], dict] = {
+    # RC5-158: 1919/20, a "Round 1 (annulled)" (o España de Veracruz desistiu com o Real Club España) e os jogos do Tigres
+    ("1919/20", "mex20:22"): {"esp": "anulado", "motivo": "1ª rodada anulada (mex20 l.17: «Round 1 (annulled)»; o España de "
+                                                          "Veracruz desistiu): fora da soma (RC5-158)"},
+    ("1919/20", "mex20:26"): {"esp": "anulado", "motivo": _TIGRES20},
+    ("1919/20", "mex20:41"): {"esp": "anulado", "motivo": _TIGRES20},
+    ("1919/20", "mex20:59"): {"esp": "anulado", "gm_of": None, "gv_of": None, "motivo": _W_O_ANULADO20},
+    ("1919/20", "mex20:68"): {"esp": "anulado", "gm_of": None, "gv_of": None, "motivo": _W_O_ANULADO20},
+    ("1919/20", "mex20:77"): {"esp": "anulado", "gm_of": None, "gv_of": None, "motivo": _W_O_ANULADO20},
     ("2006 Apertura", "mex07:336"): {"descartar": True, "motivo": "Necaxa x Morelia suspenso aos 40' (1-1) e completado depois "
                                                                   "(os 50' restantes): fica só a linha da continuação, com o placar final"},
     ("2017 Apertura", "mex2018:289"): {"descartar": True, "motivo": "Monterrey x Santos suspenso aos 12' (0-0, tempestade) e "
@@ -25,7 +38,18 @@ TABELAS_FORA: dict[tuple[str, str], str] = {
     ("1940/41", "mex41:283"): "tabela de campo, de antes da decisão de 5/2/1941 que deu ao Selección Jalisco, ao Atlante e ao "
                               "América os jogos contra o Asturias (jogador irregular); vale a tabela oficial logo abaixo",
 }
+# clube que a página põe no fim da tabela final, sem números ("-. Tigres ... (ejected)", "-. España Veracruz ... (withdrew)",
+# mex20 l.136-138): os jogos dele foram anulados; fica no fim, sem números, com o motivo (RC5-158). temporada -> [(clube, nota)]
+FIM_SEM_NUMEROS: dict[str, list[tuple[str, str]]] = {
+    "1919/20": [("Tigres (1918)", "excluído (\"ejected\") depois de não comparecer aos três últimos jogos; todos os jogos dele "
+                                  "foram anulados (RSSSF mex20)"),
+                ("España de Veracruz", "desistiu (\"withdrew\") com o Real Club España depois da 1ª rodada, que foi anulada "
+                                       "(RSSSF mex20)")],
+}
 EXPLICACOES: dict[str, list[str]] = {
+    "1919/20": ["a 1ª rodada (Club México 1-3 España de Veracruz) e os jogos do Tigres, excluído (os três W.O. dados aos "
+                "adversários também), foram anulados e ficam fora da soma: a classificação fecha com a tabela final da página "
+                "(5 jogos por clube); Tigres e España de Veracruz no fim, sem números (RC5-158)"],
     # MEX1-010: a Wikipédia es (Liga Mexicana de Football Amateur Association 1902-03, com notas do The Mexican Herald; texto
     # em data/coleta/mex-1/wiki/) diverge em 3 jogos; a RSSSF dá o campo de cada um, coerente com o mandante dela
     "1902/03": ["divergência com a Wikipédia es (notas do The Mexican Herald): ela põe Reforma 5-0 México CC (a RSSSF: México "

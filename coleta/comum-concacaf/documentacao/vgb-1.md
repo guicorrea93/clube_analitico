@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 ## 1. O que temos
 
 - **Edições:** 16, de 2009/10 a 2025/26; 0 sem jogos.
-- **Jogos:** 1034 (1013 com placar); **gols:** 4545; **gols com autor:** 618 (14%); **cartões:** 0.
+- **Jogos:** 1035 (1013 com placar); **gols:** 4545; **gols com autor:** 618 (14%); **cartões:** 0.
 - **Clubes:** 18; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 16 edições; **tabelas publicadas guardadas para conferência:** 172 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 56be6d25.
+- **No banco:** ainda não; **último commit do pacote:** 56be6d253.
 - **Observação da competição:** Liga nacional das Ilhas Virgens Britânicas (Tortola e Virgin Gorda juntas) de 2009/10 a 2025/26, uma edição por título da lista de campeões da RSSSF (16 títulos; 2018/19 não foi disputado), com os torneios de 9 por lado de 2014/15 e 2015/16, que a lista põe na liga nacional. As ligas de Tortola (1968-2005) e de Virgin Gorda (1996-2008) ficam de fora. 2009/10, 2011/12, 2013/14 e os de 9 por lado com parte dos jogos; as outras temporadas com todos os jogos das páginas da RSSSF.
 
 ## 2. Edições, fontes e regras
@@ -38,12 +38,13 @@ As páginas têm o nome do ano em que a temporada acaba (brmaagd2011 = 2010/11),
 
 ## 3. Conferência
 
-Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
+Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da RSSSF (e a imprensa ou a Wikipédia onde a edição diz; a fonte de cada linha está na classificação) (VIN1-014, GRN1-022).
 
 - **Edições em que todas as tabelas fecham com os jogos:** 11.
 - **Edições com alguma tabela divergente** (0; motivo no relatório, na edição): nenhuma.
 - **Edições sem tabela para conferir** (5): 2009/10, 2011/12, 2013/14, 2014/15, 2015/16.
 - **Edições com menos jogos que o esperado:** nenhuma.
+- **Edições só com parte dos jogos** (a página não traz todos; 5): 2009/10, 2011/12, 2013/14, 2014/15, 2015/16.
 - **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): 2010/11 (72 de 71), 2016/17 (57 de 56), 2018 (72 de 71).
 
 ## 4. Cobertura de cada campo, por década
@@ -53,7 +54,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 2000s | 1 | 25 | 100% | 0% | 0% | 0% | 0% | 0% | 51% | 0.0 |
-| 2010s | 9 | 446 | 95% | 0% | 26% | 0% | 0% | 0% | 19% | 0.0 |
+| 2010s | 9 | 447 | 95% | 0% | 26% | 0% | 0% | 0% | 19% | 0.0 |
 | 2020s | 6 | 563 | 100% | 0% | 60% | 0% | 0% | 0% | 9% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na CONCACAF: nenhuma fonte em lote tem.
@@ -225,7 +226,7 @@ Registradas em `coleta/vgb-1/explicacoes.py`; cada uma também aparece no relat�
 - **2013/14:** a "Premier League 2014" (6 clubes); a tabela da página é "based on known results", com o placar de 1 jogo da 5ª rodada faltando; 4 jogos vêm sem placar ("-") e 2 só com o vencedor (One Love "lt" Islanders, Sugar Boyz "bt" Wolues: vitória sem placar); a classificação é a tabela da página (o Rebels rebaixado)
 - **2013/14:** ficam de fora a First Division 2014 e o "Marlon A. Penn Tournament 2014" (9 por lado, fevereiro de 2014), que estão na mesma página e não são o título da lista
 - **2014/15:** torneio de 9 por lado ("Honourable Marlon A. Penn Nine a Side Tournament"), que a lista põe no BVI Championship: a página tem 8 jogos dos grupos, as tabelas depois de 2 rodadas, 2 jogos sem placar, 2 W.O. e a final (Ballstars 0-1 Islanders); a classificação é pela fase alcançada e a ordem das tabelas dos grupos
-- **2015/16:** torneio de 9 por lado ("Nine a Side Tournament"), que a lista põe no BVI Championship: as tabelas dos grupos da página são da metade da fase; dos jogos de depois, 2 vêm sem placar e Ballstarz "drw" Sugar Boys (empate sem placar) fica de fora; as semifinais, a disputa do 3º lugar e a final estão completas; a classificação é pela fase alcançada
+- **2015/16:** torneio de 9 por lado ("Nine a Side Tournament"), que a lista põe no BVI Championship: as tabelas dos grupos da página são da metade da fase; dos jogos de depois, 2 vêm sem placar e Ballstarz "drw" Sugar Boys (empate sem placar) entra como empate sem gols conhecidos; as semifinais, a disputa do 3º lugar e a final estão completas; a classificação é pela fase alcançada
 - **2015/16:** a Virgin Gorda Football League 2015, no fim da página, é a liga local e fica de fora
 - **2016/17:** Panthers x Sugar Boys de 19/11/2016 não foi jogado ("n/p") e foi remarcado para 22/01/2017: fica o jogo remarcado
 - **2016/17:** a President's Cup (os 4 primeiros depois da liga, "not for league title") fica de fora
@@ -257,14 +258,17 @@ e 2010/11):
 - Islanders FC (Tortola) = Islanders;
 - Sugar Boys FC (Virgin Gorda) = Sugar Boys = Sugar Boyz;
 - St Lucian Stars (Virgin Gorda) = Lucian Stars (2010/11 em diante);
-- Wolues FC = Wolues (assim mesmo, com "u", em todas as páginas). A página de 2009/10 e a tabela de 2010/11 dizem "[from
-  Tortola]", a lista diz "Wolues (Virgin Gorda)": a ilha fica em branco. Pode ser o antigo VP Wolves / Virgin Programmers
+- Wolues FC (Road Town, Tortola) = Wolues (assim mesmo, com "u", em todas as páginas). A página de 2009/10 e a tabela de
+  2010/11 dizem "[from Tortola]", a lista diz "Wolues (Virgin Gorda)"; a Wikipédia en (Wolues FC: "club based in Road Town")
+  desempata: Tortola, duas fontes contra uma (revisão de 24/12, VGB1-001). Pode ser o antigo VP Wolves / Virgin Programmers
   Wolves da liga de Tortola, mas nenhuma fonte liga os dois;
 - VG Ballstars (Virgin Gorda) = Virgin Gorda Ballstars = Ballstars = Ballstarz = Ball Stars = Ball Starz = VG Ball Stars;
 - Virgin Gorda United = VG United (campeão de 2024/25: "VG United (Virgin Gorda)" na lista);
 - Panthers FC (Tortola) = Panthers = HBA Panthers = Police Panthers (a lista: "HBA Panthers", campeão de Tortola);
 - One Love United (Virgin Gorda) = One Love United FC = One Love;
-- Haitian Stars = Haitians Stars; Rebels FC = Rebels; FC Sea Argo = Sea Argo; Positive FC = Positive; Avengers FC = Avengers;
+- Haitian Stars = Haitians Stars; Rebels FC = Rebels; FC Sea Argo = Sea Argo; Positive FC = Positive (no ogol de 2022/23,
+  edição 184127, "Rhe Vibe CT105": os 19 jogos com os mesmos adversários e placares, 17 nas mesmas datas e 2 com o ano trocado
+  no ogol; revisão de 24/12, VGB1-002); Avengers FC = Avengers;
   East End Eagles = East End; Old Madrid (Tortola); One Caribbean; Hairoun Stars (Virgin Gorda; só 2009/10);
 - homônimo de clube do banco leva o país: Haitian Stars (Ilhas Virgens Britânicas; há outro nas Ilhas Virgens Americanas,
   vir-1, 22/12/2026); Lion Heart (Ilhas Virgens Britânicas) (o Lion Heart do banco é de Samoa
@@ -285,8 +289,13 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 
 - 2009/10, 2011/12 (só da 8ª rodada em diante, tabela final sem gols) e 2013/14 (tabelas 'based on known results') têm parte dos jogos. Os dois torneios de 9 por lado (2014/15 e 2015/16) têm só parte dos grupos e o mata-mata. A fonte que resolveria é a BVIFA (bvifa.com) ou os jornais BVI Beacon / Island Sun da época.
 - Autores dos gols só onde a página dá (618 gols com autor de 4.555): faltam quase todos de 2024/25 e 2025/26. Também faltam hora, estádio e cartões.
-- Identidades a confirmar: Wolues FC (Tortola, pelas páginas de 2009/10 e 2010/11, ou Virgin Gorda, pela lista? É o antigo VP Wolves de Tortola?); Panthers FC = HBA Panthers = Police Panthers (a lista junta, as páginas não dizem).
-- Ficam fora do escopo A: a liga de Tortola (1968-2005, 27 títulos conhecidos e 2 abandonados) e a de Virgin Gorda (1996-2008). O ogol tem 2009/10 a 2025/26 (pelo menu da /edicao/bvifa-national-league-2026-27/228095), baixado só para os escudos (data/cache/ogol-vgb-1/), não para os jogos; o Rhe Vibe CT105 do ogol (2022/23) ficou sem clube (seria o Positive FC só por eliminação).
+- Identidades: Wolues FC em Road Town, Tortola (o "[from Tortola]" das páginas e a Wikipédia en contra a lista, VGB1-001); a ligação com o antigo VP Wolves de Tortola continua sem fonte. A confirmar: Panthers FC = HBA Panthers = Police Panthers (a lista junta, as páginas não dizem). 2015/16: o "drw" Ballstarz x Sugar Boys entra como empate sem placar conhecido.
+- Ficam fora do escopo A: a liga de Tortola (1968-2005, 27 títulos conhecidos e 2 abandonados) e a de Virgin Gorda (1996-2008). O ogol tem 2009/10 a 2025/26 (pelo menu da /edicao/bvifa-national-league-2026-27/228095), baixado só para os escudos (data/cache/ogol-vgb-1/), não para os jogos; o Rhe Vibe CT105 do ogol (2022/23) é o Positive FC (VGB1-002: os 19 jogos têm os mesmos adversários e placares).
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/vgb-1.md`):
+
+- VGB1-001 (baixa) E clubes (ilha) — 2009/10 a 2025/26: Wikipédia en (Wolues FC): "club based in Road Town" (Tortola) | SUGESTÃO: ilha Tortola, cidade Road Town (duas fontes contra uma); se é o antigo VP Wolves continua sem fonte; fonte: https://en.wikipedia.org/wiki/Wolues_F
+- VGB1-002 (baixa) E escudos (nome do ogol) — 2022/23: ogol 2022/23 (edição 184127): o "Rhe Vibe CT105" tem 17 jogos com as mesmas datas, adversários e placares do Positive FC | SUGESTÃO: "ogol:Rhe Vibe CT105:2022" nos nomes_fonte do Positive FC; fonte: data/cache/ogol-vgb-1
 
 ## 10. Arquivos e comandos
 

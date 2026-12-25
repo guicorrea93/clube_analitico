@@ -1,8 +1,8 @@
 partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1991-0003,Cemcol Milpros,Anthony Michael,10,,normal,RSSSF
-1991-0003,La Victoria,Orlando Vega,32,,normal,RSSSF
-1991-0003,La Victoria,Estevan Hall,68,,normal,RSSSF
-1991-0003,La Victoria,Roy Morgan,85,,normal,RSSSF
+1991-0003,Nizhee Corozal,Orlando Vega,32,,normal,RSSSF
+1991-0003,Nizhee Corozal,Estevan Hall,68,,normal,RSSSF
+1991-0003,Nizhee Corozal,Roy Morgan,85,,normal,RSSSF
 1997-98-0003,Verdes FC,Earl Peters,5,,normal,RSSSF
 1997-98-0003,Verdes FC,Russell Tate,9,,normal,RSSSF
 1997-98-0003,Juventus (Belize),Freddie Tun,68,,normal,RSSSF
@@ -20,9 +20,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1997-98-0008,Acros,Clifford Usher,,,normal,RSSSF
 1997-98-0014,Juventus (Belize),Esteban Hall,,,normal,RSSSF
 1997-98-0014,Juventus (Belize),Esteban Hall,,,normal,RSSSF
-1998-99-0102,Juventus (Belize),Ian Henry,,,normal,RSSSF
-1998-99-0102,Juventus (Belize),Dean Flowers,,,normal,RSSSF
-1998-99-0102,San Pedro Dolphins,Clifford Usher,,,normal,RSSSF
+1998-99-0103,Juventus (Belize),Ian Henry,,,normal,RSSSF
+1998-99-0103,Juventus (Belize),Dean Flowers,,,normal,RSSSF
+1998-99-0103,San Pedro Dolphins,Clifford Usher,,,normal,RSSSF
 1999-00-0120,Griga United,Nelson Moss,6,,penalti,RSSSF
 1999-00-0120,Griga United,Danny Diego,88,,normal,RSSSF
 1999-00-0121,Sagitún,Hilberto Muschamp,22,,normal,RSSSF
@@ -220,7 +220,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0010,Griga United,Andrew Brown,88,,normal,RSSSF
 2004-0011,Kulture Yabra,David Trapp,24,,normal,RSSSF
 2004-0011,Kulture Yabra,Dion Frazer,80,,normal,RSSSF
-2004-0011,San Pedro Sea Hawks,Orlando Pinelo 39 pk,,,normal,RSSSF
+2004-0011,San Pedro Sea Hawks,Orlando Pinelo,39,,penalti,RSSSF
 2004-0013,Griga United,Andrew Brown,36,,normal,RSSSF
 2004-0013,Griga United,Andrew Brown,72,,normal,RSSSF
 2004-0013,Griga United,Mohammed Yussuf,66,,normal,RSSSF
@@ -420,11 +420,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0068,Sagitún,Orlando Jimenez,85,,normal,RSSSF
 2005-0069,Juventus (Belize),Oliver Hendricks,86,,normal,RSSSF
 2005-0070,Juventus (Belize),Christopher Hendricks,28,,normal,RSSSF
-2005-06-0001,Benque Viejo United,David Barahona,10,,normal,RSSSF
-2005-06-0001,Benque Viejo United,Rudy Cruz,14,,normal,RSSSF
-2005-06-0001,Benque Viejo United,Exon Barrios,59,,normal,RSSSF
-2005-06-0001,Benque Viejo United,Mohammed Yussuf,76,,normal,RSSSF
-2005-06-0001,Benque Viejo United,Glennford Gonzalez,86,,contra,RSSSF
+2005-06-0001,Benque Viejo DC United,David Barahona,10,,normal,RSSSF
+2005-06-0001,Benque Viejo DC United,Rudy Cruz,14,,normal,RSSSF
+2005-06-0001,Benque Viejo DC United,Exon Barrios,59,,normal,RSSSF
+2005-06-0001,Benque Viejo DC United,Mohammed Yussuf,76,,normal,RSSSF
+2005-06-0001,Benque Viejo DC United,Glennford Gonzalez,86,,contra,RSSSF
 2005-06-0001,Cayo Avengers,Ferdinand Waight,88,,normal,RSSSF
 2005-06-0003,Wagiya,Dean Flowers,84,,normal,RSSSF
 2005-06-0004,Calcutta Bulls,Derwin Innis,3,,penalti,RSSSF
@@ -441,7 +441,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-06-0007,New Site Erei,Elroy Smith,76,,normal,RSSSF
 2005-06-0007,New Site Erei,Harrison Roaches,83,,normal,RSSSF
 2005-06-0007,Mango Creek FC,Bent Burgess,74,,normal,RSSSF
-2005-06-0008,Benque Viejo United,Mohammed Yussuf,35,,normal,RSSSF
+2005-06-0008,Benque Viejo DC United,Mohammed Yussuf,35,,normal,RSSSF
 2005-06-0008,Kremandala,Deon McCauley,33,,normal,RSSSF
 2005-06-0008,Kremandala,Deon McCauley,57,,normal,RSSSF
 2005-06-0008,Kremandala,Deon McCauley,77,,normal,RSSSF
@@ -471,7 +471,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-06-0021,FC Belize,Daniel Thomas,,,normal,RSSSF
 2005-06-0022,Wagiya,Harrison Tasher,56,,normal,RSSSF
 2005-06-0022,Wagiya,Harrison Tasher,85,,normal,RSSSF
-2005-06-0022,Benque Viejo United,Hector Barrios,48,,normal,RSSSF
+2005-06-0022,Benque Viejo DC United,Hector Barrios,48,,normal,RSSSF
 2005-06-0023,Verdes FC,Daniel Jimenez,6,,normal,RSSSF
 2005-06-0023,Verdes FC,Daniel Jimenez,47,,normal,RSSSF
 2005-06-0023,Verdes FC,Marlon Mesa,37,,normal,RSSSF
@@ -517,8 +517,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-06-0069,Mango Creek FC,Gary Young,80,,normal,RSSSF
 2005-06-0069,Calcutta Bulls,Derwin Innis,14,,normal,RSSSF
 2005-06-0070,Kremandala,Deon Flowers,42,,normal,RSSSF
-2005-06-0071,Benque Viejo United,Emmanuel Martinez,37,,normal,RSSSF
-2005-06-0071,Benque Viejo United,Jefferson Da Silva,40,,normal,RSSSF
+2005-06-0071,Benque Viejo DC United,Emmanuel Martinez,37,,normal,RSSSF
+2005-06-0071,Benque Viejo DC United,Jefferson Da Silva,40,,normal,RSSSF
 2005-06-0071,FC Belize,Rudolph Flowers,20,,normal,RSSSF
 2005-06-0071,FC Belize,Daniel Thomas,45,,normal,RSSSF
 2005-06-0072,Verdes FC,Marlon Mesa,32,,normal,RSSSF
@@ -594,7 +594,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0008,FC Belize,Leon Jones,47,,normal,RSSSF
 2006-0011,FC Belize,Leon Jones,5,,normal,RSSSF
 2006-0011,Verdes FC,Jose Lara,45,,penalti,RSSSF
-2006-0012,Benque Viejo United,Jefferson Da Silva,90,,normal,RSSSF
+2006-0012,Benque Viejo DC United,Jefferson Da Silva,90,,normal,RSSSF
 2006-0013,Belmopan United,Gary Wiltshire,21,,normal,RSSSF
 2006-0013,Belmopan United,Francisco Ponce,39,,normal,RSSSF
 2006-0013,Belmopan United,Lincoln Wiltshire,50,,normal,RSSSF
@@ -609,9 +609,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0015,Wagiya,Israel Manzanero,87,,normal,RSSSF
 2006-0015,Cayo Avengers,Alfonso Diaz,90,,normal,RSSSF
 2006-0016,Belmopan United,Derys Benavides,35,,normal,RSSSF
-2006-0017,Benque Viejo United,Manuel Martinez,4,,normal,RSSSF
-2006-0017,Benque Viejo United,Allan Ponce,9,,normal,RSSSF
-2006-0017,Benque Viejo United,Roy Cano,37,,normal,RSSSF
+2006-0017,Benque Viejo DC United,Manuel Martinez,4,,normal,RSSSF
+2006-0017,Benque Viejo DC United,Allan Ponce,9,,normal,RSSSF
+2006-0017,Benque Viejo DC United,Roy Cano,37,,normal,RSSSF
 2006-0017,New Site Erei,Elroy Kuylen,18,,normal,RSSSF
 2006-0017,New Site Erei,Elroy Smith,80,,normal,RSSSF
 2006-0018,Placencia Pirates,Gary Young,4,,normal,RSSSF
@@ -636,9 +636,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0023,Wagiya,Edwin Fernandez,56,,normal,RSSSF
 2006-0023,Wagiya,Aaron Locario,59,,penalti,RSSSF
 2006-0023,Wagiya,Floyd Bailey,83,,normal,RSSSF
-2006-0024,Benque Viejo United,Andy Cruz,33,,normal,RSSSF
-2006-0024,Benque Viejo United,Emanuel Martinez,40,,normal,RSSSF
-2006-0024,Benque Viejo United,Jefferson Da Silva,83,,normal,RSSSF
+2006-0024,Benque Viejo DC United,Andy Cruz,33,,normal,RSSSF
+2006-0024,Benque Viejo DC United,Emanuel Martinez,40,,normal,RSSSF
+2006-0024,Benque Viejo DC United,Jefferson Da Silva,83,,normal,RSSSF
 2006-0024,Cayo Avengers,Patrick Miller,30,,normal,RSSSF
 2006-0025,FC Belize,Jeromy James,88,,normal,RSSSF
 2006-0025,Kremandala,Jermaine Zuniga,90,,normal,RSSSF
@@ -646,8 +646,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0026,Wagiya,Malakai Nolberto,32,,normal,RSSSF
 2006-0026,Wagiya,Henry Garcia,,,normal,RSSSF
 2006-0026,Wagiya,Edwin Fernandez,75,,normal,RSSSF
-2006-0026,Benque Viejo United,Mervin Lopez,55,,normal,RSSSF
-2006-0026,Benque Viejo United,Jefferson Da Silva,90,,normal,RSSSF
+2006-0026,Benque Viejo DC United,Mervin Lopez,55,,normal,RSSSF
+2006-0026,Benque Viejo DC United,Jefferson Da Silva,90,,normal,RSSSF
 2006-0027,Belmopan United,Jermaine Zuniga,14,,normal,RSSSF
 2006-0027,Kremandala,Edmund Pandy,30,,normal,RSSSF
 2006-0028,Placencia Pirates,Henry Jimenez,15,,normal,RSSSF
@@ -665,7 +665,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0031,Placencia Pirates,Ashley Torres,39,,normal,RSSSF
 2006-0031,Placencia Pirates,Ashley Torres,78,,normal,RSSSF
 2006-0031,Placencia Pirates,Dalton Eiley,83,,normal,RSSSF
-2006-0031,Benque Viejo United,Jefferson Da Silva,88,,normal,RSSSF
+2006-0031,Benque Viejo DC United,Jefferson Da Silva,88,,normal,RSSSF
 2006-0032,New Site Erei,Elroy Kuylen,20,,normal,RSSSF
 2006-0032,New Site Erei,Elroy Kuylen,52,,normal,RSSSF
 2006-0032,New Site Erei,Norman Pipersburgh,34,,normal,RSSSF
@@ -1841,9 +1841,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-clausura-0059,Georgetown Ibayani,Darwin Castillo,82,,penalti,RSSSF
 2010-clausura-0059,Verdes FC,Jose Monroy,7,,normal,RSSSF
 2010-apertura-0005,Belmopan Blaze,Leon Jones,54,,normal,RSSSF
-2010-apertura-0005,Toledo Ambassadors,Ashley Torres,10,,normal,RSSSF
-2010-apertura-0005,Toledo Ambassadors,Orland Lyons,20,,contra,RSSSF
-2010-apertura-0005,Toledo Ambassadors,Wilmer Garcia,75,,normal,RSSSF
+2010-apertura-0005,Freedom Fighters,Ashley Torres,10,,normal,RSSSF
+2010-apertura-0005,Freedom Fighters,Orland Lyons,20,,contra,RSSSF
+2010-apertura-0005,Freedom Fighters,Wilmer Garcia,75,,normal,RSSSF
 2010-apertura-0006,Verdes FC,Marlon Meza,28,,penalti,RSSSF
 2010-apertura-0006,Verdes FC,Marlon Meza,47,,normal,RSSSF
 2010-apertura-0006,FC Belize,Leobardo Mendez,32,,contra,RSSSF
@@ -1867,8 +1867,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-apertura-0027,FC Belize,Christian Okonkwo,80,,normal,RSSSF
 2010-apertura-0027,Belize Defence Force,David Trapp,31,,normal,RSSSF
 2010-apertura-0027,Belize Defence Force,Danny Jimenez,93,,normal,RSSSF
-2010-apertura-0063,Toledo Ambassadors,Devon Makin,8,,normal,RSSSF
-2010-apertura-0063,Toledo Ambassadors,Ralph Flores,24,,normal,RSSSF
+2010-apertura-0063,Freedom Fighters,Devon Makin,8,,normal,RSSSF
+2010-apertura-0063,Freedom Fighters,Ralph Flores,24,,normal,RSSSF
 2010-apertura-0063,Belize Defence Force,Richard Jimenez,12,,normal,RSSSF
 2010-apertura-0063,Belize Defence Force,Erwin Flores,73,,normal,RSSSF
 2010-apertura-0064,Belize Defence Force,Richard Jimenez,48,,normal,RSSSF
@@ -1878,7 +1878,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-clausura-0001,Verdes FC,Marlon Meza,,,normal,RSSSF
 2011-clausura-0002,FC Belize,Misael Canul,65,,normal,RSSSF
 2011-clausura-0002,FC Belize,Daniel Ramos,70,,normal,RSSSF
-2011-clausura-0003,FC Belize,Delwin Jones [pen,,,normal,RSSSF
+2011-clausura-0003,FC Belize,Delwin Jones,,,penalti,RSSSF
 2011-clausura-0005,Belize Defence Force,Daniel Jimenez,,,normal,RSSSF
 2011-clausura-0006,FC Belize,Delwin Jones,55,,normal,RSSSF
 2011-clausura-0006,FC Belize,Gilroy Thurton,70,,normal,RSSSF

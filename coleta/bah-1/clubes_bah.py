@@ -21,7 +21,8 @@ Regras (docs/agentes-internacionais-COMECE-AQUI.md, seção 4), decididas em 22/
 - Inter Nassau FC U-17 = Seventeen FC (2023/24: "Seventeen FC were renamed Inter Nassau FC U-17"); o Inter Nassau BLS é outro;
 - Breezes Eagles = Breezes FC; Future Stars = Future Stars FC; Abacom United (Marsh Harbour, em Abaco; jogava a liga de Grand
   Bahama);
-- separados por falta de fonte que os ligue: Caledonia FC (2008/09) e os Caledonia Celtic/Thistle/United da NPFL (fora daqui);
+- separados por falta de fonte que os ligue: Caledonia FC (2008/09) e os Caledonia Celtic/Thistle/United da NPFL (fora daqui;
+  o "Caledonia Celtic" do ogol de 2008/09 é só o nome do ogol do Caledonia FC, com os mesmos 12 jogos: BAH1-002);
   Super Stars FC (Nassau) e os Superstars de Grand Bahama; Future Titans FC (2020) e Future Stars; IM Cubs (2014/15) e Bears;
 - homônimo de clube do banco leva o país: Boca FC (Bahamas), Future Stars (Bahamas; o de Antígua e Barbuda já está no banco) e
   University of the West Indies (Bahamas; o de Barbados está na brb-1, 22/12/2026).
@@ -57,6 +58,9 @@ REGRAS: list[tuple[str, str, int, int]] = [
     (r"cavalier( fc| construction)?", "Cavalier FC", 1950, 2100),
     (r"abacom( united)?( fc)?", "Abacom United", 1950, 2100),
     (r"foto factory( snappers)?", "Foto Factory Snappers", 1950, 2100),
+    # o "Caledonia Celtic" do ogol de 2008/09 (edição 6301) é o Caledonia FC: os 12 jogos com as mesmas datas, adversários e
+    # placares (revisão de 24/12, BAH1-002); só nesse ano, para não juntar o Caledonia Celtic da NPFL
+    (r"caledonia celtic", "Caledonia FC", 2008, 2009),
     (r"caledonia( fc)?", "Caledonia FC", 1950, 2100),
     (r"(gunite pool )?sharks( fc)?", "Sharks FC", 1950, 2100),
     (r"baha (juniors|jrs)( fc)?( blue| bl)?|bj blue", "Baha Juniors FC", 1950, 2100),

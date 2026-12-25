@@ -10,7 +10,9 @@ Semi-Pro Football League") ao Opening 2026/27, 53 títulos, e os 2 torneios aban
 - dois torneios por temporada de 2009 em diante (Spring e Fall; depois Opening e Closing): o Fall/Opening é "AAAA Apertura"
   (o ano em que começa) e o Spring/Closing é "AAAA Clausura", como as outras ligas da CONCACAF;
 - a liga de Belize City (1919/20 a 1978/79), a Inter-District (1952 a 1979/80), os participantes da Copa dos Campeões (1984/85
-  a 1990/91), o torneio "A" de 2002/03 e 2003/04 e o Closing 2026/27 (em andamento) ficam de fora.
+  a 1990/91), o torneio "A" de 2002/03 e 2003/04, a Super League of Belize (liga não filiada à federação, de 2006 a 2011,
+  que a lista da RSSSF não conta; D-221 B) e o Closing 2026/27 (em andamento) ficam de fora;
+- o Opening de 2010/11, 2013/14 e 2014/15 termina no ano seguinte: ano_fim = o ano do último jogo (BLZ1-011; o rótulo fica).
 """
 from __future__ import annotations
 
@@ -180,9 +182,11 @@ _TEMPORADAS = (["1991", "1991/92", "1992/93", "1993/94", "1994/95", "1995/96", "
                [f"{a} {m}" for a in range(2009, 2021) for m in (_C, _A) if (a, m) not in ((2011, _A), (2020, _A))] +
                [f"2021 {_A}"] + [f"{a} {m}" for a in range(2022, 2027) for m in (_C, _A)])
 _INCOMPLETAS = {"1991", "1995/96", "1996/97", "1997/98"}
+# Opening que termina no ano seguinte (os últimos jogos: 13/02/2011, 08/02/2014, 18/01/2015): ano_fim + 1 (BLZ1-011)
+_APERTURA_ANO_SEGUINTE = {f"2010 {_A}", f"2013 {_A}", f"2014 {_A}"}
 for _t in _TEMPORADAS:
     _a0 = int(_t[:4])
-    _a1 = _a0 + 1 if "/" in _t else _a0
+    _a1 = _a0 + 1 if "/" in _t or _t in _APERTURA_ANO_SEGUINTE else _a0
     if _t not in _PAGINAS:
         EDICOES.append(_e(_t, _a0, _a1, [], _nome(_t), obs=_SO_PODIO if _t in ("1993/94", "1994/95") else _SO_CAMPEAO))
         continue

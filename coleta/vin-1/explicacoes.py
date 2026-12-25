@@ -208,6 +208,9 @@ FONTE_CLASSIFICACAO: dict[tuple[str, str], str] = {
     ("2003/04", "Hope International"): "Searchlight de 07/05/2004 (o vice: o perdedor da final de 30/04/2004)",
 }
 NUM_CLUBES: dict[str, tuple[int, str]] = {
+    # RC5-154: a edição tem só a final no pacote (os 2 finalistas); o campeonato teve 28 clubes
+    "2003/04": (28, "28 clubes na 2004 Guinness National Club Championship (Searchlight de 30/04 e 07/05/2004, D-143); o "
+                    "pacote tem só a final"),
     "2010/11": (12, "\"12-team table\" (Searchlight de 12/04/2011)"),
     "2014/15": (16, "16 clubes em 2 grupos de 8 (Searchlight de 12/09/2014); o ogol não tem o K&R Strikers"),
 }

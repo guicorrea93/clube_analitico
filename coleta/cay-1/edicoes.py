@@ -54,6 +54,7 @@ class Edicao:
     liga: str = ""
     pontos_fora: str = ""
     torneios: bool = False
+    jogos_ogol: str = ""   # edição do ogol de onde vêm os jogos que a RSSSF não tem (cache data/cache/ogol-cay-1/<id>.json)
 
     @property
     def pontos_vitoria(self) -> int:
@@ -152,7 +153,7 @@ _INCOMPLETAS: dict[str, str] = {t: _POUCOS for t in (
 _INCOMPLETAS["2000/01"] = "a página da RSSSF tem só a tabela final e um jogo"
 _INCOMPLETAS["2002/03"] = ("a página da RSSSF não tem a tabela final: só 14 jogos (a 23ª semana e o mata-mata) e as tabelas das "
                            "zonas em 24/03")
-_INCOMPLETAS["2011/12"] = "a página da RSSSF tem só a tabela final (nenhum jogo da 1ª divisão)"
+# (2011/12: a página da RSSSF tem só a tabela final; os 84 jogos vêm do ogol, CAY1-007: não é mais incompleta)
 _INCOMPLETAS["2024/25"] = "a página da RSSSF tem só a tabela final (nenhum jogo)"
 for _t in _TEMPORADAS:
     _a0 = int(_t[:4])
@@ -172,3 +173,13 @@ for _x in EDICOES:
 # posições de 7º a 12º), com os pontos do 1º turno
 next(x for x in EDICOES if x.temporada == "1978/79").fases = [(r"^Division One$", "Fase final"),
                                                              (r"^Division Two$", "Grupo do rebaixamento")]
+
+# 2011/12 (CAY1-007, regra da D-78/D-139): a página da RSSSF tem só a tabela final; os 84 jogos vêm do ogol (cache da coleta,
+# edição 35022), com a data do ogol; a tabela da RSSSF é a classificação
+_x = next(x for x in EDICOES if x.temporada == "2011/12")
+_x.jogos_ogol = "35022"
+_x.obs = ("a classificação é a tabela final da página (cayman2012), que não tem os jogos; os 84 jogos (8 clubes, 3 turnos, de "
+          "18/09/2011 a 09/05/2012) vêm do ogol, com a data do ogol (nas outras temporadas ele dá o mesmo dia da RSSSF ou o "
+          "seguinte) (regra da D-78/D-139); a soma deles dá a tabela em vitórias, empates, derrotas e pontos nos 8 clubes e "
+          "nos gols em 5: Elite SC (49-16 na tabela, 52-19 nos jogos), Bodden Town FC (56-28 x 55-29) e Future SC (14-50 x "
+          "18-52) diferem; fica a tabela da RSSSF")

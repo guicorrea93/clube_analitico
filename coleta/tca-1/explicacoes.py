@@ -156,7 +156,20 @@ EXPLICACOES: dict[str, list[str]] = {
     "2023/24": ["a final da PPL foi cancelada: o Academy Eagles ganhou o Apertura e o Clausura; o Flamingo saiu antes do "
                 "Clausura (\"withdrew or excluded\")"],
     "2024/25": ["a final da PPL terminou 3-3 na prorrogação e o SWA Sharks ganhou nos pênaltis (5-4)"],
+    "2012": ["HAB FC x SWA Sharks FC e SWA Sharks FC x HAB FC, os dois em 7/4 e os dois W.O. do HAB, existem: a página marcou os "
+             "dois jogos para o mesmo dia, em dois tempos de 45 minutos (\"both matches ... were to be played at Apr 7 over one "
+             "half of 45 minutes each\"); ficam os dois, com a observação, e a exceção na trava do jogo em dobro (DOBROS_OK; "
+             "TCA1-002)"],
 }
+# observação de um jogo, além das que o importar.py escreve: (temporada, "página:linha") -> texto
+_HAB_SWA = ("os dois jogos entre HAB e SWA Sharks foram marcados para 7/4, em dois tempos de 45 minutos, por causa de adiamentos; "
+            "o HAB não teve time e perdeu os dois (a página: \"both matches between HAB and SWA Sharks FC were to be played at Apr "
+            "7 over one half of 45 minutes each ... HAB could not field a team and forfeited both fixtures\"; TCA1-002)")
+OBS_JOGO: dict[tuple[str, str], str] = {("2012", "turkscaicos2012:71"): _HAB_SWA, ("2012", "turkscaicos2012:72"): _HAB_SWA}
+# jogo em dobro que existe de verdade (testar_carga.py): [(temporada, data, mandante, visitante, motivo)]
+DOBROS_OK: list[tuple[str, str, str, str, str]] = [
+    ("2012", "2012-04-07", "HAB FC", "SWA Sharks FC", "os dois jogos do turno e returno no mesmo dia, dois W.O. do HAB (TCA1-002)"),
+]
 REBAIXADOS_OUTRAS_FONTES: dict[str, tuple[str, str]] = {}
 # rebaixamento que a página marca na tabela e depois desfaz: temporada -> (nome, motivo)
 NAO_REBAIXADOS: dict[str, tuple[str, str]] = {}

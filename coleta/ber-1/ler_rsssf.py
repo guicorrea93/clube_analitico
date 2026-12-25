@@ -90,6 +90,20 @@ FECHA = (r"^(Championship Final|Aggregate Table|Overall Table|Tabla Acumulada|Na
 _GRUPO = r"^(?:(?:Grupo|Group)\s+[“\"]?([A-Z0-9]\w*)\b(?!\s*\()|((?:North|South|East|West)\w* Zone)$|(inter-group)$|Zone ([A-Z])$)"
 
 # páginas de colunas fixas: (início da coluna do visitante, início da coluna do placar)
+# linha de corte da tabela ("-----"): quem fica abaixo dela e não joga a temporada seguinte caiu (revisão de 24/12, MTQ1-001,
+# BER1-002; classificacao_comum.rebaixados_do_ano)
+CORTE_REBAIXA = True
+
+# fim da 1ª divisão na página (rebaixados: classificacao_comum.rebaixados_do_ano). "First Division" é a 2ª divisão quando a página
+# tem a "Premier Division" (o "9.PHC Relegated" da Commercial League marcava o PHC Zebras em 2006/07: BER1-001); nas páginas
+# antigas (berm67, berm75) a "First Division" é a 1ª
+def FIM_REBAIXADOS(pagina: str, ls) -> str:
+    copas = r"|FA Cup\b|Commercial League\b|Second Level\b|Second Division\b|.*\b(?:Cup|Trophy)\b"
+    if any(l.strip().startswith("Premier Division") for l in ls):
+        return r"^(?:First Division\b" + copas + ")"
+    return r"^(?:Second Division\b" + copas + ")"
+
+
 COLUNAS: dict[str, tuple[int, int]] = {}
 
 
@@ -114,7 +128,8 @@ def linhas(pagina: str) -> tuple[str, ...]:
         ls = [re.sub(r"^([A-Za-z][A-Za-z .']*?)-([A-Za-z][A-Za-z .']*?)\s+(\d{1,2})-(\d{1,2})\s*$", r"\1  \3-\4  \2", l) for l in ls]
     # "América  bt  Diriangén" (1988), "Jalapa  bt  Matagalpa  [score unknown]" (1998/99): só quem venceu, sem placar
     # (como no sur-1): vira "w-l"/"l-w" com a nota "[bt]"/"[lt]". Com a nota de W.O. ("[forfeit]", "[Estelí dns]",
-    # "[forfeit; Matagalpa did not show]") fica a nota: é W.O. Os empates sem placar ("drw") ficam de fora
+    # "[forfeit; Matagalpa did not show]") fica a nota: é W.O. Os empates sem placar ("drw") o leitor comum lê como "emp"
+    # (empate sem placar conhecido; revisão de 24/12, BER1-011)
     def _so_vencedor(l):
         m = re.match(r"^([A-Za-zÀ-ÿ][^\[]*?\S)\s+(bt|lt)\s+(\S[^\[]*?\S)\s*(\[.*)?$", l)
         if not m:

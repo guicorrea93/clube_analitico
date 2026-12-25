@@ -60,6 +60,7 @@ class Edicao:
     liga: str = ""
     pontos_fora: str = ""
     torneios: bool = False
+    jogos_ogol: str = ""   # edição do ogol de onde vêm os jogos que a RSSSF não tem (data/cache/ogol-guf-1/<id>.json; D-220)
 
     @property
     def pontos(self) -> tuple[int, int, int] | None:
@@ -234,5 +235,7 @@ _POR["2020/21"].sem_campeao = ("campeonato abandonado (pandemia de covid-19; lis
 _POR["2020/21"].obs = "só as tabelas dos dois grupos na parada (\"Tables at abandonment\"): a página da RSSSF não tem os jogos"
 _POR["2021/22"].sem_campeao = ("campeonato abandonado (lista da RSSSF: \"abandoned\"; a página: \"league appears to have been "
                                "abandoned\"), sem título")
-_POR["2024/25"].obs = ("só a tabela: a página da RSSSF não tem os jogos; as 10 últimas rodadas foram canceladas (\"the "
-                       "remaining 10 rounds were cancelled\") e o campeão é o 1º da tabela")
+_POR["2024/25"].obs = ("a página da RSSSF tem só a tabela: os jogos das rodadas 1 a 16 vêm do ogol (D-220); as 10 últimas "
+                       "rodadas foram canceladas (\"the remaining 10 rounds were cancelled\") e o campeão é o 1º da tabela")
+# 2024/25: os 112 jogos do ogol (rodadas 1 a 16), com a tabela da RSSSF como classificação (D-220, opção A; GUF1-002)
+_POR["2024/25"].jogos_ogol = "189053"

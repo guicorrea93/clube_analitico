@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 1228 (1225 com placar); **gols:** 5413; **gols com autor:** 223 (4%); **cartões:** 0.
 - **Clubes:** 78; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 90 edições; **tabelas publicadas guardadas para conferência:** 238 linhas.
-- **No banco:** sim; **último commit do pacote:** 56be6d25.
+- **No banco:** sim; **último commit do pacote:** 56be6d253.
 - **Observação da competição:** 1ª divisão de Porto Rico de 1911 ao Apertura 2026, uma edição por título da linha oficial da lista de campeões da RSSSF (88 títulos) e as de 1982 e 1990, que a lista não tem (futbolboricua e Wikipédia en; 90 edições): Torneo Nacional Superior (1911 a 2001/02; até 1997/98 só o campeão), Campeonato Nacional (2005 a 2007), Puerto Rico Soccer League e Liga Nacional (2008 a 2016) e Liga Puerto Rico (2018/19 em diante, com Apertura e Clausura de 2022 em diante). Fica de fora a Liga Mayor dissidente (1997 a 2005).
 
 ## 2. Edições, fontes e regras
@@ -38,12 +38,13 @@ Escopo aprovado pelo Guilherme em 16/12/2026 (opção A: a linha oficial, 88 edi
 
 ## 3. Conferência
 
-Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
+Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da RSSSF (e a imprensa ou a Wikipédia onde a edição diz; a fonte de cada linha está na classificação) (VIN1-014, GRN1-022).
 
 - **Edições em que todas as tabelas fecham com os jogos:** 21.
 - **Edições com alguma tabela divergente** (1; motivo no relatório, na edição): 2014.
 - **Edições sem tabela para conferir** (68): 1911, 1914, 1915, 1920, 1921, 1922, 1926, 1927, 1928, 1929, 1930, 1934, 1935, 1936, 1946, 1947, 1948, 1949, 1951, 1953, 1956, 1957, 1958, 1959, 1960, 1961, 1962, 1963 Apertura, 1963 Clausura, 1964, 1965, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995/96, 1996/97, 1997/98, 1998/99, 1999/00, 2000/01, 2011, 2012, 2016.
 - **Edições com menos jogos que o esperado:** nenhuma.
+- **Edições só com parte dos jogos** (a página não traz todos; 3): 1998/99, 2011, 2016.
 - **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): 2013 (79 de 78).
 
 ## 4. Cobertura de cada campo, por década
@@ -121,7 +122,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Formato** (fases na ordem, do edicoes.csv):
 
-- 1911 a 1997/98: sem jogos (só a tabela final)
+- 1911 a 1997/98: só o campeão
 - 1998/99: jogos incompletos; pontos corridos
 - 1999/00 a 2000/01: sem jogos (só a tabela final)
 - 2001/02: pontos corridos
@@ -485,28 +486,6 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - A Liga Mayor de Fútbol (1997 a 2005, dissidente) fica de fora (escopo A); pode virar competição própria.
 - Identidades pelas tabelas: Atléticos Fraigcomar = Fraigcomar, separado dos Atléticos de Río Piedras; dois Leones (Ponce e Maunabo); Roosevelt, Guayama e Don Bosco dos títulos antigos = os clubes de mesmo nome de 1998 em diante.
 - A ESPN não cobre a liga; o ogol só para os escudos (data/cache/ogol-pur-1/).
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/pur-1.md`):
-
-- PUR1-001 (media) A edições — 2010: A Wikipédia en e a es dizem que a temporada 2010 da Puerto Rico Soccer League FOI a Supercopa DirecTV 2010 ("The 2010 Puerto Rico Soccer League season (officially known as the SúperCopa DirecTV 2010 for sponsorship reaso
-- PUR1-002 (media) A edições — 1982; 1990 (e 1994): O futbolboricua.co (fonte que a própria lista da RSSSF cita, com fotos e recortes do El Nuevo Día/El Vocero) dá, na história do Guayama FC: "1982 – Brujos de Guayama" e "1990 – Guayama Cruz Azul". A lista da Wikipédia en
-- PUR1-003 (media) E clubes — 1915; 1920 | 1922; 1926; 1936: É o mesmo clube com o título de "Real": o futbolboricua publicou o edito do Palácio Real de Madrid de 20/01/1921 que concede o título Real à "Sociedad Deportiva San Juan Foot-Ball Club" ("El San Juan FC, previo a la otor
-- PUR1-004 (media) E clubes — 1964; 1976; 1977; 1983; 1985; 1987 (e 1971; 1974; 1991): O futbolboricua põe todos esses títulos na história do Guayama FC ("Guayama FC: 1964 – Interguayamés FC, 1971 – Guayama FC, 1974 – Guayama FC, 1976 – Atlético Guayamés*, 1977 – Atlético Guayamés, 1982 – Brujos de Guayama
-- PUR1-005 (media) E clubes — 2005 | 2009 em diante: A Wikipédia en do Bayamón FC: "Bayamón FC was formed on May 15, 1999. They began to play in the Liga Mayor de Fútbol Nacional ... champions in the years 2000 and 2002 ... The team was inactive from 2006 to 2008"; os camp
-- PUR1-006 (media) E clubes — 2023 Apertura: A Wikipédia en da temporada 2023-24 lista no Apertura 2023 o "Guaynabo Gol SC" (Guaynabo; na tabela "name_GFC=Guaynabo Gol SC"; "Apertura Changes: Joining ... Guaynabo Gol SC") e só no Clausura 2024 o "Guaynabo FC" (outr
-- PUR1-007 (media) A vice — 1998/99: A p-rico99 traz "Top of Final Table: 1.Nacional (Carolina) 36 Champions, 2.Academia Quintana (Hato Rey) 33" e o "Remainder of Table after 13 rounds" (3º a 9º só com os pontos). Com 9 clubes em turno e returno são 16 jogo
-- PUR1-008 (media) B classificação — 2016: A p-rico2016 tem as duas tabelas completas ("Reported Final Table" do Apertura e "Final Table" do Clausura) e a final; o recado da coleta diz "2016 com o Apertura e o Clausura como fases e a final", mas o fases.csv só te
-- PUR1-009 (media) B classificação — 2000/01 (e 1999/00): É a tabela da RSSSF, que avisa "NB: goal differences obviously incorrect for bottom 3 clubs" (p-rico01); a coluna de gols de 2000/01 repete a de 1999/00 posição a posição (p-rico00), sinal de cópia na página. A de 1999/0
-- PUR1-010 (media) C jogos — 2005: A p-rico05 (National League Championship 2005) separa "Grupo 1" (Quintana, Huracanes, Magic, Mayagüez) e "Grupo 2" (Fraigcomar, Gigantes, Atléticos de Levittown, Vaqueros), cada um com a sua tabela, e escreve "Rounds 1-2
-- PUR1-011 (media) C jogos — 2025 Apertura: O transfermarkt (fonte nova, PRA1 2025) dá os dois mandos ao contrário (10/08 San Juan FC x DS Edusoccer; 04/10 DS Edusoccer x San Juan FC); o ogol também dá o de 04/10 ao Edusoccer (https://www.ogol.com.br/jogo/2025-10-
-- PUR1-012 (baixa) B fases — 2011; 2023 Clausura: Nas duas páginas são jogos de mata-mata: 2011 "Knockout Stage" (playoff de Page: 3º x 4º, vencedor x 2º, final com o 1º); 2023 "Playoff Stage: Round 1" (3º x 6º e 4º x 5º; os vencedores vão à semifinal com o 1º e o 2º). 
-- PUR1-013 (baixa) F textos — (relatório e ficha): Mesmo defeito do DOM1-015 e do GUY1-013 no documentar.py; o "3 por vitória" é texto fixo do relatorio() | SUGESTÃO: no relatório, "Pontos: 2 por vitória até 1999/00 (e 1998/99 com 3, PUR1-007), 3 depois"; na ficha, separ
-- PUR1-014 (baixa) A edições — 2024; 2025: São o Apertura 2024 e o Clausura 2025 da temporada 2024-25: Wikipédia en (lista e temporada 2024-25: "2024 Apertura ... Academia Quintana", "2025 Clausura ... Metropolitan FA", "No playoff tournament was played, Metropol
-- PUR1-015 (baixa) E clubes — 1959: A grafia "Millionarios" é só da lista da RSSSF (e da Wikipédia en, que a copia); a tabela da própria RSSSF (p-rico58: "Millonarios FC") e o futbolboricua ("Millonarios FC 1959", foto de 1957) escrevem Millonarios. O club
-- PUR1-016 (baixa) E clubes — (cadastro): A Wikipédia en: "based in the Cantera community of San Juan", estádio Parque de Fútbol San Juan Bosco (San Juan); a RSSSF 2007 escreve "Don Bosco (San Juan)" | SUGESTÃO: cidade e região San Juan; fonte: https://en.wikipe
-- PUR1-017 (baixa) E clubes — 2001/02: A tabela da p-rico02 dá "Club de Fútbol (Maunabo)"; os Leones (Maunabo) são da Liga Mayor dissidente (campeões de 1997; tabela de 1998 em p-rico98) e voltam em 2005 (grupo 3) e 2013. Nenhuma fonte liga o CF Maunabo da li
-- PUR1-018 (baixa) C jogos — 2026 Apertura: O transfermarkt (PRA1 26/27) dá 3-0; a Wikipédia en (2026-27) dá o placar de campo 2-3. A tabela da RSSSF conta o 5-0 (Caguas 35-17) | SUGESTÃO: manter o 5-0 da página (a tabela fecha com ele) e pôr na observação que o t
-- PUR1-019 (baixa) E clubes — 2014: A RSSSF dá "FC Leones (Ponce)" na tabela; a Wikipédia en (2014 Liga Nacional) liga o mesmo time ao "Maunabo Leones" (Leones de Maunabo), com os mesmos números (4-3-4, 23-18). Sem 3ª fonte | SUGESTÃO: manter (a RSSSF dá a
 
 ## 10. Arquivos e comandos
 

@@ -5,7 +5,7 @@ AJSS,Terre-de-Haut,Terre-de-Haut,GLP,rsssf:AJSS:2004-2013
 AO Gourbeyrienne,Gourbeyre,Gourbeyre,GLP,ogol:AO Gourbeyrienne:2017-2025|rsssf:Gourbeyrienne:2015-2022
 AS Dragon (Guadalupe),Gosier,Gosier,GLP,rsssf:AAS Dragon:2010|rsssf:AS Dragon:2007-2010|rsssf:Dragon:2001-2009
 AS Gosier,Gosier,Gosier,GLP,ogol:AS Gosier:2018-2025|rsssf:AS Gosier:1999-2023|rsssf:Gosier:2001-2007|rsssf:US Gosier:2000
-AS Le Moule,Le Moule,Le Moule,GLP,ogol:AS Le Moule:2025|rsssf:AS Le Moule:2024-2025
+AS Le Moule,Le Moule,Le Moule,GLP,ogol:AS Le Moule:2025|ogol:AS Moulienne:2024|rsssf:AS Le Moule:2024-2025
 AS Nénuphars,Le Moule,Le Moule,GLP,rsssf:AS Nenuphars:1999
 AS Redoutable,Pointe-à-Pitre,Pointe-à-Pitre,GLP,rsssf:Redoutable:1953
 AZ 83,,,GLP,rsssf:AZ 83:1987-1988
@@ -55,5 +55,5 @@ US Baie-Mahault,Baie-Mahault,Baie-Mahault,GLP,ogol:US Baie-Mahault:2017-2024|rss
 US Cambrefort,Capesterre-Belle-Eau,Capesterre-Belle-Eau,GLP,ogol:US Cambrefort:2024|rsssf:US Cambrefort:2023
 US Robert,Le Robert,Le Robert,MTQ,rsssf:Robert:1996|rsssf:US Robert:1996
 USC Bananier,Capesterre-Belle-Eau,Capesterre-Belle-Eau,GLP,rsssf:USCB:2016
-USR,Sainte-Rose,Sainte-Rose,GLP,rsssf:US Rosienne:2000|rsssf:US Ste.-Rose:2021|rsssf:USR:2008-2018
+USR,Sainte-Rose,Sainte-Rose,GLP,ogol:USR Sainte-Rose:2017-2021|rsssf:US Rosienne:2000|rsssf:US Ste.-Rose:2021|rsssf:USR:2008-2018
 Zénith (Guadalupe),Morne-à-l'Eau,Morne-à-l'Eau,GLP,rsssf:Zénith (Guadalupe):1987-1988

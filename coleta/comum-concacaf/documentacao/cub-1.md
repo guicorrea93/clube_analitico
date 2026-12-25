@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 ## 1. O que temos
 
 - **Edições:** 107, de 1912 a 2025; 68 sem jogos.
-- **Jogos:** 3729 (3607 com placar); **gols:** 8676; **gols com autor:** 3460 (40%); **cartões:** 0.
-- **Clubes:** 55; **artilheiros:** 10 edições com artilheiro (11 linhas, com empates).
+- **Jogos:** 3758 (3607 com placar); **gols:** 8676; **gols com autor:** 3460 (40%); **cartões:** 0.
+- **Clubes:** 55; **artilheiros:** 40 edições com artilheiro (47 linhas, com empates).
 - **Classificação final:** 107 edições; **tabelas publicadas guardadas para conferência:** 478 linhas.
-- **No banco:** sim; **último commit do pacote:** 56be6d25.
+- **No banco:** sim; **último commit do pacote:** 56be6d253.
 - **Observação da competição:** Campeonato Nacional de Fútbol de Cuba de 1912 a 2025, uma edição por título, como a lista de campeões da RSSSF (107 títulos): clubes até 1977 (quase só o campeão) e seleções das províncias de 1978 em diante. O Campeonato Cubano Profesional (1948 a 1956), liga paralela, fica de fora.
 
 ## 2. Edições, fontes e regras
@@ -29,16 +29,17 @@ Edições da 1ª divisão de Cuba (cub-1), uma por título, como na lista de cam
 
 **Edições:** 107, uma por título, como a lista de campeões da RSSSF (`cubachamp.html`, 107 títulos). Escopo aprovado pelo Guilherme em 16/12/2026 (opção A: tudo): os clubes de 1912 a 1977 (os anos "no championship", 1946, 1962 e 1971, sem edição) e as seleções das províncias de 1978/79 a 2025 (2019/20 e 2024 abandonados, 2020/21 não disputado, sem edição). Fica de fora o Campeonato Cubano Profesional (1948 a 1956), a liga paralela da 2ª coluna da lista.
 
-**Clubes:** nomes e identidades no começo de `coleta/cub-1/clubes_cub.py` (Ciudad de La Habana = La Habana, a capital; a antiga província de La Habana até 2010 = Provincia de La Habana; Real Iberia; Industriales).
+**Clubes:** nomes e identidades no começo de `coleta/cub-1/clubes_cub.py` (Ciudad de La Habana = La Habana, a capital; a antiga província de La Habana até 2010 = Provincia de La Habana; Real Iberia; Industriales (Cuba), dos anos 1960 e 1970, e Industriales (1999), separados pela D-111).
 
 ## 3. Conferência
 
-Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
+Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da RSSSF (e a imprensa ou a Wikipédia onde a edição diz; a fonte de cada linha está na classificação) (VIN1-014, GRN1-022).
 
 - **Edições em que todas as tabelas fecham com os jogos:** 27.
 - **Edições com alguma tabela divergente** (0; motivo no relatório, na edição): nenhuma.
 - **Edições sem tabela para conferir** (80): 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939, 1940, 1941, 1942, 1943, 1944, 1944/45, 1947, 1948, 1949, 1950, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1963, 1964, 1965, 1972, 1973, 1974, 1975, 1976, 1977, 1978/79, 1979, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988/89, 1989/90, 1990/91, 1991/92, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 2000/01, 2001/02.
 - **Edições com menos jogos que o esperado:** nenhuma.
+- **Edições só com parte dos jogos** (a página não traz todos; 10): 1912, 1917, 1927, 1930, 1932, 1956, 1992, 1996, 1997, 1998.
 - **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): 2008/09 (257 de 256), 2009/10 (256 de 255), 2015 (90 de 89), 2016 (90 de 89).
 
 ## 4. Cobertura de cada campo, por década
@@ -55,8 +56,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 9 | 126 | 100% | 0% | 47% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 9 | 42 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 10 | 92 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 10 | 228 | 64% | 0% | 90% | 0% | 0% | 0% | 11% | 0.0 |
-| 2000s | 10 | 1966 | 90% | 0% | 96% | 0% | 0% | 0% | 67% | 0.0 |
+| 1990s | 10 | 231 | 64% | 0% | 90% | 0% | 0% | 0% | 11% | 0.0 |
+| 2000s | 10 | 1992 | 90% | 0% | 96% | 0% | 0% | 0% | 67% | 0.0 |
 | 2010s | 9 | 883 | 99% | 0% | 97% | 1% | 0% | 0% | 15% | 0.0 |
 | 2020s | 3 | 376 | 100% | 0% | 98% | 0% | 0% | 0% | 20% | 0.0 |
 
@@ -113,24 +114,33 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 **Formato** (fases na ordem, do edicoes.csv):
 
 - 1912: jogos incompletos; pontos corridos
-- 1913 a 1916: sem jogos (só a tabela final)
+- 1913 a 1916: só o campeão
 - 1917: jogos incompletos; pontos corridos
-- 1918 a 1926: sem jogos (só a tabela final)
+- 1918 a 1926: só o campeão
 - 1927: jogos incompletos; desempate
-- 1928 a 1929: sem jogos (só a tabela final)
+- 1928 a 1929: só o campeão
 - 1930: jogos incompletos; pontos corridos
-- 1931: sem jogos (só a tabela final)
+- 1931: só o campeão e o vice
 - 1932: jogos incompletos; mata-mata
-- 1933 a 1955: sem jogos (só a tabela final)
+- 1933: só o campeão e o vice
+- 1934 a 1940: só o campeão
+- 1941: só o campeão e o vice
+- 1942 a 1947: só o campeão
+- 1948: sem jogos (só a tabela final)
+- 1949: só o campeão e o vice
+- 1950 a 1955: só o campeão
 - 1956: jogos incompletos; mata-mata
-- 1957 a 1965: sem jogos (só a tabela final)
+- 1957 a 1965: só o campeão
 - 1966: 2 grupos + pontos corridos + desempate
 - 1967 a 1970/71: pontos corridos
-- 1972 a 1979: sem jogos (só a tabela final)
+- 1972 a 1977: só o campeão
+- 1978/79 a 1979: só o campeão e o vice
 - 1980: pontos corridos + mata-mata
-- 1981 a 1991/92: sem jogos (só a tabela final)
+- 1981: só o campeão e o vice
+- 1982: sem jogos (só a tabela final)
+- 1983 a 1991/92: só o campeão e o vice
 - 1992: jogos incompletos; mata-mata
-- 1993 a 1995: sem jogos (só a tabela final)
+- 1993 a 1995: só o campeão e o vice
 - 1996: jogos incompletos; mata-mata
 - 1997 a 1998: jogos incompletos; pontos corridos + mata-mata
 - 1999/00 a 2004/05: 4 grupos + pontos corridos + mata-mata
@@ -277,7 +287,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Granjeros: 5
 - Cienfuegos: 5
 - Ciego de Ávila: 5
-- Industriales: 4
+- Industriales (Cuba): 4
 - Deportivo Mordazo: 3
 - Habana (seleção provincial): 3
 - Santiago de Cuba: 3
@@ -349,16 +359,16 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1959 | Deportivo Mordazo | — |
 | 1960 | Cerro (Cuba) | — |
 | 1961 | Deportivo Mordazo | — |
-| 1963 | Industriales | — |
-| 1964 | Industriales | — |
+| 1963 | Industriales (Cuba) | — |
+| 1964 | Industriales (Cuba) | — |
 | 1965 | Habana (seleção provincial) | — |
-| 1966 | Habana (seleção provincial) | Industriales |
+| 1966 | Habana (seleção provincial) | Industriales (Cuba) |
 | 1967 | Habana (seleção provincial) | Orientales |
 | 1968 | Granjeros | Orientales |
 | 1969 | Granjeros | Habana (seleção provincial) |
 | 1970/71 | Granjeros | Habana (seleção provincial) |
-| 1972 | Industriales | — |
-| 1973 | Industriales | — |
+| 1972 | Industriales (Cuba) | — |
+| 1973 | Industriales (Cuba) | — |
 | 1974 | Azucareros (Cuba) | — |
 | 1975 | Granjeros | — |
 | 1976 | Azucareros (Cuba) | — |
@@ -575,7 +585,8 @@ Regras (docs/agentes-internacionais-COMECE-AQUI.md, seção 4), decididas em 16/
   prova); D-110 (CUB1-015): o Azucareros de 2004/05, 2º time da província de Villa Clara, criado para a vaga do Guantánamo
   (cuba03a: "replaced by Azucareros (2nd team from Villa Clara province)"), passa a "Azucareros (2004)", e o campeão de 1974
   e 1976 fica "Azucareros (Cuba)"; D-111 (CUB1-016): o Industriales dos anos 1960 e 1970 (campeão de 1963, 1964, 1972 e
-  1973) fica "Industriales", e o Industriales (La Habana) de 1999/00 a 2009/10 passa a "Industriales (1999)", até uma 2ª
+  1973) fica "Industriales (Cuba)" (o país pela D-35: "Industriales" tem a mesma chave do Industrial-ES do Brasil,
+  bra-es-1; revisão de 24/12), e o Industriales (La Habana) de 1999/00 a 2009/10 passa a "Industriales (1999)", até uma 2ª
   fonte (só a Wikipédia en, sem fonte, liga os dois);
 - clubes que só aparecem nas páginas de 1912, 1948 e 1949 (CUB1-011, CUB1-018): Euskeria SC (1912), Deportivo España e
   Universidad de La Habana (1948; o "Deportivo España" de Havana não é o Deportivo Español de Santiago de Cuba), Juventud
@@ -588,8 +599,8 @@ Regras (docs/agentes-internacionais-COMECE-AQUI.md, seção 4), decididas em 16/
 - separados: Granjeros (Camagüey) e Camagüey; Azucareros e Villa Clara; os times das regiões dos anos 1960 (Occidentales,
   Centrales, Orientales, Oriente, Las Villas, Mineros, Henequeneros, Vegueros) e as províncias de 1978 em diante, menos
   Pinar del Río, Matanzas e Camagüey, que têm o mesmo nome nas duas épocas;
-- homônimo de clube do banco leva o país: Olimpia SC, Deportivo Español, Cerro, Racing, Azucareros e Deportivo España
-  (Cuba) (o Deportivo España da Venezuela já está no banco).
+- homônimo de clube do banco leva o país: Olimpia SC, Deportivo Español, Cerro, Racing, Azucareros, Deportivo España
+  (o Deportivo España da Venezuela já está no banco) e Industriales (Cuba).
 
 REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último ano), a primeira que casa vale.
 ```
@@ -607,31 +618,13 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - Até 1977 quase só o campeão (os jogos de 1917, 1927, 1930, 1932, 1956 e 1966 a 1970/71); de 1978/79 a 1995 o campeão e o vice da lista (1980 com a página; 1982 só a tabela; 1992 e 1996 só a final). Fonte que resolveria: Granma / Juventud Rebelde da época ou a AFC (Asociación de Fútbol de Cuba).
 - 1999/00 a 2004/05: as páginas não têm todos os jogos; as tabelas que não fecham ficam fora da conferência.
 - 1999/00 a 2002/03: empates decididos nos pênaltis com ponto extra (ajuste de pontos). 2 pontos por vitória até 1998.
-- Identidades: Ciudad de La Habana = La Habana (a capital) e a antiga província de La Habana (até 2010) = Provincia de La Habana, como a RSSSF conta. O Campeonato Cubano Profesional (1948 a 1956) fica de fora.
+- Identidades: Ciudad de La Habana = La Habana (a capital) e a antiga província de La Habana (até 2010) = Provincia de La Habana, como a RSSSF conta. O Campeonato Cubano Profesional (1948 a 1956) fica de fora. O "Industriales" dos anos 1960 e 1970 (D-111) se chama "Industriales (Cuba)" (D-35, pelo Industrial-ES do Brasil); o "Industriales (1999)" fica à parte.
+- Artilheiros (CUB1-013): 47 linhas em 40 temporadas, onde a lista da RSSSF (cubatops, em data/coleta/cub-1/rsssf/cubatops.html) e a Wikipédia es se conferem. 1978/79, 1988/89, 1989/90, 1990/91 e 1991/92 entraram além da nota do revisor (as duas fontes batem): a revisão deve conferir.
 - A ESPN não cobre a liga; o ogol só para os escudos (data/cache/ogol-cub-1/).
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/cub-1.md`):
 
-- CUB1-001 (alta) B classificação — 1980: A Final Table da cuba80 (linhas 21-22) põe os dois em '=8.' (12 pts) e o desempate do 8º lugar foi 'Guantánamo w/o Santiago' (linha 173); o leitor comum (rsssf_concacaf.linha_tabela, _LINHA_TAB) não lê a posição '=8.' | 
-- CUB1-002 (alta) B rebaixados — 1980; 1982; 2009/10: 1980: 'top eight teams to comprise the Primera División 1981; bottom six teams the Segunda División' (cuba80, l.175-176): Santiago de Cuba (9º depois do W.O.), Holguín, Sancti Spíritus, Matanzas, Ciego de Ávila e Granma.
-- CUB1-003 (alta) B classificação (D-02, NIVEL_FASE) — 2025: Guantánamo 0-0 Villa Clara (3-2 pen) na Third Place Match de 14/12/2025 (cuba2025, l.408) e a lista dá 3º Guantánamo; Ciego de Ávila e Artemisa perderam o Play-In (l.336-350) e não jogaram o Clausura. Causa: o NIVEL_FASE
-- CUB1-004 (alta) B classificação (3º lugar) — 2002/03: 'Cienfuegos finished third, presumably after defeating Pinar del Río' (cuba03, l.502) e a lista de campeões dá 3º Cienfuegos | SUGESTÃO: 3º Cienfuegos, 4º Pinar del Río, com a nota da página; fonte: https://www.rsssf.org
-- CUB1-005 (alta) B classificação (jogos incompletos e pênaltis) — 1999/00; 2000/01; 2001/02; 2003: A página publica as tabelas completas de cada grupo e da 2ª fase no formato 'V E1/E2 D' (empate ganho nos pênaltis = 2 pts, perdido = 1): 2000/01 (cuba01, l.40-89): Granma 19, Guantánamo 11, Las Tunas 10, Isla 7, Matanza
-- CUB1-006 (media) C jogos (nota em duas colunas, GUY1-003) — 2003; 2004/05: Na página a continuação da nota fica na linha do jogo de baixo: cuba03a l.333-334 'Matanzas awd Cienfuegos [abandoned at 3-2 in 86;' / 'Ciego de Ávila 3-0 Santiago de Cuba   awarded 0-3]'; cuba04 l.211-212 'Ciego de Ávil
-- CUB1-007 (media) C jogos decididos fora de campo sem vencedor — 1980; 2001/02; 2003: As notas dizem o vencedor: 'Guantánamo w/o Santiago' (cuba80 l.173), 'awarded to HOL', 'awarded to SSP, GRM showed late', 'awarded to CFG, LHA dns', 'awarded to CFG; IJV did not organise', 'awarded to IND, VCL dns' (cuba
-- CUB1-008 (media) B pontos por vitória — 1998: A tabela do hexagonal (cuba98, l.41-46 e 127-133) é de 3 pontos por vitória: Villa Clara 11-3-1 = 36, Ciudad de La Habana 7-4-4 = 25, Camagüey 6-2-7 = 20, Santiago 6-1-8 = 19, Cienfuegos 17, Pinar 11; o 'ajuste' é só o n
-- CUB1-009 (media) B grupos — 1999/00 a 2004/05; 2007/08 a 2009/10; 2013; 2017; 2018; 2019; 2022; 2023; 2025: As páginas dividem a 1ª fase em grupos: 'Grupo A'...'Grupo D' (cuba00), 'Group A (West)' (cuba04), 'Zona Occidental - Llave A' (cuba08, cuba09), 'Grupo A'-'D' (cuba2010), 'Llave A' (cuba2013, 2017, 2018), 'Grupo Occident
-- CUB1-010 (media) B nomes e tipos de fase — 1998; 1999/00; 2000/01; 2013; 2025: cuba98 l.37 'Hexagonal (apparently also known as "semifinal")'; cuba00 l.427 'Third Place Matches'; cuba2013; cuba2025 l.336-350 | SUGESTÃO: 1998 'Hexagonal final' (liga, pontos corridos); 'Disputa do 3º lugar' à parte e
-- CUB1-011 (media) A vices — 1912; 1925; 1931; 1933; 1941; 1948; 1949: As páginas que a coleta baixou dão o vice: 1931 'Top Overall Ranking: 1.Centro Gallego 35, 2.Iberia 34' (cuba31); 1933 '2.Iberia' (cuba33); 1941 '2.Centro Gallego [4 points behind]' (cuba41); 1948 'Championship Playoff: 
-- CUB1-012 (media) A 3º lugar e semifinalistas — 1956; 1978/79 a 1997: A lista de campeões tem a coluna 'Third' em todas (ex.: 1978/79 Las Tunas, 1984 Villa Clara, 1993 Pinar del Río); cuba78, 79, 81, 83 e 85 dão o 'Top Final Ranking' com o 3º; cuba97 dá a 'Table of the Final Tournament' co
 - CUB1-013 (media) D artilheiros — 2005/06; 2006; 2007/08; 2008/09; 2009/10; 2012: A página da temporada e as Wikipédias dão: 2006 Alexei Zuaznabar (Guantánamo) 15 (cuba07 l.493, es, en); 2007/08 Geovanni Ayala (Las Tunas) 22 (cuba08 l.758, en; a es diz 21); 2009/10 Sander Fernández 29 (cuba2010 l.739,
-- CUB1-014 (media) E identidade — 1916; 1965 a 1970/71: cuba67 l.50: 'Centrales, Occidentales and Orientales all were regional selections' (Habana, Oriente e Las Villas eram as províncias); os clubes privados acabaram em 1961 (o campeonato de 1962 não houve). A RSSSF conta ju
-- CUB1-015 (media) E identidade — 2004/05: cuba03a l.185-186: 'Guantánamo relegated or excluded for 2004 and replaced by Azucareros (2nd team from Villa Clara province)': time criado em 2004 para a vaga. Nenhuma fonte o liga ao time dos anos 1960-70. D-29 a (2): 
-- CUB1-016 (media) E identidade — 1963 a 1977; 1999/00 a 2009/10: Só o nome e a cidade são iguais; a RSSSF não liga os dois (cuba00 l.49: 'apart from Industriales all teams are provincial selections'); a Wikipédia en (FC Industriales, artigo com 'one source') dá os 4 títulos ao time de
-- CUB1-017 (baixa) A campeões (2ª fonte diferente) — 1913; 1914; 1916; 1918; 1930: A Wikipédia es dá Euskeria SC (1913 e 1914), CD Hispano-América (1916) e Fortuna SC (1918): são os 'championship leader' do [Pra 13] que a própria lista da RSSSF cita nas notas [*1] a [*4] ([*5]: Juventud Asturiana em 19
-- CUB1-018 (baixa) A edições 'sem jogos' que têm dados — 1912; 1934; 1948: cuba12: 1912 com 2 rodadas, 5 jogos e a tabela (Hatüey 3, Rovers 2, Hispano-América 2, Euskeria 1) antes da 3ª rodada; cuba34: tabela de 06/11 do 'Torneo de Campeones' (Olimpia 18 em 1º; o campeão é o Real Iberia: tabela
-- CUB1-019 (baixa) D autor de gol falso — 1999/00: cuba00 l.184: '[Grupo C vs Grupo D]' é subtítulo da rodada, não autor | SUGESTÃO: sem autor; fonte: https://www.rsssf.org/tablesc/cuba00.html; mexer em: coleta/cub-1/autores.py (ignorar '[Grupo X vs Grupo Y]')
-- CUB1-020 (baixa) F textos da ficha e do pacote — 2008/09; 2009/10; 2015; 2016; 1999/00 a 2002/03: Mesmo defeito do DOM1-015 e do GUY1-013 em documentar.py; o banco local já tem a cub-1 (107 edições, 3.724 jogos) e o pacote está no 1c8d53b2 | SUGESTÃO: 'jogos a mais que o esperado'; regerar a ficha depois da carga; ci
 
 ## 10. Arquivos e comandos
 

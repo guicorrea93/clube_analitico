@@ -4,11 +4,11 @@ Gerado por `python coleta/guf-1/importar.py`. Pacote em `data/coleta/guf-1/pacot
 
 **Edições:** 63, uma por título da Ligue de Guyane, como a lista de campeões da RSSSF (`frguychamp.html`, 61 títulos de 1962/63 a 2024/25), e 2020/21 e 2021/22, abandonados sem campeão. Escopo aprovado pelo Guilherme em 23/12/2026 (opção A): a era da liga, criada em 1962 (a Division d'Honneur até 2016/17 e a Régional 1 desde 2017/18). 2019/20 entra como título (Olympique de Cayenne, o 1º da tabela da parada). Ficam de fora os 5 títulos de antes da liga (1936/37? a 1957/58, todos do ASL Le Sport Guyanais, com o ano incerto), as copas (Coupe de Guyane, Coupe de France, UNAF, Coupe des Savanes, Coupe Municipale de Cayenne), a 2ª divisão (Promotion d'Honneur / Régional 2, e a "Première Division" de 1972/73 e 1988/89), a Régional 3, a repescagem contra o clube da 2ª divisão e a 2025/26, que não está na RSSSF.
 
-**Edições sem jogos (38) e com parte dos jogos (4):** 28 só com o campeão (26 sem página; 1964/65 e 2001/02 com página só com o campeão); 1984/85 e 1994/95 só com o campeão e o vice (os dois primeiros da tabela); 1985/86, 1988/89 (os seis primeiros), 1990/91, 1992/93, 2000/01, 2019/20, 2020/21 e 2024/25 só com a tabela; 1981/82 (a tabela e as duas últimas rodadas), 1996/97, 1997/98 e 1998/99 com parte dos jogos. Das 21 edições com todos os jogos, 18 fecham com as tabelas da página; 2002/03, 2005/06 e 2008/09 têm uma diferença da própria página (explicada abaixo).
+**Edições sem jogos (38) e com parte dos jogos (4):** 28 só com o campeão (26 sem página; 1964/65 e 2001/02 com página só com o campeão); 1984/85 e 1994/95 só com o campeão e o vice (os dois primeiros da tabela); 1985/86, 1988/89 (os seis primeiros), 1990/91, 1992/93, 2000/01, 2019/20 e 2020/21 só com a tabela; 2024/25 com a tabela da RSSSF e os 112 jogos do ogol (D-220); 1981/82 (a tabela e as duas últimas rodadas), 1996/97, 1997/98 e 1998/99 com parte dos jogos. Das 21 edições com todos os jogos, 18 fecham com as tabelas da página; 2002/03, 2005/06 e 2008/09 têm uma diferença da própria página (explicada abaixo).
 
-**Fonte:** RSSSF (`data/coleta/guf-1/rsssf/`). A ESPN não cobre a liga; o ogol fica só para os escudos.
+**Fonte:** RSSSF (`data/coleta/guf-1/rsssf/`). A ESPN não cobre a liga; o ogol fica para os escudos e para os jogos de 2024/25 (`data/cache/ogol-guf-1/189053.json`, rodadas 1 a 16; D-220).
 
-**Clubes:** nomes e identidades no começo de `coleta/guf-1/clubes_guf.py` (CSC de Cayenne = AS Club Colonial = CSCC, renomeado em 2006/07; ASL Sport Guyanais = ASL Le Sport Guyanais; ASC Le Geldar = Geldar; SC Kouroucien = SC Kourou; AS Jahouvey = ASJ Mana; o AOJ Mana, o AS Etoile Matoury, o Kourou FC, o AS Oyapock e o FC Oyapock separados...).
+**Clubes:** nomes e identidades no começo de `coleta/guf-1/clubes_guf.py` (CSC de Cayenne = AS Club Colonial = CSCC, renomeado em 2006/07; ASL Sport Guyanais = ASL Le Sport Guyanais; ASC Le Geldar = Geldar; SC Kouroucien = SC Kourou; AS Javouhey = AS Jahouvey (a grafia da RSSSF) = ASJ Mana = AOJ Mana, pela D-219; o AS Etoile Matoury, o Kourou FC, o AS Oyapock e o FC Oyapock separados...).
 
 **Pontos:** 4 por vitória, 2 por empate e 1 por derrota ("4-2-1 points system") de 1996/97 em diante; 3-2-1 em 1992/93 (a conta da tabela); nos outros anos antigos não se sabe (vazio no pacote).
 
@@ -46,15 +46,15 @@ Gerado por `python coleta/guf-1/importar.py`. Pacote em `data/coleta/guf-1/pacot
 | 1991/92 | 0 | 0 (0) | 0 | 0 | 0 / 0 | CSC de Cayenne | lista de campeões da RSSSF (frguychamp.html) |
 | 1992/93 | 12 | 0 (0) | 0 | 0 | 0 / 0 | US Sinnamary | RSSSF (frguy93) |
 | 1993/94 | 0 | 0 (0) | 0 | 0 | 0 / 0 | US Sinnamary | lista de campeões da RSSSF (frguychamp.html) |
-| 1994/95 | 0 | 0 (0) | 0 | 0 | 0 / 0 | AS Jahouvey | lista de campeões da RSSSF (frguychamp.html) |
+| 1994/95 | 0 | 0 (0) | 0 | 0 | 0 / 0 | AS Javouhey | lista de campeões da RSSSF (frguychamp.html) |
 | 1995/96 | 0 | 0 (0) | 0 | 0 | 0 / 0 | CSC de Cayenne | lista de campeões da RSSSF (frguychamp.html) |
 | 1996/97 | 12 | 127 (127) | 461 | 0 | 0 / 0 | US Sinnamary | RSSSF (frguy97, tabela parcial) |
-| 1997/98 | 12 | 120 (120) | 365 | 0 | 0 / 0 | AS Jahouvey | RSSSF (frguy98) |
+| 1997/98 | 12 | 120 (120) | 365 | 0 | 0 / 0 | AS Javouhey | RSSSF (frguy98) |
 | 1998/99 | 12 | 124 (124) | 422 | 0 | 0 / 0 | AJ Saint-Georges | RSSSF (frguy99) |
 | 1999/00 | 12 | 130 (130) | 415 | 0 | 1 / 0 | AJ Saint-Georges | RSSSF (frguy00) |
 | 2000/01 | 0 | 0 (0) | 0 | 0 | 0 / 0 | ASC Le Geldar | RSSSF (frguy01, tabela parcial) |
 | 2001/02 | 0 | 0 (0) | 0 | 0 | 0 / 0 | AJ Saint-Georges | lista de campeões da RSSSF (frguychamp.html) |
-| 2002/03 | 12 | 131 (132) | 442 | 0 | 0 / 1 | US Matoury | RSSSF (frguy03) |
+| 2002/03 | 12 | 132 (132) | 442 | 0 | 0 / 1 | US Matoury | RSSSF (frguy03) |
 | 2003/04 | 10 | 92 (90) | 262 | 0 | 1 / 0 | ASC Le Geldar | RSSSF (frguy04) |
 | 2004/05 | 10 | 92 (90) | 328 | 0 | 1 / 0 | ASC Le Geldar | RSSSF (frguy05) |
 | 2005/06 | 11 | 110 (110) | 356 | 0 | 0 / 1 | US Matoury | RSSSF (frguy06) |
@@ -76,7 +76,7 @@ Gerado por `python coleta/guf-1/importar.py`. Pacote em `data/coleta/guf-1/pacot
 | 2021/22 | 17 | 84 (84) | 304 | 0 | 2 / 0 | None | RSSSF (frguy2022) |
 | 2022/23 | 19 | 164 (164) | 574 | 0 | 2 / 0 | AS Etoile Matoury | RSSSF (frguy2023 + jogos da fase final) |
 | 2023/24 | 14 | 182 (182) | 608 | 0 | 1 / 0 | AS Etoile Matoury | RSSSF (frguy2024) |
-| 2024/25 | 14 | 0 (0) | 0 | 0 | 0 / 0 | US Sinnamary | RSSSF (frguy2025) |
+| 2024/25 | 14 | 112 (112) | 427 | 0 | 0 / 0 | US Sinnamary | RSSSF (frguy2025) |
 
 ## Conferência e correções, edição a edição
 
@@ -226,7 +226,7 @@ Gerado por `python coleta/guf-1/importar.py`. Pacote em `data/coleta/guf-1/pacot
 
 ### 1997/98
 
-- a tabela da página não é a final (18 a 21 jogos por clube; "Champions: probably ASJ Mana") e fecha com os jogos da página; as rodadas 17 a 21 não têm data; o ASJ Mana é o AS Jahouvey da lista
+- a tabela da página não é a final (18 a 21 jogos por clube; "Champions: probably ASJ Mana") e fecha com os jogos da página; as rodadas 17 a 21 não têm data; o ASJ Mana é o AS Jahouvey da lista (o AS Javouhey, D-219)
 
 ### 1998/99
 
@@ -235,7 +235,7 @@ Gerado por `python coleta/guf-1/importar.py`. Pacote em `data/coleta/guf-1/pacot
 ### 1999/00
 
 - dois jogos da 12ª rodada não têm resultado (SC Kouroucien x ASJ Mana; Iracoubo x Club Colonial, "[home win?]") e ficam de fora: a tabela também não os conta (21 jogos para os quatro clubes), e entre colchetes traz os pontos da France Football; dois jogos adiados da 19ª rodada estão em 7 de maio, o mesmo dia da 20ª (Sinnamary, Agouado, Balata e Matoury com dois jogos no dia): fica como a página
-- decidido fora de campo — AS Jahouvey Red Star (Guiana Francesa) (2000-05-14): awarded 3-0, forfait Red Star
+- decidido fora de campo — AS Javouhey Red Star (Guiana Francesa) (2000-05-14): awarded 3-0, forfait Red Star
 - decidido fora de campo — Red Star (Guiana Francesa) SC Kouroucien (2000-05-28): awarded 0-3, forfait Red Star
 
 ### 2000/01
@@ -249,11 +249,10 @@ Gerado por `python coleta/guf-1/importar.py`. Pacote em `data/coleta/guf-1/pacot
 
 ### 2002/03
 
-- Kouroucien x Cosma Foot (21ª rodada) vem só como empate ("drw"), sem placar: fica fora dos jogos, e a tabela conta o empate ("w/o goals"); Olympique x Sinnamary e Saint-Elie x Olympique vêm só com o vencedor ("lt", "bt"), sem placar; os gols do Sinnamary na tabela (43-26) têm um a mais pró e contra que os jogos (42-25), e a página não diz em qual jogo; quatro clubes caíram
+- Kouroucien x Cosma Foot (21ª rodada) vem só como empate ("drw"), sem placar: entra como empate sem placar conhecido, e a tabela conta o empate sem gols ("w/o goals"); Olympique x Sinnamary e Saint-Elie x Olympique vêm só com o vencedor ("lt", "bt"), sem placar; os gols do Sinnamary na tabela (43-26) têm um a mais pró e contra que os jogos (42-25), e a página não diz em qual jogo; quatro clubes caíram
 - tabela publicada x jogos — frguy03:15: US Sinnamary tabela [22, 12, 5, 5, 43, 26] jogos [22, 12, 5, 5, 42, 25] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — frguy03:15: SC Kouroucien tabela [22, 8, 5, 9, 42, 45] jogos [21, 8, 4, 9, 42, 45] — faltam 1 jogo(s) do clube na página
-- tabela publicada x jogos — frguy03:15: Cosma Foot tabela [22, 7, 5, 10, 35, 43] jogos [21, 7, 4, 10, 35, 43] — faltam 1 jogo(s) do clube na página
 - vitória do visitante sem placar conhecido — Olympique de Cayenne US Sinnamary (s/d)
+- empate sem placar conhecido — SC Kouroucien Cosma Foot (s/d)
 - vitória do mandante sem placar conhecido — US Saint-Élie Olympique de Cayenne (s/d)
 
 ### 2003/04
@@ -288,7 +287,7 @@ Gerado por `python coleta/guf-1/importar.py`. Pacote em `data/coleta/guf-1/pacot
 
 - abandonado/suspenso, sem valer — Cosma Foot Olympique de Cayenne (2007-12-08)
 - anulado — US Matoury 1-2 US Macouria (2008-01-05): annulled; replay ordered
-- decidido fora de campo — SC Kouroucien US Macouria (2008-02-23): awarded 0-3; Kouroucien players
+- decidido fora de campo — SC Kouroucien US Macouria (2008-02-23): awarded 0-3; Kouroucien players attacked referee
 
 ### 2008/09
 
@@ -318,7 +317,7 @@ Gerado por `python coleta/guf-1/importar.py`. Pacote em `data/coleta/guf-1/pacot
 ### 2013/14
 
 - o ASC Agouado ficou em último por não manter as categorias de base ("ranked last for failing to maintain enough youth teams"); o AJ Saint-Georges perdeu a repescagem com o SC Kouroucien, da 2ª divisão (fica fora), e caiu
-- não jogado — EF Iracoubo ASC Le Geldar (2013-12-07): result of 0-1 annulled after
+- não jogado — EF Iracoubo ASC Le Geldar (2013-12-07): result of 0-1 annulled after protest
 - decidido fora de campo — US Sinnamary AJ Saint-Georges (2014-01-11): awarded 0-3, originally 1-2
 - decidido fora de campo — EF Iracoubo USL Montjoly (2014-05-25): awarded 3-0, originally 0-0
 
@@ -328,8 +327,8 @@ Gerado por `python coleta/guf-1/importar.py`. Pacote em `data/coleta/guf-1/pacot
 - corrigido — ASU Grand Santi x US Matoury (2015-05-14): derrota dada aos dois clubes ("awarded loss to both; 0-3 against Grand Santi and 1-4 against Matoury; originally 1-2"): a tabela conta 0-3 para os dois ("4 more losses than wins")
 - corrigido — Kourou FC x US Sinnamary (2015-05-03): derrota dada aos dois clubes ("awarded loss to both; 0-4 against Sinnamary and 1-2 against Kourou"), como a tabela conta
 - não jogado — USL Montjoly EF Iracoubo (2014-10-16): award of 3-0 revoked; to be replayed
-- decidido fora de campo — ASU Grand Santi US Matoury (2015-05-14): awarded loss to both; 0-3 against Grand Santi
-- decidido fora de campo — Kourou FC US Sinnamary (2015-05-03): awarded loss to both; 0-4 against Sinnamary
+- decidido fora de campo — ASU Grand Santi US Matoury (2015-05-14): awarded loss to both; 0-3 against Grand Santi and 1-4 against Matoury; originally 1-2
+- decidido fora de campo — Kourou FC US Sinnamary (2015-05-03): awarded loss to both; 0-4 against Sinnamary and 1-2 against Kourou
 
 ### 2015/16
 
@@ -400,5 +399,6 @@ Gerado por `python coleta/guf-1/importar.py`. Pacote em `data/coleta/guf-1/pacot
 ### 2024/25
 
 - as 10 últimas rodadas foram canceladas: a tabela é a de 16 rodadas; o AJ Saint-Georges e o USC Montsinery foram excluídos ("Excluded") e ficam no fim; o SC Kouroucien perdeu a repescagem com o Cosma Foot, da 2ª divisão (fica fora), e caiu
-- só a tabela: a página da RSSSF não tem os jogos; as 10 últimas rodadas foram canceladas ("the remaining 10 rounds were cancelled") e o campeão é o 1º da tabela
+- os jogos são os 112 das rodadas 1 a 16 do ogol (data/cache/ogol-guf-1/189053.json; D-220, GUF1-002), com o placar de campo; a RSSSF não tem os jogos, e a classificação continua a tabela dela (frguy2025), com os pontos tirados e os jogos dados pela liga; ficam de fora as rodadas 17 a 26 ("ANU" no ogol), inclusive 3 jogos da 20ª rodada que o ogol traz com placar em 23/06/2025, depois do cancelamento (a tabela da RSSSF dá 16 jogos a todos); a soma dos jogos dá a tabela da RSSSF em vitórias, empates e derrotas em 9 dos 14 clubes; as diferenças maiores são do SC Kouroucien (-13 pontos na tabela) e do USC Montsinery (-4), punidos pela liga
+- a página da RSSSF tem só a tabela: os jogos das rodadas 1 a 16 vêm do ogol (D-220); as 10 últimas rodadas foram canceladas ("the remaining 10 rounds were cancelled") e o campeão é o 1º da tabela
 

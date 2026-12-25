@@ -4,9 +4,9 @@ Gerado por `python coleta/cay-1/importar.py`. Pacote em `data/coleta/cay-1/pacot
 
 **Edições:** 55, uma por título da liga nacional da CIFA, como a lista de campeões da RSSSF (`caymanchamp.html`, 55 títulos de 1970/71 a 2025/26; 1982/83 não houve liga). Escopo aprovado pelo Guilherme em 22/12/2026 (opção A): a 1ª divisão em todas as eras (Soccer League até 1985/86, Division One em 1987 e 1988, National League Division One até 2000/01, Foster Brothers/Foster's League de 2001/02 a 2007/08, CIFA Premier League desde 2008/09), com os playoffs de campeonato como fases; 1987, 1988 e 2022 são de um ano só, como na lista. Ficam de fora as copas, a 2ª divisão (Division 'B', National League Division Two e, de 2008/09 em diante, CIFA First Division/Division One), os playoffs de acesso e descenso com clubes da 2ª divisão, as ligas juniores, as de Cayman Brac, de Little Cayman e das comunidades, a CIFA Master League 2006 e a 2026/27, em andamento.
 
-**Edições com parte dos jogos (35):** a fonte da RSSSF até 1997/98 é o jornal (Caymanian Weekly, Cayman Compass), com jogos sem placar, tabelas do meio do campeonato e às vezes só o topo da tabela final; a classificação dessas edições é a tabela mais completa da página, com o topo da tabela final ("Top Final Table") por cima quando a página o dá. 2000/01, 2011/12 e 2024/25 têm só a tabela final; 2002/03 só 14 jogos.
+**Edições com parte dos jogos (34):** a fonte da RSSSF até 1997/98 é o jornal (Caymanian Weekly, Cayman Compass), com jogos sem placar, tabelas do meio do campeonato e às vezes só o topo da tabela final; a classificação dessas edições é a tabela mais completa da página, com o topo da tabela final ("Top Final Table") por cima quando a página o dá. 2000/01 e 2024/25 têm só a tabela final; 2002/03 só 14 jogos; 2011/12 tem a tabela final da RSSSF e os 84 jogos do ogol (CAY1-007, regra da D-78/D-139).
 
-**Fonte:** RSSSF (`data/coleta/cay-1/rsssf/`). A ESPN não cobre a liga; o ogol (1970/71 a 2025/26) só entra nos escudos.
+**Fonte:** RSSSF (`data/coleta/cay-1/rsssf/`). A ESPN não cobre a liga; o ogol (1970/71 a 2025/26) entra nos escudos e nos jogos de 2011/12 (`data/cache/ogol-cay-1/35022.json`). Artilheiros só onde a RSSSF e a Wikipédia en se conferem (D-75, CAY1-008).
 
 **Clubes:** nomes e identidades no começo de `coleta/cay-1/clubes_cay.py` (Scholars International = Western Scholars; By-Rite Stars = Benfica; Hadsphaltic Eagles = Royal Eagles = Eagles United; Strikers FC = PC/SR/RC Strikers; Western Union FC = Money Express = WD United...).
 
@@ -32,16 +32,16 @@ Gerado por `python coleta/cay-1/importar.py`. Pacote em `data/coleta/cay-1/pacot
 | 1987 | 7 | 29 (29) | 89 | 0 | 0 / 0 | Strikers FC (Ilhas Cayman) | RSSSF (cayman87, Final Table) |
 | 1988 | 8 | 16 (16) | 56 | 0 | 2 / 0 | Ramoon's Rangers | RSSSF (cayman88, Final Tables + jogos da fase final) |
 | 1988/89 | 9 | 38 (38) | 124 | 0 | 0 / 0 | Strikers FC (Ilhas Cayman) | RSSSF (cayman89, Top Final Table: a posição; os números são de cayman89, Reported Table (Feb 17)) |
-| 1989/90 | 9 | 37 (37) | 104 | 0 | 0 / 0 | Scholars International | RSSSF (cayman90, Final Table: a posição; os números são de cayman90, Table (Jan 19)) |
+| 1989/90 | 9 | 38 (38) | 104 | 0 | 0 / 0 | Scholars International | RSSSF (cayman90, Final Table: a posição; os números são de cayman90, Table (Jan 19)) |
 | 1990/91 | 8 | 23 (23) | 63 | 0 | 0 / 0 | Cayman National Bank | RSSSF (cayman91, Top Final Table: a posição; os números são de cayman91, Reported Halfway Table (Dec 27)) |
-| 1991/92 | 8 | 43 (43) | 134 | 0 | 0 / 0 | Strikers FC (Ilhas Cayman) | RSSSF (cayman92, Final Table) |
+| 1991/92 | 8 | 44 (44) | 134 | 0 | 0 / 0 | Strikers FC (Ilhas Cayman) | RSSSF (cayman92, Final Table) |
 | 1992/93 | 8 | 55 (55) | 238 | 0 | 0 / 0 | Strikers FC (Ilhas Cayman) | RSSSF (cayman93, Table (Jan 25)) |
 | 1993/94 | 7 | 27 (27) | 87 | 0 | 0 / 0 | Scholars International | RSSSF (cayman94, Top Final Table: a posição; os números são de cayman94, Halfway Table (Oct 20)) |
 | 1994/95 | 8 | 50 (50) | 162 | 1 | 0 / 0 | FC International | RSSSF (cayman95, Final Table) |
 | 1995/96 | 8 | 59 (59) | 304 | 0 | 0 / 0 | West Bay United | RSSSF (cayman96, Reported Table (Mar 5)) |
 | 1996/97 | 8 | 40 (40) | 175 | 0 | 0 / 0 | George Town SC | RSSSF (cayman97, Table (Mar 17)) |
 | 1997/98 | 8 | 42 (42) | 170 | 0 | 0 / 0 | Scholars International | RSSSF (cayman98, Final Table) |
-| 1998/99 | 8 | 80 (80) | 302 | 0 | 0 / 0 | George Town SC | RSSSF (cayman99, Final Table) |
+| 1998/99 | 8 | 84 (84) | 302 | 0 | 0 / 0 | George Town SC | RSSSF (cayman99, Final Table) |
 | 1999/00 | 8 | 32 (32) | 130 | 0 | 0 / 0 | Western Union FC | RSSSF (cayman00, Final Table) |
 | 2000/01 | 8 | 1 (1) | 6 | 0 | 0 / 0 | Scholars International | RSSSF (cayman01, Final Table) |
 | 2001/02 | 13 | 117 (117) | 400 | 3 | 2 / 0 | George Town SC | RSSSF (cayman02 + jogos da fase final) |
@@ -50,11 +50,11 @@ Gerado por `python coleta/cay-1/importar.py`. Pacote em `data/coleta/cay-1/pacot
 | 2004/05 | 13 | 22 (22) | 56 | 0 | 0 / 0 | Western Union FC | RSSSF (cayman05, Tables) |
 | 2005/06 | 13 | 69 (69) | 240 | 0 | 0 / 0 | Scholars International | RSSSF (cayman06, Final Tables) |
 | 2006/07 | 14 | 103 (103) | 371 | 0 | 0 / 0 | Scholars International | RSSSF (cayman07, Tables (Apr 3)) |
-| 2007/08 | 12 | 100 (100) | 243 | 85 | 0 / 0 | Scholars International | RSSSF (cayman08, Table (May 23 - reported table May 8 progressed with results since)) |
+| 2007/08 | 12 | 106 (106) | 243 | 85 | 0 / 0 | Scholars International | RSSSF (cayman08, Table (May 23 - reported table May 8 progressed with results since)) |
 | 2008/09 | 8 | 84 (84) | 276 | 177 | 1 / 0 | Elite SC | RSSSF (cayman09) |
 | 2009/10 | 8 | 85 (84) | 284 | 143 | 1 / 0 | Scholars International | RSSSF (cayman2010) |
 | 2010/11 | 8 | 84 (84) | 314 | 0 | 1 / 0 | Elite SC | RSSSF (cayman2011) |
-| 2011/12 | 8 | 0 (0) | 0 | 0 | 0 / 0 | Scholars International | RSSSF (cayman2012, Final Table) |
+| 2011/12 | 8 | 84 (84) | 273 | 0 | 0 / 1 | Scholars International | RSSSF (cayman2012, Final Table) |
 | 2012/13 | 8 | 84 (84) | 348 | 0 | 1 / 0 | Bodden Town FC | RSSSF (cayman2013) |
 | 2013/14 | 8 | 84 (84) | 316 | 0 | 1 / 0 | Bodden Town FC | RSSSF (cayman2014) |
 | 2014/15 | 8 | 84 (84) | 280 | 0 | 1 / 0 | Scholars International | RSSSF (cayman2015) |
@@ -76,13 +76,15 @@ Gerado por `python coleta/cay-1/importar.py`. Pacote em `data/coleta/cay-1/pacot
 
 - a 1ª temporada da liga da CIFA (fundada em agosto de 1970)
 - o George Town Wanderers desistiu na 14ª rodada e todos os jogos dele foram anulados ("[annulled]"): ficam nos jogos, sem valer, e fora da classificação
-- os dois empates Scotia x Police vêm sem placar ("drw"); a nota da página diz que somaram 4-4 e a tabela de confrontos dá "2?2" nos dois: entram como 2-2 (EXTRAS), e a tabela fecha
+- os dois empates Scotia x Police vêm sem placar ("drw"); a nota da página diz que somaram 4-4 e a tabela de confrontos dá "2?2" nos dois: entram como 2-2 (CORRIGE nos dois jogos lidos, uma linha por jogo), e a tabela fecha
 - os 4-0 "probably awarded" (provavelmente pontos dados, a página não confirma) ficam como placar, como a tabela conta; a tabela de confrontos (que repete os jogos) sai da leitura
 - Royal Eagles é o Hadsphaltic Eagles (o mesmo clube: Royal Eagles, Eagles United, Hadsphaltic Eagles)
+- corrigido — Scotia x Police (Ilhas Cayman) (None): "drw" sem placar; 2-2 pela tabela de confrontos ("2?2") e pela nota (4-4 nos dois)
 - corrigido — George Town Wanderers x The Braves (None): o George Town Wanderers desistiu e todos os jogos dele foram anulados ("awarded 0-4, Wanderers forfeited; annulled")
+- corrigido — Police (Ilhas Cayman) x Scotia (None): "drw" sem placar; 2-2 pela tabela de confrontos ("2?2") e pela nota (4-4 nos dois)
 - anulado — George Town Wanderers 11-0 Hadsphaltic Mets (s/d): annulled; data entre 17/10/1970 e 18/10/1970 (a página dá só o intervalo)
 - decidido fora de campo — West Bay Lions Scotia (1970-10-24): awarded 0-4, Lions forfeited
-- anulado — Hadsphaltic Eagles 1-3 George Town Wanderers (1970-10-31): annulled
+- anulado — Hadsphaltic Eagles 1-3 George Town Wanderers (s/d): annulled; data entre 31/10/1970 e 01/11/1970 (a página dá só o intervalo)
 - anulado — George Town Wanderers 3-1 Scotia (s/d): annulled; data entre 07/11/1970 e 08/11/1970 (a página dá só o intervalo)
 - decidido fora de campo — West Bay Lions The Braves (s/d): awarded 4-0, The Braves forfeited; data entre 07/11/1970 e 08/11/1970 (a página dá só o intervalo)
 - anulado — The Braves 0-2 George Town Wanderers (s/d): annulled; data entre 14/11/1970 e 15/11/1970 (a página dá só o intervalo)
@@ -191,7 +193,7 @@ Gerado por `python coleta/cay-1/importar.py`. Pacote em `data/coleta/cay-1/pacot
 - não jogado — C.I. High School Pearls (1980-03-09): referee dns
 - decidido fora de campo — Scholars International Pearls (1980-03-22): awarded 4-0, Pearls dns
 - decidido fora de campo — Scholars International Police (Ilhas Cayman) (s/d): awarded 4-0, Police dns; data entre 29/03/1980 e 30/03/1980 (a página dá só o intervalo)
-- decidido fora de campo — Scholars International Prudential (1980-04-06): presumably awarded 4-0; abandoned at 1-0
+- decidido fora de campo — Scholars International Prudential (1980-04-06): presumably awarded 4-0; abandoned at 1-0 after half-time, when a Prudential player refused to be substituted
 
 ### 1980/81
 
@@ -255,7 +257,10 @@ Gerado por `python coleta/cay-1/importar.py`. Pacote em `data/coleta/cay-1/pacot
 ### 1989/90
 
 - fonte de jornal (Caymanian Weekly e Cayman Compass): a página tem parte dos jogos (alguns sem placar, " - ") e tabelas de outros momentos; a classificação é a tabela mais completa da página; o quadrangular final ("Final Four") dá a ordem dos quatro primeiros, com os números da tabela da fase de liga (19/01)
-- o empate Scholars x Strikers do quadrangular vem sem placar ("drw") e fica de fora; o desempate do rebaixamento (Boca Juniors 3-2 Nissan United) é entre clubes da 1ª divisão e entra como fase
+- o empate Scholars x Strikers do quadrangular vem sem placar ("drw") e entra como empate sem placar conhecido (a tabela do quadrangular também não tem os gols dele: "missing goals match Apr 29"); o desempate do rebaixamento (Boca Juniors 3-2 Nissan United) é entre clubes da 1ª divisão e entra como fase
+- Boca Juniors 7º e Nissan United 8º pelo desempate do rebaixamento ("Nissan and Boca (tied for seventh) play off against eighth place and relegation"; Boca 3-2, 06/06), com os números da tabela de 19/01 (CAY1-005)
+- o Soweto United, 9º, caiu ("Soweto (ninth) relegated"); o Nissan United perdeu o desempate mas ficou na 1ª ("relegated but reprieved")
+- empate sem placar conhecido — Scholars International Strikers FC (Ilhas Cayman) (1990-04-29)
 
 ### 1990/91
 
@@ -269,6 +274,7 @@ Gerado por `python coleta/cay-1/importar.py`. Pacote em `data/coleta/cay-1/pacot
 ### 1991/92
 
 - fonte de jornal (Caymanian Weekly e Cayman Compass): a página tem parte dos jogos (alguns sem placar, " - ") e tabelas de outros momentos; a classificação é a tabela mais completa da página (a tabela final)
+- empate sem placar conhecido — Yobbo Rangers East End United (1991-12-08): 0-0?
 
 ### 1992/93
 
@@ -305,8 +311,12 @@ Gerado por `python coleta/cay-1/importar.py`. Pacote em `data/coleta/cay-1/pacot
 
 - fonte de jornal (Caymanian Weekly e Cayman Compass): a página tem parte dos jogos (alguns sem placar, " - ") e tabelas de outros momentos; a classificação é a tabela mais completa da página (faltam 4 jogos e há placares que não fecham com a tabela final)
 - o empate ia aos pênaltis, com um ponto a mais para quem ganhava
+- empate sem placar conhecido — Bodden Town FC Sunset FC (1998-11-04): Bodden Town on pen
+- empate sem placar conhecido — FC International Scholars International (s/d): FC International on pen
+- empate sem placar conhecido — Soweto United Naya Sporting (1998-12-16): Soweto on pen
 - vitória do mandante sem placar conhecido — Scholars International Sunset FC (s/d)
 - vitória do visitante sem placar conhecido — Soweto United Bodden Town FC (s/d)
+- empate sem placar conhecido — Soweto United Scholars International (s/d): Soweto on pen
 - vitória do mandante sem placar conhecido — George Town SC Naya Sporting (s/d)
 - vitória do visitante sem placar conhecido — Soweto United Sunset FC (s/d)
 - vitória do visitante sem placar conhecido — FC International Bodden Town FC (s/d)
@@ -336,7 +346,7 @@ Gerado por `python coleta/cay-1/importar.py`. Pacote em `data/coleta/cay-1/pacot
 - anulado — North Side SC 4-2 East End United (s/d): annulled; data entre 13/10/2001 e 14/10/2001 (a página dá só o intervalo)
 - anulado — East End United 1-4 Academy SC (s/d): annulled
 - anulado — East End United 0-4 Western Union FC (s/d): annulled; data entre 10/11/2001 e 11/11/2001 (a página dá só o intervalo)
-- anulado — East End United 3-6 Future SC (s/d): annulled
+- anulado — East End United 3-6 Future SC (s/d): annulled; novembro de 2001 (a página dá só o mês)
 - anulado — Bodden Town FC 6-3 East End United (s/d): annulled; data entre 08/12/2001 e 09/12/2001 (a página dá só o intervalo)
 - anulado — East End United 0-4 Roma United (s/d): annulled
 - anulado — East End United 0-18 George Town SC (s/d): annulled
@@ -399,15 +409,20 @@ Gerado por `python coleta/cay-1/importar.py`. Pacote em `data/coleta/cay-1/pacot
 - não jogado — Academy SC Cayman Athletic SC (2007-11-07)
 - vitória do mandante sem placar conhecido — Scholars International Tigers FC (2007-11-25)
 - vitória do mandante sem placar conhecido — Scholars International Roma United (2007-11-28)
-- anulado — Roma United 1-0 Future SC (2007-12-01): apparently annulled and Munice Menns 71]                          replayed Feb 17
+- anulado — Roma United 1-0 Future SC (2007-12-01): apparently annulled and replayed Feb 17
+- empate sem placar conhecido — Roma United Latinos FC (2007-12-05): inferred
+- empate sem placar conhecido — Tigers FC Latinos FC (2008-01-09): inferred
+- empate sem placar conhecido — East End United Tigers FC (2008-01-12): inferred
 - vitória do visitante sem placar conhecido — Bodden Town FC Latinos FC (2008-02-20)
 - vitória do mandante sem placar conhecido — Roma United Academy SC (2008-02-20)
 - vitória do mandante sem placar conhecido — Future SC Tigers FC (2008-03-08)
 - vitória do visitante sem placar conhecido — Future SC George Town SC (2008-04-02)
 - vitória do mandante sem placar conhecido — Scholars International Bodden Town FC (2008-04-02)
 - vitória do visitante sem placar conhecido — Sunset FC Roma United (2008-04-22)
+- empate sem placar conhecido — East End United Bodden Town FC (2008-04-22)
 - vitória do mandante sem placar conhecido — Latinos FC Tigers FC (2008-04-23)
 - vitória do visitante sem placar conhecido — Elite SC Future SC (2008-04-26)
+- empate sem placar conhecido — Bodden Town FC Roma United (2008-04-27)
 - vitória do mandante sem placar conhecido — Latinos FC East End United (2008-04-27)
 - vitória do mandante sem placar conhecido — Scholars International Future SC (2008-04-29)
 - vitória do mandante sem placar conhecido — George Town SC Tigers FC (2008-04-29)
@@ -416,6 +431,7 @@ Gerado por `python coleta/cay-1/importar.py`. Pacote em `data/coleta/cay-1/pacot
 - vitória do visitante sem placar conhecido — East End United Scholars International (2008-05-04)
 - vitória do visitante sem placar conhecido — Latinos FC Sunset FC (2008-05-04)
 - vitória do mandante sem placar conhecido — Tigers FC East End United (2008-05-07)
+- empate sem placar conhecido — Roma United George Town SC (2008-05-07)
 
 ### 2008/09
 
@@ -425,7 +441,7 @@ Gerado por `python coleta/cay-1/importar.py`. Pacote em `data/coleta/cay-1/pacot
 
 - Elite x Roma foi abandonado (briga) e jogado de novo (1-0): fica o 2º jogo
 - decidido fora de campo — Tigers FC Scholars International (2009-11-08): awarded 0-3; originally 2-2
-- abandonado/suspenso, sem valer — Elite SC Roma United (2009-12-20): abandoned in 82' due to fracas
+- abandonado/suspenso, sem valer — Elite SC Roma United (2009-12-20): abandoned in 82' due to fracas between players of both teams
 - decidido fora de campo — Tigers FC Bodden Town FC (2010-01-17): awarded 0-3; originally 4-0;
 - decidido fora de campo — Scholars International Tigers FC (2010-01-31): awarded 3-0; originally 2-1;
 
@@ -435,7 +451,11 @@ Gerado por `python coleta/cay-1/importar.py`. Pacote em `data/coleta/cay-1/pacot
 
 ### 2011/12
 
-- a página tem só a tabela final (nenhum jogo da 1ª divisão)
+- a página tem só a tabela final (nenhum jogo da 1ª divisão): os 84 jogos vêm do ogol (CAY1-007, regra da D-78/D-139) e a tabela da RSSSF é a classificação; ela diverge dos jogos nos gols de três clubes (abaixo)
+- a classificação é a tabela final da página (cayman2012), que não tem os jogos; os 84 jogos (8 clubes, 3 turnos, de 18/09/2011 a 09/05/2012) vêm do ogol, com a data do ogol (nas outras temporadas ele dá o mesmo dia da RSSSF ou o seguinte) (regra da D-78/D-139); a soma deles dá a tabela em vitórias, empates, derrotas e pontos nos 8 clubes e nos gols em 5: Elite SC (49-16 na tabela, 52-19 nos jogos), Bodden Town FC (56-28 x 55-29) e Future SC (14-50 x 18-52) diferem; fica a tabela da RSSSF
+- tabela publicada x jogos — cayman2012:22: Elite SC tabela [21, 13, 7, 1, 49, 16] jogos [21, 13, 7, 1, 52, 19] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- tabela publicada x jogos — cayman2012:22: Bodden Town FC tabela [21, 13, 3, 5, 56, 28] jogos [21, 13, 3, 5, 55, 29] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- tabela publicada x jogos — cayman2012:22: Future SC tabela [21, 1, 5, 15, 14, 50] jogos [21, 1, 5, 15, 18, 52] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 
 ### 2012/13
 

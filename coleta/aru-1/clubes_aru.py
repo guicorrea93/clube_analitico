@@ -22,7 +22,9 @@ das páginas de 2003/04 em diante, que trazem o nome completo e o bairro ("SV Br
 - separados por falta de fonte que os ligue: Jong San Nicolas (1990, 1991) e San Nicolas Juniors; FC San Nicolas ("San
   Nicolas", 2014/15 e 2015/16) e os dois; o Arsenal de 1990 e 1991 (SV Arsenal) e o Arsenal que entrou no R.C.A. em 1954;
 - homônimo de clube do banco leva o país: Estrella, Deportivo Nacional, Hollandia, Trappers, Republiek, Jong Holland,
-  Volharding, Velocitas, Atomic, Lasalle, Universal, Estudiantes, Sporting e os dois Arsenal (Aruba); os de Curaçao e Bonaire
+  Volharding, Velocitas, Atomic, Lasalle, Universal, Estudiantes, Sporting e os dois Arsenal (Aruba); e, pela D-35 (nome
+  único sem acento, caixa, pontuação e espaço; ARU1-003, revisão de 24/12), Riverplate (= River Plate da Argentina), Sportboys
+  (= Sport Boys do Peru) e Pan Am (= Panam de Saint-Martin) (Aruba); os de Curaçao e Bonaire
   com o mesmo nome (Hollandia, Trappers, Republiek, Jong Holland, Volharding, Velocitas) são outros clubes.
 
 REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último ano), a primeira que casa vale.
@@ -41,13 +43,13 @@ _P = " (Aruba)"
 CLUBES: dict[str, tuple[str | None, str | None, str]] = {
     "Racing Club Aruba": _N("Oranjestad"), "Dakota": _N("Oranjestad"), "Estrella" + _P: _N("Santa Cruz"),
     "Britannia": _N("Paradera"), "Deportivo Nacional" + _P: _N("Noord"), "Aruba Juniors": _N("Oranjestad"),
-    "Hollandia" + _P: _N("Oranjestad"), "Riverplate": _N("Oranjestad"), "Bubali": _N("Noord"), "La Fama": _N("Savaneta"),
+    "Hollandia" + _P: _N("Oranjestad"), "Riverplate" + _P: _N("Oranjestad"), "Bubali": _N("Noord"), "La Fama": _N("Savaneta"),
     "Lago FC": _N(), "San Luis Deportivo": _N("Savaneta"), "S.C.A.": _N(), "San Nicolas Juniors": _N("San Nicolaas"),
-    "Trappers" + _P: _N(), "Tropical": _N("Tanki Leendert"), "Jong Aruba": _N("Noord"), "Sportboys": _N("Santa Cruz"),
+    "Trappers" + _P: _N(), "Tropical": _N("Tanki Leendert"), "Jong Aruba": _N("Noord"), "Sportboys" + _P: _N("Santa Cruz"),
     "Juventud Tanki Leendert": _N("Noord"), "Independiente Caravel": _N("Santa Cruz"),
     "Independiente Porto Caravel": _N("Santa Cruz"), "Brazil Juniors": _N(), "CD Rooi Afo": _N("Paradera"),
     "Arsenal" + _P: _N(), "SV Arsenal" + _P: _N(), "Volharding" + _P: _N(), "Jong Holland" + _P: _N(),
-    "Velocitas" + _P: _N(), "Valeria": _N(), "Republiek" + _P: _N(), "Standard (Aruba)": _N(), "Pan Am": _N(),
+    "Velocitas" + _P: _N(), "Valeria": _N(), "Republiek" + _P: _N(), "Standard (Aruba)": _N(), "Pan Am" + _P: _N(),
     "Atomic" + _P: _N(), "Lasalle" + _P: _N(), "R.C.N.": _N(), "Jong Santa Cruz": _N("Santa Cruz"),
     "Juventud Millonarios": _N(), "Atlantico Deportivo": _N(), "Universal" + _P: _N(), "Jong San Nicolas": _N("San Nicolaas"),
     "Estudiantes" + _P: _N(), "Caiquetio": _N(), "Sporting" + _P: _N("Paradera"), "FC San Nicolas": _N("San Nicolaas"),
@@ -61,13 +63,13 @@ REGRAS: list[tuple[str, str, int, int]] = [
     (r"(sv )?brit?tann?ia", "Britannia", 1900, 2100),
     (r"(sv )?((dep|deportivo) )?nacion(a|aa)l( noord)?", "Deportivo Nacional" + _P, 1900, 2100),
     (r"aruba (juniors|jrs)", "Aruba Juniors", 1900, 2100), (r"hollandia", "Hollandia" + _P, 1900, 2100),
-    (r"(sv )?(madiki )?river ?plate( oranjestad)?", "Riverplate", 1900, 2100),
+    (r"(sv )?(madiki )?river ?plate( oranjestad)?", "Riverplate" + _P, 1900, 2100),
     (r"(sv )?bubali( s ?c| sv)?", "Bubali", 1900, 2100), (r"(sv )?la fama", "La Fama", 1900, 2100),
     (r"lago( fc)?", "Lago FC", 1900, 2100), (r"san luis( dep| deportivo)?|sld", "San Luis Deportivo", 1900, 2100),
     (r"s ?c ?a", "S.C.A.", 1900, 2100),
     (r"san nicola+s (juniors|jrs|jr|j)", "San Nicolas Juniors", 1900, 2100), (r"trappers", "Trappers" + _P, 1900, 2100),
     (r"tropica+l( s ?c)?", "Tropical", 1900, 2100), (r"(sv )?jong aruba", "Jong Aruba", 1900, 2100),
-    (r"(sv )?sport ?boys", "Sportboys", 1900, 2100),
+    (r"(sv )?sport ?boys", "Sportboys" + _P, 1900, 2100),
     (r"(sv )?(juventud |juv )?(tanki leendert|tl)|j ?t ?l", "Juventud Tanki Leendert", 1900, 2100),
     (r"(sv )?independiente porto caravel", "Independiente Porto Caravel", 1900, 2100),
     (r"(sv )?((deportivo )?(independiente|indep) )?(caravel|caraval|corovel)", "Independiente Porto Caravel", 2018, 2100),
@@ -78,7 +80,7 @@ REGRAS: list[tuple[str, str, int, int]] = [
     (r"volharding", "Volharding" + _P, 1900, 2100), (r"jong holland", "Jong Holland" + _P, 1900, 2100),
     (r"velocitas", "Velocitas" + _P, 1900, 2100), (r"valeria", "Valeria", 1900, 2100),
     (r"republiek", "Republiek" + _P, 1900, 2100), (r"standard", "Standard (Aruba)", 1900, 2100),
-    (r"pan ?am( sa)?", "Pan Am", 1900, 2100), (r"atomic", "Atomic" + _P, 1900, 2100),
+    (r"pan ?am( sa)?", "Pan Am" + _P, 1900, 2100), (r"atomic", "Atomic" + _P, 1900, 2100),
     (r"la ?salle", "Lasalle" + _P, 1900, 2100), (r"r ?c ?n", "R.C.N.", 1900, 2100),
     (r"jong santa cruz", "Jong Santa Cruz", 1900, 2100), (r"juv(entud)? millonarios", "Juventud Millonarios", 1900, 2100),
     (r"atlantico( deportivo)?", "Atlantico Deportivo", 1900, 2100), (r"universal", "Universal" + _P, 1900, 2100),

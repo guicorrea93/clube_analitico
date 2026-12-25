@@ -17,13 +17,13 @@ Gerado por `python coleta/guy-1/importar.py`. Pacote em `data/coleta/guy-1/pacot
 | 1977/78 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Pele FC | lista de campeões da RSSSF (guyanachamp.html; campeão e vice) |
 | 1990 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Santos (Guiana) | lista de campeões da RSSSF (guyanachamp.html; campeão e vice) |
 | 1991/92 | 2 | 1 (1) | 0 | 0 | 0 / 0 | Santos (Guiana) | lista de campeões da RSSSF (guyanachamp.html; campeão e vice) |
-| 1992 | 10 | 8 (8) | 18 | 0 | 0 / 0 | Topp XX | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1994/95 | 10 | 15 (15) | 46 | 0 | 0 / 0 | Western Tigers (Guiana) | lista de campeões da RSSSF (guyanachamp.html; campeão e vice) |
+| 1992 | 10 | 9 (9) | 18 | 0 | 0 / 0 | Topp XX | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1994/95 | 10 | 16 (16) | 46 | 0 | 0 / 0 | Western Tigers (Guiana) | lista de campeões da RSSSF (guyanachamp.html; campeão e vice) |
 | 1995/96 | 9 | 19 (19) | 47 | 0 | 0 / 0 | Milerock | lista de campeões da RSSSF (guyanachamp.html; campeão e vice) |
 | 1996 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Omai Gold Seekers | lista de campeões da RSSSF (guyanachamp.html; campeão e vice) |
 | 1997 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Topp XX | lista de campeões da RSSSF (guyanachamp.html; campeão e vice) |
 | 1998 | 12 | 20 (20) | 58 | 0 | 0 / 0 | Santos (Guiana) | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2000/01 | 12 | 104 (104) | 317 | 0 | 0 / 0 | Fruta Conquerors | RSSSF (guyana01) |
+| 2000/01 | 12 | 105 (105) | 317 | 0 | 0 / 0 | Fruta Conquerors | RSSSF (guyana01) |
 | 2009/10 | 10 | 49 (49) | 137 | 90 | 1 / 0 | Alpha United | RSSSF (guyana2010 + jogos da fase final) |
 | 2010 | 10 | 88 (88) | 261 | 54 | 1 / 0 | Alpha United | RSSSF (guyana2010) |
 | 2012 | 10 | 10 (10) | 29 | 0 | 0 / 0 | Alpha United | RSSSF (guyana2011) |
@@ -59,6 +59,7 @@ Gerado por `python coleta/guy-1/importar.py`. Pacote em `data/coleta/guy-1/pacot
 - quartas Topp XX x Pouderoyen "drw" ("aet, Topp XX on pen"): empate sem placar, fica de fora (os empates sem placar não entram)
 - Topp XX bt Beacons, Thomas United bt Uitvlugt e a final Topp XX bt Thomas United: vitória sem placar ("bt", "beat"): entra como vitória do primeiro clube, sem placar conhecido (como no sur-1)
 - vitória do mandante sem placar conhecido — Topp XX Beacons (Bartica) (1992-11-20)
+- empate sem placar conhecido — Topp XX Seawall United (1992-11-27): aet, Topp XX on pen
 - vitória do mandante sem placar conhecido — Thomas United Uitvlugt (1992-11-27)
 - vitória do mandante sem placar conhecido — Topp XX Thomas United (1992-12-06)
 
@@ -67,6 +68,7 @@ Gerado por `python coleta/guy-1/importar.py`. Pacote em `data/coleta/guy-1/pacot
 - Carib National League ("considered the national club championship", nota da lista): da 1ª fase em dois grupos, só parte dos resultados; semifinais e final completas
 - 1ª fase em dois grupos: a página dá só o topo das tabelas ("Group A" e "Group B"), sem o grupo de todos os clubes; os jogos ficam sem grupo (GUY1-006)
 - vitória do mandante sem placar conhecido — Thomas United Uitvlugt (1994-10-09)
+- empate sem placar conhecido — Pele FC Topp XX (1994-10-09)
 
 ### 1995/96
 
@@ -104,6 +106,7 @@ Gerado por `python coleta/guy-1/importar.py`. Pacote em `data/coleta/guy-1/pacot
 - artilheiro: Matthew Pollard (Netrockers), 16 gols, na RSSSF ("Top Scorers") e na Wikipédia en (GFF National Super League, "Best scorers"): duas fontes (D-75; GUY1-007)
 - corrigido — Topp XX x Beacon FC (2000-10-26): Topp XX x Beacon FC: dado ao Beacon e, na apelação, derrota para os dois (sem gols)
 - abandonado/suspenso, sem valer — Milerock Santos (Guiana) (2000-09-25): abandoned due to rain
+- empate sem placar conhecido — Santos (Guiana) Beacon FC (2000-10-05)
 - vitória do mandante sem placar conhecido — Georgetown FC Camptown (2000-10-05)
 - vitória do mandante sem placar conhecido — Camptown Paradise (2000-10-18)
 - abandonado/suspenso, sem valer — Netrockers Western Tigers (Guiana) (2000-10-21): abd at 4-0 in 88'; W.T. walked off

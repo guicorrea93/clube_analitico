@@ -67,8 +67,9 @@ EXPLICACOES: dict[str, list[str]] = {
     "2008/09": ["a 1ª temporada da BFA Senior League, a liga nacional que nasceu da fusão das ligas de New Providence e de Grand "
                 "Bahama (\"formerly New Providence Football League\"); a liga juvenil de Grand Bahama, no fim da página, fica de "
                 "fora"],
-    "2009/10": ["a página tem 47 dos 72 jogos: em 13 diz só quem venceu (\"bt\"/\"lt\", às vezes com os placares possíveis), "
-                "23 vêm sem resultado (\"-\") e o empate sem placar United x Cavalier (\"drw\", \"3-3 or 4-4\") fica de fora; a "
+    "2009/10": ["a página tem 48 dos 72 jogos: em 13 diz só quem venceu (\"bt\"/\"lt\", às vezes com os placares possíveis), "
+                "23 vêm sem resultado (\"-\") e United x Cavalier é empate sem placar (\"drw\", \"3-3 or 4-4\"), que entra como "
+                "empate sem gols conhecidos; a "
                 "classificação é a tabela final da página",
                 "o Sharks FC desistiu depois do jogo com o IM Bears e os jogos que faltavam foram dados aos adversários (\"all "
                 "their remaining matches were awarded 0-3 against them\")"],
@@ -90,9 +91,9 @@ EXPLICACOES: dict[str, list[str]] = {
     "2015/16": ["a página tem só 6 jogos (\"Known Results\") e a tabela final noticiada (\"Reported Final Table\", que soma saldo "
                 "-5): a classificação é essa tabela"],
     "2016/17": ["a página avisa que a federação não publicou nada consistente (\"unable to report with any sort of "
-                "consistency\"): a 1ª fase tem os jogos (em 2 só quem venceu; o empate sem placar COB x Baha Juniors fica de "
-                "fora) e tabelas noticiadas com gols errados; a 2ª fase (Championship Division e Shield Division) tem só 5 jogos "
-                "e as tabelas de 9/02/2017, que a página diz matematicamente impossíveis; o Western Warriors foi noticiado "
+                "consistency\"): a 1ª fase tem os jogos (em 2 só quem venceu; o empate sem placar COB x Baha Juniors, \"drw\", entra "
+                "como empate sem gols conhecidos) e tabelas noticiadas com gols errados; a 2ª fase (Championship Division e Shield Division) tem só 5 jogos "
+                "(um deles o empate sem placar Dynamos x Bears, \"drw\", que também entra) e as tabelas de 9/02/2017, que a página diz matematicamente impossíveis; o Western Warriors foi noticiado "
                 "campeão em 26/03/2017",
                 "a classificação é a ordem das tabelas de 9/02 da 2ª fase (Championship, depois Shield, que a página numera do 6º "
                 "ao 10º), com o campeão no topo e sem vice; os números são os dos jogos que a página tem"],

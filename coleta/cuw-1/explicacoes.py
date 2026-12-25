@@ -21,7 +21,12 @@ CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
     ("nedant23", 111): ("Leonidas       0-2 0-2 2-0 0-1 xxx 0-1", "", _CRUZ23),
     ("nedant23", 112): ("Asiento        0-1 0-5 0-4 1-1 0-4 xxx 1x2", "", _CRUZ23),
 }
-CORRIGE: dict[tuple[str, str], dict] = {}
+CORRIGE: dict[tuple[str, str], dict] = {
+    # revisão de 24/12: "Sparta drw Stormvogels [annulled; probably 1-1]" (nedant26 l.62): o leitor comum lê o "drw" como
+    # empate sem placar, mas o jogo foi anulado com os outros do Sparta, que desistiu ("all results annulled")
+    ("1925/26", "nedant26:62"): {"esp": "anulado", "motivo": "jogo do Sparta, que desistiu e teve todos os resultados anulados "
+                                                             "(«withdrew; all results annulled»): fora da soma"},
+}
 _MEIO = "parte de baixo da tabela de meia temporada (\"Halfway Table\"), separada da de cima pela linha divisória: parcial"
 TABELAS_FORA: dict[tuple[str, str], str] = {
     ("2015", "curacao2015:141"): _MEIO, ("2017", "curacao2017:150"): _MEIO,

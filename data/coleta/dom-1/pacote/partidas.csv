@@ -22,32 +22,33 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0021,2005,Primeira fase,,4,2005-09-25,,Moca FC B,Puerto Plata,1,1,,,,,,,RSSSF,rsssf:domrep06:75,,
 2005-0022,2005,Primeira fase,,5,2005-10-02,,Don Bosco Jarabacoa,Moca FC B,3,1,,,,,,,RSSSF,rsssf:domrep06:79,,
 2005-0023,2005,Primeira fase,,5,2005-10-02,,Puerto Plata,Mao,1,0,,,,,,,RSSSF,rsssf:domrep06:80,,
-2005-0024,2005,Primeira fase,,5,,,Mao,Domingo Savio,2,1,,,,,,,RSSSF,rsssf:domrep06:85,,
-2005-0025,2005,Primeira fase,,6,2005-10-09,,Don Bosco Jarabacoa,Domingo Savio,4,1,,,,,,,RSSSF,rsssf:domrep06:88,,
-2005-0026,2005,Primeira fase,,6,2005-10-09,,Moca FC B,Castillo,2,2,,,,,,,RSSSF,rsssf:domrep06:89,,
-2005-0027,2005,Primeira fase,,6,2005-10-09,,Flamingo de Mendoza,UCE,2,0,,,,,,,RSSSF,rsssf:domrep06:90,,
-2005-0028,2005,Primeira fase,,6,2005-10-09,,Bayaguana,La Romana,3,3,,,,,,,RSSSF,rsssf:domrep06:91,,
-2005-0029,2005,Primeira fase,,7,2005-10-16,,Salcedo,Don Bosco Jarabacoa,,,,,abd,,,,RSSSF,rsssf:domrep06:95,,abandonado ou suspenso; não vale na tabela; abandoned at 0-1 due to rain
-2005-0030,2005,Primeira fase,,7,2005-10-16,,Moca FC B,Mao,5,2,,,,,,,RSSSF,rsssf:domrep06:96,,
-2005-0031,2005,Primeira fase,,7,2005-10-16,,Castillo,Domingo Savio,3,1,,,,,,,RSSSF,rsssf:domrep06:97,,
-2005-0032,2005,Primeira fase,,7,2005-10-16,,San Cristóbal FC (República Dominicana),La Romana,2,2,,,,,,,RSSSF,rsssf:domrep06:100,,
-2005-0033,2005,Primeira fase,,8,2005-11-06,,Castillo,Don Bosco Jarabacoa,1,1,,,,,,,RSSSF,rsssf:domrep06:104,,
-2005-0034,2005,Primeira fase,,8,2005-11-06,,Sporting (República Dominicana),Flamingo de Mendoza,5,0,,,,,,,RSSSF,rsssf:domrep06:106,,
-2005-0035,2005,Primeira fase,,8,2005-11-06,,La Romana,UCE,2,1,,,,,,,RSSSF,rsssf:domrep06:107,,
-2005-0036,2005,Primeira fase,,9,2005-11-13,,La Romana,Sporting (República Dominicana),1,3,,,,,,,RSSSF,rsssf:domrep06:111,,
-2005-0037,2005,Primeira fase,,10,2005-11-19,,Puerto Plata,Domingo Savio,1,1,,,,,,,RSSSF,rsssf:domrep06:116,,
-2005-0038,2005,Primeira fase,,10,2005-11-20,,Moca FC B,Don Bosco Jarabacoa,0,1,,,,,,,RSSSF,rsssf:domrep06:118,,
-2005-0039,2005,Primeira fase,,10,2005-11-20,,Puerto Plata,Mao,2,1,,,,,,,RSSSF,rsssf:domrep06:119,,
-2005-0040,2005,Primeira fase,,10,,,La Romana,Flamingo de Mendoza,4,1,,,,,,,RSSSF,rsssf:domrep06:121,,data entre 19/11/2005 e 20/11/2005 (a página dá só o intervalo)
-2005-0041,2005,Primeira fase,,10,,,UCE,San Cristóbal FC (República Dominicana),2,2,,,,,,,RSSSF,rsssf:domrep06:122,,data entre 19/11/2005 e 20/11/2005 (a página dá só o intervalo)
-2005-0042,2005,Primeira fase,,10,,,Puerto Plata,Salcedo,14,1,,,,,,,RSSSF,rsssf:domrep06:150,,data entre 26/11/2005 e 27/11/2005 (a página dá só o intervalo)
-2005-0043,2005,Primeira fase,,10,,,Sporting (República Dominicana),UCE,3,0,,,awd,,,,RSSSF,rsssf:domrep06:152,,"decidido fora de campo; awarded 3-0, UCE dns; data entre 26/11/2005 e 27/11/2005 (a página dá só o intervalo)"
-2005-0044,2005,Quartas de final,,,,,Sporting (República Dominicana),Castillo,3,2,,,,,,,RSSSF,rsssf:domrep06:167,,data entre 03/12/2005 e 04/12/2005 (a página dá só o intervalo)
-2005-0045,2005,Quartas de final,,,,,Puerto Plata,La Romana,1,2,,,,,,,RSSSF,rsssf:domrep06:168,,data entre 03/12/2005 e 04/12/2005 (a página dá só o intervalo)
-2005-0046,2005,Semifinal,,,,,Don Bosco Jarabacoa,Sporting (República Dominicana),,,,,wo,,,,RSSSF,rsssf:domrep06:173,,vitória do Don Bosco Jarabacoa sem placar conhecido (a página diz só quem venceu)
-2005-0047,2005,Semifinal,,,,,Bayaguana,La Romana,,,,,wo,,,,RSSSF,rsssf:domrep06:174,,vitória do Bayaguana sem placar conhecido (a página diz só quem venceu)
-2005-0048,2005,Disputa do 3º lugar,,,,,Sporting (República Dominicana),La Romana,3,2,,,,,,,RSSSF,rsssf:domrep06:177,,data entre 17/12/2005 e 18/12/2005 (a página dá só o intervalo)
-2005-0049,2005,Final,,,,,Don Bosco Jarabacoa,Bayaguana,1,0,,,,,,,RSSSF,rsssf:domrep06:180,,data entre 17/12/2005 e 18/12/2005 (a página dá só o intervalo)
+2005-0024,2005,Primeira fase,,5,2005-10-02,,Domingo Savio,Salcedo,,,,,emp,,,,RSSSF,rsssf:domrep06:81,,empate sem placar conhecido (a página diz só drw)
+2005-0025,2005,Primeira fase,,5,,,Mao,Domingo Savio,2,1,,,,,,,RSSSF,rsssf:domrep06:85,,
+2005-0026,2005,Primeira fase,,6,2005-10-09,,Don Bosco Jarabacoa,Domingo Savio,4,1,,,,,,,RSSSF,rsssf:domrep06:88,,
+2005-0027,2005,Primeira fase,,6,2005-10-09,,Moca FC B,Castillo,2,2,,,,,,,RSSSF,rsssf:domrep06:89,,
+2005-0028,2005,Primeira fase,,6,2005-10-09,,Flamingo de Mendoza,UCE,2,0,,,,,,,RSSSF,rsssf:domrep06:90,,
+2005-0029,2005,Primeira fase,,6,2005-10-09,,Bayaguana,La Romana,3,3,,,,,,,RSSSF,rsssf:domrep06:91,,
+2005-0030,2005,Primeira fase,,7,2005-10-16,,Salcedo,Don Bosco Jarabacoa,,,,,abd,,,,RSSSF,rsssf:domrep06:95,,abandonado ou suspenso; não vale na tabela; abandoned at 0-1 due to rain
+2005-0031,2005,Primeira fase,,7,2005-10-16,,Moca FC B,Mao,5,2,,,,,,,RSSSF,rsssf:domrep06:96,,
+2005-0032,2005,Primeira fase,,7,2005-10-16,,Castillo,Domingo Savio,3,1,,,,,,,RSSSF,rsssf:domrep06:97,,
+2005-0033,2005,Primeira fase,,7,2005-10-16,,San Cristóbal FC (República Dominicana),La Romana,2,2,,,,,,,RSSSF,rsssf:domrep06:100,,
+2005-0034,2005,Primeira fase,,8,2005-11-06,,Castillo,Don Bosco Jarabacoa,1,1,,,,,,,RSSSF,rsssf:domrep06:104,,
+2005-0035,2005,Primeira fase,,8,2005-11-06,,Sporting (República Dominicana),Flamingo de Mendoza,5,0,,,,,,,RSSSF,rsssf:domrep06:106,,
+2005-0036,2005,Primeira fase,,8,2005-11-06,,La Romana,UCE,2,1,,,,,,,RSSSF,rsssf:domrep06:107,,
+2005-0037,2005,Primeira fase,,9,2005-11-13,,La Romana,Sporting (República Dominicana),1,3,,,,,,,RSSSF,rsssf:domrep06:111,,
+2005-0038,2005,Primeira fase,,10,2005-11-19,,Puerto Plata,Domingo Savio,1,1,,,,,,,RSSSF,rsssf:domrep06:116,,
+2005-0039,2005,Primeira fase,,10,2005-11-20,,Moca FC B,Don Bosco Jarabacoa,0,1,,,,,,,RSSSF,rsssf:domrep06:118,,
+2005-0040,2005,Primeira fase,,10,2005-11-20,,Puerto Plata,Mao,2,1,,,,,,,RSSSF,rsssf:domrep06:119,,
+2005-0041,2005,Primeira fase,,10,,,La Romana,Flamingo de Mendoza,4,1,,,,,,,RSSSF,rsssf:domrep06:121,,data entre 19/11/2005 e 20/11/2005 (a página dá só o intervalo)
+2005-0042,2005,Primeira fase,,10,,,UCE,San Cristóbal FC (República Dominicana),2,2,,,,,,,RSSSF,rsssf:domrep06:122,,data entre 19/11/2005 e 20/11/2005 (a página dá só o intervalo)
+2005-0043,2005,Primeira fase,,10,,,Puerto Plata,Salcedo,14,1,,,,,,,RSSSF,rsssf:domrep06:150,,data entre 26/11/2005 e 27/11/2005 (a página dá só o intervalo)
+2005-0044,2005,Primeira fase,,10,,,Sporting (República Dominicana),UCE,3,0,,,awd,,,,RSSSF,rsssf:domrep06:152,,"decidido fora de campo; awarded 3-0, UCE dns; data entre 26/11/2005 e 27/11/2005 (a página dá só o intervalo)"
+2005-0045,2005,Quartas de final,,,,,Sporting (República Dominicana),Castillo,3,2,,,,,,,RSSSF,rsssf:domrep06:167,,data entre 03/12/2005 e 04/12/2005 (a página dá só o intervalo)
+2005-0046,2005,Quartas de final,,,,,Puerto Plata,La Romana,1,2,,,,,,,RSSSF,rsssf:domrep06:168,,data entre 03/12/2005 e 04/12/2005 (a página dá só o intervalo)
+2005-0047,2005,Semifinal,,,,,Don Bosco Jarabacoa,Sporting (República Dominicana),,,,,wo,,,,RSSSF,rsssf:domrep06:173,,vitória do Don Bosco Jarabacoa sem placar conhecido (a página diz só quem venceu); data entre 10/12/2005 e 11/12/2005 (a página dá só o intervalo)
+2005-0048,2005,Semifinal,,,,,Bayaguana,La Romana,,,,,wo,,,,RSSSF,rsssf:domrep06:174,,vitória do Bayaguana sem placar conhecido (a página diz só quem venceu); data entre 10/12/2005 e 11/12/2005 (a página dá só o intervalo)
+2005-0049,2005,Disputa do 3º lugar,,,,,Sporting (República Dominicana),La Romana,3,2,,,,,,,RSSSF,rsssf:domrep06:177,,data entre 17/12/2005 e 18/12/2005 (a página dá só o intervalo)
+2005-0050,2005,Final,,,,,Don Bosco Jarabacoa,Bayaguana,1,0,,,,,,,RSSSF,rsssf:domrep06:180,,data entre 17/12/2005 e 18/12/2005 (a página dá só o intervalo)
 2006-0001,2006,Primeira fase,,1,,,Puerto Plata (seleção provincial),La Vega,1,1,,,,,,,RSSSF,rsssf:domrep07:45,,data entre 07/10/2006 e 08/10/2006 (a página dá só o intervalo)
 2006-0002,2006,Primeira fase,,1,,,Santiago,ISA,2,0,,,,,,,RSSSF,rsssf:domrep07:46,,data entre 07/10/2006 e 08/10/2006 (a página dá só o intervalo)
 2006-0003,2006,Primeira fase,,1,,,Castillo (seleção provincial),Sánchez Ramírez,1,0,,,,,,,RSSSF,rsssf:domrep07:48,,data entre 07/10/2006 e 08/10/2006 (a página dá só o intervalo)
@@ -105,64 +106,65 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-0021,2007,Fase única,,6,2007-06-10,,Barcelona Atlético,Casa de España,9,1,,,,,,,RSSSF,rsssf:domrep07a:72,,
 2007-0022,2007,Fase única,,6,2007-06-10,,Montellano,Atlético Pantoja,0,0,,,,,,,RSSSF,rsssf:domrep07a:75,,
 2007-0023,2007,Fase única,,6,2007-06-10,,La Romana,San Cristóbal FC (República Dominicana),3,2,,,,,,,RSSSF,rsssf:domrep07a:76,,
-2007-0024,2007,Fase única,,7,2007-06-17,,Casa de España,Montellano,0,0,,,,,,,RSSSF,rsssf:domrep07a:82,,
-2007-0025,2007,Fase única,,7,2007-06-17,,Don Bosco Jarabacoa,Barcelona Atlético,2,3,,,,,,,RSSSF,rsssf:domrep07a:83,"José Mora 10, ? 2-3; Widmanes Aubourg 9, Ramón Mariano 50, 55",
-2007-0026,2007,Fase única,,7,2007-06-17,,San Cristóbal FC (República Dominicana),Moca FC,0,0,,,,,,,RSSSF,rsssf:domrep07a:85,,
-2007-0027,2007,Fase única,,7,2007-06-17,,La Romana,Atlético Pantoja,0,3,,,,,,,RSSSF,rsssf:domrep07a:86,,
-2007-0028,2007,Fase única,,8,2007-06-24,,San Cristóbal FC (República Dominicana),Barcelona Atlético,1,2,,,,,,,RSSSF,rsssf:domrep07a:91,,
-2007-0029,2007,Fase única,,8,2007-06-24,,Don Bosco Jarabacoa,Montellano,1,0,,,,,,,RSSSF,rsssf:domrep07a:93,,
-2007-0030,2007,Fase única,,8,2007-06-24,,Moca FC,La Romana,2,0,,,,,,,RSSSF,rsssf:domrep07a:95,,
-2007-0031,2007,Fase única,,8,,,Casa de España,Atlético Pantoja,,,,,wo,,,,RSSSF,rsssf:domrep07a:98,,vitória do Casa de España sem placar conhecido (a página diz só quem venceu)
-2007-0032,2007,Fase única,,9,2007-07-01,,Atlético Pantoja,Don Bosco Jarabacoa,1,0,,,,,,,RSSSF,rsssf:domrep07a:101,,in San Cristóbal
-2007-0033,2007,Fase única,,9,2007-07-01,,Montellano,San Cristóbal FC (República Dominicana),1,3,,,,,,,RSSSF,rsssf:domrep07a:103,,
-2007-0034,2007,Fase única,,9,2007-07-01,,Barcelona Atlético,Moca FC,2,1,,,,,,,RSSSF,rsssf:domrep07a:105,,
-2007-0035,2007,Fase única,,9,2007-07-01,,La Romana,Casa de España,4,1,,,,,,,RSSSF,rsssf:domrep07a:107,"Teddy Molina 23, 64, Roberto De Haza 63, 75; ?",
-2007-0036,2007,Fase única,,10,2007-07-08,,Moca FC,Montellano,0,0,,,,,,,RSSSF,rsssf:domrep07a:111,,
-2007-0037,2007,Fase única,,10,2007-07-08,,San Cristóbal FC (República Dominicana),Atlético Pantoja,0,1,,,,,,,RSSSF,rsssf:domrep07a:112,,
-2007-0038,2007,Fase única,,10,2007-07-08,,Don Bosco Jarabacoa,Casa de España,1,1,,,,,,,RSSSF,rsssf:domrep07a:114,,
-2007-0039,2007,Fase única,,10,2007-07-08,,Barcelona Atlético,La Romana,1,0,,,,,,,RSSSF,rsssf:domrep07a:116,,
-2007-0040,2007,Fase única,,11,2007-07-15,,Casa de España,San Cristóbal FC (República Dominicana),1,0,,,,,,,RSSSF,rsssf:domrep07a:120,,
-2007-0041,2007,Fase única,,11,2007-07-15,,Atlético Pantoja,Moca FC,4,0,,,,,,,RSSSF,rsssf:domrep07a:122,"Richard Durán 43, own goal 61, Jean Louis Max 73, Lomitie Jean 75",
-2007-0042,2007,Fase única,,11,2007-07-15,,Montellano,Barcelona Atlético,1,3,,,,,,,RSSSF,rsssf:domrep07a:124,,
-2007-0043,2007,Fase única,,11,2007-07-15,,Don Bosco Jarabacoa,La Romana,4,1,,,,,,,RSSSF,rsssf:domrep07a:126,,
-2007-0044,2007,Fase única,,12,2007-07-22,,Barcelona Atlético,Atlético Pantoja,1,0,,,,,,,RSSSF,rsssf:domrep07a:131,,
-2007-0045,2007,Fase única,,12,2007-07-22,,Moca FC,Casa de España,2,1,,,,,,,RSSSF,rsssf:domrep07a:133,,
-2007-0046,2007,Fase única,,12,2007-07-22,,San Cristóbal FC (República Dominicana),Don Bosco Jarabacoa,1,2,,,,,,,RSSSF,rsssf:domrep07a:135,,
-2007-0047,2007,Fase única,,12,2007-07-22,,La Romana,Montellano,1,4,,,,,,,RSSSF,rsssf:domrep07a:137,,
-2007-0048,2007,Fase única,,13,2007-07-29,,Don Bosco Jarabacoa,Moca FC,3,4,,,,,,,RSSSF,rsssf:domrep07a:142,,
-2007-0049,2007,Fase única,,13,2007-07-29,,Casa de España,Barcelona Atlético,2,2,,,,,,,RSSSF,rsssf:domrep07a:145,,
-2007-0050,2007,Fase única,,13,2007-07-29,,Atlético Pantoja,Montellano,1,0,,,,,,,RSSSF,rsssf:domrep07a:147,,
-2007-0051,2007,Fase única,,13,2007-07-29,,La Romana,San Cristóbal FC (República Dominicana),1,2,,,,,,,RSSSF,rsssf:domrep07a:149,,
-2007-0052,2007,Fase única,,14,2007-08-05,,Montellano,Casa de España,1,1,,,,,,,RSSSF,rsssf:domrep07a:154,? 38; Pablo Morillo 49pen,
-2007-0053,2007,Fase única,,14,2007-08-05,,Moca FC,San Cristóbal FC (República Dominicana),3,1,,,,,,,RSSSF,rsssf:domrep07a:156,,
-2007-0054,2007,Fase única,,14,2007-08-05,,Atlético Pantoja,La Romana,1,0,,,,,,,RSSSF,rsssf:domrep07a:159,,
-2007-0055,2007,Fase única,,14,2007-08-29,,Barcelona Atlético,Don Bosco Jarabacoa,,,,,wo,,,,RSSSF,rsssf:domrep07a:162,,vitória do Barcelona Atlético sem placar conhecido (a página diz só quem venceu)
-2007-0056,2007,Fase única,,15,2007-08-12,,Barcelona Atlético,San Cristóbal FC (República Dominicana),0,2,,,,,,,RSSSF,rsssf:domrep07a:165,,
-2007-0057,2007,Fase única,,15,2007-08-12,,Montellano,Don Bosco Jarabacoa,0,1,,,,,,,RSSSF,rsssf:domrep07a:167,,
-2007-0058,2007,Fase única,,15,2007-08-12,,Atlético Pantoja,Casa de España,2,0,,,,,,,RSSSF,rsssf:domrep07a:169,,
-2007-0059,2007,Fase única,,15,2007-08-12,,Moca FC,La Romana,10,0,,,,,,,RSSSF,rsssf:domrep07a:171,,
-2007-0060,2007,Fase única,,16,2007-08-26,,Don Bosco Jarabacoa,Atlético Pantoja,2,0,,,,,,,RSSSF,rsssf:domrep07a:176,,
-2007-0061,2007,Fase única,,16,2007-08-26,,San Cristóbal FC (República Dominicana),Montellano,1,1,,,,,,,RSSSF,rsssf:domrep07a:178,,
-2007-0062,2007,Fase única,,16,2007-08-26,,Moca FC,Barcelona Atlético,1,1,,,,,,,RSSSF,rsssf:domrep07a:180,,
-2007-0063,2007,Fase única,,16,2007-08-26,,Casa de España,La Romana,4,2,,,,,,,RSSSF,rsssf:domrep07a:182,,
-2007-0064,2007,Fase única,,17,2007-09-02,,Montellano,Moca FC,1,4,,,,,,,RSSSF,rsssf:domrep07a:187,,
-2007-0065,2007,Fase única,,17,2007-09-02,,Atlético Pantoja,San Cristóbal FC (República Dominicana),1,0,,,,,,,RSSSF,rsssf:domrep07a:189,,
-2007-0066,2007,Fase única,,17,2007-09-02,,Casa de España,Don Bosco Jarabacoa,1,2,,,,,,,RSSSF,rsssf:domrep07a:191,,
-2007-0067,2007,Fase única,,17,2007-09-02,,La Romana,Barcelona Atlético,0,3,,,,,,,RSSSF,rsssf:domrep07a:193,,
-2007-0068,2007,Fase única,,18,2007-09-16,,San Cristóbal FC (República Dominicana),Casa de España,4,1,,,,,,,RSSSF,rsssf:domrep07a:197,,
-2007-0069,2007,Fase única,,18,2007-09-16,,Moca FC,Atlético Pantoja,2,4,,,,,,,RSSSF,rsssf:domrep07a:198,,
-2007-0070,2007,Fase única,,18,2007-09-16,,Montellano,Barcelona Atlético,0,2,,,,,,,RSSSF,rsssf:domrep07a:199,,
-2007-0071,2007,Fase única,,18,2007-09-16,,La Romana,Don Bosco Jarabacoa,0,3,,,,,,,RSSSF,rsssf:domrep07a:201,,
-2007-0072,2007,Fase única,,19,2007-09-23,,Atlético Pantoja,Barcelona Atlético,3,4,,,,,,,RSSSF,rsssf:domrep07a:204,,
-2007-0073,2007,Fase única,,19,2007-09-23,,Casa de España,Moca FC,0,4,,,,,,,RSSSF,rsssf:domrep07a:208,,
-2007-0074,2007,Fase única,,19,2007-09-23,,Don Bosco Jarabacoa,San Cristóbal FC (República Dominicana),2,3,,,,,,,RSSSF,rsssf:domrep07a:211,,
-2007-0075,2007,Fase única,,19,2007-09-23,,La Romana,Montellano,2,3,,,,,,,RSSSF,rsssf:domrep07a:214,,
-2007-0076,2007,Fase única,,20,2007-09-30,,Moca FC,Don Bosco Jarabacoa,2,1,,,,,,,RSSSF,rsssf:domrep07a:219,,
-2007-0077,2007,Fase única,,20,2007-09-30,,Barcelona Atlético,Casa de España,2,3,,,,,,,RSSSF,rsssf:domrep07a:221,,
-2007-0078,2007,Fase única,,20,2007-09-30,,Montellano,Atlético Pantoja,0,1,,,,,,,RSSSF,rsssf:domrep07a:224,,
-2007-0079,2007,Fase única,,20,2007-09-30,,San Cristóbal FC (República Dominicana),La Romana,7,3,,,,,,,RSSSF,rsssf:domrep07a:226,,
-2007-0080,2007,Fase única,,21,2007-10-07,,Casa de España,Montellano,,,,,n/p,,,,RSSSF,rsssf:domrep07a:231,,Montellano dns
-2007-0081,2007,Fase única,,21,2007-10-07,,Don Bosco Jarabacoa,Barcelona Atlético,,,,,n/p,,,,RSSSF,rsssf:domrep07a:232,,referees dns
+2007-0024,2007,Fase única,,6,2007-06-21,,Moca FC,Don Bosco Jarabacoa,,,,,emp,,,,RSSSF,rsssf:domrep07a:79,,empate sem placar conhecido (a página diz só drw)
+2007-0025,2007,Fase única,,7,2007-06-17,,Casa de España,Montellano,0,0,,,,,,,RSSSF,rsssf:domrep07a:82,,
+2007-0026,2007,Fase única,,7,2007-06-17,,Don Bosco Jarabacoa,Barcelona Atlético,2,3,,,,,,,RSSSF,rsssf:domrep07a:83,"José Mora 10, ? 2-3; Widmanes Aubourg 9, Ramón Mariano 50, 55",
+2007-0027,2007,Fase única,,7,2007-06-17,,San Cristóbal FC (República Dominicana),Moca FC,0,0,,,,,,,RSSSF,rsssf:domrep07a:85,,
+2007-0028,2007,Fase única,,7,2007-06-17,,La Romana,Atlético Pantoja,0,3,,,,,,,RSSSF,rsssf:domrep07a:86,,
+2007-0029,2007,Fase única,,8,2007-06-24,,San Cristóbal FC (República Dominicana),Barcelona Atlético,1,2,,,,,,,RSSSF,rsssf:domrep07a:91,,
+2007-0030,2007,Fase única,,8,2007-06-24,,Don Bosco Jarabacoa,Montellano,1,0,,,,,,,RSSSF,rsssf:domrep07a:93,,
+2007-0031,2007,Fase única,,8,2007-06-24,,Moca FC,La Romana,2,0,,,,,,,RSSSF,rsssf:domrep07a:95,,
+2007-0032,2007,Fase única,,8,,,Casa de España,Atlético Pantoja,,,,,wo,,,,RSSSF,rsssf:domrep07a:98,,vitória do Casa de España sem placar conhecido (a página diz só quem venceu)
+2007-0033,2007,Fase única,,9,2007-07-01,,Atlético Pantoja,Don Bosco Jarabacoa,1,0,,,,,,,RSSSF,rsssf:domrep07a:101,,in San Cristóbal
+2007-0034,2007,Fase única,,9,2007-07-01,,Montellano,San Cristóbal FC (República Dominicana),1,3,,,,,,,RSSSF,rsssf:domrep07a:103,,
+2007-0035,2007,Fase única,,9,2007-07-01,,Barcelona Atlético,Moca FC,2,1,,,,,,,RSSSF,rsssf:domrep07a:105,,
+2007-0036,2007,Fase única,,9,2007-07-01,,La Romana,Casa de España,4,1,,,,,,,RSSSF,rsssf:domrep07a:107,"Teddy Molina 23, 64, Roberto De Haza 63, 75; ?",
+2007-0037,2007,Fase única,,10,2007-07-08,,Moca FC,Montellano,0,0,,,,,,,RSSSF,rsssf:domrep07a:111,,
+2007-0038,2007,Fase única,,10,2007-07-08,,San Cristóbal FC (República Dominicana),Atlético Pantoja,0,1,,,,,,,RSSSF,rsssf:domrep07a:112,,
+2007-0039,2007,Fase única,,10,2007-07-08,,Don Bosco Jarabacoa,Casa de España,1,1,,,,,,,RSSSF,rsssf:domrep07a:114,,
+2007-0040,2007,Fase única,,10,2007-07-08,,Barcelona Atlético,La Romana,1,0,,,,,,,RSSSF,rsssf:domrep07a:116,,
+2007-0041,2007,Fase única,,11,2007-07-15,,Casa de España,San Cristóbal FC (República Dominicana),1,0,,,,,,,RSSSF,rsssf:domrep07a:120,,
+2007-0042,2007,Fase única,,11,2007-07-15,,Atlético Pantoja,Moca FC,4,0,,,,,,,RSSSF,rsssf:domrep07a:122,"Richard Durán 43, own goal 61, Jean Louis Max 73, Lomitie Jean 75",
+2007-0043,2007,Fase única,,11,2007-07-15,,Montellano,Barcelona Atlético,1,3,,,,,,,RSSSF,rsssf:domrep07a:124,,
+2007-0044,2007,Fase única,,11,2007-07-15,,Don Bosco Jarabacoa,La Romana,4,1,,,,,,,RSSSF,rsssf:domrep07a:126,,
+2007-0045,2007,Fase única,,12,2007-07-22,,Barcelona Atlético,Atlético Pantoja,1,0,,,,,,,RSSSF,rsssf:domrep07a:131,,
+2007-0046,2007,Fase única,,12,2007-07-22,,Moca FC,Casa de España,2,1,,,,,,,RSSSF,rsssf:domrep07a:133,,
+2007-0047,2007,Fase única,,12,2007-07-22,,San Cristóbal FC (República Dominicana),Don Bosco Jarabacoa,1,2,,,,,,,RSSSF,rsssf:domrep07a:135,,
+2007-0048,2007,Fase única,,12,2007-07-22,,La Romana,Montellano,1,4,,,,,,,RSSSF,rsssf:domrep07a:137,,
+2007-0049,2007,Fase única,,13,2007-07-29,,Don Bosco Jarabacoa,Moca FC,3,4,,,,,,,RSSSF,rsssf:domrep07a:142,,
+2007-0050,2007,Fase única,,13,2007-07-29,,Casa de España,Barcelona Atlético,2,2,,,,,,,RSSSF,rsssf:domrep07a:145,,
+2007-0051,2007,Fase única,,13,2007-07-29,,Atlético Pantoja,Montellano,1,0,,,,,,,RSSSF,rsssf:domrep07a:147,,
+2007-0052,2007,Fase única,,13,2007-07-29,,La Romana,San Cristóbal FC (República Dominicana),1,2,,,,,,,RSSSF,rsssf:domrep07a:149,,
+2007-0053,2007,Fase única,,14,2007-08-05,,Montellano,Casa de España,1,1,,,,,,,RSSSF,rsssf:domrep07a:154,? 38; Pablo Morillo 49pen,
+2007-0054,2007,Fase única,,14,2007-08-05,,Moca FC,San Cristóbal FC (República Dominicana),3,1,,,,,,,RSSSF,rsssf:domrep07a:156,,
+2007-0055,2007,Fase única,,14,2007-08-05,,Atlético Pantoja,La Romana,1,0,,,,,,,RSSSF,rsssf:domrep07a:159,,
+2007-0056,2007,Fase única,,14,2007-08-29,,Barcelona Atlético,Don Bosco Jarabacoa,,,,,wo,,,,RSSSF,rsssf:domrep07a:162,,vitória do Barcelona Atlético sem placar conhecido (a página diz só quem venceu)
+2007-0057,2007,Fase única,,15,2007-08-12,,Barcelona Atlético,San Cristóbal FC (República Dominicana),0,2,,,,,,,RSSSF,rsssf:domrep07a:165,,
+2007-0058,2007,Fase única,,15,2007-08-12,,Montellano,Don Bosco Jarabacoa,0,1,,,,,,,RSSSF,rsssf:domrep07a:167,,
+2007-0059,2007,Fase única,,15,2007-08-12,,Atlético Pantoja,Casa de España,2,0,,,,,,,RSSSF,rsssf:domrep07a:169,,
+2007-0060,2007,Fase única,,15,2007-08-12,,Moca FC,La Romana,10,0,,,,,,,RSSSF,rsssf:domrep07a:171,,
+2007-0061,2007,Fase única,,16,2007-08-26,,Don Bosco Jarabacoa,Atlético Pantoja,2,0,,,,,,,RSSSF,rsssf:domrep07a:176,,
+2007-0062,2007,Fase única,,16,2007-08-26,,San Cristóbal FC (República Dominicana),Montellano,1,1,,,,,,,RSSSF,rsssf:domrep07a:178,,
+2007-0063,2007,Fase única,,16,2007-08-26,,Moca FC,Barcelona Atlético,1,1,,,,,,,RSSSF,rsssf:domrep07a:180,,
+2007-0064,2007,Fase única,,16,2007-08-26,,Casa de España,La Romana,4,2,,,,,,,RSSSF,rsssf:domrep07a:182,,
+2007-0065,2007,Fase única,,17,2007-09-02,,Montellano,Moca FC,1,4,,,,,,,RSSSF,rsssf:domrep07a:187,,
+2007-0066,2007,Fase única,,17,2007-09-02,,Atlético Pantoja,San Cristóbal FC (República Dominicana),1,0,,,,,,,RSSSF,rsssf:domrep07a:189,,
+2007-0067,2007,Fase única,,17,2007-09-02,,Casa de España,Don Bosco Jarabacoa,1,2,,,,,,,RSSSF,rsssf:domrep07a:191,,
+2007-0068,2007,Fase única,,17,2007-09-02,,La Romana,Barcelona Atlético,0,3,,,,,,,RSSSF,rsssf:domrep07a:193,,
+2007-0069,2007,Fase única,,18,2007-09-16,,San Cristóbal FC (República Dominicana),Casa de España,4,1,,,,,,,RSSSF,rsssf:domrep07a:197,,
+2007-0070,2007,Fase única,,18,2007-09-16,,Moca FC,Atlético Pantoja,2,4,,,,,,,RSSSF,rsssf:domrep07a:198,,
+2007-0071,2007,Fase única,,18,2007-09-16,,Montellano,Barcelona Atlético,0,2,,,,,,,RSSSF,rsssf:domrep07a:199,,
+2007-0072,2007,Fase única,,18,2007-09-16,,La Romana,Don Bosco Jarabacoa,0,3,,,,,,,RSSSF,rsssf:domrep07a:201,,
+2007-0073,2007,Fase única,,19,2007-09-23,,Atlético Pantoja,Barcelona Atlético,3,4,,,,,,,RSSSF,rsssf:domrep07a:204,,
+2007-0074,2007,Fase única,,19,2007-09-23,,Casa de España,Moca FC,0,4,,,,,,,RSSSF,rsssf:domrep07a:208,,
+2007-0075,2007,Fase única,,19,2007-09-23,,Don Bosco Jarabacoa,San Cristóbal FC (República Dominicana),2,3,,,,,,,RSSSF,rsssf:domrep07a:211,,
+2007-0076,2007,Fase única,,19,2007-09-23,,La Romana,Montellano,2,3,,,,,,,RSSSF,rsssf:domrep07a:214,,
+2007-0077,2007,Fase única,,20,2007-09-30,,Moca FC,Don Bosco Jarabacoa,2,1,,,,,,,RSSSF,rsssf:domrep07a:219,,
+2007-0078,2007,Fase única,,20,2007-09-30,,Barcelona Atlético,Casa de España,2,3,,,,,,,RSSSF,rsssf:domrep07a:221,,
+2007-0079,2007,Fase única,,20,2007-09-30,,Montellano,Atlético Pantoja,0,1,,,,,,,RSSSF,rsssf:domrep07a:224,,
+2007-0080,2007,Fase única,,20,2007-09-30,,San Cristóbal FC (República Dominicana),La Romana,7,3,,,,,,,RSSSF,rsssf:domrep07a:226,,
+2007-0081,2007,Fase única,,21,2007-10-07,,Casa de España,Montellano,,,,,n/p,,,,RSSSF,rsssf:domrep07a:231,,Montellano dns
+2007-0082,2007,Fase única,,21,2007-10-07,,Don Bosco Jarabacoa,Barcelona Atlético,,,,,n/p,,,,RSSSF,rsssf:domrep07a:232,,referees dns
 2009-0001,2009,Fase única,,1,2009-02-15,,Barcelona Atlético,Bauger FC,2,0,,,,,,,RSSSF,rsssf:domrep09:36,,
 2009-0002,2009,Fase única,,1,2009-02-15,,San Cristóbal FC (República Dominicana),Don Bosco Jarabacoa,1,1,,,,,,,RSSSF,rsssf:domrep09:38,,
 2009-0003,2009,Fase única,,1,2009-02-15,,Atlético Pantoja,Universidad O&M,2,1,,,,,,,RSSSF,rsssf:domrep09:40,,
@@ -223,8 +225,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-0016,2010,Fase única,,4,2010-06-13,,Moca FC,Barcelona Atlético,0,1,,,,,,,RSSSF,rsssf:domrep2010:70,,
 2010-0017,2010,Fase única,,5,2010-06-20,,Barcelona Atlético,Don Bosco Jarabacoa,0,0,,,,,,,RSSSF,rsssf:domrep2010:73,,
 2010-0018,2010,Fase única,,5,2010-06-20,,Bauger FC,Moca FC,0,1,,,,,,,RSSSF,rsssf:domrep2010:74,,
-2010-0019,2010,Fase única,,5,2010-06-20,,San Cristóbal FC (República Dominicana),Universidad O&M,0,2,,,awd,,,,RSSSF,rsssf:domrep2010:75,,decidido fora de campo; apparently awarded 0-2;
-2010-0020,2010,Fase única,,5,2010-06-20,,Domingo Savio,Atlético Pantoja,2,2,,,,,,,RSSSF,rsssf:domrep2010:76,,originally 2-2]
+2010-0019,2010,Fase única,,5,2010-06-20,,San Cristóbal FC (República Dominicana),Universidad O&M,0,2,,,awd,,,,RSSSF,rsssf:domrep2010:75,,decidido fora de campo; apparently awarded 0-2; originally 2-2
+2010-0020,2010,Fase única,,5,2010-06-20,,Domingo Savio,Atlético Pantoja,2,2,,,,,,,RSSSF,rsssf:domrep2010:76,,
 2010-0021,2010,Fase única,,7,2010-07-04,,Bauger FC,Don Bosco Jarabacoa,0,2,,,,,,,RSSSF,rsssf:domrep2010:79,,
 2010-0022,2010,Fase única,,7,2010-07-04,,San Cristóbal FC (República Dominicana),Barcelona Atlético,0,0,,,,,,,RSSSF,rsssf:domrep2010:80,,
 2010-0023,2010,Fase única,,7,2010-07-04,,Domingo Savio,Moca FC,0,0,,,,,,,RSSSF,rsssf:domrep2010:81,,
@@ -1388,7 +1390,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2024-0026,2024,Primeira fase,,7,2024-04-20,,Atlético San Cristóbal (República Dominicana),Cibao FC,0,4,,,,,,,RSSSF,rsssf:domrep2024:90,,
 2024-0027,2024,Primeira fase,,7,2024-04-21,,Atlántico FC,Atlético Vega Real,1,2,,,,,,,RSSSF,rsssf:domrep2024:92,,
 2024-0028,2024,Primeira fase,,7,2024-04-21,,Universidad O&M,Atlético Pantoja,0,1,,,,,,,RSSSF,rsssf:domrep2024:93,,
-2024-0029,2024,Primeira fase,,8,2024-04-26,,Atlético Vega Real,Atlético Pantoja,,,,,abd,,,,RSSSF,rsssf:domrep2024:97,,abandonado ou suspenso; não vale na tabela; abandoned in 36' due to
+2024-0029,2024,Primeira fase,,8,2024-04-26,,Atlético Vega Real,Atlético Pantoja,,,,,abd,,,,RSSSF,rsssf:domrep2024:97,,abandonado ou suspenso; não vale na tabela; abandoned in 36' due to heavy rain
 2024-0030,2024,Primeira fase,,8,2024-04-27,,Atlético San Cristóbal (República Dominicana),Atlántico FC,0,5,,,,,,,RSSSF,rsssf:domrep2024:99,,
 2024-0031,2024,Primeira fase,,8,2024-05-08,,Atlético Vega Real,Atlético Pantoja,1,1,,,,,,,RSSSF,rsssf:domrep2024:101,,replay; jogo repetido (o primeiro foi suspenso)
 2024-0032,2024,Primeira fase,,8,2024-05-08,,Delfines del Este,Cibao FC,1,0,,,,,,,RSSSF,rsssf:domrep2024:102,,
@@ -1426,7 +1428,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2024-0064,2024,Primeira fase,,16,2024-06-02,,Atlético Pantoja,Moca FC,3,0,,,,,,,RSSSF,rsssf:domrep2024:165,,
 2024-0065,2024,Primeira fase,,16,2024-06-03,,Delfines del Este,Atlántico FC,4,2,,,,,,,RSSSF,rsssf:domrep2024:167,,
 2024-0066,2024,Primeira fase,,17,2024-06-15,,Moca FC,Atlético Vega Real,3,2,,,,,,,RSSSF,rsssf:domrep2024:171,,
-2024-0067,2024,Primeira fase,,17,2024-06-15,,Atlántico FC,Universidad O&M,0,3,,,awd,,,,RSSSF,rsssf:domrep2024:172,,decidido fora de campo; awarded 0-3; abandoned at 0-1 in 45+3'
+2024-0067,2024,Primeira fase,,17,2024-06-15,,Atlántico FC,Universidad O&M,0,3,,,awd,,,,RSSSF,rsssf:domrep2024:172,,decidido fora de campo; awarded 0-3; abandoned at 0-1 in 45+3' due to crowd trouble
 2024-0068,2024,Primeira fase,,17,2024-06-16,,Cibao FC,Atlético Pantoja,3,2,,,,,,,RSSSF,rsssf:domrep2024:174,,
 2024-0069,2024,Primeira fase,,17,2024-06-16,,Atlético San Cristóbal (República Dominicana),Delfines del Este,1,6,,,,,,,RSSSF,rsssf:domrep2024:175,,
 2024-0070,2024,Primeira fase,,18,2024-06-19,,Atlético Vega Real,Delfines del Este,1,1,,,,,,,RSSSF,rsssf:domrep2024:179,,
@@ -1501,8 +1503,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2025-26-0018,2025/26,Primeira fase,,4,2025-08-23,,Moca FC,Delfines del Este,0,1,,,,,,,RSSSF,rsssf:domrep2025:71,,
 2025-26-0019,2025/26,Primeira fase,,4,2025-08-24,,Atlético Pantoja,Universidad O&M,1,0,,,,,,,RSSSF,rsssf:domrep2025:73,,
 2025-26-0020,2025/26,Primeira fase,,4,2025-08-24,,Atlético Vega Real,Atlético San Cristóbal (República Dominicana),0,0,,,,,,,RSSSF,rsssf:domrep2025:74,,
-2025-26-0021,2025/26,Primeira fase,,5,2025-08-29,,Jarabacoa FC,Atlético Pantoja,0,2,,,awd,,,,RSSSF,rsssf:domrep2025:78,,"decidido fora de campo; awarded 0-2; originally 0-4, Jarabacoa"
-2025-26-0022,2025/26,Primeira fase,,5,2025-08-30,,Atlántico FC,Atlético Vega Real,0,1,,,,,,,RSSSF,rsssf:domrep2025:80,,entire duration of the match]
+2025-26-0021,2025/26,Primeira fase,,5,2025-08-29,,Jarabacoa FC,Atlético Pantoja,0,2,,,awd,,,,RSSSF,rsssf:domrep2025:78,,"decidido fora de campo; awarded 0-2; originally 0-4, Jarabacoa did not field a youth player for the entire duration of the match"
+2025-26-0022,2025/26,Primeira fase,,5,2025-08-30,,Atlántico FC,Atlético Vega Real,0,1,,,,,,,RSSSF,rsssf:domrep2025:80,,
 2025-26-0023,2025/26,Primeira fase,,5,2025-08-30,,Universidad O&M,Cibao FC,2,1,,,,,,,RSSSF,rsssf:domrep2025:81,,
 2025-26-0024,2025/26,Primeira fase,,5,2025-08-31,,Atlético San Cristóbal (República Dominicana),Moca FC,1,3,,,,,,,RSSSF,rsssf:domrep2025:83,,
 2025-26-0025,2025/26,Primeira fase,,5,2025-08-31,,Delfines del Este,Salcedo FC,2,2,,,,,,,RSSSF,rsssf:domrep2025:84,,
@@ -1529,7 +1531,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2025-26-0046,2025/26,Primeira fase,,10,2025-10-18,,Jarabacoa FC,Universidad O&M,1,3,,,,,,,RSSSF,rsssf:domrep2025:139,,
 2025-26-0047,2025/26,Primeira fase,,10,2025-10-18,,Delfines del Este,Atlántico FC,3,3,,,,,,,RSSSF,rsssf:domrep2025:140,,
 2025-26-0048,2025/26,Primeira fase,,10,2025-10-18,,Moca FC,Cibao FC,0,0,,,,,,,RSSSF,rsssf:domrep2025:141,,
-2025-26-0049,2025/26,Primeira fase,,10,2025-10-19,,Atlético Pantoja,Atlético Vega Real,3,1,,,,,,,RSSSF,rsssf:domrep2025:144,,due to heavy rain]
+2025-26-0049,2025/26,Primeira fase,,10,2025-10-19,,Atlético Pantoja,Atlético Vega Real,3,1,,,,,,,RSSSF,rsssf:domrep2025:144,,
 2025-26-0050,2025/26,Primeira fase,,10,2025-10-21,,Salcedo FC,Atlético San Cristóbal (República Dominicana),3,1,,,,,,,RSSSF,rsssf:domrep2025:146,,second half; jogo repetido (o primeiro foi suspenso)
 2025-26-0051,2025/26,Primeira fase,,11,2025-10-25,,Jarabacoa FC,Moca FC,1,1,,,,,,,RSSSF,rsssf:domrep2025:150,,
 2025-26-0052,2025/26,Primeira fase,,11,2025-10-26,,Atlántico FC,Salcedo FC,1,3,,,,,,,RSSSF,rsssf:domrep2025:152,,

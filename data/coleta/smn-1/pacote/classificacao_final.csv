@@ -1,7 +1,7 @@
 temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pontos,ajuste_pontos,situacao,fonte,observacao
 1970,1,Jeunesse (Saint-Martin),,,,,,,,,,"RSSSF (stmartin70: as tabelas dos dois grupos de 17/06/1970 (""Tables (Jun 17, 1970)""), lado a lado)",
 1970,2,Antillian Racing Club,,,,,,,12,,,"RSSSF (stmartin70: as tabelas dos dois grupos de 17/06/1970 (""Tables (Jun 17, 1970)""), lado a lado)",
-1970,3,Panam,,,,,,,,,,"RSSSF (stmartin70: as tabelas dos dois grupos de 17/06/1970 (""Tables (Jun 17, 1970)""), lado a lado)",
+1970,3,Panam (Saint-Martin),,,,,,,,,,"RSSSF (stmartin70: as tabelas dos dois grupos de 17/06/1970 (""Tables (Jun 17, 1970)""), lado a lado)",
 1970,4,Shell (Sint Maarten),,,,,,,8,,,"RSSSF (stmartin70: as tabelas dos dois grupos de 17/06/1970 (""Tables (Jun 17, 1970)""), lado a lado)",
 1970,5,Red Star SS,,,,,,,,,,"RSSSF (stmartin70: as tabelas dos dois grupos de 17/06/1970 (""Tables (Jun 17, 1970)""), lado a lado)",
 1970,6,Dynamo (Saint-Martin),,,,,,,,,,"RSSSF (stmartin70: as tabelas dos dois grupos de 17/06/1970 (""Tables (Jun 17, 1970)""), lado a lado)",
@@ -42,16 +42,16 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1999/00,2,Sporting Club (Saint-Martin),3,1,0,2,4,4,5,0,vice,RSSSF (stmartin00),
 1999/00,3,Jah Rebels,3,1,0,2,2,6,4,-1,,RSSSF (stmartin00),punição/bônus de pontos (tabela publicada)
 1999/00,4,Orléans Attackers,3,0,0,3,0,11,1,-2,,RSSSF (stmartin00),punição/bônus de pontos (tabela publicada)
-1999/00,5,United Stars,9,1,5,3,11,17,17,1,,"RSSSF (stmartin00, ""First Stage"")",punição/bônus de pontos (tabela publicada); 1ª fase (não foi ao quadrangular final): campanha da 1ª fase
+1999/00,5,United Stars,9,1,5,3,11,17,17,1,,"RSSSF (stmartin00, ""First Stage"")",os números da página não fecham com os pontos (a página não fala em punição); 1ª fase (não foi ao quadrangular final): campanha da 1ª fase
 1999/00,6,Saint-Louis Stars,9,0,2,7,5,21,11,0,,"RSSSF (stmartin00, ""First Stage"")",1ª fase (não foi ao quadrangular final): campanha da 1ª fase
-2000/01,1,Sporting Club (Saint-Martin),14,8,6,0,37,17,40,4,campeao,RSSSF (stmartin01),punição/bônus de pontos (tabela publicada)
-2000/01,2,Saint-Louis Stars,14,9,3,2,37,12,39,4,vice,RSSSF (stmartin01),punição/bônus de pontos (tabela publicada)
-2000/01,3,United Stars,13,8,3,2,38,18,35,3,,RSSSF (stmartin01),punição/bônus de pontos (tabela publicada)
+2000/01,1,Sporting Club (Saint-Martin),14,8,6,0,37,17,40,4,campeao,RSSSF (stmartin01),os números da página não fecham com os pontos (a página não fala em punição)
+2000/01,2,Saint-Louis Stars,14,9,3,2,37,12,39,4,vice,RSSSF (stmartin01),os números da página não fecham com os pontos (a página não fala em punição)
+2000/01,3,United Stars,13,8,3,2,38,18,35,3,,RSSSF (stmartin01),os números da página não fecham com os pontos (a página não fala em punição)
 2000/01,4,FC Marigot,14,5,1,8,20,32,25,0,,RSSSF (stmartin01),
-2000/01,5,Orléans Attackers,13,5,2,6,26,28,23,-2,,RSSSF (stmartin01),punição/bônus de pontos (tabela publicada)
+2000/01,5,Orléans Attackers,13,5,2,6,26,28,23,-2,,RSSSF (stmartin01),os números da página não fecham com os pontos (a página não fala em punição)
 2000/01,6,FC Concordia,14,3,1,10,23,51,21,0,,RSSSF (stmartin01),
-2000/01,7,Junior Stars,7,3,2,2,20,10,16,1,,"RSSSF (stmartin01, ""Results in first half"")","punição/bônus de pontos (tabela publicada); desistiu depois do 1º turno (""withdrew after first round""): campanha do 1º turno"
-2000/01,8,Jah Rebels,7,3,2,2,19,18,16,1,,"RSSSF (stmartin01, ""Results in first half"")","punição/bônus de pontos (tabela publicada); desistiu depois do 1º turno (""withdrew after first round""): campanha do 1º turno"
+2000/01,7,Junior Stars,7,3,2,2,20,10,16,1,,"RSSSF (stmartin01, ""Results in first half"")","os números da página não fecham com os pontos (a página não fala em punição); desistiu depois do 1º turno (""withdrew after first round""): campanha do 1º turno"
+2000/01,8,Jah Rebels,7,3,2,2,19,18,16,1,,"RSSSF (stmartin01, ""Results in first half"")","os números da página não fecham com os pontos (a página não fala em punição); desistiu depois do 1º turno (""withdrew after first round""): campanha do 1º turno"
 2001/02,1,Orléans Attackers,,,,,,,,,campeao,lista de campeões da RSSSF (stmartinchamp.html),
 2002/03,1,Junior Stars,,,,,,,,,campeao,"RSSSF (stmartin03: parte da tabela final (""Final Table"": 1º, 2º e 8º))",
 2002/03,2,Orléans Attackers,,,,,,,,,vice,"RSSSF (stmartin03: parte da tabela final (""Final Table"": 1º, 2º e 8º))",
@@ -125,7 +125,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2016/17,5,Orléans Attackers,12,5,2,5,33,29,29,0,,RSSSF (frant2017),
 2016/17,6,FC Flamingo,12,3,1,8,19,38,22,0,,RSSSF (frant2017),
 2016/17,7,FC Marigot B,12,2,2,8,25,79,20,0,,RSSSF (frant2017),
-2018/19,1,Junior Stars,2,1,1,0,6,4,6,0,,RSSSF (frant2019),
+2018/19,1,Junior Stars,2,1,1,0,6,4,6,0,campeao,RSSSF (frant2019),
 2018/19,2,FC Concordia,1,1,0,0,3,0,4,0,,RSSSF (frant2019),
 2018/19,3,Saint-Louis Stars,1,1,0,0,2,0,4,0,,RSSSF (frant2019),
 2018/19,4,Orléans Attackers,1,0,1,0,3,3,2,0,,RSSSF (frant2019),

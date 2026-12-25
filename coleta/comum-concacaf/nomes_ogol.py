@@ -80,8 +80,8 @@ APELIDOS = {
     # 23/12/2026 (territórios): o "Entente Lucéenne" (2021/22) fica sem clube, nada o liga a um clube do pacote
     "mtq-1": {"L´Assaut Saint-Pierre": "Assaut Saint-Pierre", "Monnérot": "UJ Monnérot", "Morne Esses": "AS Morne-des-Esses",
               "Olympique du Marin": "Olympique Marin", "Trénelle": "CO Trénelle"},
-    # 23/12/2026: AOJ = AO Javouhey (Mana, de 2005 em diante); ficam sem clube os de 2025/26 (fora do escopo) e o "AS Moulienne"
-    # e o "USR Sainte-Rose" de Guadalupe (nada os liga a um clube do pacote)
+    # 23/12/2026: AOJ = AO Javouhey (Mana, de 2005 em diante); ficam sem clube os de 2025/26 (fora do escopo). O "AS Moulienne"
+    # (AS Le Moule) e o "USR Sainte-Rose" (USR) de Guadalupe casam pelas regras de clubes_glp.py (24/12, GLP1-006)
     "guf-1": {"AO Javouhey de Mana": "AOJ Mana", "Loyola Omnisports": "Loyola OC", "Ol. de Cayenne": "Olympique de Cayenne"},
     "glp-1": {"ASC Juventus Sainte-Anne": "Juventus (Guadalupe)", "ASC Red Star": "Red Star (Guadalupe)",
               "CS Capesterre": "CS Capesterrien", "Dynamo Le Moule": "Dynamo", "Siroco Les Abymes": "Siroco",

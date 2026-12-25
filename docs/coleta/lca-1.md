@@ -17,7 +17,7 @@ Gerado por `python coleta/lca-1/importar.py`. Pacote em `data/coleta/lca-1/pacot
 | 1997 | 4 | 2 (2) | 6 | 0 | 0 / 0 | Pioneers FC | lista de campeões da RSSSF (stluciachamp.html) |
 | 1998 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Rovers United | lista de campeões da RSSSF (stluciachamp.html) |
 | 1999 | 6 | 3 (3) | 13 | 0 | 0 / 0 | Roots Alley Ballers | RSSSF (stlucia99, tabela parcial) |
-| 2000 | 12 | 9 (9) | 16 | 0 | 0 / 0 | Roots Alley Ballers | RSSSF (stlucia00) |
+| 2000 | 12 | 10 (10) | 16 | 0 | 0 / 0 | Roots Alley Ballers | RSSSF (stlucia00) |
 | 2001 | 5 | 5 (5) | 22 | 0 | 0 / 0 | VSADC | lista de campeões da RSSSF (stluciachamp.html) |
 | 2002 | 2 | 1 (1) | 4 | 0 | 0 / 0 | VSADC | lista de campeões da RSSSF (stluciachamp.html) |
 | 2003/04 | 12 | 24 (24) | 66 | 0 | 0 / 0 | Roots Alley Ballers | lista de campeões da RSSSF (stluciachamp.html) |
@@ -57,9 +57,9 @@ Gerado por `python coleta/lca-1/importar.py`. Pacote em `data/coleta/lca-1/pacot
 
 ### 2000
 
-- dos grupos só as tabelas; as quartas de final em ida e volta (duas na mesma linha): do DCYO x Roots Alley Ballers só a ida (1-0; a volta, que o Roots Alley Ballers ganhou, sem placar) e do Square United x Orion só a volta (vitória do Square United sem placar; a ida empatada sem placar); o vice é o perdedor da final
+- dos grupos só as tabelas; as quartas de final em ida e volta (duas na mesma linha): do DCYO x Roots Alley Ballers só a ida (1-0; a volta, que o Roots Alley Ballers ganhou, sem placar); do Square United x Orion a ida "drw" (empate sem placar conhecido, à mão) e a volta (vitória do Square United sem placar, mando do Orion presumido); o vice é o perdedor da final
 - empate com gols: 2 pontos; 0-0: 1 ponto (a tabela dá "empates com gols/0-0")
-- vitória do mandante sem placar conhecido — Square United Orion (Santa Lúcia) (s/d)
+- vitória do visitante sem placar conhecido — Orion (Santa Lúcia) Square United (s/d): ida e volta numa linha só; mando da volta presumido
 - vitória do visitante sem placar conhecido — Northern United (Santa Lúcia) Square United (s/d)
 - vitória do mandante sem placar conhecido — Roots Alley Ballers Nyabinghi (s/d)
 
@@ -90,6 +90,7 @@ Gerado por `python coleta/lca-1/importar.py`. Pacote em `data/coleta/lca-1/pacot
 
 - as duas zonas (Norte e Sul) com quase todos os jogos e as tabelas; das quartas de final a página não sabe os jogos; o vice é o perdedor da final (Anse La Raye); o torneio de classificação de abril fica de fora
 - empate com gols: 2 pontos; 0-0: 1 ponto
+- corrigido — GSYO x Roots Alley Ballers (2005-11-19): o resto da data da página, que o leitor não guarda
 - anulado — Anse La Raye 1-6 Northern United (Santa Lúcia) (2005-08-14): annulled?
 - decidido fora de campo — VSADC South Castries (2005-09-17): awarded 3-0, South Castries dns
 - anulado — Roots Alley Ballers 2-4 Rovers United (2005-08-14): annulled?
@@ -160,7 +161,7 @@ Gerado por `python coleta/lca-1/importar.py`. Pacote em `data/coleta/lca-1/pacot
 
 ### 2016
 
-- a página tem parte dos jogos e só os 3 primeiros da tabela final (a Wikipédia en: "It is unknown who finished 4th through 8th"); rebaixados pela página: Ciceron Seagulls e Rovers United ("Relegated: Ciceron Seagulls, Rovers United"), sem posição: ficam na observação da edição (D-134; o Rovers United não tem jogo com placar, e a marca de rebaixado na lista da D-38 depende do painel)
+- a página tem parte dos jogos e só os 3 primeiros da tabela final (a Wikipédia en: "It is unknown who finished 4th through 8th"); rebaixados pela página: Ciceron Seagulls e Rovers United ("Relegated: Ciceron Seagulls, Rovers United"), sem posição: entram rebaixados no fim da classificação, sem números (D-134, D-38; LCA1-001; o Rovers United não tem jogo com placar)
 - rebaixados: Ciceron Seagulls e Rovers United (RSSSF: "Relegated: Ciceron Seagulls, Rovers United"); a página só tem os 3 primeiros da tabela final e a Wikipédia en diz que não se sabe quem ficou do 4º ao 8º, então os dois ficam sem posição
 - corrigido — Platinum FC x Ciceron Seagulls (2016-11-13): "n/p" com "[Ciceron dns]": o Ciceron Seagulls não apareceu, W.O. para o Platinum FC (LCA1-008)
 - corrigido — Survivals FC x Young Roots (2016-12-14): data divergente na Wikipédia en (LCA1-012)

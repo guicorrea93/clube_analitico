@@ -103,33 +103,34 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-0012,1999,Fase única,,3,1999-04-11,,Point Fortin Civic,Defence Force,0,2,,,,,,,RSSSF,rsssf:trin99:47,,
 1999-0013,1999,Fase única,,4,,,Doc's Khelwalaas,Futgof,5,1,,,,,,,RSSSF,rsssf:trin99:50,,
 1999-0014,1999,Fase única,,4,,,W Connection,Joe Public,2,1,,,,,,,RSSSF,rsssf:trin99:51,,
-1999-0015,1999,Fase única,,5,1999-04-25,,W Connection,Doc's Khelwalaas,2,1,,,,,,,RSSSF,rsssf:trin99:56,,
-1999-0016,1999,Fase única,,5,1999-04-25,,San Juan Jabloteh,Police FC,2,2,,,,,,,RSSSF,rsssf:trin99:57,,
-1999-0017,1999,Fase única,,5,1999-04-25,,Point Fortin Civic,Futgof,1,0,,,,,,,RSSSF,rsssf:trin99:58,,
-1999-0018,1999,Fase única,,5,1999-04-26,,Defence Force,Joe Public,1,0,,,,,,,RSSSF,rsssf:trin99:59,,
-1999-0019,1999,Fase única,,6,,,Joe Public,Point Fortin Civic,8,1,,,,,,,RSSSF,rsssf:trin99:62,,
-1999-0020,1999,Fase única,,6,,,W Connection,Defence Force,2,1,,,,,,,RSSSF,rsssf:trin99:63,,
-1999-0021,1999,Fase única,,6,,,Doc's Khelwalaas,Police FC,3,1,,,,,,,RSSSF,rsssf:trin99:64,,
-1999-0022,1999,Fase única,,6,1999-05-04,,San Juan Jabloteh,Futgof,2,0,,,,,,,RSSSF,rsssf:trin99:65,,
-1999-0023,1999,Fase única,,7,1999-05-04,,Defence Force,Doc's Khelwalaas,5,0,,,,,,,RSSSF,rsssf:trin99:68,,
-1999-0024,1999,Fase única,,7,,,San Juan Jabloteh,W Connection,2,0,,,,,,,RSSSF,rsssf:trin99:69,,
-1999-0025,1999,Fase única,,7,,,Point Fortin Civic,Police FC,3,1,,,,,,,RSSSF,rsssf:trin99:70,,1-3?
-1999-0026,1999,Fase única,,8,1999-05-16,,Doc's Khelwalaas,Joe Public,2,1,,,,,,,RSSSF,rsssf:trin99:74,,
-1999-0027,1999,Fase única,,8,1999-05-16,,San Juan Jabloteh,Defence Force,1,0,,,,,,,RSSSF,rsssf:trin99:75,,
-1999-0028,1999,Fase única,,8,1999-05-16,,Police FC,Futgof,3,1,,,,,,,RSSSF,rsssf:trin99:76,,
-1999-0029,1999,Fase única,,8,1999-05-17,,W Connection,Point Fortin Civic,2,0,,,,,,,RSSSF,rsssf:trin99:77,,
-1999-0030,1999,Fase única,,9,1999-05-27,,Joe Public,San Juan Jabloteh,4,0,,,,,,,RSSSF,rsssf:trin99:80,,
-1999-0031,1999,Fase única,,9,1999-05-27,,W Connection,Police FC,3,0,,,,,,,RSSSF,rsssf:trin99:81,,
-1999-0032,1999,Fase única,,9,1999-05-27,,Defence Force,Futgof,2,0,,,,,,,RSSSF,rsssf:trin99:82,,
-1999-0033,1999,Fase única,,10,1999-06-30,,San Juan Jabloteh,Doc's Khelwalaas,4,3,,,,,,,RSSSF,rsssf:trin99:86,,
-1999-0034,1999,Fase única,,10,1999-06-30,,Joe Public,Police FC,5,2,,,,,,,RSSSF,rsssf:trin99:87,,
-1999-0035,1999,Fase única,,10,1999-06-30,,W Connection,Futgof,0,0,,,,,,,RSSSF,rsssf:trin99:88,,
-1999-0036,1999,Fase única,,10,1999-06-30,,Defence Force,Point Fortin Civic,8,0,,,,,,,RSSSF,rsssf:trin99:89,,
-1999-0037,1999,Fase única,,11,1999-07-04,,Doc's Khelwalaas,W Connection,2,1,,,,,,,RSSSF,rsssf:trin99:92,,
-1999-0038,1999,Fase única,,11,1999-07-04,,Defence Force,Joe Public,2,1,,,,,,,RSSSF,rsssf:trin99:93,,
-1999-0039,1999,Fase única,,11,1999-07-04,,San Juan Jabloteh,Police FC,3,1,,,,,,,RSSSF,rsssf:trin99:94,,
-1999-0040,1999,Fase única,,11,1999-07-04,,Futgof,Point Fortin Civic,2,0,,,,,,,RSSSF,rsssf:trin99:95,,
-1999-0041,1999,Fase única,,12,1999-07-07,,Point Fortin Civic,San Juan Jabloteh,3,2,,,,,,,RSSSF,rsssf:trin99:98,,
+1999-0015,1999,Fase única,,4,,,San Juan Jabloteh,Point Fortin Civic,,,,,emp,,,,RSSSF,rsssf:trin99:52,,empate sem placar conhecido (a página diz só drw)
+1999-0016,1999,Fase única,,5,1999-04-25,,W Connection,Doc's Khelwalaas,2,1,,,,,,,RSSSF,rsssf:trin99:56,,
+1999-0017,1999,Fase única,,5,1999-04-25,,San Juan Jabloteh,Police FC,2,2,,,,,,,RSSSF,rsssf:trin99:57,,
+1999-0018,1999,Fase única,,5,1999-04-25,,Point Fortin Civic,Futgof,1,0,,,,,,,RSSSF,rsssf:trin99:58,,
+1999-0019,1999,Fase única,,5,1999-04-26,,Defence Force,Joe Public,1,0,,,,,,,RSSSF,rsssf:trin99:59,,
+1999-0020,1999,Fase única,,6,,,Joe Public,Point Fortin Civic,8,1,,,,,,,RSSSF,rsssf:trin99:62,,
+1999-0021,1999,Fase única,,6,,,W Connection,Defence Force,2,1,,,,,,,RSSSF,rsssf:trin99:63,,
+1999-0022,1999,Fase única,,6,,,Doc's Khelwalaas,Police FC,3,1,,,,,,,RSSSF,rsssf:trin99:64,,
+1999-0023,1999,Fase única,,6,1999-05-04,,San Juan Jabloteh,Futgof,2,0,,,,,,,RSSSF,rsssf:trin99:65,,
+1999-0024,1999,Fase única,,7,1999-05-04,,Defence Force,Doc's Khelwalaas,5,0,,,,,,,RSSSF,rsssf:trin99:68,,
+1999-0025,1999,Fase única,,7,,,San Juan Jabloteh,W Connection,2,0,,,,,,,RSSSF,rsssf:trin99:69,,
+1999-0026,1999,Fase única,,7,,,Point Fortin Civic,Police FC,3,1,,,,,,,RSSSF,rsssf:trin99:70,,1-3?
+1999-0027,1999,Fase única,,8,1999-05-16,,Doc's Khelwalaas,Joe Public,2,1,,,,,,,RSSSF,rsssf:trin99:74,,
+1999-0028,1999,Fase única,,8,1999-05-16,,San Juan Jabloteh,Defence Force,1,0,,,,,,,RSSSF,rsssf:trin99:75,,
+1999-0029,1999,Fase única,,8,1999-05-16,,Police FC,Futgof,3,1,,,,,,,RSSSF,rsssf:trin99:76,,
+1999-0030,1999,Fase única,,8,1999-05-17,,W Connection,Point Fortin Civic,2,0,,,,,,,RSSSF,rsssf:trin99:77,,
+1999-0031,1999,Fase única,,9,1999-05-27,,Joe Public,San Juan Jabloteh,4,0,,,,,,,RSSSF,rsssf:trin99:80,,
+1999-0032,1999,Fase única,,9,1999-05-27,,W Connection,Police FC,3,0,,,,,,,RSSSF,rsssf:trin99:81,,
+1999-0033,1999,Fase única,,9,1999-05-27,,Defence Force,Futgof,2,0,,,,,,,RSSSF,rsssf:trin99:82,,
+1999-0034,1999,Fase única,,10,,,San Juan Jabloteh,Doc's Khelwalaas,4,3,,,,,,,RSSSF,rsssf:trin99:86,,data entre 30/06/1999 e 01/07/1999 (a página dá só o intervalo)
+1999-0035,1999,Fase única,,10,,,Joe Public,Police FC,5,2,,,,,,,RSSSF,rsssf:trin99:87,,data entre 30/06/1999 e 01/07/1999 (a página dá só o intervalo)
+1999-0036,1999,Fase única,,10,,,W Connection,Futgof,0,0,,,,,,,RSSSF,rsssf:trin99:88,,data entre 30/06/1999 e 01/07/1999 (a página dá só o intervalo)
+1999-0037,1999,Fase única,,10,,,Defence Force,Point Fortin Civic,8,0,,,,,,,RSSSF,rsssf:trin99:89,,data entre 30/06/1999 e 01/07/1999 (a página dá só o intervalo)
+1999-0038,1999,Fase única,,11,1999-07-04,,Doc's Khelwalaas,W Connection,2,1,,,,,,,RSSSF,rsssf:trin99:92,,
+1999-0039,1999,Fase única,,11,1999-07-04,,Defence Force,Joe Public,2,1,,,,,,,RSSSF,rsssf:trin99:93,,
+1999-0040,1999,Fase única,,11,1999-07-04,,San Juan Jabloteh,Police FC,3,1,,,,,,,RSSSF,rsssf:trin99:94,,
+1999-0041,1999,Fase única,,11,1999-07-04,,Futgof,Point Fortin Civic,2,0,,,,,,,RSSSF,rsssf:trin99:95,,
+1999-0042,1999,Fase única,,12,1999-07-07,,Point Fortin Civic,San Juan Jabloteh,3,2,,,,,,,RSSSF,rsssf:trin99:98,,
 2002-0001,2002,Fase única,,1,2002-04-14,,San Juan Jabloteh,Caledonia AIA,1,0,,,,,,,RSSSF,rsssf:trin02:30,,
 2002-0002,2002,Fase única,,1,2002-04-14,,Starworld Strikers,W Connection,0,3,,,,,,,RSSSF,rsssf:trin02:31,,
 2002-0003,2002,Fase única,,1,2002-04-21,,North East Stars,Defence Force,2,4,,,,,,,RSSSF,rsssf:trin02:33,,
@@ -378,8 +379,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0134,2003,Fase única,,28,2003-11-30,,Arima Fire,Joe Public,2,1,,,,,,,RSSSF,rsssf:trin03:255,,
 2003-0135,2003,Fase única,,28,2003-11-30,,San Juan Jabloteh,North East Stars,1,1,,,,,,,RSSSF,rsssf:trin03:256,,
 2003-0136,2003,Fase única,,28,2003-11-30,,Defence Force,Caledonia AIA,1,0,,,,,,,RSSSF,rsssf:trin03:257,,
-2003-0137,2003,Fase única,,28,2003-11-30,,South West Institute of Football,Tobago United,,,,,abd,,,,RSSSF,rsssf:trin03:258,,abandonado ou suspenso; não vale na tabela; abandoned at 2-2
-2003-0138,2003,Fase única,,28,2003-12-01,,W Connection,Starworld Strikers,4,0,,,,,,,RSSSF,rsssf:trin03:260,,weather]
+2003-0137,2003,Fase única,,28,2003-11-30,,South West Institute of Football,Tobago United,,,,,abd,,,,RSSSF,rsssf:trin03:258,,abandonado ou suspenso; não vale na tabela; abandoned at 2-2 in 50' due to bad weather
+2003-0138,2003,Fase única,,28,2003-12-01,,W Connection,Starworld Strikers,4,0,,,,,,,RSSSF,rsssf:trin03:260,,
 2003-0139,2003,Fase única,,29,2003-12-07,,San Juan Jabloteh,Tobago United,9,0,,,,,,,RSSSF,rsssf:trin03:264,,
 2003-0140,2003,Fase única,,29,2003-12-07,,Starworld Strikers,Joe Public,1,1,,,,,,,RSSSF,rsssf:trin03:265,,
 2003-0141,2003,Fase única,,29,2003-12-07,,South West Institute of Football,North East Stars,0,4,,,,,,,RSSSF,rsssf:trin03:266,,
@@ -471,8 +472,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-0051,2004,Primeira fase,,13,2004-06-30,,Tobago United,North East Stars,1,13,,,,,,,RSSSF,rsssf:trin04:118,,
 2004-0052,2004,Primeira fase,,13,2004-06-30,,South West Drillers,Arima Fire,1,2,,,,,,,RSSSF,rsssf:trin04:119,,
 2004-0053,2004,Primeira fase,,14,2004-07-04,,North East Stars,Defence Force,5,2,,,,,,,RSSSF,rsssf:trin04:123,,
-2004-0054,2004,Primeira fase,,14,2004-07-04,,San Juan Jabloteh,W Connection,0,2,,,,,,,RSSSF,rsssf:trin04:124,Jul ?,
-2004-0055,2004,Primeira fase,,14,2004-07-04,,Tobago United,South West Drillers,1,4,,,,,,,RSSSF,rsssf:trin04:126,,
+2004-0054,2004,Primeira fase,,14,2004-07-04,,San Juan Jabloteh,W Connection,0,2,,,,,,,RSSSF,rsssf:trin04:124,,
+2004-0055,2004,Primeira fase,,14,,,Tobago United,South West Drillers,1,4,,,,,,,RSSSF,rsssf:trin04:126,,julho de 2004 (a página dá só o mês)
 2004-0056,2004,Primeira fase,,14,2004-07-19,,Arima Fire,Starworld Strikers,1,2,,,,,,,RSSSF,rsssf:trin04:128,,
 2004-0057,2004,Primeira fase,,16,2004-08-08,,North East Stars,Starworld Strikers,3,2,,,,,,,RSSSF,rsssf:trin04:132,,
 2004-0058,2004,Primeira fase,,16,2004-08-08,,W Connection,South West Drillers,2,0,,,,,,,RSSSF,rsssf:trin04:133,,
@@ -688,8 +689,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-0091,2006,Primeira fase,,19,2006-08-12,,Caledonia AIA,Defence Force,1,2,,,,,,,RSSSF,rsssf:trin06:182,,
 2006-0092,2006,Primeira fase,,19,2006-08-12,,Starworld Strikers,San Juan Jabloteh,0,1,,,,,,,RSSSF,rsssf:trin06:183,,
 2006-0093,2006,Primeira fase,,19,2006-08-12,,W Connection,United Petrotrin,7,0,,,,,,,RSSSF,rsssf:trin06:184,,
-2006-0094,2006,Primeira fase,,19,2006-08-12,,Tobago United,St. Ann's Rangers,0,3,,,awd,,,,RSSSF,rsssf:trin06:185,,"decidido fora de campo; awarded 0-3, Tobago U. failed to"
-2006-0095,2006,Primeira fase,,19,2006-08-13,,North East Stars,Joe Public,0,1,,,,,,,RSSSF,rsssf:trin06:187,,and were suspended]
+2006-0094,2006,Primeira fase,,19,2006-08-12,,Tobago United,St. Ann's Rangers,0,3,,,awd,,,,RSSSF,rsssf:trin06:185,,"decidido fora de campo; awarded 0-3, Tobago U. failed to pay a fee to the league in time and were suspended"
+2006-0095,2006,Primeira fase,,19,2006-08-13,,North East Stars,Joe Public,0,1,,,,,,,RSSSF,rsssf:trin06:187,,
 2006-0096,2006,Primeira fase,,20,2006-08-22,,San Juan Jabloteh,Tobago United,4,1,,,,,,,RSSSF,rsssf:trin06:190,,
 2006-0097,2006,Primeira fase,,20,2006-08-22,,Defence Force,North East Stars,3,2,,,,,,,RSSSF,rsssf:trin06:191,,
 2006-0098,2006,Primeira fase,,20,2006-08-22,,Joe Public,Caledonia AIA,1,0,,,,,,,RSSSF,rsssf:trin06:192,,
@@ -759,7 +760,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-0012,2007,Primeira fase,,3,2007-04-21,,W Connection,Joe Public,0,2,,,,,,,RSSSF,rsssf:trin07:64,,
 2007-0013,2007,Primeira fase,,3,2007-04-21,,Police FC,Defence Force,1,2,,,,,,,RSSSF,rsssf:trin07:66,,
 2007-0014,2007,Primeira fase,,3,2007-04-21,,San Juan Jabloteh,North East Stars,2,0,,,,,,,RSSSF,rsssf:trin07:68,,
-2007-0015,2007,Primeira fase,,3,2007-04-21,,Tobago United,United Petrotrin,,,,,n/p,,,,RSSSF,rsssf:trin07:70,,annulled due to technical error
+2007-0015,2007,Primeira fase,,3,2007-04-21,,Tobago United,United Petrotrin,,,,,n/p,,,,RSSSF,rsssf:trin07:70,,annulled due to technical error by referee; originally 0-0
 2007-0016,2007,Primeira fase,,3,2007-06-23,,Tobago United,United Petrotrin,2,0,,,,,,,RSSSF,rsssf:trin07:72,,replay
 2007-0017,2007,Primeira fase,,4,2007-04-24,,St. Ann's Rangers,San Juan Jabloteh,2,3,,,,,,,RSSSF,rsssf:trin07:76,,
 2007-0018,2007,Primeira fase,,4,2007-04-24,,United Petrotrin,Caledonia AIA,2,0,,,,,,,RSSSF,rsssf:trin07:79,,
@@ -1793,8 +1794,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-17-0085,2016/17,Fase única,,17,2017-01-29,,Caledonia AIA,Ma Pau,0,2,,,,,,,RSSSF,rsssf:trin2017:204,,
 2016-17-0086,2016/17,Fase única,,18,2017-02-03,,Club Sando,St. Ann's Rangers,3,3,,,,,,,RSSSF,rsssf:trin2017:208,,
 2016-17-0087,2016/17,Fase única,,18,2017-02-03,,Caledonia AIA,Police FC,1,1,,,,,,,RSSSF,rsssf:trin2017:209,,
-2016-17-0088,2016/17,Fase única,,18,2017-02-04,,Defence Force,Point Fortin Civic,6,0,,,,,,,RSSSF,rsssf:trin2017:211,,abandoned at 6-0 in 70' due to
-2016-17-0089,2016/17,Fase única,,18,2017-02-05,,Central FC,San Juan Jabloteh,1,0,,,,,,,RSSSF,rsssf:trin2017:213,,apparently stood]
+2016-17-0088,2016/17,Fase única,,18,2017-02-04,,Defence Force,Point Fortin Civic,6,0,,,,,,,RSSSF,rsssf:trin2017:211,,abandoned at 6-0 in 70' due to floodlight failure; result apparently stood
+2016-17-0089,2016/17,Fase única,,18,2017-02-05,,Central FC,San Juan Jabloteh,1,0,,,,,,,RSSSF,rsssf:trin2017:213,,
 2016-17-0090,2016/17,Fase única,,18,2017-02-05,,W Connection,Ma Pau,2,0,,,,,,,RSSSF,rsssf:trin2017:214,,
 2017-0001,2017,Fase única,,1,2017-06-09,,Club Sando,Caledonia AIA,1,2,,,,,,,RSSSF,rsssf:trin2017a:41,,
 2017-0002,2017,Fase única,,1,2017-06-09,,Central FC,San Juan Jabloteh,0,0,,,,,,,RSSSF,rsssf:trin2017a:42,,
@@ -2396,8 +2397,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2024-25-0082,2024/25,Fase única,,14,2025-04-05,,Defence Force,Eagles FC,10,0,,,,,,,RSSSF,rsssf:trin2025:195,,
 2024-25-0083,2024/25,Fase única,,14,2025-04-06,,Prison Service,1976 FC Phoenix,3,0,,,,,,,RSSSF,rsssf:trin2025:197,,
 2024-25-0084,2024/25,Fase única,,14,2025-04-06,,Miscellaneous Police,San Juan Jabloteh,1,4,,,,,,,RSSSF,rsssf:trin2025:198,,
-2024-25-0085,2024/25,Fase única,,15,2025-04-11,,Central FC,AC Port of Spain,3,0,,,awd,,,,RSSSF,rsssf:trin2025:202,,"decidido fora de campo; awarded 3-0, AC Port of Spain"
-2024-25-0086,2024/25,Fase única,,15,2025-04-11,,Defence Force,La Horquetta Rangers,2,2,,,,,,,RSSSF,rsssf:trin2025:203,,forfeited]
+2024-25-0085,2024/25,Fase única,,15,2025-04-11,,Central FC,AC Port of Spain,3,0,,,awd,,,,RSSSF,rsssf:trin2025:202,,"decidido fora de campo; awarded 3-0, AC Port of Spain forfeited"
+2024-25-0086,2024/25,Fase única,,15,2025-04-11,,Defence Force,La Horquetta Rangers,2,2,,,,,,,RSSSF,rsssf:trin2025:203,,
 2024-25-0087,2024/25,Fase única,,15,2025-04-12,,1976 FC Phoenix,Caledonia AIA,1,2,,,,,,,RSSSF,rsssf:trin2025:205,,
 2024-25-0088,2024/25,Fase única,,15,2025-04-12,,Prison Service,Miscellaneous Police,0,3,,,,,,,RSSSF,rsssf:trin2025:206,,
 2024-25-0089,2024/25,Fase única,,15,2025-04-13,,Eagles FC,Club Sando,0,2,,,,,,,RSSSF,rsssf:trin2025:208,,

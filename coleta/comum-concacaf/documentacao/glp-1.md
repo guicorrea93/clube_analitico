@@ -5,11 +5,11 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 ## 1. O que temos
 
 - **Edições:** 88, de 1937 a 2025/26; 62 sem jogos.
-- **Jogos:** 4012 (3999 com placar); **gols:** 9226; **gols com autor:** 0 (0%); **cartões:** 0.
-- **Clubes:** 58; **artilheiros:** 3 edições com artilheiro (18 linhas, com empates).
+- **Jogos:** 3991 (3975 com placar); **gols:** 9165; **gols com autor:** 0 (0%); **cartões:** 0.
+- **Clubes:** 58; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 87 edições; **tabelas publicadas guardadas para conferência:** 392 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 56be6d25.
-- **Observação da competição:** Campeonato de Guadalupe (Ligue Guadeloupéenne de Football) de 1937 a 2025/26: a Division d'Honneur e, de 2017/18 em diante, a Régional 1, uma edição por título da lista de campeões da RSSSF (86 títulos; 1945/46 e 1958/59 com o campeão desconhecido; 1938 não foi disputado). Até 1943 as ligas de Grande-Terre e de Basse-Terre e uma final; 1944/45 e 1945/46 em dois grupos e uma final; depois, liga única, com grupos e playoff de 2020/21 a 2022/23. Pontuação de 4 pontos por vitória, 2 por empate e 1 por derrota. 1996/97 foi a liga conjunta das Antilhas, com a Martinica: o campeão de Guadalupe é o Etoile, o clube de Guadalupe mais bem colocado (3º). Até 1998/99 quase só o campeão; de 1999/00 em diante os jogos das páginas da RSSSF (2019/20, 2020/21, 2024/25 e 2025/26 só com a tabela). A Ligue des Antilles, as copas e as divisões de baixo ficam de fora.
+- **No banco:** ainda não; **último commit do pacote:** 56be6d253.
+- **Observação da competição:** Campeonato de Guadalupe (Ligue Guadeloupéenne de Football) de 1937 a 2025/26: a Division d'Honneur e, de 2017/18 em diante, a Régional 1, uma edição por título da lista de campeões da RSSSF (86 títulos; 1945/46 e 1958/59 com o campeão desconhecido; 1938 não foi disputado). Até 1943 as ligas de Grande-Terre e de Basse-Terre e uma final; 1944/45 em dois grupos e uma final; de 1946/47 em diante, liga única, com grupos e playoff de 2020/21 a 2022/23. Pontuação de 4 pontos por vitória, 2 por empate e 1 por derrota de 1987/88 em diante (antes, as páginas só dão a de 1946/47, 2-1-0, e a de 1953/54, 3-2-1). 1996/97 foi a liga conjunta das Antilhas, com a Martinica: o campeão de Guadalupe é o Etoile, o clube de Guadalupe mais bem colocado (3º). Até 1998/99 quase só o campeão; de 1999/00 em diante os jogos das páginas da RSSSF (2019/20, 2020/21, 2024/25 e 2025/26 só com a tabela). A Ligue des Antilles, as copas e as divisões de baixo ficam de fora.
 
 ## 2. Edições, fontes e regras
 
@@ -23,7 +23,8 @@ campeão desconhecido (1945/46 e 1958/59), 88 edições:
 - 1937 a 1943: os campeonatos antes e logo depois da fusão das ligas de Grande-Terre (1931) e de Basse-Terre (1933) na
   Fédération Sportive de Guadeloupe (1939); 1939 foi uma final (Racing Club bt AS Redoutable); 1941 foi o primeiro
   campeonato da ilha inteira (nota [*4] da lista);
-- 1944/45 e 1945/46: dois grupos e uma final;
+- 1944/45: dois grupos e uma final ("Championship played by 12 teams (6 in 2 groups)"); 1945/46: só a lista (campeão
+  desconhecido, o CS Moulien em 4º);
 - 1946/47 a 2025/26: a liga única, Division d'Honneur e, de 2017/18 em diante, Régional 1 (4 pontos por vitória, 2 por
   empate e 1 por derrota nas páginas de 1987/88 em diante); 2020/21 a 2022/23 com grupos e playoff;
 - 1996/97: a liga conjunta das Antilhas (6 clubes de Guadalupe e 6 da Martinica, tablesm/martinguad97.html); a lista dá
@@ -40,12 +41,13 @@ campeão desconhecido (1945/46 e 1958/59), 88 edições:
 
 ## 3. Conferência
 
-Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
+Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da RSSSF (e a imprensa ou a Wikipédia onde a edição diz; a fonte de cada linha está na classificação) (VIN1-014, GRN1-022).
 
 - **Edições em que todas as tabelas fecham com os jogos:** 18.
 - **Edições com alguma tabela divergente** (2; motivo no relatório, na edição): 2003/04, 2006/07.
 - **Edições sem tabela para conferir** (68): 1937, 1939, 1940, 1941, 1942, 1943, 1944/45, 1945/46, 1946/47, 1947/48, 1948/49, 1949/50, 1950/51, 1951/52, 1952/53, 1953/54, 1954/55, 1955/56, 1956/57, 1957/58, 1958/59, 1959/60, 1960/61, 1961/62, 1962/63, 1963/64, 1964/65, 1965/66, 1966/67, 1967/68, 1968/69, 1969/70, 1970/71, 1971/72, 1972/73, 1973/74, 1974/75, 1975/76, 1976/77, 1977/78, 1978/79, 1979/80, 1980/81, 1981/82, 1982/83, 1983/84, 1984/85, 1985/86, 1986/87, 1987/88, 1988/89, 1989/90, 1990/91, 1991/92, 1992/93, 1993/94, 1994/95, 1995/96, 1996/97, 1997/98, 1998/99, 2000/01, 2002/03, 2019/20, 2020/21, 2021/22, 2024/25, 2025/26.
 - **Edições com menos jogos que o esperado:** nenhuma.
+- **Edições só com parte dos jogos** (a página não traz todos; 6): 1944/45, 1953/54, 1996/97, 2000/01, 2002/03, 2021/22.
 - **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): 2004/05 (183 de 182), 2007/08 (183 de 182), 2011/12 (183 de 182).
 
 ## 4. Cobertura de cada campo, por década
@@ -60,8 +62,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1970s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 10 | 0 | — | — | — | — | — | — | — | — |
-| 1990s | 10 | 237 | 44% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 10 | 1670 | 81% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 1990s | 10 | 213 | 49% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 10 | 1673 | 81% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2010s | 10 | 1639 | 99% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 6 | 448 | 100% | 0% | 98% | 0% | 0% | 0% | 0% | 0.0 |
 
@@ -76,7 +78,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1945/46 a 1952/53: 0 clubes
 - 1953/54: 8 clubes
 - 1954/55 a 1995/96: 0 clubes
-- 1996/97: 12 clubes
+- 1996/97: 6 clubes
 - 1997/98 a 1998/99: 0 clubes
 - 1999/00 a 2001/02: 12 clubes
 - 2002/03 a 2019/20: 14 clubes
@@ -106,13 +108,30 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Formato** (fases na ordem, do edicoes.csv):
 
-- 1937 a 1943: sem jogos (só a tabela final)
+- 1937: só o campeão
+- 1939: só o campeão e o vice
+- 1940: só o campeão
+- 1941: só o campeão e o vice
+- 1942 a 1943: só o campeão
 - 1944/45: jogos incompletos; mata-mata
-- 1945/46 a 1952/53: sem jogos (só a tabela final)
+- 1945/46 a 1951/52: só o campeão
+- 1952/53: só o campeão e o vice
 - 1953/54: jogos incompletos; pontos corridos
-- 1954/55 a 1995/96: sem jogos (só a tabela final)
+- 1954/55: só o campeão
+- 1955/56 a 1956/57: só o campeão e o vice
+- 1957/58 a 1965/66: só o campeão
+- 1966/67: só o campeão e o vice
+- 1967/68: só o campeão
+- 1968/69 a 1975/76: sem jogos (só a tabela final)
+- 1976/77: só o campeão
+- 1977/78 a 1979/80: sem jogos (só a tabela final)
+- 1980/81 a 1986/87: só o campeão
+- 1987/88 a 1988/89: sem jogos (só a tabela final)
+- 1989/90 a 1992/93: só o campeão
+- 1993/94: só o campeão e o vice
+- 1994/95 a 1995/96: só o campeão
 - 1996/97: jogos incompletos; pontos corridos
-- 1997/98 a 1998/99: sem jogos (só a tabela final)
+- 1997/98 a 1998/99: só o campeão
 - 1999/00: pontos corridos
 - 2000/01: jogos incompletos; pontos corridos
 - 2001/02: pontos corridos
@@ -143,7 +162,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1942: só o campeão (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada
 - 1943: só o campeão (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada
 - 1944/45: jogos incompletos: a página tem só a final entre os vencedores dos dois grupos (CS Moulien 6-3 Racing Club)
-- 1945/46: só o campeão (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada; campeão desconhecido (lista da RSSSF: "unknown")
+- 1945/46: campeão desconhecido (lista da RSSSF: "unknown [CS Moulien finished 4th]"); o CS Moulien foi o 4º (lista da RSSSF)
 - 1946/47: só o campeão: a página (guad47) tem só o 1º (CS Moulien, 14 jogos, 11 vitórias e 3 empates, 25 pontos) e o 5º (Juventus)
 - 1947/48: só o campeão (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada
 - 1948/49: só o campeão (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada
@@ -198,11 +217,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1997/98: só o campeão (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada
 - 1998/99: só o campeão (lista da RSSSF, guadchamp.html): a RSSSF não tem os jogos desta temporada
 - 2000/01: jogos incompletos: a página não tem parte dos jogos ("missing", "ppd" e "-")
-- 2002/03: jogos incompletos: a página não tem parte dos jogos (adiados e cancelados na greve dos funcionários municipais, "drw" e "bt"/"lt" sem placar)
+- 2002/03: jogos incompletos: a página não tem parte dos jogos (adiados e cancelados na greve dos funcionários municipais); os "drw" (empate) e os "bt"/"lt" (vitória) entram sem placar
 - 2019/20: só a tabela: a página da RSSSF não tem os jogos; jogos incompletos: a página tem só a tabela da parada ("Table at abandonment")
 - 2020/21: só a tabela: a página da RSSSF não tem os jogos; jogos incompletos: a página tem só as tabelas dos dois grupos e as do playoff do título e do rebaixamento, na parada
 - 2021/22: jogos incompletos: a página tem só as tabelas dos dois grupos e os jogos do playoff
-- 2024/25: só a tabela: a página da RSSSF não tem os jogos
+- 2024/25: só a tabela: a página da RSSSF não tem os jogos; o US Cambrefort foi excluído ("excluded"; a página não dá os números) e fica fora da classificação
 - 2025/26: só a tabela: a página da RSSSF não tem os jogos
 
 ## 6. Campeões, rebaixados e ajustes de pontos
@@ -326,7 +345,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2024/25 | CS Moulien | AS Gosier |
 | 2025/26 | Siroco | CS Moulien |
 
-**Rebaixados marcados na classificação:** 81 em 27 edições (só onde a tabela publicada marca a queda); quem mais caiu: Juventus (Guadalupe) (5), Red Star (Guadalupe) (5), Racing Club (Guadalupe) (5), CS Capesterrien (4), AS Gosier (4).
+**Rebaixados marcados na classificação:** 80 em 27 edições (só onde a tabela publicada marca a queda); quem mais caiu: Juventus (Guadalupe) (5), Red Star (Guadalupe) (5), Racing Club (Guadalupe) (5), CS Capesterrien (4), AS Gosier (4).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -389,7 +408,7 @@ Registradas em `coleta/glp-1/explicacoes.py`; cada uma também aparece no relat�
 - **2002/03 · guad03:223:** [descartado] linha repetida da rodada 18 ("Phare 2-1 Arsenal" duas vezes; a rodada tem os 14 clubes sem ela)
 - **2005/06 · guad06:244:** [vale o placar de campo, placar oficial 0-3] o 0-3 da página é o placar deduzido da tabela ("inferred; awarded?"); o jornal deu 1-0 para o Phare ("reported 1-0"): fica o 0-3, que a tabela conta
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 64)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 65)
 
 - **1937:** os campeonatos de 1937 a 1943 são de antes e de logo depois da fusão das ligas de Grande-Terre (1931) e de Basse-Terre (1933) na Fédération Sportive de Guadeloupe (1939); a RSSSF tem só o campeão; 1938 não foi disputado ("not played") e fica fora
 - **1939:** uma final: Racing Club bt AS Redoutable (a lista, sem o placar)
@@ -429,7 +448,8 @@ Registradas em `coleta/glp-1/explicacoes.py`; cada uma também aparece no relat�
 - **1993/94:** a nota [*3] da lista dá o vice, o Arsenal
 - **1995/96:** a nota [*1] da lista diz que, pela Coupe D.O.M., o campeão teria sido outro (o Red Star), mas que não se sabe se o torneio teve sempre os campeões: fica o campeão da lista
 - **1996/97:** a liga conjunta das Antilhas ("combined first level of Guadeloupe and Martinique"; tablesm/martinguad97): 6 clubes de Guadalupe e 6 da Martinica; o campeão foi o Club Franciscain (Martinica), e a lista dá como campeão de Guadalupe o Etoile, o clube de Guadalupe mais bem colocado (3º; nota [*2])
-- **1996/97:** a classificação são os 6 clubes de Guadalupe na ordem da tabela conjunta (a posição nela vai na observação); os 6 da Martinica (Club Franciscain, Aiglon du Lamentin, Rapid Club Lorrain, RC Rivière-Pilote, US Robert e CS Vauclinois) ficam só nos jogos, como adversários (país MTQ)
+- **1996/97:** a classificação são os 6 clubes de Guadalupe na ordem da tabela conjunta (a posição nela vai na observação); os 6 da Martinica (Club Franciscain, Aiglon du Lamentin, Rapid Club Lorrain, RC Rivière-Pilote, US Robert e CS Vauclinois) ficam só nos jogos, como adversários (país MTQ); o vice é o Red Star, 2º clube de Guadalupe (4º na tabela conjunta; D-218 b A)
+- **1996/97:** jogos: só os 83 com pelo menos um clube de Guadalupe (60 contra clubes da Martinica e 23 entre dois de Guadalupe); os 24 entre dois clubes da Martinica ficam só no campeonato da Martinica (mtq-1), que tem a liga inteira (D-218 a B)
 - **1996/97:** a página não tem as rodadas 1, 7 e 13, e seis jogos adiados ficam sem placar; a tabela só dá os pontos (o Club Franciscain com 72 em 22 jogos, o que só fecha com 4 por vitória); a 2ª divisão de Guadalupe (o grupo 1 da 2ª divisão das Antilhas, campeão o Phare) fica de fora
 - **1999/00:** o Racing Club e o Juventus terminaram empatados com 69 pontos, o Racing com saldo melhor; o campeão é o Juventus ("Champions: ASG Juventus", e a lista), e a página não diz o desempate
 - **1999/00:** dois jogos da rodada 6 não têm placar ("-") e a tabela também não os conta (21 jogos para o Phare, o CS Moulien, o Solidarité Scolaire e o US Baie-Mahault); a nota da página: a France Football dá uma tabela com um empate a menos para cada clube
@@ -466,8 +486,8 @@ Identidade dos clubes da 1ª divisão de Guadalupe: cada grafia -> nome de exibi
 Regras (docs/agentes-internacionais-COMECE-AQUI.md, seção 4), decididas em 23/12/2026 com a lista de campeões da RSSSF
 (tablesg/guadchamp.html, em data/coleta/glp-1/rsssf/: o nome e a cidade de cada campeão) e as tabelas das páginas de 1999/00
 em diante, que trazem a cidade ("Etoile (Morne-à-l'Eau)", "CSM (Moule)"):
-- CS Moulien (Le Moule) = CSM = CS Moule = Moule = Le Moule; é outro clube que o AS Le Moule (2024/25), o Dynamo (Le Moule)
-  e o AS Nénuphars (Le Moule);
+- CS Moulien (Le Moule) = CSM = CS Moule = Moule = Le Moule; é outro clube que o AS Le Moule (2024/25; "AS Moulienne" no
+  ogol, com os 26 jogos dele em 2024/25: revisão de 24/12, GLP1-006), o Dynamo (Le Moule) e o AS Nénuphars (Le Moule);
 - Juventus (Guadalupe) = ASG Juventus = Juventus de Sainte-Anne; é outro clube que o Juventa (Abymes) e o Intrépide
   (Sainte-Anne);
 - Etoile de Morne-à-l'Eau = Etoile = "Etoile Morne" e "Etoile Mome" (2000/01, erro de digitação); é outro que o Zénith e o
@@ -485,7 +505,8 @@ em diante, que trazem a cidade ("Etoile (Morne-à-l'Eau)", "CSM (Moule)"):
 - Olympic Marie-Galante (Olympic MG) e Olympic Morne-à-l'Eau (Olympic MAL, Olympique) são clubes diferentes;
 - Phare du Canal (Petit-Canal) = Phare = "Phare du Cana", "Phare de Canal"; Siroco (Abymes) = Sirocco = "Siroco (Gosier)"
   (2000/01, presumido o mesmo); AS Redoutable = Redoutable = Redoubtable; JS Vieux-Habitants = JSVH; USR (Sainte-Rose) = US
-  Ste.-Rose = US Rosienne (2000/01: "Union Sportive Rosienne", presumido o mesmo); US Ansoise (Anse-Bertrand; a lista
+  Ste.-Rose = US Rosienne (2000/01: "Union Sportive Rosienne", presumido o mesmo) = "USR Sainte-Rose" (ogol, 2017/18 a
+  2021/22; GLP1-006); US Ansoise (Anse-Bertrand; a lista
   escreve "Anse-Betrand") = Ansoise; AS Gosier = Gosier = "US Gosier" (2000/01, presumido o mesmo); AS Dragon (Guadalupe,
   Gosier) = Dragon; Evolucas (Lamentin; Petit-Bourg de 2009/10 em diante) = "Evoculas" (erro de digitação); Jeunesse
   Evolution (Abymes) = Evolution = Jeunesse (2002/03); AO Gourbeyrienne = Gourbeyrienne; USC Bananier = USCB; Stade
@@ -515,10 +536,20 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 
 ## 9. Pendências e próximos passos
 
-- 56 edições ficam só com o campeão (e o vice, quando a lista ou a página dá). 21 delas têm algumas posições que as páginas dão sem tabela: a página do Etoile de 1966/67 a 1980/81, os anos 1940 e 1950 e as notas da lista. 1945/46 e 1958/59 ficam com o campeão desconhecido. 6 edições têm só a tabela final: 1987/88 e 1988/89, só com jogos e pontos; 2019/20 e 2020/21, a tabela da parada; 2024/25 e 2025/26. Fonte que resolveria: a Ligue Guadeloupéenne de Football (liguefoot-guadeloupe.fff.fr) ou os jornais da época (France-Antilles).
-- Têm só parte dos jogos: 1944/45 (só a final), 1953/54 (só os jogos do Arsenal), 1996/97 (faltam as rodadas 1, 7 e 13 da liga conjunta), 2000/01, 2002/03 (greve; a tabela só tem o saldo de gols) e 2021/22 (só as tabelas dos grupos e o playoff). Não há autores dos gols, hora, estádio nem cartões. Os artilheiros vêm só das listas das páginas de 2002/03, 2003/04 e 2005/06.
-- Identidades presumidas ou separadas por falta de fonte (clubes_glp.py): US Rosienne = USR; US Gosier = AS Gosier; Siroco (Gosier, 2000/01) = Siroco (Abymes); Arsenal (Grand-Bois, 1999/00) = Arsenal (Petit-Bourg). O AJCS (Terre-de-Haut) fica separado do AJSS (Les Saintes), e o Sporting de 1987/88 do SC Baie-Mahault. Em 1996/97, os 6 clubes da Martinica entram com país MTQ e o nome da página. Os nomes entre glp-1 e mtq-1 ainda precisam ser acertados.
-- Ficam fora 1938 (não disputado), os campeões alternativos da Coupe D.O.M. (nota [*1]: Etoile em 1990 e 1992, Red Star em 1996), a Ligue des Antilles, as copas, as divisões de baixo e a 2ª divisão da liga conjunta de 1996/97. A ESPN não cobre a liga. O ogol tem a liga: 81 temporadas baixadas para os escudos (data/cache/ogol-glp-1/; o endereço /edicao/division-d-honneur-2026-27/223631 às vezes devolve a lista geral: conferir o título), 25 clubes com nome no ogol; sem clube o "AS Moulienne" e o "USR Sainte-Rose"; o CS Moulien tem 2 ids no ogol, 265390 e 265391.
+- 56 edições ficam só com o campeão (e o vice, quando a lista ou a página dá). 21 delas têm algumas posições que as páginas dão sem tabela: a página do Etoile de 1966/67 a 1980/81, os anos 1940 e 1950 e as notas da lista. 1945/46 e 1958/59 ficam com o campeão desconhecido. 6 edições têm só a tabela final: 1987/88 e 1988/89, só com jogos e pontos; 2019/20 e 2020/21, a tabela da parada; 2024/25 e 2025/26. Fonte que resolveria: a Ligue Guadeloupéenne de Football (liguefoot-guadeloupe.fff.fr) ou os jornais da época (France-Antilles). O ogol do cache tem 156 jogos de 2024/25 e 181 de 2025/26, sem ordem de importar.
+- Têm só parte dos jogos: 1944/45 (só a final), 1953/54 (só os jogos do Arsenal), 1996/97 (só os 83 jogos com clube de Guadalupe, D-218; faltam as rodadas 1, 7 e 13 da liga conjunta), 2000/01, 2002/03 (greve; a tabela só tem o saldo de gols; os 3 "drw" entram como empate sem placar conhecido) e 2021/22 (só as tabelas dos grupos e o playoff). Não há autores dos gols, hora, estádio nem cartões. Não há artilheiros: as listas das páginas de 2002/03, 2003/04 e 2005/06 são uma fonte só (D-75).
+- Identidades presumidas ou separadas por falta de fonte (clubes_glp.py): US Rosienne = USR; US Gosier = AS Gosier; Siroco (Gosier, 2000/01) = Siroco (Abymes); Arsenal (Grand-Bois, 1999/00) = Arsenal (Petit-Bourg). O AJCS (Terre-de-Haut) fica separado do AJSS (Les Saintes), e o Sporting de 1987/88 do SC Baie-Mahault. Em 1996/97, os 6 clubes da Martinica entram com país MTQ e o nome da página; os 12 clubes de 1996/97 têm o mesmo nome, país e cidade na glp-1 e na mtq-1, e os 83 jogos são iguais aos da mtq-1. O vice é o Red Star, "2º clube de Guadalupe; 4º na tabela conjunta das Antilhas" (D-218).
+- Ficam fora 1938 (não disputado), os campeões alternativos da Coupe D.O.M. (nota [*1]: Etoile em 1990 e 1992, Red Star em 1996), a Ligue des Antilles, as copas, as divisões de baixo e a 2ª divisão da liga conjunta de 1996/97. A ESPN não cobre a liga. O ogol tem a liga: 81 temporadas baixadas para os escudos (data/cache/ogol-glp-1/; o endereço /edicao/division-d-honneur-2026-27/223631 às vezes devolve a lista geral: conferir o título), 26 clubes com nome no ogol; o "USR Sainte-Rose" do ogol é o USR e o "AS Moulienne" é o AS Le Moule (outro clube que o CS Moulien), pelas regras de clubes_glp.py (GLP1-006); o CS Moulien tem 2 ids no ogol, 265390 e 265391.
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/glp-1.md`):
+
+- GLP1-001 (alta) B rebaixados (a mais) — 2012/13: RSSSF frant2013, Guadalupe: "3.Gauloise (Basse-Terre) 26 12 9 5 40-29 71" sem "Relegated"; caem só Stade Lamentinois, Evolucas e Phare. O "Relegated" lido é o de "13.Gauloise (Trinité) 26 4 6 16 29-53 44 Relegated", da P
+- GLP1-002 (media) D artilheiros (D-75) — 2002/03; 2003/04; 2005/06: D-75: artilheiro só com duas fontes que se conferem. A Wikipédia fr só tem páginas de temporada de 2008/09 em diante (e sem artilheiro); a en não tem; o ogol não tem esses anos. Nenhuma 2ª fonte achada | SUGESTÃO: tirar 
+- GLP1-003 (media) B 1996/97 (liga conjunta das Antilhas) — 1996/97: RSSSF guadchamp nota [*2]: "Etoile (Morne-á-l'Eau) finished highest (3rd) of the Guadeloupe clubs in the combined league with Martinique" (só o campeão; a lista não dá vice); martinguad97: a tabela conjunta "1.Club Franc
+- GLP1-004 (baixa) C observação (nota de várias linhas no jogo errado) — 2001/02; 2010/11: RSSSF guad02 (rodada 1 e rodada 22) e frant2011 (30/04/2011): a nota entre colchetes do jogo de cima continua na linha de baixo, recuada na coluna da direita ("Gosier awd Frégate [awarded 3-0; originally reported 0-0: / 
+- GLP1-005 (baixa) C datas (intervalo, decisão de 23/12) — 1999/00 a 2023/24 (cerca de 58 linhas de data): Decisão do Guilherme de 23/12 (docs/coleta/pedidos-concacaf.md, "Pendências da revisão", item 1): nas 41 ligas, o jogo fica sem data e com "data entre dd/mm/aaaa e dd/mm/aaaa (a página dá só o intervalo)" na observação. 
+- GLP1-006 (baixa) E nomes do ogol / clube excluído — 2015/16 a 2024/25: O ogol tem o "USR Sainte-Rose" nos calendários de 2017/18, 2018/19 e 2021/22 (o campeão de 2015/16 e 2016/17 na página do ogol) e o "AS Moulienne" com 26 jogos em 2024/25: são o USR (Sainte-Rose; Wikipédia fr "Unité sain
+- GLP1-007 (baixa) A textos da competição e das edições — 1945/46; 1987/88 em diante; 1996/97: RSSSF guad45: "Championship played by 12 teams (6 in 2 groups)" só em 1944/45; guad47: "first season played in single group (before there were separate leagues for Grande-Terre and Basse-Terre)"; não há página de 1945/46
 
 ## 10. Arquivos e comandos
 

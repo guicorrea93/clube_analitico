@@ -6,9 +6,9 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 
 - **Edições:** 9, de 1974 a 2016; 7 sem jogos.
 - **Jogos:** 3 (3 com placar); **gols:** 14; **gols com autor:** 0 (0%); **cartões:** 0.
-- **Clubes:** 7; **artilheiros:** 2 edições com artilheiro (2 linhas, com empates).
+- **Clubes:** 7; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 8 edições; **tabelas publicadas guardadas para conferência:** 9 linhas.
-- **No banco:** ainda não; **último commit do pacote:** d7f51b4d.
+- **No banco:** ainda não; **último commit do pacote:** d7f51b4da.
 - **Observação da competição:** 1ª divisão de Montserrat, uma edição por título conhecido da lista de campeões da RSSSF (8 títulos de 1974 a 2016), e 1996/97, abandonado depois da erupção do vulcão Soufrière Hills. Só 2000 e 2001 têm a tabela final; os outros anos quase só o campeão.
 
 ## 2. Edições, fontes e regras
@@ -31,12 +31,13 @@ Edições da 1ª divisão de Montserrat (msr-1), uma por título, como na lista 
 
 ## 3. Conferência
 
-Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
+Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da RSSSF (e a imprensa ou a Wikipédia onde a edição diz; a fonte de cada linha está na classificação) (VIN1-014, GRN1-022).
 
 - **Edições em que todas as tabelas fecham com os jogos:** 0.
 - **Edições com alguma tabela divergente** (0; motivo no relatório, na edição): nenhuma.
 - **Edições sem tabela para conferir** (9): 1974, 1975, 1995/96, 1996/97, 2000, 2001, 2002/03, 2004, 2016.
 - **Edições com menos jogos que o esperado:** nenhuma.
+- **Edições só com parte dos jogos** (a página não traz todos; 2): 1996/97, 2002/03.
 - **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): nenhuma.
 
 ## 4. Cobertura de cada campo, por década
@@ -73,11 +74,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Formato** (fases na ordem, do edicoes.csv):
 
-- 1974 a 1995/96: sem jogos (só a tabela final)
+- 1974 a 1995/96: só o campeão
 - 1996/97: jogos incompletos; pontos corridos
 - 2000 a 2001: sem jogos (só a tabela final)
 - 2002/03: jogos incompletos; pontos corridos
-- 2004 a 2016: sem jogos (só a tabela final)
+- 2004 a 2016: só o campeão
 
 **Fases e grupos de cada edição com mais de uma fase:**
 
@@ -170,6 +171,10 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - Só 8 títulos conhecidos (1974 a 2016) e 1996/97 abandonado; 2000 e 2001 com a tabela final, 2002/03 com um jogo e o topo da tabela, o resto só com o campeão. Fonte que resolveria: a MFA (Montserrat Football Association) ou o Montserrat Reporter da época.
 - Identidades como a RSSSF: o Police de 1974 separado do Royal Montserrat Police Force; Ideal SC = Ideal Boys = Ideal Printers.
 - A ESPN não cobre a liga; o ogol não tem a liga (sem escudos pelo ogol).
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/msr-1.md`):
+
+- MSR1-001 (baixa) D artilheiros — 2001; 2002/03: D-75: a Wikipédia en (Montserrat Championship, "Topscorers") dá os mesmos dois, mas cita montserrat00 e montserrat02 da RSSSF: é a mesma fonte | SUGESTÃO: tirar até haver 2ª fonte (ou nota "uma fonte"); fonte: https://en
 
 ## 10. Arquivos e comandos
 

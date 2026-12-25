@@ -6,9 +6,9 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 
 - **Edições:** 89, de 1965/66 a 2026 Clausura; 35 sem jogos.
 - **Jogos:** 5389 (5384 com placar); **gols:** 13983; **gols com autor:** 2585 (18%); **cartões:** 0.
-- **Clubes:** 54; **artilheiros:** 1 edições com artilheiro (1 linhas, com empates).
+- **Clubes:** 54; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 89 edições; **tabelas publicadas guardadas para conferência:** 992 linhas.
-- **No banco:** sim; **último commit do pacote:** 56be6d25.
+- **No banco:** sim; **último commit do pacote:** 56be6d253.
 - **Observação da competição:** Liga Nacional de Honduras de 1965/66 ao Clausura 2026, uma edição por título, como a lista de campeões da RSSSF: um campeão por temporada até 1996/97 (1972/73 abandonada, sem campeão), Apertura e Clausura de 1997/98 em diante (1999, torneio único; Clausura 2020 sem campeão). Até 1995/96 só as tabelas. A Liga Amateur de 1947-1964 fica fora (não é reconhecida pela liga).
 
 ## 2. Edições, fontes e regras
@@ -40,12 +40,13 @@ tabelas quando a página tem menos de 90% dos jogos.
 
 ## 3. Conferência
 
-Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
+Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da RSSSF (e a imprensa ou a Wikipédia onde a edição diz; a fonte de cada linha está na classificação) (VIN1-014, GRN1-022).
 
 - **Edições em que todas as tabelas fecham com os jogos:** 48.
 - **Edições com alguma tabela divergente** (4; motivo no relatório, na edição): 1997 Apertura, 2002 Clausura, 2002 Apertura, 2005 Apertura.
 - **Edições sem tabela para conferir** (37): 1965/66, 1966/67, 1967/68, 1968/69, 1969/70, 1970/71, 1971/72, 1972/73, 1973, 1974, 1975, 1976, 1977, 1978/79, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989/90, 1990/91, 1991/92, 1992/93, 1993/94, 1994/95, 1995/96, 1998 Clausura, 2010 Apertura, 2011 Clausura, 2011 Apertura, 2012 Clausura, 2020 Clausura.
 - **Edições com menos jogos que o esperado:** nenhuma.
+- **Edições só com parte dos jogos** (a página não traz todos; 0): nenhuma.
 - **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): 2002 Apertura (97 de 96), 2007 Clausura (97 de 94), 2009 Clausura (96 de 95).
 
 ## 4. Cobertura de cada campo, por década
@@ -57,7 +58,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 5 | 0 | — | — | — | — | — | — | — | — |
 | 1970s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 10 | 0 | — | — | — | — | — | — | — | — |
-| 1990s | 11 | 597 | 52% | 0% | 90% | 0% | 0% | 0% | 1% | 0.0 |
+| 1990s | 11 | 597 | 50% | 0% | 90% | 0% | 0% | 0% | 1% | 0.0 |
 | 2000s | 20 | 1918 | 99% | 31% | 92% | 25% | 1% | 0% | 28% | 0.0 |
 | 2010s | 20 | 1596 | 100% | 95% | 91% | 75% | 32% | 0% | 29% | 0.0 |
 | 2020s | 13 | 1278 | 100% | 99% | 92% | 99% | 99% | 0% | 0% | 0.0 |

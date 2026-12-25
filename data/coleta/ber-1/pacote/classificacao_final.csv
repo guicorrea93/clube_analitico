@@ -1,7 +1,7 @@
 temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pontos,ajuste_pontos,situacao,fonte,observacao
 1963/64,1,Young Men's Social Club,22,15,7,0,,,37,0,campeao,RSSSF (berm64),
 1963/64,2,PHC Zebras,22,11,6,5,,,28,0,vice,RSSSF (berm64),
-1963/64,3,West End Rovers,22,11,6,5,,,28,0,,RSSSF (berm64),
+1963/64,3,Somerset Trojans,22,11,6,5,,,28,0,,RSSSF (berm64),West End Rovers; fundiu-se com o Somerset Colts em 1964 (Somerset Cricket Club) (D-211)
 1963/64,4,Police RC,22,12,2,8,,,26,0,,RSSSF (berm64),
 1963/64,5,Dock Hill Rangers,22,10,5,7,,,25,0,,RSSSF (berm64),
 1963/64,6,BAA,22,10,4,8,,,24,0,,RSSSF (berm64),
@@ -22,7 +22,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1964/65,9,BAA,22,6,6,10,,,18,0,,RSSSF (berm65),
 1964/65,10,Wolves SC,22,5,8,9,,,18,0,,RSSSF (berm65),
 1964/65,11,Southampton Rangers,22,6,4,12,,,16,0,rebaixado,RSSSF (berm65),
-1964/65,12,Devonshire Recreation Club,22,3,4,15,,,10,0,rebaixado,RSSSF (berm65),
+1964/65,12,Devonshire Cougars,22,3,4,15,,,10,0,rebaixado,RSSSF (berm65),Devonshire Recreation Club (Devonshire Lions) nos anos 1960 (D-212)
 1965/66,1,Young Men's Social Club,21,16,3,2,,,35,0,campeao,RSSSF (berm66),
 1965/66,2,Casuals SC,22,15,1,6,,,31,0,vice,RSSSF (berm66),
 1965/66,3,Somerset Trojans,21,11,6,4,,,28,0,,RSSSF (berm66),
@@ -37,7 +37,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1965/66,12,Wolves SC,19,3,2,14,,,8,0,rebaixado,RSSSF (berm66),
 1966/67,1,Somerset Trojans,22,17,4,1,,,38,0,campeao,RSSSF (berm67),
 1966/67,2,PHC Zebras,21,15,1,5,,,31,0,vice,RSSSF (berm67),
-1966/67,3,Devonshire Colts,20,12,4,4,,,26,-2,,RSSSF (berm67),punição/bônus de pontos (tabela publicada)
+1966/67,3,Devonshire Colts,20,12,4,4,,,26,-2,,RSSSF (berm67),os números da página não fecham com os pontos (a página não fala em punição)
 1966/67,4,Young Men's Social Club,21,11,3,7,,,25,0,,RSSSF (berm67),
 1966/67,5,Wellington Rovers,20,12,1,7,,,25,0,,RSSSF (berm67),
 1966/67,6,North Village Community Club,18,10,1,7,,,21,0,,RSSSF (berm67),
@@ -45,19 +45,20 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1966/67,8,Police RC,22,9,2,11,,,20,0,,RSSSF (berm67),
 1966/67,9,Casuals SC,21,6,4,11,,,16,0,,RSSSF (berm67),
 1966/67,10,BAA,22,6,4,12,,,16,0,,RSSSF (berm67),
-1966/67,11,Pembroke Juniors,20,2,2,16,,,8,2,rebaixado,RSSSF (berm67),punição/bônus de pontos (tabela publicada)
+1966/67,11,Pembroke Juniors,20,2,2,16,,,8,2,rebaixado,RSSSF (berm67),os números da página não fecham com os pontos (a página não fala em punição)
 1966/67,12,Dock Hill Rangers,22,1,0,21,,,2,0,rebaixado,RSSSF (berm67),
 1967/68,1,Somerset Trojans,,,,,,,,,campeao,lista de campeões da RSSSF (bermchamp.html),
 1967/68,2,Devonshire Colts,,,,,,,,,vice,lista de campeões da RSSSF (bermchamp.html),
 1968/69,1,Somerset Trojans,,,,,,,,,campeao,lista de campeões da RSSSF (bermchamp.html),
 1968/69,2,Devonshire Colts,,,,,,,,,vice,lista de campeões da RSSSF (bermchamp.html),
 1969/70,1,Somerset Trojans,,,,,,,,,campeao,lista de campeões da RSSSF (bermchamp.html),
+1969/70,2,St. George's Colts,,,,,,,,,vice,lista de campeões da RSSSF (bermchamp.html),
 1970/71,1,PHC Zebras,14,7,5,2,28,16,19,0,campeao,RSSSF (berm71),
 1970/71,2,Somerset Trojans,14,9,1,4,31,21,19,0,vice,RSSSF (berm71),
 1970/71,3,Devonshire Colts,14,6,4,4,28,13,16,0,,RSSSF (berm71),
 1970/71,4,North Village Community Club,14,5,6,3,25,19,16,0,,RSSSF (berm71),
 1970/71,5,St. George's Colts,14,4,4,6,13,16,12,0,,RSSSF (berm71),
-1970/71,6,Young Men's Social Club,14,4,3,7,21,26,12,1,,RSSSF (berm71),punição/bônus de pontos (tabela publicada)
+1970/71,6,Young Men's Social Club,14,4,3,7,21,26,12,1,,RSSSF (berm71),os números da página não fecham com os pontos (a página não fala em punição)
 1970/71,7,Academicals,14,3,4,7,22,22,10,0,,RSSSF (berm71),
 1970/71,8,Warwick,14,2,4,8,19,36,8,0,,RSSSF (berm71),
 1971/72,1,Devonshire Colts,,,,,,,,,campeao,lista de campeões da RSSSF (bermchamp.html),
@@ -72,7 +73,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1972/73,8,St. George's Colts,18,4,5,9,14,34,13,0,,RSSSF (berm73),
 1972/73,9,Warwick,18,3,4,11,12,40,10,0,rebaixado,RSSSF (berm73),
 1972/73,10,Police RC,18,1,0,17,10,52,2,0,rebaixado,RSSSF (berm73),
-1973/74,1,North Village Community Club,17,11,4,2,34,14,25,-1,campeao,RSSSF (berm74),punição/bônus de pontos (tabela publicada)
+1973/74,1,North Village Community Club,17,11,4,2,34,14,25,-1,campeao,RSSSF (berm74),os números da página não fecham com os pontos (a página não fala em punição)
 1973/74,2,Devonshire Colts,17,9,5,3,32,18,23,0,vice,RSSSF (berm74),
 1973/74,3,Young Men's Social Club,18,10,3,5,38,28,23,0,,RSSSF (berm74),
 1973/74,4,Somerset Trojans,18,7,7,4,30,23,21,0,,RSSSF (berm74),
@@ -82,16 +83,16 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1973/74,8,Devonshire Cougars,18,6,3,9,26,35,15,0,,RSSSF (berm74),
 1973/74,9,Wellington Rovers,18,1,4,13,18,47,6,0,rebaixado,RSSSF (berm74),
 1973/74,10,St. George's Colts,18,0,4,14,10,39,4,0,rebaixado,RSSSF (berm74),
-1974/75,1,Hotels International,18,,,,,,24,,campeao,"RSSSF (berm75, tabela parcial)",
-1974/75,2,Somerset Trojans,18,,,,,,24,,vice,"RSSSF (berm75, tabela parcial)",
+1974/75,1,Hotels International,18,,,,39,25,24,,campeao,"RSSSF (berm75, tabela parcial)",
+1974/75,2,Somerset Trojans,18,,,,43,30,24,,vice,"RSSSF (berm75, tabela parcial)",
 1974/75,3,Devonshire Colts,18,,,,,,23,,,"RSSSF (berm75, tabela parcial)",
 1974/75,4,Warwick,18,,,,,,20,,,"RSSSF (berm75, tabela parcial)",
 1974/75,5,Southampton Rangers,18,,,,,,19,,,"RSSSF (berm75, tabela parcial)",
-1974/75,6,Young Men's Social Club,18,,,,,,19,,,"RSSSF (berm75, tabela parcial)",
-1974/75,7,PHC Zebras,18,,,,,,18,,,"RSSSF (berm75, tabela parcial)",
+1974/75,6,Young Men's Social Club,18,8,3,7,30,28,19,0,,"RSSSF (berm75, tabela parcial)",
+1974/75,7,PHC Zebras,18,5,8,5,32,22,18,0,,"RSSSF (berm75, tabela parcial)",
 1974/75,8,North Village Community Club,18,,,,,,17,,,"RSSSF (berm75, tabela parcial)",
 1974/75,9,Devonshire Cougars,18,,,,,,17,,rebaixado,"RSSSF (berm75, tabela parcial)",
-1974/75,10,BAA,18,,,,,,0,,rebaixado,"RSSSF (berm75, tabela parcial)",
+1974/75,10,BAA,18,0,0,18,11,67,0,0,rebaixado,"RSSSF (berm75, tabela parcial)",
 1975/76,1,North Village Community Club,,,,,,,,,campeao,lista de campeões da RSSSF (bermchamp.html),
 1975/76,2,Young Men's Social Club,,,,,,,,,vice,lista de campeões da RSSSF (bermchamp.html),
 1976/77,1,PHC Zebras,18,10,4,4,42,24,24,0,campeao,RSSSF (berm77),
@@ -107,7 +108,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1977/78,1,North Village Community Club,,,,,,,,,campeao,lista de campeões da RSSSF (bermchamp.html),
 1977/78,2,Somerset Trojans,,,,,,,,,vice,lista de campeões da RSSSF (bermchamp.html),
 1978/79,1,North Village Community Club,,,,,,,,,campeao,lista de campeões da RSSSF (bermchamp.html),
-1978/79,2,Devonshire Recreation Club,,,,,,,,,vice,lista de campeões da RSSSF (bermchamp.html),
+1978/79,2,Devonshire Cougars,,,,,,,,,vice,lista de campeões da RSSSF (bermchamp.html),Devonshire Recreation Club na lista da RSSSF (D-212)
 1979/80,1,Hotels International,,,,,,,,,campeao,lista de campeões da RSSSF (bermchamp.html),
 1979/80,2,Somerset Trojans,,,,,,,,,vice,lista de campeões da RSSSF (bermchamp.html),
 1980/81,1,Southampton Rangers,,,,,,,,,campeao,lista de campeões da RSSSF (bermchamp.html),
@@ -144,12 +145,12 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1995/96,2,North Village Community Club,18,12,6,0,37,12,42,0,vice,RSSSF (berm96),
 1995/96,3,St. George's Colts,18,8,2,8,26,30,26,0,,RSSSF (berm96),
 1995/96,4,Dandy Town Hornets,18,7,4,7,46,30,25,0,,RSSSF (berm96),
-1995/96,5,Boulevard Blazers,18,5,9,4,32,19,25,1,,RSSSF (berm96),punição/bônus de pontos (tabela publicada)
+1995/96,5,Boulevard Blazers,18,5,9,4,32,19,25,1,,RSSSF (berm96),os números da página não fecham com os pontos (a página não fala em punição)
 1995/96,6,PHC Zebras,18,7,3,8,26,28,24,0,,RSSSF (berm96),
 1995/96,7,Devonshire Colts,18,5,8,5,18,16,23,0,,RSSSF (berm96),
 1995/96,8,Southampton Rangers,18,7,1,10,20,26,22,0,,RSSSF (berm96),
-1995/96,9,Somerset Trojans,18,4,5,9,20,30,17,0,,RSSSF (berm96),
-1995/96,10,Somerset Eagles,18,1,0,17,13,85,3,0,,RSSSF (berm96),
+1995/96,9,Somerset Trojans,18,4,5,9,20,30,17,0,rebaixado,RSSSF (berm96),abaixo da linha de corte da tabela da RSSSF; não joga a 1996/97
+1995/96,10,Somerset Eagles,18,1,0,17,13,85,3,0,rebaixado,RSSSF (berm96),abaixo da linha de corte da tabela da RSSSF; não joga a 1996/97
 1996/97,1,Devonshire Colts,18,13,2,3,42,11,41,0,campeao,RSSSF (berm97),
 1996/97,2,Vasco da Gama (Bermudas),18,9,7,2,36,23,34,0,vice,RSSSF (berm97),
 1996/97,3,Dandy Town Hornets,18,9,4,5,34,21,31,0,,RSSSF (berm97),
@@ -162,6 +163,14 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1996/97,10,St. George's Colts,18,0,4,14,12,60,4,0,rebaixado,RSSSF (berm97),
 1997/98,1,Vasco da Gama (Bermudas),,,,,,,,,campeao,lista de campeões da RSSSF (bermchamp.html),
 1997/98,2,Dandy Town Hornets,,,,,,,,,vice,lista de campeões da RSSSF (bermchamp.html),
+1997/98,3,Boulevard Blazers,,,,,,,,,,"RSSSF (berm98, nota: ""league was won by Vasco Volcanoes ahead of Hornets and Blazers"")",
+1997/98,4,Devonshire Colts,,,,,,,,,,RSSSF (jogos da página),posição desconhecida; jogou a edição; a página só dá os três primeiros e os rebaixados (nota de berm98)
+1997/98,5,Devonshire Cougars,,,,,,,,,,RSSSF (jogos da página),posição desconhecida; jogou a edição; a página só dá os três primeiros e os rebaixados (nota de berm98)
+1997/98,6,North Village Community Club,,,,,,,,,,RSSSF (jogos da página),posição desconhecida; jogou a edição; a página só dá os três primeiros e os rebaixados (nota de berm98)
+1997/98,7,Somerset Trojans,,,,,,,,,,RSSSF (jogos da página),posição desconhecida; jogou a edição; a página só dá os três primeiros e os rebaixados (nota de berm98)
+1997/98,8,Southampton Rangers,,,,,,,,,,RSSSF (jogos da página),posição desconhecida; jogou a edição; a página só dá os três primeiros e os rebaixados (nota de berm98)
+1997/98,9,Hotels International,,,,,,,,,rebaixado,RSSSF (rebaixado fora da classificação parcial),posição desconhecida; a página dá como rebaixado
+1997/98,10,PHC Zebras,,,,,,,,,rebaixado,RSSSF (rebaixado fora da classificação parcial),posição desconhecida; a página dá como rebaixado
 1998/99,1,Vasco da Gama (Bermudas),17,12,5,0,39,8,41,0,campeao,RSSSF (berm99),
 1998/99,2,Dandy Town Hornets,17,9,6,2,30,15,33,0,vice,RSSSF (berm99),
 1998/99,3,North Village Community Club,17,10,2,5,30,17,32,0,,RSSSF (berm99),
@@ -169,9 +178,9 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1998/99,5,Southampton Rangers,17,6,4,7,26,18,22,0,,RSSSF (berm99),
 1998/99,6,Devonshire Colts,17,6,4,7,19,28,22,0,,RSSSF (berm99),
 1998/99,7,Boulevard Blazers,17,5,4,8,15,17,19,0,,RSSSF (berm99),
-1998/99,8,Devonshire Cougars,16,3,3,10,19,32,12,0,,RSSSF (berm99),
+1998/99,8,Devonshire Cougars,16,3,3,10,19,32,12,0,rebaixado,RSSSF (berm99),"rebaixado: jogou a 2ª divisão em 1999/00 (RSSSF berm00: ""1.Devonshire Cougars ... Promoted"" na First Division; bermlowchamp 1999/00)"
 1998/99,9,Somerset Trojans,17,5,4,8,16,29,12,-7,,RSSSF (berm99),punição/bônus de pontos (tabela publicada)
-1998/99,10,Hamilton Parish,16,1,3,12,10,32,6,0,,RSSSF (berm99),
+1998/99,10,Hamilton Parish,16,1,3,12,10,32,6,0,rebaixado,RSSSF (berm99),abaixo da linha de corte da tabela da RSSSF; não joga a 1999/00
 1999/00,1,PHC Zebras,18,12,3,3,35,19,39,0,campeao,RSSSF (berm00),
 1999/00,2,North Village Community Club,18,12,1,5,39,19,37,0,vice,RSSSF (berm00),
 1999/00,3,Dandy Town Hornets,18,10,2,6,39,28,32,0,,RSSSF (berm00),
@@ -179,7 +188,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1999/00,5,Wolves SC,18,8,4,6,38,29,28,0,,RSSSF (berm00),
 1999/00,6,Vasco da Gama (Bermudas),18,8,2,8,42,35,26,0,,RSSSF (berm00),
 1999/00,7,Somerset Trojans,18,7,4,7,26,25,25,0,,RSSSF (berm00),
-1999/00,8,Southampton Rangers,18,6,1,11,28,27,19,0,rebaixado,RSSSF (berm00),
+1999/00,8,Southampton Rangers,18,6,1,11,28,27,19,0,,RSSSF (berm00),"não rebaixado: ficou na 1ª divisão com a saída do Vasco (RSSSF berm00: ""Vasco later pulled out for 2000/01, giving Southampton Rangers a place in the league""; berm01) (BER1-004)"
 1999/00,9,Boulevard Blazers,18,5,4,9,15,36,19,0,rebaixado,RSSSF (berm00),
 1999/00,10,St. David's,18,1,1,16,14,62,4,0,rebaixado,RSSSF (berm00),
 2000/01,1,Dandy Town Hornets,14,8,5,1,34,14,29,0,campeao,RSSSF (berm01),
@@ -235,11 +244,11 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2006/07,3,Boulevard Blazers,14,7,4,3,31,18,25,0,,RSSSF (berm07),
 2006/07,4,Dandy Town Hornets,14,5,6,3,35,16,21,0,,RSSSF (berm07),
 2006/07,5,Somerset Trojans,14,5,4,5,19,23,19,0,,RSSSF (berm07),
-2006/07,6,PHC Zebras,14,4,4,6,21,25,16,0,rebaixado,RSSSF (berm07),
+2006/07,6,PHC Zebras,14,4,4,6,21,25,16,0,,RSSSF (berm07),
 2006/07,7,Paget Lions,14,2,2,10,15,66,8,0,rebaixado,RSSSF (berm07),
 2006/07,8,St. David's,14,1,3,10,18,35,6,0,rebaixado,RSSSF (berm07),
-2007/08,1,PHC Zebras,14,10,2,2,30,12,30,-2,campeao,RSSSF (berm08),punição/bônus de pontos (tabela publicada)
-2007/08,2,North Village Community Club,14,7,6,1,35,18,29,2,vice,RSSSF (berm08),punição/bônus de pontos (tabela publicada)
+2007/08,1,PHC Zebras,14,9,3,2,30,12,30,0,campeao,RSSSF (berm08),"a tabela da página dá 10-2-2, que não fecha com os 30 pontos; V-E-D dos 14 jogos da página (9-3-2)"
+2007/08,2,North Village Community Club,14,8,5,1,35,18,29,0,vice,RSSSF (berm08),"a tabela da página dá 7-6-1, que não fecha com os 29 pontos; V-E-D dos 14 jogos da página (8-5-1)"
 2007/08,3,Devonshire Cougars,14,6,6,2,32,11,24,0,,RSSSF (berm08),
 2007/08,4,Boulevard Blazers,14,4,4,6,20,21,16,0,,RSSSF (berm08),
 2007/08,5,Dandy Town Hornets,14,4,3,7,18,23,15,0,,RSSSF (berm08),
@@ -364,17 +373,17 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2019/20,8,X'roads Warriors,18,5,5,8,38,38,20,0,,RSSSF (berm2020),
 2019/20,9,Somerset Eagles,18,4,7,7,25,33,19,0,,RSSSF (berm2020),
 2019/20,10,Boulevard Blazers,18,1,3,14,10,56,6,0,rebaixado,RSSSF (berm2020),
-2020/21,1,Robin Hood FC,8,7,1,0,26,5,22,0,,"calculada (fase alcançada, pontos, saldo, gols pró)",
-2020/21,2,Devonshire Cougars,9,5,2,2,17,7,17,0,,"calculada (fase alcançada, pontos, saldo, gols pró)",
-2020/21,3,PHC Zebras,9,5,2,2,17,14,17,0,,"calculada (fase alcançada, pontos, saldo, gols pró)",
-2020/21,4,Dandy Town Hornets,7,4,2,1,15,9,14,0,,"calculada (fase alcançada, pontos, saldo, gols pró)",
-2020/21,5,Somerset Trojans,8,4,2,2,8,8,14,0,,"calculada (fase alcançada, pontos, saldo, gols pró)",
-2020/21,6,North Village Community Club,8,3,2,3,10,12,11,0,,"calculada (fase alcançada, pontos, saldo, gols pró)",
-2020/21,7,Devonshire Colts,8,2,2,4,15,13,8,0,,"calculada (fase alcançada, pontos, saldo, gols pró)",
-2020/21,8,Southampton Rangers,8,2,2,4,8,12,8,0,,"calculada (fase alcançada, pontos, saldo, gols pró)",
-2020/21,9,X'roads Warriors,8,1,2,5,7,17,5,0,,"calculada (fase alcançada, pontos, saldo, gols pró)",
-2020/21,10,St. George's Colts,8,1,1,6,5,13,4,0,,"calculada (fase alcançada, pontos, saldo, gols pró)",
-2020/21,11,Somerset Eagles,7,1,0,6,6,24,3,0,,"calculada (fase alcançada, pontos, saldo, gols pró)",
+2020/21,1,Robin Hood FC,8,7,1,0,26,5,22,0,,RSSSF (berm2021),
+2020/21,2,Devonshire Cougars,9,5,2,2,17,7,17,0,,RSSSF (berm2021),
+2020/21,3,PHC Zebras,9,5,2,2,17,14,17,0,,RSSSF (berm2021),
+2020/21,4,Dandy Town Hornets,7,4,2,1,15,9,14,0,,RSSSF (berm2021),
+2020/21,5,Somerset Trojans,8,4,2,2,8,8,14,0,,RSSSF (berm2021),
+2020/21,6,North Village Community Club,8,3,2,3,10,12,11,0,,RSSSF (berm2021),
+2020/21,7,Devonshire Colts,8,2,2,4,15,13,8,0,,RSSSF (berm2021),
+2020/21,8,Southampton Rangers,8,2,2,4,8,12,8,0,,RSSSF (berm2021),
+2020/21,9,X'roads Warriors,8,1,2,5,7,17,5,0,,RSSSF (berm2021),
+2020/21,10,St. George's Colts,8,1,1,6,5,13,4,0,,RSSSF (berm2021),
+2020/21,11,Somerset Eagles,7,1,0,6,6,24,3,0,,RSSSF (berm2021),
 2021/22,1,Dandy Town Hornets,20,18,1,1,59,15,55,0,campeao,RSSSF (berm2022),
 2021/22,2,PHC Zebras,20,15,3,2,83,23,48,0,vice,RSSSF (berm2022),
 2021/22,3,Devonshire Cougars,20,11,5,4,40,18,38,0,,RSSSF (berm2022),

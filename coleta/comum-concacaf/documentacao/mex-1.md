@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 ## 1. O que temos
 
 - **Edições:** 158, de 1902/03 a 2026 Clausura; 2 sem jogos.
-- **Jogos:** 26598 (26535 com placar); **gols:** 76525; **gols com autor:** 72145 (94%); **cartões:** 42825.
-- **Clubes:** 92; **artilheiros:** 152 edições com artilheiro (185 linhas, com empates).
+- **Jogos:** 26598 (26529 com placar); **gols:** 76512; **gols com autor:** 72145 (94%); **cartões:** 42825.
+- **Clubes:** 92; **artilheiros:** 150 edições com artilheiro (183 linhas, com empates).
 - **Classificação final:** 158 edições; **tabelas publicadas guardadas para conferência:** 2586 linhas.
-- **No banco:** sim; **último commit do pacote:** 56be6d25.
+- **No banco:** sim; **último commit do pacote:** 56be6d253.
 - **Observação da competição:** 1ª divisão mexicana de 1902/03 ao Clausura 2026, uma edição por título: era amadora (Primera Fuerza e Liga Mayor do Distrito Federal, 1902/03-1942/43; 1920/21 e 1921/22 com duas ligas), profissional (1943/44-1995/96, com os torneios curtos México 70, Prode 85 e México 86), Invierno e Verano (1996-2002) e Apertura e Clausura (2002 em diante). O Clausura 2020 (pandemia) e a temporada 1930/31 (cancelada) não têm campeão.
 
 ## 2. Edições, fontes e regras
@@ -50,12 +50,13 @@ Fontes dos jogos por edição:
 
 ## 3. Conferência
 
-Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
+Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da RSSSF (e a imprensa ou a Wikipédia onde a edição diz; a fonte de cada linha está na classificação) (VIN1-014, GRN1-022).
 
 - **Edições em que todas as tabelas fecham com os jogos:** 119.
 - **Edições com alguma tabela divergente** (30; motivo no relatório, na edição): 1904/05, 1905/06, 1913/14, 1918/19, 1925/26, 1927/28, 1933/34, 1936/37, 1940/41, 1945/46, 1955/56, 1956/57, 1960/61, 1965/66, 1969/70, 1973/74, 1975/76, 1978/79, 1986/87, 1988/89, 1989/90, 1990/91, 1992/93, 1993/94, 1995/96, 1996 Invierno, 2000 Verano, 2000 Invierno, 2001 Verano, 2003 Apertura.
 - **Edições sem tabela para conferir** (9): 1911/12, 1915/16, 1916/17, 1920/21 Liga Mexicana, 1920/21 Liga Nacional, 1921/22 Liga Mexicana, 1921/22 Liga Nacional, 1924/25, 1985 Prode 85.
 - **Edições com menos jogos que o esperado:** 1904/05 (19 de 20), 1927/28 (55 de 56), 1933/34 (32 de 33), 1995/96 (323 de 324).
+- **Edições só com parte dos jogos** (a página não traz todos; 6): 1915/16, 1920/21 Liga Mexicana, 1920/21 Liga Nacional, 1921/22 Liga Mexicana, 1921/22 Liga Nacional, 1924/25.
 - **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): 1925/26 (47 de 46), 1928/29 (37 de 36), 1929/30 (57 de 56).
 
 ## 4. Cobertura de cada campo, por década
@@ -65,7 +66,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1900s | 8 | 115 | 100% | 0% | 57% | 0% | 0% | 0% | 26% | 0.0 |
-| 1910s | 10 | 190 | 100% | 0% | 83% | 0% | 0% | 0% | 45% | 0.0 |
+| 1910s | 10 | 190 | 100% | 0% | 83% | 0% | 0% | 0% | 46% | 0.0 |
 | 1920s | 12 | 450 | 100% | 0% | 100% | 0% | 0% | 0% | 28% | 0.0 |
 | 1930s | 10 | 342 | 100% | 0% | 99% | 0% | 0% | 0% | 42% | 0.0 |
 | 1940s | 10 | 1470 | 100% | 0% | 100% | 0% | 0% | 0% | 95% | 0.0 |
@@ -615,8 +616,14 @@ Registradas em `coleta/mex-1/explicacoes.py`; cada uma também aparece no relat�
 - **mex02 · 145:** «U.N.A.M:» → «U.N.A.M»: dois-pontos depois do nome do mandante (U.N.A.M. 5-0 Celaya)
 - **mex81 · 1152:** «U.A.G   .» → «U.A.G.»: ponto solto depois do nome do mandante (U.A.G. 0-0 Cruz Azul, grupo semifinal)
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 2)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 8)
 
+- **1919/20 · mex20:22:** [anulado] 1ª rodada anulada (mex20 l.17: «Round 1 (annulled)»; o España de Veracruz desistiu): fora da soma (RC5-158)
+- **1919/20 · mex20:26:** [anulado] o Tigres foi excluído depois de não comparecer aos três últimos jogos e todos os jogos dele foram anulados (mex20 l.76: «Tigres ejected ...; all its matches were annulled»): fora da soma; a tabela final da página tem 5 jogos por clube (RC5-158)
+- **1919/20 · mex20:41:** [anulado] o Tigres foi excluído depois de não comparecer aos três últimos jogos e todos os jogos dele foram anulados (mex20 l.76: «Tigres ejected ...; all its matches were annulled»): fora da soma; a tabela final da página tem 5 jogos por clube (RC5-158)
+- **1919/20 · mex20:59:** [anulado, placar oficial None-None] W.O. dado ao adversário do Tigres e depois anulado ("awarded match ... 1-0; afterwards annulled"; mex20 l.76: todos os jogos do Tigres foram anulados): fora da soma, sem o placar dado (RC5-158)
+- **1919/20 · mex20:68:** [anulado, placar oficial None-None] W.O. dado ao adversário do Tigres e depois anulado ("awarded match ... 1-0; afterwards annulled"; mex20 l.76: todos os jogos do Tigres foram anulados): fora da soma, sem o placar dado (RC5-158)
+- **1919/20 · mex20:77:** [anulado, placar oficial None-None] W.O. dado ao adversário do Tigres e depois anulado ("awarded match ... 1-0; afterwards annulled"; mex20 l.76: todos os jogos do Tigres foram anulados): fora da soma, sem o placar dado (RC5-158)
 - **2006 Apertura · mex07:336:** [descartado] Necaxa x Morelia suspenso aos 40' (1-1) e completado depois (os 50' restantes): fica só a linha da continuação, com o placar final
 - **2017 Apertura · mex2018:289:** [descartado] Monterrey x Santos suspenso aos 12' (0-0, tempestade) e completado em 9/11 (os 79' restantes): fica só a linha da continuação, com o placar final (1-1)
 
@@ -624,8 +631,9 @@ Registradas em `coleta/mex-1/explicacoes.py`; cada uma também aparece no relat�
 
 - **1940/41 · mex41:283:** tabela de campo, de antes da decisão de 5/2/1941 que deu ao Selección Jalisco, ao Atlante e ao América os jogos contra o Asturias (jogador irregular); vale a tabela oficial logo abaixo
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 1)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 2)
 
+- **1919/20:** a 1ª rodada (Club México 1-3 España de Veracruz) e os jogos do Tigres, excluído (os três W.O. dados aos adversários também), foram anulados e ficam fora da soma: a classificação fecha com a tabela final da página (5 jogos por clube); Tigres e España de Veracruz no fim, sem números (RC5-158)
 - **1902/03:** divergência com a Wikipédia es (notas do The Mexican Herald): ela põe Reforma 5-0 México CC (a RSSSF: México CC 0-5 Reforma, no campo do México Cricket Club), Pachuca 0-1 Orizaba em 01/01/1903 (a RSSSF: Orizaba 1-0 Pachuca, no Campo Santa Gertrudis de Orizaba; a nota do jornal citada é a lista de jogos marcados) e British x Pachuca em 08/12/1902 (a RSSSF: 07/12). Fica a RSSSF.
 
 ### Identidade dos clubes
@@ -677,10 +685,11 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - 1995/96: falta o Guadalajara x Pumas do 1º turno (não está na página); pela tabela, o Guadalajara venceu por 3-0.
 - Estádio só de 2002 em diante (ESPN) e nos jogos com "at X": as linhas de estádio das páginas da RSSSF ("Estadio Jalisco, Guadalajara", acima do jogo) ainda não são lidas.
 - Divergências de um gol ou de um resultado entre a página e a tabela dela em cerca de 30 edições: ficam como erro da página (o relatório diz qual clube e qual tabela).
+- 1919/20: a 1ª rodada e todos os jogos do Tigres (excluído) ficam como anulados (RC5-158); a classificação é a da tabela final (5 jogos por clube), com Tigres e España de Veracruz no fim, sem números (FIM_SEM_NUMEROS).
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/mex-1.md`):
 
-- RC5-112 (baixa) B rebaixados (caiu em campo e ficou pela franquia) — 1987/88; 2013 Clausura: mex88 l.2200-2206: 'Relegated from first level: U.A.Tamaulipas' e 'NB: U.A. Tamaulipas had been relegated, however bought the franchise of Deportivo Neza and remains at first level'; mex2013 l.1060 'Querétaro 1.0196 Rele
+- RC5-158 (media) B classificação conta jogos anulados — 1919/20: RSSSF mex20 l.20 'Round 1 (annulled)', l.79 'NB: Tigres ejected after didn't show up for its last three matches; all its matches were annulled', l.131-141 'Final table: 1.Pachuca 5 3 2 0 7 2 8 / 2.Germania 5 2 3 0 8 4 7 
 
 ## 10. Arquivos e comandos
 

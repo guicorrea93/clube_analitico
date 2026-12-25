@@ -265,6 +265,9 @@ _POR["1930/31"].trechos, _POR["1930/31"].obs = [], ("só o campeão (lista da RS
 _POR["1989"].trechos, _POR["1989"].incompleta = [], ""
 _POR["1989"].obs = ("só o campeão (lista da RSSSF): a página da temporada (aruba89) não tem resultados; o título foi dado ao "
                     "Estrella pela A.V.B. em novembro de 1989, sem a fase semifinal (Dakota, La Fama e RCA não jogaram)")
+# 2000: a final (Nacional x Dakota, 3 jogos) foi em março de 2001 ("First Leg [Mar 6, 2001] ... Deportivo Nacional champions
+# 2000 (2000/01)"): a edição acaba em 2001; o rótulo "2000" fica, como a lista (ARU1-005)
+_POR["2000"].ano_fim = 2001
 _POR["2019/20"].sem_campeao = ("campeonato abandonado (pandemia de covid-19; lista da RSSSF: \"abandoned\"), sem título; a "
                                "classificação é a tabela da página no momento da parada")
 

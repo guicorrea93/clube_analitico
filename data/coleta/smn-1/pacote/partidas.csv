@@ -51,15 +51,16 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-11-0024,2010/11,Fase única,,8,,,United Stars,Orléans Attackers,0,3,,,,,,,RSSSF,rsssf:frant2011:1439,,
 2010-11-0025,2010/11,Fase única,,9,2011-04-08,,Saint-Louis Stars,FC Concordia,,,,,wo,,,,RSSSF,rsssf:frant2011:1444,,vitória do FC Concordia sem placar conhecido (a página diz só quem venceu)
 2010-11-0026,2010/11,Fase única,,9,2011-04-09,,Juventus de Saint-Martin,United Stars,,,,,wo,,,,RSSSF,rsssf:frant2011:1446,,vitória do Juventus de Saint-Martin sem placar conhecido (a página diz só quem venceu)
-2010-11-0027,2010/11,Fase única,,10,2011-04-15,,Orléans Attackers,FC Concordia,4,1,,,,,,,RSSSF,rsssf:frant2011:1453,,
-2010-11-0028,2010/11,Fase única,,10,2011-04-17,,United Stars,Junior Stars,0,1,,,,,,,RSSSF,rsssf:frant2011:1455,,
-2010-11-0029,2010/11,Fase única,,10,2011-04-29,,Saint-Louis Stars,FC Marigot,,,,,wo,,,,RSSSF,rsssf:frant2011:1457,,vitória do FC Marigot sem placar conhecido (a página diz só quem venceu)
-2010-11-0030,2010/11,Fase única,,11,2011-04-26,,Juventus de Saint-Martin,FC Marigot,,,,,wo,,,,RSSSF,rsssf:frant2011:1462,,vitória do FC Marigot sem placar conhecido (a página diz só quem venceu)
-2010-11-0031,2010/11,Fase única,,11,2011-04-27,,FC Concordia,Junior Stars,,,,,wo,,,,RSSSF,rsssf:frant2011:1464,,vitória do Junior Stars sem placar conhecido (a página diz só quem venceu)
-2010-11-0032,2010/11,Fase única,,11,,,Orléans Attackers,Saint-Louis Stars,,,,,wo,,,,RSSSF,rsssf:frant2011:1466,,W.O.: vitória do Orléans Attackers (a tabela conta a vitória sem gols)
-2010-11-0033,2010/11,Fase única,,12,,,Junior Stars,Saint-Louis Stars,4,0,,,,,,,RSSSF,rsssf:frant2011:1471,,
-2010-11-0034,2010/11,Fase única,,12,,,Juventus de Saint-Martin,FC Concordia,0,0,,,,,,,RSSSF,rsssf:frant2011:1472,,
-2010-11-0035,2010/11,Fase única,,14,,,Junior Stars,Orléans Attackers,0,0,,,,,,,RSSSF,rsssf:frant2011:1487,,
+2010-11-0027,2010/11,Fase única,,9,2011-04-10,,Orléans Attackers,FC Marigot,,,,,emp,,,,RSSSF,rsssf:frant2011:1448,,empate sem placar conhecido (a página diz só drw)
+2010-11-0028,2010/11,Fase única,,10,2011-04-15,,Orléans Attackers,FC Concordia,4,1,,,,,,,RSSSF,rsssf:frant2011:1453,,
+2010-11-0029,2010/11,Fase única,,10,2011-04-17,,United Stars,Junior Stars,0,1,,,,,,,RSSSF,rsssf:frant2011:1455,,
+2010-11-0030,2010/11,Fase única,,10,2011-04-29,,Saint-Louis Stars,FC Marigot,,,,,wo,,,,RSSSF,rsssf:frant2011:1457,,vitória do FC Marigot sem placar conhecido (a página diz só quem venceu)
+2010-11-0031,2010/11,Fase única,,11,2011-04-26,,Juventus de Saint-Martin,FC Marigot,,,,,wo,,,,RSSSF,rsssf:frant2011:1462,,vitória do FC Marigot sem placar conhecido (a página diz só quem venceu)
+2010-11-0032,2010/11,Fase única,,11,2011-04-27,,FC Concordia,Junior Stars,,,,,wo,,,,RSSSF,rsssf:frant2011:1464,,vitória do Junior Stars sem placar conhecido (a página diz só quem venceu)
+2010-11-0033,2010/11,Fase única,,11,,,Orléans Attackers,Saint-Louis Stars,,,,,wo,,,,RSSSF,rsssf:frant2011:1466,,W.O.: vitória do Orléans Attackers (a tabela conta a vitória sem gols)
+2010-11-0034,2010/11,Fase única,,12,,,Junior Stars,Saint-Louis Stars,4,0,,,,,,,RSSSF,rsssf:frant2011:1471,,
+2010-11-0035,2010/11,Fase única,,12,,,Juventus de Saint-Martin,FC Concordia,0,0,,,,,,,RSSSF,rsssf:frant2011:1472,,
+2010-11-0036,2010/11,Fase única,,14,,,Junior Stars,Orléans Attackers,0,0,,,,,,,RSSSF,rsssf:frant2011:1487,,
 2011-12-0001,2011/12,Fase única,,1,2011-11-05,,Juventus de Saint-Martin,FC Marigot,1,0,,,,,,,RSSSF,rsssf:frant2012:1380,,
 2011-12-0002,2011/12,Fase única,,1,2011-11-05,,FC Concordia,Junior Stars,1,0,,,,,,,RSSSF,rsssf:frant2012:1381,,
 2011-12-0003,2011/12,Fase única,,1,2011-11-05,,Orléans Attackers,Saint-Louis Stars,3,0,,,,,,,RSSSF,rsssf:frant2012:1382,,
@@ -75,24 +76,25 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2011-12-0013,2011/12,Fase única,,5,2011-12-10,,FC Concordia,Saint-Louis Stars,4,1,,,,,,,RSSSF,rsssf:frant2012:1414,,
 2011-12-0014,2011/12,Fase única,,5,,,Orléans Attackers,FC Marigot,,,,,wo,,,,RSSSF,rsssf:frant2012:1416,,vitória do Orléans Attackers sem placar conhecido (a página diz só quem venceu)
 2011-12-0015,2011/12,Fase única,,5,,,United Stars,Juventus de Saint-Martin,,,,,wo,,,,RSSSF,rsssf:frant2012:1417,,vitória do Juventus de Saint-Martin sem placar conhecido (a página diz só quem venceu)
-2011-12-0016,2011/12,Fase única,,6,2012-01-14,,United Stars,FC Concordia,0,1,,,,,,,RSSSF,rsssf:frant2012:1424,,
-2011-12-0017,2011/12,Fase única,,6,2012-01-15,,Junior Stars,Orléans Attackers,1,1,,,,,,,RSSSF,rsssf:frant2012:1426,,
-2011-12-0018,2011/12,Fase única,,7,,,Orléans Attackers,Juventus de Saint-Martin,2,1,,,,,,,RSSSF,rsssf:frant2012:1430,,
-2011-12-0019,2011/12,Fase única,,7,,,Junior Stars,FC Marigot,5,0,,,,,,,RSSSF,rsssf:frant2012:1431,,
-2011-12-0020,2011/12,Fase única,,7,,,Saint-Louis Stars,United Stars,1,4,,,,,,,RSSSF,rsssf:frant2012:1432,,
-2011-12-0021,2011/12,Fase única,,8,2012-03-02,,Juventus de Saint-Martin,Junior Stars,1,0,,,,,,,RSSSF,rsssf:frant2012:1437,,
-2011-12-0022,2011/12,Fase única,,8,2012-03-03,,Orléans Attackers,United Stars,0,0,,,,,,,RSSSF,rsssf:frant2012:1439,,
-2011-12-0023,2011/12,Fase única,,8,2012-03-04,,FC Marigot,FC Concordia,3,3,,,,,,,RSSSF,rsssf:frant2012:1441,,
-2011-12-0024,2011/12,Fase única,,9,2012-03-09,,FC Concordia,Saint-Louis Stars,5,0,,,,,,,RSSSF,rsssf:frant2012:1458,,
-2011-12-0025,2011/12,Fase única,,9,2012-03-10,,Juventus de Saint-Martin,United Stars,1,0,,,,,,,RSSSF,rsssf:frant2012:1460,,
-2011-12-0026,2011/12,Fase única,,9,2012-03-11,,FC Marigot,Orléans Attackers,3,1,,,,,,,RSSSF,rsssf:frant2012:1462,,
-2011-12-0027,2011/12,Fase única,,10,2012-03-30,,Junior Stars,United Stars,3,2,,,,,,,RSSSF,rsssf:frant2012:1467,,
-2011-12-0028,2011/12,Fase única,,10,2012-03-31,,FC Marigot,Juventus de Saint-Martin,1,0,,,,,,,RSSSF,rsssf:frant2012:1469,,
-2011-12-0029,2011/12,Fase única,,10,2012-04-01,,FC Concordia,Orléans Attackers,,,,,n/p,,,,RSSSF,rsssf:frant2012:1471,,jogo anulado (3-5); annulled?
-2011-12-0030,2011/12,Fase única,,11,,,Junior Stars,FC Concordia,1,2,,,,,,,RSSSF,rsssf:frant2012:1475,,
-2011-12-0031,2011/12,Fase única,,11,,,FC Marigot,Juventus de Saint-Martin,1,0,,,,,,,RSSSF,rsssf:frant2012:1476,,
-2011-12-0032,2011/12,Fase única,,11,,,Saint-Louis Stars,Orléans Attackers,0,3,,,,,,,RSSSF,rsssf:frant2012:1477,,
-2011-12-0033,2011/12,Fase única,,14,2012-05-20,,FC Concordia,Orléans Attackers,0,0,,,,,,,RSSSF,rsssf:frant2012:1486,,
+2011-12-0016,2011/12,Fase única,,6,2012-01-13,,Saint-Louis Stars,Juventus de Saint-Martin,,,,,emp,,,,RSSSF,rsssf:frant2012:1422,,empate sem placar conhecido (a página diz só drw)
+2011-12-0017,2011/12,Fase única,,6,2012-01-14,,United Stars,FC Concordia,0,1,,,,,,,RSSSF,rsssf:frant2012:1424,,
+2011-12-0018,2011/12,Fase única,,6,2012-01-15,,Junior Stars,Orléans Attackers,1,1,,,,,,,RSSSF,rsssf:frant2012:1426,,
+2011-12-0019,2011/12,Fase única,,7,,,Orléans Attackers,Juventus de Saint-Martin,2,1,,,,,,,RSSSF,rsssf:frant2012:1430,,
+2011-12-0020,2011/12,Fase única,,7,,,Junior Stars,FC Marigot,5,0,,,,,,,RSSSF,rsssf:frant2012:1431,,
+2011-12-0021,2011/12,Fase única,,7,,,Saint-Louis Stars,United Stars,1,4,,,,,,,RSSSF,rsssf:frant2012:1432,,
+2011-12-0022,2011/12,Fase única,,8,2012-03-02,,Juventus de Saint-Martin,Junior Stars,1,0,,,,,,,RSSSF,rsssf:frant2012:1437,,
+2011-12-0023,2011/12,Fase única,,8,2012-03-03,,Orléans Attackers,United Stars,0,0,,,,,,,RSSSF,rsssf:frant2012:1439,,
+2011-12-0024,2011/12,Fase única,,8,2012-03-04,,FC Marigot,FC Concordia,3,3,,,,,,,RSSSF,rsssf:frant2012:1441,,
+2011-12-0025,2011/12,Fase única,,9,2012-03-09,,FC Concordia,Saint-Louis Stars,5,0,,,,,,,RSSSF,rsssf:frant2012:1458,,
+2011-12-0026,2011/12,Fase única,,9,2012-03-10,,Juventus de Saint-Martin,United Stars,1,0,,,,,,,RSSSF,rsssf:frant2012:1460,,
+2011-12-0027,2011/12,Fase única,,9,2012-03-11,,FC Marigot,Orléans Attackers,3,1,,,,,,,RSSSF,rsssf:frant2012:1462,,
+2011-12-0028,2011/12,Fase única,,10,2012-03-30,,Junior Stars,United Stars,3,2,,,,,,,RSSSF,rsssf:frant2012:1467,,
+2011-12-0029,2011/12,Fase única,,10,2012-03-31,,FC Marigot,Juventus de Saint-Martin,1,0,,,,,,,RSSSF,rsssf:frant2012:1469,,
+2011-12-0030,2011/12,Fase única,,10,2012-04-01,,FC Concordia,Orléans Attackers,,,,,n/p,,,,RSSSF,rsssf:frant2012:1471,,jogo anulado (3-5); annulled?
+2011-12-0031,2011/12,Fase única,,11,,,Junior Stars,FC Concordia,1,2,,,,,,,RSSSF,rsssf:frant2012:1475,,
+2011-12-0032,2011/12,Fase única,,11,,,FC Marigot,Juventus de Saint-Martin,1,0,,,,,,,RSSSF,rsssf:frant2012:1476,,
+2011-12-0033,2011/12,Fase única,,11,,,Saint-Louis Stars,Orléans Attackers,0,3,,,,,,,RSSSF,rsssf:frant2012:1477,,
+2011-12-0034,2011/12,Fase única,,14,2012-05-20,,FC Concordia,Orléans Attackers,0,0,,,,,,,RSSSF,rsssf:frant2012:1486,,
 2012-13-0001,2012/13,Fase única,,1,2012-11-16,,FC Concordia,FC Marigot,0,2,,,,,,,RSSSF,rsssf:frant2013:1602,,
 2012-13-0002,2012/13,Fase única,,1,2012-11-17,,United Stars,Orléans Attackers,0,5,,,,,,,RSSSF,rsssf:frant2013:1604,,
 2012-13-0003,2012/13,Fase única,,1,2012-11-18,,Junior Stars,Juventus de Saint-Martin,2,0,,,,,,,RSSSF,rsssf:frant2013:1606,,
@@ -204,7 +206,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2015-16-0012,2015/16,Primeira fase,,4,2016-02-05,,FC Marigot,Junior Stars,4,0,,,,,,,RSSSF,rsssf:frant2016:1076,,
 2015-16-0013,2015/16,Primeira fase,,5,2016-02-12,,Junior Stars,Saint-Louis Stars,3,1,,,,,,,RSSSF,rsssf:frant2016:1080,,
 2015-16-0014,2015/16,Primeira fase,,5,2016-02-14,,United Stars,FC Marigot,2,2,,,,,,,RSSSF,rsssf:frant2016:1082,,
-2015-16-0015,2015/16,Primeira fase,,5,2016-03-19,,FC Concordia,Orléans Attackers,3,0,,,,,,,RSSSF,rsssf:frant2016:1084,,
+2015-16-0015,2015/16,Primeira fase,,5,2016-03-19,,FC Concordia,Orléans Attackers,3,0,,,,,,,RSSSF,rsssf:frant2016:1084,,"a página lista o jogo em duas rodadas (5ª, 3-0, e 10ª, W.O. de 3-0, as duas em 19/03/2016 e com o FC Concordia em casa); a tabela final conta os dois"
 2015-16-0016,2015/16,Primeira fase,,6,2016-02-19,,Junior Stars,United Stars,0,0,,,,,,,RSSSF,rsssf:frant2016:1088,,
 2015-16-0017,2015/16,Primeira fase,,6,2016-02-21,,FC Marigot,Orléans Attackers,2,1,,,,,,,RSSSF,rsssf:frant2016:1090,,
 2015-16-0018,2015/16,Primeira fase,,6,2016-04-01,,Saint-Louis Stars,FC Concordia,4,2,,,,,,,RSSSF,rsssf:frant2016:1092,,
@@ -218,7 +220,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2015-16-0026,2015/16,Primeira fase,,9,2016-03-12,,Saint-Louis Stars,Orléans Attackers,3,0,,,awd,,,,RSSSF,rsssf:frant2016:1114,,"decidido fora de campo; awarded 3-0, Attackers forfeited"
 2015-16-0027,2015/16,Primeira fase,,9,2016-03-13,,FC Marigot,Junior Stars,3,2,,,,,,,RSSSF,rsssf:frant2016:1116,,
 2015-16-0028,2015/16,Primeira fase,,10,2016-03-18,,Junior Stars,Saint-Louis Stars,3,0,,,awd,,,,RSSSF,rsssf:frant2016:1120,,"decidido fora de campo; awarded 3-0, Saint-Louis forfeited"
-2015-16-0029,2015/16,Primeira fase,,10,2016-03-19,,FC Concordia,Orléans Attackers,3,0,,,awd,,,,RSSSF,rsssf:frant2016:1122,,"decidido fora de campo; awarded 3-0, Attackers forfeited"
+2015-16-0029,2015/16,Primeira fase,,10,2016-03-19,,FC Concordia,Orléans Attackers,3,0,,,awd,,,,RSSSF,rsssf:frant2016:1122,,"decidido fora de campo; awarded 3-0, Attackers forfeited; a página lista o jogo em duas rodadas (5ª, 3-0, e 10ª, W.O. de 3-0, as duas em 19/03/2016 e com o FC Concordia em casa); a tabela final conta os dois"
 2015-16-0030,2015/16,Primeira fase,,10,2016-03-20,,United Stars,FC Marigot,3,5,,,,,,,RSSSF,rsssf:frant2016:1124,,
 2015-16-0031,2015/16,Fase final,,,2016-04-15,,FC Marigot,United Stars,2,0,,,,,,,RSSSF,rsssf:frant2016:1148,,
 2015-16-0032,2015/16,Fase final,,,2016-04-24,,FC Concordia,United Stars,2,0,,,,,,,RSSSF,rsssf:frant2016:1150,,

@@ -39,7 +39,7 @@ Gerado por `python coleta/vir-1/importar.py`. Pacote em `data/coleta/vir-1/pacot
 ### 1997/98
 
 - a lista da RSSSF marca a temporada com "?" ("presumably the first time an overall title was played for"); a página da temporada tem só alguns jogos do St. John United na liga de Saint Thomas ("MI Roc Masters probably won championship", de Saint Thomas)
-- só o campeão e o vice (lista da RSSSF, usamaagdchamp.html): a página da temporada (usamaagd98) tem só jogos da liga de Saint Thomas, nenhum da fase nacional
+- só o campeão e o vice (lista da RSSSF, usamaagdchamp.html): a página da temporada (usamaagd98) tem só jogos da liga de Saint Thomas, nenhum da fase nacional; temporada incerta: a lista marca a temporada com "?" ("1997/98?"); a Wikipédia en (USVISF Premier League) dá o título em 1998/99 e a 1997/98 como "not played" (revisão de 24/12, VIR1-002)
 
 ### 1999/00
 

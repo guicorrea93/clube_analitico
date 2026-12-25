@@ -4,7 +4,7 @@ Gerado por `python coleta/brb-1/importar.py`. Pacote em `data/coleta/brb-1/pacot
 
 **Edições:** 67, uma por título, como a lista de campeões da RSSSF (`barbchamp.html`, 66 títulos de 1937/38 a 2026; os anos "not known" e "not held" sem edição), e 2020, abandonado sem campeão. Escopo aprovado pelo Guilherme em 22/12/2026 (opção A): de cada página só a 1ª divisão; as copas, as divisões de baixo e o Super 8 ficam de fora; a liga da Challenge Cup de antes de 1937 (na lista das copas) também.
 
-**Edições sem jogos (33) e com parte dos jogos (13):** até 1997 quase só o campeão (1950, 1951, 1952, 1961, 1964, 1966 e 1967 com jogos ou a tabela); 1998 a 2002 e 2004 com parte dos jogos.
+**Edições sem jogos (33) e com parte dos jogos (12):** até 1997 quase só o campeão (1950, 1951, 1952, 1961, 1964, 1966 e 1967 com jogos ou a tabela); 1998 a 2002 e 2004 com parte dos jogos.
 
 **Fonte:** RSSSF (`data/coleta/brb-1/rsssf/`). A ESPN não cobre a liga.
 
@@ -26,7 +26,7 @@ Gerado por `python coleta/brb-1/importar.py`. Pacote em `data/coleta/brb-1/pacot
 | 1961 | 11 | 0 (0) | 0 | 0 | 0 / 0 | Everton (Barbados) | RSSSF (barb61) |
 | 1962 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Everton (Barbados) | lista de campeões da RSSSF (barbchamp.html) |
 | 1963 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Weymouth Wales | lista de campeões da RSSSF (barbchamp.html) |
-| 1964 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Notre Dame SC | lista de campeões da RSSSF (barbchamp.html) |
+| 1964 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Notre Dame SC | RSSSF (barb64, tabela parcial) |
 | 1965 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Weymouth Wales | lista de campeões da RSSSF (barbchamp.html) |
 | 1966 | 10 | 0 (0) | 0 | 0 | 0 / 0 | Everton (Barbados) | RSSSF (barb66) |
 | 1967 | 10 | 0 (0) | 0 | 0 | 0 / 0 | Weymouth Wales | RSSSF (barb67) |
@@ -56,18 +56,18 @@ Gerado por `python coleta/brb-1/importar.py`. Pacote em `data/coleta/brb-1/pacot
 | 1997 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Notre Dame SC | lista de campeões da RSSSF (barbchamp.html) |
 | 1998 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Notre Dame SC | lista de campeões da RSSSF (barbchamp.html) |
 | 1999 | 9 | 18 (18) | 54 | 0 | 0 / 0 | Notre Dame SC | RSSSF (barb99, tabela parcial) |
-| 2000 | 8 | 42 (42) | 71 | 0 | 0 / 0 | Notre Dame SC | RSSSF (barb00, tabela parcial) |
-| 2001 | 9 | 72 (72) | 252 | 42 | 0 / 0 | Paradise (Barbados) | lista de campeões da RSSSF (barbchamp.html) |
+| 2000 | 8 | 43 (43) | 71 | 0 | 0 / 0 | Notre Dame SC | RSSSF (barb00, tabela parcial) |
+| 2001 | 9 | 72 (72) | 252 | 116 | 1 / 0 | Paradise (Barbados) | RSSSF (barb01) |
 | 2002 | 9 | 12 (12) | 53 | 53 | 0 / 0 | Notre Dame SC | RSSSF (barb02) |
-| 2003 | 12 | 63 (63) | 217 | 123 | 2 / 0 | Paradise (Barbados) | RSSSF (barb03 + jogos da fase final) |
-| 2004 | 12 | 82 (82) | 262 | 50 | 0 / 0 | Notre Dame SC | RSSSF (barb04) |
+| 2003 | 12 | 63 (63) | 217 | 144 | 2 / 0 | Paradise (Barbados) | RSSSF (barb03 + jogos da fase final) |
+| 2004 | 12 | 82 (82) | 262 | 58 | 0 / 0 | Notre Dame SC | RSSSF (barb04) |
 | 2005 | 10 | 90 (90) | 311 | 0 | 1 / 0 | Notre Dame SC | RSSSF (barb05) |
-| 2006 | 10 | 90 (90) | 257 | 115 | 1 / 0 | Youth Milan | RSSSF (barb06) |
-| 2007 | 10 | 90 (90) | 296 | 262 | 1 / 0 | Barbados Defence Force | RSSSF (barb07) |
-| 2008 | 11 | 115 (110) | 400 | 359 | 1 / 0 | Notre Dame SC | RSSSF (barb08) |
-| 2009 | 11 | 110 (110) | 353 | 304 | 1 / 0 | Brittons Hill | RSSSF (barb09) |
-| 2010 | 10 | 81 (81) | 205 | 175 | 1 / 0 | Notre Dame SC | RSSSF (barb2010) |
-| 2011 | 10 | 91 (90) | 273 | 266 | 1 / 0 | Youth Milan | RSSSF (barb2011) |
+| 2006 | 10 | 90 (90) | 257 | 123 | 1 / 0 | Youth Milan | RSSSF (barb06) |
+| 2007 | 10 | 90 (90) | 296 | 293 | 1 / 0 | Barbados Defence Force | RSSSF (barb07) |
+| 2008 | 11 | 115 (110) | 400 | 375 | 1 / 0 | Notre Dame SC | RSSSF (barb08) |
+| 2009 | 11 | 110 (110) | 353 | 336 | 1 / 0 | Brittons Hill | RSSSF (barb09) |
+| 2010 | 10 | 81 (81) | 205 | 190 | 1 / 0 | Notre Dame SC | RSSSF (barb2010) |
+| 2011 | 10 | 91 (90) | 273 | 270 | 1 / 0 | Youth Milan | RSSSF (barb2011) |
 | 2012 | 10 | 90 (90) | 260 | 0 | 1 / 0 | Weymouth Wales | RSSSF (barb2012) |
 | 2013 | 10 | 90 (90) | 304 | 0 | 1 / 0 | Barbados Defence Force | RSSSF (barb2013) |
 | 2014 | 10 | 90 (90) | 298 | 0 | 1 / 0 | Barbados Defence Force | RSSSF (barb2014) |
@@ -75,8 +75,8 @@ Gerado por `python coleta/brb-1/importar.py`. Pacote em `data/coleta/brb-1/pacot
 | 2016 | 10 | 90 (90) | 377 | 0 | 1 / 0 | University of the West Indies | RSSSF (barb2016) |
 | 2017 | 10 | 90 (90) | 308 | 0 | 1 / 0 | Weymouth Wales | RSSSF (barb2017) |
 | 2018 | 12 | 98 (98) | 376 | 3 | 2 / 0 | Weymouth Wales | RSSSF (barb2018 + jogos da fase final) |
-| 2019 | 12 | 136 (136) | 528 | 0 | 3 / 2 | Barbados Defence Force | RSSSF (barb2019 + jogos da fase final) |
-| 2020 | 12 | 42 (42) | 134 | 0 | 0 / 0 | None | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 2019 | 12 | 136 (136) | 528 | 0 | 3 / 0 | Barbados Defence Force | RSSSF (barb2019 + jogos da fase final) |
+| 2020 | 12 | 42 (42) | 134 | 0 | 1 / 0 | None | RSSSF (barb2020) |
 | 2023 | 12 | 132 (132) | 557 | 0 | 1 / 0 | Weymouth Wales | RSSSF (barb2023) |
 | 2024 | 10 | 90 (90) | 316 | 0 | 1 / 0 | Weymouth Wales | RSSSF (barb2024) |
 | 2025 | 10 | 90 (90) | 345 | 0 | 1 / 0 | Weymouth Wales | RSSSF (barb2025) |
@@ -106,7 +106,7 @@ Gerado por `python coleta/brb-1/importar.py`. Pacote em `data/coleta/brb-1/pacot
 
 ### 1951
 
-- sem ocorrências
+- a ordem é a da "Final Table" da página: os três primeiros empatam em 10 pontos e o desempate é o goal average (gols pró/contra: Spartan 20/9, Notre Dame 13/7, Carlton 19/12; BRB1-004)
 
 ### 1952
 
@@ -134,7 +134,7 @@ Gerado por `python coleta/brb-1/importar.py`. Pacote em `data/coleta/brb-1/pacot
 
 ### 1964
 
-- só a ordem e os pontos da tabela da página ("reportedly")
+- só a ordem e os pontos da tabela da página ("reportedly"; BRB1-005): Pickwick Rovers rebaixado ("[relegated]"); a página diz que os times de escola parecem não cair
 
 ### 1965
 
@@ -250,28 +250,33 @@ Gerado por `python coleta/brb-1/importar.py`. Pacote em `data/coleta/brb-1/pacot
 
 ### 1999
 
+- a página não dá a tabela final: o topo (Notre Dame 27, Youth Milan 26, Paradise 24) é o "Top of table" depois dos jogos de 16/05, o resto na ordem da "Table (mid-April)" (D-213, BRB1-003); faltam na conta os jogos de 23 e 30/05
+- os "bt"/"lt" com "[on pen]" são empates decididos nos pênaltis (2 pontos para quem ganha, 1 para quem perde), não vitórias: entram como empate sem placar (BRB1-012)
 - vitória do mandante sem placar conhecido — Pinelands Youth Milan (s/d)
-- vitória do mandante sem placar conhecido — Brittons Hill Paradise (Barbados) (s/d)
+- empate sem placar conhecido — Brittons Hill Paradise (Barbados) (s/d): decidido nos pênaltis: venceu o Britton's Hill (5-4) (a página diz só quem venceu: "bt" com "on pen"); data provável 18/04/1999 (a página põe "?")
 
 ### 2000
 
 - os jogos adiados para maio ("Postponed matches [May]") ficam sem data
 - vitória do mandante sem placar conhecido — Notre Dame SC Brittons Hill (s/d)
 - vitória do visitante sem placar conhecido — Pinelands Youth Milan (s/d)
+- empate sem placar conhecido — Paradise (Barbados) Notre Dame SC (2000-01-30): decidido nos pênaltis: venceu o Notre Dame
 - vitória do visitante sem placar conhecido — Spooners Hill Notre Dame SC (s/d)
 - vitória do visitante sem placar conhecido — Spooners Hill Brittons Hill (2000-02-20)
 - vitória do mandante sem placar conhecido — Pinelands Benfica (Barbados) (2000-02-20)
-- vitória do visitante sem placar conhecido — Brittons Hill Pride of Gall Hill (s/d)
+- empate sem placar conhecido — Brittons Hill Pride of Gall Hill (s/d): decidido nos pênaltis: venceu o Gall Hill (a página diz só quem venceu: "lt" com "on pen")
 - vitória do mandante sem placar conhecido — Benfica (Barbados) Spooners Hill (s/d)
 - vitória do visitante sem placar conhecido — Benfica (Barbados) Brittons Hill (s/d)
 - vitória do mandante sem placar conhecido — Youth Milan Spooners Hill (s/d)
 - vitória do visitante sem placar conhecido — Pinelands Pride of Gall Hill (s/d)
-- vitória do visitante sem placar conhecido — Notre Dame SC Paradise (Barbados) (s/d)
-- decidido fora de campo — Paradise (Barbados) Spooners Hill (s/d): Spooners Hill dns
+- empate sem placar conhecido — Notre Dame SC Paradise (Barbados) (s/d): decidido nos pênaltis: venceu o Paradise (a página diz só quem venceu: "lt" com "on pen")
+- W.O./pontos para o mandante — Paradise (Barbados) Spooners Hill (s/d): Spooners Hill dns
 
 ### 2001
 
 - a seleção sub-21 do país jogou a 1ª divisão ("Under 21"; em 2002 "Barbados U-21")
+- empates decididos nos pênaltis (2 pontos para quem ganha, 1 para quem perde): a "Final Table" dá os empates ganhos/perdidos nos pênaltis ("13  2/ 0  1"); os 72 jogos estão na página e fecham com ela (BRB1-001)
+- Pinelands rebaixado: abaixo da linha de corte da "Final Table" e fora da 1ª de 2002, quando sobe o BDF ("Promoted: BDF")
 
 ### 2002
 
@@ -283,7 +288,7 @@ Gerado por `python coleta/brb-1/importar.py`. Pacote em `data/coleta/brb-1/pacot
 
 ### 2004
 
-- os "Inferred Results" (entre 10/04 e 02/05/2004) ficam sem data e com o mando da página, que não é certo
+- os "Inferred Results" (entre 10/04 e 02/05/2004) ficam sem data e com o mando da página, que não é certo (observação em cada jogo; BRB1-023)
 - dois jogos com o adversário em dúvida na página ("Ellerton (or Eden Stars?)", "Eden Stars (or Ellerton?)"): fica o nome que a página dá primeiro
 
 ### 2005
@@ -297,7 +302,7 @@ Gerado por `python coleta/brb-1/importar.py`. Pacote em `data/coleta/brb-1/pacot
 
 ### 2007
 
-- decidido fora de campo — Eden Stars Haggatt Hall (2007-07-17): awarded 0-3; abandoned at 0-2 at
+- decidido fora de campo — Eden Stars Haggatt Hall (2007-07-17): awarded 0-3; abandoned at 0-2 at half-time
 
 ### 2008
 
@@ -306,7 +311,7 @@ Gerado por `python coleta/brb-1/importar.py`. Pacote em `data/coleta/brb-1/pacot
 - não jogado — Maxwell Brittons Hill (2008-02-17)
 - não jogado — Youth Milan Tudor Bridge (2008-02-19)
 - não jogado — Notre Dame SC Silver Sands (2008-02-19)
-- decidido fora de campo — Brittons Hill Youth Milan (2008-10-16): remaining 14'; awarded 3-0,; jogo repetido (o primeiro foi suspenso)
+- decidido fora de campo — Brittons Hill Youth Milan (2008-10-16): remaining 14'; awarded 3-0, Youth Milan dns; jogo repetido (o primeiro foi suspenso)
 - decidido fora de campo — Silver Sands Youth Milan (2008-11-13): awarded 0-3, Silver Sands dns
 - decidido fora de campo — Silver Sands Tudor Bridge (2008-11-04): awarded 3-0, Tudor Bridge dns
 
@@ -314,7 +319,7 @@ Gerado por `python coleta/brb-1/importar.py`. Pacote em `data/coleta/brb-1/pacot
 
 - decidido fora de campo — Maxwell Silver Sands (2009-04-18): awarded 0-3, Maxwell dns
 - decidido fora de campo — Maxwell Notre Dame SC (2009-05-30): awarded 0-3
-- decidido fora de campo — Youth Milan Maxwell (2009-06-07): awarded 3-0, Maxwell showed
+- decidido fora de campo — Youth Milan Maxwell (2009-06-07): awarded 3-0, Maxwell showed with 7 players
 
 ### 2010
 
@@ -324,7 +329,7 @@ Gerado por `python coleta/brb-1/importar.py`. Pacote em `data/coleta/brb-1/pacot
 
 ### 2011
 
-- abandonado/suspenso, sem valer — Notre Dame SC Paradise (Barbados) (2011-02-20): abandoned at 1-1 after ball
+- abandonado/suspenso, sem valer — Notre Dame SC Paradise (Barbados) (2011-02-20): abandoned at 1-1 after ball went out of play and could not be located
 - decidido fora de campo — Paradise (Barbados) Pride of Gall Hill (2011-06-26): awarded 3-0, originally 1-2
 
 ### 2012
@@ -345,6 +350,7 @@ Gerado por `python coleta/brb-1/importar.py`. Pacote em `data/coleta/brb-1/pacot
 
 ### 2016
 
+- a "Final Table" põe o Brittons Hill (20 pontos) acima do Notre Dame (21): a ordem é corrigida pela soma dos jogos e pela Wikipedia en (BRB1-010)
 - decidido fora de campo — Pinelands Weymouth Wales (2016-06-16): awarded 0-3, Pinelands dns
 
 ### 2017
@@ -353,18 +359,21 @@ Gerado por `python coleta/brb-1/importar.py`. Pacote em `data/coleta/brb-1/pacot
 
 ### 2018
 
+- Rendezvous com -5 pontos: 12 pontos de punição ("NB: Rendezvous 12 points deducted"; BRB1-009)
+- corrigido — Silver Sands x Weymouth Wales (2018-05-20): mando repetido na página; o ogol dá Silver Sands 1-6 Weymouth Wales (BRB1-020)
 - decidido fora de campo — Rendezvous Weymouth Wales (2018-04-30): awarded 0-3, Rendezvous forfeited
 - decidido fora de campo — Rendezvous Notre Dame SC (2018-06-23): awarded 0-3, Rendezvous forfeited
 
 ### 2019
 
-- Weymouth Wales x Empire de 07/05/2019 (1-1) é um jogo a mais na página: a tabela da zona não o conta e diverge dos dois em um empate
-- tabela publicada x jogos — barb2019:29: Weymouth Wales tabela [21, 12, 4, 5, 51, 18] jogos [22, 12, 5, 5, 52, 19] — a outra tabela publicada (barb2019) fecha com os jogos: o erro é desta tabela
-- tabela publicada x jogos — barb2019:41: Empire (Barbados) tabela [21, 15, 3, 3, 43, 22] jogos [22, 15, 4, 3, 44, 23] — a outra tabela publicada (barb2019) fecha com os jogos: o erro é desta tabela
+- a tabela do começo da página ("Tables:") é anterior ao último jogo (Weymouth Wales 1-1 Empire, 07/05/2019): a "Final Tables" conta esse jogo e fecha com os jogos (BRB1-019)
+- a temporada começou em 21/10/2018 (Wikipedia en e ogol): os jogos de outubro a dezembro são de 2018 (BRB1-007)
+- tabela barb2019:29 fora da conferência: tabela anterior ao último jogo (07/05/2019); a "Final Tables" fecha com os jogos
+- tabela barb2019:41 fora da conferência: tabela anterior ao último jogo (07/05/2019); a "Final Tables" fecha com os jogos
 
 ### 2020
 
-- campeonato abandonado (pandemia de covid-19), sem campeão; a classificação é a tabela da parada
+- campeonato abandonado (pandemia de covid-19), sem campeão; a classificação é a "Table at abandonment" da página (BRB1-021)
 
 ### 2023
 

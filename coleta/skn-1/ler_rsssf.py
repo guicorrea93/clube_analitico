@@ -84,6 +84,10 @@ _GRUPO = r"^(?:Grupo|Group)\s+[“\"]?([A-Z0-9]\w*)\b(?!\s*\()"
 COLUNAS: dict[str, tuple[int, int]] = {}
 
 
+# páginas com a data no começo da linha do jogo, "dd- m-aa" (1978): página -> {linha: data}
+PAGINAS_DATA_DMA = {"stkitts78"}
+DATAS_NA_LINHA: dict[str, dict[int, str]] = {}
+
 _CP437 = str.maketrans({"‚": "é", "¢": "ó", "¡": "í", "£": "ú", "¤": "ñ", "": "é", "¢": "ó"})
 
 
@@ -96,9 +100,21 @@ def linhas(pagina: str) -> tuple[str, ...]:
     ls = [l.replace("–", "-").replace("—", "-").replace("O&M", "OyM") for l in rsssf_concacaf.texto(PASTA / f"{pagina}.html")]
     # páginas com acentos da página de código 437 ("Am‚rica", "Cat¢lica"): voltam ao acento
     ls = [l.translate(_CP437) for l in ls]
+    # 1978 (SKN1-017): a data no começo da linha do jogo ("10- 8-78 Blackburns  1-2 Chelsea"; "  -  -78" sem data): sai da
+    # linha e fica em DATAS_NA_LINHA (o ler() põe no jogo); a linha de autores vazia ("[]") sai
+    if pagina in PAGINAS_DATA_DMA:
+        datas = DATAS_NA_LINHA.setdefault(pagina, {})
+        for k, l in enumerate(ls):
+            if m := re.match(r"^\s*(\d{1,2}|)\s*-\s*(\d{1,2}|)\s*-(\d{2})\s+(\S.*)$", l):
+                if m.group(1) and m.group(2):
+                    datas[k] = f"19{m.group(3)}-{int(m.group(2)):02d}-{int(m.group(1)):02d}"
+                ls[k] = m.group(4)
+            elif l.strip() == "[]":
+                ls[k] = ""
     # "América  bt  Diriangén" (1988), "Jalapa  bt  Matagalpa  [score unknown]" (1998/99): só quem venceu, sem placar
     # (como no sur-1): vira "w-l"/"l-w" com a nota "[bt]"/"[lt]". Com a nota de W.O. ("[forfeit]", "[Estelí dns]",
-    # "[forfeit; Matagalpa did not show]") fica a nota: é W.O. Os empates sem placar ("drw") ficam de fora
+    # "[forfeit; Matagalpa did not show]") fica a nota: é W.O. Os empates sem placar ("drw") o leitor comum lê como "emp"
+    # (empate sem placar conhecido; revisão de 24/12, SKN1-018)
     def _so_vencedor(l):
         m = re.match(r"^([A-Za-zÀ-ÿ][^\[]*?\S)\s+(bt|lt)\s+(\S[^\[]*?\S)\s*(\[.*)?$", l)
         if not m:
@@ -392,6 +408,7 @@ def tabelas_texto(pagina: str, ini: int, fim: int) -> list[rsssf_concacaf.Tabela
 
 
 def ler(e: Edicao) -> tuple[list[rsssf_concacaf.Jogo], list[rsssf_concacaf.Tabela]]:
+    from explicacoes import RODADAS
     jogos, tabelas = [], []
     externos = espn_jogos(*e.espn) if e.espn is not None else []
     for pagina, ini, fim in e.trechos:
@@ -447,9 +464,17 @@ def ler(e: Edicao) -> tuple[list[rsssf_concacaf.Jogo], list[rsssf_concacaf.Tabel
         for x in t:
             x.fase = _fase("" if velha.get(x.linha) else x.fase, tor.get(x.linha, ""))
             x.grupo = x.grupo or (gru.get(x.linha, "") if x.fase in COM_GRUPO else "")
+        for x in j:   # rodada da página que o leitor não acerta (explicacoes.RODADAS, com o motivo; SKN1-009)
+            if x.texto in RODADAS:
+                x.rodada = RODADAS[x.texto][0]
+            if pagina in PAGINAS_DATA_DMA:   # 1978: a data do começo da linha (sem ela, o jogo fica sem data)
+                x.data = DATAS_NA_LINHA.get(pagina, {}).get(x.linha)
         jogos += j
         for x in tabelas_texto(pagina, ini, fim):   # a tabela fica no torneio do ano em que está (Apertura, Clausura)
-            x.fase = _fase("", tor.get(x.linha, ""))
+            # a tabela da fase final (Final Four, Super Six, Championship Playoff) fica com a fase dela: a D-02 ordena do 3º
+            # para baixo por essa tabela (SKN1-001; antes toda tabela ficava com fase "" e ia como "Primeira fase")
+            base = ult.get(x.linha, "")
+            x.fase = _fase(base if base == "Fase final" and not velha.get(x.linha) else "", tor.get(x.linha, ""))
             tabelas.append(x)
     for pagina, ini, fim in e.tabelas:   # página que só tem a tabela final
         tabelas += tabelas_texto(pagina, ini, fim)

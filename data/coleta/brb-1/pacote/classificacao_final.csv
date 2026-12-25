@@ -10,8 +10,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1950,5,Pickwick Rovers,9,3,0,6,16,19,6,0,,RSSSF (barb50),
 1950,6,Harrison College,7,0,1,6,2,25,1,0,rebaixado,RSSSF (barb50),
 1951,1,Spartan,8,4,2,2,20,9,10,0,campeao,RSSSF (barb51),
-1951,2,Carlton (Barbados),8,5,0,3,19,12,10,0,vice,RSSSF (barb51),
-1951,3,Notre Dame SC,8,3,4,1,13,7,10,0,,RSSSF (barb51),
+1951,2,Notre Dame SC,8,3,4,1,13,7,10,0,vice,RSSSF (barb51),
+1951,3,Carlton (Barbados),8,5,0,3,19,12,10,0,,RSSSF (barb51),
 1951,4,Everton (Barbados),8,3,2,3,14,12,8,0,,RSSSF (barb51),
 1951,5,Pickwick Rovers,8,1,0,7,3,29,2,0,,RSSSF (barb51),
 1952,1,Empire (Barbados),10,7,1,2,15,8,15,0,campeao,RSSSF (barb52),
@@ -35,22 +35,31 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1961,11,Coleridge & Parry,13,1,0,12,,,2,0,,RSSSF (barb61),
 1962,1,Everton (Barbados),,,,,,,,,campeao,lista de campeões da RSSSF (barbchamp.html),
 1963,1,Weymouth Wales,,,,,,,,,campeao,lista de campeões da RSSSF (barbchamp.html),
-1964,1,Notre Dame SC,,,,,,,,,campeao,lista de campeões da RSSSF (barbchamp.html),
+1964,1,Notre Dame SC,,,,,,,29,,campeao,"RSSSF (barb64, tabela parcial)",
+1964,2,Everton (Barbados),,,,,,,28,,vice,"RSSSF (barb64, tabela parcial)",
+1964,3,Empire (Barbados),,,,,,,24,,,"RSSSF (barb64, tabela parcial)",
+1964,4,Weymouth Wales,,,,,,,23,,,"RSSSF (barb64, tabela parcial)",
+1964,5,Carlton (Barbados),,,,,,,23,,,"RSSSF (barb64, tabela parcial)",
+1964,6,Rangers (Barbados),,,,,,,19,,,"RSSSF (barb64, tabela parcial)",
+1964,7,Pickwick Rovers,,,,,,,11,,rebaixado,"RSSSF (barb64, tabela parcial)",
+1964,8,Combermere,,,,,,,4,,,"RSSSF (barb64, tabela parcial)",
+1964,9,Harrison College,,,,,,,4,,,"RSSSF (barb64, tabela parcial)",
+1964,10,Lodge School,,,,,,,0,,,"RSSSF (barb64, tabela parcial)",
 1965,1,Weymouth Wales,,,,,,,,,campeao,lista de campeões da RSSSF (barbchamp.html),
 1966,1,Everton (Barbados),18,13,2,3,46,10,28,0,campeao,RSSSF (barb66),
-1966,2,Weymouth Wales,18,13,3,2,46,13,28,-1,vice,RSSSF (barb66),punição/bônus de pontos (tabela publicada)
-1966,3,Beverley Hills,18,9,4,5,51,21,23,1,,RSSSF (barb66),punição/bônus de pontos (tabela publicada)
-1966,4,Notre Dame SC,17,9,6,2,33,15,20,-4,,RSSSF (barb66),punição/bônus de pontos (tabela publicada)
+1966,2,Weymouth Wales,18,13,3,2,46,13,28,-1,vice,RSSSF (barb66),os números da página não fecham com os pontos (a página não fala em punição)
+1966,3,Beverley Hills,18,9,4,5,51,21,23,1,,RSSSF (barb66),os números da página não fecham com os pontos (a página não fala em punição)
+1966,4,Notre Dame SC,17,9,6,2,33,15,20,-4,,RSSSF (barb66),os números da página não fecham com os pontos (a página não fala em punição)
 1966,5,Carlton (Barbados),17,7,5,5,40,20,19,0,,RSSSF (barb66),
 1966,6,Empire (Barbados),17,5,8,4,31,23,18,0,,RSSSF (barb66),
 1966,7,Rangers (Barbados),17,7,2,8,26,25,16,0,rebaixado,RSSSF (barb66),
-1966,8,Harrison College,14,2,1,11,14,49,5,0,,RSSSF (barb66),
-1966,9,Combermere,13,2,1,10,12,50,5,0,,RSSSF (barb66),
+1966,8,Combermere,13,2,1,10,12,50,5,0,,RSSSF (barb66),
+1966,9,Harrison College,14,2,1,11,14,49,5,0,,RSSSF (barb66),
 1966,10,Lodge School,13,0,0,13,6,79,0,0,,RSSSF (barb66),
 1967,1,Weymouth Wales,18,10,6,2,36,9,26,0,campeao,RSSSF (barb67),
 1967,2,Beverley Hills,18,11,4,3,29,12,26,0,vice,RSSSF (barb67),
-1967,3,Empire (Barbados),18,10,3,5,32,17,23,0,,RSSSF (barb67),
-1967,4,Everton (Barbados),17,9,5,3,24,18,23,0,,RSSSF (barb67),
+1967,3,Everton (Barbados),17,9,5,3,24,18,23,0,,RSSSF (barb67),
+1967,4,Empire (Barbados),18,10,3,5,32,17,23,0,,RSSSF (barb67),
 1967,5,Notre Dame SC,18,7,7,4,20,13,21,0,,RSSSF (barb67),
 1967,6,Carlton (Barbados),17,7,5,5,24,20,19,0,,RSSSF (barb67),
 1967,7,Blackspurs,18,5,7,6,20,20,17,0,,RSSSF (barb67),
@@ -82,15 +91,15 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1996,1,Paradise (Barbados),,,,,,,,,campeao,lista de campeões da RSSSF (barbchamp.html),
 1997,1,Notre Dame SC,,,,,,,,,campeao,lista de campeões da RSSSF (barbchamp.html),
 1998,1,Notre Dame SC,,,,,,,,,campeao,lista de campeões da RSSSF (barbchamp.html),
-1999,1,Notre Dame SC,,,,,,,27,,campeao,"RSSSF (barb99, tabela parcial)",
-1999,2,Pride of Gall Hill,,,,,,,21,,vice,"RSSSF (barb99, tabela parcial)",
-1999,3,Paradise (Barbados),,,,,,,21,,,"RSSSF (barb99, tabela parcial)",
-1999,4,Pinelands,,,,,,,17,,,"RSSSF (barb99, tabela parcial)",
-1999,5,Youth Milan,,,,,,,,,,"RSSSF (barb99, tabela parcial)",
-1999,6,Benfica (Barbados),,,,,,,,,,"RSSSF (barb99, tabela parcial)",
-1999,7,Brittons Hill,,,,,,,12,,,"RSSSF (barb99, tabela parcial)",
-1999,8,Clarke's Hill,,,,,,,9,,,"RSSSF (barb99, tabela parcial)",
-1999,9,Empire (Barbados),,,,,,,9,,rebaixado,"RSSSF (barb99, tabela parcial)",
+1999,1,Notre Dame SC,,,,,,,27,,campeao,"RSSSF (barb99, tabela parcial)","ordem e pontos do ""Top of table"" da página, depois dos jogos de 16/05/1999 (a página não dá a tabela final; D-213)"
+1999,2,Youth Milan,,,,,,,26,,vice,"RSSSF (barb99, tabela parcial)","ordem e pontos do ""Top of table"" da página, depois dos jogos de 16/05/1999 (a página não dá a tabela final; D-213)"
+1999,3,Paradise (Barbados),,,,,,,24,,,"RSSSF (barb99, tabela parcial)","ordem e pontos do ""Top of table"" da página, depois dos jogos de 16/05/1999 (a página não dá a tabela final; D-213)"
+1999,4,Pride of Gall Hill,,,,,,,21,,,"RSSSF (barb99, tabela parcial)","ordem da ""Table (mid-April)"" da página (a página não dá a tabela final; D-213)"
+1999,5,Pinelands,,,,,,,17,,,"RSSSF (barb99, tabela parcial)","ordem da ""Table (mid-April)"" da página (a página não dá a tabela final; D-213)"
+1999,6,Benfica (Barbados),,,,,,,,,,"RSSSF (barb99, tabela parcial)","ordem da ""Table (mid-April)"" da página (a página não dá a tabela final; D-213)"
+1999,7,Brittons Hill,,,,,,,12,,,"RSSSF (barb99, tabela parcial)","ordem da ""Table (mid-April)"" da página (a página não dá a tabela final; D-213)"
+1999,8,Clarke's Hill,,,,,,,9,,rebaixado,"RSSSF (barb99, tabela parcial)","ordem da ""Table (mid-April)"" da página (a página não dá a tabela final; D-213)"
+1999,9,Empire (Barbados),,,,,,,9,,rebaixado,"RSSSF (barb99, tabela parcial)","ordem da ""Table (mid-April)"" da página (a página não dá a tabela final; D-213)"
 2000,1,Notre Dame SC,13,,,,,,35,,campeao,"RSSSF (barb00, tabela parcial)",
 2000,2,Paradise (Barbados),13,,,,,,31,,vice,"RSSSF (barb00, tabela parcial)",
 2000,3,Youth Milan,,,,,,,,,,"RSSSF (barb00, tabela parcial)",
@@ -99,7 +108,15 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2000,6,Pride of Gall Hill,,,,,,,,,,"RSSSF (barb00, tabela parcial)",
 2000,7,Benfica (Barbados),,,,,,,,,,"RSSSF (barb00, tabela parcial)",
 2000,8,Spooners Hill,,,,,,,,,rebaixado,"RSSSF (barb00, tabela parcial)",
-2001,1,Paradise (Barbados),,,,,,,,,campeao,lista de campeões da RSSSF (barbchamp.html),
+2001,1,Paradise (Barbados),16,13,2,1,53,14,43,2,campeao,RSSSF (barb01),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
+2001,2,Youth Milan,16,12,4,0,46,10,41,1,vice,RSSSF (barb01),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
+2001,3,Notre Dame SC,16,9,5,2,39,13,35,3,,RSSSF (barb01),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
+2001,4,Pride of Gall Hill,16,7,3,6,20,17,25,1,,RSSSF (barb01),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
+2001,5,Barbados U-21,16,7,2,7,24,28,24,1,,RSSSF (barb01),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
+2001,6,Haynesville United,16,4,2,10,20,46,14,0,,RSSSF (barb01),
+2001,7,Benfica (Barbados),16,3,3,10,14,41,14,2,,RSSSF (barb01),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
+2001,8,Brittons Hill,16,2,4,10,21,35,13,3,,RSSSF (barb01),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
+2001,9,Pinelands,16,2,1,13,15,48,7,0,rebaixado,RSSSF (barb01),"rebaixado: abaixo da linha de corte da ""Final Table"" (barb01) e fora da 1ª divisão de 2002, quando sobe o BDF (""Promoted: BDF"", barb01)"
 2002,1,Notre Dame SC,16,14,2,0,42,15,44,0,campeao,RSSSF (barb02),
 2002,2,Paradise (Barbados),16,10,2,4,31,17,32,0,vice,RSSSF (barb02),
 2002,3,Youth Milan,16,9,3,4,48,28,30,0,,RSSSF (barb02),
@@ -118,7 +135,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2003,7,St. John Sonnets,10,3,4,3,17,21,13,0,,RSSSF (barb03),
 2003,8,Pride of Gall Hill,10,3,3,4,16,11,12,0,,RSSSF (barb03),
 2003,9,Haynesville United,10,3,1,6,17,30,10,0,,RSSSF (barb03),
-2003,10,Ivy Rovers,10,3,1,6,14,18,9,-1,,RSSSF (barb03),punição/bônus de pontos (tabela publicada)
+2003,10,Ivy Rovers,10,3,1,6,14,18,9,-1,,RSSSF (barb03),os números da página não fecham com os pontos (a página não fala em punição)
 2003,11,Brittons Hill,10,2,3,5,14,24,9,0,,RSSSF (barb03),
 2003,12,Benfica (Barbados),10,1,0,9,8,30,3,0,,RSSSF (barb03),
 2004,1,Notre Dame SC,22,16,4,2,56,15,52,0,campeao,RSSSF (barb04),
@@ -142,7 +159,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2005,7,Beverley Hills,18,5,6,7,29,33,21,0,,RSSSF (barb05),
 2005,8,Pride of Gall Hill,18,5,2,11,18,30,17,0,,RSSSF (barb05),
 2005,9,Pinelands,18,3,2,13,24,59,11,0,rebaixado,RSSSF (barb05),
-2005,10,Oxley United,18,2,1,15,17,65,6,-1,rebaixado,RSSSF (barb05),punição/bônus de pontos (tabela publicada)
+2005,10,Oxley United,18,2,1,15,17,65,6,-1,rebaixado,RSSSF (barb05),os números da página não fecham com os pontos (a página não fala em punição)
 2006,1,Youth Milan,18,11,4,3,33,20,37,0,campeao,RSSSF (barb06),
 2006,2,Notre Dame SC,18,10,6,2,32,13,36,0,vice,RSSSF (barb06),
 2006,3,Silver Sands,18,7,9,2,33,21,30,0,,RSSSF (barb06),
@@ -161,7 +178,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2007,6,Youth Milan,18,9,1,8,38,43,28,0,,RSSSF (barb07),
 2007,7,Technico,18,7,5,6,24,20,26,0,,RSSSF (barb07),
 2007,8,Tudor Bridge,18,5,4,9,17,40,19,0,,RSSSF (barb07),
-2007,9,Haggatt Hall,18,5,3,10,19,37,18,0,rebaixado,RSSSF (barb07),
+2007,9,Haggatt Hall,18,5,3,10,19,37,18,0,,RSSSF (barb07),não rebaixado: a página diz que foi mantido na divisão
 2007,10,Eden Stars,18,1,3,14,17,48,6,0,rebaixado,RSSSF (barb07),
 2008,1,Notre Dame SC,20,12,5,3,52,17,41,0,campeao,RSSSF (barb08),
 2008,2,Brittons Hill,20,12,4,4,53,23,40,0,vice,RSSSF (barb08),
@@ -250,8 +267,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2016,3,Weymouth Wales,18,10,4,4,34,19,34,0,,RSSSF (barb2016),
 2016,4,Paradise (Barbados),18,10,4,4,37,25,34,0,,RSSSF (barb2016),
 2016,5,Rendezvous,18,7,1,10,36,53,22,0,,RSSSF (barb2016),
-2016,6,Brittons Hill,18,5,5,8,25,32,20,0,,RSSSF (barb2016),
-2016,7,Notre Dame SC,18,6,3,9,27,43,21,0,,RSSSF (barb2016),
+2016,6,Notre Dame SC,18,6,3,9,27,43,21,0,,RSSSF (barb2016),
+2016,7,Brittons Hill,18,5,5,8,25,32,20,0,,RSSSF (barb2016),
 2016,8,Belfield,18,6,2,10,31,43,20,0,,RSSSF (barb2016),
 2016,9,Empire (Barbados),18,4,3,11,28,45,15,0,rebaixado,RSSSF (barb2016),
 2016,10,Pinelands,18,0,2,16,20,85,2,0,rebaixado,RSSSF (barb2016),
@@ -276,7 +293,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2018,9,Silver Sands,16,3,2,11,17,53,11,0,rebaixado,RSSSF (barb2018),
 2018,10,Porey Springs,16,1,6,9,22,50,9,0,,RSSSF (barb2018),
 2018,11,Waterford Compton,16,0,4,12,16,55,4,0,rebaixado,RSSSF (barb2018),
-2018,12,Rendezvous,16,1,4,11,22,67,7,0,rebaixado,calculada (soma dos jogos: o clube não está na tabela publicada),
+2018,12,Rendezvous,16,1,4,11,22,67,-5,-12,rebaixado,RSSSF (barb2018),punição/bônus de pontos (tabela publicada)
 2019,1,Barbados Defence Force,25,17,5,3,80,21,56,0,campeao,RSSSF (barb2019 + jogos da fase final),
 2019,2,Weymouth Wales,25,13,6,6,56,24,45,0,vice,RSSSF (barb2019 + jogos da fase final),
 2019,3,University of the West Indies,23,11,6,6,65,31,39,0,,RSSSF (barb2019 + jogos da fase final),
@@ -289,18 +306,18 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2019,10,Porey Springs,22,4,3,15,27,70,15,0,rebaixado,RSSSF (barb2019),
 2019,11,Barbados Soccer Academy,22,3,3,16,19,67,12,0,rebaixado,RSSSF (barb2019),
 2019,12,Youth Milan,22,2,3,17,14,82,9,0,rebaixado,RSSSF (barb2019),
-2020,1,Weymouth Wales,7,5,1,1,16,4,16,0,,"calculada (fase alcançada, pontos, saldo, gols pró)",
-2020,2,Barbados Defence Force,7,4,3,0,19,8,15,0,,"calculada (fase alcançada, pontos, saldo, gols pró)",
-2020,3,Paradise (Barbados),7,3,2,2,13,8,11,0,,"calculada (fase alcançada, pontos, saldo, gols pró)",
-2020,4,Notre Dame SC,7,3,2,2,12,13,11,0,,"calculada (fase alcançada, pontos, saldo, gols pró)",
-2020,5,Empire (Barbados),7,3,1,3,13,10,10,0,,"calculada (fase alcançada, pontos, saldo, gols pró)",
-2020,6,Deacons FC,7,3,1,3,10,11,10,0,,"calculada (fase alcançada, pontos, saldo, gols pró)",
-2020,7,Wotton,7,3,0,4,9,12,9,0,,"calculada (fase alcançada, pontos, saldo, gols pró)",
-2020,8,University of the West Indies,7,1,4,2,12,13,7,0,,"calculada (fase alcançada, pontos, saldo, gols pró)",
-2020,9,Ellerton,7,1,4,2,10,12,7,0,,"calculada (fase alcançada, pontos, saldo, gols pró)",
-2020,10,St. Andrew Lions,7,1,4,2,10,13,7,0,,"calculada (fase alcançada, pontos, saldo, gols pró)",
-2020,11,Silver Sands,7,2,0,5,7,19,6,0,,"calculada (fase alcançada, pontos, saldo, gols pró)",
-2020,12,Brittons Hill,7,1,2,4,3,11,5,0,,"calculada (fase alcançada, pontos, saldo, gols pró)",
+2020,1,Weymouth Wales,7,5,1,1,16,4,16,0,,RSSSF (barb2020),
+2020,2,Barbados Defence Force,7,4,3,0,19,8,15,0,,RSSSF (barb2020),
+2020,3,Paradise (Barbados),7,3,2,2,13,8,11,0,,RSSSF (barb2020),
+2020,4,Notre Dame SC,7,3,2,2,12,13,11,0,,RSSSF (barb2020),
+2020,5,Empire (Barbados),7,3,1,3,13,10,10,0,,RSSSF (barb2020),
+2020,6,Deacons FC,7,3,1,3,10,11,10,0,,RSSSF (barb2020),
+2020,7,Wotton,7,3,0,4,9,12,9,0,,RSSSF (barb2020),
+2020,8,University of the West Indies,7,1,4,2,12,13,7,0,,RSSSF (barb2020),
+2020,9,Ellerton,7,1,4,2,10,12,7,0,,RSSSF (barb2020),
+2020,10,St. Andrew Lions,7,1,4,2,10,13,7,0,,RSSSF (barb2020),
+2020,11,Silver Sands,7,2,0,5,7,19,6,0,,RSSSF (barb2020),
+2020,12,Brittons Hill,7,1,2,4,3,11,5,0,,RSSSF (barb2020),
 2023,1,Weymouth Wales,22,19,1,2,77,18,58,0,campeao,RSSSF (barb2023),
 2023,2,Ellerton,22,15,3,4,60,25,48,0,vice,RSSSF (barb2023),
 2023,3,Brittons Hill,22,13,3,6,43,29,42,0,,RSSSF (barb2023),

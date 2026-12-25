@@ -6,20 +6,19 @@
 - TABELAS_FORA: tabelas da página que não são da edição: (temporada, "página:linha") -> motivo.
 - EXPLICACOES: o que o relatório diz de cada edição (divergências que ficam, decisões).
 - REBAIXADOS_OUTRAS_FONTES: rebaixado que a página não marca: temporada -> (nome, fonte).
-- NAO_REBAIXADOS: rebaixamento que a página marca e depois desfaz: temporada -> (nome, motivo).
+- NAO_REBAIXADOS: rebaixamento que a página marca e depois desfaz: temporada -> (nome, motivo) ou lista.
+- NOTAS_LINHA: observação de uma linha da classificação: (temporada, clube) -> nota.
+- ORDEM_DESEMPATE: desempate que decide a posição de dois clubes: temporada -> [(vencedor, perdedor, nota)].
+- MEIO_TEMPORADA: de onde vêm a posição e os números da classificação quando a tabela não é a final (observação da edição).
 """
 from __future__ import annotations
 
 EXTRAS: dict[str, list[dict]] = {
-    # 1970/71: os dois empates Scotia x Police vêm sem placar ("drw"); a nota da página diz que somaram 4-4 e a tabela de
-    # confrontos dá "2?2" nos dois: entram como 2-2, como a tabela conta (dois empates, 4 gols para cada lado)
-    "1970/71": [
-        {"mandante": "Scotia", "visitante": "Police (Ilhas Cayman)", "gm": 2, "gv": 2, "fonte_id": "rsssf:cayman71:90",
-         "obs": "a página dá só \"drw\" (empate); o 2-2 vem da tabela de confrontos (\"2?2\") e da nota (os dois empates somaram 4-4)"},
-        {"mandante": "Police (Ilhas Cayman)", "visitante": "Scotia", "gm": 2, "gv": 2, "fonte_id": "rsssf:cayman71:157",
-         "obs": "a página dá só \"drw\" (empate); o 2-2 vem da tabela de confrontos (\"2?2\") e da nota (os dois empates somaram 4-4)"},
-    ],
+    # (1970/71: os dois empates Scotia x Police, que entravam aqui à mão como 2-2, agora vêm do leitor comum como "emp"; o
+    # 2-2 da tabela de confrontos vai pelo CORRIGE, para não ficar uma linha a mais por jogo: revisão de 24/12)
 }
+_DRW_1971 = ("a página dá só \"drw\" (empate); o 2-2 vem da tabela de confrontos (\"2?2\") e da nota (os dois empates "
+             "somaram 4-4)")
 _COLUNA = "o fim da nota do jogo de cima, na coluna da direita, grudava neste jogo"
 CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
     ("cayman71", 158): ("scoreline of 4-4; possibly both matches finished", "", _COLUNA),
@@ -48,6 +47,12 @@ CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
     ("cayman04", 158): ("[Mar ?]", "[date unknown]", "data só com o mês e \"?\": não herda a de 07/03"),
 }
 CORRIGE: dict[tuple[str, str], dict] = {
+    # 1970/71: os dois "Scotia drw Police" (rodadas 7 e 16): a tabela de confrontos dá "2?2" nos dois e a nota diz que somaram
+    # 4-4; entram como 2-2, como a tabela conta (obs_extra vai para a observação do jogo)
+    ("1970/71", "cayman71:90"): {"esp": "", "gm": 2, "gv": 2, "obs_extra": _DRW_1971,
+                                 "motivo": "\"drw\" sem placar; 2-2 pela tabela de confrontos (\"2?2\") e pela nota (4-4 nos dois)"},
+    ("1970/71", "cayman71:157"): {"esp": "", "gm": 2, "gv": 2, "obs_extra": _DRW_1971,
+                                  "motivo": "\"drw\" sem placar; 2-2 pela tabela de confrontos (\"2?2\") e pela nota (4-4 nos dois)"},
     # 1970/71: o W.O. dado ao The Braves contra o George Town Wanderers também foi anulado com os outros jogos dele
     ("1970/71", "cayman71:133"): {"esp": "anulado", "motivo": "o George Town Wanderers desistiu e todos os jogos dele foram "
                                                              "anulados (\"awarded 0-4, Wanderers forfeited; annulled\")"},
@@ -86,7 +91,7 @@ EXPLICACOES: dict[str, list[str]] = {
                 "o George Town Wanderers desistiu na 14ª rodada e todos os jogos dele foram anulados (\"[annulled]\"): ficam "
                 "nos jogos, sem valer, e fora da classificação",
                 "os dois empates Scotia x Police vêm sem placar (\"drw\"); a nota da página diz que somaram 4-4 e a tabela de "
-                "confrontos dá \"2?2\" nos dois: entram como 2-2 (EXTRAS), e a tabela fecha",
+                "confrontos dá \"2?2\" nos dois: entram como 2-2 (CORRIGE nos dois jogos lidos, uma linha por jogo), e a tabela fecha",
                 "os 4-0 \"probably awarded\" (provavelmente pontos dados, a página não confirma) ficam como placar, como a tabela "
                 "conta; a tabela de confrontos (que repete os jogos) sai da leitura",
                 "Royal Eagles é o Hadsphaltic Eagles (o mesmo clube: Royal Eagles, Eagles United, Hadsphaltic Eagles)"],
@@ -127,8 +132,13 @@ EXPLICACOES: dict[str, list[str]] = {
                 "McAlpine desistiu antes da temporada"],
     "1989/90": [_INC + "; o quadrangular final (\"Final Four\") dá a ordem dos quatro primeiros, com os números da tabela "
                 "da fase de liga (19/01)",
-                "o empate Scholars x Strikers do quadrangular vem sem placar (\"drw\") e fica de fora; o desempate do "
-                "rebaixamento (Boca Juniors 3-2 Nissan United) é entre clubes da 1ª divisão e entra como fase"],
+                "o empate Scholars x Strikers do quadrangular vem sem placar (\"drw\") e entra como empate sem placar "
+                "conhecido (a tabela do quadrangular também não tem os gols dele: \"missing goals match Apr 29\"); o desempate "
+                "do rebaixamento (Boca Juniors 3-2 Nissan United) é entre clubes da 1ª divisão e entra como fase",
+                "Boca Juniors 7º e Nissan United 8º pelo desempate do rebaixamento (\"Nissan and Boca (tied for seventh) play "
+                "off against eighth place and relegation\"; Boca 3-2, 06/06), com os números da tabela de 19/01 (CAY1-005)",
+                "o Soweto United, 9º, caiu (\"Soweto (ninth) relegated\"); o Nissan United perdeu o desempate mas ficou na 1ª "
+                "(\"relegated but reprieved\")"],
     "1990/91": [_INC + _TOPO + " (tabela da metade do campeonato, 27/12)"],
     "1991/92": [_INC + " (a tabela final)"],
     "1992/93": [_INC + " (a tabela de 25/01, já com o campeão); o Boca Juniors desistiu"],
@@ -164,7 +174,8 @@ EXPLICACOES: dict[str, list[str]] = {
                 "Scholars campeão na final, 2-2 e 6-5 nos pênaltis"],
     "2007/08": [_INC + " (a tabela de 23/05, a de 08/05 completada pela página com os jogos seguintes)"],
     "2009/10": ["Elite x Roma foi abandonado (briga) e jogado de novo (1-0): fica o 2º jogo"],
-    "2011/12": ["a página tem só a tabela final (nenhum jogo da 1ª divisão)"],
+    "2011/12": ["a página tem só a tabela final (nenhum jogo da 1ª divisão): os 84 jogos vêm do ogol (CAY1-007, regra da "
+                "D-78/D-139) e a tabela da RSSSF é a classificação; ela diverge dos jogos nos gols de três clubes (abaixo)"],
     "2015/16": ["Scholars x Sunset foi abandonado (chuva) e jogado de novo (4-0): fica o 2º jogo"],
     "2017/18": ["a 1ª e a 2ª divisão juntas num turno único de 14 clubes (13 jogos cada)"],
     "2018/19": ["Tigers x North Side (04/11/2018) foi abandonado depois de uma briga (10 expulsos) e a derrota por 0-3 foi "
@@ -178,6 +189,76 @@ EXPLICACOES: dict[str, list[str]] = {
                 "Roma United, da 2ª divisão, foram chamados para a 1ª"],
     "2025/26": ["campeão o Elite SC, um ponto à frente do Academy"],
 }
-REBAIXADOS_OUTRAS_FONTES: dict[str, tuple[str, str]] = {}
-# rebaixamento que a página marca na tabela e depois desfaz: temporada -> (nome, motivo)
-NAO_REBAIXADOS: dict[str, tuple[str, str]] = {}
+# (1989/90 Soweto United, 1990/91 Hadsphaltic Eagles e Ramoon's Rangers, 2013/14 Academy SC: o leitor comum já lê as notas
+# da página desde 24/12, CAY1-001 a CAY1-003; nada a pôr aqui)
+REBAIXADOS_OUTRAS_FONTES: dict[str, tuple[str, str] | list[tuple[str, str]]] = {}
+# rebaixamento que a página marca na tabela e depois desfaz: temporada -> (nome, motivo) ou [(nome, motivo), ...]
+# (CAY1-004; regra do 56be6d25: rebaixamento desfeito não marca; precedente D-140)
+NAO_REBAIXADOS: dict[str, tuple[str, str] | list[tuple[str, str]]] = {
+    "2008/09": ("Roma United", "a página de 2009/10 diz \"Roma FC enter instead of Latinos FC as the latter failed to meet "
+                               "certain requirements of the football association\" (cayman2010): jogou a 1ª divisão de 2009/10"),
+    "2016/17": ("Cayman Athletic SC", "a página diz \"later Cayman Brac were promoted (along with all other second level "
+                                      "clubs and relegated Cayman Athletic) as the top level was extended to 14 clubs\" "
+                                      "(cayman2017): jogou a 1ª divisão de 2017/18"),
+}
+# observação na linha da classificação: (temporada, clube) -> nota (CAY1-004: rebaixado pela tabela da página, que joga a 1ª
+# divisão da temporada seguinte sem a página dizer por quê)
+NOTAS_LINHA: dict[tuple[str, str], str] = {
+    ("1991/92", "East End United"): "joga a 1ª divisão de 1992/93 (a página marca \"Relegated\" e não explica: a liga "
+                                    "seguinte tem os mesmos 8 clubes, sem o Hurlstone FC e com o Bodden Town)",
+    ("2000/01", "Sunset FC"): "joga a 1ª divisão de 2001/02 (liga ampliada: de 8 para 13 clubes, em duas zonas)",
+    ("2023/24", "Future SC"): "joga a 1ª divisão de 2024/25 (liga ampliada: de 8 para 10 clubes, com Tigers, East End e "
+                              "Sunset promovidos)",
+}
+# desempate que decide a posição de dois clubes com os mesmos pontos (D-02, plano 2.2): temporada -> [(vencedor, perdedor,
+# nota)]; o vencedor fica logo acima do perdedor
+ORDEM_DESEMPATE: dict[str, list[tuple[str, str, str]]] = {
+    # CAY1-005: "Nissan and Boca (tied for seventh) play off against eighth place and relegation"; Boca 3-2 Nissan (06/06/1990)
+    "1989/90": [("Boca Juniors (Ilhas Cayman)", "Nissan United",
+                 "7º e 8º pelo desempate do rebaixamento (Boca Juniors 3-2 Nissan United, 06/06/1990); os números são da "
+                 "tabela de 19/01")],
+}
+# CAY1-006: de onde vêm a posição e os números da classificação nas edições com parte dos jogos em que a tabela não é a
+# final (vai para a observação da edição, depois de "classificação: ")
+MEIO_TEMPORADA: dict[str, str] = {
+    "1974/75": "a posição dos 2 primeiros é a do topo da tabela final (\"Top Final Table\"); os números de todos e a ordem dos "
+               "outros são da tabela de 04/11/1974, do meio da temporada (4 a 7 jogos por clube)",
+    "1975/76": "a posição dos 2 primeiros é a do topo da tabela final (\"Top Final Table\"); os números de todos e a ordem dos "
+               "outros são da tabela de 11/03/1976, de antes do fim (13 a 18 jogos por clube)",
+    "1976/77": "a posição é a da ordem final da página (\"Final Standings\"); os números são da tabela de 22/02/1977, de "
+               "antes do fim (11 a 13 jogos por clube)",
+    "1977/78": "a posição e os números são da tabela da metade do campeonato (\"Halfway Table\", 21/02/1978; 11 jogos por "
+               "clube); a página não tem a tabela final",
+    "1978/79": "a posição dos 2 primeiros é a do topo da tabela final (\"Top Final Table\"); os números de todos e a ordem dos "
+               "outros são da tabela da divisão da liga em duas, depois do 1º turno (\"Table at split\", 11 jogos por clube)",
+    "1979/80": "os 3 primeiros com a posição e os números do topo da tabela final (\"Top Final Table\"); os outros 7 com a "
+               "ordem e os números da tabela de 11/03/1980, de antes do fim (13 a 18 jogos por clube)",
+    "1980/81": "a posição e os números são da tabela de 11/11/1980, do começo do campeonato (2 a 5 jogos por clube); a "
+               "página não tem a tabela final",
+    "1981/82": "a posição dos 4 primeiros é a do topo da tabela final (\"Top Final Table\"); os números de todos e a ordem dos "
+               "outros são da tabela de 25/11/1981, do meio da temporada (5 a 7 jogos por clube)",
+    "1983/84": "a posição dos 2 primeiros é a do topo da tabela final (\"Top Final Table\"); os números de todos e a ordem dos "
+               "outros são da tabela de 13/02/1984, do meio da temporada (7 a 9 jogos por clube)",
+    "1984/85": "só os 3 primeiros têm posição (o topo da tabela final, \"Top Final Table\": o campeão com a campanha, o 2º e "
+               "o 3º só com a posição); os outros 10 clubes jogaram (estão nos jogos) e ficam fora da classificação (D-38)",
+    "1988/89": "a posição dos 2 primeiros é a do topo da tabela final (\"Top Final Table\"); os números de todos e a ordem dos "
+               "outros são da tabela de 17/02/1989, do meio da temporada (7 a 9 jogos por clube)",
+    "1989/90": "a posição dos 4 primeiros é a do quadrangular final (\"Final Four\"); a dos outros, a da tabela de 19/01/1990, "
+               "do meio da fase de liga (4 a 7 jogos por clube), de onde são os números de todos; 7º e 8º pelo desempate do "
+               "rebaixamento",
+    "1990/91": "a posição dos 3 primeiros é a do topo da tabela final (\"Top Final Table\"); os números de todos e a ordem dos "
+               "outros são da tabela da metade do campeonato (\"Reported Halfway Table\", 27/12/1990; 7 jogos por clube): por "
+               "isso o campeão CNB aparece com 9 pontos, atrás de dois clubes com 10",
+    "1992/93": "a posição e os números são da tabela de 25/01/1993 (11 a 12 jogos por clube), que já dá o campeão; a página "
+               "não tem a tabela final",
+    "1993/94": "a posição dos 2 primeiros é a do topo da tabela final (\"Top Final Table\"); os números de todos e a ordem dos "
+               "outros são da tabela da metade do campeonato (\"Halfway Table\", 20/10/1993; 6 jogos por clube)",
+    "1995/96": "a posição e os números são da tabela de 05/03/1996 (\"Reported Table\"; 13 a 14 jogos por clube), a última "
+               "da página, que não a dá como final",
+    "1996/97": "a posição e os números são da tabela de 17/03/1997 (13 a 14 jogos por clube), a última da página, que não a "
+               "dá como final",
+    "2006/07": "a fase alcançada e, dentro dela, as tabelas das zonas de 03/04/2007 (16 a 18 jogos por clube), as últimas da "
+               "página, que não as dá como finais",
+    "2007/08": "a posição e os números são da tabela de 23/05/2008 (a de 08/05 completada pela página com os jogos seguintes; "
+               "19 a 20 jogos por clube), que não é dada como final",
+}

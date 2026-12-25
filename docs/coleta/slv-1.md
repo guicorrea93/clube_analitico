@@ -412,7 +412,7 @@ Gerado por `python coleta/slv-1/importar.py`. Pacote em `data/coleta/slv-1/pacot
 
 ### 2006 Clausura
 
-- decidido fora de campo — Águila Alianza de El Salvador (2006-03-04): awarded 0-2; abandoned at 0-0 in 83'
+- decidido fora de campo — Águila Alianza de El Salvador (2006-03-04): awarded 0-2; abandoned at 0-0 in 83' due to crowd trouble
 
 ### 2006 Apertura
 
@@ -433,7 +433,7 @@ Gerado por `python coleta/slv-1/importar.py`. Pacote em `data/coleta/slv-1/pacot
 ### 2008 Apertura
 
 - ESPN: 73 jogos casados
-- decidido fora de campo — Nejapa FC Luis Ángel Firpo (2008-11-30): awarded 0-2; match abandoned at 0-0
+- decidido fora de campo — Nejapa FC Luis Ángel Firpo (2008-11-30): awarded 0-2; match abandoned at 0-0 due to crowd trouble caused by Firpo fans
 
 ### 2009 Clausura
 
@@ -442,7 +442,7 @@ Gerado por `python coleta/slv-1/importar.py`. Pacote em `data/coleta/slv-1/pacot
 ### 2009 Apertura
 
 - ESPN: 89 jogos casados
-- abandonado/suspenso, sem valer — Águila Alianza de El Salvador (2009-10-17): abandoned at 1-0 at half-time
+- abandonado/suspenso, sem valer — Águila Alianza de El Salvador (2009-10-17): abandoned at 1-0 at half-time due to rain
 
 ### 2010 Clausura
 
@@ -479,7 +479,7 @@ Gerado por `python coleta/slv-1/importar.py`. Pacote em `data/coleta/slv-1/pacot
 ### 2014 Clausura
 
 - ESPN: 94 jogos casados
-- decidido fora de campo — Alianza de El Salvador Águila (2014-04-02): awarded 2-0, originally 1-2, Águila
+- decidido fora de campo — Alianza de El Salvador Águila (2014-04-02): awarded 2-0, originally 1-2, Águila used ineligible player
 
 ### 2014 Apertura
 
@@ -501,7 +501,7 @@ Gerado por `python coleta/slv-1/importar.py`. Pacote em `data/coleta/slv-1/pacot
 ### 2016 Apertura
 
 - ESPN: 144 jogos casados
-- decidido fora de campo — Isidro Metapán Chalatenango (2016-10-01): awarded 0-2; originally 2-1, Isidro-Metapán
+- decidido fora de campo — Isidro Metapán Chalatenango (2016-10-01): awarded 0-2; originally 2-1, Isidro-Metapán fielded ineligible player
 
 ### 2017 Clausura
 
@@ -546,7 +546,7 @@ Gerado por `python coleta/slv-1/importar.py`. Pacote em `data/coleta/slv-1/pacot
 ### 2021 Apertura
 
 - ESPN: 144 jogos casados
-- decidido fora de campo — Luis Ángel Firpo Santa Tecla FC (2021-09-19): awarded 0-2; originally 0-0, LA Firpo used
+- decidido fora de campo — Luis Ángel Firpo Santa Tecla FC (2021-09-19): awarded 0-2; originally 0-0, LA Firpo used a suspended trainer
 
 ### 2022 Clausura
 
@@ -560,7 +560,7 @@ Gerado por `python coleta/slv-1/importar.py`. Pacote em `data/coleta/slv-1/pacot
 ### 2023 Clausura
 
 - ESPN: 138 jogos casados
-- abandonado/suspenso, sem valer — Alianza de El Salvador FAS (2023-05-20): abandoned at 0-0 in 20' due to a stampede in
+- abandonado/suspenso, sem valer — Alianza de El Salvador FAS (2023-05-20): abandoned at 0-0 in 20' due to a stampede in which at least 12 people were killed
 - não jogado — Águila Jocoro (2023-05-21)
 - não jogado — Once Deportivo de El Salvador Isidro Metapán (2023-05-21)
 
@@ -572,7 +572,7 @@ Gerado por `python coleta/slv-1/importar.py`. Pacote em `data/coleta/slv-1/pacot
 ### 2024 Clausura
 
 - ESPN: 145 jogos casados
-- decidido fora de campo — Jocoro Santa Tecla FC (2024-03-16): awarded 0-2; match not played due
+- decidido fora de campo — Jocoro Santa Tecla FC (2024-03-16): awarded 0-2; match not played due to suspension Jocoro
 
 ### 2024 Apertura
 

@@ -2,25 +2,24 @@ clube,regiao,cidade,pais,nomes_fonte
 AC Macouria,Macouria,Macouria,GUF,rsssf:AC Macouria:1985
 AJ Balata Abriba,Matoury,Matoury,GUF,ogol:AJ Balata Abriba:2023|rsssf:AJ Balata:2002|rsssf:AJ Balata Abriba:2023|rsssf:AJ Balata Abrida:1999|rsssf:Balata:2002|rsssf:Balata Abriba:2004-2010
 AJ Saint-Georges,Cayenne,Cayenne,GUF,ogol:AJ Saint-Georges:2011-2024|rsssf:AJ Saint Georges:1997-1999|rsssf:AJ Saint-Georges:1998|rsssf:AJ St-Georges:2002-2011|rsssf:AJ St.-Georges:2012-2023|rsssf:ASJ Saint Georges:1996|rsssf:Saint Georges:1996-1997|rsssf:Saint-Georges:1981-2009|rsssf:St Georges:2005|rsssf:St-Georges:2002-2006|rsssf:St.-Georges:2002-2003
-AOJ Mana,Mana,Mana,GUF,ogol:AO Javouhey de Mana:2011|rsssf:AOJ Mana:2013|rsssf:Mana:2011-2012
 AS Awala,Awala-Yalimapo,Awala-Yalimapo,GUF,rsssf:AS Awala:1996|rsssf:Awala:1996
 AS Etoile Matoury,Matoury,Matoury,GUF,ogol:Etoile Matoury:2017-2025|rsssf:AS Etoile Matoury:2015-2023
-AS Jahouvey,Mana,Mana,GUF,rsssf:ASJ Mana:1996-1999|rsssf:Mana:1996-1997
+AS Javouhey,Mana,Mana,GUF,ogol:AO Javouhey de Mana:2011|rsssf:AOJ Mana:2013|rsssf:ASJ Mana:1996-1999|rsssf:Mana:1996-2012
 AS Matoury,Matoury,Matoury,GUF,rsssf:AS Matoury:1985
 AS Oyapock,Saint-Georges-de-l'Oyapock,Saint-Georges-de-l'Oyapock,GUF,ogol:Oyapock:2011|rsssf:Oyapock:2005-2011
 AS Sinnamary,Sinnamary,Sinnamary,GUF,rsssf:AS Sinnamary:1985
-ASC Agouado,,,GUF,ogol:ASC Agouado:2011-2025|rsssf:ASC Agouado:1998-2022|rsssf:Agouado:2004-2012
+ASC Agouado,Apatou,Apatou,GUF,ogol:ASC Agouado:2011-2025|rsssf:ASC Agouado:1998-2022|rsssf:Agouado:2004-2012
 ASC Arc en Ciel,,,GUF,rsssf:ASC Arc en Ciel:2020
 ASC Black Stars,,,GUF,ogol:ASC Black Stars:2011|rsssf:Black Stars:2010-2012
-ASC Karib,,,GUF,ogol:ASC Karib:2021-2025|rsssf:ASC Karib:2021-2023
+ASC Karib,Cayenne,Cayenne,GUF,ogol:ASC Karib:2021-2025|rsssf:ASC Karib:2021-2023
 ASC Le Geldar,Kourou,Kourou,GUF,ogol:ASC Le Geldar:2011-2025|rsssf:ASC Geldar:1997-2002|rsssf:ASC Gelder:1999|rsssf:ASC Le Geldar:1998-2023|rsssf:Geldar:1997-2014|rsssf:Geldar Kourou:1981|rsssf:Gildar:1997|rsssf:Le Geldar:1996-2009
-ASC Ouest,,,GUF,ogol:ASC Ouest:2018-2022|rsssf:ASC Ouest:2018-2022
+ASC Ouest,Saint-Laurent-du-Maroni,Saint-Laurent-du-Maroni,GUF,ogol:ASC Ouest:2018-2022|rsssf:ASC Ouest:2018-2022
 ASC Remire,Remire-Montjoly,Remire-Montjoly,GUF,ogol:ASC Rémire:2011-2025|rsssf:ASC Remire:1999-2023|rsssf:Remire:2003-2014|rsssf:Rémire:2003-2006
 ASL Sport Guyanais,Cayenne,Cayenne,GUF,ogol:Sport Guyanais:2023|rsssf:ASI Sport Guyanais:1997|rsssf:ASL Sport Guyanais:2023|rsssf:Sport Guyanais:1981-2002
 ASU Grand Santi,Grand-Santi,Grand-Santi,GUF,ogol:Grand Santi:2017-2025|rsssf:ASU Grand Santi:2013-2023|rsssf:Grand Santi:2014
 CSC de Cayenne,Cayenne,Cayenne,GUF,ogol:CSC de Cayenne:2011-2025|rsssf:AS Club Colonial:1996|rsssf:CSC Cayenne:2009-2023|rsssf:CSCC:2006-2012|rsssf:Club Colonial:1981-2004|rsssf:Colonial:2002-2005
-Cosma Foot,,,GUF,ogol:COSMA Foot:2025|rsssf:Cosma:2002|rsssf:Cosma Foot:2002-2016
-Dynamo de Soula,,,GUF,ogol:Dynamo de Soula:2022|rsssf:Dynamo de Soula:2022
+Cosma Foot,Saint-Laurent-du-Maroni,Saint-Laurent-du-Maroni,GUF,ogol:COSMA Foot:2025|rsssf:Cosma:2002|rsssf:Cosma Foot:2002-2016
+Dynamo de Soula,Macouria,Macouria,GUF,ogol:Dynamo de Soula:2022|rsssf:Dynamo de Soula:2022
 ED Matoury,Matoury,Matoury,GUF,rsssf:ED Matoury:1992
 EF Iracoubo,Iracoubo,Iracoubo,GUF,ogol:EF Iracoubo:2011-2022|rsssf:EF Iracoubo:1996-2022|rsssf:Iracoubo:1981-2014
 FC Charvein,Mana,Mana,GUF,ogol:FC Charvein Mana:2022|rsssf:FC Charvein:2022
@@ -29,7 +28,7 @@ FC Oyapock,Saint-Georges-de-l'Oyapock,Saint-Georges-de-l'Oyapock,GUF,ogol:Oyapoc
 FC Spatial,,,GUF,rsssf:FC Spatial:1996-1998|rsssf:Spatial:1996-1997
 KC Kourou,Kourou,Kourou,GUF,rsssf:KC Kourou:1981
 Kourou FC,Kourou,Kourou,GUF,ogol:Kourou FC:2017-2018|rsssf:Kourou FC:2014-2018
-Loyola OC,,,GUF,ogol:Loyola Omnisports:2021-2025|rsssf:Loyola OC:2021-2023
+Loyola OC,Remire-Montjoly,Remire-Montjoly,GUF,ogol:Loyola Omnisports:2021-2025|rsssf:Loyola OC:2021-2023
 Mana SMA,Mana,Mana,GUF,rsssf:Mana SMA:1985
 Maroni,,,GUF,rsssf:Maroni:1990
 Olympique de Cayenne,Cayenne,Cayenne,GUF,ogol:Ol. de Cayenne:2011-2025|rsssf:Olympique:1981-2012|rsssf:Olympique de Cayenne:2016-2023

@@ -56,6 +56,8 @@ class Edicao:
     torneios: bool = False
     pts_vitoria: int = 3
     pts_empate: int = 1
+    # pontos_empate e pontos_derrota do edicoes.csv (vazias valem 1 e 0; revisão de 24/12, AIA1-001)
+    col_pontos: tuple[int | None, int | None] = (None, None)
 
     @property
     def pontos_vitoria(self) -> int:
@@ -181,3 +183,5 @@ _POR["2019"].sem_campeao = ("campeonato abandonado (lista da RSSSF: \"apparently
 _POR["1998/99"].pontos_fora = "3 por vitória, 2 pelo empate com gols e 1 pelo empate sem gols (a página)"
 _POR["2000/01"].pts_vitoria, _POR["2000/01"].pts_empate = 5, 3
 _POR["2000/01"].pontos_fora = "5 por vitória e 3 pelo empate (\"5-3-0 point system\", a página)"
+_POR["2000/01"].col_pontos = (3, 0)
+_POR["1998/99"].col_pontos = (2, 0)   # o empate com gols; o 0-0 valia 1 (a nota da observação)

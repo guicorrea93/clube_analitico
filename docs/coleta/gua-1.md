@@ -318,7 +318,7 @@ Gerado por `python coleta/gua-1/importar.py`. Pacote em `data/coleta/gua-1/pacot
 
 ### 2000 Clausura
 
-- decidido fora de campo — Santa Lucía Cotzumalguapa Sacachispas (2000-01-23): awarded 0-3; orginally 4-3;
+- decidido fora de campo — Santa Lucía Cotzumalguapa Sacachispas (2000-01-23): awarded 0-3; orginally 4-3; Sta. Lucia fielded ineligible player (Fabian Cueno)
 
 ### 2000 Apertura
 
@@ -326,7 +326,7 @@ Gerado por `python coleta/gua-1/importar.py`. Pacote em `data/coleta/gua-1/pacot
 
 ### 2001 Clausura
 
-- abandonado/suspenso, sem valer — USAC Aurora de Guatemala (2001-04-07): abandoned at 0-0 in 33' when Universidad fans
+- abandonado/suspenso, sem valer — USAC Aurora de Guatemala (2001-04-07): abandoned at 0-0 in 33' when Universidad fans started throwing objects on the pitch
 
 ### 2001 Reordenamiento
 
@@ -334,11 +334,11 @@ Gerado por `python coleta/gua-1/importar.py`. Pacote em `data/coleta/gua-1/pacot
 
 ### 2002 Clausura
 
-- decidido fora de campo — Cobán Imperial Zacapa (2002-02-17): awarded 0-1; originally 5-1 but Coban
+- decidido fora de campo — Cobán Imperial Zacapa (2002-02-17): awarded 0-1; originally 5-1 but Coban fielded suspended player (Eddy Cabrera)
 
 ### 2002 Apertura
 
-- decidido fora de campo — Xelajú MC Cobán Imperial (2002-08-04): awarded 0-3; originally 2-1 but
+- decidido fora de campo — Xelajú MC Cobán Imperial (2002-08-04): awarded 0-3; originally 2-1 but Xelajú fielded suspended player
 
 ### 2003 Clausura
 
@@ -348,7 +348,7 @@ Gerado por `python coleta/gua-1/importar.py`. Pacote em `data/coleta/gua-1/pacot
 
 ### 2003 Apertura
 
-- decidido fora de campo — Jalapa Zacapa (2003-09-07): awarded 3-0; abandoned at 1-1 in
+- decidido fora de campo — Jalapa Zacapa (2003-09-07): awarded 3-0; abandoned at 1-1 in 79' when Zacapa had only 5 players left
 - decidido fora de campo — Zacapa Antigua GFC (2003-09-21): awarded 0-3; originally 3-2
 
 ### 2004 Clausura
@@ -474,12 +474,12 @@ Gerado por `python coleta/gua-1/importar.py`. Pacote em `data/coleta/gua-1/pacot
 ### 2018 Apertura
 
 - ESPN: 142 jogos casados
-- decidido fora de campo — Cobán Imperial Guastatoya (2018-12-05): awarded 0-3; abandoned at 0-0 in 85'
+- decidido fora de campo — Cobán Imperial Guastatoya (2018-12-05): awarded 0-3; abandoned at 0-0 in 85' after referee was hit by a bottle
 
 ### 2019 Clausura
 
 - ESPN: 142 jogos casados
-- decidido fora de campo — Sanarate Siquinalá (2019-02-03): awarded 0-3; originally 1-0, Sanarate
+- decidido fora de campo — Sanarate Siquinalá (2019-02-03): awarded 0-3; originally 1-0, Sanarate ignored suspension of a staff member
 
 ### 2019 Apertura
 
@@ -488,8 +488,8 @@ Gerado por `python coleta/gua-1/importar.py`. Pacote em `data/coleta/gua-1/pacot
 ### 2020 Clausura
 
 - ESPN: 78 jogos casados
-- decidido fora de campo — Sanarate Mixco (2020-03-08): awarded 0-3; originally 2-1; Sanarate
-- decidido fora de campo — Antigua GFC Sanarate (2020-03-15): awarded 3-0; originally 2-1; Sanarate
+- decidido fora de campo — Sanarate Mixco (2020-03-08): awarded 0-3; originally 2-1; Sanarate fielded 4 ineligible players
+- decidido fora de campo — Antigua GFC Sanarate (2020-03-15): awarded 3-0; originally 2-1; Sanarate fielded 6 ineligible players; Sanarate 3 points deducted
 
 ### 2020 Apertura
 
@@ -498,7 +498,7 @@ Gerado por `python coleta/gua-1/importar.py`. Pacote em `data/coleta/gua-1/pacot
 ### 2021 Clausura
 
 - ESPN: 110 jogos casados
-- abandonado/suspenso, sem valer — Santa Lucía Cotzumalguapa Guastatoya (2021-05-13): abandoned at 1-0 at half-time due to
+- abandonado/suspenso, sem valer — Santa Lucía Cotzumalguapa Guastatoya (2021-05-13): abandoned at 1-0 at half-time due to heavy rain
 
 ### 2021 Apertura
 

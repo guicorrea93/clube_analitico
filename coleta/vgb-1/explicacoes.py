@@ -94,7 +94,7 @@ EXPLICACOES: dict[str, list[str]] = {
                 "a final (Ballstars 0-1 Islanders); a classificação é pela fase alcançada e a ordem das tabelas dos grupos"],
     "2015/16": ["torneio de 9 por lado (\"Nine a Side Tournament\"), que a lista põe no BVI Championship: as tabelas dos grupos "
                 "da página são da metade da fase; dos jogos de depois, 2 vêm sem placar e Ballstarz \"drw\" Sugar Boys "
-                "(empate sem placar) fica de fora; as semifinais, a disputa do 3º lugar e a final estão completas; a "
+                "(empate sem placar) entra como empate sem gols conhecidos; as semifinais, a disputa do 3º lugar e a final estão completas; a "
                 "classificação é pela fase alcançada",
                 "a Virgin Gorda Football League 2015, no fim da página, é a liga local e fica de fora"],
     "2016/17": ["Panthers x Sugar Boys de 19/11/2016 não foi jogado (\"n/p\") e foi remarcado para 22/01/2017: fica o jogo "

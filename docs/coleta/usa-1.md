@@ -242,14 +242,14 @@ Gerado por `python coleta/usa-1/importar.py`. Pacote em `data/coleta/usa-1/pacot
 
 ### 2000
 
-- sem ocorrências
+- corrigido — Sporting Kansas City x Los Angeles Galaxy (2000-10-06): minijogo de desempate ("Third Leg Minigame"), jogo à parte no dia do 3º jogo
 
 ### 2001
 
-- não jogado — Colorado Rapids Columbus Crew (2001-09-12)
-- não jogado — DC United FC Dallas (2001-09-12)
-- não jogado — New York Red Bulls Miami Fusion (2001-09-12)
-- não jogado — Los Angeles Galaxy San Jose Earthquakes (2001-09-12)
+- não jogado — Colorado Rapids Columbus Crew (s/d)
+- não jogado — DC United FC Dallas (s/d)
+- não jogado — New York Red Bulls Miami Fusion (s/d)
+- não jogado — Los Angeles Galaxy San Jose Earthquakes (s/d)
 - não jogado — New England Revolution New York Red Bulls (2001-09-15)
 - não jogado — DC United Miami Fusion (2001-09-15)
 - não jogado — Columbus Crew Tampa Bay Mutiny (2001-09-15)
@@ -351,13 +351,13 @@ Gerado por `python coleta/usa-1/importar.py`. Pacote em `data/coleta/usa-1/pacot
 ### 2022
 
 - ESPN: 489 jogos casados
-- abandonado/suspenso, sem valer — Charlotte FC Columbus Crew (2022-07-30): abandoned at 0-0 in 16' due to
+- abandonado/suspenso, sem valer — Charlotte FC Columbus Crew (2022-07-30): abandoned at 0-0 in 16' due to lightning
 
 ### 2023
 
 - ESPN: 521 jogos casados
 - abandonado/suspenso, sem valer — FC Dallas St. Louis City SC (2023-05-06): abandoned at 0-0 in 50' due to lightning
-- abandonado/suspenso, sem valer — Colorado Rapids Portland Timbers (2023-07-04): abandoned at 0-0 at half-time due to
+- abandonado/suspenso, sem valer — Colorado Rapids Portland Timbers (2023-07-04): abandoned at 0-0 at half-time due to inclement weather
 - não jogado — FC Cincinnati New York Red Bulls (2023-11-11)
 - não jogado — Philadelphia Union New England Revolution (2023-11-12)
 - não jogado — Orlando City Nashville SC (2023-11-12)
@@ -367,7 +367,7 @@ Gerado por `python coleta/usa-1/importar.py`. Pacote em `data/coleta/usa-1/pacot
 ### 2024
 
 - ESPN: 522 jogos casados
-- abandonado/suspenso, sem valer — Philadelphia Union Seattle Sounders (2024-03-09): abandoned at 0-0 in 6' due to
+- abandonado/suspenso, sem valer — Philadelphia Union Seattle Sounders (2024-03-09): abandoned at 0-0 in 6' due to waterlogged pitch
 
 ### 2025
 

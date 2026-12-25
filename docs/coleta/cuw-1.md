@@ -19,7 +19,7 @@ Gerado por `python coleta/cuw-1/importar.py`. Pacote em `data/coleta/cuw-1/pacot
 | 1922/23 | 7 | 33 (33) | 65 | 0 | 1 / 0 | Sparta | RSSSF (nedant23) |
 | 1923/24 | 0 | 0 (0) | 0 | 0 | 0 / 0 | None | - |
 | 1924/25 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Sparta | lista de campeões da RSSSF (campeão e vice) |
-| 1925/26 | 6 | 13 (13) | 8 | 0 | 0 / 0 | Jong Holland | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1925/26 | 6 | 14 (14) | 8 | 0 | 0 / 0 | Jong Holland | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1926/27 | 0 | 0 (0) | 0 | 0 | 0 / 0 | D.F.C. | lista de campeões da RSSSF (campeão e vice) |
 | 1928 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Jong Holland | lista de campeões da RSSSF (campeão e vice) |
 | 1929 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Asiento | lista de campeões da RSSSF (campeão e vice) |
@@ -89,10 +89,10 @@ Gerado por `python coleta/cuw-1/importar.py`. Pacote em `data/coleta/cuw-1/pacot
 | 2000 | 10 | 60 (60) | 137 | 2 | 0 / 0 | Jong Colombia | RSSSF (nedant00) |
 | 2001/02 | 10 | 113 (203) | 255 | 1 | 3 / 0 | Centro Barber | RSSSF (nedant02 + jogos da fase final) |
 | 2002/03 | 10 | 111 (201) | 260 | 0 | 3 / 0 | Centro Barber | RSSSF (nedant03 + jogos da fase final) |
-| 2003/04 | 10 | 94 (94) | 240 | 1 | 0 / 2 | Centro Barber | RSSSF (nedant04 + jogos da fase final) |
-| 2004/05 | 10 | 108 (108) | 275 | 38 | 1 / 2 | Centro Barber | RSSSF (nedant05 + jogos da fase final) |
+| 2003/04 | 10 | 95 (95) | 240 | 1 | 1 / 1 | Centro Barber | RSSSF (nedant04 + jogos da fase final) |
+| 2004/05 | 10 | 108 (108) | 279 | 38 | 1 / 2 | Centro Barber | RSSSF (nedant05 + jogos da fase final) |
 | 2005/06 | 10 | 92 (182) | 207 | 0 | 1 / 0 | Undeba | RSSSF (nedant06) |
-| 2006/07 | 10 | 110 (199) | 315 | 0 | 2 / 1 | Centro Barber | RSSSF (nedant07 + jogos da fase final) |
+| 2006/07 | 10 | 111 (200) | 315 | 0 | 3 / 0 | Centro Barber | RSSSF (nedant07 + jogos da fase final) |
 | 2007/08 | 10 | 97 (187) | 268 | 129 | 2 / 0 | Undeba | RSSSF (nedant08 + jogos da fase final) |
 | 2009 | 12 | 154 (153) | 412 | 323 | 3 / 0 | Hubentut Fortuna | RSSSF (nedant09 + jogos da fase final) |
 | 2009/10 | 11 | 132 (131) | 407 | 166 | 2 / 1 | Hubentut Fortuna | RSSSF (nedant2010 + jogos da fase final) |
@@ -137,14 +137,16 @@ Gerado por `python coleta/cuw-1/importar.py`. Pacote em `data/coleta/cuw-1/pacot
 
 ### 1925/26
 
+- corrigido — Sparta x Stormvogels de Willemstad (None): jogo do Sparta, que desistiu e teve todos os resultados anulados («withdrew; all results annulled»): fora da soma
 - anulado — Sparta 1-1 Volharding de Willemstad (1925-08-23): annulled
 - anulado — Paramaribo 0-0 Sparta (1925-09-13): annulled
 - anulado — Jong Holland 0-0 Volharding de Willemstad (1925-09-27): annulled
 - anulado — Sparta 2-1 Jong Holland (1925-10-11): annulled
 - anulado — Volharding de Willemstad 5-0 D.F.C. (1925-10-18): annulled
 - anulado — Sparta 7-0 D.F.C. (1925-11-01): annulled
-- anulado — Volharding de Willemstad 0-0 Stormvogels de Willemstad (s/d): annulled
-- anulado — Volharding de Willemstad 0-0 Paramaribo (s/d): annulled
+- anulado — Volharding de Willemstad 0-0 Stormvogels de Willemstad (s/d): annulled; data entre 08/11/1925 e 19/12/1925 (a página dá só o intervalo)
+- anulado — Sparta Stormvogels de Willemstad (s/d): annulled; probably 1-1; data entre 08/11/1925 e 19/12/1925 (a página dá só o intervalo)
+- anulado — Volharding de Willemstad 0-0 Paramaribo (s/d): annulled; data entre 08/11/1925 e 19/12/1925 (a página dá só o intervalo)
 
 ### 1926/27
 
@@ -194,7 +196,7 @@ Gerado por `python coleta/cuw-1/importar.py`. Pacote em `data/coleta/cuw-1/pacot
 - não jogado — Volharding de Willemstad Asiento (1938-07-11)
 - não jogado — Scherpenheuvel Hollandia (1938-09-05)
 - não jogado — Asiento R.C.C. (1938-09-26)
-- não jogado — Scherpenheuvel Hercules (1938-09-26)
+- não jogado — Scherpenheuvel Hercules (Curaçao) (1938-09-26)
 - abandonado/suspenso, sem valer — S.U.B.T. Hollandia (1938-10-31)
 - abandonado/suspenso, sem valer — Asiento Hollandia (1938-12-05): abandoned at 3-1
 - não jogado — Hollandia R.C.C. (1938-12-19)
@@ -298,14 +300,14 @@ Gerado por `python coleta/cuw-1/importar.py`. Pacote em `data/coleta/cuw-1/pacot
 
 ### 1965/66
 
-- abandonado/suspenso, sem valer — Jong Colombia Veendam de Willemstad (1965-10-13): annulled, Jong Colombia won 3-1 but Oct 15]                                 used suspended player Hubert Constancia
+- não jogado — Jong Colombia Veendam de Willemstad (1965-10-13): annulled, Jong Colombia won 3-1 but used suspended player Hubert Constancia
 
 ### 1966/67
 
 - Sithoc x Veendam: um jogo entre eles falta na página (a tabela o conta, empate 1-1)
 - tabela publicada x jogos — nedant67:69: Sithoc tabela [14, 5, 5, 4, 20, 18] jogos [13, 5, 4, 4, 19, 17] — a diferença vem de Veendam de Willemstad x Sithoc (1966-08-15), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — nedant67:69: Veendam de Willemstad tabela [14, 3, 6, 5, 19, 25] jogos [13, 3, 5, 5, 18, 24] — a diferença vem de Veendam de Willemstad x Sithoc (1966-08-15), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- abandonado/suspenso, sem valer — Veendam de Willemstad Sithoc (1966-08-15): abandoned at 1-1 in 78' due to unplayable pitch; Aug 19]                                 replayed Oct 7
+- abandonado/suspenso, sem valer — Veendam de Willemstad Sithoc (1966-08-15): abandoned at 1-1 in 78' due to unplayable pitch; replayed Oct 7
 - abandonado/suspenso, sem valer — Veendam de Willemstad 1-1 Sithoc (1966-10-07): replay abandoned match Aug 15; jogo repetido (o primeiro foi suspenso)
 
 ### 1967/68
@@ -443,40 +445,32 @@ Gerado por `python coleta/cuw-1/importar.py`. Pacote em `data/coleta/cuw-1/pacot
 - a página traz jogos só com o resultado ("lt", "bt") ou sem resultado ("-"); ficam fora, e a tabela publicada os conta: por isso clubes com um jogo a menos
 - Centro Barber, Victory Boys e Jong Colombia: placares da página com dois gols de diferença da tabela
 - a repescagem contra clube da 2ª divisão fica fora
-- tabela publicada x jogos — nedant04:57: Centro Barber tabela [18, 11, 6, 1, 47, 9] jogos [18, 11, 6, 1, 47, 11] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — nedant04:57: Victory Boys tabela [18, 9, 7, 2, 32, 17] jogos [18, 9, 7, 2, 34, 17] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- tabela publicada x jogos — nedant04:57: Centro Barber tabela [18, 11, 6, 1, 47, 9] jogos [18, 11, 6, 1, 47, 11] — a outra tabela publicada (nedant04) fecha com os jogos: o erro é desta tabela
+- tabela publicada x jogos — nedant04:57: Victory Boys tabela [18, 9, 7, 2, 32, 17] jogos [18, 9, 7, 2, 34, 17] — a outra tabela publicada (nedant04) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — nedant04:57: Jong Colombia tabela [18, 7, 3, 8, 26, 21] jogos [18, 7, 3, 8, 24, 21] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — nedant04:57: Santa Cruz de Curaçao tabela [17, 4, 3, 10, 10, 38] jogos [16, 3, 3, 10, 10, 38] — faltam 1 jogo(s) do clube na página
 - tabela publicada x jogos — nedant04:57: Centro Dominguito tabela [17, 3, 4, 10, 11, 24] jogos [16, 3, 4, 9, 11, 24] — faltam 1 jogo(s) do clube na página
-- tabela publicada x jogos — nedant04:314: Victory Boys tabela [3, 2, 1, 0, 4, 1] jogos [2, 2, 0, 0, 4, 1] — faltam 1 jogo(s) do clube na página
-- tabela publicada x jogos — nedant04:314: Sithoc tabela [3, 0, 2, 1, 1, 2] jogos [2, 0, 1, 1, 1, 2] — faltam 1 jogo(s) do clube na página
 - não jogado — Sithoc Undeba (2003-12-14): referee dns
+- empate sem placar conhecido — Sithoc Victory Boys (2004-05-07)
 
 ### 2004/05
 
 - a página traz jogos só com o resultado ("lt", "bt") ou sem resultado ("-"); ficam fora, e a tabela publicada os conta: por isso clubes com um jogo a menos
 - a repescagem contra clube da 2ª divisão fica fora
-- tabela publicada x jogos — nedant05:46: Victory Boys tabela [17, 10, 6, 1, 39, 15] jogos [16, 9, 6, 1, 35, 15] — a outra tabela publicada (nedant05) fecha com os jogos: o erro é desta tabela
-- tabela publicada x jogos — nedant05:46: Centro Dominguito tabela [17, 8, 5, 4, 18, 19] jogos [16, 8, 5, 3, 18, 15] — a outra tabela publicada (nedant05) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — nedant05:46: Jong Holland tabela [18, 3, 6, 9, 11, 17] jogos [18, 3, 6, 9, 11, 18] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — nedant05:46: Santa Cruz de Curaçao tabela [17, 2, 1, 14, 16, 43] jogos [17, 2, 1, 14, 17, 43] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — nedant05:372: Victory Boys tabela [3, 2, 0, 1, 1, 2] jogos [2, 1, 0, 1, 1, 2] — a outra tabela publicada (nedant05) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — nedant05:372: Jong Colombia tabela [3, 0, 1, 2, 1, 2] jogos [2, 0, 1, 1, 1, 2] — a outra tabela publicada (nedant05) fecha com os jogos: o erro é desta tabela
-- abandonado/suspenso, sem valer — Centro Dominguito 0-4 Victory Boys (2004-11-26): abandoned at 0-4 in 72';
 
 ### 2005/06
 
-- não jogado — Victory Boys S.U.B.T. (2006-03-19): annulled, originally 1-1; May 6, replay]                                Victory Boys fielded
-- abandonado/suspenso, sem valer — Undeba Centro Barber (2006-03-26): abandoned at 1-0 (due to
+- não jogado — Victory Boys S.U.B.T. (2006-03-19): annulled, originally 1-1; Victory Boys fielded suspended Germain Permit
+- abandonado/suspenso, sem valer — Undeba Centro Barber (2006-03-26): abandoned at 1-0 (due to electricity failure?)
 
 ### 2006/07
 
 - a página traz jogos só com o resultado ("lt", "bt") ou sem resultado ("-"); ficam fora, e a tabela publicada os conta: por isso clubes com um jogo a menos
-- tabela publicada x jogos — nedant07:50: Undeba tabela [18, 9, 3, 6, 34, 21] jogos [17, 9, 2, 6, 34, 21] — a outra tabela publicada (nedant07) fecha com os jogos: o erro é desta tabela
-- tabela publicada x jogos — nedant07:50: Sithoc tabela [18, 8, 5, 5, 27, 21] jogos [17, 8, 4, 5, 27, 21] — a outra tabela publicada (nedant07) fecha com os jogos: o erro é desta tabela
-- tabela publicada x jogos — nedant07:50: Jong Holland tabela [17, 2, 5, 10, 11, 34] jogos [16, 2, 4, 10, 11, 34] — faltam 1 jogo(s) do clube na página
-- tabela publicada x jogos — nedant07:50: Centro Dominguito tabela [18, 3, 4, 11, 20, 35] jogos [17, 3, 3, 11, 20, 35] — a diferença vem de Centro Dominguito x Sithoc (2006-12-08), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- abandonado/suspenso, sem valer — Centro Dominguito 0-0 Sithoc (2006-12-08): abandoned at 0-0 in 80' after Dominguito Dec 9]                                    walked off; first awarded to Sithoc but
+- empate sem placar conhecido — Undeba Jong Holland (2007-03-07)
 
 ### 2007/08
 
@@ -485,13 +479,13 @@ Gerado por `python coleta/cuw-1/importar.py`. Pacote em `data/coleta/cuw-1/pacot
 ### 2009
 
 - a repescagem contra clube da 2ª divisão fica fora
-- não jogado — Centro Hubenil Mahuma Centro Barber (2009-05-07): annulled; originally 1-2; Barber
+- não jogado — Centro Hubenil Mahuma Centro Barber (2009-05-07): annulled; originally 1-2; Barber fielded ineligible players Doran and Isenia; match not replayed
 
 ### 2009/10
 
 - Sithoc: um gol a mais nos jogos da página do que na tabela da fase final
 - tabela publicada x jogos — nedant2010:525: Sithoc tabela [3, 0, 1, 2, 1, 5] jogos [3, 0, 1, 2, 2, 5] — a outra tabela publicada (nedant2010) fecha com os jogos: o erro é desta tabela
-- abandonado/suspenso, sem valer — Centro Dominguito Centro Barber (2009-12-20): annulled; originally 2-1, Ashar Bernardus 1-1,                      Dominguito fielded suspended
+- não jogado — Centro Dominguito Centro Barber (2009-12-20): annulled; originally 2-1, Dominguito fielded suspended player (Ashar Bernardus); match cancelled entirely
 
 ### 2010/11
 
@@ -504,8 +498,8 @@ Gerado por `python coleta/cuw-1/importar.py`. Pacote em `data/coleta/cuw-1/pacot
 ### 2013
 
 - a repescagem contra clube da 2ª divisão fica fora
-- decidido fora de campo — Vesta Hubentut Fortuna (2013-04-06): awarded 3-0; originally 1-3,
-- decidido fora de campo — Centro Dominguito Hubentut Fortuna (2013-07-13): awarded 3-0; originally 0-1,
+- decidido fora de campo — Vesta Hubentut Fortuna (2013-04-06): awarded 3-0; originally 1-3, Hubentut used ineligible player
+- decidido fora de campo — Centro Dominguito Hubentut Fortuna (2013-07-13): awarded 3-0; originally 0-1, Hubentut used ineligible player
 
 ### 2014
 
@@ -514,7 +508,7 @@ Gerado por `python coleta/cuw-1/importar.py`. Pacote em `data/coleta/cuw-1/pacot
 ### 2015
 
 - a repescagem contra clube da 2ª divisão fica fora
-- abandonado/suspenso, sem valer — Centro Dominguito Victory Boys (2015-09-26): abandoned at 1-1 in first half after
+- abandonado/suspenso, sem valer — Centro Dominguito Victory Boys (2015-09-26): abandoned at 1-1 in first half after Victory Boys player attacked linesman
 
 ### 2016
 
@@ -529,11 +523,11 @@ Gerado por `python coleta/cuw-1/importar.py`. Pacote em `data/coleta/cuw-1/pacot
 ### 2017/18
 
 - decidido fora de campo — Hubentut Fortuna Scherpenheuvel (2017-12-01): awarded 0-3, originally 1-1
-- decidido fora de campo — Inter Willemstad Victory Boys (2018-02-24): awarded 3-0, originally 0-4; Victory Boys Feb 25]                                     fielded suspended player (Jonathan Libiana)
+- decidido fora de campo — Inter Willemstad Victory Boys (2018-02-24): awarded 3-0, originally 0-4; Victory Boys fielded suspended player (Jonathan Libiana)
 
 ### 2018/19
 
-- decidido fora de campo — Centro Dominguito Inter Willemstad (2019-03-23): awarded 0-0; abandoned at 0-0 in 65' for
+- decidido fora de campo — Centro Dominguito Inter Willemstad (2019-03-23): awarded 0-0; abandoned at 0-0 in 65' for "security reasons"; Centro Dominguito had only 8 players left
 - decidido fora de campo — Jong Holland Scherpenheuvel (2019-07-08): awarded 0-0; not played due to a conflict between referees and FFK
 
 ### 2019/20
@@ -542,8 +536,8 @@ Gerado por `python coleta/cuw-1/importar.py`. Pacote em `data/coleta/cuw-1/pacot
 
 ### 2021
 
-- decidido fora de campo — Undeba Inter Willemstad (2021-07-17): awarded 0-3; originally 4-1, Undeba used
-- decidido fora de campo — Inter Willemstad S.U.B.T. (2021-11-19): awarded 0-3; originally 6-0; Inter
+- decidido fora de campo — Undeba Inter Willemstad (2021-07-17): awarded 0-3; originally 4-1, Undeba used unregistered player
+- decidido fora de campo — Inter Willemstad S.U.B.T. (2021-11-19): awarded 0-3; originally 6-0; Inter used ineligible player
 
 ### 2022
 

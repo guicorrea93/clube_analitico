@@ -115,12 +115,12 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1993/94,2,Arsenal (Guadalupe),,,,,,,,,vice,lista de campeões da RSSSF (guadchamp.html),
 1994/95,1,Arsenal (Guadalupe),,,,,,,,,campeao,lista de campeões da RSSSF (guadchamp.html),
 1995/96,1,Etoile de Morne-à-l'Eau,,,,,,,,,campeao,lista de campeões da RSSSF (guadchamp.html),
-1996/97,1,Etoile de Morne-à-l'Eau,,,,,,,61,,campeao,"RSSSF (martinguad97, tabela parcial)",3º na tabela conjunta das Antilhas
-1996/97,2,Red Star (Guadalupe),,,,,,,57,,vice,"RSSSF (martinguad97, tabela parcial)",4º na tabela conjunta das Antilhas
-1996/97,3,Arsenal (Guadalupe),,,,,,,54,,,"RSSSF (martinguad97, tabela parcial)",5º na tabela conjunta das Antilhas
-1996/97,4,Siroco,,,,,,,46,,,"RSSSF (martinguad97, tabela parcial)",7º na tabela conjunta das Antilhas
-1996/97,5,Racing Club (Guadalupe),,,,,,,41,,,"RSSSF (martinguad97, tabela parcial)",10º na tabela conjunta das Antilhas
-1996/97,6,CS Bouillante,,,,,,,34,,,"RSSSF (martinguad97, tabela parcial)",12º na tabela conjunta das Antilhas
+1996/97,1,Etoile de Morne-à-l'Eau,,,,,,,61,,campeao,"RSSSF (martinguad97, tabela parcial)",1º clube de Guadalupe; 3º na tabela conjunta das Antilhas
+1996/97,2,Red Star (Guadalupe),,,,,,,57,,vice,"RSSSF (martinguad97, tabela parcial)",2º clube de Guadalupe; 4º na tabela conjunta das Antilhas
+1996/97,3,Arsenal (Guadalupe),,,,,,,54,,,"RSSSF (martinguad97, tabela parcial)",3º clube de Guadalupe; 5º na tabela conjunta das Antilhas
+1996/97,4,Siroco,,,,,,,46,,,"RSSSF (martinguad97, tabela parcial)",4º clube de Guadalupe; 7º na tabela conjunta das Antilhas
+1996/97,5,Racing Club (Guadalupe),,,,,,,41,,,"RSSSF (martinguad97, tabela parcial)",5º clube de Guadalupe; 10º na tabela conjunta das Antilhas
+1996/97,6,CS Bouillante,,,,,,,34,,,"RSSSF (martinguad97, tabela parcial)",6º clube de Guadalupe; 12º na tabela conjunta das Antilhas
 1997/98,1,Etoile de Morne-à-l'Eau,,,,,,,,,campeao,lista de campeões da RSSSF (guadchamp.html),
 1998/99,1,Racing Club (Guadalupe),,,,,,,,,campeao,lista de campeões da RSSSF (guadchamp.html),
 1999/00,1,Juventus (Guadalupe),22,14,5,3,39,18,69,0,campeao,RSSSF (guad00),
@@ -146,7 +146,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2000/01,9,Juventus (Guadalupe),22,7,6,9,21,24,49,0,,RSSSF (guad01),
 2000/01,10,USR,22,6,7,9,28,29,47,0,,RSSSF (guad01),
 2000/01,11,Solidarité Scolaire,22,6,7,9,24,32,47,0,,RSSSF (guad01),
-2000/01,12,Intrépide (Guadalupe),22,5,7,10,19,27,43,-1,,RSSSF (guad01),punição/bônus de pontos (tabela publicada)
+2000/01,12,Intrépide (Guadalupe),22,5,7,10,19,27,43,-1,,RSSSF (guad01),os números da página não fecham com os pontos (a página não fala em punição)
 2001/02,1,Etoile de Morne-à-l'Eau,22,12,5,5,32,17,63,0,campeao,RSSSF (guad02),
 2001/02,2,AS Gosier,22,10,10,2,21,9,62,0,vice,RSSSF (guad02),
 2001/02,3,Arsenal (Guadalupe),22,9,7,6,28,22,55,-1,,RSSSF (guad02),punição/bônus de pontos (tabela publicada)
@@ -252,7 +252,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2008/09,7,Red Star (Guadalupe),26,10,7,9,33,42,63,0,,RSSSF (guad09),
 2008/09,8,Solidarité Scolaire,26,8,8,10,27,32,58,0,,RSSSF (guad09),
 2008/09,9,US Baie-Mahault,26,8,7,11,22,28,57,0,,RSSSF (guad09),
-2008/09,10,Amical Club,26,8,8,10,22,30,56,-2,,RSSSF (guad09),punição/bônus de pontos (tabela publicada)
+2008/09,10,Amical Club,26,8,8,10,22,30,56,-2,,RSSSF (guad09),os números da página não fecham com os pontos (a página não fala em punição)
 2008/09,11,La Gauloise de Basse-Terre,26,8,5,13,27,33,55,0,,RSSSF (guad09),
 2008/09,12,Racing Club (Guadalupe),26,7,8,11,20,27,54,-1,rebaixado,RSSSF (guad09),punição/bônus de pontos (tabela publicada)
 2008/09,13,Jeunesse Evolution,26,5,9,12,13,30,50,0,rebaixado,RSSSF (guad09),
@@ -301,7 +301,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2011/12,14,Racing Club (Guadalupe),26,6,6,14,19,28,50,0,rebaixado,RSSSF (frant2012),
 2012/13,1,CS Moulien,26,16,7,3,42,14,81,0,campeao,RSSSF (frant2013),
 2012/13,2,Etoile de Morne-à-l'Eau,26,15,4,7,35,22,74,-1,vice,RSSSF (frant2013),punição/bônus de pontos (tabela publicada)
-2012/13,3,La Gauloise de Basse-Terre,26,12,9,5,40,29,71,0,rebaixado,RSSSF (frant2013),
+2012/13,3,La Gauloise de Basse-Terre,26,12,9,5,40,29,71,0,,RSSSF (frant2013),
 2012/13,4,USR,26,12,8,6,41,30,70,0,,RSSSF (frant2013),
 2012/13,5,US Baie-Mahault,26,12,7,7,30,24,69,0,,RSSSF (frant2013),
 2012/13,6,JS Vieux-Habitants,26,9,9,8,32,24,62,0,,RSSSF (frant2013),
@@ -328,7 +328,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2013/14,13,CS Capesterrien,26,4,6,16,35,65,44,0,rebaixado,RSSSF (frant2014),
 2013/14,14,AJSS,26,2,8,16,16,50,40,0,rebaixado,RSSSF (frant2014),
 2014/15,1,CS Moulien,26,18,4,4,50,16,84,0,campeao,RSSSF (frant2015),
-2014/15,2,La Gauloise de Basse-Terre,26,15,8,3,47,15,79,0,vice,RSSSF (frant2015),rebaixado
+2014/15,2,La Gauloise de Basse-Terre,26,15,8,3,47,15,79,0,vice,RSSSF (frant2015),
 2014/15,3,Etoile de Morne-à-l'Eau,26,15,8,3,40,10,78,-1,,RSSSF (frant2015),punição/bônus de pontos (tabela publicada)
 2014/15,4,Siroco,26,11,11,4,33,16,70,0,,RSSSF (frant2015),
 2014/15,5,USR,26,13,5,8,27,21,70,0,,RSSSF (frant2015),

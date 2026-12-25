@@ -106,7 +106,7 @@ Gerado por `python coleta/aia-1/importar.py`. Pacote em `data/coleta/aia-1/pacot
 ### 2010/11
 
 - participantes (7, a página): Roaring Lions, Attackers, Doc's United, Spartans FC, Strikers, Salsa Ballers e Kicks United; só os 3 primeiros têm posição
-- artilheiro: Glenville Allen (Kicks United), 14 gols ("Topscorer", a página)
+- a página dá o artilheiro ("Topscorer": Glenville Allen, do Kicks United, 14 gols), mas é uma fonte só e ele fica fora do artilheiros.csv (D-75; revisão de 24/12, AIA1-002)
 - a Soccerama 2010 e a final da Knock-out (Kicks United venceu o Roaring Lions, sem placar) ficam de fora
 - o campeão e o topo da tabela final (os 3 primeiros, com os pontos; página da RSSSF anguilla2011): a RSSSF não tem os jogos desta temporada
 

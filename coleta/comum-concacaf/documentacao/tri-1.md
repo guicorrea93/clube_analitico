@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 ## 1. O que temos
 
 - **Edições:** 113, de 1908 a 2025/26; 90 sem jogos.
-- **Jogos:** 2577 (2564 com placar); **gols:** 8303; **gols com autor:** 265 (3%); **cartões:** 0.
+- **Jogos:** 2578 (2564 com placar); **gols:** 8303; **gols com autor:** 265 (3%); **cartões:** 0.
 - **Clubes:** 60; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 112 edições; **tabelas publicadas guardadas para conferência:** 335 linhas.
-- **No banco:** sim; **último commit do pacote:** 56be6d25.
+- **No banco:** sim; **último commit do pacote:** 56be6d253.
 - **Observação da competição:** Port of Spain Football League (1908-1973), National League (1974-1995), Semi-Professional League (1996-1998) e Professional League / TT Premier League (1999-2025/26), como a contagem de títulos da RSSSF (112). Ficam fora a Tobago League, a Second League e as ligas locais.
 
 ## 2. Edições, fontes e regras
@@ -40,12 +40,13 @@ antes do primeiro jogo: os de cima são o índice). O trecho vai até as copas, 
 
 ## 3. Conferência
 
-Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
+Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da RSSSF (e a imprensa ou a Wikipédia onde a edição diz; a fonte de cada linha está na classificação) (VIN1-014, GRN1-022).
 
 - **Edições em que todas as tabelas fecham com os jogos:** 18.
 - **Edições com alguma tabela divergente** (3; motivo no relatório, na edição): 2003, 2006, 2008.
 - **Edições sem tabela para conferir** (92): 1908, 1909, 1910, 1911, 1912, 1913, 1914, 1915, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939, 1940, 1941, 1942, 1943, 1944, 1945, 1946, 1947, 1948, 1949, 1950, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2011/12.
 - **Edições com menos jogos que o esperado:** 2003 (176 de 180), 2005 (78 de 93).
+- **Edições só com parte dos jogos** (a página não traz todos; 2): 1998, 1999.
 - **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): 2007 (151 de 150).
 
 ## 4. Cobertura de cada campo, por década
@@ -63,7 +64,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1970s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 10 | 0 | — | — | — | — | — | — | — | — |
-| 1990s | 10 | 131 | 88% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 1990s | 10 | 132 | 84% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 10 | 1041 | 98% | 0% | 100% | 0% | 0% | 0% | 8% | 0.0 |
 | 2010s | 10 | 899 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 4 | 506 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
@@ -113,7 +114,24 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Formato** (fases na ordem, do edicoes.csv):
 
-- 1908 a 1997: sem jogos (só a tabela final)
+- 1908 a 1911: sem jogos (só a tabela final)
+- 1912 a 1915: só o campeão e o vice
+- 1919 a 1930: só o campeão
+- 1931: sem jogos (só a tabela final)
+- 1932 a 1937: só o campeão
+- 1938: só o campeão e o vice
+- 1939: só o campeão
+- 1940: só o campeão e o vice
+- 1941 a 1945: só o campeão
+- 1946 a 1947: só o campeão e o vice
+- 1948: sem jogos (só a tabela final)
+- 1949 a 1970: só o campeão e o vice
+- 1971: só o campeão
+- 1972 a 1983: só o campeão e o vice
+- 1984: só o campeão
+- 1985 a 1995: só o campeão e o vice
+- 1996: só o campeão
+- 1997: só o campeão e o vice
 - 1998 a 1999: jogos incompletos; pontos corridos
 - 2000 a 2001: sem jogos (só a tabela final)
 - 2002 a 2010/11: pontos corridos

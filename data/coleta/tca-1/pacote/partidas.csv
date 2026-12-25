@@ -23,55 +23,56 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0001,2001,Primeira fase,,1,2001-01-13,,Projetech,Johnston,3,1,,,,,,,RSSSF,rsssf:turkscaicos01:60,,
 2001-0002,2001,Primeira fase,,1,2001-01-13,,BWIC,SWA Sharks FC,1,0,,,,,,,RSSSF,rsssf:turkscaicos01:61,,
 2001-0003,2001,Primeira fase,,1,2001-01-13,,Pogue Mahone,Police FC (Turks e Caicos),3,0,,,,,,,RSSSF,rsssf:turkscaicos01:62,,
-2001-0004,2001,Primeira fase,,1,2001-02-24,,Coxco,Team TCIFA,2,1,,,,,,,RSSSF,rsssf:turkscaicos01:65,,
-2001-0005,2001,Primeira fase,,2,2001-01-20,,Atlas FC,Coxco,2,1,,,,,,,RSSSF,rsssf:turkscaicos01:68,,
-2001-0006,2001,Primeira fase,,2,2001-01-20,,Team TCIFA,Projetech,2,3,,,,,,,RSSSF,rsssf:turkscaicos01:69,,
-2001-0007,2001,Primeira fase,,2,2001-01-20,,Pogue Mahone,BWIC,0,0,,,,,,,RSSSF,rsssf:turkscaicos01:70,,
-2001-0008,2001,Primeira fase,,2,2001-01-20,,Police FC (Turks e Caicos),SWA Sharks FC,2,1,,,,,,,RSSSF,rsssf:turkscaicos01:71,,
-2001-0009,2001,Primeira fase,,2,2001-01-20,,Johnston,Allegro,0,4,,,,,,,RSSSF,rsssf:turkscaicos01:72,,
-2001-0010,2001,Primeira fase,,3,2001-01-27,,Johnston,Coxco,,,,,wo,,,,RSSSF,rsssf:turkscaicos01:75,,vitória do Coxco sem placar conhecido (a página diz só quem venceu)
-2001-0011,2001,Primeira fase,,3,2001-01-27,,Team TCIFA,Police FC (Turks e Caicos),3,0,,,,,,,RSSSF,rsssf:turkscaicos01:76,,
-2001-0012,2001,Primeira fase,,3,2001-01-27,,SWA Sharks FC,Projetech,0,2,,,,,,,RSSSF,rsssf:turkscaicos01:77,,draw?
-2001-0013,2001,Primeira fase,,3,2001-01-27,,Pogue Mahone,Atlas FC,,,,,wo,,,,RSSSF,rsssf:turkscaicos01:78,,vitória do Pogue Mahone sem placar conhecido (a página diz só quem venceu)
-2001-0014,2001,Primeira fase,,3,2001-01-27,,Allegro,BWIC,,,,,wo,,,,RSSSF,rsssf:turkscaicos01:79,,vitória do Allegro sem placar conhecido (a página diz só quem venceu)
-2001-0015,2001,Primeira fase,,4,2001-02-03,,Atlas FC,Team TCIFA,0,2,,,,,,,RSSSF,rsssf:turkscaicos01:82,,
-2001-0016,2001,Primeira fase,,4,2001-02-03,,Coxco,SWA Sharks FC,1,0,,,,,,,RSSSF,rsssf:turkscaicos01:83,,
-2001-0017,2001,Primeira fase,,4,2001-02-03,,Police FC (Turks e Caicos),BWIC,4,0,,,,,,,RSSSF,rsssf:turkscaicos01:84,,
-2001-0018,2001,Primeira fase,,4,2001-02-03,,Johnston,Pogue Mahone,0,1,,,,,,,RSSSF,rsssf:turkscaicos01:85,,
-2001-0019,2001,Primeira fase,,4,2001-02-03,,Projetech,Allegro,0,2,,,,,,,RSSSF,rsssf:turkscaicos01:86,,
-2001-0020,2001,Primeira fase,,5,2001-02-10,,SWA Sharks FC,Pogue Mahone,0,1,,,,,,,RSSSF,rsssf:turkscaicos01:89,,
-2001-0021,2001,Primeira fase,,5,2001-02-10,,Team TCIFA,Johnston,4,1,,,,,,,RSSSF,rsssf:turkscaicos01:90,,
-2001-0022,2001,Primeira fase,,5,2001-02-10,,Atlas FC,BWIC,2,0,,,,,,,RSSSF,rsssf:turkscaicos01:91,,
-2001-0023,2001,Primeira fase,,5,2001-02-10,,Coxco,Projetech,0,2,,,,,,,RSSSF,rsssf:turkscaicos01:92,,
-2001-0024,2001,Primeira fase,,5,2001-02-10,,Allegro,Police FC (Turks e Caicos),1,3,,,,,,,RSSSF,rsssf:turkscaicos01:93,,
-2001-0025,2001,Primeira fase,,6,2001-02-17,,BWIC,Team TCIFA,0,2,,,,,,,RSSSF,rsssf:turkscaicos01:96,,
-2001-0026,2001,Primeira fase,,6,2001-02-17,,Police FC (Turks e Caicos),Johnston,1,0,,,,,,,RSSSF,rsssf:turkscaicos01:97,,
-2001-0027,2001,Primeira fase,,6,2001-02-17,,Projetech,SWA Sharks FC,1,0,,,,,,,RSSSF,rsssf:turkscaicos01:98,,
-2001-0028,2001,Primeira fase,,6,2001-02-17,,Atlas FC,Pogue Mahone,2,1,,,,,,,RSSSF,rsssf:turkscaicos01:99,,
-2001-0029,2001,Primeira fase,,6,2001-02-17,,Coxco,Allegro,1,0,,,,,,,RSSSF,rsssf:turkscaicos01:100,,
-2001-0030,2001,Primeira fase,,7,2001-02-24,,Team TCIFA,SWA Sharks FC,0,2,,,,,,,RSSSF,rsssf:turkscaicos01:103,,
-2001-0031,2001,Primeira fase,,7,2001-02-24,,BWIC,Coxco,0,7,,,,,,,RSSSF,rsssf:turkscaicos01:104,,
-2001-0032,2001,Primeira fase,,7,2001-02-24,,Atlas FC,Johnston,1,2,,,,,,,RSSSF,rsssf:turkscaicos01:105,,
-2001-0033,2001,Primeira fase,,7,2001-02-24,,Police FC (Turks e Caicos),Projetech,0,1,,,,,,,RSSSF,rsssf:turkscaicos01:106,,
-2001-0034,2001,Primeira fase,,7,2001-02-24,,Allegro,Pogue Mahone,5,0,,,,,,,RSSSF,rsssf:turkscaicos01:107,,
-2001-0035,2001,Primeira fase,,8,2001-03-03,,Pogue Mahone,Team TCIFA,0,2,,,,,,,RSSSF,rsssf:turkscaicos01:110,,
-2001-0036,2001,Primeira fase,,8,2001-03-03,,Johnston,BWIC,1,0,,,,,,,RSSSF,rsssf:turkscaicos01:111,,
-2001-0037,2001,Primeira fase,,8,2001-03-03,,Projetech,Atlas FC,2,0,,,,,,,RSSSF,rsssf:turkscaicos01:112,,
-2001-0038,2001,Primeira fase,,8,2001-03-03,,Coxco,Police FC (Turks e Caicos),1,0,,,,,,,RSSSF,rsssf:turkscaicos01:113,,
-2001-0039,2001,Primeira fase,,8,2001-03-03,,SWA Sharks FC,Allegro,1,2,,,,,,,RSSSF,rsssf:turkscaicos01:114,,
-2001-0040,2001,Primeira fase,,9,2001-03-10,,BWIC,Projetech,0,4,,,,,,,RSSSF,rsssf:turkscaicos01:117,,
-2001-0041,2001,Primeira fase,,9,2001-03-10,,Police FC (Turks e Caicos),Atlas FC,0,4,,,,,,,RSSSF,rsssf:turkscaicos01:118,,
-2001-0042,2001,Primeira fase,,9,2001-03-10,,SWA Sharks FC,Johnston,4,0,,,,,,,RSSSF,rsssf:turkscaicos01:119,,
-2001-0043,2001,Primeira fase,,9,2001-03-10,,Allegro,Team TCIFA,2,2,,,,,,,RSSSF,rsssf:turkscaicos01:120,,
-2001-0044,2001,Primeira fase,,9,2001-03-10,,Pogue Mahone,Coxco,,,,,wo,,,,RSSSF,rsssf:turkscaicos01:121,,vitória do Coxco sem placar conhecido (a página diz só quem venceu)
-2001-0045,2001,Quartas de final,,,2001-03-24,,Pogue Mahone,Coxco,1,4,,,,,,,RSSSF,rsssf:turkscaicos01:146,,
-2001-0046,2001,Quartas de final,,,2001-03-24,,Team TCIFA,SWA Sharks FC,0,4,,,,,,,RSSSF,rsssf:turkscaicos01:147,,
-2001-0047,2001,Quartas de final,,,2001-03-24,,Allegro,Police FC (Turks e Caicos),2,0,,,,,,,RSSSF,rsssf:turkscaicos01:148,,
-2001-0048,2001,Quartas de final,,,2001-03-24,,Projetech,Atlas FC,,,,,wo,,,,RSSSF,rsssf:turkscaicos01:149,,vitória do Projetech sem placar conhecido (a página diz só quem venceu)
-2001-0049,2001,Semifinal,,,2001-03-31,,Coxco,SWA Sharks FC,0,1,,,,,,,RSSSF,rsssf:turkscaicos01:152,,asdet
-2001-0050,2001,Semifinal,,,2001-03-31,,Allegro,Projetech,0,1,,,,,,,RSSSF,rsssf:turkscaicos01:154,,
-2001-0051,2001,Disputa do 3º lugar,,,2001-03-31,,Coxco,Allegro,0,0,,,,,,,RSSSF,rsssf:turkscaicos01:157,,both teams share third place
-2001-0052,2001,Final,,,2001-03-31,,SWA Sharks FC,Projetech,1,0,,,,,,,RSSSF,rsssf:turkscaicos01:160,,
+2001-0004,2001,Primeira fase,,1,2001-01-13,,Allegro,Atlas FC,,,,,emp,,,,RSSSF,rsssf:turkscaicos01:63,,empate sem placar conhecido (a página diz só drw); 0-3?
+2001-0005,2001,Primeira fase,,1,2001-02-24,,Coxco,Team TCIFA,2,1,,,,,,,RSSSF,rsssf:turkscaicos01:65,,
+2001-0006,2001,Primeira fase,,2,2001-01-20,,Atlas FC,Coxco,2,1,,,,,,,RSSSF,rsssf:turkscaicos01:68,,
+2001-0007,2001,Primeira fase,,2,2001-01-20,,Team TCIFA,Projetech,2,3,,,,,,,RSSSF,rsssf:turkscaicos01:69,,
+2001-0008,2001,Primeira fase,,2,2001-01-20,,Pogue Mahone,BWIC,0,0,,,,,,,RSSSF,rsssf:turkscaicos01:70,,
+2001-0009,2001,Primeira fase,,2,2001-01-20,,Police FC (Turks e Caicos),SWA Sharks FC,2,1,,,,,,,RSSSF,rsssf:turkscaicos01:71,,
+2001-0010,2001,Primeira fase,,2,2001-01-20,,Johnston,Allegro,0,4,,,,,,,RSSSF,rsssf:turkscaicos01:72,,
+2001-0011,2001,Primeira fase,,3,2001-01-27,,Johnston,Coxco,,,,,wo,,,,RSSSF,rsssf:turkscaicos01:75,,vitória do Coxco sem placar conhecido (a página diz só quem venceu)
+2001-0012,2001,Primeira fase,,3,2001-01-27,,Team TCIFA,Police FC (Turks e Caicos),3,0,,,,,,,RSSSF,rsssf:turkscaicos01:76,,
+2001-0013,2001,Primeira fase,,3,2001-01-27,,SWA Sharks FC,Projetech,0,2,,,,,,,RSSSF,rsssf:turkscaicos01:77,,draw?
+2001-0014,2001,Primeira fase,,3,2001-01-27,,Pogue Mahone,Atlas FC,,,,,wo,,,,RSSSF,rsssf:turkscaicos01:78,,vitória do Pogue Mahone sem placar conhecido (a página diz só quem venceu)
+2001-0015,2001,Primeira fase,,3,2001-01-27,,Allegro,BWIC,,,,,wo,,,,RSSSF,rsssf:turkscaicos01:79,,vitória do Allegro sem placar conhecido (a página diz só quem venceu)
+2001-0016,2001,Primeira fase,,4,2001-02-03,,Atlas FC,Team TCIFA,0,2,,,,,,,RSSSF,rsssf:turkscaicos01:82,,
+2001-0017,2001,Primeira fase,,4,2001-02-03,,Coxco,SWA Sharks FC,1,0,,,,,,,RSSSF,rsssf:turkscaicos01:83,,
+2001-0018,2001,Primeira fase,,4,2001-02-03,,Police FC (Turks e Caicos),BWIC,4,0,,,,,,,RSSSF,rsssf:turkscaicos01:84,,
+2001-0019,2001,Primeira fase,,4,2001-02-03,,Johnston,Pogue Mahone,0,1,,,,,,,RSSSF,rsssf:turkscaicos01:85,,
+2001-0020,2001,Primeira fase,,4,2001-02-03,,Projetech,Allegro,0,2,,,,,,,RSSSF,rsssf:turkscaicos01:86,,
+2001-0021,2001,Primeira fase,,5,2001-02-10,,SWA Sharks FC,Pogue Mahone,0,1,,,,,,,RSSSF,rsssf:turkscaicos01:89,,
+2001-0022,2001,Primeira fase,,5,2001-02-10,,Team TCIFA,Johnston,4,1,,,,,,,RSSSF,rsssf:turkscaicos01:90,,
+2001-0023,2001,Primeira fase,,5,2001-02-10,,Atlas FC,BWIC,2,0,,,,,,,RSSSF,rsssf:turkscaicos01:91,,
+2001-0024,2001,Primeira fase,,5,2001-02-10,,Coxco,Projetech,0,2,,,,,,,RSSSF,rsssf:turkscaicos01:92,,
+2001-0025,2001,Primeira fase,,5,2001-02-10,,Allegro,Police FC (Turks e Caicos),1,3,,,,,,,RSSSF,rsssf:turkscaicos01:93,,
+2001-0026,2001,Primeira fase,,6,2001-02-17,,BWIC,Team TCIFA,0,2,,,,,,,RSSSF,rsssf:turkscaicos01:96,,
+2001-0027,2001,Primeira fase,,6,2001-02-17,,Police FC (Turks e Caicos),Johnston,1,0,,,,,,,RSSSF,rsssf:turkscaicos01:97,,
+2001-0028,2001,Primeira fase,,6,2001-02-17,,Projetech,SWA Sharks FC,1,0,,,,,,,RSSSF,rsssf:turkscaicos01:98,,
+2001-0029,2001,Primeira fase,,6,2001-02-17,,Atlas FC,Pogue Mahone,2,1,,,,,,,RSSSF,rsssf:turkscaicos01:99,,
+2001-0030,2001,Primeira fase,,6,2001-02-17,,Coxco,Allegro,1,0,,,,,,,RSSSF,rsssf:turkscaicos01:100,,
+2001-0031,2001,Primeira fase,,7,2001-02-24,,Team TCIFA,SWA Sharks FC,0,2,,,,,,,RSSSF,rsssf:turkscaicos01:103,,
+2001-0032,2001,Primeira fase,,7,2001-02-24,,BWIC,Coxco,0,7,,,,,,,RSSSF,rsssf:turkscaicos01:104,,
+2001-0033,2001,Primeira fase,,7,2001-02-24,,Atlas FC,Johnston,1,2,,,,,,,RSSSF,rsssf:turkscaicos01:105,,
+2001-0034,2001,Primeira fase,,7,2001-02-24,,Police FC (Turks e Caicos),Projetech,0,1,,,,,,,RSSSF,rsssf:turkscaicos01:106,,
+2001-0035,2001,Primeira fase,,7,2001-02-24,,Allegro,Pogue Mahone,5,0,,,,,,,RSSSF,rsssf:turkscaicos01:107,,
+2001-0036,2001,Primeira fase,,8,2001-03-03,,Pogue Mahone,Team TCIFA,0,2,,,,,,,RSSSF,rsssf:turkscaicos01:110,,
+2001-0037,2001,Primeira fase,,8,2001-03-03,,Johnston,BWIC,1,0,,,,,,,RSSSF,rsssf:turkscaicos01:111,,
+2001-0038,2001,Primeira fase,,8,2001-03-03,,Projetech,Atlas FC,2,0,,,,,,,RSSSF,rsssf:turkscaicos01:112,,
+2001-0039,2001,Primeira fase,,8,2001-03-03,,Coxco,Police FC (Turks e Caicos),1,0,,,,,,,RSSSF,rsssf:turkscaicos01:113,,
+2001-0040,2001,Primeira fase,,8,2001-03-03,,SWA Sharks FC,Allegro,1,2,,,,,,,RSSSF,rsssf:turkscaicos01:114,,
+2001-0041,2001,Primeira fase,,9,2001-03-10,,BWIC,Projetech,0,4,,,,,,,RSSSF,rsssf:turkscaicos01:117,,
+2001-0042,2001,Primeira fase,,9,2001-03-10,,Police FC (Turks e Caicos),Atlas FC,0,4,,,,,,,RSSSF,rsssf:turkscaicos01:118,,
+2001-0043,2001,Primeira fase,,9,2001-03-10,,SWA Sharks FC,Johnston,4,0,,,,,,,RSSSF,rsssf:turkscaicos01:119,,
+2001-0044,2001,Primeira fase,,9,2001-03-10,,Allegro,Team TCIFA,2,2,,,,,,,RSSSF,rsssf:turkscaicos01:120,,
+2001-0045,2001,Primeira fase,,9,2001-03-10,,Pogue Mahone,Coxco,,,,,wo,,,,RSSSF,rsssf:turkscaicos01:121,,vitória do Coxco sem placar conhecido (a página diz só quem venceu)
+2001-0046,2001,Quartas de final,,,2001-03-24,,Pogue Mahone,Coxco,1,4,,,,,,,RSSSF,rsssf:turkscaicos01:146,,
+2001-0047,2001,Quartas de final,,,2001-03-24,,Team TCIFA,SWA Sharks FC,0,4,,,,,,,RSSSF,rsssf:turkscaicos01:147,,
+2001-0048,2001,Quartas de final,,,2001-03-24,,Allegro,Police FC (Turks e Caicos),2,0,,,,,,,RSSSF,rsssf:turkscaicos01:148,,
+2001-0049,2001,Quartas de final,,,2001-03-24,,Projetech,Atlas FC,,,,,wo,,,,RSSSF,rsssf:turkscaicos01:149,,vitória do Projetech sem placar conhecido (a página diz só quem venceu)
+2001-0050,2001,Semifinal,,,2001-03-31,,Coxco,SWA Sharks FC,0,1,,,,,,,RSSSF,rsssf:turkscaicos01:152,,asdet
+2001-0051,2001,Semifinal,,,2001-03-31,,Allegro,Projetech,0,1,,,,,,,RSSSF,rsssf:turkscaicos01:154,,
+2001-0052,2001,Disputa do 3º lugar,,,2001-03-31,,Coxco,Allegro,0,0,,,,,,,RSSSF,rsssf:turkscaicos01:157,,both teams share third place
+2001-0053,2001,Final,,,2001-03-31,,SWA Sharks FC,Projetech,1,0,,,,,,,RSSSF,rsssf:turkscaicos01:160,,
 2002-0001,2002,Primeira fase,1,1,,,PWC Athletic,Catholic Church FC,5,0,,,,,,,RSSSF,rsssf:turkscaicos02:29,,
 2002-0002,2002,Primeira fase,1,1,,,Police FC (Turks e Caicos),Parrot Cay FC,1,1,,,,,,,RSSSF,rsssf:turkscaicos02:30,,
 2002-0003,2002,Primeira fase,2,1,,,Provo FC,SWA Sharks FC,1,0,,,,,,,RSSSF,rsssf:turkscaicos02:31,,
@@ -120,7 +121,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-03-0015,2002/03,Fase única,,8,2002-12-07,,SWA Sharks FC,Caribbean All Stars FC,1,3,,,,,,,RSSSF,rsssf:turkscaicos03:77,,
 2002-03-0016,2002/03,Fase única,,8,2002-12-14,,RMC Master Hammer FC,Police FC (Turks e Caicos),7,2,,,,,,,RSSSF,rsssf:turkscaicos03:79,,
 2002-03-0017,2002/03,Fase única,,9,2002-12-18,,Caribbean All Stars FC,PWC Athletic,4,1,,,,,,,RSSSF,rsssf:turkscaicos03:84,,
-2002-03-0018,2002/03,Fase única,,9,2003-01-25,,RMC Master Hammer FC,SWA Sharks FC,9,0,,,,,,,RSSSF,rsssf:turkscaicos03:86,,points and goals not
+2002-03-0018,2002/03,Fase única,,9,2003-01-25,,RMC Master Hammer FC,SWA Sharks FC,9,0,,,,,,,RSSSF,rsssf:turkscaicos03:86,,points and goals not awarded to Master Hammer
 2002-03-0019,2002/03,Fase única,,10,2003-01-29,,PWC Athletic,SWA Sharks FC,4,1,,,,,,,RSSSF,rsssf:turkscaicos03:91,,
 2002-03-0020,2002/03,Fase única,,10,2003-02-19,,Police FC (Turks e Caicos),Caribbean All Stars FC,4,3,,,,,,,RSSSF,rsssf:turkscaicos03:93,,
 2002-03-0021,2002/03,Fase única,,11,2003-02-01,,Caribbean All Stars FC,SWA Sharks FC,,,,,n/p,,,,RSSSF,rsssf:turkscaicos03:98,,originally 2-0; apparently annulled
@@ -342,8 +343,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2012-0016,2012,Fase única,,,2012-03-24,,Teachers FC,Academy Eagles,6,3,,,,,,,RSSSF,rsssf:turkscaicos2012:64,,
 2012-0017,2012,Fase única,,,2012-03-31,,HAB FC,Teachers FC,0,9,,,,,,,RSSSF,rsssf:turkscaicos2012:67,,
 2012-0018,2012,Fase única,,,2012-04-07,,Academy Eagles,Cheshire Hall,0,3,,,,,,,RSSSF,rsssf:turkscaicos2012:70,,
-2012-0019,2012,Fase única,,,2012-04-07,,HAB FC,SWA Sharks FC,0,3,,,awd,,,,RSSSF,rsssf:turkscaicos2012:71,,"decidido fora de campo; awarded 0-3, HAB dns"
-2012-0020,2012,Fase única,,,2012-04-07,,SWA Sharks FC,HAB FC,3,0,,,awd,,,,RSSSF,rsssf:turkscaicos2012:72,,"decidido fora de campo; awarded 3-0, HAB dns"
+2012-0019,2012,Fase única,,,2012-04-07,,HAB FC,SWA Sharks FC,0,3,,,awd,,,,RSSSF,rsssf:turkscaicos2012:71,,"decidido fora de campo; awarded 0-3, HAB dns; os dois jogos entre HAB e SWA Sharks foram marcados para 7/4, em dois tempos de 45 minutos, por causa de adiamentos; o HAB não teve time e perdeu os dois (a página: ""both matches between HAB and SWA Sharks FC were to be played at Apr 7 over one half of 45 minutes each ... HAB could not field a team and forfeited both fixtures""; TCA1-002)"
+2012-0020,2012,Fase única,,,2012-04-07,,SWA Sharks FC,HAB FC,3,0,,,awd,,,,RSSSF,rsssf:turkscaicos2012:72,,"decidido fora de campo; awarded 3-0, HAB dns; os dois jogos entre HAB e SWA Sharks foram marcados para 7/4, em dois tempos de 45 minutos, por causa de adiamentos; o HAB não teve time e perdeu os dois (a página: ""both matches between HAB and SWA Sharks FC were to be played at Apr 7 over one half of 45 minutes each ... HAB could not field a team and forfeited both fixtures""; TCA1-002)"
 2013-0001,2013,Fase única,,,2013-02-02,,Cheshire Hall,SWA Sharks FC,3,1,,,,,,,RSSSF,rsssf:turkscaicos2013:31,,
 2013-0002,2013,Fase única,,,2013-02-02,,Teachers FC,Rozo FC,0,3,,,,,,,RSSSF,rsssf:turkscaicos2013:32,,
 2013-0003,2013,Fase única,,,2013-02-09,,SWA Sharks FC,Teachers FC,3,1,,,,,,,RSSSF,rsssf:turkscaicos2013:34,,

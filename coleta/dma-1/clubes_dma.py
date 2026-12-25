@@ -20,7 +20,8 @@ patrocinador saem ("DCP", "Harris Paints", "KFC", "Promex", "Heineken", "Coca Co
 - Gutter Crowns (Gutter) = Gutter Crown; Halcyon = Halcyons (Goodwill);
 - Kubuli All Stars (Saint Joseph) = St. Joseph (2001 e 2001/02: o campeão de 2001/02 na página é o "St. Joseph", na lista o
   "Kubuli All Stars FC (Saint Joseph)") = Starrin and Sons St. Joseph (2009/10) = Bottlers Saint Joseph (1987 e 1988: o clube
-  de Saint Joseph com o nome do patrocinador, como os outros); o Exodus FC (Saint Joseph) é outro clube;
+  de Saint Joseph com o nome do patrocinador, como os outros; D-215, opção A: juntos, com a observação "ligado pelo nome da
+  vila e do patrocinador"); o Exodus FC (Saint Joseph) é outro clube;
 - Pointe Michel FC = Dennis Labassiere Pointe Michel (1987, 1988) = Madech, Cable & Wireless (C&W), LIME, Sam Martin e Petro
   Caribe Pointe Michel; o DS FC (Pointe Michel, de 2025) é outro clube;
 - Bath Estate FC (Roseau) = Centre Bath Estate (a lista) = Madech Bath Estate (1987, 1988) = Labour Bath Estate (2004/05,

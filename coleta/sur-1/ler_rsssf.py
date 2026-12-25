@@ -132,7 +132,17 @@ def linhas(pagina: str) -> tuple[str, ...]:
     ls = [re.sub(r"\bNishan ?42\b", "Nishan Forty-Two", l) for l in ls]
     # "FCS Nacional  bt  Transvaal  [2-0 or 3-1?]", "HOB - SV Moengotapoe  HOB won" (Suriname 1935, 2001/02, 2005/06): só
     # quem venceu, sem placar conhecido (como no alg-1 e no ven-1): vira "w-l"/"l-w" com a nota "[bt]"/"[lt]"; o palpite de
-    # placar da página sai. Os empates sem placar ("drw", "draw") ficam de fora
+    # placar da página sai. Os empates sem placar ("drw") o leitor comum lê como "emp" (revisão de 24/12); ele quer duas
+    # letras seguidas em cada nome, e as siglas com pontos ("Blauw-Wit  drw M.V.V.", suri26; "P.V.V.  drw Billiton S.C.",
+    # suri54; 1959 e 1974) perdiam o jogo: nessas linhas a sigla vai sem os pontos ("MVV", que o clubes_sur.py reconhece)
+    def _drw_sigla(l):
+        m = re.match(r"^([A-Za-z][^\[]*?\S)(\s+drw\s+)(\S[^\[]*?\S)(\s*\[.*)?$", l)
+        if not m:
+            return l
+        sig = lambda n: n.replace(".", "") if re.fullmatch(r"(?:[A-Za-z]\.){2,}", n.strip()) else n
+        return f"{sig(m.group(1))}{m.group(2)}{sig(m.group(3))}{m.group(4) or ''}"
+    ls = [_drw_sigla(l) for l in ls]
+
     def _so_vencedor(l):
         m = re.match(r"^([A-Za-z][^\[]*?\S)\s+(bt|lt)\s+(\S[^\[]*?\S)\s*(\[.*)?$", l)
         if m:

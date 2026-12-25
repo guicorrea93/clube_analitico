@@ -114,6 +114,11 @@ FECHA = (r"^(Championship Final|Aggregate Table|Overall Table|Tabla Acumulada|Na
 _GRUPO = r"^(?:(?:Grupo|Groupe?)\s+[“\"]?([A-Z0-9]\w*)\b(?!\s*\()|((?:North|South|East|West)\w* Zone)$|(inter-group)$|Zone ([A-Z0-9]{1,2})$)"
 
 # páginas de colunas fixas: (início da coluna do visitante, início da coluna do placar)
+# fim de Guadalupe nas páginas das Antilhas (frant): o título de outro território ou da 2ª divisão (o "Relegated" da Gauloise de
+# Trinité, 2ª divisão da Martinica, marcava a Gauloise de Basse-Terre: GLP1-001; classificacao_comum.rebaixados_do_ano)
+FIM_REBAIXADOS = r"^(?:Martinique|Saint-Barth|Saint-Martin|St\.? Martin|French Guyane|Guyane|Promotion d'Honneur)\b"
+
+
 COLUNAS: dict[str, tuple[int, int]] = {}
 
 
@@ -150,7 +155,8 @@ def linhas(pagina: str) -> tuple[str, ...]:
         ls = [re.sub(r"^([A-Za-z][A-Za-z .']*?)-([A-Za-z][A-Za-z .']*?)\s+(\d{1,2})-(\d{1,2})\s*$", r"\1  \3-\4  \2", l) for l in ls]
     # "América  bt  Diriangén" (1988), "Jalapa  bt  Matagalpa  [score unknown]" (1998/99): só quem venceu, sem placar
     # (como no sur-1): vira "w-l"/"l-w" com a nota "[bt]"/"[lt]". Com a nota de W.O. ("[forfeit]", "[Estelí dns]",
-    # "[forfeit; Matagalpa did not show]") fica a nota: é W.O. Os empates sem placar ("drw") ficam de fora
+    # "[forfeit; Matagalpa did not show]") fica a nota: é W.O. Os empates sem placar ("drw") o leitor comum lê como "emp"
+    # (empate sem placar conhecido; revisão de 24/12)
     def _so_vencedor(l):
         m = re.match(r"^([A-Za-zÀ-ÿ][^\[]*?\S)\s+(bt|lt)\s+(\S[^\[]*?\S)\s*(\[.*)?$", l)
         if not m:
@@ -244,11 +250,19 @@ def linhas(pagina: str) -> tuple[str, ...]:
         for k in range(1, len(ls)):
             if re.match(r"^\s{4}\S.*\s26\s+\d+\s*$", ls[k]) and (m := re.match(r"^(\d{1,2})\.", ls[k - 1].strip())):
                 ls[k] = f"{m.group(1)}." + ls[k][len(m.group(1)) + 1:]
-    # Guadalupe: datas que não são um dia só e não podem passar para os jogos de baixo: dois dias ou um intervalo ("[Mar 8,9]",
-    # "Round 10 [Dec 20,21]", "[Apr 4-6]", "[Jan 8.9]", "[Feb 11,12?]") e os jogos "jogados depois" ("[played later]", "[later,
-    # inferred]", "[later]", "[played later (Dec 15?)]", "[inferred]" no lugar da data): viram "[date unknown]"
+    # Guadalupe: datas que não são um dia só e não podem passar para os jogos de baixo:
+    # - dois dias ou um intervalo ("[Mar 8,9]", "Round 10 [Dec 20,21]", "[Apr 4-6]", "[Jan 8.9]", "[Feb 28-Mar 2]", "[Mar 8 or
+    #   9]"): ficam para o leitor comum, que deixa o jogo sem data e com "data entre ... (a página dá só o intervalo)" na
+    #   observação (decisão do Guilherme de 23/12; revisão de 24/12, GLP1-005); o "." entre os dias ("[Jan 8.9]") e o "or" viram
+    #   ",", a forma que o comum lê;
+    # - o intervalo com interrogação ("[Feb 11,12?]"), só os meses ("[Dec/Jan]") e os jogos "jogados depois" ("[played later]",
+    #   "[later, inferred]", "[later]", "[played later (Dec 15?)]", "[inferred]" no lugar da data): "[date unknown]"
     if pagina.startswith(("guad", "frant")):
-        ls = [re.sub(r"\[[A-Z][a-z]{2} \d{1,2}\s*[,.\-]\s*\d{1,2}\??\]", "[date unknown]", l) for l in ls]
+        _m3 = r"(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)"
+        ls = [re.sub(rf"\[{_m3} \d{{1,2}}(?:\s*(?:[,.\-]|or)\s*(?:{_m3} )?\d{{1,2}})+\?\]|\[{_m3}/{_m3}\]", "[date unknown]", l)
+              for l in ls]
+        ls = [re.sub(rf"\[({_m3} \d{{1,2}}(?:\s*(?:[,.\-]|or)\s*(?:{_m3} )?\d{{1,2}})+)\]",
+                     lambda m: "[" + re.sub(r"\s*(?:\.|\bor\b)\s*", ",", m.group(1)) + "]", l) for l in ls]
         ls = [re.sub(r"^\s*\[(?:(?:played )?later\b[^\]]*|inferred)\]\s*$", "[date unknown]", l) for l in ls]
     # Guadalupe 2002/03: a tabela traz o saldo de gols no lugar dos gols (" 1.Phare (Petit-Canal)  24 12  7  5  +15   67"): o
     # saldo vai para a nota da linha, que a tabela só com V, E, D e pontos lê

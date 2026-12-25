@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 2433 (2353 com placar); **gols:** 7921; **gols com autor:** 1367 (17%); **cartões:** 0.
 - **Clubes:** 46; **artilheiros:** 7 edições com artilheiro (7 linhas, com empates).
 - **Classificação final:** 53 edições; **tabelas publicadas guardadas para conferência:** 329 linhas.
-- **No banco:** sim; **último commit do pacote:** 56be6d25.
+- **No banco:** sim; **último commit do pacote:** 56be6d253.
 - **Observação da competição:** 1ª divisão de Antígua e Barbuda (Premier Division) de 1961 a 2025/26, uma edição por título da lista de campeões da RSSSF (52 títulos), e o campeonato de 2019/20, abandonado sem campeão. Até 1996/97 só o campeão (1974/75 com a tabela final); de 1997/98 em diante os jogos das páginas da RSSSF.
 
 ## 2. Edições, fontes e regras
@@ -32,12 +32,13 @@ Edições da 1ª divisão de Antígua e Barbuda (atg-1), uma por título, como n
 
 ## 3. Conferência
 
-Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
+Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da RSSSF (e a imprensa ou a Wikipédia onde a edição diz; a fonte de cada linha está na classificação) (VIN1-014, GRN1-022).
 
 - **Edições em que todas as tabelas fecham com os jogos:** 20.
 - **Edições com alguma tabela divergente** (2; motivo no relatório, na edição): 2004/05, 2005/06.
 - **Edições sem tabela para conferir** (31): 1961, 1962, 1967, 1969/70, 1970/71, 1971, 1972, 1973, 1974/75, 1975/76, 1976/77, 1977/78, 1978/79, 1983, 1983/84, 1984/85, 1985/86, 1986/87, 1987/88, 1988/89, 1989/90, 1991/92, 1993/94, 1994/95, 1995/96, 1996/97, 1997/98, 1998/99, 2000/01, 2001/02, 2011/12.
 - **Edições com menos jogos que o esperado:** nenhuma.
+- **Edições só com parte dos jogos** (a página não traz todos; 4): 1997/98, 1998/99, 2000/01, 2001/02.
 - **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): 2005/06 (91 de 90), 2006/07 (91 de 90), 2008/09 (91 de 90), 2015/16 (91 de 90), 2022/23 (144 de 143), 2023/24 (136 de 135).
 
 ## 4. Cobertura de cada campo, por década
@@ -49,8 +50,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 4 | 0 | — | — | — | — | — | — | — | — |
 | 1970s | 9 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 8 | 0 | — | — | — | — | — | — | — | — |
-| 1990s | 8 | 114 | 24% | 0% | 74% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 10 | 883 | 82% | 0% | 98% | 0% | 0% | 0% | 42% | 0.0 |
+| 1990s | 8 | 114 | 23% | 0% | 74% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 10 | 883 | 81% | 0% | 98% | 0% | 0% | 0% | 42% | 0.0 |
 | 2010s | 10 | 891 | 90% | 0% | 90% | 0% | 0% | 0% | 9% | 0.0 |
 | 2020s | 4 | 545 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 
@@ -86,7 +87,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Formato** (fases na ordem, do edicoes.csv):
 
-- 1961 a 1996/97: sem jogos (só a tabela final)
+- 1961 a 1973: só o campeão
+- 1974/75: sem jogos (só a tabela final)
+- 1975/76 a 1978/79: só o campeão
+- 1983: só o campeão e o vice
+- 1983/84 a 1996/97: só o campeão
 - 1997/98 a 1998/99: jogos incompletos; pontos corridos
 - 1999/00: pontos corridos + mata-mata
 - 2000/01 a 2001/02: jogos incompletos; pontos corridos
@@ -118,7 +123,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1971: só o campeão (lista da RSSSF, antigchamp.html): a RSSSF não tem os jogos desta temporada
 - 1972: só o campeão (lista da RSSSF, antigchamp.html): a RSSSF não tem os jogos desta temporada
 - 1973: só o campeão (lista da RSSSF, antigchamp.html): a RSSSF não tem os jogos desta temporada
-- 1974/75: só a tabela final da página (antig74), sem os jogos
+- 1974/75: só a tabela final da página (antig74), sem os jogos; o Aston Villa da tabela fica no mesmo clube do Villa Lions / Aston Villa (Antígua) de hoje (D-138 b), com dúvida: a Wikipédia en dá o clube como fundado em 1968, como Villa Lions, mas nenhuma fonte liga o Aston Villa de 1974/75 a ele (ATG1-003)
 - 1975/76: só o campeão (lista da RSSSF, antigchamp.html): a RSSSF não tem os jogos desta temporada
 - 1976/77: só o campeão (lista da RSSSF, antigchamp.html): a RSSSF não tem os jogos desta temporada
 - 1977/78: só o campeão (lista da RSSSF, antigchamp.html): a RSSSF não tem os jogos desta temporada
@@ -224,7 +229,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2024/25 | All Saints United | Grenades |
 | 2025/26 | Grenades | All Saints United |
 
-**Rebaixados marcados na classificação:** 64 em 26 edições (só onde a tabela publicada marca a queda); quem mais caiu: Liberta Black Hawks (5), Empire (4), Old Road (3), Bullets (3), Jennings United (3).
+**Rebaixados marcados na classificação:** 66 em 28 edições (só onde a tabela publicada marca a queda); quem mais caiu: Empire (5), Liberta Black Hawks (5), Tryum (3), Old Road (3), Bullets (3).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -282,10 +287,10 @@ Registradas em `coleta/atg-1/explicacoes.py`; cada uma também aparece no relat�
 - **1974/75:** só a tabela final da página (antig74), com os nomes dos patrocinadores (Instrade Empire, National Supastars, Seejay Hoppers...); 2 pontos por vitória
 - **1974/75:** o Aston Villa da tabela fica no mesmo clube do Villa Lions / Aston Villa de hoje (D-138 b, opção A): a Wikipédia en dá o clube como fundado em 1968, como Villa Lions; nenhuma fonte cita o de 1974/75
 - **1983:** vice: Empire ("[*4] Empire finished runners-up 1983, losing out to Lion Hill Spliff on goal difference", lista de campeões)
-- **1983/84:** a lista de campeões diz que o Empire caiu pela primeira vez em 1984 ("[*5] ... they were first relegated in 1984 but immediately returned"); a posição dele não é conhecida e fica fora da classificação (o banco pede a posição)
+- **1983/84:** a lista de campeões diz que o Empire caiu pela primeira vez em 1984 ("[*5] ... they were first relegated in 1984 but immediately returned"): entra rebaixado no fim da classificação, sem posição nem números (a posição não é conhecida; ATG1-010)
 - **1984/85:** 3º: Tryum (antig85, "Tryum FC finished third in their first ever top flight season")
 - **1985/86:** Tryum 9º de 10, rebaixado (antig86, "Tryum FC finished ninth (from 10) and were relegated")
-- **1994/95:** a página diz que o Tryum caiu (antig95, "Tryum FC were relegated in spite of winning their first three matches"); a posição não é conhecida e fica fora da classificação (o banco pede a posição)
+- **1994/95:** a página diz que o Tryum caiu (antig95, "Tryum FC were relegated in spite of winning their first three matches"): entra rebaixado no fim da classificação, sem posição nem números (a posição não é conhecida; ATG1-010)
 - **1997/98:** a página começa na 11ª rodada: só parte dos jogos; a classificação é a tabela final da página, com as linhas que têm posição (1º a 4º, 9º e 10º; o English Harbour, 2º, e o Swamp e o Hoppers só com jogos e pontos); Parham, Liberta, Glanvilles e Old Road, entre a 5ª e a 8ª posições sem número, ficam na lista dos que jogaram fora da classificação (D-38); Swamp e Hoppers rebaixados ("Relegated")
 - **1997/98:** o Parham x English Harbour da 12ª rodada foi adiado ("Ppd") e não entra; os 9 jogos depois da 12ª rodada ficam sem rodada (a página não diz qual é)
 - **1998/99:** "Partial Results": só parte dos jogos e uma tabela de 20/11 (6 das 18 rodadas, fora da classificação); campeão Empire e vice Parham ("Runners-up" da página); rebaixados Attackers e Glanvilles ("Relegated: Attackers, Glanvilles"), em 9º e 10º (a página não dá a ordem entre os dois)
@@ -354,31 +359,16 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 ## 9. Pendências e próximos passos
 
 - 1961 a 1996/97 só o campeão (1974/75 só a tabela final); 1997/98, 1998/99, 2000/01 e 2001/02 com parte dos jogos; 2011/12 só a tabela. Fonte que resolveria: a ABFA (Antigua and Barbuda Football Association) ou o Antigua Sun / Antigua Observer da época.
-- 1999/00, 2002/03, 2004/05 e 2005/06: tabelas que divergem dos jogos (empates sem placar, "drw", fora; gols que a página não fecha), explicadas. 2019/20: abandonado, sem campeão.
+- 2004/05 e 2005/06: tabelas que divergem dos jogos nos gols (placares que a página não fecha), explicadas. Em 1999/00 e 2002/03 os "drw" entram como empate sem placar conhecido, e as tabelas fecham. 2019/20: abandonado, sem campeão.
+- Empire (1983/84) e Tryum (1994/95) entram rebaixados no fim da classificação, sem posição nem números (ATG1-010).
 - Identidades (como a RSSSF): Parham FC = J and J Construction; Pan Am Jets = Arsenal; Liberta FC dos anos 1980 separado do Liberta Black Hawks (1991); Goldsmitty = Smitty = Celtics, um clube só, "Smitty" (D-137, 23/12); Villa Lions = Aston Villa, "Aston Villa (Antígua)" (D-138). Os "drw" entram como empate sem placar ("emp", ATG1-006).
 - Fora 1968 ("not awarded", sem dados) e 2026/27 (em andamento). A ESPN não cobre a liga; o ogol só para os escudos (data/cache/ogol-atg-1/).
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/atg-1.md`):
 
-- ATG1-001 (alta) B rebaixados — 1997/98; 1998/99; 1999/00; 2002/03; 2022/23: antig98 linhas 55-56: "9.Swamp ... 17 Relegated", "10.Hoppers ... 8 Relegated"; antig99: "Relegated: Attackers, Glanvilles"; antig00: "[Bassa and Liberta relegated; ...]" (o Bassa voltou pela "Qualifying Playoff 2000" da
-- ATG1-002 (media) E clubes (identidade) — 2009/10 a 2012/13: antig2012 (2011/12, linha 31 do texto): "Promoted: Celtics (formerly Goldsmitty and Smitty), Fort Road"; o ogol chama o clube de "Goldsmitty Celtic" de 2009/10 a 2012/13 (cache data/cache/ogol-atg-1/14917, 34102, 54795.j
 - ATG1-003 (media) E clubes (identidade) — 1974/75; 1983/84 a 2010/11; 2018/19 a 2025/26: antig2017 (First Division 2016/17, nota da tabela): "[*] Villa Lions were renamed Aston Villa"; Wikipédia en "F.C. Aston Villa (Antigua and Barbuda)": "Football Club Aston Villa or Villa Lions ... founded in 1968 ... as 
-- ATG1-004 (media) B classificação — 1997/98: antig98 linhas 44-56: "2.English Harbour (English Harbour) 18 ... 29"; "Parham (Parham) ... 22" (5º ou 6º, faixa sem número); "9.Swamp (Old Road) 18 ... 17 Relegated"; "10.Hoppers 16 ... 8 Relegated"; Liberta, Glanvilles
-- ATG1-005 (media) B classificação — 1999/00: antig00: tabelas da 1ª fase (Empire 13 J 9-4-0, English Harbour 13 6-4-3, Jennings 13 4-6-3, Parham 13 5-5-3) + tabela da 2ª fase (3 jogos) + as 2 finais jogadas | SUGESTÃO: Empire 18 J 14-4-0 34-9 46 pts; English Harbou
-- ATG1-006 (media) C jogos (empates "drw") — 1999/00; 2000/01; 2001/02; 2002/03: antig00: Parham drw Liberta, Lion Hill drw Liberta, Lion Hill drw English Harbour, Empire drw English Harbour, Liberta drw Jennings, Sap drw Liberta, Liberta drw Lion Hill; antig01: Jennings drw Old Road, Sap drw Villa L
-- ATG1-007 (media) C jogos (W.O.) — 1998/99; 1999/00: antig99: "Parham awd Liberta [awraded 2-0 to Parham, originally draw]"; antig00: "Parham awd Liberta [players of Liberta were mostly in dressing room at time of kick-off ...]", e a tabela do grupo B dá ao Parham 5 vitóri
-- ATG1-008 (media) C jogos (notas e datas) — 1998/99; 1999/00; 2004/05; 2005/06; 2006/07; 2008/09; 2010/11; 2014/15; 2016/17: antig2015: "Grenades awd Five Islands [awarded 0-3; originally 3-0, Grenades / [Jan 25] fielded suspended player]" e, depois, Ottos Rangers 3-0 Old Road, Hoppers awd Urlings, SAP 1-0 Parham; o ogol dá 25/01/2015 para Ott
-- ATG1-009 (media) C jogos (edição sem jogos) — 2011/12: o ogol, que a coleta baixou e só usou para os escudos (data/cache/ogol-atg-1/40804.json), tem os 90 jogos de 2011/12 (15/10/2011 a 22/02/2012); a soma deles dá a tabela da RSSSF em 7 dos 10 clubes, e os outros 3 diferem 
 - ATG1-010 (media) A vices, 3º e rebaixados (edições só com o campeão) — 1983; 1983/84; 1984/85; 1985/86; 1994/95: antigchamp [*4]: "Empire finished runners-up 1983, losing out to Lion Hill Spliff on goal difference"; [*5]: Empire "were first relegated in 1984 but immediately returned after winning promotion in 1985" (fim de 1983/84)
-- ATG1-011 (media) D artilheiros — 2000/01; 2001/02; 2002/03; 2004/05; 2006/07; 2008/09; 2024/25: as duas fontes se conferem (D-75) em 7 temporadas: 2000/01 Conrad Whyte (Empire) 21; 2001/02 Conrad Whyte (Empire) 26; 2002/03 Rackley Thomas (SAP) 20; 2004/05 Peter Byers (SAP) 18; 2006/07 Ranjae Christian (Bassa) 15; 2
-- ATG1-012 (baixa) C fases — 2022/23; 2023/24; 2024/25: antig2023, antig2024, antig2025: "Regular Stage | Final Stage"; a Final Stage tem os grupos A a D (2022/23, rodadas 16-18), A a C (2023/24, 15-18) e 1 e 2 (2024/25, 14-20) | SUGESTÃO: fase "Fase final" (liga, com os grup
-- ATG1-013 (baixa) C datas (intervalo) — 1997/98; 2001/02: antig98 linha 10: "Round 11 [Nov 26-30]"; antig02 linha 160: "Round 18? [Jan 4-7]" | SUGESTÃO: data vazia com a observação "entre 26 e 30/11/1997" / "entre 4 e 7/1/2002" (ou a data só onde a página dá o dia); rodada vazi
-- ATG1-014 (baixa) B tabelas publicadas — 1997/98: antig98 linha 22: "Parham Ppd English Harbour" (jogo da rodada 12, adiado) | SUGESTÃO: grupo vazio na tabela publicada; o jogo como "não disputado" (n/p) ou fora; fonte: antig98; mexer em: coleta/atg-1/ler_rsssf.py (_GRU
-- ATG1-015 (baixa) E nomes de época — 1962; 1989/90: antigchamp: "1962 Arsenal [*1]" ("Arsenal renamed Pan Am Jets between 1962 and 1965"); "1989/90 J and J Construction (Parham)"; a en também dá "J&J Construction" em 1989-90 | SUGESTÃO: nomes de época rsssf:Arsenal:1962 e
-- ATG1-016 (baixa) E clubes (cidade) — 1997/98; 2005/06; 2018/19 a 2025/26: antig98: "9.Swamp (Old Road)"; antig05: "West Ham (Point)" e "West Ham (from Point) are promoted to top level after a 20-year ..."; Wikipédia en: F.C. Aston Villa "based in St. John's" | SUGESTÃO: Swamp = Old Road; West 
-- ATG1-017 (baixa) F textos da ficha e do relatório — —: pacote data/coleta/atg-1/pacote/ e o banco local (pacote = banco) | SUGESTÃO: regerar a ficha depois da carga; "jogos a mais/menos"; pontos por vitória "desconhecido" nas edições só com o campeão; fonte da classificação 
-- ATG1-019 (baixa) B rebaixados (2000/01) — 2000/01: antig01: "[*] after the season, the relegation of Police and Lion Hill was annulled; they remain at the 1st level"; mas a 1ª de 2001/02 (antig02) não tem os dois, e a antig02 diz "Promoted: Liberta and Lion Hill" (o Lion
-- ATG1-020 (baixa) C placar (2014/15) — 2014/15: o ogol dá 3-2 e a tabela da Wikipédia en de 2014-15 também (SAP 31-18, Urlings 12-53; a RSSSF dá 32-18 e 12-54) | SUGESTÃO: procurar uma 3ª fonte (Antigua Observer de dezembro de 2014); sem ela, manter 4-2 com a divergên
+- RC5-153 (baixa) C datas (intervalo) nos W.O. 'bt/lt' — 2000/01; 2002/03: antig01 l.136 'Round 10 [Nov 17-20]', l.244 'Round 22 [Feb 17,18]' (e as rodadas 9, 13 e 17 com intervalo); antig03 '[Dec 7,8]' e '[Dec 14,15]': pela regra de 23/12 (decisão do Guilherme, ATG1-013) a data sai e entra 'da
 
 ## 10. Arquivos e comandos
 

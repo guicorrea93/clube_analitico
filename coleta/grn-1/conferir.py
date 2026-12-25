@@ -22,6 +22,8 @@ import re  # noqa: E402
 import rsssf_concacaf  # noqa: E402
 
 CONTA = ("j", "v", "e", "d", "gp", "gc")
+# edições abandonadas em que a "Table at abandonment" é a classificação (GRN1-010)
+TABELA_DA_PARADA = {"2019/20"}
 
 
 def eh_mata(f: str) -> bool:
@@ -36,6 +38,14 @@ def soma(jogos: list, clubes: set[str]) -> dict[str, list[int]]:
         if j["m"] not in clubes or j["v"] not in clubes or j["esp"] in ("anulado", "n/p", "abd"):
             continue
         gm, gv = j["gm"], j["gv"]
+        if j["esp"] == "emp":   # empate sem placar conhecido ("drw"): conta o empate, sem gols (revisão de 24/12)
+            gm = gv = 0
+        if j["esp"] == "awd" and gm is None and re.search(r"loss to both", j["j"].nota if j.get("j") else "", re.I):
+            # "awarded as a 0-0 loss to both clubs" (2018/19): derrota para os dois, sem gols, como a tabela conta (GRN1-019)
+            for a in (j["m"], j["v"]):
+                t[a][0] += 1
+                t[a][3] += 1
+            continue
         if j["esp"] in ("wo_m", "wo_v"):   # W.O. ou pontos dados pelo tribunal: a tabela conta os gols do campo (sem placar, nenhum)
             res = 1 if j["esp"] == "wo_m" else -1
             if gm is None:
@@ -113,7 +123,11 @@ def preparar(e: Edicao) -> dict:
         desempate = bool(re.search(r"won more points|points won|Article \d|against the team|top (three|five|two)|first (three|five) teams|"
                                    r"teams with (they )?tied|goal average in the accum", acima, re.I))
         # tabela da metade do campeonato ("Halfway Table"): parcial, fora da conferência
-        parcial = bool(re.search(r"Halfway|Half-way|Table after|First half|at the end of Round|as of|at abandonment|at the moment|at suspension", " ".join(linhas_pag(pag0)[max(0, t.linha - 3):t.linha]) if pag0 else "", re.I))
+        # (na edição abandonada logo depois do começo, a tabela da parada é a classificação: 2019/20, "Table at abandonment";
+        # GRN1-010)
+        rx_parcial = (r"Halfway|Half-way|Table after|First half|at the end of Round|as of|at the moment|at suspension" +
+                      ("" if e.temporada in TABELA_DA_PARADA else "|at abandonment"))
+        parcial = bool(re.search(rx_parcial, " ".join(linhas_pag(pag0)[max(0, t.linha - 3):t.linha]) if pag0 else "", re.I))
         tabelas.append({"t": t, "linhas": linhas, "fonte": pag0 or t.secao, "desempate": desempate, "parcial": parcial})
     # grupos da fase: as conferências e divisões são só de classificação (os clubes jogam contra os das outras):
     # jogo entre clubes de grupos diferentes na fase -> a fase não tem grupo nos jogos. Quando todos os jogos são dentro do
