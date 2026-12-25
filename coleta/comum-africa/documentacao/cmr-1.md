@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 6805 (6751 com placar); **gols:** 13632; **gols com autor:** 1137 (8%); **cartões:** 0.
 - **Clubes:** 86; **artilheiros:** 2 edições com artilheiro (2 linhas, com empates).
 - **Classificação final:** 66 edições; **tabelas publicadas guardadas para conferência:** 675 linhas.
-- **No banco:** sim; **último commit do pacote:** 1eb8e3459.
+- **No banco:** sim; **último commit do pacote:** e7c6e0946.
 - **Observação da competição:** 1ª divisão camaronesa (hoje Elite One) de 1961 a 2026, como a lista de campeões da RSSSF, sem o campeonato territorial da era colonial e sem as ligas do Camarões anglófono até 1972. Pontos 2-1-0 (vitória, empate, derrota) até 1987/88 e de 1991 a 1994; 3-1-0 em 1988/89, 1989/90 e desde 1995.
 
 ## 2. Edições, fontes e regras
@@ -499,7 +499,7 @@ Código em `coleta/cmr-1/`:
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia em inglês (data/coleta/cmr-1/wikipedia/en_<temporada>.txt). A lista de campeões vem do artigo da liga (2ª fonte do campeão); a de artilheiros fica vazia. |
 
-- Fontes baixadas: `data/coleta/cmr-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`, do ogol em `data/cache/ogol-cmr-1/`.
+- Fontes baixadas: `data/coleta/cmr-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
 - Pacote: `data/coleta/cmr-1/pacote/`; relatório: `docs/coleta/cmr-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

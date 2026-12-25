@@ -135,7 +135,7 @@ def linha_tabela(l: str, frouxa: bool = False) -> dict | None:
             "gp": gp, "gc": gc, "pts": pts, "obs": resto}
 
 
-_RODADA = re.compile(r"^\s*(?:(?:Round|Fecha|Matchday|Jornada|Rodada|Date)\s*(?P<n1>\d{1,2})\b|(?P<n2>\d{1,2})\s*(?:st|nd|rd|th|º|°|ª)?\.?\s*(?:Round|Fecha|Jornada)\b)(?P<resto>.*)$", re.I)
+_RODADA = re.compile(r"^\s*(?:(?:Round|Fecha|Matchday|Jornada|Rodada|Date|Week)\s*(?P<n1>\d{1,2})\b|(?P<n2>\d{1,2})\s*(?:st|nd|rd|th|º|°|ª)?\.?\s*(?:Round|Fecha|Jornada)\b)(?P<resto>.*)$", re.I)
 _DATA = re.compile(r"(?P<d1>\d{1,2})\s*(?:de\s+)?(?P<m1>[A-Za-z]{3,5})\.?(?:\s+(?P<a1>\d{4}))?|(?P<m2>[A-Za-z]{3,5})\.?\s*(?P<d2>\d{1,2})\??(?:\s*,\s*(?P<a2>\d{4}))?|(?P<d3>\d{1,2})[/.](?P<m3>\d{1,2})(?:[/.](?P<a3>\d{2,4}))?")
 
 
@@ -203,8 +203,8 @@ _DIA = re.compile(rf"{_MES_RX}\s*\d{{1,2}}\b|\b\d{{1,2}}\s*(?:de\s+)?{_MES_RX}|\
 
 
 # título de mata-mata sem data ("Semifinals" depois de "Quarterfinal Replay [Apr 21]"): a data de cima é a de outra fase
-_MATA_SEM_DATA = re.compile(r"^(semi-?finals?|quarter-?finals?|finals?|third place( match| play-?off)?|play-?offs?|"
-                            r"replays?|second replay)\s*:?$", re.I)
+_MATA_SEM_DATA = re.compile(r"^(?:(?:championship|title)\s+)?(semi-?finals?|quarter-?finals?|finals?|third place( match| "
+                            r"play-?off)?|play-?offs?|replays?|second replay)\s*:?$", re.I)   # ("Championship Final", LBY1-017)
 
 
 def cabecalho_sem_dia(l: str) -> bool:
@@ -220,6 +220,16 @@ def cabecalho_sem_dia(l: str) -> bool:
     if s.startswith("[") and s.count("[") == 1 and len(s) <= 80 and not re.search(r"\d\s*-\s*\d{1,2}\s+\S.*\S\s", s) and \
             re.search(rf"{_MES_RX}\s*\d{{1,2}}\s*(?:,\s*\d{{1,2}}\s*\?|\s+or\s+\d{{1,2}}\b|\s*-\s*{_MES_RX}\s*\d{{1,2}}\b)", s, re.I):
         return True
+    # intervalo longo no mesmo mês ("[May 16-29; ...]": mais de 2 dias; "[Aug 16-17]" é a rodada de fim de semana e fica
+    # com o 1º dia), "[between Feb 26 and Mar 9]", "[inferred, before Jun 28]" e "[ppd]" sozinho (BOT1-006, RC5-083)
+    if s.startswith("[") and s.count("[") == 1 and len(s) <= 80 and not re.search(r"\d\s*-\s*\d{1,2}\s+\S.*\S\s", s):
+        dentro = s[1:].rstrip("]")
+        mi = re.search(rf"{_MES_RX}\s*(\d{{1,2}})\s*-\s*(\d{{1,2}})\b", dentro, re.I)
+        if (mi and int(mi.group(2)) - int(mi.group(1)) > 2) or \
+                re.search(rf"\bbetween\s+{_MES_RX}\s*\d{{1,2}}\s+and\b", dentro, re.I) or \
+                re.search(rf"\b(?:before|after)\s+{_MES_RX}\s*\d{{1,2}}\b", dentro, re.I) or \
+                re.fullmatch(r"\s*(?:ppd|p-p|postp)\.?\s*", dentro, re.I):
+            return True
     if _DIA.search(s):
         return False
     if s.startswith("[") and s.count("[") == 1 and (s.endswith("]") or "]" not in s) and len(s) <= 80:
@@ -544,7 +554,7 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
                 fase = ""   # "Group A" depois do resumo do mata-mata no topo da página: volta à fase de grupos
                 # (com o local entre parênteses, "Group A (Stade des Martyrs, Kinshasa)", é grupo da fase em vigor)
             continue
-        if re.match(r"^(?:Round|Matchday|Jornada|Fecha)\s*\?", s, re.I):   # "Round ?": rodada desconhecida (dji-1)
+        if re.match(r"^(?:Round|Matchday|Jornada|Fecha|Week)\s*\?", s, re.I):   # "Round ?": rodada desconhecida (dji-1)
             rodada = None
             nota_cab = ""
             md = achar_data(s)
@@ -595,6 +605,14 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
             if not j["data"] and j["nota"] and _linha_de_data(j["nota"]) and _DATA_NO_COMECO.match(j["nota"]) and \
                     (md := achar_data(j["nota"])):
                 d, j["nota"] = f"{md[2] or ano:04d}-{md[0]:02d}-{md[1]:02d}{'!' if md[2] else ''}", ""
+            # "[played Mar 18]" / "[replayed on Apr 10]": a data do jogo é a da nota (a nota fica); "[played later]" /
+            # "[later]": não é a data de cima, o jogo fica sem data (CIV1-012)
+            elif not j["data"] and j["nota"] and \
+                    (mp := re.match(rf"^(?:re)?played\s+(?:on\s+)?({_MES_RX}\s*\d{{1,2}}(?!\d)(?:\s*,\s*\d{{4}})?)", j["nota"],
+                                    re.I)) and (md := achar_data(mp.group(1))):
+                d = f"{md[2] or ano:04d}-{md[0]:02d}-{md[1]:02d}{'!' if md[2] else ''}"
+            elif not j["data"] and re.fullmatch(r"(?:played\s+)?later\s*\??\s*", j["nota"] or "", re.I):   # (não "later annulled")
+                d = None
             fixo = bool(d and d.endswith("!"))
             d = d.rstrip("!") if d else d
             # página em duas colunas: "Sabé  0-0 Séwé   awarded 0-5 against Stade but for Bingerville" é o meio da nota
@@ -951,6 +969,23 @@ def oficial(j: Jogo) -> None:
         if j.gm is None:
             j.gm, j.gv = int(m.group(1)), int(m.group(2))
         j.gm_of, j.gv_of = int(m.group(1)), int(m.group(2))
+
+
+def ordena_eliminados(resto: list[tuple]) -> list[tuple]:
+    """Ordem dos clubes que vêm de outras tabelas (D-02, CIV1-019): pela fase alcançada e, na mesma fase, pelos pontos,
+    saldo e gols pró; dentro de uma mesma tabela fica a ordem da página (o desempate dela: confronto direto, sorteio), e
+    as tabelas se intercalam. resto: (nível da fase, posição na tabela, pontos, saldo, gols pró, linha, tabela)."""
+    saida: list[tuple] = []
+    for nivel in sorted({x[0] for x in resto}, reverse=True):
+        filas: dict[int, list[tuple]] = {}
+        for x in resto:
+            if x[0] == nivel:
+                filas.setdefault(id(x[6]), []).append(x)
+        filas_l = [sorted(v, key=lambda x: x[1]) for v in filas.values()]
+        while any(filas_l):
+            f = min((f for f in filas_l if f), key=lambda f: (-f[0][2], -f[0][3], -f[0][4], f[0][1], f[0][5]["clube"]))
+            saida.append(f.pop(0))
+    return saida
 
 
 def reposiciona_pelos_pontos(linhas: list[dict], publicados: list[int]) -> list[dict]:

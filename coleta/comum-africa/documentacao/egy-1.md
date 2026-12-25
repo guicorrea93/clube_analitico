@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 11574 (11573 com placar); **gols:** 24477; **gols com autor:** 3068 (13%); **cartões:** 0.
 - **Clubes:** 74; **artilheiros:** 58 edições com artilheiro (64 linhas, com empates).
 - **Classificação final:** 70 edições; **tabelas publicadas guardadas para conferência:** 1083 linhas.
-- **No banco:** sim; **último commit do pacote:** 1eb8e3459.
+- **No banco:** sim; **último commit do pacote:** e7c6e0946.
 - **Observação da competição:** 1ª divisão egípcia (Egyptian Premier League) de 1948/49, a primeira liga nacional, a 2025/26. Sem as temporadas não disputadas (1951/52 e 1967/68 a 1970/71); as não terminadas (1954/55, 1971/72, 1973/74, 1989/90, 2011/12 e 2012/13) entram sem campeão. Sem a Copa do Egito, a Liga do Cairo e o campeonato da U.I.S.S.E. (1913-1914), que a federação não reconhece.
 
 ## 2. Edições, fontes e regras
@@ -445,7 +445,7 @@ Código em `coleta/egy-1/`:
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia em inglês (data/coleta/egy-1/wikipedia/en_<temporada>.txt). |
 
-- Fontes baixadas: `data/coleta/egy-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`, do ogol em `data/cache/ogol-egy-1/`.
+- Fontes baixadas: `data/coleta/egy-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
 - Pacote: `data/coleta/egy-1/pacote/`; relatório: `docs/coleta/egy-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

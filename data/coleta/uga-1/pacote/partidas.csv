@@ -42,13 +42,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-0024,1997,Fase única,,4,,,KCCA FC,Maji FC,2,0,,,,,,,RSSSF,rsssf:oeg97:68,,
 1997-0025,1997,Fase única,,4,,,Express FC,Posta,2,1,,,,,,,RSSSF,rsssf:oeg97:69,,
 1997-0026,1997,Fase única,,5,,,Mbale Heroes,Maji FC,0,0,,,,,,,RSSSF,rsssf:oeg97:72,,
-1997-0027,1997,Fase única,,5,1997-02-22,,Uganda Electricity Board,Iganga Town Council,4,0,,,,,,,RSSSF,rsssf:oeg97:75,,
-1997-0028,1997,Fase única,,5,1997-02-22,,SCOUL,Nile Breweries,3,1,,,,,,,RSSSF,rsssf:oeg97:76,,
-1997-0029,1997,Fase única,,5,1997-02-22,,Uganda Police FC,Natete,1,0,,,,,,,RSSSF,rsssf:oeg97:77,,
-1997-0030,1997,Fase única,,,1997-02-22,,Iganga Town Council,Old Timers of Mbarara,1,0,,,,,,,RSSSF,rsssf:oeg97:78,,
-1997-0031,1997,Fase única,,,1997-02-22,,Mbale Heroes,Telestars,2,1,,,,,,,RSSSF,rsssf:oeg97:79,,
-1997-0032,1997,Fase única,,,1997-02-22,,State House,Uganda Electricity Board,2,2,,,,,,,RSSSF,rsssf:oeg97:80,,
-1997-0033,1997,Fase única,,,1997-02-22,,SC Villa,SCOUL,4,0,,,,,,,RSSSF,rsssf:oeg97:81,,
+1997-0027,1997,Fase única,,5,,,Uganda Electricity Board,Iganga Town Council,4,0,,,,,,,RSSSF,rsssf:oeg97:75,,Feb 22-25
+1997-0028,1997,Fase única,,5,,,SCOUL,Nile Breweries,3,1,,,,,,,RSSSF,rsssf:oeg97:76,,Feb 22-25
+1997-0029,1997,Fase única,,5,,,Uganda Police FC,Natete,1,0,,,,,,,RSSSF,rsssf:oeg97:77,,Feb 22-25
+1997-0030,1997,Fase única,,,,,Iganga Town Council,Old Timers of Mbarara,1,0,,,,,,,RSSSF,rsssf:oeg97:78,,Feb 22-25
+1997-0031,1997,Fase única,,,,,Mbale Heroes,Telestars,2,1,,,,,,,RSSSF,rsssf:oeg97:79,,Feb 22-25
+1997-0032,1997,Fase única,,,,,State House,Uganda Electricity Board,2,2,,,,,,,RSSSF,rsssf:oeg97:80,,Feb 22-25
+1997-0033,1997,Fase única,,,,,SC Villa,SCOUL,4,0,,,,,,,RSSSF,rsssf:oeg97:81,,Feb 22-25
 1997-0034,1997,Fase única,,,1997-02-27,,Nile Breweries,Telestars,2,0,,,,,,,RSSSF,rsssf:oeg97:84,,
 1997-0035,1997,Fase única,,,1997-02-28,,Iganga Town Council,Natete,2,0,,,,,,,RSSSF,rsssf:oeg97:86,,
 1997-0036,1997,Fase única,,,1997-03-01,,KCCA FC,Express FC,2,1,,,,,,,RSSSF,rsssf:oeg97:88,,
@@ -943,10 +943,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-0109,2004,Fase única,,,2004-05-26,,Simba FC,Kinyara Sugar Works,1,1,,,,,,,RSSSF,rsssf:oeg04:260,,
 2004-0110,2004,Fase única,,,2004-05-26,,Express FC,Old Timers FC,0,0,,,,,,,RSSSF,rsssf:oeg04:262,,
 2004-0111,2004,Fase única,,,2004-05-28,,Old Timers FC,URA FC,2,3,,,,,,,RSSSF,rsssf:oeg04:264,,inferred
-2004-0112,2004,Fase única,,,2004-05-28,,Iganga Town Council,Ggaba United,1,0,,,,,,,RSSSF,rsssf:oeg04:265,"dates not known, before Jun 8",inferred
-2004-0113,2004,Fase única,,,2004-05-28,,Ggaba United,Mbale Heroes,2,0,,,,,,,RSSSF,rsssf:oeg04:267,,
-2004-0114,2004,Fase única,,,2004-05-28,,Masaka Local Council,Ggaba United,0,1,,,,,,,RSSSF,rsssf:oeg04:268,,
-2004-0115,2004,Fase única,,,2004-05-28,,Moyo Town Council,Iganga Town Council,1,3,,,,,,,RSSSF,rsssf:oeg04:269,,inferred
+2004-0112,2004,Fase única,,,2004-05-28,,Iganga Town Council,Ggaba United,1,0,,,,,,,RSSSF,rsssf:oeg04:265,,inferred
+2004-0113,2004,Fase única,,,,,Ggaba United,Mbale Heroes,2,0,,,,,,,RSSSF,rsssf:oeg04:267,,"dates not known, before Jun 8"
+2004-0114,2004,Fase única,,,,,Masaka Local Council,Ggaba United,0,1,,,,,,,RSSSF,rsssf:oeg04:268,,"dates not known, before Jun 8"
+2004-0115,2004,Fase única,,,,,Moyo Town Council,Iganga Town Council,1,3,,,,,,,RSSSF,rsssf:oeg04:269,,"dates not known, before Jun 8; inferred"
 2004-0116,2004,Fase única,,,2004-06-09,,KCCA FC,Simba FC,3,1,,,,,,,RSSSF,rsssf:oeg04:271,,
 2004-0117,2004,Fase única,,,2004-06-25,,Iganga Town Council,KCCA FC,0,1,,,,,,,RSSSF,rsssf:oeg04:273,,
 2004-0118,2004,Fase única,,,2004-06-28,,KCCA FC,Old Timers FC,3,0,,,,,,,RSSSF,rsssf:oeg04:276,,
@@ -1299,7 +1299,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-0147,2006,Fase única,,,2006-06-15,,Simba FC,SC Villa,0,0,,,,,,,RSSSF,rsssf:oeg06:256,,
 2006-0148,2006,Fase única,,,2006-06-15,,Uganda Police FC,Mbale Heroes,1,0,,,,,,,RSSSF,rsssf:oeg06:257,,
 2006-0149,2006,Fase única,,,2006-06-16,,Super Cubs,Victors FC,0,3,,,,,,,RSSSF,rsssf:oeg06:259,,
-2006-0150,2006,Fase única,,,2006-06-16,,Kampala United,Maji FC,0,0,,,,,,,RSSSF,rsssf:oeg06:260,,played later?
+2006-0150,2006,Fase única,,,,,Kampala United,Maji FC,0,0,,,,,,,RSSSF,rsssf:oeg06:260,,played later?
 2006-0151,2006,Fase única,,,2006-06-17,,Masaka Local Council,Express FC,1,1,,,,,,,RSSSF,rsssf:oeg06:262,,
 2006-0152,2006,Fase única,,,2006-06-17,,Kinyara Sugar Works,KCCA FC,1,0,,,,,,,RSSSF,rsssf:oeg06:263,,
 2006-0153,2006,Fase única,,,2006-06-18,,Vipers SC,SC Villa,0,2,,,,,,,RSSSF,rsssf:oeg06:265,,
@@ -1704,7 +1704,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-08-0070,2007/08,Fase única,,,2007-12-03,,Uganda Police FC,Express FC,1,1,,,,,,,RSSSF,rsssf:oeg08:194,,
 2007-08-0071,2007/08,Fase única,,,2007-12-03,,Kinyara Sugar Works,Biharwe FC,2,1,,,,,,,RSSSF,rsssf:oeg08:196,,
 2007-08-0072,2007/08,Fase única,,,2007-12-03,,Iganga Town Council,Simba FC,1,1,,,,,,,RSSSF,rsssf:oeg08:198,,
-2007-08-0073,2007/08,Fase única,,,2007-12-05,,Victors FC,SC Villa,2,0,,,awd,,,,RSSSF,rsssf:oeg08:201,"Edison Kateregga 6, Badru Ssenkayi 53;",decidido fora de campo; awarded 2-0; abandoned at 2-1 in injury time due to crowd trouble Oscar Kadenge 85]                             after a goal by Villa was disallowed
+2007-08-0073,2007/08,Fase única,,,2007-12-05,,Victors FC,SC Villa,2,0,,,awd,,,,RSSSF,rsssf:oeg08:201,"Edison Kateregga 6, Badru Ssenkayi 53; Oscar Kadenge 85",decidido fora de campo; awarded 2-0; abandoned at 2-1 in injury time due to crowd trouble after a goal by Villa was disallowed
 2007-08-0074,2007/08,Fase única,,,2007-12-06,,Boroboro Tigers,Kinyara Sugar Works,2,0,,,,,,,RSSSF,rsssf:oeg08:205,,
 2007-08-0075,2007/08,Fase única,,,2007-12-06,,Express FC,Simba FC,1,1,,,,,,,RSSSF,rsssf:oeg08:207,,
 2007-08-0076,2007/08,Fase única,,,2007-12-06,,Biharwe FC,Ediofe Hills,4,2,,,,,,,RSSSF,rsssf:oeg08:209,,also reported 3-2

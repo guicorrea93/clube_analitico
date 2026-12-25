@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 2767 (2729 com placar); **gols:** 8058; **gols com autor:** 1360 (17%); **cartões:** 0.
 - **Clubes:** 51; **artilheiros:** 10 edições com artilheiro (13 linhas, com empates).
 - **Classificação final:** 82 edições; **tabelas publicadas guardadas para conferência:** 372 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 54ed14477.
+- **No banco:** ainda não; **último commit do pacote:** e7c6e0946.
 - **Observação da competição:** Campeonato de Maurício (First Division, Super League, Premier League, Barclays League) de 1935 a 2025/26, como a lista de campeões da RSSSF: 82 edições, 80 com campeão (81 títulos, 1957 dividido) e 2019/20 e 2020/21 sem campeão (Covid-19). A era colonial entra; os anos sem competição (inclusive 1970), 2000 e 2021/22 ficam de fora. De 1935 a 1996/97 quase só o campeão ou a tabela final.
 
 ## 2. Edições, fontes e regras
@@ -417,7 +417,7 @@ Código em `coleta/mri-1/`:
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Wikipédia do campeonato de Maurício: as tabelas finais dos artigos de temporada (data/coleta/mri-1/wikipedia/ |
 
-- Fontes baixadas: `data/coleta/mri-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`, do ogol em `data/cache/ogol-mri-1/`.
+- Fontes baixadas: `data/coleta/mri-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
 - Pacote: `data/coleta/mri-1/pacote/`; relatório: `docs/coleta/mri-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

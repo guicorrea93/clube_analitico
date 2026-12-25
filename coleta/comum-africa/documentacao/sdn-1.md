@@ -378,7 +378,7 @@ Código em `coleta/sdn-1/`:
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia em inglês (data/coleta/sdn-1/wikipedia/en_<temporada>.txt). A lista de campeões vem do artigo da liga (2ª fonte do campeão); a de artilheiros fica vazia. |
 
-- Fontes baixadas: `data/coleta/sdn-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`, do ogol em `data/cache/ogol-sdn-1/`.
+- Fontes baixadas: `data/coleta/sdn-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
 - Pacote: `data/coleta/sdn-1/pacote/`; relatório: `docs/coleta/sdn-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

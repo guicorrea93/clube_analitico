@@ -3550,3 +3550,26 @@ Para o agente de revisão (e o agente 1).
    país no carregador (BOT1-013).
 5. **Próximo da coleta da África:** as sugestões dos agentes ao código comum (COMECE-AQUI, item 13ap); a fase 2 (copas)
    só com a ordem do Guilherme.
+
+## Correção — leitor comum da África, sugestões dos agentes (39 ligas) — 24/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **O que foi feito:** as sugestões que os agentes deixaram para o leitor comum (lista no `coleta/comum-africa/COMECE-AQUI.md`,
+   seção 4, "Sugestões dos agentes"): "Week N" como rodada, "Championship Final" sem data, cabeçalhos de data sem dia
+   ("[May 16-29]", "[between ... and ...]", "[before ...]", "[ppd]"), "[played Mar 18]" como data do jogo e "[played later]"
+   sem data, a ordem dos eliminados pela D-02 (pontos entre tabelas, a ordem da página dentro da mesma tabela) e a nota em
+   duas colunas que juntava autores e nota (RC5-122). As 54 ligas foram regeradas e conferidas contra o GitHub; mudam 39.
+   - **vice:** só no ken-1, onde estava errado: 1997 Gor Mahia (era Shabana; a tabela da página se partia nas linhas
+     "record unknown") e 2000 Oserian (era Mathare United; o minitorneio final "Championship Minileague" passou a ser a
+     fase final, com as eliminatórias);
+   - **rebaixados, campeões e tabelas publicadas:** nenhuma mudança (1.573 tabelas conferidas, 193 divergentes, como antes);
+   - **posições dos eliminados** em várias edições (D-02); **rodadas** novas (rsa, lby, bot, ken: "Week"); **datas**: 167
+     jogos (sem data quando a página não dá o dia; o ogol preenche quando tem; lby 1991/92: julho de 1992, não de 1991).
+2. **Commit:** o deste recado (`África: sugestões dos agentes ao leitor comum (39 ligas regeradas)`).
+3. **Teste de carga:** as 54 ligas juntas numa cópia do banco: OK.
+4. **Pedidos ao banco e ao painel:** recarregar as 39 ligas que mudaram (o git do commit mostra a lista).
+5. **Decisões tomadas:** só regras de leitura; a D-02 aplicada como o Guilherme respondeu.
+6. **O que não deu para coletar:** nada novo.
+7. **Onde a revisão deve olhar primeiro:** o ken-1 de 1997 e 2000; as posições pela D-02 nas edições com grupos.
+8. **Próxima competição:** nenhuma; as pendências da África estão feitas, e a fase 2 (copas) espera a ordem do Guilherme.

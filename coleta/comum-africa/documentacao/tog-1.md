@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 3593 (3565 com placar); **gols:** 6757; **gols com autor:** 5 (0%); **cartões:** 0.
 - **Clubes:** 41; **artilheiros:** 2 edições com artilheiro (2 linhas, com empates).
 - **Classificação final:** 56 edições; **tabelas publicadas guardadas para conferência:** 356 linhas.
-- **No banco:** ainda não; **último commit do pacote:** e213ead4c.
+- **No banco:** ainda não; **último commit do pacote:** e7c6e0946.
 - **Observação da competição:** Campeonato nacional do Togo (Championnat National de 1ère Division) de 1961 a 2025/26, como a lista de campeões da RSSSF: 55 campeões e 2000 sem campeão (a Super-Division não foi disputada). A era colonial (1934 a 1960), 1963 (sem dados) e os anos sem competição (1977, 1991, 1998, 2008, 2010 e 2015) ficam de fora. Jogos só de 2001 em diante; antes, tabelas, classificações incompletas ou só o campeão.
 
 ## 2. Edições, fontes e regras
@@ -373,7 +373,7 @@ Código em `coleta/tog-1/`:
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia em inglês (data/coleta/tog-1/wikipedia/en_<temporada>.txt: só |
 
-- Fontes baixadas: `data/coleta/tog-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`, do ogol em `data/cache/ogol-tog-1/`.
+- Fontes baixadas: `data/coleta/tog-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
 - Pacote: `data/coleta/tog-1/pacote/`; relatório: `docs/coleta/tog-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

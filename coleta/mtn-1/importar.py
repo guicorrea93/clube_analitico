@@ -239,7 +239,8 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
                 resto.append((nivel[r["clube"]], r.get("pos") or k, r["pts"], r["gp"] - r["gc"], r["gp"], r, tb))
                 vistos.add(r["clube"])
     # (D-02 A: os eliminados na mesma fase pelos pontos, depois saldo e gols pró; a posição no grupo só desempata; MTN1-012)
-    for *_, r, tb in sorted(resto, key=lambda x: (-x[0], -x[2], -x[3], -x[4], x[1], x[5]["clube"])):
+    from rsssf_africa import ordena_eliminados  # noqa: E402
+    for *_, r, tb in ordena_eliminados(resto):   # D-02 (CIV1-019): pontos entre tabelas, a ordem da página dentro
         linhas.append(da_tabela(r, tb))
     for tb in fim:
         for r in tb["linhas"]:

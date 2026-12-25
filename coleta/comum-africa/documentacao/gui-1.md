@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 3274 (3185 com placar); **gols:** 6549; **gols com autor:** 18 (0%); **cartões:** 0.
 - **Clubes:** 42; **artilheiros:** 8 edições com artilheiro (8 linhas, com empates).
 - **Classificação final:** 54 edições; **tabelas publicadas guardadas para conferência:** 297 linhas.
-- **No banco:** sim; **último commit do pacote:** 1eb8e3459.
+- **No banco:** sim; **último commit do pacote:** e7c6e0946.
 - **Observação da competição:** Campeonato nacional da Guiné de 1965 a 2025/26, como a lista de campeões da RSSSF (Championnat National, Ligue 1): 54 campeões e 1997 cancelado. Sem o campeonato de antes da independência (1937 a 1957); 1973 a 1977 e 1999 não tiveram campeonato; 2004 não teve, e o Fello Star, vencedor da copa, é o campeão pela federação.
 
 ## 2. Edições, fontes e regras

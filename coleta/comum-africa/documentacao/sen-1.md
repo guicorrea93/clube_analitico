@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 6232 (5971 com placar); **gols:** 10042; **gols com autor:** 331 (3%); **cartões:** 0.
 - **Clubes:** 60; **artilheiros:** 11 edições com artilheiro (12 linhas, com empates).
 - **Classificação final:** 63 edições; **tabelas publicadas guardadas para conferência:** 571 linhas.
-- **No banco:** sim; **último commit do pacote:** 1eb8e3459.
+- **No banco:** sim; **último commit do pacote:** e7c6e0946.
 - **Observação da competição:** Campeonato nacional do Senegal desde a independência, de 1959/60 a 2025/26, como a lista de campeões da RSSSF (Division 1, Ligue 1): 62 campeões, e 1965 (título não atribuído) e 2019/20 (abandonado, covid-19) sem campeão. Sem o campeonato de antes da independência (1955/56 a 1958/59); 1961 a 1963 não tiveram campeonato.
 
 ## 2. Edições, fontes e regras
@@ -456,7 +456,7 @@ Código em `coleta/sen-1/`:
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia (data/coleta/sen-1/wikipedia/en_<temporada>.txt; sem ele, o |
 
-- Fontes baixadas: `data/coleta/sen-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`, do ogol em `data/cache/ogol-sen-1/`.
+- Fontes baixadas: `data/coleta/sen-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
 - Pacote: `data/coleta/sen-1/pacote/`; relatório: `docs/coleta/sen-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

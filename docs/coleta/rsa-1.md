@@ -241,7 +241,7 @@ Gerado por `python coleta/rsa-1/importar.py`. Pacote em `data/coleta/rsa-1/pacot
 
 - ogol: 239 jogos casados (edição 1459 do ogol, 239 jogos)
 - abandonado/suspenso, sem valer — Maritzburg United SuperSport United (2006-09-16): abandoned at half-time due to waterlogged pitch; replay Oct 28
-- abandonado/suspenso, sem valer — Wits University Bloemfontein Celtic (2006-10-20): abandoned at 2-1 at 57' due to rain and threat of Moses Spandeel 14]                              lightning
+- abandonado/suspenso, sem valer — Wits University Bloemfontein Celtic (2006-10-20): abandoned at 2-1 at 57' due to rain and threat of lightning
 - abandonado/suspenso, sem valer — Orlando Pirates Black Leopards (2007-01-17): abandoned at 0-0 in 1st half due to weather
 
 ### 2007/08

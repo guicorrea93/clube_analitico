@@ -414,13 +414,17 @@ Os números de gols, conferência e cobertura estão em `documentacao/README.md`
     26 and Mar 9]", "[inferred, before Jun 28]" e "[ppd]" como cabeçalho sem dia (BOT1-006); "Week N" como rodada
     (zam-1); "played <data>" na nota como data (CIV1-012); a ordem dos eliminados pela D-02 nas ligas que ainda usam a
     posição no grupo (CIV1-019). Fora da África: o `futebol/carregar_pacotes.py` só renomeia o país quando o nome é
-    igual ao código (BOT1-013, agente 1). **Parte 4 feita (24/12), sem mudança nos dados:** o CAS do Sudão 2026 ainda
-    não decidiu (as notícias de nov/2026 só falam da decisão do comitê de recursos, que deu o título ao Al-Hilal, e do
-    recurso do Al-Merrikh: o pacote segue com o Al-Hilal; conferir de novo); a 3ª fonte do CMR1-004 não existe na web
-    (worldfootball.net recusa, o Soccerway não tem os jogos); a página moz2025 da RSSSF é a mesma do pacote (atualizada
-    em 21/03/2026); a cafr2026 (Super Ligue da `cta-1`) ainda não existe; os escudos (EGY1-009, MAR1-008, ALG1-006,
-    TUN1-004) e o aviso do Sudão no site (RC5-104) são do agente 1. **Parte 5 feita:** recado ao agente de revisão no
-    fim do `pedidos-africa.md` (1ª revisão das 33 ligas novas e reconferência das partes 1 a 3).
+    igual ao código (BOT1-013, agente 1). No GitHub 2df7df2c. **Parte 4 feita (24/12), sem mudança nos dados:** o CAS do
+    Sudão 2026 ainda não decidiu (as notícias de nov/2026 só falam da decisão do comitê de recursos, que deu o título ao
+    Al-Hilal, e do recurso do Al-Merrikh: o pacote segue com o Al-Hilal; conferir de novo); a 3ª fonte do CMR1-004 não
+    existe na web (worldfootball.net recusa, o Soccerway não tem os jogos); a página moz2025 da RSSSF é a mesma do
+    pacote (atualizada em 21/03/2026); a cafr2026 (Super Ligue da `cta-1`) ainda não existe; os escudos (EGY1-009,
+    MAR1-008, ALG1-006, TUN1-004) e o aviso do Sudão no site (RC5-104) são do agente 1. **Parte 5 feita:** recado ao
+    agente de revisão no fim do `pedidos-africa.md` (1ª revisão das 33 ligas novas e reconferência das partes 1 a 3).
+    **Sugestões ao leitor comum feitas (24/12):** as do "Ficam para depois" acima (seção 4, "Sugestões dos agentes"); as
+    54 ligas regeradas e conferidas contra o GitHub: 39 mudam (datas, rodadas, a ordem dos eliminados), nenhum rebaixado
+    nem tabela publicada muda, e o vice só muda onde estava errado (ken-1 1997 Gor Mahia; 2000 Oserian, com a fase final
+    do minitorneio lida pela ken-1). O que sobra para o agente 1 está no recado do `pedidos-africa.md`.
 14. Pendências de cada liga: na lista `PENDENCIAS` do `documentar.py` (e no `documentacao/README.md`).
 
 ## 4. Código comum (`coleta/comum-africa/`)
@@ -483,6 +487,20 @@ diferença conferida na página. Nenhuma tabela publicada passou a divergir; dua
   com o número de jogos colado no fim do nome ("(Nouakchott)19", MTN1-001).
 - **Vitória sem placar conhecido ("A bt B"):** o `importar.py` de cada liga grava `vit_m`/`vit_v` (o código que a
   Oceania, a Europa e o painel já usam), e não mais `wo`; o W.O. de verdade ("awarded", "w/o") segue `wo` (CIV1-014).
+- **Sugestões dos agentes (24/12, depois da parte 3):**
+  - `_RODADA` e o "Round ?" aceitam "Week N" (zam-1; lby-1, bot-1, ken-1 e rsa-1 ganham as rodadas, e as datas
+    de fim de temporada sem rodada passam ao ano certo, lby-1 1991/92);
+  - `_MATA_SEM_DATA` aceita "Championship Final" e "Title ..." (LBY1-017);
+  - `cabecalho_sem_dia`: intervalo de mais de 2 dias no mesmo mês ("[May 16-29]"; o "[Aug 16-17]" do fim de
+    semana fica com o 1º dia), "[between Feb 26 and Mar 9]", "[before Jun 28]"/"[after ...]" e "[ppd]" sozinho
+    (BOT1-006);
+  - nota do jogo "[played Mar 18]"/"[replayed on Apr 10]" é a data do jogo; "[played later]"/"[later]" (a nota
+    inteira) deixa o jogo sem data (CIV1-012);
+  - `ordena_eliminados(resto)`: a ordem da D-02 (fase alcançada; na mesma fase, pontos, saldo e gols pró entre
+    tabelas, a ordem da página dentro da mesma tabela), usada pelo `classificacao()` de 53 ligas (o sen-1 tem a sua,
+    igual) (CIV1-019);
+  - nas ligas (33 `ler_rsssf.py`), o `_limpa()` não junta a linha de autores que continua embaixo quando ela ou a
+    de cima está em duas colunas: o leitor comum separa autores e nota (RC5-122; rsa-1 2005/06, tan-1 2007/08).
 - **Não mudou** (fica na liga): o "Inter-Group Stage" da eth-1 (o comum trata "Inter-group" como a fase entre grupos, que
   vale nas outras ligas) e os `autores.py`, que são cópias por liga (stp-1 "June 45", eri-1 "(10)").
 

@@ -94,8 +94,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2003,13,Jangorzo FC,18,8,2,8,23,27,35,-1,,"RSSSF (niger03, linha 36)",punição/bônus de pontos (tabela publicada)
 2003,14,Entente FC,18,5,2,11,8,30,30,0,,"RSSSF (niger03, linha 21)",
 2003,15,Dan Baskoré,18,4,3,11,11,34,29,0,,"RSSSF (niger03, linha 21)",
-2003,16,Aigle d'Agadez,18,3,2,13,9,42,26,0,,"RSSSF (niger03, linha 36)",
-2003,17,Liberté FC,18,4,3,11,17,26,27,-2,,"RSSSF (niger03, linha 21)",punição/bônus de pontos (tabela publicada)
+2003,16,Liberté FC,18,4,3,11,17,26,27,-2,,"RSSSF (niger03, linha 21)",punição/bônus de pontos (tabela publicada)
+2003,17,Aigle d'Agadez,18,3,2,13,9,42,26,0,,"RSSSF (niger03, linha 36)",
 2003,18,National Dendi,18,2,4,12,6,33,25,-1,,"RSSSF (niger03, linha 36)",punição/bônus de pontos (tabela publicada)
 2003,19,AS CBK,18,1,2,15,7,43,19,-3,,"RSSSF (niger03, linha 36)",punição/bônus de pontos (tabela publicada)
 2003,20,Gourama FC,18,2,1,15,8,53,19,-4,,"RSSSF (niger03, linha 21)",punição/bônus de pontos (tabela publicada)
@@ -117,8 +117,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2004,16,Olympic FC,0,0,0,0,0,0,0,0,,fora da tabela publicada: resultados anulados,desclassificado na 1ª fase por W.O. em mais de três jogos; a tabela do grupo A não conta os jogos dele
 2004/05,1,AS GNN,12,6,3,3,24,18,21,0,campeao,"RSSSF (niger05, linha 22)",
 2004/05,2,Sahel SC,12,7,4,1,38,10,25,0,,"RSSSF (niger05, linha 32)",
-2004/05,3,AS FAN,12,6,5,1,18,9,23,0,,"RSSSF (niger05, linha 22)",
-2004/05,4,Urana FC,12,7,2,3,23,11,23,0,,"RSSSF (niger05, linha 32)",
+2004/05,3,Urana FC,12,7,2,3,23,11,23,0,,"RSSSF (niger05, linha 32)",
+2004/05,4,AS FAN,12,6,5,1,18,9,23,0,,"RSSSF (niger05, linha 22)",
 2004/05,5,AS Police de Niamey,12,7,2,3,19,11,23,0,,"RSSSF (niger05, linha 22)",
 2004/05,6,Dan Gourmou FC,12,6,2,4,13,14,20,0,,"RSSSF (niger05, linha 32)",
 2004/05,7,Akokana FC,12,4,6,2,12,8,18,0,,"RSSSF (niger05, linha 32)",
@@ -158,12 +158,12 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2008,9,AS GNN,8,3,2,3,7,6,11,0,,"RSSSF (niger08, linha 173)",
 2008,10,AS Douanes de Niamey,8,3,2,3,5,5,11,0,,"RSSSF (niger08, linha 105)",
 2008,11,ASAF,8,2,4,2,5,6,10,0,,"RSSSF (niger08, linha 244)",
-2008,12,Dan Gourmou FC,8,3,0,5,9,11,9,0,,"RSSSF (niger08, linha 311)",
-2008,13,Dan Baskoré,8,2,3,3,7,6,9,0,rebaixado,"RSSSF (niger08, linha 244)",
-2008,14,ASN Nigelec,8,2,3,3,6,7,9,0,,"RSSSF (niger08, linha 105)",
+2008,12,Dan Baskoré,8,2,3,3,7,6,9,0,rebaixado,"RSSSF (niger08, linha 244)",
+2008,13,ASN Nigelec,8,2,3,3,6,7,9,0,,"RSSSF (niger08, linha 105)",
+2008,14,Dan Gourmou FC,8,3,0,5,9,11,9,0,,"RSSSF (niger08, linha 311)",
 2008,15,Entente FC,8,3,0,5,6,9,9,0,,"RSSSF (niger08, linha 311)",
-2008,16,US Gendarmerie Nationale,8,2,2,4,5,7,8,0,,"RSSSF (niger08, linha 173)",
-2008,17,Malbaza FC,8,3,0,5,4,11,9,0,,"RSSSF (niger08, linha 311)",
+2008,16,Malbaza FC,8,3,0,5,4,11,9,0,,"RSSSF (niger08, linha 311)",
+2008,17,US Gendarmerie Nationale,8,2,2,4,5,7,8,0,,"RSSSF (niger08, linha 173)",
 2008,18,Soniantcha FC,8,1,0,7,4,21,3,0,rebaixado,"RSSSF (niger08, linha 173)",
 2008,19,Lada FC,8,0,2,6,2,14,2,0,rebaixado,"RSSSF (niger08, linha 244)",
 2008,20,Zumunta AC,8,0,2,6,4,17,2,0,rebaixado,"RSSSF (niger08, linha 105)",

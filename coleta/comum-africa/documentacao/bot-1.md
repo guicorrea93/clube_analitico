@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 5565 (5500 com placar); **gols:** 14512; **gols com autor:** 359 (2%); **cartões:** 0.
 - **Clubes:** 51; **artilheiros:** 4 edições com artilheiro (5 linhas, com empates).
 - **Classificação final:** 51 edições; **tabelas publicadas guardadas para conferência:** 480 linhas.
-- **No banco:** sim; **último commit do pacote:** 1eb8e3459.
+- **No banco:** sim; **último commit do pacote:** e7c6e0946.
 - **Observação da competição:** Campeonato nacional de Botsuana de 1967 a 2025/26, como a lista de campeões da RSSSF (Castle Super League, Premier League, FNB Premiership): 51 campeões. 1966, 1968 e 1971 a 1977 sem campeão conhecido; 2020/21 não teve campeonato. 1999 é a mini liga de transição (o título talvez não seja oficial) e 2003 a mini liga depois da briga entre as duas federações.
 
 ## 2. Edições, fontes e regras
@@ -69,7 +69,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 3 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1990s | 11 | 192 | 76% | 0% | 55% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 10 | 1839 | 98% | 0% | 54% | 0% | 0% | 0% | 2% | 0.0 |
+| 2000s | 10 | 1839 | 98% | 0% | 63% | 0% | 0% | 0% | 2% | 0.0 |
 | 2010s | 10 | 2328 | 100% | 0% | 100% | 0% | 0% | 0% | 4% | 0.0 |
 | 2020s | 5 | 1206 | 100% | 0% | 100% | 0% | 0% | 0% | 1% | 0.0 |
 
@@ -360,7 +360,7 @@ Código em `coleta/bot-1/`:
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia (data/coleta/bot-1/wikipedia/en_<temporada>.txt; sem ele, o |
 
-- Fontes baixadas: `data/coleta/bot-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`, do ogol em `data/cache/ogol-bot-1/`.
+- Fontes baixadas: `data/coleta/bot-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
 - Pacote: `data/coleta/bot-1/pacote/`; relatório: `docs/coleta/bot-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

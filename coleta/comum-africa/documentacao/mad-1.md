@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 2119 (2044 com placar); **gols:** 6101; **gols com autor:** 96 (2%); **cartões:** 0.
 - **Clubes:** 228; **artilheiros:** 1 edições com artilheiro (1 linhas, com empates).
 - **Classificação final:** 62 edições; **tabelas publicadas guardadas para conferência:** 729 linhas.
-- **No banco:** ainda não; **último commit do pacote:** f47535e86.
+- **No banco:** ainda não; **último commit do pacote:** e7c6e0946.
 - **Observação da competição:** Campeonato nacional de Madagascar (Championnat National, Ligue des Champions, THB Champions League, Pro League, Pureplay Football League) de 1960 a 2025/26, como a lista de campeões da RSSSF: 61 campeões e a 2019/20 sem campeão (abandonada pela Covid-19). Ficam de fora 1956 (era colonial), 1957 a 1959 e 1964 a 1966 (campeão desconhecido) e 1976 e 1984 (sem campeonato). De 1960 a 1997 só o campeão; até 2019, a fase nacional entre os campeões regionais (sem as ligas regionais).
 
 ## 2. Edições, fontes e regras
@@ -317,21 +317,21 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2011: ASCUM +1
 - 2011: Racing Club de Nosy Be +1
 - 2011: HZAM Amparafaravola +1
-- 2011: FC2A Amboasary Atsimo +1
 - 2011: Fitamy Mampikony +1
+- 2011: FC2A Amboasary Atsimo +1
 - 2011: Fomela Club +2
-- 2011: AS BAS +1
-- 2011: RDN Arivonimamo +1
 - 2011: MMM Vohipeno +2
 - 2011: FC Maeva +1
+- 2011: AS BAS +1
+- 2011: RDN Arivonimamo +1
 - 2011: Olympique de Menabe +1
-- 2011: ASJ Sainte-Marie +1
 - 2011: FC Joël +1
+- 2011: ASJ Sainte-Marie +1
 - 2012: Tanora Heranton'i Manakara FC +1
 - 2012: Terrible de la Côte Ouest +1
 - 2012: Toamasina FC +1
-- 2012: FC2A Amboasary Atsimo +1
 - 2012: FC Vakinankaratra +1
+- 2012: FC2A Amboasary Atsimo +1
 - 2012: AS Comato +1
 - 2012: FCA Ilakaka +1
 
@@ -477,7 +477,7 @@ Código em `coleta/mad-1/`:
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Wikipédia do campeonato de Madagascar (data/coleta/mad-1/wikipedia/): a lista de campeões do artigo da liga em |
 
-- Fontes baixadas: `data/coleta/mad-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`, do ogol em `data/cache/ogol-mad-1/`.
+- Fontes baixadas: `data/coleta/mad-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
 - Pacote: `data/coleta/mad-1/pacote/`; relatório: `docs/coleta/mad-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

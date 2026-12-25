@@ -265,7 +265,8 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
             if r["clube"] and r["clube"] not in vistos and (not clubes or r["clube"] in clubes or e.sem_jogos):
                 resto.append((nivel[r["clube"]], r.get("pos") or k, r["pts"], r["gp"] - r["gc"], r["gp"], r, tb))
                 vistos.add(r["clube"])
-    for *_, r, tb in sorted(resto, key=lambda x: (-x[0], x[1], -x[2], -x[3], -x[4], x[5]["clube"])):
+    from rsssf_africa import ordena_eliminados  # noqa: E402
+    for *_, r, tb in ordena_eliminados(resto):   # D-02 (CIV1-019): pontos entre tabelas, a ordem da página dentro
         fase = "1ª fase" if not tb["t"].fase else tb["t"].fase.lower()
         nota = NOTA_FIM.get(e.temporada) or (f"{tb['t'].grupo and 'grupo ' + tb['t'].grupo + ', '}{r.get('pos') or ''}º "
                                              f"da {fase}" if tb["t"].grupo or e.temporada in TABELAS_FIM else "")

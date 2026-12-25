@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 11738 (11702 com placar); **gols:** 25105; **gols com autor:** 17 (0%); **cartões:** 0.
 - **Clubes:** 99; **artilheiros:** 69 edições com artilheiro (77 linhas, com empates).
 - **Classificação final:** 109 edições; **tabelas publicadas guardadas para conferência:** 1161 linhas.
-- **No banco:** sim; **último commit do pacote:** 1127f788c.
+- **No banco:** sim; **último commit do pacote:** e7c6e0946.
 - **Observação da competição:** 1ª divisão marroquina (hoje Botola Pro) de 1915/16 a 2025/26, com a era colonial (campeonato da USFSA e, desde 1922/23, da Liga do Marrocos), que a federação marroquina conta no palmarès. Sem 1955/56 (sem competição) e sem a "Ligue libre" (1946-1956, liga paralela dos clubes marroquinos); 1942/43 (abandonado) entra sem campeão. Pontos 3-2-1 (vitória, empate, derrota) até 1994/95.
 
 ## 2. Edições, fontes e regras
@@ -70,7 +70,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 10 | 1638 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 10 | 620 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 10 | 1441 | 57% | 0% | 83% | 0% | 0% | 0% | 0% | 0.0 |
+| 1990s | 10 | 1441 | 56% | 0% | 83% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 10 | 2400 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2010s | 10 | 2401 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 6 | 1440 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
@@ -561,7 +561,7 @@ Código em `coleta/mar-1/`:
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia em inglês (data/coleta/mar-1/wikipedia/en_<temporada>.txt) e a |
 
-- Fontes baixadas: `data/coleta/mar-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`, do ogol em `data/cache/ogol-mar-1/`.
+- Fontes baixadas: `data/coleta/mar-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
 - Pacote: `data/coleta/mar-1/pacote/`; relatório: `docs/coleta/mar-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

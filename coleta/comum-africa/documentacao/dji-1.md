@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 1421 (1407 com placar); **gols:** 4607; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 48; **artilheiros:** 3 edições com artilheiro (3 linhas, com empates).
 - **Classificação final:** 36 edições; **tabelas publicadas guardadas para conferência:** 166 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 1eb8e3459.
+- **No banco:** ainda não; **último commit do pacote:** e7c6e0946.
 - **Observação da competição:** Campeonato nacional do Djibuti (Championnat National de 1ère Division, Djibouti Premier League) de 1987 a 2025/26, como a lista de campeões da RSSSF: 36 campeões. 1989, 1990, 1992 e 1993 não foram disputados. A Super Ligue de 2017 a 2019 (pós-temporada entre os 5 primeiros) fica de fora. Até 2010/11 quase só o campeão, o topo da tabela e alguns jogos.
 
 ## 2. Edições, fontes e regras
@@ -345,7 +345,7 @@ Código em `coleta/dji-1/`:
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia em inglês (data/coleta/dji-1/wikipedia/en_<temporada>.txt; de |
 
-- Fontes baixadas: `data/coleta/dji-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`, do ogol em `data/cache/ogol-dji-1/`.
+- Fontes baixadas: `data/coleta/dji-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
 - Pacote: `data/coleta/dji-1/pacote/`; relatório: `docs/coleta/dji-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

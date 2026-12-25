@@ -759,7 +759,7 @@ Gerado por `python coleta/alg-1/importar.py`. Pacote em `data/coleta/alg-1/pacot
 - a lista de jogos da página não fecha com a tabela final da mesma página em alguns clubes (placar ou resultado trocado, jogo repetido ou faltando); o ogol (desde 1985/86) repete os placares da RSSSF e a tabela da Wikipédia quase sempre confirma a da RSSSF: nenhum placar foi mudado, a classificação é a tabela publicada e o relatório aponta o jogo provável
 - ninguém caiu: os desempates de rebaixamento não valeram, porque a 1ª divisão de 1998/99 passou a dois grupos de 14
 - ninguém caiu: a 1ª divisão de 1998/99 passou a dois grupos de 14 (os desempates de rebaixamento não valeram)
-- ogol: 110 jogos casados (edição 27421 do ogol, 115 jogos)
+- ogol: 109 jogos casados (edição 27421 do ogol, 115 jogos)
 - tabela publicada x jogos — alg98:32: CS Constantine tabela [14, 7, 4, 3, 16, 11] jogos [13, 7, 4, 2, 16, 8] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
 - tabela publicada x jogos — alg98:32: MC Oran tabela [14, 5, 3, 6, 20, 19] jogos [14, 5, 3, 6, 17, 20] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
 - tabela publicada x jogos — alg98:32: CA Batna tabela [14, 4, 6, 4, 14, 14] jogos [14, 4, 6, 4, 13, 11] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos

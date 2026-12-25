@@ -193,7 +193,8 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
             if r["clube"] and r["clube"] not in vistos and (not clubes or r["clube"] in clubes):
                 resto.append((nivel[r["clube"]], r.get("pos") or k, r["pts"], r["gp"] - r["gc"], r["gp"], r, tb))
                 vistos.add(r["clube"])
-    for *_, r, tb in sorted(resto, key=lambda x: (-x[0], x[1], -x[2], -x[3], -x[4], x[5]["clube"])):
+    from rsssf_africa import ordena_eliminados  # noqa: E402
+    for *_, r, tb in ordena_eliminados(resto):   # D-02 (CIV1-019): pontos entre tabelas, a ordem da página dentro
         linhas.append(da_tabela(r, tb))
     # clubes sem tabela: calculados; o clube excluído com os resultados anulados (explicacoes.ANULA_CLUBE) fica no fim,
     # com o motivo na observação (RSA1-006)

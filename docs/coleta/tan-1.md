@@ -464,7 +464,7 @@ Gerado por `python coleta/tan-1/importar.py`. Pacote em `data/coleta/tan-1/pacot
 ### 2007/08
 
 - ogol: 180 jogos casados (edição 53179 do ogol, 182 jogos)
-- decidido fora de campo — Simba Coastal Union (2008-01-27): awarded 0-2; originally 2-1, Simba fielded suspended Uhuru Selemani 37]                         players
+- decidido fora de campo — Simba Coastal Union (2008-01-27): awarded 0-2; originally 2-1, Simba fielded suspended players
 - abandonado/suspenso, sem valer — Manyema Rangers Young Africans (2008-04-09): abandoned at 1-3 in 67'
 
 ### 2008/09

@@ -1442,14 +1442,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-08-0004,2007/08,Fase única,,4,2007-12-23,,Fasil Kenema,Air Force de Debre Zeit,1,1,,,,,,,RSSSF,rsssf:ethi08:59,,
 2007-08-0005,2007/08,Fase única,,4,2007-12-23,,Mekelakeya,Muger Cement,1,1,,,,,,,RSSSF,rsssf:ethi08:60,,
 2007-08-0006,2007/08,Fase única,,4,2007-12-23,,Southern Police de Hawassa,Harar Beer,0,0,,,,,,,RSSSF,rsssf:ethi08:61,,
-2007-08-0007,2007/08,Fase única,,4,2007-12-23,,Adama City,Saint George,,,,,emp,,,,RSSSF,rsssf:ethi08:77,,empate sem placar conhecido (a página diz só que foi empate)
-2007-08-0008,2007/08,Fase única,,,2007-12-23,,Tikur Abay Transport,Saint George,,,,,emp,,,,RSSSF,rsssf:ethi08:78,,empate sem placar conhecido (a página diz só que foi empate)
-2007-08-0009,2007/08,Fase única,,,2007-12-23,,Ethiopian Coffee,Shashemene City,1,1,,,,,,,RSSSF,rsssf:ethi08:79,,
-2007-08-0010,2007/08,Fase única,,,2007-12-23,,Saint George,Hawassa City,2,0,,,,,,,RSSSF,rsssf:ethi08:80,,
-2007-08-0011,2007/08,Fase única,,,2007-12-23,,Saint George,Trans Ethiopia,4,1,,,,,,,RSSSF,rsssf:ethi08:81,,
-2007-08-0012,2007/08,Fase única,,,2007-12-23,,Saint George,Nyala,5,0,,,,,,,RSSSF,rsssf:ethi08:82,,
-2007-08-0013,2007/08,Fase única,,,2007-12-23,,Saint George,Ethiopian Water Works,4,0,,,,,,,RSSSF,rsssf:ethi08:83,,
-2007-08-0014,2007/08,Fase única,,,2007-12-23,,Trans Ethiopia,Ethiopian Coffee,0,1,,,,,,,RSSSF,rsssf:ethi08:84,,
+2007-08-0007,2007/08,Fase única,,4,,,Adama City,Saint George,,,,,emp,,,,RSSSF,rsssf:ethi08:77,,empate sem placar conhecido (a página diz só que foi empate); before Mar 6
+2007-08-0008,2007/08,Fase única,,,,,Tikur Abay Transport,Saint George,,,,,emp,,,,RSSSF,rsssf:ethi08:78,,empate sem placar conhecido (a página diz só que foi empate); before Mar 6
+2007-08-0009,2007/08,Fase única,,,,,Ethiopian Coffee,Shashemene City,1,1,,,,,,,RSSSF,rsssf:ethi08:79,,before Mar 6
+2007-08-0010,2007/08,Fase única,,,,,Saint George,Hawassa City,2,0,,,,,,,RSSSF,rsssf:ethi08:80,,before Mar 6
+2007-08-0011,2007/08,Fase única,,,,,Saint George,Trans Ethiopia,4,1,,,,,,,RSSSF,rsssf:ethi08:81,,before Mar 6
+2007-08-0012,2007/08,Fase única,,,,,Saint George,Nyala,5,0,,,,,,,RSSSF,rsssf:ethi08:82,,before Mar 6
+2007-08-0013,2007/08,Fase única,,,,,Saint George,Ethiopian Water Works,4,0,,,,,,,RSSSF,rsssf:ethi08:83,,before Mar 6
+2007-08-0014,2007/08,Fase única,,,,,Trans Ethiopia,Ethiopian Coffee,0,1,,,,,,,RSSSF,rsssf:ethi08:84,,before Mar 6
 2007-08-0015,2007/08,Fase única,,,2008-03-12,,Saint George,Addis Abeba Police,4,0,,,,,,,RSSSF,rsssf:ethi08:98,,
 2007-08-0016,2007/08,Fase única,,,2008-03-12,,Ethiopian Water Works,Ethiopian Coffee,1,1,,,,,,,RSSSF,rsssf:ethi08:99,,
 2007-08-0017,2007/08,Fase única,,,2008-03-12,,Fasil Kenema,Ethio Electric,0,3,,,,,,,RSSSF,rsssf:ethi08:100,,

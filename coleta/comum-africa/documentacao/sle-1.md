@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 2384 (2329 com placar); **gols:** 4330; **gols com autor:** 172 (4%); **cartões:** 0.
 - **Clubes:** 43; **artilheiros:** 1 edições com artilheiro (2 linhas, com empates).
 - **Classificação final:** 38 edições; **tabelas publicadas guardadas para conferência:** 227 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 4165ba345.
+- **No banco:** ainda não; **último commit do pacote:** e7c6e0946.
 - **Observação da competição:** Liga nacional de Serra Leoa (National League, Premier League) de 1980 a 2025/26, como a lista de campeões da RSSSF: 38 edições, 37 campeões e a 2019/20 (abandonada pela Covid-19) sem campeão. Ficam de fora os nacionais não oficiais de 1967/68, 1975 e 1977, os títulos regionais do Western Area (1923 a 1980), a liga rebelde de 2016 e as temporadas não disputadas (2002 a 2004, 2007, 2015, 2017 e 2018). Até 2014 a RSSSF só tem parte dos jogos; de 1983 a 1999 quase só o campeão.
 
 ## 2. Edições, fontes e regras
@@ -374,7 +374,7 @@ Código em `coleta/sle-1/`:
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Wikipédia do campeonato de Serra Leoa: a lista de campeões do artigo em inglês ("Sierra Leone National Premier |
 
-- Fontes baixadas: `data/coleta/sle-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`, do ogol em `data/cache/ogol-sle-1/`.
+- Fontes baixadas: `data/coleta/sle-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
 - Pacote: `data/coleta/sle-1/pacote/`; relatório: `docs/coleta/sle-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

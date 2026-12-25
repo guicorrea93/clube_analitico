@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 5175 (5119 com placar); **gols:** 11356; **gols com autor:** 6 (0%); **cartões:** 0.
 - **Clubes:** 75; **artilheiros:** 4 edições com artilheiro (4 linhas, com empates).
 - **Classificação final:** 80 edições; **tabelas publicadas guardadas para conferência:** 399 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 59ca86651.
+- **No banco:** ainda não; **último commit do pacote:** e7c6e0946.
 - **Observação da competição:** Campeonato nacional da Etiópia (National Championship de 1944 a 1997, entre os campeões regionais; National League e Premier League desde 1997/98) de 1944 a 2025/26, como a lista de campeões da RSSSF: 79 campeões e a 2019/20 anulada pela Covid-19. 1945 a 1947 não houve; as ligas regionais da ocupação italiana e o campeonato de Shoa ficam de fora. Os clubes de Asmara e da Eritreia levam o país Eritreia.
 
 ## 2. Edições, fontes e regras
@@ -78,7 +78,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1990s | 11 | 283 | 77% | 0% | 78% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 10 | 1712 | 96% | 0% | 92% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 10 | 1712 | 95% | 0% | 92% | 0% | 0% | 0% | 0% | 0.0 |
 | 2010s | 10 | 1588 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 6 | 1585 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 
@@ -442,7 +442,7 @@ Código em `coleta/eth-1/`:
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia em inglês (data/coleta/eth-1/wikipedia/en_<temporada>.txt, de |
 
-- Fontes baixadas: `data/coleta/eth-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`, do ogol em `data/cache/ogol-eth-1/`.
+- Fontes baixadas: `data/coleta/eth-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
 - Pacote: `data/coleta/eth-1/pacote/`; relatório: `docs/coleta/eth-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

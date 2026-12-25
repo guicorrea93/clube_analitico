@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 5708 (5611 com placar); **gols:** 10726; **gols com autor:** 5 (0%); **cartões:** 0.
 - **Clubes:** 61; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 49 edições; **tabelas publicadas guardadas para conferência:** 663 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 1eb8e3459.
+- **No banco:** ainda não; **último commit do pacote:** e7c6e0946.
 - **Observação da competição:** Campeonato nacional do Benin (o Daomé até 1975; Championnat National, Première Division, Ligue 1, Ligue de Football Pro) de 1969 a 2025/26, como a lista de campeões da RSSSF: 49 edições, 43 com campeão e 6 sem campeão (2004, 2008/09, 2010/11, 2014/15, 2016 e 2019/20, abandonadas ou invalidadas). A era colonial, 1975 a 1977, 1988, 2000 e 2000/01 (sem campeonato oficial) ficam de fora. De 1969 a 1997 só o campeão.
 
 ## 2. Edições, fontes e regras
@@ -407,7 +407,7 @@ Código em `coleta/ben-1/`:
 | `ver.py` | Ajuda da conferência do campeonato do Benin: mostra os jogos entre dois clubes numa edição, com a linha da página e o |
 | `wiki_tabelas.py` | Wikipédia do campeonato do Benin: as tabelas dos artigos de temporada (data/coleta/ben-1/wikipedia/en_<temporada>.txt; |
 
-- Fontes baixadas: `data/coleta/ben-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`, do ogol em `data/cache/ogol-ben-1/`.
+- Fontes baixadas: `data/coleta/ben-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
 - Pacote: `data/coleta/ben-1/pacote/`; relatório: `docs/coleta/ben-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

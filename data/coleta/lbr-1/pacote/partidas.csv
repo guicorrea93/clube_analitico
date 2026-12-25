@@ -879,9 +879,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-0059,2016,Fase única,,12,2016-04-30,,Nimba United,LISCR FC,2,2,,,,,,,RSSSF,rsssf:liber2016:191,,
 2016-0060,2016,Fase única,,12,2016-04-30,,Mighty Dragons,ELWA United,0,0,,,,,,,RSSSF,rsssf:liber2016:193,,
 2016-0061,2016,Fase única,,13,2016-05-04,,Barrack Young Controllers,Holder FC,4,1,,,,,,,RSSSF,rsssf:liber2016:198,,
-2016-0062,2016,Fase única,,13,2016-05-05,,LISCR FC,FC Fassell de Sanniquellie,0,2,,,,,,,RSSSF,rsssf:liber2016:200,,
-2016-0063,2016,Fase única,,13,2016-05-05,,ELWA United,LPRC Oilers,,,,,vit_v,,,,RSSSF,rsssf:liber2016:201,,vitória do LPRC Oilers sem placar conhecido (a página diz só quem venceu); probably 0-1
-2016-0064,2016,Fase única,,13,2016-05-05,,Watanga FC,Mighty Dragons,,,,,vit_m,,,,RSSSF,rsssf:liber2016:202,,vitória do Watanga FC sem placar conhecido (a página diz só quem venceu); probably 4-0
+2016-0062,2016,Fase única,,13,,,LISCR FC,FC Fassell de Sanniquellie,0,2,,,,,,,RSSSF,rsssf:liber2016:200,,May 5-8
+2016-0063,2016,Fase única,,13,,,ELWA United,LPRC Oilers,,,,,vit_v,,,,RSSSF,rsssf:liber2016:201,,vitória do LPRC Oilers sem placar conhecido (a página diz só quem venceu); May 5-8; probably 0-1
+2016-0064,2016,Fase única,,13,,,Watanga FC,Mighty Dragons,,,,,vit_m,,,,RSSSF,rsssf:liber2016:202,,vitória do Watanga FC sem placar conhecido (a página diz só quem venceu); May 5-8; probably 4-0
 2016-0065,2016,Fase única,,13,2016-05-08,,NPA Anchors,Nimba United,3,1,,,,,,,RSSSF,rsssf:liber2016:204,,
 2016-0066,2016,Fase única,,14,2016-05-18,,Keitrace FC,Holder FC,1,0,,,,,,,RSSSF,rsssf:liber2016:209,,
 2016-0067,2016,Fase única,,14,,,FC Fassell de Sanniquellie,NPA Anchors,,,,,vit_m,,,,RSSSF,rsssf:liber2016:211,,vitória do FC Fassell de Sanniquellie sem placar conhecido (a página diz só quem venceu); probably 4-1

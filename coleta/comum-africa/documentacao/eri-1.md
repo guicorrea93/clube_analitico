@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 338 (332 com placar); **gols:** 924; **gols com autor:** 17 (2%); **cartões:** 0.
 - **Clubes:** 46; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 25 edições; **tabelas publicadas guardadas para conferência:** 43 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 2c37ed7c1.
+- **No banco:** ainda não; **último commit do pacote:** e7c6e0946.
 - **Observação da competição:** Campeonato nacional da Eritreia desde a independência (a liga da Zona Central, Zoba Maekel, que valeu como nacional na maior parte dos anos; o National Championship de 2004/05 e de 2006; o Eritrean Club Championship entre os clubes das regiões de 2024 em diante), de 1994/95 a 2025/26, como a lista de campeões da RSSSF: 25 campeões. Ficam de fora a era colonial (1936 a 1950), os títulos regionais do GS Asmara como parte da Etiópia (os títulos nacionais dos clubes eritreus de 1948 a 1991 estão no Campeonato Etíope) e os anos sem campeão conhecido (1994, 2015 a 2018 e 2020 a 2022). Até 2014, quase só o campeão e poucos jogos.
 
 ## 2. Edições, fontes e regras

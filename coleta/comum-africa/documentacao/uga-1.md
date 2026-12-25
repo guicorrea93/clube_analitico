@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 5990 (5923 com placar); **gols:** 12982; **gols com autor:** 1456 (11%); **cartões:** 0.
 - **Clubes:** 137; **artilheiros:** 6 edições com artilheiro (7 linhas, com empates).
 - **Classificação final:** 59 edições; **tabelas publicadas guardadas para conferência:** 836 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 1eb8e3459.
+- **No banco:** ainda não; **último commit do pacote:** e7c6e0946.
 - **Observação da competição:** Campeonato nacional de Uganda de 1968/69 a 2025/26, como a lista de campeões oficiais da RSSSF (National League, Super League, Premier League): 57 campeões, e 1972 e 1973 (anulados) sem campeão. Antes de 1968, a liga de Kampala e os títulos não oficiais de 1966 e 1967 ficam de fora. Em 2012/13 houve duas ligas: vale a oficial, da federação (FUFA Super League).
 
 ## 2. Edições, fontes e regras
@@ -70,7 +70,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 2 | 7 | 86% | 0% | 57% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 10 | 6 | 50% | 0% | 17% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 10 | 106 | 68% | 0% | 27% | 0% | 0% | 0% | 0% | 0.0 |
+| 1990s | 10 | 106 | 61% | 0% | 27% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 11 | 2434 | 99% | 0% | 29% | 0% | 0% | 0% | 24% | 0.0 |
 | 2010s | 10 | 2065 | 100% | 0% | 71% | 0% | 0% | 0% | 3% | 0.0 |
 | 2020s | 6 | 1372 | 100% | 0% | 100% | 0% | 0% | 0% | 3% | 0.0 |
@@ -409,7 +409,7 @@ Código em `coleta/uga-1/`:
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia (data/coleta/uga-1/wikipedia/en_<temporada>.txt; sem ele, o |
 
-- Fontes baixadas: `data/coleta/uga-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`, do ogol em `data/cache/ogol-uga-1/`.
+- Fontes baixadas: `data/coleta/uga-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
 - Pacote: `data/coleta/uga-1/pacote/`; relatório: `docs/coleta/uga-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 1529 (1473 com placar); **gols:** 3807; **gols com autor:** 3 (0%); **cartões:** 0.
 - **Clubes:** 74; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 44 edições; **tabelas publicadas guardadas para conferência:** 275 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 1eb8e3459.
+- **No banco:** ainda não; **último commit do pacote:** e7c6e0946.
 - **Observação da competição:** Campeonato nacional da Guiné Equatorial (Primera División, Liga Profesional, Liga Nacional de Fútbol SEGESA, LIFGE) de 1979 a 2026, como a lista de campeões da RSSSF: 44 edições, 43 com campeão e a 2019/20 sem (abandonada pela Covid-19). A era colonial (até 1978), 1993 a 1995 (campeão desconhecido) e 2020/21 (não disputada) ficam de fora. De 2000 em diante, a 1ª fase em dois grupos regionais (Continental e Insular) e a Liguilla Nacional; até 2012 quase só o campeão e poucos jogos.
 
 ## 2. Edições, fontes e regras
@@ -377,7 +377,7 @@ Código em `coleta/eqg-1/`:
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Wikipédia da liga da Guiné Equatorial (data/coleta/eqg-1/wikipedia/): a lista de campeões do artigo em inglês |
 
-- Fontes baixadas: `data/coleta/eqg-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`, do ogol em `data/cache/ogol-eqg-1/`.
+- Fontes baixadas: `data/coleta/eqg-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
 - Pacote: `data/coleta/eqg-1/pacote/`; relatório: `docs/coleta/eqg-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

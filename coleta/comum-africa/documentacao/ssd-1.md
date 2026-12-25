@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 493 (487 com placar); **gols:** 1681; **gols com autor:** 7 (0%); **cartões:** 0.
 - **Clubes:** 49; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 10 edições; **tabelas publicadas guardadas para conferência:** 91 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 508064838.
+- **No banco:** ainda não; **último commit do pacote:** e7c6e0946.
 - **Observação da competição:** Campeonato nacional do Sudão do Sul de 2013 a 2025/26, como a lista de campeões da RSSSF: 10 campeões. Até 2024, a fase nacional entre os campeões regionais (sem as ligas regionais); de 2025 em diante, a South Sudan Premier League. O torneio não oficial de 2011/12 e os anos sem campeonato nacional (2012, 2016, 2020 a 2022) ficam de fora. Em 2013, 2014 e 2015, só parte dos jogos (em 2015, só a final).
 
 ## 2. Edições, fontes e regras
@@ -277,7 +277,7 @@ Código em `coleta/ssd-1/`:
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Wikipédia do campeonato do Sudão do Sul (data/coleta/ssd-1/wikipedia/): |
 
-- Fontes baixadas: `data/coleta/ssd-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`, do ogol em `data/cache/ogol-ssd-1/`.
+- Fontes baixadas: `data/coleta/ssd-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
 - Pacote: `data/coleta/ssd-1/pacote/`; relatório: `docs/coleta/ssd-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

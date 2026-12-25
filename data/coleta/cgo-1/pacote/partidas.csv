@@ -1047,12 +1047,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-0289,2013,Fase única,,33,2013-11-06,,US Saint-Pierre,AC Léopards de Dolisie,0,5,,,,,,,RSSSF,rsssf:kong2013:535,,also reported 1-5
 2013-0290,2013,Fase única,,33,2013-11-07,,CARA,FC Cuvette,2,0,,,,,,,RSSSF,rsssf:kong2013:537,,
 2013-0291,2013,Fase única,,33,2013-11-09,,FC Kondzo,Saint Michel de Ouenzé,2,2,,,,,,,RSSSF,rsssf:kong2013:539,,
-2013-0292,2013,Fase única,,33,2013-11-07,,CS La Mancha,AS Cheminots de Pointe-Noire,2,2,,,,,,,RSSSF,rsssf:kong2013:541,,
-2013-0293,2013,Fase única,,33,2013-11-07,,Nico-Nicoyé,Munisport,4,0,,,,,,,RSSSF,rsssf:kong2013:542,,
-2013-0294,2013,Fase única,,33,2013-11-07,,Etoile du Congo de Brazzaville,JS Talangaï,0,0,,,,,,,RSSSF,rsssf:kong2013:543,,
-2013-0295,2013,Fase única,,33,2013-11-07,,AS Ponténégrine,FC Bilombé,1,1,,,,,,,RSSSF,rsssf:kong2013:544,,
-2013-0296,2013,Fase única,,33,2013-11-07,,Patronage Sainte-Anne,Inter Club de Brazzaville,1,1,,,,,,,RSSSF,rsssf:kong2013:545,,
-2013-0297,2013,Fase única,,33,2013-11-07,,Tongo FC,Diables Noirs,2,1,,,,,,,RSSSF,rsssf:kong2013:546,,
+2013-0292,2013,Fase única,,33,2013-11-08,,CS La Mancha,AS Cheminots de Pointe-Noire,2,2,,,,,,,RSSSF,rsssf:kong2013:541 soccerway:U71NJzwh,,Nov 7-10; data do Soccerway (a RSSSF não dá)
+2013-0293,2013,Fase única,,33,2013-11-08,,Nico-Nicoyé,Munisport,4,0,,,,,,,RSSSF,rsssf:kong2013:542 soccerway:219ydXpo,,Nov 7-10; data do Soccerway (a RSSSF não dá)
+2013-0294,2013,Fase única,,33,2013-11-09,,Etoile du Congo de Brazzaville,JS Talangaï,0,0,,,,,,,RSSSF,rsssf:kong2013:543 soccerway:M5zQlGwI,,Nov 7-10; data do Soccerway (a RSSSF não dá)
+2013-0295,2013,Fase única,,33,2013-11-09,,AS Ponténégrine,FC Bilombé,1,1,,,,,,,RSSSF,rsssf:kong2013:544 soccerway:h8Hk5yOb,,Nov 7-10; data do Soccerway (a RSSSF não dá)
+2013-0296,2013,Fase única,,33,2013-11-10,,Patronage Sainte-Anne,Inter Club de Brazzaville,1,1,,,,,,,RSSSF,rsssf:kong2013:545 soccerway:b5Kc3FhB,,Nov 7-10; data do Soccerway (a RSSSF não dá)
+2013-0297,2013,Fase única,,33,2013-11-10,,Tongo FC,Diables Noirs,2,1,,,,,,,RSSSF,rsssf:kong2013:546 soccerway:WII51gNN,,Nov 7-10; data do Soccerway (a RSSSF não dá)
 2013-0298,2013,Fase única,,34,2013-11-10,,Nico-Nicoyé,AS Cheminots de Pointe-Noire,1,1,,,,,,,RSSSF,rsssf:kong2013:550,,
 2013-0299,2013,Fase única,,34,2013-11-10,,JS Talangaï,CARA,0,1,,,,,,,RSSSF,rsssf:kong2013:551,,
 2013-0300,2013,Fase única,,34,2013-11-10,,CS La Mancha,Munisport,3,1,,,,,,,RSSSF,rsssf:kong2013:552,,
@@ -1646,9 +1646,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-0259,2016,Fase única,,26,2016-08-24,,Tongo FC,AS Kimbonguéla de Kinkala,0,2,,,,,,,RSSSF,rsssf:kong2016:489,,
 2016-0260,2016,Fase única,,26,2016-09-14,,Diables Noirs,Pigeon Vert,1,0,,,,,,,RSSSF,rsssf:kong2016:491,,
 2016-0261,2016,Fase única,,26,2016-09-28,,JS Talangaï,Inter Club de Brazzaville,1,2,,,,,,,RSSSF,rsssf:kong2016:493,,
-2016-0262,2016,Fase única,,27,2016-07-27,,Nico-Nicoyé,Tongo FC,2,1,,,,,,,RSSSF,rsssf:kong2016:497,,
-2016-0263,2016,Fase única,,27,2016-07-27,,Jeunes Fauves de Dolisie,FC Kondzo,1,1,,,,,,,RSSSF,rsssf:kong2016:498,,
-2016-0264,2016,Fase única,,27,2016-07-27,,AS Ponténégrine,V.Club Mokanda,2,2,,,,,,,RSSSF,rsssf:kong2016:499,,
+2016-0262,2016,Fase única,,27,,,Nico-Nicoyé,Tongo FC,2,1,,,,,,,RSSSF,rsssf:kong2016:497,,Jul 27-31
+2016-0263,2016,Fase única,,27,,,Jeunes Fauves de Dolisie,FC Kondzo,1,1,,,,,,,RSSSF,rsssf:kong2016:498,,Jul 27-31
+2016-0264,2016,Fase única,,27,,,AS Ponténégrine,V.Club Mokanda,2,2,,,,,,,RSSSF,rsssf:kong2016:499,,Jul 27-31
 2016-0265,2016,Fase única,,27,2016-08-24,,Diables Noirs,CS La Mancha,1,0,,,,,,,RSSSF,rsssf:kong2016:501,,
 2016-0266,2016,Fase única,,27,2016-08-31,,JS Talangaï,Etoile du Congo de Brazzaville,1,0,,,,,,,RSSSF,rsssf:kong2016:503,,
 2016-0267,2016,Fase única,,27,2016-08-31,,CARA,AS Cheminots de Pointe-Noire,1,1,,,,,,,RSSSF,rsssf:kong2016:504,,

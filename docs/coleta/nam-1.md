@@ -158,8 +158,8 @@ Gerado por `python coleta/nam-1/importar.py`. Pacote em `data/coleta/nam-1/pacot
 - W.O./pontos para o mandante — African Stars Life Fighters (2002-09-28): bt
 - abandonado/suspenso, sem valer — Ramblers de Windhoek Friends de Rehoboth (2002-10-18): abandoned at 1-0 in 2nd half due to light failure; will be replayed
 - W.O./pontos para o visitante — Ramblers de Windhoek Friends de Rehoboth (s/d): lt; jogo repetido (o primeiro foi suspenso)
-- não jogado — Liverpool de Okahandja Orlando Pirates de Windhoek (2002-11-03): match officials dns replay or awarded?; between Feb 2 and 8
-- W.O./pontos para o visitante — Liverpool de Okahandja Orlando Pirates de Windhoek (2002-11-03): lt; by 2 goals?
+- não jogado — Liverpool de Okahandja Orlando Pirates de Windhoek (2002-11-03): match officials dns
+- W.O./pontos para o visitante — Liverpool de Okahandja Orlando Pirates de Windhoek (s/d): lt; replay or awarded?; between Feb 2 and 8; by 2 goals?
 - W.O./pontos para o mandante — African Stars Young Ones de Windhoek (2003-02-01): bt; by 1 goal
 - W.O./pontos para o visitante — Eleven Arrows Life Fighters (2003-02-01): lt; by 1 goal
 - W.O./pontos para o mandante — United Africa Tigers Liverpool de Okahandja (2003-02-01): bt; by 2 goals

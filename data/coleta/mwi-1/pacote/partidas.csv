@@ -782,8 +782,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-0105,2006,Fase única,,13,2006-08-13,,Nchalo United,Silver Strikers,1,2,,,,,,,RSSSF,rsssf:malaw06:212,,
 2006-0106,2006,Fase única,,,2006-08-13,,CIVO United,Nyasa Big Bullets,0,0,,,,,,,RSSSF,rsssf:malaw06:213,,
 2006-0107,2006,Fase única,,,2006-08-13,,ESCOM United,Mighty Wanderers,0,0,,,,,,,RSSSF,rsssf:malaw06:214,,
-2006-0108,2006,Fase única,,,2006-08-14,,Eagle Beaks,Sammy's United,1,2,,,,,,,RSSSF,rsssf:malaw06:220,,
-2006-0109,2006,Fase única,,,2006-08-14,,Sammy's United,Cobbe Barracks,1,0,,,,,,,RSSSF,rsssf:malaw06:221,,
+2006-0108,2006,Fase única,,,,,Eagle Beaks,Sammy's United,1,2,,,,,,,RSSSF,rsssf:malaw06:220,,Aug 14-25
+2006-0109,2006,Fase única,,,,,Sammy's United,Cobbe Barracks,1,0,,,,,,,RSSSF,rsssf:malaw06:221,,Aug 14-25
 2006-0110,2006,Fase única,,,2006-08-26,,Sammy's United,Nchalo United,3,2,,,,,,,RSSSF,rsssf:malaw06:223,,
 2006-0111,2006,Fase única,,,2006-09-02,,Blue Eagles de Lilongwe,Red Lions de Zomba,1,0,,,,,,,RSSSF,rsssf:malaw06:226,,
 2006-0112,2006,Fase única,,,2006-09-03,,Eagle Beaks,Red Lions de Zomba,3,1,,,,,,,RSSSF,rsssf:malaw06:228,,
@@ -4833,7 +4833,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2025-0175,2025,Fase única,,,2025-11-02,,Moyale Barracks,Songwe Border United,1,0,,,,,,,RSSSF,rsssf:malaw2025:345 ogol:12647811,,
 2025-0176,2025,Fase única,,,2025-11-05,,Civil Service United de Lilongwe,Chitipa United,0,1,,,,,,,RSSSF,rsssf:malaw2025:348 ogol:12647813,,
 2025-0177,2025,Fase única,,,2025-11-05,,Mighty Wanderers,Ekhaya,,,,,abd,,,,RSSSF,rsssf:malaw2025:349,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 52' due to heavy rain; replayed Dec 7
-2025-0178,2025,Fase única,,,2025-11-05,,Dedza Dynamos,Silver Strikers,0,0,,,,,,,RSSSF,rsssf:malaw2025:350 ogol:12647812,,
+2025-0178,2025,Fase única,,,2025-12-07,,Dedza Dynamos,Silver Strikers,0,0,,,,,,,RSSSF,rsssf:malaw2025:350 ogol:12647812,,
 2025-0179,2025,Fase única,,,2025-11-06,,Blue Eagles de Lilongwe,Nyasa Big Bullets,0,0,,,,,,,RSSSF,rsssf:malaw2025:352 ogol:12647815,,
 2025-0180,2025,Fase única,,,2025-11-06,,Songwe Border United,Creck Sporting,1,1,,,,,,,RSSSF,rsssf:malaw2025:353 ogol:12647814,,
 2025-0181,2025,Fase única,,,2025-11-08,,Mzuzu City Hammers,Moyale Barracks,2,2,,,,,,,RSSSF,rsssf:malaw2025:356 ogol:12647817,,

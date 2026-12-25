@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 3793 (3743 com placar); **gols:** 8550; **gols com autor:** 58 (1%); **cartões:** 0.
 - **Clubes:** 57; **artilheiros:** 8 edições com artilheiro (9 linhas, com empates).
 - **Classificação final:** 47 edições; **tabelas publicadas guardadas para conferência:** 391 linhas.
-- **No banco:** sim; **último commit do pacote:** eed56045a.
+- **No banco:** sim; **último commit do pacote:** e7c6e0946.
 - **Observação da competição:** Campeonato nacional da Mauritânia de 1976 a 2025/26, como a lista de campeões da RSSSF (Championnat National de Première Division, Ligue 1, Super D1): 47 campeões. Sem a fase por regiões de 1973/74 a 1975 (campeão desconhecido); 1980, 1989, 1996 e 1997 não tiveram campeonato. Em 2024/25 o Al-Hilal de Omdurman e o Al-Merreikh, do Sudão, jogaram como convidados, fora da disputa do título: o Al-Hilal terminou em 1º e o FC Nouadhibou, 2º, é o campeão.
 
 ## 2. Edições, fontes e regras
@@ -379,7 +379,7 @@ Código em `coleta/mtn-1/`:
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia (data/coleta/mtn-1/wikipedia/en_<temporada>.txt; sem ele, o |
 
-- Fontes baixadas: `data/coleta/mtn-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`, do ogol em `data/cache/ogol-mtn-1/`.
+- Fontes baixadas: `data/coleta/mtn-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
 - Pacote: `data/coleta/mtn-1/pacote/`; relatório: `docs/coleta/mtn-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

@@ -26,6 +26,10 @@ PASTA = PASTA_DADOS / "rsssf"
 # (no Quênia, turno e returno quase sempre; 2002 a 2004/05 com grupos e uma fase final ou mata-mata do título; as
 # fases especiais vão na edição)
 FASES = [
+    # 2000: "Championship Playoffs" = jogos de qualificação (2º e 3º das zonas) e o minitorneio dos 4 ("Championship
+    # Minileague", Tusker campeão e Oserian 2º); sem isso o vice saía do 2º da 1ª fase
+    (r"^Qualifying Matches \(home and away", "Eliminatórias"),
+    (r"^Championship Minileague\b", "Fase final"),
     (r"^(Quarter[- ]?finals?)\b", "Quartas de final"),
     (r"^(Semi[- ]?finals?)\b", "Semifinal"),
     (r"^(Final Stage|Second Stage|Championship Stage|Super[- ]?Division|Playoffs?\s*$)", "Fase final"),
@@ -271,7 +275,9 @@ def _limpa(ls: list[str]) -> list[str]:
         s = saida[k].strip()
         if s and "[" not in s and s.endswith("]"):
             ant = next((i for i in range(k - 1, max(k - 4, -1), -1) if saida[i].strip()), None)
-            if ant is not None and saida[ant].strip().startswith("[") and "]" not in saida[ant]:
+            # (linha em duas colunas, autores à esquerda e o resto da nota à direita: o leitor comum separa; RC5-122)
+            if ant is not None and saida[ant].strip().startswith("[") and "]" not in saida[ant] and \
+                    not re.search(r"\S\s{6,}\S", s) and not re.search(r"\S\s{6,}\S", saida[ant].strip()):
                 saida[ant] = saida[ant].rstrip() + " " + s
                 saida[k] = ""
     return saida

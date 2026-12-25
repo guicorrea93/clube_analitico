@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 3762 (3733 com placar); **gols:** 9023; **gols com autor:** 2 (0%); **cartões:** 0.
 - **Clubes:** 65; **artilheiros:** 1 edições com artilheiro (1 linhas, com empates).
 - **Classificação final:** 62 edições; **tabelas publicadas guardadas para conferência:** 262 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 0c7abe302.
+- **No banco:** ainda não; **último commit do pacote:** e7c6e0946.
 - **Observação da competição:** Campeonato nacional do Burundi (Championnat National, Ligue A, Primus Ligue) de 1963 a 2025/26, como a lista de campeões da RSSSF: 62 edições, 61 campeões. 1973 e 1993 (sem campeonato) ficam de fora; 2003 (interrompido em agosto) entra sem campeão. De 1963 a 1996 só o campeão; de 2005 a 2007 só a fase nacional; em 2001 e 2004 a liga de Bujumbura.
 
 ## 2. Edições, fontes e regras
@@ -404,7 +404,7 @@ Código em `coleta/bdi-1/`:
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia (data/coleta/bdi-1/wikipedia/en_<temporada>.txt; sem tabela nele, |
 
-- Fontes baixadas: `data/coleta/bdi-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`, do ogol em `data/cache/ogol-bdi-1/`.
+- Fontes baixadas: `data/coleta/bdi-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
 - Pacote: `data/coleta/bdi-1/pacote/`; relatório: `docs/coleta/bdi-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

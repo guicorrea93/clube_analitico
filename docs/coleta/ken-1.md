@@ -67,7 +67,7 @@ Gerado por `python coleta/ken-1/importar.py`. Pacote em `data/coleta/ken-1/pacot
 | 2008 | 16 | 242 (242) | 451 | 0 | 1 / 0 | Mathare United | pontos corridos |
 | 2009 | 16 | 241 (241) | 487 | 10 | 1 / 0 | Sofapaka | pontos corridos |
 | 2010 | 16 | 242 (242) | 455 | 77 | 1 / 0 | Ulinzi Stars | pontos corridos |
-| 2011 | 16 | 241 (241) | 488 | 214 | 1 / 0 | Tusker FC | pontos corridos |
+| 2011 | 16 | 241 (241) | 488 | 217 | 1 / 0 | Tusker FC | pontos corridos |
 | 2012 | 16 | 240 (240) | 458 | 0 | 1 / 0 | Tusker FC | pontos corridos |
 | 2013 | 16 | 240 (240) | 432 | 0 | 1 / 0 | Gor Mahia | pontos corridos |
 | 2014 | 16 | 241 (241) | 453 | 0 | 0 / 1 | Gor Mahia | pontos corridos |

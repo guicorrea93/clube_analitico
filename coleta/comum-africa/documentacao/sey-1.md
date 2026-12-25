@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 2708 (2672 com placar); **gols:** 8677; **gols com autor:** 580 (7%); **cartões:** 0.
 - **Clubes:** 44; **artilheiros:** 2 edições com artilheiro (2 linhas, com empates).
 - **Classificação final:** 46 edições; **tabelas publicadas guardadas para conferência:** 356 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 1eb8e3459.
+- **No banco:** ainda não; **último commit do pacote:** e7c6e0946.
 - **Observação da competição:** 1ª divisão de Seicheles (First Division, Barclays League Division One, Seypearl Premier League, Premier League) de 1979 a 2025/26, como a lista de campeões da RSSSF: 46 edições, 45 com campeão (2002 com título dividido) e a 2020/21 abandonada pela Covid-19. De 1982 a 1992, a era da regionalização (times de distrito). Ficam de fora o 1976, os anos de campeão desconhecido, a temporada de transição de 2019 e o play-off de acesso.
 
 ## 2. Edições, fontes e regras
@@ -73,7 +73,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1970s | 1 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 10 | 0 | — | — | — | — | — | — | — | — |
-| 1990s | 9 | 105 | 80% | 0% | 1% | 0% | 0% | 0% | 0% | 0.0 |
+| 1990s | 9 | 105 | 77% | 0% | 1% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 10 | 931 | 97% | 0% | 71% | 0% | 0% | 0% | 18% | 0.0 |
 | 2010s | 10 | 1043 | 97% | 0% | 92% | 0% | 0% | 0% | 2% | 0.0 |
 | 2020s | 6 | 629 | 100% | 0% | 98% | 0% | 0% | 0% | 0% | 0.0 |
@@ -371,7 +371,7 @@ Código em `coleta/sey-1/`:
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Wikipédia do campeonato de Seicheles (data/coleta/sey-1/wikipedia/). |
 
-- Fontes baixadas: `data/coleta/sey-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`, do ogol em `data/cache/ogol-sey-1/`.
+- Fontes baixadas: `data/coleta/sey-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
 - Pacote: `data/coleta/sey-1/pacote/`; relatório: `docs/coleta/sey-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

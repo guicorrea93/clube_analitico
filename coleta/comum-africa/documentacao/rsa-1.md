@@ -58,7 +58,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1970s | 9 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 10 | 196 | 0% | 0% | 94% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 10 | 1519 | 63% | 0% | 86% | 0% | 0% | 0% | 0% | 0.0 |
+| 1990s | 10 | 1519 | 63% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 10 | 2548 | 100% | 0% | 50% | 0% | 0% | 0% | 71% | 0.0 |
 | 2010s | 10 | 2402 | 100% | 0% | 100% | 0% | 0% | 0% | 13% | 0.0 |
 | 2020s | 6 | 1443 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
@@ -357,7 +357,7 @@ Código em `coleta/rsa-1/`:
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia em inglês (data/coleta/rsa-1/wikipedia/en_<temporada>.txt). A lista de campeões vem do artigo da liga (2ª fonte do campeão); a de artilheiros fica vazia. |
 
-- Fontes baixadas: `data/coleta/rsa-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`, do ogol em `data/cache/ogol-rsa-1/`.
+- Fontes baixadas: `data/coleta/rsa-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
 - Pacote: `data/coleta/rsa-1/pacote/`; relatório: `docs/coleta/rsa-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

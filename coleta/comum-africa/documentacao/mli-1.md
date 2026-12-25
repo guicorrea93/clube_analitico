@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 4568 (4412 com placar); **gols:** 9569; **gols com autor:** 444 (5%); **cartões:** 0.
 - **Clubes:** 52; **artilheiros:** 9 edições com artilheiro (10 linhas, com empates).
 - **Classificação final:** 56 edições; **tabelas publicadas guardadas para conferência:** 387 linhas.
-- **No banco:** sim; **último commit do pacote:** 1eb8e3459.
+- **No banco:** sim; **último commit do pacote:** e7c6e0946.
 - **Observação da competição:** Campeonato nacional do Mali de 1966 a 2025/26, como a lista de campeões da RSSSF: de 1966 a 1980 entre os clubes de Bamako; desde 1980/81, o Championnat National (Ligue 1 desde 2021/22). 1990/91 (golpe de Estado) e 2017 (abandonado) sem campeão; 1977, 1978, 1993/94 e 2018 sem campeonato.
 
 ## 2. Edições, fontes e regras
@@ -349,7 +349,7 @@ Código em `coleta/mli-1/`:
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia em inglês (data/coleta/mli-1/wikipedia/en_<temporada>.txt). A lista de campeões vem do artigo da liga (2ª fonte do campeão); a de artilheiros fica vazia. |
 
-- Fontes baixadas: `data/coleta/mli-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`, do ogol em `data/cache/ogol-mli-1/`.
+- Fontes baixadas: `data/coleta/mli-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
 - Pacote: `data/coleta/mli-1/pacote/`; relatório: `docs/coleta/mli-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 6069 (6038 com placar); **gols:** 12631; **gols com autor:** 295 (2%); **cartões:** 0.
 - **Clubes:** 137; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 65 edições; **tabelas publicadas guardadas para conferência:** 1069 linhas.
-- **No banco:** sim; **último commit do pacote:** 1eb8e3459.
+- **No banco:** sim; **último commit do pacote:** e7c6e0946.
 - **Observação da competição:** 1ª divisão ganesa (hoje Ghana Premier League) de 1958 a 2025/26, como a lista de campeões da RSSSF, sem o campeonato não oficial de 1956 e sem a competição especial de 2019 (não foi liga). 2018 e 2019/20 abandonados, sem campeão. Pontos 2-1-0 (vitória, empate, derrota) até 1993/94 (fora 1989/90) e 3-1-0 desde 1994/95.
 
 ## 2. Edições, fontes e regras
@@ -62,7 +62,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 9 | 0 | — | — | — | — | — | — | — | — |
 | 1970s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 10 | 0 | — | — | — | — | — | — | — | — |
-| 1990s | 9 | 391 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 1990s | 9 | 391 | 98% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 10 | 2136 | 100% | 0% | 100% | 0% | 0% | 0% | 7% | 0.0 |
 | 2010s | 9 | 1699 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 6 | 1843 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
@@ -437,7 +437,7 @@ Código em `coleta/gha-1/`:
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia em inglês (data/coleta/gha-1/wikipedia/en_<temporada>.txt). A lista de campeões vem do artigo da liga (2ª fonte do campeão); a de artilheiros fica vazia. |
 
-- Fontes baixadas: `data/coleta/gha-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`, do ogol em `data/cache/ogol-gha-1/`.
+- Fontes baixadas: `data/coleta/gha-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
 - Pacote: `data/coleta/gha-1/pacote/`; relatório: `docs/coleta/gha-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

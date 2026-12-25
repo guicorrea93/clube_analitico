@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 4239 (4185 com placar); **gols:** 9270; **gols com autor:** 615 (7%); **cartões:** 0.
 - **Clubes:** 46; **artilheiros:** 6 edições com artilheiro (7 linhas, com empates).
 - **Classificação final:** 47 edições; **tabelas publicadas guardadas para conferência:** 358 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 1eb8e3459.
+- **No banco:** ainda não; **último commit do pacote:** e7c6e0946.
 - **Observação da competição:** Campeonato nacional de Ruanda (Championnat National de 1ère Division, Primus National Football League, Azam Rwanda Premier League, Rwanda Premier League) de 1969 a 2025/26, os anos com campeão conhecido da lista da RSSSF: 47 campeões. A era colonial, os anos de campeão desconhecido, 1982, 1990-91 e 1994 (sem campeonato) ficam de fora. Até 1999 só o campeão; jogos de 2001 em diante (completos de 2006 em diante, menos a 2011/12, só com a tabela). Em 2025/26 o Al-Hilal e o Al-Merreikh, convidados do Sudão, jogaram a liga: o Al-Hilal terminou em 1º e o título nacional é do APR.
 
 ## 2. Edições, fontes e regras
@@ -331,7 +331,7 @@ Código em `coleta/rwa-1/`:
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia em inglês (data/coleta/rwa-1/wikipedia/en_<temporada>.txt). A |
 
-- Fontes baixadas: `data/coleta/rwa-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`, do ogol em `data/cache/ogol-rwa-1/`.
+- Fontes baixadas: `data/coleta/rwa-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
 - Pacote: `data/coleta/rwa-1/pacote/`; relatório: `docs/coleta/rwa-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

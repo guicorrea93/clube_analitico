@@ -258,8 +258,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1962/63: MSP Batna -2
 - 1963/64: JSM Tiaret -1
 - 1963/64: SCM Oran -6
-- 1963/64: US Biskra +2
 - 1963/64: OM Saint-Eugène +1
+- 1963/64: US Biskra +2
 - 1970/71: USM Bel-Abbès -2
 - 1972/73: MC Oran -1
 - 1979/80: GC Mascara -1
@@ -487,7 +487,7 @@ Código em `coleta/alg-1/`:
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia em inglês (data/coleta/alg-1/wikipedia/en_<temporada>.txt) e a |
 
-- Fontes baixadas: `data/coleta/alg-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`, do ogol em `data/cache/ogol-alg-1/`.
+- Fontes baixadas: `data/coleta/alg-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
 - Pacote: `data/coleta/alg-1/pacote/`; relatório: `docs/coleta/alg-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

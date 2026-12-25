@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 5958 (5872 com placar); **gols:** 13185; **gols com autor:** 6 (0%); **cartões:** 0.
 - **Clubes:** 72; **artilheiros:** 2 edições com artilheiro (2 linhas, com empates).
 - **Classificação final:** 53 edições; **tabelas publicadas guardadas para conferência:** 785 linhas.
-- **No banco:** sim; **último commit do pacote:** 1eb8e3459.
+- **No banco:** sim; **último commit do pacote:** e7c6e0946.
 - **Observação da competição:** Campeonato nacional da Líbia de 1963/64 a 2025/26, como a lista de campeões da RSSSF (Libyan Premier League): 51 campeões e 3 edições não terminadas (1978/79, 2010/11, 2018/19); os anos sem campeonato (1979-82, 2011-13, 2014/15, 2016/17, 2019/20) não são edição. Sem os campeonatos regionais de antes de 1963.
 
 ## 2. Edições, fontes e regras
@@ -66,7 +66,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 6 | 152 | 100% | 0% | 86% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 9 | 591 | 100% | 0% | 98% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 8 | 531 | 95% | 0% | 95% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 9 | 553 | 39% | 0% | 1% | 1% | 37% | 0% | 0% | 0.0 |
+| 1990s | 9 | 553 | 39% | 0% | 39% | 1% | 37% | 0% | 0% | 0.0 |
 | 2000s | 11 | 1904 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2010s | 5 | 660 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 6 | 1567 | 100% | 0% | 80% | 0% | 0% | 0% | 0% | 0.0 |
@@ -449,7 +449,7 @@ Código em `coleta/lby-1/`:
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia em inglês (data/coleta/lby-1/wikipedia/en_<temporada>.txt). A |
 
-- Fontes baixadas: `data/coleta/lby-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`, do ogol em `data/cache/ogol-lby-1/`.
+- Fontes baixadas: `data/coleta/lby-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
 - Pacote: `data/coleta/lby-1/pacote/`; relatório: `docs/coleta/lby-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

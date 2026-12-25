@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 ## 1. O que temos
 
 - **Edições:** 65, de 1961 a 2025/26; 19 sem jogos.
-- **Jogos:** 8789 (8550 com placar); **gols:** 18412; **gols com autor:** 2290 (12%); **cartões:** 0.
+- **Jogos:** 8789 (8550 com placar); **gols:** 18412; **gols com autor:** 2293 (12%); **cartões:** 0.
 - **Clubes:** 131; **artilheiros:** 1 edições com artilheiro (1 linhas, com empates).
 - **Classificação final:** 63 edições; **tabelas publicadas guardadas para conferência:** 832 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 1eb8e3459.
+- **No banco:** ainda não; **último commit do pacote:** e7c6e0946.
 - **Observação da competição:** Campeonato nacional do Quênia de 1961 a 2025/26, como a lista de campeões da RSSSF (Kenyan National Football League, Super League, Premier League): 62 campeões, e 1961 e 1971 (abandonados) e 2021/22 (anulada) sem campeão. 1962 não teve campeonato. De 2002/03 a 2006/07 houve ligas paralelas; em 2003/04, a liga oficial e o torneio de 8 clubes que deu o título ao Ulinzi Stars.
 
 ## 2. Edições, fontes e regras
@@ -66,8 +66,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 8 | 2 | 50% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 10 | 149 | 93% | 0% | 5% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 10 | 657 | 75% | 0% | 0% | 0% | 0% | 0% | 65% | 0.0 |
-| 1990s | 10 | 824 | 96% | 0% | 51% | 0% | 0% | 0% | 24% | 0.0 |
-| 2000s | 10 | 2531 | 99% | 0% | 20% | 0% | 0% | 0% | 8% | 0.0 |
+| 1990s | 10 | 824 | 95% | 0% | 51% | 0% | 0% | 0% | 24% | 0.0 |
+| 2000s | 10 | 2531 | 99% | 0% | 39% | 0% | 0% | 0% | 8% | 0.0 |
 | 2010s | 11 | 2805 | 100% | 0% | 100% | 0% | 0% | 0% | 5% | 0.0 |
 | 2020s | 6 | 1821 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 
@@ -164,6 +164,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Fases e grupos de cada edição com mais de uma fase:**
 
+- 2000: Primeira fase (liga); Eliminatórias (mata_mata, ida_volta); Fase final (liga)
 - 2002: Primeira fase (grupos, 2 grupos); Fase final (liga)
 - 2002/03: Primeira fase (grupos, 2 grupos); Jogos de classificação (liga); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, jogo_unico)
 - 2003/04: Primeira fase (grupos, 2 grupos); Jogos de classificação (liga); Final (mata_mata, jogo_unico)
@@ -261,10 +262,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1994 | Tusker FC | Gor Mahia |
 | 1995 | Gor Mahia | — |
 | 1996 | Tusker FC | AFC Leopards |
-| 1997 | Utalii FC | Shabana |
+| 1997 | Utalii FC | Gor Mahia |
 | 1998 | AFC Leopards | Mumias Sugar |
 | 1999 | Tusker FC | Mumias Sugar |
-| 2000 | Tusker FC | Mathare United |
+| 2000 | Tusker FC | Oserian |
 | 2001 | Oserian | Mathare United |
 | 2002 | Oserian | Nzoia Sugar |
 | 2002/03 | Ulinzi Stars | Coast Stars |
@@ -382,11 +383,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1977: Kenya Farmers Association -10
 - 1977: Luo Union -8
 - 1977: Mwenge -4
+- 1977: Kisumu Black Mamba -3
 - 1977: Imara FC -4
 - 1977: Nakuru Wanderers -4
 - 1977: Western Stars -3
 - 1977: Kenya Prisons -4
-- 1977: Kisumu Black Mamba -3
 - 1977: Black Mamba -2
 - 1977: Black Stars (1964) -4
 - 1980: AFC Leopards -17
@@ -622,7 +623,7 @@ Código em `coleta/ken-1/`:
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia (data/coleta/ken-1/wikipedia/en_<temporada>.txt; sem ele, o |
 
-- Fontes baixadas: `data/coleta/ken-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`, do ogol em `data/cache/ogol-ken-1/`.
+- Fontes baixadas: `data/coleta/ken-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
 - Pacote: `data/coleta/ken-1/pacote/`; relatório: `docs/coleta/ken-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

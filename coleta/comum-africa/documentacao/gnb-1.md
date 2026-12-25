@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 6471 (6137 com placar); **gols:** 16225; **gols com autor:** 51 (0%); **cartões:** 0.
 - **Clubes:** 41; **artilheiros:** 5 edições com artilheiro (5 linhas, com empates).
 - **Classificação final:** 50 edições; **tabelas publicadas guardadas para conferência:** 992 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 1eb8e3459.
+- **No banco:** ainda não; **último commit do pacote:** e7c6e0946.
 - **Observação da competição:** Campeonato nacional da Guiné-Bissau (Campeonato Nacional da 1ª Divisão, I Divisão) de 1974/75 a 2025/26, como a lista de campeões da RSSSF desde a independência: 45 campeões em 50 edições. Ficam sem campeão 1977/78 (anulada), 1995 (cancelada), 2011/12 (anulada depois da 1ª rodada), 2016 e 2019/20 (abandonadas); 1998 só tem o campeão dado pela federação. A era colonial (1960 a 1972), 1999 e 2001 (sem competição) ficam de fora. Até 1997 e de 2006/07 a 2010/11, muitos anos só com parte dos jogos.
 
 ## 2. Edições, fontes e regras
@@ -375,7 +375,7 @@ Código em `coleta/gnb-1/`:
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Wikipédia do campeonato da Guiné-Bissau (data/coleta/gnb-1/wikipedia/): a lista de campeões do artigo da liga em |
 
-- Fontes baixadas: `data/coleta/gnb-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`, do ogol em `data/cache/ogol-gnb-1/`.
+- Fontes baixadas: `data/coleta/gnb-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
 - Pacote: `data/coleta/gnb-1/pacote/`; relatório: `docs/coleta/gnb-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

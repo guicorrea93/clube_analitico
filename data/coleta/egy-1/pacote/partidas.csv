@@ -4515,7 +4515,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-98-0029,1997/98,Primeira fase,,4,1997-10-10,,Al-Ittihad de Alexandria,El-Minya,1,1,,,,,,,RSSSF,rsssf:egy98:72 ogol:11797674,,
 1997-98-0030,1997/98,Primeira fase,,4,1997-10-10,,Al-Mokawloon Al-Arab,Baladiyat El-Mahalla,0,0,,,,,,,RSSSF,rsssf:egy98:73 ogol:11797675,,
 1997-98-0031,1997/98,Primeira fase,,4,1997-11-05,,Ismaily,El-Mansoura,3,3,,,,,,,RSSSF,rsssf:egy98:74 ogol:11797676,,
-1997-98-0032,1997/98,Primeira fase,,4,1997-10-10,,Suez,Zamalek,0,1,,,,,,,RSSSF,rsssf:egy98:75,,played later
+1997-98-0032,1997/98,Primeira fase,,4,1997-11-22,,Suez,Zamalek,0,1,,,,,,,RSSSF,rsssf:egy98:75 ogol:11797677,,played later
 1997-98-0033,1997/98,Primeira fase,,5,1997-10-17,,El-Qanah,Al-Ahly,1,0,,,,,,,RSSSF,rsssf:egy98:78 ogol:11797678,,
 1997-98-0034,1997/98,Primeira fase,,5,1997-10-17,,Al-Ittihad de Alexandria,Ismaily,2,2,,,,,,,RSSSF,rsssf:egy98:79 ogol:11797679,,
 1997-98-0035,1997/98,Primeira fase,,5,1997-10-17,,Baladiyat El-Mahalla,El-Shams,0,0,,,,,,,RSSSF,rsssf:egy98:80 ogol:11797680,,
@@ -4531,7 +4531,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-98-0045,1997/98,Primeira fase,,6,1997-10-22,,Ghazl El-Suez,El-Qanah,0,0,,,,,,,RSSSF,rsssf:egy98:92 ogol:11797690,,
 1997-98-0046,1997/98,Primeira fase,,6,1997-10-22,,Baladiyat El-Mahalla,Al-Ahly,0,0,,,,,,,RSSSF,rsssf:egy98:93 ogol:11797691,,
 1997-98-0047,1997/98,Primeira fase,,6,1997-11-14,,Al-Mokawloon Al-Arab,El-Mansoura,1,0,,,,,,,RSSSF,rsssf:egy98:94 ogol:11797692,,
-1997-98-0048,1997/98,Primeira fase,,6,1997-10-22,,Zamalek,Ismaily,0,0,,,,,,,RSSSF,rsssf:egy98:95,,played later
+1997-98-0048,1997/98,Primeira fase,,6,,,Zamalek,Ismaily,0,0,,,,,,,RSSSF,rsssf:egy98:95,,played later
 1997-98-0049,1997/98,Primeira fase,,7,1997-11-02,,Zamalek,Ghazl El-Mahalla,0,0,,,,,,,RSSSF,rsssf:egy98:98 ogol:11797700,,
 1997-98-0050,1997/98,Primeira fase,,7,1997-11-02,,Al-Ittihad de Alexandria,Al-Mokawloon Al-Arab,1,1,,,,,,,RSSSF,rsssf:egy98:99 ogol:11797694,,
 1997-98-0051,1997/98,Primeira fase,,7,1997-11-02,,Baladiyat El-Mahalla,Ghazl El-Suez,3,1,,,,,,,RSSSF,rsssf:egy98:100 ogol:11797695,,
@@ -4626,7 +4626,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-98-0140,1997/98,Primeira fase,,18,1998-03-20,,Suez,Al-Ittihad de Alexandria,1,0,,,,,,,RSSSF,rsssf:egy98:211 ogol:11797786,,
 1997-98-0141,1997/98,Primeira fase,,18,1998-03-20,,Al-Mokawloon Al-Arab,El-Qanah,1,1,,,,,,,RSSSF,rsssf:egy98:212 ogol:11797782,,
 1997-98-0142,1997/98,Primeira fase,,18,1998-03-20,,Ghazl El-Mahalla,Baladiyat El-Mahalla,1,0,,,,,,,RSSSF,rsssf:egy98:213 ogol:11797784,,
-1997-98-0143,1997/98,Primeira fase,,18,1998-03-20,,Dina Farms,Ismaily,3,0,,,,,,,RSSSF,rsssf:egy98:214,,played later
+1997-98-0143,1997/98,Primeira fase,,18,,,Dina Farms,Ismaily,3,0,,,,,,,RSSSF,rsssf:egy98:214,,played later
 1997-98-0144,1997/98,Primeira fase,,18,1998-03-30,,Zamalek,Al-Masry,0,0,,,,,,,RSSSF,rsssf:egy98:215,,
 1997-98-0145,1997/98,Primeira fase,,19,1998-03-27,,Zamalek,Suez,2,0,,,,,,,RSSSF,rsssf:egy98:218 ogol:11797789,,
 1997-98-0146,1997/98,Primeira fase,,19,1998-03-27,,El-Mansoura,Ismaily,1,0,,,,,,,RSSSF,rsssf:egy98:219 ogol:11797790,,

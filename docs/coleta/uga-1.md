@@ -372,7 +372,7 @@ Gerado por `python coleta/uga-1/importar.py`. Pacote em `data/coleta/uga-1/pacot
 
 ### 2007/08
 
-- decidido fora de campo — Victors FC SC Villa (2007-12-05): awarded 2-0; abandoned at 2-1 in injury time due to crowd trouble Oscar Kadenge 85]                             after a goal by Villa was disallowed
+- decidido fora de campo — Victors FC SC Villa (2007-12-05): awarded 2-0; abandoned at 2-1 in injury time due to crowd trouble after a goal by Villa was disallowed
 - decidido fora de campo — Iganga Town Council Ediofe Hills (2008-02-07): awarded 2-0; abandoned at 0-0 in 80'; Ediofe walked off after Iganga were awarded a penalty
 - decidido fora de campo — Ediofe Hills Maroons FC (2008-04-09): awarded 0-2; originally 1-1
 

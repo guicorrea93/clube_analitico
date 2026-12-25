@@ -50,9 +50,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-0028,1999,Fase única,,,1999-06-04,,Red Star de Anse-aux-Pins,Sunshine SC,2,2,,,,,,,RSSSF,rsssf:sey99:75,,
 1999-0029,1999,Fase única,,,1999-06-04,,Saint Louis FC,Rivière Anglaise,5,1,,,,,,,RSSSF,rsssf:sey99:76,,
 1999-0030,1999,Fase única,,,1999-06-04,,Saint Michel United,Rovers (Seicheles),12,1,,,,,,,RSSSF,rsssf:sey99:77,,(highest win this season)
-1999-0031,1999,Fase única,,,1999-06-12,,La Passe FC,Rivière Anglaise,3,0,,,,,,,RSSSF,rsssf:sey99:80,,
-1999-0032,1999,Fase única,,,1999-06-12,,Saint Louis FC,Ascot United,3,1,,,,,,,RSSSF,rsssf:sey99:81,,
-1999-0033,1999,Fase única,,,1999-06-12,,Saint Michel United,Sunshine SC,1,1,,,,,,,RSSSF,rsssf:sey99:82,,
+1999-0031,1999,Fase única,,,,,La Passe FC,Rivière Anglaise,3,0,,,,,,,RSSSF,rsssf:sey99:80,,Jun 12-15
+1999-0032,1999,Fase única,,,,,Saint Louis FC,Ascot United,3,1,,,,,,,RSSSF,rsssf:sey99:81,,Jun 12-15
+1999-0033,1999,Fase única,,,,,Saint Michel United,Sunshine SC,1,1,,,,,,,RSSSF,rsssf:sey99:82,,Jun 12-15
 1999-0034,1999,Fase única,,,1999-06-18,,Red Star de Anse-aux-Pins,Rovers (Seicheles),2,0,,,,,,,RSSSF,rsssf:sey99:85,,
 1999-0035,1999,Fase única,,,1999-06-18,,La Passe FC,Saint Louis FC,3,2,,,,,,,RSSSF,rsssf:sey99:86,,
 1999-0036,1999,Fase única,,,1999-06-18,,Saint Michel United,Ascot United,3,0,,,,,,,RSSSF,rsssf:sey99:87,,
@@ -283,11 +283,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0064,2001,Fase única,,,2001-10-14,,Ascot United,Anse Réunion FC,1,1,,,,,,,RSSSF,rsssf:sey01:161,,
 2001-0065,2001,Fase única,,,2001-10-20,,Sunshine SC,Light Stars,1,0,,,,,,,RSSSF,rsssf:sey01:164,,
 2001-0066,2001,Fase única,,,2001-10-20,,La Passe FC,Saint Louis FC,2,1,,,,,,,RSSSF,rsssf:sey01:165,,
-2001-0067,2001,Fase única,,,2001-10-21,,Red Star de Anse-aux-Pins,Saint Michel United,3,2,,,,,,,RSSSF,rsssf:sey01:167,"inferred, Oct 4-7?, home/away?",
-2001-0068,2001,Fase única,,,2001-10-21,,Sunshine SC,Anse Réunion FC,0,2,,,,,,,RSSSF,rsssf:sey01:170,,
-2001-0069,2001,Fase única,,,2001-10-21,,La Passe FC,Red Star de Anse-aux-Pins,1,0,,,,,,,RSSSF,rsssf:sey01:171,,
-2001-0070,2001,Fase única,,,2001-10-21,,Saint Louis FC,Ascot United,0,1,,,,,,,RSSSF,rsssf:sey01:172,,
-2001-0071,2001,Fase única,,,2001-10-21,,Saint Michel United,Light Stars,4,0,,,,,,,RSSSF,rsssf:sey01:173,,
+2001-0067,2001,Fase única,,,2001-10-21,,Red Star de Anse-aux-Pins,Saint Michel United,3,2,,,,,,,RSSSF,rsssf:sey01:167,,
+2001-0068,2001,Fase única,,,,,Sunshine SC,Anse Réunion FC,0,2,,,,,,,RSSSF,rsssf:sey01:170,,"inferred, Oct 4-7?, home/away?"
+2001-0069,2001,Fase única,,,,,La Passe FC,Red Star de Anse-aux-Pins,1,0,,,,,,,RSSSF,rsssf:sey01:171,,"inferred, Oct 4-7?, home/away?"
+2001-0070,2001,Fase única,,,,,Saint Louis FC,Ascot United,0,1,,,,,,,RSSSF,rsssf:sey01:172,,"inferred, Oct 4-7?, home/away?"
+2001-0071,2001,Fase única,,,,,Saint Michel United,Light Stars,4,0,,,,,,,RSSSF,rsssf:sey01:173,,"inferred, Oct 4-7?, home/away?"
 2001-0072,2001,Fase única,,,2001-10-26,,Light Stars,Anse Réunion FC,2,0,,,,,,,RSSSF,rsssf:sey01:176,,
 2001-0073,2001,Fase única,,,2001-10-27,,Saint Michel United,Saint Louis FC,1,0,,,,,,,RSSSF,rsssf:sey01:178,,
 2001-0074,2001,Fase única,,,2001-10-28,,La Passe FC,Ascot United,3,2,,,,,,,RSSSF,rsssf:sey01:180,,

@@ -319,8 +319,8 @@ Gerado por `python coleta/lbr-1/importar.py`. Pacote em `data/coleta/lbr-1/pacot
 - A RSSSF traz duas tabelas finais: a publicada ("Reported Final Table"), que é a classificação, e uma correção dela ("the above standings show a number of inconsistencies ... the correct final standings may look like this"), que fica fora: muda a campanha do Keitrace, do Mighty Dragons e do NPA Anchors, não a ordem.
 - jogos incompletos (só os resultados que a página traz)
 - o Invincible Eleven e o NPA Anchors ficaram sem licença; o NPA Anchors voltou em fevereiro, com 3 pontos a menos ("NPA Anchors 3 points deducted"), e o Invincible Eleven não quis jogar
-- W.O./pontos para o visitante — ELWA United LPRC Oilers (2016-05-05): lt; probably 0-1
-- W.O./pontos para o mandante — Watanga FC Mighty Dragons (2016-05-05): bt; probably 4-0
+- W.O./pontos para o visitante — ELWA United LPRC Oilers (s/d): lt; May 5-8; probably 0-1
+- W.O./pontos para o mandante — Watanga FC Mighty Dragons (s/d): bt; May 5-8; probably 4-0
 - W.O./pontos para o mandante — FC Fassell de Sanniquellie NPA Anchors (s/d): bt; probably 4-1
 - W.O./pontos para o mandante — Nimba United Mighty Dragons (s/d): bt; probably 1-0
 - W.O./pontos para o visitante — LISCR FC Watanga FC (s/d): lt; probably 1-2

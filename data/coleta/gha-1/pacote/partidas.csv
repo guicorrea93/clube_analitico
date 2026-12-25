@@ -9,7 +9,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-98-0008,1997/98,Fase única,,2,1997-12-14,,Hearts of Oak,Ebusua Dwarfs,2,1,,,,,,,RSSSF,rsssf:gha98:22,,
 1997-98-0009,1997/98,Fase única,,2,1997-12-14,,Dawu Youngstars,GHAPOHA Readers,1,0,,,,,,,RSSSF,rsssf:gha98:23,,
 1997-98-0010,1997/98,Fase única,,2,1997-12-14,,Eleven Wise,Asante Kotoko,0,1,,,,,,,RSSSF,rsssf:gha98:24,,
-1997-98-0011,1997/98,Fase única,,2,1997-12-14,,Okwahu United,Ashanti Gold,1,1,,,,,,,RSSSF,rsssf:gha98:25,,played later
+1997-98-0011,1997/98,Fase única,,2,,,Okwahu United,Ashanti Gold,1,1,,,,,,,RSSSF,rsssf:gha98:25,,played later
 1997-98-0012,1997/98,Fase única,,2,1997-12-14,,King Faisal Babes,Hasaacas,0,2,,,,,,,RSSSF,rsssf:gha98:26,,
 1997-98-0013,1997/98,Fase única,,2,1997-12-14,,Swedru All Blacks,Real Tamale United,0,2,,,,,,,RSSSF,rsssf:gha98:27,,
 1997-98-0014,1997/98,Fase única,,2,1997-12-14,,Afienya United,Great Olympics,1,2,,,,,,,RSSSF,rsssf:gha98:28,,
@@ -187,15 +187,15 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-0036,1999,Fase única,,5,1999-03-24,,Hearts of Oak,Great Olympics,0,1,,,,,,,RSSSF,rsssf:gha99:83,,
 1999-0037,1999,Fase única,,5,1999-03-24,,Ebusua Dwarfs,Tano Bofoakwa,1,0,,,,,,,RSSSF,rsssf:gha99:84,,
 1999-0038,1999,Fase única,,5,1999-03-24,,Ashanti Gold,Liberty Professionals,2,3,,,,,,,RSSSF,rsssf:gha99:85,,
-1999-0039,1999,Fase única,,5,1999-03-24,,Asante Kotoko,Power FC,0,1,,,,,,,RSSSF,rsssf:gha99:86,,played later
+1999-0039,1999,Fase única,,5,,,Asante Kotoko,Power FC,0,1,,,,,,,RSSSF,rsssf:gha99:86,,played later
 1999-0040,1999,Fase única,,5,1999-03-24,,Afienya United,Swedru All Blacks,1,1,,,,,,,RSSSF,rsssf:gha99:87,,
-1999-0041,1999,Fase única,,6,1999-03-28,,Real Tamale United,Hearts of Oak,1,2,,,,,,,RSSSF,rsssf:gha99:90,,played later
+1999-0041,1999,Fase única,,6,,,Real Tamale United,Hearts of Oak,1,2,,,,,,,RSSSF,rsssf:gha99:90,,played later
 1999-0042,1999,Fase única,,6,1999-03-28,,King Faisal Babes,Okwahu United,2,0,,,,,,,RSSSF,rsssf:gha99:91,,
 1999-0043,1999,Fase única,,6,1999-03-28,,GHAPOHA Readers,Hasaacas,0,0,,,,,,,RSSSF,rsssf:gha99:92,,
 1999-0044,1999,Fase única,,6,1999-03-28,,Power FC,Afienya United,1,0,,,,,,,RSSSF,rsssf:gha99:93,,
-1999-0045,1999,Fase única,,6,1999-03-28,,Liberty Professionals,Asante Kotoko,1,2,,,,,,,RSSSF,rsssf:gha99:94,,played later
+1999-0045,1999,Fase única,,6,,,Liberty Professionals,Asante Kotoko,1,2,,,,,,,RSSSF,rsssf:gha99:94,,played later
 1999-0046,1999,Fase única,,6,1999-03-28,,Tano Bofoakwa,Ashanti Gold,1,0,,,,,,,RSSSF,rsssf:gha99:95,,
-1999-0047,1999,Fase única,,6,1999-03-28,,Great Olympics,Ebusua Dwarfs,2,0,,,,,,,RSSSF,rsssf:gha99:96,,played later
+1999-0047,1999,Fase única,,6,,,Great Olympics,Ebusua Dwarfs,2,0,,,,,,,RSSSF,rsssf:gha99:96,,played later
 1999-0048,1999,Fase única,,6,1999-03-28,,Swedru All Blacks,Dawu Youngstars,0,1,,,,,,,RSSSF,rsssf:gha99:97,,
 1999-0049,1999,Fase única,,7,1999-04-11,,Hasaacas,Dawu Youngstars,2,0,,,,,,,RSSSF,rsssf:gha99:100,,
 1999-0050,1999,Fase única,,7,1999-04-11,,Okwahu United,GHAPOHA Readers,0,0,,,,,,,RSSSF,rsssf:gha99:101,,
@@ -207,12 +207,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-0056,1999,Fase única,,7,1999-04-11,,Power FC,Swedru All Blacks,1,1,,,,,,,RSSSF,rsssf:gha99:107,,
 1999-0057,1999,Fase única,,8,1999-04-17,,Real Tamale United,Ashanti Gold,2,0,,,,,,,RSSSF,rsssf:gha99:110,,
 1999-0058,1999,Fase única,,8,1999-04-17,,King Faisal Babes,Ebusua Dwarfs,3,3,,,,,,,RSSSF,rsssf:gha99:111,,
-1999-0059,1999,Fase única,,8,1999-04-17,,GHAPOHA Readers,Hearts of Oak,1,2,,,,,,,RSSSF,rsssf:gha99:112,,played later
-1999-0060,1999,Fase única,,8,1999-04-17,,Dawu Youngstars,Okwahu United,0,0,,,,,,,RSSSF,rsssf:gha99:113,,played later
+1999-0059,1999,Fase única,,8,,,GHAPOHA Readers,Hearts of Oak,1,2,,,,,,,RSSSF,rsssf:gha99:112,,played later
+1999-0060,1999,Fase única,,8,,,Dawu Youngstars,Okwahu United,0,0,,,,,,,RSSSF,rsssf:gha99:113,,played later
 1999-0061,1999,Fase única,,8,1999-04-16,,Liberty Professionals,Power FC,2,0,,,,,,,RSSSF,rsssf:gha99:114,,
 1999-0062,1999,Fase única,,8,1999-04-17,,Tano Bofoakwa,Afienya United,2,1,,,,,,,RSSSF,rsssf:gha99:115,,
 1999-0063,1999,Fase única,,8,1999-04-17,,Great Olympics,Asante Kotoko,1,0,,,,,,,RSSSF,rsssf:gha99:116,,
-1999-0064,1999,Fase única,,8,1999-04-17,,Swedru All Blacks,Hasaacas,2,2,,,,,,,RSSSF,rsssf:gha99:117,,played later
+1999-0064,1999,Fase única,,8,,,Swedru All Blacks,Hasaacas,2,2,,,,,,,RSSSF,rsssf:gha99:117,,played later
 1999-0065,1999,Fase única,,9,1999-04-25,,Okwahu United,Hasaacas,0,2,,,,,,,RSSSF,rsssf:gha99:120,,
 1999-0066,1999,Fase única,,9,1999-04-25,,Hearts of Oak,Dawu Youngstars,5,1,,,,,,,RSSSF,rsssf:gha99:121,,
 1999-0067,1999,Fase única,,9,1999-04-25,,Ebusua Dwarfs,GHAPOHA Readers,0,0,,,,,,,RSSSF,rsssf:gha99:122,,

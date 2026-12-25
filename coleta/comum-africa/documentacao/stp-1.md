@@ -309,7 +309,7 @@ Código em `coleta/stp-1/`:
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Wikipédia do campeonato de São Tomé e Príncipe: a lista de campeões do artigo da liga em inglês ("São Tomé and Príncipe |
 
-- Fontes baixadas: `data/coleta/stp-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`, do ogol em `data/cache/ogol-stp-1/`.
+- Fontes baixadas: `data/coleta/stp-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
 - Pacote: `data/coleta/stp-1/pacote/`; relatório: `docs/coleta/stp-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

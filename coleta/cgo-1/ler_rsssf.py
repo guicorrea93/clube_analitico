@@ -257,7 +257,9 @@ def _limpa(ls: list[str]) -> list[str]:
         s = saida[k].strip()
         if s and "[" not in s and s.endswith("]"):
             ant = next((i for i in range(k - 1, max(k - 4, -1), -1) if saida[i].strip()), None)
-            if ant is not None and saida[ant].strip().startswith("[") and "]" not in saida[ant]:
+            # (linha em duas colunas, autores à esquerda e o resto da nota à direita: o leitor comum separa; RC5-122)
+            if ant is not None and saida[ant].strip().startswith("[") and "]" not in saida[ant] and \
+                    not re.search(r"\S\s{6,}\S", s) and not re.search(r"\S\s{6,}\S", saida[ant].strip()):
                 saida[ant] = saida[ant].rstrip() + " " + s
                 saida[k] = ""
     return saida

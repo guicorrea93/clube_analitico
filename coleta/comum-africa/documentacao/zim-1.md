@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 6611 (6595 com placar); **gols:** 14560; **gols com autor:** 2890 (20%); **cartões:** 0.
 - **Clubes:** 114; **artilheiros:** 6 edições com artilheiro (6 linhas, com empates).
 - **Classificação final:** 62 edições; **tabelas publicadas guardadas para conferência:** 574 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 1eb8e3459.
+- **No banco:** ainda não; **último commit do pacote:** e7c6e0946.
 - **Observação da competição:** Campeonato nacional do Zimbábue (Premier Soccer League) e, antes da independência, da Rodésia (Rhodesia National Football League), de 1962 a 2026, como a lista de campeões da RSSSF: 62 campeões, 18 da era da Rodésia (1962 a 1979). 2020 (não disputado, pela Covid-19) fica de fora. Em 1962, 1966, 1973 e 1979, a final entre os campeões das zonas ou das ligas.
 
 ## 2. Edições, fontes e regras
@@ -410,7 +410,7 @@ Código em `coleta/zim-1/`:
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia em inglês (data/coleta/zim-1/wikipedia/en_<temporada>.txt; de |
 
-- Fontes baixadas: `data/coleta/zim-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`, do ogol em `data/cache/ogol-zim-1/`.
+- Fontes baixadas: `data/coleta/zim-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
 - Pacote: `data/coleta/zim-1/pacote/`; relatório: `docs/coleta/zim-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

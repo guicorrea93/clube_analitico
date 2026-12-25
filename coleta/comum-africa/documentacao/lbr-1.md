@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 2296 (2234 com placar); **gols:** 5805; **gols com autor:** 408 (7%); **cartões:** 0.
 - **Clubes:** 75; **artilheiros:** 2 edições com artilheiro (2 linhas, com empates).
 - **Classificação final:** 54 edições; **tabelas publicadas guardadas para conferência:** 311 linhas.
-- **No banco:** ainda não; **último commit do pacote:** c68ce93ed.
+- **No banco:** ainda não; **último commit do pacote:** e7c6e0946.
 - **Observação da competição:** Campeonato nacional da Libéria (National League, National Premiership League, First Division) de 1963 a 2025/26, como a lista de campeões da RSSSF: 52 campeões e 3 edições sem campeão (1969, anulada; 2003, abandonada pela guerra civil; 2019/20, abandonada pela Covid-19). 1956-62 (campeões desconhecidos) e os anos sem competição ficam de fora. Jogos de 2002 em diante; antes, tabelas, classificações incompletas ou só o campeão.
 
 ## 2. Edições, fontes e regras
@@ -77,7 +77,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1980s | 9 | 0 | — | — | — | — | — | — | — | — |
 | 1990s | 9 | 0 | — | — | — | — | — | — | — | — |
 | 2000s | 9 | 533 | 95% | 0% | 29% | 0% | 0% | 0% | 28% | 0.0 |
-| 2010s | 10 | 758 | 98% | 0% | 93% | 0% | 0% | 0% | 5% | 0.0 |
+| 2010s | 10 | 758 | 97% | 0% | 93% | 0% | 0% | 0% | 5% | 0.0 |
 | 2020s | 6 | 1003 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na África: nenhuma fonte em lote tem.
@@ -398,7 +398,7 @@ Código em `coleta/lbr-1/`:
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia em inglês (data/coleta/lbr-1/wikipedia/en_<temporada>.txt: os |
 
-- Fontes baixadas: `data/coleta/lbr-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`, do ogol em `data/cache/ogol-lbr-1/`.
+- Fontes baixadas: `data/coleta/lbr-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
 - Pacote: `data/coleta/lbr-1/pacote/`; relatório: `docs/coleta/lbr-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

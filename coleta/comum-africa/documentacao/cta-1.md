@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 1041 (985 com placar); **gols:** 2862; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 37; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 50 edições; **tabelas publicadas guardadas para conferência:** 116 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 1eb8e3459.
+- **No banco:** ainda não; **último commit do pacote:** e7c6e0946.
 - **Observação da competição:** Campeonato da República Centro-Africana (Championnat National; a Ligue de Bangui desde 2009) de 1968 a 2024/25, como a lista de campeões da RSSSF: 52 edições, 49 com campeão e 1998, 2002 e 2019/20 sem campeão. Ficam de fora a era colonial (1958), os anos de campeão desconhecido (1969, 1970, 1972, 1987 e 2007), 2013 e 2014/15 (não disputados), o Championnat National de 2021 a 2024 (o campeão de Bangui contra os campeões regionais) e a Super Ligue 2025/26. Ano civil até 2012 (mais a 1993/94) e duas metades de 2013/14 em diante (menos a 2016).
 
 ## 2. Edições, fontes e regras
@@ -76,7 +76,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1980s | 9 | 0 | — | — | — | — | — | — | — | — |
 | 1990s | 10 | 242 | 31% | 0% | 98% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 9 | 92 | 91% | 0% | 98% | 0% | 0% | 0% | 0% | 0.0 |
-| 2010s | 10 | 310 | 86% | 0% | 97% | 0% | 0% | 0% | 0% | 0.0 |
+| 2010s | 10 | 310 | 85% | 0% | 97% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 5 | 397 | 98% | 0% | 99% | 0% | 0% | 0% | 0% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na África: nenhuma fonte em lote tem.
@@ -414,7 +414,7 @@ Código em `coleta/cta-1/`:
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Wikipédia da liga da República Centro-Africana: a lista de campeões (2ª fonte do campeão) e as tabelas dos artigos de |
 
-- Fontes baixadas: `data/coleta/cta-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`, do ogol em `data/cache/ogol-cta-1/`.
+- Fontes baixadas: `data/coleta/cta-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
 - Pacote: `data/coleta/cta-1/pacote/`; relatório: `docs/coleta/cta-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

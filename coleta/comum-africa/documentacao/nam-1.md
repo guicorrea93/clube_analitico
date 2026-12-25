@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 4174 (4064 com placar); **gols:** 11204; **gols com autor:** 543 (5%); **cartões:** 0.
 - **Clubes:** 54; **artilheiros:** 4 edições com artilheiro (4 linhas, com empates).
 - **Classificação final:** 36 edições; **tabelas publicadas guardadas para conferência:** 446 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 1eb8e3459.
+- **No banco:** ainda não; **último commit do pacote:** e7c6e0946.
 - **Observação da competição:** Campeonato nacional da Namíbia (Namibia Premier League, Namibia Premiership) e, antes da independência, a NNSL (Namibia National Soccer League, a 1ª liga nacional do Sudoeste Africano), de 1985 a 2025/26, como a lista de campeões da RSSSF ("including NNSL"): 36 campeões. As ligas regionais de antes de 1985, 1997, 2016/17, 2019/20, 2021/22 (não disputados) e a liga de transição de 2021 ficam de fora.
 
 ## 2. Edições, fontes e regras
@@ -361,7 +361,7 @@ Código em `coleta/nam-1/`:
 | `ver.py` | Ajuda da conferência do campeonato da Namíbia: mostra os jogos entre dois clubes numa edição, com a linha da |
 | `wiki_tabelas.py` | Wikipédia do campeonato da Namíbia (data/coleta/nam-1/wikipedia/): |
 
-- Fontes baixadas: `data/coleta/nam-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`, do ogol em `data/cache/ogol-nam-1/`.
+- Fontes baixadas: `data/coleta/nam-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
 - Pacote: `data/coleta/nam-1/pacote/`; relatório: `docs/coleta/nam-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 5502 (5450 com placar); **gols:** 10280; **gols com autor:** 189 (2%); **cartões:** 0.
 - **Clubes:** 48; **artilheiros:** 7 edições com artilheiro (8 linhas, com empates).
 - **Classificação final:** 64 edições; **tabelas publicadas guardadas para conferência:** 450 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 1eb8e3459.
+- **No banco:** ainda não; **último commit do pacote:** e7c6e0946.
 - **Observação da competição:** Campeonato nacional de Burkina Faso (Alto Volta até 1984; Championnat National, Première Division, Ligue 1) de 1960/61 a 2025/26, como a lista de campeões da RSSSF: 63 campeões e a 2019/20, abandonada pela Covid-19, sem campeão. 1981 e 1982 não tiveram campeonato; a era colonial (1956/57) fica de fora. Até 1997 quase só o campeão (e a tabela de alguns anos).
 
 ## 2. Edições, fontes e regras
@@ -415,7 +415,7 @@ Código em `coleta/bfa-1/`:
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia (data/coleta/bfa-1/wikipedia/en_<temporada>.txt; sem tabela nele, |
 
-- Fontes baixadas: `data/coleta/bfa-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`, do ogol em `data/cache/ogol-bfa-1/`.
+- Fontes baixadas: `data/coleta/bfa-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
 - Pacote: `data/coleta/bfa-1/pacote/`; relatório: `docs/coleta/bfa-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 
