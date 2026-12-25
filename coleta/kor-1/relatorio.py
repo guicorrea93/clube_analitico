@@ -3,13 +3,15 @@ from __future__ import annotations
 
 from pathlib import Path
 
+from explicacoes import ARTILHEIRO
+
 CABECALHO = """# Campeonato Sul-Coreano (1ª divisão) — coleta de dados
 
 Gerado por `python coleta/kor-1/importar.py`. Pacote em `data/coleta/kor-1/pacote/`.
 
-**Edições:** {n_ed}, uma por título, de 1983 a 2025, como na lista de campeões da K League, da RSSSF (`skorchamp.html`) e da
+**Edições:** {n_ed}, uma por título, de 1983 a 2026, como na lista de campeões da K League, da RSSSF (`skorchamp.html`) e da
 Wikipédia em inglês (List of South Korean football champions): K League (Super League em 1983-1986) e, de 2013 em diante,
-K League 1 (K League Classic até 2017). 2026 entra quando acabar. A liga semiprofissional de antes de 1983 não entra
+K League 1 (K League Classic até 2017). 2026 entrou em 10/12/2026 (acabou em 06/12). A liga semiprofissional de antes de 1983 não entra
 (era outra competição, de clubes de empresa e do Exército; a K League conta a sua história a partir de 1983).
 
 **Fora do pacote:** a copa da liga (아디다스컵, 리그컵 etc.; o patrocínio pôs "copa" no nome da própria liga em 1996-1999, mas
@@ -25,7 +27,10 @@ conferência do placar e nome dos jogadores em inglês) e a classificação fina
 (`data/coleta/kor-1/oficial/tabela_<ano>.json`); RSSSF (uma página por ano e a `skorhist.html`, com a tabela de cada ano de
 1983 a 2009, em `data/coleta/kor-1/rsssf/`: conferência dos placares e das tabelas); Wikipédia em inglês (lista de campeões e
 lista de artilheiros, "K League Top Scorer Award", em `data/coleta/kor-1/wikipedia/`) e em coreano (tabela e resultados de
-cada ano, consultada nas divergências); ogol (calendário de 2008 a 2025, para os escudos e a conferência:
+cada ano, consultada nas divergências; desde 24/12/2026 as páginas "NNNN년 K리그의 경기 결과" de 1983 a 2012, em
+`data/cache/wikipedia-ko-kor-1/`, dão os autores que faltavam no boletim em 23 jogos, a conferência dos placares de 1997 e o
+nome dos estrangeiros pelo artigo ligado: `coleta/kor-1/nomes_wiki_ko.py`, saída em
+`data/coleta/kor-1/wikipedia/estrangeiros_ko.json`); ogol (calendário de 2008 a 2025, para os escudos e a conferência:
 `data/coleta/kor-1/ogol/` e `data/cache/ogol-kor-1/`).
 
 **Clubes:** {n_cl}. Um clube por código do portal oficial (K01, K04...), que é o mesmo nas mudanças de nome e de cidade, como
@@ -51,18 +56,25 @@ liga, sem playoff nem final, como a tabela da RSSSF). Rebaixado: de 2012 em dian
 seguinte (antes de 2012 não havia rebaixamento). Nome dos jogadores: coreanos pela grafia oficial em inglês do site da K
 League quando há (2013 em diante: "Lee Dong-gook") e, se não, pela romanização revisada do hangul do portal ("Jeong
 Hae-won"); estrangeiros pelo nome de jogo, tirado do nome em inglês do site oficial (o hangul é o nome de jogo: "호벨손"
-Roberson); estrangeiros de antes de 2013 sem nome em inglês ficam com o hangul romanizado (aproximação). Cartões de técnico e
+Roberson); estrangeiros de antes de 2013 sem nome em inglês ficam com o nome de jogo tirado do artigo inglês ligado nas páginas de
+resultados da Wikipédia em coreano (quando o jogador marcou um gol num jogo que é o mesmo do portal) e, sem ele, com o
+hangul romanizado (aproximação). Cartões de técnico e
 comissão (sem número de camisa) ficam de fora. Artilheiro: o da lista da Wikipédia em inglês (contagem oficial),
-conferido com a soma dos gols dos boletins.
+conferido com a soma dos gols dos boletins (as diferenças, explicadas em cada edição).
 
-**Conferência:** placares com a RSSSF (1983-2010; a RSSSF não tem os jogos de 1997, 2011, 2012 e 2025) e o ogol (2008-2025); a
+**Conferência:** placares com a RSSSF (1983-2010; a RSSSF não tem os jogos de 1997, 2011, 2012, 2025 e 2026), com a Wikipédia
+em coreano (1983-2012, só a liga: 4.156 dos 4.161 jogos com o mesmo dia e placar daqui; as diferenças são duas datas,
+1987 e 1990, os dois W.O. de 1987, que ela dá 2-0, e um W.O. de 2012 com o mando trocado; a página de 2011 repete dois
+jogos) e o ogol (2008-2026); a
 tabela da liga com a da RSSSF (jogos, gols pró, gols contra e pontos de cada clube); de 2013 em diante, a tabela oficial da K
 League contra a soma dos jogos; campeão e vice com a Wikipédia. Nas divergências com a RSSSF a Wikipédia em coreano decidiu.
 
 **Edições sem jogos:** nenhuma.
 
 **Edições com jogos incompletos:** nenhuma: todos os jogos da 1ª divisão estão no portal. {n_sem} jogos ficaram sem os autores
-dos gols (o boletim não fecha com o placar; lista em cada edição).
+dos gols (o boletim não fecha com o placar; lista em cada edição). Os 24 jogos em que o boletim tinha um autor a
+menos (1984-2002 e um de 2026) foram completados em 24/12/2026 pela Wikipédia em coreano e pelo site oficial, com a
+RSSSF confirmando onde ela tem os autores (prova de cada um em `coleta/kor-1/explicacoes.py`, GOL_FALTANDO).
 
 **Resumo:** {n_j} jogos, {n_g} gols com autor, {n_c} cartões.
 """
@@ -110,6 +122,7 @@ def escrever_relatorio(arq: Path, rel, cl_l, pa_l, go_l, ca_l, explica: dict, ap
         if art:
             linhas.append("- Artilheiro (Wikipédia): " + "; ".join(f"{x['jogador']} ({x['clube']}), {x['gols']}" for x in art) + ".")
         if r.get("art_dif"):
-            linhas.append(f"- Artilheiro: diferença com a soma dos boletins ({r['art_dif']}); vale a Wikipédia.")
+            linhas.append(f"- Artilheiro: diferença com a soma dos boletins ({r['art_dif']}); vale a Wikipédia." +
+                          (f" Por quê: {ARTILHEIRO[a]}." if a in ARTILHEIRO else ""))
         out += linhas + [""]
     arq.write_text("\n".join(out), encoding="utf-8")

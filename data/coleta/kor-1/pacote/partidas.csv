@@ -54,7 +54,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1984-0013,1984,1º turno,,4,1984-04-28,14:00,Hanil Bank,FC Seoul,3,1,,,,Daejeon Hanbat Sports Complex,,8000,K League (portal oficial),1984_1_13,,
 1984-0014,1984,1º turno,,4,1984-04-28,16:00,Busan IPark,Hallelujah FC,1,2,,,,Daejeon Hanbat Sports Complex,,8000,K League (portal oficial),1984_1_14,,árbitro: Shim Geon-taek
 1984-0015,1984,1º turno,,4,1984-04-29,14:00,Kookmin Bank,Pohang Steelers,1,0,,,,Daejeon Hanbat Sports Complex,,8119,K League (portal oficial),1984_1_15,,
-1984-0016,1984,1º turno,,4,1984-04-29,16:00,Jeju United,Ulsan Hyundai,2,1,,,,Daejeon Hanbat Sports Complex,,8119,K League (portal oficial),1984_1_16,Kim Yong-se (Jeju United) 28' (pênalti); Baek Jong-cheol (Ulsan Hyundai) 36' — o boletim do portal tem 2 autor(es) para 3 gol(s),árbitro: Shim Geon-taek
+1984-0016,1984,1º turno,,4,1984-04-29,16:00,Jeju United,Ulsan Hyundai,2,1,,,,Daejeon Hanbat Sports Complex,,8119,K League (portal oficial),1984_1_16,,"um gol que o boletim do portal não tem (Kim Yong-se, 90+1) entra pela Wikipédia em coreano, 1984년 K리그의 경기 결과: o placar e os outros autores são os mesmos do boletim; árbitro: Shim Geon-taek"
 1984-0017,1984,1º turno,,5,1984-05-05,14:30,Busan IPark,Ulsan Hyundai,0,0,,,,Cheongju Sports Complex,,17000,K League (portal oficial),1984_1_17,,árbitro: Park Gyeong-in
 1984-0018,1984,1º turno,,5,1984-05-05,16:30,Hanil Bank,Pohang Steelers,1,1,,,,Cheongju Sports Complex,,17000,K League (portal oficial),1984_1_18,,árbitro: Shim Geon-taek
 1984-0019,1984,1º turno,,5,1984-05-06,14:30,Jeju United,Hallelujah FC,0,3,,,,Cheongju Sports Complex,,17319,K League (portal oficial),1984_1_19,,árbitro: Shim Geon-taek
@@ -156,7 +156,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1985-0001,1985,Liga,,1,1985-04-13,14:30,Busan IPark,Ulsan Hyundai,2,0,,,,Dongdaemun Stadium,,13500,K League (portal oficial),1985_1_1,,árbitro: Gil Gi-cheol
 1985-0002,1985,Liga,,1,1985-04-13,16:20,Hanil Bank,Sangmu,2,2,,,,Dongdaemun Stadium,,13500,K League (portal oficial),1985_1_2,,
 1985-0003,1985,Liga,,1,1985-04-14,14:30,Pohang Steelers,FC Seoul,0,1,,,,Dongdaemun Stadium,,10303,K League (portal oficial),1985_1_3,,árbitro: Song Yeong-o
-1985-0004,1985,Liga,,1,1985-04-14,16:20,Hallelujah FC,Jeju United,2,3,,,,Dongdaemun Stadium,,10303,K League (portal oficial),1985_1_4,Kim Yong-se (Jeju United) 43' (pênalti); Kim Yong-se (Jeju United) 54'; Park Yun-gi (Jeju United) 69'; Park Sang-in (Hallelujah FC) 83' (pênalti) — o boletim do portal tem 4 autor(es) para 5 gol(s),árbitro: Lee U-bong
+1985-0004,1985,Liga,,1,1985-04-14,16:20,Hallelujah FC,Jeju United,2,3,,,,Dongdaemun Stadium,,10303,K League (portal oficial),1985_1_4,,"um gol que o boletim do portal não tem (Oh Pil-hwan, 90+3) entra pela Wikipédia em coreano, 1985년 K리그의 경기 결과: o placar e os outros autores são os mesmos do boletim; árbitro: Lee U-bong"
 1985-0005,1985,Liga,,2,1985-04-20,14:30,Hallelujah FC,FC Seoul,0,0,,,,Incheon Sports Complex,,7000,K League (portal oficial),1985_1_5,,árbitro: Na Yun-sik
 1985-0006,1985,Liga,,2,1985-04-20,16:20,Jeju United,Hanil Bank,2,3,,,,Incheon Sports Complex,,7000,K League (portal oficial),1985_1_6,,árbitro: Park Gyeong-in
 1985-0007,1985,Liga,,2,1985-04-21,14:30,Pohang Steelers,Busan IPark,1,1,,,,Incheon Sports Complex,,5069,K League (portal oficial),1985_1_7,,árbitro: Shim Geon-taek
@@ -266,7 +266,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1986-0027,1986,1º turno,,9,1986-04-13,16:20,Ulsan Hyundai,Pohang Steelers,0,0,,,,Gangneung Hi One Arena,,7695,K League (portal oficial),1986_1_27,,árbitro: Shim Geon-taek
 1986-0028,1986,1º turno,,10,1986-04-20,12:10,Hanil Bank,FC Seoul,0,1,,,,Samcheok Stadium,,10892,K League (portal oficial),1986_1_28,,árbitro: Gil Gi-cheol
 1986-0029,1986,1º turno,,10,1986-04-20,14:00,Busan IPark,Pohang Steelers,2,1,,,,Samcheok Stadium,,10892,K League (portal oficial),1986_1_29,,árbitro: Shim Geon-taek
-1986-0030,1986,1º turno,,10,1986-04-20,15:50,Jeju United,Ulsan Hyundai,1,3,,,,Samcheok Stadium,,10892,K League (portal oficial),1986_1_30,Ham Hyeon-gi (Ulsan Hyundai) 47'; Kim Heung-gwon (Ulsan Hyundai) 81'; Kim Gyeong-beom (Jeju United) 85' — o boletim do portal tem 3 autor(es) para 4 gol(s),árbitro: Han Un-jip
+1986-0030,1986,1º turno,,10,1986-04-20,15:50,Jeju United,Ulsan Hyundai,1,3,,,,Samcheok Stadium,,10892,K League (portal oficial),1986_1_30,,"um gol que o boletim do portal não tem (Ham Hyeon-gi, 83) entra pela Wikipédia em coreano, 1986년 K리그의 경기 결과: o placar e os outros autores são os mesmos do boletim; árbitro: Han Un-jip"
 1986-0031,1986,2º turno,,1,1986-10-11,15:00,Jeju United,Hanil Bank,0,1,,,,Andong Stadium,,1000,K League (portal oficial),1986_1_31,,árbitro: Park Ho-gyeong
 1986-0032,1986,2º turno,,1,1986-10-12,13:30,Busan IPark,Ulsan Hyundai,0,1,,,,Andong Stadium,,1142,K League (portal oficial),1986_1_32,,árbitro: Park Ho-gyeong
 1986-0033,1986,2º turno,,1,1986-10-12,15:20,FC Seoul,Pohang Steelers,5,1,,,,Andong Stadium,,1142,K League (portal oficial),1986_1_33,,árbitro: Shim Geon-taek
@@ -503,7 +503,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1989-0062,1989,Liga,,21,1989-08-12,17:00,Jeju United,Pohang Steelers,3,1,,,,Dongdaemun Stadium,,2500,K League (portal oficial),1989_1_62,,árbitro: Jeong Jong-jin
 1989-0063,1989,Liga,,21,1989-08-12,18:55,Seongnam FC,FC Seoul,0,0,,,,Dongdaemun Stadium,,4500,K League (portal oficial),1989_1_63,,árbitro: Yoo Geon-ho
 1989-0064,1989,Liga,,22,1989-08-15,16:00,Ulsan Hyundai,Busan IPark,0,0,,,,Gangneung Hi One Arena,,1000,K League (portal oficial),1989_1_64,,árbitro: Min Byeong-geuk
-1989-0065,1989,Liga,,22,1989-08-15,19:00,Seongnam FC,FC Seoul,2,2,,,,Dongdaemun Stadium,,8000,K League (portal oficial),1989_1_65,Yoo Seung-gwan (Seongnam FC) 20'; Kim Gi-wan (Seongnam FC) 37'; Cha Sang-hae (FC Seoul) 75' — o boletim do portal tem 3 autor(es) para 4 gol(s),árbitro: Park Gyeong-in
+1989-0065,1989,Liga,,22,1989-08-15,19:00,Seongnam FC,FC Seoul,2,2,,,,Dongdaemun Stadium,,8000,K League (portal oficial),1989_1_65,,"um gol que o boletim do portal não tem (Lee In-jae, 90+1) entra pela Wikipédia em coreano, 1989년 K리그의 경기 결과: o placar e os outros autores são os mesmos do boletim; árbitro: Park Gyeong-in"
 1989-0066,1989,Liga,,22,1989-08-15,16:00,Pohang Steelers,Jeju United,1,1,,,,Pohang Sports Complex,,6000,K League (portal oficial),1989_1_66,,árbitro: Na Yun-sik
 1989-0067,1989,Liga,,23,1989-08-18,19:00,Busan IPark,Pohang Steelers,0,1,,,,Busan Gudeok Stadium,,4000,K League (portal oficial),1989_1_67,,árbitro: Park Hwa-deok
 1989-0068,1989,Liga,,23,1989-08-19,16:00,Ulsan Hyundai,FC Seoul,0,1,,,,Gangneung Hi One Arena,,500,K League (portal oficial),1989_1_68,,árbitro: Yoo Geon-ho
@@ -547,7 +547,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1989-0106,1989,Liga,,36,1989-10-14,15:00,Seongnam FC,Ulsan Hyundai,1,2,,,,Dongdaemun Stadium,,1000,K League (portal oficial),1989_1_106,,árbitro: Ko Seong-deuk
 1989-0107,1989,Liga,,36,1989-10-14,15:00,Pohang Steelers,FC Seoul,0,1,,,,Pohang Sports Complex,,13000,K League (portal oficial),1989_1_107,,árbitro: Shim Geon-taek
 1989-0108,1989,Liga,,36,1989-10-15,15:00,Jeju United,Busan IPark,2,0,,,,Pyeongtaek Stadium,,8000,K League (portal oficial),1989_1_108,,
-1989-0109,1989,Liga,,37,1989-10-18,15:00,Pohang Steelers,Ulsan Hyundai,2,1,,,,Pohang Sports Complex,,2000,K League (portal oficial),1989_1_109,Heo Gi-su (Ulsan Hyundai) 42'; Baek Chi-su (Pohang Steelers) 61' — o boletim do portal tem 2 autor(es) para 3 gol(s),árbitro: Nam Chung-hui
+1989-0109,1989,Liga,,37,1989-10-18,15:00,Pohang Steelers,Ulsan Hyundai,2,1,,,,Pohang Sports Complex,,2000,K League (portal oficial),1989_1_109,,"um gol que o boletim do portal não tem (Choi Mun-sik, 87) entra pela Wikipédia em coreano, 1989년 K리그의 경기 결과: o placar e os outros autores são os mesmos do boletim; árbitro: Nam Chung-hui"
 1989-0110,1989,Liga,,37,1989-10-18,15:00,FC Seoul,Jeju United,2,2,,,,Seoul Olympic Stadium,,1000,K League (portal oficial),1989_1_110,,
 1989-0111,1989,Liga,,37,1989-10-18,15:00,Busan IPark,Seongnam FC,0,0,,,,Busan Gudeok Stadium,,1000,K League (portal oficial),1989_1_111,,árbitro: Han Un-jip
 1989-0112,1989,Liga,,38,1989-10-21,15:00,Jeju United,FC Seoul,2,1,,,,Anyang Sports Complex,,3000,K League (portal oficial),1989_1_112,,árbitro: Gil Gi-cheol
@@ -600,7 +600,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1990-0039,1990,Liga,,13,1990-05-26,15:30,Seongnam FC,Ulsan Hyundai,1,1,,,,Masan Stadium,,3500,K League (portal oficial),1990_1_39,,árbitro: Min Byeong-geuk
 1990-0040,1990,Liga,,14,1990-05-29,20:00,FC Seoul,Busan IPark,1,1,,,,Dongdaemun Stadium,,2500,K League (portal oficial),1990_1_40,,árbitro: Nam Chung-hui
 1990-0041,1990,Liga,,14,1990-05-30,15:00,Pohang Steelers,Ulsan Hyundai,2,2,,,,Gyeongju Stadium,,1000,K League (portal oficial),1990_1_41,,árbitro: Park Ho-gyeong
-1990-0042,1990,Liga,,14,1990-05-30,19:00,Jeju United,Seongnam FC,2,3,,,,Suwon Sports Complex,,400,K League (portal oficial),1990_1_42,Choi Cheong-il (Seongnam FC) 2'; Kim Yong-se (Seongnam FC) 54'; Kim Gyeong-beom (Seongnam FC) 74'; Kim Bong-gil (Jeju United) 77' — o boletim do portal tem 4 autor(es) para 5 gol(s),árbitro: Han Nam-sik
+1990-0042,1990,Liga,,14,1990-05-30,19:00,Jeju United,Seongnam FC,2,3,,,,Suwon Sports Complex,,400,K League (portal oficial),1990_1_42,,"um gol que o boletim do portal não tem (Kim Jun-hyeon, 90+2) entra pela Wikipédia em coreano, 1990년 K리그의 경기 결과: o placar e os outros autores são os mesmos do boletim; árbitro: Han Nam-sik"
 1990-0043,1990,Liga,,15,1990-06-02,15:00,Ulsan Hyundai,FC Seoul,2,3,,,,Ulsan Public Stadium,,7000,K League (portal oficial),1990_1_43,,árbitro: Han Un-jip
 1990-0044,1990,Liga,,15,1990-06-02,15:30,Seongnam FC,Pohang Steelers,0,2,,,,Dongdaemun Stadium,,6000,K League (portal oficial),1990_1_44,,árbitro: Park Ho-gyeong
 1990-0045,1990,Liga,,15,1990-06-03,17:00,Busan IPark,Jeju United,0,0,,,,Busan Gudeok Stadium,,7000,K League (portal oficial),1990_1_45,,
@@ -670,7 +670,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1991-0019,1991,Liga,,7,1991-05-08,19:00,Busan IPark,Ulsan Hyundai,0,0,,,,Busan Gudeok Stadium,,16000,K League (portal oficial),1991_1_19,,árbitro: Lee Sang-yong
 1991-0020,1991,Liga,,7,1991-05-08,19:00,FC Seoul,Jeju United,1,0,,,,Dongdaemun Stadium,,3500,K League (portal oficial),1991_1_20,,árbitro: Noh Byeong-il
 1991-0021,1991,Liga,,7,1991-05-08,19:00,Pohang Steelers,Seongnam FC,1,0,,,,Pohang Steelyard,,19000,K League (portal oficial),1991_1_21,,árbitro: Cha Deok-hwan
-1991-0022,1991,Liga,,8,1991-05-11,15:00,Ulsan Hyundai,FC Seoul,3,2,,,,Ulsan Public Stadium,,17000,K League (portal oficial),1991_1_22,Choi Gang-hui (Ulsan Hyundai) 12'; Choi Gang-hui (Ulsan Hyundai) 50'; Kim Hyeon-seok (Ulsan Hyundai) 67'; Lee Yeong-jin (FC Seoul) 79' (pênalti) — o boletim do portal tem 4 autor(es) para 5 gol(s),árbitro: Lee Sang-gwon
+1991-0022,1991,Liga,,8,1991-05-11,15:00,Ulsan Hyundai,FC Seoul,3,2,,,,Ulsan Public Stadium,,17000,K League (portal oficial),1991_1_22,,"um gol que o boletim do portal não tem (Hwang Yeong-u, 90+1; RSSSF: ""Hwang Yeong-U 90+"") entra pela Wikipédia em coreano, 1991년 K리그의 경기 결과: o placar e os outros autores são os mesmos do boletim; árbitro: Lee Sang-gwon"
 1991-0023,1991,Liga,,8,1991-05-11,15:00,Seongnam FC,Busan IPark,0,2,,,,Dongdaemun Stadium,,10000,K League (portal oficial),1991_1_23,,árbitro: Kim Gwang-taek
 1991-0024,1991,Liga,,8,1991-05-11,15:00,Pohang Steelers,Jeju United,0,1,,,,Pohang Steelyard,,12000,K League (portal oficial),1991_1_24,,árbitro: Jeong Jong-jin
 1991-0025,1991,Liga,,9,1991-05-15,19:00,FC Seoul,Pohang Steelers,2,2,,,,Dongdaemun Stadium,,8000,K League (portal oficial),1991_1_25,,árbitro: Kim Jin-ok
@@ -905,7 +905,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1993-0044,1993,Liga,,,1993-07-24,19:00,Ulsan Hyundai,Jeju United,1,0,,,,Ulsan Public Stadium,,11000,K League (portal oficial),1993_1_43,,árbitro: Jeong Jong-jin
 1993-0045,1993,Liga,,,1993-07-24,19:00,Seongnam FC,Busan IPark,0,0,4,5,,Dongdaemun Stadium,,4000,K League (portal oficial),1993_1_45,,Busan IPark venceu nos pênaltis por 5-4; árbitro: Lee Sang-yong
 1993-0046,1993,Liga,,15,1993-07-31,19:00,FC Seoul,Busan IPark,2,0,,,,Dongdaemun Stadium,,5400,K League (portal oficial),1993_1_46,,árbitro: Han Nam-sik
-1993-0047,1993,Liga,,,1993-08-07,19:00,Busan IPark,Pohang Steelers,1,1,4,1,,Busan Gudeok Stadium,,400,K League (portal oficial),1993_1_47,Shim Bong-seop (Busan IPark) 74' — o boletim do portal tem 1 autor(es) para 2 gol(s),Busan IPark venceu nos pênaltis por 4-1; árbitro: Jeong Jong-jin
+1993-0047,1993,Liga,,,1993-08-07,19:00,Busan IPark,Pohang Steelers,1,1,4,1,,Busan Gudeok Stadium,,400,K League (portal oficial),1993_1_47,,"um gol que o boletim do portal não tem (Cha Sang-hae, 45+3; RSSSF: ""Cha Sang-Hae 45 PK"") entra pela Wikipédia em coreano, 1993년 K리그의 경기 결과: o placar e os outros autores são os mesmos do boletim; Busan IPark venceu nos pênaltis por 4-1; árbitro: Jeong Jong-jin"
 1993-0048,1993,Liga,,,1993-08-07,17:00,FC Seoul,Ulsan Hyundai,1,1,3,4,,Dongdaemun Stadium,,12000,K League (portal oficial),1993_1_48,,Ulsan Hyundai venceu nos pênaltis por 4-3; árbitro: Choi Chang-seon
 1993-0049,1993,Liga,,16,1993-08-07,19:00,Jeju United,Seongnam FC,2,1,,,,Dongdaemun Stadium,,10000,K League (portal oficial),1993_1_49,,árbitro: Cha Deok-hwan
 1993-0050,1993,Liga,,,1993-08-14,19:00,Pohang Steelers,Jeju United,2,2,2,3,,Pohang Steelyard,,18300,K League (portal oficial),1993_1_50,,Jeju United venceu nos pênaltis por 3-2; árbitro: Lee Sang-gwon
@@ -916,7 +916,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1993-0055,1993,Liga,,19,1993-08-25,19:00,Busan IPark,Ulsan Hyundai,1,0,,,,Busan Gudeok Stadium,,2500,K League (portal oficial),1993_1_55,,árbitro: Ahn Bong-gi
 1993-0056,1993,Liga,,19,1993-08-25,17:00,Seongnam FC,Pohang Steelers,1,0,,,,Mokdong Sports Complex,,2017,K League (portal oficial),1993_1_56,,árbitro: Kim Gwang-taek
 1993-0057,1993,Liga,,19,1993-08-25,19:00,FC Seoul,Jeju United,3,0,,,,Dongdaemun Stadium,,500,K League (portal oficial),1993_1_57,,árbitro: Cha Deok-hwan
-1993-0058,1993,Liga,,20,1993-08-28,19:00,Busan IPark,Seongnam FC,0,2,,,,Busan Gudeok Stadium,,15000,K League (portal oficial),1993_1_58,Lee Sang-yun (Seongnam FC) 73' (pênalti) — o boletim do portal tem 1 autor(es) para 2 gol(s),árbitro: Jeong Jong-jin
+1993-0058,1993,Liga,,20,1993-08-28,19:00,Busan IPark,Seongnam FC,0,2,,,,Busan Gudeok Stadium,,15000,K League (portal oficial),1993_1_58,,"um gol que o boletim do portal não tem (Park Nam-yeol, 90+1; RSSSF: ""Park Nam-Yeol 90"") entra pela Wikipédia em coreano, 1993년 K리그의 경기 결과: o placar e os outros autores são os mesmos do boletim; árbitro: Jeong Jong-jin"
 1993-0059,1993,Liga,,20,1993-08-28,17:00,Jeju United,Ulsan Hyundai,1,0,,,,Dongdaemun Stadium,,1428,K League (portal oficial),1993_1_59,,árbitro: Kim Jin-ok
 1993-0060,1993,Liga,,20,1993-08-29,17:00,FC Seoul,Pohang Steelers,0,0,4,2,,Dongdaemun Stadium,,28000,K League (portal oficial),1993_1_60,,FC Seoul venceu nos pênaltis por 4-2; árbitro: Choi Chang-seon
 1993-0061,1993,Liga,,21,1993-09-04,15:00,Seongnam FC,Jeju United,2,0,,,,Dongdaemun Stadium,,6000,K League (portal oficial),1993_1_61,,árbitro: Jeong Jong-jin
@@ -929,7 +929,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1993-0068,1993,Liga,,23,1993-09-11,15:00,Seongnam FC,FC Seoul,1,1,2,4,,Dongdaemun Stadium,,2149,K League (portal oficial),1993_1_68,,FC Seoul venceu nos pênaltis por 4-2; árbitro: Gil Gi-cheol
 1993-0069,1993,Liga,,23,1993-09-11,15:00,Pohang Steelers,Ulsan Hyundai,2,0,,,,Gwangyang Football Stadium,,13000,K League (portal oficial),1993_1_69,,árbitro: Han Nam-sik
 1993-0070,1993,Liga,,24,1993-09-14,19:00,Seongnam FC,FC Seoul,1,4,,,,Dongdaemun Stadium,,4000,K League (portal oficial),1993_1_70,,árbitro: Jeong Jong-jin
-1993-0071,1993,Liga,,24,1993-09-14,19:00,Busan IPark,Jeju United,2,3,,,,Busan Gudeok Stadium,,700,K League (portal oficial),1993_1_71,Kim Tae-jin (Busan IPark) 1'; Hwangbo Gwan (Jeju United) 7'; Kim Sang-mun (Jeju United) 67'; Lee Gwang-jong (Jeju United) 88' — o boletim do portal tem 4 autor(es) para 5 gol(s),árbitro: Lee Sang-yong
+1993-0071,1993,Liga,,24,1993-09-14,19:00,Busan IPark,Jeju United,2,3,,,,Busan Gudeok Stadium,,700,K League (portal oficial),1993_1_71,,"um gol que o boletim do portal não tem (Park Hyeon-yong, 90; RSSSF: ""Park Hyeon-Yong 90 PK"") entra pela Wikipédia em coreano, 1993년 K리그의 경기 결과: o placar e os outros autores são os mesmos do boletim; árbitro: Lee Sang-yong"
 1993-0072,1993,Liga,,24,1993-09-15,19:00,Ulsan Hyundai,Pohang Steelers,1,1,4,3,,Ulsan Public Stadium,,6000,K League (portal oficial),1993_1_72,,Ulsan Hyundai venceu nos pênaltis por 4-3; árbitro: Lee Sang-gwon
 1993-0073,1993,Liga,,25,1993-09-18,16:00,Jeju United,FC Seoul,0,1,,,,Dongdaemun Stadium,,900,K League (portal oficial),1993_1_73,,árbitro: Cha Deok-hwan
 1993-0074,1993,Liga,,25,1993-09-18,19:00,Ulsan Hyundai,Busan IPark,0,0,5,3,,Ulsan Public Stadium,,12500,K League (portal oficial),1993_1_74,,Ulsan Hyundai venceu nos pênaltis por 5-3; árbitro: Min Byeong-geuk
@@ -1059,7 +1059,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1995-0003,1995,1º turno,,1,1995-05-07,15:30,FC Seoul,Busan IPark,1,2,,,,Dongdaemun Stadium,,17000,K League (portal oficial),1995_1_3,,árbitro: Jeong Jong
 1995-0004,1995,1º turno,,1,1995-05-07,15:30,Jeonnam Dragons,Jeonbuk Hyundai Motors,3,1,,,,Gwangyang Football Stadium,,11300,K League (portal oficial),1995_1_4,,árbitro: Min Bae-sik
 1995-0005,1995,1º turno,,2,1995-05-10,15:00,Jeju United,Pohang Steelers,1,3,,,,Dongdaemun Stadium,,4000,K League (portal oficial),1995_1_5,,árbitro: Jeong Jong
-1995-0006,1995,1º turno,,2,1995-05-10,19:00,Ulsan Hyundai,FC Seoul,4,1,,,,Ulsan Public Stadium,,10000,K League (portal oficial),1995_1_6,Kang Jae-sun (Ulsan Hyundai) 23'; Yoo Sang-cheol (Ulsan Hyundai) 45'; Lim Jae-seon (Ulsan Hyundai) 72'; Kim Dong-hae (FC Seoul) 80' — o boletim do portal tem 4 autor(es) para 5 gol(s),árbitro: Kim Yeong-ju
+1995-0006,1995,1º turno,,2,1995-05-10,19:00,Ulsan Hyundai,FC Seoul,4,1,,,,Ulsan Public Stadium,,10000,K League (portal oficial),1995_1_6,,"um gol que o boletim do portal não tem (Kim Hyeon-seok, 45+1; RSSSF: ""Kim Hyeon-Seok 45"") entra pela Wikipédia em coreano, 1995년 K리그의 경기 결과: o placar e os outros autores são os mesmos do boletim; árbitro: Kim Yeong-ju"
 1995-0007,1995,1º turno,,2,1995-05-10,19:00,Busan IPark,Jeonnam Dragons,3,2,,,,Busan Gudeok Stadium,,10000,K League (portal oficial),1995_1_7,,árbitro: Lee Sang-yong
 1995-0008,1995,1º turno,,2,1995-05-10,19:00,Seongnam FC,Jeonbuk Hyundai Motors,3,1,,,,Dongdaemun Stadium,,5000,K League (portal oficial),1995_1_8,,árbitro: Park Yong-seo
 1995-0009,1995,1º turno,,3,1995-05-13,15:30,Jeonnam Dragons,Pohang Steelers,1,1,,,,Yeosu Stadium,,8000,K League (portal oficial),1995_1_10,,
@@ -1105,7 +1105,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1995-0049,1995,1º turno,,,1995-07-22,19:00,Jeju United,Jeonnam Dragons,0,3,,,,Dongdaemun Stadium,,5217,K League (portal oficial),1995_1_51,,árbitro: Kang Byeong-ho
 1995-0050,1995,1º turno,,,1995-07-22,19:00,Ulsan Hyundai,Seongnam FC,1,1,,,,Ulsan Public Stadium,,22000,K League (portal oficial),1995_1_52,,árbitro: Han Nam-sik
 1995-0051,1995,1º turno,,13,1995-07-26,19:00,Seongnam FC,Busan IPark,3,1,,,,Dongdaemun Stadium,,24157,K League (portal oficial),1995_1_46,,árbitro: Jeong Jong
-1995-0052,1995,1º turno,,13,1995-07-26,17:00,FC Seoul,Jeju United,1,2,,,,Dongdaemun Stadium,,12237,K League (portal oficial),1995_1_48,Choi Yong-su (FC Seoul) 23'; Hwangbo Gwan (Jeju United) 63' — o boletim do portal tem 2 autor(es) para 3 gol(s),árbitro: Park Yong-seo
+1995-0052,1995,1º turno,,13,1995-07-26,17:00,FC Seoul,Jeju United,1,2,,,,Dongdaemun Stadium,,12237,K League (portal oficial),1995_1_48,,"um gol que o boletim do portal não tem (Lee Gwang-jong, 45; RSSSF: ""Lee Gwang-Jong 45"") entra pela Wikipédia em coreano, 1995년 K리그의 경기 결과: o placar e os outros autores são os mesmos do boletim; árbitro: Park Yong-seo"
 1995-0053,1995,1º turno,,14,1995-07-29,19:00,Ulsan Hyundai,Pohang Steelers,0,1,,,,Ulsan Public Stadium,,12000,K League (portal oficial),1995_1_53,,árbitro: Cha Deok-hwan
 1995-0054,1995,1º turno,,14,1995-07-29,19:00,Jeju United,Seongnam FC,0,1,,,,Dongdaemun Stadium,,4817,K League (portal oficial),1995_1_54,,árbitro: Jeong Jong
 1995-0055,1995,1º turno,,14,1995-07-29,17:00,Busan IPark,FC Seoul,1,1,,,,Busan Gudeok Stadium,,10135,K League (portal oficial),1995_1_55,,árbitro: Choi Chang-seon
@@ -1239,7 +1239,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1996-0068,1996,1º turno,,15,1996-07-25,19:00,Suwon Samsung Bluewings,FC Seoul,2,1,,,,Suwon Sports Complex,,8531,K League (portal oficial),1996_1_68,,árbitro: Kim Jin-ok
 1996-0069,1996,1º turno,,16,1996-07-28,19:00,Jeonnam Dragons,Ulsan Hyundai,1,1,,,,Gwangyang Football Stadium,,10235,K League (portal oficial),1996_1_69,,
 1996-0070,1996,1º turno,,16,1996-07-28,19:00,FC Seoul,Seongnam FC,1,0,,,,Dongdaemun Stadium,,1763,K League (portal oficial),1996_1_70,,árbitro: Jeong Jong
-1996-0071,1996,1º turno,,16,1996-07-28,19:00,Jeju United,Suwon Samsung Bluewings,2,4,,,,Mokdong Sports Complex,,1178,K League (portal oficial),1996_1_71,Yoon Seong-hyo (Suwon Samsung Bluewings) 24'; Kim Yun-geun (Jeju United) 46'; Lee Gi-geun (Suwon Samsung Bluewings) 56'; Lee Chan-haeng (Jeju United) 60'; Denis (Suwon Samsung Bluewings) 62' — o boletim do portal tem 5 autor(es) para 6 gol(s),árbitro: Kim Hoe-seong
+1996-0071,1996,1º turno,,16,1996-07-28,19:00,Jeju United,Suwon Samsung Bluewings,2,4,,,,Mokdong Sports Complex,,1178,K League (portal oficial),1996_1_71,,"um gol que o boletim do portal não tem (Denis, 90+2; RSSSF: ""Denis Laktionov 62, 90+"") entra pela Wikipédia em coreano, 1996년 K리그의 경기 결과: o placar e os outros autores são os mesmos do boletim; árbitro: Kim Hoe-seong"
 1996-0072,1996,1º turno,,16,1996-07-28,19:00,Pohang Steelers,Jeonbuk Hyundai Motors,1,0,,,,Pohang Steelyard,,6270,K League (portal oficial),1996_1_72,,árbitro: Kim Jin-ok
 1996-0073,1996,2º turno,,1,1996-08-17,19:00,Busan IPark,FC Seoul,2,2,,,,Changwon Sports Complex,,10121,K League (portal oficial),1996_1_73,,
 1996-0074,1996,2º turno,,1,1996-08-17,19:00,Jeonnam Dragons,Jeju United,0,1,,,,Gwangyang Football Stadium,,20327,K League (portal oficial),1996_1_74,,
@@ -1334,7 +1334,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-0017,1997,Liga,,4,1997-05-17,15:00,Suwon Samsung Bluewings,Pohang Steelers,0,0,,,,Suwon Sports Complex,,9785,K League (portal oficial),1997_1_17,,
 1997-0018,1997,Liga,,4,1997-05-17,15:00,Jeonbuk Hyundai Motors,Daejeon Hana Citizen,0,0,,,,Iksan Stadium,,2187,K League (portal oficial),1997_1_18,,árbitro: Lee Gwang-cheol
 1997-0019,1997,Liga,,4,1997-05-18,15:00,Seongnam FC,Ulsan Hyundai,0,1,,,,Donghae Stadium,,12375,K League (portal oficial),1997_1_19,,árbitro: Chalseu
-1997-0020,1997,Liga,,4,1997-05-18,15:00,FC Seoul,Jeonnam Dragons,2,2,,,,Jinju Stadium,,10829,K League (portal oficial),1997_1_20,Joo Hong-ryeol (Jeonnam Dragons) 77'; Kim Hae-guk (Jeonnam Dragons) 78'; Victor Shaaka (FC Seoul) 82' — o boletim do portal tem 3 autor(es) para 4 gol(s),árbitro: Cho Ji
+1997-0020,1997,Liga,,4,1997-05-18,15:00,FC Seoul,Jeonnam Dragons,2,2,,,,Jinju Stadium,,10829,K League (portal oficial),1997_1_20,,"um gol que o boletim do portal não tem (Kim Pan-geun, 45+1) entra pela Wikipédia em coreano, 1997년 K리그의 경기 결과: o placar e os outros autores são os mesmos do boletim; árbitro: Cho Ji"
 1997-0021,1997,Liga,,5,1997-05-24,15:00,Ulsan Hyundai,FC Seoul,0,0,,,,Ulsan Public Stadium,,3854,K League (portal oficial),1997_1_21,,árbitro: Kim Seon-jin
 1997-0022,1997,Liga,,5,1997-05-24,15:30,Jeonnam Dragons,Daejeon Hana Citizen,1,1,,,,Gwangyang Football Stadium,,11145,K League (portal oficial),1997_1_22,,árbitro: Yoo Seung-gwan
 1997-0023,1997,Liga,,5,1997-05-24,15:30,Pohang Steelers,Seongnam FC,0,0,,,,Pohang Steelyard,,5565,K League (portal oficial),1997_1_23,,
@@ -1343,8 +1343,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-0026,1997,Liga,,6,1997-06-21,15:00,Jeonbuk Hyundai Motors,Jeju United,2,2,,,,Gunsan Stadium,,1122,K League (portal oficial),1997_1_26,,
 1997-0027,1997,Liga,,6,1997-06-21,15:00,Suwon Samsung Bluewings,Seongnam FC,1,1,,,,Suwon Sports Complex,,6789,K League (portal oficial),1997_1_27,,árbitro: Choi Geon-hong
 1997-0028,1997,Liga,,6,1997-06-21,19:00,Busan IPark,Jeonnam Dragons,0,0,,,,Busan Gudeok Stadium,,22456,K League (portal oficial),1997_1_28,,árbitro: Son Jong-deok
-1997-0029,1997,Liga,,6,1997-06-22,19:30,FC Seoul,Pohang Steelers,2,2,,,,Anyang Sports Complex,,8572,K League (portal oficial),1997_1_29,Seo Hyo-won (Pohang Steelers) 70'; Seo Jeong-won (FC Seoul) 72'; Hong Do-pyo (Pohang Steelers) 76' — o boletim do portal tem 3 autor(es) para 4 gol(s),árbitro: Kang Seong-chu
-1997-0030,1997,Liga,,6,1997-06-22,19:00,Daejeon Hana Citizen,Ulsan Hyundai,2,2,,,,Daejeon Hanbat Sports Complex,,1106,K League (portal oficial),1997_1_30,Kim Jong-geon (Ulsan Hyundai) 2'; Kim Jeong-su (Daejeon Hana Citizen) 8' (pênalti); Lee Seung-ho (Daejeon Hana Citizen) 67' — o boletim do portal tem 3 autor(es) para 4 gol(s),árbitro: Cho Ji
+1997-0029,1997,Liga,,6,1997-06-22,19:30,FC Seoul,Pohang Steelers,2,2,,,,Anyang Sports Complex,,8572,K League (portal oficial),1997_1_29,,"um gol que o boletim do portal não tem (Oleg, 45+1) entra pela Wikipédia em coreano, 1997년 K리그의 경기 결과: o placar e os outros autores são os mesmos do boletim; árbitro: Kang Seong-chu"
+1997-0030,1997,Liga,,6,1997-06-22,19:00,Daejeon Hana Citizen,Ulsan Hyundai,2,2,,,,Daejeon Hanbat Sports Complex,,1106,K League (portal oficial),1997_1_30,,"um gol que o boletim do portal não tem (Kim Hyeon-seok, 45+1) entra pela Wikipédia em coreano, 1997년 K리그의 경기 결과: o placar e os outros autores são os mesmos do boletim; árbitro: Cho Ji"
 1997-0031,1997,Liga,,7,1997-06-28,19:00,Pohang Steelers,Daejeon Hana Citizen,2,1,,,,Pohang Steelyard,,3757,K League (portal oficial),1997_1_31,,árbitro: Jeong Jong
 1997-0032,1997,Liga,,7,1997-06-28,15:00,Seongnam FC,Jeju United,2,3,,,,Cheonan Sports Complex,,1125,K League (portal oficial),1997_1_32,,árbitro: Choi Geon-hong
 1997-0033,1997,Liga,,7,1997-06-28,19:00,Suwon Samsung Bluewings,FC Seoul,1,1,,,,Suwon Sports Complex,,8355,K League (portal oficial),1997_1_33,,árbitro: Kang Seong-chu
@@ -1365,7 +1365,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-0048,1997,Liga,,,1997-08-09,19:00,FC Seoul,Suwon Samsung Bluewings,0,1,,,,Anyang Sports Complex,,3753,K League (portal oficial),1997_1_58,,árbitro: Kang Seong-chu
 1997-0049,1997,Liga,,,1997-08-16,19:00,Suwon Samsung Bluewings,Busan IPark,1,1,,,,Suwon Sports Complex,,13655,K League (portal oficial),1997_1_46,,árbitro: Choi Geon-hong
 1997-0050,1997,Liga,,10,1997-08-16,19:00,Ulsan Hyundai,Jeonnam Dragons,1,2,,,,Ulsan Public Stadium,,3125,K League (portal oficial),1997_1_47,,árbitro: Lee Gi-cheol
-1997-0051,1997,Liga,,,1997-08-16,19:00,FC Seoul,Jeju United,2,2,,,,Anyang Sports Complex,,4112,K League (portal oficial),1997_1_48,Park Jong-in (FC Seoul) 12'; Bourdine Serguei (Jeju United) 55'; Lee Won-sik (Jeju United) 77' — o boletim do portal tem 3 autor(es) para 4 gol(s),árbitro: Yoo Seung-gwan
+1997-0051,1997,Liga,,,1997-08-16,19:00,FC Seoul,Jeju United,2,2,,,,Anyang Sports Complex,,4112,K League (portal oficial),1997_1_48,,"um gol que o boletim do portal não tem (Oleg, 90+1) entra pela Wikipédia em coreano, 1997년 K리그의 경기 결과: o placar e os outros autores são os mesmos do boletim; árbitro: Yoo Seung-gwan"
 1997-0052,1997,Liga,,,1997-08-17,19:00,Daejeon Hana Citizen,Seongnam FC,1,1,,,,Daejeon Hanbat Sports Complex,,3185,K League (portal oficial),1997_1_49,,árbitro: Lee Gwang-cheol
 1997-0053,1997,Liga,,11,1997-08-23,19:00,Pohang Steelers,Busan IPark,1,4,,,,Pohang Steelyard,,7875,K League (portal oficial),1997_1_51,,árbitro: Lee Gwang-cheol
 1997-0054,1997,Liga,,,1997-08-23,17:00,Seongnam FC,FC Seoul,1,0,,,,Cheonan Sports Complex,,3516,K League (portal oficial),1997_1_52,,árbitro: Cho Ji
@@ -1386,14 +1386,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-0069,1997,Liga,,,1997-09-27,17:00,Busan IPark,Jeju United,1,0,,,,Busan Gudeok Stadium,,5826,K League (portal oficial),1997_1_71,,árbitro: Lee Gi-cheol
 1997-0070,1997,Liga,,15,1997-09-27,19:00,Jeonnam Dragons,FC Seoul,2,0,,,,Gwangyang Football Stadium,,11352,K League (portal oficial),1997_1_72,,árbitro: Choi Geon-hong
 1997-0071,1997,Liga,,,1997-09-27,15:00,Daejeon Hana Citizen,Jeonbuk Hyundai Motors,0,0,,,,Daejeon Hanbat Sports Complex,,1125,K League (portal oficial),1997_1_73,,
-1997-0072,1997,Liga,,,1997-09-27,15:30,Pohang Steelers,Suwon Samsung Bluewings,2,2,,,,Pohang Steelyard,,6000,K League (portal oficial),1997_1_74,Lee Jin-haeng (Suwon Samsung Bluewings) 3'; Konol (Pohang Steelers) 53'; Ji An (Suwon Samsung Bluewings) 59' — o boletim do portal tem 3 autor(es) para 4 gol(s),árbitro: Kang Seong-chu
-1997-0073,1997,Liga,,,1997-09-27,15:00,Ulsan Hyundai,Seongnam FC,4,2,,,,Ulsan Public Stadium,,2750,K League (portal oficial),1997_1_75,Kim Hyeon-seok (Ulsan Hyundai) 10'; Kim Hyeon-seok (Ulsan Hyundai) 19'; Kim Gi-nam (Ulsan Hyundai) 45'; Kim I-Ju (Seongnam FC) 58'; Kim Hyeon-seok (Ulsan Hyundai) 62' — o boletim do portal tem 5 autor(es) para 6 gol(s),
+1997-0072,1997,Liga,,,1997-09-27,15:30,Pohang Steelers,Suwon Samsung Bluewings,2,2,,,,Pohang Steelyard,,6000,K League (portal oficial),1997_1_74,,"um gol que o boletim do portal não tem (Jasim, 90+2) entra pela Wikipédia em coreano, 1997년 K리그의 경기 결과: o placar e os outros autores são os mesmos do boletim; árbitro: Kang Seong-chu"
+1997-0073,1997,Liga,,,1997-09-27,15:00,Ulsan Hyundai,Seongnam FC,4,2,,,,Ulsan Public Stadium,,2750,K League (portal oficial),1997_1_75,,"um gol que o boletim do portal não tem (Mitchell, 90+2) entra pela Wikipédia em coreano, 1997년 K리그의 경기 결과: o placar e os outros autores são os mesmos do boletim"
 1997-0074,1997,Liga,,15,1997-10-05,15:00,Jeonbuk Hyundai Motors,Ulsan Hyundai,5,4,,,,Jeonju Sports Complex,,1030,K League (portal oficial),1997_1_53,,árbitro: Chalseu
 1997-0075,1997,Liga,,15,1997-10-05,15:00,Suwon Samsung Bluewings,Jeju United,1,2,,,,Suwon Sports Complex,,4833,K League (portal oficial),1997_1_70,,árbitro: Kim Seon-jin
 1997-0076,1997,Liga,,16,1997-10-12,15:00,FC Seoul,Jeonbuk Hyundai Motors,0,3,,,,Anyang Sports Complex,,6332,K League (portal oficial),1997_1_76,,
 1997-0077,1997,Liga,,16,1997-10-12,15:00,Busan IPark,Daejeon Hana Citizen,2,1,,,,Busan Gudeok Stadium,,4832,K League (portal oficial),1997_1_77,,árbitro: Kang Seong-chu
 1997-0078,1997,Liga,,16,1997-10-12,15:00,Jeju United,Pohang Steelers,2,3,,,,Mokdong Sports Complex,,2420,K League (portal oficial),1997_1_78,,árbitro: Lee Gi-cheol
-1997-0079,1997,Liga,,16,1997-10-12,15:00,Suwon Samsung Bluewings,Ulsan Hyundai,2,2,,,,Suwon Sports Complex,,4177,K League (portal oficial),1997_1_79,Song Ju-seok (Ulsan Hyundai) 17'; Song Ju-seok (Ulsan Hyundai) 19'; Ko Jong-su (Suwon Samsung Bluewings) 65' — o boletim do portal tem 3 autor(es) para 4 gol(s),árbitro: Cho Ji
+1997-0079,1997,Liga,,16,1997-10-12,15:00,Suwon Samsung Bluewings,Ulsan Hyundai,2,2,,,,Suwon Sports Complex,,4177,K League (portal oficial),1997_1_79,,"um gol que o boletim do portal não tem (Shin Seong-hwan, 90+4) entra pela Wikipédia em coreano, 1997년 K리그의 경기 결과: o placar e os outros autores são os mesmos do boletim; árbitro: Cho Ji"
 1997-0080,1997,Liga,,16,1997-10-12,15:00,Seongnam FC,Jeonnam Dragons,0,3,,,,Cheonan Sports Complex,,3526,K League (portal oficial),1997_1_80,,árbitro: Choi Geon-hong
 1997-0081,1997,Liga,,17,1997-10-19,15:00,Jeonbuk Hyundai Motors,Seongnam FC,3,1,,,,Jeonju Sports Complex,,411,K League (portal oficial),1997_1_81,,árbitro: Yoo Seung-gwan
 1997-0082,1997,Liga,,17,1997-10-19,15:30,Pohang Steelers,Ulsan Hyundai,2,1,,,,Pohang Steelyard,,1686,K League (portal oficial),1997_1_82,,árbitro: Kang Seong-chu
@@ -1534,7 +1534,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-0032,1999,Liga,,,1999-07-04,19:00,Seongnam FC,Pohang Steelers,2,3,,,,Dongdaemun Stadium,,6750,K League (portal oficial),1999_1_35,,prorrogação; árbitro: Choi Geon-hong
 1999-0033,1999,Liga,,7,1999-07-07,19:00,Suwon Samsung Bluewings,Pohang Steelers,4,0,,,,Suwon Sports Complex,,31223,K League (portal oficial),1999_1_36,,árbitro: Cha Deok-hwan
 1999-0034,1999,Liga,,,1999-07-07,19:00,Jeonbuk Hyundai Motors,Seongnam FC,0,0,5,4,,Gwangju Mudeung Stadium,,14988,K League (portal oficial),1999_1_37,,prorrogação; Jeonbuk Hyundai Motors venceu nos pênaltis por 5-4; árbitro: Min Bae-sik
-1999-0035,1999,Liga,,,1999-07-07,19:00,Busan IPark,Ulsan Hyundai,4,0,,,,Busan Gudeok Stadium,,16484,K League (portal oficial),1999_1_38,Rahim Besirovic (Busan IPark) 14'; Rahim Besirovic (Busan IPark) 54'; Kim Hyeon-su (Busan IPark) 82' (pênalti) — o boletim do portal tem 3 autor(es) para 4 gol(s),árbitro: Kwak Gyeong-man
+1999-0035,1999,Liga,,,1999-07-07,19:00,Busan IPark,Ulsan Hyundai,4,0,,,,Busan Gudeok Stadium,,16484,K League (portal oficial),1999_1_38,,"um gol que o boletim do portal não tem (Woo Seong-mun, 90; RSSSF: ""Woo Seong-Mun 90"") entra pela Wikipédia em coreano, 1999년 K리그의 경기 결과: o placar e os outros autores são os mesmos do boletim; árbitro: Kwak Gyeong-man"
 1999-0036,1999,Liga,,8,1999-07-07,19:00,Daejeon Hana Citizen,FC Seoul,2,0,,,,Daejeon Hanbat Sports Complex,,6287,K League (portal oficial),1999_1_39,,árbitro: Lee Sang-gwon
 1999-0037,1999,Liga,,7,1999-07-07,19:00,Jeju United,Jeonnam Dragons,2,4,,,,Mokdong Sports Complex,,9852,K League (portal oficial),1999_1_40,,árbitro: Kim Jin-ok
 1999-0038,1999,Liga,,,1999-07-10,19:00,FC Seoul,Jeju United,0,1,,,,Anyang Sports Complex,,7217,K League (portal oficial),1999_1_42,,árbitro: Ahn Bong-gi
@@ -1835,7 +1835,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0053,2001,Liga,,11,2001-07-28,19:00,Busan IPark,Ulsan Hyundai,2,0,,,,Busan Gudeok Stadium,,16725,K League (portal oficial),2001_1_53,,árbitro: Won Yong-seong
 2001-0054,2001,Liga,,11,2001-07-28,19:00,FC Seoul,Jeonnam Dragons,0,0,,,,Mokdong Sports Complex,,12938,K League (portal oficial),2001_1_54,,árbitro: Kim Jin-ok
 2001-0055,2001,Liga,,11,2001-07-29,19:00,Jeju United,Seongnam FC,0,0,,,,Bucheon Sports Complex,,13571,K League (portal oficial),2001_1_55,,árbitro: Won Chang-ho
-2001-0056,2001,Liga,,12,2001-08-01,19:00,Jeonnam Dragons,Jeju United,3,2,,,,Gwangyang Football Stadium,,7822,K League (portal oficial),2001_1_56,Cesar da Costa Oliveira (Jeonnam Dragons) 2'; Lee Chang-won (Jeju United) 61' (contra); Noh Sang-rae (Jeonnam Dragons) 67' (pênalti); Jeon Gyeong-jun (Jeju United) 87' — o boletim do portal tem 4 autor(es) para 5 gol(s),árbitro: Lee Gwang-cheol
+2001-0056,2001,Liga,,12,2001-08-01,19:00,Jeonnam Dragons,Jeju United,3,2,,,,Gwangyang Football Stadium,,7822,K League (portal oficial),2001_1_56,,"um gol que o boletim do portal não tem (Tico, 90+3; RSSSF: ""Tico Mineiro 90+"" (a Wikipédia põe o Tico e o Jeon Gyeong-jun, 87', trocados de lado; o boletim e a RSSSF dão o Jeon pelo Bucheon)) entra pela Wikipédia em coreano, 2001년 K리그의 경기 결과: o placar e os outros autores são os mesmos do boletim; árbitro: Lee Gwang-cheol"
 2001-0057,2001,Liga,,12,2001-08-01,19:00,Seongnam FC,Busan IPark,3,1,,,,Seongnam Sports Complex,,8174,K League (portal oficial),2001_1_57,,
 2001-0058,2001,Liga,,12,2001-08-01,19:00,Jeonbuk Hyundai Motors,Ulsan Hyundai,3,1,,,,Jeonju Sports Complex,,10150,K League (portal oficial),2001_1_58,,árbitro: Lee Sam-ho
 2001-0059,2001,Liga,,12,2001-08-01,19:00,Pohang Steelers,Suwon Samsung Bluewings,0,1,,,,Pohang Steelyard,,18051,K League (portal oficial),2001_1_59,,
@@ -2044,7 +2044,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-0127,2002,Liga,,26,2002-11-13,19:30,Busan IPark,Pohang Steelers,1,3,,,,Busan Gudeok Stadium,,2981,K League (portal oficial),2002_1_126,,árbitro: Lee Gwang-cheol
 2002-0128,2002,Liga,,26,2002-11-13,19:30,Jeonbuk Hyundai Motors,Ulsan Hyundai,2,3,,,,Jeonju World Cup Stadium,,6904,K League (portal oficial),2002_1_127,,árbitro: Syutainbeon
 2002-0129,2002,Liga,,26,2002-11-13,19:30,Suwon Samsung Bluewings,FC Seoul,4,1,,,,Suwon World Cup Stadium,,8356,K League (portal oficial),2002_1_128,,árbitro: Won Chang-ho
-2002-0130,2002,Liga,,26,2002-11-13,19:30,Jeonnam Dragons,Jeju United,0,2,,,,Gwangyang Football Stadium,,4793,K League (portal oficial),2002_1_129,Nam Gi-il (Jeju United) 80' — o boletim do portal tem 1 autor(es) para 2 gol(s),árbitro: Kim Jin-ok
+2002-0130,2002,Liga,,26,2002-11-13,19:30,Jeonnam Dragons,Jeju United,0,2,,,,Gwangyang Football Stadium,,4793,K League (portal oficial),2002_1_129,,"um gol que o boletim do portal não tem (Lee Won-sik, 90; RSSSF: ""Lee Won-Sik 90"") entra pela Wikipédia em coreano, 2002년 K리그의 경기 결과: o placar e os outros autores são os mesmos do boletim; árbitro: Kim Jin-ok"
 2002-0131,2002,Liga,,27,2002-11-17,15:00,Daejeon Hana Citizen,Jeonnam Dragons,0,1,,,,Daejeon World Cup Stadium,,7158,K League (portal oficial),2002_1_131,,árbitro: Lee Gwang-cheol
 2002-0132,2002,Liga,,27,2002-11-17,15:00,Jeju United,Suwon Samsung Bluewings,0,5,,,,Bucheon Sports Complex,,5318,K League (portal oficial),2002_1_132,,árbitro: Kim Seon-jin
 2002-0133,2002,Liga,,27,2002-11-17,15:00,FC Seoul,Jeonbuk Hyundai Motors,1,1,,,,Anyang Sports Complex,,2192,K League (portal oficial),2002_1_133,,árbitro: Lim Jong-ho
@@ -7313,7 +7313,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2026-0149,2026,Liga,,25,2026-08-26,19:30,Gangwon FC,Gwangju FC,2,2,,,,Gangneung Hi One Arena,,3836,K League (portal oficial),2026_1_150,,árbitro: Yoon Jae-yeol
 2026-0150,2026,Liga,,26,2026-08-29,19:30,Ulsan Hyundai,Gimcheon Sangmu,3,1,,,,Ulsan Munsu Football Stadium,,8546,K League (portal oficial),2026_1_151,,árbitro: Park Gyun-yong
 2026-0151,2026,Liga,,26,2026-08-29,19:30,Bucheon FC 1995,FC Anyang,1,1,,,,Bucheon Sports Complex,,7066,K League (portal oficial),2026_1_152,,árbitro: Jang Jong-pil
-2026-0152,2026,Liga,,26,2026-08-30,19:30,Gwangju FC,FC Seoul,2,5,,,,Gwangju World Cup Stadium,,1770,K League (portal oficial),2026_1_153,Son Jeong-beom (FC Seoul) 15'; Kim Jin-su (FC Seoul) 22'; Choi Kyoung-rok (Gwangju FC) 34'; Shin Chang-moo (Gwangju FC) 48'; Jeong Seung-won (FC Seoul) 52'; Anderson (FC Seoul) 60' — o boletim do portal tem 6 autor(es) para 7 gol(s),árbitro: Kim Ji-uk
+2026-0152,2026,Liga,,26,2026-08-30,19:30,Gwangju FC,FC Seoul,2,5,,,,Gwangju World Cup Stadium,,1770,K League (portal oficial),2026_1_153,,"o 4º gol do FC Seoul (Lee Seung-mo, 45+8) não está no boletim do portal; está na linha do tempo do site oficial da K League (1º tempo, minuto 53) e na OSEN (""전반 추가시간"", acréscimo do 1º tempo); árbitro: Kim Ji-uk"
 2026-0153,2026,Liga,,26,2026-08-30,19:30,Incheon United,Jeonbuk Hyundai Motors,1,1,,,,Incheon Football Stadium,,11056,K League (portal oficial),2026_1_154,,árbitro: Kim Gye-yong
 2026-0154,2026,Liga,,26,2026-08-30,19:30,Jeju United,Daejeon Hana Citizen,3,1,,,,Jeju World Cup Stadium,,2878,K League (portal oficial),2026_1_155,,árbitro: Yoon Jae-yeol
 2026-0155,2026,Liga,,26,2026-08-30,19:30,Gangwon FC,Pohang Steelers,0,0,,,,Gangneung Hi One Arena,,5172,K League (portal oficial),2026_1_156,,árbitro: Park Sang-jun

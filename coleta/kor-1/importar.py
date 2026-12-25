@@ -11,8 +11,11 @@
   Escocês), com a rodada oficial.
 - Classificação: de 2003 em diante a oficial da K League (baixar_tabelas.py; conta o playoff nos jogos, mas os pontos só
   da liga); antes, a soma dos jogos com o campeão e o vice da decisão em cima.
-- Casos especiais com prova em explicacoes.py: W.O. (1987 e 2012), gol que falta no boletim (1990), empate nos pênaltis
-  decidido no sorteio (1998).
+- Casos especiais com prova em explicacoes.py: W.O. (1987 e 2012), gols que faltam no boletim (1990; e, desde 24/12/2026,
+  23 jogos de 1984 a 2002 pela Wikipédia em coreano, "NNNN년 K리그의 경기 결과", e 1 de 2026 pelo site oficial), empate
+  nos pênaltis decidido no sorteio (1998), o porquê das diferenças de artilheiro (ARTILHEIRO).
+- Estrangeiros de antes de 2013 sem nome em inglês: o artigo ligado na Wikipédia em coreano (nomes_wiki_ko.py), se não
+  o hangul romanizado.
 - Conferência: as tabelas da RSSSF (temporada regular, 1983-2009 na skorhist.html; 2010 em diante nas páginas de cada
   ano), a tabela oficial (2003 em diante), os placares da RSSSF e do ogol (2008 em diante), o campeão e o vice e o
   artilheiro da Wikipédia em inglês.
@@ -40,6 +43,7 @@ from competicoes import eh_primeira  # noqa: E402
 from edicoes import ANOS, FASES, nome_oficial, pontos  # noqa: E402
 from explicacoes import AWD, GOL_FALTANDO, OBS_CLASSIFICACAO, SORTEIO, TABELA_RSSSF, WO  # noqa: E402
 from nomes_kor import NOME_POR_CODIGO, _palavra, nome as nome_jog, romanizar  # noqa: E402
+from nomes_wiki_ko import nome_wiki_ko  # noqa: E402
 
 RAIZ = AQUI.parent.parent
 DADOS = RAIZ / "data" / "coleta" / "kor-1"
@@ -296,6 +300,8 @@ def edicao(ano: int, nomes_en: dict, ids_por_nome: dict, rs_map: dict, og_map: d
             nm, fonte_nm = nome_jog(h, en, rs_nome.get((re.sub(r"\d+$", "", h), x[lado]), ""))
             if p and str(p) in NOME_POR_CODIGO:   # hangul de dois jogadores (nomes_kor.NOME_POR_CODIGO)
                 nm, fonte_nm = NOME_POR_CODIGO[str(p)], "apelido pelo código (à mão)"
+            if "aproximação" in fonte_nm and (wk := nome_wiki_ko(h, x[lado], ano)):   # artigo da Wikipédia ko (nomes_wiki_ko.py)
+                nm, fonte_nm = wk, "Wikipédia em coreano (artigo inglês)"
             if "aproximação" in fonte_nm:
                 APROXIMADOS[(nm, h)].add(ano)
             return nm

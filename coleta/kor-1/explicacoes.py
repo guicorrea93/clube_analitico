@@ -28,6 +28,48 @@ GOL_FALTANDO = {
                   "na Wikipédia em coreano (1990년 K리그의 경기 결과), e as duas tabelas do ano fecham com 2-3"),
 }
 
+# 24/12/2026: os 23 jogos de 1984 a 2002 em que o boletim tem um autor a menos que o placar (quase sempre o gol do
+# acréscimo). O autor que falta vem das páginas "NNNN년 K리그의 경기 결과" da Wikipédia em coreano (cache em
+# data/cache/wikipedia-ko-kor-1/): o placar e os outros autores do jogo são os mesmos do boletim, e o que falta fecha o
+# placar. Onde a RSSSF tem os autores (1991, 1993, 1995, 1996, 1999, 2001, 2002), ela confirma o mesmo jogador; o
+# pênalti vem da RSSSF (a Wikipédia não marca). O minuto é o da Wikipédia (a RSSSF escreve "90" ou "90+").
+_KO = "Wikipédia em coreano, {a}년 K리그의 경기 결과"
+for _chave, _gol, _fonte in (
+        ("1984_1_16", ("m", "김용세", 2, 45, 1, "normal"), "Kim Yong-se, 90+1"),
+        ("1985_1_4", ("m", "오필환", 2, 45, 3, "normal"), "Oh Pil-hwan, 90+3"),
+        ("1986_1_30", ("v", "함현기", 2, 38, None, "normal"), "Ham Hyeon-gi, 83"),
+        ("1989_1_65", ("v", "이인재", 2, 45, 1, "normal"), "Lee In-jae, 90+1"),
+        ("1989_1_109", ("m", "최문식", 2, 42, None, "normal"), "Choi Mun-sik, 87"),
+        ("1990_1_42", ("m", "김준현", 2, 45, 2, "normal"), "Kim Jun-hyeon, 90+2"),
+        ("1991_1_22", ("v", "황영우", 2, 45, 1, "normal"), "Hwang Yeong-u, 90+1; RSSSF: \"Hwang Yeong-U 90+\""),
+        ("1993_1_47", ("v", "차상해", 1, 45, 3, "penalti"), "Cha Sang-hae, 45+3; RSSSF: \"Cha Sang-Hae 45 PK\""),
+        ("1993_1_58", ("v", "박남열", 2, 45, 1, "normal"), "Park Nam-yeol, 90+1; RSSSF: \"Park Nam-Yeol 90\""),
+        ("1993_1_71", ("m", "박현용", 2, 45, None, "penalti"), "Park Hyeon-yong, 90; RSSSF: \"Park Hyeon-Yong 90 PK\""),
+        ("1995_1_6", ("m", "김현석", 1, 45, 1, "normal"), "Kim Hyeon-seok, 45+1; RSSSF: \"Kim Hyeon-Seok 45\""),
+        ("1995_1_48", ("v", "이광종", 1, 45, None, "normal"), "Lee Gwang-jong, 45; RSSSF: \"Lee Gwang-Jong 45\""),
+        ("1996_1_71", ("v", "데니스", 2, 45, 2, "normal"), "Denis, 90+2; RSSSF: \"Denis Laktionov 62, 90+\""),
+        ("1997_1_20", ("m", "김판근", 1, 45, 1, "normal"), "Kim Pan-geun, 45+1"),
+        ("1997_1_29", ("m", "올레그", 1, 45, 1, "normal"), "Oleg, 45+1"),
+        ("1997_1_30", ("v", "김현석", 1, 45, 1, "normal"), "Kim Hyeon-seok, 45+1"),
+        ("1997_1_48", ("m", "올레그", 2, 45, 1, "normal"), "Oleg, 90+1"),
+        ("1997_1_74", ("m", "자심", 2, 45, 2, "normal"), "Jasim, 90+2"),
+        ("1997_1_75", ("v", "미첼", 2, 45, 2, "normal"), "Mitchell, 90+2"),
+        ("1997_1_79", ("m", "신성환", 2, 45, 4, "normal"), "Shin Seong-hwan, 90+4"),
+        ("1999_1_38", ("m", "우성문", 2, 45, None, "normal"), "Woo Seong-mun, 90; RSSSF: \"Woo Seong-Mun 90\""),
+        ("2001_1_56", ("m", "찌코", 2, 45, 3, "normal"), "Tico, 90+3; RSSSF: \"Tico Mineiro 90+\" (a Wikipédia põe o Tico e o Jeon "
+                                                    "Gyeong-jun, 87', trocados de lado; o boletim e a RSSSF dão o Jeon pelo Bucheon)"),
+        ("2002_1_129", ("v", "이원식", 2, 45, None, "normal"), "Lee Won-sik, 90; RSSSF: \"Lee Won-Sik 90\""),
+):
+    GOL_FALTANDO[_chave] = ([_gol], f"um gol que o boletim do portal não tem ({_fonte}) entra pela {_KO.format(a=_chave[:4])}: "
+                                    "o placar e os outros autores são os mesmos do boletim")
+
+# 2026, Gwangju FC 2-5 FC Seoul (30/08): o boletim do portal não tem o 4º gol do FC Seoul; a linha do tempo do site oficial
+# (2026_1_153, "득점 이승모", 1º tempo, minuto 53, e o resumo de gols, "time" 53) e a OSEN ("전반 추가시간 이승모") dão o Lee
+# Seung-mo nos acréscimos do 1º tempo.
+GOL_FALTANDO["2026_1_153"] = ([("v", "이승모", 1, 45, 8, "normal")],
+                              "o 4º gol do FC Seoul (Lee Seung-mo, 45+8) não está no boletim do portal; está na linha do tempo do "
+                              "site oficial da K League (1º tempo, minuto 53) e na OSEN (\"전반 추가시간\", acréscimo do 1º tempo)")
+
 # linhas da tabela da RSSSF que não fecham com os jogos, e o que a Wikipédia em coreano (tabela do ano) diz
 TABELA_RSSSF = {
     1987: "A Wikipédia em coreano (1987년 K리그) dá os mesmos números daqui para o FC Seoul (Lucky-Goldstar): 7-7-18, 26-55, "
@@ -35,8 +77,9 @@ TABELA_RSSSF = {
     1989: "A Wikipédia em coreano (1989년 K리그) dá 47 pontos ao FC Seoul (Lucky-Goldstar), como aqui (15 vitórias e 17 "
           "empates); os 42 da RSSSF são erro de conta.",
     1991: "A Wikipédia em coreano (1991년 K리그) dá ao Jeju United (Yukong) 10-17-13, 38-40, 37 pontos, como aqui.",
-    1997: "Sem explicação: a RSSSF dá ao Jeju United (Puchon SK) 18-35 e aqui são 19-36 (mesmos pontos); a RSSSF não tem os "
-          "jogos de 1997 e a Wikipédia em coreano não tem a tabela; os outros 9 clubes fecham.",
+    1997: "A RSSSF dá ao Jeju United (Puchon SK) 18-35 e aqui são 19-36 (mesmos pontos); a RSSSF não tem os jogos de 1997, "
+          "mas a Wikipédia em coreano (1997년 K리그의 경기 결과) tem os 90 jogos, com os mesmos 90 placares daqui, e os 18 "
+          "jogos do Puchon SK somam 19-36: a linha da RSSSF tem um gol a menos de cada lado (erro de conta).",
     2007: "Erro de digitação da skorhist.html: 27-53 para o Jeju United; a página de 2007 da RSSSF dá 27-35, como aqui e como a "
           "tabela oficial da K League.",
     2016: "O Jeonbuk Hyundai perdeu 9 pontos (suborno de árbitros por um olheiro do clube, em 2013): 69 nos jogos, 60 na "
@@ -73,4 +116,23 @@ AWD = {
     "2021_1_176": {"esp": "awd", "gm_of": 0, "gv_of": 3, "campo": "1-1",
                    "motivo": "o Gwangju FC fez mais substituições que o permitido; a K League deu 3-0 ao Jeju United (\"교체 "
                              "횟수 초과\", News1, 24/09/2021; Wikipédia em inglês e em coreano; o site oficial dá 0-3)"},
+}
+
+# por que a soma dos boletins (só a liga) não dá o artilheiro da lista oficial (24/12/2026; vale a lista oficial)
+_DESEMPATE = "empate na soma dos gols; a K League desempata pelo número de jogos (o de menos jogos fica com o prêmio)"
+ARTILHEIRO = {
+    1985: "empate em 12 gols e 21 jogos com o Kim Yong-se; a K League desempatou pelos gols por minuto jogado (Wikipédia em "
+          "coreano, 1985년 K리그: \"'경기당 득점'이 동률인 경우에는 '시간당 득점'\"); os autores do jogo Hallelujah 2-3 Yukong, "
+          "que faltavam, entraram em 24/12/2026",
+    1999: "a lista oficial conta o playoff neste ano: o Saša tem 17 gols na liga (boletins e Wikipédia em coreano, 1999년 K리그의 "
+          "경기 결과) e 1 na final (31/10)",
+    2005: "a lista oficial conta o playoff neste ano: o Leandro Machado tem 10 gols na liga (boletins e Wikipédia em coreano) e "
+          "3 no playoff (20/11 e 27/11)",
+    2006: "a lista oficial conta o playoff neste ano: o Woo Sung-yong tem 15 gols na liga (boletins e Wikipédia em coreano) e 1 "
+          "no playoff (19/11)",
+    2013: _DESEMPATE + ": Dejan 19 gols em 29 jogos",
+    2021: "a lista oficial conta o gol de campo do Joo Min-kyu (pênalti aos 90') no Gwangju x Jeju de 18/09, decidido fora de "
+          "campo (0-3); a soma dos boletins não conta os gols de campo desse jogo",
+    2022: _DESEMPATE + ": Cho Gue-sung 17 gols em 31 jogos",
+    2023: _DESEMPATE + ": Joo Min-kyu 17 gols em 36 jogos",
 }
