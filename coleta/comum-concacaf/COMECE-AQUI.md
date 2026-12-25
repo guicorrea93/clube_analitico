@@ -279,13 +279,14 @@ Os slugs das que faltam seguem o código FIFA (`<pais>-1`); conferir no banco an
    1999/00, gua-1 1997/98) e foi desfeita. Depois da parte B, no comum: os rebaixados sem posição entram em ordem fixa
    (alfabética; antes dependia da ordem de um conjunto), a nota das listas da liga vai também quando a marca já existia e
    a do "não rebaixado" substitui a genérica, e o `_vencedor` (D-02) conta o W.O. sem placar.
-   Parte B (10 agentes, um por grupo de ligas): 198 ids feitos, 16 não feitos (do agente 1, de 3ª fonte ou sem fonte) e 7
-   que não são erro; a lista está no recado de 24/12 de `docs/coleta/pedidos-concacaf.md`. Parte C: as 41 reimportadas,
+   Parte B (10 agentes, um por grupo de ligas): 198 ids feitos, 16 não feitos e 7 que não são erro; dos 16, três saíram
+   depois (VIN1-014 e GRN1-022 no `documentar.py`, a trava da crc-1 com a recarga da lca-1), e ficam 13 (7 do agente 1, 4
+   sem fonte ou sem 3ª fonte, BRB1-013 com 3 jogos de texto da página fora do lugar, os avisos do ogol sem ordem); a lista está no recado de 24/12 de `docs/coleta/pedidos-concacaf.md`. Parte C: as 41 reimportadas,
    `testar_carga.py` OK nas 41 (sem trava; avisos do ogol em 15 ligas, sem ordem de importar), carga conjunta com 1.602
    achados de varredura (eram 1.619 de manhã). Números do dia (antes -> depois): edições 2.586 (iguais), jogos 137.918 ->
    138.238, clubes 2.035 -> 2.030 (clubes juntados pelas D-210 a D-224), rebaixados 1.258 -> 1.408, artilheiros 328 ->
    330. Nenhum campeão mudou (só nomes: D-35, D-219, D-222); vices novos ou trocados só pelos ids (BRB1-001/003/004/005,
-   BER1-006, DMA1-010, SKN1-017, MTQ1-003, D-224). Esperam a reconferência do revisor.
+   BER1-006, DMA1-010, SKN1-017, MTQ1-003, D-224). No GitHub cfdf9236 (25/12). Esperam a reconferência do revisor.
 
 ## 4. Código comum (`coleta/comum-concacaf/`)
 
