@@ -6,7 +6,11 @@
 - rsssf_tabelas(fim): a tabela final da liga (a primeira da página; as de baixo são a repetição, a do meio do
   campeonato e as das copas), com a cidade entre colchetes tirada da observação;
 - ogol(fim): jogos do calendário do ogol (2008/09 em diante; só a fase de liga, R1, R2...; sem os jogos sem placar),
-  com a hora passada para a do Catar (hora_local, comum-asia/ogol.py).
+  com a hora passada para a do Catar (hora_local, comum-asia/ogol.py);
+- qsl_jogos(fim) e qsl_arquivo(fim): o site da liga (qsl.qa, baixar_qsl.py; pendência de fonte de 25/12/2026): os jogos
+  de 2010/11 e 2011/12 (data e hora local de cada jogo) e, de 2008/09 em diante, o campeão, a tabela e os artilheiros;
+- tm_jogos(fim) e tm_gols(fim): o transfermarkt (baixar_tm_gols.py, 2011/12 em diante): o calendário e os autores dos
+  gols de cada jogo (pendência de fonte de 25/12/2026).
 """
 from __future__ import annotations
 
@@ -125,3 +129,50 @@ def ogol_sem_placar(fim: int) -> list[dict]:
     return [dict(o, mandante=_c(o["mandante"], fim), visitante=_c(o["visitante"], fim))
             for o in json.loads(arq.read_text(encoding="utf-8"))
             if re.match(r"^R\d+$", o.get("fase") or "") and o.get("gols_mandante") is None]
+
+
+def _nome_tm(nome: str) -> str:
+    """"Lekhwiya SC" -> "Lekhwiya"; "El-Jaish SC (- 2017)" -> "El-Jaish" (as grafias do transfermarkt)."""
+    return re.sub(r"\s+SC$", "", re.sub(r"\s*\([^)]*\)", "", nome)).strip()
+
+
+def qsl_jogos(fim: int) -> list[dict]:
+    """Jogos do site da liga (data/coleta/qat-1/qsl/jogos_<fim>.json), só os de clubes da 1ª divisão (a repescagem
+    contra a 2ª, "Week 23 (Play-OFF Match)" de 2010/11, fica fora)."""
+    arq = DADOS / "qsl" / f"jogos_{fim}.json"
+    if not arq.exists():
+        return []
+    saida = []
+    for x in json.loads(arq.read_text(encoding="utf-8")):
+        if "play-off match" in x["rodada"].lower():
+            continue
+        saida.append(dict(x, mandante=_c(x["mandante"], fim), visitante=_c(x["visitante"], fim)))
+    return saida
+
+
+def qsl_arquivo(fim: int) -> dict | None:
+    arq = DADOS / "qsl" / f"arquivo_{fim}.json"
+    if not arq.exists():
+        return None
+    a = json.loads(arq.read_text(encoding="utf-8"))
+    for x in a["tabela"] + a["artilheiros"]:
+        x["clube"] = _c(x["clube"], fim)
+    return a
+
+
+def tm_gols(fim: int) -> list[dict]:
+    """Jogos das rodadas do transfermarkt com os lances de gol (data/coleta/qat-1/transfermarkt/gols_<fim - 1>.json)."""
+    arq = DADOS / "transfermarkt" / f"gols_{fim - 1}.json"
+    if not arq.exists():
+        return []
+    return [dict(t, mandante=_c(_nome_tm(t["m"]), fim), visitante=_c(_nome_tm(t["v"]), fim))
+            for t in json.loads(arq.read_text(encoding="utf-8"))]
+
+
+def tm_jogos(fim: int) -> list[dict]:
+    """O calendário do transfermarkt (data/coleta/qat-1/transfermarkt/jogos_<fim - 1>.json)."""
+    arq = DADOS / "transfermarkt" / f"jogos_{fim - 1}.json"
+    if not arq.exists():
+        return []
+    return [dict(t, mandante=_c(_nome_tm(t["m"]), fim), visitante=_c(_nome_tm(t["v"]), fim))
+            for t in json.loads(arq.read_text(encoding="utf-8")) if t["gm"] is not None]

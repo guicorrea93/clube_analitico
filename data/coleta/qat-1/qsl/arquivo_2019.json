@@ -1,0 +1,259 @@
+{
+"campeao": "Al Sadd",
+"tabela": [
+{
+"pos": 1,
+"clube": "Al Sadd",
+"jogos": 22,
+"v": 18,
+"d": 1,
+"e": 3,
+"gp": 100,
+"gc": 22,
+"pontos": 57
+},
+{
+"pos": 2,
+"clube": "Al Duhail",
+"jogos": 22,
+"v": 15,
+"d": 2,
+"e": 5,
+"gp": 52,
+"gc": 17,
+"pontos": 50
+},
+{
+"pos": 3,
+"clube": "Al Sailiya",
+"jogos": 22,
+"v": 12,
+"d": 8,
+"e": 2,
+"gp": 38,
+"gc": 26,
+"pontos": 38
+},
+{
+"pos": 4,
+"clube": "Al Rayyan",
+"jogos": 22,
+"v": 10,
+"d": 5,
+"e": 7,
+"gp": 34,
+"gc": 31,
+"pontos": 37
+},
+{
+"pos": 5,
+"clube": "Al Ahli",
+"jogos": 22,
+"v": 10,
+"d": 8,
+"e": 4,
+"gp": 32,
+"gc": 39,
+"pontos": 34
+},
+{
+"pos": 6,
+"clube": "Al Arabi",
+"jogos": 22,
+"v": 10,
+"d": 12,
+"e": 0,
+"gp": 27,
+"gc": 41,
+"pontos": 30
+},
+{
+"pos": 7,
+"clube": "Al Shahania",
+"jogos": 22,
+"v": 7,
+"d": 9,
+"e": 6,
+"gp": 26,
+"gc": 34,
+"pontos": 27
+},
+{
+"pos": 8,
+"clube": "Al Gharafa",
+"jogos": 22,
+"v": 7,
+"d": 10,
+"e": 5,
+"gp": 35,
+"gc": 39,
+"pontos": 26
+},
+{
+"pos": 9,
+"clube": "Umm Salal",
+"jogos": 22,
+"v": 6,
+"d": 11,
+"e": 5,
+"gp": 24,
+"gc": 44,
+"pontos": 23
+},
+{
+"pos": 10,
+"clube": "Al Khor",
+"jogos": 22,
+"v": 5,
+"d": 12,
+"e": 5,
+"gp": 22,
+"gc": 36,
+"pontos": 20
+},
+{
+"pos": 11,
+"clube": "Qatar SC",
+"jogos": 22,
+"v": 4,
+"d": 14,
+"e": 4,
+"gp": 20,
+"gc": 42,
+"pontos": 16
+},
+{
+"pos": 12,
+"clube": "Al Kharaitiyat",
+"jogos": 22,
+"v": 5,
+"d": 17,
+"e": 0,
+"gp": 19,
+"gc": 58,
+"pontos": 15
+}
+],
+"artilheiros": [
+{
+"pos": 1,
+"jogador": "Baghdad Bounedjah",
+"clube": "Al Sadd",
+"gols": 39
+},
+{
+"pos": 2,
+"jogador": "Youssef El Arabi",
+"clube": "Al Duhail",
+"gols": 26
+},
+{
+"pos": 3,
+"jogador": "Akram Afif",
+"clube": "Al Sadd",
+"gols": 26
+},
+{
+"pos": 4,
+"jogador": "Tiberkanine Rachid",
+"clube": "Al Sailiya",
+"gols": 13
+},
+{
+"pos": 5,
+"jogador": "Abdulqadir Ilyas",
+"clube": "Al Sailiya",
+"gols": 13
+},
+{
+"pos": 6,
+"jogador": "Hassan Al Haydous",
+"clube": "Al Sadd",
+"gols": 10
+},
+{
+"pos": 7,
+"jogador": "Yannick Latte",
+"clube": "Umm Salal",
+"gols": 9
+},
+{
+"pos": 8,
+"jogador": "Tabata",
+"clube": "Al Rayyan",
+"gols": 9
+},
+{
+"pos": 9,
+"jogador": "Lucca Borges Brito",
+"clube": "Al Rayyan",
+"gols": 8
+},
+{
+"pos": 10,
+"jogador": "Wagner Ferreira Dos santos",
+"clube": "Al Khor",
+"gols": 8
+},
+{
+"pos": 11,
+"jogador": "Vazquez Vlaudio",
+"clube": "Al Shahania",
+"gols": 8
+},
+{
+"pos": 12,
+"jogador": "Mahmoud Kamal Almawas",
+"clube": "Umm Salal",
+"gols": 8
+},
+{
+"pos": 13,
+"jogador": "Mehdi Alireza Taremi",
+"clube": "Al Gharafa",
+"gols": 8
+},
+{
+"pos": 14,
+"jogador": "Vadimir Weiss",
+"clube": "Al Gharafa",
+"gols": 8
+},
+{
+"pos": 15,
+"jogador": "Valentin Lazar",
+"clube": "Al Kharaitiyat",
+"gols": 7
+},
+{
+"pos": 16,
+"jogador": "Nam Tae-Hee",
+"clube": "Al Duhail",
+"gols": 7
+},
+{
+"pos": 17,
+"jogador": "Tiago Queiroz Bezerra",
+"clube": "Al Khor",
+"gols": 6
+},
+{
+"pos": 18,
+"jogador": "Samuel Eto’o Fils",
+"clube": "Qatar SC",
+"gols": 6
+},
+{
+"pos": 19,
+"jogador": "Mohammed Muntari",
+"clube": "Al Duhail",
+"gols": 6
+},
+{
+"pos": 20,
+"jogador": "Mohamed Salah Elneel",
+"clube": "Al Arabi",
+"gols": 6
+}
+]
+}

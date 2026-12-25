@@ -3,6 +3,9 @@
   (en_2003_04.txt...: a terceira fonte onde a RSSSF e o ogol discordam);
 - os artigos dos clubes, em clubes/: a prova das regras de clubes_qat.py (trocas de nome, fusões). Redirecionamento é
   seguido.
+Para data/cache/wiki-qat-1/ (fora do git; pendência de fonte de 25/12/2026): os artigos de todas as temporadas de
+1972/73 a 2011/12 (en_<fim>.txt; a caixa "top_goalscorer" confere os artilheiros publicados) e o da temporada 2011/12
+do Al-Sadd (as datas dos jogos adiados de 2011/12). Nenhum tem os jogos das temporadas antigas (nem os da Wikipédia ar).
 
 Uso: python coleta/qat-1/baixar_wikipedia.py
 """
@@ -43,8 +46,15 @@ def baixar(titulo: str, destino: Path, saltos: int = 3) -> int | None:
     return len(b)
 
 
+CACHE = AQUI.parent.parent / "data" / "cache" / "wiki-qat-1"
+
+
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
+    for fim in range(1973, 2013):
+        n = baixar(f"{fim - 1}–{fim % 100:02d} Qatar Stars League", CACHE / f"en_{fim}.txt")
+        print(f"temporada {fim}", "404" if n is None else f"{n} bytes", flush=True)
+    baixar("2011–12 Al Sadd SC season", CACHE / "en_2011_12_Al_Sadd_SC_season.txt")
     for nome, titulo in PAGINAS.items():
         n = baixar(titulo, PASTA / f"{nome}.txt")
         print(nome, "404" if n is None else f"{n} bytes", flush=True)

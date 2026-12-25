@@ -416,7 +416,7 @@
 "difs": [],
 "obs": [
 "Al-Khor x Qatar SC (2010-09-20): corrigido: o ogol dá 2-5; a tabela de resultados da Wikipédia en (2010–11 Qatar Stars League) dá 3-5, e com ele o Al-Khor e o Qatar SC fecham com a tabela da RSSSF (a RSSSF não tem os jogos desta temporada)",
-"Al-Sadd x Al-Sailiya (2011-02-05): divergência: o ogol dá este jogo na rodada 12 (7 jogos; a 13 tem 5), no mesmo dia do Al-Sailiya 0-2 Al-Duhail e do Al-Rayyan 1-1 Al-Sadd: deve ser da rodada 13, com outra data; sem outra fonte com a data (a RSSSF não tem os jogos desta temporada), fica a do ogol",
+"61 datas do site da liga (qsl.qa) no lugar das do ogol; o ogol dá quase sempre uma data só para a rodada inteira (13 das 22 rodadas com todos os jogos no mesmo dia; o Al-Sadd x Al-Sailiya da rodada 13 no mesmo dia de dois jogos dos dois clubes na rodada 12); o site da liga (qsl.qa, arquivo da temporada 2010/2011, rodada a rodada) dá a data e a hora de cada jogo, com os 133 placares e mandos iguais aos do pacote. Entra a data do qsl.qa até 3 dias da do ogol (a mesma semana); com mais (jogo adiado), ou quando o qsl.qa põe o mesmo clube em dois jogos no mesmo dia, fica a do ogol, com a do qsl.qa na observação. Conferência em 2011/12 (já corrigida a data do Qatar SC x El Jaish): das 132 datas do qsl.qa, 128 iguais às do ogol e do transfermarkt; as outras 4 são de jogos adiados ou remarcados (o Al-Sadd 4-1 Al-Arabi de 16/01/2012 e o Al-Duhail 0-1 Al-Sadd de 20/11/2011, confirmados pela Wikipédia en, \"2011–12 Al Sadd SC season\", com a ficha do Soccerway, aparecem no qsl.qa em 23/10 e 29/11/2011; o Al-Wakrah x Al-Kharaitiyat e o Al-Rayyan x Al-Gharafa da rodada 7, em 28 e 29/11); em 2011/12 o qsl.qa ainda dá o Al-Ahli mandante contra o Al-Arabi (12/01/2012; o ogol, o transfermarkt e a Wikipédia dão o Al-Arabi) e Al-Ahli 0-1 El Jaish (09/03/2012; o ogol, o transfermarkt e a tabela da RSSSF dão 0-2); ficam as do ogol: Al-Ahli de Doha x Al-Gharafa (ogol 2010-09-15, qsl.qa 2010-11-14); Al-Rayyan x Al-Sadd (ogol 2011-02-05, qsl.qa 2011-03-02); Qatar SC x Al-Khor (ogol 2011-02-13, qsl.qa 2011-03-13); Al-Ahli de Doha x Al-Sadd (ogol 2011-03-05, qsl.qa 2011-03-02); Al-Ahli de Doha x Al-Wakrah (ogol 2011-03-23, qsl.qa 2011-03-27)",
 "Al-Ahli de Doha e Al-Sailiya empataram em pontos no fim da tabela e jogaram o desempate do rebaixamento (Al-Ahli de Doha 1-0 Al-Sailiya); o Al-Sailiya caiu"
 ],
 "conf": {},
@@ -427,7 +427,10 @@
 "temporada": "2011/12",
 "difs": [],
 "obs": [
-"Al-Gharafa x Al-Wakrah (2012-02-18): corrigido: o ogol dá 3-1; a tabela de resultados da Wikipédia en (2011–12 Qatar Stars League) dá 2-1, e com ele o Al-Gharafa e o Al-Wakrah fecham com a tabela da RSSSF (a RSSSF não tem os jogos desta temporada)"
+"Qatar SC x El Jaish (2011-09-25): corrigido: o ogol dá 25/09/2011; o transfermarkt e o qsl.qa (Week 2, 24/09/11 20:30) dão 24/09/2011 (o dia seguinte nos jogos da noite)",
+"Umm Salal x Al-Ahli de Doha (2011-10-30): corrigido: o ogol dá Umm Salal 1-3 Al-Ahli (rodada 6) e Umm Salal 3-0 Al-Ahli (rodada 17), o Umm Salal mandante nos dois; o transfermarkt (gesamtspielplan 2011), o qsl.qa (Week 6, Al Ahli 3 - 1 Umm Salal, 30/10/2011) e a tabela de resultados da Wikipédia en (2011–12 Qatar Stars League) (AHL_UMM 3–1) dão o Al-Ahli mandante",
+"Al-Gharafa x Al-Wakrah (2012-02-18): corrigido: o ogol dá 3-1; a tabela de resultados da Wikipédia en (2011–12 Qatar Stars League) dá 2-1, e com ele o Al-Gharafa e o Al-Wakrah fecham com a tabela da RSSSF (a RSSSF não tem os jogos desta temporada)",
+"autores dos gols do transfermarkt (rodadas): 132 dos 132 jogos casados com os gols somando o placar"
 ],
 "conf": {},
 "fonte_jogos": "ogol",
@@ -437,7 +440,8 @@
 "temporada": "2012/13",
 "difs": [],
 "obs": [
-"2 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite)"
+"2 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite)",
+"autores dos gols do transfermarkt (rodadas): 131 dos 132 jogos casados com os gols somando o placar"
 ],
 "conf": {
 "RSSSF": [
@@ -451,7 +455,9 @@
 {
 "temporada": "2013/14",
 "difs": [],
-"obs": [],
+"obs": [
+"autores dos gols do transfermarkt (rodadas): 181 dos 182 jogos casados com os gols somando o placar"
+],
 "conf": {
 "RSSSF": [
 182,
@@ -465,7 +471,8 @@
 "temporada": "2014/15",
 "difs": [],
 "obs": [
-"1 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite)"
+"1 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite)",
+"autores dos gols do transfermarkt (rodadas): 181 dos 182 jogos casados com os gols somando o placar"
 ],
 "conf": {
 "RSSSF": [
@@ -480,7 +487,8 @@
 "temporada": "2015/16",
 "difs": [],
 "obs": [
-"5 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite)"
+"5 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite)",
+"autores dos gols do transfermarkt (rodadas): 182 dos 182 jogos casados com os gols somando o placar"
 ],
 "conf": {
 "RSSSF": [
@@ -495,7 +503,8 @@
 "temporada": "2016/17",
 "difs": [],
 "obs": [
-"Umm Salal x Al-Kharaitiyat (2016-11-04): corrigido: o ogol dá o Umm Salal mandante nos dois jogos do par (04/11/2016 e 04/02/2017); a RSSSF (qat2017) dá Al-Kharaitiyat 0-2 Umm Salal em 03/11/2016"
+"Umm Salal x Al-Kharaitiyat (2016-11-04): corrigido: o ogol dá o Umm Salal mandante nos dois jogos do par (04/11/2016 e 04/02/2017); a RSSSF (qat2017) dá Al-Kharaitiyat 0-2 Umm Salal em 03/11/2016",
+"autores dos gols do transfermarkt (rodadas): 180 dos 182 jogos casados com os gols somando o placar"
 ],
 "conf": {
 "RSSSF": [
@@ -509,7 +518,9 @@
 {
 "temporada": "2017/18",
 "difs": [],
-"obs": [],
+"obs": [
+"autores dos gols do transfermarkt (rodadas): 130 dos 132 jogos casados com os gols somando o placar"
+],
 "conf": {
 "RSSSF": [
 130,
@@ -523,7 +534,8 @@
 "temporada": "2018/19",
 "difs": [],
 "obs": [
-"1 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite)"
+"1 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite)",
+"autores dos gols do transfermarkt (rodadas): 130 dos 132 jogos casados com os gols somando o placar"
 ],
 "conf": {
 "RSSSF": [
@@ -537,7 +549,9 @@
 {
 "temporada": "2019/20",
 "difs": [],
-"obs": [],
+"obs": [
+"autores dos gols do transfermarkt (rodadas): 132 dos 132 jogos casados com os gols somando o placar"
+],
 "conf": {
 "RSSSF": [
 132,
@@ -550,7 +564,9 @@
 {
 "temporada": "2020/21",
 "difs": [],
-"obs": [],
+"obs": [
+"autores dos gols do transfermarkt (rodadas): 126 dos 132 jogos casados com os gols somando o placar"
+],
 "conf": {
 "RSSSF": [
 132,
@@ -563,7 +579,9 @@
 {
 "temporada": "2021/22",
 "difs": [],
-"obs": [],
+"obs": [
+"autores dos gols do transfermarkt (rodadas): 128 dos 132 jogos casados com os gols somando o placar"
+],
 "conf": {
 "RSSSF": [
 132,
@@ -576,7 +594,9 @@
 {
 "temporada": "2022/23",
 "difs": [],
-"obs": [],
+"obs": [
+"autores dos gols do transfermarkt (rodadas): 130 dos 132 jogos casados com os gols somando o placar"
+],
 "conf": {
 "RSSSF": [
 132,
@@ -589,7 +609,9 @@
 {
 "temporada": "2023/24",
 "difs": [],
-"obs": [],
+"obs": [
+"autores dos gols do transfermarkt (rodadas): 131 dos 132 jogos casados com os gols somando o placar"
+],
 "conf": {
 "RSSSF": [
 132,
@@ -602,7 +624,9 @@
 {
 "temporada": "2024/25",
 "difs": [],
-"obs": [],
+"obs": [
+"autores dos gols do transfermarkt (rodadas): 131 dos 132 jogos casados com os gols somando o placar"
+],
 "conf": {
 "RSSSF": [
 132,
@@ -617,7 +641,8 @@
 "difs": [],
 "obs": [
 "Qatar SC 3-0 Al-Wakrah (2026-04-03), decidido fora de campo: jogo de 03/04/2026 marcado \"DA\" (decisão administrativa) no calendário do ogol; a tabela de resultados da Wikipédia en (2025–26 Qatar Stars League) dá o 1-4 de campo, mas a tabela final da RSSSF e a da própria Wikipédia (Qatar SC 9-5-8, 34-32; Al-Wakrah 7-6-9, 32-36) só fecham com 3-0 para o Qatar SC",
-"Al-Shamal 3-0 Qatar SC (2026-04-13), decidido fora de campo: jogo marcado \"DA\" (decisão administrativa) no calendário do ogol; a tabela de resultados da Wikipédia en (2025–26 Qatar Stars League) dá 3-0 com a nota \"Original match ended 0–2, but due to a regulatory violation by Qatar (fielding an ineligible foreign player), Al-Shamal's protest was accepted and the result was overturned to a 3–0 administrative win for Al-Shamal\" (Al Jazeera, 19/04/2026)"
+"Al-Shamal 3-0 Qatar SC (2026-04-13), decidido fora de campo: jogo marcado \"DA\" (decisão administrativa) no calendário do ogol; a tabela de resultados da Wikipédia en (2025–26 Qatar Stars League) dá 3-0 com a nota \"Original match ended 0–2, but due to a regulatory violation by Qatar (fielding an ineligible foreign player), Al-Shamal's protest was accepted and the result was overturned to a 3–0 administrative win for Al-Shamal\" (Al Jazeera, 19/04/2026)",
+"autores dos gols do transfermarkt (rodadas): 129 dos 132 jogos casados com os gols somando o placar"
 ],
 "conf": {},
 "fonte_jogos": "ogol",

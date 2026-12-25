@@ -14,10 +14,16 @@ tabela da RSSSF (sem a página da temporada, só o campeão). Títulos oficiais:
 
 **Fontes:** RSSSF (`data/coleta/qat-1/rsssf/`, pasta `tablesq/` do site: campeões de todos os anos; páginas de 1979/80,
 1983/84, 1984/85, 1991/92, 1993/94 e de 1995/96 em diante; jogos de 1996/97 (4 rodadas), de 1998/99 a 2009/10 e de
-2012/13 a 2024/25; autores dos gols de 1999/00 a 2005/06); ogol (competição "liga-catari", jogos de 2008/09 a 2025/26:
-`data/coleta/qat-1/ogol/` e `data/cache/ogol-qat-1/`); Wikipédia em inglês (títulos por clube, a identidade dos clubes e,
-como terceira fonte, as temporadas 2003/04, 2009/10, 2010/11, 2011/12, 2016/17 e 2025/26, em
-`data/coleta/qat-1/wikipedia/`). A ESPN não tem a liga; o transfermarkt não foi baixado.
+2012/13 a 2024/25; autores dos gols de 1999/00 a 2005/06; a lista de artilheiros `qattops.html`, de 1972/73 a
+2003/04); ogol (competição "liga-catari", jogos de 2008/09 a 2025/26: `data/coleta/qat-1/ogol/` e
+`data/cache/ogol-qat-1/`); Wikipédia em inglês (títulos por clube, artilheiros, a identidade dos clubes e, como
+terceira fonte, as temporadas 2003/04, 2009/10, 2010/11, 2011/12, 2016/17 e 2025/26, em `data/coleta/qat-1/wikipedia/`).
+Pendência de fonte de 25/12/2026: o site da liga (qsl.qa, "Doha Bank Stars League Archive", `baixar_qsl.py`, em
+`data/coleta/qat-1/qsl/`): de 2008/09 em diante o campeão, a tabela e os 20 primeiros artilheiros de cada temporada
+(em 18 das 18 o campeão e o vice iguais aos do pacote), e os jogos de 2010/11 e 2011/12 rodada a rodada, com a data e a
+hora local; o transfermarkt (`baixar_tm_gols.py`, em `data/coleta/qat-1/transfermarkt/`, 2011/12 em diante): o
+calendário (2ª fonte dos jogos de 2011/12) e os autores dos gols das rodadas (6782 gols, 2027 jogos). A ESPN não
+tem a liga.
 
 **Clubes:** 20. Nome atual, na grafia da Wikipédia em inglês, com hífen; homônimo de clube de outro país leva a
 cidade (Al-Ahli de Doha, Al-Arabi de Doha, Al-Oruba de Doha). Identidade (escopo, 02/12): Al-Duhail = Lekhwiya =
@@ -32,15 +38,27 @@ e a data da RSSSF quando a do ogol é a do dia seguinte. Correções com prova e
 desempate: o do título de 1979/80 (Al-Sadd 1-0 Al-Arabi) e o do rebaixamento de 2010/11 (Al-Ahli 1-0 Al-Siliya), em
 fases próprias. Classificação: a tabela da RSSSF, com o campeão em cima. Pontos por vitória tirados da tabela: 2 até
 1991/92 e 3 de 1995/96 em diante; diferenças em `ajuste_pontos`. Rebaixado: o marcado na tabela da RSSSF (e o perdedor
-do desempate). Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor. Hora: a do Catar (o ogol
-dá a de Brasília; conferida com o transfermarkt, 95% iguais em UTC).
+do desempate). Datas de 2010/11: as do qsl.qa (o ogol dá a data da rodada; com mais de 3 dias de diferença, jogo
+adiado, fica a do ogol). Autores dos gols do transfermarkt só onde somam o placar, lado a lado (gol contra com o clube
+que ganhou o gol). Artilheiro: até 2001/02 o publicado pela RSSSF (`qattops.html` e páginas das temporadas, conferido
+com a Wikipédia en; sem 1973/74, 1976/77, 1977/78 e 1979/80); de 2002/03 a 2005/06 a soma dos gols com autor (ao menos
+95% dos gols com autor; o publicado diferente na observação); de 2008/09 em diante a lista oficial do qsl.qa (a soma do
+transfermarkt diferente na observação); 2006/07 e 2007/08 sem artilheiro. Hora: a do Catar (o ogol dá a de Brasília;
+conferida com o transfermarkt, 95% iguais em UTC; em 2010/11 a do qsl.qa nos jogos com a data dele).
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF (temporadas com os jogos todos); os placares do ogol
 contra os da RSSSF; o campeão em duas fontes.
 
 **Edições sem jogos:** 32 (1963/64, 1964/65, 1965/66, 1966/67, 1967/68, 1968/69, 1969/70, 1970/71, 1971/72, 1972/73, 1973/74, 1975/76, 1976/77, 1977/78, 1978/79, 1980/81, 1981/82, 1982/83, 1983/84, 1984/85, 1985/86, 1986/87, 1987/88, 1988/89, 1989/90, 1990/91, 1991/92, 1992/93, 1993/94, 1994/95, 1995/96, 1997/98).
 
-**Resumo:** 3606 jogos, 1950 gols com autor; sem cartões (nenhuma fonte acessível os tem).
+**Resumo:** 3606 jogos, 8732 gols com autor (1950 da RSSSF, 6782 do transfermarkt), 44 temporadas com
+artilheiro; sem cartões (o transfermarkt só tem os vermelhos; ficam fora).
+
+**Faltam (sem fonte):** os jogos de 1963/64 a 1995/96 (só 1979/80 com o desempate do título) e de 1997/98, e 1996/97
+com 4 rodadas (nem a Wikipédia en ou ar, nem o ogol, o transfermarkt ou o qsl.qa têm os jogos; o qsl.qa começa em
+2008/09); o mando dos confrontos repetidos da RSSSF (2001/02 a 2006/07) e o gol a mais do Al-Sadd x Al-Khor de 2003/04
+(nenhuma outra fonte tem os jogos); autores dos gols de 2006/07 a 2010/11 (o transfermarkt começa em 2011/12; o "Match
+Summary" do qsl.qa é um PDF por jogo, não baixado).
 
 | Temporada | Oficial | Clubes | Jogos | Gols | c/ autor | Fonte dos jogos | Campeão | Vice |
 |---|---|---|---|---|---|---|---|---|
@@ -91,21 +109,21 @@ contra os da RSSSF; o campeão em duas fontes.
 | 2008/09 | sim | 10 | 135 | 423 | 0 | ogol | Al-Gharafa | Al-Sadd |
 | 2009/10 | sim | 12 | 132 | 414 | 0 | ogol | Al-Gharafa | Al-Sadd |
 | 2010/11 | sim | 12 | 133 | 388 | 0 | ogol | Al-Duhail | Al-Gharafa |
-| 2011/12 | sim | 12 | 132 | 373 | 0 | ogol | Al-Duhail | El Jaish |
-| 2012/13 | sim | 12 | 132 | 378 | 0 | ogol | Al-Sadd | Al-Duhail |
-| 2013/14 | sim | 14 | 182 | 553 | 0 | ogol | Al-Duhail | El Jaish |
-| 2014/15 | sim | 14 | 182 | 613 | 0 | ogol | Al-Duhail | Al-Sadd |
-| 2015/16 | sim | 14 | 182 | 561 | 0 | ogol | Al-Rayyan | El Jaish |
-| 2016/17 | sim | 14 | 182 | 570 | 0 | ogol | Al-Duhail | Al-Sadd |
-| 2017/18 | sim | 12 | 132 | 475 | 0 | ogol | Al-Duhail | Al-Sadd |
-| 2018/19 | sim | 12 | 132 | 429 | 0 | ogol | Al-Sadd | Al-Duhail |
-| 2019/20 | sim | 12 | 132 | 350 | 0 | ogol | Al-Duhail | Al-Rayyan |
-| 2020/21 | sim | 12 | 132 | 376 | 0 | ogol | Al-Sadd | Al-Duhail |
-| 2021/22 | sim | 12 | 132 | 424 | 0 | ogol | Al-Sadd | Al-Duhail |
-| 2022/23 | sim | 12 | 132 | 402 | 0 | ogol | Al-Duhail | Al-Arabi de Doha |
-| 2023/24 | sim | 12 | 132 | 482 | 0 | ogol | Al-Sadd | Al-Rayyan |
-| 2024/25 | sim | 12 | 132 | 442 | 0 | ogol | Al-Sadd | Al-Duhail |
-| 2025/26 | sim | 12 | 132 | 438 | 0 | ogol | Al-Sadd | Al-Shamal |
+| 2011/12 | sim | 12 | 132 | 373 | 373 | ogol | Al-Duhail | El Jaish |
+| 2012/13 | sim | 12 | 132 | 378 | 376 | ogol | Al-Sadd | Al-Duhail |
+| 2013/14 | sim | 14 | 182 | 553 | 544 | ogol | Al-Duhail | El Jaish |
+| 2014/15 | sim | 14 | 182 | 613 | 612 | ogol | Al-Duhail | Al-Sadd |
+| 2015/16 | sim | 14 | 182 | 561 | 561 | ogol | Al-Rayyan | El Jaish |
+| 2016/17 | sim | 14 | 182 | 570 | 566 | ogol | Al-Duhail | Al-Sadd |
+| 2017/18 | sim | 12 | 132 | 475 | 469 | ogol | Al-Duhail | Al-Sadd |
+| 2018/19 | sim | 12 | 132 | 429 | 420 | ogol | Al-Sadd | Al-Duhail |
+| 2019/20 | sim | 12 | 132 | 350 | 350 | ogol | Al-Duhail | Al-Rayyan |
+| 2020/21 | sim | 12 | 132 | 376 | 360 | ogol | Al-Sadd | Al-Duhail |
+| 2021/22 | sim | 12 | 132 | 424 | 414 | ogol | Al-Sadd | Al-Duhail |
+| 2022/23 | sim | 12 | 132 | 402 | 393 | ogol | Al-Duhail | Al-Arabi de Doha |
+| 2023/24 | sim | 12 | 132 | 482 | 481 | ogol | Al-Sadd | Al-Rayyan |
+| 2024/25 | sim | 12 | 132 | 442 | 442 | ogol | Al-Sadd | Al-Duhail |
+| 2025/26 | sim | 12 | 132 | 438 | 421 | ogol | Al-Sadd | Al-Shamal |
 
 ## Conferência e observações, edição a edição
 
@@ -158,6 +176,7 @@ contra os da RSSSF; o campeão em duas fontes.
 
 - Formato: sem tabela nem jogos: só o campeão.
 - Jogos: nenhuma.
+- Artilheiro: Awodh Hassan (Qatar SC), 10.
 
 ### 1973/74
 
@@ -168,6 +187,7 @@ contra os da RSSSF; o campeão em duas fontes.
 
 - Formato: sem tabela nem jogos: só o campeão.
 - Jogos: nenhuma.
+- Artilheiro: Jamal Al-Khatib (Qatar SC), 8.
 
 ### 1976/77
 
@@ -183,6 +203,7 @@ contra os da RSSSF; o campeão em duas fontes.
 
 - Formato: sem tabela nem jogos: só o campeão.
 - Jogos: nenhuma.
+- Artilheiro: Hassan Mattar (Al-Sadd), 11.
 
 ### 1979/80
 
@@ -194,56 +215,67 @@ contra os da RSSSF; o campeão em duas fontes.
 
 - Formato: sem tabela nem jogos: só o campeão.
 - Jogos: nenhuma.
+- Artilheiro: Hassan Mattar (Al-Sadd), 9.
 
 ### 1981/82
 
 - Formato: sem tabela nem jogos: só o campeão.
 - Jogos: nenhuma.
+- Artilheiro: Mansour Muftah (Al-Rayyan), 19.
 
 ### 1982/83
 
 - Formato: sem tabela nem jogos: só o campeão.
 - Jogos: nenhuma.
+- Artilheiro: Mansour Muftah (Al-Rayyan), 10.
 
 ### 1983/84
 
 - Formato: pontos corridos, 7 clubes (sem jogos: só a tabela final).
 - Jogos: nenhuma.
+- Artilheiro: Mansour Muftah (Al-Rayyan), 7.
 
 ### 1984/85
 
 - Formato: pontos corridos, 7 clubes (sem jogos: só a tabela final).
 - Jogos: nenhuma.
+- Artilheiro: Ahmed Yaqoub (Al-Arabi de Doha), 7.
 
 ### 1985/86
 
 - Formato: sem tabela nem jogos: só o campeão.
 - Jogos: nenhuma.
+- Artilheiro: Mansour Muftah (Al-Rayyan), 22.
 
 ### 1986/87
 
 - Formato: sem tabela nem jogos: só o campeão.
 - Jogos: nenhuma.
+- Artilheiro: Hassan Sabela (Al-Ahli de Doha), 9.
 
 ### 1987/88
 
 - Formato: sem tabela nem jogos: só o campeão.
 - Jogos: nenhuma.
+- Artilheiro: Hassan Jowhar (Al-Sadd), 11.
 
 ### 1988/89
 
 - Formato: sem tabela nem jogos: só o campeão.
 - Jogos: nenhuma.
+- Artilheiro: Farshad Pious (Al-Ahli de Doha), 9.
 
 ### 1989/90
 
 - Formato: sem tabela nem jogos: só o campeão.
 - Jogos: nenhuma.
+- Artilheiro: Marco Antonio (Al-Arabi de Doha), 10.
 
 ### 1990/91
 
 - Formato: sem tabela nem jogos: só o campeão.
 - Jogos: nenhuma.
+- Artilheiro: Mahmoud Soufi (Al-Gharafa), 10; Adel Khamis (Al-Gharafa), 10; Hassan Sabela (Al-Ahli de Doha), 10.
 
 ### 1991/92
 
@@ -254,6 +286,7 @@ contra os da RSSSF; o campeão em duas fontes.
 
 - Formato: sem tabela nem jogos: só o campeão.
 - Jogos: nenhuma.
+- Artilheiro: Mubarak Mustafa (Al-Arabi de Doha), 9.
 
 ### 1993/94
 
@@ -264,17 +297,20 @@ contra os da RSSSF; o campeão em duas fontes.
 
 - Formato: sem tabela nem jogos: só o campeão.
 - Jogos: nenhuma.
+- Artilheiro: Mohammed Salem Al-Enazi (Al-Rayyan), 9.
 
 ### 1995/96
 
 - Formato: pontos corridos, 9 clubes (sem jogos: só a tabela final).
 - Jogos: nenhuma.
 - Al-Khor: +1 ponto(s) na tabela da RSSSF (punição ou bônus).
+- Artilheiro: Richard Owebukeri (Al-Arabi de Doha), 16.
 
 ### 1996/97
 
 - Formato: pontos corridos, 9 clubes (jogos incompletos).
 - Jogos: RSSSF.
+- Artilheiro: Mubarak Mustafa (Al-Arabi de Doha), 11; Albouri La (Al-Ahli de Doha), 11.
 
 ### 1997/98
 
@@ -287,23 +323,27 @@ contra os da RSSSF; o campeão em duas fontes.
 - Formato: pontos corridos, 9 clubes.
 - Jogos: RSSSF.
 - a RSSSF repete o mandante em 1 confronto(s) (mais jogos em casa do que os turnos permitem): o mando desses jogos não é confiável.
+- Artilheiro: Fabrice Akwa (Al-Wakrah), 11.
 
 ### 1999/00
 
 - Formato: pontos corridos, 9 clubes.
 - Jogos: RSSSF.
 - a RSSSF repete o mandante em 1 confronto(s) (mais jogos em casa do que os turnos permitem): o mando desses jogos não é confiável.
+- Artilheiro: Mohammed Salem Al-Enazi (Al-Rayyan), 14.
 
 ### 2000/01
 
 - Formato: pontos corridos, 9 clubes.
 - Jogos: RSSSF.
+- Artilheiro: Mamoun Diop (Al-Wakrah), 14.
 
 ### 2001/02
 
 - Formato: pontos corridos, 9 clubes.
 - Jogos: RSSSF.
 - a RSSSF repete o mandante em 6 confronto(s) (mais jogos em casa do que os turnos permitem): o mando desses jogos não é confiável.
+- Artilheiro: Rashid Amran (Al-Gharafa), 16.
 
 ### 2002/03
 
@@ -353,6 +393,7 @@ contra os da RSSSF; o campeão em duas fontes.
 - Jogos: ogol.
 - Qatar SC x Al-Khor: placar da RSSSF (o ogol dá 2-0).
 - RSSSF: 134 placares iguais, 0 diferentes.
+- Artilheiro: Magno Alves (Umm Salal), 25.
 
 ### 2009/10
 
@@ -363,103 +404,135 @@ contra os da RSSSF; o campeão em duas fontes.
 - Al-Sailiya x Umm Salal: placar da RSSSF (o ogol dá 0-2).
 - 1 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite).
 - RSSSF: 130 placares iguais, 0 diferentes.
+- Artilheiro: Evraldo De Pereira (Cabore) (Al-Arabi de Doha), 21; Younus Mahmoud Khalaf (Al-Gharafa), 21.
 
 ### 2010/11
 
 - Formato: pontos corridos, 12 clubes.
 - Jogos: ogol.
 - Al-Khor x Qatar SC (2010-09-20): corrigido: o ogol dá 2-5; a tabela de resultados da Wikipédia en (2010–11 Qatar Stars League) dá 3-5, e com ele o Al-Khor e o Qatar SC fecham com a tabela da RSSSF (a RSSSF não tem os jogos desta temporada).
-- Al-Sadd x Al-Sailiya (2011-02-05): divergência: o ogol dá este jogo na rodada 12 (7 jogos; a 13 tem 5), no mesmo dia do Al-Sailiya 0-2 Al-Duhail e do Al-Rayyan 1-1 Al-Sadd: deve ser da rodada 13, com outra data; sem outra fonte com a data (a RSSSF não tem os jogos desta temporada), fica a do ogol.
+- 61 datas do site da liga (qsl.qa) no lugar das do ogol; o ogol dá quase sempre uma data só para a rodada inteira (13 das 22 rodadas com todos os jogos no mesmo dia; o Al-Sadd x Al-Sailiya da rodada 13 no mesmo dia de dois jogos dos dois clubes na rodada 12); o site da liga (qsl.qa, arquivo da temporada 2010/2011, rodada a rodada) dá a data e a hora de cada jogo, com os 133 placares e mandos iguais aos do pacote. Entra a data do qsl.qa até 3 dias da do ogol (a mesma semana); com mais (jogo adiado), ou quando o qsl.qa põe o mesmo clube em dois jogos no mesmo dia, fica a do ogol, com a do qsl.qa na observação. Conferência em 2011/12 (já corrigida a data do Qatar SC x El Jaish): das 132 datas do qsl.qa, 128 iguais às do ogol e do transfermarkt; as outras 4 são de jogos adiados ou remarcados (o Al-Sadd 4-1 Al-Arabi de 16/01/2012 e o Al-Duhail 0-1 Al-Sadd de 20/11/2011, confirmados pela Wikipédia en, "2011–12 Al Sadd SC season", com a ficha do Soccerway, aparecem no qsl.qa em 23/10 e 29/11/2011; o Al-Wakrah x Al-Kharaitiyat e o Al-Rayyan x Al-Gharafa da rodada 7, em 28 e 29/11); em 2011/12 o qsl.qa ainda dá o Al-Ahli mandante contra o Al-Arabi (12/01/2012; o ogol, o transfermarkt e a Wikipédia dão o Al-Arabi) e Al-Ahli 0-1 El Jaish (09/03/2012; o ogol, o transfermarkt e a tabela da RSSSF dão 0-2); ficam as do ogol: Al-Ahli de Doha x Al-Gharafa (ogol 2010-09-15, qsl.qa 2010-11-14); Al-Rayyan x Al-Sadd (ogol 2011-02-05, qsl.qa 2011-03-02); Qatar SC x Al-Khor (ogol 2011-02-13, qsl.qa 2011-03-13); Al-Ahli de Doha x Al-Sadd (ogol 2011-03-05, qsl.qa 2011-03-02); Al-Ahli de Doha x Al-Wakrah (ogol 2011-03-23, qsl.qa 2011-03-27).
 - Al-Ahli de Doha e Al-Sailiya empataram em pontos no fim da tabela e jogaram o desempate do rebaixamento (Al-Ahli de Doha 1-0 Al-Sailiya); o Al-Sailiya caiu.
+- Artilheiro: Younus Mahmoud Khalaf (Al-Gharafa), 15.
 
 ### 2011/12
 
 - Formato: pontos corridos, 12 clubes.
 - Jogos: ogol.
+- Qatar SC x El Jaish (2011-09-25): corrigido: o ogol dá 25/09/2011; o transfermarkt e o qsl.qa (Week 2, 24/09/11 20:30) dão 24/09/2011 (o dia seguinte nos jogos da noite).
+- Umm Salal x Al-Ahli de Doha (2011-10-30): corrigido: o ogol dá Umm Salal 1-3 Al-Ahli (rodada 6) e Umm Salal 3-0 Al-Ahli (rodada 17), o Umm Salal mandante nos dois; o transfermarkt (gesamtspielplan 2011), o qsl.qa (Week 6, Al Ahli 3 - 1 Umm Salal, 30/10/2011) e a tabela de resultados da Wikipédia en (2011–12 Qatar Stars League) (AHL_UMM 3–1) dão o Al-Ahli mandante.
 - Al-Gharafa x Al-Wakrah (2012-02-18): corrigido: o ogol dá 3-1; a tabela de resultados da Wikipédia en (2011–12 Qatar Stars League) dá 2-1, e com ele o Al-Gharafa e o Al-Wakrah fecham com a tabela da RSSSF (a RSSSF não tem os jogos desta temporada).
+- autores dos gols do transfermarkt (rodadas): 132 dos 132 jogos casados com os gols somando o placar.
+- Artilheiro: Adriano (El Jaish), 19.
 
 ### 2012/13
 
 - Formato: pontos corridos, 12 clubes.
 - Jogos: ogol.
 - 2 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite).
+- autores dos gols do transfermarkt (rodadas): 131 dos 132 jogos casados com os gols somando o placar.
 - RSSSF: 132 placares iguais, 0 diferentes.
+- Artilheiro: Sebastián Soria (Al-Duhail), 20.
 
 ### 2013/14
 
 - Formato: pontos corridos, 14 clubes.
 - Jogos: ogol.
+- autores dos gols do transfermarkt (rodadas): 181 dos 182 jogos casados com os gols somando o placar.
 - RSSSF: 182 placares iguais, 0 diferentes.
+- Artilheiro: Dioko Kaluyituka (Al-Ahli de Doha), 22.
 
 ### 2014/15
 
 - Formato: pontos corridos, 14 clubes.
 - Jogos: ogol.
 - 1 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite).
+- autores dos gols do transfermarkt (rodadas): 181 dos 182 jogos casados com os gols somando o placar.
 - RSSSF: 182 placares iguais, 0 diferentes.
+- Artilheiro: Dioko Kaluyituka (Al-Ahli de Doha), 25.
 
 ### 2015/16
 
 - Formato: pontos corridos, 14 clubes.
 - Jogos: ogol.
 - 5 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite).
+- autores dos gols do transfermarkt (rodadas): 182 dos 182 jogos casados com os gols somando o placar.
 - RSSSF: 182 placares iguais, 0 diferentes.
+- Artilheiro: Abderrazak Hamdallah (El Jaish), 21; Rodrigo Tabata (Al-Rayyan), 21.
 
 ### 2016/17
 
 - Formato: pontos corridos, 14 clubes.
 - Jogos: ogol.
 - Umm Salal x Al-Kharaitiyat (2016-11-04): corrigido: o ogol dá o Umm Salal mandante nos dois jogos do par (04/11/2016 e 04/02/2017); a RSSSF (qat2017) dá Al-Kharaitiyat 0-2 Umm Salal em 03/11/2016.
+- autores dos gols do transfermarkt (rodadas): 180 dos 182 jogos casados com os gols somando o placar.
 - RSSSF: 182 placares iguais, 0 diferentes.
+- Artilheiro: Youssef El Arabi (Al-Duhail), 24.
 
 ### 2017/18
 
 - Formato: pontos corridos, 12 clubes.
 - Jogos: ogol.
+- autores dos gols do transfermarkt (rodadas): 130 dos 132 jogos casados com os gols somando o placar.
 - RSSSF: 130 placares iguais, 0 diferentes.
+- Artilheiro: Youssef El Arabi (Al-Duhail), 26.
 
 ### 2018/19
 
 - Formato: pontos corridos, 12 clubes.
 - Jogos: ogol.
 - 1 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite).
+- autores dos gols do transfermarkt (rodadas): 130 dos 132 jogos casados com os gols somando o placar.
 - RSSSF: 132 placares iguais, 0 diferentes.
+- Artilheiro: Baghdad Bounedjah (Al-Sadd), 39.
 
 ### 2019/20
 
 - Formato: pontos corridos, 12 clubes.
 - Jogos: ogol.
+- autores dos gols do transfermarkt (rodadas): 132 dos 132 jogos casados com os gols somando o placar.
 - RSSSF: 132 placares iguais, 0 diferentes.
+- Artilheiro: Yacine Brahimi (Al-Rayyan), 15; Akram Afif (Al-Sadd), 15.
 
 ### 2020/21
 
 - Formato: pontos corridos, 12 clubes.
 - Jogos: ogol.
+- autores dos gols do transfermarkt (rodadas): 126 dos 132 jogos casados com os gols somando o placar.
 - RSSSF: 132 placares iguais, 0 diferentes.
+- Artilheiro: Baghdad Bounedjah (Al-Sadd), 21.
 
 ### 2021/22
 
 - Formato: pontos corridos, 12 clubes.
 - Jogos: ogol.
+- autores dos gols do transfermarkt (rodadas): 128 dos 132 jogos casados com os gols somando o placar.
 - RSSSF: 132 placares iguais, 0 diferentes.
+- Artilheiro: Michael Olunga (Al-Duhail), 24.
 
 ### 2022/23
 
 - Formato: pontos corridos, 12 clubes.
 - Jogos: ogol.
+- autores dos gols do transfermarkt (rodadas): 130 dos 132 jogos casados com os gols somando o placar.
 - RSSSF: 132 placares iguais, 0 diferentes.
+- Artilheiro: Michael Olunga (Al-Duhail), 22.
 
 ### 2023/24
 
 - Formato: pontos corridos, 12 clubes.
 - Jogos: ogol.
+- autores dos gols do transfermarkt (rodadas): 131 dos 132 jogos casados com os gols somando o placar.
 - RSSSF: 132 placares iguais, 0 diferentes.
+- Artilheiro: Akram Afif (Al-Sadd), 26.
 
 ### 2024/25
 
 - Formato: pontos corridos, 12 clubes.
 - Jogos: ogol.
+- autores dos gols do transfermarkt (rodadas): 131 dos 132 jogos casados com os gols somando o placar.
 - RSSSF: 132 placares iguais, 0 diferentes.
+- Artilheiro: Róger Guedes (Al-Rayyan), 21.
 
 ### 2025/26
 
@@ -467,3 +540,5 @@ contra os da RSSSF; o campeão em duas fontes.
 - Jogos: ogol.
 - Qatar SC 3-0 Al-Wakrah (2026-04-03), decidido fora de campo: jogo de 03/04/2026 marcado "DA" (decisão administrativa) no calendário do ogol; a tabela de resultados da Wikipédia en (2025–26 Qatar Stars League) dá o 1-4 de campo, mas a tabela final da RSSSF e a da própria Wikipédia (Qatar SC 9-5-8, 34-32; Al-Wakrah 7-6-9, 32-36) só fecham com 3-0 para o Qatar SC.
 - Al-Shamal 3-0 Qatar SC (2026-04-13), decidido fora de campo: jogo marcado "DA" (decisão administrativa) no calendário do ogol; a tabela de resultados da Wikipédia en (2025–26 Qatar Stars League) dá 3-0 com a nota "Original match ended 0–2, but due to a regulatory violation by Qatar (fielding an ineligible foreign player), Al-Shamal's protest was accepted and the result was overturned to a 3–0 administrative win for Al-Shamal" (Al Jazeera, 19/04/2026).
+- autores dos gols do transfermarkt (rodadas): 129 dos 132 jogos casados com os gols somando o placar.
+- Artilheiro: Róger Guedes (Al-Rayyan), 21.

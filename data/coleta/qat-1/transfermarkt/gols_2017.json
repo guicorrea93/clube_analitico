@@ -1,0 +1,7462 @@
+[
+{
+"rodada": 1,
+"data": "2017-09-15",
+"m": "Al-Gharafa SC",
+"v": "Al-Ahli SC",
+"gm": 1,
+"gv": 1,
+"tm_id": "2926103",
+"lances": [
+{
+"lado": "away",
+"jogador": "Cristian Nazarit",
+"tm_jogador": "72105",
+"minuto": 2,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Elias Ahmed",
+"tm_jogador": "559935",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2017-09-15",
+"m": "Umm Salal SC",
+"v": "Al-Kharaitiyat SC",
+"gm": 3,
+"gv": 1,
+"tm_id": "2926104",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ismail Mahmoud",
+"tm_jogador": "222581",
+"minuto": 29,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Yannick Sagbo",
+"tm_jogador": "60591",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Mahdi Al-Khammassi",
+"tm_jogador": "251241",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Abdulaziz Al-Yahri",
+"tm_jogador": "251242",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2017-09-15",
+"m": "Al-Duhail SC",
+"v": "Qatar SC",
+"gm": 3,
+"gv": 2,
+"tm_id": "2926105",
+"lances": [
+{
+"lado": "home",
+"jogador": "Almoez Ali",
+"tm_jogador": "345095",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Ali Jasimi",
+"tm_jogador": "222454",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Youssef El Arabi",
+"tm_jogador": "96533",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Omar Al-Emadi",
+"tm_jogador": "413180",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Youssef El Arabi",
+"tm_jogador": "96533",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2017-09-16",
+"m": "Al-Markhiya SC",
+"v": "Al-Sadd SC",
+"gm": 0,
+"gv": 3,
+"tm_id": "2926106",
+"lances": []
+},
+{
+"rodada": 1,
+"data": "2017-09-16",
+"m": "Al-Khor SC",
+"v": "Al-Rayyan SC",
+"gm": 2,
+"gv": 4,
+"tm_id": "2926107",
+"lances": [
+{
+"lado": "away",
+"jogador": "Rodrigo Tabata",
+"tm_jogador": "52911",
+"minuto": 15,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Abderrazak Hamdallah",
+"tm_jogador": "235052",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Myong-jin Koh",
+"tm_jogador": "90720",
+"minuto": 45,
+"acrescimo": 3,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Nayef Mubarak",
+"tm_jogador": "257409",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Madson",
+"tm_jogador": "74119",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Rodrigo Tabata",
+"tm_jogador": "52911",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Mohsine Moutaouali",
+"tm_jogador": "77385",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+4
+]
+},
+{
+"lado": "home",
+"jogador": "Khalid Nawaf",
+"tm_jogador": "248653",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+4
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2017-09-16",
+"m": "Al-Arabi SC",
+"v": "Al-Sailiya SC",
+"gm": 1,
+"gv": 3,
+"tm_id": "2926108",
+"lances": [
+{
+"lado": "home",
+"jogador": "Khalfan Ibrahim",
+"tm_jogador": "64859",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Wagner",
+"tm_jogador": "38914",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Wagner",
+"tm_jogador": "38914",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Temurkhuzha Abdukholikov",
+"tm_jogador": "180182",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "2017-09-21",
+"m": "Al-Gharafa SC",
+"v": "Umm Salal SC",
+"gm": 0,
+"gv": 0,
+"tm_id": "2929450",
+"lances": []
+},
+{
+"rodada": 2,
+"data": "2017-09-22",
+"m": "Al-Kharaitiyat SC",
+"v": "Al-Rayyan SC",
+"gm": 1,
+"gv": 3,
+"tm_id": "2929451",
+"lances": [
+{
+"lado": "away",
+"jogador": "Rodrigo Tabata",
+"tm_jogador": "52911",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Sebastián Soria",
+"tm_jogador": "64868",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Anouar Diba",
+"tm_jogador": "4450",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Sebastián Soria",
+"tm_jogador": "64868",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "2017-09-22",
+"m": "Al-Sailiya SC",
+"v": "Al-Sadd SC",
+"gm": 2,
+"gv": 3,
+"tm_id": "2929452",
+"lances": [
+{
+"lado": "home",
+"jogador": "Abdelkarim Salem",
+"tm_jogador": "560117",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Xavi",
+"tm_jogador": "7607",
+"minuto": 17,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Jugurtha Hamroun",
+"tm_jogador": "81563",
+"minuto": 32,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Boualem Khoukhi",
+"tm_jogador": "222669",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Temurkhuzha Abdukholikov",
+"tm_jogador": "180182",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+3
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "2017-09-22",
+"m": "Qatar SC",
+"v": "Al-Markhiya SC",
+"gm": 1,
+"gv": 0,
+"tm_id": "2929453",
+"lances": [
+{
+"lado": "home",
+"jogador": "Michel Babatunde",
+"tm_jogador": "177688",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "2017-09-23",
+"m": "Al-Duhail SC",
+"v": "Al-Arabi SC",
+"gm": 2,
+"gv": 0,
+"tm_id": "2929455",
+"lances": [
+{
+"lado": "home",
+"jogador": "Almoez Ali",
+"tm_jogador": "345095",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Youssef Msakni",
+"tm_jogador": "69110",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "2017-09-23",
+"m": "Al-Khor SC",
+"v": "Al-Ahli SC",
+"gm": 2,
+"gv": 0,
+"tm_id": "2929454",
+"lances": [
+{
+"lado": "home",
+"jogador": "Soroush Rafiei",
+"tm_jogador": "232194",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Madson",
+"tm_jogador": "74119",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2017-09-28",
+"m": "Al-Markhiya SC",
+"v": "Al-Sailiya SC",
+"gm": 2,
+"gv": 5,
+"tm_id": "2933438",
+"lances": [
+{
+"lado": "away",
+"jogador": "Wagner",
+"tm_jogador": "38914",
+"minuto": 3,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Alain Traoré",
+"tm_jogador": "43242",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Dragoș Grigore",
+"tm_jogador": "95182",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Majdi Siddiq",
+"tm_jogador": "64858",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Temurkhuzha Abdukholikov",
+"tm_jogador": "180182",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+4
+]
+},
+{
+"lado": "away",
+"jogador": "Valentin Lazăr",
+"tm_jogador": "200621",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+5
+]
+},
+{
+"lado": "home",
+"jogador": "Ali Majbel Fartous",
+"tm_jogador": "150697",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+5
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2017-09-29",
+"m": "Al-Rayyan SC",
+"v": "Al-Duhail SC",
+"gm": 3,
+"gv": 5,
+"tm_id": "2933439",
+"lances": [
+{
+"lado": "away",
+"jogador": "Youssef El Arabi",
+"tm_jogador": "96533",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Youssef Msakni",
+"tm_jogador": "69110",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Youssef El Arabi",
+"tm_jogador": "96533",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Tae-hee Nam",
+"tm_jogador": "118451",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+4
+]
+},
+{
+"lado": "home",
+"jogador": "Abderrazak Hamdallah",
+"tm_jogador": "235052",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+4
+]
+},
+{
+"lado": "home",
+"jogador": "Sebastián Soria",
+"tm_jogador": "64868",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+4
+]
+},
+{
+"lado": "home",
+"jogador": "Sebastián Soria",
+"tm_jogador": "64868",
+"minuto": 90,
+"acrescimo": 6,
+"tipo": "Goal",
+"placar": [
+3,
+4
+]
+},
+{
+"lado": "away",
+"jogador": "Ali Afif",
+"tm_jogador": "64864",
+"minuto": 90,
+"acrescimo": 8,
+"tipo": "Goal",
+"placar": [
+3,
+5
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2017-09-29",
+"m": "Al-Sadd SC",
+"v": "Al-Gharafa SC",
+"gm": 2,
+"gv": 1,
+"tm_id": "2933440",
+"lances": [
+{
+"lado": "away",
+"jogador": "Luis Jiménez",
+"tm_jogador": "21821",
+"minuto": 29,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Elias Ahmed",
+"tm_jogador": "559935",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Boualem Khoukhi",
+"tm_jogador": "222669",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Morteza Pouraliganji",
+"tm_jogador": "132563",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2017-09-29",
+"m": "Al-Kharaitiyat SC",
+"v": "Al-Khor SC",
+"gm": 1,
+"gv": 1,
+"tm_id": "2933441",
+"lances": [
+{
+"lado": "home",
+"jogador": "Rachid Tiberkanine",
+"tm_jogador": "31641",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Madson",
+"tm_jogador": "74119",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2017-09-30",
+"m": "Al-Arabi SC",
+"v": "Qatar SC",
+"gm": 2,
+"gv": 1,
+"tm_id": "2933442",
+"lances": [
+{
+"lado": "home",
+"jogador": "Diego Jardel",
+"tm_jogador": "269441",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Mardik Mardikian",
+"tm_jogador": "496941",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Yousef Mohammed Al-Kubaisi",
+"tm_jogador": "254899",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2017-09-30",
+"m": "Al-Ahli SC",
+"v": "Umm Salal SC",
+"gm": 0,
+"gv": 2,
+"tm_id": "2933443",
+"lances": [
+{
+"lado": "away",
+"jogador": "Yannick Sagbo",
+"tm_jogador": "60591",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Yassine Chikhaoui",
+"tm_jogador": "39989",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Mahir Yousef",
+"tm_jogador": "257056",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2017-10-14",
+"m": "Al-Gharafa SC",
+"v": "Al-Khor SC",
+"gm": 3,
+"gv": 0,
+"tm_id": "2933444",
+"lances": [
+{
+"lado": "home",
+"jogador": "Diogo Amado",
+"tm_jogador": "72835",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Claude Amine Lecomte",
+"tm_jogador": "111050",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Vladimir Weiss",
+"tm_jogador": "92701",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Vladimir Weiss",
+"tm_jogador": "92701",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2017-10-14",
+"m": "Umm Salal SC",
+"v": "Al-Arabi SC",
+"gm": 4,
+"gv": 1,
+"tm_id": "2933445",
+"lances": [
+{
+"lado": "home",
+"jogador": "Yannick Sagbo",
+"tm_jogador": "60591",
+"minuto": 7,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Yannick Sagbo",
+"tm_jogador": "60591",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Yannick Sagbo",
+"tm_jogador": "60591",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Adil Rhaili",
+"tm_jogador": "262953",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Mardik Mardikian",
+"tm_jogador": "496941",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2017-10-14",
+"m": "Al-Sailiya SC",
+"v": "Al-Kharaitiyat SC",
+"gm": 2,
+"gv": 1,
+"tm_id": "2933446",
+"lances": [
+{
+"lado": "away",
+"jogador": "Rachid Tiberkanine",
+"tm_jogador": "31641",
+"minuto": 37,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Temurkhuzha Abdukholikov",
+"tm_jogador": "180182",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Wagner",
+"tm_jogador": "38914",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Ahmed Issa",
+"tm_jogador": "559284",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 4,
+"data": "2017-10-15",
+"m": "Al-Rayyan SC",
+"v": "Al-Markhiya SC",
+"gm": 4,
+"gv": 1,
+"tm_id": "2933447",
+"lances": [
+{
+"lado": "home",
+"jogador": "Abderrazak Hamdallah",
+"tm_jogador": "235052",
+"minuto": 2,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Mahmoud Attia",
+"tm_jogador": "560260",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Rodrigo Tabata",
+"tm_jogador": "52911",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Sebastián Soria",
+"tm_jogador": "64868",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Kwame Karikari",
+"tm_jogador": "187622",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2017-10-15",
+"m": "Al-Sadd SC",
+"v": "Qatar SC",
+"gm": 3,
+"gv": 1,
+"tm_id": "2933448",
+"lances": [
+{
+"lado": "home",
+"jogador": "Morteza Pouraliganji",
+"tm_jogador": "132563",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Mohammad Tayebi",
+"tm_jogador": "278929",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Baghdad Bounedjah",
+"tm_jogador": "209992",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Hassan Al-Haydos",
+"tm_jogador": "86286",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2017-10-15",
+"m": "Al-Duhail SC",
+"v": "Al-Ahli SC",
+"gm": 6,
+"gv": 1,
+"tm_id": "2933449",
+"lances": [
+{
+"lado": "home",
+"jogador": "Youssef El Arabi",
+"tm_jogador": "96533",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Youssef Msakni",
+"tm_jogador": "69110",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Cristian Nazarit",
+"tm_jogador": "72105",
+"minuto": 46,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Youssef El Arabi",
+"tm_jogador": "96533",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Youssef El Arabi",
+"tm_jogador": "96533",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+4,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Youssef El Arabi",
+"tm_jogador": "96533",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+5,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Tae-hee Nam",
+"tm_jogador": "118451",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+6,
+1
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "2017-10-19",
+"m": "Al-Kharaitiyat SC",
+"v": "Al-Gharafa SC",
+"gm": 4,
+"gv": 1,
+"tm_id": "2977225",
+"lances": [
+{
+"lado": "home",
+"jogador": "Rachid Tiberkanine",
+"tm_jogador": "31641",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Vladimir Weiss",
+"tm_jogador": "92701",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Aurelien Josue Mohy",
+"tm_jogador": "462953",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Mahmoud Saad",
+"tm_jogador": "213941",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Rachid Tiberkanine",
+"tm_jogador": "31641",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "2017-10-20",
+"m": "Al-Sailiya SC",
+"v": "Al-Rayyan SC",
+"gm": 0,
+"gv": 1,
+"tm_id": "2943019",
+"lances": [
+{
+"lado": "away",
+"jogador": "Abderrazak Hamdallah",
+"tm_jogador": "235052",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "2017-10-20",
+"m": "Al-Khor SC",
+"v": "Al-Markhiya SC",
+"gm": 0,
+"gv": 1,
+"tm_id": "2943020",
+"lances": [
+{
+"lado": "away",
+"jogador": "Nasser Ibrahim Al-Nasr",
+"tm_jogador": "345103",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "2017-10-20",
+"m": "Al-Arabi SC",
+"v": "Al-Sadd SC",
+"gm": 1,
+"gv": 3,
+"tm_id": "2943021",
+"lances": [
+{
+"lado": "away",
+"jogador": "Baghdad Bounedjah",
+"tm_jogador": "209992",
+"minuto": 3,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Pedro Miguel",
+"tm_jogador": "228727",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Diego Jardel",
+"tm_jogador": "269441",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Ali Asad",
+"tm_jogador": "150884",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "2017-10-21",
+"m": "Umm Salal SC",
+"v": "Al-Duhail SC",
+"gm": 1,
+"gv": 4,
+"tm_id": "2977226",
+"lances": [
+{
+"lado": "away",
+"jogador": "Tae-hee Nam",
+"tm_jogador": "118451",
+"minuto": 5,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Youssef El Arabi",
+"tm_jogador": "96533",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Youssef El Arabi",
+"tm_jogador": "96533",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Youssef Msakni",
+"tm_jogador": "69110",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+4
+]
+},
+{
+"lado": "home",
+"jogador": "Pejman Khoubiari",
+"tm_jogador": "215305",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+4
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "2017-10-21",
+"m": "Qatar SC",
+"v": "Al-Ahli SC",
+"gm": 0,
+"gv": 3,
+"tm_id": "2977227",
+"lances": [
+{
+"lado": "away",
+"jogador": "Meshaal Abdullah",
+"tm_jogador": "93471",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Yassine Chikhaoui",
+"tm_jogador": "39989",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Meshaal Abdullah",
+"tm_jogador": "93471",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2017-10-26",
+"m": "Al-Markhiya SC",
+"v": "Al-Kharaitiyat SC",
+"gm": 0,
+"gv": 0,
+"tm_id": "2977233",
+"lances": []
+},
+{
+"rodada": 6,
+"data": "2017-10-27",
+"m": "Al-Ahli SC",
+"v": "Al-Arabi SC",
+"gm": 2,
+"gv": 2,
+"tm_id": "2977234",
+"lances": [
+{
+"lado": "away",
+"jogador": "Ammar Jemal",
+"tm_jogador": "66319",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Farid Ibrahim",
+"tm_jogador": "560050",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Mardik Mardikian",
+"tm_jogador": "496941",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Meshal Mubarak Budawood",
+"tm_jogador": "86794",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2017-10-27",
+"m": "Umm Salal SC",
+"v": "Al-Khor SC",
+"gm": 1,
+"gv": 0,
+"tm_id": "2977235",
+"lances": [
+{
+"lado": "home",
+"jogador": "Mohammad Jeddo",
+"tm_jogador": "150696",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2017-10-27",
+"m": "Al-Sadd SC",
+"v": "Al-Rayyan SC",
+"gm": 1,
+"gv": 2,
+"tm_id": "2977236",
+"lances": [
+{
+"lado": "home",
+"jogador": "Baghdad Bounedjah",
+"tm_jogador": "209992",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Abderrazak Hamdallah",
+"tm_jogador": "235052",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Myong-jin Koh",
+"tm_jogador": "90720",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2017-10-28",
+"m": "Qatar SC",
+"v": "Al-Sailiya SC",
+"gm": 1,
+"gv": 5,
+"tm_id": "2977237",
+"lances": [
+{
+"lado": "away",
+"jogador": "Temurkhuzha Abdukholikov",
+"tm_jogador": "180182",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Wagner",
+"tm_jogador": "38914",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Valentin Lazăr",
+"tm_jogador": "200621",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Temurkhuzha Abdukholikov",
+"tm_jogador": "180182",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+4
+]
+},
+{
+"lado": "away",
+"jogador": "Valentin Lazăr",
+"tm_jogador": "200621",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+5
+]
+},
+{
+"lado": "home",
+"jogador": "Michel Babatunde",
+"tm_jogador": "177688",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+5
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2017-10-28",
+"m": "Al-Duhail SC",
+"v": "Al-Gharafa SC",
+"gm": 1,
+"gv": 1,
+"tm_id": "2977238",
+"lances": [
+{
+"lado": "home",
+"jogador": "Youssef El Arabi",
+"tm_jogador": "96533",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Amro Surag",
+"tm_jogador": "560128",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2017-11-02",
+"m": "Al-Ahli SC",
+"v": "Al-Sadd SC",
+"gm": 1,
+"gv": 2,
+"tm_id": "2977251",
+"lances": [
+{
+"lado": "away",
+"jogador": "Baghdad Bounedjah",
+"tm_jogador": "209992",
+"minuto": 7,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Hassan Al-Haydos",
+"tm_jogador": "86286",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Meshaal Abdullah",
+"tm_jogador": "93471",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2017-11-03",
+"m": "Al-Rayyan SC",
+"v": "Qatar SC",
+"gm": 2,
+"gv": 0,
+"tm_id": "2977252",
+"lances": [
+{
+"lado": "away",
+"jogador": "Michel Babatunde",
+"tm_jogador": "177688",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Musa Haroon",
+"tm_jogador": "241533",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Rodrigo Tabata",
+"tm_jogador": "52911",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2017-11-03",
+"m": "Al-Gharafa SC",
+"v": "Al-Markhiya SC",
+"gm": 1,
+"gv": 1,
+"tm_id": "2977253",
+"lances": [
+{
+"lado": "home",
+"jogador": "Vladimir Weiss",
+"tm_jogador": "92701",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Kwame Karikari",
+"tm_jogador": "187622",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2017-11-03",
+"m": "Al-Khor SC",
+"v": "Al-Duhail SC",
+"gm": 2,
+"gv": 4,
+"tm_id": "2977254",
+"lances": [
+{
+"lado": "away",
+"jogador": "Youssef Msakni",
+"tm_jogador": "69110",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Luiz Ceara",
+"tm_jogador": "222388",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Youssef Msakni",
+"tm_jogador": "69110",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Madson",
+"tm_jogador": "74119",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Madson",
+"tm_jogador": "74119",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Abdullah Al-Ahrak",
+"tm_jogador": "375744",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+2,
+4
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2017-11-04",
+"m": "Al-Sailiya SC",
+"v": "Umm Salal SC",
+"gm": 3,
+"gv": 2,
+"tm_id": "2977255",
+"lances": [
+{
+"lado": "home",
+"jogador": "Abdelkarim Salem",
+"tm_jogador": "560117",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Youssef Sekour",
+"tm_jogador": "51094",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Mahmoud Al-Mawas",
+"tm_jogador": "380348",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Wagner",
+"tm_jogador": "38914",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Wagner",
+"tm_jogador": "38914",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Mahir Yousef",
+"tm_jogador": "257056",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Wagner",
+"tm_jogador": "38914",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2017-11-04",
+"m": "Al-Kharaitiyat SC",
+"v": "Al-Arabi SC",
+"gm": 1,
+"gv": 1,
+"tm_id": "2977256",
+"lances": [
+{
+"lado": "away",
+"jogador": "Mardik Mardikian",
+"tm_jogador": "496941",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Aurelien Josue Mohy",
+"tm_jogador": "462953",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2017-11-18",
+"m": "Al-Markhiya SC",
+"v": "Al-Ahli SC",
+"gm": 0,
+"gv": 1,
+"tm_id": "2977257",
+"lances": [
+{
+"lado": "away",
+"jogador": "Meshaal Abdullah",
+"tm_jogador": "93471",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2017-11-18",
+"m": "Al-Gharafa SC",
+"v": "Al-Sailiya SC",
+"gm": 2,
+"gv": 3,
+"tm_id": "2977258",
+"lances": [
+{
+"lado": "away",
+"jogador": "Temurkhuzha Abdukholikov",
+"tm_jogador": "180182",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Othman Al-Yahri",
+"tm_jogador": "254900",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Nadir Belhadj",
+"tm_jogador": "23892",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Ahmed Alaaeldin",
+"tm_jogador": "187987",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Mohammed Muddather",
+"tm_jogador": "113924",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+3
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2017-11-18",
+"m": "Qatar SC",
+"v": "Al-Khor SC",
+"gm": 1,
+"gv": 2,
+"tm_id": "2977259",
+"lances": [
+{
+"lado": "away",
+"jogador": "Soroush Rafiei",
+"tm_jogador": "232194",
+"minuto": 1,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Bruno Gallo",
+"tm_jogador": "72939",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Madson",
+"tm_jogador": "74119",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2017-11-19",
+"m": "Al-Sadd SC",
+"v": "Umm Salal SC",
+"gm": 4,
+"gv": 1,
+"tm_id": "2977260",
+"lances": [
+{
+"lado": "away",
+"jogador": "Jugurtha Hamroun",
+"tm_jogador": "81563",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Xavi",
+"tm_jogador": "7607",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Baghdad Bounedjah",
+"tm_jogador": "209992",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Morteza Pouraliganji",
+"tm_jogador": "132563",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Jugurtha Hamroun",
+"tm_jogador": "81563",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2017-11-19",
+"m": "Al-Arabi SC",
+"v": "Al-Rayyan SC",
+"gm": 2,
+"gv": 4,
+"tm_id": "2977261",
+"lances": [
+{
+"lado": "away",
+"jogador": "Sebastián Soria",
+"tm_jogador": "64868",
+"minuto": 7,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Rodrigo Tabata",
+"tm_jogador": "52911",
+"minuto": 32,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Abderrazak Hamdallah",
+"tm_jogador": "235052",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Saad Natiq",
+"tm_jogador": "274615",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Gonzalo Viera",
+"tm_jogador": "158987",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+4
+]
+},
+{
+"lado": "home",
+"jogador": "Saad Natiq",
+"tm_jogador": "274615",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+4
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2017-11-19",
+"m": "Al-Duhail SC",
+"v": "Al-Kharaitiyat SC",
+"gm": 8,
+"gv": 2,
+"tm_id": "2977262",
+"lances": [
+{
+"lado": "home",
+"jogador": "Youssef Msakni",
+"tm_jogador": "69110",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Youssef El Arabi",
+"tm_jogador": "96533",
+"minuto": 17,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Youssef El Arabi",
+"tm_jogador": "96533",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Almoez Ali",
+"tm_jogador": "345095",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Rachid Tiberkanine",
+"tm_jogador": "31641",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Rachid Tiberkanine",
+"tm_jogador": "31641",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Tae-hee Nam",
+"tm_jogador": "118451",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+5,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Youssef Msakni",
+"tm_jogador": "69110",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+6,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Youssef El Arabi",
+"tm_jogador": "96533",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+7,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Tae-hee Nam",
+"tm_jogador": "118451",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+8,
+2
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2017-11-24",
+"m": "Al-Khor SC",
+"v": "Al-Sailiya SC",
+"gm": 1,
+"gv": 0,
+"tm_id": "2977263",
+"lances": [
+{
+"lado": "away",
+"jogador": "Majdi Siddiq",
+"tm_jogador": "64858",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Soroush Rafiei",
+"tm_jogador": "232194",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2017-11-24",
+"m": "Al-Markhiya SC",
+"v": "Al-Arabi SC",
+"gm": 1,
+"gv": 1,
+"tm_id": "2977264",
+"lances": [
+{
+"lado": "away",
+"jogador": "Ahmad Khalfan",
+"tm_jogador": "222661",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Abdulqadir Ilyas",
+"tm_jogador": "222557",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2017-11-24",
+"m": "Al-Sadd SC",
+"v": "Al-Duhail SC",
+"gm": 2,
+"gv": 4,
+"tm_id": "2977265",
+"lances": [
+{
+"lado": "away",
+"jogador": "Almoez Ali",
+"tm_jogador": "345095",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Baghdad Bounedjah",
+"tm_jogador": "209992",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Youssef El Arabi",
+"tm_jogador": "96533",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Bassam Al-Rawi",
+"tm_jogador": "376232",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Hassan Ahmad",
+"tm_jogador": "417683",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Tae-hee Nam",
+"tm_jogador": "118451",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+4
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2017-11-25",
+"m": "Al-Kharaitiyat SC",
+"v": "Al-Ahli SC",
+"gm": 1,
+"gv": 0,
+"tm_id": "2977266",
+"lances": [
+{
+"lado": "home",
+"jogador": "Anouar Diba",
+"tm_jogador": "4450",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Sanzhar Tursunov",
+"tm_jogador": "106632",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2017-11-25",
+"m": "Umm Salal SC",
+"v": "Qatar SC",
+"gm": 1,
+"gv": 1,
+"tm_id": "2977267",
+"lances": [
+{
+"lado": "home",
+"jogador": "Yannick Sagbo",
+"tm_jogador": "60591",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Bruno Gallo",
+"tm_jogador": "72939",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2017-11-25",
+"m": "Al-Rayyan SC",
+"v": "Al-Gharafa SC",
+"gm": 3,
+"gv": 2,
+"tm_id": "2977268",
+"lances": [
+{
+"lado": "home",
+"jogador": "Abderrazak Hamdallah",
+"tm_jogador": "235052",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Abderrazak Hamdallah",
+"tm_jogador": "235052",
+"minuto": 32,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Almahdi Ali",
+"tm_jogador": "185363",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Sebastián Soria",
+"tm_jogador": "64868",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Vladimir Weiss",
+"tm_jogador": "92701",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2017-11-30",
+"m": "Al-Gharafa SC",
+"v": "Al-Arabi SC",
+"gm": 3,
+"gv": 1,
+"tm_id": "2977269",
+"lances": [
+{
+"lado": "away",
+"jogador": "Khalfan Ibrahim",
+"tm_jogador": "64859",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Ahmed Alaaeldin",
+"tm_jogador": "187987",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Amro Surag",
+"tm_jogador": "560128",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Luis Jiménez",
+"tm_jogador": "21821",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2017-11-30",
+"m": "Umm Salal SC",
+"v": "Al-Rayyan SC",
+"gm": 1,
+"gv": 1,
+"tm_id": "2977270",
+"lances": [
+{
+"lado": "away",
+"jogador": "Rodrigo Tabata",
+"tm_jogador": "52911",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Mohammad Jeddo",
+"tm_jogador": "150696",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2017-12-01",
+"m": "Qatar SC",
+"v": "Al-Kharaitiyat SC",
+"gm": 3,
+"gv": 2,
+"tm_id": "2977271",
+"lances": [
+{
+"lado": "home",
+"jogador": "Michel Babatunde",
+"tm_jogador": "177688",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Mohammad Tayebi",
+"tm_jogador": "278929",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Rachid Tiberkanine",
+"tm_jogador": "31641",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Anouar Diba",
+"tm_jogador": "4450",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Ali Awad",
+"tm_jogador": "351983",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2017-12-01",
+"m": "Al-Khor SC",
+"v": "Al-Sadd SC",
+"gm": 2,
+"gv": 3,
+"tm_id": "2977272",
+"lances": [
+{
+"lado": "away",
+"jogador": "Xavi",
+"tm_jogador": "7607",
+"minuto": 15,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Xavi",
+"tm_jogador": "7607",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Soroush Rafiei",
+"tm_jogador": "232194",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Nayef Mubarak",
+"tm_jogador": "257409",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Jugurtha Hamroun",
+"tm_jogador": "81563",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+3
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2017-12-02",
+"m": "Al-Duhail SC",
+"v": "Al-Markhiya SC",
+"gm": 2,
+"gv": 1,
+"tm_id": "2977273",
+"lances": [
+{
+"lado": "home",
+"jogador": "Youssef Msakni",
+"tm_jogador": "69110",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Saleh Bader Al-Yazidi",
+"tm_jogador": "252018",
+"minuto": 15,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Tae-hee Nam",
+"tm_jogador": "118451",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2017-12-02",
+"m": "Al-Sailiya SC",
+"v": "Al-Ahli SC",
+"gm": 1,
+"gv": 2,
+"tm_id": "2977274",
+"lances": [
+{
+"lado": "home",
+"jogador": "Valentin Lazăr",
+"tm_jogador": "200621",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Mohammed Muntari",
+"tm_jogador": "266935",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Magid Mohamed Hassan",
+"tm_jogador": "64861",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2017-12-07",
+"m": "Al-Sailiya SC",
+"v": "Al-Duhail SC",
+"gm": 1,
+"gv": 1,
+"tm_id": "2977275",
+"lances": [
+{
+"lado": "away",
+"jogador": "Khalifa N'Diaye",
+"tm_jogador": "213938",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Youssef El Arabi",
+"tm_jogador": "96533",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Wagner",
+"tm_jogador": "38914",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2017-12-07",
+"m": "Al-Ahli SC",
+"v": "Al-Rayyan SC",
+"gm": 2,
+"gv": 0,
+"tm_id": "2977276",
+"lances": [
+{
+"lado": "home",
+"jogador": "Mohammed Muntari",
+"tm_jogador": "266935",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Ali Qaderi",
+"tm_jogador": "300178",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2017-12-07",
+"m": "Al-Kharaitiyat SC",
+"v": "Al-Sadd SC",
+"gm": 0,
+"gv": 4,
+"tm_id": "2977277",
+"lances": [
+{
+"lado": "away",
+"jogador": "Pedro Miguel",
+"tm_jogador": "228727",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Hassan Al-Haydos",
+"tm_jogador": "86286",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Jugurtha Hamroun",
+"tm_jogador": "81563",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Hassan Al-Haydos",
+"tm_jogador": "86286",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+4
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2017-12-08",
+"m": "Al-Arabi SC",
+"v": "Al-Khor SC",
+"gm": 3,
+"gv": 0,
+"tm_id": "2977278",
+"lances": [
+{
+"lado": "away",
+"jogador": "Soroush Rafiei",
+"tm_jogador": "232194",
+"minuto": 3,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Jasser Yahya",
+"tm_jogador": "332800",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Mehdi Reza Ahmed",
+"tm_jogador": "113928",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Khalfan Ibrahim",
+"tm_jogador": "64859",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Khalfan Ibrahim",
+"tm_jogador": "64859",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2017-12-08",
+"m": "Al-Markhiya SC",
+"v": "Umm Salal SC",
+"gm": 1,
+"gv": 1,
+"tm_id": "2977279",
+"lances": [
+{
+"lado": "home",
+"jogador": "Kwame Karikari",
+"tm_jogador": "187622",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Adil Rhaili",
+"tm_jogador": "262953",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2017-12-08",
+"m": "Qatar SC",
+"v": "Al-Gharafa SC",
+"gm": 1,
+"gv": 1,
+"tm_id": "2977280",
+"lances": [
+{
+"lado": "away",
+"jogador": "Luis Jiménez",
+"tm_jogador": "21821",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Habib Habibou",
+"tm_jogador": "41261",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2018-01-11",
+"m": "Al-Kharaitiyat SC",
+"v": "Umm Salal SC",
+"gm": 1,
+"gv": 3,
+"tm_id": "2988850",
+"lances": [
+{
+"lado": "away",
+"jogador": "Oussama Darragi",
+"tm_jogador": "89687",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Oussama Darragi",
+"tm_jogador": "89687",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Mohammad Jeddo",
+"tm_jogador": "150696",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Abdulaziz Al-Ansari",
+"tm_jogador": "150771",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2018-01-12",
+"m": "Al-Ahli SC",
+"v": "Al-Gharafa SC",
+"gm": 1,
+"gv": 2,
+"tm_id": "2988851",
+"lances": [
+{
+"lado": "home",
+"jogador": "Yassine Chikhaoui",
+"tm_jogador": "39989",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Ahmed Alaaeldin",
+"tm_jogador": "187987",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Ahmed Alaaeldin",
+"tm_jogador": "187987",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2018-01-12",
+"m": "Al-Sailiya SC",
+"v": "Al-Arabi SC",
+"gm": 1,
+"gv": 1,
+"tm_id": "2988852",
+"lances": [
+{
+"lado": "away",
+"jogador": "Ahmed Fathi",
+"tm_jogador": "251183",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Ahmed Fathi",
+"tm_jogador": "251183",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2018-01-13",
+"m": "Al-Rayyan SC",
+"v": "Al-Khor SC",
+"gm": 3,
+"gv": 0,
+"tm_id": "2988853",
+"lances": [
+{
+"lado": "home",
+"jogador": "Mohsine Moutaouali",
+"tm_jogador": "77385",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Rodrigo Tabata",
+"tm_jogador": "52911",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Rodrigo Tabata",
+"tm_jogador": "52911",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2018-01-13",
+"m": "Al-Sadd SC",
+"v": "Al-Markhiya SC",
+"gm": 0,
+"gv": 0,
+"tm_id": "2988854",
+"lances": []
+},
+{
+"rodada": 12,
+"data": "2018-01-13",
+"m": "Qatar SC",
+"v": "Al-Duhail SC",
+"gm": 0,
+"gv": 6,
+"tm_id": "2988855",
+"lances": [
+{
+"lado": "away",
+"jogador": "Youssef El Arabi",
+"tm_jogador": "96533",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Mohammed Musa",
+"tm_jogador": "107330",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Youssef El Arabi",
+"tm_jogador": "96533",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Youssef Msakni",
+"tm_jogador": "69110",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+4
+]
+},
+{
+"lado": "away",
+"jogador": "Youssef El Arabi",
+"tm_jogador": "96533",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+0,
+5
+]
+},
+{
+"lado": "away",
+"jogador": "Youssef Msakni",
+"tm_jogador": "69110",
+"minuto": 90,
+"acrescimo": 5,
+"tipo": "Goal",
+"placar": [
+0,
+6
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2018-01-18",
+"m": "Al-Ahli SC",
+"v": "Al-Khor SC",
+"gm": 2,
+"gv": 2,
+"tm_id": "2988856",
+"lances": [
+{
+"lado": "away",
+"jogador": "Hilal Mohammed",
+"tm_jogador": "306321",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "John Benson",
+"tm_jogador": "128475",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Madson",
+"tm_jogador": "74119",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Mohsen Al-Yazidi",
+"tm_jogador": "150686",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2018-01-19",
+"m": "Al-Arabi SC",
+"v": "Al-Duhail SC",
+"gm": 0,
+"gv": 1,
+"tm_id": "2988857",
+"lances": [
+{
+"lado": "away",
+"jogador": "Karim Boudiaf",
+"tm_jogador": "222385",
+"minuto": 29,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2018-01-19",
+"m": "Al-Markhiya SC",
+"v": "Qatar SC",
+"gm": 0,
+"gv": 1,
+"tm_id": "2988858",
+"lances": [
+{
+"lado": "away",
+"jogador": "Patrick Fabiano",
+"tm_jogador": "225381",
+"minuto": 4,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2018-01-20",
+"m": "Al-Sadd SC",
+"v": "Al-Sailiya SC",
+"gm": 6,
+"gv": 0,
+"tm_id": "2988859",
+"lances": [
+{
+"lado": "home",
+"jogador": "Jugurtha Hamroun",
+"tm_jogador": "81563",
+"minuto": 32,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Jugurtha Hamroun",
+"tm_jogador": "81563",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Hamid Ismaeil",
+"tm_jogador": "90169",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Hassan Al-Haydos",
+"tm_jogador": "86286",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Ali Asad",
+"tm_jogador": "150884",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+5,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "George Kwasi",
+"tm_jogador": "147786",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Hassan Al-Haydos",
+"tm_jogador": "86286",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+6,
+0
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2018-01-20",
+"m": "Al-Rayyan SC",
+"v": "Al-Kharaitiyat SC",
+"gm": 4,
+"gv": 2,
+"tm_id": "2988860",
+"lances": [
+{
+"lado": "home",
+"jogador": "Rodrigo Tabata",
+"tm_jogador": "52911",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Mohsine Moutaouali",
+"tm_jogador": "77385",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Musa Haroon",
+"tm_jogador": "241533",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Rachid Tiberkanine",
+"tm_jogador": "31641",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Mahmoud Saad",
+"tm_jogador": "213941",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Abderrazak Hamdallah",
+"tm_jogador": "235052",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+4,
+2
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2018-01-20",
+"m": "Umm Salal SC",
+"v": "Al-Gharafa SC",
+"gm": 2,
+"gv": 4,
+"tm_id": "2988861",
+"lances": [
+{
+"lado": "away",
+"jogador": "Ahmed Alaaeldin",
+"tm_jogador": "187987",
+"minuto": 32,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Othman Al-Yahri",
+"tm_jogador": "254900",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Wesley Sneijder",
+"tm_jogador": "4673",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Yannick Sagbo",
+"tm_jogador": "60591",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Ibrahima N'Diaye",
+"tm_jogador": "107331",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Amro Surag",
+"tm_jogador": "560128",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Goal",
+"placar": [
+2,
+4
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2018-01-25",
+"m": "Al-Gharafa SC",
+"v": "Al-Sadd SC",
+"gm": 0,
+"gv": 4,
+"tm_id": "2988862",
+"lances": [
+{
+"lado": "away",
+"jogador": "Jugurtha Hamroun",
+"tm_jogador": "81563",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Jugurtha Hamroun",
+"tm_jogador": "81563",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Tamer Jamal",
+"tm_jogador": "222568",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Hassan Al-Haydos",
+"tm_jogador": "86286",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Hassan Al-Haydos",
+"tm_jogador": "86286",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+4
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2018-01-26",
+"m": "Al-Sailiya SC",
+"v": "Al-Markhiya SC",
+"gm": 4,
+"gv": 1,
+"tm_id": "2988863",
+"lances": [
+{
+"lado": "home",
+"jogador": "George Kwasi",
+"tm_jogador": "147786",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Valentin Lazăr",
+"tm_jogador": "200621",
+"minuto": 37,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Al-Hadj Moustafa",
+"tm_jogador": "222583",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Mohamed Salah Al-Neel",
+"tm_jogador": "185513",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Wagner",
+"tm_jogador": "38914",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Wagner",
+"tm_jogador": "38914",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2018-01-26",
+"m": "Qatar SC",
+"v": "Al-Arabi SC",
+"gm": 1,
+"gv": 1,
+"tm_id": "2988864",
+"lances": [
+{
+"lado": "away",
+"jogador": "Abdulrahman Waleed Mansour",
+"tm_jogador": "467221",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Osama Omari",
+"tm_jogador": "394558",
+"minuto": 46,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2018-01-27",
+"m": "Umm Salal SC",
+"v": "Al-Ahli SC",
+"gm": 1,
+"gv": 1,
+"tm_id": "2988865",
+"lances": [
+{
+"lado": "home",
+"jogador": "Yannick Sagbo",
+"tm_jogador": "60591",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Ismail Dahqani",
+"tm_jogador": "251244",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Meshaal Abdullah",
+"tm_jogador": "93471",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Yassine Chikhaoui",
+"tm_jogador": "39989",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Fadl Omar",
+"tm_jogador": "113927",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 14,
+"data": "2018-01-27",
+"m": "Al-Khor SC",
+"v": "Al-Kharaitiyat SC",
+"gm": 2,
+"gv": 0,
+"tm_id": "2988866",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ariel Ngueukam",
+"tm_jogador": "224398",
+"minuto": 11,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Madson",
+"tm_jogador": "74119",
+"minuto": 14,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2018-01-27",
+"m": "Al-Duhail SC",
+"v": "Al-Rayyan SC",
+"gm": 3,
+"gv": 3,
+"tm_id": "2988867",
+"lances": [
+{
+"lado": "home",
+"jogador": "Karim Boudiaf",
+"tm_jogador": "222385",
+"minuto": 3,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Dame Traoré",
+"tm_jogador": "51227",
+"minuto": 15,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Sebastián Soria",
+"tm_jogador": "64868",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Abderrazak Hamdallah",
+"tm_jogador": "235052",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Abderrazak Hamdallah",
+"tm_jogador": "235052",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Tae-hee Nam",
+"tm_jogador": "118451",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+3
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2018-02-01",
+"m": "Al-Kharaitiyat SC",
+"v": "Al-Sailiya SC",
+"gm": 2,
+"gv": 2,
+"tm_id": "2988868",
+"lances": [
+{
+"lado": "away",
+"jogador": "Wagner",
+"tm_jogador": "38914",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Rachid Tiberkanine",
+"tm_jogador": "31641",
+"minuto": 45,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Majdi Siddiq",
+"tm_jogador": "64858",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Rachid Tiberkanine",
+"tm_jogador": "31641",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2018-02-02",
+"m": "Al-Ahli SC",
+"v": "Al-Duhail SC",
+"gm": 0,
+"gv": 4,
+"tm_id": "2988869",
+"lances": [
+{
+"lado": "away",
+"jogador": "Youssef Msakni",
+"tm_jogador": "69110",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Youssef Msakni",
+"tm_jogador": "69110",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Youssef El Arabi",
+"tm_jogador": "96533",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Youssef Msakni",
+"tm_jogador": "69110",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+4
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2018-02-02",
+"m": "Al-Markhiya SC",
+"v": "Al-Rayyan SC",
+"gm": 1,
+"gv": 3,
+"tm_id": "2988870",
+"lances": [
+{
+"lado": "away",
+"jogador": "Sebastián Soria",
+"tm_jogador": "64868",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Mohamed Salah Al-Neel",
+"tm_jogador": "185513",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Abderrazak Hamdallah",
+"tm_jogador": "235052",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Rodrigo Tabata",
+"tm_jogador": "52911",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2018-02-02",
+"m": "Al-Arabi SC",
+"v": "Umm Salal SC",
+"gm": 0,
+"gv": 0,
+"tm_id": "2988871",
+"lances": [
+{
+"lado": "home",
+"jogador": "Mudir Abdurabu",
+"tm_jogador": "211364",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 15,
+"data": "2018-02-03",
+"m": "Al-Khor SC",
+"v": "Al-Gharafa SC",
+"gm": 1,
+"gv": 2,
+"tm_id": "2988872",
+"lances": [
+{
+"lado": "away",
+"jogador": "Wesley Sneijder",
+"tm_jogador": "4673",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Muayed Hassan",
+"tm_jogador": "147986",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Madson",
+"tm_jogador": "74119",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2018-02-03",
+"m": "Qatar SC",
+"v": "Al-Sadd SC",
+"gm": 1,
+"gv": 3,
+"tm_id": "2988873",
+"lances": [
+{
+"lado": "home",
+"jogador": "Omar Al-Emadi",
+"tm_jogador": "413180",
+"minuto": 3,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Xavi",
+"tm_jogador": "7607",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Hassan Ahmad",
+"tm_jogador": "417683",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Hamid Ismaeil",
+"tm_jogador": "90169",
+"minuto": 45,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Hamid Ismaeil",
+"tm_jogador": "90169",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+}
+]
+},
+{
+"rodada": 16,
+"data": "2018-02-08",
+"m": "Al-Gharafa SC",
+"v": "Al-Duhail SC",
+"gm": 1,
+"gv": 5,
+"tm_id": "2988874",
+"lances": [
+{
+"lado": "away",
+"jogador": "Youssef Msakni",
+"tm_jogador": "69110",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Youssef El Arabi",
+"tm_jogador": "96533",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Ahmed Alaaeldin",
+"tm_jogador": "187987",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Fahad Al-Shammari",
+"tm_jogador": "185340",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Youssef Msakni",
+"tm_jogador": "69110",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Almoez Ali",
+"tm_jogador": "345095",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+4
+]
+},
+{
+"lado": "away",
+"jogador": "Almoez Ali",
+"tm_jogador": "345095",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+5
+]
+}
+]
+},
+{
+"rodada": 16,
+"data": "2018-02-08",
+"m": "Al-Rayyan SC",
+"v": "Al-Sadd SC",
+"gm": 0,
+"gv": 2,
+"tm_id": "2988875",
+"lances": [
+{
+"lado": "away",
+"jogador": "Jugurtha Hamroun",
+"tm_jogador": "81563",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Baghdad Bounedjah",
+"tm_jogador": "209992",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 16,
+"data": "2018-02-09",
+"m": "Al-Sailiya SC",
+"v": "Qatar SC",
+"gm": 0,
+"gv": 2,
+"tm_id": "2988876",
+"lances": [
+{
+"lado": "away",
+"jogador": "Osama Omari",
+"tm_jogador": "394558",
+"minuto": 29,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Majdi Siddiq",
+"tm_jogador": "64858",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Osama Omari",
+"tm_jogador": "394558",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 16,
+"data": "2018-02-09",
+"m": "Al-Khor SC",
+"v": "Umm Salal SC",
+"gm": 1,
+"gv": 2,
+"tm_id": "2988877",
+"lances": [
+{
+"lado": "home",
+"jogador": "Soroush Rafiei",
+"tm_jogador": "232194",
+"minuto": 14,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Oussama Darragi",
+"tm_jogador": "89687",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Adil Rhaili",
+"tm_jogador": "262953",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Mahir Yousef",
+"tm_jogador": "257056",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 16,
+"data": "2018-02-10",
+"m": "Al-Kharaitiyat SC",
+"v": "Al-Markhiya SC",
+"gm": 3,
+"gv": 2,
+"tm_id": "2988878",
+"lances": [
+{
+"lado": "away",
+"jogador": "Rebin Sulaka",
+"tm_jogador": "217073",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Mohamed Salah Al-Neel",
+"tm_jogador": "185513",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Sanzhar Tursunov",
+"tm_jogador": "106632",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Anouar Diba",
+"tm_jogador": "4450",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Aurelien Josue Mohy",
+"tm_jogador": "462953",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Anouar Diba",
+"tm_jogador": "4450",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+}
+]
+},
+{
+"rodada": 16,
+"data": "2018-02-10",
+"m": "Al-Arabi SC",
+"v": "Al-Ahli SC",
+"gm": 0,
+"gv": 4,
+"tm_id": "2988879",
+"lances": [
+{
+"lado": "away",
+"jogador": "Hamza Younes",
+"tm_jogador": "111995",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Simão",
+"tm_jogador": "58281",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Saad Natiq",
+"tm_jogador": "274615",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Own goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Meshaal Abdullah",
+"tm_jogador": "93471",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+0,
+4
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2018-02-15",
+"m": "Al-Duhail SC",
+"v": "Umm Salal SC",
+"gm": 5,
+"gv": 0,
+"tm_id": "2988880",
+"lances": [
+{
+"lado": "home",
+"jogador": "Luiz Ceara",
+"tm_jogador": "222388",
+"minuto": 5,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Tae-hee Nam",
+"tm_jogador": "118451",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Youssef Msakni",
+"tm_jogador": "69110",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Tae-hee Nam",
+"tm_jogador": "118451",
+"minuto": 15,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Youssef Msakni",
+"tm_jogador": "69110",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+5,
+0
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2018-02-16",
+"m": "Al-Rayyan SC",
+"v": "Al-Sailiya SC",
+"gm": 2,
+"gv": 2,
+"tm_id": "2988881",
+"lances": [
+{
+"lado": "away",
+"jogador": "Dragoș Grigore",
+"tm_jogador": "95182",
+"minuto": 5,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Sebastián Soria",
+"tm_jogador": "64868",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Abderrazak Hamdallah",
+"tm_jogador": "235052",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Muhammad Moslem",
+"tm_jogador": "413122",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2018-02-16",
+"m": "Al-Gharafa SC",
+"v": "Al-Kharaitiyat SC",
+"gm": 2,
+"gv": 0,
+"tm_id": "2988882",
+"lances": [
+{
+"lado": "home",
+"jogador": "Othman Al-Yahri",
+"tm_jogador": "254900",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Mehdi Taremi",
+"tm_jogador": "307058",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2018-02-16",
+"m": "Al-Ahli SC",
+"v": "Qatar SC",
+"gm": 0,
+"gv": 1,
+"tm_id": "2988883",
+"lances": [
+{
+"lado": "home",
+"jogador": "Meshal Mubarak Budawood",
+"tm_jogador": "86794",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Osama Omari",
+"tm_jogador": "394558",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2018-02-17",
+"m": "Al-Markhiya SC",
+"v": "Al-Khor SC",
+"gm": 1,
+"gv": 1,
+"tm_id": "2988884",
+"lances": [
+{
+"lado": "home",
+"jogador": "Mohamed Salah Al-Neel",
+"tm_jogador": "185513",
+"minuto": 5,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Tilal Ali Ali",
+"tm_jogador": "644619",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2018-02-17",
+"m": "Al-Sadd SC",
+"v": "Al-Arabi SC",
+"gm": 5,
+"gv": 1,
+"tm_id": "2988885",
+"lances": [
+{
+"lado": "home",
+"jogador": "Hassan Al-Haydos",
+"tm_jogador": "86286",
+"minuto": 7,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Hassan Al-Haydos",
+"tm_jogador": "86286",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Diego Jardel",
+"tm_jogador": "269441",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Abdelkarim Hassan",
+"tm_jogador": "171412",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Baghdad Bounedjah",
+"tm_jogador": "209992",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Hassan Al-Haydos",
+"tm_jogador": "86286",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+5,
+1
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2018-02-23",
+"m": "Al-Arabi SC",
+"v": "Al-Kharaitiyat SC",
+"gm": 2,
+"gv": 1,
+"tm_id": "2988886",
+"lances": [
+{
+"lado": "home",
+"jogador": "Khalfan Ibrahim",
+"tm_jogador": "64859",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Mohammed Salem Al-Mal",
+"tm_jogador": "222653",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Mahmoud Saad",
+"tm_jogador": "213941",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2018-02-23",
+"m": "Umm Salal SC",
+"v": "Al-Sailiya SC",
+"gm": 1,
+"gv": 0,
+"tm_id": "2988887",
+"lances": [
+{
+"lado": "home",
+"jogador": "Yannick Sagbo",
+"tm_jogador": "60591",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2018-02-24",
+"m": "Al-Duhail SC",
+"v": "Al-Khor SC",
+"gm": 4,
+"gv": 0,
+"tm_id": "2988888",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ismail Mohamad",
+"tm_jogador": "223908",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Youssef El Arabi",
+"tm_jogador": "96533",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Youssef Msakni",
+"tm_jogador": "69110",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Murad Naji",
+"tm_jogador": "185524",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Luciano Castán",
+"tm_jogador": "140541",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 18,
+"data": "2018-02-24",
+"m": "Al-Markhiya SC",
+"v": "Al-Gharafa SC",
+"gm": 3,
+"gv": 2,
+"tm_id": "2988889",
+"lances": [
+{
+"lado": "away",
+"jogador": "Wesley Sneijder",
+"tm_jogador": "4673",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Wesley Sneijder",
+"tm_jogador": "4673",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Abdulqadir Ilyas",
+"tm_jogador": "222557",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Eric",
+"tm_jogador": "81509",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Eric",
+"tm_jogador": "81509",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2018-02-25",
+"m": "Al-Sadd SC",
+"v": "Al-Ahli SC",
+"gm": 5,
+"gv": 0,
+"tm_id": "2988890",
+"lances": [
+{
+"lado": "home",
+"jogador": "Baghdad Bounedjah",
+"tm_jogador": "209992",
+"minuto": 5,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Baghdad Bounedjah",
+"tm_jogador": "209992",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Baghdad Bounedjah",
+"tm_jogador": "209992",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Baghdad Bounedjah",
+"tm_jogador": "209992",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Jugurtha Hamroun",
+"tm_jogador": "81563",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+5,
+0
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2018-02-25",
+"m": "Qatar SC",
+"v": "Al-Rayyan SC",
+"gm": 0,
+"gv": 4,
+"tm_id": "2988891",
+"lances": [
+{
+"lado": "away",
+"jogador": "Abderrazak Hamdallah",
+"tm_jogador": "235052",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Abderrazak Hamdallah",
+"tm_jogador": "235052",
+"minuto": 37,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Mohsine Moutaouali",
+"tm_jogador": "77385",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Rodrigo Tabata",
+"tm_jogador": "52911",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+4
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2018-03-01",
+"m": "Al-Duhail SC",
+"v": "Al-Sadd SC",
+"gm": 4,
+"gv": 3,
+"tm_id": "2988892",
+"lances": [
+{
+"lado": "away",
+"jogador": "Jugurtha Hamroun",
+"tm_jogador": "81563",
+"minuto": 11,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Ismail Mohamad",
+"tm_jogador": "223908",
+"minuto": 37,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Youssef Msakni",
+"tm_jogador": "69110",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Baghdad Bounedjah",
+"tm_jogador": "209992",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Baghdad Bounedjah",
+"tm_jogador": "209992",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Youssef Msakni",
+"tm_jogador": "69110",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Hamid Ismaeil",
+"tm_jogador": "90169",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Youssef El Arabi",
+"tm_jogador": "96533",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Goal",
+"placar": [
+4,
+3
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2018-03-01",
+"m": "Al-Gharafa SC",
+"v": "Al-Rayyan SC",
+"gm": 6,
+"gv": 1,
+"tm_id": "2988893",
+"lances": [
+{
+"lado": "home",
+"jogador": "Wesley Sneijder",
+"tm_jogador": "4673",
+"minuto": 15,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Abdulaziz Hatim",
+"tm_jogador": "113915",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Wesley Sneijder",
+"tm_jogador": "4673",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Abderrazak Hamdallah",
+"tm_jogador": "235052",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Diogo Amado",
+"tm_jogador": "72835",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Mehdi Taremi",
+"tm_jogador": "307058",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+5,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Muayed Hassan",
+"tm_jogador": "147986",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+6,
+1
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2018-03-02",
+"m": "Al-Ahli SC",
+"v": "Al-Kharaitiyat SC",
+"gm": 3,
+"gv": 2,
+"tm_id": "2988894",
+"lances": [
+{
+"lado": "home",
+"jogador": "Yassine Chikhaoui",
+"tm_jogador": "39989",
+"minuto": 2,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Rachid Tiberkanine",
+"tm_jogador": "31641",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Mohammed Muntari",
+"tm_jogador": "266935",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Rachid Tiberkanine",
+"tm_jogador": "31641",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Hamza Younes",
+"tm_jogador": "111995",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2018-03-02",
+"m": "Al-Sailiya SC",
+"v": "Al-Khor SC",
+"gm": 1,
+"gv": 2,
+"tm_id": "2988895",
+"lances": [
+{
+"lado": "home",
+"jogador": "Temurkhuzha Abdukholikov",
+"tm_jogador": "180182",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Madson",
+"tm_jogador": "74119",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Hilal Mohammed",
+"tm_jogador": "306321",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Abdelkarim Salem",
+"tm_jogador": "560117",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Mustafa Hafeth",
+"tm_jogador": "356577",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 19,
+"data": "2018-03-03",
+"m": "Qatar SC",
+"v": "Umm Salal SC",
+"gm": 2,
+"gv": 2,
+"tm_id": "2988896",
+"lances": [
+{
+"lado": "away",
+"jogador": "Yannick Sagbo",
+"tm_jogador": "60591",
+"minuto": 3,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Oussama Darragi",
+"tm_jogador": "89687",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Osama Omari",
+"tm_jogador": "394558",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Bruno Gallo",
+"tm_jogador": "72939",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2018-03-03",
+"m": "Al-Arabi SC",
+"v": "Al-Markhiya SC",
+"gm": 3,
+"gv": 1,
+"tm_id": "2988897",
+"lances": [
+{
+"lado": "home",
+"jogador": "Diego Jardel",
+"tm_jogador": "269441",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Kwame Karikari",
+"tm_jogador": "187622",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Léo Mineiro",
+"tm_jogador": "152542",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Kwame Karikari",
+"tm_jogador": "187622",
+"minuto": 90,
+"acrescimo": 5,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2018-03-09",
+"m": "Al-Sailiya SC",
+"v": "Al-Gharafa SC",
+"gm": 0,
+"gv": 3,
+"tm_id": "2988898",
+"lances": [
+{
+"lado": "away",
+"jogador": "Wesley Sneijder",
+"tm_jogador": "4673",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Mehdi Taremi",
+"tm_jogador": "307058",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Wesley Sneijder",
+"tm_jogador": "4673",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2018-03-09",
+"m": "Umm Salal SC",
+"v": "Al-Sadd SC",
+"gm": 2,
+"gv": 1,
+"tm_id": "2988899",
+"lances": [
+{
+"lado": "away",
+"jogador": "Hassan Ahmad",
+"tm_jogador": "417683",
+"minuto": 11,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Boualem Khoukhi",
+"tm_jogador": "222669",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Oussama Darragi",
+"tm_jogador": "89687",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Ismail Dahqani",
+"tm_jogador": "251244",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 20,
+"data": "2018-03-09",
+"m": "Al-Rayyan SC",
+"v": "Al-Arabi SC",
+"gm": 1,
+"gv": 3,
+"tm_id": "2988900",
+"lances": [
+{
+"lado": "away",
+"jogador": "Kwame Karikari",
+"tm_jogador": "187622",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Diego Jardel",
+"tm_jogador": "269441",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Abderrazak Hamdallah",
+"tm_jogador": "235052",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Diego Jardel",
+"tm_jogador": "269441",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2018-03-09",
+"m": "Al-Kharaitiyat SC",
+"v": "Al-Duhail SC",
+"gm": 0,
+"gv": 5,
+"tm_id": "2988901",
+"lances": [
+{
+"lado": "away",
+"jogador": "Mohammed Musa",
+"tm_jogador": "107330",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Ismail Mohamad",
+"tm_jogador": "223908",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Youssef El Arabi",
+"tm_jogador": "96533",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Youssef Msakni",
+"tm_jogador": "69110",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+4
+]
+},
+{
+"lado": "away",
+"jogador": "Youssef Msakni",
+"tm_jogador": "69110",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+5
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2018-03-10",
+"m": "Al-Khor SC",
+"v": "Qatar SC",
+"gm": 0,
+"gv": 2,
+"tm_id": "2988902",
+"lances": [
+{
+"lado": "away",
+"jogador": "Bruno Gallo",
+"tm_jogador": "72939",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Osama Omari",
+"tm_jogador": "394558",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2018-03-10",
+"m": "Al-Ahli SC",
+"v": "Al-Markhiya SC",
+"gm": 0,
+"gv": 2,
+"tm_id": "2988903",
+"lances": [
+{
+"lado": "away",
+"jogador": "Léo Mineiro",
+"tm_jogador": "152542",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Yazan Naim",
+"tm_jogador": "376233",
+"minuto": 90,
+"acrescimo": 5,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Mohamed Salah Al-Neel",
+"tm_jogador": "185513",
+"minuto": 90,
+"acrescimo": 9,
+"tipo": "Penalty goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 21,
+"data": "2018-03-17",
+"m": "Al-Arabi SC",
+"v": "Al-Gharafa SC",
+"gm": 3,
+"gv": 1,
+"tm_id": "3037165",
+"lances": [
+{
+"lado": "away",
+"jogador": "Rubert Quijada",
+"tm_jogador": "213628",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Qasem Burhan",
+"tm_jogador": "90174",
+"minuto": 45,
+"acrescimo": 5,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Diego Jardel",
+"tm_jogador": "269441",
+"minuto": 45,
+"acrescimo": 10,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Kwame Karikari",
+"tm_jogador": "187622",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Kwame Karikari",
+"tm_jogador": "187622",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 21,
+"data": "2018-03-17",
+"m": "Al-Rayyan SC",
+"v": "Umm Salal SC",
+"gm": 2,
+"gv": 2,
+"tm_id": "3037166",
+"lances": [
+{
+"lado": "home",
+"jogador": "Rodrigo Tabata",
+"tm_jogador": "52911",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Mahmoud Al-Mawas",
+"tm_jogador": "380348",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Oussama Darragi",
+"tm_jogador": "89687",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Abderrazak Hamdallah",
+"tm_jogador": "235052",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 21,
+"data": "2018-03-17",
+"m": "Al-Kharaitiyat SC",
+"v": "Qatar SC",
+"gm": 3,
+"gv": 2,
+"tm_id": "3037167",
+"lances": [
+{
+"lado": "away",
+"jogador": "Ali Awad",
+"tm_jogador": "351983",
+"minuto": 0,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Osama Omari",
+"tm_jogador": "394558",
+"minuto": 0,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Anouar Diba",
+"tm_jogador": "4450",
+"minuto": 0,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Rachid Tiberkanine",
+"tm_jogador": "31641",
+"minuto": 0,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Naser Nabeel",
+"tm_jogador": "113926",
+"minuto": 0,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+}
+]
+},
+{
+"rodada": 21,
+"data": "2018-03-17",
+"m": "Al-Sadd SC",
+"v": "Al-Khor SC",
+"gm": 0,
+"gv": 1,
+"tm_id": "3037168",
+"lances": [
+{
+"lado": "away",
+"jogador": "Salem Khalifa",
+"tm_jogador": "306039",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Pedro Miguel",
+"tm_jogador": "228727",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 21,
+"data": "2018-03-17",
+"m": "Al-Markhiya SC",
+"v": "Al-Duhail SC",
+"gm": 2,
+"gv": 4,
+"tm_id": "3037169",
+"lances": [
+{
+"lado": "away",
+"jogador": "Youssef Msakni",
+"tm_jogador": "69110",
+"minuto": 0,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Youssef Msakni",
+"tm_jogador": "69110",
+"minuto": 0,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Youssef El Arabi",
+"tm_jogador": "96533",
+"minuto": 0,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Youssef El Arabi",
+"tm_jogador": "96533",
+"minuto": 0,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+4
+]
+},
+{
+"lado": "home",
+"jogador": "Eric",
+"tm_jogador": "81509",
+"minuto": 0,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+4
+]
+},
+{
+"lado": "home",
+"jogador": "Mohamed Salah Al-Neel",
+"tm_jogador": "185513",
+"minuto": 0,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+4
+]
+}
+]
+},
+{
+"rodada": 21,
+"data": "2018-03-17",
+"m": "Al-Ahli SC",
+"v": "Al-Sailiya SC",
+"gm": 0,
+"gv": 3,
+"tm_id": "3037170",
+"lances": [
+{
+"lado": "away",
+"jogador": "Wagner",
+"tm_jogador": "38914",
+"minuto": 0,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Temurkhuzha Abdukholikov",
+"tm_jogador": "180182",
+"minuto": 0,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Temurkhuzha Abdukholikov",
+"tm_jogador": "180182",
+"minuto": 0,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+3
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2018-04-07",
+"m": "Al-Sadd SC",
+"v": "Al-Kharaitiyat SC",
+"gm": 9,
+"gv": 1,
+"tm_id": "3037171",
+"lances": [
+{
+"lado": "home",
+"jogador": "Baghdad Bounedjah",
+"tm_jogador": "209992",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Ali Asad",
+"tm_jogador": "150884",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Akram Afif",
+"tm_jogador": "336646",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Baghdad Bounedjah",
+"tm_jogador": "209992",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Akram Afif",
+"tm_jogador": "336646",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+5,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Akram Afif",
+"tm_jogador": "336646",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+6,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Ali Asad",
+"tm_jogador": "150884",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+7,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Hassan Al-Haydos",
+"tm_jogador": "86286",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+8,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Meshaal Al-Shammari",
+"tm_jogador": "356680",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+8,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Jugurtha Hamroun",
+"tm_jogador": "81563",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+9,
+1
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2018-04-07",
+"m": "Al-Duhail SC",
+"v": "Al-Sailiya SC",
+"gm": 5,
+"gv": 2,
+"tm_id": "3037172",
+"lances": [
+{
+"lado": "home",
+"jogador": "Almoez Ali",
+"tm_jogador": "345095",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Ismail Mohamad",
+"tm_jogador": "223908",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Ismail Mohamad",
+"tm_jogador": "223908",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Tae-hee Nam",
+"tm_jogador": "118451",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Valentin Lazăr",
+"tm_jogador": "200621",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Tae-hee Nam",
+"tm_jogador": "118451",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+5,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Valentin Lazăr",
+"tm_jogador": "200621",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+5,
+2
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2018-04-08",
+"m": "Al-Rayyan SC",
+"v": "Al-Ahli SC",
+"gm": 4,
+"gv": 1,
+"tm_id": "3037173",
+"lances": [
+{
+"lado": "home",
+"jogador": "Rodrigo Tabata",
+"tm_jogador": "52911",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Gonzalo Viera",
+"tm_jogador": "158987",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Rodrigo Tabata",
+"tm_jogador": "52911",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "John Benson",
+"tm_jogador": "128475",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Sebastián Soria",
+"tm_jogador": "64868",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Penalty goal",
+"placar": [
+4,
+1
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2018-04-08",
+"m": "Al-Khor SC",
+"v": "Al-Arabi SC",
+"gm": 2,
+"gv": 1,
+"tm_id": "3037174",
+"lances": [
+{
+"lado": "away",
+"jogador": "Saad Natiq",
+"tm_jogador": "274615",
+"minuto": 0,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Ariel Ngueukam",
+"tm_jogador": "224398",
+"minuto": 0,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Ariel Ngueukam",
+"tm_jogador": "224398",
+"minuto": 0,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2018-04-08",
+"m": "Umm Salal SC",
+"v": "Al-Markhiya SC",
+"gm": 1,
+"gv": 1,
+"tm_id": "3037175",
+"lances": [
+{
+"lado": "home",
+"jogador": "Mahmoud Al-Mawas",
+"tm_jogador": "380348",
+"minuto": 2,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Bilal Mohammed Rajab",
+"tm_jogador": "64854",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Rebin Sulaka",
+"tm_jogador": "217073",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 22,
+"data": "2018-04-08",
+"m": "Al-Gharafa SC",
+"v": "Qatar SC",
+"gm": 3,
+"gv": 0,
+"tm_id": "3037176",
+"lances": [
+{
+"lado": "home",
+"jogador": "Wesley Sneijder",
+"tm_jogador": "4673",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Mehdi Taremi",
+"tm_jogador": "307058",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Mehdi Taremi",
+"tm_jogador": "307058",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+}
+]

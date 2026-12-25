@@ -1,0 +1,259 @@
+{
+"campeao": "Al Duhail",
+"tabela": [
+{
+"pos": 1,
+"clube": "Al Duhail",
+"jogos": 22,
+"v": 12,
+"d": 3,
+"e": 7,
+"gp": 36,
+"gc": 16,
+"pontos": 43
+},
+{
+"pos": 2,
+"clube": "El Jaish",
+"jogos": 22,
+"v": 12,
+"d": 5,
+"e": 5,
+"gp": 47,
+"gc": 24,
+"pontos": 41
+},
+{
+"pos": 3,
+"clube": "Al Rayyan",
+"jogos": 22,
+"v": 10,
+"d": 3,
+"e": 9,
+"gp": 49,
+"gc": 26,
+"pontos": 39
+},
+{
+"pos": 4,
+"clube": "Al Sadd",
+"jogos": 22,
+"v": 10,
+"d": 6,
+"e": 6,
+"gp": 35,
+"gc": 24,
+"pontos": 36
+},
+{
+"pos": 5,
+"clube": "Al Khor",
+"jogos": 22,
+"v": 9,
+"d": 8,
+"e": 5,
+"gp": 30,
+"gc": 29,
+"pontos": 32
+},
+{
+"pos": 6,
+"clube": "Al Gharafa",
+"jogos": 22,
+"v": 8,
+"d": 7,
+"e": 7,
+"gp": 26,
+"gc": 27,
+"pontos": 31
+},
+{
+"pos": 7,
+"clube": "Al Wakrah",
+"jogos": 22,
+"v": 8,
+"d": 10,
+"e": 4,
+"gp": 30,
+"gc": 37,
+"pontos": 28
+},
+{
+"pos": 8,
+"clube": "Al Kharaitiyat",
+"jogos": 22,
+"v": 5,
+"d": 7,
+"e": 10,
+"gp": 24,
+"gc": 35,
+"pontos": 25
+},
+{
+"pos": 9,
+"clube": "Al Arabi",
+"jogos": 22,
+"v": 4,
+"d": 6,
+"e": 12,
+"gp": 19,
+"gc": 28,
+"pontos": 24
+},
+{
+"pos": 10,
+"clube": "Qatar SC",
+"jogos": 22,
+"v": 6,
+"d": 10,
+"e": 6,
+"gp": 32,
+"gc": 46,
+"pontos": 24
+},
+{
+"pos": 11,
+"clube": "Umm Salal",
+"jogos": 22,
+"v": 4,
+"d": 10,
+"e": 8,
+"gp": 20,
+"gc": 32,
+"pontos": 20
+},
+{
+"pos": 12,
+"clube": "Al Ahli",
+"jogos": 22,
+"v": 3,
+"d": 16,
+"e": 3,
+"gp": 24,
+"gc": 48,
+"pontos": 12
+}
+],
+"artilheiros": [
+{
+"pos": 1,
+"jogador": "Adriano Ferreiramartins",
+"clube": "El Jaish",
+"gols": 19
+},
+{
+"pos": 2,
+"jogador": "Tabata",
+"clube": "Al Rayyan",
+"gols": 17
+},
+{
+"pos": 3,
+"jogador": "Afonso Alves Junior",
+"clube": "Al Rayyan",
+"gols": 15
+},
+{
+"pos": 4,
+"jogador": "Alain Dioko",
+"clube": "Al Ahli",
+"gols": 13
+},
+{
+"pos": 5,
+"jogador": "Dejano Moumuli Peili",
+"clube": "Al Duhail",
+"gols": 12
+},
+{
+"pos": 6,
+"jogador": "Evraldo De Pereira (Cabore)",
+"clube": "Umm Salal",
+"gols": 10
+},
+{
+"pos": 7,
+"jogador": "Wagner Renan Ribeiro",
+"clube": "El Jaish",
+"gols": 10
+},
+{
+"pos": 8,
+"jogador": "Said Boutahar",
+"clube": "Al Wakrah",
+"gols": 9
+},
+{
+"pos": 9,
+"jogador": "Yahia Kebe",
+"clube": "Al Kharaitiyat",
+"gols": 9
+},
+{
+"pos": 10,
+"jogador": "Sebastian Soria",
+"clube": "Qatar SC",
+"gols": 9
+},
+{
+"pos": 11,
+"jogador": "Younus Mahmoud Khalaf",
+"clube": "Al Wakrah",
+"gols": 8
+},
+{
+"pos": 12,
+"jogador": "Farhad Majidi",
+"clube": "Al Gharafa",
+"gols": 7
+},
+{
+"pos": 13,
+"jogador": "Julio Cesar Donacimento",
+"clube": "Al Khor",
+"gols": 7
+},
+{
+"pos": 14,
+"jogador": "Khoukhi Boualem",
+"clube": "Al Arabi",
+"gols": 7
+},
+{
+"pos": 15,
+"jogador": "Khalfan Ibrahim Al-Khalfan",
+"clube": "Al Sadd",
+"gols": 7
+},
+{
+"pos": 16,
+"jogador": "Abdulqadir Ilyas",
+"clube": "El Jaish",
+"gols": 6
+},
+{
+"pos": 17,
+"jogador": "Jaycee Jhon Okunwanne",
+"clube": "Al Kharaitiyat",
+"gols": 6
+},
+{
+"pos": 18,
+"jogador": "Magid Mohamed Hassan",
+"clube": "Al Sadd",
+"gols": 6
+},
+{
+"pos": 19,
+"jogador": "Alaa A Al-Azzawi",
+"clube": "Qatar SC",
+"gols": 5
+},
+{
+"pos": 20,
+"jogador": "Yusef Ahmed Ali",
+"clube": "Al Sadd",
+"gols": 5
+}
+]
+}

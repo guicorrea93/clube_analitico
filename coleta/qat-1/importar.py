@@ -7,6 +7,9 @@
 - Jogos: da RSSSF até 2007/08 (1996/97 em parte, 1998/99 em diante completos) e do ogol de 2008/09 em diante (a RSSSF
   completa os jogos que faltam no ogol, vale no "awd" e confere os placares). Jogos de desempate da RSSSF: o do título
   de 1979/80 e o do rebaixamento de 2010/11 (fases próprias); a repescagem contra a 2ª divisão fica de fora.
+- Pendência de fonte de 25/12/2026: em 2010/11 a data e a hora do site da liga (qsl.qa; o ogol dá a data da rodada;
+  datas_qsl); em 2011/12 o transfermarkt e o qsl.qa como 2ª fonte (um mando e uma data em JOGO_CORRIGE); autores dos
+  gols do transfermarkt de 2011/12 em diante (autores_tm); artilheiros publicados pela RSSSF e pelo qsl.qa (artilheiro).
 - Classificação: a tabela final da RSSSF, com o campeão e o vice em cima e a ordem do desempate do rebaixamento.
 - Conferência: a tabela calculada dos jogos contra a da RSSSF; RSSSF x ogol nos placares.
 
@@ -27,7 +30,7 @@ sys.path.insert(0, str(AQUI))
 import fontes as F  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_qat import CLUBES, clube  # noqa: E402
-from explicacoes import AWD, JOGO_CORRIGE, TABELA_RSSSF  # noqa: E402
+from explicacoes import ARTILHEIRO_DIFERENTE, ARTILHEIRO_PUBLICADO, AWD, DATA_QSL, JOGO_CORRIGE, TABELA_RSSSF  # noqa: E402
 
 RAIZ = AQUI.parent.parent
 DADOS = RAIZ / "data" / "coleta" / "qat-1"
@@ -172,6 +175,8 @@ def edicao(of: dict) -> dict:
                         r["obs"].append(f"{j['mandante']} x {j['visitante']}: placar da RSSSF (o ogol dá {antes[0]}-{antes[1]})")
                     else:
                         j["gm"], j["gv"] = antes
+    if fim in DATA_QSL and r["fonte_jogos"] == "ogol":   # 2010/11: data e hora do site da liga (pendência de 25/12/2026)
+        datas_qsl(fim, liga, r)
     # data da RSSSF nos jogos do ogol quando difere de 1 dia (o ogol grava o dia seguinte nos jogos da noite; revisão
     # de 03/12/2026, IRN1-002 e UAE1-006) ou quando a do ogol cai fora da temporada; sem transfermarkt no Catar
     if r["fonte_jogos"] == "ogol":
@@ -218,6 +223,19 @@ def edicao(of: dict) -> dict:
             j["gols"], txt = autores(j)
             if txt and not j["gols"]:
                 j["gols_texto"] = txt
+    # autores do transfermarkt (2011/12 em diante): só quando os gols da rodada somam o placar do pacote, lado a lado
+    tmg = F.tm_gols(fim)
+    if tmg:
+        sem = [j for j in liga if j["fase"] == "Liga" and not j["gols"] and j["gm"] is not None]
+        idx_tm = casar(sem, tmg)
+        ok = 0
+        for j in sem:
+            t = idx_tm.get(id(j))
+            if t and not j.get("awd"):
+                j["gols"] = autores_tm(j, t)
+                ok += bool(j["gols"]) or (j["gm"] + j["gv"] == 0 and (t["gm"], t["gv"]) == (0, 0))
+        r["obs"].append(f"autores dos gols do transfermarkt (rodadas): {ok} dos {len(sem)} jogos casados com os gols "
+                        "somando o placar")
     # conferência da tabela (com os jogos todos)
     n_liga = sum(1 for j in liga if j["fase"] == "Liga")
     if tab0 and pv and esperados and n_liga >= esperados:
@@ -233,6 +251,115 @@ def edicao(of: dict) -> dict:
     r["fases"] = fases(liga, bool(tab or liga))
     r["formato"] = formato(fim, r)
     return r
+
+
+def autores_tm(j: dict, t: dict) -> list[dict]:
+    """Os gols do "Course of play" do transfermarkt (baixar_tm_gols.py): o lado de cada gol pelo placar depois dele
+    (também no gol contra, que fica com o clube que ganhou o gol, tipo "contra"); minuto "0'" = desconhecido. Vazio se o
+    placar do transfermarkt não é o do pacote ou se os gols não chegam a ele, um a um."""
+    if (t["gm"], t["gv"]) != (j["gm"], j["gv"]):
+        return []
+    gols, antes = [], (0, 0)
+    for l in t["lances"]:
+        if not l["placar"]:   # cartão, pênalti perdido
+            continue
+        p = tuple(l["placar"])
+        if p == (antes[0] + 1, antes[1]):
+            lado = 0
+        elif p == (antes[0], antes[1] + 1):
+            lado = 1
+        else:
+            return []
+        antes = p
+        tipo = l["tipo"].lower()
+        if not l["jogador"] or tipo not in ("goal", "penalty goal", "own goal"):
+            return []
+        gols.append({"clube": (j["mandante"], j["visitante"])[lado], "jogador": l["jogador"],
+                     "minuto": l["minuto"] or None, "acrescimo": l["acrescimo"] if l["minuto"] else None,
+                     "tipo": {"goal": "normal", "penalty goal": "penalti", "own goal": "contra"}[tipo], "fonte": "transfermarkt"})
+    return gols if antes == (j["gm"], j["gv"]) else []
+
+
+def datas_qsl(fim: int, liga: list[dict], r: dict) -> None:
+    """Data e hora do site da liga (qsl.qa) onde o ogol só dá a da rodada (DATA_QSL): até 3 dias da do ogol e sem o
+    qsl.qa pôr o mesmo clube em dois jogos a menos de 2 dias; senão fica a do ogol, com a do qsl.qa na observação."""
+    q = F.qsl_jogos(fim)
+    dia = date.fromisoformat
+    por_clube = defaultdict(list)
+    for x in q:
+        for c in (x["mandante"], x["visitante"]):
+            por_clube[c].append(x)
+    ruins = set()
+    for xs in por_clube.values():
+        xs = sorted(xs, key=lambda x: x["data"])
+        for a, b in zip(xs, xs[1:]):
+            if (dia(b["data"]) - dia(a["data"])).days < 2:
+                ruins |= {id(a), id(b)}
+    jogos = [j for j in liga if j["fase"] == "Liga"]
+    idx = casar(jogos, q)
+    trocadas, ficaram = 0, []
+    for j in jogos:
+        x = idx.get(id(j))
+        if not x or x["data"] == j["data"]:
+            continue
+        if (x["gm"], x["gv"]) != (j["gm"], j["gv"]):
+            j["obs"].append(f"o qsl.qa dá {x['gm']}-{x['gv']}")
+            continue
+        if abs((dia(x["data"]) - dia(j["data"])).days) <= 3 and id(x) not in ruins:
+            j["obs"].append(f"data e hora do qsl.qa (o ogol dá {j['data']}, a da rodada)")
+            j["data"], j["hora"] = x["data"], x["hora"]
+            trocadas += 1
+        else:
+            por = "o qsl.qa põe o mesmo clube em dois jogos no mesmo dia" if id(x) in ruins else "jogo adiado?"
+            j["obs"].append(f"o qsl.qa dá {x['data']} ({por}): fica a do ogol")
+            ficaram.append(f"{j['mandante']} x {j['visitante']} (ogol {j['data']}, qsl.qa {x['data']})")
+    r["obs"].append(f"{trocadas} datas do site da liga (qsl.qa) no lugar das do ogol; " + DATA_QSL[fim] +
+                    (f"; ficam as do ogol: {'; '.join(ficaram)}" if ficaram else ""))
+
+
+def artilheiro(r: dict) -> tuple[list[dict], str]:
+    """Os artilheiros da edição e a nota para a observação. De 2008/09 em diante, a lista oficial do qsl.qa (com o nome
+    do jogador como no transfermarkt quando o artilheiro do clube na soma dos gols com autor tem até 2 gols de diferença;
+    a soma diferente fica na nota). Antes: a soma dos gols com autor (ao menos 95% dos gols com autor; o publicado
+    diferente em ARTILHEIRO_DIFERENTE) ou, sem ela, o publicado pela RSSSF (ARTILHEIRO_PUBLICADO)."""
+    tp, fim = r["of"]["temporada"], r["fim"]
+    gols_ed = sum((j["gm"] or 0) + (j["gv"] or 0) for j in r["jogos"])
+    com = sum(len(j["gols"]) for j in r["jogos"])
+    soma = []
+    if gols_ed and com >= 0.95 * gols_ed:
+        por = defaultdict(Counter)
+        for j in r["jogos"]:
+            for g in j["gols"]:
+                if g["tipo"] != "contra":
+                    por[g["jogador"]][g["clube"]] += 1
+        soma = sorted(((p_, c.most_common(1)[0][0], sum(c.values())) for p_, c in por.items()), key=lambda x: -x[2])
+    nota = ARTILHEIRO_DIFERENTE.get(tp, "")
+    qsl = F.qsl_arquivo(fim)
+    if qsl and qsl["artilheiros"]:
+        topo = max(x["gols"] for x in qsl["artilheiros"])
+        linhas = []
+        for x in (x for x in qsl["artilheiros"] if x["gols"] == topo):
+            nome = x["jogador"]
+            do_clube = [s_ for s_ in soma if s_[1] == x["clube"]]
+            if do_clube and abs(do_clube[0][2] - topo) <= 2:
+                nome = do_clube[0][0]
+            linhas.append({"temporada": tp, "jogador": nome, "clube": x["clube"], "gols": topo,
+                           "fonte": f"qsl.qa (arquivo {fim - 1}/{fim}, lista oficial)" + (f"; nome do transfermarkt ({x['jogador']} no qsl.qa)" if nome != x["jogador"] else "")})
+        if soma:
+            topo_s = soma[0][2]
+            lider = [s_ for s_ in soma if s_[2] == topo_s]
+            if sorted((c, n) for _, c, n in lider) != sorted((l["clube"], l["gols"]) for l in linhas):
+                nota = "; ".join(x for x in (nota, "a soma dos gols com autor do transfermarkt (" + f"{com} de {gols_ed}" + ") dá "
+                                 + ", ".join(f"{p_} ({c}) com {n}" for p_, c, n in lider)) if x)
+        return linhas, (f"artilheiro: {nota}" if nota else "")
+    if soma:
+        topo_s = soma[0][2]
+        return [{"temporada": tp, "jogador": p_, "clube": c, "gols": n, "fonte": f"soma dos gols com autor ({com} de {gols_ed})"}
+                for p_, c, n in soma if n == topo_s], (f"artilheiro: {nota}" if nota else "")
+    if tp in ARTILHEIRO_PUBLICADO:
+        fonte, lista, conf = ARTILHEIRO_PUBLICADO[tp]
+        return [{"temporada": tp, "jogador": n_, "clube": c, "gols": g, "fonte": f"{fonte}; {conf}"} for n_, c, g in lista], ""
+    return [], ""
 
 
 def autores(j: dict) -> tuple[list[dict], str]:
@@ -350,6 +477,9 @@ def main() -> None:
     for r in res:
         of, fim, tp = r["of"], r["fim"], r["of"]["temporada"]
         obs = ([] if of["oficial"] else ["campeonato não oficial (RSSSF e Wikipédia; o primeiro oficial é o de 1972/73)"]) + r["obs"]
+        arts, nota_art = artilheiro(r)
+        if nota_art:
+            obs.append(nota_art)
         ed_l.append({"temporada": tp, "ano_inicio": fim - 1, "ano_fim": fim, "nome_oficial": f"{nome_oficial(fim)} {tp}",
                      "num_clubes": r["n"] or "", "pontos_vitoria": r["pv"] or "", "formato": r["formato"],
                      "campeao": of["campeao"] or "", "vice": r["vice"] or "",
@@ -392,18 +522,7 @@ def main() -> None:
             pu_l.append(dict(p, temporada=tp))
             usados.add(p["clube"])
             nomes_fonte[p["clube"]]["rsssf"].add((p["nome_fonte"], fim))
-        if gols_ed and autores_ed >= 0.95 * gols_ed:
-            por = defaultdict(Counter)
-            for j in jogos:
-                for g in j["gols"]:
-                    if g["tipo"] != "contra":
-                        por[g["jogador"]][g["clube"]] += 1
-            if por:
-                topo = max(sum(c.values()) for c in por.values())
-                for p_, c in por.items():
-                    if sum(c.values()) == topo:
-                        ar_l.append({"temporada": tp, "jogador": p_, "clube": c.most_common(1)[0][0], "gols": topo,
-                                     "fonte": f"soma dos gols com autor ({autores_ed} de {gols_ed})"})
+        ar_l += arts
         n_liga = sum(1 for j in jogos if j["fase"] == "Liga")
         conferida = bool(r["pub"]) and bool(r["esperados"]) and n_liga >= r["esperados"]
         co_l.append({"temporada": tp, "jogos": len(jogos), "jogos_esperados": (r["esperados"] or "") if n_liga else "",

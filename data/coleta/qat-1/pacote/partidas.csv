@@ -1292,102 +1292,102 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-0130,2009/10,Liga,,22,2010-04-03,,Al-Arabi de Doha,Al-Wakrah,3,2,,,,,,,ogol,ogol:1235878,,
 2010-0131,2009/10,Liga,,22,2010-04-04,,Al-Ahli de Doha,Al-Gharafa,0,0,,,,,,,ogol,ogol:1235879,,
 2010-0132,2009/10,Liga,,22,2010-04-04,,Al-Khor,Al-Sadd,0,2,,,,,,,ogol,ogol:1235880,,
-2011-0001,2010/11,Liga,,1,2010-09-15,,Al-Duhail,Al-Sailiya,4,0,,,,,,,ogol,ogol:1636203,,
-2011-0002,2010/11,Liga,,1,2010-09-15,,Al-Arabi de Doha,Umm Salal,2,2,,,,,,,ogol,ogol:1636204,,
-2011-0003,2010/11,Liga,,1,2010-09-15,,Al-Sadd,Al-Rayyan,1,0,,,,,,,ogol,ogol:1636205,,
-2011-0004,2010/11,Liga,,1,2010-09-15,,Al-Wakrah,Al-Khor,0,0,,,,,,,ogol,ogol:1636206,,
+2011-0001,2010/11,Liga,,1,2010-09-12,18:00,Al-Sadd,Al-Rayyan,1,0,,,,,,,ogol,ogol:1636205,,"data e hora do qsl.qa (o ogol dá 2010-09-15, a da rodada)"
+2011-0002,2010/11,Liga,,1,2010-09-13,18:00,Al-Duhail,Al-Sailiya,4,0,,,,,,,ogol,ogol:1636203,,"data e hora do qsl.qa (o ogol dá 2010-09-15, a da rodada)"
+2011-0003,2010/11,Liga,,1,2010-09-13,20:00,Al-Arabi de Doha,Umm Salal,2,2,,,,,,,ogol,ogol:1636204,,"data e hora do qsl.qa (o ogol dá 2010-09-15, a da rodada)"
+2011-0004,2010/11,Liga,,1,2010-09-14,20:00,Al-Wakrah,Al-Khor,0,0,,,,,,,ogol,ogol:1636206,,"data e hora do qsl.qa (o ogol dá 2010-09-15, a da rodada)"
 2011-0005,2010/11,Liga,,1,2010-09-15,,Al-Kharaitiyat,Qatar SC,2,3,,,,,,,ogol,ogol:1636207,,
-2011-0006,2010/11,Liga,,1,2010-09-15,,Al-Ahli de Doha,Al-Gharafa,1,7,,,,,,,ogol,ogol:1636208,,
-2011-0007,2010/11,Liga,,2,2010-09-20,,Al-Duhail,Al-Gharafa,0,2,,,,,,,ogol,ogol:1636209,,
-2011-0008,2010/11,Liga,,2,2010-09-20,,Al-Sailiya,Al-Sadd,0,1,,,,,,,ogol,ogol:1636210,,
-2011-0009,2010/11,Liga,,2,2010-09-20,,Al-Rayyan,Al-Ahli de Doha,2,0,,,,,,,ogol,ogol:1636211,,
+2011-0006,2010/11,Liga,,1,2010-09-15,,Al-Ahli de Doha,Al-Gharafa,1,7,,,,,,,ogol,ogol:1636208,,o qsl.qa dá 2010-11-14 (jogo adiado?): fica a do ogol
+2011-0007,2010/11,Liga,,2,2010-09-19,18:00,Al-Duhail,Al-Gharafa,0,2,,,,,,,ogol,ogol:1636209,,"data e hora do qsl.qa (o ogol dá 2010-09-20, a da rodada)"
+2011-0008,2010/11,Liga,,2,2010-09-19,18:00,Al-Sailiya,Al-Sadd,0,1,,,,,,,ogol,ogol:1636210,,"data e hora do qsl.qa (o ogol dá 2010-09-20, a da rodada)"
+2011-0009,2010/11,Liga,,2,2010-09-19,20:15,Al-Rayyan,Al-Ahli de Doha,2,0,,,,,,,ogol,ogol:1636211,,"data e hora do qsl.qa (o ogol dá 2010-09-20, a da rodada)"
 2011-0010,2010/11,Liga,,2,2010-09-20,,Umm Salal,Al-Wakrah,2,1,,,,,,,ogol,ogol:1636212,,
 2011-0011,2010/11,Liga,,2,2010-09-20,,Al-Khor,Qatar SC,3,5,,,,,,,ogol,ogol:1636213,,"corrigido: o ogol dá 2-5; a tabela de resultados da Wikipédia en (2010–11 Qatar Stars League) dá 3-5, e com ele o Al-Khor e o Qatar SC fecham com a tabela da RSSSF (a RSSSF não tem os jogos desta temporada)"
 2011-0012,2010/11,Liga,,2,2010-09-20,,Al-Arabi de Doha,Al-Kharaitiyat,2,0,,,,,,,ogol,ogol:1636214,,
 2011-0013,2010/11,Liga,,3,2010-09-24,,Al-Khor,Al-Sadd,3,1,,,,,,,ogol,ogol:1636215,,
 2011-0014,2010/11,Liga,,3,2010-09-24,,Al-Kharaitiyat,Al-Duhail,1,2,,,,,,,ogol,ogol:1636216,,
 2011-0015,2010/11,Liga,,3,2010-09-24,,Qatar SC,Umm Salal,2,1,,,,,,,ogol,ogol:1636217,,
-2011-0016,2010/11,Liga,,3,2010-09-24,,Al-Sailiya,Al-Ahli de Doha,2,1,,,,,,,ogol,ogol:1636218,,
-2011-0017,2010/11,Liga,,3,2010-09-24,,Al-Rayyan,Al-Wakrah,3,0,,,,,,,ogol,ogol:1636219,,
-2011-0018,2010/11,Liga,,3,2010-09-24,,Al-Gharafa,Al-Arabi de Doha,1,3,,,,,,,ogol,ogol:1636220,,
-2011-0019,2010/11,Liga,,4,2010-09-30,,Al-Duhail,Al-Wakrah,4,1,,,,,,,ogol,ogol:1636221,,
-2011-0020,2010/11,Liga,,4,2010-09-30,,Umm Salal,Al-Sailiya,1,1,,,,,,,ogol,ogol:1636222,,
+2011-0016,2010/11,Liga,,3,2010-09-25,18:00,Al-Sailiya,Al-Ahli de Doha,2,1,,,,,,,ogol,ogol:1636218,,"data e hora do qsl.qa (o ogol dá 2010-09-24, a da rodada)"
+2011-0017,2010/11,Liga,,3,2010-09-25,20:30,Al-Rayyan,Al-Wakrah,3,0,,,,,,,ogol,ogol:1636219,,"data e hora do qsl.qa (o ogol dá 2010-09-24, a da rodada)"
+2011-0018,2010/11,Liga,,3,2010-09-25,18:00,Al-Gharafa,Al-Arabi de Doha,1,3,,,,,,,ogol,ogol:1636220,,"data e hora do qsl.qa (o ogol dá 2010-09-24, a da rodada)"
+2011-0019,2010/11,Liga,,4,2010-09-29,20:00,Umm Salal,Al-Sailiya,1,1,,,,,,,ogol,ogol:1636222,,"data e hora do qsl.qa (o ogol dá 2010-09-30, a da rodada)"
+2011-0020,2010/11,Liga,,4,2010-09-30,,Al-Duhail,Al-Wakrah,4,1,,,,,,,ogol,ogol:1636221,,
 2011-0021,2010/11,Liga,,4,2010-09-30,,Al-Arabi de Doha,Al-Sadd,2,1,,,,,,,ogol,ogol:1636223,,
 2011-0022,2010/11,Liga,,4,2010-09-30,,Al-Gharafa,Qatar SC,0,2,,,,,,,ogol,ogol:1636224,,
-2011-0023,2010/11,Liga,,4,2010-09-30,,Al-Khor,Al-Rayyan,0,0,,,,,,,ogol,ogol:1636225,,
-2011-0024,2010/11,Liga,,4,2010-09-30,,Al-Ahli de Doha,Al-Kharaitiyat,0,2,,,,,,,ogol,ogol:1636226,,
-2011-0025,2010/11,Liga,,5,2010-10-05,,Al-Sadd,Al-Ahli de Doha,2,0,,,,,,,ogol,ogol:1636227,,
-2011-0026,2010/11,Liga,,5,2010-10-05,,Al-Gharafa,Al-Khor,3,0,,,,,,,ogol,ogol:1636228,,
+2011-0023,2010/11,Liga,,4,2010-10-01,18:00,Al-Khor,Al-Rayyan,0,0,,,,,,,ogol,ogol:1636225,,"data e hora do qsl.qa (o ogol dá 2010-09-30, a da rodada)"
+2011-0024,2010/11,Liga,,4,2010-10-01,20:00,Al-Ahli de Doha,Al-Kharaitiyat,0,2,,,,,,,ogol,ogol:1636226,,"data e hora do qsl.qa (o ogol dá 2010-09-30, a da rodada)"
+2011-0025,2010/11,Liga,,5,2010-10-04,20:00,Al-Sadd,Al-Ahli de Doha,2,0,,,,,,,ogol,ogol:1636227,,"data e hora do qsl.qa (o ogol dá 2010-10-05, a da rodada)"
+2011-0026,2010/11,Liga,,5,2010-10-04,18:00,Al-Gharafa,Al-Khor,3,0,,,,,,,ogol,ogol:1636228,,"data e hora do qsl.qa (o ogol dá 2010-10-05, a da rodada)"
 2011-0027,2010/11,Liga,,5,2010-10-05,,Al-Sailiya,Al-Rayyan,1,2,,,,,,,ogol,ogol:1636229,,
 2011-0028,2010/11,Liga,,5,2010-10-05,,Al-Wakrah,Al-Arabi de Doha,0,3,,,,,,,ogol,ogol:1636230,,
 2011-0029,2010/11,Liga,,5,2010-10-05,,Umm Salal,Al-Kharaitiyat,2,3,,,,,,,ogol,ogol:1636231,,
 2011-0030,2010/11,Liga,,5,2010-10-05,,Qatar SC,Al-Duhail,0,1,,,,,,,ogol,ogol:1636232,,
-2011-0031,2010/11,Liga,,6,2010-10-17,,Al-Khor,Al-Kharaitiyat,1,2,,,,,,,ogol,ogol:1636233,,
-2011-0032,2010/11,Liga,,6,2010-10-17,,Al-Gharafa,Al-Rayyan,3,3,,,,,,,ogol,ogol:1636234,,
-2011-0033,2010/11,Liga,,6,2010-10-17,,Al-Arabi de Doha,Al-Duhail,1,1,,,,,,,ogol,ogol:1636235,,
-2011-0034,2010/11,Liga,,6,2010-10-17,,Umm Salal,Al-Sadd,0,3,,,,,,,ogol,ogol:1636236,,
+2011-0031,2010/11,Liga,,6,2010-10-15,17:30,Al-Khor,Al-Kharaitiyat,1,2,,,,,,,ogol,ogol:1636233,,"data e hora do qsl.qa (o ogol dá 2010-10-17, a da rodada)"
+2011-0032,2010/11,Liga,,6,2010-10-15,19:30,Al-Gharafa,Al-Rayyan,3,3,,,,,,,ogol,ogol:1636234,,"data e hora do qsl.qa (o ogol dá 2010-10-17, a da rodada)"
+2011-0033,2010/11,Liga,,6,2010-10-16,17:30,Al-Arabi de Doha,Al-Duhail,1,1,,,,,,,ogol,ogol:1636235,,"data e hora do qsl.qa (o ogol dá 2010-10-17, a da rodada)"
+2011-0034,2010/11,Liga,,6,2010-10-16,19:30,Umm Salal,Al-Sadd,0,3,,,,,,,ogol,ogol:1636236,,"data e hora do qsl.qa (o ogol dá 2010-10-17, a da rodada)"
 2011-0035,2010/11,Liga,,6,2010-10-17,,Al-Wakrah,Al-Sailiya,0,0,,,,,,,ogol,ogol:1636237,,
 2011-0036,2010/11,Liga,,6,2010-10-17,,Qatar SC,Al-Ahli de Doha,0,0,,,,,,,ogol,ogol:1636238,,
-2011-0037,2010/11,Liga,,7,2010-10-22,,Al-Sadd,Al-Wakrah,4,0,,,,,,,ogol,ogol:1636239,,
-2011-0038,2010/11,Liga,,7,2010-10-22,,Al-Duhail,Al-Ahli de Doha,3,0,,,,,,,ogol,ogol:1636240,,
+2011-0037,2010/11,Liga,,7,2010-10-21,17:30,Al-Sadd,Al-Wakrah,4,0,,,,,,,ogol,ogol:1636239,,"data e hora do qsl.qa (o ogol dá 2010-10-22, a da rodada)"
+2011-0038,2010/11,Liga,,7,2010-10-21,19:30,Al-Duhail,Al-Ahli de Doha,3,0,,,,,,,ogol,ogol:1636240,,"data e hora do qsl.qa (o ogol dá 2010-10-22, a da rodada)"
 2011-0039,2010/11,Liga,,7,2010-10-22,,Qatar SC,Al-Arabi de Doha,1,1,,,,,,,ogol,ogol:1636241,,
 2011-0040,2010/11,Liga,,7,2010-10-22,,Al-Sailiya,Al-Khor,3,2,,,,,,,ogol,ogol:1636242,,
-2011-0041,2010/11,Liga,,7,2010-10-22,,Al-Rayyan,Umm Salal,3,0,,,,,,,ogol,ogol:1636243,,
-2011-0042,2010/11,Liga,,7,2010-10-22,,Al-Kharaitiyat,Al-Gharafa,1,4,,,,,,,ogol,ogol:1636244,,
-2011-0043,2010/11,Liga,,8,2010-10-28,,Al-Wakrah,Al-Ahli de Doha,2,0,,,,,,,ogol,ogol:1636245,,
-2011-0044,2010/11,Liga,,8,2010-10-28,,Al-Khor,Al-Duhail,0,2,,,,,,,ogol,ogol:1636246,,
-2011-0045,2010/11,Liga,,8,2010-10-28,,Al-Rayyan,Al-Arabi de Doha,0,1,,,,,,,ogol,ogol:1636247,,
+2011-0041,2010/11,Liga,,7,2010-10-23,17:30,Al-Rayyan,Umm Salal,3,0,,,,,,,ogol,ogol:1636243,,"data e hora do qsl.qa (o ogol dá 2010-10-22, a da rodada)"
+2011-0042,2010/11,Liga,,7,2010-10-23,19:30,Al-Kharaitiyat,Al-Gharafa,1,4,,,,,,,ogol,ogol:1636244,,"data e hora do qsl.qa (o ogol dá 2010-10-22, a da rodada)"
+2011-0043,2010/11,Liga,,8,2010-10-27,17:30,Al-Wakrah,Al-Ahli de Doha,2,0,,,,,,,ogol,ogol:1636245,,"data e hora do qsl.qa (o ogol dá 2010-10-28, a da rodada)"
+2011-0044,2010/11,Liga,,8,2010-10-27,17:30,Al-Khor,Al-Duhail,0,2,,,,,,,ogol,ogol:1636246,,"data e hora do qsl.qa (o ogol dá 2010-10-28, a da rodada)"
+2011-0045,2010/11,Liga,,8,2010-10-27,19:45,Al-Rayyan,Al-Arabi de Doha,0,1,,,,,,,ogol,ogol:1636247,,"data e hora do qsl.qa (o ogol dá 2010-10-28, a da rodada)"
 2011-0046,2010/11,Liga,,8,2010-10-28,,Al-Kharaitiyat,Al-Sailiya,1,1,,,,,,,ogol,ogol:1636248,,
 2011-0047,2010/11,Liga,,8,2010-10-28,,Al-Sadd,Qatar SC,1,3,,,,,,,ogol,ogol:1636249,,
 2011-0048,2010/11,Liga,,8,2010-10-28,,Al-Gharafa,Umm Salal,2,0,,,,,,,ogol,ogol:1636250,,
-2011-0049,2010/11,Liga,,9,2010-11-02,,Al-Arabi de Doha,Al-Ahli de Doha,4,0,,,,,,,ogol,ogol:1636251,,
-2011-0050,2010/11,Liga,,9,2010-11-02,,Umm Salal,Al-Khor,1,1,,,,,,,ogol,ogol:1636252,,
-2011-0051,2010/11,Liga,,9,2010-11-02,,Al-Sailiya,Al-Gharafa,0,3,,,,,,,ogol,ogol:1636253,,
+2011-0049,2010/11,Liga,,9,2010-11-01,17:30,Al-Arabi de Doha,Al-Ahli de Doha,4,0,,,,,,,ogol,ogol:1636251,,"data e hora do qsl.qa (o ogol dá 2010-11-02, a da rodada)"
+2011-0050,2010/11,Liga,,9,2010-11-01,17:30,Umm Salal,Al-Khor,1,1,,,,,,,ogol,ogol:1636252,,"data e hora do qsl.qa (o ogol dá 2010-11-02, a da rodada)"
+2011-0051,2010/11,Liga,,9,2010-11-01,19:30,Al-Sailiya,Al-Gharafa,0,3,,,,,,,ogol,ogol:1636253,,"data e hora do qsl.qa (o ogol dá 2010-11-02, a da rodada)"
 2011-0052,2010/11,Liga,,9,2010-11-02,,Al-Sadd,Al-Duhail,0,1,,,,,,,ogol,ogol:1636254,,
 2011-0053,2010/11,Liga,,9,2010-11-02,,Qatar SC,Al-Wakrah,1,0,,,,,,,ogol,ogol:1636255,,
 2011-0054,2010/11,Liga,,9,2010-11-02,,Al-Rayyan,Al-Kharaitiyat,2,1,,,,,,,ogol,ogol:1636256,,
-2011-0055,2010/11,Liga,,10,2010-11-07,,Al-Gharafa,Al-Sadd,1,0,,,,,,,ogol,ogol:1636257,,
-2011-0056,2010/11,Liga,,10,2010-11-07,,Al-Kharaitiyat,Al-Wakrah,1,0,,,,,,,ogol,ogol:1636258,,
-2011-0057,2010/11,Liga,,10,2010-11-07,,Al-Ahli de Doha,Al-Khor,2,2,,,,,,,ogol,ogol:1636259,,
+2011-0055,2010/11,Liga,,10,2010-11-06,17:30,Al-Gharafa,Al-Sadd,1,0,,,,,,,ogol,ogol:1636257,,"data e hora do qsl.qa (o ogol dá 2010-11-07, a da rodada)"
+2011-0056,2010/11,Liga,,10,2010-11-06,17:03,Al-Kharaitiyat,Al-Wakrah,1,0,,,,,,,ogol,ogol:1636258,,"data e hora do qsl.qa (o ogol dá 2010-11-07, a da rodada)"
+2011-0057,2010/11,Liga,,10,2010-11-06,19:45,Al-Ahli de Doha,Al-Khor,2,2,,,,,,,ogol,ogol:1636259,,"data e hora do qsl.qa (o ogol dá 2010-11-07, a da rodada)"
 2011-0058,2010/11,Liga,,10,2010-11-07,,Umm Salal,Al-Duhail,1,1,,,,,,,ogol,ogol:1636260,,
 2011-0059,2010/11,Liga,,10,2010-11-07,,Al-Sailiya,Al-Arabi de Doha,5,2,,,,,,,ogol,ogol:1636261,,
 2011-0060,2010/11,Liga,,10,2010-11-07,,Al-Rayyan,Qatar SC,1,1,,,,,,,ogol,ogol:1636262,,
-2011-0061,2010/11,Liga,,11,2010-11-12,,Al-Duhail,Al-Rayyan,3,1,,,,,,,ogol,ogol:1636263,,
-2011-0062,2010/11,Liga,,11,2010-11-12,,Al-Ahli de Doha,Umm Salal,0,1,,,,,,,ogol,ogol:1636264,,
-2011-0063,2010/11,Liga,,11,2010-11-12,,Al-Kharaitiyat,Al-Sadd,1,3,,,,,,,ogol,ogol:1636265,,
-2011-0064,2010/11,Liga,,11,2010-11-12,,Al-Wakrah,Al-Gharafa,0,3,,,,,,,ogol,ogol:1636266,,
-2011-0065,2010/11,Liga,,11,2010-11-12,,Al-Khor,Al-Arabi de Doha,0,1,,,,,,,ogol,ogol:1636267,,
-2011-0066,2010/11,Liga,,11,2010-11-12,,Al-Sailiya,Qatar SC,2,2,,,,,,,ogol,ogol:1636268,,
-2011-0067,2010/11,Liga,,12,2011-02-05,,Al-Sailiya,Al-Duhail,0,2,,,,,,,ogol,ogol:1636269,,
-2011-0068,2010/11,Liga,,12,2011-02-05,,Al-Rayyan,Al-Sadd,1,1,,,,,,,ogol,ogol:1636270,,
-2011-0069,2010/11,Liga,,12,2011-02-05,,Al-Khor,Al-Wakrah,1,2,,,,,,,ogol,ogol:1636271,,
-2011-0070,2010/11,Liga,,12,2011-02-05,,Umm Salal,Al-Arabi de Doha,1,2,,,,,,,ogol,ogol:1636272,,
+2011-0061,2010/11,Liga,,11,2010-11-11,17:30,Al-Duhail,Al-Rayyan,3,1,,,,,,,ogol,ogol:1636263,,"data e hora do qsl.qa (o ogol dá 2010-11-12, a da rodada)"
+2011-0062,2010/11,Liga,,11,2010-11-11,19:30,Al-Kharaitiyat,Al-Sadd,1,3,,,,,,,ogol,ogol:1636265,,"data e hora do qsl.qa (o ogol dá 2010-11-12, a da rodada)"
+2011-0063,2010/11,Liga,,11,2010-11-11,17:30,Al-Sailiya,Qatar SC,2,2,,,,,,,ogol,ogol:1636268,,"data e hora do qsl.qa (o ogol dá 2010-11-12, a da rodada)"
+2011-0064,2010/11,Liga,,11,2010-11-12,,Al-Ahli de Doha,Umm Salal,0,1,,,,,,,ogol,ogol:1636264,,
+2011-0065,2010/11,Liga,,11,2010-11-12,,Al-Wakrah,Al-Gharafa,0,3,,,,,,,ogol,ogol:1636266,,
+2011-0066,2010/11,Liga,,11,2010-11-12,,Al-Khor,Al-Arabi de Doha,0,1,,,,,,,ogol,ogol:1636267,,
+2011-0067,2010/11,Liga,,12,2011-02-03,18:00,Al-Sailiya,Al-Duhail,0,2,,,,,,,ogol,ogol:1636269,,"data e hora do qsl.qa (o ogol dá 2011-02-05, a da rodada)"
+2011-0068,2010/11,Liga,,12,2011-02-04,18:00,Al-Khor,Al-Wakrah,1,2,,,,,,,ogol,ogol:1636271,,"data e hora do qsl.qa (o ogol dá 2011-02-05, a da rodada)"
+2011-0069,2010/11,Liga,,12,2011-02-04,20:00,Umm Salal,Al-Arabi de Doha,1,2,,,,,,,ogol,ogol:1636272,,"data e hora do qsl.qa (o ogol dá 2011-02-05, a da rodada)"
+2011-0070,2010/11,Liga,,12,2011-02-05,,Al-Rayyan,Al-Sadd,1,1,,,,,,,ogol,ogol:1636270,,o qsl.qa dá 2011-03-02 (o qsl.qa põe o mesmo clube em dois jogos no mesmo dia): fica a do ogol
 2011-0071,2010/11,Liga,,12,2011-02-05,,Qatar SC,Al-Kharaitiyat,0,0,,,,,,,ogol,ogol:1636273,,
 2011-0072,2010/11,Liga,,12,2011-02-05,,Al-Gharafa,Al-Ahli de Doha,2,0,,,,,,,ogol,ogol:1636274,,
-2011-0073,2010/11,Liga,,12,2011-02-05,,Al-Sadd,Al-Sailiya,3,2,,,,,,,ogol,ogol:1636275,,"divergência: o ogol dá este jogo na rodada 12 (7 jogos; a 13 tem 5), no mesmo dia do Al-Sailiya 0-2 Al-Duhail e do Al-Rayyan 1-1 Al-Sadd: deve ser da rodada 13, com outra data; sem outra fonte com a data (a RSSSF não tem os jogos desta temporada), fica a do ogol"
-2011-0074,2010/11,Liga,,13,2011-02-13,,Al-Gharafa,Al-Duhail,0,1,,,,,,,ogol,ogol:1636276,,
-2011-0075,2010/11,Liga,,13,2011-02-13,,Al-Ahli de Doha,Al-Rayyan,0,1,,,,,,,ogol,ogol:1636277,,
-2011-0076,2010/11,Liga,,13,2011-02-13,,Al-Wakrah,Umm Salal,2,1,,,,,,,ogol,ogol:1636278,,
-2011-0077,2010/11,Liga,,13,2011-02-13,,Qatar SC,Al-Khor,3,1,,,,,,,ogol,ogol:1636279,,
+2011-0073,2010/11,Liga,,12,2011-02-07,18:00,Al-Sadd,Al-Sailiya,3,2,,,,,,,ogol,ogol:1636275,,"data e hora do qsl.qa (o ogol dá 2011-02-05, a da rodada)"
+2011-0074,2010/11,Liga,,13,2011-02-11,18:00,Al-Gharafa,Al-Duhail,0,1,,,,,,,ogol,ogol:1636276,,"data e hora do qsl.qa (o ogol dá 2011-02-13, a da rodada)"
+2011-0075,2010/11,Liga,,13,2011-02-12,18:00,Al-Ahli de Doha,Al-Rayyan,0,1,,,,,,,ogol,ogol:1636277,,"data e hora do qsl.qa (o ogol dá 2011-02-13, a da rodada)"
+2011-0076,2010/11,Liga,,13,2011-02-12,20:00,Al-Wakrah,Umm Salal,2,1,,,,,,,ogol,ogol:1636278,,"data e hora do qsl.qa (o ogol dá 2011-02-13, a da rodada)"
+2011-0077,2010/11,Liga,,13,2011-02-13,,Qatar SC,Al-Khor,3,1,,,,,,,ogol,ogol:1636279,,o qsl.qa dá 2011-03-13 (jogo adiado?): fica a do ogol
 2011-0078,2010/11,Liga,,13,2011-02-13,,Al-Kharaitiyat,Al-Arabi de Doha,1,3,,,,,,,ogol,ogol:1636280,,
-2011-0079,2010/11,Liga,,14,2011-02-18,,Al-Duhail,Al-Kharaitiyat,0,2,,,,,,,ogol,ogol:1636281,,
-2011-0080,2010/11,Liga,,14,2011-02-18,,Al-Ahli de Doha,Al-Sailiya,3,0,,,,,,,ogol,ogol:1636282,,
+2011-0079,2010/11,Liga,,14,2011-02-17,18:00,Al-Duhail,Al-Kharaitiyat,0,2,,,,,,,ogol,ogol:1636281,,"data e hora do qsl.qa (o ogol dá 2011-02-18, a da rodada)"
+2011-0080,2010/11,Liga,,14,2011-02-17,20:00,Al-Ahli de Doha,Al-Sailiya,3,0,,,,,,,ogol,ogol:1636282,,"data e hora do qsl.qa (o ogol dá 2011-02-18, a da rodada)"
 2011-0081,2010/11,Liga,,14,2011-02-18,,Umm Salal,Qatar SC,4,2,,,,,,,ogol,ogol:1636283,,
 2011-0082,2010/11,Liga,,14,2011-02-18,,Al-Arabi de Doha,Al-Gharafa,1,2,,,,,,,ogol,ogol:1636284,,
-2011-0083,2010/11,Liga,,14,2011-02-18,,Al-Wakrah,Al-Rayyan,2,2,,,,,,,ogol,ogol:1636285,,
-2011-0084,2010/11,Liga,,15,2011-02-22,,Al-Sadd,Al-Arabi de Doha,0,2,,,,,,,ogol,ogol:1636290,,
+2011-0083,2010/11,Liga,,14,2011-02-19,18:00,Al-Wakrah,Al-Rayyan,2,2,,,,,,,ogol,ogol:1636285,,"data e hora do qsl.qa (o ogol dá 2011-02-18, a da rodada)"
+2011-0084,2010/11,Liga,,14,2011-02-22,18:00,Al-Sadd,Al-Khor,1,1,,,,,,,ogol,ogol:1636286,,"data e hora do qsl.qa (o ogol dá 2011-02-25, a da rodada)"
 2011-0085,2010/11,Liga,,15,2011-02-24,,Al-Kharaitiyat,Al-Ahli de Doha,1,1,,,,,,,ogol,ogol:1636287,,
 2011-0086,2010/11,Liga,,15,2011-02-24,,Qatar SC,Al-Gharafa,4,0,,,,,,,ogol,ogol:1636288,,
-2011-0087,2010/11,Liga,,14,2011-02-25,,Al-Sadd,Al-Khor,1,1,,,,,,,ogol,ogol:1636286,,
+2011-0087,2010/11,Liga,,15,2011-02-25,20:00,Al-Sadd,Al-Arabi de Doha,0,2,,,,,,,ogol,ogol:1636290,,"data e hora do qsl.qa (o ogol dá 2011-02-22, a da rodada)"
 2011-0088,2010/11,Liga,,15,2011-02-25,,Al-Wakrah,Al-Duhail,1,3,,,,,,,ogol,ogol:1636289,,
 2011-0089,2010/11,Liga,,15,2011-02-26,21:00,Al-Rayyan,Al-Khor,1,0,,,,,,,ogol,ogol:1636291,,
 2011-0090,2010/11,Liga,,15,2011-02-26,23:00,Al-Sailiya,Umm Salal,2,3,,,,,,,ogol,ogol:1636292,,
 2011-0091,2010/11,Liga,,16,2011-03-04,,Al-Kharaitiyat,Umm Salal,1,0,,,,,,,ogol,ogol:1636293,,
 2011-0092,2010/11,Liga,,16,2011-03-04,,Al-Duhail,Qatar SC,1,0,,,,,,,ogol,ogol:1636294,,
-2011-0093,2010/11,Liga,,16,2011-03-05,21:15,Al-Ahli de Doha,Al-Sadd,0,1,,,,,,,ogol,ogol:1636295,,
+2011-0093,2010/11,Liga,,16,2011-03-05,21:15,Al-Ahli de Doha,Al-Sadd,0,1,,,,,,,ogol,ogol:1636295,,o qsl.qa dá 2011-03-02 (o qsl.qa põe o mesmo clube em dois jogos no mesmo dia): fica a do ogol
 2011-0094,2010/11,Liga,,16,2011-03-05,23:30,Al-Arabi de Doha,Al-Wakrah,1,3,,,,,,,ogol,ogol:1636296,,
-2011-0095,2010/11,Liga,,16,2011-03-06,18:15,Al-Khor,Al-Gharafa,3,0,,,,,,,ogol,ogol:1636297,,
-2011-0096,2010/11,Liga,,16,2011-03-06,20:30,Al-Rayyan,Al-Sailiya,4,1,,,,,,,ogol,ogol:1636298,,
+2011-0095,2010/11,Liga,,16,2011-03-05,20:15,Al-Rayyan,Al-Sailiya,4,1,,,,,,,ogol,ogol:1636298,,"data e hora do qsl.qa (o ogol dá 2011-03-06, a da rodada)"
+2011-0096,2010/11,Liga,,16,2011-03-06,18:15,Al-Khor,Al-Gharafa,3,0,,,,,,,ogol,ogol:1636297,,
 2011-0097,2010/11,Liga,,17,2011-03-10,18:15,Al-Kharaitiyat,Al-Khor,0,3,,,,,,,ogol,ogol:1636299,,
 2011-0098,2010/11,Liga,,17,2011-03-10,20:15,Al-Ahli de Doha,Qatar SC,3,1,,,,,,,ogol,ogol:1636300,,
 2011-0099,2010/11,Liga,,17,2011-03-11,18:15,Al-Sadd,Umm Salal,0,1,,,,,,,ogol,ogol:1636301,,
@@ -1400,27 +1400,27 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2011-0106,2010/11,Liga,,18,2011-03-19,20:15,Al-Ahli de Doha,Al-Duhail,1,2,,,,,,,ogol,ogol:1636308,,
 2011-0107,2010/11,Liga,,18,2011-03-20,18:15,Umm Salal,Al-Rayyan,0,2,,,,,,,ogol,ogol:1636309,,
 2011-0108,2010/11,Liga,,18,2011-03-20,20:15,Al-Wakrah,Al-Sadd,0,1,,,,,,,ogol,ogol:1636310,,
-2011-0109,2010/11,Liga,,19,2011-03-23,,Al-Duhail,Al-Khor,3,1,,,,,,,ogol,ogol:1636311,,
-2011-0110,2010/11,Liga,,19,2011-03-23,,Al-Ahli de Doha,Al-Wakrah,0,4,,,,,,,ogol,ogol:1636315,,
-2011-0111,2010/11,Liga,,19,2011-03-23,,Al-Sailiya,Al-Kharaitiyat,0,2,,,,,,,ogol,ogol:1636316,,
-2011-0112,2010/11,Liga,,19,2011-03-24,,Al-Arabi de Doha,Al-Rayyan,0,4,,,,,,,ogol,ogol:1636312,,
-2011-0113,2010/11,Liga,,19,2011-03-24,,Umm Salal,Al-Gharafa,2,3,,,,,,,ogol,ogol:1636313,,
-2011-0114,2010/11,Liga,,19,2011-03-24,,Qatar SC,Al-Sadd,2,2,,,,,,,ogol,ogol:1636314,,
-2011-0115,2010/11,Liga,,20,2011-03-30,,Al-Ahli de Doha,Al-Arabi de Doha,0,4,,,,,,,ogol,ogol:1636317,,
-2011-0116,2010/11,Liga,,20,2011-04-02,,Al-Gharafa,Al-Sailiya,3,1,,,,,,,ogol,ogol:1636318,,
-2011-0117,2010/11,Liga,,20,2011-04-02,,Al-Kharaitiyat,Al-Rayyan,2,2,,,,,,,ogol,ogol:1636319,,
-2011-0118,2010/11,Liga,,20,2011-04-02,,Al-Duhail,Al-Sadd,1,2,,,,,,,ogol,ogol:1636320,,
-2011-0119,2010/11,Liga,,20,2011-04-02,,Al-Khor,Umm Salal,1,0,,,,,,,ogol,ogol:1636321,,
+2011-0109,2010/11,Liga,,19,2011-03-23,,Al-Ahli de Doha,Al-Wakrah,0,4,,,,,,,ogol,ogol:1636315,,o qsl.qa dá 2011-03-27 (jogo adiado?): fica a do ogol
+2011-0110,2010/11,Liga,,19,2011-03-23,,Al-Sailiya,Al-Kharaitiyat,0,2,,,,,,,ogol,ogol:1636316,,
+2011-0111,2010/11,Liga,,19,2011-03-25,18:15,Al-Duhail,Al-Khor,3,1,,,,,,,ogol,ogol:1636311,,"data e hora do qsl.qa (o ogol dá 2011-03-23, a da rodada)"
+2011-0112,2010/11,Liga,,19,2011-03-25,20:15,Al-Arabi de Doha,Al-Rayyan,0,4,,,,,,,ogol,ogol:1636312,,"data e hora do qsl.qa (o ogol dá 2011-03-24, a da rodada)"
+2011-0113,2010/11,Liga,,19,2011-03-26,18:15,Umm Salal,Al-Gharafa,2,3,,,,,,,ogol,ogol:1636313,,"data e hora do qsl.qa (o ogol dá 2011-03-24, a da rodada)"
+2011-0114,2010/11,Liga,,19,2011-03-26,20:45,Qatar SC,Al-Sadd,2,2,,,,,,,ogol,ogol:1636314,,"data e hora do qsl.qa (o ogol dá 2011-03-24, a da rodada)"
+2011-0115,2010/11,Liga,,20,2011-03-31,18:15,Al-Ahli de Doha,Al-Arabi de Doha,0,4,,,,,,,ogol,ogol:1636317,,"data e hora do qsl.qa (o ogol dá 2011-03-30, a da rodada)"
+2011-0116,2010/11,Liga,,20,2011-03-31,20:15,Al-Gharafa,Al-Sailiya,3,1,,,,,,,ogol,ogol:1636318,,"data e hora do qsl.qa (o ogol dá 2011-04-02, a da rodada)"
+2011-0117,2010/11,Liga,,20,2011-04-01,18:15,Al-Kharaitiyat,Al-Rayyan,2,2,,,,,,,ogol,ogol:1636319,,"data e hora do qsl.qa (o ogol dá 2011-04-02, a da rodada)"
+2011-0118,2010/11,Liga,,20,2011-04-01,20:15,Al-Duhail,Al-Sadd,1,2,,,,,,,ogol,ogol:1636320,,"data e hora do qsl.qa (o ogol dá 2011-04-02, a da rodada)"
+2011-0119,2010/11,Liga,,20,2011-04-01,18:15,Al-Khor,Umm Salal,1,0,,,,,,,ogol,ogol:1636321,,"data e hora do qsl.qa (o ogol dá 2011-04-02, a da rodada)"
 2011-0120,2010/11,Liga,,20,2011-04-02,,Al-Wakrah,Qatar SC,0,2,,,,,,,ogol,ogol:1636322,,
 2011-0121,2010/11,Liga,,21,2011-04-08,,Al-Khor,Al-Ahli de Doha,0,2,,,,,,,ogol,ogol:1636323,,
-2011-0122,2010/11,Liga,,21,2011-04-09,,Al-Arabi de Doha,Al-Sailiya,1,0,,,,,,,ogol,ogol:1636325,,
-2011-0123,2010/11,Liga,,21,2011-04-09,,Al-Wakrah,Al-Kharaitiyat,3,0,,,,,,,ogol,ogol:1636326,,
-2011-0124,2010/11,Liga,,21,2011-04-10,,Al-Duhail,Umm Salal,3,0,,,,,,,ogol,ogol:1636324,,
+2011-0122,2010/11,Liga,,21,2011-04-08,20:30,Al-Duhail,Umm Salal,3,0,,,,,,,ogol,ogol:1636324,,"data e hora do qsl.qa (o ogol dá 2011-04-10, a da rodada)"
+2011-0123,2010/11,Liga,,21,2011-04-09,,Al-Arabi de Doha,Al-Sailiya,1,0,,,,,,,ogol,ogol:1636325,,
+2011-0124,2010/11,Liga,,21,2011-04-09,,Al-Wakrah,Al-Kharaitiyat,3,0,,,,,,,ogol,ogol:1636326,,
 2011-0125,2010/11,Liga,,21,2011-04-10,,Al-Sadd,Al-Gharafa,1,3,,,,,,,ogol,ogol:1636327,,
 2011-0126,2010/11,Liga,,21,2011-04-10,,Qatar SC,Al-Rayyan,2,0,,,,,,,ogol,ogol:1636328,,
-2011-0127,2010/11,Liga,,22,2011-04-14,,Al-Sadd,Al-Kharaitiyat,3,2,,,,,,,ogol,ogol:1636331,,
-2011-0128,2010/11,Liga,,22,2011-04-15,,Al-Arabi de Doha,Al-Khor,1,1,,,,,,,ogol,ogol:1636329,,
-2011-0129,2010/11,Liga,,22,2011-04-15,,Al-Rayyan,Al-Duhail,2,1,,,,,,,ogol,ogol:1636330,,
+2011-0127,2010/11,Liga,,22,2011-04-14,18:30,Al-Arabi de Doha,Al-Khor,1,1,,,,,,,ogol,ogol:1636329,,"data e hora do qsl.qa (o ogol dá 2011-04-15, a da rodada)"
+2011-0128,2010/11,Liga,,22,2011-04-14,20:30,Al-Rayyan,Al-Duhail,2,1,,,,,,,ogol,ogol:1636330,,"data e hora do qsl.qa (o ogol dá 2011-04-15, a da rodada)"
+2011-0129,2010/11,Liga,,22,2011-04-15,18:30,Al-Sadd,Al-Kharaitiyat,3,2,,,,,,,ogol,ogol:1636331,,"data e hora do qsl.qa (o ogol dá 2011-04-14, a da rodada)"
 2011-0130,2010/11,Liga,,22,2011-04-15,,Al-Gharafa,Al-Wakrah,2,4,,,,,,,ogol,ogol:1636332,,
 2011-0131,2010/11,Liga,,22,2011-04-16,,Qatar SC,Al-Sailiya,2,2,,,,,,,ogol,ogol:1636333,,
 2011-0132,2010/11,Liga,,22,2011-04-16,,Umm Salal,Al-Ahli de Doha,1,2,,,,,,,ogol,ogol:1636334,,
@@ -1435,8 +1435,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2012-0008,2011/12,Liga,,2,2011-09-23,,Al-Khor,Al-Gharafa,2,1,,,,,,,ogol,ogol:2157476,,
 2012-0009,2011/12,Liga,,2,2011-09-24,,Umm Salal,Al-Sadd,1,3,,,,,,,ogol,ogol:2157477,,
 2012-0010,2011/12,Liga,,2,2011-09-24,,Al-Arabi de Doha,Al-Wakrah,3,2,,,,,,,ogol,ogol:2157478,,
-2012-0011,2011/12,Liga,,2,2011-09-25,,Al-Rayyan,Al-Kharaitiyat,2,2,,,,,,,ogol,ogol:2157479,,
-2012-0012,2011/12,Liga,,2,2011-09-25,,Qatar SC,El Jaish,1,2,,,,,,,ogol,ogol:2157480,,
+2012-0011,2011/12,Liga,,2,2011-09-24,,Qatar SC,El Jaish,1,2,,,,,,,ogol,ogol:2157480,,"corrigido: o ogol dá 25/09/2011; o transfermarkt e o qsl.qa (Week 2, 24/09/11 20:30) dão 24/09/2011 (o dia seguinte nos jogos da noite)"
+2012-0012,2011/12,Liga,,2,2011-09-25,,Al-Rayyan,Al-Kharaitiyat,2,2,,,,,,,ogol,ogol:2157479,,
 2012-0013,2011/12,Liga,,3,2011-09-30,,Al-Khor,Al-Rayyan,0,0,,,,,,,ogol,ogol:2157481,,
 2012-0014,2011/12,Liga,,3,2011-09-30,,Qatar SC,Al-Kharaitiyat,3,0,,,,,,,ogol,ogol:2157482,,
 2012-0015,2011/12,Liga,,3,2011-10-01,,Al-Arabi de Doha,Al-Gharafa,0,0,,,,,,,ogol,ogol:2157483,,
@@ -1458,7 +1458,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2012-0031,2011/12,Liga,,6,2011-10-28,,Al-Duhail,Qatar SC,3,0,,,,,,,ogol,ogol:2157500,,
 2012-0032,2011/12,Liga,,6,2011-10-29,,Al-Wakrah,Al-Gharafa,1,0,,,,,,,ogol,ogol:2157501,,
 2012-0033,2011/12,Liga,,6,2011-10-29,,Al-Arabi de Doha,Al-Rayyan,1,1,,,,,,,ogol,ogol:2157502,,
-2012-0034,2011/12,Liga,,6,2011-10-30,,Umm Salal,Al-Ahli de Doha,1,3,,,,,,,ogol,ogol:2157503,,
+2012-0034,2011/12,Liga,,6,2011-10-30,,Al-Ahli de Doha,Umm Salal,3,1,,,,,,,ogol,ogol:2157503,,"corrigido: o ogol dá Umm Salal 1-3 Al-Ahli (rodada 6) e Umm Salal 3-0 Al-Ahli (rodada 17), o Umm Salal mandante nos dois; o transfermarkt (gesamtspielplan 2011), o qsl.qa (Week 6, Al Ahli 3 - 1 Umm Salal, 30/10/2011) e a tabela de resultados da Wikipédia en (2011–12 Qatar Stars League) (AHL_UMM 3–1) dão o Al-Ahli mandante"
 2012-0035,2011/12,Liga,,6,2011-10-30,,El Jaish,Al-Sadd,2,1,,,,,,,ogol,ogol:2157504,,
 2012-0036,2011/12,Liga,,7,2011-11-18,,El Jaish,Al-Ahli de Doha,1,2,,,,,,,ogol,ogol:2157505,,
 2012-0037,2011/12,Liga,,7,2011-11-18,,Al-Wakrah,Al-Kharaitiyat,2,1,,,,,,,ogol,ogol:2157506,,

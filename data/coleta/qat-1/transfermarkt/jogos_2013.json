@@ -1,0 +1,1458 @@
+[
+{
+"data": "2013-09-13",
+"m": "Al-Sadd SC",
+"v": "Al-Rayyan SC",
+"rodada": 1,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2013-09-13",
+"m": "Al-Sailiya SC",
+"v": "Lekhwiya SC",
+"rodada": 1,
+"gm": 3,
+"gv": 3
+},
+{
+"data": "2013-09-13",
+"m": "Umm Salal SC",
+"v": "Muaither SC",
+"rodada": 1,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2013-09-13",
+"m": "Al-Khor SC",
+"v": "Qatar SC",
+"rodada": 1,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2013-09-14",
+"m": "Al-Ahli SC",
+"v": "Al-Gharafa SC",
+"rodada": 1,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2013-09-14",
+"m": "Al-Arabi SC",
+"v": "El-Jaish SC (- 2017)",
+"rodada": 1,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2013-09-14",
+"m": "Al-Kharaitiyat SC",
+"v": "Al-Wakrah SC",
+"rodada": 1,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2013-09-20",
+"m": "Al-Arabi SC",
+"v": "Al-Sailiya SC",
+"rodada": 2,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2013-09-20",
+"m": "Muaither SC",
+"v": "Qatar SC",
+"rodada": 2,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2013-09-20",
+"m": "Al-Gharafa SC",
+"v": "Al-Khor SC",
+"rodada": 2,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2013-09-20",
+"m": "Al-Sadd SC",
+"v": "Al-Ahli SC",
+"rodada": 2,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2013-09-21",
+"m": "Lekhwiya SC",
+"v": "Al-Kharaitiyat SC",
+"rodada": 2,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2013-09-21",
+"m": "El-Jaish SC (- 2017)",
+"v": "Umm Salal SC",
+"rodada": 2,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2013-09-21",
+"m": "Al-Rayyan SC",
+"v": "Al-Wakrah SC",
+"rodada": 2,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2013-09-27",
+"m": "Al-Khor SC",
+"v": "Al-Rayyan SC",
+"rodada": 3,
+"gm": 0,
+"gv": 4
+},
+{
+"data": "2013-09-27",
+"m": "Al-Wakrah SC",
+"v": "Umm Salal SC",
+"rodada": 3,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2013-09-27",
+"m": "El-Jaish SC (- 2017)",
+"v": "Al-Sadd SC",
+"rodada": 3,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2013-09-27",
+"m": "Qatar SC",
+"v": "Al-Kharaitiyat SC",
+"rodada": 3,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2013-09-28",
+"m": "Muaither SC",
+"v": "Al-Ahli SC",
+"rodada": 3,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2013-09-28",
+"m": "Al-Gharafa SC",
+"v": "Al-Sailiya SC",
+"rodada": 3,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2013-09-28",
+"m": "Lekhwiya SC",
+"v": "Al-Arabi SC",
+"rodada": 3,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2013-10-04",
+"m": "Umm Salal SC",
+"v": "Al-Sadd SC",
+"rodada": 4,
+"gm": 4,
+"gv": 4
+},
+{
+"data": "2013-10-04",
+"m": "Al-Kharaitiyat SC",
+"v": "El-Jaish SC (- 2017)",
+"rodada": 4,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2013-10-04",
+"m": "Qatar SC",
+"v": "Al-Gharafa SC",
+"rodada": 4,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2013-10-05",
+"m": "Al-Khor SC",
+"v": "Lekhwiya SC",
+"rodada": 4,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2013-10-05",
+"m": "Al-Sailiya SC",
+"v": "Al-Rayyan SC",
+"rodada": 4,
+"gm": 5,
+"gv": 1
+},
+{
+"data": "2013-10-05",
+"m": "Al-Ahli SC",
+"v": "Al-Arabi SC",
+"rodada": 4,
+"gm": 1,
+"gv": 4
+},
+{
+"data": "2013-10-05",
+"m": "Al-Wakrah SC",
+"v": "Muaither SC",
+"rodada": 4,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2013-10-18",
+"m": "Al-Ahli SC",
+"v": "Umm Salal SC",
+"rodada": 5,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2013-10-18",
+"m": "Lekhwiya SC",
+"v": "Muaither SC",
+"rodada": 5,
+"gm": 5,
+"gv": 1
+},
+{
+"data": "2013-10-18",
+"m": "El-Jaish SC (- 2017)",
+"v": "Al-Wakrah SC",
+"rodada": 5,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2013-10-18",
+"m": "Al-Sailiya SC",
+"v": "Al-Kharaitiyat SC",
+"rodada": 5,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2013-10-19",
+"m": "Al-Arabi SC",
+"v": "Al-Khor SC",
+"rodada": 5,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2013-10-19",
+"m": "Al-Sadd SC",
+"v": "Qatar SC",
+"rodada": 5,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2013-10-19",
+"m": "Al-Rayyan SC",
+"v": "Al-Gharafa SC",
+"rodada": 5,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2013-10-25",
+"m": "Al-Wakrah SC",
+"v": "Al-Sadd SC",
+"rodada": 6,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2013-10-25",
+"m": "Qatar SC",
+"v": "Al-Arabi SC",
+"rodada": 6,
+"gm": 0,
+"gv": 4
+},
+{
+"data": "2013-10-25",
+"m": "Al-Khor SC",
+"v": "Al-Sailiya SC",
+"rodada": 6,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2013-10-25",
+"m": "Umm Salal SC",
+"v": "Al-Rayyan SC",
+"rodada": 6,
+"gm": 3,
+"gv": 3
+},
+{
+"data": "2013-10-26",
+"m": "Muaither SC",
+"v": "El-Jaish SC (- 2017)",
+"rodada": 6,
+"gm": 2,
+"gv": 4
+},
+{
+"data": "2013-10-26",
+"m": "Al-Kharaitiyat SC",
+"v": "Al-Ahli SC",
+"rodada": 6,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2013-10-26",
+"m": "Al-Gharafa SC",
+"v": "Lekhwiya SC",
+"rodada": 6,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2013-11-01",
+"m": "Al-Khor SC",
+"v": "Umm Salal SC",
+"rodada": 7,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2013-11-01",
+"m": "Al-Wakrah SC",
+"v": "Al-Sailiya SC",
+"rodada": 7,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2013-11-01",
+"m": "Lekhwiya SC",
+"v": "El-Jaish SC (- 2017)",
+"rodada": 7,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2013-11-02",
+"m": "Muaither SC",
+"v": "Al-Arabi SC",
+"rodada": 7,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2013-11-02",
+"m": "Qatar SC",
+"v": "Al-Ahli SC",
+"rodada": 7,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2013-11-02",
+"m": "Al-Kharaitiyat SC",
+"v": "Al-Rayyan SC",
+"rodada": 7,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2013-11-02",
+"m": "Al-Gharafa SC",
+"v": "Al-Sadd SC",
+"rodada": 7,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2013-11-07",
+"m": "Umm Salal SC",
+"v": "Al-Sailiya SC",
+"rodada": 8,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2013-11-07",
+"m": "Muaither SC",
+"v": "Al-Gharafa SC",
+"rodada": 8,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2013-11-07",
+"m": "Al-Khor SC",
+"v": "Al-Sadd SC",
+"rodada": 8,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2013-11-07",
+"m": "Qatar SC",
+"v": "El-Jaish SC (- 2017)",
+"rodada": 8,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2013-11-08",
+"m": "Al-Ahli SC",
+"v": "Al-Rayyan SC",
+"rodada": 8,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2013-11-08",
+"m": "Al-Kharaitiyat SC",
+"v": "Al-Arabi SC",
+"rodada": 8,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2013-11-08",
+"m": "Al-Wakrah SC",
+"v": "Lekhwiya SC",
+"rodada": 8,
+"gm": 1,
+"gv": 4
+},
+{
+"data": "2013-11-23",
+"m": "Al-Wakrah SC",
+"v": "Al-Khor SC",
+"rodada": 9,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2013-11-23",
+"m": "Muaither SC",
+"v": "Al-Kharaitiyat SC",
+"rodada": 9,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2013-11-23",
+"m": "Al-Gharafa SC",
+"v": "Umm Salal SC",
+"rodada": 9,
+"gm": 6,
+"gv": 2
+},
+{
+"data": "2013-11-24",
+"m": "Lekhwiya SC",
+"v": "Al-Ahli SC",
+"rodada": 9,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2013-11-24",
+"m": "Al-Rayyan SC",
+"v": "Qatar SC",
+"rodada": 9,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2013-11-24",
+"m": "El-Jaish SC (- 2017)",
+"v": "Al-Sailiya SC",
+"rodada": 9,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2013-11-24",
+"m": "Al-Sadd SC",
+"v": "Al-Arabi SC",
+"rodada": 9,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2013-11-29",
+"m": "Al-Ahli SC",
+"v": "Al-Khor SC",
+"rodada": 10,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2013-11-29",
+"m": "Umm Salal SC",
+"v": "Al-Kharaitiyat SC",
+"rodada": 10,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2013-11-29",
+"m": "El-Jaish SC (- 2017)",
+"v": "Al-Gharafa SC",
+"rodada": 10,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2013-11-30",
+"m": "Al-Sadd SC",
+"v": "Muaither SC",
+"rodada": 10,
+"gm": 5,
+"gv": 1
+},
+{
+"data": "2013-11-30",
+"m": "Al-Sailiya SC",
+"v": "Qatar SC",
+"rodada": 10,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2013-11-30",
+"m": "Al-Rayyan SC",
+"v": "Lekhwiya SC",
+"rodada": 10,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2013-11-30",
+"m": "Al-Arabi SC",
+"v": "Al-Wakrah SC",
+"rodada": 10,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2013-12-05",
+"m": "Al-Sailiya SC",
+"v": "Al-Sadd SC",
+"rodada": 11,
+"gm": 2,
+"gv": 5
+},
+{
+"data": "2013-12-05",
+"m": "Al-Arabi SC",
+"v": "Al-Rayyan SC",
+"rodada": 11,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2013-12-05",
+"m": "Al-Khor SC",
+"v": "Muaither SC",
+"rodada": 11,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2013-12-06",
+"m": "Al-Ahli SC",
+"v": "El-Jaish SC (- 2017)",
+"rodada": 11,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2013-12-06",
+"m": "Qatar SC",
+"v": "Al-Wakrah SC",
+"rodada": 11,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2013-12-06",
+"m": "Al-Kharaitiyat SC",
+"v": "Al-Gharafa SC",
+"rodada": 11,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2013-12-06",
+"m": "Umm Salal SC",
+"v": "Lekhwiya SC",
+"rodada": 11,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2013-12-10",
+"m": "Al-Sailiya SC",
+"v": "Muaither SC",
+"rodada": 12,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2013-12-10",
+"m": "Umm Salal SC",
+"v": "Qatar SC",
+"rodada": 12,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2013-12-10",
+"m": "Al-Arabi SC",
+"v": "Al-Gharafa SC",
+"rodada": 12,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2013-12-10",
+"m": "Al-Rayyan SC",
+"v": "El-Jaish SC (- 2017)",
+"rodada": 12,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2013-12-11",
+"m": "Al-Kharaitiyat SC",
+"v": "Al-Khor SC",
+"rodada": 12,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2013-12-11",
+"m": "Al-Ahli SC",
+"v": "Al-Wakrah SC",
+"rodada": 12,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2013-12-11",
+"m": "Al-Sadd SC",
+"v": "Lekhwiya SC",
+"rodada": 12,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2013-12-15",
+"m": "El-Jaish SC (- 2017)",
+"v": "Al-Khor SC",
+"rodada": 13,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2013-12-15",
+"m": "Al-Sailiya SC",
+"v": "Al-Ahli SC",
+"rodada": 13,
+"gm": 2,
+"gv": 5
+},
+{
+"data": "2013-12-15",
+"m": "Al-Gharafa SC",
+"v": "Al-Wakrah SC",
+"rodada": 13,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2013-12-15",
+"m": "Al-Rayyan SC",
+"v": "Muaither SC",
+"rodada": 13,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2013-12-16",
+"m": "Al-Arabi SC",
+"v": "Umm Salal SC",
+"rodada": 13,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2013-12-16",
+"m": "Al-Sadd SC",
+"v": "Al-Kharaitiyat SC",
+"rodada": 13,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2013-12-16",
+"m": "Lekhwiya SC",
+"v": "Qatar SC",
+"rodada": 13,
+"gm": 4,
+"gv": 2
+},
+{
+"data": "2014-01-10",
+"m": "Al-Wakrah SC",
+"v": "Al-Kharaitiyat SC",
+"rodada": 14,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2014-01-10",
+"m": "Lekhwiya SC",
+"v": "Al-Sailiya SC",
+"rodada": 14,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2014-01-10",
+"m": "El-Jaish SC (- 2017)",
+"v": "Al-Arabi SC",
+"rodada": 14,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2014-01-10",
+"m": "Al-Rayyan SC",
+"v": "Al-Sadd SC",
+"rodada": 14,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2014-01-11",
+"m": "Qatar SC",
+"v": "Al-Khor SC",
+"rodada": 14,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2014-01-11",
+"m": "Al-Gharafa SC",
+"v": "Al-Ahli SC",
+"rodada": 14,
+"gm": 5,
+"gv": 4
+},
+{
+"data": "2014-01-11",
+"m": "Muaither SC",
+"v": "Umm Salal SC",
+"rodada": 14,
+"gm": 0,
+"gv": 4
+},
+{
+"data": "2014-01-17",
+"m": "Al-Khor SC",
+"v": "Al-Gharafa SC",
+"rodada": 15,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2014-01-17",
+"m": "Al-Wakrah SC",
+"v": "Al-Rayyan SC",
+"rodada": 15,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2014-01-17",
+"m": "Al-Ahli SC",
+"v": "Al-Sadd SC",
+"rodada": 15,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2014-01-18",
+"m": "Al-Sailiya SC",
+"v": "Al-Arabi SC",
+"rodada": 15,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2014-01-18",
+"m": "Qatar SC",
+"v": "Muaither SC",
+"rodada": 15,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2014-01-18",
+"m": "Umm Salal SC",
+"v": "El-Jaish SC (- 2017)",
+"rodada": 15,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2014-01-18",
+"m": "Al-Kharaitiyat SC",
+"v": "Lekhwiya SC",
+"rodada": 15,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2014-01-24",
+"m": "Al-Kharaitiyat SC",
+"v": "Qatar SC",
+"rodada": 16,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2014-01-24",
+"m": "Al-Ahli SC",
+"v": "Muaither SC",
+"rodada": 16,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2014-01-24",
+"m": "Al-Sadd SC",
+"v": "El-Jaish SC (- 2017)",
+"rodada": 16,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2014-01-25",
+"m": "Umm Salal SC",
+"v": "Al-Wakrah SC",
+"rodada": 16,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2014-01-25",
+"m": "Al-Rayyan SC",
+"v": "Al-Khor SC",
+"rodada": 16,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2014-01-25",
+"m": "Al-Sailiya SC",
+"v": "Al-Gharafa SC",
+"rodada": 16,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2014-01-25",
+"m": "Al-Arabi SC",
+"v": "Lekhwiya SC",
+"rodada": 16,
+"gm": 2,
+"gv": 5
+},
+{
+"data": "2014-01-28",
+"m": "Al-Arabi SC",
+"v": "Al-Ahli SC",
+"rodada": 17,
+"gm": 3,
+"gv": 6
+},
+{
+"data": "2014-01-28",
+"m": "Muaither SC",
+"v": "Al-Wakrah SC",
+"rodada": 17,
+"gm": 3,
+"gv": 4
+},
+{
+"data": "2014-01-28",
+"m": "Lekhwiya SC",
+"v": "Al-Khor SC",
+"rodada": 17,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2014-01-28",
+"m": "El-Jaish SC (- 2017)",
+"v": "Al-Kharaitiyat SC",
+"rodada": 17,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2014-01-28",
+"m": "Al-Sadd SC",
+"v": "Umm Salal SC",
+"rodada": 17,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2014-01-28",
+"m": "Al-Gharafa SC",
+"v": "Qatar SC",
+"rodada": 17,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2014-01-28",
+"m": "Al-Rayyan SC",
+"v": "Al-Sailiya SC",
+"rodada": 17,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2014-01-31",
+"m": "Muaither SC",
+"v": "Lekhwiya SC",
+"rodada": 18,
+"gm": 0,
+"gv": 5
+},
+{
+"data": "2014-01-31",
+"m": "Al-Wakrah SC",
+"v": "El-Jaish SC (- 2017)",
+"rodada": 18,
+"gm": 1,
+"gv": 4
+},
+{
+"data": "2014-01-31",
+"m": "Al-Gharafa SC",
+"v": "Al-Rayyan SC",
+"rodada": 18,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2014-01-31",
+"m": "Al-Khor SC",
+"v": "Al-Arabi SC",
+"rodada": 18,
+"gm": 3,
+"gv": 3
+},
+{
+"data": "2014-02-01",
+"m": "Umm Salal SC",
+"v": "Al-Ahli SC",
+"rodada": 18,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2014-02-01",
+"m": "Al-Kharaitiyat SC",
+"v": "Al-Sailiya SC",
+"rodada": 18,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2014-02-01",
+"m": "Qatar SC",
+"v": "Al-Sadd SC",
+"rodada": 18,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2014-02-04",
+"m": "El-Jaish SC (- 2017)",
+"v": "Muaither SC",
+"rodada": 19,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2014-02-04",
+"m": "Lekhwiya SC",
+"v": "Al-Gharafa SC",
+"rodada": 19,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2014-02-06",
+"m": "Al-Sadd SC",
+"v": "Al-Wakrah SC",
+"rodada": 19,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2014-02-06",
+"m": "Al-Arabi SC",
+"v": "Qatar SC",
+"rodada": 19,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2014-02-07",
+"m": "Al-Sailiya SC",
+"v": "Al-Khor SC",
+"rodada": 19,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2014-02-07",
+"m": "Al-Ahli SC",
+"v": "Al-Kharaitiyat SC",
+"rodada": 19,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2014-02-07",
+"m": "Al-Rayyan SC",
+"v": "Umm Salal SC",
+"rodada": 19,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2014-01-14",
+"m": "El-Jaish SC (- 2017)",
+"v": "Lekhwiya SC",
+"rodada": 20,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2014-02-13",
+"m": "Al-Sailiya SC",
+"v": "Al-Wakrah SC",
+"rodada": 20,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2014-02-13",
+"m": "Al-Arabi SC",
+"v": "Muaither SC",
+"rodada": 20,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2014-02-13",
+"m": "Umm Salal SC",
+"v": "Al-Khor SC",
+"rodada": 20,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2014-02-14",
+"m": "Al-Rayyan SC",
+"v": "Al-Kharaitiyat SC",
+"rodada": 20,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2014-02-14",
+"m": "Al-Ahli SC",
+"v": "Qatar SC",
+"rodada": 20,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2014-02-14",
+"m": "Al-Sadd SC",
+"v": "Al-Gharafa SC",
+"rodada": 20,
+"gm": 4,
+"gv": 2
+},
+{
+"data": "2014-02-20",
+"m": "Lekhwiya SC",
+"v": "Al-Wakrah SC",
+"rodada": 21,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2014-02-20",
+"m": "Al-Sadd SC",
+"v": "Al-Khor SC",
+"rodada": 21,
+"gm": 4,
+"gv": 2
+},
+{
+"data": "2014-02-20",
+"m": "El-Jaish SC (- 2017)",
+"v": "Qatar SC",
+"rodada": 21,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2014-02-20",
+"m": "Al-Rayyan SC",
+"v": "Al-Ahli SC",
+"rodada": 21,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2014-02-21",
+"m": "Al-Sailiya SC",
+"v": "Umm Salal SC",
+"rodada": 21,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2014-02-21",
+"m": "Al-Arabi SC",
+"v": "Al-Kharaitiyat SC",
+"rodada": 21,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2014-02-21",
+"m": "Al-Gharafa SC",
+"v": "Muaither SC",
+"rodada": 21,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2014-03-07",
+"m": "Al-Sailiya SC",
+"v": "El-Jaish SC (- 2017)",
+"rodada": 22,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2014-03-08",
+"m": "Al-Ahli SC",
+"v": "Lekhwiya SC",
+"rodada": 22,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2014-03-08",
+"m": "Qatar SC",
+"v": "Al-Rayyan SC",
+"rodada": 22,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2014-03-08",
+"m": "Al-Kharaitiyat SC",
+"v": "Muaither SC",
+"rodada": 22,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2014-03-08",
+"m": "Al-Arabi SC",
+"v": "Al-Sadd SC",
+"rodada": 22,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2014-03-09",
+"m": "Umm Salal SC",
+"v": "Al-Gharafa SC",
+"rodada": 22,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2014-03-09",
+"m": "Al-Khor SC",
+"v": "Al-Wakrah SC",
+"rodada": 22,
+"gm": 5,
+"gv": 0
+},
+{
+"data": "2014-03-22",
+"m": "Al-Wakrah SC",
+"v": "Al-Arabi SC",
+"rodada": 23,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2014-03-22",
+"m": "Al-Kharaitiyat SC",
+"v": "Umm Salal SC",
+"rodada": 23,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2014-03-22",
+"m": "Qatar SC",
+"v": "Al-Sailiya SC",
+"rodada": 23,
+"gm": 3,
+"gv": 3
+},
+{
+"data": "2014-03-23",
+"m": "Muaither SC",
+"v": "Al-Sadd SC",
+"rodada": 23,
+"gm": 1,
+"gv": 4
+},
+{
+"data": "2014-03-23",
+"m": "Al-Khor SC",
+"v": "Al-Ahli SC",
+"rodada": 23,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2014-03-23",
+"m": "Lekhwiya SC",
+"v": "Al-Rayyan SC",
+"rodada": 23,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2014-03-23",
+"m": "Al-Gharafa SC",
+"v": "El-Jaish SC (- 2017)",
+"rodada": 23,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2014-03-28",
+"m": "Al-Sadd SC",
+"v": "Al-Sailiya SC",
+"rodada": 24,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2014-03-28",
+"m": "El-Jaish SC (- 2017)",
+"v": "Al-Ahli SC",
+"rodada": 24,
+"gm": 4,
+"gv": 3
+},
+{
+"data": "2014-03-28",
+"m": "Al-Rayyan SC",
+"v": "Al-Arabi SC",
+"rodada": 24,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2014-03-28",
+"m": "Lekhwiya SC",
+"v": "Umm Salal SC",
+"rodada": 24,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2014-03-29",
+"m": "Al-Gharafa SC",
+"v": "Al-Kharaitiyat SC",
+"rodada": 24,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2014-03-29",
+"m": "Muaither SC",
+"v": "Al-Khor SC",
+"rodada": 24,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2014-03-29",
+"m": "Al-Wakrah SC",
+"v": "Qatar SC",
+"rodada": 24,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2014-04-05",
+"m": "Al-Gharafa SC",
+"v": "Al-Arabi SC",
+"rodada": 25,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2014-04-05",
+"m": "Al-Wakrah SC",
+"v": "Al-Ahli SC",
+"rodada": 25,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2014-04-05",
+"m": "Qatar SC",
+"v": "Umm Salal SC",
+"rodada": 25,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2014-04-05",
+"m": "Muaither SC",
+"v": "Al-Sailiya SC",
+"rodada": 25,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2014-04-06",
+"m": "Al-Khor SC",
+"v": "Al-Kharaitiyat SC",
+"rodada": 25,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2014-04-06",
+"m": "El-Jaish SC (- 2017)",
+"v": "Al-Rayyan SC",
+"rodada": 25,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2014-04-06",
+"m": "Lekhwiya SC",
+"v": "Al-Sadd SC",
+"rodada": 25,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2014-04-11",
+"m": "Al-Wakrah SC",
+"v": "Al-Gharafa SC",
+"rodada": 26,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2014-04-11",
+"m": "Muaither SC",
+"v": "Al-Rayyan SC",
+"rodada": 26,
+"gm": 2,
+"gv": 4
+},
+{
+"data": "2014-04-11",
+"m": "Al-Ahli SC",
+"v": "Al-Sailiya SC",
+"rodada": 26,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2014-04-11",
+"m": "Al-Khor SC",
+"v": "El-Jaish SC (- 2017)",
+"rodada": 26,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2014-04-11",
+"m": "Al-Kharaitiyat SC",
+"v": "Al-Sadd SC",
+"rodada": 26,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2014-04-11",
+"m": "Qatar SC",
+"v": "Lekhwiya SC",
+"rodada": 26,
+"gm": 5,
+"gv": 0
+},
+{
+"data": "2014-04-11",
+"m": "Umm Salal SC",
+"v": "Al-Arabi SC",
+"rodada": 26,
+"gm": 2,
+"gv": 3
+}
+]
