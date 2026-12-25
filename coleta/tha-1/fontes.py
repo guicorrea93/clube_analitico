@@ -3,7 +3,9 @@ escrita ("1996/97", "1997", "2020/21"): 1996/97 e 1997 terminam no mesmo ano.
 
 - rsssf_jogos(tp): jogos da página da RSSSF da temporada que são da 1ª divisão (as copas, a 2ª divisão e a repescagem
   ficam fora; ler_rsssf.py). Os abandonados sem placar dado ficam de fora. Fase "Liga", menos a fase final dos 4 primeiros de 1996/97 ("Championship Playoffs":
-  "Semifinais" e "Final"). Os jogos anulados ("[annulled]", os do Esan United, excluído em 2013) ficam de fora;
+  "Semifinais" e "Final"). Os jogos anulados ("[annulled]", os do Esan United, excluído em 2013) ficam de fora. Com
+  intervalo de datas na página ("23/25- 1-97"), "entre" leva os dois dias e a data fica a do 1º, só por dentro (D-228:
+  o pacote grava a data vazia; importar.py);
 - rsssf_tabelas(tp): a tabela final da liga (a primeira da página), com a cidade e as notas entre colchetes tiradas da
   observação;
 - ogol(tp): jogos do calendário do ogol (2009 em diante, menos 2016; só a fase de liga, R1, R2...; sem os sem placar).
@@ -81,7 +83,7 @@ def rsssf_jogos(tp: str) -> list[dict]:
                            prorrogacao=bool(re.search(r"(?i)aet|asdet|extra", j["obs"])), publico=publico,
                            rodada=int(rod.group(1)) if rod and fase == "Liga" else None, autores=autores,
                            obs_fonte=j["obs"], fase=fase, secao=j["secao"], bloco=j["bloco"], awd=j.get("awd", False),
-                           wo=j.get("wo", False), campo=j.get("campo")))
+                           wo=j.get("wo", False), campo=j.get("campo"), entre=j.get("entre")))
     return saida
 
 

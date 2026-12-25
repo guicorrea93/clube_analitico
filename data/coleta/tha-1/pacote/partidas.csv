@@ -30,11 +30,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 199697-0029,1996/97,Liga,,,1997-01-11,,Port,Navy,3,1,,,,,,,RSSSF,thai97,,
 199697-0030,1996/97,Liga,,,1997-01-11,,Thailand Tobacco Monopoly,Bangkok Bank of Commerce,1,0,,,,,,,RSSSF,thai97,,
 199697-0031,1996/97,Liga,,,1997-01-11,,Rajvithi,Krung Thai Bank,2,1,,,,,,,RSSSF,thai97,,
-199697-0032,1996/97,Liga,,,1997-01-23,,Port,Rajvithi,3,1,,,,,,,RSSSF,thai97,,"divergência: a RSSSF dá os jogos de 23 e 25/01/1997 num bloco só (""23/25- 1-97""), e o pacote põe todos no dia 23; o Port tem dois jogos no bloco, um deles deve ser de 25/01 (THA1-013)"
-199697-0033,1996/97,Liga,,,1997-01-23,,Navy,Police United,0,0,,,,,,,RSSSF,thai97,,"divergência: a RSSSF dá os jogos de 23 e 25/01/1997 num bloco só (""23/25- 1-97""), e o pacote põe todos no dia 23; o Navy tem dois jogos no bloco, um deles deve ser de 25/01 (THA1-013)"
-199697-0034,1996/97,Liga,,,1997-01-23,,Bangkok Bank,Army United,1,0,,,,,,,RSSSF,thai97,,
-199697-0035,1996/97,Liga,,,1997-01-23,,Thai Farmers Bank,Navy,1,0,,,,,,,RSSSF,thai97,,"divergência: a RSSSF dá os jogos de 23 e 25/01/1997 num bloco só (""23/25- 1-97""), e o pacote põe todos no dia 23; o Navy tem dois jogos no bloco, um deles deve ser de 25/01 (THA1-013)"
-199697-0036,1996/97,Liga,,,1997-01-23,,TOT,Port,0,0,,,,,,,RSSSF,thai97,,"divergência: a RSSSF dá os jogos de 23 e 25/01/1997 num bloco só (""23/25- 1-97""), e o pacote põe todos no dia 23; o Port tem dois jogos no bloco, um deles deve ser de 25/01 (THA1-013)"
+199697-0032,1996/97,Liga,,,,,Port,Rajvithi,3,1,,,,,,,RSSSF,thai97,,"data entre 23 e 25/01 (a página dá só o intervalo); divergência: a RSSSF dá os jogos de 23 e 25/01/1997 num bloco só (""23/25- 1-97""); o Port tem dois jogos no bloco, um deles deve ser de 25/01 (THA1-013)"
+199697-0033,1996/97,Liga,,,,,Navy,Police United,0,0,,,,,,,RSSSF,thai97,,"data entre 23 e 25/01 (a página dá só o intervalo); divergência: a RSSSF dá os jogos de 23 e 25/01/1997 num bloco só (""23/25- 1-97""); o Navy tem dois jogos no bloco, um deles deve ser de 25/01 (THA1-013)"
+199697-0034,1996/97,Liga,,,,,Bangkok Bank,Army United,1,0,,,,,,,RSSSF,thai97,,data entre 23 e 25/01 (a página dá só o intervalo)
+199697-0035,1996/97,Liga,,,,,Thai Farmers Bank,Navy,1,0,,,,,,,RSSSF,thai97,,"data entre 23 e 25/01 (a página dá só o intervalo); divergência: a RSSSF dá os jogos de 23 e 25/01/1997 num bloco só (""23/25- 1-97""); o Navy tem dois jogos no bloco, um deles deve ser de 25/01 (THA1-013)"
+199697-0036,1996/97,Liga,,,,,TOT,Port,0,0,,,,,,,RSSSF,thai97,,"data entre 23 e 25/01 (a página dá só o intervalo); divergência: a RSSSF dá os jogos de 23 e 25/01/1997 num bloco só (""23/25- 1-97""); o Port tem dois jogos no bloco, um deles deve ser de 25/01 (THA1-013)"
 199697-0037,1996/97,Liga,,,1997-01-30,,Bangkok Bank,Navy,2,0,,,,,,,RSSSF,thai97,,
 199697-0038,1996/97,Liga,,,1997-01-30,,TOT,Police United,4,1,,,,,,,RSSSF,thai97,,
 199697-0039,1996/97,Liga,,,1997-01-30,,RBAC,Rajvithi,4,1,,,,,,,RSSSF,thai97,,
@@ -489,7 +489,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200304-0032,2003/04,Liga,,9,2004-03-06,,Krung Thai Bank,BBCU,6,1,,,,,,,RSSSF,thai04,,
 200304-0033,2003/04,Liga,,,2004-03-07,,Port,Super Power Samut Prakan,5,4,,,,,,,RSSSF,thai04,,
 200304-0034,2003/04,Liga,,,2004-03-07,,Navy,Bangkok Bank,1,2,,,,,,,RSSSF,thai04,,
-200304-0035,2003/04,Liga,,,2004-03-07,,Thailand Tobacco Monopoly,Air Force United,0,0,,,,,,,RSSSF,thai04,,
+200304-0035,2003/04,Liga,,,2004-03-11,,Thailand Tobacco Monopoly,Air Force United,0,0,,,,,,,RSSSF,thai04,,"corrigido: data do Soccerway (thai-league-1-2003-2004: TTM Chiangmai 0-0 Air Force Central em 11/03/2004, 20:00); a RSSSF dá só o intervalo ""[Mar 7-11?]"" (""date replay unknown"") para o replay do jogo abandonado em 06/03 (D-228)"
 200304-0036,2003/04,Liga,,6,2004-03-12,,Air Force United,Police Tero,0,0,,,,,,,RSSSF,thai04,,
 200304-0037,2003/04,Liga,,6,2004-03-14,,Navy,Krung Thai Bank,0,1,,,,,,,RSSSF,thai04,,
 200304-0038,2003/04,Liga,,6,2004-03-14,,BBCU,Super Power Samut Prakan,1,2,,,,,,,RSSSF,thai04,,

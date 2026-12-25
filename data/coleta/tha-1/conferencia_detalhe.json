@@ -6,15 +6,16 @@
 "tabela RSSSF x Wikipédia, Singha-Thamrongthai: 34 1-6-27 26-111 x 34 1-6-27 26-101"
 ],
 "obs": [
-"primeira edição da liga, 18 clubes em turno e returno; os 4 primeiros jogaram a fase final (semifinais e final em jogo único) e o Bangkok Bank foi campeão; a RSSSF só tem 43 jogos da fase de liga (\"known results\") e a tabela (os do bloco \"23/25- 1-97\" ficam com o dia 23; 2 abandonados, sem resultado, ficam de fora)",
+"primeira edição da liga, 18 clubes em turno e returno; os 4 primeiros jogaram a fase final (semifinais e final em jogo único) e o Bangkok Bank foi campeão; a RSSSF só tem 43 jogos da fase de liga (\"known results\") e a tabela (os do bloco \"23/25- 1-97\" ficam sem data, D-228; 2 abandonados, sem resultado, ficam de fora)",
 "A tabela da RSSSF não fecha (848 gols marcados e 857 sofridos; a própria RSSSF avisa: \"total GD -5 (mistake with RTAF?)\"), e a linha do Royal Thai Air Force (14-12-8, 60-50) é igual à do Royal Thai Army; a Wikipédia en e a th dão ao Air Force 48-35 e ao Singha-Thamrongthai 26-101 (a RSSSF, 26-111), números que ficam na classificação (TABELA_CORRIGE; THA1-018), mas também não fecham (836 a 832); a th dá ainda Sinthana 45-53 e Police 51-39 (a RSSSF e a en, 45-45 e 53-39), que ficam como estão (só uma fonte); a tabela da federação (fat.or.th/web/tpl1996.php, arquivo de 25/02/2008), a fonte da en e da th, dá os mesmos números da th e também não fecha (834 marcados e 840 sofridos): nenhuma fonte achada fecha a tabela",
 "TOT x Bangkok Bank (1997-01-08): divergência: a RSSSF dá os dois jogos do par em dias seguidos (TOT 1-1 Bangkok Bank em 08/01 e Bangkok Bank 0-0 TOT em 09/01/1997), e o par ainda se encontra na semifinal; um dos dois pode ser de outra competição; nenhuma outra fonte tem os jogos da fase de liga de 1996/97 (THA1-013)",
 "Bangkok Bank x TOT (1997-01-09): divergência: a RSSSF dá os dois jogos do par em dias seguidos (TOT 1-1 Bangkok Bank em 08/01 e Bangkok Bank 0-0 TOT em 09/01/1997), e o par ainda se encontra na semifinal; um dos dois pode ser de outra competição; nenhuma outra fonte tem os jogos da fase de liga de 1996/97 (THA1-013)",
-"Port x Rajvithi (1997-01-23): divergência: a RSSSF dá os jogos de 23 e 25/01/1997 num bloco só (\"23/25- 1-97\"), e o pacote põe todos no dia 23; o Port tem dois jogos no bloco, um deles deve ser de 25/01 (THA1-013)",
-"Navy x Police United (1997-01-23): divergência: a RSSSF dá os jogos de 23 e 25/01/1997 num bloco só (\"23/25- 1-97\"), e o pacote põe todos no dia 23; o Navy tem dois jogos no bloco, um deles deve ser de 25/01 (THA1-013)",
-"Thai Farmers Bank x Navy (1997-01-23): divergência: a RSSSF dá os jogos de 23 e 25/01/1997 num bloco só (\"23/25- 1-97\"), e o pacote põe todos no dia 23; o Navy tem dois jogos no bloco, um deles deve ser de 25/01 (THA1-013)",
-"TOT x Port (1997-01-23): divergência: a RSSSF dá os jogos de 23 e 25/01/1997 num bloco só (\"23/25- 1-97\"), e o pacote põe todos no dia 23; o Port tem dois jogos no bloco, um deles deve ser de 25/01 (THA1-013)",
-"classificação: campeão, vice e semifinalistas pela fase final, os demais pela tabela da fase de liga; os números são os da fase de liga"
+"Port x Rajvithi (data entre 23 e 25/01): divergência: a RSSSF dá os jogos de 23 e 25/01/1997 num bloco só (\"23/25- 1-97\"); o Port tem dois jogos no bloco, um deles deve ser de 25/01 (THA1-013)",
+"Navy x Police United (data entre 23 e 25/01): divergência: a RSSSF dá os jogos de 23 e 25/01/1997 num bloco só (\"23/25- 1-97\"); o Navy tem dois jogos no bloco, um deles deve ser de 25/01 (THA1-013)",
+"Thai Farmers Bank x Navy (data entre 23 e 25/01): divergência: a RSSSF dá os jogos de 23 e 25/01/1997 num bloco só (\"23/25- 1-97\"); o Navy tem dois jogos no bloco, um deles deve ser de 25/01 (THA1-013)",
+"TOT x Port (data entre 23 e 25/01): divergência: a RSSSF dá os jogos de 23 e 25/01/1997 num bloco só (\"23/25- 1-97\"); o Port tem dois jogos no bloco, um deles deve ser de 25/01 (THA1-013)",
+"classificação: campeão, vice e semifinalistas pela fase final, os demais pela tabela da fase de liga; os números são os da fase de liga",
+"D-228: 5 jogo(s) sem data, com \"data entre ...\" na observação (a página da RSSSF dá só o intervalo)"
 ],
 "conf": {},
 "fonte_jogos": "RSSSF",
@@ -88,7 +89,8 @@
 "temporada": "2003/04",
 "difs": [],
 "obs": [
-"Air Force United x Bangkok United (2004-02-27): corrigido: o Soccerway (thai-league-1-2003-2004) dá Bangkok United 3-0 Air Force United na mesma data; a RSSSF repete o mandante do outro jogo do par (THA1-006)"
+"Air Force United x Bangkok United (2004-02-27): corrigido: o Soccerway (thai-league-1-2003-2004) dá Bangkok United 3-0 Air Force United na mesma data; a RSSSF repete o mandante do outro jogo do par (THA1-006)",
+"Thailand Tobacco Monopoly x Air Force United (data entre 7 e 11/03): corrigido: data do Soccerway (thai-league-1-2003-2004: TTM Chiangmai 0-0 Air Force Central em 11/03/2004, 20:00); a RSSSF dá só o intervalo \"[Mar 7-11?]\" (\"date replay unknown\") para o replay do jogo abandonado em 06/03 (D-228)"
 ],
 "conf": {},
 "fonte_jogos": "RSSSF",

@@ -175,17 +175,27 @@ JOGO_CORRIGE.update({
         "rodada": 13, "motivo": "o ogol dá a rodada 12; a RSSSF (thai2019) e o transfermarkt (saison_id 2018) dão a 13 (THA1-011)"},
 })
 
-# THA1-013: 1996/97, só a RSSSF tem os jogos ("known results"); nada muda, fica a nota
+# THA1-013: 1996/97, só a RSSSF tem os jogos ("known results"); nada muda, fica a nota. Desde a D-228 (25/12/2026) os
+# jogos do bloco "23/25- 1-97" ficam sem data no pacote; a chave usa o 1º dia, que só serve por dentro
 _JAN97 = ("a RSSSF dá os dois jogos do par em dias seguidos (TOT 1-1 Bangkok Bank em 08/01 e Bangkok Bank 0-0 TOT em "
           "09/01/1997), e o par ainda se encontra na semifinal; um dos dois pode ser de outra competição; nenhuma outra fonte "
           "tem os jogos da fase de liga de 1996/97 (THA1-013)")
-_BLOCO = ("a RSSSF dá os jogos de 23 e 25/01/1997 num bloco só (\"23/25- 1-97\"), e o pacote põe todos no dia 23; o {c} tem "
-          "dois jogos no bloco, um deles deve ser de 25/01 (THA1-013)")
+_BLOCO = ("a RSSSF dá os jogos de 23 e 25/01/1997 num bloco só (\"23/25- 1-97\"); o {c} tem dois jogos no bloco, um "
+          "deles deve ser de 25/01 (THA1-013)")
 for _k, _c in ((("1996/97", "1997-01-08", "TOT", "Bangkok Bank"), None), (("1996/97", "1997-01-09", "Bangkok Bank", "TOT"), None),
                (("1996/97", "1997-01-23", "Port", "Rajvithi"), "Port"), (("1996/97", "1997-01-23", "TOT", "Port"), "Port"),
                (("1996/97", "1997-01-23", "Navy", "Police United"), "Navy"),
                (("1996/97", "1997-01-23", "Thai Farmers Bank", "Navy"), "Navy")):
     JOGO_CORRIGE[_k] = {"fonte": "RSSSF", "motivo": _JAN97 if _c is None else _BLOCO.format(c=_c)}
+
+# D-228 (25/12/2026): a RSSSF (thai04) dá o replay do jogo abandonado em 06/03/2004 (0-0 aos 24', falta de luz) só com o
+# intervalo "[Mar 7-11?]" ("date replay unknown"); o Soccerway (cache da revisão, data/cache/revisao/THA1/
+# sw_2003-2004.html) dá o dia exato, com o mesmo par e o mesmo placar: fica o dia (não é caso de data vazia)
+JOGO_CORRIGE[("2003/04", "2004-03-07", "Thailand Tobacco Monopoly", "Air Force United")] = {
+    "fonte": "RSSSF", "data": "2004-03-11",
+    "motivo": "data do Soccerway (thai-league-1-2003-2004: TTM Chiangmai 0-0 Air Force Central em 11/03/2004, 20:00); a "
+              "RSSSF dá só o intervalo \"[Mar 7-11?]\" (\"date replay unknown\") para o replay do jogo abandonado em 06/03 "
+              "(D-228)"}
 
 TABELA_RSSSF = {
     "1996/97": "A tabela da RSSSF não fecha (848 gols marcados e 857 sofridos; a própria RSSSF avisa: \"total GD -5 "

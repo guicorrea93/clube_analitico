@@ -18,6 +18,9 @@
   (tm_rodadas.py; só os jogos com o mesmo placar e com os gols somando o placar), estádio e público de 2019 em diante pelo
   site oficial da Thai League (site_oficial.py; o público dele vale sobre o do transfermarkt); o jogo que faltava em
   2001/02 pelo Soccerway (explicacoes.JOGO_NOVO).
+- D-228 (25/12/2026): jogo com intervalo de datas na página da RSSSF fica sem data, com "data entre ... (a página dá
+  só o intervalo)" na observação (o 1º dia fica só por dentro, para a ordem e os ids); 1996/97, o bloco "23/25- 1-97".
+  Com o dia exato de outra fonte, fica o dia: o replay de 2003/04 ("[Mar 7-11?]") pelo Soccerway (JOGO_CORRIGE).
 
 Uso: python coleta/tha-1/importar.py [temporada ...]   (ex.: 1996/97 2016)
 """
@@ -51,7 +54,7 @@ USADAS: set = set()   # chaves do JOGO_CORRIGE que acharam o jogo (as outras sã
 TEXTO_TEMPORADA = {
     "1996/97": "primeira edição da liga, 18 clubes em turno e returno; os 4 primeiros jogaram a fase final (semifinais e "
                "final em jogo único) e o Bangkok Bank foi campeão; a RSSSF só tem 43 jogos da fase de liga (\"known "
-               "results\") e a tabela (os do bloco \"23/25- 1-97\" ficam com o dia 23; 2 abandonados, sem resultado, "
+               "results\") e a tabela (os do bloco \"23/25- 1-97\" ficam sem data, D-228; 2 abandonados, sem resultado, "
                "ficam de fora)",
     "1997": "temporada de 12 clubes, de abril a outubro de 1997; sem os jogos (a RSSSF não tem página e o ogol não tem os "
             "jogos): só a tabela da Wikipédia",
@@ -150,9 +153,12 @@ def edicao(of: dict) -> dict:
             muda = {x: v for x, v in c.items() if x in ("mandante", "visitante", "gm", "gv", "data", "rodada")}
             if "mandante" in muda:
                 j["lados_fonte"] = (j["mandante"], j["visitante"], j["gm"], j["gv"])
-            r["obs"].append(f"{j['mandante']} x {j['visitante']} ({j['data']}): " + ("corrigido: " if muda else "divergência: ")
+            quando = F.ler_rsssf.entre(*j["entre"]).split(" (")[0] if j.get("entre") else j["data"]
+            r["obs"].append(f"{j['mandante']} x {j['visitante']} ({quando}): " + ("corrigido: " if muda else "divergência: ")
                             + c["motivo"])
             j.update(muda, corrigido=bool(muda))
+            if "data" in muda:   # o dia exato de outra fonte no lugar do intervalo (D-228)
+                j["entre"] = None
             j["obs"].append(("corrigido: " if muda else "divergência: ") + c["motivo"])
     extra = [j for j in rj if j["fase"] != "Liga"]   # fase final de 1996/97
     rj = [j for j in rj if j["fase"] == "Liga"]
@@ -261,7 +267,7 @@ def edicao(of: dict) -> dict:
         trocadas = 0
         for j in liga:
             x = idx.get(id(j))
-            if j["fonte"] != "ogol" or not j["data"] or not x or not x["data"]:
+            if j["fonte"] != "ogol" or not j["data"] or not x or not x["data"] or x.get("entre"):
                 continue
             fora = not (f"{ini}-01-01" <= j["data"] <= f"{fim + (1 if ini == fim else 0)}-08-31")
             dias = abs((date.fromisoformat(x["data"]) - date.fromisoformat(j["data"])).days)
@@ -277,7 +283,7 @@ def edicao(of: dict) -> dict:
         trocadas = 0
         for j in liga:
             x = idx.get(id(j))
-            if j["fonte"] != "ogol" or not x or not x["data"] or x["data"] == j["data"]:
+            if j["fonte"] != "ogol" or not x or not x["data"] or x["data"] == j["data"] or x.get("entre"):
                 continue
             dobra = any(dias_do_clube[(c, j["data"])] > 1 for c in (j["mandante"], j["visitante"]))
             livre = all(dias_do_clube[(c, x["data"])] == 0 for c in (j["mandante"], j["visitante"]))
@@ -568,6 +574,10 @@ def main() -> None:
     for r in res:
         of, tp = r["of"], r["tp"]
         ini, fim = anos(tp)
+        n_entre = sum(1 for j in r["jogos"] if j.get("entre"))
+        if n_entre:   # D-228
+            r["obs"].append(f"D-228: {n_entre} jogo(s) sem data, com \"data entre ...\" na observação (a página da RSSSF dá "
+                            "só o intervalo)")
         ed_l.append({"temporada": tp, "ano_inicio": ini, "ano_fim": fim, "nome_oficial": nome_oficial(tp, titulos),
                      "num_clubes": r["n"] or "", "pontos_vitoria": r["pv"] or "", "formato": r["formato"],
                      "campeao": of["campeao"] or "", "vice": of["vice"] or "",
@@ -581,7 +591,7 @@ def main() -> None:
         jogos = sorted(r["jogos"], key=lambda j: (ORDEM_FASE[j["fase"]], j["data"] or "", j.get("rodada") or 0))
         for k, j in enumerate(jogos, 1):
             pid = f"{tp.replace('/', '')}-{k:04d}"
-            obs = list(j["obs"])
+            obs = ([F.ler_rsssf.entre(*j["entre"])] if j.get("entre") else []) + list(j["obs"])   # D-228
             if j["prorrogacao"]:
                 obs.append("com prorrogação")
             if j["pm"] is not None:
@@ -592,7 +602,8 @@ def main() -> None:
                 esp = "awd"
                 obs.append("decidido fora de campo: placar dado" + (f"; {j['campo'][0]}-{j['campo'][1]} em campo" if j.get("campo") else "")
                            + (f" (RSSSF: {j['obs_fonte']})" if j.get("obs_fonte") else ""))
-            pa_l.append({"id": pid, "temporada": tp, "fase": j["fase"], "grupo": j["grupo"], "rodada": j["rodada"], "data": j["data"],
+            pa_l.append({"id": pid, "temporada": tp, "fase": j["fase"], "grupo": j["grupo"], "rodada": j["rodada"],
+                         "data": None if j.get("entre") else j["data"],
                          "hora": j.get("hora"), "mandante": j["mandante"], "visitante": j["visitante"], "gols_mandante": j["gm"],
                          "gols_visitante": j["gv"], "penaltis_mandante": j["pm"], "penaltis_visitante": j["pv"],
                          "resultado_especial": esp, "estadio": j.get("estadio"), "cidade": "", "publico": j.get("publico"),

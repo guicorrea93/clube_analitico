@@ -41,7 +41,7 @@ fonte de 25/12/2026: transfermarkt, páginas de rodada ("spieltag", 415 páginas
 League (API pública do thaileague.co.th, 2019 a 2025/26; `site_oficial.py`, `data/coleta/tha-1/thaileague/`): estádio
 ({n_est} jogos) e público; a federação (fat.or.th/web/tplAAAA.php, 1996 a 2007, pelo archive.org): tabela oficial e o
 artilheiro de 1997; o Soccerway pelo feed completo da temporada (o jogo que faltava em 2001/02, conferências de 2011 e
-2012); a lista de artilheiros por temporada da Wikipédia th (artigo "ไทยลีก": 1997, 2010 e 2011).
+2012; e, pela D-228, a data do replay de 2003/04, do cache da revisão); a lista de artilheiros por temporada da Wikipédia th (artigo "ไทยลีก": 1997, 2010 e 2011).
 
 **Clubes:** {n_cl}. Nome atual (ou o último), sem patrocinador. Identidade pela regra D-29 a, pelos artigos dos clubes
 (motivos no `coleta/tha-1/clubes_tha.py`): Buriram United = PEA; Samut Prakan City = Pattaya United = Coke-Bangpra;
@@ -63,6 +63,9 @@ o transfermarkt, a Wikipédia th ou a federação dão o mesmo jogador com os me
 ainda não tem, pela soma dos gols do transfermarkt e pela th. Hora: a da Tailândia (o ogol dá a de Brasília; igual à do
 site oficial em 1.669 de 1.678 jogos de 2019 a 2025/26). Autores dos gols do transfermarkt só nos jogos com o mesmo
 placar e com os gols somando o placar; público do site oficial (2019 em diante) e do transfermarkt (2013 a 2018).
+Data (regra D-228, 25/12/2026): jogo com intervalo de datas na página da RSSSF fica sem data, com "data entre X e Y (a
+página dá só o intervalo)" na observação: {n_d228} jogos (1996/97, o bloco "23/25- 1-97"); com o dia exato de outra
+fonte, fica o dia: o replay de 2003/04 ("[Mar 7-11?]") em 11/03/2004, pelo Soccerway.
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; os placares
 do ogol contra os da RSSSF e os que ficam contra a matriz da Wikipédia; os placares contra os do transfermarkt e do
@@ -91,6 +94,7 @@ def main() -> None:
     out = [CABECALHO.format(n_ed=len(ed), n_cl=len(clubes), n_j=len(part), n_g=len(gols), n_tm=len(tm),
                             n_tm_j=len({g["partida_id"] for g in tm}), n_est=sum(1 for p in part if p["estadio"]),
                             n_pub=sum(1 for p in part if p["publico"]),
+                            n_d228=sum(1 for p in part if p["observacao"].startswith("data entre ")),
                             titulos=", ".join(f"{c} {n}" for c, n in tit.most_common()),
                             sem_jogos=f"{len(sem)} ({', '.join(sem)})").strip(), "",
            "| Temporada | Clubes | Jogos | Gols | c/ autor | Fonte dos jogos | Campeão | Vice |", "|---|---|---|---|---|---|---|---|"]

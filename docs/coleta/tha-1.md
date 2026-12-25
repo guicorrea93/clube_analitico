@@ -24,7 +24,7 @@ fonte de 25/12/2026: transfermarkt, páginas de rodada ("spieltag", 415 páginas
 League (API pública do thaileague.co.th, 2019 a 2025/26; `site_oficial.py`, `data/coleta/tha-1/thaileague/`): estádio
 (1679 jogos) e público; a federação (fat.or.th/web/tplAAAA.php, 1996 a 2007, pelo archive.org): tabela oficial e o
 artilheiro de 1997; o Soccerway pelo feed completo da temporada (o jogo que faltava em 2001/02, conferências de 2011 e
-2012); a lista de artilheiros por temporada da Wikipédia th (artigo "ไทยลีก": 1997, 2010 e 2011).
+2012; e, pela D-228, a data do replay de 2003/04, do cache da revisão); a lista de artilheiros por temporada da Wikipédia th (artigo "ไทยลีก": 1997, 2010 e 2011).
 
 **Clubes:** 54. Nome atual (ou o último), sem patrocinador. Identidade pela regra D-29 a, pelos artigos dos clubes
 (motivos no `coleta/tha-1/clubes_tha.py`): Buriram United = PEA; Samut Prakan City = Pattaya United = Coke-Bangpra;
@@ -46,6 +46,9 @@ o transfermarkt, a Wikipédia th ou a federação dão o mesmo jogador com os me
 ainda não tem, pela soma dos gols do transfermarkt e pela th. Hora: a da Tailândia (o ogol dá a de Brasília; igual à do
 site oficial em 1.669 de 1.678 jogos de 2019 a 2025/26). Autores dos gols do transfermarkt só nos jogos com o mesmo
 placar e com os gols somando o placar; público do site oficial (2019 em diante) e do transfermarkt (2013 a 2018).
+Data (regra D-228, 25/12/2026): jogo com intervalo de datas na página da RSSSF fica sem data, com "data entre X e Y (a
+página dá só o intervalo)" na observação: 5 jogos (1996/97, o bloco "23/25- 1-97"); com o dia exato de outra
+fonte, fica o dia: o replay de 2003/04 ("[Mar 7-11?]") em 11/03/2004, pelo Soccerway.
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; os placares
 do ogol contra os da RSSSF e os que ficam contra a matriz da Wikipédia; os placares contra os do transfermarkt e do
@@ -94,15 +97,16 @@ transfermarkt só mostra os vermelhos nas páginas de rodada; os amarelos ficam 
 
 - Formato: pontos corridos, 18 clubes, e fase final dos 4 primeiros (semifinais e final) (jogos incompletos).
 - Jogos: RSSSF.
-- primeira edição da liga, 18 clubes em turno e returno; os 4 primeiros jogaram a fase final (semifinais e final em jogo único) e o Bangkok Bank foi campeão; a RSSSF só tem 43 jogos da fase de liga ("known results") e a tabela (os do bloco "23/25- 1-97" ficam com o dia 23; 2 abandonados, sem resultado, ficam de fora).
+- primeira edição da liga, 18 clubes em turno e returno; os 4 primeiros jogaram a fase final (semifinais e final em jogo único) e o Bangkok Bank foi campeão; a RSSSF só tem 43 jogos da fase de liga ("known results") e a tabela (os do bloco "23/25- 1-97" ficam sem data, D-228; 2 abandonados, sem resultado, ficam de fora).
 - A tabela da RSSSF não fecha (848 gols marcados e 857 sofridos; a própria RSSSF avisa: "total GD -5 (mistake with RTAF?)"), e a linha do Royal Thai Air Force (14-12-8, 60-50) é igual à do Royal Thai Army; a Wikipédia en e a th dão ao Air Force 48-35 e ao Singha-Thamrongthai 26-101 (a RSSSF, 26-111), números que ficam na classificação (TABELA_CORRIGE; THA1-018), mas também não fecham (836 a 832); a th dá ainda Sinthana 45-53 e Police 51-39 (a RSSSF e a en, 45-45 e 53-39), que ficam como estão (só uma fonte); a tabela da federação (fat.or.th/web/tpl1996.php, arquivo de 25/02/2008), a fonte da en e da th, dá os mesmos números da th e também não fecha (834 marcados e 840 sofridos): nenhuma fonte achada fecha a tabela.
 - TOT x Bangkok Bank (1997-01-08): divergência: a RSSSF dá os dois jogos do par em dias seguidos (TOT 1-1 Bangkok Bank em 08/01 e Bangkok Bank 0-0 TOT em 09/01/1997), e o par ainda se encontra na semifinal; um dos dois pode ser de outra competição; nenhuma outra fonte tem os jogos da fase de liga de 1996/97 (THA1-013).
 - Bangkok Bank x TOT (1997-01-09): divergência: a RSSSF dá os dois jogos do par em dias seguidos (TOT 1-1 Bangkok Bank em 08/01 e Bangkok Bank 0-0 TOT em 09/01/1997), e o par ainda se encontra na semifinal; um dos dois pode ser de outra competição; nenhuma outra fonte tem os jogos da fase de liga de 1996/97 (THA1-013).
-- Port x Rajvithi (1997-01-23): divergência: a RSSSF dá os jogos de 23 e 25/01/1997 num bloco só ("23/25- 1-97"), e o pacote põe todos no dia 23; o Port tem dois jogos no bloco, um deles deve ser de 25/01 (THA1-013).
-- Navy x Police United (1997-01-23): divergência: a RSSSF dá os jogos de 23 e 25/01/1997 num bloco só ("23/25- 1-97"), e o pacote põe todos no dia 23; o Navy tem dois jogos no bloco, um deles deve ser de 25/01 (THA1-013).
-- Thai Farmers Bank x Navy (1997-01-23): divergência: a RSSSF dá os jogos de 23 e 25/01/1997 num bloco só ("23/25- 1-97"), e o pacote põe todos no dia 23; o Navy tem dois jogos no bloco, um deles deve ser de 25/01 (THA1-013).
-- TOT x Port (1997-01-23): divergência: a RSSSF dá os jogos de 23 e 25/01/1997 num bloco só ("23/25- 1-97"), e o pacote põe todos no dia 23; o Port tem dois jogos no bloco, um deles deve ser de 25/01 (THA1-013).
+- Port x Rajvithi (data entre 23 e 25/01): divergência: a RSSSF dá os jogos de 23 e 25/01/1997 num bloco só ("23/25- 1-97"); o Port tem dois jogos no bloco, um deles deve ser de 25/01 (THA1-013).
+- Navy x Police United (data entre 23 e 25/01): divergência: a RSSSF dá os jogos de 23 e 25/01/1997 num bloco só ("23/25- 1-97"); o Navy tem dois jogos no bloco, um deles deve ser de 25/01 (THA1-013).
+- Thai Farmers Bank x Navy (data entre 23 e 25/01): divergência: a RSSSF dá os jogos de 23 e 25/01/1997 num bloco só ("23/25- 1-97"); o Navy tem dois jogos no bloco, um deles deve ser de 25/01 (THA1-013).
+- TOT x Port (data entre 23 e 25/01): divergência: a RSSSF dá os jogos de 23 e 25/01/1997 num bloco só ("23/25- 1-97"); o Port tem dois jogos no bloco, um deles deve ser de 25/01 (THA1-013).
 - classificação: campeão, vice e semifinalistas pela fase final, os demais pela tabela da fase de liga; os números são os da fase de liga.
+- D-228: 5 jogo(s) sem data, com "data entre ..." na observação (a página da RSSSF dá só o intervalo).
 - Diferenças: tabela RSSSF x Wikipédia, Air Force United: 34 14-12-8 60-50 x 34 14-12-8 48-35; tabela RSSSF x Wikipédia, Singha-Thamrongthai: 34 1-6-27 26-111 x 34 1-6-27 26-101.
 - Artilheiro: Ampon Ampansuwan (TOT), 21.
 
@@ -158,6 +162,7 @@ transfermarkt só mostra os vermelhos nas páginas de rodada; os amarelos ficam 
 - Formato: pontos corridos, 10 clubes.
 - Jogos: RSSSF.
 - Air Force United x Bangkok United (2004-02-27): corrigido: o Soccerway (thai-league-1-2003-2004) dá Bangkok United 3-0 Air Force United na mesma data; a RSSSF repete o mandante do outro jogo do par (THA1-006).
+- Thailand Tobacco Monopoly x Air Force United (data entre 7 e 11/03): corrigido: data do Soccerway (thai-league-1-2003-2004: TTM Chiangmai 0-0 Air Force Central em 11/03/2004, 20:00); a RSSSF dá só o intervalo "[Mar 7-11?]" ("date replay unknown") para o replay do jogo abandonado em 06/03 (D-228).
 - Artilheiro: Vimol Jankam (Super Power Samut Prakan), 14.
 
 ### 2004/05
