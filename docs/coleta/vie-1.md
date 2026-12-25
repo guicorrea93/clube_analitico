@@ -6,9 +6,10 @@ Gerado por `python coleta/vie-1/relatorio.py` depois do `importar.py`. Pacote em
 de campeões da RSSSF, a liga nacional unificada; 2026/27, em andamento, fica de fora), completo em duas partes: a 1
 com as temporadas de tabela única (1997, 1998 e de 1999/00 a 2025/26, menos 2020 e 2023); a 2 com 2021 (abandonada)
 e as em fases: 1980 a 1985 pela RSSSF (grupos, segunda fase, mata-mata; a classificação pela tabela agregada da
-RSSSF), 1986 a 1996 pela Wikipédia (as tabelas dos grupos, quase sempre com a fonte VFF, e os jogos do mata-mata), 2020
+RSSSF), 1986 a 1996 pela Wikipédia (as tabelas dos grupos, quase sempre com a fonte VFF, e os jogos do mata-mata; os
+jogos de 3 grupos de 1987 e 1989 pelo PDF da VFF), 2020
 e 2023 pela RSSSF (a segunda fase em dois grupos, com os pontos da primeira). Campeão e vice: a lista da RSSSF
-(`vietchamp.html`; o vice de 1991 pela Wikipédia). Títulos: Thể Công-Viettel 6, Hà Nội 6, Thành phố Hồ Chí Minh 4, Bình Dương 4, Nam Định 3, Đà Nẵng 3, Sông Lam Nghệ An 3, Đồng Tháp 2, Hoàng Anh Gia Lai 2, Long An 2, Công An Hà Nội 2, Hà Nội (1956) 1, Công An Hà Nội (1956) 1, Hải Quan 1, Công An TP Hồ Chí Minh (1979) 1, Quảng Nam 1.
+(`vietchamp.html`; o vice de 1991 pela Wikipédia e pelo PDF da VFF). Títulos: Thể Công-Viettel 6, Hà Nội 6, Thành phố Hồ Chí Minh 4, Bình Dương 4, Nam Định 3, Đà Nẵng 3, Sông Lam Nghệ An 3, Đồng Tháp 2, Hoàng Anh Gia Lai 2, Long An 2, Công An Hà Nội 2, Hà Nội (1956) 1, Công An Hà Nội (1956) 1, Hải Quan 1, Công An TP Hồ Chí Minh (1979) 1, Quảng Nam 1.
 
 **Fora do pacote:** a copa (Cúp QG), a supercopa, a Dunhill Cup, a 2ª, a 3ª e a 4ª divisão, as repescagens de acesso;
 as ligas do Norte e do Sul (1955-1975) e as regionais de 1976 a 1979; os anos sem liga (1988 e 1999).
@@ -17,7 +18,13 @@ as ligas do Norte e do Sul (1955-1975) e as regionais de 1976 a 1979; os anos se
 com as datas de 1999/00 em diante, e os autores de 2004 a 2007 e de parte de 2009; 2011 e 2012 só com a tabela);
 ogol (competição "liga-vietnamita", jogos de 2009 em diante, `data/coleta/vie-1/ogol/` e `data/cache/ogol-vie-1/`);
 Wikipédia em inglês (artigos das temporadas, com a tabela e, de 2011 em diante, a matriz de resultados; os artigos dos
-clubes, em `data/coleta/vie-1/wikipedia/`).
+clubes, em `data/coleta/vie-1/wikipedia/`); desde as pendências de fonte de 25/12/2026, também: os PDFs da federação
+(VFF, `vff.org.vn/uploads/docs/<ano>.pdf`, a fonte que a Wikipédia cita; texto em `data/coleta/vie-1/vff/`, `vff.py`),
+com todos os jogos de 1997 e 1998 e os de alguns grupos de 1987 e 1989; a Wikipédia em vietnamita (`wikipedia/vi/`,
+`wiki_vi.py`: os jogos de 1997 a 2003 e de 2021 a 2023 com a data, os autores e o público, quase sempre com o relatório
+da época); o transfermarkt (as rodadas, com os autores dos gols de 2017 em diante, `transfermarkt/`).
+
+**Pendências de fonte (25/12/2026):** 434 jogos novos pelo PDF da VFF (1987: 78, 1989: 45, 1997: 132, 1998: 179); 3713 gols com autor do transfermarkt e 965 da Wikipédia vi (antes, só os 1414 da RSSSF); o vice de 1991 confirmado pelo PDF da VFF; o mando de um jogo de 1999/00 pela Wikipédia vi. Nenhum campeão, vice ou classificação mudou.
 
 **Clubes:** 60, todos do Vietnã. Nome em vietnamita, com os acentos e sem o patrocinador do ano (os nomes mudam
 quase todo ano: "TCDK.SLNA", "DPM.Nam Dinh", "XM Vicem Hải Phòng"), com o ano de fundação quando dois clubes têm o mesmo
@@ -37,17 +44,22 @@ Cidade de Ho Chi Minh). Os dois separados por decisão do Guilherme de 24/12/202
 jogos anulados (o clube que desistiu ou foi excluído: 1999/00, 2013, 2014) ficam de fora. Jogos: a RSSSF; o ogol em
 2011 e 2012 (a RSSSF só tem a tabela), com o placar da matriz da Wikipédia onde os dois discordam e a tabela da RSSSF
 fecha com ele, e para conferir. Correções com prova em `coleta/vie-1/explicacoes.py`. Classificação: a tabela final da
-RSSSF (a da Wikipédia, com a fonte VFF, em 1997 e 1998), com o campeão em cima; nas temporadas em fases, a tabela
+RSSSF (a da Wikipédia, com a fonte VFF, em 1997 e 1998; os jogos dessas duas pelo PDF da VFF), com o campeão em cima; nas temporadas em fases, a tabela
 agregada da RSSSF (1980 a 1985), as tabelas finais dos dois grupos da segunda fase (2020 e 2023) ou o mata-mata e depois
 cada fase, pela posição no grupo (1986 a 1996; 1995, a ordem do artigo). Pontos por vitória tirados da tabela.
-Rebaixado: o marcado na tabela. Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor.
+Rebaixado: o marcado na tabela. Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor (com os
+autores do transfermarkt e da Wikipédia vi, só quando a soma dá a lista da Wikipédia en); em 1997 e 1998, o do PDF da
+VFF. Autores dos gols: a RSSSF; nos jogos sem autor, o transfermarkt e a Wikipédia vi, só quando os gols com autor somam
+o placar do jogo, lado a lado (o placar do pacote não muda; as diferenças ficam na conferência). Datas (regra D-228,
+25/12/2026): jogo com intervalo de datas na página fica sem data; a liga não tem esse caso (os cabeçalhos de vários dias
+das páginas da RSSSF são da copa, da repescagem e da A2).
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; os placares
 da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 
-**Edições sem jogos:** 1 (1998).
+**Edições sem jogos:** 0 ().
 
-**Resumo:** 4870 jogos, 1414 gols com autor; sem cartões (nenhuma fonte acessível os tem).
+**Resumo:** 5303 jogos, 6092 gols com autor; sem cartões (nenhuma fonte acessível os tem).
 
 | Temporada | Clubes | Jogos | Gols | c/ autor | Fonte dos jogos | Campeão | Vice |
 |---|---|---|---|---|---|---|---|
@@ -57,20 +69,20 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 | 1984 | 18 | 127 | 341 | 0 | RSSSF | Công An Hà Nội (1956) | Thể Công-Viettel |
 | 1985 | 18 | 136 | 313 | 0 | RSSSF | Nam Định | Sở Công nghiệp TP Hồ Chí Minh |
 | 1986 | 20 | 5 | 11 | 0 | Wikipédia e RSSSF | Thành phố Hồ Chí Minh | Thể Công-Viettel |
-| 1987 | 27 | 8 | 21 | 0 | Wikipédia | Thể Công-Viettel | Đà Nẵng |
-| 1989 | 32 | 4 | 5 | 0 | Wikipédia | Đồng Tháp | Thể Công-Viettel |
+| 1987 | 27 | 86 | 225 | 0 | Wikipédia e VFF | Thể Công-Viettel | Đà Nẵng |
+| 1989 | 32 | 49 | 100 | 0 | Wikipédia e VFF | Đồng Tháp | Thể Công-Viettel |
 | 1990 | 18 | 2 | 6 | 0 | Wikipédia | Thể Công-Viettel | Đà Nẵng |
 | 1991 | 19 | 11 | 30 | 0 | Wikipédia | Hải Quan | Đà Nẵng |
 | 1992 | 4 | 3 | 8 | 0 | Wikipédia | Đà Nẵng | Hải Phòng |
 | 1993/94 | 15 | 3 | 7 | 0 | Wikipédia | Thành phố Hồ Chí Minh | Công An TP Hồ Chí Minh (1979) |
 | 1995 | 14 | 1 | 4 | 0 | Wikipédia | Công An TP Hồ Chí Minh (1979) | Huế |
 | 1996 | 12 | 2 | 4 | 0 | Wikipédia | Đồng Tháp | Công An TP Hồ Chí Minh (1979) |
-| 1997 | 12 | 1 | 0 | 0 | RSSSF | Thành phố Hồ Chí Minh | Sông Lam Nghệ An |
-| 1998 | 14 | 0 | 0 | 0 | nenhuma | Thể Công-Viettel | Sông Lam Nghệ An |
-| 1999/00 | 14 | 156 | 370 | 0 | RSSSF | Sông Lam Nghệ An | Công An TP Hồ Chí Minh (1979) |
-| 2000/01 | 10 | 90 | 230 | 0 | RSSSF | Sông Lam Nghệ An | Nam Định |
+| 1997 | 12 | 132 | 317 | 20 | VFF | Thành phố Hồ Chí Minh | Sông Lam Nghệ An |
+| 1998 | 14 | 179 | 449 | 211 | VFF | Thể Công-Viettel | Sông Lam Nghệ An |
+| 1999/00 | 14 | 156 | 370 | 318 | RSSSF | Sông Lam Nghệ An | Công An TP Hồ Chí Minh (1979) |
+| 2000/01 | 10 | 90 | 230 | 219 | RSSSF | Sông Lam Nghệ An | Nam Định |
 | 2001/02 | 10 | 90 | 186 | 0 | RSSSF | Thành phố Hồ Chí Minh | Sông Lam Nghệ An |
-| 2003 | 12 | 132 | 323 | 0 | RSSSF | Hoàng Anh Gia Lai | Long An |
+| 2003 | 12 | 132 | 323 | 196 | RSSSF | Hoàng Anh Gia Lai | Long An |
 | 2004 | 12 | 132 | 339 | 335 | RSSSF | Hoàng Anh Gia Lai | Nam Định |
 | 2005 | 12 | 132 | 340 | 323 | RSSSF | Long An | Đà Nẵng |
 | 2006 | 13 | 156 | 379 | 326 | RSSSF | Long An | Bình Dương |
@@ -84,16 +96,16 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 | 2014 | 12 | 132 | 466 | 0 | RSSSF | Bình Dương | Hà Nội |
 | 2015 | 14 | 182 | 555 | 0 | RSSSF | Bình Dương | Hà Nội |
 | 2016 | 14 | 182 | 548 | 0 | RSSSF | Hà Nội | Hải Phòng |
-| 2017 | 14 | 182 | 530 | 0 | RSSSF | Quảng Nam | Thanh Hóa |
-| 2018 | 14 | 182 | 541 | 0 | RSSSF | Hà Nội | Thanh Hóa |
-| 2019 | 14 | 182 | 534 | 0 | RSSSF | Hà Nội | Thành phố Hồ Chí Minh |
-| 2020 | 14 | 134 | 346 | 0 | RSSSF | Thể Công-Viettel | Hà Nội |
-| 2021 | 14 | 84 | 194 | 0 | RSSSF | — | — |
-| 2022 | 13 | 156 | 380 | 0 | RSSSF | Hà Nội | Hải Phòng |
-| 2023 | 14 | 134 | 317 | 0 | RSSSF | Công An Hà Nội | Hà Nội |
-| 2023/24 | 14 | 182 | 491 | 0 | RSSSF | Nam Định | Bình Định |
-| 2024/25 | 14 | 182 | 449 | 0 | RSSSF | Nam Định | Hà Nội |
-| 2025/26 | 14 | 182 | 478 | 0 | RSSSF | Công An Hà Nội | Thể Công-Viettel |
+| 2017 | 14 | 182 | 530 | 352 | RSSSF | Quảng Nam | Thanh Hóa |
+| 2018 | 14 | 182 | 541 | 185 | RSSSF | Hà Nội | Thanh Hóa |
+| 2019 | 14 | 182 | 534 | 522 | RSSSF | Hà Nội | Thành phố Hồ Chí Minh |
+| 2020 | 14 | 134 | 346 | 346 | RSSSF | Thể Công-Viettel | Hà Nội |
+| 2021 | 14 | 84 | 194 | 194 | RSSSF | — | — |
+| 2022 | 13 | 156 | 380 | 380 | RSSSF | Hà Nội | Hải Phòng |
+| 2023 | 14 | 134 | 317 | 317 | RSSSF | Công An Hà Nội | Hà Nội |
+| 2023/24 | 14 | 182 | 491 | 491 | RSSSF | Nam Định | Bình Định |
+| 2024/25 | 14 | 182 | 449 | 449 | RSSSF | Nam Định | Hà Nội |
+| 2025/26 | 14 | 182 | 478 | 478 | RSSSF | Công An Hà Nội | Thể Công-Viettel |
 
 ## Conferência e observações, edição a edição
 
@@ -160,7 +172,9 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 ### 1987
 
 - Formato: primeira fase (3 grupos), segunda fase (3 grupos), quartas de final, semifinais, disputa do 3º lugar, final.
-- Jogos: Wikipédia.
+- Jogos: Wikipédia e VFF.
+- primeira fase, Grupo B: os jogos pelo PDF da federação (VFF), que fecham a tabela do grupo.
+- segunda fase, Grupo 3: os jogos pelo PDF da federação (VFF), que fecham a tabela do grupo.
 - Thể Công-Viettel: -2 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - An Giang: -1 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - Khánh Hòa (1976): -1 ponto(s) nas tabelas da RSSSF (punição ou bônus).
@@ -181,19 +195,20 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - Phòng Không: -2 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata).
 - primeira fase, Grupo A: 0 dos 72 jogos.
-- primeira fase, Grupo B: 0 dos 72 jogos.
+- primeira fase, Grupo B: 72 dos 72 jogos.
 - primeira fase, Grupo C: 0 dos 72 jogos.
 - segunda fase, Grupo 1: 0 dos 6 jogos.
 - segunda fase, Grupo 2: 0 dos 6 jogos.
-- segunda fase, Grupo 3: 0 dos 6 jogos.
+- segunda fase, Grupo 3: 6 dos 6 jogos.
 
 ### 1989
 
 - Formato: primeira fase (3 grupos), segunda fase (3 grupos), semifinais, disputa do 3º lugar, final.
-- Jogos: Wikipédia.
+- Jogos: Wikipédia e VFF.
+- primeira fase, Grupo B: os jogos pelo PDF da federação (VFF), que fecham a tabela do grupo.
 - classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata).
 - primeira fase, Grupo A: 0 dos 55 jogos.
-- primeira fase, Grupo B: 0 dos 45 jogos.
+- primeira fase, Grupo B: 45 dos 45 jogos.
 - primeira fase, Grupo C: 0 dos 55 jogos.
 - segunda fase, Grupo 1: 0 dos 21 jogos.
 - segunda fase, Grupo 2: 0 dos 15 jogos.
@@ -223,7 +238,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - primeira fase, Grupo A: 0 dos 30 jogos.
 - primeira fase, Grupo B: 0 dos 42 jogos.
 - primeira fase, Grupo C: 0 dos 30 jogos.
-- vice: a lista da RSSSF dá a final Hải Quan 2-0 Công an (Hải Phòng), e a página dela de 1991 é confusa ("Quang Nam (?!)", "Winners: Quang Nam" na segunda fase); a Wikipédia dá a final em 9/6/1991, Hải Quan 2-2 Quảng Nam-Đà Nẵng, 3-2 nos pênaltis, com os autores, o público (25.000) e o link do registro, e o Hải Phòng eliminado na semifinal (2-2, 8-9 nos pênaltis pelo Hải Quan): o vice é o Quảng Nam-Đà Nẵng (o Đà Nẵng).
+- vice: a lista da RSSSF dá a final Hải Quan 2-0 Công an (Hải Phòng), e a página dela de 1991 é confusa ("Quang Nam (?!)", "Winners: Quang Nam" na segunda fase); a Wikipédia dá a final em 9/6/1991, Hải Quan 2-2 Quảng Nam-Đà Nẵng, 3-2 nos pênaltis, com os autores, o público (25.000) e o link do registro, e o Hải Phòng eliminado na semifinal (2-2, 8-9 nos pênaltis pelo Hải Quan), como o PDF da federação (VFF) e o Vietnamnet de 2004: o vice é o Quảng Nam-Đà Nẵng (o Đà Nẵng).
 
 ### 1992
 
@@ -258,29 +273,41 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 
 ### 1997
 
-- Formato: pontos corridos, 12 clubes (jogos incompletos).
-- Jogos: RSSSF.
-- a tabela final é a da Wikipédia (fonte: VFF); a RSSSF só tem a tabela de junho (7 rodadas) e um jogo da 22ª rodada (Cảng Sài Gòn 0-0 Thể Công).
+- Formato: pontos corridos, 12 clubes.
+- Jogos: VFF.
+- a tabela final é a da Wikipédia (fonte: VFF); os 132 jogos pelo PDF da federação (VFF, vff.org.vn/uploads/docs/1997.pdf), com a rodada; a RSSSF só tem a tabela de junho (7 rodadas, que fecha com os jogos do PDF) e um jogo da 22ª rodada (Cảng Sài Gòn 0-0 Thể Công).
+- os 132 jogos do PDF da VFF fecham a tabela da Wikipédia em 10 clubes; o An Giang (8-4-10, 27-38 nos jogos; 7-4-11, 25-40 na tabela) e o Lâm Đồng (10-2-10, 25-28; 11-2-9, 26-25) não fecham. As 7 primeiras rodadas do PDF fecham com a tabela de junho da RSSSF nos 12 clubes (o An Giang 2-0 Lâm Đồng da 2ª rodada está nela), e a tabela do próprio PDF dá outros números aos dois (An Giang 6-4-12, 25-41; Lâm Đồng 11-2-9, 27-26): sem outra fonte, ficam os jogos e a tabela da Wikipédia.
+- Wikipédia vi: 14 placares iguais, 0 diferentes.
+- Diferenças: tabela, Lâm Đồng: Wikipédia {'jogos': 22, 'vitorias': 11, 'empates': 2, 'derrotas': 9, 'gols_pro': 26, 'gols_contra': 25}, jogos {'jogos': 22, 'vitorias': 10, 'empates': 2, 'derrotas': 10, 'gols_pro': 25, 'gols_contra': 28}; tabela, An Giang: Wikipédia {'jogos': 22, 'vitorias': 7, 'empates': 4, 'derrotas': 11, 'gols_pro': 25, 'gols_contra': 40}, jogos {'jogos': 22, 'vitorias': 8, 'empates': 4, 'derrotas': 10, 'gols_pro': 27, 'gols_contra': 38}.
+- Artilheiro: Lê Huỳnh Đức (Công An TP Hồ Chí Minh (1979)), 16.
 
 ### 1998
 
-- Formato: pontos corridos, 14 clubes (sem jogos: só a tabela final).
-- Jogos: nenhuma.
-- a tabela final é a da Wikipédia (fonte: VFF), sem os jogos (a RSSSF só tem o campeão, o vice e o 3º); resultados cancelados: Công An Hà Nội x Công An Hải Phòng (15ª rodada, 3 pontos a menos ao Công An Hà Nội) e os dois jogos do Bình Dương com Nam Định e Khánh Hòa (2 pontos a menos ao Bình Dương).
+- Formato: pontos corridos, 14 clubes.
+- Jogos: VFF.
+- a tabela final é a da Wikipédia (fonte: VFF); os jogos pelo PDF da federação (VFF, vff.org.vn/uploads/docs/1998.pdf), com a rodada, e pela Wikipédia vi (a data, a hora, o público e os autores, com o relatório da época, vnn.vn), que bate com o PDF em 180 dos 182 jogos (nos 2 outros fica o placar da Wikipédia vi, que fecha a tabela); resultados cancelados (fora dos jogos, como na tabela): Công An Hà Nội 0-1 Công An Hải Phòng (15ª rodada, 3 pontos a menos ao Công An Hà Nội), Bình Dương 0-0 Nam Định (13ª) e Bình Dương 4-4 Khánh Hòa (17ª; 2 pontos a menos ao Bình Dương).
+- Nam Định x Hải Phòng (1ª rodada): 1-0, placar da Wikipédia vi (1/3/1998, gol de Văn Tuấn aos 21', com o relatório da época, vnn.vn); o PDF da VFF dá 0-1; com o 1-0, o Nam Định e o Công An Hải Phòng fecham a tabela.
+- Thể Công-Viettel x Công An TP Hồ Chí Minh (1979) (25ª rodada): 3-1, placar da Wikipédia vi (11/6/1998, gols de Mạnh Dũng, Minh Tiến e Việt Hoàng; Sỹ Thành); o PDF da VFF dá o placar ao contrário (1-3); com o 3-1, o Thể Công e o Công An TP Hồ Chí Minh fecham a tabela.
 - Công An Hà Nội (1956): -3 ponto(s) na tabela (Wikipédia; punição ou bônus).
 - Bình Dương: -2 ponto(s) na tabela (Wikipédia; punição ou bônus).
+- Wikipédia vi: 179 placares iguais, 0 diferentes.
+- Artilheiro: Nguyễn Văn Dũng (Nam Định), 17.
 
 ### 1999/00
 
 - Formato: pontos corridos, 14 clubes.
 - Jogos: RSSSF.
 - o Vĩnh Long desistiu depois de 13 rodadas e os jogos dele foram anulados (RSSSF: "Vinh Long's matches annulled"): fica na tabela sem jogos.
-- a RSSSF dá os dois jogos entre Đà Nẵng e Công An Hà Nội (1956) com o Đà Nẵng em casa (1-1 em 8/12 e 0-3 em 19/3, "earlier erroneously reported 3-0"); os placares fecham a tabela, o mando de um deles deve estar trocado: fica como na RSSSF.
+- a RSSSF dá os dois jogos entre Đà Nẵng e Công An Hà Nội (1956) com o Đà Nẵng em casa (1-1 em 8/12 e 0-3 em 19/3, "earlier erroneously reported 3-0"); a Wikipédia vi dá o de 19/3 em Hanói (Công An Hà Nội 3-0 Đà Nẵng, estádio Hàng Đẫy): fica o mando dela (MANDO_CORRIGE), com o mesmo placar.
+- Công An Hà Nội (1956) x Đà Nẵng (2000-03-19): mando da Wikipédia vi (17ª rodada, 19/3/2000, Công An Hà Nội 3-0 Đà Nẵng no estádio Hàng Đẫy, de Hanói); a RSSSF dá os dois jogos do par com o Đà Nẵng em casa ("Da Nang 0-3 Cong An Hanoi", "earlier erroneously reported 3-0"); a ida foi em Đà Nẵng (1-1, 8/12/1999, estádio Chi Lăng).
+- Wikipédia vi: 154 placares iguais, 1 diferentes.
+- Diferenças: 2000-04-23 Công An Hà Nội (1956) 2-1 Thành phố Hồ Chí Minh (Wikipédia vi 1-1).
 
 ### 2000/01
 
 - Formato: pontos corridos, 10 clubes.
 - Jogos: RSSSF.
+- Wikipédia vi: 90 placares iguais, 0 diferentes.
 
 ### 2001/02
 
@@ -292,24 +319,29 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - Formato: pontos corridos, 12 clubes.
 - Jogos: RSSSF.
 - os jogos da RSSSF dão ao Ngân hàng Đông Á (o Công An TP Hồ Chí Minh) 23-25 nos gols, e a tabela dela, 22-24 (um empate por 1-1 na lista que seria 0-0 na tabela); sem outra fonte, ficam os jogos.
-- Diferenças: tabela, Công An TP Hồ Chí Minh (1979): RSSSF {'jogos': 22, 'vitorias': 7, 'empates': 7, 'derrotas': 8, 'gols_pro': 22, 'gols_contra': 24}, jogos {'jogos': 22, 'vitorias': 7, 'empates': 7, 'derrotas': 8, 'gols_pro': 23, 'gols_contra': 25}.
+- Wikipédia vi: 86 placares iguais, 6 diferentes.
+- Diferenças: tabela, Công An TP Hồ Chí Minh (1979): RSSSF {'jogos': 22, 'vitorias': 7, 'empates': 7, 'derrotas': 8, 'gols_pro': 22, 'gols_contra': 24}, jogos {'jogos': 22, 'vitorias': 7, 'empates': 7, 'derrotas': 8, 'gols_pro': 23, 'gols_contra': 25}; 2003-03-09 Đồng Tháp 1-1 Thể Công-Viettel (Wikipédia vi 0-1); 2003-03-23 Đà Nẵng 2-0 Công An TP Hồ Chí Minh (1979) (Wikipédia vi 1-0); 2003-04-20 Bình Định 2-0 Đà Nẵng (Wikipédia vi 0-0); 2003-04-20 Công An TP Hồ Chí Minh (1979) 0-1 Thành phố Hồ Chí Minh (Wikipédia vi 1-0); 2003-05-14 Công An TP Hồ Chí Minh (1979) 1-1 Nam Định (Wikipédia vi 0-0); 2003-06-15 Đà Nẵng 1-1 Thể Công-Viettel (Wikipédia vi 3-2).
 
 ### 2004
 
 - Formato: pontos corridos, 12 clubes.
 - Jogos: RSSSF.
+- Wikipédia vi: 5 placares iguais, 1 diferentes.
+- Diferenças: 2004-01-04 Long An 2-1 Đồng Tháp (Wikipédia vi 4-0).
 - Artilheiro: Amaobi Honest (Nam Định), 15.
 
 ### 2005
 
 - Formato: pontos corridos, 12 clubes.
 - Jogos: RSSSF.
+- Wikipédia vi: 0 placares iguais, 0 diferentes.
 - Artilheiro: Kesley (Bình Dương), 19.
 
 ### 2006
 
 - Formato: pontos corridos, 13 clubes.
 - Jogos: RSSSF.
+- Wikipédia vi: 0 placares iguais, 0 diferentes.
 
 ### 2007
 
@@ -322,6 +354,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - Jogos: RSSSF.
 - o Sông Lam Nghệ An perdeu 1 ponto e levou 3 gols a mais na tabela (RSSSF: "1 point deducted and given 3 additional goals against"): os jogos dão 46-35, a tabela 46-38; a tabela da Wikipédia de 2008 tem outros gols em 8 clubes (a da RSSSF fecha com os jogos).
 - Sông Lam Nghệ An: -1 ponto(s) na tabela (RSSSF; punição ou bônus).
+- Wikipédia vi: 0 placares iguais, 0 diferentes.
 - Diferenças: tabela, Sông Lam Nghệ An: RSSSF {'jogos': 26, 'vitorias': 10, 'empates': 7, 'derrotas': 9, 'gols_pro': 46, 'gols_contra': 38}, jogos {'jogos': 26, 'vitorias': 10, 'empates': 7, 'derrotas': 9, 'gols_pro': 46, 'gols_contra': 35}; tabela RSSSF x Wikipédia, Bình Dương: 26 14-5-7 32-18 x 26 14-5-7 31-18; tabela RSSSF x Wikipédia, Long An: 26 13-6-7 51-37 x 26 13-6-7 51-36; tabela RSSSF x Wikipédia, Hải Phòng: 26 12-8-6 47-25 x 26 12-8-6 46-25; tabela RSSSF x Wikipédia, Đà Nẵng: 26 12-6-8 44-34 x 26 12-6-8 43-33; tabela RSSSF x Wikipédia, Hoàng Anh Gia Lai: 26 11-6-9 36-35 x 26 11-6-9 35-33; tabela RSSSF x Wikipédia, Thành phố Hồ Chí Minh: 26 11-6-9 35-35 x 26 11-6-9 34-34; tabela RSSSF x Wikipédia, Sông Lam Nghệ An: 26 10-7-9 46-38 x 26 10-7-9 45-35; tabela RSSSF x Wikipédia, Thanh Hóa: 26 8-9-9 25-32 x 26 8-9-9 35-32; tabela RSSSF x Wikipédia, Hòa Phát Hà Nội: 26 2-9-15 21-44 x 26 2-9-15 26-48.
 
 ### 2009
@@ -339,6 +372,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - Jogos: RSSSF.
 - jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
 - ogol: 156 placares iguais, 0 diferentes.
+- Wikipédia vi: 0 placares iguais, 0 diferentes.
 
 ### 2011
 
@@ -379,6 +413,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
 - ogol: 132 placares iguais, 0 diferentes.
 - Wikipédia: 129 placares iguais, 2 diferentes.
+- Wikipédia vi: 0 placares iguais, 0 diferentes.
 - Diferenças: 2014-02-16 Quảng Nam 3-5 Hoàng Anh Gia Lai (Wikipédia 2-1); 2014-07-19 Hoàng Anh Gia Lai 1-2 Quảng Nam (Wikipédia 3-5); tabela RSSSF x Wikipédia, Hà Nội: 22 14-5-3 66-40 x 22 14-5-3 66-39; tabela RSSSF x Wikipédia, Thanh Hóa: 22 12-4-6 32-34 x 22 12-4-6 32-49; tabela RSSSF x Wikipédia, Than Quảng Ninh: 22 9-2-11 43-44 x 22 9-2-11 42-44; tabela RSSSF x Wikipédia, Hải Phòng: 22 5-6-11 26-37 x 22 5-6-11 16-27.
 
 ### 2015
@@ -407,6 +442,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
 - ogol: 182 placares iguais, 0 diferentes.
 - Wikipédia: 182 placares iguais, 0 diferentes.
+- transfermarkt: 182 placares iguais, 0 diferentes.
 - Diferenças: tabela RSSSF x Wikipédia, Khánh Hòa: 26 11-8-7 38-37 x 26 11-8-7 38-36; tabela RSSSF x Wikipédia, Đà Nẵng: 26 8-9-9 36-34 x 26 8-9-9 36-35.
 
 ### 2018
@@ -416,6 +452,8 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
 - ogol: 182 placares iguais, 0 diferentes.
 - Wikipédia: 182 placares iguais, 0 diferentes.
+- transfermarkt: 182 placares iguais, 0 diferentes.
+- Wikipédia vi: 0 placares iguais, 0 diferentes.
 - Diferenças: tabela RSSSF x Wikipédia, Sài Gòn: 26 9-4-13 38-42 x 26 9-4-13 36-40; tabela RSSSF x Wikipédia, Thành phố Hồ Chí Minh: 26 7-6-13 37-45 x 26 7-6-13 36-44.
 
 ### 2019
@@ -425,6 +463,8 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
 - ogol: 182 placares iguais, 0 diferentes.
 - Wikipédia: 182 placares iguais, 0 diferentes.
+- transfermarkt: 182 placares iguais, 0 diferentes.
+- Artilheiro: Pape Omar Faye (Hà Nội), 15; Bruno Cantanhede (Thể Công-Viettel), 15.
 
 ### 2020
 
@@ -432,6 +472,8 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - Jogos: RSSSF.
 - classificação: o grupo do título (1º ao 8º) e o do rebaixamento (9º ao 14º), pelas tabelas finais da RSSSF, que somam os jogos da fase regular e os do grupo.
 - ogol: 134 placares iguais, 0 diferentes.
+- transfermarkt: 134 placares iguais, 0 diferentes.
+- Artilheiro: Pedro Paulo (Sài Gòn), 12; Rimario Gordon (Hà Nội), 12.
 
 ### 2021
 
@@ -442,7 +484,10 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - sem campeão: campeonato abandonado (RSSSF: "abandoned"; a pandemia de covid-19); a classificação é a tabela no momento do abandono.
 - ogol: 84 placares iguais, 0 diferentes.
 - Wikipédia: 79 placares iguais, 1 diferentes.
+- transfermarkt: 84 placares iguais, 0 diferentes.
+- Wikipédia vi: 84 placares iguais, 0 diferentes.
 - Diferenças: 2021-01-24 Thanh Hóa 0-0 Thể Công-Viettel (Wikipédia 1-1).
+- Artilheiro: Rodrigo Dias (Nam Định), 7; Van Toan Nguyen (Hoàng Anh Gia Lai), 7; Konan Oussou (Nam Định), 7.
 
 ### 2022
 
@@ -451,7 +496,10 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
 - ogol: 156 placares iguais, 0 diferentes.
 - Wikipédia: 154 placares iguais, 2 diferentes.
+- transfermarkt: 156 placares iguais, 0 diferentes.
+- Wikipédia vi: 156 placares iguais, 0 diferentes.
 - Diferenças: 2022-11-19 Bình Định 2-1 Thành phố Hồ Chí Minh (Wikipédia 1-2); 2022-11-19 Hồng Lĩnh Hà Tĩnh 2-1 Thanh Hóa (Wikipédia 1-2).
+- Artilheiro: Rimario Gordon (Hải Phòng), 17.
 
 ### 2023
 
@@ -459,6 +507,8 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - Jogos: RSSSF.
 - classificação: o grupo do título (1º ao 8º) e o do rebaixamento (9º ao 14º), pelas tabelas finais da RSSSF, que somam os jogos da fase regular e os do grupo.
 - ogol: 134 placares iguais, 0 diferentes.
+- transfermarkt: 134 placares iguais, 0 diferentes.
+- Wikipédia vi: 134 placares iguais, 0 diferentes.
 
 ### 2023/24
 
@@ -467,6 +517,9 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
 - ogol: 182 placares iguais, 0 diferentes.
 - Wikipédia: 182 placares iguais, 0 diferentes.
+- transfermarkt: 182 placares iguais, 0 diferentes.
+- Wikipédia vi: 0 placares iguais, 0 diferentes.
+- Artilheiro: Rafaelson (Nam Định), 31.
 
 ### 2024/25
 
@@ -475,6 +528,8 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
 - ogol: 182 placares iguais, 0 diferentes.
 - Wikipédia: 182 placares iguais, 0 diferentes.
+- transfermarkt: 182 placares iguais, 0 diferentes.
+- Artilheiro: Lucão (Hải Phòng), 14; Alan Grafite (Công An Hà Nội), 14.
 
 ### 2025/26
 
@@ -483,3 +538,5 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
 - ogol: 182 placares iguais, 0 diferentes.
 - Wikipédia: 182 placares iguais, 0 diferentes.
+- transfermarkt: 182 placares iguais, 0 diferentes.
+- Artilheiro: Alan Grafite (Công An Hà Nội), 16.

@@ -9,7 +9,10 @@ a da lista de campeões da RSSSF ("2003", "1999/00", "2023/24").
   colchetes tiradas da observação;
 - ogol(tp): jogos do calendário do ogol (de 2009 em diante; só a liga; sem os sem placar), com a hora passada para a
   do Vietnã (hora_local, comum-asia/ogol.py);
-- wiki_tabela(tp), wiki_resultados(tp): a tabela e a matriz de resultados do artigo da temporada na Wikipédia (wiki.py).
+- wiki_tabela(tp), wiki_resultados(tp): a tabela e a matriz de resultados do artigo da temporada na Wikipédia (wiki.py);
+- tm_gols(tp): os gols das rodadas do transfermarkt (2017 em diante; baixar_tm_gols.py).
+Pendências de fonte de 25/12/2026: os jogos de 1997 e 1998 pelo PDF da federação (vff.py) e os autores dos gols pela
+Wikipédia vi (wiki_vi.py) e pelo transfermarkt (importar.outras_fontes).
 """
 from __future__ import annotations
 
@@ -218,6 +221,15 @@ def ogol_sem_placar(tp: str) -> list[dict]:
     """Jogos do calendário do ogol sem placar (ADI adiado, DA decisão administrativa, SUSP suspenso, ANU anulado)."""
     return [dict(o, mandante=_c(o["mandante"], tp), visitante=_c(o["visitante"], tp)) for o in _ogol_bruto(tp)
             if FASE_OGOL.match(o.get("fase") or "") and o.get("gols_mandante") is None]
+
+
+def tm_gols(tp: str) -> list[dict]:
+    """Jogos das rodadas do transfermarkt ({rodada, data, m, v, gm, gv, tm_id, lances}; baixar_tm_gols.py), com o nome do
+    transfermarkt. O saison_id é o ano anterior nas temporadas de ano civil (2017 -> 2016) e o 1º ano nas outras (2023/24
+    -> 2023); os gols vêm de 2017 em diante."""
+    sid = int(tp[:4]) if "/" in tp else int(tp) - 1
+    arq = DADOS / "transfermarkt" / f"gols_{sid}.json"
+    return json.loads(arq.read_text(encoding="utf-8")) if arq.exists() else []
 
 
 def wiki_tabela(tp: str) -> list[dict]:

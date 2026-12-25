@@ -23,9 +23,10 @@ Gerado por `python coleta/vie-1/relatorio.py` depois do `importar.py`. Pacote em
 de campeões da RSSSF, a liga nacional unificada; 2026/27, em andamento, fica de fora), completo em duas partes: a 1
 com as temporadas de tabela única (1997, 1998 e de 1999/00 a 2025/26, menos 2020 e 2023); a 2 com 2021 (abandonada)
 e as em fases: 1980 a 1985 pela RSSSF (grupos, segunda fase, mata-mata; a classificação pela tabela agregada da
-RSSSF), 1986 a 1996 pela Wikipédia (as tabelas dos grupos, quase sempre com a fonte VFF, e os jogos do mata-mata), 2020
+RSSSF), 1986 a 1996 pela Wikipédia (as tabelas dos grupos, quase sempre com a fonte VFF, e os jogos do mata-mata; os
+jogos de 3 grupos de 1987 e 1989 pelo PDF da VFF), 2020
 e 2023 pela RSSSF (a segunda fase em dois grupos, com os pontos da primeira). Campeão e vice: a lista da RSSSF
-(`vietchamp.html`; o vice de 1991 pela Wikipédia). Títulos: {titulos}.
+(`vietchamp.html`; o vice de 1991 pela Wikipédia e pelo PDF da VFF). Títulos: {titulos}.
 
 **Fora do pacote:** a copa (Cúp QG), a supercopa, a Dunhill Cup, a 2ª, a 3ª e a 4ª divisão, as repescagens de acesso;
 as ligas do Norte e do Sul (1955-1975) e as regionais de 1976 a 1979; os anos sem liga (1988 e 1999).
@@ -34,7 +35,13 @@ as ligas do Norte e do Sul (1955-1975) e as regionais de 1976 a 1979; os anos se
 com as datas de 1999/00 em diante, e os autores de 2004 a 2007 e de parte de 2009; 2011 e 2012 só com a tabela);
 ogol (competição "liga-vietnamita", jogos de 2009 em diante, `data/coleta/vie-1/ogol/` e `data/cache/ogol-vie-1/`);
 Wikipédia em inglês (artigos das temporadas, com a tabela e, de 2011 em diante, a matriz de resultados; os artigos dos
-clubes, em `data/coleta/vie-1/wikipedia/`).
+clubes, em `data/coleta/vie-1/wikipedia/`); desde as pendências de fonte de 25/12/2026, também: os PDFs da federação
+(VFF, `vff.org.vn/uploads/docs/<ano>.pdf`, a fonte que a Wikipédia cita; texto em `data/coleta/vie-1/vff/`, `vff.py`),
+com todos os jogos de 1997 e 1998 e os de alguns grupos de 1987 e 1989; a Wikipédia em vietnamita (`wikipedia/vi/`,
+`wiki_vi.py`: os jogos de 1997 a 2003 e de 2021 a 2023 com a data, os autores e o público, quase sempre com o relatório
+da época); o transfermarkt (as rodadas, com os autores dos gols de 2017 em diante, `transfermarkt/`).
+
+**Pendências de fonte (25/12/2026):** {pend}
 
 **Clubes:** {n_cl}, todos do Vietnã. Nome em vietnamita, com os acentos e sem o patrocinador do ano (os nomes mudam
 quase todo ano: "TCDK.SLNA", "DPM.Nam Dinh", "XM Vicem Hải Phòng"), com o ano de fundação quando dois clubes têm o mesmo
@@ -54,10 +61,15 @@ Cidade de Ho Chi Minh). Os dois separados por decisão do Guilherme de 24/12/202
 jogos anulados (o clube que desistiu ou foi excluído: 1999/00, 2013, 2014) ficam de fora. Jogos: a RSSSF; o ogol em
 2011 e 2012 (a RSSSF só tem a tabela), com o placar da matriz da Wikipédia onde os dois discordam e a tabela da RSSSF
 fecha com ele, e para conferir. Correções com prova em `coleta/vie-1/explicacoes.py`. Classificação: a tabela final da
-RSSSF (a da Wikipédia, com a fonte VFF, em 1997 e 1998), com o campeão em cima; nas temporadas em fases, a tabela
+RSSSF (a da Wikipédia, com a fonte VFF, em 1997 e 1998; os jogos dessas duas pelo PDF da VFF), com o campeão em cima; nas temporadas em fases, a tabela
 agregada da RSSSF (1980 a 1985), as tabelas finais dos dois grupos da segunda fase (2020 e 2023) ou o mata-mata e depois
 cada fase, pela posição no grupo (1986 a 1996; 1995, a ordem do artigo). Pontos por vitória tirados da tabela.
-Rebaixado: o marcado na tabela. Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor.
+Rebaixado: o marcado na tabela. Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor (com os
+autores do transfermarkt e da Wikipédia vi, só quando a soma dá a lista da Wikipédia en); em 1997 e 1998, o do PDF da
+VFF. Autores dos gols: a RSSSF; nos jogos sem autor, o transfermarkt e a Wikipédia vi, só quando os gols com autor somam
+o placar do jogo, lado a lado (o placar do pacote não muda; as diferenças ficam na conferência). Datas (regra D-228,
+25/12/2026): jogo com intervalo de datas na página fica sem data; a liga não tem esse caso (os cabeçalhos de vários dias
+das páginas da RSSSF são da copa, da repescagem e da A2).
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; os placares
 da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
@@ -80,7 +92,13 @@ def main() -> None:
     por = Counter(p["temporada"] for p in part)
     sem = [e["temporada"] for e in ed if not por[e["temporada"]]]
     tit = Counter(e["campeao"] for e in ed if e["campeao"])
-    out = [CABECALHO.format(n_ed=len(ed), n_cl=len(clubes), n_j=len(part), n_g=len(gols),
+    pg = Counter(g["fonte"] for g in gols)
+    vffj = Counter(p["temporada"] for p in part if p["fonte"] == "VFF")
+    pend = (f"{sum(vffj.values())} jogos novos pelo PDF da VFF ({', '.join(f'{t}: {n}' for t, n in sorted(vffj.items()))}); "
+            f"{pg['transfermarkt']} gols com autor do transfermarkt e {pg['Wikipédia vi']} da Wikipédia vi (antes, só os "
+            f"{pg['RSSSF']} da RSSSF); o vice de 1991 confirmado pelo PDF da VFF; o mando de um jogo de 1999/00 pela "
+            "Wikipédia vi. Nenhum campeão, vice ou classificação mudou.")
+    out = [CABECALHO.format(n_ed=len(ed), n_cl=len(clubes), n_j=len(part), n_g=len(gols), pend=pend,
                             titulos=", ".join(f"{c} {n}" for c, n in tit.most_common()),
                             sem_jogos=f"{len(sem)} ({', '.join(sem)})").strip(), "",
            "| Temporada | Clubes | Jogos | Gols | c/ autor | Fonte dos jogos | Campeão | Vice |", "|---|---|---|---|---|---|---|---|"]

@@ -648,18 +648,141 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1986-0003,1986,Segunda fase,,,,,Thành phố Hồ Chí Minh,Sở Công nghiệp TP Hồ Chí Minh,2,1,,,,,,,RSSSF,viet86,,
 1986-0004,1986,Segunda fase,,,,,Thành phố Hồ Chí Minh,Hải Quan,4,1,,,,,,,RSSSF,viet86,,
 1986-0005,1986,Segunda fase,,,,,Thành phố Hồ Chí Minh,Công An TP Hồ Chí Minh (1979),1,0,,,,,,,RSSSF,viet86,,
-1987-0001,1987,Quartas de final,,,1987-05-31,,Thể Công-Viettel,Lâm Đồng,1,1,4,3,,,,,Wikipédia,wikipedia:1987,,com prorrogação; Thể Công-Viettel venceu nos pênaltis por 4-3
-1987-0002,1987,Quartas de final,,,1987-05-31,,Thành phố Hồ Chí Minh,An Giang,1,1,2,4,,,,,Wikipédia,wikipedia:1987,,com prorrogação; An Giang venceu nos pênaltis por 4-2
-1987-0003,1987,Quartas de final,,,1987-05-31,,Sở Công nghiệp TP Hồ Chí Minh,Đà Nẵng,2,3,,,,,,,Wikipédia,wikipedia:1987,,
-1987-0004,1987,Quartas de final,,,1987-05-31,,Khánh Hòa (1976),Hải Quan,2,1,,,,,,,Wikipédia,wikipedia:1987,,
-1987-0005,1987,Semifinais,,,,,Thể Công-Viettel,Khánh Hòa (1976),2,1,,,,,,,Wikipédia,wikipedia:1987,,
-1987-0006,1987,Semifinais,,,,,An Giang,Đà Nẵng,0,1,,,,,,,Wikipédia,wikipedia:1987,,
-1987-0007,1987,Disputa do 3º lugar,,,,,Khánh Hòa (1976),An Giang,1,3,,,,,,,Wikipédia,wikipedia:1987,,
-1987-0008,1987,Final,,,1987-06-07,,Thể Công-Viettel,Đà Nẵng,1,0,,,,,,,Wikipédia,wikipedia:1987,,
-1989-0001,1989,Semifinais,,,,,Công An Hà Nội (1956),Thể Công-Viettel,0,1,,,,,,,Wikipédia,wikipedia:1989,,
-1989-0002,1989,Semifinais,,,,,Đồng Tháp,Điện Hải Phòng,0,0,4,3,,,,,Wikipédia,wikipedia:1989,,com prorrogação; Đồng Tháp venceu nos pênaltis por 4-3
-1989-0003,1989,Disputa do 3º lugar,,,,,Công An Hà Nội (1956),Điện Hải Phòng,2,1,,,,,,,Wikipédia,wikipedia:1989,,
-1989-0004,1989,Final,,,1989-05-28,,Thể Công-Viettel,Đồng Tháp,0,1,,,,,,,Wikipédia,wikipedia:1989,,
+1987-0001,1987,Primeira fase,Grupo B,,,,Tiền Giang,Lâm Đồng,2,2,,,,,,,VFF,vff:1987,,
+1987-0002,1987,Primeira fase,Grupo B,,,,Lâm Đồng,Tiền Giang,1,1,,,,,,,VFF,vff:1987,,
+1987-0003,1987,Primeira fase,Grupo B,,,,Đà Nẵng,Quân Khu 3,1,0,,,,,,,VFF,vff:1987,,
+1987-0004,1987,Primeira fase,Grupo B,,,,Quân Khu 3,Đà Nẵng,0,2,,,,,,,VFF,vff:1987,,
+1987-0005,1987,Primeira fase,Grupo B,,,,Thành phố Hồ Chí Minh,Công An Thanh Hóa,1,0,,,,,,,VFF,vff:1987,,
+1987-0006,1987,Primeira fase,Grupo B,,,,Công An Thanh Hóa,Thành phố Hồ Chí Minh,1,1,,,,,,,VFF,vff:1987,,
+1987-0007,1987,Primeira fase,Grupo B,,,,Nam Định,Điện Hải Phòng,0,0,,,,,,,VFF,vff:1987,,
+1987-0008,1987,Primeira fase,Grupo B,,,,Điện Hải Phòng,Nam Định,0,0,,,,,,,VFF,vff:1987,,
+1987-0009,1987,Primeira fase,Grupo B,,,,Đà Nẵng,Công An Thanh Hóa,1,0,,,,,,,VFF,vff:1987,,
+1987-0010,1987,Primeira fase,Grupo B,,,,Công An Thanh Hóa,Đà Nẵng,1,2,,,,,,,VFF,vff:1987,,
+1987-0011,1987,Primeira fase,Grupo B,,,,Công An Hà Nội (1956),Nam Định,2,2,,,,,,,VFF,vff:1987,,
+1987-0012,1987,Primeira fase,Grupo B,,,,Nam Định,Công An Hà Nội (1956),2,4,,,,,,,VFF,vff:1987,,
+1987-0013,1987,Primeira fase,Grupo B,,,,Thành phố Hồ Chí Minh,Điện Hải Phòng,4,0,,,,,,,VFF,vff:1987,,
+1987-0014,1987,Primeira fase,Grupo B,,,,Điện Hải Phòng,Thành phố Hồ Chí Minh,0,0,,,,,,,VFF,vff:1987,,
+1987-0015,1987,Primeira fase,Grupo B,,,,Lâm Đồng,Quân Khu 3,1,0,,,,,,,VFF,vff:1987,,
+1987-0016,1987,Primeira fase,Grupo B,,,,Quân Khu 3,Lâm Đồng,2,2,,,,,,,VFF,vff:1987,,
+1987-0017,1987,Primeira fase,Grupo B,,,,Tiền Giang,Quân Khu 3,2,0,,,,,,,VFF,vff:1987,,
+1987-0018,1987,Primeira fase,Grupo B,,,,Quân Khu 3,Tiền Giang,1,0,,,,,,,VFF,vff:1987,,
+1987-0019,1987,Primeira fase,Grupo B,,,,Đà Nẵng,Điện Hải Phòng,1,0,,,,,,,VFF,vff:1987,,
+1987-0020,1987,Primeira fase,Grupo B,,,,Điện Hải Phòng,Đà Nẵng,0,0,,,,,,,VFF,vff:1987,,
+1987-0021,1987,Primeira fase,Grupo B,,,,Lâm Đồng,Công An Thanh Hóa,3,3,,,,,,,VFF,vff:1987,,
+1987-0022,1987,Primeira fase,Grupo B,,,,Công An Thanh Hóa,Lâm Đồng,0,3,,,,,,,VFF,vff:1987,,
+1987-0023,1987,Primeira fase,Grupo B,,,,Thành phố Hồ Chí Minh,Công An Hà Nội (1956),3,2,,,,,,,VFF,vff:1987,,
+1987-0024,1987,Primeira fase,Grupo B,,,,Công An Hà Nội (1956),Thành phố Hồ Chí Minh,3,4,,,,,,,VFF,vff:1987,,
+1987-0025,1987,Primeira fase,Grupo B,,,,Thành phố Hồ Chí Minh,Nam Định,1,0,,,,,,,VFF,vff:1987,,
+1987-0026,1987,Primeira fase,Grupo B,,,,Nam Định,Thành phố Hồ Chí Minh,2,2,,,,,,,VFF,vff:1987,,
+1987-0027,1987,Primeira fase,Grupo B,,,,Đà Nẵng,Công An Hà Nội (1956),1,1,,,,,,,VFF,vff:1987,,
+1987-0028,1987,Primeira fase,Grupo B,,,,Công An Hà Nội (1956),Đà Nẵng,1,2,,,,,,,VFF,vff:1987,,
+1987-0029,1987,Primeira fase,Grupo B,,,,Công An Thanh Hóa,Tiền Giang,3,2,,,,,,,VFF,vff:1987,,
+1987-0030,1987,Primeira fase,Grupo B,,,,Tiền Giang,Công An Thanh Hóa,0,2,,,,,,,VFF,vff:1987,,
+1987-0031,1987,Primeira fase,Grupo B,,,,Lâm Đồng,Điện Hải Phòng,2,0,,,,,,,VFF,vff:1987,,
+1987-0032,1987,Primeira fase,Grupo B,,,,Điện Hải Phòng,Lâm Đồng,0,3,,,,,,,VFF,vff:1987,,
+1987-0033,1987,Primeira fase,Grupo B,,,,Quân Khu 3,Công An Thanh Hóa,1,1,,,,,,,VFF,vff:1987,,
+1987-0034,1987,Primeira fase,Grupo B,,,,Công An Thanh Hóa,Quân Khu 3,1,1,,,,,,,VFF,vff:1987,,
+1987-0035,1987,Primeira fase,Grupo B,,,,Đà Nẵng,Nam Định,4,0,,,,,,,VFF,vff:1987,,
+1987-0036,1987,Primeira fase,Grupo B,,,,Nam Định,Đà Nẵng,3,1,,,,,,,VFF,vff:1987,,
+1987-0037,1987,Primeira fase,Grupo B,,,,Tiền Giang,Điện Hải Phòng,1,1,,,,,,,VFF,vff:1987,,
+1987-0038,1987,Primeira fase,Grupo B,,,,Điện Hải Phòng,Tiền Giang,2,1,,,,,,,VFF,vff:1987,,
+1987-0039,1987,Primeira fase,Grupo B,,,,Công An Hà Nội (1956),Lâm Đồng,1,1,,,,,,,VFF,vff:1987,,
+1987-0040,1987,Primeira fase,Grupo B,,,,Lâm Đồng,Công An Hà Nội (1956),1,1,,,,,,,VFF,vff:1987,,
+1987-0041,1987,Primeira fase,Grupo B,,,,Thành phố Hồ Chí Minh,Đà Nẵng,0,0,,,,,,,VFF,vff:1987,,
+1987-0042,1987,Primeira fase,Grupo B,,,,Đà Nẵng,Thành phố Hồ Chí Minh,1,0,,,,,,,VFF,vff:1987,,
+1987-0043,1987,Primeira fase,Grupo B,,,,Quân Khu 3,Điện Hải Phòng,1,1,,,,,,,VFF,vff:1987,,
+1987-0044,1987,Primeira fase,Grupo B,,,,Điện Hải Phòng,Quân Khu 3,2,0,,,,,,,VFF,vff:1987,,
+1987-0045,1987,Primeira fase,Grupo B,,,,Lâm Đồng,Nam Định,3,2,,,,,,,VFF,vff:1987,,
+1987-0046,1987,Primeira fase,Grupo B,,,,Nam Định,Lâm Đồng,1,2,,,,,,,VFF,vff:1987,,
+1987-0047,1987,Primeira fase,Grupo B,,,,Công An Hà Nội (1956),Tiền Giang,0,0,,,,,,,VFF,vff:1987,,
+1987-0048,1987,Primeira fase,Grupo B,,,,Tiền Giang,Công An Hà Nội (1956),1,2,,,,,,,VFF,vff:1987,,
+1987-0049,1987,Primeira fase,Grupo B,,,,Thành phố Hồ Chí Minh,Lâm Đồng,3,1,,,,,,,VFF,vff:1987,,
+1987-0050,1987,Primeira fase,Grupo B,,,,Lâm Đồng,Thành phố Hồ Chí Minh,0,2,,,,,,,VFF,vff:1987,,
+1987-0051,1987,Primeira fase,Grupo B,,,,Công An Hà Nội (1956),Quân Khu 3,3,0,,,,,,,VFF,vff:1987,,
+1987-0052,1987,Primeira fase,Grupo B,,,,Quân Khu 3,Công An Hà Nội (1956),1,3,,,,,,,VFF,vff:1987,,
+1987-0053,1987,Primeira fase,Grupo B,,,,Tiền Giang,Nam Định,2,1,,,,,,,VFF,vff:1987,,
+1987-0054,1987,Primeira fase,Grupo B,,,,Nam Định,Tiền Giang,2,3,,,,,,,VFF,vff:1987,,
+1987-0055,1987,Primeira fase,Grupo B,,,,Công An Thanh Hóa,Điện Hải Phòng,1,0,,,,,,,VFF,vff:1987,,
+1987-0056,1987,Primeira fase,Grupo B,,,,Điện Hải Phòng,Công An Thanh Hóa,2,2,,,,,,,VFF,vff:1987,,
+1987-0057,1987,Primeira fase,Grupo B,,,,Đà Nẵng,Lâm Đồng,1,1,,,,,,,VFF,vff:1987,,
+1987-0058,1987,Primeira fase,Grupo B,,,,Lâm Đồng,Đà Nẵng,4,1,,,,,,,VFF,vff:1987,,
+1987-0059,1987,Primeira fase,Grupo B,,,,Thành phố Hồ Chí Minh,Tiền Giang,2,2,,,,,,,VFF,vff:1987,,
+1987-0060,1987,Primeira fase,Grupo B,,,,Tiền Giang,Thành phố Hồ Chí Minh,1,2,,,,,,,VFF,vff:1987,,
+1987-0061,1987,Primeira fase,Grupo B,,,,Nam Định,Quân Khu 3,3,0,,,,,,,VFF,vff:1987,,
+1987-0062,1987,Primeira fase,Grupo B,,,,Quân Khu 3,Nam Định,1,1,,,,,,,VFF,vff:1987,,
+1987-0063,1987,Primeira fase,Grupo B,,,,Công An Hà Nội (1956),Công An Thanh Hóa,3,1,,,,,,,VFF,vff:1987,,
+1987-0064,1987,Primeira fase,Grupo B,,,,Công An Thanh Hóa,Công An Hà Nội (1956),1,2,,,,,,,VFF,vff:1987,,
+1987-0065,1987,Primeira fase,Grupo B,,,,Điện Hải Phòng,Công An Hà Nội (1956),0,0,,,,,,,VFF,vff:1987,,
+1987-0066,1987,Primeira fase,Grupo B,,,,Công An Hà Nội (1956),Điện Hải Phòng,2,0,,,,,,,VFF,vff:1987,,
+1987-0067,1987,Primeira fase,Grupo B,,,,Tiền Giang,Đà Nẵng,2,1,,,,,,,VFF,vff:1987,,
+1987-0068,1987,Primeira fase,Grupo B,,,,Đà Nẵng,Tiền Giang,2,0,,,,,,,VFF,vff:1987,,
+1987-0069,1987,Primeira fase,Grupo B,,,,Nam Định,Công An Thanh Hóa,3,1,,,,,,,VFF,vff:1987,,
+1987-0070,1987,Primeira fase,Grupo B,,,,Công An Thanh Hóa,Nam Định,0,2,,,,,,,VFF,vff:1987,,
+1987-0071,1987,Primeira fase,Grupo B,,,,Thành phố Hồ Chí Minh,Quân Khu 3,0,0,,,,,,,VFF,vff:1987,,
+1987-0072,1987,Primeira fase,Grupo B,,,,Quân Khu 3,Thành phố Hồ Chí Minh,1,0,,,,,,,VFF,vff:1987,,
+1987-0073,1987,Segunda fase,Grupo 3,,,,Sở Công nghiệp TP Hồ Chí Minh,Công An TP Hồ Chí Minh (1979),1,0,,,,,,,VFF,vff:1987,,
+1987-0074,1987,Segunda fase,Grupo 3,,,,Hải Quan,Đà Nẵng,3,2,,,,,,,VFF,vff:1987,,
+1987-0075,1987,Segunda fase,Grupo 3,,,,Hải Quan,Công An TP Hồ Chí Minh (1979),1,0,,,,,,,VFF,vff:1987,,
+1987-0076,1987,Segunda fase,Grupo 3,,,,Sở Công nghiệp TP Hồ Chí Minh,Đà Nẵng,2,1,,,,,,,VFF,vff:1987,,
+1987-0077,1987,Segunda fase,Grupo 3,,,,Sở Công nghiệp TP Hồ Chí Minh,Hải Quan,2,1,,,,,,,VFF,vff:1987,,
+1987-0078,1987,Segunda fase,Grupo 3,,,,Đà Nẵng,Công An TP Hồ Chí Minh (1979),5,1,,,,,,,VFF,vff:1987,,
+1987-0079,1987,Quartas de final,,,1987-05-31,,Thể Công-Viettel,Lâm Đồng,1,1,4,3,,,,,Wikipédia,wikipedia:1987,,com prorrogação; Thể Công-Viettel venceu nos pênaltis por 4-3
+1987-0080,1987,Quartas de final,,,1987-05-31,,Thành phố Hồ Chí Minh,An Giang,1,1,2,4,,,,,Wikipédia,wikipedia:1987,,com prorrogação; An Giang venceu nos pênaltis por 4-2
+1987-0081,1987,Quartas de final,,,1987-05-31,,Sở Công nghiệp TP Hồ Chí Minh,Đà Nẵng,2,3,,,,,,,Wikipédia,wikipedia:1987,,
+1987-0082,1987,Quartas de final,,,1987-05-31,,Khánh Hòa (1976),Hải Quan,2,1,,,,,,,Wikipédia,wikipedia:1987,,
+1987-0083,1987,Semifinais,,,,,Thể Công-Viettel,Khánh Hòa (1976),2,1,,,,,,,Wikipédia,wikipedia:1987,,
+1987-0084,1987,Semifinais,,,,,An Giang,Đà Nẵng,0,1,,,,,,,Wikipédia,wikipedia:1987,,
+1987-0085,1987,Disputa do 3º lugar,,,,,Khánh Hòa (1976),An Giang,1,3,,,,,,,Wikipédia,wikipedia:1987,,
+1987-0086,1987,Final,,,1987-06-07,,Thể Công-Viettel,Đà Nẵng,1,0,,,,,,,Wikipédia,wikipedia:1987,,
+1989-0001,1989,Primeira fase,Grupo B,,,,Long An,Quân Khu Thủ Đô,1,0,,,,,,,VFF,vff:1989,,
+1989-0002,1989,Primeira fase,Grupo B,,,,Đà Nẵng,Sở Công nghiệp TP Hồ Chí Minh,2,0,,,,,,,VFF,vff:1989,,
+1989-0003,1989,Primeira fase,Grupo B,,,,Công An TP Hồ Chí Minh (1979),Sông Lam Nghệ An,3,0,,,,,,,VFF,vff:1989,,
+1989-0004,1989,Primeira fase,Grupo B,,,,Bình Định,Đồng Tháp,1,0,,,,,,,VFF,vff:1989,,
+1989-0005,1989,Primeira fase,Grupo B,,,,Hải Phòng,Than Quảng Ninh (1956),0,0,,,,,,,VFF,vff:1989,,
+1989-0006,1989,Primeira fase,Grupo B,,,,Long An,Sông Lam Nghệ An,1,1,,,,,,,VFF,vff:1989,,
+1989-0007,1989,Primeira fase,Grupo B,,,,Đà Nẵng,Than Quảng Ninh (1956),1,1,,,,,,,VFF,vff:1989,,
+1989-0008,1989,Primeira fase,Grupo B,,,,Quân Khu Thủ Đô,Sở Công nghiệp TP Hồ Chí Minh,1,0,,,,,,,VFF,vff:1989,,
+1989-0009,1989,Primeira fase,Grupo B,,,,Bình Định,Công An TP Hồ Chí Minh (1979),1,0,,,,,,,VFF,vff:1989,,
+1989-0010,1989,Primeira fase,Grupo B,,,,Hải Phòng,Đồng Tháp,0,0,,,,,,,VFF,vff:1989,,
+1989-0011,1989,Primeira fase,Grupo B,,,,Sông Lam Nghệ An,Quân Khu Thủ Đô,2,1,,,,,,,VFF,vff:1989,,
+1989-0012,1989,Primeira fase,Grupo B,,,,Sở Công nghiệp TP Hồ Chí Minh,Than Quảng Ninh (1956),1,1,,,,,,,VFF,vff:1989,,
+1989-0013,1989,Primeira fase,Grupo B,,,,Long An,Bình Định,0,0,,,,,,,VFF,vff:1989,,
+1989-0014,1989,Primeira fase,Grupo B,,,,Đà Nẵng,Đồng Tháp,1,1,,,,,,,VFF,vff:1989,,
+1989-0015,1989,Primeira fase,Grupo B,,,,Công An TP Hồ Chí Minh (1979),Hải Phòng,1,1,,,,,,,VFF,vff:1989,,
+1989-0016,1989,Primeira fase,Grupo B,,,,Đồng Tháp,Sở Công nghiệp TP Hồ Chí Minh,2,0,,,,,,,VFF,vff:1989,,
+1989-0017,1989,Primeira fase,Grupo B,,,,Sông Lam Nghệ An,Bình Định,1,1,,,,,,,VFF,vff:1989,,
+1989-0018,1989,Primeira fase,Grupo B,,,,Hải Phòng,Long An,2,1,,,,,,,VFF,vff:1989,,
+1989-0019,1989,Primeira fase,Grupo B,,,,Đà Nẵng,Công An TP Hồ Chí Minh (1979),2,0,,,,,,,VFF,vff:1989,,
+1989-0020,1989,Primeira fase,Grupo B,,,,Than Quảng Ninh (1956),Quân Khu Thủ Đô,2,1,,,,,,,VFF,vff:1989,,
+1989-0021,1989,Primeira fase,Grupo B,,,,Đồng Tháp,Than Quảng Ninh (1956),0,0,,,,,,,VFF,vff:1989,,
+1989-0022,1989,Primeira fase,Grupo B,,,,Sông Lam Nghệ An,Hải Phòng,2,0,,,,,,,VFF,vff:1989,,
+1989-0023,1989,Primeira fase,Grupo B,,,,Bình Định,Quân Khu Thủ Đô,0,0,,,,,,,VFF,vff:1989,,
+1989-0024,1989,Primeira fase,Grupo B,,,,Đà Nẵng,Long An,2,2,,,,,,,VFF,vff:1989,,
+1989-0025,1989,Primeira fase,Grupo B,,,,Sở Công nghiệp TP Hồ Chí Minh,Công An TP Hồ Chí Minh (1979),0,0,,,,,,,VFF,vff:1989,,
+1989-0026,1989,Primeira fase,Grupo B,,,,Đồng Tháp,Quân Khu Thủ Đô,2,0,,,,,,,VFF,vff:1989,,
+1989-0027,1989,Primeira fase,Grupo B,,,,Hải Phòng,Bình Định,2,0,,,,,,,VFF,vff:1989,,
+1989-0028,1989,Primeira fase,Grupo B,,,,Long An,Sở Công nghiệp TP Hồ Chí Minh,2,0,,,,,,,VFF,vff:1989,,
+1989-0029,1989,Primeira fase,Grupo B,,,,Đà Nẵng,Sông Lam Nghệ An,1,1,,,,,,,VFF,vff:1989,,
+1989-0030,1989,Primeira fase,Grupo B,,,,Công An TP Hồ Chí Minh (1979),Than Quảng Ninh (1956),1,0,,,,,,,VFF,vff:1989,,
+1989-0031,1989,Primeira fase,Grupo B,,,,Quân Khu Thủ Đô,Hải Phòng,3,2,,,,,,,VFF,vff:1989,,
+1989-0032,1989,Primeira fase,Grupo B,,,,Đồng Tháp,Công An TP Hồ Chí Minh (1979),2,1,,,,,,,VFF,vff:1989,,
+1989-0033,1989,Primeira fase,Grupo B,,,,Bình Định,Đà Nẵng,1,1,,,,,,,VFF,vff:1989,,
+1989-0034,1989,Primeira fase,Grupo B,,,,Long An,Than Quảng Ninh (1956),1,0,,,,,,,VFF,vff:1989,,
+1989-0035,1989,Primeira fase,Grupo B,,,,Sông Lam Nghệ An,Sở Công nghiệp TP Hồ Chí Minh,4,1,,,,,,,VFF,vff:1989,,
+1989-0036,1989,Primeira fase,Grupo B,,,,Quân Khu Thủ Đô,Công An TP Hồ Chí Minh (1979),0,0,,,,,,,VFF,vff:1989,,
+1989-0037,1989,Primeira fase,Grupo B,,,,Đà Nẵng,Hải Phòng,2,1,,,,,,,VFF,vff:1989,,
+1989-0038,1989,Primeira fase,Grupo B,,,,Bình Định,Sở Công nghiệp TP Hồ Chí Minh,4,0,,,,,,,VFF,vff:1989,,
+1989-0039,1989,Primeira fase,Grupo B,,,,Long An,Đồng Tháp,3,2,,,,,,,VFF,vff:1989,,
+1989-0040,1989,Primeira fase,Grupo B,,,,Than Quảng Ninh (1956),Sông Lam Nghệ An,2,1,,,,,,,VFF,vff:1989,,
+1989-0041,1989,Primeira fase,Grupo B,,,,Đà Nẵng,Quân Khu Thủ Đô,0,0,,,,,,,VFF,vff:1989,,
+1989-0042,1989,Primeira fase,Grupo B,,,,Hải Phòng,Sở Công nghiệp TP Hồ Chí Minh,4,0,,,,,,,VFF,vff:1989,,
+1989-0043,1989,Primeira fase,Grupo B,,,,Công An TP Hồ Chí Minh (1979),Long An,4,1,,,,,,,VFF,vff:1989,,
+1989-0044,1989,Primeira fase,Grupo B,,,,Sông Lam Nghệ An,Đồng Tháp,3,2,,,,,,,VFF,vff:1989,,
+1989-0045,1989,Primeira fase,Grupo B,,,,Than Quảng Ninh (1956),Bình Định,1,0,,,,,,,VFF,vff:1989,,
+1989-0046,1989,Semifinais,,,,,Công An Hà Nội (1956),Thể Công-Viettel,0,1,,,,,,,Wikipédia,wikipedia:1989,,
+1989-0047,1989,Semifinais,,,,,Đồng Tháp,Điện Hải Phòng,0,0,4,3,,,,,Wikipédia,wikipedia:1989,,com prorrogação; Đồng Tháp venceu nos pênaltis por 4-3
+1989-0048,1989,Disputa do 3º lugar,,,,,Công An Hà Nội (1956),Điện Hải Phòng,2,1,,,,,,,Wikipédia,wikipedia:1989,,
+1989-0049,1989,Final,,,1989-05-28,,Thể Công-Viettel,Đồng Tháp,0,1,,,,,,,Wikipédia,wikipedia:1989,,
 1990-0001,1990,Semifinais,,,1990-05-05,,Thể Công-Viettel,An Giang,1,1,4,3,,,,,Wikipédia,wikipedia:1990,,com prorrogação; Thể Công-Viettel venceu nos pênaltis por 4-3
 1990-0002,1990,Final,,,1990-05-20,,Thể Công-Viettel,Đà Nẵng,4,0,,,,,,,Wikipédia,wikipedia:1990,,
 1991-0001,1991,Quartas de final,,,,,Tiền Giang,Đà Nẵng,0,2,,,,,,,Wikipédia,wikipedia:1991,,
@@ -682,7 +805,317 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1995-0001,1995,Final,,,1995-06-07,,Công An TP Hồ Chí Minh (1979),Huế,3,1,,,,,,,Wikipédia,wikipedia:1995,,
 1996-0001,1996,Disputa do 3º lugar,,,1996-10-06,,Sông Lam Nghệ An,Lâm Đồng,0,0,4,3,,,,,Wikipédia,wikipedia:1996,,com prorrogação; Sông Lam Nghệ An venceu nos pênaltis por 4-3
 1996-0002,1996,Final,,,1996-10-06,,Công An TP Hồ Chí Minh (1979),Đồng Tháp,1,3,,,,,,,Wikipédia,wikipedia:1996,,
-1997-0001,1997,Liga,,22,,,Thành phố Hồ Chí Minh,Thể Công-Viettel,0,0,,,,,,,RSSSF,viet97,,
+1997-0001,1997,Liga,,1,,,Công An Hà Nội (1956),Hải Phòng,1,0,,,,,,,VFF,vff:1997,,
+1997-0002,1997,Liga,,1,,,Sông Lam Nghệ An,Thể Công-Viettel,1,0,,,,,,,VFF,vff:1997,,
+1997-0003,1997,Liga,,1,,,Thành phố Hồ Chí Minh,Hải Quan,1,2,,,,,,,VFF,vff:1997,,
+1997-0004,1997,Liga,,1,,,Đồng Tháp,An Giang,2,1,,,,,,,VFF,vff:1997,,
+1997-0005,1997,Liga,,1,,,Vĩnh Long,Công An TP Hồ Chí Minh (1979),0,0,,,,,,,VFF,vff:1997,,
+1997-0006,1997,Liga,,1,,,Lâm Đồng,Khánh Hòa (1976),3,0,,,,,,,VFF,vff:1997,,
+1997-0007,1997,Liga,,2,,,Thể Công-Viettel,Công An Hà Nội (1956),1,0,,,,,,,VFF,vff:1997,,
+1997-0008,1997,Liga,,2,,,Công An TP Hồ Chí Minh (1979),Hải Quan,3,1,,,,,,,VFF,vff:1997,,
+1997-0009,1997,Liga,,2,,,Khánh Hòa (1976),Đồng Tháp,1,0,,,,,,,VFF,vff:1997,,
+1997-0010,1997,Liga,,2,,,Thành phố Hồ Chí Minh,Vĩnh Long,2,1,,,,,,,VFF,vff:1997,,
+1997-0011,1997,Liga,,2,,,Hải Phòng,Sông Lam Nghệ An,1,0,,,,,,,VFF,vff:1997,,
+1997-0012,1997,Liga,,2,,,An Giang,Lâm Đồng,2,0,,,,,,,VFF,vff:1997,,
+1997-0013,1997,Liga,,3,,,Hải Phòng,Thể Công-Viettel,2,2,,,,,,,VFF,vff:1997,,
+1997-0014,1997,Liga,,3,,,An Giang,Khánh Hòa (1976),1,0,,,,,,,VFF,vff:1997,,
+1997-0015,1997,Liga,,3,,,Đồng Tháp,Lâm Đồng,3,1,,,,,,,VFF,vff:1997,,
+1997-0016,1997,Liga,,3,,,Hải Quan,Vĩnh Long,1,1,,,,,,,VFF,vff:1997,,
+1997-0017,1997,Liga,,3,,,Công An TP Hồ Chí Minh (1979),Thành phố Hồ Chí Minh,0,0,,,,,,,VFF,vff:1997,,
+1997-0018,1997,Liga,,4,,,Thể Công-Viettel,Đồng Tháp,1,1,,,,,,,VFF,vff:1997,,
+1997-0019,1997,Liga,,4,,,Sông Lam Nghệ An,An Giang,5,0,,,,,,,VFF,vff:1997,,
+1997-0020,1997,Liga,,4,,,Khánh Hòa (1976),Thành phố Hồ Chí Minh,1,0,,,,,,,VFF,vff:1997,,
+1997-0021,1997,Liga,,4,,,Vĩnh Long,Công An Hà Nội (1956),1,2,,,,,,,VFF,vff:1997,,
+1997-0022,1997,Liga,,4,,,Công An TP Hồ Chí Minh (1979),Hải Phòng,3,1,,,,,,,VFF,vff:1997,,
+1997-0023,1997,Liga,,4,,,Lâm Đồng,Hải Quan,2,1,,,,,,,VFF,vff:1997,,
+1997-0024,1997,Liga,,5,,,Công An TP Hồ Chí Minh (1979),Công An Hà Nội (1956),4,1,,,,,,,VFF,vff:1997,,
+1997-0025,1997,Liga,,5,,,Vĩnh Long,Hải Phòng,2,2,,,,,,,VFF,vff:1997,,
+1997-0026,1997,Liga,,5,,,Khánh Hòa (1976),Hải Quan,0,1,,,,,,,VFF,vff:1997,,
+1997-0027,1997,Liga,,5,,,Lâm Đồng,Thành phố Hồ Chí Minh,0,0,,,,,,,VFF,vff:1997,,
+1997-0028,1997,Liga,,5,,,Sông Lam Nghệ An,Đồng Tháp,2,1,,,,,,,VFF,vff:1997,,
+1997-0029,1997,Liga,,6,,,Thể Công-Viettel,Lâm Đồng,2,1,,,,,,,VFF,vff:1997,,
+1997-0030,1997,Liga,,6,,,An Giang,Công An TP Hồ Chí Minh (1979),2,2,,,,,,,VFF,vff:1997,,
+1997-0031,1997,Liga,,6,,,Hải Quan,Công An Hà Nội (1956),4,1,,,,,,,VFF,vff:1997,,
+1997-0032,1997,Liga,,6,,,Sông Lam Nghệ An,Khánh Hòa (1976),1,0,,,,,,,VFF,vff:1997,,
+1997-0033,1997,Liga,,6,,,Đồng Tháp,Vĩnh Long,0,0,,,,,,,VFF,vff:1997,,
+1997-0034,1997,Liga,,6,,,Thành phố Hồ Chí Minh,Hải Phòng,3,1,,,,,,,VFF,vff:1997,,
+1997-0035,1997,Liga,,9,,,Vĩnh Long,Sông Lam Nghệ An,1,0,,,,,,,VFF,vff:1997,,
+1997-0036,1997,Liga,,9,,,Hải Phòng,Lâm Đồng,2,0,,,,,,,VFF,vff:1997,,
+1997-0037,1997,Liga,,9,,,Công An TP Hồ Chí Minh (1979),Thể Công-Viettel,2,2,,,,,,,VFF,vff:1997,,
+1997-0038,1997,Liga,,9,,,Hải Quan,An Giang,2,0,,,,,,,VFF,vff:1997,,
+1997-0039,1997,Liga,,10,,,Hải Quan,Thể Công-Viettel,1,0,,,,,,,VFF,vff:1997,,
+1997-0040,1997,Liga,,10,,,Lâm Đồng,Vĩnh Long,1,0,,,,,,,VFF,vff:1997,,
+1997-0041,1997,Liga,,10,,,Khánh Hòa (1976),Công An TP Hồ Chí Minh (1979),3,3,,,,,,,VFF,vff:1997,,
+1997-0042,1997,Liga,,10,,,Thành phố Hồ Chí Minh,Sông Lam Nghệ An,2,0,,,,,,,VFF,vff:1997,,
+1997-0043,1997,Liga,,10,,,Hải Phòng,Đồng Tháp,4,0,,,,,,,VFF,vff:1997,,
+1997-0044,1997,Liga,,11,,,Công An Hà Nội (1956),Đồng Tháp,3,1,,,,,,,VFF,vff:1997,,
+1997-0045,1997,Liga,,11,,,Hải Phòng,An Giang,4,2,,,,,,,VFF,vff:1997,,
+1997-0046,1997,Liga,,11,,,Khánh Hòa (1976),Vĩnh Long,1,1,,,,,,,VFF,vff:1997,,
+1997-0047,1997,Liga,,11,,,Lâm Đồng,Công An TP Hồ Chí Minh (1979),3,2,,,,,,,VFF,vff:1997,,
+1997-0048,1997,Liga,,11,,,Hải Quan,Sông Lam Nghệ An,1,0,,,,,,,VFF,vff:1997,,
+1997-0049,1997,Liga,,11,,,Thành phố Hồ Chí Minh,Thể Công-Viettel,0,2,,,,,,,VFF,vff:1997,,
+1997-0050,1997,Liga,,12,,,Hải Phòng,Công An Hà Nội (1956),4,1,,,,,,,VFF,vff:1997,,
+1997-0051,1997,Liga,,12,,,Thể Công-Viettel,Sông Lam Nghệ An,0,1,,,,,,,VFF,vff:1997,,
+1997-0052,1997,Liga,,12,,,Hải Quan,Thành phố Hồ Chí Minh,1,2,,,,,,,VFF,vff:1997,,
+1997-0053,1997,Liga,,12,,,An Giang,Đồng Tháp,1,0,,,,,,,VFF,vff:1997,,
+1997-0054,1997,Liga,,12,,,Công An TP Hồ Chí Minh (1979),Vĩnh Long,3,3,,,,,,,VFF,vff:1997,,
+1997-0055,1997,Liga,,12,,,Khánh Hòa (1976),Lâm Đồng,0,0,,,,,,,VFF,vff:1997,,
+1997-0056,1997,Liga,,13,,,Công An Hà Nội (1956),Thể Công-Viettel,3,3,,,,,,,VFF,vff:1997,,
+1997-0057,1997,Liga,,13,,,Hải Quan,Công An TP Hồ Chí Minh (1979),2,1,,,,,,,VFF,vff:1997,,
+1997-0058,1997,Liga,,13,,,Đồng Tháp,Khánh Hòa (1976),1,0,,,,,,,VFF,vff:1997,,
+1997-0059,1997,Liga,,13,,,Vĩnh Long,Thành phố Hồ Chí Minh,1,0,,,,,,,VFF,vff:1997,,
+1997-0060,1997,Liga,,13,,,Sông Lam Nghệ An,Hải Phòng,3,0,,,,,,,VFF,vff:1997,,
+1997-0061,1997,Liga,,13,,,Lâm Đồng,An Giang,3,0,,,,,,,VFF,vff:1997,,
+1997-0062,1997,Liga,,14,,,Sông Lam Nghệ An,Công An Hà Nội (1956),2,0,,,,,,,VFF,vff:1997,,
+1997-0063,1997,Liga,,14,,,Thể Công-Viettel,Hải Phòng,5,3,,,,,,,VFF,vff:1997,,
+1997-0064,1997,Liga,,14,,,Khánh Hòa (1976),An Giang,3,0,,,,,,,VFF,vff:1997,,
+1997-0065,1997,Liga,,14,,,Lâm Đồng,Đồng Tháp,2,0,,,,,,,VFF,vff:1997,,
+1997-0066,1997,Liga,,14,,,Vĩnh Long,Hải Quan,0,0,,,,,,,VFF,vff:1997,,
+1997-0067,1997,Liga,,14,,,Thành phố Hồ Chí Minh,Công An TP Hồ Chí Minh (1979),1,0,,,,,,,VFF,vff:1997,,
+1997-0068,1997,Liga,,15,,,Đồng Tháp,Thể Công-Viettel,0,0,,,,,,,VFF,vff:1997,,
+1997-0069,1997,Liga,,15,,,An Giang,Sông Lam Nghệ An,1,1,,,,,,,VFF,vff:1997,,
+1997-0070,1997,Liga,,15,,,Thành phố Hồ Chí Minh,Khánh Hòa (1976),2,1,,,,,,,VFF,vff:1997,,
+1997-0071,1997,Liga,,15,,,Công An Hà Nội (1956),Vĩnh Long,2,2,,,,,,,VFF,vff:1997,,
+1997-0072,1997,Liga,,15,,,Hải Phòng,Công An TP Hồ Chí Minh (1979),4,3,,,,,,,VFF,vff:1997,,
+1997-0073,1997,Liga,,15,,,Hải Quan,Lâm Đồng,2,0,,,,,,,VFF,vff:1997,,
+1997-0074,1997,Liga,,16,,,An Giang,Thể Công-Viettel,3,2,,,,,,,VFF,vff:1997,,
+1997-0075,1997,Liga,,16,,,Công An Hà Nội (1956),Công An TP Hồ Chí Minh (1979),0,1,,,,,,,VFF,vff:1997,,
+1997-0076,1997,Liga,,16,,,Hải Phòng,Vĩnh Long,4,1,,,,,,,VFF,vff:1997,,
+1997-0077,1997,Liga,,16,,,Hải Quan,Khánh Hòa (1976),0,0,,,,,,,VFF,vff:1997,,
+1997-0078,1997,Liga,,16,,,Thành phố Hồ Chí Minh,Lâm Đồng,2,0,,,,,,,VFF,vff:1997,,
+1997-0079,1997,Liga,,16,,,Đồng Tháp,Sông Lam Nghệ An,2,0,,,,,,,VFF,vff:1997,,
+1997-0080,1997,Liga,,17,,,Lâm Đồng,Thể Công-Viettel,1,0,,,,,,,VFF,vff:1997,,
+1997-0081,1997,Liga,,17,,,Công An TP Hồ Chí Minh (1979),An Giang,2,1,,,,,,,VFF,vff:1997,,
+1997-0082,1997,Liga,,17,,,Công An Hà Nội (1956),Hải Quan,1,0,,,,,,,VFF,vff:1997,,
+1997-0083,1997,Liga,,17,,,Khánh Hòa (1976),Sông Lam Nghệ An,2,0,,,,,,,VFF,vff:1997,,
+1997-0084,1997,Liga,,17,,,Vĩnh Long,Đồng Tháp,1,1,,,,,,,VFF,vff:1997,,
+1997-0085,1997,Liga,,17,,,Hải Phòng,Thành phố Hồ Chí Minh,0,1,,,,,,,VFF,vff:1997,,
+1997-0086,1997,Liga,,18,,,Khánh Hòa (1976),Thể Công-Viettel,1,0,,,,,,,VFF,vff:1997,,
+1997-0087,1997,Liga,,18,,,Lâm Đồng,Sông Lam Nghệ An,2,0,,,,,,,VFF,vff:1997,,
+1997-0088,1997,Liga,,18,,,Công An Hà Nội (1956),Thành phố Hồ Chí Minh,2,0,,,,,,,VFF,vff:1997,,
+1997-0089,1997,Liga,,18,,,Hải Phòng,Hải Quan,2,0,,,,,,,VFF,vff:1997,,
+1997-0090,1997,Liga,,18,,,Công An TP Hồ Chí Minh (1979),Đồng Tháp,0,0,,,,,,,VFF,vff:1997,,
+1997-0091,1997,Liga,,18,,,Vĩnh Long,An Giang,1,1,,,,,,,VFF,vff:1997,,
+1997-0092,1997,Liga,,19,,,Lâm Đồng,Công An Hà Nội (1956),3,1,,,,,,,VFF,vff:1997,,
+1997-0093,1997,Liga,,19,,,Khánh Hòa (1976),Hải Phòng,3,1,,,,,,,VFF,vff:1997,,
+1997-0094,1997,Liga,,19,,,Hải Quan,Đồng Tháp,1,1,,,,,,,VFF,vff:1997,,
+1997-0095,1997,Liga,,19,,,Thể Công-Viettel,Vĩnh Long,0,0,,,,,,,VFF,vff:1997,,
+1997-0096,1997,Liga,,19,,,Thành phố Hồ Chí Minh,An Giang,1,0,,,,,,,VFF,vff:1997,,
+1997-0097,1997,Liga,,19,,,Sông Lam Nghệ An,Công An TP Hồ Chí Minh (1979),1,0,,,,,,,VFF,vff:1997,,
+1997-0098,1997,Liga,,20,,,Sông Lam Nghệ An,Vĩnh Long,0,0,,,,,,,VFF,vff:1997,,
+1997-0099,1997,Liga,,20,,,Lâm Đồng,Hải Phòng,1,0,,,,,,,VFF,vff:1997,,
+1997-0100,1997,Liga,,20,,,Thành phố Hồ Chí Minh,Đồng Tháp,1,0,,,,,,,VFF,vff:1997,,
+1997-0101,1997,Liga,,20,,,Khánh Hòa (1976),Công An Hà Nội (1956),2,1,,,,,,,VFF,vff:1997,,
+1997-0102,1997,Liga,,20,,,Thể Công-Viettel,Công An TP Hồ Chí Minh (1979),2,0,,,,,,,VFF,vff:1997,,
+1997-0103,1997,Liga,,20,,,An Giang,Hải Quan,2,1,,,,,,,VFF,vff:1997,,
+1997-0104,1997,Liga,,21,,,Thể Công-Viettel,Hải Quan,1,0,,,,,,,VFF,vff:1997,,
+1997-0105,1997,Liga,,21,,,Vĩnh Long,Lâm Đồng,2,0,,,,,,,VFF,vff:1997,,
+1997-0106,1997,Liga,,21,,,Công An TP Hồ Chí Minh (1979),Khánh Hòa (1976),2,0,,,,,,,VFF,vff:1997,,
+1997-0107,1997,Liga,,21,,,Sông Lam Nghệ An,Thành phố Hồ Chí Minh,2,0,,,,,,,VFF,vff:1997,,
+1997-0108,1997,Liga,,21,,,An Giang,Công An Hà Nội (1956),2,1,,,,,,,VFF,vff:1997,,
+1997-0109,1997,Liga,,21,,,Đồng Tháp,Hải Phòng,2,0,,,,,,,VFF,vff:1997,,
+1997-0110,1997,Liga,,22,,,Đồng Tháp,Công An Hà Nội (1956),2,1,,,,,,,VFF,vff:1997,,
+1997-0111,1997,Liga,,22,,,An Giang,Hải Phòng,2,1,,,,,,,VFF,vff:1997,,
+1997-0112,1997,Liga,,22,,,Vĩnh Long,Khánh Hòa (1976),0,2,,,,,,,VFF,vff:1997,,
+1997-0113,1997,Liga,,22,,,Công An TP Hồ Chí Minh (1979),Lâm Đồng,2,1,,,,,,,VFF,vff:1997,,
+1997-0114,1997,Liga,,22,,,Sông Lam Nghệ An,Hải Quan,2,0,,,,,,,VFF,vff:1997,,
+1997-0115,1997,Liga,,22,,,Thể Công-Viettel,Thành phố Hồ Chí Minh,0,0,,,,,,,VFF,vff:1997,,"a RSSSF dá Thành phố Hồ Chí Minh 0-0 Thể Công-Viettel (22ª rodada), com o Thành phố Hồ Chí Minh na frente; fica o mando do PDF da VFF (a ida foi no campo do Thành phố Hồ Chí Minh)"
+1997-0116,1997,Liga,,3,1997-03-16,,Công An Hà Nội (1956),Sông Lam Nghệ An,1,1,,,,,,,VFF,vff:1997,,data da Wikipédia vi
+1997-0117,1997,Liga,,5,1997-03-27,,Thể Công-Viettel,An Giang,1,1,,,,,,,VFF,vff:1997,,data da Wikipédia vi
+1997-0118,1997,Liga,,7,1997-04-05,,Thành phố Hồ Chí Minh,Công An Hà Nội (1956),1,1,,,,,,,VFF,vff:1997,,data da Wikipédia vi
+1997-0119,1997,Liga,,7,1997-04-06,,Thể Công-Viettel,Khánh Hòa (1976),2,0,,,,,,,VFF,vff:1997,,data da Wikipédia vi
+1997-0120,1997,Liga,,7,1997-04-06,,Sông Lam Nghệ An,Lâm Đồng,4,0,,,,,,,VFF,vff:1997,,data da Wikipédia vi
+1997-0121,1997,Liga,,7,1997-04-06,,Hải Quan,Hải Phòng,3,0,,,,,,,VFF,vff:1997,,data da Wikipédia vi
+1997-0122,1997,Liga,,7,1997-04-06,,Đồng Tháp,Công An TP Hồ Chí Minh (1979),1,0,,,,,,,VFF,vff:1997,,data da Wikipédia vi
+1997-0123,1997,Liga,,7,1997-04-06,,An Giang,Vĩnh Long,2,0,,,,,,,VFF,vff:1997,,data da Wikipédia vi
+1997-0124,1997,Liga,,8,1997-06-29,,Công An Hà Nội (1956),Lâm Đồng,3,1,,,,,,,VFF,vff:1997,,"data da rodada na RSSSF (""Round 8 [Jun 29, 1997]"")"
+1997-0125,1997,Liga,,8,1997-06-29,,Hải Phòng,Khánh Hòa (1976),2,0,,,,,,,VFF,vff:1997,,"data da rodada na RSSSF (""Round 8 [Jun 29, 1997]"")"
+1997-0126,1997,Liga,,8,1997-06-29,,Đồng Tháp,Hải Quan,1,0,,,,,,,VFF,vff:1997,,"data da rodada na RSSSF (""Round 8 [Jun 29, 1997]"")"
+1997-0127,1997,Liga,,8,1997-06-29,,Vĩnh Long,Thể Công-Viettel,0,2,,,,,,,VFF,vff:1997,,"data da rodada na RSSSF (""Round 8 [Jun 29, 1997]"")"
+1997-0128,1997,Liga,,8,1997-06-29,,An Giang,Thành phố Hồ Chí Minh,0,2,,,,,,,VFF,vff:1997,,"data da rodada na RSSSF (""Round 8 [Jun 29, 1997]"")"
+1997-0129,1997,Liga,,8,1997-06-29,,Công An TP Hồ Chí Minh (1979),Sông Lam Nghệ An,3,2,,,,,,,VFF,vff:1997,,"data da rodada na RSSSF (""Round 8 [Jun 29, 1997]"")"
+1997-0130,1997,Liga,,9,1997-07-02,,Đồng Tháp,Thành phố Hồ Chí Minh,0,1,,,,,,,VFF,vff:1997,,data da Wikipédia vi
+1997-0131,1997,Liga,,9,1997-07-02,,Công An Hà Nội (1956),Khánh Hòa (1976),2,0,,,,,,,VFF,vff:1997,,data da Wikipédia vi
+1997-0132,1997,Liga,,10,1997-07-09,,Công An Hà Nội (1956),An Giang,4,3,,,,,,,VFF,vff:1997,,"data da nota do PDF da VFF: ""Trong trận đấu lượt đi, ngày 9-7-1997"" (o gol contra de propósito de Lã Xuân Thắng, do Công An Hà Nội, suspenso por tempo indeterminado)"
+1998-0001,1998,Liga,,1,1998-03-01,17:00,Công An Hà Nội (1956),Thể Công-Viettel,0,0,,,,,,16000,VFF,vff:1998,,data da Wikipédia vi
+1998-0002,1998,Liga,,1,1998-03-01,15:00,Nam Định,Hải Phòng,1,0,,,,,,18000,VFF,vff:1998,,"placar da Wikipédia vi (1/3/1998, gol de Văn Tuấn aos 21', com o relatório da época, vnn.vn); o PDF da VFF dá 0-1; com o 1-0, o Nam Định e o Công An Hải Phòng fecham a tabela; data da Wikipédia vi"
+1998-0003,1998,Liga,,1,1998-03-01,15:00,Sông Lam Nghệ An,Bình Định,2,1,,,,,,7000,VFF,vff:1998,,data da Wikipédia vi
+1998-0004,1998,Liga,,1,1998-03-01,15:30,Long An,Khánh Hòa (1976),1,1,,,,,,8000,VFF,vff:1998,,data da Wikipédia vi
+1998-0005,1998,Liga,,1,1998-03-01,15:30,Đồng Tháp,Bình Dương,1,1,,,,,,8000,VFF,vff:1998,,data da Wikipédia vi
+1998-0006,1998,Liga,,1,1998-03-01,17:00,Công An TP Hồ Chí Minh (1979),Hải Quan,3,0,,,,,,5000,VFF,vff:1998,,data da Wikipédia vi
+1998-0007,1998,Liga,,1,1998-03-01,15:30,Lâm Đồng,Thành phố Hồ Chí Minh,1,1,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0008,1998,Liga,,2,1998-03-04,15:00,Thể Công-Viettel,Nam Định,3,0,,,,,,6000,VFF,vff:1998,,data da Wikipédia vi
+1998-0009,1998,Liga,,2,1998-03-04,15:00,Hải Phòng,Công An Hà Nội (1956),1,1,,,,,,8000,VFF,vff:1998,,data da Wikipédia vi
+1998-0010,1998,Liga,,2,1998-03-04,15:00,Sông Lam Nghệ An,Khánh Hòa (1976),3,2,,,,,,10000,VFF,vff:1998,,data da Wikipédia vi
+1998-0011,1998,Liga,,2,1998-03-04,15:30,Bình Dương,Long An,0,0,,,,,,3000,VFF,vff:1998,,data da Wikipédia vi
+1998-0012,1998,Liga,,2,1998-03-04,17:00,Hải Quan,Thành phố Hồ Chí Minh,2,6,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0013,1998,Liga,,2,1998-03-05,17:00,Bình Định,Đồng Tháp,0,0,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0014,1998,Liga,,2,1998-03-05,17:00,Công An TP Hồ Chí Minh (1979),Lâm Đồng,3,1,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0015,1998,Liga,,3,1998-03-08,15:00,Thể Công-Viettel,Hải Phòng,2,1,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0016,1998,Liga,,3,1998-03-08,15:00,Nam Định,Công An Hà Nội (1956),2,1,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0017,1998,Liga,,3,1998-03-08,15:30,Long An,Sông Lam Nghệ An,1,0,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0018,1998,Liga,,3,1998-03-08,17:00,Bình Định,Bình Dương,0,1,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0019,1998,Liga,,3,1998-03-08,15:30,Khánh Hòa (1976),Đồng Tháp,0,0,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0020,1998,Liga,,3,1998-03-08,17:00,Hải Quan,Lâm Đồng,0,1,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0021,1998,Liga,,3,1998-03-09,17:00,Thành phố Hồ Chí Minh,Công An TP Hồ Chí Minh (1979),2,2,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0022,1998,Liga,,4,1998-03-11,15:30,Khánh Hòa (1976),Bình Dương,0,0,,,,,,7000,VFF,vff:1998,,data da Wikipédia vi
+1998-0023,1998,Liga,,4,1998-03-12,15:30,Đồng Tháp,Sông Lam Nghệ An,2,1,,,,,,8000,VFF,vff:1998,,data da Wikipédia vi
+1998-0024,1998,Liga,,4,1998-03-12,15:30,Long An,Bình Định,1,1,,,,,,10000,VFF,vff:1998,,data da Wikipédia vi
+1998-0025,1998,Liga,,4,1998-03-12,17:00,Hải Phòng,Công An TP Hồ Chí Minh (1979),4,1,,,,,,9000,VFF,vff:1998,,data da Wikipédia vi
+1998-0026,1998,Liga,,4,1998-03-12,17:00,Thành phố Hồ Chí Minh,Nam Định,2,1,,,,,,10000,VFF,vff:1998,,data da Wikipédia vi
+1998-0027,1998,Liga,,4,1998-03-12,15:30,Lâm Đồng,Thể Công-Viettel,2,0,,,,,,9000,VFF,vff:1998,,data da Wikipédia vi
+1998-0028,1998,Liga,,4,1998-03-12,17:00,Công An Hà Nội (1956),Hải Quan,1,1,,,,,,7000,VFF,vff:1998,,data da Wikipédia vi
+1998-0029,1998,Liga,,5,1998-03-15,15:30,Lâm Đồng,Nam Định,2,1,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0030,1998,Liga,,5,1998-03-15,15:30,Hải Phòng,Hải Quan,0,0,,,,,,12000,VFF,vff:1998,,data da Wikipédia vi
+1998-0031,1998,Liga,,5,1998-03-15,15:30,Bình Dương,Sông Lam Nghệ An,2,0,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0032,1998,Liga,,5,1998-03-15,17:00,Bình Định,Khánh Hòa (1976),1,0,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0033,1998,Liga,,5,1998-03-15,15:30,Đồng Tháp,Long An,1,1,,,,,,6000,VFF,vff:1998,,data da Wikipédia vi
+1998-0034,1998,Liga,,5,1998-03-15,17:00,Thành phố Hồ Chí Minh,Thể Công-Viettel,0,1,,,,,,10000,VFF,vff:1998,,data da Wikipédia vi
+1998-0035,1998,Liga,,5,1998-03-15,17:00,Công An Hà Nội (1956),Công An TP Hồ Chí Minh (1979),2,2,,,,,,15000,VFF,vff:1998,,data da Wikipédia vi
+1998-0036,1998,Liga,,6,1998-03-18,17:00,Hải Quan,Sông Lam Nghệ An,0,0,,,,,,4000,VFF,vff:1998,,data da Wikipédia vi
+1998-0037,1998,Liga,,6,1998-03-18,15:30,Bình Dương,Thể Công-Viettel,2,1,,,,,,8000,VFF,vff:1998,,data da Wikipédia vi
+1998-0038,1998,Liga,,6,1998-03-19,15:30,Khánh Hòa (1976),Thành phố Hồ Chí Minh,3,0,,,,,,5000,VFF,vff:1998,,data da Wikipédia vi
+1998-0039,1998,Liga,,6,1998-03-19,15:00,Hải Phòng,Long An,4,0,,,,,,5000,VFF,vff:1998,,data da Wikipédia vi
+1998-0040,1998,Liga,,6,1998-03-19,17:00,Bình Định,Lâm Đồng,1,3,,,,,,10000,VFF,vff:1998,,data da Wikipédia vi
+1998-0041,1998,Liga,,6,1998-03-19,17:00,Công An Hà Nội (1956),Đồng Tháp,4,1,,,,,,9000,VFF,vff:1998,,data da Wikipédia vi
+1998-0042,1998,Liga,,6,1998-03-19,17:00,Công An TP Hồ Chí Minh (1979),Nam Định,2,1,,,,,,4000,VFF,vff:1998,,data da Wikipédia vi
+1998-0043,1998,Liga,,7,1998-03-22,17:00,Hải Quan,Nam Định,1,0,,,,,,2000,VFF,vff:1998,,data da Wikipédia vi
+1998-0044,1998,Liga,,7,1998-03-22,15:00,Sông Lam Nghệ An,Thể Công-Viettel,1,1,,,,,,6000,VFF,vff:1998,,data da Wikipédia vi
+1998-0045,1998,Liga,,7,1998-03-22,17:00,Công An Hà Nội (1956),Long An,1,0,,,,,,9000,VFF,vff:1998,,data da Wikipédia vi
+1998-0046,1998,Liga,,7,1998-03-22,15:30,Hải Phòng,Đồng Tháp,1,2,,,,,,5000,VFF,vff:1998,,data da Wikipédia vi
+1998-0047,1998,Liga,,7,1998-03-22,17:00,Bình Định,Thành phố Hồ Chí Minh,1,3,,,,,,15000,VFF,vff:1998,,data da Wikipédia vi
+1998-0048,1998,Liga,,7,1998-03-22,15:30,Khánh Hòa (1976),Lâm Đồng,1,0,,,,,,6000,VFF,vff:1998,,data da Wikipédia vi
+1998-0049,1998,Liga,,7,1998-03-23,17:00,Công An TP Hồ Chí Minh (1979),Bình Dương,3,0,,,,,,10000,VFF,vff:1998,,data da Wikipédia vi
+1998-0050,1998,Liga,,8,1998-03-26,15:30,Đồng Tháp,Hải Quan,0,0,,,,,,5000,VFF,vff:1998,,data da Wikipédia vi
+1998-0051,1998,Liga,,8,1998-03-26,15:00,Nam Định,Khánh Hòa (1976),1,0,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0052,1998,Liga,,8,1998-03-26,15:00,Sông Lam Nghệ An,Hải Phòng,1,1,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0053,1998,Liga,,8,1998-03-26,15:30,Lâm Đồng,Bình Dương,0,1,,,,,,8000,VFF,vff:1998,,data da Wikipédia vi
+1998-0054,1998,Liga,,8,1998-03-26,17:00,Thành phố Hồ Chí Minh,Công An Hà Nội (1956),1,2,,,,,,5000,VFF,vff:1998,,data da Wikipédia vi
+1998-0055,1998,Liga,,8,1998-03-26,15:00,Thể Công-Viettel,Bình Định,2,0,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0056,1998,Liga,,8,1998-03-26,15:30,Long An,Công An TP Hồ Chí Minh (1979),0,1,,,,,,20000,VFF,vff:1998,,data da Wikipédia vi
+1998-0057,1998,Liga,,9,1998-04-01,15:30,Long An,Hải Quan,0,0,,,,,,7000,VFF,vff:1998,,data da Wikipédia vi
+1998-0058,1998,Liga,,9,1998-04-01,15:00,Nam Định,Bình Định,4,1,,,,,,12000,VFF,vff:1998,,data da Wikipédia vi
+1998-0059,1998,Liga,,9,1998-04-01,15:00,Bình Dương,Hải Phòng,2,0,,,,,,5000,VFF,vff:1998,,data da Wikipédia vi
+1998-0060,1998,Liga,,9,1998-04-01,15:30,Lâm Đồng,Công An Hà Nội (1956),3,1,,,,,,10000,VFF,vff:1998,,data da Wikipédia vi
+1998-0061,1998,Liga,,9,1998-04-01,17:00,Thành phố Hồ Chí Minh,Sông Lam Nghệ An,2,1,,,,,,7000,VFF,vff:1998,,data da Wikipédia vi
+1998-0062,1998,Liga,,9,1998-04-01,15:30,Đồng Tháp,Công An TP Hồ Chí Minh (1979),0,0,,,,,,15000,VFF,vff:1998,,data da Wikipédia vi
+1998-0063,1998,Liga,,9,1998-04-01,15:00,Thể Công-Viettel,Khánh Hòa (1976),4,0,,,,,,4000,VFF,vff:1998,,data da Wikipédia vi
+1998-0064,1998,Liga,,10,1998-04-05,15:30,Thể Công-Viettel,Long An,2,0,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0065,1998,Liga,,10,1998-04-05,15:00,Nam Định,Đồng Tháp,2,1,,,,,,18000,VFF,vff:1998,,data da Wikipédia vi
+1998-0066,1998,Liga,,10,1998-04-05,15:30,Bình Dương,Công An Hà Nội (1956),0,3,,,,,,5000,VFF,vff:1998,,data da Wikipédia vi
+1998-0067,1998,Liga,,10,1998-04-05,15:30,Lâm Đồng,Sông Lam Nghệ An,5,2,,,,,,15000,VFF,vff:1998,,data da Wikipédia vi
+1998-0068,1998,Liga,,10,1998-04-05,15:30,Khánh Hòa (1976),Hải Quan,1,0,,,,,,7000,VFF,vff:1998,,data da Wikipédia vi
+1998-0069,1998,Liga,,10,1998-04-05,17:00,Thành phố Hồ Chí Minh,Hải Phòng,3,0,,,,,,2000,VFF,vff:1998,,data da Wikipédia vi
+1998-0070,1998,Liga,,10,1998-04-05,17:00,Bình Định,Công An TP Hồ Chí Minh (1979),1,2,,,,,,20000,VFF,vff:1998,,data da Wikipédia vi
+1998-0071,1998,Liga,,11,1998-04-08,15:00,Nam Định,Long An,2,0,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0072,1998,Liga,,11,1998-04-08,15:30,Lâm Đồng,Hải Phòng,0,0,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0073,1998,Liga,,11,1998-04-08,15:00,Thể Công-Viettel,Đồng Tháp,4,0,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0074,1998,Liga,,11,1998-04-08,17:00,Thành phố Hồ Chí Minh,Bình Dương,0,0,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0075,1998,Liga,,11,1998-04-08,17:00,Bình Định,Hải Quan,0,1,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0076,1998,Liga,,11,1998-04-08,15:30,Khánh Hòa (1976),Công An TP Hồ Chí Minh (1979),0,0,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0077,1998,Liga,,11,1998-04-09,15:00,Sông Lam Nghệ An,Công An Hà Nội (1956),2,0,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0078,1998,Liga,,12,1998-04-11,17:00,Công An TP Hồ Chí Minh (1979),Thể Công-Viettel,0,0,,,,,,18000,VFF,vff:1998,,data da Wikipédia vi
+1998-0079,1998,Liga,,12,1998-04-12,15:00,Hải Phòng,Bình Định,0,1,,,,,,6000,VFF,vff:1998,,data da Wikipédia vi
+1998-0080,1998,Liga,,12,1998-04-12,17:00,Công An Hà Nội (1956),Khánh Hòa (1976),3,1,,,,,,8000,VFF,vff:1998,,data da Wikipédia vi
+1998-0081,1998,Liga,,12,1998-04-12,17:00,Hải Quan,Bình Dương,4,0,,,,,,2000,VFF,vff:1998,,data da Wikipédia vi
+1998-0082,1998,Liga,,12,1998-04-12,15:00,Sông Lam Nghệ An,Nam Định,2,1,,,,,,8000,VFF,vff:1998,,data da Wikipédia vi
+1998-0083,1998,Liga,,12,1998-04-12,15:30,Đồng Tháp,Lâm Đồng,3,0,,,,,,4500,VFF,vff:1998,,data da Wikipédia vi
+1998-0084,1998,Liga,,12,1998-04-12,15:30,Long An,Thành phố Hồ Chí Minh,1,0,,,,,,10000,VFF,vff:1998,,data da Wikipédia vi
+1998-0085,1998,Liga,,13,1998-04-15,17:00,Công An Hà Nội (1956),Bình Định,1,0,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0086,1998,Liga,,13,1998-04-15,15:00,Hải Phòng,Khánh Hòa (1976),1,1,,,,,,3000,VFF,vff:1998,,data da Wikipédia vi
+1998-0087,1998,Liga,,13,1998-04-15,17:00,Hải Quan,Thể Công-Viettel,0,2,,,,,,7000,VFF,vff:1998,,data da Wikipédia vi
+1998-0088,1998,Liga,,13,1998-04-15,17:00,Long An,Lâm Đồng,1,1,,,,,,5000,VFF,vff:1998,,data da Wikipédia vi
+1998-0089,1998,Liga,,13,1998-04-15,15:30,Đồng Tháp,Thành phố Hồ Chí Minh,2,1,,,,,,5000,VFF,vff:1998,,data da Wikipédia vi
+1998-0090,1998,Liga,,13,1998-04-16,17:00,Công An TP Hồ Chí Minh (1979),Sông Lam Nghệ An,2,2,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0091,1998,Liga,,14,1998-04-18,17:00,Thành phố Hồ Chí Minh,Lâm Đồng,4,1,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0092,1998,Liga,,14,1998-04-19,15:30,Thể Công-Viettel,Công An Hà Nội (1956),0,1,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0093,1998,Liga,,14,1998-04-19,15:30,Hải Phòng,Nam Định,2,0,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0094,1998,Liga,,14,1998-04-19,17:00,Bình Định,Sông Lam Nghệ An,1,2,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0095,1998,Liga,,14,1998-04-19,15:30,Khánh Hòa (1976),Long An,2,1,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0096,1998,Liga,,14,1998-04-19,15:30,Bình Dương,Đồng Tháp,2,2,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0097,1998,Liga,,14,1998-04-19,17:00,Hải Quan,Công An TP Hồ Chí Minh (1979),1,0,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0098,1998,Liga,,15,1998-04-22,15:30,Nam Định,Thể Công-Viettel,2,3,,,,,,20000,VFF,vff:1998,,data da Wikipédia vi
+1998-0099,1998,Liga,,15,1998-04-22,15:30,Khánh Hòa (1976),Sông Lam Nghệ An,2,4,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0100,1998,Liga,,15,1998-04-22,15:30,Long An,Bình Dương,1,0,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0101,1998,Liga,,15,1998-04-22,17:00,Thành phố Hồ Chí Minh,Hải Quan,4,0,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0102,1998,Liga,,15,1998-04-22,15:30,Đồng Tháp,Bình Định,4,3,,,,,,3000,VFF,vff:1998,,data da Wikipédia vi
+1998-0103,1998,Liga,,15,1998-04-22,15:30,Lâm Đồng,Công An TP Hồ Chí Minh (1979),2,2,,,,,,14000,VFF,vff:1998,,data da Wikipédia vi
+1998-0104,1998,Liga,,16,1998-04-26,15:30,Hải Phòng,Thể Công-Viettel,0,0,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0105,1998,Liga,,16,1998-04-26,17:00,Công An Hà Nội (1956),Nam Định,2,0,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0106,1998,Liga,,16,1998-04-26,15:30,Sông Lam Nghệ An,Long An,4,2,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0107,1998,Liga,,16,1998-04-26,15:30,Bình Dương,Bình Định,3,0,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0108,1998,Liga,,16,1998-04-26,15:30,Đồng Tháp,Khánh Hòa (1976),1,1,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0109,1998,Liga,,16,1998-04-26,15:30,Lâm Đồng,Hải Quan,2,1,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0110,1998,Liga,,16,1998-04-26,17:00,Công An TP Hồ Chí Minh (1979),Thành phố Hồ Chí Minh,0,1,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0111,1998,Liga,,17,1998-04-30,15:30,Sông Lam Nghệ An,Đồng Tháp,2,1,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0112,1998,Liga,,17,1998-04-30,15:30,Bình Định,Long An,0,0,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0113,1998,Liga,,17,1998-04-30,17:30,Công An TP Hồ Chí Minh (1979),Hải Phòng,3,1,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0114,1998,Liga,,17,1998-04-30,15:30,Nam Định,Thành phố Hồ Chí Minh,0,0,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0115,1998,Liga,,17,1998-04-30,15:30,Thể Công-Viettel,Lâm Đồng,1,0,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0116,1998,Liga,,17,1998-04-30,15:30,Hải Quan,Công An Hà Nội (1956),0,0,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0117,1998,Liga,,18,1998-05-03,15:30,Nam Định,Lâm Đồng,2,0,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0118,1998,Liga,,18,1998-05-03,17:00,Hải Quan,Hải Phòng,0,0,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0119,1998,Liga,,18,1998-05-03,15:30,Sông Lam Nghệ An,Bình Dương,2,0,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0120,1998,Liga,,18,1998-05-03,15:30,Khánh Hòa (1976),Bình Định,1,0,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0121,1998,Liga,,18,1998-05-03,15:30,Long An,Đồng Tháp,1,1,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0122,1998,Liga,,18,1998-05-03,15:30,Thể Công-Viettel,Thành phố Hồ Chí Minh,1,1,,,,,,10000,VFF,vff:1998,,data da Wikipédia vi
+1998-0123,1998,Liga,,18,1998-05-04,17:00,Công An TP Hồ Chí Minh (1979),Công An Hà Nội (1956),1,0,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0124,1998,Liga,,19,1998-05-06,15:30,Sông Lam Nghệ An,Hải Quan,2,0,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0125,1998,Liga,,19,1998-05-06,15:30,Thể Công-Viettel,Bình Dương,3,0,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0126,1998,Liga,,19,1998-05-06,17:00,Thành phố Hồ Chí Minh,Khánh Hòa (1976),0,2,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0127,1998,Liga,,19,1998-05-06,15:30,Long An,Hải Phòng,0,0,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0128,1998,Liga,,19,1998-05-06,15:30,Lâm Đồng,Bình Định,3,1,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0129,1998,Liga,,19,1998-05-07,15:30,Đồng Tháp,Công An Hà Nội (1956),2,0,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0130,1998,Liga,,19,1998-05-07,15:30,Nam Định,Công An TP Hồ Chí Minh (1979),1,2,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0131,1998,Liga,,20,1998-05-10,15:30,Nam Định,Hải Quan,0,0,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0132,1998,Liga,,20,1998-05-10,15:30,Thể Công-Viettel,Sông Lam Nghệ An,0,0,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0133,1998,Liga,,20,1998-05-10,15:30,Long An,Công An Hà Nội (1956),0,1,,,,,,3000,VFF,vff:1998,,data da Wikipédia vi
+1998-0134,1998,Liga,,20,1998-05-10,15:30,Đồng Tháp,Hải Phòng,3,0,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0135,1998,Liga,,20,1998-05-10,17:00,Thành phố Hồ Chí Minh,Bình Định,2,1,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0136,1998,Liga,,20,1998-05-10,15:30,Lâm Đồng,Khánh Hòa (1976),1,0,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0137,1998,Liga,,20,1998-05-10,15:30,Bình Dương,Công An TP Hồ Chí Minh (1979),2,3,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0138,1998,Liga,,21,1998-05-26,17:00,Hải Quan,Đồng Tháp,0,0,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0139,1998,Liga,,21,1998-05-27,15:30,Khánh Hòa (1976),Nam Định,1,1,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0140,1998,Liga,,21,1998-05-27,15:30,Hải Phòng,Sông Lam Nghệ An,2,1,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0141,1998,Liga,,21,1998-05-27,15:30,Bình Dương,Lâm Đồng,1,1,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0142,1998,Liga,,21,1998-05-27,17:00,Công An Hà Nội (1956),Thành phố Hồ Chí Minh,1,1,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0143,1998,Liga,,21,1998-05-27,15:30,Bình Định,Thể Công-Viettel,0,1,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0144,1998,Liga,,21,1998-05-27,17:00,Công An TP Hồ Chí Minh (1979),Long An,0,0,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0145,1998,Liga,,22,1998-05-30,17:00,Hải Quan,Long An,1,1,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0146,1998,Liga,,22,1998-05-31,17:00,Bình Định,Nam Định,0,3,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0147,1998,Liga,,22,1998-05-31,15:30,Hải Phòng,Bình Dương,4,2,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0148,1998,Liga,,22,1998-05-31,15:30,Công An Hà Nội (1956),Lâm Đồng,3,0,,,,,,6000,VFF,vff:1998,,data da Wikipédia vi
+1998-0149,1998,Liga,,22,1998-05-31,15:30,Sông Lam Nghệ An,Thành phố Hồ Chí Minh,3,0,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0150,1998,Liga,,22,1998-05-31,17:00,Công An TP Hồ Chí Minh (1979),Đồng Tháp,1,2,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0151,1998,Liga,,22,1998-05-31,15:30,Khánh Hòa (1976),Thể Công-Viettel,2,1,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0152,1998,Liga,,23,1998-06-03,15:30,Long An,Thể Công-Viettel,3,1,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0153,1998,Liga,,23,1998-06-04,15:30,Đồng Tháp,Nam Định,0,0,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0154,1998,Liga,,23,1998-06-04,17:00,Công An Hà Nội (1956),Bình Dương,2,1,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0155,1998,Liga,,23,1998-06-04,15:30,Sông Lam Nghệ An,Lâm Đồng,4,0,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0156,1998,Liga,,23,1998-06-04,17:00,Hải Quan,Khánh Hòa (1976),2,1,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0157,1998,Liga,,23,1998-06-04,15:30,Hải Phòng,Thành phố Hồ Chí Minh,2,1,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0158,1998,Liga,,23,1998-06-04,17:00,Công An TP Hồ Chí Minh (1979),Bình Định,2,1,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0159,1998,Liga,,24,1998-06-07,15:30,Long An,Nam Định,1,0,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0160,1998,Liga,,24,1998-06-07,17:00,Công An Hà Nội (1956),Sông Lam Nghệ An,1,0,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0161,1998,Liga,,24,1998-06-07,15:30,Hải Phòng,Lâm Đồng,3,1,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0162,1998,Liga,,24,1998-06-07,15:30,Đồng Tháp,Thể Công-Viettel,2,2,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0163,1998,Liga,,24,1998-06-07,15:30,Bình Dương,Thành phố Hồ Chí Minh,1,1,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0164,1998,Liga,,24,1998-06-07,17:00,Hải Quan,Bình Định,5,0,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0165,1998,Liga,,24,1998-06-08,17:00,Công An TP Hồ Chí Minh (1979),Khánh Hòa (1976),3,0,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0166,1998,Liga,,25,1998-06-11,15:30,Thể Công-Viettel,Công An TP Hồ Chí Minh (1979),3,1,,,,,,5000,VFF,vff:1998,,"placar da Wikipédia vi (11/6/1998, gols de Mạnh Dũng, Minh Tiến e Việt Hoàng; Sỹ Thành); o PDF da VFF dá o placar ao contrário (1-3); com o 3-1, o Thể Công e o Công An TP Hồ Chí Minh fecham a tabela; data da Wikipédia vi"
+1998-0167,1998,Liga,,25,1998-06-11,15:30,Bình Định,Hải Phòng,3,2,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0168,1998,Liga,,25,1998-06-11,15:30,Khánh Hòa (1976),Công An Hà Nội (1956),4,1,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0169,1998,Liga,,25,1998-06-11,15:30,Bình Dương,Hải Quan,0,0,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0170,1998,Liga,,25,1998-06-11,15:30,Nam Định,Sông Lam Nghệ An,3,2,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0171,1998,Liga,,25,1998-06-11,15:30,Lâm Đồng,Đồng Tháp,3,2,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0172,1998,Liga,,25,1998-06-11,15:30,Thành phố Hồ Chí Minh,Long An,3,3,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0173,1998,Liga,,26,1998-06-14,15:30,Bình Định,Công An Hà Nội (1956),1,2,,,,,,,VFF,vff:1998,,data da Wikipédia vi
+1998-0174,1998,Liga,,26,1998-06-14,15:30,Khánh Hòa (1976),Hải Phòng,1,1,,,,,,1000,VFF,vff:1998,,data da Wikipédia vi
+1998-0175,1998,Liga,,26,1998-06-14,15:30,Nam Định,Bình Dương,5,2,,,,,,1000,VFF,vff:1998,,data da Wikipédia vi
+1998-0176,1998,Liga,,26,1998-06-14,15:30,Thể Công-Viettel,Hải Quan,2,2,,,,,,5000,VFF,vff:1998,,data da Wikipédia vi
+1998-0177,1998,Liga,,26,1998-06-14,15:00,Lâm Đồng,Long An,2,1,,,,,,300,VFF,vff:1998,,data da Wikipédia vi
+1998-0178,1998,Liga,,26,1998-06-14,15:30,Thành phố Hồ Chí Minh,Đồng Tháp,6,2,,,,,,100,VFF,vff:1998,,data da Wikipédia vi
+1998-0179,1998,Liga,,26,1998-06-14,15:30,Sông Lam Nghệ An,Công An TP Hồ Chí Minh (1979),3,2,,,,,,6000,VFF,vff:1998,,data da Wikipédia vi
 199900-0001,1999/00,Liga,,1,1999-10-24,,Thể Công-Viettel,Hải Phòng,1,0,,,,,,,RSSSF,viet00,,
 199900-0002,1999/00,Liga,,1,1999-10-24,,Nam Định,Công An Hà Nội (1956),0,1,,,,,,,RSSSF,viet00,,
 199900-0003,1999/00,Liga,,1,1999-10-24,,Đà Nẵng,Khánh Hòa (1976),1,0,,,,,,,RSSSF,viet00,,
@@ -782,7 +1215,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 199900-0097,1999/00,Liga,,17,2000-03-19,,Sông Lam Nghệ An,Thể Công-Viettel,4,0,,,,,,,RSSSF,viet00,,
 199900-0098,1999/00,Liga,,17,2000-03-19,,Khánh Hòa (1976),Nam Định,2,0,,,,,,,RSSSF,viet00,,
 199900-0099,1999/00,Liga,,17,2000-03-19,,Huế,Hải Phòng,2,0,,,,,,,RSSSF,viet00,,
-199900-0100,1999/00,Liga,,17,2000-03-19,,Đà Nẵng,Công An Hà Nội (1956),0,3,,,,,,,RSSSF,viet00,,
+199900-0100,1999/00,Liga,,17,2000-03-19,,Công An Hà Nội (1956),Đà Nẵng,3,0,,,,,,,RSSSF,viet00,,"mando da Wikipédia vi (17ª rodada, 19/3/2000, Công An Hà Nội 3-0 Đà Nẵng no estádio Hàng Đẫy, de Hanói); a RSSSF dá os dois jogos do par com o Đà Nẵng em casa (""Da Nang 0-3 Cong An Hanoi"", ""earlier erroneously reported 3-0""); a ida foi em Đà Nẵng (1-1, 8/12/1999, estádio Chi Lăng)"
 199900-0101,1999/00,Liga,,17,2000-03-19,,Thành phố Hồ Chí Minh,Long An,2,1,,,,,,,RSSSF,viet00,,
 199900-0102,1999/00,Liga,,17,2000-03-19,,Đồng Tháp,Công An TP Hồ Chí Minh (1979),1,1,,,,,,,RSSSF,viet00,,
 199900-0103,1999/00,Liga,,18,2000-03-22,,Thể Công-Viettel,Khánh Hòa (1976),4,0,,,,,,,RSSSF,viet00,,
@@ -878,7 +1311,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200001-0037,2000/01,Liga,,8,2001-03-22,,Thể Công-Viettel,Thành phố Hồ Chí Minh,2,1,,,,,,,RSSSF,viet01,,
 200001-0038,2000/01,Liga,,8,2001-03-22,,Công An TP Hồ Chí Minh (1979),Nam Định,0,1,,,,,,,RSSSF,viet01,,
 200001-0039,2000/01,Liga,,8,2001-03-22,,Sông Lam Nghệ An,Hải Phòng,3,1,,,,,,,RSSSF,viet01,,
-200001-0040,2000/01,Liga,,8,2001-03-22,,Khánh Hòa (1976),Đồng Tháp,1,1,,,,,,,RSSSF,viet01,*] both teams were fined following match rigging accusations,
+200001-0040,2000/01,Liga,,8,2001-03-22,,Khánh Hòa (1976),Đồng Tháp,1,1,,,,,,,RSSSF,viet01,,
 200001-0041,2000/01,Liga,,9,2001-03-25,,Công An Hà Nội (1956),Khánh Hòa (1976),1,1,,,,,,,RSSSF,viet01,,
 200001-0042,2000/01,Liga,,9,2001-03-25,,Hải Phòng,Huế,4,1,,,,,,,RSSSF,viet01,,
 200001-0043,2000/01,Liga,,9,2001-03-25,,Nam Định,Thành phố Hồ Chí Minh,1,2,,,,,,,RSSSF,viet01,,

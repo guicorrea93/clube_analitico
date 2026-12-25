@@ -13,6 +13,12 @@
   a tabela de junho de 1997 e nenhuma de 1998), com o campeão em cima.
 - Conferência: a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; RSSSF x ogol nos
   placares; os placares que ficam contra a matriz de resultados da Wikipédia.
+- Pendências de fonte (25/12/2026): 1997 e 1998 com todos os jogos pelo PDF da federação (vff.py, VFF_LIGA; a data, a
+  hora e o público pela Wikipédia vi); os jogos de 3 grupos de 1987 e 1989 pelo mesmo PDF (wiki_fases.py); os autores
+  dos gols pelo transfermarkt (2017 em diante) e pela Wikipédia vi (wiki_vi.py) nos jogos sem autor, só quando somam o
+  placar (outras_fontes); o mando de 1 jogo de 1999/00 pela Wikipédia vi (explicacoes.MANDO_CORRIGE). D-228 (jogo com
+  intervalo de datas fica sem data): procurada nas páginas da RSSSF da liga, nenhum caso (os cabeçalhos de vários dias
+  são da copa, da repescagem e da A2).
 
 Uso: python coleta/vie-1/importar.py [temporada ...]   (ex.: 2003 2011)
 """
@@ -30,10 +36,13 @@ AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI))
 import fontes as F  # noqa: E402
 import parte2  # noqa: E402
+import vff  # noqa: E402
 import wiki_fases  # noqa: E402
+import wiki_vi  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_vie import CLUBES, clube  # noqa: E402
-from explicacoes import AWD, AWD_SEM_GOLS, JOGO_CORRIGE, TABELA_RSSSF, VICE  # noqa: E402
+from explicacoes import (AWD, AWD_SEM_GOLS, JOGO_CORRIGE, MANDO_CORRIGE, TABELA_RSSSF, VFF_CANCELADOS, VFF_CORRIGE,  # noqa: E402
+                         VICE)
 from ler_rsssf import anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -58,12 +67,36 @@ PARTICIPANTES: dict = {}
 TABELA_WIKI = {"1997", "1998"}
 # páginas da RSSSF sem jogos da liga (1998: só os da copa, da Dunhill Cup e das repescagens, sem título que os separe)
 SEM_JOGOS_RSSSF = {"1998"}
+# os jogos pelo PDF da federação (vff.py; pendências de fonte de 25/12/2026): todos os jogos, com a rodada; a data, a
+# hora, o público e os autores pela Wikipédia vi quando ela tem o jogo com o mesmo placar (wiki_vi.py)
+VFF_LIGA = {"1997", "1998"}
+# o artilheiro pela soma dos gols com autor do transfermarkt e da Wikipédia vi só nas temporadas em que ela dá o mesmo
+# nome e os mesmos gols da lista da Wikipédia en (a de 2023 dá Rafaelson com 14, a soma 16; 2000/01 e 2017 e 2018 sem a
+# soma inteira): os conferidos em 25/12/2026
+ARTILHEIRO_CONFERIDO = {"2019", "2020", "2021", "2022", "2023/24", "2024/25", "2025/26"}
+# o artilheiro de uma fonte: temporada -> ([(jogador, clube, gols)], fonte)
+ARTILHEIRO_FONTE = {
+    "1997": ([("Lê Huỳnh Đức", "Công An TP Hồ Chí Minh (1979)", 16)],
+             "PDF da VFF (\"Cầu thủ ghi nhiều bàn thắng nhất: Lê Huỳnh Đức (CA TPHCM) 16 bàn\") e Wikipédia vi"),
+    "1998": ([("Nguyễn Văn Dũng", "Nam Định", 17)],
+             "PDF da VFF (\"Cầu thủ ghi nhiều bàn thắng nhất: Nguyễn Văn Dũng (Nam Định) 17 bàn\") e Wikipédia vi"),
+}
+# a data de uma rodada inteira dos jogos da VFF pela RSSSF: temporada -> {rodada: (data, cabeçalho da RSSSF)}
+DATA_RODADA_RSSSF = {"1997": {8: ("1997-06-29", "Round 8 [Jun 29, 1997]")}}
+# a data de um jogo pela nota do PDF da VFF: (temporada, mandante, visitante) -> (data, motivo)
+DATA_VFF = {("1997", "Công An Hà Nội (1956)", "An Giang"): (
+    "1997-07-09", "nota do PDF da VFF: \"Trong trận đấu lượt đi, ngày 9-7-1997\" (o gol contra de propósito de Lã Xuân "
+                  "Thắng, do Công An Hà Nội, suspenso por tempo indeterminado)")}
 TEXTO_TEMPORADA = {
-    "1997": "a tabela final é a da Wikipédia (fonte: VFF); a RSSSF só tem a tabela de junho (7 rodadas) e um jogo da 22ª "
-            "rodada (Cảng Sài Gòn 0-0 Thể Công)",
-    "1998": "a tabela final é a da Wikipédia (fonte: VFF), sem os jogos (a RSSSF só tem o campeão, o vice e o 3º); "
-            "resultados cancelados: Công An Hà Nội x Công An Hải Phòng (15ª rodada, 3 pontos a menos ao Công An Hà "
-            "Nội) e os dois jogos do Bình Dương com Nam Định e Khánh Hòa (2 pontos a menos ao Bình Dương)",
+    "1997": "a tabela final é a da Wikipédia (fonte: VFF); os 132 jogos pelo PDF da federação (VFF, "
+            "vff.org.vn/uploads/docs/1997.pdf), com a rodada; a RSSSF só tem a tabela de junho (7 rodadas, que fecha com "
+            "os jogos do PDF) e um jogo da 22ª rodada (Cảng Sài Gòn 0-0 Thể Công)",
+    "1998": "a tabela final é a da Wikipédia (fonte: VFF); os jogos pelo PDF da federação (VFF, "
+            "vff.org.vn/uploads/docs/1998.pdf), com a rodada, e pela Wikipédia vi (a data, a hora, o público e os autores, "
+            "com o relatório da época, vnn.vn), que bate com o PDF em 180 dos 182 jogos (nos 2 outros fica o placar da "
+            "Wikipédia vi, que fecha a tabela); resultados cancelados (fora dos jogos, como na tabela): Công An Hà Nội "
+            "0-1 Công An Hải Phòng (15ª rodada, 3 pontos a menos ao Công An Hà Nội), Bình Dương 0-0 Nam Định (13ª) e "
+            "Bình Dương 4-4 Khánh Hòa (17ª; 2 pontos a menos ao Bình Dương)",
     "1999/00": "o Vĩnh Long desistiu depois de 13 rodadas e os jogos dele foram anulados (RSSSF: \"Vinh Long's matches "
                "annulled\"): fica na tabela sem jogos",
     "2012": "o Khatoco Khánh Hòa foi extinto em dezembro de 2012, depois da temporada",
@@ -179,6 +212,9 @@ def edicao(of: dict) -> dict:
     rj = F.rsssf_jogos(tp) if tp not in SEM_JOGOS_RSSSF else []
     extra = [j for j in rj if j["fase"] != "Liga"]
     rj = [j for j in rj if j["fase"] == "Liga"]
+    vj = []
+    if tp in VFF_LIGA:   # 1997 e 1998: os jogos do PDF da VFF; o jogo da RSSSF (1997, 22ª rodada) só confere
+        vj, rj = jogos_vff(tp, r, rj), []
     og = F.ogol(tp)
     # correções com prova (explicacoes.py), antes de casar o ogol com a RSSSF (o mando trocado não casaria)
     for j in og:
@@ -222,6 +258,8 @@ def edicao(of: dict) -> dict:
                     j["obs"].append("o ogol não tem o placar deste jogo: entra pela RSSSF")
                 if falta:
                     r["obs"].append(f"{len(falta)} jogo(s) sem placar no ogol entraram pela RSSSF")
+    elif vj:
+        liga, r["fonte_jogos"] = vj, "VFF"
     elif rj:   # o desempate do título (extra) entra depois, com a liga de qualquer fonte
         liga, r["fonte_jogos"] = list(rj), "RSSSF"
         if any(j.get("cruzada") for j in rj):
@@ -233,6 +271,12 @@ def edicao(of: dict) -> dict:
         r["obs"].append("jogos da matriz de resultados da Wikipédia (a RSSSF e o ogol não têm os jogos), sem a data")
     else:
         liga = []
+    for j in liga:   # o mando trocado na RSSSF, com a prova de outra fonte (explicacoes.MANDO_CORRIGE)
+        motivo = MANDO_CORRIGE.get((tp, j["data"], j["mandante"], j["visitante"]))
+        if motivo and j["fonte"] == "RSSSF":
+            j.update(mandante=j["visitante"], visitante=j["mandante"], gm=j["gv"], gv=j["gm"])
+            j["obs"].append(motivo)
+            r["obs"].append(f"{j['mandante']} x {j['visitante']} ({j['data']}): " + motivo)
     for o in F.ogol_sem_placar(tp):   # "DA" (decisão administrativa) com o placar dado conhecido: entra como awd
         d = AWD.get((tp, o["mandante"], o["visitante"]))
         if d and o["resultado"] == "DA" and not any((j["mandante"], j["visitante"]) == (o["mandante"], o["visitante"])
@@ -477,6 +521,152 @@ def edicao(of: dict) -> dict:
     return r
 
 
+def jogos_vff(tp: str, r: dict, rj: list[dict]) -> list[dict]:
+    """Os jogos do PDF da VFF (vff.liga), sem os cancelados (VFF_CANCELADOS), com as correções (VFF_CORRIGE), a data da
+    rodada da RSSSF (DATA_RODADA_RSSSF) e a da nota do PDF (DATA_VFF); os jogos da RSSSF (rj) conferem o placar e o mando."""
+    saida = []
+    for x in vff.liga(tp):
+        k = (tp, x["mandante"], x["visitante"])
+        if k in VFF_CANCELADOS:
+            continue
+        j = F._novo(x["mandante"], x["visitante"], x["gm"], x["gv"], None, "VFF", f"vff:{vff.ARQUIVO[tp]}", rodada=x["rodada"])
+        c = VFF_CORRIGE.get(k)
+        if c:
+            j["obs"].append(c["motivo"])
+            r["obs"].append(f"{j['mandante']} x {j['visitante']} ({j['rodada']}ª rodada): {c['gm']}-{c['gv']}, {c['motivo']}")
+            j.update(gm=c["gm"], gv=c["gv"], corrigido=True)
+        d = DATA_RODADA_RSSSF.get(tp, {}).get(x["rodada"])
+        if d:
+            j["data"] = d[0]
+            j["obs"].append(f"data da rodada na RSSSF (\"{d[1]}\")")
+        if k in DATA_VFF:
+            j["data"] = DATA_VFF[k][0]
+            j["obs"].append("data da " + DATA_VFF[k][1])
+        saida.append(j)
+    for x in rj:
+        alvo = next((j for j in saida if {j["mandante"], j["visitante"]} == {x["mandante"], x["visitante"]}
+                     and j["rodada"] == x["rodada"]), None)
+        if alvo is None:
+            r["difs"].append(f"RSSSF: {x['mandante']} {x['gm']}-{x['gv']} {x['visitante']} sem par no PDF da VFF")
+            continue
+        placar = (x["gm"], x["gv"]) if alvo["mandante"] == x["mandante"] else (x["gv"], x["gm"])
+        if placar != (alvo["gm"], alvo["gv"]):
+            r["difs"].append(f"{alvo['mandante']} {alvo['gm']}-{alvo['gv']} {alvo['visitante']} (RSSSF {x['gm']}-{x['gv']})")
+        if alvo["mandante"] != x["mandante"]:
+            alvo["obs"].append(f"a RSSSF dá {x['mandante']} {x['gm']}-{x['gv']} {x['visitante']} ({x['rodada']}ª rodada), com "
+                               f"o {x['mandante']} na frente; fica o mando do PDF da VFF (a ida foi no campo do {x['mandante']})")
+        if x["data"] and not alvo["data"]:
+            alvo["data"] = x["data"]
+            alvo["obs"].append("data da RSSSF")
+    return saida
+
+
+def outras_fontes(r: dict) -> None:
+    """Os autores dos gols (e, nos jogos da VFF sem data, a data, a hora e o público) pela Wikipédia vi (wiki_vi.py) e
+    pelo transfermarkt (baixar_tm_gols.py), nos jogos sem autor: o jogo do mesmo par, com o mesmo placar e a data perto
+    (até 3 dias; na VFF sem data, a mesma rodada), e só quando os gols com autor somam o placar, lado a lado. As
+    diferenças de placar ficam na conferência (o placar do pacote não muda). Pendências de fonte de 25/12/2026."""
+    tp = r["tp"]
+    liga = [j for j in r["jogos"] if j["gm"] is not None and not j.get("awd")]
+    # primeiro o transfermarkt (o nome inteiro do jogador, o mesmo em todos os jogos); a Wikipédia vi nos que faltam
+    tm = F.tm_gols(tp)
+    if tm:
+        autores_tm(tm, liga, r)
+    vi = wiki_vi.jogos(tp)
+    if vi:
+        ok = dif = com = 0
+        for j in liga:
+            w = _par_proximo(j, [w for w in vi if (w["mandante"], w["visitante"]) == (j["mandante"], j["visitante"])])
+            if w is None:
+                continue
+            if (w["gm"], w["gv"]) != (j["gm"], j["gv"]):
+                dif += 1
+                r["difs"].append(f"{j['data']} {j['mandante']} {j['gm']}-{j['gv']} {j['visitante']} (Wikipédia vi {w['gm']}-{w['gv']})")
+                continue
+            ok += 1
+            if j["fonte"] == "VFF":
+                if not j["data"] and w["data"]:
+                    j["data"] = w["data"]
+                    j["obs"].append("data da Wikipédia vi")
+                j["hora"] = j.get("hora") or w["hora"]
+                j["publico"] = j.get("publico") or w["publico"]
+            if not j["gols"] and w["gols1"] is not None and w["gols2"] is not None and \
+                    (len(w["gols1"]), len(w["gols2"])) == (j["gm"], j["gv"]) and j["gm"] + j["gv"]:
+                j["gols"] = [{"clube": c, "jogador": nome, "minuto": mi, "acrescimo": ac, "tipo": tipo, "fonte": "Wikipédia vi"}
+                             for c, gs in ((j["mandante"], w["gols1"]), (j["visitante"], w["gols2"]))
+                             for nome, mi, ac, tipo in gs]
+                j["gols_texto"] = ""
+                com += 1
+        r["conf"]["Wikipédia vi"] = (ok, dif)
+        r["vi"] = com
+
+
+def _par_proximo(j: dict, ws: list[dict]) -> dict | None:
+    """O jogo de ws (o mesmo par) com a data mais perto (até 3 dias) ou, sem a data, o da mesma rodada ou o único."""
+    if j["data"]:
+        com = [(abs((date.fromisoformat(w["data"]) - date.fromisoformat(j["data"])).days), k, w) for k, w in enumerate(ws) if w["data"]]
+        com = [c for c in com if c[0] <= 3]
+        return min(com)[2] if com else None
+    mesma = [w for w in ws if j.get("rodada") and w.get("rodada") == j["rodada"]]
+    return mesma[0] if len(mesma) == 1 else ws[0] if len(ws) == 1 and not j.get("rodada") else None
+
+
+TM_TIPO = {"Goal": "normal", "Penalty goal": "penalti", "Penalty": "penalti", "Own-goal": "contra", "Own goal": "contra"}
+
+
+def autores_tm(tm: list[dict], liga: list[dict], r: dict) -> None:
+    """Autores dos gols das rodadas do transfermarkt (cópia do coleta/ksa-1/importar.autores_tm): os nomes do
+    transfermarkt vão para os do pacote por votos (mesmo placar com até 1 dia de diferença; vale com 3 votos ou mais). O
+    jogo só recebe os autores quando o placar do transfermarkt é o do pacote e os gols com autor contam o placar passo a
+    passo ("1:0", "1:1"...: o lado do gol vem do placar, também no gol contra) até o placar final."""
+    votos = defaultdict(Counter)
+    for t in tm:
+        for j in liga:
+            if (t["gm"], t["gv"]) == (j["gm"], j["gv"]) and t["data"] and j["data"] and \
+                    abs((date.fromisoformat(t["data"]) - date.fromisoformat(j["data"])).days) <= 1:
+                votos[t["m"]][j["mandante"]] += 1
+                votos[t["v"]][j["visitante"]] += 1
+    mapa = {k: c.most_common(1)[0][0] for k, c in votos.items() if c.most_common(1)[0][1] >= 3}
+    if len(set(mapa.values())) != len(mapa):
+        raise SystemExit(f"{r['tp']}: dois nomes do transfermarkt para o mesmo clube: {mapa}")
+    por_par = defaultdict(list)
+    for t in tm:
+        por_par[(mapa.get(t["m"]), mapa.get(t["v"]))].append(t)
+    ok = dif = com = 0
+    for j in liga:
+        ts = [t for t in por_par.get((j["mandante"], j["visitante"]), []) if t["data"] and j["data"] and
+              abs((date.fromisoformat(t["data"]) - date.fromisoformat(j["data"])).days) <= 3]
+        if len(ts) != 1:
+            continue
+        t = ts[0]
+        if (t["gm"], t["gv"]) != (j["gm"], j["gv"]):
+            dif += 1
+            r["difs"].append(f"{j['data']} {j['mandante']} {j['gm']}-{j['gv']} {j['visitante']} (transfermarkt {t['gm']}-{t['gv']})")
+            continue
+        ok += 1
+        if j["gols"] or not j["gm"] + j["gv"]:
+            continue
+        gols, antes = [], (0, 0)
+        for l in (l for l in t["lances"] if l["placar"]):
+            agora = tuple(l["placar"])
+            lado = 0 if agora == (antes[0] + 1, antes[1]) else 1 if agora == (antes[0], antes[1] + 1) else None
+            if lado is None or not l["jogador"] or l["tipo"] not in TM_TIPO:
+                gols = None
+                break
+            mi, ac = l["minuto"] or None, l["acrescimo"]   # "0'" = minuto desconhecido
+            if mi and mi > 90 and ac is None:
+                mi, ac = 90, mi - 90
+            gols.append({"clube": (j["mandante"], j["visitante"])[lado], "jogador": re.sub(r"\s+", " ", l["jogador"]).strip(" .,'"),
+                         "minuto": mi, "acrescimo": ac, "tipo": TM_TIPO[l["tipo"]], "fonte": "transfermarkt"})
+            antes = agora
+        if gols is not None and antes == (j["gm"], j["gv"]):
+            j["gols"] = gols
+            j["gols_texto"] = ""
+            com += 1
+    r["conf"]["transfermarkt"] = (ok, dif)
+    r["tm"] = com
+
+
 def autores(j: dict) -> tuple[list[dict], str]:
     if not j["gm"] and not j["gv"]:   # 0-0: o colchete só tem a temperatura ou o pênalti perdido
         return [], ""
@@ -590,6 +780,7 @@ def main() -> None:
     for r in res:
         if r["of"].get("vice_motivo"):
             r["obs"].append("vice: " + r["of"]["vice_motivo"])
+        outras_fontes(r)
     ed_l, fa_l, pa_l, go_l, cf_l, pu_l, ar_l, co_l = [], [], [], [], [], [], [], []
     usados, nomes_fonte = set(), defaultdict(lambda: defaultdict(set))
     for r in res:
@@ -646,7 +837,11 @@ def main() -> None:
             pu_l.append(dict(p, temporada=tp))
             usados.add(p["clube"])
             nomes_fonte[p["clube"]]["rsssf" if r["fonte_tabela"] == "RSSSF" else "wikipedia"].add((p["nome_fonte"], ini))
-        if gols_ed and autores_ed >= 0.95 * gols_ed:
+        so_rsssf = all(g["fonte"] == "RSSSF" for j in jogos for g in j["gols"])
+        if tp in ARTILHEIRO_FONTE:
+            for jogador, clube_, gols_ in ARTILHEIRO_FONTE[tp][0]:
+                ar_l.append({"temporada": tp, "jogador": jogador, "clube": clube_, "gols": gols_, "fonte": ARTILHEIRO_FONTE[tp][1]})
+        elif gols_ed and autores_ed >= 0.95 * gols_ed and (so_rsssf or tp in ARTILHEIRO_CONFERIDO):
             por = defaultdict(Counter)
             for j in jogos:
                 for g in j["gols"]:
@@ -657,7 +852,8 @@ def main() -> None:
                 for p_, c in por.items():
                     if sum(c.values()) == topo:
                         ar_l.append({"temporada": tp, "jogador": p_, "clube": c.most_common(1)[0][0], "gols": topo,
-                                     "fonte": f"soma dos gols com autor ({autores_ed} de {gols_ed})"})
+                                     "fonte": f"soma dos gols com autor ({autores_ed} de {gols_ed})" +
+                                              ("" if so_rsssf else "; igual à lista da Wikipédia en")})
         n_liga = r.get("n_conf", sum(1 for j in jogos if j["fase"] == "Liga"))
         conferida = bool(r["pub"]) and bool(r["esperados"]) and n_liga >= r["esperados"]
         co_l.append({"temporada": tp, "jogos": len(jogos), "jogos_esperados": (r["esperados_total"] or "") if n_liga else "",

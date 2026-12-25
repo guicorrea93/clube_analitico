@@ -11,6 +11,9 @@ grupo ou a rodada do mata-mata). Em cada seção:
 - tabela comum só com as posições ("| 1 || [[...|Quân Đội]] || ...", 1990) ou lista ("#[[...]]", em ordem: 1995;
   "*An Giang", "*Hai Quan (Q)", sem a ordem: 1993/94);
 - jogos "{{footballbox" (a data, os clubes, o placar, os pênaltis; "(a.e.t.)" é prorrogação).
+Os jogos dos grupos que a Wikipédia não tem vêm do PDF da federação (vff.py, pendências de fonte de 25/12/2026), só nos
+grupos em que fecham a tabela clube a clube (vff.grupos): 1987 (grupo B da primeira fase, grupo 3 da segunda) e 1989
+(grupo B da primeira fase).
 
 Uso como biblioteca: secoes(tp) -> [{"fase", "grupo", "tabela": [...], "posicoes": [...], "ordenada", "jogos": [...]}];
 edicao(of, I): a edição no formato do importar.py (com parte2.classificacao); para ver: python coleta/vie-1/wiki_fases.py 1989
@@ -25,6 +28,7 @@ AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI))
 import fontes as F  # noqa: E402
 import parte2 as P  # noqa: E402
+import vff  # noqa: E402
 import wiki as W  # noqa: E402
 
 QF = "Quartas de final"
@@ -194,6 +198,15 @@ def edicao(of: dict, I) -> dict:
         if tabs:
             tipo = "grupos" if len(tabs) > 1 or any(tabs) else "liga"
             grupos_fase.append(({"fase": f, "tipo": tipo}, tabs))
+    # os jogos dos grupos pelo PDF da federação, quando fecham a tabela do grupo (vff.grupos; pendências de fonte de
+    # 25/12/2026): 1987, grupo B da primeira fase e grupo 3 da segunda; 1989, grupo B da primeira fase
+    for fase, grupo, js in vff.grupos(tp, ss):
+        for x in js:
+            r["jogos"].append(F._novo(x["mandante"], x["visitante"], x["gm"], x["gv"], None, "VFF", f"vff:{vff.ARQUIVO[tp]}",
+                                      fase=fase, grupo=grupo, pm=x["pm"], pv=x["pv"], prorrogacao=x["pm"] is not None))
+        r["fonte_jogos"] = "Wikipédia e VFF"
+        r["obs"].append(f"{fase.lower()}{', ' + grupo if grupo else ''}: os jogos pelo PDF da federação (VFF), que fecham a "
+                        "tabela do grupo")
     for fase, grupo, m, v, gm, gv, pm, pv, obs in JOGOS_RSSSF.get(tp, []):
         j = F._novo(m, v, gm, gv, None, "RSSSF", F.ler_rsssf.ARQUIVO[tp][:-5], fase=fase, grupo=grupo,
                     pm=pm, pv=pv, prorrogacao=pm is not None, obs=[obs] if obs else [])

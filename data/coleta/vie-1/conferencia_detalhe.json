@@ -130,6 +130,8 @@
 "temporada": "1987",
 "difs": [],
 "obs": [
+"primeira fase, Grupo B: os jogos pelo PDF da federação (VFF), que fecham a tabela do grupo",
+"segunda fase, Grupo 3: os jogos pelo PDF da federação (VFF), que fecham a tabela do grupo",
 "Thể Công-Viettel: -2 ponto(s) nas tabelas da RSSSF (punição ou bônus)",
 "An Giang: -1 ponto(s) nas tabelas da RSSSF (punição ou bônus)",
 "Khánh Hòa (1976): -1 ponto(s) nas tabelas da RSSSF (punição ou bônus)",
@@ -150,30 +152,31 @@
 "Phòng Không: -2 ponto(s) nas tabelas da RSSSF (punição ou bônus)",
 "classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)",
 "primeira fase, Grupo A: 0 dos 72 jogos",
-"primeira fase, Grupo B: 0 dos 72 jogos",
+"primeira fase, Grupo B: 72 dos 72 jogos",
 "primeira fase, Grupo C: 0 dos 72 jogos",
 "segunda fase, Grupo 1: 0 dos 6 jogos",
 "segunda fase, Grupo 2: 0 dos 6 jogos",
-"segunda fase, Grupo 3: 0 dos 6 jogos"
+"segunda fase, Grupo 3: 6 dos 6 jogos"
 ],
 "conf": {},
-"fonte_jogos": "Wikipédia",
+"fonte_jogos": "Wikipédia e VFF",
 "formato": "primeira fase (3 grupos), segunda fase (3 grupos), quartas de final, semifinais, disputa do 3º lugar, final"
 },
 {
 "temporada": "1989",
 "difs": [],
 "obs": [
+"primeira fase, Grupo B: os jogos pelo PDF da federação (VFF), que fecham a tabela do grupo",
 "classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)",
 "primeira fase, Grupo A: 0 dos 55 jogos",
-"primeira fase, Grupo B: 0 dos 45 jogos",
+"primeira fase, Grupo B: 45 dos 45 jogos",
 "primeira fase, Grupo C: 0 dos 55 jogos",
 "segunda fase, Grupo 1: 0 dos 21 jogos",
 "segunda fase, Grupo 2: 0 dos 15 jogos",
 "segunda fase, Grupo 3: 0 dos 15 jogos"
 ],
 "conf": {},
-"fonte_jogos": "Wikipédia",
+"fonte_jogos": "Wikipédia e VFF",
 "formato": "primeira fase (3 grupos), segunda fase (3 grupos), semifinais, disputa do 3º lugar, final"
 },
 {
@@ -204,7 +207,7 @@
 "primeira fase, Grupo A: 0 dos 30 jogos",
 "primeira fase, Grupo B: 0 dos 42 jogos",
 "primeira fase, Grupo C: 0 dos 30 jogos",
-"vice: a lista da RSSSF dá a final Hải Quan 2-0 Công an (Hải Phòng), e a página dela de 1991 é confusa (\"Quang Nam (?!)\", \"Winners: Quang Nam\" na segunda fase); a Wikipédia dá a final em 9/6/1991, Hải Quan 2-2 Quảng Nam-Đà Nẵng, 3-2 nos pênaltis, com os autores, o público (25.000) e o link do registro, e o Hải Phòng eliminado na semifinal (2-2, 8-9 nos pênaltis pelo Hải Quan): o vice é o Quảng Nam-Đà Nẵng (o Đà Nẵng)"
+"vice: a lista da RSSSF dá a final Hải Quan 2-0 Công an (Hải Phòng), e a página dela de 1991 é confusa (\"Quang Nam (?!)\", \"Winners: Quang Nam\" na segunda fase); a Wikipédia dá a final em 9/6/1991, Hải Quan 2-2 Quảng Nam-Đà Nẵng, 3-2 nos pênaltis, com os autores, o público (25.000) e o link do registro, e o Hải Phòng eliminado na semifinal (2-2, 8-9 nos pênaltis pelo Hải Quan), como o PDF da federação (VFF) e o Vietnamnet de 2004: o vice é o Quảng Nam-Đà Nẵng (o Đà Nẵng)"
 ],
 "conf": {},
 "fonte_jogos": "Wikipédia",
@@ -259,34 +262,58 @@
 },
 {
 "temporada": "1997",
-"difs": [],
-"obs": [
-"a tabela final é a da Wikipédia (fonte: VFF); a RSSSF só tem a tabela de junho (7 rodadas) e um jogo da 22ª rodada (Cảng Sài Gòn 0-0 Thể Công)"
+"difs": [
+"tabela, Lâm Đồng: Wikipédia {'jogos': 22, 'vitorias': 11, 'empates': 2, 'derrotas': 9, 'gols_pro': 26, 'gols_contra': 25}, jogos {'jogos': 22, 'vitorias': 10, 'empates': 2, 'derrotas': 10, 'gols_pro': 25, 'gols_contra': 28}",
+"tabela, An Giang: Wikipédia {'jogos': 22, 'vitorias': 7, 'empates': 4, 'derrotas': 11, 'gols_pro': 25, 'gols_contra': 40}, jogos {'jogos': 22, 'vitorias': 8, 'empates': 4, 'derrotas': 10, 'gols_pro': 27, 'gols_contra': 38}"
 ],
-"conf": {},
-"fonte_jogos": "RSSSF",
-"formato": "pontos corridos, 12 clubes (jogos incompletos)"
+"obs": [
+"a tabela final é a da Wikipédia (fonte: VFF); os 132 jogos pelo PDF da federação (VFF, vff.org.vn/uploads/docs/1997.pdf), com a rodada; a RSSSF só tem a tabela de junho (7 rodadas, que fecha com os jogos do PDF) e um jogo da 22ª rodada (Cảng Sài Gòn 0-0 Thể Công)",
+"os 132 jogos do PDF da VFF fecham a tabela da Wikipédia em 10 clubes; o An Giang (8-4-10, 27-38 nos jogos; 7-4-11, 25-40 na tabela) e o Lâm Đồng (10-2-10, 25-28; 11-2-9, 26-25) não fecham. As 7 primeiras rodadas do PDF fecham com a tabela de junho da RSSSF nos 12 clubes (o An Giang 2-0 Lâm Đồng da 2ª rodada está nela), e a tabela do próprio PDF dá outros números aos dois (An Giang 6-4-12, 25-41; Lâm Đồng 11-2-9, 27-26): sem outra fonte, ficam os jogos e a tabela da Wikipédia"
+],
+"conf": {
+"Wikipédia vi": [
+14,
+0
+]
+},
+"fonte_jogos": "VFF",
+"formato": "pontos corridos, 12 clubes"
 },
 {
 "temporada": "1998",
 "difs": [],
 "obs": [
-"a tabela final é a da Wikipédia (fonte: VFF), sem os jogos (a RSSSF só tem o campeão, o vice e o 3º); resultados cancelados: Công An Hà Nội x Công An Hải Phòng (15ª rodada, 3 pontos a menos ao Công An Hà Nội) e os dois jogos do Bình Dương com Nam Định e Khánh Hòa (2 pontos a menos ao Bình Dương)",
+"a tabela final é a da Wikipédia (fonte: VFF); os jogos pelo PDF da federação (VFF, vff.org.vn/uploads/docs/1998.pdf), com a rodada, e pela Wikipédia vi (a data, a hora, o público e os autores, com o relatório da época, vnn.vn), que bate com o PDF em 180 dos 182 jogos (nos 2 outros fica o placar da Wikipédia vi, que fecha a tabela); resultados cancelados (fora dos jogos, como na tabela): Công An Hà Nội 0-1 Công An Hải Phòng (15ª rodada, 3 pontos a menos ao Công An Hà Nội), Bình Dương 0-0 Nam Định (13ª) e Bình Dương 4-4 Khánh Hòa (17ª; 2 pontos a menos ao Bình Dương)",
+"Nam Định x Hải Phòng (1ª rodada): 1-0, placar da Wikipédia vi (1/3/1998, gol de Văn Tuấn aos 21', com o relatório da época, vnn.vn); o PDF da VFF dá 0-1; com o 1-0, o Nam Định e o Công An Hải Phòng fecham a tabela",
+"Thể Công-Viettel x Công An TP Hồ Chí Minh (1979) (25ª rodada): 3-1, placar da Wikipédia vi (11/6/1998, gols de Mạnh Dũng, Minh Tiến e Việt Hoàng; Sỹ Thành); o PDF da VFF dá o placar ao contrário (1-3); com o 3-1, o Thể Công e o Công An TP Hồ Chí Minh fecham a tabela",
 "Công An Hà Nội (1956): -3 ponto(s) na tabela (Wikipédia; punição ou bônus)",
 "Bình Dương: -2 ponto(s) na tabela (Wikipédia; punição ou bônus)"
 ],
-"conf": {},
-"fonte_jogos": "nenhuma",
-"formato": "pontos corridos, 14 clubes (sem jogos: só a tabela final)"
+"conf": {
+"Wikipédia vi": [
+179,
+0
+]
+},
+"fonte_jogos": "VFF",
+"formato": "pontos corridos, 14 clubes"
 },
 {
 "temporada": "1999/00",
-"difs": [],
+"difs": [
+"2000-04-23 Công An Hà Nội (1956) 2-1 Thành phố Hồ Chí Minh (Wikipédia vi 1-1)"
+],
 "obs": [
 "o Vĩnh Long desistiu depois de 13 rodadas e os jogos dele foram anulados (RSSSF: \"Vinh Long's matches annulled\"): fica na tabela sem jogos",
-"a RSSSF dá os dois jogos entre Đà Nẵng e Công An Hà Nội (1956) com o Đà Nẵng em casa (1-1 em 8/12 e 0-3 em 19/3, \"earlier erroneously reported 3-0\"); os placares fecham a tabela, o mando de um deles deve estar trocado: fica como na RSSSF"
+"a RSSSF dá os dois jogos entre Đà Nẵng e Công An Hà Nội (1956) com o Đà Nẵng em casa (1-1 em 8/12 e 0-3 em 19/3, \"earlier erroneously reported 3-0\"); a Wikipédia vi dá o de 19/3 em Hanói (Công An Hà Nội 3-0 Đà Nẵng, estádio Hàng Đẫy): fica o mando dela (MANDO_CORRIGE), com o mesmo placar",
+"Công An Hà Nội (1956) x Đà Nẵng (2000-03-19): mando da Wikipédia vi (17ª rodada, 19/3/2000, Công An Hà Nội 3-0 Đà Nẵng no estádio Hàng Đẫy, de Hanói); a RSSSF dá os dois jogos do par com o Đà Nẵng em casa (\"Da Nang 0-3 Cong An Hanoi\", \"earlier erroneously reported 3-0\"); a ida foi em Đà Nẵng (1-1, 8/12/1999, estádio Chi Lăng)"
 ],
-"conf": {},
+"conf": {
+"Wikipédia vi": [
+154,
+1
+]
+},
 "fonte_jogos": "RSSSF",
 "formato": "pontos corridos, 14 clubes"
 },
@@ -294,7 +321,12 @@
 "temporada": "2000/01",
 "difs": [],
 "obs": [],
-"conf": {},
+"conf": {
+"Wikipédia vi": [
+90,
+0
+]
+},
 "fonte_jogos": "RSSSF",
 "formato": "pontos corridos, 10 clubes"
 },
@@ -309,20 +341,38 @@
 {
 "temporada": "2003",
 "difs": [
-"tabela, Công An TP Hồ Chí Minh (1979): RSSSF {'jogos': 22, 'vitorias': 7, 'empates': 7, 'derrotas': 8, 'gols_pro': 22, 'gols_contra': 24}, jogos {'jogos': 22, 'vitorias': 7, 'empates': 7, 'derrotas': 8, 'gols_pro': 23, 'gols_contra': 25}"
+"tabela, Công An TP Hồ Chí Minh (1979): RSSSF {'jogos': 22, 'vitorias': 7, 'empates': 7, 'derrotas': 8, 'gols_pro': 22, 'gols_contra': 24}, jogos {'jogos': 22, 'vitorias': 7, 'empates': 7, 'derrotas': 8, 'gols_pro': 23, 'gols_contra': 25}",
+"2003-03-09 Đồng Tháp 1-1 Thể Công-Viettel (Wikipédia vi 0-1)",
+"2003-03-23 Đà Nẵng 2-0 Công An TP Hồ Chí Minh (1979) (Wikipédia vi 1-0)",
+"2003-04-20 Bình Định 2-0 Đà Nẵng (Wikipédia vi 0-0)",
+"2003-04-20 Công An TP Hồ Chí Minh (1979) 0-1 Thành phố Hồ Chí Minh (Wikipédia vi 1-0)",
+"2003-05-14 Công An TP Hồ Chí Minh (1979) 1-1 Nam Định (Wikipédia vi 0-0)",
+"2003-06-15 Đà Nẵng 1-1 Thể Công-Viettel (Wikipédia vi 3-2)"
 ],
 "obs": [
 "os jogos da RSSSF dão ao Ngân hàng Đông Á (o Công An TP Hồ Chí Minh) 23-25 nos gols, e a tabela dela, 22-24 (um empate por 1-1 na lista que seria 0-0 na tabela); sem outra fonte, ficam os jogos"
 ],
-"conf": {},
+"conf": {
+"Wikipédia vi": [
+86,
+6
+]
+},
 "fonte_jogos": "RSSSF",
 "formato": "pontos corridos, 12 clubes"
 },
 {
 "temporada": "2004",
-"difs": [],
+"difs": [
+"2004-01-04 Long An 2-1 Đồng Tháp (Wikipédia vi 4-0)"
+],
 "obs": [],
-"conf": {},
+"conf": {
+"Wikipédia vi": [
+5,
+1
+]
+},
 "fonte_jogos": "RSSSF",
 "formato": "pontos corridos, 12 clubes"
 },
@@ -330,7 +380,12 @@
 "temporada": "2005",
 "difs": [],
 "obs": [],
-"conf": {},
+"conf": {
+"Wikipédia vi": [
+0,
+0
+]
+},
 "fonte_jogos": "RSSSF",
 "formato": "pontos corridos, 12 clubes"
 },
@@ -338,7 +393,12 @@
 "temporada": "2006",
 "difs": [],
 "obs": [],
-"conf": {},
+"conf": {
+"Wikipédia vi": [
+0,
+0
+]
+},
 "fonte_jogos": "RSSSF",
 "formato": "pontos corridos, 13 clubes"
 },
@@ -368,7 +428,12 @@
 "o Sông Lam Nghệ An perdeu 1 ponto e levou 3 gols a mais na tabela (RSSSF: \"1 point deducted and given 3 additional goals against\"): os jogos dão 46-35, a tabela 46-38; a tabela da Wikipédia de 2008 tem outros gols em 8 clubes (a da RSSSF fecha com os jogos)",
 "Sông Lam Nghệ An: -1 ponto(s) na tabela (RSSSF; punição ou bônus)"
 ],
-"conf": {},
+"conf": {
+"Wikipédia vi": [
+0,
+0
+]
+},
 "fonte_jogos": "RSSSF",
 "formato": "pontos corridos, 14 clubes"
 },
@@ -404,6 +469,10 @@
 "conf": {
 "ogol": [
 156,
+0
+],
+"Wikipédia vi": [
+0,
 0
 ]
 },
@@ -502,6 +571,10 @@
 "Wikipédia": [
 129,
 2
+],
+"Wikipédia vi": [
+0,
+0
 ]
 },
 "fonte_jogos": "RSSSF",
@@ -573,6 +646,10 @@
 "Wikipédia": [
 182,
 0
+],
+"transfermarkt": [
+182,
+0
 ]
 },
 "fonte_jogos": "RSSSF",
@@ -595,6 +672,14 @@
 "Wikipédia": [
 182,
 0
+],
+"transfermarkt": [
+182,
+0
+],
+"Wikipédia vi": [
+0,
+0
 ]
 },
 "fonte_jogos": "RSSSF",
@@ -614,6 +699,10 @@
 "Wikipédia": [
 182,
 0
+],
+"transfermarkt": [
+182,
+0
 ]
 },
 "fonte_jogos": "RSSSF",
@@ -627,6 +716,10 @@
 ],
 "conf": {
 "ogol": [
+134,
+0
+],
+"transfermarkt": [
 134,
 0
 ]
@@ -652,6 +745,14 @@
 "Wikipédia": [
 79,
 1
+],
+"transfermarkt": [
+84,
+0
+],
+"Wikipédia vi": [
+84,
+0
 ]
 },
 "fonte_jogos": "RSSSF",
@@ -674,6 +775,14 @@
 "Wikipédia": [
 154,
 2
+],
+"transfermarkt": [
+156,
+0
+],
+"Wikipédia vi": [
+156,
+0
 ]
 },
 "fonte_jogos": "RSSSF",
@@ -687,6 +796,14 @@
 ],
 "conf": {
 "ogol": [
+134,
+0
+],
+"transfermarkt": [
+134,
+0
+],
+"Wikipédia vi": [
 134,
 0
 ]
@@ -708,6 +825,14 @@
 "Wikipédia": [
 182,
 0
+],
+"transfermarkt": [
+182,
+0
+],
+"Wikipédia vi": [
+0,
+0
 ]
 },
 "fonte_jogos": "RSSSF",
@@ -727,6 +852,10 @@
 "Wikipédia": [
 182,
 0
+],
+"transfermarkt": [
+182,
+0
 ]
 },
 "fonte_jogos": "RSSSF",
@@ -744,6 +873,10 @@
 0
 ],
 "Wikipédia": [
+182,
+0
+],
+"transfermarkt": [
 182,
 0
 ]

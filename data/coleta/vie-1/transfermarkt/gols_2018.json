@@ -1,0 +1,8546 @@
+[
+{
+"rodada": 1,
+"data": "2019-02-21",
+"m": "Thanh Hoa FC",
+"v": "Becamex Binh Duong FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "3143050",
+"lances": [
+{
+"lado": "home",
+"jogador": "Rimario Gordon",
+"tm_jogador": "572228",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Victor Mansaray",
+"tm_jogador": "349133",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2019-02-23",
+"m": "Song Lam Nghe An FC",
+"v": "Quang Nam FC (- 2025)",
+"gm": 2,
+"gv": 0,
+"tm_id": "3143049",
+"lances": [
+{
+"lado": "home",
+"jogador": "Michael Olaha",
+"tm_jogador": "426274",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Viet Tu Dinh",
+"tm_jogador": "573746",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2019-02-23",
+"m": "Sanna Khanh Hoa BVN FC ",
+"v": "Hoang Anh Gia Lai FC",
+"gm": 1,
+"gv": 4,
+"tm_id": "3143053",
+"lances": [
+{
+"lado": "away",
+"jogador": "Minh Vuong Tran",
+"tm_jogador": "560476",
+"minuto": 1,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Phong Hong Duy Nguyen",
+"tm_jogador": "560529",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Chevaughn Walsh",
+"tm_jogador": "455899",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Chevaughn Walsh",
+"tm_jogador": "455899",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+4
+]
+},
+{
+"lado": "home",
+"jogador": "Trum Tinh Pham",
+"tm_jogador": "573477",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+1,
+4
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2019-02-23",
+"m": "Ha Noi FC",
+"v": "Than Quang Ninh FC (- 2021)",
+"gm": 5,
+"gv": 0,
+"tm_id": "3143054",
+"lances": [
+{
+"lado": "home",
+"jogador": "Pape Omar Faye",
+"tm_jogador": "23600",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Van Quyet Nguyen",
+"tm_jogador": "191146",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Hung Dung Do",
+"tm_jogador": "261458",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Samson Olaleye",
+"tm_jogador": "197164",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+4,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Ganiyu Oseni",
+"tm_jogador": "71991",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+5,
+0
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2019-02-24",
+"m": "SHB Da Nang FC",
+"v": "Viettel FC",
+"gm": 3,
+"gv": 1,
+"tm_id": "3143048",
+"lances": [
+{
+"lado": "home",
+"jogador": "Victor Nirennold",
+"tm_jogador": "391474",
+"minuto": 17,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Ngoc Hai Que",
+"tm_jogador": "261484",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Sebastián Merlo",
+"tm_jogador": "305073",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Sebastián Merlo",
+"tm_jogador": "305073",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "João Paulo",
+"tm_jogador": "376720",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2019-02-24",
+"m": "Duoc Nam Ha Nam Dinh FC",
+"v": "Sai Gon FC (- 2022)",
+"gm": 3,
+"gv": 1,
+"tm_id": "3143052",
+"lances": [
+{
+"lado": "home",
+"jogador": "Diogo Pereira",
+"tm_jogador": "149741",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Manh Hung Tran",
+"tm_jogador": "573721",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Thiago Moura",
+"tm_jogador": "669594",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Xuan Toan Ngo",
+"tm_jogador": "261470",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Own goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2019-02-24",
+"m": "Ho Chi Minh City FC",
+"v": "Hai Phong FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "3143051",
+"lances": [
+{
+"lado": "home",
+"jogador": "Hoang Thien Le",
+"tm_jogador": "573536",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "2019-03-01",
+"m": "Hai Phong FC",
+"v": "Duoc Nam Ha Nam Dinh FC",
+"gm": 2,
+"gv": 1,
+"tm_id": "3176456",
+"lances": [
+{
+"lado": "home",
+"jogador": "Van Loi Trinh",
+"tm_jogador": "560292",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Jermie Lynch",
+"tm_jogador": "259400",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Patiyo Tambwe",
+"tm_jogador": "41348",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "2019-03-01",
+"m": "Hoang Anh Gia Lai FC",
+"v": "Ho Chi Minh City FC",
+"gm": 1,
+"gv": 2,
+"tm_id": "3176457",
+"lances": [
+{
+"lado": "away",
+"jogador": "Hoang Thinh Ngo",
+"tm_jogador": "264002",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Joel Vinícius",
+"tm_jogador": "468376",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Van Toan Nguyen",
+"tm_jogador": "474559",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Hoang Lam Pham",
+"tm_jogador": "669638",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 2,
+"data": "2019-03-01",
+"m": "Sai Gon FC (- 2022)",
+"v": "Sanna Khanh Hoa BVN FC ",
+"gm": 2,
+"gv": 1,
+"tm_id": "3176458",
+"lances": [
+{
+"lado": "away",
+"jogador": "Chaher Zarour",
+"tm_jogador": "111495",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Pedro Paulo",
+"tm_jogador": "181766",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Ngoc Duy Nguyen",
+"tm_jogador": "209216",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "2019-03-01",
+"m": "Viettel FC",
+"v": "Thanh Hoa FC",
+"gm": 2,
+"gv": 1,
+"tm_id": "3176459",
+"lances": [
+{
+"lado": "home",
+"jogador": "João Paulo",
+"tm_jogador": "376720",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Tien Dung Bui",
+"tm_jogador": "407524",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Dinh Tung Hoang",
+"tm_jogador": "191145",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "2019-03-02",
+"m": "Than Quang Ninh FC (- 2021)",
+"v": "Song Lam Nghe An FC",
+"gm": 0,
+"gv": 0,
+"tm_id": "3176460",
+"lances": []
+},
+{
+"rodada": 2,
+"data": "2019-03-02",
+"m": "Quang Nam FC (- 2025)",
+"v": "Ha Noi FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "3176461",
+"lances": [
+{
+"lado": "home",
+"jogador": "Thanh Trung Dinh",
+"tm_jogador": "297102",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Samson Olaleye",
+"tm_jogador": "197164",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "2019-03-03",
+"m": "Becamex Binh Duong FC",
+"v": "SHB Da Nang FC",
+"gm": 3,
+"gv": 1,
+"tm_id": "3176462",
+"lances": [
+{
+"lado": "home",
+"jogador": "Huu Dong Trieu Tran",
+"tm_jogador": "560528",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Sy Giap Ho",
+"tm_jogador": "559976",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Minh Tam Hoang",
+"tm_jogador": "573734",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Sy Giap Ho",
+"tm_jogador": "559976",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2019-03-05",
+"m": "Sanna Khanh Hoa BVN FC ",
+"v": "Hai Phong FC",
+"gm": 3,
+"gv": 4,
+"tm_id": "3176473",
+"lances": [
+{
+"lado": "away",
+"jogador": "Ngoc Tan Doan",
+"tm_jogador": "560306",
+"minuto": 14,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Jermie Lynch",
+"tm_jogador": "259400",
+"minuto": 17,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Ti Phong Lam",
+"tm_jogador": "573482",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Jermie Lynch",
+"tm_jogador": "259400",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Chaher Zarour",
+"tm_jogador": "111495",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Chaher Zarour",
+"tm_jogador": "111495",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Jermie Lynch",
+"tm_jogador": "259400",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+4
+]
+},
+{
+"lado": "away",
+"jogador": "Jermie Lynch",
+"tm_jogador": "259400",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 3,
+"data": "2019-03-05",
+"m": "Hoang Anh Gia Lai FC",
+"v": "Sai Gon FC (- 2022)",
+"gm": 1,
+"gv": 3,
+"tm_id": "3176474",
+"lances": [
+{
+"lado": "away",
+"jogador": "Dominique Da Sylva",
+"tm_jogador": "81901",
+"minuto": 17,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Van Toan Nguyen",
+"tm_jogador": "474559",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Pedro Paulo",
+"tm_jogador": "181766",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Quoc Phuong Le",
+"tm_jogador": "560010",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2019-03-05",
+"m": "Ho Chi Minh City FC",
+"v": "Duoc Nam Ha Nam Dinh FC",
+"gm": 2,
+"gv": 0,
+"tm_id": "3176475",
+"lances": [
+{
+"lado": "home",
+"jogador": "Van Thanh Pham",
+"tm_jogador": "308191",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Thanh Binh Tran",
+"tm_jogador": "573563",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2019-03-06",
+"m": "Than Quang Ninh FC (- 2021)",
+"v": "Thanh Hoa FC",
+"gm": 3,
+"gv": 0,
+"tm_id": "3176476",
+"lances": [
+{
+"lado": "home",
+"jogador": "Hong Quan Mac",
+"tm_jogador": "195880",
+"minuto": 37,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Hai Huy Nguyen",
+"tm_jogador": "573456",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Hai Huy Nguyen",
+"tm_jogador": "573456",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2019-03-06",
+"m": "Viettel FC",
+"v": "Ha Noi FC",
+"gm": 0,
+"gv": 2,
+"tm_id": "3176477",
+"lances": [
+{
+"lado": "away",
+"jogador": "Pape Omar Faye",
+"tm_jogador": "23600",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Ganiyu Oseni",
+"tm_jogador": "71991",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Van Quyet Nguyen",
+"tm_jogador": "191146",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 3,
+"data": "2019-03-07",
+"m": "Song Lam Nghe An FC",
+"v": "Becamex Binh Duong FC",
+"gm": 2,
+"gv": 1,
+"tm_id": "3176478",
+"lances": [
+{
+"lado": "home",
+"jogador": "Michael Olaha",
+"tm_jogador": "426274",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Xuan Thang Cao",
+"tm_jogador": "261450",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Anh Tai Nguyen",
+"tm_jogador": "573505",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2019-03-07",
+"m": "SHB Da Nang FC",
+"v": "Quang Nam FC (- 2025)",
+"gm": 2,
+"gv": 2,
+"tm_id": "3176479",
+"lances": [
+{
+"lado": "home",
+"jogador": "Patrick Boni",
+"tm_jogador": "669604",
+"minuto": 5,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Gabriel Davis",
+"tm_jogador": "227016",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Claudecir",
+"tm_jogador": "505528",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Duc Chinh Ha",
+"tm_jogador": "508254",
+"minuto": 90,
+"acrescimo": 5,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2019-04-05",
+"m": "Quang Nam FC (- 2025)",
+"v": "Than Quang Ninh FC (- 2021)",
+"gm": 0,
+"gv": 1,
+"tm_id": "3176480",
+"lances": [
+{
+"lado": "away",
+"jogador": "Hong Quan Mac",
+"tm_jogador": "195880",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2019-04-06",
+"m": "Duoc Nam Ha Nam Dinh FC",
+"v": "Sanna Khanh Hoa BVN FC ",
+"gm": 1,
+"gv": 2,
+"tm_id": "3176481",
+"lances": [
+{
+"lado": "away",
+"jogador": "Van Phong Dao",
+"tm_jogador": "254801",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Oliveira",
+"tm_jogador": "547905",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Xuan Quyet Mai",
+"tm_jogador": "669615",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2019-04-06",
+"m": "Hai Phong FC",
+"v": "Hoang Anh Gia Lai FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "3176482",
+"lances": [
+{
+"lado": "home",
+"jogador": "Joseph Mpande",
+"tm_jogador": "285054",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2019-04-06",
+"m": "Sai Gon FC (- 2022)",
+"v": "Ho Chi Minh City FC",
+"gm": 0,
+"gv": 0,
+"tm_id": "3176483",
+"lances": []
+},
+{
+"rodada": 4,
+"data": "2019-04-07",
+"m": "Thanh Hoa FC",
+"v": "SHB Da Nang FC",
+"gm": 0,
+"gv": 0,
+"tm_id": "3176484",
+"lances": [
+{
+"lado": "away",
+"jogador": "Manh Hung Pham",
+"tm_jogador": "315950",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 4,
+"data": "2019-04-07",
+"m": "Ha Noi FC",
+"v": "Song Lam Nghe An FC",
+"gm": 4,
+"gv": 0,
+"tm_id": "3176485",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ganiyu Oseni",
+"tm_jogador": "71991",
+"minuto": 14,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Pape Omar Faye",
+"tm_jogador": "23600",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Quang Hai Nguyen",
+"tm_jogador": "419387",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Samson Olaleye",
+"tm_jogador": "197164",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+4,
+0
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2019-04-08",
+"m": "Becamex Binh Duong FC",
+"v": "Viettel FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "3176486",
+"lances": [
+{
+"lado": "home",
+"jogador": "Wander Luiz",
+"tm_jogador": "559679",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "2019-04-12",
+"m": "Becamex Binh Duong FC",
+"v": "Ho Chi Minh City FC",
+"gm": 2,
+"gv": 3,
+"tm_id": "3176487",
+"lances": [
+{
+"lado": "away",
+"jogador": "Joel Vinícius",
+"tm_jogador": "468376",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Cong Thanh Nguyen",
+"tm_jogador": "573683",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Anh Duc Nguyen",
+"tm_jogador": "201664",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Anh Duc Nguyen",
+"tm_jogador": "201664",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Joel Vinícius",
+"tm_jogador": "468376",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+2,
+3
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "2019-04-12",
+"m": "Sanna Khanh Hoa BVN FC ",
+"v": "Ha Noi FC",
+"gm": 0,
+"gv": 0,
+"tm_id": "3176488",
+"lances": []
+},
+{
+"rodada": 5,
+"data": "2019-04-13",
+"m": "Hoang Anh Gia Lai FC",
+"v": "Than Quang Ninh FC (- 2021)",
+"gm": 3,
+"gv": 2,
+"tm_id": "3176489",
+"lances": [
+{
+"lado": "home",
+"jogador": "Van Toan Nguyen",
+"tm_jogador": "474559",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Viet Hung Trieu",
+"tm_jogador": "560532",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Van Toan Nguyen",
+"tm_jogador": "474559",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Yao Kouassi",
+"tm_jogador": "190950",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Rodion Dyachenko",
+"tm_jogador": "39407",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Neven Lastro",
+"tm_jogador": "87718",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 5,
+"data": "2019-04-13",
+"m": "Viettel FC",
+"v": "Duoc Nam Ha Nam Dinh FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "3176490",
+"lances": [
+{
+"lado": "home",
+"jogador": "Tien Dung Bui",
+"tm_jogador": "407524",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "2019-04-14",
+"m": "Song Lam Nghe An FC",
+"v": "Thanh Hoa FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "3176491",
+"lances": [
+{
+"lado": "home",
+"jogador": "Márcio Telê",
+"tm_jogador": "234042",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Khac Ngoc Ho",
+"tm_jogador": "570516",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "2019-04-14",
+"m": "Hai Phong FC",
+"v": "SHB Da Nang FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "3176492",
+"lances": [
+{
+"lado": "away",
+"jogador": "Dominik Schmitt",
+"tm_jogador": "93554",
+"minuto": 7,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Joseph Mpande",
+"tm_jogador": "285054",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Huu Phuc Nguyen",
+"tm_jogador": "573878",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Tien Dung Bui",
+"tm_jogador": "560915",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 5,
+"data": "2019-04-14",
+"m": "Sai Gon FC (- 2022)",
+"v": "Quang Nam FC (- 2025)",
+"gm": 1,
+"gv": 1,
+"tm_id": "3176493",
+"lances": [
+{
+"lado": "away",
+"jogador": "Viet Tu Dinh",
+"tm_jogador": "573746",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Xuan Toan Ngo",
+"tm_jogador": "261470",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2019-04-19",
+"m": "SHB Da Nang FC",
+"v": "Song Lam Nghe An FC",
+"gm": 0,
+"gv": 2,
+"tm_id": "3176449",
+"lances": [
+{
+"lado": "away",
+"jogador": "Michael Olaha",
+"tm_jogador": "426274",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Quang Tinh Nguyen",
+"tm_jogador": "573688",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2019-04-20",
+"m": "Thanh Hoa FC",
+"v": "Sanna Khanh Hoa BVN FC ",
+"gm": 2,
+"gv": 2,
+"tm_id": "3176450",
+"lances": [
+{
+"lado": "away",
+"jogador": "Trum Tinh Pham",
+"tm_jogador": "573477",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Dinh Tung Hoang",
+"tm_jogador": "191145",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Van Thang Le",
+"tm_jogador": "263997",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Trum Tinh Pham",
+"tm_jogador": "573477",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2019-04-20",
+"m": "Than Quang Ninh FC (- 2021)",
+"v": "Sai Gon FC (- 2022)",
+"gm": 3,
+"gv": 0,
+"tm_id": "3176451",
+"lances": [
+{
+"lado": "home",
+"jogador": "Rodion Dyachenko",
+"tm_jogador": "39407",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Yao Kouassi",
+"tm_jogador": "190950",
+"minuto": 29,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Dominique Da Sylva",
+"tm_jogador": "81901",
+"minuto": 45,
+"acrescimo": 2,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Rodion Dyachenko",
+"tm_jogador": "39407",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2019-04-20",
+"m": "Ho Chi Minh City FC",
+"v": "Viettel FC",
+"gm": 2,
+"gv": 0,
+"tm_id": "3176452",
+"lances": [
+{
+"lado": "home",
+"jogador": "Huu Tuan Nguyen",
+"tm_jogador": "573561",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Joel Vinícius",
+"tm_jogador": "468376",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2019-04-21",
+"m": "Duoc Nam Ha Nam Dinh FC",
+"v": "Becamex Binh Duong FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "3176453",
+"lances": [
+{
+"lado": "home",
+"jogador": "Diogo Pereira",
+"tm_jogador": "149741",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Xuan Quyet Mai",
+"tm_jogador": "669615",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Dinh Hoang Max",
+"tm_jogador": "559973",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 6,
+"data": "2019-04-21",
+"m": "Quang Nam FC (- 2025)",
+"v": "Hoang Anh Gia Lai FC",
+"gm": 3,
+"gv": 0,
+"tm_id": "3176454",
+"lances": [
+{
+"lado": "home",
+"jogador": "Thanh Trung Dinh",
+"tm_jogador": "297102",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Dinh Thang Phan",
+"tm_jogador": "261483",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Minh Tuan Ha",
+"tm_jogador": "263982",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2019-04-21",
+"m": "Ha Noi FC",
+"v": "Hai Phong FC",
+"gm": 3,
+"gv": 1,
+"tm_id": "3176455",
+"lances": [
+{
+"lado": "away",
+"jogador": "Hoai Duong Pham",
+"tm_jogador": "573880",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Samson Olaleye",
+"tm_jogador": "197164",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Samson Olaleye",
+"tm_jogador": "197164",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Quang Hai Nguyen",
+"tm_jogador": "419387",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2019-04-26",
+"m": "Hai Phong FC",
+"v": "Becamex Binh Duong FC",
+"gm": 3,
+"gv": 2,
+"tm_id": "3176442",
+"lances": [
+{
+"lado": "away",
+"jogador": "Anh Duc Nguyen",
+"tm_jogador": "201664",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Andre Fagan",
+"tm_jogador": "560313",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Tuan Canh Doan",
+"tm_jogador": "559972",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Joseph Mpande",
+"tm_jogador": "285054",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Andre Fagan",
+"tm_jogador": "560313",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2019-04-27",
+"m": "Song Lam Nghe An FC",
+"v": "Duoc Nam Ha Nam Dinh FC",
+"gm": 0,
+"gv": 0,
+"tm_id": "3176443",
+"lances": []
+},
+{
+"rodada": 7,
+"data": "2019-04-27",
+"m": "Quang Nam FC (- 2025)",
+"v": "Viettel FC",
+"gm": 0,
+"gv": 2,
+"tm_id": "3176444",
+"lances": [
+{
+"lado": "away",
+"jogador": "João Paulo",
+"tm_jogador": "376720",
+"minuto": 3,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Minh Tuan Vu",
+"tm_jogador": "315962",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2019-04-27",
+"m": "Ha Noi FC",
+"v": "Ho Chi Minh City FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "3176445",
+"lances": [
+{
+"lado": "home",
+"jogador": "Samson Olaleye",
+"tm_jogador": "197164",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2019-04-28",
+"m": "Hoang Anh Gia Lai FC",
+"v": "Thanh Hoa FC",
+"gm": 3,
+"gv": 3,
+"tm_id": "3176446",
+"lances": []
+},
+{
+"rodada": 7,
+"data": "2019-04-28",
+"m": "Than Quang Ninh FC (- 2021)",
+"v": "Sanna Khanh Hoa BVN FC ",
+"gm": 2,
+"gv": 1,
+"tm_id": "3176447",
+"lances": [
+{
+"lado": "away",
+"jogador": "Youssouf Touré",
+"tm_jogador": "81565",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Yao Kouassi",
+"tm_jogador": "190950",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Hai Huy Nguyen",
+"tm_jogador": "573456",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Youssouf Touré",
+"tm_jogador": "81565",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 7,
+"data": "2019-04-28",
+"m": "Sai Gon FC (- 2022)",
+"v": "SHB Da Nang FC",
+"gm": 3,
+"gv": 1,
+"tm_id": "3176448",
+"lances": [
+{
+"lado": "home",
+"jogador": "Pedro Paulo",
+"tm_jogador": "181766",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Anh Tuan Dang",
+"tm_jogador": "261454",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Manh Hung Pham",
+"tm_jogador": "315950",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Pedro Paulo",
+"tm_jogador": "181766",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2019-05-05",
+"m": "Hoang Anh Gia Lai FC",
+"v": "Duoc Nam Ha Nam Dinh FC",
+"gm": 2,
+"gv": 0,
+"tm_id": "3176435",
+"lances": [
+{
+"lado": "home",
+"jogador": "Chevaughn Walsh",
+"tm_jogador": "455899",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Minh Vuong Tran",
+"tm_jogador": "560476",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2019-05-05",
+"m": "Becamex Binh Duong FC",
+"v": "Ha Noi FC",
+"gm": 2,
+"gv": 2,
+"tm_id": "3176439",
+"lances": [
+{
+"lado": "home",
+"jogador": "Wander Luiz",
+"tm_jogador": "559679",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Van Vu To",
+"tm_jogador": "559837",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Ganiyu Oseni",
+"tm_jogador": "71991",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Thanh Chung Nguyen",
+"tm_jogador": "419389",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2019-05-05",
+"m": "SHB Da Nang FC",
+"v": "Than Quang Ninh FC (- 2021)",
+"gm": 1,
+"gv": 0,
+"tm_id": "3176440",
+"lances": [
+{
+"lado": "home",
+"jogador": "Minh Tam Hoang",
+"tm_jogador": "573734",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2019-05-05",
+"m": "Sai Gon FC (- 2022)",
+"v": "Hai Phong FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "3176438",
+"lances": [
+{
+"lado": "home",
+"jogador": "Vu Tin Nguyen",
+"tm_jogador": "573543",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2019-05-05",
+"m": "Viettel FC",
+"v": "Song Lam Nghe An FC",
+"gm": 0,
+"gv": 0,
+"tm_id": "3176441",
+"lances": []
+},
+{
+"rodada": 8,
+"data": "2019-05-06",
+"m": "Thanh Hoa FC",
+"v": "Quang Nam FC (- 2025)",
+"gm": 3,
+"gv": 2,
+"tm_id": "3176436",
+"lances": [
+{
+"lado": "home",
+"jogador": "Van Hieu Bui",
+"tm_jogador": "308165",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Minh Tuan Ha",
+"tm_jogador": "263982",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Rimario Gordon",
+"tm_jogador": "572228",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Van Thang Le",
+"tm_jogador": "263997",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Thanh Binh Le",
+"tm_jogador": "560016",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+3,
+2
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2019-05-06",
+"m": "Sanna Khanh Hoa BVN FC ",
+"v": "Ho Chi Minh City FC",
+"gm": 1,
+"gv": 2,
+"tm_id": "3176437",
+"lances": [
+{
+"lado": "home",
+"jogador": "Trum Tinh Pham",
+"tm_jogador": "573477",
+"minuto": 2,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Thanh Binh Tran",
+"tm_jogador": "573563",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Cong Hien Pham",
+"tm_jogador": "573565",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Tang Tien Nguyen",
+"tm_jogador": "560530",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2019-05-10",
+"m": "Becamex Binh Duong FC",
+"v": "Sai Gon FC (- 2022)",
+"gm": 1,
+"gv": 0,
+"tm_id": "3176418",
+"lances": [
+{
+"lado": "home",
+"jogador": "Victor Mansaray",
+"tm_jogador": "349133",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2019-05-11",
+"m": "Thanh Hoa FC",
+"v": "Ha Noi FC",
+"gm": 4,
+"gv": 1,
+"tm_id": "3176419",
+"lances": [
+{
+"lado": "home",
+"jogador": "Trong Hung Nguyen",
+"tm_jogador": "669623",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Rimario Gordon",
+"tm_jogador": "572228",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Dinh Trong Tran",
+"tm_jogador": "560913",
+"minuto": 37,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Gramoz Kurtaj",
+"tm_jogador": "105691",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Pape Omar Faye",
+"tm_jogador": "23600",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Xuan Cuong Vu",
+"tm_jogador": "560011",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2019-05-11",
+"m": "Duoc Nam Ha Nam Dinh FC",
+"v": "Than Quang Ninh FC (- 2021)",
+"gm": 1,
+"gv": 1,
+"tm_id": "3176420",
+"lances": [
+{
+"lado": "away",
+"jogador": "Yao Kouassi",
+"tm_jogador": "190950",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Patiyo Tambwe",
+"tm_jogador": "41348",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2019-05-11",
+"m": "Ho Chi Minh City FC",
+"v": "Quang Nam FC (- 2025)",
+"gm": 1,
+"gv": 1,
+"tm_id": "3176421",
+"lances": [
+{
+"lado": "home",
+"jogador": "Matías Jadue",
+"tm_jogador": "90647",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Thanh Trung Dinh",
+"tm_jogador": "297102",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Minh Tuan Ha",
+"tm_jogador": "263982",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 9,
+"data": "2019-05-12",
+"m": "Hai Phong FC",
+"v": "Song Lam Nghe An FC",
+"gm": 0,
+"gv": 0,
+"tm_id": "3176422",
+"lances": []
+},
+{
+"rodada": 9,
+"data": "2019-05-12",
+"m": "SHB Da Nang FC",
+"v": "Sanna Khanh Hoa BVN FC ",
+"gm": 2,
+"gv": 1,
+"tm_id": "3176423",
+"lances": [
+{
+"lado": "home",
+"jogador": "Anh Tuan Dang",
+"tm_jogador": "261454",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Oliveira",
+"tm_jogador": "547905",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Sebastián Merlo",
+"tm_jogador": "305073",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Penalty goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Sebastián Merlo",
+"tm_jogador": "305073",
+"minuto": 90,
+"acrescimo": 5,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 9,
+"data": "2019-05-12",
+"m": "Viettel FC",
+"v": "Hoang Anh Gia Lai FC",
+"gm": 0,
+"gv": 3,
+"tm_id": "3176424",
+"lances": [
+{
+"lado": "away",
+"jogador": "Van Thanh Vu",
+"tm_jogador": "474558",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Chevaughn Walsh",
+"tm_jogador": "455899",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Chevaughn Walsh",
+"tm_jogador": "455899",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2019-05-17",
+"m": "Than Quang Ninh FC (- 2021)",
+"v": "Ho Chi Minh City FC",
+"gm": 1,
+"gv": 2,
+"tm_id": "3176411",
+"lances": [
+{
+"lado": "away",
+"jogador": "Joel Vinícius",
+"tm_jogador": "468376",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Hong Quan Mac",
+"tm_jogador": "195880",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Hoang Thinh Ngo",
+"tm_jogador": "264002",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2019-05-18",
+"m": "Song Lam Nghe An FC",
+"v": "Sanna Khanh Hoa BVN FC ",
+"gm": 0,
+"gv": 0,
+"tm_id": "3176412",
+"lances": []
+},
+{
+"rodada": 10,
+"data": "2019-05-18",
+"m": "Hai Phong FC",
+"v": "Thanh Hoa FC",
+"gm": 2,
+"gv": 2,
+"tm_id": "3176413",
+"lances": [
+{
+"lado": "away",
+"jogador": "Gramoz Kurtaj",
+"tm_jogador": "105691",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Van Hieu Bui",
+"tm_jogador": "308165",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Jermie Lynch",
+"tm_jogador": "259400",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Jermie Lynch",
+"tm_jogador": "259400",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Huu Phuc Nguyen",
+"tm_jogador": "573878",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 10,
+"data": "2019-05-18",
+"m": "Sai Gon FC (- 2022)",
+"v": "Viettel FC",
+"gm": 3,
+"gv": 0,
+"tm_id": "3176414",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ngoc Duy Nguyen",
+"tm_jogador": "209216",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Quoc Phuong Le",
+"tm_jogador": "560010",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Pedro Paulo",
+"tm_jogador": "181766",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2019-05-19",
+"m": "Quang Nam FC (- 2025)",
+"v": "Duoc Nam Ha Nam Dinh FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "3176415",
+"lances": [
+{
+"lado": "home",
+"jogador": "Claudecir",
+"tm_jogador": "505528",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Patiyo Tambwe",
+"tm_jogador": "41348",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2019-05-19",
+"m": "Hoang Anh Gia Lai FC",
+"v": "Becamex Binh Duong FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "3176416",
+"lances": [
+{
+"lado": "away",
+"jogador": "Tan Tai Ho",
+"tm_jogador": "508362",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Van Toan Nguyen",
+"tm_jogador": "474559",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2019-05-19",
+"m": "Ha Noi FC",
+"v": "SHB Da Nang FC",
+"gm": 3,
+"gv": 2,
+"tm_id": "3176417",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ganiyu Oseni",
+"tm_jogador": "71991",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Thanh Hai Nguyen",
+"tm_jogador": "573731",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Ganiyu Oseni",
+"tm_jogador": "71991",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Hung Dung Do",
+"tm_jogador": "261458",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Dominik Schmitt",
+"tm_jogador": "93554",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2019-05-24",
+"m": "Becamex Binh Duong FC",
+"v": "Than Quang Ninh FC (- 2021)",
+"gm": 0,
+"gv": 2,
+"tm_id": "3176404",
+"lances": [
+{
+"lado": "away",
+"jogador": "Hai Huy Nguyen",
+"tm_jogador": "573456",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Neven Lastro",
+"tm_jogador": "87718",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2019-05-24",
+"m": "Duoc Nam Ha Nam Dinh FC",
+"v": "Ha Noi FC",
+"gm": 2,
+"gv": 0,
+"tm_id": "3176406",
+"lances": [
+{
+"lado": "home",
+"jogador": "Diogo Pereira",
+"tm_jogador": "149741",
+"minuto": 37,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "The Vuong Vu",
+"tm_jogador": "573753",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2019-05-24",
+"m": "Thanh Hoa FC",
+"v": "Sai Gon FC (- 2022)",
+"gm": 2,
+"gv": 1,
+"tm_id": "3176405",
+"lances": [
+{
+"lado": "home",
+"jogador": "Gramoz Kurtaj",
+"tm_jogador": "105691",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Ngoc Duy Nguyen",
+"tm_jogador": "209216",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Dinh Tung Hoang",
+"tm_jogador": "191145",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2019-05-24",
+"m": "Viettel FC",
+"v": "Hai Phong FC",
+"gm": 2,
+"gv": 0,
+"tm_id": "3176407",
+"lances": [
+{
+"lado": "home",
+"jogador": "João Paulo",
+"tm_jogador": "376720",
+"minuto": 14,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "The Tai Quang",
+"tm_jogador": "669656",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Jermie Lynch",
+"tm_jogador": "259400",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "João Paulo",
+"tm_jogador": "376720",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2019-05-25",
+"m": "Sanna Khanh Hoa BVN FC ",
+"v": "Quang Nam FC (- 2025)",
+"gm": 3,
+"gv": 2,
+"tm_id": "3176408",
+"lances": [
+{
+"lado": "away",
+"jogador": "Minh Tuan Ha",
+"tm_jogador": "263982",
+"minuto": 14,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Youssouf Touré",
+"tm_jogador": "81565",
+"minuto": 29,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Youssouf Touré",
+"tm_jogador": "81565",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Claudecir",
+"tm_jogador": "505528",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Oliveira",
+"tm_jogador": "547905",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2019-05-25",
+"m": "SHB Da Nang FC",
+"v": "Hoang Anh Gia Lai FC",
+"gm": 2,
+"gv": 1,
+"tm_id": "3176409",
+"lances": [
+{
+"lado": "home",
+"jogador": "Anh Tuan Dang",
+"tm_jogador": "261454",
+"minuto": 7,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Tien Dung Bui",
+"tm_jogador": "560915",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Minh Vuong Tran",
+"tm_jogador": "560476",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2019-05-25",
+"m": "Ho Chi Minh City FC",
+"v": "Song Lam Nghe An FC",
+"gm": 2,
+"gv": 1,
+"tm_id": "3176410",
+"lances": [
+{
+"lado": "home",
+"jogador": "Joel Vinícius",
+"tm_jogador": "468376",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Khac Ngoc Ho",
+"tm_jogador": "570516",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2019-05-30",
+"m": "Thanh Hoa FC",
+"v": "Duoc Nam Ha Nam Dinh FC",
+"gm": 3,
+"gv": 2,
+"tm_id": "3176397",
+"lances": [
+{
+"lado": "away",
+"jogador": "Diogo Pereira",
+"tm_jogador": "149741",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Trong Hung Nguyen",
+"tm_jogador": "669623",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Rimario Gordon",
+"tm_jogador": "572228",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Diogo Pereira",
+"tm_jogador": "149741",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Tien Thanh Dinh",
+"tm_jogador": "346993",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2019-05-30",
+"m": "SHB Da Nang FC",
+"v": "Ho Chi Minh City FC",
+"gm": 2,
+"gv": 0,
+"tm_id": "3176398",
+"lances": [
+{
+"lado": "home",
+"jogador": "Sebastián Merlo",
+"tm_jogador": "305073",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Duc Chinh Ha",
+"tm_jogador": "508254",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2019-05-30",
+"m": "Viettel FC",
+"v": "Than Quang Ninh FC (- 2021)",
+"gm": 3,
+"gv": 3,
+"tm_id": "3176399",
+"lances": [
+{
+"lado": "home",
+"jogador": "Duc Chien Nguyen",
+"tm_jogador": "669654",
+"minuto": 5,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "João Paulo",
+"tm_jogador": "376720",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Yao Kouassi",
+"tm_jogador": "190950",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Hong Quan Mac",
+"tm_jogador": "195880",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "João Paulo",
+"tm_jogador": "376720",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Hong Quan Mac",
+"tm_jogador": "195880",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+3,
+3
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2019-05-31",
+"m": "Becamex Binh Duong FC",
+"v": "Sanna Khanh Hoa BVN FC ",
+"gm": 1,
+"gv": 0,
+"tm_id": "3176400",
+"lances": [
+{
+"lado": "home",
+"jogador": "Tan Tai Ho",
+"tm_jogador": "508362",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2019-05-31",
+"m": "Hai Phong FC",
+"v": "Quang Nam FC (- 2025)",
+"gm": 0,
+"gv": 3,
+"tm_id": "3176401",
+"lances": [
+{
+"lado": "away",
+"jogador": "Minh Tuan Ha",
+"tm_jogador": "263982",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Minh Tuan Ha",
+"tm_jogador": "263982",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Hoang Quoc Chi Nguyen",
+"tm_jogador": "573519",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2019-05-31",
+"m": "Hoang Anh Gia Lai FC",
+"v": "Ha Noi FC",
+"gm": 0,
+"gv": 0,
+"tm_id": "3176402",
+"lances": []
+},
+{
+"rodada": 12,
+"data": "2019-05-31",
+"m": "Sai Gon FC (- 2022)",
+"v": "Song Lam Nghe An FC",
+"gm": 2,
+"gv": 2,
+"tm_id": "3176403",
+"lances": [
+{
+"lado": "away",
+"jogador": "Ngoc Toan Vo",
+"tm_jogador": "571426",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Pedro Paulo",
+"tm_jogador": "181766",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Quoc Phuong Le",
+"tm_jogador": "560010",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Tuan Tai Ho",
+"tm_jogador": "566406",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2019-06-13",
+"m": "Quang Nam FC (- 2025)",
+"v": "Becamex Binh Duong FC",
+"gm": 1,
+"gv": 2,
+"tm_id": "3194040",
+"lances": [
+{
+"lado": "away",
+"jogador": "Anh Duc Nguyen",
+"tm_jogador": "201664",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Wander Luiz",
+"tm_jogador": "559679",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Minh Tuan Ha",
+"tm_jogador": "263982",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2019-06-13",
+"m": "Ha Noi FC",
+"v": "Sai Gon FC (- 2022)",
+"gm": 2,
+"gv": 0,
+"tm_id": "3194041",
+"lances": [
+{
+"lado": "home",
+"jogador": "Hung Dung Do",
+"tm_jogador": "261458",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Ganiyu Oseni",
+"tm_jogador": "71991",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2019-06-15",
+"m": "Duoc Nam Ha Nam Dinh FC",
+"v": "SHB Da Nang FC",
+"gm": 2,
+"gv": 1,
+"tm_id": "3194042",
+"lances": [
+{
+"lado": "home",
+"jogador": "Van Truong Dinh",
+"tm_jogador": "573756",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Sebastián Merlo",
+"tm_jogador": "305073",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Patiyo Tambwe",
+"tm_jogador": "41348",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2019-06-15",
+"m": "Ho Chi Minh City FC",
+"v": "Thanh Hoa FC",
+"gm": 0,
+"gv": 0,
+"tm_id": "3194043",
+"lances": []
+},
+{
+"rodada": 13,
+"data": "2019-06-16",
+"m": "Song Lam Nghe An FC",
+"v": "Hoang Anh Gia Lai FC",
+"gm": 3,
+"gv": 0,
+"tm_id": "3194044",
+"lances": [
+{
+"lado": "home",
+"jogador": "Tuan Tai Ho",
+"tm_jogador": "566406",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Quang Tinh Nguyen",
+"tm_jogador": "573688",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Michael Olaha",
+"tm_jogador": "426274",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2019-06-16",
+"m": "Sanna Khanh Hoa BVN FC ",
+"v": "Viettel FC",
+"gm": 0,
+"gv": 1,
+"tm_id": "3194045",
+"lances": [
+{
+"lado": "away",
+"jogador": "Bruno Cantanhede",
+"tm_jogador": "189880",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2019-06-16",
+"m": "Than Quang Ninh FC (- 2021)",
+"v": "Hai Phong FC",
+"gm": 4,
+"gv": 2,
+"tm_id": "3194046",
+"lances": [
+{
+"lado": "home",
+"jogador": "Hai Huy Nguyen",
+"tm_jogador": "573456",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Rodion Dyachenko",
+"tm_jogador": "39407",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Rodion Dyachenko",
+"tm_jogador": "39407",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Rodion Dyachenko",
+"tm_jogador": "39407",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Hoai Duong Pham",
+"tm_jogador": "573880",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Viet Nguyen Nguyen",
+"tm_jogador": "570519",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+4,
+2
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2019-07-07",
+"m": "Song Lam Nghe An FC",
+"v": "SHB Da Nang FC",
+"gm": 0,
+"gv": 0,
+"tm_id": "3194047",
+"lances": []
+},
+{
+"rodada": 14,
+"data": "2019-07-07",
+"m": "Sanna Khanh Hoa BVN FC ",
+"v": "Thanh Hoa FC",
+"gm": 1,
+"gv": 3,
+"tm_id": "3194048",
+"lances": [
+{
+"lado": "home",
+"jogador": "Huu Khoi Nguyen",
+"tm_jogador": "669620",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Van Nam Pham",
+"tm_jogador": "560014",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Van Thang Le",
+"tm_jogador": "263997",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Gramoz Kurtaj",
+"tm_jogador": "105691",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2019-07-07",
+"m": "Hoang Anh Gia Lai FC",
+"v": "Quang Nam FC (- 2025)",
+"gm": 1,
+"gv": 2,
+"tm_id": "3194049",
+"lances": [
+{
+"lado": "home",
+"jogador": "Bong-jin Kim",
+"tm_jogador": "263612",
+"minuto": 11,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Nhu Tuan Nguyen",
+"tm_jogador": "573545",
+"minuto": 29,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Minh Tuan Ha",
+"tm_jogador": "263982",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2019-07-07",
+"m": "Viettel FC",
+"v": "Ho Chi Minh City FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "3194050",
+"lances": [
+{
+"lado": "home",
+"jogador": "Bruno Cantanhede",
+"tm_jogador": "189880",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2019-07-08",
+"m": "Becamex Binh Duong FC",
+"v": "Duoc Nam Ha Nam Dinh FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "3194051",
+"lances": [
+{
+"lado": "away",
+"jogador": "Gustavo Almeida",
+"tm_jogador": "686044",
+"minuto": 14,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Pedro Augusto",
+"tm_jogador": "350108",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2019-07-08",
+"m": "Hai Phong FC",
+"v": "Ha Noi FC",
+"gm": 1,
+"gv": 2,
+"tm_id": "3194052",
+"lances": [
+{
+"lado": "away",
+"jogador": "Van Quyet Nguyen",
+"tm_jogador": "191146",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Hoai Duong Pham",
+"tm_jogador": "573880",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Pape Omar Faye",
+"tm_jogador": "23600",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2019-07-08",
+"m": "Sai Gon FC (- 2022)",
+"v": "Than Quang Ninh FC (- 2021)",
+"gm": 2,
+"gv": 2,
+"tm_id": "3194053",
+"lances": [
+{
+"lado": "away",
+"jogador": "Hong Quan Mac",
+"tm_jogador": "195880",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Geoffrey Kizito",
+"tm_jogador": "242271",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Xuan Tu Nghiem",
+"tm_jogador": "573463",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Geoffrey Kizito",
+"tm_jogador": "242271",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2019-07-12",
+"m": "Thanh Hoa FC",
+"v": "Song Lam Nghe An FC",
+"gm": 2,
+"gv": 0,
+"tm_id": "3194054",
+"lances": [
+{
+"lado": "home",
+"jogador": "Rimario Gordon",
+"tm_jogador": "572228",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Rimario Gordon",
+"tm_jogador": "572228",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2019-07-12",
+"m": "Duoc Nam Ha Nam Dinh FC",
+"v": "Viettel FC",
+"gm": 2,
+"gv": 0,
+"tm_id": "3194055",
+"lances": [
+{
+"lado": "home",
+"jogador": "Van Phu Le",
+"tm_jogador": "560294",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Xuan Quyet Mai",
+"tm_jogador": "669615",
+"minuto": 90,
+"acrescimo": 5,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2019-07-12",
+"m": "Quang Nam FC (- 2025)",
+"v": "Sai Gon FC (- 2022)",
+"gm": 3,
+"gv": 1,
+"tm_id": "3194056",
+"lances": [
+{
+"lado": "home",
+"jogador": "Thanh Trung Dinh",
+"tm_jogador": "297102",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Samson Olaleye",
+"tm_jogador": "197164",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Geovane Magno",
+"tm_jogador": "725849",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Thanh Trung Dinh",
+"tm_jogador": "297102",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2019-07-12",
+"m": "Ho Chi Minh City FC",
+"v": "Becamex Binh Duong FC",
+"gm": 2,
+"gv": 0,
+"tm_id": "3194057",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ismaheel Akinade",
+"tm_jogador": "228339",
+"minuto": 3,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Tan Tai Ho",
+"tm_jogador": "508362",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2019-07-13",
+"m": "SHB Da Nang FC",
+"v": "Hai Phong FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "3194058",
+"lances": [
+{
+"lado": "away",
+"jogador": "Andre Fagan",
+"tm_jogador": "560313",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Anh Tuan Dang",
+"tm_jogador": "261454",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2019-07-13",
+"m": "Than Quang Ninh FC (- 2021)",
+"v": "Hoang Anh Gia Lai FC",
+"gm": 3,
+"gv": 0,
+"tm_id": "3194059",
+"lances": [
+{
+"lado": "home",
+"jogador": "Hai Huy Nguyen",
+"tm_jogador": "573456",
+"minuto": 11,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Rodion Dyachenko",
+"tm_jogador": "39407",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Rodion Dyachenko",
+"tm_jogador": "39407",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2019-07-13",
+"m": "Ha Noi FC",
+"v": "Sanna Khanh Hoa BVN FC ",
+"gm": 2,
+"gv": 2,
+"tm_id": "3194060",
+"lances": [
+{
+"lado": "home",
+"jogador": "Chaher Zarour",
+"tm_jogador": "111495",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Huu Khoi Nguyen",
+"tm_jogador": "669620",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Pape Omar Faye",
+"tm_jogador": "23600",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Tan Dien Nguyen",
+"tm_jogador": "573516",
+"minuto": 90,
+"acrescimo": 5,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 16,
+"data": "2019-07-16",
+"m": "Song Lam Nghe An FC",
+"v": "Sai Gon FC (- 2022)",
+"gm": 2,
+"gv": 2,
+"tm_id": "3194061",
+"lances": [
+{
+"lado": "away",
+"jogador": "Pedro Paulo",
+"tm_jogador": "181766",
+"minuto": 32,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Joel Vinícius",
+"tm_jogador": "468376",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Tuan Tai Ho",
+"tm_jogador": "566406",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Pedro Paulo",
+"tm_jogador": "181766",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Penalty goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 16,
+"data": "2019-07-17",
+"m": "Sanna Khanh Hoa BVN FC ",
+"v": "Becamex Binh Duong FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "3194062",
+"lances": [
+{
+"lado": "home",
+"jogador": "Youssouf Touré",
+"tm_jogador": "81565",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 16,
+"data": "2019-07-17",
+"m": "Duoc Nam Ha Nam Dinh FC",
+"v": "Thanh Hoa FC",
+"gm": 4,
+"gv": 2,
+"tm_id": "3194063",
+"lances": [
+{
+"lado": "home",
+"jogador": "Diogo Pereira",
+"tm_jogador": "149741",
+"minuto": 4,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Gustavo Almeida",
+"tm_jogador": "686044",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Rimario Gordon",
+"tm_jogador": "572228",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Diogo Pereira",
+"tm_jogador": "149741",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Van Truong Dinh",
+"tm_jogador": "573756",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Van Hoi Pham",
+"tm_jogador": "669626",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+2
+]
+}
+]
+},
+{
+"rodada": 16,
+"data": "2019-07-17",
+"m": "Quang Nam FC (- 2025)",
+"v": "Hai Phong FC",
+"gm": 1,
+"gv": 2,
+"tm_id": "3194064",
+"lances": [
+{
+"lado": "away",
+"jogador": "Andre Fagan",
+"tm_jogador": "560313",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Xuan Hung Le",
+"tm_jogador": "560307",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Samson Olaleye",
+"tm_jogador": "197164",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 16,
+"data": "2019-07-17",
+"m": "Than Quang Ninh FC (- 2021)",
+"v": "Viettel FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "3194065",
+"lances": [
+{
+"lado": "home",
+"jogador": "Xuan Tu Nghiem",
+"tm_jogador": "573463",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 16,
+"data": "2019-07-17",
+"m": "Ho Chi Minh City FC",
+"v": "SHB Da Nang FC",
+"gm": 3,
+"gv": 2,
+"tm_id": "3194066",
+"lances": [
+{
+"lado": "away",
+"jogador": "Aimé Gassissou",
+"tm_jogador": "701340",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Cong Hien Pham",
+"tm_jogador": "573565",
+"minuto": 14,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Aimé Gassissou",
+"tm_jogador": "701340",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Kesley Alves",
+"tm_jogador": "516775",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Victor Mansaray",
+"tm_jogador": "349133",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+}
+]
+},
+{
+"rodada": 16,
+"data": "2019-07-17",
+"m": "Ha Noi FC",
+"v": "Hoang Anh Gia Lai FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "3194067",
+"lances": [
+{
+"lado": "home",
+"jogador": "Pape Omar Faye",
+"tm_jogador": "23600",
+"minuto": 3,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Van Toan Nguyen",
+"tm_jogador": "474559",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2019-07-21",
+"m": "Becamex Binh Duong FC",
+"v": "Quang Nam FC (- 2025)",
+"gm": 1,
+"gv": 1,
+"tm_id": "3194068",
+"lances": [
+{
+"lado": "away",
+"jogador": "Quang Huy Ngo",
+"tm_jogador": "573494",
+"minuto": 4,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Wander Luiz",
+"tm_jogador": "559679",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2019-07-21",
+"m": "Thanh Hoa FC",
+"v": "Ho Chi Minh City FC",
+"gm": 3,
+"gv": 3,
+"tm_id": "3194069",
+"lances": [
+{
+"lado": "away",
+"jogador": "Anh Tuan Vu",
+"tm_jogador": "573687",
+"minuto": 2,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Victor Mansaray",
+"tm_jogador": "349133",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Van Hoi Pham",
+"tm_jogador": "669626",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Van Thang Le",
+"tm_jogador": "263997",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Quang Nam Vu",
+"tm_jogador": "573559",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Minh Tung Nguyen",
+"tm_jogador": "377141",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+3,
+3
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2019-07-21",
+"m": "Hai Phong FC",
+"v": "Than Quang Ninh FC (- 2021)",
+"gm": 3,
+"gv": 2,
+"tm_id": "3194070",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ngoc Tan Doan",
+"tm_jogador": "560306",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Hong Quan Mac",
+"tm_jogador": "195880",
+"minuto": 45,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Tran Quach Tan Giang",
+"tm_jogador": "573453",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Jermie Lynch",
+"tm_jogador": "259400",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Hoang Vissai",
+"tm_jogador": "573684",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Thanh Hao Duong",
+"tm_jogador": "263975",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 17,
+"data": "2019-07-21",
+"m": "SHB Da Nang FC",
+"v": "Duoc Nam Ha Nam Dinh FC",
+"gm": 2,
+"gv": 0,
+"tm_id": "3194071",
+"lances": [
+{
+"lado": "home",
+"jogador": "Victor Nirennold",
+"tm_jogador": "391474",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Anh Tuan Dang",
+"tm_jogador": "261454",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2019-07-21",
+"m": "Hoang Anh Gia Lai FC",
+"v": "Song Lam Nghe An FC",
+"gm": 3,
+"gv": 2,
+"tm_id": "3194072",
+"lances": [
+{
+"lado": "home",
+"jogador": "Van Toan Nguyen",
+"tm_jogador": "474559",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Khac Ngoc Ho",
+"tm_jogador": "570516",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Tuan Anh Nguyen",
+"tm_jogador": "369546",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Minh Vuong Tran",
+"tm_jogador": "560476",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Tuan Tai Ho",
+"tm_jogador": "566406",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2019-07-21",
+"m": "Viettel FC",
+"v": "Sanna Khanh Hoa BVN FC ",
+"gm": 2,
+"gv": 0,
+"tm_id": "3194073",
+"lances": [
+{
+"lado": "home",
+"jogador": "Trong Dai Nguyen",
+"tm_jogador": "560914",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Bruno Cantanhede",
+"tm_jogador": "189880",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2019-07-21",
+"m": "Sai Gon FC (- 2022)",
+"v": "Ha Noi FC",
+"gm": 1,
+"gv": 4,
+"tm_id": "3194074",
+"lances": [
+{
+"lado": "away",
+"jogador": "Pape Omar Faye",
+"tm_jogador": "23600",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Van Quyet Nguyen",
+"tm_jogador": "191146",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Geovane Magno",
+"tm_jogador": "725849",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Pape Omar Faye",
+"tm_jogador": "23600",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Quang Hai Nguyen",
+"tm_jogador": "419387",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+1,
+4
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2019-07-26",
+"m": "Becamex Binh Duong FC",
+"v": "Hai Phong FC",
+"gm": 2,
+"gv": 0,
+"tm_id": "3194075",
+"lances": [
+{
+"lado": "home",
+"jogador": "Tien Linh Nguyen",
+"tm_jogador": "432433",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Tien Linh Nguyen",
+"tm_jogador": "432433",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2019-07-26",
+"m": "Ho Chi Minh City FC",
+"v": "Ha Noi FC",
+"gm": 2,
+"gv": 2,
+"tm_id": "3194076",
+"lances": [
+{
+"lado": "home",
+"jogador": "Kesley Alves",
+"tm_jogador": "516775",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Van Thuan Do",
+"tm_jogador": "573560",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Quang Hai Nguyen",
+"tm_jogador": "419387",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Pape Omar Faye",
+"tm_jogador": "23600",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Thanh Chung Nguyen",
+"tm_jogador": "419389",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Cong Thanh Nguyen",
+"tm_jogador": "573683",
+"minuto": 90,
+"acrescimo": 7,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2019-07-28",
+"m": "Thanh Hoa FC",
+"v": "Hoang Anh Gia Lai FC",
+"gm": 2,
+"gv": 3,
+"tm_id": "3194077",
+"lances": [
+{
+"lado": "away",
+"jogador": "Xuan Truong Luong",
+"tm_jogador": "414272",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Rimario Gordon",
+"tm_jogador": "572228",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Xuan Truong Luong",
+"tm_jogador": "414272",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Gramoz Kurtaj",
+"tm_jogador": "105691",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Minh Vuong Tran",
+"tm_jogador": "560476",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+2,
+3
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2019-07-28",
+"m": "Duoc Nam Ha Nam Dinh FC",
+"v": "Song Lam Nghe An FC",
+"gm": 2,
+"gv": 0,
+"tm_id": "3194078",
+"lances": [
+{
+"lado": "home",
+"jogador": "Sy Minh Le",
+"tm_jogador": "573722",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Xuan Quyet Mai",
+"tm_jogador": "669615",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2019-07-28",
+"m": "Sanna Khanh Hoa BVN FC ",
+"v": "Than Quang Ninh FC (- 2021)",
+"gm": 1,
+"gv": 1,
+"tm_id": "3194079",
+"lances": [
+{
+"lado": "away",
+"jogador": "Yao Kouassi",
+"tm_jogador": "190950",
+"minuto": 11,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Tan Dien Nguyen",
+"tm_jogador": "573516",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Nhat Minh Dao",
+"tm_jogador": "573457",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 18,
+"data": "2019-07-28",
+"m": "SHB Da Nang FC",
+"v": "Sai Gon FC (- 2022)",
+"gm": 4,
+"gv": 1,
+"tm_id": "3194080",
+"lances": [
+{
+"lado": "home",
+"jogador": "Sebastián Merlo",
+"tm_jogador": "305073",
+"minuto": 11,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Aimé Gassissou",
+"tm_jogador": "701340",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Pedro Paulo",
+"tm_jogador": "181766",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Bernardo Frizoni",
+"tm_jogador": "162899",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Sebastián Merlo",
+"tm_jogador": "305073",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2019-07-28",
+"m": "Viettel FC",
+"v": "Quang Nam FC (- 2025)",
+"gm": 1,
+"gv": 1,
+"tm_id": "3194081",
+"lances": [
+{
+"lado": "home",
+"jogador": "Bruno Cantanhede",
+"tm_jogador": "189880",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Rodrigo Dias",
+"tm_jogador": "555101",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2019-08-02",
+"m": "Song Lam Nghe An FC",
+"v": "Viettel FC",
+"gm": 3,
+"gv": 1,
+"tm_id": "3245017",
+"lances": [
+{
+"lado": "home",
+"jogador": "Quang Tinh Nguyen",
+"tm_jogador": "573688",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Janclesio",
+"tm_jogador": "749841",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Tuan Tai Ho",
+"tm_jogador": "566406",
+"minuto": 45,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Damir Memovic",
+"tm_jogador": "106737",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Bruno Cantanhede",
+"tm_jogador": "189880",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2019-08-03",
+"m": "Hai Phong FC",
+"v": "Sai Gon FC (- 2022)",
+"gm": 1,
+"gv": 2,
+"tm_id": "3245018",
+"lances": [
+{
+"lado": "home",
+"jogador": "Jermie Lynch",
+"tm_jogador": "259400",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Pedro Paulo",
+"tm_jogador": "181766",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Geovane Magno",
+"tm_jogador": "725849",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2019-08-03",
+"m": "Quang Nam FC (- 2025)",
+"v": "Thanh Hoa FC",
+"gm": 3,
+"gv": 0,
+"tm_id": "3245019",
+"lances": [
+{
+"lado": "away",
+"jogador": "Rimario Gordon",
+"tm_jogador": "572228",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Samson Olaleye",
+"tm_jogador": "197164",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Thanh Trung Dinh",
+"tm_jogador": "297102",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Huy Hung Nguyen",
+"tm_jogador": "264004",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2019-08-03",
+"m": "Ha Noi FC",
+"v": "Becamex Binh Duong FC",
+"gm": 2,
+"gv": 1,
+"tm_id": "3245020",
+"lances": [
+{
+"lado": "home",
+"jogador": "Quang Hai Nguyen",
+"tm_jogador": "419387",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Van Quyet Nguyen",
+"tm_jogador": "191146",
+"minuto": 32,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Anh Duc Nguyen",
+"tm_jogador": "201664",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2019-08-04",
+"m": "Duoc Nam Ha Nam Dinh FC",
+"v": "Hoang Anh Gia Lai FC",
+"gm": 2,
+"gv": 2,
+"tm_id": "3245021",
+"lances": [
+{
+"lado": "home",
+"jogador": "Anh Quang Lam",
+"tm_jogador": "573725",
+"minuto": 4,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Minh Vuong Tran",
+"tm_jogador": "560476",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Felipe Martins",
+"tm_jogador": "273982",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Ha Long Nguyen",
+"tm_jogador": "573754",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2019-08-04",
+"m": "Than Quang Ninh FC (- 2021)",
+"v": "SHB Da Nang FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "3245022",
+"lances": [
+{
+"lado": "home",
+"jogador": "Rodion Dyachenko",
+"tm_jogador": "39407",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Sebastián Merlo",
+"tm_jogador": "305073",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2019-08-04",
+"m": "Ho Chi Minh City FC",
+"v": "Sanna Khanh Hoa BVN FC ",
+"gm": 1,
+"gv": 2,
+"tm_id": "3245023",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ismaheel Akinade",
+"tm_jogador": "228339",
+"minuto": 37,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Duy Thanh Le",
+"tm_jogador": "573480",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Suleiman Oladoja",
+"tm_jogador": "377515",
+"minuto": 90,
+"acrescimo": 5,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2019-08-09",
+"m": "Hoang Anh Gia Lai FC",
+"v": "Viettel FC",
+"gm": 2,
+"gv": 3,
+"tm_id": "3245024",
+"lances": [
+{
+"lado": "home",
+"jogador": "Felipe Martins",
+"tm_jogador": "273982",
+"minuto": 2,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Bruno Cantanhede",
+"tm_jogador": "189880",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Trong Dai Nguyen",
+"tm_jogador": "560914",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Trong Hoang Nguyen",
+"tm_jogador": "138134",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Viet Hung Trieu",
+"tm_jogador": "560532",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+2,
+3
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2019-08-10",
+"m": "Quang Nam FC (- 2025)",
+"v": "Ho Chi Minh City FC",
+"gm": 2,
+"gv": 0,
+"tm_id": "3245025",
+"lances": [
+{
+"lado": "home",
+"jogador": "Samson Olaleye",
+"tm_jogador": "197164",
+"minuto": 45,
+"acrescimo": 2,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Duc Loc Le",
+"tm_jogador": "573679",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Samson Olaleye",
+"tm_jogador": "197164",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2019-08-10",
+"m": "Sanna Khanh Hoa BVN FC ",
+"v": "SHB Da Nang FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "3245026",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ti Phong Lam",
+"tm_jogador": "573482",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2019-08-10",
+"m": "Than Quang Ninh FC (- 2021)",
+"v": "Duoc Nam Ha Nam Dinh FC",
+"gm": 0,
+"gv": 0,
+"tm_id": "3245027",
+"lances": []
+},
+{
+"rodada": 20,
+"data": "2019-08-11",
+"m": "Song Lam Nghe An FC",
+"v": "Hai Phong FC",
+"gm": 0,
+"gv": 0,
+"tm_id": "3245028",
+"lances": []
+},
+{
+"rodada": 20,
+"data": "2019-08-11",
+"m": "Sai Gon FC (- 2022)",
+"v": "Becamex Binh Duong FC",
+"gm": 0,
+"gv": 1,
+"tm_id": "3245029",
+"lances": [
+{
+"lado": "away",
+"jogador": "Trong Huy Nguyen",
+"tm_jogador": "426618",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2019-08-11",
+"m": "Ha Noi FC",
+"v": "Thanh Hoa FC",
+"gm": 5,
+"gv": 0,
+"tm_id": "3245030",
+"lances": [
+{
+"lado": "home",
+"jogador": "Pape Omar Faye",
+"tm_jogador": "23600",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Pape Omar Faye",
+"tm_jogador": "23600",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Van Quyet Nguyen",
+"tm_jogador": "191146",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Papa Kébé",
+"tm_jogador": "379399",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Van Quyet Nguyen",
+"tm_jogador": "191146",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+5,
+0
+]
+}
+]
+},
+{
+"rodada": 21,
+"data": "2019-08-16",
+"m": "Becamex Binh Duong FC",
+"v": "Hoang Anh Gia Lai FC",
+"gm": 3,
+"gv": 0,
+"tm_id": "3245031",
+"lances": [
+{
+"lado": "home",
+"jogador": "Tien Linh Nguyen",
+"tm_jogador": "432433",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Sy Giap Ho",
+"tm_jogador": "559976",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Tien Linh Nguyen",
+"tm_jogador": "432433",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 21,
+"data": "2019-08-16",
+"m": "SHB Da Nang FC",
+"v": "Ha Noi FC",
+"gm": 1,
+"gv": 2,
+"tm_id": "3245032",
+"lances": []
+},
+{
+"rodada": 21,
+"data": "2019-08-17",
+"m": "Duoc Nam Ha Nam Dinh FC",
+"v": "Quang Nam FC (- 2025)",
+"gm": 2,
+"gv": 3,
+"tm_id": "3245033",
+"lances": [
+{
+"lado": "away",
+"jogador": "Samson Olaleye",
+"tm_jogador": "197164",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Sy Minh Le",
+"tm_jogador": "573722",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Diogo Pereira",
+"tm_jogador": "149741",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Rodrigo Dias",
+"tm_jogador": "555101",
+"minuto": 90,
+"acrescimo": 5,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Huy Hung Nguyen",
+"tm_jogador": "264004",
+"minuto": 90,
+"acrescimo": 7,
+"tipo": "Goal",
+"placar": [
+2,
+3
+]
+}
+]
+},
+{
+"rodada": 21,
+"data": "2019-08-17",
+"m": "Viettel FC",
+"v": "Sai Gon FC (- 2022)",
+"gm": 0,
+"gv": 1,
+"tm_id": "3245034",
+"lances": [
+{
+"lado": "away",
+"jogador": "Vu Tin Nguyen",
+"tm_jogador": "573543",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 21,
+"data": "2019-08-17",
+"m": "Ho Chi Minh City FC",
+"v": "Than Quang Ninh FC (- 2021)",
+"gm": 3,
+"gv": 1,
+"tm_id": "3245035",
+"lances": [
+{
+"lado": "home",
+"jogador": "Victor Mansaray",
+"tm_jogador": "349133",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Quang Nam Vu",
+"tm_jogador": "573559",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Xuan Hung Nguyen",
+"tm_jogador": "264005",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Victor Mansaray",
+"tm_jogador": "349133",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 21,
+"data": "2019-08-18",
+"m": "Thanh Hoa FC",
+"v": "Hai Phong FC",
+"gm": 0,
+"gv": 3,
+"tm_id": "3245036",
+"lances": [
+{
+"lado": "away",
+"jogador": "Thanh Dong Nguyen",
+"tm_jogador": "573884",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Pham Thanh Long Le",
+"tm_jogador": "573883",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Jermie Lynch",
+"tm_jogador": "259400",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+}
+]
+},
+{
+"rodada": 21,
+"data": "2019-08-18",
+"m": "Sanna Khanh Hoa BVN FC ",
+"v": "Song Lam Nghe An FC",
+"gm": 1,
+"gv": 4,
+"tm_id": "3245037",
+"lances": [
+{
+"lado": "away",
+"jogador": "Tuan Tai Ho",
+"tm_jogador": "566406",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Huu Khoi Nguyen",
+"tm_jogador": "669620",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Joel Vinícius",
+"tm_jogador": "468376",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Michael Olaha",
+"tm_jogador": "426274",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Tuan Tai Ho",
+"tm_jogador": "566406",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+4
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2019-08-23",
+"m": "Quang Nam FC (- 2025)",
+"v": "Sanna Khanh Hoa BVN FC ",
+"gm": 4,
+"gv": 2,
+"tm_id": "3245038",
+"lances": [
+{
+"lado": "home",
+"jogador": "Samson Olaleye",
+"tm_jogador": "197164",
+"minuto": 14,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Rodrigo Dias",
+"tm_jogador": "555101",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Patiyo Tambwe",
+"tm_jogador": "41348",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Patiyo Tambwe",
+"tm_jogador": "41348",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Rodrigo Dias",
+"tm_jogador": "555101",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Thanh Trung Dinh",
+"tm_jogador": "297102",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Goal",
+"placar": [
+4,
+2
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2019-08-24",
+"m": "Hai Phong FC",
+"v": "Viettel FC",
+"gm": 2,
+"gv": 1,
+"tm_id": "3245039",
+"lances": [
+{
+"lado": "home",
+"jogador": "Jermie Lynch",
+"tm_jogador": "259400",
+"minuto": 15,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Viet Phong Nguyen",
+"tm_jogador": "573886",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Joseph Mpande",
+"tm_jogador": "285054",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2019-08-24",
+"m": "Sai Gon FC (- 2022)",
+"v": "Thanh Hoa FC",
+"gm": 2,
+"gv": 0,
+"tm_id": "3245041",
+"lances": [
+{
+"lado": "home",
+"jogador": "Van Ngo Nguyen",
+"tm_jogador": "574274",
+"minuto": 4,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Xuan Toan Ngo",
+"tm_jogador": "261470",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2019-08-24",
+"m": "Than Quang Ninh FC (- 2021)",
+"v": "Becamex Binh Duong FC",
+"gm": 0,
+"gv": 1,
+"tm_id": "3245040",
+"lances": [
+{
+"lado": "away",
+"jogador": "Tran Viet Cuong Nguyen",
+"tm_jogador": "559975",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2019-08-25",
+"m": "Song Lam Nghe An FC",
+"v": "Ho Chi Minh City FC",
+"gm": 1,
+"gv": 2,
+"tm_id": "3245042",
+"lances": [
+{
+"lado": "home",
+"jogador": "Tuan Tai Ho",
+"tm_jogador": "566406",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Victor Mansaray",
+"tm_jogador": "349133",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Ismaheel Akinade",
+"tm_jogador": "228339",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2019-08-25",
+"m": "Hoang Anh Gia Lai FC",
+"v": "SHB Da Nang FC",
+"gm": 2,
+"gv": 1,
+"tm_id": "3245043",
+"lances": [
+{
+"lado": "away",
+"jogador": "Sebastián Merlo",
+"tm_jogador": "305073",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Minh Vuong Tran",
+"tm_jogador": "560476",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Ngoc Quang Chau",
+"tm_jogador": "560478",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2019-09-11",
+"m": "Ha Noi FC",
+"v": "Duoc Nam Ha Nam Dinh FC",
+"gm": 6,
+"gv": 1,
+"tm_id": "3245044",
+"lances": [
+{
+"lado": "home",
+"jogador": "Pape Omar Faye",
+"tm_jogador": "23600",
+"minuto": 7,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Diogo Pereira",
+"tm_jogador": "149741",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Van Quyet Nguyen",
+"tm_jogador": "191146",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Van Quyet Nguyen",
+"tm_jogador": "191146",
+"minuto": 37,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Papa Kébé",
+"tm_jogador": "379399",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Pape Omar Faye",
+"tm_jogador": "23600",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+5,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Thanh Luong Pham",
+"tm_jogador": "138131",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+6,
+1
+]
+}
+]
+},
+{
+"rodada": 23,
+"data": "2019-09-14",
+"m": "Hai Phong FC",
+"v": "Sanna Khanh Hoa BVN FC ",
+"gm": 1,
+"gv": 1,
+"tm_id": "3245045",
+"lances": [
+{
+"lado": "away",
+"jogador": "Van Phong Dao",
+"tm_jogador": "254801",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Joseph Mpande",
+"tm_jogador": "285054",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 23,
+"data": "2019-09-14",
+"m": "Quang Nam FC (- 2025)",
+"v": "SHB Da Nang FC",
+"gm": 1,
+"gv": 4,
+"tm_id": "3245049",
+"lances": [
+{
+"lado": "away",
+"jogador": "Aimé Gassissou",
+"tm_jogador": "701340",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Sebastián Merlo",
+"tm_jogador": "305073",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Gabriel Davis",
+"tm_jogador": "227016",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Bernardo Frizoni",
+"tm_jogador": "162899",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Aimé Gassissou",
+"tm_jogador": "701340",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+4
+]
+}
+]
+},
+{
+"rodada": 23,
+"data": "2019-09-14",
+"m": "Sai Gon FC (- 2022)",
+"v": "Hoang Anh Gia Lai FC",
+"gm": 3,
+"gv": 1,
+"tm_id": "3245047",
+"lances": [
+{
+"lado": "home",
+"jogador": "Pedro Paulo",
+"tm_jogador": "181766",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Phong Hong Duy Nguyen",
+"tm_jogador": "560529",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Geovane Magno",
+"tm_jogador": "725849",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Quoc Long Nguyen",
+"tm_jogador": "308187",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 23,
+"data": "2019-09-15",
+"m": "Duoc Nam Ha Nam Dinh FC",
+"v": "Ho Chi Minh City FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "3245048",
+"lances": [
+{
+"lado": "home",
+"jogador": "Diogo Pereira",
+"tm_jogador": "149741",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Hoang Thien Le",
+"tm_jogador": "573536",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 23,
+"data": "2019-09-15",
+"m": "Becamex Binh Duong FC",
+"v": "Song Lam Nghe An FC",
+"gm": 1,
+"gv": 5,
+"tm_id": "3245050",
+"lances": [
+{
+"lado": "away",
+"jogador": "Joel Vinícius",
+"tm_jogador": "468376",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Xuan Manh Pham",
+"tm_jogador": "560917",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Khac Ngoc Ho",
+"tm_jogador": "570516",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Wander Luiz",
+"tm_jogador": "559679",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Joel Vinícius",
+"tm_jogador": "468376",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+4
+]
+},
+{
+"lado": "away",
+"jogador": "Joel Vinícius",
+"tm_jogador": "468376",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+5
+]
+}
+]
+},
+{
+"rodada": 23,
+"data": "2019-09-15",
+"m": "Thanh Hoa FC",
+"v": "Than Quang Ninh FC (- 2021)",
+"gm": 1,
+"gv": 3,
+"tm_id": "3245046",
+"lances": [
+{
+"lado": "away",
+"jogador": "Hong Quan Mac",
+"tm_jogador": "195880",
+"minuto": 3,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Hai Huy Nguyen",
+"tm_jogador": "573456",
+"minuto": 46,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Trong Hung Nguyen",
+"tm_jogador": "669623",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Yao Kouassi",
+"tm_jogador": "190950",
+"minuto": 90,
+"acrescimo": 6,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+}
+]
+},
+{
+"rodada": 23,
+"data": "2019-09-15",
+"m": "Ha Noi FC",
+"v": "Viettel FC",
+"gm": 5,
+"gv": 2,
+"tm_id": "3245051",
+"lances": [
+{
+"lado": "away",
+"jogador": "Bruno Cantanhede",
+"tm_jogador": "189880",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Bruno Cantanhede",
+"tm_jogador": "189880",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Thanh Chung Nguyen",
+"tm_jogador": "419389",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Trong Hoang Nguyen",
+"tm_jogador": "138134",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Quang Hai Nguyen",
+"tm_jogador": "419387",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Van Quyet Nguyen",
+"tm_jogador": "191146",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+3,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Quang Hai Nguyen",
+"tm_jogador": "419387",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Thanh Chung Nguyen",
+"tm_jogador": "419389",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+5,
+2
+]
+}
+]
+},
+{
+"rodada": 24,
+"data": "2019-09-19",
+"m": "Song Lam Nghe An FC",
+"v": "Ha Noi FC",
+"gm": 0,
+"gv": 1,
+"tm_id": "3245055",
+"lances": [
+{
+"lado": "away",
+"jogador": "Thanh Chung Nguyen",
+"tm_jogador": "419389",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 24,
+"data": "2019-09-20",
+"m": "Hoang Anh Gia Lai FC",
+"v": "Hai Phong FC",
+"gm": 5,
+"gv": 1,
+"tm_id": "3245052",
+"lances": [
+{
+"lado": "home",
+"jogador": "Minh Vuong Tran",
+"tm_jogador": "560476",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Adriano Schmidt",
+"tm_jogador": "249963",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Minh Vuong Tran",
+"tm_jogador": "560476",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Minh Vuong Tran",
+"tm_jogador": "560476",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Van Toan Nguyen",
+"tm_jogador": "474559",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Felipe Martins",
+"tm_jogador": "273982",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+5,
+1
+]
+}
+]
+},
+{
+"rodada": 24,
+"data": "2019-09-20",
+"m": "Than Quang Ninh FC (- 2021)",
+"v": "Quang Nam FC (- 2025)",
+"gm": 1,
+"gv": 1,
+"tm_id": "3245056",
+"lances": [
+{
+"lado": "away",
+"jogador": "Thanh Trung Dinh",
+"tm_jogador": "297102",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Hoa Hung Trinh",
+"tm_jogador": "573455",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 24,
+"data": "2019-09-20",
+"m": "Ho Chi Minh City FC",
+"v": "Sai Gon FC (- 2022)",
+"gm": 4,
+"gv": 1,
+"tm_id": "3245054",
+"lances": [
+{
+"lado": "home",
+"jogador": "Hoang Thien Le",
+"tm_jogador": "573536",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Ba Duong Nguyen",
+"tm_jogador": "669596",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Pedro Paulo",
+"tm_jogador": "181766",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Van Thuan Do",
+"tm_jogador": "573560",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Ismaheel Akinade",
+"tm_jogador": "228339",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Hoang Thien Le",
+"tm_jogador": "573536",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+}
+]
+},
+{
+"rodada": 24,
+"data": "2019-09-20",
+"m": "Viettel FC",
+"v": "Becamex Binh Duong FC",
+"gm": 2,
+"gv": 1,
+"tm_id": "3245057",
+"lances": [
+{
+"lado": "away",
+"jogador": "Tien Linh Nguyen",
+"tm_jogador": "432433",
+"minuto": 17,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Bruno Cantanhede",
+"tm_jogador": "189880",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Tien Dung Bui",
+"tm_jogador": "407524",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 24,
+"data": "2019-09-21",
+"m": "SHB Da Nang FC",
+"v": "Thanh Hoa FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "3245053",
+"lances": [
+{
+"lado": "home",
+"jogador": "Van Long Phan",
+"tm_jogador": "573733",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 24,
+"data": "2019-09-21",
+"m": "Sanna Khanh Hoa BVN FC ",
+"v": "Duoc Nam Ha Nam Dinh FC",
+"gm": 3,
+"gv": 0,
+"tm_id": "3245058",
+"lances": [
+{
+"lado": "home",
+"jogador": "Suleiman Oladoja",
+"tm_jogador": "377515",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Youssouf Touré",
+"tm_jogador": "81565",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Patiyo Tambwe",
+"tm_jogador": "41348",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 25,
+"data": "2019-10-19",
+"m": "Song Lam Nghe An FC",
+"v": "Than Quang Ninh FC (- 2021)",
+"gm": 0,
+"gv": 0,
+"tm_id": "3245059",
+"lances": []
+},
+{
+"rodada": 25,
+"data": "2019-10-19",
+"m": "Thanh Hoa FC",
+"v": "Viettel FC",
+"gm": 1,
+"gv": 3,
+"tm_id": "3245060",
+"lances": [
+{
+"lado": "away",
+"jogador": "Hoang Duc Nguyen",
+"tm_jogador": "508248",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Bruno Cantanhede",
+"tm_jogador": "189880",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "The Duong Nguyen",
+"tm_jogador": "560009",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Bruno Cantanhede",
+"tm_jogador": "189880",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Van Hoi Pham",
+"tm_jogador": "669626",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+}
+]
+},
+{
+"rodada": 25,
+"data": "2019-10-19",
+"m": "Ho Chi Minh City FC",
+"v": "Hoang Anh Gia Lai FC",
+"gm": 1,
+"gv": 2,
+"tm_id": "3245061",
+"lances": [
+{
+"lado": "away",
+"jogador": "Phong Hong Duy Nguyen",
+"tm_jogador": "560529",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Phi Son Tran",
+"tm_jogador": "407525",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Van Thanh Vu",
+"tm_jogador": "474558",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 25,
+"data": "2019-10-19",
+"m": "Duoc Nam Ha Nam Dinh FC",
+"v": "Hai Phong FC",
+"gm": 2,
+"gv": 1,
+"tm_id": "3245062",
+"lances": [
+{
+"lado": "home",
+"jogador": "Emmanuel Tony Agbaji",
+"tm_jogador": "638972",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Huu Phuc Nguyen",
+"tm_jogador": "573878",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Diogo Pereira",
+"tm_jogador": "149741",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 25,
+"data": "2019-10-19",
+"m": "Sanna Khanh Hoa BVN FC ",
+"v": "Sai Gon FC (- 2022)",
+"gm": 0,
+"gv": 0,
+"tm_id": "3245063",
+"lances": []
+},
+{
+"rodada": 25,
+"data": "2019-10-19",
+"m": "SHB Da Nang FC",
+"v": "Becamex Binh Duong FC",
+"gm": 0,
+"gv": 2,
+"tm_id": "3245064",
+"lances": [
+{
+"lado": "away",
+"jogador": "Tien Linh Nguyen",
+"tm_jogador": "432433",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Tien Linh Nguyen",
+"tm_jogador": "432433",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 25,
+"data": "2019-10-19",
+"m": "Ha Noi FC",
+"v": "Quang Nam FC (- 2025)",
+"gm": 2,
+"gv": 2,
+"tm_id": "3245065",
+"lances": [
+{
+"lado": "home",
+"jogador": "Papa Kébé",
+"tm_jogador": "379399",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Papa Kébé",
+"tm_jogador": "379399",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Rodrigo Dias",
+"tm_jogador": "555101",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Thanh Trung Dinh",
+"tm_jogador": "297102",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 26,
+"data": "2019-10-23",
+"m": "Viettel FC",
+"v": "SHB Da Nang FC",
+"gm": 5,
+"gv": 3,
+"tm_id": "3285201",
+"lances": [
+{
+"lado": "away",
+"jogador": "Van Long Phan",
+"tm_jogador": "573733",
+"minuto": 11,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Bruno Cantanhede",
+"tm_jogador": "189880",
+"minuto": 32,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Bernardo Frizoni",
+"tm_jogador": "162899",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Bruno Cantanhede",
+"tm_jogador": "189880",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Bruno Cantanhede",
+"tm_jogador": "189880",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Bruno Cantanhede",
+"tm_jogador": "189880",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+4,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Tien Anh Truong",
+"tm_jogador": "669657",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+5,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Aimé Gassissou",
+"tm_jogador": "701340",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+5,
+3
+]
+}
+]
+},
+{
+"rodada": 26,
+"data": "2019-10-23",
+"m": "Becamex Binh Duong FC",
+"v": "Thanh Hoa FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "3285202",
+"lances": [
+{
+"lado": "away",
+"jogador": "Dinh Tung Hoang",
+"tm_jogador": "191145",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Wander Luiz",
+"tm_jogador": "559679",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 26,
+"data": "2019-10-23",
+"m": "Hai Phong FC",
+"v": "Ho Chi Minh City FC",
+"gm": 1,
+"gv": 2,
+"tm_id": "3285203",
+"lances": [
+{
+"lado": "away",
+"jogador": "Ut Cuong Vo",
+"tm_jogador": "573741",
+"minuto": 1,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Van Loi Trinh",
+"tm_jogador": "560292",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Van Thanh Pham",
+"tm_jogador": "308191",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 26,
+"data": "2019-10-23",
+"m": "Quang Nam FC (- 2025)",
+"v": "Song Lam Nghe An FC",
+"gm": 2,
+"gv": 2,
+"tm_id": "3285204",
+"lances": [
+{
+"lado": "away",
+"jogador": "Phuc Tinh Ho",
+"tm_jogador": "570518",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Hoang Quoc Chi Nguyen",
+"tm_jogador": "573519",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Phuc Tinh Ho",
+"tm_jogador": "570518",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Gabriel Davis",
+"tm_jogador": "227016",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 26,
+"data": "2019-10-23",
+"m": "Sai Gon FC (- 2022)",
+"v": "Duoc Nam Ha Nam Dinh FC",
+"gm": 4,
+"gv": 1,
+"tm_id": "3285205",
+"lances": [
+{
+"lado": "home",
+"jogador": "Quoc Phuong Le",
+"tm_jogador": "560010",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Quoc Phuong Le",
+"tm_jogador": "560010",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Quoc Phuong Le",
+"tm_jogador": "560010",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Diogo Pereira",
+"tm_jogador": "149741",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Tran Vu Bui",
+"tm_jogador": "573538",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+}
+]
+},
+{
+"rodada": 26,
+"data": "2019-10-23",
+"m": "Hoang Anh Gia Lai FC",
+"v": "Sanna Khanh Hoa BVN FC ",
+"gm": 4,
+"gv": 1,
+"tm_id": "3285206",
+"lances": [
+{
+"lado": "home",
+"jogador": "Minh Vuong Tran",
+"tm_jogador": "560476",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Dinh Khuong Tran",
+"tm_jogador": "573476",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Chaher Zarour",
+"tm_jogador": "111495",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Minh Vuong Tran",
+"tm_jogador": "560476",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Van Toan Nguyen",
+"tm_jogador": "474559",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+}
+]
+},
+{
+"rodada": 26,
+"data": "2019-10-23",
+"m": "Than Quang Ninh FC (- 2021)",
+"v": "Ha Noi FC",
+"gm": 4,
+"gv": 2,
+"tm_id": "3285207",
+"lances": [
+{
+"lado": "home",
+"jogador": "Rodion Dyachenko",
+"tm_jogador": "39407",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Van Dai Ngan",
+"tm_jogador": "573548",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Tran Quach Tan Giang",
+"tm_jogador": "573453",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Hong Quan Mac",
+"tm_jogador": "195880",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Hai Huy Nguyen",
+"tm_jogador": "573456",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Pape Omar Faye",
+"tm_jogador": "23600",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Penalty goal",
+"placar": [
+4,
+2
+]
+}
+]
+}
+]
