@@ -5,7 +5,8 @@ revisão (revisao/AUS1/oz.py).
 
 - jogos(tp): a página "<ano>NSLResults.html" (1977 a 1993/94), na ordem dela: [{data, mandante, visitante, gm, gv, pm, pv,
   prorrogacao, secao, rodada, publico, estadio, notas, gols_m, gols_v}]; os nomes como o ozfootball escreve; 1994/95 e
-  1995/96 (JOGOS_RODADAS) das páginas RoundNN.html, no mesmo formato, com nota_data (o 1º dia da rodada de vários dias);
+  1995/96 (JOGOS_RODADAS) das páginas RoundNN.html, no mesmo formato, com nota_data ("data entre ...": a rodada de vários
+  dias sem o dia do jogo, D-228);
 - rodadas(tp): as páginas RoundNN.html e Playoff.html (1996/97 a 2001/02): [{data, mandante, visitante, gm, gv, pagina,
   rodada, publico}];
 - tabela(tp): a página "<ano>NSLTable.html" (ou ALTable.html): [{grupo, pos, nome, j, v, e, d, gp, gc, pts}];
@@ -329,13 +330,20 @@ def _jogos_9495(tp: str) -> list[dict]:
         d1, d2 = date.fromisoformat(dias[0]), date.fromisoformat(dias[1])
         livres = [(d1 + timedelta(n)).isoformat() for n in range((d2 - d1).days + 1)]
         livres = [d for d in livres if not ({(x["mandante"], d), (x["visitante"], d)} & certo)] or [dias[0]]
+        # D-228 (25/12/2026): o jogo fica sem data no pacote (o importar.py tira a data de quem tem "data entre ..."); o
+        # 1º dia livre fica só por dentro, para a ordem e o casamento com a RSSSF
         x["data"] = livres[0]
-        x["nota_data"] = (f"o ozfootball dá a rodada de {dias[0][8:]}/{dias[0][5:7]} a {dias[1][8:]}/{dias[1][5:7]}/"
-                          f"{dias[1][:4]}, sem o dia do jogo; fica o 1º dia" +
-                          ("" if livres[0] == dias[0] else f" em que o clube não tinha outro jogo ({livres[0][8:]}/"
-                                                           f"{livres[0][5:7]}; em {dias[0][8:]}/{dias[0][5:7]} jogou outro "
-                                                           "jogo, com o dia dado)"))
+        x["nota_data"] = (f"data entre {entre(livres[0], dias[1])} (a página dá só o intervalo" +
+                          ("" if livres[0] == dias[0] else f" de {entre(dias[0], dias[1]).replace(' e ', ' a ')}; em {dias[0][8:]}/"
+                                                           f"{dias[0][5:7]} o clube jogou outro jogo, com o dia dado") + ")")
     return out
+
+
+def entre(d1: str, d2: str) -> str:
+    """Dois dias ISO -> o texto da nota "data entre ..." (D-228): "22 e 23/10"; "30/12 e 02/01" se o mês muda."""
+    if d1[5:7] == d2[5:7]:
+        return f"{int(d1[8:])} e {int(d2[8:])}/{d2[5:7]}"
+    return f"{d1[8:]}/{d1[5:7]} e {d2[8:]}/{d2[5:7]}"
 
 
 def _lado_pen(quem: str, mand: str, vis: str, tp: str, rod: int) -> str:

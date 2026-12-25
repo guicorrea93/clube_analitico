@@ -303,9 +303,10 @@ def rodadas_oz(tp: str, jogos: list[dict], r: dict) -> None:
                     j["obs"].append(f"dia do ozfootball (a RSSSF dá a rodada de {faixa})")
                     j["data"] = x["data"]
                     dias += 1
-            else:
-                j["obs"].append(f"a RSSSF dá a rodada de {faixa}, sem o dia do jogo; fica o 1º dia"
-                                + (f" (o ozfootball dá {x['data'][8:]}/{x['data'][5:7]}/{x['data'][:4]}, fora desses dias)" if x else ""))
+            else:   # D-228 (25/12/2026): sem data no pacote; o 1º dia fica só por dentro (ordem e casamentos)
+                j["obs"].append(f"data entre {ozfootball.entre(d1, d2)} (a página dá só o intervalo"
+                                + (f"; o ozfootball dá {x['data'][8:]}/{x['data'][5:7]}/{x['data'][:4]}, fora desses dias" if x else "")
+                                + ")")
                 sem_casar += 1
         elif not j["data"] and x:
             j["data"] = x["data"]
@@ -316,7 +317,8 @@ def rodadas_oz(tp: str, jogos: list[dict], r: dict) -> None:
     if dias:
         r["obs"].append(f"{dias} jogo(s) com o dia do ozfootball dentro da rodada de vários dias da RSSSF")
     if sem_casar:
-        r["obs"].append(f"{sem_casar} jogo(s) da rodada de vários dias da RSSSF ficam no 1º dia (sem o dia no ozfootball)")
+        r["obs"].append(f"{sem_casar} jogo(s) da rodada de vários dias da RSSSF ficam sem data, com o intervalo na "
+                        "observação (sem o dia no ozfootball; D-228)")
     if tp not in MANDO_OZ:
         return
     inv_n = 0
@@ -466,10 +468,10 @@ def edicao(of: dict) -> dict:
                                         + "; ".join(r["obs_oz"]) if r["obs_oz"] else ""))
             for j in liga:
                 j["gols"] = gols_oz(j)
-            n1 = sum(1 for j in liga if any("fica o 1º dia" in o for o in j["obs"]))
+            n1 = sum(1 for j in liga if any(o.startswith("data entre ") for o in j["obs"]))
             if n1:   # 1994/95: a página da rodada só dá os dias da rodada
-                r["obs"].append(f"{n1} jogo(s) da rodada de vários dias do ozfootball ficam no 1º dia (a página não dá o dia "
-                                "do jogo)")
+                r["obs"].append(f"{n1} jogo(s) da rodada de vários dias do ozfootball ficam sem data, com o intervalo na "
+                                "observação (a página não dá o dia do jogo; D-228)")
             if tp in OZ_FINAIS and not extra:
                 for j in oz_final:
                     j["gols"] = gols_oz(j)
@@ -865,7 +867,9 @@ def main() -> None:
             elif esp:
                 obs.append("decidido fora de campo, sem gols (D-15)" + (f"; {j['campo'][0]}-{j['campo'][1]} em campo"
                                                                         if j.get("campo") else ""))
-            pa_l.append({"id": pid, "temporada": tp, "fase": j["fase"], "grupo": j["grupo"], "rodada": j["rodada"], "data": j["data"],
+            # D-228: o jogo da rodada de vários dias fica sem data (o 1º dia só serviu à ordem e aos casamentos)
+            data = "" if any(o.startswith("data entre ") for o in obs) else j["data"]
+            pa_l.append({"id": pid, "temporada": tp, "fase": j["fase"], "grupo": j["grupo"], "rodada": j["rodada"], "data": data,
                          "hora": j.get("hora"), "mandante": j["mandante"], "visitante": j["visitante"], "gols_mandante": j["gm"],
                          "gols_visitante": j["gv"], "penaltis_mandante": j["pm"], "penaltis_visitante": j["pv"],
                          "resultado_especial": esp, "estadio": None, "cidade": "", "publico": j.get("publico"),

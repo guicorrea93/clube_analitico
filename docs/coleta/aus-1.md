@@ -283,7 +283,7 @@ do ogol contra os da RSSSF e os que ficam contra a matriz da Wikipédia.
 - Jogos: ozfootball.
 - 4 pontos por vitória; o empate ia para os pênaltis: 2 pontos para quem vencia e 1 para quem perdia (RSSSF aushist e aus95, Wikipédia en); os empates da tabela são os jogos decididos nos pênaltis.
 - jogos da fase regular do ozfootball (arquivo de John Punshon e Greg Stock; D-124): a tabela refeita deles fecha com a da RSSSF.
-- 129 jogo(s) da rodada de vários dias do ozfootball ficam no 1º dia (a página não dá o dia do jogo).
+- 129 jogo(s) da rodada de vários dias do ozfootball ficam sem data, com o intervalo na observação (a página não dá o dia do jogo; D-228).
 - Parramatta FC, Brunswick Zebras (Melbourne SC) e Heidelberg United foram excluídos da liga depois da temporada (Wikipédia en 1995-96: "Parramatta Eagles, Melbourne SC and Heidelberg United were excluded from the national league").
 - Artilheiro: Mark Viduka (Melbourne Knights), 18.
 
@@ -327,7 +327,7 @@ do ogol contra os da RSSSF e os que ficam contra a matriz da Wikipédia.
 - Jogos: RSSSF.
 - 10 data(s) do ozfootball, que a RSSSF não tem (D-124).
 - 16 jogo(s) com o dia do ozfootball dentro da rodada de vários dias da RSSSF.
-- 3 jogo(s) da rodada de vários dias da RSSSF ficam no 1º dia (sem o dia no ozfootball).
+- 3 jogo(s) da rodada de vários dias da RSSSF ficam sem data, com o intervalo na observação (sem o dia no ozfootball; D-228).
 - os Newcastle Breakers foram desfeitos: a Soccer Australia cassou a licença (Wikipédia en Newcastle Jets); o Newcastle United de 2000/01 é outro clube (D-126 a).
 - melhor campanha da fase regular (Premier): Perth Glory; o campeão é o vencedor da Grand Final.
 
@@ -337,7 +337,7 @@ do ogol contra os da RSSSF e os que ficam contra a matriz da Wikipédia.
 - Jogos: RSSSF.
 - O Carlton desistiu depois da rodada 8; a RSSSF dá todos os jogos do Carlton como 3-0 para o adversário ("all matches vs Carlton awarded 3-0 to opponents") e tira o Carlton da tabela; os jogos ficam como "awd".
 - 93 jogo(s) com o dia do ozfootball dentro da rodada de vários dias da RSSSF.
-- 29 jogo(s) da rodada de vários dias da RSSSF ficam no 1º dia (sem o dia no ozfootball).
+- 29 jogo(s) da rodada de vários dias da RSSSF ficam sem data, com o intervalo na observação (sem o dia no ozfootball; D-228).
 - 7 mando(s) invertido(s) pelo ozfootball (o par tinha o mesmo mandante nos dois turnos).
 - saíram depois da temporada o Canberra Cosmos (excluído; RSSSF aus01) e o Eastern Pride (rebaixado e desfeito; Wikipédia en Falcons 2000 SC); o Carlton desistiu no meio dela.
 - melhor campanha da fase regular (Premier): South Melbourne; o campeão é o vencedor da Grand Final.
