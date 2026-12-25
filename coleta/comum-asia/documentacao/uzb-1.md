@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 7902 (7895 com placar); **gols:** 22618; **gols com autor:** 10030 (44%); **cartões:** 0.
 - **Clubes:** 42; **artilheiros:** 14 edições com artilheiro (15 linhas, com empates).
 - **Classificação final:** 35 edições; **tabelas publicadas guardadas para conferência:** 551 linhas.
-- **No banco:** sim; **último commit do pacote:** 3feee63a.
+- **No banco:** sim; **último commit do pacote:** 03959f53.
 - **Observação da competição:** Oliy Liga (1992-2017) e Super Liga (2018 em diante); desde a independência (o campeonato da república soviética, de 1926 a 1991, não entra)
 
 ## 2. Edições, fontes e regras
@@ -25,7 +25,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 
 **Clubes:** 42, todos do Uzbequistão. Nome atual (ou o último), na grafia da Wikipédia em inglês, sem "FC"/"FK". Identidade pela regra D-29 a, pelos artigos dos clubes e pelas listas da RSSSF (motivos no `coleta/uzb-1/clubes_uzb.py`): trocas de nome (Buxoro = Nurafshon; Andijon = Navro'z; Dinamo Samarqand = Maroqand = Afrosiyob = Samarqand-Dinamo; Dustlik = Politotdel; Khorazm = Dinamo Urganch; Bunyodkor = Quruvchi; OKMK = O.T.M.K. = Olmaliq FK...); o "Paxtakor-79" de 1992 é o MHSK (o time do exército), não o Pakhtakor; o Kokand (Temiryo'lchi, 1992-2011) e o Kokand 1912 (revivido em 2012) são dois clubes (refundação; a nota vai na classificação dos dois). Decididos pelo Guilherme (D-135, 16/12): Kokand e Kokand 1912 separados; o Chirchiq FK (1992-1995) separado do Kimyogar Chirchiq (2000-2001); o Guliston de 2000 no Guliston (com a nota da RSSSF); Kimyogar Olmaliq separado do OKMK.
 
-**Regras:** placar oficial; jogo dado (`awd`) com o placar dado (3-0; "+:-" sem placar também fica 3-0); em 2017 os jogos do Obod depois da desistência ("awarded 0-0 loss") ficam sem placar, com o vencedor na observação; jogo abandonado sem placar dado fica de fora. A liga nunca teve mata-mata (o da página é da copa). Jogos: da RSSSF até 2008, do ogol de 2009 em diante (2011 e 2012 só pelo ogol); o ogol e a RSSSF são casados pelo par e pela data mais perto; onde o ogol discorda da RSSSF ou da matriz da Wikipédia, fica o placar que fecha a tabela da RSSSF; data do ogol x data da RSSSF: vale a que o transfermarkt confirma, e sem ele a da RSSSF quando a do ogol é a do dia seguinte ou põe um clube em dois jogos no dia; os autores e o público da RSSSF entram também nos jogos do ogol (mesmo placar). Em 1996, 1997, 1999, 2000 e 2001 os jogos que a RSSSF não tem vêm da matriz de resultados da Wikipédia ru, sem data (D-136). Rodada com cabeçalho de vários dias na RSSSF (1997 e 1998): o jogo fica com o 1º dia, e a observação diz os dias. Correções com prova em `coleta/uzb-1/explicacoes.py`. Classificação: a tabela final da RSSSF, com o campeão em cima; em 2018, a dos dois grupos da segunda fase. Pontos por vitória tirados da tabela (2 até 1994, 3 de 1995 em diante). Rebaixado: "Relegated" na tabela da RSSSF; "Relegation Playoff" só quando o clube não está na edição seguinte; readmitidos sem a marca, com a nota (D-18 d); licença negada, desistências e exclusões com a nota da RSSSF. Artilheiro: a lista da RSSSF conferida com a Wikipédia ru (D-75) em 1995, 2000, 2004, 2005 e 2024; nas outras, a soma dos gols com autor quando ao menos 95% dos gols têm autor.
+**Regras:** placar oficial; jogo dado (`awd`) com o placar dado (3-0; "+:-" sem placar também fica 3-0); em 2017 os jogos do Obod depois da desistência ("awarded 0-0 loss") ficam sem placar, com o vencedor na observação; jogo abandonado sem placar dado fica de fora. A liga nunca teve mata-mata (o da página é da copa). Jogos: da RSSSF até 2008, do ogol de 2009 em diante (2011 e 2012 só pelo ogol); o ogol e a RSSSF são casados pelo par e pela data mais perto; onde o ogol discorda da RSSSF ou da matriz da Wikipédia, fica o placar que fecha a tabela da RSSSF; data do ogol x data da RSSSF: vale a que o transfermarkt confirma, e sem ele a da RSSSF quando a do ogol é a do dia seguinte ou põe um clube em dois jogos no dia; os autores e o público da RSSSF entram também nos jogos do ogol (mesmo placar). Em 1996, 1997, 1999, 2000 e 2001 os jogos que a RSSSF não tem vêm da matriz de resultados da Wikipédia ru, sem data (D-136). Rodada com cabeçalho de vários dias na RSSSF (1997 e 1998): o jogo fica sem data, com "data entre ..." na observação (D-228, 25/12/2026). Correções com prova em `coleta/uzb-1/explicacoes.py`. Classificação: a tabela final da RSSSF, com o campeão em cima; em 2018, a dos dois grupos da segunda fase. Pontos por vitória tirados da tabela (2 até 1994, 3 de 1995 em diante). Rebaixado: "Relegated" na tabela da RSSSF; "Relegation Playoff" só quando o clube não está na edição seguinte; readmitidos sem a marca, com a nota (D-18 d); licença negada, desistências e exclusões com a nota da RSSSF. Artilheiro: a lista da RSSSF conferida com a Wikipédia ru (D-75) em 1995, 2000, 2004, 2005 e 2024; nas outras, a soma dos gols com autor quando ao menos 95% dos gols têm autor.
 
 ## 3. Conferência
 
@@ -42,7 +42,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 | Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1990s | 8 | 2018 | 93% | 0% | 96% | 0% | 0% | 36% | 41% | 0.0 |
+| 1990s | 8 | 2018 | 83% | 0% | 96% | 0% | 0% | 36% | 41% | 0.0 |
 | 2000s | 10 | 2490 | 92% | 0% | 99% | 0% | 0% | 49% | 67% | 0.0 |
 | 2010s | 10 | 2004 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 7 | 1390 | 100% | 0% | 100% | 0% | 0% | 67% | 67% | 0.0 |
@@ -281,7 +281,7 @@ quando o novo fica com a história dele). Do agente, pelos artigos dos clubes na
 ## 8. O que não deu para coletar
 
 - **Fora do pacote:** o campeonato da república soviética (1926 a 1991; os clubes grandes jogavam o campeonato da URSS), a copa, a supercopa, a 2ª e a 3ª divisão (Pro Liga, Birinchi Liga) e a repescagem contra a 2ª divisão.
-- **Edições sem jogos:** 0 (). **Jogos sem data:** os 90 da matriz da Wikipédia ru (1996 3, 1997 64, 1999 1, 2000 10, 2001 12: os 11 que a RSSSF não tinha e o que ocupa o lugar da linha repetida da rodada 2) e alguns da RSSSF ("[?]" em 1995 e o jogo dado Nurafshon 0-3 Neftchi).
+- **Edições sem jogos:** 0 (). **Jogos sem data:** os 90 da matriz da Wikipédia ru (1996 3, 1997 64, 1999 1, 2000 10, 2001 12: os 11 que a RSSSF não tinha e o que ocupa o lugar da linha repetida da rodada 2), os 215 das rodadas de vários dias da RSSSF (D-228) e alguns da RSSSF ("[?]" em 1995 e o jogo dado Nurafshon 0-3 Neftchi).
 - **Edições sem jogos** (0): nenhuma.
 - **Décadas com menos da metade dos gols com autor:** 1990s, 2010s.
 - **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1990s, 2000s, 2010s, 2020s.
@@ -289,7 +289,7 @@ quando o novo fica com a história dele). Do agente, pelos artigos dos clubes na
 
 ## 9. Pendências e próximos passos
 
-- 90 jogos sem data, da matriz da Wikipédia ru (1996 3, 1997 64, 1999 1, 2000 10, 2001 12; D-136); em 2000 ficam 5 diferenças de 1 gol entre a tabela da RSSSF e os jogos (os dela e os da ru); o ogol só tem jogos de 2008 em diante. Fonte que resolveria: o arquivo da PFL (pfl.uz), o Sport-Express ou o football.uz.
+- 305 jogos sem data: 90 da matriz da Wikipédia ru (1996 3, 1997 64, 1999 1, 2000 10, 2001 12; D-136) e 215 das rodadas de vários dias da RSSSF (1997 80, 1998 135; "data entre ...", D-228); em 2000 ficam 5 diferenças de 1 gol entre a tabela da RSSSF e os jogos (os dela e os da ru); o ogol só tem jogos de 2008 em diante. Fonte que resolveria: o arquivo da PFL (pfl.uz), o Sport-Express ou o football.uz.
 - Sem a hora dos jogos: a do ogol não é a hora local e saiu (UZB1-020, decisão do Guilherme de 24/12); volta com uma fonte da hora local conferida.
 - Sem 3ª fonte: os placares de 3 jogos em que a RSSSF e a ru divergem (UZB1-016), a ordem da RSSSF nos empates sem o regulamento da época (UZB1-017), o Lokomotiv x Bunyodkor de 2017 (três datas) e o artilheiro de 2003 (25 x 26).
 - Autores dos gols só nos jogos da RSSSF que os têm (quase nenhum de 2010 a 2021); sem cartões e estádio. Fonte que resolveria: o site da PFL (pfl.uz) ou o FBref.

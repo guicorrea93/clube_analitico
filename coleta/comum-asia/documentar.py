@@ -121,10 +121,9 @@ PENDENCIAS: dict[str, list[str]] = {
         "(falta um BEC Tero Sasana x Bangkok Bank). Fonte que resolveria: o arquivo da federação (fathailand.org), o Siam "
         "Sport ou o thaileague.co.th.",
         "Tabelas que não fecham ou divergem: 1996/97 (a RSSSF repete na linha do Air Force United os números do Royal "
-        "Thai Army e avisa; ficam os da Wikipédia en e th, 48-35, que também não fecham; THA1-018); 1 gol de diferença "
-        "entre a tabela da RSSSF e a da Wikipédia em 2004/05, 2008, 2011 e 2016.",
-        "Sem 2ª fonte: o mando do Police United x BG de 10/10/2012 (só o Soccerway dá o outro; THA1-007), o motivo do -3 "
-        "do Customs em 2008 (THA1-017) e os artilheiros de 1997, 2010, 2011 e 2025/26 (THA1-021).",
+        "Thai Army e avisa; ficam os da Wikipédia en e th, 48-35, iguais aos da tabela da federação, que também não "
+        "fecha; THA1-018); 1 gol de diferença entre a tabela da RSSSF e a da Wikipédia em 2004/05, 2008, 2011 e 2016.",
+        "Sem 2ª fonte: o artilheiro de 2025/26 (a lista da en ainda não tem; a th dá Bissoli, 23; THA1-021).",
         "Autores dos gols só em poucos jogos da RSSSF; sem cartões, estádio e público. Fonte que resolveria: o site da "
         "liga (thaileague.co.th) ou o FBref.",
     ],
@@ -143,8 +142,9 @@ PENDENCIAS: dict[str, list[str]] = {
     ],
     "aus-1": [
         "Sem os jogos da fase regular de 1984 e 1986, e 1987 só em parte: a tabela refeita com o ozfootball não fecha com "
-        "a da RSSSF, e a D-124 só aceita as que fecham. Em 1994/95 a página só dá os dias da rodada (129 jogos no 1º "
-        "dia). Fonte que resolveria: o arquivo da Football Australia ou os jornais (Trove).",
+        "a da RSSSF, e a D-124 só aceita as que fecham. 161 jogos sem data, com \"data entre ...\" (D-228): 1994/95 129 "
+        "(a página do ozfootball só dá os dias da rodada), 1999/00 3 e 2000/01 29 (rodada de vários dias da RSSSF). "
+        "Fonte que resolveria: o arquivo da Football Australia ou os jornais (Trove).",
         "Sem 3ª fonte: as datas do ogol de 1977 a 1982 que o ozfootball dá diferentes (AUS1-019), o mando de 6 jogos "
         "(AUS1-020) e o Morwell x South Melbourne de 1995/96, que a página dá antes da rodada 1; diferenças de placar com "
         "a matriz da Wikipédia em 1977 e 1983 (listadas em cada edição).",
@@ -153,7 +153,8 @@ PENDENCIAS: dict[str, list[str]] = {
         "site da A-League (keepup.com.au) ou o FBref.",
     ],
     "uzb-1": [
-        "90 jogos sem data, da matriz da Wikipédia ru (1996 3, 1997 64, 1999 1, 2000 10, 2001 12; D-136); em 2000 ficam 5 "
+        "305 jogos sem data: 90 da matriz da Wikipédia ru (1996 3, 1997 64, 1999 1, 2000 10, 2001 12; D-136) e 215 das "
+        "rodadas de vários dias da RSSSF (1997 80, 1998 135; \"data entre ...\", D-228); em 2000 ficam 5 "
         "diferenças de 1 gol entre a tabela da RSSSF e os jogos (os dela e os da ru); o ogol só tem jogos de 2008 em "
         "diante. Fonte que resolveria: o arquivo da PFL (pfl.uz), o Sport-Express ou o football.uz.",
         "Sem a hora dos jogos: a do ogol não é a hora local e saiu (UZB1-020, decisão do Guilherme de 24/12); volta com "

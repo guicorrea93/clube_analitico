@@ -112,7 +112,7 @@ Foto de 25/11/2026, fixa (não muda depois). Depois da fase 1, a fase 2 (copas) 
 Guilherme:** a fase 2 (copas) só começa com ordem dele (pedido de 23/12: "vamos aguardar um pouco antes de seguir").
 Pendências que voltam sozinhas: Sri Lanka 2026 e Iêmen 2025/26 entram quando acabarem (seção 2 e recados).
 
-**24/12/2026: pendências (ordem do Guilherme: "vamos fazer todas as pendencias, mas só começar a fase 2 quando eu mandar").** Feito: os 107 achados abertos da 1ª revisão de 16/12 (`tha-1`, `mas-1`, `aus-1`, `uzb-1`, `chn-1`; seções "Correções da revisão de 16/12" no fim de `docs/coleta/pedidos-asia.md`). Feito também (24/12): a hora do ogol nas 17 ligas que a tinham na hora de Brasília (função comum `ogol.hora_local`, 7b1de6b5; seção "Hora do ogol nas ligas da Ásia" no fim de `docs/coleta/pedidos-asia.md`). Feito também (24/12): as identidades "a confirmar" de 38 ligas (seção "Identidades a confirmar" no fim de `docs/coleta/pedidos-asia.md`; as que ficaram sem fonte estão em `documentar.PENDENCIAS`). Falta: as pendências de fonte de `documentar.PENDENCIAS`, em lotes de 7 ligas. Fora da coleta: a 1ª revisão de `qat-1`, `irq-1`, `jor-1`, `vie-1` e das 33 ligas do multiagente; a carga das 37 ligas que não estão no banco (agente 1).
+**24/12/2026: pendências (ordem do Guilherme: "vamos fazer todas as pendencias, mas só começar a fase 2 quando eu mandar").** Feito: os 107 achados abertos da 1ª revisão de 16/12 (`tha-1`, `mas-1`, `aus-1`, `uzb-1`, `chn-1`; seções "Correções da revisão de 16/12" no fim de `docs/coleta/pedidos-asia.md`). Feito também (24/12): a hora do ogol nas 17 ligas que a tinham na hora de Brasília (função comum `ogol.hora_local`, 7b1de6b5; seção "Hora do ogol nas ligas da Ásia" no fim de `docs/coleta/pedidos-asia.md`). Feito também (24/12): as identidades "a confirmar" de 38 ligas (seção "Identidades a confirmar" no fim de `docs/coleta/pedidos-asia.md`; as que ficaram sem fonte estão em `documentar.PENDENCIAS`). **25/12: ordem nova do Guilherme: só consertos da revisão** (seção 7): os altos da 1ª revisão de 16/12 já estavam feitos; feito em 25/12 a D-228 em `uzb-1` e `aus-1` e o fim dos achados em parte da `tha-1` (THA1-007, 017, 018 e 021; seção "Consertos da revisão — 25/12/2026" no fim de `docs/coleta/pedidos-asia.md`). Parado: as pendências de fonte de `documentar.PENDENCIAS` (o lote 1 está guardado fora do git) e a fase 2, até ordem dele. Fora da coleta: a 1ª revisão de `qat-1`, `irq-1`, `jor-1`, `vie-1` e das 33 ligas do multiagente; a carga das 37 ligas que não estão no banco (agente 1).
 
 | # | Federação | Pontos | Slug | Estado |
 |---|---|---|---|---|
@@ -1588,6 +1588,13 @@ pacotes não mudaram.
 
 ## 7. Decisões do Guilherme já tomadas
 
+- 25/12, ordem do Guilherme: **só consertos da revisão**, nada de fase 2 (copas) até ele avisar; as ligas que ainda não
+  tiveram a 1ª revisão não são mexidas (esperam a revisão). As pendências de fonte (lote 1, `jpn kor ksa irn uae qat
+  tha`, feito pelo multiagente na manhã de 25/12) ficaram fora do git, guardadas no scratchpad do agente
+  (`lote1_guardado/lote1.tgz`, 183 arquivos); só voltam com ordem dele.
+- 25/12, D-228 (regra comum): jogo com intervalo de datas na página fica **sem data**, com "data entre X e Y (a página
+  dá só o intervalo)" na observação. Aplicada em `uzb-1` (215 jogos) e `aus-1` (161); as outras ligas revisadas não
+  têm o caso. Ligas ainda sem a 1ª revisão: aplicar na correção que vier depois dela.
 - 24/12, identidades "a confirmar" (as 21 mudanças propostas pela pesquisa, todas aprovadas; prova na docstring do
   `clubes_<pais>.py`):
   - Quirguistão: Alga Bishkek (1992-2005) ≠ Alga (2010), refundação; o Alga-RIIF de 1993 é o Alga (título de 1993

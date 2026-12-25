@@ -2677,3 +2677,38 @@ Commits: `bhr-1` d32f49e9, `bhu-1` b7d433aa, `bru-1` 84be72e3, `cam-1` c78cbd60,
 - A liga não está no banco: não há recarga.
 
 **Ao agente 1:** nenhuma das 11 ligas com mudança está no banco; entram com as identidades certas na primeira carga. **À revisão:** na 1ª revisão, os pontos de identidade decididos em 24/12 estão na docstring de cada `clubes_<pais>.py`.
+
+## Consertos da revisão — 25/12/2026
+
+Ordem do Guilherme de 25/12: só consertos da revisão, nada de fase 2 (copas); as ligas sem a 1ª revisão não são mexidas. Commits: `03959f53` (uzb-1), `e6a333ca` (aus-1), `d008a76e` (tha-1), no GitHub, push pelo hash.
+
+**Altos que impedem de subir ao site (1ªs revisões de 16/12): todos feitos em 24/12** e conferidos hoje no pacote:
+- **THA1-001** (a6e699ee): Air Force United (1996/97 a 2018, títulos de 1997 e 1999) separado do Uthai Thani (2023/24 em diante).
+- **MAS1-001** (8cf6ba8c): 1995 lida com a linha inteira, Pahang 28 20 5 3 46-23 65 ... Kelantan 23; 3 pontos por vitória.
+- **MAS1-002** (8cf6ba8c): 1990 com 2 pontos por vitória, Selangor 25, Singapore 25, Perak 24, Johor 20 (com nota).
+- **AUS1-001** (d7fa6843): classificação pela D-02 (fase alcançada, depois os pontos da campanha toda; números com a fase final); 2002/03 pelo grupo do título (D-74).
+- **AUS1-002** (d7fa6843): 1994/95 com 4 pontos por vitória e 2 e 1 nos pênaltis (fase regular: Knights 70, Adelaide 69, Sydney United 68).
+- **UZB1-001** (3feee63a): Shurtan Guzar e Sogdiana de 2005 sem a marca de rebaixado ("Remained in Oliy Liga").
+- **CHN1-001** (abc0ee78): pontos de 2026 com as punições da CFA (Beijing Guoan 50, Shanghai Shenhua 40, Qingdao Hainiu 15...).
+
+**D-228 (25/12): jogo com intervalo de datas fica sem data, com "data entre X e Y (a página dá só o intervalo)".**
+- `uzb-1` (03959f53): 215 jogos de 1997 (80) e 1998 (135), das rodadas de vários dias da RSSSF (antes no 1º dia, UZB1-009).
+- `aus-1` (e6a333ca): 161 jogos, 1994/95 129 (rodadas do ozfootball), 1999/00 3 e 2000/01 29 (rodadas de vários dias da RSSSF; antes no 1º dia, AUS1-032). Na rodada 10 de 1994/95, 2 jogos ficam "entre 24 e 27/12", porque em 23/12 o clube jogou outro jogo, com o dia dado.
+- O 1º dia fica só por dentro do código (ordem dos jogos e casamento com as outras fontes): os ids dos jogos não mudam.
+- Nas outras ligas revisadas (`jpn kor ksa irn uae tha mas chn`) não há jogo com o 1º dia de um intervalo.
+
+**Médios e baixos (achados.csv, quem_corrige coleta-asia): os 107 abertos de 16/12 foram tratados em 24/12** (seções "Correções da revisão de 16/12" acima); os de `irn jpn kor ksa uae` são da revisão de 03/12, já reconferidos (10 e 15/12). Hoje, o fim dos achados em parte da `tha-1` (d008a76e), com fontes novas: a federação (FAT, site antigo pelo archive.org, `data/cache/fat-tha-1/`), o feed completo do Soccerway (`data/cache/sw-tha-1/`) e a lista de artilheiros por temporada da Wikipédia th:
+- **THA1-017:** o Customs United de 2008 fica com 20 pontos, sem punição: a en e a th dão 5-5-20 e 20 pontos, os 240 jogos também, e a RSSSF dá 17 sem nota nem motivo. O 16º lugar e o rebaixamento não mudam.
+- **THA1-021:** entram os artilheiros de 1997 (Worrawoot Srimaka, Police Tero, 17: federação tpl1997 e lista da th), 2010 (Kengne Ludovick, Samut Prakan City, 17: lista e infobox da th) e 2011 (Franck Ohandza, Buriram United, 19: lista da th). Fica sem 2ª fonte só 2025/26 (a lista da en ainda não tem).
+- **THA1-018:** a tabela da federação de 1996/97 (tpl1996, fonte da en e da th) dá os números da th e também não fecha (834 marcados e 840 sofridos). Nenhuma fonte fecha a tabela; só a nota mudou.
+- **THA1-007:** o feed completo do Soccerway dá o BG mandante nos dois jogos do par de 2012 (07/04 e 10/10): o erro é dele. O mando do ogol, da en e da th fica; só a nota mudou.
+
+**Não feitos, com o motivo (continuam como em 24/12, com nota):** MAS1-018 (1997 e 1998 sem 2ª fonte para o mando); MAS1-022 em parte (1986, 1988, 1990-1992 e 2011-2012 não fecham com a RSSSF: critério da D-98); AUS1-004 em parte (4 jogos sem data em nenhuma fonte); AUS1-018 em parte (1984, 1986 e 1987: a tabela refeita com o ozfootball não fecha, D-124); UZB1-016 (3 placares RSSSF x ru sem 3ª fonte); UZB1-017 (ordem dos empatados da RSSSF, sem o regulamento da época); THA1-021 2025/26 (só uma fonte).
+
+**Não são erro (a própria revisão escreveu "certo", "não é erro" ou "nada"):** KOR1-003, THA1-005, 010, 014, 019 e 020, MAS1-023 a 027, AUS1-022, 023 e 026 a 028, UZB1-026 a 030, CHN1-020 a 022; e o mando de 07/04/2002 do CHN1-010 (a RSSSF: "Shaanxi banned from staging home matches after round 3").
+
+**Testes de carga:** OK nas três (`uzb-1: 35 edições, 7902 jogos, 1 clubes novos`; `aus-1: 49 edições, 8048 jogos, 1 clubes novos`; `tha-1: 29 edições, 5866 jogos, 3 clubes novos`; os clubes novos são os das correções de 24/12, que o banco ainda não tem). Varredura: os mesmos avisos de antes nas três.
+
+**Ao agente 1:** recarregar `uzb-1`, `aus-1` e `tha-1` (as três estão no banco). Mudaram: as datas de 215 + 161 jogos (agora vazias, D-228), os pontos do Customs de 2008 e 3 artilheiros da Tailândia.
+
+**Ligas novas prontas para a 1ª revisão (nenhuma mudou hoje):** `qat-1`, `irq-1`, `jor-1`, `vie-1` e as 33 do multiagente (`sgp idn cam oma kuw bhr tkm hkg lib ind kgz tjk ban phi tpe syr mya mng bhu prk mdv ple bru lao mac afg nep tls sri yem pak gum nmi`). As pendências de fonte do lote 1 (`jpn kor ksa irn uae qat tha`), feitas pelo multiagente de manhã, ficaram fora do git (ordem nova) e só voltam com ordem do Guilherme.
