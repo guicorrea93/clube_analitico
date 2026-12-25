@@ -8,11 +8,16 @@
   ogol é a do dia seguinte). 1996/97: a fase final dos 4 primeiros (semifinais e final).
 - Classificação: a tabela da RSSSF (a da Wikipédia em 1997), com o campeão e o vice da lista em cima; em 1996/97, os
   semifinalistas em 3º e 4º. Rebaixado: o marcado na RSSSF e os de explicacoes.REBAIXADOS.
-- Artilheiro: o da lista de campeões da Wikipédia en, nas temporadas em que uma 2ª fonte confere (explicacoes.ARTILHEIROS).
+- Artilheiro: o da lista de campeões da Wikipédia en, nas temporadas em que uma 2ª fonte confere (explicacoes.ARTILHEIROS);
+  2025/26, que a en não tem, por duas outras fontes (explicacoes.ARTILHEIROS_SEM_EN).
 - Revisão de 16/12/2026 (docs/revisao/tha-1.md, THA1-001 a THA1-021): correções com prova no explicacoes.py e no
   clubes_tha.py; hora do ogol na hora da Tailândia (fontes.hora_local).
 - Conferência: a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; RSSSF x ogol
   nos placares; os placares que ficam contra a matriz de resultados da Wikipédia (2007 a 2016 e 2025/26).
+- Pendências de fonte (25/12/2026): autores dos gols e público de 2013 em diante pelas páginas de rodada do transfermarkt
+  (tm_rodadas.py; só os jogos com o mesmo placar e com os gols somando o placar), estádio e público de 2019 em diante pelo
+  site oficial da Thai League (site_oficial.py; o público dele vale sobre o do transfermarkt); o jogo que faltava em
+  2001/02 pelo Soccerway (explicacoes.JOGO_NOVO).
 
 Uso: python coleta/tha-1/importar.py [temporada ...]   (ex.: 1996/97 2016)
 """
@@ -29,11 +34,13 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI))
 import fontes as F  # noqa: E402
+import site_oficial  # noqa: E402
+import tm_rodadas  # noqa: E402
 from baixar_wikipedia import temporadas as titulos_wiki  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_tha import CLUBES, cidade_da_epoca, clube  # noqa: E402
-from explicacoes import (ARTILHEIROS, AWD, JOGO_CORRIGE, PUNICOES, REBAIXADOS, SAIDAS, TABELA_CORRIGE,  # noqa: E402
-                         TABELA_RSSSF)
+from explicacoes import (ARTILHEIROS, ARTILHEIROS_SEM_EN, AWD, JOGO_CORRIGE, JOGO_NOVO, PUNICOES, REBAIXADOS,  # noqa: E402
+                         SAIDAS, TABELA_CORRIGE, TABELA_RSSSF, TABELA_WIKI)
 from ler_rsssf import anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -120,6 +127,8 @@ def edicao(of: dict) -> dict:
         r["obs"].append(TEXTO_TEMPORADA[tp])
     if tp in TABELA_RSSSF:
         r["obs"].append(TABELA_RSSSF[tp])
+    if tp in TABELA_WIKI:
+        r["obs"].append(TABELA_WIKI[tp])
     tabs = F.rsssf_tabelas(tp)
     tab = tabs[0] if tabs else []
     if not tab:
@@ -186,6 +195,9 @@ def edicao(of: dict) -> dict:
         liga, r["fonte_jogos"] = list(rj), "RSSSF"
     else:
         liga = []
+    for x in JOGO_NOVO.get(tp, []):   # o jogo que falta na fonte da temporada, de outra fonte (pendências de fonte, 25/12)
+        liga.append(F._novo(x["mandante"], x["visitante"], x["gm"], x["gv"], x["data"], x["fonte"], x["fonte_id"],
+                            obs=[x["motivo"]]))
     for o in F.ogol_sem_placar(tp):   # "DA" (decisão administrativa) com o placar dado conhecido: entra como awd
         d = AWD.get((tp, o["mandante"], o["visitante"]))
         if d and o["resultado"] == "DA" and not any((j["mandante"], j["visitante"]) == (o["mandante"], o["visitante"])
@@ -313,6 +325,7 @@ def edicao(of: dict) -> dict:
             j["gols"], txt = autores(j)
             if txt and not j["gols"]:
                 j["gols_texto"] = txt
+    extras(tp, liga, r)
     # conferência da tabela (com os jogos todos)
     n_liga = sum(1 for j in liga if j["fase"] == "Liga")
     if tab0 and pv and esperados and n_liga >= esperados:
@@ -336,6 +349,101 @@ def edicao(of: dict) -> dict:
     r["fases"] = fases(liga, bool(tab or liga))
     r["formato"] = formato(tp, r)
     return r
+
+
+def saison_tm(tp: str) -> int:
+    """saison_id do transfermarkt: o ano em que a temporada começa ("2013" -> 2012, "2020/21" -> 2020)."""
+    return int(tp[:4]) if "/" in tp else int(tp) - 1
+
+
+def _dias(a: str | None, b: str | None) -> int:
+    return abs((date.fromisoformat(a) - date.fromisoformat(b)).days) if a and b else 999
+
+
+def _por_votos(liga: list[dict], outros: list[dict]) -> dict[str, str]:
+    """Nome da outra fonte -> clube do pacote: cada jogo da outra fonte com o mesmo placar de um jogo do pacote, a até 1 dia,
+    dá um voto a cada par de nomes; vale o mais votado, com 3 votos ou mais."""
+    votos = defaultdict(Counter)
+    for o in outros:
+        for j in liga:
+            if (o["gm"], o["gv"]) == (j["gm"], j["gv"]) and _dias(o["data"], j["data"]) <= 1:
+                votos[o["m"]][j["mandante"]] += 1
+                votos[o["v"]][j["visitante"]] += 1
+    return {k: v.most_common(1)[0][0] for k, v in votos.items() if v.most_common(1)[0][1] >= 3}
+
+
+def _casar_fonte(liga: list[dict], outros: list[dict]) -> dict[int, dict]:
+    """id(jogo do pacote) -> o jogo da outra fonte com o mesmo par de clubes (pelos nomes ligados por votos) e a data mais
+    perto; cada jogo da outra fonte casa uma vez só."""
+    mapa = _por_votos(liga, outros)
+    trad = [dict(o, mandante=mapa[o["m"]], visitante=mapa[o["v"]], original=o) for o in outros
+            if o["m"] in mapa and o["v"] in mapa]
+    return {k: v["original"] for k, v in casar(liga, trad).items()}
+
+
+def extras(tp: str, liga: list[dict], r: dict) -> None:
+    """Pendências de fonte (25/12/2026): autores dos gols e público pelas páginas de rodada do transfermarkt (2013 em
+    diante; tm_rodadas.py) e estádio e público pelo site oficial da Thai League (2019 em diante; site_oficial.py). Só nos
+    jogos com o mesmo placar; os gols só quando somam o placar, lado a lado, e todos têm o nome do jogador."""
+    arq = tm_rodadas.SAIDA / f"rodadas_{saison_tm(tp)}.json"
+    tm = json.loads(arq.read_text(encoding="utf-8")) if int(tp[:4]) >= 2013 and arq.exists() else []
+    if tm:
+        idx = _casar_fonte(liga, tm)
+        ok = dif = com = sem = pub = 0
+        for j in liga:
+            o = idx.get(id(j))
+            if not o:
+                continue
+            if (o["gm"], o["gv"]) != (j["gm"], j["gv"]):
+                dif += 1
+                r["difs"].append(f"{j['data']} {j['mandante']} {j['gm']}-{j['gv']} {j['visitante']} (transfermarkt "
+                                 f"{o['gm']}-{o['gv']})")
+                continue
+            ok += 1
+            if o["publico"]:
+                j["publico"], pub = o["publico"], pub + 1
+            if j["gols"]:
+                continue
+            gs = o["gols"]
+            if (len(gs) == j["gm"] + j["gv"] and sum(1 for g in gs if g[0] == "m") == j["gm"]
+                    and all(g[1] for g in gs)):
+                j["gols"] = [{"clube": j["mandante"] if g[0] == "m" else j["visitante"], "jogador": g[1], "minuto": g[2],
+                              "acrescimo": g[3], "tipo": g[4], "fonte": "transfermarkt"} for g in gs]
+                com += 1
+            else:
+                sem += 1
+                j["obs"].append(f"sem os autores dos gols: a página de rodada do transfermarkt (spielbericht {o['id']}) "
+                                f"dá {len(gs)} gol(s) com autor para o placar {j['gm']}-{j['gv']}")
+        r["conf"]["transfermarkt"] = (ok, dif)
+        r["obs"].append(f"autores dos gols de {com} jogos e público de {pub} pelo transfermarkt (páginas de rodada, saison_id "
+                        f"{saison_tm(tp)})" + (f"; {sem} jogo(s) sem os autores (os gols da página não somam o placar)"
+                                               if sem else ""))
+    site = site_oficial.jogos(tp)
+    if site:
+        idx = _casar_fonte(liga, site)
+        ok = dif = est = pub = pub_dif = hora_ok = hora_n = 0
+        for j in liga:
+            o = idx.get(id(j))
+            if not o:
+                continue
+            if (o["gm"], o["gv"]) != (j["gm"], j["gv"]):
+                dif += 1
+                r["difs"].append(f"{j['data']} {j['mandante']} {j['gm']}-{j['gv']} {j['visitante']} (site oficial "
+                                 f"{o['gm']}-{o['gv']})")
+                continue
+            ok += 1
+            if o["estadio"]:
+                j["estadio"], est = o["estadio"], est + 1
+            if o["publico"]:
+                if j.get("publico") and j["publico"] != o["publico"]:
+                    pub_dif += 1
+                j["publico"], pub = o["publico"], pub + 1
+            if j.get("hora") and o.get("hora"):
+                hora_n += 1
+                hora_ok += j["hora"] == o["hora"][:5]
+        r["conf"]["site oficial"] = (ok, dif)
+        r["obs"].append(f"estádio de {est} jogos e público de {pub} pelo site oficial da Thai League (vale sobre o do "
+                        f"transfermarkt, diferente em {pub_dif}); a hora do pacote é a do site em {hora_ok} de {hora_n}")
 
 
 def autores(j: dict) -> tuple[list[dict], str]:
@@ -396,7 +504,7 @@ def classificacao(tp: str, of: dict, tab: list, liga: list, pv: int | None, r: d
             caiu = True
             notas.append(rebaixados[x["clube"]])
         gp, gc = x["gp"], x["gc"]
-        if x["clube"] in corrige:   # THA1-018: gols (ou pontos, THA1-017) de outra fonte (o tabelas_publicadas fica com os da RSSSF)
+        if x["clube"] in corrige:   # THA1-018: gols (ou pontos) de outra fonte (o tabelas_publicadas fica com os da RSSSF)
             gp, gc = corrige[x["clube"]].get("gp", gp), corrige[x["clube"]].get("gc", gc)
             notas.append(corrige[x["clube"]]["motivo"])
         if (tp, x["clube"]) in SAIDAS:   # THA1-016
@@ -487,7 +595,7 @@ def main() -> None:
             pa_l.append({"id": pid, "temporada": tp, "fase": j["fase"], "grupo": j["grupo"], "rodada": j["rodada"], "data": j["data"],
                          "hora": j.get("hora"), "mandante": j["mandante"], "visitante": j["visitante"], "gols_mandante": j["gm"],
                          "gols_visitante": j["gv"], "penaltis_mandante": j["pm"], "penaltis_visitante": j["pv"],
-                         "resultado_especial": esp, "estadio": None, "cidade": "", "publico": j.get("publico"),
+                         "resultado_especial": esp, "estadio": j.get("estadio"), "cidade": "", "publico": j.get("publico"),
                          "fonte": j["fonte"], "fonte_id": j["fonte_id"], "gols_texto": j.get("gols_texto", ""),
                          "observacao": "; ".join(obs)})
             usados |= {j["mandante"], j["visitante"]}
@@ -502,24 +610,32 @@ def main() -> None:
             pu_l.append(dict(p, temporada=tp))
             usados.add(p["clube"])
             nomes_fonte[p["clube"]]["rsssf" if r["fonte_tabela"] == "RSSSF" else "wikipedia"].add((p["nome_fonte"], ini))
-        if gols_ed and autores_ed >= 0.95 * gols_ed:
-            por = defaultdict(Counter)
-            for j in jogos:
-                for g in j["gols"]:
-                    if g["tipo"] != "contra":
-                        por[g["jogador"]][g["clube"]] += 1
-            if por:
-                topo = max(sum(c.values()) for c in por.values())
-                for p_, c in por.items():
-                    if sum(c.values()) == topo:
-                        ar_l.append({"temporada": tp, "jogador": p_, "clube": c.most_common(1)[0][0], "gols": topo,
-                                     "fonte": f"soma dos gols com autor ({autores_ed} de {gols_ed})"})
-        elif tp in ARTILHEIROS:   # THA1-021 (D-75): o da lista da Wikipédia en, onde uma 2ª fonte confere
-            assert of["artilheiros"], tp
-            for x in of["artilheiros"]:
-                outra = ("transfermarkt" if ARTILHEIROS[tp].startswith("transfermarkt") else
-                         "federação (FAT) e Wikipédia th" if ARTILHEIROS[tp].startswith("federação") else "Wikipédia th")
-                ar_l.append(dict(x, temporada=tp, fonte=f"Wikipédia en (lista de campeões), conferido com: {outra}"))
+        por = defaultdict(Counter)
+        for j in jogos:
+            for g in j["gols"]:
+                if g["tipo"] != "contra":
+                    por[g["jogador"]][g["clube"]] += 1
+        topo = max((sum(c.values()) for c in por.values()), default=0)
+        # THA1-021 (D-75): o da lista da Wikipédia en, onde uma 2ª fonte confere; antes da soma dos gols com autor, que tem
+        # o nome do transfermarkt ("Tardeli", "Hamilton"); a soma, com quase todos os gols, confere os gols do artilheiro
+        if tp in ARTILHEIROS or tp in ARTILHEIROS_SEM_EN:
+            if tp in ARTILHEIROS:
+                assert of["artilheiros"], tp
+                lista_art = of["artilheiros"]
+                fonte_art = "Wikipédia en (lista de campeões), conferido com: " + (
+                    "transfermarkt" if ARTILHEIROS[tp].startswith("transfermarkt") else
+                    "federação (FAT)" if ARTILHEIROS[tp].startswith("federação") else "Wikipédia th")
+            else:
+                lista_art, fonte_art = ARTILHEIROS_SEM_EN[tp][0], "transfermarkt (soma dos gols) e Wikipédia th"
+            for x in lista_art:
+                ar_l.append(dict(x, temporada=tp, fonte=fonte_art))
+            if gols_ed and autores_ed >= 0.95 * gols_ed and topo != lista_art[0]["gols"]:
+                r["difs"].append(f"artilheiro: {lista_art[0]['gols']} gols na lista, {topo} na soma dos gols com autor")
+        elif gols_ed and autores_ed >= 0.95 * gols_ed and por:
+            for p_, c in por.items():
+                if sum(c.values()) == topo:
+                    ar_l.append({"temporada": tp, "jogador": p_, "clube": c.most_common(1)[0][0], "gols": topo,
+                                 "fonte": f"soma dos gols com autor ({autores_ed} de {gols_ed})"})
         n_liga = sum(1 for j in jogos if j["fase"] == "Liga")
         conferida = bool(r["pub"]) and bool(r["esperados"]) and n_liga >= r["esperados"]
         co_l.append({"temporada": tp, "jogos": len(jogos), "jogos_esperados": (r["esperados"] or "") if n_liga else "",

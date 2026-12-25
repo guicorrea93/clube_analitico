@@ -62,11 +62,11 @@
 "temporada": "2001/02",
 "difs": [],
 "obs": [
-"A RSSSF não tem um dos dois BEC Tero Sasana x Bangkok Bank (só o Bangkok Bank 0-0 BEC Tero Sasana): 131 dos 132 jogos."
+"A RSSSF não tem um dos dois BEC Tero Sasana x Bangkok Bank (só o Bangkok Bank 0-0 BEC Tero Sasana); o que falta (Police Tero 1-0 Bangkok Bank, 23/06/2001, rodada 1) entra pelo Soccerway (JOGO_NOVO): 132 jogos"
 ],
 "conf": {},
 "fonte_jogos": "RSSSF",
-"formato": "pontos corridos, 12 clubes (jogos incompletos)"
+"formato": "pontos corridos, 12 clubes"
 },
 {
 "temporada": "2002/03",
@@ -100,6 +100,7 @@
 "tabela RSSSF x Wikipédia, Krung Thai Bank: 18 6-7-5 24-22 x 18 6-7-5 24-24"
 ],
 "obs": [
+"Krung Thai Bank 24-22 na RSSSF e 24-24 na tabela da Wikipédia en: fica o da RSSSF, que os 90 jogos dão e que a tabela oficial da federação também dá (fat.or.th/web/tpl2005.php, arquivo de 26/02/2008: ธ.กรุงไทย 18 6 7 5 24 22 25)",
 "Buriram United x Port (2004-12-03): corrigido: o Soccerway (thai-league-1-2004-2005) dá Port 1-1 Buriram United na mesma data; a RSSSF repete o mandante do outro jogo do par (THA1-006)"
 ],
 "conf": {},
@@ -141,7 +142,9 @@
 "difs": [
 "tabela RSSSF x Wikipédia, Bangkok United: 30 9-8-13 27-36 x 30 9-8-13 28-36"
 ],
-"obs": [],
+"obs": [
+"Bangkok United 27-36 na RSSSF e 28-36 na tabela da Wikipédia en: fica o da RSSSF, que os 240 jogos dão e que a matriz de resultados da própria en também dá (240 placares iguais aos do pacote)"
+],
 "conf": {
 "Wikipédia": [
 240,
@@ -206,6 +209,7 @@
 "tabela RSSSF x Wikipédia, Sriracha: 34 7-11-16 33-43 x 34 7-11-16 32-43"
 ],
 "obs": [
+"Chonburi, Port, Navy e Sriracha com 1 ou 2 gols de diferença entre a tabela da RSSSF e a da Wikipédia en: ficam os da RSSSF, que os 306 jogos dão e que o Soccerway também dá (feed completo da temporada: Chonburi 60-30, Port 33-37, Navy 28-52, Sriracha 33-43); a matriz de resultados da en dá os mesmos números da RSSSF, menos o Chiangrai United x Navy (3-1 na en, 3-0 na RSSSF, no ogol e no Soccerway)",
 "TOT x Sisaket (2011-05-28): corrigido: o ogol dá TOT 2-0 Esan United (o mando trocado nos dois jogos do par); a matriz de resultados da Wikipédia en dá Esan United 2-0 TOT, e o Soccerway dá o returno (10/12) com o TOT mandante; antes, a troca de placar pela matriz punha o 0-0 neste jogo (THA1-008)",
 "Samut Prakan City x Army United (2011-06-04): corrigido: o ogol dá o mando trocado nos dois jogos do par; a matriz de resultados da Wikipédia en (2011 Thai Premier League) dá Army United 3-3 Samut Prakan City, e o Soccerway dá o returno (24/12) com o Samut Prakan City mandante (THA1-008)",
 "Muangthong United x Police United (2011-12-03): corrigido: o ogol dá o mando trocado; o Soccerway (thai-league-1-2011) e a matriz de resultados da Wikipédia en (2011 Thai Premier League) dão Police United 0-2 Muangthong United (THA1-007)",
@@ -249,7 +253,8 @@
 "temporada": "2013",
 "difs": [],
 "obs": [
-"o Esan United (o Sisaket de 2014 em diante) foi excluído no meio da temporada e os resultados dele foram anulados (RSSSF): ficam de fora da tabela e dos jogos"
+"o Esan United (o Sisaket de 2014 em diante) foi excluído no meio da temporada e os resultados dele foram anulados (RSSSF): ficam de fora da tabela e dos jogos",
+"autores dos gols de 272 jogos e público de 272 pelo transfermarkt (páginas de rodada, saison_id 2012)"
 ],
 "conf": {
 "RSSSF": [
@@ -257,6 +262,10 @@
 0
 ],
 "Wikipédia": [
+272,
+0
+],
+"transfermarkt": [
 272,
 0
 ]
@@ -279,6 +288,7 @@
 "Suphanburi x Sisaket (2014-08-31): corrigido: o ogol dá 31/08/2014; a RSSSF (thai2014), o transfermarkt (saison_id 2013) e o Soccerway dão 24/08/2014 (THA1-009)",
 "1 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite)",
 "7 data(s) da RSSSF no lugar das do ogol (jogo adiado que o ogol põe no dia de outro jogo do clube)",
+"autores dos gols de 379 jogos e público de 378 pelo transfermarkt (páginas de rodada, saison_id 2013); 1 jogo(s) sem os autores (os gols da página não somam o placar)",
 "Muangthong United: -9 ponto(s) na tabela (RSSSF; punição de 9 pontos pela briga das torcidas no jogo com o Port (Wikipédia en, 2014 Thai Premier League: \"Muangthong United and Singhtarua a nine-point deduction following a fight between their fans\"))",
 "Port: -9 ponto(s) na tabela (RSSSF; punição de 9 pontos pela briga das torcidas no jogo com o Muangthong United (Wikipédia en, 2014 Thai Premier League: \"Muangthong United and Singhtarua a nine-point deduction following a fight between their fans\"))"
 ],
@@ -290,6 +300,10 @@
 "Wikipédia": [
 378,
 1
+],
+"transfermarkt": [
+380,
+0
 ]
 },
 "fonte_jogos": "ogol",
@@ -301,7 +315,8 @@
 "2015-11-14 Port 3-1 Sisaket (Wikipédia 2-1)"
 ],
 "obs": [
-"6 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite)"
+"6 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite)",
+"autores dos gols de 306 jogos e público de 306 pelo transfermarkt (páginas de rodada, saison_id 2014)"
 ],
 "conf": {
 "RSSSF": [
@@ -311,6 +326,10 @@
 "Wikipédia": [
 305,
 1
+],
+"transfermarkt": [
+306,
+0
 ]
 },
 "fonte_jogos": "ogol",
@@ -322,10 +341,16 @@
 "tabela RSSSF x Wikipédia, Navy: 31 7-10-14 24-40 x 31 7-10-14 25-40"
 ],
 "obs": [
-"temporada interrompida pela morte do rei Bhumibol (13/10/2016): a federação deu como final a tabela daquele dia, com o Muangthong United campeão (RSSSF); os jogos que faltavam não foram jogados"
+"temporada interrompida pela morte do rei Bhumibol (13/10/2016): a federação deu como final a tabela daquele dia, com o Muangthong United campeão (RSSSF); os jogos que faltavam não foram jogados",
+"Navy 24-40 na RSSSF e 25-40 na tabela da Wikipédia en: fica o da RSSSF, que os 277 jogos dão e que o transfermarkt (rodadas da saison_id 2015) e a matriz de resultados da en também dão",
+"autores dos gols de 275 jogos e público de 277 pelo transfermarkt (páginas de rodada, saison_id 2015); 2 jogo(s) sem os autores (os gols da página não somam o placar)"
 ],
 "conf": {
 "Wikipédia": [
+277,
+0
+],
+"transfermarkt": [
 277,
 0
 ]
@@ -336,13 +361,19 @@
 {
 "temporada": "2017",
 "difs": [],
-"obs": [],
+"obs": [
+"autores dos gols de 306 jogos e público de 304 pelo transfermarkt (páginas de rodada, saison_id 2016)"
+],
 "conf": {
 "RSSSF": [
 305,
 0
 ],
 "Wikipédia": [
+306,
+0
+],
+"transfermarkt": [
 306,
 0
 ]
@@ -356,10 +387,15 @@
 "obs": [
 "Navy x Muangthong United (2018-04-08): corrigido: o ogol dá o mando trocado (o par fica com o mesmo mandante nos dois turnos); o transfermarkt (gesamtspielplan THA1, saison_id 2017) dá Muangthong United 4-0 Navy na mesma data (a RSSSF também) (THA1-007)",
 "Chiangrai United x Air Force United (2018-08-08): corrigido: o ogol dá 08/08/2018 (dia das quartas da FA Cup entre os dois); a RSSSF (thai2018), o transfermarkt (saison_id 2017) e o Soccerway dão 04/08/2018 (THA1-009)",
-"1 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite)"
+"1 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite)",
+"autores dos gols de 306 jogos e público de 306 pelo transfermarkt (páginas de rodada, saison_id 2017)"
 ],
 "conf": {
 "RSSSF": [
+306,
+0
+],
+"transfermarkt": [
 306,
 0
 ]
@@ -375,11 +411,21 @@
 "Muangthong United x Chainat Hornbill (2019-04-03): corrigido: o ogol dá o mando trocado (o par fica com o mesmo mandante nos dois turnos); o transfermarkt (gesamtspielplan THA1, saison_id 2018) dá Chainat Hornbill 3-0 Muangthong United na mesma data e o returno (31/07, Muangthong 3-0 Chainat) com o outro mando; a RSSSF repete o mando do ogol (THA1-007)",
 "Nakhon Ratchasima x Port (2019-05-25): corrigido: o ogol dá a rodada 11; a RSSSF (thai2019) e o transfermarkt (saison_id 2018) dão a 12 (THA1-011)",
 "Muangthong United x Sukhothai (2019-05-29): corrigido: o ogol dá a rodada 12; a RSSSF (thai2019) e o transfermarkt (saison_id 2018) dão a 13 (THA1-011)",
-"Sukhothai x Buriram United (2019-06-01): corrigido: o ogol dá a rodada 13; a RSSSF (thai2019) e o transfermarkt (saison_id 2018) dão a 11 (THA1-011)"
+"Sukhothai x Buriram United (2019-06-01): corrigido: o ogol dá a rodada 13; a RSSSF (thai2019) e o transfermarkt (saison_id 2018) dão a 11 (THA1-011)",
+"autores dos gols de 239 jogos e público de 240 pelo transfermarkt (páginas de rodada, saison_id 2018); 1 jogo(s) sem os autores (os gols da página não somam o placar)",
+"estádio de 240 jogos e público de 240 pelo site oficial da Thai League (vale sobre o do transfermarkt, diferente em 1); a hora do pacote é a do site em 235 de 240"
 ],
 "conf": {
 "RSSSF": [
 238,
+0
+],
+"transfermarkt": [
+240,
+0
+],
+"site oficial": [
+240,
 0
 ]
 },
@@ -394,11 +440,21 @@
 "Suphanburi x Sukhothai (2020-02-15): corrigido: o ogol dá o Suphanburi mandante nos dois jogos do par (15/02/2020 e 28/03/2021); a RSSSF (thai2020) dá Sukhothai 1-0 Suphanburi em 15/02/2020",
 "Nakhon Ratchasima x Ratchaburi Mitr Phol (2020-07-05): corrigido: o ogol dá 05/07/2020, no meio da parada da covid (rodada 18); a RSSSF (thai2020), o transfermarkt (saison_id 2020) e o Soccerway dão 10/02/2021 (THA1-009)",
 "2 jogos com a rodada da ida trocada com a da volta no ogol: ficam com a do outro jogo",
-"1 jogo(s) sem placar no ogol entraram pela RSSSF"
+"1 jogo(s) sem placar no ogol entraram pela RSSSF",
+"autores dos gols de 239 jogos e público de 176 pelo transfermarkt (páginas de rodada, saison_id 2020); 1 jogo(s) sem os autores (os gols da página não somam o placar)",
+"estádio de 240 jogos e público de 176 pelo site oficial da Thai League (vale sobre o do transfermarkt, diferente em 5); a hora do pacote é a do site em 238 de 239"
 ],
 "conf": {
 "RSSSF": [
 239,
+0
+],
+"transfermarkt": [
+240,
+0
+],
+"site oficial": [
+240,
 0
 ]
 },
@@ -409,11 +465,21 @@
 "temporada": "2021/22",
 "difs": [],
 "obs": [
-"16 jogos com a rodada da ida trocada com a da volta no ogol: ficam com a do outro jogo"
+"16 jogos com a rodada da ida trocada com a da volta no ogol: ficam com a do outro jogo",
+"autores dos gols de 235 jogos e público de 211 pelo transfermarkt (páginas de rodada, saison_id 2021); 5 jogo(s) sem os autores (os gols da página não somam o placar)",
+"estádio de 240 jogos e público de 212 pelo site oficial da Thai League (vale sobre o do transfermarkt, diferente em 1); a hora do pacote é a do site em 240 de 240"
 ],
 "conf": {
 "RSSSF": [
 239,
+0
+],
+"transfermarkt": [
+240,
+0
+],
+"site oficial": [
+240,
 0
 ]
 },
@@ -423,9 +489,20 @@
 {
 "temporada": "2022/23",
 "difs": [],
-"obs": [],
+"obs": [
+"autores dos gols de 240 jogos e público de 240 pelo transfermarkt (páginas de rodada, saison_id 2022)",
+"estádio de 240 jogos e público de 240 pelo site oficial da Thai League (vale sobre o do transfermarkt, diferente em 1); a hora do pacote é a do site em 240 de 240"
+],
 "conf": {
 "RSSSF": [
+240,
+0
+],
+"transfermarkt": [
+240,
+0
+],
+"site oficial": [
 240,
 0
 ]
@@ -435,14 +512,26 @@
 },
 {
 "temporada": "2023/24",
-"difs": [],
+"difs": [
+"2023-08-11 Nakhon Pathom United 2-2 Port (site oficial 0-0)"
+],
 "obs": [
-"6 jogos com a rodada da ida trocada com a da volta no ogol: ficam com a do outro jogo"
+"6 jogos com a rodada da ida trocada com a da volta no ogol: ficam com a do outro jogo",
+"autores dos gols de 240 jogos e público de 240 pelo transfermarkt (páginas de rodada, saison_id 2023)",
+"estádio de 239 jogos e público de 239 pelo site oficial da Thai League (vale sobre o do transfermarkt, diferente em 2); a hora do pacote é a do site em 237 de 239"
 ],
 "conf": {
 "RSSSF": [
 240,
 0
+],
+"transfermarkt": [
+240,
+0
+],
+"site oficial": [
+239,
+1
 ]
 },
 "fonte_jogos": "ogol",
@@ -452,10 +541,20 @@
 "temporada": "2024/25",
 "difs": [],
 "obs": [
-"2 jogos com a rodada da ida trocada com a da volta no ogol: ficam com a do outro jogo"
+"2 jogos com a rodada da ida trocada com a da volta no ogol: ficam com a do outro jogo",
+"autores dos gols de 240 jogos e público de 240 pelo transfermarkt (páginas de rodada, saison_id 2024)",
+"estádio de 240 jogos e público de 240 pelo site oficial da Thai League (vale sobre o do transfermarkt, diferente em 3); a hora do pacote é a do site em 239 de 240"
 ],
 "conf": {
 "RSSSF": [
+240,
+0
+],
+"transfermarkt": [
+240,
+0
+],
+"site oficial": [
 240,
 0
 ]
@@ -468,7 +567,10 @@
 "difs": [
 "2026-01-25 BG Pathum United 4-0 Uthai Thani (Wikipédia 3-0)"
 ],
-"obs": [],
+"obs": [
+"autores dos gols de 240 jogos e público de 240 pelo transfermarkt (páginas de rodada, saison_id 2025)",
+"estádio de 240 jogos e público de 240 pelo site oficial da Thai League (vale sobre o do transfermarkt, diferente em 2); a hora do pacote é a do site em 240 de 240"
+],
 "conf": {
 "RSSSF": [
 240,
@@ -477,6 +579,14 @@
 "Wikipédia": [
 237,
 1
+],
+"transfermarkt": [
+240,
+0
+],
+"site oficial": [
+240,
+0
 ]
 },
 "fonte_jogos": "ogol",

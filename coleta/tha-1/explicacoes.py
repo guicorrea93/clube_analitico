@@ -17,14 +17,21 @@
 - PUNICOES: motivo dos pontos tirados ou dados na tabela: chave (temporada, clube) -> motivo.
 - ARTILHEIROS: temporadas em que o artilheiro da lista de campeões da Wikipédia en (campeoes.py) confere com uma 2ª
   fonte (regra D-75): chave temporada -> a 2ª fonte.
+- ARTILHEIROS_SEM_EN: temporadas que a lista da en ainda não tem, com duas outras fontes iguais: chave temporada ->
+  (lista de {"jogador", "clube", "gols"}, as fontes).
+- JOGO_NOVO: jogos que a fonte da temporada não tem, de outra fonte, que fecham a tabela da RSSSF: chave temporada ->
+  lista de {"mandante", "visitante", "gm", "gv", "data", "fonte", "fonte_id", "motivo"}.
+- TABELA_WIKI: as diferenças de 1 gol entre a tabela da RSSSF e a da Wikipédia en, explicadas: chave temporada -> texto.
 
 Revisão de 16/12/2026 (docs/revisao/tha-1.md): os ids THA1-0xx estão em cada entrada. As fontes novas que a revisão usou
 (transfermarkt, Soccerway e Wikipédia th) estão no cache dela (data/cache/revisao/THA1/); as provas citam a página.
 
-Fim dos achados em parte (25/12/2026; THA1-007, 017, 018 e 021), fontes novas (cache fora do git): a federação (FAT), site
-antigo pelo archive.org (fat.or.th/web/tpl1996.php a tpl2007.php: a tabela oficial e, em alguns anos, o artilheiro; sem os
-jogos), em data/cache/fat-tha-1/; o feed completo do Soccerway por temporada (página de resultados, "show more"), em
-data/cache/sw-tha-1/; a lista de artilheiros por temporada da Wikipédia th (artigo ไทยลีก, "ผู้ทำประตูสูงสุดของฤดูกาล").
+Pendências de fonte (25/12/2026), fontes novas (cache fora do git):
+- a federação (FAT), site antigo pelo archive.org: fat.or.th/web/tpl1996.php a tpl2007.php (tabela oficial e, em alguns
+  anos, o artilheiro; sem os jogos), em data/cache/fat-tha-1/;
+- o Soccerway pelo feed da página de resultados ("show more"; feed tr_1_186_hOlyBdW0_<seasonId>_<n>_7_en_1 do
+  2020.flashscore.ninja, com o cabeçalho x-fsign da página), com todos os jogos de 2000 em diante, em data/cache/sw-tha-1/;
+- o transfermarkt (páginas de rodada, tm_rodadas.py) e o site oficial da Thai League (site_oficial.py).
 """
 from __future__ import annotations
 
@@ -188,8 +195,35 @@ TABELA_RSSSF = {
                "Sinthana 45-53 e Police 51-39 (a RSSSF e a en, 45-45 e 53-39), que ficam como estão (só uma fonte); a "
                "tabela da federação (fat.or.th/web/tpl1996.php, arquivo de 25/02/2008), a fonte da en e da th, dá os "
                "mesmos números da th e também não fecha (834 marcados e 840 sofridos): nenhuma fonte achada fecha a tabela",
-    "2001/02": "A RSSSF não tem um dos dois BEC Tero Sasana x Bangkok Bank (só o Bangkok Bank 0-0 BEC Tero Sasana): 131 "
-               "dos 132 jogos.",
+    "2001/02": "A RSSSF não tem um dos dois BEC Tero Sasana x Bangkok Bank (só o Bangkok Bank 0-0 BEC Tero Sasana); o que "
+               "falta (Police Tero 1-0 Bangkok Bank, 23/06/2001, rodada 1) entra pelo Soccerway (JOGO_NOVO): 132 jogos",
+}
+
+# Pendências de fonte (25/12/2026): jogos que faltam na fonte da temporada
+JOGO_NOVO = {
+    "2001/02": [{
+        "mandante": "Police Tero", "visitante": "Bangkok Bank", "gm": 1, "gv": 0, "data": "2001-06-23",
+        "fonte": "Soccerway", "fonte_id": "sw:CGlKZGld",
+        "motivo": "jogo que a RSSSF não tem, pelo Soccerway (feed da temporada 2001-2002, id CGlKZGld: \"Round 1\", Police "
+                  "Tero 1-0 Bangkok Bank em 23/06/2001); com ele a tabela calculada fecha com a da RSSSF nos 12 clubes (o "
+                  "Police Tero com 41-11 e o Bangkok Bank com 21-17); o returno (Bangkok Bank 0-0 Police Tero) a RSSSF e o "
+                  "Soccerway dão com o outro mando, e a RSSSF tem a rodada 1 no mesmo dia (Air Force 3-0 RBAC)"}],
+}
+
+# Pendências de fonte (25/12/2026): as diferenças de 1 gol entre a tabela da RSSSF e a da Wikipédia en são erros da tabela
+# da en; a RSSSF fica (a classificação usa a dela)
+TABELA_WIKI = {
+    "2004/05": "Krung Thai Bank 24-22 na RSSSF e 24-24 na tabela da Wikipédia en: fica o da RSSSF, que os 90 jogos dão e que "
+               "a tabela oficial da federação também dá (fat.or.th/web/tpl2005.php, arquivo de 26/02/2008: ธ.กรุงไทย 18 6 7 "
+               "5 24 22 25)",
+    "2008": "Bangkok United 27-36 na RSSSF e 28-36 na tabela da Wikipédia en: fica o da RSSSF, que os 240 jogos dão e que a "
+            "matriz de resultados da própria en também dá (240 placares iguais aos do pacote)",
+    "2011": "Chonburi, Port, Navy e Sriracha com 1 ou 2 gols de diferença entre a tabela da RSSSF e a da Wikipédia en: ficam "
+            "os da RSSSF, que os 306 jogos dão e que o Soccerway também dá (feed completo da temporada: Chonburi 60-30, Port "
+            "33-37, Navy 28-52, Sriracha 33-43); a matriz de resultados da en dá os mesmos números da RSSSF, menos o "
+            "Chiangrai United x Navy (3-1 na en, 3-0 na RSSSF, no ogol e no Soccerway)",
+    "2016": "Navy 24-40 na RSSSF e 25-40 na tabela da Wikipédia en: fica o da RSSSF, que os 277 jogos dão e que o "
+            "transfermarkt (rodadas da saison_id 2015) e a matriz de resultados da en também dão",
 }
 
 # THA1-018: a linha do Air Force é a do Army na RSSSF; a en e a th (módulo da tabela, fonte fat.or.th/web/tpl1996.php
@@ -201,13 +235,13 @@ TABELA_CORRIGE = {
         "Air Force United": {"gp": 48, "gc": 35, "motivo": _T97.format(gp=48, gc=35, r="60-50 (a linha do Army)")},
         "Singha-Thamrongthai": {"gp": 26, "gc": 101, "motivo": _T97.format(gp=26, gc=101, r="26-111")},
     },
-    # THA1-017 (25/12/2026): nenhuma fonte dá punição ao Customs; os 17 pontos da RSSSF não fecham com a campanha dela
-    # (5-5-20 = 20 pontos)
+    # THA1-017, pendência de fonte (25/12/2026): nenhuma fonte dá punição ao Customs; os 17 pontos da RSSSF não fecham com
+    # a campanha dela (5-5-20 = 20 pontos)
     "2008": {
         "Customs United": {"pontos": 20, "motivo": "20 pontos (5-5-20, sem punição), como a Wikipédia en (2008 Thailand "
                            "Premier League, tabela sem ajuste: win 5, draw 5, loss 20) e a th (ไทยแลนด์พรีเมียร์ลีก ฤดูกาล 2551: "
                            "\"30 || 5 || 5 || 20 || 18 || 39 || -21 || 20\"); a RSSSF (thai08) dá 17 sem nota nem motivo, e "
-                           "os 240 jogos dão 5 vitórias e 5 empates; o 16º lugar não muda (THA1-017)"},
+                           "os 240 jogos dão 5 vitórias e 5 empates; o 16º lugar não muda"},
     },
 }
 
@@ -251,9 +285,8 @@ PUNICOES = {
 }
 
 # THA1-021 (regra D-75: artilheiro só onde duas fontes conferem): o artilheiro e os gols da lista de campeões da Wikipédia
-# en (campeoes.py) entram nas temporadas em que a 2ª fonte dá o mesmo jogador com os mesmos gols. 25/12/2026: entram 1997
-# (a federação e a lista da th) e 2010 e 2011 (a lista da th); fica de fora 2025/26 (a en ainda não tem, e a th sozinha é
-# uma fonte só)
+# en (campeoes.py) entram nas temporadas em que a 2ª fonte dá o mesmo jogador com os mesmos gols. Pendências de fonte
+# (25/12/2026): entram 1997 (a federação e a lista da th), 2010 e 2011 (a lista da th) e 2025/26 (ARTILHEIROS_SEM_EN)
 _TH = "Wikipédia th, artigo da temporada, seção \"ผู้ทำประตูสูงสุด\": "
 _THL = "Wikipédia th, artigo ไทยลีก, seção \"ผู้ทำประตูสูงสุดของฤดูกาล\": "
 _TMA = "transfermarkt, torschuetzenliste THA1 saison_id {s} (data/cache/tm-tha-1/artilheiros_{s}.html): {n}, {g} gols"
@@ -288,4 +321,11 @@ ARTILHEIROS = {
     "2022/23": _TMA.format(s=2022, n="Supachai Chaided", g=19),
     "2023/24": _TMA.format(s=2023, n="Supachai Chaided", g=21),
     "2024/25": _TMA.format(s=2024, n="Bissoli", g=25),
+}
+# a lista da en (data/coleta/tha-1/wikipedia/en_campeoes.txt) ainda não tem o artilheiro de 2025/26 (temporada acabada em
+# maio de 2026): entra o que duas outras fontes dão iguais
+ARTILHEIROS_SEM_EN = {
+    "2025/26": ([{"jogador": "Guilherme Bissoli", "clube": "Buriram United", "gols": 23}],
+                "transfermarkt (soma dos gols das 30 rodadas, tm_rodadas.py: Bissoli, 23) e Wikipédia th (ไทยลีก ฤดูกาล "
+                "2568–69, seção \"ผู้ทำประตูสูงสุด\": กีแยร์เม บิสโซลี, บุรีรัมย์ ยูไนเต็ด, 23)"),
 }
