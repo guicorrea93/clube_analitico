@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Jogos:** 2473 (2468 com placar); **gols:** 9963; **gols com autor:** 188 (2%); **cartões:** 0.
 - **Clubes:** 63; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 76 edições; **tabelas publicadas guardadas para conferência:** 296 linhas.
-- **No banco:** sim; **último commit do pacote:** f67448171.
+- **No banco:** sim; **último commit do pacote:** fe0dc4e07.
 - **Observação da competição:** 1ª divisão da Nova Caledônia de 1950 a 2026, uma edição por título, como na lista de campeões da RSSSF: campeonato territorial entre os campeões regionais (até 2001), liga da Grande Terre e playoff nacional com o campeão das ilhas (2002-2011) e Super Ligue (2012 em diante). Sem campeão em 1955 e 2024 (fora). Até 1996 quase só o campeão; jogos desde 1999 (e a final em parte dos anos antes). Pontuação de 4 pontos por vitória, 2 por empate e 1 por derrota; a classificação traz os pontos oficiais.
 
 ## 2. Edições, fontes e regras
@@ -56,8 +56,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 10 | 1 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 10 | 3 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 10 | 6 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 10 | 17 | 59% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 11 | 740 | 99% | 0% | 94% | 0% | 0% | 0% | 5% | 0.0 |
+| 1990s | 10 | 17 | 41% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 11 | 740 | 95% | 0% | 94% | 0% | 0% | 0% | 5% | 0.0 |
 | 2010s | 10 | 1142 | 100% | 0% | 100% | 0% | 0% | 0% | 1% | 0.0 |
 | 2020s | 6 | 564 | 100% | 0% | 98% | 0% | 0% | 0% | 0% | 0.0 |
 

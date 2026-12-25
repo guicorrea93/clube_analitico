@@ -552,12 +552,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-19-0044,2018/19,Fase única,,11,2019-03-09,,Amicale,Ifira Black Bird,6,1,,,,,Port Vila,,RSSSF,rsssf:vanuatu2019:149,,
 2018-19-0045,2018/19,Fase única,,12,2019-03-16,,Amicale,Tupuji Imere,6,1,,,,,Port Vila,,RSSSF,rsssf:vanuatu2019:153,,
 2018-19-0046,2018/19,Fase única,,12,2019-03-16,,Erakor Golden Star,Tafea,2,1,,,,,Port Vila,,RSSSF,rsssf:vanuatu2019:154,,
-2018-19-0047,2018/19,Fase única,,12,2019-03-23,,Ifira Black Bird,ABM Galaxy,0,0,,,,,Port Vila,,RSSSF,rsssf:vanuatu2019:156,,
+2018-19-0047,2018/19,Fase única,,12,2019-03-16,,Ifira Black Bird,ABM Galaxy,0,0,,,,,Port Vila,,RSSSF,rsssf:vanuatu2019:156,,"corrigido: data do ogol (jogo 6893645, rodada 12); a RSSSF põe o jogo em 23/03, o dia em que o Ifira jogou com o Tupuji Imere (rodada 13, ogol 6893650)"
 2018-19-0048,2018/19,Fase única,,12,2019-04-06,,Shepherds United,Yatel,3,2,,,,,Port Vila,,RSSSF,rsssf:vanuatu2019:158,,
 2018-19-0049,2018/19,Fase única,,13,2019-02-02,,Yatel,ABM Galaxy,0,6,,,,,Port Vila,,RSSSF,rsssf:vanuatu2019:162,,
 2018-19-0050,2018/19,Fase única,,13,2019-03-23,,Tafea,Shepherds United,1,0,,,,,Port Vila,,RSSSF,rsssf:vanuatu2019:164,,
 2018-19-0051,2018/19,Fase única,,13,2019-03-23,,Amicale,Erakor Golden Star,1,1,,,,,Port Vila,,RSSSF,rsssf:vanuatu2019:165,,
-2018-19-0052,2018/19,Fase única,,13,2019-03-30,,Tupuji Imere,Ifira Black Bird,4,1,,,,,Port Vila,,RSSSF,rsssf:vanuatu2019:167,,
+2018-19-0052,2018/19,Fase única,,13,2019-03-23,,Tupuji Imere,Ifira Black Bird,4,1,,,,,Port Vila,,RSSSF,rsssf:vanuatu2019:167,,"corrigido: data do ogol (jogo 6893650, rodada 13); a RSSSF põe o jogo em 30/03, o dia da rodada 14, em que o Tupuji Imere jogou com o ABM Galaxy"
 2018-19-0053,2018/19,Fase única,,14,2019-03-30,,Tupuji Imere,ABM Galaxy,0,1,,,,,Port Vila,,RSSSF,rsssf:vanuatu2019:171,,"corrigido: placar e data do ogol (jogo 6893651, rodada 14); a RSSSF dá só quem venceu, em ""[Feb 9?]"", e a tabela dela conta o jogo sem os gols"
 2018-19-0054,2018/19,Fase única,,14,2019-03-06,,Shepherds United,Ifira Black Bird,1,1,,,,,Port Vila,,RSSSF,rsssf:vanuatu2019:173,,
 2018-19-0055,2018/19,Fase única,,14,2019-03-30,,Yatel,Erakor Golden Star,3,0,,,awd,,Port Vila,,RSSSF,rsssf:vanuatu2019:175,,"jogo não disputado: placar dado pela federação; RSSSF: ""awarded 3-0, Erakor forfeited"""

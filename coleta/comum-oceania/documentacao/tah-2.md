@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Jogos:** 1995 (1944 com placar); **gols:** 8715; **gols com autor:** 169 (2%); **cartões:** 0.
 - **Clubes:** 48; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 28 edições; **tabelas publicadas guardadas para conferência:** 403 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 66d93b53.
+- **No banco:** sim; **último commit do pacote:** c930d3c16.
 - **Observação da competição:** 2ª divisão da ilha de Tahiti (Polinésia Francesa), abaixo da 1ª divisão, de 1965 a 2025/26, com muitos nomes: Première Division, Division 1, Division d'Excellence, Division 2, Ligue Vini e Ligue 2. Até 2004/05 quase só o campeão; jogos de 2005/06 a 2014/15 (RSSSF) e de 2017/18 a 2025/26 (FTF). Entram os playoffs mistos e as barragens com a 1ª divisão; o campeão é o 1º da 2ª divisão, mesmo quando é um time B sem direito ao acesso. Em 2026/27 a liga acabou: os clubes foram para a 1ª.
 
 ## 2. Edições, fontes e regras
@@ -72,7 +72,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 2 | 11 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 1 | 0 | — | — | — | — | — | — | — | — |
 | 1990s | 1 | 0 | — | — | — | — | — | — | — | — |
-| 2000s | 9 | 743 | 89% | 0% | 100% | 0% | 0% | 0% | 6% | 0.0 |
+| 2000s | 9 | 743 | 88% | 0% | 100% | 0% | 0% | 0% | 6% | 0.0 |
 | 2010s | 9 | 674 | 99% | 0% | 99% | 68% | 0% | 0% | 0% | 0.0 |
 | 2020s | 6 | 563 | 100% | 0% | 99% | 100% | 0% | 0% | 0% | 0.0 |
 
@@ -399,11 +399,6 @@ Uso: clube(nome, ano) -> nome de exibição (ou None). ano = ano de início da t
 - 2ª divisão de Tahiti, 1965-2025/26 (31 edições), com os playoffs mistos e as barragens como fase final; o campeão é o 1º mesmo sendo time B sem acesso.
 - 2003/04, 2004/05 e 2011/12 sem campeão (D-31); em 2021/22 e 2022/23 a RSSSF anula um jogo que a FTF conta (vale a FTF).
 - A fase 2 de 2013/14 só tem a tabela parcial, e a Super Ligue Vini de 2012/13 parou antes do fim; faltam os autores dos gols da FTF.
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/tah-2.md`):
-
-- TAH2-001 (alta) B acesso — 1970-2024/25 (17 casos): Todos estão na tah-1 da temporada seguinte (revisao/TAH2/acesso_sem_marca.txt), e a observação de cada edição diz que subiram. Wikipédia fr (temporadas da Ligue 1, 'Promu de Division 2'): Aorai 2015/16, Arue e Olympic Ma
-- TAH2-002 (media) E identidade (tah-1, tah-copa) — 2020/21-2025/26: RSSSF tahiti2021: '[*] AS Taravao AC were renamed AS Pueu'. Wikipédia en 2020-21 Tahiti Ligue 1: 'Taravao AC changed name to AS Pueu'. Wikipédia fr 2020-2021: 'AS Taravao AC est renommé AS Pueu'. A regra da tah-2 está ce
 
 ## 10. Arquivos e comandos
 

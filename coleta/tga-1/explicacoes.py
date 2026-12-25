@@ -31,7 +31,8 @@ CORRIGE: dict[tuple, tuple[dict, str] | None] = {
                          "nota": "o minuto do pênalti do Marist é aproximado na RSSSF (\"~65\")"},
                         "o \"~\" do minuto aproximado entrava no nome do autor"),
     ("tonga2013", 33): ({"nota": "outra fonte dá 2-1 (RSSSF)"}, "nota da página traduzida"),
-    ("tonga2014", 22): ({"nota": "a RSSSF estranha o adversário (talvez seja o Ahi 'o Ulakai, que é o próprio 'Ahau)"},
+    ("tonga2014", 22): ({"nota": "a RSSSF estranha o adversário (talvez seja o Ahi 'o Ulakai, que é o próprio 'Ahau); data entre 26 "
+                                 "e 27/10 (a página dá só o intervalo)"},
                         "nota da página traduzida"),
     ("tonga2021", 174): ({"nota": "outra fonte dá 9-0 (RSSSF)"}, "nota da página traduzida"),
     ("tonga03", 47): None,   # "Hala Pili 1-0 Vaikasila [?]": nenhum dos dois está na tabela (jogo de outra divisão)

@@ -89,11 +89,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-0088,2002,Promotion d'Honneur,PH Sud,11,2002-05-10,,Gaïtcha FC,JS Ouvéa,2,4,,,,,,,RSSSF,rsssf:newcal02:606,,
 2002-0089,2002,Promotion d'Honneur,PH Sud,11,2002-05-10,,Entente du Sud,USC Nouméa,1,8,,,,,,,RSSSF,rsssf:newcal02:607,,
 2002-0090,2002,Promotion d'Honneur,PH Sud,11,2002-06-05,,CA Saint-Louis,Olympique Nouméa,1,4,,,,,,,RSSSF,rsssf:newcal02:609,,data aproximada (RSSSF)
-2002-0091,2002,Promotion d'Honneur,PH Sud,12,2002-05-24,,USC Nouméa,CA Saint-Louis,2,0,,,,,,,RSSSF,rsssf:newcal02:614,,
-2002-0092,2002,Promotion d'Honneur,PH Sud,12,2002-05-24,,Entente du Sud,Gaïtcha FC,1,5,,,,,,,RSSSF,rsssf:newcal02:615,,
-2002-0093,2002,Promotion d'Honneur,PH Sud,12,2002-05-24,,Olympique Nouméa,AC Thio,,,,,wo,,,,RSSSF,rsssf:newcal02:616,,W.O.: vitória do Olympique Nouméa sem placar
-2002-0094,2002,Promotion d'Honneur,PH Sud,12,2002-05-24,,AS Lössi,CMO La Foa,6,1,,,,,,,RSSSF,rsssf:newcal02:617,,
-2002-0095,2002,Promotion d'Honneur,PH Sud,12,2002-05-24,,JS Ouvéa,AS Païta,2,0,,,,,,,RSSSF,rsssf:newcal02:618,,
+2002-0091,2002,Promotion d'Honneur,PH Sud,12,,,USC Nouméa,CA Saint-Louis,2,0,,,,,,,RSSSF,rsssf:newcal02:614,,data entre 24 e 25/05 (a página dá só o intervalo)
+2002-0092,2002,Promotion d'Honneur,PH Sud,12,,,Entente du Sud,Gaïtcha FC,1,5,,,,,,,RSSSF,rsssf:newcal02:615,,data entre 24 e 25/05 (a página dá só o intervalo)
+2002-0093,2002,Promotion d'Honneur,PH Sud,12,,,Olympique Nouméa,AC Thio,,,,,wo,,,,RSSSF,rsssf:newcal02:616,,W.O.: vitória do Olympique Nouméa sem placar; data entre 24 e 25/05 (a página dá só o intervalo)
+2002-0094,2002,Promotion d'Honneur,PH Sud,12,,,AS Lössi,CMO La Foa,6,1,,,,,,,RSSSF,rsssf:newcal02:617,,data entre 24 e 25/05 (a página dá só o intervalo)
+2002-0095,2002,Promotion d'Honneur,PH Sud,12,,,JS Ouvéa,AS Païta,2,0,,,,,,,RSSSF,rsssf:newcal02:618,,data entre 24 e 25/05 (a página dá só o intervalo)
 2002-0096,2002,Promotion d'Honneur,PH Sud,13,2002-06-01,,AC Thio,USC Nouméa,1,5,,,,,,,RSSSF,rsssf:newcal02:624,,
 2002-0097,2002,Promotion d'Honneur,PH Sud,13,2002-06-01,,CMO La Foa,JS Ouvéa,2,2,,,,,,,RSSSF,rsssf:newcal02:626,,
 2002-0098,2002,Promotion d'Honneur,PH Sud,13,2002-06-05,,Gaïtcha FC,AS Lössi,2,2,,,,,,,RSSSF,rsssf:newcal02:628,,
@@ -377,12 +377,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-05-0086,2004/05,Promotion d'Honneur,PH Sud,18,2005-02-26,,AS Lössi,Thio Sport,,,,,abd,,,,RSSSF,rsssf:newcal05:534,,abandonado; não vale na tabela; RSSSF: [abandoned at 1-2 in 74']
 2004-05-0087,2004/05,Promotion d'Honneur,PH Sud,18,2005-02-26,,Olympique Nouméa,JS Maré,3,4,,,,,,,RSSSF,rsssf:newcal05:535,,
 2004-05-0088,2004/05,Promotion d'Honneur,PH Sud,18,2005-02-26,,UF Païta,CS Traput,2,3,,,,,,,RSSSF,rsssf:newcal05:536,,
-2004-05-0089,2004/05,Promotion d'Honneur,PH Nord,1,2004-09-11,,SC Ponérihouen,JS Tiéta,0,3,,,awd,,,,RSSSF,rsssf:newcal05:556,,W.O. / decisão fora de campo: placar dado 0-3; RSSSF: [awarded 0-3]
-2004-05-0090,2004/05,Promotion d'Honneur,PH Nord,1,2004-09-11,,Voh Sport,AS Mahamaté,3,0,,,awd,,,,RSSSF,rsssf:newcal05:557,,"W.O. / decisão fora de campo: placar dado 3-0; RSSSF: [awarded 3-0, forfait Mahamaté]"
-2004-05-0091,2004/05,Promotion d'Honneur,PH Nord,1,2004-09-11,,Stade Koniambo,JS Amoa,6,2,,,,,,,RSSSF,rsssf:newcal05:558,,
-2004-05-0092,2004/05,Promotion d'Honneur,PH Nord,2,2004-09-18,,AS Mahamaté,SC Ponérihouen,1,6,,,,,,,RSSSF,rsssf:newcal05:562,,
-2004-05-0093,2004/05,Promotion d'Honneur,PH Nord,2,2004-09-18,,JS Tiéta,Stade Koniambo,3,1,,,,,,,RSSSF,rsssf:newcal05:563,,
-2004-05-0094,2004/05,Promotion d'Honneur,PH Nord,2,2004-09-18,,Hienghène Sport,Voh Sport,2,2,,,,,,,RSSSF,rsssf:newcal05:564,,
+2004-05-0089,2004/05,Promotion d'Honneur,PH Nord,1,,,SC Ponérihouen,JS Tiéta,0,3,,,awd,,,,RSSSF,rsssf:newcal05:556,,W.O. / decisão fora de campo: placar dado 0-3; RSSSF: [awarded 0-3]; data entre 11 e 12/09 (a página dá só o intervalo)
+2004-05-0090,2004/05,Promotion d'Honneur,PH Nord,1,,,Voh Sport,AS Mahamaté,3,0,,,awd,,,,RSSSF,rsssf:newcal05:557,,"W.O. / decisão fora de campo: placar dado 3-0; RSSSF: [awarded 3-0, forfait Mahamaté]; data entre 11 e 12/09 (a página dá só o intervalo)"
+2004-05-0091,2004/05,Promotion d'Honneur,PH Nord,1,,,Stade Koniambo,JS Amoa,6,2,,,,,,,RSSSF,rsssf:newcal05:558,,data entre 11 e 12/09 (a página dá só o intervalo)
+2004-05-0092,2004/05,Promotion d'Honneur,PH Nord,2,,,AS Mahamaté,SC Ponérihouen,1,6,,,,,,,RSSSF,rsssf:newcal05:562,,data entre 18 e 19/09 (a página dá só o intervalo)
+2004-05-0093,2004/05,Promotion d'Honneur,PH Nord,2,,,JS Tiéta,Stade Koniambo,3,1,,,,,,,RSSSF,rsssf:newcal05:563,,data entre 18 e 19/09 (a página dá só o intervalo)
+2004-05-0094,2004/05,Promotion d'Honneur,PH Nord,2,,,Hienghène Sport,Voh Sport,2,2,,,,,,,RSSSF,rsssf:newcal05:564,,data entre 18 e 19/09 (a página dá só o intervalo)
 2004-05-0095,2004/05,Promotion d'Honneur,PH Nord,3,2004-09-25,,SC Ponérihouen,Stade Koniambo,6,7,,,,,,,RSSSF,rsssf:newcal05:569,,
 2004-05-0096,2004/05,Promotion d'Honneur,PH Nord,3,2004-09-25,,AS Mahamaté,Hienghène Sport,2,6,,,,,,,RSSSF,rsssf:newcal05:570,,
 2004-05-0097,2004/05,Promotion d'Honneur,PH Nord,3,2004-09-26,,Voh Sport,JS Amoa,7,4,,,,,,,RSSSF,rsssf:newcal05:572,,
@@ -468,10 +468,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-06-0048,2005/06,Promotion d'Honneur,PH Sud,10,2006-03-04,,JS Ny,Olympique Nouméa,10,3,,,,,,,RSSSF,rsssf:newcal06:580,,
 2005-06-0049,2005/06,Promotion d'Honneur,PH Sud,10,2006-03-04,,AS Wetr,ASC Boulouparis,3,4,,,,,,,RSSSF,rsssf:newcal06:581,,
 2005-06-0050,2005/06,Promotion d'Honneur,PH Sud,10,2006-03-04,,AS Kunié,AS Auteuil,,,,,n/p,,,,RSSSF,rsssf:newcal06:582,,anulado (placar em campo 3-2); não vale na tabela; RSSSF: [annulled]
-2005-06-0051,2005/06,Promotion d'Honneur,PH Sud,11,2006-03-18,,Olympique Nouméa,AS Wetr,3,5,,,,,,,RSSSF,rsssf:newcal06:585,,
-2005-06-0052,2005/06,Promotion d'Honneur,PH Sud,11,2006-03-18,,AS Auteuil,Gaïtcha FC,,,,,n/p,,,,RSSSF,rsssf:newcal06:586,,"anulado; não vale na tabela; RSSSF: [awarded 0-3, forfait Auteuil; later annulled]"
-2005-06-0053,2005/06,Promotion d'Honneur,PH Sud,11,2006-03-18,,ASC Boulouparis,CA Saint-Louis,2,1,,,,,,,RSSSF,rsssf:newcal06:587,,
-2005-06-0054,2005/06,Promotion d'Honneur,PH Sud,11,2006-03-18,,AS Lössi,JS Ny,8,1,,,,,,,RSSSF,rsssf:newcal06:589,,
+2005-06-0051,2005/06,Promotion d'Honneur,PH Sud,11,,,Olympique Nouméa,AS Wetr,3,5,,,,,,,RSSSF,rsssf:newcal06:585,,data entre 18 e 19/03 (a página dá só o intervalo)
+2005-06-0052,2005/06,Promotion d'Honneur,PH Sud,11,,,AS Auteuil,Gaïtcha FC,,,,,n/p,,,,RSSSF,rsssf:newcal06:586,,"anulado; não vale na tabela; RSSSF: [awarded 0-3, forfait Auteuil; later annulled]; data entre 18 e 19/03 (a página dá só o intervalo)"
+2005-06-0053,2005/06,Promotion d'Honneur,PH Sud,11,,,ASC Boulouparis,CA Saint-Louis,2,1,,,,,,,RSSSF,rsssf:newcal06:587,,data entre 18 e 19/03 (a página dá só o intervalo)
+2005-06-0054,2005/06,Promotion d'Honneur,PH Sud,11,,,AS Lössi,JS Ny,8,1,,,,,,,RSSSF,rsssf:newcal06:589,,data entre 18 e 19/03 (a página dá só o intervalo)
 2005-06-0055,2005/06,Promotion d'Honneur,PH Sud,12,2006-03-25,,AS Kunié,ASC Boulouparis,1,1,,,,,,,RSSSF,rsssf:newcal06:593,,
 2005-06-0056,2005/06,Promotion d'Honneur,PH Sud,12,2006-04-01,,AS Wetr,AS Auteuil,,,,,n/p,,,,RSSSF,rsssf:newcal06:595,,anulado (placar em campo 7-3); não vale na tabela; RSSSF: [annulled]
 2005-06-0057,2005/06,Promotion d'Honneur,PH Sud,12,2006-04-01,,AS Tiga Sport,AS Lössi,0,6,,,,,,,RSSSF,rsssf:newcal06:596,,
@@ -523,9 +523,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-06-0103,2005/06,Promotion d'Honneur,PH Nord,11,2006-03-04,,AS Témala-Ouélisse,JS Tiéta,4,0,,,,,,,RSSSF,rsssf:newcal06:714,,
 2005-06-0104,2005/06,Promotion d'Honneur,PH Nord,11,2006-04-22,,ACB Poya,RC Poindimié,3,0,,,,,,,RSSSF,rsssf:newcal06:716,,
 2005-06-0105,2005/06,Promotion d'Honneur,PH Nord,11,2006-04-22,,ASLN Kouaoua,SC Ponérihouen,3,1,,,,,,,RSSSF,rsssf:newcal06:717,,
-2005-06-0106,2005/06,Promotion d'Honneur,PH Nord,12,2006-03-18,,AS Témala-Ouélisse,Hienghène Sport,5,2,,,,,,,RSSSF,rsssf:newcal06:721,,
-2005-06-0107,2005/06,Promotion d'Honneur,PH Nord,12,2006-03-18,,AS Paouta,ASLN Kouaoua,2,2,,,,,,,RSSSF,rsssf:newcal06:722,,
-2005-06-0108,2005/06,Promotion d'Honneur,PH Nord,12,2006-03-18,,SC Ponérihouen,ACB Poya,6,2,,,,,,,RSSSF,rsssf:newcal06:723,,
+2005-06-0106,2005/06,Promotion d'Honneur,PH Nord,12,,,AS Témala-Ouélisse,Hienghène Sport,5,2,,,,,,,RSSSF,rsssf:newcal06:721,,data entre 18 e 19/03 (a página dá só o intervalo)
+2005-06-0107,2005/06,Promotion d'Honneur,PH Nord,12,,,AS Paouta,ASLN Kouaoua,2,2,,,,,,,RSSSF,rsssf:newcal06:722,,data entre 18 e 19/03 (a página dá só o intervalo)
+2005-06-0108,2005/06,Promotion d'Honneur,PH Nord,12,,,SC Ponérihouen,ACB Poya,6,2,,,,,,,RSSSF,rsssf:newcal06:723,,data entre 18 e 19/03 (a página dá só o intervalo)
 2005-06-0109,2005/06,Promotion d'Honneur,PH Nord,8,2006-04-08,,SC Ponérihouen,AS Témala-Ouélisse,3,3,,,,,,,RSSSF,rsssf:newcal06:729,,RSSSF: [ppd from Jan 28]
 2005-06-0110,2005/06,Promotion d'Honneur,PH Nord,8,2006-04-08,,RC Poindimié,Hienghène Sport,3,7,,,,,,,RSSSF,rsssf:newcal06:730,,
 2005-06-0111,2005/06,Promotion d'Honneur,PH Nord,8,2006-04-08,,ACB Poya,AS Paouta,3,0,,,awd,,,,RSSSF,rsssf:newcal06:731,,"W.O. / decisão fora de campo: placar dado 3-0; RSSSF: [awarded 3-0, forfait Paouta]"
@@ -724,7 +724,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-08-0057,2007/08,Promotion d'Honneur,PH Nord,15,2008-03-29,,AO Népoui,RC Poindimié,1,3,,,,,,,RSSSF,rsssf:newcal08:722,,
 2007-08-0058,2007/08,Promotion d'Honneur,PH Nord,15,2008-03-29,,SC Ponérihouen,AS Grand Nord,12,2,,,,,,,RSSSF,rsssf:newcal08:725,,
 2007-08-0059,2007/08,Promotion d'Honneur,PH Nord,15,2008-05-17,,US Gélima,AS Grand Nord,6,5,,,,,,,RSSSF,rsssf:newcal08:729,,
-2007-08-0060,2007/08,Promotion d'Honneur,PH Sud,4,2007-09-29,,AS Kunié,JS Maré,2,2,,,,,,,RSSSF,rsssf:newcal08:746,,
+2007-08-0060,2007/08,Promotion d'Honneur,PH Sud,4,,,AS Kunié,JS Maré,2,2,,,,,,,RSSSF,rsssf:newcal08:746,,data entre 29 e 30/09 (a página dá só o intervalo)
 2007-08-0061,2007/08,Promotion d'Honneur,PH Sud,,2007-10-07,,AS Wetr,FC Auteuil,0,2,,,,,,,RSSSF,rsssf:newcal08:749,,
 2007-08-0062,2007/08,Promotion d'Honneur,PH Sud,,2007-10-13,,AS Kunié,ASC Boulouparis,2,1,,,,,,,RSSSF,rsssf:newcal08:752,,
 2007-08-0063,2007/08,Promotion d'Honneur,PH Sud,,2007-10-16,,AS Wetr,AS Tiga Sport,1,2,,,,,,,RSSSF,rsssf:newcal08:755,,
@@ -785,11 +785,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-08-0118,2007/08,Promotion d'Honneur,PH Sud,18,2008-04-12,,USC Nouméa,JS Ny,8,3,,,,,,,RSSSF,rsssf:newcal08:900,,
 2007-08-0119,2007/08,Promotion d'Honneur,PH Sud,18,2008-04-12,,AS Kunié,AS Tiga Sport,4,5,,,,,,,RSSSF,rsssf:newcal08:901,,
 2007-08-0120,2007/08,Promotion d'Honneur,PH Sud,18,2008-04-12,,CA Saint-Louis,AS Wetr,3,2,,,,,,,RSSSF,rsssf:newcal08:902,,
-2008-09-0001,2008/09,Promotion d'Honneur,PH Nord,1,2008-11-08,,ES Houaïlou,ACB Poya,6,2,,,,,,,RSSSF,rsssf:newcal09:713,,
-2008-09-0002,2008/09,Promotion d'Honneur,PH Nord,1,2008-11-08,,US Gélima,AS Grand Nord,3,0,,,awd,,,,RSSSF,rsssf:newcal09:714,,"W.O. / decisão fora de campo: placar dado 3-0; RSSSF: [awarded 3-0, forfait Grand Nord]"
-2008-09-0003,2008/09,Promotion d'Honneur,PH Nord,1,2008-11-08,,Entente Gélima,ASL Nickel Népoui,6,5,,,,,,,RSSSF,rsssf:newcal09:715,,
-2008-09-0004,2008/09,Promotion d'Honneur,PH Nord,1,2008-11-08,,FC Koh,SC Ponérihouen,2,2,,,,,,,RSSSF,rsssf:newcal09:716,,
-2008-09-0005,2008/09,Promotion d'Honneur,PH Nord,1,2008-11-08,,AO Népoui,SC Xwasu,2,4,,,,,,,RSSSF,rsssf:newcal09:717,,
+2008-09-0001,2008/09,Promotion d'Honneur,PH Nord,1,,,ES Houaïlou,ACB Poya,6,2,,,,,,,RSSSF,rsssf:newcal09:713,,data entre 8 e 9/11 (a página dá só o intervalo)
+2008-09-0002,2008/09,Promotion d'Honneur,PH Nord,1,,,US Gélima,AS Grand Nord,3,0,,,awd,,,,RSSSF,rsssf:newcal09:714,,"W.O. / decisão fora de campo: placar dado 3-0; RSSSF: [awarded 3-0, forfait Grand Nord]; data entre 8 e 9/11 (a página dá só o intervalo)"
+2008-09-0003,2008/09,Promotion d'Honneur,PH Nord,1,,,Entente Gélima,ASL Nickel Népoui,6,5,,,,,,,RSSSF,rsssf:newcal09:715,,data entre 8 e 9/11 (a página dá só o intervalo)
+2008-09-0004,2008/09,Promotion d'Honneur,PH Nord,1,,,FC Koh,SC Ponérihouen,2,2,,,,,,,RSSSF,rsssf:newcal09:716,,data entre 8 e 9/11 (a página dá só o intervalo)
+2008-09-0005,2008/09,Promotion d'Honneur,PH Nord,1,,,AO Népoui,SC Xwasu,2,4,,,,,,,RSSSF,rsssf:newcal09:717,,data entre 8 e 9/11 (a página dá só o intervalo)
 2008-09-0006,2008/09,Promotion d'Honneur,PH Nord,2,2008-11-15,,ES Houaïlou,US Gélima,2,3,,,,,,,RSSSF,rsssf:newcal09:722,,
 2008-09-0007,2008/09,Promotion d'Honneur,PH Nord,2,2008-11-15,,ACB Poya,AS Grand Nord,4,2,,,,,,,RSSSF,rsssf:newcal09:723,,
 2008-09-0008,2008/09,Promotion d'Honneur,PH Nord,2,2008-11-15,,FC Koh,Entente Gélima,1,4,,,,,,,RSSSF,rsssf:newcal09:724,,

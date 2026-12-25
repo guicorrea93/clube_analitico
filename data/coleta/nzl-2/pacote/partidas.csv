@@ -10092,7 +10092,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0140,2000,Ligas regionais,Capital Premier League,,,,Island Bay United,Waterside Karori,2,4,,,,,,,Ultimate NZ Soccer,unzs:Capital_2000:1,,
 2000-0141,2000,Ligas regionais,Capital Premier League,,,,Island Bay United,Wellington Olympic,3,1,,,,,,,Ultimate NZ Soccer,unzs:Capital_2000:1,,
 2000-0142,2000,Ligas regionais,Capital Premier League,1,2000-03-11,,Island Bay United,Western Suburbs,1,3,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2000:1|rsssf:nz00:1272,,data e rodada da RSSSF
-2000-0143,2000,Ligas regionais,Capital Premier League,4,2000-04-01,,Lower Hutt City,Island Bay United,1,1,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2000:2|rsssf:nz00:1315,,data e rodada da RSSSF
+2000-0143,2000,Ligas regionais,Capital Premier League,4,,,Lower Hutt City,Island Bay United,1,1,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2000:2|rsssf:nz00:1315,,rodada da RSSSF; data entre 1 e 2/04 (a página dá só o intervalo)
 2000-0144,2000,Ligas regionais,Capital Premier League,22,2000-08-05,,Lower Hutt City,Miramar Rangers B,5,0,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2000:2|rsssf:nz00:1553,,data e rodada da RSSSF
 2000-0145,2000,Ligas regionais,Capital Premier League,21,2000-07-29,,Lower Hutt City,North Wellington,3,0,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2000:2|rsssf:nz00:1538,,data e rodada da RSSSF
 2000-0146,2000,Ligas regionais,Capital Premier League,,,,Lower Hutt City,Paraparaumu United,2,0,,,,,,,Ultimate NZ Soccer,unzs:Capital_2000:2,,
@@ -10101,14 +10101,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0149,2000,Ligas regionais,Capital Premier League,6,2000-04-15,,Lower Hutt City,Upper Hutt City,2,2,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2000:2|rsssf:nz00:1338,,data e rodada da RSSSF
 2000-0150,2000,Ligas regionais,Capital Premier League,,,,Lower Hutt City,Waterside Karori,1,0,,,,,,,Ultimate NZ Soccer,unzs:Capital_2000:2,,
 2000-0151,2000,Ligas regionais,Capital Premier League,,,,Lower Hutt City,Wellington Olympic,1,1,,,,,,,Ultimate NZ Soccer,unzs:Capital_2000:2,,
-2000-0152,2000,Ligas regionais,Capital Premier League,3,2000-03-26,,Lower Hutt City,Western Suburbs,1,3,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2000:2|rsssf:nz00:1300,,data e rodada da RSSSF
+2000-0152,2000,Ligas regionais,Capital Premier League,3,,,Lower Hutt City,Western Suburbs,1,3,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2000:2|rsssf:nz00:1300,,rodada da RSSSF; data entre 26 e 27/03 (a página dá só o intervalo)
 2000-0153,2000,Ligas regionais,Capital Premier League,8,2000-04-25,,Miramar Rangers B,Island Bay United,1,0,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2000:3|rsssf:nz00:1374,,data e rodada da RSSSF
 2000-0154,2000,Ligas regionais,Capital Premier League,10,2000-05-13,,Miramar Rangers B,Lower Hutt City,0,13,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2000:3|rsssf:nz00:1400,,data e rodada da RSSSF
 2000-0155,2000,Ligas regionais,Capital Premier League,6,2000-04-15,,Miramar Rangers B,North Wellington,4,2,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2000:3|rsssf:nz00:1344,,data e rodada da RSSSF
 2000-0156,2000,Ligas regionais,Capital Premier League,20,2000-07-22,,Miramar Rangers B,Paraparaumu United,4,1,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2000:3|rsssf:nz00:1527,,data e rodada da RSSSF
 2000-0157,2000,Ligas regionais,Capital Premier League,18,2000-07-08,,Miramar Rangers B,Petone,2,1,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2000:3|rsssf:nz00:1501,,data e rodada da RSSSF
 2000-0158,2000,Ligas regionais,Capital Premier League,1,2000-03-11,,Miramar Rangers B,Tawa,0,1,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2000:3|rsssf:nz00:1279,,data e rodada da RSSSF
-2000-0159,2000,Ligas regionais,Capital Premier League,3,2000-03-26,,Miramar Rangers B,Upper Hutt City,2,0,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2000:3|rsssf:nz00:1305,,data e rodada da RSSSF
+2000-0159,2000,Ligas regionais,Capital Premier League,3,,,Miramar Rangers B,Upper Hutt City,2,0,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2000:3|rsssf:nz00:1305,,rodada da RSSSF; data entre 26 e 27/03 (a página dá só o intervalo)
 2000-0160,2000,Ligas regionais,Capital Premier League,13,2000-06-05,,Miramar Rangers B,Waterside Karori,4,1,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2000:3|rsssf:nz00:1440,,data e rodada da RSSSF
 2000-0161,2000,Ligas regionais,Capital Premier League,,,,Miramar Rangers B,Wellington Olympic,0,0,,,,,,,Ultimate NZ Soccer,unzs:Capital_2000:3,,
 2000-0162,2000,Ligas regionais,Capital Premier League,17,2000-07-01,,Miramar Rangers B,Western Suburbs,0,5,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2000:3|rsssf:nz00:1488,,data e rodada da RSSSF
@@ -10117,12 +10117,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0165,2000,Ligas regionais,Capital Premier League,16,2000-06-24,,North Wellington,Miramar Rangers B,3,2,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2000:4|rsssf:nz00:1468,,data e rodada da RSSSF
 2000-0166,2000,Ligas regionais,Capital Premier League,12,2000-06-03,,North Wellington,Paraparaumu United,0,2,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2000:4|rsssf:nz00:1424,,data e rodada da RSSSF
 2000-0167,2000,Ligas regionais,Capital Premier League,19,2000-07-15,,North Wellington,Petone,1,0,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2000:4|rsssf:nz00:1508,,data e rodada da RSSSF
-2000-0168,2000,Ligas regionais,Capital Premier League,4,2000-04-01,,North Wellington,Tawa,1,2,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2000:4|rsssf:nz00:1311,,data e rodada da RSSSF
+2000-0168,2000,Ligas regionais,Capital Premier League,4,,,North Wellington,Tawa,1,2,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2000:4|rsssf:nz00:1311,,rodada da RSSSF; data entre 1 e 2/04 (a página dá só o intervalo)
 2000-0169,2000,Ligas regionais,Capital Premier League,20,2000-07-22,,North Wellington,Upper Hutt City,4,2,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2000:4|rsssf:nz00:1523,,data e rodada da RSSSF
 2000-0170,2000,Ligas regionais,Capital Premier League,,,,North Wellington,Waterside Karori,0,3,,,,,,,Ultimate NZ Soccer,unzs:Capital_2000:4,,
 2000-0171,2000,Ligas regionais,Capital Premier League,,,,North Wellington,Wellington Olympic,2,2,,,,,,,Ultimate NZ Soccer,unzs:Capital_2000:4,,
 2000-0172,2000,Ligas regionais,Capital Premier League,10,2000-05-13,,North Wellington,Western Suburbs,1,4,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2000:4|rsssf:nz00:1396,,data e rodada da RSSSF
-2000-0173,2000,Ligas regionais,Capital Premier League,3,2000-03-26,,Paraparaumu United,Island Bay United,1,0,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2000:5|rsssf:nz00:1298,,data e rodada da RSSSF
+2000-0173,2000,Ligas regionais,Capital Premier League,3,,,Paraparaumu United,Island Bay United,1,0,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2000:5|rsssf:nz00:1298,,rodada da RSSSF; data entre 26 e 27/03 (a página dá só o intervalo)
 2000-0174,2000,Ligas regionais,Capital Premier League,5,2000-04-08,,Paraparaumu United,Lower Hutt City,0,0,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2000:5|rsssf:nz00:1331,,data e rodada da RSSSF
 2000-0175,2000,Ligas regionais,Capital Premier League,9,2000-05-06,,Paraparaumu United,Miramar Rangers B,1,1,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2000:5|rsssf:nz00:1384,,data e rodada da RSSSF
 2000-0176,2000,Ligas regionais,Capital Premier League,1,2000-03-11,,Paraparaumu United,North Wellington,0,0,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2000:5|rsssf:nz00:1274,,data e rodada da RSSSF
@@ -10147,7 +10147,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0195,2000,Ligas regionais,Capital Premier League,,,,Tawa,Miramar Rangers B,2,6,,,,,,,Ultimate NZ Soccer,unzs:Capital_2000:7,,
 2000-0196,2000,Ligas regionais,Capital Premier League,15,2000-06-17,,Tawa,North Wellington,2,1,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2000:7|rsssf:nz00:1459,,data e rodada da RSSSF
 2000-0197,2000,Ligas regionais,Capital Premier League,17,2000-07-01,,Tawa,Paraparaumu United,2,2,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2000:7|rsssf:nz00:1486,,data e rodada da RSSSF
-2000-0198,2000,Ligas regionais,Capital Premier League,3,2000-03-26,,Tawa,Petone,1,2,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2000:7|rsssf:nz00:1303,,data e rodada da RSSSF
+2000-0198,2000,Ligas regionais,Capital Premier League,3,,,Tawa,Petone,1,2,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2000:7|rsssf:nz00:1303,,rodada da RSSSF; data entre 26 e 27/03 (a página dá só o intervalo)
 2000-0199,2000,Ligas regionais,Capital Premier League,10,2000-05-13,,Tawa,Upper Hutt City,2,1,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2000:7|rsssf:nz00:1398,,data e rodada da RSSSF
 2000-0200,2000,Ligas regionais,Capital Premier League,,,,Tawa,Waterside Karori,1,4,,,,,,,Ultimate NZ Soccer,unzs:Capital_2000:7,,
 2000-0201,2000,Ligas regionais,Capital Premier League,,,,Tawa,Wellington Olympic,1,1,,,,,,,Ultimate NZ Soccer,unzs:Capital_2000:7,,
@@ -10156,7 +10156,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0204,2000,Ligas regionais,Capital Premier League,16,2000-06-24,,Upper Hutt City,Lower Hutt City,0,2,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2000:8|rsssf:nz00:1476,,data e rodada da RSSSF
 2000-0205,2000,Ligas regionais,Capital Premier League,14,2000-06-10,,Upper Hutt City,Miramar Rangers B,1,4,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2000:8|rsssf:nz00:1449,,data e rodada da RSSSF
 2000-0206,2000,Ligas regionais,Capital Premier League,9,2000-05-06,,Upper Hutt City,North Wellington,0,2,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2000:8|rsssf:nz00:1382,,data e rodada da RSSSF
-2000-0207,2000,Ligas regionais,Capital Premier League,4,2000-04-01,,Upper Hutt City,Paraparaumu United,3,3,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2000:8|rsssf:nz00:1313,,data e rodada da RSSSF
+2000-0207,2000,Ligas regionais,Capital Premier League,4,,,Upper Hutt City,Paraparaumu United,3,3,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2000:8|rsssf:nz00:1313,,rodada da RSSSF; data entre 1 e 2/04 (a página dá só o intervalo)
 2000-0208,2000,Ligas regionais,Capital Premier League,,,,Upper Hutt City,Petone,0,1,,,,,,,Ultimate NZ Soccer,unzs:Capital_2000:8,,
 2000-0209,2000,Ligas regionais,Capital Premier League,22,2000-08-05,,Upper Hutt City,Tawa,3,3,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2000:8|rsssf:nz00:1551,,data e rodada da RSSSF
 2000-0210,2000,Ligas regionais,Capital Premier League,,,,Upper Hutt City,Waterside Karori,0,2,,,,,,,Ultimate NZ Soccer,unzs:Capital_2000:8,,
@@ -10397,7 +10397,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0445,2000,Ligas regionais,Football South Premier League,15,2000-07-08,,Caversham,Mosgiel,9,0,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:FootballSouth_2000:1|rsssf:nz00:2125,,data e rodada da RSSSF
 2000-0446,2000,Ligas regionais,Football South Premier League,14,2000-07-01,,Caversham,Northern AFC,11,0,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:FootballSouth_2000:1|rsssf:nz00:2117,,data e rodada da RSSSF
 2000-0447,2000,Ligas regionais,Football South Premier League,,,,Caversham,Northern Hearts,8,0,,,,,,,Ultimate NZ Soccer,unzs:FootballSouth_2000:1,,
-2000-0448,2000,Ligas regionais,Football South Premier League,18,2000-04-01,,Caversham,Otago University,2,0,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:FootballSouth_2000:1|rsssf:nz00:431,,data e rodada da RSSSF
+2000-0448,2000,Ligas regionais,Football South Premier League,18,,,Caversham,Otago University,2,0,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:FootballSouth_2000:1|rsssf:nz00:431,,rodada da RSSSF; data entre 1 e 2/04 (a página dá só o intervalo)
 2000-0449,2000,Ligas regionais,Football South Premier League,3,2000-04-15,,Caversham,Roslyn-Wakari,5,0,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:FootballSouth_2000:1|rsssf:nz00:1990,,data e rodada da RSSSF
 2000-0450,2000,Ligas regionais,Football South Premier League,,,,Caversham,Southland United,1,0,,,,,,,Ultimate NZ Soccer,unzs:FootballSouth_2000:1,,
 2000-0451,2000,Ligas regionais,Football South Premier League,5,2000-04-25,,Caversham,Waihopai,6,0,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:FootballSouth_2000:1|rsssf:nz00:2013,,data e rodada da RSSSF
@@ -10428,7 +10428,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0476,2000,Ligas regionais,Football South Premier League,9,2000-05-27,,Mosgiel,Roslyn-Wakari,1,1,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:FootballSouth_2000:4|rsssf:nz00:2058,,data e rodada da RSSSF
 2000-0477,2000,Ligas regionais,Football South Premier League,,,,Mosgiel,Southland United,0,8,,,,,,,Ultimate NZ Soccer,unzs:FootballSouth_2000:4,,
 2000-0478,2000,Ligas regionais,Football South Premier League,19,2000-08-05,,Mosgiel,Waihopai,3,1,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:FootballSouth_2000:4|rsssf:nz00:2160,,data e rodada da RSSSF
-2000-0479,2000,Ligas regionais,Football South Premier League,1,2000-04-29,,Northern AFC,Caversham,0,9,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:FootballSouth_2000:5|rsssf:nz00:489,,data e rodada da RSSSF
+2000-0479,2000,Ligas regionais,Football South Premier League,1,,,Northern AFC,Caversham,0,9,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:FootballSouth_2000:5|rsssf:nz00:489,,rodada da RSSSF; data entre 29 e 30/04 (a página dá só o intervalo)
 2000-0480,2000,Ligas regionais,Football South Premier League,,,,Northern AFC,Dunedin Technical B,0,3,,,,,,,Ultimate NZ Soccer,unzs:FootballSouth_2000:5,,
 2000-0481,2000,Ligas regionais,Football South Premier League,9,2000-05-27,,Northern AFC,Green Island,0,2,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:FootballSouth_2000:5|rsssf:nz00:2060,,data e rodada da RSSSF
 2000-0482,2000,Ligas regionais,Football South Premier League,12,2000-06-17,,Northern AFC,Mosgiel,0,0,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:FootballSouth_2000:5|rsssf:nz00:2100,,data e rodada da RSSSF
@@ -10633,7 +10633,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0142,2001,Ligas regionais,Capital Premier League,2,2001-04-14,,Lower Hutt City,Island Bay United,2,2,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2001:2|rsssf:nz01:1280,,data e rodada da RSSSF
 2001-0143,2001,Ligas regionais,Capital Premier League,,,,Lower Hutt City,Miramar Rangers B,3,1,,,,,,,Ultimate NZ Soccer,unzs:Capital_2001:2,,
 2001-0144,2001,Ligas regionais,Capital Premier League,,,,Lower Hutt City,Paraparaumu United,4,0,,,,,,,Ultimate NZ Soccer,unzs:Capital_2001:2,,
-2001-0145,2001,Ligas regionais,Capital Premier League,8,2001-05-18,,Lower Hutt City,Petone,4,1,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2001:2|rsssf:nz01:1364,,data e rodada da RSSSF
+2001-0145,2001,Ligas regionais,Capital Premier League,8,,,Lower Hutt City,Petone,4,1,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2001:2|rsssf:nz01:1364,,rodada da RSSSF; data entre 18 e 19/05 (a página dá só o intervalo)
 2001-0146,2001,Ligas regionais,Capital Premier League,18,2001-08-11,,Lower Hutt City,Tawa,4,0,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2001:2|rsssf:nz01:1496,,data e rodada da RSSSF
 2001-0147,2001,Ligas regionais,Capital Premier League,,,,Lower Hutt City,Waterside Karori,2,2,,,,,,,Ultimate NZ Soccer,unzs:Capital_2001:2,,
 2001-0148,2001,Ligas regionais,Capital Premier League,12,2001-06-23,,Lower Hutt City,Wellington United,2,3,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2001:2|rsssf:nz01:1409,,data e rodada da RSSSF
@@ -10663,10 +10663,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0172,2001,Ligas regionais,Capital Premier League,,,,Petone,Paraparaumu United,2,1,,,,,,,Ultimate NZ Soccer,unzs:Capital_2001:5,,
 2001-0173,2001,Ligas regionais,Capital Premier League,4,2001-04-21,,Petone,Tawa,3,0,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2001:5|rsssf:nz01:1312,,data e rodada da RSSSF
 2001-0174,2001,Ligas regionais,Capital Premier League,,,,Petone,Waterside Karori,1,2,,,,,,,Ultimate NZ Soccer,unzs:Capital_2001:5,,
-2001-0175,2001,Ligas regionais,Capital Premier League,7,2001-05-12,,Petone,Wellington United,2,1,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2001:5|rsssf:nz01:1349,,data e rodada da RSSSF
+2001-0175,2001,Ligas regionais,Capital Premier League,7,,,Petone,Wellington United,2,1,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2001:5|rsssf:nz01:1349,,rodada da RSSSF; data entre 12 e 13/05 (a página dá só o intervalo)
 2001-0176,2001,Ligas regionais,Capital Premier League,,,,Petone,Wellington Olympic,1,1,,,,,,,Ultimate NZ Soccer,unzs:Capital_2001:5,,
 2001-0177,2001,Ligas regionais,Capital Premier League,3,2001-04-16,,Petone,Western Suburbs,0,1,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2001:5|rsssf:nz01:1297,,data e rodada da RSSSF
-2001-0178,2001,Ligas regionais,Capital Premier League,7,2001-05-12,,Tawa,Island Bay United,1,4,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2001:6|rsssf:nz01:1351,,data e rodada da RSSSF
+2001-0178,2001,Ligas regionais,Capital Premier League,7,,,Tawa,Island Bay United,1,4,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2001:6|rsssf:nz01:1351,,rodada da RSSSF; data entre 12 e 13/05 (a página dá só o intervalo)
 2001-0179,2001,Ligas regionais,Capital Premier League,9,2001-06-02,,Tawa,Lower Hutt City,0,5,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2001:6|rsssf:nz01:1379,,data e rodada da RSSSF
 2001-0180,2001,Ligas regionais,Capital Premier League,,,,Tawa,Miramar Rangers B,3,1,,,,,,,Ultimate NZ Soccer,unzs:Capital_2001:6,,
 2001-0181,2001,Ligas regionais,Capital Premier League,,,,Tawa,Paraparaumu United,3,1,,,,,,,Ultimate NZ Soccer,unzs:Capital_2001:6,,
@@ -10689,7 +10689,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0198,2001,Ligas regionais,Capital Premier League,,,,Wellington United,Miramar Rangers B,3,3,,,,,,,Ultimate NZ Soccer,unzs:Capital_2001:8,,
 2001-0199,2001,Ligas regionais,Capital Premier League,,,,Wellington United,Paraparaumu United,12,1,,,,,,,Ultimate NZ Soccer,unzs:Capital_2001:8,,
 2001-0200,2001,Ligas regionais,Capital Premier League,16,2001-07-21,,Wellington United,Petone,5,2,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2001:8|rsssf:nz01:1456,,data e rodada da RSSSF
-2001-0201,2001,Ligas regionais,Capital Premier League,8,2001-05-18,,Wellington United,Tawa,5,0,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2001:8|rsssf:nz01:1362,,data e rodada da RSSSF
+2001-0201,2001,Ligas regionais,Capital Premier League,8,,,Wellington United,Tawa,5,0,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2001:8|rsssf:nz01:1362,,rodada da RSSSF; data entre 18 e 19/05 (a página dá só o intervalo)
 2001-0202,2001,Ligas regionais,Capital Premier League,,,,Wellington United,Waterside Karori,1,1,,,,,,,Ultimate NZ Soccer,unzs:Capital_2001:8,,
 2001-0203,2001,Ligas regionais,Capital Premier League,,,,Wellington United,Wellington Olympic,5,2,,,,,,,Ultimate NZ Soccer,unzs:Capital_2001:8,,
 2001-0204,2001,Ligas regionais,Capital Premier League,18,2001-08-11,,Wellington United,Western Suburbs,4,2,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2001:8|rsssf:nz01:1498,,data e rodada da RSSSF
@@ -10707,7 +10707,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0216,2001,Ligas regionais,Capital Premier League,,,,Western Suburbs,Miramar Rangers B,0,3,,,,,,,Ultimate NZ Soccer,unzs:Capital_2001:10,,
 2001-0217,2001,Ligas regionais,Capital Premier League,,,,Western Suburbs,Paraparaumu United,3,1,,,,,,,Ultimate NZ Soccer,unzs:Capital_2001:10,,
 2001-0218,2001,Ligas regionais,Capital Premier League,12,2001-06-23,,Western Suburbs,Petone,2,0,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2001:10|rsssf:nz01:1407,,data e rodada da RSSSF
-2001-0219,2001,Ligas regionais,Capital Premier League,14,2001-07-06,,Western Suburbs,Tawa,7,2,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2001:10|rsssf:nz01:1428,,data e rodada da RSSSF
+2001-0219,2001,Ligas regionais,Capital Premier League,,,,Western Suburbs,Tawa,7,2,,,,,,,Ultimate NZ Soccer,unzs:Capital_2001:10,,
 2001-0220,2001,Ligas regionais,Capital Premier League,,,,Western Suburbs,Waterside Karori,0,5,,,,,,,Ultimate NZ Soccer,unzs:Capital_2001:10,,
 2001-0221,2001,Ligas regionais,Capital Premier League,2,2001-04-14,,Western Suburbs,Wellington United,0,4,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2001:10|rsssf:nz01:1288,,data e rodada da RSSSF
 2001-0222,2001,Ligas regionais,Capital Premier League,,,,Western Suburbs,Wellington Olympic,4,1,,,,,,,Ultimate NZ Soccer,unzs:Capital_2001:10,,
@@ -11160,32 +11160,32 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-0130,2002,Ligas regionais,Northern League,9,2002-06-01,,Three Kings United,Metro FC,5,0,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Northern_2002:12|rsssf:nz02:762,,data e rodada da RSSSF
 2002-0131,2002,Ligas regionais,Northern League,10,2002-06-08,,Three Kings United,Onehunga Sports,3,2,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Northern_2002:12|rsssf:nz02:775,,data e rodada da RSSSF
 2002-0132,2002,Ligas regionais,Northern League,17,2002-07-27,,Three Kings United,Takapuna,2,4,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Northern_2002:12|rsssf:nz02:877,,data e rodada da RSSSF
-2002-0133,2002,Ligas regionais,Capital Premier League,1,2002-04-05,,Island Bay United,Lower Hutt City,2,2,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:1|rsssf:nz02:1281,,data e rodada da RSSSF
+2002-0133,2002,Ligas regionais,Capital Premier League,1,,,Island Bay United,Lower Hutt City,2,2,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:1|rsssf:nz02:1281,,rodada da RSSSF; data entre 5 e 7/04 (a página dá só o intervalo)
 2002-0134,2002,Ligas regionais,Capital Premier League,8,2002-06-01,,Island Bay United,Wellington Marist,3,0,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:1|rsssf:nz02:1334,,data e rodada da RSSSF
 2002-0135,2002,Ligas regionais,Capital Premier League,11,2002-06-15,,Island Bay United,Miramar Rangers B,3,0,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:1|rsssf:nz02:1354,,data e rodada da RSSSF
 2002-0136,2002,Ligas regionais,Capital Premier League,15,2002-07-13,,Island Bay United,Petone,2,1,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:1|rsssf:nz02:1392,,data e rodada da RSSSF
 2002-0137,2002,Ligas regionais,Capital Premier League,18,2002-08-10,,Island Bay United,Wairarapa United,1,2,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:1|rsssf:nz02:1436,,data e rodada da RSSSF
 2002-0138,2002,Ligas regionais,Capital Premier League,18,2002-08-24,,Island Bay United,Waterside Karori,4,0,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:1|rsssf:nz02:1461,,data e rodada da RSSSF
 2002-0139,2002,Ligas regionais,Capital Premier League,,,,Island Bay United,Wellington Olympic,3,0,,,,,,,Ultimate NZ Soccer,unzs:Capital_2002:1,,
-2002-0140,2002,Ligas regionais,Capital Premier League,17,2002-07-27,,Island Bay United,Wellington United,0,2,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:1|rsssf:nz02:1415,,data e rodada da RSSSF
-2002-0141,2002,Ligas regionais,Capital Premier League,14,2002-07-06,,Island Bay United,Western Suburbs,0,3,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:1|rsssf:nz02:1377,,data e rodada da RSSSF
+2002-0140,2002,Ligas regionais,Capital Premier League,17,,,Island Bay United,Wellington United,0,2,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:1|rsssf:nz02:1415,,rodada da RSSSF; data entre 27 e 28/07 (a página dá só o intervalo)
+2002-0141,2002,Ligas regionais,Capital Premier League,14,,,Island Bay United,Western Suburbs,0,3,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:1|rsssf:nz02:1377,,rodada da RSSSF; data entre 6 e 7/07 (a página dá só o intervalo)
 2002-0142,2002,Ligas regionais,Capital Premier League,10,2002-06-09,,Lower Hutt City,Island Bay United,3,1,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:2|rsssf:nz02:1347,,data e rodada da RSSSF
 2002-0143,2002,Ligas regionais,Capital Premier League,15,2002-07-13,,Lower Hutt City,Wellington Marist,5,3,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:2|rsssf:nz02:1386,,data e rodada da RSSSF
 2002-0144,2002,Ligas regionais,Capital Premier League,,,,Lower Hutt City,Miramar Rangers B,3,4,,,,,,,Ultimate NZ Soccer,unzs:Capital_2002:2,,
-2002-0145,2002,Ligas regionais,Capital Premier League,12,2002-06-22,,Lower Hutt City,Petone,7,2,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:2|rsssf:nz02:1361,,data e rodada da RSSSF
-2002-0146,2002,Ligas regionais,Capital Premier League,4,2002-04-27,,Lower Hutt City,Wairarapa United,2,2,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:2|rsssf:nz02:1304,,data e rodada da RSSSF
+2002-0145,2002,Ligas regionais,Capital Premier League,12,,,Lower Hutt City,Petone,7,2,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:2|rsssf:nz02:1361,,rodada da RSSSF; data entre 22 e 23/06 (a página dá só o intervalo)
+2002-0146,2002,Ligas regionais,Capital Premier League,4,,,Lower Hutt City,Wairarapa United,2,2,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:2|rsssf:nz02:1304,,rodada da RSSSF; data entre 27 e 28/04 (a página dá só o intervalo)
 2002-0147,2002,Ligas regionais,Capital Premier League,18,2002-08-10,,Lower Hutt City,Waterside Karori,2,1,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:2|rsssf:nz02:1438,,data e rodada da RSSSF
 2002-0148,2002,Ligas regionais,Capital Premier League,,,,Lower Hutt City,Wellington Olympic,5,0,,,,,,,Ultimate NZ Soccer,unzs:Capital_2002:2,,
-2002-0149,2002,Ligas regionais,Capital Premier League,14,2002-07-06,,Lower Hutt City,Wellington United,4,0,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:2|rsssf:nz02:1375,,data e rodada da RSSSF
-2002-0150,2002,Ligas regionais,Capital Premier League,2,2002-04-13,,Lower Hutt City,Western Suburbs,3,2,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:2|rsssf:nz02:1289,,data e rodada da RSSSF
+2002-0149,2002,Ligas regionais,Capital Premier League,14,,,Lower Hutt City,Wellington United,4,0,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:2|rsssf:nz02:1375,,rodada da RSSSF; data entre 6 e 7/07 (a página dá só o intervalo)
+2002-0150,2002,Ligas regionais,Capital Premier League,2,,,Lower Hutt City,Western Suburbs,3,2,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:2|rsssf:nz02:1289,,rodada da RSSSF; data entre 13 e 14/04 (a página dá só o intervalo)
 2002-0151,2002,Ligas regionais,Capital Premier League,18,2002-08-03,,Wellington Marist,Island Bay United,2,0,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:3|rsssf:nz02:1422,,data e rodada da RSSSF
-2002-0152,2002,Ligas regionais,Capital Premier League,5,2002-05-11,,Wellington Marist,Lower Hutt City,1,3,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:3|rsssf:nz02:1313,,data e rodada da RSSSF
+2002-0152,2002,Ligas regionais,Capital Premier League,5,,,Wellington Marist,Lower Hutt City,1,3,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:3|rsssf:nz02:1313,,rodada da RSSSF; data entre 11 e 12/05 (a página dá só o intervalo)
 2002-0153,2002,Ligas regionais,Capital Premier League,16,2002-07-20,,Wellington Marist,Miramar Rangers B,0,0,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:3|rsssf:nz02:1403,,data e rodada da RSSSF
-2002-0154,2002,Ligas regionais,Capital Premier League,2,2002-04-13,,Wellington Marist,Petone,0,3,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:3|rsssf:nz02:1287,,data e rodada da RSSSF
-2002-0155,2002,Ligas regionais,Capital Premier League,12,2002-06-22,,Wellington Marist,Wairarapa United,2,2,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:3|rsssf:nz02:1359,,data e rodada da RSSSF
+2002-0154,2002,Ligas regionais,Capital Premier League,2,,,Wellington Marist,Petone,0,3,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:3|rsssf:nz02:1287,,rodada da RSSSF; data entre 13 e 14/04 (a página dá só o intervalo)
+2002-0155,2002,Ligas regionais,Capital Premier League,12,,,Wellington Marist,Wairarapa United,2,2,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:3|rsssf:nz02:1359,,rodada da RSSSF; data entre 22 e 23/06 (a página dá só o intervalo)
 2002-0156,2002,Ligas regionais,Capital Premier League,9,2002-06-03,,Wellington Marist,Waterside Karori,2,0,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:3|rsssf:nz02:1340,,data e rodada da RSSSF
 2002-0157,2002,Ligas regionais,Capital Premier League,,,,Wellington Marist,Wellington Olympic,3,3,,,,,,,Ultimate NZ Soccer,unzs:Capital_2002:3,,
-2002-0158,2002,Ligas regionais,Capital Premier League,4,2002-04-27,,Wellington Marist,Wellington United,2,2,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:3|rsssf:nz02:1302,,data e rodada da RSSSF
+2002-0158,2002,Ligas regionais,Capital Premier League,4,,,Wellington Marist,Wellington United,2,2,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:3|rsssf:nz02:1302,,rodada da RSSSF; data entre 27 e 28/04 (a página dá só o intervalo)
 2002-0159,2002,Ligas regionais,Capital Premier League,10,2002-06-09,,Wellington Marist,Western Suburbs,0,4,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:3|rsssf:nz02:1345,,data e rodada da RSSSF
 2002-0160,2002,Ligas regionais,Capital Premier League,,,,Miramar Rangers B,Island Bay United,2,1,,,,,,,Ultimate NZ Soccer,unzs:Capital_2002:4,,
 2002-0161,2002,Ligas regionais,Capital Premier League,,,,Miramar Rangers B,Lower Hutt City,1,1,,,,,,,Ultimate NZ Soccer,unzs:Capital_2002:4,,
@@ -11196,14 +11196,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-0166,2002,Ligas regionais,Capital Premier League,,,,Miramar Rangers B,Wellington Olympic,2,3,,,,,,,Ultimate NZ Soccer,unzs:Capital_2002:4,,
 2002-0167,2002,Ligas regionais,Capital Premier League,,,,Miramar Rangers B,Wellington United,4,3,,,,,,,Ultimate NZ Soccer,unzs:Capital_2002:4,,
 2002-0168,2002,Ligas regionais,Capital Premier League,,,,Miramar Rangers B,Western Suburbs,0,4,,,,,,,Ultimate NZ Soccer,unzs:Capital_2002:4,,
-2002-0169,2002,Ligas regionais,Capital Premier League,5,2002-05-11,,Petone,Island Bay United,2,0,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:5|rsssf:nz02:1310,,data e rodada da RSSSF
-2002-0170,2002,Ligas regionais,Capital Premier League,3,2002-04-19,,Petone,Lower Hutt City,2,2,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:5|rsssf:nz02:1295,,data e rodada da RSSSF
+2002-0169,2002,Ligas regionais,Capital Premier League,5,,,Petone,Island Bay United,2,0,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:5|rsssf:nz02:1310,,rodada da RSSSF; data entre 11 e 12/05 (a página dá só o intervalo)
+2002-0170,2002,Ligas regionais,Capital Premier League,3,,,Petone,Lower Hutt City,2,2,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:5|rsssf:nz02:1295,,rodada da RSSSF; data entre 19 e 21/04 (a página dá só o intervalo)
 2002-0171,2002,Ligas regionais,Capital Premier League,11,2002-06-15,,Petone,Wellington Marist,7,2,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:5|rsssf:nz02:1352,,data e rodada da RSSSF
-2002-0172,2002,Ligas regionais,Capital Premier League,13,2002-06-29,,Petone,Miramar Rangers B,2,0,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:5|rsssf:nz02:1368,,data e rodada da RSSSF
+2002-0172,2002,Ligas regionais,Capital Premier League,13,,,Petone,Miramar Rangers B,2,0,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:5|rsssf:nz02:1368,,rodada da RSSSF; data entre 29 e 30/06 (a página dá só o intervalo)
 2002-0173,2002,Ligas regionais,Capital Premier League,8,2002-06-01,,Petone,Wairarapa United,3,5,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:5|rsssf:nz02:1331,,data e rodada da RSSSF
-2002-0174,2002,Ligas regionais,Capital Premier League,17,2002-07-27,,Petone,Waterside Karori,3,1,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:5|rsssf:nz02:1411,,data e rodada da RSSSF
+2002-0174,2002,Ligas regionais,Capital Premier League,17,,,Petone,Waterside Karori,3,1,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:5|rsssf:nz02:1411,,rodada da RSSSF; data entre 27 e 28/07 (a página dá só o intervalo)
 2002-0175,2002,Ligas regionais,Capital Premier League,,,,Petone,Wellington Olympic,5,3,,,,,,,Ultimate NZ Soccer,unzs:Capital_2002:5,,
-2002-0176,2002,Ligas regionais,Capital Premier League,1,2002-04-05,,Petone,Wellington United,1,1,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:5|rsssf:nz02:1279,,data e rodada da RSSSF
+2002-0176,2002,Ligas regionais,Capital Premier League,1,,,Petone,Wellington United,1,1,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:5|rsssf:nz02:1279,,rodada da RSSSF; data entre 5 e 7/04 (a página dá só o intervalo)
 2002-0177,2002,Ligas regionais,Capital Premier League,16,2002-07-20,,Petone,Western Suburbs,2,6,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:5|rsssf:nz02:1397,,data e rodada da RSSSF
 2002-0178,2002,Ligas regionais,Capital Premier League,,,,Wairarapa United,Island Bay United,0,1,,,,,,,Ultimate NZ Soccer,unzs:Capital_2002:6,,
 2002-0179,2002,Ligas regionais,Capital Premier League,,,,Wairarapa United,Lower Hutt City,4,2,,,,,,,Ultimate NZ Soccer,unzs:Capital_2002:6,,
@@ -11232,19 +11232,19 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-0202,2002,Ligas regionais,Capital Premier League,,,,Wellington Olympic,Waterside Karori,0,1,,,,,,,Ultimate NZ Soccer,unzs:Capital_2002:8,,
 2002-0203,2002,Ligas regionais,Capital Premier League,,,,Wellington Olympic,Wellington United,0,0,,,,,,,Ultimate NZ Soccer,unzs:Capital_2002:8,,
 2002-0204,2002,Ligas regionais,Capital Premier League,,,,Wellington Olympic,Western Suburbs,1,2,,,,,,,Ultimate NZ Soccer,unzs:Capital_2002:8,,
-2002-0205,2002,Ligas regionais,Capital Premier League,7,2002-05-25,,Wellington United,Island Bay United,2,1,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:9|rsssf:nz02:1323,,data e rodada da RSSSF
+2002-0205,2002,Ligas regionais,Capital Premier League,7,,,Wellington United,Island Bay United,2,1,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:9|rsssf:nz02:1323,,rodada da RSSSF; data entre 25 e 26/05 (a página dá só o intervalo)
 2002-0206,2002,Ligas regionais,Capital Premier League,18,2002-08-17,,Wellington United,Lower Hutt City,0,3,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:9|rsssf:nz02:1450,,data e rodada da RSSSF
 2002-0207,2002,Ligas regionais,Capital Premier League,18,2002-08-24,,Wellington United,Wellington Marist,3,1,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:9|rsssf:nz02:1463,,data e rodada da RSSSF
-2002-0208,2002,Ligas regionais,Capital Premier League,5,2002-05-11,,Wellington United,Miramar Rangers B,3,1,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:9|rsssf:nz02:1312,,data e rodada da RSSSF
+2002-0208,2002,Ligas regionais,Capital Premier League,5,,,Wellington United,Miramar Rangers B,3,1,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:9|rsssf:nz02:1312,,rodada da RSSSF; data entre 11 e 12/05 (a página dá só o intervalo)
 2002-0209,2002,Ligas regionais,Capital Premier League,10,2002-06-09,,Wellington United,Petone,4,1,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:9|rsssf:nz02:1344,,data e rodada da RSSSF
-2002-0210,2002,Ligas regionais,Capital Premier League,2,2002-04-13,,Wellington United,Wairarapa United,2,4,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:9|rsssf:nz02:1286,,data e rodada da RSSSF
-2002-0211,2002,Ligas regionais,Capital Premier League,3,2002-04-19,,Wellington United,Waterside Karori,3,0,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:9|rsssf:nz02:1297,,data e rodada da RSSSF
+2002-0210,2002,Ligas regionais,Capital Premier League,2,,,Wellington United,Wairarapa United,2,4,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:9|rsssf:nz02:1286,,rodada da RSSSF; data entre 13 e 14/04 (a página dá só o intervalo)
+2002-0211,2002,Ligas regionais,Capital Premier League,3,,,Wellington United,Waterside Karori,3,0,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:9|rsssf:nz02:1297,,rodada da RSSSF; data entre 19 e 21/04 (a página dá só o intervalo)
 2002-0212,2002,Ligas regionais,Capital Premier League,,,,Wellington United,Wellington Olympic,3,0,,,,,,,Ultimate NZ Soccer,unzs:Capital_2002:9,,
 2002-0213,2002,Ligas regionais,Capital Premier League,18,2002-08-03,,Wellington United,Western Suburbs,0,3,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:9|rsssf:nz02:1428,,data e rodada da RSSSF
 2002-0214,2002,Ligas regionais,Capital Premier League,18,2002-08-16,,Western Suburbs,Island Bay United,3,2,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:10|rsssf:nz02:1447,,data e rodada da RSSSF
 2002-0215,2002,Ligas regionais,Capital Premier League,11,2002-06-15,,Western Suburbs,Lower Hutt City,0,2,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:10|rsssf:nz02:1355,,data e rodada da RSSSF
-2002-0216,2002,Ligas regionais,Capital Premier League,1,2002-04-05,,Western Suburbs,Wellington Marist,4,1,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:10|rsssf:nz02:1278,,data e rodada da RSSSF
-2002-0217,2002,Ligas regionais,Capital Premier League,3,2002-04-19,,Western Suburbs,Miramar Rangers B,1,0,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:10|rsssf:nz02:1294,,data e rodada da RSSSF
+2002-0216,2002,Ligas regionais,Capital Premier League,1,,,Western Suburbs,Wellington Marist,4,1,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:10|rsssf:nz02:1278,,rodada da RSSSF; data entre 5 e 7/04 (a página dá só o intervalo)
+2002-0217,2002,Ligas regionais,Capital Premier League,3,,,Western Suburbs,Miramar Rangers B,1,0,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:10|rsssf:nz02:1294,,rodada da RSSSF; data entre 19 e 21/04 (a página dá só o intervalo)
 2002-0218,2002,Ligas regionais,Capital Premier League,18,2002-08-23,,Western Suburbs,Petone,5,1,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:10|rsssf:nz02:1458,,data e rodada da RSSSF
 2002-0219,2002,Ligas regionais,Capital Premier League,,,,Western Suburbs,Wairarapa United,10,2,,,,,,,Ultimate NZ Soccer,unzs:Capital_2002:10,,
 2002-0220,2002,Ligas regionais,Capital Premier League,15,2002-07-13,,Western Suburbs,Waterside Karori,4,0,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2002:10|rsssf:nz02:1390,,data e rodada da RSSSF
@@ -11696,7 +11696,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0142,2003,Ligas regionais,Capital Premier League,,,,Island Bay United,Brooklyn Northern United,4,0,,,,,,,Ultimate NZ Soccer,unzs:Capital_2003:2,,
 2003-0143,2003,Ligas regionais,Capital Premier League,18,2003-08-16,,Island Bay United,Lower Hutt City,0,3,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2003:2|rsssf:nz03:1552,,data e rodada da RSSSF
 2003-0144,2003,Ligas regionais,Capital Premier League,17,2003-08-09,,Island Bay United,Miramar Rangers B,1,6,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2003:2|rsssf:nz03:1535,,data e rodada da RSSSF
-2003-0145,2003,Ligas regionais,Capital Premier League,1,2003-04-05,,Island Bay United,Petone,3,6,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2003:2|rsssf:nz03:1340,,data e rodada da RSSSF
+2003-0145,2003,Ligas regionais,Capital Premier League,1,,,Island Bay United,Petone,3,6,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2003:2|rsssf:nz03:1340,,rodada da RSSSF; data entre 5 e 6/04 (a página dá só o intervalo)
 2003-0146,2003,Ligas regionais,Capital Premier League,8,2003-05-24,,Island Bay United,Upper Hutt City,7,0,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2003:2|rsssf:nz03:1424,,data e rodada da RSSSF
 2003-0147,2003,Ligas regionais,Capital Premier League,18,2003-08-23,,Island Bay United,Waterside Karori,2,0,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2003:2|rsssf:nz03:1563,,data e rodada da RSSSF
 2003-0148,2003,Ligas regionais,Capital Premier League,,,,Island Bay United,Wellington Olympic,1,0,,,,,,,Ultimate NZ Soccer,unzs:Capital_2003:2,,
@@ -11709,10 +11709,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0155,2003,Ligas regionais,Capital Premier League,11,2003-06-14,,Lower Hutt City,Upper Hutt City,9,0,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2003:3|rsssf:nz03:1467,,data e rodada da RSSSF
 2003-0156,2003,Ligas regionais,Capital Premier League,12,2003-06-28,,Lower Hutt City,Waterside Karori,2,3,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2003:3|rsssf:nz03:1478,,data e rodada da RSSSF
 2003-0157,2003,Ligas regionais,Capital Premier League,,,,Lower Hutt City,Wellington Olympic,2,1,,,,,,,Ultimate NZ Soccer,unzs:Capital_2003:3,,
-2003-0158,2003,Ligas regionais,Capital Premier League,3,2003-04-19,,Lower Hutt City,Wellington United,4,2,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2003:3|rsssf:nz03:1369,,data e rodada da RSSSF
+2003-0158,2003,Ligas regionais,Capital Premier League,3,,,Lower Hutt City,Wellington United,4,2,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2003:3|rsssf:nz03:1369,,rodada da RSSSF; data entre 19 e 20/04 (a página dá só o intervalo)
 2003-0159,2003,Ligas regionais,Capital Premier League,,,,Lower Hutt City,Western Suburbs,2,1,,,,,,,Ultimate NZ Soccer,unzs:Capital_2003:3,,
 2003-0160,2003,Ligas regionais,Capital Premier League,,,,Miramar Rangers B,Brooklyn Northern United,1,1,,,,,,,Ultimate NZ Soccer,unzs:Capital_2003:4,,
-2003-0161,2003,Ligas regionais,Capital Premier League,3,2003-04-19,,Miramar Rangers B,Island Bay United,2,5,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2003:4|rsssf:nz03:1371,,data e rodada da RSSSF
+2003-0161,2003,Ligas regionais,Capital Premier League,3,,,Miramar Rangers B,Island Bay United,2,5,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2003:4|rsssf:nz03:1371,,rodada da RSSSF; data entre 19 e 20/04 (a página dá só o intervalo)
 2003-0162,2003,Ligas regionais,Capital Premier League,18,2003-09-07,,Miramar Rangers B,Lower Hutt City,1,5,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2003:4|rsssf:nz03:1575,,data e rodada da RSSSF
 2003-0163,2003,Ligas regionais,Capital Premier League,6,2003-05-03,,Miramar Rangers B,Petone,3,5,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2003:4|rsssf:nz03:1394,,data e rodada da RSSSF
 2003-0164,2003,Ligas regionais,Capital Premier League,14,2003-07-19,,Miramar Rangers B,Upper Hutt City,5,1,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2003:4|rsssf:nz03:1502,,data e rodada da RSSSF
@@ -11733,14 +11733,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0179,2003,Ligas regionais,Capital Premier League,15,2003-07-26,,Upper Hutt City,Island Bay United,2,2,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2003:6|rsssf:nz03:1514,,data e rodada da RSSSF
 2003-0180,2003,Ligas regionais,Capital Premier League,2,2003-04-12,,Upper Hutt City,Lower Hutt City,0,6,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2003:6|rsssf:nz03:1357,,data e rodada da RSSSF
 2003-0181,2003,Ligas regionais,Capital Premier League,7,2003-05-17,,Upper Hutt City,Miramar Rangers B,0,6,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2003:6|rsssf:nz03:1412,,data e rodada da RSSSF
-2003-0182,2003,Ligas regionais,Capital Premier League,3,2003-04-19,,Upper Hutt City,Petone,1,4,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2003:6|rsssf:nz03:1373,,data e rodada da RSSSF
+2003-0182,2003,Ligas regionais,Capital Premier League,3,,,Upper Hutt City,Petone,1,4,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2003:6|rsssf:nz03:1373,,rodada da RSSSF; data entre 19 e 20/04 (a página dá só o intervalo)
 2003-0183,2003,Ligas regionais,Capital Premier League,13,2003-06-12,,Upper Hutt City,Waterside Karori,1,1,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2003:6|rsssf:nz03:1494,,data e rodada da RSSSF
 2003-0184,2003,Ligas regionais,Capital Premier League,,,,Upper Hutt City,Wellington Olympic,1,3,,,,,,,Ultimate NZ Soccer,unzs:Capital_2003:6,,
 2003-0185,2003,Ligas regionais,Capital Premier League,12,2003-06-28,,Upper Hutt City,Wellington United,1,1,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2003:6|rsssf:nz03:1482,,data e rodada da RSSSF
 2003-0186,2003,Ligas regionais,Capital Premier League,,,,Upper Hutt City,Western Suburbs,0,1,,,,,,,Ultimate NZ Soccer,unzs:Capital_2003:6,,
 2003-0187,2003,Ligas regionais,Capital Premier League,,,,Waterside Karori,Brooklyn Northern United,3,1,,,,,,,Ultimate NZ Soccer,unzs:Capital_2003:7,,
 2003-0188,2003,Ligas regionais,Capital Premier League,7,2003-05-17,,Waterside Karori,Island Bay United,1,5,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2003:7|rsssf:nz03:1414,,data e rodada da RSSSF
-2003-0189,2003,Ligas regionais,Capital Premier League,5,2003-04-26,,Waterside Karori,Lower Hutt City,1,5,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2003:7|rsssf:nz03:1388,,data e rodada da RSSSF
+2003-0189,2003,Ligas regionais,Capital Premier League,5,,,Waterside Karori,Lower Hutt City,1,5,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2003:7|rsssf:nz03:1388,,rodada da RSSSF; data entre 26 e 27/04 (a página dá só o intervalo)
 2003-0190,2003,Ligas regionais,Capital Premier League,11,2003-06-14,,Waterside Karori,Miramar Rangers B,0,1,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2003:7|rsssf:nz03:1470,,data e rodada da RSSSF
 2003-0191,2003,Ligas regionais,Capital Premier League,9,2003-05-31,,Waterside Karori,Petone,1,3,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2003:7|rsssf:nz03:1442,,data e rodada da RSSSF
 2003-0192,2003,Ligas regionais,Capital Premier League,4,2003-04-21,,Waterside Karori,Upper Hutt City,1,0,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2003:7|rsssf:nz03:1380,,data e rodada da RSSSF
@@ -11759,9 +11759,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0205,2003,Ligas regionais,Capital Premier League,,,,Wellington United,Brooklyn Northern United,1,1,,,,,,,Ultimate NZ Soccer,unzs:Capital_2003:9,,
 2003-0206,2003,Ligas regionais,Capital Premier League,18,2003-08-30,,Wellington United,Island Bay United,4,1,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2003:9|rsssf:nz03:1571,,data e rodada da RSSSF
 2003-0207,2003,Ligas regionais,Capital Premier League,17,2003-08-09,,Wellington United,Lower Hutt City,0,2,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2003:9|rsssf:nz03:1541,,data e rodada da RSSSF
-2003-0208,2003,Ligas regionais,Capital Premier League,1,2003-04-05,,Wellington United,Miramar Rangers B,2,0,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2003:9|rsssf:nz03:1344,,data e rodada da RSSSF
+2003-0208,2003,Ligas regionais,Capital Premier League,1,,,Wellington United,Miramar Rangers B,2,0,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2003:9|rsssf:nz03:1344,,rodada da RSSSF; data entre 5 e 6/04 (a página dá só o intervalo)
 2003-0209,2003,Ligas regionais,Capital Premier League,15,2003-07-26,,Wellington United,Petone,2,1,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2003:9|rsssf:nz03:1518,,data e rodada da RSSSF
-2003-0210,2003,Ligas regionais,Capital Premier League,5,2003-04-26,,Wellington United,Upper Hutt City,2,0,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2003:9|rsssf:nz03:1387,,data e rodada da RSSSF
+2003-0210,2003,Ligas regionais,Capital Premier League,5,,,Wellington United,Upper Hutt City,2,0,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2003:9|rsssf:nz03:1387,,rodada da RSSSF; data entre 26 e 27/04 (a página dá só o intervalo)
 2003-0211,2003,Ligas regionais,Capital Premier League,,,,Wellington United,Waterside Karori,1,0,,,,,,,Ultimate NZ Soccer,unzs:Capital_2003:9,,
 2003-0212,2003,Ligas regionais,Capital Premier League,,,,Wellington United,Wellington Olympic,2,1,,,,,,,Ultimate NZ Soccer,unzs:Capital_2003:9,,
 2003-0213,2003,Ligas regionais,Capital Premier League,,,,Wellington United,Western Suburbs,0,3,,,,,,,Ultimate NZ Soccer,unzs:Capital_2003:9,,

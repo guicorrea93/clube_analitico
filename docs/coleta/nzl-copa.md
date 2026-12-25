@@ -4,10 +4,10 @@ Gerado por `python coleta/nzl-copa/importar.py`. Pacote em `data/coleta/nzl-copa
 
 ## Resumo
 
-- 98 edições (1923 a 2026, sem 1937, 1941, 1942, 1943, 1944, 2020); 8361 jogos, 36712 gols, 4934 com autor.
+- 98 edições (1923 a 2026, sem 1937, 1941, 1942, 1943, 1944, 2020); 8360 jogos, 36706 gols, 4934 com autor.
   - parte 1 (1923-1964): 37 edições, 577 jogos, 2808 gols, 1763 com autor;
   - parte 2 (1965-1997): 33 edições, 4190 jogos, 17551 gols, 153 com autor;
-  - parte 3 (1998-2026): 28 edições, 3594 jogos, 16353 gols, 3018 com autor;
+  - parte 3 (1998-2026): 28 edições, 3593 jogos, 16347 gols, 3018 com autor;
 - Escopo aprovado pelo Guilherme em 16/12/2026 (docstring de `coleta/nzl-copa/edicoes.py`): de 1923 a 2026, todas as fases que as fontes têm, em três partes (1923-1964, 1965-1997, 1998-2026); 1952 com dois campeões (D-162); escanteios e cara ou coroa = empate com quem passou na observação; jogos repetidos separados.
 - Clubes: o critério da nzl-1 (troca de nome = um clube; fusão = outro); os que estão na nzl-1 com o nome de lá; o link da Wikipédia não decide (docstring de `coleta/nzl-copa/clubes_copa.py`).
 
@@ -27,6 +27,7 @@ Gerado por `python coleta/nzl-copa/importar.py`. Pacote em `data/coleta/nzl-copa
 - `wikipedia:1949:148`: a RSSSF dá dois empates em 1-1 entre Petone e Waterside na eliminatória de Wellington e o Petone passando nos escanteios (1-0) no segundo; a Wikipédia só tem um dos jogos.
 - `wikipedia:1952:75`: a página põe todos os jogos em "Results", sem a fase; o Mangakino (Bay of Plenty) contra o North Shore (Auckland) uma semana antes da final da ilha Norte é o jogo entre as zonas (quartas de final); a página dá o Mangakino como representante da federação da Bay of Plenty.
 - `wikipedia:1963:384`: a Wikipédia dá 4-1, mas lista só 3 autores do North Shore; o Ultimate NZ Soccer e a RSSSF dão 3-1.
+- `rsssf:nz04:1384`: descartado.
 - `unzs:1965:42:1`: RSSSF nz65, seção de Wanganui: "Final: Wanganui United 1-0 Western Suburbs"; o Western Suburbs de Wellington já tinha caído na 2ª fase (Northern (Wellington) 6-2 Western Suburbs).
 - `unzs:1968:13:1`: o "Northern" do Lower Hutt City (Wellington) é o Northern de Wellington (1965-1971), não o Northern AFC de Dunedin, que joga a 3ª fase.
 - `rsssf:nz05:384`: RSSSF nz05: "Navy lbd Three Kings United" no "Round 1" Northern, que é a 2ª fase do pacote (a 1ª é a preliminar do Ultimate NZ Soccer); o Three Kings joga a 3ª fase.
@@ -242,7 +243,7 @@ Nomes da RSSSF e da Wikipédia que não casaram com nenhum jogo do Ultimate NZ S
 | 2001 | 135 | 574 | 54 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Mount Wellington | Central United | final e semifinais iguais nas fontes |
 | 2002 | 135 | 528 | 20 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Napier City Rovers | Tauranga City | final e semifinais iguais nas fontes |
 | 2003 | 130 | 513 | 50 | Fase preliminar, 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Mount Wellington | Melville United | final e semifinais iguais nas fontes |
-| 2004 | 133 | 600 | 54 | Fase preliminar, 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Miramar Rangers | Waitakere City | final e semifinais iguais nas fontes |
+| 2004 | 132 | 594 | 54 | Fase preliminar, 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Miramar Rangers | Waitakere City | final e semifinais iguais nas fontes |
 | 2005 | 128 | 569 | 56 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Central United | Marist Palmerston North | final e semifinais iguais nas fontes |
 | 2006 | 136 | 590 | 0 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Western Suburbs | Eastern Suburbs | final e semifinais iguais nas fontes |
 | 2007 | 122 | 526 | 0 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Central United | Western Suburbs | final e semifinais iguais nas fontes |

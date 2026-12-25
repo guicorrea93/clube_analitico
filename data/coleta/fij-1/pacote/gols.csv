@@ -19,6 +19,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0015,Ba FC,Josaisa Bukalidi,,,normal,RSSSF
 2004-0015,Ba FC,Josaisa Bukalidi,88,,normal,RSSSF
 2004-0015,Ba FC,Keni Doidoi,,,penalti,RSSSF
+2004-0023,Nadi,Veresa Toma,,,normal,RSSSF
+2004-0023,Nadi,Veresa Toma,,,normal,RSSSF
+2004-0023,Nadi,Ovini Duguca,,,normal,RSSSF
+2004-0023,Nadi,Thomas Robert,,,normal,RSSSF
+2004-0036,Lautoka,Osea Vakatalesau,,,normal,RSSSF
+2004-0036,Lautoka,Osea Vakatalesau,,,normal,RSSSF
+2004-0036,Lautoka,Vijendra Deepak,,,normal,RSSSF
 2004-0037,Nadi,Ovini Duguca,,,penalti,RSSSF
 2005-0067,Ba FC,Alvin Avinesh,17,,normal,RSSSF
 2007-0046,Labasa,Maciu Dunadamu,10,,normal,RSSSF
@@ -40,6 +47,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0059,Ba FC,Tuimasi Manuca,,,normal,RSSSF
 2007-0060,Ba FC,Tuimasi Manuca,80,,normal,RSSSF
 2007-0061,Labasa,Maciu Dunadamu,29,,normal,RSSSF
+2007-0062,Navua,Valerio Nawatu,,,normal,RSSSF
+2007-0062,Navua,Valerio Nawatu,,,normal,RSSSF
 2007-0063,Nadi,Marika Madigi,65,,normal,RSSSF
 2007-0063,Nadi,Marika Madigi,70,,normal,RSSSF
 2007-0065,Nadi,Peniasi Vakasaukuru,36,,normal,RSSSF
@@ -63,9 +72,16 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0082,Rewa,Posiano Kalisito,,,normal,RSSSF
 2008-0001,Labasa,Navin Reddy,44,,normal,RSSSF
 2008-0001,Labasa,Pita Bolaitoga,90,,normal,RSSSF
+2008-0002,Navua,Esala Ali,,,normal,RSSSF
+2008-0002,Navua,Esala Ali,,,normal,RSSSF
+2008-0002,Navua,Monit Chand,,,normal,RSSSF
+2008-0002,Navua,Rajnesh Raju,,,normal,RSSSF
+2008-0002,Navua,Rajnesh Raju,,,normal,RSSSF
 2008-0004,Suva,Sedrick Dutt,2,,normal,RSSSF
 2008-0004,Suva,Sedrick Dutt,65,,normal,RSSSF
 2008-0009,Labasa,Pita Bolaitoga,,,normal,RSSSF
+2008-0013,Nadroga,Epeli Saukuru,,,normal,RSSSF
+2008-0013,Nadroga,Epeli Saukuru,,,normal,RSSSF
 2008-0014,Navua,Monit Chand,,,normal,RSSSF
 2008-0015,Nadi,Uraia Loki,5,,normal,RSSSF
 2008-0016,Suva,Seimata Chillia,,,normal,RSSSF
@@ -78,6 +94,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0022,Suva,Leone Damudamu,,,normal,RSSSF
 2008-0022,Suva,Ni Vanuatuan Seimata Chillia,,,normal,RSSSF
 2008-0026,Rewa,Lisala Veitikula,49,,normal,RSSSF
+2008-0027,Lautoka,Netani Momoivalu,,,normal,RSSSF
+2008-0027,Lautoka,Netani Momoivalu,,,normal,RSSSF
+2008-0027,Lautoka,Jone Vono Junior,,,normal,RSSSF
+2008-0027,Lautoka,Marika Madigi,,,normal,RSSSF
+2008-0027,Lautoka,Ratu Meli Tabuaqili,,,normal,RSSSF
+2008-0030,Nadi,Kamlesh Krishna,,,normal,RSSSF
+2008-0030,Nadi,Kamlesh Krishna,,,normal,RSSSF
+2008-0030,Nadi,Uraia Loki,,,normal,RSSSF
+2008-0030,Nadi,Tevita Cokocokovata,,,normal,RSSSF
 2008-0034,Navua,Pranil Chand,,,penalti,RSSSF
 2008-0035,Ba FC,Maviliko Nakama,24,,normal,RSSSF
 2008-0035,Ba FC,Maviliko Nakama,90,,normal,RSSSF
@@ -103,12 +128,45 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0069,Labasa,Taniela Waqa,,,penalti,RSSSF
 2008-0077,Navua,Thomas Vulivuli,,,normal,RSSSF
 2008-0077,Navua,Simione Maikali,,,normal,RSSSF
+2008-0078,Navua,Apisai Smith,,,normal,RSSSF
+2008-0078,Navua,Apisai Smith,,,normal,RSSSF
+2008-0078,Navua,Apisai Smith,,,normal,RSSSF
+2008-0078,Navua,Apisai Smith,,,normal,RSSSF
+2008-0078,Navua,Simione Maikali,,,normal,RSSSF
+2008-0079,Nasinu,Aldrine Kilua,,,normal,RSSSF
+2008-0079,Nasinu,Aldrine Kilua,,,normal,RSSSF
+2008-0079,Nasinu,Nathan Kumar,,,normal,RSSSF
+2008-0080,Navua,Simione Tamanisau,,,normal,RSSSF
+2008-0080,Navua,Simione Tamanisau,,,normal,RSSSF
+2008-0080,Navua,Simione Tamanisau,,,normal,RSSSF
+2008-0080,Navua,Shonal Sharma,,,normal,RSSSF
+2008-0080,Navua,Shonal Sharma,,,normal,RSSSF
+2008-0080,Navua,Thomas Vulivuli,,,normal,RSSSF
+2008-0080,Navua,Seveci Rokotakala,,,normal,RSSSF
+2008-0080,Navua,Pranil Chand,,,normal,RSSSF
+2008-0080,Navua,Epeli Saukuru,,,normal,RSSSF
+2008-0082,Nadroga,Navitalei Tawake,,,normal,RSSSF
+2008-0082,Nadroga,Navitalei Tawake,,,normal,RSSSF
+2009-0007,Nasinu,Sumit Kumar,,,normal,RSSSF
+2009-0007,Nasinu,Sumit Kumar,,,normal,RSSSF
+2009-0007,Nasinu,Nathan Kumar,,,normal,RSSSF
+2009-0007,Nasinu,Dinesh Mudaliar,,,normal,RSSSF
+2009-0007,Nasinu,Sandeep Nair,,,normal,RSSSF
 2009-0009,Navua,Alvin Avinesh,53,,normal,RSSSF
 2009-0014,Navua,Joseph Nimariau,87,,normal,RSSSF
 2009-0015,Suva,Rohit Chand,,,normal,RSSSF
 2009-0015,Suva,Apisalome Turuva,,,normal,RSSSF
 2009-0015,Suva,Maciu Tuilau,,,normal,RSSSF
+2009-0016,Nasinu,Binesh Kumar,,,normal,RSSSF
+2009-0016,Nasinu,Binesh Kumar,,,normal,RSSSF
 2009-0022,Nasinu,Aldrine Kilua,,,normal,RSSSF
+2009-0024,Lautoka,Jone Vono Junior,,,normal,RSSSF
+2009-0024,Lautoka,Jone Vono Junior,,,normal,RSSSF
+2009-0024,Lautoka,Keni Doidoi,,,normal,RSSSF
+2009-0024,Lautoka,Samuela Kautoga,,,normal,RSSSF
+2009-0024,Lautoka,Samuela Kautoga,,,normal,RSSSF
+2009-0024,Lautoka,Kamal Hassan,,,normal,RSSSF
+2009-0024,Lautoka,Laisenia Tuba,,,normal,RSSSF
 2009-0027,Nadroga,Archie Watkins,,,normal,RSSSF
 2009-0027,Nadroga,Jone Rounds Junior},,,normal,RSSSF
 2009-0028,Lautoka,Isimeli Naresia,,,normal,RSSSF
@@ -122,10 +180,26 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0034,Rewa,Kelepi Qaqa,,,normal,RSSSF
 2009-0037,Nadroga,Luke Rawadamu,,,normal,RSSSF
 2009-0037,Nadroga,Sumeet Krishan,,,normal,RSSSF
+2009-0042,Ba FC,Petero Dauniseka,,,normal,RSSSF
+2009-0042,Ba FC,Shamil Rao,,,normal,RSSSF
+2009-0042,Ba FC,Josaia Bukalidi,,,normal,RSSSF
+2009-0042,Ba FC,Malakai Tiwa,,,normal,RSSSF
+2009-0042,Ba FC,Malakai Tiwa,,,normal,RSSSF
+2009-0045,Navua,Simione Tamanisau,,,normal,RSSSF
+2009-0045,Navua,Simione Tamanisau,,,normal,RSSSF
+2009-0045,Navua,Simione Tamanisau,,,normal,RSSSF
+2009-0045,Navua,Alvin Avinesh,,,penalti,RSSSF
+2009-0045,Navua,Rajneel Chand,,,normal,RSSSF
+2009-0045,Navua,Joseph Nimariau,,,normal,RSSSF
+2009-0045,Navua,Pita Bolaitoga,,,normal,RSSSF
 2009-0049,Ba FC,Josaia Bukalidi,,,normal,RSSSF
 2009-0049,Ba FC,Maciu Dunadamu,,,normal,RSSSF
 2009-0055,Nadroga,Jonas Nacewa,,,normal,RSSSF
 2009-0055,Nadroga,Archie Watkins,,,normal,RSSSF
+2009-0060,Suva,Krishna Sami,,,normal,RSSSF
+2009-0060,Suva,Krishna Sami,,,normal,RSSSF
+2009-0060,Suva,Lisala Vetaukula,,,normal,RSSSF
+2009-0060,Suva,Nemani Qoli,,,normal,RSSSF
 2009-0061,Lautoka,Keni Doidoi,25,,normal,RSSSF
 2009-0062,Navua,Jesoni Takala,40,,normal,RSSSF
 2009-0062,Navua,Pita Bolaitoga,58,,normal,RSSSF
@@ -141,6 +215,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0069,Tavua,Horace Moore,,,normal,RSSSF
 2009-0069,Tavua,Sikeli Ralulu,,,normal,RSSSF
 2009-0071,Lautoka,Keni Doidoi,,,normal,RSSSF
+2009-0072,Navua,Pranil Chand,,,normal,RSSSF
+2009-0072,Navua,Alvin Avinesh,,,normal,RSSSF
+2009-0072,Navua,Jesoni Takala,,,normal,RSSSF
+2009-0072,Navua,Jesoni Takala,,,normal,RSSSF
+2009-0072,Navua,Simione Maikali,,,normal,RSSSF
 2009-0074,Lautoka,Jone Vono Junior,4,,normal,RSSSF
 2009-0074,Lautoka,Jone Vono Junior,69,,normal,RSSSF
 2009-0074,Lautoka,Taniela Waqa Junior,22,,contra,RSSSF
@@ -150,6 +229,16 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0076,Lautoka,Kamal Hassan,,,normal,RSSSF
 2009-0076,Lautoka,Valerio Nawatu,,,normal,RSSSF
 2009-0076,Lautoka,Jone Vono Jnr,,,normal,RSSSF
+2009-0079,Ba FC,Maciu Dundamu,,,normal,RSSSF
+2009-0079,Ba FC,Maciu Dundamu,,,normal,RSSSF
+2009-0079,Ba FC,Maciu Dundamu,,,normal,RSSSF
+2009-0079,Ba FC,Maciu Dundamu,,,normal,RSSSF
+2009-0079,Ba FC,Shalen Lal,,,normal,RSSSF
+2009-0079,Ba FC,Shalen Lal,,,normal,RSSSF
+2009-0079,Ba FC,Shalen Lal,,,normal,RSSSF
+2009-0079,Ba FC,Malakai Tiwa,,,normal,RSSSF
+2009-0079,Ba FC,Josaia Bukalidi,,,normal,RSSSF
+2009-0079,Ba FC,Petero Dauniseka,,,normal,RSSSF
 2009-0080,Lautoka,Keni Doidoi,12,,penalti,RSSSF
 2009-0083,Navua,Taniela Waqa,30,,normal,RSSSF
 2009-0084,Lautoka,Keni Doidoi,13,,normal,RSSSF
@@ -157,6 +246,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0084,Lautoka,Samuela Vula,81,,penalti,RSSSF
 2009-0084,Lautoka,Valerio Nawatu,83,,normal,RSSSF
 2009-0087,Rewa,Epeli Saukuru,89,,normal,RSSSF
+2009-0089,Nadi,Mohammed Salmeen,,,normal,RSSSF
+2009-0089,Nadi,Mohammed Salmeen,,,normal,RSSSF
+2009-0089,Nadi,Viliame Toma,,,normal,RSSSF
+2009-0089,Nadi,Viliame Toma,,,normal,RSSSF
 2010-0002,Labasa,Ajesh Narayan,67,,normal,RSSSF
 2010-0005,Rewa,Simione Tamanisau,52,,normal,RSSSF
 2010-0005,Rewa,Ratu Veresa Toma,83,,normal,RSSSF
@@ -172,6 +265,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0015,Labasa,Joseph Nimariau,,,normal,RSSSF
 2010-0015,Labasa,Misaele Draunibaka,,,normal,RSSSF
 2010-0015,Labasa,Ilisoni Laqaivou,,,normal,RSSSF
+2010-0018,Lautoka,Kamal Hassan,,,normal,RSSSF
+2010-0018,Lautoka,Kamal Hassan,,,normal,RSSSF
+2010-0018,Lautoka,Kamal Hassan,,,normal,RSSSF
+2010-0018,Lautoka,Kamal Hassan,,,normal,RSSSF
+2010-0018,Lautoka,Osea Vakatalesau,,,normal,RSSSF
+2010-0018,Lautoka,Osea Vakatalesau,,,normal,RSSSF
+2010-0018,Lautoka,Lorima Dau,,,normal,RSSSF
 2010-0021,Suva,Krishna Sami,35,,normal,RSSSF
 2010-0022,Navua,Siga Ali,,,normal,RSSSF
 2010-0022,Navua,Monit Chand,,,normal,RSSSF
@@ -181,14 +281,39 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0026,Ba FC,Avinesh Swamy,,,normal,RSSSF
 2010-0027,Nadi,Lekima Gonerau,,,normal,RSSSF
 2010-0027,Nadi,Sagar Kumar,,,normal,RSSSF
+2010-0032,Rewa,Jesoni Takala,,,normal,RSSSF
+2010-0032,Rewa,Jesoni Takala,,,normal,RSSSF
+2010-0032,Rewa,Veresa Toma,,,normal,RSSSF
+2010-0032,Rewa,James Naka,,,normal,RSSSF
 2010-0033,Navua,Maciu Dundamu,62,,normal,RSSSF
 2010-0033,Navua,Sheik Moshin,68,,normal,RSSSF
+2010-0034,Ba FC,Malakai Tiwa,,,normal,RSSSF
+2010-0034,Ba FC,Malakai Tiwa,,,normal,RSSSF
+2010-0034,Ba FC,Malakai Tiwa,,,normal,RSSSF
+2010-0034,Ba FC,Malakai Tiwa,,,normal,RSSSF
+2010-0034,Ba FC,Shalen Lal,,,normal,RSSSF
+2010-0034,Ba FC,Josaia Bukalidi,,,normal,RSSSF
+2010-0034,Ba FC,Josaia Bukalidi,,,normal,RSSSF
 2010-0038,Rewa,Jesoni Takala,19,,normal,RSSSF
 2010-0038,Rewa,James Naka,21,,normal,RSSSF
 2010-0038,Rewa,Ratu Veresa Toma,26,,normal,RSSSF
 2010-0038,Rewa,Ratu Veresa Toma,57,,normal,RSSSF
+2010-0039,Ba FC,Malakai Tiwa,,,normal,RSSSF
+2010-0039,Ba FC,Malakai Tiwa,,,normal,RSSSF
+2010-0039,Ba FC,Malakai Tiwa,,,normal,RSSSF
+2010-0039,Ba FC,Malakai Tiwa,,,normal,RSSSF
+2010-0039,Ba FC,Malakai Kenahewe,,,normal,RSSSF
+2010-0039,Ba FC,Shalen Lal,,,normal,RSSSF
+2010-0039,Ba FC,Shalen Lal,,,normal,RSSSF
+2010-0039,Ba FC,Ronil Kumar,,,normal,RSSSF
+2010-0039,Ba FC,Ronil Kumar,,,normal,RSSSF
+2010-0039,Ba FC,Petero Dauniseka,,,normal,RSSSF
+2010-0039,Ba FC,Maveliko Nakama,,,normal,RSSSF
 2010-0040,Nadi,Lekima Gonerau,15,,normal,RSSSF
 2010-0040,Nadi,Uraia Loki,61,,normal,RSSSF
+2010-0042,Suva,Joseph Mishra,,,normal,RSSSF
+2010-0042,Suva,Joseph Mishra,,,normal,RSSSF
+2010-0042,Suva,Krishna Sami,,,normal,RSSSF
 2010-0043,Navua,Siga Ali,51,,normal,RSSSF
 2010-0043,Navua,Simione Maikali,65,,normal,RSSSF
 2010-0047,Lautoka,Alvin Avinesh,50,,normal,RSSSF

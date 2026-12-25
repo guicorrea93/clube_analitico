@@ -34,6 +34,12 @@ CORRIGE: dict[tuple, tuple[dict, str] | None] = {
     ("vanuatu2019", 171): ({"gm": 0, "gv": 1, "especial": "", "data": "2019-03-30", "nota": ""},
                            "placar e data do ogol (jogo 6893651, rodada 14); a RSSSF dá só quem venceu, em \"[Feb 9?]\", e a tabela "
                            "dela conta o jogo sem os gols"),
+    # RC5-212: com o jogo da rodada 14 em 30/03 (VAN2-004), o Tupuji Imere ficava com 2 jogos no dia; o ogol dá o 4-1 sobre o
+    # Ifira, da rodada 13, em 23/03 (jogo 6893650)
+    ("vanuatu2019", 167): ({"data": "2019-03-23"}, "data do ogol (jogo 6893650, rodada 13); a RSSSF põe o jogo em 30/03, o dia da "
+                                                   "rodada 14, em que o Tupuji Imere jogou com o ABM Galaxy"),
+    ("vanuatu2019", 156): ({"data": "2019-03-16"}, "data do ogol (jogo 6893645, rodada 12); a RSSSF põe o jogo em 23/03, o dia em que "
+                                                   "o Ifira jogou com o Tupuji Imere (rodada 13, ogol 6893650)"),
     ("vanuatu2018", 154): ({"gm_of": 0, "gv_of": 3}, "W.O. dado ao Shepherds United por 0-3, não 0-1: a decisão de 17/04 deu 0-1 e a "
                                                     "de 17/05 mudou para 0-3 (regulamento), o que deu o título ao Tupuji Imere no saldo "
                                                     "(nota da página; a tabela final conta o 0-3)"),
@@ -72,6 +78,8 @@ REORDENA: dict[str, tuple[list[str], str]] = {
 }
 
 EXPLICACOES: dict[str, str] = {
+    "2018/19": "o Tupuji Imere 0-1 ABM Galaxy da rodada 14 tem o placar do ogol (VAN2-004); a tabela da RSSSF conta o jogo sem "
+               "os gols (\"[*] missing goals of match round 14\"): 1 gol a menos para os dois na tabela",
     "2011/12": "os jogos são do ogol; a tabela da RSSSF difere em 1 gol no Spirit 08 e no Teouma Academy, do mesmo jogo (Spirit 08 "
                "4-0 Teouma Academy, 26/11/2011: a tabela conta 3-0); pontos e V/E/D iguais nos 8 clubes",
 }

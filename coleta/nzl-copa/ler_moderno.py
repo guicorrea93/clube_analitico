@@ -157,7 +157,10 @@ def ler_rsssf(ano: int, pagina: Path | None = None):
         if not s or re.fullmatch(r"[-=_~ ]+", s):
             ctx[k] = (regiao, rodada)
             continue
-        if (m := re.match(r"^([A-Z][A-Za-z' .&/()-]+?)(?: Region)?:\s*$", s)) and not re.match(r"^(Final|Replay|SUMMARY|For )", s) \
+        if re.search(r"(?i)\bplay-?off\b.*:\s*$", s) and not re.match(r"^[A-Z][A-Za-z' .&/()-]+? Region:", s):
+            # "[*] Additional play-off:" (1971, Southland x Otago) não é da região de cima (revisão de 25/12/2026, NZLC-017)
+            regiao, ult_rodada = "", False
+        elif (m := re.match(r"^([A-Z][A-Za-z' .&/()-]+?)(?: Region)?:\s*$", s)) and not re.match(r"^(Final|Replay|SUMMARY|For )", s) \
                 and len(m.group(1).split()) <= 4:   # "For results from rounds prior to the quarter-finals see:" não é região
             regiao = m.group(1).strip()
             dentro = dentro or ult_rodada
@@ -372,6 +375,9 @@ def _combina(b) -> None:
         b.data = data_rsssf.data
         nd = re.findall(r"data aproximada \(RSSSF[^)]*\)", data_rsssf.nota or "")
         b.nota = "; ".join(x for x in [b.nota, "data da RSSSF"] + nd if x)
+    elif not b.data and data_rsssf is not None and (ni := re.findall(r"data entre [^()]*\(a página dá só o intervalo\)",
+                                                                     data_rsssf.nota or "")):
+        b.nota = "; ".join(x for x in [b.nota] + ni if x)   # o intervalo da RSSSF, sem data (D-228)
     # a RSSSF às vezes soma os pênaltis ao placar ("6-5" = 1-1 e 5-4 nos pênaltis) ou dá só o dos pênaltis ("3-4" para o
     # 2-2 e 3-4 nos pênaltis): é o mesmo placar da base
     if b.gm is not None and b.gm == b.gv and b.pen_m is not None:

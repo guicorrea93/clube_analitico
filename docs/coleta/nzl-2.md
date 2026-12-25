@@ -188,7 +188,7 @@ Gerado por `python coleta/nzl-2/importar.py`. Pacote em `data/coleta/nzl-2/pacot
 - 1999, Central League: Waterside Karori 22/16/3/3/59/26/51 x jogos 22/16/3/3/59/25/51; Paraparaumu United 22/13/3/6/66/27/42 x jogos 22/13/3/6/65/27/42
 - 1999, Southern League Sul: Dunedin Technical B 18/15/2/1/58/15/47 x jogos 18/15/2/1/68/15/47; Caversham B 18/12/2/4/44/16/38 x jogos 18/12/2/4/42/16/38; Mosgiel 18/9/0/9/46/29/27 x jogos 18/9/0/9/47/29/27; Waihopai 18/3/1/14/32/52/10 x jogos 18/2/1/15/29/55/7; Timaru City 18/0/0/18/11/106/0 x jogos 18/1/0/17/14/102/3
 - 2000: 242 jogos das ligas regionais com a data da RSSSF
-- 2001: 207 jogos das ligas regionais com a data da RSSSF
+- 2001: 206 jogos das ligas regionais com a data da RSSSF
 - 2001, Football South Premier League: Roslyn-Wakari 18/4/2/11/18/55/14 x jogos 18/4/2/12/18/55/14
 - 2002: 327 jogos das ligas regionais com a data da RSSSF
 - 2002, Capital Premier League: Wellington Marist 18/3/5/10/24/50/11 x jogos 18/3/5/10/24/50/14

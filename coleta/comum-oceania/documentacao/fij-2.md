@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Jogos:** 526 (522 com placar); **gols:** 1617; **gols com autor:** 17 (1%); **cartões:** 0.
 - **Clubes:** 18; **artilheiros:** 2 edições com artilheiro (5 linhas, com empates).
 - **Classificação final:** 26 edições; **tabelas publicadas guardadas para conferência:** 207 linhas.
-- **No banco:** sim; **último commit do pacote:** fe0dc4e07.
+- **No banco:** sim; **último commit do pacote:** 54b4adaf9.
 - **Observação da competição:** 2º nível da liga dos distritos de Fiji (Senior Division, Premier League (Second Level), Premier Division e, desde 2015, Senior League), nos 26 anos com fonte entre 1985 e 2026: as zonas regionais (Norte, Oeste e Sul; Viti Levu e Vanua Levu) são os grupos da 1ª fase, e o campeão sai da final entre os campeões das zonas (ou de um triangular/quadrangular). Até 2012 o campeão jogava a repescagem com o último da 1ª divisão (fora da competição, só na observação); desde 2014 sobe direto. Jogos completos em 2013 e de 2019 a 2026 (menos 2022); RSSSF, a plataforma de resultados da federação e da OFC e a Wikipédia.
 
 ## 2. Edições, fontes e regras
@@ -66,9 +66,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1980s | 2 | 3 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 2 | 12 | 83% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1990s | 2 | 12 | 58% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 7 | 61 | 100% | 0% | 7% | 54% | 56% | 0% | 7% | 0.0 |
-| 2010s | 8 | 151 | 80% | 20% | 28% | 44% | 23% | 0% | 1% | 0.0 |
+| 2010s | 8 | 151 | 79% | 20% | 28% | 44% | 23% | 0% | 1% | 0.0 |
 | 2020s | 7 | 299 | 100% | 66% | 96% | 69% | 4% | 0% | 0% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na Oceania: nenhuma fonte em lote tem.
@@ -287,10 +287,6 @@ Uso: clube(nome, ano) -> nome de exibição (ou None).
 - Cinco jogos viraram "awd" com o placar da tabela publicada (2019, 2020, 2025), sem o motivo na fonte: confirmar.
 - 2026: 5 linhas da tabela não fecham com os jogos da plataforma da federação (ficam os placares dos jogos); 2018 só com o campeão (Nasinu, "Promoted"); 2021 com campeão sem final.
 - Os artilheiros das zonas da plataforma (2019-2026) não entraram.
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/fij-2.md`):
-
-- FIJ2-011 (baixa) D artilheiros — 2020, 2024, 2026: A lista de artilheiros das zonas da plataforma e a Wikipédia en fecham em 2026: Henry Rabuka (Dreketi), Lisala Bonatoba (Seaqaqa), Ratu Dau (Tavua) e Sahil Naresh (Lami), 6 gols cada ('Play-off goals don't count'). A Wik
 
 ## 10. Arquivos e comandos
 

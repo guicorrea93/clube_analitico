@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 ## 1. O que temos
 
 - **Edições:** 98, de 1923 a 2026; 0 sem jogos.
-- **Jogos:** 8361 (8295 com placar); **gols:** 36712; **gols com autor:** 4934 (13%); **cartões:** 0.
+- **Jogos:** 8360 (8294 com placar); **gols:** 36706; **gols com autor:** 4934 (13%); **cartões:** 0.
 - **Clubes:** 662; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 98 edições; **tabelas publicadas guardadas para conferência:** 0 linhas.
-- **No banco:** sim; **último commit do pacote:** 009556282.
+- **No banco:** sim; **último commit do pacote:** fa25fa5c8.
 - **Observação da competição:** Copa nacional da Nova Zelândia, de 1923 a 2026 (sem 1937, 1941-1944 e 2020; a de 2021 teve a final em março de 2022). De 1923 a 1964, os jogos que a Wikipédia traz (eliminatórias regionais incompletas; das quartas, ou das finais das ilhas, em diante quase completos); de 1965 a 2026, todas as fases (Ultimate NZ Soccer, conferido com a RSSSF e a Wikipédia). 1952 com dois campeões (taça dividida, D-162).
 
 ## 2. Edições, fontes e regras
@@ -54,8 +54,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 10 | 612 | 24% | 0% | 0% | 18% | 5% | 1% | 14% | 0.0 |
 | 1970s | 10 | 1199 | 1% | 0% | 0% | 1% | 0% | 0% | 1% | 0.0 |
 | 1980s | 10 | 1372 | 1% | 0% | 0% | 1% | 0% | 0% | 1% | 0.0 |
-| 1990s | 10 | 1409 | 10% | 0% | 0% | 1% | 0% | 0% | 1% | 0.0 |
-| 2000s | 10 | 1306 | 88% | 0% | 0% | 2% | 0% | 0% | 7% | 0.0 |
+| 1990s | 10 | 1409 | 9% | 0% | 0% | 1% | 0% | 0% | 1% | 0.0 |
+| 2000s | 10 | 1305 | 55% | 0% | 0% | 2% | 0% | 0% | 7% | 0.0 |
 | 2010s | 10 | 1278 | 76% | 0% | 0% | 62% | 0% | 0% | 16% | 0.0 |
 | 2020s | 6 | 750 | 98% | 0% | 0% | 98% | 81% | 1% | 48% | 0.0 |
 
@@ -534,7 +534,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/nzl-copa/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 66)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 67)
 
 - **wikipedia:1925:491:** ({'especial': 'wo_v'}, '"RSA won by default": W.O. a favor do Palmerston North RSA')
 - **wikipedia:1925:571:** ({'especial': 'wo_v'}, '"RSA won by default": W.O. a favor do Palmerston North RSA')
@@ -544,6 +544,7 @@ Registradas em `coleta/nzl-copa/explicacoes.py`; cada uma também aparece no rel
 - **wikipedia:1949:148:** ({'grupo': 'Wellington', 'nota': 'jogo repetido (de novo 1-1)'}, 'a RSSSF dá dois empates em 1-1 entre Petone e Waterside na eliminatória de Wellington e o Petone passando nos escanteios (1-0) no segundo; a Wikipédia só tem um dos jogos')
 - **wikipedia:1952:75:** ({'fase': 'Quartas de final', 'grupo': ''}, 'a página põe todos os jogos em "Results", sem a fase; o Mangakino (Bay of Plenty) contra o North Shore (Auckland) uma semana antes da final da ilha Norte é o jogo entre as zonas (quartas de final); a página dá o Mangakino como representante da federação da Bay of Plenty')
 - **wikipedia:1963:384:** ({'gm': 3, 'nota': ''}, 'a Wikipédia dá 4-1, mas lista só 3 autores do North Shore; o Ultimate NZ Soccer e a RSSSF dão 3-1')
+- **rsssf:nz04:1384:** None
 - **unzs:1965:42:1:** ({'visitante': 'Western Suburbs (Wanganui)'}, 'RSSSF nz65, seção de Wanganui: "Final: Wanganui United 1-0 Western Suburbs"; o Western Suburbs de Wellington já tinha caído na 2ª fase (Northern (Wellington) 6-2 Western Suburbs)')
 - **unzs:1968:13:1:** ({'visitante': 'Northern (Wellington)'}, 'o "Northern" do Lower Hutt City (Wellington) é o Northern de Wellington (1965-1971), não o Northern AFC de Dunedin, que joga a 3ª fase')
 - **rsssf:nz05:384:** ({'fase_certa': '2ª fase'}, 'RSSSF nz05: "Navy lbd Three Kings United" no "Round 1" Northern, que é a 2ª fase do pacote (a 1ª é a preliminar do Ultimate NZ Soccer); o Three Kings joga a 3ª fase')
@@ -703,16 +704,11 @@ Uso: clube(nome, ano, alvo=None) -> nome de exibição (ou None). alvo = artigo 
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/nzl-copa.md`):
 
-- NZLC-003 (media) C jogos (W.O. gravado como vitória 2-0) — 1965-2023 (16 edições): RSSSF nz65 ... nz2023 (lista com a linha de cada um em revisao/NZLC/wo_como_placar.txt); RSSSF nz05: "Roslyn Wakari wbd Queenstown recorded as a 2-0 win" (o 2-0 é o registro do W.O.); Wikipédia "2023 Chatham Cup": score 
 - NZLC-005 (media) C jogos (vencedor que não bate com a fase seguinte) — 1979; 1987; 1989; 2000; 1964; 1972; 1999: RSSSF nz79: "Porirua City 1-13 Victoria University"; RSSSF nz87: "Massey University bt Red Sox" (o UNZS dá 1-2) | SUGESTÃO: 1979-0012 mandante "Porirua City" (clube à parte); 1987-0056 vitória do Massey sem placar conhec
-- NZLC-006 (media) E clubes (nome automático duplicado: nota grudada ou grafia) — 1998; 2004; 2005; 2014; 2022: Ultimate NZ Soccer 2005 ("Western Suburbs | 0-2 | Petone | Wests won 3-0 but fielded an ineligible player"), 2022 ("Marist Palmerston North | 0-3* | Island Bay United | Marist won 4-3 but fielded ineligible player"); RSS
-- NZLC-014 (baixa) C datas (finais e jogos sem a data que a fonte tem) — 1992; 1997; 2015; 2022; 2023; 2024: Wikipédia 2022 ({{Start date|2022|9|11}}), 2023 ({{Start date|2023|9|10}}), "2024 Chatham Cup final" ({{Start date|2024|9|7}}), 1992 ("27 Sept. 1992"); RSSSF nz2015: final "[Sep 20]"; nz2022 "Final [Sep 11]" | SUGESTÃO: 
-- NZLC-015 (baixa) D autores (cartão lido como gol) — 2023 (e 1986, 2007): Wikipédia "2023 Chatham Cup": goals1 com "*di Palma {{yel|22}}" (só cartão) e "*M. Hearn {{goal|74}}, {{yel|90}}"; RSSSF nz86 1st leg "North Shore United 0-1 Mt Maunganui [Ferris 22]" | SUGESTÃO: no box com {{goal}}, só 
-- NZLC-016 (baixa) C jogos (decidido fora de campo sem "awd") — 2005; 2008; 2013; 2015; 2019; 2021; 2022 (e as desclassificações): Plano de coleta, "Jogos especiais / Decidido fora de campo": "resultado_especial awd. Os gols são o placar oficial; ficam vazios na derrota para os dois"; RSSSF nz2013 "both sides used unregistered players and were disqu
 - NZLC-017 (baixa) C jogos (grupo herdado nas fases nacionais) — 1971; 1979-2007: RSSSF nz79, nz86, nz71: os títulos regionais param antes das fases nacionais | SUGESTÃO: grupo vazio fora das eliminatórias regionais (ou só quando o UNZS também dá a região); mexer em: coleta/nzl-copa/ler_moderno.py (re
-- RC5-164 (baixa) C fases (jogo novo na fase errada) — 2005: RSSSF nz05 linha 382 'Navy lbd Three Kings United' está no 'Round 1' da região Northern, e todos os vizinhos dessa rodada (linhas 365-396) estão no pacote como '2ª fase' (a 1ª fase do UNZS é a preliminar); Three Kings 5-
-- RC5-165 (media) E clubes (homônimos de outra região ainda juntados) — 1965; 1968: RSSSF nz65 linhas 734-738 'Wanganui: Round 1 ... Final: Wanganui United 1-0 Western Suburbs' (seção de Wanganui; a tabela da liga de Wanganui, linha 137, tem 'Western Suburbs ... (Wanganui)'); o UNZS 1965 escreve 'Wester
-- RC5-166 (baixa) C jogos (regressão: grupo apagado nas rodadas regionais) — 1965-1981: RSSSF nz73: 'Central Region:' (linha 99) e logo 'Round 1' (101) com 'Naenae Old Boys 3-2 Christian Youth' (103): é rodada regional. Causa: em coleta/nzl-copa/ler_moderno.py, ler_rsssf(), 'regiao_na_rodada = bool(rodada)'
+- RC5-209 (media) C datas (data herdada da rodada anterior; regressão do NZLC-014) — 1998; 2009: RSSSF nz09 (texto de rsssf_oce.texto, linhas 203 'Round Two [May 16-23]', 304 'Round Four [Jun 13-20]', 322 'Round Five [Jun 28-Jul 5]') e nz98 (linha 430 'Quarter-finals [Jul 18/19]'). Causa: em rsssf_oce.ler(), o _DATA
+- RC5-210 (baixa) C datas (fim de semana '[May 7/8]' gravado como o 1º dia, sem nota) — 1999-2009; 2014 (e as ligas): RSSSF nz05 '[May 7/8]', nz07 '[Jun 30/Jul 1]', nz09 'Round One [Apr 25,26]': o jogo foi num dos dois dias; D-228 (jogo com intervalo de datas = sem data + 'data entre ...', em todas as coletas) | SUGESTÃO: tratar '[Mon D
+- RC5-211 (media) C jogos (jogo repetido em outra fase, com clube errado) — 2004: RSSSF nz04 linhas 1384-1385 'Whangarei Marist 1-5 Kerikeri [A Wallet - D Spake 3, C Taylor, T Valeski]', na mesma rodada do 'FC Whangarei 3-6 Papatoetoe' (linha 1371), que é a 2ª fase do pacote | SUGESTÃO: juntar o 2004-
 
 ## 10. Arquivos e comandos
 

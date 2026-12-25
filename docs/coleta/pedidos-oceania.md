@@ -1870,3 +1870,42 @@ na 1ª fase e o Ultimate NZ Soccer dá folga e 0-2 com o Technical na 2ª (a cop
 7. **Ids corrigidos (para a revisão reconferir):** TGAC-002, NCLC-004, RC5-162 e RC5-163.
 8. **Próxima:** as 4 partes do resto do parecer de 24/12 estão feitas. Falta a revisão reconferir (os ids estão nos 4
    recados "Revisão de 24/12, parte N") e o agente 1 recarregar.
+
+## Revisão de 25/12: D-228 e os consertos — 25/12/2026
+
+1. **O que foi feito:**
+   - **RC5-167 e RC5-210 (D-228 do Guilherme):** o jogo debaixo de um intervalo de datas fica sem data, com a nota "data
+     entre X e Y/MM (a página dá só o intervalo)", em todas as competições da Oceania (`rsssf_oce.intervalo`). Valem
+     "[Nov 1-2]", "[Sep 8-10?]", "[May 7/8]" e "[Apr 25,26]", na linha de data, no título da rodada ("Round 1 (Nov 1-2)") e
+     no título da fase ("Quarter-finals [Jul 18/19]"). A tah-copa também segue a regra. O "[early May]" continua sem data.
+     Jogos com a nota, por competição: nzl-copa 436, fij-1 260, nzl-1 172, tah-1 90, nzl-2 42, ncl-1 34, ncl-2 24, tah-copa
+     16, tah-2 5, cok-1 3, tga-1 2, fij-2 2. Ajustes:
+     - nzl-1: o leitor não pega mais o 1º dia do intervalo das linhas de cima;
+     - nzl-2: os jogos das ligas regionais de 2000-2002 guardam a rodada da RSSSF, sem a data;
+     - cok-1 2009: vale a data do ogol, com a nota "data do ogol (a RSSSF dá só o intervalo, entre 4 e 7/11)";
+     - ncl-2, tah-2, fij-2, tga-1 e asa-1 separam a nota do intervalo da nota da página.
+   - **RC5-209 (nzl-copa):** o título com intervalo ou barra ("Round Two [May 16-23]") não deixa mais os jogos de baixo com
+     a data da rodada de cima. Clubes com dois jogos no mesmo dia: de 62 para 0.
+   - **RC5-211 (nzl-copa):** sai o 2004-0102 "Whangarei 1-5 Kerikeri" (RSSSF nz04, linha 1384), que repetia o 2004-0069
+     Marist Whangarei 1-5 Kerikeri.
+   - **NZLC-017 (nzl-copa):** o 1971-0056 Invercargill United 3-1 Caversham fica sem grupo: o título "[*] Additional
+     play-off:" fecha a região de Wellington.
+   - **RC5-212 (van-2 2018/19):** pelo ogol, o Tupuji Imere 4-1 Ifira é de 23/03/2019 (jogo 6893650) e o Ifira 0-0 ABM
+     Galaxy é de 16/03 (jogo 6893645). A RSSSF dava os dois uma semana depois, no dia em que os clubes jogavam o jogo
+     seguinte. A conferência explica a diferença de 1 gol da tabela (o 0-1 do ogol da rodada 14). Clubes com dois jogos no
+     dia: de 1 para 0.
+   - **fij-1 2008 Navua 5-0 Nasinu:** o leitor de autores lê o número de gols entre parênteses ("Esala Ali (2)"). Os 5 gols
+     vão para o gols.csv, e mais 73 de outros jogos da fij-1 (2004, 2007, 2008...), 78 no total.
+2. **Commit:** "Coleta Oceania: revisão de 25/12 (D-228 e consertos)".
+3. **Teste de carga:** OK nos dois testes, nas 13 que mudaram (nzl-1, nzl-2, nzl-copa, tga-1, fij-1, fij-2, cok-1, tah-1,
+   tah-2, tah-copa, ncl-1, ncl-2, van-2).
+4. **Pedidos ao banco e ao painel (agente 1):** recarregar as que estão no site e mudaram desde 24/12: tah-1, fij-1, nzl-1,
+   ncl-1, png-1, sol-1, tga-1, asa-1, kir-1, van-2, cok-1, e as copas (nzl-copa, tah-copa, tga-copa, ncl-copa, cok-copa).
+5. **Decisões:**
+   - Do Guilherme (25/12): D-228 (intervalo sem data) e D-229 (NZLC-016 fica "wo").
+   - Do agente: quando o ogol dá o dia do jogo que a RSSSF põe num intervalo, vale o ogol, com a nota (cok-1 2009).
+6. **Ainda não feito:** NZL1-004 (sem fonte), NZLC-005 (pede o Papers Past), FIJC-002 (pede a imprensa de Fiji) e NZL2-009
+   (nada liga o Papanui Working Mens Club ao Parklands).
+7. **Ids corrigidos (para a revisão reconferir):** RC5-167, RC5-210, RC5-209, RC5-211, NZLC-017, RC5-212 e o fij-1 2008
+   Navua 5-0 Nasinu.
+8. **Próxima:** a revisão reconfere. A fase 4 só com o aviso do Guilherme.

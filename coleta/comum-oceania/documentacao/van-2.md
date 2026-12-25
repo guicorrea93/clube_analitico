@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Jogos:** 1067 (1059 com placar); **gols:** 3386; **gols com autor:** 107 (3%); **cartões:** 0.
 - **Clubes:** 20; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 17 edições; **tabelas publicadas guardadas para conferência:** 149 linhas.
-- **No banco:** sim; **último commit do pacote:** c930d3c16.
+- **No banco:** sim; **último commit do pacote:** 54b4adaf9.
 - **Observação da competição:** 2º nível de Vanuatu, que nunca teve 2ª divisão nacional: a 1ª divisão da liga de Port Vila (PVFA Lik - Premia Divisen; Super League desde 2024/25), que classifica para o campeonato nacional (National Soccer League, VFF Champions League: a van-1), de 2009/10 a 2025/26, uma edição por título da lista de campeões da RSSSF. Campeão o da temporada regular; o Top-4 de 2016 a 2019/20, que dava a vaga na Liga dos Campeões da OFC, é uma fase à parte, fora da tabela. As outras ligas das associações (Luganville e províncias) não têm fonte e ficam de fora; as edições de 1975 a 2009, quando a liga de Port Vila era a 1ª divisão de fato, ficam para depois.
 
 ## 2. Edições, fontes e regras
@@ -174,14 +174,17 @@ Registradas em `coleta/van-2/explicacoes.py`; cada uma também aparece no relat�
 - **vanuatu09 · 287:** «Moved Match [Mar 2]» → «Round 99 [Mar 2]»: jogo remarcado, de rodada desconhecida (o leitor o punha na 13ª)
 - **vanuatu2018 · 149:** «[Mar 2,3?]» → «[Mar 2 or 3]»: dois dias possíveis: os jogos ficam sem data, com "data: 2 ou 3/03" na observação (antes ficavam com 02/03)
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 3)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 5)
 
 - **ogol · 1977244:** ({}, 'o ogol dá 4-0; a tabela da RSSSF conta 3-0 (o Spirit 08 com 18 gols pró e o Teouma com 36 contra)')
 - **vanuatu2019 · 171:** ({'gm': 0, 'gv': 1, 'especial': '', 'data': '2019-03-30', 'nota': ''}, 'placar e data do ogol (jogo 6893651, rodada 14); a RSSSF dá só quem venceu, em "[Feb 9?]", e a tabela dela conta o jogo sem os gols')
+- **vanuatu2019 · 167:** ({'data': '2019-03-23'}, 'data do ogol (jogo 6893650, rodada 13); a RSSSF põe o jogo em 30/03, o dia da rodada 14, em que o Tupuji Imere jogou com o ABM Galaxy')
+- **vanuatu2019 · 156:** ({'data': '2019-03-16'}, 'data do ogol (jogo 6893645, rodada 12); a RSSSF põe o jogo em 23/03, o dia em que o Ifira jogou com o Tupuji Imere (rodada 13, ogol 6893650)')
 - **vanuatu2018 · 154:** ({'gm_of': 0, 'gv_of': 3}, 'W.O. dado ao Shepherds United por 0-3, não 0-1: a decisão de 17/04 deu 0-1 e a de 17/05 mudou para 0-3 (regulamento), o que deu o título ao Tupuji Imere no saldo (nota da página; a tabela final conta o 0-3)')
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 1)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 2)
 
+- **2018/19:** o Tupuji Imere 0-1 ABM Galaxy da rodada 14 tem o placar do ogol (VAN2-004); a tabela da RSSSF conta o jogo sem os gols ("[*] missing goals of match round 14"): 1 gol a menos para os dois na tabela
 - **2011/12:** os jogos são do ogol; a tabela da RSSSF difere em 1 gol no Spirit 08 e no Teouma Academy, do mesmo jogo (Spirit 08 4-0 Teouma Academy, 26/11/2011: a tabela conta 3-0); pontos e V/E/D iguais nos 8 clubes
 
 ### Identidade dos clubes
@@ -216,6 +219,10 @@ Uso: clube(nome, ano) -> nome de exibição (ou None).
 - A 1ª liga de Port Vila (Premia Divisen; Super League desde 2024/25) como 2º nível, 2009/10-2025/26 (17 edições); o Top-4 de 2016-2019/20 como fase à parte; as edições de 1975-2009 ficam para a fase 4.
 - 2009/10 com 27 dos 55 jogos e 2011/12 só com a tabela (limite da RSSSF).
 - Siaraga Port Vila separado do Siaraga de Luganville (van-1): confirmar; sem segunda fonte do campeão (o ogol 1748 não foi baixado; a Wikipédia tem títulos trocados).
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/van-2.md`):
+
+- RC5-212 (baixa) C datas / conferência (efeito do VAN2-004) — 2018/19: ogol (data/coleta/van-2/ogol/2018-19.json): rodada 13 Tupuji Imere 4-1 Ifira Black Bird em 23/03/2019 (jogo 6893650) e rodada 14 em 30/03; RSSSF vanuatu2019 linhas 166-167 '[Mar 30]' no jogo da rodada 13; a tabela da RSS
 
 ## 10. Arquivos e comandos
 

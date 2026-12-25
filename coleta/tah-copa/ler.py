@@ -144,10 +144,9 @@ def ler(ano: int) -> tuple[list[Jogo], list[str]]:
                 continue
             if nt or re.match(r"^(First|Second) Legs?", s):
                 mi = re.search(r"\[(" + "|".join(MESES) + r")[a-z]*\.? (\d{1,2})\s*-\s*(\d{1,2})\]", s)
-                if mi:   # o 1º dia, aproximado: a regra do leitor comum (revisão de 24/12/2026, RC5-167)
-                    md, ano_exp = (MESES[mi[1]], int(mi[2])), None
-                    md_int = md
-                    nota_data = f"data aproximada (RSSSF: de {int(mi[2])} a {int(mi[3])}/{MESES[mi[1]]:02d})"
+                if mi:   # sem data, com o intervalo na nota: a regra do leitor comum (D-228, 25/12/2026; RC5-167)
+                    md, ano_exp = None, None
+                    nota_data = f"data entre {int(mi[2])} e {int(mi[3])}/{MESES[mi[1]]:02d} (a página dá só o intervalo)"
                 continue
             if s.startswith("["):
                 if re.match(r"^\[(dates?\b|tba\b|(" + "|".join(MESES) + r")\b)", s):   # data que não serve ("[Mar ?]", "[Feb 15,16]")

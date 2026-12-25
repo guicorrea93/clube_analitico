@@ -26,6 +26,8 @@ Gerado por `python coleta/van-2/importar.py`. Pacote em `data/coleta/van-2/pacot
 - `vanuatu2018`, linha 149: "[Mar 2,3?]" -> "[Mar 2 or 3]": dois dias possíveis: os jogos ficam sem data, com "data: 2 ou 3/03" na observação (antes ficavam com 02/03).
 - `ogol`, linha 1977244: o ogol dá 4-0; a tabela da RSSSF conta 3-0 (o Spirit 08 com 18 gols pró e o Teouma com 36 contra).
 - `vanuatu2019`, linha 171: placar e data do ogol (jogo 6893651, rodada 14); a RSSSF dá só quem venceu, em "[Feb 9?]", e a tabela dela conta o jogo sem os gols.
+- `vanuatu2019`, linha 167: data do ogol (jogo 6893650, rodada 13); a RSSSF põe o jogo em 30/03, o dia da rodada 14, em que o Tupuji Imere jogou com o ABM Galaxy.
+- `vanuatu2019`, linha 156: data do ogol (jogo 6893645, rodada 12); a RSSSF põe o jogo em 23/03, o dia em que o Ifira jogou com o Tupuji Imere (rodada 13, ogol 6893650).
 - `vanuatu2018`, linha 154: W.O. dado ao Shepherds United por 0-3, não 0-1: a decisão de 17/04 deu 0-1 e a de 17/05 mudou para 0-3 (regulamento), o que deu o título ao Tupuji Imere no saldo (nota da página; a tabela final conta o 0-3).
 - 2009/10: Seveners United rebaixado: caiu na repescagem com a 2ª divisão ("Challengers Battle", fora daqui; nota da RSSSF).
 - 2009/10: Westtan Broncos rebaixado: caiu na repescagem com a 2ª divisão ("Challengers Battle", fora daqui; nota da RSSSF).
@@ -47,6 +49,7 @@ Gerado por `python coleta/van-2/importar.py`. Pacote em `data/coleta/van-2/pacot
 
 ## Divergências que ficam
 
+- **2018/19:** o Tupuji Imere 0-1 ABM Galaxy da rodada 14 tem o placar do ogol (VAN2-004); a tabela da RSSSF conta o jogo sem os gols ("[*] missing goals of match round 14"): 1 gol a menos para os dois na tabela.
 - **2011/12:** os jogos são do ogol; a tabela da RSSSF difere em 1 gol no Spirit 08 e no Teouma Academy, do mesmo jogo (Spirit 08 4-0 Teouma Academy, 26/11/2011: a tabela conta 3-0); pontos e V/E/D iguais nos 8 clubes.
 
 ## Edição a edição

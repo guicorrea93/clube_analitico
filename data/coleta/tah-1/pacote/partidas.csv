@@ -82,10 +82,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1970-0034,1970,Fase única,,9,1970-04-26,,AS Arue,AS Vénus,1,2,,,,,,,RSSSF,rsssf:tahiti70:125,,
 1970-0035,1970,Fase única,,9,1970-04-28,,AS Fei Pi,AS Jeunes Tahitiens,1,0,,,,,,,RSSSF,rsssf:tahiti70:127,,
 1970-0036,1970,Fase única,,9,1970-04-30,,AS Racing,Central Sport,0,3,,,,,,,RSSSF,rsssf:tahiti70:129,,
-1970-0037,1970,Fase única,,10,1970-05-03,,AS Vénus,Central Sport,2,1,,,,,,,RSSSF,rsssf:tahiti70:132,,data aproximada (RSSSF: de 3 a 8/05)
-1970-0038,1970,Fase única,,10,1970-05-03,,AS Fei Pi,AS Excelsior,4,0,,,,,,,RSSSF,rsssf:tahiti70:133,,data aproximada (RSSSF: de 3 a 8/05)
-1970-0039,1970,Fase única,,10,1970-05-03,,AS Arue,AS Racing,0,1,,,,,,,RSSSF,rsssf:tahiti70:134,,data aproximada (RSSSF: de 3 a 8/05)
-1970-0040,1970,Fase única,,10,1970-05-03,,AS Tamarii Punaruu,AS Jeunes Tahitiens,1,1,,,,,,,RSSSF,rsssf:tahiti70:135,,data aproximada (RSSSF: de 3 a 8/05)
+1970-0037,1970,Fase única,,10,,,AS Vénus,Central Sport,2,1,,,,,,,RSSSF,rsssf:tahiti70:132,,data entre 3 e 8/05 (a página dá só o intervalo)
+1970-0038,1970,Fase única,,10,,,AS Fei Pi,AS Excelsior,4,0,,,,,,,RSSSF,rsssf:tahiti70:133,,data entre 3 e 8/05 (a página dá só o intervalo)
+1970-0039,1970,Fase única,,10,,,AS Arue,AS Racing,0,1,,,,,,,RSSSF,rsssf:tahiti70:134,,data entre 3 e 8/05 (a página dá só o intervalo)
+1970-0040,1970,Fase única,,10,,,AS Tamarii Punaruu,AS Jeunes Tahitiens,1,1,,,,,,,RSSSF,rsssf:tahiti70:135,,data entre 3 e 8/05 (a página dá só o intervalo)
 1970-0041,1970,Fase única,,11,1970-05-10,,AS Jeunes Tahitiens,Central Sport,2,2,,,,,,,RSSSF,rsssf:tahiti70:139,,
 1970-0042,1970,Fase única,,11,1970-05-10,,AS Excelsior,AS Vénus,1,3,,,,,,,RSSSF,rsssf:tahiti70:140,,
 1970-0043,1970,Fase única,,11,1970-05-12,,AS Fei Pi,AS Racing,4,0,,,,,,,RSSSF,rsssf:tahiti70:142,,
@@ -141,10 +141,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1971-0038,1971,Fase única,,10,1971-05-15,,AS Arue,AS Fei Pi,0,2,,,,,,,RSSSF,rsssf:tahiti71:133,,
 1971-0039,1971,Fase única,,10,1971-05-16,,AS Tamarii Punaruu,AS Vaiete,1,1,,,,,,,RSSSF,rsssf:tahiti71:135,,abandoned at 1-1 at half-time; result stood
 1971-0040,1971,Fase única,,10,1971-05-20,,AS Vénus,AS Manu-Ura,6,1,,,,,,,RSSSF,rsssf:tahiti71:137,,
-1971-0041,1971,Fase única,,11,1971-05-22,,AS Vaiete,AS Manu-Ura,1,1,,,,,,,RSSSF,rsssf:tahiti71:140,,
-1971-0042,1971,Fase única,,11,1971-05-22,,AS Arue,AS Fei Pi,1,2,,,,,,,RSSSF,rsssf:tahiti71:141,,
-1971-0043,1971,Fase única,,11,1971-05-22,,AS Jeunes Tahitiens,Central Sport,2,1,,,,,,,RSSSF,rsssf:tahiti71:142,,
-1971-0044,1971,Fase única,,11,1971-05-22,,AS Vénus,AS Tamarii Punaruu,1,4,,,,,,,RSSSF,rsssf:tahiti71:143,,
+1971-0041,1971,Fase única,,11,,,AS Vaiete,AS Manu-Ura,1,1,,,,,,,RSSSF,rsssf:tahiti71:140,,data entre 22 e 23/05 (a página dá só o intervalo)
+1971-0042,1971,Fase única,,11,,,AS Arue,AS Fei Pi,1,2,,,,,,,RSSSF,rsssf:tahiti71:141,,data entre 22 e 23/05 (a página dá só o intervalo)
+1971-0043,1971,Fase única,,11,,,AS Jeunes Tahitiens,Central Sport,2,1,,,,,,,RSSSF,rsssf:tahiti71:142,,data entre 22 e 23/05 (a página dá só o intervalo)
+1971-0044,1971,Fase única,,11,,,AS Vénus,AS Tamarii Punaruu,1,4,,,,,,,RSSSF,rsssf:tahiti71:143,,data entre 22 e 23/05 (a página dá só o intervalo)
 1971-0045,1971,Fase única,,12,1971-06-08,,AS Fei Pi,AS Manu-Ura,3,1,,,,,,,RSSSF,rsssf:tahiti71:147,,
 1971-0046,1971,Fase única,,12,1971-06-08,,AS Vaiete,Central Sport,0,4,,,,,,,RSSSF,rsssf:tahiti71:148,,
 1971-0047,1971,Fase única,,12,1971-06-16,,AS Tamarii Punaruu,AS Jeunes Tahitiens,1,2,,,,,,,RSSSF,rsssf:tahiti71:150,,
@@ -154,10 +154,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1971-0051,1971,Fase única,,13,1971-06-13,,AS Fei Pi,AS Jeunes Tahitiens,1,2,,,,,,,RSSSF,rsssf:tahiti71:158,,abandoned at 1-2 at half-time; result stood
 1971-0052,1971,Fase única,,13,1971-06-13,,AS Manu-Ura,AS Tamarii Punaruu,,,,,n/p,,,,RSSSF,rsssf:tahiti71:159,,jogo anulado (0-2) e jogado de novo; corrigido: resultado não homologado por erro do árbitro; o jogo foi repetido (0-6)
 1971-0053,1971,Fase única,,13,1971-07-03,,AS Manu-Ura,AS Tamarii Punaruu,0,6,,,,,,,RSSSF,rsssf:tahiti71:161,,"replay; jogado em 3 ou 4/07 (RSSSF); corrigido: data do replay na linha de cima (""[Jul 3 or 4]""); antes ficava com a do jogo anulado"
-1971-0054,1971,Fase única,,14,1971-06-26,,AS Vaiete,AS Jeunes Tahitiens,2,1,,,,,,,RSSSF,rsssf:tahiti71:164,,
-1971-0055,1971,Fase única,,14,1971-06-26,,AS Manu-Ura,AS Arue,0,1,,,,,,,RSSSF,rsssf:tahiti71:165,,
-1971-0056,1971,Fase única,,14,1971-06-26,,AS Fei Pi,AS Vénus,1,1,,,,,,,RSSSF,rsssf:tahiti71:166,,
-1971-0057,1971,Fase única,,14,1971-06-26,,AS Tamarii Punaruu,Central Sport,3,3,,,,,,,RSSSF,rsssf:tahiti71:167,,
+1971-0054,1971,Fase única,,14,,,AS Vaiete,AS Jeunes Tahitiens,2,1,,,,,,,RSSSF,rsssf:tahiti71:164,,data entre 26 e 27/06 (a página dá só o intervalo)
+1971-0055,1971,Fase única,,14,,,AS Manu-Ura,AS Arue,0,1,,,,,,,RSSSF,rsssf:tahiti71:165,,data entre 26 e 27/06 (a página dá só o intervalo)
+1971-0056,1971,Fase única,,14,,,AS Fei Pi,AS Vénus,1,1,,,,,,,RSSSF,rsssf:tahiti71:166,,data entre 26 e 27/06 (a página dá só o intervalo)
+1971-0057,1971,Fase única,,14,,,AS Tamarii Punaruu,Central Sport,3,3,,,,,,,RSSSF,rsssf:tahiti71:167,,data entre 26 e 27/06 (a página dá só o intervalo)
 1998-99-0001,1998/99,Fase única,,,1999-02-07,,AS Vénus,AS Jeunes Tahitiens,2,0,,,,,,,RSSSF,rsssf:tahiti99:16,,data aproximada (RSSSF)
 1998-99-0002,1998/99,Fase única,,,1999-02-07,,AS Pirae,AS Mira,4,1,,,,,,,RSSSF,rsssf:tahiti99:17,,data aproximada (RSSSF)
 1998-99-0003,1998/99,Fase única,,,1999-02-07,,AS Manu-Ura,AS Tefana,1,0,,,,,,,RSSSF,rsssf:tahiti99:18,,data aproximada (RSSSF)
@@ -228,44 +228,44 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-02-0025,2001/02,Playoff do título,,3,2002-05-17,,AS Vénus,AS Pirae,1,1,,,,,,,RSSSF,rsssf:tahiti02:128,,
 2001-02-0026,2001/02,Playoff do título,,3,2002-05-17,,AS Pirae,AS Tefana,1,1,,,,,,,RSSSF,rsssf:tahiti02:131,,
 2001-02-0027,2001/02,Playoff do título,,3,2002-05-17,,AS Vénus,AS Arue,2,0,,,,,,,RSSSF,rsssf:tahiti02:132,,
-2002-03-0001,2002/03,Fase regular,,1,2002-09-05,,AS Arue,AS Pirae,1,4,,,,,,,RSSSF,rsssf:tahiti03:34,,
-2002-03-0002,2002/03,Fase regular,,1,2002-09-05,,AS Dragon,AS Tefana,0,1,,,,,,,RSSSF,rsssf:tahiti03:35,,
-2002-03-0003,2002/03,Fase regular,,2,2002-09-12,,AS Pirae,AS Fei Pi,4,1,,,,,,,RSSSF,rsssf:tahiti03:41,,
-2002-03-0004,2002/03,Fase regular,,2,2002-09-12,,AS Tefana,AS Vénus,3,1,,,,,,,RSSSF,rsssf:tahiti03:42,,
-2002-03-0005,2002/03,Fase regular,,3,2002-09-19,,AS Vénus,AS Pirae,0,3,,,,,,,RSSSF,rsssf:tahiti03:48,,
-2002-03-0006,2002/03,Fase regular,,4,2002-09-26,,Central Sport,AS Pirae,0,5,,,,,,,RSSSF,rsssf:tahiti03:55,,
-2002-03-0007,2002/03,Fase regular,,4,2002-09-26,,AS Manu-Ura,AS Vénus,2,2,,,,,,,RSSSF,rsssf:tahiti03:56,,
-2002-03-0008,2002/03,Fase regular,,4,2002-09-26,,AS Jeunes Tahitiens,AS Tefana,0,2,,,,,,,RSSSF,rsssf:tahiti03:57,,
-2002-03-0009,2002/03,Fase regular,,4,2002-09-26,,AS Arue,AS Dragon,0,1,,,,,,,RSSSF,rsssf:tahiti03:58,,
-2002-03-0010,2002/03,Fase regular,,4,2002-09-26,,AS PTT,AS Fei Pi,1,0,,,,,,,RSSSF,rsssf:tahiti03:59,,
-2002-03-0011,2002/03,Fase regular,,5,2002-10-03,,AS Vénus,Central Sport,3,1,,,,,,,RSSSF,rsssf:tahiti03:66,,
+2002-03-0001,2002/03,Fase regular,,1,,,AS Arue,AS Pirae,1,4,,,,,,,RSSSF,rsssf:tahiti03:34,,data entre 5 e 6/09 (a página dá só o intervalo)
+2002-03-0002,2002/03,Fase regular,,1,,,AS Dragon,AS Tefana,0,1,,,,,,,RSSSF,rsssf:tahiti03:35,,data entre 5 e 6/09 (a página dá só o intervalo)
+2002-03-0003,2002/03,Fase regular,,2,,,AS Pirae,AS Fei Pi,4,1,,,,,,,RSSSF,rsssf:tahiti03:41,,data entre 12 e 13/09 (a página dá só o intervalo)
+2002-03-0004,2002/03,Fase regular,,2,,,AS Tefana,AS Vénus,3,1,,,,,,,RSSSF,rsssf:tahiti03:42,,data entre 12 e 13/09 (a página dá só o intervalo)
+2002-03-0005,2002/03,Fase regular,,3,,,AS Vénus,AS Pirae,0,3,,,,,,,RSSSF,rsssf:tahiti03:48,,data entre 19 e 20/09 (a página dá só o intervalo)
+2002-03-0006,2002/03,Fase regular,,4,,,Central Sport,AS Pirae,0,5,,,,,,,RSSSF,rsssf:tahiti03:55,,data entre 26 e 27/09 (a página dá só o intervalo)
+2002-03-0007,2002/03,Fase regular,,4,,,AS Manu-Ura,AS Vénus,2,2,,,,,,,RSSSF,rsssf:tahiti03:56,,data entre 26 e 27/09 (a página dá só o intervalo)
+2002-03-0008,2002/03,Fase regular,,4,,,AS Jeunes Tahitiens,AS Tefana,0,2,,,,,,,RSSSF,rsssf:tahiti03:57,,data entre 26 e 27/09 (a página dá só o intervalo)
+2002-03-0009,2002/03,Fase regular,,4,,,AS Arue,AS Dragon,0,1,,,,,,,RSSSF,rsssf:tahiti03:58,,data entre 26 e 27/09 (a página dá só o intervalo)
+2002-03-0010,2002/03,Fase regular,,4,,,AS PTT,AS Fei Pi,1,0,,,,,,,RSSSF,rsssf:tahiti03:59,,data entre 26 e 27/09 (a página dá só o intervalo)
+2002-03-0011,2002/03,Fase regular,,5,,,AS Vénus,Central Sport,3,1,,,,,,,RSSSF,rsssf:tahiti03:66,,data entre 3 e 4/10 (a página dá só o intervalo)
 2002-03-0012,2002/03,Fase regular,,6,2002-10-10,,AS Dragon,AS Pirae,1,0,,,,,,,RSSSF,rsssf:tahiti03:70,,
 2002-03-0013,2002/03,Fase regular,,6,2002-10-10,,AS Tefana,AS Fei Pi,0,2,,,,,,,RSSSF,rsssf:tahiti03:71,,
 2002-03-0014,2002/03,Fase regular,,6,2002-10-11,,AS Vénus,AS Jeunes Tahitiens,2,0,,,,,,,RSSSF,rsssf:tahiti03:73,,
 2002-03-0015,2002/03,Fase regular,,6,2002-10-11,,AS PTT,Central Sport,4,0,,,,,,,RSSSF,rsssf:tahiti03:74,,
 2002-03-0016,2002/03,Fase regular,,6,2002-10-11,,AS Arue,AS Manu-Ura,0,6,,,,,,,RSSSF,rsssf:tahiti03:75,,
-2002-03-0017,2002/03,Fase regular,,7,2002-10-17,,AS Pirae,AS Tefana,3,0,,,,,,,RSSSF,rsssf:tahiti03:78,,
-2002-03-0018,2002/03,Fase regular,,7,2002-10-17,,Central Sport,AS Dragon,1,5,,,,,,,RSSSF,rsssf:tahiti03:79,,
-2002-03-0019,2002/03,Fase regular,,7,2002-10-17,,AS Manu-Ura,AS Fei Pi,5,2,,,,,,,RSSSF,rsssf:tahiti03:80,,
-2002-03-0020,2002/03,Fase regular,,8,2002-10-24,,AS Pirae,AS Jeunes Tahitiens,5,1,,,,,,,RSSSF,rsssf:tahiti03:87,,
-2002-03-0021,2002/03,Fase regular,,8,2002-10-24,,AS Vénus,AS Dragon,0,3,,,awd,,,,RSSSF,rsssf:tahiti03:88,,"placar em campo 1-2; awarded 0-3, originally 1-2; Vénus 1 point deducted"
-2002-03-0022,2002/03,Fase regular,,9,2002-10-30,,AS Dragon,AS PTT,1,1,,,,,,,RSSSF,rsssf:tahiti03:92,,
-2002-03-0023,2002/03,Fase regular,,9,2002-10-30,,AS Arue,AS Vénus,0,1,,,,,,,RSSSF,rsssf:tahiti03:93,,
-2002-03-0024,2002/03,Fase regular,,9,2002-10-30,,AS Manu-Ura,AS Pirae,0,1,,,,,,,RSSSF,rsssf:tahiti03:95,,
-2002-03-0025,2002/03,Fase regular,,9,2002-10-30,,AS Jeunes Tahitiens,AS Fei Pi,2,2,,,,,,,RSSSF,rsssf:tahiti03:96,,
-2002-03-0026,2002/03,Fase regular,,10,2002-11-07,,AS Tefana,AS Dragon,0,1,,,,,,,RSSSF,rsssf:tahiti03:100,,
-2002-03-0027,2002/03,Fase regular,,10,2002-11-07,,AS Manu-Ura,AS PTT,4,0,,,,,,,RSSSF,rsssf:tahiti03:101,,
-2002-03-0028,2002/03,Fase regular,,10,2002-11-07,,AS Pirae,AS Arue,3,0,,,,,,,RSSSF,rsssf:tahiti03:102,,
-2002-03-0029,2002/03,Fase regular,,10,2002-11-07,,AS Fei Pi,AS Vénus,1,2,,,,,,,RSSSF,rsssf:tahiti03:103,,
-2002-03-0030,2002/03,Fase regular,,11,2002-11-14,,AS Arue,Central Sport,5,0,,,,,,,RSSSF,rsssf:tahiti03:107,,
-2002-03-0031,2002/03,Fase regular,,11,2002-11-14,,AS Dragon,AS Manu-Ura,1,2,,,,,,,RSSSF,rsssf:tahiti03:108,,
-2002-03-0032,2002/03,Fase regular,,11,2002-11-14,,AS Vénus,AS Tefana,0,0,,,,,,,RSSSF,rsssf:tahiti03:109,,
+2002-03-0017,2002/03,Fase regular,,7,,,AS Pirae,AS Tefana,3,0,,,,,,,RSSSF,rsssf:tahiti03:78,,data entre 17 e 18/10 (a página dá só o intervalo)
+2002-03-0018,2002/03,Fase regular,,7,,,Central Sport,AS Dragon,1,5,,,,,,,RSSSF,rsssf:tahiti03:79,,data entre 17 e 18/10 (a página dá só o intervalo)
+2002-03-0019,2002/03,Fase regular,,7,,,AS Manu-Ura,AS Fei Pi,5,2,,,,,,,RSSSF,rsssf:tahiti03:80,,data entre 17 e 18/10 (a página dá só o intervalo)
+2002-03-0020,2002/03,Fase regular,,8,,,AS Pirae,AS Jeunes Tahitiens,5,1,,,,,,,RSSSF,rsssf:tahiti03:87,,data entre 24 e 25/10 (a página dá só o intervalo)
+2002-03-0021,2002/03,Fase regular,,8,,,AS Vénus,AS Dragon,0,3,,,awd,,,,RSSSF,rsssf:tahiti03:88,,"placar em campo 1-2; awarded 0-3, originally 1-2; Vénus 1 point deducted; data entre 24 e 25/10 (a página dá só o intervalo)"
+2002-03-0022,2002/03,Fase regular,,9,,,AS Dragon,AS PTT,1,1,,,,,,,RSSSF,rsssf:tahiti03:92,,data entre 30 e 31/10 (a página dá só o intervalo)
+2002-03-0023,2002/03,Fase regular,,9,,,AS Arue,AS Vénus,0,1,,,,,,,RSSSF,rsssf:tahiti03:93,,data entre 30 e 31/10 (a página dá só o intervalo)
+2002-03-0024,2002/03,Fase regular,,9,,,AS Manu-Ura,AS Pirae,0,1,,,,,,,RSSSF,rsssf:tahiti03:95,,data entre 30 e 31/10 (a página dá só o intervalo)
+2002-03-0025,2002/03,Fase regular,,9,,,AS Jeunes Tahitiens,AS Fei Pi,2,2,,,,,,,RSSSF,rsssf:tahiti03:96,,data entre 30 e 31/10 (a página dá só o intervalo)
+2002-03-0026,2002/03,Fase regular,,10,,,AS Tefana,AS Dragon,0,1,,,,,,,RSSSF,rsssf:tahiti03:100,,data entre 7 e 8/11 (a página dá só o intervalo)
+2002-03-0027,2002/03,Fase regular,,10,,,AS Manu-Ura,AS PTT,4,0,,,,,,,RSSSF,rsssf:tahiti03:101,,data entre 7 e 8/11 (a página dá só o intervalo)
+2002-03-0028,2002/03,Fase regular,,10,,,AS Pirae,AS Arue,3,0,,,,,,,RSSSF,rsssf:tahiti03:102,,data entre 7 e 8/11 (a página dá só o intervalo)
+2002-03-0029,2002/03,Fase regular,,10,,,AS Fei Pi,AS Vénus,1,2,,,,,,,RSSSF,rsssf:tahiti03:103,,data entre 7 e 8/11 (a página dá só o intervalo)
+2002-03-0030,2002/03,Fase regular,,11,,,AS Arue,Central Sport,5,0,,,,,,,RSSSF,rsssf:tahiti03:107,,data entre 14 e 15/11 (a página dá só o intervalo)
+2002-03-0031,2002/03,Fase regular,,11,,,AS Dragon,AS Manu-Ura,1,2,,,,,,,RSSSF,rsssf:tahiti03:108,,data entre 14 e 15/11 (a página dá só o intervalo)
+2002-03-0032,2002/03,Fase regular,,11,,,AS Vénus,AS Tefana,0,0,,,,,,,RSSSF,rsssf:tahiti03:109,,data entre 14 e 15/11 (a página dá só o intervalo)
 2002-03-0033,2002/03,Fase regular,,11,2002-12-10,,AS Fei Pi,AS Pirae,0,7,,,,,,,RSSSF,rsssf:tahiti03:112,,data aproximada (RSSSF)
 2002-03-0034,2002/03,Fase regular,,12,2002-11-21,,Central Sport,AS Fei Pi,3,1,,,,,,,RSSSF,rsssf:tahiti03:116,,
 2002-03-0035,2002/03,Fase regular,,12,2002-11-21,,AS PTT,AS Arue,0,2,,,,,,,RSSSF,rsssf:tahiti03:117,,
 2002-03-0036,2002/03,Fase regular,,12,2002-11-22,,AS Manu-Ura,AS Tefana,1,0,,,,,,,RSSSF,rsssf:tahiti03:119,,
 2002-03-0037,2002/03,Fase regular,,12,2002-11-22,,AS Jeunes Tahitiens,AS Dragon,1,0,,,,,,,RSSSF,rsssf:tahiti03:120,,
-2002-03-0038,2002/03,Fase regular,,13,2002-12-05,,AS Vénus,AS Manu-Ura,1,1,,,,,,,RSSSF,rsssf:tahiti03:125,,
+2002-03-0038,2002/03,Fase regular,,13,,,AS Vénus,AS Manu-Ura,1,1,,,,,,,RSSSF,rsssf:tahiti03:125,,data entre 5 e 6/12 (a página dá só o intervalo)
 2002-03-0039,2002/03,Fase regular,,14,2002-12-12,,AS PTT,AS Pirae,0,3,,,,,,,RSSSF,rsssf:tahiti03:133,,played Jan 9; ratified in April
 2002-03-0040,2002/03,Fase regular,,16,2003-01-23,,AS Tefana,AS Pirae,1,3,,,,,,,RSSSF,rsssf:tahiti03:151,,played later
 2002-03-0041,2002/03,Fase regular,,17,2003-01-30,,AS Dragon,AS Vénus,3,4,,,,,,,RSSSF,rsssf:tahiti03:161,,
@@ -276,44 +276,44 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-03-0046,2002/03,Fase regular,,18,2003-02-07,,AS Pirae,AS Manu-Ura,2,2,,,,,,,RSSSF,rsssf:tahiti03:174,,
 2002-03-0047,2002/03,Playoff do título,,1,2003-02-27,,AS Dragon,AS PTT,2,2,,,,,,,RSSSF,rsssf:tahiti03:213,"Joseph Luenu 33, 63; William Denis 23, 90pen",
 2002-03-0048,2002/03,Playoff do título,,1,2003-02-27,,AS Pirae,AS Vénus,3,0,,,,,,,RSSSF,rsssf:tahiti03:215,,
-2002-03-0049,2002/03,Playoff do título,,2,2003-03-08,,AS Vénus,AS Dragon,3,2,,,,,,,RSSSF,rsssf:tahiti03:219,"Laurent Canehmez 17, 85, Pascal Danieri 60pen; Marc Maraeura 28, Efrain Arañeda 65",data aproximada (RSSSF)
-2002-03-0050,2002/03,Playoff do título,,2,2003-03-08,,AS Manu-Ura,AS Pirae,1,0,,,,,,,RSSSF,rsssf:tahiti03:222,,data aproximada (RSSSF)
-2002-03-0051,2002/03,Playoff do título,,3,2003-03-15,,AS Manu-Ura,AS Vénus,2,0,,,,,,,RSSSF,rsssf:tahiti03:227,,
-2002-03-0052,2002/03,Playoff do título,,3,2003-03-15,,AS Pirae,AS PTT,4,0,,,,,,,RSSSF,rsssf:tahiti03:229,,
-2002-03-0053,2002/03,Playoff do título,,4,2003-03-29,,AS Dragon,AS Pirae,4,2,,,,,,,RSSSF,rsssf:tahiti03:234,"Marc Maraeura 5, Dominique Ilengo 7, Valéry Atréwé 38, Joseph Luenu 96; Tony Sénéchal 49, 79",
-2002-03-0054,2002/03,Playoff do título,,4,2003-03-29,,AS PTT,AS Manu-Ura,0,2,,,,,,,RSSSF,rsssf:tahiti03:237,,
-2002-03-0055,2002/03,Playoff do título,,5,2003-04-04,,AS Manu-Ura,AS Dragon,3,1,,,,,,,RSSSF,rsssf:tahiti03:242,"Patrick Motahi 43pen, Tetahio Auraa 75, Gélima Lucas 82; Joseph Luenu 80",
-2002-03-0056,2002/03,Playoff do título,,5,2003-04-04,,AS Vénus,AS PTT,3,1,,,,,,,RSSSF,rsssf:tahiti03:245,"Thierry Qaeze 10, Benoit Salviat 39, Antoine Wawine 90; John Hoffmann 70",
-2002-03-0057,2002/03,Playoff do título,,6,2003-04-11,,AS Vénus,AS Pirae,1,2,,,,,,,RSSSF,rsssf:tahiti03:250,"Éric Etaeta 85pen; Michel Hmae 27, Teva Zaveroni 69",data aproximada (RSSSF)
-2002-03-0058,2002/03,Playoff do título,,6,2003-04-11,,AS PTT,AS Dragon,0,2,,,,,,,RSSSF,rsssf:tahiti03:252,,data aproximada (RSSSF)
-2002-03-0059,2002/03,Playoff do título,,7,2003-04-18,,AS Pirae,AS Manu-Ura,3,1,,,,,,,RSSSF,rsssf:tahiti03:256,"Tony Sénéchal 15, Michel Hmae 70, 73; Tetahio Auraa 22",data aproximada (RSSSF)
-2002-03-0060,2002/03,Playoff do título,,7,2003-04-18,,AS Dragon,AS Vénus,1,0,,,,,,,RSSSF,rsssf:tahiti03:258,,data aproximada (RSSSF)
+2002-03-0049,2002/03,Playoff do título,,2,,,AS Vénus,AS Dragon,3,2,,,,,,,RSSSF,rsssf:tahiti03:219,"Laurent Canehmez 17, 85, Pascal Danieri 60pen; Marc Maraeura 28, Efrain Arañeda 65",data entre 8 e 9/03 (a página dá só o intervalo)
+2002-03-0050,2002/03,Playoff do título,,2,,,AS Manu-Ura,AS Pirae,1,0,,,,,,,RSSSF,rsssf:tahiti03:222,,data entre 8 e 9/03 (a página dá só o intervalo)
+2002-03-0051,2002/03,Playoff do título,,3,,,AS Manu-Ura,AS Vénus,2,0,,,,,,,RSSSF,rsssf:tahiti03:227,,data entre 15 e 16/03 (a página dá só o intervalo)
+2002-03-0052,2002/03,Playoff do título,,3,,,AS Pirae,AS PTT,4,0,,,,,,,RSSSF,rsssf:tahiti03:229,,data entre 15 e 16/03 (a página dá só o intervalo)
+2002-03-0053,2002/03,Playoff do título,,4,,,AS Dragon,AS Pirae,4,2,,,,,,,RSSSF,rsssf:tahiti03:234,"Marc Maraeura 5, Dominique Ilengo 7, Valéry Atréwé 38, Joseph Luenu 96; Tony Sénéchal 49, 79",data entre 29 e 30/03 (a página dá só o intervalo)
+2002-03-0054,2002/03,Playoff do título,,4,,,AS PTT,AS Manu-Ura,0,2,,,,,,,RSSSF,rsssf:tahiti03:237,,data entre 29 e 30/03 (a página dá só o intervalo)
+2002-03-0055,2002/03,Playoff do título,,5,,,AS Manu-Ura,AS Dragon,3,1,,,,,,,RSSSF,rsssf:tahiti03:242,"Patrick Motahi 43pen, Tetahio Auraa 75, Gélima Lucas 82; Joseph Luenu 80",data entre 4 e 5/04 (a página dá só o intervalo)
+2002-03-0056,2002/03,Playoff do título,,5,,,AS Vénus,AS PTT,3,1,,,,,,,RSSSF,rsssf:tahiti03:245,"Thierry Qaeze 10, Benoit Salviat 39, Antoine Wawine 90; John Hoffmann 70",data entre 4 e 5/04 (a página dá só o intervalo)
+2002-03-0057,2002/03,Playoff do título,,6,,,AS Vénus,AS Pirae,1,2,,,,,,,RSSSF,rsssf:tahiti03:250,"Éric Etaeta 85pen; Michel Hmae 27, Teva Zaveroni 69",data entre 11 e 12/04 (a página dá só o intervalo)
+2002-03-0058,2002/03,Playoff do título,,6,,,AS PTT,AS Dragon,0,2,,,,,,,RSSSF,rsssf:tahiti03:252,,data entre 11 e 12/04 (a página dá só o intervalo)
+2002-03-0059,2002/03,Playoff do título,,7,,,AS Pirae,AS Manu-Ura,3,1,,,,,,,RSSSF,rsssf:tahiti03:256,"Tony Sénéchal 15, Michel Hmae 70, 73; Tetahio Auraa 22",data entre 18 e 19/04 (a página dá só o intervalo)
+2002-03-0060,2002/03,Playoff do título,,7,,,AS Dragon,AS Vénus,1,0,,,,,,,RSSSF,rsssf:tahiti03:258,,data entre 18 e 19/04 (a página dá só o intervalo)
 2002-03-0061,2002/03,Playoff do título,,8,2003-04-03,,AS Vénus,AS Manu-Ura,1,0,,,,,,,RSSSF,rsssf:tahiti03:263,,moved forward
 2002-03-0062,2002/03,Playoff do título,,8,,,AS PTT,AS Pirae,2,4,,,,,,,RSSSF,rsssf:tahiti03:265,,"data desconhecida (RSSSF: ""Apr ?"")"
 2002-03-0063,2002/03,Playoff do título,,9,,,AS Pirae,AS Dragon,5,2,,,,,,,RSSSF,rsssf:tahiti03:269,,
 2002-03-0064,2002/03,Playoff do título,,9,,,AS Manu-Ura,AS PTT,8,0,,,,,,,RSSSF,rsssf:tahiti03:270,,
-2002-03-0065,2002/03,Playoff do título,,10,2003-05-03,,AS PTT,AS Vénus,2,2,,,,,,,RSSSF,rsssf:tahiti03:274,,
-2002-03-0066,2002/03,Playoff do título,,10,2003-05-03,,AS Manu-Ura,AS Dragon,2,1,,,,,,,RSSSF,rsssf:tahiti03:275,,
+2002-03-0065,2002/03,Playoff do título,,10,,,AS PTT,AS Vénus,2,2,,,,,,,RSSSF,rsssf:tahiti03:274,,data entre 3 e 4/05 (a página dá só o intervalo)
+2002-03-0066,2002/03,Playoff do título,,10,,,AS Manu-Ura,AS Dragon,2,1,,,,,,,RSSSF,rsssf:tahiti03:275,,data entre 3 e 4/05 (a página dá só o intervalo)
 2002-03-0067,2002/03,Grupo do rebaixamento,,1,2003-02-27,,Central Sport,AS Tefana,0,4,,,,,,,RSSSF,rsssf:tahiti03:308,,
 2002-03-0068,2002/03,Grupo do rebaixamento,,1,2003-02-27,,AS Fei Pi,AS Arue,2,0,,,,,,,RSSSF,rsssf:tahiti03:310,,
-2002-03-0069,2002/03,Grupo do rebaixamento,,2,2003-03-08,,AS Tefana,AS Fei Pi,1,1,,,,,,,RSSSF,rsssf:tahiti03:315,Tetiamana Marmouyet 50pen; Richard Gueleme 8,data aproximada (RSSSF)
-2002-03-0070,2002/03,Grupo do rebaixamento,,2,2003-03-08,,Central Sport,AS Jeunes Tahitiens,2,1,,,,,,,RSSSF,rsssf:tahiti03:317,"Calixte Tetuanui 8, Bryan Jamet 89; Heimano Guyon 19",data aproximada (RSSSF)
-2002-03-0071,2002/03,Grupo do rebaixamento,,3,2003-03-15,,AS Arue,Central Sport,3,1,,,,,,,RSSSF,rsssf:tahiti03:322,"Elmour Wabéalo 45, 65, 68; Steven Paero 85",
-2002-03-0072,2002/03,Grupo do rebaixamento,,3,2003-03-15,,AS Tefana,AS Jeunes Tahitiens,2,0,,,,,,,RSSSF,rsssf:tahiti03:324,,
-2002-03-0073,2002/03,Grupo do rebaixamento,,4,2003-03-29,,AS Arue,AS Jeunes Tahitiens,2,2,,,,,,,RSSSF,rsssf:tahiti03:329,"Elmour Wabealo 43, 50; Heimano Guyon 75pen, Taufa Neuffer 79",
-2002-03-0074,2002/03,Grupo do rebaixamento,,4,2003-03-29,,AS Fei Pi,Central Sport,2,1,,,,,,,RSSSF,rsssf:tahiti03:331,"Frédéric Burquier 18, René Devendeville 31; Guy Mahiota 79",
-2002-03-0075,2002/03,Grupo do rebaixamento,,5,2003-04-04,,AS Tefana,AS Arue,2,0,,,,,,,RSSSF,rsssf:tahiti03:336,,
-2002-03-0076,2002/03,Grupo do rebaixamento,,5,2003-04-04,,AS Fei Pi,AS Jeunes Tahitiens,1,0,,,,,,,RSSSF,rsssf:tahiti03:338,,
-2002-03-0077,2002/03,Grupo do rebaixamento,,6,2003-04-11,,AS Arue,AS Fei Pi,2,1,,,,,,,RSSSF,rsssf:tahiti03:343,"Eric Paie 33, Elmour Wabéalo 72; Vincent Simon 35",data aproximada (RSSSF)
-2002-03-0078,2002/03,Grupo do rebaixamento,,6,2003-04-11,,AS Tefana,Central Sport,5,0,,,,,,,RSSSF,rsssf:tahiti03:345,,data aproximada (RSSSF)
-2002-03-0079,2002/03,Grupo do rebaixamento,,7,2003-04-18,,Central Sport,AS Jeunes Tahitiens,1,4,,,,,,,RSSSF,rsssf:tahiti03:351,"Bryan Jamet 5; Taufa Neuffer 35, Heimano Guyon 43, 82, Firmin Florès 51",data aproximada (RSSSF)
-2002-03-0080,2002/03,Grupo do rebaixamento,,7,2003-04-18,,AS Fei Pi,AS Tefana,1,3,,,,,,,RSSSF,rsssf:tahiti03:353,"Richard Guélémé 48; Tetiamana Marmouyet 11, Sébastien Labayen 58, Joann Pétillon 73",data aproximada (RSSSF)
+2002-03-0069,2002/03,Grupo do rebaixamento,,2,,,AS Tefana,AS Fei Pi,1,1,,,,,,,RSSSF,rsssf:tahiti03:315,Tetiamana Marmouyet 50pen; Richard Gueleme 8,data entre 8 e 9/03 (a página dá só o intervalo)
+2002-03-0070,2002/03,Grupo do rebaixamento,,2,,,Central Sport,AS Jeunes Tahitiens,2,1,,,,,,,RSSSF,rsssf:tahiti03:317,"Calixte Tetuanui 8, Bryan Jamet 89; Heimano Guyon 19",data entre 8 e 9/03 (a página dá só o intervalo)
+2002-03-0071,2002/03,Grupo do rebaixamento,,3,,,AS Arue,Central Sport,3,1,,,,,,,RSSSF,rsssf:tahiti03:322,"Elmour Wabéalo 45, 65, 68; Steven Paero 85",data entre 15 e 16/03 (a página dá só o intervalo)
+2002-03-0072,2002/03,Grupo do rebaixamento,,3,,,AS Tefana,AS Jeunes Tahitiens,2,0,,,,,,,RSSSF,rsssf:tahiti03:324,,data entre 15 e 16/03 (a página dá só o intervalo)
+2002-03-0073,2002/03,Grupo do rebaixamento,,4,,,AS Arue,AS Jeunes Tahitiens,2,2,,,,,,,RSSSF,rsssf:tahiti03:329,"Elmour Wabealo 43, 50; Heimano Guyon 75pen, Taufa Neuffer 79",data entre 29 e 30/03 (a página dá só o intervalo)
+2002-03-0074,2002/03,Grupo do rebaixamento,,4,,,AS Fei Pi,Central Sport,2,1,,,,,,,RSSSF,rsssf:tahiti03:331,"Frédéric Burquier 18, René Devendeville 31; Guy Mahiota 79",data entre 29 e 30/03 (a página dá só o intervalo)
+2002-03-0075,2002/03,Grupo do rebaixamento,,5,,,AS Tefana,AS Arue,2,0,,,,,,,RSSSF,rsssf:tahiti03:336,,data entre 4 e 5/04 (a página dá só o intervalo)
+2002-03-0076,2002/03,Grupo do rebaixamento,,5,,,AS Fei Pi,AS Jeunes Tahitiens,1,0,,,,,,,RSSSF,rsssf:tahiti03:338,,data entre 4 e 5/04 (a página dá só o intervalo)
+2002-03-0077,2002/03,Grupo do rebaixamento,,6,,,AS Arue,AS Fei Pi,2,1,,,,,,,RSSSF,rsssf:tahiti03:343,"Eric Paie 33, Elmour Wabéalo 72; Vincent Simon 35",data entre 11 e 12/04 (a página dá só o intervalo)
+2002-03-0078,2002/03,Grupo do rebaixamento,,6,,,AS Tefana,Central Sport,5,0,,,,,,,RSSSF,rsssf:tahiti03:345,,data entre 11 e 12/04 (a página dá só o intervalo)
+2002-03-0079,2002/03,Grupo do rebaixamento,,7,,,Central Sport,AS Jeunes Tahitiens,1,4,,,,,,,RSSSF,rsssf:tahiti03:351,"Bryan Jamet 5; Taufa Neuffer 35, Heimano Guyon 43, 82, Firmin Florès 51",data entre 18 e 19/04 (a página dá só o intervalo)
+2002-03-0080,2002/03,Grupo do rebaixamento,,7,,,AS Fei Pi,AS Tefana,1,3,,,,,,,RSSSF,rsssf:tahiti03:353,"Richard Guélémé 48; Tetiamana Marmouyet 11, Sébastien Labayen 58, Joann Pétillon 73",data entre 18 e 19/04 (a página dá só o intervalo)
 2002-03-0081,2002/03,Grupo do rebaixamento,,8,,,Central Sport,AS Arue,0,5,,,,,,,RSSSF,rsssf:tahiti03:359,,
 2002-03-0082,2002/03,Grupo do rebaixamento,,8,,,AS Jeunes Tahitiens,AS Tefana,0,5,,,,,,,RSSSF,rsssf:tahiti03:360,,
 2002-03-0083,2002/03,Grupo do rebaixamento,,9,,,AS Jeunes Tahitiens,AS Arue,7,1,,,,,,,RSSSF,rsssf:tahiti03:363,,
 2002-03-0084,2002/03,Grupo do rebaixamento,,9,,,Central Sport,AS Fei Pi,1,2,,,,,,,RSSSF,rsssf:tahiti03:364,,
-2002-03-0085,2002/03,Grupo do rebaixamento,,10,2003-05-03,,AS Tefana,AS Arue,5,0,,,,,,,RSSSF,rsssf:tahiti03:368,,
-2002-03-0086,2002/03,Grupo do rebaixamento,,10,2003-05-03,,AS Fei Pi,AS Jeunes Tahitiens,1,1,,,,,,,RSSSF,rsssf:tahiti03:369,,
+2002-03-0085,2002/03,Grupo do rebaixamento,,10,,,AS Tefana,AS Arue,5,0,,,,,,,RSSSF,rsssf:tahiti03:368,,data entre 3 e 4/05 (a página dá só o intervalo)
+2002-03-0086,2002/03,Grupo do rebaixamento,,10,,,AS Fei Pi,AS Jeunes Tahitiens,1,1,,,,,,,RSSSF,rsssf:tahiti03:369,,data entre 3 e 4/05 (a página dá só o intervalo)
 2003-04-0001,2003/04,Fase regular,,1,2003-09-14,,AS Vénus,AS PTT,4,2,,,,,,,RSSSF,rsssf:tahiti04:30,"Angelo Utia (2), Laurent Canhemez (2); Vetea Teissier, Gabriel Wajoka",
 2003-04-0002,2003/04,Fase regular,,1,2003-09-14,,AS Dragon,AS Arue,2,1,,,,,,,RSSSF,rsssf:tahiti04:32,"Elvis Teipo, Marc Maraeura; Charles Chan Kat",
 2003-04-0003,2003/04,Fase regular,,1,2003-09-14,,AS Pirae,AS Tefana,0,0,,,,,,,RSSSF,rsssf:tahiti04:34,,
@@ -326,10 +326,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-04-0010,2003/04,Fase regular,,3,2003-09-28,,AS Pirae,AS PTT,5,0,,,,,,,RSSSF,rsssf:tahiti04:54,,
 2003-04-0011,2003/04,Fase regular,,3,2003-09-28,,AS Dragon,AS Tefana,0,2,,,,,,,RSSSF,rsssf:tahiti04:56,,
 2003-04-0012,2003/04,Fase regular,,3,2003-09-28,,AS Arue,AS Manu-Ura,1,10,,,,,,,RSSSF,rsssf:tahiti04:58,"C.Wabealo; Ramon Djamali (4), P.Diaike (2), A.Tetahio, ?, ?, ?",
-2003-04-0013,2003/04,Fase regular,,4,2003-10-04,,AS Manu-Ura,AS Dragon,6,0,,,,,,,RSSSF,rsssf:tahiti04:62,"Lucas Gelima (2), Ramon Djamali (2), Patrick Diaike, ?",
-2003-04-0014,2003/04,Fase regular,,4,2003-10-04,,AS Pirae,AS Tamarii Faa'a,5,0,,,,,,,RSSSF,rsssf:tahiti04:64,"Raimoana Bennett (2), Naea Bennett, ?, ?",
-2003-04-0015,2003/04,Fase regular,,4,2003-10-04,,AS Vénus,AS Tefana,1,1,,,,,,,RSSSF,rsssf:tahiti04:66,Angelo Utia; ?,
-2003-04-0016,2003/04,Fase regular,,4,2003-10-04,,AS PTT,AS Arue,5,0,,,,,,,RSSSF,rsssf:tahiti04:68,"Gabriel Wajoka (3), ?, ?",
+2003-04-0013,2003/04,Fase regular,,4,,,AS Manu-Ura,AS Dragon,6,0,,,,,,,RSSSF,rsssf:tahiti04:62,"Lucas Gelima (2), Ramon Djamali (2), Patrick Diaike, ?",data entre 4 e 5/10 (a página dá só o intervalo)
+2003-04-0014,2003/04,Fase regular,,4,,,AS Pirae,AS Tamarii Faa'a,5,0,,,,,,,RSSSF,rsssf:tahiti04:64,"Raimoana Bennett (2), Naea Bennett, ?, ?",data entre 4 e 5/10 (a página dá só o intervalo)
+2003-04-0015,2003/04,Fase regular,,4,,,AS Vénus,AS Tefana,1,1,,,,,,,RSSSF,rsssf:tahiti04:66,Angelo Utia; ?,data entre 4 e 5/10 (a página dá só o intervalo)
+2003-04-0016,2003/04,Fase regular,,4,,,AS PTT,AS Arue,5,0,,,,,,,RSSSF,rsssf:tahiti04:68,"Gabriel Wajoka (3), ?, ?",data entre 4 e 5/10 (a página dá só o intervalo)
 2003-04-0017,2003/04,Fase regular,,5,,,AS Tamarii Faa'a,AS PTT,3,1,,,,,,,RSSSF,rsssf:tahiti04:72,,
 2003-04-0018,2003/04,Fase regular,,5,,,AS Tefana,AS Arue,5,1,,,,,,,RSSSF,rsssf:tahiti04:73,,
 2003-04-0019,2003/04,Fase regular,,5,,,AS Pirae,AS Dragon,5,1,,,,,,,RSSSF,rsssf:tahiti04:74,,
@@ -350,14 +350,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-04-0034,2003/04,Fase regular,,9,,,AS Tamarii Faa'a,AS Tefana,0,3,,,,,,,RSSSF,rsssf:tahiti04:101,,
 2003-04-0035,2003/04,Fase regular,,9,,,AS Pirae,AS Arue,16,0,,,,,,,RSSSF,rsssf:tahiti04:102,,
 2003-04-0036,2003/04,Fase regular,,9,,,AS Dragon,AS Vénus,3,1,,,,,,,RSSSF,rsssf:tahiti04:103,,
-2003-04-0037,2003/04,Fase regular,,10,2003-12-06,,AS Dragon,AS Tefana,1,0,,,,,,,RSSSF,rsssf:tahiti04:106,,
-2003-04-0038,2003/04,Fase regular,,10,2003-12-06,,AS Manu-Ura,AS Arue,7,0,,,,,,,RSSSF,rsssf:tahiti04:107,,
-2003-04-0039,2003/04,Fase regular,,10,2003-12-06,,AS Pirae,AS PTT,3,0,,,,,,,RSSSF,rsssf:tahiti04:108,,
-2003-04-0040,2003/04,Fase regular,,10,2003-12-06,,AS Tamarii Faa'a,AS Vénus,4,1,,,,,,,RSSSF,rsssf:tahiti04:109,,
-2003-04-0041,2003/04,Fase regular,,11,2004-01-17,,AS Arue,AS PTT,2,6,,,,,,,RSSSF,rsssf:tahiti04:112,,
-2003-04-0042,2003/04,Fase regular,,11,2004-01-17,,AS Dragon,AS Manu-Ura,0,3,,,,,,,RSSSF,rsssf:tahiti04:113,Ramon Djamali (3),
-2003-04-0043,2003/04,Fase regular,,11,2004-01-17,,AS Tefana,AS Vénus,1,0,,,,,,,RSSSF,rsssf:tahiti04:115,,
-2003-04-0044,2003/04,Fase regular,,11,2004-01-17,,AS Pirae,AS Tamarii Faa'a,1,0,,,,,,,RSSSF,rsssf:tahiti04:117,,
+2003-04-0037,2003/04,Fase regular,,10,,,AS Dragon,AS Tefana,1,0,,,,,,,RSSSF,rsssf:tahiti04:106,,data entre 6 e 7/12 (a página dá só o intervalo)
+2003-04-0038,2003/04,Fase regular,,10,,,AS Manu-Ura,AS Arue,7,0,,,,,,,RSSSF,rsssf:tahiti04:107,,data entre 6 e 7/12 (a página dá só o intervalo)
+2003-04-0039,2003/04,Fase regular,,10,,,AS Pirae,AS PTT,3,0,,,,,,,RSSSF,rsssf:tahiti04:108,,data entre 6 e 7/12 (a página dá só o intervalo)
+2003-04-0040,2003/04,Fase regular,,10,,,AS Tamarii Faa'a,AS Vénus,4,1,,,,,,,RSSSF,rsssf:tahiti04:109,,data entre 6 e 7/12 (a página dá só o intervalo)
+2003-04-0041,2003/04,Fase regular,,11,,,AS Arue,AS PTT,2,6,,,,,,,RSSSF,rsssf:tahiti04:112,,data entre 17 e 18/01 (a página dá só o intervalo)
+2003-04-0042,2003/04,Fase regular,,11,,,AS Dragon,AS Manu-Ura,0,3,,,,,,,RSSSF,rsssf:tahiti04:113,Ramon Djamali (3),data entre 17 e 18/01 (a página dá só o intervalo)
+2003-04-0043,2003/04,Fase regular,,11,,,AS Tefana,AS Vénus,1,0,,,,,,,RSSSF,rsssf:tahiti04:115,,data entre 17 e 18/01 (a página dá só o intervalo)
+2003-04-0044,2003/04,Fase regular,,11,,,AS Pirae,AS Tamarii Faa'a,1,0,,,,,,,RSSSF,rsssf:tahiti04:117,,data entre 17 e 18/01 (a página dá só o intervalo)
 2003-04-0045,2003/04,Fase regular,,12,2004-01-22,,AS Arue,AS Tefana,0,8,,,,,,,RSSSF,rsssf:tahiti04:122,,
 2003-04-0046,2003/04,Fase regular,,12,2004-01-22,,AS Dragon,AS Pirae,0,4,,,,,,,RSSSF,rsssf:tahiti04:123,,
 2003-04-0047,2003/04,Fase regular,,12,2004-01-23,,AS Tamarii Faa'a,AS PTT,1,0,,,,,,,RSSSF,rsssf:tahiti04:125,,
@@ -370,8 +370,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-04-0054,2003/04,Fase regular,,14,,,AS Vénus,AS Pirae,1,6,,,,,,,RSSSF,rsssf:tahiti04:136,,
 2003-04-0055,2003/04,Fase regular,,14,,,AS Arue,AS Tamarii Faa'a,0,9,,,,,,,RSSSF,rsssf:tahiti04:137,,
 2003-04-0056,2003/04,Fase regular,,14,,,AS Manu-Ura,AS Tefana,0,2,,,,,,,RSSSF,rsssf:tahiti04:138,,
-2003-04-0057,2003/04,Playoff do título,,1,2004-03-06,,AS Tamarii Faa'a,AS Pirae,1,4,,,,,,,RSSSF,rsssf:tahiti04:179,,
-2003-04-0058,2003/04,Playoff do título,,1,2004-03-06,,AS Tefana,AS Manu-Ura,1,0,,,,,,,RSSSF,rsssf:tahiti04:180,,
+2003-04-0057,2003/04,Playoff do título,,1,,,AS Tamarii Faa'a,AS Pirae,1,4,,,,,,,RSSSF,rsssf:tahiti04:179,,data entre 6 e 7/03 (a página dá só o intervalo)
+2003-04-0058,2003/04,Playoff do título,,1,,,AS Tefana,AS Manu-Ura,1,0,,,,,,,RSSSF,rsssf:tahiti04:180,,data entre 6 e 7/03 (a página dá só o intervalo)
 2003-04-0059,2003/04,Playoff do título,,2,,,AS Pirae,AS Tefana,1,0,,,,,,,RSSSF,rsssf:tahiti04:183,,
 2003-04-0060,2003/04,Playoff do título,,2,,,AS Manu-Ura,AS Tamarii Faa'a,5,1,,,,,,,RSSSF,rsssf:tahiti04:184,"Ramon Djamali (3), ?, ?; ?",
 2003-04-0061,2003/04,Playoff do título,,3,,,AS Pirae,AS Manu-Ura,0,3,,,,,,,RSSSF,rsssf:tahiti04:188,,
@@ -379,8 +379,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-04-0063,2003/04,Playoff do título,,4,,,AS Pirae,AS Tamarii Faa'a,6,0,,,,,,,RSSSF,rsssf:tahiti04:192,,
 2003-04-0064,2003/04,Playoff do título,,4,,,AS Manu-Ura,AS Tefana,1,0,,,,,,,RSSSF,rsssf:tahiti04:193,,
 2003-04-0065,2003/04,Playoff do título,,6,2004-04-15,,AS Manu-Ura,AS Pirae,2,1,,,,,,,RSSSF,rsssf:tahiti04:200,,
-2003-04-0066,2003/04,Grupo do rebaixamento,,1,2004-03-06,,AS Vénus,AS Dragon,1,0,,,,,,,RSSSF,rsssf:tahiti04:222,,
-2003-04-0067,2003/04,Grupo do rebaixamento,,1,2004-03-06,,AS PTT,AS Arue,2,1,,,,,,,RSSSF,rsssf:tahiti04:223,,
+2003-04-0066,2003/04,Grupo do rebaixamento,,1,,,AS Vénus,AS Dragon,1,0,,,,,,,RSSSF,rsssf:tahiti04:222,,data entre 6 e 7/03 (a página dá só o intervalo)
+2003-04-0067,2003/04,Grupo do rebaixamento,,1,,,AS PTT,AS Arue,2,1,,,,,,,RSSSF,rsssf:tahiti04:223,,data entre 6 e 7/03 (a página dá só o intervalo)
 2003-04-0068,2003/04,Grupo do rebaixamento,,2,,,AS Vénus,AS Arue,7,0,,,,,,,RSSSF,rsssf:tahiti04:226,,
 2003-04-0069,2003/04,Grupo do rebaixamento,,2,,,AS Dragon,AS PTT,3,0,,,,,,,RSSSF,rsssf:tahiti04:227,,
 2003-04-0070,2003/04,Grupo do rebaixamento,,3,,,AS Arue,AS Dragon,0,9,,,,,,,RSSSF,rsssf:tahiti04:230,,
@@ -393,8 +393,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-05-0004,2004/05,Fase regular,,1,2004-10-09,,AS Pirae,Central Sport,6,0,,,,,,,RSSSF,rsssf:tahiti05:28,,
 2004-05-0005,2004/05,Fase regular,,1,2004-10-09,,AS Vénus,AS Vairao,6,0,,,,,,,RSSSF,rsssf:tahiti05:29,,
 2004-05-0006,2004/05,Fase regular,,1,,,AS Vénus,Central Sport,1,2,,,,,,,RSSSF,rsssf:tahiti05:32,,"data desconhecida (RSSSF: ""Oct/Nov ?"")"
-2004-05-0007,2004/05,Fase regular,,1,2005-01-29,,AS Pirae,AS Manu-Ura,2,1,,,,,,,RSSSF,rsssf:tahiti05:35,,data aproximada (RSSSF)
-2004-05-0008,2004/05,Fase regular,,1,2005-01-29,,AS Tamarii Faa'a,AS Vairao,6,2,,,,,,,RSSSF,rsssf:tahiti05:36,,data aproximada (RSSSF)
+2004-05-0007,2004/05,Fase regular,,1,,,AS Pirae,AS Manu-Ura,2,1,,,,,,,RSSSF,rsssf:tahiti05:35,,data entre 29 e 30/01 (a página dá só o intervalo)
+2004-05-0008,2004/05,Fase regular,,1,,,AS Tamarii Faa'a,AS Vairao,6,2,,,,,,,RSSSF,rsssf:tahiti05:36,,data entre 29 e 30/01 (a página dá só o intervalo)
 2004-05-0009,2004/05,Playoff do título,,3,2005-03-23,,AS Tefana,AS Pirae,2,1,,,,,,,RSSSF,rsssf:tahiti05:54,,
 2004-05-0010,2004/05,Playoff do título,,4,2005-03-31,,AS Pirae,Central Sport,4,0,,,,,,,RSSSF,rsssf:tahiti05:57,,
 2004-05-0011,2004/05,Playoff do título,,4,2005-03-31,,AS Manu-Ura,AS Tefana,0,0,,,,,,,RSSSF,rsssf:tahiti05:58,,
@@ -516,10 +516,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-07-0002,2006/07,Fase regular,,1,2006-09-01,,AS Tamarii Faa'a,AS Taravao AC,5,1,,,,,,,RSSSF,rsssf:tahiti07:33,,
 2006-07-0003,2006/07,Fase regular,,1,2006-09-01,,AS Dragon,AS Manu-Ura,0,1,,,,,,,RSSSF,rsssf:tahiti07:34,,
 2006-07-0004,2006/07,Fase regular,,1,2006-09-22,,AS Pirae,AS Vénus,11,0,,,,,,,RSSSF,rsssf:tahiti07:36,,
-2006-07-0005,2006/07,Fase regular,,2,2006-09-07,,AS Tamarii Temanava,AS Pirae,2,1,,,,,,,RSSSF,rsssf:tahiti07:40,,data aproximada (RSSSF: de 7 a 9/09)
-2006-07-0006,2006/07,Fase regular,,2,2006-09-07,,AS Taravao AC,AS Manu-Ura,1,2,,,,,,,RSSSF,rsssf:tahiti07:41,,data aproximada (RSSSF: de 7 a 9/09)
-2006-07-0007,2006/07,Fase regular,,2,2006-09-07,,AS Tefana,AS Tamarii Faa'a,1,2,,,,,,,RSSSF,rsssf:tahiti07:42,,data aproximada (RSSSF: de 7 a 9/09)
-2006-07-0008,2006/07,Fase regular,,2,2006-09-07,,AS Vairao,AS Dragon,2,6,,,,,,,RSSSF,rsssf:tahiti07:43,,data aproximada (RSSSF: de 7 a 9/09)
+2006-07-0005,2006/07,Fase regular,,2,,,AS Tamarii Temanava,AS Pirae,2,1,,,,,,,RSSSF,rsssf:tahiti07:40,,data entre 7 e 9/09 (a página dá só o intervalo)
+2006-07-0006,2006/07,Fase regular,,2,,,AS Taravao AC,AS Manu-Ura,1,2,,,,,,,RSSSF,rsssf:tahiti07:41,,data entre 7 e 9/09 (a página dá só o intervalo)
+2006-07-0007,2006/07,Fase regular,,2,,,AS Tefana,AS Tamarii Faa'a,1,2,,,,,,,RSSSF,rsssf:tahiti07:42,,data entre 7 e 9/09 (a página dá só o intervalo)
+2006-07-0008,2006/07,Fase regular,,2,,,AS Vairao,AS Dragon,2,6,,,,,,,RSSSF,rsssf:tahiti07:43,,data entre 7 e 9/09 (a página dá só o intervalo)
 2006-07-0009,2006/07,Fase regular,,3,2006-09-14,,AS Vénus,AS Vairao,3,1,,,,,,,RSSSF,rsssf:tahiti07:48,,
 2006-07-0010,2006/07,Fase regular,,3,2006-09-15,,AS Dragon,AS Taravao AC,3,4,,,,,,,RSSSF,rsssf:tahiti07:50,,
 2006-07-0011,2006/07,Fase regular,,3,2006-09-15,,AS Tamarii Faa'a,AS Pirae,4,1,,,,,,,RSSSF,rsssf:tahiti07:51,,

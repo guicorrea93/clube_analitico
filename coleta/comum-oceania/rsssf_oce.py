@@ -170,8 +170,9 @@ def _linha_de_data(l: str) -> bool:
     s = l.strip().strip("[]():").strip().rstrip("?").strip()
     if not s or len(s) > 40:
         return False
-    if re.search(r"[A-Za-z]\.?\s+\d{1,2}\s*[-–]\s*\d{1,2}\b", s):
-        return False   # intervalo ("[May 13-17]"): vai para _data_com_texto, sem data (revisão de 24/12/2026, RC5-167)
+    if re.search(r"[A-Za-z]\.?\s+\d{1,2}\s*[-–/&,]\s*\d{1,2}\b", s):
+        # intervalo ("[May 13-17]", "[May 7/8]", "[Apr 25,26]"): vai para _data_com_texto, sem data (D-228; RC5-167, RC5-210)
+        return False
     if not achar_data(s):
         return False
     if re.search(r"\d\s*-\s*\d{1,2}\s+\S", s) and _jogo(l):
@@ -185,14 +186,15 @@ _MES_DIA = r"(?:[A-Za-z]{3,9}\.?\s+\d{1,2}|\d{1,2}\s+[A-Za-z]{3,9}\.?)"
 
 
 def intervalo(s: str) -> tuple[tuple[int, int, None], str] | None:
-    """"Nov 1-2", "May 13-17", "Sep 8-10?" -> ((mês, 1º dia, None), "data aproximada (RSSSF: de 13 a 17/05)") (revisão de
-    24/12/2026, RC5-167)."""
-    rx = r"([A-Za-z]{3,9})\.?\s+(\d{1,2})\s*[-–]\s*(\d{1,2})\s*\??"
+    """"Nov 1-2", "May 13-17", "Sep 8-10?", "May 7/8", "Apr 25,26" -> ((mês, 1º dia, None), "data entre 13 e 17/05 (a
+    página dá só o intervalo)"). O jogo fica sem data (D-228 do Guilherme, 25/12/2026: a regra de todas as coletas); o 1º dia
+    só serve para acompanhar o ano da página (revisão de 24/12/2026, RC5-167; de 25/12, RC5-210)."""
+    rx = r"([A-Za-z]{3,9})\.?\s+(\d{1,2})\s*(?:[-–/&,]|and)\s*(\d{1,2})\s*\??"
     mi = re.fullmatch(rx, s.strip())
     if not mi or not _mes(mi.group(1)) or not int(mi.group(2)) < int(mi.group(3)) <= 31:
         return None
     mes = _mes(mi.group(1))
-    return (mes, int(mi.group(2)), None), f"data aproximada (RSSSF: de {int(mi.group(2))} a {int(mi.group(3))}/{mes:02d})"
+    return (mes, int(mi.group(2)), None), f"data entre {int(mi.group(2))} e {int(mi.group(3))}/{mes:02d} (a página dá só o intervalo)"
 
 
 def _data_com_texto(s: str) -> tuple[str, tuple[int, int, int | None] | None, str, str] | None:
@@ -220,8 +222,7 @@ def _data_com_texto(s: str) -> tuple[str, tuple[int, int, int | None] | None, st
     if (mp := re.fullmatch(r"(?:early|mid|late|end of|beginning of|start of)[\s-]+([A-Za-z]{3,9})\.?", dentro, re.I)) and \
             _mes(mp.group(1)):
         return "zera", None, f"data desconhecida (RSSSF: \"{dentro}\")", ""
-    # intervalo: "[Apr 9-11]", "[Nov 1-2]": o 1º dia, como data aproximada, com o intervalo na nota; uma regra só para todas as
-    # competições (revisão de 24/12/2026, RC5-167; TAHC-001)
+    # intervalo: "[Apr 9-11]", "[Nov 1-2]", "[May 7/8]": sem data, com o intervalo na nota (D-228; RC5-167, RC5-210, TAHC-001)
     if (mi := intervalo(dentro)):
         return "intervalo", mi[0], mi[1], ""
     if (m := re.fullmatch(r"(" + _MES_DIA + r")\s+or\s+(\d{1,2})", dentro)) and (md := achar_data(m.group(1))):
@@ -502,6 +503,8 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
             elif cont and ult_jogo is not None:
                 ult_jogo.nota = (ult_jogo.nota + " " + cont.rstrip("]")).strip()
             data = fixa_data(md) if md else None
+            if tipo == "intervalo":
+                data = None   # D-228: o intervalo fica sem data (o fixa_data só acompanha o ano)
             data_obs = "data aproximada (RSSSF)" if tipo == "aprox" else txt if tipo in ("zera", "intervalo") else ""
             nota_uma = txt if tipo not in ("zera", "intervalo") else ""
             continue
@@ -538,7 +541,13 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
         # data entre colchetes no título da fase ou do jogo de ida e volta ("Final [Dec 23]:", "First Leg [Jul 29]",
         # "Semifinals [Jun 28]"): vale para os jogos de baixo (antes eles herdavam a data do último jogo da liga; AR-023,
         # UY-014, CH-012, CO-008, PY-009, PE-009, EC-009, 23/11/2026)
-        if len(s) < 70 and not s.startswith(("[", "NB", "(")) and not _jogo(l) and \
+        if len(s) < 70 and not s.startswith(("[", "NB", "(")) and not _jogo(l) and not _RODADA.match(s) and \
+                (mt := re.search(r"[\[(]\s*([^\[\]()]+?)\s*[\])]", s)) and (mi := intervalo(re.split(r"[;\]]", mt.group(1))[0])):
+            # título com intervalo ("Round Two [May 16-23]", "Quarter-finals [Jul 18/19]"): os jogos de baixo ficam sem data, com a
+            # nota (D-228; revisão de 25/12/2026, RC5-209: antes herdavam a data da rodada de cima)
+            fixa_data(mi[0])
+            data, data_obs, nota_uma = None, mi[1], ""
+        elif len(s) < 70 and not s.startswith(("[", "NB", "(")) and not _jogo(l) and \
                 (mt := _DATA_TITULO.search(s)) and (md := achar_data(mt.group(1))):
             data = fixa_data(md)
             data_obs, nota_uma = "", ""
@@ -560,9 +569,10 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
                 fase = ""
             md = achar_data(resto)
             # só o intervalo que abre o colchete ou o parêntese ("Round 1 (Nov 1-2)"): "[Jun 25; postponed from Mar 25-26]" é 25/06
-            if md and (mi := intervalo(re.split(r"[;,\])]", re.sub(r"^[\s.:\-]*[\[(]*", "", resto))[0])):
-                # "Round 3 [Sep 10-12]": o 1º dia, aproximado, como na linha de data (revisão de 24/12/2026, RC5-167)
-                data, data_obs, nota_uma = fixa_data(mi[0]), mi[1], ""
+            if md and (mi := intervalo(re.split(r"[;\])]", re.sub(r"^[\s.:\-]*[\[(]*", "", resto))[0])):
+                # "Round 3 [Sep 10-12]": sem data, como na linha de data (D-228; RC5-167)
+                fixa_data(mi[0])
+                data, data_obs, nota_uma = None, mi[1], ""
                 continue
             data = fixa_data(md) if md else None
             # "Round 5 [Jun 24?]": data aproximada (revisão de 23/12, FIJ2-010: antes saía como certa)

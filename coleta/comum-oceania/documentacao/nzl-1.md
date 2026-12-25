@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Jogos:** 7849 (7847 com placar); **gols:** 27683; **gols com autor:** 2894 (10%); **cartões:** 0.
 - **Clubes:** 102; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 56 edições; **tabelas publicadas guardadas para conferência:** 835 linhas.
-- **No banco:** sim; **último commit do pacote:** 66d93b539.
+- **No banco:** sim; **último commit do pacote:** fe0dc4e07.
 - **Observação da competição:** 1ª divisão da Nova Zelândia de 1970 a 2026, uma edição por título, como na lista de campeões nacionais da RSSSF: National Soccer League (1970-1992, pontos corridos), Superclub (1993-1995: ligas regionais, fase nacional e mata-mata), Summer Soccer League (1996-1997/98), North e South Island League com final (1999), National League (2000-2003), NZFC/Premiership (2004/05 a 2020/21, liga e mata-mata) e National League (2022-2026: ligas regionais, fase nacional e final). Desde 1993 o campeão é o da final; 2004 e 2021 não tiveram campeão. Sem jogos só a fase nacional de 1994.
 
 ## 2. Edições, fontes e regras
@@ -59,7 +59,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1970s | 10 | 992 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 10 | 1470 | 0% | 0% | 5% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 10 | 1933 | 27% | 0% | 28% | 0% | 0% | 0% | 8% | 0.0 |
+| 1990s | 10 | 1933 | 18% | 0% | 28% | 0% | 0% | 0% | 8% | 0.0 |
 | 2000s | 10 | 846 | 100% | 0% | 96% | 0% | 0% | 0% | 80% | 0.0 |
 | 2010s | 10 | 740 | 100% | 0% | 95% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 6 | 1868 | 100% | 0% | 26% | 0% | 0% | 0% | 0% | 0.0 |

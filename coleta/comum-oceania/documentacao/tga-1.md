@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Jogos:** 237 (235 com placar); **gols:** 1147; **gols com autor:** 3 (0%); **cartões:** 0.
 - **Clubes:** 46; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 42 edições; **tabelas publicadas guardadas para conferência:** 75 linhas.
-- **No banco:** sim; **último commit do pacote:** 4fb09f4e0.
+- **No banco:** sim; **último commit do pacote:** 54b4adaf9.
 - **Observação da competição:** 1ª divisão de Tonga: o campeonato de clubes da federação (Lion Shield e A Grade nos anos 1970 e 1980; Tongatapu Inter Club Championship de 1984 a 1991; Tonga Club Championship nos anos 1990; Major League desde 2002), de 1969/70 a 2025, uma edição por título, como na lista de campeões da RSSSF (os anos sem campeão conhecido e os não disputados não entram; 1971/72 tem o título dividido e 1991 o campeão desconhecido: ficam sem campeão). Quase sempre só o campeão ou parte dos jogos; jogos completos da liga em 2013, 2021 e 2022.
 
 ## 2. Edições, fontes e regras
@@ -60,7 +60,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1980s | 9 | 0 | — | — | — | — | — | — | — | — |
 | 1990s | 5 | 25 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 10 | 42 | 74% | 0% | 98% | 0% | 0% | 0% | 0% | 0.0 |
-| 2010s | 9 | 54 | 96% | 0% | 85% | 0% | 0% | 0% | 1% | 0.0 |
+| 2010s | 9 | 54 | 93% | 0% | 85% | 0% | 0% | 0% | 1% | 0.0 |
 | 2020s | 4 | 103 | 98% | 0% | 89% | 35% | 0% | 0% | 0% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na Oceania: nenhuma fonte em lote tem.
@@ -310,7 +310,7 @@ Registradas em `coleta/tga-1/explicacoes.py`; cada uma também aparece no relat�
 - **tonga09 · 17:** ({'nota': 'a 1ª derrota do Marist'}, 'nota da página traduzida')
 - **tonga2011 · 84:** ({'gols_texto': 'Lafaele Moala 28, Kilifi Uele 87; Kaneti Felela 65pen', 'nota': 'o minuto do pênalti do Marist é aproximado na RSSSF ("~65")'}, 'o "~" do minuto aproximado entrava no nome do autor')
 - **tonga2013 · 33:** ({'nota': 'outra fonte dá 2-1 (RSSSF)'}, 'nota da página traduzida')
-- **tonga2014 · 22:** ({'nota': "a RSSSF estranha o adversário (talvez seja o Ahi 'o Ulakai, que é o próprio 'Ahau)"}, 'nota da página traduzida')
+- **tonga2014 · 22:** ({'nota': "a RSSSF estranha o adversário (talvez seja o Ahi 'o Ulakai, que é o próprio 'Ahau); data entre 26 e 27/10 (a página dá só o intervalo)"}, 'nota da página traduzida')
 - **tonga2021 · 174:** ({'nota': 'outra fonte dá 9-0 (RSSSF)'}, 'nota da página traduzida')
 - **tonga03 · 47:** None
 - **tonga03 · 63:** None
@@ -378,10 +378,6 @@ Uso: clube(nome, ano) -> nome de exibição (ou None).
 - 2022: o placar da final (9-1) é do Oceania Football Center (a RSSSF só diz que o Veitongo venceu); 2021, 2022 e 2023 com parte do mata-mata sem placar na RSSSF.
 - Lotoha'apai United ("Loto Ha'apai FC (Veitongo)" na lista de campeões) separado do Veitongo FC; a RSSSF de 2010/11 diz que o Veitongo da 1ª divisão talvez seja o próprio Lotoha'apai.
 - Cidade (vila) desconhecida de vários clubes; autores dos gols só na final de 2010/11; artilheiros, cartões, estádio e público não coletados.
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/tga-1.md`):
-
-- RC5-169 (baixa) C observação / fontes — 2023: Depois do TGA1-002 (4fb09f4e) a observação e as fontes da edição não falam dos jogos da plataforma; o Fasi moe Afi aparece em 1 jogo (Lotoha'apai 3-0, 'awd') e os outros 2 W.O. dele ficam fora, sem explicação na edição |
 
 ## 10. Arquivos e comandos
 

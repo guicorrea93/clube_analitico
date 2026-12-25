@@ -26,6 +26,9 @@ CORRIGE: dict[str, tuple[dict, str] | None] = {
     "wikipedia:1963:384": ({"gm": 3, "nota": ""},
                            "a Wikipédia dá 4-1, mas lista só 3 autores do North Shore; o Ultimate NZ Soccer e a RSSSF dão 3-1"),
     # revisão de 23/12/2026: homônimos de outra região (NZLC-002) e vencedor que não bate com a fase seguinte (NZLC-005)
+    # revisão de 25/12/2026 (RC5-211): "Whangarei 1-5 Kerikeri" (RSSSF nz04, 2ª rodada Northern) é o Marist Whangarei 1-5
+    # Kerikeri do Ultimate NZ Soccer (2004-0069): o casamento falhou pelo nome e o jogo entrava de novo, na 4ª fase
+    "rsssf:nz04:1384": None,
     # revisão de 24/12/2026 (RC5-165 e RC5-164)
     "unzs:1965:42:1": ({"visitante": "Western Suburbs (Wanganui)"}, "RSSSF nz65, seção de Wanganui: \"Final: Wanganui United 1-0 "
                                                                     "Western Suburbs\"; o Western Suburbs de Wellington já tinha caído na 2ª "

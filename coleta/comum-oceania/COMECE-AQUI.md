@@ -411,13 +411,20 @@ construídas no mesmo dia por um multiagente (um subagente por competição). **
    comum). FIJ2-011: artilheiros de 2024 (Malakai Tiwa, 8) e 2026 (4 com 6), plataforma + Wikipédia (`baixar.py`: sl2024,
    sl2026). VAN2-004: o 0-1 do ogol em 30/03/2019 (`baixar_ogol.py`: 2018/19, edição 133644; `explicacoes.CORRIGE`). Carga OK
    nas 7. Recado no fim de `docs/coleta/pedidos-oceania.md` ("Revisão de 24/12, parte 3").
-52. **O resto do parecer de 24/12, parte 4 de 4: as copas (ordem do Guilherme, 24/12; feito em 25/12).** TGAC-002: a final de
+52. **O resto do parecer de 24/12, parte 4 de 4: as copas (ordem do Guilherme, 24/12; feito em 25/12).** No GitHub (ea6b1c5a). TGAC-002: a final de
    2011 = 2-2 depois da prorrogação e 2-1 nos pênaltis para o Marist (notícia da federação, archives-285, pelas cópias do
    Wayback em `data/coleta/tga-copa/tfa/`). NCLC-004: o 18º, 2003/04 US Gélima x AS Poum, "vit_m". RC5-162: na cok-copa, a
    edição só com a final vai para `rsssf_oce.classificacao_minima` (2007 sem os gols 0 e 0). RC5-163: textos da tuv-copa
    (finais "vit_m", sem artilheiros de 2020) e da tah-copa (ASPT = AS PTT). Carga OK nas 5. **O parecer de 24/12 está todo
    feito**, menos o que não tem fonte (NZL1-004, NZLC-005, FIJC-002, NZL2-009). Recado no fim de
-   `docs/coleta/pedidos-oceania.md` ("Revisão de 24/12, parte 4"). Carga OK; avisos de mata-mata 47 -> 44. Recado no fim de `docs/coleta/pedidos-oceania.md`
+   `docs/coleta/pedidos-oceania.md` ("Revisão de 24/12, parte 4").
+53. **Revisão de 25/12: D-228 e os consertos (ordem do Guilherme, 25/12: só consertos, nada de fase 4 até ele avisar).**
+   D-228: intervalo de datas = sem data, com "data entre X e Y/MM (a página dá só o intervalo)", em todas as competições
+   (`rsssf_oce.intervalo`: "-", "/", ",", "&"; na linha de data, no título da rodada e no da fase); tah-copa igual; nzl-1 sem
+   o 1º dia pelas linhas de cima; nzl-2 com a rodada e sem a data; cok-1 2009 com a data do ogol. RC5-209: os títulos com
+   intervalo na nzl-copa (2 jogos no dia: 62 -> 0). RC5-211: sai o 2004-0102 repetido. NZLC-017: "[*] Additional play-off:"
+   fecha a região (1971-0056). RC5-212: van-2 2018/19, duas datas do ogol (23/03 e 16/03). fij-1: "Nome (2)" nos autores (+78
+   gols). Carga OK nas 13. Recado no fim de `docs/coleta/pedidos-oceania.md` ("Revisão de 25/12"). Carga OK; avisos de mata-mata 47 -> 44. Recado no fim de `docs/coleta/pedidos-oceania.md`
    ("Revisão de 24/12, parte 2").
 
 ### Decisões do Guilherme (23/11)

@@ -131,10 +131,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0019,2003,Oitavas de final,,,2003-03-21,,AS Tamarii Faa'a,AS Mira,2,1,,,,,,,RSSSF,rsssf:tahiti03:416,,
 2003-0020,2003,Oitavas de final,,,2003-03-21,,AS Pirae,AS Vaiari Nui,11,0,,,,,,,RSSSF,rsssf:tahiti03:417,,
 2003-0021,2003,Oitavas de final,,,,,AS Manu-Ura,AS Fei Pi,2,1,,,,,,,RSSSF,rsssf:tahiti03:419,,
-2003-0022,2003,Quartas de final,,,2003-04-23,,AS Tiare Hinano,AS Arue,,,,,vit_m,,,,RSSSF,rsssf:tahiti03:422,,vitória do AS Tiare Hinano sem placar conhecido (a RSSSF diz só quem venceu); data aproximada (RSSSF: de 23 a 27/04)
-2003-0023,2003,Quartas de final,,,2003-04-23,,AS PTT,AS Pirae,,,,,vit_v,,,,RSSSF,rsssf:tahiti03:423,,vitória do AS Pirae sem placar conhecido (a RSSSF diz só quem venceu); data aproximada (RSSSF: de 23 a 27/04)
-2003-0024,2003,Quartas de final,,,2003-04-23,,AS Tefana,AS Manu-Ura,,,,,vit_v,,,,RSSSF,rsssf:tahiti03:424,,vitória do AS Manu-Ura sem placar conhecido (a RSSSF diz só quem venceu); data aproximada (RSSSF: de 23 a 27/04)
-2003-0025,2003,Quartas de final,,,2003-04-23,,AS Tamarii Faa'a,Central Sport,4,2,,,,,,,RSSSF,rsssf:tahiti03:425,,data aproximada (RSSSF: de 23 a 27/04)
+2003-0022,2003,Quartas de final,,,,,AS Tiare Hinano,AS Arue,,,,,vit_m,,,,RSSSF,rsssf:tahiti03:422,,vitória do AS Tiare Hinano sem placar conhecido (a RSSSF diz só quem venceu); data entre 23 e 27/04 (a página dá só o intervalo)
+2003-0023,2003,Quartas de final,,,,,AS PTT,AS Pirae,,,,,vit_v,,,,RSSSF,rsssf:tahiti03:423,,vitória do AS Pirae sem placar conhecido (a RSSSF diz só quem venceu); data entre 23 e 27/04 (a página dá só o intervalo)
+2003-0024,2003,Quartas de final,,,,,AS Tefana,AS Manu-Ura,,,,,vit_v,,,,RSSSF,rsssf:tahiti03:424,,vitória do AS Manu-Ura sem placar conhecido (a RSSSF diz só quem venceu); data entre 23 e 27/04 (a página dá só o intervalo)
+2003-0025,2003,Quartas de final,,,,,AS Tamarii Faa'a,Central Sport,4,2,,,,,,,RSSSF,rsssf:tahiti03:425,,data entre 23 e 27/04 (a página dá só o intervalo)
 2003-0026,2003,Semifinal,,,2003-05-13,,AS Manu-Ura,AS Tiare Hinano,,,,,vit_m,,,,RSSSF,rsssf:tahiti03:428,,vitória do AS Manu-Ura sem placar conhecido (a RSSSF diz só quem venceu)
 2003-0027,2003,Semifinal,,,2003-05-13,,AS Pirae,AS Tamarii Faa'a,2,1,,,,,,,RSSSF,rsssf:tahiti03:429,,
 2003-0028,2003,Final,,,,,AS Manu-Ura,AS Pirae,0,0,4,3,,,,,RSSSF,rsssf:tahiti03:432,,depois da prorrogação
@@ -157,12 +157,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0002,2005,Quartas de final,,,2005-02-25,,AS Manu-Ura,AS Tearaa,3,2,,,,,,,RSSSF,rsssf:tahiti05:170,,
 2005-0003,2005,Quartas de final,,,2005-02-25,,AS Pirae,AS Tiare Anani,6,1,,,,,,,RSSSF,rsssf:tahiti05:171,,
 2005-0004,2005,Quartas de final,,,2005-02-25,,AS Tiare Tahiti,AS Tamarii Faa'a,4,1,,,,,,,RSSSF,rsssf:tahiti05:172,,
-2005-0005,2005,Quartas de final,,,2005-04-09,,AS Tiare Anani,AS Pirae,2,3,,,,,,,RSSSF,rsssf:tahiti05:177,,data aproximada (RSSSF: de 9 a 11/04)
-2005-0006,2005,Quartas de final,,,2005-04-09,,AS Tamarii Faa'a,AS Tiare Tahiti,3,1,,,,,,,RSSSF,rsssf:tahiti05:178,,data aproximada (RSSSF: de 9 a 11/04)
+2005-0005,2005,Quartas de final,,,,,AS Tiare Anani,AS Pirae,2,3,,,,,,,RSSSF,rsssf:tahiti05:177,,data entre 9 e 11/04 (a página dá só o intervalo)
+2005-0006,2005,Quartas de final,,,,,AS Tamarii Faa'a,AS Tiare Tahiti,3,1,,,,,,,RSSSF,rsssf:tahiti05:178,,data entre 9 e 11/04 (a página dá só o intervalo)
 2005-0007,2005,Semifinal,,,2005-04-22,,AS Manu-Ura,AS Tefana,1,0,,,,,,,RSSSF,rsssf:tahiti05:184,Patrick Diake 61,
 2005-0008,2005,Semifinal,,,2005-04-24,,AS Tiare Tahiti,AS Pirae,2,3,,,,,,,RSSSF,rsssf:tahiti05:187,; Walea Kalama (2),
-2005-0009,2005,Semifinal,,,2005-05-06,,AS Pirae,AS Tiare Tahiti,1,1,,,,,,,RSSSF,rsssf:tahiti05:191,,data aproximada (RSSSF: de 6 a 8/05)
-2005-0010,2005,Semifinal,,,2005-05-06,,AS Tefana,AS Manu-Ura,3,2,2,4,,,,,RSSSF,rsssf:tahiti05:192,,data aproximada (RSSSF: de 6 a 8/05)
+2005-0009,2005,Semifinal,,,,,AS Pirae,AS Tiare Tahiti,1,1,,,,,,,RSSSF,rsssf:tahiti05:191,,data entre 6 e 8/05 (a página dá só o intervalo)
+2005-0010,2005,Semifinal,,,,,AS Tefana,AS Manu-Ura,3,2,2,4,,,,,RSSSF,rsssf:tahiti05:192,,data entre 6 e 8/05 (a página dá só o intervalo)
 2005-0011,2005,Final,,,2005-05-13,,AS Manu-Ura,AS Pirae,1,2,,,,Stade de Punaruu,,,RSSSF,rsssf:tahiti05:195,,
 2006-0001,2006,Dezesseis-avos de final,,,2006-02-09,,AS Taravao AC,AS Papara,4,0,,,,,,,RSSSF,rsssf:tahiti06:392,,
 2006-0002,2006,Dezesseis-avos de final,,,2006-02-09,,AS Tamarii Faa'a,AS Tamarii Punaruu,2,1,,,,,,,RSSSF,rsssf:tahiti06:393,,
@@ -172,14 +172,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-0006,2006,Dezesseis-avos de final,,,2006-02-11,,AS Poumaka,AS Tefana,,,,,vit_v,,,,RSSSF,rsssf:tahiti06:399,,vitória do AS Tefana sem placar conhecido (a RSSSF diz só quem venceu)
 2006-0007,2006,Dezesseis-avos de final,,,2006-02-11,,AS Samine,AS Manu-Ura,,,,,vit_v,,,,RSSSF,rsssf:tahiti06:400,,vitória do AS Manu-Ura sem placar conhecido (a RSSSF diz só quem venceu)
 2006-0008,2006,Dezesseis-avos de final,,,2006-02-12,,AS Tamarii Temanava,AS Vaiotaha,,,,,vit_m,,,,RSSSF,rsssf:tahiti06:402,,vitória do AS Tamarii Temanava sem placar conhecido (a RSSSF diz só quem venceu)
-2006-0009,2006,Oitavas de final,,,2006-02-24,,AS Tohiea,AS Roniu,0,3,,,,,,,RSSSF,rsssf:tahiti06:405,,data aproximada (RSSSF: de 24 a 26/02)
-2006-0010,2006,Oitavas de final,,,2006-02-24,,AS Mira,AS Dragon,1,3,,,,,,,RSSSF,rsssf:tahiti06:406,,data aproximada (RSSSF: de 24 a 26/02)
-2006-0011,2006,Oitavas de final,,,2006-02-24,,AS Tiare Hinano,AS Pirae,0,2,,,,,,,RSSSF,rsssf:tahiti06:407,,data aproximada (RSSSF: de 24 a 26/02)
-2006-0012,2006,Oitavas de final,,,2006-02-24,,AS Tiare Tahiti,AS Tamarii Temanava,2,3,,,,,,,RSSSF,rsssf:tahiti06:408,,data aproximada (RSSSF: de 24 a 26/02)
-2006-0013,2006,Oitavas de final,,,2006-02-24,,AS Tiare Anani,AS Taravao AC,3,1,,,,,,,RSSSF,rsssf:tahiti06:409,,data aproximada (RSSSF: de 24 a 26/02)
-2006-0014,2006,Oitavas de final,,,2006-02-24,,AS Tearaa,AS Tefana,0,5,,,,,,,RSSSF,rsssf:tahiti06:410,,data aproximada (RSSSF: de 24 a 26/02)
-2006-0015,2006,Oitavas de final,,,2006-02-24,,AS Tapuhute,AS Tamarii Faa'a,0,6,,,,,,,RSSSF,rsssf:tahiti06:411,,data aproximada (RSSSF: de 24 a 26/02)
-2006-0016,2006,Oitavas de final,,,2006-02-24,,Central Sport,AS Manu-Ura,0,4,,,,,,,RSSSF,rsssf:tahiti06:412,,data aproximada (RSSSF: de 24 a 26/02)
+2006-0009,2006,Oitavas de final,,,,,AS Tohiea,AS Roniu,0,3,,,,,,,RSSSF,rsssf:tahiti06:405,,data entre 24 e 26/02 (a página dá só o intervalo)
+2006-0010,2006,Oitavas de final,,,,,AS Mira,AS Dragon,1,3,,,,,,,RSSSF,rsssf:tahiti06:406,,data entre 24 e 26/02 (a página dá só o intervalo)
+2006-0011,2006,Oitavas de final,,,,,AS Tiare Hinano,AS Pirae,0,2,,,,,,,RSSSF,rsssf:tahiti06:407,,data entre 24 e 26/02 (a página dá só o intervalo)
+2006-0012,2006,Oitavas de final,,,,,AS Tiare Tahiti,AS Tamarii Temanava,2,3,,,,,,,RSSSF,rsssf:tahiti06:408,,data entre 24 e 26/02 (a página dá só o intervalo)
+2006-0013,2006,Oitavas de final,,,,,AS Tiare Anani,AS Taravao AC,3,1,,,,,,,RSSSF,rsssf:tahiti06:409,,data entre 24 e 26/02 (a página dá só o intervalo)
+2006-0014,2006,Oitavas de final,,,,,AS Tearaa,AS Tefana,0,5,,,,,,,RSSSF,rsssf:tahiti06:410,,data entre 24 e 26/02 (a página dá só o intervalo)
+2006-0015,2006,Oitavas de final,,,,,AS Tapuhute,AS Tamarii Faa'a,0,6,,,,,,,RSSSF,rsssf:tahiti06:411,,data entre 24 e 26/02 (a página dá só o intervalo)
+2006-0016,2006,Oitavas de final,,,,,Central Sport,AS Manu-Ura,0,4,,,,,,,RSSSF,rsssf:tahiti06:412,,data entre 24 e 26/02 (a página dá só o intervalo)
 2006-0017,2006,Quartas de final,,,2006-04-04,,AS Pirae,AS Tiare Anani,13,0,,,,,,,RSSSF,rsssf:tahiti06:417,,
 2006-0018,2006,Quartas de final,,,2006-04-04,,AS Tamarii Faa'a,AS Tamarii Temanava,1,3,,,,,,,RSSSF,rsssf:tahiti06:418,,
 2006-0019,2006,Quartas de final,,,2006-04-04,,AS Tefana,AS Dragon,1,2,,,,,,,RSSSF,rsssf:tahiti06:419,,

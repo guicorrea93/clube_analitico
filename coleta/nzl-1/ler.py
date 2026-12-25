@@ -245,7 +245,8 @@ def ler(e: Edicao) -> tuple[list[J], list[T]]:
                 if j.especial == "n/p" and j.gm is None:
                     continue   # adiado / não jogado ("p/p", "ppd", "-")
                 data = j.data
-                if data is None:   # data só no título logo acima ("Final [Dec 13, Newtown Park, Wellington]")
+                # data só no título logo acima ("Final [Dec 13, Newtown Park, Wellington]"); o intervalo fica sem data (D-228)
+                if data is None and "a página dá só o intervalo" not in (j.nota or ""):
                     for l in trecho[max(0, j.linha - 3):j.linha][::-1]:
                         if "[" in l and (md := rsssf_oce.achar_data(l[l.index("["):])):
                             data = f"{e.ano_inicio:04d}-{md[0]:02d}-{md[1]:02d}"

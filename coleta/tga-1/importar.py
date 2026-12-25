@@ -315,6 +315,10 @@ def gravar(eds: list[dict]) -> None:
                 obs.append(j.nota)   # no "awd", a nota da página diz o motivo (revisão de 23/12, RC5-139)
             elif esp and "data aproximada (RSSSF)" in j.nota:
                 obs.append("data aproximada (RSSSF)")
+            # o intervalo de datas (sem data, D-228) fica na observação também quando a nota da página não entra
+            for x in re.findall(r"data entre [^()]*\(a página dá só o intervalo\)", j.nota or ""):
+                if not any(x in o for o in obs):
+                    obs.append(x)
             if j.correcao:
                 obs.append(f"corrigido: {j.correcao}")
             sep = autores.gols(j.gols_texto, j.gm, j.gv, j.pagina) if j.gols_texto and not esp else None

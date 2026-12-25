@@ -38,6 +38,11 @@ def _lado(txt: str, contagem: bool) -> list[tuple[str, int | None, int | None, s
             continue
         if item == "?":
             return None
+        if (mq := re.fullmatch(r"(?P<nome>[^\d()]*[A-Za-z][^\d()]*?)\s*\((?P<n>[2-9])\)", item)) and not contagem:
+            # "Esala Ali (2)": o número de gols entre parênteses (revisão de 25/12/2026, fij-1 2008 Navua 5-0 Nasinu)
+            out += [(mq.group("nome").strip(), None, None, "normal")] * int(mq.group("n"))
+            ultimo = mq.group("nome").strip()
+            continue
         item = re.sub(r"\s+\?$", "", item)   # "David Johnston ?": minuto desconhecido
         mm = re.fullmatch(_MIN + r"\s*(?:og|own goal)", item, re.I)
         if mm and not contagem:   # "12' OG"

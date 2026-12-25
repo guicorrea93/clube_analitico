@@ -285,11 +285,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-08-0004,2007/08,Fase única,,1,2007-09-16,,AS Olympic Mahina,AS Vénus,0,3,,,,,,,RSSSF,rsssf:tahiti08:611,,
 2007-08-0005,2007/08,Fase única,,1,2007-09-16,,AS Vaiete,AS Hitiaa,3,1,,,,,,,RSSSF,rsssf:tahiti08:612,,
 2007-08-0006,2007/08,Fase única,,1,2007-09-16,,AS Vaiotaha,AS Papara,1,4,,,,,,,RSSSF,rsssf:tahiti08:613,,
-2007-08-0007,2007/08,Fase única,,2,2007-09-22,,AS Excelsior,AS Vairao,3,0,,,,,,,RSSSF,rsssf:tahiti08:617,,
-2007-08-0008,2007/08,Fase única,,2,2007-09-22,,AS Vénus,AS Tamarii Punaruu,2,2,,,,,,,RSSSF,rsssf:tahiti08:618,,
-2007-08-0009,2007/08,Fase única,,2,2007-09-22,,AS Hitiaa,AS Olympic Mahina,1,6,,,,,,,RSSSF,rsssf:tahiti08:619,,
-2007-08-0010,2007/08,Fase única,,2,2007-09-22,,AS Papenoo,AS Roniu,3,0,,,,,,,RSSSF,rsssf:tahiti08:620,,
-2007-08-0011,2007/08,Fase única,,2,2007-09-22,,AS Vaiari Nui,AS Papara,0,3,,,awd,,,,RSSSF,rsssf:tahiti08:621,,"placar em campo 3-2; RSSSF: awarded 0-3, originally 3-2"
+2007-08-0007,2007/08,Fase única,,2,,,AS Excelsior,AS Vairao,3,0,,,,,,,RSSSF,rsssf:tahiti08:617,,data entre 22 e 23/09 (a página dá só o intervalo)
+2007-08-0008,2007/08,Fase única,,2,,,AS Vénus,AS Tamarii Punaruu,2,2,,,,,,,RSSSF,rsssf:tahiti08:618,,data entre 22 e 23/09 (a página dá só o intervalo)
+2007-08-0009,2007/08,Fase única,,2,,,AS Hitiaa,AS Olympic Mahina,1,6,,,,,,,RSSSF,rsssf:tahiti08:619,,data entre 22 e 23/09 (a página dá só o intervalo)
+2007-08-0010,2007/08,Fase única,,2,,,AS Papenoo,AS Roniu,3,0,,,,,,,RSSSF,rsssf:tahiti08:620,,data entre 22 e 23/09 (a página dá só o intervalo)
+2007-08-0011,2007/08,Fase única,,2,,,AS Vaiari Nui,AS Papara,0,3,,,awd,,,,RSSSF,rsssf:tahiti08:621,,"placar em campo 3-2; data entre 22 e 23/09 (a página dá só o intervalo); RSSSF: awarded 0-3, originally 3-2"
 2007-08-0012,2007/08,Fase única,,2,,,AS Vaiotaha,AS Vaiete,0,5,,,,,,,RSSSF,rsssf:tahiti08:623,,"RSSSF: data desconhecida (RSSSF: ""date unknown"")"
 2007-08-0013,2007/08,Fase única,,3,2007-10-05,,AS Tamarii Punaruu,AS Excelsior,1,0,,,,,,,RSSSF,rsssf:tahiti08:627,,
 2007-08-0014,2007/08,Fase única,,3,2007-10-07,,AS Vaiete,AS Vénus,2,2,,,,,,,RSSSF,rsssf:tahiti08:629,,

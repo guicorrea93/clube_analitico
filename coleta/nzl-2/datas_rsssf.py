@@ -71,20 +71,28 @@ def completar(ano: int, jogos: list[dict], nomes: dict) -> int:
     js, _ = rsssf_oce.ler(rsssf_oce.texto(pag), ano)
     n = 0
     for j in js:
-        if j.gm is None or not j.data:
+        # o jogo debaixo de um intervalo ("Round 3 [Mar 25-26]") fica sem data, com a rodada e a nota (D-228, 25/12/2026)
+        intervalo = re.search(r"data entre [^()]*\(a página dá só o intervalo\)", j.nota or "")
+        if j.gm is None or not (j.data or intervalo):
             continue
         h, a = mapa(j.mandante), mapa(j.visitante)
         if not h or not a or h == a or grupo_de[h] != grupo_de[a]:
             continue
-        cand = [d for d in por_par.get((grupo_de[h], h, a), []) if not d.get("data") and (d["gm"], d["gv"]) == (j.gm, j.gv)]
+        cand = [d for d in por_par.get((grupo_de[h], h, a), []) if not d.get("data") and not d.get("_rsssf")
+                and (d["gm"], d["gv"]) == (j.gm, j.gv)]
         if not cand:
             continue
         d = cand[0]
-        d["data"] = j.data
+        d["_rsssf"] = True
+        if j.data:
+            d["data"] = j.data
         if j.rodada:
             d["rodada"] = j.rodada
         d["fonte"] = "Ultimate NZ Soccer + RSSSF"
         d["fonte_id"] += f"|rsssf:{pag.stem}:{j.linha + 1}"
-        d["obs"].append("data" + (" e rodada" if j.rodada else "") + " da RSSSF")
+        if j.data:
+            d["obs"].append("data" + (" e rodada" if j.rodada else "") + " da RSSSF")
+        else:
+            d["obs"].append(("rodada da RSSSF; " if j.rodada else "") + intervalo.group(0))
         n += 1
     return n

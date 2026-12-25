@@ -89,6 +89,10 @@ def montar(e: Edicao, cps: dict, wcp: dict) -> dict:
         cand = [x for x in og.get((j.mandante, j.visitante), []) if (x["gols_mandante"], x["gols_visitante"]) == (j.gm, j.gv)]
         if len(cand) == 1:
             j.ogol_id = cand[0]["id"]
+            if not j.data and cand[0]["data"][:4] != "0000" and "a página dá só o intervalo" in (j.nota or ""):
+                # a RSSSF dá só o intervalo: vale a data do ogol, com a nota (D-228)
+                j.nota = re.sub(r"data entre (.*?) \(a página dá só o intervalo\)", r"data do ogol (a RSSSF dá só o intervalo, entre \1)",
+                                j.nota)
             j.data = j.data or cand[0]["data"]
     fin = [j for j in jogos if j.fase == FINAL]
     if not d["vice"] and fin:

@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Jogos:** 1287 (1170 com placar); **gols:** 6497; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 107; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 0 edições; **tabelas publicadas guardadas para conferência:** 267 linhas.
-- **No banco:** ainda não; **último commit do pacote:** f6744817.
+- **No banco:** sim; **último commit do pacote:** c930d3c16.
 - **Observação da competição:** 2º nível da Nova Caledônia, abaixo da Division d'Honneur / Super Ligue: a Promotion d'Honneur, sempre regional e em paralelo (PH Nord e PH Sud da Grande Terre, ou a PH Grande Terre única em 2013-2015; desde 2012 o Championnat des Îles entre os campeões das PH de Lifou, Maré e Ouvéa), que aqui são os grupos de uma edição por temporada, de 2002 a 2026 (sem 2011, 2012, 2021, 2024 e 2025), com a barragem com a Super Ligue quando houve. Sem campeão (não há decisão entre os grupos): o 1º de cada um está na tabela do grupo. Jogos e tabelas da RSSSF; muitas edições com parte dos jogos ou só os promovidos. Pontuação de 4 pontos por vitória, 2 por empate e 1 por derrota.
 
 ## 2. Edições, fontes e regras
@@ -66,7 +66,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 | Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2000s | 9 | 1120 | 90% | 0% | 99% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 9 | 1120 | 88% | 0% | 99% | 0% | 0% | 0% | 0% | 0.0 |
 | 2010s | 8 | 57 | 95% | 0% | 72% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 4 | 110 | 96% | 0% | 83% | 0% | 0% | 0% | 0% | 0.0 |
 
@@ -261,14 +261,6 @@ Uso: clube(nome, ano) -> nome de exibição (ou None). ano = ano de início da t
 - Promotion d'Honneur, 2002-2026 (sem 2011, 2012, 2021, 2024, 2025), em duas partes: sem campeão em todas as edições (D-31); 2013 e 2015 só com os promovidos, 2019 e 2023 só com a barragem.
 - Identidades sem fonte: AS Wet x AS Wetr, ESN, FC/SC Thuahaïck e ES/CS Nengone (o OC Hmeleck de Lifou e o de Nouméa estão separados; conferido em 23/12: a ncl-copa está certa).
 - Tabelas só com o topo em 2003/04-2007/08; a tabela da PH Sud de 2026 é de 01/12/2026.
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/ncl-2.md`):
-
-- NCL2-001 (media) E identidade — 2002/03-2010, 2013-2026: O AS Wetr da Super Ligue é da Grande Terre, não de Lifou: (1) newcal2013, a tabela marca '[Lifou]' só no SC Ne Drehu e no AS Qanono, e o Qanono (8º) cai como 'the worst club from Lifou', enquanto o AS Wetr (9º) fica; (2)
-- NCL2-002 (media) C clube nas duas divisões — 2007/08: O Thio Sport jogou a Division d'Honneur de 2007/08 (ncl-1: 6º, grupo do rebaixamento; newcal08 linhas 82 e 282). Não está na tabela nem em outro jogo da PH Sud. A própria RSSSF marca o jogo com '[?]'. Não é jogo da PH (p
-- NCL2-003 (baixa) C vitória sem placar — 2002-2010: Mesmo defeito do CIV1-014 e do LCA1-007: 'bt' na RSSSF é 'beat', vitória de placar desconhecido, não ausência. Os W.O. de verdade ('forfait', 'dns', 'awarded') já estão separados ('awd' ou 'W.O.: vitória sem placar; RSSS
-- NCL2-004 (baixa) E identidade — 2026: A mesma página (newcal2026) escreve 'CS Nengone' na copa (Trio Sport 3-2 CS Nengone, 17/05) e 'ES Nengone' na PH Maré; nenhuma fonte diz que são o mesmo clube. Há também a 'Entente Sportive de Maré' (newcal2009, 3º nível
-- NCL2-005 (baixa) E identidade — 2008/09-2010: Há um só Thuahaïck por ano nas páginas: 'SC Thuahaick' (newcal04), 'Thuahaick SC (D2)' (newcal05), 'Thuahaïck (D1)' e 'Thuahaick FC (D1)' (newcal06), 'Thuahaïck' (newcal07), 'FC Thuahaick' (newcal08), 'FC Thuahaïck' (new
 
 ## 10. Arquivos e comandos
 
