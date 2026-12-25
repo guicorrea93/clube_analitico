@@ -160,94 +160,126 @@ PENDENCIAS: dict[str, list[str]] = {
         "(cerca de 3.300 jogos).",
     ],
     "mas-1": [
-        "Sem os jogos de 1982 a 1986, 1988, 1990 a 1993, 2011 e 2012: a RSSSF só tem as tabelas, e o arquivo dimos (1986, "
-        "1988, 1990 a 1992) e as fontes únicas de 2011 (Soccerway) e 2012 (transfermarkt) não fecham com a tabela da "
-        "RSSSF e ficam fora (D-98; decisão do Guilherme de 24/12); 1994, 1995 e 1996 com parte dos jogos; 1982 só com os "
-        "3 primeiros; 1991 só com os pontos. Fonte que resolveria: o arquivo da FAM (fam.org.my), o New Straits Times "
-        "(arquivo) ou o Utusan.",
-        "Diferenças com a matriz da Wikipédia em 2005 (28 placares, provavelmente o mando trocado em um dos dois), "
-        "listadas na edição; os mandos repetidos de 1997 e 1998 só têm a RSSSF (MAS1-018); o artilheiro de 2023 fica de "
-        "fora (as fontes dão 22 e 23).",
-        "Autores dos gols só nos jogos da RSSSF que os têm (o transfermarkt não tem autores antes de 2017); sem cartões, "
-        "estádio e público. Fonte que resolveria: o site da Malaysian Football League (malaysianfootballleague.com) ou o "
-        "FBref.",
+        "Sem os jogos de 1982 a 1986, 1988 e 1990 a 1993: a RSSSF só tem as tabelas, e o arquivo dimos (1986, 1988, 1990 "
+        "a 1992) não fecha com a tabela da RSSSF e fica fora (D-98). 1994, 1995 e 1996 com parte dos jogos; 1982 só com "
+        "os 3 primeiros; 1991 só com os pontos. 2011 tem 69 jogos sem data (rodadas 1 a 10: as matrizes da Wikipédia não "
+        "têm data, e o Soccerway só tem as rodadas 7 e 11 a 26). Fonte que resolveria: o arquivo da FAM (fam.org.my), o "
+        "New Straits Times (arquivo) ou o Utusan.",
+        "Os mandos repetidos de 1997 e 1998 (4 pares, MAS1-018) só têm a RSSSF. Fonte que resolveria: um arquivo de "
+        "jornal da época (New Straits Times, Utusan) ou da federação do Brunei. O artilheiro de 2023 vem da soma dos "
+        "autores do transfermarkt (22); a Wikipédia ms dá 23.",
+        "Sem autores de 1982 a 2008 fora dos jogos da RSSSF que os têm, e de 2010, 2011, 2013, 2014 e 2015 (o "
+        "transfermarkt não tem o \"Course of play\" antes de 2016, e a Wikipédia ms só tem as caixas de 2009, 2012 e 2016 "
+        "em diante; a de 2015 só tem 36, com sobrenomes); 2009 com 514 de 544. Sem cartões (o transfermarkt por rodada só "
+        "tem as expulsões) e sem estádio (as caixas da ms escrevem o mesmo estádio de vários jeitos). Fonte que "
+        "resolveria: o site da Malaysian Football League (malaysianfootballleague.com) ou o FBref.",
     ],
     "aus-1": [
-        "Sem os jogos da fase regular de 1984 e 1986, e 1987 só em parte: a tabela refeita com o ozfootball não fecha com "
-        "a da RSSSF, e a D-124 só aceita as que fecham. 161 jogos sem data, com \"data entre ...\" (D-228): 1994/95 129 "
-        "(a página do ozfootball só dá os dias da rodada), 1999/00 3 e 2000/01 29 (rodada de vários dias da RSSSF). "
-        "Fonte que resolveria: o arquivo da Football Australia ou os jornais (Trove).",
+        "Sem os jogos da fase regular de 1986, e 1987 só em parte. 1986: a tabela refeita com o ozfootball não fecha em 6 "
+        "clubes, e falta um APIA Leichhardt x Canterbury-Marrickville. 1987: falta 1 gol pró do Marconi e 1 contra do "
+        "Footscray, que a RSSSF, a Wikipédia e a tabela do ozfootball dão e os jogos não. A D-124 só aceita as que "
+        "fecham. 161 jogos sem data, com \"data entre ...\" (D-228): 1994/95 129 (a página do ozfootball só dá os dias da "
+        "rodada), 1999/00 3 e 2000/01 29 (rodada de vários dias da RSSSF). Fonte que resolveria: o arquivo da Football "
+        "Australia ou os jornais (o Trove pede chave na API).",
         "Sem 3ª fonte: as datas do ogol de 1977 a 1982 que o ozfootball dá diferentes (AUS1-019), o mando de 6 jogos "
-        "(AUS1-020) e o Morwell x South Melbourne de 1995/96, que a página dá antes da rodada 1; diferenças de placar com "
-        "a matriz da Wikipédia em 1977 e 1983 (listadas em cada edição).",
-        "Hora: só de 2009/10 em diante, na hora local da cidade do mandante (o ogol dá a de Brasília; AUS1-013).",
-        "Autores dos gols só onde a RSSSF ou o ozfootball os têm; sem cartões, estádio e público. Fonte que resolveria: o "
-        "site da A-League (keepup.com.au) ou o FBref.",
+        "(AUS1-020) e o Morwell x South Melbourne de 1995/96, que a página dá antes da rodada 1. Os artigos de temporada "
+        "dos clubes na Wikipédia en copiam o ozfootball e não servem. Fonte que resolveria: os jornais da época (Trove, "
+        "com chave da API).",
+        "Hora: de 2009/10 em diante, a do ogol na hora local do mandante (AUS1-013). Antes disso e onde o ogol não tem, "
+        "só onde a ESPN bate com o ogol ou com o transfermarkt. Ficam sem hora 263 jogos da A-League: 2005/06 17, 2006/07 "
+        "22, 2007/08 44, 2008/09 65, 2020/21 e 2021/22 26 cada (jogos fora de casa da covid) e alguns outros. A NSL não "
+        "tem hora (nenhuma fonte).",
+        "Autores dos gols: faltam 1977 a 1983, 1986 e 1987 (nenhuma fonte além do ozfootball, que não tem as listas "
+        "nessas páginas ou não fecha). Faltam também os jogos em que a lista do ozfootball não soma o placar: 1997/98 90 "
+        "gols, 2000/01 121, 1985 63 e outros poucos. Na A-League faltam 164 gols (2006/07 21, 2008/09 14...). Cartões e "
+        "estádio só na A-League (ESPN); na NSL sem fonte. Fonte que resolveria: os jornais (Trove) para a NSL.",
     ],
     "uzb-1": [
-        "305 jogos sem data: 90 da matriz da Wikipédia ru (1996 3, 1997 64, 1999 1, 2000 10, 2001 12; D-136) e 215 das "
-        "rodadas de vários dias da RSSSF (1997 80, 1998 135; \"data entre ...\", D-228); em 2000 ficam 5 "
-        "diferenças de 1 gol entre a tabela da RSSSF e os jogos (os dela e os da ru); o ogol só tem jogos de 2008 em "
-        "diante. Fonte que resolveria: o arquivo da PFL (pfl.uz), o Sport-Express ou o football.uz.",
-        "Sem a hora dos jogos: a do ogol não é a hora local e saiu (UZB1-020, decisão do Guilherme de 24/12); volta com "
-        "uma fonte da hora local conferida.",
-        "Sem 3ª fonte: os placares de 3 jogos em que a RSSSF e a ru divergem (UZB1-016), a ordem da RSSSF nos empates sem "
-        "o regulamento da época (UZB1-017), o Lokomotiv x Bunyodkor de 2017 (três datas) e o artilheiro de 2003 (25 x "
-        "26).",
-        "Autores dos gols só nos jogos da RSSSF que os têm (quase nenhum de 2010 a 2021); sem cartões e estádio. Fonte "
-        "que resolveria: o site da PFL (pfl.uz) ou o FBref.",
+        "314 jogos sem data: 90 da matriz da Wikipédia ru (1996 3, 1997 64, 1999 1, 2000 10, 2001 12; D-136) e 224 das "
+        "rodadas de vários dias da RSSSF (1997 89, 1998 135; \"data entre ...\", D-228). Em 2000 ficam 5 diferenças de 1 "
+        "gol entre a tabela da RSSSF e os jogos. O pfl.uz só começa em 2016, o transfermarkt em 2007 e o ogol em 2008. O "
+        "Sport-Express não publica a liga, e o wildstat e o fbref bloqueiam (403). Falta um arquivo de jornal uzbeque da "
+        "época.",
+        "Sem a hora dos jogos. A do ogol não é a hora local e saiu (UZB1-020, decisão do Guilherme de 24/12). O site da "
+        "liga (pfl.uz) tem a hora de 2018 a 2026, mas só cerca de 85% bate com as páginas dos clubes na Wikipédia en "
+        "(conferir_hora.py), e há horas de lançamento em 2020. Espera a decisão do Guilherme.",
+        "Sem 3ª fonte: os placares de 3 jogos em que a RSSSF e a ru divergem (UZB1-016: 1994 Pakhtakor x Neftchi, 2002 "
+        "Mash'al x Zarafshon e Nasaf x Traktor) e a ordem da RSSSF nos empates sem o regulamento da época (UZB1-017). A "
+        "Wikipédia en não tem a matriz desses anos, o transfermarkt e o pfl.uz não cobrem e o Sport-Express não publica a "
+        "liga.",
+        "Autores dos gols ainda faltam de 1994, 1995, 1997, 1998 e 2001 (nenhum), de 2003 (90 de 779), de partes de 1996, "
+        "1999, 2000 e 2002, de 71 gols de 2016 (o transfermarkt tem 0-0 provisório em 14 jogos) e da 2ª fase de 2018 (o "
+        "transfermarkt só tem a 1ª fase). Sem cartões e estádio antes de 2018: o pfl.uz só tem 2018 a 2026, com só 16 "
+        "jogos de 2018, e 2016 vazio. Fonte que resolveria: o FBref (403) ou um arquivo de jornal.",
     ],
     "chn-1": [
-        "De 1951 a 1992 quase sem jogos (a RSSSF só tem as tabelas; finais, desempates e jogos de colocação em 1953, 1955 "
-        "e 1956; 1993 quase todos); classificação parcial em 1953 (só o pódio da Wikipédia), 1961 (só o grupo final), "
-        "1963 (sem o 11º e o 12º); 1976 e 1983 sem classificação. Fonte que resolveria: o arquivo da CFA ou o Zhongguo "
-        "Zuqiu Yundongshi (citado pela RSSSF).",
-        "Sem 3ª fonte: o Chongqing x Shandong de 1999 (0-0 no ogol, 0-1 na RSSSF, sem data); o artilheiro de 2002 só com "
-        "o Li Jinyu (o Tiago tem 16 na en e 11 na zh).",
-        "2020: a classificação sai das disputas de colocação (a RSSSF não dá a tabela final).",
-        "Autores dos gols só de 2001 a 2010 (a RSSSF de 1994 a 2000 e de 2011 em diante não tem); sem cartões e estádio. "
-        "Fonte que resolveria: o site da CSL (csl-china.com), o sina.com.cn ou o FBref.",
+        "De 1951 a 1992 faltam jogos: 1955, 1957, 1958, 1964 a 1966, 1978 a 1987 e 1989 a 1992. Os quadros do zuqiuziliao "
+        "não fecham com a RSSSF ou não existem, e os de ida e volta (1978, 1989, 1991, 1992) fecham, mas não dizem o "
+        "mando. Faltam também os autores dos gols do zuqiuziliao, que estão nas células sem o lado. A classificação de "
+        "1953 continua só com o pódio. As de 1961 (do 10º em diante), 1976 e 1983 não existem como ranking nacional: o "
+        "zuqiuziliao também só dá a posição em cada sede. Divergências que não apliquei: 1953 (vice, ver a proposta) e "
+        "1955, onde o zuqiuziliao põe o East China SI em 5º (1:0 no desempate) e a RSSSF põe o North East SI (1-1 e 1-0 "
+        "na repetição). Fonte que resolveria: o arquivo da CFA ou o Zhongguo Zuqiu Yundongshi.",
+        "Autores dos gols: de 1994 a 2000 há poucos lances no transfermarkt (só 51 a 87 gols com autor por temporada). De "
+        "2002 a 2005 o transfermarkt não tem os jogos. Em 2008 faltam 96 gols, e em 2020 faltam os 48 jogos da segunda "
+        "fase (o transfermarkt só tem a primeira). Os artilheiros de 1994 a 2000, 2008 e 2020 ficam sem soma. Cartões: o "
+        "transfermarkt só mostra os vermelhos, e ficaram fora (como no ksa-1). Estádio: sem fonte. Fonte que resolveria: "
+        "o site da CSL (csl-china.com, fora do ar), o sina.com.cn ou o FBref.",
     ],
     "irq-1": [
-        "Temporadas em fases (parte 2): 1988/89 sem os resultados de três dos quatro grupos regionais (só o de Bagdá; os "
-        "outros 12 clubes estão na classificação sem números); 2003/04 abandonada na primeira fase; jogos que faltam na "
-        "RSSSF (2003/04, 2010/11 Samarra x Zakho); pares com o mesmo mando nos dois jogos (23, como na RSSSF: campo neutro "
-        "ou erro da lista, sem fonte para decidir).",
-        "Diferenças de gols entre os jogos e a tabela da RSSSF que nenhuma fonte resolve: 2004/05 (Karbala e Al-Sinaa, 1 "
-        "gol) e 2010/11 (Diwaniya 3-2 Al-Hasanain, com os autores, contra a tabela).",
-        "Muitos jogos sem data (os que só a tabela de confrontos da RSSSF tem, de 1980/81 a 1999/00; os da matriz da "
-        "Wikipédia em 1979/80, 1989/90 e 2011/12); 1974/75 sem as datas na RSSSF. Fonte que resolveria: o arquivo da IFA "
-        "ou o kooora.com.",
-        "1991/92: os jogos da lista da RSSSF não fecham a tabela dela (22 pontos de erro em 8 clubes; a própria RSSSF avisa "
-        "que o mando nem sempre segue a ordem); 1992/93: cinco clubes saíram depois da rodada 46 e os que entraram ficaram "
-        "com a campanha deles (sem linha na classificação para os que saíram).",
-        "Autores dos gols só nos jogos da RSSSF que os têm (poucos); sem cartões e estádio.",
+        "Temporadas em fases (parte 2): 1988/89 sem os resultados de três dos quatro grupos regionais (só o de Bagdá; a "
+        "Wikipédia en e a ar só listam os classificados e os rebaixados); 2003/04 abandonada na primeira fase; 2004/05, "
+        "Al-Kut x Al-Minaa (grupo 4) com o Al-Kut em casa nos dois jogos, como na RSSSF (a matriz da Wikipédia não tem o "
+        "par).",
+        "Diferença de 1 gol entre os jogos e a tabela da RSSSF em 2004/05 (Karbala e Al-Sinaa, grupo 2) que nenhuma fonte "
+        "resolve (a matriz da Wikipédia en de 2004/05 diverge da RSSSF em muitos jogos; a ar não tem matriz).",
+        "Muitos jogos sem data: os que só a tabela de confrontos da RSSSF tem (1980/81 a 1999/00), os da matriz da "
+        "Wikipédia em 2011/12, 1974/75 inteira (a RSSSF não dá as datas), 2 de 1989/90 (\"date ?\") e os 396 sob cabeçalho "
+        "de vários dias (D-228: 1975/76 12, 1991/92 370, 2004/05 14). O kooora.com antigo saiu do ar (o endereço leva ao "
+        "site novo) e o site da federação não responde.",
+        "1991/92: os jogos da lista da RSSSF não fecham a tabela dela (22 pontos de erro em 8 clubes; a própria RSSSF "
+        "avisa que o mando nem sempre segue a ordem; a matriz da Wikipédia en e a ar, do mesmo arquivo, ficam mais "
+        "longe); 1992/93: cinco clubes saíram depois da rodada 46 e os que entraram ficaram com a campanha deles (sem "
+        "linha na classificação para os que saíram).",
+        "Autores dos gols só nos jogos da RSSSF que os têm (até 2010/11, em parte) e nos do transfermarkt de 2023/24 em "
+        "diante (2023/24 só 20 gols; 2024/25 847 de 866; 2025/26 868 de 904); de 2011/12 a 2022/23 quase nada (o "
+        "transfermarkt tem as rodadas desde 2018/19, mas sem os gols até 2022/23); sem cartões e estádio.",
     ],
     "jor-1": [
-        "Só o campeão de 1944 a 1966 (nenhuma fonte tem as tabelas) e em 1992/93 e 1994/95 (as tabelas da Wikipédia estão "
-        "sem fonte e a de 1993/94 contradiz a RSSSF); 1993/94 só com os dois primeiros; 1970 a 1979, 1991/92, 1995/96, "
-        "1996/97, 1997 e 2010/11 só com a tabela (sem os jogos). Fonte que resolveria: o arquivo da federação jordaniana "
-        "(JFA) ou o kooora.com.",
-        "Jogos de 1980 a 1990 sem data (só a tabela de confrontos da RSSSF); 2011/12 da matriz da Wikipédia, sem data e "
-        "com 2 jogos a menos; 2012/13, a rodada 15 sem data (a RSSSF repete a da 14).",
+        "Só o campeão de 1944 a 1966 (nenhuma fonte tem as tabelas) e em 1992/93 e 1994/95 (as tabelas das Wikipédias en "
+        "e ar estão sem fonte e a de 1993/94 contradiz a RSSSF); 1993/94 só com os dois primeiros; 1970 a 1979, 1991/92, "
+        "1995/96, 1996/97 e 1997 só com a tabela (sem os jogos); 2010/11 com 103 dos 110 jogos (Soccerway; faltam os 7 "
+        "primeiros, que a página não mostra: pela tabela da RSSSF cada um teria um placar só, mas é dedução, sem fonte). "
+        "Fonte que resolveria: o arquivo da federação jordaniana (JFA) ou o kooora (2007/08 em diante, só pelo "
+        "aplicativo).",
+        "Jogos de 1980 a 1990 sem data (só a tabela de confrontos da RSSSF); 2011/12, 31 jogos sem data: os das rodadas 1 "
+        "a 5, que a página do Soccerway não mostra, e os dois Al-Ramtha x Al-Jazeera de Amman (o Soccerway dá os dois com "
+        "o Al-Ramtha em casa e 1-0, em 26/11/2011 e 03/05/2012: não dá para saber qual é qual).",
         "Diferenças da tabela da RSSSF com os jogos dela (1984: Al-Nasr e Ain Karem; 1998: Shabab Al-Hussein, 13 jogos "
-        "com 3-4-5), sem outra fonte.",
-        "Identidade sem fonte depois da pesquisa de 24/12/2026 (onde se procurou está na docstring do clubes_<pais>.py): "
-        "Shabab Al-Ordon; Al-Qadisiya (Amman, 1968).",
+        "com 3-4-5), sem outra fonte (o Soccerway e o kooora só têm de 2004/05 e 2007/08 em diante; os artigos ar não têm "
+        "a tabela).",
+        "Identidade sem fonte depois das pesquisas de 24 e 25/12/2026 (onde se procurou está na docstring do "
+        "clubes_jor.py): Shabab Al-Ordon; Al-Qadisiya (Amman, 1968).",
     ],
     "vie-1": [
-        "1980 a 1996 com pouco: 1980 a 1985 pela RSSSF (os jogos dos grupos sem data; a tabela agregada dela não fecha "
-        "com os jogos em 1982/83, 1984 e 1985); 1986 a 1996 pela Wikipédia (as tabelas dos grupos, sem os jogos; só o "
-        "mata-mata; 1990 e 1993/94 só com as posições ou a lista; 1992 só a semifinal e a final; 1995 só a ordem e a "
-        "final). Fonte que resolveria: o arquivo da VFF (vff.org.vn/uploads/docs/<ano>.pdf).",
-        "Vice de 1991 pela Wikipédia (Quảng Nam-Đà Nẵng; a lista da RSSSF dá o Công An Hải Phòng): a confirmar.",
-        "1998 sem os jogos (nenhuma fonte tem) e 1997 com um jogo só (a RSSSF tem a tabela de junho e um jogo da 22ª "
-        "rodada): as duas com a tabela da Wikipédia (fonte VFF). 2011 e 2012 sem os jogos na RSSSF (só a tabela): os do "
-        "ogol, conferidos com a matriz da Wikipédia. Fonte que resolveria: o arquivo da VFF (vff.org.vn) ou o "
-        "bongdaplus/vnexpress.",
-        "Diferenças de 1 gol entre a tabela da RSSSF e os jogos em 2003 (Ngân hàng Đông Á) e 2012 (4 clubes); 2008, o "
-        "Sông Lam Nghệ An com 3 gols contra a mais na tabela (punição); 1999/00, os dois Đà Nẵng x Công An Hà Nội (1956) "
-        "com o mesmo mando (como na RSSSF). Autores só de 2004 a 2007 e em parte de 2009.",
+        "1980 a 1996 com pouco, mas o PDF da VFF (vff.org.vn/uploads/docs/<ano>.pdf) já está baixado, com o texto em "
+        "data/coleta/vie-1/vff/ e o leitor em coleta/vie-1/vff.py. Já entraram 3 grupos (1987 B, 1987 grupo 3, 1989 B: "
+        "123 jogos). Os outros grupos de 1986, 1987, 1989 e 1996 (cerca de 450 jogos) não fecham por linhas que o PDF "
+        "parte em duas ou por placares sem par: dá para consertar um a um em vff.CONSERTA (o \"python coleta/vie-1/vff.py "
+        "<ano>\" mostra as diferenças). Em 1993/94 e 1995 há jogos no PDF, mas a Wikipédia só tem a ordem: dá para "
+        "conferir com a tabela do próprio PDF. 1990 e 1992 só com as posições, também no PDF. Em 1991 o PDF está "
+        "incompleto, como o Vietnamnet. 1980 a 1985: falta comparar os jogos do PDF com os da RSSSF (as tabelas agregadas "
+        "de 1982/83, 1984 e 1985 não fecham) e procurar datas nele.",
+        "1997: An Giang e Lâm Đồng não fecham a tabela da Wikipédia com os jogos do PDF da VFF (um resultado; a tabela do "
+        "próprio PDF dá outros números aos dois). 115 jogos de 1997 sem data (o PDF só dá a rodada). 2011 e 2012 sem os "
+        "jogos na RSSSF: os do ogol, conferidos com a matriz da Wikipédia. Fonte que resolveria: bongdaplus ou vnexpress "
+        "da época.",
+        "Diferenças de 1 gol entre a tabela da RSSSF e os jogos em 2003 (Ngân hàng Đông Á; a Wikipédia vi discorda em 6 "
+        "placares, e nenhum fecha a tabela) e em 2012 (4 clubes; a tabela da Wikipédia vi é igual à da RSSSF, e os jogos "
+        "do ogol batem com a matriz da en). 2008, o SLNA com 3 gols contra a mais na tabela da RSSSF (punição; a vi e os "
+        "jogos dão 46-35). Autores: faltam 2001/02, 2008, 2010 a 2016 e parte de 2009, 2017 (352 de 530) e 2018 (185 de "
+        "541); em 1997, 1998, 1999/00, 2000/01 e 2003, só os jogos da Wikipédia vi. O transfermarkt só tem os gols de "
+        "2017 em diante. Fonte que resolveria: os relatórios da VPF (vpf.vn) ou da imprensa (bongdaplus, vnexpress).",
     ],
     "sgp-1": [
         "1975 a 1978, 1980, 1981, 1987, 1988 e 1990 ficaram só com o campeão (e o vice da Wikipédia de 1975 a 1981), e "

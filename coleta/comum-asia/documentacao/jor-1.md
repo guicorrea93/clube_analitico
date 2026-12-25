@@ -4,11 +4,11 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 
 ## 1. O que temos
 
-- **Edições:** 74, de 1944 a 2025/26; 34 sem jogos.
-- **Jogos:** 4016 (4016 com placar); **gols:** 10241; **gols com autor:** 1836 (18%); **cartões:** 0.
+- **Edições:** 74, de 1944 a 2025/26; 33 sem jogos.
+- **Jogos:** 4121 (4121 com placar); **gols:** 10520; **gols com autor:** 1836 (17%); **cartões:** 0.
 - **Clubes:** 40; **artilheiros:** 6 edições com artilheiro (9 linhas, com empates).
-- **Classificação final:** 54 edições; **tabelas publicadas guardadas para conferência:** 528 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 2a3f2f73.
+- **Classificação final:** 54 edições; **tabelas publicadas guardadas para conferência:** 529 linhas.
+- **No banco:** ainda não; **último commit do pacote:** 99cf6ae9.
 - **Observação da competição:** liga nacional desde 1944 (Jordan League e, desde 2020, Jordanian Pro League); de 1944 a 1966 só os campeões
 
 ## 2. Edições, fontes e regras
@@ -21,20 +21,20 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 
 **Edições:** 74. Escopo aprovado pelo Guilherme em 22/12/2026 (opção A: de 1944 a 2025/26, as edições da lista de campeões da RSSSF; 2026/27, em andamento, fica de fora). Campeão: a lista da RSSSF (`jordchamp.html`); vice: o 2º da tabela. Só o campeão de 1944 a 1966 e em 1992/93 e 1994/95 (nenhuma fonte confiável tem a tabela); 1944 com os quatro participantes; 1993/94 com os dois primeiros (só jogos e pontos). Sem campeão: 1998 (abandonado), com a tabela do abandono. Títulos: Al-Faisaly de Amman 35, Al-Wehdat 17, Al-Ahli de Amman 8, Al-Jazeera de Amman 3, Al-Ramtha 3, Al-Hussein de Irbid 3, Shabab Al-Ordon 2, Jordan Club 1, Amman 1.
 
-**Fontes:** RSSSF (`data/coleta/jor-1/rsssf/`, pasta `tablesj/`: uma página por temporada, com a tabela; a tabela de confrontos de 1980 a 1990; as rodadas com as datas e os autores de 1998 em diante); ogol (competição "liga-jordania", jogos de 2017/18 em diante, `data/coleta/jor-1/ogol/` e `data/cache/ogol-jor-1/`); Wikipédia em inglês (artigos das temporadas, com a tabela de 1970 em diante e, em parte, a matriz de resultados; os artigos dos clubes, em `data/coleta/jor-1/wikipedia/`).
+**Fontes:** RSSSF (`data/coleta/jor-1/rsssf/`, pasta `tablesj/`: uma página por temporada, com a tabela; a tabela de confrontos de 1980 a 1990; as rodadas com as datas e os autores de 1998 em diante); ogol (competição "liga-jordania", jogos de 2017/18 em diante, `data/coleta/jor-1/ogol/` e `data/cache/ogol-jor-1/`); Wikipédia em inglês (artigos das temporadas, com a tabela de 1970 em diante e, em parte, a matriz de resultados; os artigos dos clubes, em `data/coleta/jor-1/wikipedia/`); Soccerway (pendências de fonte de 25/12/2026: a página de resultados de 2010/11, 2011/12 e 2012/13, que só mostra os ~103 últimos jogos de cada temporada; `coleta/jor-1/soccerway.py`, `data/coleta/jor-1/soccerway/` e `data/cache/sw-jor-1/`): 103 jogos de 2010/11 (de 110); 2011/12, a data de 101 jogos e os 2 que a matriz da Wikipédia não tem; 2012/13, a data das rodadas 14 e 15 (11 jogos).
 
 **Clubes:** 40, todos da Jordânia. Nome na grafia da Wikipédia em inglês, sem "SC"/"FC", com a cidade quando o nome é também de um clube de outro país (Al-Faisaly de Amman, Al-Ahli de Amman, Al-Jazeera de Amman, Al-Arabi de Irbid, Al-Hussein de Irbid...). Identidade pela regra D-29 a, pelos artigos dos clubes e pela RSSSF (motivos no `coleta/jor-1/clubes_jor.py`): Al-Wehdat = Al-Deffatain (1986-1989); Al-Ahli = Koban Club (1944); Ittihad Al-Ramtha = "Ramtha Union"; Al-Sarhan = Sama Al-Sarhan; a confirmar: Shabab Al-Ordon = Al-Qadisiya; separados: Moghayer Al-Sarhan ≠ Al-Sarhan, Al-Hussein ≠ Shabab Al-Hussein, Al-Ramtha ≠ Ittihad Al-Ramtha.
 
-**Regras:** placar oficial; jogo dado (`awd`) com o placar dado; jogo abandonado sem placar dado fica de fora. Jogos: a RSSSF (as rodadas, com a data, e a tabela de confrontos, sem a data, juntas: o mesmo mando e o mesmo placar é o mesmo jogo; o resto da tabela de confrontos entra sem a data); o ogol em 2025/26 e para conferir; a matriz da Wikipédia em 2011/12 (sem jogos na RSSSF nem no ogol), sem a data. O desempate do título (1972, 1977, 1996/97, 2011/12) na fase "Desempate do título". Correções com prova em `coleta/jor-1/explicacoes.py`. Classificação: a tabela final da RSSSF (a da Wikipédia em 1996/97, quando a RSSSF só tem os pontos), com o campeão em cima; 2003/04 em fases (`parte2.py`). Pontos por vitória tirados da tabela. Rebaixado: o marcado na tabela. Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor.
+**Regras:** placar oficial; jogo dado (`awd`) com o placar dado; jogo abandonado sem placar dado fica de fora. Jogos: a RSSSF (as rodadas, com a data, e a tabela de confrontos, sem a data, juntas: o mesmo mando e o mesmo placar é o mesmo jogo; o resto da tabela de confrontos entra sem a data); o ogol em 2025/26 e para conferir; a matriz da Wikipédia em 2011/12 (sem jogos na RSSSF nem no ogol), com a data e a rodada do Soccerway onde ele tem o jogo; o Soccerway em 2010/11 (a RSSSF só tem a tabela). Intervalo de datas na página (regra D-228, 25/12/2026: "Round 1 [Apr 20-22]", "[Nov 8,9]"): o jogo fica sem data, com "data entre ... (a página dá só o intervalo)" na observação (89 jogos: 1998 61, 1999 28). O desempate do título (1972, 1977, 1996/97, 2011/12) na fase "Desempate do título". Correções com prova em `coleta/jor-1/explicacoes.py`. Classificação: a tabela final da RSSSF (a da Wikipédia em 1996/97, quando a RSSSF só tem os pontos), com o campeão em cima; 2003/04 em fases (`parte2.py`). Pontos por vitória tirados da tabela. Rebaixado: o marcado na tabela. Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor.
 
 ## 3. Conferência
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 34.
+- **Edições em que todas as tabelas fecham com os jogos:** 35.
 - **Edições com alguma tabela divergente** (2; motivo no relatório, na edição): 1984, 1998.
-- **Edições sem tabela para conferir** (38): 1944, 1945, 1946, 1947, 1949, 1950, 1951, 1952, 1954, 1955, 1956, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1991/92, 1992/93, 1993/94, 1994/95, 1995/96, 1996/97, 1997, 2010/11, 2011/12.
-- **Edições com menos jogos que o esperado:** 2011/12 (131 de 132).
+- **Edições sem tabela para conferir** (37): 1944, 1945, 1946, 1947, 1949, 1950, 1951, 1952, 1954, 1955, 1956, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1991/92, 1992/93, 1993/94, 1994/95, 1995/96, 1996/97, 1997, 2010/11.
+- **Edições com menos jogos que o esperado:** 2010/11 (103 de 110), 2011/12 (133 de 132).
 
 ## 4. Cobertura de cada campo, por década
 
@@ -47,9 +47,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 7 | 0 | — | — | — | — | — | — | — | — |
 | 1970s | 10 | 2 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 10 | 984 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 10 | 278 | 71% | 0% | 71% | 0% | 0% | 0% | 53% | 0.0 |
+| 1990s | 10 | 278 | 38% | 0% | 71% | 0% | 0% | 0% | 53% | 0.0 |
 | 2000s | 10 | 902 | 100% | 0% | 100% | 0% | 0% | 0% | 53% | 0.0 |
-| 2010s | 9 | 1055 | 87% | 0% | 87% | 0% | 0% | 0% | 0% | 0.0 |
+| 2010s | 9 | 1160 | 97% | 0% | 97% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 6 | 795 | 100% | 33% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 
 Árbitro: só onde a fonte tem (na J1, na observação de cada jogo). Estatísticas (chutes, faltas, escanteios) não são coletadas.
@@ -73,7 +73,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1999: 12 clubes
 - 2000 a 2008/09: 10 clubes
 - 2009/10: 12 clubes
-- 2010/11: 10 clubes
+- 2010/11: 11 clubes
 - 2011/12 a 2024/25: 12 clubes
 - 2025/26: 10 clubes
 
@@ -115,8 +115,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2003/04: primeira fase, grupo do título
 - 2004/05 a 2008/09: pontos corridos, 10 clubes
 - 2009/10: pontos corridos, 12 clubes
-- 2010/11: pontos corridos, 10 clubes (sem jogos: só a tabela final)
-- 2011/12: pontos corridos, 12 clubes, com desempate do título (jogos incompletos)
+- 2010/11: pontos corridos, 11 clubes (jogos incompletos)
+- 2011/12: pontos corridos, 12 clubes, com desempate do título
 - 2012/13 a 2024/25: pontos corridos, 12 clubes
 - 2025/26: pontos corridos, 10 clubes
 
@@ -150,11 +150,14 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1993/94: a RSSSF só tem os dois primeiros, com os jogos e os pontos (a tabela da Wikipédia, sem fonte, dá outra ordem: não entra)
 - 1996/97: o título decidido no desempate (Al-Wehdat 1-1 Al-Faisaly, 4-2 nos pênaltis); a tabela da RSSSF só tem os pontos: os números são os da tabela da Wikipédia, que bate com os pontos da RSSSF; tabela da Wikipédia (a RSSSF só tem os pontos ou não tem a tabela inteira)
 - 1997: Al-Hussein de Irbid: +2 ponto(s) na tabela (RSSSF; punição ou bônus)
-- 1998: campeonato abandonado (RSSSF: "apparently abandoned"); a tabela no momento do abandono; a tabela da RSSSF dá 13 jogos ao Shabab Al-Hussein com 3-4-5 (12); os jogos dão 3-5-5; a Wikipédia, 12 jogos; sem campeão: campeonato abandonado (RSSSF: "apparently abandoned"); a classificação é a tabela no momento do abandono; Shabab Al-Ordon: -2 ponto(s) na tabela (RSSSF; punição ou bônus)
+- 1998: campeonato abandonado (RSSSF: "apparently abandoned"); a tabela no momento do abandono; a tabela da RSSSF dá 13 jogos ao Shabab Al-Hussein com 3-4-5 (12); os jogos dão 3-5-5; a Wikipédia, 12 jogos; 61 jogos sem data: a rodada da RSSSF dá só o intervalo de dias ("Round 1 [Apr 20-22]"; regra D-228, 25/12/2026: "data entre ..." na observação do jogo); sem campeão: campeonato abandonado (RSSSF: "apparently abandoned"); a classificação é a tabela no momento do abandono; Shabab Al-Ordon: -2 ponto(s) na tabela (RSSSF; punição ou bônus)
+- 1999: 28 jogos sem data: a rodada da RSSSF dá só o intervalo de dias ("Round 1 [Apr 20-22]"; regra D-228, 25/12/2026: "data entre ..." na observação do jogo)
 - 2001: a página da RSSSF começa pelo "League Shield" de pré-temporada (fica fora); a liga é a "League Championship 2001"
 - 2003/04: fase preliminar em turno único (10 clubes), depois o grupo do título (os 4 primeiros) e o do rebaixamento (os 4 últimos; a RSSSF não tem os resultados: "relegated: Al-Jazeera and Al-Yarmouk"); classificação: cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)
 - 2008/09: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares
-- 2011/12: jogos da matriz de resultados da Wikipédia (a RSSSF e o ogol não têm os jogos), sem a data
+- 2010/11: o Al-Ahli de Amman desistiu no meio da temporada e os jogos dele foram anulados (RSSSF: "withdrew, all matches annulled"; o Soccerway não os tem); o Kfarsoum e o Al-Hussein de Irbid empataram em 10º e foram à repescagem (Kfarsoum 3-1, fora do pacote, como as outras repescagens); 103 jogos do Soccerway (a RSSSF só tem a tabela; a página do Soccerway só mostra os últimos jogos da temporada); faltam 7 jogos (os primeiros da temporada, que a página do Soccerway não mostra: Al-Arabi de Irbid x Shabab Al-Ordon, Al-Baqa'a x Al-Hussein de Irbid, Al-Jazeera de Amman x Al-Baqa'a, Al-Ramtha x Kfarsoum, Al-Yarmouk de Amman x Al-Hussein de Irbid, Mansheyat Bani Hasan x Al-Wehdat, Shabab Al-Ordon x Al-Ramtha); o que falta a cada clube na tabela da RSSSF cabe neles (nenhum clube passa da tabela)
+- 2011/12: jogos da matriz de resultados da Wikipédia (a RSSSF e o ogol não têm os jogos); a data e a rodada pelo Soccerway, onde ele tem o jogo; Shabab Al-Ordon x Al-Jalil: placar do Soccerway (3-1; a matriz da Wikipédia dá 1-1), com o qual a tabela da RSSSF fecha; 2 jogo(s) que a matriz da Wikipédia não tem, pelo Soccerway: Al-Jalil 5-1 Kfarsoum (2011-10-20); Al-Baqa'a 0-0 Al-Yarmouk de Amman (2011-10-20); Soccerway (a página só mostra os 103 últimos jogos): 99 jogos casados
+- 2012/13: Al-Wehdat x Shabab Al-Hussein (2012-11-26): mando do Soccerway (a RSSSF dá o Shabab Al-Hussein em casa nos dois jogos); rodadas 14 e 15: 11 jogos com a data do Soccerway (a RSSSF repete "[Jan 20]" em cada dia das rodadas 14 e 15 de 2012/13 (cada clube com dois jogos em 20/01/2013); o Soccerway, que dá a mesma data da RSSSF nos outros 92 jogos com data que as duas têm, põe a 14 de 20 a 22/01 e a 15 de 25 a 28/01); Soccerway (a página só mostra os 104 últimos jogos): 104 jogos casados; data igual à da RSSSF em 92, diferente em 0
 - 2013/14: 1 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando)
 - 2017/18: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; 1 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando)
 - 2018/19: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares
@@ -258,7 +261,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2024/25 | Al-Hussein de Irbid | Al-Wehdat |
 | 2025/26 | Al-Hussein de Irbid | Al-Faisaly de Amman |
 
-**Rebaixados marcados na classificação:** 84 em 44 edições (só onde a tabela publicada marca a queda); quem mais caiu: Al-Baqa'a (10), Al-Arabi de Irbid (5), Sahab (5), Kfarsoum (5), Al-Jalil (4).
+**Rebaixados marcados na classificação:** 85 em 45 edições (só onde a tabela publicada marca a queda); quem mais caiu: Al-Baqa'a (10), Al-Arabi de Irbid (5), Sahab (5), Kfarsoum (5), Al-Jalil (4).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -302,7 +305,12 @@ artigos dos clubes na Wikipédia em inglês (data/coleta/jor-1/wikipedia/clubes/
   2009/10, o mesmo artigo); Al-Jalil = Al-Jaleel; Al-Sarhan = "Sama Al-Sarhan" ("also known as Sama Al-Sarhan");
   Shabab Al-Aqaba = "Al-Aqaba" da RSSSF; Al-Fuheis = "Al-Fahis" (2000); Al-Russeifa = "Al-Rusayfi" (1995/96);
 - a confirmar: Shabab Al-Ordon = Al-Qadisiya ("established in 2002, but originated from its club Al-Qadisiyah"; a RSSSF
-  conta os títulos sob um só nome, "Shabab Al-Ordon Al-Qadisiya", e o clube guarda o "Al-Qadisiya" no nome oficial);
+  conta os títulos sob um só nome, "Shabab Al-Ordon Al-Qadisiya", e o clube guarda o "Al-Qadisiya" no nome oficial).
+  Onde se procurou, sem prova da fusão ou da refundação (24 e 25/12/2026; cópias em data/cache/ident-jor-1/ e
+  data/cache/wiki-ar-jor-1/): os artigos en e ar do clube (a ar só dá a fundação em 2002, pelo guia de entidades civis
+  civilsociety-jo.net, organização 444, e diz que o clube vem do Al-Qadisiya); o site oficial (shababalordonclub.com,
+  "نبذة عن النادي" e outras páginas, pelo Wayback: não fala do Al-Qadisiya); os artigos ar das temporadas (copiam a RSSSF); o site da federação (jfa.jo: só as notícias da temporada
+  atual) e o kooora (só a temporada atual na página; as antigas, de 2007/08 em diante, só pelo aplicativo);
 - separados: Moghayer Al-Sarhan ≠ Al-Sarhan (dois artigos); Al-Hussein (Irbid) ≠ Shabab Al-Hussein (Amman) ≠ Al-Sheikh
   Hussein; Al-Ramtha ≠ Ittihad Al-Ramtha; Al-Shabab (1970-1971) ≠ Shabab Al-Hussein ≠ Shabab Al-Ordon.
 ```
@@ -310,18 +318,18 @@ artigos dos clubes na Wikipédia em inglês (data/coleta/jor-1/wikipedia/clubes/
 ## 8. O que não deu para coletar
 
 - **Fora do pacote:** a copa, a supercopa, o Shield (o "League Shield" de pré-temporada, 2001), a 2ª e a 3ª divisão; os anos sem liga (1948, 1953, 1957, 1958, 1967 a 1969 e 2019/20).
-- **Edições sem jogos:** 34 (1944, 1945, 1946, 1947, 1949, 1950, 1951, 1952, 1954, 1955, 1956, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1970, 1971, 1973, 1974, 1975, 1976, 1978, 1979, 1991/92, 1992/93, 1993/94, 1994/95, 1995/96, 1997, 2010/11).
-- **Edições sem jogos** (34): 1944, 1945, 1946, 1947, 1949, 1950, 1951, 1952, 1954, 1955, 1956, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1970, 1971, 1973, 1974, 1975, 1976, 1978, 1979, 1991/92, 1992/93, 1993/94, 1994/95, 1995/96, 1997, 2010/11.
+- **Edições sem jogos:** 33 (1944, 1945, 1946, 1947, 1949, 1950, 1951, 1952, 1954, 1955, 1956, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1970, 1971, 1973, 1974, 1975, 1976, 1978, 1979, 1991/92, 1992/93, 1993/94, 1994/95, 1995/96, 1997).
+- **Edições sem jogos** (33): 1944, 1945, 1946, 1947, 1949, 1950, 1951, 1952, 1954, 1955, 1956, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1970, 1971, 1973, 1974, 1975, 1976, 1978, 1979, 1991/92, 1992/93, 1993/94, 1994/95, 1995/96, 1997.
 - **Décadas com menos da metade dos gols com autor:** 1970s, 1980s, 2010s, 2020s.
 - **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1970s, 1980s, 1990s, 2000s, 2010s, 2020s.
 - Estatísticas de jogo (chutes, faltas, escanteios): não coletadas.
 
 ## 9. Pendências e próximos passos
 
-- Só o campeão de 1944 a 1966 (nenhuma fonte tem as tabelas) e em 1992/93 e 1994/95 (as tabelas da Wikipédia estão sem fonte e a de 1993/94 contradiz a RSSSF); 1993/94 só com os dois primeiros; 1970 a 1979, 1991/92, 1995/96, 1996/97, 1997 e 2010/11 só com a tabela (sem os jogos). Fonte que resolveria: o arquivo da federação jordaniana (JFA) ou o kooora.com.
-- Jogos de 1980 a 1990 sem data (só a tabela de confrontos da RSSSF); 2011/12 da matriz da Wikipédia, sem data e com 2 jogos a menos; 2012/13, a rodada 15 sem data (a RSSSF repete a da 14).
-- Diferenças da tabela da RSSSF com os jogos dela (1984: Al-Nasr e Ain Karem; 1998: Shabab Al-Hussein, 13 jogos com 3-4-5), sem outra fonte.
-- Identidade sem fonte depois da pesquisa de 24/12/2026 (onde se procurou está na docstring do clubes_<pais>.py): Shabab Al-Ordon; Al-Qadisiya (Amman, 1968).
+- Só o campeão de 1944 a 1966 (nenhuma fonte tem as tabelas) e em 1992/93 e 1994/95 (as tabelas das Wikipédias en e ar estão sem fonte e a de 1993/94 contradiz a RSSSF); 1993/94 só com os dois primeiros; 1970 a 1979, 1991/92, 1995/96, 1996/97 e 1997 só com a tabela (sem os jogos); 2010/11 com 103 dos 110 jogos (Soccerway; faltam os 7 primeiros, que a página não mostra: pela tabela da RSSSF cada um teria um placar só, mas é dedução, sem fonte). Fonte que resolveria: o arquivo da federação jordaniana (JFA) ou o kooora (2007/08 em diante, só pelo aplicativo).
+- Jogos de 1980 a 1990 sem data (só a tabela de confrontos da RSSSF); 2011/12, 31 jogos sem data: os das rodadas 1 a 5, que a página do Soccerway não mostra, e os dois Al-Ramtha x Al-Jazeera de Amman (o Soccerway dá os dois com o Al-Ramtha em casa e 1-0, em 26/11/2011 e 03/05/2012: não dá para saber qual é qual).
+- Diferenças da tabela da RSSSF com os jogos dela (1984: Al-Nasr e Ain Karem; 1998: Shabab Al-Hussein, 13 jogos com 3-4-5), sem outra fonte (o Soccerway e o kooora só têm de 2004/05 e 2007/08 em diante; os artigos ar não têm a tabela).
+- Identidade sem fonte depois das pesquisas de 24 e 25/12/2026 (onde se procurou está na docstring do clubes_jor.py): Shabab Al-Ordon; Al-Qadisiya (Amman, 1968).
 
 ## 10. Arquivos e comandos
 
@@ -340,6 +348,7 @@ Código em `coleta/jor-1/`:
 | `ler_rsssf.py` | Lê as páginas da RSSSF da liga jordaniana (data/coleta/jor-1/rsssf/, pasta tablesj/ da RSSSF; a temporada de cada |
 | `parte2.py` | Temporadas da liga jordaniana em fases (2003/04: a fase preliminar em turno único, depois o grupo do título e o do |
 | `relatorio.py` | Escreve o relatório da coleta (docs/coleta/jor-1.md) a partir do pacote e de data/coleta/jor-1/conferencia_detalhe.json. |
+| `soccerway.py` | Soccerway (pendências de fonte, 25/12/2026): os jogos de 2010/11, 2011/12 e 2012/13 da página de resultados |
 | `wiki.py` | Tabela final e matriz de resultados dos artigos de temporada da Wikipédia em inglês |
 
 - Fontes baixadas: `data/coleta/jor-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-asia/`, do ogol em `data/cache/ogol-jor-1/`.
