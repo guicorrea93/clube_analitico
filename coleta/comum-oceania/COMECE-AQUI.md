@@ -380,7 +380,7 @@ construídas no mesmo dia por um multiagente (um subagente por competição). **
    Abemama 3º e Butaritari 4º; 2006, 2023 e 2025 iguais (só a linha de 2017 mudou no pacote). Carga OK. O resto do parecer
    de 24/12 (médio e baixo) fica para quando o Guilherme mandar. Recado no fim de `docs/coleta/pedidos-oceania.md`
    ("Revisão de 24/12: KIR1-001").
-49. **O resto do parecer de 24/12, parte 1 de 4: código comum nas 1ªs divisões (ordem do Guilherme, 24/12).** RC5-167:
+49. **O resto do parecer de 24/12, parte 1 de 4: código comum nas 1ªs divisões (ordem do Guilherme, 24/12).** No GitHub (fe0dc4e0). RC5-167:
    intervalo de datas ("[May 13-17]", "Round 1 (Nov 1-2)", "[Sep 8-10?]") = o 1º dia, com "data aproximada (RSSSF: de 13 a
    17/05)", uma regra só (`rsssf_oce.intervalo`; também a tah-copa, que antes ficava sem data); "[early May]", "[End of Nov]"
    sem data, com a nota; o intervalo de dentro de "[Jun 25; postponed from Mar 25-26]" não conta. RC5-140: "~90" = minuto
@@ -390,6 +390,19 @@ construídas no mesmo dia por um multiagente (um subagente por competição). **
    RC5-168: png-1 2013, a observação diz que a data é a da rodada do ogol. fij-2: as notas de data também nos abandonados.
    Carga OK nas 10 que mudaram (nzl-1, fij-1, fij-2, cok-1, tah-1, tah-copa, ncl-1, sol-1, png-1, tga-copa). Recado no fim de
    `docs/coleta/pedidos-oceania.md` ("Revisão de 24/12, parte 1").
+50. **O resto do parecer de 24/12, parte 2 de 4: nzl-copa (ordem do Guilherme, 24/12).** RC5-166 e NZLC-017: o grupo
+   regional pelo formato da página (`ler_moderno.ler_rsssf`: a região logo depois do título da rodada = a rodada seguinte é
+   nacional; as rodadas dentro da região = tudo regional até "Competition Proper"); "Quaterfinals" (1989), "1st Round" e
+   "Qualifying Round" (2000) lidos; quartas, semifinais e final sem grupo. 3.446 jogos com grupo (eram 2.764; 3.456 em
+   66d93b53 com os herdados errados). NZLC-003: "Malthouse Greenhithe City" (2000-0028 W.O.). NZLC-006: Maycenvale, South End
+   United, Selwyn e Fury juntados (ERROS); o Kawerau fica à parte (o de 2015 é o Kawerau SC). NZLC-014: a data da RSSSF entra
+   quando falta a da Wikipédia (+1.258 jogos com data, 1998-2015; final de 2015 em 20/09), e sai a que põe o clube numa fase
+   antes da anterior (`importar._ordem_datas`: os 16 do "[Jul 1]" de 2015, 7 de 2003, 2 de 2004). NZLC-015: linha com cartão
+   e sem {{goal}} nunca é autor (2023: 401 -> 516 gols com autor); autor do lado que não marcou passa para o outro se a conta
+   fecha (1986 Ferris) ou sai (2007 Wrathall e 6 outros). RC5-164 (2005 Royal Navy na 2ª fase) e RC5-165 (1965 Western Suburbs
+   (Wanganui), 1968 Northern (Wellington)) em `explicacoes.CORRIGE`. NZLC-016 (as 14 desclassificações com placar de campo)
+   ficam "wo" (decisão do Guilherme, 25/12). Carga OK; avisos de mata-mata 47 -> 44. Recado no fim de `docs/coleta/pedidos-oceania.md`
+   ("Revisão de 24/12, parte 2").
 
 ### Decisões do Guilherme (23/11)
 

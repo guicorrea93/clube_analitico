@@ -1770,3 +1770,42 @@ na 1ª fase e o Ultimate NZ Soccer dá folga e 0-2 com o Technical na 2ª (a cop
    (tga-copa 2020) também sai, porque o pacote anterior era de antes do último ajuste.
 8. **Próxima:** parte 2, a nzl-copa (RC5-166, NZLC-017, NZLC-003, NZLC-006, NZLC-014, NZLC-015, NZLC-016, RC5-164,
    RC5-165).
+
+## Revisão de 24/12, parte 2 de 4: nzl-copa — 24/12/2026
+
+1. **O que foi feito:**
+   - **RC5-166 e NZLC-017 (o grupo regional):** o leitor segue o formato da página. Quando a região vem logo depois do
+     título da rodada (1979 a 1989, 1996, 2000, 2002), a rodada seguinte é nacional. Quando as rodadas vêm dentro da região
+     (1965 a 1981), tudo é regional até "Competition Proper". Também lê "Quaterfinals" (1989), "1st Round" e "Qualifying
+     Round" (2000). Quartas, semifinais e final ficam sem grupo, também em 2002, quando a RSSSF as lista por região.
+     Resultado: 3.446 jogos com grupo (eram 2.764). Contra o pacote da 1ª revisão (80eeaa61), só perdem o grupo os herdados
+     errados (as quartas de 1989 a 2002, a 4ª fase de 1979 e 1980, a 3ª fase de 2000 com o Albany como "Southern"), e ganham
+     as semifinais e finais regionais de 1965 a 1971.
+   - **NZLC-003:** "Drury wbd Malthouse Greenhithe City" casa com o jogo (2000-0028, W.O. a favor do Drury United).
+   - **NZLC-006, os "prováveis":** juntados Maycenvale = Maycenvale United, South End United = Southend United, Selwyn =
+     Selwyn United e Fury = AFC Fury. Os dois nomes não coexistem como clubes diferentes e jogam com os mesmos vizinhos. O
+     Kawerau fica à parte do Kawerau Town: o de 2015 é o "Kawerau SC" / "Kawerau Sports Club", e o de 1964 é só da
+     Wikipédia.
+   - **NZLC-014:** sem a data da Wikipédia, vale a da RSSSF, com a nota "data da RSSSF". São 1.258 jogos a mais com data,
+     quase todos de 1998 a 2009 e 2015; a final de 2015 fica em 20/09. Sai a data da RSSSF que põe um clube numa fase antes
+     da anterior, com a nota: os 16 jogos de "[Jul 1]" de 2015 (depois da 3ª rodada, de 27/06), 7 de 2003 e 2 de 2004.
+   - **NZLC-015:** a linha com cartão e sem {{goal}} nunca é autor, também no lado sem gol (2023: de 401 para 516 gols com
+     autor). O autor do lado que não marcou passa para o outro lado se a conta fecha lá (1986, o Ferris do Mount Maunganui,
+     como a RSSSF) ou sai, com a nota (2007 Wrathall e mais 6).
+   - **RC5-164:** 2005, Royal Navy x Three Kings United na 2ª fase.
+   - **RC5-165:** 1965, Wanganui United 1-0 Western Suburbs (Wanganui); 1968, Lower Hutt City 2-1 Northern (Wellington).
+2. **Commit:** "Coleta Oceania: revisão de 24/12, parte 2 (nzl-copa)".
+3. **Teste de carga:** OK nos dois testes (98 edições, 8.361 jogos); avisos de mata-mata de 47 para 44.
+4. **Pedidos ao banco e ao painel (agente 1):** recarregar a nzl-copa.
+5. **Decisões:**
+   - Do agente:
+     - juntar os 4 pares "prováveis" e deixar o Kawerau à parte, como acima;
+     - usar a data da RSSSF quando falta a da Wikipédia, conferida por clube.
+   - Do Guilherme (25/12): o **NZLC-016** fica como está, "wo". O vencedor fica certo, sem placar inventado, e o placar
+     de campo e o motivo ficam na observação. Pelo plano, "awd" sem gols é "derrota para os dois", e nesses jogos há um
+     vencedor sem placar oficial.
+6. **Ainda não feito:**
+   - **NZLC-005** (pede o Papers Past) e **NZL1-004** (sem fonte) ficam abertos.
+7. **Ids corrigidos (para a revisão reconferir):** RC5-166, NZLC-017, NZLC-003, NZLC-006, NZLC-014, NZLC-015, RC5-164 e
+   RC5-165; o NZLC-016 fica sem mudança, por decisão do Guilherme.
+8. **Próxima:** parte 3, as outras ligas (NZL2-005, RC5-169, KIR1-010, FIJ2-011 e VAN2-004).

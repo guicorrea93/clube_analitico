@@ -145,19 +145,32 @@ def ler_rsssf(ano: int, pagina: Path | None = None):
                len(trecho))
     trecho = trecho[:fim]
     regiao, rodada, ctx = "", "", {}
-    regiao_na_rodada = False   # a região apareceu depois do título da rodada (1979, 1986: "Round 2" + "Northern Region:")
+    # Dois formatos de página (revisão de 24/12/2026, RC5-166 e NZLC-017):
+    # - a região dentro da rodada ("Round 5" e logo "Northern:", "Central:", "Southern:"; 1979, 1986, 1989, 1996): a rodada
+    #   seguinte, qualquer que seja ("Round 3", "Quaterfinals"), é nacional, sem o grupo;
+    # - as rodadas dentro da região ("Canterbury:" e logo "Round 1", "Semi-finals", "Final"; 1965-1981): tudo é regional até
+    #   "Competition Proper" / "Last 16". A correção de 23/12 apagava aqui o grupo de ~690 jogos.
+    dentro = False      # formato "a região dentro da rodada"
+    ult_rodada = False  # a última linha com texto foi o título de uma rodada
     for k, l in enumerate(trecho):
         s = l.strip()
-        if (m := re.match(r"^([A-Z][A-Za-z' .&/()-]+?)(?: Region)?:\s*$", s)) and not re.match(r"^(Final|Replay|SUMMARY)", s):
+        if not s or re.fullmatch(r"[-=_~ ]+", s):
+            ctx[k] = (regiao, rodada)
+            continue
+        if (m := re.match(r"^([A-Z][A-Za-z' .&/()-]+?)(?: Region)?:\s*$", s)) and not re.match(r"^(Final|Replay|SUMMARY|For )", s) \
+                and len(m.group(1).split()) <= 4:   # "For results from rounds prior to the quarter-finals see:" não é região
             regiao = m.group(1).strip()
-            regiao_na_rodada = bool(rodada)
-        elif re.match(r"^(Preliminary Round|Round \d+|(First|Second|Third|Fourth|Fifth|Sixth) Round|Quarter-?finals?|"
-                      r"Semi-?finals?|Final|Competition Proper|COMPETITION PROPER|Last 16|Round of 16)\b", s, re.I):
+            dentro = dentro or ult_rodada
+            ult_rodada = False
+        elif re.match(r"^(Preliminary Round|Qualifying Round|Round \d+|\d+(?:st|nd|rd|th) Round|"
+                      r"(First|Second|Third|Fourth|Fifth|Sixth) Round|Quar?ter[- ]?finals?|"
+                      r"Semi[- ]?finals?|Final|Competition Proper|COMPETITION PROPER|Last 16|Round of 16)\b", s, re.I):
             rodada = s
-            if re.match(r"^(Quarter|Semi|Final|Competition|Last 16|Round of 16)", s, re.I) or regiao_na_rodada:
-                # a rodada sem região depois das rodadas com região ("Round 3" depois do "Southern Region:" da rodada 2) é
-                # nacional: sem o grupo (revisão de 23/12, NZLC-017; antes herdava a última região)
-                regiao, regiao_na_rodada = "", False
+            if dentro or re.match(r"^(Competition|Last 16|Round of 16)", s, re.I):
+                regiao, dentro = "", False
+            ult_rodada = True
+        else:
+            ult_rodada = False
         ctx[k] = (regiao, rodada)
     jogos, _ = rsssf_oce.ler(trecho, ano, ano)
     out = []
@@ -167,7 +180,7 @@ def ler_rsssf(ano: int, pagina: Path | None = None):
         reg, rod = ctx.get(j.linha, ("", ""))
         out.append(J(ano, "rsssf", f"rsssf:{p.stem}:{ini[-1] + j.linha}", rod, reg, j.mandante, j.visitante, j.gm, j.gv,
                      especial=j.especial if j.especial in ("wo_m", "wo_v", "vit_m", "vit_v", "abd") else "", prorrogacao=j.prorrogacao,
-                     pen_m=j.pen_m, pen_v=j.pen_v, nota=j.nota, nome_m=j.mandante, nome_v=j.visitante))
+                     pen_m=j.pen_m, pen_v=j.pen_v, nota=j.nota, nome_m=j.mandante, nome_v=j.visitante, data=j.data))
     return out
 
 
@@ -333,11 +346,13 @@ def _combina(b) -> None:
     """Junta no jogo da base o que as outras fontes trazem; decide o placar."""
     outras = b.__dict__.get("outras", [])
     vistos = {"unzs": (b.gm, b.gv)}
+    data_rsssf = None
     for s in outras:
         gs = (s.gm, s.gv) if s.mandante == b.mandante else (s.gv, s.gm)
         vistos[s.fonte] = gs
         if s.fonte == "rsssf":
             b.grupo = b.grupo or s.grupo
+            data_rsssf = s
         b.prorrogacao = b.prorrogacao or s.prorrogacao
         if b.pen_m is None and s.pen_m is not None:
             b.pen_m, b.pen_v = (s.pen_m, s.pen_v) if s.mandante == b.mandante else (s.pen_v, s.pen_m)
@@ -351,6 +366,12 @@ def _combina(b) -> None:
             b.especial = "wo_m" if venc == b.mandante else "wo_v"
             if b.gm is not None:   # o 2-0 do Ultimate NZ Soccer é o registro do W.O. (revisão de 23/12, NZLC-003)
                 b.nota = "; ".join(x for x in (b.nota, f"o Ultimate NZ Soccer dá {b.gm}-{b.gv}") if x)
+    if not b.data and data_rsssf is not None and data_rsssf.data:
+        # sem a data da Wikipédia, vale a da RSSSF (revisão de 24/12/2026, NZLC-014: 2015 ficava toda sem data), com a nota
+        # da data aproximada quando houver
+        b.data = data_rsssf.data
+        nd = re.findall(r"data aproximada \(RSSSF[^)]*\)", data_rsssf.nota or "")
+        b.nota = "; ".join(x for x in [b.nota, "data da RSSSF"] + nd if x)
     # a RSSSF às vezes soma os pênaltis ao placar ("6-5" = 1-1 e 5-4 nos pênaltis) ou dá só o dos pênaltis ("3-4" para o
     # 2-2 e 3-4 nos pênaltis): é o mesmo placar da base
     if b.gm is not None and b.gm == b.gv and b.pen_m is not None:

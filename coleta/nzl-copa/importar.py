@@ -144,12 +144,46 @@ def _csv(arquivo: str, cab: list[str], linhas: list[list]) -> None:
         w.writerows(linhas)
 
 
+def _ordem_datas(jogos: list) -> None:
+    """A data que veio da RSSSF (sem a da Wikipédia) e põe um clube numa fase antes da fase anterior dele fica vazia, com a
+    nota (revisão de 24/12/2026, NZLC-014: a página tem erros, como o "[Jul 1]" da 2ª rodada de 2015, depois da 3ª, de 27/06,
+    e o "[May 2]" da 2ª rodada do Sul de 2003). Dos dois jogos do clube, sai a data que também cai fora da data do meio da
+    fase do outro jogo; as fases regionais se cruzam entre as regiões, por isso a conta é por clube."""
+    from ler import FASES
+    meio = {}
+    for f in FASES:
+        ds = sorted(j.data for j in jogos if j.fase == f and j.data)
+        if ds:
+            meio[f] = ds[len(ds) // 2]
+    da_rsssf = lambda j: j.data and "data da RSSSF" in (j.nota or "")
+    por_clube = defaultdict(list)
+    for j in jogos:
+        if j.data and j.fase in FASES:
+            por_clube[j.mandante].append(j)
+            por_clube[j.visitante].append(j)
+    tirar = set()
+    for js in por_clube.values():
+        for a in js:
+            for b in js:
+                if FASES.index(a.fase) < FASES.index(b.fase) and a.data > b.data and (da_rsssf(a) or da_rsssf(b)):
+                    if da_rsssf(a) and (a.data > meio[b.fase] or not da_rsssf(b)):
+                        tirar.add(id(a))
+                    elif da_rsssf(b):
+                        tirar.add(id(b))
+    for j in jogos:
+        if id(j) in tirar:
+            j.nota = j.nota.replace("data da RSSSF", f"data desconhecida (a RSSSF dá {j.data[8:10]}/{j.data[5:7]}, que põe o jogo "
+                                    "depois de um jogo do clube na fase seguinte, ou antes de um da anterior)")
+            j.data = None
+
+
 def gravar() -> list[dict]:
     PACOTE.mkdir(parents=True, exist_ok=True)
     nomes_fonte: dict[str, dict[str, list[int]]] = defaultdict(lambda: defaultdict(list))
     ed_l, fa_l, pa_l, go_l, cl_l, co_l, resumo = [], [], [], [], [], [], []
     for ano in ANOS:
         jogos, falta = ler(ano)
+        _ordem_datas(jogos)
         # até 1964 todo nome tem de ter clube; de 1965 em diante, o nome da RSSSF ou da Wikipédia que não casou com nenhum
         # jogo do Ultimate NZ Soccer (seleção provincial, outro torneio da página, patrocinador) só fica fora da junção
         assert not falta or ano >= 1965, f"{ano}: nomes sem clube {falta}"
@@ -192,6 +226,19 @@ def gravar() -> list[dict]:
             if gm is not None:
                 n_gols += gm + gv
             gols_txt = ""
+            # autor do lado que não marcou (a Wikipédia erra o lado): passa para o outro se a conta fecha lá; senão, sai
+            # (revisão de 24/12/2026, NZLC-015: 1986, "goals1 = Ferris" no 0-1, o gol do Mount Maunganui pela RSSSF; 2007,
+            # "Wrathall" no 0-0)
+            if not esp and j.gm is not None:
+                for de, para, qd, qp, lado in (("gols_m", "gols_v", j.gm, j.gv, "do mandante"), ("gols_v", "gols_m", j.gv, j.gm, "do visitante")):
+                    if getattr(j, de) and qd == 0:
+                        if not getattr(j, para) and qp == len(getattr(j, de)):
+                            setattr(j, para, getattr(j, de))
+                            obs.append(f"a Wikipédia põe o autor ({', '.join(x[0] for x in getattr(j, de))}) do lado {lado[3:]}")
+                        else:
+                            obs.append(f"a Wikipédia dá um autor ({', '.join(x[0] for x in getattr(j, de))}) do lado {lado[3:]}, "
+                                       "que não marcou: fica fora")
+                        setattr(j, de, [])
             lados = ((j.gols_m, j.mandante, j.gm), (j.gols_v, j.visitante, j.gv))
             if not esp and all(len(g) == (q or 0) for g, _, q in lados):
                 for g, c, _ in lados:
@@ -200,7 +247,10 @@ def gravar() -> list[dict]:
                 n_autor += (j.gm or 0) + (j.gv or 0)
             elif not esp and (j.gols_m or j.gols_v):   # autores incompletos (há "?" na página): ficam no texto
                 gols_txt = "; ".join(", ".join(x[0] for x in g) for g, _, _ in lados)
-            pa_l.append([pid, ano, j.fase, j.grupo, "", j.data or "", "", j.mandante, j.visitante, "" if gm is None else gm,
+            # as quartas, as semifinais e a final são nacionais: sem o grupo, mesmo quando a RSSSF as lista por região (2002,
+            # "Quarter-finals" + "Northern Region:"; revisão de 24/12/2026, NZLC-017)
+            grupo = "" if j.fase in ("Quartas de final", "Semifinal", "Final") else j.grupo
+            pa_l.append([pid, ano, j.fase, grupo, "", j.data or "", "", j.mandante, j.visitante, "" if gm is None else gm,
                          "" if gv is None else gv, "" if j.pen_m is None else j.pen_m, "" if j.pen_v is None else j.pen_v, esp,
                          j.estadio or "", j.cidade or "", "" if j.publico is None else j.publico, " + ".join(FONTE[f] for f in ORDEM_FONTES if f in fontes),
                          "|".join([j.ref] + [x.ref for x in getattr(j, "outras", [])]), gols_txt,

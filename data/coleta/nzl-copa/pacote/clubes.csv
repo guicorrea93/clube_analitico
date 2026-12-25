@@ -1,6 +1,6 @@
 clube,regiao,cidade,pais,nomes_fonte
 AC Otago,,,NZL,rsssf:AC Otago:1974|unzs:AC Otago:1974|wikipedia:AC Otago:1974
-AFC Fury,,,NZL,rsssf:AFC Fury:2013|unzs:AFC Fury:2013|wikipedia:AFC Fury:2013|wikipedia:Fury:2013
+AFC Fury,,,NZL,rsssf:AFC Fury:2013|unzs:AFC Fury:2013|unzs:Fury:2008|wikipedia:AFC Fury:2013|wikipedia:Fury:2013
 ANZ Bank,,,NZL,unzs:ANZ Bank:1989-1992
 ATG,,,NZL,rsssf:ATG:1976-1978|unzs:ATG:1976-1978
 AUT FC,,,NZL,rsssf:AUT FC:2015|unzs:AUT FC:2015
@@ -149,7 +149,6 @@ Franklin United,,,NZL,rsssf:Franklin United:2016-2023|unzs:Franklin United:2016-
 Frankton Railways,Waikato,Hamilton,NZL,rsssf:Frankton Railway:1967|unzs:Frankton Railways:1967|wikipedia:Frankton Railways:1925
 Fraser,,,NZL,rsssf:Fraser:1977-1978|unzs:Fraser:1977-1978
 Freyberg Old Boys,,,NZL,rsssf:Freyberg:1985|rsssf:Freyberg OB:1981-1984|unzs:Freyberg Old Boys:1981-1985|wikipedia:Freyberg Old Boys (Palmerston N.):1981
-Fury,,,NZL,unzs:Fury:2008
 G. Ball Plasterers,,,NZL,unzs:G. Ball Plasterers:1990
 Geraldine,,,NZL,rsssf:Geraldine:2018-2019|rsssf:Geraldine FC:2021|unzs:Geraldine:2018-2024|wikipedia:Geraldine:2018-2024|wikipedia:Geraldine FC:2021
 Gisborne Boys High School,,,NZL,rsssf:Gisborne BHS:2002|unzs:Gisborne BHS:2002
@@ -174,7 +173,7 @@ Green Bay-Titirangi,,,NZL,rsssf:Green Bay:1976-1979|rsssf:Green Bay Titirangi:19
 Green Island,Otago,Dunedin,NZL,rsssf:Green Island:1965-2022|rsssf:Green Island FC:2023|rsssf:Green Islands:1978-1983|unzs:Green Island:1965-2026|wikipedia:Green Island:1957-2026|wikipedia:Green Island FC:1949-1991
 Greenhithe,,,NZL,rsssf:Greenhithe:2005-2018|unzs:Greenhithe:2005-2018|wikipedia:Greenhithe:2018
 Greenhithe Catimba,,,NZL,rsssf:Greenhithe Catimba:2019-2021|unzs:Greenhithe Catimba:2019-2021|wikipedia:Greenhithe Catimba:2019-2021
-Greenhithe City,,,NZL,unzs:Greenhithe City:2000-2001
+Greenhithe City,,,NZL,rsssf:Malthouse Greenhithe City:2000|unzs:Greenhithe City:2000-2001
 Greerton Alarms,,,NZL,unzs:Greerton Alarms:2000
 Greerton Rovers,,,NZL,rsssf:Greerton Rovers:1965-2004|unzs:Greerton Rovers:1965-2004|wikipedia:Greerton Rovers:1965-2003
 Grey Lynn,Auckland,Auckland,NZL,rsssf:Grey Lynn:1965-1984|rsssf:Grey Lynn Celtic:1986|unzs:Grey Lynn:1965-1988|wikipedia:Grey Lynn:1964-1984
@@ -302,8 +301,7 @@ Masterton United,,,NZL,rsssf:Masterton:1974|rsssf:Masterton United:1969-1973|unz
 Matamata,,,NZL,rsssf:Matamata:1977-1986|rsssf:Matamata Swifts:1980|unzs:Matamata:1977-1997
 Matamata Swifta,,,NZL,rsssf:Matamata Swifts:2021|unzs:Matamata Swifta:2021|wikipedia:Matamata Swifts:2021
 Matamata Swifts,Waikato,Matamata,NZL,rsssf:Matamata Swifts:2005-2023|unzs:Matamata Swifts:2005-2026|wikipedia:Matamata Swifts:1964-2026
-Maycenvale,,,NZL,rsssf:Maycenvale:2006|unzs:Maycenvale:1998-2006|wikipedia:Maycenvale United (Hastings):2006
-Maycenvale United,,,NZL,rsssf:Maycenvale:1998|rsssf:Maycenvale United:2007-2012|rsssf:Maycenvale Utd:2008|unzs:Maycenvale United:1998-2012|wikipedia:Maycenvale United:2008-2012|wikipedia:Maycenvale United (Hastings):2007-2008
+Maycenvale United,,,NZL,rsssf:Maycenvale:1998-2006|rsssf:Maycenvale United:2007-2012|rsssf:Maycenvale Utd:2008|unzs:Maycenvale:1998-2006|unzs:Maycenvale United:1998-2012|wikipedia:Maycenvale United:2008-2012|wikipedia:Maycenvale United (Hastings):2006-2008
 Melchester Rovers,,,NZL,rsssf:Melchester:2004|rsssf:Melchester Rovers:2000-2018|unzs:Melchester Rovers:2000-2018|wikipedia:Melchester Rovers:2013-2017
 Melville United,Waikato,Hamilton,NZL,rsssf:Melville:1976-2008|rsssf:Melville Unite:2021|rsssf:Melville United:1999-2025|rsssf:Melville United AFC:2023|unzs:Melville:1976-1998|unzs:Melville United:1998-2026|wikipedia:Melville:1990-1994|wikipedia:Melville (Hamilton):1990-1997|wikipedia:Melville United:1999-2026|wikipedia:Melville United (Hamilton):1998-2004
 Metro FC,Auckland,Auckland,NZL,rsssf:Metro:1988-2023|rsssf:Metro AFC:2008|rsssf:Metro College:1965-1987|unzs:Metro:1987-2026|unzs:Metro College:1965-1986|wikipedia:Metro:1987-2025|wikipedia:Metro (Auckland):1964-2008|wikipedia:Metro College:1940-1986|wikipedia:Metro College (Auckland):1970-1978|wikipedia:Metro F.C.:2010|wikipedia:Metro FC:2026
@@ -365,7 +363,7 @@ North Force,,,NZL,rsssf:North Force FC:2008|unzs:North Force:2008|wikipedia:Nort
 North Shore United,Auckland,Auckland,NZL,rsssf:North Shore United:1965-2023|rsssf:North Shore Utd:1984-1998|unzs:North Shore United:1965-2026|wikipedia:North Shore:1925-1927|wikipedia:North Shore United:1947-2026
 North Wellington,Wellington,Wellington,NZL,rsssf:Johnsonville:1984-1987|rsssf:North Wellington:1975-2022|rsssf:North Wellington AFC:2023|rsssf:North Wellington United:1973|rsssf:North Wellington Utd:1974|rsssf:Northern Wellington:1982|rsssf:Nth Wellington:2000|unzs:North Wellington:1972-2026|wikipedia:North Wellington:1976-2026
 Northcote,Auckland,Auckland,NZL,unzs:Northcote:1993-1994|wikipedia:Northcote:1923-1929
-Northern (Wellington),Wellington,Wellington,NZL,rsssf:Northern:1966-1970|rsssf:Northern Wellington:1965-1971|unzs:Northern (Well.):1965-1971|unzs:Northern (Wellington):1969-1970|wikipedia:Northern:1962|wikipedia:Northern (Wellington):1960-1963
+Northern (Wellington),Wellington,Wellington,NZL,rsssf:Northern:1966-1970|rsssf:Northern Wellington:1965-1971|unzs:Northern:1968|unzs:Northern (Well.):1965-1971|unzs:Northern (Wellington):1969-1970|wikipedia:Northern:1962|wikipedia:Northern (Wellington):1960-1963
 Northern AFC,Otago,Dunedin,NZL,rsssf:Northern:1965-2023|rsssf:Northern AFC:2018|rsssf:Northern United:2021|unzs:Northern:1968-2026|unzs:Northern (Otago):1965-1972|wikipedia:NortherNorthernn:1962|wikipedia:Northern:1927-2026|wikipedia:Northern (Dunedin):1962-2008
 Northern Hearts,Canterbury,Timaru,NZL,rsssf:Northern Heart:2014|rsssf:Northern Hearts:1965-2023|unzs:Northern Heart:2014|unzs:Northern Hearts:1965-2026|wikipedia:Northern Hearts:1947-2026|wikipedia:Northern Hearts (Timaru):1965-2008|wikipedia:Northern Hearts AFC:2015-2021
 Northern Rovers,,,NZL,rsssf:Northern Rovers:2021-2023|unzs:Northern Rovers:2021-2026|wikipedia:Northern Rovers:2021-2026
@@ -486,8 +484,7 @@ Sacred Heart College,,,NZL,rsssf:Sacred Heart College:2002|unzs:Sacred Heart Col
 Scottish Wanderers (Wellington),Wellington,Wellington,NZL,wikipedia:Scottish Wanderers:1924-1925
 Seacliff,Otago,Seacliff,NZL,unzs:Seacliff:1990-1997|wikipedia:Seacliff:1923-1931
 Seatoun,Wellington,Wellington,NZL,rsssf:Seatoun:1965-2022|rsssf:Seatoun AFC:2023|rsssf:Seatoun FC:2023|unzs:Seatoun:1965-2026|wikipedia:Seatoun:1926-2026|wikipedia:Seatoun AFC:1949-2017
-Selwyn,,,NZL,rsssf:Selwyn:2010-2012|unzs:Selwyn:2010-2012
-Selwyn United,Canterbury,Rolleston,NZL,rsssf:Selwyn United:2013-2022|rsssf:Selwyn United FC:2023|unzs:Selwyn United:2013-2026|wikipedia:Selwyn United:2013-2026
+Selwyn United,Canterbury,Rolleston,NZL,rsssf:Selwyn:2010-2012|rsssf:Selwyn United:2013-2022|rsssf:Selwyn United FC:2023|unzs:Selwyn:2010-2012|unzs:Selwyn United:2013-2026|wikipedia:Selwyn United:2013-2026
 Shamrock (Christchurch),Canterbury,Christchurch,NZL,rsssf:Shamrock:1965-1987|rsssf:Shamrock (Christchurch):1961|unzs:Shamrock:1965-1995|unzs:Shamrock (Chch):1965|wikipedia:Shamrock:1949-1986|wikipedia:Shamrock (Christchurch):1964-1995
 Shamrock (Hawke's Bay),Hawke's Bay,,NZL,rsssf:Shamrock:1965-1969|unzs:Shamrock:1969|unzs:Shamrock (HB):1965
 Shirley-Nomads,,,NZL,rsssf:Shirley Nomads:1966-1967|unzs:Shirley-Nomads:1966-1968|wikipedia:Shirley-Nomads:1967
@@ -495,9 +492,8 @@ Silverstream,,,NZL,unzs:Silverstream:1991
 South Auckland Rangers,,,NZL,rsssf:Auckland Rangers:1999|rsssf:S Auckland Rangers:1995|rsssf:South Auckland Rangers:1998-2023|rsssf:Sth Auckland Ranger:1987|rsssf:Sth Auckland Rangers:1987-2005|unzs:South Auckland Rangers:1987-2026|unzs:Sth Auckland Rangers:2004|wikipedia:South Auckland Rangers:1987-2026
 South Canterbury Thistle,,,NZL,rsssf:Thistle:1965|unzs:South Canterbury Thistle:1965|wikipedia:South Canterbury Thistle:1965
 South Canterbury United,,,NZL,rsssf:South Canterbury:1985-1986|rsssf:South Canterbury Utd:1984|rsssf:Sth Canterbury Utd:1987|unzs:South Canterbury United:1984-1995|wikipedia:South Canterbury United (Timaru):1986-1994
-South End United,,,NZL,rsssf:South End:1998|rsssf:South End United:2009|unzs:South End United:1998-2009
 South Wellington,Wellington,Wellington,NZL,wikipedia:South Wellington:1924-1927
-Southend United,,,NZL,rsssf:Southend United:2005-2015|unzs:Southend United:2005-2015|wikipedia:Southend United:2010-2014
+Southend United,,,NZL,rsssf:South End:1998|rsssf:South End United:2009|rsssf:Southend United:2005-2015|unzs:South End United:1998-2009|unzs:Southend United:2005-2015|wikipedia:Southend United:2010-2014
 Southland Boys High School,,,NZL,rsssf:Southland BHS:1970-1976|unzs:Southland BHS:1970-1976|wikipedia:Southland Boys High School:1975|wikipedia:Southland Boys' High School:1976
 Southland United,,,NZL,unzs:Southland United:1989
 Sparta Newmarket,,,NZL,rsssf:Sparta United:1975|rsssf:Sparta-Newmarket:1971|unzs:Sparta Newmarket:1971-1975|wikipedia:Sparta Newmarket:1971
@@ -636,8 +632,8 @@ Western AFC,Canterbury,Christchurch,NZL,rsssf:Western:1965-2023|rsssf:Western (C
 Western City,,,NZL,rsssf:Western City:1998-1999|unzs:Western City:1996-1999|wikipedia:Western City (Hamilton):1999
 Western Rangers,,,NZL,unzs:Western Rangers:1989-2025|wikipedia:Western Rangers:2025|wikipedia:Western Rangers (Hastings):1989-1995
 Western Springs,Auckland,Auckland,NZL,rsssf:Western Springs:1990-2025|rsssf:Western Springs AFC:2023|unzs:Western Springs:1989-2026|wikipedia:Western Springs:1990-2026|wikipedia:Western Springs AFC:2015
-Western Suburbs,Wellington,Porirua,NZL,rsssf:Western Suburbs:1965-2025|rsssf:Western Suburbs (asdet):2003|rsssf:Western Suburbs FC:2023|unzs:Western Subrubs:1998|unzs:Western Suburbs:1965-2026|unzs:Western Suburbs (Well.):1965-1970|wikipedia:Hospital:1923-1940|wikipedia:Western Suburbs:1961-2026|wikipedia:Western Suburbs (Porirua):2004-2008|wikipedia:Western Suburbs FC:1970-2010|wikipedia:Western Suburbs FC (Porirua):1968-2007|wikipedia:Western Suburbs FC (Wellington):1965-1967
-Western Suburbs (Wanganui),Wanganui,Wanganui,NZL,rsssf:Western Suburbs:1966-1967|rsssf:Western Suburbs of Wanganui:1967|unzs:Western Suburbs:1966-1968|wikipedia:Western Suburbs FC (Porirua):1968|wikipedia:Western Suburbs FC (Wellington):1967
+Western Suburbs,Wellington,Porirua,NZL,rsssf:Western Suburbs:1965-2025|rsssf:Western Suburbs (asdet):2003|rsssf:Western Suburbs FC:2023|unzs:Western Subrubs:1998|unzs:Western Suburbs:1967-2026|unzs:Western Suburbs (Well.):1965-1970|wikipedia:Hospital:1923-1940|wikipedia:Western Suburbs:1961-2026|wikipedia:Western Suburbs (Porirua):2004-2008|wikipedia:Western Suburbs FC:1970-2010|wikipedia:Western Suburbs FC (Porirua):1968-2007|wikipedia:Western Suburbs FC (Wellington):1967
+Western Suburbs (Wanganui),Wanganui,Wanganui,NZL,rsssf:Western Suburbs:1965-1967|rsssf:Western Suburbs of Wanganui:1967|unzs:Western Suburbs:1965-1968|wikipedia:Western Suburbs FC (Porirua):1968|wikipedia:Western Suburbs FC (Wellington):1965-1967
 Western United (Auckland),Auckland,Auckland,NZL,rsssf:Western United:1965-1966|unzs:Western United:1965-1966
 Westlake Boys High School,,,NZL,rsssf:Westkake BHS:1999|rsssf:Westlake BHS:1998-2013|unzs:Westlake BHS:1998-2013|unzs:Westlake Boys HS:2001|wikipedia:Westlake BHS:2006-2013|wikipedia:Westlake Boys High School:2012-2013
 Whakatane High School,,,NZL,rsssf:Whakatane HS:2002|unzs:Whakatane HS:2002

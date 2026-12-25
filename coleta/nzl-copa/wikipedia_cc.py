@@ -135,19 +135,22 @@ def gols(v: str) -> list[tuple[str, int | None, str]]:
     Texto corrido sem predefinição ("Smith, Jones 2") fica sem minuto."""
     v = re.sub(r"<ref[^>]*/>|<ref.*?</ref>|<!--.*?-->", "", v or "", flags=re.S)
     v = re.sub(r"\[\[(?:[^\]|]*\|)?([^\]]*)\]\]", r"\1", v)
-    v = re.sub(r"\{\{\s*(?:yel|yellow card|sent off|red card|ycard|rcard|suspended|sub on|sub off)[^{}]*\}\}", "", v, flags=re.I)
+    cartao_rx = r"\{\{\s*(?:yel|yellow card|sent off|red card|ycard|rcard|suspended|sub on|sub off)[^{}]*\}\}"
     # no box com {{goal}}, a linha sem {{goal}} é só de cartão ("*di Palma {{yel|22}}", 2023): não é autor (NZLC-015)
     com_goal = bool(re.search(r"\{\{\s*goals?\s*\|", v, re.I))
     out = []
     for item in re.split(r"\n\s*\*|<br\s*/?>|^\s*\*", v, flags=re.I | re.M):
-        item = item.strip()
+        # a linha com cartão e sem {{goal}} nunca é de autor, também no lado sem nenhum gol ("*Paul {{yel|60}}" do Warkworth
+        # no 8-0 de 2023; revisão de 24/12/2026, NZLC-015)
+        cartao = bool(re.search(cartao_rx, item, re.I))
+        item = re.sub(cartao_rx, "", item, flags=re.I).strip()
         if not item:
             continue
         g = re.search(r"\{\{\s*goals?\s*\|(.*?)\}\}", item, re.I)
         jog = _limpa(re.sub(r"\{\{.*?\}\}", "", item)).strip(" ,;")
         if not jog or not re.search(r"[A-Za-z]", jog):
             continue
-        if not g and com_goal:
+        if not g and (com_goal or cartao):
             continue
         if not g:   # texto corrido: "Cox ×2, Baber", "Hearsey (pen.), C. Dawber", "(Nicholls og.)"; "?" = autor desconhecido
             for pedaco in re.split(r"\s*[,;]\s*|\s+and\s+", jog):

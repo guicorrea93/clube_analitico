@@ -293,6 +293,13 @@ ERROS = {   # erros de digitação das fontes -> a grafia certa
     "western subrubs": "Western Suburbs", "marist palm north": "Marist Palmerston North", "northern heart": "Northern Hearts",
     "madhatters": "Mad Hatters", "petone wests": "Petone",   # 2005: "Wests won 3-0 but fielded an ineligible player"
     "island bay united marist": "Island Bay United",   # 2022: "Marist won 4-3 but fielded ineligible player"
+    # revisão de 24/12/2026 (NZLC-006, os "prováveis"): o mesmo clube; os dois nomes não coexistem como clubes diferentes e
+    # jogam com os mesmos vizinhos. Maycenvale e Maycenvale United (1998: um vence a 1ª fase, o outro joga a 2ª); South End
+    # United e Southend United (Invercargill, só com clubes de Southland); Selwyn (2010-2012) e Selwyn United (desde 2013);
+    # Fury (2008) e AFC Fury (2013), os dois contra o East Coast Bays. O Kawerau fica à parte do Kawerau Town: o de 2015 é o
+    # "Kawerau SC" / "Kawerau Sports Club" (RSSSF e Ultimate NZ Soccer), outro nome; o de 1964 é só da Wikipédia
+    "maycenvale": "Maycenvale United", "south end united": "Southend United", "selwyn": "Selwyn United", "fury": "AFC Fury",
+    "malthouse greenhithe city": "Greenhithe City",   # 2000, RSSSF "Drury wbd Malthouse Greenhithe City" (NZLC-003)
 }
 _ABREV = [(r"\bHSOB\b", "High School Old Boys"), (r"\bBHS\b", "Boys High School"), (r"\bCOB\b", "College Old Boys"),
           (r"\bOB\b", "Old Boys"), (r"\bHS\b", "High School"), (r"\bTech\.", "Technical"), (r"\bMt\.?\s", "Mount "),
