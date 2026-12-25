@@ -85,18 +85,27 @@ def _data(s: str, tp: str) -> str | None:
     return datetime.date(ano_escrito or int(tp), mes, dia).isoformat()
 
 
+MESES = "jan feb mar apr may jun jul aug sep oct nov dec".split()
 VARIOS_DIAS = re.compile(r"\[\s*(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s+(\d{1,2})((?:\s*[,-]\s*\d{1,2})+)\s*\]",
                          re.I)
+# "Round 27 [Sep 30, Oct 1]" (1997): os dois dias em meses diferentes (pendências de fonte de 25/12/2026, D-228)
+VARIOS_MESES = re.compile(r"\[\s*(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s+(\d{1,2})\s*[,-]\s*"
+                          r"(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s+(\d{1,2})\s*\]", re.I)
 
 
 def _varios_dias(s: str) -> str:
-    """Os dias de um cabeçalho de vários dias, em texto: "Round 1 [Mar 18,19]" -> "18 e 19/03"; "[Sep 4-6]" -> "4 a 6/09".
-    A RSSSF não diz em qual deles foi cada jogo (1ª revisão de 16/12/2026, UZB1-009, herdado de RC5-129 e AUS1-032): o
-    leitor guarda o 1º dia, e o importar.py deixa o jogo sem data, com "data entre ..." na observação (D-228, 25/12/2026)."""
+    """Os dias de um cabeçalho de vários dias, em texto: "Round 1 [Mar 18,19]" -> "18 e 19/03"; "[Sep 4-6]" -> "4 a 6/09";
+    "[Sep 30, Oct 1]" -> "30/09 e 01/10". A RSSSF não diz em qual deles foi cada jogo (1ª revisão de 16/12/2026, UZB1-009,
+    herdado de RC5-129 e AUS1-032): o leitor guarda o 1º dia, e o importar.py deixa o jogo sem data, com "data entre ..."
+    na observação (D-228, 25/12/2026)."""
+    m2 = VARIOS_MESES.search(s)
+    if m2:
+        m1, m2_ = (MESES.index(m2.group(k).lower()) + 1 for k in (1, 3))
+        return f"{int(m2.group(2)):02d}/{m1:02d} e {int(m2.group(4)):02d}/{m2_:02d}"
     m = VARIOS_DIAS.search(s)
     if not m:
         return ""
-    mes = "jan feb mar apr may jun jul aug sep oct nov dec".split().index(m.group(1).lower()) + 1
+    mes = MESES.index(m.group(1).lower()) + 1
     dias = [int(m.group(2))] + [int(x) for x in re.findall(r"\d+", m.group(3))]
     if "-" in m.group(3) and len(dias) == 2:
         return f"{dias[0]} a {dias[1]}/{mes:02d}"

@@ -184,7 +184,12 @@
 "temporada": "2007",
 "difs": [],
 "obs": [],
-"conf": {},
+"conf": {
+"transfermarkt": [
+238,
+0
+]
+},
 "fonte_jogos": "RSSSF",
 "formato": "pontos corridos, 16 clubes"
 },
@@ -193,8 +198,16 @@
 "difs": [
 "tabela RSSSF x Wikipédia, Dinamo Samarqand: 30 12-6-12 40-39 x 30 12-6-12 40-30"
 ],
-"obs": [],
-"conf": {},
+"obs": [
+"2 gol(s) com o nome do jogador na grafia da fonte principal da temporada (RSSSF), pelos jogos em que as duas fontes têm os gols",
+"autores dos gols de 1 jogos pelo transfermarkt (só onde o placar dele é o do pacote e os gols contam o placar passo a passo)"
+],
+"conf": {
+"transfermarkt": [
+240,
+0
+]
+},
 "fonte_jogos": "RSSSF",
 "formato": "pontos corridos, 16 clubes"
 },
@@ -206,11 +219,17 @@
 "Shurtan Guzar x Lokomotiv Tashkent: placar da RSSSF (o ogol dá 2-2)",
 "Neftchi Fergana x Navbahor Namangan: placar da RSSSF (o ogol dá 1-0)",
 "Shurtan Guzar x Mash'al Mubarek: placar da RSSSF (o ogol dá 1-1)",
-"1 data(s) da RSSSF no lugar das do ogol (a RSSSF e o transfermarkt dão a mesma)"
+"1 data(s) da RSSSF no lugar das do ogol (a RSSSF e o transfermarkt dão a mesma)",
+"113 gol(s) com o nome do jogador na grafia da fonte principal da temporada (RSSSF), pelos jogos em que as duas fontes têm os gols",
+"autores dos gols de 59 jogos pelo transfermarkt (só onde o placar dele é o do pacote e os gols contam o placar passo a passo)"
 ],
 "conf": {
 "RSSSF": [
 239,
+0
+],
+"transfermarkt": [
+240,
 0
 ]
 },
@@ -224,7 +243,8 @@
 "2010-08-26 Metallurg Bekabad 3-1 Pakhtakor (Wikipédia 1-1)"
 ],
 "obs": [
-"12 data(s) da RSSSF no lugar das do ogol (a RSSSF e o transfermarkt dão a mesma)"
+"12 data(s) da RSSSF no lugar das do ogol (a RSSSF e o transfermarkt dão a mesma)",
+"autores dos gols de 162 jogos pelo transfermarkt (só onde o placar dele é o do pacote e os gols contam o placar passo a passo)"
 ],
 "conf": {
 "RSSSF": [
@@ -234,6 +254,10 @@
 "Wikipédia": [
 180,
 2
+],
+"transfermarkt": [
+182,
+0
 ]
 },
 "fonte_jogos": "ogol",
@@ -242,18 +266,25 @@
 {
 "temporada": "2011",
 "difs": [
-"2011-05-15 Qizilqum 1-4 Bunyodkor (Wikipédia 1-3)"
+"2011-05-15 Qizilqum 1-4 Bunyodkor (Wikipédia 1-3)",
+"2011-05-28 Qizilqum 2-1 Dinamo Samarqand (transfermarkt 2-0)"
 ],
 "obs": [
 "Metallurg Bekabad x Bunyodkor (2011-03-20): corrigido: o ogol inverte o mando nos dois jogos do par (20/03 Metallurg 3-1 Bunyodkor e 22/10 Bunyodkor 1-2 Metallurg); o transfermarkt dá 20/03/2011 Bunyodkor 3-1 Metallurg e 23/10/2011 Metallurg 2-1 Bunyodkor, e as matrizes da Wikipédia en e ru têm Bunyodkor 3:1 e Metallurg 2:1",
 "Qizilqum x Bunyodkor (2011-05-15): corrigido: o ogol e a matriz da Wikipédia en dão 1-3; o transfermarkt (15/05/2011) e a matriz da Wikipédia ru dão 1-4, e com 1-4 a tabela da RSSSF (Bunyodkor 51-14, Qizilqum 23-40) fecha com os jogos",
 "Bunyodkor x Metallurg Bekabad (2011-10-22): corrigido: o ogol inverte o mando nos dois jogos do par (20/03 Metallurg 3-1 Bunyodkor e 22/10 Bunyodkor 1-2 Metallurg); o transfermarkt dá 20/03/2011 Bunyodkor 3-1 Metallurg e 23/10/2011 Metallurg 2-1 Bunyodkor, e as matrizes da Wikipédia en e ru têm Bunyodkor 3:1 e Metallurg 2:1; a data fica a do ogol (22/10: o transfermarkt dá 23/10, sem outra fonte)",
 "Neftchi Fergana x Dinamo Samarqand: placar da Wikipédia (o ogol dá 0-0)",
-"Andijon x Neftchi Fergana: placar da Wikipédia (o ogol dá 2-1)"
+"Andijon x Neftchi Fergana: placar da Wikipédia (o ogol dá 2-1)",
+"autores dos gols de 160 jogos pelo transfermarkt (só onde o placar dele é o do pacote e os gols contam o placar passo a passo)",
+"sem artilheiro: a soma dos gols com autor (445 de 452) dá Milos Trifunovic com 16; a lista de campeões da Wikipédia en dá 17 e a ru não tem a lista"
 ],
 "conf": {
 "Wikipédia": [
 181,
+1
+],
+"transfermarkt": [
+180,
 1
 ]
 },
@@ -270,12 +301,18 @@
 "tabela RSSSF x Wikipédia, Andijon: 26 5-3-18 29-53 x 26 4-4-18 28-52"
 ],
 "obs": [
-"Bukhara x Andijon (2012-11-17): corrigido: o ogol e as matrizes da Wikipédia en e ru dão 1-0; o transfermarkt (17/11/2012) e a lista de jogos da Wikipédia ru dão 2-0, e com 2-0 a tabela da RSSSF (Buxoro 25-31, Andijon 29-53) fecha com os jogos"
+"Bukhara x Andijon (2012-11-17): corrigido: o ogol e as matrizes da Wikipédia en e ru dão 1-0; o transfermarkt (17/11/2012) e a lista de jogos da Wikipédia ru dão 2-0, e com 2-0 a tabela da RSSSF (Buxoro 25-31, Andijon 29-53) fecha com os jogos",
+"autores dos gols de 168 jogos pelo transfermarkt (só onde o placar dele é o do pacote e os gols contam o placar passo a passo)",
+"sem artilheiro: a soma dos gols com autor (455 de 460) dá Anvar Berdiev com 18; a lista de campeões da Wikipédia en dá 19 e a ru não tem a lista"
 ],
 "conf": {
 "Wikipédia": [
 180,
 2
+],
+"transfermarkt": [
+181,
+0
 ]
 },
 "fonte_jogos": "ogol",
@@ -290,7 +327,8 @@
 ],
 "obs": [
 "Metallurg Bekabad x Qizilqum: placar da RSSSF (o ogol dá 2-0)",
-"Sogdiana Jizzakh x Dinamo Samarqand: placar da RSSSF (o ogol dá 4-2)"
+"Sogdiana Jizzakh x Dinamo Samarqand: placar da RSSSF (o ogol dá 4-2)",
+"autores dos gols de 173 jogos pelo transfermarkt (só onde o placar dele é o do pacote e os gols contam o placar passo a passo)"
 ],
 "conf": {
 "RSSSF": [
@@ -300,6 +338,10 @@
 "Wikipédia": [
 181,
 1
+],
+"transfermarkt": [
+182,
+0
 ]
 },
 "fonte_jogos": "ogol",
@@ -313,11 +355,16 @@
 "tabela RSSSF x Wikipédia, Bukhara: 26 6-7-13 23-43 x 26 6-7-13 22-42"
 ],
 "obs": [
-"nenhum rebaixado: a liga passou a 16 clubes em 2015 (RSSSF oez2014: \"no clubs relegated as league was extended to 16 clubs for 2015\")"
+"nenhum rebaixado: a liga passou a 16 clubes em 2015 (RSSSF oez2014: \"no clubs relegated as league was extended to 16 clubs for 2015\")",
+"autores dos gols de 165 jogos pelo transfermarkt (só onde o placar dele é o do pacote e os gols contam o placar passo a passo)"
 ],
 "conf": {
 "RSSSF": [
 182,
+0
+],
+"transfermarkt": [
+180,
 0
 ]
 },
@@ -326,14 +373,21 @@
 },
 {
 "temporada": "2015",
-"difs": [],
+"difs": [
+"2015-09-12 Kokand 1912 2-1 Mash'al Mubarek (transfermarkt 2-2)"
+],
 "obs": [
-"2 data(s) da RSSSF no lugar das do ogol (a RSSSF e o transfermarkt dão a mesma)"
+"2 data(s) da RSSSF no lugar das do ogol (a RSSSF e o transfermarkt dão a mesma)",
+"autores dos gols de 226 jogos pelo transfermarkt (só onde o placar dele é o do pacote e os gols contam o placar passo a passo)"
 ],
 "conf": {
 "RSSSF": [
 240,
 0
+],
+"transfermarkt": [
+239,
+1
 ]
 },
 "fonte_jogos": "ogol",
@@ -344,16 +398,35 @@
 "difs": [
 "tabela RSSSF x Wikipédia, Bunyodkor: 30 18-9-3 46-13 x 30 19-6-5 60-24",
 "tabela RSSSF x Wikipédia, Nasaf: 30 19-6-5 60-24 x 30 18-9-3 46-13",
-"tabela RSSSF x Wikipédia, OKMK: 30 8-2-20 40-57 x 30 8-2-20 40-54"
+"tabela RSSSF x Wikipédia, OKMK: 30 8-2-20 40-57 x 30 8-2-20 40-54",
+"2016-04-16 Navbahor Namangan 3-1 Shurtan Guzar (transfermarkt 0-0)",
+"2016-05-28 Qizilqum 1-1 Metallurg Bekabad (transfermarkt 0-0)",
+"2016-05-29 Bukhara 3-2 Navbahor Namangan (transfermarkt 0-0)",
+"2016-06-11 Navbahor Namangan 2-2 Nasaf (transfermarkt 0-0)",
+"2016-06-21 Neftchi Fergana 2-2 Nasaf (transfermarkt 0-0)",
+"2016-06-30 Shurtan Guzar 1-1 Bukhara (transfermarkt 0-0)",
+"2016-08-08 Bukhara 1-0 Obod (transfermarkt 0-0)",
+"2016-08-13 Shurtan Guzar 1-0 Metallurg Bekabad (transfermarkt 0-0)",
+"2016-08-13 Pakhtakor 1-1 Bukhara (transfermarkt 0-0)",
+"2016-08-19 Bukhara 3-1 Kokand 1912 (transfermarkt 0-1)",
+"2016-10-18 OKMK 0-2 Bunyodkor (transfermarkt 0-0)",
+"2016-10-22 Kokand 1912 2-1 Neftchi Fergana (transfermarkt 0-0)",
+"2016-10-22 Bukhara 2-1 Lokomotiv Tashkent (transfermarkt 0-0)",
+"2016-11-17 Mash'al Mubarek 2-0 Bukhara (transfermarkt 0-0)"
 ],
 "obs": [
 "1 data(s) da RSSSF no lugar das do ogol (a RSSSF e o transfermarkt dão a mesma)",
+"autores dos gols de 200 jogos pelo transfermarkt (só onde o placar dele é o do pacote e os gols contam o placar passo a passo)",
 "Shurtan Guzar: -3 ponto(s) na tabela (RSSSF; 3 pontos tirados, motivo não informado (RSSSF oez2016: \"Sho'rtan 3 points deducted\"; a Wikipédia ru também só diz \"снято 3 очка\"))"
 ],
 "conf": {
 "RSSSF": [
 240,
 0
+],
+"transfermarkt": [
+223,
+14
 ]
 },
 "fonte_jogos": "ogol",
@@ -365,14 +438,19 @@
 "obs": [
 "Metallurg Bekabad x Lokomotiv Tashkent (2017-06-30): corrigido: o ogol inverte o mando (Metallurg 1-3 Lokomotiv); a RSSSF (rodada 3) dá Lokomotiv 3-1 Metallurg, e com o mando do ogol o par Metallurg x Lokomotiv jogaria duas vezes em casa e o outro nenhuma",
 "Shurtan Guzar x Nasaf (2017-11-09): corrigido: o ogol inverte o mando (Sho'rtan 0-3 Nasaf); a RSSSF (rodada 28) dá Nasaf 3-0 Sho'rtan, e com o mando do ogol o par Sho'rtan x Nasaf jogaria duas vezes em casa e o outro nenhuma",
+"Lokomotiv Tashkent x Bunyodkor (2017-12-04): corrigido: o ogol põe na rodada 30 o Lokomotiv 1-0 Bunyodkor de 04/12/2017, que é a final da copa (Wikipédia en, \"2017 FC Bunyodkor season\": final em 04/12, 1-0); o jogo da liga é o Lokomotiv 3-2 Bunyodkor de 25/11/2017 (RSSSF, rodada 30 [Nov 25], e a mesma página da Wikipédia en: 25/11, 14:00, Lokomotiv Stadium, 2.063 pagantes); o transfermarkt dá 26/11",
 "7 jogo(s) sem placar no ogol entraram pela RSSSF",
 "Lokomotiv Tashkent x Qizilqum: placar da RSSSF (o ogol dá 5-0)",
 "Dinamo Samarqand x Mash'al Mubarek: placar da RSSSF (o ogol dá 0-1)",
-"Lokomotiv Tashkent x Bunyodkor: placar da RSSSF (o ogol dá 1-0)",
-"4 data(s) da RSSSF no lugar das do ogol (a RSSSF e o transfermarkt dão a mesma)"
+"4 data(s) da RSSSF no lugar das do ogol (a RSSSF e o transfermarkt dão a mesma)",
+"autores dos gols de 219 jogos pelo transfermarkt (só onde o placar dele é o do pacote e os gols contam o placar passo a passo)"
 ],
 "conf": {
 "RSSSF": [
+233,
+0
+],
+"transfermarkt": [
 233,
 0
 ]
@@ -386,10 +464,21 @@
 "obs": [
 "primeira fase em turno e returno (12 clubes, 22 rodadas) e segunda fase em dois grupos de 6 (título e rebaixamento), em turno e returno, com os jogos da primeira fase entre os 6 contando na tabela do grupo; a classificação é a das tabelas finais dos grupos (RSSSF)",
 "OKMK x Nasaf: placar da RSSSF (o ogol dá 2-1)",
-"24 data(s) da RSSSF no lugar das do ogol (a RSSSF e o transfermarkt dão a mesma)"
+"24 data(s) da RSSSF no lugar das do ogol (a RSSSF e o transfermarkt dão a mesma)",
+"15 gol(s) com o nome do jogador na grafia da fonte principal da temporada (transfermarkt), pelos jogos em que as duas fontes têm os gols",
+"site da liga (pfl.uz): 16 jogos com o mesmo placar (0 com outro); mesmo dia em 16 (em 0 o site dá outro dia; a hora do site fica fora: UZB1-020), estádio em 16, público em 5, 61 cartões e os autores de 13 jogos",
+"autores dos gols de 106 jogos pelo transfermarkt (só onde o placar dele é o do pacote e os gols contam o placar passo a passo)"
 ],
 "conf": {
 "RSSSF": [
+132,
+0
+],
+"site da liga": [
+16,
+0
+],
+"transfermarkt": [
 132,
 0
 ]
@@ -410,7 +499,8 @@
 "Pakhtakor x Andijon: placar da RSSSF (o ogol dá 5-0)",
 "Bunyodkor x Bukhara: placar da RSSSF (o ogol dá 2-1)",
 "Andijon x Qizilqum: placar da RSSSF (o ogol dá 0-0)",
-"8 data(s) da RSSSF no lugar das do ogol (a RSSSF e o transfermarkt dão a mesma)"
+"8 data(s) da RSSSF no lugar das do ogol (a RSSSF e o transfermarkt dão a mesma)",
+"site da liga (pfl.uz): 182 jogos com o mesmo placar (0 com outro); mesmo dia em 179 (em 3 o site dá outro dia; a hora do site fica fora: UZB1-020), estádio em 182, público em 182, 711 cartões e os autores de 166 jogos"
 ],
 "conf": {
 "RSSSF": [
@@ -420,6 +510,14 @@
 "Wikipédia": [
 181,
 1
+],
+"site da liga": [
+182,
+0
+],
+"transfermarkt": [
+182,
+0
 ]
 },
 "fonte_jogos": "ogol",
@@ -428,10 +526,21 @@
 {
 "temporada": "2020",
 "difs": [
-"2020-03-14 Mash'al Mubarek 1-1 Qizilqum (Wikipédia 1-2)"
+"2020-03-14 Mash'al Mubarek 1-1 Qizilqum (Wikipédia 1-2)",
+"2020-08-22 Metallurg Bekabad 1-2 Qizilqum (site da liga 1-1)",
+"2020-08-26 Mash'al Mubarek 1-0 Bukhara (site da liga 0-0)",
+"2020-08-29 Metallurg Bekabad 2-1 Mash'al Mubarek (site da liga 2-0)",
+"2020-09-11 Bukhara 2-2 Kokand 1912 (site da liga 2-1)",
+"2020-09-16 Kokand 1912 0-2 Metallurg Bekabad (site da liga 0-1)",
+"2020-09-20 Bukhara 1-3 Lokomotiv Tashkent (site da liga 2-2)",
+"2020-09-22 Bunyodkor 2-3 OKMK (site da liga 2-2)",
+"2020-10-02 Nasaf 4-1 Mash'al Mubarek (site da liga 4-0)"
 ],
 "obs": [
-"115 data(s) da RSSSF no lugar das do ogol (a RSSSF e o transfermarkt dão a mesma)"
+"115 data(s) da RSSSF no lugar das do ogol (a RSSSF e o transfermarkt dão a mesma)",
+"46 gol(s) com o nome do jogador na grafia da fonte principal da temporada (site da liga (pfl.uz)), pelos jogos em que as duas fontes têm os gols",
+"site da liga (pfl.uz): 143 jogos com o mesmo placar (8 com outro); mesmo dia em 142 (em 1 o site dá outro dia; a hora do site fica fora: UZB1-020), estádio em 143, público em 55, 575 cartões e os autores de 130 jogos",
+"autores dos gols de 36 jogos pelo transfermarkt (só onde o placar dele é o do pacote e os gols contam o placar passo a passo)"
 ],
 "conf": {
 "RSSSF": [
@@ -441,6 +550,14 @@
 "Wikipédia": [
 181,
 1
+],
+"site da liga": [
+143,
+8
+],
+"transfermarkt": [
+182,
+0
 ]
 },
 "fonte_jogos": "ogol",
@@ -449,13 +566,25 @@
 {
 "temporada": "2021",
 "difs": [],
-"obs": [],
+"obs": [
+"10 gol(s) com o nome do jogador na grafia da fonte principal da temporada (site da liga (pfl.uz)), pelos jogos em que as duas fontes têm os gols",
+"site da liga (pfl.uz): 175 jogos com o mesmo placar (0 com outro); mesmo dia em 174 (em 1 o site dá outro dia; a hora do site fica fora: UZB1-020), estádio em 173, público em 133, 837 cartões e os autores de 156 jogos",
+"autores dos gols de 7 jogos pelo transfermarkt (só onde o placar dele é o do pacote e os gols contam o placar passo a passo)"
+],
 "conf": {
 "RSSSF": [
 182,
 0
 ],
 "Wikipédia": [
+182,
+0
+],
+"site da liga": [
+175,
+0
+],
+"transfermarkt": [
 182,
 0
 ]
@@ -465,8 +594,12 @@
 },
 {
 "temporada": "2022",
-"difs": [],
-"obs": [],
+"difs": [
+"2022-06-18 Dinamo Samarqand 1-3 Surkhon Termez (transfermarkt 3-0)"
+],
+"obs": [
+"site da liga (pfl.uz): 181 jogos com o mesmo placar (0 com outro); mesmo dia em 178 (em 3 o site dá outro dia; a hora do site fica fora: UZB1-020), estádio em 177, público em 0, 795 cartões e os autores de 1 jogos"
+],
 "conf": {
 "RSSSF": [
 182,
@@ -475,6 +608,14 @@
 "Wikipédia": [
 182,
 0
+],
+"site da liga": [
+181,
+0
+],
+"transfermarkt": [
+181,
+1
 ]
 },
 "fonte_jogos": "ogol",
@@ -483,13 +624,24 @@
 {
 "temporada": "2023",
 "difs": [],
-"obs": [],
+"obs": [
+"1 gol(s) com o nome do jogador na grafia da fonte principal da temporada (RSSSF), pelos jogos em que as duas fontes têm os gols",
+"site da liga (pfl.uz): 182 jogos com o mesmo placar (0 com outro); mesmo dia em 182 (em 0 o site dá outro dia; a hora do site fica fora: UZB1-020), estádio em 180, público em 0, 773 cartões e os autores de 1 jogos"
+],
 "conf": {
 "RSSSF": [
 182,
 0
 ],
 "Wikipédia": [
+182,
+0
+],
+"site da liga": [
+182,
+0
+],
+"transfermarkt": [
 182,
 0
 ]
@@ -502,7 +654,9 @@
 "difs": [],
 "obs": [
 "1 jogo(s) sem placar no ogol entraram pela RSSSF",
-"1 data(s) da RSSSF no lugar das do ogol (a RSSSF e o transfermarkt dão a mesma)"
+"1 data(s) da RSSSF no lugar das do ogol (a RSSSF e o transfermarkt dão a mesma)",
+"53 gol(s) com o nome do jogador na grafia da fonte principal da temporada (RSSSF), pelos jogos em que as duas fontes têm os gols",
+"site da liga (pfl.uz): 182 jogos com o mesmo placar (0 com outro); mesmo dia em 182 (em 0 o site dá outro dia; a hora do site fica fora: UZB1-020), estádio em 182, público em 91, 714 cartões e os autores de 85 jogos"
 ],
 "conf": {
 "RSSSF": [
@@ -511,6 +665,14 @@
 ],
 "Wikipédia": [
 157,
+0
+],
+"site da liga": [
+182,
+0
+],
+"transfermarkt": [
+182,
 0
 ]
 },
@@ -523,7 +685,9 @@
 "2025-10-17 Mash'al Mubarek 0-3 Khorazm (Wikipédia 1-0)"
 ],
 "obs": [
-"7 data(s) da RSSSF no lugar das do ogol (a RSSSF e o transfermarkt dão a mesma)"
+"7 data(s) da RSSSF no lugar das do ogol (a RSSSF e o transfermarkt dão a mesma)",
+"2 gol(s) com o nome do jogador na grafia da fonte principal da temporada (RSSSF), pelos jogos em que as duas fontes têm os gols",
+"site da liga (pfl.uz): 240 jogos com o mesmo placar (0 com outro); mesmo dia em 240 (em 0 o site dá outro dia; a hora do site fica fora: UZB1-020), estádio em 240, público em 0, 804 cartões e os autores de 1 jogos"
 ],
 "conf": {
 "RSSSF": [
@@ -533,6 +697,14 @@
 "Wikipédia": [
 239,
 1
+],
+"site da liga": [
+240,
+0
+],
+"transfermarkt": [
+240,
+0
 ]
 },
 "fonte_jogos": "ogol",
@@ -547,7 +719,8 @@
 "2026-04-17 OKMK 3-2 Bukhara (Wikipédia 0-1)"
 ],
 "obs": [
-"1 jogo(s) sem placar no ogol entraram pela RSSSF"
+"1 jogo(s) sem placar no ogol entraram pela RSSSF",
+"site da liga (pfl.uz): 239 jogos com o mesmo placar (0 com outro); mesmo dia em 239 (em 0 o site dá outro dia; a hora do site fica fora: UZB1-020), estádio em 238, público em 0, 838 cartões e os autores de 0 jogos"
 ],
 "conf": {
 "RSSSF": [
@@ -557,6 +730,14 @@
 "Wikipédia": [
 236,
 4
+],
+"site da liga": [
+239,
+0
+],
+"transfermarkt": [
+240,
+0
 ]
 },
 "fonte_jogos": "ogol",

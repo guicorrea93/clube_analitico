@@ -13,7 +13,11 @@ ano ("1992").
 - wiki_tabela(tp), wiki_resultados(tp): a tabela e a matriz de resultados do artigo da temporada na Wikipédia (wiki.py);
 - tm_datas(tp): as datas do calendário do transfermarkt por par de clubes (data/coleta/uzb-1/transfermarkt/<ano - 1>.json,
   extraído por coleta/comum-asia/transfermarkt.py das páginas de data/cache/tm-uzb-1/, que vieram do cache da 1ª revisão;
-  2007 a 2026): o desempate entre a data do ogol e a da RSSSF (UZB1-006 e UZB1-007).
+  2007 a 2026): o desempate entre a data do ogol e a da RSSSF (UZB1-006 e UZB1-007);
+- tm_gols(tp): as rodadas do transfermarkt com os lances de gol (baixar_tm_gols.py, transfermarkt/gols_<ano - 1>.json;
+  pendências de fonte de 25/12/2026);
+- pfl(tp): os jogos do site da liga, pfl.uz (baixar_pfl.py, pfl/<ano>.json; 2016 e 2018 a 2026), com estádio, público,
+  hora de início em UTC e os lances (gols e cartões).
 """
 from __future__ import annotations
 
@@ -172,6 +176,28 @@ def wiki_tabela(tp: str) -> list[dict]:
 
 def wiki_resultados(tp: str) -> dict[tuple[str, str], tuple[int, int]]:
     return wiki.resultados(tp)
+
+
+def tm_gols(tp: str) -> list[dict]:
+    """Os jogos das rodadas do transfermarkt com os lances de gol (baixar_tm_gols.py; 2007 a 2026), com o nome do pacote
+    (clubes_uzb.NOMES_TM)."""
+    arq = DADOS / "transfermarkt" / f"gols_{int(tp[:4]) - 1}.json"
+    if not arq.exists():
+        return []
+    saida = []
+    for t in json.loads(arq.read_text(encoding="utf-8")):
+        m, v = (NOMES_TM.get(n) or NOMES_TM.get(n.strip()) for n in (t["m"], t["v"]))
+        if not m or not v:
+            raise SystemExit(f"clube do transfermarkt sem nome: {t['m']!r} x {t['v']!r} ({tp}; acrescente em clubes_uzb.NOMES_TM)")
+        saida.append(dict(t, mandante=m, visitante=v))
+    return saida
+
+
+def pfl(tp: str) -> list[dict]:
+    """Os jogos do site da liga (pfl.uz; baixar_pfl.py; 2016 e 2018 a 2026), com o nome do site (o pacote liga os dois
+    pelos votos: importar.fontes_novas)."""
+    arq = DADOS / "pfl" / f"{tp}.json"
+    return json.loads(arq.read_text(encoding="utf-8")) if arq.exists() else []
 
 
 def tm_datas(tp: str) -> dict[tuple[str, str], list[str]]:

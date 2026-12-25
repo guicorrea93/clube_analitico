@@ -19,7 +19,14 @@ muitas); ogol (competição "liga-usbequistao", jogos de 2008 em diante: `data/c
 resultados, e os artigos dos clubes, em `data/coleta/uzb-1/wikipedia/`); fontes novas da 1ª revisão (16/12/2026),
 usadas nas correções de 24/12: Wikipédia em russo (artigos das temporadas, com a matriz de resultados, a lista de jogos,
 a tabela e os artilheiros, em `data/coleta/uzb-1/wikipedia/ru/`) e o calendário do transfermarkt (2007 a 2026,
-`data/coleta/uzb-1/transfermarkt/`, extraído das páginas de `data/cache/tm-uzb-1/`).
+`data/coleta/uzb-1/transfermarkt/`, extraído das páginas de `data/cache/tm-uzb-1/`). Fontes novas das pendências de
+fonte de 25/12/2026: o site da liga (PFL, `pfl.uz`, API `api.pfl.uz/v1/web`: 2016 e 2018 a 2026, com estádio, público,
+hora de início, gols e cartões; `coleta/uzb-1/baixar_pfl.py`, resumo em `data/coleta/uzb-1/pfl/`, respostas em
+`data/cache/pfl-uzb-1/`); as rodadas do transfermarkt com os autores dos gols (2007 a 2026;
+`coleta/uzb-1/baixar_tm_gols.py`, `transfermarkt/gols_<ano - 1>.json`, páginas em `data/cache/tm-uzb-1/`); a lista de
+artilheiros da RSSSF (`rsssf/oeztops.html`) e as páginas de temporada do Bunyodkor e do Pakhtakor na Wikipédia en
+(`wikipedia/clubes/*_season.txt`: a data do Lokomotiv x Bunyodkor de 2017 e a conferência da hora do site,
+`coleta/uzb-1/conferir_hora.py`).
 
 **Clubes:** 42, todos do Uzbequistão. Nome atual (ou o último), na grafia da Wikipédia em inglês, sem "FC"/"FK".
 Identidade pela regra D-29 a, pelos artigos dos clubes e pelas listas da RSSSF (motivos no
@@ -38,13 +45,17 @@ discorda da RSSSF ou da matriz da Wikipédia, fica o placar que fecha a tabela d
 vale a que o transfermarkt confirma, e sem ele a da RSSSF quando a do ogol é a do dia seguinte ou põe um clube em dois
 jogos no dia; os autores e o público da RSSSF entram também nos jogos do ogol (mesmo placar). Em 1996, 1997, 1999, 2000
 e 2001 os jogos que a RSSSF não tem vêm da matriz de resultados da Wikipédia ru, sem data (D-136). Rodada com
-cabeçalho de vários dias na RSSSF (1997 e 1998): o jogo fica sem data, com "data entre ..." na observação (D-228,
-25/12/2026). Correções com
+cabeçalho de vários dias na RSSSF (1997 e 1998, inclusive o "[Sep 30, Oct 1]" da rodada 27 de 1997, achado em 25/12): o
+jogo fica sem data, com "data entre ..." na observação (D-228, 25/12/2026). Autores dos gols: os da RSSSF; nos jogos sem
+eles, os do site da liga (2016 e 2018 a 2026) e depois os do transfermarkt (2007 a 2026), só com o mesmo placar e quando
+os gols somam o placar lado a lado (no transfermarkt, passo a passo). Estádio, público e cartões: o site da liga, nos jogos
+de mesmo placar (o público da RSSSF fica onde já havia). Correções com
 prova em `coleta/uzb-1/explicacoes.py`. Classificação: a tabela final da RSSSF, com o campeão em cima; em 2018, a dos
 dois grupos da segunda fase. Pontos por vitória tirados da tabela (2 até 1994, 3 de 1995 em diante). Rebaixado:
 "Relegated" na tabela da RSSSF; "Relegation Playoff" só quando o clube não está na edição seguinte; readmitidos sem a
 marca, com a nota (D-18 d); licença negada, desistências e exclusões com a nota da RSSSF. Artilheiro: a lista da RSSSF
-conferida com a Wikipédia ru (D-75) em 1995, 2000, 2004, 2005 e 2024; nas outras, a soma dos gols com autor quando ao
+conferida com a Wikipédia ru (D-75) em 1995, 2000, 2004, 2005 e 2024, e em 2003 a lista de artilheiros da RSSSF
+(`oeztops`), a ru e a en (Idiatullin e Mirxoldirshoyev, 26; a página da temporada dá 25 e 21); nas outras, a soma dos gols com autor quando ao
 menos 95% dos gols têm autor.
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF (em 1992, 1994 e 1995 com os jogos dados sem gols, como
@@ -52,13 +63,16 @@ a RSSSF conta; em 2018, a da primeira fase); a tabela da RSSSF contra a da Wikip
 RSSSF e os que ficam contra a matriz da Wikipédia.
 
 **Edições sem jogos:** 0 (). **Jogos sem data:** os 90 da matriz da Wikipédia ru (1996 3, 1997 64, 1999 1,
-2000 10, 2001 12: os 11 que a RSSSF não tinha e o que ocupa o lugar da linha repetida da rodada 2), os 215 das
+2000 10, 2001 12: os 11 que a RSSSF não tinha e o que ocupa o lugar da linha repetida da rodada 2), os 224 das
 rodadas de vários dias da RSSSF (D-228) e alguns da RSSSF ("[?]" em 1995 e o jogo dado Nurafshon 0-3 Neftchi).
 
 **Hora:** nenhuma. A do ogol não é a hora local (a diferença para a Wikipédia ru muda por temporada; UZB1-020) e saiu
-por decisão do Guilherme de 24/12/2026; volta quando houver fonte com a hora local conferida.
+por decisão do Guilherme de 24/12/2026; volta quando houver fonte com a hora local conferida. O site da liga (pfl.uz) tem
+a hora de início (UTC, de 2018 em diante), mas a conferência com as páginas de temporada do Bunyodkor e do Pakhtakor na
+Wikipédia en (`coleta/uzb-1/conferir_hora.py`, 25/12/2026) dá só cerca de 85% de horas iguais, e o site tem horas de
+lançamento ("00:16") em 2020: fica fora até o Guilherme decidir.
 
-**Resumo:** 7902 jogos, 10030 gols com autor; sem cartões (nenhuma fonte acessível os tem).
+**Resumo:** 7902 jogos, 16264 gols com autor (RSSSF 10030, transfermarkt 4746, site da liga (pfl.uz) 1488); 6108 cartões (site da liga); estádio em 1531 jogos.
 
 | Temporada | Clubes | Jogos | Gols | c/ autor | Fonte dos jogos | Campeão | Vice |
 |---|---|---|---|---|---|---|---|
@@ -78,24 +92,24 @@ por decisão do Guilherme de 24/12/2026; volta quando houver fonte com a hora lo
 | 2005 | 14 | 182 | 543 | 519 | RSSSF | Pakhtakor | Mash'al Mubarek |
 | 2006 | 16 | 240 | 727 | 719 | RSSSF | Pakhtakor | Neftchi Fergana |
 | 2007 | 16 | 240 | 682 | 682 | RSSSF | Pakhtakor | Bunyodkor |
-| 2008 | 16 | 240 | 571 | 568 | RSSSF | Bunyodkor | Pakhtakor |
-| 2009 | 16 | 240 | 672 | 484 | ogol | Bunyodkor | Pakhtakor |
-| 2010 | 14 | 182 | 424 | 0 | ogol | Bunyodkor | Pakhtakor |
-| 2011 | 14 | 182 | 452 | 0 | ogol | Bunyodkor | Nasaf |
-| 2012 | 14 | 182 | 460 | 0 | ogol | Pakhtakor | Bunyodkor |
-| 2013 | 14 | 182 | 544 | 0 | ogol | Bunyodkor | Lokomotiv Tashkent |
-| 2014 | 14 | 182 | 493 | 0 | ogol | Pakhtakor | Lokomotiv Tashkent |
-| 2015 | 16 | 240 | 665 | 0 | ogol | Pakhtakor | Lokomotiv Tashkent |
-| 2016 | 16 | 240 | 644 | 0 | ogol | Lokomotiv Tashkent | Bunyodkor |
-| 2017 | 16 | 240 | 599 | 0 | ogol | Lokomotiv Tashkent | Nasaf |
-| 2018 | 12 | 192 | 449 | 0 | ogol | Lokomotiv Tashkent | Pakhtakor |
-| 2019 | 14 | 182 | 457 | 1 | ogol | Pakhtakor | Lokomotiv Tashkent |
-| 2020 | 14 | 182 | 450 | 0 | ogol | Pakhtakor | Nasaf |
-| 2021 | 14 | 182 | 419 | 0 | ogol | Pakhtakor | Sogdiana Jizzakh |
-| 2022 | 14 | 182 | 428 | 425 | ogol | Pakhtakor | Navbahor Namangan |
-| 2023 | 14 | 182 | 408 | 406 | ogol | Pakhtakor | Nasaf |
-| 2024 | 14 | 182 | 457 | 226 | ogol | Nasaf | OKMK |
-| 2025 | 16 | 240 | 605 | 601 | ogol | Neftchi Fergana | Pakhtakor |
+| 2008 | 16 | 240 | 571 | 571 | RSSSF | Bunyodkor | Pakhtakor |
+| 2009 | 16 | 240 | 672 | 672 | ogol | Bunyodkor | Pakhtakor |
+| 2010 | 14 | 182 | 424 | 424 | ogol | Bunyodkor | Pakhtakor |
+| 2011 | 14 | 182 | 452 | 445 | ogol | Bunyodkor | Nasaf |
+| 2012 | 14 | 182 | 460 | 455 | ogol | Pakhtakor | Bunyodkor |
+| 2013 | 14 | 182 | 544 | 544 | ogol | Bunyodkor | Lokomotiv Tashkent |
+| 2014 | 14 | 182 | 493 | 479 | ogol | Pakhtakor | Lokomotiv Tashkent |
+| 2015 | 16 | 240 | 665 | 660 | ogol | Pakhtakor | Lokomotiv Tashkent |
+| 2016 | 16 | 240 | 644 | 573 | ogol | Lokomotiv Tashkent | Bunyodkor |
+| 2017 | 16 | 240 | 599 | 599 | ogol | Lokomotiv Tashkent | Nasaf |
+| 2018 | 12 | 192 | 449 | 299 | ogol | Lokomotiv Tashkent | Pakhtakor |
+| 2019 | 14 | 182 | 457 | 457 | ogol | Pakhtakor | Lokomotiv Tashkent |
+| 2020 | 14 | 182 | 450 | 450 | ogol | Pakhtakor | Nasaf |
+| 2021 | 14 | 182 | 419 | 419 | ogol | Pakhtakor | Sogdiana Jizzakh |
+| 2022 | 14 | 182 | 428 | 428 | ogol | Pakhtakor | Navbahor Namangan |
+| 2023 | 14 | 182 | 408 | 408 | ogol | Pakhtakor | Nasaf |
+| 2024 | 14 | 182 | 457 | 457 | ogol | Nasaf | OKMK |
+| 2025 | 16 | 240 | 605 | 605 | ogol | Neftchi Fergana | Pakhtakor |
 | 2026 | 16 | 240 | 631 | 628 | ogol | Neftchi Fergana | Pakhtakor |
 
 ## Conferência e observações, edição a edição
@@ -195,6 +209,7 @@ por decisão do Guilherme de 24/12/2026; volta quando houver fonte com a hora lo
 
 - Formato: pontos corridos, 16 clubes.
 - Jogos: RSSSF.
+- Artilheiro: Marsel Idiatullin (Qizilqum), 26; Shuhrat Mirxoldirshoyev (Navbahor Namangan), 26.
 
 ### 2004
 
@@ -223,12 +238,16 @@ por decisão do Guilherme de 24/12/2026; volta quando houver fonte com a hora lo
 
 - Formato: pontos corridos, 16 clubes.
 - Jogos: RSSSF.
+- transfermarkt: 238 placares iguais, 0 diferentes.
 - Artilheiro: Ilhom Mo'minjonov (Bunyodkor), 21.
 
 ### 2008
 
 - Formato: pontos corridos, 16 clubes.
 - Jogos: RSSSF.
+- 2 gol(s) com o nome do jogador na grafia da fonte principal da temporada (RSSSF), pelos jogos em que as duas fontes têm os gols.
+- autores dos gols de 1 jogos pelo transfermarkt (só onde o placar dele é o do pacote e os gols contam o placar passo a passo).
+- transfermarkt: 240 placares iguais, 0 diferentes.
 - Diferenças: tabela RSSSF x Wikipédia, Dinamo Samarqand: 30 12-6-12 40-39 x 30 12-6-12 40-30.
 - Artilheiro: Server Jeparov (Bunyodkor), 19.
 
@@ -241,16 +260,23 @@ por decisão do Guilherme de 24/12/2026; volta quando houver fonte com a hora lo
 - Neftchi Fergana x Navbahor Namangan: placar da RSSSF (o ogol dá 1-0).
 - Shurtan Guzar x Mash'al Mubarek: placar da RSSSF (o ogol dá 1-1).
 - 1 data(s) da RSSSF no lugar das do ogol (a RSSSF e o transfermarkt dão a mesma).
+- 113 gol(s) com o nome do jogador na grafia da fonte principal da temporada (RSSSF), pelos jogos em que as duas fontes têm os gols.
+- autores dos gols de 59 jogos pelo transfermarkt (só onde o placar dele é o do pacote e os gols contam o placar passo a passo).
 - RSSSF: 239 placares iguais, 0 diferentes.
+- transfermarkt: 240 placares iguais, 0 diferentes.
+- Artilheiro: Rivaldo (Bunyodkor), 20.
 
 ### 2010
 
 - Formato: pontos corridos, 14 clubes.
 - Jogos: ogol.
 - 12 data(s) da RSSSF no lugar das do ogol (a RSSSF e o transfermarkt dão a mesma).
+- autores dos gols de 162 jogos pelo transfermarkt (só onde o placar dele é o do pacote e os gols contam o placar passo a passo).
 - RSSSF: 182 placares iguais, 0 diferentes.
 - Wikipédia: 180 placares iguais, 2 diferentes.
+- transfermarkt: 182 placares iguais, 0 diferentes.
 - Diferenças: 2010-08-26 Lokomotiv Tashkent 0-2 Mash'al Mubarek (Wikipédia 1-0); 2010-08-26 Metallurg Bekabad 3-1 Pakhtakor (Wikipédia 1-1).
+- Artilheiro: Nosir Otakuziev (OKMK), 13; Alisher Kholikov (Neftchi Fergana), 13.
 
 ### 2011
 
@@ -261,15 +287,21 @@ por decisão do Guilherme de 24/12/2026; volta quando houver fonte com a hora lo
 - Bunyodkor x Metallurg Bekabad (2011-10-22): corrigido: o ogol inverte o mando nos dois jogos do par (20/03 Metallurg 3-1 Bunyodkor e 22/10 Bunyodkor 1-2 Metallurg); o transfermarkt dá 20/03/2011 Bunyodkor 3-1 Metallurg e 23/10/2011 Metallurg 2-1 Bunyodkor, e as matrizes da Wikipédia en e ru têm Bunyodkor 3:1 e Metallurg 2:1; a data fica a do ogol (22/10: o transfermarkt dá 23/10, sem outra fonte).
 - Neftchi Fergana x Dinamo Samarqand: placar da Wikipédia (o ogol dá 0-0).
 - Andijon x Neftchi Fergana: placar da Wikipédia (o ogol dá 2-1).
+- autores dos gols de 160 jogos pelo transfermarkt (só onde o placar dele é o do pacote e os gols contam o placar passo a passo).
+- sem artilheiro: a soma dos gols com autor (445 de 452) dá Milos Trifunovic com 16; a lista de campeões da Wikipédia en dá 17 e a ru não tem a lista.
 - Wikipédia: 181 placares iguais, 1 diferentes.
-- Diferenças: 2011-05-15 Qizilqum 1-4 Bunyodkor (Wikipédia 1-3).
+- transfermarkt: 180 placares iguais, 1 diferentes.
+- Diferenças: 2011-05-15 Qizilqum 1-4 Bunyodkor (Wikipédia 1-3); 2011-05-28 Qizilqum 2-1 Dinamo Samarqand (transfermarkt 2-0).
 
 ### 2012
 
 - Formato: pontos corridos, 14 clubes.
 - Jogos: ogol.
 - Bukhara x Andijon (2012-11-17): corrigido: o ogol e as matrizes da Wikipédia en e ru dão 1-0; o transfermarkt (17/11/2012) e a lista de jogos da Wikipédia ru dão 2-0, e com 2-0 a tabela da RSSSF (Buxoro 25-31, Andijon 29-53) fecha com os jogos.
+- autores dos gols de 168 jogos pelo transfermarkt (só onde o placar dele é o do pacote e os gols contam o placar passo a passo).
+- sem artilheiro: a soma dos gols com autor (455 de 460) dá Anvar Berdiev com 18; a lista de campeões da Wikipédia en dá 19 e a ru não tem a lista.
 - Wikipédia: 180 placares iguais, 2 diferentes.
+- transfermarkt: 181 placares iguais, 0 diferentes.
 - Diferenças: 2012-11-17 Bukhara 2-0 Andijon (Wikipédia 1-0); 2012-11-21 Andijon 4-3 Metallurg Bekabad (Wikipédia 3-3); tabela RSSSF x Wikipédia, Bukhara: 26 10-5-11 25-31 x 26 10-5-11 24-31; tabela RSSSF x Wikipédia, Metallurg Bekabad: 26 8-4-14 32-47 x 26 8-5-13 32-46; tabela RSSSF x Wikipédia, Andijon: 26 5-3-18 29-53 x 26 4-4-18 28-52.
 
 ### 2013
@@ -278,33 +310,45 @@ por decisão do Guilherme de 24/12/2026; volta quando houver fonte com a hora lo
 - Jogos: ogol.
 - Metallurg Bekabad x Qizilqum: placar da RSSSF (o ogol dá 2-0).
 - Sogdiana Jizzakh x Dinamo Samarqand: placar da RSSSF (o ogol dá 4-2).
+- autores dos gols de 173 jogos pelo transfermarkt (só onde o placar dele é o do pacote e os gols contam o placar passo a passo).
 - RSSSF: 182 placares iguais, 0 diferentes.
 - Wikipédia: 181 placares iguais, 1 diferentes.
+- transfermarkt: 182 placares iguais, 0 diferentes.
 - Diferenças: 2013-08-04 Metallurg Bekabad 2-1 Navbahor Namangan (Wikipédia 2-0); tabela RSSSF x Wikipédia, Metallurg Bekabad: 26 10-3-13 36-45 x 26 10-3-13 36-44; tabela RSSSF x Wikipédia, Navbahor Namangan: 26 7-6-13 30-48 x 26 7-6-13 29-48.
+- Artilheiro: Oleksandr Pyshchur (Bunyodkor), 19.
 
 ### 2014
 
 - Formato: pontos corridos, 14 clubes.
 - Jogos: ogol.
 - nenhum rebaixado: a liga passou a 16 clubes em 2015 (RSSSF oez2014: "no clubs relegated as league was extended to 16 clubs for 2015").
+- autores dos gols de 165 jogos pelo transfermarkt (só onde o placar dele é o do pacote e os gols contam o placar passo a passo).
 - RSSSF: 182 placares iguais, 0 diferentes.
+- transfermarkt: 180 placares iguais, 0 diferentes.
 - Diferenças: tabela RSSSF x Wikipédia, Lokomotiv Tashkent: 26 20-4-2 58-22 x 26 20-4-2 58-21; tabela RSSSF x Wikipédia, Navbahor Namangan: 26 9-3-14 38-41 x 26 9-3-14 38-40; tabela RSSSF x Wikipédia, Bukhara: 26 6-7-13 23-43 x 26 6-7-13 22-42.
+- Artilheiro: Artur Gevorkyan (Nasaf), 18.
 
 ### 2015
 
 - Formato: pontos corridos, 16 clubes.
 - Jogos: ogol.
 - 2 data(s) da RSSSF no lugar das do ogol (a RSSSF e o transfermarkt dão a mesma).
+- autores dos gols de 226 jogos pelo transfermarkt (só onde o placar dele é o do pacote e os gols contam o placar passo a passo).
 - RSSSF: 240 placares iguais, 0 diferentes.
+- transfermarkt: 239 placares iguais, 1 diferentes.
+- Diferenças: 2015-09-12 Kokand 1912 2-1 Mash'al Mubarek (transfermarkt 2-2).
+- Artilheiro: Igor Sergeev (Pakhtakor), 24.
 
 ### 2016
 
 - Formato: pontos corridos, 16 clubes.
 - Jogos: ogol.
 - 1 data(s) da RSSSF no lugar das do ogol (a RSSSF e o transfermarkt dão a mesma).
+- autores dos gols de 200 jogos pelo transfermarkt (só onde o placar dele é o do pacote e os gols contam o placar passo a passo).
 - Shurtan Guzar: -3 ponto(s) na tabela (RSSSF; 3 pontos tirados, motivo não informado (RSSSF oez2016: "Sho'rtan 3 points deducted"; a Wikipédia ru também só diz "снято 3 очка")).
 - RSSSF: 240 placares iguais, 0 diferentes.
-- Diferenças: tabela RSSSF x Wikipédia, Bunyodkor: 30 18-9-3 46-13 x 30 19-6-5 60-24; tabela RSSSF x Wikipédia, Nasaf: 30 19-6-5 60-24 x 30 18-9-3 46-13; tabela RSSSF x Wikipédia, OKMK: 30 8-2-20 40-57 x 30 8-2-20 40-54.
+- transfermarkt: 223 placares iguais, 14 diferentes.
+- Diferenças: tabela RSSSF x Wikipédia, Bunyodkor: 30 18-9-3 46-13 x 30 19-6-5 60-24; tabela RSSSF x Wikipédia, Nasaf: 30 19-6-5 60-24 x 30 18-9-3 46-13; tabela RSSSF x Wikipédia, OKMK: 30 8-2-20 40-57 x 30 8-2-20 40-54; 2016-04-16 Navbahor Namangan 3-1 Shurtan Guzar (transfermarkt 0-0); 2016-05-28 Qizilqum 1-1 Metallurg Bekabad (transfermarkt 0-0); 2016-05-29 Bukhara 3-2 Navbahor Namangan (transfermarkt 0-0); 2016-06-11 Navbahor Namangan 2-2 Nasaf (transfermarkt 0-0); 2016-06-21 Neftchi Fergana 2-2 Nasaf (transfermarkt 0-0); 2016-06-30 Shurtan Guzar 1-1 Bukhara (transfermarkt 0-0); 2016-08-08 Bukhara 1-0 Obod (transfermarkt 0-0); 2016-08-13 Shurtan Guzar 1-0 Metallurg Bekabad (transfermarkt 0-0); 2016-08-13 Pakhtakor 1-1 Bukhara (transfermarkt 0-0); 2016-08-19 Bukhara 3-1 Kokand 1912 (transfermarkt 0-1); 2016-10-18 OKMK 0-2 Bunyodkor (transfermarkt 0-0); 2016-10-22 Kokand 1912 2-1 Neftchi Fergana (transfermarkt 0-0); 2016-10-22 Bukhara 2-1 Lokomotiv Tashkent (transfermarkt 0-0); 2016-11-17 Mash'al Mubarek 2-0 Bukhara (transfermarkt 0-0).
 
 ### 2017
 
@@ -312,12 +356,15 @@ por decisão do Guilherme de 24/12/2026; volta quando houver fonte com a hora lo
 - Jogos: ogol.
 - Metallurg Bekabad x Lokomotiv Tashkent (2017-06-30): corrigido: o ogol inverte o mando (Metallurg 1-3 Lokomotiv); a RSSSF (rodada 3) dá Lokomotiv 3-1 Metallurg, e com o mando do ogol o par Metallurg x Lokomotiv jogaria duas vezes em casa e o outro nenhuma.
 - Shurtan Guzar x Nasaf (2017-11-09): corrigido: o ogol inverte o mando (Sho'rtan 0-3 Nasaf); a RSSSF (rodada 28) dá Nasaf 3-0 Sho'rtan, e com o mando do ogol o par Sho'rtan x Nasaf jogaria duas vezes em casa e o outro nenhuma.
+- Lokomotiv Tashkent x Bunyodkor (2017-12-04): corrigido: o ogol põe na rodada 30 o Lokomotiv 1-0 Bunyodkor de 04/12/2017, que é a final da copa (Wikipédia en, "2017 FC Bunyodkor season": final em 04/12, 1-0); o jogo da liga é o Lokomotiv 3-2 Bunyodkor de 25/11/2017 (RSSSF, rodada 30 [Nov 25], e a mesma página da Wikipédia en: 25/11, 14:00, Lokomotiv Stadium, 2.063 pagantes); o transfermarkt dá 26/11.
 - 7 jogo(s) sem placar no ogol entraram pela RSSSF.
 - Lokomotiv Tashkent x Qizilqum: placar da RSSSF (o ogol dá 5-0).
 - Dinamo Samarqand x Mash'al Mubarek: placar da RSSSF (o ogol dá 0-1).
-- Lokomotiv Tashkent x Bunyodkor: placar da RSSSF (o ogol dá 1-0).
 - 4 data(s) da RSSSF no lugar das do ogol (a RSSSF e o transfermarkt dão a mesma).
+- autores dos gols de 219 jogos pelo transfermarkt (só onde o placar dele é o do pacote e os gols contam o placar passo a passo).
 - RSSSF: 233 placares iguais, 0 diferentes.
+- transfermarkt: 233 placares iguais, 0 diferentes.
+- Artilheiro: Marat Bikmaev (Lokomotiv Tashkent), 26.
 
 ### 2018
 
@@ -326,7 +373,12 @@ por decisão do Guilherme de 24/12/2026; volta quando houver fonte com a hora lo
 - primeira fase em turno e returno (12 clubes, 22 rodadas) e segunda fase em dois grupos de 6 (título e rebaixamento), em turno e returno, com os jogos da primeira fase entre os 6 contando na tabela do grupo; a classificação é a das tabelas finais dos grupos (RSSSF).
 - OKMK x Nasaf: placar da RSSSF (o ogol dá 2-1).
 - 24 data(s) da RSSSF no lugar das do ogol (a RSSSF e o transfermarkt dão a mesma).
+- 15 gol(s) com o nome do jogador na grafia da fonte principal da temporada (transfermarkt), pelos jogos em que as duas fontes têm os gols.
+- site da liga (pfl.uz): 16 jogos com o mesmo placar (0 com outro); mesmo dia em 16 (em 0 o site dá outro dia; a hora do site fica fora: UZB1-020), estádio em 16, público em 5, 61 cartões e os autores de 13 jogos.
+- autores dos gols de 106 jogos pelo transfermarkt (só onde o placar dele é o do pacote e os gols contam o placar passo a passo).
 - RSSSF: 132 placares iguais, 0 diferentes.
+- site da liga: 16 placares iguais, 0 diferentes.
+- transfermarkt: 132 placares iguais, 0 diferentes.
 
 ### 2019
 
@@ -340,40 +392,64 @@ por decisão do Guilherme de 24/12/2026; volta quando houver fonte com a hora lo
 - Bunyodkor x Bukhara: placar da RSSSF (o ogol dá 2-1).
 - Andijon x Qizilqum: placar da RSSSF (o ogol dá 0-0).
 - 8 data(s) da RSSSF no lugar das do ogol (a RSSSF e o transfermarkt dão a mesma).
+- site da liga (pfl.uz): 182 jogos com o mesmo placar (0 com outro); mesmo dia em 179 (em 3 o site dá outro dia; a hora do site fica fora: UZB1-020), estádio em 182, público em 182, 711 cartões e os autores de 166 jogos.
 - RSSSF: 182 placares iguais, 0 diferentes.
 - Wikipédia: 181 placares iguais, 1 diferentes.
+- site da liga: 182 placares iguais, 0 diferentes.
+- transfermarkt: 182 placares iguais, 0 diferentes.
 - Diferenças: 2019-05-10 Sogdiana Jizzakh 2-1 Andijon (Wikipédia 2-2).
+- Artilheiro: Dragan Cheran (Pakhtakor), 23.
 
 ### 2020
 
 - Formato: pontos corridos, 14 clubes.
 - Jogos: ogol.
 - 115 data(s) da RSSSF no lugar das do ogol (a RSSSF e o transfermarkt dão a mesma).
+- 46 gol(s) com o nome do jogador na grafia da fonte principal da temporada (site da liga (pfl.uz)), pelos jogos em que as duas fontes têm os gols.
+- site da liga (pfl.uz): 143 jogos com o mesmo placar (8 com outro); mesmo dia em 142 (em 1 o site dá outro dia; a hora do site fica fora: UZB1-020), estádio em 143, público em 55, 575 cartões e os autores de 130 jogos.
+- autores dos gols de 36 jogos pelo transfermarkt (só onde o placar dele é o do pacote e os gols contam o placar passo a passo).
 - RSSSF: 182 placares iguais, 0 diferentes.
 - Wikipédia: 181 placares iguais, 1 diferentes.
-- Diferenças: 2020-03-14 Mash'al Mubarek 1-1 Qizilqum (Wikipédia 1-2).
+- site da liga: 143 placares iguais, 8 diferentes.
+- transfermarkt: 182 placares iguais, 0 diferentes.
+- Diferenças: 2020-03-14 Mash'al Mubarek 1-1 Qizilqum (Wikipédia 1-2); 2020-08-22 Metallurg Bekabad 1-2 Qizilqum (site da liga 1-1); 2020-08-26 Mash'al Mubarek 1-0 Bukhara (site da liga 0-0); 2020-08-29 Metallurg Bekabad 2-1 Mash'al Mubarek (site da liga 2-0); 2020-09-11 Bukhara 2-2 Kokand 1912 (site da liga 2-1); 2020-09-16 Kokand 1912 0-2 Metallurg Bekabad (site da liga 0-1); 2020-09-20 Bukhara 1-3 Lokomotiv Tashkent (site da liga 2-2); 2020-09-22 Bunyodkor 2-3 OKMK (site da liga 2-2); 2020-10-02 Nasaf 4-1 Mash'al Mubarek (site da liga 4-0).
+- Artilheiro: Dragan Cheran (Pakhtakor), 21.
 
 ### 2021
 
 - Formato: pontos corridos, 14 clubes.
 - Jogos: ogol.
+- 10 gol(s) com o nome do jogador na grafia da fonte principal da temporada (site da liga (pfl.uz)), pelos jogos em que as duas fontes têm os gols.
+- site da liga (pfl.uz): 175 jogos com o mesmo placar (0 com outro); mesmo dia em 174 (em 1 o site dá outro dia; a hora do site fica fora: UZB1-020), estádio em 173, público em 133, 837 cartões e os autores de 156 jogos.
+- autores dos gols de 7 jogos pelo transfermarkt (só onde o placar dele é o do pacote e os gols contam o placar passo a passo).
 - RSSSF: 182 placares iguais, 0 diferentes.
 - Wikipédia: 182 placares iguais, 0 diferentes.
+- site da liga: 175 placares iguais, 0 diferentes.
+- transfermarkt: 182 placares iguais, 0 diferentes.
+- Artilheiro: Dragan Cheran (Pakhtakor), 16.
 
 ### 2022
 
 - Formato: pontos corridos, 14 clubes.
 - Jogos: ogol.
+- site da liga (pfl.uz): 181 jogos com o mesmo placar (0 com outro); mesmo dia em 178 (em 3 o site dá outro dia; a hora do site fica fora: UZB1-020), estádio em 177, público em 0, 795 cartões e os autores de 1 jogos.
 - RSSSF: 182 placares iguais, 0 diferentes.
 - Wikipédia: 182 placares iguais, 0 diferentes.
+- site da liga: 181 placares iguais, 0 diferentes.
+- transfermarkt: 181 placares iguais, 1 diferentes.
+- Diferenças: 2022-06-18 Dinamo Samarqand 1-3 Surkhon Termez (transfermarkt 3-0).
 - Artilheiro: Dragan Ćeran (Pakhtakor), 20.
 
 ### 2023
 
 - Formato: pontos corridos, 14 clubes.
 - Jogos: ogol.
+- 1 gol(s) com o nome do jogador na grafia da fonte principal da temporada (RSSSF), pelos jogos em que as duas fontes têm os gols.
+- site da liga (pfl.uz): 182 jogos com o mesmo placar (0 com outro); mesmo dia em 182 (em 0 o site dá outro dia; a hora do site fica fora: UZB1-020), estádio em 180, público em 0, 773 cartões e os autores de 1 jogos.
 - RSSSF: 182 placares iguais, 0 diferentes.
 - Wikipédia: 182 placares iguais, 0 diferentes.
+- site da liga: 182 placares iguais, 0 diferentes.
+- transfermarkt: 182 placares iguais, 0 diferentes.
 - Artilheiro: Dragan Ćeran (Pakhtakor), 13.
 
 ### 2024
@@ -382,8 +458,12 @@ por decisão do Guilherme de 24/12/2026; volta quando houver fonte com a hora lo
 - Jogos: ogol.
 - 1 jogo(s) sem placar no ogol entraram pela RSSSF.
 - 1 data(s) da RSSSF no lugar das do ogol (a RSSSF e o transfermarkt dão a mesma).
+- 53 gol(s) com o nome do jogador na grafia da fonte principal da temporada (RSSSF), pelos jogos em que as duas fontes têm os gols.
+- site da liga (pfl.uz): 182 jogos com o mesmo placar (0 com outro); mesmo dia em 182 (em 0 o site dá outro dia; a hora do site fica fora: UZB1-020), estádio em 182, público em 91, 714 cartões e os autores de 85 jogos.
 - RSSSF: 181 placares iguais, 0 diferentes.
 - Wikipédia: 157 placares iguais, 0 diferentes.
+- site da liga: 182 placares iguais, 0 diferentes.
+- transfermarkt: 182 placares iguais, 0 diferentes.
 - Artilheiro: Dragan Ćeran (Pakhtakor), 13.
 
 ### 2025
@@ -391,8 +471,12 @@ por decisão do Guilherme de 24/12/2026; volta quando houver fonte com a hora lo
 - Formato: pontos corridos, 16 clubes.
 - Jogos: ogol.
 - 7 data(s) da RSSSF no lugar das do ogol (a RSSSF e o transfermarkt dão a mesma).
+- 2 gol(s) com o nome do jogador na grafia da fonte principal da temporada (RSSSF), pelos jogos em que as duas fontes têm os gols.
+- site da liga (pfl.uz): 240 jogos com o mesmo placar (0 com outro); mesmo dia em 240 (em 0 o site dá outro dia; a hora do site fica fora: UZB1-020), estádio em 240, público em 0, 804 cartões e os autores de 1 jogos.
 - RSSSF: 240 placares iguais, 0 diferentes.
 - Wikipédia: 239 placares iguais, 1 diferentes.
+- site da liga: 240 placares iguais, 0 diferentes.
+- transfermarkt: 240 placares iguais, 0 diferentes.
 - Diferenças: 2025-10-17 Mash'al Mubarek 0-3 Khorazm (Wikipédia 1-0).
 - Artilheiro: Igor Sergeyev (Pakhtakor), 20.
 
@@ -401,7 +485,10 @@ por decisão do Guilherme de 24/12/2026; volta quando houver fonte com a hora lo
 - Formato: pontos corridos, 16 clubes.
 - Jogos: ogol.
 - 1 jogo(s) sem placar no ogol entraram pela RSSSF.
+- site da liga (pfl.uz): 239 jogos com o mesmo placar (0 com outro); mesmo dia em 239 (em 0 o site dá outro dia; a hora do site fica fora: UZB1-020), estádio em 238, público em 0, 838 cartões e os autores de 0 jogos.
 - RSSSF: 239 placares iguais, 0 diferentes.
 - Wikipédia: 236 placares iguais, 4 diferentes.
+- site da liga: 239 placares iguais, 0 diferentes.
+- transfermarkt: 240 placares iguais, 0 diferentes.
 - Diferenças: 2026-02-27 Pakhtakor 2-0 Qizilqum (Wikipédia 2-1); 2026-03-01 OKMK 0-1 Bunyodkor (Wikipédia 3-2); 2026-03-10 Pakhtakor 0-2 Navbahor Namangan (Wikipédia 1-2); 2026-04-17 OKMK 3-2 Bukhara (Wikipédia 0-1).
 - Artilheiro: Ljupčo Doriev (Sogdiana Jizzakh), 16; Temurxo'ja Abduxoliqov (Lokomotiv Tashkent), 16.

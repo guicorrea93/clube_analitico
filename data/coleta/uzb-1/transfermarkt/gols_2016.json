@@ -1,0 +1,10144 @@
+[
+{
+"rodada": 1,
+"data": "2017-03-03",
+"m": "Pakhtakor Tashkent",
+"v": "FC Qizilqum ",
+"gm": 3,
+"gv": 1,
+"tm_id": "2827623",
+"lances": [
+{
+"lado": "away",
+"jogador": "Azamat Allaniyozov",
+"tm_jogador": "212473",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Stanislav Andreev",
+"tm_jogador": "107308",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Jamshid Iskanderov",
+"tm_jogador": "260857",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Jamshid Iskanderov",
+"tm_jogador": "260857",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2017-03-03",
+"m": "Mash'al Mubarek",
+"v": "Lokomotiv Tashkent",
+"gm": 0,
+"gv": 1,
+"tm_id": "2827624",
+"lances": [
+{
+"lado": "away",
+"jogador": "Marat Bikmaev",
+"tm_jogador": "24983",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2017-03-03",
+"m": "Metallurg Bekabad",
+"v": "Dinamo Samarqand",
+"gm": 0,
+"gv": 2,
+"tm_id": "2827627",
+"lances": [
+{
+"lado": "away",
+"jogador": "Davron Karimkulov",
+"tm_jogador": "493732",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Akmal Bozorov",
+"tm_jogador": "494118",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2017-03-04",
+"m": "FK Buxoro",
+"v": "FC Olmaliq",
+"gm": 1,
+"gv": 0,
+"tm_id": "2827625",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ivan Nagaev",
+"tm_jogador": "127755",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2017-03-04",
+"m": "Shurtan Guzar",
+"v": "Neftchi Fergana",
+"gm": 1,
+"gv": 0,
+"tm_id": "2827626",
+"lances": [
+{
+"lado": "home",
+"jogador": "Eldor Boymatov",
+"tm_jogador": "212461",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Eldor Boymatov",
+"tm_jogador": "212461",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 1,
+"data": "2017-03-04",
+"m": "FC Kokand 1912",
+"v": "Nasaf Qarshi",
+"gm": 1,
+"gv": 2,
+"tm_id": "2827628",
+"lances": [
+{
+"lado": "away",
+"jogador": "Bakhrom Abdurakhimov",
+"tm_jogador": "360225",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Dragan Ceran",
+"tm_jogador": "35976",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Bakhodir Akramov",
+"tm_jogador": "493714",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2017-03-04",
+"m": "Bunyodkor Tashkent",
+"v": "Sogdiana Jizzakh",
+"gm": 1,
+"gv": 0,
+"tm_id": "2827629",
+"lances": [
+{
+"lado": "home",
+"jogador": "Dostonbek Khamdamov",
+"tm_jogador": "294502",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2017-03-04",
+"m": "Navbahor Namangan",
+"v": "FK Obod Tashkent",
+"gm": 2,
+"gv": 1,
+"tm_id": "2827630",
+"lances": [
+{
+"lado": "home",
+"jogador": "Mirzokhid Gofurov",
+"tm_jogador": "358097",
+"minuto": 15,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Giyoszhon Komilov",
+"tm_jogador": "493590",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Navruzbek Khaipov",
+"tm_jogador": "212485",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "2017-03-08",
+"m": "Neftchi Fergana",
+"v": "Pakhtakor Tashkent",
+"gm": 0,
+"gv": 0,
+"tm_id": "2827636",
+"lances": []
+},
+{
+"rodada": 2,
+"data": "2017-03-08",
+"m": "Dinamo Samarqand",
+"v": "Shurtan Guzar",
+"gm": 3,
+"gv": 0,
+"tm_id": "2827637",
+"lances": [
+{
+"lado": "home",
+"jogador": "Sardor Sulaymonov",
+"tm_jogador": "494132",
+"minuto": 14,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Akmal Bozorov",
+"tm_jogador": "494118",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Abdumalik Abdullaev",
+"tm_jogador": "494119",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "2017-03-08",
+"m": "Lokomotiv Tashkent",
+"v": "Sogdiana Jizzakh",
+"gm": 3,
+"gv": 0,
+"tm_id": "2827638",
+"lances": [
+{
+"lado": "home",
+"jogador": "Marat Bikmaev",
+"tm_jogador": "24983",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Timur Kapadze",
+"tm_jogador": "63613",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Jaloliddin Masharipov",
+"tm_jogador": "274536",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "2017-03-09",
+"m": "Nasaf Qarshi",
+"v": "FK Buxoro",
+"gm": 2,
+"gv": 1,
+"tm_id": "2827633",
+"lances": [
+{
+"lado": "home",
+"jogador": "Dragan Ceran",
+"tm_jogador": "35976",
+"minuto": 17,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Kirill Pasichnik",
+"tm_jogador": "256967",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Ivor Weitzer",
+"tm_jogador": "50695",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "2017-03-09",
+"m": "FC Olmaliq",
+"v": "Bunyodkor Tashkent",
+"gm": 0,
+"gv": 0,
+"tm_id": "2827632",
+"lances": []
+},
+{
+"rodada": 2,
+"data": "2017-03-10",
+"m": "FK Obod Tashkent",
+"v": "FC Kokand 1912",
+"gm": 1,
+"gv": 1,
+"tm_id": "2827634",
+"lances": [
+{
+"lado": "away",
+"jogador": "Filip Rajevac",
+"tm_jogador": "261960",
+"minuto": 14,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Navruzbek Khaipov",
+"tm_jogador": "212485",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "2017-03-10",
+"m": "Mash'al Mubarek",
+"v": "Metallurg Bekabad",
+"gm": 1,
+"gv": 0,
+"tm_id": "2827639",
+"lances": [
+{
+"lado": "home",
+"jogador": "Zokhir Kuzyboev",
+"tm_jogador": "372598",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Davron Karimkulov",
+"tm_jogador": "493732",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+}
+]
+},
+{
+"rodada": 2,
+"data": "2017-03-10",
+"m": "FC Qizilqum ",
+"v": "Navbahor Namangan",
+"gm": 2,
+"gv": 1,
+"tm_id": "2827635",
+"lances": [
+{
+"lado": "home",
+"jogador": "Azamat Allaniyozov",
+"tm_jogador": "212473",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Mansurjon Saidov",
+"tm_jogador": "212498",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Ilkhom Yunusov",
+"tm_jogador": "212508",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2017-03-12",
+"m": "Pakhtakor Tashkent",
+"v": "Dinamo Samarqand",
+"gm": 0,
+"gv": 1,
+"tm_id": "2838764",
+"lances": [
+{
+"lado": "away",
+"jogador": "Radu Rogac",
+"tm_jogador": "263452",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2017-03-16",
+"m": "Navbahor Namangan",
+"v": "Neftchi Fergana",
+"gm": 1,
+"gv": 1,
+"tm_id": "2838768",
+"lances": [
+{
+"lado": "away",
+"jogador": "Dmitriy Komarovskiy",
+"tm_jogador": "42467",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Nemanja Jovanovic",
+"tm_jogador": "47878",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2017-03-18",
+"m": "Shurtan Guzar",
+"v": "Mash'al Mubarek",
+"gm": 0,
+"gv": 2,
+"tm_id": "2838766",
+"lances": [
+{
+"lado": "away",
+"jogador": "Sardor Rakhmanov",
+"tm_jogador": "189635",
+"minuto": 5,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Zafar Turaev",
+"tm_jogador": "492570",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Zokhir Kuzyboev",
+"tm_jogador": "372598",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 3,
+"data": "2017-03-18",
+"m": "FC Kokand 1912",
+"v": "FC Qizilqum ",
+"gm": 1,
+"gv": 0,
+"tm_id": "2838769",
+"lances": [
+{
+"lado": "home",
+"jogador": "Filip Rajevac",
+"tm_jogador": "261960",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2017-03-18",
+"m": "FK Buxoro",
+"v": "FK Obod Tashkent",
+"gm": 0,
+"gv": 1,
+"tm_id": "2838770",
+"lances": [
+{
+"lado": "away",
+"jogador": "Gayrat Umarov",
+"tm_jogador": "494113",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Robbim Khasanov",
+"tm_jogador": "493263",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Navruzbek Khaipov",
+"tm_jogador": "212485",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 3,
+"data": "2017-03-18",
+"m": "Sogdiana Jizzakh",
+"v": "FC Olmaliq",
+"gm": 3,
+"gv": 2,
+"tm_id": "2838771",
+"lances": [
+{
+"lado": "away",
+"jogador": "Islom Inomov",
+"tm_jogador": "63611",
+"minuto": 11,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Sanzhar Rashidov",
+"tm_jogador": "494094",
+"minuto": 46,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Vladislav Kosmynin",
+"tm_jogador": "194381",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Sukhrob Kobilov",
+"tm_jogador": "494095",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Shorukh Dostonov",
+"tm_jogador": "494093",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Farkhat Musabekov",
+"tm_jogador": "257136",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Shorukh Dostonov",
+"tm_jogador": "494093",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 3,
+"data": "2017-06-30",
+"m": "Lokomotiv Tashkent",
+"v": "Metallurg Bekabad",
+"gm": 3,
+"gv": 1,
+"tm_id": "2838767",
+"lances": [
+{
+"lado": "away",
+"jogador": "Jakhongir Abdumuminov",
+"tm_jogador": "236087",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Murodbek Bobojonov",
+"tm_jogador": "451115",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Azizbek Amanov",
+"tm_jogador": "517918",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Timur Kapadze",
+"tm_jogador": "63613",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2017-07-04",
+"m": "Bunyodkor Tashkent",
+"v": "Nasaf Qarshi",
+"gm": 3,
+"gv": 2,
+"tm_id": "2852227",
+"lances": [
+{
+"lado": "home",
+"jogador": "Eldor Shomurodov",
+"tm_jogador": "358166",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Bakhrom Abdurakhimov",
+"tm_jogador": "360225",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Shakhzodbek Nurmatov",
+"tm_jogador": "299317",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Dragan Ceran",
+"tm_jogador": "35976",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Dilshod Akhmadaliev",
+"tm_jogador": "427878",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2017-03-30",
+"m": "Nasaf Qarshi",
+"v": "Sogdiana Jizzakh",
+"gm": 4,
+"gv": 0,
+"tm_id": "2844673",
+"lances": [
+{
+"lado": "home",
+"jogador": "Dragan Ceran",
+"tm_jogador": "35976",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Odildzhon Khamrobekov",
+"tm_jogador": "288915",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Dragan Ceran",
+"tm_jogador": "35976",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Bobur Abdikholikov",
+"tm_jogador": "431912",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2017-03-30",
+"m": "FK Obod Tashkent",
+"v": "Bunyodkor Tashkent",
+"gm": 1,
+"gv": 1,
+"tm_id": "2844674",
+"lances": [
+{
+"lado": "home",
+"jogador": "Shokhruz Norkhonov",
+"tm_jogador": "459554",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Vadim Cemirtan",
+"tm_jogador": "98702",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2017-03-31",
+"m": "Metallurg Bekabad",
+"v": "Shurtan Guzar",
+"gm": 4,
+"gv": 2,
+"tm_id": "2844675",
+"lances": [
+{
+"lado": "home",
+"jogador": "Dilmurod Karimov",
+"tm_jogador": "432987",
+"minuto": 2,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Sardor Sobirkhuzhaev",
+"tm_jogador": "189636",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Doniyor Odilov",
+"tm_jogador": "493743",
+"minuto": 29,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Dilmurod Karimov",
+"tm_jogador": "432987",
+"minuto": 37,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Islomzhon Kobilov",
+"tm_jogador": "486760",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Otabek Narzullaev",
+"tm_jogador": "493728",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+4,
+2
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2017-03-31",
+"m": "Dinamo Samarqand",
+"v": "Navbahor Namangan",
+"gm": 0,
+"gv": 1,
+"tm_id": "2844676",
+"lances": [
+{
+"lado": "away",
+"jogador": "Oybek Kilichev",
+"tm_jogador": "127747",
+"minuto": 15,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Oybek Kilichev",
+"tm_jogador": "127747",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 4,
+"data": "2017-03-31",
+"m": "Mash'al Mubarek",
+"v": "Pakhtakor Tashkent",
+"gm": 3,
+"gv": 0,
+"tm_id": "2844677",
+"lances": [
+{
+"lado": "home",
+"jogador": "Iskandar Shaykulov",
+"tm_jogador": "379056",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Kenzha Turaev",
+"tm_jogador": "127764",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Khumoyun Murtazoev",
+"tm_jogador": "492573",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2017-03-31",
+"m": "Neftchi Fergana",
+"v": "FC Kokand 1912",
+"gm": 1,
+"gv": 2,
+"tm_id": "2844678",
+"lances": [
+{
+"lado": "away",
+"jogador": "Filip Rajevac",
+"tm_jogador": "261960",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Sherzod Khakimov",
+"tm_jogador": "212487",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Nosir Otakuziev",
+"tm_jogador": "188495",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Dilyorbek Irmatov",
+"tm_jogador": "127742",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 4,
+"data": "2017-03-31",
+"m": "Lokomotiv Tashkent",
+"v": "FC Olmaliq",
+"gm": 5,
+"gv": 0,
+"tm_id": "2844679",
+"lances": [
+{
+"lado": "home",
+"jogador": "Islom Tukhtakhuzhaev",
+"tm_jogador": "102683",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Ikromzhon Alibaev",
+"tm_jogador": "311898",
+"minuto": 32,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Sardor Mirzaev",
+"tm_jogador": "127751",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Jaloliddin Masharipov",
+"tm_jogador": "274536",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+4,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Marat Bikmaev",
+"tm_jogador": "24983",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+5,
+0
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2017-03-31",
+"m": "FC Qizilqum ",
+"v": "FK Buxoro",
+"gm": 0,
+"gv": 1,
+"tm_id": "2844680",
+"lances": [
+{
+"lado": "away",
+"jogador": "Ivor Weitzer",
+"tm_jogador": "50695",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "2017-04-06",
+"m": "Shurtan Guzar",
+"v": "Lokomotiv Tashkent",
+"gm": 2,
+"gv": 0,
+"tm_id": "2844682",
+"lances": [
+{
+"lado": "home",
+"jogador": "Umar Eshmurodov",
+"tm_jogador": "493725",
+"minuto": 17,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Igor Taran",
+"tm_jogador": "161738",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "2017-04-06",
+"m": "Bunyodkor Tashkent",
+"v": "FC Qizilqum ",
+"gm": 0,
+"gv": 1,
+"tm_id": "2844683",
+"lances": [
+{
+"lado": "away",
+"jogador": "Ilkhom Yunusov",
+"tm_jogador": "212508",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "2017-04-07",
+"m": "Navbahor Namangan",
+"v": "Mash'al Mubarek",
+"gm": 1,
+"gv": 0,
+"tm_id": "2844684",
+"lances": [
+{
+"lado": "home",
+"jogador": "Khasan Ergashev",
+"tm_jogador": "493750",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Zafar Turaev",
+"tm_jogador": "492570",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 5,
+"data": "2017-04-07",
+"m": "Pakhtakor Tashkent",
+"v": "Metallurg Bekabad",
+"gm": 1,
+"gv": 0,
+"tm_id": "2844685",
+"lances": [
+{
+"lado": "home",
+"jogador": "Jasur Khakimov",
+"tm_jogador": "189626",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "2017-04-07",
+"m": "FC Kokand 1912",
+"v": "Dinamo Samarqand",
+"gm": 2,
+"gv": 1,
+"tm_id": "2844686",
+"lances": [
+{
+"lado": "home",
+"jogador": "Nosir Otakuziev",
+"tm_jogador": "188495",
+"minuto": 15,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Filip Rajevac",
+"tm_jogador": "261960",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Sardor Sulaymonov",
+"tm_jogador": "494132",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Sardor Sulaymonov",
+"tm_jogador": "494132",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 5,
+"data": "2017-04-07",
+"m": "FK Buxoro",
+"v": "Neftchi Fergana",
+"gm": 3,
+"gv": 0,
+"tm_id": "2844687",
+"lances": [
+{
+"lado": "home",
+"jogador": "Khamza Karimov",
+"tm_jogador": "114541",
+"minuto": 4,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Ivan Nagaev",
+"tm_jogador": "127755",
+"minuto": 14,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Ivor Weitzer",
+"tm_jogador": "50695",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "2017-04-07",
+"m": "Sogdiana Jizzakh",
+"v": "FK Obod Tashkent",
+"gm": 1,
+"gv": 0,
+"tm_id": "2844688",
+"lances": [
+{
+"lado": "home",
+"jogador": "Sanzhar Rashidov",
+"tm_jogador": "494094",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "2017-04-07",
+"m": "FC Olmaliq",
+"v": "Nasaf Qarshi",
+"gm": 1,
+"gv": 0,
+"tm_id": "2844681",
+"lances": [
+{
+"lado": "home",
+"jogador": "Kamoliddin Murzoev",
+"tm_jogador": "185366",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2017-04-14",
+"m": "FK Obod Tashkent",
+"v": "FC Olmaliq",
+"gm": 0,
+"gv": 1,
+"tm_id": "2847816",
+"lances": [
+{
+"lado": "away",
+"jogador": "Vladislav Kosmynin",
+"tm_jogador": "194381",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2017-04-14",
+"m": "Mash'al Mubarek",
+"v": "FC Kokand 1912",
+"gm": 1,
+"gv": 1,
+"tm_id": "2847817",
+"lances": [
+{
+"lado": "away",
+"jogador": "Akmal Kholmuradov",
+"tm_jogador": "148202",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Khumoyun Murtazoev",
+"tm_jogador": "492573",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2017-04-15",
+"m": "Metallurg Bekabad",
+"v": "Navbahor Namangan",
+"gm": 0,
+"gv": 0,
+"tm_id": "2847818",
+"lances": []
+},
+{
+"rodada": 6,
+"data": "2017-04-15",
+"m": "Shurtan Guzar",
+"v": "Pakhtakor Tashkent",
+"gm": 3,
+"gv": 0,
+"tm_id": "2847819",
+"lances": [
+{
+"lado": "home",
+"jogador": "Igor Taran",
+"tm_jogador": "161738",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Gulom Rakhmanov",
+"tm_jogador": "493729",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Igor Taran",
+"tm_jogador": "161738",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2017-04-15",
+"m": "Dinamo Samarqand",
+"v": "FK Buxoro",
+"gm": 3,
+"gv": 1,
+"tm_id": "2847820",
+"lances": [
+{
+"lado": "home",
+"jogador": "Jasur Azimov",
+"tm_jogador": "494120",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Javokhir Kakhramonov",
+"tm_jogador": "494128",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Bakhriddin Vakhobov",
+"tm_jogador": "82769",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Amirdzhon Safarov",
+"tm_jogador": "494130",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2017-04-15",
+"m": "Lokomotiv Tashkent",
+"v": "Nasaf Qarshi",
+"gm": 2,
+"gv": 1,
+"tm_id": "2847821",
+"lances": [
+{
+"lado": "home",
+"jogador": "Marat Bikmaev",
+"tm_jogador": "24983",
+"minuto": 32,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Marat Bikmaev",
+"tm_jogador": "24983",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Sharof Mukhitdinov",
+"tm_jogador": "431913",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2017-04-15",
+"m": "FC Qizilqum ",
+"v": "Sogdiana Jizzakh",
+"gm": 1,
+"gv": 1,
+"tm_id": "2847822",
+"lances": [
+{
+"lado": "away",
+"jogador": "Sanzhar Rashidov",
+"tm_jogador": "494094",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Ilkhom Yunusov",
+"tm_jogador": "212508",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2017-04-16",
+"m": "Neftchi Fergana",
+"v": "Bunyodkor Tashkent",
+"gm": 1,
+"gv": 2,
+"tm_id": "2847823",
+"lances": [
+{
+"lado": "away",
+"jogador": "Dostonbek Khamdamov",
+"tm_jogador": "294502",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Abdurakhmon Abdulkhakov",
+"tm_jogador": "493442",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Dilshod Akhmadaliev",
+"tm_jogador": "427878",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2017-04-20",
+"m": "Bunyodkor Tashkent",
+"v": "Dinamo Samarqand",
+"gm": 1,
+"gv": 1,
+"tm_id": "2848035",
+"lances": [
+{
+"lado": "away",
+"jogador": "Javokhir Kakhramonov",
+"tm_jogador": "494128",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Dostonbek Khamdamov",
+"tm_jogador": "294502",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2017-04-21",
+"m": "Pakhtakor Tashkent",
+"v": "Lokomotiv Tashkent",
+"gm": 1,
+"gv": 2,
+"tm_id": "2848036",
+"lances": [
+{
+"lado": "away",
+"jogador": "Marat Bikmaev",
+"tm_jogador": "24983",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Adnan Orahovac",
+"tm_jogador": "191702",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Marat Bikmaev",
+"tm_jogador": "24983",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Kamoliddin Tadzhiev",
+"tm_jogador": "114548",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Aleksandr Lobanov",
+"tm_jogador": "216520",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 7,
+"data": "2017-04-22",
+"m": "FC Kokand 1912",
+"v": "Metallurg Bekabad",
+"gm": 3,
+"gv": 0,
+"tm_id": "2848039",
+"lances": [
+{
+"lado": "home",
+"jogador": "Sukhrob Berdiev",
+"tm_jogador": "427893",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Islomzhon Kobilov",
+"tm_jogador": "486760",
+"minuto": 45,
+"acrescimo": 3,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Sukhrob Berdiev",
+"tm_jogador": "427893",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Sukhrob Berdiev",
+"tm_jogador": "427893",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2017-04-22",
+"m": "Navbahor Namangan",
+"v": "Shurtan Guzar",
+"gm": 1,
+"gv": 0,
+"tm_id": "2848040",
+"lances": [
+{
+"lado": "home",
+"jogador": "Oybek Kilichev",
+"tm_jogador": "127747",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2017-04-22",
+"m": "Nasaf Qarshi",
+"v": "FK Obod Tashkent",
+"gm": 1,
+"gv": 0,
+"tm_id": "2848037",
+"lances": [
+{
+"lado": "home",
+"jogador": "Dragan Ceran",
+"tm_jogador": "35976",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2017-04-22",
+"m": "FK Buxoro",
+"v": "Mash'al Mubarek",
+"gm": 2,
+"gv": 2,
+"tm_id": "2848038",
+"lances": [
+{
+"lado": "home",
+"jogador": "Volodymyr Bayenko",
+"tm_jogador": "314571",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Zafar Turaev",
+"tm_jogador": "492570",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Sanat Shikhov",
+"tm_jogador": "114403",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Sardor Rakhmanov",
+"tm_jogador": "189635",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2017-04-22",
+"m": "Sogdiana Jizzakh",
+"v": "Neftchi Fergana",
+"gm": 0,
+"gv": 1,
+"tm_id": "2848041",
+"lances": [
+{
+"lado": "away",
+"jogador": "Abdurakhmon Abdulkhakov",
+"tm_jogador": "493442",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Sardor Kulmatov",
+"tm_jogador": "494100",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 7,
+"data": "2017-04-22",
+"m": "FC Olmaliq",
+"v": "FC Qizilqum ",
+"gm": 0,
+"gv": 0,
+"tm_id": "2848042",
+"lances": []
+},
+{
+"rodada": 8,
+"data": "2017-04-28",
+"m": "Mash'al Mubarek",
+"v": "Bunyodkor Tashkent",
+"gm": 1,
+"gv": 0,
+"tm_id": "2851911",
+"lances": [
+{
+"lado": "home",
+"jogador": "Zafar Turaev",
+"tm_jogador": "492570",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2017-04-28",
+"m": "Pakhtakor Tashkent",
+"v": "Navbahor Namangan",
+"gm": 1,
+"gv": 0,
+"tm_id": "2851912",
+"lances": [
+{
+"lado": "home",
+"jogador": "Giyoszhon Komilov",
+"tm_jogador": "493590",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2017-04-29",
+"m": "Metallurg Bekabad",
+"v": "FK Buxoro",
+"gm": 1,
+"gv": 2,
+"tm_id": "2851913",
+"lances": [
+{
+"lado": "away",
+"jogador": "Bakhriddin Vakhobov",
+"tm_jogador": "82769",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Sukhrob Nematov",
+"tm_jogador": "217435",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Zokhid Abdullaev",
+"tm_jogador": "435652",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2017-04-29",
+"m": "Dinamo Samarqand",
+"v": "Sogdiana Jizzakh",
+"gm": 2,
+"gv": 2,
+"tm_id": "2851914",
+"lances": [
+{
+"lado": "home",
+"jogador": "Amirdzhon Safarov",
+"tm_jogador": "494130",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Sanzhar Rashidov",
+"tm_jogador": "494094",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Ikhtiyor Toshpulatov",
+"tm_jogador": "261848",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Amirdzhon Safarov",
+"tm_jogador": "494130",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2017-04-29",
+"m": "Neftchi Fergana",
+"v": "FC Olmaliq",
+"gm": 1,
+"gv": 1,
+"tm_id": "2851915",
+"lances": [
+{
+"lado": "home",
+"jogador": "Muzaffar Muzaffarov",
+"tm_jogador": "493446",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Sherzod Khakimov",
+"tm_jogador": "212487",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2017-04-29",
+"m": "Shurtan Guzar",
+"v": "FC Kokand 1912",
+"gm": 2,
+"gv": 3,
+"tm_id": "2851916",
+"lances": [
+{
+"lado": "away",
+"jogador": "Sukhrob Berdiev",
+"tm_jogador": "427893",
+"minuto": 4,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Eldor Boymatov",
+"tm_jogador": "212461",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Filip Rajevac",
+"tm_jogador": "261960",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Javokhir Sidikov",
+"tm_jogador": "288957",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Otabek Narzullaev",
+"tm_jogador": "493728",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+3
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2017-04-29",
+"m": "Lokomotiv Tashkent",
+"v": "FK Obod Tashkent",
+"gm": 7,
+"gv": 0,
+"tm_id": "2851917",
+"lances": [
+{
+"lado": "home",
+"jogador": "Murodbek Bobojonov",
+"tm_jogador": "451115",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Murodbek Bobojonov",
+"tm_jogador": "451115",
+"minuto": 37,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Jaloliddin Masharipov",
+"tm_jogador": "274536",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Marat Bikmaev",
+"tm_jogador": "24983",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+4,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Jaloliddin Masharipov",
+"tm_jogador": "274536",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+5,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Sardor Mirzaev",
+"tm_jogador": "127751",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+6,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Ikromzhon Alibaev",
+"tm_jogador": "311898",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+7,
+0
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2017-04-29",
+"m": "FC Qizilqum ",
+"v": "Nasaf Qarshi",
+"gm": 1,
+"gv": 1,
+"tm_id": "2851918",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ilkhom Yunusov",
+"tm_jogador": "212508",
+"minuto": 5,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Dragan Ceran",
+"tm_jogador": "35976",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2017-05-03",
+"m": "Bunyodkor Tashkent",
+"v": "Metallurg Bekabad",
+"gm": 1,
+"gv": 1,
+"tm_id": "2851919",
+"lances": [
+{
+"lado": "home",
+"jogador": "Dostonbek Khamdamov",
+"tm_jogador": "294502",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Alisher Zievuddinov",
+"tm_jogador": "494357",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2017-05-04",
+"m": "Navbahor Namangan",
+"v": "Lokomotiv Tashkent",
+"gm": 2,
+"gv": 2,
+"tm_id": "2851921",
+"lances": [
+{
+"lado": "home",
+"jogador": "Dilshod Jabborov",
+"tm_jogador": "306210",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Sardor Mirzaev",
+"tm_jogador": "127751",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Marat Bikmaev",
+"tm_jogador": "24983",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Azizbek Turgunboev",
+"tm_jogador": "493593",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2017-05-06",
+"m": "Nasaf Qarshi",
+"v": "Neftchi Fergana",
+"gm": 2,
+"gv": 0,
+"tm_id": "2851920",
+"lances": [
+{
+"lado": "home",
+"jogador": "Bakhrom Abdurakhimov",
+"tm_jogador": "360225",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Bakhrom Abdurakhimov",
+"tm_jogador": "360225",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2017-05-06",
+"m": "FK Buxoro",
+"v": "Shurtan Guzar",
+"gm": 2,
+"gv": 0,
+"tm_id": "2851922",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ivan Nagaev",
+"tm_jogador": "127755",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Shokhrukh Gadoev",
+"tm_jogador": "212463",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2017-05-06",
+"m": "FC Kokand 1912",
+"v": "Pakhtakor Tashkent",
+"gm": 1,
+"gv": 1,
+"tm_id": "2851923",
+"lances": [
+{
+"lado": "home",
+"jogador": "Nosir Otakuziev",
+"tm_jogador": "188495",
+"minuto": 5,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Akbar Ismatullaev",
+"tm_jogador": "150034",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2017-05-06",
+"m": "FC Olmaliq",
+"v": "Dinamo Samarqand",
+"gm": 2,
+"gv": 0,
+"tm_id": "2851924",
+"lances": [
+{
+"lado": "home",
+"jogador": "Kamoliddin Murzoev",
+"tm_jogador": "185366",
+"minuto": 46,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Shokhrukhbek Kholmatov",
+"tm_jogador": "494126",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Zabikhillo Urinboev",
+"tm_jogador": "189642",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2017-05-06",
+"m": "FK Obod Tashkent",
+"v": "FC Qizilqum ",
+"gm": 1,
+"gv": 1,
+"tm_id": "2851925",
+"lances": [
+{
+"lado": "away",
+"jogador": "Artur Gevorkyan",
+"tm_jogador": "148199",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Shokhruz Norkhonov",
+"tm_jogador": "459554",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2017-05-06",
+"m": "Sogdiana Jizzakh",
+"v": "Mash'al Mubarek",
+"gm": 3,
+"gv": 0,
+"tm_id": "2851926",
+"lances": [
+{
+"lado": "home",
+"jogador": "Sunnatilla Mamadaliev",
+"tm_jogador": "127749",
+"minuto": 11,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Sanzhar Rashidov",
+"tm_jogador": "494094",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Ikhtiyor Toshpulatov",
+"tm_jogador": "261848",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2017-05-12",
+"m": "Shurtan Guzar",
+"v": "Bunyodkor Tashkent",
+"gm": 1,
+"gv": 0,
+"tm_id": "2853594",
+"lances": [
+{
+"lado": "home",
+"jogador": "Umar Eshmurodov",
+"tm_jogador": "493725",
+"minuto": 15,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2017-05-12",
+"m": "Navbahor Namangan",
+"v": "FC Kokand 1912",
+"gm": 1,
+"gv": 1,
+"tm_id": "2853596",
+"lances": [
+{
+"lado": "home",
+"jogador": "Nemanja Jovanovic",
+"tm_jogador": "47878",
+"minuto": 7,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Murod Kholmukhammedov",
+"tm_jogador": "127744",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2017-05-12",
+"m": "Metallurg Bekabad",
+"v": "Sogdiana Jizzakh",
+"gm": 3,
+"gv": 1,
+"tm_id": "2853593",
+"lances": [
+{
+"lado": "home",
+"jogador": "Islomzhon Kobilov",
+"tm_jogador": "486760",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Dostonbek Tursunov",
+"tm_jogador": "375959",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Gulom Urunov",
+"tm_jogador": "114404",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Jakhongir Abdumuminov",
+"tm_jogador": "236087",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2017-05-12",
+"m": "Neftchi Fergana",
+"v": "FK Obod Tashkent",
+"gm": 1,
+"gv": 0,
+"tm_id": "2853597",
+"lances": [
+{
+"lado": "home",
+"jogador": "Muydin Mamazulumov",
+"tm_jogador": "485420",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2017-05-12",
+"m": "Pakhtakor Tashkent",
+"v": "FK Buxoro",
+"gm": 2,
+"gv": 1,
+"tm_id": "2853595",
+"lances": [
+{
+"lado": "home",
+"jogador": "Vladimir Kozak",
+"tm_jogador": "148201",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Sukhrob Nurullaev",
+"tm_jogador": "355876",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Ivan Nagaev",
+"tm_jogador": "127755",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2017-05-13",
+"m": "Mash'al Mubarek",
+"v": "FC Olmaliq",
+"gm": 0,
+"gv": 0,
+"tm_id": "2853598",
+"lances": []
+},
+{
+"rodada": 10,
+"data": "2017-05-13",
+"m": "Lokomotiv Tashkent",
+"v": "FC Qizilqum ",
+"gm": 2,
+"gv": 0,
+"tm_id": "2853599",
+"lances": [
+{
+"lado": "home",
+"jogador": "Marat Bikmaev",
+"tm_jogador": "24983",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Jaloliddin Masharipov",
+"tm_jogador": "274536",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2017-05-13",
+"m": "Dinamo Samarqand",
+"v": "Nasaf Qarshi",
+"gm": 1,
+"gv": 1,
+"tm_id": "2853600",
+"lances": [
+{
+"lado": "home",
+"jogador": "Jasur Azimov",
+"tm_jogador": "494120",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Aziz Ganiev",
+"tm_jogador": "431911",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2017-05-17",
+"m": "FC Kokand 1912",
+"v": "Lokomotiv Tashkent",
+"gm": 1,
+"gv": 1,
+"tm_id": "2859227",
+"lances": [
+{
+"lado": "home",
+"jogador": "Darko Gojkovic",
+"tm_jogador": "84801",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Marat Bikmaev",
+"tm_jogador": "24983",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2017-05-17",
+"m": "Bunyodkor Tashkent",
+"v": "Pakhtakor Tashkent",
+"gm": 1,
+"gv": 1,
+"tm_id": "2859228",
+"lances": [
+{
+"lado": "home",
+"jogador": "Dostonbek Khamdamov",
+"tm_jogador": "294502",
+"minuto": 11,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Stanislav Andreev",
+"tm_jogador": "107308",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2017-05-18",
+"m": "FK Obod Tashkent",
+"v": "Dinamo Samarqand",
+"gm": 3,
+"gv": 1,
+"tm_id": "2859229",
+"lances": [
+{
+"lado": "home",
+"jogador": "Sanzhar Rikhsiboev",
+"tm_jogador": "494117",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Sanzhar Rikhsiboev",
+"tm_jogador": "494117",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Doniyorbek Khasanov",
+"tm_jogador": "494105",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Abdumalik Abdullaev",
+"tm_jogador": "494119",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2017-05-18",
+"m": "Nasaf Qarshi",
+"v": "Mash'al Mubarek",
+"gm": 1,
+"gv": 0,
+"tm_id": "2859230",
+"lances": [
+{
+"lado": "home",
+"jogador": "Islom Rashidkhonov",
+"tm_jogador": "485502",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Iskandar Shaykulov",
+"tm_jogador": "379056",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 11,
+"data": "2017-05-18",
+"m": "FC Olmaliq",
+"v": "Metallurg Bekabad",
+"gm": 1,
+"gv": 0,
+"tm_id": "2859231",
+"lances": [
+{
+"lado": "home",
+"jogador": "Igor Jelic",
+"tm_jogador": "85105",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2017-05-18",
+"m": "Sogdiana Jizzakh",
+"v": "Shurtan Guzar",
+"gm": 1,
+"gv": 0,
+"tm_id": "2859232",
+"lances": [
+{
+"lado": "home",
+"jogador": "Sanzhar Rashidov",
+"tm_jogador": "494094",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2017-05-18",
+"m": "FK Buxoro",
+"v": "Navbahor Namangan",
+"gm": 3,
+"gv": 3,
+"tm_id": "2859233",
+"lances": [
+{
+"lado": "home",
+"jogador": "Kirill Pasichnik",
+"tm_jogador": "256967",
+"minuto": 2,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Azizbek Turgunboev",
+"tm_jogador": "493593",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Ivan Nagaev",
+"tm_jogador": "127755",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Nemanja Jovanovic",
+"tm_jogador": "47878",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Nemanja Jovanovic",
+"tm_jogador": "47878",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Ivan Nagaev",
+"tm_jogador": "127755",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+3,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Oybek Kilichev",
+"tm_jogador": "127747",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Ergash Ismoilov",
+"tm_jogador": "493262",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 11,
+"data": "2017-05-18",
+"m": "FC Qizilqum ",
+"v": "Neftchi Fergana",
+"gm": 2,
+"gv": 2,
+"tm_id": "2859234",
+"lances": [
+{
+"lado": "away",
+"jogador": "Muzaffar Muzaffarov",
+"tm_jogador": "493446",
+"minuto": 7,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Dmitriy Komarovskiy",
+"tm_jogador": "42467",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Fayzullo Kambarov",
+"tm_jogador": "492579",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Otabek Zokirov",
+"tm_jogador": "492578",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2017-05-26",
+"m": "Metallurg Bekabad",
+"v": "Nasaf Qarshi",
+"gm": 1,
+"gv": 0,
+"tm_id": "2861270",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ayubkhon Numonov",
+"tm_jogador": "493745",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2017-05-26",
+"m": "FC Kokand 1912",
+"v": "FK Buxoro",
+"gm": 2,
+"gv": 1,
+"tm_id": "2861271",
+"lances": [
+{
+"lado": "home",
+"jogador": "Sukhrob Berdiev",
+"tm_jogador": "427893",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Murod Kholmukhammedov",
+"tm_jogador": "127744",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Akobir Turaev",
+"tm_jogador": "288964",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2017-05-26",
+"m": "Dinamo Samarqand",
+"v": "FC Qizilqum ",
+"gm": 0,
+"gv": 1,
+"tm_id": "2861272",
+"lances": [
+{
+"lado": "away",
+"jogador": "Khakim Alamkhonov",
+"tm_jogador": "500283",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2017-05-26",
+"m": "Mash'al Mubarek",
+"v": "FK Obod Tashkent",
+"gm": 3,
+"gv": 0,
+"tm_id": "2861273",
+"lances": [
+{
+"lado": "home",
+"jogador": "Zafar Turaev",
+"tm_jogador": "492570",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Khumoyun Murtazoev",
+"tm_jogador": "492573",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Doniyorbek Khasanov",
+"tm_jogador": "494105",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2017-05-26",
+"m": "Pakhtakor Tashkent",
+"v": "Sogdiana Jizzakh",
+"gm": 3,
+"gv": 2,
+"tm_id": "2861274",
+"lances": [
+{
+"lado": "away",
+"jogador": "Sarvar Juraev",
+"tm_jogador": "494102",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Igor Sergeev",
+"tm_jogador": "185372",
+"minuto": 37,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Sherzod Karimov",
+"tm_jogador": "127743",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Azamat Isroilov",
+"tm_jogador": "372601",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Adnan Orahovac",
+"tm_jogador": "191702",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2017-05-27",
+"m": "Shurtan Guzar",
+"v": "FC Olmaliq",
+"gm": 0,
+"gv": 1,
+"tm_id": "2861275",
+"lances": [
+{
+"lado": "away",
+"jogador": "Dilshod Juraev",
+"tm_jogador": "217897",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2017-05-27",
+"m": "Navbahor Namangan",
+"v": "Bunyodkor Tashkent",
+"gm": 1,
+"gv": 1,
+"tm_id": "2861276",
+"lances": [
+{
+"lado": "away",
+"jogador": "Dostonbek Khamdamov",
+"tm_jogador": "294502",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Dilshod Jabborov",
+"tm_jogador": "306210",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2017-05-27",
+"m": "Lokomotiv Tashkent",
+"v": "Neftchi Fergana",
+"gm": 4,
+"gv": 0,
+"tm_id": "2861277",
+"lances": [
+{
+"lado": "home",
+"jogador": "Marat Bikmaev",
+"tm_jogador": "24983",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Diyorzhon Turopov",
+"tm_jogador": "274557",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Marat Bikmaev",
+"tm_jogador": "24983",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Timur Kapadze",
+"tm_jogador": "63613",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2017-06-14",
+"m": "Neftchi Fergana",
+"v": "Dinamo Samarqand",
+"gm": 2,
+"gv": 3,
+"tm_id": "2873816",
+"lances": [
+{
+"lado": "away",
+"jogador": "Jasur Azimov",
+"tm_jogador": "494120",
+"minuto": 7,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Sardor Sulaymonov",
+"tm_jogador": "494132",
+"minuto": 29,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Muydin Mamazulumov",
+"tm_jogador": "485420",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Amirdzhon Safarov",
+"tm_jogador": "494130",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Sherzod Khakimov",
+"tm_jogador": "212487",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+3
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2017-06-14",
+"m": "FK Obod Tashkent",
+"v": "Metallurg Bekabad",
+"gm": 1,
+"gv": 4,
+"tm_id": "2873817",
+"lances": [
+{
+"lado": "away",
+"jogador": "Ayubkhon Numonov",
+"tm_jogador": "493745",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Zokhid Abdullaev",
+"tm_jogador": "435652",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Zokhid Abdullaev",
+"tm_jogador": "435652",
+"minuto": 46,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Shokhruz Norkhonov",
+"tm_jogador": "459554",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Zokhid Abdullaev",
+"tm_jogador": "435652",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+4
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2017-06-14",
+"m": "FC Qizilqum ",
+"v": "Mash'al Mubarek",
+"gm": 2,
+"gv": 0,
+"tm_id": "2873818",
+"lances": [
+{
+"lado": "home",
+"jogador": "Otabek Zokirov",
+"tm_jogador": "492578",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Artur Gevorkyan",
+"tm_jogador": "148199",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2017-06-14",
+"m": "Sogdiana Jizzakh",
+"v": "Navbahor Namangan",
+"gm": 2,
+"gv": 1,
+"tm_id": "2873819",
+"lances": [
+{
+"lado": "home",
+"jogador": "Sanzhar Rashidov",
+"tm_jogador": "494094",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Doston Abdurakhmanov",
+"tm_jogador": "127808",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Ravshanbek Khursanov",
+"tm_jogador": "288525",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2017-06-15",
+"m": "FC Olmaliq",
+"v": "Pakhtakor Tashkent",
+"gm": 2,
+"gv": 0,
+"tm_id": "2873820",
+"lances": [
+{
+"lado": "home",
+"jogador": "Rakhmatullo Berdimurodov",
+"tm_jogador": "493438",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Igor Jelic",
+"tm_jogador": "85105",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2017-06-15",
+"m": "FK Buxoro",
+"v": "Lokomotiv Tashkent",
+"gm": 1,
+"gv": 2,
+"tm_id": "2873821",
+"lances": [
+{
+"lado": "home",
+"jogador": "Artyom Filiposyan",
+"tm_jogador": "188487",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Kakha Makharadze",
+"tm_jogador": "171602",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Salamat Kutybaev",
+"tm_jogador": "440346",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2017-06-15",
+"m": "Shurtan Guzar",
+"v": "Nasaf Qarshi",
+"gm": 1,
+"gv": 2,
+"tm_id": "2873822",
+"lances": [
+{
+"lado": "away",
+"jogador": "Bakhrom Abdurakhimov",
+"tm_jogador": "360225",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Igor Taran",
+"tm_jogador": "161738",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Doniyor Narzullaev",
+"tm_jogador": "431914",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2017-06-16",
+"m": "Bunyodkor Tashkent",
+"v": "FC Kokand 1912",
+"gm": 2,
+"gv": 1,
+"tm_id": "2873823",
+"lances": [
+{
+"lado": "home",
+"jogador": "Dostonbek Khamdamov",
+"tm_jogador": "294502",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Nosir Otakuziev",
+"tm_jogador": "188495",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Dostonbek Khamdamov",
+"tm_jogador": "294502",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2017-06-19",
+"m": "Metallurg Bekabad",
+"v": "FC Qizilqum ",
+"gm": 3,
+"gv": 1,
+"tm_id": "2873824",
+"lances": [
+{
+"lado": "home",
+"jogador": "Fayzullo Kambarov",
+"tm_jogador": "492579",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Alisher Zievuddinov",
+"tm_jogador": "494357",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Otabek Zokirov",
+"tm_jogador": "492578",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Sanzhar Kodirkulov",
+"tm_jogador": "294503",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2017-06-19",
+"m": "Pakhtakor Tashkent",
+"v": "Nasaf Qarshi",
+"gm": 2,
+"gv": 1,
+"tm_id": "2873825",
+"lances": [
+{
+"lado": "home",
+"jogador": "Igor Sergeev",
+"tm_jogador": "185372",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Sherzod Karimov",
+"tm_jogador": "127743",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Farrukh Sayfiev",
+"tm_jogador": "212499",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2017-06-19",
+"m": "Mash'al Mubarek",
+"v": "Neftchi Fergana",
+"gm": 2,
+"gv": 2,
+"tm_id": "2873826",
+"lances": [
+{
+"lado": "home",
+"jogador": "Sardor Rakhmanov",
+"tm_jogador": "189635",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Muydin Mamazulumov",
+"tm_jogador": "485420",
+"minuto": 45,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Sardor Abduraimov",
+"tm_jogador": "492567",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Reza Ayvazov",
+"tm_jogador": "521756",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2017-06-20",
+"m": "Shurtan Guzar",
+"v": "FK Obod Tashkent",
+"gm": 2,
+"gv": 0,
+"tm_id": "2873827",
+"lances": [
+{
+"lado": "home",
+"jogador": "Igor Taran",
+"tm_jogador": "161738",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Zafar Polvonov",
+"tm_jogador": "84221",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2017-06-20",
+"m": "Navbahor Namangan",
+"v": "FC Olmaliq",
+"gm": 1,
+"gv": 1,
+"tm_id": "2873828",
+"lances": [
+{
+"lado": "home",
+"jogador": "Nemanja Jovanovic",
+"tm_jogador": "47878",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Shavkat Mulladzhanov",
+"tm_jogador": "172798",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2017-06-20",
+"m": "FK Buxoro",
+"v": "Bunyodkor Tashkent",
+"gm": 4,
+"gv": 2,
+"tm_id": "2873829",
+"lances": [
+{
+"lado": "home",
+"jogador": "Nurillo Tukhtasinov",
+"tm_jogador": "486759",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Ivan Nagaev",
+"tm_jogador": "127755",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Sanat Shikhov",
+"tm_jogador": "114403",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Dostonbek Khamdamov",
+"tm_jogador": "294502",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Nozim Umurov",
+"tm_jogador": "487329",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Vadim Cemirtan",
+"tm_jogador": "98702",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+4,
+2
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2017-06-20",
+"m": "FC Kokand 1912",
+"v": "Sogdiana Jizzakh",
+"gm": 3,
+"gv": 2,
+"tm_id": "2873830",
+"lances": [
+{
+"lado": "home",
+"jogador": "Murod Kholmukhammedov",
+"tm_jogador": "127744",
+"minuto": 15,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Sukhrob Berdiev",
+"tm_jogador": "427893",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Filip Rajevac",
+"tm_jogador": "261960",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Sardor Eminov",
+"tm_jogador": "494091",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Sanzhar Rashidov",
+"tm_jogador": "494094",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Sanzhar Rashidov",
+"tm_jogador": "494094",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Sardor Kulmatov",
+"tm_jogador": "494100",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 14,
+"data": "2017-06-20",
+"m": "Lokomotiv Tashkent",
+"v": "Dinamo Samarqand",
+"gm": 2,
+"gv": 0,
+"tm_id": "2873831",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ikromzhon Alibaev",
+"tm_jogador": "311898",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Murodbek Bobojonov",
+"tm_jogador": "451115",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2017-06-24",
+"m": "FK Obod Tashkent",
+"v": "Pakhtakor Tashkent",
+"gm": 1,
+"gv": 4,
+"tm_id": "2873832",
+"lances": [
+{
+"lado": "away",
+"jogador": "Igor Sergeev",
+"tm_jogador": "185372",
+"minuto": 32,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Jasur Khakimov",
+"tm_jogador": "189626",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Igor Sergeev",
+"tm_jogador": "185372",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Islomzhon Ismoilov",
+"tm_jogador": "494360",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Bekhruz Sadilloev",
+"tm_jogador": "520791",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+1,
+4
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2017-06-25",
+"m": "Dinamo Samarqand",
+"v": "Mash'al Mubarek",
+"gm": 0,
+"gv": 0,
+"tm_id": "2873833",
+"lances": []
+},
+{
+"rodada": 15,
+"data": "2017-06-25",
+"m": "Neftchi Fergana",
+"v": "Metallurg Bekabad",
+"gm": 0,
+"gv": 2,
+"tm_id": "2873834",
+"lances": [
+{
+"lado": "away",
+"jogador": "Zokhid Abdullaev",
+"tm_jogador": "435652",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Murod Toshmatov",
+"tm_jogador": "487332",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2017-06-25",
+"m": "FC Qizilqum ",
+"v": "Shurtan Guzar",
+"gm": 2,
+"gv": 0,
+"tm_id": "2873835",
+"lances": [
+{
+"lado": "home",
+"jogador": "Artur Gevorkyan",
+"tm_jogador": "148199",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Eldar Tadzhibaev",
+"tm_jogador": "148210",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Ilkhom Yunusov",
+"tm_jogador": "212508",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2017-06-25",
+"m": "Nasaf Qarshi",
+"v": "Navbahor Namangan",
+"gm": 4,
+"gv": 0,
+"tm_id": "2873836",
+"lances": [
+{
+"lado": "home",
+"jogador": "Dragan Ceran",
+"tm_jogador": "35976",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Alisher Mirzaev",
+"tm_jogador": "355871",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Dragan Ceran",
+"tm_jogador": "35976",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Shakhboz Erkinov",
+"tm_jogador": "107349",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Akmal Shorakhmedov",
+"tm_jogador": "185725",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2017-06-25",
+"m": "FC Olmaliq",
+"v": "FC Kokand 1912",
+"gm": 0,
+"gv": 0,
+"tm_id": "2873837",
+"lances": []
+},
+{
+"rodada": 15,
+"data": "2017-06-25",
+"m": "Sogdiana Jizzakh",
+"v": "FK Buxoro",
+"gm": 1,
+"gv": 2,
+"tm_id": "2873838",
+"lances": [
+{
+"lado": "away",
+"jogador": "Shokhrukh Gadoev",
+"tm_jogador": "212463",
+"minuto": 11,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Ikhtiyor Toshpulatov",
+"tm_jogador": "261848",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Bakhriddin Vakhobov",
+"tm_jogador": "82769",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2017-06-25",
+"m": "Bunyodkor Tashkent",
+"v": "Lokomotiv Tashkent",
+"gm": 1,
+"gv": 0,
+"tm_id": "2873839",
+"lances": [
+{
+"lado": "home",
+"jogador": "Shakhzodbek Nurmatov",
+"tm_jogador": "299317",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 16,
+"data": "2017-08-05",
+"m": "FK Obod Tashkent",
+"v": "Navbahor Namangan",
+"gm": 0,
+"gv": 2,
+"tm_id": "2873843",
+"lances": [
+{
+"lado": "away",
+"jogador": "Azam Aliev",
+"tm_jogador": "493591",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Abbosbek Makhstaliev",
+"tm_jogador": "189631",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 16,
+"data": "2017-08-05",
+"m": "Dinamo Samarqand",
+"v": "Metallurg Bekabad",
+"gm": 0,
+"gv": 3,
+"tm_id": "2873841",
+"lances": [
+{
+"lado": "away",
+"jogador": "Murod Toshmatov",
+"tm_jogador": "487332",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Zokhid Abdullaev",
+"tm_jogador": "435652",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Zokhid Abdullaev",
+"tm_jogador": "435652",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+}
+]
+},
+{
+"rodada": 16,
+"data": "2017-08-05",
+"m": "Neftchi Fergana",
+"v": "Shurtan Guzar",
+"gm": 1,
+"gv": 1,
+"tm_id": "2873842",
+"lances": [
+{
+"lado": "away",
+"jogador": "Laziz Ubaydullaev",
+"tm_jogador": "311953",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Muydin Mamazulumov",
+"tm_jogador": "485420",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 16,
+"data": "2017-08-05",
+"m": "FC Olmaliq",
+"v": "FK Buxoro",
+"gm": 1,
+"gv": 1,
+"tm_id": "2873846",
+"lances": [
+{
+"lado": "away",
+"jogador": "Ivan Nagaev",
+"tm_jogador": "127755",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Shota Grigalashvili",
+"tm_jogador": "25754",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 16,
+"data": "2017-08-06",
+"m": "FC Qizilqum ",
+"v": "Pakhtakor Tashkent",
+"gm": 1,
+"gv": 1,
+"tm_id": "2873844",
+"lances": [
+{
+"lado": "away",
+"jogador": "Sukhrob Nurullaev",
+"tm_jogador": "355876",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Otabek Zokirov",
+"tm_jogador": "492578",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Tiago Bezerra",
+"tm_jogador": "75207",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+}
+]
+},
+{
+"rodada": 16,
+"data": "2017-08-06",
+"m": "Sogdiana Jizzakh",
+"v": "Bunyodkor Tashkent",
+"gm": 0,
+"gv": 0,
+"tm_id": "2873847",
+"lances": [
+{
+"lado": "away",
+"jogador": "Davronbek Umirov",
+"tm_jogador": "500282",
+"minuto": 0,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 16,
+"data": "2017-08-06",
+"m": "Nasaf Qarshi",
+"v": "FC Kokand 1912",
+"gm": 3,
+"gv": 0,
+"tm_id": "2873845",
+"lances": [
+{
+"lado": "home",
+"jogador": "Sharof Mukhitdinov",
+"tm_jogador": "431913",
+"minuto": 3,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Dragan Ceran",
+"tm_jogador": "35976",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Igor Golban",
+"tm_jogador": "128936",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 16,
+"data": "2017-08-07",
+"m": "Lokomotiv Tashkent",
+"v": "Mash'al Mubarek",
+"gm": 1,
+"gv": 1,
+"tm_id": "2873840",
+"lances": [
+{
+"lado": "away",
+"jogador": "Abdullokh Olimov",
+"tm_jogador": "263449",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Sadriddin Abdullaev",
+"tm_jogador": "143795",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2017-08-11",
+"m": "Bunyodkor Tashkent",
+"v": "FC Olmaliq",
+"gm": 1,
+"gv": 0,
+"tm_id": "2900858",
+"lances": [
+{
+"lado": "home",
+"jogador": "Otabek Shukurov",
+"tm_jogador": "294525",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2017-08-12",
+"m": "Metallurg Bekabad",
+"v": "Mash'al Mubarek",
+"gm": 0,
+"gv": 1,
+"tm_id": "2900861",
+"lances": [
+{
+"lado": "away",
+"jogador": "Bobur Kosimov",
+"tm_jogador": "492572",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Igor Tymonyuk",
+"tm_jogador": "281189",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 17,
+"data": "2017-08-12",
+"m": "FC Kokand 1912",
+"v": "FK Obod Tashkent",
+"gm": 1,
+"gv": 0,
+"tm_id": "2900860",
+"lances": [
+{
+"lado": "home",
+"jogador": "Javokhir Sidikov",
+"tm_jogador": "288957",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2017-08-12",
+"m": "FK Buxoro",
+"v": "Nasaf Qarshi",
+"gm": 1,
+"gv": 0,
+"tm_id": "2900859",
+"lances": [
+{
+"lado": "home",
+"jogador": "Javokhir Kakhramonov",
+"tm_jogador": "494128",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2017-08-12",
+"m": "Navbahor Namangan",
+"v": "FC Qizilqum ",
+"gm": 3,
+"gv": 2,
+"tm_id": "2900862",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ruzimboy Akhmedov",
+"tm_jogador": "172305",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Darko Stanojevic",
+"tm_jogador": "69319",
+"minuto": 17,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Dilshod Jabborov",
+"tm_jogador": "306210",
+"minuto": 32,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Ilkhom Yunusov",
+"tm_jogador": "212508",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Azizbek Turgunboev",
+"tm_jogador": "493593",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2017-08-12",
+"m": "Pakhtakor Tashkent",
+"v": "Neftchi Fergana",
+"gm": 6,
+"gv": 0,
+"tm_id": "2900863",
+"lances": [
+{
+"lado": "home",
+"jogador": "Azimzhon Akhmedov",
+"tm_jogador": "372600",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Igor Sergeev",
+"tm_jogador": "185372",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Igor Sergeev",
+"tm_jogador": "185372",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Tiago Bezerra",
+"tm_jogador": "75207",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Tiago Bezerra",
+"tm_jogador": "75207",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+5,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Vladimir Kozak",
+"tm_jogador": "148201",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+6,
+0
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2017-08-12",
+"m": "Shurtan Guzar",
+"v": "Dinamo Samarqand",
+"gm": 1,
+"gv": 0,
+"tm_id": "2900864",
+"lances": [
+{
+"lado": "home",
+"jogador": "Khakim Alamkhonov",
+"tm_jogador": "500283",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2017-08-12",
+"m": "Sogdiana Jizzakh",
+"v": "Lokomotiv Tashkent",
+"gm": 0,
+"gv": 4,
+"tm_id": "2900865",
+"lances": [
+{
+"lado": "away",
+"jogador": "Murodbek Bobojonov",
+"tm_jogador": "451115",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Marat Bikmaev",
+"tm_jogador": "24983",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Murodbek Bobojonov",
+"tm_jogador": "451115",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Marat Bikmaev",
+"tm_jogador": "24983",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+4
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2017-08-18",
+"m": "Dinamo Samarqand",
+"v": "Pakhtakor Tashkent",
+"gm": 0,
+"gv": 0,
+"tm_id": "2913197",
+"lances": []
+},
+{
+"rodada": 18,
+"data": "2017-08-18",
+"m": "Metallurg Bekabad",
+"v": "Lokomotiv Tashkent",
+"gm": 1,
+"gv": 2,
+"tm_id": "2913198",
+"lances": [
+{
+"lado": "away",
+"jogador": "Oleg Zoteev",
+"tm_jogador": "208188",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Marat Bikmaev",
+"tm_jogador": "24983",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Islom Isakzhanov",
+"tm_jogador": "493747",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2017-08-18",
+"m": "Nasaf Qarshi",
+"v": "Bunyodkor Tashkent",
+"gm": 0,
+"gv": 1,
+"tm_id": "2913199",
+"lances": [
+{
+"lado": "away",
+"jogador": "Otabek Shukurov",
+"tm_jogador": "294525",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2017-08-19",
+"m": "FK Obod Tashkent",
+"v": "FK Buxoro",
+"gm": 2,
+"gv": 3,
+"tm_id": "2913200",
+"lances": [
+{
+"lado": "away",
+"jogador": "Javokhir Kakhramonov",
+"tm_jogador": "494128",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Salamat Kutybaev",
+"tm_jogador": "440346",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Timur Vasiljev",
+"tm_jogador": "493700",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Robbim Khasanov",
+"tm_jogador": "493263",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Timur Talipov",
+"tm_jogador": "312699",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+3
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2017-08-19",
+"m": "Mash'al Mubarek",
+"v": "Shurtan Guzar",
+"gm": 4,
+"gv": 0,
+"tm_id": "2913201",
+"lances": [
+{
+"lado": "home",
+"jogador": "Khumoyun Murtazoev",
+"tm_jogador": "492573",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Iskandar Shaykulov",
+"tm_jogador": "379056",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Kenzha Turaev",
+"tm_jogador": "127764",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Khumoyun Murtazoev",
+"tm_jogador": "492573",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2017-08-19",
+"m": "Neftchi Fergana",
+"v": "Navbahor Namangan",
+"gm": 1,
+"gv": 1,
+"tm_id": "2913202",
+"lances": [
+{
+"lado": "home",
+"jogador": "Muydin Mamazulumov",
+"tm_jogador": "485420",
+"minuto": 29,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Ruzimboy Akhmedov",
+"tm_jogador": "172305",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2017-08-19",
+"m": "FC Olmaliq",
+"v": "Sogdiana Jizzakh",
+"gm": 2,
+"gv": 1,
+"tm_id": "2913203",
+"lances": [
+{
+"lado": "home",
+"jogador": "Shavkat Mulladzhanov",
+"tm_jogador": "172798",
+"minuto": 2,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Zafar Polvonov",
+"tm_jogador": "84221",
+"minuto": 32,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Sanzhar Rashidov",
+"tm_jogador": "494094",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2017-08-19",
+"m": "FC Qizilqum ",
+"v": "FC Kokand 1912",
+"gm": 3,
+"gv": 1,
+"tm_id": "2913204",
+"lances": [
+{
+"lado": "away",
+"jogador": "Darko Gojkovic",
+"tm_jogador": "84801",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Samandar Shodmonov",
+"tm_jogador": "212501",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Otabek Zokirov",
+"tm_jogador": "492578",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Gayrat Jumaev",
+"tm_jogador": "212481",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2017-08-26",
+"m": "Bunyodkor Tashkent",
+"v": "FK Obod Tashkent",
+"gm": 2,
+"gv": 0,
+"tm_id": "2913209",
+"lances": [
+{
+"lado": "home",
+"jogador": "Shokhruz Norkhonov",
+"tm_jogador": "459554",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Dostonbek Khamdamov",
+"tm_jogador": "294502",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2017-08-26",
+"m": "FK Buxoro",
+"v": "FC Qizilqum ",
+"gm": 1,
+"gv": 0,
+"tm_id": "2913210",
+"lances": [
+{
+"lado": "home",
+"jogador": "Volodymyr Bayenko",
+"tm_jogador": "314571",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2017-08-26",
+"m": "FC Kokand 1912",
+"v": "Neftchi Fergana",
+"gm": 3,
+"gv": 1,
+"tm_id": "2913211",
+"lances": [
+{
+"lado": "home",
+"jogador": "Nosir Otakuziev",
+"tm_jogador": "188495",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Muydin Mamazulumov",
+"tm_jogador": "485420",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Nosir Otakuziev",
+"tm_jogador": "188495",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Sukhrob Berdiev",
+"tm_jogador": "427893",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2017-08-26",
+"m": "Navbahor Namangan",
+"v": "Dinamo Samarqand",
+"gm": 1,
+"gv": 0,
+"tm_id": "2913212",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ruzimboy Akhmedov",
+"tm_jogador": "172305",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2017-08-26",
+"m": "Shurtan Guzar",
+"v": "Metallurg Bekabad",
+"gm": 0,
+"gv": 1,
+"tm_id": "2913214",
+"lances": [
+{
+"lado": "away",
+"jogador": "Mirgiyoz Sulaymonov",
+"tm_jogador": "493746",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2017-09-26",
+"m": "Pakhtakor Tashkent",
+"v": "Mash'al Mubarek",
+"gm": 3,
+"gv": 1,
+"tm_id": "2913208",
+"lances": [
+{
+"lado": "home",
+"jogador": "Igor Sergeev",
+"tm_jogador": "185372",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Marko Simic",
+"tm_jogador": "102284",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Sardor Abduraimov",
+"tm_jogador": "492567",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Gidi Kanyuk",
+"tm_jogador": "200557",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2017-09-26",
+"m": "FC Olmaliq",
+"v": "Lokomotiv Tashkent",
+"gm": 1,
+"gv": 3,
+"tm_id": "2913213",
+"lances": [
+{
+"lado": "away",
+"jogador": "Marat Bikmaev",
+"tm_jogador": "24983",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Igor Jelic",
+"tm_jogador": "85105",
+"minuto": 45,
+"acrescimo": 4,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Ikromzhon Alibaev",
+"tm_jogador": "311898",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Sardor Mirzaev",
+"tm_jogador": "127751",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2017-09-26",
+"m": "Sogdiana Jizzakh",
+"v": "Nasaf Qarshi",
+"gm": 0,
+"gv": 3,
+"tm_id": "2913215",
+"lances": [
+{
+"lado": "away",
+"jogador": "Igor Golban",
+"tm_jogador": "128936",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Jasur Khasanov",
+"tm_jogador": "88730",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Islom Kenjaboev",
+"tm_jogador": "485501",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2017-09-07",
+"m": "FK Obod Tashkent",
+"v": "Sogdiana Jizzakh",
+"gm": 2,
+"gv": 4,
+"tm_id": "2923466",
+"lances": [
+{
+"lado": "away",
+"jogador": "Ikhtiyor Toshpulatov",
+"tm_jogador": "261848",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Elbek Ravshanov",
+"tm_jogador": "493261",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Elbek Ravshanov",
+"tm_jogador": "493261",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Ikhtiyor Toshpulatov",
+"tm_jogador": "261848",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Sanzhar Rashidov",
+"tm_jogador": "494094",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Sanzhar Rashidov",
+"tm_jogador": "494094",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+4
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2017-09-07",
+"m": "Dinamo Samarqand",
+"v": "FC Kokand 1912",
+"gm": 0,
+"gv": 0,
+"tm_id": "2923467",
+"lances": []
+},
+{
+"rodada": 20,
+"data": "2017-09-07",
+"m": "Mash'al Mubarek",
+"v": "Navbahor Namangan",
+"gm": 2,
+"gv": 1,
+"tm_id": "2923468",
+"lances": [
+{
+"lado": "home",
+"jogador": "Shakhzod Shaymanov",
+"tm_jogador": "492566",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Nemanja Jovanovic",
+"tm_jogador": "47878",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Zafar Turaev",
+"tm_jogador": "492570",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2017-09-07",
+"m": "Neftchi Fergana",
+"v": "FK Buxoro",
+"gm": 1,
+"gv": 2,
+"tm_id": "2923469",
+"lances": [
+{
+"lado": "away",
+"jogador": "Volodymyr Bayenko",
+"tm_jogador": "314571",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Muzaffar Muzaffarov",
+"tm_jogador": "493446",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Azamat Allaniyozov",
+"tm_jogador": "212473",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2017-09-08",
+"m": "Nasaf Qarshi",
+"v": "FC Olmaliq",
+"gm": 1,
+"gv": 0,
+"tm_id": "2923470",
+"lances": [
+{
+"lado": "home",
+"jogador": "Bobur Abdikholikov",
+"tm_jogador": "431912",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2017-09-08",
+"m": "Lokomotiv Tashkent",
+"v": "Shurtan Guzar",
+"gm": 1,
+"gv": 0,
+"tm_id": "2923471",
+"lances": [
+{
+"lado": "home",
+"jogador": "Marat Bikmaev",
+"tm_jogador": "24983",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2017-09-08",
+"m": "FC Qizilqum ",
+"v": "Bunyodkor Tashkent",
+"gm": 3,
+"gv": 3,
+"tm_id": "2923472",
+"lances": [
+{
+"lado": "away",
+"jogador": "Vokhid Shodiev",
+"tm_jogador": "299318",
+"minuto": 29,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Dostonbek Khamdamov",
+"tm_jogador": "294502",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Otabek Zokirov",
+"tm_jogador": "492578",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Fayzullo Kambarov",
+"tm_jogador": "492579",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Shokhrukh Gadoev",
+"tm_jogador": "212463",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Artur Gevorkyan",
+"tm_jogador": "148199",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+3
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2017-09-09",
+"m": "Metallurg Bekabad",
+"v": "Pakhtakor Tashkent",
+"gm": 1,
+"gv": 3,
+"tm_id": "2923473",
+"lances": [
+{
+"lado": "home",
+"jogador": "Zokhid Abdullaev",
+"tm_jogador": "435652",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Igor Sergeev",
+"tm_jogador": "185372",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Igor Sergeev",
+"tm_jogador": "185372",
+"minuto": 45,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Doston Ibrokhimov",
+"tm_jogador": "355875",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+}
+]
+},
+{
+"rodada": 21,
+"data": "2017-09-15",
+"m": "Bunyodkor Tashkent",
+"v": "Neftchi Fergana",
+"gm": 2,
+"gv": 0,
+"tm_id": "2923474",
+"lances": [
+{
+"lado": "home",
+"jogador": "Akramzhon Komilov",
+"tm_jogador": "288933",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Vokhid Shodiev",
+"tm_jogador": "299318",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 21,
+"data": "2017-09-16",
+"m": "FK Buxoro",
+"v": "Dinamo Samarqand",
+"gm": 0,
+"gv": 0,
+"tm_id": "2923475",
+"lances": []
+},
+{
+"rodada": 21,
+"data": "2017-09-16",
+"m": "FC Kokand 1912",
+"v": "Mash'al Mubarek",
+"gm": 2,
+"gv": 4,
+"tm_id": "2923476",
+"lances": [
+{
+"lado": "away",
+"jogador": "Nikita Pavlenko",
+"tm_jogador": "416983",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Khumoyun Murtazoev",
+"tm_jogador": "492573",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Murod Kholmukhammedov",
+"tm_jogador": "127744",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Nikita Pavlenko",
+"tm_jogador": "416983",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Kuvondik Ruziev",
+"tm_jogador": "423566",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Khumoyun Murtazoev",
+"tm_jogador": "492573",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+2,
+4
+]
+}
+]
+},
+{
+"rodada": 21,
+"data": "2017-09-16",
+"m": "Nasaf Qarshi",
+"v": "Lokomotiv Tashkent",
+"gm": 2,
+"gv": 0,
+"tm_id": "2923477",
+"lances": [
+{
+"lado": "home",
+"jogador": "Dragan Ceran",
+"tm_jogador": "35976",
+"minuto": 11,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Dragan Ceran",
+"tm_jogador": "35976",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Penalty goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 21,
+"data": "2017-09-16",
+"m": "Navbahor Namangan",
+"v": "Metallurg Bekabad",
+"gm": 2,
+"gv": 1,
+"tm_id": "2923478",
+"lances": [
+{
+"lado": "home",
+"jogador": "Azizbek Turgunboev",
+"tm_jogador": "493593",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Azizbek Turgunboev",
+"tm_jogador": "493593",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Ayubkhon Numonov",
+"tm_jogador": "493745",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Zokhid Abdullaev",
+"tm_jogador": "435652",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 21,
+"data": "2017-09-16",
+"m": "Pakhtakor Tashkent",
+"v": "Shurtan Guzar",
+"gm": 3,
+"gv": 0,
+"tm_id": "2923480",
+"lances": [
+{
+"lado": "home",
+"jogador": "Azimzhon Akhmedov",
+"tm_jogador": "372600",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Vladimir Kozak",
+"tm_jogador": "148201",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Igor Sergeev",
+"tm_jogador": "185372",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 21,
+"data": "2017-09-16",
+"m": "Sogdiana Jizzakh",
+"v": "FC Qizilqum ",
+"gm": 1,
+"gv": 1,
+"tm_id": "2923481",
+"lances": [
+{
+"lado": "away",
+"jogador": "Fayzullo Kambarov",
+"tm_jogador": "492579",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Sanzhar Rashidov",
+"tm_jogador": "494094",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Akramzhon Bakhritdinov",
+"tm_jogador": "325518",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 21,
+"data": "2017-09-17",
+"m": "FC Olmaliq",
+"v": "FK Obod Tashkent",
+"gm": 1,
+"gv": 0,
+"tm_id": "2923479",
+"lances": [
+{
+"lado": "home",
+"jogador": "Dilshod Juraev",
+"tm_jogador": "217897",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2017-09-21",
+"m": "Shurtan Guzar",
+"v": "Navbahor Namangan",
+"gm": 3,
+"gv": 3,
+"tm_id": "2926743",
+"lances": [
+{
+"lado": "away",
+"jogador": "Ruzimboy Akhmedov",
+"tm_jogador": "172305",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Igor Taran",
+"tm_jogador": "161738",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Laziz Ubaydullaev",
+"tm_jogador": "311953",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Jasur Kholturaev",
+"tm_jogador": "527927",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Giyoszhon Komilov",
+"tm_jogador": "493590",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Ruzimboy Akhmedov",
+"tm_jogador": "172305",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+3
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2017-09-21",
+"m": "Lokomotiv Tashkent",
+"v": "Pakhtakor Tashkent",
+"gm": 0,
+"gv": 1,
+"tm_id": "2926744",
+"lances": [
+{
+"lado": "away",
+"jogador": "Marko Simic",
+"tm_jogador": "102284",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2017-09-21",
+"m": "Dinamo Samarqand",
+"v": "Bunyodkor Tashkent",
+"gm": 0,
+"gv": 2,
+"tm_id": "2926745",
+"lances": [
+{
+"lado": "away",
+"jogador": "Rustam Ashurmatov",
+"tm_jogador": "288883",
+"minuto": 4,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Rustam Ashurmatov",
+"tm_jogador": "288883",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2017-09-22",
+"m": "Mash'al Mubarek",
+"v": "FK Buxoro",
+"gm": 1,
+"gv": 1,
+"tm_id": "2926746",
+"lances": [
+{
+"lado": "home",
+"jogador": "Shakhzod Shaymanov",
+"tm_jogador": "492566",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Ivan Nagaev",
+"tm_jogador": "127755",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2017-09-22",
+"m": "Metallurg Bekabad",
+"v": "FC Kokand 1912",
+"gm": 3,
+"gv": 0,
+"tm_id": "2926747",
+"lances": [
+{
+"lado": "home",
+"jogador": "Islom Isakzhanov",
+"tm_jogador": "493747",
+"minuto": 15,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Murod Kholmukhammedov",
+"tm_jogador": "127744",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Zokhid Abdullaev",
+"tm_jogador": "435652",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2017-09-22",
+"m": "Neftchi Fergana",
+"v": "Sogdiana Jizzakh",
+"gm": 1,
+"gv": 1,
+"tm_id": "2926748",
+"lances": [
+{
+"lado": "away",
+"jogador": "Azamat Isroilov",
+"tm_jogador": "372601",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Sherzod Khakimov",
+"tm_jogador": "212487",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2017-09-22",
+"m": "FC Qizilqum ",
+"v": "FC Olmaliq",
+"gm": 2,
+"gv": 2,
+"tm_id": "2926749",
+"lances": [
+{
+"lado": "away",
+"jogador": "Vladislav Kosmynin",
+"tm_jogador": "194381",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Samandar Shodmonov",
+"tm_jogador": "212501",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Igor Jelic",
+"tm_jogador": "85105",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Akramzhon Bakhritdinov",
+"tm_jogador": "325518",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2017-09-22",
+"m": "FK Obod Tashkent",
+"v": "Nasaf Qarshi",
+"gm": 0,
+"gv": 6,
+"tm_id": "2926750",
+"lances": [
+{
+"lado": "away",
+"jogador": "Farrukh Sayfiev",
+"tm_jogador": "212499",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Doniyor Narzullaev",
+"tm_jogador": "431914",
+"minuto": 32,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Bakhrom Abdurakhimov",
+"tm_jogador": "360225",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Dragan Ceran",
+"tm_jogador": "35976",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+4
+]
+},
+{
+"lado": "away",
+"jogador": "Bobur Abdikholikov",
+"tm_jogador": "431912",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+5
+]
+},
+{
+"lado": "away",
+"jogador": "Bobur Abdikholikov",
+"tm_jogador": "431912",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+6
+]
+}
+]
+},
+{
+"rodada": 23,
+"data": "2017-09-29",
+"m": "FK Obod Tashkent",
+"v": "Lokomotiv Tashkent",
+"gm": 1,
+"gv": 3,
+"tm_id": "2926751",
+"lances": [
+{
+"lado": "away",
+"jogador": "Sardor Mirzaev",
+"tm_jogador": "127751",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Marat Bikmaev",
+"tm_jogador": "24983",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Sanzhar Shaakhmedov",
+"tm_jogador": "359784",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Alisher Mirzaev",
+"tm_jogador": "355871",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+}
+]
+},
+{
+"rodada": 23,
+"data": "2017-09-30",
+"m": "Bunyodkor Tashkent",
+"v": "Mash'al Mubarek",
+"gm": 4,
+"gv": 0,
+"tm_id": "2926752",
+"lances": [
+{
+"lado": "home",
+"jogador": "Shokhruz Norkhonov",
+"tm_jogador": "459554",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Otabek Shukurov",
+"tm_jogador": "294525",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Dostonbek Khamdamov",
+"tm_jogador": "294502",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Otabek Shukurov",
+"tm_jogador": "294525",
+"minuto": 37,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+}
+]
+},
+{
+"rodada": 23,
+"data": "2017-09-30",
+"m": "FK Buxoro",
+"v": "Metallurg Bekabad",
+"gm": 2,
+"gv": 2,
+"tm_id": "2926753",
+"lances": [
+{
+"lado": "home",
+"jogador": "Bobur Amonov",
+"tm_jogador": "208181",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Ergash Ismoilov",
+"tm_jogador": "493262",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Murod Toshmatov",
+"tm_jogador": "487332",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Ayubkhon Numonov",
+"tm_jogador": "493745",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 23,
+"data": "2017-09-30",
+"m": "FC Kokand 1912",
+"v": "Shurtan Guzar",
+"gm": 4,
+"gv": 1,
+"tm_id": "2926754",
+"lances": [
+{
+"lado": "home",
+"jogador": "Sukhrob Berdiev",
+"tm_jogador": "427893",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Sukhrob Berdiev",
+"tm_jogador": "427893",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Javokhir Sidikov",
+"tm_jogador": "288957",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Filip Rajevac",
+"tm_jogador": "261960",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Igor Taran",
+"tm_jogador": "161738",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+}
+]
+},
+{
+"rodada": 23,
+"data": "2017-09-30",
+"m": "Sogdiana Jizzakh",
+"v": "Dinamo Samarqand",
+"gm": 0,
+"gv": 0,
+"tm_id": "2926755",
+"lances": [
+{
+"lado": "home",
+"jogador": "Elyor Orifov",
+"tm_jogador": "494099",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Adnan Orahovac",
+"tm_jogador": "191702",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 23,
+"data": "2017-09-30",
+"m": "FC Olmaliq",
+"v": "Neftchi Fergana",
+"gm": 1,
+"gv": 2,
+"tm_id": "2926756",
+"lances": [
+{
+"lado": "away",
+"jogador": "Muzaffar Muzaffarov",
+"tm_jogador": "493446",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Vladislav Kosmynin",
+"tm_jogador": "194381",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Muzaffar Muzaffarov",
+"tm_jogador": "493446",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 23,
+"data": "2017-09-30",
+"m": "Nasaf Qarshi",
+"v": "FC Qizilqum ",
+"gm": 2,
+"gv": 0,
+"tm_id": "2926757",
+"lances": [
+{
+"lado": "home",
+"jogador": "Bakhrom Abdurakhimov",
+"tm_jogador": "360225",
+"minuto": 1,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Igor Golban",
+"tm_jogador": "128936",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 23,
+"data": "2017-10-01",
+"m": "Navbahor Namangan",
+"v": "Pakhtakor Tashkent",
+"gm": 2,
+"gv": 0,
+"tm_id": "2926758",
+"lances": [
+{
+"lado": "home",
+"jogador": "Mirzokhid Gofurov",
+"tm_jogador": "358097",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Ruzimboy Akhmedov",
+"tm_jogador": "172305",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 24,
+"data": "2017-10-13",
+"m": "Dinamo Samarqand",
+"v": "FC Olmaliq",
+"gm": 1,
+"gv": 0,
+"tm_id": "2931130",
+"lances": [
+{
+"lado": "away",
+"jogador": "Vusol Magerramov",
+"tm_jogador": "500286",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Iskander Kholmirzaev",
+"tm_jogador": "500284",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 24,
+"data": "2017-10-13",
+"m": "Lokomotiv Tashkent",
+"v": "Navbahor Namangan",
+"gm": 2,
+"gv": 0,
+"tm_id": "2931131",
+"lances": [
+{
+"lado": "home",
+"jogador": "Marat Bikmaev",
+"tm_jogador": "24983",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Salim Mustafoev",
+"tm_jogador": "208180",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 24,
+"data": "2017-10-13",
+"m": "Mash'al Mubarek",
+"v": "Sogdiana Jizzakh",
+"gm": 0,
+"gv": 0,
+"tm_id": "2931132",
+"lances": []
+},
+{
+"rodada": 24,
+"data": "2017-10-13",
+"m": "Neftchi Fergana",
+"v": "Nasaf Qarshi",
+"gm": 0,
+"gv": 3,
+"tm_id": "2931133",
+"lances": [
+{
+"lado": "away",
+"jogador": "Aziz Ganiev",
+"tm_jogador": "431911",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Bobur Abdikholikov",
+"tm_jogador": "431912",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Shakhboz Erkinov",
+"tm_jogador": "107349",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+}
+]
+},
+{
+"rodada": 24,
+"data": "2017-10-14",
+"m": "Metallurg Bekabad",
+"v": "Bunyodkor Tashkent",
+"gm": 1,
+"gv": 1,
+"tm_id": "2931135",
+"lances": [
+{
+"lado": "home",
+"jogador": "Zokhid Abdullaev",
+"tm_jogador": "435652",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Farrukh Ikromov",
+"tm_jogador": "510598",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 24,
+"data": "2017-10-14",
+"m": "Pakhtakor Tashkent",
+"v": "FC Kokand 1912",
+"gm": 2,
+"gv": 0,
+"tm_id": "2931136",
+"lances": [
+{
+"lado": "home",
+"jogador": "Sukhrob Nurullaev",
+"tm_jogador": "355876",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Tiago Bezerra",
+"tm_jogador": "75207",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 24,
+"data": "2017-10-14",
+"m": "Shurtan Guzar",
+"v": "FK Buxoro",
+"gm": 2,
+"gv": 3,
+"tm_id": "2931137",
+"lances": [
+{
+"lado": "away",
+"jogador": "Javokhir Kakhramonov",
+"tm_jogador": "494128",
+"minuto": 1,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Ergash Ismoilov",
+"tm_jogador": "493262",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Ivan Nagaev",
+"tm_jogador": "127755",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Otabek Narzullaev",
+"tm_jogador": "493728",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Jasur Kholturaev",
+"tm_jogador": "527927",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+3
+]
+}
+]
+},
+{
+"rodada": 24,
+"data": "2017-11-03",
+"m": "FC Qizilqum ",
+"v": "FK Obod Tashkent",
+"gm": 3,
+"gv": 0,
+"tm_id": "2931134",
+"lances": []
+},
+{
+"rodada": 25,
+"data": "2017-10-20",
+"m": "FC Olmaliq",
+"v": "Mash'al Mubarek",
+"gm": 2,
+"gv": 1,
+"tm_id": "2934461",
+"lances": [
+{
+"lado": "away",
+"jogador": "Avaz Agaliev",
+"tm_jogador": "492564",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Shokhnazar Norbekov",
+"tm_jogador": "496339",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Vladislav Kosmynin",
+"tm_jogador": "194381",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 25,
+"data": "2017-10-20",
+"m": "FK Obod Tashkent",
+"v": "Neftchi Fergana",
+"gm": 0,
+"gv": 3,
+"tm_id": "2934462",
+"lances": []
+},
+{
+"rodada": 25,
+"data": "2017-10-20",
+"m": "FC Qizilqum ",
+"v": "Lokomotiv Tashkent",
+"gm": 0,
+"gv": 2,
+"tm_id": "2934463",
+"lances": [
+{
+"lado": "away",
+"jogador": "Marat Bikmaev",
+"tm_jogador": "24983",
+"minuto": 5,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Sanzhar Shaakhmedov",
+"tm_jogador": "359784",
+"minuto": 32,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 25,
+"data": "2017-10-20",
+"m": "Sogdiana Jizzakh",
+"v": "Metallurg Bekabad",
+"gm": 3,
+"gv": 2,
+"tm_id": "2934464",
+"lances": [
+{
+"lado": "home",
+"jogador": "Izzatilla Abdullaev",
+"tm_jogador": "288877",
+"minuto": 37,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Ayubkhon Numonov",
+"tm_jogador": "493745",
+"minuto": 46,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Sanzhar Rashidov",
+"tm_jogador": "494094",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Ikhtiyor Toshpulatov",
+"tm_jogador": "261848",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Izzatilla Abdullaev",
+"tm_jogador": "288877",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Alisher Zievuddinov",
+"tm_jogador": "494357",
+"minuto": 90,
+"acrescimo": 5,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+}
+]
+},
+{
+"rodada": 25,
+"data": "2017-10-20",
+"m": "Nasaf Qarshi",
+"v": "Dinamo Samarqand",
+"gm": 3,
+"gv": 0,
+"tm_id": "2934460",
+"lances": [
+{
+"lado": "home",
+"jogador": "Dragan Ceran",
+"tm_jogador": "35976",
+"minuto": 11,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Bobur Abdikholikov",
+"tm_jogador": "431912",
+"minuto": 29,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Bakhrom Abdurakhimov",
+"tm_jogador": "360225",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 25,
+"data": "2017-10-21",
+"m": "FC Kokand 1912",
+"v": "Navbahor Namangan",
+"gm": 2,
+"gv": 0,
+"tm_id": "2934467",
+"lances": [
+{
+"lado": "away",
+"jogador": "Oybek Kilichev",
+"tm_jogador": "127747",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Darko Gojkovic",
+"tm_jogador": "84801",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Javokhir Sidikov",
+"tm_jogador": "288957",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 25,
+"data": "2017-10-21",
+"m": "Bunyodkor Tashkent",
+"v": "Shurtan Guzar",
+"gm": 3,
+"gv": 1,
+"tm_id": "2934465",
+"lances": [
+{
+"lado": "home",
+"jogador": "Vokhid Shodiev",
+"tm_jogador": "299318",
+"minuto": 14,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Mirzhamol Kosimov",
+"tm_jogador": "319512",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Ruslan Melziddinov",
+"tm_jogador": "90225",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Rustam Ashurmatov",
+"tm_jogador": "288883",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 25,
+"data": "2017-10-21",
+"m": "FK Buxoro",
+"v": "Pakhtakor Tashkent",
+"gm": 0,
+"gv": 2,
+"tm_id": "2934466",
+"lances": [
+{
+"lado": "away",
+"jogador": "Igor Sergeev",
+"tm_jogador": "185372",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Tiago Bezerra",
+"tm_jogador": "75207",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 26,
+"data": "2017-10-25",
+"m": "Lokomotiv Tashkent",
+"v": "FC Kokand 1912",
+"gm": 3,
+"gv": 0,
+"tm_id": "2934468",
+"lances": [
+{
+"lado": "home",
+"jogador": "Akmal Kholmuradov",
+"tm_jogador": "148202",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Marat Bikmaev",
+"tm_jogador": "24983",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Sanzhar Shaakhmedov",
+"tm_jogador": "359784",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 26,
+"data": "2017-10-26",
+"m": "Dinamo Samarqand",
+"v": "FK Obod Tashkent",
+"gm": 3,
+"gv": 0,
+"tm_id": "2934469",
+"lances": []
+},
+{
+"rodada": 26,
+"data": "2017-10-26",
+"m": "Mash'al Mubarek",
+"v": "Nasaf Qarshi",
+"gm": 1,
+"gv": 2,
+"tm_id": "2934470",
+"lances": [
+{
+"lado": "away",
+"jogador": "Bobur Abdikholikov",
+"tm_jogador": "431912",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Dragan Ceran",
+"tm_jogador": "35976",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Shakhzod Shaymanov",
+"tm_jogador": "492566",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Sardor Abduraimov",
+"tm_jogador": "492567",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 26,
+"data": "2017-10-26",
+"m": "Metallurg Bekabad",
+"v": "FC Olmaliq",
+"gm": 3,
+"gv": 2,
+"tm_id": "2934471",
+"lances": [
+{
+"lado": "home",
+"jogador": "Mukhammadodil Kakhramonov",
+"tm_jogador": "501842",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Gulyamkhaydar Gulyamov",
+"tm_jogador": "493437",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Islom Isakzhanov",
+"tm_jogador": "493747",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Sirozhiddin Allaev",
+"tm_jogador": "533963",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Vladislav Kosmynin",
+"tm_jogador": "194381",
+"minuto": 90,
+"acrescimo": 5,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+}
+]
+},
+{
+"rodada": 26,
+"data": "2017-10-26",
+"m": "Navbahor Namangan",
+"v": "FK Buxoro",
+"gm": 1,
+"gv": 0,
+"tm_id": "2934472",
+"lances": [
+{
+"lado": "home",
+"jogador": "Azizbek Turgunboev",
+"tm_jogador": "493593",
+"minuto": 11,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 26,
+"data": "2017-10-26",
+"m": "Neftchi Fergana",
+"v": "FC Qizilqum ",
+"gm": 2,
+"gv": 0,
+"tm_id": "2934473",
+"lances": [
+{
+"lado": "home",
+"jogador": "Muydin Mamazulumov",
+"tm_jogador": "485420",
+"minuto": 7,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Shukurali Pulatov",
+"tm_jogador": "212496",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Muydin Mamazulumov",
+"tm_jogador": "485420",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 26,
+"data": "2017-10-26",
+"m": "Pakhtakor Tashkent",
+"v": "Bunyodkor Tashkent",
+"gm": 1,
+"gv": 0,
+"tm_id": "2934474",
+"lances": [
+{
+"lado": "home",
+"jogador": "Kamoliddin Tadzhiev",
+"tm_jogador": "114548",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 26,
+"data": "2017-10-27",
+"m": "Shurtan Guzar",
+"v": "Sogdiana Jizzakh",
+"gm": 3,
+"gv": 1,
+"tm_id": "2934475",
+"lances": [
+{
+"lado": "home",
+"jogador": "Laziz Ubaydullaev",
+"tm_jogador": "311953",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Jasur Kholturaev",
+"tm_jogador": "527927",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Otabek Valizhonov",
+"tm_jogador": "208186",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Evgeniy Kochnev",
+"tm_jogador": "525903",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 27,
+"data": "2017-11-03",
+"m": "Bunyodkor Tashkent",
+"v": "Navbahor Namangan",
+"gm": 2,
+"gv": 2,
+"tm_id": "2943003",
+"lances": [
+{
+"lado": "home",
+"jogador": "Dostonbek Khamdamov",
+"tm_jogador": "294502",
+"minuto": 15,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Azizbek Turgunboev",
+"tm_jogador": "493593",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Vokhid Shodiev",
+"tm_jogador": "299318",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Azam Aliev",
+"tm_jogador": "493591",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 27,
+"data": "2017-11-03",
+"m": "Neftchi Fergana",
+"v": "Lokomotiv Tashkent",
+"gm": 0,
+"gv": 0,
+"tm_id": "2943004",
+"lances": []
+},
+{
+"rodada": 27,
+"data": "2017-11-03",
+"m": "Sogdiana Jizzakh",
+"v": "Pakhtakor Tashkent",
+"gm": 0,
+"gv": 1,
+"tm_id": "2943005",
+"lances": [
+{
+"lado": "away",
+"jogador": "Igor Sergeev",
+"tm_jogador": "185372",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 27,
+"data": "2017-11-04",
+"m": "FK Buxoro",
+"v": "FC Kokand 1912",
+"gm": 2,
+"gv": 2,
+"tm_id": "2943006",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ergash Ismoilov",
+"tm_jogador": "493262",
+"minuto": 7,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Sukhrob Berdiev",
+"tm_jogador": "427893",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Ivor Weitzer",
+"tm_jogador": "50695",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Murod Kholmukhammedov",
+"tm_jogador": "127744",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 27,
+"data": "2017-11-04",
+"m": "Nasaf Qarshi",
+"v": "Metallurg Bekabad",
+"gm": 2,
+"gv": 0,
+"tm_id": "2943007",
+"lances": [
+{
+"lado": "home",
+"jogador": "Dragan Ceran",
+"tm_jogador": "35976",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Bakhrom Abdurakhimov",
+"tm_jogador": "360225",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 27,
+"data": "2017-11-04",
+"m": "FC Olmaliq",
+"v": "Shurtan Guzar",
+"gm": 3,
+"gv": 1,
+"tm_id": "2943008",
+"lances": [
+{
+"lado": "home",
+"jogador": "Zafar Polvonov",
+"tm_jogador": "84221",
+"minuto": 3,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Shokhnazar Norbekov",
+"tm_jogador": "496339",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Gulyamkhaydar Gulyamov",
+"tm_jogador": "493437",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Evgeniy Kochnev",
+"tm_jogador": "525903",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 27,
+"data": "2017-11-04",
+"m": "FK Obod Tashkent",
+"v": "Mash'al Mubarek",
+"gm": 0,
+"gv": 3,
+"tm_id": "2943009",
+"lances": []
+},
+{
+"rodada": 27,
+"data": "2017-11-04",
+"m": "FC Qizilqum ",
+"v": "Dinamo Samarqand",
+"gm": 1,
+"gv": 0,
+"tm_id": "2943010",
+"lances": [
+{
+"lado": "home",
+"jogador": "Samandar Shodmonov",
+"tm_jogador": "212501",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 28,
+"data": "2017-11-08",
+"m": "Metallurg Bekabad",
+"v": "FK Obod Tashkent",
+"gm": 3,
+"gv": 0,
+"tm_id": "2950874",
+"lances": []
+},
+{
+"rodada": 28,
+"data": "2017-11-08",
+"m": "Dinamo Samarqand",
+"v": "Neftchi Fergana",
+"gm": 1,
+"gv": 0,
+"tm_id": "2950870",
+"lances": [
+{
+"lado": "home",
+"jogador": "Adnan Orahovac",
+"tm_jogador": "191702",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 28,
+"data": "2017-11-08",
+"m": "Lokomotiv Tashkent",
+"v": "FK Buxoro",
+"gm": 2,
+"gv": 0,
+"tm_id": "2950871",
+"lances": [
+{
+"lado": "home",
+"jogador": "Sardor Mirzaev",
+"tm_jogador": "127751",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Murodbek Bobojonov",
+"tm_jogador": "451115",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 28,
+"data": "2017-11-08",
+"m": "Mash'al Mubarek",
+"v": "FC Qizilqum ",
+"gm": 4,
+"gv": 0,
+"tm_id": "2950872",
+"lances": [
+{
+"lado": "home",
+"jogador": "Igor Tymonyuk",
+"tm_jogador": "281189",
+"minuto": 15,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Nikita Pavlenko",
+"tm_jogador": "416983",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Khumoyun Murtazoev",
+"tm_jogador": "492573",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Shakhzod Shaymanov",
+"tm_jogador": "492566",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+}
+]
+},
+{
+"rodada": 28,
+"data": "2017-11-08",
+"m": "Navbahor Namangan",
+"v": "Sogdiana Jizzakh",
+"gm": 4,
+"gv": 1,
+"tm_id": "2950873",
+"lances": [
+{
+"lado": "home",
+"jogador": "Azam Aliev",
+"tm_jogador": "493591",
+"minuto": 29,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Nemanja Jovanovic",
+"tm_jogador": "47878",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Sanzhar Rashidov",
+"tm_jogador": "494094",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Azizbek Turgunboev",
+"tm_jogador": "493593",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Abbos Otakhonov",
+"tm_jogador": "318061",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+}
+]
+},
+{
+"rodada": 28,
+"data": "2017-11-09",
+"m": "FC Kokand 1912",
+"v": "Bunyodkor Tashkent",
+"gm": 2,
+"gv": 5,
+"tm_id": "2950875",
+"lances": [
+{
+"lado": "away",
+"jogador": "Mirzhamol Kosimov",
+"tm_jogador": "319512",
+"minuto": 5,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Sukhrob Berdiev",
+"tm_jogador": "427893",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Dilshod Akhmadaliev",
+"tm_jogador": "427878",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Anvar Gofurov",
+"tm_jogador": "63619",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Otabek Shukurov",
+"tm_jogador": "294525",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+4
+]
+},
+{
+"lado": "away",
+"jogador": "Shokhrukh Gadoev",
+"tm_jogador": "212463",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+5
+]
+},
+{
+"lado": "home",
+"jogador": "Javokhir Sidikov",
+"tm_jogador": "288957",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+5
+]
+}
+]
+},
+{
+"rodada": 28,
+"data": "2017-11-09",
+"m": "Pakhtakor Tashkent",
+"v": "FC Olmaliq",
+"gm": 2,
+"gv": 0,
+"tm_id": "2950876",
+"lances": [
+{
+"lado": "home",
+"jogador": "Marko Simic",
+"tm_jogador": "102284",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Igor Sergeev",
+"tm_jogador": "185372",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 28,
+"data": "2017-11-09",
+"m": "Nasaf Qarshi",
+"v": "Shurtan Guzar",
+"gm": 3,
+"gv": 0,
+"tm_id": "2950877",
+"lances": [
+{
+"lado": "home",
+"jogador": "Shakhboz Erkinov",
+"tm_jogador": "107349",
+"minuto": 3,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Dragan Ceran",
+"tm_jogador": "35976",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Shakhboz Erkinov",
+"tm_jogador": "107349",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 29,
+"data": "2017-11-19",
+"m": "FK Obod Tashkent",
+"v": "Shurtan Guzar",
+"gm": 0,
+"gv": 3,
+"tm_id": "2950882",
+"lances": []
+},
+{
+"rodada": 29,
+"data": "2017-11-19",
+"m": "Neftchi Fergana",
+"v": "Mash'al Mubarek",
+"gm": 2,
+"gv": 1,
+"tm_id": "2950878",
+"lances": [
+{
+"lado": "home",
+"jogador": "Muydin Mamazulumov",
+"tm_jogador": "485420",
+"minuto": 7,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Shakhzod Shaymanov",
+"tm_jogador": "492566",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Avazbek Ulmasaliev",
+"tm_jogador": "538764",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 29,
+"data": "2017-11-19",
+"m": "FC Olmaliq",
+"v": "Navbahor Namangan",
+"gm": 2,
+"gv": 1,
+"tm_id": "2950879",
+"lances": [
+{
+"lado": "home",
+"jogador": "Sanzhar Rikhsiboev",
+"tm_jogador": "494117",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Igor Jelic",
+"tm_jogador": "85105",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Oston Urunov",
+"tm_jogador": "492556",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 29,
+"data": "2017-11-19",
+"m": "FC Qizilqum ",
+"v": "Metallurg Bekabad",
+"gm": 2,
+"gv": 1,
+"tm_id": "2950880",
+"lances": [
+{
+"lado": "home",
+"jogador": "Mirjalol Kasimov",
+"tm_jogador": "552744",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Mukhammadzhon Sultanov",
+"tm_jogador": "527904",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Artur Gevorkyan",
+"tm_jogador": "148199",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 29,
+"data": "2017-11-19",
+"m": "Sogdiana Jizzakh",
+"v": "FC Kokand 1912",
+"gm": 2,
+"gv": 1,
+"tm_id": "2950881",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ikhtiyor Toshpulatov",
+"tm_jogador": "261848",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Murod Kholmukhammedov",
+"tm_jogador": "127744",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Umidzhon Kodirov",
+"tm_jogador": "493448",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Umidzhon Kodirov",
+"tm_jogador": "493448",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Azamat Isroilov",
+"tm_jogador": "372601",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 29,
+"data": "2017-11-19",
+"m": "Bunyodkor Tashkent",
+"v": "FK Buxoro",
+"gm": 3,
+"gv": 0,
+"tm_id": "2950883",
+"lances": [
+{
+"lado": "home",
+"jogador": "Shokhrukh Gadoev",
+"tm_jogador": "212463",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Shokhrukh Gadoev",
+"tm_jogador": "212463",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Islomzhon Kobilov",
+"tm_jogador": "486760",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 29,
+"data": "2017-11-19",
+"m": "Dinamo Samarqand",
+"v": "Lokomotiv Tashkent",
+"gm": 1,
+"gv": 5,
+"tm_id": "2950884",
+"lances": [
+{
+"lado": "away",
+"jogador": "Marat Bikmaev",
+"tm_jogador": "24983",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Marat Bikmaev",
+"tm_jogador": "24983",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Adnan Orahovac",
+"tm_jogador": "191702",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Sanzhar Shaakhmedov",
+"tm_jogador": "359784",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Jaloliddin Masharipov",
+"tm_jogador": "274536",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+4
+]
+},
+{
+"lado": "away",
+"jogador": "Marat Bikmaev",
+"tm_jogador": "24983",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+5
+]
+}
+]
+},
+{
+"rodada": 29,
+"data": "2017-11-19",
+"m": "Nasaf Qarshi",
+"v": "Pakhtakor Tashkent",
+"gm": 4,
+"gv": 0,
+"tm_id": "2950885",
+"lances": [
+{
+"lado": "home",
+"jogador": "Bobur Abdikholikov",
+"tm_jogador": "431912",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Dragan Ceran",
+"tm_jogador": "35976",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Bakhrom Abdurakhimov",
+"tm_jogador": "360225",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Dragan Ceran",
+"tm_jogador": "35976",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+}
+]
+},
+{
+"rodada": 30,
+"data": "2017-11-25",
+"m": "Pakhtakor Tashkent",
+"v": "FK Obod Tashkent",
+"gm": 3,
+"gv": 0,
+"tm_id": "2950891",
+"lances": []
+},
+{
+"rodada": 30,
+"data": "2017-11-25",
+"m": "Mash'al Mubarek",
+"v": "Dinamo Samarqand",
+"gm": 1,
+"gv": 0,
+"tm_id": "2950892",
+"lances": [
+{
+"lado": "home",
+"jogador": "Zafar Turaev",
+"tm_jogador": "492570",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 30,
+"data": "2017-11-25",
+"m": "FK Buxoro",
+"v": "Sogdiana Jizzakh",
+"gm": 1,
+"gv": 0,
+"tm_id": "2950893",
+"lances": [
+{
+"lado": "home",
+"jogador": "Azamat Allaniyozov",
+"tm_jogador": "212473",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 30,
+"data": "2017-11-25",
+"m": "FC Kokand 1912",
+"v": "FC Olmaliq",
+"gm": 1,
+"gv": 2,
+"tm_id": "2950894",
+"lances": [
+{
+"lado": "away",
+"jogador": "Shokhnazar Norbekov",
+"tm_jogador": "496339",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Andrey Sidorov",
+"tm_jogador": "355877",
+"minuto": 11,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Zafar Polvonov",
+"tm_jogador": "84221",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 30,
+"data": "2017-11-25",
+"m": "Metallurg Bekabad",
+"v": "Neftchi Fergana",
+"gm": 1,
+"gv": 0,
+"tm_id": "2950895",
+"lances": [
+{
+"lado": "home",
+"jogador": "Zokhid Abdullaev",
+"tm_jogador": "435652",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 30,
+"data": "2017-11-25",
+"m": "Navbahor Namangan",
+"v": "Nasaf Qarshi",
+"gm": 1,
+"gv": 0,
+"tm_id": "2950896",
+"lances": [
+{
+"lado": "home",
+"jogador": "Darko Stanojevic",
+"tm_jogador": "69319",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 30,
+"data": "2017-11-25",
+"m": "Shurtan Guzar",
+"v": "FC Qizilqum ",
+"gm": 1,
+"gv": 1,
+"tm_id": "2950897",
+"lances": [
+{
+"lado": "away",
+"jogador": "Samandar Shodmonov",
+"tm_jogador": "212501",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Otabek Narzullaev",
+"tm_jogador": "493728",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 30,
+"data": "2017-11-26",
+"m": "Lokomotiv Tashkent",
+"v": "Bunyodkor Tashkent",
+"gm": 3,
+"gv": 2,
+"tm_id": "2950898",
+"lances": [
+{
+"lado": "home",
+"jogador": "Sardor Mirzaev",
+"tm_jogador": "127751",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Dostonbek Khamdamov",
+"tm_jogador": "294502",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Benito",
+"tm_jogador": "491960",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Marat Bikmaev",
+"tm_jogador": "24983",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Akramzhon Komilov",
+"tm_jogador": "288933",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+}
+]
+}
+]

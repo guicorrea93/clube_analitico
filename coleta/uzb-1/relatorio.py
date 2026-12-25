@@ -36,7 +36,14 @@ muitas); ogol (competição "liga-usbequistao", jogos de 2008 em diante: `data/c
 resultados, e os artigos dos clubes, em `data/coleta/uzb-1/wikipedia/`); fontes novas da 1ª revisão (16/12/2026),
 usadas nas correções de 24/12: Wikipédia em russo (artigos das temporadas, com a matriz de resultados, a lista de jogos,
 a tabela e os artilheiros, em `data/coleta/uzb-1/wikipedia/ru/`) e o calendário do transfermarkt (2007 a 2026,
-`data/coleta/uzb-1/transfermarkt/`, extraído das páginas de `data/cache/tm-uzb-1/`).
+`data/coleta/uzb-1/transfermarkt/`, extraído das páginas de `data/cache/tm-uzb-1/`). Fontes novas das pendências de
+fonte de 25/12/2026: o site da liga (PFL, `pfl.uz`, API `api.pfl.uz/v1/web`: 2016 e 2018 a 2026, com estádio, público,
+hora de início, gols e cartões; `coleta/uzb-1/baixar_pfl.py`, resumo em `data/coleta/uzb-1/pfl/`, respostas em
+`data/cache/pfl-uzb-1/`); as rodadas do transfermarkt com os autores dos gols (2007 a 2026;
+`coleta/uzb-1/baixar_tm_gols.py`, `transfermarkt/gols_<ano - 1>.json`, páginas em `data/cache/tm-uzb-1/`); a lista de
+artilheiros da RSSSF (`rsssf/oeztops.html`) e as páginas de temporada do Bunyodkor e do Pakhtakor na Wikipédia en
+(`wikipedia/clubes/*_season.txt`: a data do Lokomotiv x Bunyodkor de 2017 e a conferência da hora do site,
+`coleta/uzb-1/conferir_hora.py`).
 
 **Clubes:** {n_cl}, todos do Uzbequistão. Nome atual (ou o último), na grafia da Wikipédia em inglês, sem "FC"/"FK".
 Identidade pela regra D-29 a, pelos artigos dos clubes e pelas listas da RSSSF (motivos no
@@ -55,13 +62,17 @@ discorda da RSSSF ou da matriz da Wikipédia, fica o placar que fecha a tabela d
 vale a que o transfermarkt confirma, e sem ele a da RSSSF quando a do ogol é a do dia seguinte ou põe um clube em dois
 jogos no dia; os autores e o público da RSSSF entram também nos jogos do ogol (mesmo placar). Em 1996, 1997, 1999, 2000
 e 2001 os jogos que a RSSSF não tem vêm da matriz de resultados da Wikipédia ru, sem data (D-136). Rodada com
-cabeçalho de vários dias na RSSSF (1997 e 1998): o jogo fica sem data, com "data entre ..." na observação (D-228,
-25/12/2026). Correções com
+cabeçalho de vários dias na RSSSF (1997 e 1998, inclusive o "[Sep 30, Oct 1]" da rodada 27 de 1997, achado em 25/12): o
+jogo fica sem data, com "data entre ..." na observação (D-228, 25/12/2026). Autores dos gols: os da RSSSF; nos jogos sem
+eles, os do site da liga (2016 e 2018 a 2026) e depois os do transfermarkt (2007 a 2026), só com o mesmo placar e quando
+os gols somam o placar lado a lado (no transfermarkt, passo a passo). Estádio, público e cartões: o site da liga, nos jogos
+de mesmo placar (o público da RSSSF fica onde já havia). Correções com
 prova em `coleta/uzb-1/explicacoes.py`. Classificação: a tabela final da RSSSF, com o campeão em cima; em 2018, a dos
 dois grupos da segunda fase. Pontos por vitória tirados da tabela (2 até 1994, 3 de 1995 em diante). Rebaixado:
 "Relegated" na tabela da RSSSF; "Relegation Playoff" só quando o clube não está na edição seguinte; readmitidos sem a
 marca, com a nota (D-18 d); licença negada, desistências e exclusões com a nota da RSSSF. Artilheiro: a lista da RSSSF
-conferida com a Wikipédia ru (D-75) em 1995, 2000, 2004, 2005 e 2024; nas outras, a soma dos gols com autor quando ao
+conferida com a Wikipédia ru (D-75) em 1995, 2000, 2004, 2005 e 2024, e em 2003 a lista de artilheiros da RSSSF
+(`oeztops`), a ru e a en (Idiatullin e Mirxoldirshoyev, 26; a página da temporada dá 25 e 21); nas outras, a soma dos gols com autor quando ao
 menos 95% dos gols têm autor.
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF (em 1992, 1994 e 1995 com os jogos dados sem gols, como
@@ -73,9 +84,12 @@ RSSSF e os que ficam contra a matriz da Wikipédia.
 rodadas de vários dias da RSSSF (D-228) e alguns da RSSSF ("[?]" em 1995 e o jogo dado Nurafshon 0-3 Neftchi).
 
 **Hora:** nenhuma. A do ogol não é a hora local (a diferença para a Wikipédia ru muda por temporada; UZB1-020) e saiu
-por decisão do Guilherme de 24/12/2026; volta quando houver fonte com a hora local conferida.
+por decisão do Guilherme de 24/12/2026; volta quando houver fonte com a hora local conferida. O site da liga (pfl.uz) tem
+a hora de início (UTC, de 2018 em diante), mas a conferência com as páginas de temporada do Bunyodkor e do Pakhtakor na
+Wikipédia en (`coleta/uzb-1/conferir_hora.py`, 25/12/2026) dá só cerca de 85% de horas iguais, e o site tem horas de
+lançamento ("00:16") em 2020: fica fora até o Guilherme decidir.
 
-**Resumo:** {n_j} jogos, {n_g} gols com autor; sem cartões (nenhuma fonte acessível os tem).
+**Resumo:** {n_j} jogos, {n_g} gols com autor ({por_fonte}); {n_c} cartões (site da liga); estádio em {n_e} jogos.
 """
 
 
@@ -92,7 +106,11 @@ def main() -> None:
     sem = [e["temporada"] for e in ed if not por[e["temporada"]]]
     tit = Counter(e["campeao"] for e in ed if e["campeao"])
     n_intervalo = sum(1 for p in part if "data entre " in p["observacao"])
+    cart = ler("cartoes")
+    fg = Counter(g["fonte"] for g in gols)
     out = [CABECALHO.format(n_ed=len(ed), n_cl=len(clubes), n_j=len(part), n_g=len(gols), n_intervalo=n_intervalo,
+                            por_fonte=", ".join(f"{f} {n}" for f, n in fg.most_common()), n_c=len(cart),
+                            n_e=sum(1 for p in part if p["estadio"]), n_h=sum(1 for p in part if p["hora"]),
                             titulos=", ".join(f"{c} {n}" for c, n in tit.most_common()),
                             sem_jogos=f"{len(sem)} ({', '.join(sem)})").strip(), "",
            "| Temporada | Clubes | Jogos | Gols | c/ autor | Fonte dos jogos | Campeão | Vice |", "|---|---|---|---|---|---|---|---|"]

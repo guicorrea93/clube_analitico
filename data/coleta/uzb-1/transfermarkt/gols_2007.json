@@ -1,0 +1,9923 @@
+[
+{
+"rodada": 1,
+"data": "2008-03-01",
+"m": "Pakhtakor Tashkent",
+"v": "Neftchi Fergana",
+"gm": 2,
+"gv": 0,
+"tm_id": "4582733",
+"lances": [
+{
+"lado": "home",
+"jogador": "Aleksandr Geynrikh",
+"tm_jogador": "15578",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Darko Markovic",
+"tm_jogador": "36118",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2008-03-01",
+"m": "Sogdiana Jizzakh",
+"v": "Uz DongJu Andijon",
+"gm": 1,
+"gv": 1,
+"tm_id": "4582734",
+"lances": [
+{
+"lado": "home",
+"jogador": "Numon Khasanov",
+"tm_jogador": "756373",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Vadim Lyubinskiy",
+"tm_jogador": "1313556",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2008-03-01",
+"m": "Nasaf Qarshi",
+"v": "Samarqand-Dinamo Samarqand",
+"gm": 1,
+"gv": 0,
+"tm_id": "4582735",
+"lances": [
+{
+"lado": "home",
+"jogador": "Zafar Kholmurodov",
+"tm_jogador": "856357",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2008-03-01",
+"m": "FK Buxoro",
+"v": "Lokomotiv Tashkent",
+"gm": 0,
+"gv": 0,
+"tm_id": "4582736",
+"lances": []
+},
+{
+"rodada": 1,
+"data": "2008-03-01",
+"m": "FC AGMK Olmaliq",
+"v": "Shurtan Guzar",
+"gm": 3,
+"gv": 0,
+"tm_id": "4582737",
+"lances": [
+{
+"lado": "home",
+"jogador": "Oleksandr Dyndikov",
+"tm_jogador": "143646",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Konstantin Kanin",
+"tm_jogador": "294351",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Bakhtiyor Tagaev",
+"tm_jogador": "1315087",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2008-03-01",
+"m": "Kyzylkum Zarafshan",
+"v": "Mash'al Mubarek",
+"gm": 0,
+"gv": 0,
+"tm_id": "4582738",
+"lances": []
+},
+{
+"rodada": 1,
+"data": "2008-03-01",
+"m": "FK Andijon",
+"v": "Metallurg Bekabad",
+"gm": 2,
+"gv": 0,
+"tm_id": "4582739",
+"lances": [
+{
+"lado": "home",
+"jogador": "Arturas Fomenka",
+"tm_jogador": "170228",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Ikromjon Ibragimov",
+"tm_jogador": "1315136",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2008-03-02",
+"m": "PFC Kuruvchi Tashkent",
+"v": "Navbahor Namangan",
+"gm": 1,
+"gv": 0,
+"tm_id": "4582740",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ulugbek Bakaev",
+"tm_jogador": "52163",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "2008-03-06",
+"m": "Uz DongJu Andijon",
+"v": "Pakhtakor Tashkent",
+"gm": 0,
+"gv": 1,
+"tm_id": "4971062",
+"lances": [
+{
+"lado": "away",
+"jogador": "Zaynitdin Tadzhiev",
+"tm_jogador": "86722",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Azizullo Makhmudov",
+"tm_jogador": "1516132",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 2,
+"data": "2008-03-06",
+"m": "Shurtan Guzar",
+"v": "FK Buxoro",
+"gm": 2,
+"gv": 1,
+"tm_id": "4971063",
+"lances": [
+{
+"lado": "away",
+"jogador": "Abdurazzak Juraev",
+"tm_jogador": "1247279",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Muzaffar Kholikov",
+"tm_jogador": "533012",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Alisher Yusupov",
+"tm_jogador": "84226",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Zafar Polvonov",
+"tm_jogador": "84221",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "2008-03-06",
+"m": "PFC Kuruvchi Tashkent",
+"v": "Neftchi Fergana",
+"gm": 3,
+"gv": 1,
+"tm_id": "4971064",
+"lances": [
+{
+"lado": "home",
+"jogador": "Server Djeparov",
+"tm_jogador": "63608",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Ulugbek Bakaev",
+"tm_jogador": "52163",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Ulugbek Bakaev",
+"tm_jogador": "52163",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Anvar Berdiev",
+"tm_jogador": "212475",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Penalty goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "2008-03-07",
+"m": "Navbahor Namangan",
+"v": "FK Andijon",
+"gm": 0,
+"gv": 0,
+"tm_id": "4971065",
+"lances": []
+},
+{
+"rodada": 2,
+"data": "2008-03-07",
+"m": "Lokomotiv Tashkent",
+"v": "Nasaf Qarshi",
+"gm": 0,
+"gv": 0,
+"tm_id": "4971066",
+"lances": []
+},
+{
+"rodada": 2,
+"data": "2008-03-07",
+"m": "Samarqand-Dinamo Samarqand",
+"v": "Sogdiana Jizzakh",
+"gm": 0,
+"gv": 1,
+"tm_id": "4971067",
+"lances": [
+{
+"lado": "away",
+"jogador": "Islom Choriev",
+"tm_jogador": "1574594",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "2008-03-07",
+"m": "Metallurg Bekabad",
+"v": "Kyzylkum Zarafshan",
+"gm": 1,
+"gv": 2,
+"tm_id": "4971068",
+"lances": [
+{
+"lado": "away",
+"jogador": "Odil Isabaev",
+"tm_jogador": "1247248",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Tulkin Mirzaev",
+"tm_jogador": "1247251",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Umid Abdurakhmanov",
+"tm_jogador": "1315105",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "2008-03-07",
+"m": "Mash'al Mubarek",
+"v": "FC AGMK Olmaliq",
+"gm": 2,
+"gv": 0,
+"tm_id": "4971069",
+"lances": [
+{
+"lado": "home",
+"jogador": "Rustam Kadyrov",
+"tm_jogador": "533013",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Rustam Kadyrov",
+"tm_jogador": "533013",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2008-03-29",
+"m": "FK Buxoro",
+"v": "Mash'al Mubarek",
+"gm": 0,
+"gv": 0,
+"tm_id": "4971070",
+"lances": []
+},
+{
+"rodada": 3,
+"data": "2008-03-29",
+"m": "Sogdiana Jizzakh",
+"v": "Lokomotiv Tashkent",
+"gm": 1,
+"gv": 0,
+"tm_id": "4971071",
+"lances": [
+{
+"lado": "home",
+"jogador": "Bekzod Abdumuminov",
+"tm_jogador": "1320859",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2008-03-29",
+"m": "FC AGMK Olmaliq",
+"v": "Metallurg Bekabad",
+"gm": 1,
+"gv": 0,
+"tm_id": "4971072",
+"lances": [
+{
+"lado": "home",
+"jogador": "Konstantin Kanin",
+"tm_jogador": "294351",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2008-03-29",
+"m": "Kyzylkum Zarafshan",
+"v": "Navbahor Namangan",
+"gm": 1,
+"gv": 1,
+"tm_id": "4971073",
+"lances": [
+{
+"lado": "away",
+"jogador": "Shukhrat Mirkholdirshoev",
+"tm_jogador": "557581",
+"minuto": 11,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Umid Isakov",
+"tm_jogador": "557582",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2008-03-29",
+"m": "Neftchi Fergana",
+"v": "Uz DongJu Andijon",
+"gm": 2,
+"gv": 0,
+"tm_id": "4971074",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ruslan Melziddinov",
+"tm_jogador": "90225",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Anvar Berdiev",
+"tm_jogador": "212475",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2008-03-29",
+"m": "Nasaf Qarshi",
+"v": "Shurtan Guzar",
+"gm": 2,
+"gv": 0,
+"tm_id": "4971075",
+"lances": [
+{
+"lado": "home",
+"jogador": "Zafar Kholmurodov",
+"tm_jogador": "856357",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Ruzikul Berdiev",
+"tm_jogador": "1224209",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2008-03-30",
+"m": "FK Andijon",
+"v": "PFC Kuruvchi Tashkent",
+"gm": 0,
+"gv": 1,
+"tm_id": "4971076",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ibrokhim Otakhonov",
+"tm_jogador": "661057",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Anvarjon Soliev",
+"tm_jogador": "88732",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2008-03-30",
+"m": "Pakhtakor Tashkent",
+"v": "Samarqand-Dinamo Samarqand",
+"gm": 1,
+"gv": 0,
+"tm_id": "4971077",
+"lances": [
+{
+"lado": "home",
+"jogador": "Farkhod Tadzhiev",
+"tm_jogador": "102678",
+"minuto": 29,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2008-04-03",
+"m": "PFC Kuruvchi Tashkent",
+"v": "Uz DongJu Andijon",
+"gm": 5,
+"gv": 0,
+"tm_id": "4971092",
+"lances": [
+{
+"lado": "home",
+"jogador": "Gochguli Gochguliev",
+"tm_jogador": "68393",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Khusnitdin Tashtemirov",
+"tm_jogador": "1516123",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Server Djeparov",
+"tm_jogador": "63608",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Server Djeparov",
+"tm_jogador": "63608",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Shavkat Salomov",
+"tm_jogador": "63617",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Bakhodir Pardaev",
+"tm_jogador": "217268",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+5,
+0
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2008-04-04",
+"m": "Shurtan Guzar",
+"v": "Sogdiana Jizzakh",
+"gm": 0,
+"gv": 2,
+"tm_id": "4971093",
+"lances": [
+{
+"lado": "away",
+"jogador": "Shakhboz Erkinov",
+"tm_jogador": "107349",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Bekzod Abdumuminov",
+"tm_jogador": "1320859",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2008-04-04",
+"m": "Lokomotiv Tashkent",
+"v": "Pakhtakor Tashkent",
+"gm": 1,
+"gv": 1,
+"tm_id": "4971094",
+"lances": [
+{
+"lado": "home",
+"jogador": "Everton",
+"tm_jogador": "1315127",
+"minuto": 1,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Aleksandr Geynrikh",
+"tm_jogador": "15578",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2008-04-05",
+"m": "FK Andijon",
+"v": "Kyzylkum Zarafshan",
+"gm": 1,
+"gv": 0,
+"tm_id": "4971095",
+"lances": [
+{
+"lado": "home",
+"jogador": "Tengiz Kobiashvili",
+"tm_jogador": "632072",
+"minuto": 29,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2008-04-05",
+"m": "Navbahor Namangan",
+"v": "FC AGMK Olmaliq",
+"gm": 2,
+"gv": 0,
+"tm_id": "4971096",
+"lances": [
+{
+"lado": "home",
+"jogador": "Shukhrat Mirkholdirshoev",
+"tm_jogador": "557581",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Sherzod Raimjanov",
+"tm_jogador": "1083996",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Nazar Choliev",
+"tm_jogador": "68388",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Didar Hajyyev",
+"tm_jogador": "68394",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2008-04-05",
+"m": "Samarqand-Dinamo Samarqand",
+"v": "Neftchi Fergana",
+"gm": 2,
+"gv": 1,
+"tm_id": "4971097",
+"lances": [
+{
+"lado": "away",
+"jogador": "Askar Mukhitdinov",
+"tm_jogador": "1022821",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Dilshod Sharofutdinov",
+"tm_jogador": "180190",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Nosir Otakuziev",
+"tm_jogador": "188495",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Ilyas Kurbonov",
+"tm_jogador": "1022829",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2008-04-05",
+"m": "Mash'al Mubarek",
+"v": "Nasaf Qarshi",
+"gm": 2,
+"gv": 1,
+"tm_id": "4971098",
+"lances": [
+{
+"lado": "home",
+"jogador": "Yaroslav Krushelnitskiy",
+"tm_jogador": "161721",
+"minuto": 15,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Zafar Kholmurodov",
+"tm_jogador": "856357",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Ruzikul Berdiev",
+"tm_jogador": "1224209",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Rustam Kadyrov",
+"tm_jogador": "533013",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2008-04-05",
+"m": "Metallurg Bekabad",
+"v": "FK Buxoro",
+"gm": 2,
+"gv": 1,
+"tm_id": "4971099",
+"lances": [
+{
+"lado": "away",
+"jogador": "Sergey Kuznetsov",
+"tm_jogador": "766864",
+"minuto": 17,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Umidbek Tajimov",
+"tm_jogador": "1247231",
+"minuto": 37,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Khikmat Khoshimov",
+"tm_jogador": "90224",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "2008-04-12",
+"m": "FC AGMK Olmaliq",
+"v": "FK Andijon",
+"gm": 1,
+"gv": 0,
+"tm_id": "4971100",
+"lances": [
+{
+"lado": "home",
+"jogador": "Oleksandr Dyndikov",
+"tm_jogador": "143646",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "2008-04-12",
+"m": "Neftchi Fergana",
+"v": "Lokomotiv Tashkent",
+"gm": 1,
+"gv": 0,
+"tm_id": "4971101",
+"lances": [
+{
+"lado": "home",
+"jogador": "Anvar Berdiev",
+"tm_jogador": "212475",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Erkin Boydullaev",
+"tm_jogador": "212460",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 5,
+"data": "2008-04-12",
+"m": "Uz DongJu Andijon",
+"v": "Samarqand-Dinamo Samarqand",
+"gm": 1,
+"gv": 1,
+"tm_id": "4971102",
+"lances": [
+{
+"lado": "away",
+"jogador": "Davranjon Fayziev",
+"tm_jogador": "367684",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Abror Saliakhunov",
+"tm_jogador": "1350506",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "2008-04-12",
+"m": "Nasaf Qarshi",
+"v": "Metallurg Bekabad",
+"gm": 2,
+"gv": 0,
+"tm_id": "4971103",
+"lances": [
+{
+"lado": "home",
+"jogador": "Zafar Kholmurodov",
+"tm_jogador": "856357",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Jasur Boboev",
+"tm_jogador": "1247235",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Umidbek Tajimov",
+"tm_jogador": "1247231",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 5,
+"data": "2008-04-12",
+"m": "FK Buxoro",
+"v": "Navbahor Namangan",
+"gm": 2,
+"gv": 1,
+"tm_id": "4971104",
+"lances": [
+{
+"lado": "home",
+"jogador": "Sergey Ivlev",
+"tm_jogador": "1350490",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Sergey Kuznetsov",
+"tm_jogador": "766864",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Shukhrat Mirkholdirshoev",
+"tm_jogador": "557581",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "2008-04-12",
+"m": "Sogdiana Jizzakh",
+"v": "Mash'al Mubarek",
+"gm": 2,
+"gv": 4,
+"tm_id": "4971105",
+"lances": [
+{
+"lado": "away",
+"jogador": "Akmal Shorakhmedov",
+"tm_jogador": "185725",
+"minuto": 2,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Viktor Klishin",
+"tm_jogador": "63622",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Bekzod Abdumuminov",
+"tm_jogador": "1320859",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Bekzod Abdumuminov",
+"tm_jogador": "1320859",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Dilyaver Vaniev",
+"tm_jogador": "1171461",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Viktor Klishin",
+"tm_jogador": "63622",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+4
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "2008-04-13",
+"m": "Kyzylkum Zarafshan",
+"v": "PFC Kuruvchi Tashkent",
+"gm": 1,
+"gv": 5,
+"tm_id": "4971106",
+"lances": [
+{
+"lado": "away",
+"jogador": "Ulugbek Bakaev",
+"tm_jogador": "52163",
+"minuto": 4,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Rashid Gafurov",
+"tm_jogador": "88689",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Umid Isakov",
+"tm_jogador": "557582",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Sergey Lushchan",
+"tm_jogador": "88694",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Viktor Karpenko",
+"tm_jogador": "63614",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+4
+]
+},
+{
+"lado": "away",
+"jogador": "Anvarjon Soliev",
+"tm_jogador": "88732",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+1,
+5
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "2008-04-13",
+"m": "Pakhtakor Tashkent",
+"v": "Shurtan Guzar",
+"gm": 4,
+"gv": 0,
+"tm_id": "4971107",
+"lances": [
+{
+"lado": "home",
+"jogador": "Aleksandr Geynrikh",
+"tm_jogador": "15578",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Zaynitdin Tadzhiev",
+"tm_jogador": "86722",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Ilkhom Suyunov",
+"tm_jogador": "63618",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Zaynitdin Tadzhiev",
+"tm_jogador": "86722",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2008-04-18",
+"m": "Mash'al Mubarek",
+"v": "Pakhtakor Tashkent",
+"gm": 0,
+"gv": 0,
+"tm_id": "4971108",
+"lances": []
+},
+{
+"rodada": 6,
+"data": "2008-04-18",
+"m": "PFC Kuruvchi Tashkent",
+"v": "Samarqand-Dinamo Samarqand",
+"gm": 4,
+"gv": 0,
+"tm_id": "4971109",
+"lances": [
+{
+"lado": "home",
+"jogador": "Server Djeparov",
+"tm_jogador": "63608",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Gochguli Gochguliev",
+"tm_jogador": "68393",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Ulugbek Bakaev",
+"tm_jogador": "52163",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Server Djeparov",
+"tm_jogador": "63608",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+4,
+0
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2008-04-19",
+"m": "Shurtan Guzar",
+"v": "Neftchi Fergana",
+"gm": 0,
+"gv": 0,
+"tm_id": "4971110",
+"lances": [
+{
+"lado": "home",
+"jogador": "Bakhrom Khaydarov",
+"tm_jogador": "82760",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 6,
+"data": "2008-04-19",
+"m": "Metallurg Bekabad",
+"v": "Sogdiana Jizzakh",
+"gm": 0,
+"gv": 0,
+"tm_id": "4971111",
+"lances": []
+},
+{
+"rodada": 6,
+"data": "2008-04-19",
+"m": "Navbahor Namangan",
+"v": "Nasaf Qarshi",
+"gm": 1,
+"gv": 1,
+"tm_id": "4971112",
+"lances": [
+{
+"lado": "away",
+"jogador": "Jasur Boboev",
+"tm_jogador": "1247235",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Shukhrat Mirkholdirshoev",
+"tm_jogador": "557581",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2008-04-19",
+"m": "Lokomotiv Tashkent",
+"v": "Uz DongJu Andijon",
+"gm": 2,
+"gv": 0,
+"tm_id": "4971113",
+"lances": [
+{
+"lado": "home",
+"jogador": "Sergey Ni",
+"tm_jogador": "828776",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Olim Novkarov",
+"tm_jogador": "161730",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2008-04-19",
+"m": "Kyzylkum Zarafshan",
+"v": "FC AGMK Olmaliq",
+"gm": 2,
+"gv": 0,
+"tm_id": "4971114",
+"lances": [
+{
+"lado": "home",
+"jogador": "Umid Isakov",
+"tm_jogador": "557582",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Umid Isakov",
+"tm_jogador": "557582",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Mirgolib Raimov",
+"tm_jogador": "1575655",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 6,
+"data": "2008-04-19",
+"m": "FK Andijon",
+"v": "FK Buxoro",
+"gm": 2,
+"gv": 1,
+"tm_id": "4971115",
+"lances": [
+{
+"lado": "away",
+"jogador": "Rakhimjon Kodirov",
+"tm_jogador": "966791",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Igor Taran",
+"tm_jogador": "161738",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Arturas Fomenka",
+"tm_jogador": "170228",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2008-04-26",
+"m": "Uz DongJu Andijon",
+"v": "Shurtan Guzar",
+"gm": 0,
+"gv": 1,
+"tm_id": "4971116",
+"lances": [
+{
+"lado": "away",
+"jogador": "Zafar Polvonov",
+"tm_jogador": "84221",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Bakhtiyor Rakhmanov",
+"tm_jogador": "1516134",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+}
+]
+},
+{
+"rodada": 7,
+"data": "2008-04-26",
+"m": "FK Buxoro",
+"v": "Kyzylkum Zarafshan",
+"gm": 0,
+"gv": 2,
+"tm_id": "4971117",
+"lances": [
+{
+"lado": "away",
+"jogador": "Umid Abdurakhmanov",
+"tm_jogador": "1315105",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Aleksey Klikunov",
+"tm_jogador": "1022777",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2008-04-26",
+"m": "Neftchi Fergana",
+"v": "Mash'al Mubarek",
+"gm": 1,
+"gv": 0,
+"tm_id": "4971118",
+"lances": [
+{
+"lado": "home",
+"jogador": "Sherzod Khakimov",
+"tm_jogador": "212487",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2008-04-26",
+"m": "Nasaf Qarshi",
+"v": "FK Andijon",
+"gm": 2,
+"gv": 0,
+"tm_id": "4971119",
+"lances": [
+{
+"lado": "home",
+"jogador": "Aleksandr Merzlyakov",
+"tm_jogador": "207415",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Jasur Boboev",
+"tm_jogador": "1247235",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2008-04-26",
+"m": "Sogdiana Jizzakh",
+"v": "Navbahor Namangan",
+"gm": 2,
+"gv": 1,
+"tm_id": "4971120",
+"lances": [
+{
+"lado": "home",
+"jogador": "Shakhboz Erkinov",
+"tm_jogador": "107349",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Pavel Solomin",
+"tm_jogador": "48747",
+"minuto": 11,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Akmal Shorakhmedov",
+"tm_jogador": "185725",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Pavel Solomin",
+"tm_jogador": "48747",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 7,
+"data": "2008-04-26",
+"m": "Samarqand-Dinamo Samarqand",
+"v": "Lokomotiv Tashkent",
+"gm": 3,
+"gv": 0,
+"tm_id": "4971121",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ilyas Kurbonov",
+"tm_jogador": "1022829",
+"minuto": 1,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Ilyas Kurbonov",
+"tm_jogador": "1022829",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Ilyas Kurbonov",
+"tm_jogador": "1022829",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2008-04-27",
+"m": "FC AGMK Olmaliq",
+"v": "PFC Kuruvchi Tashkent",
+"gm": 0,
+"gv": 1,
+"tm_id": "4971122",
+"lances": [
+{
+"lado": "away",
+"jogador": "Anvarjon Soliev",
+"tm_jogador": "88732",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2008-04-27",
+"m": "Pakhtakor Tashkent",
+"v": "Metallurg Bekabad",
+"gm": 2,
+"gv": 0,
+"tm_id": "4971123",
+"lances": [
+{
+"lado": "home",
+"jogador": "Vladislav Kiryan",
+"tm_jogador": "880707",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Aleksandr Geynrikh",
+"tm_jogador": "15578",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2008-05-01",
+"m": "Pakhtakor Tashkent",
+"v": "Navbahor Namangan",
+"gm": 3,
+"gv": 0,
+"tm_id": "4971125",
+"lances": [
+{
+"lado": "home",
+"jogador": "Aleksandr Geynrikh",
+"tm_jogador": "15578",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Sadriddin Abdullaev",
+"tm_jogador": "143795",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Odil Akhmedov",
+"tm_jogador": "63606",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2008-05-02",
+"m": "PFC Kuruvchi Tashkent",
+"v": "Lokomotiv Tashkent",
+"gm": 2,
+"gv": 0,
+"tm_id": "4971126",
+"lances": [
+{
+"lado": "home",
+"jogador": "Anvarjon Soliev",
+"tm_jogador": "88732",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Server Djeparov",
+"tm_jogador": "63608",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Penalty goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2008-05-03",
+"m": "FC AGMK Olmaliq",
+"v": "FK Buxoro",
+"gm": 0,
+"gv": 0,
+"tm_id": "4971127",
+"lances": []
+},
+{
+"rodada": 8,
+"data": "2008-05-03",
+"m": "FK Andijon",
+"v": "Sogdiana Jizzakh",
+"gm": 0,
+"gv": 0,
+"tm_id": "4971128",
+"lances": []
+},
+{
+"rodada": 8,
+"data": "2008-05-03",
+"m": "Mash'al Mubarek",
+"v": "Uz DongJu Andijon",
+"gm": 1,
+"gv": 0,
+"tm_id": "4971129",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ilkhom Shomurodov",
+"tm_jogador": "212502",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2008-05-03",
+"m": "Metallurg Bekabad",
+"v": "Neftchi Fergana",
+"gm": 1,
+"gv": 1,
+"tm_id": "4971130",
+"lances": [
+{
+"lado": "home",
+"jogador": "Khikmat Khoshimov",
+"tm_jogador": "90224",
+"minuto": 3,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Timur Islamov",
+"tm_jogador": "1245295",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2008-05-03",
+"m": "Kyzylkum Zarafshan",
+"v": "Nasaf Qarshi",
+"gm": 2,
+"gv": 0,
+"tm_id": "4971131",
+"lances": [
+{
+"lado": "home",
+"jogador": "Umid Isakov",
+"tm_jogador": "557582",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Rufat Israilov",
+"tm_jogador": "1313545",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2008-05-04",
+"m": "Shurtan Guzar",
+"v": "Samarqand-Dinamo Samarqand",
+"gm": 1,
+"gv": 1,
+"tm_id": "4971132",
+"lances": [
+{
+"lado": "home",
+"jogador": "Bakhriddin Vakhobov",
+"tm_jogador": "82769",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Leonid Koshelev",
+"tm_jogador": "71245",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2008-05-10",
+"m": "Uz DongJu Andijon",
+"v": "Metallurg Bekabad",
+"gm": 0,
+"gv": 1,
+"tm_id": "4971207",
+"lances": [
+{
+"lado": "home",
+"jogador": "Akhrorbek Iminov",
+"tm_jogador": "1516131",
+"minuto": 1,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Bojan Kaljevic",
+"tm_jogador": "277398",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2008-05-10",
+"m": "Nasaf Qarshi",
+"v": "FC AGMK Olmaliq",
+"gm": 1,
+"gv": 0,
+"tm_id": "4971208",
+"lances": [
+{
+"lado": "home",
+"jogador": "Zafar Kholmurodov",
+"tm_jogador": "856357",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2008-05-10",
+"m": "Sogdiana Jizzakh",
+"v": "Kyzylkum Zarafshan",
+"gm": 2,
+"gv": 0,
+"tm_id": "4971209",
+"lances": [
+{
+"lado": "home",
+"jogador": "Shakhboz Erkinov",
+"tm_jogador": "107349",
+"minuto": 32,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Alisher Makhmudov",
+"tm_jogador": "216419",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Egor Gladkov",
+"tm_jogador": "1046951",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 9,
+"data": "2008-05-10",
+"m": "Samarqand-Dinamo Samarqand",
+"v": "Mash'al Mubarek",
+"gm": 2,
+"gv": 0,
+"tm_id": "4971210",
+"lances": [
+{
+"lado": "home",
+"jogador": "David Oniya",
+"tm_jogador": "210562",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Ilyas Kurbonov",
+"tm_jogador": "1022829",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2008-05-10",
+"m": "Neftchi Fergana",
+"v": "Navbahor Namangan",
+"gm": 2,
+"gv": 1,
+"tm_id": "4971211",
+"lances": [
+{
+"lado": "home",
+"jogador": "Vitaliy Pochuev",
+"tm_jogador": "207420",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Didar Hajyyev",
+"tm_jogador": "68394",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Nosir Otakuziev",
+"tm_jogador": "188495",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2008-05-10",
+"m": "Lokomotiv Tashkent",
+"v": "Shurtan Guzar",
+"gm": 3,
+"gv": 0,
+"tm_id": "4971212",
+"lances": [
+{
+"lado": "home",
+"jogador": "Afzal Azizov",
+"tm_jogador": "844885",
+"minuto": 7,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Olim Novkarov",
+"tm_jogador": "161730",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Olim Novkarov",
+"tm_jogador": "161730",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2008-05-11",
+"m": "Pakhtakor Tashkent",
+"v": "FK Andijon",
+"gm": 4,
+"gv": 1,
+"tm_id": "4971213",
+"lances": [
+{
+"lado": "home",
+"jogador": "Zaynitdin Tadzhiev",
+"tm_jogador": "86722",
+"minuto": 11,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Odil Akhmedov",
+"tm_jogador": "63606",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Farkhod Tadzhiev",
+"tm_jogador": "102678",
+"minuto": 32,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Renat Bayramov",
+"tm_jogador": "71217",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Mukhtar Fazylov",
+"tm_jogador": "1308621",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2008-05-12",
+"m": "FK Buxoro",
+"v": "PFC Kuruvchi Tashkent",
+"gm": 0,
+"gv": 3,
+"tm_id": "4971214",
+"lances": [
+{
+"lado": "away",
+"jogador": "Anvarjon Soliev",
+"tm_jogador": "88732",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Server Djeparov",
+"tm_jogador": "63608",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Bakhodir Pardaev",
+"tm_jogador": "217268",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2008-05-16",
+"m": "Kyzylkum Zarafshan",
+"v": "Pakhtakor Tashkent",
+"gm": 0,
+"gv": 3,
+"tm_id": "4971215",
+"lances": [
+{
+"lado": "away",
+"jogador": "Sadriddin Abdullaev",
+"tm_jogador": "143795",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Farkhod Tadzhiev",
+"tm_jogador": "102678",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Odil Akhmedov",
+"tm_jogador": "63606",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2008-05-16",
+"m": "PFC Kuruvchi Tashkent",
+"v": "Shurtan Guzar",
+"gm": 7,
+"gv": 0,
+"tm_id": "4971216",
+"lances": [
+{
+"lado": "home",
+"jogador": "Viktor Karpenko",
+"tm_jogador": "63614",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Anvarjon Soliev",
+"tm_jogador": "88732",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Viktor Karpenko",
+"tm_jogador": "63614",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Viktor Karpenko",
+"tm_jogador": "63614",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Jasur Khasanov",
+"tm_jogador": "88730",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+5,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Anvar Radzhabov",
+"tm_jogador": "88703",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+6,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Azizbek Khaydarov",
+"tm_jogador": "86075",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+7,
+0
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2008-05-18",
+"m": "FK Andijon",
+"v": "Neftchi Fergana",
+"gm": 0,
+"gv": 0,
+"tm_id": "4971217",
+"lances": []
+},
+{
+"rodada": 10,
+"data": "2008-05-18",
+"m": "Navbahor Namangan",
+"v": "Uz DongJu Andijon",
+"gm": 1,
+"gv": 1,
+"tm_id": "4971218",
+"lances": [
+{
+"lado": "away",
+"jogador": "Elyor Rakhmatullaev",
+"tm_jogador": "1516135",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Abdulaziz Sultanov",
+"tm_jogador": "493753",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2008-05-18",
+"m": "Mash'al Mubarek",
+"v": "Lokomotiv Tashkent",
+"gm": 2,
+"gv": 1,
+"tm_id": "4971219",
+"lances": [
+{
+"lado": "home",
+"jogador": "Anvar Gofurov",
+"tm_jogador": "63619",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Gabit Sapargaliev",
+"tm_jogador": "1314421",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Olim Novkarov",
+"tm_jogador": "161730",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2008-05-18",
+"m": "FK Buxoro",
+"v": "Nasaf Qarshi",
+"gm": 3,
+"gv": 0,
+"tm_id": "4971220",
+"lances": [
+{
+"lado": "home",
+"jogador": "Bekzod Buriev",
+"tm_jogador": "1575645",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Oleg Mochulyak",
+"tm_jogador": "128014",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Oleg Mochulyak",
+"tm_jogador": "128014",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Aleksandr Merzlyakov",
+"tm_jogador": "207415",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 10,
+"data": "2008-05-18",
+"m": "FC AGMK Olmaliq",
+"v": "Sogdiana Jizzakh",
+"gm": 3,
+"gv": 2,
+"tm_id": "4971221",
+"lances": [
+{
+"lado": "home",
+"jogador": "Sherzod Raimjanov",
+"tm_jogador": "1083996",
+"minuto": 3,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Mirgolib Raimov",
+"tm_jogador": "1575655",
+"minuto": 14,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Bekzod Abdumuminov",
+"tm_jogador": "1320859",
+"minuto": 37,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Akmal Shorakhmedov",
+"tm_jogador": "185725",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Oleksandr Dyndikov",
+"tm_jogador": "143646",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2008-05-19",
+"m": "Metallurg Bekabad",
+"v": "Samarqand-Dinamo Samarqand",
+"gm": 1,
+"gv": 0,
+"tm_id": "4971222",
+"lances": [
+{
+"lado": "home",
+"jogador": "Khikmat Khoshimov",
+"tm_jogador": "90224",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2008-05-25",
+"m": "Shurtan Guzar",
+"v": "Mash'al Mubarek",
+"gm": 0,
+"gv": 0,
+"tm_id": "4971223",
+"lances": []
+},
+{
+"rodada": 11,
+"data": "2008-05-25",
+"m": "Uz DongJu Andijon",
+"v": "FK Andijon",
+"gm": 0,
+"gv": 1,
+"tm_id": "4971224",
+"lances": [
+{
+"lado": "away",
+"jogador": "Igor Taran",
+"tm_jogador": "161738",
+"minuto": 32,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Rakhimjon Kodirov",
+"tm_jogador": "966791",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2008-05-25",
+"m": "Lokomotiv Tashkent",
+"v": "Metallurg Bekabad",
+"gm": 1,
+"gv": 0,
+"tm_id": "4971225",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ilnur Khazigaliev",
+"tm_jogador": "1247268",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2008-05-25",
+"m": "Sogdiana Jizzakh",
+"v": "FK Buxoro",
+"gm": 1,
+"gv": 2,
+"tm_id": "4971226",
+"lances": [
+{
+"lado": "away",
+"jogador": "Abdurazzak Juraev",
+"tm_jogador": "1247279",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Shakhboz Erkinov",
+"tm_jogador": "107349",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Sergey Ivlev",
+"tm_jogador": "1350490",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2008-05-25",
+"m": "Samarqand-Dinamo Samarqand",
+"v": "Navbahor Namangan",
+"gm": 2,
+"gv": 0,
+"tm_id": "4971227",
+"lances": [
+{
+"lado": "home",
+"jogador": "Leonid Koshelev",
+"tm_jogador": "71245",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Bakhodir Nasimov",
+"tm_jogador": "143820",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2008-05-25",
+"m": "Neftchi Fergana",
+"v": "Kyzylkum Zarafshan",
+"gm": 3,
+"gv": 1,
+"tm_id": "4971228",
+"lances": [
+{
+"lado": "home",
+"jogador": "Askar Mukhitdinov",
+"tm_jogador": "1022821",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Sanzhar Askaraliev",
+"tm_jogador": "966783",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Mansurjon Saidov",
+"tm_jogador": "212498",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Aleksey Klikunov",
+"tm_jogador": "1022777",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2008-05-26",
+"m": "Nasaf Qarshi",
+"v": "PFC Kuruvchi Tashkent",
+"gm": 0,
+"gv": 0,
+"tm_id": "4971229",
+"lances": []
+},
+{
+"rodada": 11,
+"data": "2008-05-26",
+"m": "Pakhtakor Tashkent",
+"v": "FC AGMK Olmaliq",
+"gm": 2,
+"gv": 0,
+"tm_id": "4971230",
+"lances": [
+{
+"lado": "home",
+"jogador": "Odil Akhmedov",
+"tm_jogador": "63606",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Zaynitdin Tadzhiev",
+"tm_jogador": "86722",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2008-06-25",
+"m": "FC AGMK Olmaliq",
+"v": "Neftchi Fergana",
+"gm": 0,
+"gv": 0,
+"tm_id": "4971253",
+"lances": []
+},
+{
+"rodada": 12,
+"data": "2008-06-25",
+"m": "Kyzylkum Zarafshan",
+"v": "Uz DongJu Andijon",
+"gm": 0,
+"gv": 2,
+"tm_id": "4971254",
+"lances": [
+{
+"lado": "away",
+"jogador": "Zviad Kutateladze",
+"tm_jogador": "714419",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Mirzokhid Gofurov",
+"tm_jogador": "358097",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2008-06-25",
+"m": "Metallurg Bekabad",
+"v": "Shurtan Guzar",
+"gm": 1,
+"gv": 0,
+"tm_id": "4971255",
+"lances": [
+{
+"lado": "home",
+"jogador": "Zokhid Abdullaev",
+"tm_jogador": "435652",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2008-06-25",
+"m": "Nasaf Qarshi",
+"v": "Sogdiana Jizzakh",
+"gm": 2,
+"gv": 0,
+"tm_id": "4971256",
+"lances": [
+{
+"lado": "away",
+"jogador": "Numon Khasanov",
+"tm_jogador": "756373",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Zafar Kholmurodov",
+"tm_jogador": "856357",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Ilya Iljin",
+"tm_jogador": "1042121",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2008-06-25",
+"m": "Navbahor Namangan",
+"v": "Lokomotiv Tashkent",
+"gm": 3,
+"gv": 1,
+"tm_id": "4971257",
+"lances": [
+{
+"lado": "home",
+"jogador": "Dilshod Jabborov",
+"tm_jogador": "306210",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Karlen Abramov",
+"tm_jogador": "1500389",
+"minuto": 17,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Shukhrat Mirkholdirshoev",
+"tm_jogador": "557581",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Marsel Idiatullin",
+"tm_jogador": "557585",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2008-06-25",
+"m": "FK Andijon",
+"v": "Samarqand-Dinamo Samarqand",
+"gm": 4,
+"gv": 1,
+"tm_id": "4971258",
+"lances": [
+{
+"lado": "away",
+"jogador": "Leonid Koshelev",
+"tm_jogador": "71245",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Levan Mdivnishvili",
+"tm_jogador": "177639",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Levan Mdivnishvili",
+"tm_jogador": "177639",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Rakhimjon Kodirov",
+"tm_jogador": "966791",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Levan Mdivnishvili",
+"tm_jogador": "177639",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2008-06-26",
+"m": "FK Buxoro",
+"v": "Pakhtakor Tashkent",
+"gm": 0,
+"gv": 2,
+"tm_id": "4971259",
+"lances": [
+{
+"lado": "away",
+"jogador": "Aleksandr Geynrikh",
+"tm_jogador": "15578",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Ilkhom Suyunov",
+"tm_jogador": "63618",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2008-06-26",
+"m": "PFC Kuruvchi Tashkent",
+"v": "Mash'al Mubarek",
+"gm": 2,
+"gv": 0,
+"tm_id": "4971260",
+"lances": [
+{
+"lado": "home",
+"jogador": "Server Djeparov",
+"tm_jogador": "63608",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Viktor Karpenko",
+"tm_jogador": "63614",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2008-06-29",
+"m": "Shurtan Guzar",
+"v": "Navbahor Namangan",
+"gm": 1,
+"gv": 0,
+"tm_id": "4971261",
+"lances": [
+{
+"lado": "home",
+"jogador": "Dovletmurad Atayev",
+"tm_jogador": "68385",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2008-06-29",
+"m": "Lokomotiv Tashkent",
+"v": "FK Andijon",
+"gm": 2,
+"gv": 0,
+"tm_id": "4971262",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ilnur Khazigaliev",
+"tm_jogador": "1247268",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Timur Vasiljev",
+"tm_jogador": "493700",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2008-06-30",
+"m": "Uz DongJu Andijon",
+"v": "FC AGMK Olmaliq",
+"gm": 0,
+"gv": 0,
+"tm_id": "4971263",
+"lances": []
+},
+{
+"rodada": 13,
+"data": "2008-06-30",
+"m": "Sogdiana Jizzakh",
+"v": "PFC Kuruvchi Tashkent",
+"gm": 0,
+"gv": 5,
+"tm_id": "4971264",
+"lances": [
+{
+"lado": "away",
+"jogador": "Server Djeparov",
+"tm_jogador": "63608",
+"minuto": 11,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Azizbek Khaydarov",
+"tm_jogador": "86075",
+"minuto": 32,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Anvarjon Soliev",
+"tm_jogador": "88732",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Server Djeparov",
+"tm_jogador": "63608",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+4
+]
+},
+{
+"lado": "away",
+"jogador": "Anvarjon Soliev",
+"tm_jogador": "88732",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+5
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2008-06-30",
+"m": "Mash'al Mubarek",
+"v": "Metallurg Bekabad",
+"gm": 1,
+"gv": 0,
+"tm_id": "4971265",
+"lances": [
+{
+"lado": "home",
+"jogador": "Samandar Shodmonov",
+"tm_jogador": "212501",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2008-06-30",
+"m": "Neftchi Fergana",
+"v": "FK Buxoro",
+"gm": 2,
+"gv": 0,
+"tm_id": "4971266",
+"lances": [
+{
+"lado": "home",
+"jogador": "Sherzod Khakimov",
+"tm_jogador": "212487",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Aziz Alizhonov",
+"tm_jogador": "212472",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2008-06-30",
+"m": "Pakhtakor Tashkent",
+"v": "Nasaf Qarshi",
+"gm": 2,
+"gv": 0,
+"tm_id": "4971267",
+"lances": [
+{
+"lado": "home",
+"jogador": "Aleksandr Geynrikh",
+"tm_jogador": "15578",
+"minuto": 17,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Anzur Ismoilov",
+"tm_jogador": "86710",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2008-06-30",
+"m": "Samarqand-Dinamo Samarqand",
+"v": "Kyzylkum Zarafshan",
+"gm": 3,
+"gv": 1,
+"tm_id": "4971268",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ilyas Kurbonov",
+"tm_jogador": "1022829",
+"minuto": 3,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Ilyas Kurbonov",
+"tm_jogador": "1022829",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Feruz Bobokulov",
+"tm_jogador": "533957",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Ilyas Kurbonov",
+"tm_jogador": "1022829",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2008-07-05",
+"m": "Nasaf Qarshi",
+"v": "Neftchi Fergana",
+"gm": 0,
+"gv": 1,
+"tm_id": "4971269",
+"lances": [
+{
+"lado": "away",
+"jogador": "Alisher Kholikov",
+"tm_jogador": "212488",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2008-07-05",
+"m": "Navbahor Namangan",
+"v": "Mash'al Mubarek",
+"gm": 1,
+"gv": 0,
+"tm_id": "4971270",
+"lances": [
+{
+"lado": "home",
+"jogador": "Shukhrat Mirkholdirshoev",
+"tm_jogador": "557581",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2008-07-05",
+"m": "Kyzylkum Zarafshan",
+"v": "Lokomotiv Tashkent",
+"gm": 1,
+"gv": 0,
+"tm_id": "4971271",
+"lances": [
+{
+"lado": "home",
+"jogador": "Anvar Abdukadirov",
+"tm_jogador": "1315125",
+"minuto": 4,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2008-07-05",
+"m": "FC AGMK Olmaliq",
+"v": "Samarqand-Dinamo Samarqand",
+"gm": 1,
+"gv": 1,
+"tm_id": "4971272",
+"lances": [
+{
+"lado": "away",
+"jogador": "Ilyas Kurbonov",
+"tm_jogador": "1022829",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Aleksey Zhdanov",
+"tm_jogador": "746466",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2008-07-05",
+"m": "Sogdiana Jizzakh",
+"v": "Pakhtakor Tashkent",
+"gm": 1,
+"gv": 2,
+"tm_id": "4971273",
+"lances": [
+{
+"lado": "home",
+"jogador": "Alisher Makhmudov",
+"tm_jogador": "216419",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Uche Iheruome",
+"tm_jogador": "127416",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Darko Markovic",
+"tm_jogador": "36118",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2008-07-05",
+"m": "FK Andijon",
+"v": "Shurtan Guzar",
+"gm": 3,
+"gv": 0,
+"tm_id": "4971274",
+"lances": [
+{
+"lado": "home",
+"jogador": "Igor Taran",
+"tm_jogador": "161738",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Bakhtiyor Khamidullaev",
+"tm_jogador": "557584",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Bakhtiyor Khamidullaev",
+"tm_jogador": "557584",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2008-07-05",
+"m": "FK Buxoro",
+"v": "Uz DongJu Andijon",
+"gm": 3,
+"gv": 1,
+"tm_id": "4971275",
+"lances": [
+{
+"lado": "home",
+"jogador": "Lochin Soliev",
+"tm_jogador": "1071095",
+"minuto": 2,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Lochin Soliev",
+"tm_jogador": "1071095",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Lochin Soliev",
+"tm_jogador": "1071095",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Rasul Rakhmanov",
+"tm_jogador": "966782",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2008-07-05",
+"m": "PFC Kuruvchi Tashkent",
+"v": "Metallurg Bekabad",
+"gm": 4,
+"gv": 2,
+"tm_id": "4971276",
+"lances": [
+{
+"lado": "home",
+"jogador": "Anvarjon Soliev",
+"tm_jogador": "88732",
+"minuto": 2,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Bojan Kaljevic",
+"tm_jogador": "277398",
+"minuto": 3,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Server Djeparov",
+"tm_jogador": "63608",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Zokhid Abdullaev",
+"tm_jogador": "435652",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Timur Kapadze",
+"tm_jogador": "63613",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Shavkat Salomov",
+"tm_jogador": "63617",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+2
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2008-07-09",
+"m": "Lokomotiv Tashkent",
+"v": "FC AGMK Olmaliq",
+"gm": 2,
+"gv": 1,
+"tm_id": "4971277",
+"lances": [
+{
+"lado": "home",
+"jogador": "Timur Vasiljev",
+"tm_jogador": "493700",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Aleksandr Vostrikov",
+"tm_jogador": "1247228",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Buiú",
+"tm_jogador": "1345967",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2008-07-09",
+"m": "Shurtan Guzar",
+"v": "Kyzylkum Zarafshan",
+"gm": 2,
+"gv": 1,
+"tm_id": "4971278",
+"lances": [
+{
+"lado": "home",
+"jogador": "Bakhriddin Vakhobov",
+"tm_jogador": "82769",
+"minuto": 11,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Artur Gevorkyan",
+"tm_jogador": "148199",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Maksims Danilovs",
+"tm_jogador": "152021",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2008-07-10",
+"m": "Neftchi Fergana",
+"v": "Sogdiana Jizzakh",
+"gm": 1,
+"gv": 0,
+"tm_id": "4971279",
+"lances": [
+{
+"lado": "away",
+"jogador": "Timur Mukmenov",
+"tm_jogador": "1599353",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Timur Islamov",
+"tm_jogador": "1245295",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2008-07-10",
+"m": "Mash'al Mubarek",
+"v": "FK Andijon",
+"gm": 1,
+"gv": 0,
+"tm_id": "4971280",
+"lances": [
+{
+"lado": "home",
+"jogador": "Anvar Gofurov",
+"tm_jogador": "63619",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2008-07-10",
+"m": "Pakhtakor Tashkent",
+"v": "PFC Kuruvchi Tashkent",
+"gm": 1,
+"gv": 1,
+"tm_id": "4971281",
+"lances": [
+{
+"lado": "away",
+"jogador": "José Luis Villanueva",
+"tm_jogador": "63481",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Aleksandr Geynrikh",
+"tm_jogador": "15578",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Aleksandr Geynrikh",
+"tm_jogador": "15578",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2008-07-10",
+"m": "Uz DongJu Andijon",
+"v": "Nasaf Qarshi",
+"gm": 1,
+"gv": 4,
+"tm_id": "4971282",
+"lances": [
+{
+"lado": "home",
+"jogador": "Zviad Kutateladze",
+"tm_jogador": "714419",
+"minuto": 4,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Jasur Boboev",
+"tm_jogador": "1247235",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Kenzha Turaev",
+"tm_jogador": "127764",
+"minuto": 15,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Jasur Boboev",
+"tm_jogador": "1247235",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Komil Kattakulov",
+"tm_jogador": "1571040",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+4
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2008-07-10",
+"m": "Metallurg Bekabad",
+"v": "Navbahor Namangan",
+"gm": 2,
+"gv": 2,
+"tm_id": "4971283",
+"lances": [
+{
+"lado": "away",
+"jogador": "Dilshod Jabborov",
+"tm_jogador": "306210",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Zokhid Abdullaev",
+"tm_jogador": "435652",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Javodullo Ibragimov",
+"tm_jogador": "1247300",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Zokhid Abdullaev",
+"tm_jogador": "435652",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2008-07-10",
+"m": "Samarqand-Dinamo Samarqand",
+"v": "FK Buxoro",
+"gm": 4,
+"gv": 1,
+"tm_id": "4971284",
+"lances": [
+{
+"lado": "away",
+"jogador": "Lochin Soliev",
+"tm_jogador": "1071095",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Leonid Koshelev",
+"tm_jogador": "71245",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Dilshod Sharofutdinov",
+"tm_jogador": "180190",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Murad Khamraev",
+"tm_jogador": "68395",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "David Oniya",
+"tm_jogador": "210562",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+}
+]
+},
+{
+"rodada": 16,
+"data": "2008-08-08",
+"m": "Kyzylkum Zarafshan",
+"v": "Shurtan Guzar",
+"gm": 0,
+"gv": 2,
+"tm_id": "4971285",
+"lances": [
+{
+"lado": "away",
+"jogador": "Artur Gevorkyan",
+"tm_jogador": "148199",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Artur Gevorkyan",
+"tm_jogador": "148199",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 16,
+"data": "2008-08-08",
+"m": "FK Buxoro",
+"v": "Samarqand-Dinamo Samarqand",
+"gm": 1,
+"gv": 0,
+"tm_id": "4971286",
+"lances": [
+{
+"lado": "away",
+"jogador": "Farkhod Tadzhiev",
+"tm_jogador": "102678",
+"minuto": 5,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Lochin Soliev",
+"tm_jogador": "1071095",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 16,
+"data": "2008-08-08",
+"m": "Sogdiana Jizzakh",
+"v": "Neftchi Fergana",
+"gm": 1,
+"gv": 1,
+"tm_id": "4971287",
+"lances": [
+{
+"lado": "away",
+"jogador": "Ilya Kovalenko",
+"tm_jogador": "681179",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Shakhboz Erkinov",
+"tm_jogador": "107349",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 16,
+"data": "2008-08-08",
+"m": "PFC Kuruvchi Tashkent",
+"v": "Pakhtakor Tashkent",
+"gm": 1,
+"gv": 1,
+"tm_id": "4971288",
+"lances": [
+{
+"lado": "home",
+"jogador": "José Luis Villanueva",
+"tm_jogador": "63481",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Server Djeparov",
+"tm_jogador": "63608",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Anzur Ismoilov",
+"tm_jogador": "86710",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Zaynitdin Tadzhiev",
+"tm_jogador": "86722",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 16,
+"data": "2008-08-08",
+"m": "Nasaf Qarshi",
+"v": "Uz DongJu Andijon",
+"gm": 2,
+"gv": 0,
+"tm_id": "4971289",
+"lances": [
+{
+"lado": "home",
+"jogador": "Mamuka Tchkadua",
+"tm_jogador": "212122",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Davit Kiria",
+"tm_jogador": "212295",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 16,
+"data": "2008-08-08",
+"m": "FK Andijon",
+"v": "Mash'al Mubarek",
+"gm": 2,
+"gv": 0,
+"tm_id": "4971290",
+"lances": [
+{
+"lado": "home",
+"jogador": "Levan Mdivnishvili",
+"tm_jogador": "177639",
+"minuto": 14,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Zurab Dzamsashvili",
+"tm_jogador": "218547",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Kamoliddin Murzoev",
+"tm_jogador": "185366",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 16,
+"data": "2008-08-08",
+"m": "Navbahor Namangan",
+"v": "Metallurg Bekabad",
+"gm": 3,
+"gv": 0,
+"tm_id": "4971291",
+"lances": [
+{
+"lado": "home",
+"jogador": "Vitaliy Pochuev",
+"tm_jogador": "207420",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Pavel Solomin",
+"tm_jogador": "48747",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Abdulaziz Sultanov",
+"tm_jogador": "493753",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 16,
+"data": "2008-08-08",
+"m": "FC AGMK Olmaliq",
+"v": "Lokomotiv Tashkent",
+"gm": 4,
+"gv": 3,
+"tm_id": "4971292",
+"lances": [
+{
+"lado": "home",
+"jogador": "Abdumadzhid Toirov",
+"tm_jogador": "1083993",
+"minuto": 4,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Olim Novkarov",
+"tm_jogador": "161730",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Elyor Jakhonov",
+"tm_jogador": "1096631",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Ilnur Khazigaliev",
+"tm_jogador": "1247268",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Gayrat Amanmuradov",
+"tm_jogador": "1571796",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Everton",
+"tm_jogador": "1315127",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Sherzod Raimjanov",
+"tm_jogador": "1083996",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+3
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2008-08-16",
+"m": "Uz DongJu Andijon",
+"v": "FK Buxoro",
+"gm": 0,
+"gv": 4,
+"tm_id": "4971293",
+"lances": [
+{
+"lado": "away",
+"jogador": "Arsen Tlekhugov",
+"tm_jogador": "57468",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Ilkhom Yunusov",
+"tm_jogador": "212508",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Alisher Sanoev",
+"tm_jogador": "486762",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Lochin Soliev",
+"tm_jogador": "1071095",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+4
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2008-08-16",
+"m": "Samarqand-Dinamo Samarqand",
+"v": "FC AGMK Olmaliq",
+"gm": 1,
+"gv": 0,
+"tm_id": "4971294",
+"lances": [
+{
+"lado": "home",
+"jogador": "Leonid Koshelev",
+"tm_jogador": "71245",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2008-08-16",
+"m": "Neftchi Fergana",
+"v": "Nasaf Qarshi",
+"gm": 1,
+"gv": 0,
+"tm_id": "4971295",
+"lances": [
+{
+"lado": "home",
+"jogador": "Aziz Alizhonov",
+"tm_jogador": "212472",
+"minuto": 37,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2008-08-16",
+"m": "Lokomotiv Tashkent",
+"v": "Kyzylkum Zarafshan",
+"gm": 2,
+"gv": 1,
+"tm_id": "4971296",
+"lances": [
+{
+"lado": "home",
+"jogador": "Yannis Mandzukas",
+"tm_jogador": "185362",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Artem Fedorchenko",
+"tm_jogador": "147382",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Marsel Idiatullin",
+"tm_jogador": "557585",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2008-08-16",
+"m": "Mash'al Mubarek",
+"v": "Navbahor Namangan",
+"gm": 5,
+"gv": 0,
+"tm_id": "4971297",
+"lances": [
+{
+"lado": "home",
+"jogador": "Anvar Gofurov",
+"tm_jogador": "63619",
+"minuto": 17,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Rustam Kadyrov",
+"tm_jogador": "533013",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Samandar Shodmonov",
+"tm_jogador": "212501",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Ilkhom Shomurodov",
+"tm_jogador": "212502",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Anvar Gofurov",
+"tm_jogador": "63619",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+5,
+0
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2008-08-17",
+"m": "Shurtan Guzar",
+"v": "FK Andijon",
+"gm": 0,
+"gv": 1,
+"tm_id": "4971298",
+"lances": [
+{
+"lado": "away",
+"jogador": "Bakhtiyor Khamidullaev",
+"tm_jogador": "557584",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Askar Jadigerov",
+"tm_jogador": "148200",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Daniyar Dosanov",
+"tm_jogador": "82758",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 17,
+"data": "2008-08-17",
+"m": "Metallurg Bekabad",
+"v": "PFC Kuruvchi Tashkent",
+"gm": 1,
+"gv": 2,
+"tm_id": "4971299",
+"lances": [
+{
+"lado": "away",
+"jogador": "Ulugbek Bakaev",
+"tm_jogador": "52163",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "José Luis Villanueva",
+"tm_jogador": "63481",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Umidbek Tajimov",
+"tm_jogador": "1247231",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2008-08-17",
+"m": "Pakhtakor Tashkent",
+"v": "Sogdiana Jizzakh",
+"gm": 6,
+"gv": 1,
+"tm_id": "4971300",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ildar Magdeev",
+"tm_jogador": "71248",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Zaynitdin Tadzhiev",
+"tm_jogador": "86722",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Fabio Pinto",
+"tm_jogador": "149480",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Zaynitdin Tadzhiev",
+"tm_jogador": "86722",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Shakhboz Erkinov",
+"tm_jogador": "107349",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Zaynitdin Tadzhiev",
+"tm_jogador": "86722",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+5,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Ildar Magdeev",
+"tm_jogador": "71248",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+6,
+1
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2008-08-23",
+"m": "Navbahor Namangan",
+"v": "Shurtan Guzar",
+"gm": 0,
+"gv": 0,
+"tm_id": "4971301",
+"lances": [
+{
+"lado": "away",
+"jogador": "Timur Ayzatulov",
+"tm_jogador": "84216",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 18,
+"data": "2008-08-23",
+"m": "FK Buxoro",
+"v": "Neftchi Fergana",
+"gm": 0,
+"gv": 2,
+"tm_id": "4971302",
+"lances": [
+{
+"lado": "home",
+"jogador": "Shukhrat Musaev",
+"tm_jogador": "1350494",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Anvar Berdiev",
+"tm_jogador": "212475",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Anvar Berdiev",
+"tm_jogador": "212475",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2008-08-23",
+"m": "Metallurg Bekabad",
+"v": "Mash'al Mubarek",
+"gm": 1,
+"gv": 1,
+"tm_id": "4971303",
+"lances": [
+{
+"lado": "home",
+"jogador": "Khikmat Khoshimov",
+"tm_jogador": "90224",
+"minuto": 4,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Botir Kodirkulov",
+"tm_jogador": "1247272",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2008-08-23",
+"m": "Kyzylkum Zarafshan",
+"v": "Samarqand-Dinamo Samarqand",
+"gm": 1,
+"gv": 2,
+"tm_id": "4971304",
+"lances": [
+{
+"lado": "away",
+"jogador": "Farkhod Tadzhiev",
+"tm_jogador": "102678",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Farkhod Tadzhiev",
+"tm_jogador": "102678",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Maksims Danilovs",
+"tm_jogador": "152021",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2008-08-23",
+"m": "FK Andijon",
+"v": "Lokomotiv Tashkent",
+"gm": 2,
+"gv": 2,
+"tm_id": "4971305",
+"lances": [
+{
+"lado": "away",
+"jogador": "Everton",
+"tm_jogador": "1315127",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Levan Mdivnishvili",
+"tm_jogador": "177639",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Levan Mdivnishvili",
+"tm_jogador": "177639",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Albert Nsofor",
+"tm_jogador": "1574781",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2008-08-23",
+"m": "FC AGMK Olmaliq",
+"v": "Uz DongJu Andijon",
+"gm": 5,
+"gv": 1,
+"tm_id": "4971306",
+"lances": [
+{
+"lado": "home",
+"jogador": "Aleksandr Vostrikov",
+"tm_jogador": "1247228",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Arturas Fomenka",
+"tm_jogador": "170228",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Aleksandr Vostrikov",
+"tm_jogador": "1247228",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Arturas Fomenka",
+"tm_jogador": "170228",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Arturas Fomenka",
+"tm_jogador": "170228",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+5,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Doniyor Ergashev",
+"tm_jogador": "1347101",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+5,
+1
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2008-08-25",
+"m": "Nasaf Qarshi",
+"v": "Pakhtakor Tashkent",
+"gm": 0,
+"gv": 1,
+"tm_id": "4971307",
+"lances": [
+{
+"lado": "away",
+"jogador": "Ilkhom Suyunov",
+"tm_jogador": "63618",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2008-08-25",
+"m": "PFC Kuruvchi Tashkent",
+"v": "Sogdiana Jizzakh",
+"gm": 2,
+"gv": 0,
+"tm_id": "4971308",
+"lances": [
+{
+"lado": "home",
+"jogador": "José Luis Villanueva",
+"tm_jogador": "63481",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Server Djeparov",
+"tm_jogador": "63608",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2008-08-28",
+"m": "Shurtan Guzar",
+"v": "Metallurg Bekabad",
+"gm": 1,
+"gv": 2,
+"tm_id": "4971309",
+"lances": [
+{
+"lado": "home",
+"jogador": "Andrey Vlasichev",
+"tm_jogador": "439634",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Gulom Khalimtaev",
+"tm_jogador": "1314537",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Dmytro Kondratovych",
+"tm_jogador": "537043",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2008-08-28",
+"m": "Uz DongJu Andijon",
+"v": "Kyzylkum Zarafshan",
+"gm": 2,
+"gv": 2,
+"tm_id": "4971310",
+"lances": [
+{
+"lado": "away",
+"jogador": "Akhrol Riskulloev",
+"tm_jogador": "1247253",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Zurab Avaliani",
+"tm_jogador": "860821",
+"minuto": 29,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Israil Tursunov",
+"tm_jogador": "1314622",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Denis Azizov",
+"tm_jogador": "1244105",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2008-08-28",
+"m": "Samarqand-Dinamo Samarqand",
+"v": "FK Andijon",
+"gm": 3,
+"gv": 1,
+"tm_id": "4971311",
+"lances": [
+{
+"lado": "home",
+"jogador": "Sadriddin Abdullaev",
+"tm_jogador": "143795",
+"minuto": 17,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Rakhimjon Kodirov",
+"tm_jogador": "966791",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Zafar Kholmurodov",
+"tm_jogador": "856357",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Farkhod Tadzhiev",
+"tm_jogador": "102678",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2008-08-28",
+"m": "Lokomotiv Tashkent",
+"v": "Navbahor Namangan",
+"gm": 3,
+"gv": 2,
+"tm_id": "4971312",
+"lances": [
+{
+"lado": "away",
+"jogador": "Pavel Solomin",
+"tm_jogador": "48747",
+"minuto": 4,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Erkin Boydullaev",
+"tm_jogador": "212460",
+"minuto": 32,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Buiú",
+"tm_jogador": "1345967",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Shukhrat Mirkholdirshoev",
+"tm_jogador": "557581",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Timur Vasiljev",
+"tm_jogador": "493700",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2008-08-28",
+"m": "Neftchi Fergana",
+"v": "FC AGMK Olmaliq",
+"gm": 4,
+"gv": 1,
+"tm_id": "4971313",
+"lances": [
+{
+"lado": "home",
+"jogador": "Aziz Alizhonov",
+"tm_jogador": "212472",
+"minuto": 17,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Aleksandr Vostrikov",
+"tm_jogador": "1247228",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Shavkat Mulladzhanov",
+"tm_jogador": "172798",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Askar Mukhitdinov",
+"tm_jogador": "1022821",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Anvar Berdiev",
+"tm_jogador": "212475",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Umid Bakiev",
+"tm_jogador": "1315009",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2008-08-29",
+"m": "Sogdiana Jizzakh",
+"v": "Nasaf Qarshi",
+"gm": 2,
+"gv": 1,
+"tm_id": "4971314",
+"lances": [
+{
+"lado": "home",
+"jogador": "Shakhboz Erkinov",
+"tm_jogador": "107349",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Akmal Shorakhmedov",
+"tm_jogador": "185725",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Kenzha Turaev",
+"tm_jogador": "127764",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2008-09-11",
+"m": "Mash'al Mubarek",
+"v": "PFC Kuruvchi Tashkent",
+"gm": 0,
+"gv": 2,
+"tm_id": "4971315",
+"lances": [
+{
+"lado": "away",
+"jogador": "Rivaldo",
+"tm_jogador": "3372",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Rivaldo",
+"tm_jogador": "3372",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2008-09-18",
+"m": "Pakhtakor Tashkent",
+"v": "FK Buxoro",
+"gm": 3,
+"gv": 0,
+"tm_id": "4971316",
+"lances": [
+{
+"lado": "home",
+"jogador": "Zaynitdin Tadzhiev",
+"tm_jogador": "86722",
+"minuto": 7,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Zaynitdin Tadzhiev",
+"tm_jogador": "86722",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Odil Akhmedov",
+"tm_jogador": "63606",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2008-08-13",
+"m": "PFC Kuruvchi Tashkent",
+"v": "Nasaf Qarshi",
+"gm": 4,
+"gv": 0,
+"tm_id": "4971317",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ulugbek Bakaev",
+"tm_jogador": "52163",
+"minuto": 11,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "José Luis Villanueva",
+"tm_jogador": "63481",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Ulugbek Bakaev",
+"tm_jogador": "52163",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Server Djeparov",
+"tm_jogador": "63608",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2008-09-13",
+"m": "Kyzylkum Zarafshan",
+"v": "Neftchi Fergana",
+"gm": 0,
+"gv": 2,
+"tm_id": "4971318",
+"lances": [
+{
+"lado": "away",
+"jogador": "Alisher Kholikov",
+"tm_jogador": "212488",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Valentyn Vyshtalyuk",
+"tm_jogador": "128031",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Askar Mukhitdinov",
+"tm_jogador": "1022821",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2008-09-13",
+"m": "Metallurg Bekabad",
+"v": "Lokomotiv Tashkent",
+"gm": 1,
+"gv": 0,
+"tm_id": "4971319",
+"lances": [
+{
+"lado": "home",
+"jogador": "Umidbek Tajimov",
+"tm_jogador": "1247231",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2008-09-13",
+"m": "Navbahor Namangan",
+"v": "Samarqand-Dinamo Samarqand",
+"gm": 2,
+"gv": 0,
+"tm_id": "4971320",
+"lances": [
+{
+"lado": "away",
+"jogador": "Farkhod Tadzhiev",
+"tm_jogador": "102678",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Shukhrat Mirkholdirshoev",
+"tm_jogador": "557581",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Shukhrat Mirkholdirshoev",
+"tm_jogador": "557581",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2008-09-13",
+"m": "FK Buxoro",
+"v": "Sogdiana Jizzakh",
+"gm": 2,
+"gv": 3,
+"tm_id": "4971321",
+"lances": [
+{
+"lado": "away",
+"jogador": "Alisher Makhmudov",
+"tm_jogador": "216419",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Abdurazzak Juraev",
+"tm_jogador": "1247279",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Shakhboz Erkinov",
+"tm_jogador": "107349",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Shakhboz Erkinov",
+"tm_jogador": "107349",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Rakhmatullo Fuzaylov",
+"tm_jogador": "25796",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+3
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2008-09-13",
+"m": "FK Andijon",
+"v": "Uz DongJu Andijon",
+"gm": 4,
+"gv": 0,
+"tm_id": "4971322",
+"lances": [
+{
+"lado": "home",
+"jogador": "Mirzakamol Kamolov",
+"tm_jogador": "212486",
+"minuto": 11,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Mirzakamol Kamolov",
+"tm_jogador": "212486",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Levan Mdivnishvili",
+"tm_jogador": "177639",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Askar Jadigerov",
+"tm_jogador": "148200",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2008-09-14",
+"m": "FC AGMK Olmaliq",
+"v": "Pakhtakor Tashkent",
+"gm": 0,
+"gv": 1,
+"tm_id": "4971323",
+"lances": [
+{
+"lado": "away",
+"jogador": "Odil Akhmedov",
+"tm_jogador": "63606",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2008-09-16",
+"m": "Mash'al Mubarek",
+"v": "Shurtan Guzar",
+"gm": 2,
+"gv": 0,
+"tm_id": "4971324",
+"lances": [
+{
+"lado": "home",
+"jogador": "Viktor Klishin",
+"tm_jogador": "63622",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Botir Kodirkulov",
+"tm_jogador": "1247272",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 21,
+"data": "2008-09-20",
+"m": "Samarqand-Dinamo Samarqand",
+"v": "Metallurg Bekabad",
+"gm": 0,
+"gv": 0,
+"tm_id": "4971325",
+"lances": []
+},
+{
+"rodada": 21,
+"data": "2008-09-20",
+"m": "Uz DongJu Andijon",
+"v": "Navbahor Namangan",
+"gm": 0,
+"gv": 1,
+"tm_id": "4971326",
+"lances": [
+{
+"lado": "away",
+"jogador": "Shukhrat Mirkholdirshoev",
+"tm_jogador": "557581",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 21,
+"data": "2008-09-20",
+"m": "Sogdiana Jizzakh",
+"v": "FC AGMK Olmaliq",
+"gm": 1,
+"gv": 1,
+"tm_id": "4971327",
+"lances": [
+{
+"lado": "away",
+"jogador": "Sherzod Raimjanov",
+"tm_jogador": "1083996",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Alisher Makhmudov",
+"tm_jogador": "216419",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 21,
+"data": "2008-09-20",
+"m": "Neftchi Fergana",
+"v": "FK Andijon",
+"gm": 2,
+"gv": 1,
+"tm_id": "4971328",
+"lances": [
+{
+"lado": "away",
+"jogador": "Bakhtiyor Khamidullaev",
+"tm_jogador": "557584",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Askar Mukhitdinov",
+"tm_jogador": "1022821",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Askar Jadigerov",
+"tm_jogador": "148200",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Sherzod Khakimov",
+"tm_jogador": "212487",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Timur Islamov",
+"tm_jogador": "1245295",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 21,
+"data": "2008-09-21",
+"m": "Lokomotiv Tashkent",
+"v": "Mash'al Mubarek",
+"gm": 1,
+"gv": 2,
+"tm_id": "4971329",
+"lances": [
+{
+"lado": "home",
+"jogador": "Yannis Mandzukas",
+"tm_jogador": "185362",
+"minuto": 11,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Dilyaver Vaniev",
+"tm_jogador": "1171461",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Botir Kodirkulov",
+"tm_jogador": "1247272",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 21,
+"data": "2008-09-22",
+"m": "Nasaf Qarshi",
+"v": "FK Buxoro",
+"gm": 0,
+"gv": 0,
+"tm_id": "4971330",
+"lances": []
+},
+{
+"rodada": 21,
+"data": "2008-09-22",
+"m": "Pakhtakor Tashkent",
+"v": "Kyzylkum Zarafshan",
+"gm": 3,
+"gv": 2,
+"tm_id": "4971331",
+"lances": [
+{
+"lado": "home",
+"jogador": "Aleksandr Geynrikh",
+"tm_jogador": "15578",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Ilkhom Suyunov",
+"tm_jogador": "63618",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Umid Isakov",
+"tm_jogador": "557582",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Anatolie Stavila",
+"tm_jogador": "664435",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Aleksandr Geynrikh",
+"tm_jogador": "15578",
+"minuto": 90,
+"acrescimo": 5,
+"tipo": "Penalty goal",
+"placar": [
+3,
+2
+]
+}
+]
+},
+{
+"rodada": 21,
+"data": "2008-10-14",
+"m": "Shurtan Guzar",
+"v": "PFC Kuruvchi Tashkent",
+"gm": 0,
+"gv": 1,
+"tm_id": "4971332",
+"lances": [
+{
+"lado": "away",
+"jogador": "Gochguli Gochguliev",
+"tm_jogador": "68393",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2008-09-27",
+"m": "Navbahor Namangan",
+"v": "Neftchi Fergana",
+"gm": 1,
+"gv": 0,
+"tm_id": "4971333",
+"lances": [
+{
+"lado": "home",
+"jogador": "Dilshod Jabborov",
+"tm_jogador": "306210",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2008-09-27",
+"m": "Kyzylkum Zarafshan",
+"v": "Sogdiana Jizzakh",
+"gm": 1,
+"gv": 0,
+"tm_id": "4971334",
+"lances": [
+{
+"lado": "home",
+"jogador": "Umid Isakov",
+"tm_jogador": "557582",
+"minuto": 1,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2008-09-27",
+"m": "FC AGMK Olmaliq",
+"v": "Nasaf Qarshi",
+"gm": 1,
+"gv": 1,
+"tm_id": "4971335",
+"lances": [
+{
+"lado": "home",
+"jogador": "Aleksandr Vostrikov",
+"tm_jogador": "1247228",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Jasur Boboev",
+"tm_jogador": "1247235",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2008-09-27",
+"m": "Shurtan Guzar",
+"v": "Lokomotiv Tashkent",
+"gm": 2,
+"gv": 0,
+"tm_id": "4971336",
+"lances": [
+{
+"lado": "home",
+"jogador": "Artur Gevorkyan",
+"tm_jogador": "148199",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Artur Gevorkyan",
+"tm_jogador": "148199",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Everton",
+"tm_jogador": "1315127",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 22,
+"data": "2008-09-27",
+"m": "Metallurg Bekabad",
+"v": "Uz DongJu Andijon",
+"gm": 3,
+"gv": 1,
+"tm_id": "4971337",
+"lances": [
+{
+"lado": "away",
+"jogador": "Azizullo Makhmudov",
+"tm_jogador": "1516132",
+"minuto": 37,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Khikmat Khoshimov",
+"tm_jogador": "90224",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Rasul Rakhmanov",
+"tm_jogador": "966782",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Khikmat Khoshimov",
+"tm_jogador": "90224",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Bojan Kaljevic",
+"tm_jogador": "277398",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Fayzullo Akhmedov",
+"tm_jogador": "1068596",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 22,
+"data": "2008-09-28",
+"m": "FK Andijon",
+"v": "Pakhtakor Tashkent",
+"gm": 1,
+"gv": 1,
+"tm_id": "4971338",
+"lances": [
+{
+"lado": "away",
+"jogador": "Zaynitdin Tadzhiev",
+"tm_jogador": "86722",
+"minuto": 32,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Tengiz Kobiashvili",
+"tm_jogador": "632072",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2008-09-28",
+"m": "Mash'al Mubarek",
+"v": "Samarqand-Dinamo Samarqand",
+"gm": 1,
+"gv": 1,
+"tm_id": "4971339",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ilkhom Shomurodov",
+"tm_jogador": "212502",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Omar Berdiev",
+"tm_jogador": "276204",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2008-09-28",
+"m": "PFC Kuruvchi Tashkent",
+"v": "FK Buxoro",
+"gm": 2,
+"gv": 0,
+"tm_id": "4971340",
+"lances": [
+{
+"lado": "home",
+"jogador": "José Luis Villanueva",
+"tm_jogador": "63481",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Timur Kapadze",
+"tm_jogador": "63613",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 23,
+"data": "2008-10-03",
+"m": "Lokomotiv Tashkent",
+"v": "PFC Kuruvchi Tashkent",
+"gm": 2,
+"gv": 3,
+"tm_id": "4971341",
+"lances": [
+{
+"lado": "home",
+"jogador": "Elyor Jakhonov",
+"tm_jogador": "1096631",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Server Djeparov",
+"tm_jogador": "63608",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Marsel Idiatullin",
+"tm_jogador": "557585",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Server Djeparov",
+"tm_jogador": "63608",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Rivaldo",
+"tm_jogador": "3372",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+3
+]
+}
+]
+},
+{
+"rodada": 23,
+"data": "2008-10-04",
+"m": "Nasaf Qarshi",
+"v": "Kyzylkum Zarafshan",
+"gm": 0,
+"gv": 1,
+"tm_id": "4971342",
+"lances": [
+{
+"lado": "away",
+"jogador": "Akmal Rustamov",
+"tm_jogador": "492577",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 23,
+"data": "2008-10-04",
+"m": "Navbahor Namangan",
+"v": "Pakhtakor Tashkent",
+"gm": 0,
+"gv": 5,
+"tm_id": "4971343",
+"lances": [
+{
+"lado": "away",
+"jogador": "Ilkhom Suyunov",
+"tm_jogador": "63618",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Ildar Magdeev",
+"tm_jogador": "71248",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Aleksandr Geynrikh",
+"tm_jogador": "15578",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Zaynitdin Tadzhiev",
+"tm_jogador": "86722",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+4
+]
+},
+{
+"lado": "away",
+"jogador": "Darko Markovic",
+"tm_jogador": "36118",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+5
+]
+}
+]
+},
+{
+"rodada": 23,
+"data": "2008-10-04",
+"m": "Uz DongJu Andijon",
+"v": "Mash'al Mubarek",
+"gm": 1,
+"gv": 0,
+"tm_id": "4971344",
+"lances": [
+{
+"lado": "away",
+"jogador": "Anvar Gofurov",
+"tm_jogador": "63619",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Zurab Avaliani",
+"tm_jogador": "860821",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 23,
+"data": "2008-10-04",
+"m": "Samarqand-Dinamo Samarqand",
+"v": "Shurtan Guzar",
+"gm": 1,
+"gv": 2,
+"tm_id": "4971345",
+"lances": [
+{
+"lado": "away",
+"jogador": "Uche Iheruome",
+"tm_jogador": "127416",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Uche Iheruome",
+"tm_jogador": "127416",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Sadriddin Abdullaev",
+"tm_jogador": "143795",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 23,
+"data": "2008-10-04",
+"m": "FK Buxoro",
+"v": "FC AGMK Olmaliq",
+"gm": 1,
+"gv": 2,
+"tm_id": "4971346",
+"lances": [
+{
+"lado": "away",
+"jogador": "Sherzod Raimjanov",
+"tm_jogador": "1083996",
+"minuto": 5,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Gayrat Amanmuradov",
+"tm_jogador": "1571796",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Lochin Soliev",
+"tm_jogador": "1071095",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 23,
+"data": "2008-10-04",
+"m": "Neftchi Fergana",
+"v": "Metallurg Bekabad",
+"gm": 2,
+"gv": 0,
+"tm_id": "4971347",
+"lances": [
+{
+"lado": "home",
+"jogador": "Mansurjon Saidov",
+"tm_jogador": "212498",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Anvar Berdiev",
+"tm_jogador": "212475",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 23,
+"data": "2008-10-04",
+"m": "Sogdiana Jizzakh",
+"v": "FK Andijon",
+"gm": 2,
+"gv": 3,
+"tm_id": "4971348",
+"lances": [
+{
+"lado": "away",
+"jogador": "Levan Mdivnishvili",
+"tm_jogador": "177639",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Bakhtiyor Khamidullaev",
+"tm_jogador": "557584",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Shakhboz Erkinov",
+"tm_jogador": "107349",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Bakhtiyor Khamidullaev",
+"tm_jogador": "557584",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Shakhboz Erkinov",
+"tm_jogador": "107349",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Penalty goal",
+"placar": [
+2,
+3
+]
+}
+]
+},
+{
+"rodada": 24,
+"data": "2008-10-17",
+"m": "Lokomotiv Tashkent",
+"v": "Samarqand-Dinamo Samarqand",
+"gm": 1,
+"gv": 2,
+"tm_id": "4971349",
+"lances": [
+{
+"lado": "home",
+"jogador": "Timur Vasiljev",
+"tm_jogador": "493700",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Farkhod Tadzhiev",
+"tm_jogador": "102678",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Farkhod Tadzhiev",
+"tm_jogador": "102678",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 24,
+"data": "2008-10-18",
+"m": "PFC Kuruvchi Tashkent",
+"v": "FC AGMK Olmaliq",
+"gm": 1,
+"gv": 0,
+"tm_id": "4971350",
+"lances": [
+{
+"lado": "home",
+"jogador": "Anvarjon Soliev",
+"tm_jogador": "88732",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 24,
+"data": "2008-10-18",
+"m": "Kyzylkum Zarafshan",
+"v": "FK Buxoro",
+"gm": 1,
+"gv": 0,
+"tm_id": "4971351",
+"lances": [
+{
+"lado": "home",
+"jogador": "Artem Fedorchenko",
+"tm_jogador": "147382",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 24,
+"data": "2008-10-18",
+"m": "Navbahor Namangan",
+"v": "Sogdiana Jizzakh",
+"gm": 1,
+"gv": 1,
+"tm_id": "4971352",
+"lances": [
+{
+"lado": "home",
+"jogador": "Shukhrat Mirkholdirshoev",
+"tm_jogador": "557581",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Shakhboz Erkinov",
+"tm_jogador": "107349",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 24,
+"data": "2008-10-18",
+"m": "Mash'al Mubarek",
+"v": "Neftchi Fergana",
+"gm": 3,
+"gv": 1,
+"tm_id": "4971353",
+"lances": [
+{
+"lado": "away",
+"jogador": "Askar Mukhitdinov",
+"tm_jogador": "1022821",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Botir Kodirkulov",
+"tm_jogador": "1247272",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Artyom Filiposyan",
+"tm_jogador": "188487",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Rustam Kadyrov",
+"tm_jogador": "533013",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 24,
+"data": "2008-10-18",
+"m": "Shurtan Guzar",
+"v": "Uz DongJu Andijon",
+"gm": 4,
+"gv": 1,
+"tm_id": "4971355",
+"lances": [
+{
+"lado": "home",
+"jogador": "Uche Iheruome",
+"tm_jogador": "127416",
+"minuto": 3,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Mirzokhid Gofurov",
+"tm_jogador": "358097",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Artur Gevorkyan",
+"tm_jogador": "148199",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Timur Ayzatulov",
+"tm_jogador": "84216",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Doniyor Ergashev",
+"tm_jogador": "1347101",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Uche Iheruome",
+"tm_jogador": "127416",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+4,
+1
+]
+}
+]
+},
+{
+"rodada": 24,
+"data": "2008-10-18",
+"m": "FK Andijon",
+"v": "Nasaf Qarshi",
+"gm": 3,
+"gv": 1,
+"tm_id": "4971524",
+"lances": [
+{
+"lado": "home",
+"jogador": "Levan Mdivnishvili",
+"tm_jogador": "177639",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Rakhimjon Kodirov",
+"tm_jogador": "966791",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Bakhtiyor Khamidullaev",
+"tm_jogador": "557584",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Orif Onorov",
+"tm_jogador": "1350496",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 24,
+"data": "2008-10-19",
+"m": "Metallurg Bekabad",
+"v": "Pakhtakor Tashkent",
+"gm": 2,
+"gv": 1,
+"tm_id": "4971356",
+"lances": [
+{
+"lado": "home",
+"jogador": "Bojan Kaljevic",
+"tm_jogador": "277398",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Zaynitdin Tadzhiev",
+"tm_jogador": "86722",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Islom Inomov",
+"tm_jogador": "63611",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Aleksey Sobolev",
+"tm_jogador": "1339891",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 25,
+"data": "2008-10-25",
+"m": "Uz DongJu Andijon",
+"v": "Lokomotiv Tashkent",
+"gm": 0,
+"gv": 3,
+"tm_id": "4971379",
+"lances": [
+{
+"lado": "away",
+"jogador": "Everton",
+"tm_jogador": "1315127",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Olim Novkarov",
+"tm_jogador": "161730",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Denis Azizov",
+"tm_jogador": "1244105",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+0,
+3
+]
+}
+]
+},
+{
+"rodada": 25,
+"data": "2008-10-25",
+"m": "FK Buxoro",
+"v": "FK Andijon",
+"gm": 1,
+"gv": 2,
+"tm_id": "4971380",
+"lances": [
+{
+"lado": "home",
+"jogador": "Arsen Tlekhugov",
+"tm_jogador": "57468",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Levan Mdivnishvili",
+"tm_jogador": "177639",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Levan Mdivnishvili",
+"tm_jogador": "177639",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 25,
+"data": "2008-10-25",
+"m": "Sogdiana Jizzakh",
+"v": "Metallurg Bekabad",
+"gm": 1,
+"gv": 2,
+"tm_id": "4971381",
+"lances": [
+{
+"lado": "home",
+"jogador": "Shakhboz Erkinov",
+"tm_jogador": "107349",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Zokhid Abdullaev",
+"tm_jogador": "435652",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Shukhrat Yuldashev",
+"tm_jogador": "1052308",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 25,
+"data": "2008-10-25",
+"m": "FC AGMK Olmaliq",
+"v": "Kyzylkum Zarafshan",
+"gm": 2,
+"gv": 0,
+"tm_id": "4971382",
+"lances": [
+{
+"lado": "home",
+"jogador": "Zafar Akhmedov",
+"tm_jogador": "1259814",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Arturas Fomenka",
+"tm_jogador": "170228",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 25,
+"data": "2008-10-25",
+"m": "Neftchi Fergana",
+"v": "Shurtan Guzar",
+"gm": 2,
+"gv": 0,
+"tm_id": "4971383",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ilya Kovalenko",
+"tm_jogador": "681179",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Anvar Berdiev",
+"tm_jogador": "212475",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Aziz M. Ibragimov",
+"tm_jogador": "1347315",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 25,
+"data": "2008-10-25",
+"m": "Nasaf Qarshi",
+"v": "Navbahor Namangan",
+"gm": 2,
+"gv": 1,
+"tm_id": "4971384",
+"lances": [
+{
+"lado": "home",
+"jogador": "Aleksandr Merzlyakov",
+"tm_jogador": "207415",
+"minuto": 3,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Ruzikul Berdiev",
+"tm_jogador": "1224209",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Shukhrat Mirkholdirshoev",
+"tm_jogador": "557581",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 25,
+"data": "2008-10-25",
+"m": "Pakhtakor Tashkent",
+"v": "Mash'al Mubarek",
+"gm": 3,
+"gv": 1,
+"tm_id": "4971385",
+"lances": [
+{
+"lado": "away",
+"jogador": "Ilkhom Shomurodov",
+"tm_jogador": "212502",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Odil Akhmedov",
+"tm_jogador": "63606",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Odil Akhmedov",
+"tm_jogador": "63606",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Aleksandr Geynrikh",
+"tm_jogador": "15578",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 25,
+"data": "2008-10-26",
+"m": "Samarqand-Dinamo Samarqand",
+"v": "PFC Kuruvchi Tashkent",
+"gm": 0,
+"gv": 4,
+"tm_id": "4971386",
+"lances": [
+{
+"lado": "away",
+"jogador": "Server Djeparov",
+"tm_jogador": "63608",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Rivaldo",
+"tm_jogador": "3372",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Server Djeparov",
+"tm_jogador": "63608",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Server Djeparov",
+"tm_jogador": "63608",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+0,
+4
+]
+}
+]
+},
+{
+"rodada": 26,
+"data": "2008-11-02",
+"m": "Mash'al Mubarek",
+"v": "Sogdiana Jizzakh",
+"gm": 0,
+"gv": 0,
+"tm_id": "4971462",
+"lances": []
+},
+{
+"rodada": 26,
+"data": "2008-11-02",
+"m": "Navbahor Namangan",
+"v": "FK Buxoro",
+"gm": 0,
+"gv": 1,
+"tm_id": "4971463",
+"lances": [
+{
+"lado": "away",
+"jogador": "Abdurazzak Juraev",
+"tm_jogador": "1247279",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 26,
+"data": "2008-11-02",
+"m": "FK Andijon",
+"v": "FC AGMK Olmaliq",
+"gm": 1,
+"gv": 0,
+"tm_id": "4971464",
+"lances": [
+{
+"lado": "away",
+"jogador": "Arturas Fomenka",
+"tm_jogador": "170228",
+"minuto": 11,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Bakhtiyor Khamidullaev",
+"tm_jogador": "557584",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 26,
+"data": "2008-11-02",
+"m": "Metallurg Bekabad",
+"v": "Nasaf Qarshi",
+"gm": 1,
+"gv": 0,
+"tm_id": "4971465",
+"lances": [
+{
+"lado": "home",
+"jogador": "Dmytro Kondratovych",
+"tm_jogador": "537043",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 26,
+"data": "2008-11-02",
+"m": "Samarqand-Dinamo Samarqand",
+"v": "Uz DongJu Andijon",
+"gm": 3,
+"gv": 0,
+"tm_id": "4971466",
+"lances": [
+{
+"lado": "home",
+"jogador": "Dilshod Sharofutdinov",
+"tm_jogador": "180190",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Farkhod Tadzhiev",
+"tm_jogador": "102678",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Ilyas Kurbonov",
+"tm_jogador": "1022829",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 26,
+"data": "2008-11-02",
+"m": "Lokomotiv Tashkent",
+"v": "Neftchi Fergana",
+"gm": 4,
+"gv": 1,
+"tm_id": "4971467",
+"lances": [
+{
+"lado": "home",
+"jogador": "Marsel Idiatullin",
+"tm_jogador": "557585",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Timur Vasiljev",
+"tm_jogador": "493700",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Ruslan Melziddinov",
+"tm_jogador": "90225",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Marsel Idiatullin",
+"tm_jogador": "557585",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Khislat Chilmatov",
+"tm_jogador": "212479",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Marsel Idiatullin",
+"tm_jogador": "557585",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+}
+]
+},
+{
+"rodada": 26,
+"data": "2008-11-04",
+"m": "Shurtan Guzar",
+"v": "Pakhtakor Tashkent",
+"gm": 0,
+"gv": 2,
+"tm_id": "4971468",
+"lances": [
+{
+"lado": "away",
+"jogador": "Vladislav Kiryan",
+"tm_jogador": "880707",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Zaynitdin Tadzhiev",
+"tm_jogador": "86722",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 26,
+"data": "2008-11-04",
+"m": "PFC Kuruvchi Tashkent",
+"v": "Kyzylkum Zarafshan",
+"gm": 1,
+"gv": 0,
+"tm_id": "4971469",
+"lances": [
+{
+"lado": "home",
+"jogador": "Bakhodir Pardaev",
+"tm_jogador": "217268",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 27,
+"data": "2008-11-08",
+"m": "Kyzylkum Zarafshan",
+"v": "FK Andijon",
+"gm": 0,
+"gv": 0,
+"tm_id": "4971470",
+"lances": []
+},
+{
+"rodada": 27,
+"data": "2008-11-08",
+"m": "FK Buxoro",
+"v": "Metallurg Bekabad",
+"gm": 0,
+"gv": 1,
+"tm_id": "4971471",
+"lances": [
+{
+"lado": "away",
+"jogador": "Umidbek Tajimov",
+"tm_jogador": "1247231",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 27,
+"data": "2008-11-08",
+"m": "Pakhtakor Tashkent",
+"v": "Lokomotiv Tashkent",
+"gm": 1,
+"gv": 0,
+"tm_id": "4971472",
+"lances": [
+{
+"lado": "home",
+"jogador": "Zaynitdin Tadzhiev",
+"tm_jogador": "86722",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 27,
+"data": "2008-11-08",
+"m": "FC AGMK Olmaliq",
+"v": "Navbahor Namangan",
+"gm": 1,
+"gv": 1,
+"tm_id": "4971473",
+"lances": [
+{
+"lado": "away",
+"jogador": "Sherzod Sharipov",
+"tm_jogador": "306226",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Abdumadzhid Toirov",
+"tm_jogador": "1083993",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Shavkat Mulladzhanov",
+"tm_jogador": "172798",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 27,
+"data": "2008-11-08",
+"m": "Sogdiana Jizzakh",
+"v": "Shurtan Guzar",
+"gm": 2,
+"gv": 1,
+"tm_id": "4971474",
+"lances": [
+{
+"lado": "home",
+"jogador": "Alisher Makhmudov",
+"tm_jogador": "216419",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Dayanklych Urazov",
+"tm_jogador": "854456",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Sirojiddin Sayfiev",
+"tm_jogador": "84223",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 27,
+"data": "2008-11-08",
+"m": "Nasaf Qarshi",
+"v": "Mash'al Mubarek",
+"gm": 2,
+"gv": 3,
+"tm_id": "4971475",
+"lances": [
+{
+"lado": "away",
+"jogador": "Ilkhom Shomurodov",
+"tm_jogador": "212502",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Bakhodir Murtazoev",
+"tm_jogador": "745381",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Viktor Klishin",
+"tm_jogador": "63622",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Rustam Kadyrov",
+"tm_jogador": "533013",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Sherbek Yuldashev",
+"tm_jogador": "1611722",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+3
+]
+}
+]
+},
+{
+"rodada": 27,
+"data": "2008-11-08",
+"m": "Neftchi Fergana",
+"v": "Samarqand-Dinamo Samarqand",
+"gm": 4,
+"gv": 2,
+"tm_id": "4971476",
+"lances": [
+{
+"lado": "home",
+"jogador": "Aziz Alizhonov",
+"tm_jogador": "212472",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Farkhod Tadzhiev",
+"tm_jogador": "102678",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Aziz Alizhonov",
+"tm_jogador": "212472",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Anvar Berdiev",
+"tm_jogador": "212475",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Bakhodir Nasimov",
+"tm_jogador": "143820",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Anvar Berdiev",
+"tm_jogador": "212475",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+4,
+2
+]
+}
+]
+},
+{
+"rodada": 27,
+"data": "2008-11-09",
+"m": "Uz DongJu Andijon",
+"v": "PFC Kuruvchi Tashkent",
+"gm": 1,
+"gv": 4,
+"tm_id": "4971477",
+"lances": [
+{
+"lado": "home",
+"jogador": "Israil Tursunov",
+"tm_jogador": "1314622",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Anvarjon Soliev",
+"tm_jogador": "88732",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Luizão",
+"tm_jogador": "54163",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Rivaldo",
+"tm_jogador": "3372",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Rivaldo",
+"tm_jogador": "3372",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+1,
+4
+]
+}
+]
+},
+{
+"rodada": 28,
+"data": "2008-11-12",
+"m": "Lokomotiv Tashkent",
+"v": "Sogdiana Jizzakh",
+"gm": 3,
+"gv": 0,
+"tm_id": "4971478",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ilnur Khazigaliev",
+"tm_jogador": "1247268",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Olim Novkarov",
+"tm_jogador": "161730",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Marsel Idiatullin",
+"tm_jogador": "557585",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 28,
+"data": "2008-11-12",
+"m": "Shurtan Guzar",
+"v": "Nasaf Qarshi",
+"gm": 3,
+"gv": 2,
+"tm_id": "4971479",
+"lances": [
+{
+"lado": "home",
+"jogador": "Konstantin Boev",
+"tm_jogador": "1349616",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Alisher Yusupov",
+"tm_jogador": "84226",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Uche Iheruome",
+"tm_jogador": "127416",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Jasur Boboev",
+"tm_jogador": "1247235",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Orif Onorov",
+"tm_jogador": "1350496",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+}
+]
+},
+{
+"rodada": 28,
+"data": "2008-11-13",
+"m": "Navbahor Namangan",
+"v": "Kyzylkum Zarafshan",
+"gm": 1,
+"gv": 1,
+"tm_id": "4971480",
+"lances": [
+{
+"lado": "away",
+"jogador": "Aleksey Klikunov",
+"tm_jogador": "1022777",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Shukhrat Mirkholdirshoev",
+"tm_jogador": "557581",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 28,
+"data": "2008-11-13",
+"m": "Uz DongJu Andijon",
+"v": "Neftchi Fergana",
+"gm": 1,
+"gv": 1,
+"tm_id": "4971481",
+"lances": [
+{
+"lado": "away",
+"jogador": "Anvar Berdiev",
+"tm_jogador": "212475",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Rasul Rakhmanov",
+"tm_jogador": "966782",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 28,
+"data": "2008-11-13",
+"m": "Metallurg Bekabad",
+"v": "FC AGMK Olmaliq",
+"gm": 1,
+"gv": 1,
+"tm_id": "4971482",
+"lances": [
+{
+"lado": "away",
+"jogador": "Bakhtiyor Tagaev",
+"tm_jogador": "1315087",
+"minuto": 15,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Umidbek Tajimov",
+"tm_jogador": "1247231",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 28,
+"data": "2008-11-13",
+"m": "Samarqand-Dinamo Samarqand",
+"v": "Pakhtakor Tashkent",
+"gm": 1,
+"gv": 3,
+"tm_id": "4971483",
+"lances": [
+{
+"lado": "away",
+"jogador": "Vladislav Kiryan",
+"tm_jogador": "880707",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Aleksandr Kletskov",
+"tm_jogador": "71244",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Darko Markovic",
+"tm_jogador": "36118",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Bakhodir Nasimov",
+"tm_jogador": "143820",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+}
+]
+},
+{
+"rodada": 28,
+"data": "2008-11-13",
+"m": "Mash'al Mubarek",
+"v": "FK Buxoro",
+"gm": 2,
+"gv": 0,
+"tm_id": "4971484",
+"lances": [
+{
+"lado": "home",
+"jogador": "Anvar Gofurov",
+"tm_jogador": "63619",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Viktor Klishin",
+"tm_jogador": "63622",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 28,
+"data": "2008-11-14",
+"m": "PFC Kuruvchi Tashkent",
+"v": "FK Andijon",
+"gm": 2,
+"gv": 0,
+"tm_id": "4971485",
+"lances": [
+{
+"lado": "home",
+"jogador": "Server Djeparov",
+"tm_jogador": "63608",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Anvarjon Soliev",
+"tm_jogador": "88732",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 29,
+"data": "2008-11-18",
+"m": "FK Andijon",
+"v": "Navbahor Namangan",
+"gm": 0,
+"gv": 0,
+"tm_id": "4971508",
+"lances": []
+},
+{
+"rodada": 29,
+"data": "2008-11-18",
+"m": "FK Buxoro",
+"v": "Shurtan Guzar",
+"gm": 0,
+"gv": 0,
+"tm_id": "4971509",
+"lances": []
+},
+{
+"rodada": 29,
+"data": "2008-11-18",
+"m": "Nasaf Qarshi",
+"v": "Lokomotiv Tashkent",
+"gm": 1,
+"gv": 0,
+"tm_id": "4971510",
+"lances": [
+{
+"lado": "home",
+"jogador": "Kenzha Turaev",
+"tm_jogador": "127764",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 29,
+"data": "2008-11-18",
+"m": "Sogdiana Jizzakh",
+"v": "Samarqand-Dinamo Samarqand",
+"gm": 1,
+"gv": 1,
+"tm_id": "4971511",
+"lances": [
+{
+"lado": "home",
+"jogador": "Bekzod Abdumuminov",
+"tm_jogador": "1320859",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Davranjon Fayziev",
+"tm_jogador": "367684",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Farkhod Tadzhiev",
+"tm_jogador": "102678",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 29,
+"data": "2008-11-18",
+"m": "FC AGMK Olmaliq",
+"v": "Mash'al Mubarek",
+"gm": 1,
+"gv": 2,
+"tm_id": "4971512",
+"lances": [
+{
+"lado": "away",
+"jogador": "Viktor Klishin",
+"tm_jogador": "63622",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Samandar Shodmonov",
+"tm_jogador": "212501",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Shavkat Mulladzhanov",
+"tm_jogador": "172798",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Rustam Shaymardanov",
+"tm_jogador": "1031120",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 29,
+"data": "2008-11-18",
+"m": "Kyzylkum Zarafshan",
+"v": "Metallurg Bekabad",
+"gm": 2,
+"gv": 1,
+"tm_id": "4971513",
+"lances": [
+{
+"lado": "away",
+"jogador": "Dmytro Kondratovych",
+"tm_jogador": "537043",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Feruz Bobokulov",
+"tm_jogador": "533957",
+"minuto": 46,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Anatolie Stavila",
+"tm_jogador": "664435",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 29,
+"data": "2008-11-18",
+"m": "Neftchi Fergana",
+"v": "PFC Kuruvchi Tashkent",
+"gm": 2,
+"gv": 1,
+"tm_id": "4971514",
+"lances": [
+{
+"lado": "home",
+"jogador": "Aziz M. Ibragimov",
+"tm_jogador": "1347315",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Anvar Berdiev",
+"tm_jogador": "212475",
+"minuto": 37,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Rivaldo",
+"tm_jogador": "3372",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Khayrulla Karimov",
+"tm_jogador": "63620",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 29,
+"data": "2008-11-18",
+"m": "Pakhtakor Tashkent",
+"v": "Uz DongJu Andijon",
+"gm": 3,
+"gv": 0,
+"tm_id": "4971515",
+"lances": [
+{
+"lado": "home",
+"jogador": "Odil Akhmedov",
+"tm_jogador": "63606",
+"minuto": 2,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Zaynitdin Tadzhiev",
+"tm_jogador": "86722",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Odil Akhmedov",
+"tm_jogador": "63606",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 30,
+"data": "2008-11-23",
+"m": "Shurtan Guzar",
+"v": "FC AGMK Olmaliq",
+"gm": 0,
+"gv": 0,
+"tm_id": "4971516",
+"lances": []
+},
+{
+"rodada": 30,
+"data": "2008-11-23",
+"m": "Metallurg Bekabad",
+"v": "FK Andijon",
+"gm": 1,
+"gv": 0,
+"tm_id": "4971517",
+"lances": [
+{
+"lado": "home",
+"jogador": "Shukhrat Yuldashev",
+"tm_jogador": "1052308",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 30,
+"data": "2008-11-23",
+"m": "Neftchi Fergana",
+"v": "Pakhtakor Tashkent",
+"gm": 1,
+"gv": 0,
+"tm_id": "4971518",
+"lances": [
+{
+"lado": "home",
+"jogador": "Aziz Alizhonov",
+"tm_jogador": "212472",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Aleksandr Kletskov",
+"tm_jogador": "71244",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 30,
+"data": "2008-11-23",
+"m": "Navbahor Namangan",
+"v": "PFC Kuruvchi Tashkent",
+"gm": 1,
+"gv": 1,
+"tm_id": "4971519",
+"lances": [
+{
+"lado": "away",
+"jogador": "Viktor Karpenko",
+"tm_jogador": "63614",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Ilkhom Boydedaev",
+"tm_jogador": "493752",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 30,
+"data": "2008-11-23",
+"m": "Uz DongJu Andijon",
+"v": "Sogdiana Jizzakh",
+"gm": 2,
+"gv": 2,
+"tm_id": "4971520",
+"lances": [
+{
+"lado": "home",
+"jogador": "Israil Tursunov",
+"tm_jogador": "1314622",
+"minuto": 2,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Israil Tursunov",
+"tm_jogador": "1314622",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Mukimjon Toshmatov",
+"tm_jogador": "148211",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Mukimjon Toshmatov",
+"tm_jogador": "148211",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Sobir Khamidov",
+"tm_jogador": "493713",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Rasul Rakhmanov",
+"tm_jogador": "966782",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 30,
+"data": "2008-11-23",
+"m": "Samarqand-Dinamo Samarqand",
+"v": "Nasaf Qarshi",
+"gm": 3,
+"gv": 0,
+"tm_id": "4971521",
+"lances": [
+{
+"lado": "home",
+"jogador": "Bakhodir Nasimov",
+"tm_jogador": "143820",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Sherzod Zayniev",
+"tm_jogador": "1348658",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Ilyas Kurbonov",
+"tm_jogador": "1022829",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 30,
+"data": "2008-11-23",
+"m": "Mash'al Mubarek",
+"v": "Kyzylkum Zarafshan",
+"gm": 3,
+"gv": 1,
+"tm_id": "4971522",
+"lances": [
+{
+"lado": "away",
+"jogador": "Rufat Israilov",
+"tm_jogador": "1313545",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Rustam Kadyrov",
+"tm_jogador": "533013",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Ilkhom Shomurodov",
+"tm_jogador": "212502",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Rustam Kadyrov",
+"tm_jogador": "533013",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 30,
+"data": "2008-11-23",
+"m": "Lokomotiv Tashkent",
+"v": "FK Buxoro",
+"gm": 4,
+"gv": 1,
+"tm_id": "4971523",
+"lances": [
+{
+"lado": "home",
+"jogador": "Marsel Idiatullin",
+"tm_jogador": "557585",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Lochin Soliev",
+"tm_jogador": "1071095",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Ilnur Khazigaliev",
+"tm_jogador": "1247268",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Olim Novkarov",
+"tm_jogador": "161730",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Olim Novkarov",
+"tm_jogador": "161730",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+}
+]
+}
+]

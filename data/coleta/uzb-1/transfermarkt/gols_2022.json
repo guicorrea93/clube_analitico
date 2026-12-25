@@ -1,0 +1,7663 @@
+[
+{
+"rodada": 1,
+"data": "2023-03-03",
+"m": "Metallurg Bekabad",
+"v": "Neftchi Fergana",
+"gm": 0,
+"gv": 3,
+"tm_id": "4022026",
+"lances": [
+{
+"lado": "away",
+"jogador": "Mirzokhid Gofurov",
+"tm_jogador": "358097",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Umar Adkhamzoda",
+"tm_jogador": "661084",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Umar Adkhamzoda",
+"tm_jogador": "661084",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Vladislav Kosmynin",
+"tm_jogador": "194381",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 1,
+"data": "2023-03-03",
+"m": "Pakhtakor Tashkent",
+"v": "FC Olympic",
+"gm": 2,
+"gv": 3,
+"tm_id": "4022027",
+"lances": [
+{
+"lado": "away",
+"jogador": "Ruslanbek Jiyanov",
+"tm_jogador": "754040",
+"minuto": 7,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Alisher Odilov",
+"tm_jogador": "630017",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Farrukh Sayfiev",
+"tm_jogador": "212499",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Odil Abdumazhidov",
+"tm_jogador": "630038",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Dostonbek Tursunov",
+"tm_jogador": "375959",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+3
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2023-03-04",
+"m": "Sogdiana Jizzakh",
+"v": "Bunyodkor Tashkent",
+"gm": 0,
+"gv": 1,
+"tm_id": "4022029",
+"lances": [
+{
+"lado": "away",
+"jogador": "Umid Sultonov",
+"tm_jogador": "837433",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2023-03-04",
+"m": "Navbahor Namangan",
+"v": "FC Qizilqum ",
+"gm": 3,
+"gv": 0,
+"tm_id": "4022028",
+"lances": [
+{
+"lado": "home",
+"jogador": "Jamshid Boltaboev",
+"tm_jogador": "288887",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Igor Golban",
+"tm_jogador": "128936",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Shokhruz Norkhonov",
+"tm_jogador": "459554",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2023-03-04",
+"m": "Nasaf Qarshi",
+"v": "FC Andijon",
+"gm": 0,
+"gv": 1,
+"tm_id": "4022030",
+"lances": [
+{
+"lado": "away",
+"jogador": "Sardor Abdunabiev",
+"tm_jogador": "659959",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2023-03-05",
+"m": "Surkhon Termiz",
+"v": "FC OKMK Olmaliq",
+"gm": 1,
+"gv": 3,
+"tm_id": "4022031",
+"lances": [
+{
+"lado": "home",
+"jogador": "Sylvanus Nimely",
+"tm_jogador": "291744",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Oybek Rustamov",
+"tm_jogador": "493716",
+"minuto": 37,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Shokhrukh Gadoev",
+"tm_jogador": "212463",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Khurshid Giyosov",
+"tm_jogador": "375957",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Khurshid Giyosov",
+"tm_jogador": "375957",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2023-03-05",
+"m": "Turon Yaypan",
+"v": "FC Buxoro",
+"gm": 1,
+"gv": 2,
+"tm_id": "4022032",
+"lances": [
+{
+"lado": "away",
+"jogador": "Khumoyunmirzo Iminov",
+"tm_jogador": "651333",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Anri Chichinadze",
+"tm_jogador": "410799",
+"minuto": 46,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Fayzullo Jumankuziev",
+"tm_jogador": "820017",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Temur Ismoilov",
+"tm_jogador": "658915",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "2023-03-10",
+"m": "Sogdiana Jizzakh",
+"v": "FC Olympic",
+"gm": 2,
+"gv": 2,
+"tm_id": "4030411",
+"lances": [
+{
+"lado": "away",
+"jogador": "Otabek Jurakuziev",
+"tm_jogador": "743866",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Jasurbek Jaloliddinov",
+"tm_jogador": "603416",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Jasur Khasanov",
+"tm_jogador": "88730",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Alisher Odilov",
+"tm_jogador": "630017",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Shukron Yuldashev",
+"tm_jogador": "743837",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "2023-03-10",
+"m": "Neftchi Fergana",
+"v": "Pakhtakor Tashkent",
+"gm": 2,
+"gv": 1,
+"tm_id": "4030412",
+"lances": [
+{
+"lado": "home",
+"jogador": "Oleksiy Larin",
+"tm_jogador": "288855",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Toma Tabatadze",
+"tm_jogador": "183687",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Dostonbek Tursunov",
+"tm_jogador": "375959",
+"minuto": 90,
+"acrescimo": 9,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "2023-03-11",
+"m": "Navbahor Namangan",
+"v": "Metallurg Bekabad",
+"gm": 3,
+"gv": 0,
+"tm_id": "4030413",
+"lances": [
+{
+"lado": "home",
+"jogador": "Jamshid Boltaboev",
+"tm_jogador": "288887",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Jasur Yakhshiboev",
+"tm_jogador": "493692",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Ibrokhim Ibrokhimov",
+"tm_jogador": "630010",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Jamshid Iskanderov",
+"tm_jogador": "260857",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "2023-03-11",
+"m": "Surkhon Termiz",
+"v": "FC Andijon",
+"gm": 1,
+"gv": 0,
+"tm_id": "4030414",
+"lances": [
+{
+"lado": "away",
+"jogador": "Levan Arveladze",
+"tm_jogador": "168292",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Sunnatillokh Khamidzhonov",
+"tm_jogador": "630041",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Rubin Hebaj",
+"tm_jogador": "342820",
+"minuto": 90,
+"acrescimo": 9,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 2,
+"data": "2023-03-12",
+"m": "FC Qizilqum ",
+"v": "FC Buxoro",
+"gm": 1,
+"gv": 0,
+"tm_id": "4030416",
+"lances": [
+{
+"lado": "home",
+"jogador": "Jasur Kholturaev",
+"tm_jogador": "527927",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "2023-03-12",
+"m": "Nasaf Qarshi",
+"v": "Turon Yaypan",
+"gm": 2,
+"gv": 1,
+"tm_id": "4030415",
+"lances": [
+{
+"lado": "away",
+"jogador": "Kuvondik Ruziev",
+"tm_jogador": "423566",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Javokhir Sidikov",
+"tm_jogador": "288957",
+"minuto": 45,
+"acrescimo": 5,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Khusniddin Alikulov",
+"tm_jogador": "581429",
+"minuto": 90,
+"acrescimo": 9,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "2023-03-13",
+"m": "FC OKMK Olmaliq",
+"v": "Bunyodkor Tashkent",
+"gm": 2,
+"gv": 3,
+"tm_id": "4030417",
+"lances": [
+{
+"lado": "away",
+"jogador": "Shokhrukh Abdurakhmonov",
+"tm_jogador": "661557",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Shokhrukh Gadoev",
+"tm_jogador": "212463",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Igor Ivanovic",
+"tm_jogador": "192417",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Irakli Rukhadze",
+"tm_jogador": "264143",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Sukhrob Izzatov",
+"tm_jogador": "519898",
+"minuto": 90,
+"acrescimo": 9,
+"tipo": "Goal",
+"placar": [
+2,
+3
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2023-03-17",
+"m": "FC Olympic",
+"v": "FC OKMK Olmaliq",
+"gm": 0,
+"gv": 1,
+"tm_id": "4030418",
+"lances": [
+{
+"lado": "away",
+"jogador": "Siavash Haghnazari",
+"tm_jogador": "306360",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2023-03-17",
+"m": "FC Buxoro",
+"v": "Nasaf Qarshi",
+"gm": 0,
+"gv": 1,
+"tm_id": "4030419",
+"lances": [
+{
+"lado": "away",
+"jogador": "Khusniddin Alikulov",
+"tm_jogador": "581429",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2023-03-17",
+"m": "Pakhtakor Tashkent",
+"v": "Navbahor Namangan",
+"gm": 2,
+"gv": 1,
+"tm_id": "4030420",
+"lances": [
+{
+"lado": "home",
+"jogador": "Farrukh Sayfiev",
+"tm_jogador": "212499",
+"minuto": 2,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Temurkhuzha Abdukholikov",
+"tm_jogador": "180182",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Dragan Ceran",
+"tm_jogador": "35976",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Davron Khoshimov",
+"tm_jogador": "187111",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Jovan Djokic",
+"tm_jogador": "196448",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Missed penalty",
+"placar": null
+}
+]
+},
+{
+"rodada": 3,
+"data": "2023-03-18",
+"m": "Sogdiana Jizzakh",
+"v": "Neftchi Fergana",
+"gm": 0,
+"gv": 2,
+"tm_id": "4030421",
+"lances": [
+{
+"lado": "away",
+"jogador": "Nurillo Tukhtasinov",
+"tm_jogador": "486759",
+"minuto": 5,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Ulugbek Khoshimov",
+"tm_jogador": "629998",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2023-03-18",
+"m": "FC Andijon",
+"v": "Bunyodkor Tashkent",
+"gm": 0,
+"gv": 3,
+"tm_id": "4030422",
+"lances": [
+{
+"lado": "away",
+"jogador": "Doniyor Abdumannopov",
+"tm_jogador": "661061",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Igor Ivanovic",
+"tm_jogador": "192417",
+"minuto": 37,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Usmonali Ismonaliev",
+"tm_jogador": "658914",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Ildar Mamatkazin",
+"tm_jogador": "260865",
+"minuto": 90,
+"acrescimo": 6,
+"tipo": "Missed penalty",
+"placar": null
+}
+]
+},
+{
+"rodada": 3,
+"data": "2023-03-19",
+"m": "Metallurg Bekabad",
+"v": "FC Qizilqum ",
+"gm": 1,
+"gv": 0,
+"tm_id": "4030423",
+"lances": [
+{
+"lado": "away",
+"jogador": "Nikolay Tarasov",
+"tm_jogador": "335872",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Shakhzod Gafurbekov",
+"tm_jogador": "659921",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2023-03-19",
+"m": "Turon Yaypan",
+"v": "Surkhon Termiz",
+"gm": 1,
+"gv": 1,
+"tm_id": "4030424",
+"lances": [
+{
+"lado": "home",
+"jogador": "Shokhnazar Norbekov",
+"tm_jogador": "496339",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Tamirlan Dzhamalutdinov",
+"tm_jogador": "375758",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2023-03-31",
+"m": "Surkhon Termiz",
+"v": "FC Buxoro",
+"gm": 2,
+"gv": 0,
+"tm_id": "4039423",
+"lances": [
+{
+"lado": "home",
+"jogador": "Sylvanus Nimely",
+"tm_jogador": "291744",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Ruzimboy Akhmedov",
+"tm_jogador": "172305",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Tamirlan Dzhamalutdinov",
+"tm_jogador": "375758",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Khumoyun Sherbutaev",
+"tm_jogador": "754038",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2023-03-31",
+"m": "Neftchi Fergana",
+"v": "FC OKMK Olmaliq",
+"gm": 2,
+"gv": 2,
+"tm_id": "4039424",
+"lances": [
+{
+"lado": "away",
+"jogador": "Martin Boakye",
+"tm_jogador": "421302",
+"minuto": 15,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Oleksiy Larin",
+"tm_jogador": "288855",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Khurshid Giyosov",
+"tm_jogador": "375957",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Nurillo Tukhtasinov",
+"tm_jogador": "486759",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2023-04-01",
+"m": "Navbahor Namangan",
+"v": "Sogdiana Jizzakh",
+"gm": 3,
+"gv": 0,
+"tm_id": "4039425",
+"lances": [
+{
+"lado": "home",
+"jogador": "Milos Milovic",
+"tm_jogador": "267093",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Oston Urunov",
+"tm_jogador": "492556",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Shakhboz Jurabekov",
+"tm_jogador": "510495",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2023-04-01",
+"m": "FC Qizilqum ",
+"v": "Nasaf Qarshi",
+"gm": 1,
+"gv": 1,
+"tm_id": "4039426",
+"lances": [
+{
+"lado": "home",
+"jogador": "Islom Kenjaboev",
+"tm_jogador": "485501",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Zafarmurod Abdirakhmatov",
+"tm_jogador": "989049",
+"minuto": 90,
+"acrescimo": 6,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2023-04-02",
+"m": "Bunyodkor Tashkent",
+"v": "Turon Yaypan",
+"gm": 0,
+"gv": 0,
+"tm_id": "4039427",
+"lances": []
+},
+{
+"rodada": 4,
+"data": "2023-04-02",
+"m": "Metallurg Bekabad",
+"v": "Pakhtakor Tashkent",
+"gm": 1,
+"gv": 3,
+"tm_id": "4039428",
+"lances": [
+{
+"lado": "away",
+"jogador": "Dragan Ceran",
+"tm_jogador": "35976",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Dragan Ceran",
+"tm_jogador": "35976",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Dragan Ceran",
+"tm_jogador": "35976",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Khusniddin Gofurov",
+"tm_jogador": "283908",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+3
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2023-04-03",
+"m": "FC Olympic",
+"v": "FC Andijon",
+"gm": 0,
+"gv": 1,
+"tm_id": "4039429",
+"lances": [
+{
+"lado": "away",
+"jogador": "Ildar Mamatkazin",
+"tm_jogador": "260865",
+"minuto": 3,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Nodar Kavtaradze",
+"tm_jogador": "186424",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 5,
+"data": "2023-04-07",
+"m": "Turon Yaypan",
+"v": "FC Olympic",
+"gm": 0,
+"gv": 1,
+"tm_id": "4051919",
+"lances": [
+{
+"lado": "away",
+"jogador": "Anri Chichinadze",
+"tm_jogador": "410799",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "2023-04-07",
+"m": "FC Buxoro",
+"v": "Bunyodkor Tashkent",
+"gm": 0,
+"gv": 2,
+"tm_id": "4051920",
+"lances": [
+{
+"lado": "away",
+"jogador": "Usmonali Ismonaliev",
+"tm_jogador": "658914",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Mukhammad-Safo Fazilov",
+"tm_jogador": "1026566",
+"minuto": 90,
+"acrescimo": 6,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "2023-04-08",
+"m": "Sogdiana Jizzakh",
+"v": "Metallurg Bekabad",
+"gm": 2,
+"gv": 2,
+"tm_id": "4051921",
+"lances": [
+{
+"lado": "home",
+"jogador": "Khislat Khalilov",
+"tm_jogador": "991060",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Ibrokhim Ibrokhimov",
+"tm_jogador": "630010",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Zabikhillo Urinboev",
+"tm_jogador": "189642",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Serder Serderov",
+"tm_jogador": "129103",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "2023-04-08",
+"m": "FC Andijon",
+"v": "Neftchi Fergana",
+"gm": 0,
+"gv": 2,
+"tm_id": "4051922",
+"lances": [
+{
+"lado": "away",
+"jogador": "Diyorzhon Turopov",
+"tm_jogador": "274557",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Nurillo Tukhtasinov",
+"tm_jogador": "486759",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Nurillo Tukhtasinov",
+"tm_jogador": "486759",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 5,
+"data": "2023-04-09",
+"m": "FC OKMK Olmaliq",
+"v": "Navbahor Namangan",
+"gm": 2,
+"gv": 1,
+"tm_id": "4051923",
+"lances": [
+{
+"lado": "away",
+"jogador": "Jamshid Iskanderov",
+"tm_jogador": "260857",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Shakhboz Jurabekov",
+"tm_jogador": "510495",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Rubén Sánchez",
+"tm_jogador": "287178",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "2023-04-09",
+"m": "Nasaf Qarshi",
+"v": "Surkhon Termiz",
+"gm": 3,
+"gv": 2,
+"tm_id": "4051924",
+"lances": [
+{
+"lado": "home",
+"jogador": "Mateus",
+"tm_jogador": "251509",
+"minuto": 29,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Sylvanus Nimely",
+"tm_jogador": "291744",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Asadbek Karimov",
+"tm_jogador": "1116237",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Javokhir Sidikov",
+"tm_jogador": "288957",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Artem Potapov",
+"tm_jogador": "148484",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Sherzod Nasrullaev",
+"tm_jogador": "608537",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "2023-04-10",
+"m": "Pakhtakor Tashkent",
+"v": "FC Qizilqum ",
+"gm": 3,
+"gv": 1,
+"tm_id": "4051925",
+"lances": [
+{
+"lado": "home",
+"jogador": "Abbosbek Fayzullaev",
+"tm_jogador": "754037",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Azizbek Turgunboev",
+"tm_jogador": "493593",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Oybek Nurmatov",
+"tm_jogador": "583732",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Dragan Ceran",
+"tm_jogador": "35976",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Victor Mbaoma",
+"tm_jogador": "554464",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2023-04-14",
+"m": "FC Qizilqum ",
+"v": "Surkhon Termiz",
+"gm": 0,
+"gv": 0,
+"tm_id": "4051928",
+"lances": []
+},
+{
+"rodada": 6,
+"data": "2023-04-14",
+"m": "Navbahor Namangan",
+"v": "FC Andijon",
+"gm": 1,
+"gv": 0,
+"tm_id": "4051927",
+"lances": [
+{
+"lado": "home",
+"jogador": "Temurkhuzha Abdukholikov",
+"tm_jogador": "180182",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2023-04-15",
+"m": "Pakhtakor Tashkent",
+"v": "Sogdiana Jizzakh",
+"gm": 2,
+"gv": 1,
+"tm_id": "4051929",
+"lances": [
+{
+"lado": "home",
+"jogador": "Dostonbek Tursunov",
+"tm_jogador": "375959",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Abbosbek Fayzullaev",
+"tm_jogador": "754037",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Dragan Ceran",
+"tm_jogador": "35976",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Dzenan Zajmovic",
+"tm_jogador": "278769",
+"minuto": 90,
+"acrescimo": 5,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2023-04-16",
+"m": "FC Olympic",
+"v": "FC Buxoro",
+"gm": 1,
+"gv": 0,
+"tm_id": "4051930",
+"lances": [
+{
+"lado": "home",
+"jogador": "Temur Mamasidikov",
+"tm_jogador": "754039",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Mukhammadali Giyosov",
+"tm_jogador": "758474",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 6,
+"data": "2023-04-16",
+"m": "Metallurg Bekabad",
+"v": "FC OKMK Olmaliq",
+"gm": 2,
+"gv": 0,
+"tm_id": "4051931",
+"lances": [
+{
+"lado": "away",
+"jogador": "Sanzhar Tursunov",
+"tm_jogador": "106632",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Ibrokhim Ibrokhimov",
+"tm_jogador": "630010",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Shakhzod Nematzhonov",
+"tm_jogador": "902513",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2023-04-17",
+"m": "Neftchi Fergana",
+"v": "Turon Yaypan",
+"gm": 1,
+"gv": 1,
+"tm_id": "4051932",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ulugbek Khoshimov",
+"tm_jogador": "629998",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Ngu Abega Enyang",
+"tm_jogador": "1117409",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2023-04-17",
+"m": "Bunyodkor Tashkent",
+"v": "Nasaf Qarshi",
+"gm": 1,
+"gv": 1,
+"tm_id": "4051933",
+"lances": [
+{
+"lado": "away",
+"jogador": "Sherzod Nasrullaev",
+"tm_jogador": "608537",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Abubakrrizo Turdialiev",
+"tm_jogador": "756949",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Golib Gaybullaev",
+"tm_jogador": "500288",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Umar Eshmurodov",
+"tm_jogador": "493725",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Aleksey Nosko",
+"tm_jogador": "338582",
+"minuto": 90,
+"acrescimo": 7,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2023-04-21",
+"m": "Surkhon Termiz",
+"v": "Bunyodkor Tashkent",
+"gm": 1,
+"gv": 0,
+"tm_id": "4051934",
+"lances": [
+{
+"lado": "home",
+"jogador": "Asilbek Jumaev",
+"tm_jogador": "1125083",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Asadbek Karimov",
+"tm_jogador": "1116237",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 7,
+"data": "2023-04-21",
+"m": "FC Buxoro",
+"v": "Neftchi Fergana",
+"gm": 2,
+"gv": 2,
+"tm_id": "4051935",
+"lances": [
+{
+"lado": "away",
+"jogador": "Ulugbek Khoshimov",
+"tm_jogador": "629998",
+"minuto": 32,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Aleksandar Stanisavljević",
+"tm_jogador": "60731",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Izzatilla Abdullaev",
+"tm_jogador": "288877",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Aleksandar Stanisavljević",
+"tm_jogador": "60731",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Penalty goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2023-04-22",
+"m": "Sogdiana Jizzakh",
+"v": "FC Qizilqum ",
+"gm": 1,
+"gv": 0,
+"tm_id": "4051936",
+"lances": [
+{
+"lado": "home",
+"jogador": "Javokhir Kakhramonov",
+"tm_jogador": "494128",
+"minuto": 17,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Murodbek Rakhmatov",
+"tm_jogador": "756948",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Dzenan Zajmovic",
+"tm_jogador": "278769",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Ifeanyi Ifeanyi",
+"tm_jogador": "364298",
+"minuto": 90,
+"acrescimo": 5,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 7,
+"data": "2023-04-22",
+"m": "FC OKMK Olmaliq",
+"v": "Pakhtakor Tashkent",
+"gm": 1,
+"gv": 2,
+"tm_id": "4051937",
+"lances": [
+{
+"lado": "home",
+"jogador": "Khurshid Giyosov",
+"tm_jogador": "375957",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Dragan Ceran",
+"tm_jogador": "35976",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Azizbek Turgunboev",
+"tm_jogador": "493593",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2023-04-23",
+"m": "Turon Yaypan",
+"v": "Navbahor Namangan",
+"gm": 0,
+"gv": 2,
+"tm_id": "4051938",
+"lances": [
+{
+"lado": "away",
+"jogador": "Jovan Djokic",
+"tm_jogador": "196448",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Oston Urunov",
+"tm_jogador": "492556",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Jamshid Boltaboev",
+"tm_jogador": "288887",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Jamshid Iskanderov",
+"tm_jogador": "260857",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+}
+]
+},
+{
+"rodada": 7,
+"data": "2023-04-24",
+"m": "FC Andijon",
+"v": "Metallurg Bekabad",
+"gm": 5,
+"gv": 0,
+"tm_id": "4051940",
+"lances": [
+{
+"lado": "home",
+"jogador": "Rubin Hebaj",
+"tm_jogador": "342820",
+"minuto": 2,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Rubin Hebaj",
+"tm_jogador": "342820",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Levan Arveladze",
+"tm_jogador": "168292",
+"minuto": 15,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Rubin Hebaj",
+"tm_jogador": "342820",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Sukhrob Berdiev",
+"tm_jogador": "427893",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+5,
+0
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2023-04-24",
+"m": "Nasaf Qarshi",
+"v": "FC Olympic",
+"gm": 3,
+"gv": 0,
+"tm_id": "4051939",
+"lances": [
+{
+"lado": "home",
+"jogador": "Khusniddin Alikulov",
+"tm_jogador": "581429",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Khusniddin Alikulov",
+"tm_jogador": "581429",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Shakhzod Toirov",
+"tm_jogador": "807652",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Alibek Davronov",
+"tm_jogador": "712357",
+"minuto": 90,
+"acrescimo": 5,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2023-06-29",
+"m": "Pakhtakor Tashkent",
+"v": "FC Andijon",
+"gm": 1,
+"gv": 1,
+"tm_id": "4094992",
+"lances": [
+{
+"lado": "home",
+"jogador": "Khozhiakbar Alizhonov",
+"tm_jogador": "492558",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Rubin Hebaj",
+"tm_jogador": "342820",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2023-06-30",
+"m": "FC Qizilqum ",
+"v": "Bunyodkor Tashkent",
+"gm": 2,
+"gv": 0,
+"tm_id": "4094993",
+"lances": [
+{
+"lado": "home",
+"jogador": "Islom Kenjaboev",
+"tm_jogador": "485501",
+"minuto": 7,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Islom Kenjaboev",
+"tm_jogador": "485501",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Islom Toshpulatov",
+"tm_jogador": "542235",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Rasul Yuldoshev",
+"tm_jogador": "571209",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+}
+]
+},
+{
+"rodada": 8,
+"data": "2023-07-01",
+"m": "Sogdiana Jizzakh",
+"v": "FC OKMK Olmaliq",
+"gm": 1,
+"gv": 2,
+"tm_id": "4094994",
+"lances": [
+{
+"lado": "away",
+"jogador": "Martin Boakye",
+"tm_jogador": "421302",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Mirzhakhon Mirakhmadov",
+"tm_jogador": "503499",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Samandarzhon Mavlonkulov",
+"tm_jogador": "1040233",
+"minuto": 90,
+"acrescimo": 5,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2023-07-01",
+"m": "Navbahor Namangan",
+"v": "FC Buxoro",
+"gm": 1,
+"gv": 0,
+"tm_id": "4094995",
+"lances": [
+{
+"lado": "home",
+"jogador": "Milos Milovic",
+"tm_jogador": "267093",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2023-07-02",
+"m": "Neftchi Fergana",
+"v": "Nasaf Qarshi",
+"gm": 2,
+"gv": 1,
+"tm_id": "4094996",
+"lances": [
+{
+"lado": "home",
+"jogador": "Toma Tabatadze",
+"tm_jogador": "183687",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Azizbek Amanov",
+"tm_jogador": "517918",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Toma Tabatadze",
+"tm_jogador": "183687",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2023-07-02",
+"m": "FC Olympic",
+"v": "Surkhon Termiz",
+"gm": 1,
+"gv": 1,
+"tm_id": "4094997",
+"lances": [
+{
+"lado": "home",
+"jogador": "Temur Mamasidikov",
+"tm_jogador": "754039",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Sylvanus Nimely",
+"tm_jogador": "291744",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2023-07-03",
+"m": "Metallurg Bekabad",
+"v": "Turon Yaypan",
+"gm": 1,
+"gv": 1,
+"tm_id": "4094998",
+"lances": [
+{
+"lado": "away",
+"jogador": "Khumoyun Murtazoev",
+"tm_jogador": "492573",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Shakhzod Nematzhonov",
+"tm_jogador": "902513",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2023-05-04",
+"m": "FC Buxoro",
+"v": "Metallurg Bekabad",
+"gm": 1,
+"gv": 0,
+"tm_id": "4051948",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ruzimboy Akhmedov",
+"tm_jogador": "172305",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Khudoyshukur Sattorov",
+"tm_jogador": "580095",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 9,
+"data": "2023-05-05",
+"m": "FC Andijon",
+"v": "Sogdiana Jizzakh",
+"gm": 1,
+"gv": 2,
+"tm_id": "4051950",
+"lances": [
+{
+"lado": "home",
+"jogador": "Rubin Hebaj",
+"tm_jogador": "342820",
+"minuto": 15,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Farkhod Bekmuradov",
+"tm_jogador": "562291",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Iskandar Shaykulov",
+"tm_jogador": "379056",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Dzenan Zajmovic",
+"tm_jogador": "278769",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2023-05-06",
+"m": "Bunyodkor Tashkent",
+"v": "FC Olympic",
+"gm": 1,
+"gv": 1,
+"tm_id": "4051949",
+"lances": [
+{
+"lado": "away",
+"jogador": "Otabek Jurakuziev",
+"tm_jogador": "743866",
+"minuto": 5,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Jasur Khakimov",
+"tm_jogador": "189626",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2023-05-06",
+"m": "Turon Yaypan",
+"v": "Pakhtakor Tashkent",
+"gm": 0,
+"gv": 1,
+"tm_id": "4051951",
+"lances": [
+{
+"lado": "home",
+"jogador": "Khumoyun Murtazoev",
+"tm_jogador": "492573",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Dragan Ceran",
+"tm_jogador": "35976",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2023-05-07",
+"m": "Surkhon Termiz",
+"v": "Neftchi Fergana",
+"gm": 2,
+"gv": 2,
+"tm_id": "4051952",
+"lances": [
+{
+"lado": "away",
+"jogador": "Toma Tabatadze",
+"tm_jogador": "183687",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Asilbek Jumaev",
+"tm_jogador": "1125083",
+"minuto": 45,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Toma Tabatadze",
+"tm_jogador": "183687",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Sylvanus Nimely",
+"tm_jogador": "291744",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2023-05-07",
+"m": "Nasaf Qarshi",
+"v": "Navbahor Namangan",
+"gm": 0,
+"gv": 0,
+"tm_id": "4051953",
+"lances": []
+},
+{
+"rodada": 9,
+"data": "2023-05-08",
+"m": "FC OKMK Olmaliq",
+"v": "FC Qizilqum ",
+"gm": 4,
+"gv": 0,
+"tm_id": "4051954",
+"lances": [
+{
+"lado": "home",
+"jogador": "Sanzhar Tursunov",
+"tm_jogador": "106632",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Shokhrukh Gadoev",
+"tm_jogador": "212463",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Azizbek Usmonov",
+"tm_jogador": "492580",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Khurshid Giyosov",
+"tm_jogador": "375957",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Rubén Sánchez",
+"tm_jogador": "287178",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2023-05-12",
+"m": "FC Qizilqum ",
+"v": "FC Olympic",
+"gm": 0,
+"gv": 1,
+"tm_id": "4051971",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ifeanyi Ifeanyi",
+"tm_jogador": "364298",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Alisher Odilov",
+"tm_jogador": "630017",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2023-05-13",
+"m": "Sogdiana Jizzakh",
+"v": "Turon Yaypan",
+"gm": 2,
+"gv": 0,
+"tm_id": "4051972",
+"lances": [
+{
+"lado": "home",
+"jogador": "Dzenan Zajmovic",
+"tm_jogador": "278769",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Dzenan Zajmovic",
+"tm_jogador": "278769",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2023-05-13",
+"m": "Pakhtakor Tashkent",
+"v": "FC Buxoro",
+"gm": 1,
+"gv": 0,
+"tm_id": "4051973",
+"lances": [
+{
+"lado": "home",
+"jogador": "Azizbek Turgunboev",
+"tm_jogador": "493593",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Shakhzod Azmiddinov",
+"tm_jogador": "661766",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Abbos Otakhonov",
+"tm_jogador": "318061",
+"minuto": 90,
+"acrescimo": 11,
+"tipo": "Missed penalty",
+"placar": null
+}
+]
+},
+{
+"rodada": 10,
+"data": "2023-05-14",
+"m": "Navbahor Namangan",
+"v": "Surkhon Termiz",
+"gm": 1,
+"gv": 0,
+"tm_id": "4051974",
+"lances": [
+{
+"lado": "home",
+"jogador": "Jasur Yakhshiboev",
+"tm_jogador": "493692",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2023-05-14",
+"m": "FC OKMK Olmaliq",
+"v": "FC Andijon",
+"gm": 2,
+"gv": 1,
+"tm_id": "4051975",
+"lances": [
+{
+"lado": "away",
+"jogador": "Rubin Hebaj",
+"tm_jogador": "342820",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Martin Boakye",
+"tm_jogador": "421302",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Martin Boakye",
+"tm_jogador": "421302",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2023-05-15",
+"m": "Metallurg Bekabad",
+"v": "Nasaf Qarshi",
+"gm": 1,
+"gv": 2,
+"tm_id": "4051976",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ergash Ismoilov",
+"tm_jogador": "493262",
+"minuto": 3,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Azizbek Amanov",
+"tm_jogador": "517918",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Mateus",
+"tm_jogador": "251509",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Alibek Davronov",
+"tm_jogador": "712357",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2023-05-15",
+"m": "Neftchi Fergana",
+"v": "Bunyodkor Tashkent",
+"gm": 1,
+"gv": 0,
+"tm_id": "4051977",
+"lances": [
+{
+"lado": "home",
+"jogador": "Diyorzhon Turopov",
+"tm_jogador": "274557",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2023-05-19",
+"m": "FC Buxoro",
+"v": "Sogdiana Jizzakh",
+"gm": 0,
+"gv": 2,
+"tm_id": "4051978",
+"lances": [
+{
+"lado": "away",
+"jogador": "Javokhir Kakhramonov",
+"tm_jogador": "494128",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Dzenan Zajmovic",
+"tm_jogador": "278769",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2023-05-20",
+"m": "Surkhon Termiz",
+"v": "Metallurg Bekabad",
+"gm": 1,
+"gv": 0,
+"tm_id": "4051979",
+"lances": [
+{
+"lado": "away",
+"jogador": "Ergash Ismoilov",
+"tm_jogador": "493262",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Kamron Saydazimov",
+"tm_jogador": "659951",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Sylvanus Nimely",
+"tm_jogador": "291744",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2023-05-21",
+"m": "Turon Yaypan",
+"v": "FC OKMK Olmaliq",
+"gm": 1,
+"gv": 1,
+"tm_id": "4051981",
+"lances": [
+{
+"lado": "away",
+"jogador": "Sanzhar Tursunov",
+"tm_jogador": "106632",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Dilshod Akhmadaliev",
+"tm_jogador": "427878",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Khurshidbek Mukhtorov",
+"tm_jogador": "423565",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2023-05-21",
+"m": "FC Olympic",
+"v": "Neftchi Fergana",
+"gm": 0,
+"gv": 0,
+"tm_id": "4051982",
+"lances": []
+},
+{
+"rodada": 11,
+"data": "2023-05-22",
+"m": "FC Andijon",
+"v": "FC Qizilqum ",
+"gm": 2,
+"gv": 0,
+"tm_id": "4051983",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ilkhom Alizhonov",
+"tm_jogador": "581428",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Murodbek Rakhmatov",
+"tm_jogador": "756948",
+"minuto": 90,
+"acrescimo": 6,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Rubin Hebaj",
+"tm_jogador": "342820",
+"minuto": 90,
+"acrescimo": 8,
+"tipo": "Penalty goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2023-05-22",
+"m": "Bunyodkor Tashkent",
+"v": "Navbahor Namangan",
+"gm": 1,
+"gv": 5,
+"tm_id": "4051984",
+"lances": [
+{
+"lado": "away",
+"jogador": "Jamshid Boltaboev",
+"tm_jogador": "288887",
+"minuto": 14,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Igor Golban",
+"tm_jogador": "128936",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Abrorbek Ismoilov",
+"tm_jogador": "500289",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Oston Urunov",
+"tm_jogador": "492556",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+4
+]
+},
+{
+"lado": "away",
+"jogador": "Oston Urunov",
+"tm_jogador": "492556",
+"minuto": 37,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+5
+]
+},
+{
+"lado": "home",
+"jogador": "Jasur Khakimov",
+"tm_jogador": "189626",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+5
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2023-08-15",
+"m": "Nasaf Qarshi",
+"v": "Pakhtakor Tashkent",
+"gm": 0,
+"gv": 0,
+"tm_id": "4051980",
+"lances": []
+},
+{
+"rodada": 12,
+"data": "2023-05-26",
+"m": "FC Qizilqum ",
+"v": "Neftchi Fergana",
+"gm": 1,
+"gv": 1,
+"tm_id": "4051985",
+"lances": [
+{
+"lado": "away",
+"jogador": "Toma Tabatadze",
+"tm_jogador": "183687",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Islom Toshpulatov",
+"tm_jogador": "542235",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2023-05-26",
+"m": "FC OKMK Olmaliq",
+"v": "FC Buxoro",
+"gm": 3,
+"gv": 1,
+"tm_id": "4051986",
+"lances": [
+{
+"lado": "away",
+"jogador": "Khumoyunmirzo Iminov",
+"tm_jogador": "651333",
+"minuto": 11,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Martin Boakye",
+"tm_jogador": "421302",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Anzur Ismoilov",
+"tm_jogador": "86710",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Siavash Haghnazari",
+"tm_jogador": "306360",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2023-05-27",
+"m": "FC Andijon",
+"v": "Turon Yaypan",
+"gm": 2,
+"gv": 1,
+"tm_id": "4051987",
+"lances": [
+{
+"lado": "away",
+"jogador": "Khurshidbek Mukhtorov",
+"tm_jogador": "423565",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Bilolkhon Toshmirzaev",
+"tm_jogador": "772000",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Ilkhom Alizhonov",
+"tm_jogador": "581428",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Rubin Hebaj",
+"tm_jogador": "342820",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2023-05-27",
+"m": "Metallurg Bekabad",
+"v": "Bunyodkor Tashkent",
+"gm": 1,
+"gv": 1,
+"tm_id": "4051988",
+"lances": [
+{
+"lado": "home",
+"jogador": "Damir Temirov",
+"tm_jogador": "658912",
+"minuto": 17,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Jasur Khakimov",
+"tm_jogador": "189626",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2023-05-28",
+"m": "Sogdiana Jizzakh",
+"v": "Nasaf Qarshi",
+"gm": 1,
+"gv": 2,
+"tm_id": "4051989",
+"lances": [
+{
+"lado": "home",
+"jogador": "Marko Kolakovic",
+"tm_jogador": "183348",
+"minuto": 4,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Oybek Bozorov",
+"tm_jogador": "631352",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Akmal Mozgovoy",
+"tm_jogador": "562022",
+"minuto": 37,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2023-05-28",
+"m": "Navbahor Namangan",
+"v": "FC Olympic",
+"gm": 2,
+"gv": 1,
+"tm_id": "4051990",
+"lances": [
+{
+"lado": "home",
+"jogador": "Jamshid Iskanderov",
+"tm_jogador": "260857",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Oston Urunov",
+"tm_jogador": "492556",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Ruslanbek Jiyanov",
+"tm_jogador": "754040",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2023-05-29",
+"m": "Pakhtakor Tashkent",
+"v": "Surkhon Termiz",
+"gm": 1,
+"gv": 0,
+"tm_id": "4051991",
+"lances": [
+{
+"lado": "home",
+"jogador": "Dragan Ceran",
+"tm_jogador": "35976",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2023-06-23",
+"m": "FC Buxoro",
+"v": "FC Andijon",
+"gm": 0,
+"gv": 1,
+"tm_id": "4051993",
+"lances": [
+{
+"lado": "away",
+"jogador": "Rubin Hebaj",
+"tm_jogador": "342820",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2023-06-23",
+"m": "Surkhon Termiz",
+"v": "Sogdiana Jizzakh",
+"gm": 1,
+"gv": 0,
+"tm_id": "4051995",
+"lances": [
+{
+"lado": "home",
+"jogador": "Jakhongir Abdusalomov",
+"tm_jogador": "614028",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2023-06-24",
+"m": "Turon Yaypan",
+"v": "FC Qizilqum ",
+"gm": 0,
+"gv": 0,
+"tm_id": "4051992",
+"lances": []
+},
+{
+"rodada": 13,
+"data": "2023-06-24",
+"m": "Nasaf Qarshi",
+"v": "FC OKMK Olmaliq",
+"gm": 2,
+"gv": 0,
+"tm_id": "4051994",
+"lances": [
+{
+"lado": "home",
+"jogador": "Khusniddin Alikulov",
+"tm_jogador": "581429",
+"minuto": 3,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Mateus",
+"tm_jogador": "251509",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2023-06-25",
+"m": "Bunyodkor Tashkent",
+"v": "Pakhtakor Tashkent",
+"gm": 1,
+"gv": 2,
+"tm_id": "4051996",
+"lances": [
+{
+"lado": "home",
+"jogador": "Sukhrob Izzatov",
+"tm_jogador": "519898",
+"minuto": 11,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Khozhiakbar Alizhonov",
+"tm_jogador": "492558",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Pulatkhuzha Kholdorkhonov",
+"tm_jogador": "887436",
+"minuto": 90,
+"acrescimo": 7,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2023-06-25",
+"m": "Neftchi Fergana",
+"v": "Navbahor Namangan",
+"gm": 0,
+"gv": 0,
+"tm_id": "4051998",
+"lances": []
+},
+{
+"rodada": 13,
+"data": "2023-06-26",
+"m": "FC Olympic",
+"v": "Metallurg Bekabad",
+"gm": 1,
+"gv": 2,
+"tm_id": "4051997",
+"lances": [
+{
+"lado": "home",
+"jogador": "Jasurbek Jaloliddinov",
+"tm_jogador": "603416",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Khusniddin Gofurov",
+"tm_jogador": "283908",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Zabikhillo Urinboev",
+"tm_jogador": "189642",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Zabikhillo Urinboev",
+"tm_jogador": "189642",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2023-07-27",
+"m": "FC Buxoro",
+"v": "Turon Yaypan",
+"gm": 2,
+"gv": 3,
+"tm_id": "4101063",
+"lances": [
+{
+"lado": "home",
+"jogador": "Vsevolod Nihaev",
+"tm_jogador": "404896",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Fayzullo Jumankuziev",
+"tm_jogador": "820017",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Shokhmalik Komilov",
+"tm_jogador": "660020",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Makhmud Jurabaev",
+"tm_jogador": "1061535",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Shokhruz Norkhonov",
+"tm_jogador": "459554",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Asadbek Saidkhonov",
+"tm_jogador": "868996",
+"minuto": 90,
+"acrescimo": 6,
+"tipo": "Goal",
+"placar": [
+2,
+3
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2023-07-28",
+"m": "FC Andijon",
+"v": "Nasaf Qarshi",
+"gm": 0,
+"gv": 0,
+"tm_id": "4101064",
+"lances": [
+{
+"lado": "home",
+"jogador": "Sardorbek Azimov",
+"tm_jogador": "324748",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Jaba Jigauri",
+"tm_jogador": "188184",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 14,
+"data": "2023-07-28",
+"m": "FC Olympic",
+"v": "Pakhtakor Tashkent",
+"gm": 0,
+"gv": 2,
+"tm_id": "4101065",
+"lances": [
+{
+"lado": "away",
+"jogador": "Diyor Kholmatov",
+"tm_jogador": "704546",
+"minuto": 3,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Mukhammadkodir Khamraliev",
+"tm_jogador": "883732",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Dragan Ceran",
+"tm_jogador": "35976",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2023-07-29",
+"m": "FC OKMK Olmaliq",
+"v": "Surkhon Termiz",
+"gm": 2,
+"gv": 3,
+"tm_id": "4101066",
+"lances": [
+{
+"lado": "home",
+"jogador": "Abdulla Abdullaev",
+"tm_jogador": "570272",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Sylvanus Nimely",
+"tm_jogador": "291744",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Asadbek Karimov",
+"tm_jogador": "1116237",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Asadbek Karimov",
+"tm_jogador": "1116237",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Abdulla Abdullaev",
+"tm_jogador": "570272",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+3
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2023-07-29",
+"m": "Neftchi Fergana",
+"v": "Metallurg Bekabad",
+"gm": 1,
+"gv": 0,
+"tm_id": "4101067",
+"lances": [
+{
+"lado": "home",
+"jogador": "Abbos Gulomov",
+"tm_jogador": "650354",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2023-07-30",
+"m": "FC Qizilqum ",
+"v": "Navbahor Namangan",
+"gm": 1,
+"gv": 2,
+"tm_id": "4101068",
+"lances": [
+{
+"lado": "away",
+"jogador": "Jamshid Boltaboev",
+"tm_jogador": "288887",
+"minuto": 3,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Islom Kenjaboev",
+"tm_jogador": "485501",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Jasur Yakhshiboev",
+"tm_jogador": "493692",
+"minuto": 45,
+"acrescimo": 4,
+"tipo": "Missed penalty",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Jasur Yakhshiboev",
+"tm_jogador": "493692",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2023-07-30",
+"m": "Bunyodkor Tashkent",
+"v": "Sogdiana Jizzakh",
+"gm": 0,
+"gv": 2,
+"tm_id": "4101069",
+"lances": [
+{
+"lado": "away",
+"jogador": "Javokhir Kakhramonov",
+"tm_jogador": "494128",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Dzenan Zajmovic",
+"tm_jogador": "278769",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2023-08-04",
+"m": "FC Andijon",
+"v": "Surkhon Termiz",
+"gm": 0,
+"gv": 0,
+"tm_id": "4135639",
+"lances": [
+{
+"lado": "away",
+"jogador": "Bekhruz Shaydulov",
+"tm_jogador": "661576",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 15,
+"data": "2023-08-04",
+"m": "Metallurg Bekabad",
+"v": "Navbahor Namangan",
+"gm": 1,
+"gv": 1,
+"tm_id": "4135640",
+"lances": [
+{
+"lado": "away",
+"jogador": "Ibrokhim Yuldoshev",
+"tm_jogador": "632712",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Abrorbek Ismoilov",
+"tm_jogador": "500289",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Zabikhillo Urinboev",
+"tm_jogador": "189642",
+"minuto": 90,
+"acrescimo": 6,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2023-08-05",
+"m": "Turon Yaypan",
+"v": "Nasaf Qarshi",
+"gm": 1,
+"gv": 0,
+"tm_id": "4135641",
+"lances": [
+{
+"lado": "home",
+"jogador": "Khumoyun Murtazoev",
+"tm_jogador": "492573",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2023-08-05",
+"m": "Pakhtakor Tashkent",
+"v": "Neftchi Fergana",
+"gm": 0,
+"gv": 1,
+"tm_id": "4135642",
+"lances": [
+{
+"lado": "away",
+"jogador": "Diyorzhon Turopov",
+"tm_jogador": "274557",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2023-08-05",
+"m": "FC Buxoro",
+"v": "FC Qizilqum ",
+"gm": 1,
+"gv": 0,
+"tm_id": "4135643",
+"lances": [
+{
+"lado": "home",
+"jogador": "Dilshod Juraev",
+"tm_jogador": "217897",
+"minuto": 37,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2023-08-06",
+"m": "Bunyodkor Tashkent",
+"v": "FC OKMK Olmaliq",
+"gm": 1,
+"gv": 1,
+"tm_id": "4135644",
+"lances": [
+{
+"lado": "away",
+"jogador": "Siavash Haghnazari",
+"tm_jogador": "306360",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Sukhrob Izzatov",
+"tm_jogador": "519898",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2023-08-06",
+"m": "FC Olympic",
+"v": "Sogdiana Jizzakh",
+"gm": 3,
+"gv": 3,
+"tm_id": "4135645",
+"lances": [
+{
+"lado": "away",
+"jogador": "Javokhir Kakhramonov",
+"tm_jogador": "494128",
+"minuto": 7,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Temur Mamasidikov",
+"tm_jogador": "754039",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Jasurbek Jaloliddinov",
+"tm_jogador": "603416",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Dzenan Zajmovic",
+"tm_jogador": "278769",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Samandarzhon Mavlonkulov",
+"tm_jogador": "1040233",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Goal",
+"placar": [
+2,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Asadbek Joraboev",
+"tm_jogador": "1061534",
+"minuto": 90,
+"acrescimo": 7,
+"tipo": "Goal",
+"placar": [
+3,
+3
+]
+}
+]
+},
+{
+"rodada": 16,
+"data": "2023-08-10",
+"m": "Nasaf Qarshi",
+"v": "FC Buxoro",
+"gm": 1,
+"gv": 0,
+"tm_id": "4135648",
+"lances": [
+{
+"lado": "home",
+"jogador": "Alibek Davronov",
+"tm_jogador": "712357",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 16,
+"data": "2023-08-10",
+"m": "Navbahor Namangan",
+"v": "Pakhtakor Tashkent",
+"gm": 1,
+"gv": 2,
+"tm_id": "4135649",
+"lances": [
+{
+"lado": "away",
+"jogador": "Dragan Ceran",
+"tm_jogador": "35976",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Mukhammadkodir Khamraliev",
+"tm_jogador": "883732",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Toma Tabatadze",
+"tm_jogador": "183687",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 16,
+"data": "2023-08-11",
+"m": "FC OKMK Olmaliq",
+"v": "FC Olympic",
+"gm": 2,
+"gv": 1,
+"tm_id": "4135650",
+"lances": [
+{
+"lado": "away",
+"jogador": "Saidazamat Mirsaidov",
+"tm_jogador": "629995",
+"minuto": 7,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Khurshid Giyosov",
+"tm_jogador": "375957",
+"minuto": 15,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Rubén Sánchez",
+"tm_jogador": "287178",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 16,
+"data": "2023-08-11",
+"m": "Neftchi Fergana",
+"v": "Sogdiana Jizzakh",
+"gm": 0,
+"gv": 0,
+"tm_id": "4135651",
+"lances": [
+{
+"lado": "home",
+"jogador": "Izzatilla Abdullaev",
+"tm_jogador": "288877",
+"minuto": 90,
+"acrescimo": 8,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 16,
+"data": "2023-08-12",
+"m": "Surkhon Termiz",
+"v": "Turon Yaypan",
+"gm": 1,
+"gv": 0,
+"tm_id": "4135653",
+"lances": [
+{
+"lado": "home",
+"jogador": "Sylvanus Nimely",
+"tm_jogador": "291744",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Khurshidbek Mukhtorov",
+"tm_jogador": "423565",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Sunnatillokh Khamidzhonov",
+"tm_jogador": "630041",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 16,
+"data": "2023-08-12",
+"m": "Bunyodkor Tashkent",
+"v": "FC Andijon",
+"gm": 2,
+"gv": 1,
+"tm_id": "4135652",
+"lances": [
+{
+"lado": "away",
+"jogador": "Armin Bosnjak",
+"tm_jogador": "392724",
+"minuto": 2,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Jasur Khakimov",
+"tm_jogador": "189626",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Aleksey Nosko",
+"tm_jogador": "338582",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 16,
+"data": "2023-08-13",
+"m": "FC Qizilqum ",
+"v": "Metallurg Bekabad",
+"gm": 0,
+"gv": 2,
+"tm_id": "4135654",
+"lances": [
+{
+"lado": "away",
+"jogador": "Khusniddin Gofurov",
+"tm_jogador": "283908",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Bektemir Abdumannonov",
+"tm_jogador": "836822",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2023-08-19",
+"m": "Pakhtakor Tashkent",
+"v": "Metallurg Bekabad",
+"gm": 1,
+"gv": 0,
+"tm_id": "4135656",
+"lances": [
+{
+"lado": "home",
+"jogador": "Przemysław Banaszak",
+"tm_jogador": "447367",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2023-08-19",
+"m": "Nasaf Qarshi",
+"v": "FC Qizilqum ",
+"gm": 0,
+"gv": 0,
+"tm_id": "4135655",
+"lances": []
+},
+{
+"rodada": 17,
+"data": "2023-08-20",
+"m": "Turon Yaypan",
+"v": "Bunyodkor Tashkent",
+"gm": 1,
+"gv": 2,
+"tm_id": "4135658",
+"lances": [
+{
+"lado": "away",
+"jogador": "Farkhod Utkirov",
+"tm_jogador": "1067825",
+"minuto": 5,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Fayzullo Jumankuziev",
+"tm_jogador": "820017",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Rasul Yuldoshev",
+"tm_jogador": "571209",
+"minuto": 90,
+"acrescimo": 5,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2023-08-20",
+"m": "FC Buxoro",
+"v": "Surkhon Termiz",
+"gm": 1,
+"gv": 1,
+"tm_id": "4135657",
+"lances": [
+{
+"lado": "home",
+"jogador": "Asilbek Kayumov",
+"tm_jogador": "847481",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Jakhongir Abdusalomov",
+"tm_jogador": "614028",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2023-08-21",
+"m": "FC Andijon",
+"v": "FC Olympic",
+"gm": 2,
+"gv": 1,
+"tm_id": "4135659",
+"lances": [
+{
+"lado": "home",
+"jogador": "Rubin Hebaj",
+"tm_jogador": "342820",
+"minuto": 3,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Alisher Odilov",
+"tm_jogador": "630017",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Armin Bosnjak",
+"tm_jogador": "392724",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2023-08-26",
+"m": "FC OKMK Olmaliq",
+"v": "Neftchi Fergana",
+"gm": 1,
+"gv": 1,
+"tm_id": "4135660",
+"lances": [
+{
+"lado": "home",
+"jogador": "Khurshid Giyosov",
+"tm_jogador": "375957",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Mukhsin Ubaydullaev",
+"tm_jogador": "189641",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2023-08-26",
+"m": "Sogdiana Jizzakh",
+"v": "Navbahor Namangan",
+"gm": 2,
+"gv": 1,
+"tm_id": "4135661",
+"lances": [
+{
+"lado": "home",
+"jogador": "Samandarzhon Mavlonkulov",
+"tm_jogador": "1040233",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Oston Urunov",
+"tm_jogador": "492556",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Ljupco Doriev",
+"tm_jogador": "329200",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Ljupco Doriev",
+"tm_jogador": "329200",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 18,
+"data": "2023-08-25",
+"m": "FC Olympic",
+"v": "Turon Yaypan",
+"gm": 2,
+"gv": 0,
+"tm_id": "4158883",
+"lances": [
+{
+"lado": "home",
+"jogador": "Temur Mamasidikov",
+"tm_jogador": "754039",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Alisher Odilov",
+"tm_jogador": "630017",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2023-08-27",
+"m": "Bunyodkor Tashkent",
+"v": "FC Buxoro",
+"gm": 1,
+"gv": 2,
+"tm_id": "4158884",
+"lances": [
+{
+"lado": "away",
+"jogador": "Asilbek Kayumov",
+"tm_jogador": "847481",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Milan Marcic",
+"tm_jogador": "423178",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Shokhruz Norkhonov",
+"tm_jogador": "459554",
+"minuto": 90,
+"acrescimo": 6,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2023-08-29",
+"m": "Surkhon Termiz",
+"v": "Nasaf Qarshi",
+"gm": 1,
+"gv": 2,
+"tm_id": "4158885",
+"lances": [
+{
+"lado": "away",
+"jogador": "Jaba Jigauri",
+"tm_jogador": "188184",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Akmal Mozgovoy",
+"tm_jogador": "562022",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Sylvanus Nimely",
+"tm_jogador": "291744",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2023-08-29",
+"m": "FC Qizilqum ",
+"v": "Pakhtakor Tashkent",
+"gm": 2,
+"gv": 3,
+"tm_id": "4158886",
+"lances": [
+{
+"lado": "away",
+"jogador": "Diyor Kholmatov",
+"tm_jogador": "704546",
+"minuto": 14,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Odildzhon Khamrobekov",
+"tm_jogador": "288915",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Islom Kenjaboev",
+"tm_jogador": "485501",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Sardor Sobirkhuzhaev",
+"tm_jogador": "189636",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Shakhzod Azmiddinov",
+"tm_jogador": "661766",
+"minuto": 90,
+"acrescimo": 5,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Akaki Shulaia",
+"tm_jogador": "250906",
+"minuto": 90,
+"acrescimo": 6,
+"tipo": "Penalty goal",
+"placar": [
+2,
+3
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2023-08-30",
+"m": "Navbahor Namangan",
+"v": "FC OKMK Olmaliq",
+"gm": 0,
+"gv": 0,
+"tm_id": "4158887",
+"lances": []
+},
+{
+"rodada": 18,
+"data": "2023-08-30",
+"m": "Metallurg Bekabad",
+"v": "Sogdiana Jizzakh",
+"gm": 3,
+"gv": 1,
+"tm_id": "4158888",
+"lances": [
+{
+"lado": "home",
+"jogador": "Zabikhillo Urinboev",
+"tm_jogador": "189642",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Zabikhillo Urinboev",
+"tm_jogador": "189642",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Kerim Palic",
+"tm_jogador": "399917",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Tarik Isic",
+"tm_jogador": "389531",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2023-08-31",
+"m": "Neftchi Fergana",
+"v": "FC Andijon",
+"gm": 0,
+"gv": 0,
+"tm_id": "4158889",
+"lances": []
+},
+{
+"rodada": 19,
+"data": "2023-09-22",
+"m": "Surkhon Termiz",
+"v": "FC Qizilqum ",
+"gm": 1,
+"gv": 2,
+"tm_id": "4176853",
+"lances": [
+{
+"lado": "away",
+"jogador": "Akaki Shulaia",
+"tm_jogador": "250906",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Sylvanus Nimely",
+"tm_jogador": "291744",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Islom Kenjaboev",
+"tm_jogador": "485501",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2023-09-23",
+"m": "FC Andijon",
+"v": "Navbahor Namangan",
+"gm": 2,
+"gv": 1,
+"tm_id": "4176855",
+"lances": [
+{
+"lado": "away",
+"jogador": "Abrorbek Ismoilov",
+"tm_jogador": "500289",
+"minuto": 2,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Ilkhom Alizhonov",
+"tm_jogador": "581428",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Sukhrob Berdiev",
+"tm_jogador": "427893",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2023-09-23",
+"m": "FC OKMK Olmaliq",
+"v": "Metallurg Bekabad",
+"gm": 2,
+"gv": 4,
+"tm_id": "4176856",
+"lances": [
+{
+"lado": "away",
+"jogador": "Reza Yazdandoost",
+"tm_jogador": "390053",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Shakhzod Ubaydullaev",
+"tm_jogador": "657709",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Khurshid Giyosov",
+"tm_jogador": "375957",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Shakhzod Ubaydullaev",
+"tm_jogador": "657709",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Akramzhon Komilov",
+"tm_jogador": "288933",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Zabikhillo Urinboev",
+"tm_jogador": "189642",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+4
+]
+},
+{
+"lado": "away",
+"jogador": "Shakhzod Gafurbekov",
+"tm_jogador": "659921",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 19,
+"data": "2023-09-24",
+"m": "Sogdiana Jizzakh",
+"v": "Pakhtakor Tashkent",
+"gm": 1,
+"gv": 1,
+"tm_id": "4176857",
+"lances": [
+{
+"lado": "home",
+"jogador": "Samandarzhon Mavlonkulov",
+"tm_jogador": "1040233",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Pulatkhuzha Kholdorkhonov",
+"tm_jogador": "887436",
+"minuto": 90,
+"acrescimo": 6,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2023-09-24",
+"m": "Nasaf Qarshi",
+"v": "Bunyodkor Tashkent",
+"gm": 0,
+"gv": 1,
+"tm_id": "4176858",
+"lances": [
+{
+"lado": "away",
+"jogador": "Usmonali Ismonaliev",
+"tm_jogador": "658914",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2023-11-09",
+"m": "Turon Yaypan",
+"v": "Neftchi Fergana",
+"gm": 0,
+"gv": 3,
+"tm_id": "4176854",
+"lances": [
+{
+"lado": "away",
+"jogador": "Abbos Gulomov",
+"tm_jogador": "650354",
+"minuto": 29,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Sharof Mukhitdinov",
+"tm_jogador": "431913",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Abubakir Ashurov",
+"tm_jogador": "962146",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Sharof Mukhitdinov",
+"tm_jogador": "431913",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Izzatilla Abdullaev",
+"tm_jogador": "288877",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2023-11-10",
+"m": "FC Buxoro",
+"v": "FC Olympic",
+"gm": 0,
+"gv": 1,
+"tm_id": "4176859",
+"lances": [
+{
+"lado": "home",
+"jogador": "Dilshod Juraev",
+"tm_jogador": "217897",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Jasurbek Jaloliddinov",
+"tm_jogador": "603416",
+"minuto": 90,
+"acrescimo": 13,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2023-09-27",
+"m": "Metallurg Bekabad",
+"v": "FC Andijon",
+"gm": 2,
+"gv": 0,
+"tm_id": "4176861",
+"lances": [
+{
+"lado": "home",
+"jogador": "Shakhzod Ubaydullaev",
+"tm_jogador": "657709",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Daler Sharipov",
+"tm_jogador": "1075870",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2023-09-27",
+"m": "Neftchi Fergana",
+"v": "FC Buxoro",
+"gm": 3,
+"gv": 0,
+"tm_id": "4176860",
+"lances": [
+{
+"lado": "home",
+"jogador": "Giorgi Nikabadze",
+"tm_jogador": "222595",
+"minuto": 17,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Giorgi Nikabadze",
+"tm_jogador": "222595",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Diyorzhon Turopov",
+"tm_jogador": "274557",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2023-09-28",
+"m": "FC Olympic",
+"v": "Nasaf Qarshi",
+"gm": 1,
+"gv": 3,
+"tm_id": "4176864",
+"lances": [
+{
+"lado": "away",
+"jogador": "Azizbek Amanov",
+"tm_jogador": "517918",
+"minuto": 1,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Mateus",
+"tm_jogador": "251509",
+"minuto": 32,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Temur Mamasidikov",
+"tm_jogador": "754039",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Marko Stanojevic",
+"tm_jogador": "47533",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+3
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2023-09-28",
+"m": "Pakhtakor Tashkent",
+"v": "FC OKMK Olmaliq",
+"gm": 2,
+"gv": 2,
+"tm_id": "4176862",
+"lances": [
+{
+"lado": "away",
+"jogador": "Mirzhakhon Mirakhmadov",
+"tm_jogador": "503499",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Przemysław Banaszak",
+"tm_jogador": "447367",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Dilshod Akhmadaliev",
+"tm_jogador": "427878",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Azizbek Turgunboev",
+"tm_jogador": "493593",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2023-09-28",
+"m": "Navbahor Namangan",
+"v": "Turon Yaypan",
+"gm": 5,
+"gv": 0,
+"tm_id": "4176863",
+"lances": [
+{
+"lado": "home",
+"jogador": "Filip Ivanovic",
+"tm_jogador": "315092",
+"minuto": 2,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Jasur Yakhshiboev",
+"tm_jogador": "493692",
+"minuto": 45,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Oston Urunov",
+"tm_jogador": "492556",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Oston Urunov",
+"tm_jogador": "492556",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+4,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Asad Sobirzhonov",
+"tm_jogador": "658827",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+5,
+0
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2023-09-29",
+"m": "Bunyodkor Tashkent",
+"v": "Surkhon Termiz",
+"gm": 0,
+"gv": 1,
+"tm_id": "4176865",
+"lances": [
+{
+"lado": "away",
+"jogador": "Bobur Askarov",
+"tm_jogador": "651310",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2023-09-30",
+"m": "FC Qizilqum ",
+"v": "Sogdiana Jizzakh",
+"gm": 4,
+"gv": 2,
+"tm_id": "4176866",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ifeanyi Ifeanyi",
+"tm_jogador": "364298",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Tarik Isic",
+"tm_jogador": "389531",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Ifeanyi Ifeanyi",
+"tm_jogador": "364298",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Javokhir Kakhramonov",
+"tm_jogador": "494128",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Mukhammadali Giyosov",
+"tm_jogador": "758474",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Islom Kenjaboev",
+"tm_jogador": "485501",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+2
+]
+}
+]
+},
+{
+"rodada": 21,
+"data": "2023-10-05",
+"m": "Turon Yaypan",
+"v": "Metallurg Bekabad",
+"gm": 1,
+"gv": 1,
+"tm_id": "4177676",
+"lances": [
+{
+"lado": "home",
+"jogador": "Khumoyun Murtazoev",
+"tm_jogador": "492573",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Shakhzod Ubaydullaev",
+"tm_jogador": "657709",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 21,
+"data": "2023-10-06",
+"m": "Bunyodkor Tashkent",
+"v": "FC Qizilqum ",
+"gm": 2,
+"gv": 2,
+"tm_id": "4177677",
+"lances": [
+{
+"lado": "away",
+"jogador": "Islom Kenjaboev",
+"tm_jogador": "485501",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Avazbek Ulmasaliev",
+"tm_jogador": "538764",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Mukhammadali Giyosov",
+"tm_jogador": "758474",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Umid Sultonov",
+"tm_jogador": "837433",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 21,
+"data": "2023-10-07",
+"m": "FC OKMK Olmaliq",
+"v": "Sogdiana Jizzakh",
+"gm": 3,
+"gv": 2,
+"tm_id": "4177678",
+"lances": [
+{
+"lado": "away",
+"jogador": "Javokhir Kakhramonov",
+"tm_jogador": "494128",
+"minuto": 37,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Marko Kolakovic",
+"tm_jogador": "183348",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Martin Boakye",
+"tm_jogador": "421302",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Sardor Rakhmanov",
+"tm_jogador": "189635",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Javokhir Kakhramonov",
+"tm_jogador": "494128",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Stanislav Andreev",
+"tm_jogador": "107308",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Own goal",
+"placar": [
+3,
+2
+]
+}
+]
+},
+{
+"rodada": 21,
+"data": "2023-10-07",
+"m": "Nasaf Qarshi",
+"v": "Neftchi Fergana",
+"gm": 2,
+"gv": 0,
+"tm_id": "4177679",
+"lances": [
+{
+"lado": "home",
+"jogador": "Jaba Jigauri",
+"tm_jogador": "188184",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Andrés Chávez",
+"tm_jogador": "193768",
+"minuto": 90,
+"acrescimo": 5,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Andrés Chávez",
+"tm_jogador": "193768",
+"minuto": 90,
+"acrescimo": 5,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 21,
+"data": "2023-10-08",
+"m": "FC Andijon",
+"v": "Pakhtakor Tashkent",
+"gm": 1,
+"gv": 0,
+"tm_id": "4177680",
+"lances": [
+{
+"lado": "home",
+"jogador": "Rubin Hebaj",
+"tm_jogador": "342820",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 21,
+"data": "2023-10-08",
+"m": "FC Buxoro",
+"v": "Navbahor Namangan",
+"gm": 0,
+"gv": 3,
+"tm_id": "4177681",
+"lances": [
+{
+"lado": "away",
+"jogador": "Jamshid Iskanderov",
+"tm_jogador": "260857",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Asad Sobirzhonov",
+"tm_jogador": "658827",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Temurkhuzha Abdukholikov",
+"tm_jogador": "180182",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+}
+]
+},
+{
+"rodada": 21,
+"data": "2023-11-19",
+"m": "Surkhon Termiz",
+"v": "FC Olympic",
+"gm": 1,
+"gv": 0,
+"tm_id": "4177682",
+"lances": [
+{
+"lado": "home",
+"jogador": "Tamirlan Dzhamalutdinov",
+"tm_jogador": "375758",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2023-10-12",
+"m": "FC Qizilqum ",
+"v": "FC OKMK Olmaliq",
+"gm": 1,
+"gv": 2,
+"tm_id": "4177683",
+"lances": [
+{
+"lado": "home",
+"jogador": "Islom Kenjaboev",
+"tm_jogador": "485501",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Rubén Sánchez",
+"tm_jogador": "287178",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Mukhammadanas Khasanov",
+"tm_jogador": "493715",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Islom Kenjaboev",
+"tm_jogador": "485501",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+}
+]
+},
+{
+"rodada": 22,
+"data": "2023-10-20",
+"m": "Metallurg Bekabad",
+"v": "FC Buxoro",
+"gm": 0,
+"gv": 0,
+"tm_id": "4177684",
+"lances": [
+{
+"lado": "home",
+"jogador": "Iskandar Shaykulov",
+"tm_jogador": "379056",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Makhmud Jurabaev",
+"tm_jogador": "1061535",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Zabikhillo Urinboev",
+"tm_jogador": "189642",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+}
+]
+},
+{
+"rodada": 22,
+"data": "2023-10-20",
+"m": "Pakhtakor Tashkent",
+"v": "Turon Yaypan",
+"gm": 3,
+"gv": 0,
+"tm_id": "4177685",
+"lances": [
+{
+"lado": "home",
+"jogador": "Dilshod Saitov",
+"tm_jogador": "596250",
+"minuto": 15,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Khozhimat Erkinov",
+"tm_jogador": "630015",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Sardor Sobirkhuzhaev",
+"tm_jogador": "189636",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2023-10-21",
+"m": "Sogdiana Jizzakh",
+"v": "FC Andijon",
+"gm": 1,
+"gv": 2,
+"tm_id": "4177686",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ljupco Doriev",
+"tm_jogador": "329200",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Rubin Hebaj",
+"tm_jogador": "342820",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Marko Kolakovic",
+"tm_jogador": "183348",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Farkhod Sokhibzhonov",
+"tm_jogador": "661066",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Farkhod Sokhibzhonov",
+"tm_jogador": "661066",
+"minuto": 90,
+"acrescimo": 5,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Elyor Orifov",
+"tm_jogador": "494099",
+"minuto": 90,
+"acrescimo": 10,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 22,
+"data": "2023-10-21",
+"m": "FC Olympic",
+"v": "Bunyodkor Tashkent",
+"gm": 1,
+"gv": 1,
+"tm_id": "4177687",
+"lances": [
+{
+"lado": "away",
+"jogador": "Sukhrob Izzatov",
+"tm_jogador": "519898",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Jasurbek Jaloliddinov",
+"tm_jogador": "603416",
+"minuto": 29,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Davronzhon Ergashev",
+"tm_jogador": "208762",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2023-10-22",
+"m": "Neftchi Fergana",
+"v": "Surkhon Termiz",
+"gm": 1,
+"gv": 1,
+"tm_id": "4177688",
+"lances": [
+{
+"lado": "home",
+"jogador": "Umar Adkhamzoda",
+"tm_jogador": "661084",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Sunnatillokh Khamidzhonov",
+"tm_jogador": "630041",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2023-10-30",
+"m": "Navbahor Namangan",
+"v": "Nasaf Qarshi",
+"gm": 0,
+"gv": 1,
+"tm_id": "4177689",
+"lances": [
+{
+"lado": "away",
+"jogador": "Mateus",
+"tm_jogador": "251509",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 23,
+"data": "2023-10-26",
+"m": "FC Olympic",
+"v": "FC Qizilqum ",
+"gm": 0,
+"gv": 0,
+"tm_id": "4177690",
+"lances": [
+{
+"lado": "home",
+"jogador": "Abdurauf Buriev",
+"tm_jogador": "743864",
+"minuto": 14,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Akaki Shulaia",
+"tm_jogador": "250906",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 23,
+"data": "2023-10-26",
+"m": "Turon Yaypan",
+"v": "Sogdiana Jizzakh",
+"gm": 1,
+"gv": 0,
+"tm_id": "4177691",
+"lances": [
+{
+"lado": "home",
+"jogador": "Khurshidbek Mukhtorov",
+"tm_jogador": "423565",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 23,
+"data": "2023-10-27",
+"m": "Surkhon Termiz",
+"v": "Navbahor Namangan",
+"gm": 1,
+"gv": 2,
+"tm_id": "4177692",
+"lances": [
+{
+"lado": "away",
+"jogador": "Doniyor Abdumannopov",
+"tm_jogador": "661061",
+"minuto": 2,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Sunnatillokh Khamidzhonov",
+"tm_jogador": "630041",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Oston Urunov",
+"tm_jogador": "492556",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Sylvanus Nimely",
+"tm_jogador": "291744",
+"minuto": 90,
+"acrescimo": 5,
+"tipo": "Missed penalty",
+"placar": null
+}
+]
+},
+{
+"rodada": 23,
+"data": "2023-10-27",
+"m": "Nasaf Qarshi",
+"v": "Metallurg Bekabad",
+"gm": 2,
+"gv": 0,
+"tm_id": "4177693",
+"lances": [
+{
+"lado": "home",
+"jogador": "Oybek Bozorov",
+"tm_jogador": "631352",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Sukhrob Nurullaev",
+"tm_jogador": "355876",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Andrés Chávez",
+"tm_jogador": "193768",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Missed penalty",
+"placar": null
+}
+]
+},
+{
+"rodada": 23,
+"data": "2023-10-28",
+"m": "FC Andijon",
+"v": "FC OKMK Olmaliq",
+"gm": 0,
+"gv": 1,
+"tm_id": "4177694",
+"lances": [
+{
+"lado": "away",
+"jogador": "Khurshid Giyosov",
+"tm_jogador": "375957",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 23,
+"data": "2023-10-28",
+"m": "Bunyodkor Tashkent",
+"v": "Neftchi Fergana",
+"gm": 2,
+"gv": 1,
+"tm_id": "4177695",
+"lances": [
+{
+"lado": "away",
+"jogador": "Diyorzhon Turopov",
+"tm_jogador": "274557",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Jasur Khakimov",
+"tm_jogador": "189626",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Zoir Dzhuraboev",
+"tm_jogador": "513883",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Shokhrukh Abdurakhmonov",
+"tm_jogador": "661557",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Umid Sultonov",
+"tm_jogador": "837433",
+"minuto": 90,
+"acrescimo": 6,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 23,
+"data": "2023-10-29",
+"m": "FC Buxoro",
+"v": "Pakhtakor Tashkent",
+"gm": 0,
+"gv": 1,
+"tm_id": "4177696",
+"lances": [
+{
+"lado": "away",
+"jogador": "Dragan Ceran",
+"tm_jogador": "35976",
+"minuto": 90,
+"acrescimo": 6,
+"tipo": "Missed penalty",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Dragan Ceran",
+"tm_jogador": "35976",
+"minuto": 90,
+"acrescimo": 6,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 24,
+"data": "2023-11-01",
+"m": "FC OKMK Olmaliq",
+"v": "Turon Yaypan",
+"gm": 2,
+"gv": 1,
+"tm_id": "4177697",
+"lances": [
+{
+"lado": "away",
+"jogador": "Rustamkhon Azimov",
+"tm_jogador": "756922",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Khurshid Giyosov",
+"tm_jogador": "375957",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Murod Ermatov",
+"tm_jogador": "993105",
+"minuto": 45,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 24,
+"data": "2023-11-02",
+"m": "FC Qizilqum ",
+"v": "FC Andijon",
+"gm": 3,
+"gv": 0,
+"tm_id": "4177698",
+"lances": [
+{
+"lado": "home",
+"jogador": "Akaki Shulaia",
+"tm_jogador": "250906",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Mukhammadali Giyosov",
+"tm_jogador": "758474",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Mukhammadali Giyosov",
+"tm_jogador": "758474",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 24,
+"data": "2023-11-03",
+"m": "Pakhtakor Tashkent",
+"v": "Nasaf Qarshi",
+"gm": 1,
+"gv": 1,
+"tm_id": "4177700",
+"lances": [
+{
+"lado": "away",
+"jogador": "Sherzod Nasrullaev",
+"tm_jogador": "608537",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Khozhimat Erkinov",
+"tm_jogador": "630015",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 24,
+"data": "2023-11-03",
+"m": "Neftchi Fergana",
+"v": "FC Olympic",
+"gm": 0,
+"gv": 1,
+"tm_id": "4177701",
+"lances": [
+{
+"lado": "home",
+"jogador": "Lutfulla Turaev",
+"tm_jogador": "161739",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Alisher Odilov",
+"tm_jogador": "630017",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 24,
+"data": "2023-11-04",
+"m": "Metallurg Bekabad",
+"v": "Surkhon Termiz",
+"gm": 0,
+"gv": 1,
+"tm_id": "4177703",
+"lances": [
+{
+"lado": "away",
+"jogador": "Tamirlan Dzhamalutdinov",
+"tm_jogador": "375758",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 24,
+"data": "2023-11-04",
+"m": "Sogdiana Jizzakh",
+"v": "FC Buxoro",
+"gm": 1,
+"gv": 0,
+"tm_id": "4177702",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ljupco Doriev",
+"tm_jogador": "329200",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 24,
+"data": "2023-11-11",
+"m": "Navbahor Namangan",
+"v": "Bunyodkor Tashkent",
+"gm": 3,
+"gv": 0,
+"tm_id": "4177699",
+"lances": [
+{
+"lado": "home",
+"jogador": "Toma Tabatadze",
+"tm_jogador": "183687",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Jovan Djokic",
+"tm_jogador": "196448",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Jovan Djokic",
+"tm_jogador": "196448",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 25,
+"data": "2023-11-22",
+"m": "Turon Yaypan",
+"v": "FC Andijon",
+"gm": 1,
+"gv": 3,
+"tm_id": "4177705",
+"lances": [
+{
+"lado": "away",
+"jogador": "Sardorbek Azimov",
+"tm_jogador": "324748",
+"minuto": 17,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Khurshidbek Mukhtorov",
+"tm_jogador": "423565",
+"minuto": 32,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Asilbek Aysarov",
+"tm_jogador": "1129832",
+"minuto": 37,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Ildar Mamatkazin",
+"tm_jogador": "260865",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Sardor Abdunabiev",
+"tm_jogador": "659959",
+"minuto": 90,
+"acrescimo": 5,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+}
+]
+},
+{
+"rodada": 25,
+"data": "2023-11-22",
+"m": "FC Buxoro",
+"v": "FC OKMK Olmaliq",
+"gm": 0,
+"gv": 1,
+"tm_id": "4177704",
+"lances": [
+{
+"lado": "away",
+"jogador": "Sanzhar Tursunov",
+"tm_jogador": "106632",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 25,
+"data": "2023-11-23",
+"m": "Bunyodkor Tashkent",
+"v": "Metallurg Bekabad",
+"gm": 1,
+"gv": 0,
+"tm_id": "4177707",
+"lances": [
+{
+"lado": "home",
+"jogador": "Jasur Khakimov",
+"tm_jogador": "189626",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 25,
+"data": "2023-11-23",
+"m": "Neftchi Fergana",
+"v": "FC Qizilqum ",
+"gm": 1,
+"gv": 0,
+"tm_id": "4177706",
+"lances": [
+{
+"lado": "home",
+"jogador": "Giorgi Nikabadze",
+"tm_jogador": "222595",
+"minuto": 17,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 25,
+"data": "2023-11-23",
+"m": "Nasaf Qarshi",
+"v": "Sogdiana Jizzakh",
+"gm": 0,
+"gv": 0,
+"tm_id": "4177708",
+"lances": []
+},
+{
+"rodada": 25,
+"data": "2023-11-24",
+"m": "FC Olympic",
+"v": "Navbahor Namangan",
+"gm": 2,
+"gv": 1,
+"tm_id": "4177709",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ibrokhim Ibrokhimov",
+"tm_jogador": "630010",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Sherzod Esanov",
+"tm_jogador": "989068",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Toma Tabatadze",
+"tm_jogador": "183687",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Luka Cermelj",
+"tm_jogador": "342859",
+"minuto": 90,
+"acrescimo": 9,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 25,
+"data": "2023-11-24",
+"m": "Surkhon Termiz",
+"v": "Pakhtakor Tashkent",
+"gm": 1,
+"gv": 2,
+"tm_id": "4177710",
+"lances": [
+{
+"lado": "away",
+"jogador": "Dilshod Saitov",
+"tm_jogador": "596250",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Azizbek Turgunboev",
+"tm_jogador": "493593",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Sylvanus Nimely",
+"tm_jogador": "291744",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 26,
+"data": "2023-12-01",
+"m": "Sogdiana Jizzakh",
+"v": "Surkhon Termiz",
+"gm": 0,
+"gv": 2,
+"tm_id": "4177723",
+"lances": [
+{
+"lado": "away",
+"jogador": "Sunnatillokh Khamidzhonov",
+"tm_jogador": "630041",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Sylvanus Nimely",
+"tm_jogador": "291744",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 26,
+"data": "2023-12-01",
+"m": "FC Andijon",
+"v": "FC Buxoro",
+"gm": 1,
+"gv": 0,
+"tm_id": "4177724",
+"lances": [
+{
+"lado": "home",
+"jogador": "Sardor Abdunabiev",
+"tm_jogador": "659959",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 26,
+"data": "2023-12-01",
+"m": "FC Qizilqum ",
+"v": "Turon Yaypan",
+"gm": 1,
+"gv": 0,
+"tm_id": "4177726",
+"lances": [
+{
+"lado": "home",
+"jogador": "Asadbek Asadov",
+"tm_jogador": "1105220",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Abubakir Ashurov",
+"tm_jogador": "962146",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+}
+]
+},
+{
+"rodada": 26,
+"data": "2023-12-01",
+"m": "Metallurg Bekabad",
+"v": "FC Olympic",
+"gm": 2,
+"gv": 1,
+"tm_id": "4177729",
+"lances": [
+{
+"lado": "home",
+"jogador": "Khusniddin Gofurov",
+"tm_jogador": "283908",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Khusniddin Gofurov",
+"tm_jogador": "283908",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Jasurbek Jaloliddinov",
+"tm_jogador": "603416",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 26,
+"data": "2023-12-01",
+"m": "FC OKMK Olmaliq",
+"v": "Nasaf Qarshi",
+"gm": 1,
+"gv": 1,
+"tm_id": "4177725",
+"lances": [
+{
+"lado": "away",
+"jogador": "Akmal Mozgovoy",
+"tm_jogador": "562022",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Mukhammadanas Khasanov",
+"tm_jogador": "493715",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Islom Tukhtakhuzhaev",
+"tm_jogador": "102683",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Sanzhar Tursunov",
+"tm_jogador": "106632",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 26,
+"data": "2023-12-01",
+"m": "Pakhtakor Tashkent",
+"v": "Bunyodkor Tashkent",
+"gm": 2,
+"gv": 3,
+"tm_id": "4177727",
+"lances": [
+{
+"lado": "home",
+"jogador": "Pulatkhuzha Kholdorkhonov",
+"tm_jogador": "887436",
+"minuto": 14,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Shokhrukh Abdurakhmonov",
+"tm_jogador": "661557",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Welington Taira",
+"tm_jogador": "904416",
+"minuto": 37,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Dragan Ceran",
+"tm_jogador": "35976",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Makhmud Makhamadzhonov",
+"tm_jogador": "989071",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+3
+]
+}
+]
+},
+{
+"rodada": 26,
+"data": "2023-12-01",
+"m": "Navbahor Namangan",
+"v": "Neftchi Fergana",
+"gm": 1,
+"gv": 1,
+"tm_id": "4177728",
+"lances": [
+{
+"lado": "away",
+"jogador": "Mirzokhid Gofurov",
+"tm_jogador": "358097",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Milos Milovic",
+"tm_jogador": "267093",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Ignatiy Nesterov",
+"tm_jogador": "63615",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+}
+]
+}
+]

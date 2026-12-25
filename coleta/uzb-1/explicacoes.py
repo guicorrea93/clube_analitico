@@ -19,7 +19,8 @@
   (situação, observação); situação None = a da regra (só a nota).
 - PUNICAO: motivo dos pontos tirados: chave (temporada, clube) -> motivo.
 - NOTA_EDICAO, NOTA_CLUBE, OBS_LINHA: notas da edição, de todas as linhas de um clube e de uma linha.
-- ARTILHEIRO: artilheiros pela lista da RSSSF conferida com a Wikipédia ru (D-75), no lugar da soma dos gols com autor.
+- ARTILHEIRO: artilheiros pela lista da RSSSF conferida com a Wikipédia ru (D-75), no lugar da soma dos gols com autor;
+  SEM_ARTILHEIRO: temporadas em que a soma não fecha com nenhuma lista (fica sem).
 - NOME_GOL: grafias do mesmo jogador juntadas nos gols: chave (temporada, clube, nome na RSSSF) -> nome.
 
 Os casos marcados com UZB1-0xx vêm da 1ª revisão de 16/12/2026 (docs/revisao/uzb-1.md), corrigidos em 24/12/2026.
@@ -120,6 +121,14 @@ JOGO_CORRIGE = {
         "gm": 2, "gv": 0,
         "motivo": "o ogol e as matrizes da Wikipédia en e ru dão 1-0; o transfermarkt (17/11/2012) e a lista de jogos da "
                   "Wikipédia ru dão 2-0, e com 2-0 a tabela da RSSSF (Buxoro 25-31, Andijon 29-53) fecha com os jogos"},
+    # pendências de fonte de 25/12/2026 (o Lokomotiv x Bunyodkor de 2017 com três datas, UZB1-006): o jogo do ogol de
+    # 04/12 é a final da copa
+    ("2017", "2017-12-04", "Lokomotiv Tashkent", "Bunyodkor"): {
+        "gm": 3, "gv": 2, "data": "2017-11-25",
+        "motivo": "o ogol põe na rodada 30 o Lokomotiv 1-0 Bunyodkor de 04/12/2017, que é a final da copa (Wikipédia en, "
+                  "\"2017 FC Bunyodkor season\": final em 04/12, 1-0); o jogo da liga é o Lokomotiv 3-2 Bunyodkor de "
+                  "25/11/2017 (RSSSF, rodada 30 [Nov 25], e a mesma página da Wikipédia en: 25/11, 14:00, Lokomotiv "
+                  "Stadium, 2.063 pagantes); o transfermarkt dá 26/11"},
 }
 RSSSF_JOGO = {
     # UZB1-022
@@ -266,10 +275,26 @@ ARTILHEIRO = {
                                                         "Wikipédia ru 1995 (26 gols; D-75)")],
     "2000": [("Ja'far Irismetov", "Dustlik", 45, "RSSSF oez00 (\"Irismetov (Dustlik) 45\") e Wikipédia ru 2000 (Джафар "
                                                  "Ирисметов, 45 gols; D-75)")],
+    # 2003 (pendências de fonte de 25/12/2026): a página da temporada (oez03) dá 25 e 21; a lista de artilheiros da
+    # própria RSSSF (oeztops, Sardorbek Yusupov, 2008) e a Wikipédia ru dão os dois com 26, e a Wikipédia en (lista de
+    # campeões e artigo do jogador) dá o Idiatullin com 26: ficam os dois com 26 (3 fontes contra a página da temporada)
+    "2003": [("Marsel Idiatullin", "Qizilqum", 26, "RSSSF oeztops (\"2003 Marsel Idiatullin Qizilqum 26 / Shuhrat "
+                                                   "Mirxoldirshayev Navbahor 26\"), Wikipédia ru 2003 e Wikipédia en (26 "
+                                                   "gols; D-75); a página oez03 dá 25"),
+             ("Shuhrat Mirxoldirshoyev", "Navbahor Namangan", 26, "RSSSF oeztops e Wikipédia ru 2003 (26 gols; D-75); a "
+                                                                  "página oez03 dá 21")],
     "2004": [("Shuhrat Mirxoldirshoyev", "Navbahor Namangan", 31, "RSSSF oez04 e Wikipédia ru 2004 (31 gols; D-75); a soma "
                                                                   "dos gols com autor dá 29")],
     "2005": [("Anvar Soliyev", "Pakhtakor", 29, "RSSSF oez05 e Wikipédia ru 2005 (29 gols; D-75)")],
     "2024": [("Dragan Ćeran", "Pakhtakor", 13, "RSSSF oez2024 e Wikipédia ru 2024 (13 gols; D-75)")],
+}
+# pendências de fonte de 25/12/2026: temporadas em que a soma dos gols com autor (transfermarkt e site da liga) não fecha
+# com nenhuma lista de artilheiros: fica sem artilheiro
+SEM_ARTILHEIRO = {
+    "2011": "a soma dos gols com autor (445 de 452) dá Milos Trifunovic com 16; a lista de campeões da Wikipédia en dá 17 "
+            "e a ru não tem a lista",
+    "2012": "a soma dos gols com autor (455 de 460) dá Anvar Berdiev com 18; a lista de campeões da Wikipédia en dá 19 e "
+            "a ru não tem a lista",
 }
 # UZB1-013: a RSSSF escreve "Soliyev" em 13 gols do Pakhtakor de 2005 e "Anvar Soliyev" em 16; 13 + 16 = 29, o total do
 # artilheiro na RSSSF e na Wikipédia ru
