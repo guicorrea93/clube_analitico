@@ -108,11 +108,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-0023,2013,Primeira fase,Insular,6,2013-07-06,,Leones Vegetarianos,Santa Rosa (Guiné Equatorial),7,0,,,,,,,RSSSF,rsssf:eqguinea2013:135,,
 2013-0024,2013,Primeira fase,Insular,7,2013-07-13,,Leones Vegetarianos,Atlético Semu,1,0,,,,,,,RSSSF,rsssf:eqguinea2013:139,,
 2013-0025,2013,Primeira fase,Insular,8,2013-07-21,,Leones Vegetarianos,San Pablo de Nsork,2,1,,,,,,,RSSSF,rsssf:eqguinea2013:143,,
-2013-0026,2013,Primeira fase,Insular,9,2013-07-27,,Atlético Malabo,Real Equis Balompié (Malabo),0,2,,,,,,,RSSSF,rsssf:eqguinea2013:147,,
-2013-0027,2013,Primeira fase,Insular,9,2013-07-27,,Sony de Elá Nguema,Leones Vegetarianos,1,0,,,,,,,RSSSF,rsssf:eqguinea2013:148,,
-2013-0028,2013,Primeira fase,Insular,9,2013-07-27,,San Pablo de Nsork,Inter Junior (Guiné Equatorial),1,1,,,,,,,RSSSF,rsssf:eqguinea2013:149,,
-2013-0029,2013,Primeira fase,Insular,9,2013-07-27,,The Panther (Luba),Atlético Semu,0,2,,,,,,,RSSSF,rsssf:eqguinea2013:150,,
-2013-0030,2013,Primeira fase,Insular,9,2013-07-27,,Santa Rosa (Guiné Equatorial),Deportivo Unidad (Malabo),2,1,,,,,,,RSSSF,rsssf:eqguinea2013:151,,
+2013-0026,2013,Primeira fase,Insular,9,,,Atlético Malabo,Real Equis Balompié (Malabo),0,2,,,,,,,RSSSF,rsssf:eqguinea2013:147,,data entre 27/07/2013 e 28/07/2013 (a página dá só o intervalo)
+2013-0027,2013,Primeira fase,Insular,9,,,Sony de Elá Nguema,Leones Vegetarianos,1,0,,,,,,,RSSSF,rsssf:eqguinea2013:148,,data entre 27/07/2013 e 28/07/2013 (a página dá só o intervalo)
+2013-0028,2013,Primeira fase,Insular,9,,,San Pablo de Nsork,Inter Junior (Guiné Equatorial),1,1,,,,,,,RSSSF,rsssf:eqguinea2013:149,,data entre 27/07/2013 e 28/07/2013 (a página dá só o intervalo)
+2013-0029,2013,Primeira fase,Insular,9,,,The Panther (Luba),Atlético Semu,0,2,,,,,,,RSSSF,rsssf:eqguinea2013:150,,data entre 27/07/2013 e 28/07/2013 (a página dá só o intervalo)
+2013-0030,2013,Primeira fase,Insular,9,,,Santa Rosa (Guiné Equatorial),Deportivo Unidad (Malabo),2,1,,,,,,,RSSSF,rsssf:eqguinea2013:151,,data entre 27/07/2013 e 28/07/2013 (a página dá só o intervalo)
 2013-0031,2013,Fase final,,1,2013-11-13,,Leones Vegetarianos,Atlético Campo Amor,4,0,,,,,,,RSSSF,rsssf:eqguinea2013:204,,
 2013-0032,2013,Fase final,,1,2013-11-13,,Atlético Semu,Akonanguí FC,0,0,,,,,,,RSSSF,rsssf:eqguinea2013:205,,
 2013-0033,2013,Fase final,,1,2013-11-14,,Sony de Elá Nguema,AD Mesi Nkulu,2,0,,,,,,,RSSSF,rsssf:eqguinea2013:207,,
@@ -133,16 +133,16 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2014-0004,2014,Primeira fase,Continental,1,2014-03-30,,Atlético Campo Amor,AD Mongomo,2,0,,,,,,,RSSSF,rsssf:eqguinea2014:51,,
 2014-0005,2014,Primeira fase,Continental,1,2014-03-30,,Robella Inter,15 de Agosto (Akonibe),0,4,,,,,,,RSSSF,rsssf:eqguinea2014:52,,
 2014-0006,2014,Primeira fase,Continental,1,2014-03-30,,Águilas Verdes de Guadalupe,Racing de Micomeseng,0,1,,,,,,,RSSSF,rsssf:eqguinea2014:53,,
-2014-0007,2014,Primeira fase,Continental,4,2014-04-09,,Racing de Micomeseng,Deportivo Mongomo,,,,,emp,,,,RSSSF,rsssf:eqguinea2014:60,,empate sem placar conhecido (a página diz só que foi empate)
-2014-0008,2014,Primeira fase,Continental,7,2014-04-19,,AD Mesi Nkulu,Robella Inter,1,1,,,,,,,RSSSF,rsssf:eqguinea2014:69,,
-2014-0009,2014,Primeira fase,Continental,7,2014-04-19,,AD Mongomo,Racing de Micomeseng,1,1,,,,,,,RSSSF,rsssf:eqguinea2014:70,,
-2014-0010,2014,Primeira fase,Continental,7,2014-04-19,,Real Sanidad (Evinayong),Águilas Verdes de Guadalupe,1,0,,,,,,,RSSSF,rsssf:eqguinea2014:71,,
-2014-0011,2014,Primeira fase,Continental,7,2014-04-19,,Dragón FC de Bata,15 de Agosto (Akonibe),2,1,,,,,,,RSSSF,rsssf:eqguinea2014:72,,
-2014-0012,2014,Primeira fase,Continental,7,2014-04-19,,Akonanguí FC,Deportivo Mongomo,0,0,,,,,,,RSSSF,rsssf:eqguinea2014:73,,
-2014-0013,2014,Primeira fase,Continental,11,2014-05-03,,Akonanguí FC,Robella Inter,6,0,,,,,,,RSSSF,rsssf:eqguinea2014:95,,
-2014-0014,2014,Primeira fase,Continental,11,2014-05-03,,Deportivo Mongomo,Águilas Verdes de Guadalupe,6,0,,,,,,,RSSSF,rsssf:eqguinea2014:96,,
-2014-0015,2014,Primeira fase,Continental,11,2014-05-03,,15 de Agosto (Akonibe),Nsok-Nsomo FC,1,0,,,,,,,RSSSF,rsssf:eqguinea2014:97,,
-2014-0016,2014,Primeira fase,Continental,11,2014-05-03,,AD Mesi Nkulu,AD Mongomo,1,2,,,,,,,RSSSF,rsssf:eqguinea2014:98,,
+2014-0007,2014,Primeira fase,Continental,4,,,Racing de Micomeseng,Deportivo Mongomo,,,,,emp,,,,RSSSF,rsssf:eqguinea2014:60,,empate sem placar conhecido (a página diz só que foi empate); data entre 09/04/2014 e 10/04/2014 (a página dá só o intervalo)
+2014-0008,2014,Primeira fase,Continental,7,,,AD Mesi Nkulu,Robella Inter,1,1,,,,,,,RSSSF,rsssf:eqguinea2014:69,,data entre 19/04/2014 e 20/04/2014 (a página dá só o intervalo)
+2014-0009,2014,Primeira fase,Continental,7,,,AD Mongomo,Racing de Micomeseng,1,1,,,,,,,RSSSF,rsssf:eqguinea2014:70,,data entre 19/04/2014 e 20/04/2014 (a página dá só o intervalo)
+2014-0010,2014,Primeira fase,Continental,7,,,Real Sanidad (Evinayong),Águilas Verdes de Guadalupe,1,0,,,,,,,RSSSF,rsssf:eqguinea2014:71,,data entre 19/04/2014 e 20/04/2014 (a página dá só o intervalo)
+2014-0011,2014,Primeira fase,Continental,7,,,Dragón FC de Bata,15 de Agosto (Akonibe),2,1,,,,,,,RSSSF,rsssf:eqguinea2014:72,,data entre 19/04/2014 e 20/04/2014 (a página dá só o intervalo)
+2014-0012,2014,Primeira fase,Continental,7,,,Akonanguí FC,Deportivo Mongomo,0,0,,,,,,,RSSSF,rsssf:eqguinea2014:73,,data entre 19/04/2014 e 20/04/2014 (a página dá só o intervalo)
+2014-0013,2014,Primeira fase,Continental,11,,,Akonanguí FC,Robella Inter,6,0,,,,,,,RSSSF,rsssf:eqguinea2014:95,,data entre 03/05/2014 e 04/05/2014 (a página dá só o intervalo)
+2014-0014,2014,Primeira fase,Continental,11,,,Deportivo Mongomo,Águilas Verdes de Guadalupe,6,0,,,,,,,RSSSF,rsssf:eqguinea2014:96,,data entre 03/05/2014 e 04/05/2014 (a página dá só o intervalo)
+2014-0015,2014,Primeira fase,Continental,11,,,15 de Agosto (Akonibe),Nsok-Nsomo FC,1,0,,,,,,,RSSSF,rsssf:eqguinea2014:97,,data entre 03/05/2014 e 04/05/2014 (a página dá só o intervalo)
+2014-0016,2014,Primeira fase,Continental,11,,,AD Mesi Nkulu,AD Mongomo,1,2,,,,,,,RSSSF,rsssf:eqguinea2014:98,,data entre 03/05/2014 e 04/05/2014 (a página dá só o intervalo)
 2014-0017,2014,Primeira fase,Insular,1,2014-03-29,,Sony de Elá Nguema,Ateneo FC (Guiné Equatorial),7,1,,,,,,,RSSSF,rsssf:eqguinea2014:130,,
 2014-0018,2014,Primeira fase,Insular,1,2014-03-30,,The Panther (Luba),Deportivo Ebenezer,2,2,,,,,,,RSSSF,rsssf:eqguinea2014:132,,
 2014-0019,2014,Primeira fase,Insular,1,2014-03-30,,Leones Vegetarianos,Atlético Malabo,5,1,,,,,,,RSSSF,rsssf:eqguinea2014:133,,
@@ -178,26 +178,26 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2014-0049,2014,Primeira fase,Insular,6,2014-04-17,,Ateneo FC (Guiné Equatorial),Santa Rosa (Guiné Equatorial),2,0,,,,,,,RSSSF,rsssf:eqguinea2014:186,,
 2014-0050,2014,Primeira fase,Insular,6,2014-04-17,,The Panther (Luba),Atlético Malabo,3,0,,,,,,,RSSSF,rsssf:eqguinea2014:187,,
 2014-0051,2014,Primeira fase,Insular,6,2014-04-17,,Inter Junior (Guiné Equatorial),Leones Vegetarianos,0,1,,,,,,,RSSSF,rsssf:eqguinea2014:188,,
-2014-0052,2014,Primeira fase,Insular,7,2014-04-19,,Deportivo Ebenezer,Santa Rosa (Guiné Equatorial),2,0,,,,,,,RSSSF,rsssf:eqguinea2014:191,,
-2014-0053,2014,Primeira fase,Insular,7,2014-04-19,,Real Equis Balompié (Malabo),Sony de Elá Nguema,0,3,,,,,,,RSSSF,rsssf:eqguinea2014:192,,
-2014-0054,2014,Primeira fase,Insular,7,2014-04-19,,Leones Vegetarianos,The Panther (Luba),1,2,,,,,,,RSSSF,rsssf:eqguinea2014:193,,
-2014-0055,2014,Primeira fase,Insular,7,2014-04-19,,San Pablo de Nsork,Atlético Semu,1,2,,,,,,,RSSSF,rsssf:eqguinea2014:194,,
-2014-0056,2014,Primeira fase,Insular,7,2014-04-19,,Inter Junior (Guiné Equatorial),Atlético Malabo,3,0,,,,,,,RSSSF,rsssf:eqguinea2014:195,,
-2014-0057,2014,Primeira fase,Insular,7,2014-04-19,,Ateneo FC (Guiné Equatorial),Deportivo Unidad (Malabo),0,2,,,,,,,RSSSF,rsssf:eqguinea2014:196,,
+2014-0052,2014,Primeira fase,Insular,7,,,Deportivo Ebenezer,Santa Rosa (Guiné Equatorial),2,0,,,,,,,RSSSF,rsssf:eqguinea2014:191,,data entre 19/04/2014 e 20/04/2014 (a página dá só o intervalo)
+2014-0053,2014,Primeira fase,Insular,7,,,Real Equis Balompié (Malabo),Sony de Elá Nguema,0,3,,,,,,,RSSSF,rsssf:eqguinea2014:192,,data entre 19/04/2014 e 20/04/2014 (a página dá só o intervalo)
+2014-0054,2014,Primeira fase,Insular,7,,,Leones Vegetarianos,The Panther (Luba),1,2,,,,,,,RSSSF,rsssf:eqguinea2014:193,,data entre 19/04/2014 e 20/04/2014 (a página dá só o intervalo)
+2014-0055,2014,Primeira fase,Insular,7,,,San Pablo de Nsork,Atlético Semu,1,2,,,,,,,RSSSF,rsssf:eqguinea2014:194,,data entre 19/04/2014 e 20/04/2014 (a página dá só o intervalo)
+2014-0056,2014,Primeira fase,Insular,7,,,Inter Junior (Guiné Equatorial),Atlético Malabo,3,0,,,,,,,RSSSF,rsssf:eqguinea2014:195,,data entre 19/04/2014 e 20/04/2014 (a página dá só o intervalo)
+2014-0057,2014,Primeira fase,Insular,7,,,Ateneo FC (Guiné Equatorial),Deportivo Unidad (Malabo),0,2,,,,,,,RSSSF,rsssf:eqguinea2014:196,,data entre 19/04/2014 e 20/04/2014 (a página dá só o intervalo)
 2014-0058,2014,Primeira fase,Insular,8,2014-04-23,,San Pablo de Nsork,Ateneo FC (Guiné Equatorial),3,2,,,,,,,RSSSF,rsssf:eqguinea2014:215,,
 2014-0059,2014,Primeira fase,Insular,8,2014-04-23,,The Panther (Luba),Deportivo Unidad (Malabo),0,1,,,,,,,RSSSF,rsssf:eqguinea2014:217,,
-2014-0060,2014,Primeira fase,Insular,10,2014-04-30,,Deportivo Unidad (Malabo),Sony de Elá Nguema,0,1,,,,,,,RSSSF,rsssf:eqguinea2014:227,,
-2014-0061,2014,Primeira fase,Insular,10,2014-04-30,,San Pablo de Nsork,The Panther (Luba),0,2,,,,,,,RSSSF,rsssf:eqguinea2014:228,,
-2014-0062,2014,Primeira fase,Insular,10,2014-04-30,,Leones Vegetarianos,Real Equis Balompié (Malabo),3,0,,,,,,,RSSSF,rsssf:eqguinea2014:229,,
-2014-0063,2014,Primeira fase,Insular,10,2014-04-30,,Deportivo Ebenezer,Atlético Malabo,2,0,,,,,,,RSSSF,rsssf:eqguinea2014:230,,
-2014-0064,2014,Primeira fase,Insular,10,2014-04-30,,Santa Rosa (Guiné Equatorial),Inter Junior (Guiné Equatorial),0,2,,,,,,,RSSSF,rsssf:eqguinea2014:231,,
-2014-0065,2014,Primeira fase,Insular,10,2014-04-30,,Atlético Semu,Ateneo FC (Guiné Equatorial),1,0,,,,,,,RSSSF,rsssf:eqguinea2014:232,,
-2014-0066,2014,Primeira fase,Insular,11,2014-05-03,,Real Equis Balompié (Malabo),Ateneo FC (Guiné Equatorial),0,1,,,,,,,RSSSF,rsssf:eqguinea2014:250,,
-2014-0067,2014,Primeira fase,Insular,11,2014-05-03,,The Panther (Luba),Inter Junior (Guiné Equatorial),0,1,,,,,,,RSSSF,rsssf:eqguinea2014:251,,
-2014-0068,2014,Primeira fase,Insular,11,2014-05-03,,Leones Vegetarianos,Sony de Elá Nguema,0,0,,,,,,,RSSSF,rsssf:eqguinea2014:252,,
-2014-0069,2014,Primeira fase,Insular,11,2014-05-03,,Atlético Malabo,Deportivo Unidad (Malabo),0,1,,,,,,,RSSSF,rsssf:eqguinea2014:253,,
-2014-0070,2014,Primeira fase,Insular,11,2014-05-03,,San Pablo de Nsork,Deportivo Ebenezer,1,2,,,,,,,RSSSF,rsssf:eqguinea2014:254,,
-2014-0071,2014,Primeira fase,Insular,11,2014-05-03,,Atlético Semu,Santa Rosa (Guiné Equatorial),4,0,,,,,,,RSSSF,rsssf:eqguinea2014:255,,
+2014-0060,2014,Primeira fase,Insular,10,,,Deportivo Unidad (Malabo),Sony de Elá Nguema,0,1,,,,,,,RSSSF,rsssf:eqguinea2014:227,,data entre 30/04/2014 e 01/05/2014 (a página dá só o intervalo)
+2014-0061,2014,Primeira fase,Insular,10,,,San Pablo de Nsork,The Panther (Luba),0,2,,,,,,,RSSSF,rsssf:eqguinea2014:228,,data entre 30/04/2014 e 01/05/2014 (a página dá só o intervalo)
+2014-0062,2014,Primeira fase,Insular,10,,,Leones Vegetarianos,Real Equis Balompié (Malabo),3,0,,,,,,,RSSSF,rsssf:eqguinea2014:229,,data entre 30/04/2014 e 01/05/2014 (a página dá só o intervalo)
+2014-0063,2014,Primeira fase,Insular,10,,,Deportivo Ebenezer,Atlético Malabo,2,0,,,,,,,RSSSF,rsssf:eqguinea2014:230,,data entre 30/04/2014 e 01/05/2014 (a página dá só o intervalo)
+2014-0064,2014,Primeira fase,Insular,10,,,Santa Rosa (Guiné Equatorial),Inter Junior (Guiné Equatorial),0,2,,,,,,,RSSSF,rsssf:eqguinea2014:231,,data entre 30/04/2014 e 01/05/2014 (a página dá só o intervalo)
+2014-0065,2014,Primeira fase,Insular,10,,,Atlético Semu,Ateneo FC (Guiné Equatorial),1,0,,,,,,,RSSSF,rsssf:eqguinea2014:232,,data entre 30/04/2014 e 01/05/2014 (a página dá só o intervalo)
+2014-0066,2014,Primeira fase,Insular,11,,,Real Equis Balompié (Malabo),Ateneo FC (Guiné Equatorial),0,1,,,,,,,RSSSF,rsssf:eqguinea2014:250,,data entre 03/05/2014 e 04/05/2014 (a página dá só o intervalo)
+2014-0067,2014,Primeira fase,Insular,11,,,The Panther (Luba),Inter Junior (Guiné Equatorial),0,1,,,,,,,RSSSF,rsssf:eqguinea2014:251,,data entre 03/05/2014 e 04/05/2014 (a página dá só o intervalo)
+2014-0068,2014,Primeira fase,Insular,11,,,Leones Vegetarianos,Sony de Elá Nguema,0,0,,,,,,,RSSSF,rsssf:eqguinea2014:252,,data entre 03/05/2014 e 04/05/2014 (a página dá só o intervalo)
+2014-0069,2014,Primeira fase,Insular,11,,,Atlético Malabo,Deportivo Unidad (Malabo),0,1,,,,,,,RSSSF,rsssf:eqguinea2014:253,,data entre 03/05/2014 e 04/05/2014 (a página dá só o intervalo)
+2014-0070,2014,Primeira fase,Insular,11,,,San Pablo de Nsork,Deportivo Ebenezer,1,2,,,,,,,RSSSF,rsssf:eqguinea2014:254,,data entre 03/05/2014 e 04/05/2014 (a página dá só o intervalo)
+2014-0071,2014,Primeira fase,Insular,11,,,Atlético Semu,Santa Rosa (Guiné Equatorial),4,0,,,,,,,RSSSF,rsssf:eqguinea2014:255,,data entre 03/05/2014 e 04/05/2014 (a página dá só o intervalo)
 2014-0072,2014,Fase final,,1,2014-06-29,,Deportivo Mongomo,Deportivo Unidad (Malabo),2,1,,,,,,,RSSSF,rsssf:eqguinea2014:290,,
 2014-0073,2014,Fase final,,1,2014-06-29,,Dragón FC de Bata,The Panther (Luba),1,0,,,,,,,RSSSF,rsssf:eqguinea2014:291,,
 2014-0074,2014,Fase final,,1,2014-06-29,,AD Mongomo,Sony de Elá Nguema,1,3,,,,,,,RSSSF,rsssf:eqguinea2014:292,,
@@ -792,42 +792,42 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2021-22-0143,2021/22,Primeira fase,Insular,12,2022-01-16,,San Pablo de Nsork,Ceiba FC (Guiné Equatorial),0,5,,,,,,,RSSSF,rsssf:eqguinea2022:303,,
 2021-22-0144,2021/22,Primeira fase,Insular,12,2022-01-16,,Deportivo Unidad (Malabo),Diablo Rojo de Niefang,1,1,,,,,,,RSSSF,rsssf:eqguinea2022:304,,
 2021-22-0145,2021/22,Primeira fase,Insular,12,,,UD Santa María (Guiné Equatorial),Atlético Semu,0,3,,,awd,,,,RSSSF,rsssf:eqguinea2022:306,,decidido fora de campo; awarded 0-3
-2021-22-0146,2021/22,Primeira fase,Continental,13,2022-01-29,,Fundación Bata,Akonanguí FC,0,1,,,,,,,RSSSF,rsssf:eqguinea2022:311,,
-2021-22-0147,2021/22,Primeira fase,Continental,13,2022-01-29,,AD Mongomo,Inter Vesper,4,0,,,,,,,RSSSF,rsssf:eqguinea2022:312,,
-2021-22-0148,2021/22,Primeira fase,Continental,13,2022-01-29,,Inter Litoral (Guiné Equatorial),Dragón FC de Bata,2,2,,,,,,,RSSSF,rsssf:eqguinea2022:313,,
+2021-22-0146,2021/22,Primeira fase,Continental,13,,,Fundación Bata,Akonanguí FC,0,1,,,,,,,RSSSF,rsssf:eqguinea2022:311,,data entre 29/01/2022 e 30/01/2022 (a página dá só o intervalo)
+2021-22-0147,2021/22,Primeira fase,Continental,13,,,AD Mongomo,Inter Vesper,4,0,,,,,,,RSSSF,rsssf:eqguinea2022:312,,data entre 29/01/2022 e 30/01/2022 (a página dá só o intervalo)
+2021-22-0148,2021/22,Primeira fase,Continental,13,,,Inter Litoral (Guiné Equatorial),Dragón FC de Bata,2,2,,,,,,,RSSSF,rsssf:eqguinea2022:313,,data entre 29/01/2022 e 30/01/2022 (a página dá só o intervalo)
 2021-22-0149,2021/22,Primeira fase,Continental,13,2022-02-06,,15 de Agosto (Akonibe),Hacia Club Mbedumu,3,0,,,awd,,,,RSSSF,rsssf:eqguinea2022:315,,"decidido fora de campo; awarded 3-0; originally 1-3, Hacia fielded ineligible player"
 2021-22-0150,2021/22,Primeira fase,Continental,13,2022-03-01,,Futuro Kings,Deportivo Niefang,5,0,,,,,,,RSSSF,rsssf:eqguinea2022:317,,
 2021-22-0151,2021/22,Primeira fase,Continental,13,2022-03-01,,Deportivo Anoney,Deportivo Mongomo,0,3,,,,,,,RSSSF,rsssf:eqguinea2022:318,,
-2021-22-0152,2021/22,Primeira fase,Insular,13,2022-01-29,,Cano Sport Academy,UD Santa María (Guiné Equatorial),3,0,,,,,,,RSSSF,rsssf:eqguinea2022:320,,
-2021-22-0153,2021/22,Primeira fase,Insular,13,2022-01-29,,Ceiba FC (Guiné Equatorial),Deportivo Unidad (Malabo),1,0,,,,,,,RSSSF,rsssf:eqguinea2022:321,,
-2021-22-0154,2021/22,Primeira fase,Insular,13,2022-01-29,,Leones Vegetarianos,San Pablo de Nsork,3,1,,,,,,,RSSSF,rsssf:eqguinea2022:322,,
-2021-22-0155,2021/22,Primeira fase,Insular,13,2022-01-29,,Santa Isabel FC (Guiné Equatorial),Real Rebola,2,0,,,,,,,RSSSF,rsssf:eqguinea2022:323,,
-2021-22-0156,2021/22,Primeira fase,Insular,13,2022-01-29,,Atlético Semu,Sony de Elá Nguema,1,1,,,,,,,RSSSF,rsssf:eqguinea2022:324,,
-2021-22-0157,2021/22,Primeira fase,Insular,13,2022-01-29,,Diablo Rojo de Niefang,The Panther (Luba),1,2,,,,,,,RSSSF,rsssf:eqguinea2022:325,,
-2021-22-0158,2021/22,Primeira fase,Continental,14,2022-02-05,,Inter Vesper,Inter Litoral (Guiné Equatorial),2,4,,,,,,,RSSSF,rsssf:eqguinea2022:330,,
-2021-22-0159,2021/22,Primeira fase,Continental,14,2022-02-05,,Deportivo Mongomo,AD Mongomo,1,1,,,,,,,RSSSF,rsssf:eqguinea2022:331,,
-2021-22-0160,2021/22,Primeira fase,Continental,14,2022-02-05,,Fundación Bata,Deportivo Anoney,3,0,,,,,,,RSSSF,rsssf:eqguinea2022:332,,
+2021-22-0152,2021/22,Primeira fase,Insular,13,,,Cano Sport Academy,UD Santa María (Guiné Equatorial),3,0,,,,,,,RSSSF,rsssf:eqguinea2022:320,,data entre 29/01/2022 e 30/01/2022 (a página dá só o intervalo)
+2021-22-0153,2021/22,Primeira fase,Insular,13,,,Ceiba FC (Guiné Equatorial),Deportivo Unidad (Malabo),1,0,,,,,,,RSSSF,rsssf:eqguinea2022:321,,data entre 29/01/2022 e 30/01/2022 (a página dá só o intervalo)
+2021-22-0154,2021/22,Primeira fase,Insular,13,,,Leones Vegetarianos,San Pablo de Nsork,3,1,,,,,,,RSSSF,rsssf:eqguinea2022:322,,data entre 29/01/2022 e 30/01/2022 (a página dá só o intervalo)
+2021-22-0155,2021/22,Primeira fase,Insular,13,,,Santa Isabel FC (Guiné Equatorial),Real Rebola,2,0,,,,,,,RSSSF,rsssf:eqguinea2022:323,,data entre 29/01/2022 e 30/01/2022 (a página dá só o intervalo)
+2021-22-0156,2021/22,Primeira fase,Insular,13,,,Atlético Semu,Sony de Elá Nguema,1,1,,,,,,,RSSSF,rsssf:eqguinea2022:324,,data entre 29/01/2022 e 30/01/2022 (a página dá só o intervalo)
+2021-22-0157,2021/22,Primeira fase,Insular,13,,,Diablo Rojo de Niefang,The Panther (Luba),1,2,,,,,,,RSSSF,rsssf:eqguinea2022:325,,data entre 29/01/2022 e 30/01/2022 (a página dá só o intervalo)
+2021-22-0158,2021/22,Primeira fase,Continental,14,,,Inter Vesper,Inter Litoral (Guiné Equatorial),2,4,,,,,,,RSSSF,rsssf:eqguinea2022:330,,data entre 05/02/2022 e 06/02/2022 (a página dá só o intervalo)
+2021-22-0159,2021/22,Primeira fase,Continental,14,,,Deportivo Mongomo,AD Mongomo,1,1,,,,,,,RSSSF,rsssf:eqguinea2022:331,,data entre 05/02/2022 e 06/02/2022 (a página dá só o intervalo)
+2021-22-0160,2021/22,Primeira fase,Continental,14,,,Fundación Bata,Deportivo Anoney,3,0,,,,,,,RSSSF,rsssf:eqguinea2022:332,,data entre 05/02/2022 e 06/02/2022 (a página dá só o intervalo)
 2021-22-0161,2021/22,Primeira fase,Continental,14,2022-02-09,,Akonanguí FC,Hacia Club Mbedumu,2,1,,,,,,,RSSSF,rsssf:eqguinea2022:334,,
 2021-22-0162,2021/22,Primeira fase,Continental,14,2022-02-16,,Dragón FC de Bata,Futuro Kings,1,1,,,,,,,RSSSF,rsssf:eqguinea2022:336,,
 2021-22-0163,2021/22,Primeira fase,Continental,14,2022-02-16,,Deportivo Niefang,15 de Agosto (Akonibe),3,1,,,,,,,RSSSF,rsssf:eqguinea2022:337,,
-2021-22-0164,2021/22,Primeira fase,Insular,14,2022-02-05,,UD Santa María (Guiné Equatorial),Diablo Rojo de Niefang,0,3,,,,,,,RSSSF,rsssf:eqguinea2022:340,,
-2021-22-0165,2021/22,Primeira fase,Insular,14,2022-02-05,,San Pablo de Nsork,Santa Isabel FC (Guiné Equatorial),0,4,,,,,,,RSSSF,rsssf:eqguinea2022:341,,
-2021-22-0166,2021/22,Primeira fase,Insular,14,2022-02-05,,Deportivo Unidad (Malabo),Leones Vegetarianos,2,2,,,,,,,RSSSF,rsssf:eqguinea2022:342,,
-2021-22-0167,2021/22,Primeira fase,Insular,14,2022-02-05,,Sony de Elá Nguema,Real Rebola,2,1,,,,,,,RSSSF,rsssf:eqguinea2022:343,,
-2021-22-0168,2021/22,Primeira fase,Insular,14,2022-02-05,,Atlético Semu,Cano Sport Academy,0,1,,,,,,,RSSSF,rsssf:eqguinea2022:344,,
-2021-22-0169,2021/22,Primeira fase,Insular,14,2022-02-05,,The Panther (Luba),Ceiba FC (Guiné Equatorial),1,0,,,,,,,RSSSF,rsssf:eqguinea2022:345,,
-2021-22-0170,2021/22,Primeira fase,Continental,15,2022-02-12,,Inter Litoral (Guiné Equatorial),Deportivo Mongomo,0,3,,,awd,,,,RSSSF,rsssf:eqguinea2022:350,,"decidido fora de campo; awarded 0-3; originally 3-1, Inter Litoral fielded ineligible player"
-2021-22-0171,2021/22,Primeira fase,Continental,15,2022-02-12,,Deportivo Anoney,Akonanguí FC,0,5,,,,,,,RSSSF,rsssf:eqguinea2022:351,,
-2021-22-0172,2021/22,Primeira fase,Continental,15,2022-02-12,,15 de Agosto (Akonibe),Dragón FC de Bata,2,0,,,,,,,RSSSF,rsssf:eqguinea2022:352,,
-2021-22-0173,2021/22,Primeira fase,Continental,15,2022-02-12,,Futuro Kings,Inter Vesper,3,0,,,,,,,RSSSF,rsssf:eqguinea2022:353,,
-2021-22-0174,2021/22,Primeira fase,Continental,15,2022-02-12,,AD Mongomo,Fundación Bata,0,2,,,,,,,RSSSF,rsssf:eqguinea2022:354,,
-2021-22-0175,2021/22,Primeira fase,Continental,15,2022-02-12,,Hacia Club Mbedumu,Deportivo Niefang,0,1,,,,,,,RSSSF,rsssf:eqguinea2022:355,,
-2021-22-0176,2021/22,Primeira fase,Insular,15,2022-02-12,,Real Rebola,San Pablo de Nsork,2,1,,,,,,,RSSSF,rsssf:eqguinea2022:357,,
-2021-22-0177,2021/22,Primeira fase,Insular,15,2022-02-12,,Diablo Rojo de Niefang,Atlético Semu,0,3,,,,,,,RSSSF,rsssf:eqguinea2022:358,,
-2021-22-0178,2021/22,Primeira fase,Insular,15,2022-02-12,,Santa Isabel FC (Guiné Equatorial),Deportivo Unidad (Malabo),0,0,,,,,,,RSSSF,rsssf:eqguinea2022:359,,
-2021-22-0179,2021/22,Primeira fase,Insular,15,2022-02-12,,Ceiba FC (Guiné Equatorial),UD Santa María (Guiné Equatorial),2,1,,,,,,,RSSSF,rsssf:eqguinea2022:360,,
-2021-22-0180,2021/22,Primeira fase,Insular,15,2022-02-12,,Cano Sport Academy,Sony de Elá Nguema,0,3,,,awd,,,,RSSSF,rsssf:eqguinea2022:361,,"decidido fora de campo; awarded 0-3; originally 4-1, Cano fielded ineligible player"
-2021-22-0181,2021/22,Primeira fase,Insular,15,2022-02-12,,Leones Vegetarianos,The Panther (Luba),2,1,,,,,,,RSSSF,rsssf:eqguinea2022:362,,
+2021-22-0164,2021/22,Primeira fase,Insular,14,,,UD Santa María (Guiné Equatorial),Diablo Rojo de Niefang,0,3,,,,,,,RSSSF,rsssf:eqguinea2022:340,,data entre 05/02/2022 e 06/02/2022 (a página dá só o intervalo)
+2021-22-0165,2021/22,Primeira fase,Insular,14,,,San Pablo de Nsork,Santa Isabel FC (Guiné Equatorial),0,4,,,,,,,RSSSF,rsssf:eqguinea2022:341,,data entre 05/02/2022 e 06/02/2022 (a página dá só o intervalo)
+2021-22-0166,2021/22,Primeira fase,Insular,14,,,Deportivo Unidad (Malabo),Leones Vegetarianos,2,2,,,,,,,RSSSF,rsssf:eqguinea2022:342,,data entre 05/02/2022 e 06/02/2022 (a página dá só o intervalo)
+2021-22-0167,2021/22,Primeira fase,Insular,14,,,Sony de Elá Nguema,Real Rebola,2,1,,,,,,,RSSSF,rsssf:eqguinea2022:343,,data entre 05/02/2022 e 06/02/2022 (a página dá só o intervalo)
+2021-22-0168,2021/22,Primeira fase,Insular,14,,,Atlético Semu,Cano Sport Academy,0,1,,,,,,,RSSSF,rsssf:eqguinea2022:344,,data entre 05/02/2022 e 06/02/2022 (a página dá só o intervalo)
+2021-22-0169,2021/22,Primeira fase,Insular,14,,,The Panther (Luba),Ceiba FC (Guiné Equatorial),1,0,,,,,,,RSSSF,rsssf:eqguinea2022:345,,data entre 05/02/2022 e 06/02/2022 (a página dá só o intervalo)
+2021-22-0170,2021/22,Primeira fase,Continental,15,,,Inter Litoral (Guiné Equatorial),Deportivo Mongomo,0,3,,,awd,,,,RSSSF,rsssf:eqguinea2022:350,,"decidido fora de campo; awarded 0-3; originally 3-1, Inter Litoral fielded ineligible player; data entre 12/02/2022 e 13/02/2022 (a página dá só o intervalo)"
+2021-22-0171,2021/22,Primeira fase,Continental,15,,,Deportivo Anoney,Akonanguí FC,0,5,,,,,,,RSSSF,rsssf:eqguinea2022:351,,data entre 12/02/2022 e 13/02/2022 (a página dá só o intervalo)
+2021-22-0172,2021/22,Primeira fase,Continental,15,,,15 de Agosto (Akonibe),Dragón FC de Bata,2,0,,,,,,,RSSSF,rsssf:eqguinea2022:352,,data entre 12/02/2022 e 13/02/2022 (a página dá só o intervalo)
+2021-22-0173,2021/22,Primeira fase,Continental,15,,,Futuro Kings,Inter Vesper,3,0,,,,,,,RSSSF,rsssf:eqguinea2022:353,,data entre 12/02/2022 e 13/02/2022 (a página dá só o intervalo)
+2021-22-0174,2021/22,Primeira fase,Continental,15,,,AD Mongomo,Fundación Bata,0,2,,,,,,,RSSSF,rsssf:eqguinea2022:354,,data entre 12/02/2022 e 13/02/2022 (a página dá só o intervalo)
+2021-22-0175,2021/22,Primeira fase,Continental,15,,,Hacia Club Mbedumu,Deportivo Niefang,0,1,,,,,,,RSSSF,rsssf:eqguinea2022:355,,data entre 12/02/2022 e 13/02/2022 (a página dá só o intervalo)
+2021-22-0176,2021/22,Primeira fase,Insular,15,,,Real Rebola,San Pablo de Nsork,2,1,,,,,,,RSSSF,rsssf:eqguinea2022:357,,data entre 12/02/2022 e 13/02/2022 (a página dá só o intervalo)
+2021-22-0177,2021/22,Primeira fase,Insular,15,,,Diablo Rojo de Niefang,Atlético Semu,0,3,,,,,,,RSSSF,rsssf:eqguinea2022:358,,data entre 12/02/2022 e 13/02/2022 (a página dá só o intervalo)
+2021-22-0178,2021/22,Primeira fase,Insular,15,,,Santa Isabel FC (Guiné Equatorial),Deportivo Unidad (Malabo),0,0,,,,,,,RSSSF,rsssf:eqguinea2022:359,,data entre 12/02/2022 e 13/02/2022 (a página dá só o intervalo)
+2021-22-0179,2021/22,Primeira fase,Insular,15,,,Ceiba FC (Guiné Equatorial),UD Santa María (Guiné Equatorial),2,1,,,,,,,RSSSF,rsssf:eqguinea2022:360,,data entre 12/02/2022 e 13/02/2022 (a página dá só o intervalo)
+2021-22-0180,2021/22,Primeira fase,Insular,15,,,Cano Sport Academy,Sony de Elá Nguema,0,3,,,awd,,,,RSSSF,rsssf:eqguinea2022:361,,"decidido fora de campo; awarded 0-3; originally 4-1, Cano fielded ineligible player; data entre 12/02/2022 e 13/02/2022 (a página dá só o intervalo)"
+2021-22-0181,2021/22,Primeira fase,Insular,15,,,Leones Vegetarianos,The Panther (Luba),2,1,,,,,,,RSSSF,rsssf:eqguinea2022:362,,data entre 12/02/2022 e 13/02/2022 (a página dá só o intervalo)
 2021-22-0182,2021/22,Primeira fase,Continental,16,2022-02-19,,Deportivo Niefang,Akonanguí FC,1,0,,,,,,,RSSSF,rsssf:eqguinea2022:367,,
 2021-22-0183,2021/22,Primeira fase,Continental,16,2022-02-19,,Deportivo Mongomo,Futuro Kings,0,2,,,,,,,RSSSF,rsssf:eqguinea2022:368,,
 2021-22-0184,2021/22,Primeira fase,Continental,16,2022-02-20,,Hacia Club Mbedumu,Dragón FC de Bata,1,2,,,,,,,RSSSF,rsssf:eqguinea2022:370,,
@@ -1078,11 +1078,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2023-24-0038,2023/24,Primeira fase,Insular,8,2024-01-17,,Deportivo Ebenezer,Leones Vegetarianos,2,0,,,,,,,RSSSF,rsssf:eqguinea2024:109,,
 2023-24-0039,2023/24,Primeira fase,Insular,8,2024-01-17,,Real Teka (Lampert),UD Santa María (Guiné Equatorial),2,0,,,,,,,RSSSF,rsssf:eqguinea2024:110,,
 2023-24-0040,2023/24,Primeira fase,Insular,8,2024-01-17,,Diablo Rojo de Niefang,Sony de Elá Nguema,1,1,,,,,,,RSSSF,rsssf:eqguinea2024:111,,
-2023-24-0041,2023/24,Primeira fase,Insular,9,2024-01-20,,Sony de Elá Nguema,Cano Sport Academy,0,4,,,,,,,RSSSF,rsssf:eqguinea2024:114,,
-2023-24-0042,2023/24,Primeira fase,Insular,9,2024-01-20,,UD Santa María (Guiné Equatorial),Deportivo Ebenezer,2,2,,,,,,,RSSSF,rsssf:eqguinea2024:115,,
-2023-24-0043,2023/24,Primeira fase,Insular,9,2024-01-20,,The Panther (Luba),Real Teka (Lampert),1,0,,,,,,,RSSSF,rsssf:eqguinea2024:116,,
-2023-24-0044,2023/24,Primeira fase,Insular,9,2024-01-20,,Leones Vegetarianos,Diablo Rojo de Niefang,1,2,,,,,,,RSSSF,rsssf:eqguinea2024:117,,
-2023-24-0045,2023/24,Primeira fase,Insular,9,2024-01-20,,Atlético Semu,Deportivo Unidad (Malabo),0,1,,,,,,,RSSSF,rsssf:eqguinea2024:118,,
+2023-24-0041,2023/24,Primeira fase,Insular,9,,,Sony de Elá Nguema,Cano Sport Academy,0,4,,,,,,,RSSSF,rsssf:eqguinea2024:114,,data entre 20/01/2024 e 24/01/2024 (a página dá só o intervalo)
+2023-24-0042,2023/24,Primeira fase,Insular,9,,,UD Santa María (Guiné Equatorial),Deportivo Ebenezer,2,2,,,,,,,RSSSF,rsssf:eqguinea2024:115,,data entre 20/01/2024 e 24/01/2024 (a página dá só o intervalo)
+2023-24-0043,2023/24,Primeira fase,Insular,9,,,The Panther (Luba),Real Teka (Lampert),1,0,,,,,,,RSSSF,rsssf:eqguinea2024:116,,data entre 20/01/2024 e 24/01/2024 (a página dá só o intervalo)
+2023-24-0044,2023/24,Primeira fase,Insular,9,,,Leones Vegetarianos,Diablo Rojo de Niefang,1,2,,,,,,,RSSSF,rsssf:eqguinea2024:117,,data entre 20/01/2024 e 24/01/2024 (a página dá só o intervalo)
+2023-24-0045,2023/24,Primeira fase,Insular,9,,,Atlético Semu,Deportivo Unidad (Malabo),0,1,,,,,,,RSSSF,rsssf:eqguinea2024:118,,data entre 20/01/2024 e 24/01/2024 (a página dá só o intervalo)
 2023-24-0046,2023/24,Primeira fase,Insular,10,2024-01-27,,Real Teka (Lampert),Deportivo Ebenezer,1,3,,,,,,,RSSSF,rsssf:eqguinea2024:137,,
 2023-24-0047,2023/24,Primeira fase,Insular,10,2024-01-27,,Sony de Elá Nguema,Deportivo Unidad (Malabo),0,0,,,,,,,RSSSF,rsssf:eqguinea2024:138,,
 2023-24-0048,2023/24,Primeira fase,Insular,10,2024-01-27,,The Panther (Luba),Atlético Semu,0,0,,,,,,,RSSSF,rsssf:eqguinea2024:139,,
@@ -1168,11 +1168,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2023-24-0128,2023/24,Primeira fase,Continental,8,2024-01-17,,Inter Litoral (Guiné Equatorial),Deportivo Mongomo,0,0,,,,,,,RSSSF,rsssf:eqguinea2024:321,,
 2023-24-0129,2023/24,Primeira fase,Continental,8,2024-01-17,,Deportivo Evinayong,15 de Agosto (Akonibe),0,0,,,,,,,RSSSF,rsssf:eqguinea2024:322,,
 2023-24-0130,2023/24,Primeira fase,Continental,8,2024-01-17,,EDSA,Estrella de Futuro (Guiné Equatorial),0,1,,,,,,,RSSSF,rsssf:eqguinea2024:323,,
-2023-24-0131,2023/24,Primeira fase,Continental,9,2024-01-20,,Deportivo Mongomo,EDSA,2,2,,,,,,,RSSSF,rsssf:eqguinea2024:326,,
-2023-24-0132,2023/24,Primeira fase,Continental,9,2024-01-20,,15 de Agosto (Akonibe),Inter Litoral (Guiné Equatorial),2,0,,,,,,,RSSSF,rsssf:eqguinea2024:327,,
-2023-24-0133,2023/24,Primeira fase,Continental,9,2024-01-20,,Bata City Sport,Dragón FC de Bata,0,2,,,,,,,RSSSF,rsssf:eqguinea2024:328,,
-2023-24-0134,2023/24,Primeira fase,Continental,9,2024-01-20,,Akonanguí FC,Deportivo Evinayong,0,0,,,,,,,RSSSF,rsssf:eqguinea2024:329,,
-2023-24-0135,2023/24,Primeira fase,Continental,9,2024-01-20,,Estrella de Futuro (Guiné Equatorial),Fundación Bata,0,2,,,,,,,RSSSF,rsssf:eqguinea2024:330,,
+2023-24-0131,2023/24,Primeira fase,Continental,9,,,Deportivo Mongomo,EDSA,2,2,,,,,,,RSSSF,rsssf:eqguinea2024:326,,data entre 20/01/2024 e 24/01/2024 (a página dá só o intervalo)
+2023-24-0132,2023/24,Primeira fase,Continental,9,,,15 de Agosto (Akonibe),Inter Litoral (Guiné Equatorial),2,0,,,,,,,RSSSF,rsssf:eqguinea2024:327,,data entre 20/01/2024 e 24/01/2024 (a página dá só o intervalo)
+2023-24-0133,2023/24,Primeira fase,Continental,9,,,Bata City Sport,Dragón FC de Bata,0,2,,,,,,,RSSSF,rsssf:eqguinea2024:328,,data entre 20/01/2024 e 24/01/2024 (a página dá só o intervalo)
+2023-24-0134,2023/24,Primeira fase,Continental,9,,,Akonanguí FC,Deportivo Evinayong,0,0,,,,,,,RSSSF,rsssf:eqguinea2024:329,,data entre 20/01/2024 e 24/01/2024 (a página dá só o intervalo)
+2023-24-0135,2023/24,Primeira fase,Continental,9,,,Estrella de Futuro (Guiné Equatorial),Fundación Bata,0,2,,,,,,,RSSSF,rsssf:eqguinea2024:330,,data entre 20/01/2024 e 24/01/2024 (a página dá só o intervalo)
 2023-24-0136,2023/24,Primeira fase,Continental,10,2024-01-27,,Estrella de Futuro (Guiné Equatorial),Dragón FC de Bata,1,1,,,,,,,RSSSF,rsssf:eqguinea2024:351,,
 2023-24-0137,2023/24,Primeira fase,Continental,10,2024-01-27,,Deportivo Mongomo,Fundación Bata,1,0,,,,,,,RSSSF,rsssf:eqguinea2024:352,,
 2023-24-0138,2023/24,Primeira fase,Continental,10,2024-01-27,,Akonanguí FC,Bata City Sport,1,0,,,,,,,RSSSF,rsssf:eqguinea2024:353,,

@@ -273,9 +273,10 @@ def sw_conferir(e: Edicao, p: dict, log: list[str]) -> dict[int, dict]:
         inv = j["m"] != g["m"]
         gm, gv = (g["gv"], g["gm"]) if inv else (g["gm"], g["gv"])
         dif = j["esp"] == "" and g["gm"] is not None and j["gm"] is not None and (gm, gv) != (j["gm"], j["gv"])
-        if (not j["j"].data and g["data"]) or dif:
+        sem_dia = not j["j"].data or bool(j["j"].data_iv)   # (o jogo de intervalo da página vai sem data, D-228)
+        if (sem_dia and g["data"]) or dif:
             saida[k] = {"id": g["id"], "data": g["data"], "gm": gm, "gv": gv, "invertido": inv,
-                        "sem_data": not j["j"].data and bool(g["data"]), "dif": dif}
+                        "sem_data": sem_dia and bool(g["data"]), "dif": dif}
     if casados:
         log.append(f"Soccerway: {casados} jogos casados com o pacote; {sum(x['sem_data'] for x in saida.values())} sem data "
                    f"no pacote (a data vem do Soccerway, D-61); {sum(x['dif'] for x in saida.values())} com placar diferente "
@@ -603,7 +604,7 @@ def gravar(eds: list[dict]) -> None:
             # (só o nome da cidade, como a coluna do local de 1991/92: vai para a cidade, não para o estádio)
             cidade = local if local and not loc_clube and not re.search(r"stad|estádio|ground|field|park", local, re.I) else None
             estadio = None if cidade else estadio
-            rodada, data = (x.rodada, x.data) if x else (ex.get("rodada"), ex.get("data"))
+            rodada, data = (x.rodada, None if x.data_iv and x.data == x.data_iv else x.data) if x else (ex.get("rodada"), ex.get("data"))   # (D-228: intervalo da página, sem data)
             if eh_mata(j["fase"]) or j["fase"] == "Jogos de classificação":
                 rodada = None   # (o "Round N" da 1ª fase não vale no mata-mata, CGO1-023)
             base = ("ogol" if x.texto.startswith("ogol:") else "soccerway" if x.texto.startswith("soccerway:") else "rsssf")                 if x else ex.get("base", "rsssf")
@@ -613,7 +614,7 @@ def gravar(eds: list[dict]) -> None:
             swc = d["sw"].get(idx[id(j)])
             if swc:
                 fonte_id += f" soccerway:{swc['id']}"
-                if not data and swc["data"]:
+                if not data and swc["data"] and (not x or x.aceita_data(swc["data"])):   # (D-228)
                     data = swc["data"]
                     obs.append("data do Soccerway (a RSSSF não dá)")
                 if (swc["gm"], swc["gv"]) != (gm, gv) and swc["gm"] is not None and gm is not None and \
@@ -627,7 +628,7 @@ def gravar(eds: list[dict]) -> None:
             if go and base != "ogol":
                 fonte_id += f" ogol:{go['id']}"
                 rodada = rodada or go.get("rodada")
-                data = data or (go["data"] if go["data"][:4] != "0000" else None)
+                data = data or (go["data"] if go["data"][:4] != "0000" and (not x or x.aceita_data(go["data"])) else None)  # (D-228)
             L["partidas"].append([pid, e.temporada, nome_fase(j["fase"], fases), j["grupo"] if j["grupo"] != "Interzonal" else "",
                                   rodada, data, None, j["m"], j["v"], gm, gv,
                                   x.pen_m if x else None, x.pen_v if x else None, esp, estadio, cidade, None,

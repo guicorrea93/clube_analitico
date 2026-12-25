@@ -54,12 +54,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1974-75-0053,1974/75,Fase única,,19,1975-04-20,,Sporting de Bafatá,FC Canchungo,1,2,,,,,,,RSSSF,rsssf:gbis75:168,,
 1974-75-0054,1974/75,Fase única,,19,1975-04-20,,Mavegro FC,Os Balantas de Mansôa,1,4,,,,,,,RSSSF,rsssf:gbis75:169,,
 1974-75-0055,1974/75,Fase única,,19,1975-04-20,,Ajuda Sport Clube,Benfica de Bissau,1,1,,,,,,,RSSSF,rsssf:gbis75:170,,
-1974-75-0056,1974/75,Fase única,,20,1975-04-26,,Nuno Tristão de Bula,Desportivo de Gabú,3,0,,,,,,,RSSSF,rsssf:gbis75:174,,
-1974-75-0057,1974/75,Fase única,,20,1975-04-26,,Atlético de Bissorã,Sporting da Guiné-Bissau,1,0,,,,,,,RSSSF,rsssf:gbis75:175,,
-1974-75-0058,1974/75,Fase única,,20,1975-04-26,,Desportivo de Farim,Sporting de Bafatá,2,2,,,,,,,RSSSF,rsssf:gbis75:176,,
-1974-75-0059,1974/75,Fase única,,20,1975-04-26,,FC Canchungo,Mavegro FC,0,1,,,,,,,RSSSF,rsssf:gbis75:177,,
-1974-75-0060,1974/75,Fase única,,20,1975-04-26,,UDIB,Benfica de Bissau,2,1,,,,,,,RSSSF,rsssf:gbis75:178,,
-1974-75-0061,1974/75,Fase única,,20,1975-04-26,,Os Balantas de Mansôa,Ajuda Sport Clube,2,1,,,,,,,RSSSF,rsssf:gbis75:179,,
+1974-75-0056,1974/75,Fase única,,20,,,Nuno Tristão de Bula,Desportivo de Gabú,3,0,,,,,,,RSSSF,rsssf:gbis75:174,,data entre 26/04/1975 e 27/04/1975 (a página dá só o intervalo)
+1974-75-0057,1974/75,Fase única,,20,,,Atlético de Bissorã,Sporting da Guiné-Bissau,1,0,,,,,,,RSSSF,rsssf:gbis75:175,,data entre 26/04/1975 e 27/04/1975 (a página dá só o intervalo)
+1974-75-0058,1974/75,Fase única,,20,,,Desportivo de Farim,Sporting de Bafatá,2,2,,,,,,,RSSSF,rsssf:gbis75:176,,data entre 26/04/1975 e 27/04/1975 (a página dá só o intervalo)
+1974-75-0059,1974/75,Fase única,,20,,,FC Canchungo,Mavegro FC,0,1,,,,,,,RSSSF,rsssf:gbis75:177,,data entre 26/04/1975 e 27/04/1975 (a página dá só o intervalo)
+1974-75-0060,1974/75,Fase única,,20,,,UDIB,Benfica de Bissau,2,1,,,,,,,RSSSF,rsssf:gbis75:178,,data entre 26/04/1975 e 27/04/1975 (a página dá só o intervalo)
+1974-75-0061,1974/75,Fase única,,20,,,Os Balantas de Mansôa,Ajuda Sport Clube,2,1,,,,,,,RSSSF,rsssf:gbis75:179,,data entre 26/04/1975 e 27/04/1975 (a página dá só o intervalo)
 1974-75-0062,1974/75,Fase única,,21,1975-05-03,,Benfica de Bissau,Atlético de Bissorã,0,3,,,,,,,RSSSF,rsssf:gbis75:184,,
 1974-75-0063,1974/75,Fase única,,21,1975-05-04,,Desportivo de Gabú,UDIB,0,3,,,,,,,RSSSF,rsssf:gbis75:186,,
 1974-75-0064,1974/75,Fase única,,21,1975-05-04,,Estrela Negra de Bolama,Os Balantas de Mansôa,1,1,,,,,,,RSSSF,rsssf:gbis75:187,,
@@ -743,7 +743,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1978-79-0025,1978/79,Fase única,,3,1978-10-29,,Sporting de Bafatá,Desportivo de Gabú,,,,,vit_m,,,,RSSSF,rsssf:gbis79:106,,vitória do Sporting de Bafatá sem placar conhecido (a página diz só quem venceu); 2-1 or 2-0
 1978-79-0026,1978/79,Fase única,,3,1978-10-29,,Atlético de Bissorã,Os Balantas de Mansôa,1,4,,,,,,,RSSSF,rsssf:gbis79:107,,
 1978-79-0027,1978/79,Fase única,,3,1978-10-29,,Ajuda Sport Clube,FC Quínara,2,1,,,,,,,RSSSF,rsssf:gbis79:108,,
-1978-79-0028,1978/79,Fase única,,4,1978-11-04,,Benfica de Bissau,Estrela Negra de Bissau,,,,,vit_v,,,,RSSSF,rsssf:gbis79:112,,vitória do Estrela Negra de Bissau sem placar conhecido (a página diz só quem venceu)
+1978-79-0028,1978/79,Fase única,,4,,,Benfica de Bissau,Estrela Negra de Bissau,,,,,vit_v,,,,RSSSF,rsssf:gbis79:112,,vitória do Estrela Negra de Bissau sem placar conhecido (a página diz só quem venceu); data entre 04/11/1978 e 05/11/1978 (a página dá só o intervalo)
 1978-79-0029,1978/79,Fase única,,5,1978-11-11,,Mavegro FC,Benfica de Bissau,2,3,,,,,,,RSSSF,rsssf:gbis79:122,,
 1978-79-0030,1978/79,Fase única,,5,1978-11-11,,Estrela Negra de Bissau,FC Canchungo,0,2,,,,,,,RSSSF,rsssf:gbis79:123,,
 1978-79-0031,1978/79,Fase única,,5,1978-11-12,,Sporting da Guiné-Bissau,FC Quínara,2,1,,,,,,,RSSSF,rsssf:gbis79:125,,
@@ -817,14 +817,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1978-79-0099,1978/79,Fase única,,17,1979-03-18,,Os Balantas de Mansôa,FC Quínara,2,0,,,,,,,RSSSF,rsssf:gbis79:303,,
 1978-79-0100,1978/79,Fase única,,17,1979-03-18,,Desportivo de Farim,FC Canchungo,1,0,,,,,,,RSSSF,rsssf:gbis79:304,,
 1978-79-0101,1978/79,Fase única,,17,1979-03-18,,Atlético de Bissorã,Estrela Negra de Bissau,0,2,,,,,,,RSSSF,rsssf:gbis79:305,,
-1978-79-0102,1978/79,Fase única,,18,1979-03-24,,Mavegro FC,Estrela Negra de Bissau,,,,,vit_v,,,,RSSSF,rsssf:gbis79:327,,vitória do Estrela Negra de Bissau sem placar conhecido (a página diz só quem venceu)
-1978-79-0103,1978/79,Fase única,,18,1979-03-24,,UDIB,Sporting da Guiné-Bissau,,,,,vit_v,,,,RSSSF,rsssf:gbis79:328,,vitória do Sporting da Guiné-Bissau sem placar conhecido (a página diz só quem venceu)
-1978-79-0104,1978/79,Fase única,,18,1979-03-24,,Benfica de Bissau,Estrela Negra de Bolama,,,,,emp,,,,RSSSF,rsssf:gbis79:329,,empate sem placar conhecido (a página diz só que foi empate)
-1978-79-0105,1978/79,Fase única,,18,1979-03-24,,FC Canchungo,FC Tombali,,,,,emp,,,,RSSSF,rsssf:gbis79:330,,empate sem placar conhecido (a página diz só que foi empate)
-1978-79-0106,1978/79,Fase única,,18,1979-03-24,,Nuno Tristão de Bula,Desportivo de Farim,,,,,emp,,,,RSSSF,rsssf:gbis79:331,,empate sem placar conhecido (a página diz só que foi empate)
-1978-79-0107,1978/79,Fase única,,18,1979-03-24,,Desportivo de Gabú,Sporting de Bafatá,,,,,vit_m,,,,RSSSF,rsssf:gbis79:332,,vitória do Desportivo de Gabú sem placar conhecido (a página diz só quem venceu)
-1978-79-0108,1978/79,Fase única,,18,1979-03-24,,Os Balantas de Mansôa,Atlético de Bissorã,,,,,vit_m,,,,RSSSF,rsssf:gbis79:333,,vitória do Os Balantas de Mansôa sem placar conhecido (a página diz só quem venceu)
-1978-79-0109,1978/79,Fase única,,18,1979-03-24,,FC Quínara,Ajuda Sport Clube,,,,,vit_m,,,,RSSSF,rsssf:gbis79:334,,vitória do FC Quínara sem placar conhecido (a página diz só quem venceu)
+1978-79-0102,1978/79,Fase única,,18,,,Mavegro FC,Estrela Negra de Bissau,,,,,vit_v,,,,RSSSF,rsssf:gbis79:327,,vitória do Estrela Negra de Bissau sem placar conhecido (a página diz só quem venceu); data entre 24/03/1979 e 25/03/1979 (a página dá só o intervalo)
+1978-79-0103,1978/79,Fase única,,18,,,UDIB,Sporting da Guiné-Bissau,,,,,vit_v,,,,RSSSF,rsssf:gbis79:328,,vitória do Sporting da Guiné-Bissau sem placar conhecido (a página diz só quem venceu); data entre 24/03/1979 e 25/03/1979 (a página dá só o intervalo)
+1978-79-0104,1978/79,Fase única,,18,,,Benfica de Bissau,Estrela Negra de Bolama,,,,,emp,,,,RSSSF,rsssf:gbis79:329,,empate sem placar conhecido (a página diz só que foi empate); data entre 24/03/1979 e 25/03/1979 (a página dá só o intervalo)
+1978-79-0105,1978/79,Fase única,,18,,,FC Canchungo,FC Tombali,,,,,emp,,,,RSSSF,rsssf:gbis79:330,,empate sem placar conhecido (a página diz só que foi empate); data entre 24/03/1979 e 25/03/1979 (a página dá só o intervalo)
+1978-79-0106,1978/79,Fase única,,18,,,Nuno Tristão de Bula,Desportivo de Farim,,,,,emp,,,,RSSSF,rsssf:gbis79:331,,empate sem placar conhecido (a página diz só que foi empate); data entre 24/03/1979 e 25/03/1979 (a página dá só o intervalo)
+1978-79-0107,1978/79,Fase única,,18,,,Desportivo de Gabú,Sporting de Bafatá,,,,,vit_m,,,,RSSSF,rsssf:gbis79:332,,vitória do Desportivo de Gabú sem placar conhecido (a página diz só quem venceu); data entre 24/03/1979 e 25/03/1979 (a página dá só o intervalo)
+1978-79-0108,1978/79,Fase única,,18,,,Os Balantas de Mansôa,Atlético de Bissorã,,,,,vit_m,,,,RSSSF,rsssf:gbis79:333,,vitória do Os Balantas de Mansôa sem placar conhecido (a página diz só quem venceu); data entre 24/03/1979 e 25/03/1979 (a página dá só o intervalo)
+1978-79-0109,1978/79,Fase única,,18,,,FC Quínara,Ajuda Sport Clube,,,,,vit_m,,,,RSSSF,rsssf:gbis79:334,,vitória do FC Quínara sem placar conhecido (a página diz só quem venceu); data entre 24/03/1979 e 25/03/1979 (a página dá só o intervalo)
 1978-79-0110,1978/79,Fase única,,19,1979-04-01,,Atlético de Bissorã,Mavegro FC,,,,,vit_m,,,,RSSSF,rsssf:gbis79:337,,vitória do Atlético de Bissorã sem placar conhecido (a página diz só quem venceu)
 1978-79-0111,1978/79,Fase única,,19,1979-04-01,,Estrela Negra de Bissau,Benfica de Bissau,,,,,vit_m,,,,RSSSF,rsssf:gbis79:338,,vitória do Estrela Negra de Bissau sem placar conhecido (a página diz só quem venceu)
 1978-79-0112,1978/79,Fase única,,19,1979-04-01,,Estrela Negra de Bolama,FC Canchungo,,,,,vit_m,,,,RSSSF,rsssf:gbis79:339,,vitória do Estrela Negra de Bolama sem placar conhecido (a página diz só quem venceu)
@@ -833,14 +833,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1978-79-0115,1978/79,Fase única,,19,1979-04-01,,Sporting da Guiné-Bissau,Desportivo de Gabú,0,1,,,,,,,RSSSF,rsssf:gbis79:342,,
 1978-79-0116,1978/79,Fase única,,19,1979-04-01,,Sporting de Bafatá,FC Quínara,,,,,emp,,,,RSSSF,rsssf:gbis79:343,,empate sem placar conhecido (a página diz só que foi empate)
 1978-79-0117,1978/79,Fase única,,19,1979-04-01,,Ajuda Sport Clube,Os Balantas de Mansôa,,,,,vit_m,,,,RSSSF,rsssf:gbis79:344,,vitória do Ajuda Sport Clube sem placar conhecido (a página diz só quem venceu)
-1978-79-0118,1978/79,Fase única,,20,1979-04-07,,Benfica de Bissau,Mavegro FC,,,,,vit_m,,,,RSSSF,rsssf:gbis79:347,,vitória do Benfica de Bissau sem placar conhecido (a página diz só quem venceu)
-1978-79-0119,1978/79,Fase única,,20,1979-04-07,,FC Canchungo,Estrela Negra de Bissau,,,,,emp,,,,RSSSF,rsssf:gbis79:348,,empate sem placar conhecido (a página diz só que foi empate)
-1978-79-0120,1978/79,Fase única,,20,1979-04-07,,FC Quínara,Sporting da Guiné-Bissau,,,,,vit_v,,,,RSSSF,rsssf:gbis79:349,,vitória do Sporting da Guiné-Bissau sem placar conhecido (a página diz só quem venceu)
-1978-79-0121,1978/79,Fase única,,20,1979-04-07,,Nuno Tristão de Bula,Estrela Negra de Bolama,,,,,vit_m,,,,RSSSF,rsssf:gbis79:350,,vitória do Nuno Tristão de Bula sem placar conhecido (a página diz só quem venceu)
-1978-79-0122,1978/79,Fase única,,20,1979-04-07,,UDIB,FC Tombali,,,,,vit_v,,,,RSSSF,rsssf:gbis79:351,,vitória do FC Tombali sem placar conhecido (a página diz só quem venceu)
-1978-79-0123,1978/79,Fase única,,20,1979-04-07,,Desportivo de Gabú,Desportivo de Farim,,,,,vit_v,,,,RSSSF,rsssf:gbis79:352,,vitória do Desportivo de Farim sem placar conhecido (a página diz só quem venceu)
-1978-79-0124,1978/79,Fase única,,20,1979-04-07,,Os Balantas de Mansôa,Sporting de Bafatá,,,,,emp,,,,RSSSF,rsssf:gbis79:353,,empate sem placar conhecido (a página diz só que foi empate)
-1978-79-0125,1978/79,Fase única,,20,1979-04-07,,Ajuda Sport Clube,Atlético de Bissorã,,,,,vit_m,,,,RSSSF,rsssf:gbis79:354,,vitória do Ajuda Sport Clube sem placar conhecido (a página diz só quem venceu)
+1978-79-0118,1978/79,Fase única,,20,,,Benfica de Bissau,Mavegro FC,,,,,vit_m,,,,RSSSF,rsssf:gbis79:347,,vitória do Benfica de Bissau sem placar conhecido (a página diz só quem venceu); data entre 07/04/1979 e 08/04/1979 (a página dá só o intervalo)
+1978-79-0119,1978/79,Fase única,,20,,,FC Canchungo,Estrela Negra de Bissau,,,,,emp,,,,RSSSF,rsssf:gbis79:348,,empate sem placar conhecido (a página diz só que foi empate); data entre 07/04/1979 e 08/04/1979 (a página dá só o intervalo)
+1978-79-0120,1978/79,Fase única,,20,,,FC Quínara,Sporting da Guiné-Bissau,,,,,vit_v,,,,RSSSF,rsssf:gbis79:349,,vitória do Sporting da Guiné-Bissau sem placar conhecido (a página diz só quem venceu); data entre 07/04/1979 e 08/04/1979 (a página dá só o intervalo)
+1978-79-0121,1978/79,Fase única,,20,,,Nuno Tristão de Bula,Estrela Negra de Bolama,,,,,vit_m,,,,RSSSF,rsssf:gbis79:350,,vitória do Nuno Tristão de Bula sem placar conhecido (a página diz só quem venceu); data entre 07/04/1979 e 08/04/1979 (a página dá só o intervalo)
+1978-79-0122,1978/79,Fase única,,20,,,UDIB,FC Tombali,,,,,vit_v,,,,RSSSF,rsssf:gbis79:351,,vitória do FC Tombali sem placar conhecido (a página diz só quem venceu); data entre 07/04/1979 e 08/04/1979 (a página dá só o intervalo)
+1978-79-0123,1978/79,Fase única,,20,,,Desportivo de Gabú,Desportivo de Farim,,,,,vit_v,,,,RSSSF,rsssf:gbis79:352,,vitória do Desportivo de Farim sem placar conhecido (a página diz só quem venceu); data entre 07/04/1979 e 08/04/1979 (a página dá só o intervalo)
+1978-79-0124,1978/79,Fase única,,20,,,Os Balantas de Mansôa,Sporting de Bafatá,,,,,emp,,,,RSSSF,rsssf:gbis79:353,,empate sem placar conhecido (a página diz só que foi empate); data entre 07/04/1979 e 08/04/1979 (a página dá só o intervalo)
+1978-79-0125,1978/79,Fase única,,20,,,Ajuda Sport Clube,Atlético de Bissorã,,,,,vit_m,,,,RSSSF,rsssf:gbis79:354,,vitória do Ajuda Sport Clube sem placar conhecido (a página diz só quem venceu); data entre 07/04/1979 e 08/04/1979 (a página dá só o intervalo)
 1978-79-0126,1978/79,Fase única,,21,1979-04-14,,Mavegro FC,FC Canchungo,1,2,,,,,,,RSSSF,rsssf:gbis79:358,,
 1978-79-0127,1978/79,Fase única,,21,1979-04-15,,Estrela Negra de Bissau,Nuno Tristão de Bula,3,1,,,,,,,RSSSF,rsssf:gbis79:360,,
 1978-79-0128,1978/79,Fase única,,21,1979-04-15,,Atlético de Bissorã,Benfica de Bissau,1,1,,,,,,,RSSSF,rsssf:gbis79:361,,
@@ -1142,22 +1142,22 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1979-80-0215,1979/80,Fase única,,27,1980-05-25,,FC Tombali,FC Canchungo,3,0,,,awd,,,,RSSSF,rsssf:gbis80:455,,decidido fora de campo; awarded 3-0; FC Canchungo dns
 1979-80-0216,1979/80,Fase única,,27,1980-05-25,,Sporting de Bafatá,Desportivo de Farim,0,2,,,,,,,RSSSF,rsssf:gbis80:456,,
 1979-80-0217,1979/80,Fase única,,27,1980-05-25,,UDIB,Estrela Negra de Bissau,1,0,,,,,,,RSSSF,rsssf:gbis80:457,,
-1979-80-0218,1979/80,Fase única,,28,1980-05-31,,Benfica de Bissau,FC Quínara,1,1,,,,,,,RSSSF,rsssf:gbis80:460,,
-1979-80-0219,1979/80,Fase única,,28,1980-05-31,,Estrela Negra de Bolama,Nuno Tristão de Bula,3,0,,,awd,,,,RSSSF,rsssf:gbis80:461,,decidido fora de campo; awarded 3-0; Bula FC dns
-1979-80-0220,1979/80,Fase única,,28,1980-05-31,,Atlético de Bissorã,Os Balantas de Mansôa,3,0,,,,,,,RSSSF,rsssf:gbis80:462,,
-1979-80-0221,1979/80,Fase única,,28,1980-05-31,,Mavegro FC,Ajuda Sport Clube,1,2,,,,,,,RSSSF,rsssf:gbis80:463,,
-1979-80-0222,1979/80,Fase única,,28,1980-05-31,,FC Canchungo,Sporting da Guiné-Bissau,3,2,,,,,,,RSSSF,rsssf:gbis80:464,,
-1979-80-0223,1979/80,Fase única,,28,1980-05-31,,Estrela Negra de Bissau,FC Tombali,3,0,,,awd,,,,RSSSF,rsssf:gbis80:465,,decidido fora de campo; awarded 3-0; FC Tombali dns
-1979-80-0224,1979/80,Fase única,,28,1980-05-31,,Desportivo de Farim,UDIB,0,1,,,,,,,RSSSF,rsssf:gbis80:466,,
-1979-80-0225,1979/80,Fase única,,28,1980-05-31,,Sporting de Bafatá,Desportivo de Gabú,2,0,,,,,,,RSSSF,rsssf:gbis80:467,,
-1979-80-0226,1979/80,Fase única,,29,1980-06-07,,Benfica de Bissau,Desportivo de Gabú,0,0,,,,,,,RSSSF,rsssf:gbis80:471,,
-1979-80-0227,1979/80,Fase única,,29,1980-06-07,,FC Quínara,Estrela Negra de Bolama,3,0,,,awd,,,,RSSSF,rsssf:gbis80:472,,decidido fora de campo; awarded 3-0; EN Bolama dns
-1979-80-0228,1979/80,Fase única,,29,1980-06-07,,Nuno Tristão de Bula,Atlético de Bissorã,6,0,,,,,,,RSSSF,rsssf:gbis80:473,,
-1979-80-0229,1979/80,Fase única,,29,1980-06-07,,Os Balantas de Mansôa,Mavegro FC,3,2,,,,,,,RSSSF,rsssf:gbis80:474,,
-1979-80-0230,1979/80,Fase única,,29,1980-06-07,,Ajuda Sport Clube,FC Canchungo,2,0,,,,,,,RSSSF,rsssf:gbis80:475,,
-1979-80-0231,1979/80,Fase única,,29,1980-06-07,,Sporting da Guiné-Bissau,Estrela Negra de Bissau,1,1,,,,,,,RSSSF,rsssf:gbis80:476,,
-1979-80-0232,1979/80,Fase única,,29,1980-06-07,,FC Tombali,Desportivo de Farim,3,0,,,awd,,,,RSSSF,rsssf:gbis80:477,,decidido fora de campo; awarded 3-0; Desp. Farim dns
-1979-80-0233,1979/80,Fase única,,29,1980-06-07,,UDIB,Sporting de Bafatá,,,,,n/p,,,,RSSSF,rsssf:gbis80:478,,rained off
+1979-80-0218,1979/80,Fase única,,28,,,Benfica de Bissau,FC Quínara,1,1,,,,,,,RSSSF,rsssf:gbis80:460,,data entre 31/05/1980 e 01/06/1980 (a página dá só o intervalo)
+1979-80-0219,1979/80,Fase única,,28,,,Estrela Negra de Bolama,Nuno Tristão de Bula,3,0,,,awd,,,,RSSSF,rsssf:gbis80:461,,decidido fora de campo; awarded 3-0; Bula FC dns; data entre 31/05/1980 e 01/06/1980 (a página dá só o intervalo)
+1979-80-0220,1979/80,Fase única,,28,,,Atlético de Bissorã,Os Balantas de Mansôa,3,0,,,,,,,RSSSF,rsssf:gbis80:462,,data entre 31/05/1980 e 01/06/1980 (a página dá só o intervalo)
+1979-80-0221,1979/80,Fase única,,28,,,Mavegro FC,Ajuda Sport Clube,1,2,,,,,,,RSSSF,rsssf:gbis80:463,,data entre 31/05/1980 e 01/06/1980 (a página dá só o intervalo)
+1979-80-0222,1979/80,Fase única,,28,,,FC Canchungo,Sporting da Guiné-Bissau,3,2,,,,,,,RSSSF,rsssf:gbis80:464,,data entre 31/05/1980 e 01/06/1980 (a página dá só o intervalo)
+1979-80-0223,1979/80,Fase única,,28,,,Estrela Negra de Bissau,FC Tombali,3,0,,,awd,,,,RSSSF,rsssf:gbis80:465,,decidido fora de campo; awarded 3-0; FC Tombali dns; data entre 31/05/1980 e 01/06/1980 (a página dá só o intervalo)
+1979-80-0224,1979/80,Fase única,,28,,,Desportivo de Farim,UDIB,0,1,,,,,,,RSSSF,rsssf:gbis80:466,,data entre 31/05/1980 e 01/06/1980 (a página dá só o intervalo)
+1979-80-0225,1979/80,Fase única,,28,,,Sporting de Bafatá,Desportivo de Gabú,2,0,,,,,,,RSSSF,rsssf:gbis80:467,,data entre 31/05/1980 e 01/06/1980 (a página dá só o intervalo)
+1979-80-0226,1979/80,Fase única,,29,,,Benfica de Bissau,Desportivo de Gabú,0,0,,,,,,,RSSSF,rsssf:gbis80:471,,data entre 07/06/1980 e 08/06/1980 (a página dá só o intervalo)
+1979-80-0227,1979/80,Fase única,,29,,,FC Quínara,Estrela Negra de Bolama,3,0,,,awd,,,,RSSSF,rsssf:gbis80:472,,decidido fora de campo; awarded 3-0; EN Bolama dns; data entre 07/06/1980 e 08/06/1980 (a página dá só o intervalo)
+1979-80-0228,1979/80,Fase única,,29,,,Nuno Tristão de Bula,Atlético de Bissorã,6,0,,,,,,,RSSSF,rsssf:gbis80:473,,data entre 07/06/1980 e 08/06/1980 (a página dá só o intervalo)
+1979-80-0229,1979/80,Fase única,,29,,,Os Balantas de Mansôa,Mavegro FC,3,2,,,,,,,RSSSF,rsssf:gbis80:474,,data entre 07/06/1980 e 08/06/1980 (a página dá só o intervalo)
+1979-80-0230,1979/80,Fase única,,29,,,Ajuda Sport Clube,FC Canchungo,2,0,,,,,,,RSSSF,rsssf:gbis80:475,,data entre 07/06/1980 e 08/06/1980 (a página dá só o intervalo)
+1979-80-0231,1979/80,Fase única,,29,,,Sporting da Guiné-Bissau,Estrela Negra de Bissau,1,1,,,,,,,RSSSF,rsssf:gbis80:476,,data entre 07/06/1980 e 08/06/1980 (a página dá só o intervalo)
+1979-80-0232,1979/80,Fase única,,29,,,FC Tombali,Desportivo de Farim,3,0,,,awd,,,,RSSSF,rsssf:gbis80:477,,decidido fora de campo; awarded 3-0; Desp. Farim dns; data entre 07/06/1980 e 08/06/1980 (a página dá só o intervalo)
+1979-80-0233,1979/80,Fase única,,29,,,UDIB,Sporting de Bafatá,,,,,n/p,,,,RSSSF,rsssf:gbis80:478,,rained off; data entre 07/06/1980 e 08/06/1980 (a página dá só o intervalo)
 1979-80-0234,1979/80,Fase única,,29,1980-06-12,,UDIB,Sporting de Bafatá,2,0,,,,,,,RSSSF,rsssf:gbis80:480,,
 1979-80-0235,1979/80,Fase única,,30,1980-06-14,,Estrela Negra de Bolama,Benfica de Bissau,1,2,,,,,,,RSSSF,rsssf:gbis80:484,,
 1979-80-0236,1979/80,Fase única,,30,1980-06-14,,Mavegro FC,Nuno Tristão de Bula,3,0,,,,,,,RSSSF,rsssf:gbis80:485,,
@@ -1167,20 +1167,20 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1979-80-0240,1979/80,Fase única,,30,1980-06-15,,Sporting de Bafatá,FC Tombali,3,0,,,awd,,,,RSSSF,rsssf:gbis80:490,,decidido fora de campo; awarded 3-0; FC Tombali dns
 1979-80-0241,1979/80,Fase única,,30,1980-06-15,,Desportivo de Gabú,UDIB,1,2,,,,,,,RSSSF,rsssf:gbis80:491,,
 1979-80-0242,1979/80,Fase única,,30,1980-06-15,,Estrela Negra de Bissau,Ajuda Sport Clube,1,4,,,,,,,RSSSF,rsssf:gbis80:492,,
-1980-81-0001,1980/81,Fase única,,1,1980-10-25,,FC Canchungo,UDIB,4,2,,,,,,,RSSSF,rsssf:gbis81:67,,
-1980-81-0002,1980/81,Fase única,,1,1980-10-25,,FC Tombali,Ajuda Sport Clube,3,0,,,awd,,,,RSSSF,rsssf:gbis81:68,,decidido fora de campo; awarded 3-0; Ajuda SC dns
-1980-81-0003,1980/81,Fase única,,1,1980-10-25,,Estrela Negra de Bissau,Os Balantas de Mansôa,2,1,,,,,,,RSSSF,rsssf:gbis81:69,,
-1980-81-0004,1980/81,Fase única,,1,1980-10-25,,Benfica de Bissau,Desportivo de Farim,1,1,,,,,,,RSSSF,rsssf:gbis81:70,,
-1980-81-0005,1980/81,Fase única,,1,1980-10-25,,Estrela Negra de Bolama,Mavegro FC,0,2,,,,,,,RSSSF,rsssf:gbis81:71,,
-1980-81-0006,1980/81,Fase única,,1,1980-10-25,,Sporting da Guiné-Bissau,FC Quínara,2,2,,,,,,,RSSSF,rsssf:gbis81:72,,
-1980-81-0007,1980/81,Fase única,,1,1980-10-25,,Desportivo de Gabú,Nuno Tristão de Bula,1,1,,,,,,,RSSSF,rsssf:gbis81:73,,
-1980-81-0008,1980/81,Fase única,,2,1980-11-01,,UDIB,Desportivo de Gabú,2,0,,,,,,,RSSSF,rsssf:gbis81:76,,
-1980-81-0009,1980/81,Fase única,,2,1980-11-01,,Ajuda Sport Clube,FC Canchungo,0,0,,,,,,,RSSSF,rsssf:gbis81:77,,
-1980-81-0010,1980/81,Fase única,,2,1980-11-01,,Os Balantas de Mansôa,FC Tombali,3,0,,,awd,,,,RSSSF,rsssf:gbis81:78,,decidido fora de campo; awarded 3-0; FC Tombali dns
-1980-81-0011,1980/81,Fase única,,2,1980-11-01,,Desportivo de Farim,Estrela Negra de Bissau,0,7,,,,,,,RSSSF,rsssf:gbis81:79,,
-1980-81-0012,1980/81,Fase única,,2,1980-11-01,,Mavegro FC,Benfica de Bissau,1,1,,,,,,,RSSSF,rsssf:gbis81:80,,
-1980-81-0013,1980/81,Fase única,,2,1980-11-01,,FC Quínara,Estrela Negra de Bolama,1,1,,,,,,,RSSSF,rsssf:gbis81:81,,
-1980-81-0014,1980/81,Fase única,,2,1980-11-01,,Nuno Tristão de Bula,Sporting da Guiné-Bissau,2,0,,,,,,,RSSSF,rsssf:gbis81:82,,
+1980-81-0001,1980/81,Fase única,,1,,,FC Canchungo,UDIB,4,2,,,,,,,RSSSF,rsssf:gbis81:67,,data entre 25/10/1980 e 26/10/1980 (a página dá só o intervalo)
+1980-81-0002,1980/81,Fase única,,1,,,FC Tombali,Ajuda Sport Clube,3,0,,,awd,,,,RSSSF,rsssf:gbis81:68,,decidido fora de campo; awarded 3-0; Ajuda SC dns; data entre 25/10/1980 e 26/10/1980 (a página dá só o intervalo)
+1980-81-0003,1980/81,Fase única,,1,,,Estrela Negra de Bissau,Os Balantas de Mansôa,2,1,,,,,,,RSSSF,rsssf:gbis81:69,,data entre 25/10/1980 e 26/10/1980 (a página dá só o intervalo)
+1980-81-0004,1980/81,Fase única,,1,,,Benfica de Bissau,Desportivo de Farim,1,1,,,,,,,RSSSF,rsssf:gbis81:70,,data entre 25/10/1980 e 26/10/1980 (a página dá só o intervalo)
+1980-81-0005,1980/81,Fase única,,1,,,Estrela Negra de Bolama,Mavegro FC,0,2,,,,,,,RSSSF,rsssf:gbis81:71,,data entre 25/10/1980 e 26/10/1980 (a página dá só o intervalo)
+1980-81-0006,1980/81,Fase única,,1,,,Sporting da Guiné-Bissau,FC Quínara,2,2,,,,,,,RSSSF,rsssf:gbis81:72,,data entre 25/10/1980 e 26/10/1980 (a página dá só o intervalo)
+1980-81-0007,1980/81,Fase única,,1,,,Desportivo de Gabú,Nuno Tristão de Bula,1,1,,,,,,,RSSSF,rsssf:gbis81:73,,data entre 25/10/1980 e 26/10/1980 (a página dá só o intervalo)
+1980-81-0008,1980/81,Fase única,,2,,,UDIB,Desportivo de Gabú,2,0,,,,,,,RSSSF,rsssf:gbis81:76,,data entre 01/11/1980 e 02/11/1980 (a página dá só o intervalo)
+1980-81-0009,1980/81,Fase única,,2,,,Ajuda Sport Clube,FC Canchungo,0,0,,,,,,,RSSSF,rsssf:gbis81:77,,data entre 01/11/1980 e 02/11/1980 (a página dá só o intervalo)
+1980-81-0010,1980/81,Fase única,,2,,,Os Balantas de Mansôa,FC Tombali,3,0,,,awd,,,,RSSSF,rsssf:gbis81:78,,decidido fora de campo; awarded 3-0; FC Tombali dns; data entre 01/11/1980 e 02/11/1980 (a página dá só o intervalo)
+1980-81-0011,1980/81,Fase única,,2,,,Desportivo de Farim,Estrela Negra de Bissau,0,7,,,,,,,RSSSF,rsssf:gbis81:79,,data entre 01/11/1980 e 02/11/1980 (a página dá só o intervalo)
+1980-81-0012,1980/81,Fase única,,2,,,Mavegro FC,Benfica de Bissau,1,1,,,,,,,RSSSF,rsssf:gbis81:80,,data entre 01/11/1980 e 02/11/1980 (a página dá só o intervalo)
+1980-81-0013,1980/81,Fase única,,2,,,FC Quínara,Estrela Negra de Bolama,1,1,,,,,,,RSSSF,rsssf:gbis81:81,,data entre 01/11/1980 e 02/11/1980 (a página dá só o intervalo)
+1980-81-0014,1980/81,Fase única,,2,,,Nuno Tristão de Bula,Sporting da Guiné-Bissau,2,0,,,,,,,RSSSF,rsssf:gbis81:82,,data entre 01/11/1980 e 02/11/1980 (a página dá só o intervalo)
 1980-81-0015,1980/81,Fase única,,3,1980-11-09,,Benfica de Bissau,FC Quínara,3,0,,,,,,,RSSSF,rsssf:gbis81:109,,
 1980-81-0016,1980/81,Fase única,,3,1980-11-10,,Estrela Negra de Bissau,Mavegro FC,0,0,,,,,,,RSSSF,rsssf:gbis81:111,,
 1980-81-0017,1980/81,Fase única,,7,1980-12-13,,Ajuda Sport Clube,Mavegro FC,1,0,,,,,,,RSSSF,rsssf:gbis81:159,,
@@ -1211,12 +1211,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1980-81-0042,1980/81,Fase única,,10,1981-01-04,,Benfica de Bissau,FC Canchungo,2,0,,,,,,,RSSSF,rsssf:gbis81:216,,
 1980-81-0043,1980/81,Fase única,,10,1981-01-04,,Estrela Negra de Bissau,FC Tombali,4,1,,,,,,,RSSSF,rsssf:gbis81:217,,
 1980-81-0044,1980/81,Fase única,,10,1981-01-05,,Sporting da Guiné-Bissau,Ajuda Sport Clube,1,2,,,,,,,RSSSF,rsssf:gbis81:219,,
-1980-81-0045,1980/81,Fase única,,11,1981-01-10,,Mavegro FC,FC Quínara,0,0,,,,,,,RSSSF,rsssf:gbis81:223,,
-1980-81-0046,1980/81,Fase única,,11,1981-01-10,,Desportivo de Farim,Nuno Tristão de Bula,2,1,,,,,,,RSSSF,rsssf:gbis81:224,,
-1980-81-0047,1980/81,Fase única,,11,1981-01-10,,Os Balantas de Mansôa,Sporting da Guiné-Bissau,0,2,,,,,,,RSSSF,rsssf:gbis81:225,,
-1980-81-0048,1980/81,Fase única,,11,1981-01-10,,Ajuda Sport Clube,Estrela Negra de Bolama,3,0,,,,,,,RSSSF,rsssf:gbis81:226,,
-1980-81-0049,1980/81,Fase única,,11,1981-01-10,,UDIB,Benfica de Bissau,0,2,,,,,,,RSSSF,rsssf:gbis81:227,,
-1980-81-0050,1980/81,Fase única,,11,1981-01-10,,Desportivo de Gabú,FC Tombali,3,1,,,,,,,RSSSF,rsssf:gbis81:228,,
+1980-81-0045,1980/81,Fase única,,11,,,Mavegro FC,FC Quínara,0,0,,,,,,,RSSSF,rsssf:gbis81:223,,data entre 10/01/1981 e 11/01/1981 (a página dá só o intervalo)
+1980-81-0046,1980/81,Fase única,,11,,,Desportivo de Farim,Nuno Tristão de Bula,2,1,,,,,,,RSSSF,rsssf:gbis81:224,,data entre 10/01/1981 e 11/01/1981 (a página dá só o intervalo)
+1980-81-0047,1980/81,Fase única,,11,,,Os Balantas de Mansôa,Sporting da Guiné-Bissau,0,2,,,,,,,RSSSF,rsssf:gbis81:225,,data entre 10/01/1981 e 11/01/1981 (a página dá só o intervalo)
+1980-81-0048,1980/81,Fase única,,11,,,Ajuda Sport Clube,Estrela Negra de Bolama,3,0,,,,,,,RSSSF,rsssf:gbis81:226,,data entre 10/01/1981 e 11/01/1981 (a página dá só o intervalo)
+1980-81-0049,1980/81,Fase única,,11,,,UDIB,Benfica de Bissau,0,2,,,,,,,RSSSF,rsssf:gbis81:227,,data entre 10/01/1981 e 11/01/1981 (a página dá só o intervalo)
+1980-81-0050,1980/81,Fase única,,11,,,Desportivo de Gabú,FC Tombali,3,1,,,,,,,RSSSF,rsssf:gbis81:228,,data entre 10/01/1981 e 11/01/1981 (a página dá só o intervalo)
 1980-81-0051,1980/81,Fase única,,11,1981-04-08,,FC Canchungo,Estrela Negra de Bissau,0,0,,,,,,,RSSSF,rsssf:gbis81:230,,
 1980-81-0052,1980/81,Fase única,,12,1981-02-21,,Sporting da Guiné-Bissau,Desportivo de Farim,1,0,,,,,,,RSSSF,rsssf:gbis81:234,,
 1980-81-0053,1980/81,Fase única,,12,1981-02-22,,Desportivo de Gabú,FC Quínara,3,0,,,,,,,RSSSF,rsssf:gbis81:236,,
@@ -1225,13 +1225,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1980-81-0056,1980/81,Fase única,,12,1981-02-22,,FC Tombali,FC Canchungo,3,0,,,awd,,,,RSSSF,rsssf:gbis81:239,,decidido fora de campo; awarded 3-0; FC Canchungo dns
 1980-81-0057,1980/81,Fase única,,12,1981-02-22,,Estrela Negra de Bissau,UDIB,1,1,,,,,,,RSSSF,rsssf:gbis81:240,,
 1980-81-0058,1980/81,Fase única,,12,1981-02-23,,Benfica de Bissau,Ajuda Sport Clube,1,0,,,,,,,RSSSF,rsssf:gbis81:242,,
-1980-81-0059,1980/81,Fase única,,13,1981-02-28,,FC Quínara,Nuno Tristão de Bula,0,0,,,,,,,RSSSF,rsssf:gbis81:245,,
-1980-81-0060,1980/81,Fase única,,13,1981-02-28,,Mavegro FC,Sporting da Guiné-Bissau,2,3,,,,,,,RSSSF,rsssf:gbis81:246,,
-1980-81-0061,1980/81,Fase única,,13,1981-02-28,,Desportivo de Farim,Estrela Negra de Bolama,4,4,,,,,,,RSSSF,rsssf:gbis81:247,,
-1980-81-0062,1980/81,Fase única,,13,1981-02-28,,Os Balantas de Mansôa,Benfica de Bissau,0,2,,,,,,,RSSSF,rsssf:gbis81:248,,
-1980-81-0063,1980/81,Fase única,,13,1981-02-28,,Ajuda Sport Clube,Estrela Negra de Bissau,1,1,,,,,,,RSSSF,rsssf:gbis81:249,,
-1980-81-0064,1980/81,Fase única,,13,1981-02-28,,UDIB,FC Tombali,3,0,,,awd,,,,RSSSF,rsssf:gbis81:250,,decidido fora de campo; awarded 3-0; FC Tombali dns
-1980-81-0065,1980/81,Fase única,,13,1981-02-28,,FC Canchungo,Desportivo de Gabú,1,2,,,,,,,RSSSF,rsssf:gbis81:251,,
+1980-81-0059,1980/81,Fase única,,13,,,FC Quínara,Nuno Tristão de Bula,0,0,,,,,,,RSSSF,rsssf:gbis81:245,,data entre 28/02/1981 e 01/03/1981 (a página dá só o intervalo)
+1980-81-0060,1980/81,Fase única,,13,,,Mavegro FC,Sporting da Guiné-Bissau,2,3,,,,,,,RSSSF,rsssf:gbis81:246,,data entre 28/02/1981 e 01/03/1981 (a página dá só o intervalo)
+1980-81-0061,1980/81,Fase única,,13,,,Desportivo de Farim,Estrela Negra de Bolama,4,4,,,,,,,RSSSF,rsssf:gbis81:247,,data entre 28/02/1981 e 01/03/1981 (a página dá só o intervalo)
+1980-81-0062,1980/81,Fase única,,13,,,Os Balantas de Mansôa,Benfica de Bissau,0,2,,,,,,,RSSSF,rsssf:gbis81:248,,data entre 28/02/1981 e 01/03/1981 (a página dá só o intervalo)
+1980-81-0063,1980/81,Fase única,,13,,,Ajuda Sport Clube,Estrela Negra de Bissau,1,1,,,,,,,RSSSF,rsssf:gbis81:249,,data entre 28/02/1981 e 01/03/1981 (a página dá só o intervalo)
+1980-81-0064,1980/81,Fase única,,13,,,UDIB,FC Tombali,3,0,,,awd,,,,RSSSF,rsssf:gbis81:250,,decidido fora de campo; awarded 3-0; FC Tombali dns; data entre 28/02/1981 e 01/03/1981 (a página dá só o intervalo)
+1980-81-0065,1980/81,Fase única,,13,,,FC Canchungo,Desportivo de Gabú,1,2,,,,,,,RSSSF,rsssf:gbis81:251,,data entre 28/02/1981 e 01/03/1981 (a página dá só o intervalo)
 1980-81-0066,1980/81,Fase única,,14,1981-03-07,,UDIB,FC Canchungo,3,0,,,,,,,RSSSF,rsssf:gbis81:272,,
 1980-81-0067,1980/81,Fase única,,14,1981-03-08,,Os Balantas de Mansôa,Estrela Negra de Bissau,1,0,,,,,,,RSSSF,rsssf:gbis81:274,,
 1980-81-0068,1980/81,Fase única,,14,1981-03-08,,Desportivo de Farim,Benfica de Bissau,1,4,,,,,,,RSSSF,rsssf:gbis81:275,,
@@ -1240,13 +1240,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1980-81-0071,1980/81,Fase única,,14,1981-03-08,,Mavegro FC,Estrela Negra de Bolama,,,,,abd,,,,RSSSF,rsssf:gbis81:278,,abandonado ou suspenso; não vale na tabela; 1-0 abd
 1980-81-0072,1980/81,Fase única,,14,1981-03-09,,Ajuda Sport Clube,FC Tombali,0,1,,,,,,,RSSSF,rsssf:gbis81:280,,
 1980-81-0073,1980/81,Fase única,,14,1981-04-08,,Mavegro FC,Estrela Negra de Bolama,0,0,,,,,,,RSSSF,rsssf:gbis81:282,,replay
-1980-81-0074,1980/81,Fase única,,15,1981-03-14,,Desportivo de Gabú,UDIB,0,3,,,,,,,RSSSF,rsssf:gbis81:285,,
-1980-81-0075,1980/81,Fase única,,15,1981-03-14,,FC Canchungo,Ajuda Sport Clube,1,0,,,,,,,RSSSF,rsssf:gbis81:286,,
-1980-81-0076,1980/81,Fase única,,15,1981-03-14,,FC Tombali,Os Balantas de Mansôa,2,0,,,,,,,RSSSF,rsssf:gbis81:287,,
-1980-81-0077,1980/81,Fase única,,15,1981-03-14,,Estrela Negra de Bissau,Desportivo de Farim,4,2,,,,,,,RSSSF,rsssf:gbis81:288,,
-1980-81-0078,1980/81,Fase única,,15,1981-03-14,,Benfica de Bissau,Mavegro FC,0,0,,,,,,,RSSSF,rsssf:gbis81:289,,
-1980-81-0079,1980/81,Fase única,,15,1981-03-14,,Estrela Negra de Bolama,FC Quínara,3,3,,,,,,,RSSSF,rsssf:gbis81:290,,
-1980-81-0080,1980/81,Fase única,,15,1981-03-14,,Sporting da Guiné-Bissau,Nuno Tristão de Bula,1,1,,,,,,,RSSSF,rsssf:gbis81:291,,
+1980-81-0074,1980/81,Fase única,,15,,,Desportivo de Gabú,UDIB,0,3,,,,,,,RSSSF,rsssf:gbis81:285,,data entre 14/03/1981 e 15/03/1981 (a página dá só o intervalo)
+1980-81-0075,1980/81,Fase única,,15,,,FC Canchungo,Ajuda Sport Clube,1,0,,,,,,,RSSSF,rsssf:gbis81:286,,data entre 14/03/1981 e 15/03/1981 (a página dá só o intervalo)
+1980-81-0076,1980/81,Fase única,,15,,,FC Tombali,Os Balantas de Mansôa,2,0,,,,,,,RSSSF,rsssf:gbis81:287,,data entre 14/03/1981 e 15/03/1981 (a página dá só o intervalo)
+1980-81-0077,1980/81,Fase única,,15,,,Estrela Negra de Bissau,Desportivo de Farim,4,2,,,,,,,RSSSF,rsssf:gbis81:288,,data entre 14/03/1981 e 15/03/1981 (a página dá só o intervalo)
+1980-81-0078,1980/81,Fase única,,15,,,Benfica de Bissau,Mavegro FC,0,0,,,,,,,RSSSF,rsssf:gbis81:289,,data entre 14/03/1981 e 15/03/1981 (a página dá só o intervalo)
+1980-81-0079,1980/81,Fase única,,15,,,Estrela Negra de Bolama,FC Quínara,3,3,,,,,,,RSSSF,rsssf:gbis81:290,,data entre 14/03/1981 e 15/03/1981 (a página dá só o intervalo)
+1980-81-0080,1980/81,Fase única,,15,,,Sporting da Guiné-Bissau,Nuno Tristão de Bula,1,1,,,,,,,RSSSF,rsssf:gbis81:291,,data entre 14/03/1981 e 15/03/1981 (a página dá só o intervalo)
 1980-81-0081,1980/81,Fase única,,16,1981-03-21,,Ajuda Sport Clube,UDIB,0,2,,,,,,,RSSSF,rsssf:gbis81:295,,
 1980-81-0082,1980/81,Fase única,,16,1981-03-22,,Os Balantas de Mansôa,FC Canchungo,0,1,,,,,,,RSSSF,rsssf:gbis81:297,,
 1980-81-0083,1980/81,Fase única,,16,1981-03-22,,Desportivo de Farim,FC Tombali,0,1,,,,,,,RSSSF,rsssf:gbis81:298,,
@@ -1254,13 +1254,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1980-81-0085,1980/81,Fase única,,16,1981-03-22,,Nuno Tristão de Bula,Estrela Negra de Bolama,1,0,,,,,,,RSSSF,rsssf:gbis81:300,,
 1980-81-0086,1980/81,Fase única,,16,1981-03-22,,Sporting da Guiné-Bissau,Desportivo de Gabú,1,3,,,,,,,RSSSF,rsssf:gbis81:301,,
 1980-81-0087,1980/81,Fase única,,16,1981-03-23,,Mavegro FC,Estrela Negra de Bissau,1,1,,,,,,,RSSSF,rsssf:gbis81:303,,
-1980-81-0088,1980/81,Fase única,,17,1981-03-28,,Desportivo de Gabú,Ajuda Sport Clube,2,1,,,,,,,RSSSF,rsssf:gbis81:324,,
-1980-81-0089,1980/81,Fase única,,17,1981-03-28,,UDIB,Os Balantas de Mansôa,0,0,,,,,,,RSSSF,rsssf:gbis81:325,,
-1980-81-0090,1980/81,Fase única,,17,1981-03-28,,FC Canchungo,Desportivo de Farim,0,0,,,,,,,RSSSF,rsssf:gbis81:326,,
-1980-81-0091,1980/81,Fase única,,17,1981-03-28,,FC Tombali,Mavegro FC,1,1,,,,,,,RSSSF,rsssf:gbis81:327,,
-1980-81-0092,1980/81,Fase única,,17,1981-03-28,,Estrela Negra de Bissau,FC Quínara,3,2,,,,,,,RSSSF,rsssf:gbis81:328,,
-1980-81-0093,1980/81,Fase única,,17,1981-03-28,,Benfica de Bissau,Nuno Tristão de Bula,1,0,,,,,,,RSSSF,rsssf:gbis81:329,,
-1980-81-0094,1980/81,Fase única,,17,1981-03-28,,Estrela Negra de Bolama,Sporting da Guiné-Bissau,2,2,,,,,,,RSSSF,rsssf:gbis81:330,,
+1980-81-0088,1980/81,Fase única,,17,,,Desportivo de Gabú,Ajuda Sport Clube,2,1,,,,,,,RSSSF,rsssf:gbis81:324,,data entre 28/03/1981 e 29/03/1981 (a página dá só o intervalo)
+1980-81-0089,1980/81,Fase única,,17,,,UDIB,Os Balantas de Mansôa,0,0,,,,,,,RSSSF,rsssf:gbis81:325,,data entre 28/03/1981 e 29/03/1981 (a página dá só o intervalo)
+1980-81-0090,1980/81,Fase única,,17,,,FC Canchungo,Desportivo de Farim,0,0,,,,,,,RSSSF,rsssf:gbis81:326,,data entre 28/03/1981 e 29/03/1981 (a página dá só o intervalo)
+1980-81-0091,1980/81,Fase única,,17,,,FC Tombali,Mavegro FC,1,1,,,,,,,RSSSF,rsssf:gbis81:327,,data entre 28/03/1981 e 29/03/1981 (a página dá só o intervalo)
+1980-81-0092,1980/81,Fase única,,17,,,Estrela Negra de Bissau,FC Quínara,3,2,,,,,,,RSSSF,rsssf:gbis81:328,,data entre 28/03/1981 e 29/03/1981 (a página dá só o intervalo)
+1980-81-0093,1980/81,Fase única,,17,,,Benfica de Bissau,Nuno Tristão de Bula,1,0,,,,,,,RSSSF,rsssf:gbis81:329,,data entre 28/03/1981 e 29/03/1981 (a página dá só o intervalo)
+1980-81-0094,1980/81,Fase única,,17,,,Estrela Negra de Bolama,Sporting da Guiné-Bissau,2,2,,,,,,,RSSSF,rsssf:gbis81:330,,data entre 28/03/1981 e 29/03/1981 (a página dá só o intervalo)
 1980-81-0095,1980/81,Fase única,,18,1981-04-04,,Sporting da Guiné-Bissau,Benfica de Bissau,0,2,,,,,,,RSSSF,rsssf:gbis81:334,,
 1980-81-0096,1980/81,Fase única,,18,1981-04-05,,Os Balantas de Mansôa,Ajuda Sport Clube,0,1,,,,,,,RSSSF,rsssf:gbis81:336,,
 1980-81-0097,1980/81,Fase única,,18,1981-04-05,,Desportivo de Farim,UDIB,1,2,,,,,,,RSSSF,rsssf:gbis81:337,,
@@ -1268,34 +1268,34 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1980-81-0099,1980/81,Fase única,,18,1981-04-05,,Nuno Tristão de Bula,Estrela Negra de Bissau,1,0,,,,,,,RSSSF,rsssf:gbis81:339,,
 1980-81-0100,1980/81,Fase única,,18,1981-04-05,,Estrela Negra de Bolama,Desportivo de Gabú,0,0,,,,,,,RSSSF,rsssf:gbis81:340,,
 1980-81-0101,1980/81,Fase única,,18,1981-04-05,,Mavegro FC,FC Canchungo,0,1,,,,,,,RSSSF,rsssf:gbis81:341,,
-1980-81-0102,1980/81,Fase única,,19,1981-04-11,,Desportivo de Gabú,Os Balantas de Mansôa,3,0,,,,,,,RSSSF,rsssf:gbis81:344,,
-1980-81-0103,1980/81,Fase única,,19,1981-04-11,,Ajuda Sport Clube,Desportivo de Farim,2,1,,,,,,,RSSSF,rsssf:gbis81:345,,
-1980-81-0104,1980/81,Fase única,,19,1981-04-11,,UDIB,Mavegro FC,0,1,,,,,,,RSSSF,rsssf:gbis81:346,,
-1980-81-0105,1980/81,Fase única,,19,1981-04-11,,FC Canchungo,FC Quínara,3,0,,,,,,,RSSSF,rsssf:gbis81:347,,
-1980-81-0106,1980/81,Fase única,,19,1981-04-11,,Estrela Negra de Bissau,Sporting da Guiné-Bissau,1,1,,,,,,,RSSSF,rsssf:gbis81:348,,
-1980-81-0107,1980/81,Fase única,,19,1981-04-11,,Benfica de Bissau,Estrela Negra de Bolama,4,0,,,,,,,RSSSF,rsssf:gbis81:349,,
-1980-81-0108,1980/81,Fase única,,19,1981-04-11,,FC Tombali,Nuno Tristão de Bula,3,0,,,awd,,,,RSSSF,rsssf:gbis81:350,,decidido fora de campo; awarded 3-0; Bula FC dns
-1980-81-0109,1980/81,Fase única,,20,1981-04-18,,Mavegro FC,Ajuda Sport Clube,1,1,,,,,,,RSSSF,rsssf:gbis81:353,,
-1980-81-0110,1980/81,Fase única,,20,1981-04-18,,Desportivo de Farim,Os Balantas de Mansôa,0,0,,,,,,,RSSSF,rsssf:gbis81:354,,
-1980-81-0111,1980/81,Fase única,,20,1981-04-18,,Nuno Tristão de Bula,FC Canchungo,2,2,,,,,,,RSSSF,rsssf:gbis81:355,,
-1980-81-0112,1980/81,Fase única,,20,1981-04-18,,Sporting da Guiné-Bissau,FC Tombali,2,2,,,,,,,RSSSF,rsssf:gbis81:356,,
-1980-81-0113,1980/81,Fase única,,20,1981-04-18,,Benfica de Bissau,Desportivo de Gabú,3,1,,,,,,,RSSSF,rsssf:gbis81:357,,
-1980-81-0114,1980/81,Fase única,,20,1981-04-18,,Estrela Negra de Bolama,Estrela Negra de Bissau,1,1,,,,,,,RSSSF,rsssf:gbis81:358,,
-1980-81-0115,1980/81,Fase única,,20,1981-04-18,,FC Quínara,UDIB,1,1,,,,,,,RSSSF,rsssf:gbis81:359,,
-1980-81-0116,1980/81,Fase única,,21,1981-04-25,,Os Balantas de Mansôa,Mavegro FC,0,1,,,,,,,RSSSF,rsssf:gbis81:362,,
-1980-81-0117,1980/81,Fase única,,21,1981-04-25,,Desportivo de Gabú,Desportivo de Farim,0,0,,,,,,,RSSSF,rsssf:gbis81:363,,
-1980-81-0118,1980/81,Fase única,,21,1981-04-25,,Ajuda Sport Clube,FC Quínara,0,0,,,,,,,RSSSF,rsssf:gbis81:364,,
-1980-81-0119,1980/81,Fase única,,21,1981-04-25,,UDIB,Nuno Tristão de Bula,1,1,,,,,,,RSSSF,rsssf:gbis81:365,,
-1980-81-0120,1980/81,Fase única,,21,1981-04-25,,FC Tombali,Estrela Negra de Bolama,1,1,,,,,,,RSSSF,rsssf:gbis81:366,,
-1980-81-0121,1980/81,Fase única,,21,1981-04-25,,Estrela Negra de Bissau,Benfica de Bissau,1,0,,,,,,,RSSSF,rsssf:gbis81:367,,
-1980-81-0122,1980/81,Fase única,,21,1981-04-25,,FC Canchungo,Sporting da Guiné-Bissau,1,0,,,,,,,RSSSF,rsssf:gbis81:368,,
-1980-81-0123,1980/81,Fase única,,22,1981-05-02,,Nuno Tristão de Bula,Ajuda Sport Clube,0,0,,,,,,,RSSSF,rsssf:gbis81:371,,0-0 abd; later result stood
-1980-81-0124,1980/81,Fase única,,22,1981-05-02,,Mavegro FC,Desportivo de Farim,1,0,,,,,,,RSSSF,rsssf:gbis81:372,,
-1980-81-0125,1980/81,Fase única,,22,1981-05-02,,FC Quínara,Os Balantas de Mansôa,0,0,,,,,,,RSSSF,rsssf:gbis81:373,,
-1980-81-0126,1980/81,Fase única,,22,1981-05-02,,Estrela Negra de Bolama,FC Canchungo,0,0,,,,,,,RSSSF,rsssf:gbis81:374,,
-1980-81-0127,1980/81,Fase única,,22,1981-05-02,,Benfica de Bissau,FC Tombali,1,0,,,,,,,RSSSF,rsssf:gbis81:375,,
-1980-81-0128,1980/81,Fase única,,22,1981-05-02,,Estrela Negra de Bissau,Desportivo de Gabú,2,0,,,,,,,RSSSF,rsssf:gbis81:376,,
-1980-81-0129,1980/81,Fase única,,22,1981-05-02,,Sporting da Guiné-Bissau,UDIB,0,2,,,,,,,RSSSF,rsssf:gbis81:377,,
+1980-81-0102,1980/81,Fase única,,19,,,Desportivo de Gabú,Os Balantas de Mansôa,3,0,,,,,,,RSSSF,rsssf:gbis81:344,,data entre 11/04/1981 e 12/04/1981 (a página dá só o intervalo)
+1980-81-0103,1980/81,Fase única,,19,,,Ajuda Sport Clube,Desportivo de Farim,2,1,,,,,,,RSSSF,rsssf:gbis81:345,,data entre 11/04/1981 e 12/04/1981 (a página dá só o intervalo)
+1980-81-0104,1980/81,Fase única,,19,,,UDIB,Mavegro FC,0,1,,,,,,,RSSSF,rsssf:gbis81:346,,data entre 11/04/1981 e 12/04/1981 (a página dá só o intervalo)
+1980-81-0105,1980/81,Fase única,,19,,,FC Canchungo,FC Quínara,3,0,,,,,,,RSSSF,rsssf:gbis81:347,,data entre 11/04/1981 e 12/04/1981 (a página dá só o intervalo)
+1980-81-0106,1980/81,Fase única,,19,,,Estrela Negra de Bissau,Sporting da Guiné-Bissau,1,1,,,,,,,RSSSF,rsssf:gbis81:348,,data entre 11/04/1981 e 12/04/1981 (a página dá só o intervalo)
+1980-81-0107,1980/81,Fase única,,19,,,Benfica de Bissau,Estrela Negra de Bolama,4,0,,,,,,,RSSSF,rsssf:gbis81:349,,data entre 11/04/1981 e 12/04/1981 (a página dá só o intervalo)
+1980-81-0108,1980/81,Fase única,,19,,,FC Tombali,Nuno Tristão de Bula,3,0,,,awd,,,,RSSSF,rsssf:gbis81:350,,decidido fora de campo; awarded 3-0; Bula FC dns; data entre 11/04/1981 e 12/04/1981 (a página dá só o intervalo)
+1980-81-0109,1980/81,Fase única,,20,,,Mavegro FC,Ajuda Sport Clube,1,1,,,,,,,RSSSF,rsssf:gbis81:353,,data entre 18/04/1981 e 19/04/1981 (a página dá só o intervalo)
+1980-81-0110,1980/81,Fase única,,20,,,Desportivo de Farim,Os Balantas de Mansôa,0,0,,,,,,,RSSSF,rsssf:gbis81:354,,data entre 18/04/1981 e 19/04/1981 (a página dá só o intervalo)
+1980-81-0111,1980/81,Fase única,,20,,,Nuno Tristão de Bula,FC Canchungo,2,2,,,,,,,RSSSF,rsssf:gbis81:355,,data entre 18/04/1981 e 19/04/1981 (a página dá só o intervalo)
+1980-81-0112,1980/81,Fase única,,20,,,Sporting da Guiné-Bissau,FC Tombali,2,2,,,,,,,RSSSF,rsssf:gbis81:356,,data entre 18/04/1981 e 19/04/1981 (a página dá só o intervalo)
+1980-81-0113,1980/81,Fase única,,20,,,Benfica de Bissau,Desportivo de Gabú,3,1,,,,,,,RSSSF,rsssf:gbis81:357,,data entre 18/04/1981 e 19/04/1981 (a página dá só o intervalo)
+1980-81-0114,1980/81,Fase única,,20,,,Estrela Negra de Bolama,Estrela Negra de Bissau,1,1,,,,,,,RSSSF,rsssf:gbis81:358,,data entre 18/04/1981 e 19/04/1981 (a página dá só o intervalo)
+1980-81-0115,1980/81,Fase única,,20,,,FC Quínara,UDIB,1,1,,,,,,,RSSSF,rsssf:gbis81:359,,data entre 18/04/1981 e 19/04/1981 (a página dá só o intervalo)
+1980-81-0116,1980/81,Fase única,,21,,,Os Balantas de Mansôa,Mavegro FC,0,1,,,,,,,RSSSF,rsssf:gbis81:362,,data entre 25/04/1981 e 26/04/1981 (a página dá só o intervalo)
+1980-81-0117,1980/81,Fase única,,21,,,Desportivo de Gabú,Desportivo de Farim,0,0,,,,,,,RSSSF,rsssf:gbis81:363,,data entre 25/04/1981 e 26/04/1981 (a página dá só o intervalo)
+1980-81-0118,1980/81,Fase única,,21,,,Ajuda Sport Clube,FC Quínara,0,0,,,,,,,RSSSF,rsssf:gbis81:364,,data entre 25/04/1981 e 26/04/1981 (a página dá só o intervalo)
+1980-81-0119,1980/81,Fase única,,21,,,UDIB,Nuno Tristão de Bula,1,1,,,,,,,RSSSF,rsssf:gbis81:365,,data entre 25/04/1981 e 26/04/1981 (a página dá só o intervalo)
+1980-81-0120,1980/81,Fase única,,21,,,FC Tombali,Estrela Negra de Bolama,1,1,,,,,,,RSSSF,rsssf:gbis81:366,,data entre 25/04/1981 e 26/04/1981 (a página dá só o intervalo)
+1980-81-0121,1980/81,Fase única,,21,,,Estrela Negra de Bissau,Benfica de Bissau,1,0,,,,,,,RSSSF,rsssf:gbis81:367,,data entre 25/04/1981 e 26/04/1981 (a página dá só o intervalo)
+1980-81-0122,1980/81,Fase única,,21,,,FC Canchungo,Sporting da Guiné-Bissau,1,0,,,,,,,RSSSF,rsssf:gbis81:368,,data entre 25/04/1981 e 26/04/1981 (a página dá só o intervalo)
+1980-81-0123,1980/81,Fase única,,22,,,Nuno Tristão de Bula,Ajuda Sport Clube,0,0,,,,,,,RSSSF,rsssf:gbis81:371,,0-0 abd; later result stood; data entre 02/05/1981 e 03/05/1981 (a página dá só o intervalo)
+1980-81-0124,1980/81,Fase única,,22,,,Mavegro FC,Desportivo de Farim,1,0,,,,,,,RSSSF,rsssf:gbis81:372,,data entre 02/05/1981 e 03/05/1981 (a página dá só o intervalo)
+1980-81-0125,1980/81,Fase única,,22,,,FC Quínara,Os Balantas de Mansôa,0,0,,,,,,,RSSSF,rsssf:gbis81:373,,data entre 02/05/1981 e 03/05/1981 (a página dá só o intervalo)
+1980-81-0126,1980/81,Fase única,,22,,,Estrela Negra de Bolama,FC Canchungo,0,0,,,,,,,RSSSF,rsssf:gbis81:374,,data entre 02/05/1981 e 03/05/1981 (a página dá só o intervalo)
+1980-81-0127,1980/81,Fase única,,22,,,Benfica de Bissau,FC Tombali,1,0,,,,,,,RSSSF,rsssf:gbis81:375,,data entre 02/05/1981 e 03/05/1981 (a página dá só o intervalo)
+1980-81-0128,1980/81,Fase única,,22,,,Estrela Negra de Bissau,Desportivo de Gabú,2,0,,,,,,,RSSSF,rsssf:gbis81:376,,data entre 02/05/1981 e 03/05/1981 (a página dá só o intervalo)
+1980-81-0129,1980/81,Fase única,,22,,,Sporting da Guiné-Bissau,UDIB,0,2,,,,,,,RSSSF,rsssf:gbis81:377,,data entre 02/05/1981 e 03/05/1981 (a página dá só o intervalo)
 1980-81-0130,1980/81,Fase única,,23,1981-05-09,,Ajuda Sport Clube,Sporting da Guiné-Bissau,1,1,,,,,,,RSSSF,rsssf:gbis81:399,,
 1980-81-0131,1980/81,Fase única,,23,1981-05-10,,Desportivo de Gabú,Mavegro FC,2,0,,,,,,,RSSSF,rsssf:gbis81:401,,
 1980-81-0132,1980/81,Fase única,,23,1981-05-10,,Desportivo de Farim,FC Quínara,2,2,,,,,,,RSSSF,rsssf:gbis81:402,,
@@ -1391,46 +1391,46 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1981-82-0065,1981/82,Fase única,,8,,,Estrela Negra de Bolama,Os Balantas de Mansôa,1,1,,,,,,,RSSSF,rsssf:gbis82:169,,
 1981-82-0066,1981/82,Fase única,,8,,,Benfica de Bissau,Atlético de Bissorã,2,1,,,,,,,RSSSF,rsssf:gbis82:170,,
 1981-82-0067,1981/82,Fase única,,8,,,UDIB,Desportivo de Gabú,0,0,,,,,,,RSSSF,rsssf:gbis82:172,,
-1981-82-0068,1981/82,Fase única,,9,1981-12-26,,Estrela Negra de Bissau,Estrela Negra de Bolama,4,0,,,,,,,RSSSF,rsssf:gbis82:175,,
-1981-82-0069,1981/82,Fase única,,9,1981-12-26,,Os Balantas de Mansôa,FC Canchungo,0,2,,,,,,,RSSSF,rsssf:gbis82:176,,
-1981-82-0070,1981/82,Fase única,,9,1981-12-26,,Ajuda Sport Clube,Mavegro FC,1,2,,,,,,,RSSSF,rsssf:gbis82:177,,
-1981-82-0071,1981/82,Fase única,,9,1981-12-26,,FC Quínara,Desportivo de Farim,3,0,,,awd,,,,RSSSF,rsssf:gbis82:178,,decidido fora de campo; awarded 3-0; Desp. Farim dns
-1981-82-0072,1981/82,Fase única,,9,1981-12-26,,Sporting da Guiné-Bissau,Benfica de Bissau,3,2,,,,,,,RSSSF,rsssf:gbis82:179,,
-1981-82-0073,1981/82,Fase única,,9,1981-12-26,,Atlético de Bissorã,UDIB,2,4,,,,,,,RSSSF,rsssf:gbis82:180,,
-1981-82-0074,1981/82,Fase única,,9,1981-12-26,,Desportivo de Gabú,Sporting de Bafatá,1,3,,,,,,,RSSSF,rsssf:gbis82:181,,
-1981-82-0075,1981/82,Fase única,,9,1981-12-26,,Nuno Tristão de Bula,FC Tombali,3,0,,,awd,,,,RSSSF,rsssf:gbis82:182,,decidido fora de campo; awarded 3-0; FC Tombali dns
-1981-82-0076,1981/82,Fase única,,10,1982-01-02,,Estrela Negra de Bolama,Nuno Tristão de Bula,1,0,,,,,,,RSSSF,rsssf:gbis82:185,,
-1981-82-0077,1981/82,Fase única,,10,1982-01-02,,FC Canchungo,Estrela Negra de Bissau,0,2,,,,,,,RSSSF,rsssf:gbis82:186,,
-1981-82-0078,1981/82,Fase única,,10,1982-01-02,,Mavegro FC,Os Balantas de Mansôa,1,3,,,,,,,RSSSF,rsssf:gbis82:187,,
-1981-82-0079,1981/82,Fase única,,10,1982-01-02,,Desportivo de Farim,Ajuda Sport Clube,0,3,,,,,,,RSSSF,rsssf:gbis82:188,,
-1981-82-0080,1981/82,Fase única,,10,1982-01-02,,Benfica de Bissau,FC Quínara,1,1,,,,,,,RSSSF,rsssf:gbis82:189,,
-1981-82-0081,1981/82,Fase única,,10,1982-01-02,,UDIB,Sporting da Guiné-Bissau,2,0,,,,,,,RSSSF,rsssf:gbis82:190,,
-1981-82-0082,1981/82,Fase única,,10,1982-01-02,,Sporting de Bafatá,Atlético de Bissorã,1,0,,,,,,,RSSSF,rsssf:gbis82:191,,
-1981-82-0083,1981/82,Fase única,,10,1982-01-02,,FC Tombali,Desportivo de Gabú,2,0,,,,,,,RSSSF,rsssf:gbis82:192,,
-1981-82-0084,1981/82,Fase única,,11,1982-01-09,,Estrela Negra de Bolama,FC Canchungo,2,1,,,,,,,RSSSF,rsssf:gbis82:195,,
-1981-82-0085,1981/82,Fase única,,11,1982-01-09,,Estrela Negra de Bissau,Mavegro FC,1,2,,,,,,,RSSSF,rsssf:gbis82:196,,
-1981-82-0086,1981/82,Fase única,,11,1982-01-09,,Os Balantas de Mansôa,Desportivo de Farim,4,1,,,,,,,RSSSF,rsssf:gbis82:197,,
-1981-82-0087,1981/82,Fase única,,11,1982-01-09,,Ajuda Sport Clube,Benfica de Bissau,2,1,,,,,,,RSSSF,rsssf:gbis82:198,,
-1981-82-0088,1981/82,Fase única,,11,1982-01-09,,FC Quínara,UDIB,1,2,,,,,,,RSSSF,rsssf:gbis82:199,,
-1981-82-0089,1981/82,Fase única,,11,1982-01-09,,Sporting da Guiné-Bissau,Sporting de Bafatá,3,1,,,,,,,RSSSF,rsssf:gbis82:200,,
-1981-82-0090,1981/82,Fase única,,11,1982-01-09,,Atlético de Bissorã,FC Tombali,1,0,,,,,,,RSSSF,rsssf:gbis82:201,,
-1981-82-0091,1981/82,Fase única,,11,1982-01-09,,Nuno Tristão de Bula,Desportivo de Gabú,1,1,,,,,,,RSSSF,rsssf:gbis82:202,,
-1981-82-0092,1981/82,Fase única,,12,1982-02-27,,FC Canchungo,Nuno Tristão de Bula,0,1,,,,,,,RSSSF,rsssf:gbis82:205,,
-1981-82-0093,1981/82,Fase única,,12,1982-02-27,,Mavegro FC,Estrela Negra de Bolama,3,0,,,,,,,RSSSF,rsssf:gbis82:206,,
-1981-82-0094,1981/82,Fase única,,12,1982-02-27,,Desportivo de Farim,Estrela Negra de Bissau,1,2,,,,,,,RSSSF,rsssf:gbis82:207,,
-1981-82-0095,1981/82,Fase única,,12,1982-02-27,,Benfica de Bissau,Os Balantas de Mansôa,2,1,,,,,,,RSSSF,rsssf:gbis82:208,,
-1981-82-0096,1981/82,Fase única,,12,1982-02-27,,UDIB,Ajuda Sport Clube,0,0,,,,,,,RSSSF,rsssf:gbis82:209,,
-1981-82-0097,1981/82,Fase única,,12,1982-02-27,,Sporting de Bafatá,FC Quínara,3,0,,,awd,,,,RSSSF,rsssf:gbis82:210,,decidido fora de campo; awarded 3-0; FC Quínara dns
-1981-82-0098,1981/82,Fase única,,12,1982-02-27,,FC Tombali,Sporting da Guiné-Bissau,1,2,,,,,,,RSSSF,rsssf:gbis82:211,,
-1981-82-0099,1981/82,Fase única,,12,1982-02-27,,Desportivo de Gabú,Atlético de Bissorã,10,0,,,,,,,RSSSF,rsssf:gbis82:212,,
-1981-82-0100,1981/82,Fase única,,13,1982-03-06,,FC Canchungo,Mavegro FC,1,3,,,,,,,RSSSF,rsssf:gbis82:216,,
-1981-82-0101,1981/82,Fase única,,13,1982-03-06,,Estrela Negra de Bolama,Desportivo de Farim,1,2,,,,,,,RSSSF,rsssf:gbis82:217,,
-1981-82-0102,1981/82,Fase única,,13,1982-03-06,,Estrela Negra de Bissau,Benfica de Bissau,1,1,,,,,,,RSSSF,rsssf:gbis82:218,,
-1981-82-0103,1981/82,Fase única,,13,1982-03-06,,Os Balantas de Mansôa,UDIB,2,1,,,,,,,RSSSF,rsssf:gbis82:219,,
-1981-82-0104,1981/82,Fase única,,13,1982-03-06,,Ajuda Sport Clube,Sporting de Bafatá,2,2,,,,,,,RSSSF,rsssf:gbis82:220,,
-1981-82-0105,1981/82,Fase única,,13,1982-03-06,,FC Quínara,FC Tombali,5,0,,,,,,,RSSSF,rsssf:gbis82:221,,
-1981-82-0106,1981/82,Fase única,,13,1982-03-06,,Sporting da Guiné-Bissau,Desportivo de Gabú,1,1,,,,,,,RSSSF,rsssf:gbis82:222,,
-1981-82-0107,1981/82,Fase única,,13,1982-03-06,,Nuno Tristão de Bula,Atlético de Bissorã,,,,,n/p,,,,RSSSF,rsssf:gbis82:223,,referees dns
+1981-82-0068,1981/82,Fase única,,9,,,Estrela Negra de Bissau,Estrela Negra de Bolama,4,0,,,,,,,RSSSF,rsssf:gbis82:175,,data entre 26/12/1981 e 27/12/1981 (a página dá só o intervalo)
+1981-82-0069,1981/82,Fase única,,9,,,Os Balantas de Mansôa,FC Canchungo,0,2,,,,,,,RSSSF,rsssf:gbis82:176,,data entre 26/12/1981 e 27/12/1981 (a página dá só o intervalo)
+1981-82-0070,1981/82,Fase única,,9,,,Ajuda Sport Clube,Mavegro FC,1,2,,,,,,,RSSSF,rsssf:gbis82:177,,data entre 26/12/1981 e 27/12/1981 (a página dá só o intervalo)
+1981-82-0071,1981/82,Fase única,,9,,,FC Quínara,Desportivo de Farim,3,0,,,awd,,,,RSSSF,rsssf:gbis82:178,,decidido fora de campo; awarded 3-0; Desp. Farim dns; data entre 26/12/1981 e 27/12/1981 (a página dá só o intervalo)
+1981-82-0072,1981/82,Fase única,,9,,,Sporting da Guiné-Bissau,Benfica de Bissau,3,2,,,,,,,RSSSF,rsssf:gbis82:179,,data entre 26/12/1981 e 27/12/1981 (a página dá só o intervalo)
+1981-82-0073,1981/82,Fase única,,9,,,Atlético de Bissorã,UDIB,2,4,,,,,,,RSSSF,rsssf:gbis82:180,,data entre 26/12/1981 e 27/12/1981 (a página dá só o intervalo)
+1981-82-0074,1981/82,Fase única,,9,,,Desportivo de Gabú,Sporting de Bafatá,1,3,,,,,,,RSSSF,rsssf:gbis82:181,,data entre 26/12/1981 e 27/12/1981 (a página dá só o intervalo)
+1981-82-0075,1981/82,Fase única,,9,,,Nuno Tristão de Bula,FC Tombali,3,0,,,awd,,,,RSSSF,rsssf:gbis82:182,,decidido fora de campo; awarded 3-0; FC Tombali dns; data entre 26/12/1981 e 27/12/1981 (a página dá só o intervalo)
+1981-82-0076,1981/82,Fase única,,10,,,Estrela Negra de Bolama,Nuno Tristão de Bula,1,0,,,,,,,RSSSF,rsssf:gbis82:185,,data entre 02/01/1982 e 03/01/1982 (a página dá só o intervalo)
+1981-82-0077,1981/82,Fase única,,10,,,FC Canchungo,Estrela Negra de Bissau,0,2,,,,,,,RSSSF,rsssf:gbis82:186,,data entre 02/01/1982 e 03/01/1982 (a página dá só o intervalo)
+1981-82-0078,1981/82,Fase única,,10,,,Mavegro FC,Os Balantas de Mansôa,1,3,,,,,,,RSSSF,rsssf:gbis82:187,,data entre 02/01/1982 e 03/01/1982 (a página dá só o intervalo)
+1981-82-0079,1981/82,Fase única,,10,,,Desportivo de Farim,Ajuda Sport Clube,0,3,,,,,,,RSSSF,rsssf:gbis82:188,,data entre 02/01/1982 e 03/01/1982 (a página dá só o intervalo)
+1981-82-0080,1981/82,Fase única,,10,,,Benfica de Bissau,FC Quínara,1,1,,,,,,,RSSSF,rsssf:gbis82:189,,data entre 02/01/1982 e 03/01/1982 (a página dá só o intervalo)
+1981-82-0081,1981/82,Fase única,,10,,,UDIB,Sporting da Guiné-Bissau,2,0,,,,,,,RSSSF,rsssf:gbis82:190,,data entre 02/01/1982 e 03/01/1982 (a página dá só o intervalo)
+1981-82-0082,1981/82,Fase única,,10,,,Sporting de Bafatá,Atlético de Bissorã,1,0,,,,,,,RSSSF,rsssf:gbis82:191,,data entre 02/01/1982 e 03/01/1982 (a página dá só o intervalo)
+1981-82-0083,1981/82,Fase única,,10,,,FC Tombali,Desportivo de Gabú,2,0,,,,,,,RSSSF,rsssf:gbis82:192,,data entre 02/01/1982 e 03/01/1982 (a página dá só o intervalo)
+1981-82-0084,1981/82,Fase única,,11,,,Estrela Negra de Bolama,FC Canchungo,2,1,,,,,,,RSSSF,rsssf:gbis82:195,,data entre 09/01/1982 e 10/01/1982 (a página dá só o intervalo)
+1981-82-0085,1981/82,Fase única,,11,,,Estrela Negra de Bissau,Mavegro FC,1,2,,,,,,,RSSSF,rsssf:gbis82:196,,data entre 09/01/1982 e 10/01/1982 (a página dá só o intervalo)
+1981-82-0086,1981/82,Fase única,,11,,,Os Balantas de Mansôa,Desportivo de Farim,4,1,,,,,,,RSSSF,rsssf:gbis82:197,,data entre 09/01/1982 e 10/01/1982 (a página dá só o intervalo)
+1981-82-0087,1981/82,Fase única,,11,,,Ajuda Sport Clube,Benfica de Bissau,2,1,,,,,,,RSSSF,rsssf:gbis82:198,,data entre 09/01/1982 e 10/01/1982 (a página dá só o intervalo)
+1981-82-0088,1981/82,Fase única,,11,,,FC Quínara,UDIB,1,2,,,,,,,RSSSF,rsssf:gbis82:199,,data entre 09/01/1982 e 10/01/1982 (a página dá só o intervalo)
+1981-82-0089,1981/82,Fase única,,11,,,Sporting da Guiné-Bissau,Sporting de Bafatá,3,1,,,,,,,RSSSF,rsssf:gbis82:200,,data entre 09/01/1982 e 10/01/1982 (a página dá só o intervalo)
+1981-82-0090,1981/82,Fase única,,11,,,Atlético de Bissorã,FC Tombali,1,0,,,,,,,RSSSF,rsssf:gbis82:201,,data entre 09/01/1982 e 10/01/1982 (a página dá só o intervalo)
+1981-82-0091,1981/82,Fase única,,11,,,Nuno Tristão de Bula,Desportivo de Gabú,1,1,,,,,,,RSSSF,rsssf:gbis82:202,,data entre 09/01/1982 e 10/01/1982 (a página dá só o intervalo)
+1981-82-0092,1981/82,Fase única,,12,,,FC Canchungo,Nuno Tristão de Bula,0,1,,,,,,,RSSSF,rsssf:gbis82:205,,data entre 27/02/1982 e 28/02/1982 (a página dá só o intervalo)
+1981-82-0093,1981/82,Fase única,,12,,,Mavegro FC,Estrela Negra de Bolama,3,0,,,,,,,RSSSF,rsssf:gbis82:206,,data entre 27/02/1982 e 28/02/1982 (a página dá só o intervalo)
+1981-82-0094,1981/82,Fase única,,12,,,Desportivo de Farim,Estrela Negra de Bissau,1,2,,,,,,,RSSSF,rsssf:gbis82:207,,data entre 27/02/1982 e 28/02/1982 (a página dá só o intervalo)
+1981-82-0095,1981/82,Fase única,,12,,,Benfica de Bissau,Os Balantas de Mansôa,2,1,,,,,,,RSSSF,rsssf:gbis82:208,,data entre 27/02/1982 e 28/02/1982 (a página dá só o intervalo)
+1981-82-0096,1981/82,Fase única,,12,,,UDIB,Ajuda Sport Clube,0,0,,,,,,,RSSSF,rsssf:gbis82:209,,data entre 27/02/1982 e 28/02/1982 (a página dá só o intervalo)
+1981-82-0097,1981/82,Fase única,,12,,,Sporting de Bafatá,FC Quínara,3,0,,,awd,,,,RSSSF,rsssf:gbis82:210,,decidido fora de campo; awarded 3-0; FC Quínara dns; data entre 27/02/1982 e 28/02/1982 (a página dá só o intervalo)
+1981-82-0098,1981/82,Fase única,,12,,,FC Tombali,Sporting da Guiné-Bissau,1,2,,,,,,,RSSSF,rsssf:gbis82:211,,data entre 27/02/1982 e 28/02/1982 (a página dá só o intervalo)
+1981-82-0099,1981/82,Fase única,,12,,,Desportivo de Gabú,Atlético de Bissorã,10,0,,,,,,,RSSSF,rsssf:gbis82:212,,data entre 27/02/1982 e 28/02/1982 (a página dá só o intervalo)
+1981-82-0100,1981/82,Fase única,,13,,,FC Canchungo,Mavegro FC,1,3,,,,,,,RSSSF,rsssf:gbis82:216,,data entre 06/03/1982 e 07/03/1982 (a página dá só o intervalo)
+1981-82-0101,1981/82,Fase única,,13,,,Estrela Negra de Bolama,Desportivo de Farim,1,2,,,,,,,RSSSF,rsssf:gbis82:217,,data entre 06/03/1982 e 07/03/1982 (a página dá só o intervalo)
+1981-82-0102,1981/82,Fase única,,13,,,Estrela Negra de Bissau,Benfica de Bissau,1,1,,,,,,,RSSSF,rsssf:gbis82:218,,data entre 06/03/1982 e 07/03/1982 (a página dá só o intervalo)
+1981-82-0103,1981/82,Fase única,,13,,,Os Balantas de Mansôa,UDIB,2,1,,,,,,,RSSSF,rsssf:gbis82:219,,data entre 06/03/1982 e 07/03/1982 (a página dá só o intervalo)
+1981-82-0104,1981/82,Fase única,,13,,,Ajuda Sport Clube,Sporting de Bafatá,2,2,,,,,,,RSSSF,rsssf:gbis82:220,,data entre 06/03/1982 e 07/03/1982 (a página dá só o intervalo)
+1981-82-0105,1981/82,Fase única,,13,,,FC Quínara,FC Tombali,5,0,,,,,,,RSSSF,rsssf:gbis82:221,,data entre 06/03/1982 e 07/03/1982 (a página dá só o intervalo)
+1981-82-0106,1981/82,Fase única,,13,,,Sporting da Guiné-Bissau,Desportivo de Gabú,1,1,,,,,,,RSSSF,rsssf:gbis82:222,,data entre 06/03/1982 e 07/03/1982 (a página dá só o intervalo)
+1981-82-0107,1981/82,Fase única,,13,,,Nuno Tristão de Bula,Atlético de Bissorã,,,,,n/p,,,,RSSSF,rsssf:gbis82:223,,referees dns; data entre 06/03/1982 e 07/03/1982 (a página dá só o intervalo)
 1981-82-0108,1981/82,Fase única,,13,1982-03-17,,Nuno Tristão de Bula,Atlético de Bissorã,3,0,,,awd,,,,RSSSF,rsssf:gbis82:225,,decidido fora de campo; awarded 3-0; Atlético Bissorã dns
 1981-82-0109,1981/82,Fase única,,14,1982-03-14,,Nuno Tristão de Bula,Mavegro FC,1,0,,,,,,,RSSSF,rsssf:gbis82:229,,
 1981-82-0110,1981/82,Fase única,,14,1982-03-14,,Desportivo de Farim,FC Canchungo,2,0,,,,,,,RSSSF,rsssf:gbis82:230,,
@@ -1489,14 +1489,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1981-82-0163,1981/82,Fase única,,20,1982-04-25,,Estrela Negra de Bolama,Sporting da Guiné-Bissau,1,1,,,,,,,RSSSF,rsssf:gbis82:334,,
 1981-82-0164,1981/82,Fase única,,20,1982-04-25,,Benfica de Bissau,Sporting de Bafatá,3,2,,,,,,,RSSSF,rsssf:gbis82:335,,
 1981-82-0165,1981/82,Fase única,,20,1982-04-25,,UDIB,Nuno Tristão de Bula,1,1,,,,,,,RSSSF,rsssf:gbis82:336,,
-1981-82-0166,1981/82,Fase única,,21,1982-05-01,,Nuno Tristão de Bula,Os Balantas de Mansôa,3,1,,,,,,,RSSSF,rsssf:gbis82:339,,
-1981-82-0167,1981/82,Fase única,,21,1982-05-01,,Ajuda Sport Clube,Estrela Negra de Bissau,1,0,,,,,,,RSSSF,rsssf:gbis82:340,,
-1981-82-0168,1981/82,Fase única,,21,1982-05-01,,FC Quínara,Estrela Negra de Bolama,2,0,,,,,,,RSSSF,rsssf:gbis82:341,,
-1981-82-0169,1981/82,Fase única,,21,1982-05-01,,Sporting da Guiné-Bissau,FC Canchungo,2,0,,,,,,,RSSSF,rsssf:gbis82:342,,
-1981-82-0170,1981/82,Fase única,,21,1982-05-01,,Atlético de Bissorã,Mavegro FC,1,3,,,,,,,RSSSF,rsssf:gbis82:343,,
-1981-82-0171,1981/82,Fase única,,21,1982-05-01,,Desportivo de Gabú,Desportivo de Farim,1,1,,,,,,,RSSSF,rsssf:gbis82:344,,
-1981-82-0172,1981/82,Fase única,,21,1982-05-01,,FC Tombali,Benfica de Bissau,2,3,,,,,,,RSSSF,rsssf:gbis82:345,,
-1981-82-0173,1981/82,Fase única,,21,1982-05-01,,Sporting de Bafatá,UDIB,2,2,,,,,,,RSSSF,rsssf:gbis82:346,,
+1981-82-0166,1981/82,Fase única,,21,,,Nuno Tristão de Bula,Os Balantas de Mansôa,3,1,,,,,,,RSSSF,rsssf:gbis82:339,,data entre 01/05/1982 e 02/05/1982 (a página dá só o intervalo)
+1981-82-0167,1981/82,Fase única,,21,,,Ajuda Sport Clube,Estrela Negra de Bissau,1,0,,,,,,,RSSSF,rsssf:gbis82:340,,data entre 01/05/1982 e 02/05/1982 (a página dá só o intervalo)
+1981-82-0168,1981/82,Fase única,,21,,,FC Quínara,Estrela Negra de Bolama,2,0,,,,,,,RSSSF,rsssf:gbis82:341,,data entre 01/05/1982 e 02/05/1982 (a página dá só o intervalo)
+1981-82-0169,1981/82,Fase única,,21,,,Sporting da Guiné-Bissau,FC Canchungo,2,0,,,,,,,RSSSF,rsssf:gbis82:342,,data entre 01/05/1982 e 02/05/1982 (a página dá só o intervalo)
+1981-82-0170,1981/82,Fase única,,21,,,Atlético de Bissorã,Mavegro FC,1,3,,,,,,,RSSSF,rsssf:gbis82:343,,data entre 01/05/1982 e 02/05/1982 (a página dá só o intervalo)
+1981-82-0171,1981/82,Fase única,,21,,,Desportivo de Gabú,Desportivo de Farim,1,1,,,,,,,RSSSF,rsssf:gbis82:344,,data entre 01/05/1982 e 02/05/1982 (a página dá só o intervalo)
+1981-82-0172,1981/82,Fase única,,21,,,FC Tombali,Benfica de Bissau,2,3,,,,,,,RSSSF,rsssf:gbis82:345,,data entre 01/05/1982 e 02/05/1982 (a página dá só o intervalo)
+1981-82-0173,1981/82,Fase única,,21,,,Sporting de Bafatá,UDIB,2,2,,,,,,,RSSSF,rsssf:gbis82:346,,data entre 01/05/1982 e 02/05/1982 (a página dá só o intervalo)
 1981-82-0174,1981/82,Fase única,,22,1982-05-08,,Estrela Negra de Bissau,Os Balantas de Mansôa,2,2,,,,,,,RSSSF,rsssf:gbis82:350,,
 1981-82-0175,1981/82,Fase única,,22,1982-05-08,,Mavegro FC,Sporting da Guiné-Bissau,1,2,,,,,,,RSSSF,rsssf:gbis82:351,,
 1981-82-0176,1981/82,Fase única,,22,1982-05-09,,Estrela Negra de Bolama,Ajuda Sport Clube,1,2,,,,,,,RSSSF,rsssf:gbis82:353,,
@@ -1513,55 +1513,55 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1981-82-0187,1981/82,Fase única,,23,1982-05-16,,FC Tombali,Sporting de Bafatá,0,3,,,,,,,RSSSF,rsssf:gbis82:368,,
 1981-82-0188,1981/82,Fase única,,23,1982-05-16,,Os Balantas de Mansôa,Estrela Negra de Bolama,0,4,,,,,,,RSSSF,rsssf:gbis82:369,,
 1981-82-0189,1981/82,Fase única,,23,1982-05-16,,Sporting da Guiné-Bissau,Desportivo de Farim,0,0,,,,,,,RSSSF,rsssf:gbis82:370,,
-1981-82-0190,1981/82,Fase única,,24,1982-05-22,,Estrela Negra de Bolama,Estrela Negra de Bissau,0,0,,,,,,,RSSSF,rsssf:gbis82:373,,
-1981-82-0191,1981/82,Fase única,,24,1982-05-22,,FC Canchungo,Os Balantas de Mansôa,0,0,,,,,,,RSSSF,rsssf:gbis82:374,,
-1981-82-0192,1981/82,Fase única,,24,1982-05-22,,Mavegro FC,Ajuda Sport Clube,0,2,,,,,,,RSSSF,rsssf:gbis82:375,,
-1981-82-0193,1981/82,Fase única,,24,1982-05-22,,Desportivo de Farim,FC Quínara,2,2,,,,,,,RSSSF,rsssf:gbis82:376,,
-1981-82-0194,1981/82,Fase única,,24,1982-05-22,,Benfica de Bissau,Sporting da Guiné-Bissau,5,3,,,,,,,RSSSF,rsssf:gbis82:377,,
-1981-82-0195,1981/82,Fase única,,24,1982-05-22,,UDIB,Atlético de Bissorã,1,0,,,,,,,RSSSF,rsssf:gbis82:378,,
-1981-82-0196,1981/82,Fase única,,24,1982-05-22,,Sporting de Bafatá,Desportivo de Gabú,1,0,,,,,,,RSSSF,rsssf:gbis82:379,,
-1981-82-0197,1981/82,Fase única,,24,1982-05-22,,FC Tombali,Nuno Tristão de Bula,3,0,,,,,,,RSSSF,rsssf:gbis82:380,,
-1981-82-0198,1981/82,Fase única,,25,1982-05-29,,Nuno Tristão de Bula,Estrela Negra de Bolama,3,0,,,awd,,,,RSSSF,rsssf:gbis82:383,,decidido fora de campo; awarded 3-0; EN Bolama dns
-1981-82-0199,1981/82,Fase única,,25,1982-05-29,,Estrela Negra de Bissau,FC Canchungo,1,1,,,,,,,RSSSF,rsssf:gbis82:384,,
-1981-82-0200,1981/82,Fase única,,25,1982-05-29,,Os Balantas de Mansôa,Mavegro FC,2,2,,,,,,,RSSSF,rsssf:gbis82:385,,
-1981-82-0201,1981/82,Fase única,,25,1982-05-29,,Ajuda Sport Clube,Desportivo de Farim,3,0,,,,,,,RSSSF,rsssf:gbis82:386,,
-1981-82-0202,1981/82,Fase única,,25,1982-05-29,,FC Quínara,Benfica de Bissau,1,6,,,,,,,RSSSF,rsssf:gbis82:387,,
-1981-82-0203,1981/82,Fase única,,25,1982-05-29,,Sporting da Guiné-Bissau,UDIB,1,0,,,,,,,RSSSF,rsssf:gbis82:388,,
-1981-82-0204,1981/82,Fase única,,25,1982-05-29,,Atlético de Bissorã,Sporting de Bafatá,1,3,,,,,,,RSSSF,rsssf:gbis82:389,,
-1981-82-0205,1981/82,Fase única,,25,1982-05-29,,Desportivo de Gabú,FC Tombali,5,1,,,,,,,RSSSF,rsssf:gbis82:390,,
-1981-82-0206,1981/82,Fase única,,26,1982-06-05,,FC Canchungo,Estrela Negra de Bolama,4,1,,,,,,,RSSSF,rsssf:gbis82:393,,
-1981-82-0207,1981/82,Fase única,,26,1982-06-05,,Mavegro FC,Estrela Negra de Bissau,0,3,,,,,,,RSSSF,rsssf:gbis82:394,,
-1981-82-0208,1981/82,Fase única,,26,1982-06-05,,Desportivo de Farim,Os Balantas de Mansôa,0,1,,,,,,,RSSSF,rsssf:gbis82:395,,
-1981-82-0209,1981/82,Fase única,,26,1982-06-05,,Benfica de Bissau,Ajuda Sport Clube,2,2,,,,,,,RSSSF,rsssf:gbis82:396,,
-1981-82-0210,1981/82,Fase única,,26,1982-06-05,,UDIB,FC Quínara,9,0,,,,,,,RSSSF,rsssf:gbis82:397,,
-1981-82-0211,1981/82,Fase única,,26,1982-06-05,,Sporting de Bafatá,Sporting da Guiné-Bissau,1,1,,,,,,,RSSSF,rsssf:gbis82:398,,
-1981-82-0212,1981/82,Fase única,,26,1982-06-05,,FC Tombali,Atlético de Bissorã,3,0,,,awd,,,,RSSSF,rsssf:gbis82:399,,decidido fora de campo; awarded 3-0; Atlético Bissorã dns
-1981-82-0213,1981/82,Fase única,,26,1982-06-05,,Desportivo de Gabú,Nuno Tristão de Bula,0,3,,,awd,,,,RSSSF,rsssf:gbis82:400,,decidido fora de campo; awarded 0-3; originally 3-0; Desp. Gabú fielded ineligible player; decision taken on Jul 3
-1981-82-0214,1981/82,Fase única,,27,1982-06-12,,Nuno Tristão de Bula,FC Canchungo,0,2,,,,,,,RSSSF,rsssf:gbis82:405,,
-1981-82-0215,1981/82,Fase única,,27,1982-06-12,,Estrela Negra de Bolama,Mavegro FC,3,2,,,,,,,RSSSF,rsssf:gbis82:406,,
-1981-82-0216,1981/82,Fase única,,27,1982-06-12,,Estrela Negra de Bissau,Desportivo de Farim,4,0,,,,,,,RSSSF,rsssf:gbis82:407,,
-1981-82-0217,1981/82,Fase única,,27,1982-06-12,,Os Balantas de Mansôa,Benfica de Bissau,1,3,,,,,,,RSSSF,rsssf:gbis82:408,,
-1981-82-0218,1981/82,Fase única,,27,1982-06-12,,Ajuda Sport Clube,UDIB,,,,,abd,,,,RSSSF,rsssf:gbis82:409,,abandonado ou suspenso; não vale na tabela; 3-1 abd; result stood; Jul 3 revoked
-1981-82-0219,1981/82,Fase única,,27,1982-06-12,,FC Quínara,Sporting de Bafatá,0,0,,,,,,,RSSSF,rsssf:gbis82:410,,
-1981-82-0220,1981/82,Fase única,,27,1982-06-12,,Sporting da Guiné-Bissau,FC Tombali,3,0,,,,,,,RSSSF,rsssf:gbis82:411,,
-1981-82-0221,1981/82,Fase única,,27,1982-06-12,,Atlético de Bissorã,Desportivo de Gabú,3,0,,,awd,,,,RSSSF,rsssf:gbis82:412,,decidido fora de campo; awarded 3-0; Desp. Gabú dns
+1981-82-0190,1981/82,Fase única,,24,,,Estrela Negra de Bolama,Estrela Negra de Bissau,0,0,,,,,,,RSSSF,rsssf:gbis82:373,,data entre 22/05/1982 e 23/05/1982 (a página dá só o intervalo)
+1981-82-0191,1981/82,Fase única,,24,,,FC Canchungo,Os Balantas de Mansôa,0,0,,,,,,,RSSSF,rsssf:gbis82:374,,data entre 22/05/1982 e 23/05/1982 (a página dá só o intervalo)
+1981-82-0192,1981/82,Fase única,,24,,,Mavegro FC,Ajuda Sport Clube,0,2,,,,,,,RSSSF,rsssf:gbis82:375,,data entre 22/05/1982 e 23/05/1982 (a página dá só o intervalo)
+1981-82-0193,1981/82,Fase única,,24,,,Desportivo de Farim,FC Quínara,2,2,,,,,,,RSSSF,rsssf:gbis82:376,,data entre 22/05/1982 e 23/05/1982 (a página dá só o intervalo)
+1981-82-0194,1981/82,Fase única,,24,,,Benfica de Bissau,Sporting da Guiné-Bissau,5,3,,,,,,,RSSSF,rsssf:gbis82:377,,data entre 22/05/1982 e 23/05/1982 (a página dá só o intervalo)
+1981-82-0195,1981/82,Fase única,,24,,,UDIB,Atlético de Bissorã,1,0,,,,,,,RSSSF,rsssf:gbis82:378,,data entre 22/05/1982 e 23/05/1982 (a página dá só o intervalo)
+1981-82-0196,1981/82,Fase única,,24,,,Sporting de Bafatá,Desportivo de Gabú,1,0,,,,,,,RSSSF,rsssf:gbis82:379,,data entre 22/05/1982 e 23/05/1982 (a página dá só o intervalo)
+1981-82-0197,1981/82,Fase única,,24,,,FC Tombali,Nuno Tristão de Bula,3,0,,,,,,,RSSSF,rsssf:gbis82:380,,data entre 22/05/1982 e 23/05/1982 (a página dá só o intervalo)
+1981-82-0198,1981/82,Fase única,,25,,,Nuno Tristão de Bula,Estrela Negra de Bolama,3,0,,,awd,,,,RSSSF,rsssf:gbis82:383,,decidido fora de campo; awarded 3-0; EN Bolama dns; data entre 29/05/1982 e 30/05/1982 (a página dá só o intervalo)
+1981-82-0199,1981/82,Fase única,,25,,,Estrela Negra de Bissau,FC Canchungo,1,1,,,,,,,RSSSF,rsssf:gbis82:384,,data entre 29/05/1982 e 30/05/1982 (a página dá só o intervalo)
+1981-82-0200,1981/82,Fase única,,25,,,Os Balantas de Mansôa,Mavegro FC,2,2,,,,,,,RSSSF,rsssf:gbis82:385,,data entre 29/05/1982 e 30/05/1982 (a página dá só o intervalo)
+1981-82-0201,1981/82,Fase única,,25,,,Ajuda Sport Clube,Desportivo de Farim,3,0,,,,,,,RSSSF,rsssf:gbis82:386,,data entre 29/05/1982 e 30/05/1982 (a página dá só o intervalo)
+1981-82-0202,1981/82,Fase única,,25,,,FC Quínara,Benfica de Bissau,1,6,,,,,,,RSSSF,rsssf:gbis82:387,,data entre 29/05/1982 e 30/05/1982 (a página dá só o intervalo)
+1981-82-0203,1981/82,Fase única,,25,,,Sporting da Guiné-Bissau,UDIB,1,0,,,,,,,RSSSF,rsssf:gbis82:388,,data entre 29/05/1982 e 30/05/1982 (a página dá só o intervalo)
+1981-82-0204,1981/82,Fase única,,25,,,Atlético de Bissorã,Sporting de Bafatá,1,3,,,,,,,RSSSF,rsssf:gbis82:389,,data entre 29/05/1982 e 30/05/1982 (a página dá só o intervalo)
+1981-82-0205,1981/82,Fase única,,25,,,Desportivo de Gabú,FC Tombali,5,1,,,,,,,RSSSF,rsssf:gbis82:390,,data entre 29/05/1982 e 30/05/1982 (a página dá só o intervalo)
+1981-82-0206,1981/82,Fase única,,26,,,FC Canchungo,Estrela Negra de Bolama,4,1,,,,,,,RSSSF,rsssf:gbis82:393,,data entre 05/06/1982 e 06/06/1982 (a página dá só o intervalo)
+1981-82-0207,1981/82,Fase única,,26,,,Mavegro FC,Estrela Negra de Bissau,0,3,,,,,,,RSSSF,rsssf:gbis82:394,,data entre 05/06/1982 e 06/06/1982 (a página dá só o intervalo)
+1981-82-0208,1981/82,Fase única,,26,,,Desportivo de Farim,Os Balantas de Mansôa,0,1,,,,,,,RSSSF,rsssf:gbis82:395,,data entre 05/06/1982 e 06/06/1982 (a página dá só o intervalo)
+1981-82-0209,1981/82,Fase única,,26,,,Benfica de Bissau,Ajuda Sport Clube,2,2,,,,,,,RSSSF,rsssf:gbis82:396,,data entre 05/06/1982 e 06/06/1982 (a página dá só o intervalo)
+1981-82-0210,1981/82,Fase única,,26,,,UDIB,FC Quínara,9,0,,,,,,,RSSSF,rsssf:gbis82:397,,data entre 05/06/1982 e 06/06/1982 (a página dá só o intervalo)
+1981-82-0211,1981/82,Fase única,,26,,,Sporting de Bafatá,Sporting da Guiné-Bissau,1,1,,,,,,,RSSSF,rsssf:gbis82:398,,data entre 05/06/1982 e 06/06/1982 (a página dá só o intervalo)
+1981-82-0212,1981/82,Fase única,,26,,,FC Tombali,Atlético de Bissorã,3,0,,,awd,,,,RSSSF,rsssf:gbis82:399,,decidido fora de campo; awarded 3-0; Atlético Bissorã dns; data entre 05/06/1982 e 06/06/1982 (a página dá só o intervalo)
+1981-82-0213,1981/82,Fase única,,26,,,Desportivo de Gabú,Nuno Tristão de Bula,0,3,,,awd,,,,RSSSF,rsssf:gbis82:400,,decidido fora de campo; awarded 0-3; originally 3-0; Desp. Gabú fielded ineligible player; decision taken on Jul 3; data entre 05/06/1982 e 06/06/1982 (a página dá só o intervalo)
+1981-82-0214,1981/82,Fase única,,27,,,Nuno Tristão de Bula,FC Canchungo,0,2,,,,,,,RSSSF,rsssf:gbis82:405,,data entre 12/06/1982 e 13/06/1982 (a página dá só o intervalo)
+1981-82-0215,1981/82,Fase única,,27,,,Estrela Negra de Bolama,Mavegro FC,3,2,,,,,,,RSSSF,rsssf:gbis82:406,,data entre 12/06/1982 e 13/06/1982 (a página dá só o intervalo)
+1981-82-0216,1981/82,Fase única,,27,,,Estrela Negra de Bissau,Desportivo de Farim,4,0,,,,,,,RSSSF,rsssf:gbis82:407,,data entre 12/06/1982 e 13/06/1982 (a página dá só o intervalo)
+1981-82-0217,1981/82,Fase única,,27,,,Os Balantas de Mansôa,Benfica de Bissau,1,3,,,,,,,RSSSF,rsssf:gbis82:408,,data entre 12/06/1982 e 13/06/1982 (a página dá só o intervalo)
+1981-82-0218,1981/82,Fase única,,27,,,Ajuda Sport Clube,UDIB,,,,,abd,,,,RSSSF,rsssf:gbis82:409,,abandonado ou suspenso; não vale na tabela; 3-1 abd; result stood; Jul 3 revoked; data entre 12/06/1982 e 13/06/1982 (a página dá só o intervalo)
+1981-82-0219,1981/82,Fase única,,27,,,FC Quínara,Sporting de Bafatá,0,0,,,,,,,RSSSF,rsssf:gbis82:410,,data entre 12/06/1982 e 13/06/1982 (a página dá só o intervalo)
+1981-82-0220,1981/82,Fase única,,27,,,Sporting da Guiné-Bissau,FC Tombali,3,0,,,,,,,RSSSF,rsssf:gbis82:411,,data entre 12/06/1982 e 13/06/1982 (a página dá só o intervalo)
+1981-82-0221,1981/82,Fase única,,27,,,Atlético de Bissorã,Desportivo de Gabú,3,0,,,awd,,,,RSSSF,rsssf:gbis82:412,,decidido fora de campo; awarded 3-0; Desp. Gabú dns; data entre 12/06/1982 e 13/06/1982 (a página dá só o intervalo)
 1981-82-0222,1981/82,Fase única,,27,1982-07-10,,Ajuda Sport Clube,UDIB,1,1,,,,,,,RSSSF,rsssf:gbis82:414,,replay
-1981-82-0223,1981/82,Fase única,,28,1982-06-19,,Mavegro FC,FC Canchungo,1,0,,,,,,,RSSSF,rsssf:gbis82:418,,
-1981-82-0224,1981/82,Fase única,,28,1982-06-19,,Desportivo de Farim,Estrela Negra de Bolama,3,0,,,awd,,,,RSSSF,rsssf:gbis82:419,,decidido fora de campo; awarded 3-0; EN Bolama dns
-1981-82-0225,1981/82,Fase única,,28,1982-06-19,,Benfica de Bissau,Estrela Negra de Bissau,1,1,,,,,,,RSSSF,rsssf:gbis82:420,,
-1981-82-0226,1981/82,Fase única,,28,1982-06-19,,Sporting de Bafatá,Ajuda Sport Clube,3,0,,,,,,,RSSSF,rsssf:gbis82:421,,
-1981-82-0227,1981/82,Fase única,,28,1982-06-19,,FC Tombali,FC Quínara,1,1,,,,,,,RSSSF,rsssf:gbis82:422,,
-1981-82-0228,1981/82,Fase única,,28,1982-06-19,,Desportivo de Gabú,Sporting da Guiné-Bissau,4,4,,,,,,,RSSSF,rsssf:gbis82:423,,
-1981-82-0229,1981/82,Fase única,,28,1982-06-19,,Atlético de Bissorã,Nuno Tristão de Bula,0,0,,,,,,,RSSSF,rsssf:gbis82:424,,
+1981-82-0223,1981/82,Fase única,,28,,,Mavegro FC,FC Canchungo,1,0,,,,,,,RSSSF,rsssf:gbis82:418,,data entre 19/06/1982 e 20/06/1982 (a página dá só o intervalo)
+1981-82-0224,1981/82,Fase única,,28,,,Desportivo de Farim,Estrela Negra de Bolama,3,0,,,awd,,,,RSSSF,rsssf:gbis82:419,,decidido fora de campo; awarded 3-0; EN Bolama dns; data entre 19/06/1982 e 20/06/1982 (a página dá só o intervalo)
+1981-82-0225,1981/82,Fase única,,28,,,Benfica de Bissau,Estrela Negra de Bissau,1,1,,,,,,,RSSSF,rsssf:gbis82:420,,data entre 19/06/1982 e 20/06/1982 (a página dá só o intervalo)
+1981-82-0226,1981/82,Fase única,,28,,,Sporting de Bafatá,Ajuda Sport Clube,3,0,,,,,,,RSSSF,rsssf:gbis82:421,,data entre 19/06/1982 e 20/06/1982 (a página dá só o intervalo)
+1981-82-0227,1981/82,Fase única,,28,,,FC Tombali,FC Quínara,1,1,,,,,,,RSSSF,rsssf:gbis82:422,,data entre 19/06/1982 e 20/06/1982 (a página dá só o intervalo)
+1981-82-0228,1981/82,Fase única,,28,,,Desportivo de Gabú,Sporting da Guiné-Bissau,4,4,,,,,,,RSSSF,rsssf:gbis82:423,,data entre 19/06/1982 e 20/06/1982 (a página dá só o intervalo)
+1981-82-0229,1981/82,Fase única,,28,,,Atlético de Bissorã,Nuno Tristão de Bula,0,0,,,,,,,RSSSF,rsssf:gbis82:424,,data entre 19/06/1982 e 20/06/1982 (a página dá só o intervalo)
 1981-82-0230,1981/82,Fase única,,28,1982-07-07,,UDIB,Os Balantas de Mansôa,6,1,,,,,,,RSSSF,rsssf:gbis82:426,,
-1981-82-0231,1981/82,Fase única,,29,1982-06-26,,Mavegro FC,Nuno Tristão de Bula,1,2,,,,,,,RSSSF,rsssf:gbis82:429,,
-1981-82-0232,1981/82,Fase única,,29,1982-06-26,,FC Canchungo,Desportivo de Farim,3,0,,,awd,,,,RSSSF,rsssf:gbis82:430,,decidido fora de campo; awarded 3-0; Desp. Farim dns
-1981-82-0233,1981/82,Fase única,,29,1982-06-26,,Estrela Negra de Bolama,Benfica de Bissau,0,3,,,,,,,RSSSF,rsssf:gbis82:431,,
-1981-82-0234,1981/82,Fase única,,29,1982-06-26,,Estrela Negra de Bissau,UDIB,0,1,,,,,,,RSSSF,rsssf:gbis82:432,,
-1981-82-0235,1981/82,Fase única,,29,1982-06-26,,Os Balantas de Mansôa,Sporting de Bafatá,1,3,,,,,,,RSSSF,rsssf:gbis82:433,,
-1981-82-0236,1981/82,Fase única,,29,1982-06-26,,Ajuda Sport Clube,FC Tombali,3,0,,,awd,,,,RSSSF,rsssf:gbis82:434,,decidido fora de campo; awarded 3-0; FC Tombali dns
-1981-82-0237,1981/82,Fase única,,29,1982-06-26,,FC Quínara,Desportivo de Gabú,3,0,,,awd,,,,RSSSF,rsssf:gbis82:435,,decidido fora de campo; awarded 3-0; Desp. Gabú dns
-1981-82-0238,1981/82,Fase única,,29,1982-06-26,,Sporting da Guiné-Bissau,Atlético de Bissorã,6,0,,,,,,,RSSSF,rsssf:gbis82:436,,
+1981-82-0231,1981/82,Fase única,,29,,,Mavegro FC,Nuno Tristão de Bula,1,2,,,,,,,RSSSF,rsssf:gbis82:429,,data entre 26/06/1982 e 27/06/1982 (a página dá só o intervalo)
+1981-82-0232,1981/82,Fase única,,29,,,FC Canchungo,Desportivo de Farim,3,0,,,awd,,,,RSSSF,rsssf:gbis82:430,,decidido fora de campo; awarded 3-0; Desp. Farim dns; data entre 26/06/1982 e 27/06/1982 (a página dá só o intervalo)
+1981-82-0233,1981/82,Fase única,,29,,,Estrela Negra de Bolama,Benfica de Bissau,0,3,,,,,,,RSSSF,rsssf:gbis82:431,,data entre 26/06/1982 e 27/06/1982 (a página dá só o intervalo)
+1981-82-0234,1981/82,Fase única,,29,,,Estrela Negra de Bissau,UDIB,0,1,,,,,,,RSSSF,rsssf:gbis82:432,,data entre 26/06/1982 e 27/06/1982 (a página dá só o intervalo)
+1981-82-0235,1981/82,Fase única,,29,,,Os Balantas de Mansôa,Sporting de Bafatá,1,3,,,,,,,RSSSF,rsssf:gbis82:433,,data entre 26/06/1982 e 27/06/1982 (a página dá só o intervalo)
+1981-82-0236,1981/82,Fase única,,29,,,Ajuda Sport Clube,FC Tombali,3,0,,,awd,,,,RSSSF,rsssf:gbis82:434,,decidido fora de campo; awarded 3-0; FC Tombali dns; data entre 26/06/1982 e 27/06/1982 (a página dá só o intervalo)
+1981-82-0237,1981/82,Fase única,,29,,,FC Quínara,Desportivo de Gabú,3,0,,,awd,,,,RSSSF,rsssf:gbis82:435,,decidido fora de campo; awarded 3-0; Desp. Gabú dns; data entre 26/06/1982 e 27/06/1982 (a página dá só o intervalo)
+1981-82-0238,1981/82,Fase única,,29,,,Sporting da Guiné-Bissau,Atlético de Bissorã,6,0,,,,,,,RSSSF,rsssf:gbis82:436,,data entre 26/06/1982 e 27/06/1982 (a página dá só o intervalo)
 1981-82-0239,1981/82,Fase única,,30,1982-07-14,,Benfica de Bissau,FC Canchungo,1,0,,,,,,,RSSSF,rsssf:gbis82:440,,
 1981-82-0240,1981/82,Fase única,,30,1982-07-14,,Desportivo de Farim,Mavegro FC,3,0,,,awd,,,,RSSSF,rsssf:gbis82:442,,decidido fora de campo; awarded 3-0; Ténis Clube dns
 1981-82-0241,1981/82,Fase única,,30,1982-07-14,,FC Tombali,Os Balantas de Mansôa,3,0,,,awd,,,,RSSSF,rsssf:gbis82:443,,decidido fora de campo; awarded 3-0; Balantas dns
@@ -1757,14 +1757,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1982-83-0186,1982/83,Fase única,,22,1983-03-13,,Desportivo de Farim,UDIB,1,1,,,,,,,RSSSF,rsssf:gbis83:389,,
 1982-83-0187,1982/83,Fase única,,22,1983-03-13,,Sporting da Guiné-Bissau,FC Canchungo,0,0,,,,,,,RSSSF,rsssf:gbis83:390,,
 1982-83-0188,1982/83,Fase única,,22,1983-03-22,,Mavegro FC,FC Tombali,2,0,,,,,,,RSSSF,rsssf:gbis83:392,,
-1982-83-0189,1982/83,Fase única,,23,1983-03-19,,UDIB,Sporting da Guiné-Bissau,2,0,,,,,,,RSSSF,rsssf:gbis83:395,,
-1982-83-0190,1982/83,Fase única,,23,1983-03-19,,FC Canchungo,FC Quínara,3,0,,,,,,,RSSSF,rsssf:gbis83:396,,
-1982-83-0191,1982/83,Fase única,,23,1983-03-19,,Atlético de Bissorã,Estrela Negra de Bissau,0,3,,,,,,,RSSSF,rsssf:gbis83:397,,
-1982-83-0192,1982/83,Fase única,,23,1983-03-19,,Ajuda Sport Clube,FC Tombali,3,0,,,,,,,RSSSF,rsssf:gbis83:398,,
-1982-83-0193,1982/83,Fase única,,23,1983-03-19,,Mavegro FC,Desportivo de Gabú,0,1,,,,,,,RSSSF,rsssf:gbis83:399,,
-1982-83-0194,1982/83,Fase única,,23,1983-03-19,,Benfica de Bissau,Nuno Tristão de Bula,3,0,,,,,,,RSSSF,rsssf:gbis83:400,,
-1982-83-0195,1982/83,Fase única,,23,1983-03-19,,Os Balantas de Mansôa,Estrela Negra de Bolama,3,0,,,,,,,RSSSF,rsssf:gbis83:401,,
-1982-83-0196,1982/83,Fase única,,23,1983-03-19,,Sporting de Bafatá,Desportivo de Farim,3,1,,,,,,,RSSSF,rsssf:gbis83:402,,
+1982-83-0189,1982/83,Fase única,,23,,,UDIB,Sporting da Guiné-Bissau,2,0,,,,,,,RSSSF,rsssf:gbis83:395,,data entre 19/03/1983 e 20/03/1983 (a página dá só o intervalo)
+1982-83-0190,1982/83,Fase única,,23,,,FC Canchungo,FC Quínara,3,0,,,,,,,RSSSF,rsssf:gbis83:396,,data entre 19/03/1983 e 20/03/1983 (a página dá só o intervalo)
+1982-83-0191,1982/83,Fase única,,23,,,Atlético de Bissorã,Estrela Negra de Bissau,0,3,,,,,,,RSSSF,rsssf:gbis83:397,,data entre 19/03/1983 e 20/03/1983 (a página dá só o intervalo)
+1982-83-0192,1982/83,Fase única,,23,,,Ajuda Sport Clube,FC Tombali,3,0,,,,,,,RSSSF,rsssf:gbis83:398,,data entre 19/03/1983 e 20/03/1983 (a página dá só o intervalo)
+1982-83-0193,1982/83,Fase única,,23,,,Mavegro FC,Desportivo de Gabú,0,1,,,,,,,RSSSF,rsssf:gbis83:399,,data entre 19/03/1983 e 20/03/1983 (a página dá só o intervalo)
+1982-83-0194,1982/83,Fase única,,23,,,Benfica de Bissau,Nuno Tristão de Bula,3,0,,,,,,,RSSSF,rsssf:gbis83:400,,data entre 19/03/1983 e 20/03/1983 (a página dá só o intervalo)
+1982-83-0195,1982/83,Fase única,,23,,,Os Balantas de Mansôa,Estrela Negra de Bolama,3,0,,,,,,,RSSSF,rsssf:gbis83:401,,data entre 19/03/1983 e 20/03/1983 (a página dá só o intervalo)
+1982-83-0196,1982/83,Fase única,,23,,,Sporting de Bafatá,Desportivo de Farim,3,1,,,,,,,RSSSF,rsssf:gbis83:402,,data entre 19/03/1983 e 20/03/1983 (a página dá só o intervalo)
 1982-83-0197,1982/83,Fase única,,24,1983-03-26,,Nuno Tristão de Bula,Mavegro FC,2,0,,,,,,,RSSSF,rsssf:gbis83:406,,
 1982-83-0198,1982/83,Fase única,,24,1983-03-26,,Ajuda Sport Clube,Desportivo de Gabú,3,1,,,,,,,RSSSF,rsssf:gbis83:407,,
 1982-83-0199,1982/83,Fase única,,24,1983-03-27,,FC Canchungo,UDIB,2,2,,,,,,,RSSSF,rsssf:gbis83:409,,
@@ -1840,14 +1840,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1983-84-0014,1983/84,Fase única,,2,1983-11-13,,Estrela Negra de Bolama,Estrela Negra de Bissau,1,4,,,,,,,RSSSF,rsssf:gbis84:93,,
 1983-84-0015,1983/84,Fase única,,2,1983-11-13,,FC Canchungo,UDIB,1,2,,,,,,,RSSSF,rsssf:gbis84:94,,
 1983-84-0016,1983/84,Fase única,,2,1983-11-13,,Benfica de Bissau,Atlético de Bissorã,5,1,,,,,,,RSSSF,rsssf:gbis84:95,,
-1983-84-0017,1983/84,Fase única,,3,1983-11-19,,Sporting de Bafatá,FC Quínara,3,0,,,,,,,RSSSF,rsssf:gbis84:98,,
-1983-84-0018,1983/84,Fase única,,3,1983-11-19,,Estrela Negra de Bissau,Os Balantas de Mansôa,2,1,,,,,,,RSSSF,rsssf:gbis84:99,,
-1983-84-0019,1983/84,Fase única,,3,1983-11-19,,Estrela Negra de Bolama,Mavegro FC,2,1,,,,,,,RSSSF,rsssf:gbis84:100,,
-1983-84-0020,1983/84,Fase única,,3,1983-11-19,,Desportivo de Farim,Sporting da Guiné-Bissau,0,1,,,,,,,RSSSF,rsssf:gbis84:101,,
-1983-84-0021,1983/84,Fase única,,3,1983-11-19,,Nuno Tristão de Bula,FC Canchungo,0,2,,,,,,,RSSSF,rsssf:gbis84:102,,
-1983-84-0022,1983/84,Fase única,,3,1983-11-19,,UDIB,Ajuda Sport Clube,4,1,,,,,,,RSSSF,rsssf:gbis84:103,,
-1983-84-0023,1983/84,Fase única,,3,1983-11-19,,FC Tombali,Benfica de Bissau,0,2,,,,,,,RSSSF,rsssf:gbis84:104,,
-1983-84-0024,1983/84,Fase única,,3,1983-11-19,,Desportivo de Gabú,Atlético de Bissorã,2,0,,,,,,,RSSSF,rsssf:gbis84:105,,
+1983-84-0017,1983/84,Fase única,,3,,,Sporting de Bafatá,FC Quínara,3,0,,,,,,,RSSSF,rsssf:gbis84:98,,data entre 19/11/1983 e 20/11/1983 (a página dá só o intervalo)
+1983-84-0018,1983/84,Fase única,,3,,,Estrela Negra de Bissau,Os Balantas de Mansôa,2,1,,,,,,,RSSSF,rsssf:gbis84:99,,data entre 19/11/1983 e 20/11/1983 (a página dá só o intervalo)
+1983-84-0019,1983/84,Fase única,,3,,,Estrela Negra de Bolama,Mavegro FC,2,1,,,,,,,RSSSF,rsssf:gbis84:100,,data entre 19/11/1983 e 20/11/1983 (a página dá só o intervalo)
+1983-84-0020,1983/84,Fase única,,3,,,Desportivo de Farim,Sporting da Guiné-Bissau,0,1,,,,,,,RSSSF,rsssf:gbis84:101,,data entre 19/11/1983 e 20/11/1983 (a página dá só o intervalo)
+1983-84-0021,1983/84,Fase única,,3,,,Nuno Tristão de Bula,FC Canchungo,0,2,,,,,,,RSSSF,rsssf:gbis84:102,,data entre 19/11/1983 e 20/11/1983 (a página dá só o intervalo)
+1983-84-0022,1983/84,Fase única,,3,,,UDIB,Ajuda Sport Clube,4,1,,,,,,,RSSSF,rsssf:gbis84:103,,data entre 19/11/1983 e 20/11/1983 (a página dá só o intervalo)
+1983-84-0023,1983/84,Fase única,,3,,,FC Tombali,Benfica de Bissau,0,2,,,,,,,RSSSF,rsssf:gbis84:104,,data entre 19/11/1983 e 20/11/1983 (a página dá só o intervalo)
+1983-84-0024,1983/84,Fase única,,3,,,Desportivo de Gabú,Atlético de Bissorã,2,0,,,,,,,RSSSF,rsssf:gbis84:105,,data entre 19/11/1983 e 20/11/1983 (a página dá só o intervalo)
 1983-84-0025,1983/84,Fase única,,4,1983-11-26,,Sporting da Guiné-Bissau,Estrela Negra de Bolama,3,0,,,awd,,,,RSSSF,rsssf:gbis84:109,,decidido fora de campo; awarded 3-0; originally 2-0;
 1983-84-0026,1983/84,Fase única,,4,1983-11-26,,Mavegro FC,Os Balantas de Mansôa,1,1,,,,Bolama fielded ineligible players],,,RSSSF,rsssf:gbis84:110,,
 1983-84-0027,1983/84,Fase única,,4,1983-11-27,,Ajuda Sport Clube,Nuno Tristão de Bula,1,5,,,,,,,RSSSF,rsssf:gbis84:112,,
@@ -1872,33 +1872,33 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1983-84-0046,1983/84,Fase única,,6,1983-12-11,,Benfica de Bissau,Desportivo de Farim,0,1,,,,,,,RSSSF,rsssf:gbis84:139,,
 1983-84-0047,1983/84,Fase única,,6,1983-12-11,,Atlético de Bissorã,Nuno Tristão de Bula,1,3,,,,,,,RSSSF,rsssf:gbis84:140,,
 1983-84-0048,1983/84,Fase única,,6,1983-12-11,,FC Tombali,UDIB,1,5,,,,,,,RSSSF,rsssf:gbis84:141,,
-1983-84-0049,1983/84,Fase única,,8,1983-12-24,,Sporting da Guiné-Bissau,Estrela Negra de Bissau,1,2,,,,,,,RSSSF,rsssf:gbis84:175,,
-1983-84-0050,1983/84,Fase única,,8,1983-12-24,,UDIB,Nuno Tristão de Bula,2,1,,,,,,,RSSSF,rsssf:gbis84:181,,
-1983-84-0051,1983/84,Fase única,,9,1983-12-31,,Mavegro FC,Sporting da Guiné-Bissau,2,0,,,,,,,RSSSF,rsssf:gbis84:184,,
-1983-84-0052,1983/84,Fase única,,9,1983-12-31,,Estrela Negra de Bissau,FC Canchungo,3,0,,,,,,,RSSSF,rsssf:gbis84:185,,
-1983-84-0053,1983/84,Fase única,,9,1983-12-31,,FC Quínara,Ajuda Sport Clube,1,3,,,,,,,RSSSF,rsssf:gbis84:186,,
-1983-84-0054,1983/84,Fase única,,9,1983-12-31,,Sporting de Bafatá,Benfica de Bissau,3,0,,,,,,,RSSSF,rsssf:gbis84:187,,
-1983-84-0055,1983/84,Fase única,,9,1983-12-31,,Os Balantas de Mansôa,Atlético de Bissorã,3,2,,,,,,,RSSSF,rsssf:gbis84:188,,
-1983-84-0056,1983/84,Fase única,,9,1983-12-31,,Estrela Negra de Bolama,FC Tombali,2,1,,,,,,,RSSSF,rsssf:gbis84:189,,
-1983-84-0057,1983/84,Fase única,,9,1983-12-31,,Desportivo de Farim,UDIB,0,1,,,,,,,RSSSF,rsssf:gbis84:190,,
-1983-84-0058,1983/84,Fase única,,9,1983-12-31,,Nuno Tristão de Bula,Desportivo de Gabú,2,2,,,,,,,RSSSF,rsssf:gbis84:191,,
+1983-84-0049,1983/84,Fase única,,8,,,Sporting da Guiné-Bissau,Estrela Negra de Bissau,1,2,,,,,,,RSSSF,rsssf:gbis84:175,,data entre 24/12/1983 e 25/12/1983 (a página dá só o intervalo)
+1983-84-0050,1983/84,Fase única,,8,,,UDIB,Nuno Tristão de Bula,2,1,,,,,,,RSSSF,rsssf:gbis84:181,,data entre 24/12/1983 e 25/12/1983 (a página dá só o intervalo)
+1983-84-0051,1983/84,Fase única,,9,,,Mavegro FC,Sporting da Guiné-Bissau,2,0,,,,,,,RSSSF,rsssf:gbis84:184,,data entre 31/12/1983 e 01/01/1984 (a página dá só o intervalo)
+1983-84-0052,1983/84,Fase única,,9,,,Estrela Negra de Bissau,FC Canchungo,3,0,,,,,,,RSSSF,rsssf:gbis84:185,,data entre 31/12/1983 e 01/01/1984 (a página dá só o intervalo)
+1983-84-0053,1983/84,Fase única,,9,,,FC Quínara,Ajuda Sport Clube,1,3,,,,,,,RSSSF,rsssf:gbis84:186,,data entre 31/12/1983 e 01/01/1984 (a página dá só o intervalo)
+1983-84-0054,1983/84,Fase única,,9,,,Sporting de Bafatá,Benfica de Bissau,3,0,,,,,,,RSSSF,rsssf:gbis84:187,,data entre 31/12/1983 e 01/01/1984 (a página dá só o intervalo)
+1983-84-0055,1983/84,Fase única,,9,,,Os Balantas de Mansôa,Atlético de Bissorã,3,2,,,,,,,RSSSF,rsssf:gbis84:188,,data entre 31/12/1983 e 01/01/1984 (a página dá só o intervalo)
+1983-84-0056,1983/84,Fase única,,9,,,Estrela Negra de Bolama,FC Tombali,2,1,,,,,,,RSSSF,rsssf:gbis84:189,,data entre 31/12/1983 e 01/01/1984 (a página dá só o intervalo)
+1983-84-0057,1983/84,Fase única,,9,,,Desportivo de Farim,UDIB,0,1,,,,,,,RSSSF,rsssf:gbis84:190,,data entre 31/12/1983 e 01/01/1984 (a página dá só o intervalo)
+1983-84-0058,1983/84,Fase única,,9,,,Nuno Tristão de Bula,Desportivo de Gabú,2,2,,,,,,,RSSSF,rsssf:gbis84:191,,data entre 31/12/1983 e 01/01/1984 (a página dá só o intervalo)
 1983-84-0059,1983/84,Fase única,,12,1984-03-21,,Ajuda Sport Clube,Sporting da Guiné-Bissau,0,1,,,,,,,RSSSF,rsssf:gbis84:225,,
-1983-84-0060,1983/84,Fase única,,13,1984-03-17,,FC Canchungo,Ajuda Sport Clube,4,2,,,,,,,RSSSF,rsssf:gbis84:232,,
-1983-84-0061,1983/84,Fase única,,13,1984-03-17,,Sporting da Guiné-Bissau,Benfica de Bissau,1,1,,,,,,,RSSSF,rsssf:gbis84:233,,
-1983-84-0062,1983/84,Fase única,,13,1984-03-17,,Mavegro FC,Atlético de Bissorã,3,2,,,,,,,RSSSF,rsssf:gbis84:234,,
-1983-84-0063,1983/84,Fase única,,13,1984-03-17,,Estrela Negra de Bissau,FC Tombali,2,0,,,,,,,RSSSF,rsssf:gbis84:235,,
-1983-84-0064,1983/84,Fase única,,13,1984-03-17,,FC Quínara,UDIB,1,2,,,,,,,RSSSF,rsssf:gbis84:236,,
-1983-84-0065,1983/84,Fase única,,13,1984-03-17,,Sporting de Bafatá,Nuno Tristão de Bula,1,2,,,,,,,RSSSF,rsssf:gbis84:237,,
-1983-84-0066,1983/84,Fase única,,13,1984-03-17,,Os Balantas de Mansôa,Desportivo de Farim,2,3,,,,,,,RSSSF,rsssf:gbis84:238,,
+1983-84-0060,1983/84,Fase única,,13,,,FC Canchungo,Ajuda Sport Clube,4,2,,,,,,,RSSSF,rsssf:gbis84:232,,data entre 17/03/1984 e 18/03/1984 (a página dá só o intervalo)
+1983-84-0061,1983/84,Fase única,,13,,,Sporting da Guiné-Bissau,Benfica de Bissau,1,1,,,,,,,RSSSF,rsssf:gbis84:233,,data entre 17/03/1984 e 18/03/1984 (a página dá só o intervalo)
+1983-84-0062,1983/84,Fase única,,13,,,Mavegro FC,Atlético de Bissorã,3,2,,,,,,,RSSSF,rsssf:gbis84:234,,data entre 17/03/1984 e 18/03/1984 (a página dá só o intervalo)
+1983-84-0063,1983/84,Fase única,,13,,,Estrela Negra de Bissau,FC Tombali,2,0,,,,,,,RSSSF,rsssf:gbis84:235,,data entre 17/03/1984 e 18/03/1984 (a página dá só o intervalo)
+1983-84-0064,1983/84,Fase única,,13,,,FC Quínara,UDIB,1,2,,,,,,,RSSSF,rsssf:gbis84:236,,data entre 17/03/1984 e 18/03/1984 (a página dá só o intervalo)
+1983-84-0065,1983/84,Fase única,,13,,,Sporting de Bafatá,Nuno Tristão de Bula,1,2,,,,,,,RSSSF,rsssf:gbis84:237,,data entre 17/03/1984 e 18/03/1984 (a página dá só o intervalo)
+1983-84-0066,1983/84,Fase única,,13,,,Os Balantas de Mansôa,Desportivo de Farim,2,3,,,,,,,RSSSF,rsssf:gbis84:238,,data entre 17/03/1984 e 18/03/1984 (a página dá só o intervalo)
 1983-84-0067,1983/84,Fase única,,13,,,Desportivo de Gabú,Estrela Negra de Bolama,3,0,,,,,,,RSSSF,rsssf:gbis84:240,,
-1983-84-0068,1983/84,Fase única,,14,1984-03-24,,Desportivo de Gabú,Ajuda Sport Clube,2,1,,,,,,,RSSSF,rsssf:gbis84:243,,
-1983-84-0069,1983/84,Fase única,,14,1984-03-24,,Benfica de Bissau,FC Canchungo,1,1,,,,,,,RSSSF,rsssf:gbis84:244,,
-1983-84-0070,1983/84,Fase única,,14,1984-03-24,,Atlético de Bissorã,Sporting da Guiné-Bissau,1,4,,,,,,,RSSSF,rsssf:gbis84:245,,
-1983-84-0071,1983/84,Fase única,,14,1984-03-24,,FC Tombali,Mavegro FC,3,3,,,,,,,RSSSF,rsssf:gbis84:246,,
-1983-84-0072,1983/84,Fase única,,14,1984-03-24,,UDIB,Estrela Negra de Bissau,2,0,,,,,,,RSSSF,rsssf:gbis84:247,,
-1983-84-0073,1983/84,Fase única,,14,1984-03-24,,Nuno Tristão de Bula,FC Quínara,1,1,,,,,,,RSSSF,rsssf:gbis84:248,,
-1983-84-0074,1983/84,Fase única,,14,1984-03-24,,Desportivo de Farim,Sporting de Bafatá,2,2,,,,,,,RSSSF,rsssf:gbis84:249,,
-1983-84-0075,1983/84,Fase única,,14,1984-03-24,,Estrela Negra de Bolama,Os Balantas de Mansôa,0,3,,,,,,,RSSSF,rsssf:gbis84:250,,
+1983-84-0068,1983/84,Fase única,,14,,,Desportivo de Gabú,Ajuda Sport Clube,2,1,,,,,,,RSSSF,rsssf:gbis84:243,,data entre 24/03/1984 e 25/03/1984 (a página dá só o intervalo)
+1983-84-0069,1983/84,Fase única,,14,,,Benfica de Bissau,FC Canchungo,1,1,,,,,,,RSSSF,rsssf:gbis84:244,,data entre 24/03/1984 e 25/03/1984 (a página dá só o intervalo)
+1983-84-0070,1983/84,Fase única,,14,,,Atlético de Bissorã,Sporting da Guiné-Bissau,1,4,,,,,,,RSSSF,rsssf:gbis84:245,,data entre 24/03/1984 e 25/03/1984 (a página dá só o intervalo)
+1983-84-0071,1983/84,Fase única,,14,,,FC Tombali,Mavegro FC,3,3,,,,,,,RSSSF,rsssf:gbis84:246,,data entre 24/03/1984 e 25/03/1984 (a página dá só o intervalo)
+1983-84-0072,1983/84,Fase única,,14,,,UDIB,Estrela Negra de Bissau,2,0,,,,,,,RSSSF,rsssf:gbis84:247,,data entre 24/03/1984 e 25/03/1984 (a página dá só o intervalo)
+1983-84-0073,1983/84,Fase única,,14,,,Nuno Tristão de Bula,FC Quínara,1,1,,,,,,,RSSSF,rsssf:gbis84:248,,data entre 24/03/1984 e 25/03/1984 (a página dá só o intervalo)
+1983-84-0074,1983/84,Fase única,,14,,,Desportivo de Farim,Sporting de Bafatá,2,2,,,,,,,RSSSF,rsssf:gbis84:249,,data entre 24/03/1984 e 25/03/1984 (a página dá só o intervalo)
+1983-84-0075,1983/84,Fase única,,14,,,Estrela Negra de Bolama,Os Balantas de Mansôa,0,3,,,,,,,RSSSF,rsssf:gbis84:250,,data entre 24/03/1984 e 25/03/1984 (a página dá só o intervalo)
 1983-84-0076,1983/84,Fase única,,15,1984-04-07,,Ajuda Sport Clube,Benfica de Bissau,2,2,,,,,,,RSSSF,rsssf:gbis84:274,,
 1983-84-0077,1983/84,Fase única,,15,1984-04-07,,Sporting da Guiné-Bissau,FC Tombali,5,0,,,,,,,RSSSF,rsssf:gbis84:275,,
 1983-84-0078,1983/84,Fase única,,15,1984-04-08,,Mavegro FC,UDIB,2,0,,,,,,,RSSSF,rsssf:gbis84:277,,
@@ -1908,15 +1908,15 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1983-84-0082,1983/84,Fase única,,16,1984-04-15,,Desportivo de Farim,Estrela Negra de Bissau,1,0,,,,,,,RSSSF,rsssf:gbis84:290,,
 1983-84-0083,1983/84,Fase única,,16,1984-04-15,,FC Canchungo,FC Tombali,0,2,,,,,,,RSSSF,rsssf:gbis84:291,,
 1983-84-0084,1983/84,Fase única,,16,1984-04-15,,Benfica de Bissau,Desportivo de Gabú,1,0,,,,,,,RSSSF,rsssf:gbis84:294,,
-1983-84-0085,1983/84,Fase única,,17,1984-04-28,,Desportivo de Gabú,Sporting de Bafatá,1,3,,,,,,,RSSSF,rsssf:gbis84:298,,
-1983-84-0086,1983/84,Fase única,,17,1984-04-28,,Os Balantas de Mansôa,FC Quínara,2,1,,,,,,,RSSSF,rsssf:gbis84:299,,
-1983-84-0087,1983/84,Fase única,,17,1984-04-28,,Estrela Negra de Bissau,Estrela Negra de Bolama,3,0,,,,,,,RSSSF,rsssf:gbis84:300,,
-1983-84-0088,1983/84,Fase única,,17,1984-04-28,,Desportivo de Farim,Mavegro FC,1,1,,,,,,,RSSSF,rsssf:gbis84:301,,
-1983-84-0089,1983/84,Fase única,,17,1984-04-28,,Nuno Tristão de Bula,Sporting da Guiné-Bissau,1,2,,,,,,,RSSSF,rsssf:gbis84:302,,
-1983-84-0090,1983/84,Fase única,,17,1984-04-28,,UDIB,FC Canchungo,2,2,,,,,,,RSSSF,rsssf:gbis84:303,,
-1983-84-0091,1983/84,Fase única,,17,1984-04-28,,FC Tombali,Ajuda Sport Clube,,,,,n/p,,,,RSSSF,rsssf:gbis84:304,,Ajuda SC dns
-1983-84-0092,1983/84,Fase única,,17,1984-04-28,,Atlético de Bissorã,Benfica de Bissau,0,4,,,,,,,RSSSF,rsssf:gbis84:305,tba,
-1983-84-0093,1983/84,Fase única,,17,1984-04-28,,FC Tombali,Ajuda Sport Clube,3,0,,,awd,,,,RSSSF,rsssf:gbis84:307,,decidido fora de campo; awarded 3-0; Ajuda SC dns
+1983-84-0085,1983/84,Fase única,,17,,,Desportivo de Gabú,Sporting de Bafatá,1,3,,,,,,,RSSSF,rsssf:gbis84:298,,data entre 28/04/1984 e 29/04/1984 (a página dá só o intervalo)
+1983-84-0086,1983/84,Fase única,,17,,,Os Balantas de Mansôa,FC Quínara,2,1,,,,,,,RSSSF,rsssf:gbis84:299,,data entre 28/04/1984 e 29/04/1984 (a página dá só o intervalo)
+1983-84-0087,1983/84,Fase única,,17,,,Estrela Negra de Bissau,Estrela Negra de Bolama,3,0,,,,,,,RSSSF,rsssf:gbis84:300,,data entre 28/04/1984 e 29/04/1984 (a página dá só o intervalo)
+1983-84-0088,1983/84,Fase única,,17,,,Desportivo de Farim,Mavegro FC,1,1,,,,,,,RSSSF,rsssf:gbis84:301,,data entre 28/04/1984 e 29/04/1984 (a página dá só o intervalo)
+1983-84-0089,1983/84,Fase única,,17,,,Nuno Tristão de Bula,Sporting da Guiné-Bissau,1,2,,,,,,,RSSSF,rsssf:gbis84:302,,data entre 28/04/1984 e 29/04/1984 (a página dá só o intervalo)
+1983-84-0090,1983/84,Fase única,,17,,,UDIB,FC Canchungo,2,2,,,,,,,RSSSF,rsssf:gbis84:303,,data entre 28/04/1984 e 29/04/1984 (a página dá só o intervalo)
+1983-84-0091,1983/84,Fase única,,17,,,FC Tombali,Ajuda Sport Clube,,,,,n/p,,,,RSSSF,rsssf:gbis84:304,,Ajuda SC dns; data entre 28/04/1984 e 29/04/1984 (a página dá só o intervalo)
+1983-84-0092,1983/84,Fase única,,17,,,Atlético de Bissorã,Benfica de Bissau,0,4,,,,,,,RSSSF,rsssf:gbis84:305,tba,data entre 28/04/1984 e 29/04/1984 (a página dá só o intervalo)
+1983-84-0093,1983/84,Fase única,,17,,,FC Tombali,Ajuda Sport Clube,3,0,,,awd,,,,RSSSF,rsssf:gbis84:307,,decidido fora de campo; awarded 3-0; Ajuda SC dns; data entre 28/04/1984 e 29/04/1984 (a página dá só o intervalo)
 1983-84-0094,1983/84,Fase única,,18,1984-05-02,,Mavegro FC,Estrela Negra de Bolama,2,1,,,,,,,RSSSF,rsssf:gbis84:311,,
 1983-84-0095,1983/84,Fase única,,18,1984-05-02,,FC Quínara,Sporting de Bafatá,1,3,,,,,,,RSSSF,rsssf:gbis84:312,,
 1983-84-0096,1983/84,Fase única,,18,1984-05-02,,Os Balantas de Mansôa,Estrela Negra de Bissau,1,2,,,,,,,RSSSF,rsssf:gbis84:313,,
@@ -2027,14 +2027,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1984-85-0006,1984/85,Fase única,,1,1984-10-28,,Sporting de Bafatá,Benfica de Bissau,1,0,,,,,,,RSSSF,rsssf:gbis85:77,,
 1984-85-0007,1984/85,Fase única,,1,1984-10-29,,Ajuda Sport Clube,Estrela Negra de Bolama,0,1,,,,,,,RSSSF,rsssf:gbis85:79,,
 1984-85-0008,1984/85,Fase única,,1,1984-10-30,,Atlético de Bissorã,Sporting da Guiné-Bissau,0,6,,,,,,,RSSSF,rsssf:gbis85:81,,played in Bissau
-1984-85-0009,1984/85,Fase única,,2,1984-11-03,,Sporting de Bafatá,FC Tombali,3,0,,,awd,,,,RSSSF,rsssf:gbis85:84,,decidido fora de campo; awarded 3-0; FC Tombali dns
-1984-85-0010,1984/85,Fase única,,2,1984-11-03,,FC Canchungo,Os Balantas de Mansôa,3,2,,,,,,,RSSSF,rsssf:gbis85:85,,
-1984-85-0011,1984/85,Fase única,,2,1984-11-03,,Desportivo de Farim,Desportivo de Gabú,3,2,,,,,,,RSSSF,rsssf:gbis85:86,,
-1984-85-0012,1984/85,Fase única,,2,1984-11-03,,UDIB,Atlético de Bissorã,4,1,,,,,,,RSSSF,rsssf:gbis85:87,,
-1984-85-0013,1984/85,Fase única,,2,1984-11-03,,Sporting da Guiné-Bissau,Estrela Negra de Bissau,4,1,,,,,,,RSSSF,rsssf:gbis85:88,,
-1984-85-0014,1984/85,Fase única,,2,1984-11-03,,Nuno Tristão de Bula,Ajuda Sport Clube,3,1,,,,,,,RSSSF,rsssf:gbis85:89,,
-1984-85-0015,1984/85,Fase única,,2,1984-11-03,,Estrela Negra de Bolama,Mavegro FC,1,2,,,,,,,RSSSF,rsssf:gbis85:90,,
-1984-85-0016,1984/85,Fase única,,2,1984-11-03,,FC Quínara,Benfica de Bissau,1,6,,,,,,,RSSSF,rsssf:gbis85:91,,
+1984-85-0009,1984/85,Fase única,,2,,,Sporting de Bafatá,FC Tombali,3,0,,,awd,,,,RSSSF,rsssf:gbis85:84,,decidido fora de campo; awarded 3-0; FC Tombali dns; data entre 03/11/1984 e 04/11/1984 (a página dá só o intervalo)
+1984-85-0010,1984/85,Fase única,,2,,,FC Canchungo,Os Balantas de Mansôa,3,2,,,,,,,RSSSF,rsssf:gbis85:85,,data entre 03/11/1984 e 04/11/1984 (a página dá só o intervalo)
+1984-85-0011,1984/85,Fase única,,2,,,Desportivo de Farim,Desportivo de Gabú,3,2,,,,,,,RSSSF,rsssf:gbis85:86,,data entre 03/11/1984 e 04/11/1984 (a página dá só o intervalo)
+1984-85-0012,1984/85,Fase única,,2,,,UDIB,Atlético de Bissorã,4,1,,,,,,,RSSSF,rsssf:gbis85:87,,data entre 03/11/1984 e 04/11/1984 (a página dá só o intervalo)
+1984-85-0013,1984/85,Fase única,,2,,,Sporting da Guiné-Bissau,Estrela Negra de Bissau,4,1,,,,,,,RSSSF,rsssf:gbis85:88,,data entre 03/11/1984 e 04/11/1984 (a página dá só o intervalo)
+1984-85-0014,1984/85,Fase única,,2,,,Nuno Tristão de Bula,Ajuda Sport Clube,3,1,,,,,,,RSSSF,rsssf:gbis85:89,,data entre 03/11/1984 e 04/11/1984 (a página dá só o intervalo)
+1984-85-0015,1984/85,Fase única,,2,,,Estrela Negra de Bolama,Mavegro FC,1,2,,,,,,,RSSSF,rsssf:gbis85:90,,data entre 03/11/1984 e 04/11/1984 (a página dá só o intervalo)
+1984-85-0016,1984/85,Fase única,,2,,,FC Quínara,Benfica de Bissau,1,6,,,,,,,RSSSF,rsssf:gbis85:91,,data entre 03/11/1984 e 04/11/1984 (a página dá só o intervalo)
 1984-85-0017,1984/85,Fase única,,3,1984-11-09,,Nuno Tristão de Bula,Mavegro FC,1,1,,,,,,,RSSSF,rsssf:gbis85:95,,
 1984-85-0018,1984/85,Fase única,,3,1984-11-10,,Estrela Negra de Bissau,UDIB,1,3,,,,,,,RSSSF,rsssf:gbis85:97,,
 1984-85-0019,1984/85,Fase única,,3,1984-11-11,,Benfica de Bissau,Estrela Negra de Bolama,2,2,,,,,,,RSSSF,rsssf:gbis85:99,,
@@ -2067,13 +2067,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1984-85-0046,1984/85,Fase única,,6,1984-12-02,,Desportivo de Farim,Mavegro FC,2,2,,,,,,,RSSSF,rsssf:gbis85:160,,
 1984-85-0047,1984/85,Fase única,,6,1984-12-02,,Nuno Tristão de Bula,Estrela Negra de Bolama,2,0,,,,,,,RSSSF,rsssf:gbis85:161,,
 1984-85-0048,1984/85,Fase única,,6,1984-12-02,,Os Balantas de Mansôa,Ajuda Sport Clube,2,3,,,,,,,RSSSF,rsssf:gbis85:162,,
-1984-85-0049,1984/85,Fase única,,7,1984-12-08,,Atlético de Bissorã,Desportivo de Gabú,1,1,,,,,,,RSSSF,rsssf:gbis85:166,,
-1984-85-0050,1984/85,Fase única,,7,1984-12-08,,Estrela Negra de Bissau,FC Canchungo,3,1,,,,,,,RSSSF,rsssf:gbis85:167,,
-1984-85-0051,1984/85,Fase única,,7,1984-12-08,,FC Tombali,Ajuda Sport Clube,1,0,,,,,,,RSSSF,rsssf:gbis85:168,,
-1984-85-0052,1984/85,Fase única,,7,1984-12-08,,Mavegro FC,Os Balantas de Mansôa,0,0,,,,,,,RSSSF,rsssf:gbis85:169,,
-1984-85-0053,1984/85,Fase única,,7,1984-12-08,,FC Quínara,UDIB,0,5,,,,,,,RSSSF,rsssf:gbis85:171,,
-1984-85-0054,1984/85,Fase única,,7,1984-12-08,,Estrela Negra de Bolama,Sporting da Guiné-Bissau,1,3,,,,,,,RSSSF,rsssf:gbis85:172,,
-1984-85-0055,1984/85,Fase única,,7,1984-12-08,,Nuno Tristão de Bula,Sporting de Bafatá,3,1,,,,,,,RSSSF,rsssf:gbis85:173,,
+1984-85-0049,1984/85,Fase única,,7,,,Atlético de Bissorã,Desportivo de Gabú,1,1,,,,,,,RSSSF,rsssf:gbis85:166,,data entre 08/12/1984 e 09/12/1984 (a página dá só o intervalo)
+1984-85-0050,1984/85,Fase única,,7,,,Estrela Negra de Bissau,FC Canchungo,3,1,,,,,,,RSSSF,rsssf:gbis85:167,,data entre 08/12/1984 e 09/12/1984 (a página dá só o intervalo)
+1984-85-0051,1984/85,Fase única,,7,,,FC Tombali,Ajuda Sport Clube,1,0,,,,,,,RSSSF,rsssf:gbis85:168,,data entre 08/12/1984 e 09/12/1984 (a página dá só o intervalo)
+1984-85-0052,1984/85,Fase única,,7,,,Mavegro FC,Os Balantas de Mansôa,0,0,,,,,,,RSSSF,rsssf:gbis85:169,,data entre 08/12/1984 e 09/12/1984 (a página dá só o intervalo)
+1984-85-0053,1984/85,Fase única,,7,,,FC Quínara,UDIB,0,5,,,,,,,RSSSF,rsssf:gbis85:171,,data entre 08/12/1984 e 09/12/1984 (a página dá só o intervalo)
+1984-85-0054,1984/85,Fase única,,7,,,Estrela Negra de Bolama,Sporting da Guiné-Bissau,1,3,,,,,,,RSSSF,rsssf:gbis85:172,,data entre 08/12/1984 e 09/12/1984 (a página dá só o intervalo)
+1984-85-0055,1984/85,Fase única,,7,,,Nuno Tristão de Bula,Sporting de Bafatá,3,1,,,,,,,RSSSF,rsssf:gbis85:173,,data entre 08/12/1984 e 09/12/1984 (a página dá só o intervalo)
 1984-85-0056,1984/85,Fase única,,7,1984-12-19,,Benfica de Bissau,Desportivo de Farim,1,1,,,,,,,RSSSF,rsssf:gbis85:175,,
 1984-85-0057,1984/85,Fase única,,8,1984-12-15,,UDIB,Estrela Negra de Bolama,3,1,,,,,,,RSSSF,rsssf:gbis85:179,,
 1984-85-0058,1984/85,Fase única,,8,1984-12-15,,Os Balantas de Mansôa,Benfica de Bissau,1,2,,,,,,,RSSSF,rsssf:gbis85:180,,played in Bissau
@@ -2148,12 +2148,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1984-85-0127,1984/85,Fase única,,16,1985-03-31,,Nuno Tristão de Bula,Estrela Negra de Bissau,1,2,,,,,,,RSSSF,rsssf:gbis85:320,,
 1984-85-0128,1984/85,Fase única,,16,1985-03-31,,FC Quínara,Mavegro FC,1,1,,,,,,,RSSSF,rsssf:gbis85:321,,
 1984-85-0129,1984/85,Fase única,,18,1985-06-19,,UDIB,Estrela Negra de Bissau,2,1,,,,,,,RSSSF,rsssf:gbis85:346,,
-1984-85-0130,1984/85,Fase única,,19,1985-04-13,,Estrela Negra de Bissau,Desportivo de Farim,3,1,,,,,,,RSSSF,rsssf:gbis85:350,,
-1984-85-0131,1984/85,Fase única,,19,1985-04-13,,FC Quínara,Estrela Negra de Bolama,2,2,,,,,,,RSSSF,rsssf:gbis85:351,,
-1984-85-0132,1984/85,Fase única,,19,1985-04-13,,Mavegro FC,Sporting da Guiné-Bissau,0,1,,,,,,,RSSSF,rsssf:gbis85:352,,
-1984-85-0133,1984/85,Fase única,,19,1985-04-13,,Sporting de Bafatá,FC Canchungo,2,2,,,,,,,RSSSF,rsssf:gbis85:353,,
-1984-85-0134,1984/85,Fase única,,19,1985-04-13,,Atlético de Bissorã,Os Balantas de Mansôa,1,1,,,,,,,RSSSF,rsssf:gbis85:354,,
-1984-85-0135,1984/85,Fase única,,19,1985-04-13,,Desportivo de Gabú,FC Tombali,0,0,,,,,,,RSSSF,rsssf:gbis85:355,,
+1984-85-0130,1984/85,Fase única,,19,,,Estrela Negra de Bissau,Desportivo de Farim,3,1,,,,,,,RSSSF,rsssf:gbis85:350,,data entre 13/04/1985 e 14/04/1985 (a página dá só o intervalo)
+1984-85-0131,1984/85,Fase única,,19,,,FC Quínara,Estrela Negra de Bolama,2,2,,,,,,,RSSSF,rsssf:gbis85:351,,data entre 13/04/1985 e 14/04/1985 (a página dá só o intervalo)
+1984-85-0132,1984/85,Fase única,,19,,,Mavegro FC,Sporting da Guiné-Bissau,0,1,,,,,,,RSSSF,rsssf:gbis85:352,,data entre 13/04/1985 e 14/04/1985 (a página dá só o intervalo)
+1984-85-0133,1984/85,Fase única,,19,,,Sporting de Bafatá,FC Canchungo,2,2,,,,,,,RSSSF,rsssf:gbis85:353,,data entre 13/04/1985 e 14/04/1985 (a página dá só o intervalo)
+1984-85-0134,1984/85,Fase única,,19,,,Atlético de Bissorã,Os Balantas de Mansôa,1,1,,,,,,,RSSSF,rsssf:gbis85:354,,data entre 13/04/1985 e 14/04/1985 (a página dá só o intervalo)
+1984-85-0135,1984/85,Fase única,,19,,,Desportivo de Gabú,FC Tombali,0,0,,,,,,,RSSSF,rsssf:gbis85:355,,data entre 13/04/1985 e 14/04/1985 (a página dá só o intervalo)
 1984-85-0136,1984/85,Fase única,,20,1985-04-17,,UDIB,Mavegro FC,6,0,,,,,,,RSSSF,rsssf:gbis85:363,,
 1984-85-0137,1984/85,Fase única,,20,1985-04-17,,Desportivo de Farim,Ajuda Sport Clube,0,1,,,,,,,RSSSF,rsssf:gbis85:366,,
 1984-85-0138,1984/85,Fase única,,20,1985-04-17,,Nuno Tristão de Bula,FC Quínara,3,1,,,,,,,RSSSF,rsssf:gbis85:367,,
@@ -2212,12 +2212,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1984-85-0191,1984/85,Fase única,,26,1985-06-02,,FC Tombali,Estrela Negra de Bolama,3,0,,,awd,,,,RSSSF,rsssf:gbis85:459,,decidido fora de campo; awarded 3-0; EN Bolama dns
 1984-85-0192,1984/85,Fase única,,26,1985-06-02,,Os Balantas de Mansôa,Nuno Tristão de Bula,1,0,,,,,,,RSSSF,rsssf:gbis85:460,,
 1984-85-0193,1984/85,Fase única,,26,1985-06-02,,UDIB,Sporting de Bafatá,2,0,,,,,,,RSSSF,rsssf:gbis85:461,,
-1984-85-0194,1984/85,Fase única,,27,1985-06-08,,Benfica de Bissau,Atlético de Bissorã,3,0,,,awd,,,,RSSSF,rsssf:gbis85:484,,decidido fora de campo; awarded 3-0; Atlético Bissorã dns
-1984-85-0195,1984/85,Fase única,,27,1985-06-08,,Mavegro FC,Estrela Negra de Bissau,3,2,,,,,,,RSSSF,rsssf:gbis85:485,,
-1984-85-0196,1984/85,Fase única,,27,1985-06-08,,Sporting da Guiné-Bissau,Os Balantas de Mansôa,5,2,,,,,,,RSSSF,rsssf:gbis85:486,,
-1984-85-0197,1984/85,Fase única,,27,1985-06-08,,FC Quínara,Desportivo de Gabú,3,0,,,awd,,,,RSSSF,rsssf:gbis85:487,,decidido fora de campo; awarded 3-0; Desp. Gabú dns
-1984-85-0198,1984/85,Fase única,,27,1985-06-08,,Estrela Negra de Bolama,FC Canchungo,0,3,,,awd,,,,RSSSF,rsssf:gbis85:488,,decidido fora de campo; awarded 0-3; no ball
-1984-85-0199,1984/85,Fase única,,27,1985-06-08,,Nuno Tristão de Bula,FC Tombali,2,2,,,,,,,RSSSF,rsssf:gbis85:489,,
+1984-85-0194,1984/85,Fase única,,27,,,Benfica de Bissau,Atlético de Bissorã,3,0,,,awd,,,,RSSSF,rsssf:gbis85:484,,decidido fora de campo; awarded 3-0; Atlético Bissorã dns; data entre 08/06/1985 e 09/06/1985 (a página dá só o intervalo)
+1984-85-0195,1984/85,Fase única,,27,,,Mavegro FC,Estrela Negra de Bissau,3,2,,,,,,,RSSSF,rsssf:gbis85:485,,data entre 08/06/1985 e 09/06/1985 (a página dá só o intervalo)
+1984-85-0196,1984/85,Fase única,,27,,,Sporting da Guiné-Bissau,Os Balantas de Mansôa,5,2,,,,,,,RSSSF,rsssf:gbis85:486,,data entre 08/06/1985 e 09/06/1985 (a página dá só o intervalo)
+1984-85-0197,1984/85,Fase única,,27,,,FC Quínara,Desportivo de Gabú,3,0,,,awd,,,,RSSSF,rsssf:gbis85:487,,decidido fora de campo; awarded 3-0; Desp. Gabú dns; data entre 08/06/1985 e 09/06/1985 (a página dá só o intervalo)
+1984-85-0198,1984/85,Fase única,,27,,,Estrela Negra de Bolama,FC Canchungo,0,3,,,awd,,,,RSSSF,rsssf:gbis85:488,,decidido fora de campo; awarded 0-3; no ball; data entre 08/06/1985 e 09/06/1985 (a página dá só o intervalo)
+1984-85-0199,1984/85,Fase única,,27,,,Nuno Tristão de Bula,FC Tombali,2,2,,,,,,,RSSSF,rsssf:gbis85:489,,data entre 08/06/1985 e 09/06/1985 (a página dá só o intervalo)
 1984-85-0200,1984/85,Fase única,,27,1985-07-13,,Sporting de Bafatá,Ajuda Sport Clube,3,0,,,,,,,RSSSF,rsssf:gbis85:491,,
 1984-85-0201,1984/85,Fase única,,27,1985-07-26,,UDIB,Desportivo de Farim,6,1,,,,,,,RSSSF,rsssf:gbis85:493,,
 1984-85-0202,1984/85,Fase única,,28,1985-06-15,,FC Tombali,Sporting da Guiné-Bissau,0,4,,,,,,,RSSSF,rsssf:gbis85:497,,
@@ -2236,13 +2236,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1984-85-0215,1984/85,Fase única,,29,1985-07-31,,Benfica de Bissau,Ajuda Sport Clube,2,2,,,,,,,RSSSF,rsssf:gbis85:538,,
 1984-85-0216,1984/85,Fase única,,29,1985-08-01,,Sporting da Guiné-Bissau,FC Canchungo,3,0,,,,,,,RSSSF,rsssf:gbis85:540,,
 1984-85-0217,1984/85,Fase única,,29,1985-08-02,,UDIB,FC Tombali,4,0,,,,,,,RSSSF,rsssf:gbis85:542,,
-1984-85-0218,1984/85,Fase única,,30,1985-08-03,,Estrela Negra de Bissau,Estrela Negra de Bolama,3,0,,,awd,,,,RSSSF,rsssf:gbis85:546,,decidido fora de campo; awarded 3-0; EN Bolama dns
-1984-85-0219,1984/85,Fase única,,30,1985-08-03,,Desportivo de Gabú,Sporting da Guiné-Bissau,2,2,,,,,,,RSSSF,rsssf:gbis85:547,,
-1984-85-0220,1984/85,Fase única,,30,1985-08-03,,FC Canchungo,UDIB,1,2,,,,,,,RSSSF,rsssf:gbis85:548,,
-1984-85-0221,1984/85,Fase única,,30,1985-08-03,,Ajuda Sport Clube,FC Quínara,0,3,,,awd,,,,RSSSF,rsssf:gbis85:549,,decidido fora de campo; awarded 0-3; Ajuda SC dns
-1984-85-0222,1984/85,Fase única,,30,1985-08-03,,Atlético de Bissorã,Nuno Tristão de Bula,2,1,,,,,,,RSSSF,rsssf:gbis85:550,,
-1984-85-0223,1984/85,Fase única,,30,1985-08-03,,FC Tombali,Desportivo de Farim,3,0,,,awd,,,,RSSSF,rsssf:gbis85:551,,decidido fora de campo; awarded 3-0; Desp. Farim dns
-1984-85-0224,1984/85,Fase única,,30,1985-08-03,,Os Balantas de Mansôa,Sporting de Bafatá,0,2,,,,,,,RSSSF,rsssf:gbis85:552,,
+1984-85-0218,1984/85,Fase única,,30,,,Estrela Negra de Bissau,Estrela Negra de Bolama,3,0,,,awd,,,,RSSSF,rsssf:gbis85:546,,decidido fora de campo; awarded 3-0; EN Bolama dns; data entre 03/08/1985 e 04/08/1985 (a página dá só o intervalo)
+1984-85-0219,1984/85,Fase única,,30,,,Desportivo de Gabú,Sporting da Guiné-Bissau,2,2,,,,,,,RSSSF,rsssf:gbis85:547,,data entre 03/08/1985 e 04/08/1985 (a página dá só o intervalo)
+1984-85-0220,1984/85,Fase única,,30,,,FC Canchungo,UDIB,1,2,,,,,,,RSSSF,rsssf:gbis85:548,,data entre 03/08/1985 e 04/08/1985 (a página dá só o intervalo)
+1984-85-0221,1984/85,Fase única,,30,,,Ajuda Sport Clube,FC Quínara,0,3,,,awd,,,,RSSSF,rsssf:gbis85:549,,decidido fora de campo; awarded 0-3; Ajuda SC dns; data entre 03/08/1985 e 04/08/1985 (a página dá só o intervalo)
+1984-85-0222,1984/85,Fase única,,30,,,Atlético de Bissorã,Nuno Tristão de Bula,2,1,,,,,,,RSSSF,rsssf:gbis85:550,,data entre 03/08/1985 e 04/08/1985 (a página dá só o intervalo)
+1984-85-0223,1984/85,Fase única,,30,,,FC Tombali,Desportivo de Farim,3,0,,,awd,,,,RSSSF,rsssf:gbis85:551,,decidido fora de campo; awarded 3-0; Desp. Farim dns; data entre 03/08/1985 e 04/08/1985 (a página dá só o intervalo)
+1984-85-0224,1984/85,Fase única,,30,,,Os Balantas de Mansôa,Sporting de Bafatá,0,2,,,,,,,RSSSF,rsssf:gbis85:552,,data entre 03/08/1985 e 04/08/1985 (a página dá só o intervalo)
 1984-85-0225,1984/85,Fase única,,30,1985-08-07,,Mavegro FC,Benfica de Bissau,1,1,,,,,,,RSSSF,rsssf:gbis85:554,,
 1985-86-0001,1985/86,Fase única,,1,1985-10-05,,FC Quínara,FC Tombali,0,3,,,awd,,,,RSSSF,rsssf:gbis86:73,,decidido fora de campo; awarded 0-3; originally 1-2; FC Quínara fielded ineligible player
 1985-86-0002,1985/86,Fase única,,1,1985-10-05,,Ajuda Sport Clube,Desportivo de Farim,0,1,,,,,,,RSSSF,rsssf:gbis86:74,,
@@ -2340,14 +2340,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1985-86-0094,1985/86,Fase única,,12,1985-12-22,,Benfica de Bissau,Estrela Negra de Bolama,2,0,,,,,,,RSSSF,rsssf:gbis86:261,,
 1985-86-0095,1985/86,Fase única,,12,1985-12-23,,Os Balantas de Mansôa,Desportivo de Gabú,2,3,,,,,,,RSSSF,rsssf:gbis86:263,,
 1985-86-0096,1985/86,Fase única,,12,1985-12-23,,Ajuda Sport Clube,Mavegro FC,1,1,,,,,,,RSSSF,rsssf:gbis86:264,,
-1985-86-0097,1985/86,Fase única,,13,1985-12-28,,Sporting da Guiné-Bissau,Atlético de Bissorã,8,0,,,,,,,RSSSF,rsssf:gbis86:267,,
-1985-86-0098,1985/86,Fase única,,13,1985-12-28,,Desportivo de Farim,UDIB,1,7,,,,,,,RSSSF,rsssf:gbis86:268,,
-1985-86-0099,1985/86,Fase única,,13,1985-12-28,,Estrela Negra de Bissau,Benfica de Bissau,3,3,,,,,,,RSSSF,rsssf:gbis86:269,,
-1985-86-0100,1985/86,Fase única,,13,1985-12-28,,Estrela Negra de Bolama,Nuno Tristão de Bula,3,2,,,,,,,RSSSF,rsssf:gbis86:270,,
-1985-86-0101,1985/86,Fase única,,13,1985-12-28,,FC Tombali,Ajuda Sport Clube,4,1,,,,,,,RSSSF,rsssf:gbis86:271,,
-1985-86-0102,1985/86,Fase única,,13,1985-12-28,,Mavegro FC,Os Balantas de Mansôa,3,4,,,,,,,RSSSF,rsssf:gbis86:272,,
-1985-86-0103,1985/86,Fase única,,13,1985-12-28,,Desportivo de Gabú,FC Canchungo,3,1,,,,,,,RSSSF,rsssf:gbis86:273,,
-1985-86-0104,1985/86,Fase única,,13,1985-12-28,,Sporting de Bafatá,FC Quínara,1,0,,,,,,,RSSSF,rsssf:gbis86:274,,
+1985-86-0097,1985/86,Fase única,,13,,,Sporting da Guiné-Bissau,Atlético de Bissorã,8,0,,,,,,,RSSSF,rsssf:gbis86:267,,data entre 28/12/1985 e 29/12/1985 (a página dá só o intervalo)
+1985-86-0098,1985/86,Fase única,,13,,,Desportivo de Farim,UDIB,1,7,,,,,,,RSSSF,rsssf:gbis86:268,,data entre 28/12/1985 e 29/12/1985 (a página dá só o intervalo)
+1985-86-0099,1985/86,Fase única,,13,,,Estrela Negra de Bissau,Benfica de Bissau,3,3,,,,,,,RSSSF,rsssf:gbis86:269,,data entre 28/12/1985 e 29/12/1985 (a página dá só o intervalo)
+1985-86-0100,1985/86,Fase única,,13,,,Estrela Negra de Bolama,Nuno Tristão de Bula,3,2,,,,,,,RSSSF,rsssf:gbis86:270,,data entre 28/12/1985 e 29/12/1985 (a página dá só o intervalo)
+1985-86-0101,1985/86,Fase única,,13,,,FC Tombali,Ajuda Sport Clube,4,1,,,,,,,RSSSF,rsssf:gbis86:271,,data entre 28/12/1985 e 29/12/1985 (a página dá só o intervalo)
+1985-86-0102,1985/86,Fase única,,13,,,Mavegro FC,Os Balantas de Mansôa,3,4,,,,,,,RSSSF,rsssf:gbis86:272,,data entre 28/12/1985 e 29/12/1985 (a página dá só o intervalo)
+1985-86-0103,1985/86,Fase única,,13,,,Desportivo de Gabú,FC Canchungo,3,1,,,,,,,RSSSF,rsssf:gbis86:273,,data entre 28/12/1985 e 29/12/1985 (a página dá só o intervalo)
+1985-86-0104,1985/86,Fase única,,13,,,Sporting de Bafatá,FC Quínara,1,0,,,,,,,RSSSF,rsssf:gbis86:274,,data entre 28/12/1985 e 29/12/1985 (a página dá só o intervalo)
 1985-86-0105,1985/86,Fase única,,14,1986-02-15,,FC Quínara,Desportivo de Gabú,1,1,,,,,,,RSSSF,rsssf:gbis86:278,,
 1985-86-0106,1985/86,Fase única,,14,1986-02-15,,UDIB,Sporting da Guiné-Bissau,1,1,,,,,,,RSSSF,rsssf:gbis86:279,,
 1985-86-0107,1985/86,Fase única,,14,1986-02-16,,Sporting de Bafatá,Atlético de Bissorã,3,0,,,,,,,RSSSF,rsssf:gbis86:281,,
@@ -2378,14 +2378,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1985-86-0132,1985/86,Fase única,,,1986-03-12,,Sporting da Guiné-Bissau,Nuno Tristão de Bula,6,1,,,,,,,RSSSF,rsssf:gbis86:341,,
 1985-86-0133,1985/86,Fase única,,,1986-03-13,,UDIB,Sporting de Bafatá,1,1,,,,,,,RSSSF,rsssf:gbis86:343,,
 1985-86-0134,1985/86,Fase única,,,1986-03-26,,Estrela Negra de Bolama,FC Canchungo,2,0,,,,,,,RSSSF,rsssf:gbis86:345,,
-1985-86-0135,1985/86,Fase única,,17,1986-03-08,,Sporting de Bafatá,Mavegro FC,5,0,,,,,,,RSSSF,rsssf:gbis86:348,,
-1985-86-0136,1985/86,Fase única,,17,1986-03-08,,Desportivo de Gabú,FC Tombali,1,1,,,,,,,RSSSF,rsssf:gbis86:349,,
-1985-86-0137,1985/86,Fase única,,17,1986-03-08,,FC Quínara,Estrela Negra de Bolama,1,1,,,,,,,RSSSF,rsssf:gbis86:350,,
-1985-86-0138,1985/86,Fase única,,17,1986-03-08,,FC Canchungo,Estrela Negra de Bissau,2,3,,,,,,,RSSSF,rsssf:gbis86:351,,
-1985-86-0139,1985/86,Fase única,,17,1986-03-08,,Os Balantas de Mansôa,Desportivo de Farim,2,0,,,,,,,RSSSF,rsssf:gbis86:352,,
-1985-86-0140,1985/86,Fase única,,17,1986-03-08,,Nuno Tristão de Bula,Atlético de Bissorã,2,1,,,,,,,RSSSF,rsssf:gbis86:353,,
-1985-86-0141,1985/86,Fase única,,17,1986-03-08,,Ajuda Sport Clube,Sporting da Guiné-Bissau,0,4,,,,,,,RSSSF,rsssf:gbis86:354,,
-1985-86-0142,1985/86,Fase única,,17,1986-03-08,,Benfica de Bissau,UDIB,2,1,,,,,,,RSSSF,rsssf:gbis86:355,,
+1985-86-0135,1985/86,Fase única,,17,,,Sporting de Bafatá,Mavegro FC,5,0,,,,,,,RSSSF,rsssf:gbis86:348,,data entre 08/03/1986 e 09/03/1986 (a página dá só o intervalo)
+1985-86-0136,1985/86,Fase única,,17,,,Desportivo de Gabú,FC Tombali,1,1,,,,,,,RSSSF,rsssf:gbis86:349,,data entre 08/03/1986 e 09/03/1986 (a página dá só o intervalo)
+1985-86-0137,1985/86,Fase única,,17,,,FC Quínara,Estrela Negra de Bolama,1,1,,,,,,,RSSSF,rsssf:gbis86:350,,data entre 08/03/1986 e 09/03/1986 (a página dá só o intervalo)
+1985-86-0138,1985/86,Fase única,,17,,,FC Canchungo,Estrela Negra de Bissau,2,3,,,,,,,RSSSF,rsssf:gbis86:351,,data entre 08/03/1986 e 09/03/1986 (a página dá só o intervalo)
+1985-86-0139,1985/86,Fase única,,17,,,Os Balantas de Mansôa,Desportivo de Farim,2,0,,,,,,,RSSSF,rsssf:gbis86:352,,data entre 08/03/1986 e 09/03/1986 (a página dá só o intervalo)
+1985-86-0140,1985/86,Fase única,,17,,,Nuno Tristão de Bula,Atlético de Bissorã,2,1,,,,,,,RSSSF,rsssf:gbis86:353,,data entre 08/03/1986 e 09/03/1986 (a página dá só o intervalo)
+1985-86-0141,1985/86,Fase única,,17,,,Ajuda Sport Clube,Sporting da Guiné-Bissau,0,4,,,,,,,RSSSF,rsssf:gbis86:354,,data entre 08/03/1986 e 09/03/1986 (a página dá só o intervalo)
+1985-86-0142,1985/86,Fase única,,17,,,Benfica de Bissau,UDIB,2,1,,,,,,,RSSSF,rsssf:gbis86:355,,data entre 08/03/1986 e 09/03/1986 (a página dá só o intervalo)
 1985-86-0143,1985/86,Fase única,,18,1986-03-14,,Estrela Negra de Bissau,FC Quínara,2,1,,,,,,,RSSSF,rsssf:gbis86:359,,
 1985-86-0144,1985/86,Fase única,,18,1986-03-15,,FC Tombali,Mavegro FC,3,0,,,awd,,,,RSSSF,rsssf:gbis86:361,,decidido fora de campo; awarded 3-0; Ténis Clube dns
 1985-86-0145,1985/86,Fase única,,18,1986-03-15,,Estrela Negra de Bolama,Desportivo de Gabú,,,,,n/p,,,,RSSSF,rsssf:gbis86:362,,Desp. Gabú dns
@@ -2504,41 +2504,41 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1985-86-0258,1985/86,Fase única,,30,1986-06-29,,Os Balantas de Mansôa,Estrela Negra de Bolama,3,0,,,awd,,,,RSSSF,rsssf:gbis86:606,,decidido fora de campo; awarded 3-0; EN Bolama dns
 1985-86-0259,1985/86,Fase única,,30,1986-06-29,,FC Canchungo,FC Tombali,3,0,,,awd,,,,RSSSF,rsssf:gbis86:607,,decidido fora de campo; awarded 3-0; FC Tombali dns
 1985-86-0260,1985/86,Fase única,,30,1986-06-29,,Benfica de Bissau,Sporting da Guiné-Bissau,1,0,,,,,,,RSSSF,rsssf:gbis86:608,,
-1986-87-0001,1986/87,Primeira fase,B,2,1986-11-01,,Sporting da Guiné-Bissau,Desportivo de Gabú,1,0,,,,,,,RSSSF,rsssf:gbis87:78,,
-1986-87-0002,1986/87,Primeira fase,A,3,1986-11-08,,UDIB,Os Balantas de Mansôa,3,0,,,,,,,RSSSF,rsssf:gbis87:83,,
-1986-87-0003,1986/87,Primeira fase,A,3,1986-11-08,,Benfica de Bissau,Atlético de Bissorã,9,1,,,,,,,RSSSF,rsssf:gbis87:84,,
-1986-87-0004,1986/87,Primeira fase,A,3,1986-11-08,,Estrela Negra de Bolama,Estrela Negra de Bissau,,,,,n/p,,,,RSSSF,rsssf:gbis87:85,,EN Bissau dns
-1986-87-0005,1986/87,Primeira fase,A,3,1986-11-08,,FC Tombali,FC Quínara,4,1,,,,,,,RSSSF,rsssf:gbis87:86,,
+1986-87-0001,1986/87,Primeira fase,B,2,,,Sporting da Guiné-Bissau,Desportivo de Gabú,1,0,,,,,,,RSSSF,rsssf:gbis87:78,,data entre 01/11/1986 e 02/11/1986 (a página dá só o intervalo)
+1986-87-0002,1986/87,Primeira fase,A,3,,,UDIB,Os Balantas de Mansôa,3,0,,,,,,,RSSSF,rsssf:gbis87:83,,data entre 08/11/1986 e 09/11/1986 (a página dá só o intervalo)
+1986-87-0003,1986/87,Primeira fase,A,3,,,Benfica de Bissau,Atlético de Bissorã,9,1,,,,,,,RSSSF,rsssf:gbis87:84,,data entre 08/11/1986 e 09/11/1986 (a página dá só o intervalo)
+1986-87-0004,1986/87,Primeira fase,A,3,,,Estrela Negra de Bolama,Estrela Negra de Bissau,,,,,n/p,,,,RSSSF,rsssf:gbis87:85,,EN Bissau dns; data entre 08/11/1986 e 09/11/1986 (a página dá só o intervalo)
+1986-87-0005,1986/87,Primeira fase,A,3,,,FC Tombali,FC Quínara,4,1,,,,,,,RSSSF,rsssf:gbis87:86,,data entre 08/11/1986 e 09/11/1986 (a página dá só o intervalo)
 1986-87-0006,1986/87,Primeira fase,A,3,1987-04-08,,Estrela Negra de Bissau,Estrela Negra de Bolama,1,1,,,,,,,RSSSF,rsssf:gbis87:88,,
-1986-87-0007,1986/87,Primeira fase,B,3,1986-11-08,,Sporting de Bafatá,Mavegro FC,2,0,,,,,,,RSSSF,rsssf:gbis87:90,,
-1986-87-0008,1986/87,Primeira fase,B,3,1986-11-08,,Desportivo de Farim,Sporting da Guiné-Bissau,1,0,,,,,,,RSSSF,rsssf:gbis87:91,,
-1986-87-0009,1986/87,Primeira fase,B,3,1986-11-08,,FC Canchungo,Desportivo de Gabú,0,0,,,,,,,RSSSF,rsssf:gbis87:92,,also reported 1-0
-1986-87-0010,1986/87,Primeira fase,B,3,1986-11-08,,Nuno Tristão de Bula,Ajuda Sport Clube,3,0,,,,,,,RSSSF,rsssf:gbis87:93,,
-1986-87-0011,1986/87,Primeira fase,A,4,1986-11-15,,FC Quínara,UDIB,0,3,,,,,,,RSSSF,rsssf:gbis87:97,,
-1986-87-0012,1986/87,Primeira fase,A,4,1986-11-15,,Estrela Negra de Bolama,FC Tombali,2,2,,,,,,,RSSSF,rsssf:gbis87:98,,
-1986-87-0013,1986/87,Primeira fase,A,4,1986-11-15,,Estrela Negra de Bissau,Atlético de Bissorã,3,1,,,,,,,RSSSF,rsssf:gbis87:99,,
-1986-87-0014,1986/87,Primeira fase,A,4,1986-11-15,,Os Balantas de Mansôa,Benfica de Bissau,1,2,,,,,,,RSSSF,rsssf:gbis87:100,,
-1986-87-0015,1986/87,Primeira fase,B,4,1986-11-15,,Ajuda Sport Clube,Mavegro FC,1,1,,,,,,,RSSSF,rsssf:gbis87:102,,
-1986-87-0016,1986/87,Primeira fase,B,4,1986-11-15,,FC Canchungo,Nuno Tristão de Bula,4,2,,,,,,,RSSSF,rsssf:gbis87:103,,
-1986-87-0017,1986/87,Primeira fase,B,4,1986-11-15,,Desportivo de Gabú,Desportivo de Farim,2,1,,,,,,,RSSSF,rsssf:gbis87:104,,
-1986-87-0018,1986/87,Primeira fase,B,4,1986-11-15,,Sporting de Bafatá,Sporting da Guiné-Bissau,2,2,,,,,,,RSSSF,rsssf:gbis87:105,,
-1986-87-0019,1986/87,Primeira fase,A,5,1986-11-22,,Os Balantas de Mansôa,Estrela Negra de Bolama,0,5,,,,,,,RSSSF,rsssf:gbis87:109,,
-1986-87-0020,1986/87,Primeira fase,A,5,1986-11-22,,FC Tombali,Estrela Negra de Bissau,0,2,,,,,,,RSSSF,rsssf:gbis87:110,,
-1986-87-0021,1986/87,Primeira fase,A,5,1986-11-22,,FC Quínara,Atlético de Bissorã,2,2,,,,,,,RSSSF,rsssf:gbis87:111,,
-1986-87-0022,1986/87,Primeira fase,A,5,1986-11-22,,UDIB,Benfica de Bissau,0,1,,,,,,,RSSSF,rsssf:gbis87:112,,
-1986-87-0023,1986/87,Primeira fase,B,5,1986-11-22,,FC Canchungo,Sporting de Bafatá,0,4,,,,,,,RSSSF,rsssf:gbis87:114,,
-1986-87-0024,1986/87,Primeira fase,B,5,1986-11-22,,Nuno Tristão de Bula,Desportivo de Gabú,1,4,,,,,,,RSSSF,rsssf:gbis87:115,,
-1986-87-0025,1986/87,Primeira fase,B,5,1986-11-22,,Ajuda Sport Clube,Desportivo de Farim,1,0,,,,,,,RSSSF,rsssf:gbis87:116,,
-1986-87-0026,1986/87,Primeira fase,B,5,1986-11-22,,Sporting da Guiné-Bissau,Mavegro FC,1,0,,,,,,,RSSSF,rsssf:gbis87:117,,
+1986-87-0007,1986/87,Primeira fase,B,3,,,Sporting de Bafatá,Mavegro FC,2,0,,,,,,,RSSSF,rsssf:gbis87:90,,data entre 08/11/1986 e 09/11/1986 (a página dá só o intervalo)
+1986-87-0008,1986/87,Primeira fase,B,3,,,Desportivo de Farim,Sporting da Guiné-Bissau,1,0,,,,,,,RSSSF,rsssf:gbis87:91,,data entre 08/11/1986 e 09/11/1986 (a página dá só o intervalo)
+1986-87-0009,1986/87,Primeira fase,B,3,,,FC Canchungo,Desportivo de Gabú,0,0,,,,,,,RSSSF,rsssf:gbis87:92,,also reported 1-0; data entre 08/11/1986 e 09/11/1986 (a página dá só o intervalo)
+1986-87-0010,1986/87,Primeira fase,B,3,,,Nuno Tristão de Bula,Ajuda Sport Clube,3,0,,,,,,,RSSSF,rsssf:gbis87:93,,data entre 08/11/1986 e 09/11/1986 (a página dá só o intervalo)
+1986-87-0011,1986/87,Primeira fase,A,4,,,FC Quínara,UDIB,0,3,,,,,,,RSSSF,rsssf:gbis87:97,,data entre 15/11/1986 e 16/11/1986 (a página dá só o intervalo)
+1986-87-0012,1986/87,Primeira fase,A,4,,,Estrela Negra de Bolama,FC Tombali,2,2,,,,,,,RSSSF,rsssf:gbis87:98,,data entre 15/11/1986 e 16/11/1986 (a página dá só o intervalo)
+1986-87-0013,1986/87,Primeira fase,A,4,,,Estrela Negra de Bissau,Atlético de Bissorã,3,1,,,,,,,RSSSF,rsssf:gbis87:99,,data entre 15/11/1986 e 16/11/1986 (a página dá só o intervalo)
+1986-87-0014,1986/87,Primeira fase,A,4,,,Os Balantas de Mansôa,Benfica de Bissau,1,2,,,,,,,RSSSF,rsssf:gbis87:100,,data entre 15/11/1986 e 16/11/1986 (a página dá só o intervalo)
+1986-87-0015,1986/87,Primeira fase,B,4,,,Ajuda Sport Clube,Mavegro FC,1,1,,,,,,,RSSSF,rsssf:gbis87:102,,data entre 15/11/1986 e 16/11/1986 (a página dá só o intervalo)
+1986-87-0016,1986/87,Primeira fase,B,4,,,FC Canchungo,Nuno Tristão de Bula,4,2,,,,,,,RSSSF,rsssf:gbis87:103,,data entre 15/11/1986 e 16/11/1986 (a página dá só o intervalo)
+1986-87-0017,1986/87,Primeira fase,B,4,,,Desportivo de Gabú,Desportivo de Farim,2,1,,,,,,,RSSSF,rsssf:gbis87:104,,data entre 15/11/1986 e 16/11/1986 (a página dá só o intervalo)
+1986-87-0018,1986/87,Primeira fase,B,4,,,Sporting de Bafatá,Sporting da Guiné-Bissau,2,2,,,,,,,RSSSF,rsssf:gbis87:105,,data entre 15/11/1986 e 16/11/1986 (a página dá só o intervalo)
+1986-87-0019,1986/87,Primeira fase,A,5,,,Os Balantas de Mansôa,Estrela Negra de Bolama,0,5,,,,,,,RSSSF,rsssf:gbis87:109,,data entre 22/11/1986 e 23/11/1986 (a página dá só o intervalo)
+1986-87-0020,1986/87,Primeira fase,A,5,,,FC Tombali,Estrela Negra de Bissau,0,2,,,,,,,RSSSF,rsssf:gbis87:110,,data entre 22/11/1986 e 23/11/1986 (a página dá só o intervalo)
+1986-87-0021,1986/87,Primeira fase,A,5,,,FC Quínara,Atlético de Bissorã,2,2,,,,,,,RSSSF,rsssf:gbis87:111,,data entre 22/11/1986 e 23/11/1986 (a página dá só o intervalo)
+1986-87-0022,1986/87,Primeira fase,A,5,,,UDIB,Benfica de Bissau,0,1,,,,,,,RSSSF,rsssf:gbis87:112,,data entre 22/11/1986 e 23/11/1986 (a página dá só o intervalo)
+1986-87-0023,1986/87,Primeira fase,B,5,,,FC Canchungo,Sporting de Bafatá,0,4,,,,,,,RSSSF,rsssf:gbis87:114,,data entre 22/11/1986 e 23/11/1986 (a página dá só o intervalo)
+1986-87-0024,1986/87,Primeira fase,B,5,,,Nuno Tristão de Bula,Desportivo de Gabú,1,4,,,,,,,RSSSF,rsssf:gbis87:115,,data entre 22/11/1986 e 23/11/1986 (a página dá só o intervalo)
+1986-87-0025,1986/87,Primeira fase,B,5,,,Ajuda Sport Clube,Desportivo de Farim,1,0,,,,,,,RSSSF,rsssf:gbis87:116,,data entre 22/11/1986 e 23/11/1986 (a página dá só o intervalo)
+1986-87-0026,1986/87,Primeira fase,B,5,,,Sporting da Guiné-Bissau,Mavegro FC,1,0,,,,,,,RSSSF,rsssf:gbis87:117,,data entre 22/11/1986 e 23/11/1986 (a página dá só o intervalo)
 1986-87-0027,1986/87,Primeira fase,B,6,1986-11-28,,Mavegro FC,FC Canchungo,2,1,,,,,,,RSSSF,rsssf:gbis87:129,,
-1986-87-0028,1986/87,Primeira fase,A,7,1986-12-06,,Estrela Negra de Bissau,UDIB,1,0,,,,,,,RSSSF,rsssf:gbis87:138,,
-1986-87-0029,1986/87,Primeira fase,A,7,1986-12-06,,Estrela Negra de Bolama,Atlético de Bissorã,1,2,,,,,,,RSSSF,rsssf:gbis87:139,,
-1986-87-0030,1986/87,Primeira fase,A,7,1986-12-06,,FC Tombali,Benfica de Bissau,1,3,,,,,,,RSSSF,rsssf:gbis87:140,,
-1986-87-0031,1986/87,Primeira fase,A,7,1986-12-06,,Os Balantas de Mansôa,FC Quínara,1,2,,,,,,,RSSSF,rsssf:gbis87:141,,
-1986-87-0032,1986/87,Primeira fase,B,7,1986-12-06,,Mavegro FC,Desportivo de Gabú,2,4,,,,,,,RSSSF,rsssf:gbis87:143,,
-1986-87-0033,1986/87,Primeira fase,B,7,1986-12-06,,FC Canchungo,Desportivo de Farim,3,1,,,,,,,RSSSF,rsssf:gbis87:144,,
-1986-87-0034,1986/87,Primeira fase,B,7,1986-12-06,,Nuno Tristão de Bula,Sporting da Guiné-Bissau,4,3,,,,,,,RSSSF,rsssf:gbis87:145,,
-1986-87-0035,1986/87,Primeira fase,B,7,1986-12-06,,Sporting de Bafatá,Ajuda Sport Clube,2,0,,,,,,,RSSSF,rsssf:gbis87:146,,
+1986-87-0028,1986/87,Primeira fase,A,7,,,Estrela Negra de Bissau,UDIB,1,0,,,,,,,RSSSF,rsssf:gbis87:138,,data entre 06/12/1986 e 07/12/1986 (a página dá só o intervalo)
+1986-87-0029,1986/87,Primeira fase,A,7,,,Estrela Negra de Bolama,Atlético de Bissorã,1,2,,,,,,,RSSSF,rsssf:gbis87:139,,data entre 06/12/1986 e 07/12/1986 (a página dá só o intervalo)
+1986-87-0030,1986/87,Primeira fase,A,7,,,FC Tombali,Benfica de Bissau,1,3,,,,,,,RSSSF,rsssf:gbis87:140,,data entre 06/12/1986 e 07/12/1986 (a página dá só o intervalo)
+1986-87-0031,1986/87,Primeira fase,A,7,,,Os Balantas de Mansôa,FC Quínara,1,2,,,,,,,RSSSF,rsssf:gbis87:141,,data entre 06/12/1986 e 07/12/1986 (a página dá só o intervalo)
+1986-87-0032,1986/87,Primeira fase,B,7,,,Mavegro FC,Desportivo de Gabú,2,4,,,,,,,RSSSF,rsssf:gbis87:143,,data entre 06/12/1986 e 07/12/1986 (a página dá só o intervalo)
+1986-87-0033,1986/87,Primeira fase,B,7,,,FC Canchungo,Desportivo de Farim,3,1,,,,,,,RSSSF,rsssf:gbis87:144,,data entre 06/12/1986 e 07/12/1986 (a página dá só o intervalo)
+1986-87-0034,1986/87,Primeira fase,B,7,,,Nuno Tristão de Bula,Sporting da Guiné-Bissau,4,3,,,,,,,RSSSF,rsssf:gbis87:145,,data entre 06/12/1986 e 07/12/1986 (a página dá só o intervalo)
+1986-87-0035,1986/87,Primeira fase,B,7,,,Sporting de Bafatá,Ajuda Sport Clube,2,0,,,,,,,RSSSF,rsssf:gbis87:146,,data entre 06/12/1986 e 07/12/1986 (a página dá só o intervalo)
 1986-87-0036,1986/87,Primeira fase,B,10,1987-04-08,,Ajuda Sport Clube,Nuno Tristão de Bula,1,1,,,,,,,RSSSF,rsssf:gbis87:210,,
 1986-87-0037,1986/87,Primeira fase,A,11,1987-04-04,,UDIB,FC Quínara,6,1,,,,,,,RSSSF,rsssf:gbis87:215,,
 1986-87-0038,1986/87,Primeira fase,A,11,1987-04-04,,FC Tombali,Estrela Negra de Bolama,3,1,,,,,,,RSSSF,rsssf:gbis87:216,,
@@ -2549,14 +2549,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1986-87-0043,1986/87,Primeira fase,B,11,1987-04-05,,Desportivo de Farim,Desportivo de Gabú,1,2,,,,,,,RSSSF,rsssf:gbis87:224,,
 1986-87-0044,1986/87,Primeira fase,B,11,1987-04-05,,Sporting da Guiné-Bissau,Sporting de Bafatá,,,,,abd,,,,RSSSF,rsssf:gbis87:225,,abandonado ou suspenso; não vale na tabela; 0-0 abd due to fire at power plant
 1986-87-0045,1986/87,Primeira fase,B,11,1987-04-14,,Sporting da Guiné-Bissau,Sporting de Bafatá,1,2,,,,,,,RSSSF,rsssf:gbis87:227,,
-1986-87-0046,1986/87,Primeira fase,A,12,1987-04-18,,Estrela Negra de Bolama,Os Balantas de Mansôa,1,1,,,,,,,RSSSF,rsssf:gbis87:231,,
-1986-87-0047,1986/87,Primeira fase,A,12,1987-04-18,,Estrela Negra de Bissau,FC Tombali,3,3,,,,,,,RSSSF,rsssf:gbis87:232,,
-1986-87-0048,1986/87,Primeira fase,A,12,1987-04-18,,Atlético de Bissorã,FC Quínara,3,0,,,,,,,RSSSF,rsssf:gbis87:233,,
-1986-87-0049,1986/87,Primeira fase,A,12,1987-04-18,,Benfica de Bissau,UDIB,1,1,,,,,,,RSSSF,rsssf:gbis87:234,,
-1986-87-0050,1986/87,Primeira fase,B,12,1987-04-18,,Sporting de Bafatá,FC Canchungo,1,0,,,,,,,RSSSF,rsssf:gbis87:236,,
-1986-87-0051,1986/87,Primeira fase,B,12,1987-04-18,,Desportivo de Gabú,Nuno Tristão de Bula,3,1,,,,,,,RSSSF,rsssf:gbis87:237,,
-1986-87-0052,1986/87,Primeira fase,B,12,1987-04-18,,Desportivo de Farim,Ajuda Sport Clube,2,1,,,,,,,RSSSF,rsssf:gbis87:238,,
-1986-87-0053,1986/87,Primeira fase,B,12,1987-04-18,,Mavegro FC,Sporting da Guiné-Bissau,0,3,,,,,,,RSSSF,rsssf:gbis87:239,,
+1986-87-0046,1986/87,Primeira fase,A,12,,,Estrela Negra de Bolama,Os Balantas de Mansôa,1,1,,,,,,,RSSSF,rsssf:gbis87:231,,data entre 18/04/1987 e 19/04/1987 (a página dá só o intervalo)
+1986-87-0047,1986/87,Primeira fase,A,12,,,Estrela Negra de Bissau,FC Tombali,3,3,,,,,,,RSSSF,rsssf:gbis87:232,,data entre 18/04/1987 e 19/04/1987 (a página dá só o intervalo)
+1986-87-0048,1986/87,Primeira fase,A,12,,,Atlético de Bissorã,FC Quínara,3,0,,,,,,,RSSSF,rsssf:gbis87:233,,data entre 18/04/1987 e 19/04/1987 (a página dá só o intervalo)
+1986-87-0049,1986/87,Primeira fase,A,12,,,Benfica de Bissau,UDIB,1,1,,,,,,,RSSSF,rsssf:gbis87:234,,data entre 18/04/1987 e 19/04/1987 (a página dá só o intervalo)
+1986-87-0050,1986/87,Primeira fase,B,12,,,Sporting de Bafatá,FC Canchungo,1,0,,,,,,,RSSSF,rsssf:gbis87:236,,data entre 18/04/1987 e 19/04/1987 (a página dá só o intervalo)
+1986-87-0051,1986/87,Primeira fase,B,12,,,Desportivo de Gabú,Nuno Tristão de Bula,3,1,,,,,,,RSSSF,rsssf:gbis87:237,,data entre 18/04/1987 e 19/04/1987 (a página dá só o intervalo)
+1986-87-0052,1986/87,Primeira fase,B,12,,,Desportivo de Farim,Ajuda Sport Clube,2,1,,,,,,,RSSSF,rsssf:gbis87:238,,data entre 18/04/1987 e 19/04/1987 (a página dá só o intervalo)
+1986-87-0053,1986/87,Primeira fase,B,12,,,Mavegro FC,Sporting da Guiné-Bissau,0,3,,,,,,,RSSSF,rsssf:gbis87:239,,data entre 18/04/1987 e 19/04/1987 (a página dá só o intervalo)
 1986-87-0054,1986/87,Primeira fase,A,13,1987-04-25,,UDIB,Estrela Negra de Bolama,,,,,vit_m,,,,RSSSF,rsssf:gbis87:269,,vitória do UDIB sem placar conhecido (a página diz só quem venceu)
 1986-87-0055,1986/87,Primeira fase,A,13,1987-04-25,,FC Tombali,Atlético de Bissorã,,,,,vit_m,,,,RSSSF,rsssf:gbis87:270,,vitória do FC Tombali sem placar conhecido (a página diz só quem venceu)
 1986-87-0056,1986/87,Primeira fase,A,13,1987-04-25,,Os Balantas de Mansôa,Estrela Negra de Bissau,0,0,,,,,,,RSSSF,rsssf:gbis87:271,,
@@ -2628,21 +2628,21 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1987-88-0053,1987/88,Fase única,,11,1988-02-28,,Desportivo de Gabú,Estrela Negra de Bissau,0,1,,,,,,,RSSSF,rsssf:gbis88:178,,
 1987-88-0054,1987/88,Fase única,,11,1988-02-28,,Atlético de Bissorã,Nuno Tristão de Bula,2,1,,,,,,,RSSSF,rsssf:gbis88:179,,
 1987-88-0055,1987/88,Fase única,,11,1988-02-28,,Desportivo de Farim,FC Tombali,3,3,,,,,,,RSSSF,rsssf:gbis88:180,,
-1987-88-0056,1987/88,Fase única,,12,1988-03-05,,Nuno Tristão de Bula,UDIB,0,1,,,,,,,RSSSF,rsssf:gbis88:183,,
-1987-88-0057,1987/88,Fase única,,12,1988-03-05,,Sporting da Guiné-Bissau,Estrela Negra de Bissau,0,1,,,,,,,RSSSF,rsssf:gbis88:184,,
-1987-88-0058,1987/88,Fase única,,12,1988-03-05,,FC Tombali,Atlético de Bissorã,3,0,,,awd,,,,RSSSF,rsssf:gbis88:185,,decidido fora de campo; awarded 3-0; abd when Tombali scores 3rd goal
-1987-88-0059,1987/88,Fase única,,12,1988-03-05,,Benfica de Bissau,Desportivo de Farim,7,2,,,,,,,RSSSF,rsssf:gbis88:186,,
-1987-88-0060,1987/88,Fase única,,12,1988-03-05,,Sporting de Bafatá,Desportivo de Gabú,3,0,,,,,,,RSSSF,rsssf:gbis88:187,,
-1987-88-0061,1987/88,Fase única,,13,1988-03-12,,Atlético de Bissorã,Benfica de Bissau,1,2,,,,,,,RSSSF,rsssf:gbis88:190,,
-1987-88-0062,1987/88,Fase única,,13,1988-03-12,,UDIB,FC Tombali,3,0,,,,,,,RSSSF,rsssf:gbis88:191,,
-1987-88-0063,1987/88,Fase única,,13,1988-03-12,,Desportivo de Gabú,Sporting da Guiné-Bissau,2,1,,,,,,,RSSSF,rsssf:gbis88:192,,
-1987-88-0064,1987/88,Fase única,,13,1988-03-12,,Estrela Negra de Bissau,Nuno Tristão de Bula,2,0,,,,,,,RSSSF,rsssf:gbis88:193,,
-1987-88-0065,1987/88,Fase única,,13,1988-03-12,,Desportivo de Farim,Sporting de Bafatá,0,3,,,,,,,RSSSF,rsssf:gbis88:194,,
-1987-88-0066,1987/88,Fase única,,14,1988-03-19,,Nuno Tristão de Bula,Sporting da Guiné-Bissau,,,,,vit_v,,,,RSSSF,rsssf:gbis88:210,,vitória do Sporting da Guiné-Bissau sem placar conhecido (a página diz só quem venceu)
-1987-88-0067,1987/88,Fase única,,14,1988-03-19,,FC Tombali,Estrela Negra de Bissau,,,,,vit_v,,,,RSSSF,rsssf:gbis88:211,,vitória do Estrela Negra de Bissau sem placar conhecido (a página diz só quem venceu)
-1987-88-0068,1987/88,Fase única,,14,1988-03-19,,Benfica de Bissau,UDIB,,,,,vit_m,,,,RSSSF,rsssf:gbis88:212,,vitória do Benfica de Bissau sem placar conhecido (a página diz só quem venceu)
-1987-88-0069,1987/88,Fase única,,14,1988-03-19,,Sporting de Bafatá,Atlético de Bissorã,,,,,vit_m,,,,RSSSF,rsssf:gbis88:213,,vitória do Sporting de Bafatá sem placar conhecido (a página diz só quem venceu)
-1987-88-0070,1987/88,Fase única,,14,1988-03-19,,Desportivo de Farim,Desportivo de Gabú,,,,,vit_v,,,,RSSSF,rsssf:gbis88:214,,vitória do Desportivo de Gabú sem placar conhecido (a página diz só quem venceu)
+1987-88-0056,1987/88,Fase única,,12,,,Nuno Tristão de Bula,UDIB,0,1,,,,,,,RSSSF,rsssf:gbis88:183,,data entre 05/03/1988 e 06/03/1988 (a página dá só o intervalo)
+1987-88-0057,1987/88,Fase única,,12,,,Sporting da Guiné-Bissau,Estrela Negra de Bissau,0,1,,,,,,,RSSSF,rsssf:gbis88:184,,data entre 05/03/1988 e 06/03/1988 (a página dá só o intervalo)
+1987-88-0058,1987/88,Fase única,,12,,,FC Tombali,Atlético de Bissorã,3,0,,,awd,,,,RSSSF,rsssf:gbis88:185,,decidido fora de campo; awarded 3-0; abd when Tombali scores 3rd goal; data entre 05/03/1988 e 06/03/1988 (a página dá só o intervalo)
+1987-88-0059,1987/88,Fase única,,12,,,Benfica de Bissau,Desportivo de Farim,7,2,,,,,,,RSSSF,rsssf:gbis88:186,,data entre 05/03/1988 e 06/03/1988 (a página dá só o intervalo)
+1987-88-0060,1987/88,Fase única,,12,,,Sporting de Bafatá,Desportivo de Gabú,3,0,,,,,,,RSSSF,rsssf:gbis88:187,,data entre 05/03/1988 e 06/03/1988 (a página dá só o intervalo)
+1987-88-0061,1987/88,Fase única,,13,,,Atlético de Bissorã,Benfica de Bissau,1,2,,,,,,,RSSSF,rsssf:gbis88:190,,data entre 12/03/1988 e 13/03/1988 (a página dá só o intervalo)
+1987-88-0062,1987/88,Fase única,,13,,,UDIB,FC Tombali,3,0,,,,,,,RSSSF,rsssf:gbis88:191,,data entre 12/03/1988 e 13/03/1988 (a página dá só o intervalo)
+1987-88-0063,1987/88,Fase única,,13,,,Desportivo de Gabú,Sporting da Guiné-Bissau,2,1,,,,,,,RSSSF,rsssf:gbis88:192,,data entre 12/03/1988 e 13/03/1988 (a página dá só o intervalo)
+1987-88-0064,1987/88,Fase única,,13,,,Estrela Negra de Bissau,Nuno Tristão de Bula,2,0,,,,,,,RSSSF,rsssf:gbis88:193,,data entre 12/03/1988 e 13/03/1988 (a página dá só o intervalo)
+1987-88-0065,1987/88,Fase única,,13,,,Desportivo de Farim,Sporting de Bafatá,0,3,,,,,,,RSSSF,rsssf:gbis88:194,,data entre 12/03/1988 e 13/03/1988 (a página dá só o intervalo)
+1987-88-0066,1987/88,Fase única,,14,,,Nuno Tristão de Bula,Sporting da Guiné-Bissau,,,,,vit_v,,,,RSSSF,rsssf:gbis88:210,,vitória do Sporting da Guiné-Bissau sem placar conhecido (a página diz só quem venceu); data entre 19/03/1988 e 20/03/1988 (a página dá só o intervalo)
+1987-88-0067,1987/88,Fase única,,14,,,FC Tombali,Estrela Negra de Bissau,,,,,vit_v,,,,RSSSF,rsssf:gbis88:211,,vitória do Estrela Negra de Bissau sem placar conhecido (a página diz só quem venceu); data entre 19/03/1988 e 20/03/1988 (a página dá só o intervalo)
+1987-88-0068,1987/88,Fase única,,14,,,Benfica de Bissau,UDIB,,,,,vit_m,,,,RSSSF,rsssf:gbis88:212,,vitória do Benfica de Bissau sem placar conhecido (a página diz só quem venceu); data entre 19/03/1988 e 20/03/1988 (a página dá só o intervalo)
+1987-88-0069,1987/88,Fase única,,14,,,Sporting de Bafatá,Atlético de Bissorã,,,,,vit_m,,,,RSSSF,rsssf:gbis88:213,,vitória do Sporting de Bafatá sem placar conhecido (a página diz só quem venceu); data entre 19/03/1988 e 20/03/1988 (a página dá só o intervalo)
+1987-88-0070,1987/88,Fase única,,14,,,Desportivo de Farim,Desportivo de Gabú,,,,,vit_v,,,,RSSSF,rsssf:gbis88:214,,vitória do Desportivo de Gabú sem placar conhecido (a página diz só quem venceu); data entre 19/03/1988 e 20/03/1988 (a página dá só o intervalo)
 1987-88-0071,1987/88,Fase única,,15,,,Desportivo de Gabú,Nuno Tristão de Bula,,,,,vit_m,,,,RSSSF,rsssf:gbis88:217,,vitória do Desportivo de Gabú sem placar conhecido (a página diz só quem venceu)
 1987-88-0072,1987/88,Fase única,,15,,,Sporting da Guiné-Bissau,FC Tombali,,,,,vit_m,,,,RSSSF,rsssf:gbis88:218,,vitória do Sporting da Guiné-Bissau sem placar conhecido (a página diz só quem venceu)
 1987-88-0073,1987/88,Fase única,,15,,,Estrela Negra de Bissau,Benfica de Bissau,,,,,emp,,,,RSSSF,rsssf:gbis88:219,,empate sem placar conhecido (a página diz só que foi empate)
@@ -2679,25 +2679,25 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1988-89-0015,1988/89,Fase única,,8,1989-01-08,,Mavegro FC,Ajuda Sport Clube,3,1,,,,,,,RSSSF,rsssf:gbis89:100,,
 1988-89-0016,1988/89,Fase única,,12,1989-02-04,,FC Tombali,Sporting da Guiné-Bissau,1,2,,,,,,,RSSSF,rsssf:gbis89:135,,
 1988-89-0017,1988/89,Fase única,,12,1989-02-05,,Ajuda Sport Clube,Benfica de Bissau,0,4,,,,,,,RSSSF,rsssf:gbis89:137,,
-1988-89-0018,1988/89,Fase única,,13,1989-02-11,,Sporting de Bafatá,Mavegro FC,2,4,,,,,,,RSSSF,rsssf:gbis89:140,,
-1988-89-0019,1988/89,Fase única,,13,1989-02-11,,Atlético de Bissorã,Benfica de Bissau,1,2,,,,,,,RSSSF,rsssf:gbis89:141,,
-1988-89-0020,1988/89,Fase única,,13,1989-02-11,,UDIB,Desportivo de Farim,2,1,,,,,,,RSSSF,rsssf:gbis89:142,,
-1988-89-0021,1988/89,Fase única,,13,1989-02-11,,Estrela Negra de Bissau,Estrela Negra de Bolama,,,,,vit_v,,,,RSSSF,rsssf:gbis89:143,,vitória do Estrela Negra de Bolama sem placar conhecido (a página diz só quem venceu)
-1988-89-0022,1988/89,Fase única,,13,1989-02-11,,Sporting da Guiné-Bissau,FC Quínara,4,0,,,,,,,RSSSF,rsssf:gbis89:144,,
-1988-89-0023,1988/89,Fase única,,13,1989-02-11,,Ajuda Sport Clube,FC Canchungo,0,1,,,,,,,RSSSF,rsssf:gbis89:145,,
-1988-89-0024,1988/89,Fase única,,13,1989-02-11,,Desportivo de Gabú,Nuno Tristão de Bula,3,1,,,,,,,RSSSF,rsssf:gbis89:146,,
-1988-89-0025,1988/89,Fase única,,15,1989-02-25,,Desportivo de Gabú,Benfica de Bissau,2,2,,,,,,,RSSSF,rsssf:gbis89:174,,
-1988-89-0026,1988/89,Fase única,,15,1989-02-25,,FC Canchungo,Atlético de Bissorã,5,1,,,,,,,RSSSF,rsssf:gbis89:175,,
-1988-89-0027,1988/89,Fase única,,15,1989-02-25,,Os Balantas de Mansôa,Desportivo de Farim,1,1,,,,,,,RSSSF,rsssf:gbis89:176,,
-1988-89-0028,1988/89,Fase única,,15,1989-02-25,,Estrela Negra de Bissau,Ajuda Sport Clube,1,0,,,,,,,RSSSF,rsssf:gbis89:177,,
-1988-89-0029,1988/89,Fase única,,15,1989-02-25,,FC Quínara,FC Tombali,2,2,,,,,,,RSSSF,rsssf:gbis89:178,,
-1988-89-0030,1988/89,Fase única,,15,1989-02-25,,Sporting de Bafatá,Nuno Tristão de Bula,2,0,,,,,,,RSSSF,rsssf:gbis89:179,,
-1988-89-0031,1988/89,Fase única,,15,1989-02-25,,UDIB,Estrela Negra de Bolama,1,1,,,,,,,RSSSF,rsssf:gbis89:180,tba,
-1988-89-0032,1988/89,Fase única,,16,1989-03-12,,Estrela Negra de Bissau,Benfica de Bissau,1,0,,,,,,,RSSSF,rsssf:gbis89:186,,
-1988-89-0033,1988/89,Fase única,,16,1989-03-12,,Sporting da Guiné-Bissau,Estrela Negra de Bolama,3,1,,,,,,,RSSSF,rsssf:gbis89:187,,
-1988-89-0034,1988/89,Fase única,,16,1989-03-12,,UDIB,Nuno Tristão de Bula,2,0,,,,,,,RSSSF,rsssf:gbis89:188,,
-1988-89-0035,1988/89,Fase única,,16,1989-03-12,,Sporting de Bafatá,Ajuda Sport Clube,1,0,,,,,,,RSSSF,rsssf:gbis89:189,,
-1988-89-0036,1988/89,Fase única,,16,1989-03-12,,Desportivo de Gabú,FC Canchungo,1,1,,,,,,,RSSSF,rsssf:gbis89:190,tba,
+1988-89-0018,1988/89,Fase única,,13,,,Sporting de Bafatá,Mavegro FC,2,4,,,,,,,RSSSF,rsssf:gbis89:140,,data entre 11/02/1989 e 12/02/1989 (a página dá só o intervalo)
+1988-89-0019,1988/89,Fase única,,13,,,Atlético de Bissorã,Benfica de Bissau,1,2,,,,,,,RSSSF,rsssf:gbis89:141,,data entre 11/02/1989 e 12/02/1989 (a página dá só o intervalo)
+1988-89-0020,1988/89,Fase única,,13,,,UDIB,Desportivo de Farim,2,1,,,,,,,RSSSF,rsssf:gbis89:142,,data entre 11/02/1989 e 12/02/1989 (a página dá só o intervalo)
+1988-89-0021,1988/89,Fase única,,13,,,Estrela Negra de Bissau,Estrela Negra de Bolama,,,,,vit_v,,,,RSSSF,rsssf:gbis89:143,,vitória do Estrela Negra de Bolama sem placar conhecido (a página diz só quem venceu); data entre 11/02/1989 e 12/02/1989 (a página dá só o intervalo)
+1988-89-0022,1988/89,Fase única,,13,,,Sporting da Guiné-Bissau,FC Quínara,4,0,,,,,,,RSSSF,rsssf:gbis89:144,,data entre 11/02/1989 e 12/02/1989 (a página dá só o intervalo)
+1988-89-0023,1988/89,Fase única,,13,,,Ajuda Sport Clube,FC Canchungo,0,1,,,,,,,RSSSF,rsssf:gbis89:145,,data entre 11/02/1989 e 12/02/1989 (a página dá só o intervalo)
+1988-89-0024,1988/89,Fase única,,13,,,Desportivo de Gabú,Nuno Tristão de Bula,3,1,,,,,,,RSSSF,rsssf:gbis89:146,,data entre 11/02/1989 e 12/02/1989 (a página dá só o intervalo)
+1988-89-0025,1988/89,Fase única,,15,,,Desportivo de Gabú,Benfica de Bissau,2,2,,,,,,,RSSSF,rsssf:gbis89:174,,data entre 25/02/1989 e 26/02/1989 (a página dá só o intervalo)
+1988-89-0026,1988/89,Fase única,,15,,,FC Canchungo,Atlético de Bissorã,5,1,,,,,,,RSSSF,rsssf:gbis89:175,,data entre 25/02/1989 e 26/02/1989 (a página dá só o intervalo)
+1988-89-0027,1988/89,Fase única,,15,,,Os Balantas de Mansôa,Desportivo de Farim,1,1,,,,,,,RSSSF,rsssf:gbis89:176,,data entre 25/02/1989 e 26/02/1989 (a página dá só o intervalo)
+1988-89-0028,1988/89,Fase única,,15,,,Estrela Negra de Bissau,Ajuda Sport Clube,1,0,,,,,,,RSSSF,rsssf:gbis89:177,,data entre 25/02/1989 e 26/02/1989 (a página dá só o intervalo)
+1988-89-0029,1988/89,Fase única,,15,,,FC Quínara,FC Tombali,2,2,,,,,,,RSSSF,rsssf:gbis89:178,,data entre 25/02/1989 e 26/02/1989 (a página dá só o intervalo)
+1988-89-0030,1988/89,Fase única,,15,,,Sporting de Bafatá,Nuno Tristão de Bula,2,0,,,,,,,RSSSF,rsssf:gbis89:179,,data entre 25/02/1989 e 26/02/1989 (a página dá só o intervalo)
+1988-89-0031,1988/89,Fase única,,15,,,UDIB,Estrela Negra de Bolama,1,1,,,,,,,RSSSF,rsssf:gbis89:180,tba,data entre 25/02/1989 e 26/02/1989 (a página dá só o intervalo)
+1988-89-0032,1988/89,Fase única,,16,,,Estrela Negra de Bissau,Benfica de Bissau,1,0,,,,,,,RSSSF,rsssf:gbis89:186,,data entre 12/03/1989 e 13/03/1989 (a página dá só o intervalo)
+1988-89-0033,1988/89,Fase única,,16,,,Sporting da Guiné-Bissau,Estrela Negra de Bolama,3,1,,,,,,,RSSSF,rsssf:gbis89:187,,data entre 12/03/1989 e 13/03/1989 (a página dá só o intervalo)
+1988-89-0034,1988/89,Fase única,,16,,,UDIB,Nuno Tristão de Bula,2,0,,,,,,,RSSSF,rsssf:gbis89:188,,data entre 12/03/1989 e 13/03/1989 (a página dá só o intervalo)
+1988-89-0035,1988/89,Fase única,,16,,,Sporting de Bafatá,Ajuda Sport Clube,1,0,,,,,,,RSSSF,rsssf:gbis89:189,,data entre 12/03/1989 e 13/03/1989 (a página dá só o intervalo)
+1988-89-0036,1988/89,Fase única,,16,,,Desportivo de Gabú,FC Canchungo,1,1,,,,,,,RSSSF,rsssf:gbis89:190,tba,data entre 12/03/1989 e 13/03/1989 (a página dá só o intervalo)
 1988-89-0037,1988/89,Fase única,,19,1989-04-02,,Benfica de Bissau,Sporting da Guiné-Bissau,,,,,emp,,,,RSSSF,rsssf:gbis89:206,,empate sem placar conhecido (a página diz só que foi empate)
 1988-89-0038,1988/89,Fase única,,20,1989-04-09,,Os Balantas de Mansôa,Benfica de Bissau,0,0,,,,,,,RSSSF,rsssf:gbis89:209,,
 1988-89-0039,1988/89,Fase única,,20,1989-04-09,,Desportivo de Farim,Estrela Negra de Bolama,5,1,,,,,,,RSSSF,rsssf:gbis89:210,,
@@ -2741,17 +2741,17 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1989-90-0023,1989/90,Fase única,,4,1989-11-11,,Nuno Tristão de Bula,Estrela Negra de Bissau,4,1,,,,,,,RSSSF,rsssf:gbis90:94,,
 1989-90-0024,1989/90,Fase única,,4,1989-11-11,,Os Balantas de Mansôa,Sporting de Bafatá,1,2,,,,,,,RSSSF,rsssf:gbis90:95,,
 1989-90-0025,1989/90,Fase única,,5,1989-11-18,,Benfica de Bissau,Mavegro FC,,,,,vit_v,,,,RSSSF,rsssf:gbis90:115,,vitória do Mavegro FC sem placar conhecido (a página diz só quem venceu)
-1989-90-0026,1989/90,Fase única,,6,1989-11-25,,Os Balantas de Mansôa,Estrela Negra de Bissau,2,2,,,,,,,RSSSF,rsssf:gbis90:124,,
-1989-90-0027,1989/90,Fase única,,6,1989-11-25,,Sporting da Guiné-Bissau,Ajuda Sport Clube,3,0,,,,,,,RSSSF,rsssf:gbis90:125,,
-1989-90-0028,1989/90,Fase única,,6,1989-11-25,,Desportivo de Gabú,Benfica de Bissau,0,3,,,,,,,RSSSF,rsssf:gbis90:126,,
-1989-90-0029,1989/90,Fase única,,6,1989-11-25,,UDIB,Desportivo de Farim,5,0,,,,,,,RSSSF,rsssf:gbis90:127,,
-1989-90-0030,1989/90,Fase única,,6,1989-11-25,,Mavegro FC,Nuno Tristão de Bula,,,,,vit_v,,,,RSSSF,rsssf:gbis90:128,,vitória do Nuno Tristão de Bula sem placar conhecido (a página diz só quem venceu)
-1989-90-0031,1989/90,Fase única,,6,1989-11-25,,Sporting de Bafatá,FC Canchungo,2,1,,,,,Mansôa,,RSSSF,rsssf:gbis90:129,,played at Mansôa
-1989-90-0032,1989/90,Fase única,,12,1990-02-03,,Sporting de Bafatá,Benfica de Bissau,0,2,,,,,,,RSSSF,rsssf:gbis90:177,,
-1989-90-0033,1989/90,Fase única,,12,1990-02-03,,UDIB,FC Canchungo,1,1,,,,,,,RSSSF,rsssf:gbis90:178,,
-1989-90-0034,1989/90,Fase única,,12,1990-02-03,,Sporting da Guiné-Bissau,Nuno Tristão de Bula,5,1,,,,,,,RSSSF,rsssf:gbis90:179,,
-1989-90-0035,1989/90,Fase única,,12,1990-02-03,,Os Balantas de Mansôa,Desportivo de Farim,1,0,,,,,,,RSSSF,rsssf:gbis90:180,,
-1989-90-0036,1989/90,Fase única,,12,1990-02-03,,Desportivo de Gabú,Ajuda Sport Clube,1,0,,,,,,,RSSSF,rsssf:gbis90:181,,
+1989-90-0026,1989/90,Fase única,,6,,,Os Balantas de Mansôa,Estrela Negra de Bissau,2,2,,,,,,,RSSSF,rsssf:gbis90:124,,data entre 25/11/1989 e 26/11/1989 (a página dá só o intervalo)
+1989-90-0027,1989/90,Fase única,,6,,,Sporting da Guiné-Bissau,Ajuda Sport Clube,3,0,,,,,,,RSSSF,rsssf:gbis90:125,,data entre 25/11/1989 e 26/11/1989 (a página dá só o intervalo)
+1989-90-0028,1989/90,Fase única,,6,,,Desportivo de Gabú,Benfica de Bissau,0,3,,,,,,,RSSSF,rsssf:gbis90:126,,data entre 25/11/1989 e 26/11/1989 (a página dá só o intervalo)
+1989-90-0029,1989/90,Fase única,,6,,,UDIB,Desportivo de Farim,5,0,,,,,,,RSSSF,rsssf:gbis90:127,,data entre 25/11/1989 e 26/11/1989 (a página dá só o intervalo)
+1989-90-0030,1989/90,Fase única,,6,,,Mavegro FC,Nuno Tristão de Bula,,,,,vit_v,,,,RSSSF,rsssf:gbis90:128,,vitória do Nuno Tristão de Bula sem placar conhecido (a página diz só quem venceu); data entre 25/11/1989 e 26/11/1989 (a página dá só o intervalo)
+1989-90-0031,1989/90,Fase única,,6,,,Sporting de Bafatá,FC Canchungo,2,1,,,,,Mansôa,,RSSSF,rsssf:gbis90:129,,played at Mansôa; data entre 25/11/1989 e 26/11/1989 (a página dá só o intervalo)
+1989-90-0032,1989/90,Fase única,,12,,,Sporting de Bafatá,Benfica de Bissau,0,2,,,,,,,RSSSF,rsssf:gbis90:177,,data entre 03/02/1990 e 04/02/1990 (a página dá só o intervalo)
+1989-90-0033,1989/90,Fase única,,12,,,UDIB,FC Canchungo,1,1,,,,,,,RSSSF,rsssf:gbis90:178,,data entre 03/02/1990 e 04/02/1990 (a página dá só o intervalo)
+1989-90-0034,1989/90,Fase única,,12,,,Sporting da Guiné-Bissau,Nuno Tristão de Bula,5,1,,,,,,,RSSSF,rsssf:gbis90:179,,data entre 03/02/1990 e 04/02/1990 (a página dá só o intervalo)
+1989-90-0035,1989/90,Fase única,,12,,,Os Balantas de Mansôa,Desportivo de Farim,1,0,,,,,,,RSSSF,rsssf:gbis90:180,,data entre 03/02/1990 e 04/02/1990 (a página dá só o intervalo)
+1989-90-0036,1989/90,Fase única,,12,,,Desportivo de Gabú,Ajuda Sport Clube,1,0,,,,,,,RSSSF,rsssf:gbis90:181,,data entre 03/02/1990 e 04/02/1990 (a página dá só o intervalo)
 1989-90-0037,1989/90,Fase única,,12,1990-02-05,,Mavegro FC,Estrela Negra de Bissau,1,0,,,,,,,RSSSF,rsssf:gbis90:183,,
 1989-90-0038,1989/90,Fase única,,13,1990-02-10,,UDIB,Mavegro FC,2,1,,,,,,,RSSSF,rsssf:gbis90:203,,
 1989-90-0039,1989/90,Fase única,,13,1990-02-10,,Desportivo de Farim,Sporting da Guiné-Bissau,0,2,,,,,,,RSSSF,rsssf:gbis90:204,,
@@ -2759,12 +2759,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1989-90-0041,1989/90,Fase única,,13,1990-02-11,,Nuno Tristão de Bula,Sporting de Bafatá,0,1,,,,,,,RSSSF,rsssf:gbis90:207,,
 1989-90-0042,1989/90,Fase única,,13,1990-02-11,,FC Canchungo,Os Balantas de Mansôa,4,4,,,,,,,RSSSF,rsssf:gbis90:208,,
 1989-90-0043,1989/90,Fase única,,13,,,Ajuda Sport Clube,Benfica de Bissau,1,4,,,,,,,RSSSF,rsssf:gbis90:210,,
-1989-90-0044,1989/90,Fase única,,14,1990-03-10,,Desportivo de Gabú,UDIB,0,2,,,,,,,RSSSF,rsssf:gbis90:214,,
-1989-90-0045,1989/90,Fase única,,14,1990-03-10,,Sporting da Guiné-Bissau,Os Balantas de Mansôa,2,0,,,,,,,RSSSF,rsssf:gbis90:215,,
-1989-90-0046,1989/90,Fase única,,14,1990-03-10,,Sporting de Bafatá,Desportivo de Farim,1,0,,,,,,,RSSSF,rsssf:gbis90:216,,
-1989-90-0047,1989/90,Fase única,,14,1990-03-10,,Nuno Tristão de Bula,Ajuda Sport Clube,1,1,,,,,,,RSSSF,rsssf:gbis90:217,,
-1989-90-0048,1989/90,Fase única,,14,1990-03-10,,Mavegro FC,FC Canchungo,1,0,,,,,,,RSSSF,rsssf:gbis90:218,,
-1989-90-0049,1989/90,Fase única,,14,1990-03-10,,Benfica de Bissau,Estrela Negra de Bissau,,,,,n/p,,,,RSSSF,rsssf:gbis90:219,,referee boycott matches of EN Bissau
+1989-90-0044,1989/90,Fase única,,14,,,Desportivo de Gabú,UDIB,0,2,,,,,,,RSSSF,rsssf:gbis90:214,,data entre 10/03/1990 e 11/03/1990 (a página dá só o intervalo)
+1989-90-0045,1989/90,Fase única,,14,,,Sporting da Guiné-Bissau,Os Balantas de Mansôa,2,0,,,,,,,RSSSF,rsssf:gbis90:215,,data entre 10/03/1990 e 11/03/1990 (a página dá só o intervalo)
+1989-90-0046,1989/90,Fase única,,14,,,Sporting de Bafatá,Desportivo de Farim,1,0,,,,,,,RSSSF,rsssf:gbis90:216,,data entre 10/03/1990 e 11/03/1990 (a página dá só o intervalo)
+1989-90-0047,1989/90,Fase única,,14,,,Nuno Tristão de Bula,Ajuda Sport Clube,1,1,,,,,,,RSSSF,rsssf:gbis90:217,,data entre 10/03/1990 e 11/03/1990 (a página dá só o intervalo)
+1989-90-0048,1989/90,Fase única,,14,,,Mavegro FC,FC Canchungo,1,0,,,,,,,RSSSF,rsssf:gbis90:218,,data entre 10/03/1990 e 11/03/1990 (a página dá só o intervalo)
+1989-90-0049,1989/90,Fase única,,14,,,Benfica de Bissau,Estrela Negra de Bissau,,,,,n/p,,,,RSSSF,rsssf:gbis90:219,,referee boycott matches of EN Bissau; data entre 10/03/1990 e 11/03/1990 (a página dá só o intervalo)
 1989-90-0050,1989/90,Fase única,,14,1990-04-25,,Benfica de Bissau,Estrela Negra de Bissau,2,1,,,,,,,RSSSF,rsssf:gbis90:221,,
 1989-90-0051,1989/90,Fase única,,15,1990-03-16,,Estrela Negra de Bissau,Nuno Tristão de Bula,,,,,n/p,,,,RSSSF,rsssf:gbis90:225,,referee boycott matches of EN Bissau
 1989-90-0052,1989/90,Fase única,,15,1990-03-17,,UDIB,Benfica de Bissau,1,1,,,,,,,RSSSF,rsssf:gbis90:227,,
@@ -2787,12 +2787,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1989-90-0069,1989/90,Fase única,,17,1990-03-31,,FC Canchungo,Sporting de Bafatá,0,0,,,,,,,RSSSF,rsssf:gbis90:254,,
 1989-90-0070,1989/90,Fase única,,17,1990-03-31,,Estrela Negra de Bissau,Os Balantas de Mansôa,,,,,n/p,,,,RSSSF,rsssf:gbis90:255,,referee boycott matches of EN Bissau
 1989-90-0071,1989/90,Fase única,,17,1990-05-09,,Estrela Negra de Bissau,Os Balantas de Mansôa,1,0,,,,,,,RSSSF,rsssf:gbis90:257,,
-1989-90-0072,1989/90,Fase única,,18,1990-05-05,,Sporting da Guiné-Bissau,Estrela Negra de Bissau,1,1,,,,,,,RSSSF,rsssf:gbis90:260,,
-1989-90-0073,1989/90,Fase única,,18,1990-05-05,,Os Balantas de Mansôa,UDIB,1,4,,,,,,,RSSSF,rsssf:gbis90:261,,
-1989-90-0074,1989/90,Fase única,,18,1990-05-05,,Mavegro FC,Desportivo de Farim,1,0,,,,,,,RSSSF,rsssf:gbis90:262,,
-1989-90-0075,1989/90,Fase única,,18,1990-05-05,,Benfica de Bissau,FC Canchungo,7,1,,,,,,,RSSSF,rsssf:gbis90:263,,
-1989-90-0076,1989/90,Fase única,,18,1990-05-05,,Desportivo de Gabú,Nuno Tristão de Bula,3,1,,,,,,,RSSSF,rsssf:gbis90:264,,
-1989-90-0077,1989/90,Fase única,,18,1990-05-05,,Sporting de Bafatá,Ajuda Sport Clube,2,2,,,,,,,RSSSF,rsssf:gbis90:265,,
+1989-90-0072,1989/90,Fase única,,18,,,Sporting da Guiné-Bissau,Estrela Negra de Bissau,1,1,,,,,,,RSSSF,rsssf:gbis90:260,,data entre 05/05/1990 e 06/05/1990 (a página dá só o intervalo)
+1989-90-0073,1989/90,Fase única,,18,,,Os Balantas de Mansôa,UDIB,1,4,,,,,,,RSSSF,rsssf:gbis90:261,,data entre 05/05/1990 e 06/05/1990 (a página dá só o intervalo)
+1989-90-0074,1989/90,Fase única,,18,,,Mavegro FC,Desportivo de Farim,1,0,,,,,,,RSSSF,rsssf:gbis90:262,,data entre 05/05/1990 e 06/05/1990 (a página dá só o intervalo)
+1989-90-0075,1989/90,Fase única,,18,,,Benfica de Bissau,FC Canchungo,7,1,,,,,,,RSSSF,rsssf:gbis90:263,,data entre 05/05/1990 e 06/05/1990 (a página dá só o intervalo)
+1989-90-0076,1989/90,Fase única,,18,,,Desportivo de Gabú,Nuno Tristão de Bula,3,1,,,,,,,RSSSF,rsssf:gbis90:264,,data entre 05/05/1990 e 06/05/1990 (a página dá só o intervalo)
+1989-90-0077,1989/90,Fase única,,18,,,Sporting de Bafatá,Ajuda Sport Clube,2,2,,,,,,,RSSSF,rsssf:gbis90:265,,data entre 05/05/1990 e 06/05/1990 (a página dá só o intervalo)
 1989-90-0078,1989/90,Fase única,,19,1990-05-12,,Nuno Tristão de Bula,Benfica de Bissau,1,2,,,,,,,RSSSF,rsssf:gbis90:269,,
 1989-90-0079,1989/90,Fase única,,19,1990-05-12,,Ajuda Sport Clube,FC Canchungo,1,1,,,,,,,RSSSF,rsssf:gbis90:270,,
 1989-90-0080,1989/90,Fase única,,19,1990-05-12,,Estrela Negra de Bissau,Sporting de Bafatá,3,2,,,,,,,RSSSF,rsssf:gbis90:271,,
@@ -4104,37 +4104,37 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-11-0004,2010/11,Fase única,,5,,,FC Cuntum,Sporting de Bafatá,3,0,,,,,,,RSSSF,rsssf:gbis2011:55,,
 2010-11-0005,2010/11,Fase única,,5,,,FC Canchungo,Mavegro FC,,,,,n/p,,,,RSSSF,rsssf:gbis2011:56,,"jogo anulado (1-1); desclassificado (""Canchungo abd at 72'; Canchungo disqualified""); a tabela final o põe como ""DISQUALIFIED"" e os outros com 16 jogos"
 2010-11-0006,2010/11,Fase única,,5,,,Benfica de Bissau,Portos de Bissau,1,1,,,,,,,RSSSF,rsssf:gbis2011:57,,
-2010-11-0007,2010/11,Fase única,,6,2011-02-05,,Benfica de Bissau,Sporting da Guiné-Bissau,1,0,,,,,,,RSSSF,rsssf:gbis2011:60,,
-2010-11-0008,2010/11,Fase única,,6,2011-02-05,,Os Balantas de Mansôa,FC Cuntum,0,1,,,,,,,RSSSF,rsssf:gbis2011:62,,
-2010-11-0009,2010/11,Fase única,,6,2011-02-05,,Atlético de Bissorã,Sporting de Bafatá,2,0,,,,,,,RSSSF,rsssf:gbis2011:63,,
-2010-11-0010,2010/11,Fase única,,6,2011-02-05,,Portos de Bissau,Mavegro FC,,,,,vit_m,,,,RSSSF,rsssf:gbis2011:64,,vitória do Portos de Bissau sem placar conhecido (a página diz só quem venceu)
-2010-11-0011,2010/11,Fase única,,7,2011-02-12,,FC Cuntum,FC Canchungo,,,,,n/p,,,,RSSSF,rsssf:gbis2011:68,,"jogo anulado (3-1); desclassificado (""Canchungo abd at 72'; Canchungo disqualified""); a tabela final o põe como ""DISQUALIFIED"" e os outros com 16 jogos"
-2010-11-0012,2010/11,Fase única,,7,2011-02-12,,Binar FC,Mavegro FC,0,2,,,,,,,RSSSF,rsssf:gbis2011:69,,
-2010-11-0013,2010/11,Fase única,,7,2011-02-12,,Sporting de Bafatá,Benfica de Bissau,0,4,,,,,,,RSSSF,rsssf:gbis2011:70,,
-2010-11-0014,2010/11,Fase única,,7,2011-02-12,,Os Balantas de Mansôa,Atlético de Bissorã,0,1,,,,,,,RSSSF,rsssf:gbis2011:71,,
-2010-11-0015,2010/11,Fase única,,7,2011-02-12,,Sporting da Guiné-Bissau,Portos de Bissau,1,2,,,,,,,RSSSF,rsssf:gbis2011:72,,
+2010-11-0007,2010/11,Fase única,,6,,,Benfica de Bissau,Sporting da Guiné-Bissau,1,0,,,,,,,RSSSF,rsssf:gbis2011:60,,data entre 05/02/2011 e 06/02/2011 (a página dá só o intervalo)
+2010-11-0008,2010/11,Fase única,,6,,,Os Balantas de Mansôa,FC Cuntum,0,1,,,,,,,RSSSF,rsssf:gbis2011:62,,data entre 05/02/2011 e 06/02/2011 (a página dá só o intervalo)
+2010-11-0009,2010/11,Fase única,,6,,,Atlético de Bissorã,Sporting de Bafatá,2,0,,,,,,,RSSSF,rsssf:gbis2011:63,,data entre 05/02/2011 e 06/02/2011 (a página dá só o intervalo)
+2010-11-0010,2010/11,Fase única,,6,,,Portos de Bissau,Mavegro FC,,,,,vit_m,,,,RSSSF,rsssf:gbis2011:64,,vitória do Portos de Bissau sem placar conhecido (a página diz só quem venceu); data entre 05/02/2011 e 06/02/2011 (a página dá só o intervalo)
+2010-11-0011,2010/11,Fase única,,7,,,FC Cuntum,FC Canchungo,,,,,n/p,,,,RSSSF,rsssf:gbis2011:68,,"jogo anulado (3-1); data entre 12/02/2011 e 13/02/2011 (a página dá só o intervalo); desclassificado (""Canchungo abd at 72'; Canchungo disqualified""); a tabela final o põe como ""DISQUALIFIED"" e os outros com 16 jogos"
+2010-11-0012,2010/11,Fase única,,7,,,Binar FC,Mavegro FC,0,2,,,,,,,RSSSF,rsssf:gbis2011:69,,data entre 12/02/2011 e 13/02/2011 (a página dá só o intervalo)
+2010-11-0013,2010/11,Fase única,,7,,,Sporting de Bafatá,Benfica de Bissau,0,4,,,,,,,RSSSF,rsssf:gbis2011:70,,data entre 12/02/2011 e 13/02/2011 (a página dá só o intervalo)
+2010-11-0014,2010/11,Fase única,,7,,,Os Balantas de Mansôa,Atlético de Bissorã,0,1,,,,,,,RSSSF,rsssf:gbis2011:71,,data entre 12/02/2011 e 13/02/2011 (a página dá só o intervalo)
+2010-11-0015,2010/11,Fase única,,7,,,Sporting da Guiné-Bissau,Portos de Bissau,1,2,,,,,,,RSSSF,rsssf:gbis2011:72,,data entre 12/02/2011 e 13/02/2011 (a página dá só o intervalo)
 2010-11-0016,2010/11,Fase única,,8,,,Benfica de Bissau,Os Balantas de Mansôa,1,2,,,,,,,RSSSF,rsssf:gbis2011:88,,
 2010-11-0017,2010/11,Fase única,,8,,,FC Canchungo,Atlético de Bissorã,,,,,n/p,,,,RSSSF,rsssf:gbis2011:89,,"jogo anulado; desclassificado (""Canchungo abd at 72'; Canchungo disqualified""); a tabela final o põe como ""DISQUALIFIED"" e os outros com 16 jogos"
-2010-11-0018,2010/11,Fase única,,9,2011-03-12,,FC Canchungo,Benfica de Bissau,,,,,n/p,,,,RSSSF,rsssf:gbis2011:92,,"jogo anulado (2-1); desclassificado (""Canchungo abd at 72'; Canchungo disqualified""); a tabela final o põe como ""DISQUALIFIED"" e os outros com 16 jogos"
-2010-11-0019,2010/11,Fase única,,9,2011-03-12,,Mavegro FC,FC Cuntum,1,0,,,,,,,RSSSF,rsssf:gbis2011:93,,
-2010-11-0020,2010/11,Fase única,,9,2011-03-12,,Os Balantas de Mansôa,Portos de Bissau,5,2,,,,,,,RSSSF,rsssf:gbis2011:94,,
-2010-11-0021,2010/11,Fase única,,9,2011-03-12,,Sporting de Bafatá,Sporting da Guiné-Bissau,0,0,,,,,,,RSSSF,rsssf:gbis2011:95,,
-2010-11-0022,2010/11,Fase única,,9,2011-03-12,,Atlético de Bissorã,Binar FC,1,0,,,,,,,RSSSF,rsssf:gbis2011:96,,
-2010-11-0023,2010/11,Fase única,,10,2011-03-19,,FC Canchungo,Portos de Bissau,,,,,n/p,,,,RSSSF,rsssf:gbis2011:99,,"jogo anulado (1-1); desclassificado (""Canchungo abd at 72'; Canchungo disqualified""); a tabela final o põe como ""DISQUALIFIED"" e os outros com 16 jogos"
-2010-11-0024,2010/11,Fase única,,10,2011-03-19,,Sporting de Bafatá,Mavegro FC,1,1,,,,,,,RSSSF,rsssf:gbis2011:100,,
-2010-11-0025,2010/11,Fase única,,10,2011-03-19,,Benfica de Bissau,Binar FC,3,1,,,,,,,RSSSF,rsssf:gbis2011:101,,
-2010-11-0026,2010/11,Fase única,,10,2011-03-19,,Atlético de Bissorã,FC Cuntum,2,1,,,,,,,RSSSF,rsssf:gbis2011:102,,
-2010-11-0027,2010/11,Fase única,,10,2011-03-19,,Os Balantas de Mansôa,Sporting da Guiné-Bissau,2,1,,,,,,,RSSSF,rsssf:gbis2011:103,,
-2010-11-0028,2010/11,Fase única,,11,2011-04-02,,Mavegro FC,Atlético de Bissorã,0,0,,,,,,,RSSSF,rsssf:gbis2011:106,,
-2010-11-0029,2010/11,Fase única,,11,2011-04-02,,FC Cuntum,Benfica de Bissau,0,3,,,,,,,RSSSF,rsssf:gbis2011:107,,
-2010-11-0030,2010/11,Fase única,,11,2011-04-02,,Os Balantas de Mansôa,Sporting de Bafatá,3,0,,,,,,,RSSSF,rsssf:gbis2011:108,,
-2010-11-0031,2010/11,Fase única,,11,2011-04-02,,Sporting da Guiné-Bissau,FC Canchungo,,,,,n/p,,,,RSSSF,rsssf:gbis2011:109,,"jogo anulado (1-1); desclassificado (""Canchungo abd at 72'; Canchungo disqualified""); a tabela final o põe como ""DISQUALIFIED"" e os outros com 16 jogos"
-2010-11-0032,2010/11,Fase única,,11,2011-04-02,,Portos de Bissau,Binar FC,2,2,,,,,,,RSSSF,rsssf:gbis2011:110,,
-2010-11-0033,2010/11,Fase única,,12,2011-04-09,,Binar FC,Sporting da Guiné-Bissau,0,2,,,,,,,RSSSF,rsssf:gbis2011:113,,
-2010-11-0034,2010/11,Fase única,,12,2011-04-09,,Os Balantas de Mansôa,Mavegro FC,1,0,,,,,,,RSSSF,rsssf:gbis2011:114,,
-2010-11-0035,2010/11,Fase única,,12,2011-04-09,,Benfica de Bissau,Atlético de Bissorã,1,1,,,,,,,RSSSF,rsssf:gbis2011:115,,
-2010-11-0036,2010/11,Fase única,,12,2011-04-09,,Sporting de Bafatá,FC Canchungo,,,,,n/p,,,,RSSSF,rsssf:gbis2011:116,,"jogo anulado (2-0); desclassificado (""Canchungo abd at 72'; Canchungo disqualified""); a tabela final o põe como ""DISQUALIFIED"" e os outros com 16 jogos"
-2010-11-0037,2010/11,Fase única,,12,2011-04-09,,Portos de Bissau,FC Cuntum,2,3,,,,,,,RSSSF,rsssf:gbis2011:117,,
+2010-11-0018,2010/11,Fase única,,9,,,FC Canchungo,Benfica de Bissau,,,,,n/p,,,,RSSSF,rsssf:gbis2011:92,,"jogo anulado (2-1); data entre 12/03/2011 e 13/03/2011 (a página dá só o intervalo); desclassificado (""Canchungo abd at 72'; Canchungo disqualified""); a tabela final o põe como ""DISQUALIFIED"" e os outros com 16 jogos"
+2010-11-0019,2010/11,Fase única,,9,,,Mavegro FC,FC Cuntum,1,0,,,,,,,RSSSF,rsssf:gbis2011:93,,data entre 12/03/2011 e 13/03/2011 (a página dá só o intervalo)
+2010-11-0020,2010/11,Fase única,,9,,,Os Balantas de Mansôa,Portos de Bissau,5,2,,,,,,,RSSSF,rsssf:gbis2011:94,,data entre 12/03/2011 e 13/03/2011 (a página dá só o intervalo)
+2010-11-0021,2010/11,Fase única,,9,,,Sporting de Bafatá,Sporting da Guiné-Bissau,0,0,,,,,,,RSSSF,rsssf:gbis2011:95,,data entre 12/03/2011 e 13/03/2011 (a página dá só o intervalo)
+2010-11-0022,2010/11,Fase única,,9,,,Atlético de Bissorã,Binar FC,1,0,,,,,,,RSSSF,rsssf:gbis2011:96,,data entre 12/03/2011 e 13/03/2011 (a página dá só o intervalo)
+2010-11-0023,2010/11,Fase única,,10,,,FC Canchungo,Portos de Bissau,,,,,n/p,,,,RSSSF,rsssf:gbis2011:99,,"jogo anulado (1-1); data entre 19/03/2011 e 20/03/2011 (a página dá só o intervalo); desclassificado (""Canchungo abd at 72'; Canchungo disqualified""); a tabela final o põe como ""DISQUALIFIED"" e os outros com 16 jogos"
+2010-11-0024,2010/11,Fase única,,10,,,Sporting de Bafatá,Mavegro FC,1,1,,,,,,,RSSSF,rsssf:gbis2011:100,,data entre 19/03/2011 e 20/03/2011 (a página dá só o intervalo)
+2010-11-0025,2010/11,Fase única,,10,,,Benfica de Bissau,Binar FC,3,1,,,,,,,RSSSF,rsssf:gbis2011:101,,data entre 19/03/2011 e 20/03/2011 (a página dá só o intervalo)
+2010-11-0026,2010/11,Fase única,,10,,,Atlético de Bissorã,FC Cuntum,2,1,,,,,,,RSSSF,rsssf:gbis2011:102,,data entre 19/03/2011 e 20/03/2011 (a página dá só o intervalo)
+2010-11-0027,2010/11,Fase única,,10,,,Os Balantas de Mansôa,Sporting da Guiné-Bissau,2,1,,,,,,,RSSSF,rsssf:gbis2011:103,,data entre 19/03/2011 e 20/03/2011 (a página dá só o intervalo)
+2010-11-0028,2010/11,Fase única,,11,,,Mavegro FC,Atlético de Bissorã,0,0,,,,,,,RSSSF,rsssf:gbis2011:106,,data entre 02/04/2011 e 03/04/2011 (a página dá só o intervalo)
+2010-11-0029,2010/11,Fase única,,11,,,FC Cuntum,Benfica de Bissau,0,3,,,,,,,RSSSF,rsssf:gbis2011:107,,data entre 02/04/2011 e 03/04/2011 (a página dá só o intervalo)
+2010-11-0030,2010/11,Fase única,,11,,,Os Balantas de Mansôa,Sporting de Bafatá,3,0,,,,,,,RSSSF,rsssf:gbis2011:108,,data entre 02/04/2011 e 03/04/2011 (a página dá só o intervalo)
+2010-11-0031,2010/11,Fase única,,11,,,Sporting da Guiné-Bissau,FC Canchungo,,,,,n/p,,,,RSSSF,rsssf:gbis2011:109,,"jogo anulado (1-1); data entre 02/04/2011 e 03/04/2011 (a página dá só o intervalo); desclassificado (""Canchungo abd at 72'; Canchungo disqualified""); a tabela final o põe como ""DISQUALIFIED"" e os outros com 16 jogos"
+2010-11-0032,2010/11,Fase única,,11,,,Portos de Bissau,Binar FC,2,2,,,,,,,RSSSF,rsssf:gbis2011:110,,data entre 02/04/2011 e 03/04/2011 (a página dá só o intervalo)
+2010-11-0033,2010/11,Fase única,,12,,,Binar FC,Sporting da Guiné-Bissau,0,2,,,,,,,RSSSF,rsssf:gbis2011:113,,data entre 09/04/2011 e 10/04/2011 (a página dá só o intervalo)
+2010-11-0034,2010/11,Fase única,,12,,,Os Balantas de Mansôa,Mavegro FC,1,0,,,,,,,RSSSF,rsssf:gbis2011:114,,data entre 09/04/2011 e 10/04/2011 (a página dá só o intervalo)
+2010-11-0035,2010/11,Fase única,,12,,,Benfica de Bissau,Atlético de Bissorã,1,1,,,,,,,RSSSF,rsssf:gbis2011:115,,data entre 09/04/2011 e 10/04/2011 (a página dá só o intervalo)
+2010-11-0036,2010/11,Fase única,,12,,,Sporting de Bafatá,FC Canchungo,,,,,n/p,,,,RSSSF,rsssf:gbis2011:116,,"jogo anulado (2-0); data entre 09/04/2011 e 10/04/2011 (a página dá só o intervalo); desclassificado (""Canchungo abd at 72'; Canchungo disqualified""); a tabela final o põe como ""DISQUALIFIED"" e os outros com 16 jogos"
+2010-11-0037,2010/11,Fase única,,12,,,Portos de Bissau,FC Cuntum,2,3,,,,,,,RSSSF,rsssf:gbis2011:117,,data entre 09/04/2011 e 10/04/2011 (a página dá só o intervalo)
 2010-11-0038,2010/11,Fase única,,13,2011-04-21,,Sporting da Guiné-Bissau,FC Cuntum,1,0,,,,,,,RSSSF,rsssf:gbis2011:120,,
 2010-11-0039,2010/11,Fase única,,13,2011-04-21,,Benfica de Bissau,Mavegro FC,1,1,,,,,,,RSSSF,rsssf:gbis2011:121,,
 2010-11-0040,2010/11,Fase única,,13,2011-04-21,,FC Canchungo,Os Balantas de Mansôa,,,,,n/p,,,,RSSSF,rsssf:gbis2011:122,,"jogo anulado (0-3); desclassificado (""Canchungo abd at 72'; Canchungo disqualified""); a tabela final o põe como ""DISQUALIFIED"" e os outros com 16 jogos"

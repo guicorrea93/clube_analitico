@@ -229,7 +229,7 @@ Gerado por `python coleta/sen-1/importar.py`. Pacote em `data/coleta/sen-1/pacot
 - vitória sem placar conhecido (a página diz só quem venceu) — Port Autonome Stade de Mbour (s/d): bt
 - vitória sem placar conhecido (a página diz só quem venceu) — Dial Diop SC AS Douanes de Dakar (s/d): lt
 - vitória sem placar conhecido (a página diz só quem venceu) — SOTRAC ETICS de Mboro (s/d): bt
-- abandonado/suspenso, sem valer — ASC Jeanne d'Arc ASC Jaraaf (1992-03-21)
+- abandonado/suspenso, sem valer — ASC Jeanne d'Arc ASC Jaraaf (1992-03-21): data entre 21/03/1992 e 22/03/1992 (a página dá só o intervalo)
 - vitória sem placar conhecido (a página diz só quem venceu) — ASC Jeanne d'Arc ASC Jaraaf (s/d): bt; replay
 - vitória sem placar conhecido (a página diz só quem venceu) — Dial Diop SC Casa Sports (s/d): lt
 - vitória sem placar conhecido (a página diz só quem venceu) — US Gorée ASC Jeanne d'Arc (s/d): lt
@@ -286,8 +286,8 @@ Gerado por `python coleta/sen-1/importar.py`. Pacote em `data/coleta/sen-1/pacot
 - vitória sem placar conhecido (a página diz só quem venceu) — ASC Jeanne d'Arc Sonacos (s/d): bt
 - vitória sem placar conhecido (a página diz só quem venceu) — ETICS de Mboro US Ouakam (s/d): bt
 - anulado — Stade de Mbour Dial Diop SC (s/d): bt; desclassificado depois de dois W.O. ("All matches that Dial Diop took part were annulled")
-- anulado — Dial Diop SC 0-4 US Rail (1993-01-02): desclassificado depois de dois W.O. ("All matches that Dial Diop took part were annulled")
-- anulado — ASC Jeanne d'Arc 1-0 Dial Diop SC (1993-01-15): desclassificado depois de dois W.O. ("All matches that Dial Diop took part were annulled")
+- anulado — Dial Diop SC 0-4 US Rail (1993-01-02): data entre 02/01/1993 e 03/01/1993 (a página dá só o intervalo); desclassificado depois de dois W.O. ("All matches that Dial Diop took part were annulled")
+- anulado — ASC Jeanne d'Arc 1-0 Dial Diop SC (1993-01-15): data entre 15/01/1993 e 16/01/1993 (a página dá só o intervalo); desclassificado depois de dois W.O. ("All matches that Dial Diop took part were annulled")
 - anulado — ASC La Linguère Dial Diop SC (s/d): bt; desclassificado depois de dois W.O. ("All matches that Dial Diop took part were annulled")
 - vitória sem placar conhecido (a página diz só quem venceu) — Casa Sports Sonacos (s/d): lt
 - vitória sem placar conhecido (a página diz só quem venceu) — ASC Jaraaf ASEC Ndiambour (s/d): bt
@@ -298,23 +298,23 @@ Gerado por `python coleta/sen-1/importar.py`. Pacote em `data/coleta/sen-1/pacot
 - vitória sem placar conhecido (a página diz só quem venceu) — ASC Jaraaf ASC La Linguère (s/d): bt
 - vitória sem placar conhecido (a página diz só quem venceu) — AS Douanes de Dakar ASC Mbosse (s/d): bt
 - anulado — Dial Diop SC Casa Sports (s/d): lt; desclassificado depois de dois W.O. ("All matches that Dial Diop took part were annulled")
-- anulado — ETICS de Mboro 1-0 Dial Diop SC (1993-02-13): desclassificado depois de dois W.O. ("All matches that Dial Diop took part were annulled")
-- anulado — Dial Diop SC 1-1 ASC Mbosse (1993-03-06): desclassificado depois de dois W.O. ("All matches that Dial Diop took part were annulled")
+- anulado — ETICS de Mboro 1-0 Dial Diop SC (1993-02-13): data entre 13/02/1993 e 14/02/1993 (a página dá só o intervalo); desclassificado depois de dois W.O. ("All matches that Dial Diop took part were annulled")
+- anulado — Dial Diop SC 1-1 ASC Mbosse (1993-03-06): data entre 06/03/1993 e 07/03/1993 (a página dá só o intervalo); desclassificado depois de dois W.O. ("All matches that Dial Diop took part were annulled")
 - anulado — Dial Diop SC 2-0 Port Autonome (1993-03-28): desclassificado depois de dois W.O. ("All matches that Dial Diop took part were annulled")
-- anulado — Dial Diop SC 1-0 AS Douanes de Dakar (1993-04-10): desclassificado depois de dois W.O. ("All matches that Dial Diop took part were annulled")
+- anulado — Dial Diop SC 1-0 AS Douanes de Dakar (1993-04-10): data entre 10/04/1993 e 11/04/1993 (a página dá só o intervalo); desclassificado depois de dois W.O. ("All matches that Dial Diop took part were annulled")
 - anulado — Dial Diop SC 0-0 ASC Jaraaf (1993-04-14): desclassificado depois de dois W.O. ("All matches that Dial Diop took part were annulled")
-- anulado — Dial Diop SC 0-1 SODEFITEX (1993-04-17): desclassificado depois de dois W.O. ("All matches that Dial Diop took part were annulled")
-- anulado — SOTRAC 0-0 Dial Diop SC (1993-05-05): desclassificado depois de dois W.O. ("All matches that Dial Diop took part were annulled")
+- anulado — Dial Diop SC 0-1 SODEFITEX (1993-04-17): data entre 17/04/1993 e 18/04/1993 (a página dá só o intervalo); desclassificado depois de dois W.O. ("All matches that Dial Diop took part were annulled")
+- anulado — SOTRAC 0-0 Dial Diop SC (1993-05-05): data entre 05/05/1993 e 07/05/1993 (a página dá só o intervalo); desclassificado depois de dois W.O. ("All matches that Dial Diop took part were annulled")
 - anulado — Dial Diop SC Stade de Mbour (s/d): lt; desclassificado depois de dois W.O. ("All matches that Dial Diop took part were annulled")
-- anulado — US Rail 0-0 Dial Diop SC (1993-05-22): desclassificado depois de dois W.O. ("All matches that Dial Diop took part were annulled")
-- anulado — Dial Diop SC 0-1 ASC Jeanne d'Arc (1993-05-29): desclassificado depois de dois W.O. ("All matches that Dial Diop took part were annulled")
-- anulado — Dial Diop SC 0-1 ASC La Linguère (1993-06-05): desclassificado depois de dois W.O. ("All matches that Dial Diop took part were annulled")
-- vitória sem placar conhecido (a página diz só quem venceu) — ASEC Ndiambour ASC Jaraaf (1993-06-05): bt; also reported 0-2
+- anulado — US Rail 0-0 Dial Diop SC (1993-05-22): data entre 22/05/1993 e 23/05/1993 (a página dá só o intervalo); desclassificado depois de dois W.O. ("All matches that Dial Diop took part were annulled")
+- anulado — Dial Diop SC 0-1 ASC Jeanne d'Arc (1993-05-29): data entre 29/05/1993 e 30/05/1993 (a página dá só o intervalo); desclassificado depois de dois W.O. ("All matches that Dial Diop took part were annulled")
+- anulado — Dial Diop SC 0-1 ASC La Linguère (1993-06-05): data entre 05/06/1993 e 06/06/1993 (a página dá só o intervalo); desclassificado depois de dois W.O. ("All matches that Dial Diop took part were annulled")
+- vitória sem placar conhecido (a página diz só quem venceu) — ASEC Ndiambour ASC Jaraaf (1993-06-05): bt; also reported 0-2; data entre 05/06/1993 e 06/06/1993 (a página dá só o intervalo)
 - vitória sem placar conhecido (a página diz só quem venceu) — SODEFITEX US Ouakam (1993-06-27): bt
-- anulado — Casa Sports 2-0 Dial Diop SC (1993-06-19): desclassificado depois de dois W.O. ("All matches that Dial Diop took part were annulled")
-- anulado — Dial Diop SC 0-2 ETICS de Mboro (1993-07-03): desclassificado depois de dois W.O. ("All matches that Dial Diop took part were annulled")
+- anulado — Casa Sports 2-0 Dial Diop SC (1993-06-19): data entre 19/06/1993 e 20/06/1993 (a página dá só o intervalo); desclassificado depois de dois W.O. ("All matches that Dial Diop took part were annulled")
+- anulado — Dial Diop SC 0-2 ETICS de Mboro (1993-07-03): data entre 03/07/1993 e 04/07/1993 (a página dá só o intervalo); desclassificado depois de dois W.O. ("All matches that Dial Diop took part were annulled")
 - anulado — ASC Mbosse Dial Diop SC (s/d): lt; desclassificado depois de dois W.O. ("All matches that Dial Diop took part were annulled")
-- anulado — Port Autonome 3-0 Dial Diop SC (1993-08-11): desclassificado depois de dois W.O. ("All matches that Dial Diop took part were annulled")
+- anulado — Port Autonome 3-0 Dial Diop SC (1993-08-11): data entre 11/08/1993 e 12/08/1993 (a página dá só o intervalo); desclassificado depois de dois W.O. ("All matches that Dial Diop took part were annulled")
 - anulado — AS Douanes de Dakar 1-0 Dial Diop SC (1993-08-15): desclassificado depois de dois W.O. ("All matches that Dial Diop took part were annulled")
 - anulado — ASC Jaraaf Dial Diop SC (1993-08-22): Dial Diop forfait; desclassificado depois de dois W.O. ("All matches that Dial Diop took part were annulled")
 
@@ -339,7 +339,7 @@ Gerado por `python coleta/sen-1/importar.py`. Pacote em `data/coleta/sen-1/pacot
 - vitória sem placar conhecido (a página diz só quem venceu) — ETICS de Mboro SODEFITEX (s/d): lt
 - vitória sem placar conhecido (a página diz só quem venceu) — ER Guet-Ndarou Port Autonome (s/d): lt
 - vitória sem placar conhecido (a página diz só quem venceu) — ASFA ASC La Linguère (s/d): bt
-- decidido fora de campo — SODEFITEX US Ouakam (1995-03-18): ? 2-0 awarded; originally 0-0
+- decidido fora de campo — SODEFITEX US Ouakam (1995-03-18): ? 2-0 awarded; originally 0-0; data entre 18/03/1995 e 19/03/1995 (a página dá só o intervalo)
 - decidido fora de campo — US Rail ASC Jaraaf (1995-04-09): awarded 2-0; Diaraf forfait
 - vitória sem placar conhecido (a página diz só quem venceu) — US Ouakam ASC Jeanne d'Arc (s/d): bt
 - vitória sem placar conhecido (a página diz só quem venceu) — ASC Jaraaf ETICS de Mboro (s/d): lt
@@ -347,7 +347,7 @@ Gerado por `python coleta/sen-1/importar.py`. Pacote em `data/coleta/sen-1/pacot
 - vitória sem placar conhecido (a página diz só quem venceu) — Sonacos SODEFITEX (s/d): bt
 - vitória sem placar conhecido (a página diz só quem venceu) — ASFA US Gorée (s/d): lt
 - vitória sem placar conhecido (a página diz só quem venceu) — ASEC Ndiambour ASC La Linguère (s/d): lt
-- decidido fora de campo — ASFA ER Guet-Ndarou (1995-05-12): awarded 2-0; Guet-Ndarou forfait
+- decidido fora de campo — ASFA ER Guet-Ndarou (1995-05-12): awarded 2-0; Guet-Ndarou forfait; data entre 12/05/1995 e 14/05/1995 (a página dá só o intervalo)
 
 ### 1996
 
@@ -501,12 +501,12 @@ Gerado por `python coleta/sen-1/importar.py`. Pacote em `data/coleta/sen-1/pacot
 - decidido fora de campo — ASC Jaraaf Guédiawaye FC (2007-07-01): awarded 0-2; Diaraf dns
 - decidido fora de campo — Renaissance de Dakar ASC Yakaar (2007-07-01): both 0-2 awarded; Renaissance and Yakaar dns
 - decidido fora de campo — ASC Saloum DUC (2007-07-01): awarded 2-0; DUC dns
-- decidido fora de campo — Thiès FC ASC Jeanne d'Arc (2007-07-07): awarded 2-0; Jeanne d Arc dns
-- decidido fora de campo — ASC HLM ASC Xam-Xam (2007-07-07): awarded 0-2; HLM dns
-- decidido fora de campo — ASEC Ndiambour Port Autonome (2007-07-07): awarded 2-0; Port dns
-- decidido fora de campo — US Gorée DUC (2007-07-07): both 0-2 awarded; Gorée and DUC dns
-- decidido fora de campo — Casa Sports Renaissance de Dakar (2007-07-07): awarded 2-0; Renaissance dns
-- decidido fora de campo — ASC Yakaar ASC Saloum (2007-07-07): awarded 0-2; Yakaar dns
+- decidido fora de campo — Thiès FC ASC Jeanne d'Arc (2007-07-07): awarded 2-0; Jeanne d Arc dns; data entre 07/07/2007 e 08/07/2007 (a página dá só o intervalo)
+- decidido fora de campo — ASC HLM ASC Xam-Xam (2007-07-07): awarded 0-2; HLM dns; data entre 07/07/2007 e 08/07/2007 (a página dá só o intervalo)
+- decidido fora de campo — ASEC Ndiambour Port Autonome (2007-07-07): awarded 2-0; Port dns; data entre 07/07/2007 e 08/07/2007 (a página dá só o intervalo)
+- decidido fora de campo — US Gorée DUC (2007-07-07): both 0-2 awarded; Gorée and DUC dns; data entre 07/07/2007 e 08/07/2007 (a página dá só o intervalo)
+- decidido fora de campo — Casa Sports Renaissance de Dakar (2007-07-07): awarded 2-0; Renaissance dns; data entre 07/07/2007 e 08/07/2007 (a página dá só o intervalo)
+- decidido fora de campo — ASC Yakaar ASC Saloum (2007-07-07): awarded 0-2; Yakaar dns; data entre 07/07/2007 e 08/07/2007 (a página dá só o intervalo)
 
 ### 2008
 

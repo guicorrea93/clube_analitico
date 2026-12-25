@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 5218 (5116 com placar); **gols:** 10809; **gols com autor:** 235 (2%); **cartões:** 0.
 - **Clubes:** 59; **artilheiros:** 21 edições com artilheiro (21 linhas, com empates).
 - **Classificação final:** 67 edições; **tabelas publicadas guardadas para conferência:** 504 linhas.
-- **No banco:** sim; **último commit do pacote:** ccb16f587.
+- **No banco:** sim; **último commit do pacote:** 0f66d140b.
 - **Observação da competição:** Campeonato nacional da Costa do Marfim de 1960 a 2025/26, como a lista de campeões da RSSSF (Championnat National; Ligue 1 desde 2008): ano civil até 2012, duas metades de 2012/13 em diante. Sem a era colonial (1956 e 1958).
 
 ## 2. Edições, fontes e regras
@@ -62,8 +62,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 10 | 1 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 10 | 23 | 4% | 0% | 96% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 10 | 485 | 98% | 0% | 100% | 2% | 5% | 0% | 7% | 0.0 |
-| 2000s | 10 | 1657 | 98% | 0% | 100% | 0% | 0% | 0% | 5% | 0.0 |
+| 1990s | 10 | 485 | 53% | 0% | 100% | 2% | 5% | 0% | 7% | 0.0 |
+| 2000s | 10 | 1657 | 90% | 0% | 100% | 0% | 0% | 0% | 5% | 0.0 |
 | 2010s | 11 | 1809 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 6 | 1243 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 

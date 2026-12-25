@@ -72,6 +72,29 @@ class Jogo:
     ano_fixo: bool = False     # a página escreve o ano ("[Oct 18, 2020]"): o acerta_anos não mexe
     gc_perdedor: int | None = None   # gols que a tabela conta contra o perdedor quando diferem do placar dado ao vencedor
     # (civ-1: "awarded 2-0 to the winners and 0-5 against the losers")
+    intervalo: tuple[int, int] | None = None   # (mês, dia) do último dia do intervalo da página (D-228); o 1º dia fica
+    # em data (para acertar o ano e casar com o ogol); o acerta_anos põe "data entre ..." na nota e o 1º dia em data_iv
+    data_iv: str | None = None   # o 1º dia do intervalo (D-228): o importar.py grava o jogo sem data se data ainda é ele
+    data_iv_fim: str | None = None   # o último dia do intervalo (D-228; a data do ogol fora dele não entra)
+    iv_txt: str = ""             # o "data entre ..." da nota (D-228)
+
+    def __setattr__(self, nome, valor):
+        # D-228, depois do acerta_anos: a data posta à mão (explicacoes.CORRIGE) desfaz o intervalo (sai o "data entre ...");
+        # a nota posta à mão guarda o "data entre ..." no fim
+        iv = self.__dict__.get("iv_txt")
+        if iv and nome == "data" and valor != self.__dict__.get("data_iv"):
+            nota = self.__dict__.get("nota") or ""
+            object.__setattr__(self, "nota", re.sub(r"(?:;\s*)?" + re.escape(iv), "", nota).strip("; "))
+            for k, v in (("data_iv", None), ("data_iv_fim", None), ("iv_txt", "")):
+                object.__setattr__(self, k, v)
+        elif iv and nome == "nota" and iv not in (valor or ""):
+            valor = f"{valor}; {iv}" if valor else iv
+        object.__setattr__(self, nome, valor)
+
+    def aceita_data(self, dia: str | None) -> bool:
+        """A data de outra fonte (ogol, Soccerway) pode ir para o jogo: ele não é de um intervalo da página, ou ela cai
+        dentro dele (D-228; fora dele, o jogo fica sem data)."""
+        return not self.data_iv or bool(dia and self.data_iv <= dia[:10] <= (self.data_iv_fim or ""))
 
 
 @dataclass
@@ -270,6 +293,46 @@ def resto_sem_dia(l: str) -> str:
     return "" if re.fullmatch(rf"{_MES_RX}\s*\??", dentro, re.I) else dentro   # "Second Replay [May ?]": só o mês
 
 
+# intervalo de datas (D-228): "Aug 16-17", "Nov 21 or 22", "Apr 20,30?", "Jan 31, Feb 1", "May 27-Jun 9", "16-17 Aug",
+# "between Feb 26 and Mar 9" (o dia depois da vírgula não pode ser hora nem ano: "Apr 5, 15:00", "Oct 18, 2020")
+_IV_ENTRE = re.compile(rf"\bbetween\s+(?P<m1>{_MES_RX})\s*(?P<d1>\d{{1,2}})\s+and\s+(?:(?P<m2>{_MES_RX})\s*)?(?P<d2>\d{{1,2}})\b",
+                       re.I)
+_IV_MES_DIA = re.compile(rf"(?P<m1>{_MES_RX})\s*(?P<d1>\d{{1,2}})\s*\??\s*(?:-|–|/|,|&|\band\b|\bor\b|\bto\b)\s*"
+                         rf"(?:(?P<m2>{_MES_RX})\s*)?(?P<d2>\d{{1,2}})(?![\d:.h])\s*\??", re.I)
+_IV_DIA_MES = re.compile(rf"(?<![\d/])(?P<d1>\d{{1,2}})\s*(?:(?P<m1>{_MES_RX})\s*)?(?:-|–|&|\band\b|\bor\b|\bto\b)\s*"
+                         rf"(?P<d2>\d{{1,2}})\s*(?P<m2>{_MES_RX})", re.I)
+
+
+def intervalo_datas(s: str) -> tuple[tuple[int, int, None], tuple[int, int], str] | None:
+    """O primeiro intervalo de datas em s (D-228): ((mês, dia, None) do 1º dia, (mês, dia) do último, trecho); None se
+    não há (um dia só, "Apr 5, 15:00")."""
+    for rx in (_IV_ENTRE, _IV_MES_DIA, _IV_DIA_MES):
+        for m in rx.finditer(s):
+            m1, m2 = _mes(m.group("m1") or m.group("m2") or ""), _mes(m.group("m2") or m.group("m1") or "")
+            d1, d2 = int(m.group("d1")), int(m.group("d2"))
+            if not m1 or not m2 or not (1 <= d1 <= 31 and 1 <= d2 <= 31) or (m1 == m2 and d2 <= d1):
+                continue
+            return (m1, d1, None), (m2, d2), m.group(0)
+    return None
+
+
+def fim_intervalo(ini: str, fim: tuple[int, int]) -> date | None:
+    """O último dia do intervalo (mês, dia) que começa em ini (AAAA-MM-DD, já com o ano), no mesmo ano ou no seguinte;
+    None se não é uma data válida depois do 1º dia."""
+    a = date.fromisoformat(ini)
+    try:
+        b = date(a.year + (1 if fim[0] < a.month else 0), fim[0], fim[1])
+    except ValueError:
+        return None
+    return b if b > a else None
+
+
+def texto_intervalo(ini: str, fim: tuple[int, int]) -> str:
+    """D-228: "data entre 16/08/2025 e 17/08/2025 (a página dá só o intervalo)" (como a CONCACAF); "" sem intervalo."""
+    b = fim_intervalo(ini, fim)
+    return f"data entre {date.fromisoformat(ini):%d/%m/%Y} e {b:%d/%m/%Y} (a página dá só o intervalo)" if b else ""
+
+
 def rotulo_com_data(l: str) -> tuple[str, tuple[int, int, int | None]] | None:
     """Rótulo com a data entre colchetes ("First leg [Mar 2]", "Final [Mar 23, Estádio ...]", "Intermediate Half-Round 2
     [Apr 4]", "Third Place Match [Sep 3, ...]"): (rótulo, data); None se não é isso (jogo, nota)."""
@@ -451,6 +514,7 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
     ult_jogo: Jogo | None = None
     ult_l = -10
     nota_cab = ""   # resto do cabeçalho sem dia ("postponed due to ..."): nota dos jogos de baixo, até a próxima data
+    iv_fim: tuple[int, int] | None = None   # último dia do intervalo do cabeçalho em vigor ("[Aug 16-17]", D-228)
     aberta: Jogo | None = None   # jogo com a nota em aberto ("[" sem "]"): o resto vem à direita das linhas de baixo
     anulado_pela_nota: list[Jogo] = []   # jogos marcados "anulado" pelo resto da nota que veio de baixo
 
@@ -471,6 +535,16 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
             return f"{ano:04d}-{mes:02d}-{dia:02d}{'!' if a else ''}" if 1 <= dia <= 31 else None
         except ValueError:
             return None
+
+    def data_cab(md: tuple[int, int, int | None], txt: str) -> str | None:
+        """Data de cabeçalho (md, achada em txt); se txt é um intervalo que começa nela ("[Aug 16-17]"), o fim vai para
+        iv_fim (D-228: o jogo fica sem data depois do acerta_anos, com "data entre ..." na nota)."""
+        nonlocal iv_fim, nota_cab
+        iv = intervalo_datas(txt)
+        iv_fim = iv[1] if iv and iv[0][:2] == md[:2] else None
+        if iv_fim:
+            nota_cab = ""   # (a nota de um cabeçalho sem dia de cima não passa para os jogos do intervalo)
+        return fixa_data(md)
 
     for i, l in enumerate(linhas):
         s = l.strip()
@@ -516,8 +590,11 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
         if (cabecalho_sem_dia(s) or _MATA_SEM_DATA.match(s)) and not _jogo(l) and \
                 (prox := next((x for x in linhas[i + 1:i + 5] if x.strip() and not _GRUPO.match(x.strip())), None)) \
                 and (_jogo(prox) or _SEM_PLACAR.match(prox)):
-            data = None
+            data, iv_fim = None, None
             nota_cab = resto_sem_dia(s)
+            if (iv := intervalo_datas(s)):   # "[May 16-29]", "[Nov 21 or 22]": o 1º dia provisório, que o acerta_anos
+                data = data_cab(iv[0], s)    # troca por "data entre ..." (D-228); o resto do cabeçalho segue na nota
+                nota_cab = resto_sem_dia(s.replace(iv[2], " ", 1))
             if s.startswith("["):
                 continue
         # (cabeçalho de data logo abaixo dos autores, "[Oct 28, replay of match Sep 16]", é data do jogo de baixo, não nota)
@@ -549,7 +626,7 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
             # ("Zone A/B" na tabela e "Zone A-B" nos jogos: o mesmo grupo, ben-1)
             grupo = "Interzonal" if mg.group("inter") else mg.group("z") or mg.group("g").upper().replace("/", "-")
             if mg.group("gdata") and (md := achar_data(mg.group("gdata"))):
-                data = fixa_data(md)
+                data = data_cab(md, mg.group("gdata"))
             if (fase in _MATA_MATA or fase == "Fase final") and not mg.group("loc"):
                 fase = ""   # "Group A" depois do resumo do mata-mata no topo da página: volta à fase de grupos
                 # (com o local entre parênteses, "Group A (Stade des Martyrs, Kinshasa)", é grupo da fase em vigor)
@@ -558,7 +635,7 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
             rodada = None
             nota_cab = ""
             md = achar_data(s)
-            data = fixa_data(md) if md else None
+            data, iv_fim = (data_cab(md, s), iv_fim) if md else (None, None)
             continue
         mr = _RODADA.match(s)
         if mr:
@@ -572,18 +649,18 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
             elif fase.startswith("Desempate"):
                 fase = ""
             md = achar_data(resto)
-            data = fixa_data(md) if md else None
+            data, iv_fim = (data_cab(md, resto), iv_fim) if md else (None, None)   # ("Round 5 [Aug 16-17]": D-228)
             # "Round 1: 16 Aug  Atlanta 3-3 Boca" (jogo na mesma linha) não acontece; segue
             continue
         if _linha_de_data(s):
             md = achar_data(s)
-            data = fixa_data(md) if md else data
+            data = data_cab(md, s) if md else data   # ("[Aug 16-17]": D-228)
             continue
         if _SEM_DATA.match(s):   # "[?]", "[date?]": os jogos de baixo ficam sem data (não herdam a anterior)
-            data = None
+            data, iv_fim = None, None
             continue
         if (md := data_com_texto(s)):   # "[Mar 26, Lukala]", "[May 14, replay]"
-            data = fixa_data(md)
+            data = data_cab(md, s[:s.index("]")] if "]" in s else s)
             # página em duas colunas: "[Jun 16]        Police players, awarded 2-0 to Bandari?]" é a data dos jogos de baixo
             # e, à direita, o fim da nota do jogo de cima, que ficou com o "[" aberto (RC5-087)
             resto = s[s.index("]") + 1:].strip() if "]" in s else ""
@@ -593,26 +670,28 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
                 alvo.texto = f"{alvo.texto} {resto}"
             continue
         if (rd := rotulo_com_data(s)) and not _jogo(l):   # "First leg [Mar 2]": a data vale para os jogos de baixo
-            data = fixa_data(rd[1])
+            data = data_cab(rd[1], s)
             if len(s) < 100:
                 secao = rd[0]
             continue
         j = _jogo(l)
         if j:
             d = fixa_data(j["data"]) if j["data"] else data
+            ivj = None if j["data"] else iv_fim   # intervalo do cabeçalho em vigor (D-228)
             # nota que é só uma data ("[Apr 12]" depois do placar: o jogo refeito, o adiado) é a data do jogo; o ano sai do
-            # acerta_anos, com a edição inteira (TUN1-003)
+            # acerta_anos, com a edição inteira (TUN1-003); "[Apr 12-13]": o intervalo (D-228)
             if not j["data"] and j["nota"] and _linha_de_data(j["nota"]) and _DATA_NO_COMECO.match(j["nota"]) and \
                     (md := achar_data(j["nota"])):
+                ivj = iv[1] if (iv := intervalo_datas(j["nota"])) and iv[0][:2] == md[:2] else None
                 d, j["nota"] = f"{md[2] or ano:04d}-{md[0]:02d}-{md[1]:02d}{'!' if md[2] else ''}", ""
             # "[played Mar 18]" / "[replayed on Apr 10]": a data do jogo é a da nota (a nota fica); "[played later]" /
             # "[later]": não é a data de cima, o jogo fica sem data (CIV1-012)
             elif not j["data"] and j["nota"] and \
                     (mp := re.match(rf"^(?:re)?played\s+(?:on\s+)?({_MES_RX}\s*\d{{1,2}}(?!\d)(?:\s*,\s*\d{{4}})?)", j["nota"],
                                     re.I)) and (md := achar_data(mp.group(1))):
-                d = f"{md[2] or ano:04d}-{md[0]:02d}-{md[1]:02d}{'!' if md[2] else ''}"
+                d, ivj = f"{md[2] or ano:04d}-{md[0]:02d}-{md[1]:02d}{'!' if md[2] else ''}", None
             elif not j["data"] and re.fullmatch(r"(?:played\s+)?later\s*\??\s*", j["nota"] or "", re.I):   # (não "later annulled")
-                d = None
+                d, ivj = None, None
             fixo = bool(d and d.endswith("!"))
             d = d.rstrip("!") if d else d
             # página em duas colunas: "Sabé  0-0 Séwé   awarded 0-5 against Stade but for Bingerville" é o meio da nota
@@ -628,14 +707,15 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
                         aberta.especial = "anulado"   # of decision" não anula o jogo, nga-1)
                         anulado_pela_nota.append(aberta)
                 j["nota"] = ""
-            if d:
+            if d and not ivj:
                 nota_cab = ""
             elif nota_cab:   # (depois da marca "bt"/"lt", que fica no começo)
                 marca, resto = (j["nota"][:2], sem_marca(j["nota"])) if so_vencedor(j["nota"]) else ("", j["nota"])
                 nova = f"{nota_cab}; {resto}" if resto else nota_cab
                 j["nota"] = f"{marca}; {nova}" if marca else nova
             ult_jogo = Jogo(i, j["a"], j["b"], j["gm"], j["gv"], rodada, d, secao, fase, grupo, j["especial"], j["nota"], j["local"],
-                            pen_m=j["pen_m"], pen_v=j["pen_v"], prorrogacao=j["prorrogacao"], texto=s, ano_fixo=fixo)
+                            pen_m=j["pen_m"], pen_v=j["pen_v"], prorrogacao=j["prorrogacao"], texto=s, ano_fixo=fixo,
+                            intervalo=ivj if d else None)
             jogos.append(ult_jogo)
             ult_l = i
             if _aberta(ult_jogo):
@@ -724,6 +804,15 @@ def acerta_anos(jogos: list[Jogo], ano_inicio: int, ano_fim: int, inicio: tuple[
             if id(x) in escritas:
                 x.data = escritas[id(x)]
         _sem_data_impossivel(datados)
+        # D-228: o jogo de um intervalo da página ("[Aug 16-17]") vai para o pacote sem data, com "data entre ..." no fim
+        # da nota (na marca "bt"/"lt", depois dela); o 1º dia fica em data (casa com o ogol, que dá o dia quando tem, e
+        # ordena os jogos) e em data_iv, e o importar.py não o grava (uma correção à mão da data, depois, vale)
+        for x in jogos:
+            if x.intervalo and x.data and not x.iv_txt and (txt := texto_intervalo(x.data, x.intervalo)):
+                x.data_iv, x.data_iv_fim = x.data, fim_intervalo(x.data, x.intervalo).isoformat()
+                x.nota = f"{x.nota}; {txt}" if x.nota else txt   # ("bt" -> "bt; data entre ...")
+                x.iv_txt = txt
+            x.intervalo = None
 
 
 def _rodadas_em_ordem(datados: list[Jogo], ano_inicio: int, ano_fim: int) -> None:

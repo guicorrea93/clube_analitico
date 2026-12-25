@@ -8,7 +8,7 @@ Para o agente de coleta da África (países da CAF) que for continuar este traba
 
 Este arquivo diz o que já foi feito, como e de onde continuar.
 
-Última atualização: 24/12/2026 (fase 1 concluída; pendências por ordem do Guilherme).
+Última atualização: 25/12/2026 (fase 1 concluída; consertos da revisão e a D-228).
 
 ## 1. Regras da casa (combinadas com o Guilherme)
 
@@ -431,6 +431,13 @@ Os números de gols, conferência e cobertura estão em `documentacao/README.md`
     corrigidos (2019/20, 2012/13, 2017/18, 2024/25 com o mando do ISCA, opção A do Guilherme); MTN1-011: 1 placar
     (2015/16 Police 2-0 Kédia) e 5 mandos corrigidos pela federação. Detalhes no `documentar.py` e no recado do
     `pedidos-africa.md`.
+13aq. **Consertos da revisão (ordem do Guilherme de 25/12: só consertos; nada de liga nova; não mexer nas 33 ligas sem a
+    1ª revisão, menos a regra comum D-228, que ele mandou aplicar nas 54).** No GitHub 0f66d140 (a 3ª fonte do 13ap). Os
+    186 achados abertos da África no `docs/revisao/achados.csv` (26 altos) já estavam tratados: 179 no e7c6e094 (24/12;
+    o CGO1-002 e o MTN1-001 pelo conserto do leitor de tabela que foi nesse commit, nenhum pelo 1eb8e345), 3 do "vit_m"
+    no mesmo commit e 4 no 0f66d140 (CIV1-013 e MTN1-011 em parte, CMR1-004 sem erro, SEN1-017 sem 2ª fonte). Conferidos
+    de novo no pacote de 25/12: os 26 altos batem com a fonte. Não são erro (decisão respondida): CGO1-017 (D-104 b),
+    BOT1-017 (D-141), MTN1-019 (D-148), MTN1-022 (D-147). A D-228 está na seção 4.
 14. Pendências de cada liga: na lista `PENDENCIAS` do `documentar.py` (e no `documentacao/README.md`).
 
 ## 4. Código comum (`coleta/comum-africa/`)
@@ -507,6 +514,22 @@ diferença conferida na página. Nenhuma tabela publicada passou a divergir; dua
     igual) (CIV1-019);
   - nas ligas (33 `ler_rsssf.py`), o `_limpa()` não junta a linha de autores que continua embaixo quando ela ou a
     de cima está em duas colunas: o leitor comum separa autores e nota (RC5-122; rsa-1 2005/06, tan-1 2007/08).
+- **Intervalo de datas (D-228, regra comum de todas as coletas, 25/12):** o jogo de um intervalo da página ("[Aug 16-17]",
+  "Round 5 [Nov 1-2]", "[May 27-Jun 9]", "[Nov 21 or 22]", "[Apr 20,30?]", "[16-17 Aug]", "[between Feb 26 and Mar 9]",
+  "First leg [Mar 2-3]", "Group B [Sep 18-19]" e a nota "[Apr 12-13]" depois do placar) vai para o pacote sem data, com
+  "data entre 16/08/2025 e 17/08/2025 (a página dá só o intervalo)" na observação (o texto da CONCACAF). Antes, o de 2 dias
+  ficava com o 1º dia. Como funciona (`rsssf_africa.py`):
+  - `intervalo_datas` acha o intervalo; o `ler()` (pelo `data_cab`) põe o 1º dia em `Jogo.data`, provisório, e o último
+    em `Jogo.intervalo`;
+  - o `acerta_anos` acerta o ano com o 1º dia (como antes), põe o "data entre ..." no fim da nota (depois da marca
+    "bt"/"lt") e guarda o 1º dia em `Jogo.data_iv` (e o último em `data_iv_fim`). O 1º dia segue em `Jogo.data` até a
+    gravação, porque é com ele que o jogo casa com o ogol e o Soccerway e se ordena;
+  - o `importar.py` de cada liga grava o jogo sem data quando `data` ainda é `data_iv`; a data do ogol (e, na `cgo-1`, a
+    do Soccerway) entra só se cair dentro do intervalo (`Jogo.aceita_data`);
+  - a correção à mão (`explicacoes.CORRIGE`) vale: a data posta à mão desfaz o intervalo (sai a nota), e a nota posta à
+    mão guarda o "data entre ..." no fim (`Jogo.__setattr__`).
+  Efeito em 25/12: 43 ligas, 5.436 jogos com o "data entre ...", 5.143 deles sem data e 293 com o dia do ogol ou do
+  Soccerway (sempre dentro do intervalo); nenhuma tabela, classificação, campeão, vice ou rebaixado muda.
 - **Não mudou** (fica na liga): o "Inter-Group Stage" da eth-1 (o comum trata "Inter-group" como a fase entre grupos, que
   vale nas outras ligas) e os `autores.py`, que são cópias por liga (stp-1 "June 45", eri-1 "(10)").
 

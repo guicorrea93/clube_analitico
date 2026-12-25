@@ -26,11 +26,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-0008,2002,Fase única,,20,2002-08-03,,ASC Police,ASAC Concorde,1,0,,,,,,,RSSSF,rsssf:maur02:32,,
 2002-0009,2002,Fase única,,20,2002-08-03,,ASC Mauritel,Terrouzi FC,1,0,,,,,,,RSSSF,rsssf:maur02:33,,
 2002-0010,2002,Fase única,,20,2002-08-03,,FC Nouadhibou,AS Armée Nationale,4,1,,,,,,,RSSSF,rsssf:maur02:34,,
-2002-0011,2002,Fase única,,21,2002-08-09,,FC Nouadhibou,AS Garde Nationale,2,1,,,,,,,RSSSF,rsssf:maur02:37,,
-2002-0012,2002,Fase única,,21,2002-08-09,,Nouakchott King's,ASC Police,1,1,,,,,,,RSSSF,rsssf:maur02:38,,
-2002-0013,2002,Fase única,,21,2002-08-09,,ASC Gendrim,ASAC Concorde,1,1,,,,,,,RSSSF,rsssf:maur02:39,,
-2002-0014,2002,Fase única,,21,2002-08-09,,ASC Mauritel,AS Armée Nationale,4,1,,,,,,,RSSSF,rsssf:maur02:40,,
-2002-0015,2002,Fase única,,21,2002-08-09,,Delta FC,Terrouzi FC,,,,,awd,,,,RSSSF,rsssf:maur02:41,,decidido fora de campo; awarded; Terrouzi dns
+2002-0011,2002,Fase única,,21,,,FC Nouadhibou,AS Garde Nationale,2,1,,,,,,,RSSSF,rsssf:maur02:37,,data entre 09/08/2002 e 10/08/2002 (a página dá só o intervalo)
+2002-0012,2002,Fase única,,21,,,Nouakchott King's,ASC Police,1,1,,,,,,,RSSSF,rsssf:maur02:38,,data entre 09/08/2002 e 10/08/2002 (a página dá só o intervalo)
+2002-0013,2002,Fase única,,21,,,ASC Gendrim,ASAC Concorde,1,1,,,,,,,RSSSF,rsssf:maur02:39,,data entre 09/08/2002 e 10/08/2002 (a página dá só o intervalo)
+2002-0014,2002,Fase única,,21,,,ASC Mauritel,AS Armée Nationale,4,1,,,,,,,RSSSF,rsssf:maur02:40,,data entre 09/08/2002 e 10/08/2002 (a página dá só o intervalo)
+2002-0015,2002,Fase única,,21,,,Delta FC,Terrouzi FC,,,,,awd,,,,RSSSF,rsssf:maur02:41,,decidido fora de campo; awarded; Terrouzi dns; data entre 09/08/2002 e 10/08/2002 (a página dá só o intervalo)
 2002-0016,2002,Fase única,,24,2002-08-24,,Delta FC,AS Armée Nationale,1,1,,,,,,,RSSSF,rsssf:maur02:51,,
 2002-0017,2002,Fase única,,24,2002-08-24,,Nouakchott King's,ASC Mauritel,1,1,,,,,,,RSSSF,rsssf:maur02:52,,
 2002-0018,2002,Fase única,,24,2002-08-24,,AS Garde Nationale,ASC Gendrim,5,1,,,,,,,RSSSF,rsssf:maur02:53,,
@@ -46,28 +46,28 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0004,2003,Primeira fase,B,1,2003-04-18,,Nouakchott King's,AS Garde Nationale,1,2,,,,,,,RSSSF,rsssf:maur03:60,,
 2003-0005,2003,Primeira fase,B,1,2003-04-18,,ASC Mauritel,ASAC Concorde,0,1,,,,,,,RSSSF,rsssf:maur03:61,,
 2003-0006,2003,Primeira fase,B,1,2003-04-19,,ASC Entente Sebkha,FC Ksar,1,4,,,,,,,RSSSF,rsssf:maur03:63,,
-2003-0007,2003,Primeira fase,A,2,2003-04-25,,FC Nouadhibou,ASC SNIM,1,0,,,,,,,RSSSF,rsssf:maur03:69,,
-2003-0008,2003,Primeira fase,A,2,2003-04-25,,ASC Kédia,Terrouzi FC,1,1,,,,,,,RSSSF,rsssf:maur03:70,,
-2003-0009,2003,Primeira fase,A,2,2003-04-25,,ASC Police,ASC Gendrim,1,0,,,,,,,RSSSF,rsssf:maur03:71,,
-2003-0010,2003,Primeira fase,B,2,2003-04-25,,AS Armée Nationale,ASC Entente Sebkha,0,2,,,,,,,RSSSF,rsssf:maur03:75,,
-2003-0011,2003,Primeira fase,B,2,2003-04-25,,FC Ksar,AS Garde Nationale,1,0,,,,,,,RSSSF,rsssf:maur03:76,,
+2003-0007,2003,Primeira fase,A,2,,,FC Nouadhibou,ASC SNIM,1,0,,,,,,,RSSSF,rsssf:maur03:69,,data entre 25/04/2003 e 26/04/2003 (a página dá só o intervalo)
+2003-0008,2003,Primeira fase,A,2,,,ASC Kédia,Terrouzi FC,1,1,,,,,,,RSSSF,rsssf:maur03:70,,data entre 25/04/2003 e 26/04/2003 (a página dá só o intervalo)
+2003-0009,2003,Primeira fase,A,2,,,ASC Police,ASC Gendrim,1,0,,,,,,,RSSSF,rsssf:maur03:71,,data entre 25/04/2003 e 26/04/2003 (a página dá só o intervalo)
+2003-0010,2003,Primeira fase,B,2,,,AS Armée Nationale,ASC Entente Sebkha,0,2,,,,,,,RSSSF,rsssf:maur03:75,,data entre 25/04/2003 e 26/04/2003 (a página dá só o intervalo)
+2003-0011,2003,Primeira fase,B,2,,,FC Ksar,AS Garde Nationale,1,0,,,,,,,RSSSF,rsssf:maur03:76,,data entre 25/04/2003 e 26/04/2003 (a página dá só o intervalo)
 2003-0012,2003,Primeira fase,B,2,2003-04-29,,Nouakchott King's,ASC Mauritel,5,1,,,,,,,RSSSF,rsssf:maur03:78,,
-2003-0013,2003,Primeira fase,A,3,2003-05-02,,Delta FC,FC Nouadhibou,0,1,,,,,,,RSSSF,rsssf:maur03:84,,
-2003-0014,2003,Primeira fase,A,3,2003-05-02,,ASC Kédia,ASC Gendrim,1,1,,,,,,,RSSSF,rsssf:maur03:85,,
-2003-0015,2003,Primeira fase,A,3,2003-05-02,,ASC SNIM,Terrouzi FC,2,0,,,,,,,RSSSF,rsssf:maur03:86,,
-2003-0016,2003,Primeira fase,B,3,2003-05-02,,FC Ksar,Nouakchott King's,1,3,,,,,,,RSSSF,rsssf:maur03:90,,
-2003-0017,2003,Primeira fase,B,3,2003-05-02,,AS Armée Nationale,ASAC Concorde,0,2,,,,,,,RSSSF,rsssf:maur03:91,,
-2003-0018,2003,Primeira fase,B,3,2003-05-02,,ASC Entente Sebkha,AS Garde Nationale,3,1,,,,,,,RSSSF,rsssf:maur03:92,,
-2003-0019,2003,Primeira fase,A,4,2003-05-09,,ASC Police,ASC SNIM,1,0,,,,,,,RSSSF,rsssf:maur03:98,,
-2003-0020,2003,Primeira fase,B,4,2003-05-09,,Nouakchott King's,ASAC Concorde,2,1,,,,,,,RSSSF,rsssf:maur03:104,,
-2003-0021,2003,Primeira fase,B,4,2003-05-09,,FC Ksar,ASC Mauritel,1,1,,,,,,,RSSSF,rsssf:maur03:105,,
-2003-0022,2003,Primeira fase,B,4,2003-05-09,,AS Armée Nationale,AS Garde Nationale,1,2,,,,,,,RSSSF,rsssf:maur03:106,,
-2003-0023,2003,Primeira fase,A,5,2003-05-16,,Terrouzi FC,Delta FC,0,0,,,,,,,RSSSF,rsssf:maur03:112,,
-2003-0024,2003,Primeira fase,A,5,2003-05-16,,FC Nouadhibou,ASC Police,1,0,,,,,,,RSSSF,rsssf:maur03:113,,
-2003-0025,2003,Primeira fase,A,5,2003-05-16,,ASC SNIM,ASC Kédia,2,0,,,,,,,RSSSF,rsssf:maur03:114,,
-2003-0026,2003,Primeira fase,B,5,2003-05-16,,Nouakchott King's,AS Armée Nationale,7,0,,,,,,,RSSSF,rsssf:maur03:118,,
-2003-0027,2003,Primeira fase,B,5,2003-05-16,,ASC Mauritel,AS Garde Nationale,0,2,,,,,,,RSSSF,rsssf:maur03:119,,
-2003-0028,2003,Primeira fase,B,5,2003-05-16,,ASAC Concorde,ASC Entente Sebkha,1,0,,,,,,,RSSSF,rsssf:maur03:120,,
+2003-0013,2003,Primeira fase,A,3,,,Delta FC,FC Nouadhibou,0,1,,,,,,,RSSSF,rsssf:maur03:84,,data entre 02/05/2003 e 03/05/2003 (a página dá só o intervalo)
+2003-0014,2003,Primeira fase,A,3,,,ASC Kédia,ASC Gendrim,1,1,,,,,,,RSSSF,rsssf:maur03:85,,data entre 02/05/2003 e 03/05/2003 (a página dá só o intervalo)
+2003-0015,2003,Primeira fase,A,3,,,ASC SNIM,Terrouzi FC,2,0,,,,,,,RSSSF,rsssf:maur03:86,,data entre 02/05/2003 e 03/05/2003 (a página dá só o intervalo)
+2003-0016,2003,Primeira fase,B,3,,,FC Ksar,Nouakchott King's,1,3,,,,,,,RSSSF,rsssf:maur03:90,,data entre 02/05/2003 e 03/05/2003 (a página dá só o intervalo)
+2003-0017,2003,Primeira fase,B,3,,,AS Armée Nationale,ASAC Concorde,0,2,,,,,,,RSSSF,rsssf:maur03:91,,data entre 02/05/2003 e 03/05/2003 (a página dá só o intervalo)
+2003-0018,2003,Primeira fase,B,3,,,ASC Entente Sebkha,AS Garde Nationale,3,1,,,,,,,RSSSF,rsssf:maur03:92,,data entre 02/05/2003 e 03/05/2003 (a página dá só o intervalo)
+2003-0019,2003,Primeira fase,A,4,,,ASC Police,ASC SNIM,1,0,,,,,,,RSSSF,rsssf:maur03:98,,data entre 09/05/2003 e 10/05/2003 (a página dá só o intervalo)
+2003-0020,2003,Primeira fase,B,4,,,Nouakchott King's,ASAC Concorde,2,1,,,,,,,RSSSF,rsssf:maur03:104,,data entre 09/05/2003 e 10/05/2003 (a página dá só o intervalo)
+2003-0021,2003,Primeira fase,B,4,,,FC Ksar,ASC Mauritel,1,1,,,,,,,RSSSF,rsssf:maur03:105,,data entre 09/05/2003 e 10/05/2003 (a página dá só o intervalo)
+2003-0022,2003,Primeira fase,B,4,,,AS Armée Nationale,AS Garde Nationale,1,2,,,,,,,RSSSF,rsssf:maur03:106,,data entre 09/05/2003 e 10/05/2003 (a página dá só o intervalo)
+2003-0023,2003,Primeira fase,A,5,,,Terrouzi FC,Delta FC,0,0,,,,,,,RSSSF,rsssf:maur03:112,,data entre 16/05/2003 e 17/05/2003 (a página dá só o intervalo)
+2003-0024,2003,Primeira fase,A,5,,,FC Nouadhibou,ASC Police,1,0,,,,,,,RSSSF,rsssf:maur03:113,,data entre 16/05/2003 e 17/05/2003 (a página dá só o intervalo)
+2003-0025,2003,Primeira fase,A,5,,,ASC SNIM,ASC Kédia,2,0,,,,,,,RSSSF,rsssf:maur03:114,,data entre 16/05/2003 e 17/05/2003 (a página dá só o intervalo)
+2003-0026,2003,Primeira fase,B,5,,,Nouakchott King's,AS Armée Nationale,7,0,,,,,,,RSSSF,rsssf:maur03:118,,data entre 16/05/2003 e 17/05/2003 (a página dá só o intervalo)
+2003-0027,2003,Primeira fase,B,5,,,ASC Mauritel,AS Garde Nationale,0,2,,,,,,,RSSSF,rsssf:maur03:119,,data entre 16/05/2003 e 17/05/2003 (a página dá só o intervalo)
+2003-0028,2003,Primeira fase,B,5,,,ASAC Concorde,ASC Entente Sebkha,1,0,,,,,,,RSSSF,rsssf:maur03:120,,data entre 16/05/2003 e 17/05/2003 (a página dá só o intervalo)
 2003-0029,2003,Primeira fase,A,6,2003-05-24,,ASC Gendrim,FC Nouadhibou,1,2,,,,,,,RSSSF,rsssf:maur03:125,,
 2003-0030,2003,Primeira fase,A,6,2003-05-24,,ASC Police,Terrouzi FC,0,0,,,,,,,RSSSF,rsssf:maur03:126,,
 2003-0031,2003,Primeira fase,A,6,2003-05-24,,ASC SNIM,Delta FC,3,2,,,,,,,RSSSF,rsssf:maur03:127,,
@@ -89,9 +89,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0047,2003,Primeira fase,B,9,2003-06-27,,ASC Mauritel,Nouakchott King's,0,0,,,,,,,RSSSF,rsssf:maur03:172,,
 2003-0048,2003,Primeira fase,B,9,2003-06-27,,AS Garde Nationale,FC Ksar,,,,,awd,,,,RSSSF,rsssf:maur03:173,,decidido fora de campo; awarded; Garde Nationale dns
 2003-0049,2003,Primeira fase,A,10,,,FC Nouadhibou,Delta FC,,,,,vit_m,,,,RSSSF,rsssf:maur03:179,,vitória do FC Nouadhibou sem placar conhecido (a página diz só quem venceu)
-2003-0050,2003,Primeira fase,B,10,2003-08-01,,Nouakchott King's,FC Ksar,2,2,,,,,,,RSSSF,rsssf:maur03:184,,
-2003-0051,2003,Primeira fase,B,10,2003-08-01,,ASAC Concorde,AS Armée Nationale,1,0,,,,,,,RSSSF,rsssf:maur03:185,,
-2003-0052,2003,Primeira fase,B,10,2003-08-01,,AS Garde Nationale,ASC Entente Sebkha,1,0,,,,,,,RSSSF,rsssf:maur03:186,,
+2003-0050,2003,Primeira fase,B,10,,,Nouakchott King's,FC Ksar,2,2,,,,,,,RSSSF,rsssf:maur03:184,,data entre 01/08/2003 e 02/08/2003 (a página dá só o intervalo)
+2003-0051,2003,Primeira fase,B,10,,,ASAC Concorde,AS Armée Nationale,1,0,,,,,,,RSSSF,rsssf:maur03:185,,data entre 01/08/2003 e 02/08/2003 (a página dá só o intervalo)
+2003-0052,2003,Primeira fase,B,10,,,AS Garde Nationale,ASC Entente Sebkha,1,0,,,,,,,RSSSF,rsssf:maur03:186,,data entre 01/08/2003 e 02/08/2003 (a página dá só o intervalo)
 2003-0053,2003,Primeira fase,A,11,2003-07-11,,ASC SNIM,ASC Police,0,0,,,,,,,RSSSF,rsssf:maur03:192,,
 2003-0054,2003,Primeira fase,A,11,2003-08-09,,ASC Gendrim,Terrouzi FC,1,0,,,,,,,RSSSF,rsssf:maur03:194,,
 2003-0055,2003,Primeira fase,B,11,2003-07-11,,ASAC Concorde,Nouakchott King's,0,1,,,,,,,RSSSF,rsssf:maur03:200,,
@@ -105,8 +105,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0063,2003,Primeira fase,B,13,2003-07-25,,AS Garde Nationale,ASAC Concorde,1,2,,,,,,,RSSSF,rsssf:maur03:228,,
 2003-0064,2003,Primeira fase,B,13,2003-07-25,,ASC Mauritel,ASC Entente Sebkha,2,1,,,,,,,RSSSF,rsssf:maur03:229,,also reported 1-0
 2003-0065,2003,Primeira fase,B,13,2003-07-26,,FC Ksar,AS Armée Nationale,4,0,,,,,,,RSSSF,rsssf:maur03:231,,
-2003-0066,2003,Primeira fase,B,14,2003-08-01,,FC Nouadhibou,Terrouzi FC,1,1,,,,,,,RSSSF,rsssf:maur03:236,,
-2003-0067,2003,Primeira fase,B,14,2003-08-01,,ASC Police,ASC Kédia,1,1,,,,,,,RSSSF,rsssf:maur03:237,,also reported 1-0
+2003-0066,2003,Primeira fase,B,14,,,FC Nouadhibou,Terrouzi FC,1,1,,,,,,,RSSSF,rsssf:maur03:236,,data entre 01/08/2003 e 02/08/2003 (a página dá só o intervalo)
+2003-0067,2003,Primeira fase,B,14,,,ASC Police,ASC Kédia,1,1,,,,,,,RSSSF,rsssf:maur03:237,,also reported 1-0; data entre 01/08/2003 e 02/08/2003 (a página dá só o intervalo)
 2003-0068,2003,Primeira fase,B,14,2003-08-09,,ASAC Concorde,FC Ksar,1,1,,,,,,,RSSSF,rsssf:maur03:242,,
 2003-0069,2003,Primeira fase,B,14,2003-08-09,,ASC Entente Sebkha,Nouakchott King's,1,1,,,,,,,RSSSF,rsssf:maur03:243,,
 2003-0070,2003,Fase final,,1,2003-08-29,,ASAC Concorde,Nouakchott King's,0,1,,,,,,,RSSSF,rsssf:maur03:306,,
@@ -146,12 +146,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-0005,2004,Fase única,,1,2004-02-07,,Chemal FC,ASC Gendrim,3,0,,,,,,,RSSSF,rsssf:maur04:49,,
 2004-0006,2004,Fase única,,1,2004-02-07,,Terrouzi FC,FC Ksar,0,2,,,,,,,RSSSF,rsssf:maur04:50,,
 2004-0007,2004,Fase única,,1,2004-02-10,,Nouakchott King's,ASAC Concorde,0,1,,,,,,,RSSSF,rsssf:maur04:52,,
-2004-0008,2004,Fase única,,2,2004-02-13,,Chemal FC,ASC Mauritel,2,1,,,,,,,RSSSF,rsssf:maur04:56,,
-2004-0009,2004,Fase única,,2,2004-02-13,,FC Ksar,ASC SNIM,1,1,,,,,,,RSSSF,rsssf:maur04:57,,
-2004-0010,2004,Fase única,,2,2004-02-13,,FC Nouadhibou,AS Garde Nationale,1,0,,,,,,,RSSSF,rsssf:maur04:58,,
-2004-0011,2004,Fase única,,2,2004-02-13,,Terrouzi FC,ASC Police,1,1,,,,,,,RSSSF,rsssf:maur04:59,,
-2004-0012,2004,Fase única,,2,2004-02-13,,Nouakchott King's,ASC Gendrim,5,0,,,,,,,RSSSF,rsssf:maur04:60,,
-2004-0013,2004,Fase única,,2,2004-02-13,,Delta FC,ASAC Concorde,3,3,,,,,,,RSSSF,rsssf:maur04:61,,
+2004-0008,2004,Fase única,,2,,,Chemal FC,ASC Mauritel,2,1,,,,,,,RSSSF,rsssf:maur04:56,,data entre 13/02/2004 e 14/02/2004 (a página dá só o intervalo)
+2004-0009,2004,Fase única,,2,,,FC Ksar,ASC SNIM,1,1,,,,,,,RSSSF,rsssf:maur04:57,,data entre 13/02/2004 e 14/02/2004 (a página dá só o intervalo)
+2004-0010,2004,Fase única,,2,,,FC Nouadhibou,AS Garde Nationale,1,0,,,,,,,RSSSF,rsssf:maur04:58,,data entre 13/02/2004 e 14/02/2004 (a página dá só o intervalo)
+2004-0011,2004,Fase única,,2,,,Terrouzi FC,ASC Police,1,1,,,,,,,RSSSF,rsssf:maur04:59,,data entre 13/02/2004 e 14/02/2004 (a página dá só o intervalo)
+2004-0012,2004,Fase única,,2,,,Nouakchott King's,ASC Gendrim,5,0,,,,,,,RSSSF,rsssf:maur04:60,,data entre 13/02/2004 e 14/02/2004 (a página dá só o intervalo)
+2004-0013,2004,Fase única,,2,,,Delta FC,ASAC Concorde,3,3,,,,,,,RSSSF,rsssf:maur04:61,,data entre 13/02/2004 e 14/02/2004 (a página dá só o intervalo)
 2004-0014,2004,Fase única,,2,2004-02-17,,JA SOCOGIM,ASC Entente Sebkha,1,1,,,,,,,RSSSF,rsssf:maur04:63,,
 2004-0015,2004,Fase única,,3,2004-02-17,,ASC Mauritel,ASC Gendrim,1,0,,,,,,,RSSSF,rsssf:maur04:67,,
 2004-0016,2004,Fase única,,3,2004-02-20,,FC Nouadhibou,Chemal FC,0,2,,,,,,,RSSSF,rsssf:maur04:69,,
@@ -168,10 +168,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-0027,2004,Fase única,,4,2004-03-09,,FC Ksar,Delta FC,1,0,,,,,,,RSSSF,rsssf:maur04:88,,
 2004-0028,2004,Fase única,,5,2004-03-02,,Nouakchott King's,FC Nouadhibou,0,0,,,,,,,RSSSF,rsssf:maur04:92,,
 2004-0029,2004,Fase única,,5,2004-03-02,,ASC Entente Sebkha,ASAC Concorde,0,0,,,,,,,RSSSF,rsssf:maur04:93,,
-2004-0030,2004,Fase única,,5,2004-03-06,,ASC SNIM,Terrouzi FC,1,1,,,,,,,RSSSF,rsssf:maur04:95,,
-2004-0031,2004,Fase única,,5,2004-03-06,,Chemal FC,Delta FC,1,0,,,,,,,RSSSF,rsssf:maur04:96,,
-2004-0032,2004,Fase única,,5,2004-03-06,,FC Ksar,ASC Police,2,1,,,,,,,RSSSF,rsssf:maur04:97,,
-2004-0033,2004,Fase única,,5,2004-03-06,,ASC Gendrim,AS Garde Nationale,1,1,,,,,,,RSSSF,rsssf:maur04:98,,
+2004-0030,2004,Fase única,,5,,,ASC SNIM,Terrouzi FC,1,1,,,,,,,RSSSF,rsssf:maur04:95,,data entre 06/03/2004 e 07/03/2004 (a página dá só o intervalo)
+2004-0031,2004,Fase única,,5,,,Chemal FC,Delta FC,1,0,,,,,,,RSSSF,rsssf:maur04:96,,data entre 06/03/2004 e 07/03/2004 (a página dá só o intervalo)
+2004-0032,2004,Fase única,,5,,,FC Ksar,ASC Police,2,1,,,,,,,RSSSF,rsssf:maur04:97,,data entre 06/03/2004 e 07/03/2004 (a página dá só o intervalo)
+2004-0033,2004,Fase única,,5,,,ASC Gendrim,AS Garde Nationale,1,1,,,,,,,RSSSF,rsssf:maur04:98,,data entre 06/03/2004 e 07/03/2004 (a página dá só o intervalo)
 2004-0034,2004,Fase única,,6,2004-03-06,,ASC Mauritel,FC Nouadhibou,0,1,,,,,,,RSSSF,rsssf:maur04:102,,
 2004-0035,2004,Fase única,,6,2004-03-26,,ASC SNIM,AS Garde Nationale,3,0,,,,,,,RSSSF,rsssf:maur04:104,,
 2004-0036,2004,Fase única,,6,2004-03-26,,Terrouzi FC,Chemal FC,2,2,,,,,,,RSSSF,rsssf:maur04:105,,
@@ -203,10 +203,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-0062,2004,Fase única,,10,2004-04-17,,Chemal FC,Nouakchott King's,1,3,,,,,,,RSSSF,rsssf:maur04:156,,
 2004-0063,2004,Fase única,,11,2004-04-20,,ASAC Concorde,ASC Police,1,0,,,,,,,RSSSF,rsssf:maur04:160,,
 2004-0064,2004,Fase única,,11,2004-04-20,,Delta FC,FC Nouadhibou,0,0,,,,,,,RSSSF,rsssf:maur04:161,,
-2004-0065,2004,Fase única,,11,2004-04-23,,ASC Mauritel,ASC Entente Sebkha,0,1,,,,,,,RSSSF,rsssf:maur04:163,,
-2004-0066,2004,Fase única,,11,2004-04-23,,Nouakchott King's,AS Garde Nationale,3,0,,,,,,,RSSSF,rsssf:maur04:164,,
-2004-0067,2004,Fase única,,11,2004-04-23,,ASC SNIM,ASC Gendrim,4,0,,,,,,,RSSSF,rsssf:maur04:165,,
-2004-0068,2004,Fase única,,11,2004-04-23,,FC Ksar,Chemal FC,3,1,,,,,,,RSSSF,rsssf:maur04:166,,
+2004-0065,2004,Fase única,,11,,,ASC Mauritel,ASC Entente Sebkha,0,1,,,,,,,RSSSF,rsssf:maur04:163,,data entre 23/04/2004 e 24/04/2004 (a página dá só o intervalo)
+2004-0066,2004,Fase única,,11,,,Nouakchott King's,AS Garde Nationale,3,0,,,,,,,RSSSF,rsssf:maur04:164,,data entre 23/04/2004 e 24/04/2004 (a página dá só o intervalo)
+2004-0067,2004,Fase única,,11,,,ASC SNIM,ASC Gendrim,4,0,,,,,,,RSSSF,rsssf:maur04:165,,data entre 23/04/2004 e 24/04/2004 (a página dá só o intervalo)
+2004-0068,2004,Fase única,,11,,,FC Ksar,Chemal FC,3,1,,,,,,,RSSSF,rsssf:maur04:166,,data entre 23/04/2004 e 24/04/2004 (a página dá só o intervalo)
 2004-0069,2004,Fase única,,11,2004-04-24,,Terrouzi FC,FC Nouadhibou,0,0,,,,,,,RSSSF,rsssf:maur04:168,,
 2004-0070,2004,Fase única,,12,2004-05-01,,FC Ksar,ASC Mauritel,1,0,,,,,,,RSSSF,rsssf:maur04:172,,
 2004-0071,2004,Fase única,,12,2004-05-01,,Nouakchott King's,ASC Police,2,0,,,,,,,RSSSF,rsssf:maur04:173,,
@@ -233,10 +233,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-0092,2004,Fase única,,14,2004-06-19,,FC Nouadhibou,ASC SNIM,1,1,,,,,,,RSSSF,rsssf:maur04:211,,
 2004-0093,2004,Fase única,,14,2004-06-19,,ASC Entente Sebkha,Delta FC,0,0,,,,,,,RSSSF,rsssf:maur04:212,,
 2004-0094,2004,Fase única,,14,2004-06-19,,AS Garde Nationale,ASC Mauritel,0,1,,,,,,,RSSSF,rsssf:maur04:213,,
-2004-0095,2004,Fase única,,15,2004-06-26,,ASC SNIM,FC Ksar,1,0,,,,,,,RSSSF,rsssf:maur04:221,,
-2004-0096,2004,Fase única,,15,2004-06-26,,ASC Police,Terrouzi FC,,,,,n/p,,,,RSSSF,rsssf:maur04:222,,Terrouzi forfeit
-2004-0097,2004,Fase única,,15,2004-06-26,,ASAC Concorde,Delta FC,1,0,,,,,,,RSSSF,rsssf:maur04:223,,
-2004-0098,2004,Fase única,,15,2004-06-26,,ASC Entente Sebkha,JA SOCOGIM,2,1,,,,,,,RSSSF,rsssf:maur04:224,,
+2004-0095,2004,Fase única,,15,,,ASC SNIM,FC Ksar,1,0,,,,,,,RSSSF,rsssf:maur04:221,,data entre 26/06/2004 e 27/06/2004 (a página dá só o intervalo)
+2004-0096,2004,Fase única,,15,,,ASC Police,Terrouzi FC,,,,,n/p,,,,RSSSF,rsssf:maur04:222,,Terrouzi forfeit; data entre 26/06/2004 e 27/06/2004 (a página dá só o intervalo)
+2004-0097,2004,Fase única,,15,,,ASAC Concorde,Delta FC,1,0,,,,,,,RSSSF,rsssf:maur04:223,,data entre 26/06/2004 e 27/06/2004 (a página dá só o intervalo)
+2004-0098,2004,Fase única,,15,,,ASC Entente Sebkha,JA SOCOGIM,2,1,,,,,,,RSSSF,rsssf:maur04:224,,data entre 26/06/2004 e 27/06/2004 (a página dá só o intervalo)
 2004-0099,2004,Fase única,,16,2004-07-02,,Chemal FC,FC Nouadhibou,0,2,,,,,,,RSSSF,rsssf:maur04:231,,
 2004-0100,2004,Fase única,,16,2004-07-02,,Terrouzi FC,AS Garde Nationale,,,,,n/p,,,,RSSSF,rsssf:maur04:232,,Terrouzi forfeit
 2004-0101,2004,Fase única,,16,2004-07-02,,JA SOCOGIM,Delta FC,2,0,,,,,,,RSSSF,rsssf:maur04:233,,
@@ -551,11 +551,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-07-0065,2006/07,Fase única,,11,2006-12-17,,FC Trarza,AS Armée Nationale,2,2,,,,,,,RSSSF,rsssf:maur07:161,,
 2006-07-0066,2006/07,Fase única,,11,2006-12-18,,ASC Police,AMSME,2,0,,,,,,,RSSSF,rsssf:maur07:163,,also reported 3-1
 2006-07-0067,2006/07,Fase única,,11,2006-12-18,,ASC Mauritel,ASC Entente Sebkha,0,0,,,,,,,RSSSF,rsssf:maur07:164,,
-2006-07-0068,2006/07,Fase única,,12,2007-01-13,,AMSME,ASC Mauritel,1,6,,,,,,,RSSSF,rsssf:maur07:168,,
-2006-07-0069,2006/07,Fase única,,12,2007-01-13,,FC Ksar,ASC Police,3,0,,,,,,,RSSSF,rsssf:maur07:169,,
-2006-07-0070,2006/07,Fase única,,12,2007-01-13,,Nouakchott King's,ASC Entente Sebkha,0,0,,,,,,,RSSSF,rsssf:maur07:170,,
-2006-07-0071,2006/07,Fase única,,12,2007-01-13,,ASAC Concorde,AS Garde Nationale,4,0,,,,,,,RSSSF,rsssf:maur07:171,,
-2006-07-0072,2006/07,Fase única,,12,2007-01-13,,FC Trarza,Chemal FC,1,0,,,,,,,RSSSF,rsssf:maur07:172,,
+2006-07-0068,2006/07,Fase única,,12,,,AMSME,ASC Mauritel,1,6,,,,,,,RSSSF,rsssf:maur07:168,,data entre 13/01/2007 e 14/01/2007 (a página dá só o intervalo)
+2006-07-0069,2006/07,Fase única,,12,,,FC Ksar,ASC Police,3,0,,,,,,,RSSSF,rsssf:maur07:169,,data entre 13/01/2007 e 14/01/2007 (a página dá só o intervalo)
+2006-07-0070,2006/07,Fase única,,12,,,Nouakchott King's,ASC Entente Sebkha,0,0,,,,,,,RSSSF,rsssf:maur07:170,,data entre 13/01/2007 e 14/01/2007 (a página dá só o intervalo)
+2006-07-0071,2006/07,Fase única,,12,,,ASAC Concorde,AS Garde Nationale,4,0,,,,,,,RSSSF,rsssf:maur07:171,,data entre 13/01/2007 e 14/01/2007 (a página dá só o intervalo)
+2006-07-0072,2006/07,Fase única,,12,,,FC Trarza,Chemal FC,1,0,,,,,,,RSSSF,rsssf:maur07:172,,data entre 13/01/2007 e 14/01/2007 (a página dá só o intervalo)
 2006-07-0073,2006/07,Fase única,,12,2007-01-17,,AS Armée Nationale,ASC SNIM,0,1,,,,,,,RSSSF,rsssf:maur07:174,,
 2006-07-0074,2006/07,Fase única,,13,2007-01-20,,AMSME,ASAC Concorde,0,1,,,,,,,RSSSF,rsssf:maur07:178,,
 2006-07-0075,2006/07,Fase única,,13,2007-01-21,,FC Trarza,ASC Entente Sebkha,2,0,,,,,,,RSSSF,rsssf:maur07:180,,
@@ -587,11 +587,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-07-0101,2006/07,Fase única,,17,2007-03-18,,ASC Entente Sebkha,ASC Police,0,3,,,,,,,RSSSF,rsssf:maur07:225,,
 2006-07-0102,2006/07,Fase única,,17,2007-03-18,,ASAC Concorde,AS Armée Nationale,2,1,,,,,,,RSSSF,rsssf:maur07:226,,
 2006-07-0103,2006/07,Fase única,,17,2007-03-21,,Nouakchott King's,AMSME,2,1,,,,,,,RSSSF,rsssf:maur07:228,,
-2006-07-0104,2006/07,Fase única,,18,2007-03-30,,AS Garde Nationale,AS Armée Nationale,1,1,,,,,,,RSSSF,rsssf:maur07:232,,
-2006-07-0105,2006/07,Fase única,,18,2007-03-30,,FC Trarza,FC Ksar,2,3,,,,,,,RSSSF,rsssf:maur07:233,,
-2006-07-0106,2006/07,Fase única,,18,2007-03-30,,ASAC Concorde,ASC Police,0,2,,,,,,,RSSSF,rsssf:maur07:234,,
-2006-07-0107,2006/07,Fase única,,18,2007-03-30,,Chemal FC,ASC Entente Sebkha,1,2,,,,,,,RSSSF,rsssf:maur07:235,,
-2006-07-0108,2006/07,Fase única,,18,2007-03-30,,Nouakchott King's,ASC Mauritel,0,0,,,,,,,RSSSF,rsssf:maur07:236,,
+2006-07-0104,2006/07,Fase única,,18,,,AS Garde Nationale,AS Armée Nationale,1,1,,,,,,,RSSSF,rsssf:maur07:232,,data entre 30/03/2007 e 31/03/2007 (a página dá só o intervalo)
+2006-07-0105,2006/07,Fase única,,18,,,FC Trarza,FC Ksar,2,3,,,,,,,RSSSF,rsssf:maur07:233,,data entre 30/03/2007 e 31/03/2007 (a página dá só o intervalo)
+2006-07-0106,2006/07,Fase única,,18,,,ASAC Concorde,ASC Police,0,2,,,,,,,RSSSF,rsssf:maur07:234,,data entre 30/03/2007 e 31/03/2007 (a página dá só o intervalo)
+2006-07-0107,2006/07,Fase única,,18,,,Chemal FC,ASC Entente Sebkha,1,2,,,,,,,RSSSF,rsssf:maur07:235,,data entre 30/03/2007 e 31/03/2007 (a página dá só o intervalo)
+2006-07-0108,2006/07,Fase única,,18,,,Nouakchott King's,ASC Mauritel,0,0,,,,,,,RSSSF,rsssf:maur07:236,,data entre 30/03/2007 e 31/03/2007 (a página dá só o intervalo)
 2006-07-0109,2006/07,Fase única,,18,2007-04-04,,AMSME,ASC SNIM,0,5,,,,,,,RSSSF,rsssf:maur07:238,,
 2006-07-0110,2006/07,Fase única,,19,2007-04-07,,ASC Police,FC Trarza,2,2,,,,,,,RSSSF,rsssf:maur07:242,,
 2006-07-0111,2006/07,Fase única,,19,2007-04-07,,ASC Mauritel,ASC SNIM,0,2,,,,,,,RSSSF,rsssf:maur07:243,,
@@ -3132,20 +3132,20 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2022-23-0125,2022/23,Fase única,,18,2023-03-18,,AS Garde Nationale,ASC Gendrim,0,1,,,,,,,RSSSF,rsssf:maur2023:270 ogol:9326953,,
 2022-23-0126,2022/23,Fase única,,18,2023-03-19,,FC Inter Nouakchott,FC Ksar,0,0,,,,,,,RSSSF,rsssf:maur2023:272 ogol:9326952,,
 2022-23-0127,2022/23,Fase única,,18,2023-03-19,,ASAC Concorde,FC Nouadhibou,1,2,,,,,,,RSSSF,rsssf:maur2023:273 ogol:9326949,,
-2022-23-0128,2022/23,Fase única,,19,2023-04-01,,Trarza AC Médine,ASAC Concorde,0,2,,,,,,,RSSSF,rsssf:maur2023:277 ogol:9337259,,
-2022-23-0129,2022/23,Fase única,,19,2023-04-02,,FC Nouadhibou,ASC SNIM,1,0,,,,,,,RSSSF,rsssf:maur2023:279 ogol:9337263,,
-2022-23-0130,2022/23,Fase única,,19,2023-04-02,,ASC Police,Kaédi FC,0,1,,,,,,,RSSSF,rsssf:maur2023:280 ogol:9337261,,
-2022-23-0131,2022/23,Fase única,,19,2023-04-03,,ASC Gendrim,FC Tevragh-Zeïne,0,2,,,,,,,RSSSF,rsssf:maur2023:282 ogol:9337262,,
-2022-23-0132,2022/23,Fase única,,19,2023-04-03,,AS Douanes,AS Garde Nationale,1,1,,,,,,,RSSSF,rsssf:maur2023:283 ogol:9337257,,
-2022-23-0133,2022/23,Fase única,,19,2023-04-04,,Nouakchott King's,FC Inter Nouakchott,0,1,,,,,,,RSSSF,rsssf:maur2023:285 ogol:9337260,,
-2022-23-0134,2022/23,Fase única,,19,2023-04-04,,FC Ksar,Chemal FC,1,0,,,,,,,RSSSF,rsssf:maur2023:286 ogol:9337258,,
-2022-23-0135,2022/23,Fase única,,20,2023-04-15,,Kaédi FC,Chemal FC,2,2,,,,,,,RSSSF,rsssf:maur2023:290 ogol:9351662,,
-2022-23-0136,2022/23,Fase única,,20,2023-04-15,,FC Tevragh-Zeïne,AS Douanes,1,1,,,,,,,RSSSF,rsssf:maur2023:291 ogol:9351659,,
-2022-23-0137,2022/23,Fase única,,20,2023-04-16,,ASAC Concorde,ASC Police,0,0,,,,,,,RSSSF,rsssf:maur2023:293 ogol:9351661,,
-2022-23-0138,2022/23,Fase única,,20,2023-04-16,,ASC SNIM,Trarza AC Médine,1,0,,,,,,,RSSSF,rsssf:maur2023:294 ogol:9351656,,
-2022-23-0139,2022/23,Fase única,,20,2023-04-17,,FC Inter Nouakchott,ASC Gendrim,2,0,,,,,,,RSSSF,rsssf:maur2023:296 ogol:9351658,,
-2022-23-0140,2022/23,Fase única,,20,2023-04-17,,Nouakchott King's,FC Ksar,1,1,,,,,,,RSSSF,rsssf:maur2023:297 ogol:9351660,,
-2022-23-0141,2022/23,Fase única,,20,2023-04-18,,AS Garde Nationale,FC Nouadhibou,0,1,,,,,,,RSSSF,rsssf:maur2023:299 ogol:9351657,,
+2022-23-0128,2022/23,Fase única,,19,2023-04-01,,Trarza AC Médine,ASAC Concorde,0,2,,,,,,,RSSSF,rsssf:maur2023:277 ogol:9337259,,data entre 01/04/2023 e 02/04/2023 (a página dá só o intervalo)
+2022-23-0129,2022/23,Fase única,,19,2023-04-02,,FC Nouadhibou,ASC SNIM,1,0,,,,,,,RSSSF,rsssf:maur2023:279 ogol:9337263,,data entre 02/04/2023 e 03/04/2023 (a página dá só o intervalo)
+2022-23-0130,2022/23,Fase única,,19,2023-04-02,,ASC Police,Kaédi FC,0,1,,,,,,,RSSSF,rsssf:maur2023:280 ogol:9337261,,data entre 02/04/2023 e 03/04/2023 (a página dá só o intervalo)
+2022-23-0131,2022/23,Fase única,,19,2023-04-03,,ASC Gendrim,FC Tevragh-Zeïne,0,2,,,,,,,RSSSF,rsssf:maur2023:282 ogol:9337262,,data entre 03/04/2023 e 04/04/2023 (a página dá só o intervalo)
+2022-23-0132,2022/23,Fase única,,19,2023-04-03,,AS Douanes,AS Garde Nationale,1,1,,,,,,,RSSSF,rsssf:maur2023:283 ogol:9337257,,data entre 03/04/2023 e 04/04/2023 (a página dá só o intervalo)
+2022-23-0133,2022/23,Fase única,,19,2023-04-04,,Nouakchott King's,FC Inter Nouakchott,0,1,,,,,,,RSSSF,rsssf:maur2023:285 ogol:9337260,,data entre 04/04/2023 e 05/04/2023 (a página dá só o intervalo)
+2022-23-0134,2022/23,Fase única,,19,2023-04-05,,FC Ksar,Chemal FC,1,0,,,,,,,RSSSF,rsssf:maur2023:286 ogol:9337258,,data entre 04/04/2023 e 05/04/2023 (a página dá só o intervalo)
+2022-23-0135,2022/23,Fase única,,20,2023-04-15,,Kaédi FC,Chemal FC,2,2,,,,,,,RSSSF,rsssf:maur2023:290 ogol:9351662,,data entre 15/04/2023 e 16/04/2023 (a página dá só o intervalo)
+2022-23-0136,2022/23,Fase única,,20,2023-04-16,,FC Tevragh-Zeïne,AS Douanes,1,1,,,,,,,RSSSF,rsssf:maur2023:291 ogol:9351659,,data entre 15/04/2023 e 16/04/2023 (a página dá só o intervalo)
+2022-23-0137,2022/23,Fase única,,20,2023-04-16,,ASAC Concorde,ASC Police,0,0,,,,,,,RSSSF,rsssf:maur2023:293 ogol:9351661,,data entre 16/04/2023 e 17/04/2023 (a página dá só o intervalo)
+2022-23-0138,2022/23,Fase única,,20,2023-04-17,,ASC SNIM,Trarza AC Médine,1,0,,,,,,,RSSSF,rsssf:maur2023:294 ogol:9351656,,data entre 16/04/2023 e 17/04/2023 (a página dá só o intervalo)
+2022-23-0139,2022/23,Fase única,,20,2023-04-17,,FC Inter Nouakchott,ASC Gendrim,2,0,,,,,,,RSSSF,rsssf:maur2023:296 ogol:9351658,,data entre 17/04/2023 e 18/04/2023 (a página dá só o intervalo)
+2022-23-0140,2022/23,Fase única,,20,2023-04-18,,Nouakchott King's,FC Ksar,1,1,,,,,,,RSSSF,rsssf:maur2023:297 ogol:9351660,,data entre 17/04/2023 e 18/04/2023 (a página dá só o intervalo)
+2022-23-0141,2022/23,Fase única,,20,2023-04-18,,AS Garde Nationale,FC Nouadhibou,0,1,,,,,,,RSSSF,rsssf:maur2023:299 ogol:9351657,,data entre 18/04/2023 e 19/04/2023 (a página dá só o intervalo)
 2022-23-0142,2022/23,Fase única,,21,2023-04-26,,ASC Gendrim,Nouakchott King's,1,0,,,,,,,RSSSF,rsssf:maur2023:303 ogol:9356546,,
 2022-23-0143,2022/23,Fase única,,21,2023-04-26,,Chemal FC,ASAC Concorde,1,0,,,,,,,RSSSF,rsssf:maur2023:304 ogol:9356542,,
 2022-23-0144,2022/23,Fase única,,21,2023-04-27,,Trarza AC Médine,AS Garde Nationale,1,0,,,,,,,RSSSF,rsssf:maur2023:306 ogol:9356544,,

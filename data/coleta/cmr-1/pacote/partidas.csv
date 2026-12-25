@@ -111,9 +111,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-0067,1999,Fase única,,11,1999-03-10,,Racing Bafoussam,Girondins Ngaoundéré,0,0,,,,,,,RSSSF,rsssf:kam99:132,,
 1999-0068,1999,Fase única,,11,1999-03-10,,Free Boys Bamenda,Panthère du Ndé,,,,,abd,,,,RSSSF,rsssf:kam99:133,,abandonado ou suspenso; não vale na tabela; heavy rain
 1999-0069,1999,Fase única,,12,1999-03-13,,Union Douala,Girondins Ngaoundéré,1,1,,,,,,,RSSSF,rsssf:kam99:137,,
-1999-0070,1999,Fase única,,13,1999-03-20,,Port FC Douala,Coton Sport,0,2,,,,,,,RSSSF,rsssf:kam99:140,,
-1999-0071,1999,Fase única,,13,1999-03-20,,Olympic Mvolyé,Racing Bafoussam,2,1,,,,,,,RSSSF,rsssf:kam99:141,,
-1999-0072,1999,Fase única,,13,1999-03-20,,Girondins Ngaoundéré,Stade Bandjoun,1,0,,,,,,,RSSSF,rsssf:kam99:142,,
+1999-0070,1999,Fase única,,13,,,Port FC Douala,Coton Sport,0,2,,,,,,,RSSSF,rsssf:kam99:140,,data entre 20/03/1999 e 22/03/1999 (a página dá só o intervalo)
+1999-0071,1999,Fase única,,13,,,Olympic Mvolyé,Racing Bafoussam,2,1,,,,,,,RSSSF,rsssf:kam99:141,,data entre 20/03/1999 e 22/03/1999 (a página dá só o intervalo)
+1999-0072,1999,Fase única,,13,,,Girondins Ngaoundéré,Stade Bandjoun,1,0,,,,,,,RSSSF,rsssf:kam99:142,,data entre 20/03/1999 e 22/03/1999 (a página dá só o intervalo)
 1999-0073,1999,Fase única,,14,1999-04-13,,Olympic Mvolyé,Dynamo Douala,0,0,,,,,,,RSSSF,rsssf:kam99:145,,
 1999-0074,1999,Fase única,,15,1999-04-19,,Racing Bafoussam,Coton Sport,0,0,,,,,,,RSSSF,rsssf:kam99:148,,
 1999-0075,1999,Fase única,,15,1999-04-19,,Dynamo Douala,Canon Yaoundé,2,2,,,,,,,RSSSF,rsssf:kam99:149,,
@@ -236,14 +236,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-0192,1999,Fase única,,30,1999-08-18,,Olympic Mvolyé,Sable Batié,4,1,,,,,,,RSSSF,rsssf:kam99:298,,
 1999-0193,1999,Fase única,,30,1999-08-18,,Dynamo Douala,Canon Yaoundé,2,1,,,,,,,RSSSF,rsssf:kam99:299,,
 1999-0194,1999,Fase única,,30,1999-08-18,,Coton Sport,Racing Bafoussam,,,,,vit_m,,,,RSSSF,rsssf:kam99:300,,vitória do Coton Sport sem placar conhecido (a página diz só quem venceu)
-2000-0001,2000,Fase única,,1,2000-01-15,,Girondins Ngaoundéré,Panthère du Ndé,2,0,,,,,,,RSSSF,rsssf:kam00:36,,
-2000-0002,2000,Fase única,,1,2000-01-15,,Union Douala,Stade Bandjoun,3,1,,,,,,,RSSSF,rsssf:kam00:37,,
-2000-0003,2000,Fase única,,1,2000-01-15,,Caïman Douala,Coton Sport,2,1,,,,,,,RSSSF,rsssf:kam00:38,,
-2000-0004,2000,Fase única,,1,2000-01-15,,Canon Yaoundé,Kumbo Strikers,2,2,,,,,,,RSSSF,rsssf:kam00:39,,
-2000-0005,2000,Fase única,,1,2000-01-15,,Cintra Yaoundé,Racing Bafoussam,2,3,,,,,,,RSSSF,rsssf:kam00:40,,
-2000-0006,2000,Fase única,,1,2000-01-15,,Espérance Guider,Port FC Douala,1,1,,,,,,,RSSSF,rsssf:kam00:41,,
-2000-0007,2000,Fase única,,1,2000-01-15,,Fovu Baham,Olympic Mvolyé,1,0,,,,,,,RSSSF,rsssf:kam00:42,,
-2000-0008,2000,Fase única,,1,2000-01-15,,Sable Batié,Tonnerre Yaoundé,2,0,,,,,,,RSSSF,rsssf:kam00:43,,
+2000-0001,2000,Fase única,,1,,,Girondins Ngaoundéré,Panthère du Ndé,2,0,,,,,,,RSSSF,rsssf:kam00:36,,data entre 15/01/2000 e 16/01/2000 (a página dá só o intervalo)
+2000-0002,2000,Fase única,,1,,,Union Douala,Stade Bandjoun,3,1,,,,,,,RSSSF,rsssf:kam00:37,,data entre 15/01/2000 e 16/01/2000 (a página dá só o intervalo)
+2000-0003,2000,Fase única,,1,,,Caïman Douala,Coton Sport,2,1,,,,,,,RSSSF,rsssf:kam00:38,,data entre 15/01/2000 e 16/01/2000 (a página dá só o intervalo)
+2000-0004,2000,Fase única,,1,,,Canon Yaoundé,Kumbo Strikers,2,2,,,,,,,RSSSF,rsssf:kam00:39,,data entre 15/01/2000 e 16/01/2000 (a página dá só o intervalo)
+2000-0005,2000,Fase única,,1,,,Cintra Yaoundé,Racing Bafoussam,2,3,,,,,,,RSSSF,rsssf:kam00:40,,data entre 15/01/2000 e 16/01/2000 (a página dá só o intervalo)
+2000-0006,2000,Fase única,,1,,,Espérance Guider,Port FC Douala,1,1,,,,,,,RSSSF,rsssf:kam00:41,,data entre 15/01/2000 e 16/01/2000 (a página dá só o intervalo)
+2000-0007,2000,Fase única,,1,,,Fovu Baham,Olympic Mvolyé,1,0,,,,,,,RSSSF,rsssf:kam00:42,,data entre 15/01/2000 e 16/01/2000 (a página dá só o intervalo)
+2000-0008,2000,Fase única,,1,,,Sable Batié,Tonnerre Yaoundé,2,0,,,,,,,RSSSF,rsssf:kam00:43,,data entre 15/01/2000 e 16/01/2000 (a página dá só o intervalo)
 2000-0009,2000,Fase única,,2,2000-01-19,,Union Douala,Kumbo Strikers,0,0,,,,,,,RSSSF,rsssf:kam00:46,,
 2000-0010,2000,Fase única,,2,2000-01-19,,Olympic Mvolyé,Panthère du Ndé,3,1,,,,,,,RSSSF,rsssf:kam00:47,,
 2000-0011,2000,Fase única,,2,2000-01-19,,Tonnerre Yaoundé,Coton Sport,2,2,,,,,,,RSSSF,rsssf:kam00:48,,
@@ -285,13 +285,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0047,2000,Fase única,,6,,,Espérance Guider,Sable Batié,0,1,,,,,,,RSSSF,rsssf:kam00:92,,
 2000-0048,2000,Fase única,,6,,,Port FC Douala,Coton Sport,0,3,,,,,,,RSSSF,rsssf:kam00:93,,
 2000-0049,2000,Fase única,,7,2000-03-09,,Coton Sport,Panthère du Ndé,1,0,,,,,,,RSSSF,rsssf:kam00:96,,
-2000-0050,2000,Fase única,,7,2000-02-11,,Sable Batié,Girondins Ngaoundéré,1,0,,,,,,,RSSSF,rsssf:kam00:97,,
-2000-0051,2000,Fase única,,7,2000-02-11,,Olympic Mvolyé,Canon Yaoundé,1,4,,,,,,,RSSSF,rsssf:kam00:98,,
-2000-0052,2000,Fase única,,7,2000-02-11,,Cintra Yaoundé,Tonnerre Yaoundé,1,1,,,,,,,RSSSF,rsssf:kam00:99,,
-2000-0053,2000,Fase única,,7,2000-02-11,,Racing Bafoussam,Stade Bandjoun,2,0,,,,,,,RSSSF,rsssf:kam00:100,,
-2000-0054,2000,Fase única,,7,2000-02-11,,Kumbo Strikers,Espérance Guider,0,0,,,,,,,RSSSF,rsssf:kam00:101,,
-2000-0055,2000,Fase única,,7,2000-02-11,,Union Douala,Caïman Douala,1,0,,,,,,,RSSSF,rsssf:kam00:102,,
-2000-0056,2000,Fase única,,7,2000-02-11,,Port FC Douala,Fovu Baham,1,0,,,,,,,RSSSF,rsssf:kam00:103,,
+2000-0050,2000,Fase única,,7,,,Sable Batié,Girondins Ngaoundéré,1,0,,,,,,,RSSSF,rsssf:kam00:97,,data entre 11/02/2000 e 12/02/2000 (a página dá só o intervalo)
+2000-0051,2000,Fase única,,7,,,Olympic Mvolyé,Canon Yaoundé,1,4,,,,,,,RSSSF,rsssf:kam00:98,,data entre 11/02/2000 e 12/02/2000 (a página dá só o intervalo)
+2000-0052,2000,Fase única,,7,,,Cintra Yaoundé,Tonnerre Yaoundé,1,1,,,,,,,RSSSF,rsssf:kam00:99,,data entre 11/02/2000 e 12/02/2000 (a página dá só o intervalo)
+2000-0053,2000,Fase única,,7,,,Racing Bafoussam,Stade Bandjoun,2,0,,,,,,,RSSSF,rsssf:kam00:100,,data entre 11/02/2000 e 12/02/2000 (a página dá só o intervalo)
+2000-0054,2000,Fase única,,7,,,Kumbo Strikers,Espérance Guider,0,0,,,,,,,RSSSF,rsssf:kam00:101,,data entre 11/02/2000 e 12/02/2000 (a página dá só o intervalo)
+2000-0055,2000,Fase única,,7,,,Union Douala,Caïman Douala,1,0,,,,,,,RSSSF,rsssf:kam00:102,,data entre 11/02/2000 e 12/02/2000 (a página dá só o intervalo)
+2000-0056,2000,Fase única,,7,,,Port FC Douala,Fovu Baham,1,0,,,,,,,RSSSF,rsssf:kam00:103,,data entre 11/02/2000 e 12/02/2000 (a página dá só o intervalo)
 2000-0057,2000,Fase única,,8,,,Coton Sport,Stade Bandjoun,1,0,,,,,,,RSSSF,rsssf:kam00:106,,
 2000-0058,2000,Fase única,,8,,,Panthère du Ndé,Port FC Douala,1,2,,,,,,,RSSSF,rsssf:kam00:107,,
 2000-0059,2000,Fase única,,8,,,Canon Yaoundé,Espérance Guider,4,0,,,,,,,RSSSF,rsssf:kam00:108,,
@@ -316,14 +316,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0078,2000,Fase única,,10,,,Espérance Guider,Girondins Ngaoundéré,1,0,,,,,,,RSSSF,rsssf:kam00:131,,
 2000-0079,2000,Fase única,,10,,,Caïman Douala,Canon Yaoundé,1,3,,,,,,,RSSSF,rsssf:kam00:132,,
 2000-0080,2000,Fase única,,10,,,Coton Sport,Olympic Mvolyé,2,0,,,,,,,RSSSF,rsssf:kam00:133,,
-2000-0081,2000,Fase única,,11,2000-02-29,,Coton Sport,Cintra Yaoundé,0,0,,,,,,,RSSSF,rsssf:kam00:136,,
-2000-0082,2000,Fase única,,11,2000-02-29,,Sable Batié,Union Douala,0,0,,,,,,,RSSSF,rsssf:kam00:137,,
-2000-0083,2000,Fase única,,11,2000-02-29,,Fovu Baham,Canon Yaoundé,1,1,,,,,,,RSSSF,rsssf:kam00:138,,
-2000-0084,2000,Fase única,,11,2000-02-29,,Panthère du Ndé,Kumbo Strikers,1,0,,,,,,,RSSSF,rsssf:kam00:139,,First win for Panthère
-2000-0085,2000,Fase única,,11,2000-02-29,,Port FC Douala,Kumbo Strikers,1,2,,,,,,,RSSSF,rsssf:kam00:140,,
-2000-0086,2000,Fase única,,11,2000-02-29,,Racing Bafoussam,Girondins Ngaoundéré,1,0,,,,,,,RSSSF,rsssf:kam00:141,,
-2000-0087,2000,Fase única,,11,2000-02-29,,Stade Bandjoun,Caïman Douala,1,0,,,,,,,RSSSF,rsssf:kam00:142,,
-2000-0088,2000,Fase única,,11,2000-02-29,,Olympic Mvolyé,Espérance Guider,2,0,,,,,,,RSSSF,rsssf:kam00:143,,
+2000-0081,2000,Fase única,,11,,,Coton Sport,Cintra Yaoundé,0,0,,,,,,,RSSSF,rsssf:kam00:136,,data entre 29/02/2000 e 02/03/2000 (a página dá só o intervalo)
+2000-0082,2000,Fase única,,11,,,Sable Batié,Union Douala,0,0,,,,,,,RSSSF,rsssf:kam00:137,,data entre 29/02/2000 e 02/03/2000 (a página dá só o intervalo)
+2000-0083,2000,Fase única,,11,,,Fovu Baham,Canon Yaoundé,1,1,,,,,,,RSSSF,rsssf:kam00:138,,data entre 29/02/2000 e 02/03/2000 (a página dá só o intervalo)
+2000-0084,2000,Fase única,,11,,,Panthère du Ndé,Kumbo Strikers,1,0,,,,,,,RSSSF,rsssf:kam00:139,,First win for Panthère; data entre 29/02/2000 e 02/03/2000 (a página dá só o intervalo)
+2000-0085,2000,Fase única,,11,,,Port FC Douala,Kumbo Strikers,1,2,,,,,,,RSSSF,rsssf:kam00:140,,data entre 29/02/2000 e 02/03/2000 (a página dá só o intervalo)
+2000-0086,2000,Fase única,,11,,,Racing Bafoussam,Girondins Ngaoundéré,1,0,,,,,,,RSSSF,rsssf:kam00:141,,data entre 29/02/2000 e 02/03/2000 (a página dá só o intervalo)
+2000-0087,2000,Fase única,,11,,,Stade Bandjoun,Caïman Douala,1,0,,,,,,,RSSSF,rsssf:kam00:142,,data entre 29/02/2000 e 02/03/2000 (a página dá só o intervalo)
+2000-0088,2000,Fase única,,11,,,Olympic Mvolyé,Espérance Guider,2,0,,,,,,,RSSSF,rsssf:kam00:143,,data entre 29/02/2000 e 02/03/2000 (a página dá só o intervalo)
 2000-0089,2000,Fase única,,12,2000-03-12,,Cintra Yaoundé,Port FC Douala,0,0,,,,,,,RSSSF,rsssf:kam00:146,,
 2000-0090,2000,Fase única,,12,2000-03-12,,Canon Yaoundé,Sable Batié,2,0,,,,,,,RSSSF,rsssf:kam00:147,,
 2000-0091,2000,Fase única,,12,2000-03-12,,Espérance Guider,Panthère du Ndé,1,1,,,,,,,RSSSF,rsssf:kam00:148,,
@@ -348,14 +348,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0110,2000,Fase única,,14,2000-04-16,,Racing Bafoussam,Kumbo Strikers,1,1,,,,,,,RSSSF,rsssf:kam00:171,,
 2000-0111,2000,Fase única,,14,2000-04-16,,Espérance Guider,Cintra Yaoundé,4,1,,,,,,,RSSSF,rsssf:kam00:172,,
 2000-0112,2000,Fase única,,14,2000-04-16,,Panthère du Ndé,Caïman Douala,2,1,,,,,,,RSSSF,rsssf:kam00:173,,
-2000-0113,2000,Fase única,,15,2000-04-30,,Kumbo Strikers,Coton Sport,0,0,,,,,,,RSSSF,rsssf:kam00:176,,
-2000-0114,2000,Fase única,,15,2000-04-30,,Canon Yaoundé,Panthère du Ndé,2,1,,,,,,,RSSSF,rsssf:kam00:177,,
-2000-0115,2000,Fase única,,15,2000-04-30,,Union Douala,Espérance Guider,2,1,,,,,,,RSSSF,rsssf:kam00:178,,
-2000-0116,2000,Fase única,,15,2000-04-30,,Fovu Baham,Racing Bafoussam,3,1,,,,,,,RSSSF,rsssf:kam00:179,,
-2000-0117,2000,Fase única,,15,2000-04-30,,Olympic Mvolyé,Sable Batié,1,6,,,,,,,RSSSF,rsssf:kam00:180,,
-2000-0118,2000,Fase única,,15,2000-04-30,,Girondins Ngaoundéré,Tonnerre Yaoundé,0,1,,,,,,,RSSSF,rsssf:kam00:181,,
-2000-0119,2000,Fase única,,15,2000-04-30,,Caïman Douala,Cintra Yaoundé,1,3,,,,,,,RSSSF,rsssf:kam00:182,,
-2000-0120,2000,Fase única,,15,2000-04-30,,Stade Bandjoun,Port FC Douala,1,1,,,,,,,RSSSF,rsssf:kam00:183,,
+2000-0113,2000,Fase única,,15,,,Kumbo Strikers,Coton Sport,0,0,,,,,,,RSSSF,rsssf:kam00:176,,data entre 30/04/2000 e 02/05/2000 (a página dá só o intervalo)
+2000-0114,2000,Fase única,,15,,,Canon Yaoundé,Panthère du Ndé,2,1,,,,,,,RSSSF,rsssf:kam00:177,,data entre 30/04/2000 e 02/05/2000 (a página dá só o intervalo)
+2000-0115,2000,Fase única,,15,,,Union Douala,Espérance Guider,2,1,,,,,,,RSSSF,rsssf:kam00:178,,data entre 30/04/2000 e 02/05/2000 (a página dá só o intervalo)
+2000-0116,2000,Fase única,,15,,,Fovu Baham,Racing Bafoussam,3,1,,,,,,,RSSSF,rsssf:kam00:179,,data entre 30/04/2000 e 02/05/2000 (a página dá só o intervalo)
+2000-0117,2000,Fase única,,15,,,Olympic Mvolyé,Sable Batié,1,6,,,,,,,RSSSF,rsssf:kam00:180,,data entre 30/04/2000 e 02/05/2000 (a página dá só o intervalo)
+2000-0118,2000,Fase única,,15,,,Girondins Ngaoundéré,Tonnerre Yaoundé,0,1,,,,,,,RSSSF,rsssf:kam00:181,,data entre 30/04/2000 e 02/05/2000 (a página dá só o intervalo)
+2000-0119,2000,Fase única,,15,,,Caïman Douala,Cintra Yaoundé,1,3,,,,,,,RSSSF,rsssf:kam00:182,,data entre 30/04/2000 e 02/05/2000 (a página dá só o intervalo)
+2000-0120,2000,Fase única,,15,,,Stade Bandjoun,Port FC Douala,1,1,,,,,,,RSSSF,rsssf:kam00:183,,data entre 30/04/2000 e 02/05/2000 (a página dá só o intervalo)
 2000-0121,2000,Fase única,,16,2000-05-28,,Fovu Baham,Olympic Mvolyé,4,1,,,,,,,RSSSF,rsssf:kam00:186,,
 2000-0122,2000,Fase única,,16,2000-05-28,,Panthère du Ndé,Girondins Ngaoundéré,1,1,,,,,,,RSSSF,rsssf:kam00:187,,
 2000-0123,2000,Fase única,,16,2000-05-28,,Stade Bandjoun,Union Douala,1,1,,,,,,,RSSSF,rsssf:kam00:188,,
@@ -411,14 +411,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0173,2000,Fase única,,23,2000-07-02,,Racing Bafoussam,Olympic Mvolyé,1,0,,,,,,,RSSSF,rsssf:kam00:262,,
 2000-0174,2000,Fase única,,23,2000-07-02,,Kumbo Strikers,Sable Batié,0,0,,,,,,,RSSSF,rsssf:kam00:263,,
 2000-0175,2000,Fase única,,23,2000-07-02,,Espérance Guider,Canon Yaoundé,1,0,,,,,,,RSSSF,rsssf:kam00:264,,
-2000-0176,2000,Fase única,,24,2000-07-08,,Canon Yaoundé,Tonnerre Yaoundé,1,1,,,,,,,RSSSF,rsssf:kam00:268,,
-2000-0177,2000,Fase única,,24,2000-07-08,,Coton Sport,Espérance Guider,3,0,,,,,,,RSSSF,rsssf:kam00:269,,
-2000-0178,2000,Fase única,,24,2000-07-08,,Caïman Douala,Girondins Ngaoundéré,3,2,,,,,,,RSSSF,rsssf:kam00:270,,
-2000-0179,2000,Fase única,,24,2000-07-08,,Panthère du Ndé,Racing Bafoussam,0,0,,,,,,,RSSSF,rsssf:kam00:271,,
-2000-0180,2000,Fase única,,24,2000-07-08,,Kumbo Strikers,Stade Bandjoun,1,2,,,,,,,RSSSF,rsssf:kam00:272,,
-2000-0181,2000,Fase única,,24,2000-07-08,,Sable Batié,Fovu Baham,0,2,,,,,,,RSSSF,rsssf:kam00:273,,
-2000-0182,2000,Fase única,,24,2000-07-08,,Port FC Douala,Union Douala,0,0,,,,,,,RSSSF,rsssf:kam00:274,,
-2000-0183,2000,Fase única,,24,2000-07-08,,Cintra Yaoundé,Olympic Mvolyé,0,3,,,,,,,RSSSF,rsssf:kam00:275,,
+2000-0176,2000,Fase única,,24,,,Canon Yaoundé,Tonnerre Yaoundé,1,1,,,,,,,RSSSF,rsssf:kam00:268,,data entre 08/07/2000 e 09/07/2000 (a página dá só o intervalo)
+2000-0177,2000,Fase única,,24,,,Coton Sport,Espérance Guider,3,0,,,,,,,RSSSF,rsssf:kam00:269,,data entre 08/07/2000 e 09/07/2000 (a página dá só o intervalo)
+2000-0178,2000,Fase única,,24,,,Caïman Douala,Girondins Ngaoundéré,3,2,,,,,,,RSSSF,rsssf:kam00:270,,data entre 08/07/2000 e 09/07/2000 (a página dá só o intervalo)
+2000-0179,2000,Fase única,,24,,,Panthère du Ndé,Racing Bafoussam,0,0,,,,,,,RSSSF,rsssf:kam00:271,,data entre 08/07/2000 e 09/07/2000 (a página dá só o intervalo)
+2000-0180,2000,Fase única,,24,,,Kumbo Strikers,Stade Bandjoun,1,2,,,,,,,RSSSF,rsssf:kam00:272,,data entre 08/07/2000 e 09/07/2000 (a página dá só o intervalo)
+2000-0181,2000,Fase única,,24,,,Sable Batié,Fovu Baham,0,2,,,,,,,RSSSF,rsssf:kam00:273,,data entre 08/07/2000 e 09/07/2000 (a página dá só o intervalo)
+2000-0182,2000,Fase única,,24,,,Port FC Douala,Union Douala,0,0,,,,,,,RSSSF,rsssf:kam00:274,,data entre 08/07/2000 e 09/07/2000 (a página dá só o intervalo)
+2000-0183,2000,Fase única,,24,,,Cintra Yaoundé,Olympic Mvolyé,0,3,,,,,,,RSSSF,rsssf:kam00:275,,data entre 08/07/2000 e 09/07/2000 (a página dá só o intervalo)
 2000-0184,2000,Fase única,,25,,,Canon Yaoundé,Caïman Douala,1,2,,,,,,,RSSSF,rsssf:kam00:278,,
 2000-0185,2000,Fase única,,25,,,Olympic Mvolyé,Coton Sport,1,0,,,,,,,RSSSF,rsssf:kam00:279,,
 2000-0186,2000,Fase única,,25,,,Racing Bafoussam,Sable Batié,1,1,,,,,,,RSSSF,rsssf:kam00:280,,
@@ -483,13 +483,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0015,2001,Fase única,,2,2001-02-12,,Union Douala,Girondins Ngaoundéré,0,0,,,,,,,RSSSF,rsssf:kam01:83,,
 2001-0016,2001,Fase única,,2,2001-02-12,,Kumbo Strikers,Cintra Yaoundé,0,1,,,,,,,RSSSF,rsssf:kam01:84,,
 2001-0017,2001,Fase única,,3,2001-02-14,,Racing Bafoussam,Girondins Ngaoundéré,2,0,,,,,,,RSSSF,rsssf:kam01:88,,
-2001-0018,2001,Fase única,,3,2001-02-17,,Cintra Yaoundé,Stade Bandjoun,6,1,,,,,,,RSSSF,rsssf:kam01:90,,
-2001-0019,2001,Fase única,,3,2001-02-17,,Olympic Mvolyé,Union Douala,2,2,,,,,,,RSSSF,rsssf:kam01:91,,
-2001-0020,2001,Fase única,,3,2001-02-17,,Coton Sport,Fovu Baham,3,2,,,,,,,RSSSF,rsssf:kam01:92,,
-2001-0021,2001,Fase única,,3,2001-02-17,,Sable Batié,Unisport du Haut-Nkam,0,0,,,,,,,RSSSF,rsssf:kam01:93,,
-2001-0022,2001,Fase única,,3,2001-02-17,,Dynamo Douala,Tonnerre Yaoundé,0,1,,,,,,,RSSSF,rsssf:kam01:94,,
-2001-0023,2001,Fase única,,3,2001-02-17,,Mount Cameroon,Kumbo Strikers,1,0,,,,,,,RSSSF,rsssf:kam01:95,,
-2001-0024,2001,Fase única,,3,2001-02-17,,Espérance Guider,Canon Yaoundé,1,1,,,,,,,RSSSF,rsssf:kam01:96,,
+2001-0018,2001,Fase única,,3,,,Cintra Yaoundé,Stade Bandjoun,6,1,,,,,,,RSSSF,rsssf:kam01:90,,data entre 17/02/2001 e 18/02/2001 (a página dá só o intervalo)
+2001-0019,2001,Fase única,,3,,,Olympic Mvolyé,Union Douala,2,2,,,,,,,RSSSF,rsssf:kam01:91,,data entre 17/02/2001 e 18/02/2001 (a página dá só o intervalo)
+2001-0020,2001,Fase única,,3,,,Coton Sport,Fovu Baham,3,2,,,,,,,RSSSF,rsssf:kam01:92,,data entre 17/02/2001 e 18/02/2001 (a página dá só o intervalo)
+2001-0021,2001,Fase única,,3,,,Sable Batié,Unisport du Haut-Nkam,0,0,,,,,,,RSSSF,rsssf:kam01:93,,data entre 17/02/2001 e 18/02/2001 (a página dá só o intervalo)
+2001-0022,2001,Fase única,,3,,,Dynamo Douala,Tonnerre Yaoundé,0,1,,,,,,,RSSSF,rsssf:kam01:94,,data entre 17/02/2001 e 18/02/2001 (a página dá só o intervalo)
+2001-0023,2001,Fase única,,3,,,Mount Cameroon,Kumbo Strikers,1,0,,,,,,,RSSSF,rsssf:kam01:95,,data entre 17/02/2001 e 18/02/2001 (a página dá só o intervalo)
+2001-0024,2001,Fase única,,3,,,Espérance Guider,Canon Yaoundé,1,1,,,,,,,RSSSF,rsssf:kam01:96,,data entre 17/02/2001 e 18/02/2001 (a página dá só o intervalo)
 2001-0025,2001,Fase única,,4,2001-02-28,,Olympic Mvolyé,Canon Yaoundé,2,3,,,,,,,RSSSF,rsssf:kam01:99,,
 2001-0026,2001,Fase única,,4,2001-02-28,,Cintra Yaoundé,Tonnerre Yaoundé,0,0,,,,,,,RSSSF,rsssf:kam01:100,,
 2001-0027,2001,Fase única,,4,2001-02-28,,Unisport du Haut-Nkam,Union Douala,,,,,abd,,,,RSSSF,rsssf:kam01:101,,abandonado ou suspenso; não vale na tabela; both teams 1 point deducted for the abandonment

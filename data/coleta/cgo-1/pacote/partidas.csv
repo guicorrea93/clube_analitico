@@ -80,10 +80,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0004,2003,Primeira fase,B,1,2003-09-18,,Pigeon Vert,Olympic de Nkayi,2,1,,,,,,,RSSSF,rsssf:kong03:20,,
 2003-0005,2003,Primeira fase,B,1,2003-09-18,,Etoile du Congo de Brazzaville,Union Sport Mbingui,1,1,,,,,,,RSSSF,rsssf:kong03:21,,
 2003-0006,2003,Primeira fase,C,1,2003-09-18,,Saint Michel de Ouenzé,Socobois,7,1,,,,,,,RSSSF,rsssf:kong03:22,,
-2003-0007,2003,Primeira fase,D,1,2003-09-21,,JS Bougainvillées,Abeilles de Lékana,8,2,,,,,,,RSSSF,rsssf:kong03:26,,
-2003-0008,2003,Primeira fase,D,1,2003-09-21,,Diables Noirs,V.Club Mokanda,1,0,,,,,,,RSSSF,rsssf:kong03:27,,
-2003-0009,2003,Primeira fase,C,,2003-09-21,,Saint Michel de Ouenzé,CS La Mancha,,,,,emp,,,,RSSSF,rsssf:kong03:28,,empate sem placar conhecido (a página diz só que foi empate)
-2003-0010,2003,Primeira fase,C,,2003-09-21,,CARA,Socobois,5,1,,,,,,,RSSSF,rsssf:kong03:29,,
+2003-0007,2003,Primeira fase,D,1,,,JS Bougainvillées,Abeilles de Lékana,8,2,,,,,,,RSSSF,rsssf:kong03:26,,data entre 21/09/2003 e 22/09/2003 (a página dá só o intervalo)
+2003-0008,2003,Primeira fase,D,1,,,Diables Noirs,V.Club Mokanda,1,0,,,,,,,RSSSF,rsssf:kong03:27,,data entre 21/09/2003 e 22/09/2003 (a página dá só o intervalo)
+2003-0009,2003,Primeira fase,C,,,,Saint Michel de Ouenzé,CS La Mancha,,,,,emp,,,,RSSSF,rsssf:kong03:28,,empate sem placar conhecido (a página diz só que foi empate); data entre 21/09/2003 e 22/09/2003 (a página dá só o intervalo)
+2003-0010,2003,Primeira fase,C,,,,CARA,Socobois,5,1,,,,,,,RSSSF,rsssf:kong03:29,,data entre 21/09/2003 e 22/09/2003 (a página dá só o intervalo)
 2003-0011,2003,Primeira fase,B,,,,Union Sport Mbingui,Olympic de Nkayi,14,0,,,,,,,RSSSF,rsssf:kong03:31,,
 2003-0012,2003,Primeira fase,D,,,,JS Bougainvillées,V.Club Mokanda,2,1,,,,,,,RSSSF,rsssf:kong03:32,,
 2003-0013,2003,Primeira fase,D,,,,Diables Noirs,Abeilles de Lékana,,,,,vit_m,,,,RSSSF,rsssf:kong03:33,,vitória do Diables Noirs sem placar conhecido (a página diz só quem venceu)
@@ -118,10 +118,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0015,2005,Primeira fase,D,,,,CS La Mancha,Ismaël de Nkayi,5,0,,,,,,,RSSSF,rsssf:kong05:69,,
 2005-0016,2005,Primeira fase,B,,2005-09-20,,Carpillon de Sibiti,Diables Noirs,1,0,,,,,,,RSSSF,rsssf:kong05:71,,
 2005-0017,2005,Jogos de classificação,,,2005-10-01,,AS Police de Brazzaville,Club 57,0,0,4,3,,,,,RSSSF,rsssf:kong05:87,,4-3 pen
-2005-0018,2005,Quartas de final,,,2005-09-24,,Saint Michel de Ouenzé,CS La Mancha,4,1,,,,,,,RSSSF,rsssf:kong05:76,,
-2005-0019,2005,Quartas de final,,,2005-09-24,,AS Police de Brazzaville,V.Club Mokanda,2,0,,,,,,,RSSSF,rsssf:kong05:77,,
-2005-0020,2005,Quartas de final,,,2005-09-24,,Club 57,JS Bougainvillées,1,0,,,,,,,RSSSF,rsssf:kong05:79,,no complexe sportif Alphonse Massamba-Débat
-2005-0021,2005,Quartas de final,,,2005-09-24,,Diables Noirs,Patronage Sainte-Anne,0,0,4,3,,,,,RSSSF,rsssf:kong05:80,,"aet, 4-3 pen; no complexe sportif Alphonse Massamba-Débat"
+2005-0018,2005,Quartas de final,,,,,Saint Michel de Ouenzé,CS La Mancha,4,1,,,,,,,RSSSF,rsssf:kong05:76,,data entre 24/09/2005 e 25/09/2005 (a página dá só o intervalo)
+2005-0019,2005,Quartas de final,,,,,AS Police de Brazzaville,V.Club Mokanda,2,0,,,,,,,RSSSF,rsssf:kong05:77,,data entre 24/09/2005 e 25/09/2005 (a página dá só o intervalo)
+2005-0020,2005,Quartas de final,,,,,Club 57,JS Bougainvillées,1,0,,,,,,,RSSSF,rsssf:kong05:79,,data entre 24/09/2005 e 25/09/2005 (a página dá só o intervalo); no complexe sportif Alphonse Massamba-Débat
+2005-0021,2005,Quartas de final,,,,,Diables Noirs,Patronage Sainte-Anne,0,0,4,3,,,,,RSSSF,rsssf:kong05:80,,"aet, 4-3 pen; data entre 24/09/2005 e 25/09/2005 (a página dá só o intervalo); no complexe sportif Alphonse Massamba-Débat"
 2005-0022,2005,Semifinal,,,2005-09-28,,Club 57,Saint Michel de Ouenzé,2,3,,,,,,,RSSSF,rsssf:kong05:83,,
 2005-0023,2005,Semifinal,,,2005-09-28,,Diables Noirs,AS Police de Brazzaville,1,1,5,3,,,,,RSSSF,rsssf:kong05:84,,"aet, 5-3 pen"
 2005-0024,2005,Final,,,2005-10-02,,Saint Michel de Ouenzé,Diables Noirs,,,,,abd,,,,RSSSF,rsssf:kong05:90,"Litsingui (2); Mvoula, Bamba-Kalifa",abandonado ou suspenso; não vale na tabela; abandoned at 2-2 in 87' after riots
@@ -141,10 +141,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-0006,2007,Primeira fase,1,2,2007-10-28,,V.Club Mokanda,Inter Club de Dolisie,1,0,,,,,,,RSSSF,rsssf:kong07:37,,
 2007-0007,2007,Primeira fase,1,2,2007-10-29,,AS Police de Brazzaville,Club 57,0,0,,,,,,,RSSSF,rsssf:kong07:39,,
 2007-0008,2007,Primeira fase,1,2,2007-10-29,,Pigeon Vert,Inter Club de Nkayi,,,,,n/p,,,,RSSSF,rsssf:kong07:40,,jogo anulado (3-1); annulled
-2007-0009,2007,Primeira fase,1,3,2007-10-31,,V.Club Mokanda,AS Ponténégrine,1,1,,,,,,,RSSSF,rsssf:kong07:43,,
-2007-0010,2007,Primeira fase,1,3,2007-10-31,,Inter Club de Dolisie,Patronage Sainte-Anne,0,3,,,,,,,RSSSF,rsssf:kong07:44,,
-2007-0011,2007,Primeira fase,1,3,2007-10-31,,AS Police de Brazzaville,Inter Club de Nkayi,,,,,n/p,,,,RSSSF,rsssf:kong07:45,,jogo anulado (3-0); annulled
-2007-0012,2007,Primeira fase,1,3,2007-10-31,,Club 57,Pigeon Vert,2,2,,,,,,,RSSSF,rsssf:kong07:46,,
+2007-0009,2007,Primeira fase,1,3,,,V.Club Mokanda,AS Ponténégrine,1,1,,,,,,,RSSSF,rsssf:kong07:43,,data entre 31/10/2007 e 01/11/2007 (a página dá só o intervalo)
+2007-0010,2007,Primeira fase,1,3,,,Inter Club de Dolisie,Patronage Sainte-Anne,0,3,,,,,,,RSSSF,rsssf:kong07:44,,data entre 31/10/2007 e 01/11/2007 (a página dá só o intervalo)
+2007-0011,2007,Primeira fase,1,3,,,AS Police de Brazzaville,Inter Club de Nkayi,,,,,n/p,,,,RSSSF,rsssf:kong07:45,,jogo anulado (3-0); annulled; data entre 31/10/2007 e 01/11/2007 (a página dá só o intervalo)
+2007-0012,2007,Primeira fase,1,3,,,Club 57,Pigeon Vert,2,2,,,,,,,RSSSF,rsssf:kong07:46,,data entre 31/10/2007 e 01/11/2007 (a página dá só o intervalo)
 2007-0013,2007,Primeira fase,1,4,2007-11-04,,Pigeon Vert,Inter Club de Dolisie,6,0,,,,,,,RSSSF,rsssf:kong07:50,,
 2007-0014,2007,Primeira fase,1,4,2007-11-04,,V.Club Mokanda,Inter Club de Nkayi,,,,,n/p,,,,RSSSF,rsssf:kong07:51,,jogo anulado (2-2); annulled
 2007-0015,2007,Primeira fase,1,4,2007-11-05,,Patronage Sainte-Anne,Club 57,0,0,,,,,,,RSSSF,rsssf:kong07:53,,
@@ -170,8 +170,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-0035,2007,Primeira fase,2,2,2007-10-29,,Diables Noirs,ASDP d'Oyo,4,0,,,,,,,RSSSF,rsssf:kong07:114,,
 2007-0036,2007,Primeira fase,2,2,2007-10-29,,CS La Mancha,AS Cheminots de Pointe-Noire,,,,,n/p,,,,RSSSF,rsssf:kong07:115,,jogo anulado (2-0); annulled
 2007-0037,2007,Primeira fase,2,3,2007-10-31,,Saint Michel de Ouenzé,Etoile du Congo de Brazzaville,0,0,,,,,,,RSSSF,rsssf:kong07:119,,
-2007-0038,2007,Primeira fase,2,3,2007-10-31,,Ajax de Ouenzé,JS Bougainvillées,1,0,,,,,,,RSSSF,rsssf:kong07:121,,
-2007-0039,2007,Primeira fase,2,3,2007-10-31,,AS Cheminots de Pointe-Noire,ASDP d'Oyo,9,0,,,,,,,RSSSF,rsssf:kong07:122,,
+2007-0038,2007,Primeira fase,2,3,,,Ajax de Ouenzé,JS Bougainvillées,1,0,,,,,,,RSSSF,rsssf:kong07:121,,data entre 31/10/2007 e 01/11/2007 (a página dá só o intervalo)
+2007-0039,2007,Primeira fase,2,3,,,AS Cheminots de Pointe-Noire,ASDP d'Oyo,9,0,,,,,,,RSSSF,rsssf:kong07:122,,data entre 31/10/2007 e 01/11/2007 (a página dá só o intervalo)
 2007-0040,2007,Primeira fase,2,3,2007-11-01,,Diables Noirs,CS La Mancha,,,,,n/p,,,,RSSSF,rsssf:kong07:124,,jogo anulado (3-0); annulled
 2007-0041,2007,Primeira fase,2,4,2007-11-04,,Etoile du Congo de Brazzaville,ASDP d'Oyo,4,2,,,,,,,RSSSF,rsssf:kong07:132,,
 2007-0042,2007,Primeira fase,2,4,2007-11-04,,Diables Noirs,Ajax de Ouenzé,1,1,,,,,,,RSSSF,rsssf:kong07:133,,
@@ -311,7 +311,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-0083,2009,Fase única,,10,2009-03-11,,Saint Michel de Ouenzé,US Saint-Pierre,4,0,,,,,,,RSSSF,rsssf:kong09:273,,
 2009-0084,2009,Fase única,,10,2009-03-11,,Patronage Sainte-Anne,JS Bougainvillées,0,0,,,,,,,RSSSF,rsssf:kong09:275,,
 2009-0085,2009,Fase única,,10,2009-03-11,,FC Bilombé,CARA,2,0,,,,,,,RSSSF,rsssf:kong09:276,,
-2009-0086,2009,Fase única,,10,2009-03-11,,Inter Club de Dolisie,AS Police de Brazzaville,3,3,,,,,,,RSSSF,rsssf:kong09:278,,
+2009-0086,2009,Fase única,,10,,,Inter Club de Dolisie,AS Police de Brazzaville,3,3,,,,,,,RSSSF,rsssf:kong09:278,,data entre 11/03/2009 e 12/03/2009 (a página dá só o intervalo)
 2009-0087,2009,Fase única,,10,2009-03-12,,AS Cheminots de Pointe-Noire,Diables Noirs,1,2,,,,,,,RSSSF,rsssf:kong09:280,,
 2009-0088,2009,Fase única,,10,2009-03-12,,AC Léopards de Dolisie,Pigeon Vert,5,0,,,,,,,RSSSF,rsssf:kong09:281,,
 2009-0089,2009,Fase única,,10,2009-03-12,,Arc-en-Ciel Morandzambé,AS Ponténégrine,0,2,,,,,,,RSSSF,rsssf:kong09:282,,
@@ -320,9 +320,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-0092,2009,Fase única,,11,2009-03-21,,AS Ponténégrine,AC Léopards de Dolisie,1,3,,,,,,,RSSSF,rsssf:kong09:290,,
 2009-0093,2009,Fase única,,11,2009-03-21,,Pigeon Vert,Patronage Sainte-Anne,0,5,,,,,,,RSSSF,rsssf:kong09:291,,
 2009-0094,2009,Fase única,,11,2009-03-21,,AS Police de Brazzaville,Diables Noirs,0,4,,,,,,,RSSSF,rsssf:kong09:292,,
-2009-0095,2009,Fase única,,11,2009-03-21,,JS Bougainvillées,Etoile du Congo de Brazzaville,1,2,,,,,,,RSSSF,rsssf:kong09:295,,
-2009-0096,2009,Fase única,,11,2009-03-21,,AS Cheminots de Pointe-Noire,Arc-en-Ciel Morandzambé,0,1,,,,,,,RSSSF,rsssf:kong09:296,,
-2009-0097,2009,Fase única,,11,2009-03-21,,Inter Club de Dolisie,US Saint-Pierre,0,0,,,,,,,RSSSF,rsssf:kong09:297,,
+2009-0095,2009,Fase única,,11,,,JS Bougainvillées,Etoile du Congo de Brazzaville,1,2,,,,,,,RSSSF,rsssf:kong09:295,,data entre 21/03/2009 e 22/03/2009 (a página dá só o intervalo)
+2009-0096,2009,Fase única,,11,,,AS Cheminots de Pointe-Noire,Arc-en-Ciel Morandzambé,0,1,,,,,,,RSSSF,rsssf:kong09:296,,data entre 21/03/2009 e 22/03/2009 (a página dá só o intervalo)
+2009-0097,2009,Fase única,,11,,,Inter Club de Dolisie,US Saint-Pierre,0,0,,,,,,,RSSSF,rsssf:kong09:297,,data entre 21/03/2009 e 22/03/2009 (a página dá só o intervalo)
 2009-0098,2009,Fase única,,11,2009-03-22,,Saint Michel de Ouenzé,V.Club Mokanda,1,0,,,,,,,RSSSF,rsssf:kong09:299,,
 2009-0099,2009,Fase única,,11,2009-03-22,,Inter Club de Nkayi,FC Bilombé,0,1,,,,,,,RSSSF,rsssf:kong09:301,,
 2009-0100,2009,Fase única,,11,2009-03-22,,Inter Club de Brazzaville,CARA,3,5,,,,,,,RSSSF,rsssf:kong09:302,,
@@ -447,8 +447,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-0219,2009,Fase única,,25,2009-09-05,,Etoile du Congo de Brazzaville,V.Club Mokanda,3,1,,,,,,,RSSSF,rsssf:kong09:541,,
 2009-0220,2009,Fase única,,25,2009-09-05,,FC Bilombé,Diables Noirs,0,1,,,,,,,RSSSF,rsssf:kong09:543,,
 2009-0221,2009,Fase única,,25,2009-09-05,,Pigeon Vert,Inter Club de Brazzaville,2,2,,,,,,,RSSSF,rsssf:kong09:544,,
-2009-0222,2009,Fase única,,25,2009-09-05,,Patronage Sainte-Anne,US Saint-Pierre,0,0,,,,,,,RSSSF,rsssf:kong09:546,,
-2009-0223,2009,Fase única,,25,2009-09-05,,Arc-en-Ciel Morandzambé,AS Cheminots de Pointe-Noire,2,2,,,,,,,RSSSF,rsssf:kong09:547,,
+2009-0222,2009,Fase única,,25,,,Patronage Sainte-Anne,US Saint-Pierre,0,0,,,,,,,RSSSF,rsssf:kong09:546,,data entre 05/09/2009 e 06/09/2009 (a página dá só o intervalo)
+2009-0223,2009,Fase única,,25,,,Arc-en-Ciel Morandzambé,AS Cheminots de Pointe-Noire,2,2,,,,,,,RSSSF,rsssf:kong09:547,,data entre 05/09/2009 e 06/09/2009 (a página dá só o intervalo)
 2009-0224,2009,Fase única,,25,2009-09-06,,AS Ponténégrine,CARA,0,1,,,,,,,RSSSF,rsssf:kong09:549,,
 2009-0225,2009,Fase única,,25,2009-09-06,,JS Bougainvillées,AC Léopards de Dolisie,0,3,,,,,,,RSSSF,rsssf:kong09:550,,
 2009-0226,2009,Fase única,,26,2009-09-08,,Inter Club de Brazzaville,V.Club Mokanda,2,0,,,,,,,RSSSF,rsssf:kong09:554,,
@@ -480,22 +480,22 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-0252,2009,Fase única,,28,2009-09-20,,Inter Club de Nkayi,AS Ponténégrine,1,1,,,,,,,RSSSF,rsssf:kong09:604,,
 2009-0253,2009,Fase única,,29,2009-09-25,,US Saint-Pierre,Saint Michel de Ouenzé,0,0,,,,,,,RSSSF,rsssf:kong09:608,,
 2009-0254,2009,Fase única,,29,2009-09-26,,JS Bougainvillées,AS Police de Brazzaville,0,1,,,,,,,RSSSF,rsssf:kong09:610,,
-2009-0255,2009,Fase única,,29,2009-09-26,,AC Léopards de Dolisie,V.Club Mokanda,2,0,,,,,,,RSSSF,rsssf:kong09:612,,
-2009-0256,2009,Fase única,,29,2009-09-26,,AS Ponténégrine,Etoile du Congo de Brazzaville,0,2,,,,,,,RSSSF,rsssf:kong09:613,,
-2009-0257,2009,Fase única,,29,2009-09-26,,AS Cheminots de Pointe-Noire,Inter Club de Brazzaville,0,1,,,,,,,RSSSF,rsssf:kong09:614,,
+2009-0255,2009,Fase única,,29,,,AC Léopards de Dolisie,V.Club Mokanda,2,0,,,,,,,RSSSF,rsssf:kong09:612,,data entre 26/09/2009 e 27/09/2009 (a página dá só o intervalo)
+2009-0256,2009,Fase única,,29,,,AS Ponténégrine,Etoile du Congo de Brazzaville,0,2,,,,,,,RSSSF,rsssf:kong09:613,,data entre 26/09/2009 e 27/09/2009 (a página dá só o intervalo)
+2009-0257,2009,Fase única,,29,,,AS Cheminots de Pointe-Noire,Inter Club de Brazzaville,0,1,,,,,,,RSSSF,rsssf:kong09:614,,data entre 26/09/2009 e 27/09/2009 (a página dá só o intervalo)
 2009-0258,2009,Fase única,,29,2009-09-27,,Arc-en-Ciel Morandzambé,Pigeon Vert,0,2,,,,,,,RSSSF,rsssf:kong09:616,,
 2009-0259,2009,Fase única,,29,2009-09-27,,CARA,Diables Noirs,2,2,,,,,,,RSSSF,rsssf:kong09:618,,
 2009-0260,2009,Fase única,,29,2009-09-27,,Inter Club de Dolisie,Patronage Sainte-Anne,0,5,,,,,,,RSSSF,rsssf:kong09:621,,
 2009-0261,2009,Fase única,,29,2009-10-25,,FC Bilombé,Inter Club de Nkayi,1,2,,,,,,,RSSSF,rsssf:kong09:623,,
-2009-0262,2009,Fase única,,30,2009-09-30,,AS Cheminots de Pointe-Noire,AS Police de Brazzaville,2,0,,,,,,,RSSSF,rsssf:kong09:626,,
-2009-0263,2009,Fase única,,30,2009-09-30,,Arc-en-Ciel Morandzambé,V.Club Mokanda,1,1,,,,,,,RSSSF,rsssf:kong09:627,,
-2009-0264,2009,Fase única,,30,2009-09-30,,Diables Noirs,Pigeon Vert,3,1,,,,,,,RSSSF,rsssf:kong09:628,,
-2009-0265,2009,Fase única,,30,2009-09-30,,FC Bilombé,Saint Michel de Ouenzé,0,2,,,,,,,RSSSF,rsssf:kong09:629,,
-2009-0266,2009,Fase única,,30,2009-09-30,,Etoile du Congo de Brazzaville,Inter Club de Dolisie,6,2,,,,,,,RSSSF,rsssf:kong09:630,,
-2009-0267,2009,Fase única,,30,2009-09-30,,CARA,US Saint-Pierre,3,0,,,,,,,RSSSF,rsssf:kong09:631,,also reported 2-0
-2009-0268,2009,Fase única,,30,2009-09-30,,AC Léopards de Dolisie,Inter Club de Brazzaville,2,0,,,,,,,RSSSF,rsssf:kong09:632,,
-2009-0269,2009,Fase única,,30,2009-09-30,,Inter Club de Nkayi,Patronage Sainte-Anne,1,1,,,,,,,RSSSF,rsssf:kong09:633,,
-2009-0270,2009,Fase única,,30,2009-09-30,,AS Ponténégrine,JS Bougainvillées,0,1,,,,,,,RSSSF,rsssf:kong09:634,,
+2009-0262,2009,Fase única,,30,,,AS Cheminots de Pointe-Noire,AS Police de Brazzaville,2,0,,,,,,,RSSSF,rsssf:kong09:626,,data entre 30/09/2009 e 01/10/2009 (a página dá só o intervalo)
+2009-0263,2009,Fase única,,30,,,Arc-en-Ciel Morandzambé,V.Club Mokanda,1,1,,,,,,,RSSSF,rsssf:kong09:627,,data entre 30/09/2009 e 01/10/2009 (a página dá só o intervalo)
+2009-0264,2009,Fase única,,30,,,Diables Noirs,Pigeon Vert,3,1,,,,,,,RSSSF,rsssf:kong09:628,,data entre 30/09/2009 e 01/10/2009 (a página dá só o intervalo)
+2009-0265,2009,Fase única,,30,,,FC Bilombé,Saint Michel de Ouenzé,0,2,,,,,,,RSSSF,rsssf:kong09:629,,data entre 30/09/2009 e 01/10/2009 (a página dá só o intervalo)
+2009-0266,2009,Fase única,,30,,,Etoile du Congo de Brazzaville,Inter Club de Dolisie,6,2,,,,,,,RSSSF,rsssf:kong09:630,,data entre 30/09/2009 e 01/10/2009 (a página dá só o intervalo)
+2009-0267,2009,Fase única,,30,,,CARA,US Saint-Pierre,3,0,,,,,,,RSSSF,rsssf:kong09:631,,also reported 2-0; data entre 30/09/2009 e 01/10/2009 (a página dá só o intervalo)
+2009-0268,2009,Fase única,,30,,,AC Léopards de Dolisie,Inter Club de Brazzaville,2,0,,,,,,,RSSSF,rsssf:kong09:632,,data entre 30/09/2009 e 01/10/2009 (a página dá só o intervalo)
+2009-0269,2009,Fase única,,30,,,Inter Club de Nkayi,Patronage Sainte-Anne,1,1,,,,,,,RSSSF,rsssf:kong09:633,,data entre 30/09/2009 e 01/10/2009 (a página dá só o intervalo)
+2009-0270,2009,Fase única,,30,,,AS Ponténégrine,JS Bougainvillées,0,1,,,,,,,RSSSF,rsssf:kong09:634,,data entre 30/09/2009 e 01/10/2009 (a página dá só o intervalo)
 2009-0271,2009,Fase única,,31,2009-10-04,,Etoile du Congo de Brazzaville,Arc-en-Ciel Morandzambé,2,1,,,,,,,RSSSF,rsssf:kong09:638,,
 2009-0272,2009,Fase única,,31,2009-10-06,,AS Police de Brazzaville,US Saint-Pierre,0,1,,,,,,,RSSSF,rsssf:kong09:640,,
 2009-0273,2009,Fase única,,31,2009-10-06,,CARA,V.Club Mokanda,2,1,,,,,,,RSSSF,rsssf:kong09:641,,
@@ -1047,21 +1047,21 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-0289,2013,Fase única,,33,2013-11-06,,US Saint-Pierre,AC Léopards de Dolisie,0,5,,,,,,,RSSSF,rsssf:kong2013:535,,also reported 1-5
 2013-0290,2013,Fase única,,33,2013-11-07,,CARA,FC Cuvette,2,0,,,,,,,RSSSF,rsssf:kong2013:537,,
 2013-0291,2013,Fase única,,33,2013-11-09,,FC Kondzo,Saint Michel de Ouenzé,2,2,,,,,,,RSSSF,rsssf:kong2013:539,,
-2013-0292,2013,Fase única,,33,2013-11-08,,CS La Mancha,AS Cheminots de Pointe-Noire,2,2,,,,,,,RSSSF,rsssf:kong2013:541 soccerway:U71NJzwh,,Nov 7-10; data do Soccerway (a RSSSF não dá)
-2013-0293,2013,Fase única,,33,2013-11-08,,Nico-Nicoyé,Munisport,4,0,,,,,,,RSSSF,rsssf:kong2013:542 soccerway:219ydXpo,,Nov 7-10; data do Soccerway (a RSSSF não dá)
-2013-0294,2013,Fase única,,33,2013-11-09,,Etoile du Congo de Brazzaville,JS Talangaï,0,0,,,,,,,RSSSF,rsssf:kong2013:543 soccerway:M5zQlGwI,,Nov 7-10; data do Soccerway (a RSSSF não dá)
-2013-0295,2013,Fase única,,33,2013-11-09,,AS Ponténégrine,FC Bilombé,1,1,,,,,,,RSSSF,rsssf:kong2013:544 soccerway:h8Hk5yOb,,Nov 7-10; data do Soccerway (a RSSSF não dá)
-2013-0296,2013,Fase única,,33,2013-11-10,,Patronage Sainte-Anne,Inter Club de Brazzaville,1,1,,,,,,,RSSSF,rsssf:kong2013:545 soccerway:b5Kc3FhB,,Nov 7-10; data do Soccerway (a RSSSF não dá)
-2013-0297,2013,Fase única,,33,2013-11-10,,Tongo FC,Diables Noirs,2,1,,,,,,,RSSSF,rsssf:kong2013:546 soccerway:WII51gNN,,Nov 7-10; data do Soccerway (a RSSSF não dá)
+2013-0292,2013,Fase única,,33,2013-11-08,,CS La Mancha,AS Cheminots de Pointe-Noire,2,2,,,,,,,RSSSF,rsssf:kong2013:541 soccerway:U71NJzwh,,data entre 07/11/2013 e 10/11/2013 (a página dá só o intervalo); data do Soccerway (a RSSSF não dá)
+2013-0293,2013,Fase única,,33,2013-11-08,,Nico-Nicoyé,Munisport,4,0,,,,,,,RSSSF,rsssf:kong2013:542 soccerway:219ydXpo,,data entre 07/11/2013 e 10/11/2013 (a página dá só o intervalo); data do Soccerway (a RSSSF não dá)
+2013-0294,2013,Fase única,,33,2013-11-09,,Etoile du Congo de Brazzaville,JS Talangaï,0,0,,,,,,,RSSSF,rsssf:kong2013:543 soccerway:M5zQlGwI,,data entre 07/11/2013 e 10/11/2013 (a página dá só o intervalo); data do Soccerway (a RSSSF não dá)
+2013-0295,2013,Fase única,,33,2013-11-09,,AS Ponténégrine,FC Bilombé,1,1,,,,,,,RSSSF,rsssf:kong2013:544 soccerway:h8Hk5yOb,,data entre 07/11/2013 e 10/11/2013 (a página dá só o intervalo); data do Soccerway (a RSSSF não dá)
+2013-0296,2013,Fase única,,33,2013-11-10,,Patronage Sainte-Anne,Inter Club de Brazzaville,1,1,,,,,,,RSSSF,rsssf:kong2013:545 soccerway:b5Kc3FhB,,data entre 07/11/2013 e 10/11/2013 (a página dá só o intervalo); data do Soccerway (a RSSSF não dá)
+2013-0297,2013,Fase única,,33,2013-11-10,,Tongo FC,Diables Noirs,2,1,,,,,,,RSSSF,rsssf:kong2013:546 soccerway:WII51gNN,,data entre 07/11/2013 e 10/11/2013 (a página dá só o intervalo); data do Soccerway (a RSSSF não dá)
 2013-0298,2013,Fase única,,34,2013-11-10,,Nico-Nicoyé,AS Cheminots de Pointe-Noire,1,1,,,,,,,RSSSF,rsssf:kong2013:550,,
 2013-0299,2013,Fase única,,34,2013-11-10,,JS Talangaï,CARA,0,1,,,,,,,RSSSF,rsssf:kong2013:551,,
 2013-0300,2013,Fase única,,34,2013-11-10,,CS La Mancha,Munisport,3,1,,,,,,,RSSSF,rsssf:kong2013:552,,
-2013-0301,2013,Fase única,,34,2013-11-10,,Saint Michel de Ouenzé,FC Cuvette,1,1,,,,,,,RSSSF,rsssf:kong2013:554,,
+2013-0301,2013,Fase única,,34,,,Saint Michel de Ouenzé,FC Cuvette,1,1,,,,,,,RSSSF,rsssf:kong2013:554 soccerway:2LaVHE74,,data entre 10/11/2013 e 11/11/2013 (a página dá só o intervalo)
 2013-0302,2013,Fase única,,34,2013-11-11,,FC Bilombé,AC Léopards de Dolisie,1,2,,,,,,,RSSSF,rsssf:kong2013:556,,
 2013-0303,2013,Fase única,,34,2013-11-11,,US Saint-Pierre,AS Ponténégrine,1,5,,,,,,,RSSSF,rsssf:kong2013:557,,
 2013-0304,2013,Fase única,,34,2013-11-12,,FC Kondzo,Etoile du Congo de Brazzaville,1,0,,,,,,,RSSSF,rsssf:kong2013:559,,
-2013-0305,2013,Fase única,,34,2013-11-12,,Tongo FC,Patronage Sainte-Anne,1,2,,,,,,,RSSSF,rsssf:kong2013:561,,
-2013-0306,2013,Fase única,,34,2013-11-12,,Inter Club de Brazzaville,Diables Noirs,0,1,,,,,,,RSSSF,rsssf:kong2013:562,,
+2013-0305,2013,Fase única,,34,2013-11-13,,Tongo FC,Patronage Sainte-Anne,1,2,,,,,,,RSSSF,rsssf:kong2013:561 soccerway:d21oEW6T,,data entre 12/11/2013 e 13/11/2013 (a página dá só o intervalo); data do Soccerway (a RSSSF não dá)
+2013-0306,2013,Fase única,,34,,,Inter Club de Brazzaville,Diables Noirs,0,1,,,,,,,RSSSF,rsssf:kong2013:562 soccerway:CncAUiiA,,data entre 12/11/2013 e 13/11/2013 (a página dá só o intervalo)
 2014-0001,2014,Fase única,,1,2014-02-15,,Inter Club de Brazzaville,Patronage Sainte-Anne,1,0,,,,,,,RSSSF,rsssf:kong2014:50,,
 2014-0002,2014,Fase única,,1,2014-02-15,,AS Cheminots de Pointe-Noire,AS Ponténégrine,1,1,,,,,,,RSSSF,rsssf:kong2014:51,,
 2014-0003,2014,Fase única,,1,2014-02-15,,Etoile du Congo de Brazzaville,JS Talangaï,1,1,,,,,,,RSSSF,rsssf:kong2014:52,,
@@ -1646,9 +1646,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-0259,2016,Fase única,,26,2016-08-24,,Tongo FC,AS Kimbonguéla de Kinkala,0,2,,,,,,,RSSSF,rsssf:kong2016:489,,
 2016-0260,2016,Fase única,,26,2016-09-14,,Diables Noirs,Pigeon Vert,1,0,,,,,,,RSSSF,rsssf:kong2016:491,,
 2016-0261,2016,Fase única,,26,2016-09-28,,JS Talangaï,Inter Club de Brazzaville,1,2,,,,,,,RSSSF,rsssf:kong2016:493,,
-2016-0262,2016,Fase única,,27,,,Nico-Nicoyé,Tongo FC,2,1,,,,,,,RSSSF,rsssf:kong2016:497,,Jul 27-31
-2016-0263,2016,Fase única,,27,,,Jeunes Fauves de Dolisie,FC Kondzo,1,1,,,,,,,RSSSF,rsssf:kong2016:498,,Jul 27-31
-2016-0264,2016,Fase única,,27,,,AS Ponténégrine,V.Club Mokanda,2,2,,,,,,,RSSSF,rsssf:kong2016:499,,Jul 27-31
+2016-0262,2016,Fase única,,27,,,Nico-Nicoyé,Tongo FC,2,1,,,,,,,RSSSF,rsssf:kong2016:497,,data entre 27/07/2016 e 31/07/2016 (a página dá só o intervalo)
+2016-0263,2016,Fase única,,27,,,Jeunes Fauves de Dolisie,FC Kondzo,1,1,,,,,,,RSSSF,rsssf:kong2016:498,,data entre 27/07/2016 e 31/07/2016 (a página dá só o intervalo)
+2016-0264,2016,Fase única,,27,,,AS Ponténégrine,V.Club Mokanda,2,2,,,,,,,RSSSF,rsssf:kong2016:499,,data entre 27/07/2016 e 31/07/2016 (a página dá só o intervalo)
 2016-0265,2016,Fase única,,27,2016-08-24,,Diables Noirs,CS La Mancha,1,0,,,,,,,RSSSF,rsssf:kong2016:501,,
 2016-0266,2016,Fase única,,27,2016-08-31,,JS Talangaï,Etoile du Congo de Brazzaville,1,0,,,,,,,RSSSF,rsssf:kong2016:503,,
 2016-0267,2016,Fase única,,27,2016-08-31,,CARA,AS Cheminots de Pointe-Noire,1,1,,,,,,,RSSSF,rsssf:kong2016:504,,
@@ -1667,7 +1667,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-0280,2016,Fase única,,28,2016-09-25,,AC Léopards de Dolisie,AS Ponténégrine,5,1,,,,,,,RSSSF,rsssf:kong2016:529,,
 2016-0281,2016,Fase única,,28,2016-10-06,,FC Kondzo,AS Kimbonguéla de Kinkala,0,0,,,,,,,RSSSF,rsssf:kong2016:531,,
 2016-0282,2016,Fase única,,29,2016-08-04,,Tongo FC,Munisport,5,0,,,,,,,RSSSF,rsssf:kong2016:535,,
-2016-0283,2016,Fase única,,29,,,CS La Mancha,FC Kondzo,0,0,,,,,,,RSSSF,rsssf:kong2016:537,,Aug 4 or 5
+2016-0283,2016,Fase única,,29,,,CS La Mancha,FC Kondzo,0,0,,,,,,,RSSSF,rsssf:kong2016:537,,data entre 04/08/2016 e 05/08/2016 (a página dá só o intervalo)
 2016-0284,2016,Fase única,,29,2016-08-05,,Inter Club de Brazzaville,Jeunes Fauves de Dolisie,4,0,,,,,,,RSSSF,rsssf:kong2016:539,,
 2016-0285,2016,Fase única,,29,2016-08-06,,AS Cheminots de Pointe-Noire,Etoile du Congo de Brazzaville,1,1,,,,,,,RSSSF,rsssf:kong2016:541,,
 2016-0286,2016,Fase única,,29,2016-08-08,,Patronage Sainte-Anne,Diables Noirs,1,5,,,,,,,RSSSF,rsssf:kong2016:543,,

@@ -292,8 +292,8 @@ Gerado por `python coleta/eqg-1/importar.py`. Pacote em `data/coleta/eqg-1/pacot
 - anulado — UD Santa María (Guiné Equatorial) 0-3 Atlético Semu (2022-01-15): annulled, to be replayed
 - decidido fora de campo — UD Santa María (Guiné Equatorial) Atlético Semu (s/d): awarded 0-3
 - decidido fora de campo — 15 de Agosto (Akonibe) Hacia Club Mbedumu (2022-02-06): awarded 3-0; originally 1-3, Hacia fielded ineligible player
-- decidido fora de campo — Inter Litoral (Guiné Equatorial) Deportivo Mongomo (2022-02-12): awarded 0-3; originally 3-1, Inter Litoral fielded ineligible player
-- decidido fora de campo — Cano Sport Academy Sony de Elá Nguema (2022-02-12): awarded 0-3; originally 4-1, Cano fielded ineligible player
+- decidido fora de campo — Inter Litoral (Guiné Equatorial) Deportivo Mongomo (2022-02-12): awarded 0-3; originally 3-1, Inter Litoral fielded ineligible player; data entre 12/02/2022 e 13/02/2022 (a página dá só o intervalo)
+- decidido fora de campo — Cano Sport Academy Sony de Elá Nguema (2022-02-12): awarded 0-3; originally 4-1, Cano fielded ineligible player; data entre 12/02/2022 e 13/02/2022 (a página dá só o intervalo)
 - decidido fora de campo — Deportivo Mongomo Hacia Club Mbedumu (2022-03-05): awarded 3-0; Hacia Club Mbedumu dns
 - decidido fora de campo — Hacia Club Mbedumu AD Mongomo (2022-03-20): awarded 0-3
 

@@ -248,7 +248,7 @@ Gerado por `python coleta/tog-1/importar.py`. Pacote em `data/coleta/tog-1/pacot
 ### 2003/04
 
 - decidido fora de campo — AC Barracuda AS OTR (2003-08-31): awarded 3-0; originally 0-2, Douanes fielded ineligible player
-- decidido fora de campo — ASKO Kara Dynamic Togolais (2003-09-06): awarded 0-3; abandoned at 1-1 in 88' following pitch invasion
+- decidido fora de campo — ASKO Kara Dynamic Togolais (2003-09-06): awarded 0-3; abandoned at 1-1 in 88' following pitch invasion; data entre 06/09/2003 e 07/09/2003 (a página dá só o intervalo)
 - decidido fora de campo — Maranatha Sara Sport (2003-10-26): awarded 3-0; abandoned at 1-0 in 67' due to incidents
 - decidido fora de campo — ASKO Kara Abou Ossé (2003-11-09): awarded 3-0; abandoned at 2-0 in 81' due to pitch invasion by Abou Ossé fans
 - decidido fora de campo — Maranatha Gomido (2004-01-18): awarded 3-0; abandoned at 2-0 in 35' due to incidents
@@ -313,9 +313,9 @@ Gerado por `python coleta/tog-1/importar.py`. Pacote em `data/coleta/tog-1/pacot
 - Depois da temporada o Maranatha perdeu cerca de 20 jogos por 0-3 (fraude na licença de um jogador) e foi rebaixado, mas ganhou no CAS em fevereiro de 2010 e ficou campeão (RSSSF; a Wikipédia en cita a RFI: "Maranatha sacré champion du Togo sur décision du TAS"). A página marca como dados só dois jogos (com o Gomido e com o Etoile Filante), com "awarded revoked by CAS in Feb 2010": valem os placares de campo, como na tabela final (ver CORRIGE).
 - corrigido — Maranatha x Gomido (2009-07-09): o resultado dado foi revogado pelo CAS em fevereiro de 2010 ("awarded revoked by CAS in Feb 2010"): vale o placar de campo, como na tabela final (o Maranatha campeão)
 - corrigido — Etoile Filante de Lomé x Maranatha (2009-07-11): o resultado dado foi revogado pelo CAS em fevereiro de 2010 ("awarded revoked by CAS in Feb 2010"): vale o placar de campo, como na tabela final (o Maranatha campeão)
-- decidido fora de campo — Abou Ossé Gomido (2009-05-09): awarded 0-3; abandoned at 1-1 in 88'
-- decidido fora de campo — Foadan US Masséda (2009-06-06): awarded 3-0, Masséda dns
-- decidido fora de campo — ASKO Kara AC Merlan (2009-08-15): awarded 3-0; forfait Merlan
+- decidido fora de campo — Abou Ossé Gomido (2009-05-09): awarded 0-3; abandoned at 1-1 in 88'; data entre 09/05/2009 e 10/05/2009 (a página dá só o intervalo)
+- decidido fora de campo — Foadan US Masséda (2009-06-06): awarded 3-0, Masséda dns; data entre 06/06/2009 e 07/06/2009 (a página dá só o intervalo)
+- decidido fora de campo — ASKO Kara AC Merlan (2009-08-15): awarded 3-0; forfait Merlan; data entre 15/08/2009 e 16/08/2009 (a página dá só o intervalo)
 
 ### 2011/12
 

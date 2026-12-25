@@ -177,8 +177,8 @@ Gerado por `python coleta/mwi-1/importar.py`. Pacote em `data/coleta/mwi-1/pacot
 - não jogado — MDC United MZADD Rangers (2004-05-15)
 - não jogado — Mighty Wanderers MZADD Rangers (2004-05-16)
 - decidido fora de campo — MAFCO MZADD Rangers (2004-07-10): MZADD dns
-- W.O./pontos para o visitante — MZADD Rangers Nyasa Big Bullets (2004-07-31): lt
-- decidido fora de campo — MAFCO Nyasa Big Bullets (2004-07-31): awarded 2-0, originally 1-2; Bullets fielded 4 players for which they have not paid transfer fees
+- W.O./pontos para o visitante — MZADD Rangers Nyasa Big Bullets (2004-07-31): lt; data entre 31/07/2004 e 01/08/2004 (a página dá só o intervalo)
+- decidido fora de campo — MAFCO Nyasa Big Bullets (2004-07-31): awarded 2-0, originally 1-2; Bullets fielded 4 players for which they have not paid transfer fees; data entre 31/07/2004 e 01/08/2004 (a página dá só o intervalo)
 
 ### 2005/06
 

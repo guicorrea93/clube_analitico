@@ -180,7 +180,7 @@ Gerado por `python coleta/bot-1/importar.py`. Pacote em `data/coleta/bot-1/pacot
 - corrigido — Mogoditshane Fighters x BDF XI (None): jogo de "Other Matches" (sem data) que repete o da rodada 9 (BDF XI 1-2 Fighters; a página diz só "Fighters bt BDF [?]"): fica o da rodada
 - corrigido — Jwaneng Comets x Township Rollers (None): jogo de "Other Matches" (sem data) que repete o da rodada 7 (Comets 0-0 Rollers): fica o da rodada
 - corrigido — Jwaneng Comets x Extension Gunners (None): jogo de "Other Matches" (sem data) que repete o da rodada 9 (Gunners 1-2 Comets [inferred]; o Comets manda o 2º jogo em 15/03): fica o da rodada
-- W.O./pontos para o visitante — Jwaneng Comets Police XI (1999-09-04): lt
+- W.O./pontos para o visitante — Jwaneng Comets Police XI (1999-09-04): lt; data entre 04/09/1999 e 05/09/1999 (a página dá só o intervalo)
 - W.O./pontos para o mandante — FC Satmos Police XI (s/d): bt
 
 ### 2000/01
@@ -197,7 +197,7 @@ Gerado por `python coleta/bot-1/importar.py`. Pacote em `data/coleta/bot-1/pacot
 - jogos incompletos (só os resultados que a página traz)
 - "Mini-League" em turno único, depois da briga entre as duas federações (BFA e BOSA), que adiou a 2002/03; o Police XI terminou na frente, mas com pontos ganhos num protesto, e o regulamento pedia 4 pontos de vantagem: houve um desempate, e o Mogoditshane Fighters ganhou (2-1)
 - linha lida como jogo e descartada (clube não reconhecido): bots03:51 «Tafic x lost»
-- não jogado — Jwaneng Comets BDF XI (2003-02-22): Comets dns
+- não jogado — Jwaneng Comets BDF XI (2003-02-22): Comets dns; data entre 22/02/2003 e 26/02/2003 (a página dá só o intervalo)
 - W.O./pontos para o mandante — FC Satmos Mochudi Centre Chiefs (2003-03-14): bt
 - W.O./pontos para o mandante — Mogoditshane Fighters TASC (s/d): bt
 - W.O./pontos para o mandante — Police XI FC Satmos (s/d): bt
@@ -207,7 +207,7 @@ Gerado por `python coleta/bot-1/importar.py`. Pacote em `data/coleta/bot-1/pacot
 
 - jogos incompletos (só os resultados que a página traz)
 - a página só traz uma tabela "reportada" (20 a 22 jogos por clube, com os resultados conhecidos desde 10 de maio), que não é a final: a classificação é incompleta (D-142): o campeão (BDF XI) e o vice (Police XI) que a página dá abaixo dela e, no fim, os dois últimos, que foram à repescagem com a 2ª divisão (fora do pacote): o Jwaneng Comets caiu e o Mochudi Centre Chiefs ficou; do 3º ao 10º a ordem final não é conhecida (a tabela reportada fica nas tabelas publicadas)
-- W.O./pontos para o visitante — Jwaneng Comets Police XI (2003-09-27): lt
+- W.O./pontos para o visitante — Jwaneng Comets Police XI (2003-09-27): lt; data entre 27/09/2003 e 28/09/2003 (a página dá só o intervalo)
 - não jogado — Gilport Lions Notwane FC (2003-11-15): no referees
 - não jogado — Prisons XI TASC (2003-11-15): no referees
 - W.O./pontos para o mandante — Police XI TAFIC (s/d): bt; inferred

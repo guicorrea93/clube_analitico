@@ -4943,38 +4943,38 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-98-0166,1997/98,Fase única,,21,1998-02-21,,Wydad Fès,JS Massira,1,1,,,,,,,RSSSF,rsssf:maro98:239,,
 1997-98-0167,1997/98,Fase única,,21,1998-02-21,,RS Settat,AS Salé,0,1,,,,,,,RSSSF,rsssf:maro98:240,,
 1997-98-0168,1997/98,Fase única,,21,1998-02-21,,Raja Casablanca,MAS Fès,1,1,,,,,,,RSSSF,rsssf:maro98:241,,
-1997-98-0169,1997/98,Fase única,,22,1998-03-06,,Chabab Mohammédia,Hassania Agadir,1,2,,,,,,,RSSSF,rsssf:maro98:244,,
-1997-98-0170,1997/98,Fase única,,22,1998-03-06,,FAR Rabat,RS Settat,2,2,,,,,,,RSSSF,rsssf:maro98:245,,
-1997-98-0171,1997/98,Fase única,,22,1998-03-06,,MAS Fès,IR Tanger,2,1,,,,,,,RSSSF,rsssf:maro98:246,,
-1997-98-0172,1997/98,Fase única,,22,1998-03-06,,OC Khouribga,MC Oujda,3,0,,,,,,,RSSSF,rsssf:maro98:247,,
-1997-98-0173,1997/98,Fase única,,22,1998-03-06,,Kawkab Marrakech,AS Salé,2,1,,,,,,,RSSSF,rsssf:maro98:248,,
-1997-98-0174,1997/98,Fase única,,22,1998-03-06,,CODM Meknès,Raja Casablanca,0,1,,,,,,,RSSSF,rsssf:maro98:249,,
-1997-98-0175,1997/98,Fase única,,22,1998-03-06,,JS Massira,DH El Jadida,0,0,,,,,,,RSSSF,rsssf:maro98:250,,
-1997-98-0176,1997/98,Fase única,,22,1998-03-06,,Wydad Casablanca,Wydad Fès,1,0,,,,,,,RSSSF,rsssf:maro98:251,,
-1997-98-0177,1997/98,Fase única,,23,1998-03-13,,RS Settat,Kawkab Marrakech,0,1,,,,,,,RSSSF,rsssf:maro98:254,,
-1997-98-0178,1997/98,Fase única,,23,1998-03-13,,Hassania Agadir,FAR Rabat,3,0,,,,,,,RSSSF,rsssf:maro98:255,,
-1997-98-0179,1997/98,Fase única,,23,1998-03-13,,Wydad Fès,Chabab Mohammédia,0,0,,,,,,,RSSSF,rsssf:maro98:256,,
-1997-98-0180,1997/98,Fase única,,23,1998-03-13,,DH El Jadida,Wydad Casablanca,1,1,,,,,,,RSSSF,rsssf:maro98:257,,
-1997-98-0181,1997/98,Fase única,,23,1998-03-13,,MC Oujda,JS Massira,0,1,,,,,,,RSSSF,rsssf:maro98:258,,
-1997-98-0182,1997/98,Fase única,,23,1998-03-13,,IR Tanger,CODM Meknès,2,1,,,,,,,RSSSF,rsssf:maro98:259,,
-1997-98-0183,1997/98,Fase única,,23,1998-03-13,,AS Salé,MAS Fès,1,1,,,,,,,RSSSF,rsssf:maro98:260,,
+1997-98-0169,1997/98,Fase única,,22,,,Chabab Mohammédia,Hassania Agadir,1,2,,,,,,,RSSSF,rsssf:maro98:244,,data entre 06/03/1998 e 08/03/1998 (a página dá só o intervalo)
+1997-98-0170,1997/98,Fase única,,22,,,FAR Rabat,RS Settat,2,2,,,,,,,RSSSF,rsssf:maro98:245,,data entre 06/03/1998 e 08/03/1998 (a página dá só o intervalo)
+1997-98-0171,1997/98,Fase única,,22,,,MAS Fès,IR Tanger,2,1,,,,,,,RSSSF,rsssf:maro98:246,,data entre 06/03/1998 e 08/03/1998 (a página dá só o intervalo)
+1997-98-0172,1997/98,Fase única,,22,,,OC Khouribga,MC Oujda,3,0,,,,,,,RSSSF,rsssf:maro98:247,,data entre 06/03/1998 e 08/03/1998 (a página dá só o intervalo)
+1997-98-0173,1997/98,Fase única,,22,,,Kawkab Marrakech,AS Salé,2,1,,,,,,,RSSSF,rsssf:maro98:248,,data entre 06/03/1998 e 08/03/1998 (a página dá só o intervalo)
+1997-98-0174,1997/98,Fase única,,22,,,CODM Meknès,Raja Casablanca,0,1,,,,,,,RSSSF,rsssf:maro98:249,,data entre 06/03/1998 e 08/03/1998 (a página dá só o intervalo)
+1997-98-0175,1997/98,Fase única,,22,,,JS Massira,DH El Jadida,0,0,,,,,,,RSSSF,rsssf:maro98:250,,data entre 06/03/1998 e 08/03/1998 (a página dá só o intervalo)
+1997-98-0176,1997/98,Fase única,,22,,,Wydad Casablanca,Wydad Fès,1,0,,,,,,,RSSSF,rsssf:maro98:251,,data entre 06/03/1998 e 08/03/1998 (a página dá só o intervalo)
+1997-98-0177,1997/98,Fase única,,23,,,RS Settat,Kawkab Marrakech,0,1,,,,,,,RSSSF,rsssf:maro98:254,,data entre 13/03/1998 e 15/03/1998 (a página dá só o intervalo)
+1997-98-0178,1997/98,Fase única,,23,,,Hassania Agadir,FAR Rabat,3,0,,,,,,,RSSSF,rsssf:maro98:255,,data entre 13/03/1998 e 15/03/1998 (a página dá só o intervalo)
+1997-98-0179,1997/98,Fase única,,23,,,Wydad Fès,Chabab Mohammédia,0,0,,,,,,,RSSSF,rsssf:maro98:256,,data entre 13/03/1998 e 15/03/1998 (a página dá só o intervalo)
+1997-98-0180,1997/98,Fase única,,23,,,DH El Jadida,Wydad Casablanca,1,1,,,,,,,RSSSF,rsssf:maro98:257,,data entre 13/03/1998 e 15/03/1998 (a página dá só o intervalo)
+1997-98-0181,1997/98,Fase única,,23,,,MC Oujda,JS Massira,0,1,,,,,,,RSSSF,rsssf:maro98:258,,data entre 13/03/1998 e 15/03/1998 (a página dá só o intervalo)
+1997-98-0182,1997/98,Fase única,,23,,,IR Tanger,CODM Meknès,2,1,,,,,,,RSSSF,rsssf:maro98:259,,data entre 13/03/1998 e 15/03/1998 (a página dá só o intervalo)
+1997-98-0183,1997/98,Fase única,,23,,,AS Salé,MAS Fès,1,1,,,,,,,RSSSF,rsssf:maro98:260,,data entre 13/03/1998 e 15/03/1998 (a página dá só o intervalo)
 1997-98-0184,1997/98,Fase única,,23,,,Raja Casablanca,OC Khouribga,2,1,,,,,,,RSSSF,rsssf:maro98:261,,played later
-1997-98-0185,1997/98,Fase única,,24,1998-03-20,,MAS Fès,Kawkab Marrakech,2,0,,,,,,,RSSSF,rsssf:maro98:264,,
+1997-98-0185,1997/98,Fase única,,24,,,MAS Fès,Kawkab Marrakech,2,0,,,,,,,RSSSF,rsssf:maro98:264,,data entre 20/03/1998 e 22/03/1998 (a página dá só o intervalo)
 1997-98-0186,1997/98,Fase única,,24,,,Hassania Agadir,RS Settat,1,1,,,,,,,RSSSF,rsssf:maro98:265,,played later
-1997-98-0187,1997/98,Fase única,,24,1998-03-20,,Chabab Mohammédia,DH El Jadida,1,0,,,,,,,RSSSF,rsssf:maro98:266,,
-1997-98-0188,1997/98,Fase única,,24,1998-03-20,,Wydad Casablanca,MC Oujda,0,0,,,,,,,RSSSF,rsssf:maro98:267,,
-1997-98-0189,1997/98,Fase única,,24,1998-03-20,,OC Khouribga,IR Tanger,1,0,,,,,,,RSSSF,rsssf:maro98:268,,
-1997-98-0190,1997/98,Fase única,,24,1998-03-20,,CODM Meknès,AS Salé,2,1,,,,,,,RSSSF,rsssf:maro98:269,,
-1997-98-0191,1997/98,Fase única,,24,1998-03-20,,FAR Rabat,Wydad Fès,2,0,,,,,,,RSSSF,rsssf:maro98:270,,
+1997-98-0187,1997/98,Fase única,,24,,,Chabab Mohammédia,DH El Jadida,1,0,,,,,,,RSSSF,rsssf:maro98:266,,data entre 20/03/1998 e 22/03/1998 (a página dá só o intervalo)
+1997-98-0188,1997/98,Fase única,,24,,,Wydad Casablanca,MC Oujda,0,0,,,,,,,RSSSF,rsssf:maro98:267,,data entre 20/03/1998 e 22/03/1998 (a página dá só o intervalo)
+1997-98-0189,1997/98,Fase única,,24,,,OC Khouribga,IR Tanger,1,0,,,,,,,RSSSF,rsssf:maro98:268,,data entre 20/03/1998 e 22/03/1998 (a página dá só o intervalo)
+1997-98-0190,1997/98,Fase única,,24,,,CODM Meknès,AS Salé,2,1,,,,,,,RSSSF,rsssf:maro98:269,,data entre 20/03/1998 e 22/03/1998 (a página dá só o intervalo)
+1997-98-0191,1997/98,Fase única,,24,,,FAR Rabat,Wydad Fès,2,0,,,,,,,RSSSF,rsssf:maro98:270,,data entre 20/03/1998 e 22/03/1998 (a página dá só o intervalo)
 1997-98-0192,1997/98,Fase única,,24,,,JS Massira,Raja Casablanca,0,1,,,,,,,RSSSF,rsssf:maro98:271,,played later
-1997-98-0193,1997/98,Fase única,,25,1998-03-27,,Raja Casablanca,Wydad Casablanca,1,1,,,,,,,RSSSF,rsssf:maro98:274,,
-1997-98-0194,1997/98,Fase única,,25,1998-03-27,,RS Settat,MAS Fès,2,0,,,,,,,RSSSF,rsssf:maro98:275,,
-1997-98-0195,1997/98,Fase única,,25,1998-03-27,,AS Salé,OC Khouribga,1,1,,,,,,,RSSSF,rsssf:maro98:276,,
-1997-98-0196,1997/98,Fase única,,25,1998-03-27,,Wydad Fès,Hassania Agadir,0,0,,,,,,,RSSSF,rsssf:maro98:277,,
-1997-98-0197,1997/98,Fase única,,25,1998-03-27,,MC Oujda,Chabab Mohammédia,1,4,,,,,,,RSSSF,rsssf:maro98:278,,
-1997-98-0198,1997/98,Fase única,,25,1998-03-27,,IR Tanger,JS Massira,0,0,,,,,,,RSSSF,rsssf:maro98:279,,
-1997-98-0199,1997/98,Fase única,,25,1998-03-27,,Kawkab Marrakech,CODM Meknès,2,2,,,,,,,RSSSF,rsssf:maro98:280,,
-1997-98-0200,1997/98,Fase única,,25,1998-03-27,,DH El Jadida,FAR Rabat,0,1,,,,,,,RSSSF,rsssf:maro98:281,,
+1997-98-0193,1997/98,Fase única,,25,,,Raja Casablanca,Wydad Casablanca,1,1,,,,,,,RSSSF,rsssf:maro98:274,,data entre 27/03/1998 e 29/03/1998 (a página dá só o intervalo)
+1997-98-0194,1997/98,Fase única,,25,,,RS Settat,MAS Fès,2,0,,,,,,,RSSSF,rsssf:maro98:275,,data entre 27/03/1998 e 29/03/1998 (a página dá só o intervalo)
+1997-98-0195,1997/98,Fase única,,25,,,AS Salé,OC Khouribga,1,1,,,,,,,RSSSF,rsssf:maro98:276,,data entre 27/03/1998 e 29/03/1998 (a página dá só o intervalo)
+1997-98-0196,1997/98,Fase única,,25,,,Wydad Fès,Hassania Agadir,0,0,,,,,,,RSSSF,rsssf:maro98:277,,data entre 27/03/1998 e 29/03/1998 (a página dá só o intervalo)
+1997-98-0197,1997/98,Fase única,,25,,,MC Oujda,Chabab Mohammédia,1,4,,,,,,,RSSSF,rsssf:maro98:278,,data entre 27/03/1998 e 29/03/1998 (a página dá só o intervalo)
+1997-98-0198,1997/98,Fase única,,25,,,IR Tanger,JS Massira,0,0,,,,,,,RSSSF,rsssf:maro98:279,,data entre 27/03/1998 e 29/03/1998 (a página dá só o intervalo)
+1997-98-0199,1997/98,Fase única,,25,,,Kawkab Marrakech,CODM Meknès,2,2,,,,,,,RSSSF,rsssf:maro98:280,,data entre 27/03/1998 e 29/03/1998 (a página dá só o intervalo)
+1997-98-0200,1997/98,Fase única,,25,,,DH El Jadida,FAR Rabat,0,1,,,,,,,RSSSF,rsssf:maro98:281,,data entre 27/03/1998 e 29/03/1998 (a página dá só o intervalo)
 1997-98-0201,1997/98,Fase única,,26,,,Hassania Agadir,DH El Jadida,3,1,,,,,,,RSSSF,rsssf:maro98:284,,
 1997-98-0202,1997/98,Fase única,,26,,,Wydad Casablanca,IR Tanger,3,0,,,,,,,RSSSF,rsssf:maro98:285,,
 1997-98-0203,1997/98,Fase única,,26,,,Wydad Fès,RS Settat,1,1,,,,,,,RSSSF,rsssf:maro98:286,,
@@ -5047,11 +5047,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-99-0030,1998/99,Fase única,,4,1998-10-18,,JS Massira,Chabab Mohammédia,1,0,,,,,,,RSSSF,rsssf:maro99:69,,
 1998-99-0031,1998/99,Fase única,,4,1998-10-18,,Wydad Casablanca,CODM Meknès,1,0,,,,,,,RSSSF,rsssf:maro99:70,,
 1998-99-0032,1998/99,Fase única,,4,1998-11-25,,Raja Béni Mellal,FAR Rabat,0,0,,,,,,,RSSSF,rsssf:maro99:71,,
-1998-99-0033,1998/99,Fase única,,5,1998-10-24,,OC Khouribga,FUS Rabat,1,1,,,,,,,RSSSF,rsssf:maro99:74,,
-1998-99-0034,1998/99,Fase única,,5,1998-10-24,,Hassania Agadir,MC Oujda,1,0,,,,,,,RSSSF,rsssf:maro99:75,,
-1998-99-0035,1998/99,Fase única,,5,1998-10-24,,AS Salé,Kawkab Marrakech,0,0,,,,,,,RSSSF,rsssf:maro99:76,,
-1998-99-0036,1998/99,Fase única,,5,1998-10-24,,MAS Fès,Wydad Fès,0,1,,,,,,,RSSSF,rsssf:maro99:77,,
-1998-99-0037,1998/99,Fase única,,5,1998-10-24,,Chabab Mohammédia,DH El Jadida,0,0,,,,,,,RSSSF,rsssf:maro99:78,,
+1998-99-0033,1998/99,Fase única,,5,,,OC Khouribga,FUS Rabat,1,1,,,,,,,RSSSF,rsssf:maro99:74,,data entre 24/10/1998 e 25/10/1998 (a página dá só o intervalo)
+1998-99-0034,1998/99,Fase única,,5,,,Hassania Agadir,MC Oujda,1,0,,,,,,,RSSSF,rsssf:maro99:75,,data entre 24/10/1998 e 25/10/1998 (a página dá só o intervalo)
+1998-99-0035,1998/99,Fase única,,5,,,AS Salé,Kawkab Marrakech,0,0,,,,,,,RSSSF,rsssf:maro99:76,,data entre 24/10/1998 e 25/10/1998 (a página dá só o intervalo)
+1998-99-0036,1998/99,Fase única,,5,,,MAS Fès,Wydad Fès,0,1,,,,,,,RSSSF,rsssf:maro99:77,,data entre 24/10/1998 e 25/10/1998 (a página dá só o intervalo)
+1998-99-0037,1998/99,Fase única,,5,,,Chabab Mohammédia,DH El Jadida,0,0,,,,,,,RSSSF,rsssf:maro99:78,,data entre 24/10/1998 e 25/10/1998 (a página dá só o intervalo)
 1998-99-0038,1998/99,Fase única,,5,1998-11-25,,CODM Meknès,Raja Casablanca,0,1,,,,,,,RSSSF,rsssf:maro99:79,,
 1998-99-0039,1998/99,Fase única,,5,1998-12-16,,Wydad Casablanca,Raja Béni Mellal,2,0,,,,,,,RSSSF,rsssf:maro99:80,,
 1998-99-0040,1998/99,Fase única,,5,1998-12-16,,FAR Rabat,JS Massira,2,0,,,,,,,RSSSF,rsssf:maro99:81,,
@@ -5151,14 +5151,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-99-0134,1998/99,Fase única,,17,1999-01-31,,AS Salé,JS Massira,2,1,,,,,,,RSSSF,rsssf:maro99:204,,
 1998-99-0135,1998/99,Fase única,,17,1999-01-31,,OC Khouribga,Wydad Fès,2,0,,,,,,,RSSSF,rsssf:maro99:205,,
 1998-99-0136,1998/99,Fase única,,17,1999-01-31,,MAS Fès,Raja Béni Mellal,1,0,,,,,,,RSSSF,rsssf:maro99:206,,
-1998-99-0137,1998/99,Fase única,,18,1999-02-06,,FUS Rabat,CODM Meknès,1,1,,,,,,,RSSSF,rsssf:maro99:209,,
-1998-99-0138,1998/99,Fase única,,18,1999-02-06,,Wydad Casablanca,FAR Rabat,3,1,,,,,,,RSSSF,rsssf:maro99:210,,
-1998-99-0139,1998/99,Fase única,,18,1999-02-06,,Raja Béni Mellal,Chabab Mohammédia,1,1,,,,,,,RSSSF,rsssf:maro99:211,,
-1998-99-0140,1998/99,Fase única,,18,1999-02-06,,JS Massira,MAS Fès,0,0,,,,,,,RSSSF,rsssf:maro99:212,,
-1998-99-0141,1998/99,Fase única,,18,1999-02-06,,DH El Jadida,AS Salé,1,1,,,,,,,RSSSF,rsssf:maro99:213,,
-1998-99-0142,1998/99,Fase única,,18,1999-02-06,,Kawkab Marrakech,OC Khouribga,1,0,,,,,,,RSSSF,rsssf:maro99:214,,
-1998-99-0143,1998/99,Fase única,,18,1999-02-06,,MC Oujda,Raja Casablanca,0,3,,,,,,,RSSSF,rsssf:maro99:215,,
-1998-99-0144,1998/99,Fase única,,18,1999-02-06,,Wydad Fès,Hassania Agadir,0,0,,,,,,,RSSSF,rsssf:maro99:216,,
+1998-99-0137,1998/99,Fase única,,18,,,FUS Rabat,CODM Meknès,1,1,,,,,,,RSSSF,rsssf:maro99:209,,data entre 06/02/1999 e 07/02/1999 (a página dá só o intervalo)
+1998-99-0138,1998/99,Fase única,,18,,,Wydad Casablanca,FAR Rabat,3,1,,,,,,,RSSSF,rsssf:maro99:210,,data entre 06/02/1999 e 07/02/1999 (a página dá só o intervalo)
+1998-99-0139,1998/99,Fase única,,18,,,Raja Béni Mellal,Chabab Mohammédia,1,1,,,,,,,RSSSF,rsssf:maro99:211,,data entre 06/02/1999 e 07/02/1999 (a página dá só o intervalo)
+1998-99-0140,1998/99,Fase única,,18,,,JS Massira,MAS Fès,0,0,,,,,,,RSSSF,rsssf:maro99:212,,data entre 06/02/1999 e 07/02/1999 (a página dá só o intervalo)
+1998-99-0141,1998/99,Fase única,,18,,,DH El Jadida,AS Salé,1,1,,,,,,,RSSSF,rsssf:maro99:213,,data entre 06/02/1999 e 07/02/1999 (a página dá só o intervalo)
+1998-99-0142,1998/99,Fase única,,18,,,Kawkab Marrakech,OC Khouribga,1,0,,,,,,,RSSSF,rsssf:maro99:214,,data entre 06/02/1999 e 07/02/1999 (a página dá só o intervalo)
+1998-99-0143,1998/99,Fase única,,18,,,MC Oujda,Raja Casablanca,0,3,,,,,,,RSSSF,rsssf:maro99:215,,data entre 06/02/1999 e 07/02/1999 (a página dá só o intervalo)
+1998-99-0144,1998/99,Fase única,,18,,,Wydad Fès,Hassania Agadir,0,0,,,,,,,RSSSF,rsssf:maro99:216,,data entre 06/02/1999 e 07/02/1999 (a página dá só o intervalo)
 1998-99-0145,1998/99,Fase única,,19,1999-02-21,,FAR Rabat,Raja Béni Mellal,1,0,,,,,,,RSSSF,rsssf:maro99:219,,
 1998-99-0146,1998/99,Fase única,,19,1999-02-21,,CODM Meknès,Wydad Casablanca,1,1,,,,,,,RSSSF,rsssf:maro99:220,,
 1998-99-0147,1998/99,Fase única,,19,1999-02-21,,Chabab Mohammédia,JS Massira,0,0,,,,,,,RSSSF,rsssf:maro99:221,,
@@ -5736,14 +5736,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-01-0238,2000/01,Fase única,,30,2001-06-10,,OC Khouribga,Wydad Casablanca,0,1,,,,,,,RSSSF,rsssf:maro01:365,,
 2000-01-0239,2000/01,Fase única,,30,2001-06-10,,RS Settat,CODM Meknès,1,0,,,,,,,RSSSF,rsssf:maro01:366,,
 2000-01-0240,2000/01,Fase única,,30,2001-06-16,,Hassania Agadir,MAS Fès,0,1,,,,,,,RSSSF,rsssf:maro01:368,,
-2001-02-0001,2001/02,Fase única,,1,2001-09-15,,JS Massira,FUS Rabat,0,0,,,,,,,RSSSF,rsssf:maro02:38,,
-2001-02-0002,2001/02,Fase única,,1,2001-09-15,,Kawkab Marrakech,Raja Casablanca,0,3,,,,,,,RSSSF,rsssf:maro02:39,,
-2001-02-0003,2001/02,Fase única,,1,2001-09-15,,Raja Béni Mellal,IZ Khémisset,0,2,,,,,,,RSSSF,rsssf:maro02:40,,
-2001-02-0004,2001/02,Fase única,,1,2001-09-15,,Stade Marocain,Hassania Agadir,0,2,,,,,,,RSSSF,rsssf:maro02:41,,
-2001-02-0005,2001/02,Fase única,,1,2001-09-15,,CODM Meknès,OC Khouribga,2,0,,,,,,,RSSSF,rsssf:maro02:42,,
-2001-02-0006,2001/02,Fase única,,1,2001-09-15,,Wydad Casablanca,MAS Fès,0,0,,,,,,,RSSSF,rsssf:maro02:43,,
-2001-02-0007,2001/02,Fase única,,1,2001-09-15,,FAR Rabat,RS Settat,1,1,,,,,,,RSSSF,rsssf:maro02:44,,
-2001-02-0008,2001/02,Fase única,,1,2001-09-15,,TAS Casablanca,IR Tanger,1,0,,,,,,,RSSSF,rsssf:maro02:45,,
+2001-02-0001,2001/02,Fase única,,1,,,JS Massira,FUS Rabat,0,0,,,,,,,RSSSF,rsssf:maro02:38,,data entre 15/09/2001 e 16/09/2001 (a página dá só o intervalo)
+2001-02-0002,2001/02,Fase única,,1,,,Kawkab Marrakech,Raja Casablanca,0,3,,,,,,,RSSSF,rsssf:maro02:39,,data entre 15/09/2001 e 16/09/2001 (a página dá só o intervalo)
+2001-02-0003,2001/02,Fase única,,1,,,Raja Béni Mellal,IZ Khémisset,0,2,,,,,,,RSSSF,rsssf:maro02:40,,data entre 15/09/2001 e 16/09/2001 (a página dá só o intervalo)
+2001-02-0004,2001/02,Fase única,,1,,,Stade Marocain,Hassania Agadir,0,2,,,,,,,RSSSF,rsssf:maro02:41,,data entre 15/09/2001 e 16/09/2001 (a página dá só o intervalo)
+2001-02-0005,2001/02,Fase única,,1,,,CODM Meknès,OC Khouribga,2,0,,,,,,,RSSSF,rsssf:maro02:42,,data entre 15/09/2001 e 16/09/2001 (a página dá só o intervalo)
+2001-02-0006,2001/02,Fase única,,1,,,Wydad Casablanca,MAS Fès,0,0,,,,,,,RSSSF,rsssf:maro02:43,,data entre 15/09/2001 e 16/09/2001 (a página dá só o intervalo)
+2001-02-0007,2001/02,Fase única,,1,,,FAR Rabat,RS Settat,1,1,,,,,,,RSSSF,rsssf:maro02:44,,data entre 15/09/2001 e 16/09/2001 (a página dá só o intervalo)
+2001-02-0008,2001/02,Fase única,,1,,,TAS Casablanca,IR Tanger,1,0,,,,,,,RSSSF,rsssf:maro02:45,,data entre 15/09/2001 e 16/09/2001 (a página dá só o intervalo)
 2001-02-0009,2001/02,Fase única,,2,2001-09-22,,FUS Rabat,TAS Casablanca,1,1,,,,,,,RSSSF,rsssf:maro02:49,,
 2001-02-0010,2001/02,Fase única,,2,2001-09-22,,Raja Casablanca,JS Massira,0,0,,,,,,,RSSSF,rsssf:maro02:50,,
 2001-02-0011,2001/02,Fase única,,2,2001-09-23,,IZ Khémisset,Kawkab Marrakech,1,0,,,,,,,RSSSF,rsssf:maro02:52,,
@@ -10937,36 +10937,36 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2022-23-0158,2022/23,Fase única,,20,2023-03-12,,Chabab Mohammédia,Union Touarga,1,1,,,,,,,RSSSF,rsssf:maro2023:332 ogol:9294359,,
 2022-23-0159,2022/23,Fase única,,20,2023-03-12,,Hassania Agadir,Raja Casablanca,2,1,,,,,,,RSSSF,rsssf:maro2023:333 ogol:9294356,,
 2022-23-0160,2022/23,Fase única,,20,2023-03-14,,Wydad Casablanca,IR Tanger,3,0,,,,,,,RSSSF,rsssf:maro2023:335 ogol:9294354,,
-2022-23-0161,2022/23,Fase única,,21,2023-04-02,,Union Touarga,Hassania Agadir,1,0,,,,,,,RSSSF,rsssf:maro2023:339 ogol:9311156,,
-2022-23-0162,2022/23,Fase única,,21,2023-04-03,,DH El Jadida,Moghreb Tétouan,0,0,,,,,,,RSSSF,rsssf:maro2023:341 ogol:9311155,,
-2022-23-0163,2022/23,Fase única,,21,2023-04-03,,IR Tanger,FUS Rabat,1,0,,,,,,,RSSSF,rsssf:maro2023:342 ogol:9311152,,
-2022-23-0164,2022/23,Fase única,,21,2023-04-03,,MC Oujda,Olympic Safi,0,1,,,,,,,RSSSF,rsssf:maro2023:343 ogol:9311157,,
-2022-23-0165,2022/23,Fase única,,21,2023-04-04,,OC Khouribga,MAS Fès,2,2,,,,,,,RSSSF,rsssf:maro2023:345 ogol:9311153,,
-2022-23-0166,2022/23,Fase única,,21,2023-04-04,,RS Berkane,JS Soualem,0,1,,,,,,,RSSSF,rsssf:maro2023:346 ogol:9311151,,
-2022-23-0167,2022/23,Fase única,,21,2023-04-05,,Raja Casablanca,Wydad Casablanca,2,2,,,,,,,RSSSF,rsssf:maro2023:348 ogol:9311158,,
-2022-23-0168,2022/23,Fase única,,21,2023-04-06,,FAR Rabat,Chabab Mohammédia,1,0,,,,,,,RSSSF,rsssf:maro2023:350 ogol:9311154,,
-2022-23-0169,2022/23,Fase única,,22,2023-04-07,,JS Soualem,DH El Jadida,2,1,,,,,,,RSSSF,rsssf:maro2023:354 ogol:9335697,,
-2022-23-0170,2022/23,Fase única,,22,2023-04-07,,MAS Fès,IR Tanger,0,1,,,,,,,RSSSF,rsssf:maro2023:355 ogol:9335698,,
-2022-23-0171,2022/23,Fase única,,22,2023-04-07,,OC Khouribga,RS Berkane,1,1,,,,,,,RSSSF,rsssf:maro2023:356 ogol:9335700,,
-2022-23-0172,2022/23,Fase única,,22,2023-04-07,,Olympic Safi,Union Touarga,3,2,,,,,,,RSSSF,rsssf:maro2023:357 ogol:9335696,,
-2022-23-0173,2022/23,Fase única,,22,2023-04-08,,FUS Rabat,Raja Casablanca,3,0,,,,,,,RSSSF,rsssf:maro2023:359 ogol:9335694,,
-2022-23-0174,2022/23,Fase única,,22,2023-04-08,,Wydad Casablanca,MC Oujda,1,0,,,,,,,RSSSF,rsssf:maro2023:360 ogol:9335693,,
-2022-23-0175,2022/23,Fase única,,22,2023-04-09,,Hassania Agadir,FAR Rabat,2,1,,,,,,,RSSSF,rsssf:maro2023:362 ogol:9335699,,
-2022-23-0176,2022/23,Fase única,,22,2023-04-09,,Moghreb Tétouan,Chabab Mohammédia,1,0,,,,,,,RSSSF,rsssf:maro2023:363 ogol:9335695,,
-2022-23-0177,2022/23,Fase única,,23,2023-04-14,,DH El Jadida,Olympic Safi,0,1,,,,,,,RSSSF,rsssf:maro2023:367 ogol:9342550,,
-2022-23-0178,2022/23,Fase única,,23,2023-04-14,,MC Oujda,MAS Fès,2,1,,,,,,,RSSSF,rsssf:maro2023:368 ogol:9342547,,
-2022-23-0179,2022/23,Fase única,,23,2023-04-15,,Raja Casablanca,JS Soualem,0,0,,,,,,,RSSSF,rsssf:maro2023:370 ogol:9342545,,
-2022-23-0180,2022/23,Fase única,,23,2023-04-15,,RS Berkane,FUS Rabat,1,0,,,,,,,RSSSF,rsssf:maro2023:371 ogol:9342546,,
-2022-23-0181,2022/23,Fase única,,23,2023-04-15,,Union Touarga,Wydad Casablanca,1,2,,,,,,,RSSSF,rsssf:maro2023:372 ogol:9342543,,
-2022-23-0182,2022/23,Fase única,,23,2023-04-16,,Chabab Mohammédia,Hassania Agadir,1,2,,,,,,,RSSSF,rsssf:maro2023:374 ogol:9342549,,
-2022-23-0183,2022/23,Fase única,,23,2023-04-16,,FAR Rabat,Moghreb Tétouan,2,1,,,,,,,RSSSF,rsssf:maro2023:375 ogol:9342548,,
-2022-23-0184,2022/23,Fase única,,23,2023-04-16,,IR Tanger,OC Khouribga,3,0,,,,,,,RSSSF,rsssf:maro2023:376 ogol:9342544,,
-2022-23-0185,2022/23,Fase única,,24,2023-04-19,,FUS Rabat,DH El Jadida,5,0,,,,,,,RSSSF,rsssf:maro2023:380 ogol:9346918,,
-2022-23-0186,2022/23,Fase única,,24,2023-04-19,,JS Soualem,Union Touarga,2,2,,,,,,,RSSSF,rsssf:maro2023:381 ogol:9346917,,
-2022-23-0187,2022/23,Fase única,,24,2023-04-20,,Hassania Agadir,Moghreb Tétouan,1,0,,,,,,,RSSSF,rsssf:maro2023:383 ogol:9346914,,
-2022-23-0188,2022/23,Fase única,,24,2023-04-20,,IR Tanger,RS Berkane,2,1,,,,,,,RSSSF,rsssf:maro2023:384 ogol:9346921,,
-2022-23-0189,2022/23,Fase única,,24,2023-04-20,,OC Khouribga,MC Oujda,1,1,,,,,,,RSSSF,rsssf:maro2023:385 ogol:9346915,,
-2022-23-0190,2022/23,Fase única,,24,2023-04-20,,Olympic Safi,Chabab Mohammédia,0,0,,,,,,,RSSSF,rsssf:maro2023:386 ogol:9346916,,
+2022-23-0161,2022/23,Fase única,,21,2023-04-02,,Union Touarga,Hassania Agadir,1,0,,,,,,,RSSSF,rsssf:maro2023:339 ogol:9311156,,data entre 02/04/2023 e 03/04/2023 (a página dá só o intervalo)
+2022-23-0162,2022/23,Fase única,,21,2023-04-03,,DH El Jadida,Moghreb Tétouan,0,0,,,,,,,RSSSF,rsssf:maro2023:341 ogol:9311155,,data entre 03/04/2023 e 04/04/2023 (a página dá só o intervalo)
+2022-23-0163,2022/23,Fase única,,21,2023-04-03,,IR Tanger,FUS Rabat,1,0,,,,,,,RSSSF,rsssf:maro2023:342 ogol:9311152,,data entre 03/04/2023 e 04/04/2023 (a página dá só o intervalo)
+2022-23-0164,2022/23,Fase única,,21,2023-04-03,,MC Oujda,Olympic Safi,0,1,,,,,,,RSSSF,rsssf:maro2023:343 ogol:9311157,,data entre 03/04/2023 e 04/04/2023 (a página dá só o intervalo)
+2022-23-0165,2022/23,Fase única,,21,2023-04-04,,OC Khouribga,MAS Fès,2,2,,,,,,,RSSSF,rsssf:maro2023:345 ogol:9311153,,data entre 04/04/2023 e 05/04/2023 (a página dá só o intervalo)
+2022-23-0166,2022/23,Fase única,,21,2023-04-04,,RS Berkane,JS Soualem,0,1,,,,,,,RSSSF,rsssf:maro2023:346 ogol:9311151,,data entre 04/04/2023 e 05/04/2023 (a página dá só o intervalo)
+2022-23-0167,2022/23,Fase única,,21,2023-04-05,,Raja Casablanca,Wydad Casablanca,2,2,,,,,,,RSSSF,rsssf:maro2023:348 ogol:9311158,,data entre 05/04/2023 e 06/04/2023 (a página dá só o intervalo)
+2022-23-0168,2022/23,Fase única,,21,2023-04-06,,FAR Rabat,Chabab Mohammédia,1,0,,,,,,,RSSSF,rsssf:maro2023:350 ogol:9311154,,data entre 06/04/2023 e 07/04/2023 (a página dá só o intervalo)
+2022-23-0169,2022/23,Fase única,,22,2023-04-07,,JS Soualem,DH El Jadida,2,1,,,,,,,RSSSF,rsssf:maro2023:354 ogol:9335697,,data entre 07/04/2023 e 08/04/2023 (a página dá só o intervalo)
+2022-23-0170,2022/23,Fase única,,22,2023-04-07,,MAS Fès,IR Tanger,0,1,,,,,,,RSSSF,rsssf:maro2023:355 ogol:9335698,,data entre 07/04/2023 e 08/04/2023 (a página dá só o intervalo)
+2022-23-0171,2022/23,Fase única,,22,2023-04-07,,OC Khouribga,RS Berkane,1,1,,,,,,,RSSSF,rsssf:maro2023:356 ogol:9335700,,data entre 07/04/2023 e 08/04/2023 (a página dá só o intervalo)
+2022-23-0172,2022/23,Fase única,,22,2023-04-07,,Olympic Safi,Union Touarga,3,2,,,,,,,RSSSF,rsssf:maro2023:357 ogol:9335696,,data entre 07/04/2023 e 08/04/2023 (a página dá só o intervalo)
+2022-23-0173,2022/23,Fase única,,22,2023-04-08,,FUS Rabat,Raja Casablanca,3,0,,,,,,,RSSSF,rsssf:maro2023:359 ogol:9335694,,data entre 08/04/2023 e 09/04/2023 (a página dá só o intervalo)
+2022-23-0174,2022/23,Fase única,,22,2023-04-08,,Wydad Casablanca,MC Oujda,1,0,,,,,,,RSSSF,rsssf:maro2023:360 ogol:9335693,,data entre 08/04/2023 e 09/04/2023 (a página dá só o intervalo)
+2022-23-0175,2022/23,Fase única,,22,2023-04-09,,Hassania Agadir,FAR Rabat,2,1,,,,,,,RSSSF,rsssf:maro2023:362 ogol:9335699,,data entre 09/04/2023 e 10/04/2023 (a página dá só o intervalo)
+2022-23-0176,2022/23,Fase única,,22,2023-04-09,,Moghreb Tétouan,Chabab Mohammédia,1,0,,,,,,,RSSSF,rsssf:maro2023:363 ogol:9335695,,data entre 09/04/2023 e 10/04/2023 (a página dá só o intervalo)
+2022-23-0177,2022/23,Fase única,,23,2023-04-14,,DH El Jadida,Olympic Safi,0,1,,,,,,,RSSSF,rsssf:maro2023:367 ogol:9342550,,data entre 14/04/2023 e 15/04/2023 (a página dá só o intervalo)
+2022-23-0178,2022/23,Fase única,,23,2023-04-14,,MC Oujda,MAS Fès,2,1,,,,,,,RSSSF,rsssf:maro2023:368 ogol:9342547,,data entre 14/04/2023 e 15/04/2023 (a página dá só o intervalo)
+2022-23-0179,2022/23,Fase única,,23,2023-04-15,,Raja Casablanca,JS Soualem,0,0,,,,,,,RSSSF,rsssf:maro2023:370 ogol:9342545,,data entre 15/04/2023 e 16/04/2023 (a página dá só o intervalo)
+2022-23-0180,2022/23,Fase única,,23,2023-04-15,,RS Berkane,FUS Rabat,1,0,,,,,,,RSSSF,rsssf:maro2023:371 ogol:9342546,,data entre 15/04/2023 e 16/04/2023 (a página dá só o intervalo)
+2022-23-0181,2022/23,Fase única,,23,2023-04-15,,Union Touarga,Wydad Casablanca,1,2,,,,,,,RSSSF,rsssf:maro2023:372 ogol:9342543,,data entre 15/04/2023 e 16/04/2023 (a página dá só o intervalo)
+2022-23-0182,2022/23,Fase única,,23,2023-04-16,,Chabab Mohammédia,Hassania Agadir,1,2,,,,,,,RSSSF,rsssf:maro2023:374 ogol:9342549,,data entre 16/04/2023 e 17/04/2023 (a página dá só o intervalo)
+2022-23-0183,2022/23,Fase única,,23,2023-04-16,,FAR Rabat,Moghreb Tétouan,2,1,,,,,,,RSSSF,rsssf:maro2023:375 ogol:9342548,,data entre 16/04/2023 e 17/04/2023 (a página dá só o intervalo)
+2022-23-0184,2022/23,Fase única,,23,2023-04-16,,IR Tanger,OC Khouribga,3,0,,,,,,,RSSSF,rsssf:maro2023:376 ogol:9342544,,data entre 16/04/2023 e 17/04/2023 (a página dá só o intervalo)
+2022-23-0185,2022/23,Fase única,,24,2023-04-19,,FUS Rabat,DH El Jadida,5,0,,,,,,,RSSSF,rsssf:maro2023:380 ogol:9346918,,data entre 19/04/2023 e 20/04/2023 (a página dá só o intervalo)
+2022-23-0186,2022/23,Fase única,,24,2023-04-19,,JS Soualem,Union Touarga,2,2,,,,,,,RSSSF,rsssf:maro2023:381 ogol:9346917,,data entre 19/04/2023 e 20/04/2023 (a página dá só o intervalo)
+2022-23-0187,2022/23,Fase única,,24,2023-04-20,,Hassania Agadir,Moghreb Tétouan,1,0,,,,,,,RSSSF,rsssf:maro2023:383 ogol:9346914,,data entre 20/04/2023 e 21/04/2023 (a página dá só o intervalo)
+2022-23-0188,2022/23,Fase única,,24,2023-04-20,,IR Tanger,RS Berkane,2,1,,,,,,,RSSSF,rsssf:maro2023:384 ogol:9346921,,data entre 20/04/2023 e 21/04/2023 (a página dá só o intervalo)
+2022-23-0189,2022/23,Fase única,,24,2023-04-20,,OC Khouribga,MC Oujda,1,1,,,,,,,RSSSF,rsssf:maro2023:385 ogol:9346915,,data entre 20/04/2023 e 21/04/2023 (a página dá só o intervalo)
+2022-23-0190,2022/23,Fase única,,24,2023-04-20,,Olympic Safi,Chabab Mohammédia,0,0,,,,,,,RSSSF,rsssf:maro2023:386 ogol:9346916,,data entre 20/04/2023 e 21/04/2023 (a página dá só o intervalo)
 2022-23-0191,2022/23,Fase única,,24,2023-05-03,,Wydad Casablanca,FAR Rabat,1,1,,,,,,,RSSSF,rsssf:maro2023:388 ogol:9346919,,
 2022-23-0192,2022/23,Fase única,,24,2023-05-03,,MAS Fès,Raja Casablanca,2,1,,,,,,,RSSSF,rsssf:maro2023:389 ogol:9346920,,
 2022-23-0193,2022/23,Fase única,,25,2023-05-04,,Moghreb Tétouan,Olympic Safi,2,1,,,,,,,RSSSF,rsssf:maro2023:393 ogol:9353760,,

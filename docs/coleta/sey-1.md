@@ -159,7 +159,7 @@ Gerado por `python coleta/sey-1/importar.py`. Pacote em `data/coleta/sey-1/pacot
 - A tabela do meio da temporada ("Table:", só com os pontos) fica de fora; o "Ascot - St. Michel" de 3/9 vem sem resultado e o "St Louis 2-0 [?]" de 24/10, sem o adversário: os dois ficam de fora.
 - jogos incompletos (só os resultados que a página traz)
 - a página traz a tabela final e 84 dos 112 resultados
-- abandonado/suspenso, sem valer — Saint Louis FC La Passe FC (1999-09-17): abd at 0-0 in 82' Replay Sep 21
+- abandonado/suspenso, sem valer — Saint Louis FC La Passe FC (1999-09-17): abd at 0-0 in 82' Replay Sep 21; data entre 17/09/1999 e 19/09/1999 (a página dá só o intervalo)
 
 ### 2000
 

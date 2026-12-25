@@ -43,10 +43,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-99-0006,1998/99,Fase única,,2,,,Fire Brigade SC,Police Club de Port-Louis,1,0,,,,,,,RSSSF,rsssf:mauri99:35,,
 1998-99-0007,1998/99,Fase única,,2,,,US Beau-Bassin/Rose Hill,Sunrise Flacq United,2,1,,,,,,,RSSSF,rsssf:mauri99:36,,
 1998-99-0008,1998/99,Fase única,,2,,,Entente RBBS/St. Martin,Faucon Flacq SC,1,1,,,,,,,RSSSF,rsssf:mauri99:37,,
-1998-99-0009,1998/99,Fase única,,3,1998-11-07,,Cadets Club,US Beau-Bassin/Rose Hill,2,1,,,,,,,RSSSF,rsssf:mauri99:41,,
-1998-99-0010,1998/99,Fase única,,3,1998-11-07,,Fire Brigade SC,Entente RBBS/St. Martin,3,1,,,,,,,RSSSF,rsssf:mauri99:42,,
-1998-99-0011,1998/99,Fase única,,3,1998-11-07,,Scouts Club,Faucon Flacq SC,2,0,,,,,,,RSSSF,rsssf:mauri99:43,,
-1998-99-0012,1998/99,Fase única,,3,1998-11-07,,Sunrise Flacq United,Police Club de Port-Louis,3,0,,,,,,,RSSSF,rsssf:mauri99:44,,
+1998-99-0009,1998/99,Fase única,,3,,,Cadets Club,US Beau-Bassin/Rose Hill,2,1,,,,,,,RSSSF,rsssf:mauri99:41,,data entre 07/11/1998 e 08/11/1998 (a página dá só o intervalo)
+1998-99-0010,1998/99,Fase única,,3,,,Fire Brigade SC,Entente RBBS/St. Martin,3,1,,,,,,,RSSSF,rsssf:mauri99:42,,data entre 07/11/1998 e 08/11/1998 (a página dá só o intervalo)
+1998-99-0011,1998/99,Fase única,,3,,,Scouts Club,Faucon Flacq SC,2,0,,,,,,,RSSSF,rsssf:mauri99:43,,data entre 07/11/1998 e 08/11/1998 (a página dá só o intervalo)
+1998-99-0012,1998/99,Fase única,,3,,,Sunrise Flacq United,Police Club de Port-Louis,3,0,,,,,,,RSSSF,rsssf:mauri99:44,,data entre 07/11/1998 e 08/11/1998 (a página dá só o intervalo)
 1998-99-0013,1998/99,Fase única,,4,,,Scouts Club,Police Club de Port-Louis,0,0,,,,,,,RSSSF,rsssf:mauri99:48,,
 1998-99-0014,1998/99,Fase única,,4,,,Sunrise Flacq United,Fire Brigade SC,3,0,,,,,,,RSSSF,rsssf:mauri99:49,,
 1998-99-0015,1998/99,Fase única,,4,,,Faucon Flacq SC,Cadets Club,2,0,,,,,,,RSSSF,rsssf:mauri99:50,,
@@ -79,30 +79,30 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-99-0042,1998/99,Fase única,,11,,,Scouts Club,Police Club de Port-Louis,5,1,,,,,,,RSSSF,rsssf:mauri99:98,,
 1998-99-0043,1998/99,Fase única,,11,,,Entente RBBS/St. Martin,Cadets Club,3,2,,,,,,,RSSSF,rsssf:mauri99:99,,
 1998-99-0044,1998/99,Fase única,,11,,,Fire Brigade SC,US Beau-Bassin/Rose Hill,3,1,,,,,,,RSSSF,rsssf:mauri99:100,,
-1998-99-0045,1998/99,Fase única,,12,1999-04-18,,Cadets Club,Faucon Flacq SC,2,1,,,,,,,RSSSF,rsssf:mauri99:104,,
-1998-99-0046,1998/99,Fase única,,12,1999-04-18,,Entente RBBS/St. Martin,Police Club de Port-Louis,7,1,,,,,,,RSSSF,rsssf:mauri99:105,,
-1998-99-0047,1998/99,Fase única,,12,1999-04-18,,Fire Brigade SC,Maurice Espoir,9,0,,,,,,,RSSSF,rsssf:mauri99:106,,
-1998-99-0048,1998/99,Fase única,,12,1999-04-18,,Sunrise Flacq United,US Beau-Bassin/Rose Hill,1,0,,,,,,,RSSSF,rsssf:mauri99:107,,
-1998-99-0049,1998/99,Fase única,,13,1999-04-23,,Police Club de Port-Louis,US Beau-Bassin/Rose Hill,1,1,,,,,,,RSSSF,rsssf:mauri99:111,,
-1998-99-0050,1998/99,Fase única,,13,1999-04-23,,Cadets Club,Maurice Espoir,3,2,,,,,,,RSSSF,rsssf:mauri99:112,,
-1998-99-0051,1998/99,Fase única,,13,1999-04-23,,Scouts Club,Faucon Flacq SC,2,1,,,,,,,RSSSF,rsssf:mauri99:113,,
-1998-99-0052,1998/99,Fase única,,13,1999-04-23,,Entente RBBS/St. Martin,Sunrise Flacq United,1,2,,,,,,,RSSSF,rsssf:mauri99:114,,
-1998-99-0053,1998/99,Fase única,,14,1999-04-30,,Fire Brigade SC,Entente RBBS/St. Martin,5,0,,,,,,,RSSSF,rsssf:mauri99:118,,
-1998-99-0054,1998/99,Fase única,,14,1999-04-30,,Faucon Flacq SC,Sunrise Flacq United,3,3,,,,,,,RSSSF,rsssf:mauri99:119,,
-1998-99-0055,1998/99,Fase única,,14,1999-04-30,,Scouts Club,US Beau-Bassin/Rose Hill,2,1,,,,,,,RSSSF,rsssf:mauri99:120,,
-1998-99-0056,1998/99,Fase única,,14,1999-04-30,,Cadets Club,Police Club de Port-Louis,2,0,,,,,,,RSSSF,rsssf:mauri99:121,,
-1998-99-0057,1998/99,Fase única,,15,1999-05-08,,Fire Brigade SC,Sunrise Flacq United,6,1,,,,,,,RSSSF,rsssf:mauri99:125,,
-1998-99-0058,1998/99,Fase única,,15,1999-05-08,,Scouts Club,Entente RBBS/St. Martin,7,2,,,,,,,RSSSF,rsssf:mauri99:126,,
-1998-99-0059,1998/99,Fase única,,15,1999-05-08,,Police Club de Port-Louis,Faucon Flacq SC,2,1,,,,,,,RSSSF,rsssf:mauri99:127,,
-1998-99-0060,1998/99,Fase única,,15,1999-05-08,,US Beau-Bassin/Rose Hill,Maurice Espoir,3,2,,,,,,,RSSSF,rsssf:mauri99:128,,
-1998-99-0061,1998/99,Fase única,,16,1999-05-12,,Scouts Club,Cadets Club,8,0,,,,,,,RSSSF,rsssf:mauri99:132,,
-1998-99-0062,1998/99,Fase única,,16,1999-05-12,,Fire Brigade SC,Police Club de Port-Louis,2,1,,,,,,,RSSSF,rsssf:mauri99:133,,
-1998-99-0063,1998/99,Fase única,,16,1999-05-12,,US Beau-Bassin/Rose Hill,Faucon Flacq SC,7,1,,,,,,,RSSSF,rsssf:mauri99:134,,
-1998-99-0064,1998/99,Fase única,,16,1999-05-12,,Entente RBBS/St. Martin,Maurice Espoir,1,0,,,,,,,RSSSF,rsssf:mauri99:135,,
-1998-99-0065,1998/99,Fase única,,17,1999-05-15,,Scouts Club,Sunrise Flacq United,1,1,,,,,,,RSSSF,rsssf:mauri99:139,,
-1998-99-0066,1998/99,Fase única,,17,1999-05-15,,Fire Brigade SC,Cadets Club,4,1,,,,,,,RSSSF,rsssf:mauri99:140,,
-1998-99-0067,1998/99,Fase única,,17,1999-05-15,,Entente RBBS/St. Martin,Faucon Flacq SC,2,0,,,,,,,RSSSF,rsssf:mauri99:141,,
-1998-99-0068,1998/99,Fase única,,17,1999-05-15,,Police Club de Port-Louis,Maurice Espoir,1,1,,,,,,,RSSSF,rsssf:mauri99:142,,
+1998-99-0045,1998/99,Fase única,,12,,,Cadets Club,Faucon Flacq SC,2,1,,,,,,,RSSSF,rsssf:mauri99:104,,data entre 18/04/1999 e 19/04/1999 (a página dá só o intervalo)
+1998-99-0046,1998/99,Fase única,,12,,,Entente RBBS/St. Martin,Police Club de Port-Louis,7,1,,,,,,,RSSSF,rsssf:mauri99:105,,data entre 18/04/1999 e 19/04/1999 (a página dá só o intervalo)
+1998-99-0047,1998/99,Fase única,,12,,,Fire Brigade SC,Maurice Espoir,9,0,,,,,,,RSSSF,rsssf:mauri99:106,,data entre 18/04/1999 e 19/04/1999 (a página dá só o intervalo)
+1998-99-0048,1998/99,Fase única,,12,,,Sunrise Flacq United,US Beau-Bassin/Rose Hill,1,0,,,,,,,RSSSF,rsssf:mauri99:107,,data entre 18/04/1999 e 19/04/1999 (a página dá só o intervalo)
+1998-99-0049,1998/99,Fase única,,13,,,Police Club de Port-Louis,US Beau-Bassin/Rose Hill,1,1,,,,,,,RSSSF,rsssf:mauri99:111,,data entre 23/04/1999 e 25/04/1999 (a página dá só o intervalo)
+1998-99-0050,1998/99,Fase única,,13,,,Cadets Club,Maurice Espoir,3,2,,,,,,,RSSSF,rsssf:mauri99:112,,data entre 23/04/1999 e 25/04/1999 (a página dá só o intervalo)
+1998-99-0051,1998/99,Fase única,,13,,,Scouts Club,Faucon Flacq SC,2,1,,,,,,,RSSSF,rsssf:mauri99:113,,data entre 23/04/1999 e 25/04/1999 (a página dá só o intervalo)
+1998-99-0052,1998/99,Fase única,,13,,,Entente RBBS/St. Martin,Sunrise Flacq United,1,2,,,,,,,RSSSF,rsssf:mauri99:114,,data entre 23/04/1999 e 25/04/1999 (a página dá só o intervalo)
+1998-99-0053,1998/99,Fase única,,14,,,Fire Brigade SC,Entente RBBS/St. Martin,5,0,,,,,,,RSSSF,rsssf:mauri99:118,,data entre 30/04/1999 e 01/05/1999 (a página dá só o intervalo)
+1998-99-0054,1998/99,Fase única,,14,,,Faucon Flacq SC,Sunrise Flacq United,3,3,,,,,,,RSSSF,rsssf:mauri99:119,,data entre 30/04/1999 e 01/05/1999 (a página dá só o intervalo)
+1998-99-0055,1998/99,Fase única,,14,,,Scouts Club,US Beau-Bassin/Rose Hill,2,1,,,,,,,RSSSF,rsssf:mauri99:120,,data entre 30/04/1999 e 01/05/1999 (a página dá só o intervalo)
+1998-99-0056,1998/99,Fase única,,14,,,Cadets Club,Police Club de Port-Louis,2,0,,,,,,,RSSSF,rsssf:mauri99:121,,data entre 30/04/1999 e 01/05/1999 (a página dá só o intervalo)
+1998-99-0057,1998/99,Fase única,,15,,,Fire Brigade SC,Sunrise Flacq United,6,1,,,,,,,RSSSF,rsssf:mauri99:125,,data entre 08/05/1999 e 09/05/1999 (a página dá só o intervalo)
+1998-99-0058,1998/99,Fase única,,15,,,Scouts Club,Entente RBBS/St. Martin,7,2,,,,,,,RSSSF,rsssf:mauri99:126,,data entre 08/05/1999 e 09/05/1999 (a página dá só o intervalo)
+1998-99-0059,1998/99,Fase única,,15,,,Police Club de Port-Louis,Faucon Flacq SC,2,1,,,,,,,RSSSF,rsssf:mauri99:127,,data entre 08/05/1999 e 09/05/1999 (a página dá só o intervalo)
+1998-99-0060,1998/99,Fase única,,15,,,US Beau-Bassin/Rose Hill,Maurice Espoir,3,2,,,,,,,RSSSF,rsssf:mauri99:128,,data entre 08/05/1999 e 09/05/1999 (a página dá só o intervalo)
+1998-99-0061,1998/99,Fase única,,16,,,Scouts Club,Cadets Club,8,0,,,,,,,RSSSF,rsssf:mauri99:132,,data entre 12/05/1999 e 13/05/1999 (a página dá só o intervalo)
+1998-99-0062,1998/99,Fase única,,16,,,Fire Brigade SC,Police Club de Port-Louis,2,1,,,,,,,RSSSF,rsssf:mauri99:133,,data entre 12/05/1999 e 13/05/1999 (a página dá só o intervalo)
+1998-99-0063,1998/99,Fase única,,16,,,US Beau-Bassin/Rose Hill,Faucon Flacq SC,7,1,,,,,,,RSSSF,rsssf:mauri99:134,,data entre 12/05/1999 e 13/05/1999 (a página dá só o intervalo)
+1998-99-0064,1998/99,Fase única,,16,,,Entente RBBS/St. Martin,Maurice Espoir,1,0,,,,,,,RSSSF,rsssf:mauri99:135,,data entre 12/05/1999 e 13/05/1999 (a página dá só o intervalo)
+1998-99-0065,1998/99,Fase única,,17,,,Scouts Club,Sunrise Flacq United,1,1,,,,,,,RSSSF,rsssf:mauri99:139,,data entre 15/05/1999 e 16/05/1999 (a página dá só o intervalo)
+1998-99-0066,1998/99,Fase única,,17,,,Fire Brigade SC,Cadets Club,4,1,,,,,,,RSSSF,rsssf:mauri99:140,,data entre 15/05/1999 e 16/05/1999 (a página dá só o intervalo)
+1998-99-0067,1998/99,Fase única,,17,,,Entente RBBS/St. Martin,Faucon Flacq SC,2,0,,,,,,,RSSSF,rsssf:mauri99:141,,data entre 15/05/1999 e 16/05/1999 (a página dá só o intervalo)
+1998-99-0068,1998/99,Fase única,,17,,,Police Club de Port-Louis,Maurice Espoir,1,1,,,,,,,RSSSF,rsssf:mauri99:142,,data entre 15/05/1999 e 16/05/1999 (a página dá só o intervalo)
 1998-99-0069,1998/99,Fase única,,18,,,Fire Brigade SC,Scouts Club,1,0,,,,,,,RSSSF,rsssf:mauri99:146,,
 1998-99-0070,1998/99,Fase única,,18,,,Sunrise Flacq United,Cadets Club,6,3,,,,,,,RSSSF,rsssf:mauri99:147,,
 1998-99-0071,1998/99,Fase única,,18,,,US Beau-Bassin/Rose Hill,Entente RBBS/St. Martin,1,1,,,,,,,RSSSF,rsssf:mauri99:148,,(0-0?)
@@ -285,12 +285,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-0065,2002,Fase única,,11,2002-06-23,,Pamplemousses SC,AS Quatre-Bornes,1,2,,,,,,,RSSSF,rsssf:mauri02:140,,
 2002-0066,2002,Fase única,,11,2002-06-23,,Grand Port United,Curepipe Starlight SC,1,1,,,,,,,RSSSF,rsssf:mauri02:141,,
 2002-0067,2002,Fase única,,11,2002-06-23,,AS Rivière du Rempart,Maurice Espoir,0,1,,,,,,,RSSSF,rsssf:mauri02:142,,
-2002-0068,2002,Fase única,,12,2002-07-06,,AS Rivière du Rempart,Faucon Flacq SC,0,0,,,,,,,RSSSF,rsssf:mauri02:145,,
-2002-0069,2002,Fase única,,12,2002-07-06,,AS Port-Louis 2000,AS Vacoas-Phoenix,4,2,,,,,,,RSSSF,rsssf:mauri02:146,,
-2002-0070,2002,Fase única,,12,2002-07-06,,US Beau-Bassin/Rose Hill,Maurice Espoir,1,1,,,,,,,RSSSF,rsssf:mauri02:147,,
-2002-0071,2002,Fase única,,12,2002-07-06,,Savanne SC,AS Quatre-Bornes,3,2,,,,,,,RSSSF,rsssf:mauri02:148,,
-2002-0072,2002,Fase única,,12,2002-07-06,,Olympique de Moka,Curepipe Starlight SC,1,0,,,,,,,RSSSF,rsssf:mauri02:149,,
-2002-0073,2002,Fase única,,12,2002-07-06,,Grand Port United,Pamplemousses SC,0,0,,,,,,,RSSSF,rsssf:mauri02:150,,
+2002-0068,2002,Fase única,,12,,,AS Rivière du Rempart,Faucon Flacq SC,0,0,,,,,,,RSSSF,rsssf:mauri02:145,,data entre 06/07/2002 e 07/07/2002 (a página dá só o intervalo)
+2002-0069,2002,Fase única,,12,,,AS Port-Louis 2000,AS Vacoas-Phoenix,4,2,,,,,,,RSSSF,rsssf:mauri02:146,,data entre 06/07/2002 e 07/07/2002 (a página dá só o intervalo)
+2002-0070,2002,Fase única,,12,,,US Beau-Bassin/Rose Hill,Maurice Espoir,1,1,,,,,,,RSSSF,rsssf:mauri02:147,,data entre 06/07/2002 e 07/07/2002 (a página dá só o intervalo)
+2002-0071,2002,Fase única,,12,,,Savanne SC,AS Quatre-Bornes,3,2,,,,,,,RSSSF,rsssf:mauri02:148,,data entre 06/07/2002 e 07/07/2002 (a página dá só o intervalo)
+2002-0072,2002,Fase única,,12,,,Olympique de Moka,Curepipe Starlight SC,1,0,,,,,,,RSSSF,rsssf:mauri02:149,,data entre 06/07/2002 e 07/07/2002 (a página dá só o intervalo)
+2002-0073,2002,Fase única,,12,,,Grand Port United,Pamplemousses SC,0,0,,,,,,,RSSSF,rsssf:mauri02:150,,data entre 06/07/2002 e 07/07/2002 (a página dá só o intervalo)
 2002-0074,2002,Fase única,,13,2002-07-13,,Curepipe Starlight SC,Pamplemousses SC,2,2,,,,,,,RSSSF,rsssf:mauri02:154,,
 2002-0075,2002,Fase única,,13,2002-07-14,,AS Quatre-Bornes,AS Port-Louis 2000,0,3,,,,,,,RSSSF,rsssf:mauri02:156,,
 2002-0076,2002,Fase única,,13,2002-07-14,,AS Vacoas-Phoenix,Olympique de Moka,4,2,,,,,,,RSSSF,rsssf:mauri02:157,,
@@ -435,12 +435,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-04-0016,2003/04,Fase única,,3,2003-10-26,,AS Port-Louis 2000,Grand Port United,0,0,,,,,,,RSSSF,rsssf:mauri04:58,,
 2003-04-0017,2003/04,Fase única,,3,2003-10-26,,Savanne SC,US Beau-Bassin/Rose Hill,0,2,,,,,,,RSSSF,rsssf:mauri04:59,,
 2003-04-0018,2003/04,Fase única,,3,2003-10-26,,Faucon Flacq SC,Pamplemousses SC,1,1,,,,,,,RSSSF,rsssf:mauri04:60,,
-2003-04-0019,2003/04,Fase única,,4,2003-11-01,,Maurice Espoir,AS Vacoas-Phoenix,0,0,,,,,,,RSSSF,rsssf:mauri04:63,,
-2003-04-0020,2003/04,Fase única,,4,2003-11-01,,Curepipe Starlight SC,Faucon Flacq SC,1,3,,,,,,,RSSSF,rsssf:mauri04:64,,
-2003-04-0021,2003/04,Fase única,,4,2003-11-01,,Sodnac Quatre-Bornes United,Olympique de Moka,1,2,,,,,,,RSSSF,rsssf:mauri04:65,,
-2003-04-0022,2003/04,Fase única,,4,2003-11-01,,US Beau-Bassin/Rose Hill,AS Rivière du Rempart,1,0,,,,,,,RSSSF,rsssf:mauri04:66,,
-2003-04-0023,2003/04,Fase única,,4,2003-11-01,,Grand Port United,Savanne SC,0,2,,,,,,,RSSSF,rsssf:mauri04:67,,
-2003-04-0024,2003/04,Fase única,,4,2003-11-01,,Pamplemousses SC,AS Port-Louis 2000,1,1,,,,,,,RSSSF,rsssf:mauri04:68,,
+2003-04-0019,2003/04,Fase única,,4,,,Maurice Espoir,AS Vacoas-Phoenix,0,0,,,,,,,RSSSF,rsssf:mauri04:63,,data entre 01/11/2003 e 02/11/2003 (a página dá só o intervalo)
+2003-04-0020,2003/04,Fase única,,4,,,Curepipe Starlight SC,Faucon Flacq SC,1,3,,,,,,,RSSSF,rsssf:mauri04:64,,data entre 01/11/2003 e 02/11/2003 (a página dá só o intervalo)
+2003-04-0021,2003/04,Fase única,,4,,,Sodnac Quatre-Bornes United,Olympique de Moka,1,2,,,,,,,RSSSF,rsssf:mauri04:65,,data entre 01/11/2003 e 02/11/2003 (a página dá só o intervalo)
+2003-04-0022,2003/04,Fase única,,4,,,US Beau-Bassin/Rose Hill,AS Rivière du Rempart,1,0,,,,,,,RSSSF,rsssf:mauri04:66,,data entre 01/11/2003 e 02/11/2003 (a página dá só o intervalo)
+2003-04-0023,2003/04,Fase única,,4,,,Grand Port United,Savanne SC,0,2,,,,,,,RSSSF,rsssf:mauri04:67,,data entre 01/11/2003 e 02/11/2003 (a página dá só o intervalo)
+2003-04-0024,2003/04,Fase única,,4,,,Pamplemousses SC,AS Port-Louis 2000,1,1,,,,,,,RSSSF,rsssf:mauri04:68,,data entre 01/11/2003 e 02/11/2003 (a página dá só o intervalo)
 2003-04-0025,2003/04,Fase única,,5,2003-11-09,,AS Rivière du Rempart,Grand Port United,0,3,,,,,,,RSSSF,rsssf:mauri04:72,,
 2003-04-0026,2003/04,Fase única,,5,2004-01-17,,Curepipe Starlight SC,Sodnac Quatre-Bornes United,3,1,,,,,,,RSSSF,rsssf:mauri04:74,,
 2003-04-0027,2003/04,Fase única,,5,2004-01-17,,Olympique de Moka,Maurice Espoir,0,0,,,,,,,RSSSF,rsssf:mauri04:75,,

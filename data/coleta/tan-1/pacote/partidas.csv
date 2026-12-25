@@ -502,64 +502,64 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0010,2001,Primeira fase,B,1,2001-02-21,,Simba,Tukuyu Stars,2,1,,,,,,,RSSSF,rsssf:tanz01:74,,
 2001-0011,2001,Primeira fase,B,1,2001-02-21,,Arusha FC,Coastal Union,0,1,,,,,,,RSSSF,rsssf:tanz01:75,,
 2001-0012,2001,Primeira fase,B,1,2001-02-21,,Mji Mpwapwa,KJ44 Karume Rangers,0,0,,,,,,,RSSSF,rsssf:tanz01:76,,inferred
-2001-0013,2001,Primeira fase,A,2,2001-02-24,,Reli Morogoro,Singida United,1,1,,,,,,,RSSSF,rsssf:tanz01:80,,
-2001-0014,2001,Primeira fase,A,2,2001-02-24,,Young Africans,Tanzania Prisons,1,1,,,,,,,RSSSF,rsssf:tanz01:81,,
-2001-0015,2001,Primeira fase,A,2,2001-02-24,,Lipuli,Kariakoo,0,1,,,,,,,RSSSF,rsssf:tanz01:82,,
-2001-0016,2001,Primeira fase,A,2,2001-02-24,,KJ977 Meru Warriors,CDA Dodoma,2,2,,,,,,,RSSSF,rsssf:tanz01:83,,
-2001-0017,2001,Primeira fase,A,2,2001-02-24,,Kagera Stars,Kahama United,,,,,n/p,,,,RSSSF,rsssf:tanz01:84,,jogo anulado (1-1); annulled; o Kagera Stars foi excluído por não comparecer a 3 jogos; todos os seus jogos foram anulados
-2001-0018,2001,Primeira fase,A,2,2001-02-24,,Pamba,Moro United,1,4,,,,,,,RSSSF,rsssf:tanz01:85,,
-2001-0019,2001,Primeira fase,B,2,2001-02-24,,Milambo,Mtibwa Sugar,2,3,,,,,,,RSSSF,rsssf:tanz01:87,,
-2001-0020,2001,Primeira fase,B,2,2001-02-24,,Nazareth,Simba,0,1,,,,,,,RSSSF,rsssf:tanz01:88,,
-2001-0021,2001,Primeira fase,B,2,2001-02-24,,Coastal Union,Tukuyu Stars,1,1,,,,,,,RSSSF,rsssf:tanz01:89,,
-2001-0022,2001,Primeira fase,B,2,2001-02-24,,Arusha FC,KJ44 Karume Rangers,2,3,,,,,,,RSSSF,rsssf:tanz01:90,,
-2001-0023,2001,Primeira fase,B,2,2001-02-24,,Maji Maji,Mji Mpwapwa,2,1,,,,,,,RSSSF,rsssf:tanz01:91,,inferred
-2001-0024,2001,Primeira fase,B,2,2001-02-24,,Bandari,Toto Africans,1,2,,,,,,,RSSSF,rsssf:tanz01:92,,inferred
-2001-0025,2001,Primeira fase,A,3,2001-02-28,,Young Africans,Kariakoo,3,0,,,,,,,RSSSF,rsssf:tanz01:96,,
-2001-0026,2001,Primeira fase,A,3,2001-02-28,,CDA Dodoma,Singida United,1,0,,,,,,,RSSSF,rsssf:tanz01:97,,
-2001-0027,2001,Primeira fase,A,3,2001-02-28,,Kagera Stars,Reli Morogoro,,,,,n/p,,,,RSSSF,rsssf:tanz01:98,,jogo anulado (0-2); annulled; o Kagera Stars foi excluído por não comparecer a 3 jogos; todos os seus jogos foram anulados
-2001-0028,2001,Primeira fase,A,3,2001-02-28,,Kahama United,Moro United,1,1,,,,,,,RSSSF,rsssf:tanz01:99,,
-2001-0029,2001,Primeira fase,A,3,2001-02-28,,Pamba,Lipuli,3,0,,,,,,,RSSSF,rsssf:tanz01:100,,
-2001-0030,2001,Primeira fase,A,3,2001-02-28,,KJ977 Meru Warriors,Tanzania Prisons,0,0,,,,,,,RSSSF,rsssf:tanz01:101,,
-2001-0031,2001,Primeira fase,B,3,2001-02-28,,Nazareth,Mji Mpwapwa,3,1,,,,,,,RSSSF,rsssf:tanz01:103,,inferred
-2001-0032,2001,Primeira fase,B,3,2001-02-28,,Coastal Union,KJ44 Karume Rangers,2,1,,,,,,,RSSSF,rsssf:tanz01:104,,
-2001-0033,2001,Primeira fase,B,3,2001-02-28,,Maji Maji,Simba,0,2,,,,,,,RSSSF,rsssf:tanz01:105,,
-2001-0034,2001,Primeira fase,B,3,2001-02-28,,Milambo,Toto Africans,1,0,,,,,,,RSSSF,rsssf:tanz01:106,,
-2001-0035,2001,Primeira fase,B,3,2001-02-28,,Mtibwa Sugar,Bandari,4,3,,,,,,,RSSSF,rsssf:tanz01:107,,3-2?
-2001-0036,2001,Primeira fase,B,3,2001-02-28,,Arusha FC,Tukuyu Stars,1,0,,,,,,,RSSSF,rsssf:tanz01:108,,
-2001-0037,2001,Primeira fase,A,4,2001-03-03,,Kahama United,Tanzania Prisons,1,1,,,,,,,RSSSF,rsssf:tanz01:112,,
-2001-0038,2001,Primeira fase,A,4,2001-03-03,,Kariakoo,KJ977 Meru Warriors,4,1,,,,,,,RSSSF,rsssf:tanz01:113,,
-2001-0039,2001,Primeira fase,A,4,2001-03-03,,Kagera Stars,Lipuli,,,,,n/p,,,,RSSSF,rsssf:tanz01:114,,jogo anulado (0-1); annulled; o Kagera Stars foi excluído por não comparecer a 3 jogos; todos os seus jogos foram anulados
-2001-0040,2001,Primeira fase,A,4,2001-03-03,,Singida United,Moro United,0,1,,,,,,,RSSSF,rsssf:tanz01:115,,
-2001-0041,2001,Primeira fase,A,4,2001-03-03,,CDA Dodoma,Young Africans,2,1,,,,,,,RSSSF,rsssf:tanz01:116,,
-2001-0042,2001,Primeira fase,A,4,2001-03-03,,Pamba,Reli Morogoro,2,1,,,,,,,RSSSF,rsssf:tanz01:117,,
-2001-0043,2001,Primeira fase,B,4,2001-03-03,,Simba,Milambo,6,0,,,,,,,RSSSF,rsssf:tanz01:119,,
-2001-0044,2001,Primeira fase,B,4,2001-03-03,,Bandari,Arusha FC,2,0,,,awd,,,,RSSSF,rsssf:tanz01:120,,decidido fora de campo; awarded 2-0 in April
-2001-0045,2001,Primeira fase,B,4,2001-03-03,,Tukuyu Stars,Mji Mpwapwa,3,0,,,,,,,RSSSF,rsssf:tanz01:121,,inferred
-2001-0046,2001,Primeira fase,B,4,2001-03-03,,Mtibwa Sugar,Maji Maji,1,0,,,,,,,RSSSF,rsssf:tanz01:122,,
-2001-0047,2001,Primeira fase,B,4,2001-03-03,,Coastal Union,Toto Africans,0,0,,,,,,,RSSSF,rsssf:tanz01:123,,
-2001-0048,2001,Primeira fase,B,4,2001-03-03,,Nazareth,KJ44 Karume Rangers,1,0,,,,,,,RSSSF,rsssf:tanz01:124,,
-2001-0049,2001,Primeira fase,A,5,2001-03-07,,Reli Morogoro,Young Africans,0,1,,,,,,,RSSSF,rsssf:tanz01:128,,
-2001-0050,2001,Primeira fase,A,5,2001-03-07,,Singida United,Kahama United,2,2,,,,,,,RSSSF,rsssf:tanz01:129,,
-2001-0051,2001,Primeira fase,A,5,2001-03-07,,Moro United,KJ977 Meru Warriors,1,1,,,,,,,RSSSF,rsssf:tanz01:130,,
-2001-0052,2001,Primeira fase,A,5,2001-03-07,,CDA Dodoma,Lipuli,1,1,,,,,,,RSSSF,rsssf:tanz01:131,,
-2001-0053,2001,Primeira fase,A,5,2001-03-07,,Tanzania Prisons,Kagera Stars,,,,,n/p,,,,RSSSF,rsssf:tanz01:132,,jogo anulado (6-0); annulled; o Kagera Stars foi excluído por não comparecer a 3 jogos; todos os seus jogos foram anulados
-2001-0054,2001,Primeira fase,B,5,2001-03-07,,Coastal Union,Maji Maji,2,1,,,,,,,RSSSF,rsssf:tanz01:135,,
-2001-0055,2001,Primeira fase,B,5,2001-03-07,,Tukuyu Stars,Milambo,4,2,,,,,,,RSSSF,rsssf:tanz01:136,,"inferred; 1-3?, 3-2?"
-2001-0056,2001,Primeira fase,B,5,2001-03-07,,Bandari,KJ44 Karume Rangers,4,1,,,,,,,RSSSF,rsssf:tanz01:137,,
-2001-0057,2001,Primeira fase,B,5,2001-03-07,,Simba,Arusha FC,5,0,,,,,,,RSSSF,rsssf:tanz01:138,,
-2001-0058,2001,Primeira fase,B,5,2001-03-07,,Mtibwa Sugar,Nazareth,,,,,abd,,,,RSSSF,rsssf:tanz01:139,,abandonado ou suspenso; não vale na tabela; abd at 0-0 in 58' due to rain
-2001-0059,2001,Primeira fase,B,5,2001-03-07,,Mji Mpwapwa,Toto Africans,2,1,,,,,,,RSSSF,rsssf:tanz01:140,,inferred
+2001-0013,2001,Primeira fase,A,2,,,Reli Morogoro,Singida United,1,1,,,,,,,RSSSF,rsssf:tanz01:80,,data entre 24/02/2001 e 25/02/2001 (a página dá só o intervalo)
+2001-0014,2001,Primeira fase,A,2,,,Young Africans,Tanzania Prisons,1,1,,,,,,,RSSSF,rsssf:tanz01:81,,data entre 24/02/2001 e 25/02/2001 (a página dá só o intervalo)
+2001-0015,2001,Primeira fase,A,2,,,Lipuli,Kariakoo,0,1,,,,,,,RSSSF,rsssf:tanz01:82,,data entre 24/02/2001 e 25/02/2001 (a página dá só o intervalo)
+2001-0016,2001,Primeira fase,A,2,,,KJ977 Meru Warriors,CDA Dodoma,2,2,,,,,,,RSSSF,rsssf:tanz01:83,,data entre 24/02/2001 e 25/02/2001 (a página dá só o intervalo)
+2001-0017,2001,Primeira fase,A,2,,,Kagera Stars,Kahama United,,,,,n/p,,,,RSSSF,rsssf:tanz01:84,,jogo anulado (1-1); annulled; data entre 24/02/2001 e 25/02/2001 (a página dá só o intervalo); o Kagera Stars foi excluído por não comparecer a 3 jogos; todos os seus jogos foram anulados
+2001-0018,2001,Primeira fase,A,2,,,Pamba,Moro United,1,4,,,,,,,RSSSF,rsssf:tanz01:85,,data entre 24/02/2001 e 25/02/2001 (a página dá só o intervalo)
+2001-0019,2001,Primeira fase,B,2,,,Milambo,Mtibwa Sugar,2,3,,,,,,,RSSSF,rsssf:tanz01:87,,data entre 24/02/2001 e 25/02/2001 (a página dá só o intervalo)
+2001-0020,2001,Primeira fase,B,2,,,Nazareth,Simba,0,1,,,,,,,RSSSF,rsssf:tanz01:88,,data entre 24/02/2001 e 25/02/2001 (a página dá só o intervalo)
+2001-0021,2001,Primeira fase,B,2,,,Coastal Union,Tukuyu Stars,1,1,,,,,,,RSSSF,rsssf:tanz01:89,,data entre 24/02/2001 e 25/02/2001 (a página dá só o intervalo)
+2001-0022,2001,Primeira fase,B,2,,,Arusha FC,KJ44 Karume Rangers,2,3,,,,,,,RSSSF,rsssf:tanz01:90,,data entre 24/02/2001 e 25/02/2001 (a página dá só o intervalo)
+2001-0023,2001,Primeira fase,B,2,,,Maji Maji,Mji Mpwapwa,2,1,,,,,,,RSSSF,rsssf:tanz01:91,,inferred; data entre 24/02/2001 e 25/02/2001 (a página dá só o intervalo)
+2001-0024,2001,Primeira fase,B,2,,,Bandari,Toto Africans,1,2,,,,,,,RSSSF,rsssf:tanz01:92,,inferred; data entre 24/02/2001 e 25/02/2001 (a página dá só o intervalo)
+2001-0025,2001,Primeira fase,A,3,,,Young Africans,Kariakoo,3,0,,,,,,,RSSSF,rsssf:tanz01:96,,data entre 28/02/2001 e 01/03/2001 (a página dá só o intervalo)
+2001-0026,2001,Primeira fase,A,3,,,CDA Dodoma,Singida United,1,0,,,,,,,RSSSF,rsssf:tanz01:97,,data entre 28/02/2001 e 01/03/2001 (a página dá só o intervalo)
+2001-0027,2001,Primeira fase,A,3,,,Kagera Stars,Reli Morogoro,,,,,n/p,,,,RSSSF,rsssf:tanz01:98,,jogo anulado (0-2); annulled; data entre 28/02/2001 e 01/03/2001 (a página dá só o intervalo); o Kagera Stars foi excluído por não comparecer a 3 jogos; todos os seus jogos foram anulados
+2001-0028,2001,Primeira fase,A,3,,,Kahama United,Moro United,1,1,,,,,,,RSSSF,rsssf:tanz01:99,,data entre 28/02/2001 e 01/03/2001 (a página dá só o intervalo)
+2001-0029,2001,Primeira fase,A,3,,,Pamba,Lipuli,3,0,,,,,,,RSSSF,rsssf:tanz01:100,,data entre 28/02/2001 e 01/03/2001 (a página dá só o intervalo)
+2001-0030,2001,Primeira fase,A,3,,,KJ977 Meru Warriors,Tanzania Prisons,0,0,,,,,,,RSSSF,rsssf:tanz01:101,,data entre 28/02/2001 e 01/03/2001 (a página dá só o intervalo)
+2001-0031,2001,Primeira fase,B,3,,,Nazareth,Mji Mpwapwa,3,1,,,,,,,RSSSF,rsssf:tanz01:103,,inferred; data entre 28/02/2001 e 01/03/2001 (a página dá só o intervalo)
+2001-0032,2001,Primeira fase,B,3,,,Coastal Union,KJ44 Karume Rangers,2,1,,,,,,,RSSSF,rsssf:tanz01:104,,data entre 28/02/2001 e 01/03/2001 (a página dá só o intervalo)
+2001-0033,2001,Primeira fase,B,3,,,Maji Maji,Simba,0,2,,,,,,,RSSSF,rsssf:tanz01:105,,data entre 28/02/2001 e 01/03/2001 (a página dá só o intervalo)
+2001-0034,2001,Primeira fase,B,3,,,Milambo,Toto Africans,1,0,,,,,,,RSSSF,rsssf:tanz01:106,,data entre 28/02/2001 e 01/03/2001 (a página dá só o intervalo)
+2001-0035,2001,Primeira fase,B,3,,,Mtibwa Sugar,Bandari,4,3,,,,,,,RSSSF,rsssf:tanz01:107,,3-2?; data entre 28/02/2001 e 01/03/2001 (a página dá só o intervalo)
+2001-0036,2001,Primeira fase,B,3,,,Arusha FC,Tukuyu Stars,1,0,,,,,,,RSSSF,rsssf:tanz01:108,,data entre 28/02/2001 e 01/03/2001 (a página dá só o intervalo)
+2001-0037,2001,Primeira fase,A,4,,,Kahama United,Tanzania Prisons,1,1,,,,,,,RSSSF,rsssf:tanz01:112,,data entre 03/03/2001 e 04/03/2001 (a página dá só o intervalo)
+2001-0038,2001,Primeira fase,A,4,,,Kariakoo,KJ977 Meru Warriors,4,1,,,,,,,RSSSF,rsssf:tanz01:113,,data entre 03/03/2001 e 04/03/2001 (a página dá só o intervalo)
+2001-0039,2001,Primeira fase,A,4,,,Kagera Stars,Lipuli,,,,,n/p,,,,RSSSF,rsssf:tanz01:114,,jogo anulado (0-1); annulled; data entre 03/03/2001 e 04/03/2001 (a página dá só o intervalo); o Kagera Stars foi excluído por não comparecer a 3 jogos; todos os seus jogos foram anulados
+2001-0040,2001,Primeira fase,A,4,,,Singida United,Moro United,0,1,,,,,,,RSSSF,rsssf:tanz01:115,,data entre 03/03/2001 e 04/03/2001 (a página dá só o intervalo)
+2001-0041,2001,Primeira fase,A,4,,,CDA Dodoma,Young Africans,2,1,,,,,,,RSSSF,rsssf:tanz01:116,,data entre 03/03/2001 e 04/03/2001 (a página dá só o intervalo)
+2001-0042,2001,Primeira fase,A,4,,,Pamba,Reli Morogoro,2,1,,,,,,,RSSSF,rsssf:tanz01:117,,data entre 03/03/2001 e 04/03/2001 (a página dá só o intervalo)
+2001-0043,2001,Primeira fase,B,4,,,Simba,Milambo,6,0,,,,,,,RSSSF,rsssf:tanz01:119,,data entre 03/03/2001 e 04/03/2001 (a página dá só o intervalo)
+2001-0044,2001,Primeira fase,B,4,,,Bandari,Arusha FC,2,0,,,awd,,,,RSSSF,rsssf:tanz01:120,,decidido fora de campo; awarded 2-0 in April; data entre 03/03/2001 e 04/03/2001 (a página dá só o intervalo)
+2001-0045,2001,Primeira fase,B,4,,,Tukuyu Stars,Mji Mpwapwa,3,0,,,,,,,RSSSF,rsssf:tanz01:121,,inferred; data entre 03/03/2001 e 04/03/2001 (a página dá só o intervalo)
+2001-0046,2001,Primeira fase,B,4,,,Mtibwa Sugar,Maji Maji,1,0,,,,,,,RSSSF,rsssf:tanz01:122,,data entre 03/03/2001 e 04/03/2001 (a página dá só o intervalo)
+2001-0047,2001,Primeira fase,B,4,,,Coastal Union,Toto Africans,0,0,,,,,,,RSSSF,rsssf:tanz01:123,,data entre 03/03/2001 e 04/03/2001 (a página dá só o intervalo)
+2001-0048,2001,Primeira fase,B,4,,,Nazareth,KJ44 Karume Rangers,1,0,,,,,,,RSSSF,rsssf:tanz01:124,,data entre 03/03/2001 e 04/03/2001 (a página dá só o intervalo)
+2001-0049,2001,Primeira fase,A,5,,,Reli Morogoro,Young Africans,0,1,,,,,,,RSSSF,rsssf:tanz01:128,,data entre 07/03/2001 e 08/03/2001 (a página dá só o intervalo)
+2001-0050,2001,Primeira fase,A,5,,,Singida United,Kahama United,2,2,,,,,,,RSSSF,rsssf:tanz01:129,,data entre 07/03/2001 e 08/03/2001 (a página dá só o intervalo)
+2001-0051,2001,Primeira fase,A,5,,,Moro United,KJ977 Meru Warriors,1,1,,,,,,,RSSSF,rsssf:tanz01:130,,data entre 07/03/2001 e 08/03/2001 (a página dá só o intervalo)
+2001-0052,2001,Primeira fase,A,5,,,CDA Dodoma,Lipuli,1,1,,,,,,,RSSSF,rsssf:tanz01:131,,data entre 07/03/2001 e 08/03/2001 (a página dá só o intervalo)
+2001-0053,2001,Primeira fase,A,5,,,Tanzania Prisons,Kagera Stars,,,,,n/p,,,,RSSSF,rsssf:tanz01:132,,jogo anulado (6-0); annulled; data entre 07/03/2001 e 08/03/2001 (a página dá só o intervalo); o Kagera Stars foi excluído por não comparecer a 3 jogos; todos os seus jogos foram anulados
+2001-0054,2001,Primeira fase,B,5,,,Coastal Union,Maji Maji,2,1,,,,,,,RSSSF,rsssf:tanz01:135,,data entre 07/03/2001 e 08/03/2001 (a página dá só o intervalo)
+2001-0055,2001,Primeira fase,B,5,,,Tukuyu Stars,Milambo,4,2,,,,,,,RSSSF,rsssf:tanz01:136,,"inferred; 1-3?, 3-2?; data entre 07/03/2001 e 08/03/2001 (a página dá só o intervalo)"
+2001-0056,2001,Primeira fase,B,5,,,Bandari,KJ44 Karume Rangers,4,1,,,,,,,RSSSF,rsssf:tanz01:137,,data entre 07/03/2001 e 08/03/2001 (a página dá só o intervalo)
+2001-0057,2001,Primeira fase,B,5,,,Simba,Arusha FC,5,0,,,,,,,RSSSF,rsssf:tanz01:138,,data entre 07/03/2001 e 08/03/2001 (a página dá só o intervalo)
+2001-0058,2001,Primeira fase,B,5,,,Mtibwa Sugar,Nazareth,,,,,abd,,,,RSSSF,rsssf:tanz01:139,,abandonado ou suspenso; não vale na tabela; abd at 0-0 in 58' due to rain; data entre 07/03/2001 e 08/03/2001 (a página dá só o intervalo)
+2001-0059,2001,Primeira fase,B,5,,,Mji Mpwapwa,Toto Africans,2,1,,,,,,,RSSSF,rsssf:tanz01:140,,inferred; data entre 07/03/2001 e 08/03/2001 (a página dá só o intervalo)
 2001-0060,2001,Primeira fase,B,5,2001-05-04,,Mtibwa Sugar,Nazareth,3,1,,,,,,,RSSSF,rsssf:tanz01:142,,
-2001-0061,2001,Primeira fase,A,6,2001-03-10,,Singida United,Young Africans,1,4,,,,,,,RSSSF,rsssf:tanz01:146,,
-2001-0062,2001,Primeira fase,A,6,2001-03-10,,Lipuli,KJ977 Meru Warriors,1,1,,,,,,,RSSSF,rsssf:tanz01:147,,
-2001-0063,2001,Primeira fase,A,6,2001-03-10,,CDA Dodoma,Kagera Stars,,,,,n/p,,,,RSSSF,rsssf:tanz01:148,,"decidido fora de campo; jogo anulado; awarded 2-0; abd at 0-1 in 70', four Kagera players sent off - annulled; o Kagera Stars foi excluído por não comparecer a 3 jogos; todos os seus jogos foram anulados"
-2001-0064,2001,Primeira fase,A,6,2001-03-10,,Moro United,Reli Morogoro,2,1,,,,,,,RSSSF,rsssf:tanz01:149,,
-2001-0065,2001,Primeira fase,A,6,2001-03-10,,Kariakoo,Pamba,1,0,,,,,,,RSSSF,rsssf:tanz01:151,,
-2001-0066,2001,Primeira fase,B,6,2001-03-10,,Tukuyu Stars,Toto Africans,1,0,,,,,,,RSSSF,rsssf:tanz01:153,,
-2001-0067,2001,Primeira fase,B,6,2001-03-10,,Bandari,Nazareth,1,0,,,,,,,RSSSF,rsssf:tanz01:154,,
-2001-0068,2001,Primeira fase,B,6,2001-03-10,,Mji Mpwapwa,Milambo,2,0,,,awd,,,,RSSSF,rsssf:tanz01:155,,"decidido fora de campo; abd at 4-1, awarded 2-0 (inferred)"
-2001-0069,2001,Primeira fase,B,6,2001-03-10,,Arusha FC,Maji Maji,0,0,,,,,,,RSSSF,rsssf:tanz01:156,,
-2001-0070,2001,Primeira fase,B,6,2001-03-10,,Mtibwa Sugar,Coastal Union,3,0,,,,,,,RSSSF,rsssf:tanz01:157,,
+2001-0061,2001,Primeira fase,A,6,,,Singida United,Young Africans,1,4,,,,,,,RSSSF,rsssf:tanz01:146,,data entre 10/03/2001 e 11/03/2001 (a página dá só o intervalo)
+2001-0062,2001,Primeira fase,A,6,,,Lipuli,KJ977 Meru Warriors,1,1,,,,,,,RSSSF,rsssf:tanz01:147,,data entre 10/03/2001 e 11/03/2001 (a página dá só o intervalo)
+2001-0063,2001,Primeira fase,A,6,,,CDA Dodoma,Kagera Stars,,,,,n/p,,,,RSSSF,rsssf:tanz01:148,,"decidido fora de campo; jogo anulado; awarded 2-0; abd at 0-1 in 70', four Kagera players sent off - annulled; data entre 10/03/2001 e 11/03/2001 (a página dá só o intervalo); o Kagera Stars foi excluído por não comparecer a 3 jogos; todos os seus jogos foram anulados"
+2001-0064,2001,Primeira fase,A,6,,,Moro United,Reli Morogoro,2,1,,,,,,,RSSSF,rsssf:tanz01:149,,data entre 10/03/2001 e 11/03/2001 (a página dá só o intervalo)
+2001-0065,2001,Primeira fase,A,6,,,Kariakoo,Pamba,1,0,,,,,,,RSSSF,rsssf:tanz01:151,,data entre 10/03/2001 e 11/03/2001 (a página dá só o intervalo)
+2001-0066,2001,Primeira fase,B,6,,,Tukuyu Stars,Toto Africans,1,0,,,,,,,RSSSF,rsssf:tanz01:153,,data entre 10/03/2001 e 11/03/2001 (a página dá só o intervalo)
+2001-0067,2001,Primeira fase,B,6,,,Bandari,Nazareth,1,0,,,,,,,RSSSF,rsssf:tanz01:154,,data entre 10/03/2001 e 11/03/2001 (a página dá só o intervalo)
+2001-0068,2001,Primeira fase,B,6,,,Mji Mpwapwa,Milambo,2,0,,,awd,,,,RSSSF,rsssf:tanz01:155,,"decidido fora de campo; abd at 4-1, awarded 2-0 (inferred); data entre 10/03/2001 e 11/03/2001 (a página dá só o intervalo)"
+2001-0069,2001,Primeira fase,B,6,,,Arusha FC,Maji Maji,0,0,,,,,,,RSSSF,rsssf:tanz01:156,,data entre 10/03/2001 e 11/03/2001 (a página dá só o intervalo)
+2001-0070,2001,Primeira fase,B,6,,,Mtibwa Sugar,Coastal Union,3,0,,,,,,,RSSSF,rsssf:tanz01:157,,data entre 10/03/2001 e 11/03/2001 (a página dá só o intervalo)
 2001-0071,2001,Primeira fase,B,6,2001-03-14,,Simba,KJ44 Karume Rangers,7,0,,,,,,,RSSSF,rsssf:tanz01:158,,
 2001-0072,2001,Primeira fase,A,7,,,Tanzania Prisons,Pamba,3,2,,,,,,,RSSSF,rsssf:tanz01:163,,inferred; home/away unknown
 2001-0073,2001,Primeira fase,A,7,2001-03-14,,Lipuli,Moro United,0,1,,,,,,,RSSSF,rsssf:tanz01:165,,
@@ -672,7 +672,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0180,2001,Primeira fase,B,,2001-06-03,,Toto Africans,KJ44 Karume Rangers,3,0,,,,,,,RSSSF,rsssf:tanz01:380,,
 2001-0181,2001,Primeira fase,A,,2001-06-05,,Young Africans,CDA Dodoma,1,0,,,,,,,RSSSF,rsssf:tanz01:383,,
 2001-0182,2001,Primeira fase,B,,2001-06-07,,Simba,Mji Mpwapwa,2,1,,,,,,,RSSSF,rsssf:tanz01:386,,
-2001-0183,2001,Primeira fase,A,,2001-06-09,,Young Africans,Singida United,6,1,,,,,,,RSSSF,rsssf:tanz01:389,,
+2001-0183,2001,Primeira fase,A,,,,Young Africans,Singida United,6,1,,,,,,,RSSSF,rsssf:tanz01:389,,data entre 09/06/2001 e 10/06/2001 (a página dá só o intervalo)
 2001-0184,2001,Primeira fase,A,,2001-06-13,,Tanzania Prisons,Singida United,2,0,,,awd,,,,RSSSF,rsssf:tanz01:396,,decidido fora de campo; Singida dns; awarded 2-0
 2001-0185,2001,Primeira fase,B,,2001-06-11,,Mtibwa Sugar,KJ44 Karume Rangers,2,0,,,,,,,RSSSF,rsssf:tanz01:402,,
 2001-0186,2001,Primeira fase,A,,2001-06-16,,Tanzania Prisons,CDA Dodoma,2,0,,,awd,,,,RSSSF,rsssf:tanz01:412,,decidido fora de campo; CDA dns; awarded 2-0
@@ -747,10 +747,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0255,2001,Fase final,,10,2001-09-12,,Young Africans,KJ977 Meru Warriors,5,1,,,,,,,RSSSF,rsssf:tanz01:644,,
 2001-0256,2001,Fase final,,10,2001-09-12,,Moro United,Bandari,1,0,,,,,,,RSSSF,rsssf:tanz01:645,,
 2001-0257,2001,Fase final,,10,2001-09-19,,Tanzania Prisons,Mtibwa Sugar,0,2,,,,,,,RSSSF,rsssf:tanz01:647,,
-2001-0258,2001,Fase final,,11,2001-09-15,,KJ977 Meru Warriors,Simba,0,1,,,,,,,RSSSF,rsssf:tanz01:650,,
-2001-0259,2001,Fase final,,11,2001-09-15,,Tanzania Prisons,Bandari,2,1,,,,,,,RSSSF,rsssf:tanz01:651,,
-2001-0260,2001,Fase final,,11,2001-09-15,,Mtibwa Sugar,Moro United,2,0,,,,,,,RSSSF,rsssf:tanz01:652,,
-2001-0261,2001,Fase final,,11,2001-09-15,,Coastal Union,Young Africans,1,2,,,,,,,RSSSF,rsssf:tanz01:653,,
+2001-0258,2001,Fase final,,11,,,KJ977 Meru Warriors,Simba,0,1,,,,,,,RSSSF,rsssf:tanz01:650,,data entre 15/09/2001 e 16/09/2001 (a página dá só o intervalo)
+2001-0259,2001,Fase final,,11,,,Tanzania Prisons,Bandari,2,1,,,,,,,RSSSF,rsssf:tanz01:651,,data entre 15/09/2001 e 16/09/2001 (a página dá só o intervalo)
+2001-0260,2001,Fase final,,11,,,Mtibwa Sugar,Moro United,2,0,,,,,,,RSSSF,rsssf:tanz01:652,,data entre 15/09/2001 e 16/09/2001 (a página dá só o intervalo)
+2001-0261,2001,Fase final,,11,,,Coastal Union,Young Africans,1,2,,,,,,,RSSSF,rsssf:tanz01:653,,data entre 15/09/2001 e 16/09/2001 (a página dá só o intervalo)
 2001-0262,2001,Fase final,,12,2001-09-17,,Mtibwa Sugar,Coastal Union,4,3,,,,,,,RSSSF,rsssf:tanz01:657,,
 2001-0263,2001,Fase final,,12,2001-09-19,,Bandari,Simba,1,1,,,,,,,RSSSF,rsssf:tanz01:659,,
 2001-0264,2001,Fase final,,12,2001-09-19,,Moro United,Young Africans,0,1,,,,,,,RSSSF,rsssf:tanz01:660,,
@@ -765,73 +765,73 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0273,2001,Fase final,,14,2001-09-30,,Coastal Union,Bandari,2,0,,,awd,,,,RSSSF,rsssf:tanz01:677,,"decidido fora de campo; awarded 2-0, Bandari dns"
 2002-0001,2002,Primeira fase,A,1,2002-05-29,,Tanzania Prisons,Simba,1,0,,,,,,,RSSSF,rsssf:tanz02:72,,
 2002-0002,2002,Primeira fase,A,1,2002-05-19,,Bandari,CDA Dodoma,,,,,emp,,,,RSSSF,rsssf:tanz02:73,,empate sem placar conhecido (a página diz só que foi empate)
-2002-0003,2002,Primeira fase,A,1,2002-04-27,,KJ977 Meru Warriors,Polisi Morogoro,,,,,vit_v,,,,RSSSF,rsssf:tanz02:74,,vitória do Polisi Morogoro sem placar conhecido (a página diz só quem venceu); by 1 goal
-2002-0004,2002,Primeira fase,B,1,2002-04-27,,Young Africans,Kariakoo,1,0,,,,,,,RSSSF,rsssf:tanz02:76,,
-2002-0005,2002,Primeira fase,B,1,2002-04-27,,Nazareth,Mji Mpwapwa,2,1,,,,,,,RSSSF,rsssf:tanz02:77,,
+2002-0003,2002,Primeira fase,A,1,,,KJ977 Meru Warriors,Polisi Morogoro,,,,,vit_v,,,,RSSSF,rsssf:tanz02:74,,vitória do Polisi Morogoro sem placar conhecido (a página diz só quem venceu); by 1 goal; data entre 27/04/2002 e 28/04/2002 (a página dá só o intervalo)
+2002-0004,2002,Primeira fase,B,1,,,Young Africans,Kariakoo,1,0,,,,,,,RSSSF,rsssf:tanz02:76,,data entre 27/04/2002 e 28/04/2002 (a página dá só o intervalo)
+2002-0005,2002,Primeira fase,B,1,,,Nazareth,Mji Mpwapwa,2,1,,,,,,,RSSSF,rsssf:tanz02:77,,data entre 27/04/2002 e 28/04/2002 (a página dá só o intervalo)
 2002-0006,2002,Primeira fase,B,1,2002-05-18,,Reli Morogoro,Arusha FC,0,0,,,,,,,RSSSF,rsssf:tanz02:78,,
-2002-0007,2002,Primeira fase,C,1,2002-04-27,,Mtibwa Sugar,Singida United,1,0,,,,,,,RSSSF,rsssf:tanz02:81,,
+2002-0007,2002,Primeira fase,C,1,,,Mtibwa Sugar,Singida United,1,0,,,,,,,RSSSF,rsssf:tanz02:81,,data entre 27/04/2002 e 28/04/2002 (a página dá só o intervalo)
 2002-0008,2002,Primeira fase,C,1,2002-05-15,,Vijana,KJ44 Karume Rangers,2,1,,,,,,,RSSSF,rsssf:tanz02:82,,
-2002-0009,2002,Primeira fase,D,1,2002-04-27,,Pallsons,Moro United,2,1,,,,,,,RSSSF,rsssf:tanz02:84,,
-2002-0010,2002,Primeira fase,D,1,2002-04-27,,Tukuyu Stars,JKT Tanzania,2,2,,,,,,,RSSSF,rsssf:tanz02:85,,
-2002-0011,2002,Primeira fase,D,1,2002-04-27,,Msimbazi Rovers,Coastal Union,0,1,,,,,,,RSSSF,rsssf:tanz02:86,,
-2002-0012,2002,Primeira fase,A,2,2002-05-01,,Simba,CDA Dodoma,2,3,,,,,,,RSSSF,rsssf:tanz02:90,,
-2002-0013,2002,Primeira fase,A,2,2002-05-01,,Bandari,KJ977 Meru Warriors,1,1,,,,,,,RSSSF,rsssf:tanz02:91,,
-2002-0014,2002,Primeira fase,A,2,2002-05-01,,Polisi Morogoro,Tanzania Prisons,2,2,,,,,,,RSSSF,rsssf:tanz02:92,,
-2002-0015,2002,Primeira fase,B,2,2002-05-01,,Nazareth,Young Africans,0,0,,,,,,,RSSSF,rsssf:tanz02:94,,
-2002-0016,2002,Primeira fase,B,2,2002-05-01,,Arusha FC,Mji Mpwapwa,0,1,,,,,,,RSSSF,rsssf:tanz02:95,,
-2002-0017,2002,Primeira fase,B,2,2002-05-01,,Kariakoo,Reli Morogoro,1,2,,,,,,,RSSSF,rsssf:tanz02:96,,
-2002-0018,2002,Primeira fase,C,2,2002-05-01,,Mtibwa Sugar,KJ44 Karume Rangers,4,0,,,,,,,RSSSF,rsssf:tanz02:98,,
-2002-0019,2002,Primeira fase,C,2,2002-05-01,,Singida United,Kahama United,1,1,,,,,,,RSSSF,rsssf:tanz02:99,,
-2002-0020,2002,Primeira fase,C,2,2002-05-01,,Mmbanga,Vijana,2,2,,,,,,,RSSSF,rsssf:tanz02:100,,1-1?
-2002-0021,2002,Primeira fase,D,2,2002-05-01,,Coastal Union,Moro United,0,1,,,,,,,RSSSF,rsssf:tanz02:102,,
-2002-0022,2002,Primeira fase,D,2,2002-05-01,,Pallsons,Tukuyu Stars,1,0,,,,,,,RSSSF,rsssf:tanz02:103,,
-2002-0023,2002,Primeira fase,D,2,2002-05-01,,JKT Tanzania,Msimbazi Rovers,2,1,,,,,,,RSSSF,rsssf:tanz02:104,,
+2002-0009,2002,Primeira fase,D,1,,,Pallsons,Moro United,2,1,,,,,,,RSSSF,rsssf:tanz02:84,,data entre 27/04/2002 e 28/04/2002 (a página dá só o intervalo)
+2002-0010,2002,Primeira fase,D,1,,,Tukuyu Stars,JKT Tanzania,2,2,,,,,,,RSSSF,rsssf:tanz02:85,,data entre 27/04/2002 e 28/04/2002 (a página dá só o intervalo)
+2002-0011,2002,Primeira fase,D,1,,,Msimbazi Rovers,Coastal Union,0,1,,,,,,,RSSSF,rsssf:tanz02:86,,data entre 27/04/2002 e 28/04/2002 (a página dá só o intervalo)
+2002-0012,2002,Primeira fase,A,2,,,Simba,CDA Dodoma,2,3,,,,,,,RSSSF,rsssf:tanz02:90,,data entre 01/05/2002 e 02/05/2002 (a página dá só o intervalo)
+2002-0013,2002,Primeira fase,A,2,,,Bandari,KJ977 Meru Warriors,1,1,,,,,,,RSSSF,rsssf:tanz02:91,,data entre 01/05/2002 e 02/05/2002 (a página dá só o intervalo)
+2002-0014,2002,Primeira fase,A,2,,,Polisi Morogoro,Tanzania Prisons,2,2,,,,,,,RSSSF,rsssf:tanz02:92,,data entre 01/05/2002 e 02/05/2002 (a página dá só o intervalo)
+2002-0015,2002,Primeira fase,B,2,,,Nazareth,Young Africans,0,0,,,,,,,RSSSF,rsssf:tanz02:94,,data entre 01/05/2002 e 02/05/2002 (a página dá só o intervalo)
+2002-0016,2002,Primeira fase,B,2,,,Arusha FC,Mji Mpwapwa,0,1,,,,,,,RSSSF,rsssf:tanz02:95,,data entre 01/05/2002 e 02/05/2002 (a página dá só o intervalo)
+2002-0017,2002,Primeira fase,B,2,,,Kariakoo,Reli Morogoro,1,2,,,,,,,RSSSF,rsssf:tanz02:96,,data entre 01/05/2002 e 02/05/2002 (a página dá só o intervalo)
+2002-0018,2002,Primeira fase,C,2,,,Mtibwa Sugar,KJ44 Karume Rangers,4,0,,,,,,,RSSSF,rsssf:tanz02:98,,data entre 01/05/2002 e 02/05/2002 (a página dá só o intervalo)
+2002-0019,2002,Primeira fase,C,2,,,Singida United,Kahama United,1,1,,,,,,,RSSSF,rsssf:tanz02:99,,data entre 01/05/2002 e 02/05/2002 (a página dá só o intervalo)
+2002-0020,2002,Primeira fase,C,2,,,Mmbanga,Vijana,2,2,,,,,,,RSSSF,rsssf:tanz02:100,,1-1?; data entre 01/05/2002 e 02/05/2002 (a página dá só o intervalo)
+2002-0021,2002,Primeira fase,D,2,,,Coastal Union,Moro United,0,1,,,,,,,RSSSF,rsssf:tanz02:102,,data entre 01/05/2002 e 02/05/2002 (a página dá só o intervalo)
+2002-0022,2002,Primeira fase,D,2,,,Pallsons,Tukuyu Stars,1,0,,,,,,,RSSSF,rsssf:tanz02:103,,data entre 01/05/2002 e 02/05/2002 (a página dá só o intervalo)
+2002-0023,2002,Primeira fase,D,2,,,JKT Tanzania,Msimbazi Rovers,2,1,,,,,,,RSSSF,rsssf:tanz02:104,,data entre 01/05/2002 e 02/05/2002 (a página dá só o intervalo)
 2002-0024,2002,Primeira fase,A,3,2002-05-08,,Simba,Bandari,1,1,,,,,,,RSSSF,rsssf:tanz02:108,,
-2002-0025,2002,Primeira fase,A,3,2002-05-04,,CDA Dodoma,Polisi Morogoro,0,0,,,,,,,RSSSF,rsssf:tanz02:109,,
-2002-0026,2002,Primeira fase,A,3,2002-05-04,,KJ977 Meru Warriors,Tanzania Prisons,0,0,,,,,,,RSSSF,rsssf:tanz02:110,,
+2002-0025,2002,Primeira fase,A,3,,,CDA Dodoma,Polisi Morogoro,0,0,,,,,,,RSSSF,rsssf:tanz02:109,,data entre 04/05/2002 e 05/05/2002 (a página dá só o intervalo)
+2002-0026,2002,Primeira fase,A,3,,,KJ977 Meru Warriors,Tanzania Prisons,0,0,,,,,,,RSSSF,rsssf:tanz02:110,,data entre 04/05/2002 e 05/05/2002 (a página dá só o intervalo)
 2002-0027,2002,Primeira fase,B,3,2002-05-11,,Mji Mpwapwa,Reli Morogoro,,,,,emp,,,,RSSSF,rsssf:tanz02:112,,empate sem placar conhecido (a página diz só que foi empate)
-2002-0028,2002,Primeira fase,B,3,2002-05-04,,Kariakoo,Nazareth,1,0,,,,,,,RSSSF,rsssf:tanz02:113,,
+2002-0028,2002,Primeira fase,B,3,,,Kariakoo,Nazareth,1,0,,,,,,,RSSSF,rsssf:tanz02:113,,data entre 04/05/2002 e 05/05/2002 (a página dá só o intervalo)
 2002-0029,2002,Primeira fase,B,3,2002-05-22,,Arusha FC,Young Africans,0,3,,,,,,,RSSSF,rsssf:tanz02:114,,
-2002-0030,2002,Primeira fase,C,3,2002-05-04,,KJ44 Karume Rangers,Singida United,2,0,,,,,,,RSSSF,rsssf:tanz02:116,,
-2002-0031,2002,Primeira fase,C,3,2002-05-04,,Kahama United,Vijana,2,0,,,,,,,RSSSF,rsssf:tanz02:117,,
-2002-0032,2002,Primeira fase,C,3,2002-05-04,,Mmbanga,Mtibwa Sugar,0,2,,,,,,,RSSSF,rsssf:tanz02:118,,
-2002-0033,2002,Primeira fase,D,3,2002-05-04,,Coastal Union,Tukuyu Stars,0,0,,,,,,,RSSSF,rsssf:tanz02:120,,
-2002-0034,2002,Primeira fase,D,3,2002-05-04,,Msimbazi Rovers,Moro United,1,0,,,,,,,RSSSF,rsssf:tanz02:121,,
-2002-0035,2002,Primeira fase,D,3,2002-05-04,,JKT Tanzania,Pallsons,2,2,,,,,,,RSSSF,rsssf:tanz02:122,,
+2002-0030,2002,Primeira fase,C,3,,,KJ44 Karume Rangers,Singida United,2,0,,,,,,,RSSSF,rsssf:tanz02:116,,data entre 04/05/2002 e 05/05/2002 (a página dá só o intervalo)
+2002-0031,2002,Primeira fase,C,3,,,Kahama United,Vijana,2,0,,,,,,,RSSSF,rsssf:tanz02:117,,data entre 04/05/2002 e 05/05/2002 (a página dá só o intervalo)
+2002-0032,2002,Primeira fase,C,3,,,Mmbanga,Mtibwa Sugar,0,2,,,,,,,RSSSF,rsssf:tanz02:118,,data entre 04/05/2002 e 05/05/2002 (a página dá só o intervalo)
+2002-0033,2002,Primeira fase,D,3,,,Coastal Union,Tukuyu Stars,0,0,,,,,,,RSSSF,rsssf:tanz02:120,,data entre 04/05/2002 e 05/05/2002 (a página dá só o intervalo)
+2002-0034,2002,Primeira fase,D,3,,,Msimbazi Rovers,Moro United,1,0,,,,,,,RSSSF,rsssf:tanz02:121,,data entre 04/05/2002 e 05/05/2002 (a página dá só o intervalo)
+2002-0035,2002,Primeira fase,D,3,,,JKT Tanzania,Pallsons,2,2,,,,,,,RSSSF,rsssf:tanz02:122,,data entre 04/05/2002 e 05/05/2002 (a página dá só o intervalo)
 2002-0036,2002,Primeira fase,A,4,2002-05-12,,Simba,KJ977 Meru Warriors,2,0,,,,,,,RSSSF,rsssf:tanz02:126,,
-2002-0037,2002,Primeira fase,A,4,2002-05-08,,Polisi Morogoro,Bandari,,,,,vit_m,,,,RSSSF,rsssf:tanz02:127,,vitória do Polisi Morogoro sem placar conhecido (a página diz só quem venceu); by 1 goal
-2002-0038,2002,Primeira fase,A,4,2002-05-08,,Tanzania Prisons,CDA Dodoma,0,0,,,,,,,RSSSF,rsssf:tanz02:128,,
-2002-0039,2002,Primeira fase,B,4,2002-05-08,,Arusha FC,Nazareth,,,,,vit_m,,,,RSSSF,rsssf:tanz02:130,,vitória do Arusha FC sem placar conhecido (a página diz só quem venceu)
-2002-0040,2002,Primeira fase,B,4,2002-05-08,,Mji Mpwapwa,Kariakoo,,,,,vit_m,,,,RSSSF,rsssf:tanz02:131,,vitória do Mji Mpwapwa sem placar conhecido (a página diz só quem venceu); by 1 goal
+2002-0037,2002,Primeira fase,A,4,,,Polisi Morogoro,Bandari,,,,,vit_m,,,,RSSSF,rsssf:tanz02:127,,vitória do Polisi Morogoro sem placar conhecido (a página diz só quem venceu); by 1 goal; data entre 08/05/2002 e 11/05/2002 (a página dá só o intervalo)
+2002-0038,2002,Primeira fase,A,4,,,Tanzania Prisons,CDA Dodoma,0,0,,,,,,,RSSSF,rsssf:tanz02:128,,data entre 08/05/2002 e 11/05/2002 (a página dá só o intervalo)
+2002-0039,2002,Primeira fase,B,4,,,Arusha FC,Nazareth,,,,,vit_m,,,,RSSSF,rsssf:tanz02:130,,vitória do Arusha FC sem placar conhecido (a página diz só quem venceu); data entre 08/05/2002 e 11/05/2002 (a página dá só o intervalo)
+2002-0040,2002,Primeira fase,B,4,,,Mji Mpwapwa,Kariakoo,,,,,vit_m,,,,RSSSF,rsssf:tanz02:131,,vitória do Mji Mpwapwa sem placar conhecido (a página diz só quem venceu); by 1 goal; data entre 08/05/2002 e 11/05/2002 (a página dá só o intervalo)
 2002-0041,2002,Primeira fase,B,4,2002-05-25,,Young Africans,Reli Morogoro,3,0,,,,,,,RSSSF,rsssf:tanz02:132,,
-2002-0042,2002,Primeira fase,C,4,2002-05-08,,Singida United,Vijana,1,1,,,,,,,RSSSF,rsssf:tanz02:134,,
-2002-0043,2002,Primeira fase,C,4,2002-05-08,,Kahama United,Mtibwa Sugar,2,1,,,,,,,RSSSF,rsssf:tanz02:135,,
-2002-0044,2002,Primeira fase,C,4,2002-05-08,,KJ44 Karume Rangers,Mmbanga,3,1,,,,,,,RSSSF,rsssf:tanz02:136,,
-2002-0045,2002,Primeira fase,D,4,2002-05-08,,Moro United,JKT Tanzania,1,0,,,,,,,RSSSF,rsssf:tanz02:138,,
-2002-0046,2002,Primeira fase,D,4,2002-05-08,,Tukuyu Stars,Msimbazi Rovers,2,1,,,,,,,RSSSF,rsssf:tanz02:139,,
+2002-0042,2002,Primeira fase,C,4,,,Singida United,Vijana,1,1,,,,,,,RSSSF,rsssf:tanz02:134,,data entre 08/05/2002 e 11/05/2002 (a página dá só o intervalo)
+2002-0043,2002,Primeira fase,C,4,,,Kahama United,Mtibwa Sugar,2,1,,,,,,,RSSSF,rsssf:tanz02:135,,data entre 08/05/2002 e 11/05/2002 (a página dá só o intervalo)
+2002-0044,2002,Primeira fase,C,4,,,KJ44 Karume Rangers,Mmbanga,3,1,,,,,,,RSSSF,rsssf:tanz02:136,,data entre 08/05/2002 e 11/05/2002 (a página dá só o intervalo)
+2002-0045,2002,Primeira fase,D,4,,,Moro United,JKT Tanzania,1,0,,,,,,,RSSSF,rsssf:tanz02:138,,data entre 08/05/2002 e 11/05/2002 (a página dá só o intervalo)
+2002-0046,2002,Primeira fase,D,4,,,Tukuyu Stars,Msimbazi Rovers,2,1,,,,,,,RSSSF,rsssf:tanz02:139,,data entre 08/05/2002 e 11/05/2002 (a página dá só o intervalo)
 2002-0047,2002,Primeira fase,D,4,2002-05-17,,Pallsons,Coastal Union,,,,,emp,,,,RSSSF,rsssf:tanz02:140,,empate sem placar conhecido (a página diz só que foi empate)
-2002-0048,2002,Primeira fase,A,5,2002-05-11,,Simba,Polisi Morogoro,,,,,vit_m,,,,RSSSF,rsssf:tanz02:144,,vitória do Simba sem placar conhecido (a página diz só quem venceu); May 25; by 1 goal
-2002-0049,2002,Primeira fase,A,5,2002-05-11,,CDA Dodoma,KJ977 Meru Warriors,0,1,,,,,,,RSSSF,rsssf:tanz02:145,,
-2002-0050,2002,Primeira fase,A,5,2002-05-11,,Tanzania Prisons,Bandari,2,0,,,,,,,RSSSF,rsssf:tanz02:146,,
-2002-0051,2002,Primeira fase,B,5,2002-05-11,,Arusha FC,Kariakoo,2,0,,,,,,,RSSSF,rsssf:tanz02:148,,
-2002-0052,2002,Primeira fase,B,5,2002-05-11,,Nazareth,Reli Morogoro,0,3,,,,,,,RSSSF,rsssf:tanz02:149,,
+2002-0048,2002,Primeira fase,A,5,,,Simba,Polisi Morogoro,,,,,vit_m,,,,RSSSF,rsssf:tanz02:144,,vitória do Simba sem placar conhecido (a página diz só quem venceu); May 25; by 1 goal; data entre 11/05/2002 e 14/05/2002 (a página dá só o intervalo)
+2002-0049,2002,Primeira fase,A,5,,,CDA Dodoma,KJ977 Meru Warriors,0,1,,,,,,,RSSSF,rsssf:tanz02:145,,data entre 11/05/2002 e 14/05/2002 (a página dá só o intervalo)
+2002-0050,2002,Primeira fase,A,5,,,Tanzania Prisons,Bandari,2,0,,,,,,,RSSSF,rsssf:tanz02:146,,data entre 11/05/2002 e 14/05/2002 (a página dá só o intervalo)
+2002-0051,2002,Primeira fase,B,5,,,Arusha FC,Kariakoo,2,0,,,,,,,RSSSF,rsssf:tanz02:148,,data entre 11/05/2002 e 14/05/2002 (a página dá só o intervalo)
+2002-0052,2002,Primeira fase,B,5,,,Nazareth,Reli Morogoro,0,3,,,,,,,RSSSF,rsssf:tanz02:149,,data entre 11/05/2002 e 14/05/2002 (a página dá só o intervalo)
 2002-0053,2002,Primeira fase,B,5,2002-05-29,,Young Africans,Mji Mpwapwa,0,0,,,,,,,RSSSF,rsssf:tanz02:150,,
-2002-0054,2002,Primeira fase,C,5,2002-05-11,,Singida United,Mmbanga,0,0,,,,,,,RSSSF,rsssf:tanz02:152,,
-2002-0055,2002,Primeira fase,C,5,2002-05-11,,Vijana,Mtibwa Sugar,0,1,,,,,,,RSSSF,rsssf:tanz02:153,,
-2002-0056,2002,Primeira fase,C,5,2002-05-11,,KJ44 Karume Rangers,Kahama United,2,1,,,,,,,RSSSF,rsssf:tanz02:154,,"abandoned at 2-1 in 89', apparently score stood?"
-2002-0057,2002,Primeira fase,D,5,2002-05-11,,Msimbazi Rovers,Pallsons,0,2,,,,,,,RSSSF,rsssf:tanz02:156,,
-2002-0058,2002,Primeira fase,D,5,2002-05-11,,Coastal Union,JKT Tanzania,,,,,emp,,,,RSSSF,rsssf:tanz02:157,,empate sem placar conhecido (a página diz só que foi empate); inferred
-2002-0059,2002,Primeira fase,D,5,2002-05-11,,Moro United,Tukuyu Stars,2,0,,,,,,,RSSSF,rsssf:tanz02:158,,
-2002-0060,2002,Primeira fase,A,6,2002-06-01,,CDA Dodoma,Simba,,,,,emp,,,,RSSSF,rsssf:tanz02:162,,empate sem placar conhecido (a página diz só que foi empate)
-2002-0061,2002,Primeira fase,A,6,2002-06-01,,Tanzania Prisons,Polisi Morogoro,0,0,,,,,,,RSSSF,rsssf:tanz02:163,,
-2002-0062,2002,Primeira fase,A,6,2002-06-01,,KJ977 Meru Warriors,Bandari,,,,,emp,,,,RSSSF,rsssf:tanz02:164,,empate sem placar conhecido (a página diz só que foi empate)
-2002-0063,2002,Primeira fase,B,6,2002-06-01,,Mji Mpwapwa,Nazareth,2,1,,,,,,,RSSSF,rsssf:tanz02:166,,
-2002-0064,2002,Primeira fase,B,6,2002-06-01,,Kariakoo,Young Africans,0,0,,,,,,,RSSSF,rsssf:tanz02:167,,
-2002-0065,2002,Primeira fase,B,6,2002-06-01,,Arusha FC,Reli Morogoro,,,,,vit_m,,,,RSSSF,rsssf:tanz02:168,,vitória do Arusha FC sem placar conhecido (a página diz só quem venceu)
-2002-0066,2002,Primeira fase,C,6,2002-06-01,,KJ44 Karume Rangers,Vijana,,,,,vit_v,,,,RSSSF,rsssf:tanz02:172,,vitória do Vijana sem placar conhecido (a página diz só quem venceu)
-2002-0067,2002,Primeira fase,D,6,2002-06-01,,Coastal Union,Msimbazi Rovers,,,,,emp,,,,RSSSF,rsssf:tanz02:174,,empate sem placar conhecido (a página diz só que foi empate)
-2002-0068,2002,Primeira fase,D,6,2002-06-01,,Moro United,Pallsons,2,0,,,,,,,RSSSF,rsssf:tanz02:175,,
-2002-0069,2002,Primeira fase,D,6,2002-06-01,,JKT Tanzania,Tukuyu Stars,0,1,,,,,,,RSSSF,rsssf:tanz02:176,,
+2002-0054,2002,Primeira fase,C,5,,,Singida United,Mmbanga,0,0,,,,,,,RSSSF,rsssf:tanz02:152,,data entre 11/05/2002 e 14/05/2002 (a página dá só o intervalo)
+2002-0055,2002,Primeira fase,C,5,,,Vijana,Mtibwa Sugar,0,1,,,,,,,RSSSF,rsssf:tanz02:153,,data entre 11/05/2002 e 14/05/2002 (a página dá só o intervalo)
+2002-0056,2002,Primeira fase,C,5,,,KJ44 Karume Rangers,Kahama United,2,1,,,,,,,RSSSF,rsssf:tanz02:154,,"abandoned at 2-1 in 89', apparently score stood?; data entre 11/05/2002 e 14/05/2002 (a página dá só o intervalo)"
+2002-0057,2002,Primeira fase,D,5,,,Msimbazi Rovers,Pallsons,0,2,,,,,,,RSSSF,rsssf:tanz02:156,,data entre 11/05/2002 e 14/05/2002 (a página dá só o intervalo)
+2002-0058,2002,Primeira fase,D,5,,,Coastal Union,JKT Tanzania,,,,,emp,,,,RSSSF,rsssf:tanz02:157,,empate sem placar conhecido (a página diz só que foi empate); inferred; data entre 11/05/2002 e 14/05/2002 (a página dá só o intervalo)
+2002-0059,2002,Primeira fase,D,5,,,Moro United,Tukuyu Stars,2,0,,,,,,,RSSSF,rsssf:tanz02:158,,data entre 11/05/2002 e 14/05/2002 (a página dá só o intervalo)
+2002-0060,2002,Primeira fase,A,6,,,CDA Dodoma,Simba,,,,,emp,,,,RSSSF,rsssf:tanz02:162,,empate sem placar conhecido (a página diz só que foi empate); data entre 01/06/2002 e 02/06/2002 (a página dá só o intervalo)
+2002-0061,2002,Primeira fase,A,6,,,Tanzania Prisons,Polisi Morogoro,0,0,,,,,,,RSSSF,rsssf:tanz02:163,,data entre 01/06/2002 e 02/06/2002 (a página dá só o intervalo)
+2002-0062,2002,Primeira fase,A,6,,,KJ977 Meru Warriors,Bandari,,,,,emp,,,,RSSSF,rsssf:tanz02:164,,empate sem placar conhecido (a página diz só que foi empate); data entre 01/06/2002 e 02/06/2002 (a página dá só o intervalo)
+2002-0063,2002,Primeira fase,B,6,,,Mji Mpwapwa,Nazareth,2,1,,,,,,,RSSSF,rsssf:tanz02:166,,data entre 01/06/2002 e 02/06/2002 (a página dá só o intervalo)
+2002-0064,2002,Primeira fase,B,6,,,Kariakoo,Young Africans,0,0,,,,,,,RSSSF,rsssf:tanz02:167,,data entre 01/06/2002 e 02/06/2002 (a página dá só o intervalo)
+2002-0065,2002,Primeira fase,B,6,,,Arusha FC,Reli Morogoro,,,,,vit_m,,,,RSSSF,rsssf:tanz02:168,,vitória do Arusha FC sem placar conhecido (a página diz só quem venceu); data entre 01/06/2002 e 02/06/2002 (a página dá só o intervalo)
+2002-0066,2002,Primeira fase,C,6,,,KJ44 Karume Rangers,Vijana,,,,,vit_v,,,,RSSSF,rsssf:tanz02:172,,vitória do Vijana sem placar conhecido (a página diz só quem venceu); data entre 01/06/2002 e 02/06/2002 (a página dá só o intervalo)
+2002-0067,2002,Primeira fase,D,6,,,Coastal Union,Msimbazi Rovers,,,,,emp,,,,RSSSF,rsssf:tanz02:174,,empate sem placar conhecido (a página diz só que foi empate); data entre 01/06/2002 e 02/06/2002 (a página dá só o intervalo)
+2002-0068,2002,Primeira fase,D,6,,,Moro United,Pallsons,2,0,,,,,,,RSSSF,rsssf:tanz02:175,,data entre 01/06/2002 e 02/06/2002 (a página dá só o intervalo)
+2002-0069,2002,Primeira fase,D,6,,,JKT Tanzania,Tukuyu Stars,0,1,,,,,,,RSSSF,rsssf:tanz02:176,,data entre 01/06/2002 e 02/06/2002 (a página dá só o intervalo)
 2002-0070,2002,Primeira fase,A,7,2002-06-06,,Simba,Polisi Morogoro,4,1,,,,,,,RSSSF,rsssf:tanz02:181,,
 2002-0071,2002,Primeira fase,A,7,2002-06-07,,KJ977 Meru Warriors,CDA Dodoma,,,,,vit_m,,,,RSSSF,rsssf:tanz02:183,,vitória do KJ977 Meru Warriors sem placar conhecido (a página diz só quem venceu); by 1 goal
 2002-0072,2002,Primeira fase,A,7,2002-06-10,,Bandari,Tanzania Prisons,1,0,,,,,,,RSSSF,rsssf:tanz02:185,,
@@ -1095,7 +1095,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-0042,2004,Fase única,B,5,2004-05-01,,Moro United,Kariakoo,,,,,n/p,,,,RSSSF,rsssf:tanz04:158,"Azizi Hunter 39, Tito Andrew 49",jogo anulado (2-0); annulled; o Kariakoo foi desclassificado em 5/7; a campanha foi anulada
 2004-0043,2004,Fase única,B,5,2004-05-01,,Twiga Sports,Pallsons,,,,,n/p,,,,RSSSF,rsssf:tanz04:160,,jogo anulado (2-1); in Tanga; annulled; o Pallsons desistiu em 3/6; a campanha foi anulada
 2004-0044,2004,Fase única,B,5,2004-05-01,,Mji Mpwapwa,Kahama United,0,0,,,,,,,RSSSF,rsssf:tanz04:161,,
-2004-0045,2004,Fase única,B,5,,,Mtibwa Sugar,JKT Tanzania,1,1,,,,,,,RSSSF,rsssf:tanz04:163,,May 1 or 2
+2004-0045,2004,Fase única,B,5,,,Mtibwa Sugar,JKT Tanzania,1,1,,,,,,,RSSSF,rsssf:tanz04:163,,data entre 01/05/2004 e 02/05/2004 (a página dá só o intervalo)
 2004-0046,2004,Fase única,A,5,2004-05-01,,Vijana,Maji Maji,2,0,,,,,,,RSSSF,rsssf:tanz04:165,,
 2004-0047,2004,Fase única,A,5,2004-05-02,,Tanzania Prisons,Polisi Dodoma,1,0,,,,,,,RSSSF,rsssf:tanz04:167,,
 2004-0048,2004,Fase única,A,5,2004-05-05,,Arusha FC,Reli Kigoma,,,,,n/p,,,,RSSSF,rsssf:tanz04:170,,jogo anulado (2-0); inferred; 2-1?; annulled; o Reli foi desclassificado em 5/7; a campanha foi anulada
@@ -1196,7 +1196,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-0143,2004,Fase única,A,,2004-07-21,,Bandari,Polisi Dodoma,2,3,,,,,,,RSSSF,rsssf:tanz04:385,,inferred
 2004-0144,2004,Fase única,A,,2004-07-03,,Vijana,Reli Kigoma,,,,,n/p,,,,RSSSF,rsssf:tanz04:388,,jogo anulado; Reli dns; in Tanga; o Reli foi desclassificado em 5/7; a campanha foi anulada
 2004-0145,2004,Fase única,B,,2004-07-04,,JKT Tanzania,Mtibwa Sugar,1,0,,,,,,,RSSSF,rsssf:tanz04:390,,
-2004-0146,2004,Fase única,A,,,,Maji Maji,Polisi Dodoma,1,0,,,,,,,RSSSF,rsssf:tanz04:392,,"Jul 3,4?"
+2004-0146,2004,Fase única,A,,,,Maji Maji,Polisi Dodoma,1,0,,,,,,,RSSSF,rsssf:tanz04:392,,data entre 03/07/2004 e 04/07/2004 (a página dá só o intervalo)
 2004-0147,2004,Fase única,A,,,,Transit Camp,Polisi Dodoma,2,3,,,,,,,RSSSF,rsssf:tanz04:395,,inferred; Jul 26?
 2004-0148,2004,Fase única,A,,,,Vijana,Transit Camp,0,0,,,,,,,RSSSF,rsssf:tanz04:396,,inferred
 2004-0149,2004,Fase única,B,,,,Kahama United,Mji Mpwapwa,1,0,,,,,,,RSSSF,rsssf:tanz04:397,,inferred
@@ -1364,7 +1364,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0146,2005,Fase única,,,2005-09-03,,JKT Tanzania,Young Africans,0,2,,,,,,,RSSSF,rsssf:tanz05:404,,
 2005-0147,2005,Fase única,,,2005-09-03,,Kagera Sugar,Bandari,2,0,,,,,,,RSSSF,rsssf:tanz05:406,,inferred
 2005-0148,2005,Fase única,,,2005-09-04,,Ashanti United,Moro United,2,1,,,,,,,RSSSF,rsssf:tanz05:408,,
-2005-0149,2005,Fase única,,,,,Arusha FC,Transit Camp,1,0,,,,,,,RSSSF,rsssf:tanz05:411,,"Sep 2-6, inferred"
+2005-0149,2005,Fase única,,,,,Arusha FC,Transit Camp,1,0,,,,,,,RSSSF,rsssf:tanz05:411,,inferred; data entre 02/09/2005 e 06/09/2005 (a página dá só o intervalo)
 2005-0150,2005,Fase única,,24,2005-09-07,,Arusha FC,Moro United,1,1,,,,,,,RSSSF,rsssf:tanz05:415,,
 2005-0151,2005,Fase única,,24,2005-09-10,,Maji Maji,Twiga Sports,0,0,,,,,,,RSSSF,rsssf:tanz05:418,,inferred
 2005-0152,2005,Fase única,,24,2005-09-10,,Tanzania Prisons,Mji Mpwapwa,2,0,,,awd,,,,RSSSF,rsssf:tanz05:419,,"decidido fora de campo; awarded 2-0, Mji dns"

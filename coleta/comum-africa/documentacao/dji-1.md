@@ -71,7 +71,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1990s | 8 | 0 | — | — | — | — | — | — | — | — |
 | 2000s | 10 | 87 | 72% | 0% | 69% | 0% | 0% | 0% | 0% | 0.0 |
 | 2010s | 10 | 812 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
-| 2020s | 6 | 522 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 2020s | 6 | 522 | 99% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na África: nenhuma fonte em lote tem.
 

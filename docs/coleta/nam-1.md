@@ -159,7 +159,7 @@ Gerado por `python coleta/nam-1/importar.py`. Pacote em `data/coleta/nam-1/pacot
 - abandonado/suspenso, sem valer — Ramblers de Windhoek Friends de Rehoboth (2002-10-18): abandoned at 1-0 in 2nd half due to light failure; will be replayed
 - W.O./pontos para o visitante — Ramblers de Windhoek Friends de Rehoboth (s/d): lt; jogo repetido (o primeiro foi suspenso)
 - não jogado — Liverpool de Okahandja Orlando Pirates de Windhoek (2002-11-03): match officials dns
-- W.O./pontos para o visitante — Liverpool de Okahandja Orlando Pirates de Windhoek (s/d): lt; replay or awarded?; between Feb 2 and 8; by 2 goals?
+- W.O./pontos para o visitante — Liverpool de Okahandja Orlando Pirates de Windhoek (2003-02-02): lt; replay or awarded?; by 2 goals?; data entre 02/02/2003 e 08/02/2003 (a página dá só o intervalo)
 - W.O./pontos para o mandante — African Stars Young Ones de Windhoek (2003-02-01): bt; by 1 goal
 - W.O./pontos para o visitante — Eleven Arrows Life Fighters (2003-02-01): lt; by 1 goal
 - W.O./pontos para o mandante — United Africa Tigers Liverpool de Okahandja (2003-02-01): bt; by 2 goals
@@ -182,18 +182,18 @@ Gerado por `python coleta/nam-1/importar.py`. Pacote em `data/coleta/nam-1/pacot
 - jogos incompletos (185 dos 240 jogos com resultado; 35 sem placar)
 - W.O./pontos para o mandante — United Africa Tigers Friends de Rehoboth (2003-10-12): bt; inferred, played later
 - W.O./pontos para o mandante — Friends de Rehoboth Oshakati City (2003-10-19): bt; by 2 goals
-- W.O./pontos para o mandante — Civics Life Fighters (2003-10-25): bt; 1-0 or 2-1
-- W.O./pontos para o mandante — Civics Ramblers de Windhoek (2003-10-25): bt; 3-1 or 2-0
-- W.O./pontos para o mandante — Life Fighters African Stars (2003-10-25): bt; 3-2 or 2-1
-- W.O./pontos para o mandante — Benfica de Tsumeb Liverpool de Okahandja (2003-10-25): bt; by 2 goals
-- W.O./pontos para o mandante — Benfica de Tsumeb United Africa Tigers (2003-10-25): bt; by 1 goal
-- W.O./pontos para o mandante — Liverpool de Okahandja Oshakati City (2003-10-25): bt; by 1 goal
-- W.O./pontos para o mandante — Oshakati City United Africa Tigers (2003-10-25): bt; by 1 goal
-- W.O./pontos para o visitante — Liverpool de Okahandja Life Fighters (2003-11-07): lt
-- W.O./pontos para o mandante — Eleven Arrows Black Africa (2003-11-07): bt
-- W.O./pontos para o mandante — Benfica de Tsumeb Golden Bees (2003-11-07): bt; inferred
+- W.O./pontos para o mandante — Civics Life Fighters (2003-10-25): bt; 1-0 or 2-1; data entre 25/10/2003 e 26/10/2003 (a página dá só o intervalo)
+- W.O./pontos para o mandante — Civics Ramblers de Windhoek (2003-10-25): bt; 3-1 or 2-0; data entre 25/10/2003 e 26/10/2003 (a página dá só o intervalo)
+- W.O./pontos para o mandante — Life Fighters African Stars (2003-10-25): bt; 3-2 or 2-1; data entre 25/10/2003 e 26/10/2003 (a página dá só o intervalo)
+- W.O./pontos para o mandante — Benfica de Tsumeb Liverpool de Okahandja (2003-10-25): bt; by 2 goals; data entre 25/10/2003 e 26/10/2003 (a página dá só o intervalo)
+- W.O./pontos para o mandante — Benfica de Tsumeb United Africa Tigers (2003-10-25): bt; by 1 goal; data entre 25/10/2003 e 26/10/2003 (a página dá só o intervalo)
+- W.O./pontos para o mandante — Liverpool de Okahandja Oshakati City (2003-10-25): bt; by 1 goal; data entre 25/10/2003 e 26/10/2003 (a página dá só o intervalo)
+- W.O./pontos para o mandante — Oshakati City United Africa Tigers (2003-10-25): bt; by 1 goal; data entre 25/10/2003 e 26/10/2003 (a página dá só o intervalo)
+- W.O./pontos para o visitante — Liverpool de Okahandja Life Fighters (2003-11-07): lt; data entre 07/11/2003 e 08/11/2003 (a página dá só o intervalo)
+- W.O./pontos para o mandante — Eleven Arrows Black Africa (2003-11-07): bt; data entre 07/11/2003 e 08/11/2003 (a página dá só o intervalo)
+- W.O./pontos para o mandante — Benfica de Tsumeb Golden Bees (2003-11-07): bt; inferred; data entre 07/11/2003 e 08/11/2003 (a página dá só o intervalo)
 - W.O./pontos para o mandante — Eleven Arrows My Dae Chiefs (2003-11-09): bt
-- W.O./pontos para o visitante — Life Fighters Orlando Pirates de Windhoek (2004-01-31): lt
+- W.O./pontos para o visitante — Life Fighters Orlando Pirates de Windhoek (2004-01-31): lt; data entre 31/01/2004 e 01/02/2004 (a página dá só o intervalo)
 - W.O./pontos para o visitante — African Stars United Africa Tigers (2003-11-30): lt
 - W.O./pontos para o mandante — Oshakati City My Dae Chiefs (2003-11-30): bt
 - W.O./pontos para o mandante — Blue Waters Life Fighters (2004-02-07): bt

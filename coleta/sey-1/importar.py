@@ -451,7 +451,7 @@ def gravar(eds: list[dict]) -> None:
             # (só o nome da cidade, como a coluna do local de 1991/92: vai para a cidade, não para o estádio)
             cidade = local if local and not loc_clube and not re.search(r"stad|estádio|ground|field|park", local, re.I) else None
             estadio = None if cidade else estadio
-            rodada, data = (x.rodada, x.data) if x else (ex.get("rodada"), ex.get("data"))
+            rodada, data = (x.rodada, None if x.data_iv and x.data == x.data_iv else x.data) if x else (ex.get("rodada"), ex.get("data"))   # (D-228: intervalo da página, sem data)
             base = ("ogol" if x.texto.startswith("ogol:") else "rsssf") if x else ex.get("base", "rsssf")
             fonte_id = (x.texto if base == "ogol" else f"rsssf:{x.texto}") if x else ex["fonte_id"]
             go = og["ligado"].get(idx[id(j)])
@@ -460,7 +460,7 @@ def gravar(eds: list[dict]) -> None:
                 rodada = rodada or go.get("rodada")
                 # (o W.O. com data fictícia na RSSSF fica sem data: a do ogol é a da rodada marcada; decisão do Guilherme)
                 if not (x and (e.temporada, x.texto) in SEM_DATA):
-                    data = data or (go["data"] if go["data"][:4] != "0000" else None)
+                    data = data or (go["data"] if go["data"][:4] != "0000" and (not x or x.aceita_data(go["data"])) else None)  # (D-228)
             if x and (ob := OBS_JOGO.get((e.temporada, x.texto))):
                 obs.append(ob)
             grupo_ = NOME_GRUPO.get(j["grupo"], j["grupo"]) if j["grupo"] != "Interzonal" else ""

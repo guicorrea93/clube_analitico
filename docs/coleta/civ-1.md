@@ -259,13 +259,13 @@ Gerado por `python coleta/civ-1/importar.py`. Pacote em `data/coleta/civ-1/pacot
 - W.O./pontos para o mandante — Issia Wazi Réveil Club de Daloa (1997-04-05): +1 GD
 - W.O./pontos para o visitante — Stade d'Abidjan Sabé Sports (s/d): played later; +1 GD
 - W.O./pontos para o mandante — JS Bassam FC Man (1997-04-10): played Apr 10; +2 GD
-- W.O./pontos para o visitante — Africa Sports Stade d'Abidjan (1997-04-12): +1 GD?
+- W.O./pontos para o visitante — Africa Sports Stade d'Abidjan (1997-04-12): +1 GD?; data entre 12/04/1997 e 13/04/1997 (a página dá só o intervalo)
 - W.O./pontos para o mandante — Issia Wazi AS Oumé (1997-04-19): inferred +2 GD; reported 1-1
 - W.O./pontos para o mandante — Stella Club d'Adjamé JS Bassam (s/d): played later; +1 GD?
-- W.O./pontos para o mandante — ASEC Mimosas ASC Bouaké (1997-04-26): +2 GD
-- decidido fora de campo — Stella Club d'Adjamé Lazer (1997-04-26): awarded 2-0
-- decidido fora de campo — Lazer Stade d'Abidjan (1997-05-10): awarded 0-2
-- decidido fora de campo — Lazer Africa Sports (1997-05-17): awarded 0-2
+- W.O./pontos para o mandante — ASEC Mimosas ASC Bouaké (1997-04-26): +2 GD; data entre 26/04/1997 e 27/04/1997 (a página dá só o intervalo)
+- decidido fora de campo — Stella Club d'Adjamé Lazer (1997-04-26): awarded 2-0; data entre 26/04/1997 e 27/04/1997 (a página dá só o intervalo)
+- decidido fora de campo — Lazer Stade d'Abidjan (1997-05-10): awarded 0-2; data entre 10/05/1997 e 11/05/1997 (a página dá só o intervalo)
+- decidido fora de campo — Lazer Africa Sports (1997-05-17): awarded 0-2; data entre 17/05/1997 e 18/05/1997 (a página dá só o intervalo)
 - W.O./pontos para o mandante — Stade d'Abidjan JS Bassam (1997-05-21): played May 21; +1 GD?
 - W.O./pontos para o visitante — Séwé Sport ASC Bouaké (1997-05-24): +1 GD
 - W.O./pontos para o mandante — AS Oumé Réveil Club de Daloa (1997-05-24): +1 GD
@@ -283,7 +283,7 @@ Gerado por `python coleta/civ-1/importar.py`. Pacote em `data/coleta/civ-1/pacot
 
 - W.O. com dois placares (regra da federação marfinense): o vencedor fica com o placar dado a ele ("awarded 2-0 to the winners") e a tabela conta 0-5 contra o perdedor ("and 0-5 against the losers"). O jogo fica com o placar do vencedor e a observação diz os 0-5; a conferência conta os 5 gols sofridos do perdedor
 - corrigido — Issia Wazi x USC Bassam (1998-04-29): mando pela matriz de resultados da Wikipédia fr (a RSSSF repete o mandante do outro jogo do par)
-- decidido fora de campo — AS Indenié Stade d'Abidjan (1998-01-10): awarded 1-0 to Stade and 0-5 against ASI for ineligible player; originally 2-1
+- decidido fora de campo — AS Indenié Stade d'Abidjan (1998-01-10): awarded 1-0 to Stade and 0-5 against ASI for ineligible player; originally 2-1; data entre 10/01/1998 e 11/01/1998 (a página dá só o intervalo)
 
 ### 1999
 
@@ -308,33 +308,33 @@ Gerado por `python coleta/civ-1/importar.py`. Pacote em `data/coleta/civ-1/pacot
 - W.O./pontos para o mandante — FC Man SC Gagnoa (1999-02-10): bt; inferred (by 1 goal)
 - W.O./pontos para o mandante — AS Oumé Satellite FC (1999-02-10): bt; inferred (by 2 goals)
 - W.O./pontos para o mandante — ASC Bouaké CO Korhogo (1999-02-10): bt; inferred (by 1 goal)
-- W.O./pontos para o visitante — Alliance Bouaké SC Gagnoa (1999-02-13): lt; inferred (by 1 goal)
-- W.O./pontos para o visitante — AS Indenié Stade d'Abidjan (1999-02-13): lt; inferred (by 3 goals)
-- W.O./pontos para o mandante — Sabé Sports Satellite FC (1999-02-13): bt; inferred (by 1 goal)
-- W.O./pontos para o mandante — CO Korhogo SOA (1999-02-13): bt; inferred (by 2 goals)
-- W.O./pontos para o visitante — FC Man AS Indenié (1999-04-24): lt; inferred (by 1 goal)
-- W.O./pontos para o mandante — SC Gagnoa Réveil Club de Daloa (1999-04-24): bt; inferred (by 1 goal)
-- W.O./pontos para o mandante — CO Korhogo AS Oumé (1999-04-24): bt; inferred (by 2 goals)
-- W.O./pontos para o mandante — Sabé Sports Issia Wazi (1999-04-24): bt; inferred (by 1 goal)
-- W.O./pontos para o mandante — SOA Satellite FC (1999-05-25): bt; inferred (by 1 goal)
-- W.O./pontos para o mandante — AS Indenié Réveil Club de Daloa (1999-05-29): bt; inferred (by 2 goals)
-- abandonado/suspenso, sem valer — CO Korhogo 1-0 Stella Club d'Adjamé (1999-05-29): abandoned
-- W.O./pontos para o mandante — RFC Daoukro Réveil Club de Daloa (1999-06-26): bt; inferred (by 1 goal)
-- W.O./pontos para o mandante — Stade d'Abidjan AS Indenié (1999-06-26): bt; inferred (by 1 goal)
-- W.O./pontos para o mandante — ASC Bouaké Rio Sports d'Anyama (1999-06-26): bt; inferred (by 5 goals?)
-- W.O./pontos para o mandante — Stella Club d'Adjamé AS Oumé (1999-06-26): bt; inferred (by 1 goal)
-- W.O./pontos para o visitante — SOA CO Korhogo (1999-06-26): lt; inferred (by 2 goals)
+- W.O./pontos para o visitante — Alliance Bouaké SC Gagnoa (1999-02-13): lt; inferred (by 1 goal); data entre 13/02/1999 e 14/02/1999 (a página dá só o intervalo)
+- W.O./pontos para o visitante — AS Indenié Stade d'Abidjan (1999-02-13): lt; inferred (by 3 goals); data entre 13/02/1999 e 14/02/1999 (a página dá só o intervalo)
+- W.O./pontos para o mandante — Sabé Sports Satellite FC (1999-02-13): bt; inferred (by 1 goal); data entre 13/02/1999 e 14/02/1999 (a página dá só o intervalo)
+- W.O./pontos para o mandante — CO Korhogo SOA (1999-02-13): bt; inferred (by 2 goals); data entre 13/02/1999 e 14/02/1999 (a página dá só o intervalo)
+- W.O./pontos para o visitante — FC Man AS Indenié (1999-04-24): lt; inferred (by 1 goal); data entre 24/04/1999 e 25/04/1999 (a página dá só o intervalo)
+- W.O./pontos para o mandante — SC Gagnoa Réveil Club de Daloa (1999-04-24): bt; inferred (by 1 goal); data entre 24/04/1999 e 25/04/1999 (a página dá só o intervalo)
+- W.O./pontos para o mandante — CO Korhogo AS Oumé (1999-04-24): bt; inferred (by 2 goals); data entre 24/04/1999 e 25/04/1999 (a página dá só o intervalo)
+- W.O./pontos para o mandante — Sabé Sports Issia Wazi (1999-04-24): bt; inferred (by 1 goal); data entre 24/04/1999 e 25/04/1999 (a página dá só o intervalo)
+- W.O./pontos para o mandante — SOA Satellite FC (1999-05-25): bt; inferred (by 1 goal); data entre 25/05/1999 e 26/05/1999 (a página dá só o intervalo)
+- W.O./pontos para o mandante — AS Indenié Réveil Club de Daloa (1999-05-29): bt; inferred (by 2 goals); data entre 29/05/1999 e 30/05/1999 (a página dá só o intervalo)
+- abandonado/suspenso, sem valer — CO Korhogo 1-0 Stella Club d'Adjamé (1999-05-29): abandoned; data entre 29/05/1999 e 30/05/1999 (a página dá só o intervalo)
+- W.O./pontos para o mandante — RFC Daoukro Réveil Club de Daloa (1999-06-26): bt; inferred (by 1 goal); data entre 26/06/1999 e 27/06/1999 (a página dá só o intervalo)
+- W.O./pontos para o mandante — Stade d'Abidjan AS Indenié (1999-06-26): bt; inferred (by 1 goal); data entre 26/06/1999 e 27/06/1999 (a página dá só o intervalo)
+- W.O./pontos para o mandante — ASC Bouaké Rio Sports d'Anyama (1999-06-26): bt; inferred (by 5 goals?); data entre 26/06/1999 e 27/06/1999 (a página dá só o intervalo)
+- W.O./pontos para o mandante — Stella Club d'Adjamé AS Oumé (1999-06-26): bt; inferred (by 1 goal); data entre 26/06/1999 e 27/06/1999 (a página dá só o intervalo)
+- W.O./pontos para o visitante — SOA CO Korhogo (1999-06-26): lt; inferred (by 2 goals); data entre 26/06/1999 e 27/06/1999 (a página dá só o intervalo)
 - W.O./pontos para o mandante — Alliance Bouaké Réveil Club de Daloa (1999-07-04): bt
 - W.O./pontos para o visitante — AS Indenié RFC Daoukro (1999-07-04): lt; inferred (by 1 goal)
 - W.O./pontos para o mandante — USC Bassam FC Man (1999-07-04): bt
 - W.O./pontos para o mandante — Satellite FC CO Korhogo (1999-07-04): bt; inferred (by 3 goals)
 - W.O./pontos para o mandante — Stella Club d'Adjamé ASC Bouaké (1999-07-04): bt; inferred (by 5 goals?)
-- W.O./pontos para o visitante — SC Gagnoa Séwé Sport (1999-07-31): o Gagnoa escalou um jogador irregular e perdeu os pontos (decisão de 19/08)
-- W.O./pontos para o mandante — Réveil Club de Daloa USC Bassam (1999-08-14): bt; inferred (by 1 goal)
-- W.O./pontos para o mandante — Séwé Sport AS Indenié (1999-08-14): bt; inferred
-- W.O./pontos para o visitante — Rio Sports d'Anyama CO Korhogo (1999-08-14): lt; inferred (by 1 goal)
-- W.O./pontos para o mandante — SOA AS Oumé (1999-08-14): bt; inferred
-- W.O./pontos para o mandante — Stella Club d'Adjamé Issia Wazi (1999-08-14): bt; inferred
+- W.O./pontos para o visitante — SC Gagnoa Séwé Sport (1999-07-31): o Gagnoa escalou um jogador irregular e perdeu os pontos (decisão de 19/08); data entre 31/07/1999 e 01/08/1999 (a página dá só o intervalo)
+- W.O./pontos para o mandante — Réveil Club de Daloa USC Bassam (1999-08-14): bt; inferred (by 1 goal); data entre 14/08/1999 e 15/08/1999 (a página dá só o intervalo)
+- W.O./pontos para o mandante — Séwé Sport AS Indenié (1999-08-14): bt; inferred; data entre 14/08/1999 e 15/08/1999 (a página dá só o intervalo)
+- W.O./pontos para o visitante — Rio Sports d'Anyama CO Korhogo (1999-08-14): lt; inferred (by 1 goal); data entre 14/08/1999 e 15/08/1999 (a página dá só o intervalo)
+- W.O./pontos para o mandante — SOA AS Oumé (1999-08-14): bt; inferred; data entre 14/08/1999 e 15/08/1999 (a página dá só o intervalo)
+- W.O./pontos para o mandante — Stella Club d'Adjamé Issia Wazi (1999-08-14): bt; inferred; data entre 14/08/1999 e 15/08/1999 (a página dá só o intervalo)
 
 ### 2000
 
@@ -348,7 +348,7 @@ Gerado por `python coleta/civ-1/importar.py`. Pacote em `data/coleta/civ-1/pacot
 - corrigido — CO Korhogo x Satellite FC (2000-05-21): mando pela matriz de resultados da Wikipédia fr (a RSSSF repete o mandante do outro jogo do par)
 - corrigido — Stella Club d'Adjamé x SOA (2000-05-21): mando pela matriz de resultados da Wikipédia fr (a RSSSF repete o mandante do outro jogo do par)
 - corrigido — Satellite FC x Stade d'Abidjan (None): mando pela matriz de resultados da Wikipédia fr (a RSSSF repete o mandante do outro jogo do par)
-- decidido fora de campo — ASEC Mimosas Stade d'Abidjan (2000-10-18): awarded 5-0 due to forfait
+- decidido fora de campo — ASEC Mimosas Stade d'Abidjan (2000-10-18): awarded 5-0 due to forfait; data entre 18/10/2000 e 19/10/2000 (a página dá só o intervalo)
 
 ### 2001
 

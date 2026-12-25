@@ -240,7 +240,7 @@ Gerado por `python coleta/ben-1/importar.py`. Pacote em `data/coleta/ben-1/pacot
 - abandonado/suspenso, sem valer — JA Missérété Panthères de Djougou (2005-12-28): 2-1, abd at 70'
 - abandonado/suspenso, sem valer — Espoir de Savalou USC (2006-01-07): 0-0, abd at 70' due to rain
 - W.O./pontos para o mandante — JA Kétou Mambas Noirs (2006-01-11): win without goals given to JSP, forfait Mambas
-- W.O./pontos para o visitante — USC Avrankou Omnisport (2006-01-18): lt
+- W.O./pontos para o visitante — USC Avrankou Omnisport (2006-01-18): lt; data entre 18/01/2006 e 19/01/2006 (a página dá só o intervalo)
 - W.O./pontos para o mandante — Soleil FC Buffles du Borgou (2006-05-11): win without goals given to Soleil, forfait Buffles
 - W.O./pontos para o mandante — Panthères de Djougou Mogas 90 (2006-05-11): win without goals given to Panthères, forfait Mogas 90
 - W.O./pontos para o visitante — UAC Dragons de l'Ouémé (2006-06-15): win without goals given to Dragons, forfait UNB

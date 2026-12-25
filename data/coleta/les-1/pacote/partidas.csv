@@ -1,13 +1,13 @@
 id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_visitante,penaltis_mandante,penaltis_visitante,resultado_especial,estadio,cidade,publico,fonte,fonte_id,gols_texto,observacao
-1999-0001,1999,Primeira fase,,,1999-04-17,,Arsenal de Maseru,Matlama,2,0,,,,,,,RSSSF,rsssf:leso99:15,,
-1999-0002,1999,Primeira fase,,,1999-04-17,,Lesotho Correctional Services,Roaring Lions de Maputsoe,0,0,,,,,,,RSSSF,rsssf:leso99:16,,
-1999-0003,1999,Primeira fase,,,1999-04-17,,Liphakoe,Lesotho Defence Force,3,2,,,,,,,RSSSF,rsssf:leso99:17,,
-1999-0004,1999,Primeira fase,,,1999-04-17,,Roma Rovers,Linare,1,2,,,,,,,RSSSF,rsssf:leso99:18,,
-1999-0005,1999,Primeira fase,,,1999-04-17,,Lioli,Bantu de Mafeteng,3,4,,,,,,,RSSSF,rsssf:leso99:19,,
-1999-0006,1999,Primeira fase,,,1999-06-12,,Matlama,Linare,0,3,,,,,,,RSSSF,rsssf:leso99:22,,
-1999-0007,1999,Primeira fase,,,1999-06-12,,Arsenal de Maseru,Lesotho Correctional Services,2,1,,,,,,,RSSSF,rsssf:leso99:23,,
-1999-0008,1999,Primeira fase,,,1999-06-12,,Roma Rovers,Bantu de Mafeteng,,,,,abd,,,,RSSSF,rsssf:leso99:24,,abandonado ou suspenso; não vale na tabela
-1999-0009,1999,Primeira fase,,,1999-06-12,,Arsenal de Maseru,Lesotho Correctional Services,,,,,n/p,,,,RSSSF,rsssf:leso99:44,,LPS dns
+1999-0001,1999,Primeira fase,,,,,Arsenal de Maseru,Matlama,2,0,,,,,,,RSSSF,rsssf:leso99:15,,data entre 17/04/1999 e 18/04/1999 (a página dá só o intervalo)
+1999-0002,1999,Primeira fase,,,,,Lesotho Correctional Services,Roaring Lions de Maputsoe,0,0,,,,,,,RSSSF,rsssf:leso99:16,,data entre 17/04/1999 e 18/04/1999 (a página dá só o intervalo)
+1999-0003,1999,Primeira fase,,,,,Liphakoe,Lesotho Defence Force,3,2,,,,,,,RSSSF,rsssf:leso99:17,,data entre 17/04/1999 e 18/04/1999 (a página dá só o intervalo)
+1999-0004,1999,Primeira fase,,,,,Roma Rovers,Linare,1,2,,,,,,,RSSSF,rsssf:leso99:18,,data entre 17/04/1999 e 18/04/1999 (a página dá só o intervalo)
+1999-0005,1999,Primeira fase,,,,,Lioli,Bantu de Mafeteng,3,4,,,,,,,RSSSF,rsssf:leso99:19,,data entre 17/04/1999 e 18/04/1999 (a página dá só o intervalo)
+1999-0006,1999,Primeira fase,,,,,Matlama,Linare,0,3,,,,,,,RSSSF,rsssf:leso99:22,,data entre 12/06/1999 e 13/06/1999 (a página dá só o intervalo)
+1999-0007,1999,Primeira fase,,,,,Arsenal de Maseru,Lesotho Correctional Services,2,1,,,,,,,RSSSF,rsssf:leso99:23,,data entre 12/06/1999 e 13/06/1999 (a página dá só o intervalo)
+1999-0008,1999,Primeira fase,,,,,Roma Rovers,Bantu de Mafeteng,,,,,abd,,,,RSSSF,rsssf:leso99:24,,abandonado ou suspenso; não vale na tabela; data entre 12/06/1999 e 13/06/1999 (a página dá só o intervalo)
+1999-0009,1999,Primeira fase,,,,,Arsenal de Maseru,Lesotho Correctional Services,,,,,n/p,,,,RSSSF,rsssf:leso99:44,,LPS dns; data entre 12/06/1999 e 13/06/1999 (a página dá só o intervalo)
 1999-0010,1999,Primeira fase,,10,,,Matlama,Liphakoe,1,0,,,,,,,RSSSF,rsssf:leso99:47,,
 1999-0011,1999,Primeira fase,,10,,,Bantu de Mafeteng,Arsenal de Maseru,5,1,,,,,,,RSSSF,rsssf:leso99:48,,
 1999-0012,1999,Primeira fase,,10,,,Lesotho Defence Force,Roma Rovers,3,0,,,,,,,RSSSF,rsssf:leso99:49,,
@@ -25,21 +25,21 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-0024,1999,Primeira fase,,,1999-07-24,,Liphakoe,Linare,0,0,,,,,,,RSSSF,rsssf:leso99:67,,
 1999-0025,1999,Primeira fase,,,1999-07-24,,Bantu de Mafeteng,Roma Rovers,0,0,,,,,,,RSSSF,rsssf:leso99:68,,
 1999-0026,1999,Primeira fase,,,1999-07-25,,Matlama,Lesotho Defence Force,0,1,,,,,,,RSSSF,rsssf:leso99:70,,
-1999-0027,1999,Primeira fase,,,1999-07-31,,Lesotho Defence Force,Bantu de Mafeteng,,,,,abd,,,,RSSSF,rsssf:leso99:90,,abandonado ou suspenso; não vale na tabela; abd at 3-0
-1999-0028,1999,Primeira fase,,,1999-07-31,,Lesotho Mounted Police Service,Roaring Lions de Maputsoe,2,0,,,,,,,RSSSF,rsssf:leso99:91,,
-1999-0029,1999,Primeira fase,,,1999-07-31,,Matlama,Lesotho Correctional Services,0,3,,,,,,,RSSSF,rsssf:leso99:92,,
-1999-0030,1999,Primeira fase,,,1999-07-31,,Roma Rovers,Liphakoe,0,1,,,,,,,RSSSF,rsssf:leso99:93,,
-1999-0031,1999,Primeira fase,,,1999-07-31,,Linare,Arsenal de Maseru,1,0,,,,,,,RSSSF,rsssf:leso99:94,,
-1999-0032,1999,Primeira fase,,,1999-07-31,,Lerotholi Polytechnic,Lioli,3,1,,,,,,,RSSSF,rsssf:leso99:95,,
-1999-0033,1999,Primeira fase,,,1999-08-07,,Lioli,Liphakoe,1,3,,,,,,,RSSSF,rsssf:leso99:101,,
-1999-0034,1999,Primeira fase,,,1999-08-07,,Liphakoe,Lesotho Mounted Police Service,2,1,,,,,,,RSSSF,rsssf:leso99:102,,
-1999-0035,1999,Primeira fase,,,1999-08-07,,Bantu de Mafeteng,Lerotholi Polytechnic,0,1,,,,,,,RSSSF,rsssf:leso99:103,,
-1999-0036,1999,Primeira fase,,,1999-08-07,,Matlama,Arsenal de Maseru,1,1,,,,,,,RSSSF,rsssf:leso99:104,,
-1999-0037,1999,Primeira fase,,,1999-08-07,,Lesotho Correctional Services,Linare,3,1,,,,,,,RSSSF,rsssf:leso99:105,,
-1999-0038,1999,Primeira fase,,,1999-08-07,,Lesotho Defence Force,Roaring Lions de Maputsoe,2,0,,,,,,,RSSSF,rsssf:leso99:106,,
-1999-0039,1999,Primeira fase,,,1999-08-09,,Roaring Lions de Maputsoe,Lesotho Defence Force,0,2,,,,,,,RSSSF,rsssf:leso99:111,,
-1999-0040,1999,Primeira fase,,,1999-08-09,,Arsenal de Maseru,Bantu de Mafeteng,0,0,,,,,,,RSSSF,rsssf:leso99:112,,
-1999-0041,1999,Primeira fase,,,1999-08-09,,Linare,Roma Rovers,1,1,,,,,,,RSSSF,rsssf:leso99:113,,
+1999-0027,1999,Primeira fase,,,,,Lesotho Defence Force,Bantu de Mafeteng,,,,,abd,,,,RSSSF,rsssf:leso99:90,,abandonado ou suspenso; não vale na tabela; abd at 3-0; data entre 31/07/1999 e 01/08/1999 (a página dá só o intervalo)
+1999-0028,1999,Primeira fase,,,,,Lesotho Mounted Police Service,Roaring Lions de Maputsoe,2,0,,,,,,,RSSSF,rsssf:leso99:91,,data entre 31/07/1999 e 01/08/1999 (a página dá só o intervalo)
+1999-0029,1999,Primeira fase,,,,,Matlama,Lesotho Correctional Services,0,3,,,,,,,RSSSF,rsssf:leso99:92,,data entre 31/07/1999 e 01/08/1999 (a página dá só o intervalo)
+1999-0030,1999,Primeira fase,,,,,Roma Rovers,Liphakoe,0,1,,,,,,,RSSSF,rsssf:leso99:93,,data entre 31/07/1999 e 01/08/1999 (a página dá só o intervalo)
+1999-0031,1999,Primeira fase,,,,,Linare,Arsenal de Maseru,1,0,,,,,,,RSSSF,rsssf:leso99:94,,data entre 31/07/1999 e 01/08/1999 (a página dá só o intervalo)
+1999-0032,1999,Primeira fase,,,,,Lerotholi Polytechnic,Lioli,3,1,,,,,,,RSSSF,rsssf:leso99:95,,data entre 31/07/1999 e 01/08/1999 (a página dá só o intervalo)
+1999-0033,1999,Primeira fase,,,,,Lioli,Liphakoe,1,3,,,,,,,RSSSF,rsssf:leso99:101,,data entre 07/08/1999 e 08/08/1999 (a página dá só o intervalo)
+1999-0034,1999,Primeira fase,,,,,Liphakoe,Lesotho Mounted Police Service,2,1,,,,,,,RSSSF,rsssf:leso99:102,,data entre 07/08/1999 e 08/08/1999 (a página dá só o intervalo)
+1999-0035,1999,Primeira fase,,,,,Bantu de Mafeteng,Lerotholi Polytechnic,0,1,,,,,,,RSSSF,rsssf:leso99:103,,data entre 07/08/1999 e 08/08/1999 (a página dá só o intervalo)
+1999-0036,1999,Primeira fase,,,,,Matlama,Arsenal de Maseru,1,1,,,,,,,RSSSF,rsssf:leso99:104,,data entre 07/08/1999 e 08/08/1999 (a página dá só o intervalo)
+1999-0037,1999,Primeira fase,,,,,Lesotho Correctional Services,Linare,3,1,,,,,,,RSSSF,rsssf:leso99:105,,data entre 07/08/1999 e 08/08/1999 (a página dá só o intervalo)
+1999-0038,1999,Primeira fase,,,,,Lesotho Defence Force,Roaring Lions de Maputsoe,2,0,,,,,,,RSSSF,rsssf:leso99:106,,data entre 07/08/1999 e 08/08/1999 (a página dá só o intervalo)
+1999-0039,1999,Primeira fase,,,,,Roaring Lions de Maputsoe,Lesotho Defence Force,0,2,,,,,,,RSSSF,rsssf:leso99:111,,data entre 09/08/1999 e 10/08/1999 (a página dá só o intervalo)
+1999-0040,1999,Primeira fase,,,,,Arsenal de Maseru,Bantu de Mafeteng,0,0,,,,,,,RSSSF,rsssf:leso99:112,,data entre 09/08/1999 e 10/08/1999 (a página dá só o intervalo)
+1999-0041,1999,Primeira fase,,,,,Linare,Roma Rovers,1,1,,,,,,,RSSSF,rsssf:leso99:113,,data entre 09/08/1999 e 10/08/1999 (a página dá só o intervalo)
 1999-0042,1999,Primeira fase,,,1999-08-21,,Liphakoe,Arsenal de Maseru,2,2,,,,,,,RSSSF,rsssf:leso99:121,,
 1999-0043,1999,Primeira fase,,,1999-08-21,,Lerotholi Polytechnic,Lesotho Defence Force,0,2,,,,,,,RSSSF,rsssf:leso99:122,,
 1999-0044,1999,Primeira fase,,,1999-09-05,,Arsenal de Maseru,Lesotho Correctional Services,1,1,,,,,,,RSSSF,rsssf:leso99:125,,
@@ -51,10 +51,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-0050,1999,Primeira fase,,,1999-09-06,,Lerotholi Polytechnic,Linare,1,1,,,,,,,RSSSF,rsssf:leso99:133,,
 1999-0051,1999,Primeira fase,,,1999-09-06,,Arsenal de Maseru,Lesotho Mounted Police Service,1,0,,,,,,,RSSSF,rsssf:leso99:134,,
 1999-0052,1999,Primeira fase,,,1999-09-06,,Lesotho Defence Force,Liphakoe,3,0,,,,,,,RSSSF,rsssf:leso99:135,,
-1999-0053,1999,Primeira fase,,,1999-09-11,,Lesotho Correctional Services,Bantu de Mafeteng,2,1,,,,,,,RSSSF,rsssf:leso99:138,,
-1999-0054,1999,Primeira fase,,,1999-09-11,,Matlama,Lesotho Mounted Police Service,2,0,,,,,,,RSSSF,rsssf:leso99:139,,
-1999-0055,1999,Primeira fase,,,1999-09-11,,Roaring Lions de Maputsoe,Lerotholi Polytechnic,3,2,,,,,,,RSSSF,rsssf:leso99:140,,
-1999-0056,1999,Primeira fase,,,1999-09-11,,Lesotho Defence Force,Arsenal de Maseru,1,0,,,,,,,RSSSF,rsssf:leso99:141,,
+1999-0053,1999,Primeira fase,,,,,Lesotho Correctional Services,Bantu de Mafeteng,2,1,,,,,,,RSSSF,rsssf:leso99:138,,data entre 11/09/1999 e 12/09/1999 (a página dá só o intervalo)
+1999-0054,1999,Primeira fase,,,,,Matlama,Lesotho Mounted Police Service,2,0,,,,,,,RSSSF,rsssf:leso99:139,,data entre 11/09/1999 e 12/09/1999 (a página dá só o intervalo)
+1999-0055,1999,Primeira fase,,,,,Roaring Lions de Maputsoe,Lerotholi Polytechnic,3,2,,,,,,,RSSSF,rsssf:leso99:140,,data entre 11/09/1999 e 12/09/1999 (a página dá só o intervalo)
+1999-0056,1999,Primeira fase,,,,,Lesotho Defence Force,Arsenal de Maseru,1,0,,,,,,,RSSSF,rsssf:leso99:141,,data entre 11/09/1999 e 12/09/1999 (a página dá só o intervalo)
 1999-0057,1999,Primeira fase,,,1999-09-19,,Roma Rovers,Lesotho Mounted Police Service,1,4,,,,,,,RSSSF,rsssf:leso99:144,,
 1999-0058,1999,Primeira fase,,,1999-09-19,,Lesotho Correctional Services,Liphakoe,2,2,,,,,,,RSSSF,rsssf:leso99:145,,
 1999-0059,1999,Primeira fase,,,1999-09-19,,Lerotholi Polytechnic,Arsenal de Maseru,2,2,,,,,,,RSSSF,rsssf:leso99:146,,
@@ -82,13 +82,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-01-0014,2000/01,Fase única,,,2001-07-29,,Matlama,Lerotholi Polytechnic,0,3,,,awd,,,,RSSSF,rsssf:leso01:50,,decidido fora de campo; abd at 1-1 in 87' August 22: Premier League decision was: Matlama FC forfeit three (3) points and
 2001-02-0001,2001/02,Fase única,,,2001-10-04,,Matlama,Lesotho Mounted Police Service,,,,,n/p,,,,RSSSF,rsssf:leso02:41,,Matlama dns
 2001-02-0002,2001/02,Fase única,,,2001-10-07,,Mazenod Swallows,Matlama,,,,,n/p,,,,RSSSF,rsssf:leso02:43,,Matlama dns
-2001-02-0003,2001/02,Fase única,,,,,Lesotho Defence Force,Linare,3,0,,,,,,,RSSSF,rsssf:leso02:46,,"Dec 15,16?"
-2001-02-0004,2001/02,Fase única,,,,,Lesotho Defence Force,Maradona Juniors,3,0,,,,,,,RSSSF,rsssf:leso02:47,,"Dec 15,16?"
-2001-02-0005,2001/02,Fase única,,,,,Matlama,Linare,1,0,,,,,,,RSSSF,rsssf:leso02:50,,"Feb 2,3?"
-2001-02-0006,2001/02,Fase única,,,,,Maradona Juniors,Majantja,1,3,,,,,,,RSSSF,rsssf:leso02:51,,"Feb 2,3?"
-2001-02-0007,2001/02,Fase única,,,,,Chelsea (Lesoto),Mazenod Swallows,2,1,,,,,,,RSSSF,rsssf:leso02:52,,"Feb 2,3?"
-2001-02-0008,2001/02,Fase única,,,,,Lioli,Lifefo,0,0,,,,,,,RSSSF,rsssf:leso02:53,,"Feb 2,3?"
-2001-02-0009,2001/02,Fase única,,,,,Liphakoe,Lesotho Mounted Police Service,1,1,,,,,,,RSSSF,rsssf:leso02:54,,"Feb 2,3?"
+2001-02-0003,2001/02,Fase única,,,,,Lesotho Defence Force,Linare,3,0,,,,,,,RSSSF,rsssf:leso02:46,,data entre 15/12/2001 e 16/12/2001 (a página dá só o intervalo)
+2001-02-0004,2001/02,Fase única,,,,,Lesotho Defence Force,Maradona Juniors,3,0,,,,,,,RSSSF,rsssf:leso02:47,,data entre 15/12/2001 e 16/12/2001 (a página dá só o intervalo)
+2001-02-0005,2001/02,Fase única,,,,,Matlama,Linare,1,0,,,,,,,RSSSF,rsssf:leso02:50,,data entre 02/02/2002 e 03/02/2002 (a página dá só o intervalo)
+2001-02-0006,2001/02,Fase única,,,,,Maradona Juniors,Majantja,1,3,,,,,,,RSSSF,rsssf:leso02:51,,data entre 02/02/2002 e 03/02/2002 (a página dá só o intervalo)
+2001-02-0007,2001/02,Fase única,,,,,Chelsea (Lesoto),Mazenod Swallows,2,1,,,,,,,RSSSF,rsssf:leso02:52,,data entre 02/02/2002 e 03/02/2002 (a página dá só o intervalo)
+2001-02-0008,2001/02,Fase única,,,,,Lioli,Lifefo,0,0,,,,,,,RSSSF,rsssf:leso02:53,,data entre 02/02/2002 e 03/02/2002 (a página dá só o intervalo)
+2001-02-0009,2001/02,Fase única,,,,,Liphakoe,Lesotho Mounted Police Service,1,1,,,,,,,RSSSF,rsssf:leso02:54,,data entre 02/02/2002 e 03/02/2002 (a página dá só o intervalo)
 2001-02-0010,2001/02,Fase única,,,,,Matlama,Majantja,0,0,,,,,,,RSSSF,rsssf:leso02:57,,
 2001-02-0011,2001/02,Fase única,,,2002-03-17,,Lesotho Correctional Services,Lerotholi Polytechnic,0,0,,,,,,,RSSSF,rsssf:leso02:60,,
 2002-03-0001,2002/03,Fase única,,,2002-09-21,,Lesotho Correctional Services,Lesotho Defence Force,0,1,,,,,,,RSSSF,rsssf:leso03:15,,
@@ -105,17 +105,17 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-03-0012,2002/03,Fase única,,,2003-03-30,,Matlama,Lerotholi Polytechnic,2,0,,,,,,,RSSSF,rsssf:leso03:34,,
 2002-03-0013,2002/03,Fase única,,,2003-03-30,,Lesotho Defence Force,Maradona Juniors,1,0,,,,,,,RSSSF,rsssf:leso03:35,,
 2002-03-0014,2002/03,Fase única,,,,,Mazenod Swallows,Matlama,3,1,,,,,,,RSSSF,rsssf:leso03:43,,
-2003-04-0001,2003/04,Fase única,,1,2003-11-22,,Likhopo,Lerotholi Polytechnic,0,2,,,,,,,RSSSF,rsssf:leso04:15,,
-2003-04-0002,2003/04,Fase única,,1,2003-11-22,,Butha-Buthe Warriors,Lifefo,0,1,,,,,,,RSSSF,rsssf:leso04:16,,
-2003-04-0003,2003/04,Fase única,,1,2003-11-22,,Chelsea (Lesoto),Lesotho Mounted Police Service,0,1,,,,,,,RSSSF,rsssf:leso04:17,,
-2003-04-0004,2003/04,Fase única,,1,2003-11-22,,Linare,Lesotho Defence Force,2,3,,,,,,,RSSSF,rsssf:leso04:18,,
-2003-04-0005,2003/04,Fase única,,1,2003-11-22,,Arsenal de Maseru,Lioli,0,1,,,,,,,RSSSF,rsssf:leso04:19,,
-2003-04-0006,2003/04,Fase única,,1,2003-11-22,,Matlama,Lesotho Correctional Services,1,0,,,,,,,RSSSF,rsssf:leso04:20,,
-2003-04-0007,2003/04,Fase única,,1,2003-11-22,,Roma Rovers,Chelsea (Lesoto),1,0,,,,,,,RSSSF,rsssf:leso04:21,,
-2003-04-0008,2003/04,Fase única,,1,2003-11-22,,Lesotho Correctional Services,Linare,1,0,,,,,,,RSSSF,rsssf:leso04:22,,
-2003-04-0009,2003/04,Fase única,,1,2003-11-22,,Lesotho Defence Force,Likhopo,1,0,,,,,,,RSSSF,rsssf:leso04:23,,
-2003-04-0010,2003/04,Fase única,,1,2003-11-22,,Mazenod Swallows,Lifefo,2,0,,,,,,,RSSSF,rsssf:leso04:24,,
-2003-04-0011,2003/04,Fase única,,1,2003-11-22,,Butha-Buthe Warriors,Arsenal de Maseru,1,1,,,,,,,RSSSF,rsssf:leso04:25,,
+2003-04-0001,2003/04,Fase única,,1,,,Likhopo,Lerotholi Polytechnic,0,2,,,,,,,RSSSF,rsssf:leso04:15,,data entre 22/11/2003 e 23/11/2003 (a página dá só o intervalo)
+2003-04-0002,2003/04,Fase única,,1,,,Butha-Buthe Warriors,Lifefo,0,1,,,,,,,RSSSF,rsssf:leso04:16,,data entre 22/11/2003 e 23/11/2003 (a página dá só o intervalo)
+2003-04-0003,2003/04,Fase única,,1,,,Chelsea (Lesoto),Lesotho Mounted Police Service,0,1,,,,,,,RSSSF,rsssf:leso04:17,,data entre 22/11/2003 e 23/11/2003 (a página dá só o intervalo)
+2003-04-0004,2003/04,Fase única,,1,,,Linare,Lesotho Defence Force,2,3,,,,,,,RSSSF,rsssf:leso04:18,,data entre 22/11/2003 e 23/11/2003 (a página dá só o intervalo)
+2003-04-0005,2003/04,Fase única,,1,,,Arsenal de Maseru,Lioli,0,1,,,,,,,RSSSF,rsssf:leso04:19,,data entre 22/11/2003 e 23/11/2003 (a página dá só o intervalo)
+2003-04-0006,2003/04,Fase única,,1,,,Matlama,Lesotho Correctional Services,1,0,,,,,,,RSSSF,rsssf:leso04:20,,data entre 22/11/2003 e 23/11/2003 (a página dá só o intervalo)
+2003-04-0007,2003/04,Fase única,,1,,,Roma Rovers,Chelsea (Lesoto),1,0,,,,,,,RSSSF,rsssf:leso04:21,,data entre 22/11/2003 e 23/11/2003 (a página dá só o intervalo)
+2003-04-0008,2003/04,Fase única,,1,,,Lesotho Correctional Services,Linare,1,0,,,,,,,RSSSF,rsssf:leso04:22,,data entre 22/11/2003 e 23/11/2003 (a página dá só o intervalo)
+2003-04-0009,2003/04,Fase única,,1,,,Lesotho Defence Force,Likhopo,1,0,,,,,,,RSSSF,rsssf:leso04:23,,data entre 22/11/2003 e 23/11/2003 (a página dá só o intervalo)
+2003-04-0010,2003/04,Fase única,,1,,,Mazenod Swallows,Lifefo,2,0,,,,,,,RSSSF,rsssf:leso04:24,,data entre 22/11/2003 e 23/11/2003 (a página dá só o intervalo)
+2003-04-0011,2003/04,Fase única,,1,,,Butha-Buthe Warriors,Arsenal de Maseru,1,1,,,,,,,RSSSF,rsssf:leso04:25,,data entre 22/11/2003 e 23/11/2003 (a página dá só o intervalo)
 2003-04-0012,2003/04,Fase única,,4,2003-12-05,,Linare,Lioli,6,0,,,,,,,RSSSF,rsssf:leso04:32,,
 2003-04-0013,2003/04,Fase única,,4,2003-12-17,,Matlama,Arsenal de Maseru,3,0,,,,,,,RSSSF,rsssf:leso04:37,,
 2003-04-0014,2003/04,Fase única,,4,2003-12-18,,Lesotho Correctional Services,Matlama,0,1,,,,,,,RSSSF,rsssf:leso04:39,,

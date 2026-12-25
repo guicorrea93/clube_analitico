@@ -162,7 +162,7 @@ Gerado por `python coleta/mtn-1/importar.py`. Pacote em `data/coleta/mtn-1/pacot
 
 - jogos incompletos (só os resultados que a página traz)
 - a RSSSF só traz algumas rodadas (o campeonato teve 36, quatro turnos) e os dois primeiros da tabela final
-- decidido fora de campo — Delta FC Terrouzi FC (2002-08-09): awarded; Terrouzi dns
+- decidido fora de campo — Delta FC Terrouzi FC (2002-08-09): awarded; Terrouzi dns; data entre 09/08/2002 e 10/08/2002 (a página dá só o intervalo)
 - abandonado/suspenso, sem valer — Terrouzi FC FC Nouadhibou (2002-08-24): abd due rain
 
 ### 2003
@@ -184,7 +184,7 @@ Gerado por `python coleta/mtn-1/importar.py`. Pacote em `data/coleta/mtn-1/pacot
 - corrigido — ASC SNIM x ASC Mauritel (2004-07-02): o SNIM 0-0 Mauritel de 02/07/2004 está duas vezes na página ("Moved Matches" da rodada 16, l.242, e rodada 18, l.257): fica o da rodada 18 (MTN1-006)
 - W.O./pontos para o mandante — ASC Entente Sebkha ASC Police (2004-02-24): bt
 - não jogado — FC Ksar Terrouzi FC (2004-06-18)
-- não jogado — ASC Police Terrouzi FC (2004-06-26): Terrouzi forfeit
+- não jogado — ASC Police Terrouzi FC (2004-06-26): Terrouzi forfeit; data entre 26/06/2004 e 27/06/2004 (a página dá só o intervalo)
 - não jogado — Terrouzi FC AS Garde Nationale (2004-07-02): Terrouzi forfeit
 - W.O./pontos para o visitante — FC Nouadhibou ASC Mauritel (2004-07-16): lt
 - decidido fora de campo — ASC Gendrim FC Nouadhibou (2004-09-07): awarded Nouadhibou; Gendrim forfeit

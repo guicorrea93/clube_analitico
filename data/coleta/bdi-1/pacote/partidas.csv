@@ -72,13 +72,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-0028,2008,Fase única,,10,2008-05-12,,Flamengo de Ngagara,Santos de Cibitoke,2,1,,,,,,,RSSSF,rsssf:buru08:105,,
 2008-0029,2008,Fase única,,10,2008-05-12,,Delta Star de Gatumba,LLB S4A,1,2,,,,,,,RSSSF,rsssf:buru08:106,,
 2008-0030,2008,Fase única,,18,2008-08-03,,Inter Star,Vital'ô,2,0,,,,,,,RSSSF,rsssf:buru08:132,,
-2008-0031,2008,Fase única,,19,2008-08-09,,Inter Star,Zèbres de Gitega,2,2,,,,,,,RSSSF,rsssf:buru08:135,,
-2008-0032,2008,Fase única,,19,2008-08-09,,Athlético Olympique,Delta Star de Gatumba,4,0,,,,,,,RSSSF,rsssf:buru08:136,,
-2008-0033,2008,Fase única,,19,2008-08-09,,Olympic Star de Muyinga,Vital'ô,0,2,,,,,,,RSSSF,rsssf:buru08:137,,
-2008-0034,2008,Fase única,,19,2008-08-09,,Volontaires de Kanyosha,Flamengo de Ngagara,1,2,,,,,,,RSSSF,rsssf:buru08:138,,
-2008-0035,2008,Fase única,,19,2008-08-09,,Musongati,LLB S4A,1,0,,,,,,,RSSSF,rsssf:buru08:139,,
-2008-0036,2008,Fase única,,19,2008-08-09,,Wazee de Rumonge,Alsafa Onze Africain,2,0,,,,,,,RSSSF,rsssf:buru08:140,,
-2008-0037,2008,Fase única,,19,2008-08-09,,Prince Louis,Etoile de l'Est de Ruyigi,2,0,,,,,,,RSSSF,rsssf:buru08:141,,
+2008-0031,2008,Fase única,,19,,,Inter Star,Zèbres de Gitega,2,2,,,,,,,RSSSF,rsssf:buru08:135,,data entre 09/08/2008 e 10/08/2008 (a página dá só o intervalo)
+2008-0032,2008,Fase única,,19,,,Athlético Olympique,Delta Star de Gatumba,4,0,,,,,,,RSSSF,rsssf:buru08:136,,data entre 09/08/2008 e 10/08/2008 (a página dá só o intervalo)
+2008-0033,2008,Fase única,,19,,,Olympic Star de Muyinga,Vital'ô,0,2,,,,,,,RSSSF,rsssf:buru08:137,,data entre 09/08/2008 e 10/08/2008 (a página dá só o intervalo)
+2008-0034,2008,Fase única,,19,,,Volontaires de Kanyosha,Flamengo de Ngagara,1,2,,,,,,,RSSSF,rsssf:buru08:138,,data entre 09/08/2008 e 10/08/2008 (a página dá só o intervalo)
+2008-0035,2008,Fase única,,19,,,Musongati,LLB S4A,1,0,,,,,,,RSSSF,rsssf:buru08:139,,data entre 09/08/2008 e 10/08/2008 (a página dá só o intervalo)
+2008-0036,2008,Fase única,,19,,,Wazee de Rumonge,Alsafa Onze Africain,2,0,,,,,,,RSSSF,rsssf:buru08:140,,data entre 09/08/2008 e 10/08/2008 (a página dá só o intervalo)
+2008-0037,2008,Fase única,,19,,,Prince Louis,Etoile de l'Est de Ruyigi,2,0,,,,,,,RSSSF,rsssf:buru08:141,,data entre 09/08/2008 e 10/08/2008 (a página dá só o intervalo)
 2008-0038,2008,Fase única,,20,,,Vital'ô,Wazee de Rumonge,,,,,emp,,,,RSSSF,rsssf:buru08:151,,empate sem placar conhecido (a página diz só que foi empate)
 2008-0039,2008,Fase única,,21,,,Volontaires de Kanyosha,Vital'ô,0,0,,,,,,,RSSSF,rsssf:buru08:154,,
 2008-0040,2008,Fase única,,21,,,Inter Star,Wazee de Rumonge,2,0,,,,,,,RSSSF,rsssf:buru08:155,,
@@ -95,25 +95,25 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-0051,2008,Fase única,,22,2008-08-30,,Olympic Star de Muyinga,Musongati,2,1,,,,,,,RSSSF,rsssf:buru08:168,,
 2008-0052,2008,Fase única,,22,2008-08-30,,Delta Star de Gatumba,Nile Olympic,1,2,,,,,,,RSSSF,rsssf:buru08:169,,?!
 2008-0053,2008,Fase única,,22,2008-08-30,,Volontaires de Kanyosha,Wazee de Rumonge,0,0,,,,,,,RSSSF,rsssf:buru08:170,,
-2008-0054,2008,Fase única,,25,2008-09-27,,Inter Star,Santos de Cibitoke,0,0,,,,,,,RSSSF,rsssf:buru08:180,,
-2008-0055,2008,Fase única,,25,2008-09-27,,Flamengo de Ngagara,Delta Star de Gatumba,4,1,,,,,,,RSSSF,rsssf:buru08:181,,
-2008-0056,2008,Fase única,,25,2008-09-27,,Vital'ô,Musongati,5,0,,,,,,,RSSSF,rsssf:buru08:182,,
-2008-0057,2008,Fase única,,25,2008-09-27,,Athlético Olympique,Volontaires de Kanyosha,2,1,,,,,,,RSSSF,rsssf:buru08:183,,
-2008-0058,2008,Fase única,,25,2008-09-27,,Olympic Star de Muyinga,LLB S4A,1,1,,,,,,,RSSSF,rsssf:buru08:184,,
-2008-0059,2008,Fase única,,25,2008-09-27,,Alsafa Onze Africain,Etoile de l'Est de Ruyigi,3,2,,,,,,,RSSSF,rsssf:buru08:185,,
-2008-0060,2008,Fase única,,25,2008-09-27,,Zèbres de Gitega,Nile Olympic,1,1,,,,,,,RSSSF,rsssf:buru08:186,,
-2008-0061,2008,Fase única,,26,2008-10-04,,Inter Star,Prince Louis,2,0,,,,,,,RSSSF,rsssf:buru08:197,,
-2008-0062,2008,Fase única,,26,2008-10-04,,Vital'ô,Athlético Olympique,2,1,,,,,,,RSSSF,rsssf:buru08:198,,
-2008-0063,2008,Fase única,,26,2008-10-04,,Flamengo de Ngagara,LLB S4A,5,0,,,,,,,RSSSF,rsssf:buru08:199,,
-2008-0064,2008,Fase única,,26,2008-10-04,,Athlético Olympique,Alsafa Onze Africain,1,0,,,,,,,RSSSF,rsssf:buru08:200,,
-2008-0065,2008,Fase única,,28,2008-10-25,,Inter Star,LLB S4A,3,1,,,,,,,RSSSF,rsssf:buru08:203,,
-2008-0066,2008,Fase única,,28,2008-10-25,,Vital'ô,Nile Olympic,1,0,,,,,,,RSSSF,rsssf:buru08:204,,
-2008-0067,2008,Fase única,,28,2008-10-25,,Flamengo de Ngagara,Prince Louis,,,,,emp,,,,RSSSF,rsssf:buru08:205,,empate sem placar conhecido (a página diz só que foi empate)
-2008-0068,2008,Fase única,,28,2008-10-25,,Musongati,Zèbres de Gitega,2,0,,,,,,,RSSSF,rsssf:buru08:206,,
-2008-0069,2008,Fase única,,28,2008-10-25,,Wazee de Rumonge,Delta Star de Gatumba,3,0,,,,,,,RSSSF,rsssf:buru08:207,,
-2008-0070,2008,Fase única,,28,2008-10-25,,Santos de Cibitoke,Olympic Star de Muyinga,0,1,,,,,,,RSSSF,rsssf:buru08:208,,
-2008-0071,2008,Fase única,,28,2008-10-25,,Etoile de l'Est de Ruyigi,Volontaires de Kanyosha,1,1,,,,,,,RSSSF,rsssf:buru08:209,,
-2008-0072,2008,Fase única,,28,2008-10-25,,Athlético Olympique,Alsafa Onze Africain,2,1,,,,,,,RSSSF,rsssf:buru08:210,,
+2008-0054,2008,Fase única,,25,,,Inter Star,Santos de Cibitoke,0,0,,,,,,,RSSSF,rsssf:buru08:180,,data entre 27/09/2008 e 28/09/2008 (a página dá só o intervalo)
+2008-0055,2008,Fase única,,25,,,Flamengo de Ngagara,Delta Star de Gatumba,4,1,,,,,,,RSSSF,rsssf:buru08:181,,data entre 27/09/2008 e 28/09/2008 (a página dá só o intervalo)
+2008-0056,2008,Fase única,,25,,,Vital'ô,Musongati,5,0,,,,,,,RSSSF,rsssf:buru08:182,,data entre 27/09/2008 e 28/09/2008 (a página dá só o intervalo)
+2008-0057,2008,Fase única,,25,,,Athlético Olympique,Volontaires de Kanyosha,2,1,,,,,,,RSSSF,rsssf:buru08:183,,data entre 27/09/2008 e 28/09/2008 (a página dá só o intervalo)
+2008-0058,2008,Fase única,,25,,,Olympic Star de Muyinga,LLB S4A,1,1,,,,,,,RSSSF,rsssf:buru08:184,,data entre 27/09/2008 e 28/09/2008 (a página dá só o intervalo)
+2008-0059,2008,Fase única,,25,,,Alsafa Onze Africain,Etoile de l'Est de Ruyigi,3,2,,,,,,,RSSSF,rsssf:buru08:185,,data entre 27/09/2008 e 28/09/2008 (a página dá só o intervalo)
+2008-0060,2008,Fase única,,25,,,Zèbres de Gitega,Nile Olympic,1,1,,,,,,,RSSSF,rsssf:buru08:186,,data entre 27/09/2008 e 28/09/2008 (a página dá só o intervalo)
+2008-0061,2008,Fase única,,26,,,Inter Star,Prince Louis,2,0,,,,,,,RSSSF,rsssf:buru08:197,,data entre 04/10/2008 e 05/10/2008 (a página dá só o intervalo)
+2008-0062,2008,Fase única,,26,,,Vital'ô,Athlético Olympique,2,1,,,,,,,RSSSF,rsssf:buru08:198,,data entre 04/10/2008 e 05/10/2008 (a página dá só o intervalo)
+2008-0063,2008,Fase única,,26,,,Flamengo de Ngagara,LLB S4A,5,0,,,,,,,RSSSF,rsssf:buru08:199,,data entre 04/10/2008 e 05/10/2008 (a página dá só o intervalo)
+2008-0064,2008,Fase única,,26,,,Athlético Olympique,Alsafa Onze Africain,1,0,,,,,,,RSSSF,rsssf:buru08:200,,data entre 04/10/2008 e 05/10/2008 (a página dá só o intervalo)
+2008-0065,2008,Fase única,,28,,,Inter Star,LLB S4A,3,1,,,,,,,RSSSF,rsssf:buru08:203,,data entre 25/10/2008 e 26/10/2008 (a página dá só o intervalo)
+2008-0066,2008,Fase única,,28,,,Vital'ô,Nile Olympic,1,0,,,,,,,RSSSF,rsssf:buru08:204,,data entre 25/10/2008 e 26/10/2008 (a página dá só o intervalo)
+2008-0067,2008,Fase única,,28,,,Flamengo de Ngagara,Prince Louis,,,,,emp,,,,RSSSF,rsssf:buru08:205,,empate sem placar conhecido (a página diz só que foi empate); data entre 25/10/2008 e 26/10/2008 (a página dá só o intervalo)
+2008-0068,2008,Fase única,,28,,,Musongati,Zèbres de Gitega,2,0,,,,,,,RSSSF,rsssf:buru08:206,,data entre 25/10/2008 e 26/10/2008 (a página dá só o intervalo)
+2008-0069,2008,Fase única,,28,,,Wazee de Rumonge,Delta Star de Gatumba,3,0,,,,,,,RSSSF,rsssf:buru08:207,,data entre 25/10/2008 e 26/10/2008 (a página dá só o intervalo)
+2008-0070,2008,Fase única,,28,,,Santos de Cibitoke,Olympic Star de Muyinga,0,1,,,,,,,RSSSF,rsssf:buru08:208,,data entre 25/10/2008 e 26/10/2008 (a página dá só o intervalo)
+2008-0071,2008,Fase única,,28,,,Etoile de l'Est de Ruyigi,Volontaires de Kanyosha,1,1,,,,,,,RSSSF,rsssf:buru08:209,,data entre 25/10/2008 e 26/10/2008 (a página dá só o intervalo)
+2008-0072,2008,Fase única,,28,,,Athlético Olympique,Alsafa Onze Africain,2,1,,,,,,,RSSSF,rsssf:buru08:210,,data entre 25/10/2008 e 26/10/2008 (a página dá só o intervalo)
 2008-0073,2008,Fase única,,29,,,Vital'ô,Zèbres de Gitega,,,,,vit_m,,,,RSSSF,rsssf:buru08:233,,vitória do Vital'ô sem placar conhecido (a página diz só quem venceu)
 2008-0074,2008,Fase única,,29,,,Inter Star,Olympic Star de Muyinga,,,,,vit_m,,,,RSSSF,rsssf:buru08:234,,vitória do Inter Star sem placar conhecido (a página diz só quem venceu)
 2008-0075,2008,Fase única,,30,,,Inter Star,Alsafa Onze Africain,,,,,vit_m,,,,RSSSF,rsssf:buru08:237,,vitória do Inter Star sem placar conhecido (a página diz só quem venceu)
@@ -150,21 +150,21 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-0030,2009,Fase única,,11,2009-05-02,,Wazee de Rumonge,Flamengo de Ngagara,1,3,,,,,,,RSSSF,rsssf:buru09:70,,
 2009-0031,2009,Fase única,,11,2009-05-02,,Musongati,Académie Tchité,1,2,,,,,,,RSSSF,rsssf:buru09:71,,
 2009-0032,2009,Fase única,,12,,,LLB S4A,Vital'ô,1,2,,,,,,,RSSSF,rsssf:buru09:96,,
-2009-0033,2009,Fase única,,14,2009-06-13,,Athlético Olympique,LLB S4A,0,1,,,,,,,RSSSF,rsssf:buru09:129,,
-2009-0034,2009,Fase única,,14,2009-06-13,,Delta Star de Gatumba,Vital'ô,0,3,,,,,,,RSSSF,rsssf:buru09:130,,
-2009-0035,2009,Fase única,,14,2009-06-13,,Inter Star,Académie Tchité,2,0,,,,,,,RSSSF,rsssf:buru09:131,,
-2009-0036,2009,Fase única,,14,2009-06-13,,Aigle Noir de Makamba,Flamengo de Ngagara,0,1,,,,,,,RSSSF,rsssf:buru09:132,,
+2009-0033,2009,Fase única,,14,,,Athlético Olympique,LLB S4A,0,1,,,,,,,RSSSF,rsssf:buru09:129,,data entre 13/06/2009 e 14/06/2009 (a página dá só o intervalo)
+2009-0034,2009,Fase única,,14,,,Delta Star de Gatumba,Vital'ô,0,3,,,,,,,RSSSF,rsssf:buru09:130,,data entre 13/06/2009 e 14/06/2009 (a página dá só o intervalo)
+2009-0035,2009,Fase única,,14,,,Inter Star,Académie Tchité,2,0,,,,,,,RSSSF,rsssf:buru09:131,,data entre 13/06/2009 e 14/06/2009 (a página dá só o intervalo)
+2009-0036,2009,Fase única,,14,,,Aigle Noir de Makamba,Flamengo de Ngagara,0,1,,,,,,,RSSSF,rsssf:buru09:132,,data entre 13/06/2009 e 14/06/2009 (a página dá só o intervalo)
 2009-0037,2009,Fase única,,15,2009-06-20,,Inter Star,Vital'ô,2,0,,,,,,,RSSSF,rsssf:buru09:135,,
 2009-0038,2009,Fase única,,16,2009-06-28,,Vital'ô,LLB S4A,3,1,,,,,,,RSSSF,rsssf:buru09:138,,
 2009-0039,2009,Fase única,,16,2009-06-28,,Inter Star,Prince Louis,0,3,,,awd,,,,RSSSF,rsssf:buru09:139,,decidido fora de campo; awarded 0-3; Inter Star fielded ineligible player
-2009-0040,2009,Fase única,,17,2009-07-04,,Olympic Star de Muyinga,Vital'ô,1,1,,,,,,,RSSSF,rsssf:buru09:150,,
-2009-0041,2009,Fase única,,17,2009-07-04,,Flamengo de Ngagara,Musongati,2,2,,,,,,,RSSSF,rsssf:buru09:151,,
-2009-0042,2009,Fase única,,17,2009-07-04,,Delta Star de Gatumba,Académie Tchité,0,0,,,,,,,RSSSF,rsssf:buru09:152,,
-2009-0043,2009,Fase única,,17,2009-07-04,,LLB S4A,Volontaires de Kanyosha,1,1,,,,,,,RSSSF,rsssf:buru09:153,,
-2009-0044,2009,Fase única,,17,2009-07-04,,Athlético Olympique,Prince Louis,6,0,,,,,,,RSSSF,rsssf:buru09:154,,
+2009-0040,2009,Fase única,,17,,,Olympic Star de Muyinga,Vital'ô,1,1,,,,,,,RSSSF,rsssf:buru09:150,,data entre 04/07/2009 e 05/07/2009 (a página dá só o intervalo)
+2009-0041,2009,Fase única,,17,,,Flamengo de Ngagara,Musongati,2,2,,,,,,,RSSSF,rsssf:buru09:151,,data entre 04/07/2009 e 05/07/2009 (a página dá só o intervalo)
+2009-0042,2009,Fase única,,17,,,Delta Star de Gatumba,Académie Tchité,0,0,,,,,,,RSSSF,rsssf:buru09:152,,data entre 04/07/2009 e 05/07/2009 (a página dá só o intervalo)
+2009-0043,2009,Fase única,,17,,,LLB S4A,Volontaires de Kanyosha,1,1,,,,,,,RSSSF,rsssf:buru09:153,,data entre 04/07/2009 e 05/07/2009 (a página dá só o intervalo)
+2009-0044,2009,Fase única,,17,,,Athlético Olympique,Prince Louis,6,0,,,,,,,RSSSF,rsssf:buru09:154,,data entre 04/07/2009 e 05/07/2009 (a página dá só o intervalo)
 2009-0045,2009,Fase única,,24,2009-09-12,,Athlético Olympique,Inter Star,1,1,,,,,,,RSSSF,rsssf:buru09:194,,
 2009-0046,2009,Fase única,,24,2009-09-13,,Prince Louis,Vital'ô,2,0,,,,,,,RSSSF,rsssf:buru09:196,,
-2009-0047,2009,Fase única,,24,2009-09-12,,Flamengo de Ngagara,LLB S4A,0,1,,,,,,,RSSSF,rsssf:buru09:198,,
+2009-0047,2009,Fase única,,24,,,Flamengo de Ngagara,LLB S4A,0,1,,,,,,,RSSSF,rsssf:buru09:198,,data entre 12/09/2009 e 13/09/2009 (a página dá só o intervalo)
 2010-0001,2010,Fase única,,1,2009-12-24,,Flamengo de Ngagara,Delta Star de Gatumba,2,1,,,,,,,RSSSF,rsssf:buru2010:42,,
 2010-0002,2010,Fase única,,1,2009-12-26,,Espoir de Gatumba,Vital'ô,0,4,,,,,,,RSSSF,rsssf:buru2010:44,,
 2010-0003,2010,Fase única,,1,2009-12-26,,Muzinga,Wazee de Rumonge,4,1,,,,,,,RSSSF,rsssf:buru2010:45,,

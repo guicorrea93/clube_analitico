@@ -173,7 +173,7 @@ Gerado por `python coleta/rwa-1/importar.py`. Pacote em `data/coleta/rwa-1/pacot
 - corrigido — Kigali City FC x Kiyovu Sports (None): a linha "Kigali City drw Kiyovu Sport" (data e mando desconhecidos) repete a da linha 90; o returno é o 1-1 de 2/12: fica um só
 - W.O./pontos para o mandante — Rayon Sports Marines FC (2004-02-20): bt; Marines did not score
 - W.O./pontos para o mandante — Kiyovu Sports Mukura Victory Sports (2004-04-18): bt
-- decidido fora de campo — Renaissance de Kigali Police FC (Ruanda) (2004-10-16): awarded 2-0, one Police player without license
+- decidido fora de campo — Renaissance de Kigali Police FC (Ruanda) (2004-10-16): awarded 2-0, one Police player without license; data entre 16/10/2004 e 17/10/2004 (a página dá só o intervalo)
 - W.O./pontos para o mandante — APR FC Mukura Victory Sports (2004-11-04): bt
 - W.O./pontos para o visitante — Léopard FC de Kigali APR FC (2004-11-13): lt; inferred
 - W.O./pontos para o visitante — Mukura Victory Sports Rayon Sports (2004-11-14): lt; inferred

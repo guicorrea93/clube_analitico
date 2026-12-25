@@ -247,17 +247,17 @@ Gerado por `python coleta/ken-1/importar.py`. Pacote em `data/coleta/ken-1/pacot
 - jogos incompletos (só os resultados que a página traz)
 - linha lida como jogo e descartada (clube não reconhecido): kenya98:286 «Kenya Breweries x Gor Mahia (?)»
 - abandonado/suspenso, sem valer — Chemelil Sugar Sony Sugar (1998-02-02): abandoned at 1-1 in 85'
-- W.O./pontos para o visitante — Utalii FC Mumias Sugar (1998-02-21): lt
-- W.O./pontos para o visitante — Reli FC Nzoia Sugar (1998-02-21): lt
+- W.O./pontos para o visitante — Utalii FC Mumias Sugar (1998-02-21): lt; data entre 21/02/1998 e 22/02/1998 (a página dá só o intervalo)
+- W.O./pontos para o visitante — Reli FC Nzoia Sugar (1998-02-21): lt; data entre 21/02/1998 e 22/02/1998 (a página dá só o intervalo)
 - abandonado/suspenso, sem valer — Shabana Sony Sugar (1998-03-15): abandoned at 0-2
-- decidido fora de campo — Mumias Sugar Ulinzi Stars (1998-04-04): awarded 0-2 to Ulinzi; originally 0-0
-- decidido fora de campo — Mumias Sugar Re-Union (1998-04-18): awarded 0-2 to Re-Union; originally 3-0
-- W.O./pontos para o visitante — Shabana Eldoret FC (1998-04-25): lt
-- W.O./pontos para o mandante — Oserian Sony Sugar (1998-04-25): bt
+- decidido fora de campo — Mumias Sugar Ulinzi Stars (1998-04-04): awarded 0-2 to Ulinzi; originally 0-0; data entre 04/04/1998 e 05/04/1998 (a página dá só o intervalo)
+- decidido fora de campo — Mumias Sugar Re-Union (1998-04-18): awarded 0-2 to Re-Union; originally 3-0; data entre 18/04/1998 e 19/04/1998 (a página dá só o intervalo)
+- W.O./pontos para o visitante — Shabana Eldoret FC (1998-04-25): lt; data entre 25/04/1998 e 26/04/1998 (a página dá só o intervalo)
+- W.O./pontos para o mandante — Oserian Sony Sugar (1998-04-25): bt; data entre 25/04/1998 e 26/04/1998 (a página dá só o intervalo)
 - decidido fora de campo — Gor Mahia Re-Union (s/d): awarded 0-2 to Re-Union; originally 3-0
 - abandonado/suspenso, sem valer — Reli FC Mafuko Bombers (1998-05-24): abandoned at 0-1 due to rain
 - abandonado/suspenso, sem valer — Re-Union Green Berets (1998-05-24): abandoned at 1-1 due to rain
-- anulado — Oserian 1-1 Sony Sugar (1998-08-08): annulled?
+- anulado — Oserian 1-1 Sony Sugar (1998-08-08): annulled?; data entre 08/08/1998 e 09/08/1998 (a página dá só o intervalo)
 - decidido fora de campo — Ulinzi Stars Reli FC (1998-08-29): awarded 0-2, originally 2-0
 - não jogado — AFC Leopards Mumias Sugar (1998-09-12): first awarded 2-0; not played due to temporary suspension Mumias; award revoked, to be replayed
 - decidido fora de campo — Nzoia Sugar Sony Sugar (1998-10-17): awarded 0-2, originally 1-1
@@ -274,41 +274,41 @@ Gerado por `python coleta/ken-1/importar.py`. Pacote em `data/coleta/ken-1/pacot
 - anulado — Shabana 0-1 Red Berets (1999-02-06): temporarily annulled
 - anulado — Red Berets 1-2 Sony Sugar (1999-02-14): temporarily annulled
 - anulado — Red Berets 0-2 Re-Union (1999-02-15): temporarily annulled
-- anulado — Red Berets 1-4 Mumias Sugar (1999-03-06): temporarily annulled
-- anulado — Red Berets 1-2 Coast Stars (1999-03-13): temporarily annulled
-- abandonado/suspenso, sem valer — Mathare United Shabana (1999-04-24): abd at 2-0
-- decidido fora de campo — Mumias Sugar Chemelil Sugar (1999-04-24): abd at 2-1, awarded 0-2
-- decidido fora de campo — Nzoia Sugar Re-Union (1999-05-08): awarded 2-0
-- abandonado/suspenso, sem valer — Coast Stars Eldoret FC (1999-05-15): abandoned at 2-0
-- decidido fora de campo — AFC Leopards Oserian (1999-06-05): abd at 0-0, awarded 0-2
-- abandonado/suspenso, sem valer — Brooke Bond Kisumu All Stars (1999-07-31): abd at 1-0 in 63'
-- W.O./pontos para o mandante — Shabana Oserian (1999-09-18): bt
+- anulado — Red Berets 1-4 Mumias Sugar (1999-03-06): temporarily annulled; data entre 06/03/1999 e 07/03/1999 (a página dá só o intervalo)
+- anulado — Red Berets 1-2 Coast Stars (1999-03-13): temporarily annulled; data entre 13/03/1999 e 14/03/1999 (a página dá só o intervalo)
+- abandonado/suspenso, sem valer — Mathare United Shabana (1999-04-24): abd at 2-0; data entre 24/04/1999 e 25/04/1999 (a página dá só o intervalo)
+- decidido fora de campo — Mumias Sugar Chemelil Sugar (1999-04-24): abd at 2-1, awarded 0-2; data entre 24/04/1999 e 25/04/1999 (a página dá só o intervalo)
+- decidido fora de campo — Nzoia Sugar Re-Union (1999-05-08): awarded 2-0; data entre 08/05/1999 e 09/05/1999 (a página dá só o intervalo)
+- abandonado/suspenso, sem valer — Coast Stars Eldoret FC (1999-05-15): abandoned at 2-0; data entre 15/05/1999 e 16/05/1999 (a página dá só o intervalo)
+- decidido fora de campo — AFC Leopards Oserian (1999-06-05): abd at 0-0, awarded 0-2; data entre 05/06/1999 e 06/06/1999 (a página dá só o intervalo)
+- abandonado/suspenso, sem valer — Brooke Bond Kisumu All Stars (1999-07-31): abd at 1-0 in 63'; data entre 31/07/1999 e 01/08/1999 (a página dá só o intervalo)
+- W.O./pontos para o mandante — Shabana Oserian (1999-09-18): bt; data entre 18/09/1999 e 19/09/1999 (a página dá só o intervalo)
 - W.O./pontos para o visitante — Utalii FC Eldoret KCC (s/d): lt
 - decidido fora de campo — Red Berets Mumias Sugar (s/d): Red Berets didn t show; awd 0-2
-- decidido fora de campo — Mumias Sugar Kisumu All Stars (1999-10-16): Kisumu dns
-- abandonado/suspenso, sem valer — Coast Stars Sony Sugar (1999-10-23): abd at 3-0 in 86'
-- decidido fora de campo — Re-Union Eldoret KCC (1999-11-13): awd 2-0
-- abandonado/suspenso, sem valer — Gor Mahia Chemelil Sugar (1999-11-13): abd at 1-2 in 80', awd 0-2
-- W.O./pontos para o visitante — Oserian Tusker FC (1999-11-27): lt
+- decidido fora de campo — Mumias Sugar Kisumu All Stars (1999-10-16): Kisumu dns; data entre 16/10/1999 e 18/10/1999 (a página dá só o intervalo)
+- abandonado/suspenso, sem valer — Coast Stars Sony Sugar (1999-10-23): abd at 3-0 in 86'; data entre 23/10/1999 e 24/10/1999 (a página dá só o intervalo)
+- decidido fora de campo — Re-Union Eldoret KCC (1999-11-13): awd 2-0; data entre 13/11/1999 e 14/11/1999 (a página dá só o intervalo)
+- abandonado/suspenso, sem valer — Gor Mahia Chemelil Sugar (1999-11-13): abd at 1-2 in 80', awd 0-2; data entre 13/11/1999 e 14/11/1999 (a página dá só o intervalo)
+- W.O./pontos para o visitante — Oserian Tusker FC (1999-11-27): lt; data entre 27/11/1999 e 28/11/1999 (a página dá só o intervalo)
 
 ### 2000
 
 - jogos incompletos (só os resultados que a página traz)
-- abandonado/suspenso, sem valer — Chemelil Sugar Pan Paper (2000-03-11): awd 3-0 to Chemelil
-- W.O./pontos para o mandante — Oserian Brooke Bond (2000-03-11): bt
-- W.O./pontos para o visitante — Eldoret KCC Nzoia Sugar (2000-03-11): lt
-- decidido fora de campo — Nakuru Police Shabana (2000-03-11): awd 3-0, Shabana dns
+- abandonado/suspenso, sem valer — Chemelil Sugar Pan Paper (2000-03-11): awd 3-0 to Chemelil; data entre 11/03/2000 e 12/03/2000 (a página dá só o intervalo)
+- W.O./pontos para o mandante — Oserian Brooke Bond (2000-03-11): bt; data entre 11/03/2000 e 12/03/2000 (a página dá só o intervalo)
+- W.O./pontos para o visitante — Eldoret KCC Nzoia Sugar (2000-03-11): lt; data entre 11/03/2000 e 12/03/2000 (a página dá só o intervalo)
+- decidido fora de campo — Nakuru Police Shabana (2000-03-11): awd 3-0, Shabana dns; data entre 11/03/2000 e 12/03/2000 (a página dá só o intervalo)
 - decidido fora de campo — AFC Leopards Nzoia Sugar (2000-04-15): awd 0-3
 - decidido fora de campo — KCB Eldoret KCC (2000-04-29): awd 3-0
-- abandonado/suspenso, sem valer — Mumias Sugar Utalii FC (2000-05-06): abd at 0-0 in 21' due to rain
-- decidido fora de campo — KCB AFC Leopards (2000-07-08): abd at 1-0 in 78'; awarded 3-0 to KCB
-- decidido fora de campo — Sony Sugar Pan Paper (2000-07-08): awarded 3-0 to Sony in Sep
-- decidido fora de campo — Re-Union Pan Paper (2000-08-05): awarded 0-3; originally 2-0
-- W.O./pontos para o mandante — Ulinzi Stars Kimbo FC (2000-08-05): bt
-- decidido fora de campo — Chemelil Sugar Kimbo FC (2000-09-02): abd in 50', Kimbo walked out; awarded 3-0 to Chemelil
-- decidido fora de campo — Brooke Bond 0-0 Coast Stars (2000-09-16): award of 3-0 to Brooke Bond revoked
+- abandonado/suspenso, sem valer — Mumias Sugar Utalii FC (2000-05-06): abd at 0-0 in 21' due to rain; data entre 06/05/2000 e 07/05/2000 (a página dá só o intervalo)
+- decidido fora de campo — KCB AFC Leopards (2000-07-08): abd at 1-0 in 78'; awarded 3-0 to KCB; data entre 08/07/2000 e 09/07/2000 (a página dá só o intervalo)
+- decidido fora de campo — Sony Sugar Pan Paper (2000-07-08): awarded 3-0 to Sony in Sep; data entre 08/07/2000 e 09/07/2000 (a página dá só o intervalo)
+- decidido fora de campo — Re-Union Pan Paper (2000-08-05): awarded 0-3; originally 2-0; data entre 05/08/2000 e 06/08/2000 (a página dá só o intervalo)
+- W.O./pontos para o mandante — Ulinzi Stars Kimbo FC (2000-08-05): bt; data entre 05/08/2000 e 06/08/2000 (a página dá só o intervalo)
+- decidido fora de campo — Chemelil Sugar Kimbo FC (2000-09-02): abd in 50', Kimbo walked out; awarded 3-0 to Chemelil; data entre 02/09/2000 e 03/09/2000 (a página dá só o intervalo)
+- decidido fora de campo — Brooke Bond 0-0 Coast Stars (2000-09-16): award of 3-0 to Brooke Bond revoked; data entre 16/09/2000 e 17/09/2000 (a página dá só o intervalo)
 - decidido fora de campo — Nzoia Sugar Brooke Bond (s/d): awd 0-3, originally 2-1
-- decidido fora de campo — Mumias Sugar Sony Sugar (2000-10-14): awarded 3-0, abd at 3-1 in 65'
+- decidido fora de campo — Mumias Sugar Sony Sugar (2000-10-14): awarded 3-0, abd at 3-1 in 65'; data entre 14/10/2000 e 15/10/2000 (a página dá só o intervalo)
 - abandonado/suspenso, sem valer — Kisumu Telkom Administration Police (2000-10-21): abd at 2-0 in 63'
 - não jogado — Administration Police Kisumu Telkom (2000-11-03): Telkom dns; assumed awarded 3-0
 
@@ -322,44 +322,44 @@ Gerado por `python coleta/ken-1/importar.py`. Pacote em `data/coleta/ken-1/pacot
 - tabela publicada x jogos — kenya01:17: Coast Stars tabela [33, 9, 12, 12, 21, 29] jogos [32, 9, 12, 11, 21, 29] — faltam 1 jogo(s) do clube na fonte dos jogos
 - tabela publicada x jogos — kenya01:17: Shabana tabela [32, 7, 12, 13, 22, 38] jogos [31, 7, 12, 12, 22, 35] — faltam 1 jogo(s) do clube na fonte dos jogos
 - tabela publicada x jogos — kenya01:17: Chemelil Sugar tabela [34, 7, 10, 17, 26, 50] jogos [34, 7, 10, 17, 27, 50] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
-- abandonado/suspenso, sem valer — Coast Stars Shabana (2001-03-10): abandoned at 3-0 due to Shabana s fans; result apparently stood
-- abandonado/suspenso, sem valer — Coast Stars Mathare United (2001-04-07): abd at 1-2 in 85; apparently awarded 0-2
-- abandonado/suspenso, sem valer — Chemelil Sugar Oserian (2001-05-05): abd at 0-1 due to rain
-- abandonado/suspenso, sem valer — Nzoia Sugar Ulinzi Stars (2001-05-12): abd at 0-0 in 63' due to rain
-- decidido fora de campo — Gor Mahia Mombasa Heroes (2001-05-19): Gor Mahia went to wrong field, Heroes to none; awarded 2-0
-- decidido fora de campo — Gor Mahia Nzoia Sugar (2001-05-26): awarded 0-2, originally 2-1 but Gor Mahia used ineligible player
-- abandonado/suspenso, sem valer — Shabana Gor Mahia (2001-06-09): abd at 0-1 in 45' due to rain
-- decidido fora de campo — Oserian Mathare United (2001-07-14): awarded 2-0, originally 1-1; Mathare appealed
-- decidido fora de campo — KCB Oserian (2001-08-11): awarded 0-2, originally 1-1 or 1-0, KCB appealed
-- W.O./pontos para o mandante — Coast Stars Brooke Bond (2001-08-25): bt
-- decidido fora de campo — Brooke Bond AFC Leopards (2001-09-01): abandoned at 2-3 in 90', awarded 0-2
-- decidido fora de campo — Brooke Bond Gor Mahia (2001-09-08): abandoned at 3-2 in 88', awarded 2-0
-- abandonado/suspenso, sem valer — Mumias Sugar Nakuru Police (2001-09-15): abandoned at 2-0 in 72'
-- abandonado/suspenso, sem valer — Kisumu Telkom Sony Sugar (2001-09-29): abandoned at 0-0 in 20' due to rain
-- decidido fora de campo — KCB Tusker FC (2001-10-13): awarded 2-0, Tusker left the pitch at 2-2 in 85' citing darkness
-- decidido fora de campo — Coast Stars Oserian (2001-11-03): awarded 0-2, abandoned at 1-2 in 87'
-- decidido fora de campo — Oserian Nakuru Police (2001-11-10): awarded 2-0
-- abandonado/suspenso, sem valer — Shabana AFC Leopards (2001-11-17): abd at 0-0 in 26' due to heavy rain
-- decidido fora de campo — Sony Sugar Tusker FC (2001-11-24): awarded 2-0, Tusker dns
-- decidido fora de campo — Coast Stars KCB (2001-12-08): awarded 0-2, Coast Stars dns
+- abandonado/suspenso, sem valer — Coast Stars Shabana (2001-03-10): abandoned at 3-0 due to Shabana s fans; result apparently stood; data entre 10/03/2001 e 11/03/2001 (a página dá só o intervalo)
+- abandonado/suspenso, sem valer — Coast Stars Mathare United (2001-04-07): abd at 1-2 in 85; apparently awarded 0-2; data entre 07/04/2001 e 08/04/2001 (a página dá só o intervalo)
+- abandonado/suspenso, sem valer — Chemelil Sugar Oserian (2001-05-05): abd at 0-1 due to rain; data entre 05/05/2001 e 06/05/2001 (a página dá só o intervalo)
+- abandonado/suspenso, sem valer — Nzoia Sugar Ulinzi Stars (2001-05-12): abd at 0-0 in 63' due to rain; data entre 12/05/2001 e 13/05/2001 (a página dá só o intervalo)
+- decidido fora de campo — Gor Mahia Mombasa Heroes (2001-05-19): Gor Mahia went to wrong field, Heroes to none; awarded 2-0; data entre 19/05/2001 e 20/05/2001 (a página dá só o intervalo)
+- decidido fora de campo — Gor Mahia Nzoia Sugar (2001-05-26): awarded 0-2, originally 2-1 but Gor Mahia used ineligible player; data entre 26/05/2001 e 27/05/2001 (a página dá só o intervalo)
+- abandonado/suspenso, sem valer — Shabana Gor Mahia (2001-06-09): abd at 0-1 in 45' due to rain; data entre 09/06/2001 e 10/06/2001 (a página dá só o intervalo)
+- decidido fora de campo — Oserian Mathare United (2001-07-14): awarded 2-0, originally 1-1; Mathare appealed; data entre 14/07/2001 e 15/07/2001 (a página dá só o intervalo)
+- decidido fora de campo — KCB Oserian (2001-08-11): awarded 0-2, originally 1-1 or 1-0, KCB appealed; data entre 11/08/2001 e 12/08/2001 (a página dá só o intervalo)
+- W.O./pontos para o mandante — Coast Stars Brooke Bond (2001-08-25): bt; data entre 25/08/2001 e 26/08/2001 (a página dá só o intervalo)
+- decidido fora de campo — Brooke Bond AFC Leopards (2001-09-01): abandoned at 2-3 in 90', awarded 0-2; data entre 01/09/2001 e 03/09/2001 (a página dá só o intervalo)
+- decidido fora de campo — Brooke Bond Gor Mahia (2001-09-08): abandoned at 3-2 in 88', awarded 2-0; data entre 08/09/2001 e 09/09/2001 (a página dá só o intervalo)
+- abandonado/suspenso, sem valer — Mumias Sugar Nakuru Police (2001-09-15): abandoned at 2-0 in 72'; data entre 15/09/2001 e 16/09/2001 (a página dá só o intervalo)
+- abandonado/suspenso, sem valer — Kisumu Telkom Sony Sugar (2001-09-29): abandoned at 0-0 in 20' due to rain; data entre 29/09/2001 e 30/09/2001 (a página dá só o intervalo)
+- decidido fora de campo — KCB Tusker FC (2001-10-13): awarded 2-0, Tusker left the pitch at 2-2 in 85' citing darkness; data entre 13/10/2001 e 14/10/2001 (a página dá só o intervalo)
+- decidido fora de campo — Coast Stars Oserian (2001-11-03): awarded 0-2, abandoned at 1-2 in 87'; data entre 03/11/2001 e 04/11/2001 (a página dá só o intervalo)
+- decidido fora de campo — Oserian Nakuru Police (2001-11-10): awarded 2-0; data entre 10/11/2001 e 12/11/2001 (a página dá só o intervalo)
+- abandonado/suspenso, sem valer — Shabana AFC Leopards (2001-11-17): abd at 0-0 in 26' due to heavy rain; data entre 17/11/2001 e 18/11/2001 (a página dá só o intervalo)
+- decidido fora de campo — Sony Sugar Tusker FC (2001-11-24): awarded 2-0, Tusker dns; data entre 24/11/2001 e 25/11/2001 (a página dá só o intervalo)
+- decidido fora de campo — Coast Stars KCB (2001-12-08): awarded 0-2, Coast Stars dns; data entre 08/12/2001 e 09/12/2001 (a página dá só o intervalo)
 
 ### 2002
 
 - jogos incompletos (só os resultados que a página traz)
-- decidido fora de campo — Shabana AFC Leopards (2002-02-09): Leopards dns (player strike); awarded 2-0
-- decidido fora de campo — Brooke Bond AFC Leopards (2002-02-09): Leopards dns (player strike); awarded 2-0
-- decidido fora de campo — AFC Leopards Kisima Bombers (2002-03-16): abd at 1-1 in 80', awarded 0-2
+- decidido fora de campo — Shabana AFC Leopards (2002-02-09): Leopards dns (player strike); awarded 2-0; data entre 09/02/2002 e 10/02/2002 (a página dá só o intervalo)
+- decidido fora de campo — Brooke Bond AFC Leopards (2002-02-09): Leopards dns (player strike); awarded 2-0; data entre 09/02/2002 e 10/02/2002 (a página dá só o intervalo)
+- decidido fora de campo — AFC Leopards Kisima Bombers (2002-03-16): abd at 1-1 in 80', awarded 0-2; data entre 16/03/2002 e 17/03/2002 (a página dá só o intervalo)
 - decidido fora de campo — Gor Mahia Ulinzi Stars (2002-03-31): Gor Mahia dns, awarded 0-2
 - decidido fora de campo — Shabana Mathare United (2002-04-06): awarded 0-2 walkover
 - decidido fora de campo — Oserian Chemelil Sugar (2002-04-13): awarded 2-0, Chemelil dns
-- abandonado/suspenso, sem valer — AFC Leopards Mathare United (2002-04-20): abd at 1-1 in 40' due to heavy rain
-- abandonado/suspenso, sem valer — Gor Mahia Thika United (2002-04-27): abd at 1-1 in 45'
+- abandonado/suspenso, sem valer — AFC Leopards Mathare United (2002-04-20): abd at 1-1 in 40' due to heavy rain; data entre 20/04/2002 e 21/04/2002 (a página dá só o intervalo)
+- abandonado/suspenso, sem valer — Gor Mahia Thika United (2002-04-27): abd at 1-1 in 45'; data entre 27/04/2002 e 28/04/2002 (a página dá só o intervalo)
 - decidido fora de campo — Brooke Bond Shabana (2002-05-01): awarded 2-0
 - abandonado/suspenso, sem valer — Sony Sugar Oserian (2002-05-18): abd at 0-0 in 76'; unclear whether finished
 - decidido fora de campo — Pan Paper Mombasa Heroes (2002-05-18): awarded 2-0
-- decidido fora de campo — Mathare United AFC Leopards (2002-06-01): abd at 1-1 in 88'; award of 2-0 declared void by High Court; to be replayed
-- decidido fora de campo — Mathare United Brooke Bond (2002-06-08): awarded 2-0, Brooke Bond dns - or ppd?
-- decidido fora de campo — Nzoia Sugar Brooke Bond (2002-06-22): Brooke Bond dns; awarded 2-0
+- decidido fora de campo — Mathare United AFC Leopards (2002-06-01): abd at 1-1 in 88'; award of 2-0 declared void by High Court; to be replayed; data entre 01/06/2002 e 02/06/2002 (a página dá só o intervalo)
+- decidido fora de campo — Mathare United Brooke Bond (2002-06-08): awarded 2-0, Brooke Bond dns - or ppd?; data entre 08/06/2002 e 09/06/2002 (a página dá só o intervalo)
+- decidido fora de campo — Nzoia Sugar Brooke Bond (2002-06-22): Brooke Bond dns; awarded 2-0; data entre 22/06/2002 e 23/06/2002 (a página dá só o intervalo)
 
 ### 2002/03
 
@@ -428,15 +428,15 @@ Gerado por `python coleta/ken-1/importar.py`. Pacote em `data/coleta/ken-1/pacot
 - decidido fora de campo — Sony Sugar Coast Stars (2004-01-10): Coast Stars dns, awarded 2-0
 - anulado — Shabana Mombasa Heroes (2004-01-10): Cook N Lite dns, awarded 2-0; to be annulled?; Cook 'N Lite excluído em meados de janeiro por não ir aos jogos fora ("Cook 'N Lite were excluded mid-January"); a tabela da página não conta os jogos dele
 - anulado — Mombasa Heroes Re-Union (2004-01-17): Cook N Lite excluded; Cook 'N Lite excluído em meados de janeiro por não ir aos jogos fora ("Cook 'N Lite were excluded mid-January"); a tabela da página não conta os jogos dele
-- decidido fora de campo — AFC Leopards Chemelil Sugar (2004-01-24): awarded 0-2; Leopards dns
-- decidido fora de campo — AFC Leopards Kisumu Telkom (2004-01-24): awarded 0-2; Leopards dns
+- decidido fora de campo — AFC Leopards Chemelil Sugar (2004-01-24): awarded 0-2; Leopards dns; data entre 24/01/2004 e 25/01/2004 (a página dá só o intervalo)
+- decidido fora de campo — AFC Leopards Kisumu Telkom (2004-01-24): awarded 0-2; Leopards dns; data entre 24/01/2004 e 25/01/2004 (a página dá só o intervalo)
 - decidido fora de campo — Coast Stars Re-Union (2004-02-28): awarded 0-2; Coast Stars dns, preferring a friendly match in Dar-es-Salaam
 - abandonado/suspenso, sem valer — Shabana Securicor (2004-05-15): abandoned at 0-2 in 45' due to lack
 - não jogado — Shabana Ulinzi Stars (2004-05-23): Ulinzi dns
 - decidido fora de campo — Chemelil Sugar Re-Union (2004-06-05): awarded 2-0, Re-Union dns
 - decidido fora de campo — Re-Union Administration Police (2004-06-06): awarded 2-0; Adm. Police dns
 - abandonado/suspenso, sem valer — Chemelil Sugar Ulinzi Stars (2004-06-13): abandoned at 1-0 in 65'; Ulinzi walked off
-- não jogado — AFC Leopards Sony Sugar (2004-07-03): Leopards dns on Jul 3, Sony dns on Jul 4; both now claim the 3 points
+- não jogado — AFC Leopards Sony Sugar (2004-07-03): Leopards dns on Jul 3, Sony dns on Jul 4; both now claim the 3 points; data entre 03/07/2004 e 04/07/2004 (a página dá só o intervalo)
 - não jogado — Kisumu Telkom AFC Leopards (2004-07-10): Leopards dns
 - não jogado — Chemelil Sugar AFC Leopards (2004-07-11): Leopards dns
 - não jogado — Sony Sugar Re-Union (2004-07-17): Re-Union dns

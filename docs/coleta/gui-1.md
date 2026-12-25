@@ -218,7 +218,7 @@ Gerado por `python coleta/gui-1/importar.py`. Pacote em `data/coleta/gui-1/pacot
 - só os jogos do Satellite FC e as tabelas da rodada 7 (só os pontos): a classificação é só o campeão da lista; a página: "ASFAG entered African Champions league 2004 so presumably won championship"
 - jogos incompletos (só os resultados que a página traz)
 - ajustado — guinea03, linhas 60 a 70: "Other results Satellite", sem rodada (GUI1-012; a "Round 8 [May 24,25]" de cima está vazia na página)
-- vitória sem placar (só o vencedor), do mandante — AS Kaloum Star Gangan FC (2003-03-15): bt
+- vitória sem placar (só o vencedor), do mandante — AS Kaloum Star Gangan FC (2003-03-15): bt; data entre 15/03/2003 e 16/03/2003 (a página dá só o intervalo)
 
 ### 2004
 
@@ -231,7 +231,7 @@ Gerado por `python coleta/gui-1/importar.py`. Pacote em `data/coleta/gui-1/pacot
 - texto da página corrigido — guinea05, linha 315: Horoya AC x Fello Star (rodada 9 da fase final): "1t" é "lt" (vitória do visitante); o Fello Star vai de 12 para 15 pontos nas "Top table" de antes e de depois da rodada
 - texto da página corrigido — guinea05, linha 316: AS Kaloum Star x Hafia FC (rodada 9 da fase final): "1t" é "lt" (vitória do visitante); o AS Kaloum fica com 11 pontos nas "Top table" de antes e de depois da rodada
 - ajustado — guinea05, linhas 71 a 74: rodada 5, "[Feb ?]": os 8 clubes são do grupo B e a lista termina com "Satellite bye" (GUI1-005; a página não repete o "Group B" e os jogos ficavam no grupo A)
-- vitória sem placar (só o vencedor), do visitante — Satellite FC de Conakry Milo FC de Kankan (2005-01-20): lt
+- vitória sem placar (só o vencedor), do visitante — Satellite FC de Conakry Milo FC de Kankan (2005-01-20): lt; data entre 20/01/2005 e 22/01/2005 (a página dá só o intervalo)
 - não jogado — AS Kaloum Star Satellite FC de Conakry (2005-10-02)
 - não jogado — Horoya AC Hafia FC (2005-10-02)
 - não jogado — Fello Star ASFAG (2005-10-02)
@@ -256,7 +256,7 @@ Gerado por `python coleta/gui-1/importar.py`. Pacote em `data/coleta/gui-1/pacot
 - vitória sem placar (só o vencedor), do visitante — Etoile de Guinée Horoya AC (2006-05-07): lt
 - vitória sem placar (só o vencedor), do mandante — Sifo FC Soumba FC (2006-05-11): bt
 - vitória sem placar (só o vencedor), do mandante — AS Kaloum Star Gangan FC (2006-07-03): bt
-- não jogado — Gangan FC ASM Sangarédi (2006-07-29): no ball to play!!!
+- não jogado — Gangan FC ASM Sangarédi (2006-07-29): no ball to play!!!; data entre 29/07/2006 e 30/07/2006 (a página dá só o intervalo)
 - decidido fora de campo — AS Kaloum Star Atlético Coléah (2006-11-08): awarded 3-0; 0-0, abd at 85'
 
 ### 2007

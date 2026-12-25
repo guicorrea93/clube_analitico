@@ -76,15 +76,15 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-0026,2002,Fase final,,,,,Satellite FC de Conakry,AS Kaloum Star,0,2,,,,,,,RSSSF,rsssf:guinea02:64,,
 2002-0027,2002,Final,,,2002-11-10,,Satellite FC de Conakry,AS Kaloum Star,,,,,abd,,,,RSSSF,rsssf:guinea02:67,,abandonado ou suspenso; não vale na tabela; abandonedd due to incidents
 2002-0028,2002,Final,,,2002-11-24,,Satellite FC de Conakry,AS Kaloum Star,3,2,,,,,,,RSSSF,rsssf:guinea02:70,,jogo repetido (o primeiro foi suspenso)
-2003-0001,2003,Primeira fase,A,1,2003-03-15,,AS Kaloum Star,Gangan FC,,,,,vit_m,,,,RSSSF,rsssf:guinea03:18,,vitória do AS Kaloum Star sem placar conhecido (a página diz só quem venceu)
-2003-0002,2003,Primeira fase,B,1,2003-03-15,,Baraka SSG,Horoya AC,2,1,,,,,,,RSSSF,rsssf:guinea03:20,,
-2003-0003,2003,Primeira fase,B,1,2003-03-15,,Satellite FC de Conakry,UC Kankan,3,0,,,,,,,RSSSF,rsssf:guinea03:21,,
-2003-0004,2003,Primeira fase,A,3,2003-03-29,,ASFAG,Simandou FC,5,1,,,,,,,RSSSF,rsssf:guinea03:25,,
-2003-0005,2003,Primeira fase,A,3,2003-03-29,,Gangan FC,Sifo FC,2,1,,,,,,,RSSSF,rsssf:guinea03:26,,
-2003-0006,2003,Primeira fase,A,3,2003-03-29,,AS Kaloum Star,CO Kakandé,2,1,,,,,,,RSSSF,rsssf:guinea03:27,,
-2003-0007,2003,Primeira fase,B,3,2003-03-29,,Satellite FC de Conakry,Friguiagbé FC,2,2,,,,,,,RSSSF,rsssf:guinea03:30,,
-2003-0008,2003,Primeira fase,B,3,2003-03-29,,Baraka SSG,Fello Star,1,1,,,,,,,RSSSF,rsssf:guinea03:31,,
-2003-0009,2003,Primeira fase,B,3,2003-03-29,,Etoile de Guinée,UC Kankan,1,2,,,,,,,RSSSF,rsssf:guinea03:32,,
+2003-0001,2003,Primeira fase,A,1,,,AS Kaloum Star,Gangan FC,,,,,vit_m,,,,RSSSF,rsssf:guinea03:18,,vitória do AS Kaloum Star sem placar conhecido (a página diz só quem venceu); data entre 15/03/2003 e 16/03/2003 (a página dá só o intervalo)
+2003-0002,2003,Primeira fase,B,1,,,Baraka SSG,Horoya AC,2,1,,,,,,,RSSSF,rsssf:guinea03:20,,data entre 15/03/2003 e 16/03/2003 (a página dá só o intervalo)
+2003-0003,2003,Primeira fase,B,1,,,Satellite FC de Conakry,UC Kankan,3,0,,,,,,,RSSSF,rsssf:guinea03:21,,data entre 15/03/2003 e 16/03/2003 (a página dá só o intervalo)
+2003-0004,2003,Primeira fase,A,3,,,ASFAG,Simandou FC,5,1,,,,,,,RSSSF,rsssf:guinea03:25,,data entre 29/03/2003 e 30/03/2003 (a página dá só o intervalo)
+2003-0005,2003,Primeira fase,A,3,,,Gangan FC,Sifo FC,2,1,,,,,,,RSSSF,rsssf:guinea03:26,,data entre 29/03/2003 e 30/03/2003 (a página dá só o intervalo)
+2003-0006,2003,Primeira fase,A,3,,,AS Kaloum Star,CO Kakandé,2,1,,,,,,,RSSSF,rsssf:guinea03:27,,data entre 29/03/2003 e 30/03/2003 (a página dá só o intervalo)
+2003-0007,2003,Primeira fase,B,3,,,Satellite FC de Conakry,Friguiagbé FC,2,2,,,,,,,RSSSF,rsssf:guinea03:30,,data entre 29/03/2003 e 30/03/2003 (a página dá só o intervalo)
+2003-0008,2003,Primeira fase,B,3,,,Baraka SSG,Fello Star,1,1,,,,,,,RSSSF,rsssf:guinea03:31,,data entre 29/03/2003 e 30/03/2003 (a página dá só o intervalo)
+2003-0009,2003,Primeira fase,B,3,,,Etoile de Guinée,UC Kankan,1,2,,,,,,,RSSSF,rsssf:guinea03:32,,data entre 29/03/2003 e 30/03/2003 (a página dá só o intervalo)
 2003-0010,2003,Primeira fase,B,,,,Fello Star,Satellite FC de Conakry,0,1,,,,,,,RSSSF,rsssf:guinea03:60,,
 2003-0011,2003,Primeira fase,B,,,,Satellite FC de Conakry,Etoile de Guinée,4,0,,,,,,,RSSSF,rsssf:guinea03:61,,
 2003-0012,2003,Primeira fase,B,,,,Satellite FC de Conakry,CI Kamsar,0,2,,,,,,,RSSSF,rsssf:guinea03:62,,
@@ -114,17 +114,17 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-05-0006,2004/05,Primeira fase,B,1,2005-01-09,,CO Kakandé,Satellite FC de Conakry,0,0,,,,,,,RSSSF,rsssf:guinea05:28,,
 2004-05-0007,2004/05,Primeira fase,B,1,2005-01-09,,UC Kankan,Friguiagbé FC,3,3,,,,,,,RSSSF,rsssf:guinea05:29,,
 2004-05-0008,2004/05,Primeira fase,B,1,2005-01-09,,Horoya AC,ASFAG,1,2,,,,,,,RSSSF,rsssf:guinea05:30,,
-2004-05-0009,2004/05,Primeira fase,A,2,2005-01-14,,Hafia FC,Atlético Coléah,1,0,,,,,,,RSSSF,rsssf:guinea05:35,,
-2004-05-0010,2004/05,Primeira fase,A,2,2005-01-14,,Simandou FC,Baraka SSG,1,0,,,,,,,RSSSF,rsssf:guinea05:36,,
-2004-05-0011,2004/05,Primeira fase,A,2,2005-01-14,,Sifo FC,AS Kaloum Star,1,3,,,,,,,RSSSF,rsssf:guinea05:37,,
-2004-05-0012,2004/05,Primeira fase,A,2,2005-01-14,,ASM Sangarédi,Gangan FC,0,1,,,,,,,RSSSF,rsssf:guinea05:38,,
-2004-05-0013,2004/05,Primeira fase,B,2,2005-01-14,,Milo FC de Kankan,ASFAG,0,0,,,,,,,RSSSF,rsssf:guinea05:41,,
-2004-05-0014,2004/05,Primeira fase,B,2,2005-01-14,,UC Kankan,CO Kakandé,2,0,,,,,,,RSSSF,rsssf:guinea05:42,,
-2004-05-0015,2004/05,Primeira fase,B,2,2005-01-14,,Friguiagbé FC,Etoile de Guinée,2,0,,,,,,,RSSSF,rsssf:guinea05:43,,
-2004-05-0016,2004/05,Primeira fase,B,2,2005-01-14,,Satellite FC de Conakry,Horoya AC,4,2,,,,,,,RSSSF,rsssf:guinea05:44,,
-2004-05-0017,2004/05,Primeira fase,A,3,2005-01-20,,Baraka SSG,Gangan FC,1,0,,,,,,,RSSSF,rsssf:guinea05:49,,
-2004-05-0018,2004/05,Primeira fase,A,3,2005-01-20,,AS Kaloum Star,Simandou FC,5,0,,,,,,,RSSSF,rsssf:guinea05:50,,
-2004-05-0019,2004/05,Primeira fase,B,3,2005-01-20,,Satellite FC de Conakry,Milo FC de Kankan,,,,,vit_v,,,,RSSSF,rsssf:guinea05:52,,vitória do Milo FC de Kankan sem placar conhecido (a página diz só quem venceu)
+2004-05-0009,2004/05,Primeira fase,A,2,,,Hafia FC,Atlético Coléah,1,0,,,,,,,RSSSF,rsssf:guinea05:35,,data entre 14/01/2005 e 15/01/2005 (a página dá só o intervalo)
+2004-05-0010,2004/05,Primeira fase,A,2,,,Simandou FC,Baraka SSG,1,0,,,,,,,RSSSF,rsssf:guinea05:36,,data entre 14/01/2005 e 15/01/2005 (a página dá só o intervalo)
+2004-05-0011,2004/05,Primeira fase,A,2,,,Sifo FC,AS Kaloum Star,1,3,,,,,,,RSSSF,rsssf:guinea05:37,,data entre 14/01/2005 e 15/01/2005 (a página dá só o intervalo)
+2004-05-0012,2004/05,Primeira fase,A,2,,,ASM Sangarédi,Gangan FC,0,1,,,,,,,RSSSF,rsssf:guinea05:38,,data entre 14/01/2005 e 15/01/2005 (a página dá só o intervalo)
+2004-05-0013,2004/05,Primeira fase,B,2,,,Milo FC de Kankan,ASFAG,0,0,,,,,,,RSSSF,rsssf:guinea05:41,,data entre 14/01/2005 e 15/01/2005 (a página dá só o intervalo)
+2004-05-0014,2004/05,Primeira fase,B,2,,,UC Kankan,CO Kakandé,2,0,,,,,,,RSSSF,rsssf:guinea05:42,,data entre 14/01/2005 e 15/01/2005 (a página dá só o intervalo)
+2004-05-0015,2004/05,Primeira fase,B,2,,,Friguiagbé FC,Etoile de Guinée,2,0,,,,,,,RSSSF,rsssf:guinea05:43,,data entre 14/01/2005 e 15/01/2005 (a página dá só o intervalo)
+2004-05-0016,2004/05,Primeira fase,B,2,,,Satellite FC de Conakry,Horoya AC,4,2,,,,,,,RSSSF,rsssf:guinea05:44,,data entre 14/01/2005 e 15/01/2005 (a página dá só o intervalo)
+2004-05-0017,2004/05,Primeira fase,A,3,,,Baraka SSG,Gangan FC,1,0,,,,,,,RSSSF,rsssf:guinea05:49,,data entre 20/01/2005 e 22/01/2005 (a página dá só o intervalo)
+2004-05-0018,2004/05,Primeira fase,A,3,,,AS Kaloum Star,Simandou FC,5,0,,,,,,,RSSSF,rsssf:guinea05:50,,data entre 20/01/2005 e 22/01/2005 (a página dá só o intervalo)
+2004-05-0019,2004/05,Primeira fase,B,3,,,Satellite FC de Conakry,Milo FC de Kankan,,,,,vit_v,,,,RSSSF,rsssf:guinea05:52,,vitória do Milo FC de Kankan sem placar conhecido (a página diz só quem venceu); data entre 20/01/2005 e 22/01/2005 (a página dá só o intervalo)
 2004-05-0020,2004/05,Primeira fase,A,5,2005-02-04,,Simandou FC,Hafia FC,0,1,,,,,,,RSSSF,rsssf:guinea05:64,,
 2004-05-0021,2004/05,Primeira fase,A,5,2005-02-04,,Sifo FC,ASM Sangarédi,0,0,,,,,,,RSSSF,rsssf:guinea05:65,,
 2004-05-0022,2004/05,Primeira fase,A,5,2005-02-05,,Baraka SSG,Atlético Coléah,1,1,,,,,,,RSSSF,rsssf:guinea05:67,,
@@ -305,7 +305,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-0145,2006,Primeira fase,B,17,2006-07-22,,Milo FC de Kankan,Baraka SSG,0,1,,,,,,,RSSSF,rsssf:guinea06:312,,
 2006-0146,2006,Primeira fase,B,17,2006-07-22,,Ashanti GB,Horoya AC,1,0,,,,,,,RSSSF,rsssf:guinea06:313,,
 2006-0147,2006,Primeira fase,B,17,2006-07-23,,AS Kaloum Star,Fello Star,0,0,,,,,,,RSSSF,rsssf:guinea06:315,,
-2006-0148,2006,Primeira fase,B,18,2006-07-29,,Gangan FC,ASM Sangarédi,,,,,n/p,,,,RSSSF,rsssf:guinea06:331,,no ball to play!!!
+2006-0148,2006,Primeira fase,B,18,,,Gangan FC,ASM Sangarédi,,,,,n/p,,,,RSSSF,rsssf:guinea06:331,,no ball to play!!!; data entre 29/07/2006 e 30/07/2006 (a página dá só o intervalo)
 2006-0149,2006,Fase final,,1,2006-10-12,,Ashanti GB,Satellite FC de Conakry,0,0,,,,,,,RSSSF,rsssf:guinea06:374,,
 2006-0150,2006,Fase final,,1,2006-10-12,,AS Kaloum Star,Fello Star,1,0,,,,,,,RSSSF,rsssf:guinea06:375,,
 2006-0151,2006,Fase final,,1,2006-11-01,,Hafia FC,Atlético Coléah,,,,,emp,,,,RSSSF,rsssf:guinea06:377,,empate sem placar conhecido (a página diz só que foi empate)
@@ -379,11 +379,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-0005,2008,Fase única,,1,2008-03-01,,ASM Sangarédi,CI Kamsar,0,0,,,,,,,RSSSF,rsssf:guinea08:44,,
 2008-0006,2008,Fase única,,1,2008-03-02,,UC Kankan,ASFAG,1,1,,,,,,,RSSSF,rsssf:guinea08:46,,
 2008-0007,2008,Fase única,,2,2008-03-05,,AS Kaloum Star,Horoya AC,,,,,n/p,,,,RSSSF,rsssf:guinea08:52,,"jogo anulado; Kaloum dns; Kaloum excluded; excluído na 1ª rodada (""annulled; Kaloum excluded""; a tabela da rodada 2: ""excluded""; a copa também: ""AS Kaloum Star excluded"") e rebaixado; os 4 jogos dele que a página traz depois, marcados ""(?!)"" (dois com o Fello Star em dois dias), ficam anulados com os outros"
-2008-0008,2008,Fase única,,4,2008-03-15,,AS Baraka Djoma,ASM Sangarédi,1,0,,,,,,,RSSSF,rsssf:guinea08:75,,
-2008-0009,2008,Fase única,,4,2008-03-15,,UC Kankan,CO Kakandé,1,0,,,,,,,RSSSF,rsssf:guinea08:76,,
-2008-0010,2008,Fase única,,4,2008-03-15,,Hafia FC,CI Kamsar,0,2,,,,,,,RSSSF,rsssf:guinea08:77,,
-2008-0011,2008,Fase única,,4,2008-03-15,,Fello Star,Ashanti GB,0,0,,,,,,,RSSSF,rsssf:guinea08:78,,
-2008-0012,2008,Fase única,,4,2008-03-15,,Horoya AC,Milo FC de Kankan,2,1,,,,,,,RSSSF,rsssf:guinea08:79,,
+2008-0008,2008,Fase única,,4,,,AS Baraka Djoma,ASM Sangarédi,1,0,,,,,,,RSSSF,rsssf:guinea08:75,,data entre 15/03/2008 e 16/03/2008 (a página dá só o intervalo)
+2008-0009,2008,Fase única,,4,,,UC Kankan,CO Kakandé,1,0,,,,,,,RSSSF,rsssf:guinea08:76,,data entre 15/03/2008 e 16/03/2008 (a página dá só o intervalo)
+2008-0010,2008,Fase única,,4,,,Hafia FC,CI Kamsar,0,2,,,,,,,RSSSF,rsssf:guinea08:77,,data entre 15/03/2008 e 16/03/2008 (a página dá só o intervalo)
+2008-0011,2008,Fase única,,4,,,Fello Star,Ashanti GB,0,0,,,,,,,RSSSF,rsssf:guinea08:78,,data entre 15/03/2008 e 16/03/2008 (a página dá só o intervalo)
+2008-0012,2008,Fase única,,4,,,Horoya AC,Milo FC de Kankan,2,1,,,,,,,RSSSF,rsssf:guinea08:79,,data entre 15/03/2008 e 16/03/2008 (a página dá só o intervalo)
 2008-0013,2008,Fase única,,8,,,AS Kaloum Star,ASFAG,,,,,n/p,,,,RSSSF,rsssf:guinea08:94,,"jogo anulado (1-1); excluído na 1ª rodada (""annulled; Kaloum excluded""; a tabela da rodada 2: ""excluded""; a copa também: ""AS Kaloum Star excluded"") e rebaixado; os 4 jogos dele que a página traz depois, marcados ""(?!)"" (dois com o Fello Star em dois dias), ficam anulados com os outros"
 2008-0014,2008,Fase única,,8,,,ASM Sangarédi,Horoya AC,0,0,,,,,,,RSSSF,rsssf:guinea08:95,,
 2008-0015,2008,Fase única,,8,,,Fello Star,Satellite FC de Conakry,2,2,,,,,,,RSSSF,rsssf:guinea08:96,,
@@ -564,24 +564,24 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-10-0007,2009/10,Fase única,,1,2009-12-20,,Fello Star,Satellite FC de Conakry,1,0,,,,,,,RSSSF,rsssf:guinea2010:55,,
 2009-10-0008,2009/10,Fase única,,2,2009-12-23,,Espoir de Labé,Atlético Coléah,0,0,,,,,,,RSSSF,rsssf:guinea2010:60,,
 2009-10-0009,2009/10,Fase única,,2,2009-12-24,,Fello Star,Horoya AC,0,1,,,,,,,RSSSF,rsssf:guinea2010:62,,
-2009-10-0010,2009/10,Fase única,,2,2009-12-25,,Ashanti GB,ASFAG,1,1,,,,,,,RSSSF,rsssf:guinea2010:65,,
-2009-10-0011,2009/10,Fase única,,2,2009-12-25,,AS Baté Nafadji,Hafia FC,1,0,,,,,,,RSSSF,rsssf:guinea2010:66,,
+2009-10-0010,2009/10,Fase única,,2,,,Ashanti GB,ASFAG,1,1,,,,,,,RSSSF,rsssf:guinea2010:65,,data entre 25/12/2009 e 26/12/2009 (a página dá só o intervalo)
+2009-10-0011,2009/10,Fase única,,2,,,AS Baté Nafadji,Hafia FC,1,0,,,,,,,RSSSF,rsssf:guinea2010:66,,data entre 25/12/2009 e 26/12/2009 (a página dá só o intervalo)
 2009-10-0012,2009/10,Fase única,,2,2009-12-26,,AS Baraka Djoma,ASM Sangarédi,1,1,,,,,,,RSSSF,rsssf:guinea2010:68,,
 2009-10-0013,2009/10,Fase única,,2,2009-12-27,,Satellite FC de Conakry,Etoile de Guinée,0,0,,,,,,,RSSSF,rsssf:guinea2010:70,,also reported 1-1
 2009-10-0014,2009/10,Fase única,,2,2009-12-27,,CI Kamsar,AS Kaloum Star,2,0,,,,,,,RSSSF,rsssf:guinea2010:71,,
 2009-10-0015,2009/10,Fase única,,3,2009-12-27,,Espoir de Labé,Horoya AC,0,0,,,,,,,RSSSF,rsssf:guinea2010:76,,
-2009-10-0016,2009/10,Fase única,,3,2010-01-02,,Satellite FC de Conakry,AS Baté Nafadji,2,1,,,,,,,RSSSF,rsssf:guinea2010:78,,
-2009-10-0017,2009/10,Fase única,,3,2010-01-02,,Ashanti GB,Fello Star,0,1,,,,,,,RSSSF,rsssf:guinea2010:79,,
-2009-10-0018,2009/10,Fase única,,3,2010-01-02,,Hafia FC,Etoile de Guinée,0,1,,,,,,,RSSSF,rsssf:guinea2010:81,,
-2009-10-0019,2009/10,Fase única,,3,2010-01-02,,ASFAG,CI Kamsar,2,1,,,,,,,RSSSF,rsssf:guinea2010:83,,
+2009-10-0016,2009/10,Fase única,,3,,,Satellite FC de Conakry,AS Baté Nafadji,2,1,,,,,,,RSSSF,rsssf:guinea2010:78,,data entre 02/01/2010 e 03/01/2010 (a página dá só o intervalo)
+2009-10-0017,2009/10,Fase única,,3,,,Ashanti GB,Fello Star,0,1,,,,,,,RSSSF,rsssf:guinea2010:79,,data entre 02/01/2010 e 03/01/2010 (a página dá só o intervalo)
+2009-10-0018,2009/10,Fase única,,3,,,Hafia FC,Etoile de Guinée,0,1,,,,,,,RSSSF,rsssf:guinea2010:81,,data entre 02/01/2010 e 03/01/2010 (a página dá só o intervalo)
+2009-10-0019,2009/10,Fase única,,3,,,ASFAG,CI Kamsar,2,1,,,,,,,RSSSF,rsssf:guinea2010:83,,data entre 02/01/2010 e 03/01/2010 (a página dá só o intervalo)
 2009-10-0020,2009/10,Fase única,,3,2010-01-03,,AS Baraka Djoma,Atlético Coléah,1,0,,,,,,,RSSSF,rsssf:guinea2010:86,,
 2009-10-0021,2009/10,Fase única,,3,2010-01-24,,ASM Sangarédi,AS Kaloum Star,1,0,,,,,,,RSSSF,rsssf:guinea2010:89,,
 2009-10-0022,2009/10,Fase única,,4,2010-01-06,,Atlético Coléah,CI Kamsar,1,1,,,,,,,RSSSF,rsssf:guinea2010:93,,
 2009-10-0023,2009/10,Fase única,,4,2010-01-09,,Fello Star,Etoile de Guinée,0,0,,,,,,,RSSSF,rsssf:guinea2010:95,,
 2009-10-0024,2009/10,Fase única,,4,2010-01-09,,Hafia FC,Espoir de Labé,1,0,,,,,,,RSSSF,rsssf:guinea2010:96,,
-2009-10-0025,2009/10,Fase única,,4,2010-01-09,,AS Baraka Djoma,AS Baté Nafadji,0,0,,,,,,,RSSSF,rsssf:guinea2010:98,,
-2009-10-0026,2009/10,Fase única,,4,2010-01-09,,AS Kaloum Star,Ashanti GB,0,0,,,,,,,RSSSF,rsssf:guinea2010:99,,
-2009-10-0027,2009/10,Fase única,,4,2010-01-09,,Horoya AC,Satellite FC de Conakry,1,1,,,,,,,RSSSF,rsssf:guinea2010:100,,
+2009-10-0025,2009/10,Fase única,,4,,,AS Baraka Djoma,AS Baté Nafadji,0,0,,,,,,,RSSSF,rsssf:guinea2010:98,,data entre 09/01/2010 e 10/01/2010 (a página dá só o intervalo)
+2009-10-0026,2009/10,Fase única,,4,,,AS Kaloum Star,Ashanti GB,0,0,,,,,,,RSSSF,rsssf:guinea2010:99,,data entre 09/01/2010 e 10/01/2010 (a página dá só o intervalo)
+2009-10-0027,2009/10,Fase única,,4,,,Horoya AC,Satellite FC de Conakry,1,1,,,,,,,RSSSF,rsssf:guinea2010:100,,data entre 09/01/2010 e 10/01/2010 (a página dá só o intervalo)
 2009-10-0028,2009/10,Fase única,,4,2010-01-11,,ASFAG,ASM Sangarédi,2,0,,,,,,,RSSSF,rsssf:guinea2010:102,,
 2009-10-0029,2009/10,Fase única,,5,2010-01-12,,CI Kamsar,Ashanti GB,0,0,,,,,,,RSSSF,rsssf:guinea2010:106,,
 2009-10-0030,2009/10,Fase única,,5,2010-01-14,,Etoile de Guinée,Horoya AC,0,3,,,,,,,RSSSF,rsssf:guinea2010:108,,
@@ -606,8 +606,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-10-0049,2009/10,Fase única,,7,2010-02-01,,Horoya AC,AS Kaloum Star,2,0,,,,,,,RSSSF,rsssf:guinea2010:146,,
 2009-10-0050,2009/10,Fase única,,8,2010-02-02,,Espoir de Labé,CI Kamsar,1,1,,,,,,,RSSSF,rsssf:guinea2010:150,,
 2009-10-0051,2009/10,Fase única,,8,2010-02-05,,Atlético Coléah,Etoile de Guinée,3,1,,,,,,,RSSSF,rsssf:guinea2010:152,,
-2009-10-0052,2009/10,Fase única,,8,2010-02-05,,ASFAG,AS Kaloum Star,0,2,,,,,,,RSSSF,rsssf:guinea2010:154,,
-2009-10-0053,2009/10,Fase única,,8,2010-02-05,,AS Baraka Djoma,Satellite FC de Conakry,0,0,,,,,,,RSSSF,rsssf:guinea2010:155,,
+2009-10-0052,2009/10,Fase única,,8,,,ASFAG,AS Kaloum Star,0,2,,,,,,,RSSSF,rsssf:guinea2010:154,,data entre 05/02/2010 e 07/02/2010 (a página dá só o intervalo)
+2009-10-0053,2009/10,Fase única,,8,,,AS Baraka Djoma,Satellite FC de Conakry,0,0,,,,,,,RSSSF,rsssf:guinea2010:155,,data entre 05/02/2010 e 07/02/2010 (a página dá só o intervalo)
 2009-10-0054,2009/10,Fase única,,8,2010-02-07,,Hafia FC,Fello Star,3,1,,,,,,,RSSSF,rsssf:guinea2010:157,,
 2009-10-0055,2009/10,Fase única,,8,2010-02-12,,Horoya AC,AS Baté Nafadji,0,1,,,,,,,RSSSF,rsssf:guinea2010:159,,
 2009-10-0056,2009/10,Fase única,,8,,,Ashanti GB,ASM Sangarédi,,,,,emp,,,,RSSSF,rsssf:guinea2010:161,,empate sem placar conhecido (a página diz só que foi empate)

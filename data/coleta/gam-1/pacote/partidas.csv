@@ -1,54 +1,54 @@
 id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_visitante,penaltis_mandante,penaltis_visitante,resultado_especial,estadio,cidade,publico,fonte,fonte_id,gols_texto,observacao
 1997-98-0001,1997/98,Fase única,,,1998-04-16,,Wallidan,Flamenins,2,2,,,,,,,RSSSF,rsssf:gamb98:30,,newly promoted
-1997-98-0002,1997/98,Fase única,,10,1998-04-18,,Mass Sosseh,Africell,1,0,,,,,,,RSSSF,rsssf:gamb98:33,,
-1997-98-0003,1997/98,Fase única,,10,1998-04-18,,Real de Banjul,Flamenins,4,0,,,,,,,RSSSF,rsssf:gamb98:34,,
-1997-98-0004,1997/98,Fase única,,10,1998-04-18,,Banjul Hawks,Gambia Ports Authority,0,0,,,,,,,RSSSF,rsssf:gamb98:35,,
-1997-98-0005,1997/98,Fase única,,10,1998-04-18,,Steve Biko,Starlight Banjul,0,0,,,,,,,RSSSF,rsssf:gamb98:36,,
+1997-98-0002,1997/98,Fase única,,10,,,Mass Sosseh,Africell,1,0,,,,,,,RSSSF,rsssf:gamb98:33,,data entre 18/04/1998 e 19/04/1998 (a página dá só o intervalo)
+1997-98-0003,1997/98,Fase única,,10,,,Real de Banjul,Flamenins,4,0,,,,,,,RSSSF,rsssf:gamb98:34,,data entre 18/04/1998 e 19/04/1998 (a página dá só o intervalo)
+1997-98-0004,1997/98,Fase única,,10,,,Banjul Hawks,Gambia Ports Authority,0,0,,,,,,,RSSSF,rsssf:gamb98:35,,data entre 18/04/1998 e 19/04/1998 (a página dá só o intervalo)
+1997-98-0005,1997/98,Fase única,,10,,,Steve Biko,Starlight Banjul,0,0,,,,,,,RSSSF,rsssf:gamb98:36,,data entre 18/04/1998 e 19/04/1998 (a página dá só o intervalo)
 1997-98-0006,1997/98,Fase única,,10,1998-06-03,,Real de Banjul,Africell,1,0,,,,,,,RSSSF,rsssf:gamb98:49,,
-1998-99-0001,1998/99,Fase única,,1,1998-12-08,,Gambia Ports Authority,Gambia Armed Forces,3,2,,,,,,,RSSSF,rsssf:gamb99:36,,
-1998-99-0002,1998/99,Fase única,,1,1998-12-08,,Starlight Banjul,NPE de Sukuta,1,1,,,,,,,RSSSF,rsssf:gamb99:37,,
-1998-99-0003,1998/99,Fase única,,1,1998-12-08,,Wallidan,Africell,1,2,,,,,,,RSSSF,rsssf:gamb99:38,,
-1998-99-0004,1998/99,Fase única,,1,1998-12-08,,Real de Banjul,Steve Biko,3,0,,,,,,,RSSSF,rsssf:gamb99:39,,
-1998-99-0005,1998/99,Fase única,,1,1998-12-08,,Mass Sosseh,Banjul Hawks,0,2,,,,,,,RSSSF,rsssf:gamb99:40,,
-1998-99-0006,1998/99,Fase única,,2,1998-12-16,,Banjul Hawks,Gambia Armed Forces,0,0,,,,,,,RSSSF,rsssf:gamb99:43,,
-1998-99-0007,1998/99,Fase única,,2,1998-12-16,,Real de Banjul,Africell,1,0,,,,,,,RSSSF,rsssf:gamb99:44,,
+1998-99-0001,1998/99,Fase única,,1,,,Gambia Ports Authority,Gambia Armed Forces,3,2,,,,,,,RSSSF,rsssf:gamb99:36,,data entre 08/12/1998 e 13/12/1998 (a página dá só o intervalo)
+1998-99-0002,1998/99,Fase única,,1,,,Starlight Banjul,NPE de Sukuta,1,1,,,,,,,RSSSF,rsssf:gamb99:37,,data entre 08/12/1998 e 13/12/1998 (a página dá só o intervalo)
+1998-99-0003,1998/99,Fase única,,1,,,Wallidan,Africell,1,2,,,,,,,RSSSF,rsssf:gamb99:38,,data entre 08/12/1998 e 13/12/1998 (a página dá só o intervalo)
+1998-99-0004,1998/99,Fase única,,1,,,Real de Banjul,Steve Biko,3,0,,,,,,,RSSSF,rsssf:gamb99:39,,data entre 08/12/1998 e 13/12/1998 (a página dá só o intervalo)
+1998-99-0005,1998/99,Fase única,,1,,,Mass Sosseh,Banjul Hawks,0,2,,,,,,,RSSSF,rsssf:gamb99:40,,data entre 08/12/1998 e 13/12/1998 (a página dá só o intervalo)
+1998-99-0006,1998/99,Fase única,,2,,,Banjul Hawks,Gambia Armed Forces,0,0,,,,,,,RSSSF,rsssf:gamb99:43,,data entre 16/12/1998 e 20/12/1998 (a página dá só o intervalo)
+1998-99-0007,1998/99,Fase única,,2,,,Real de Banjul,Africell,1,0,,,,,,,RSSSF,rsssf:gamb99:44,,data entre 16/12/1998 e 20/12/1998 (a página dá só o intervalo)
 1998-99-0008,1998/99,Fase única,,2,1999-01-11,,Gambia Ports Authority,Starlight Banjul,1,0,,,,,,,RSSSF,rsssf:gamb99:45,,
-1998-99-0009,1998/99,Fase única,,2,1998-12-16,,Steve Biko,NPE de Sukuta,3,2,,,,,,,RSSSF,rsssf:gamb99:46,,
-1998-99-0010,1998/99,Fase única,,2,1998-12-16,,Wallidan,Mass Sosseh,2,4,,,,,,,RSSSF,rsssf:gamb99:47,,
-1998-99-0011,1998/99,Fase única,,3,1998-12-23,,Wallidan,Gambia Ports Authority,2,2,,,,,,,RSSSF,rsssf:gamb99:50,,
-1998-99-0012,1998/99,Fase única,,3,1998-12-23,,Steve Biko,Africell,0,0,,,,,,,RSSSF,rsssf:gamb99:51,,
-1998-99-0013,1998/99,Fase única,,3,1998-12-23,,Real de Banjul,NPE de Sukuta,2,0,,,,,,,RSSSF,rsssf:gamb99:52,,
-1998-99-0014,1998/99,Fase única,,3,1998-12-23,,Banjul Hawks,Starlight Banjul,1,1,,,,,,,RSSSF,rsssf:gamb99:53,,
-1998-99-0015,1998/99,Fase única,,3,1998-12-23,,Mass Sosseh,Gambia Armed Forces,,,,,emp,,,,RSSSF,rsssf:gamb99:54,,empate sem placar conhecido (a página diz só que foi empate)
-1998-99-0016,1998/99,Fase única,,4,1998-12-30,,Gambia Armed Forces,NPE de Sukuta,,,,,emp,,,,RSSSF,rsssf:gamb99:57,,empate sem placar conhecido (a página diz só que foi empate); 0-0?
-1998-99-0017,1998/99,Fase única,,4,1998-12-30,,Mass Sosseh,Starlight Banjul,,,,,vit_v,,,,RSSSF,rsssf:gamb99:58,,vitória do Starlight Banjul sem placar conhecido (a página diz só quem venceu); by 1 goal
-1998-99-0018,1998/99,Fase única,,4,1998-12-30,,Gambia Ports Authority,Africell,1,0,,,,,,,RSSSF,rsssf:gamb99:59,,inferred
-1998-99-0019,1998/99,Fase única,,4,1998-12-30,,Banjul Hawks,Real de Banjul,1,1,,,,,,,RSSSF,rsssf:gamb99:60,,inferred
-1998-99-0020,1998/99,Fase única,,4,1998-12-30,,Wallidan,Steve Biko,3,0,,,,,,,RSSSF,rsssf:gamb99:61,,originally reported 1-4; awarded?
-1998-99-0021,1998/99,Fase única,,5,1999-01-06,,Real de Banjul,Starlight Banjul,1,1,,,,,,,RSSSF,rsssf:gamb99:64,,
-1998-99-0022,1998/99,Fase única,,5,1999-01-06,,Wallidan,Banjul Hawks,3,0,,,,,,,RSSSF,rsssf:gamb99:65,,
-1998-99-0023,1998/99,Fase única,,5,1999-01-06,,Gambia Ports Authority,NPE de Sukuta,3,1,,,,,,,RSSSF,rsssf:gamb99:66,,
-1998-99-0024,1998/99,Fase única,,5,1999-01-06,,Mass Sosseh,Steve Biko,0,2,,,,,,,RSSSF,rsssf:gamb99:67,,
-1998-99-0025,1998/99,Fase única,,5,1999-01-06,,Africell,Gambia Armed Forces,1,1,,,,,,,RSSSF,rsssf:gamb99:68,,
-1998-99-0026,1998/99,Fase única,,6,1999-01-13,,Banjul Hawks,Steve Biko,1,0,,,,,,,RSSSF,rsssf:gamb99:71,,
-1998-99-0027,1998/99,Fase única,,6,1999-01-13,,Gambia Ports Authority,Mass Sosseh,2,1,,,,,,,RSSSF,rsssf:gamb99:72,,
-1998-99-0028,1998/99,Fase única,,6,1999-01-13,,Gambia Armed Forces,Starlight Banjul,,,,,vit_m,,,,RSSSF,rsssf:gamb99:73,,vitória do Gambia Armed Forces sem placar conhecido (a página diz só quem venceu); by 1 goal
-1998-99-0029,1998/99,Fase única,,6,1999-01-13,,Africell,NPE de Sukuta,1,0,,,,,,,RSSSF,rsssf:gamb99:74,,
-1998-99-0030,1998/99,Fase única,,6,1999-01-13,,Real de Banjul,Wallidan,0,1,,,,,,,RSSSF,rsssf:gamb99:75,,
-1998-99-0031,1998/99,Fase única,,7,1999-01-21,,Mass Sosseh,NPE de Sukuta,1,1,,,,,,,RSSSF,rsssf:gamb99:78,,
-1998-99-0032,1998/99,Fase única,,7,1999-01-21,,Steve Biko,Gambia Armed Forces,0,1,,,,,,,RSSSF,rsssf:gamb99:79,,
-1998-99-0033,1998/99,Fase única,,7,1999-01-21,,Wallidan,Starlight Banjul,2,1,,,,,,,RSSSF,rsssf:gamb99:80,,
-1998-99-0034,1998/99,Fase única,,7,1999-01-21,,Africell,Banjul Hawks,2,1,,,,,,,RSSSF,rsssf:gamb99:81,,
-1998-99-0035,1998/99,Fase única,,7,1999-01-21,,Real de Banjul,Gambia Ports Authority,1,2,,,,,,,RSSSF,rsssf:gamb99:82,,
-1998-99-0036,1998/99,Fase única,,8,1999-01-27,,Wallidan,Gambia Armed Forces,1,1,,,,,,,RSSSF,rsssf:gamb99:85,,
-1998-99-0037,1998/99,Fase única,,8,1999-01-27,,Gambia Ports Authority,Steve Biko,3,0,,,,,,,RSSSF,rsssf:gamb99:86,,
-1998-99-0038,1998/99,Fase única,,8,1999-01-27,,Africell,Starlight Banjul,1,2,,,,,,,RSSSF,rsssf:gamb99:88,,
-1998-99-0039,1998/99,Fase única,,8,1999-01-27,,Banjul Hawks,NPE de Sukuta,4,0,,,,,,,RSSSF,rsssf:gamb99:89,,
-1998-99-0040,1998/99,Fase única,,9,1999-02-03,,Gambia Armed Forces,Real de Banjul,0,2,,,,,,,RSSSF,rsssf:gamb99:92,,
-1998-99-0041,1998/99,Fase única,,9,1999-02-03,,Wallidan,NPE de Sukuta,4,2,,,,,,,RSSSF,rsssf:gamb99:93,,
-1998-99-0042,1998/99,Fase única,,9,1999-02-03,,Gambia Ports Authority,Banjul Hawks,1,0,,,,,,,RSSSF,rsssf:gamb99:94,,
-1998-99-0043,1998/99,Fase única,,9,1999-02-03,,Mass Sosseh,Africell,2,0,,,,,,,RSSSF,rsssf:gamb99:95,,
-1998-99-0044,1998/99,Fase única,,9,1999-02-03,,Steve Biko,Starlight Banjul,0,2,,,,,,,RSSSF,rsssf:gamb99:96,,
+1998-99-0009,1998/99,Fase única,,2,,,Steve Biko,NPE de Sukuta,3,2,,,,,,,RSSSF,rsssf:gamb99:46,,data entre 16/12/1998 e 20/12/1998 (a página dá só o intervalo)
+1998-99-0010,1998/99,Fase única,,2,,,Wallidan,Mass Sosseh,2,4,,,,,,,RSSSF,rsssf:gamb99:47,,data entre 16/12/1998 e 20/12/1998 (a página dá só o intervalo)
+1998-99-0011,1998/99,Fase única,,3,,,Wallidan,Gambia Ports Authority,2,2,,,,,,,RSSSF,rsssf:gamb99:50,,data entre 23/12/1998 e 27/12/1998 (a página dá só o intervalo)
+1998-99-0012,1998/99,Fase única,,3,,,Steve Biko,Africell,0,0,,,,,,,RSSSF,rsssf:gamb99:51,,data entre 23/12/1998 e 27/12/1998 (a página dá só o intervalo)
+1998-99-0013,1998/99,Fase única,,3,,,Real de Banjul,NPE de Sukuta,2,0,,,,,,,RSSSF,rsssf:gamb99:52,,data entre 23/12/1998 e 27/12/1998 (a página dá só o intervalo)
+1998-99-0014,1998/99,Fase única,,3,,,Banjul Hawks,Starlight Banjul,1,1,,,,,,,RSSSF,rsssf:gamb99:53,,data entre 23/12/1998 e 27/12/1998 (a página dá só o intervalo)
+1998-99-0015,1998/99,Fase única,,3,,,Mass Sosseh,Gambia Armed Forces,,,,,emp,,,,RSSSF,rsssf:gamb99:54,,empate sem placar conhecido (a página diz só que foi empate); data entre 23/12/1998 e 27/12/1998 (a página dá só o intervalo)
+1998-99-0016,1998/99,Fase única,,4,,,Gambia Armed Forces,NPE de Sukuta,,,,,emp,,,,RSSSF,rsssf:gamb99:57,,empate sem placar conhecido (a página diz só que foi empate); 0-0?; data entre 30/12/1998 e 03/01/1999 (a página dá só o intervalo)
+1998-99-0017,1998/99,Fase única,,4,,,Mass Sosseh,Starlight Banjul,,,,,vit_v,,,,RSSSF,rsssf:gamb99:58,,vitória do Starlight Banjul sem placar conhecido (a página diz só quem venceu); by 1 goal; data entre 30/12/1998 e 03/01/1999 (a página dá só o intervalo)
+1998-99-0018,1998/99,Fase única,,4,,,Gambia Ports Authority,Africell,1,0,,,,,,,RSSSF,rsssf:gamb99:59,,inferred; data entre 30/12/1998 e 03/01/1999 (a página dá só o intervalo)
+1998-99-0019,1998/99,Fase única,,4,,,Banjul Hawks,Real de Banjul,1,1,,,,,,,RSSSF,rsssf:gamb99:60,,inferred; data entre 30/12/1998 e 03/01/1999 (a página dá só o intervalo)
+1998-99-0020,1998/99,Fase única,,4,,,Wallidan,Steve Biko,3,0,,,,,,,RSSSF,rsssf:gamb99:61,,originally reported 1-4; awarded?; data entre 30/12/1998 e 03/01/1999 (a página dá só o intervalo)
+1998-99-0021,1998/99,Fase única,,5,,,Real de Banjul,Starlight Banjul,1,1,,,,,,,RSSSF,rsssf:gamb99:64,,data entre 06/01/1999 e 10/01/1999 (a página dá só o intervalo)
+1998-99-0022,1998/99,Fase única,,5,,,Wallidan,Banjul Hawks,3,0,,,,,,,RSSSF,rsssf:gamb99:65,,data entre 06/01/1999 e 10/01/1999 (a página dá só o intervalo)
+1998-99-0023,1998/99,Fase única,,5,,,Gambia Ports Authority,NPE de Sukuta,3,1,,,,,,,RSSSF,rsssf:gamb99:66,,data entre 06/01/1999 e 10/01/1999 (a página dá só o intervalo)
+1998-99-0024,1998/99,Fase única,,5,,,Mass Sosseh,Steve Biko,0,2,,,,,,,RSSSF,rsssf:gamb99:67,,data entre 06/01/1999 e 10/01/1999 (a página dá só o intervalo)
+1998-99-0025,1998/99,Fase única,,5,,,Africell,Gambia Armed Forces,1,1,,,,,,,RSSSF,rsssf:gamb99:68,,data entre 06/01/1999 e 10/01/1999 (a página dá só o intervalo)
+1998-99-0026,1998/99,Fase única,,6,,,Banjul Hawks,Steve Biko,1,0,,,,,,,RSSSF,rsssf:gamb99:71,,data entre 13/01/1999 e 17/01/1999 (a página dá só o intervalo)
+1998-99-0027,1998/99,Fase única,,6,,,Gambia Ports Authority,Mass Sosseh,2,1,,,,,,,RSSSF,rsssf:gamb99:72,,data entre 13/01/1999 e 17/01/1999 (a página dá só o intervalo)
+1998-99-0028,1998/99,Fase única,,6,,,Gambia Armed Forces,Starlight Banjul,,,,,vit_m,,,,RSSSF,rsssf:gamb99:73,,vitória do Gambia Armed Forces sem placar conhecido (a página diz só quem venceu); by 1 goal; data entre 13/01/1999 e 17/01/1999 (a página dá só o intervalo)
+1998-99-0029,1998/99,Fase única,,6,,,Africell,NPE de Sukuta,1,0,,,,,,,RSSSF,rsssf:gamb99:74,,data entre 13/01/1999 e 17/01/1999 (a página dá só o intervalo)
+1998-99-0030,1998/99,Fase única,,6,,,Real de Banjul,Wallidan,0,1,,,,,,,RSSSF,rsssf:gamb99:75,,data entre 13/01/1999 e 17/01/1999 (a página dá só o intervalo)
+1998-99-0031,1998/99,Fase única,,7,,,Mass Sosseh,NPE de Sukuta,1,1,,,,,,,RSSSF,rsssf:gamb99:78,,data entre 21/01/1999 e 24/01/1999 (a página dá só o intervalo)
+1998-99-0032,1998/99,Fase única,,7,,,Steve Biko,Gambia Armed Forces,0,1,,,,,,,RSSSF,rsssf:gamb99:79,,data entre 21/01/1999 e 24/01/1999 (a página dá só o intervalo)
+1998-99-0033,1998/99,Fase única,,7,,,Wallidan,Starlight Banjul,2,1,,,,,,,RSSSF,rsssf:gamb99:80,,data entre 21/01/1999 e 24/01/1999 (a página dá só o intervalo)
+1998-99-0034,1998/99,Fase única,,7,,,Africell,Banjul Hawks,2,1,,,,,,,RSSSF,rsssf:gamb99:81,,data entre 21/01/1999 e 24/01/1999 (a página dá só o intervalo)
+1998-99-0035,1998/99,Fase única,,7,,,Real de Banjul,Gambia Ports Authority,1,2,,,,,,,RSSSF,rsssf:gamb99:82,,data entre 21/01/1999 e 24/01/1999 (a página dá só o intervalo)
+1998-99-0036,1998/99,Fase única,,8,,,Wallidan,Gambia Armed Forces,1,1,,,,,,,RSSSF,rsssf:gamb99:85,,data entre 27/01/1999 e 31/01/1999 (a página dá só o intervalo)
+1998-99-0037,1998/99,Fase única,,8,,,Gambia Ports Authority,Steve Biko,3,0,,,,,,,RSSSF,rsssf:gamb99:86,,data entre 27/01/1999 e 31/01/1999 (a página dá só o intervalo)
+1998-99-0038,1998/99,Fase única,,8,,,Africell,Starlight Banjul,1,2,,,,,,,RSSSF,rsssf:gamb99:88,,data entre 27/01/1999 e 31/01/1999 (a página dá só o intervalo)
+1998-99-0039,1998/99,Fase única,,8,,,Banjul Hawks,NPE de Sukuta,4,0,,,,,,,RSSSF,rsssf:gamb99:89,,data entre 27/01/1999 e 31/01/1999 (a página dá só o intervalo)
+1998-99-0040,1998/99,Fase única,,9,,,Gambia Armed Forces,Real de Banjul,0,2,,,,,,,RSSSF,rsssf:gamb99:92,,data entre 03/02/1999 e 07/02/1999 (a página dá só o intervalo)
+1998-99-0041,1998/99,Fase única,,9,,,Wallidan,NPE de Sukuta,4,2,,,,,,,RSSSF,rsssf:gamb99:93,,data entre 03/02/1999 e 07/02/1999 (a página dá só o intervalo)
+1998-99-0042,1998/99,Fase única,,9,,,Gambia Ports Authority,Banjul Hawks,1,0,,,,,,,RSSSF,rsssf:gamb99:94,,data entre 03/02/1999 e 07/02/1999 (a página dá só o intervalo)
+1998-99-0043,1998/99,Fase única,,9,,,Mass Sosseh,Africell,2,0,,,,,,,RSSSF,rsssf:gamb99:95,,data entre 03/02/1999 e 07/02/1999 (a página dá só o intervalo)
+1998-99-0044,1998/99,Fase única,,9,,,Steve Biko,Starlight Banjul,0,2,,,,,,,RSSSF,rsssf:gamb99:96,,data entre 03/02/1999 e 07/02/1999 (a página dá só o intervalo)
 1998-99-0045,1998/99,Fase única,,9,1999-05-11,,Gambia Ports Authority,Gambia Armed Forces,2,0,,,,,,,RSSSF,rsssf:gamb99:123,,
 1998-99-0046,1998/99,Fase única,,9,1999-05-23,,Wallidan,Real de Banjul,2,0,,,,,,,RSSSF,rsssf:gamb99:133,,
 1999-00-0001,1999/00,Fase única,,1,,,Banjul Hawks,Gambia Armed Forces,,,,,vit_m,,,,RSSSF,rsssf:gamb00:28,,vitória do Banjul Hawks sem placar conhecido (a página diz só quem venceu)
@@ -97,11 +97,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-00-0044,1999/00,Fase única,,9,,,Wallidan,Africell,,,,,vit_m,,,,RSSSF,rsssf:gamb00:87,,vitória do Wallidan sem placar conhecido (a página diz só quem venceu)
 1999-00-0045,1999/00,Fase única,,9,,,Flamenins,Steve Biko,,,,,vit_v,,,,RSSSF,rsssf:gamb00:88,,vitória do Steve Biko sem placar conhecido (a página diz só quem venceu)
 1999-00-0046,1999/00,Fase única,,,,,Bakau United,Banjul Hawks,1,1,,,,,,,RSSSF,rsssf:gamb00:91,,
-1999-00-0047,1999/00,Fase única,,,2000-03-28,,Gambia Ports Authority,Gambia Armed Forces,3,0,,,,,,,RSSSF,rsssf:gamb00:94,,
-1999-00-0048,1999/00,Fase única,,,2000-03-28,,Real de Banjul,Gambia Ports Authority,2,0,,,,,,,RSSSF,rsssf:gamb00:98,,
-1999-00-0049,1999/00,Fase única,,,2000-03-28,,Wallidan,Starlight Banjul,0,0,,,,,,,RSSSF,rsssf:gamb00:99,Apr,
-1999-00-0050,1999/00,Fase única,,,2000-03-28,,Steve Biko,Gambia Armed Forces,1,0,,,,,,,RSSSF,rsssf:gamb00:101,,
-1999-00-0051,1999/00,Fase única,,,2000-03-28,,Flamenins,Bakau United,0,0,,,,,,,RSSSF,rsssf:gamb00:102,,
+1999-00-0047,1999/00,Fase única,,,,,Gambia Ports Authority,Gambia Armed Forces,3,0,,,,,,,RSSSF,rsssf:gamb00:94,,data entre 28/03/2000 e 29/03/2000 (a página dá só o intervalo)
+1999-00-0048,1999/00,Fase única,,,,,Real de Banjul,Gambia Ports Authority,2,0,,,,,,,RSSSF,rsssf:gamb00:98,,data entre 28/03/2000 e 29/03/2000 (a página dá só o intervalo)
+1999-00-0049,1999/00,Fase única,,,,,Wallidan,Starlight Banjul,0,0,,,,,,,RSSSF,rsssf:gamb00:99,Apr,data entre 28/03/2000 e 29/03/2000 (a página dá só o intervalo)
+1999-00-0050,1999/00,Fase única,,,,,Steve Biko,Gambia Armed Forces,1,0,,,,,,,RSSSF,rsssf:gamb00:101,,data entre 28/03/2000 e 29/03/2000 (a página dá só o intervalo)
+1999-00-0051,1999/00,Fase única,,,,,Flamenins,Bakau United,0,0,,,,,,,RSSSF,rsssf:gamb00:102,,data entre 28/03/2000 e 29/03/2000 (a página dá só o intervalo)
 1999-00-0052,1999/00,Fase única,,12,2000-04-23,,Gambia Armed Forces,Flamenins,1,1,,,,,,,RSSSF,rsssf:gamb00:105,,
 1999-00-0053,1999/00,Fase única,,12,2000-04-23,,Starlight Banjul,Bakau United,0,1,,,,,,,RSSSF,rsssf:gamb00:106,,
 1999-00-0054,1999/00,Fase única,,12,2000-04-23,,Gambia Ports Authority,Africell,1,1,,,,,,,RSSSF,rsssf:gamb00:107,,

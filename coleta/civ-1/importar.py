@@ -555,7 +555,7 @@ def gravar(eds: list[dict]) -> None:
             if est_nota or cid_nota:
                 estadio = est_nota
             publico = autores.publico(texto_autores) if texto_autores else None   # "att: 50,000"
-            rodada, data = (x.rodada, x.data) if x else (ex.get("rodada"), ex.get("data"))
+            rodada, data = (x.rodada, None if x.data_iv and x.data == x.data_iv else x.data) if x else (ex.get("rodada"), ex.get("data"))   # (D-228: intervalo da página, sem data)
             base = (x.texto.split(":", 1)[0] if x.texto.startswith(("ogol:", "soccerway:")) else "rsssf") if x else \
                 ex.get("base", "rsssf")
             fonte_id = (x.texto if base != "rsssf" else f"rsssf:{x.texto}") if x else ex["fonte_id"]
@@ -563,7 +563,7 @@ def gravar(eds: list[dict]) -> None:
             if go and base != "ogol":
                 fonte_id += f" ogol:{go['id']}"
                 rodada = rodada or go.get("rodada")
-                data = data or (go["data"] if go["data"][:4] != "0000" else None)
+                data = data or (go["data"] if go["data"][:4] != "0000" and (not x or x.aceita_data(go["data"])) else None)  # (D-228)
             L["partidas"].append([pid, e.temporada, nome_fase(j["fase"], fases), j["grupo"] if j["grupo"] != "Interzonal" else "",
                                   rodada, data, None, j["m"], j["v"], gm, gv,
                                   x.pen_m if x else None, x.pen_v if x else None, esp, estadio, cid_nota, publico,

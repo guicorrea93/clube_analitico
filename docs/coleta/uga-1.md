@@ -224,7 +224,7 @@ Gerado por `python coleta/uga-1/importar.py`. Pacote em `data/coleta/uga-1/pacot
 
 - jogos incompletos (só os resultados que a página traz)
 - jogos do State House anulados: desistiu com todos os resultados cancelados ("State House FC (Kampala) withdrew and all their results were cancelled"; a campanha até ali: 25 jogos, 19 pontos)
-- anulado — Iganga Town Council 1-1 State House (2000-02-26): desistiu com todos os resultados cancelados ("State House FC (Kampala) withdrew and all their results were cancelled"; a campanha até ali: 25 jogos, 19 pontos)
+- anulado — Iganga Town Council 1-1 State House (2000-02-26): data entre 26/02/2000 e 27/02/2000 (a página dá só o intervalo); desistiu com todos os resultados cancelados ("State House FC (Kampala) withdrew and all their results were cancelled"; a campanha até ali: 25 jogos, 19 pontos)
 - anulado — Mbarara United 2-0 State House (s/d): desistiu com todos os resultados cancelados ("State House FC (Kampala) withdrew and all their results were cancelled"; a campanha até ali: 25 jogos, 19 pontos)
 - anulado — SCOUL 2-0 State House (2000-03-30): desistiu com todos os resultados cancelados ("State House FC (Kampala) withdrew and all their results were cancelled"; a campanha até ali: 25 jogos, 19 pontos)
 - anulado — KCCA FC 3-0 State House (2000-04-12): desistiu com todos os resultados cancelados ("State House FC (Kampala) withdrew and all their results were cancelled"; a campanha até ali: 25 jogos, 19 pontos)

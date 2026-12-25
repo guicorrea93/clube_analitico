@@ -771,8 +771,8 @@ Gerado por `python coleta/alg-1/importar.py`. Pacote em `data/coleta/alg-1/pacot
 - decidido fora de campo — MC Oran CS Constantine (1998-01-08): awarded 0-3, because of ineligible players MCO Amrane and Ait Zeggache; orginally 2-0
 - decidido fora de campo — MO Constantine CS Constantine (1998-04-16): Apr 17; awarded 0-3, because of ineligible players MOC Berrahou and Senouci originally 0-0
 - decidido fora de campo — US Chaouia CA Batna (1998-05-14): awarded 0-3 because of ineligible player USC, Allaoua Edhaoui, originally 1-0: Allaoua 80'
-- abandonado/suspenso, sem valer — USM El Harrach CS Constantine (1998-06-11): awarded 3-0, abandoned in 80' at 1-0
-- abandonado/suspenso, sem valer — USM Blida JS Kabylie (1998-06-11): awarded 3-0 abandoned in 33' at 1-1: Zane 16'; Kherroubi 13'
+- abandonado/suspenso, sem valer — USM El Harrach CS Constantine (1998-06-11): awarded 3-0, abandoned in 80' at 1-0; data entre 11/06/1998 e 12/06/1998 (a página dá só o intervalo)
+- abandonado/suspenso, sem valer — USM Blida JS Kabylie (1998-06-11): awarded 3-0 abandoned in 33' at 1-1: Zane 16'; Kherroubi 13'; data entre 11/06/1998 e 12/06/1998 (a página dá só o intervalo)
 - não jogado — CS Constantine JS Kabylie (1998-06-22)
 
 ### 1998/99

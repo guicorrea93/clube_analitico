@@ -63,15 +63,15 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1974-0004,1974,Semifinal,,,,,SM Sanga Balende,TP Mazembe,0,0,,,,,,,RSSSF,rsssf:zaire74:16:volta,,
 1974-0005,1974,Final,,,,,SM Sanga Balende,DC Motema Pembe,1,1,,,,,,,RSSSF,rsssf:zaire74:19,,
 1974-0006,1974,Final,,,,,DC Motema Pembe,SM Sanga Balende,0,0,,,,,,,RSSSF,rsssf:zaire74:20,,
-1984-0001,1984,Quartas de final,,,1984-08-12,,SM Sanga Balende,OC Muungano,2,1,,,,,,,RSSSF,rsssf:zaire84:15,,
+1984-0001,1984,Quartas de final,,,,,SM Sanga Balende,OC Muungano,2,1,,,,,,,RSSSF,rsssf:zaire84:15,,data entre 12/08/1984 e 19/08/1984 (a página dá só o intervalo)
 1984-0002,1984,Quartas de final,,,,,OC Muungano,SM Sanga Balende,3,2,,,,,,,RSSSF,rsssf:zaire84:15:volta,,
-1984-0003,1984,Quartas de final,,,1984-08-12,,FC Saint-Eloi Lupopo,Sisa Bazaire,4,0,,,,,,,RSSSF,rsssf:zaire84:16,,
+1984-0003,1984,Quartas de final,,,,,FC Saint-Eloi Lupopo,Sisa Bazaire,4,0,,,,,,,RSSSF,rsssf:zaire84:16,,data entre 12/08/1984 e 19/08/1984 (a página dá só o intervalo)
 1984-0004,1984,Quartas de final,,,,,Sisa Bazaire,FC Saint-Eloi Lupopo,1,4,,,,,,,RSSSF,rsssf:zaire84:16:volta,,
-1984-0005,1984,Quartas de final,,,1984-08-12,,FC Bemika,AS Dragons,1,0,,,,,,,RSSSF,rsssf:zaire84:17,,
+1984-0005,1984,Quartas de final,,,,,FC Bemika,AS Dragons,1,0,,,,,,,RSSSF,rsssf:zaire84:17,,data entre 12/08/1984 e 19/08/1984 (a página dá só o intervalo)
 1984-0006,1984,Quartas de final,,,,,AS Dragons,FC Bemika,2,1,,,,,,,RSSSF,rsssf:zaire84:17:volta,,
-1984-0007,1984,Quartas de final,,,1984-08-12,,Zaire Bank Kananga,Maison Lukosa,2,0,,,,,,,RSSSF,rsssf:zaire84:18,,
+1984-0007,1984,Quartas de final,,,,,Zaire Bank Kananga,Maison Lukosa,2,0,,,,,,,RSSSF,rsssf:zaire84:18,,data entre 12/08/1984 e 19/08/1984 (a página dá só o intervalo)
 1984-0008,1984,Quartas de final,,,,,Maison Lukosa,Zaire Bank Kananga,1,2,,,,,,,RSSSF,rsssf:zaire84:18:volta,,
-1984-0009,1984,Semifinal,,,1984-09-02,,AS Dragons,FC Saint-Eloi Lupopo,0,1,,,,,,,RSSSF,rsssf:zaire84:22,,
+1984-0009,1984,Semifinal,,,,,AS Dragons,FC Saint-Eloi Lupopo,0,1,,,,,,,RSSSF,rsssf:zaire84:22,,data entre 02/09/1984 e 16/09/1984 (a página dá só o intervalo)
 1984-0010,1984,Semifinal,,,,,FC Saint-Eloi Lupopo,AS Dragons,1,3,,,,,,,RSSSF,rsssf:zaire84:22:volta,,
 1984-0011,1984,Semifinal,,,1984-09-09,,OC Muungano,Zaire Bank Kananga,3,1,,,,,,,RSSSF,rsssf:zaire84:24,,
 1984-0012,1984,Final,,,1984-10-21,,OC Muungano,AS Dragons,0,0,,,,,,,RSSSF,rsssf:zaire84:27,,

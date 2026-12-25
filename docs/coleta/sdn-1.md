@@ -229,7 +229,7 @@ Gerado por `python coleta/sdn-1/importar.py`. Pacote em `data/coleta/sdn-1/pacot
 
 ### 1999
 
-- decidido fora de campo — Al-Merreikh Al-Mawrada (1999-06-14): awarded 0-2, Merreikh dns
+- decidido fora de campo — Al-Merreikh Al-Mawrada (1999-06-14): awarded 0-2, Merreikh dns; data entre 14/06/1999 e 15/06/1999 (a página dá só o intervalo)
 - decidido fora de campo — Al-Merreikh Hay Al-Arab (1999-06-19): awarded 0-2, Merreikh dns
 
 ### 2000

@@ -158,9 +158,9 @@ Gerado por `python coleta/cta-1/importar.py`. Pacote em `data/coleta/cta-1/pacot
 ### 1993
 
 - temporada de dezembro de 1992 a setembro de 1993; dois jogos da última rodada (SCB x Pétroca e ASCOM x Anges de Fatima) não têm resultado na página e a tabela não os conta (21 jogos)
-- W.O./pontos para o visitante — ASCOM Bangui TP USCA (1993-01-07): awarded 0-0 win to USCA
-- decidido fora de campo — AS Pétroca AC Voie Navigable (1993-02-25): Pétroca forfeited; awarded 0-3
-- decidido fora de campo — ASCOM Bangui AC Voie Navigable (1993-07-22): ASCOM forfeited; awarded 0-3
+- W.O./pontos para o visitante — ASCOM Bangui TP USCA (1993-01-07): awarded 0-0 win to USCA; data entre 07/01/1993 e 10/01/1993 (a página dá só o intervalo)
+- decidido fora de campo — AS Pétroca AC Voie Navigable (1993-02-25): Pétroca forfeited; awarded 0-3; data entre 25/02/1993 e 28/02/1993 (a página dá só o intervalo)
+- decidido fora de campo — ASCOM Bangui AC Voie Navigable (1993-07-22): ASCOM forfeited; awarded 0-3; data entre 22/07/1993 e 25/07/1993 (a página dá só o intervalo)
 
 ### 1993/94
 

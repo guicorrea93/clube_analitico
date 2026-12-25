@@ -42,13 +42,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-0024,1997,Fase única,,4,,,KCCA FC,Maji FC,2,0,,,,,,,RSSSF,rsssf:oeg97:68,,
 1997-0025,1997,Fase única,,4,,,Express FC,Posta,2,1,,,,,,,RSSSF,rsssf:oeg97:69,,
 1997-0026,1997,Fase única,,5,,,Mbale Heroes,Maji FC,0,0,,,,,,,RSSSF,rsssf:oeg97:72,,
-1997-0027,1997,Fase única,,5,,,Uganda Electricity Board,Iganga Town Council,4,0,,,,,,,RSSSF,rsssf:oeg97:75,,Feb 22-25
-1997-0028,1997,Fase única,,5,,,SCOUL,Nile Breweries,3,1,,,,,,,RSSSF,rsssf:oeg97:76,,Feb 22-25
-1997-0029,1997,Fase única,,5,,,Uganda Police FC,Natete,1,0,,,,,,,RSSSF,rsssf:oeg97:77,,Feb 22-25
-1997-0030,1997,Fase única,,,,,Iganga Town Council,Old Timers of Mbarara,1,0,,,,,,,RSSSF,rsssf:oeg97:78,,Feb 22-25
-1997-0031,1997,Fase única,,,,,Mbale Heroes,Telestars,2,1,,,,,,,RSSSF,rsssf:oeg97:79,,Feb 22-25
-1997-0032,1997,Fase única,,,,,State House,Uganda Electricity Board,2,2,,,,,,,RSSSF,rsssf:oeg97:80,,Feb 22-25
-1997-0033,1997,Fase única,,,,,SC Villa,SCOUL,4,0,,,,,,,RSSSF,rsssf:oeg97:81,,Feb 22-25
+1997-0027,1997,Fase única,,5,,,Uganda Electricity Board,Iganga Town Council,4,0,,,,,,,RSSSF,rsssf:oeg97:75,,data entre 22/02/1997 e 25/02/1997 (a página dá só o intervalo)
+1997-0028,1997,Fase única,,5,,,SCOUL,Nile Breweries,3,1,,,,,,,RSSSF,rsssf:oeg97:76,,data entre 22/02/1997 e 25/02/1997 (a página dá só o intervalo)
+1997-0029,1997,Fase única,,5,,,Uganda Police FC,Natete,1,0,,,,,,,RSSSF,rsssf:oeg97:77,,data entre 22/02/1997 e 25/02/1997 (a página dá só o intervalo)
+1997-0030,1997,Fase única,,,,,Iganga Town Council,Old Timers of Mbarara,1,0,,,,,,,RSSSF,rsssf:oeg97:78,,data entre 22/02/1997 e 25/02/1997 (a página dá só o intervalo)
+1997-0031,1997,Fase única,,,,,Mbale Heroes,Telestars,2,1,,,,,,,RSSSF,rsssf:oeg97:79,,data entre 22/02/1997 e 25/02/1997 (a página dá só o intervalo)
+1997-0032,1997,Fase única,,,,,State House,Uganda Electricity Board,2,2,,,,,,,RSSSF,rsssf:oeg97:80,,data entre 22/02/1997 e 25/02/1997 (a página dá só o intervalo)
+1997-0033,1997,Fase única,,,,,SC Villa,SCOUL,4,0,,,,,,,RSSSF,rsssf:oeg97:81,,data entre 22/02/1997 e 25/02/1997 (a página dá só o intervalo)
 1997-0034,1997,Fase única,,,1997-02-27,,Nile Breweries,Telestars,2,0,,,,,,,RSSSF,rsssf:oeg97:84,,
 1997-0035,1997,Fase única,,,1997-02-28,,Iganga Town Council,Natete,2,0,,,,,,,RSSSF,rsssf:oeg97:86,,
 1997-0036,1997,Fase única,,,1997-03-01,,KCCA FC,Express FC,2,1,,,,,,,RSSSF,rsssf:oeg97:88,,
@@ -69,8 +69,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-0051,1997,Fase única,,,1997-03-20,,State House,Nile Breweries,1,3,,,,,,,RSSSF,rsssf:oeg97:117,,
 1997-0052,1997,Fase única,,,1997-03-21,,Iganga Town Council,Telestars,1,0,,,,,,,RSSSF,rsssf:oeg97:119,,
 1997-0053,1997,Fase única,,,1997-03-21,,Simba FC,Natete,5,0,,,,,,,RSSSF,rsssf:oeg97:120,,
-1997-0054,1997,Fase única,,,1997-03-22,,Uganda Electricity Board,Simba FC,1,0,,,,,,,RSSSF,rsssf:oeg97:123,,
-1997-0055,1997,Fase única,,,1997-03-22,,Natete,Telestars,1,0,,,,,,,RSSSF,rsssf:oeg97:124,,
+1997-0054,1997,Fase única,,,,,Uganda Electricity Board,Simba FC,1,0,,,,,,,RSSSF,rsssf:oeg97:123,,data entre 22/03/1997 e 24/03/1997 (a página dá só o intervalo)
+1997-0055,1997,Fase única,,,,,Natete,Telestars,1,0,,,,,,,RSSSF,rsssf:oeg97:124,,data entre 22/03/1997 e 24/03/1997 (a página dá só o intervalo)
 1997-0056,1997,Fase única,,,1997-03-25,,SC Villa,Mbale Heroes,1,0,,,,,,,RSSSF,rsssf:oeg97:126,,
 1997-0057,1997,Fase única,,,1997-03-26,,Old Timers of Mbarara,Uganda Police FC,0,0,,,,,,,RSSSF,rsssf:oeg97:128,,
 1997-0058,1997,Fase única,,,1997-03-26,,Posta,Nile Breweries,1,1,,,,,,,RSSSF,rsssf:oeg97:129,,
@@ -119,11 +119,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-0004,1999,Fase única,,,,,SC Villa,Express FC,1,0,,,,,,,RSSSF,rsssf:oeg99:21,,
 1999-0005,1999,Fase única,,,,,SC Villa,Express FC,2,2,,,,,,,RSSSF,rsssf:oeg99:22,,
 2000-0001,2000,Fase única,,1,2000-02-26,,UTODA,Health FC,1,2,,,,,,,RSSSF,rsssf:oeg00:39,,
-2000-0002,2000,Fase única,,1,2000-02-26,,Iganga Town Council,State House,,,,,n/p,,,,RSSSF,rsssf:oeg00:41,,"jogo anulado (1-1); desistiu com todos os resultados cancelados (""State House FC (Kampala) withdrew and all their results were cancelled""; a campanha até ali: 25 jogos, 19 pontos)"
-2000-0003,2000,Fase única,,1,2000-02-26,,SCOUL,UPDF Bombo,2,1,,,,,,,RSSSF,rsssf:oeg00:42,,
-2000-0004,2000,Fase única,,1,2000-02-26,,Mbale Heroes,Simba FC,0,0,,,,,,,RSSSF,rsssf:oeg00:43,,
-2000-0005,2000,Fase única,,1,2000-02-26,,Arua Municipal Council,Uganda Police FC,0,2,,,,,,,RSSSF,rsssf:oeg00:44,,
-2000-0006,2000,Fase única,,1,2000-02-26,,Kakira Sugar Works,Military Police,2,3,,,,,,,RSSSF,rsssf:oeg00:45,,
+2000-0002,2000,Fase única,,1,,,Iganga Town Council,State House,,,,,n/p,,,,RSSSF,rsssf:oeg00:41,,"jogo anulado (1-1); data entre 26/02/2000 e 27/02/2000 (a página dá só o intervalo); desistiu com todos os resultados cancelados (""State House FC (Kampala) withdrew and all their results were cancelled""; a campanha até ali: 25 jogos, 19 pontos)"
+2000-0003,2000,Fase única,,1,,,SCOUL,UPDF Bombo,2,1,,,,,,,RSSSF,rsssf:oeg00:42,,data entre 26/02/2000 e 27/02/2000 (a página dá só o intervalo)
+2000-0004,2000,Fase única,,1,,,Mbale Heroes,Simba FC,0,0,,,,,,,RSSSF,rsssf:oeg00:43,,data entre 26/02/2000 e 27/02/2000 (a página dá só o intervalo)
+2000-0005,2000,Fase única,,1,,,Arua Municipal Council,Uganda Police FC,0,2,,,,,,,RSSSF,rsssf:oeg00:44,,data entre 26/02/2000 e 27/02/2000 (a página dá só o intervalo)
+2000-0006,2000,Fase única,,1,,,Kakira Sugar Works,Military Police,2,3,,,,,,,RSSSF,rsssf:oeg00:45,,data entre 26/02/2000 e 27/02/2000 (a página dá só o intervalo)
 2000-0007,2000,Fase única,,2,,,SCOUL,Arua Municipal Council,3,1,,,,,,,RSSSF,rsssf:oeg00:48,,
 2000-0008,2000,Fase única,,2,,,UPDF Bombo,Health FC,2,0,,,,,,,RSSSF,rsssf:oeg00:49,Feb/Mar,
 2000-0009,2000,Fase única,,2,,,Nile Breweries,Uganda Police FC,1,0,,,,,,,RSSSF,rsssf:oeg00:52,,
@@ -321,7 +321,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0074,2001,Fase única,,,2001-06-14,,Military Police,Black Rhino,5,1,,,,,,,RSSSF,rsssf:oeg01:168,,
 2001-0075,2001,Fase única,,,2001-06-14,,Masaka Local Council,SCOUL,0,1,,,,,,,RSSSF,rsssf:oeg01:169,,
 2001-0076,2001,Fase única,,,2001-06-14,,Rock Stars,Mbale Heroes,0,2,,,,,,,RSSSF,rsssf:oeg01:170,,
-2001-0077,2001,Fase única,,,,,KCCA FC,Chicago FC,1,1,,,,,,,RSSSF,rsssf:oeg01:172,,Jun 16 or 17
+2001-0077,2001,Fase única,,,,,KCCA FC,Chicago FC,1,1,,,,,,,RSSSF,rsssf:oeg01:172,,data entre 16/06/2001 e 17/06/2001 (a página dá só o intervalo)
 2001-0078,2001,Fase única,,,2001-06-17,,Rock Stars,Express FC,0,2,,,,,,,RSSSF,rsssf:oeg01:174,,
 2001-0079,2001,Fase única,,,2001-06-17,,Horizon FC,SC Villa,0,2,,,,,,,RSSSF,rsssf:oeg01:175,,
 2001-0080,2001,Fase única,,,2001-06-18,,Iganga Town Council,Mbale Heroes,1,1,,,,,,,RSSSF,rsssf:oeg01:177,,
@@ -1129,7 +1129,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0060,2005,Primeira fase,C,,2005-07-20,,Kakira Sugar Works,Kampala United,2,0,,,,,,,RSSSF,rsssf:oeg05:157,,
 2005-0061,2005,Grupo do rebaixamento,,,2005-07-27,,Kinyara Sugar Works,Mbarara United,3,1,,,,,,,RSSSF,rsssf:oeg05:224,,
 2005-0062,2005,Grupo do rebaixamento,,,2005-07-27,,Mityana UTODA,Kampala United,1,1,,,,,,,RSSSF,rsssf:oeg05:225,,
-2005-0063,2005,Grupo do rebaixamento,,,2005-08-06,,Gulu United,Kinyara Sugar Works,0,2,,,,,,,RSSSF,rsssf:oeg05:230,,
+2005-0063,2005,Grupo do rebaixamento,,,,,Gulu United,Kinyara Sugar Works,0,2,,,,,,,RSSSF,rsssf:oeg05:230,,data entre 06/08/2005 e 07/08/2005 (a página dá só o intervalo)
 2005-0064,2005,Grupo do rebaixamento,,,2005-08-10,,Gulu United,Mbarara United,3,2,,,,,,,RSSSF,rsssf:oeg05:232,,
 2005-0065,2005,Grupo do rebaixamento,,,2005-08-14,,Gulu United,Kampala United,0,3,,,,,,,RSSSF,rsssf:oeg05:235,,
 2005-0066,2005,Grupo do rebaixamento,,,2005-09-04,,Kinyara Sugar Works,Kampala United,1,0,,,,,,,RSSSF,rsssf:oeg05:241,,

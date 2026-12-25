@@ -514,13 +514,13 @@ def gravar(eds: list[dict]) -> None:
             estadio = f"Estádio do {loc_clube}" if loc_clube else local
             cidade = local if local and not loc_clube and not re.search(r"stad|estádio|ground|field|park|pitch", local, re.I) else None
             estadio = None if cidade else estadio
-            rodada, data = (x.rodada, x.data) if x else (ex.get("rodada"), ex.get("data"))
+            rodada, data = (x.rodada, None if x.data_iv and x.data == x.data_iv else x.data) if x else (ex.get("rodada"), ex.get("data"))   # (D-228: intervalo da página, sem data)
             fonte_id = f"rsssf:{x.texto}" if x else ex["fonte_id"]
             go = og["ligado"].get(idx[id(j)])
             if go:
                 fonte_id += f" ogol:{go['id']}"
                 rodada = rodada or go.get("rodada")
-                data = data or (go["data"] if go["data"][:4] != "0000" else None)
+                data = data or (go["data"] if go["data"][:4] != "0000" and (not x or x.aceita_data(go["data"])) else None)  # (D-228)
             L["partidas"].append([pid, e.temporada, nome_fase(j["fase"], fases), j["grupo"] if j["grupo"] != "Interzonal" else "",
                                   rodada, data, None, j["m"], j["v"], gm, gv,
                                   x.pen_m if x else None, x.pen_v if x else None, esp, estadio, cidade, None,

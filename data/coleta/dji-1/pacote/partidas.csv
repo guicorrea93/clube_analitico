@@ -1205,11 +1205,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2023-24-0053,2023/24,Fase única,,11,2024-03-01,,ACS Hayableh,Gendarmerie Nationale de Djibouti,0,2,,,,,,,RSSSF,rsssf:dji2024:154 ogol:9981603,,
 2023-24-0054,2023/24,Fase única,,11,2024-03-02,,SDC Group,CDC Q7,0,0,,,,,,,RSSSF,rsssf:dji2024:156 ogol:9981601,,
 2023-24-0055,2023/24,Fase única,,11,2024-03-02,,FC Dikhil,AS Arta/Solar7,1,2,,,,,,,RSSSF,rsssf:dji2024:157 ogol:9981599,,
-2023-24-0056,2023/24,Fase única,,12,2024-04-15,,Gendarmerie Nationale de Djibouti,Garde Républicaine de Djibouti,1,3,,,,,,,RSSSF,rsssf:dji2024:160 ogol:9981605,,
-2023-24-0057,2023/24,Fase única,,12,2024-04-15,,AS Arta/Solar7,AS Port de Djibouti,0,1,,,,,,,RSSSF,rsssf:dji2024:161 ogol:9981606,,also reported 1-2
-2023-24-0058,2023/24,Fase única,,12,2024-04-15,,SDC Group,AS Ali Sabieh/Djibouti Télécom,0,4,,,,,,,RSSSF,rsssf:dji2024:162 ogol:9981609,,
-2023-24-0059,2023/24,Fase única,,12,2024-04-15,,CDC Q7,ACS Hayableh,1,5,,,,,,,RSSSF,rsssf:dji2024:163 ogol:9981611,,
-2023-24-0060,2023/24,Fase única,,12,2024-04-15,,Garde Côtes de Djibouti,FC Dikhil,0,0,,,,,,,RSSSF,rsssf:dji2024:164 ogol:9981613,,
+2023-24-0056,2023/24,Fase única,,12,,,Gendarmerie Nationale de Djibouti,Garde Républicaine de Djibouti,1,3,,,,,,,RSSSF,rsssf:dji2024:160 ogol:9981605,,data entre 15/04/2024 e 16/04/2024 (a página dá só o intervalo)
+2023-24-0057,2023/24,Fase única,,12,,,AS Arta/Solar7,AS Port de Djibouti,0,1,,,,,,,RSSSF,rsssf:dji2024:161 ogol:9981606,,also reported 1-2; data entre 15/04/2024 e 16/04/2024 (a página dá só o intervalo)
+2023-24-0058,2023/24,Fase única,,12,,,SDC Group,AS Ali Sabieh/Djibouti Télécom,0,4,,,,,,,RSSSF,rsssf:dji2024:162 ogol:9981609,,data entre 15/04/2024 e 16/04/2024 (a página dá só o intervalo)
+2023-24-0059,2023/24,Fase única,,12,,,CDC Q7,ACS Hayableh,1,5,,,,,,,RSSSF,rsssf:dji2024:163 ogol:9981611,,data entre 15/04/2024 e 16/04/2024 (a página dá só o intervalo)
+2023-24-0060,2023/24,Fase única,,12,,,Garde Côtes de Djibouti,FC Dikhil,0,0,,,,,,,RSSSF,rsssf:dji2024:164 ogol:9981613,,data entre 15/04/2024 e 16/04/2024 (a página dá só o intervalo)
 2023-24-0061,2023/24,Fase única,,13,2024-04-19,,CDC Q7,AS Arta/Solar7,0,7,,,,,,,RSSSF,rsssf:dji2024:168 ogol:9981614,,
 2023-24-0062,2023/24,Fase única,,13,2024-04-19,,FC Dikhil,AS Ali Sabieh/Djibouti Télécom,2,3,,,,,,,RSSSF,rsssf:dji2024:169 ogol:9981619,,
 2023-24-0063,2023/24,Fase única,,13,2024-04-19,,ACS Hayableh,Garde Côtes de Djibouti,1,1,,,,,,,RSSSF,rsssf:dji2024:170 ogol:9981620,,

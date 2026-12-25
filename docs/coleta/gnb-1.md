@@ -166,30 +166,30 @@ Gerado por `python coleta/gnb-1/importar.py`. Pacote em `data/coleta/gnb-1/pacot
 - não jogado — UDIB Sporting de Bafatá (1978-10-22): rained off
 - decidido fora de campo — FC Tombali FC Canchungo (1978-10-29): awarded 3-0; FC Canchungo dns
 - W.O./pontos para o mandante — Sporting de Bafatá Desportivo de Gabú (1978-10-29): bt; 2-1 or 2-0
-- W.O./pontos para o visitante — Benfica de Bissau Estrela Negra de Bissau (1978-11-04): lt
+- W.O./pontos para o visitante — Benfica de Bissau Estrela Negra de Bissau (1978-11-04): lt; data entre 04/11/1978 e 05/11/1978 (a página dá só o intervalo)
 - W.O./pontos para o visitante — Mavegro FC Desportivo de Gabú (s/d): lt
 - W.O./pontos para o mandante — FC Quínara Mavegro FC (s/d): bt
 - decidido fora de campo — Nuno Tristão de Bula FC Quínara (1979-02-04): awarded 3-0; FC Quínara dns
 - decidido fora de campo — Atlético de Bissorã FC Tombali (1979-02-04): awarded 3-0; FC Tombali dns
 - decidido fora de campo — Desportivo de Gabú FC Quínara (1979-02-18): awarded 3-0; FC Quínara dns
 - decidido fora de campo — Estrela Negra de Bissau FC Tombali (1979-02-18): awarded 3-0; FC Tombali dns
-- W.O./pontos para o visitante — Mavegro FC Estrela Negra de Bissau (1979-03-24): lt
-- W.O./pontos para o visitante — UDIB Sporting da Guiné-Bissau (1979-03-24): lt
-- W.O./pontos para o mandante — Desportivo de Gabú Sporting de Bafatá (1979-03-24): bt
-- W.O./pontos para o mandante — Os Balantas de Mansôa Atlético de Bissorã (1979-03-24): bt
-- W.O./pontos para o mandante — FC Quínara Ajuda Sport Clube (1979-03-24): bt
+- W.O./pontos para o visitante — Mavegro FC Estrela Negra de Bissau (1979-03-24): lt; data entre 24/03/1979 e 25/03/1979 (a página dá só o intervalo)
+- W.O./pontos para o visitante — UDIB Sporting da Guiné-Bissau (1979-03-24): lt; data entre 24/03/1979 e 25/03/1979 (a página dá só o intervalo)
+- W.O./pontos para o mandante — Desportivo de Gabú Sporting de Bafatá (1979-03-24): bt; data entre 24/03/1979 e 25/03/1979 (a página dá só o intervalo)
+- W.O./pontos para o mandante — Os Balantas de Mansôa Atlético de Bissorã (1979-03-24): bt; data entre 24/03/1979 e 25/03/1979 (a página dá só o intervalo)
+- W.O./pontos para o mandante — FC Quínara Ajuda Sport Clube (1979-03-24): bt; data entre 24/03/1979 e 25/03/1979 (a página dá só o intervalo)
 - W.O./pontos para o mandante — Atlético de Bissorã Mavegro FC (1979-04-01): bt
 - W.O./pontos para o mandante — Estrela Negra de Bissau Benfica de Bissau (1979-04-01): bt
 - W.O./pontos para o mandante — Estrela Negra de Bolama FC Canchungo (1979-04-01): bt
 - W.O./pontos para o mandante — FC Tombali Nuno Tristão de Bula (1979-04-01): bt
 - W.O./pontos para o mandante — Desportivo de Farim UDIB (1979-04-01): bt
 - W.O./pontos para o mandante — Ajuda Sport Clube Os Balantas de Mansôa (1979-04-01): bt
-- W.O./pontos para o mandante — Benfica de Bissau Mavegro FC (1979-04-07): bt
-- W.O./pontos para o visitante — FC Quínara Sporting da Guiné-Bissau (1979-04-07): lt
-- W.O./pontos para o mandante — Nuno Tristão de Bula Estrela Negra de Bolama (1979-04-07): bt
-- W.O./pontos para o visitante — UDIB FC Tombali (1979-04-07): lt
-- W.O./pontos para o visitante — Desportivo de Gabú Desportivo de Farim (1979-04-07): lt
-- W.O./pontos para o mandante — Ajuda Sport Clube Atlético de Bissorã (1979-04-07): bt
+- W.O./pontos para o mandante — Benfica de Bissau Mavegro FC (1979-04-07): bt; data entre 07/04/1979 e 08/04/1979 (a página dá só o intervalo)
+- W.O./pontos para o visitante — FC Quínara Sporting da Guiné-Bissau (1979-04-07): lt; data entre 07/04/1979 e 08/04/1979 (a página dá só o intervalo)
+- W.O./pontos para o mandante — Nuno Tristão de Bula Estrela Negra de Bolama (1979-04-07): bt; data entre 07/04/1979 e 08/04/1979 (a página dá só o intervalo)
+- W.O./pontos para o visitante — UDIB FC Tombali (1979-04-07): lt; data entre 07/04/1979 e 08/04/1979 (a página dá só o intervalo)
+- W.O./pontos para o visitante — Desportivo de Gabú Desportivo de Farim (1979-04-07): lt; data entre 07/04/1979 e 08/04/1979 (a página dá só o intervalo)
+- W.O./pontos para o mandante — Ajuda Sport Clube Atlético de Bissorã (1979-04-07): bt; data entre 07/04/1979 e 08/04/1979 (a página dá só o intervalo)
 - decidido fora de campo — Desportivo de Gabú Estrela Negra de Bolama (1979-04-22): awarded 3-0; EN Bolama dns
 - decidido fora de campo — FC Tombali Os Balantas de Mansôa (1979-04-29): awarded 0-3; FC Tombali dns
 - decidido fora de campo — Os Balantas de Mansôa Estrela Negra de Bolama (1979-05-06): awarded 3-0; EN Bolama dns
@@ -248,11 +248,11 @@ Gerado por `python coleta/gnb-1/importar.py`. Pacote em `data/coleta/gnb-1/pacot
 - decidido fora de campo — Desportivo de Gabú FC Quínara (1980-05-25): awarded 3-0; FC Quínara dns
 - decidido fora de campo — Os Balantas de Mansôa Estrela Negra de Bolama (1980-05-25): awarded 3-0; EN Bolama dns
 - decidido fora de campo — FC Tombali FC Canchungo (1980-05-25): awarded 3-0; FC Canchungo dns
-- decidido fora de campo — Estrela Negra de Bolama Nuno Tristão de Bula (1980-05-31): awarded 3-0; Bula FC dns
-- decidido fora de campo — Estrela Negra de Bissau FC Tombali (1980-05-31): awarded 3-0; FC Tombali dns
-- decidido fora de campo — FC Quínara Estrela Negra de Bolama (1980-06-07): awarded 3-0; EN Bolama dns
-- decidido fora de campo — FC Tombali Desportivo de Farim (1980-06-07): awarded 3-0; Desp. Farim dns
-- não jogado — UDIB Sporting de Bafatá (1980-06-07): rained off
+- decidido fora de campo — Estrela Negra de Bolama Nuno Tristão de Bula (1980-05-31): awarded 3-0; Bula FC dns; data entre 31/05/1980 e 01/06/1980 (a página dá só o intervalo)
+- decidido fora de campo — Estrela Negra de Bissau FC Tombali (1980-05-31): awarded 3-0; FC Tombali dns; data entre 31/05/1980 e 01/06/1980 (a página dá só o intervalo)
+- decidido fora de campo — FC Quínara Estrela Negra de Bolama (1980-06-07): awarded 3-0; EN Bolama dns; data entre 07/06/1980 e 08/06/1980 (a página dá só o intervalo)
+- decidido fora de campo — FC Tombali Desportivo de Farim (1980-06-07): awarded 3-0; Desp. Farim dns; data entre 07/06/1980 e 08/06/1980 (a página dá só o intervalo)
+- não jogado — UDIB Sporting de Bafatá (1980-06-07): rained off; data entre 07/06/1980 e 08/06/1980 (a página dá só o intervalo)
 - decidido fora de campo — Atlético de Bissorã FC Quínara (1980-06-15): awarded 3-0; FC Quínara dns
 - decidido fora de campo — Desportivo de Farim Sporting da Guiné-Bissau (1980-06-15): awarded 3-0; Sporting Bissau dns
 - decidido fora de campo — Sporting de Bafatá FC Tombali (1980-06-15): awarded 3-0; FC Tombali dns
@@ -261,13 +261,13 @@ Gerado por `python coleta/gnb-1/importar.py`. Pacote em `data/coleta/gnb-1/pacot
 
 - jogos incompletos (só os resultados que a página traz)
 - a página traz parte dos jogos; a classificação é a tabela final
-- decidido fora de campo — FC Tombali Ajuda Sport Clube (1980-10-25): awarded 3-0; Ajuda SC dns
-- decidido fora de campo — Os Balantas de Mansôa FC Tombali (1980-11-01): awarded 3-0; FC Tombali dns
+- decidido fora de campo — FC Tombali Ajuda Sport Clube (1980-10-25): awarded 3-0; Ajuda SC dns; data entre 25/10/1980 e 26/10/1980 (a página dá só o intervalo)
+- decidido fora de campo — Os Balantas de Mansôa FC Tombali (1980-11-01): awarded 3-0; FC Tombali dns; data entre 01/11/1980 e 02/11/1980 (a página dá só o intervalo)
 - decidido fora de campo — Estrela Negra de Bolama FC Tombali (1980-12-21): awarded 3-0; FC Tombali dns
 - decidido fora de campo — FC Tombali FC Canchungo (1981-02-22): awarded 3-0; FC Canchungo dns
-- decidido fora de campo — UDIB FC Tombali (1981-02-28): awarded 3-0; FC Tombali dns
+- decidido fora de campo — UDIB FC Tombali (1981-02-28): awarded 3-0; FC Tombali dns; data entre 28/02/1981 e 01/03/1981 (a página dá só o intervalo)
 - abandonado/suspenso, sem valer — Mavegro FC Estrela Negra de Bolama (1981-03-08): 1-0 abd
-- decidido fora de campo — FC Tombali Nuno Tristão de Bula (1981-04-11): awarded 3-0; Bula FC dns
+- decidido fora de campo — FC Tombali Nuno Tristão de Bula (1981-04-11): awarded 3-0; Bula FC dns; data entre 11/04/1981 e 12/04/1981 (a página dá só o intervalo)
 - decidido fora de campo — Os Balantas de Mansôa Estrela Negra de Bolama (1981-05-24): awarded 3-0; EN Bolama dns
 - decidido fora de campo — Nuno Tristão de Bula FC Quínara (1981-05-31): awarded 3-0; FC Quínara dns
 - decidido fora de campo — Estrela Negra de Bolama Desportivo de Farim (1981-05-31): awarded 3-0; Desp. Farim dns
@@ -296,10 +296,10 @@ Gerado por `python coleta/gnb-1/importar.py`. Pacote em `data/coleta/gnb-1/pacot
 - não jogado — Atlético de Bissorã Estrela Negra de Bissau (1981-11-15): referees dns
 - decidido fora de campo — FC Tombali FC Canchungo (1981-11-15): awarded 3-0; FC Canchungo dns
 - não jogado — Estrela Negra de Bolama Os Balantas de Mansôa (1981-12-20): Balantas dns
-- decidido fora de campo — FC Quínara Desportivo de Farim (1981-12-26): awarded 3-0; Desp. Farim dns
-- decidido fora de campo — Nuno Tristão de Bula FC Tombali (1981-12-26): awarded 3-0; FC Tombali dns
-- decidido fora de campo — Sporting de Bafatá FC Quínara (1982-02-27): awarded 3-0; FC Quínara dns
-- não jogado — Nuno Tristão de Bula Atlético de Bissorã (1982-03-06): referees dns
+- decidido fora de campo — FC Quínara Desportivo de Farim (1981-12-26): awarded 3-0; Desp. Farim dns; data entre 26/12/1981 e 27/12/1981 (a página dá só o intervalo)
+- decidido fora de campo — Nuno Tristão de Bula FC Tombali (1981-12-26): awarded 3-0; FC Tombali dns; data entre 26/12/1981 e 27/12/1981 (a página dá só o intervalo)
+- decidido fora de campo — Sporting de Bafatá FC Quínara (1982-02-27): awarded 3-0; FC Quínara dns; data entre 27/02/1982 e 28/02/1982 (a página dá só o intervalo)
+- não jogado — Nuno Tristão de Bula Atlético de Bissorã (1982-03-06): referees dns; data entre 06/03/1982 e 07/03/1982 (a página dá só o intervalo)
 - decidido fora de campo — Nuno Tristão de Bula Atlético de Bissorã (1982-03-17): awarded 3-0; Atlético Bissorã dns
 - decidido fora de campo — Os Balantas de Mansôa FC Tombali (1982-03-21): awarded 3-0; FC Tombali dns
 - decidido fora de campo — FC Quínara Atlético de Bissorã (1982-03-21): awarded 3-0; Atlético Bissorã dns
@@ -312,15 +312,15 @@ Gerado por `python coleta/gnb-1/importar.py`. Pacote em `data/coleta/gnb-1/pacot
 - decidido fora de campo — Desportivo de Farim FC Tombali (1982-04-25): awarded 3-0; FC Tombali dns
 - decidido fora de campo — FC Canchungo FC Quínara (1982-05-09): awarded 3-0; FC Quínara dns
 - decidido fora de campo — UDIB FC Tombali (1982-05-09): awarded 3-0; FC Tombali dns
-- decidido fora de campo — Nuno Tristão de Bula Estrela Negra de Bolama (1982-05-29): awarded 3-0; EN Bolama dns
-- decidido fora de campo — FC Tombali Atlético de Bissorã (1982-06-05): awarded 3-0; Atlético Bissorã dns
-- decidido fora de campo — Desportivo de Gabú Nuno Tristão de Bula (1982-06-05): awarded 0-3; originally 3-0; Desp. Gabú fielded ineligible player; decision taken on Jul 3
-- abandonado/suspenso, sem valer — Ajuda Sport Clube UDIB (1982-06-12): 3-1 abd; result stood; Jul 3 revoked
-- decidido fora de campo — Atlético de Bissorã Desportivo de Gabú (1982-06-12): awarded 3-0; Desp. Gabú dns
-- decidido fora de campo — Desportivo de Farim Estrela Negra de Bolama (1982-06-19): awarded 3-0; EN Bolama dns
-- decidido fora de campo — FC Canchungo Desportivo de Farim (1982-06-26): awarded 3-0; Desp. Farim dns
-- decidido fora de campo — Ajuda Sport Clube FC Tombali (1982-06-26): awarded 3-0; FC Tombali dns
-- decidido fora de campo — FC Quínara Desportivo de Gabú (1982-06-26): awarded 3-0; Desp. Gabú dns
+- decidido fora de campo — Nuno Tristão de Bula Estrela Negra de Bolama (1982-05-29): awarded 3-0; EN Bolama dns; data entre 29/05/1982 e 30/05/1982 (a página dá só o intervalo)
+- decidido fora de campo — FC Tombali Atlético de Bissorã (1982-06-05): awarded 3-0; Atlético Bissorã dns; data entre 05/06/1982 e 06/06/1982 (a página dá só o intervalo)
+- decidido fora de campo — Desportivo de Gabú Nuno Tristão de Bula (1982-06-05): awarded 0-3; originally 3-0; Desp. Gabú fielded ineligible player; decision taken on Jul 3; data entre 05/06/1982 e 06/06/1982 (a página dá só o intervalo)
+- abandonado/suspenso, sem valer — Ajuda Sport Clube UDIB (1982-06-12): 3-1 abd; result stood; Jul 3 revoked; data entre 12/06/1982 e 13/06/1982 (a página dá só o intervalo)
+- decidido fora de campo — Atlético de Bissorã Desportivo de Gabú (1982-06-12): awarded 3-0; Desp. Gabú dns; data entre 12/06/1982 e 13/06/1982 (a página dá só o intervalo)
+- decidido fora de campo — Desportivo de Farim Estrela Negra de Bolama (1982-06-19): awarded 3-0; EN Bolama dns; data entre 19/06/1982 e 20/06/1982 (a página dá só o intervalo)
+- decidido fora de campo — FC Canchungo Desportivo de Farim (1982-06-26): awarded 3-0; Desp. Farim dns; data entre 26/06/1982 e 27/06/1982 (a página dá só o intervalo)
+- decidido fora de campo — Ajuda Sport Clube FC Tombali (1982-06-26): awarded 3-0; FC Tombali dns; data entre 26/06/1982 e 27/06/1982 (a página dá só o intervalo)
+- decidido fora de campo — FC Quínara Desportivo de Gabú (1982-06-26): awarded 3-0; Desp. Gabú dns; data entre 26/06/1982 e 27/06/1982 (a página dá só o intervalo)
 - decidido fora de campo — Desportivo de Farim Mavegro FC (1982-07-14): awarded 3-0; Ténis Clube dns
 - decidido fora de campo — FC Tombali Os Balantas de Mansôa (1982-07-14): awarded 3-0; Balantas dns
 - decidido fora de campo — Atlético de Bissorã FC Quínara (1982-07-14): awarded 0-3 against both; both teams dns
@@ -384,8 +384,8 @@ Gerado por `python coleta/gnb-1/importar.py`. Pacote em `data/coleta/gnb-1/pacot
 - decidido fora de campo — Nuno Tristão de Bula Mavegro FC (1983-11-06): awarded 3-0; originally 2-0; Ténis Clube fielded ineligible player
 - decidido fora de campo — Sporting da Guiné-Bissau Estrela Negra de Bolama (1983-11-26): awarded 3-0; originally 2-0;
 - decidido fora de campo — Estrela Negra de Bolama FC Canchungo (1983-12-04): awarded 0-3; originally 3-0;
-- não jogado — FC Tombali Ajuda Sport Clube (1984-04-28): Ajuda SC dns
-- decidido fora de campo — FC Tombali Ajuda Sport Clube (1984-04-28): awarded 3-0; Ajuda SC dns
+- não jogado — FC Tombali Ajuda Sport Clube (1984-04-28): Ajuda SC dns; data entre 28/04/1984 e 29/04/1984 (a página dá só o intervalo)
+- decidido fora de campo — FC Tombali Ajuda Sport Clube (1984-04-28): awarded 3-0; Ajuda SC dns; data entre 28/04/1984 e 29/04/1984 (a página dá só o intervalo)
 - não jogado — Sporting da Guiné-Bissau Desportivo de Farim (1984-05-02): no electric light
 - não jogado — Benfica de Bissau FC Tombali (1984-05-02): no electric light
 - decidido fora de campo — FC Tombali Desportivo de Gabú (1984-05-13): awarded 3-0; Desp. Gabú dns
@@ -403,7 +403,7 @@ Gerado por `python coleta/gnb-1/importar.py`. Pacote em `data/coleta/gnb-1/pacot
 - jogos incompletos (só os resultados que a página traz)
 - a página traz parte dos jogos; a classificação é a tabela final
 - decidido fora de campo — FC Tombali Os Balantas de Mansôa (1984-10-28): awarded 3-0; Balantas dns
-- decidido fora de campo — Sporting de Bafatá FC Tombali (1984-11-03): awarded 3-0; FC Tombali dns
+- decidido fora de campo — Sporting de Bafatá FC Tombali (1984-11-03): awarded 3-0; FC Tombali dns; data entre 03/11/1984 e 04/11/1984 (a página dá só o intervalo)
 - decidido fora de campo — FC Tombali Desportivo de Gabú (1984-11-18): awarded 3-0; Desp. Gabú dns
 - decidido fora de campo — FC Quínara Nuno Tristão de Bula (1984-11-25): awarded 3-0; Bula FC dns
 - decidido fora de campo — FC Tombali Nuno Tristão de Bula (1985-03-03): awarded 3-0; Bula FC dns
@@ -416,16 +416,16 @@ Gerado por `python coleta/gnb-1/importar.py`. Pacote em `data/coleta/gnb-1/pacot
 - decidido fora de campo — Desportivo de Gabú Ajuda Sport Clube (1985-06-05): awarded 3-0; Ajuda SC dns
 - decidido fora de campo — Desportivo de Farim Estrela Negra de Bolama (1985-06-05): awarded 3-0; EN Bolama dns
 - decidido fora de campo — FC Tombali Estrela Negra de Bolama (1985-06-02): awarded 3-0; EN Bolama dns
-- decidido fora de campo — Benfica de Bissau Atlético de Bissorã (1985-06-08): awarded 3-0; Atlético Bissorã dns
-- decidido fora de campo — FC Quínara Desportivo de Gabú (1985-06-08): awarded 3-0; Desp. Gabú dns
-- decidido fora de campo — Estrela Negra de Bolama FC Canchungo (1985-06-08): awarded 0-3; no ball
+- decidido fora de campo — Benfica de Bissau Atlético de Bissorã (1985-06-08): awarded 3-0; Atlético Bissorã dns; data entre 08/06/1985 e 09/06/1985 (a página dá só o intervalo)
+- decidido fora de campo — FC Quínara Desportivo de Gabú (1985-06-08): awarded 3-0; Desp. Gabú dns; data entre 08/06/1985 e 09/06/1985 (a página dá só o intervalo)
+- decidido fora de campo — Estrela Negra de Bolama FC Canchungo (1985-06-08): awarded 0-3; no ball; data entre 08/06/1985 e 09/06/1985 (a página dá só o intervalo)
 - decidido fora de campo — Atlético de Bissorã FC Quínara (1985-06-16): awarded 3-0; FC Quínara dns
 - decidido fora de campo — Desportivo de Gabú Estrela Negra de Bolama (1985-06-16): awarded 3-0; EN Bolama dns
 - decidido fora de campo — Estrela Negra de Bolama Atlético de Bissorã (1985-06-22): awarded 3-0; Atlético Bissorã dns
 - decidido fora de campo — Nuno Tristão de Bula Desportivo de Gabú (1985-06-23): awarded 3-0; Desp. Gabú dns
-- decidido fora de campo — Estrela Negra de Bissau Estrela Negra de Bolama (1985-08-03): awarded 3-0; EN Bolama dns
-- decidido fora de campo — Ajuda Sport Clube FC Quínara (1985-08-03): awarded 0-3; Ajuda SC dns
-- decidido fora de campo — FC Tombali Desportivo de Farim (1985-08-03): awarded 3-0; Desp. Farim dns
+- decidido fora de campo — Estrela Negra de Bissau Estrela Negra de Bolama (1985-08-03): awarded 3-0; EN Bolama dns; data entre 03/08/1985 e 04/08/1985 (a página dá só o intervalo)
+- decidido fora de campo — Ajuda Sport Clube FC Quínara (1985-08-03): awarded 0-3; Ajuda SC dns; data entre 03/08/1985 e 04/08/1985 (a página dá só o intervalo)
+- decidido fora de campo — FC Tombali Desportivo de Farim (1985-08-03): awarded 3-0; Desp. Farim dns; data entre 03/08/1985 e 04/08/1985 (a página dá só o intervalo)
 
 ### 1985/86
 
@@ -511,7 +511,7 @@ Gerado por `python coleta/gnb-1/importar.py`. Pacote em `data/coleta/gnb-1/pacot
 - tabela gbis87:163 fora da conferência: tabela do grupo B depois da 7ª rodada: não é a final
 - tabela gbis87:244 fora da conferência: tabela do grupo A depois da 12ª rodada: não é a final
 - tabela gbis87:256 fora da conferência: tabela do grupo B depois da 12ª rodada: não é a final
-- não jogado — Estrela Negra de Bolama Estrela Negra de Bissau (1986-11-08): EN Bissau dns
+- não jogado — Estrela Negra de Bolama Estrela Negra de Bissau (1986-11-08): EN Bissau dns; data entre 08/11/1986 e 09/11/1986 (a página dá só o intervalo)
 - abandonado/suspenso, sem valer — Sporting da Guiné-Bissau Sporting de Bafatá (1987-04-05): 0-0 abd due to fire at power plant
 - W.O./pontos para o mandante — UDIB Estrela Negra de Bolama (1987-04-25): bt
 - W.O./pontos para o mandante — FC Tombali Atlético de Bissorã (1987-04-25): bt
@@ -553,12 +553,12 @@ Gerado por `python coleta/gnb-1/importar.py`. Pacote em `data/coleta/gnb-1/pacot
 - W.O./pontos para o mandante — Sporting da Guiné-Bissau Desportivo de Farim (s/d): bt
 - W.O./pontos para o mandante — Estrela Negra de Bissau Atlético de Bissorã (s/d): bt
 - W.O./pontos para o mandante — UDIB Desportivo de Gabú (s/d): bt
-- decidido fora de campo — FC Tombali Atlético de Bissorã (1988-03-05): awarded 3-0; abd when Tombali scores 3rd goal
-- W.O./pontos para o visitante — Nuno Tristão de Bula Sporting da Guiné-Bissau (1988-03-19): lt
-- W.O./pontos para o visitante — FC Tombali Estrela Negra de Bissau (1988-03-19): lt
-- W.O./pontos para o mandante — Benfica de Bissau UDIB (1988-03-19): bt
-- W.O./pontos para o mandante — Sporting de Bafatá Atlético de Bissorã (1988-03-19): bt
-- W.O./pontos para o visitante — Desportivo de Farim Desportivo de Gabú (1988-03-19): lt
+- decidido fora de campo — FC Tombali Atlético de Bissorã (1988-03-05): awarded 3-0; abd when Tombali scores 3rd goal; data entre 05/03/1988 e 06/03/1988 (a página dá só o intervalo)
+- W.O./pontos para o visitante — Nuno Tristão de Bula Sporting da Guiné-Bissau (1988-03-19): lt; data entre 19/03/1988 e 20/03/1988 (a página dá só o intervalo)
+- W.O./pontos para o visitante — FC Tombali Estrela Negra de Bissau (1988-03-19): lt; data entre 19/03/1988 e 20/03/1988 (a página dá só o intervalo)
+- W.O./pontos para o mandante — Benfica de Bissau UDIB (1988-03-19): bt; data entre 19/03/1988 e 20/03/1988 (a página dá só o intervalo)
+- W.O./pontos para o mandante — Sporting de Bafatá Atlético de Bissorã (1988-03-19): bt; data entre 19/03/1988 e 20/03/1988 (a página dá só o intervalo)
+- W.O./pontos para o visitante — Desportivo de Farim Desportivo de Gabú (1988-03-19): lt; data entre 19/03/1988 e 20/03/1988 (a página dá só o intervalo)
 - W.O./pontos para o mandante — Desportivo de Gabú Nuno Tristão de Bula (s/d): bt
 - W.O./pontos para o mandante — Sporting da Guiné-Bissau FC Tombali (s/d): bt
 - W.O./pontos para o visitante — Atlético de Bissorã Desportivo de Farim (s/d): lt
@@ -573,7 +573,7 @@ Gerado por `python coleta/gnb-1/importar.py`. Pacote em `data/coleta/gnb-1/pacot
 - jogos incompletos (só os resultados que a página traz)
 - a página só traz parte dos jogos e o campeão (Benfica de Bissau); a última tabela completa é a da 20ª rodada (só os pontos); o FC Tombali, o FC Quínara e o Atlético de Bissorã foram desclassificados ("did not accept rules of the Guinea Bissau Federation") e caíram com o Estrela Negra de Bolama
 - W.O./pontos para o mandante — Nuno Tristão de Bula Mavegro FC (1988-12-30): bt
-- W.O./pontos para o visitante — Estrela Negra de Bissau Estrela Negra de Bolama (1989-02-11): lt
+- W.O./pontos para o visitante — Estrela Negra de Bissau Estrela Negra de Bolama (1989-02-11): lt; data entre 11/02/1989 e 12/02/1989 (a página dá só o intervalo)
 - decidido fora de campo — FC Tombali Ajuda Sport Clube (1989-04-09): awarded 0-3; federative decision
 - decidido fora de campo — Mavegro FC Atlético de Bissorã (1989-04-09): awarded 3-0; federative decision
 - decidido fora de campo — FC Quínara Nuno Tristão de Bula (1989-04-09): awarded 0-3; federative decision
@@ -590,8 +590,8 @@ Gerado por `python coleta/gnb-1/importar.py`. Pacote em `data/coleta/gnb-1/pacot
 - W.O./pontos para o visitante — Os Balantas de Mansôa Sporting da Guiné-Bissau (1989-11-04): lt
 - W.O./pontos para o mandante — Desportivo de Farim Ajuda Sport Clube (1989-11-11): bt
 - W.O./pontos para o visitante — Benfica de Bissau Mavegro FC (1989-11-18): lt
-- W.O./pontos para o visitante — Mavegro FC Nuno Tristão de Bula (1989-11-25): lt
-- não jogado — Benfica de Bissau Estrela Negra de Bissau (1990-03-10): referee boycott matches of EN Bissau
+- W.O./pontos para o visitante — Mavegro FC Nuno Tristão de Bula (1989-11-25): lt; data entre 25/11/1989 e 26/11/1989 (a página dá só o intervalo)
+- não jogado — Benfica de Bissau Estrela Negra de Bissau (1990-03-10): referee boycott matches of EN Bissau; data entre 10/03/1990 e 11/03/1990 (a página dá só o intervalo)
 - não jogado — Estrela Negra de Bissau Nuno Tristão de Bula (1990-03-16): referee boycott matches of EN Bissau
 - decidido fora de campo — UDIB Nuno Tristão de Bula (1990-03-25): awarded 3-0; 1-1 abd 83'
 - não jogado — Desportivo de Farim Estrela Negra de Bissau (1990-03-25): referee boycott matches of EN Bissau
@@ -812,13 +812,13 @@ Gerado por `python coleta/gnb-1/importar.py`. Pacote em `data/coleta/gnb-1/pacot
 - jogos do FC Canchungo anulados: desclassificado ("Canchungo abd at 72'; Canchungo disqualified"); a tabela final o põe como "DISQUALIFIED" e os outros com 16 jogos
 - W.O./pontos para o mandante — FC Cuntum Sporting da Guiné-Bissau (s/d): bt
 - anulado — FC Canchungo 1-1 Mavegro FC (s/d): desclassificado ("Canchungo abd at 72'; Canchungo disqualified"); a tabela final o põe como "DISQUALIFIED" e os outros com 16 jogos
-- W.O./pontos para o mandante — Portos de Bissau Mavegro FC (2011-02-05): bt
-- anulado — FC Cuntum 3-1 FC Canchungo (2011-02-12): desclassificado ("Canchungo abd at 72'; Canchungo disqualified"); a tabela final o põe como "DISQUALIFIED" e os outros com 16 jogos
+- W.O./pontos para o mandante — Portos de Bissau Mavegro FC (2011-02-05): bt; data entre 05/02/2011 e 06/02/2011 (a página dá só o intervalo)
+- anulado — FC Cuntum 3-1 FC Canchungo (2011-02-12): data entre 12/02/2011 e 13/02/2011 (a página dá só o intervalo); desclassificado ("Canchungo abd at 72'; Canchungo disqualified"); a tabela final o põe como "DISQUALIFIED" e os outros com 16 jogos
 - anulado — FC Canchungo Atlético de Bissorã (s/d): bt; desclassificado ("Canchungo abd at 72'; Canchungo disqualified"); a tabela final o põe como "DISQUALIFIED" e os outros com 16 jogos
-- anulado — FC Canchungo 2-1 Benfica de Bissau (2011-03-12): desclassificado ("Canchungo abd at 72'; Canchungo disqualified"); a tabela final o põe como "DISQUALIFIED" e os outros com 16 jogos
-- anulado — FC Canchungo 1-1 Portos de Bissau (2011-03-19): desclassificado ("Canchungo abd at 72'; Canchungo disqualified"); a tabela final o põe como "DISQUALIFIED" e os outros com 16 jogos
-- anulado — Sporting da Guiné-Bissau 1-1 FC Canchungo (2011-04-02): desclassificado ("Canchungo abd at 72'; Canchungo disqualified"); a tabela final o põe como "DISQUALIFIED" e os outros com 16 jogos
-- anulado — Sporting de Bafatá 2-0 FC Canchungo (2011-04-09): desclassificado ("Canchungo abd at 72'; Canchungo disqualified"); a tabela final o põe como "DISQUALIFIED" e os outros com 16 jogos
+- anulado — FC Canchungo 2-1 Benfica de Bissau (2011-03-12): data entre 12/03/2011 e 13/03/2011 (a página dá só o intervalo); desclassificado ("Canchungo abd at 72'; Canchungo disqualified"); a tabela final o põe como "DISQUALIFIED" e os outros com 16 jogos
+- anulado — FC Canchungo 1-1 Portos de Bissau (2011-03-19): data entre 19/03/2011 e 20/03/2011 (a página dá só o intervalo); desclassificado ("Canchungo abd at 72'; Canchungo disqualified"); a tabela final o põe como "DISQUALIFIED" e os outros com 16 jogos
+- anulado — Sporting da Guiné-Bissau 1-1 FC Canchungo (2011-04-02): data entre 02/04/2011 e 03/04/2011 (a página dá só o intervalo); desclassificado ("Canchungo abd at 72'; Canchungo disqualified"); a tabela final o põe como "DISQUALIFIED" e os outros com 16 jogos
+- anulado — Sporting de Bafatá 2-0 FC Canchungo (2011-04-09): data entre 09/04/2011 e 10/04/2011 (a página dá só o intervalo); desclassificado ("Canchungo abd at 72'; Canchungo disqualified"); a tabela final o põe como "DISQUALIFIED" e os outros com 16 jogos
 - anulado — FC Canchungo 0-3 Os Balantas de Mansôa (2011-04-21): desclassificado ("Canchungo abd at 72'; Canchungo disqualified"); a tabela final o põe como "DISQUALIFIED" e os outros com 16 jogos
 - W.O./pontos para o visitante — Binar FC Os Balantas de Mansôa (2011-05-08): lt
 - W.O./pontos para o mandante — Sporting de Bafatá FC Cuntum (2011-05-08): bt

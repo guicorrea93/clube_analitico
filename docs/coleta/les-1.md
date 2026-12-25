@@ -202,10 +202,10 @@ Gerado por `python coleta/les-1/importar.py`. Pacote em `data/coleta/les-1/pacot
 - corrigido — Matlama x Arsenal de Maseru (1999-08-09): a rodada de 9 e 10/08 repete o jogo da de 7 e 8/08 (mesmos clubes e placar): fica um
 - corrigido — Lesotho Correctional Services x Linare (1999-08-09): a rodada de 9 e 10/08 repete o jogo da de 7 e 8/08 (mesmos clubes e placar): fica um
 - linha lida como jogo e descartada (clube não reconhecido): leso99:100 «Leribe x Linare»
-- abandonado/suspenso, sem valer — Roma Rovers Bantu de Mafeteng (1999-06-12)
-- não jogado — Arsenal de Maseru Lesotho Correctional Services (1999-06-12): LPS dns
+- abandonado/suspenso, sem valer — Roma Rovers Bantu de Mafeteng (1999-06-12): data entre 12/06/1999 e 13/06/1999 (a página dá só o intervalo)
+- não jogado — Arsenal de Maseru Lesotho Correctional Services (1999-06-12): LPS dns; data entre 12/06/1999 e 13/06/1999 (a página dá só o intervalo)
 - W.O./pontos para o mandante — Matlama Lioli (1999-07-24): bt
-- abandonado/suspenso, sem valer — Lesotho Defence Force Bantu de Mafeteng (1999-07-31): abd at 3-0
+- abandonado/suspenso, sem valer — Lesotho Defence Force Bantu de Mafeteng (1999-07-31): abd at 3-0; data entre 31/07/1999 e 01/08/1999 (a página dá só o intervalo)
 
 ### 2000
 

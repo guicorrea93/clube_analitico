@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 3793 (3743 com placar); **gols:** 8549; **gols com autor:** 58 (1%); **cartões:** 0.
 - **Clubes:** 57; **artilheiros:** 8 edições com artilheiro (9 linhas, com empates).
 - **Classificação final:** 47 edições; **tabelas publicadas guardadas para conferência:** 391 linhas.
-- **No banco:** sim; **último commit do pacote:** e7c6e0946.
+- **No banco:** sim; **último commit do pacote:** 0f66d140b.
 - **Observação da competição:** Campeonato nacional da Mauritânia de 1976 a 2025/26, como a lista de campeões da RSSSF (Championnat National de Première Division, Ligue 1, Super D1): 47 campeões. Sem a fase por regiões de 1973/74 a 1975 (campeão desconhecido); 1980, 1989, 1996 e 1997 não tiveram campeonato. Em 2024/25 o Al-Hilal de Omdurman e o Al-Merreikh, do Sudão, jogaram como convidados, fora da disputa do título: o Al-Hilal terminou em 1º e o FC Nouadhibou, 2º, é o campeão.
 
 ## 2. Edições, fontes e regras
@@ -64,7 +64,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 4 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 8 | 0 | — | — | — | — | — | — | — | — |
 | 1990s | 8 | 0 | — | — | — | — | — | — | — | — |
-| 2000s | 10 | 882 | 98% | 0% | 97% | 0% | 0% | 0% | 2% | 0.0 |
+| 2000s | 10 | 882 | 92% | 0% | 97% | 0% | 0% | 0% | 2% | 0.0 |
 | 2010s | 11 | 1766 | 100% | 0% | 100% | 0% | 0% | 0% | 1% | 0.0 |
 | 2020s | 6 | 1145 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 

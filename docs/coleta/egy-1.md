@@ -354,7 +354,7 @@ Gerado por `python coleta/egy-1/importar.py`. Pacote em `data/coleta/egy-1/pacot
 - ogol: 182 jogos casados (edição 37344 do ogol, 182 jogos)
 - placar diferente no ogol — Zamalek x Aswan (1999-04-23): RSSSF 2-5, ogol 5-2; fica o da RSSSF
 - decidido fora de campo — Ghazl El-Mahalla Aswan (1998-12-04): awarded 0-2; originally 1-1 but Mahalla used a suspended player
-- decidido fora de campo — Al-Ahly Zamalek (1999-04-09): awarded 2-0 after Zamalek left the pitch after five minutes (referee was Marc Batta of France)
+- decidido fora de campo — Al-Ahly Zamalek (1999-04-09): awarded 2-0 after Zamalek left the pitch after five minutes (referee was Marc Batta of France); data entre 09/04/1999 e 10/04/1999 (a página dá só o intervalo)
 
 ### 1999/00
 

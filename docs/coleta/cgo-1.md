@@ -230,7 +230,7 @@ Gerado por `python coleta/cgo-1/importar.py`. Pacote em `data/coleta/cgo-1/pacot
 
 - anulado — AS Ponténégrine 3-0 Inter Club de Nkayi (2007-10-25): annulled
 - anulado — Pigeon Vert 3-1 Inter Club de Nkayi (2007-10-29): annulled
-- anulado — AS Police de Brazzaville 3-0 Inter Club de Nkayi (2007-10-31): annulled
+- anulado — AS Police de Brazzaville 3-0 Inter Club de Nkayi (2007-10-31): annulled; data entre 31/10/2007 e 01/11/2007 (a página dá só o intervalo)
 - anulado — V.Club Mokanda 2-2 Inter Club de Nkayi (2007-11-04): annulled
 - anulado — Club 57 3-1 Inter Club de Nkayi (2007-11-09): annulled
 - não jogado — Inter Club de Dolisie Inter Club de Nkayi (2007-11-12)
@@ -281,7 +281,7 @@ Gerado por `python coleta/cgo-1/importar.py`. Pacote em `data/coleta/cgo-1/pacot
 
 ### 2013
 
-- Soccerway: 110 jogos casados com o pacote; 6 sem data no pacote (a data vem do Soccerway, D-61); 3 com placar diferente (fica o da RSSSF, com que as tabelas fecham; a outra versão vai na observação do jogo)
+- Soccerway: 110 jogos casados com o pacote; 9 sem data no pacote (a data vem do Soccerway, D-61); 3 com placar diferente (fica o da RSSSF, com que as tabelas fecham; a outra versão vai na observação do jogo)
 - decidido fora de campo — JS Talangaï Etoile du Congo de Brazzaville (2013-03-13): awarded 3-0, originally 0-0
 - decidido fora de campo — JS Talangaï Diables Noirs (2013-03-20): awarded 3-0, forfait Diables Noirs
 - decidido fora de campo — Patronage Sainte-Anne JS Talangaï (2013-05-31): awarded 0-3, originally 0-0

@@ -163,7 +163,7 @@ Gerado por `python coleta/gab-1/importar.py`. Pacote em `data/coleta/gab-1/pacot
 
 - jogos incompletos (só os resultados que a página traz)
 - a página só traz parte dos jogos (rodadas 6, 7, 9, 11, 12, 13, 15 a 17 e um jogo da 27ª) e o 1º e o 2º da tabela final (FC 105 e Ndzimba FC); o Anges ABC e o Mbilinga caíram ("probably as punishment")
-- decidido fora de campo — Aigles de Bélinga Mangasport (1998-04-11): awarded 0-3
+- decidido fora de campo — Aigles de Bélinga Mangasport (1998-04-11): awarded 0-3; data entre 11/04/1998 e 12/04/1998 (a página dá só o intervalo)
 
 ### 1999
 
@@ -198,14 +198,14 @@ Gerado por `python coleta/gab-1/importar.py`. Pacote em `data/coleta/gab-1/pacot
 - tabela publicada x jogos — gab01:467: O'Mbilia Nzami tabela [28, 7, 12, 9, 28, 25] jogos [29, 6, 12, 11, 25, 25] — sobram 1 jogo(s) do clube na fonte dos jogos
 - tabela publicada x jogos — gab01:467: AS Scolaire tabela [29, 8, 5, 16, 28, 40] jogos [29, 8, 5, 16, 27, 39] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
 - tabela publicada x jogos — gab01:467: Stade Mbombey tabela [29, 7, 3, 19, 21, 53] jogos [29, 7, 3, 19, 21, 50] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
-- decidido fora de campo — TP Akwembé US Bitam (2000-11-25): abandoned at 0-0 in 73', awarded 3-0
+- decidido fora de campo — TP Akwembé US Bitam (2000-11-25): abandoned at 0-0 in 73', awarded 3-0; data entre 25/11/2000 e 26/11/2000 (a página dá só o intervalo)
 - W.O./pontos para o mandante — Munadji 76 AS Scolaire (s/d): bt; inferred
 - decidido fora de campo — Munadji 76 Aigles Verts (2000-12-06): Aigles Verts abandoned, awarded 3-0
 - W.O./pontos para o mandante — Stade Mbombey AS Scolaire (s/d): bt; inferred
 - W.O./pontos para o mandante — Pétrosport AS Scolaire (s/d): bt; inferred
 - decidido fora de campo — Mangasport Stade Mbombey (2001-01-24): originally 2-3; awarded 3-0 to Mangasport
 - W.O./pontos para o mandante — Stade Mbombey Ndzimba FC (s/d): bt; inferred
-- decidido fora de campo — O'Mbilia Nzami Pétrosport (2001-02-03): awarded 0-2 against both; table suggests
+- decidido fora de campo — O'Mbilia Nzami Pétrosport (2001-02-03): awarded 0-2 against both; table suggests; data entre 03/02/2001 e 04/02/2001 (a página dá só o intervalo)
 - decidido fora de campo — AS Scolaire Cercle Mbéri Sportif (2001-06-17): awarded 0-3; originally 0-1
 - decidido fora de campo — TP Akwembé Stade Mbombey (2001-02-10): abandoned at 2-0 in 71'; awarded 3-0 to Akwembé
 - decidido fora de campo — FC 105 US Bitam (s/d): in July; awarded 0-3; FC 105 dns
@@ -322,21 +322,21 @@ Gerado por `python coleta/gab-1/importar.py`. Pacote em `data/coleta/gab-1/pacot
 
 - jogos incompletos (a página não traz o placar de 26 jogos das rodadas 14 a 20)
 - decidido fora de campo — Stade Nynois Sogéa FC (2009-12-06): awarded 0-3; originally 1-1
-- decidido fora de campo — O'Mbilia Nzami Stade Nynois (2009-12-12): awarded 3-0; originally 0-0
+- decidido fora de campo — O'Mbilia Nzami Stade Nynois (2009-12-12): awarded 3-0; originally 0-0; data entre 12/12/2009 e 13/12/2009 (a página dá só o intervalo)
 - decidido fora de campo — AS Commerçants de Mounana Variété Athletic Club (2009-12-19): awarded 0-3; originally 0-1
-- decidido fora de campo — US Oyem Stade Nynois (2010-02-12): awarded 3-0; Stade Nynois dns
-- W.O./pontos para o mandante — Cercle Mbéri Sportif Delta Téléstar (2010-03-05): bt
-- W.O./pontos para o mandante — US Bitam O'Mbilia Nzami (2010-03-05): bt
-- W.O./pontos para o mandante — Sogéa FC Stade Nynois (2010-03-05): bt
-- W.O./pontos para o mandante — Missile FC Variété Athletic Club (2010-03-05): bt
+- decidido fora de campo — US Oyem Stade Nynois (2010-02-12): awarded 3-0; Stade Nynois dns; data entre 12/02/2010 e 14/02/2010 (a página dá só o intervalo)
+- W.O./pontos para o mandante — Cercle Mbéri Sportif Delta Téléstar (2010-03-05): bt; data entre 05/03/2010 e 07/03/2010 (a página dá só o intervalo)
+- W.O./pontos para o mandante — US Bitam O'Mbilia Nzami (2010-03-05): bt; data entre 05/03/2010 e 07/03/2010 (a página dá só o intervalo)
+- W.O./pontos para o mandante — Sogéa FC Stade Nynois (2010-03-05): bt; data entre 05/03/2010 e 07/03/2010 (a página dá só o intervalo)
+- W.O./pontos para o mandante — Missile FC Variété Athletic Club (2010-03-05): bt; data entre 05/03/2010 e 07/03/2010 (a página dá só o intervalo)
 - W.O./pontos para o visitante — FC 105 US Bitam (s/d): lt
-- W.O./pontos para o visitante — Stade Nynois Delta Téléstar (2010-03-26): lt
-- W.O./pontos para o mandante — US Bitam AS Pélican (2010-03-26): bt
-- W.O./pontos para o mandante — Missile FC Sogéa FC (2010-03-26): bt
+- W.O./pontos para o visitante — Stade Nynois Delta Téléstar (2010-03-26): lt; data entre 26/03/2010 e 28/03/2010 (a página dá só o intervalo)
+- W.O./pontos para o mandante — US Bitam AS Pélican (2010-03-26): bt; data entre 26/03/2010 e 28/03/2010 (a página dá só o intervalo)
+- W.O./pontos para o mandante — Missile FC Sogéa FC (2010-03-26): bt; data entre 26/03/2010 e 28/03/2010 (a página dá só o intervalo)
 - W.O./pontos para o mandante — Missile FC Stade Nynois (2010-04-11): bt
 - W.O./pontos para o mandante — Delta Téléstar FC 105 (2010-04-25): bt
 - W.O./pontos para o mandante — Missile FC Cercle Mbéri Sportif (2010-04-26): bt
-- W.O./pontos para o mandante — O'Mbilia Nzami Delta Téléstar (2010-05-01): bt
+- W.O./pontos para o mandante — O'Mbilia Nzami Delta Téléstar (2010-05-01): bt; data entre 01/05/2010 e 02/05/2010 (a página dá só o intervalo)
 
 ### 2010/11
 

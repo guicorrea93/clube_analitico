@@ -220,8 +220,8 @@ Gerado por `python coleta/gam-1/importar.py`. Pacote em `data/coleta/gam-1/pacot
 - "the source for Gambia disappeared during March 1999; since then only fragmented info is available": a classificação é a tabela depois da 9ª rodada (de 18; sem os gols de alguns jogos); no fim, "Ports Authority leads with 38 points ahead of Wallidan and Real" e "Championship finished; relegated: Mass Sosseh and NPE"
 - tabela gamb99:16 fora da conferência: tabela depois da 9ª rodada (de 18): não é a final (é a classificação incompleta)
 - tabela gamb99:100 fora da conferência: tabela depois da 9ª rodada (de 18), repetida: não é a final
-- W.O./pontos para o visitante — Mass Sosseh Starlight Banjul (1998-12-30): lt; by 1 goal
-- W.O./pontos para o mandante — Gambia Armed Forces Starlight Banjul (1999-01-13): bt; by 1 goal
+- W.O./pontos para o visitante — Mass Sosseh Starlight Banjul (1998-12-30): lt; by 1 goal; data entre 30/12/1998 e 03/01/1999 (a página dá só o intervalo)
+- W.O./pontos para o mandante — Gambia Armed Forces Starlight Banjul (1999-01-13): bt; by 1 goal; data entre 13/01/1999 e 17/01/1999 (a página dá só o intervalo)
 
 ### 1999/00
 

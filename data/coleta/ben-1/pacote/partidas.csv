@@ -206,14 +206,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0014,2003,Primeira fase,B,2,2003-08-13,,Vautours d'Ilacondji,Mambas Noirs,2,0,,,,,,,RSSSF,rsssf:benin03:84,,
 2003-0015,2003,Primeira fase,B,2,2003-08-13,,Energie FC,Requins de l'Atlantique,0,2,,,,,,,RSSSF,rsssf:benin03:85,,
 2003-0016,2003,Primeira fase,B,2,2003-08-14,,Buffles du Borgou,Variétés de Bohicon,3,0,,,,,,,RSSSF,rsssf:benin03:87,,
-2003-0017,2003,Primeira fase,A,3,2003-08-16,,ASACO,Cavaliers de Parakou,2,1,,,,,,,RSSSF,rsssf:benin03:92,,
-2003-0018,2003,Primeira fase,A,3,2003-08-16,,Dragons de l'Ouémé,UAC,0,0,,,,,,,RSSSF,rsssf:benin03:93,,
-2003-0019,2003,Primeira fase,A,3,2003-08-16,,Mogas 90,JA Kétou,1,1,,,,,,,RSSSF,rsssf:benin03:94,,
-2003-0020,2003,Primeira fase,A,3,2003-08-16,,Tonnerre d'Abomey,Panthères de Djougou,1,1,,,,,,,RSSSF,rsssf:benin03:95,,award of 0-3 revoked
-2003-0021,2003,Primeira fase,B,3,2003-08-16,,Vautours d'Ilacondji,Energie FC,0,1,,,,,,,RSSSF,rsssf:benin03:98,,
-2003-0022,2003,Primeira fase,B,3,2003-08-16,,Lions de l'Atakora,Avrankou Omnisport,2,0,,,,,,,RSSSF,rsssf:benin03:99,,
-2003-0023,2003,Primeira fase,B,3,2003-08-16,,Mambas Noirs,Variétés de Bohicon,1,0,,,,,,,RSSSF,rsssf:benin03:100,,
-2003-0024,2003,Primeira fase,B,3,2003-08-16,,Postel Sport,Buffles du Borgou,2,2,,,,,,,RSSSF,rsssf:benin03:101,,
+2003-0017,2003,Primeira fase,A,3,,,ASACO,Cavaliers de Parakou,2,1,,,,,,,RSSSF,rsssf:benin03:92,,data entre 16/08/2003 e 17/08/2003 (a página dá só o intervalo)
+2003-0018,2003,Primeira fase,A,3,,,Dragons de l'Ouémé,UAC,0,0,,,,,,,RSSSF,rsssf:benin03:93,,data entre 16/08/2003 e 17/08/2003 (a página dá só o intervalo)
+2003-0019,2003,Primeira fase,A,3,,,Mogas 90,JA Kétou,1,1,,,,,,,RSSSF,rsssf:benin03:94,,data entre 16/08/2003 e 17/08/2003 (a página dá só o intervalo)
+2003-0020,2003,Primeira fase,A,3,,,Tonnerre d'Abomey,Panthères de Djougou,1,1,,,,,,,RSSSF,rsssf:benin03:95,,award of 0-3 revoked; data entre 16/08/2003 e 17/08/2003 (a página dá só o intervalo)
+2003-0021,2003,Primeira fase,B,3,,,Vautours d'Ilacondji,Energie FC,0,1,,,,,,,RSSSF,rsssf:benin03:98,,data entre 16/08/2003 e 17/08/2003 (a página dá só o intervalo)
+2003-0022,2003,Primeira fase,B,3,,,Lions de l'Atakora,Avrankou Omnisport,2,0,,,,,,,RSSSF,rsssf:benin03:99,,data entre 16/08/2003 e 17/08/2003 (a página dá só o intervalo)
+2003-0023,2003,Primeira fase,B,3,,,Mambas Noirs,Variétés de Bohicon,1,0,,,,,,,RSSSF,rsssf:benin03:100,,data entre 16/08/2003 e 17/08/2003 (a página dá só o intervalo)
+2003-0024,2003,Primeira fase,B,3,,,Postel Sport,Buffles du Borgou,2,2,,,,,,,RSSSF,rsssf:benin03:101,,data entre 16/08/2003 e 17/08/2003 (a página dá só o intervalo)
 2003-0025,2003,Primeira fase,A,4,2003-08-20,,Panthères de Djougou,Dragons de l'Ouémé,0,0,,,,,,,RSSSF,rsssf:benin03:107,,
 2003-0026,2003,Primeira fase,A,4,2003-08-20,,Tonnerre d'Abomey,ASACO,0,0,,,,,,,RSSSF,rsssf:benin03:108,,
 2003-0027,2003,Primeira fase,A,4,2003-08-20,,Soleil FC,JA Kétou,2,1,,,,,,,RSSSF,rsssf:benin03:109,,
@@ -222,14 +222,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0030,2003,Primeira fase,B,4,2003-08-20,,Buffles du Borgou,Avrankou Omnisport,5,0,,,,,,,RSSSF,rsssf:benin03:116,,
 2003-0031,2003,Primeira fase,B,4,2003-08-20,,Requins de l'Atlantique,Variétés de Bohicon,3,0,,,,,,,RSSSF,rsssf:benin03:117,,
 2003-0032,2003,Primeira fase,B,4,2003-08-21,,Energie FC,Postel Sport,1,2,,,,,,,RSSSF,rsssf:benin03:119,,
-2003-0033,2003,Primeira fase,A,5,2003-08-23,,ASACO,Soleil FC,0,3,,,,,,,RSSSF,rsssf:benin03:125,,
-2003-0034,2003,Primeira fase,A,5,2003-08-23,,Dragons de l'Ouémé,Tonnerre d'Abomey,0,0,,,,,,,RSSSF,rsssf:benin03:126,,award of 3-0 revoked
-2003-0035,2003,Primeira fase,A,5,2003-08-23,,UAC,Mogas 90,0,1,,,,,,,RSSSF,rsssf:benin03:127,,
-2003-0036,2003,Primeira fase,A,5,2003-08-23,,Panthères de Djougou,Cavaliers de Parakou,2,1,,,,,,,RSSSF,rsssf:benin03:128,,
-2003-0037,2003,Primeira fase,B,5,2003-08-23,,Requins de l'Atlantique,Vautours d'Ilacondji,1,1,,,,,,,RSSSF,rsssf:benin03:132,,
-2003-0038,2003,Primeira fase,B,5,2003-08-23,,Avrankou Omnisport,Variétés de Bohicon,2,1,,,,,,,RSSSF,rsssf:benin03:133,,
-2003-0039,2003,Primeira fase,B,5,2003-08-23,,Mambas Noirs,Postel Sport,0,1,,,,,,,RSSSF,rsssf:benin03:134,,
-2003-0040,2003,Primeira fase,B,5,2003-08-23,,Buffles du Borgou,Lions de l'Atakora,1,0,,,,,,,RSSSF,rsssf:benin03:135,,
+2003-0033,2003,Primeira fase,A,5,,,ASACO,Soleil FC,0,3,,,,,,,RSSSF,rsssf:benin03:125,,data entre 23/08/2003 e 24/08/2003 (a página dá só o intervalo)
+2003-0034,2003,Primeira fase,A,5,,,Dragons de l'Ouémé,Tonnerre d'Abomey,0,0,,,,,,,RSSSF,rsssf:benin03:126,,award of 3-0 revoked; data entre 23/08/2003 e 24/08/2003 (a página dá só o intervalo)
+2003-0035,2003,Primeira fase,A,5,,,UAC,Mogas 90,0,1,,,,,,,RSSSF,rsssf:benin03:127,,data entre 23/08/2003 e 24/08/2003 (a página dá só o intervalo)
+2003-0036,2003,Primeira fase,A,5,,,Panthères de Djougou,Cavaliers de Parakou,2,1,,,,,,,RSSSF,rsssf:benin03:128,,data entre 23/08/2003 e 24/08/2003 (a página dá só o intervalo)
+2003-0037,2003,Primeira fase,B,5,,,Requins de l'Atlantique,Vautours d'Ilacondji,1,1,,,,,,,RSSSF,rsssf:benin03:132,,data entre 23/08/2003 e 24/08/2003 (a página dá só o intervalo)
+2003-0038,2003,Primeira fase,B,5,,,Avrankou Omnisport,Variétés de Bohicon,2,1,,,,,,,RSSSF,rsssf:benin03:133,,data entre 23/08/2003 e 24/08/2003 (a página dá só o intervalo)
+2003-0039,2003,Primeira fase,B,5,,,Mambas Noirs,Postel Sport,0,1,,,,,,,RSSSF,rsssf:benin03:134,,data entre 23/08/2003 e 24/08/2003 (a página dá só o intervalo)
+2003-0040,2003,Primeira fase,B,5,,,Buffles du Borgou,Lions de l'Atakora,1,0,,,,,,,RSSSF,rsssf:benin03:135,,data entre 23/08/2003 e 24/08/2003 (a página dá só o intervalo)
 2003-0041,2003,Primeira fase,A,6,2003-08-27,,Soleil FC,UAC,1,1,,,,,,,RSSSF,rsssf:benin03:140,,
 2003-0042,2003,Primeira fase,A,6,2003-08-27,,Mogas 90,Panthères de Djougou,2,0,,,,,,,RSSSF,rsssf:benin03:141,,
 2003-0043,2003,Primeira fase,A,6,2003-08-27,,Tonnerre d'Abomey,Cavaliers de Parakou,2,0,,,,,,,RSSSF,rsssf:benin03:142,,award of 0-3 revoked
@@ -618,7 +618,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-06-0109,2005/06,Primeira fase,B,17,2006-01-15,,Soleil FC,Postel Sport,2,0,,,,,,,RSSSF,rsssf:benin05:366,,
 2005-06-0110,2005/06,Primeira fase,B,17,2006-01-15,,Panthères de Djougou,Espoir de Savalou,1,0,,,,,,,RSSSF,rsssf:benin05:367,,
 2005-06-0111,2005/06,Primeira fase,B,17,2006-01-15,,Mogas 90,Avrankou Omnisport,1,0,,,,,,,RSSSF,rsssf:benin05:368,,
-2005-06-0112,2005/06,Primeira fase,B,18,2006-01-18,,USC,Avrankou Omnisport,,,,,vit_v,,,,RSSSF,rsssf:benin05:381,,vitória do Avrankou Omnisport sem placar conhecido (a página diz só quem venceu)
+2005-06-0112,2005/06,Primeira fase,B,18,,,USC,Avrankou Omnisport,,,,,vit_v,,,,RSSSF,rsssf:benin05:381,,vitória do Avrankou Omnisport sem placar conhecido (a página diz só quem venceu); data entre 18/01/2006 e 19/01/2006 (a página dá só o intervalo)
 2005-06-0113,2005/06,Grupo do rebaixamento,,1,2006-03-08,,Espoir de Savalou,JA Missérété,,,,,wo,,,,RSSSF,rsssf:benin05:613,,"W.O.: vitória do Espoir de Savalou (a tabela conta a vitória sem gols); win without goals given to Espoir, forfait JA Missérété"
 2005-06-0114,2005/06,Grupo do rebaixamento,,1,2006-03-09,,Postel Sport,USC,2,1,,,,,,,RSSSF,rsssf:benin05:615,,
 2005-06-0115,2005/06,Grupo do rebaixamento,,1,2006-04-16,,Mambas Noirs,Dynamo de Parakou,1,1,,,,,,,RSSSF,rsssf:benin05:617,,
@@ -2878,16 +2878,16 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2021-0364,2021,Grupo do rebaixamento,C-D,11,2021-06-13,,Aziza FC,Djèffa FC,0,0,,,,,,,RSSSF,rsssf:benin2021:1243 ogol:8372748,,
 2021-0365,2021,Grupo do rebaixamento,C-D,11,2021-06-13,,JS Pobè,AS Police Républicaine,0,2,,,,,,,RSSSF,rsssf:benin2021:1244 ogol:8372749,,
 2021-0366,2021,Grupo do rebaixamento,C-D,11,2021-06-13,,ASPAC,Avrankou Omnisport,2,0,,,,,,,RSSSF,rsssf:benin2021:1245 ogol:8372747,,
-2021-0367,2021,Grupo do rebaixamento,A-B,12,2021-06-19,,Dynamo d'Abomey,Dynamique de Djougou,3,2,,,,,,,RSSSF,rsssf:benin2021:1250 ogol:8372753,,
-2021-0368,2021,Grupo do rebaixamento,A-B,12,2021-06-19,,AS Cavaliers de Nikki,Energie FC,0,0,,,,,,,RSSSF,rsssf:benin2021:1251 ogol:8372752,,
-2021-0369,2021,Grupo do rebaixamento,A-B,12,2021-06-19,,Dadjè FC,AS Takunnin,2,2,,,,,,,RSSSF,rsssf:benin2021:1252 ogol:8372754,,
-2021-0370,2021,Grupo do rebaixamento,A-B,12,2021-06-19,,Tonnerre d'Abomey,Coton Sport de Ouidah,0,0,,,,,,,RSSSF,rsssf:benin2021:1253 ogol:8372751,,
-2021-0371,2021,Grupo do rebaixamento,A-B,12,2021-06-19,,Panthères de Djougou,Espoir de Savalou,2,0,,,,,,,RSSSF,rsssf:benin2021:1254 ogol:8372755,,
-2021-0372,2021,Grupo do rebaixamento,C-D,12,2021-06-19,,Adjidja FC,ASVO,1,2,,,,,,,RSSSF,rsssf:benin2021:1257 ogol:8372756,,
-2021-0373,2021,Grupo do rebaixamento,C-D,12,2021-06-19,,AS Police Républicaine,AS Sobemap,1,1,,,,,,,RSSSF,rsssf:benin2021:1258 ogol:8372757,,
-2021-0374,2021,Grupo do rebaixamento,C-D,12,2021-06-19,,ASPAC,JS Pobè,2,2,,,,,,,RSSSF,rsssf:benin2021:1259 ogol:8372760,,
-2021-0375,2021,Grupo do rebaixamento,C-D,12,2021-06-19,,Avrankou Omnisport,Aziza FC,4,1,,,,,,,RSSSF,rsssf:benin2021:1260 ogol:8372758,,
-2021-0376,2021,Grupo do rebaixamento,C-D,12,2021-06-19,,Djèffa FC,JA Kétou,3,1,,,,,,,RSSSF,rsssf:benin2021:1261 ogol:8372759,,
+2021-0367,2021,Grupo do rebaixamento,A-B,12,2021-06-20,,Dynamo d'Abomey,Dynamique de Djougou,3,2,,,,,,,RSSSF,rsssf:benin2021:1250 ogol:8372753,,data entre 19/06/2021 e 20/06/2021 (a página dá só o intervalo)
+2021-0368,2021,Grupo do rebaixamento,A-B,12,2021-06-20,,AS Cavaliers de Nikki,Energie FC,0,0,,,,,,,RSSSF,rsssf:benin2021:1251 ogol:8372752,,data entre 19/06/2021 e 20/06/2021 (a página dá só o intervalo)
+2021-0369,2021,Grupo do rebaixamento,A-B,12,2021-06-20,,Dadjè FC,AS Takunnin,2,2,,,,,,,RSSSF,rsssf:benin2021:1252 ogol:8372754,,data entre 19/06/2021 e 20/06/2021 (a página dá só o intervalo)
+2021-0370,2021,Grupo do rebaixamento,A-B,12,2021-06-20,,Tonnerre d'Abomey,Coton Sport de Ouidah,0,0,,,,,,,RSSSF,rsssf:benin2021:1253 ogol:8372751,,data entre 19/06/2021 e 20/06/2021 (a página dá só o intervalo)
+2021-0371,2021,Grupo do rebaixamento,A-B,12,2021-06-20,,Panthères de Djougou,Espoir de Savalou,2,0,,,,,,,RSSSF,rsssf:benin2021:1254 ogol:8372755,,data entre 19/06/2021 e 20/06/2021 (a página dá só o intervalo)
+2021-0372,2021,Grupo do rebaixamento,C-D,12,2021-06-20,,Adjidja FC,ASVO,1,2,,,,,,,RSSSF,rsssf:benin2021:1257 ogol:8372756,,data entre 19/06/2021 e 20/06/2021 (a página dá só o intervalo)
+2021-0373,2021,Grupo do rebaixamento,C-D,12,2021-06-20,,AS Police Républicaine,AS Sobemap,1,1,,,,,,,RSSSF,rsssf:benin2021:1258 ogol:8372757,,data entre 19/06/2021 e 20/06/2021 (a página dá só o intervalo)
+2021-0374,2021,Grupo do rebaixamento,C-D,12,2021-06-20,,ASPAC,JS Pobè,2,2,,,,,,,RSSSF,rsssf:benin2021:1259 ogol:8372760,,data entre 19/06/2021 e 20/06/2021 (a página dá só o intervalo)
+2021-0375,2021,Grupo do rebaixamento,C-D,12,2021-06-20,,Avrankou Omnisport,Aziza FC,4,1,,,,,,,RSSSF,rsssf:benin2021:1260 ogol:8372758,,data entre 19/06/2021 e 20/06/2021 (a página dá só o intervalo)
+2021-0376,2021,Grupo do rebaixamento,C-D,12,2021-06-20,,Djèffa FC,JA Kétou,3,1,,,,,,,RSSSF,rsssf:benin2021:1261 ogol:8372759,,data entre 19/06/2021 e 20/06/2021 (a página dá só o intervalo)
 2021-0377,2021,Final da Super Ligue Suite,,12,2021-06-26,,JS Pobè,Dynamo d'Abomey,2,2,4,5,,,,,RSSSF,rsssf:benin2021:1300,,4-5 pen
 2021-0378,2021,Fase final,,2,2021-04-21,,AS Cotonou,Buffles du Borgou,0,0,,,,,,,RSSSF,rsssf:benin2021:721 ogol:8372533,,
 2021-0379,2021,Fase final,,2,2021-04-21,,Béké FC,Aïnonvi FC,2,1,,,,,,,RSSSF,rsssf:benin2021:722 ogol:8372534,,

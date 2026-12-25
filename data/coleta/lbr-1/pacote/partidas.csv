@@ -879,9 +879,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-0059,2016,Fase única,,12,2016-04-30,,Nimba United,LISCR FC,2,2,,,,,,,RSSSF,rsssf:liber2016:191,,
 2016-0060,2016,Fase única,,12,2016-04-30,,Mighty Dragons,ELWA United,0,0,,,,,,,RSSSF,rsssf:liber2016:193,,
 2016-0061,2016,Fase única,,13,2016-05-04,,Barrack Young Controllers,Holder FC,4,1,,,,,,,RSSSF,rsssf:liber2016:198,,
-2016-0062,2016,Fase única,,13,,,LISCR FC,FC Fassell de Sanniquellie,0,2,,,,,,,RSSSF,rsssf:liber2016:200,,May 5-8
-2016-0063,2016,Fase única,,13,,,ELWA United,LPRC Oilers,,,,,vit_v,,,,RSSSF,rsssf:liber2016:201,,vitória do LPRC Oilers sem placar conhecido (a página diz só quem venceu); May 5-8; probably 0-1
-2016-0064,2016,Fase única,,13,,,Watanga FC,Mighty Dragons,,,,,vit_m,,,,RSSSF,rsssf:liber2016:202,,vitória do Watanga FC sem placar conhecido (a página diz só quem venceu); May 5-8; probably 4-0
+2016-0062,2016,Fase única,,13,,,LISCR FC,FC Fassell de Sanniquellie,0,2,,,,,,,RSSSF,rsssf:liber2016:200,,data entre 05/05/2016 e 08/05/2016 (a página dá só o intervalo)
+2016-0063,2016,Fase única,,13,,,ELWA United,LPRC Oilers,,,,,vit_v,,,,RSSSF,rsssf:liber2016:201,,vitória do LPRC Oilers sem placar conhecido (a página diz só quem venceu); probably 0-1; data entre 05/05/2016 e 08/05/2016 (a página dá só o intervalo)
+2016-0064,2016,Fase única,,13,,,Watanga FC,Mighty Dragons,,,,,vit_m,,,,RSSSF,rsssf:liber2016:202,,vitória do Watanga FC sem placar conhecido (a página diz só quem venceu); probably 4-0; data entre 05/05/2016 e 08/05/2016 (a página dá só o intervalo)
 2016-0065,2016,Fase única,,13,2016-05-08,,NPA Anchors,Nimba United,3,1,,,,,,,RSSSF,rsssf:liber2016:204,,
 2016-0066,2016,Fase única,,14,2016-05-18,,Keitrace FC,Holder FC,1,0,,,,,,,RSSSF,rsssf:liber2016:209,,
 2016-0067,2016,Fase única,,14,,,FC Fassell de Sanniquellie,NPA Anchors,,,,,vit_m,,,,RSSSF,rsssf:liber2016:211,,vitória do FC Fassell de Sanniquellie sem placar conhecido (a página diz só quem venceu); probably 4-1
@@ -893,8 +893,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-0073,2016,Fase única,,15,,,ELWA United,Keitrace FC,,,,,emp,,,,RSSSF,rsssf:liber2016:221,,empate sem placar conhecido (a página diz só que foi empate); probably 0-0
 2016-0074,2016,Fase única,,15,,,Holder FC,LPRC Oilers,,,,,emp,,,,RSSSF,rsssf:liber2016:222,,empate sem placar conhecido (a página diz só que foi empate); probably 0-0
 2016-0075,2016,Fase única,,15,2016-07-07,,NPA Anchors,Mighty Dragons,1,2,,,,,,,RSSSF,rsssf:liber2016:224,,
-2016-0076,2016,Fase única,,16,2016-06-10,,Keitrace FC,NPA Anchors,1,0,,,,,,,RSSSF,rsssf:liber2016:229,,
-2016-0077,2016,Fase única,,16,2016-06-10,,FC Fassell de Sanniquellie,Watanga FC,4,1,,,,,,,RSSSF,rsssf:liber2016:230,,
+2016-0076,2016,Fase única,,16,,,Keitrace FC,NPA Anchors,1,0,,,,,,,RSSSF,rsssf:liber2016:229,,data entre 10/06/2016 e 12/06/2016 (a página dá só o intervalo)
+2016-0077,2016,Fase única,,16,,,FC Fassell de Sanniquellie,Watanga FC,4,1,,,,,,,RSSSF,rsssf:liber2016:230,,data entre 10/06/2016 e 12/06/2016 (a página dá só o intervalo)
 2016-0078,2016,Fase única,,16,,,LISCR FC,Barrack Young Controllers,,,,,vit_m,,,,RSSSF,rsssf:liber2016:232,,vitória do LISCR FC sem placar conhecido (a página diz só quem venceu); probably 2-0
 2016-0079,2016,Fase única,,16,,,ELWA United,Nimba United,,,,,vit_v,,,,RSSSF,rsssf:liber2016:233,,vitória do Nimba United sem placar conhecido (a página diz só quem venceu); probably 0-2
 2016-0080,2016,Fase única,,16,,,Mighty Dragons,Holder FC,,,,,vit_m,,,,RSSSF,rsssf:liber2016:234,,vitória do Mighty Dragons sem placar conhecido (a página diz só quem venceu); probably 1-0
@@ -1002,13 +1002,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-17-0091,2016/17,Fase única,,16,2017-06-07,,Keitrace FC,LPRC Oilers,1,2,,,,,,,RSSSF,rsssf:liber2017:264 ogol:6089308,,
 2016-17-0092,2016/17,Fase única,,16,2017-06-09,,ELWA United,Jubilee FC,1,1,,,,,,,RSSSF,rsssf:liber2017:266 ogol:6089309,,
 2016-17-0093,2016/17,Fase única,,16,2017-06-09,,Watanga FC,Mighty Barrolle,0,2,,,,,,,RSSSF,rsssf:liber2017:267 ogol:6089310,,
-2016-17-0094,2016/17,Fase única,,16,2017-06-10,,Invincible Eleven,MC Breweries,0,1,,,,,,,RSSSF,rsssf:liber2017:269 ogol:6089311,,
-2016-17-0095,2016/17,Fase única,,16,2017-06-10,,FC Fassell de Sanniquellie,Barrack Young Controllers,0,1,,,,,,,RSSSF,rsssf:liber2017:270 ogol:6089312,,
-2016-17-0096,2016/17,Fase única,,16,2017-06-10,,LISCR FC,Nimba United,0,0,,,,,,,RSSSF,rsssf:liber2017:271 ogol:6089313,,
-2016-17-0097,2016/17,Fase única,,17,2017-06-16,,Keitrace FC,Barrack Young Controllers,0,2,,,,,,,RSSSF,rsssf:liber2017:275 ogol:6089314,,
-2016-17-0098,2016/17,Fase única,,17,2017-06-16,,ELWA United,MC Breweries,1,2,,,,,,,RSSSF,rsssf:liber2017:276 ogol:6089315,,
-2016-17-0099,2016/17,Fase única,,17,2017-06-16,,Watanga FC,Invincible Eleven,1,0,,,,,,,RSSSF,rsssf:liber2017:277 ogol:6089316,,
-2016-17-0100,2016/17,Fase única,,17,2017-06-16,,Mighty Barrolle,LISCR FC,0,3,,,,,,,RSSSF,rsssf:liber2017:278 ogol:6089317,,
+2016-17-0094,2016/17,Fase única,,16,,,Invincible Eleven,MC Breweries,0,1,,,,,,,RSSSF,rsssf:liber2017:269 ogol:6089311,,data entre 10/06/2017 e 11/06/2017 (a página dá só o intervalo)
+2016-17-0095,2016/17,Fase única,,16,,,FC Fassell de Sanniquellie,Barrack Young Controllers,0,1,,,,,,,RSSSF,rsssf:liber2017:270 ogol:6089312,,data entre 10/06/2017 e 11/06/2017 (a página dá só o intervalo)
+2016-17-0096,2016/17,Fase única,,16,,,LISCR FC,Nimba United,0,0,,,,,,,RSSSF,rsssf:liber2017:271 ogol:6089313,,data entre 10/06/2017 e 11/06/2017 (a página dá só o intervalo)
+2016-17-0097,2016/17,Fase única,,17,2017-06-18,,Keitrace FC,Barrack Young Controllers,0,2,,,,,,,RSSSF,rsssf:liber2017:275 ogol:6089314,,data entre 16/06/2017 e 18/06/2017 (a página dá só o intervalo)
+2016-17-0098,2016/17,Fase única,,17,2017-06-18,,ELWA United,MC Breweries,1,2,,,,,,,RSSSF,rsssf:liber2017:276 ogol:6089315,,data entre 16/06/2017 e 18/06/2017 (a página dá só o intervalo)
+2016-17-0099,2016/17,Fase única,,17,2017-06-18,,Watanga FC,Invincible Eleven,1,0,,,,,,,RSSSF,rsssf:liber2017:277 ogol:6089316,,data entre 16/06/2017 e 18/06/2017 (a página dá só o intervalo)
+2016-17-0100,2016/17,Fase única,,17,2017-06-18,,Mighty Barrolle,LISCR FC,0,3,,,,,,,RSSSF,rsssf:liber2017:278 ogol:6089317,,data entre 16/06/2017 e 18/06/2017 (a página dá só o intervalo)
 2016-17-0101,2016/17,Fase única,,17,2017-06-18,,LPRC Oilers,Nimba United,0,0,,,,,,,RSSSF,rsssf:liber2017:280 ogol:6089318,,
 2016-17-0102,2016/17,Fase única,,17,2017-06-19,,Jubilee FC,FC Fassell de Sanniquellie,2,0,,,awd,,,,RSSSF,rsssf:liber2017:282 ogol:6089319,,"decidido fora de campo; awarded 2-0; originally 0-1, Fassell fielded suspended player"
 2016-17-0103,2016/17,Fase única,,18,2017-06-23,,Barrack Young Controllers,Watanga FC,2,2,,,,,,,RSSSF,rsssf:liber2017:286 ogol:6089320,,

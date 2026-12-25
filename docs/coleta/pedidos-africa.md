@@ -3606,3 +3606,52 @@ Para o agente 1 (banco e painel) e o agente de revisão.
    em 1 tabela, explicado no relatório); o 2017/18 da civ-1 (San-Pédro x WAC sem data). Os achados CIV1-013, MTN1-011,
    CMR1-004 e SEN1-017 podem ser fechados ou atualizados no `achados.csv` com este recado.
 8. **Próxima competição:** nenhuma; a fase 2 (copas) espera a ordem do Guilherme.
+
+## Correção — revisão da África: estado dos 186 achados e a D-228 (43 ligas) — 25/12/2026
+
+Para o agente de revisão e o agente 1 (banco e painel). Ordem do Guilherme de 25/12: só consertos da revisão.
+
+1. **O que foi feito:**
+   - **Os 26 altos** (CIV1-001, CIV1-002, LBY1-001 a 004, CGO1-001 a 004, ZAM1-001 a 005, GUI1-001, GUI1-002, BOT1-001 a
+     003, BOT1-017, MTN1-001 a 003, SEN1-001, SEN1-002): todos tratados no `e7c6e094` (24/12) e conferidos de novo no
+     pacote de hoje, cada um contra a fonte do achado:
+     - CIV1-001: civ 2000, vice Africa Sports (2º), Sabé 3º;
+     - CIV1-002: civ 2001, Toumodi FC e Réveil Club de Daloa sem a marca de rebaixado;
+     - LBY1-001 e LBY1-002: lby, os 17 rebaixados com a marca e as 8 marcas a mais tiradas (2001/02 Al-Sawaed no lugar do
+       Al-Swihli; 2004/05 só o Al-Nasr; 2009/10 nenhum; 2024/25 o Al-Wefaq com a nota "ficou");
+     - LBY1-003: lby 1998/99, as posições 9 a 16 pelo "Relegation Playoff" (Al-Swihli 9º, Intilaq, Wiffak e Soukour
+       rebaixados);
+     - LBY1-004: lby 2005/06 sem os clubes da 2ª divisão (Al-Soukour, Al-Harati), os grupos do "Promotion/Relegation";
+     - CGO1-001: cgo 2005 sem vice (D-102 A); CGO1-002: o Ajax de Ouenzé em 2011 (6º) e 2012 (16º); CGO1-003: os 16
+       rebaixados com a marca; CGO1-004: cgo 2015 sem o Pigeon Vert e o TP Mystère (18 clubes);
+     - ZAM1-001: 1963 e 1964 vice Roan United, 1982 Mufulira Blackpool, as outras sem vice; ZAM1-002: zam 1997 vice
+       Nkana, os 4 rebaixados; ZAM1-003: zam 1999, Lusaka Tigers 10º; ZAM1-004: 1986 Konkola Blades e Kabwe United
+       rebaixados, 1981 Roan United na nota da edição; ZAM1-005: 1962 vice City of Lusaka;
+     - GUI1-001: os 7 rebaixados; GUI1-002: gui 2007, Soumba FC 15º e Sifo FC 16º (a posição da página);
+     - BOT1-001: os rebaixados com a marca (1990 Nico United só na observação, opção A); BOT1-002: Notwane FC sem a
+       marca; BOT1-003: bot 2003/04 só com o que a página diz (campeão, vice, repescagem);
+     - MTN1-001: o ASC Mauritel em 7º em 2005; MTN1-002: 2004 Gendrim e Terrouzi rebaixados, 2020/21 FC Sahel
+       rebaixado, 2005/06 Teyarett e Oasis d'Atar sem marca, com a nota (a página não diz quem caiu); MTN1-003: 2003
+       Gendrim sem a marca;
+     - SEN1-001: os 8 rebaixados; SEN1-002: sen 1993/94 só com o que a página diz (campeão, vice, os 4 rebaixados).
+     O CGO1-002 e o MTN1-001 foram resolvidos pelo conserto do leitor de tabela que foi no próprio `e7c6e094`; nenhum alto
+     dependeu do `1eb8e345`.
+   - **Os médios e baixos (160):** tratados no `e7c6e094`, menos os 4 sem fonte, que foram ao `0f66d140` (3ª fonte, 25/12).
+     Os 14 de identidade de clube conferidos de novo no pacote (CIV1-003 JS Bassam; CIV1-021 Gonfreville = Alliance
+     Bouaké; ZAM1-013 a 018 e 020; SEN1-022 a 024) e o CIV1-017 (o motivo do -6 do Africa Sports em 2004).
+   - **Não são erro** (seguem uma decisão respondida): CGO1-017 (D-104 b: Elecsport de Bouansa e de Nkayi separados);
+     BOT1-017 (D-141: o título de 1999 com nota); MTN1-019 (D-148: separados nas quatro); MTN1-022 (D-147: a tabela da
+     página com os convidados do Sudão).
+   - **D-228 (regra comum, todas as 54 ligas, como o Guilherme mandou):** o jogo de um intervalo de datas da página fica sem
+     data, com "data entre 16/08/2025 e 17/08/2025 (a página dá só o intervalo)" na observação; o dia do ogol (ou do
+     Soccerway, na cgo-1) entra só dentro do intervalo; a correção à mão vale. 5.436 jogos com o "data entre ...", 5.143
+     sem data e 293 com o dia do ogol ou do Soccerway. Antes, o intervalo de 2 dias ("[Aug 16-17]") ficava com o 1º dia.
+2. **Commit:** o deste recado (`África: D-228, intervalo de datas sem data (43 ligas)`).
+3. **Teste de carga:** as 54 ligas juntas numa cópia do banco: OK.
+4. **Pedidos ao banco e ao painel:** recarregar as 43 ligas que mudaram (só o `partidas.csv`; o git do commit mostra a
+   lista); o painel mostra o jogo sem data com a observação.
+5. **Decisões tomadas:** a D-228 nas 54 (o Guilherme, 25/12: "aplicar nas 54", também nas 33 sem a 1ª revisão).
+6. **O que não deu para coletar:** nada novo (os sem fonte estão no recado da 3ª fonte, acima).
+7. **Onde a revisão deve olhar primeiro:** reconferir os 26 altos e fechar no `achados.csv` os 186 (os ids acima); a D-228
+   nas ligas com mais jogos mudados (ken 948, sen 457, gnb 430, civ 358, nga 341, rsa 268, tog 188).
+8. **Próxima competição:** nenhuma; a fase 2 (copas) espera a ordem do Guilherme.

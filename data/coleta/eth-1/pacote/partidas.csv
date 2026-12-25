@@ -345,13 +345,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-01-0054,2000/01,Fase única,,8,2000-11-22,,Adama City,Ethiopian Coffee,1,1,,,,,,,RSSSF,rsssf:ethi01:113,,
 2000-01-0055,2000/01,Fase única,,8,2000-11-22,,Guna Trading,Hawassa City,1,0,,,,,,,RSSSF,rsssf:ethi01:114,,
 2000-01-0056,2000/01,Fase única,,8,2001-01-24,,Dire Dawa Railway,Trans Ethiopia,0,0,,,,,,,RSSSF,rsssf:ethi01:116,,
-2000-01-0057,2000/01,Fase única,,9,2000-11-26,,Trans Ethiopia,Ethiopian Coffee,3,1,,,,,,,RSSSF,rsssf:ethi01:119,,
-2000-01-0058,2000/01,Fase única,,9,2000-11-26,,Ethio Electric,Ethiopia Medhin,4,0,,,,,,,RSSSF,rsssf:ethi01:120,,
-2000-01-0059,2000/01,Fase única,,9,2000-11-26,,Guna Trading,Commercial Bank of Ethiopia,3,1,,,,,,,RSSSF,rsssf:ethi01:121,,
-2000-01-0060,2000/01,Fase única,,9,2000-11-26,,Adama City,Kombolcha Textile,2,0,,,,,,,RSSSF,rsssf:ethi01:122,,
-2000-01-0061,2000/01,Fase única,,9,2000-11-26,,Dire Dawa Railway,Muger Cement,4,4,,,,,,,RSSSF,rsssf:ethi01:123,,
-2000-01-0062,2000/01,Fase única,,9,2000-11-26,,Wonji Sugar,Harar City,0,1,,,,,,,RSSSF,rsssf:ethi01:124,,
-2000-01-0063,2000/01,Fase única,,9,2000-11-26,,Hawassa City,Saint George,0,3,,,,,,,RSSSF,rsssf:ethi01:125,,
+2000-01-0057,2000/01,Fase única,,9,,,Trans Ethiopia,Ethiopian Coffee,3,1,,,,,,,RSSSF,rsssf:ethi01:119,,data entre 26/11/2000 e 27/11/2000 (a página dá só o intervalo)
+2000-01-0058,2000/01,Fase única,,9,,,Ethio Electric,Ethiopia Medhin,4,0,,,,,,,RSSSF,rsssf:ethi01:120,,data entre 26/11/2000 e 27/11/2000 (a página dá só o intervalo)
+2000-01-0059,2000/01,Fase única,,9,,,Guna Trading,Commercial Bank of Ethiopia,3,1,,,,,,,RSSSF,rsssf:ethi01:121,,data entre 26/11/2000 e 27/11/2000 (a página dá só o intervalo)
+2000-01-0060,2000/01,Fase única,,9,,,Adama City,Kombolcha Textile,2,0,,,,,,,RSSSF,rsssf:ethi01:122,,data entre 26/11/2000 e 27/11/2000 (a página dá só o intervalo)
+2000-01-0061,2000/01,Fase única,,9,,,Dire Dawa Railway,Muger Cement,4,4,,,,,,,RSSSF,rsssf:ethi01:123,,data entre 26/11/2000 e 27/11/2000 (a página dá só o intervalo)
+2000-01-0062,2000/01,Fase única,,9,,,Wonji Sugar,Harar City,0,1,,,,,,,RSSSF,rsssf:ethi01:124,,data entre 26/11/2000 e 27/11/2000 (a página dá só o intervalo)
+2000-01-0063,2000/01,Fase única,,9,,,Hawassa City,Saint George,0,3,,,,,,,RSSSF,rsssf:ethi01:125,,data entre 26/11/2000 e 27/11/2000 (a página dá só o intervalo)
 2000-01-0064,2000/01,Fase única,,10,2000-11-29,,Ethiopian Coffee,Muger Cement,2,1,,,,,,,RSSSF,rsssf:ethi01:128,,
 2000-01-0065,2000/01,Fase única,,10,2000-11-29,,Trans Ethiopia,Kombolcha Textile,1,2,,,,,,,RSSSF,rsssf:ethi01:129,,
 2000-01-0066,2000/01,Fase única,,10,2000-11-29,,Guna Trading,Ethio Electric,1,2,,,,,,,RSSSF,rsssf:ethi01:130,,
@@ -366,13 +366,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-01-0075,2000/01,Fase única,,11,2000-12-03,,Trans Ethiopia,Wonji Sugar,2,1,,,,,,,RSSSF,rsssf:ethi01:141,,
 2000-01-0076,2000/01,Fase única,,11,2000-12-03,,Guna Trading,Harar City,4,0,,,,,,,RSSSF,rsssf:ethi01:142,,
 2000-01-0077,2000/01,Fase única,,11,2000-12-03,,Kombolcha Textile,Muger Cement,0,2,,,,,,,RSSSF,rsssf:ethi01:143,,
-2000-01-0078,2000/01,Fase única,,12,2000-12-06,,Ethio Electric,Commercial Bank of Ethiopia,2,1,,,,,,,RSSSF,rsssf:ethi01:146,,
-2000-01-0079,2000/01,Fase única,,12,2000-12-06,,Ethiopia Medhin,Trans Ethiopia,1,1,,,,,,,RSSSF,rsssf:ethi01:147,,
-2000-01-0080,2000/01,Fase única,,12,2000-12-06,,Saint George,Ethiopian Coffee,0,1,,,,,,,RSSSF,rsssf:ethi01:148,,
-2000-01-0081,2000/01,Fase única,,12,2000-12-06,,Dire Dawa Railway,Kombolcha Textile,5,1,,,,,,,RSSSF,rsssf:ethi01:149,,
-2000-01-0082,2000/01,Fase única,,12,2000-12-06,,Muger Cement,Wonji Sugar,2,1,,,,,,,RSSSF,rsssf:ethi01:150,,
-2000-01-0083,2000/01,Fase única,,12,2000-12-06,,Harar City,Hawassa City,2,4,,,,,,,RSSSF,rsssf:ethi01:151,,
-2000-01-0084,2000/01,Fase única,,12,2000-12-06,,Adama City,Guna Trading,0,0,,,,,,,RSSSF,rsssf:ethi01:152,,
+2000-01-0078,2000/01,Fase única,,12,,,Ethio Electric,Commercial Bank of Ethiopia,2,1,,,,,,,RSSSF,rsssf:ethi01:146,,data entre 06/12/2000 e 07/12/2000 (a página dá só o intervalo)
+2000-01-0079,2000/01,Fase única,,12,,,Ethiopia Medhin,Trans Ethiopia,1,1,,,,,,,RSSSF,rsssf:ethi01:147,,data entre 06/12/2000 e 07/12/2000 (a página dá só o intervalo)
+2000-01-0080,2000/01,Fase única,,12,,,Saint George,Ethiopian Coffee,0,1,,,,,,,RSSSF,rsssf:ethi01:148,,data entre 06/12/2000 e 07/12/2000 (a página dá só o intervalo)
+2000-01-0081,2000/01,Fase única,,12,,,Dire Dawa Railway,Kombolcha Textile,5,1,,,,,,,RSSSF,rsssf:ethi01:149,,data entre 06/12/2000 e 07/12/2000 (a página dá só o intervalo)
+2000-01-0082,2000/01,Fase única,,12,,,Muger Cement,Wonji Sugar,2,1,,,,,,,RSSSF,rsssf:ethi01:150,,data entre 06/12/2000 e 07/12/2000 (a página dá só o intervalo)
+2000-01-0083,2000/01,Fase única,,12,,,Harar City,Hawassa City,2,4,,,,,,,RSSSF,rsssf:ethi01:151,,data entre 06/12/2000 e 07/12/2000 (a página dá só o intervalo)
+2000-01-0084,2000/01,Fase única,,12,,,Adama City,Guna Trading,0,0,,,,,,,RSSSF,rsssf:ethi01:152,,data entre 06/12/2000 e 07/12/2000 (a página dá só o intervalo)
 2000-01-0085,2000/01,Fase única,,13,2000-12-10,,Harar City,Commercial Bank of Ethiopia,1,4,,,,,,,RSSSF,rsssf:ethi01:155,,
 2000-01-0086,2000/01,Fase única,,13,2000-12-10,,Dire Dawa Railway,Wonji Sugar,3,2,,,,,,,RSSSF,rsssf:ethi01:156,,
 2000-01-0087,2000/01,Fase única,,13,2000-12-10,,Adama City,Hawassa City,0,1,,,,,,,RSSSF,rsssf:ethi01:157,,
@@ -887,13 +887,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-04-0082,2003/04,Fase única,,12,2004-01-21,,Harar Beer,Ethiopia Medhin,2,2,,,,,,,RSSSF,rsssf:ethi04:153,,
 2003-04-0083,2003/04,Fase única,,12,2004-01-21,,Nyala,Guna Trading,4,1,,,,,,,RSSSF,rsssf:ethi04:154,,
 2003-04-0084,2003/04,Fase única,,12,2004-01-22,,Ethiopian Coffee,Saint George,1,0,,,,,,,RSSSF,rsssf:ethi04:156,,
-2003-04-0085,2003/04,Fase única,,13,2004-01-24,,Saint George,Arba Minch City,0,0,,,,,,,RSSSF,rsssf:ethi04:159,,
-2003-04-0086,2003/04,Fase única,,13,2004-01-24,,Ethiopian Coffee,Guna Trading,0,0,,,,,,,RSSSF,rsssf:ethi04:160,,
-2003-04-0087,2003/04,Fase única,,13,2004-01-24,,Ethio Electric,Trans Ethiopia,0,0,,,,,,,RSSSF,rsssf:ethi04:161,,
-2003-04-0088,2003/04,Fase única,,13,2004-01-24,,Nyala,Hawassa City,2,3,,,,,,,RSSSF,rsssf:ethi04:162,,
-2003-04-0089,2003/04,Fase única,,13,2004-01-24,,Commercial Bank of Ethiopia,Ethiopia Medhin,2,1,,,,,,,RSSSF,rsssf:ethi04:163,,
-2003-04-0090,2003/04,Fase única,,13,2004-01-24,,Adama City,Wonji Sugar,0,1,,,,,,,RSSSF,rsssf:ethi04:164,,
-2003-04-0091,2003/04,Fase única,,13,2004-01-24,,Muger Cement,Harar Beer,1,0,,,,,,,RSSSF,rsssf:ethi04:165,,
+2003-04-0085,2003/04,Fase única,,13,,,Saint George,Arba Minch City,0,0,,,,,,,RSSSF,rsssf:ethi04:159,,data entre 24/01/2004 e 25/01/2004 (a página dá só o intervalo)
+2003-04-0086,2003/04,Fase única,,13,,,Ethiopian Coffee,Guna Trading,0,0,,,,,,,RSSSF,rsssf:ethi04:160,,data entre 24/01/2004 e 25/01/2004 (a página dá só o intervalo)
+2003-04-0087,2003/04,Fase única,,13,,,Ethio Electric,Trans Ethiopia,0,0,,,,,,,RSSSF,rsssf:ethi04:161,,data entre 24/01/2004 e 25/01/2004 (a página dá só o intervalo)
+2003-04-0088,2003/04,Fase única,,13,,,Nyala,Hawassa City,2,3,,,,,,,RSSSF,rsssf:ethi04:162,,data entre 24/01/2004 e 25/01/2004 (a página dá só o intervalo)
+2003-04-0089,2003/04,Fase única,,13,,,Commercial Bank of Ethiopia,Ethiopia Medhin,2,1,,,,,,,RSSSF,rsssf:ethi04:163,,data entre 24/01/2004 e 25/01/2004 (a página dá só o intervalo)
+2003-04-0090,2003/04,Fase única,,13,,,Adama City,Wonji Sugar,0,1,,,,,,,RSSSF,rsssf:ethi04:164,,data entre 24/01/2004 e 25/01/2004 (a página dá só o intervalo)
+2003-04-0091,2003/04,Fase única,,13,,,Muger Cement,Harar Beer,1,0,,,,,,,RSSSF,rsssf:ethi04:165,,data entre 24/01/2004 e 25/01/2004 (a página dá só o intervalo)
 2003-04-0092,2003/04,Fase única,,14,2004-01-31,,Hawassa City,Ethiopian Coffee,1,0,,,,,,,RSSSF,rsssf:ethi04:168,,
 2003-04-0093,2003/04,Fase única,,14,2004-01-31,,Arba Minch City,Wonji Sugar,1,1,,,,,,,RSSSF,rsssf:ethi04:169,,
 2003-04-0094,2003/04,Fase única,,14,2004-01-31,,Ethio Electric,Ethiopia Medhin,2,2,,,,,,,RSSSF,rsssf:ethi04:170,,
@@ -1027,13 +1027,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-05-0040,2004/05,Fase única,,6,2005-01-30,,Guna Trading,Arba Minch City,2,1,,,,,,,RSSSF,rsssf:ethi05:92,,
 2004-05-0041,2004/05,Fase única,,6,2005-01-30,,Trans Ethiopia,Ethiopian Coffee,3,1,,,,,,,RSSSF,rsssf:ethi05:93,,
 2004-05-0042,2004/05,Fase única,,6,2005-01-30,,Saint George,Mekelakeya,1,0,,,,,,,RSSSF,rsssf:ethi05:94,,
-2004-05-0043,2004/05,Fase única,,7,2005-01-10,,Saint George,Adama City,2,0,,,,,,,RSSSF,rsssf:ethi05:97,,
-2004-05-0044,2004/05,Fase única,,7,2005-01-10,,Harar Beer,Muger Cement,0,0,,,,,,,RSSSF,rsssf:ethi05:98,,
-2004-05-0045,2004/05,Fase única,,7,2005-01-10,,Ethiopian Coffee,Mekelakeya,0,0,,,,,,,RSSSF,rsssf:ethi05:99,,
-2004-05-0046,2004/05,Fase única,,7,2005-01-10,,Trans Ethiopia,Metehara Sugar,2,0,,,,,,,RSSSF,rsssf:ethi05:100,,
-2004-05-0047,2004/05,Fase única,,7,2005-01-10,,Guna Trading,Ethio Electric,0,0,,,,,,,RSSSF,rsssf:ethi05:101,,
-2004-05-0048,2004/05,Fase única,,7,2005-01-10,,Hawassa City,Commercial Bank of Ethiopia,1,1,,,,,,,RSSSF,rsssf:ethi05:102,,
-2004-05-0049,2004/05,Fase única,,7,2005-01-10,,Wonji Sugar,Arba Minch City,2,1,,,,,,,RSSSF,rsssf:ethi05:103,,
+2004-05-0043,2004/05,Fase única,,7,,,Saint George,Adama City,2,0,,,,,,,RSSSF,rsssf:ethi05:97,,data entre 10/01/2005 e 14/01/2005 (a página dá só o intervalo)
+2004-05-0044,2004/05,Fase única,,7,,,Harar Beer,Muger Cement,0,0,,,,,,,RSSSF,rsssf:ethi05:98,,data entre 10/01/2005 e 14/01/2005 (a página dá só o intervalo)
+2004-05-0045,2004/05,Fase única,,7,,,Ethiopian Coffee,Mekelakeya,0,0,,,,,,,RSSSF,rsssf:ethi05:99,,data entre 10/01/2005 e 14/01/2005 (a página dá só o intervalo)
+2004-05-0046,2004/05,Fase única,,7,,,Trans Ethiopia,Metehara Sugar,2,0,,,,,,,RSSSF,rsssf:ethi05:100,,data entre 10/01/2005 e 14/01/2005 (a página dá só o intervalo)
+2004-05-0047,2004/05,Fase única,,7,,,Guna Trading,Ethio Electric,0,0,,,,,,,RSSSF,rsssf:ethi05:101,,data entre 10/01/2005 e 14/01/2005 (a página dá só o intervalo)
+2004-05-0048,2004/05,Fase única,,7,,,Hawassa City,Commercial Bank of Ethiopia,1,1,,,,,,,RSSSF,rsssf:ethi05:102,,data entre 10/01/2005 e 14/01/2005 (a página dá só o intervalo)
+2004-05-0049,2004/05,Fase única,,7,,,Wonji Sugar,Arba Minch City,2,1,,,,,,,RSSSF,rsssf:ethi05:103,,data entre 10/01/2005 e 14/01/2005 (a página dá só o intervalo)
 2004-05-0050,2004/05,Fase única,,8,2005-01-16,,Wonji Sugar,Ethio Electric,1,0,,,,,,,RSSSF,rsssf:ethi05:106,,
 2004-05-0051,2004/05,Fase única,,8,2005-01-16,,Trans Ethiopia,Guna Trading,3,3,,,,,,,RSSSF,rsssf:ethi05:107,,
 2004-05-0052,2004/05,Fase única,,8,2005-01-16,,Adama City,Ethiopian Coffee,0,1,,,,,,,RSSSF,rsssf:ethi05:108,,
@@ -1054,7 +1054,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-05-0067,2004/05,Fase única,,10,2005-01-23,,Arba Minch City,Trans Ethiopia,1,2,,,,,,,RSSSF,rsssf:ethi05:128,,
 2004-05-0068,2004/05,Fase única,,10,2005-01-26,,Adama City,Guna Trading,2,1,,,,,,,RSSSF,rsssf:ethi05:130,,
 2004-05-0069,2004/05,Fase única,,10,2005-01-26,,Mekelakeya,Wonji Sugar,3,1,,,,,,,RSSSF,rsssf:ethi05:131,,
-2004-05-0070,2004/05,Fase única,,10,2005-02-26,,Ethio Electric,Hawassa City,0,0,,,,,,,RSSSF,rsssf:ethi05:133,,
+2004-05-0070,2004/05,Fase única,,10,,,Ethio Electric,Hawassa City,0,0,,,,,,,RSSSF,rsssf:ethi05:133,,data entre 26/02/2005 e 27/02/2005 (a página dá só o intervalo)
 2004-05-0071,2004/05,Fase única,,11,2005-02-06,,Saint George,Hawassa City,6,1,,,,,,,RSSSF,rsssf:ethi05:137,,
 2004-05-0072,2004/05,Fase única,,11,2005-02-06,,Muger Cement,Ethiopian Coffee,1,2,,,,,,,RSSSF,rsssf:ethi05:138,,
 2004-05-0073,2004/05,Fase única,,11,2005-02-06,,Commercial Bank of Ethiopia,Metehara Sugar,1,0,,,,,,,RSSSF,rsssf:ethi05:139,,
@@ -1069,19 +1069,19 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-05-0082,2004/05,Fase única,,12,2005-02-17,,Muger Cement,Metehara Sugar,1,1,,,,,,,RSSSF,rsssf:ethi05:152,,
 2004-05-0083,2004/05,Fase única,,12,2005-02-17,,Ethiopian Coffee,Saint George,0,2,,,,,,,RSSSF,rsssf:ethi05:153,,
 2004-05-0084,2004/05,Fase única,,12,2005-02-21,,Trans Ethiopia,Hawassa City,1,0,,,,,,,RSSSF,rsssf:ethi05:155,,
-2004-05-0085,2004/05,Fase única,,13,2005-02-26,,Arba Minch City,Harar Beer,1,1,,,,,,,RSSSF,rsssf:ethi05:159,,
-2004-05-0086,2004/05,Fase única,,13,2005-02-26,,Commercial Bank of Ethiopia,Wonji Sugar,2,0,,,,,,,RSSSF,rsssf:ethi05:160,,
+2004-05-0085,2004/05,Fase única,,13,,,Arba Minch City,Harar Beer,1,1,,,,,,,RSSSF,rsssf:ethi05:159,,data entre 26/02/2005 e 27/02/2005 (a página dá só o intervalo)
+2004-05-0086,2004/05,Fase única,,13,,,Commercial Bank of Ethiopia,Wonji Sugar,2,0,,,,,,,RSSSF,rsssf:ethi05:160,,data entre 26/02/2005 e 27/02/2005 (a página dá só o intervalo)
 2004-05-0087,2004/05,Fase única,,13,,,Guna Trading,Muger Cement,2,1,,,,,,,RSSSF,rsssf:ethi05:162,,
 2004-05-0088,2004/05,Fase única,,13,2005-03-02,,Saint George,Metehara Sugar,2,1,,,,,,,RSSSF,rsssf:ethi05:164,,
 2004-05-0089,2004/05,Fase única,,13,2005-03-02,,Trans Ethiopia,Mekelakeya,0,0,,,,,,,RSSSF,rsssf:ethi05:165,,
 2004-05-0090,2004/05,Fase única,,13,2005-03-03,,Hawassa City,Ethiopian Coffee,1,0,,,,,,,RSSSF,rsssf:ethi05:167,,
 2004-05-0091,2004/05,Fase única,,13,2005-03-03,,Ethio Electric,Adama City,4,0,,,,,,,RSSSF,rsssf:ethi05:168,,
-2004-05-0092,2004/05,Fase única,,14,2005-03-19,,Mekelakeya,Hawassa City,0,2,,,,,,,RSSSF,rsssf:ethi05:172,,
-2004-05-0093,2004/05,Fase única,,14,2005-03-19,,Ethiopian Coffee,Metehara Sugar,1,2,,,,,,,RSSSF,rsssf:ethi05:173,,
-2004-05-0094,2004/05,Fase única,,14,2005-03-19,,Trans Ethiopia,Adama City,1,0,,,,,,,RSSSF,rsssf:ethi05:174,,
-2004-05-0095,2004/05,Fase única,,14,2005-03-19,,Guna Trading,Saint George,0,3,,,,,,,RSSSF,rsssf:ethi05:175,,
-2004-05-0096,2004/05,Fase única,,14,2005-03-19,,Ethio Electric,Harar Beer,3,1,,,,,,,RSSSF,rsssf:ethi05:176,,
-2004-05-0097,2004/05,Fase única,,14,2005-03-19,,Muger Cement,Wonji Sugar,2,0,,,,,,,RSSSF,rsssf:ethi05:177,,
+2004-05-0092,2004/05,Fase única,,14,,,Mekelakeya,Hawassa City,0,2,,,,,,,RSSSF,rsssf:ethi05:172,,data entre 19/03/2005 e 20/03/2005 (a página dá só o intervalo)
+2004-05-0093,2004/05,Fase única,,14,,,Ethiopian Coffee,Metehara Sugar,1,2,,,,,,,RSSSF,rsssf:ethi05:173,,data entre 19/03/2005 e 20/03/2005 (a página dá só o intervalo)
+2004-05-0094,2004/05,Fase única,,14,,,Trans Ethiopia,Adama City,1,0,,,,,,,RSSSF,rsssf:ethi05:174,,data entre 19/03/2005 e 20/03/2005 (a página dá só o intervalo)
+2004-05-0095,2004/05,Fase única,,14,,,Guna Trading,Saint George,0,3,,,,,,,RSSSF,rsssf:ethi05:175,,data entre 19/03/2005 e 20/03/2005 (a página dá só o intervalo)
+2004-05-0096,2004/05,Fase única,,14,,,Ethio Electric,Harar Beer,3,1,,,,,,,RSSSF,rsssf:ethi05:176,,data entre 19/03/2005 e 20/03/2005 (a página dá só o intervalo)
+2004-05-0097,2004/05,Fase única,,14,,,Muger Cement,Wonji Sugar,2,0,,,,,,,RSSSF,rsssf:ethi05:177,,data entre 19/03/2005 e 20/03/2005 (a página dá só o intervalo)
 2004-05-0098,2004/05,Fase única,,14,2005-05-22,,Commercial Bank of Ethiopia,Arba Minch City,3,0,,,,,,,RSSSF,rsssf:ethi05:179,,
 2004-05-0099,2004/05,Fase única,,15,2005-03-23,,Metehara Sugar,Hawassa City,1,0,,,,,,,RSSSF,rsssf:ethi05:183,,
 2004-05-0100,2004/05,Fase única,,15,2005-03-24,,Trans Ethiopia,Harar Beer,1,0,,,,,,,RSSSF,rsssf:ethi05:185,,
@@ -1111,11 +1111,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-05-0124,2004/05,Fase única,,18,2005-04-07,,Ethio Electric,Ethiopian Coffee,1,0,,,,,,,RSSSF,rsssf:ethi05:222,,
 2004-05-0125,2004/05,Fase única,,18,2005-04-07,,Adama City,Commercial Bank of Ethiopia,0,2,,,,,,,RSSSF,rsssf:ethi05:223,,
 2004-05-0126,2004/05,Fase única,,18,2005-06-05,,Saint George,Trans Ethiopia,4,3,,,,,,,RSSSF,rsssf:ethi05:225,,
-2004-05-0127,2004/05,Fase única,,19,2005-04-09,,Metehara Sugar,Ethio Electric,2,2,,,,,,,RSSSF,rsssf:ethi05:229,,
-2004-05-0128,2004/05,Fase única,,19,2005-04-09,,Harar Beer,Commercial Bank of Ethiopia,1,1,,,,,,,RSSSF,rsssf:ethi05:230,,
-2004-05-0129,2004/05,Fase única,,19,2005-04-09,,Wonji Sugar,Hawassa City,0,2,,,,,,,RSSSF,rsssf:ethi05:231,,
-2004-05-0130,2004/05,Fase única,,19,2005-04-09,,Adama City,Muger Cement,1,3,,,,,,,RSSSF,rsssf:ethi05:232,,
-2004-05-0131,2004/05,Fase única,,19,2005-04-09,,Arba Minch City,Guna Trading,1,1,,,,,,,RSSSF,rsssf:ethi05:233,,
+2004-05-0127,2004/05,Fase única,,19,,,Metehara Sugar,Ethio Electric,2,2,,,,,,,RSSSF,rsssf:ethi05:229,,data entre 09/04/2005 e 10/04/2005 (a página dá só o intervalo)
+2004-05-0128,2004/05,Fase única,,19,,,Harar Beer,Commercial Bank of Ethiopia,1,1,,,,,,,RSSSF,rsssf:ethi05:230,,data entre 09/04/2005 e 10/04/2005 (a página dá só o intervalo)
+2004-05-0129,2004/05,Fase única,,19,,,Wonji Sugar,Hawassa City,0,2,,,,,,,RSSSF,rsssf:ethi05:231,,data entre 09/04/2005 e 10/04/2005 (a página dá só o intervalo)
+2004-05-0130,2004/05,Fase única,,19,,,Adama City,Muger Cement,1,3,,,,,,,RSSSF,rsssf:ethi05:232,,data entre 09/04/2005 e 10/04/2005 (a página dá só o intervalo)
+2004-05-0131,2004/05,Fase única,,19,,,Arba Minch City,Guna Trading,1,1,,,,,,,RSSSF,rsssf:ethi05:233,,data entre 09/04/2005 e 10/04/2005 (a página dá só o intervalo)
 2004-05-0132,2004/05,Fase única,,19,2005-04-16,,Mekelakeya,Saint George,0,1,,,,,,,RSSSF,rsssf:ethi05:235,,
 2004-05-0133,2004/05,Fase única,,19,2005-04-17,,Ethiopian Coffee,Trans Ethiopia,1,0,,,,,,,RSSSF,rsssf:ethi05:237,,
 2004-05-0134,2004/05,Fase única,,20,2005-04-19,,Ethio Electric,Guna Trading,4,1,,,,,,,RSSSF,rsssf:ethi05:241,,
@@ -1125,10 +1125,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-05-0138,2004/05,Fase única,,20,,,Muger Cement,Harar Beer,0,1,,,,,,,RSSSF,rsssf:ethi05:247,,
 2004-05-0139,2004/05,Fase única,,20,2005-05-24,,Commercial Bank of Ethiopia,Hawassa City,4,0,,,,,,,RSSSF,rsssf:ethi05:249,,
 2004-05-0140,2004/05,Fase única,,20,2005-06-18,,Arba Minch City,Wonji Sugar,0,2,,,awd,,,,RSSSF,rsssf:ethi05:251,,"decidido fora de campo; awarded 0-2, Arba Minch dns"
-2004-05-0141,2004/05,Fase única,,21,2005-04-23,,Ethio Electric,Wonji Sugar,0,1,,,,,,,RSSSF,rsssf:ethi05:255,,
-2004-05-0142,2004/05,Fase única,,21,2005-04-23,,Guna Trading,Trans Ethiopia,1,3,,,,,,,RSSSF,rsssf:ethi05:256,,
-2004-05-0143,2004/05,Fase única,,21,2005-04-23,,Metehara Sugar,Mekelakeya,0,0,,,,,,,RSSSF,rsssf:ethi05:257,,
-2004-05-0144,2004/05,Fase única,,21,2005-04-23,,Harar Beer,Saint George,0,5,,,,,,,RSSSF,rsssf:ethi05:258,,
+2004-05-0141,2004/05,Fase única,,21,,,Ethio Electric,Wonji Sugar,0,1,,,,,,,RSSSF,rsssf:ethi05:255,,data entre 23/04/2005 e 24/04/2005 (a página dá só o intervalo)
+2004-05-0142,2004/05,Fase única,,21,,,Guna Trading,Trans Ethiopia,1,3,,,,,,,RSSSF,rsssf:ethi05:256,,data entre 23/04/2005 e 24/04/2005 (a página dá só o intervalo)
+2004-05-0143,2004/05,Fase única,,21,,,Metehara Sugar,Mekelakeya,0,0,,,,,,,RSSSF,rsssf:ethi05:257,,data entre 23/04/2005 e 24/04/2005 (a página dá só o intervalo)
+2004-05-0144,2004/05,Fase única,,21,,,Harar Beer,Saint George,0,5,,,,,,,RSSSF,rsssf:ethi05:258,,data entre 23/04/2005 e 24/04/2005 (a página dá só o intervalo)
 2004-05-0145,2004/05,Fase única,,21,2005-04-26,,Commercial Bank of Ethiopia,Muger Cement,0,0,,,,,,,RSSSF,rsssf:ethi05:260,,
 2004-05-0146,2004/05,Fase única,,21,2005-05-14,,Ethiopian Coffee,Adama City,4,1,,,,,,,RSSSF,rsssf:ethi05:262,,
 2004-05-0147,2004/05,Fase única,,21,2005-05-20,,Hawassa City,Arba Minch City,6,0,,,,,,,RSSSF,rsssf:ethi05:264,,
@@ -1139,12 +1139,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-05-0152,2004/05,Fase única,,22,2005-05-04,,Mekelakeya,Guna Trading,1,1,,,,,,,RSSSF,rsssf:ethi05:273,,
 2004-05-0153,2004/05,Fase única,,22,2005-05-04,,Arba Minch City,Ethio Electric,0,7,,,,,,,RSSSF,rsssf:ethi05:274,,
 2004-05-0154,2004/05,Fase única,,22,2005-05-12,,Hawassa City,Muger Cement,0,2,,,,,,,RSSSF,rsssf:ethi05:276,,
-2004-05-0155,2004/05,Fase única,,23,2005-05-07,,Muger Cement,Saint George,0,0,,,,,,,RSSSF,rsssf:ethi05:280,,
-2004-05-0156,2004/05,Fase única,,23,2005-05-07,,Harar Beer,Metehara Sugar,0,1,,,,,,,RSSSF,rsssf:ethi05:281,,
-2004-05-0157,2004/05,Fase única,,23,2005-05-07,,Trans Ethiopia,Arba Minch City,3,0,,,,,,,RSSSF,rsssf:ethi05:282,,
-2004-05-0158,2004/05,Fase única,,23,2005-05-07,,Guna Trading,Adama City,2,1,,,,,,,RSSSF,rsssf:ethi05:283,,
-2004-05-0159,2004/05,Fase única,,23,2005-05-07,,Wonji Sugar,Mekelakeya,0,0,,,,,,,RSSSF,rsssf:ethi05:284,,
-2004-05-0160,2004/05,Fase única,,23,2005-05-07,,Hawassa City,Ethio Electric,2,1,,,,,,,RSSSF,rsssf:ethi05:285,,
+2004-05-0155,2004/05,Fase única,,23,,,Muger Cement,Saint George,0,0,,,,,,,RSSSF,rsssf:ethi05:280,,data entre 07/05/2005 e 08/05/2005 (a página dá só o intervalo)
+2004-05-0156,2004/05,Fase única,,23,,,Harar Beer,Metehara Sugar,0,1,,,,,,,RSSSF,rsssf:ethi05:281,,data entre 07/05/2005 e 08/05/2005 (a página dá só o intervalo)
+2004-05-0157,2004/05,Fase única,,23,,,Trans Ethiopia,Arba Minch City,3,0,,,,,,,RSSSF,rsssf:ethi05:282,,data entre 07/05/2005 e 08/05/2005 (a página dá só o intervalo)
+2004-05-0158,2004/05,Fase única,,23,,,Guna Trading,Adama City,2,1,,,,,,,RSSSF,rsssf:ethi05:283,,data entre 07/05/2005 e 08/05/2005 (a página dá só o intervalo)
+2004-05-0159,2004/05,Fase única,,23,,,Wonji Sugar,Mekelakeya,0,0,,,,,,,RSSSF,rsssf:ethi05:284,,data entre 07/05/2005 e 08/05/2005 (a página dá só o intervalo)
+2004-05-0160,2004/05,Fase única,,23,,,Hawassa City,Ethio Electric,2,1,,,,,,,RSSSF,rsssf:ethi05:285,,data entre 07/05/2005 e 08/05/2005 (a página dá só o intervalo)
 2004-05-0161,2004/05,Fase única,,23,2005-05-09,,Commercial Bank of Ethiopia,Ethiopian Coffee,1,0,,,,,,,RSSSF,rsssf:ethi05:287,,
 2004-05-0162,2004/05,Fase única,,24,2005-05-12,,Trans Ethiopia,Ethio Electric,1,1,,,,,,,RSSSF,rsssf:ethi05:291,,
 2004-05-0163,2004/05,Fase única,,24,2005-05-17,,Hawassa City,Saint George,0,2,,,,,,,RSSSF,rsssf:ethi05:293,,
@@ -1152,9 +1152,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-05-0165,2004/05,Fase única,,24,2005-05-22,,Ethiopian Coffee,Muger Cement,2,0,,,,,,,RSSSF,rsssf:ethi05:297,,
 2004-05-0166,2004/05,Fase única,,24,2005-05-22,,Wonji Sugar,Adama City,2,6,,,,,,,RSSSF,rsssf:ethi05:298,,
 2004-05-0167,2004/05,Fase única,,24,2005-05-24,,Mekelakeya,Arba Minch City,1,0,,,,,,,RSSSF,rsssf:ethi05:300,,
-2004-05-0168,2004/05,Fase única,,24,2005-05-28,,Metehara Sugar,Commercial Bank of Ethiopia,1,0,,,,,,,RSSSF,rsssf:ethi05:302,,
+2004-05-0168,2004/05,Fase única,,24,,,Metehara Sugar,Commercial Bank of Ethiopia,1,0,,,,,,,RSSSF,rsssf:ethi05:302,,data entre 28/05/2005 e 29/05/2005 (a página dá só o intervalo)
 2004-05-0169,2004/05,Fase única,,25,2005-05-19,,Mekelakeya,Ethio Electric,3,3,,,,,,,RSSSF,rsssf:ethi05:306,,
-2004-05-0170,2004/05,Fase única,,25,2005-05-28,,Hawassa City,Trans Ethiopia,2,0,,,,,,,RSSSF,rsssf:ethi05:308,,
+2004-05-0170,2004/05,Fase única,,25,,,Hawassa City,Trans Ethiopia,2,0,,,,,,,RSSSF,rsssf:ethi05:308,,data entre 28/05/2005 e 29/05/2005 (a página dá só o intervalo)
 2004-05-0171,2004/05,Fase única,,25,2005-05-29,,Saint George,Ethiopian Coffee,4,3,,,,,,,RSSSF,rsssf:ethi05:310,,
 2004-05-0172,2004/05,Fase única,,25,2005-06-01,,Arba Minch City,Adama City,2,1,,,,,,,RSSSF,rsssf:ethi05:312,,
 2004-05-0173,2004/05,Fase única,,25,2005-06-01,,Wonji Sugar,Harar Beer,1,0,,,,,,,RSSSF,rsssf:ethi05:313,,
@@ -1162,11 +1162,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-05-0175,2004/05,Fase única,,25,2005-06-01,,Metehara Sugar,Muger Cement,2,0,,,,,,,RSSSF,rsssf:ethi05:315,,
 2004-05-0176,2004/05,Fase única,,26,2005-05-22,,Metehara Sugar,Saint George,0,2,,,,,,,RSSSF,rsssf:ethi05:319,,
 2004-05-0177,2004/05,Fase única,,26,2005-06-01,,Mekelakeya,Trans Ethiopia,2,1,,,,,,,RSSSF,rsssf:ethi05:321,,
-2004-05-0178,2004/05,Fase única,,26,2005-06-04,,Wonji Sugar,Commercial Bank of Ethiopia,0,5,,,,,,,RSSSF,rsssf:ethi05:323,,
-2004-05-0179,2004/05,Fase única,,26,2005-06-04,,Muger Cement,Guna Trading,3,3,,,,,,,RSSSF,rsssf:ethi05:324,,
-2004-05-0180,2004/05,Fase única,,26,2005-06-04,,Ethiopian Coffee,Hawassa City,1,1,,,,,,,RSSSF,rsssf:ethi05:325,,
-2004-05-0181,2004/05,Fase única,,26,2005-06-04,,Adama City,Ethio Electric,2,1,,,,,,,RSSSF,rsssf:ethi05:326,,
-2004-05-0182,2004/05,Fase única,,26,2005-06-04,,Harar Beer,Arba Minch City,4,0,,,,,,,RSSSF,rsssf:ethi05:327,,
+2004-05-0178,2004/05,Fase única,,26,,,Wonji Sugar,Commercial Bank of Ethiopia,0,5,,,,,,,RSSSF,rsssf:ethi05:323,,data entre 04/06/2005 e 05/06/2005 (a página dá só o intervalo)
+2004-05-0179,2004/05,Fase única,,26,,,Muger Cement,Guna Trading,3,3,,,,,,,RSSSF,rsssf:ethi05:324,,data entre 04/06/2005 e 05/06/2005 (a página dá só o intervalo)
+2004-05-0180,2004/05,Fase única,,26,,,Ethiopian Coffee,Hawassa City,1,1,,,,,,,RSSSF,rsssf:ethi05:325,,data entre 04/06/2005 e 05/06/2005 (a página dá só o intervalo)
+2004-05-0181,2004/05,Fase única,,26,,,Adama City,Ethio Electric,2,1,,,,,,,RSSSF,rsssf:ethi05:326,,data entre 04/06/2005 e 05/06/2005 (a página dá só o intervalo)
+2004-05-0182,2004/05,Fase única,,26,,,Harar Beer,Arba Minch City,4,0,,,,,,,RSSSF,rsssf:ethi05:327,,data entre 04/06/2005 e 05/06/2005 (a página dá só o intervalo)
 2005-06-0001,2005/06,Fase única,,1,2005-10-30,,Muger Cement,Ethiopian Coffee,0,1,,,,,,,RSSSF,rsssf:ethi06:15,,
 2005-06-0002,2005/06,Fase única,,1,2005-10-30,,Metehara Sugar,Commercial Bank of Ethiopia,0,0,,,,,,,RSSSF,rsssf:ethi06:16,,
 2005-06-0003,2005/06,Fase única,,1,2005-10-30,,Harar Beer,Mekelakeya,1,1,,,,,,,RSSSF,rsssf:ethi06:17,,

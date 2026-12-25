@@ -286,14 +286,14 @@ Gerado por `python coleta/tan-1/importar.py`. Pacote em `data/coleta/tan-1/pacot
 - tabela tanz01:35 fora da conferência: linha da campanha anulada de um clube excluído (não conta na classificação)
 - tabela tanz01:500 fora da conferência: linha da campanha anulada de um clube excluído (não conta na classificação)
 - anulado — Kagera Stars 2-3 Moro United (2001-02-21): annulled; o Kagera Stars foi excluído por não comparecer a 3 jogos; todos os seus jogos foram anulados
-- anulado — Kagera Stars 1-1 Kahama United (2001-02-24): annulled; o Kagera Stars foi excluído por não comparecer a 3 jogos; todos os seus jogos foram anulados
-- anulado — Kagera Stars 0-2 Reli Morogoro (2001-02-28): annulled; o Kagera Stars foi excluído por não comparecer a 3 jogos; todos os seus jogos foram anulados
-- anulado — Kagera Stars 0-1 Lipuli (2001-03-03): annulled; o Kagera Stars foi excluído por não comparecer a 3 jogos; todos os seus jogos foram anulados
-- decidido fora de campo — Bandari Arusha FC (2001-03-03): awarded 2-0 in April
-- anulado — Tanzania Prisons 6-0 Kagera Stars (2001-03-07): annulled; o Kagera Stars foi excluído por não comparecer a 3 jogos; todos os seus jogos foram anulados
-- abandonado/suspenso, sem valer — Mtibwa Sugar Nazareth (2001-03-07): abd at 0-0 in 58' due to rain
-- anulado — CDA Dodoma Kagera Stars (2001-03-10): awarded 2-0; abd at 0-1 in 70', four Kagera players sent off - annulled; o Kagera Stars foi excluído por não comparecer a 3 jogos; todos os seus jogos foram anulados
-- decidido fora de campo — Mji Mpwapwa Milambo (2001-03-10): abd at 4-1, awarded 2-0 (inferred)
+- anulado — Kagera Stars 1-1 Kahama United (2001-02-24): annulled; data entre 24/02/2001 e 25/02/2001 (a página dá só o intervalo); o Kagera Stars foi excluído por não comparecer a 3 jogos; todos os seus jogos foram anulados
+- anulado — Kagera Stars 0-2 Reli Morogoro (2001-02-28): annulled; data entre 28/02/2001 e 01/03/2001 (a página dá só o intervalo); o Kagera Stars foi excluído por não comparecer a 3 jogos; todos os seus jogos foram anulados
+- anulado — Kagera Stars 0-1 Lipuli (2001-03-03): annulled; data entre 03/03/2001 e 04/03/2001 (a página dá só o intervalo); o Kagera Stars foi excluído por não comparecer a 3 jogos; todos os seus jogos foram anulados
+- decidido fora de campo — Bandari Arusha FC (2001-03-03): awarded 2-0 in April; data entre 03/03/2001 e 04/03/2001 (a página dá só o intervalo)
+- anulado — Tanzania Prisons 6-0 Kagera Stars (2001-03-07): annulled; data entre 07/03/2001 e 08/03/2001 (a página dá só o intervalo); o Kagera Stars foi excluído por não comparecer a 3 jogos; todos os seus jogos foram anulados
+- abandonado/suspenso, sem valer — Mtibwa Sugar Nazareth (2001-03-07): abd at 0-0 in 58' due to rain; data entre 07/03/2001 e 08/03/2001 (a página dá só o intervalo)
+- anulado — CDA Dodoma Kagera Stars (2001-03-10): awarded 2-0; abd at 0-1 in 70', four Kagera players sent off - annulled; data entre 10/03/2001 e 11/03/2001 (a página dá só o intervalo); o Kagera Stars foi excluído por não comparecer a 3 jogos; todos os seus jogos foram anulados
+- decidido fora de campo — Mji Mpwapwa Milambo (2001-03-10): abd at 4-1, awarded 2-0 (inferred); data entre 10/03/2001 e 11/03/2001 (a página dá só o intervalo)
 - anulado — Young Africans 4-0 Kagera Stars (2001-03-15): annulled; o Kagera Stars foi excluído por não comparecer a 3 jogos; todos os seus jogos foram anulados
 - decidido fora de campo — Arusha FC Milambo (2001-03-15): Milambo dns, awarded 2-0
 - anulado — Singida United 6-0 Kagera Stars (2001-03-25): annulled; o Kagera Stars foi excluído por não comparecer a 3 jogos; todos os seus jogos foram anulados
@@ -327,13 +327,13 @@ Gerado por `python coleta/tan-1/importar.py`. Pacote em `data/coleta/tan-1/pacot
 - A lista de campeões da Wikipédia (Tanzanian Premier League) dá, de 1984 a 2002, o campeão da Union League (com os clubes de Zanzibar), que a RSSSF lista na 1ª coluna e que ficou fora do escopo; o pacote é a liga do continente (2ª coluna da RSSSF).
 - jogos incompletos (faltam resultados da 1ª fase e três do "Super 8")
 - campeão diferente na Wikipédia: Simba (RSSSF: Young Africans)
-- W.O./pontos para o visitante — KJ977 Meru Warriors Polisi Morogoro (2002-04-27): lt; by 1 goal
-- W.O./pontos para o mandante — Polisi Morogoro Bandari (2002-05-08): bt; by 1 goal
-- W.O./pontos para o mandante — Arusha FC Nazareth (2002-05-08): bt
-- W.O./pontos para o mandante — Mji Mpwapwa Kariakoo (2002-05-08): bt; by 1 goal
-- W.O./pontos para o mandante — Simba Polisi Morogoro (2002-05-11): bt; May 25; by 1 goal
-- W.O./pontos para o mandante — Arusha FC Reli Morogoro (2002-06-01): bt
-- W.O./pontos para o visitante — KJ44 Karume Rangers Vijana (2002-06-01): lt
+- W.O./pontos para o visitante — KJ977 Meru Warriors Polisi Morogoro (2002-04-27): lt; by 1 goal; data entre 27/04/2002 e 28/04/2002 (a página dá só o intervalo)
+- W.O./pontos para o mandante — Polisi Morogoro Bandari (2002-05-08): bt; by 1 goal; data entre 08/05/2002 e 11/05/2002 (a página dá só o intervalo)
+- W.O./pontos para o mandante — Arusha FC Nazareth (2002-05-08): bt; data entre 08/05/2002 e 11/05/2002 (a página dá só o intervalo)
+- W.O./pontos para o mandante — Mji Mpwapwa Kariakoo (2002-05-08): bt; by 1 goal; data entre 08/05/2002 e 11/05/2002 (a página dá só o intervalo)
+- W.O./pontos para o mandante — Simba Polisi Morogoro (2002-05-11): bt; May 25; by 1 goal; data entre 11/05/2002 e 14/05/2002 (a página dá só o intervalo)
+- W.O./pontos para o mandante — Arusha FC Reli Morogoro (2002-06-01): bt; data entre 01/06/2002 e 02/06/2002 (a página dá só o intervalo)
+- W.O./pontos para o visitante — KJ44 Karume Rangers Vijana (2002-06-01): lt; data entre 01/06/2002 e 02/06/2002 (a página dá só o intervalo)
 - W.O./pontos para o mandante — KJ977 Meru Warriors CDA Dodoma (2002-06-07): bt; by 1 goal
 - W.O./pontos para o mandante — Nazareth Kariakoo (2002-06-07): bt
 - decidido fora de campo — Tukuyu Stars Coastal Union (2002-06-10): awarded 2-0, Coastal U. dns

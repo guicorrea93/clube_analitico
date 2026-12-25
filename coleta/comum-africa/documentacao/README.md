@@ -19,12 +19,12 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato da RD Congo | 63 (1964–2025/26) | 21 | 4451 | 643 | 0 | 126 | 21 / 9 | sim | ccb16f587 | 2 | [cod-1](cod-1.md) |
 | Campeonato Sudanês | 61 (1962–2026) | 35 | 4497 | 21 | 0 | 54 | 24 / 0 | sim | ccb16f587 | 0 | [sdn-1](sdn-1.md) |
 | Campeonato Maliano | 57 (1966–2025/26) | 33 | 4568 | 444 | 0 | 52 | 19 / 2 | sim | ccb16f587 | 0 | [mli-1](mli-1.md) |
-| Campeonato Marfinense | 67 (1960–2025/26) | 33 | 5218 | 235 | 0 | 59 | 23 / 5 | sim | ccb16f587 | 23 | [civ-1](civ-1.md) |
+| Campeonato Marfinense | 67 (1960–2025/26) | 33 | 5218 | 235 | 0 | 59 | 23 / 5 | sim | 0f66d140b | 23 | [civ-1](civ-1.md) |
 | Campeonato Líbio | 54 (1963/64–2025/26) | 7 | 5958 | 6 | 0 | 72 | 31 / 5 | sim | ccb16f587 | 20 | [lby-1](lby-1.md) |
 | Campeonato Congolês | 53 (1961–2025) | 21 | 3491 | 303 | 0 | 92 | 16 / 0 | sim | ccb16f587 | 27 | [cgo-1](cgo-1.md) |
 | Campeonato Zambiano | 65 (1962–2025/26) | 21 | 7522 | 12745 | 0 | 68 | 24 / 3 | sim | ccb16f587 | 27 | [zam-1](zam-1.md) |
 | Campeonato Guineense | 55 (1965–2025/26) | 27 | 3274 | 18 | 0 | 42 | 17 / 2 | sim | e7c6e0946 | 18 | [gui-1](gui-1.md) |
-| Campeonato Mauritano | 47 (1976–2025/26) | 20 | 3793 | 58 | 0 | 57 | 18 / 4 | sim | e7c6e0946 | 20 | [mtn-1](mtn-1.md) |
+| Campeonato Mauritano | 47 (1976–2025/26) | 20 | 3793 | 58 | 0 | 57 | 18 / 4 | sim | 0f66d140b | 20 | [mtn-1](mtn-1.md) |
 | Campeonato Botsuanês | 51 (1967–2025/26) | 24 | 5565 | 359 | 0 | 51 | 21 / 1 | sim | ccb16f587 | 16 | [bot-1](bot-1.md) |
 | Campeonato Senegalês | 64 (1959/60–2025/26) | 28 | 6232 | 331 | 0 | 60 | 24 / 5 | sim | e7c6e0946 | 24 | [sen-1](sen-1.md) |
 | Campeonato Queniano | 65 (1961–2025/26) | 19 | 8789 | 2293 | 0 | 131 | 19 / 4 | não | ccb16f587 | 0 | [ken-1](ken-1.md) |

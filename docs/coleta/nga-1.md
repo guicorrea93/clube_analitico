@@ -193,7 +193,7 @@ Gerado por `python coleta/nga-1/importar.py`. Pacote em `data/coleta/nga-1/pacot
 ### 2000
 
 - jogos incompletos (só os resultados que a página traz)
-- decidido fora de campo — Enyimba 0-3 Julius Berger (2000-05-27): awarded; originally 0-0
+- decidido fora de campo — Enyimba 0-3 Julius Berger (2000-05-27): awarded; originally 0-0; data entre 27/05/2000 e 28/05/2000 (a página dá só o intervalo)
 - decidido fora de campo — Ifeanyi Ubah Plateau United (2000-06-14): awarded 0-3; originally 0-0 on June 7; Ejide Austin -  Jasper United    and Ereku David not considered eligible for Gabro
 
 ### 2001
@@ -201,7 +201,7 @@ Gerado por `python coleta/nga-1/importar.py`. Pacote em `data/coleta/nga-1/pacot
 - jogos incompletos (só os resultados que a página traz)
 - a barragem de dezembro (Jigawa Golden Stars, Plateau United, Jasper United e Katsina United com clubes da 2ª divisão) fica fora: Jigawa, Plateau e Jasper continuaram na 1ª divisão, Katsina caiu
 - decidido fora de campo — Jasper United 1-0 El-Kanemi Warriors (2001-02-18): awarded, 0-3?
-- decidido fora de campo — Plateau United El-Kanemi Warriors (2001-02-03): temporarily awarded 0-3; originally 2-0
+- decidido fora de campo — Plateau United El-Kanemi Warriors (2001-02-03): temporarily awarded 0-3; originally 2-0; data entre 03/02/2001 e 04/02/2001 (a página dá só o intervalo)
 - não jogado — Ifeanyi Ubah El-Kanemi Warriors (2001-03-11): annulled; finished 1-0
 - decidido fora de campo — Ifeanyi Ubah Heartland (2001-04-12): abandoned at 1-1; apparently awarded 3-0 to Gabros
 - W.O./pontos para o mandante — Nigerian Ports Authority Julius Berger (s/d): bt
@@ -212,7 +212,7 @@ Gerado por `python coleta/nga-1/importar.py`. Pacote em `data/coleta/nga-1/pacot
 ### 2002
 
 - jogos incompletos (só os resultados que a página traz)
-- abandonado/suspenso, sem valer — Heartland Lobi Stars (2002-03-16): abandoned at 1-0 in 65' after referee was attacked by Nationale fans following a red card
+- abandonado/suspenso, sem valer — Heartland Lobi Stars (2002-03-16): abandoned at 1-0 in 65' after referee was attacked by Nationale fans following a red card; data entre 16/03/2002 e 17/03/2002 (a página dá só o intervalo)
 - abandonado/suspenso, sem valer — Wikki Tourists Gombe United (2002-03-24): abandoned at 0-0 in 75'
 - abandonado/suspenso, sem valer — Jigawa Golden Stars Kano Pillars (2002-06-30): abandoned at 0-0
 - decidido fora de campo — Lobi Stars Enyimba (2002-06-30): awarded 0-3? to Enyimba; originally 1-0 but protest Enyimba on lack of security upheld

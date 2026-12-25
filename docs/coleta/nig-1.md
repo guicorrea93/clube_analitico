@@ -223,19 +223,19 @@ Gerado por `python coleta/nig-1/importar.py`. Pacote em `data/coleta/nig-1/pacot
 - 1ª fase em dois grupos de dez (os três primeiros de cada para a fase final, a "Super Division", em Niamey; os dois últimos rebaixados; os 8ºs para uma repescagem que a página não traz); as tabelas não contam os gols de alguns jogos ("w/o goals of various matches"); 3-2-1 na 1ª fase e 3-1-0 na fase final; vários clubes perderam 1 ponto por W.O. ou jogador irregular (o [-1] das tabelas)
 - corrigido — Sahel SC x Entente FC (2003-05-18): vitória dada ao Entente ("awarded to Entente for fraud with player license by Sahel"; abandonado com 8-0 para o Sahel quando o Entente saiu de campo); a tabela conta a vitória do Entente, sem gols
 - corrigido — Olympic FC x AS CBK (2003-06-07): abandonado com 2-0 quando o AS CBK saiu de campo; o placar valeu (a tabela conta a vitória do Olympic e os 2 gols contra o AS CBK)
-- W.O./pontos para o mandante — US Gendarmerie Nationale Urana FC (2003-02-15): Urana dns; Urana 1 point deducted
-- W.O./pontos para o mandante — US Gendarmerie Nationale JS Ténéré (2003-02-22): awarded to USGN; originally 1-1; JST 1 point deducted
-- W.O./pontos para o mandante — Jangorzo FC Olympic FC (2003-02-22): awarded to Jangorzo; originally 2-2; Olympic 1 point deducted
+- W.O./pontos para o mandante — US Gendarmerie Nationale Urana FC (2003-02-15): Urana dns; Urana 1 point deducted; data entre 15/02/2003 e 16/02/2003 (a página dá só o intervalo)
+- W.O./pontos para o mandante — US Gendarmerie Nationale JS Ténéré (2003-02-22): awarded to USGN; originally 1-1; JST 1 point deducted; data entre 22/02/2003 e 23/02/2003 (a página dá só o intervalo)
+- W.O./pontos para o mandante — Jangorzo FC Olympic FC (2003-02-22): awarded to Jangorzo; originally 2-2; Olympic 1 point deducted; data entre 22/02/2003 e 23/02/2003 (a página dá só o intervalo)
 - W.O./pontos para o mandante — Alkali Nassara National Dendi (2003-02-26): bt
-- W.O./pontos para o mandante — Jangorzo FC Alkali Nassara (2003-03-01): awarded to Jangorzo; originally 3-1;
-- W.O./pontos para o mandante — National Dendi Aigle d'Agadez (2003-03-01): bt Nassara 1 point deducted]
+- W.O./pontos para o mandante — Jangorzo FC Alkali Nassara (2003-03-01): awarded to Jangorzo; originally 3-1;; data entre 01/03/2003 e 02/03/2003 (a página dá só o intervalo)
+- W.O./pontos para o mandante — National Dendi Aigle d'Agadez (2003-03-01): bt Nassara 1 point deducted]; data entre 01/03/2003 e 02/03/2003 (a página dá só o intervalo)
 - decidido fora de campo — Liberté FC Dan Gourmou FC (2003-03-16): awarded 0-1; originally 4-2, Liberté fielded ineligible player and have 1 point deducted
 - W.O./pontos para o visitante — Gourama FC Akokana FC (2003-03-30): awarded; Gourama dns and 1 point deducted
 - W.O./pontos para o visitante — Sahel SC Entente FC (2003-05-18): abandoned at 8-0 when Entente withdrew; awarded to Entente by Sahel
 - decidido fora de campo — AS FAN 7-0 Gourama FC (2003-06-01): abandoned at 7-0 when Gourama withdrew; result stood, Gourama 1 point deducted
 - W.O./pontos para o mandante — Olympic FC National Dendi (s/d): bt
 - W.O./pontos para o visitante — AS CBK JS Ténéré (2003-06-15): AS CBK dns; AS CBK 1 point deducted
-- W.O./pontos para o mandante — AS GNN Gourama FC (2003-06-17): Gourama dns; Gourama 1 point deducted
+- W.O./pontos para o mandante — AS GNN Gourama FC (2003-06-17): Gourama dns; Gourama 1 point deducted; data entre 17/06/2003 e 18/06/2003 (a página dá só o intervalo)
 - W.O./pontos para o visitante — Gourama FC Dan Baskoré (2003-08-17): Gourama dns; Gourama 1 point deducted
 - W.O./pontos para o mandante — Aigle d'Agadez AS CBK (2003-08-16): AS CBK dns; AS CBK 1 point deducted
 - W.O./pontos para o mandante — Akokana FC Zumunta AC (2003-09-03): Zumunta forfait
@@ -247,10 +247,10 @@ Gerado por `python coleta/nig-1/importar.py`. Pacote em `data/coleta/nig-1/pacot
 - jogos do Olympic FC anulados: desclassificado na 1ª fase por W.O. em mais de três jogos; a tabela do grupo A não conta os jogos dele
 - jogos do JS Ténéré anulados: desclassificado na 1ª fase por W.O. em mais de três jogos; a tabela do grupo A não conta os jogos dele
 - jogos do Entente FC anulados: desclassificado na 1ª fase por W.O. em mais de três jogos; a tabela do grupo A não conta os jogos dele
-- anulado — Olympic FC 10-0 Entente FC (2004-12-27): annulled; desclassificado na 1ª fase por W.O. em mais de três jogos; a tabela do grupo A não conta os jogos dele; desclassificado na 1ª fase por W.O. em mais de três jogos; a tabela do grupo A não conta os jogos dele
-- anulado — JS Ténéré 1-1 AS FAN (2004-12-27): annulled; desclassificado na 1ª fase por W.O. em mais de três jogos; a tabela do grupo A não conta os jogos dele
-- decidido fora de campo — AS GNN AS Douanes de Niamey (2004-12-27): awarded 3-0; Douanes forfait
-- decidido fora de campo — AS Police de Niamey Sahel SC (2004-12-27): awarded 0-3; originally 0-0, Police fielded ineligible player
+- anulado — Olympic FC 10-0 Entente FC (2004-12-27): annulled; data entre 27/12/2004 e 28/12/2004 (a página dá só o intervalo); desclassificado na 1ª fase por W.O. em mais de três jogos; a tabela do grupo A não conta os jogos dele; desclassificado na 1ª fase por W.O. em mais de três jogos; a tabela do grupo A não conta os jogos dele
+- anulado — JS Ténéré 1-1 AS FAN (2004-12-27): annulled; data entre 27/12/2004 e 28/12/2004 (a página dá só o intervalo); desclassificado na 1ª fase por W.O. em mais de três jogos; a tabela do grupo A não conta os jogos dele
+- decidido fora de campo — AS GNN AS Douanes de Niamey (2004-12-27): awarded 3-0; Douanes forfait; data entre 27/12/2004 e 28/12/2004 (a página dá só o intervalo)
+- decidido fora de campo — AS Police de Niamey Sahel SC (2004-12-27): awarded 0-3; originally 0-0, Police fielded ineligible player; data entre 27/12/2004 e 28/12/2004 (a página dá só o intervalo)
 - anulado — Entente FC 0-8 JS Ténéré (2004-01-04): annulled; desclassificado na 1ª fase por W.O. em mais de três jogos; a tabela do grupo A não conta os jogos dele; desclassificado na 1ª fase por W.O. em mais de três jogos; a tabela do grupo A não conta os jogos dele
 - anulado — Akokana FC 2-2 Olympic FC (2004-01-04): annulled; desclassificado na 1ª fase por W.O. em mais de três jogos; a tabela do grupo A não conta os jogos dele
 - anulado — JS Ténéré 3-0 AS Douanes de Niamey (2004-01-11): annulled; desclassificado na 1ª fase por W.O. em mais de três jogos; a tabela do grupo A não conta os jogos dele
@@ -311,7 +311,7 @@ Gerado por `python coleta/nig-1/importar.py`. Pacote em `data/coleta/nig-1/pacot
 - W.O./pontos para o mandante — AS GNN Soniantcha FC (2008-05-21): bt
 - W.O./pontos para o visitante — Lada FC Jangorzo FC (2008-06-04): lt
 - decidido fora de campo — Urana FC Dan Gourmou FC (2008-04-06): awarded 0-3; originally 1-0
-- decidido fora de campo — Urana FC Malbaza FC (2008-05-10): awarded 3-0; originally 0-0; Malbaza fielded ineligible player
+- decidido fora de campo — Urana FC Malbaza FC (2008-05-10): awarded 3-0; originally 0-0; Malbaza fielded ineligible player; data entre 10/05/2008 e 11/05/2008 (a página dá só o intervalo)
 - decidido fora de campo — Sahel SC Espoir FC (2008-08-10): awarded 3-0; originally 1-1, Espoir fielded ineligible player
 - decidido fora de campo — AS Police de Niamey Sahel SC (2008-08-15): awarded 3-0; originally 0-4, Sahel fielded ineligible player
 
@@ -325,7 +325,7 @@ Gerado por `python coleta/nig-1/importar.py`. Pacote em `data/coleta/nig-1/pacot
 - decidido fora de campo — Malbaza FC Akokana FC (2009-04-19): awarded 3-0, originally 0-1
 - decidido fora de campo — Malbaza FC Entente FC (2009-04-29): awarded 0-3, originally 1-0
 - decidido fora de campo — ASAF Niima FC (2009-05-05): awarded 3-0, forfait Niima
-- decidido fora de campo — AS FAN Urana FC (2009-06-10): awarded 3-0; originally 1-1
+- decidido fora de campo — AS FAN Urana FC (2009-06-10): awarded 3-0; originally 1-1; data entre 10/06/2009 e 11/06/2009 (a página dá só o intervalo)
 - W.O./pontos para o mandante — Akokana FC AS Douanes de Niamey (2009-06-21): bt; by 3 goals?
 - W.O./pontos para o mandante — Jangorzo FC AS FAN (2009-06-21): bt
 - W.O./pontos para o visitante — AS Madaoua AS GNN (2009-06-28): lt
@@ -338,9 +338,9 @@ Gerado por `python coleta/nig-1/importar.py`. Pacote em `data/coleta/nig-1/pacot
 - tabela niger2010:78 fora da conferência: tabela do grupo A depois da 15ª rodada (de 18): não é a final (fica na classificação)
 - tabela niger2010:120 fora da conferência: tabela do grupo B depois da 2ª rodada: não é a final
 - tabela niger2010:145 fora da conferência: tabela do grupo B depois da 15ª rodada (de 18): não é a final (fica na classificação)
-- decidido fora de campo — Alkali Nassara ASAF (2010-01-16): awarded 3-0; originally 0-1, ASAF used ineligible player
-- decidido fora de campo — AS Douanes de Niamey Dan Kassawa FC (2010-06-12)
-- decidido fora de campo — US Gendarmerie Nationale Niima FC (2010-06-12)
+- decidido fora de campo — Alkali Nassara ASAF (2010-01-16): awarded 3-0; originally 0-1, ASAF used ineligible player; data entre 16/01/2010 e 17/01/2010 (a página dá só o intervalo)
+- decidido fora de campo — AS Douanes de Niamey Dan Kassawa FC (2010-06-12): data entre 12/06/2010 e 13/06/2010 (a página dá só o intervalo)
+- decidido fora de campo — US Gendarmerie Nationale Niima FC (2010-06-12): data entre 12/06/2010 e 13/06/2010 (a página dá só o intervalo)
 - decidido fora de campo — Sahel SC Dan Kassawa FC (2010-08-17): awarded 3-0; originally 1-1
 
 ### 2010/11
@@ -349,14 +349,14 @@ Gerado por `python coleta/nig-1/importar.py`. Pacote em `data/coleta/nig-1/pacot
 - a página não traz as rodadas 21 a 26 (só a tabela depois da 20ª rodada, que fica de fora); o Malbaza saiu depois de 14 jogos ("all remaining matches awarded 0-3 losses"); a tabela final põe em dúvida os gols de cinco clubes ("[35-22?]")
 - tabela niger2011:307 fora da conferência: tabela depois da 20ª rodada (de 30): não é a final
 - decidido fora de campo — Malbaza FC Sahel SC (s/d): dates (early Mar)?; awarded 0-3
-- decidido fora de campo — Malbaza FC Ader FC (2011-04-15): awarded 0-3
-- decidido fora de campo — Jangorzo FC Malbaza FC (2011-04-22): awarded 3-0
-- W.O./pontos para o visitante — US Gendarmerie Nationale AS Douanes de Niamey (2011-04-22): placar em campo 1-1; win awarded to Douanes; goal records not affected
-- decidido fora de campo — Malbaza FC Racing FC de Boukoki (2011-04-28): awarded 0-3
-- W.O./pontos para o mandante — ASN Nigelec AS FAN (2011-04-28): placar em campo 0-2; win awarded to NIGELEC; goal records not affected
-- W.O./pontos para o visitante — Urana FC Alkali Nassara (2011-05-05): placar em campo 1-0; win awarded to Alkali; goal records not affected
-- decidido fora de campo — Malbaza FC AS GNN (2011-05-05): awarded 0-3
-- decidido fora de campo — Sahel SC Malbaza FC (2011-05-12): awarded 3-0
+- decidido fora de campo — Malbaza FC Ader FC (2011-04-15): awarded 0-3; data entre 15/04/2011 e 17/04/2011 (a página dá só o intervalo)
+- decidido fora de campo — Jangorzo FC Malbaza FC (2011-04-22): awarded 3-0; data entre 22/04/2011 e 24/04/2011 (a página dá só o intervalo)
+- W.O./pontos para o visitante — US Gendarmerie Nationale AS Douanes de Niamey (2011-04-22): placar em campo 1-1; win awarded to Douanes; goal records not affected; data entre 22/04/2011 e 24/04/2011 (a página dá só o intervalo)
+- decidido fora de campo — Malbaza FC Racing FC de Boukoki (2011-04-28): awarded 0-3; data entre 28/04/2011 e 30/04/2011 (a página dá só o intervalo)
+- W.O./pontos para o mandante — ASN Nigelec AS FAN (2011-04-28): placar em campo 0-2; win awarded to NIGELEC; goal records not affected; data entre 28/04/2011 e 30/04/2011 (a página dá só o intervalo)
+- W.O./pontos para o visitante — Urana FC Alkali Nassara (2011-05-05): placar em campo 1-0; win awarded to Alkali; goal records not affected; data entre 05/05/2011 e 07/05/2011 (a página dá só o intervalo)
+- decidido fora de campo — Malbaza FC AS GNN (2011-05-05): awarded 0-3; data entre 05/05/2011 e 07/05/2011 (a página dá só o intervalo)
+- decidido fora de campo — Sahel SC Malbaza FC (2011-05-12): awarded 3-0; data entre 12/05/2011 e 14/05/2011 (a página dá só o intervalo)
 - decidido fora de campo — ASN Nigelec Malbaza FC (2011-07-03): awarded 3-0
 - decidido fora de campo — Malbaza FC Olympic FC (2011-07-10): awarded 0-3
 - decidido fora de campo — Malbaza FC AS Douanes de Niamey (2011-07-16): awarded 0-3
@@ -493,8 +493,8 @@ Gerado por `python coleta/nig-1/importar.py`. Pacote em `data/coleta/nig-1/pacot
 - data diferente no ogol — Sahel SC x Urana FC: RSSSF 2019-04-28, ogol 2019-04-24; fica a da RSSSF
 - data diferente no ogol — Espoir FC x AS GNN: RSSSF 2019-04-28, ogol 2019-04-24; fica a da RSSSF
 - data diferente no ogol — Urana FC x Akokana FC: RSSSF 2019-01-23, ogol 2018-12-28; fica a da RSSSF
-- decidido fora de campo — Espoir FC AS FAN (2019-03-01): awarded 1-0; originally 0-2
-- decidido fora de campo — Racing FC de Boukoki US Gendarmerie Nationale (2019-03-08): awarded 0-1; originally 1-0
+- decidido fora de campo — Espoir FC AS FAN (2019-03-01): awarded 1-0; originally 0-2; data entre 01/03/2019 e 03/03/2019 (a página dá só o intervalo)
+- decidido fora de campo — Racing FC de Boukoki US Gendarmerie Nationale (2019-03-08): awarded 0-1; originally 1-0; data entre 08/03/2019 e 11/03/2019 (a página dá só o intervalo)
 
 ### 2019/20
 

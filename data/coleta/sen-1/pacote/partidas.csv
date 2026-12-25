@@ -7,29 +7,29 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1988-89-0006,1988/89,Fase única,,10,1989-01-22,,ASC La Linguère,Dial Diop SC,2,0,,,,,,,RSSSF,rsssf:sene89:46,,
 1988-89-0007,1988/89,Fase única,,10,1989-01-22,,CSS Richard-Toll,US Gorée,0,0,,,,,,,RSSSF,rsssf:sene89:47,,
 1988-89-0008,1988/89,Fase única,,10,1989-01-22,,Sonacos (1988),ASFA,0,0,,,,,,,RSSSF,rsssf:sene89:48,,
-1988-89-0009,1988/89,Fase única,,11,1989-02-04,,ASFA,SIDEC,1,1,,,,,,,RSSSF,rsssf:sene89:70,,
-1988-89-0010,1988/89,Fase única,,11,1989-02-04,,ASC Jeanne d'Arc,Port Autonome,0,2,,,,,,,RSSSF,rsssf:sene89:71,,
-1988-89-0011,1988/89,Fase única,,11,1989-02-04,,Dial Diop SC,Sonacos,0,0,,,,,,,RSSSF,rsssf:sene89:73,,
-1988-89-0012,1988/89,Fase única,,11,1989-02-04,,US Ouakam,Sonacos (1988),1,1,,,,,,,RSSSF,rsssf:sene89:74,,
-1988-89-0013,1988/89,Fase única,,11,1989-02-04,,Saltigue,CSS Richard-Toll,1,1,,,,,,,RSSSF,rsssf:sene89:75,,
-1988-89-0014,1988/89,Fase única,,11,1989-02-04,,ETICS de Mboro,US Rail,0,1,,,,,,,RSSSF,rsssf:sene89:76,,
-1988-89-0015,1988/89,Fase única,,11,1989-02-04,,Casa Sports,ASC La Linguère,3,1,,,,,,,RSSSF,rsssf:sene89:77,,
-1988-89-0016,1988/89,Fase única,,12,1989-02-11,,ASC Jeanne d'Arc,ETICS de Mboro,0,2,,,,,,,RSSSF,rsssf:sene89:99,,
-1988-89-0017,1988/89,Fase única,,12,1989-02-11,,ASC Jaraaf,Casa Sports,3,2,,,,,,,RSSSF,rsssf:sene89:100,,
-1988-89-0018,1988/89,Fase única,,12,1989-02-11,,Sonacos (1988),US Gorée,0,2,,,,,,,RSSSF,rsssf:sene89:101,,
-1988-89-0019,1988/89,Fase única,,12,1989-02-11,,Port Autonome,Dial Diop SC,0,0,,,,,,,RSSSF,rsssf:sene89:102,,
-1988-89-0020,1988/89,Fase única,,12,1989-02-11,,ASC La Linguère,ASFA,2,1,,,,,,,RSSSF,rsssf:sene89:103,,
-1988-89-0021,1988/89,Fase única,,12,1989-02-11,,Sonacos,Saltigue,0,0,,,,,,,RSSSF,rsssf:sene89:104,,
-1988-89-0022,1988/89,Fase única,,12,1989-02-11,,US Rail,US Ouakam,0,0,,,,,,,RSSSF,rsssf:sene89:105,,
-1988-89-0023,1988/89,Fase única,,12,1989-02-11,,CSS Richard-Toll,SIDEC,0,0,,,,,,,RSSSF,rsssf:sene89:106,,
-1988-89-0024,1988/89,Fase única,,13,1989-02-15,,ASFA,ASC Jaraaf,0,0,,,,,,,RSSSF,rsssf:sene89:109,,
-1988-89-0025,1988/89,Fase única,,13,1989-02-15,,Dial Diop SC,ASC Jeanne d'Arc,2,0,,,,,,,RSSSF,rsssf:sene89:110,,
-1988-89-0026,1988/89,Fase única,,13,1989-02-15,,Casa Sports,Port Autonome,0,3,,,,,,,RSSSF,rsssf:sene89:111,,
-1988-89-0027,1988/89,Fase única,,13,1989-02-15,,Saltigue,ASC La Linguère,0,0,,,,,,,RSSSF,rsssf:sene89:112,,
-1988-89-0028,1988/89,Fase única,,13,1989-02-15,,US Ouakam,CSS Richard-Toll,1,1,,,,,,,RSSSF,rsssf:sene89:113,,
-1988-89-0029,1988/89,Fase única,,13,1989-02-15,,US Gorée,Sonacos,1,1,,,,,,,RSSSF,rsssf:sene89:114,,
-1988-89-0030,1988/89,Fase única,,13,1989-02-15,,SIDEC,US Rail,1,1,,,,,,,RSSSF,rsssf:sene89:115,,
-1988-89-0031,1988/89,Fase única,,13,1989-02-15,,ETICS de Mboro,Sonacos (1988),1,1,,,,,,,RSSSF,rsssf:sene89:116,,
+1988-89-0009,1988/89,Fase única,,11,,,ASFA,SIDEC,1,1,,,,,,,RSSSF,rsssf:sene89:70,,data entre 04/02/1989 e 05/02/1989 (a página dá só o intervalo)
+1988-89-0010,1988/89,Fase única,,11,,,ASC Jeanne d'Arc,Port Autonome,0,2,,,,,,,RSSSF,rsssf:sene89:71,,data entre 04/02/1989 e 05/02/1989 (a página dá só o intervalo)
+1988-89-0011,1988/89,Fase única,,11,,,Dial Diop SC,Sonacos,0,0,,,,,,,RSSSF,rsssf:sene89:73,,data entre 04/02/1989 e 05/02/1989 (a página dá só o intervalo)
+1988-89-0012,1988/89,Fase única,,11,,,US Ouakam,Sonacos (1988),1,1,,,,,,,RSSSF,rsssf:sene89:74,,data entre 04/02/1989 e 05/02/1989 (a página dá só o intervalo)
+1988-89-0013,1988/89,Fase única,,11,,,Saltigue,CSS Richard-Toll,1,1,,,,,,,RSSSF,rsssf:sene89:75,,data entre 04/02/1989 e 05/02/1989 (a página dá só o intervalo)
+1988-89-0014,1988/89,Fase única,,11,,,ETICS de Mboro,US Rail,0,1,,,,,,,RSSSF,rsssf:sene89:76,,data entre 04/02/1989 e 05/02/1989 (a página dá só o intervalo)
+1988-89-0015,1988/89,Fase única,,11,,,Casa Sports,ASC La Linguère,3,1,,,,,,,RSSSF,rsssf:sene89:77,,data entre 04/02/1989 e 05/02/1989 (a página dá só o intervalo)
+1988-89-0016,1988/89,Fase única,,12,,,ASC Jeanne d'Arc,ETICS de Mboro,0,2,,,,,,,RSSSF,rsssf:sene89:99,,data entre 11/02/1989 e 12/02/1989 (a página dá só o intervalo)
+1988-89-0017,1988/89,Fase única,,12,,,ASC Jaraaf,Casa Sports,3,2,,,,,,,RSSSF,rsssf:sene89:100,,data entre 11/02/1989 e 12/02/1989 (a página dá só o intervalo)
+1988-89-0018,1988/89,Fase única,,12,,,Sonacos (1988),US Gorée,0,2,,,,,,,RSSSF,rsssf:sene89:101,,data entre 11/02/1989 e 12/02/1989 (a página dá só o intervalo)
+1988-89-0019,1988/89,Fase única,,12,,,Port Autonome,Dial Diop SC,0,0,,,,,,,RSSSF,rsssf:sene89:102,,data entre 11/02/1989 e 12/02/1989 (a página dá só o intervalo)
+1988-89-0020,1988/89,Fase única,,12,,,ASC La Linguère,ASFA,2,1,,,,,,,RSSSF,rsssf:sene89:103,,data entre 11/02/1989 e 12/02/1989 (a página dá só o intervalo)
+1988-89-0021,1988/89,Fase única,,12,,,Sonacos,Saltigue,0,0,,,,,,,RSSSF,rsssf:sene89:104,,data entre 11/02/1989 e 12/02/1989 (a página dá só o intervalo)
+1988-89-0022,1988/89,Fase única,,12,,,US Rail,US Ouakam,0,0,,,,,,,RSSSF,rsssf:sene89:105,,data entre 11/02/1989 e 12/02/1989 (a página dá só o intervalo)
+1988-89-0023,1988/89,Fase única,,12,,,CSS Richard-Toll,SIDEC,0,0,,,,,,,RSSSF,rsssf:sene89:106,,data entre 11/02/1989 e 12/02/1989 (a página dá só o intervalo)
+1988-89-0024,1988/89,Fase única,,13,,,ASFA,ASC Jaraaf,0,0,,,,,,,RSSSF,rsssf:sene89:109,,data entre 15/02/1989 e 16/02/1989 (a página dá só o intervalo)
+1988-89-0025,1988/89,Fase única,,13,,,Dial Diop SC,ASC Jeanne d'Arc,2,0,,,,,,,RSSSF,rsssf:sene89:110,,data entre 15/02/1989 e 16/02/1989 (a página dá só o intervalo)
+1988-89-0026,1988/89,Fase única,,13,,,Casa Sports,Port Autonome,0,3,,,,,,,RSSSF,rsssf:sene89:111,,data entre 15/02/1989 e 16/02/1989 (a página dá só o intervalo)
+1988-89-0027,1988/89,Fase única,,13,,,Saltigue,ASC La Linguère,0,0,,,,,,,RSSSF,rsssf:sene89:112,,data entre 15/02/1989 e 16/02/1989 (a página dá só o intervalo)
+1988-89-0028,1988/89,Fase única,,13,,,US Ouakam,CSS Richard-Toll,1,1,,,,,,,RSSSF,rsssf:sene89:113,,data entre 15/02/1989 e 16/02/1989 (a página dá só o intervalo)
+1988-89-0029,1988/89,Fase única,,13,,,US Gorée,Sonacos,1,1,,,,,,,RSSSF,rsssf:sene89:114,,data entre 15/02/1989 e 16/02/1989 (a página dá só o intervalo)
+1988-89-0030,1988/89,Fase única,,13,,,SIDEC,US Rail,1,1,,,,,,,RSSSF,rsssf:sene89:115,,data entre 15/02/1989 e 16/02/1989 (a página dá só o intervalo)
+1988-89-0031,1988/89,Fase única,,13,,,ETICS de Mboro,Sonacos (1988),1,1,,,,,,,RSSSF,rsssf:sene89:116,,data entre 15/02/1989 e 16/02/1989 (a página dá só o intervalo)
 1988-89-0032,1988/89,Fase única,,14,1989-02-19,,ASC Jaraaf,Saltigue,1,0,,,,,,,RSSSF,rsssf:sene89:119,,
 1988-89-0033,1988/89,Fase única,,14,1989-02-19,,Port Autonome,ASFA,0,0,,,,,,,RSSSF,rsssf:sene89:120,,
 1988-89-0034,1988/89,Fase única,,14,1989-02-19,,ASC Jeanne d'Arc,Casa Sports,0,0,,,,,,,RSSSF,rsssf:sene89:121,,
@@ -38,21 +38,21 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1988-89-0037,1988/89,Fase única,,14,1989-02-19,,Sonacos (1988),SIDEC,0,0,,,,,,,RSSSF,rsssf:sene89:124,,
 1988-89-0038,1988/89,Fase única,,14,1989-02-19,,Sonacos,US Ouakam,2,2,,,,,,,RSSSF,rsssf:sene89:125,,
 1988-89-0039,1988/89,Fase única,,14,1989-02-19,,ASC La Linguère,US Gorée,1,0,,,,,,,RSSSF,rsssf:sene89:126,,
-1988-89-0040,1988/89,Fase única,,18,1989-04-15,,SIDEC,ASC Jeanne d'Arc,0,0,,,,,,,RSSSF,rsssf:sene89:148,,
-1988-89-0041,1988/89,Fase única,,18,1989-04-15,,US Gorée,ETICS de Mboro,1,1,,,,,,,RSSSF,rsssf:sene89:149,,
-1988-89-0042,1988/89,Fase única,,18,1989-04-15,,Sonacos (1988),Sonacos,1,0,,,,,,,RSSSF,rsssf:sene89:150,,
-1988-89-0043,1988/89,Fase única,,18,1989-04-15,,ASFA,Dial Diop SC,1,1,,,,,,,RSSSF,rsssf:sene89:151,,
-1988-89-0044,1988/89,Fase única,,18,1989-04-15,,Saltigue,Casa Sports,0,1,,,,,,,RSSSF,rsssf:sene89:152,,
-1988-89-0045,1988/89,Fase única,,18,1989-04-15,,US Ouakam,Port Autonome,1,0,,,,,,,RSSSF,rsssf:sene89:154,,
-1988-89-0046,1988/89,Fase única,,18,1989-04-15,,US Rail,ASC La Linguère,0,0,,,,,,,RSSSF,rsssf:sene89:155,,
-1988-89-0047,1988/89,Fase única,,20,1989-05-20,,US Gorée,ASFA,0,1,,,,,,,RSSSF,rsssf:sene89:177,,
-1988-89-0048,1988/89,Fase única,,20,1989-05-20,,SIDEC,ETICS de Mboro,0,1,,,,,,,RSSSF,rsssf:sene89:178,,
-1988-89-0049,1988/89,Fase única,,20,1989-05-20,,US Ouakam,Casa Sports,1,1,,,,,,,RSSSF,rsssf:sene89:179,,
-1988-89-0050,1988/89,Fase única,,20,1989-05-20,,Sonacos,ASC La Linguère,0,3,,,,,,,RSSSF,rsssf:sene89:180,,
-1988-89-0051,1988/89,Fase única,,20,1989-05-20,,US Rail,ASC Jeanne d'Arc,0,0,,,,,,,RSSSF,rsssf:sene89:181,,
-1988-89-0052,1988/89,Fase única,,20,1989-05-20,,Saltigue,Dial Diop SC,2,1,,,,,,,RSSSF,rsssf:sene89:182,,
-1988-89-0053,1988/89,Fase única,,20,1989-05-20,,CSS Richard-Toll,Port Autonome,0,1,,,,,,,RSSSF,rsssf:sene89:183,,
-1988-89-0054,1988/89,Fase única,,20,1989-05-20,,Sonacos (1988),ASC Jaraaf,0,0,,,,,,,RSSSF,rsssf:sene89:184,,
+1988-89-0040,1988/89,Fase única,,18,,,SIDEC,ASC Jeanne d'Arc,0,0,,,,,,,RSSSF,rsssf:sene89:148,,data entre 15/04/1989 e 16/04/1989 (a página dá só o intervalo)
+1988-89-0041,1988/89,Fase única,,18,,,US Gorée,ETICS de Mboro,1,1,,,,,,,RSSSF,rsssf:sene89:149,,data entre 15/04/1989 e 16/04/1989 (a página dá só o intervalo)
+1988-89-0042,1988/89,Fase única,,18,,,Sonacos (1988),Sonacos,1,0,,,,,,,RSSSF,rsssf:sene89:150,,data entre 15/04/1989 e 16/04/1989 (a página dá só o intervalo)
+1988-89-0043,1988/89,Fase única,,18,,,ASFA,Dial Diop SC,1,1,,,,,,,RSSSF,rsssf:sene89:151,,data entre 15/04/1989 e 16/04/1989 (a página dá só o intervalo)
+1988-89-0044,1988/89,Fase única,,18,,,Saltigue,Casa Sports,0,1,,,,,,,RSSSF,rsssf:sene89:152,,data entre 15/04/1989 e 16/04/1989 (a página dá só o intervalo)
+1988-89-0045,1988/89,Fase única,,18,,,US Ouakam,Port Autonome,1,0,,,,,,,RSSSF,rsssf:sene89:154,,data entre 15/04/1989 e 16/04/1989 (a página dá só o intervalo)
+1988-89-0046,1988/89,Fase única,,18,,,US Rail,ASC La Linguère,0,0,,,,,,,RSSSF,rsssf:sene89:155,,data entre 15/04/1989 e 16/04/1989 (a página dá só o intervalo)
+1988-89-0047,1988/89,Fase única,,20,,,US Gorée,ASFA,0,1,,,,,,,RSSSF,rsssf:sene89:177,,data entre 20/05/1989 e 21/05/1989 (a página dá só o intervalo)
+1988-89-0048,1988/89,Fase única,,20,,,SIDEC,ETICS de Mboro,0,1,,,,,,,RSSSF,rsssf:sene89:178,,data entre 20/05/1989 e 21/05/1989 (a página dá só o intervalo)
+1988-89-0049,1988/89,Fase única,,20,,,US Ouakam,Casa Sports,1,1,,,,,,,RSSSF,rsssf:sene89:179,,data entre 20/05/1989 e 21/05/1989 (a página dá só o intervalo)
+1988-89-0050,1988/89,Fase única,,20,,,Sonacos,ASC La Linguère,0,3,,,,,,,RSSSF,rsssf:sene89:180,,data entre 20/05/1989 e 21/05/1989 (a página dá só o intervalo)
+1988-89-0051,1988/89,Fase única,,20,,,US Rail,ASC Jeanne d'Arc,0,0,,,,,,,RSSSF,rsssf:sene89:181,,data entre 20/05/1989 e 21/05/1989 (a página dá só o intervalo)
+1988-89-0052,1988/89,Fase única,,20,,,Saltigue,Dial Diop SC,2,1,,,,,,,RSSSF,rsssf:sene89:182,,data entre 20/05/1989 e 21/05/1989 (a página dá só o intervalo)
+1988-89-0053,1988/89,Fase única,,20,,,CSS Richard-Toll,Port Autonome,0,1,,,,,,,RSSSF,rsssf:sene89:183,,data entre 20/05/1989 e 21/05/1989 (a página dá só o intervalo)
+1988-89-0054,1988/89,Fase única,,20,,,Sonacos (1988),ASC Jaraaf,0,0,,,,,,,RSSSF,rsssf:sene89:184,,data entre 20/05/1989 e 21/05/1989 (a página dá só o intervalo)
 1991-92-0001,1991/92,Fase única,,1,,,AS Douanes de Dakar,Damels de Tivaouane,,,,,vit_m,,,,RSSSF,rsssf:sene92:65,,vitória do AS Douanes de Dakar sem placar conhecido (a página diz só quem venceu)
 1991-92-0002,1991/92,Fase única,,1,,,ASC Mbosse,SOTRAC,,,,,emp,,,,RSSSF,rsssf:sene92:66,,empate sem placar conhecido (a página diz só que foi empate)
 1991-92-0003,1991/92,Fase única,,1,,,ASC La Linguère,US Rail,,,,,vit_m,,,,RSSSF,rsssf:sene92:67,,vitória do ASC La Linguère sem placar conhecido (a página diz só quem venceu)
@@ -61,29 +61,29 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1991-92-0006,1991/92,Fase única,,1,,,ETICS de Mboro,US Gorée,,,,,vit_v,,,,RSSSF,rsssf:sene92:70,,vitória do US Gorée sem placar conhecido (a página diz só quem venceu)
 1991-92-0007,1991/92,Fase única,,1,,,Stade de Mbour,ASC Jaraaf,,,,,emp,,,,RSSSF,rsssf:sene92:71,,empate sem placar conhecido (a página diz só que foi empate)
 1991-92-0008,1991/92,Fase única,,1,,,ASC Jeanne d'Arc,Port Autonome,,,,,emp,,,,RSSSF,rsssf:sene92:72,,empate sem placar conhecido (a página diz só que foi empate)
-1991-92-0009,1991/92,Fase única,,2,1991-11-09,,ASC La Linguère,ASC Jeanne d'Arc,1,0,,,,,,,RSSSF,rsssf:sene92:75,,
-1991-92-0010,1991/92,Fase única,,2,1991-11-09,,US Rail,AS Douanes de Dakar,1,1,,,,,,,RSSSF,rsssf:sene92:76,,
-1991-92-0011,1991/92,Fase única,,2,1991-11-09,,Damels de Tivaouane,ASC Mbosse,0,1,,,,,,,RSSSF,rsssf:sene92:77,,
-1991-92-0012,1991/92,Fase única,,2,1991-11-09,,SOTRAC,Port Autonome,0,0,,,,,,,RSSSF,rsssf:sene92:78,,
-1991-92-0013,1991/92,Fase única,,2,1991-11-09,,Stade de Mbour,ETICS de Mboro,1,1,,,,,,,RSSSF,rsssf:sene92:79,,
-1991-92-0014,1991/92,Fase única,,2,1991-11-09,,US Gorée,Casa Sports,0,1,,,,,,,RSSSF,rsssf:sene92:80,,
-1991-92-0015,1991/92,Fase única,,2,1991-11-09,,Dial Diop SC,US Ouakam,1,1,,,,,,,RSSSF,rsssf:sene92:81,,
-1991-92-0016,1991/92,Fase única,,2,1991-11-09,,ASC Jaraaf,ASEC Ndiambour,2,0,,,,,,,RSSSF,rsssf:sene92:82,,
-1991-92-0017,1991/92,Fase única,,3,1991-12-06,,ASC Mbosse,US Gorée,0,0,,,,,,,RSSSF,rsssf:sene92:85,,
-1991-92-0018,1991/92,Fase única,,3,1991-12-06,,Casa Sports,Port Autonome,0,0,,,,,,,RSSSF,rsssf:sene92:86,,
-1991-92-0019,1991/92,Fase única,,3,1991-12-06,,ASEC Ndiambour,US Ouakam,0,0,,,,,,,RSSSF,rsssf:sene92:87,,
-1991-92-0020,1991/92,Fase única,,3,1991-12-06,,ETICS de Mboro,ASC Jaraaf,1,1,,,,,,,RSSSF,rsssf:sene92:88,,
-1991-92-0021,1991/92,Fase única,,3,1991-12-06,,AS Douanes de Dakar,Stade de Mbour,1,0,,,,,,,RSSSF,rsssf:sene92:89,,
-1991-92-0022,1991/92,Fase única,,3,1991-12-06,,ASC Jeanne d'Arc,US Rail,0,0,,,,,,,RSSSF,rsssf:sene92:90,,
-1991-92-0023,1991/92,Fase única,,3,1991-12-06,,Dial Diop SC,Damels de Tivaouane,0,0,,,,,,,RSSSF,rsssf:sene92:91,,
-1991-92-0024,1991/92,Fase única,,3,1991-12-06,,SOTRAC,ASC La Linguère,0,1,,,,,,,RSSSF,rsssf:sene92:92,,
-1991-92-0025,1991/92,Fase única,,4,1991-12-14,,ASC Jeanne d'Arc,US Ouakam,1,0,,,,,,,RSSSF,rsssf:sene92:96,,
-1991-92-0026,1991/92,Fase única,,4,1991-12-14,,Port Autonome,US Gorée,2,0,,,,,,,RSSSF,rsssf:sene92:97,,
-1991-92-0027,1991/92,Fase única,,4,1991-12-14,,AS Douanes de Dakar,Casa Sports,0,0,,,,,,,RSSSF,rsssf:sene92:98,,
-1991-92-0028,1991/92,Fase única,,4,1991-12-14,,ASC Jaraaf,ASC Mbosse,2,1,,,,,,,RSSSF,rsssf:sene92:99,,
-1991-92-0029,1991/92,Fase única,,4,1991-12-14,,Stade de Mbour,ASEC Ndiambour,0,0,,,,,,,RSSSF,rsssf:sene92:100,,
-1991-92-0030,1991/92,Fase única,,4,1991-12-14,,ASC La Linguère,Dial Diop SC,2,0,,,,,,,RSSSF,rsssf:sene92:101,,
-1991-92-0031,1991/92,Fase única,,4,1991-12-14,,Damels de Tivaouane,ETICS de Mboro,0,2,,,,,,,RSSSF,rsssf:sene92:102,,
+1991-92-0009,1991/92,Fase única,,2,,,ASC La Linguère,ASC Jeanne d'Arc,1,0,,,,,,,RSSSF,rsssf:sene92:75,,data entre 09/11/1991 e 10/11/1991 (a página dá só o intervalo)
+1991-92-0010,1991/92,Fase única,,2,,,US Rail,AS Douanes de Dakar,1,1,,,,,,,RSSSF,rsssf:sene92:76,,data entre 09/11/1991 e 10/11/1991 (a página dá só o intervalo)
+1991-92-0011,1991/92,Fase única,,2,,,Damels de Tivaouane,ASC Mbosse,0,1,,,,,,,RSSSF,rsssf:sene92:77,,data entre 09/11/1991 e 10/11/1991 (a página dá só o intervalo)
+1991-92-0012,1991/92,Fase única,,2,,,SOTRAC,Port Autonome,0,0,,,,,,,RSSSF,rsssf:sene92:78,,data entre 09/11/1991 e 10/11/1991 (a página dá só o intervalo)
+1991-92-0013,1991/92,Fase única,,2,,,Stade de Mbour,ETICS de Mboro,1,1,,,,,,,RSSSF,rsssf:sene92:79,,data entre 09/11/1991 e 10/11/1991 (a página dá só o intervalo)
+1991-92-0014,1991/92,Fase única,,2,,,US Gorée,Casa Sports,0,1,,,,,,,RSSSF,rsssf:sene92:80,,data entre 09/11/1991 e 10/11/1991 (a página dá só o intervalo)
+1991-92-0015,1991/92,Fase única,,2,,,Dial Diop SC,US Ouakam,1,1,,,,,,,RSSSF,rsssf:sene92:81,,data entre 09/11/1991 e 10/11/1991 (a página dá só o intervalo)
+1991-92-0016,1991/92,Fase única,,2,,,ASC Jaraaf,ASEC Ndiambour,2,0,,,,,,,RSSSF,rsssf:sene92:82,,data entre 09/11/1991 e 10/11/1991 (a página dá só o intervalo)
+1991-92-0017,1991/92,Fase única,,3,,,ASC Mbosse,US Gorée,0,0,,,,,,,RSSSF,rsssf:sene92:85,,data entre 06/12/1991 e 08/12/1991 (a página dá só o intervalo)
+1991-92-0018,1991/92,Fase única,,3,,,Casa Sports,Port Autonome,0,0,,,,,,,RSSSF,rsssf:sene92:86,,data entre 06/12/1991 e 08/12/1991 (a página dá só o intervalo)
+1991-92-0019,1991/92,Fase única,,3,,,ASEC Ndiambour,US Ouakam,0,0,,,,,,,RSSSF,rsssf:sene92:87,,data entre 06/12/1991 e 08/12/1991 (a página dá só o intervalo)
+1991-92-0020,1991/92,Fase única,,3,,,ETICS de Mboro,ASC Jaraaf,1,1,,,,,,,RSSSF,rsssf:sene92:88,,data entre 06/12/1991 e 08/12/1991 (a página dá só o intervalo)
+1991-92-0021,1991/92,Fase única,,3,,,AS Douanes de Dakar,Stade de Mbour,1,0,,,,,,,RSSSF,rsssf:sene92:89,,data entre 06/12/1991 e 08/12/1991 (a página dá só o intervalo)
+1991-92-0022,1991/92,Fase única,,3,,,ASC Jeanne d'Arc,US Rail,0,0,,,,,,,RSSSF,rsssf:sene92:90,,data entre 06/12/1991 e 08/12/1991 (a página dá só o intervalo)
+1991-92-0023,1991/92,Fase única,,3,,,Dial Diop SC,Damels de Tivaouane,0,0,,,,,,,RSSSF,rsssf:sene92:91,,data entre 06/12/1991 e 08/12/1991 (a página dá só o intervalo)
+1991-92-0024,1991/92,Fase única,,3,,,SOTRAC,ASC La Linguère,0,1,,,,,,,RSSSF,rsssf:sene92:92,,data entre 06/12/1991 e 08/12/1991 (a página dá só o intervalo)
+1991-92-0025,1991/92,Fase única,,4,,,ASC Jeanne d'Arc,US Ouakam,1,0,,,,,,,RSSSF,rsssf:sene92:96,,data entre 14/12/1991 e 15/12/1991 (a página dá só o intervalo)
+1991-92-0026,1991/92,Fase única,,4,,,Port Autonome,US Gorée,2,0,,,,,,,RSSSF,rsssf:sene92:97,,data entre 14/12/1991 e 15/12/1991 (a página dá só o intervalo)
+1991-92-0027,1991/92,Fase única,,4,,,AS Douanes de Dakar,Casa Sports,0,0,,,,,,,RSSSF,rsssf:sene92:98,,data entre 14/12/1991 e 15/12/1991 (a página dá só o intervalo)
+1991-92-0028,1991/92,Fase única,,4,,,ASC Jaraaf,ASC Mbosse,2,1,,,,,,,RSSSF,rsssf:sene92:99,,data entre 14/12/1991 e 15/12/1991 (a página dá só o intervalo)
+1991-92-0029,1991/92,Fase única,,4,,,Stade de Mbour,ASEC Ndiambour,0,0,,,,,,,RSSSF,rsssf:sene92:100,,data entre 14/12/1991 e 15/12/1991 (a página dá só o intervalo)
+1991-92-0030,1991/92,Fase única,,4,,,ASC La Linguère,Dial Diop SC,2,0,,,,,,,RSSSF,rsssf:sene92:101,,data entre 14/12/1991 e 15/12/1991 (a página dá só o intervalo)
+1991-92-0031,1991/92,Fase única,,4,,,Damels de Tivaouane,ETICS de Mboro,0,2,,,,,,,RSSSF,rsssf:sene92:102,,data entre 14/12/1991 e 15/12/1991 (a página dá só o intervalo)
 1991-92-0032,1991/92,Fase única,,4,,,US Rail,SOTRAC,,,,,vit_m,,,,RSSSF,rsssf:sene92:104,,vitória do US Rail sem placar conhecido (a página diz só quem venceu)
 1991-92-0033,1991/92,Fase única,,5,,,Casa Sports,ASC Jaraaf,,,,,emp,,,,RSSSF,rsssf:sene92:108,,empate sem placar conhecido (a página diz só que foi empate)
 1991-92-0034,1991/92,Fase única,,5,,,ASC Mbosse,AS Douanes de Dakar,,,,,vit_v,,,,RSSSF,rsssf:sene92:109,,vitória do AS Douanes de Dakar sem placar conhecido (a página diz só quem venceu)
@@ -103,45 +103,45 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1991-92-0048,1991/92,Fase única,,7,,,ETICS de Mboro,US Rail,,,,,emp,,,,RSSSF,rsssf:sene92:131,,empate sem placar conhecido (a página diz só que foi empate)
 1991-92-0049,1991/92,Fase única,,7,,,ASEC Ndiambour,ASC La Linguère,,,,,vit_m,,,,RSSSF,rsssf:sene92:132,,vitória do ASEC Ndiambour sem placar conhecido (a página diz só quem venceu)
 1991-92-0050,1991/92,Fase única,,7,,,US Ouakam,Port Autonome,,,,,vit_v,,,,RSSSF,rsssf:sene92:133,,vitória do Port Autonome sem placar conhecido (a página diz só quem venceu)
-1991-92-0051,1991/92,Fase única,,8,1992-02-22,,Damels de Tivaouane,ASC Jeanne d'Arc,0,3,,,,,,,RSSSF,rsssf:sene92:143,,
-1991-92-0052,1991/92,Fase única,,8,1992-02-22,,US Ouakam,ASC Mbosse,3,0,,,,,,,RSSSF,rsssf:sene92:144,,
-1991-92-0053,1991/92,Fase única,,8,1992-02-22,,US Rail,Casa Sports,1,1,,,,,,,RSSSF,rsssf:sene92:145,,
-1991-92-0054,1991/92,Fase única,,8,1992-02-22,,US Gorée,ASEC Ndiambour,0,0,,,,,,,RSSSF,rsssf:sene92:146,,
-1991-92-0055,1991/92,Fase única,,8,1992-02-22,,ASC La Linguère,ASC Jaraaf,0,0,,,,,,,RSSSF,rsssf:sene92:147,,
+1991-92-0051,1991/92,Fase única,,8,,,Damels de Tivaouane,ASC Jeanne d'Arc,0,3,,,,,,,RSSSF,rsssf:sene92:143,,data entre 22/02/1992 e 23/02/1992 (a página dá só o intervalo)
+1991-92-0052,1991/92,Fase única,,8,,,US Ouakam,ASC Mbosse,3,0,,,,,,,RSSSF,rsssf:sene92:144,,data entre 22/02/1992 e 23/02/1992 (a página dá só o intervalo)
+1991-92-0053,1991/92,Fase única,,8,,,US Rail,Casa Sports,1,1,,,,,,,RSSSF,rsssf:sene92:145,,data entre 22/02/1992 e 23/02/1992 (a página dá só o intervalo)
+1991-92-0054,1991/92,Fase única,,8,,,US Gorée,ASEC Ndiambour,0,0,,,,,,,RSSSF,rsssf:sene92:146,,data entre 22/02/1992 e 23/02/1992 (a página dá só o intervalo)
+1991-92-0055,1991/92,Fase única,,8,,,ASC La Linguère,ASC Jaraaf,0,0,,,,,,,RSSSF,rsssf:sene92:147,,data entre 22/02/1992 e 23/02/1992 (a página dá só o intervalo)
 1991-92-0056,1991/92,Fase única,,8,,,Port Autonome,Stade de Mbour,,,,,vit_m,,,,RSSSF,rsssf:sene92:149,,vitória do Port Autonome sem placar conhecido (a página diz só quem venceu)
 1991-92-0057,1991/92,Fase única,,8,,,Dial Diop SC,AS Douanes de Dakar,,,,,vit_v,,,,RSSSF,rsssf:sene92:150,,vitória do AS Douanes de Dakar sem placar conhecido (a página diz só quem venceu)
 1991-92-0058,1991/92,Fase única,,8,,,SOTRAC,ETICS de Mboro,,,,,vit_m,,,,RSSSF,rsssf:sene92:151,,vitória do SOTRAC sem placar conhecido (a página diz só quem venceu)
-1991-92-0059,1991/92,Fase única,,9,1992-02-29,,ASC Jeanne d'Arc,Stade de Mbour,0,0,,,,,,,RSSSF,rsssf:sene92:154,,
-1991-92-0060,1991/92,Fase única,,9,1992-02-29,,Port Autonome,US Rail,2,1,,,,,,,RSSSF,rsssf:sene92:155,,
-1991-92-0061,1991/92,Fase única,,9,1992-02-29,,AS Douanes de Dakar,US Gorée,0,0,,,,,,,RSSSF,rsssf:sene92:156,,
-1991-92-0062,1991/92,Fase única,,9,1992-02-29,,ASC Jaraaf,Dial Diop SC,2,3,,,,,,,RSSSF,rsssf:sene92:157,,
-1991-92-0063,1991/92,Fase única,,9,1992-02-29,,ETICS de Mboro,US Ouakam,1,1,,,,,,,RSSSF,rsssf:sene92:158,,
-1991-92-0064,1991/92,Fase única,,9,1992-02-29,,ASEC Ndiambour,Damels de Tivaouane,1,0,,,,,,,RSSSF,rsssf:sene92:159,,
-1991-92-0065,1991/92,Fase única,,9,1992-02-29,,Casa Sports,SOTRAC,1,1,,,,,,,RSSSF,rsssf:sene92:160,,
-1991-92-0066,1991/92,Fase única,,9,1992-02-29,,ASC Mbosse,ASC La Linguère,1,0,,,,,,,RSSSF,rsssf:sene92:161,,
-1991-92-0067,1991/92,Fase única,,10,1992-03-07,,US Gorée,US Ouakam,0,0,,,,,,,RSSSF,rsssf:sene92:164,,
-1991-92-0068,1991/92,Fase única,,10,1992-03-07,,Dial Diop SC,ETICS de Mboro,1,1,,,,,,,RSSSF,rsssf:sene92:165,,
-1991-92-0069,1991/92,Fase única,,10,1992-03-07,,Port Autonome,AS Douanes de Dakar,0,0,,,,,,,RSSSF,rsssf:sene92:166,,
-1991-92-0070,1991/92,Fase única,,10,1992-03-07,,ASC Jeanne d'Arc,ASC Mbosse,4,1,,,,,,,RSSSF,rsssf:sene92:167,,
-1991-92-0071,1991/92,Fase única,,10,1992-03-07,,Stade de Mbour,SOTRAC,1,0,,,,,,,RSSSF,rsssf:sene92:168,,
-1991-92-0072,1991/92,Fase única,,10,1992-03-07,,US Rail,ASEC Ndiambour,0,1,,,,,,,RSSSF,rsssf:sene92:169,,
-1991-92-0073,1991/92,Fase única,,10,1992-03-07,,Damels de Tivaouane,ASC Jaraaf,1,1,,,,,,,RSSSF,rsssf:sene92:170,,
-1991-92-0074,1991/92,Fase única,,10,1992-03-07,,ASC La Linguère,Casa Sports,0,2,,,,,,,RSSSF,rsssf:sene92:171,,
-1991-92-0075,1991/92,Fase única,,11,1992-03-14,,SOTRAC,Dial Diop SC,1,0,,,,,,,RSSSF,rsssf:sene92:175,,
-1991-92-0076,1991/92,Fase única,,11,1992-03-14,,US Gorée,Damels de Tivaouane,2,1,,,,,,,RSSSF,rsssf:sene92:176,,
-1991-92-0077,1991/92,Fase única,,11,1992-03-14,,ETICS de Mboro,ASC La Linguère,0,0,,,,,,,RSSSF,rsssf:sene92:177,,
-1991-92-0078,1991/92,Fase única,,11,1992-03-14,,ASEC Ndiambour,Port Autonome,1,0,,,,,,,RSSSF,rsssf:sene92:178,,
-1991-92-0079,1991/92,Fase única,,11,1992-03-14,,ASC Mbosse,US Rail,0,0,,,,,,,RSSSF,rsssf:sene92:179,,
-1991-92-0080,1991/92,Fase única,,11,1992-03-14,,Casa Sports,ASC Jeanne d'Arc,0,1,,,,,,,RSSSF,rsssf:sene92:180,,
+1991-92-0059,1991/92,Fase única,,9,,,ASC Jeanne d'Arc,Stade de Mbour,0,0,,,,,,,RSSSF,rsssf:sene92:154,,data entre 29/02/1992 e 01/03/1992 (a página dá só o intervalo)
+1991-92-0060,1991/92,Fase única,,9,,,Port Autonome,US Rail,2,1,,,,,,,RSSSF,rsssf:sene92:155,,data entre 29/02/1992 e 01/03/1992 (a página dá só o intervalo)
+1991-92-0061,1991/92,Fase única,,9,,,AS Douanes de Dakar,US Gorée,0,0,,,,,,,RSSSF,rsssf:sene92:156,,data entre 29/02/1992 e 01/03/1992 (a página dá só o intervalo)
+1991-92-0062,1991/92,Fase única,,9,,,ASC Jaraaf,Dial Diop SC,2,3,,,,,,,RSSSF,rsssf:sene92:157,,data entre 29/02/1992 e 01/03/1992 (a página dá só o intervalo)
+1991-92-0063,1991/92,Fase única,,9,,,ETICS de Mboro,US Ouakam,1,1,,,,,,,RSSSF,rsssf:sene92:158,,data entre 29/02/1992 e 01/03/1992 (a página dá só o intervalo)
+1991-92-0064,1991/92,Fase única,,9,,,ASEC Ndiambour,Damels de Tivaouane,1,0,,,,,,,RSSSF,rsssf:sene92:159,,data entre 29/02/1992 e 01/03/1992 (a página dá só o intervalo)
+1991-92-0065,1991/92,Fase única,,9,,,Casa Sports,SOTRAC,1,1,,,,,,,RSSSF,rsssf:sene92:160,,data entre 29/02/1992 e 01/03/1992 (a página dá só o intervalo)
+1991-92-0066,1991/92,Fase única,,9,,,ASC Mbosse,ASC La Linguère,1,0,,,,,,,RSSSF,rsssf:sene92:161,,data entre 29/02/1992 e 01/03/1992 (a página dá só o intervalo)
+1991-92-0067,1991/92,Fase única,,10,,,US Gorée,US Ouakam,0,0,,,,,,,RSSSF,rsssf:sene92:164,,data entre 07/03/1992 e 08/03/1992 (a página dá só o intervalo)
+1991-92-0068,1991/92,Fase única,,10,,,Dial Diop SC,ETICS de Mboro,1,1,,,,,,,RSSSF,rsssf:sene92:165,,data entre 07/03/1992 e 08/03/1992 (a página dá só o intervalo)
+1991-92-0069,1991/92,Fase única,,10,,,Port Autonome,AS Douanes de Dakar,0,0,,,,,,,RSSSF,rsssf:sene92:166,,data entre 07/03/1992 e 08/03/1992 (a página dá só o intervalo)
+1991-92-0070,1991/92,Fase única,,10,,,ASC Jeanne d'Arc,ASC Mbosse,4,1,,,,,,,RSSSF,rsssf:sene92:167,,data entre 07/03/1992 e 08/03/1992 (a página dá só o intervalo)
+1991-92-0071,1991/92,Fase única,,10,,,Stade de Mbour,SOTRAC,1,0,,,,,,,RSSSF,rsssf:sene92:168,,data entre 07/03/1992 e 08/03/1992 (a página dá só o intervalo)
+1991-92-0072,1991/92,Fase única,,10,,,US Rail,ASEC Ndiambour,0,1,,,,,,,RSSSF,rsssf:sene92:169,,data entre 07/03/1992 e 08/03/1992 (a página dá só o intervalo)
+1991-92-0073,1991/92,Fase única,,10,,,Damels de Tivaouane,ASC Jaraaf,1,1,,,,,,,RSSSF,rsssf:sene92:170,,data entre 07/03/1992 e 08/03/1992 (a página dá só o intervalo)
+1991-92-0074,1991/92,Fase única,,10,,,ASC La Linguère,Casa Sports,0,2,,,,,,,RSSSF,rsssf:sene92:171,,data entre 07/03/1992 e 08/03/1992 (a página dá só o intervalo)
+1991-92-0075,1991/92,Fase única,,11,,,SOTRAC,Dial Diop SC,1,0,,,,,,,RSSSF,rsssf:sene92:175,,data entre 14/03/1992 e 15/03/1992 (a página dá só o intervalo)
+1991-92-0076,1991/92,Fase única,,11,,,US Gorée,Damels de Tivaouane,2,1,,,,,,,RSSSF,rsssf:sene92:176,,data entre 14/03/1992 e 15/03/1992 (a página dá só o intervalo)
+1991-92-0077,1991/92,Fase única,,11,,,ETICS de Mboro,ASC La Linguère,0,0,,,,,,,RSSSF,rsssf:sene92:177,,data entre 14/03/1992 e 15/03/1992 (a página dá só o intervalo)
+1991-92-0078,1991/92,Fase única,,11,,,ASEC Ndiambour,Port Autonome,1,0,,,,,,,RSSSF,rsssf:sene92:178,,data entre 14/03/1992 e 15/03/1992 (a página dá só o intervalo)
+1991-92-0079,1991/92,Fase única,,11,,,ASC Mbosse,US Rail,0,0,,,,,,,RSSSF,rsssf:sene92:179,,data entre 14/03/1992 e 15/03/1992 (a página dá só o intervalo)
+1991-92-0080,1991/92,Fase única,,11,,,Casa Sports,ASC Jeanne d'Arc,0,1,,,,,,,RSSSF,rsssf:sene92:180,,data entre 14/03/1992 e 15/03/1992 (a página dá só o intervalo)
 1991-92-0081,1991/92,Fase única,,11,,,ASC Jaraaf,AS Douanes de Dakar,,,,,emp,,,,RSSSF,rsssf:sene92:182,,empate sem placar conhecido (a página diz só que foi empate)
 1991-92-0082,1991/92,Fase única,,11,,,US Ouakam,Stade de Mbour,,,,,emp,,,,RSSSF,rsssf:sene92:183,,empate sem placar conhecido (a página diz só que foi empate)
-1991-92-0083,1991/92,Fase única,,12,1992-03-21,,SOTRAC,ASEC Ndiambour,1,1,,,,,,,RSSSF,rsssf:sene92:187,,
-1991-92-0084,1991/92,Fase única,,12,1992-03-21,,Stade de Mbour,US Gorée,2,0,,,,,,,RSSSF,rsssf:sene92:188,,
-1991-92-0085,1991/92,Fase única,,12,1992-03-21,,ASC La Linguère,AS Douanes de Dakar,0,0,,,,,,,RSSSF,rsssf:sene92:189,,
-1991-92-0086,1991/92,Fase única,,12,1992-03-21,,Damels de Tivaouane,Port Autonome,0,3,,,,,,,RSSSF,rsssf:sene92:190,,
-1991-92-0087,1991/92,Fase única,,12,1992-03-21,,ETICS de Mboro,ASC Mbosse,0,1,,,,,,,RSSSF,rsssf:sene92:191,,
-1991-92-0088,1991/92,Fase única,,12,1992-03-21,,US Rail,US Ouakam,2,0,,,,,,,RSSSF,rsssf:sene92:192,,
-1991-92-0089,1991/92,Fase única,,12,1992-03-21,,ASC Jeanne d'Arc,ASC Jaraaf,,,,,abd,,,,RSSSF,rsssf:sene92:193,,abandonado ou suspenso; não vale na tabela
+1991-92-0083,1991/92,Fase única,,12,,,SOTRAC,ASEC Ndiambour,1,1,,,,,,,RSSSF,rsssf:sene92:187,,data entre 21/03/1992 e 22/03/1992 (a página dá só o intervalo)
+1991-92-0084,1991/92,Fase única,,12,,,Stade de Mbour,US Gorée,2,0,,,,,,,RSSSF,rsssf:sene92:188,,data entre 21/03/1992 e 22/03/1992 (a página dá só o intervalo)
+1991-92-0085,1991/92,Fase única,,12,,,ASC La Linguère,AS Douanes de Dakar,0,0,,,,,,,RSSSF,rsssf:sene92:189,,data entre 21/03/1992 e 22/03/1992 (a página dá só o intervalo)
+1991-92-0086,1991/92,Fase única,,12,,,Damels de Tivaouane,Port Autonome,0,3,,,,,,,RSSSF,rsssf:sene92:190,,data entre 21/03/1992 e 22/03/1992 (a página dá só o intervalo)
+1991-92-0087,1991/92,Fase única,,12,,,ETICS de Mboro,ASC Mbosse,0,1,,,,,,,RSSSF,rsssf:sene92:191,,data entre 21/03/1992 e 22/03/1992 (a página dá só o intervalo)
+1991-92-0088,1991/92,Fase única,,12,,,US Rail,US Ouakam,2,0,,,,,,,RSSSF,rsssf:sene92:192,,data entre 21/03/1992 e 22/03/1992 (a página dá só o intervalo)
+1991-92-0089,1991/92,Fase única,,12,,,ASC Jeanne d'Arc,ASC Jaraaf,,,,,abd,,,,RSSSF,rsssf:sene92:193,,abandonado ou suspenso; não vale na tabela; data entre 21/03/1992 e 22/03/1992 (a página dá só o intervalo)
 1991-92-0090,1991/92,Fase única,,12,,,ASC Jeanne d'Arc,ASC Jaraaf,,,,,vit_m,,,,RSSSF,rsssf:sene92:195,,vitória do ASC Jeanne d'Arc sem placar conhecido (a página diz só quem venceu); replay
 1991-92-0091,1991/92,Fase única,,12,,,Dial Diop SC,Casa Sports,,,,,vit_v,,,,RSSSF,rsssf:sene92:197,,vitória do Casa Sports sem placar conhecido (a página diz só quem venceu)
 1991-92-0092,1991/92,Fase única,,13,,,US Gorée,ASC Jeanne d'Arc,,,,,vit_v,,,,RSSSF,rsssf:sene92:200,,vitória do ASC Jeanne d'Arc sem placar conhecido (a página diz só quem venceu)
@@ -152,14 +152,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1991-92-0097,1991/92,Fase única,,13,,,AS Douanes de Dakar,ETICS de Mboro,,,,,vit_m,,,,RSSSF,rsssf:sene92:205,,vitória do AS Douanes de Dakar sem placar conhecido (a página diz só quem venceu)
 1991-92-0098,1991/92,Fase única,,13,,,Casa Sports,ASEC Ndiambour,,,,,vit_v,,,,RSSSF,rsssf:sene92:206,,vitória do ASEC Ndiambour sem placar conhecido (a página diz só quem venceu)
 1991-92-0099,1991/92,Fase única,,13,,,Stade de Mbour,ASC La Linguère,,,,,vit_v,,,,RSSSF,rsssf:sene92:207,,vitória do ASC La Linguère sem placar conhecido (a página diz só quem venceu)
-1991-92-0100,1991/92,Fase única,,14,1992-04-05,,ASEC Ndiambour,ASC Mbosse,0,0,,,,,,,RSSSF,rsssf:sene92:210,,
-1991-92-0101,1991/92,Fase única,,14,1992-04-05,,SOTRAC,US Gorée,4,0,,,,,,,RSSSF,rsssf:sene92:211,,
-1991-92-0102,1991/92,Fase única,,14,1992-04-05,,ASC Jeanne d'Arc,AS Douanes de Dakar,2,0,,,,,,,RSSSF,rsssf:sene92:212,,
-1991-92-0103,1991/92,Fase única,,14,1992-04-05,,Dial Diop SC,Port Autonome,1,1,,,,,,,RSSSF,rsssf:sene92:213,,
-1991-92-0104,1991/92,Fase única,,14,1992-04-05,,ASC Jaraaf,US Ouakam,1,0,,,,,,,RSSSF,rsssf:sene92:214,,
-1991-92-0105,1991/92,Fase única,,14,1992-04-05,,ETICS de Mboro,Casa Sports,0,0,,,,,,,RSSSF,rsssf:sene92:215,,
-1991-92-0106,1991/92,Fase única,,14,1992-04-05,,Damels de Tivaouane,ASC La Linguère,0,0,,,,,,,RSSSF,rsssf:sene92:216,,
-1991-92-0107,1991/92,Fase única,,14,1992-04-05,,US Rail,Stade de Mbour,1,0,,,,,,,RSSSF,rsssf:sene92:217,,
+1991-92-0100,1991/92,Fase única,,14,,,ASEC Ndiambour,ASC Mbosse,0,0,,,,,,,RSSSF,rsssf:sene92:210,,data entre 05/04/1992 e 07/04/1992 (a página dá só o intervalo)
+1991-92-0101,1991/92,Fase única,,14,,,SOTRAC,US Gorée,4,0,,,,,,,RSSSF,rsssf:sene92:211,,data entre 05/04/1992 e 07/04/1992 (a página dá só o intervalo)
+1991-92-0102,1991/92,Fase única,,14,,,ASC Jeanne d'Arc,AS Douanes de Dakar,2,0,,,,,,,RSSSF,rsssf:sene92:212,,data entre 05/04/1992 e 07/04/1992 (a página dá só o intervalo)
+1991-92-0103,1991/92,Fase única,,14,,,Dial Diop SC,Port Autonome,1,1,,,,,,,RSSSF,rsssf:sene92:213,,data entre 05/04/1992 e 07/04/1992 (a página dá só o intervalo)
+1991-92-0104,1991/92,Fase única,,14,,,ASC Jaraaf,US Ouakam,1,0,,,,,,,RSSSF,rsssf:sene92:214,,data entre 05/04/1992 e 07/04/1992 (a página dá só o intervalo)
+1991-92-0105,1991/92,Fase única,,14,,,ETICS de Mboro,Casa Sports,0,0,,,,,,,RSSSF,rsssf:sene92:215,,data entre 05/04/1992 e 07/04/1992 (a página dá só o intervalo)
+1991-92-0106,1991/92,Fase única,,14,,,Damels de Tivaouane,ASC La Linguère,0,0,,,,,,,RSSSF,rsssf:sene92:216,,data entre 05/04/1992 e 07/04/1992 (a página dá só o intervalo)
+1991-92-0107,1991/92,Fase única,,14,,,US Rail,Stade de Mbour,1,0,,,,,,,RSSSF,rsssf:sene92:217,,data entre 05/04/1992 e 07/04/1992 (a página dá só o intervalo)
 1991-92-0108,1991/92,Fase única,,15,1992-04-12,,SOTRAC,ASC Jeanne d'Arc,2,0,,,,,,,RSSSF,rsssf:sene92:221,,
 1991-92-0109,1991/92,Fase única,,15,1992-04-12,,AS Douanes de Dakar,US Ouakam,2,2,,,,,,,RSSSF,rsssf:sene92:222,,
 1991-92-0110,1991/92,Fase única,,15,1992-04-12,,Dial Diop SC,US Gorée,0,0,,,,,,,RSSSF,rsssf:sene92:223,,
@@ -168,13 +168,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1991-92-0113,1991/92,Fase única,,15,1992-04-12,,ASC La Linguère,Port Autonome,1,0,,,,,,,RSSSF,rsssf:sene92:226,,
 1991-92-0114,1991/92,Fase única,,15,1992-04-12,,Casa Sports,ASC Mbosse,0,0,,,,,,,RSSSF,rsssf:sene92:227,,
 1991-92-0115,1991/92,Fase única,,15,,,ETICS de Mboro,ASEC Ndiambour,,,,,emp,,,,RSSSF,rsssf:sene92:229,,empate sem placar conhecido (a página diz só que foi empate)
-1991-92-0116,1991/92,Fase única,,16,1992-04-18,,Damels de Tivaouane,AS Douanes de Dakar,0,1,,,,,,,RSSSF,rsssf:sene92:233,,
-1991-92-0117,1991/92,Fase única,,16,1992-04-18,,SOTRAC,ASC Mbosse,2,1,,,,,,,RSSSF,rsssf:sene92:234,,
-1991-92-0118,1991/92,Fase única,,16,1992-04-18,,US Rail,ASC La Linguère,0,0,,,,,,,RSSSF,rsssf:sene92:235,,
-1991-92-0119,1991/92,Fase única,,16,1992-04-18,,US Ouakam,Casa Sports,0,0,,,,,,,RSSSF,rsssf:sene92:236,,
-1991-92-0120,1991/92,Fase única,,16,1992-04-18,,Dial Diop SC,ASEC Ndiambour,0,0,,,,,,,RSSSF,rsssf:sene92:237,,
-1991-92-0121,1991/92,Fase única,,16,1992-04-18,,US Gorée,ETICS de Mboro,1,1,,,,,,,RSSSF,rsssf:sene92:238,,
-1991-92-0122,1991/92,Fase única,,16,1992-04-18,,ASC Jaraaf,Stade de Mbour,1,1,,,,,,,RSSSF,rsssf:sene92:239,,
+1991-92-0116,1991/92,Fase única,,16,,,Damels de Tivaouane,AS Douanes de Dakar,0,1,,,,,,,RSSSF,rsssf:sene92:233,,data entre 18/04/1992 e 20/04/1992 (a página dá só o intervalo)
+1991-92-0117,1991/92,Fase única,,16,,,SOTRAC,ASC Mbosse,2,1,,,,,,,RSSSF,rsssf:sene92:234,,data entre 18/04/1992 e 20/04/1992 (a página dá só o intervalo)
+1991-92-0118,1991/92,Fase única,,16,,,US Rail,ASC La Linguère,0,0,,,,,,,RSSSF,rsssf:sene92:235,,data entre 18/04/1992 e 20/04/1992 (a página dá só o intervalo)
+1991-92-0119,1991/92,Fase única,,16,,,US Ouakam,Casa Sports,0,0,,,,,,,RSSSF,rsssf:sene92:236,,data entre 18/04/1992 e 20/04/1992 (a página dá só o intervalo)
+1991-92-0120,1991/92,Fase única,,16,,,Dial Diop SC,ASEC Ndiambour,0,0,,,,,,,RSSSF,rsssf:sene92:237,,data entre 18/04/1992 e 20/04/1992 (a página dá só o intervalo)
+1991-92-0121,1991/92,Fase única,,16,,,US Gorée,ETICS de Mboro,1,1,,,,,,,RSSSF,rsssf:sene92:238,,data entre 18/04/1992 e 20/04/1992 (a página dá só o intervalo)
+1991-92-0122,1991/92,Fase única,,16,,,ASC Jaraaf,Stade de Mbour,1,1,,,,,,,RSSSF,rsssf:sene92:239,,data entre 18/04/1992 e 20/04/1992 (a página dá só o intervalo)
 1991-92-0123,1991/92,Fase única,,16,,,Port Autonome,ASC Jeanne d'Arc,,,,,vit_m,,,,RSSSF,rsssf:sene92:241,,vitória do Port Autonome sem placar conhecido (a página diz só quem venceu)
 1991-92-0124,1991/92,Fase única,,17,,,ASC Jeanne d'Arc,ASC La Linguère,,,,,vit_m,,,,RSSSF,rsssf:sene92:244,,vitória do ASC Jeanne d'Arc sem placar conhecido (a página diz só quem venceu)
 1991-92-0125,1991/92,Fase única,,17,,,AS Douanes de Dakar,US Rail,,,,,vit_m,,,,RSSSF,rsssf:sene92:245,,vitória do AS Douanes de Dakar sem placar conhecido (a página diz só quem venceu)
@@ -184,14 +184,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1991-92-0129,1991/92,Fase única,,17,,,Casa Sports,US Gorée,,,,,vit_m,,,,RSSSF,rsssf:sene92:249,,vitória do Casa Sports sem placar conhecido (a página diz só quem venceu)
 1991-92-0130,1991/92,Fase única,,17,,,US Ouakam,Dial Diop SC,,,,,emp,,,,RSSSF,rsssf:sene92:250,,empate sem placar conhecido (a página diz só que foi empate)
 1991-92-0131,1991/92,Fase única,,17,,,ASEC Ndiambour,ASC Jaraaf,,,,,vit_m,,,,RSSSF,rsssf:sene92:251,,vitória do ASEC Ndiambour sem placar conhecido (a página diz só quem venceu)
-1991-92-0132,1991/92,Fase única,,18,1992-05-02,,US Gorée,ASC Mbosse,0,0,,,,,,,RSSSF,rsssf:sene92:254,,
-1991-92-0133,1991/92,Fase única,,18,1992-05-02,,Port Autonome,Casa Sports,0,0,,,,,,,RSSSF,rsssf:sene92:255,,
-1991-92-0134,1991/92,Fase única,,18,1992-05-02,,US Ouakam,ASEC Ndiambour,0,0,,,,,,,RSSSF,rsssf:sene92:256,,
-1991-92-0135,1991/92,Fase única,,18,1992-05-02,,ASC Jaraaf,ETICS de Mboro,0,0,,,,,,,RSSSF,rsssf:sene92:257,,
-1991-92-0136,1991/92,Fase única,,18,1992-05-02,,Stade de Mbour,AS Douanes de Dakar,1,1,,,,,,,RSSSF,rsssf:sene92:258,,
-1991-92-0137,1991/92,Fase única,,18,1992-05-02,,US Rail,ASC Jeanne d'Arc,0,1,,,,,,,RSSSF,rsssf:sene92:259,,
-1991-92-0138,1991/92,Fase única,,18,1992-05-02,,Damels de Tivaouane,Dial Diop SC,0,1,,,,,,,RSSSF,rsssf:sene92:260,,
-1991-92-0139,1991/92,Fase única,,18,1992-05-02,,ASC La Linguère,SOTRAC,1,0,,,,,,,RSSSF,rsssf:sene92:261,,
+1991-92-0132,1991/92,Fase única,,18,,,US Gorée,ASC Mbosse,0,0,,,,,,,RSSSF,rsssf:sene92:254,,data entre 02/05/1992 e 03/05/1992 (a página dá só o intervalo)
+1991-92-0133,1991/92,Fase única,,18,,,Port Autonome,Casa Sports,0,0,,,,,,,RSSSF,rsssf:sene92:255,,data entre 02/05/1992 e 03/05/1992 (a página dá só o intervalo)
+1991-92-0134,1991/92,Fase única,,18,,,US Ouakam,ASEC Ndiambour,0,0,,,,,,,RSSSF,rsssf:sene92:256,,data entre 02/05/1992 e 03/05/1992 (a página dá só o intervalo)
+1991-92-0135,1991/92,Fase única,,18,,,ASC Jaraaf,ETICS de Mboro,0,0,,,,,,,RSSSF,rsssf:sene92:257,,data entre 02/05/1992 e 03/05/1992 (a página dá só o intervalo)
+1991-92-0136,1991/92,Fase única,,18,,,Stade de Mbour,AS Douanes de Dakar,1,1,,,,,,,RSSSF,rsssf:sene92:258,,data entre 02/05/1992 e 03/05/1992 (a página dá só o intervalo)
+1991-92-0137,1991/92,Fase única,,18,,,US Rail,ASC Jeanne d'Arc,0,1,,,,,,,RSSSF,rsssf:sene92:259,,data entre 02/05/1992 e 03/05/1992 (a página dá só o intervalo)
+1991-92-0138,1991/92,Fase única,,18,,,Damels de Tivaouane,Dial Diop SC,0,1,,,,,,,RSSSF,rsssf:sene92:260,,data entre 02/05/1992 e 03/05/1992 (a página dá só o intervalo)
+1991-92-0139,1991/92,Fase única,,18,,,ASC La Linguère,SOTRAC,1,0,,,,,,,RSSSF,rsssf:sene92:261,,data entre 02/05/1992 e 03/05/1992 (a página dá só o intervalo)
 1991-92-0140,1991/92,Fase única,,19,,,US Ouakam,ASC Jeanne d'Arc,,,,,vit_v,,,,RSSSF,rsssf:sene92:283,,vitória do ASC Jeanne d'Arc sem placar conhecido (a página diz só quem venceu)
 1991-92-0141,1991/92,Fase única,,19,,,US Gorée,Port Autonome,,,,,vit_v,,,,RSSSF,rsssf:sene92:284,,vitória do Port Autonome sem placar conhecido (a página diz só quem venceu)
 1991-92-0142,1991/92,Fase única,,19,,,Casa Sports,AS Douanes de Dakar,,,,,vit_v,,,,RSSSF,rsssf:sene92:285,,vitória do AS Douanes de Dakar sem placar conhecido (a página diz só quem venceu)
@@ -200,21 +200,21 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1991-92-0145,1991/92,Fase única,,19,,,Dial Diop SC,ASC La Linguère,,,,,vit_m,,,,RSSSF,rsssf:sene92:288,,vitória do Dial Diop SC sem placar conhecido (a página diz só quem venceu)
 1991-92-0146,1991/92,Fase única,,19,,,ETICS de Mboro,Damels de Tivaouane,,,,,emp,,,,RSSSF,rsssf:sene92:289,,empate sem placar conhecido (a página diz só que foi empate)
 1991-92-0147,1991/92,Fase única,,19,,,SOTRAC,US Rail,,,,,vit_m,,,,RSSSF,rsssf:sene92:290,,vitória do SOTRAC sem placar conhecido (a página diz só quem venceu)
-1991-92-0148,1991/92,Fase única,,20,1992-05-16,,Port Autonome,ETICS de Mboro,1,2,,,,,,,RSSSF,rsssf:sene92:293,,
-1991-92-0149,1991/92,Fase única,,20,1992-05-16,,ASC Jaraaf,Casa Sports,0,0,,,,,,,RSSSF,rsssf:sene92:294,,
-1991-92-0150,1991/92,Fase única,,20,1992-05-16,,AS Douanes de Dakar,ASC Mbosse,0,1,,,,,,,RSSSF,rsssf:sene92:295,,
-1991-92-0151,1991/92,Fase única,,20,1992-05-16,,ASC Jeanne d'Arc,ASEC Ndiambour,0,0,,,,,,,RSSSF,rsssf:sene92:296,,
-1991-92-0152,1991/92,Fase única,,20,1992-05-16,,US Rail,US Gorée,2,1,,,,,,,RSSSF,rsssf:sene92:297,,
-1991-92-0153,1991/92,Fase única,,20,1992-05-16,,Damels de Tivaouane,SOTRAC,2,1,,,,,,,RSSSF,rsssf:sene92:298,,
-1991-92-0154,1991/92,Fase única,,20,1992-05-16,,Stade de Mbour,Dial Diop SC,0,0,,,,,,,RSSSF,rsssf:sene92:299,,
-1991-92-0155,1991/92,Fase única,,20,1992-05-16,,ASC La Linguère,US Ouakam,0,0,,,,,,,RSSSF,rsssf:sene92:300,,
-1991-92-0156,1991/92,Fase única,,21,1992-05-22,,US Ouakam,Damels de Tivaouane,3,0,,,,,,,RSSSF,rsssf:sene92:304,,
-1991-92-0157,1991/92,Fase única,,21,1992-05-22,,Dial Diop SC,US Rail,1,0,,,,,,,RSSSF,rsssf:sene92:305,,
-1991-92-0158,1991/92,Fase única,,21,1992-05-22,,US Gorée,ASC La Linguère,0,1,,,,,,,RSSSF,rsssf:sene92:306,,
-1991-92-0159,1991/92,Fase única,,21,1992-05-22,,ASC Jaraaf,SOTRAC,1,0,,,,,,,RSSSF,rsssf:sene92:307,,
-1991-92-0160,1991/92,Fase única,,21,1992-05-22,,ETICS de Mboro,ASC Jeanne d'Arc,1,0,,,,,,,RSSSF,rsssf:sene92:308,,
-1991-92-0161,1991/92,Fase única,,21,1992-05-22,,ASC Mbosse,Port Autonome,0,0,,,,,,,RSSSF,rsssf:sene92:309,,
-1991-92-0162,1991/92,Fase única,,21,1992-05-22,,Casa Sports,Stade de Mbour,1,1,,,,,,,RSSSF,rsssf:sene92:310,,
+1991-92-0148,1991/92,Fase única,,20,,,Port Autonome,ETICS de Mboro,1,2,,,,,,,RSSSF,rsssf:sene92:293,,data entre 16/05/1992 e 17/05/1992 (a página dá só o intervalo)
+1991-92-0149,1991/92,Fase única,,20,,,ASC Jaraaf,Casa Sports,0,0,,,,,,,RSSSF,rsssf:sene92:294,,data entre 16/05/1992 e 17/05/1992 (a página dá só o intervalo)
+1991-92-0150,1991/92,Fase única,,20,,,AS Douanes de Dakar,ASC Mbosse,0,1,,,,,,,RSSSF,rsssf:sene92:295,,data entre 16/05/1992 e 17/05/1992 (a página dá só o intervalo)
+1991-92-0151,1991/92,Fase única,,20,,,ASC Jeanne d'Arc,ASEC Ndiambour,0,0,,,,,,,RSSSF,rsssf:sene92:296,,data entre 16/05/1992 e 17/05/1992 (a página dá só o intervalo)
+1991-92-0152,1991/92,Fase única,,20,,,US Rail,US Gorée,2,1,,,,,,,RSSSF,rsssf:sene92:297,,data entre 16/05/1992 e 17/05/1992 (a página dá só o intervalo)
+1991-92-0153,1991/92,Fase única,,20,,,Damels de Tivaouane,SOTRAC,2,1,,,,,,,RSSSF,rsssf:sene92:298,,data entre 16/05/1992 e 17/05/1992 (a página dá só o intervalo)
+1991-92-0154,1991/92,Fase única,,20,,,Stade de Mbour,Dial Diop SC,0,0,,,,,,,RSSSF,rsssf:sene92:299,,data entre 16/05/1992 e 17/05/1992 (a página dá só o intervalo)
+1991-92-0155,1991/92,Fase única,,20,,,ASC La Linguère,US Ouakam,0,0,,,,,,,RSSSF,rsssf:sene92:300,,data entre 16/05/1992 e 17/05/1992 (a página dá só o intervalo)
+1991-92-0156,1991/92,Fase única,,21,,,US Ouakam,Damels de Tivaouane,3,0,,,,,,,RSSSF,rsssf:sene92:304,,data entre 22/05/1992 e 23/05/1992 (a página dá só o intervalo)
+1991-92-0157,1991/92,Fase única,,21,,,Dial Diop SC,US Rail,1,0,,,,,,,RSSSF,rsssf:sene92:305,,data entre 22/05/1992 e 23/05/1992 (a página dá só o intervalo)
+1991-92-0158,1991/92,Fase única,,21,,,US Gorée,ASC La Linguère,0,1,,,,,,,RSSSF,rsssf:sene92:306,,data entre 22/05/1992 e 23/05/1992 (a página dá só o intervalo)
+1991-92-0159,1991/92,Fase única,,21,,,ASC Jaraaf,SOTRAC,1,0,,,,,,,RSSSF,rsssf:sene92:307,,data entre 22/05/1992 e 23/05/1992 (a página dá só o intervalo)
+1991-92-0160,1991/92,Fase única,,21,,,ETICS de Mboro,ASC Jeanne d'Arc,1,0,,,,,,,RSSSF,rsssf:sene92:308,,data entre 22/05/1992 e 23/05/1992 (a página dá só o intervalo)
+1991-92-0161,1991/92,Fase única,,21,,,ASC Mbosse,Port Autonome,0,0,,,,,,,RSSSF,rsssf:sene92:309,,data entre 22/05/1992 e 23/05/1992 (a página dá só o intervalo)
+1991-92-0162,1991/92,Fase única,,21,,,Casa Sports,Stade de Mbour,1,1,,,,,,,RSSSF,rsssf:sene92:310,,data entre 22/05/1992 e 23/05/1992 (a página dá só o intervalo)
 1991-92-0163,1991/92,Fase única,,21,,,ASEC Ndiambour,AS Douanes de Dakar,,,,,emp,,,,RSSSF,rsssf:sene92:312,,empate sem placar conhecido (a página diz só que foi empate)
 1991-92-0164,1991/92,Fase única,,22,,,Damels de Tivaouane,Casa Sports,,,,,emp,,,,RSSSF,rsssf:sene92:315,,empate sem placar conhecido (a página diz só que foi empate)
 1991-92-0165,1991/92,Fase única,,22,,,ASC Jeanne d'Arc,Dial Diop SC,,,,,vit_m,,,,RSSSF,rsssf:sene92:316,,vitória do ASC Jeanne d'Arc sem placar conhecido (a página diz só quem venceu)
@@ -232,22 +232,22 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1991-92-0177,1991/92,Fase única,,23,,,Stade de Mbour,Port Autonome,,,,,vit_m,,,,RSSSF,rsssf:sene92:330,,vitória do Stade de Mbour sem placar conhecido (a página diz só quem venceu)
 1991-92-0178,1991/92,Fase única,,23,,,AS Douanes de Dakar,Dial Diop SC,,,,,vit_v,,,,RSSSF,rsssf:sene92:331,,vitória do Dial Diop SC sem placar conhecido (a página diz só quem venceu)
 1991-92-0179,1991/92,Fase única,,23,,,ETICS de Mboro,SOTRAC,,,,,emp,,,,RSSSF,rsssf:sene92:332,,empate sem placar conhecido (a página diz só que foi empate)
-1991-92-0180,1991/92,Fase única,,24,1992-06-27,,Stade de Mbour,ASC Jeanne d'Arc,0,1,,,,,,,RSSSF,rsssf:sene92:335,,
-1991-92-0181,1991/92,Fase única,,24,1992-06-27,,US Rail,Port Autonome,0,0,,,,,,,RSSSF,rsssf:sene92:336,,
-1991-92-0182,1991/92,Fase única,,24,1992-06-27,,US Gorée,AS Douanes de Dakar,2,2,,,,,,,RSSSF,rsssf:sene92:337,,
-1991-92-0183,1991/92,Fase única,,24,1992-06-27,,Dial Diop SC,ASC Jaraaf,1,1,,,,,,,RSSSF,rsssf:sene92:338,,
-1991-92-0184,1991/92,Fase única,,24,1992-06-27,,US Ouakam,ETICS de Mboro,1,1,,,,,,,RSSSF,rsssf:sene92:339,,
-1991-92-0185,1991/92,Fase única,,24,1992-06-27,,Damels de Tivaouane,ASEC Ndiambour,1,2,,,,,,,RSSSF,rsssf:sene92:340,,
-1991-92-0186,1991/92,Fase única,,24,1992-06-27,,SOTRAC,Casa Sports,0,0,,,,,,,RSSSF,rsssf:sene92:341,,
-1991-92-0187,1991/92,Fase única,,24,1992-06-27,,ASC La Linguère,ASC Mbosse,0,0,,,,,,,RSSSF,rsssf:sene92:342,,
-1991-92-0188,1991/92,Fase única,,25,1992-07-01,,US Ouakam,US Gorée,0,4,,,,,,,RSSSF,rsssf:sene92:345,,
-1991-92-0189,1991/92,Fase única,,25,1992-07-01,,ETICS de Mboro,Dial Diop SC,2,0,,,,,,,RSSSF,rsssf:sene92:346,,
-1991-92-0190,1991/92,Fase única,,25,1992-07-01,,AS Douanes de Dakar,Port Autonome,0,1,,,,,,,RSSSF,rsssf:sene92:347,,
-1991-92-0191,1991/92,Fase única,,25,1992-07-01,,ASC Mbosse,ASC Jeanne d'Arc,0,0,,,,,,,RSSSF,rsssf:sene92:348,,
-1991-92-0192,1991/92,Fase única,,25,1992-07-01,,SOTRAC,Stade de Mbour,1,1,,,,,,,RSSSF,rsssf:sene92:349,,
-1991-92-0193,1991/92,Fase única,,25,1992-07-01,,ASEC Ndiambour,US Rail,1,0,,,,,,,RSSSF,rsssf:sene92:350,,
-1991-92-0194,1991/92,Fase única,,25,1992-07-01,,ASC Jaraaf,Damels de Tivaouane,4,0,,,,,,,RSSSF,rsssf:sene92:351,,
-1991-92-0195,1991/92,Fase única,,25,1992-07-01,,Casa Sports,ASC La Linguère,0,1,,,,,,,RSSSF,rsssf:sene92:352,,
+1991-92-0180,1991/92,Fase única,,24,,,Stade de Mbour,ASC Jeanne d'Arc,0,1,,,,,,,RSSSF,rsssf:sene92:335,,data entre 27/06/1992 e 28/06/1992 (a página dá só o intervalo)
+1991-92-0181,1991/92,Fase única,,24,,,US Rail,Port Autonome,0,0,,,,,,,RSSSF,rsssf:sene92:336,,data entre 27/06/1992 e 28/06/1992 (a página dá só o intervalo)
+1991-92-0182,1991/92,Fase única,,24,,,US Gorée,AS Douanes de Dakar,2,2,,,,,,,RSSSF,rsssf:sene92:337,,data entre 27/06/1992 e 28/06/1992 (a página dá só o intervalo)
+1991-92-0183,1991/92,Fase única,,24,,,Dial Diop SC,ASC Jaraaf,1,1,,,,,,,RSSSF,rsssf:sene92:338,,data entre 27/06/1992 e 28/06/1992 (a página dá só o intervalo)
+1991-92-0184,1991/92,Fase única,,24,,,US Ouakam,ETICS de Mboro,1,1,,,,,,,RSSSF,rsssf:sene92:339,,data entre 27/06/1992 e 28/06/1992 (a página dá só o intervalo)
+1991-92-0185,1991/92,Fase única,,24,,,Damels de Tivaouane,ASEC Ndiambour,1,2,,,,,,,RSSSF,rsssf:sene92:340,,data entre 27/06/1992 e 28/06/1992 (a página dá só o intervalo)
+1991-92-0186,1991/92,Fase única,,24,,,SOTRAC,Casa Sports,0,0,,,,,,,RSSSF,rsssf:sene92:341,,data entre 27/06/1992 e 28/06/1992 (a página dá só o intervalo)
+1991-92-0187,1991/92,Fase única,,24,,,ASC La Linguère,ASC Mbosse,0,0,,,,,,,RSSSF,rsssf:sene92:342,,data entre 27/06/1992 e 28/06/1992 (a página dá só o intervalo)
+1991-92-0188,1991/92,Fase única,,25,,,US Ouakam,US Gorée,0,4,,,,,,,RSSSF,rsssf:sene92:345,,data entre 01/07/1992 e 02/07/1992 (a página dá só o intervalo)
+1991-92-0189,1991/92,Fase única,,25,,,ETICS de Mboro,Dial Diop SC,2,0,,,,,,,RSSSF,rsssf:sene92:346,,data entre 01/07/1992 e 02/07/1992 (a página dá só o intervalo)
+1991-92-0190,1991/92,Fase única,,25,,,AS Douanes de Dakar,Port Autonome,0,1,,,,,,,RSSSF,rsssf:sene92:347,,data entre 01/07/1992 e 02/07/1992 (a página dá só o intervalo)
+1991-92-0191,1991/92,Fase única,,25,,,ASC Mbosse,ASC Jeanne d'Arc,0,0,,,,,,,RSSSF,rsssf:sene92:348,,data entre 01/07/1992 e 02/07/1992 (a página dá só o intervalo)
+1991-92-0192,1991/92,Fase única,,25,,,SOTRAC,Stade de Mbour,1,1,,,,,,,RSSSF,rsssf:sene92:349,,data entre 01/07/1992 e 02/07/1992 (a página dá só o intervalo)
+1991-92-0193,1991/92,Fase única,,25,,,ASEC Ndiambour,US Rail,1,0,,,,,,,RSSSF,rsssf:sene92:350,,data entre 01/07/1992 e 02/07/1992 (a página dá só o intervalo)
+1991-92-0194,1991/92,Fase única,,25,,,ASC Jaraaf,Damels de Tivaouane,4,0,,,,,,,RSSSF,rsssf:sene92:351,,data entre 01/07/1992 e 02/07/1992 (a página dá só o intervalo)
+1991-92-0195,1991/92,Fase única,,25,,,Casa Sports,ASC La Linguère,0,1,,,,,,,RSSSF,rsssf:sene92:352,,data entre 01/07/1992 e 02/07/1992 (a página dá só o intervalo)
 1991-92-0196,1991/92,Fase única,,26,,,Dial Diop SC,SOTRAC,,,,,vit_m,,,,RSSSF,rsssf:sene92:355,,vitória do Dial Diop SC sem placar conhecido (a página diz só quem venceu)
 1991-92-0197,1991/92,Fase única,,26,,,Damels de Tivaouane,US Gorée,,,,,vit_m,,,,RSSSF,rsssf:sene92:356,,vitória do Damels de Tivaouane sem placar conhecido (a página diz só quem venceu)
 1991-92-0198,1991/92,Fase única,,26,,,ASC La Linguère,ETICS de Mboro,,,,,emp,,,,RSSSF,rsssf:sene92:357,,empate sem placar conhecido (a página diz só que foi empate)
@@ -256,30 +256,30 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1991-92-0201,1991/92,Fase única,,26,,,ASC Jeanne d'Arc,Casa Sports,,,,,vit_v,,,,RSSSF,rsssf:sene92:360,,vitória do Casa Sports sem placar conhecido (a página diz só quem venceu)
 1991-92-0202,1991/92,Fase única,,26,,,AS Douanes de Dakar,ASC Jaraaf,,,,,vit_v,,,,RSSSF,rsssf:sene92:361,,vitória do ASC Jaraaf sem placar conhecido (a página diz só quem venceu)
 1991-92-0203,1991/92,Fase única,,26,,,Stade de Mbour,US Ouakam,,,,,vit_m,,,,RSSSF,rsssf:sene92:362,,vitória do Stade de Mbour sem placar conhecido (a página diz só quem venceu)
-1991-92-0204,1991/92,Fase única,,27,1992-07-12,,ASEC Ndiambour,SOTRAC,1,0,,,,,,,RSSSF,rsssf:sene92:366,,
-1991-92-0205,1991/92,Fase única,,27,1992-07-12,,US Gorée,Stade de Mbour,0,1,,,,,,,RSSSF,rsssf:sene92:367,,
-1991-92-0206,1991/92,Fase única,,27,1992-07-12,,AS Douanes de Dakar,ASC La Linguère,0,0,,,,,,,RSSSF,rsssf:sene92:368,,
-1991-92-0207,1991/92,Fase única,,27,1992-07-12,,Port Autonome,Damels de Tivaouane,3,0,,,,,,,RSSSF,rsssf:sene92:369,,
-1991-92-0208,1991/92,Fase única,,27,1992-07-12,,ASC Mbosse,ETICS de Mboro,0,1,,,,,,,RSSSF,rsssf:sene92:370,,
-1991-92-0209,1991/92,Fase única,,27,1992-07-12,,US Ouakam,US Rail,2,0,,,,,,,RSSSF,rsssf:sene92:371,,
-1991-92-0210,1991/92,Fase única,,27,1992-07-12,,Casa Sports,Dial Diop SC,2,0,,,,,,,RSSSF,rsssf:sene92:372,,
+1991-92-0204,1991/92,Fase única,,27,,,ASEC Ndiambour,SOTRAC,1,0,,,,,,,RSSSF,rsssf:sene92:366,,data entre 12/07/1992 e 14/07/1992 (a página dá só o intervalo)
+1991-92-0205,1991/92,Fase única,,27,,,US Gorée,Stade de Mbour,0,1,,,,,,,RSSSF,rsssf:sene92:367,,data entre 12/07/1992 e 14/07/1992 (a página dá só o intervalo)
+1991-92-0206,1991/92,Fase única,,27,,,AS Douanes de Dakar,ASC La Linguère,0,0,,,,,,,RSSSF,rsssf:sene92:368,,data entre 12/07/1992 e 14/07/1992 (a página dá só o intervalo)
+1991-92-0207,1991/92,Fase única,,27,,,Port Autonome,Damels de Tivaouane,3,0,,,,,,,RSSSF,rsssf:sene92:369,,data entre 12/07/1992 e 14/07/1992 (a página dá só o intervalo)
+1991-92-0208,1991/92,Fase única,,27,,,ASC Mbosse,ETICS de Mboro,0,1,,,,,,,RSSSF,rsssf:sene92:370,,data entre 12/07/1992 e 14/07/1992 (a página dá só o intervalo)
+1991-92-0209,1991/92,Fase única,,27,,,US Ouakam,US Rail,2,0,,,,,,,RSSSF,rsssf:sene92:371,,data entre 12/07/1992 e 14/07/1992 (a página dá só o intervalo)
+1991-92-0210,1991/92,Fase única,,27,,,Casa Sports,Dial Diop SC,2,0,,,,,,,RSSSF,rsssf:sene92:372,,data entre 12/07/1992 e 14/07/1992 (a página dá só o intervalo)
 1991-92-0211,1991/92,Fase única,,27,,,ASC Jaraaf,ASC Jeanne d'Arc,,,,,emp,,,,RSSSF,rsssf:sene92:374,,empate sem placar conhecido (a página diz só que foi empate)
-1991-92-0212,1991/92,Fase única,,28,1992-07-18,,ASC Jeanne d'Arc,US Gorée,1,0,,,,,,,RSSSF,rsssf:sene92:377,,
-1991-92-0213,1991/92,Fase única,,28,1992-07-18,,ASC Jaraaf,Port Autonome,0,0,,,,,,,RSSSF,rsssf:sene92:378,,
-1991-92-0214,1991/92,Fase única,,28,1992-07-18,,US Ouakam,SOTRAC,0,0,,,,,,,RSSSF,rsssf:sene92:379,,
-1991-92-0215,1991/92,Fase única,,28,1992-07-18,,Dial Diop SC,ASC Mbosse,0,0,,,,,,,RSSSF,rsssf:sene92:380,,
-1991-92-0216,1991/92,Fase única,,28,1992-07-18,,Damels de Tivaouane,US Rail,0,1,,,,,,,RSSSF,rsssf:sene92:381,,
-1991-92-0217,1991/92,Fase única,,28,1992-07-18,,ETICS de Mboro,AS Douanes de Dakar,0,0,,,,,,,RSSSF,rsssf:sene92:382,,
-1991-92-0218,1991/92,Fase única,,28,1992-07-18,,ASEC Ndiambour,Casa Sports,1,0,,,,,,,RSSSF,rsssf:sene92:383,,
-1991-92-0219,1991/92,Fase única,,28,1992-07-18,,ASC La Linguère,Stade de Mbour,0,0,,,,,,,RSSSF,rsssf:sene92:384,,
-1991-92-0220,1991/92,Fase única,,29,1992-08-01,,ASC Mbosse,ASEC Ndiambour,1,1,,,,,,,RSSSF,rsssf:sene92:387,,
-1991-92-0221,1991/92,Fase única,,29,1992-08-01,,US Gorée,SOTRAC,1,1,,,,,,,RSSSF,rsssf:sene92:388,,
-1991-92-0222,1991/92,Fase única,,29,1992-08-01,,AS Douanes de Dakar,ASC Jeanne d'Arc,0,0,,,,,,,RSSSF,rsssf:sene92:389,,
-1991-92-0223,1991/92,Fase única,,29,1992-08-01,,Port Autonome,Dial Diop SC,1,1,,,,,,,RSSSF,rsssf:sene92:390,,
-1991-92-0224,1991/92,Fase única,,29,1992-08-01,,US Ouakam,ASC Jaraaf,1,0,,,,,,,RSSSF,rsssf:sene92:391,,
-1991-92-0225,1991/92,Fase única,,29,1992-08-01,,Casa Sports,ETICS de Mboro,0,1,,,,,,,RSSSF,rsssf:sene92:392,,
-1991-92-0226,1991/92,Fase única,,29,1992-08-01,,ASC La Linguère,Damels de Tivaouane,3,0,,,,,,,RSSSF,rsssf:sene92:393,,
-1991-92-0227,1991/92,Fase única,,29,1992-08-01,,Stade de Mbour,US Rail,0,0,,,,,,,RSSSF,rsssf:sene92:394,,
+1991-92-0212,1991/92,Fase única,,28,,,ASC Jeanne d'Arc,US Gorée,1,0,,,,,,,RSSSF,rsssf:sene92:377,,data entre 18/07/1992 e 19/07/1992 (a página dá só o intervalo)
+1991-92-0213,1991/92,Fase única,,28,,,ASC Jaraaf,Port Autonome,0,0,,,,,,,RSSSF,rsssf:sene92:378,,data entre 18/07/1992 e 19/07/1992 (a página dá só o intervalo)
+1991-92-0214,1991/92,Fase única,,28,,,US Ouakam,SOTRAC,0,0,,,,,,,RSSSF,rsssf:sene92:379,,data entre 18/07/1992 e 19/07/1992 (a página dá só o intervalo)
+1991-92-0215,1991/92,Fase única,,28,,,Dial Diop SC,ASC Mbosse,0,0,,,,,,,RSSSF,rsssf:sene92:380,,data entre 18/07/1992 e 19/07/1992 (a página dá só o intervalo)
+1991-92-0216,1991/92,Fase única,,28,,,Damels de Tivaouane,US Rail,0,1,,,,,,,RSSSF,rsssf:sene92:381,,data entre 18/07/1992 e 19/07/1992 (a página dá só o intervalo)
+1991-92-0217,1991/92,Fase única,,28,,,ETICS de Mboro,AS Douanes de Dakar,0,0,,,,,,,RSSSF,rsssf:sene92:382,,data entre 18/07/1992 e 19/07/1992 (a página dá só o intervalo)
+1991-92-0218,1991/92,Fase única,,28,,,ASEC Ndiambour,Casa Sports,1,0,,,,,,,RSSSF,rsssf:sene92:383,,data entre 18/07/1992 e 19/07/1992 (a página dá só o intervalo)
+1991-92-0219,1991/92,Fase única,,28,,,ASC La Linguère,Stade de Mbour,0,0,,,,,,,RSSSF,rsssf:sene92:384,,data entre 18/07/1992 e 19/07/1992 (a página dá só o intervalo)
+1991-92-0220,1991/92,Fase única,,29,,,ASC Mbosse,ASEC Ndiambour,1,1,,,,,,,RSSSF,rsssf:sene92:387,,data entre 01/08/1992 e 02/08/1992 (a página dá só o intervalo)
+1991-92-0221,1991/92,Fase única,,29,,,US Gorée,SOTRAC,1,1,,,,,,,RSSSF,rsssf:sene92:388,,data entre 01/08/1992 e 02/08/1992 (a página dá só o intervalo)
+1991-92-0222,1991/92,Fase única,,29,,,AS Douanes de Dakar,ASC Jeanne d'Arc,0,0,,,,,,,RSSSF,rsssf:sene92:389,,data entre 01/08/1992 e 02/08/1992 (a página dá só o intervalo)
+1991-92-0223,1991/92,Fase única,,29,,,Port Autonome,Dial Diop SC,1,1,,,,,,,RSSSF,rsssf:sene92:390,,data entre 01/08/1992 e 02/08/1992 (a página dá só o intervalo)
+1991-92-0224,1991/92,Fase única,,29,,,US Ouakam,ASC Jaraaf,1,0,,,,,,,RSSSF,rsssf:sene92:391,,data entre 01/08/1992 e 02/08/1992 (a página dá só o intervalo)
+1991-92-0225,1991/92,Fase única,,29,,,Casa Sports,ETICS de Mboro,0,1,,,,,,,RSSSF,rsssf:sene92:392,,data entre 01/08/1992 e 02/08/1992 (a página dá só o intervalo)
+1991-92-0226,1991/92,Fase única,,29,,,ASC La Linguère,Damels de Tivaouane,3,0,,,,,,,RSSSF,rsssf:sene92:393,,data entre 01/08/1992 e 02/08/1992 (a página dá só o intervalo)
+1991-92-0227,1991/92,Fase única,,29,,,Stade de Mbour,US Rail,0,0,,,,,,,RSSSF,rsssf:sene92:394,,data entre 01/08/1992 e 02/08/1992 (a página dá só o intervalo)
 1991-92-0228,1991/92,Fase única,,30,1992-08-09,,ASC Jeanne d'Arc,SOTRAC,,,,,emp,,,,RSSSF,rsssf:sene92:397,,empate sem placar conhecido (a página diz só que foi empate)
 1991-92-0229,1991/92,Fase única,,30,1992-08-09,,US Ouakam,AS Douanes de Dakar,,,,,emp,,,,RSSSF,rsssf:sene92:398,,empate sem placar conhecido (a página diz só que foi empate)
 1991-92-0230,1991/92,Fase única,,30,1992-08-09,,US Gorée,Dial Diop SC,,,,,vit_m,,,,RSSSF,rsssf:sene92:399,,vitória do US Gorée sem placar conhecido (a página diz só quem venceu)
@@ -303,22 +303,22 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1992-93-0013,1992/93,Fase única,,2,,,ETICS de Mboro,US Ouakam,,,,,vit_m,,,,RSSSF,rsssf:sene93:57,,vitória do ETICS de Mboro sem placar conhecido (a página diz só quem venceu)
 1992-93-0014,1992/93,Fase única,,2,,,Stade de Mbour,ASC Jaraaf,,,,,emp,,,,RSSSF,rsssf:sene93:58,,empate sem placar conhecido (a página diz só que foi empate)
 1992-93-0015,1992/93,Fase única,,3,,,Stade de Mbour,Dial Diop SC,,,,,n/p,,,,RSSSF,rsssf:sene93:61,,"jogo anulado; desclassificado depois de dois W.O. (""All matches that Dial Diop took part were annulled"")"
-1992-93-0016,1992/93,Fase única,,4,1993-01-02,,AS Douanes de Dakar,ASC Jeanne d'Arc,2,0,,,,,,,RSSSF,rsssf:sene93:64,,
-1992-93-0017,1992/93,Fase única,,4,1993-01-02,,Dial Diop SC,US Rail,,,,,n/p,,,,RSSSF,rsssf:sene93:65,,"jogo anulado (0-4); desclassificado depois de dois W.O. (""All matches that Dial Diop took part were annulled"")"
-1992-93-0018,1992/93,Fase única,,4,1993-01-02,,Port Autonome,ASC Jaraaf,1,1,,,,,,,RSSSF,rsssf:sene93:66,,
-1992-93-0019,1992/93,Fase única,,4,1993-01-02,,ETICS de Mboro,SODEFITEX,1,2,,,,,,,RSSSF,rsssf:sene93:67,,
-1992-93-0020,1992/93,Fase única,,4,1993-01-02,,Stade de Mbour,ASEC Ndiambour,1,3,,,,,,,RSSSF,rsssf:sene93:68,,
-1992-93-0021,1992/93,Fase única,,4,1993-01-02,,ASC Mbosse,Sonacos,0,1,,,,,,,RSSSF,rsssf:sene93:69,,
-1992-93-0022,1992/93,Fase única,,4,1993-01-02,,ASC La Linguère,SOTRAC,2,0,,,,,,,RSSSF,rsssf:sene93:70,,
-1992-93-0023,1992/93,Fase única,,4,1993-01-02,,Casa Sports,US Ouakam,0,1,,,,,,,RSSSF,rsssf:sene93:71,,
-1992-93-0024,1992/93,Fase única,,5,1993-01-15,,Port Autonome,ASC La Linguère,2,1,,,,,,,RSSSF,rsssf:sene93:74,,
-1992-93-0025,1992/93,Fase única,,5,1993-01-15,,SOTRAC,Stade de Mbour,1,1,,,,,,,RSSSF,rsssf:sene93:75,,
-1992-93-0026,1992/93,Fase única,,5,1993-01-15,,ASC Jeanne d'Arc,Dial Diop SC,,,,,n/p,,,,RSSSF,rsssf:sene93:76,,"jogo anulado (1-0); desclassificado depois de dois W.O. (""All matches that Dial Diop took part were annulled"")"
-1992-93-0027,1992/93,Fase única,,5,1993-01-15,,US Rail,ASC Mbosse,3,1,,,,,,,RSSSF,rsssf:sene93:77,,
-1992-93-0028,1992/93,Fase única,,5,1993-01-15,,US Ouakam,AS Douanes de Dakar,0,0,,,,,,,RSSSF,rsssf:sene93:78,,
-1992-93-0029,1992/93,Fase única,,5,1993-01-15,,SODEFITEX,ASC Jaraaf,0,2,,,,,,,RSSSF,rsssf:sene93:79,,
-1992-93-0030,1992/93,Fase única,,5,1993-01-15,,Sonacos,ETICS de Mboro,0,0,,,,,,,RSSSF,rsssf:sene93:80,,
-1992-93-0031,1992/93,Fase única,,5,1993-01-15,,ASEC Ndiambour,Casa Sports,2,0,,,,,,,RSSSF,rsssf:sene93:81,,
+1992-93-0016,1992/93,Fase única,,4,,,AS Douanes de Dakar,ASC Jeanne d'Arc,2,0,,,,,,,RSSSF,rsssf:sene93:64,,data entre 02/01/1993 e 03/01/1993 (a página dá só o intervalo)
+1992-93-0017,1992/93,Fase única,,4,,,Dial Diop SC,US Rail,,,,,n/p,,,,RSSSF,rsssf:sene93:65,,"jogo anulado (0-4); data entre 02/01/1993 e 03/01/1993 (a página dá só o intervalo); desclassificado depois de dois W.O. (""All matches that Dial Diop took part were annulled"")"
+1992-93-0018,1992/93,Fase única,,4,,,Port Autonome,ASC Jaraaf,1,1,,,,,,,RSSSF,rsssf:sene93:66,,data entre 02/01/1993 e 03/01/1993 (a página dá só o intervalo)
+1992-93-0019,1992/93,Fase única,,4,,,ETICS de Mboro,SODEFITEX,1,2,,,,,,,RSSSF,rsssf:sene93:67,,data entre 02/01/1993 e 03/01/1993 (a página dá só o intervalo)
+1992-93-0020,1992/93,Fase única,,4,,,Stade de Mbour,ASEC Ndiambour,1,3,,,,,,,RSSSF,rsssf:sene93:68,,data entre 02/01/1993 e 03/01/1993 (a página dá só o intervalo)
+1992-93-0021,1992/93,Fase única,,4,,,ASC Mbosse,Sonacos,0,1,,,,,,,RSSSF,rsssf:sene93:69,,data entre 02/01/1993 e 03/01/1993 (a página dá só o intervalo)
+1992-93-0022,1992/93,Fase única,,4,,,ASC La Linguère,SOTRAC,2,0,,,,,,,RSSSF,rsssf:sene93:70,,data entre 02/01/1993 e 03/01/1993 (a página dá só o intervalo)
+1992-93-0023,1992/93,Fase única,,4,,,Casa Sports,US Ouakam,0,1,,,,,,,RSSSF,rsssf:sene93:71,,data entre 02/01/1993 e 03/01/1993 (a página dá só o intervalo)
+1992-93-0024,1992/93,Fase única,,5,,,Port Autonome,ASC La Linguère,2,1,,,,,,,RSSSF,rsssf:sene93:74,,data entre 15/01/1993 e 16/01/1993 (a página dá só o intervalo)
+1992-93-0025,1992/93,Fase única,,5,,,SOTRAC,Stade de Mbour,1,1,,,,,,,RSSSF,rsssf:sene93:75,,data entre 15/01/1993 e 16/01/1993 (a página dá só o intervalo)
+1992-93-0026,1992/93,Fase única,,5,,,ASC Jeanne d'Arc,Dial Diop SC,,,,,n/p,,,,RSSSF,rsssf:sene93:76,,"jogo anulado (1-0); data entre 15/01/1993 e 16/01/1993 (a página dá só o intervalo); desclassificado depois de dois W.O. (""All matches that Dial Diop took part were annulled"")"
+1992-93-0027,1992/93,Fase única,,5,,,US Rail,ASC Mbosse,3,1,,,,,,,RSSSF,rsssf:sene93:77,,data entre 15/01/1993 e 16/01/1993 (a página dá só o intervalo)
+1992-93-0028,1992/93,Fase única,,5,,,US Ouakam,AS Douanes de Dakar,0,0,,,,,,,RSSSF,rsssf:sene93:78,,data entre 15/01/1993 e 16/01/1993 (a página dá só o intervalo)
+1992-93-0029,1992/93,Fase única,,5,,,SODEFITEX,ASC Jaraaf,0,2,,,,,,,RSSSF,rsssf:sene93:79,,data entre 15/01/1993 e 16/01/1993 (a página dá só o intervalo)
+1992-93-0030,1992/93,Fase única,,5,,,Sonacos,ETICS de Mboro,0,0,,,,,,,RSSSF,rsssf:sene93:80,,data entre 15/01/1993 e 16/01/1993 (a página dá só o intervalo)
+1992-93-0031,1992/93,Fase única,,5,,,ASEC Ndiambour,Casa Sports,2,0,,,,,,,RSSSF,rsssf:sene93:81,,data entre 15/01/1993 e 16/01/1993 (a página dá só o intervalo)
 1992-93-0032,1992/93,Fase única,,6,,,SOTRAC,Port Autonome,,,,,emp,,,,RSSSF,rsssf:sene93:84,,empate sem placar conhecido (a página diz só que foi empate)
 1992-93-0033,1992/93,Fase única,,6,,,Stade de Mbour,AS Douanes de Dakar,,,,,emp,,,,RSSSF,rsssf:sene93:85,,empate sem placar conhecido (a página diz só que foi empate)
 1992-93-0034,1992/93,Fase única,,6,,,ASC La Linguère,Dial Diop SC,,,,,n/p,,,,RSSSF,rsssf:sene93:86,,"jogo anulado; desclassificado depois de dois W.O. (""All matches that Dial Diop took part were annulled"")"
@@ -335,20 +335,20 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1992-93-0045,1992/93,Fase única,,7,,,ASC Jaraaf,ASC La Linguère,,,,,vit_m,,,,RSSSF,rsssf:sene93:99,,vitória do ASC Jaraaf sem placar conhecido (a página diz só quem venceu)
 1992-93-0046,1992/93,Fase única,,7,,,AS Douanes de Dakar,ASC Mbosse,,,,,vit_m,,,,RSSSF,rsssf:sene93:100,,vitória do AS Douanes de Dakar sem placar conhecido (a página diz só quem venceu)
 1992-93-0047,1992/93,Fase única,,7,,,Dial Diop SC,Casa Sports,,,,,n/p,,,,RSSSF,rsssf:sene93:101,,"jogo anulado; desclassificado depois de dois W.O. (""All matches that Dial Diop took part were annulled"")"
-1992-93-0048,1992/93,Fase única,,8,1993-02-13,,SOTRAC,ASC Jaraaf,0,4,,,,,,,RSSSF,rsssf:sene93:104,,
-1992-93-0049,1992/93,Fase única,,8,1993-02-13,,US Ouakam,Sonacos,2,2,,,,,,,RSSSF,rsssf:sene93:105,,
-1992-93-0050,1992/93,Fase única,,8,1993-02-13,,AS Douanes de Dakar,ASEC Ndiambour,0,0,,,,,,,RSSSF,rsssf:sene93:106,,
-1992-93-0051,1992/93,Fase única,,8,1993-02-13,,Casa Sports,ASC Jeanne d'Arc,0,1,,,,,,,RSSSF,rsssf:sene93:107,,
-1992-93-0052,1992/93,Fase única,,8,1993-02-13,,ASC Mbosse,Port Autonome,0,0,,,,,,,RSSSF,rsssf:sene93:108,,
-1992-93-0053,1992/93,Fase única,,8,1993-02-13,,Stade de Mbour,US Rail,1,2,,,,,,,RSSSF,rsssf:sene93:109,,
-1992-93-0054,1992/93,Fase única,,8,1993-02-13,,ETICS de Mboro,Dial Diop SC,,,,,n/p,,,,RSSSF,rsssf:sene93:110,,"jogo anulado (1-0); desclassificado depois de dois W.O. (""All matches that Dial Diop took part were annulled"")"
-1992-93-0055,1992/93,Fase única,,8,1993-02-13,,ASC La Linguère,SODEFITEX,1,0,,,,,,,RSSSF,rsssf:sene93:111,,
-1992-93-0056,1992/93,Fase única,,10,1993-03-06,,Dial Diop SC,ASC Mbosse,,,,,n/p,,,,RSSSF,rsssf:sene93:136,,"jogo anulado (1-1); desclassificado depois de dois W.O. (""All matches that Dial Diop took part were annulled"")"
-1992-93-0057,1992/93,Fase única,,10,1993-03-06,,AS Douanes de Dakar,ASC Jaraaf,2,0,,,,,,,RSSSF,rsssf:sene93:137,,
-1992-93-0058,1992/93,Fase única,,10,1993-03-06,,Port Autonome,Sonacos,0,1,,,,,,,RSSSF,rsssf:sene93:138,,
-1992-93-0059,1992/93,Fase única,,10,1993-03-06,,SOTRAC,ASEC Ndiambour,2,0,,,,,,,RSSSF,rsssf:sene93:139,,
-1992-93-0060,1992/93,Fase única,,10,1993-03-06,,US Rail,SODEFITEX,0,0,,,,,,,RSSSF,rsssf:sene93:140,,
-1992-93-0061,1992/93,Fase única,,10,1993-03-06,,Casa Sports,ETICS de Mboro,0,0,,,,,,,RSSSF,rsssf:sene93:141,,
+1992-93-0048,1992/93,Fase única,,8,,,SOTRAC,ASC Jaraaf,0,4,,,,,,,RSSSF,rsssf:sene93:104,,data entre 13/02/1993 e 14/02/1993 (a página dá só o intervalo)
+1992-93-0049,1992/93,Fase única,,8,,,US Ouakam,Sonacos,2,2,,,,,,,RSSSF,rsssf:sene93:105,,data entre 13/02/1993 e 14/02/1993 (a página dá só o intervalo)
+1992-93-0050,1992/93,Fase única,,8,,,AS Douanes de Dakar,ASEC Ndiambour,0,0,,,,,,,RSSSF,rsssf:sene93:106,,data entre 13/02/1993 e 14/02/1993 (a página dá só o intervalo)
+1992-93-0051,1992/93,Fase única,,8,,,Casa Sports,ASC Jeanne d'Arc,0,1,,,,,,,RSSSF,rsssf:sene93:107,,data entre 13/02/1993 e 14/02/1993 (a página dá só o intervalo)
+1992-93-0052,1992/93,Fase única,,8,,,ASC Mbosse,Port Autonome,0,0,,,,,,,RSSSF,rsssf:sene93:108,,data entre 13/02/1993 e 14/02/1993 (a página dá só o intervalo)
+1992-93-0053,1992/93,Fase única,,8,,,Stade de Mbour,US Rail,1,2,,,,,,,RSSSF,rsssf:sene93:109,,data entre 13/02/1993 e 14/02/1993 (a página dá só o intervalo)
+1992-93-0054,1992/93,Fase única,,8,,,ETICS de Mboro,Dial Diop SC,,,,,n/p,,,,RSSSF,rsssf:sene93:110,,"jogo anulado (1-0); data entre 13/02/1993 e 14/02/1993 (a página dá só o intervalo); desclassificado depois de dois W.O. (""All matches that Dial Diop took part were annulled"")"
+1992-93-0055,1992/93,Fase única,,8,,,ASC La Linguère,SODEFITEX,1,0,,,,,,,RSSSF,rsssf:sene93:111,,data entre 13/02/1993 e 14/02/1993 (a página dá só o intervalo)
+1992-93-0056,1992/93,Fase única,,10,,,Dial Diop SC,ASC Mbosse,,,,,n/p,,,,RSSSF,rsssf:sene93:136,,"jogo anulado (1-1); data entre 06/03/1993 e 07/03/1993 (a página dá só o intervalo); desclassificado depois de dois W.O. (""All matches that Dial Diop took part were annulled"")"
+1992-93-0057,1992/93,Fase única,,10,,,AS Douanes de Dakar,ASC Jaraaf,2,0,,,,,,,RSSSF,rsssf:sene93:137,,data entre 06/03/1993 e 07/03/1993 (a página dá só o intervalo)
+1992-93-0058,1992/93,Fase única,,10,,,Port Autonome,Sonacos,0,1,,,,,,,RSSSF,rsssf:sene93:138,,data entre 06/03/1993 e 07/03/1993 (a página dá só o intervalo)
+1992-93-0059,1992/93,Fase única,,10,,,SOTRAC,ASEC Ndiambour,2,0,,,,,,,RSSSF,rsssf:sene93:139,,data entre 06/03/1993 e 07/03/1993 (a página dá só o intervalo)
+1992-93-0060,1992/93,Fase única,,10,,,US Rail,SODEFITEX,0,0,,,,,,,RSSSF,rsssf:sene93:140,,data entre 06/03/1993 e 07/03/1993 (a página dá só o intervalo)
+1992-93-0061,1992/93,Fase única,,10,,,Casa Sports,ETICS de Mboro,0,0,,,,,,,RSSSF,rsssf:sene93:141,,data entre 06/03/1993 e 07/03/1993 (a página dá só o intervalo)
 1992-93-0062,1992/93,Fase única,,10,1993-04-04,,ASC Jeanne d'Arc,Stade de Mbour,,,,,emp,,,,RSSSF,rsssf:sene93:143,,empate sem placar conhecido (a página diz só que foi empate)
 1992-93-0063,1992/93,Fase única,,13,1993-03-28,,Dial Diop SC,Port Autonome,,,,,n/p,,,,RSSSF,rsssf:sene93:172,,"jogo anulado (2-0); desclassificado depois de dois W.O. (""All matches that Dial Diop took part were annulled"")"
 1992-93-0064,1992/93,Fase única,,13,1993-03-28,,ASC Jeanne d'Arc,US Ouakam,5,1,,,,,,,RSSSF,rsssf:sene93:173,,
@@ -358,13 +358,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1992-93-0068,1992/93,Fase única,,13,1993-03-28,,ASC Mbosse,ASC La Linguère,1,1,,,,,,,RSSSF,rsssf:sene93:177,,
 1992-93-0069,1992/93,Fase única,,13,1993-03-28,,Casa Sports,Stade de Mbour,1,1,,,,,,,RSSSF,rsssf:sene93:178,,
 1992-93-0070,1992/93,Fase única,,13,1993-06-02,,SODEFITEX,ASEC Ndiambour,,,,,emp,,,,RSSSF,rsssf:sene93:180,,empate sem placar conhecido (a página diz só que foi empate)
-1992-93-0071,1992/93,Fase única,,14,1993-04-10,,ASC Jeanne d'Arc,SODEFITEX,0,0,,,,,,,RSSSF,rsssf:sene93:203,,
-1992-93-0072,1992/93,Fase única,,14,1993-04-10,,SOTRAC,ASC Mbosse,0,1,,,,,,,RSSSF,rsssf:sene93:204,,
-1992-93-0073,1992/93,Fase única,,14,1993-04-10,,Dial Diop SC,AS Douanes de Dakar,,,,,n/p,,,,RSSSF,rsssf:sene93:205,,"jogo anulado (1-0); desclassificado depois de dois W.O. (""All matches that Dial Diop took part were annulled"")"
-1992-93-0074,1992/93,Fase única,,14,1993-04-10,,US Ouakam,Port Autonome,1,1,,,,,,,RSSSF,rsssf:sene93:206,,
-1992-93-0075,1992/93,Fase única,,14,1993-04-10,,ASC Jaraaf,Casa Sports,2,0,,,,,,,RSSSF,rsssf:sene93:207,,
-1992-93-0076,1992/93,Fase única,,14,1993-04-10,,Stade de Mbour,ETICS de Mboro,0,0,,,,,,,RSSSF,rsssf:sene93:208,,
-1992-93-0077,1992/93,Fase única,,14,1993-04-10,,ASEC Ndiambour,Sonacos,1,0,,,,,,,RSSSF,rsssf:sene93:209,,
+1992-93-0071,1992/93,Fase única,,14,,,ASC Jeanne d'Arc,SODEFITEX,0,0,,,,,,,RSSSF,rsssf:sene93:203,,data entre 10/04/1993 e 11/04/1993 (a página dá só o intervalo)
+1992-93-0072,1992/93,Fase única,,14,,,SOTRAC,ASC Mbosse,0,1,,,,,,,RSSSF,rsssf:sene93:204,,data entre 10/04/1993 e 11/04/1993 (a página dá só o intervalo)
+1992-93-0073,1992/93,Fase única,,14,,,Dial Diop SC,AS Douanes de Dakar,,,,,n/p,,,,RSSSF,rsssf:sene93:205,,"jogo anulado (1-0); data entre 10/04/1993 e 11/04/1993 (a página dá só o intervalo); desclassificado depois de dois W.O. (""All matches that Dial Diop took part were annulled"")"
+1992-93-0074,1992/93,Fase única,,14,,,US Ouakam,Port Autonome,1,1,,,,,,,RSSSF,rsssf:sene93:206,,data entre 10/04/1993 e 11/04/1993 (a página dá só o intervalo)
+1992-93-0075,1992/93,Fase única,,14,,,ASC Jaraaf,Casa Sports,2,0,,,,,,,RSSSF,rsssf:sene93:207,,data entre 10/04/1993 e 11/04/1993 (a página dá só o intervalo)
+1992-93-0076,1992/93,Fase única,,14,,,Stade de Mbour,ETICS de Mboro,0,0,,,,,,,RSSSF,rsssf:sene93:208,,data entre 10/04/1993 e 11/04/1993 (a página dá só o intervalo)
+1992-93-0077,1992/93,Fase única,,14,,,ASEC Ndiambour,Sonacos,1,0,,,,,,,RSSSF,rsssf:sene93:209,,data entre 10/04/1993 e 11/04/1993 (a página dá só o intervalo)
 1992-93-0078,1992/93,Fase única,,15,1993-04-14,,US Ouakam,ASEC Ndiambour,0,4,,,,,,,RSSSF,rsssf:sene93:233,,
 1992-93-0079,1992/93,Fase única,,15,1993-04-14,,Dial Diop SC,ASC Jaraaf,,,,,n/p,,,,RSSSF,rsssf:sene93:234,,"jogo anulado (0-0); desclassificado depois de dois W.O. (""All matches that Dial Diop took part were annulled"")"
 1992-93-0080,1992/93,Fase única,,15,1993-04-14,,SOTRAC,ASC Jeanne d'Arc,2,1,,,,,,,RSSSF,rsssf:sene93:235,,
@@ -373,70 +373,70 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1992-93-0083,1992/93,Fase única,,15,1993-04-14,,ASC Mbosse,Stade de Mbour,2,0,,,,,,,RSSSF,rsssf:sene93:238,,
 1992-93-0084,1992/93,Fase única,,15,1993-04-14,,Casa Sports,Port Autonome,0,0,,,,,,,RSSSF,rsssf:sene93:239,,
 1992-93-0085,1992/93,Fase única,,15,1993-04-14,,SODEFITEX,Sonacos,0,1,,,,,,,RSSSF,rsssf:sene93:240,,
-1992-93-0086,1992/93,Fase única,,16,1993-04-17,,Dial Diop SC,SODEFITEX,,,,,n/p,,,,RSSSF,rsssf:sene93:243,,"jogo anulado (0-1); desclassificado depois de dois W.O. (""All matches that Dial Diop took part were annulled"")"
-1992-93-0087,1992/93,Fase única,,16,1993-04-17,,SOTRAC,Sonacos,0,1,,,,,,,RSSSF,rsssf:sene93:244,,
-1992-93-0088,1992/93,Fase única,,16,1993-04-17,,Port Autonome,ASEC Ndiambour,0,0,,,,,,,RSSSF,rsssf:sene93:245,,
-1992-93-0089,1992/93,Fase única,,16,1993-04-17,,ASC Jeanne d'Arc,US Rail,2,2,,,,,,,RSSSF,rsssf:sene93:246,,
-1992-93-0090,1992/93,Fase única,,16,1993-04-17,,ETICS de Mboro,ASC Jaraaf,0,0,,,,,,,RSSSF,rsssf:sene93:247,,
-1992-93-0091,1992/93,Fase única,,16,1993-04-17,,Stade de Mbour,ASC La Linguère,2,0,,,,,,,RSSSF,rsssf:sene93:248,,
-1992-93-0092,1992/93,Fase única,,16,1993-04-17,,ASC Mbosse,US Ouakam,1,0,,,,,,,RSSSF,rsssf:sene93:249,,
-1992-93-0093,1992/93,Fase única,,16,1993-04-17,,Casa Sports,AS Douanes de Dakar,0,1,,,,,,,RSSSF,rsssf:sene93:250,,
-1992-93-0094,1992/93,Fase única,,17,1993-05-05,,SOTRAC,Dial Diop SC,,,,,n/p,,,,RSSSF,rsssf:sene93:253,,"jogo anulado (0-0); desclassificado depois de dois W.O. (""All matches that Dial Diop took part were annulled"")"
-1992-93-0095,1992/93,Fase única,,17,1993-05-05,,AS Douanes de Dakar,ASC La Linguère,0,0,,,,,,,RSSSF,rsssf:sene93:254,,
-1992-93-0096,1992/93,Fase única,,17,1993-05-05,,US Rail,Casa Sports,0,0,,,,,,,RSSSF,rsssf:sene93:255,,
-1992-93-0097,1992/93,Fase única,,17,1993-05-05,,ASEC Ndiambour,ASC Mbosse,3,0,,,,,,,RSSSF,rsssf:sene93:256,,
-1992-93-0098,1992/93,Fase única,,17,1993-05-05,,SODEFITEX,Port Autonome,3,1,,,,,,,RSSSF,rsssf:sene93:257,,
-1992-93-0099,1992/93,Fase única,,17,1993-05-05,,Sonacos,ASC Jeanne d'Arc,0,2,,,,,,,RSSSF,rsssf:sene93:258,,
-1992-93-0100,1992/93,Fase única,,17,1993-05-05,,US Ouakam,ETICS de Mboro,1,2,,,,,,,RSSSF,rsssf:sene93:259,,
-1992-93-0101,1992/93,Fase única,,17,1993-05-05,,ASC Jaraaf,Stade de Mbour,0,1,,,,,,,RSSSF,rsssf:sene93:260,,
+1992-93-0086,1992/93,Fase única,,16,,,Dial Diop SC,SODEFITEX,,,,,n/p,,,,RSSSF,rsssf:sene93:243,,"jogo anulado (0-1); data entre 17/04/1993 e 18/04/1993 (a página dá só o intervalo); desclassificado depois de dois W.O. (""All matches that Dial Diop took part were annulled"")"
+1992-93-0087,1992/93,Fase única,,16,,,SOTRAC,Sonacos,0,1,,,,,,,RSSSF,rsssf:sene93:244,,data entre 17/04/1993 e 18/04/1993 (a página dá só o intervalo)
+1992-93-0088,1992/93,Fase única,,16,,,Port Autonome,ASEC Ndiambour,0,0,,,,,,,RSSSF,rsssf:sene93:245,,data entre 17/04/1993 e 18/04/1993 (a página dá só o intervalo)
+1992-93-0089,1992/93,Fase única,,16,,,ASC Jeanne d'Arc,US Rail,2,2,,,,,,,RSSSF,rsssf:sene93:246,,data entre 17/04/1993 e 18/04/1993 (a página dá só o intervalo)
+1992-93-0090,1992/93,Fase única,,16,,,ETICS de Mboro,ASC Jaraaf,0,0,,,,,,,RSSSF,rsssf:sene93:247,,data entre 17/04/1993 e 18/04/1993 (a página dá só o intervalo)
+1992-93-0091,1992/93,Fase única,,16,,,Stade de Mbour,ASC La Linguère,2,0,,,,,,,RSSSF,rsssf:sene93:248,,data entre 17/04/1993 e 18/04/1993 (a página dá só o intervalo)
+1992-93-0092,1992/93,Fase única,,16,,,ASC Mbosse,US Ouakam,1,0,,,,,,,RSSSF,rsssf:sene93:249,,data entre 17/04/1993 e 18/04/1993 (a página dá só o intervalo)
+1992-93-0093,1992/93,Fase única,,16,,,Casa Sports,AS Douanes de Dakar,0,1,,,,,,,RSSSF,rsssf:sene93:250,,data entre 17/04/1993 e 18/04/1993 (a página dá só o intervalo)
+1992-93-0094,1992/93,Fase única,,17,,,SOTRAC,Dial Diop SC,,,,,n/p,,,,RSSSF,rsssf:sene93:253,,"jogo anulado (0-0); data entre 05/05/1993 e 07/05/1993 (a página dá só o intervalo); desclassificado depois de dois W.O. (""All matches that Dial Diop took part were annulled"")"
+1992-93-0095,1992/93,Fase única,,17,,,AS Douanes de Dakar,ASC La Linguère,0,0,,,,,,,RSSSF,rsssf:sene93:254,,data entre 05/05/1993 e 07/05/1993 (a página dá só o intervalo)
+1992-93-0096,1992/93,Fase única,,17,,,US Rail,Casa Sports,0,0,,,,,,,RSSSF,rsssf:sene93:255,,data entre 05/05/1993 e 07/05/1993 (a página dá só o intervalo)
+1992-93-0097,1992/93,Fase única,,17,,,ASEC Ndiambour,ASC Mbosse,3,0,,,,,,,RSSSF,rsssf:sene93:256,,data entre 05/05/1993 e 07/05/1993 (a página dá só o intervalo)
+1992-93-0098,1992/93,Fase única,,17,,,SODEFITEX,Port Autonome,3,1,,,,,,,RSSSF,rsssf:sene93:257,,data entre 05/05/1993 e 07/05/1993 (a página dá só o intervalo)
+1992-93-0099,1992/93,Fase única,,17,,,Sonacos,ASC Jeanne d'Arc,0,2,,,,,,,RSSSF,rsssf:sene93:258,,data entre 05/05/1993 e 07/05/1993 (a página dá só o intervalo)
+1992-93-0100,1992/93,Fase única,,17,,,US Ouakam,ETICS de Mboro,1,2,,,,,,,RSSSF,rsssf:sene93:259,,data entre 05/05/1993 e 07/05/1993 (a página dá só o intervalo)
+1992-93-0101,1992/93,Fase única,,17,,,ASC Jaraaf,Stade de Mbour,0,1,,,,,,,RSSSF,rsssf:sene93:260,,data entre 05/05/1993 e 07/05/1993 (a página dá só o intervalo)
 1992-93-0102,1992/93,Fase única,,18,,,Dial Diop SC,Stade de Mbour,,,,,n/p,,,,RSSSF,rsssf:sene93:282,,"jogo anulado; desclassificado depois de dois W.O. (""All matches that Dial Diop took part were annulled"")"
-1992-93-0103,1992/93,Fase única,,19,1993-05-22,,ASC Jeanne d'Arc,AS Douanes de Dakar,2,1,,,,,,,RSSSF,rsssf:sene93:285,,
-1992-93-0104,1992/93,Fase única,,19,1993-05-22,,US Rail,Dial Diop SC,,,,,n/p,,,,RSSSF,rsssf:sene93:286,,"jogo anulado (0-0); desclassificado depois de dois W.O. (""All matches that Dial Diop took part were annulled"")"
-1992-93-0105,1992/93,Fase única,,19,1993-05-22,,ASC Jaraaf,Port Autonome,1,1,,,,,,,RSSSF,rsssf:sene93:287,,
-1992-93-0106,1992/93,Fase única,,19,1993-05-22,,SODEFITEX,ETICS de Mboro,0,0,,,,,,,RSSSF,rsssf:sene93:288,,
-1992-93-0107,1992/93,Fase única,,19,1993-05-22,,ASEC Ndiambour,Stade de Mbour,2,1,,,,,,,RSSSF,rsssf:sene93:289,,
-1992-93-0108,1992/93,Fase única,,19,1993-05-22,,Sonacos,ASC Mbosse,3,0,,,,,,,RSSSF,rsssf:sene93:290,,
-1992-93-0109,1992/93,Fase única,,19,1993-05-22,,SOTRAC,ASC La Linguère,2,0,,,,,,,RSSSF,rsssf:sene93:291,,
-1992-93-0110,1992/93,Fase única,,19,1993-05-22,,US Ouakam,Casa Sports,2,0,,,,,,,RSSSF,rsssf:sene93:292,,
-1992-93-0111,1992/93,Fase única,,20,1993-05-29,,ASC La Linguère,Port Autonome,1,2,,,,,,,RSSSF,rsssf:sene93:295,,
-1992-93-0112,1992/93,Fase única,,20,1993-05-29,,Stade de Mbour,SOTRAC,0,2,,,,,,,RSSSF,rsssf:sene93:296,,
-1992-93-0113,1992/93,Fase única,,20,1993-05-29,,Dial Diop SC,ASC Jeanne d'Arc,,,,,n/p,,,,RSSSF,rsssf:sene93:297,,"jogo anulado (0-1); desclassificado depois de dois W.O. (""All matches that Dial Diop took part were annulled"")"
-1992-93-0114,1992/93,Fase única,,20,1993-05-29,,ASC Mbosse,US Rail,1,0,,,,,,,RSSSF,rsssf:sene93:298,,
-1992-93-0115,1992/93,Fase única,,20,1993-05-29,,AS Douanes de Dakar,US Ouakam,2,0,,,,,,,RSSSF,rsssf:sene93:299,,
-1992-93-0116,1992/93,Fase única,,20,1993-05-29,,ASC Jaraaf,SODEFITEX,2,0,,,,,,,RSSSF,rsssf:sene93:300,,
-1992-93-0117,1992/93,Fase única,,20,1993-05-29,,ETICS de Mboro,Sonacos,0,0,,,,,,,RSSSF,rsssf:sene93:301,,
-1992-93-0118,1992/93,Fase única,,20,1993-05-29,,Casa Sports,ASEC Ndiambour,0,0,,,,,,,RSSSF,rsssf:sene93:302,,
-1992-93-0119,1992/93,Fase única,,21,1993-06-05,,Port Autonome,SOTRAC,1,0,,,,,,,RSSSF,rsssf:sene93:325,,
-1992-93-0120,1992/93,Fase única,,21,1993-06-05,,AS Douanes de Dakar,Stade de Mbour,3,1,,,,,,,RSSSF,rsssf:sene93:326,,
-1992-93-0121,1992/93,Fase única,,21,1993-06-05,,Dial Diop SC,ASC La Linguère,,,,,n/p,,,,RSSSF,rsssf:sene93:327,,"jogo anulado (0-1); desclassificado depois de dois W.O. (""All matches that Dial Diop took part were annulled"")"
-1992-93-0122,1992/93,Fase única,,21,1993-06-05,,ASC Jeanne d'Arc,ASC Mbosse,1,0,,,,,,,RSSSF,rsssf:sene93:328,,
-1992-93-0123,1992/93,Fase única,,21,1993-06-05,,US Rail,ETICS de Mboro,0,0,,,,,,,RSSSF,rsssf:sene93:329,,
-1992-93-0124,1992/93,Fase única,,21,1993-06-05,,Sonacos,Casa Sports,2,0,,,,,,,RSSSF,rsssf:sene93:330,,
-1992-93-0125,1992/93,Fase única,,21,1993-06-05,,ASEC Ndiambour,ASC Jaraaf,,,,,vit_m,,,,RSSSF,rsssf:sene93:331,,vitória do ASEC Ndiambour sem placar conhecido (a página diz só quem venceu); also reported 0-2
+1992-93-0103,1992/93,Fase única,,19,,,ASC Jeanne d'Arc,AS Douanes de Dakar,2,1,,,,,,,RSSSF,rsssf:sene93:285,,data entre 22/05/1993 e 23/05/1993 (a página dá só o intervalo)
+1992-93-0104,1992/93,Fase única,,19,,,US Rail,Dial Diop SC,,,,,n/p,,,,RSSSF,rsssf:sene93:286,,"jogo anulado (0-0); data entre 22/05/1993 e 23/05/1993 (a página dá só o intervalo); desclassificado depois de dois W.O. (""All matches that Dial Diop took part were annulled"")"
+1992-93-0105,1992/93,Fase única,,19,,,ASC Jaraaf,Port Autonome,1,1,,,,,,,RSSSF,rsssf:sene93:287,,data entre 22/05/1993 e 23/05/1993 (a página dá só o intervalo)
+1992-93-0106,1992/93,Fase única,,19,,,SODEFITEX,ETICS de Mboro,0,0,,,,,,,RSSSF,rsssf:sene93:288,,data entre 22/05/1993 e 23/05/1993 (a página dá só o intervalo)
+1992-93-0107,1992/93,Fase única,,19,,,ASEC Ndiambour,Stade de Mbour,2,1,,,,,,,RSSSF,rsssf:sene93:289,,data entre 22/05/1993 e 23/05/1993 (a página dá só o intervalo)
+1992-93-0108,1992/93,Fase única,,19,,,Sonacos,ASC Mbosse,3,0,,,,,,,RSSSF,rsssf:sene93:290,,data entre 22/05/1993 e 23/05/1993 (a página dá só o intervalo)
+1992-93-0109,1992/93,Fase única,,19,,,SOTRAC,ASC La Linguère,2,0,,,,,,,RSSSF,rsssf:sene93:291,,data entre 22/05/1993 e 23/05/1993 (a página dá só o intervalo)
+1992-93-0110,1992/93,Fase única,,19,,,US Ouakam,Casa Sports,2,0,,,,,,,RSSSF,rsssf:sene93:292,,data entre 22/05/1993 e 23/05/1993 (a página dá só o intervalo)
+1992-93-0111,1992/93,Fase única,,20,,,ASC La Linguère,Port Autonome,1,2,,,,,,,RSSSF,rsssf:sene93:295,,data entre 29/05/1993 e 30/05/1993 (a página dá só o intervalo)
+1992-93-0112,1992/93,Fase única,,20,,,Stade de Mbour,SOTRAC,0,2,,,,,,,RSSSF,rsssf:sene93:296,,data entre 29/05/1993 e 30/05/1993 (a página dá só o intervalo)
+1992-93-0113,1992/93,Fase única,,20,,,Dial Diop SC,ASC Jeanne d'Arc,,,,,n/p,,,,RSSSF,rsssf:sene93:297,,"jogo anulado (0-1); data entre 29/05/1993 e 30/05/1993 (a página dá só o intervalo); desclassificado depois de dois W.O. (""All matches that Dial Diop took part were annulled"")"
+1992-93-0114,1992/93,Fase única,,20,,,ASC Mbosse,US Rail,1,0,,,,,,,RSSSF,rsssf:sene93:298,,data entre 29/05/1993 e 30/05/1993 (a página dá só o intervalo)
+1992-93-0115,1992/93,Fase única,,20,,,AS Douanes de Dakar,US Ouakam,2,0,,,,,,,RSSSF,rsssf:sene93:299,,data entre 29/05/1993 e 30/05/1993 (a página dá só o intervalo)
+1992-93-0116,1992/93,Fase única,,20,,,ASC Jaraaf,SODEFITEX,2,0,,,,,,,RSSSF,rsssf:sene93:300,,data entre 29/05/1993 e 30/05/1993 (a página dá só o intervalo)
+1992-93-0117,1992/93,Fase única,,20,,,ETICS de Mboro,Sonacos,0,0,,,,,,,RSSSF,rsssf:sene93:301,,data entre 29/05/1993 e 30/05/1993 (a página dá só o intervalo)
+1992-93-0118,1992/93,Fase única,,20,,,Casa Sports,ASEC Ndiambour,0,0,,,,,,,RSSSF,rsssf:sene93:302,,data entre 29/05/1993 e 30/05/1993 (a página dá só o intervalo)
+1992-93-0119,1992/93,Fase única,,21,,,Port Autonome,SOTRAC,1,0,,,,,,,RSSSF,rsssf:sene93:325,,data entre 05/06/1993 e 06/06/1993 (a página dá só o intervalo)
+1992-93-0120,1992/93,Fase única,,21,,,AS Douanes de Dakar,Stade de Mbour,3,1,,,,,,,RSSSF,rsssf:sene93:326,,data entre 05/06/1993 e 06/06/1993 (a página dá só o intervalo)
+1992-93-0121,1992/93,Fase única,,21,,,Dial Diop SC,ASC La Linguère,,,,,n/p,,,,RSSSF,rsssf:sene93:327,,"jogo anulado (0-1); data entre 05/06/1993 e 06/06/1993 (a página dá só o intervalo); desclassificado depois de dois W.O. (""All matches that Dial Diop took part were annulled"")"
+1992-93-0122,1992/93,Fase única,,21,,,ASC Jeanne d'Arc,ASC Mbosse,1,0,,,,,,,RSSSF,rsssf:sene93:328,,data entre 05/06/1993 e 06/06/1993 (a página dá só o intervalo)
+1992-93-0123,1992/93,Fase única,,21,,,US Rail,ETICS de Mboro,0,0,,,,,,,RSSSF,rsssf:sene93:329,,data entre 05/06/1993 e 06/06/1993 (a página dá só o intervalo)
+1992-93-0124,1992/93,Fase única,,21,,,Sonacos,Casa Sports,2,0,,,,,,,RSSSF,rsssf:sene93:330,,data entre 05/06/1993 e 06/06/1993 (a página dá só o intervalo)
+1992-93-0125,1992/93,Fase única,,21,,,ASEC Ndiambour,ASC Jaraaf,,,,,vit_m,,,,RSSSF,rsssf:sene93:331,,vitória do ASEC Ndiambour sem placar conhecido (a página diz só quem venceu); also reported 0-2; data entre 05/06/1993 e 06/06/1993 (a página dá só o intervalo)
 1992-93-0126,1992/93,Fase única,,21,1993-06-27,,SODEFITEX,US Ouakam,,,,,vit_m,,,,RSSSF,rsssf:sene93:333,,vitória do SODEFITEX sem placar conhecido (a página diz só quem venceu)
-1992-93-0127,1992/93,Fase única,,22,1993-06-19,,SOTRAC,SODEFITEX,2,1,,,,,,,RSSSF,rsssf:sene93:355,,
-1992-93-0128,1992/93,Fase única,,22,1993-06-19,,US Ouakam,US Rail,1,1,,,,,,,RSSSF,rsssf:sene93:356,,
-1992-93-0129,1992/93,Fase única,,22,1993-06-19,,ASC Jeanne d'Arc,Port Autonome,0,0,,,,,,,RSSSF,rsssf:sene93:357,,
-1992-93-0130,1992/93,Fase única,,22,1993-06-19,,ETICS de Mboro,ASEC Ndiambour,1,1,,,,,,,RSSSF,rsssf:sene93:358,,
-1992-93-0131,1992/93,Fase única,,22,1993-06-19,,Stade de Mbour,Sonacos,2,0,,,,,,,RSSSF,rsssf:sene93:359,,
-1992-93-0132,1992/93,Fase única,,22,1993-06-19,,ASC La Linguère,ASC Jaraaf,0,0,,,,,,,RSSSF,rsssf:sene93:360,,
-1992-93-0133,1992/93,Fase única,,22,1993-06-19,,ASC Mbosse,AS Douanes de Dakar,0,1,,,,,,,RSSSF,rsssf:sene93:361,,
-1992-93-0134,1992/93,Fase única,,22,1993-06-19,,Casa Sports,Dial Diop SC,,,,,n/p,,,,RSSSF,rsssf:sene93:362,,"jogo anulado (2-0); desclassificado depois de dois W.O. (""All matches that Dial Diop took part were annulled"")"
-1992-93-0135,1992/93,Fase única,,23,1993-07-03,,ASC Jaraaf,SOTRAC,2,0,,,,,,,RSSSF,rsssf:sene93:385,,
-1992-93-0136,1992/93,Fase única,,23,1993-07-03,,Sonacos,US Ouakam,3,0,,,,,,,RSSSF,rsssf:sene93:386,,
-1992-93-0137,1992/93,Fase única,,23,1993-07-03,,ASEC Ndiambour,AS Douanes de Dakar,1,2,,,,,,,RSSSF,rsssf:sene93:387,,
-1992-93-0138,1992/93,Fase única,,23,1993-07-03,,ASC Jeanne d'Arc,Casa Sports,1,0,,,,,,,RSSSF,rsssf:sene93:388,,
-1992-93-0139,1992/93,Fase única,,23,1993-07-03,,Port Autonome,ASC Mbosse,2,0,,,,,,,RSSSF,rsssf:sene93:389,,
-1992-93-0140,1992/93,Fase única,,23,1993-07-03,,US Rail,Stade de Mbour,1,0,,,,,,,RSSSF,rsssf:sene93:390,,
-1992-93-0141,1992/93,Fase única,,23,1993-07-03,,Dial Diop SC,ETICS de Mboro,,,,,n/p,,,,RSSSF,rsssf:sene93:391,,"jogo anulado (0-2); desclassificado depois de dois W.O. (""All matches that Dial Diop took part were annulled"")"
+1992-93-0127,1992/93,Fase única,,22,,,SOTRAC,SODEFITEX,2,1,,,,,,,RSSSF,rsssf:sene93:355,,data entre 19/06/1993 e 20/06/1993 (a página dá só o intervalo)
+1992-93-0128,1992/93,Fase única,,22,,,US Ouakam,US Rail,1,1,,,,,,,RSSSF,rsssf:sene93:356,,data entre 19/06/1993 e 20/06/1993 (a página dá só o intervalo)
+1992-93-0129,1992/93,Fase única,,22,,,ASC Jeanne d'Arc,Port Autonome,0,0,,,,,,,RSSSF,rsssf:sene93:357,,data entre 19/06/1993 e 20/06/1993 (a página dá só o intervalo)
+1992-93-0130,1992/93,Fase única,,22,,,ETICS de Mboro,ASEC Ndiambour,1,1,,,,,,,RSSSF,rsssf:sene93:358,,data entre 19/06/1993 e 20/06/1993 (a página dá só o intervalo)
+1992-93-0131,1992/93,Fase única,,22,,,Stade de Mbour,Sonacos,2,0,,,,,,,RSSSF,rsssf:sene93:359,,data entre 19/06/1993 e 20/06/1993 (a página dá só o intervalo)
+1992-93-0132,1992/93,Fase única,,22,,,ASC La Linguère,ASC Jaraaf,0,0,,,,,,,RSSSF,rsssf:sene93:360,,data entre 19/06/1993 e 20/06/1993 (a página dá só o intervalo)
+1992-93-0133,1992/93,Fase única,,22,,,ASC Mbosse,AS Douanes de Dakar,0,1,,,,,,,RSSSF,rsssf:sene93:361,,data entre 19/06/1993 e 20/06/1993 (a página dá só o intervalo)
+1992-93-0134,1992/93,Fase única,,22,,,Casa Sports,Dial Diop SC,,,,,n/p,,,,RSSSF,rsssf:sene93:362,,"jogo anulado (2-0); data entre 19/06/1993 e 20/06/1993 (a página dá só o intervalo); desclassificado depois de dois W.O. (""All matches that Dial Diop took part were annulled"")"
+1992-93-0135,1992/93,Fase única,,23,,,ASC Jaraaf,SOTRAC,2,0,,,,,,,RSSSF,rsssf:sene93:385,,data entre 03/07/1993 e 04/07/1993 (a página dá só o intervalo)
+1992-93-0136,1992/93,Fase única,,23,,,Sonacos,US Ouakam,3,0,,,,,,,RSSSF,rsssf:sene93:386,,data entre 03/07/1993 e 04/07/1993 (a página dá só o intervalo)
+1992-93-0137,1992/93,Fase única,,23,,,ASEC Ndiambour,AS Douanes de Dakar,1,2,,,,,,,RSSSF,rsssf:sene93:387,,data entre 03/07/1993 e 04/07/1993 (a página dá só o intervalo)
+1992-93-0138,1992/93,Fase única,,23,,,ASC Jeanne d'Arc,Casa Sports,1,0,,,,,,,RSSSF,rsssf:sene93:388,,data entre 03/07/1993 e 04/07/1993 (a página dá só o intervalo)
+1992-93-0139,1992/93,Fase única,,23,,,Port Autonome,ASC Mbosse,2,0,,,,,,,RSSSF,rsssf:sene93:389,,data entre 03/07/1993 e 04/07/1993 (a página dá só o intervalo)
+1992-93-0140,1992/93,Fase única,,23,,,US Rail,Stade de Mbour,1,0,,,,,,,RSSSF,rsssf:sene93:390,,data entre 03/07/1993 e 04/07/1993 (a página dá só o intervalo)
+1992-93-0141,1992/93,Fase única,,23,,,Dial Diop SC,ETICS de Mboro,,,,,n/p,,,,RSSSF,rsssf:sene93:391,,"jogo anulado (0-2); data entre 03/07/1993 e 04/07/1993 (a página dá só o intervalo); desclassificado depois de dois W.O. (""All matches that Dial Diop took part were annulled"")"
 1992-93-0142,1992/93,Fase única,,25,,,ASC Mbosse,Dial Diop SC,,,,,n/p,,,,RSSSF,rsssf:sene93:417,,"jogo anulado; desclassificado depois de dois W.O. (""All matches that Dial Diop took part were annulled"")"
-1992-93-0143,1992/93,Fase única,,28,1993-08-11,,Port Autonome,Dial Diop SC,,,,,n/p,,,,RSSSF,rsssf:sene93:432,,"jogo anulado (3-0); desclassificado depois de dois W.O. (""All matches that Dial Diop took part were annulled"")"
-1992-93-0144,1992/93,Fase única,,28,1993-08-11,,US Ouakam,ASC Jeanne d'Arc,2,2,,,,,,,RSSSF,rsssf:sene93:433,,
-1992-93-0145,1992/93,Fase única,,28,1993-08-11,,US Rail,ASC Jaraaf,0,1,,,,,,,RSSSF,rsssf:sene93:434,,
-1992-93-0146,1992/93,Fase única,,28,1993-08-11,,SOTRAC,ETICS de Mboro,0,0,,,,,,,RSSSF,rsssf:sene93:435,,
-1992-93-0147,1992/93,Fase única,,28,1993-08-11,,AS Douanes de Dakar,Sonacos,1,0,,,,,,,RSSSF,rsssf:sene93:436,,
-1992-93-0148,1992/93,Fase única,,28,1993-08-11,,ASC La Linguère,ASC Mbosse,0,0,,,,,,,RSSSF,rsssf:sene93:437,,
-1992-93-0149,1992/93,Fase única,,28,1993-08-11,,Stade de Mbour,Casa Sports,2,0,,,,,,,RSSSF,rsssf:sene93:438,,
+1992-93-0143,1992/93,Fase única,,28,,,Port Autonome,Dial Diop SC,,,,,n/p,,,,RSSSF,rsssf:sene93:432,,"jogo anulado (3-0); data entre 11/08/1993 e 12/08/1993 (a página dá só o intervalo); desclassificado depois de dois W.O. (""All matches that Dial Diop took part were annulled"")"
+1992-93-0144,1992/93,Fase única,,28,,,US Ouakam,ASC Jeanne d'Arc,2,2,,,,,,,RSSSF,rsssf:sene93:433,,data entre 11/08/1993 e 12/08/1993 (a página dá só o intervalo)
+1992-93-0145,1992/93,Fase única,,28,,,US Rail,ASC Jaraaf,0,1,,,,,,,RSSSF,rsssf:sene93:434,,data entre 11/08/1993 e 12/08/1993 (a página dá só o intervalo)
+1992-93-0146,1992/93,Fase única,,28,,,SOTRAC,ETICS de Mboro,0,0,,,,,,,RSSSF,rsssf:sene93:435,,data entre 11/08/1993 e 12/08/1993 (a página dá só o intervalo)
+1992-93-0147,1992/93,Fase única,,28,,,AS Douanes de Dakar,Sonacos,1,0,,,,,,,RSSSF,rsssf:sene93:436,,data entre 11/08/1993 e 12/08/1993 (a página dá só o intervalo)
+1992-93-0148,1992/93,Fase única,,28,,,ASC La Linguère,ASC Mbosse,0,0,,,,,,,RSSSF,rsssf:sene93:437,,data entre 11/08/1993 e 12/08/1993 (a página dá só o intervalo)
+1992-93-0149,1992/93,Fase única,,28,,,Stade de Mbour,Casa Sports,2,0,,,,,,,RSSSF,rsssf:sene93:438,,data entre 11/08/1993 e 12/08/1993 (a página dá só o intervalo)
 1992-93-0150,1992/93,Fase única,,29,1993-08-15,,SODEFITEX,ASC Jeanne d'Arc,0,1,,,,,,,RSSSF,rsssf:sene93:462,,
 1992-93-0151,1992/93,Fase única,,29,1993-08-15,,ASC Mbosse,SOTRAC,0,2,,,,,,,RSSSF,rsssf:sene93:463,,
 1992-93-0152,1992/93,Fase única,,29,1993-08-15,,AS Douanes de Dakar,Dial Diop SC,,,,,n/p,,,,RSSSF,rsssf:sene93:464,,"jogo anulado (1-0); desclassificado depois de dois W.O. (""All matches that Dial Diop took part were annulled"")"
@@ -472,22 +472,22 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1995-0006,1995,Primeira fase,B,1,,,Port Autonome,ASFA,,,,,emp,,,,RSSSF,rsssf:sene95:55,,empate sem placar conhecido (a página diz só que foi empate)
 1995-0007,1995,Primeira fase,B,1,,,ASEC Ndiambour,Stade de Mbour,,,,,emp,,,,RSSSF,rsssf:sene95:56,,empate sem placar conhecido (a página diz só que foi empate)
 1995-0008,1995,Primeira fase,B,1,,,ER Guet-Ndarou,ASC La Linguère,,,,,vit_m,,,,RSSSF,rsssf:sene95:57,,vitória do ER Guet-Ndarou sem placar conhecido (a página diz só quem venceu)
-1995-0009,1995,Primeira fase,A,2,1995-01-21,,ASC Jaraaf,US Rail,3,3,,,,,,,RSSSF,rsssf:sene95:62,,
-1995-0010,1995,Primeira fase,A,2,1995-01-21,,ETICS de Mboro,US Ouakam,1,3,,,,,,,RSSSF,rsssf:sene95:63,,
-1995-0011,1995,Primeira fase,A,2,1995-01-21,,ASC Diamono,ASC Jeanne d'Arc,0,0,,,,,,,RSSSF,rsssf:sene95:64,,
-1995-0012,1995,Primeira fase,A,2,1995-01-21,,Espoirs de Bignona,Sonacos,0,1,,,,,,,RSSSF,rsssf:sene95:65,,
-1995-0013,1995,Primeira fase,B,2,1995-01-21,,ASFA,AS Douanes de Dakar,1,0,,,,,,,RSSSF,rsssf:sene95:68,,
-1995-0014,1995,Primeira fase,B,2,1995-01-21,,Port Autonome,ASC La Linguère,0,0,,,,,,,RSSSF,rsssf:sene95:69,,
-1995-0015,1995,Primeira fase,B,2,1995-01-21,,US Gorée,ASEC Ndiambour,0,2,,,,,,,RSSSF,rsssf:sene95:70,,
-1995-0016,1995,Primeira fase,B,2,1995-01-21,,CSS Richard-Toll,ER Guet-Ndarou,3,1,,,,,,,RSSSF,rsssf:sene95:71,,
-1995-0017,1995,Primeira fase,A,3,1995-01-28,,Sonacos,ASC Jaraaf,0,1,,,,,,,RSSSF,rsssf:sene95:77,,
+1995-0009,1995,Primeira fase,A,2,,,ASC Jaraaf,US Rail,3,3,,,,,,,RSSSF,rsssf:sene95:62,,data entre 21/01/1995 e 22/01/1995 (a página dá só o intervalo)
+1995-0010,1995,Primeira fase,A,2,,,ETICS de Mboro,US Ouakam,1,3,,,,,,,RSSSF,rsssf:sene95:63,,data entre 21/01/1995 e 22/01/1995 (a página dá só o intervalo)
+1995-0011,1995,Primeira fase,A,2,,,ASC Diamono,ASC Jeanne d'Arc,0,0,,,,,,,RSSSF,rsssf:sene95:64,,data entre 21/01/1995 e 22/01/1995 (a página dá só o intervalo)
+1995-0012,1995,Primeira fase,A,2,,,Espoirs de Bignona,Sonacos,0,1,,,,,,,RSSSF,rsssf:sene95:65,,data entre 21/01/1995 e 22/01/1995 (a página dá só o intervalo)
+1995-0013,1995,Primeira fase,B,2,,,ASFA,AS Douanes de Dakar,1,0,,,,,,,RSSSF,rsssf:sene95:68,,data entre 21/01/1995 e 22/01/1995 (a página dá só o intervalo)
+1995-0014,1995,Primeira fase,B,2,,,Port Autonome,ASC La Linguère,0,0,,,,,,,RSSSF,rsssf:sene95:69,,data entre 21/01/1995 e 22/01/1995 (a página dá só o intervalo)
+1995-0015,1995,Primeira fase,B,2,,,US Gorée,ASEC Ndiambour,0,2,,,,,,,RSSSF,rsssf:sene95:70,,data entre 21/01/1995 e 22/01/1995 (a página dá só o intervalo)
+1995-0016,1995,Primeira fase,B,2,,,CSS Richard-Toll,ER Guet-Ndarou,3,1,,,,,,,RSSSF,rsssf:sene95:71,,data entre 21/01/1995 e 22/01/1995 (a página dá só o intervalo)
+1995-0017,1995,Primeira fase,A,3,,,Sonacos,ASC Jaraaf,0,1,,,,,,,RSSSF,rsssf:sene95:77,,data entre 28/01/1995 e 29/01/1995 (a página dá só o intervalo)
 1995-0018,1995,Primeira fase,A,3,1995-02-22,,ASC Jeanne d'Arc,ETICS de Mboro,,,,,vit_v,,,,RSSSF,rsssf:sene95:79,,vitória do ETICS de Mboro sem placar conhecido (a página diz só quem venceu)
 1995-0019,1995,Primeira fase,A,3,1995-02-22,,US Ouakam,Espoirs de Bignona,,,,,emp,,,,RSSSF,rsssf:sene95:80,,empate sem placar conhecido (a página diz só que foi empate)
 1995-0020,1995,Primeira fase,A,3,1995-03-15,,SODEFITEX,ASC Diamono,,,,,emp,,,,RSSSF,rsssf:sene95:82,,empate sem placar conhecido (a página diz só que foi empate)
-1995-0021,1995,Primeira fase,B,3,1995-01-28,,Stade de Mbour,Port Autonome,0,0,,,,,,,RSSSF,rsssf:sene95:86,,
-1995-0022,1995,Primeira fase,B,3,1995-01-28,,ASEC Ndiambour,ER Guet-Ndarou,2,0,,,,,,,RSSSF,rsssf:sene95:87,,
-1995-0023,1995,Primeira fase,B,3,1995-01-28,,ASC La Linguère,US Gorée,2,1,,,,,,,RSSSF,rsssf:sene95:88,,
-1995-0024,1995,Primeira fase,B,3,1995-01-28,,CSS Richard-Toll,ASFA,0,0,,,,,,,RSSSF,rsssf:sene95:89,,
+1995-0021,1995,Primeira fase,B,3,,,Stade de Mbour,Port Autonome,0,0,,,,,,,RSSSF,rsssf:sene95:86,,data entre 28/01/1995 e 29/01/1995 (a página dá só o intervalo)
+1995-0022,1995,Primeira fase,B,3,,,ASEC Ndiambour,ER Guet-Ndarou,2,0,,,,,,,RSSSF,rsssf:sene95:87,,data entre 28/01/1995 e 29/01/1995 (a página dá só o intervalo)
+1995-0023,1995,Primeira fase,B,3,,,ASC La Linguère,US Gorée,2,1,,,,,,,RSSSF,rsssf:sene95:88,,data entre 28/01/1995 e 29/01/1995 (a página dá só o intervalo)
+1995-0024,1995,Primeira fase,B,3,,,CSS Richard-Toll,ASFA,0,0,,,,,,,RSSSF,rsssf:sene95:89,,data entre 28/01/1995 e 29/01/1995 (a página dá só o intervalo)
 1995-0025,1995,Primeira fase,A,4,,,ASC Jaraaf,ASC Jeanne d'Arc,3,1,,,,,,,RSSSF,rsssf:sene95:94,,
 1995-0026,1995,Primeira fase,A,4,,,Espoirs de Bignona,ASC Diamono,,,,,vit_m,,,,RSSSF,rsssf:sene95:95,,vitória do Espoirs de Bignona sem placar conhecido (a página diz só quem venceu)
 1995-0027,1995,Primeira fase,A,4,,,US Rail,Sonacos,,,,,vit_m,,,,RSSSF,rsssf:sene95:96,,vitória do US Rail sem placar conhecido (a página diz só quem venceu)
@@ -496,22 +496,22 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1995-0030,1995,Primeira fase,B,4,,,US Gorée,Stade de Mbour,,,,,emp,,,,RSSSF,rsssf:sene95:101,,empate sem placar conhecido (a página diz só que foi empate)
 1995-0031,1995,Primeira fase,B,4,,,ASFA,ASC La Linguère,,,,,vit_m,,,,RSSSF,rsssf:sene95:102,,vitória do ASFA sem placar conhecido (a página diz só quem venceu)
 1995-0032,1995,Primeira fase,B,4,,,AS Douanes de Dakar,CSS Richard-Toll,,,,,emp,,,,RSSSF,rsssf:sene95:103,,empate sem placar conhecido (a página diz só que foi empate)
-1995-0033,1995,Primeira fase,A,5,1995-02-10,,ASC Jeanne d'Arc,US Ouakam,0,1,,,,,,,RSSSF,rsssf:sene95:108,,
-1995-0034,1995,Primeira fase,A,5,1995-02-10,,ETICS de Mboro,ASC Jaraaf,0,0,,,,,,,RSSSF,rsssf:sene95:109,,
-1995-0035,1995,Primeira fase,A,5,1995-02-10,,ASC Diamono,US Rail,0,0,,,,,,,RSSSF,rsssf:sene95:110,,
-1995-0036,1995,Primeira fase,A,5,1995-02-10,,SODEFITEX,Sonacos,2,0,,,,,,,RSSSF,rsssf:sene95:111,,
-1995-0037,1995,Primeira fase,B,5,1995-02-10,,US Gorée,ASFA,0,0,,,,,,,RSSSF,rsssf:sene95:114,,
-1995-0038,1995,Primeira fase,B,5,1995-02-10,,AS Douanes de Dakar,Port Autonome,1,2,,,,,,,RSSSF,rsssf:sene95:115,,
-1995-0039,1995,Primeira fase,B,5,1995-02-10,,Stade de Mbour,CSS Richard-Toll,1,2,,,,,,,RSSSF,rsssf:sene95:116,,
-1995-0040,1995,Primeira fase,B,5,1995-02-10,,ASC La Linguère,ASEC Ndiambour,0,1,,,,,,,RSSSF,rsssf:sene95:117,,
-1995-0041,1995,Primeira fase,A,6,1995-02-18,,US Ouakam,ASC Diamono,0,1,,,,,,,RSSSF,rsssf:sene95:122,,
-1995-0042,1995,Primeira fase,A,6,1995-02-18,,ASC Jeanne d'Arc,SODEFITEX,1,0,,,,,,,RSSSF,rsssf:sene95:123,,
-1995-0043,1995,Primeira fase,A,6,1995-02-18,,US Rail,Espoirs de Bignona,0,0,,,,,,,RSSSF,rsssf:sene95:124,,
-1995-0044,1995,Primeira fase,A,6,1995-02-18,,Sonacos,ETICS de Mboro,0,0,,,,,,,RSSSF,rsssf:sene95:125,,
-1995-0045,1995,Primeira fase,B,6,1995-02-18,,AS Douanes de Dakar,ER Guet-Ndarou,4,0,,,,,,,RSSSF,rsssf:sene95:128,,
-1995-0046,1995,Primeira fase,B,6,1995-02-18,,ASEC Ndiambour,Port Autonome,0,0,,,,,,,RSSSF,rsssf:sene95:129,,
-1995-0047,1995,Primeira fase,B,6,1995-02-18,,ASC La Linguère,Stade de Mbour,1,0,,,,,,,RSSSF,rsssf:sene95:130,,
-1995-0048,1995,Primeira fase,B,6,1995-02-18,,CSS Richard-Toll,US Gorée,0,0,,,,,,,RSSSF,rsssf:sene95:131,,
+1995-0033,1995,Primeira fase,A,5,,,ASC Jeanne d'Arc,US Ouakam,0,1,,,,,,,RSSSF,rsssf:sene95:108,,data entre 10/02/1995 e 12/02/1995 (a página dá só o intervalo)
+1995-0034,1995,Primeira fase,A,5,,,ETICS de Mboro,ASC Jaraaf,0,0,,,,,,,RSSSF,rsssf:sene95:109,,data entre 10/02/1995 e 12/02/1995 (a página dá só o intervalo)
+1995-0035,1995,Primeira fase,A,5,,,ASC Diamono,US Rail,0,0,,,,,,,RSSSF,rsssf:sene95:110,,data entre 10/02/1995 e 12/02/1995 (a página dá só o intervalo)
+1995-0036,1995,Primeira fase,A,5,,,SODEFITEX,Sonacos,2,0,,,,,,,RSSSF,rsssf:sene95:111,,data entre 10/02/1995 e 12/02/1995 (a página dá só o intervalo)
+1995-0037,1995,Primeira fase,B,5,,,US Gorée,ASFA,0,0,,,,,,,RSSSF,rsssf:sene95:114,,data entre 10/02/1995 e 12/02/1995 (a página dá só o intervalo)
+1995-0038,1995,Primeira fase,B,5,,,AS Douanes de Dakar,Port Autonome,1,2,,,,,,,RSSSF,rsssf:sene95:115,,data entre 10/02/1995 e 12/02/1995 (a página dá só o intervalo)
+1995-0039,1995,Primeira fase,B,5,,,Stade de Mbour,CSS Richard-Toll,1,2,,,,,,,RSSSF,rsssf:sene95:116,,data entre 10/02/1995 e 12/02/1995 (a página dá só o intervalo)
+1995-0040,1995,Primeira fase,B,5,,,ASC La Linguère,ASEC Ndiambour,0,1,,,,,,,RSSSF,rsssf:sene95:117,,data entre 10/02/1995 e 12/02/1995 (a página dá só o intervalo)
+1995-0041,1995,Primeira fase,A,6,,,US Ouakam,ASC Diamono,0,1,,,,,,,RSSSF,rsssf:sene95:122,,data entre 18/02/1995 e 19/02/1995 (a página dá só o intervalo)
+1995-0042,1995,Primeira fase,A,6,,,ASC Jeanne d'Arc,SODEFITEX,1,0,,,,,,,RSSSF,rsssf:sene95:123,,data entre 18/02/1995 e 19/02/1995 (a página dá só o intervalo)
+1995-0043,1995,Primeira fase,A,6,,,US Rail,Espoirs de Bignona,0,0,,,,,,,RSSSF,rsssf:sene95:124,,data entre 18/02/1995 e 19/02/1995 (a página dá só o intervalo)
+1995-0044,1995,Primeira fase,A,6,,,Sonacos,ETICS de Mboro,0,0,,,,,,,RSSSF,rsssf:sene95:125,,data entre 18/02/1995 e 19/02/1995 (a página dá só o intervalo)
+1995-0045,1995,Primeira fase,B,6,,,AS Douanes de Dakar,ER Guet-Ndarou,4,0,,,,,,,RSSSF,rsssf:sene95:128,,data entre 18/02/1995 e 19/02/1995 (a página dá só o intervalo)
+1995-0046,1995,Primeira fase,B,6,,,ASEC Ndiambour,Port Autonome,0,0,,,,,,,RSSSF,rsssf:sene95:129,,data entre 18/02/1995 e 19/02/1995 (a página dá só o intervalo)
+1995-0047,1995,Primeira fase,B,6,,,ASC La Linguère,Stade de Mbour,1,0,,,,,,,RSSSF,rsssf:sene95:130,,data entre 18/02/1995 e 19/02/1995 (a página dá só o intervalo)
+1995-0048,1995,Primeira fase,B,6,,,CSS Richard-Toll,US Gorée,0,0,,,,,,,RSSSF,rsssf:sene95:131,,data entre 18/02/1995 e 19/02/1995 (a página dá só o intervalo)
 1995-0049,1995,Primeira fase,A,7,1995-02-26,,ETICS de Mboro,ASC Diamono,1,0,,,,,,,RSSSF,rsssf:sene95:136,,
 1995-0050,1995,Primeira fase,A,7,1995-02-26,,Sonacos,US Ouakam,0,2,,,,,,,RSSSF,rsssf:sene95:137,,
 1995-0051,1995,Primeira fase,A,7,1995-02-26,,Espoirs de Bignona,ASC Jaraaf,1,0,,,,,,,RSSSF,rsssf:sene95:138,,
@@ -528,22 +528,22 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1995-0062,1995,Primeira fase,B,8,1995-03-05,,AS Douanes de Dakar,ASC La Linguère,0,0,,,,,,,RSSSF,rsssf:sene95:157,,
 1995-0063,1995,Primeira fase,B,8,1995-03-05,,Port Autonome,CSS Richard-Toll,0,0,,,,,,,RSSSF,rsssf:sene95:158,,
 1995-0064,1995,Primeira fase,B,8,1995-03-05,,Stade de Mbour,ER Guet-Ndarou,0,0,,,,,,,RSSSF,rsssf:sene95:159,,
-1995-0065,1995,Primeira fase,A,9,1995-03-11,,US Ouakam,US Rail,2,1,,,,,,,RSSSF,rsssf:sene95:164,,
-1995-0066,1995,Primeira fase,A,9,1995-03-11,,ASC Jaraaf,SODEFITEX,1,1,,,,,,,RSSSF,rsssf:sene95:165,,
-1995-0067,1995,Primeira fase,A,9,1995-03-11,,Sonacos,ASC Jeanne d'Arc,2,0,,,,,,,RSSSF,rsssf:sene95:166,,
-1995-0068,1995,Primeira fase,A,9,1995-03-11,,Espoirs de Bignona,ETICS de Mboro,0,1,,,,,,,RSSSF,rsssf:sene95:167,,
-1995-0069,1995,Primeira fase,B,9,1995-03-11,,ASFA,Stade de Mbour,0,0,,,,,,,RSSSF,rsssf:sene95:170,,
-1995-0070,1995,Primeira fase,B,9,1995-03-11,,ASEC Ndiambour,AS Douanes de Dakar,0,0,,,,,,,RSSSF,rsssf:sene95:171,,
-1995-0071,1995,Primeira fase,B,9,1995-03-11,,ER Guet-Ndarou,US Gorée,1,0,,,,,,,RSSSF,rsssf:sene95:172,,
-1995-0072,1995,Primeira fase,B,9,1995-03-11,,CSS Richard-Toll,ASC La Linguère,1,0,,,,,,,RSSSF,rsssf:sene95:173,,
-1995-0073,1995,Primeira fase,A,10,1995-03-18,,ASC Jaraaf,ASC Diamono,1,0,,,,,,,RSSSF,rsssf:sene95:178,,
-1995-0074,1995,Primeira fase,A,10,1995-03-18,,ETICS de Mboro,US Rail,0,0,,,,,,,RSSSF,rsssf:sene95:179,,
-1995-0075,1995,Primeira fase,A,10,1995-03-18,,Espoirs de Bignona,ASC Jeanne d'Arc,2,0,,,,,,,RSSSF,rsssf:sene95:180,,
-1995-0076,1995,Primeira fase,A,10,1995-03-18,,SODEFITEX,US Ouakam,0,0,,,awd,,,,RSSSF,rsssf:sene95:181,,decidido fora de campo; ? 2-0 awarded; originally 0-0
-1995-0077,1995,Primeira fase,B,10,1995-03-18,,US Gorée,AS Douanes de Dakar,2,1,,,,,,,RSSSF,rsssf:sene95:184,,
-1995-0078,1995,Primeira fase,B,10,1995-03-18,,ASFA,Port Autonome,1,1,,,,,,,RSSSF,rsssf:sene95:185,,
-1995-0079,1995,Primeira fase,B,10,1995-03-18,,Stade de Mbour,ASEC Ndiambour,0,0,,,,,,,RSSSF,rsssf:sene95:186,,
-1995-0080,1995,Primeira fase,B,10,1995-03-18,,ASC La Linguère,ER Guet-Ndarou,1,0,,,,,,,RSSSF,rsssf:sene95:187,,
+1995-0065,1995,Primeira fase,A,9,,,US Ouakam,US Rail,2,1,,,,,,,RSSSF,rsssf:sene95:164,,data entre 11/03/1995 e 12/03/1995 (a página dá só o intervalo)
+1995-0066,1995,Primeira fase,A,9,,,ASC Jaraaf,SODEFITEX,1,1,,,,,,,RSSSF,rsssf:sene95:165,,data entre 11/03/1995 e 12/03/1995 (a página dá só o intervalo)
+1995-0067,1995,Primeira fase,A,9,,,Sonacos,ASC Jeanne d'Arc,2,0,,,,,,,RSSSF,rsssf:sene95:166,,data entre 11/03/1995 e 12/03/1995 (a página dá só o intervalo)
+1995-0068,1995,Primeira fase,A,9,,,Espoirs de Bignona,ETICS de Mboro,0,1,,,,,,,RSSSF,rsssf:sene95:167,,data entre 11/03/1995 e 12/03/1995 (a página dá só o intervalo)
+1995-0069,1995,Primeira fase,B,9,,,ASFA,Stade de Mbour,0,0,,,,,,,RSSSF,rsssf:sene95:170,,data entre 11/03/1995 e 12/03/1995 (a página dá só o intervalo)
+1995-0070,1995,Primeira fase,B,9,,,ASEC Ndiambour,AS Douanes de Dakar,0,0,,,,,,,RSSSF,rsssf:sene95:171,,data entre 11/03/1995 e 12/03/1995 (a página dá só o intervalo)
+1995-0071,1995,Primeira fase,B,9,,,ER Guet-Ndarou,US Gorée,1,0,,,,,,,RSSSF,rsssf:sene95:172,,data entre 11/03/1995 e 12/03/1995 (a página dá só o intervalo)
+1995-0072,1995,Primeira fase,B,9,,,CSS Richard-Toll,ASC La Linguère,1,0,,,,,,,RSSSF,rsssf:sene95:173,,data entre 11/03/1995 e 12/03/1995 (a página dá só o intervalo)
+1995-0073,1995,Primeira fase,A,10,,,ASC Jaraaf,ASC Diamono,1,0,,,,,,,RSSSF,rsssf:sene95:178,,data entre 18/03/1995 e 19/03/1995 (a página dá só o intervalo)
+1995-0074,1995,Primeira fase,A,10,,,ETICS de Mboro,US Rail,0,0,,,,,,,RSSSF,rsssf:sene95:179,,data entre 18/03/1995 e 19/03/1995 (a página dá só o intervalo)
+1995-0075,1995,Primeira fase,A,10,,,Espoirs de Bignona,ASC Jeanne d'Arc,2,0,,,,,,,RSSSF,rsssf:sene95:180,,data entre 18/03/1995 e 19/03/1995 (a página dá só o intervalo)
+1995-0076,1995,Primeira fase,A,10,,,SODEFITEX,US Ouakam,0,0,,,awd,,,,RSSSF,rsssf:sene95:181,,decidido fora de campo; ? 2-0 awarded; originally 0-0; data entre 18/03/1995 e 19/03/1995 (a página dá só o intervalo)
+1995-0077,1995,Primeira fase,B,10,,,US Gorée,AS Douanes de Dakar,2,1,,,,,,,RSSSF,rsssf:sene95:184,,data entre 18/03/1995 e 19/03/1995 (a página dá só o intervalo)
+1995-0078,1995,Primeira fase,B,10,,,ASFA,Port Autonome,1,1,,,,,,,RSSSF,rsssf:sene95:185,,data entre 18/03/1995 e 19/03/1995 (a página dá só o intervalo)
+1995-0079,1995,Primeira fase,B,10,,,Stade de Mbour,ASEC Ndiambour,0,0,,,,,,,RSSSF,rsssf:sene95:186,,data entre 18/03/1995 e 19/03/1995 (a página dá só o intervalo)
+1995-0080,1995,Primeira fase,B,10,,,ASC La Linguère,ER Guet-Ndarou,1,0,,,,,,,RSSSF,rsssf:sene95:187,,data entre 18/03/1995 e 19/03/1995 (a página dá só o intervalo)
 1995-0081,1995,Primeira fase,A,11,1995-04-09,,US Rail,ASC Jaraaf,2,0,,,awd,,,,RSSSF,rsssf:sene95:192,,decidido fora de campo; awarded 2-0; Diaraf forfait
 1995-0082,1995,Primeira fase,A,11,1995-04-09,,US Ouakam,ETICS de Mboro,4,1,,,,,,,RSSSF,rsssf:sene95:193,,
 1995-0083,1995,Primeira fase,A,11,1995-04-09,,ASC Jeanne d'Arc,ASC Diamono,2,1,,,,,,,RSSSF,rsssf:sene95:194,,
@@ -552,14 +552,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1995-0086,1995,Primeira fase,B,11,1995-04-09,,ASC La Linguère,Port Autonome,1,0,,,,,,,RSSSF,rsssf:sene95:199,,
 1995-0087,1995,Primeira fase,B,11,1995-04-09,,ASEC Ndiambour,US Gorée,3,0,,,,,,,RSSSF,rsssf:sene95:200,,
 1995-0088,1995,Primeira fase,B,11,1995-04-09,,ER Guet-Ndarou,CSS Richard-Toll,0,2,,,,,,,RSSSF,rsssf:sene95:201,,
-1995-0089,1995,Primeira fase,A,12,1995-04-15,,ASC Jaraaf,Sonacos,0,0,,,,,,,RSSSF,rsssf:sene95:206,,
-1995-0090,1995,Primeira fase,A,12,1995-04-15,,ETICS de Mboro,ASC Jeanne d'Arc,0,0,,,,,,,RSSSF,rsssf:sene95:207,,
-1995-0091,1995,Primeira fase,A,12,1995-04-15,,Espoirs de Bignona,US Ouakam,0,0,,,,,,,RSSSF,rsssf:sene95:208,,
-1995-0092,1995,Primeira fase,A,12,1995-04-15,,ASC Diamono,SODEFITEX,3,1,,,,,,,RSSSF,rsssf:sene95:209,,
-1995-0093,1995,Primeira fase,B,12,1995-04-15,,Port Autonome,Stade de Mbour,0,0,,,,,,,RSSSF,rsssf:sene95:212,,
-1995-0094,1995,Primeira fase,B,12,1995-04-15,,ER Guet-Ndarou,ASEC Ndiambour,0,1,,,,,,,RSSSF,rsssf:sene95:213,,
-1995-0095,1995,Primeira fase,B,12,1995-04-15,,US Gorée,ASC La Linguère,0,2,,,,,,,RSSSF,rsssf:sene95:214,,
-1995-0096,1995,Primeira fase,B,12,1995-04-15,,ASFA,CSS Richard-Toll,0,0,,,,,,,RSSSF,rsssf:sene95:215,,
+1995-0089,1995,Primeira fase,A,12,,,ASC Jaraaf,Sonacos,0,0,,,,,,,RSSSF,rsssf:sene95:206,,data entre 15/04/1995 e 16/04/1995 (a página dá só o intervalo)
+1995-0090,1995,Primeira fase,A,12,,,ETICS de Mboro,ASC Jeanne d'Arc,0,0,,,,,,,RSSSF,rsssf:sene95:207,,data entre 15/04/1995 e 16/04/1995 (a página dá só o intervalo)
+1995-0091,1995,Primeira fase,A,12,,,Espoirs de Bignona,US Ouakam,0,0,,,,,,,RSSSF,rsssf:sene95:208,,data entre 15/04/1995 e 16/04/1995 (a página dá só o intervalo)
+1995-0092,1995,Primeira fase,A,12,,,ASC Diamono,SODEFITEX,3,1,,,,,,,RSSSF,rsssf:sene95:209,,data entre 15/04/1995 e 16/04/1995 (a página dá só o intervalo)
+1995-0093,1995,Primeira fase,B,12,,,Port Autonome,Stade de Mbour,0,0,,,,,,,RSSSF,rsssf:sene95:212,,data entre 15/04/1995 e 16/04/1995 (a página dá só o intervalo)
+1995-0094,1995,Primeira fase,B,12,,,ER Guet-Ndarou,ASEC Ndiambour,0,1,,,,,,,RSSSF,rsssf:sene95:213,,data entre 15/04/1995 e 16/04/1995 (a página dá só o intervalo)
+1995-0095,1995,Primeira fase,B,12,,,US Gorée,ASC La Linguère,0,2,,,,,,,RSSSF,rsssf:sene95:214,,data entre 15/04/1995 e 16/04/1995 (a página dá só o intervalo)
+1995-0096,1995,Primeira fase,B,12,,,ASFA,CSS Richard-Toll,0,0,,,,,,,RSSSF,rsssf:sene95:215,,data entre 15/04/1995 e 16/04/1995 (a página dá só o intervalo)
 1995-0097,1995,Primeira fase,A,13,1995-04-23,,ASC Jeanne d'Arc,ASC Jaraaf,1,3,,,,,,,RSSSF,rsssf:sene95:220,,
 1995-0098,1995,Primeira fase,A,13,1995-04-23,,ASC Diamono,Espoirs de Bignona,2,1,,,,,,,RSSSF,rsssf:sene95:221,,
 1995-0099,1995,Primeira fase,A,13,1995-04-23,,Sonacos,US Rail,1,1,,,,,,,RSSSF,rsssf:sene95:222,,
@@ -576,22 +576,22 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1995-0110,1995,Primeira fase,B,14,,,Port Autonome,AS Douanes de Dakar,,,,,emp,,,,RSSSF,rsssf:sene95:241,,empate sem placar conhecido (a página diz só que foi empate)
 1995-0111,1995,Primeira fase,B,14,,,CSS Richard-Toll,Stade de Mbour,,,,,emp,,,,RSSSF,rsssf:sene95:242,,empate sem placar conhecido (a página diz só que foi empate)
 1995-0112,1995,Primeira fase,B,14,,,ASEC Ndiambour,ASC La Linguère,,,,,vit_v,,,,RSSSF,rsssf:sene95:243,,vitória do ASC La Linguère sem placar conhecido (a página diz só quem venceu)
-1995-0113,1995,Primeira fase,A,15,1995-05-06,,ASC Diamono,US Ouakam,0,3,,,,,,,RSSSF,rsssf:sene95:248,,
-1995-0114,1995,Primeira fase,A,15,1995-05-06,,SODEFITEX,ASC Jeanne d'Arc,0,0,,,,,,,RSSSF,rsssf:sene95:249,,
-1995-0115,1995,Primeira fase,A,15,1995-05-06,,Espoirs de Bignona,US Rail,0,2,,,,,,,RSSSF,rsssf:sene95:250,,
-1995-0116,1995,Primeira fase,A,15,1995-05-06,,ETICS de Mboro,Sonacos,3,0,,,,,,,RSSSF,rsssf:sene95:251,,
-1995-0117,1995,Primeira fase,B,15,1995-05-06,,ER Guet-Ndarou,AS Douanes de Dakar,0,4,,,,,,,RSSSF,rsssf:sene95:254,,
-1995-0118,1995,Primeira fase,B,15,1995-05-06,,Port Autonome,ASEC Ndiambour,1,2,,,,,,,RSSSF,rsssf:sene95:255,,
-1995-0119,1995,Primeira fase,B,15,1995-05-06,,Stade de Mbour,ASC La Linguère,0,1,,,,,,,RSSSF,rsssf:sene95:256,,
-1995-0120,1995,Primeira fase,B,15,1995-05-06,,US Gorée,CSS Richard-Toll,1,0,,,,,,,RSSSF,rsssf:sene95:257,,
-1995-0121,1995,Primeira fase,A,16,1995-05-12,,ASC Diamono,ETICS de Mboro,0,3,,,,,,,RSSSF,rsssf:sene95:262,,
-1995-0122,1995,Primeira fase,A,16,1995-05-12,,US Ouakam,Sonacos,3,1,,,,,,,RSSSF,rsssf:sene95:263,,
-1995-0123,1995,Primeira fase,A,16,1995-05-12,,ASC Jaraaf,Espoirs de Bignona,5,1,,,,,,,RSSSF,rsssf:sene95:264,,
-1995-0124,1995,Primeira fase,A,16,1995-05-12,,US Rail,SODEFITEX,1,0,,,,,,,RSSSF,rsssf:sene95:265,,
-1995-0125,1995,Primeira fase,B,16,1995-05-12,,Port Autonome,US Gorée,0,2,,,,,,,RSSSF,rsssf:sene95:268,,
-1995-0126,1995,Primeira fase,B,16,1995-05-12,,AS Douanes de Dakar,Stade de Mbour,2,0,,,,,,,RSSSF,rsssf:sene95:269,,
-1995-0127,1995,Primeira fase,B,16,1995-05-12,,ASFA,ER Guet-Ndarou,2,0,,,awd,,,,RSSSF,rsssf:sene95:270,,decidido fora de campo; awarded 2-0; Guet-Ndarou forfait
-1995-0128,1995,Primeira fase,B,16,1995-05-12,,ASEC Ndiambour,CSS Richard-Toll,0,0,,,,,,,RSSSF,rsssf:sene95:271,,
+1995-0113,1995,Primeira fase,A,15,,,ASC Diamono,US Ouakam,0,3,,,,,,,RSSSF,rsssf:sene95:248,,data entre 06/05/1995 e 07/05/1995 (a página dá só o intervalo)
+1995-0114,1995,Primeira fase,A,15,,,SODEFITEX,ASC Jeanne d'Arc,0,0,,,,,,,RSSSF,rsssf:sene95:249,,data entre 06/05/1995 e 07/05/1995 (a página dá só o intervalo)
+1995-0115,1995,Primeira fase,A,15,,,Espoirs de Bignona,US Rail,0,2,,,,,,,RSSSF,rsssf:sene95:250,,data entre 06/05/1995 e 07/05/1995 (a página dá só o intervalo)
+1995-0116,1995,Primeira fase,A,15,,,ETICS de Mboro,Sonacos,3,0,,,,,,,RSSSF,rsssf:sene95:251,,data entre 06/05/1995 e 07/05/1995 (a página dá só o intervalo)
+1995-0117,1995,Primeira fase,B,15,,,ER Guet-Ndarou,AS Douanes de Dakar,0,4,,,,,,,RSSSF,rsssf:sene95:254,,data entre 06/05/1995 e 07/05/1995 (a página dá só o intervalo)
+1995-0118,1995,Primeira fase,B,15,,,Port Autonome,ASEC Ndiambour,1,2,,,,,,,RSSSF,rsssf:sene95:255,,data entre 06/05/1995 e 07/05/1995 (a página dá só o intervalo)
+1995-0119,1995,Primeira fase,B,15,,,Stade de Mbour,ASC La Linguère,0,1,,,,,,,RSSSF,rsssf:sene95:256,,data entre 06/05/1995 e 07/05/1995 (a página dá só o intervalo)
+1995-0120,1995,Primeira fase,B,15,,,US Gorée,CSS Richard-Toll,1,0,,,,,,,RSSSF,rsssf:sene95:257,,data entre 06/05/1995 e 07/05/1995 (a página dá só o intervalo)
+1995-0121,1995,Primeira fase,A,16,,,ASC Diamono,ETICS de Mboro,0,3,,,,,,,RSSSF,rsssf:sene95:262,,data entre 12/05/1995 e 14/05/1995 (a página dá só o intervalo)
+1995-0122,1995,Primeira fase,A,16,,,US Ouakam,Sonacos,3,1,,,,,,,RSSSF,rsssf:sene95:263,,data entre 12/05/1995 e 14/05/1995 (a página dá só o intervalo)
+1995-0123,1995,Primeira fase,A,16,,,ASC Jaraaf,Espoirs de Bignona,5,1,,,,,,,RSSSF,rsssf:sene95:264,,data entre 12/05/1995 e 14/05/1995 (a página dá só o intervalo)
+1995-0124,1995,Primeira fase,A,16,,,US Rail,SODEFITEX,1,0,,,,,,,RSSSF,rsssf:sene95:265,,data entre 12/05/1995 e 14/05/1995 (a página dá só o intervalo)
+1995-0125,1995,Primeira fase,B,16,,,Port Autonome,US Gorée,0,2,,,,,,,RSSSF,rsssf:sene95:268,,data entre 12/05/1995 e 14/05/1995 (a página dá só o intervalo)
+1995-0126,1995,Primeira fase,B,16,,,AS Douanes de Dakar,Stade de Mbour,2,0,,,,,,,RSSSF,rsssf:sene95:269,,data entre 12/05/1995 e 14/05/1995 (a página dá só o intervalo)
+1995-0127,1995,Primeira fase,B,16,,,ASFA,ER Guet-Ndarou,2,0,,,awd,,,,RSSSF,rsssf:sene95:270,,decidido fora de campo; awarded 2-0; Guet-Ndarou forfait; data entre 12/05/1995 e 14/05/1995 (a página dá só o intervalo)
+1995-0128,1995,Primeira fase,B,16,,,ASEC Ndiambour,CSS Richard-Toll,0,0,,,,,,,RSSSF,rsssf:sene95:271,,data entre 12/05/1995 e 14/05/1995 (a página dá só o intervalo)
 1995-0129,1995,Primeira fase,A,17,1995-05-21,,US Ouakam,ASC Jaraaf,2,2,,,,,,,RSSSF,rsssf:sene95:276,,
 1995-0130,1995,Primeira fase,A,17,1995-05-21,,ASC Jeanne d'Arc,US Rail,1,2,,,,,,,RSSSF,rsssf:sene95:277,,
 1995-0131,1995,Primeira fase,A,17,1995-05-21,,Sonacos,ASC Diamono,2,0,,,,,,,RSSSF,rsssf:sene95:278,,
@@ -617,46 +617,46 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1996-0006,1996,Primeira fase,B,1,,,ASC Yeggo,ASC Jeanne d'Arc,,,,,vit_v,,,,RSSSF,rsssf:sene96:52,,vitória do ASC Jeanne d'Arc sem placar conhecido (a página diz só quem venceu)
 1996-0007,1996,Primeira fase,B,1,,,AS Douanes de Dakar,CSS Richard-Toll,,,,,vit_m,,,,RSSSF,rsssf:sene96:53,,vitória do AS Douanes de Dakar sem placar conhecido (a página diz só quem venceu)
 1996-0008,1996,Primeira fase,B,1,1996-02-14,,ETICS de Mboro,US Gorée,,,,,vit_m,,,,RSSSF,rsssf:sene96:55,,vitória do ETICS de Mboro sem placar conhecido (a página diz só quem venceu)
-1996-0009,1996,Primeira fase,A,2,1996-02-10,,Espoirs de Bignona,ASC La Linguère,1,1,,,,,,,RSSSF,rsssf:sene96:59,,
-1996-0010,1996,Primeira fase,A,2,1996-02-10,,AS Pikine,ASC Jaraaf,0,1,,,,,,,RSSSF,rsssf:sene96:60,,
-1996-0011,1996,Primeira fase,A,2,1996-02-10,,ASFA,US Rail,1,0,,,,,,,RSSSF,rsssf:sene96:61,,
-1996-0012,1996,Primeira fase,A,2,1996-02-10,,Sonacos,Port Autonome,1,0,,,,,,,RSSSF,rsssf:sene96:62,,
-1996-0013,1996,Primeira fase,B,2,1996-02-10,,ETICS de Mboro,ASEC Ndiambour,0,1,,,,,,,RSSSF,rsssf:sene96:64,,
-1996-0014,1996,Primeira fase,B,2,1996-02-10,,ASC Jeanne d'Arc,US Ouakam,0,2,,,,,,,RSSSF,rsssf:sene96:65,,
-1996-0015,1996,Primeira fase,B,2,1996-02-10,,US Gorée,AS Douanes de Dakar,1,1,,,,,,,RSSSF,rsssf:sene96:66,,
-1996-0016,1996,Primeira fase,B,2,1996-02-10,,CSS Richard-Toll,ASC Yeggo,0,1,,,,,,,RSSSF,rsssf:sene96:67,,
-1996-0017,1996,Primeira fase,A,3,1996-02-17,,ASC Jaraaf,Sonacos,1,2,,,,,,,RSSSF,rsssf:sene96:71,,
-1996-0018,1996,Primeira fase,A,3,1996-02-17,,Port Autonome,Espoirs de Bignona,2,1,,,,,,,RSSSF,rsssf:sene96:72,,
-1996-0019,1996,Primeira fase,A,3,1996-02-17,,US Rail,AS Pikine,2,0,,,,,,,RSSSF,rsssf:sene96:73,,
-1996-0020,1996,Primeira fase,A,3,1996-02-17,,ASC La Linguère,ASFA,1,0,,,,,,,RSSSF,rsssf:sene96:74,,
-1996-0021,1996,Primeira fase,B,3,1996-02-17,,US Ouakam,CSS Richard-Toll,0,0,,,,,,,RSSSF,rsssf:sene96:76,,
-1996-0022,1996,Primeira fase,B,3,1996-02-17,,ASC Yeggo,ETICS de Mboro,1,1,,,,,,,RSSSF,rsssf:sene96:77,,
-1996-0023,1996,Primeira fase,B,3,1996-02-17,,AS Douanes de Dakar,ASC Jeanne d'Arc,1,1,,,,,,,RSSSF,rsssf:sene96:78,,
-1996-0024,1996,Primeira fase,B,3,1996-02-17,,ASEC Ndiambour,US Gorée,2,0,,,,,,,RSSSF,rsssf:sene96:79,,
-1996-0025,1996,Primeira fase,A,4,1996-02-24,,Espoirs de Bignona,AS Pikine,0,0,,,,,,,RSSSF,rsssf:sene96:84,,
-1996-0026,1996,Primeira fase,A,4,1996-02-24,,Sonacos,ASC La Linguère,0,1,,,,,,,RSSSF,rsssf:sene96:85,,
-1996-0027,1996,Primeira fase,A,4,1996-02-24,,US Rail,ASC Jaraaf,1,1,,,,,,,RSSSF,rsssf:sene96:86,,
-1996-0028,1996,Primeira fase,A,4,1996-02-24,,ASFA,Port Autonome,0,1,,,,,,,RSSSF,rsssf:sene96:87,,
-1996-0029,1996,Primeira fase,B,4,1996-02-24,,ETICS de Mboro,ASC Jeanne d'Arc,0,1,,,,,,,RSSSF,rsssf:sene96:89,,
-1996-0030,1996,Primeira fase,B,4,1996-02-24,,CSS Richard-Toll,ASEC Ndiambour,0,1,,,,,,,RSSSF,rsssf:sene96:90,,
-1996-0031,1996,Primeira fase,B,4,1996-02-24,,AS Douanes de Dakar,US Ouakam,1,1,,,,,,,RSSSF,rsssf:sene96:91,,
-1996-0032,1996,Primeira fase,B,4,1996-02-24,,US Gorée,ASC Yeggo,1,1,,,,,,,RSSSF,rsssf:sene96:92,,
-1996-0033,1996,Primeira fase,A,5,1996-03-02,,ASC La Linguère,Port Autonome,0,0,,,,,,,RSSSF,rsssf:sene96:96,,
-1996-0034,1996,Primeira fase,A,5,1996-03-02,,ASC Jaraaf,ASFA,0,1,,,,,,,RSSSF,rsssf:sene96:97,,
-1996-0035,1996,Primeira fase,A,5,1996-03-02,,Espoirs de Bignona,US Rail,0,1,,,,,,,RSSSF,rsssf:sene96:98,,
-1996-0036,1996,Primeira fase,A,5,1996-03-02,,AS Pikine,Sonacos,0,0,,,,,,,RSSSF,rsssf:sene96:99,,
-1996-0037,1996,Primeira fase,B,5,1996-03-02,,ASEC Ndiambour,ASC Yeggo,0,0,,,,,,,RSSSF,rsssf:sene96:101,,
-1996-0038,1996,Primeira fase,B,5,1996-03-02,,US Ouakam,US Gorée,1,0,,,,,,,RSSSF,rsssf:sene96:102,,
-1996-0039,1996,Primeira fase,B,5,1996-03-02,,ETICS de Mboro,AS Douanes de Dakar,1,0,,,,,,,RSSSF,rsssf:sene96:103,,
-1996-0040,1996,Primeira fase,B,5,1996-03-02,,ASC Jeanne d'Arc,CSS Richard-Toll,1,2,,,,,,,RSSSF,rsssf:sene96:104,,
-1996-0041,1996,Primeira fase,A,6,1996-03-16,,US Rail,ASC La Linguère,0,2,,,,,,,RSSSF,rsssf:sene96:108,,
-1996-0042,1996,Primeira fase,A,6,1996-03-16,,Port Autonome,ASC Jaraaf,1,0,,,,,,,RSSSF,rsssf:sene96:109,,
-1996-0043,1996,Primeira fase,A,6,1996-03-16,,Sonacos,Espoirs de Bignona,2,0,,,,,,,RSSSF,rsssf:sene96:110,,
-1996-0044,1996,Primeira fase,A,6,1996-03-16,,ASFA,AS Pikine,2,1,,,,,,,RSSSF,rsssf:sene96:111,,
-1996-0045,1996,Primeira fase,B,6,1996-03-16,,AS Douanes de Dakar,ASEC Ndiambour,0,2,,,,,,,RSSSF,rsssf:sene96:113,,
-1996-0046,1996,Primeira fase,B,6,1996-03-16,,ASC Yeggo,US Ouakam,1,1,,,,,,,RSSSF,rsssf:sene96:114,,
-1996-0047,1996,Primeira fase,B,6,1996-03-16,,CSS Richard-Toll,ETICS de Mboro,1,1,,,,,,,RSSSF,rsssf:sene96:115,,
-1996-0048,1996,Primeira fase,B,6,1996-03-16,,US Gorée,ASC Jeanne d'Arc,0,1,,,,,,,RSSSF,rsssf:sene96:116,,
+1996-0009,1996,Primeira fase,A,2,,,Espoirs de Bignona,ASC La Linguère,1,1,,,,,,,RSSSF,rsssf:sene96:59,,data entre 10/02/1996 e 11/02/1996 (a página dá só o intervalo)
+1996-0010,1996,Primeira fase,A,2,,,AS Pikine,ASC Jaraaf,0,1,,,,,,,RSSSF,rsssf:sene96:60,,data entre 10/02/1996 e 11/02/1996 (a página dá só o intervalo)
+1996-0011,1996,Primeira fase,A,2,,,ASFA,US Rail,1,0,,,,,,,RSSSF,rsssf:sene96:61,,data entre 10/02/1996 e 11/02/1996 (a página dá só o intervalo)
+1996-0012,1996,Primeira fase,A,2,,,Sonacos,Port Autonome,1,0,,,,,,,RSSSF,rsssf:sene96:62,,data entre 10/02/1996 e 11/02/1996 (a página dá só o intervalo)
+1996-0013,1996,Primeira fase,B,2,,,ETICS de Mboro,ASEC Ndiambour,0,1,,,,,,,RSSSF,rsssf:sene96:64,,data entre 10/02/1996 e 11/02/1996 (a página dá só o intervalo)
+1996-0014,1996,Primeira fase,B,2,,,ASC Jeanne d'Arc,US Ouakam,0,2,,,,,,,RSSSF,rsssf:sene96:65,,data entre 10/02/1996 e 11/02/1996 (a página dá só o intervalo)
+1996-0015,1996,Primeira fase,B,2,,,US Gorée,AS Douanes de Dakar,1,1,,,,,,,RSSSF,rsssf:sene96:66,,data entre 10/02/1996 e 11/02/1996 (a página dá só o intervalo)
+1996-0016,1996,Primeira fase,B,2,,,CSS Richard-Toll,ASC Yeggo,0,1,,,,,,,RSSSF,rsssf:sene96:67,,data entre 10/02/1996 e 11/02/1996 (a página dá só o intervalo)
+1996-0017,1996,Primeira fase,A,3,,,ASC Jaraaf,Sonacos,1,2,,,,,,,RSSSF,rsssf:sene96:71,,data entre 17/02/1996 e 18/02/1996 (a página dá só o intervalo)
+1996-0018,1996,Primeira fase,A,3,,,Port Autonome,Espoirs de Bignona,2,1,,,,,,,RSSSF,rsssf:sene96:72,,data entre 17/02/1996 e 18/02/1996 (a página dá só o intervalo)
+1996-0019,1996,Primeira fase,A,3,,,US Rail,AS Pikine,2,0,,,,,,,RSSSF,rsssf:sene96:73,,data entre 17/02/1996 e 18/02/1996 (a página dá só o intervalo)
+1996-0020,1996,Primeira fase,A,3,,,ASC La Linguère,ASFA,1,0,,,,,,,RSSSF,rsssf:sene96:74,,data entre 17/02/1996 e 18/02/1996 (a página dá só o intervalo)
+1996-0021,1996,Primeira fase,B,3,,,US Ouakam,CSS Richard-Toll,0,0,,,,,,,RSSSF,rsssf:sene96:76,,data entre 17/02/1996 e 18/02/1996 (a página dá só o intervalo)
+1996-0022,1996,Primeira fase,B,3,,,ASC Yeggo,ETICS de Mboro,1,1,,,,,,,RSSSF,rsssf:sene96:77,,data entre 17/02/1996 e 18/02/1996 (a página dá só o intervalo)
+1996-0023,1996,Primeira fase,B,3,,,AS Douanes de Dakar,ASC Jeanne d'Arc,1,1,,,,,,,RSSSF,rsssf:sene96:78,,data entre 17/02/1996 e 18/02/1996 (a página dá só o intervalo)
+1996-0024,1996,Primeira fase,B,3,,,ASEC Ndiambour,US Gorée,2,0,,,,,,,RSSSF,rsssf:sene96:79,,data entre 17/02/1996 e 18/02/1996 (a página dá só o intervalo)
+1996-0025,1996,Primeira fase,A,4,,,Espoirs de Bignona,AS Pikine,0,0,,,,,,,RSSSF,rsssf:sene96:84,,data entre 24/02/1996 e 25/02/1996 (a página dá só o intervalo)
+1996-0026,1996,Primeira fase,A,4,,,Sonacos,ASC La Linguère,0,1,,,,,,,RSSSF,rsssf:sene96:85,,data entre 24/02/1996 e 25/02/1996 (a página dá só o intervalo)
+1996-0027,1996,Primeira fase,A,4,,,US Rail,ASC Jaraaf,1,1,,,,,,,RSSSF,rsssf:sene96:86,,data entre 24/02/1996 e 25/02/1996 (a página dá só o intervalo)
+1996-0028,1996,Primeira fase,A,4,,,ASFA,Port Autonome,0,1,,,,,,,RSSSF,rsssf:sene96:87,,data entre 24/02/1996 e 25/02/1996 (a página dá só o intervalo)
+1996-0029,1996,Primeira fase,B,4,,,ETICS de Mboro,ASC Jeanne d'Arc,0,1,,,,,,,RSSSF,rsssf:sene96:89,,data entre 24/02/1996 e 25/02/1996 (a página dá só o intervalo)
+1996-0030,1996,Primeira fase,B,4,,,CSS Richard-Toll,ASEC Ndiambour,0,1,,,,,,,RSSSF,rsssf:sene96:90,,data entre 24/02/1996 e 25/02/1996 (a página dá só o intervalo)
+1996-0031,1996,Primeira fase,B,4,,,AS Douanes de Dakar,US Ouakam,1,1,,,,,,,RSSSF,rsssf:sene96:91,,data entre 24/02/1996 e 25/02/1996 (a página dá só o intervalo)
+1996-0032,1996,Primeira fase,B,4,,,US Gorée,ASC Yeggo,1,1,,,,,,,RSSSF,rsssf:sene96:92,,data entre 24/02/1996 e 25/02/1996 (a página dá só o intervalo)
+1996-0033,1996,Primeira fase,A,5,,,ASC La Linguère,Port Autonome,0,0,,,,,,,RSSSF,rsssf:sene96:96,,data entre 02/03/1996 e 03/03/1996 (a página dá só o intervalo)
+1996-0034,1996,Primeira fase,A,5,,,ASC Jaraaf,ASFA,0,1,,,,,,,RSSSF,rsssf:sene96:97,,data entre 02/03/1996 e 03/03/1996 (a página dá só o intervalo)
+1996-0035,1996,Primeira fase,A,5,,,Espoirs de Bignona,US Rail,0,1,,,,,,,RSSSF,rsssf:sene96:98,,data entre 02/03/1996 e 03/03/1996 (a página dá só o intervalo)
+1996-0036,1996,Primeira fase,A,5,,,AS Pikine,Sonacos,0,0,,,,,,,RSSSF,rsssf:sene96:99,,data entre 02/03/1996 e 03/03/1996 (a página dá só o intervalo)
+1996-0037,1996,Primeira fase,B,5,,,ASEC Ndiambour,ASC Yeggo,0,0,,,,,,,RSSSF,rsssf:sene96:101,,data entre 02/03/1996 e 03/03/1996 (a página dá só o intervalo)
+1996-0038,1996,Primeira fase,B,5,,,US Ouakam,US Gorée,1,0,,,,,,,RSSSF,rsssf:sene96:102,,data entre 02/03/1996 e 03/03/1996 (a página dá só o intervalo)
+1996-0039,1996,Primeira fase,B,5,,,ETICS de Mboro,AS Douanes de Dakar,1,0,,,,,,,RSSSF,rsssf:sene96:103,,data entre 02/03/1996 e 03/03/1996 (a página dá só o intervalo)
+1996-0040,1996,Primeira fase,B,5,,,ASC Jeanne d'Arc,CSS Richard-Toll,1,2,,,,,,,RSSSF,rsssf:sene96:104,,data entre 02/03/1996 e 03/03/1996 (a página dá só o intervalo)
+1996-0041,1996,Primeira fase,A,6,,,US Rail,ASC La Linguère,0,2,,,,,,,RSSSF,rsssf:sene96:108,,data entre 16/03/1996 e 17/03/1996 (a página dá só o intervalo)
+1996-0042,1996,Primeira fase,A,6,,,Port Autonome,ASC Jaraaf,1,0,,,,,,,RSSSF,rsssf:sene96:109,,data entre 16/03/1996 e 17/03/1996 (a página dá só o intervalo)
+1996-0043,1996,Primeira fase,A,6,,,Sonacos,Espoirs de Bignona,2,0,,,,,,,RSSSF,rsssf:sene96:110,,data entre 16/03/1996 e 17/03/1996 (a página dá só o intervalo)
+1996-0044,1996,Primeira fase,A,6,,,ASFA,AS Pikine,2,1,,,,,,,RSSSF,rsssf:sene96:111,,data entre 16/03/1996 e 17/03/1996 (a página dá só o intervalo)
+1996-0045,1996,Primeira fase,B,6,,,AS Douanes de Dakar,ASEC Ndiambour,0,2,,,,,,,RSSSF,rsssf:sene96:113,,data entre 16/03/1996 e 17/03/1996 (a página dá só o intervalo)
+1996-0046,1996,Primeira fase,B,6,,,ASC Yeggo,US Ouakam,1,1,,,,,,,RSSSF,rsssf:sene96:114,,data entre 16/03/1996 e 17/03/1996 (a página dá só o intervalo)
+1996-0047,1996,Primeira fase,B,6,,,CSS Richard-Toll,ETICS de Mboro,1,1,,,,,,,RSSSF,rsssf:sene96:115,,data entre 16/03/1996 e 17/03/1996 (a página dá só o intervalo)
+1996-0048,1996,Primeira fase,B,6,,,US Gorée,ASC Jeanne d'Arc,0,1,,,,,,,RSSSF,rsssf:sene96:116,,data entre 16/03/1996 e 17/03/1996 (a página dá só o intervalo)
 1996-0049,1996,Primeira fase,A,7,,,ASC La Linguère,AS Pikine,,,,,vit_m,,,,RSSSF,rsssf:sene96:120,,vitória do ASC La Linguère sem placar conhecido (a página diz só quem venceu)
 1996-0050,1996,Primeira fase,A,7,,,ASFA,Sonacos,,,,,vit_v,,,,RSSSF,rsssf:sene96:121,,vitória do Sonacos sem placar conhecido (a página diz só quem venceu)
 1996-0051,1996,Primeira fase,A,7,,,US Rail,Port Autonome,,,,,vit_m,,,,RSSSF,rsssf:sene96:122,,vitória do US Rail sem placar conhecido (a página diz só quem venceu)
@@ -785,66 +785,66 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-0013,1998,Fase única,,11,,,US Ouakam,ASC Jeanne d'Arc,1,2,,,,,,,RSSSF,rsssf:sene98:54,,
 1998-0014,1998,Fase única,,11,,,Sonacos,US Gorée,0,1,,,,,,,RSSSF,rsssf:sene98:55,,
 1998-0015,1998,Fase única,,11,,,AS Pikine,ASEC Ndiambour,1,0,,,,,,,RSSSF,rsssf:sene98:56,,
-1998-0016,1998,Fase única,,12,1998-03-14,,ASC Jaraaf,Port Autonome,2,0,,,,,,,RSSSF,rsssf:sene98:59,,
-1998-0017,1998,Fase única,,12,1998-03-14,,ASEC Ndiambour,US Rail,1,0,,,,,,,RSSSF,rsssf:sene98:60,,
-1998-0018,1998,Fase única,,12,1998-03-14,,US Gorée,US Ouakam,0,0,,,,,,,RSSSF,rsssf:sene98:61,,
-1998-0019,1998,Fase única,,12,1998-03-14,,DUC,AS Douanes de Dakar,1,1,,,,,,,RSSSF,rsssf:sene98:62,,
-1998-0020,1998,Fase única,,12,1998-03-14,,ASC Jeanne d'Arc,AS Pikine,0,0,,,,,,,RSSSF,rsssf:sene98:63,,
-1998-0021,1998,Fase única,,12,1998-03-14,,CSS Richard-Toll,ASC La Linguère,1,0,,,,,,,RSSSF,rsssf:sene98:64,,
-1998-0022,1998,Fase única,,12,1998-03-14,,ASC Yeggo,Sonacos,1,3,,,,,,,RSSSF,rsssf:sene98:65,,
-1998-0023,1998,Fase única,,14,1998-03-28,,DUC,ASEC Ndiambour,0,0,,,,,,,RSSSF,rsssf:sene98:68,,
-1998-0024,1998,Fase única,,14,1998-03-28,,ASC Jaraaf,AS Pikine,3,0,,,,,,,RSSSF,rsssf:sene98:69,,
-1998-0025,1998,Fase única,,14,1998-03-28,,US Rail,US Ouakam,1,0,,,,,,,RSSSF,rsssf:sene98:70,,
-1998-0026,1998,Fase única,,14,1998-03-28,,Port Autonome,ASC La Linguère,4,1,,,,,,,RSSSF,rsssf:sene98:71,,
-1998-0027,1998,Fase única,,14,1998-03-28,,US Gorée,ASC Yeggo,2,1,,,,,,,RSSSF,rsssf:sene98:72,,
-1998-0028,1998,Fase única,,16,1998-04-18,,ASC Jaraaf,ASC La Linguère,2,0,,,,,,,RSSSF,rsssf:sene98:77,,
-1998-0029,1998,Fase única,,16,1998-04-18,,ASC Yeggo,DUC,1,0,,,,,,,RSSSF,rsssf:sene98:78,,
-1998-0030,1998,Fase única,,16,1998-04-18,,AS Douanes de Dakar,ASC Jeanne d'Arc,2,2,,,,,,,RSSSF,rsssf:sene98:79,,
-1998-0031,1998,Fase única,,16,1998-04-18,,ASEC Ndiambour,Sonacos,0,0,,,,,,,RSSSF,rsssf:sene98:80,,
-1998-0032,1998,Fase única,,16,1998-04-18,,US Ouakam,Port Autonome,0,0,,,,,,,RSSSF,rsssf:sene98:81,,
-1998-0033,1998,Fase única,,19,1998-05-30,,Port Autonome,US Gorée,2,0,,,,,,,RSSSF,rsssf:sene98:86,,
-1998-0034,1998,Fase única,,19,1998-05-30,,AS Pikine,DUC,0,0,,,,,,,RSSSF,rsssf:sene98:87,,
-1998-0035,1998,Fase única,,19,1998-05-30,,AS Douanes de Dakar,CSS Richard-Toll,1,1,,,,,,,RSSSF,rsssf:sene98:88,,
-1998-0036,1998,Fase única,,19,1998-05-30,,ASC La Linguère,US Rail,0,0,,,,,,,RSSSF,rsssf:sene98:89,,
-1998-0037,1998,Fase única,,19,1998-05-30,,ASEC Ndiambour,ASC Yeggo,1,0,,,,,,,RSSSF,rsssf:sene98:90,,
-1998-0038,1998,Fase única,,19,1998-05-30,,Sonacos,ASC Jeanne d'Arc,2,0,,,,,,,RSSSF,rsssf:sene98:91,,
-1998-0039,1998,Fase única,,19,1998-05-30,,ASC Jaraaf,US Ouakam,0,0,,,,,,,RSSSF,rsssf:sene98:92,,
-1998-0040,1998,Fase única,,20,1998-06-06,,ASC Yeggo,ASC La Linguère,1,1,,,,,,,RSSSF,rsssf:sene98:95,,
-1998-0041,1998,Fase única,,20,1998-06-06,,US Gorée,ASEC Ndiambour,1,1,,,,,,,RSSSF,rsssf:sene98:96,,
-1998-0042,1998,Fase única,,20,1998-06-06,,Port Autonome,AS Douanes de Dakar,0,0,,,,,,,RSSSF,rsssf:sene98:97,,
-1998-0043,1998,Fase única,,20,1998-06-06,,Sonacos,AS Pikine,0,0,,,,,,,RSSSF,rsssf:sene98:98,,
-1998-0044,1998,Fase única,,20,1998-06-06,,CSS Richard-Toll,US Ouakam,0,1,,,,,,,RSSSF,rsssf:sene98:99,,
-1998-0045,1998,Fase única,,20,1998-06-06,,US Rail,DUC,1,0,,,,,,,RSSSF,rsssf:sene98:100,,
-1998-0046,1998,Fase única,,20,1998-06-06,,ASC Jaraaf,ASC Jeanne d'Arc,0,0,,,,,,,RSSSF,rsssf:sene98:101,,
+1998-0016,1998,Fase única,,12,,,ASC Jaraaf,Port Autonome,2,0,,,,,,,RSSSF,rsssf:sene98:59,,data entre 14/03/1998 e 15/03/1998 (a página dá só o intervalo)
+1998-0017,1998,Fase única,,12,,,ASEC Ndiambour,US Rail,1,0,,,,,,,RSSSF,rsssf:sene98:60,,data entre 14/03/1998 e 15/03/1998 (a página dá só o intervalo)
+1998-0018,1998,Fase única,,12,,,US Gorée,US Ouakam,0,0,,,,,,,RSSSF,rsssf:sene98:61,,data entre 14/03/1998 e 15/03/1998 (a página dá só o intervalo)
+1998-0019,1998,Fase única,,12,,,DUC,AS Douanes de Dakar,1,1,,,,,,,RSSSF,rsssf:sene98:62,,data entre 14/03/1998 e 15/03/1998 (a página dá só o intervalo)
+1998-0020,1998,Fase única,,12,,,ASC Jeanne d'Arc,AS Pikine,0,0,,,,,,,RSSSF,rsssf:sene98:63,,data entre 14/03/1998 e 15/03/1998 (a página dá só o intervalo)
+1998-0021,1998,Fase única,,12,,,CSS Richard-Toll,ASC La Linguère,1,0,,,,,,,RSSSF,rsssf:sene98:64,,data entre 14/03/1998 e 15/03/1998 (a página dá só o intervalo)
+1998-0022,1998,Fase única,,12,,,ASC Yeggo,Sonacos,1,3,,,,,,,RSSSF,rsssf:sene98:65,,data entre 14/03/1998 e 15/03/1998 (a página dá só o intervalo)
+1998-0023,1998,Fase única,,14,,,DUC,ASEC Ndiambour,0,0,,,,,,,RSSSF,rsssf:sene98:68,,data entre 28/03/1998 e 29/03/1998 (a página dá só o intervalo)
+1998-0024,1998,Fase única,,14,,,ASC Jaraaf,AS Pikine,3,0,,,,,,,RSSSF,rsssf:sene98:69,,data entre 28/03/1998 e 29/03/1998 (a página dá só o intervalo)
+1998-0025,1998,Fase única,,14,,,US Rail,US Ouakam,1,0,,,,,,,RSSSF,rsssf:sene98:70,,data entre 28/03/1998 e 29/03/1998 (a página dá só o intervalo)
+1998-0026,1998,Fase única,,14,,,Port Autonome,ASC La Linguère,4,1,,,,,,,RSSSF,rsssf:sene98:71,,data entre 28/03/1998 e 29/03/1998 (a página dá só o intervalo)
+1998-0027,1998,Fase única,,14,,,US Gorée,ASC Yeggo,2,1,,,,,,,RSSSF,rsssf:sene98:72,,data entre 28/03/1998 e 29/03/1998 (a página dá só o intervalo)
+1998-0028,1998,Fase única,,16,,,ASC Jaraaf,ASC La Linguère,2,0,,,,,,,RSSSF,rsssf:sene98:77,,data entre 18/04/1998 e 19/04/1998 (a página dá só o intervalo)
+1998-0029,1998,Fase única,,16,,,ASC Yeggo,DUC,1,0,,,,,,,RSSSF,rsssf:sene98:78,,data entre 18/04/1998 e 19/04/1998 (a página dá só o intervalo)
+1998-0030,1998,Fase única,,16,,,AS Douanes de Dakar,ASC Jeanne d'Arc,2,2,,,,,,,RSSSF,rsssf:sene98:79,,data entre 18/04/1998 e 19/04/1998 (a página dá só o intervalo)
+1998-0031,1998,Fase única,,16,,,ASEC Ndiambour,Sonacos,0,0,,,,,,,RSSSF,rsssf:sene98:80,,data entre 18/04/1998 e 19/04/1998 (a página dá só o intervalo)
+1998-0032,1998,Fase única,,16,,,US Ouakam,Port Autonome,0,0,,,,,,,RSSSF,rsssf:sene98:81,,data entre 18/04/1998 e 19/04/1998 (a página dá só o intervalo)
+1998-0033,1998,Fase única,,19,,,Port Autonome,US Gorée,2,0,,,,,,,RSSSF,rsssf:sene98:86,,data entre 30/05/1998 e 01/06/1998 (a página dá só o intervalo)
+1998-0034,1998,Fase única,,19,,,AS Pikine,DUC,0,0,,,,,,,RSSSF,rsssf:sene98:87,,data entre 30/05/1998 e 01/06/1998 (a página dá só o intervalo)
+1998-0035,1998,Fase única,,19,,,AS Douanes de Dakar,CSS Richard-Toll,1,1,,,,,,,RSSSF,rsssf:sene98:88,,data entre 30/05/1998 e 01/06/1998 (a página dá só o intervalo)
+1998-0036,1998,Fase única,,19,,,ASC La Linguère,US Rail,0,0,,,,,,,RSSSF,rsssf:sene98:89,,data entre 30/05/1998 e 01/06/1998 (a página dá só o intervalo)
+1998-0037,1998,Fase única,,19,,,ASEC Ndiambour,ASC Yeggo,1,0,,,,,,,RSSSF,rsssf:sene98:90,,data entre 30/05/1998 e 01/06/1998 (a página dá só o intervalo)
+1998-0038,1998,Fase única,,19,,,Sonacos,ASC Jeanne d'Arc,2,0,,,,,,,RSSSF,rsssf:sene98:91,,data entre 30/05/1998 e 01/06/1998 (a página dá só o intervalo)
+1998-0039,1998,Fase única,,19,,,ASC Jaraaf,US Ouakam,0,0,,,,,,,RSSSF,rsssf:sene98:92,,data entre 30/05/1998 e 01/06/1998 (a página dá só o intervalo)
+1998-0040,1998,Fase única,,20,,,ASC Yeggo,ASC La Linguère,1,1,,,,,,,RSSSF,rsssf:sene98:95,,data entre 06/06/1998 e 08/06/1998 (a página dá só o intervalo)
+1998-0041,1998,Fase única,,20,,,US Gorée,ASEC Ndiambour,1,1,,,,,,,RSSSF,rsssf:sene98:96,,data entre 06/06/1998 e 08/06/1998 (a página dá só o intervalo)
+1998-0042,1998,Fase única,,20,,,Port Autonome,AS Douanes de Dakar,0,0,,,,,,,RSSSF,rsssf:sene98:97,,data entre 06/06/1998 e 08/06/1998 (a página dá só o intervalo)
+1998-0043,1998,Fase única,,20,,,Sonacos,AS Pikine,0,0,,,,,,,RSSSF,rsssf:sene98:98,,data entre 06/06/1998 e 08/06/1998 (a página dá só o intervalo)
+1998-0044,1998,Fase única,,20,,,CSS Richard-Toll,US Ouakam,0,1,,,,,,,RSSSF,rsssf:sene98:99,,data entre 06/06/1998 e 08/06/1998 (a página dá só o intervalo)
+1998-0045,1998,Fase única,,20,,,US Rail,DUC,1,0,,,,,,,RSSSF,rsssf:sene98:100,,data entre 06/06/1998 e 08/06/1998 (a página dá só o intervalo)
+1998-0046,1998,Fase única,,20,,,ASC Jaraaf,ASC Jeanne d'Arc,0,0,,,,,,,RSSSF,rsssf:sene98:101,,data entre 06/06/1998 e 08/06/1998 (a página dá só o intervalo)
 1998-0047,1998,Fase única,,20,1998-07-01,,ASEC Ndiambour,ASC Jeanne d'Arc,1,0,,,,,,,RSSSF,rsssf:sene98:104,,
 1998-0048,1998,Fase única,,20,1998-07-01,,AS Douanes de Dakar,US Rail,0,0,,,,,,,RSSSF,rsssf:sene98:105,,
-1998-0049,1998,Fase única,,21,1998-07-04,,ASC Jeanne d'Arc,US Gorée,0,1,,,,,,,RSSSF,rsssf:sene98:108,,
-1998-0050,1998,Fase única,,21,1998-07-04,,AS Pikine,CSS Richard-Toll,0,0,,,,,,,RSSSF,rsssf:sene98:109,,
-1998-0051,1998,Fase única,,21,1998-07-04,,AS Douanes de Dakar,ASC La Linguère,3,3,,,,,,,RSSSF,rsssf:sene98:110,,
-1998-0052,1998,Fase única,,21,1998-07-04,,ASEC Ndiambour,Port Autonome,2,1,,,,,,,RSSSF,rsssf:sene98:111,,
-1998-0053,1998,Fase única,,21,1998-07-04,,US Ouakam,Sonacos,2,1,,,,,,,RSSSF,rsssf:sene98:112,,
-1998-0054,1998,Fase única,,21,1998-07-04,,DUC,ASC Jaraaf,1,1,,,,,,,RSSSF,rsssf:sene98:113,,
-1998-0055,1998,Fase única,,22,1998-07-18,,ASC La Linguère,AS Pikine,1,0,,,,,,,RSSSF,rsssf:sene98:117,,
-1998-0056,1998,Fase única,,22,1998-07-18,,CSS Richard-Toll,US Gorée,1,0,,,,,,,RSSSF,rsssf:sene98:118,,
-1998-0057,1998,Fase única,,22,1998-07-18,,AS Douanes de Dakar,ASEC Ndiambour,1,0,,,,,,,RSSSF,rsssf:sene98:119,,
-1998-0058,1998,Fase única,,22,1998-07-18,,Sonacos,Port Autonome,1,0,,,,,,,RSSSF,rsssf:sene98:120,,
-1998-0059,1998,Fase única,,22,1998-07-18,,ASC Jaraaf,US Rail,1,0,,,,,,,RSSSF,rsssf:sene98:121,,
-1998-0060,1998,Fase única,,22,1998-07-18,,ASC Jeanne d'Arc,ASC Yeggo,1,0,,,,,,,RSSSF,rsssf:sene98:122,,
-1998-0061,1998,Fase única,,22,1998-07-18,,DUC,US Ouakam,0,0,,,,,,,RSSSF,rsssf:sene98:123,,
-1998-0062,1998,Fase única,,23,1998-07-24,,ASC Jaraaf,AS Douanes de Dakar,1,0,,,,,,,RSSSF,rsssf:sene98:126,,
-1998-0063,1998,Fase única,,23,1998-07-24,,ASC Jeanne d'Arc,Port Autonome,2,0,,,,,,,RSSSF,rsssf:sene98:127,,
-1998-0064,1998,Fase única,,23,1998-07-24,,DUC,US Gorée,1,0,,,,,,,RSSSF,rsssf:sene98:128,,
-1998-0065,1998,Fase única,,23,1998-07-24,,US Ouakam,ASC Yeggo,0,0,,,,,,,RSSSF,rsssf:sene98:129,,
-1998-0066,1998,Fase única,,23,1998-07-24,,AS Pikine,US Rail,1,1,,,,,,,RSSSF,rsssf:sene98:130,,
-1998-0067,1998,Fase única,,23,1998-07-24,,CSS Richard-Toll,ASEC Ndiambour,0,1,,,,,,,RSSSF,rsssf:sene98:131,,
-1998-0068,1998,Fase única,,23,1998-07-24,,ASC La Linguère,Sonacos,1,0,,,,,,,RSSSF,rsssf:sene98:132,,
-1998-0069,1998,Fase única,,24,1998-08-01,,DUC,ASC La Linguère,0,1,,,,,,,RSSSF,rsssf:sene98:135,,
-1998-0070,1998,Fase única,,24,1998-08-01,,US Gorée,Sonacos,0,0,,,,,,,RSSSF,rsssf:sene98:136,,
-1998-0071,1998,Fase única,,24,1998-08-01,,ASC Yeggo,AS Douanes de Dakar,0,1,,,,,,,RSSSF,rsssf:sene98:137,,
-1998-0072,1998,Fase única,,24,1998-08-01,,ASC Jeanne d'Arc,US Ouakam,2,0,,,,,,,RSSSF,rsssf:sene98:138,,
-1998-0073,1998,Fase única,,24,1998-08-01,,ASEC Ndiambour,AS Pikine,1,0,,,,,,,RSSSF,rsssf:sene98:139,,
-1998-0074,1998,Fase única,,24,1998-08-01,,CSS Richard-Toll,ASC Jaraaf,0,1,,,,,,,RSSSF,rsssf:sene98:140,,
-1998-0075,1998,Fase única,,24,1998-08-01,,US Rail,Port Autonome,1,1,,,,,,,RSSSF,rsssf:sene98:141,,
+1998-0049,1998,Fase única,,21,,,ASC Jeanne d'Arc,US Gorée,0,1,,,,,,,RSSSF,rsssf:sene98:108,,data entre 04/07/1998 e 05/07/1998 (a página dá só o intervalo)
+1998-0050,1998,Fase única,,21,,,AS Pikine,CSS Richard-Toll,0,0,,,,,,,RSSSF,rsssf:sene98:109,,data entre 04/07/1998 e 05/07/1998 (a página dá só o intervalo)
+1998-0051,1998,Fase única,,21,,,AS Douanes de Dakar,ASC La Linguère,3,3,,,,,,,RSSSF,rsssf:sene98:110,,data entre 04/07/1998 e 05/07/1998 (a página dá só o intervalo)
+1998-0052,1998,Fase única,,21,,,ASEC Ndiambour,Port Autonome,2,1,,,,,,,RSSSF,rsssf:sene98:111,,data entre 04/07/1998 e 05/07/1998 (a página dá só o intervalo)
+1998-0053,1998,Fase única,,21,,,US Ouakam,Sonacos,2,1,,,,,,,RSSSF,rsssf:sene98:112,,data entre 04/07/1998 e 05/07/1998 (a página dá só o intervalo)
+1998-0054,1998,Fase única,,21,,,DUC,ASC Jaraaf,1,1,,,,,,,RSSSF,rsssf:sene98:113,,data entre 04/07/1998 e 05/07/1998 (a página dá só o intervalo)
+1998-0055,1998,Fase única,,22,,,ASC La Linguère,AS Pikine,1,0,,,,,,,RSSSF,rsssf:sene98:117,,data entre 18/07/1998 e 19/07/1998 (a página dá só o intervalo)
+1998-0056,1998,Fase única,,22,,,CSS Richard-Toll,US Gorée,1,0,,,,,,,RSSSF,rsssf:sene98:118,,data entre 18/07/1998 e 19/07/1998 (a página dá só o intervalo)
+1998-0057,1998,Fase única,,22,,,AS Douanes de Dakar,ASEC Ndiambour,1,0,,,,,,,RSSSF,rsssf:sene98:119,,data entre 18/07/1998 e 19/07/1998 (a página dá só o intervalo)
+1998-0058,1998,Fase única,,22,,,Sonacos,Port Autonome,1,0,,,,,,,RSSSF,rsssf:sene98:120,,data entre 18/07/1998 e 19/07/1998 (a página dá só o intervalo)
+1998-0059,1998,Fase única,,22,,,ASC Jaraaf,US Rail,1,0,,,,,,,RSSSF,rsssf:sene98:121,,data entre 18/07/1998 e 19/07/1998 (a página dá só o intervalo)
+1998-0060,1998,Fase única,,22,,,ASC Jeanne d'Arc,ASC Yeggo,1,0,,,,,,,RSSSF,rsssf:sene98:122,,data entre 18/07/1998 e 19/07/1998 (a página dá só o intervalo)
+1998-0061,1998,Fase única,,22,,,DUC,US Ouakam,0,0,,,,,,,RSSSF,rsssf:sene98:123,,data entre 18/07/1998 e 19/07/1998 (a página dá só o intervalo)
+1998-0062,1998,Fase única,,23,,,ASC Jaraaf,AS Douanes de Dakar,1,0,,,,,,,RSSSF,rsssf:sene98:126,,data entre 24/07/1998 e 25/07/1998 (a página dá só o intervalo)
+1998-0063,1998,Fase única,,23,,,ASC Jeanne d'Arc,Port Autonome,2,0,,,,,,,RSSSF,rsssf:sene98:127,,data entre 24/07/1998 e 25/07/1998 (a página dá só o intervalo)
+1998-0064,1998,Fase única,,23,,,DUC,US Gorée,1,0,,,,,,,RSSSF,rsssf:sene98:128,,data entre 24/07/1998 e 25/07/1998 (a página dá só o intervalo)
+1998-0065,1998,Fase única,,23,,,US Ouakam,ASC Yeggo,0,0,,,,,,,RSSSF,rsssf:sene98:129,,data entre 24/07/1998 e 25/07/1998 (a página dá só o intervalo)
+1998-0066,1998,Fase única,,23,,,AS Pikine,US Rail,1,1,,,,,,,RSSSF,rsssf:sene98:130,,data entre 24/07/1998 e 25/07/1998 (a página dá só o intervalo)
+1998-0067,1998,Fase única,,23,,,CSS Richard-Toll,ASEC Ndiambour,0,1,,,,,,,RSSSF,rsssf:sene98:131,,data entre 24/07/1998 e 25/07/1998 (a página dá só o intervalo)
+1998-0068,1998,Fase única,,23,,,ASC La Linguère,Sonacos,1,0,,,,,,,RSSSF,rsssf:sene98:132,,data entre 24/07/1998 e 25/07/1998 (a página dá só o intervalo)
+1998-0069,1998,Fase única,,24,,,DUC,ASC La Linguère,0,1,,,,,,,RSSSF,rsssf:sene98:135,,data entre 01/08/1998 e 02/08/1998 (a página dá só o intervalo)
+1998-0070,1998,Fase única,,24,,,US Gorée,Sonacos,0,0,,,,,,,RSSSF,rsssf:sene98:136,,data entre 01/08/1998 e 02/08/1998 (a página dá só o intervalo)
+1998-0071,1998,Fase única,,24,,,ASC Yeggo,AS Douanes de Dakar,0,1,,,,,,,RSSSF,rsssf:sene98:137,,data entre 01/08/1998 e 02/08/1998 (a página dá só o intervalo)
+1998-0072,1998,Fase única,,24,,,ASC Jeanne d'Arc,US Ouakam,2,0,,,,,,,RSSSF,rsssf:sene98:138,,data entre 01/08/1998 e 02/08/1998 (a página dá só o intervalo)
+1998-0073,1998,Fase única,,24,,,ASEC Ndiambour,AS Pikine,1,0,,,,,,,RSSSF,rsssf:sene98:139,,data entre 01/08/1998 e 02/08/1998 (a página dá só o intervalo)
+1998-0074,1998,Fase única,,24,,,CSS Richard-Toll,ASC Jaraaf,0,1,,,,,,,RSSSF,rsssf:sene98:140,,data entre 01/08/1998 e 02/08/1998 (a página dá só o intervalo)
+1998-0075,1998,Fase única,,24,,,US Rail,Port Autonome,1,1,,,,,,,RSSSF,rsssf:sene98:141,,data entre 01/08/1998 e 02/08/1998 (a página dá só o intervalo)
 1998-0076,1998,Fase única,,25,1998-08-12,,Port Autonome,ASC Jaraaf,0,0,,,,,,,RSSSF,rsssf:sene98:144,,
 1998-0077,1998,Fase única,,25,1998-08-12,,US Rail,ASEC Ndiambour,2,1,,,,,,,RSSSF,rsssf:sene98:145,,
 1998-0078,1998,Fase única,,25,1998-08-12,,AS Douanes de Dakar,DUC,2,1,,,,,,,RSSSF,rsssf:sene98:146,,
@@ -1897,13 +1897,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-04-0189,2003/04,Fase única,,19,2004-05-06,,US Ouakam,AS Douanes de Dakar,1,0,,,,,,,RSSSF,rsssf:sene04:319,,
 2003-04-0190,2003/04,Fase única,,19,2004-05-06,,ASC Jeanne d'Arc,ASC Saloum,1,0,,,,,,,RSSSF,rsssf:sene04:320,,
 2003-04-0191,2003/04,Fase única,,19,2004-05-06,,ASC HLM,US Rail,1,0,,,,,,,RSSSF,rsssf:sene04:321,,
-2003-04-0192,2003/04,Fase única,,20,2004-05-14,,CSS Richard-Toll,Port Autonome,0,0,,,,,,,RSSSF,rsssf:sene04:325,,
-2003-04-0193,2003/04,Fase única,,20,2004-05-14,,ASC Khombole,Sonacos,1,1,,,,,,,RSSSF,rsssf:sene04:326,,
-2003-04-0194,2003/04,Fase única,,20,2004-05-14,,ASC HLM,ASFA,2,1,,,,,,,RSSSF,rsssf:sene04:327,,
-2003-04-0195,2003/04,Fase única,,20,2004-05-14,,ASC La Linguère,ASC Jaraaf,0,1,,,,,,,RSSSF,rsssf:sene04:328,,
-2003-04-0196,2003/04,Fase única,,20,2004-05-14,,ASC Police de Dakar,US Rail,1,1,,,,,,,RSSSF,rsssf:sene04:329,,
-2003-04-0197,2003/04,Fase única,,20,2004-05-14,,Stade de Mbour,ASC Saloum,1,0,,,,,,,RSSSF,rsssf:sene04:330,,
-2003-04-0198,2003/04,Fase única,,20,2004-05-14,,Casa Sports,US Gorée,1,0,,,,,,,RSSSF,rsssf:sene04:331,,
+2003-04-0192,2003/04,Fase única,,20,,,CSS Richard-Toll,Port Autonome,0,0,,,,,,,RSSSF,rsssf:sene04:325,,data entre 14/05/2004 e 15/05/2004 (a página dá só o intervalo)
+2003-04-0193,2003/04,Fase única,,20,,,ASC Khombole,Sonacos,1,1,,,,,,,RSSSF,rsssf:sene04:326,,data entre 14/05/2004 e 15/05/2004 (a página dá só o intervalo)
+2003-04-0194,2003/04,Fase única,,20,,,ASC HLM,ASFA,2,1,,,,,,,RSSSF,rsssf:sene04:327,,data entre 14/05/2004 e 15/05/2004 (a página dá só o intervalo)
+2003-04-0195,2003/04,Fase única,,20,,,ASC La Linguère,ASC Jaraaf,0,1,,,,,,,RSSSF,rsssf:sene04:328,,data entre 14/05/2004 e 15/05/2004 (a página dá só o intervalo)
+2003-04-0196,2003/04,Fase única,,20,,,ASC Police de Dakar,US Rail,1,1,,,,,,,RSSSF,rsssf:sene04:329,,data entre 14/05/2004 e 15/05/2004 (a página dá só o intervalo)
+2003-04-0197,2003/04,Fase única,,20,,,Stade de Mbour,ASC Saloum,1,0,,,,,,,RSSSF,rsssf:sene04:330,,data entre 14/05/2004 e 15/05/2004 (a página dá só o intervalo)
+2003-04-0198,2003/04,Fase única,,20,,,Casa Sports,US Gorée,1,0,,,,,,,RSSSF,rsssf:sene04:331,,data entre 14/05/2004 e 15/05/2004 (a página dá só o intervalo)
 2003-04-0199,2003/04,Fase única,,20,2004-05-19,,ASC Jeanne d'Arc,DUC,1,1,,,,,,,RSSSF,rsssf:sene04:333,,
 2003-04-0200,2003/04,Fase única,,20,2004-05-19,,US Ouakam,ASEC Ndiambour,1,0,,,,,,,RSSSF,rsssf:sene04:334,,
 2003-04-0201,2003/04,Fase única,,20,2004-05-20,,Guédiawaye FC,AS Douanes de Dakar,2,0,,,,,,,RSSSF,rsssf:sene04:336,,
@@ -2232,12 +2232,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0142,2005,Fase única,,16,2005-06-01,,DUC,ETICS de Mboro,3,0,,,,,,,RSSSF,rsssf:sene05:260,,
 2005-0143,2005,Fase única,,16,2005-06-01,,ASC Jeanne d'Arc,Port Autonome,1,1,,,,,,,RSSSF,rsssf:sene05:261,,
 2005-0144,2005,Fase única,,16,2005-06-02,,CSS Richard-Toll,ASC HLM,2,0,,,,,,,RSSSF,rsssf:sene05:263,,
-2005-0145,2005,Fase única,,17,2005-06-04,,US Gorée,AS Douanes de Dakar,2,1,,,,,,,RSSSF,rsssf:sene05:267,,
-2005-0146,2005,Fase única,,17,2005-06-04,,Guédiawaye FC,DUC,0,0,,,,,,,RSSSF,rsssf:sene05:268,,
-2005-0147,2005,Fase única,,17,2005-06-04,,ETICS de Mboro,ASC Jaraaf,1,0,,,,,,,RSSSF,rsssf:sene05:269,,
-2005-0148,2005,Fase única,,17,2005-06-04,,Sonacos,ASEC Ndiambour,1,0,,,,,,,RSSSF,rsssf:sene05:270,,
-2005-0149,2005,Fase única,,17,2005-06-04,,US Ouakam,Casa Sports,3,1,,,,,,,RSSSF,rsssf:sene05:271,,
-2005-0150,2005,Fase única,,17,2005-06-04,,RS Yoff,ASC Jeanne d'Arc,0,0,,,,,,,RSSSF,rsssf:sene05:272,,
+2005-0145,2005,Fase única,,17,,,US Gorée,AS Douanes de Dakar,2,1,,,,,,,RSSSF,rsssf:sene05:267,,data entre 04/06/2005 e 05/06/2005 (a página dá só o intervalo)
+2005-0146,2005,Fase única,,17,,,Guédiawaye FC,DUC,0,0,,,,,,,RSSSF,rsssf:sene05:268,,data entre 04/06/2005 e 05/06/2005 (a página dá só o intervalo)
+2005-0147,2005,Fase única,,17,,,ETICS de Mboro,ASC Jaraaf,1,0,,,,,,,RSSSF,rsssf:sene05:269,,data entre 04/06/2005 e 05/06/2005 (a página dá só o intervalo)
+2005-0148,2005,Fase única,,17,,,Sonacos,ASEC Ndiambour,1,0,,,,,,,RSSSF,rsssf:sene05:270,,data entre 04/06/2005 e 05/06/2005 (a página dá só o intervalo)
+2005-0149,2005,Fase única,,17,,,US Ouakam,Casa Sports,3,1,,,,,,,RSSSF,rsssf:sene05:271,,data entre 04/06/2005 e 05/06/2005 (a página dá só o intervalo)
+2005-0150,2005,Fase única,,17,,,RS Yoff,ASC Jeanne d'Arc,0,0,,,,,,,RSSSF,rsssf:sene05:272,,data entre 04/06/2005 e 05/06/2005 (a página dá só o intervalo)
 2005-0151,2005,Fase única,,17,2005-06-06,,ASC HLM,ASC Saloum,0,0,,,,,,,RSSSF,rsssf:sene05:274,,
 2005-0152,2005,Fase única,,17,2005-06-06,,Port Autonome,US Rail,1,0,,,,,,,RSSSF,rsssf:sene05:275,,
 2005-0153,2005,Fase única,,17,2005-06-06,,Stade de Mbour,CSS Richard-Toll,0,0,,,,,,,RSSSF,rsssf:sene05:276,,
@@ -2694,13 +2694,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-07-0133,2006/07,Primeira fase,B,17,2007-07-01,,ASC Jaraaf,Guédiawaye FC,0,2,,,awd,,,,RSSSF,rsssf:sene07:387,,decidido fora de campo; awarded 0-2; Diaraf dns
 2006-07-0134,2006/07,Primeira fase,B,17,2007-07-01,,Renaissance de Dakar,ASC Yakaar,,,,,awd,,,,RSSSF,rsssf:sene07:388,,decidido fora de campo; both 0-2 awarded; Renaissance and Yakaar dns
 2006-07-0135,2006/07,Primeira fase,B,17,2007-07-01,,ASC Saloum,DUC,2,0,,,awd,,,,RSSSF,rsssf:sene07:389,,decidido fora de campo; awarded 2-0; DUC dns
-2006-07-0136,2006/07,Primeira fase,A,18,2007-07-07,,Thiès FC,ASC Jeanne d'Arc,2,0,,,awd,,,,RSSSF,rsssf:sene07:395,,decidido fora de campo; awarded 2-0; Jeanne d Arc dns
-2006-07-0137,2006/07,Primeira fase,A,18,2007-07-07,,ASC HLM,ASC Xam-Xam,0,2,,,awd,,,,RSSSF,rsssf:sene07:396,,decidido fora de campo; awarded 0-2; HLM dns
-2006-07-0138,2006/07,Primeira fase,A,18,2007-07-07,,ASEC Ndiambour,Port Autonome,2,0,,,awd,,,,RSSSF,rsssf:sene07:397,,decidido fora de campo; awarded 2-0; Port dns
-2006-07-0139,2006/07,Primeira fase,B,18,2007-07-07,,US Gorée,DUC,,,,,awd,,,,RSSSF,rsssf:sene07:400,,decidido fora de campo; both 0-2 awarded; Gorée and DUC dns
-2006-07-0140,2006/07,Primeira fase,B,18,2007-07-07,,Casa Sports,Renaissance de Dakar,2,0,,,awd,,,,RSSSF,rsssf:sene07:401,,decidido fora de campo; awarded 2-0; Renaissance dns
-2006-07-0141,2006/07,Primeira fase,B,18,2007-07-07,,Stade de Mbour,Guédiawaye FC,2,1,,,,,,,RSSSF,rsssf:sene07:402,,
-2006-07-0142,2006/07,Primeira fase,B,18,2007-07-07,,ASC Yakaar,ASC Saloum,0,2,,,awd,,,,RSSSF,rsssf:sene07:403,,decidido fora de campo; awarded 0-2; Yakaar dns
+2006-07-0136,2006/07,Primeira fase,A,18,,,Thiès FC,ASC Jeanne d'Arc,2,0,,,awd,,,,RSSSF,rsssf:sene07:395,,decidido fora de campo; awarded 2-0; Jeanne d Arc dns; data entre 07/07/2007 e 08/07/2007 (a página dá só o intervalo)
+2006-07-0137,2006/07,Primeira fase,A,18,,,ASC HLM,ASC Xam-Xam,0,2,,,awd,,,,RSSSF,rsssf:sene07:396,,decidido fora de campo; awarded 0-2; HLM dns; data entre 07/07/2007 e 08/07/2007 (a página dá só o intervalo)
+2006-07-0138,2006/07,Primeira fase,A,18,,,ASEC Ndiambour,Port Autonome,2,0,,,awd,,,,RSSSF,rsssf:sene07:397,,decidido fora de campo; awarded 2-0; Port dns; data entre 07/07/2007 e 08/07/2007 (a página dá só o intervalo)
+2006-07-0139,2006/07,Primeira fase,B,18,,,US Gorée,DUC,,,,,awd,,,,RSSSF,rsssf:sene07:400,,decidido fora de campo; both 0-2 awarded; Gorée and DUC dns; data entre 07/07/2007 e 08/07/2007 (a página dá só o intervalo)
+2006-07-0140,2006/07,Primeira fase,B,18,,,Casa Sports,Renaissance de Dakar,2,0,,,awd,,,,RSSSF,rsssf:sene07:401,,decidido fora de campo; awarded 2-0; Renaissance dns; data entre 07/07/2007 e 08/07/2007 (a página dá só o intervalo)
+2006-07-0141,2006/07,Primeira fase,B,18,,,Stade de Mbour,Guédiawaye FC,2,1,,,,,,,RSSSF,rsssf:sene07:402,,data entre 07/07/2007 e 08/07/2007 (a página dá só o intervalo)
+2006-07-0142,2006/07,Primeira fase,B,18,,,ASC Yakaar,ASC Saloum,0,2,,,awd,,,,RSSSF,rsssf:sene07:403,,decidido fora de campo; awarded 0-2; Yakaar dns; data entre 07/07/2007 e 08/07/2007 (a página dá só o intervalo)
 2006-07-0143,2006/07,Fase final,,1,2007-07-15,,Stade de Mbour,AS Douanes de Dakar,0,1,,,,,,,RSSSF,rsssf:sene07:466,,
 2006-07-0144,2006/07,Fase final,,1,2007-07-15,,US Ouakam,ASC Saloum,0,1,,,,,,,RSSSF,rsssf:sene07:468,,
 2006-07-0145,2006/07,Fase final,,1,2007-07-25,,Casa Sports,ASC Xam-Xam,2,0,,,,,,,RSSSF,rsssf:sene07:471,,

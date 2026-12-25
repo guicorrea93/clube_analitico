@@ -324,12 +324,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-00-0082,1999/00,Fase única,,14,2000-01-15,,Nkomazi Sundowns,Mhlume United,1,2,,,,,,,RSSSF,rsssf:swaz00:179,,
 1999-00-0083,1999/00,Fase única,,14,2000-01-16,,Manzini Wanderers,Young Buffaloes,1,2,,,,,,,RSSSF,rsssf:swaz00:181,,
 1999-00-0084,1999/00,Fase única,,14,2000-01-16,,Mbabane Highlanders,Green Mamba,1,1,,,,,,,RSSSF,rsssf:swaz00:182,,
-1999-00-0085,1999/00,Fase única,,15,2000-02-05,,Mbabane Highlanders,Eleven Men in Flight,4,2,,,,,,,RSSSF,rsssf:swaz00:185,,
-1999-00-0086,1999/00,Fase única,,15,2000-02-05,,Manzini Wanderers,Royal Leopards,4,2,,,,,,,RSSSF,rsssf:swaz00:186,,
-1999-00-0087,1999/00,Fase única,,15,2000-02-05,,Manzini Sundowns,Mhlambanyatsi Rovers,1,0,,,,,,,RSSSF,rsssf:swaz00:187,,
-1999-00-0088,1999/00,Fase única,,15,2000-02-05,,Green Mamba,Gege Happy Stars,4,0,,,,,,,RSSSF,rsssf:swaz00:188,,
-1999-00-0089,1999/00,Fase única,,15,2000-02-05,,Young Buffaloes,Mhlume United,3,0,,,,,,,RSSSF,rsssf:swaz00:189,,
-1999-00-0090,1999/00,Fase única,,15,2000-02-05,,Mbabane Swallows,Nkomazi Sundowns,3,1,,,,,,,RSSSF,rsssf:swaz00:190,,
+1999-00-0085,1999/00,Fase única,,15,,,Mbabane Highlanders,Eleven Men in Flight,4,2,,,,,,,RSSSF,rsssf:swaz00:185,,data entre 05/02/2000 e 06/02/2000 (a página dá só o intervalo)
+1999-00-0086,1999/00,Fase única,,15,,,Manzini Wanderers,Royal Leopards,4,2,,,,,,,RSSSF,rsssf:swaz00:186,,data entre 05/02/2000 e 06/02/2000 (a página dá só o intervalo)
+1999-00-0087,1999/00,Fase única,,15,,,Manzini Sundowns,Mhlambanyatsi Rovers,1,0,,,,,,,RSSSF,rsssf:swaz00:187,,data entre 05/02/2000 e 06/02/2000 (a página dá só o intervalo)
+1999-00-0088,1999/00,Fase única,,15,,,Green Mamba,Gege Happy Stars,4,0,,,,,,,RSSSF,rsssf:swaz00:188,,data entre 05/02/2000 e 06/02/2000 (a página dá só o intervalo)
+1999-00-0089,1999/00,Fase única,,15,,,Young Buffaloes,Mhlume United,3,0,,,,,,,RSSSF,rsssf:swaz00:189,,data entre 05/02/2000 e 06/02/2000 (a página dá só o intervalo)
+1999-00-0090,1999/00,Fase única,,15,,,Mbabane Swallows,Nkomazi Sundowns,3,1,,,,,,,RSSSF,rsssf:swaz00:190,,data entre 05/02/2000 e 06/02/2000 (a página dá só o intervalo)
 1999-00-0091,1999/00,Fase única,,16,2000-02-11,,Eleven Men in Flight,Green Mamba,0,3,,,,,,,RSSSF,rsssf:swaz00:194,,
 1999-00-0092,1999/00,Fase única,,16,2000-02-11,,Young Buffaloes,Royal Leopards,1,0,,,,,,,RSSSF,rsssf:swaz00:195,,
 1999-00-0093,1999/00,Fase única,,16,2000-02-12,,Gege Happy Stars,Nkomazi Sundowns,1,9,,,,,,,RSSSF,rsssf:swaz00:197,,
@@ -880,12 +880,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-04-0125,2003/04,Fase única,,21,2004-05-08,,Young Buffaloes,Mhlume United,1,4,,,,,,,RSSSF,rsssf:swaz04:361,,
 2003-04-0126,2003/04,Fase única,,21,2004-05-09,,Manzini Sundowns,Mbabane Swallows,2,1,,,,,,,RSSSF,rsssf:swaz04:365,,
 2003-04-0127,2003/04,Fase única,,21,,,Simunye FC,Green Mamba,3,3,,,,,,,RSSSF,rsssf:swaz04:368,,inferred
-2003-04-0128,2003/04,Fase única,,22,2004-05-15,,Mbabane Highlanders,Mhlambanyatsi Rovers,1,1,,,,,,,RSSSF,rsssf:swaz04:371,,
-2003-04-0129,2003/04,Fase única,,22,2004-05-15,,Manzini Wanderers,Young Buffaloes,1,0,,,,,,,RSSSF,rsssf:swaz04:373,,
-2003-04-0130,2003/04,Fase única,,22,2004-05-15,,Umbelebele,Simunye FC,3,3,,,,,,,RSSSF,rsssf:swaz04:374,,inferred
-2003-04-0131,2003/04,Fase única,,22,2004-05-15,,Mbabane Swallows,Hub Sundowns,2,1,,,,,,,RSSSF,rsssf:swaz04:375,,inferred
-2003-04-0132,2003/04,Fase única,,22,2004-05-15,,Manzini Sundowns,Green Mamba,1,2,,,,,,,RSSSF,rsssf:swaz04:376,,inferred
-2003-04-0133,2003/04,Fase única,,22,2004-05-15,,Moneni Pirates,Mhlume United,4,1,,,,,,,RSSSF,rsssf:swaz04:377,,inferred
+2003-04-0128,2003/04,Fase única,,22,,,Mbabane Highlanders,Mhlambanyatsi Rovers,1,1,,,,,,,RSSSF,rsssf:swaz04:371,,data entre 15/05/2004 e 16/05/2004 (a página dá só o intervalo)
+2003-04-0129,2003/04,Fase única,,22,,,Manzini Wanderers,Young Buffaloes,1,0,,,,,,,RSSSF,rsssf:swaz04:373,,data entre 15/05/2004 e 16/05/2004 (a página dá só o intervalo)
+2003-04-0130,2003/04,Fase única,,22,,,Umbelebele,Simunye FC,3,3,,,,,,,RSSSF,rsssf:swaz04:374,,inferred; data entre 15/05/2004 e 16/05/2004 (a página dá só o intervalo)
+2003-04-0131,2003/04,Fase única,,22,,,Mbabane Swallows,Hub Sundowns,2,1,,,,,,,RSSSF,rsssf:swaz04:375,,inferred; data entre 15/05/2004 e 16/05/2004 (a página dá só o intervalo)
+2003-04-0132,2003/04,Fase única,,22,,,Manzini Sundowns,Green Mamba,1,2,,,,,,,RSSSF,rsssf:swaz04:376,,inferred; data entre 15/05/2004 e 16/05/2004 (a página dá só o intervalo)
+2003-04-0133,2003/04,Fase única,,22,,,Moneni Pirates,Mhlume United,4,1,,,,,,,RSSSF,rsssf:swaz04:377,,inferred; data entre 15/05/2004 e 16/05/2004 (a página dá só o intervalo)
 2004-05-0001,2004/05,Fase única,,1,2004-09-25,,Mhlambanyatsi Rovers,Mbabane Highlanders,3,0,,,,,,,RSSSF,rsssf:swaz05:37,,
 2004-05-0002,2004/05,Fase única,,1,2004-09-26,,Hub Sundowns,Manzini Wanderers,1,2,,,,,,,RSSSF,rsssf:swaz05:41,"Sibusiso Dlamini 62pen; Doctor '16V' Nxumalo 38, Ngwazi Magwaza 87",
 2004-05-0003,2004/05,Fase única,,1,2004-09-26,,Manzini Sundowns,Ubombo Sugar,1,0,,,,,,,RSSSF,rsssf:swaz05:43,,
@@ -988,8 +988,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-05-0100,2004/05,Fase única,,17,2005-02-19,,Mbabane Swallows,Hub Sundowns,4,1,,,,,,,RSSSF,rsssf:swaz05:314,,
 2004-05-0101,2004/05,Fase única,,17,2005-02-19,,Manzini Wanderers,Mhlume United,0,0,,,,,,,RSSSF,rsssf:swaz05:317,,
 2004-05-0102,2004/05,Fase única,,17,2005-02-19,,Moneni Pirates,Green Mamba,0,3,,,,,,,RSSSF,rsssf:swaz05:318,,
-2004-05-0103,2004/05,Fase única,,17,2005-02-19,,Ubombo Sugar,Mhlambanyatsi Rovers,0,3,,,,,,,RSSSF,rsssf:swaz05:321,,
-2004-05-0104,2004/05,Fase única,,17,2005-02-19,,Manzini Sundowns,Royal Leopards,1,0,,,,,,,RSSSF,rsssf:swaz05:323,,
+2004-05-0103,2004/05,Fase única,,17,,,Ubombo Sugar,Mhlambanyatsi Rovers,0,3,,,,,,,RSSSF,rsssf:swaz05:321,,data entre 19/02/2005 e 20/02/2005 (a página dá só o intervalo)
+2004-05-0104,2004/05,Fase única,,17,,,Manzini Sundowns,Royal Leopards,1,0,,,,,,,RSSSF,rsssf:swaz05:323,,data entre 19/02/2005 e 20/02/2005 (a página dá só o intervalo)
 2004-05-0105,2004/05,Fase única,,17,2005-02-20,,Mbabane Highlanders,Young Buffaloes,0,0,,,,,,,RSSSF,rsssf:swaz05:326,,
 2004-05-0106,2004/05,Fase única,,18,2005-02-24,,Hub Sundowns,Green Mamba,0,3,,,,,,,RSSSF,rsssf:swaz05:330,,
 2004-05-0107,2004/05,Fase única,,18,2005-02-25,,Manzini Sundowns,Mhlume United,3,1,,,,,,,RSSSF,rsssf:swaz05:333,,
@@ -1113,7 +1113,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-06-0089,2005/06,Fase única,,15,2006-02-25,,Eleven Men in Flight,Mbabane Highlanders,0,2,,,,,,,RSSSF,rsssf:swaz06:294,,
 2005-06-0090,2005/06,Fase única,,15,2006-02-26,,Manzini Sundowns,Malanti Chiefs,1,1,,,,,,,RSSSF,rsssf:swaz06:297,,
 2005-06-0091,2005/06,Fase única,,16,2006-03-10,,Manzini Sundowns,Royal Leopards,1,2,,,,,,,RSSSF,rsssf:swaz06:302,,
-2005-06-0092,2005/06,Fase única,,16,,,RSSC United,Young Buffaloes,1,1,,,,,,,RSSSF,rsssf:swaz06:304,,Mar 10 or 11
+2005-06-0092,2005/06,Fase única,,16,,,RSSC United,Young Buffaloes,1,1,,,,,,,RSSSF,rsssf:swaz06:304,,data entre 10/03/2006 e 11/03/2006 (a página dá só o intervalo)
 2005-06-0093,2005/06,Fase única,,16,2006-03-11,,Mbabane Highlanders,Mbabane Swallows,3,2,,,,,,,RSSSF,rsssf:swaz06:306,,
 2005-06-0094,2005/06,Fase única,,16,2006-03-11,,Malanti Chiefs,Mhlambanyatsi Rovers,0,0,,,,,,,RSSSF,rsssf:swaz06:309,,
 2005-06-0095,2005/06,Fase única,,16,2006-03-11,,Moneni Pirates,Eleven Men in Flight,2,0,,,,,,,RSSSF,rsssf:swaz06:310,,
@@ -1260,7 +1260,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-07-0101,2006/07,Fase única,,17,2007-03-10,,Manzini Wanderers,Mbabane Swallows,0,1,,,,,,,RSSSF,rsssf:swaz07:302,,
 2006-07-0102,2006/07,Fase única,,17,2007-03-10,,Midas Mbabane City,Hub Sundowns,4,1,,,,,,,RSSSF,rsssf:swaz07:304,,
 2006-07-0103,2006/07,Fase única,,17,2007-03-11,,Malanti Chiefs,Mbabane Highlanders,0,0,,,,,,,RSSSF,rsssf:swaz07:307,,
-2006-07-0104,2006/07,Fase única,,18,2007-04-13,,Malanti Chiefs,Young Buffaloes,1,0,,,,,,,RSSSF,rsssf:swaz07:311,,
+2006-07-0104,2006/07,Fase única,,18,,,Malanti Chiefs,Young Buffaloes,1,0,,,,,,,RSSSF,rsssf:swaz07:311,,data entre 13/04/2007 e 15/04/2007 (a página dá só o intervalo)
 2006-07-0105,2006/07,Fase única,,18,2007-04-14,,Eleven Men in Flight,Hub Sundowns,2,2,,,,,,,RSSSF,rsssf:swaz07:313,,
 2006-07-0106,2006/07,Fase única,,18,2007-04-14,,Manzini Sundowns,Manzini Wanderers,1,1,,,,,,,RSSSF,rsssf:swaz07:316,,
 2006-07-0107,2006/07,Fase única,,18,2007-04-14,,Mbabane Swallows,Midas Mbabane City,1,1,,,,,,,RSSSF,rsssf:swaz07:318,,
