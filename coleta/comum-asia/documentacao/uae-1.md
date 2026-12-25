@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 ## 1. O que temos
 
 - **Edições:** 53, de 1973/74 a 2025/26; 21 sem jogos.
-- **Jogos:** 4581 (4581 com placar); **gols:** 14679; **gols com autor:** 3158 (22%); **cartões:** 0.
-- **Clubes:** 23; **artilheiros:** 5 edições com artilheiro (5 linhas, com empates).
+- **Jogos:** 4581 (4581 com placar); **gols:** 14679; **gols com autor:** 11693 (80%); **cartões:** 5209.
+- **Clubes:** 23; **artilheiros:** 21 edições com artilheiro (22 linhas, com empates).
 - **Classificação final:** 52 edições; **tabelas publicadas guardadas para conferência:** 522 linhas.
-- **No banco:** sim; **último commit do pacote:** e0afcd3a.
+- **No banco:** sim; **último commit do pacote:** c7c6d438.
 - **Observação da competição:** UAE Football League (1973/74-2007/08) e UAE Pro League (2008/09 em diante); 1973/74 declarado oficial em 2001
 
 ## 2. Edições, fontes e regras
@@ -21,18 +21,18 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 
 **Edições:** 53, de 1973/74 a 2025/26 (escopo aprovado pelo Guilherme em 25/11/2026): UAE Football League até 2007/08 e UAE Pro League depois. O título de 1973/74 (Al-Oroba, hoje Sharjah) era "experimental" e foi declarado oficial pela federação em 2001. 1990/91 (Guerra do Golfo) e 2019/20 (covid) sem campeão. Os torneios regionais de antes de 1973 ficam de fora. Campeão e vice: a lista da Wikipédia em inglês ("UAE Pro League"), igual à da RSSSF (`uaechamp.html`) nas 53 temporadas. Títulos: Al-Ain 15, Shabab Al-Ahli 9, Al-Wasl 8, Sharjah 6, Al-Wahda 4, Al-Nasr 3, Al-Shabab 3, Al-Jazira 3.
 
-**Fontes:** RSSSF (`data/coleta/uae-1/rsssf/`, pasta `tablesu/` do site: tabelas de vários anos de 1973/74 a 1996/97, a tabela de confrontos de 1993/94 e os jogos de 1997/98 a 2024/25, com autores dos gols até 2005/06); ogol (competição "liga-emiradense", jogos de 2006/07 a 2025/26: `data/coleta/uae-1/ogol/` e `data/cache/ogol-uae-1/`, para os escudos); Wikipédia em inglês (campeões e vices; identidade dos clubes). A ESPN não tem a liga.
+**Fontes:** RSSSF (`data/coleta/uae-1/rsssf/`, pasta `tablesu/` do site: tabelas de vários anos de 1973/74 a 1996/97, a tabela de confrontos de 1993/94 e os jogos de 1997/98 a 2024/25, com autores dos gols até 2005/06); ogol (competição "liga-emiradense", jogos de 2006/07 a 2025/26: `data/coleta/uae-1/ogol/` e `data/cache/ogol-uae-1/`, para os escudos); Wikipédia em inglês (campeões e vices; identidade dos clubes); site oficial da liga (uaeproleague.ae, 2008/09 em diante: `data/coleta/uae-1/uaepl/` e `data/cache/uaepl-uae-1/`, `baixar_uaepl.py`): estádio dos jogos de 2020/21 em diante (até 2019/20 o site repete em todos os jogos o estádio de hoje de cada clube, como o Hazza bin Zayed, inaugurado em 2014, para o Al-Ain de 2008/09: fica sem), gols com autor e cartões de 2018/19 em diante (a linha do tempo de cada jogo; antes as páginas vêm vazias) e conferência de placares, mandos e datas; transfermarkt (datas, `data/coleta/uae-1/transfermarkt/<ano>.json`, e as rodadas, `gols_<ano>.json` e `baixar_tm_gols.py`: autores dos gols de 2010/11 a 2017/18; o transfermarkt não tem a liga antes de 2010/11). A ESPN não tem a liga; o FBref e o worldfootball bloqueiam o download (403), e o Kooora novo não tem os anos antigos.
 
 **Clubes:** 23. Nome árabe com hífen, na grafia do ogol; homônimos com a cidade (Al-Wahda de Abu Dhabi, Al-Nasr de Dubai, Al-Shabab de Dubai, Al-Arabi de Umm Al Quwain, Al-Urooba de Fujairah). Identidade (decisão do Guilherme, 25/11): o Shabab Al-Ahli continua o Al-Ahli de Dubai (fusão de 2017 com o Al-Shabab e o Dubai CSC, que ficam separados); Sharjah = Al-Oroba; Emirates Club = Oman Club (Ras Al Khaimah, 1969); Khor Fakkan = Al-Khaleej (1981); o Al-Shaab fica separado. Regras em `coleta/uae-1/clubes_uae.py`.
 
-**Regras:** placar oficial; jogo decidido fora de campo (`awd`) com o placar dado e o de campo na observação. Jogos: da RSSSF até 2005/06 e do ogol de 2006/07 em diante; onde os dois discordam, fica o placar que fecha a tabela da RSSSF (e o `awd` da RSSSF vale sobre o ogol). Classificação: a tabela da RSSSF, com o campeão e o vice oficiais em cima (1997/98: a 2ª fase e depois a 1ª; 2003/04: o grupo final e os playoffs de classificação). Pontos por vitória tirados da tabela: 2 até 1994/95 (a tabela de 1987/88 fecha com 3) e 3 de 1995/96 em diante; bônus e punições em `ajuste_pontos`. Desempate do título (fase "Desempate do título", fora da tabela) em 1989/90, 1993/94 e 2005/06. Rebaixado: o marcado na tabela da RSSSF. Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor.
+**Regras:** placar oficial; jogo decidido fora de campo (`awd`) com o placar dado e o de campo na observação. Jogos: da RSSSF até 2005/06 e do ogol de 2006/07 em diante; onde os dois discordam, fica o placar que fecha a tabela da RSSSF (e o `awd` da RSSSF vale sobre o ogol); mando corrigido onde o ogol põe o mesmo clube em casa nos dois turnos e o site oficial dá o outro (`OGOL_MANDO`: 1 jogo em 2008/09 e 5 em 2009/10; a RSSSF confirma 5); data do ogol trocada pela do site oficial quando a RSSSF dá a mesma (26 jogos de 2008/09). Rodada com intervalo de datas na RSSSF ("[Sep 11-15]", "[Dec 5,6]"; 1997/98 e 1999/00): jogo sem data, com "data entre ... (a página dá só o intervalo)" (D-228, 25/12/2026). Classificação: a tabela da RSSSF, com o campeão e o vice oficiais em cima (1997/98: a 2ª fase e depois a 1ª; 2003/04: o grupo final e os playoffs de classificação). Pontos por vitória tirados da tabela: 2 até 1994/95 (a tabela de 1987/88 fecha com 3) e 3 de 1995/96 em diante; bônus e punições em `ajuste_pontos`. Desempate do título (fase "Desempate do título", fora da tabela) em 1989/90, 1993/94 e 2005/06. Rebaixado: o marcado na tabela da RSSSF. Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor, conferida com a ficha da temporada na Wikipédia en (2008/09 em diante; a diferença vai para a observação da edição). 1998/99: a tabela da RSSSF dá 58 gols contra ao Sharjah e não soma (657 pró, 655 contra); a classificação fica com os 60 dos jogos (`TABELA_RSSSF`).
 
 ## 3. Conferência
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 30.
-- **Edições com alguma tabela divergente** (1; motivo no relatório, na edição): 1998/99.
+- **Edições em que todas as tabelas fecham com os jogos:** 31.
+- **Edições com alguma tabela divergente** (0; motivo no relatório, na edição): nenhuma.
 - **Edições sem tabela para conferir** (22): 1974/75, 1975/76, 1976/77, 1977/78, 1978/79, 1979/80, 1980/81, 1981/82, 1982/83, 1983/84, 1984/85, 1985/86, 1986/87, 1987/88, 1988/89, 1990/91, 1991/92, 1992/93, 1994/95, 1995/96, 1996/97, 2003/04.
 - **Edições com menos jogos que o esperado:** 1989/90 (1 de 182), 1993/94 (91 de 90), 2004/05 (160 de 182), 2005/06 (133 de 132), 2019/20 (133 de 182).
 
@@ -44,10 +44,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1970s | 7 | 3 | 0% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 10 | 1 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 10 | 567 | 84% | 0% | 84% | 0% | 0% | 0% | 55% | 0.0 |
+| 1990s | 10 | 567 | 53% | 0% | 84% | 0% | 0% | 0% | 55% | 0.0 |
 | 2000s | 10 | 1297 | 100% | 0% | 95% | 0% | 0% | 0% | 51% | 0.0 |
-| 2010s | 10 | 1621 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
-| 2020s | 6 | 1092 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 2010s | 10 | 1621 | 100% | 0% | 100% | 0% | 0% | 0% | 99% | 0.6 |
+| 2020s | 6 | 1092 | 100% | 0% | 100% | 100% | 0% | 0% | 100% | 3.9 |
 
 Árbitro: só onde a fonte tem (na J1, na observação de cada jogo). Estatísticas (chutes, faltas, escanteios) não são coletadas.
 
@@ -147,16 +147,24 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2003/04: fase de grupos (2 grupos de 6), grupo final dos 2 primeiros de cada grupo e playoffs de ida e volta pelo 5º, 7º, 9º e 11º lugares; sem rebaixamento
 - 2004/05: a RSSSF tem 160 dos 182 jogos da fase de liga
 - 2007/08: Hatta x Al-Dhafra: placar da RSSSF (o ogol dá 2-1)
-- 2008/09: Al-Shabab de Dubai x Al-Wasl: placar da RSSSF (o ogol dá 3-2)
-- 2009/10: Emirates Club x Al-Wasl: placar da RSSSF (o ogol dá 4-0)
-- 2012/13: 1 jogo(s) que faltam no ogol entraram pela RSSSF; 1 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte)
-- 2013/14: 1 jogo(s) que faltam no ogol entraram pela RSSSF; 1 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte)
-- 2016/17: 3 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte)
+- 2008/09: Al-Wahda de Abu Dhabi x Al-Jazira: mando corrigido (o ogol dá Al-Jazira 1-1 Al-Wahda de Abu Dhabi em 2008-09-19); Al-Shabab de Dubai x Al-Wasl: placar da RSSSF (o ogol dá 3-2); site oficial (uaeproleague.ae): estádio em 0 jogos (antes de 2020/21 o site repete o estádio de cada clube em todos os jogos dele: fica sem); datas iguais às do pacote em 92, a 1 dia em 11 e a 2 ou 3 dias em 3 (o pacote fica com as suas); 26 data(s) do ogol trocadas pela do site, igual à da RSSSF
+- 2009/10: Ajman x Al-Dhafra: mando corrigido (o ogol dá Al-Dhafra 1-4 Ajman); Al-Shabab de Dubai x Al-Jazira: mando corrigido (o ogol dá Al-Jazira 2-1 Al-Shabab de Dubai); Sharjah x Emirates Club: mando corrigido (o ogol dá Emirates Club 1-1 Sharjah); Al-Nasr de Dubai x Al-Ain: mando corrigido (o ogol dá Al-Ain 2-0 Al-Nasr de Dubai); Baniyas x Al-Wasl: mando corrigido (o ogol dá Al-Wasl 1-2 Baniyas); Emirates Club x Al-Wasl: placar da RSSSF (o ogol dá 4-0); site oficial (uaeproleague.ae): estádio em 0 jogos (antes de 2020/21 o site repete o estádio de cada clube em todos os jogos dele: fica sem); datas iguais às do pacote em 120, a 1 dia em 8 e a 2 ou 3 dias em 0 (o pacote fica com as suas)
+- 2010/11: site oficial (uaeproleague.ae): estádio em 0 jogos (antes de 2020/21 o site repete o estádio de cada clube em todos os jogos dele: fica sem); datas iguais às do pacote em 132, a 1 dia em 0 e a 2 ou 3 dias em 0 (o pacote fica com as suas); transfermarkt (rodadas): autores dos gols em 132 jogos; artilheiro: a soma dos gols com autor dá 18 a André Senghor; a ficha da Wikipédia en dá André Senghor, 16
+- 2011/12: site oficial (uaeproleague.ae): estádio em 0 jogos (antes de 2020/21 o site repete o estádio de cada clube em todos os jogos dele: fica sem); datas iguais às do pacote em 131, a 1 dia em 0 e a 2 ou 3 dias em 1 (o pacote fica com as suas); transfermarkt (rodadas): autores dos gols em 127 jogos; 2 sem o jogo ou com outro placar; 3 em que os gols não somam o placar; artilheiro: a soma dos gols com autor dá 19 a Asamoah Gyan; a ficha da Wikipédia en dá Asamoah Gyan, 22
+- 2012/13: 1 jogo(s) que faltam no ogol entraram pela RSSSF; 1 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte); site oficial (uaeproleague.ae): estádio em 0 jogos (antes de 2020/21 o site repete o estádio de cada clube em todos os jogos dele: fica sem); datas iguais às do pacote em 181, a 1 dia em 1 e a 2 ou 3 dias em 0 (o pacote fica com as suas); transfermarkt (rodadas): autores dos gols em 180 jogos; 1 em que os gols não somam o placar
+- 2013/14: 1 jogo(s) que faltam no ogol entraram pela RSSSF; 1 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte); site oficial (uaeproleague.ae): estádio em 0 jogos (antes de 2020/21 o site repete o estádio de cada clube em todos os jogos dele: fica sem); datas iguais às do pacote em 181, a 1 dia em 1 e a 2 ou 3 dias em 0 (o pacote fica com as suas); transfermarkt (rodadas): autores dos gols em 179 jogos; 1 sem o jogo ou com outro placar; 1 em que os gols não somam o placar
+- 2014/15: site oficial (uaeproleague.ae): estádio em 0 jogos (antes de 2020/21 o site repete o estádio de cada clube em todos os jogos dele: fica sem); datas iguais às do pacote em 182, a 1 dia em 0 e a 2 ou 3 dias em 0 (o pacote fica com as suas); transfermarkt (rodadas): autores dos gols em 182 jogos
+- 2015/16: site oficial (uaeproleague.ae): estádio em 0 jogos (antes de 2020/21 o site repete o estádio de cada clube em todos os jogos dele: fica sem); datas iguais às do pacote em 182, a 1 dia em 0 e a 2 ou 3 dias em 0 (o pacote fica com as suas); transfermarkt (rodadas): autores dos gols em 181 jogos; 1 em que os gols não somam o placar
+- 2016/17: 3 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte); site oficial (uaeproleague.ae): estádio em 0 jogos (antes de 2020/21 o site repete o estádio de cada clube em todos os jogos dele: fica sem); datas iguais às do pacote em 180, a 1 dia em 2 e a 2 ou 3 dias em 0 (o pacote fica com as suas); transfermarkt (rodadas): autores dos gols em 182 jogos; artilheiro: a soma dos gols com autor dá 31 a Ali Mabkhout; a ficha da Wikipédia en dá Ali Mabkhout, 33
+- 2017/18: site oficial (uaeproleague.ae): estádio em 0 jogos (antes de 2020/21 o site repete o estádio de cada clube em todos os jogos dele: fica sem); datas iguais às do pacote em 132, a 1 dia em 0 e a 2 ou 3 dias em 0 (o pacote fica com as suas); transfermarkt (rodadas): autores dos gols em 132 jogos
+- 2018/19: site oficial (uaeproleague.ae): estádio em 0 jogos (antes de 2020/21 o site repete o estádio de cada clube em todos os jogos dele: fica sem); datas iguais às do pacote em 182, a 1 dia em 0 e a 2 ou 3 dias em 0 (o pacote fica com as suas); site oficial: linha do tempo em 182 jogos; gols com autor em 182 (onde a soma fecha com o placar) e cartões em 138 (onde todos têm o clube)
 - 2019/20: temporada cancelada (sem campeão)
-- 2021/22: 1 jogo(s) que faltam no ogol entraram pela RSSSF; 1 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte)
-- 2022/23: 1 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte)
-- 2023/24: 28 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte)
-- 2024/25: 4 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte)
+- 2020/21: site oficial (uaeproleague.ae): estádio em 182 jogos; datas iguais às do pacote em 182, a 1 dia em 0 e a 2 ou 3 dias em 0 (o pacote fica com as suas); site oficial: linha do tempo em 182 jogos; gols com autor em 181 (onde a soma fecha com o placar) e cartões em 173 (onde todos têm o clube); artilheiro: a soma dos gols com autor dá 24 a Ali Mabkhout; a ficha da Wikipédia en dá Ali Mabkhout, 25
+- 2021/22: 1 jogo(s) que faltam no ogol entraram pela RSSSF; 1 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte); site oficial (uaeproleague.ae): estádio em 182 jogos; datas iguais às do pacote em 181, a 1 dia em 1 e a 2 ou 3 dias em 0 (o pacote fica com as suas); site oficial: linha do tempo em 182 jogos; gols com autor em 181 (onde a soma fecha com o placar) e cartões em 173 (onde todos têm o clube)
+- 2022/23: 1 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte); site oficial (uaeproleague.ae): estádio em 182 jogos; datas iguais às do pacote em 181, a 1 dia em 1 e a 2 ou 3 dias em 0 (o pacote fica com as suas); site oficial: linha do tempo em 182 jogos; gols com autor em 181 (onde a soma fecha com o placar) e cartões em 172 (onde todos têm o clube); artilheiro: a soma dos gols com autor dá 27 a Ali Mabkhout e Laba Kodjo; a ficha da Wikipédia en dá Kodjo Laba, 28
+- 2023/24: 28 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte); site oficial (uaeproleague.ae): estádio em 182 jogos; datas iguais às do pacote em 154, a 1 dia em 19 e a 2 ou 3 dias em 9 (o pacote fica com as suas); site oficial: linha do tempo em 182 jogos; gols com autor em 181 (onde a soma fecha com o placar) e cartões em 173 (onde todos têm o clube); artilheiro: a soma dos gols com autor dá 18 a Omar Khribin; a ficha da Wikipédia en dá Omar Khribin, 19
+- 2024/25: 4 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte); site oficial (uaeproleague.ae): estádio em 182 jogos; datas iguais às do pacote em 178, a 1 dia em 4 e a 2 ou 3 dias em 0 (o pacote fica com as suas); site oficial: linha do tempo em 182 jogos; gols com autor em 182 (onde a soma fecha com o placar) e cartões em 175 (onde todos têm o clube)
+- 2025/26: site oficial (uaeproleague.ae): estádio em 182 jogos; datas iguais às do pacote em 182, a 1 dia em 0 e a 2 ou 3 dias em 0 (o pacote fica com as suas); site oficial: linha do tempo em 182 jogos; gols com autor em 182 (onde a soma fecha com o placar) e cartões em 171 (onde todos têm o clube)
 
 ## 6. Campeões, rebaixados e ajustes de pontos
 
@@ -247,8 +255,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/uae-1/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Linhas da tabela da RSSSF que não fecham com os jogos (e a prova) (`TABELA_RSSSF`, 2)
+### Linhas da tabela da RSSSF que não fecham com os jogos (e a prova) (`TABELA_RSSSF`, 3)
 
+- **1999 · Sharjah:** [gc = 60] a tabela da RSSSF (e a da Wikipédia en, cópia dela) dá 58 gols contra, mas soma 657 gols pró e 655 contra; os 198 jogos da RSSSF dão 60, e os outros 11 clubes fecham com a tabela: erro de digitação na tabela (pendências de fonte, 25/12/2026)
 - **2023 · Al-Wasl:** [gp = 53] a RSSSF conta o 2-0 de campo contra o Al-Nasr de Dubai; com o 3-0 dado, 53 gols pró, como na tabela da Wikipédia en (UAE1-004)
 - **2023 · Al-Nasr de Dubai:** [gc = 43] a RSSSF conta o 2-0 de campo contra o Al-Wasl; com o 3-0 dado, 43 gols contra, como na tabela da Wikipédia en (UAE1-004)
 
@@ -293,16 +302,16 @@ minúsculas) -> nome. Grafia sem regra é erro (de propósito).
 - **Fora do pacote:** a Copa do Presidente, a Copa da Liga, a Supercopa, a 2ª divisão, a repescagem e a "Super League" de 1995/96 (torneio dos 6 primeiros depois da liga, ganho pelo Al-Nasr; o campeão oficial é o Sharjah, 1º da liga).
 - **Edições sem jogos:** 21 (1974/75, 1975/76, 1976/77, 1977/78, 1978/79, 1979/80, 1980/81, 1981/82, 1982/83, 1983/84, 1984/85, 1985/86, 1986/87, 1987/88, 1988/89, 1990/91, 1991/92, 1992/93, 1994/95, 1995/96, 1996/97).
 - **Edições sem jogos** (21): 1974/75, 1975/76, 1976/77, 1977/78, 1978/79, 1979/80, 1980/81, 1981/82, 1982/83, 1983/84, 1984/85, 1985/86, 1986/87, 1987/88, 1988/89, 1990/91, 1991/92, 1992/93, 1994/95, 1995/96, 1996/97.
-- **Décadas com menos da metade dos gols com autor:** 1970s, 1980s, 2010s, 2020s.
-- **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1970s, 1980s, 1990s, 2000s, 2010s, 2020s.
+- **Décadas com menos da metade dos gols com autor:** 1970s, 1980s.
+- **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1970s, 1980s, 1990s, 2000s.
 - Estatísticas de jogo (chutes, faltas, escanteios): não coletadas.
 
 ## 9. Pendências e próximos passos
 
-- 21 temporadas sem jogos (1974/75-1992/93, menos 1989/90, e 1994/95-1996/97): a RSSSF só tem a tabela, e em 1975/76-1982/83, 1984/85, 1986/87 e 1990/91 nem a página; o ogol só tem jogos de 2006/07 em diante. Nessas, só campeão e vice ou a tabela. Fonte que resolveria: o arquivo da federação ou da UAE Pro League, ou jornais da época.
-- 2004/05: a RSSSF tem 160 dos 182 jogos (o ogol não tem o ano); a tabela não é conferida.
-- Autores dos gols só onde a RSSSF tem (1997/98-2005/06); sem cartões, estádio e público (a ESPN não tem a liga). Fonte que resolveria: o site da UAE Pro League (uaeproleague.ae) ou o FBref.
-- Diferenças de 1 gol entre os jogos e a tabela da RSSSF em 1998/99 e 2010/11; placares do ogol que não batem com a RSSSF em 2008/09 e 2009/10 (a tabela fecha com o ogol): listados em cada edição.
+- 21 temporadas sem jogos (1974/75-1992/93, menos 1989/90, e 1994/95-1996/97): a RSSSF só tem a tabela, e em 1975/76-1982/83, 1984/85, 1986/87 e 1990/91 nem a página. O ogol só tem jogos de 2006/07 em diante e o transfermarkt de 2010/11. A Wikipédia ar tem só fichas, algumas com tabela sem fonte. Nessas, só campeão e vice ou a tabela. Fonte que resolveria: o arquivo da federação ou da UAE Pro League, ou jornais da época (procurado em 25/12: RSSSF, ogol, Wikipédia ar e en, transfermarkt, Kooora; FBref e worldfootball bloqueados).
+- 2004/05: a RSSSF tem 160 dos 182 jogos; o ogol, o transfermarkt e o site oficial não têm o ano, e a Wikipédia só a tabela. A tabela não é conferida (procurado em 25/12).
+- Autores dos gols só de 1997/98 a 2005/06 (RSSSF) e de 2010/11 em diante (transfermarkt até 2017/18, site oficial depois). Faltam 2006/07 a 2009/10: o transfermarkt não tem esses anos e o site oficial tem a página vazia. Faltam também 15 jogos de 2010/11-2025/26 em que os gols não somam o placar. Cartões só de 2018/19 em diante (156 jogos sem, por cartão sem clube); estádio só de 2020/21 em diante. Sem público (o site oficial esconde). O artilheiro da soma difere da Wikipédia en em 6 temporadas (anotado). Fonte que resolveria: o arquivo da liga ou o Kooora antigo para 2006/07-2009/10.
+- 2009/10 Shabab Al-Ahli x Al-Wahda de Abu Dhabi: o site oficial e a RSSSF põem o 3-1 em casa do Al-Wahda (28/09/2009) e o 2-1 em casa do Shabab Al-Ahli; o ogol e a matriz da Wikipédia en, o contrário. Fica o do ogol, a tabela é a mesma; sem 3ª fonte. 2011/12 Al-Ain x Ajman: o ogol e o site põem o Al-Ain em casa nos dois turnos, e só a matriz da Wikipédia en dá o outro mando.
 
 ## 10. Arquivos e comandos
 
@@ -312,6 +321,8 @@ Código em `coleta/uae-1/`:
 |---|---|
 | `baixar_ogol.py` | Baixa o calendário de cada edição da liga dos Emirados no ogol ("liga-emiradense", |
 | `baixar_rsssf.py` | Baixa as páginas da RSSSF da 1ª divisão dos Emirados Árabes Unidos para data/coleta/uae-1/rsssf/: a lista de campeões |
+| `baixar_tm_gols.py` | Baixa as rodadas ("spieltag") da liga dos Emirados no transfermarkt (UAE1) e tira de cada jogo os autores dos gols, |
+| `baixar_uaepl.py` | Baixa do site oficial da liga (uaeproleague.ae, a UAE Pro League) os jogos da 1ª divisão de 2008/09 em diante e |
 | `baixar_wikipedia.py` | Baixa da Wikipédia em inglês a página da liga dos Emirados ("UAE Pro League": lista de campeões e vices de 1973/74 em |
 | `campeoes_wiki.py` | Campeão e vice de cada temporada da liga dos Emirados pela Wikipédia em inglês (página "UAE Pro League", seção "List of |
 | `clubes_uae.py` | Identidade dos clubes da liga dos Emirados: cada grafia de cada fonte (RSSSF, ogol, Wikipédia) aponta para um clube. |
@@ -328,6 +339,8 @@ Código em `coleta/uae-1/`:
 ```
 python coleta/uae-1/baixar_ogol.py
 python coleta/uae-1/baixar_rsssf.py
+python coleta/uae-1/baixar_tm_gols.py
+python coleta/uae-1/baixar_uaepl.py
 python coleta/uae-1/baixar_wikipedia.py
 python coleta/uae-1/importar.py
 python coleta/uae-1/conferir.py [-v temporada]   # divergências

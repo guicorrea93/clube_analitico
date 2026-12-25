@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 ## 1. O que temos
 
 - **Edições:** 44, de 1983 a 2026; 0 sem jogos.
-- **Jogos:** 7391 (7389 com placar); **gols:** 18693; **gols com autor:** 18559 (99%); **cartões:** 25492.
+- **Jogos:** 7391 (7389 com placar); **gols:** 18693; **gols com autor:** 18659 (100%); **cartões:** 25492.
 - **Clubes:** 26; **artilheiros:** 44 edições com artilheiro (44 linhas, com empates).
 - **Classificação final:** 44 edições; **tabelas publicadas guardadas para conferência:** 0 linhas.
-- **No banco:** sim; **último commit do pacote:** fd24e348.
+- **No banco:** sim; **último commit do pacote:** 92a877e9.
 - **Observação da competição:** K League (1983-2012) e K League 1 (2013 em diante)
 
 ## 2. Edições, fontes e regras
@@ -39,13 +39,13 @@ Pontos (conferidos na tabela de cada ano da RSSSF, skorhist.html, e nas tabelas 
 - 2000: 3 pela vitória no tempo normal ou na prorrogação, 1 pela vitória nos pênaltis.
 ```
 
-**Edições:** 44, uma por título, de 1983 a 2025, como na lista de campeões da K League, da RSSSF (`skorchamp.html`) e da Wikipédia em inglês (List of South Korean football champions): K League (Super League em 1983-1986) e, de 2013 em diante, K League 1 (K League Classic até 2017). 2026 entra quando acabar. A liga semiprofissional de antes de 1983 não entra (era outra competição, de clubes de empresa e do Exército; a K League conta a sua história a partir de 1983).
+**Edições:** 44, uma por título, de 1983 a 2026, como na lista de campeões da K League, da RSSSF (`skorchamp.html`) e da Wikipédia em inglês (List of South Korean football champions): K League (Super League em 1983-1986) e, de 2013 em diante, K League 1 (K League Classic até 2017). 2026 entrou em 10/12/2026 (acabou em 06/12). A liga semiprofissional de antes de 1983 não entra (era outra competição, de clubes de empresa e do Exército; a K League conta a sua história a partir de 1983).
 
-**Fontes:** portal de dados oficial da K League (portal.kleague.com, acesso de convidado): lista de jogos de cada ano (`data/coleta/kor-1/portal/calendario_<ano>.json`; de 2013 em diante a lista vem do site oficial, www.kleague.com, com fase e rodada) e o boletim de cada jogo (data, hora, estádio, público, árbitro, autores dos gols com minuto, pênalti, gol contra, cartões, disputa de pênaltis), no cache `data/cache/kleague-asia/jogos/`; site oficial da K League (www.kleague.com): linha do tempo de cada jogo de 2013 em diante, em coreano e em inglês (`data/cache/kleague-asia/oficial/`: conferência do placar e nome dos jogadores em inglês) e a classificação final oficial de 2013 em diante (`data/coleta/kor-1/oficial/tabela_<ano>.json`); RSSSF (uma página por ano e a `skorhist.html`, com a tabela de cada ano de 1983 a 2009, em `data/coleta/kor-1/rsssf/`: conferência dos placares e das tabelas); Wikipédia em inglês (lista de campeões e lista de artilheiros, "K League Top Scorer Award", em `data/coleta/kor-1/wikipedia/`) e em coreano (tabela e resultados de cada ano, consultada nas divergências); ogol (calendário de 2008 a 2025, para os escudos e a conferência: `data/coleta/kor-1/ogol/` e `data/cache/ogol-kor-1/`).
+**Fontes:** portal de dados oficial da K League (portal.kleague.com, acesso de convidado): lista de jogos de cada ano (`data/coleta/kor-1/portal/calendario_<ano>.json`; de 2013 em diante a lista vem do site oficial, www.kleague.com, com fase e rodada) e o boletim de cada jogo (data, hora, estádio, público, árbitro, autores dos gols com minuto, pênalti, gol contra, cartões, disputa de pênaltis), no cache `data/cache/kleague-asia/jogos/`; site oficial da K League (www.kleague.com): linha do tempo de cada jogo de 2013 em diante, em coreano e em inglês (`data/cache/kleague-asia/oficial/`: conferência do placar e nome dos jogadores em inglês) e a classificação final oficial de 2013 em diante (`data/coleta/kor-1/oficial/tabela_<ano>.json`); RSSSF (uma página por ano e a `skorhist.html`, com a tabela de cada ano de 1983 a 2009, em `data/coleta/kor-1/rsssf/`: conferência dos placares e das tabelas); Wikipédia em inglês (lista de campeões e lista de artilheiros, "K League Top Scorer Award", em `data/coleta/kor-1/wikipedia/`) e em coreano (tabela e resultados de cada ano, consultada nas divergências; desde 24/12/2026 as páginas "NNNN년 K리그의 경기 결과" de 1983 a 2012, em `data/cache/wikipedia-ko-kor-1/`, dão os autores que faltavam no boletim em 23 jogos, a conferência dos placares de 1997 e o nome dos estrangeiros pelo artigo ligado: `coleta/kor-1/nomes_wiki_ko.py`, saída em `data/coleta/kor-1/wikipedia/estrangeiros_ko.json`); ogol (calendário de 2008 a 2025, para os escudos e a conferência: `data/coleta/kor-1/ogol/` e `data/cache/ogol-kor-1/`).
 
 **Clubes:** 26. Um clube por código do portal oficial (K01, K04...), que é o mesmo nas mudanças de nome e de cidade, como a própria K League conta: Yukong Elephants/Bucheon SK = Jeju United; Daewoo Royals = Busan IPark; Ilhwa Chunma = Seongnam FC; Lucky-Goldstar/LG Cheetahs = FC Seoul; Hyundai Horang-i = Ulsan Hyundai; POSCO = Pohang Steelers. Os times militares têm códigos diferentes e ficam separados: Sangmu (1985), Gwangju Sangmu (2003-2010), Sangju Sangmu (2011-2020) e Gimcheon Sangmu (2022 em diante). O Chonbuk Buffalo (1994) não é o Jeonbuk Hyundai. Nome de exibição: o de hoje, como o ogol escreve. Os nomes de cada fonte estão no `nomes_fonte` do `clubes.csv` (regras em `coleta/kor-1/clubes_kor.py`).
 
-**Regras:** placar oficial, com a prorrogação. O total de gols do boletim do portal não conta o gol contra (em nenhuma época): o placar é a soma dos gols do boletim, conferida com o total (mais os gols contra), com o site oficial (2013 em diante), com a RSSSF e com o ogol; quando não batem, vale o que as outras fontes e as tabelas confirmam, e os autores dos gols do jogo ficam de fora. Pontos: 2 por vitória em 1983 e 1985-1992; em 1984, 3 pela vitória, 2 pelo empate com gols e 1 pelo 0-0; em 1993, empate decidido nos pênaltis (4 pela vitória, 2 pela vitória nos pênaltis, 1 pela derrota nos pênaltis); 3/1/0 em 1994-1997 e de 2001 em diante; em 1998-1999, prorrogação com gol de ouro e pênaltis (3 no tempo normal, 2 na prorrogação, 1 nos pênaltis); em 2000, 3 no tempo normal ou na prorrogação e 1 nos pênaltis. Fases: dois turnos em 1984, 1986, 1995, 1996 e 2004-2006; decisão do título entre os campeões dos turnos (1984, 1986, 1995, 1996) ou playoff (1998-2000, 2004-2011); de 2012 em diante a liga se divide em grupo do título (A) e grupo de baixo (B) nas últimas rodadas, com os pontos acumulados (fase única "Liga", como no Escocês; a observação do jogo diz o grupo). Classificação final: de 2013 em diante, a oficial da K League; antes, a soma dos jogos, com o campeão e o vice da decisão em 1º e 2º, depois os eliminados do playoff pela fase em que caíram e o resto pela tabela (os números de jogos, vitórias, gols e pontos são só da liga, sem playoff nem final, como a tabela da RSSSF). Rebaixado: de 2012 em diante, o clube que não está na edição seguinte (antes de 2012 não havia rebaixamento). Nome dos jogadores: coreanos pela grafia oficial em inglês do site da K League quando há (2013 em diante: "Lee Dong-gook") e, se não, pela romanização revisada do hangul do portal ("Jeong Hae-won"); estrangeiros pelo nome de jogo, tirado do nome em inglês do site oficial (o hangul é o nome de jogo: "호벨손" Roberson); estrangeiros de antes de 2013 sem nome em inglês ficam com o hangul romanizado (aproximação). Cartões de técnico e comissão (sem número de camisa) ficam de fora. Artilheiro: o da lista da Wikipédia em inglês (contagem oficial), conferido com a soma dos gols dos boletins.
+**Regras:** placar oficial, com a prorrogação. O total de gols do boletim do portal não conta o gol contra (em nenhuma época): o placar é a soma dos gols do boletim, conferida com o total (mais os gols contra), com o site oficial (2013 em diante), com a RSSSF e com o ogol; quando não batem, vale o que as outras fontes e as tabelas confirmam, e os autores dos gols do jogo ficam de fora. Pontos: 2 por vitória em 1983 e 1985-1992; em 1984, 3 pela vitória, 2 pelo empate com gols e 1 pelo 0-0; em 1993, empate decidido nos pênaltis (4 pela vitória, 2 pela vitória nos pênaltis, 1 pela derrota nos pênaltis); 3/1/0 em 1994-1997 e de 2001 em diante; em 1998-1999, prorrogação com gol de ouro e pênaltis (3 no tempo normal, 2 na prorrogação, 1 nos pênaltis); em 2000, 3 no tempo normal ou na prorrogação e 1 nos pênaltis. Fases: dois turnos em 1984, 1986, 1995, 1996 e 2004-2006; decisão do título entre os campeões dos turnos (1984, 1986, 1995, 1996) ou playoff (1998-2000, 2004-2011); de 2012 em diante a liga se divide em grupo do título (A) e grupo de baixo (B) nas últimas rodadas, com os pontos acumulados (fase única "Liga", como no Escocês; a observação do jogo diz o grupo). Classificação final: de 2013 em diante, a oficial da K League; antes, a soma dos jogos, com o campeão e o vice da decisão em 1º e 2º, depois os eliminados do playoff pela fase em que caíram e o resto pela tabela (os números de jogos, vitórias, gols e pontos são só da liga, sem playoff nem final, como a tabela da RSSSF). Rebaixado: de 2012 em diante, o clube que não está na edição seguinte (antes de 2012 não havia rebaixamento). Nome dos jogadores: coreanos pela grafia oficial em inglês do site da K League quando há (2013 em diante: "Lee Dong-gook") e, se não, pela romanização revisada do hangul do portal ("Jeong Hae-won"); estrangeiros pelo nome de jogo, tirado do nome em inglês do site oficial (o hangul é o nome de jogo: "호벨손" Roberson); estrangeiros de antes de 2013 sem nome em inglês ficam com o nome de jogo tirado do artigo inglês ligado nas páginas de resultados da Wikipédia em coreano (quando o jogador marcou um gol num jogo que é o mesmo do portal) e, sem ele, com o hangul romanizado (aproximação). Cartões de técnico e comissão (sem número de camisa) ficam de fora. Artilheiro: o da lista da Wikipédia em inglês (contagem oficial), conferido com a soma dos gols dos boletins (as diferenças, explicadas em cada edição).
 
 ## 3. Conferência
 
@@ -62,8 +62,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 | Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1980s | 7 | 560 | 100% | 100% | 80% | 100% | 0% | 100% | 99% | 1.5 |
-| 1990s | 10 | 1081 | 100% | 100% | 73% | 100% | 0% | 100% | 97% | 3.1 |
+| 1980s | 7 | 560 | 100% | 100% | 80% | 100% | 0% | 100% | 100% | 1.5 |
+| 1990s | 10 | 1081 | 100% | 100% | 73% | 100% | 0% | 100% | 100% | 3.1 |
 | 2000s | 10 | 1772 | 100% | 100% | 75% | 100% | 0% | 100% | 100% | 3.6 |
 | 2010s | 10 | 2448 | 100% | 100% | 95% | 100% | 0% | 99% | 100% | 3.8 |
 | 2020s | 7 | 1530 | 100% | 100% | 100% | 100% | 0% | 100% | 100% | 3.6 |
@@ -252,16 +252,40 @@ Registradas em `coleta/kor-1/explicacoes.py`; cada uma também aparece no relat�
 - **2012_1_344:** [wo, placar oficial 2-0, vencedor = m] o Sangju Sangmu se recusou a jogar o resto de 2012 depois de ser rebaixado à força (o time do Exército não cumpria as regras de clube da K League); a K League deu 2-0 ao adversário e conta os gols (tabela oficial do Sangju: 7-6-31, 29-74); no portal, 0-0 sem lances, público nem árbitro
 - **2012_1_351:** [wo, placar oficial 0-2, vencedor = v] o Sangju Sangmu se recusou a jogar o resto de 2012 depois de ser rebaixado à força (o time do Exército não cumpria as regras de clube da K League); a K League deu 2-0 ao adversário e conta os gols (tabela oficial do Sangju: 7-6-31, 29-74); no portal, 0-0 sem lances, público nem árbitro
 
-### Gols que faltam no boletim da fonte, acrescentados com a prova (`GOL_FALTANDO`, 1)
+### Gols que faltam no boletim da fonte, acrescentados com a prova (`GOL_FALTANDO`, 25)
 
 - **1990_1_76:** o 3º gol do Ulsan Hyundai (Byeon Byeong-ju, 90+1) não está no boletim do portal (que dá 2-2); 2-3 na RSSSF e na Wikipédia em coreano (1990년 K리그의 경기 결과), e as duas tabelas do ano fecham com 2-3
+- **1984_1_16:** um gol que o boletim do portal não tem (Kim Yong-se, 90+1) entra pela Wikipédia em coreano, 1984년 K리그의 경기 결과: o placar e os outros autores são os mesmos do boletim
+- **1985_1_4:** um gol que o boletim do portal não tem (Oh Pil-hwan, 90+3) entra pela Wikipédia em coreano, 1985년 K리그의 경기 결과: o placar e os outros autores são os mesmos do boletim
+- **1986_1_30:** um gol que o boletim do portal não tem (Ham Hyeon-gi, 83) entra pela Wikipédia em coreano, 1986년 K리그의 경기 결과: o placar e os outros autores são os mesmos do boletim
+- **1989_1_65:** um gol que o boletim do portal não tem (Lee In-jae, 90+1) entra pela Wikipédia em coreano, 1989년 K리그의 경기 결과: o placar e os outros autores são os mesmos do boletim
+- **1989_1_109:** um gol que o boletim do portal não tem (Choi Mun-sik, 87) entra pela Wikipédia em coreano, 1989년 K리그의 경기 결과: o placar e os outros autores são os mesmos do boletim
+- **1990_1_42:** um gol que o boletim do portal não tem (Kim Jun-hyeon, 90+2) entra pela Wikipédia em coreano, 1990년 K리그의 경기 결과: o placar e os outros autores são os mesmos do boletim
+- **1991_1_22:** um gol que o boletim do portal não tem (Hwang Yeong-u, 90+1; RSSSF: "Hwang Yeong-U 90+") entra pela Wikipédia em coreano, 1991년 K리그의 경기 결과: o placar e os outros autores são os mesmos do boletim
+- **1993_1_47:** um gol que o boletim do portal não tem (Cha Sang-hae, 45+3; RSSSF: "Cha Sang-Hae 45 PK") entra pela Wikipédia em coreano, 1993년 K리그의 경기 결과: o placar e os outros autores são os mesmos do boletim
+- **1993_1_58:** um gol que o boletim do portal não tem (Park Nam-yeol, 90+1; RSSSF: "Park Nam-Yeol 90") entra pela Wikipédia em coreano, 1993년 K리그의 경기 결과: o placar e os outros autores são os mesmos do boletim
+- **1993_1_71:** um gol que o boletim do portal não tem (Park Hyeon-yong, 90; RSSSF: "Park Hyeon-Yong 90 PK") entra pela Wikipédia em coreano, 1993년 K리그의 경기 결과: o placar e os outros autores são os mesmos do boletim
+- **1995_1_6:** um gol que o boletim do portal não tem (Kim Hyeon-seok, 45+1; RSSSF: "Kim Hyeon-Seok 45") entra pela Wikipédia em coreano, 1995년 K리그의 경기 결과: o placar e os outros autores são os mesmos do boletim
+- **1995_1_48:** um gol que o boletim do portal não tem (Lee Gwang-jong, 45; RSSSF: "Lee Gwang-Jong 45") entra pela Wikipédia em coreano, 1995년 K리그의 경기 결과: o placar e os outros autores são os mesmos do boletim
+- **1996_1_71:** um gol que o boletim do portal não tem (Denis, 90+2; RSSSF: "Denis Laktionov 62, 90+") entra pela Wikipédia em coreano, 1996년 K리그의 경기 결과: o placar e os outros autores são os mesmos do boletim
+- **1997_1_20:** um gol que o boletim do portal não tem (Kim Pan-geun, 45+1) entra pela Wikipédia em coreano, 1997년 K리그의 경기 결과: o placar e os outros autores são os mesmos do boletim
+- **1997_1_29:** um gol que o boletim do portal não tem (Oleg, 45+1) entra pela Wikipédia em coreano, 1997년 K리그의 경기 결과: o placar e os outros autores são os mesmos do boletim
+- **1997_1_30:** um gol que o boletim do portal não tem (Kim Hyeon-seok, 45+1) entra pela Wikipédia em coreano, 1997년 K리그의 경기 결과: o placar e os outros autores são os mesmos do boletim
+- **1997_1_48:** um gol que o boletim do portal não tem (Oleg, 90+1) entra pela Wikipédia em coreano, 1997년 K리그의 경기 결과: o placar e os outros autores são os mesmos do boletim
+- **1997_1_74:** um gol que o boletim do portal não tem (Jasim, 90+2) entra pela Wikipédia em coreano, 1997년 K리그의 경기 결과: o placar e os outros autores são os mesmos do boletim
+- **1997_1_75:** um gol que o boletim do portal não tem (Mitchell, 90+2) entra pela Wikipédia em coreano, 1997년 K리그의 경기 결과: o placar e os outros autores são os mesmos do boletim
+- **1997_1_79:** um gol que o boletim do portal não tem (Shin Seong-hwan, 90+4) entra pela Wikipédia em coreano, 1997년 K리그의 경기 결과: o placar e os outros autores são os mesmos do boletim
+- **1999_1_38:** um gol que o boletim do portal não tem (Woo Seong-mun, 90; RSSSF: "Woo Seong-Mun 90") entra pela Wikipédia em coreano, 1999년 K리그의 경기 결과: o placar e os outros autores são os mesmos do boletim
+- **2001_1_56:** um gol que o boletim do portal não tem (Tico, 90+3; RSSSF: "Tico Mineiro 90+" (a Wikipédia põe o Tico e o Jeon Gyeong-jun, 87', trocados de lado; o boletim e a RSSSF dão o Jeon pelo Bucheon)) entra pela Wikipédia em coreano, 2001년 K리그의 경기 결과: o placar e os outros autores são os mesmos do boletim
+- **2002_1_129:** um gol que o boletim do portal não tem (Lee Won-sik, 90; RSSSF: "Lee Won-Sik 90") entra pela Wikipédia em coreano, 2002년 K리그의 경기 결과: o placar e os outros autores são os mesmos do boletim
+- **2026_1_153:** o 4º gol do FC Seoul (Lee Seung-mo, 45+8) não está no boletim do portal; está na linha do tempo do site oficial da K League (1º tempo, minuto 53) e na OSEN ("전반 추가시간", acréscimo do 1º tempo)
 
 ### Linhas da tabela da RSSSF que não fecham com os jogos (e a prova) (`TABELA_RSSSF`, 6)
 
 - **1987:** A Wikipédia em coreano (1987년 K리그) dá os mesmos números daqui para o FC Seoul (Lucky-Goldstar): 7-7-18, 26-55, 21 pontos; a RSSSF tem 56 gols sofridos e um placar diferente (Pohang 2-1 Lucky-Goldstar em 31/10; o portal e a Wikipédia em coreano dão 2-3).
 - **1989:** A Wikipédia em coreano (1989년 K리그) dá 47 pontos ao FC Seoul (Lucky-Goldstar), como aqui (15 vitórias e 17 empates); os 42 da RSSSF são erro de conta.
 - **1991:** A Wikipédia em coreano (1991년 K리그) dá ao Jeju United (Yukong) 10-17-13, 38-40, 37 pontos, como aqui.
-- **1997:** Sem explicação: a RSSSF dá ao Jeju United (Puchon SK) 18-35 e aqui são 19-36 (mesmos pontos); a RSSSF não tem os jogos de 1997 e a Wikipédia em coreano não tem a tabela; os outros 9 clubes fecham.
+- **1997:** A RSSSF dá ao Jeju United (Puchon SK) 18-35 e aqui são 19-36 (mesmos pontos); a RSSSF não tem os jogos de 1997, mas a Wikipédia em coreano (1997년 K리그의 경기 결과) tem os 90 jogos, com os mesmos 90 placares daqui, e os 18 jogos do Puchon SK somam 19-36: a linha da RSSSF tem um gol a menos de cada lado (erro de conta).
 - **2007:** Erro de digitação da skorhist.html: 27-53 para o Jeju United; a página de 2007 da RSSSF dá 27-35, como aqui e como a tabela oficial da K League.
 - **2016:** O Jeonbuk Hyundai perdeu 9 pontos (suborno de árbitros por um olheiro do clube, em 2013): 69 nos jogos, 60 na RSSSF e na tabela oficial (ajuste_pontos -9).
 
@@ -312,7 +336,7 @@ CLUBES: código -> (nome de exibição, cidade, província). Código que falta a
 
 - **Fora do pacote:** a copa da liga (아디다스컵, 리그컵 etc.; o patrocínio pôs "copa" no nome da própria liga em 1996-1999, mas essas são a liga), a repescagem contra a K League 2 (승강 플레이오프, 2013 em diante: entra com a 2ª divisão), a Copa da Coreia (FA Cup) e a Supercopa.
 - **Edições sem jogos:** nenhuma.
-- **Edições com jogos incompletos:** nenhuma: todos os jogos da 1ª divisão estão no portal. 24 jogos ficaram sem os autores dos gols (o boletim não fecha com o placar; lista em cada edição).
+- **Edições com jogos incompletos:** nenhuma: todos os jogos da 1ª divisão estão no portal. 0 jogos ficaram sem os autores dos gols (o boletim não fecha com o placar; lista em cada edição). Os 24 jogos em que o boletim tinha um autor a menos (1984-2002 e um de 2026) foram completados em 24/12/2026 pela Wikipédia em coreano e pelo site oficial, com a RSSSF confirmando onde ela tem os autores (prova de cada um em `coleta/kor-1/explicacoes.py`, GOL_FALTANDO).
 - **Edições sem jogos** (0): nenhuma.
 - **Décadas com menos da metade dos gols com autor:** nenhuma.
 - **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): nenhuma.
@@ -320,14 +344,9 @@ CLUBES: código -> (nome de exibição, cidade, província). Código que falta a
 
 ## 9. Pendências e próximos passos
 
-- 23 jogos sem os autores dos gols (o boletim do portal não fecha com o placar; os autores que ele tem estão no gols_texto). Fonte que resolveria: as páginas 'NNNN년 K리그의 경기 결과' da Wikipédia em coreano (têm os autores de cada jogo; serviram para 1987 e 1990).
-- 197 estrangeiros de antes de 2013 com o nome romanizado do hangul (aproximação; a maioria só com cartões): sem nome em inglês no site oficial nem autor na RSSSF. Lista no relatório. Fonte que resolveria: a página de jogador do site da K League (não achei a chamada de dados) ou a Wikipédia em coreano.
-- Coreanos: grafia oficial em inglês do site da K League para quem jogou de 2013 em diante, romanização revisada para os outros (Park Yun-gi, e não Park Yoon-ki, como a Wikipédia escreve). Uns poucos cortes de sílaba esquisitos vêm da grafia do próprio site ("Jeewong").
-- 1997: a linha do Jeju United (Puchon SK) da RSSSF (18-35) não fecha com os jogos (19-36); a RSSSF não tem os jogos de 1997 e a Wikipédia em coreano não tem a tabela.
-- Artilheiro: a soma dos boletins fica 1 gol abaixo da lista oficial em 1984, 1993, 1997, 1999, 2005, 2006 e 2021 (gols em jogos sem autores; em 2005 a K League parece contar o playoff); em 2013, 2022 e 2023 a soma dá empate e a lista oficial desempata pelo número de jogos. Vale a lista oficial (Wikipédia).
-- 958 jogos de antes de 2013 sem rodada (o portal não dá; a rodada sai da ordem dos jogos de cada clube quando os dois batem); classificacao_rodada só de 2013 em diante.
-- Estádios: nome traduzido por regra do hangul do portal (cidade + tipo: 월드컵 World Cup Stadium, 종합 Sports Complex...); cidade dos jogos em branco. O Sangmu de 1985 fica sem cidade (time do Exército, sem sede).
-- 2026: entra quando acabar (em 24/11 faltavam 12 jogos).
+- 150 estrangeiros de antes de 2013 seguem com o nome romanizado do hangul (aproximação; a maioria só com cartões, ou sem artigo em inglês na Wikipédia em coreano). Lista no relatório. Fonte que resolveria: a página de jogador do site da K League (não achei a chamada de dados) ou a súmula com os cartões.
+- 958 jogos de antes de 2013 sem rodada (o portal não dá; a rodada sai da ordem dos jogos de cada clube quando os dois batem); classificacao_rodada só de 2013 em diante. A Wikipédia em coreano tem a rodada do calendário de 1984 a 2012, mas ela difere da rodada por ordem em 647 jogos: falta decidir qual regra vale.
+- Estádios: nome traduzido por regra do hangul do portal (cidade + tipo: 월드컵 World Cup Stadium, 종합 Sports Complex...); cidade dos jogos em branco (o portal só dá o estádio; dá para fazer uma tabela estádio -> cidade com os 85 estádios, mas falta decidir os nomes antigos de cidade: Masan, Jinhae, Iri, Chungmu). O Sangmu de 1985 fica sem cidade (time do Exército, sem sede).
 
 ## 10. Arquivos e comandos
 
@@ -351,6 +370,7 @@ Código em `coleta/kor-1/`:
 | `ler_portal.py` | Lê o boletim de um jogo da K League baixado do portal oficial (baixar_portal.py). |
 | `ler_rsssf.py` | Lê os jogos das páginas da RSSSF da Coreia do Sul (data/coleta/kor-1/rsssf/skorYY.html e skorYYYY.html), para a |
 | `nomes_kor.py` | Nome de exibição dos jogadores da K League. |
+| `nomes_wiki_ko.py` | Nome dos estrangeiros de antes de 2013 pela Wikipédia em coreano (pendência de fonte de 24/12/2026). |
 | `relatorio.py` | Escreve o relatório da coleta (docs/coleta/kor-1.md), chamado pelo importar.py. |
 
 - Fontes baixadas: `data/coleta/kor-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-asia/`, do ogol em `data/cache/ogol-kor-1/`.
