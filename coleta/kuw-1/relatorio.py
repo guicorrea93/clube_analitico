@@ -37,7 +37,15 @@ oficial de 1953 a 1961.
 2011/12, 2025/26 e as primeiras fases de 1991/92, 1993/94, 1995/96 e 1996/97; os autores dos gols de 1999/2000 a 2005/06);
 ogol (competição "liga-do-kuwait", jogos de 2004/05 em diante, `data/coleta/kuw-1/ogol/` e `data/cache/ogol-kuw-1/`);
 Wikipédia em inglês (artigos das temporadas, com a tabela de 1961/62 a 1973/74 e de 1983/84 em diante e a matriz de
-resultados em 2012/13, 2024/25 e 2025/26; os artigos dos clubes, em `data/coleta/kuw-1/wikipedia/`).
+resultados em 2012/13, 2024/25 e 2025/26; os artigos dos clubes, em `data/coleta/kuw-1/wikipedia/`). Pendências de
+fonte (26/12/2026): Soccerway (`coleta/kuw-1/soccerway.py`, `data/coleta/kuw-1/soccerway/`: os resultados de 2014/15,
+2015/16, 2018/19, 2021/22 e 2022/23, segunda fonte do mando nos pares com os dois jogos com o mesmo mando na RSSSF) e
+os calendários antigos do goalzz e do kooora pelo Web Archive (`coleta/kuw-1/kooora.py` e `baixar_kooora.py`,
+`data/cache/goalzz-kuw-1/`: os autores dos gols de {n_goalzz} jogos de 2002/03 e 2003/04 que a RSSSF não tem; a tabela
+de 2001/02). O transfermarkt não tem a liga do Kuwait (só a Copa da AFC); as fichas do ogol vêm sem os gols; a
+Wikipédia em árabe não tem os jogos; o site da federação (kfa.org.kw) não guarda resultados. Do goalzz e do kooora o
+Web Archive só guardou a tabela final das temporadas de 1961/62 a 2001/02 (sem os jogos); os calendários do kooora de
+2006/07 a 2009/10 têm os autores, mas com os nomes em árabe (não entram).
 
 **Clubes:** {n_cl}, todos do Kuwait. Nome na grafia da Wikipédia em inglês, com a cidade quando o nome árabe é comum
 (Al-Arabi de Kuwait City, Al-Qadsia de Kuwait City, Al-Nasr de Jleeb Al-Shuyoukh, Al-Shabab de Ahmadi, Al-Yarmouk de
@@ -55,13 +63,19 @@ mata-mata e depois cada fase, pela posição no grupo (os números somam as fase
 do título e do rebaixamento (2022/23 a 2025/26). Pontos por vitória tirados da tabela (2 até 1982/83, 3 depois).
 Rebaixado: o marcado na tabela ou na página. Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor.
 Hora (só em 2025/26): a do Kuwait (o ogol dá a de Brasília; conferida com o Soccerway, 102 de 102 iguais em UTC).
+Datas (D-228, 25/12/2026): o jogo da rodada de vários dias da RSSSF ("Round 1 [Jan 30,31]") fica sem data, com "data
+entre ... (a página dá só o intervalo)" na observação: {n_d228} jogos de 1998/99 e 1999/00 (nenhuma outra fonte tem
+esses anos). Mando: o par com os dois jogos com o mesmo mando na RSSSF fica com o mando do ogol, do Soccerway ou da
+matriz da Wikipédia quando uma delas dá o jogo invertido; quando o ogol e o Soccerway também dão os dois jogos com o
+mesmo mando, fica como na lista, com a nota.
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; os placares
 da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 
 **Edições sem jogos:** {sem_jogos}.
 
-**Resumo:** {n_j} jogos, {n_g} gols com autor; sem cartões (nenhuma fonte acessível os tem).
+**Resumo:** {n_j} jogos, {n_g} gols com autor; sem cartões (só o calendário arquivado do kooora de 2009/10 os tem, com
+os nomes em árabe).
 """
 
 
@@ -77,7 +91,9 @@ def main() -> None:
     por = Counter(p["temporada"] for p in part)
     sem = [e["temporada"] for e in ed if not por[e["temporada"]]]
     tit = Counter(e["campeao"] for e in ed if e["campeao"])
-    out = [CABECALHO.format(n_ed=len(ed), n_cl=len(clubes), n_j=len(part), n_g=len(gols),
+    n_goalzz = len({g["partida_id"] for g in gols if g["fonte"] == "goalzz"})
+    n_d228 = sum(1 for p in part if "(a página dá só o intervalo)" in p["observacao"])
+    out = [CABECALHO.format(n_ed=len(ed), n_cl=len(clubes), n_j=len(part), n_g=len(gols), n_goalzz=n_goalzz, n_d228=n_d228,
                             titulos=", ".join(f"{c} {n}" for c, n in tit.most_common()),
                             sem_jogos=f"{len(sem)} ({', '.join(sem)})").strip(), "",
            "| Temporada | Clubes | Jogos | Gols | c/ autor | Fonte dos jogos | Campeão | Vice |", "|---|---|---|---|---|---|---|---|"]

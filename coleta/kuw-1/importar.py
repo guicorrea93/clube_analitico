@@ -12,15 +12,20 @@
 - Classificação: a tabela final da RSSSF, com o campeão em cima (o desempate do título decide a ordem dos empatados).
 - Conferência: a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; RSSSF x ogol nos
   placares; os placares que ficam contra a matriz de resultados da Wikipédia (2012/13, 2024/25).
+- Pendências de fonte (26/12/2026): D-228 (d228: o jogo da rodada de vários dias da RSSSF fica sem data, com o intervalo
+  na observação; 1998/99 e 1999/00); o Soccerway como segunda fonte do mando (mando_repetido; soccerway.py); os autores
+  dos gols de 2002/03 e 2003/04 pelo calendário arquivado do goalzz (autores_goalzz; kooora.py).
 
 Uso: python coleta/kuw-1/importar.py [temporada ...]   (ex.: 1983/84 2010/11)
 """
 from __future__ import annotations
 
 import csv
+import difflib
 import json
 import re
 import sys
+import unicodedata
 from collections import Counter, defaultdict
 from datetime import date
 from pathlib import Path
@@ -28,6 +33,7 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI))
 import fontes as F  # noqa: E402
+import kooora as K  # noqa: E402
 import parte2  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_kuw import CLUBES, clube  # noqa: E402
@@ -317,7 +323,7 @@ def edicao(of: dict) -> dict:
         if viradas:
             r["obs"].append(f"{viradas} jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando)")
     if r["fonte_jogos"] == "RSSSF":
-        mando_repetido(liga, og_conf, wr, r)
+        mando_repetido(liga, og_conf + F.soccerway(tp), wr, r)
     idx = casar(liga, rj)
     # onde a RSSSF e a matriz da Wikipédia dão o mesmo placar e o ogol outro, fica o das duas
     if r["fonte_jogos"] == "ogol" and rj and wr:
@@ -500,11 +506,79 @@ def edicao(of: dict) -> dict:
     return r
 
 
+def _chave_nome(n: str) -> str:
+    s = unicodedata.normalize("NFKD", n).encode("ascii", "ignore").decode().lower()
+    s = re.sub(r"\bal[-_ ]", "al", s)
+    return re.sub(r"\s+", " ", re.sub(r"[^a-z ]", "", s)).strip()
+
+
+def grafia_rsssf(nome: str, clube_: str, grafias: dict[str, Counter]) -> str:
+    """O nome do goalzz na grafia da RSSSF do mesmo clube ("Firas Al-Khateeb" -> "Firas Al-Khatib", "Adel Oqla" -> "Adel
+    Aqla"): o nome da RSSSF parecido (difflib, 0,85 ou mais) com mais gols no clube; sem um parecido, fica o do goalzz."""
+    k = _chave_nome(nome)
+    cands = [(n, x) for x, n in grafias.get(clube_, {}).items()
+             if difflib.SequenceMatcher(None, k, _chave_nome(x)).ratio() >= 0.85]
+    return max(cands)[1] if cands else nome
+
+
+def autores_goalzz(r: dict, grafias: dict[str, Counter]) -> None:
+    """Autores dos gols do calendário do goalzz arquivado (kooora.GOALZZ: 2002/03 e 2003/04; pendência de fonte de
+    26/12/2026) nos jogos que ficaram sem autor pela RSSSF: o jogo do goalzz com o mesmo mando e o mesmo placar, no mesmo
+    dia (ou 1 dia de diferença), só quando os gols listados somam o placar lado a lado e todos têm o nome. O gol contra vem
+    no lado que ganhou o gol, como no resto do pacote. O nome fica na grafia da RSSSF do mesmo clube quando há um parecido
+    (grafia_rsssf). Conferência com a RSSSF onde as duas têm os autores (2003/04 a 2005/06): quase sempre os mesmos
+    jogadores com outra grafia ("Yakouba" e "Ya'aqoub Douma"); em 2005/06 cerca de um jogo em quatro tem outro autor (o
+    goalzz não entra nos jogos que a RSSSF já tem)."""
+    tp = r["tp"]
+    if tp not in K.GOALZZ:
+        return
+    gz = [g for a in K.GOALZZ[tp] for g in K.jogos(K.CACHE / a)]
+
+    def nome(n: str) -> str | None:
+        return clube(n, tp) or clube("Al-" + n[2:], tp)   # "AlQadsia"
+    n = 0
+    for j in r["jogos"]:
+        if j["gols"] or j["gm"] is None or not (j["gm"] + j["gv"]) or not j["data"]:
+            continue
+        x = next((x for x in gz if (nome(x["m"]), nome(x["v"]), x["gm"], x["gv"]) == (j["mandante"], j["visitante"], j["gm"], j["gv"])
+                  and x["data"] and abs((date.fromisoformat(x["data"]) - date.fromisoformat(j["data"])).days) <= 1), None)
+        if not x or len(x["gols"]) != j["gm"] + j["gv"] or sum(g[0] == "m" for g in x["gols"]) != j["gm"] \
+                or not all(g[2] for g in x["gols"]):
+            continue
+        j["gols"] = [{"clube": (c := j["mandante"] if lado == "m" else j["visitante"]), "jogador": grafia_rsssf(nm, c, grafias),
+                      "minuto": min(mi, 90) if mi is not None else None,
+                      "acrescimo": mi - 90 if mi is not None and mi > 90 else None, "tipo": tipo, "fonte": "goalzz"}
+                     for lado, mi, nm, _, tipo in x["gols"]]
+        j["gols_texto"] = ""
+        j["obs"].append("autores dos gols do goalzz (calendário arquivado no Web Archive; a RSSSF não tem os autores)")
+        n += 1
+    if n:
+        r["obs"].append(f"autores dos gols de {n} jogo(s) pelo goalzz (calendário arquivado; a RSSSF não os tem)")
+
+
+def d228(r: dict) -> None:
+    """D-228 (25/12/2026): jogo da RSSSF em rodada de vários dias ("Round 1 [Jan 30,31]", "Round 5 [Feb 27-29]", "Round 6
+    [Feb 29, Mar 1]"; 1998/99 e 1999/00, ler_rsssf._intervalo) fica sem data no pacote, com "data entre ... (a página dá
+    só o intervalo)" na observação. O jogo com a data própria na linha ("[Apr 12]") fica com ela. Nenhuma outra fonte tem
+    esses anos (o ogol e o Soccerway começam em 2004/05; o goalzz arquivado, em 2002/03). O 1º dia fica só por dentro
+    (ordem dos jogos: os ids não mudam)."""
+    n = 0
+    for j in r["jogos"]:
+        if j.get("entre") and j["fonte"] == "RSSSF":
+            j["obs"].append(F.ler_rsssf.entre(*j["entre"]))
+            n += 1
+    if n:
+        r["obs"].append(f"{n} jogo(s) da rodada de vários dias da RSSSF ficam sem data, com o intervalo na observação "
+                        "(a página não dá o dia do jogo; D-228)")
+
+
 def mando_repetido(jogos: list[dict], og: list[dict], wr: dict, r: dict) -> None:
     """O par de clubes com os dois jogos da fase (do grupo) com o mesmo mando na lista da RSSSF (o returno teria o mando
-    trocado): o jogo que o ogol traz no mesmo dia (ou no dia seguinte) com o mando e o placar invertidos fica com o mando
-    do ogol; sem ele, o jogo cujo placar invertido é o da matriz de resultados da Wikipédia para o outro mando (e o outro
-    jogo bate com a matriz no mando dele). Sem segunda fonte, fica como na lista (a varredura avisa)."""
+    trocado): o jogo que o ogol ou o Soccerway (og traz os dois; 26/12/2026) dá no mesmo dia (ou no dia seguinte) com o
+    mando e o placar invertidos fica com o mando dessa fonte; sem ele, o jogo cujo placar invertido é o da matriz de
+    resultados da Wikipédia para o outro mando (e o outro jogo bate com a matriz no mando dele). Quando as outras fontes
+    também dão os dois jogos com o mesmo mando (2014/15, 2015/16, 2018/19, 2021/22), fica como na lista, com a nota. Sem
+    segunda fonte (1998/99 a 2000/01), fica como na lista (a varredura avisa)."""
     por = defaultdict(list)
     for j in jogos:
         if not j.get("awd") and j["gm"] is not None:
@@ -521,7 +595,7 @@ def mando_repetido(jogos: list[dict], og: list[dict], wr: dict, r: dict) -> None
                           and x["data"] and j["data"]
                           and abs((date.fromisoformat(x["data"]) - date.fromisoformat(j["data"])).days) <= 1), None)
                 if x:
-                    alvo, prova = j, f"o ogol dá {v} {x['gm']}-{x['gv']} {m} em {x['data']}"
+                    alvo, prova = j, f"o {x['fonte']} dá {v} {x['gm']}-{x['gv']} {m} em {x['data']}"
                     break
             if alvo is None and wr.get((v, m)) is not None:
                 for j, outro in ((dois[0], dois[1]), (dois[1], dois[0])):
@@ -529,6 +603,22 @@ def mando_repetido(jogos: list[dict], og: list[dict], wr: dict, r: dict) -> None
                         alvo, prova = j, f"a matriz de resultados da Wikipédia dá {v} {j['gv']}-{j['gm']} {m}"
                         break
             if alvo is None:
+                # os dois jogos com o mesmo mando (e o mesmo placar) também nas outras fontes (ogol, Soccerway): o
+                # mando repetido é o da partida, não um erro da lista (pendência de fonte de 26/12/2026)
+                confirma = set()
+                for j in dois:
+                    xs = [x for x in og if (x["mandante"], x["visitante"]) == (m, v) and (x["gm"], x["gv"]) == (j["gm"], j["gv"])
+                          and x["data"] and j["data"]
+                          and abs((date.fromisoformat(x["data"]) - date.fromisoformat(j["data"])).days) <= 1]
+                    if not xs:
+                        break
+                    confirma |= {x["fonte"] for x in xs}
+                else:
+                    fontes_ = " e no ".join(sorted(confirma))
+                    for j in dois:
+                        j["obs"].append(f"os dois jogos do par com o {m} em casa também no {fontes_}: o mando fica como na "
+                                        "lista da RSSSF")
+                    r["obs"].append(f"{m} x {v}: os dois jogos com o {m} em casa na RSSSF e no {fontes_} (fica)")
                 continue
             antes = f"{m} {alvo['gm']}-{alvo['gv']} {v}"
             alvo.update(mandante=v, visitante=m, gm=alvo["gv"], gv=alvo["gm"], lados_trocados=not alvo.get("lados_trocados"))
@@ -653,6 +743,17 @@ def main() -> None:
     for r in res:
         if r["of"].get("vice_motivo"):
             r["obs"].append("vice: " + r["of"]["vice_motivo"])
+        d228(r)
+    # a grafia da RSSSF de cada autor, por clube (para os nomes do goalzz: autores_goalzz); rode o importar inteiro (com
+    # só algumas temporadas, a lista sai menor)
+    grafias: dict[str, Counter] = defaultdict(Counter)
+    for r in res:
+        for j in r["jogos"]:
+            for g in j["gols"]:
+                if g["fonte"] == "RSSSF":
+                    grafias[g["clube"]][g["jogador"]] += 1
+    for r in res:
+        autores_goalzz(r, grafias)
     ed_l, fa_l, pa_l, go_l, cf_l, pu_l, ar_l, co_l = [], [], [], [], [], [], [], []
     usados, nomes_fonte = set(), defaultdict(lambda: defaultdict(set))
     for r in res:
@@ -694,7 +795,8 @@ def main() -> None:
                 elif not j.get("vencedor"):
                     obs.append("decidido fora de campo: placar dado" + (f"; {j['campo'][0]}-{j['campo'][1]} em campo" if j.get("campo") else "")
                                + (f" (RSSSF: {j['obs_fonte']})" if j.get("obs_fonte") else ""))
-            pa_l.append({"id": pid, "temporada": tp, "fase": j["fase"], "grupo": j["grupo"], "rodada": j["rodada"], "data": j["data"],
+            pa_l.append({"id": pid, "temporada": tp, "fase": j["fase"], "grupo": j["grupo"], "rodada": j["rodada"],
+                         "data": None if j.get("entre") else j["data"],
                          "hora": j.get("hora"), "mandante": j["mandante"], "visitante": j["visitante"], "gols_mandante": j["gm"],
                          "gols_visitante": j["gv"], "penaltis_mandante": j["pm"], "penaltis_visitante": j["pv"],
                          "resultado_especial": esp, "estadio": None, "cidade": "", "publico": j.get("publico"),

@@ -686,25 +686,25 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 199697-0004,1996/97,Semifinais,,,1997-06-28,,Al-Nasr de Jleeb Al-Shuyoukh,Kazma,3,0,,,,,,,RSSSF,kuw97,,
 199697-0005,1996/97,Disputa do 3º lugar,,,1997-06-30,,Kazma,Al-Salmiya,1,0,,,,,,,RSSSF,kuw97,,
 199697-0006,1996/97,Final,,,1997-06-30,,Al-Arabi de Kuwait City,Al-Nasr de Jleeb Al-Shuyoukh,1,0,,,,,,,RSSSF,kuw97,,
-199899-0001,1998/99,Primeira fase,,1,1999-01-30,,Al-Sahel de Abu Halifa,Al-Sulaibikhat,2,1,,,,,,,RSSSF,kuw99,,
-199899-0002,1998/99,Primeira fase,,1,1999-01-30,,Al-Shabab de Ahmadi,Al-Yarmouk de Mishref,0,0,,,,,,,RSSSF,kuw99,,
-199899-0003,1998/99,Primeira fase,,1,1999-01-30,,Al-Tadamon de Farwaniya,Al-Jahra,2,0,,,,,,,RSSSF,kuw99,,
-199899-0004,1998/99,Primeira fase,,1,1999-01-30,,Al-Qadsia de Kuwait City,Al-Kuwait,1,1,,,,,,,RSSSF,kuw99,,
-199899-0005,1998/99,Primeira fase,,1,1999-01-30,,Al-Fahaheel,Al-Arabi de Kuwait City,0,3,,,,,,,RSSSF,kuw99,,
-199899-0006,1998/99,Primeira fase,,1,1999-01-30,,Khaitan,Al-Nasr de Jleeb Al-Shuyoukh,0,0,,,,,,,RSSSF,kuw99,,
-199899-0007,1998/99,Primeira fase,,2,1999-02-04,,Kazma,Al-Sulaibikhat,1,2,,,,,,,RSSSF,kuw99,,
-199899-0008,1998/99,Primeira fase,,2,1999-02-04,,Al-Tadamon de Farwaniya,Al-Yarmouk de Mishref,3,2,,,,,,,RSSSF,kuw99,,
-199899-0009,1998/99,Primeira fase,,2,1999-02-04,,Al-Sahel de Abu Halifa,Al-Arabi de Kuwait City,1,2,,,,,,,RSSSF,kuw99,,
-199899-0010,1998/99,Primeira fase,,2,1999-02-04,,Al-Shabab de Ahmadi,Al-Kuwait,2,2,,,,,,,RSSSF,kuw99,,
-199899-0011,1998/99,Primeira fase,,2,1999-02-04,,Khaitan,Al-Fahaheel,2,1,,,,,,,RSSSF,kuw99,,
-199899-0012,1998/99,Primeira fase,,2,1999-02-04,,Al-Qadsia de Kuwait City,Al-Nasr de Jleeb Al-Shuyoukh,1,0,,,,,,,RSSSF,kuw99,,
-199899-0013,1998/99,Primeira fase,,3,1999-02-08,,Al-Sahel de Abu Halifa,Khaitan,2,2,,,,,,,RSSSF,kuw99,,
-199899-0014,1998/99,Primeira fase,,3,1999-02-08,,Al-Jahra,Al-Yarmouk de Mishref,2,0,,,,,,,RSSSF,kuw99,,
-199899-0015,1998/99,Primeira fase,,3,1999-02-08,,Kazma,Al-Arabi de Kuwait City,0,0,,,,,,,RSSSF,kuw99,,
-199899-0016,1998/99,Primeira fase,,3,1999-02-08,,Al-Tadamon de Farwaniya,Al-Kuwait,2,0,,,,,,,RSSSF,kuw99,,
-199899-0017,1998/99,Primeira fase,,3,1999-02-08,,Al-Qadsia de Kuwait City,Al-Fahaheel,1,1,,,,,,,RSSSF,kuw99,,
-199899-0018,1998/99,Primeira fase,,3,1999-02-08,,Al-Salmiya,Al-Sulaibikhat,1,0,,,,,,,RSSSF,kuw99,,
-199899-0019,1998/99,Primeira fase,,3,1999-02-08,,Al-Nasr de Jleeb Al-Shuyoukh,Al-Shabab de Ahmadi,4,2,,,,,,,RSSSF,kuw99,,
+199899-0001,1998/99,Primeira fase,,1,,,Al-Sahel de Abu Halifa,Al-Sulaibikhat,2,1,,,,,,,RSSSF,kuw99,,data entre 30 e 31/01 (a página dá só o intervalo)
+199899-0002,1998/99,Primeira fase,,1,,,Al-Shabab de Ahmadi,Al-Yarmouk de Mishref,0,0,,,,,,,RSSSF,kuw99,,data entre 30 e 31/01 (a página dá só o intervalo)
+199899-0003,1998/99,Primeira fase,,1,,,Al-Tadamon de Farwaniya,Al-Jahra,2,0,,,,,,,RSSSF,kuw99,,data entre 30 e 31/01 (a página dá só o intervalo)
+199899-0004,1998/99,Primeira fase,,1,,,Al-Qadsia de Kuwait City,Al-Kuwait,1,1,,,,,,,RSSSF,kuw99,,data entre 30 e 31/01 (a página dá só o intervalo)
+199899-0005,1998/99,Primeira fase,,1,,,Al-Fahaheel,Al-Arabi de Kuwait City,0,3,,,,,,,RSSSF,kuw99,,data entre 30 e 31/01 (a página dá só o intervalo)
+199899-0006,1998/99,Primeira fase,,1,,,Khaitan,Al-Nasr de Jleeb Al-Shuyoukh,0,0,,,,,,,RSSSF,kuw99,,data entre 30 e 31/01 (a página dá só o intervalo)
+199899-0007,1998/99,Primeira fase,,2,,,Kazma,Al-Sulaibikhat,1,2,,,,,,,RSSSF,kuw99,,data entre 4 e 5/02 (a página dá só o intervalo)
+199899-0008,1998/99,Primeira fase,,2,,,Al-Tadamon de Farwaniya,Al-Yarmouk de Mishref,3,2,,,,,,,RSSSF,kuw99,,data entre 4 e 5/02 (a página dá só o intervalo)
+199899-0009,1998/99,Primeira fase,,2,,,Al-Sahel de Abu Halifa,Al-Arabi de Kuwait City,1,2,,,,,,,RSSSF,kuw99,,data entre 4 e 5/02 (a página dá só o intervalo)
+199899-0010,1998/99,Primeira fase,,2,,,Al-Shabab de Ahmadi,Al-Kuwait,2,2,,,,,,,RSSSF,kuw99,,data entre 4 e 5/02 (a página dá só o intervalo)
+199899-0011,1998/99,Primeira fase,,2,,,Khaitan,Al-Fahaheel,2,1,,,,,,,RSSSF,kuw99,,data entre 4 e 5/02 (a página dá só o intervalo)
+199899-0012,1998/99,Primeira fase,,2,,,Al-Qadsia de Kuwait City,Al-Nasr de Jleeb Al-Shuyoukh,1,0,,,,,,,RSSSF,kuw99,,data entre 4 e 5/02 (a página dá só o intervalo)
+199899-0013,1998/99,Primeira fase,,3,,,Al-Sahel de Abu Halifa,Khaitan,2,2,,,,,,,RSSSF,kuw99,,data entre 8 e 9/02 (a página dá só o intervalo)
+199899-0014,1998/99,Primeira fase,,3,,,Al-Jahra,Al-Yarmouk de Mishref,2,0,,,,,,,RSSSF,kuw99,,data entre 8 e 9/02 (a página dá só o intervalo)
+199899-0015,1998/99,Primeira fase,,3,,,Kazma,Al-Arabi de Kuwait City,0,0,,,,,,,RSSSF,kuw99,,data entre 8 e 9/02 (a página dá só o intervalo)
+199899-0016,1998/99,Primeira fase,,3,,,Al-Tadamon de Farwaniya,Al-Kuwait,2,0,,,,,,,RSSSF,kuw99,,data entre 8 e 9/02 (a página dá só o intervalo)
+199899-0017,1998/99,Primeira fase,,3,,,Al-Qadsia de Kuwait City,Al-Fahaheel,1,1,,,,,,,RSSSF,kuw99,,data entre 8 e 9/02 (a página dá só o intervalo)
+199899-0018,1998/99,Primeira fase,,3,,,Al-Salmiya,Al-Sulaibikhat,1,0,,,,,,,RSSSF,kuw99,,data entre 8 e 9/02 (a página dá só o intervalo)
+199899-0019,1998/99,Primeira fase,,3,,,Al-Nasr de Jleeb Al-Shuyoukh,Al-Shabab de Ahmadi,4,2,,,,,,,RSSSF,kuw99,,data entre 8 e 9/02 (a página dá só o intervalo)
 199899-0020,1998/99,Primeira fase,,4,1999-02-12,,Al-Salmiya,Al-Yarmouk de Mishref,0,1,,,,,,,RSSSF,kuw99,,
 199899-0021,1998/99,Primeira fase,,4,1999-02-12,,Al-Arabi de Kuwait City,Al-Sulaibikhat,1,0,,,,,,,RSSSF,kuw99,,
 199899-0022,1998/99,Primeira fase,,4,1999-02-12,,Al-Kuwait,Al-Jahra,2,1,,,,,,,RSSSF,kuw99,,
@@ -712,20 +712,20 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 199899-0024,1998/99,Primeira fase,,4,1999-02-12,,Al-Qadsia de Kuwait City,Al-Sahel de Abu Halifa,2,0,,,,,,,RSSSF,kuw99,,
 199899-0025,1998/99,Primeira fase,,4,1999-02-12,,Al-Shabab de Ahmadi,Al-Fahaheel,1,1,,,,,,,RSSSF,kuw99,,
 199899-0026,1998/99,Primeira fase,,4,1999-02-12,,Al-Tadamon de Farwaniya,Al-Nasr de Jleeb Al-Shuyoukh,1,1,,,,,,,RSSSF,kuw99,,
-199899-0027,1998/99,Primeira fase,,5,1999-02-26,,Al-Yarmouk de Mishref,Al-Kuwait,1,1,,,,,,,RSSSF,kuw99,,
-199899-0028,1998/99,Primeira fase,,5,1999-02-26,,Al-Sulaibikhat,Khaitan,2,1,,,,,,,RSSSF,kuw99,,
-199899-0029,1998/99,Primeira fase,,5,1999-02-26,,Al-Arabi de Kuwait City,Al-Salmiya,1,1,,,,,,,RSSSF,kuw99,,
-199899-0030,1998/99,Primeira fase,,5,1999-02-26,,Al-Tadamon de Farwaniya,Al-Fahaheel,2,0,,,,,,,RSSSF,kuw99,,
-199899-0031,1998/99,Primeira fase,,5,1999-02-26,,Al-Nasr de Jleeb Al-Shuyoukh,Al-Jahra,2,2,,,,,,,RSSSF,kuw99,,
-199899-0032,1998/99,Primeira fase,,5,1999-02-26,,Al-Sahel de Abu Halifa,Al-Shabab de Ahmadi,1,1,,,,,,,RSSSF,kuw99,,
-199899-0033,1998/99,Primeira fase,,5,1999-02-26,,Al-Qadsia de Kuwait City,Kazma,3,2,,,,,,,RSSSF,kuw99,,
-199899-0034,1998/99,Primeira fase,,6,1999-03-04,,Al-Salmiya,Al-Kuwait,2,2,,,,,,,RSSSF,kuw99,,
-199899-0035,1998/99,Primeira fase,,6,1999-03-04,,Khaitan,Al-Arabi de Kuwait City,1,0,,,,,,,RSSSF,kuw99,,
-199899-0036,1998/99,Primeira fase,,6,1999-03-04,,Al-Qadsia de Kuwait City,Al-Sulaibikhat,3,0,,,,,,,RSSSF,kuw99,,
-199899-0037,1998/99,Primeira fase,,6,1999-03-04,,Kazma,Al-Shabab de Ahmadi,0,1,,,,,,,RSSSF,kuw99,,
-199899-0038,1998/99,Primeira fase,,6,1999-03-04,,Al-Tadamon de Farwaniya,Al-Sahel de Abu Halifa,1,2,,,,,,,RSSSF,kuw99,,
-199899-0039,1998/99,Primeira fase,,6,1999-03-04,,Al-Yarmouk de Mishref,Al-Nasr de Jleeb Al-Shuyoukh,0,4,,,,,,,RSSSF,kuw99,,
-199899-0040,1998/99,Primeira fase,,6,1999-03-04,,Al-Jahra,Al-Fahaheel,0,3,,,,,,,RSSSF,kuw99,,
+199899-0027,1998/99,Primeira fase,,5,,,Al-Yarmouk de Mishref,Al-Kuwait,1,1,,,,,,,RSSSF,kuw99,,data entre 26 e 27/02 (a página dá só o intervalo)
+199899-0028,1998/99,Primeira fase,,5,,,Al-Sulaibikhat,Khaitan,2,1,,,,,,,RSSSF,kuw99,,data entre 26 e 27/02 (a página dá só o intervalo)
+199899-0029,1998/99,Primeira fase,,5,,,Al-Arabi de Kuwait City,Al-Salmiya,1,1,,,,,,,RSSSF,kuw99,,data entre 26 e 27/02 (a página dá só o intervalo)
+199899-0030,1998/99,Primeira fase,,5,,,Al-Tadamon de Farwaniya,Al-Fahaheel,2,0,,,,,,,RSSSF,kuw99,,data entre 26 e 27/02 (a página dá só o intervalo)
+199899-0031,1998/99,Primeira fase,,5,,,Al-Nasr de Jleeb Al-Shuyoukh,Al-Jahra,2,2,,,,,,,RSSSF,kuw99,,data entre 26 e 27/02 (a página dá só o intervalo)
+199899-0032,1998/99,Primeira fase,,5,,,Al-Sahel de Abu Halifa,Al-Shabab de Ahmadi,1,1,,,,,,,RSSSF,kuw99,,data entre 26 e 27/02 (a página dá só o intervalo)
+199899-0033,1998/99,Primeira fase,,5,,,Al-Qadsia de Kuwait City,Kazma,3,2,,,,,,,RSSSF,kuw99,,data entre 26 e 27/02 (a página dá só o intervalo)
+199899-0034,1998/99,Primeira fase,,6,,,Al-Salmiya,Al-Kuwait,2,2,,,,,,,RSSSF,kuw99,,data entre 4 e 5/03 (a página dá só o intervalo)
+199899-0035,1998/99,Primeira fase,,6,,,Khaitan,Al-Arabi de Kuwait City,1,0,,,,,,,RSSSF,kuw99,,data entre 4 e 5/03 (a página dá só o intervalo)
+199899-0036,1998/99,Primeira fase,,6,,,Al-Qadsia de Kuwait City,Al-Sulaibikhat,3,0,,,,,,,RSSSF,kuw99,,data entre 4 e 5/03 (a página dá só o intervalo)
+199899-0037,1998/99,Primeira fase,,6,,,Kazma,Al-Shabab de Ahmadi,0,1,,,,,,,RSSSF,kuw99,,data entre 4 e 5/03 (a página dá só o intervalo)
+199899-0038,1998/99,Primeira fase,,6,,,Al-Tadamon de Farwaniya,Al-Sahel de Abu Halifa,1,2,,,,,,,RSSSF,kuw99,,data entre 4 e 5/03 (a página dá só o intervalo)
+199899-0039,1998/99,Primeira fase,,6,,,Al-Yarmouk de Mishref,Al-Nasr de Jleeb Al-Shuyoukh,0,4,,,,,,,RSSSF,kuw99,,data entre 4 e 5/03 (a página dá só o intervalo)
+199899-0040,1998/99,Primeira fase,,6,,,Al-Jahra,Al-Fahaheel,0,3,,,,,,,RSSSF,kuw99,,data entre 4 e 5/03 (a página dá só o intervalo)
 199899-0041,1998/99,Primeira fase,,7,1999-03-09,,Al-Jahra,Al-Sahel de Abu Halifa,1,1,,,,,,,RSSSF,kuw99,,
 199899-0042,1998/99,Primeira fase,,7,1999-03-09,,Al-Sulaibikhat,Al-Shabab de Ahmadi,1,0,,,,,,,RSSSF,kuw99,,
 199899-0043,1998/99,Primeira fase,,7,1999-03-09,,Al-Salmiya,Khaitan,1,0,,,,,,,RSSSF,kuw99,,
@@ -733,42 +733,42 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 199899-0045,1998/99,Primeira fase,,7,1999-03-09,,Al-Arabi de Kuwait City,Al-Qadsia de Kuwait City,0,2,,,,,,,RSSSF,kuw99,,
 199899-0046,1998/99,Primeira fase,,7,1999-03-09,,Al-Yarmouk de Mishref,Al-Fahaheel,2,1,,,,,,,RSSSF,kuw99,,
 199899-0047,1998/99,Primeira fase,,7,1999-03-09,,Kazma,Al-Tadamon de Farwaniya,2,2,,,,,,,RSSSF,kuw99,,
-199899-0048,1998/99,Primeira fase,,8,1999-03-13,,Al-Qadsia de Kuwait City,Khaitan,0,1,,,,,,,RSSSF,kuw99,,
-199899-0049,1998/99,Primeira fase,,8,1999-03-13,,Al-Arabi de Kuwait City,Al-Shabab de Ahmadi,2,2,,,,,,,RSSSF,kuw99,,
-199899-0050,1998/99,Primeira fase,,8,1999-03-13,,Al-Nasr de Jleeb Al-Shuyoukh,Al-Salmiya,1,4,,,,,,,RSSSF,kuw99,,
-199899-0051,1998/99,Primeira fase,,8,1999-03-13,,Al-Kuwait,Al-Fahaheel,4,2,,,,,,,RSSSF,kuw99,,
-199899-0052,1998/99,Primeira fase,,8,1999-03-13,,Al-Jahra,Kazma,1,0,,,,,,,RSSSF,kuw99,,
-199899-0053,1998/99,Primeira fase,,8,1999-03-13,,Al-Yarmouk de Mishref,Al-Sahel de Abu Halifa,1,1,,,,,,,RSSSF,kuw99,,
-199899-0054,1998/99,Primeira fase,,8,1999-03-13,,Al-Sulaibikhat,Al-Tadamon de Farwaniya,1,1,,,,,,,RSSSF,kuw99,,
-199899-0055,1998/99,Primeira fase,,9,1999-03-18,,Al-Qadsia de Kuwait City,Al-Salmiya,0,0,,,,,,,RSSSF,kuw99,,
-199899-0056,1998/99,Primeira fase,,9,1999-03-18,,Al-Nasr de Jleeb Al-Shuyoukh,Al-Fahaheel,2,0,,,,,,,RSSSF,kuw99,,
-199899-0057,1998/99,Primeira fase,,9,1999-03-18,,Al-Kuwait,Al-Sahel de Abu Halifa,1,1,,,,,,,RSSSF,kuw99,,
-199899-0058,1998/99,Primeira fase,,9,1999-03-18,,Al-Sulaibikhat,Al-Jahra,1,0,,,,,,,RSSSF,kuw99,,
-199899-0059,1998/99,Primeira fase,,9,1999-03-18,,Al-Tadamon de Farwaniya,Al-Arabi de Kuwait City,2,0,,,,,,,RSSSF,kuw99,,
-199899-0060,1998/99,Primeira fase,,9,1999-03-18,,Kazma,Al-Yarmouk de Mishref,3,1,,,,,,,RSSSF,kuw99,,
-199899-0061,1998/99,Primeira fase,,9,1999-03-18,,Al-Shabab de Ahmadi,Khaitan,1,0,,,,,,,RSSSF,kuw99,,
-199899-0062,1998/99,Primeira fase,,10,1999-03-23,,Kazma,Al-Kuwait,1,0,,,,,,,RSSSF,kuw99,,
-199899-0063,1998/99,Primeira fase,,10,1999-03-23,,Al-Tadamon de Farwaniya,Khaitan,1,1,,,,,,,RSSSF,kuw99,,
-199899-0064,1998/99,Primeira fase,,10,1999-03-23,,Al-Sahel de Abu Halifa,Al-Nasr de Jleeb Al-Shuyoukh,4,0,,,,,,,RSSSF,kuw99,,
-199899-0065,1998/99,Primeira fase,,10,1999-03-23,,Al-Qadsia de Kuwait City,Al-Shabab de Ahmadi,0,0,,,,,,,RSSSF,kuw99,,
-199899-0066,1998/99,Primeira fase,,10,1999-03-23,,Al-Arabi de Kuwait City,Al-Jahra,2,0,,,,,,,RSSSF,kuw99,,
-199899-0067,1998/99,Primeira fase,,10,1999-03-23,,Al-Salmiya,Al-Fahaheel,0,2,,,,,,,RSSSF,kuw99,,
-199899-0068,1998/99,Primeira fase,,10,1999-03-23,,Al-Sulaibikhat,Al-Yarmouk de Mishref,0,2,,,,,,,RSSSF,kuw99,,
+199899-0048,1998/99,Primeira fase,,8,,,Al-Qadsia de Kuwait City,Khaitan,0,1,,,,,,,RSSSF,kuw99,,data entre 13 e 14/03 (a página dá só o intervalo)
+199899-0049,1998/99,Primeira fase,,8,,,Al-Arabi de Kuwait City,Al-Shabab de Ahmadi,2,2,,,,,,,RSSSF,kuw99,,data entre 13 e 14/03 (a página dá só o intervalo)
+199899-0050,1998/99,Primeira fase,,8,,,Al-Nasr de Jleeb Al-Shuyoukh,Al-Salmiya,1,4,,,,,,,RSSSF,kuw99,,data entre 13 e 14/03 (a página dá só o intervalo)
+199899-0051,1998/99,Primeira fase,,8,,,Al-Kuwait,Al-Fahaheel,4,2,,,,,,,RSSSF,kuw99,,data entre 13 e 14/03 (a página dá só o intervalo)
+199899-0052,1998/99,Primeira fase,,8,,,Al-Jahra,Kazma,1,0,,,,,,,RSSSF,kuw99,,data entre 13 e 14/03 (a página dá só o intervalo)
+199899-0053,1998/99,Primeira fase,,8,,,Al-Yarmouk de Mishref,Al-Sahel de Abu Halifa,1,1,,,,,,,RSSSF,kuw99,,data entre 13 e 14/03 (a página dá só o intervalo)
+199899-0054,1998/99,Primeira fase,,8,,,Al-Sulaibikhat,Al-Tadamon de Farwaniya,1,1,,,,,,,RSSSF,kuw99,,data entre 13 e 14/03 (a página dá só o intervalo)
+199899-0055,1998/99,Primeira fase,,9,,,Al-Qadsia de Kuwait City,Al-Salmiya,0,0,,,,,,,RSSSF,kuw99,,data entre 18 e 19/03 (a página dá só o intervalo)
+199899-0056,1998/99,Primeira fase,,9,,,Al-Nasr de Jleeb Al-Shuyoukh,Al-Fahaheel,2,0,,,,,,,RSSSF,kuw99,,data entre 18 e 19/03 (a página dá só o intervalo)
+199899-0057,1998/99,Primeira fase,,9,,,Al-Kuwait,Al-Sahel de Abu Halifa,1,1,,,,,,,RSSSF,kuw99,,data entre 18 e 19/03 (a página dá só o intervalo)
+199899-0058,1998/99,Primeira fase,,9,,,Al-Sulaibikhat,Al-Jahra,1,0,,,,,,,RSSSF,kuw99,,data entre 18 e 19/03 (a página dá só o intervalo)
+199899-0059,1998/99,Primeira fase,,9,,,Al-Tadamon de Farwaniya,Al-Arabi de Kuwait City,2,0,,,,,,,RSSSF,kuw99,,data entre 18 e 19/03 (a página dá só o intervalo)
+199899-0060,1998/99,Primeira fase,,9,,,Kazma,Al-Yarmouk de Mishref,3,1,,,,,,,RSSSF,kuw99,,data entre 18 e 19/03 (a página dá só o intervalo)
+199899-0061,1998/99,Primeira fase,,9,,,Al-Shabab de Ahmadi,Khaitan,1,0,,,,,,,RSSSF,kuw99,,data entre 18 e 19/03 (a página dá só o intervalo)
+199899-0062,1998/99,Primeira fase,,10,,,Kazma,Al-Kuwait,1,0,,,,,,,RSSSF,kuw99,,data entre 23 e 24/03 (a página dá só o intervalo)
+199899-0063,1998/99,Primeira fase,,10,,,Al-Tadamon de Farwaniya,Khaitan,1,1,,,,,,,RSSSF,kuw99,,data entre 23 e 24/03 (a página dá só o intervalo)
+199899-0064,1998/99,Primeira fase,,10,,,Al-Sahel de Abu Halifa,Al-Nasr de Jleeb Al-Shuyoukh,4,0,,,,,,,RSSSF,kuw99,,data entre 23 e 24/03 (a página dá só o intervalo)
+199899-0065,1998/99,Primeira fase,,10,,,Al-Qadsia de Kuwait City,Al-Shabab de Ahmadi,0,0,,,,,,,RSSSF,kuw99,,data entre 23 e 24/03 (a página dá só o intervalo)
+199899-0066,1998/99,Primeira fase,,10,,,Al-Arabi de Kuwait City,Al-Jahra,2,0,,,,,,,RSSSF,kuw99,,data entre 23 e 24/03 (a página dá só o intervalo)
+199899-0067,1998/99,Primeira fase,,10,,,Al-Salmiya,Al-Fahaheel,0,2,,,,,,,RSSSF,kuw99,,data entre 23 e 24/03 (a página dá só o intervalo)
+199899-0068,1998/99,Primeira fase,,10,,,Al-Sulaibikhat,Al-Yarmouk de Mishref,0,2,,,,,,,RSSSF,kuw99,,data entre 23 e 24/03 (a página dá só o intervalo)
 199899-0069,1998/99,Primeira fase,,2,1999-03-26,,Al-Salmiya,Al-Jahra,0,2,,,,,,,RSSSF,kuw99,,"a RSSSF põe em dúvida o placar (""[0-1?]""); fica o da lista, que fecha a tabela dela"
 199899-0070,1998/99,Primeira fase,,12,1999-03-27,,Al-Qadsia de Kuwait City,Al-Jahra,3,0,,,,,,,RSSSF,kuw99,,
-199899-0071,1998/99,Primeira fase,,11,1999-03-30,,Al-Qadsia de Kuwait City,Al-Tadamon de Farwaniya,3,0,,,,,,,RSSSF,kuw99,,
-199899-0072,1998/99,Primeira fase,,11,1999-03-30,,Al-Yarmouk de Mishref,Al-Arabi de Kuwait City,2,1,,,,,,,RSSSF,kuw99,,
-199899-0073,1998/99,Primeira fase,,11,1999-03-30,,Al-Kuwait,Al-Sulaibikhat,8,2,,,,,,,RSSSF,kuw99,,
-199899-0074,1998/99,Primeira fase,,11,1999-03-30,,Al-Fahaheel,Al-Sahel de Abu Halifa,1,0,,,,,,,RSSSF,kuw99,,
-199899-0075,1998/99,Primeira fase,,11,1999-03-30,,Kazma,Al-Nasr de Jleeb Al-Shuyoukh,0,2,,,,,,,RSSSF,kuw99,,
-199899-0076,1998/99,Primeira fase,,11,1999-03-30,,Al-Salmiya,Al-Shabab de Ahmadi,2,2,,,,,,,RSSSF,kuw99,,
-199899-0077,1998/99,Primeira fase,,11,1999-03-30,,Khaitan,Al-Jahra,1,2,,,,,,,RSSSF,kuw99,,
-199899-0078,1998/99,Primeira fase,,12,1999-04-05,,Al-Tadamon de Farwaniya,Al-Shabab de Ahmadi,2,1,,,,,,,RSSSF,kuw99,,
-199899-0079,1998/99,Primeira fase,,12,1999-04-05,,Kazma,Al-Fahaheel,5,0,,,,,,,RSSSF,kuw99,,
-199899-0080,1998/99,Primeira fase,,12,1999-04-05,,Al-Salmiya,Al-Sahel de Abu Halifa,2,3,,,,,,,RSSSF,kuw99,,
-199899-0081,1998/99,Primeira fase,,12,1999-04-05,,Al-Kuwait,Al-Arabi de Kuwait City,3,1,,,,,,,RSSSF,kuw99,,
-199899-0082,1998/99,Primeira fase,,12,1999-04-05,,Al-Nasr de Jleeb Al-Shuyoukh,Al-Sulaibikhat,1,2,,,,,,,RSSSF,kuw99,,
-199899-0083,1998/99,Primeira fase,,12,1999-04-05,,Khaitan,Al-Yarmouk de Mishref,0,1,,,,,,,RSSSF,kuw99,,
+199899-0071,1998/99,Primeira fase,,11,,,Al-Qadsia de Kuwait City,Al-Tadamon de Farwaniya,3,0,,,,,,,RSSSF,kuw99,,data entre 30 e 31/03 (a página dá só o intervalo)
+199899-0072,1998/99,Primeira fase,,11,,,Al-Yarmouk de Mishref,Al-Arabi de Kuwait City,2,1,,,,,,,RSSSF,kuw99,,data entre 30 e 31/03 (a página dá só o intervalo)
+199899-0073,1998/99,Primeira fase,,11,,,Al-Kuwait,Al-Sulaibikhat,8,2,,,,,,,RSSSF,kuw99,,data entre 30 e 31/03 (a página dá só o intervalo)
+199899-0074,1998/99,Primeira fase,,11,,,Al-Fahaheel,Al-Sahel de Abu Halifa,1,0,,,,,,,RSSSF,kuw99,,data entre 30 e 31/03 (a página dá só o intervalo)
+199899-0075,1998/99,Primeira fase,,11,,,Kazma,Al-Nasr de Jleeb Al-Shuyoukh,0,2,,,,,,,RSSSF,kuw99,,data entre 30 e 31/03 (a página dá só o intervalo)
+199899-0076,1998/99,Primeira fase,,11,,,Al-Salmiya,Al-Shabab de Ahmadi,2,2,,,,,,,RSSSF,kuw99,,data entre 30 e 31/03 (a página dá só o intervalo)
+199899-0077,1998/99,Primeira fase,,11,,,Khaitan,Al-Jahra,1,2,,,,,,,RSSSF,kuw99,,data entre 30 e 31/03 (a página dá só o intervalo)
+199899-0078,1998/99,Primeira fase,,12,,,Al-Tadamon de Farwaniya,Al-Shabab de Ahmadi,2,1,,,,,,,RSSSF,kuw99,,data entre 5 e 6/04 (a página dá só o intervalo)
+199899-0079,1998/99,Primeira fase,,12,,,Kazma,Al-Fahaheel,5,0,,,,,,,RSSSF,kuw99,,data entre 5 e 6/04 (a página dá só o intervalo)
+199899-0080,1998/99,Primeira fase,,12,,,Al-Salmiya,Al-Sahel de Abu Halifa,2,3,,,,,,,RSSSF,kuw99,,data entre 5 e 6/04 (a página dá só o intervalo)
+199899-0081,1998/99,Primeira fase,,12,,,Al-Kuwait,Al-Arabi de Kuwait City,3,1,,,,,,,RSSSF,kuw99,,data entre 5 e 6/04 (a página dá só o intervalo)
+199899-0082,1998/99,Primeira fase,,12,,,Al-Nasr de Jleeb Al-Shuyoukh,Al-Sulaibikhat,1,2,,,,,,,RSSSF,kuw99,,data entre 5 e 6/04 (a página dá só o intervalo)
+199899-0083,1998/99,Primeira fase,,12,,,Khaitan,Al-Yarmouk de Mishref,0,1,,,,,,,RSSSF,kuw99,,data entre 5 e 6/04 (a página dá só o intervalo)
 199899-0084,1998/99,Primeira fase,,1,1999-04-12,,Al-Salmiya,Kazma,2,1,,,,,,,RSSSF,kuw99,,
 199899-0085,1998/99,Primeira fase,,13,1999-04-14,,Al-Salmiya,Al-Tadamon de Farwaniya,2,1,,,,,,,RSSSF,kuw99,,
 199899-0086,1998/99,Primeira fase,,13,1999-04-14,,Al-Sahel de Abu Halifa,Kazma,0,0,,,,,,,RSSSF,kuw99,,
@@ -837,83 +837,83 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 199899-0149,1998/99,Semifinais,,,1999-06-18,,Al-Kuwait,Al-Tadamon de Farwaniya,1,2,,,,,,,RSSSF,kuw99,,
 199899-0150,1998/99,Disputa do 3º lugar,,,1999-06-22,,Al-Salmiya,Al-Kuwait,1,3,,,,,,,RSSSF,kuw99,,
 199899-0151,1998/99,Final,,,1999-06-22,,Al-Qadsia de Kuwait City,Al-Tadamon de Farwaniya,1,0,,,,,,,RSSSF,kuw99,,
-199900-0001,1999/00,Primeira fase,,1,1999-12-28,,Kazma,Al-Sulaibikhat,4,0,,,,,,,RSSSF,kuw00,,
-199900-0002,1999/00,Primeira fase,,1,1999-12-28,,Al-Salmiya,Al-Tadamon de Farwaniya,4,2,,,,,,,RSSSF,kuw00,,
-199900-0003,1999/00,Primeira fase,,1,1999-12-28,,Al-Kuwait,Khaitan,1,1,,,,,,,RSSSF,kuw00,,
-199900-0004,1999/00,Primeira fase,,1,1999-12-28,,Al-Qadsia de Kuwait City,Al-Sahel de Abu Halifa,4,1,,,,,,,RSSSF,kuw00,"Baba Samba (5'), Mejbel A'ajab (57' own goal), Ali Bouswaihi (59'; 65'), Meshel Al-Saeed (76') - Seif Faleh (34')",
-199900-0005,1999/00,Primeira fase,,1,1999-12-28,,Al-Arabi de Kuwait City,Al-Jahra,2,2,,,,,,,RSSSF,kuw00,,
-199900-0006,1999/00,Primeira fase,,1,1999-12-28,,Al-Shabab de Ahmadi,Al-Yarmouk de Mishref,0,2,,,,,,,RSSSF,kuw00,,
-199900-0007,1999/00,Primeira fase,,1,1999-12-28,,Al-Nasr de Jleeb Al-Shuyoukh,Al-Fahaheel,1,1,,,,,,,RSSSF,kuw00,,
-199900-0008,1999/00,Primeira fase,,2,2000-01-01,,Kazma,Al-Salmiya,2,1,,,,,,,RSSSF,kuw00,,
-199900-0009,1999/00,Primeira fase,,2,2000-01-01,,Al-Tadamon de Farwaniya,Khaitan,2,0,,,,,,,RSSSF,kuw00,,
-199900-0010,1999/00,Primeira fase,,2,2000-01-01,,Al-Sulaibikhat,Al-Nasr de Jleeb Al-Shuyoukh,3,5,,,,,,,RSSSF,kuw00,,
-199900-0011,1999/00,Primeira fase,,2,2000-01-01,,Al-Shabab de Ahmadi,Al-Qadsia de Kuwait City,1,2,,,,,,,RSSSF,kuw00,,
-199900-0012,1999/00,Primeira fase,,2,2000-01-01,,Al-Sahel de Abu Halifa,Al-Arabi de Kuwait City,1,2,,,,,,,RSSSF,kuw00,,
-199900-0013,1999/00,Primeira fase,,2,2000-01-01,,Al-Yarmouk de Mishref,Al-Kuwait,0,4,,,,,,,RSSSF,kuw00,,
-199900-0014,1999/00,Primeira fase,,2,2000-01-01,,Al-Fahaheel,Al-Jahra,1,3,,,,,,,RSSSF,kuw00,,
-199900-0015,1999/00,Primeira fase,,3,2000-01-04,,Khaitan,Al-Salmiya,0,2,,,,,,,RSSSF,kuw00,,
-199900-0016,1999/00,Primeira fase,,3,2000-01-04,,Kazma,Al-Nasr de Jleeb Al-Shuyoukh,0,1,,,,,,,RSSSF,kuw00,,
-199900-0017,1999/00,Primeira fase,,3,2000-01-04,,Al-Tadamon de Farwaniya,Al-Yarmouk de Mishref,1,0,,,,,,,RSSSF,kuw00,,
-199900-0018,1999/00,Primeira fase,,3,2000-01-04,,Al-Qadsia de Kuwait City,Al-Kuwait,0,0,,,,,,,RSSSF,kuw00,,
-199900-0019,1999/00,Primeira fase,,3,2000-01-04,,Al-Arabi de Kuwait City,Al-Shabab de Ahmadi,2,0,,,,,,,RSSSF,kuw00,,
-199900-0020,1999/00,Primeira fase,,3,2000-01-04,,Al-Jahra,Al-Sulaibikhat,2,1,,,,,,,RSSSF,kuw00,,
-199900-0021,1999/00,Primeira fase,,3,2000-01-04,,Al-Fahaheel,Al-Sahel de Abu Halifa,1,0,,,,,,,RSSSF,kuw00,,
-199900-0022,1999/00,Primeira fase,,4,2000-01-11,,Al-Jahra,Kazma,0,1,,,,,,,RSSSF,kuw00,,
-199900-0023,1999/00,Primeira fase,,4,2000-01-11,,Al-Nasr de Jleeb Al-Shuyoukh,Al-Salmiya,1,1,,,,,,,RSSSF,kuw00,,
-199900-0024,1999/00,Primeira fase,,4,2000-01-11,,Al-Yarmouk de Mishref,Khaitan,3,2,,,,,,,RSSSF,kuw00,,
-199900-0025,1999/00,Primeira fase,,4,2000-01-11,,Al-Tadamon de Farwaniya,Al-Qadsia de Kuwait City,1,0,,,,,,,RSSSF,kuw00,,
-199900-0026,1999/00,Primeira fase,,4,2000-01-11,,Al-Kuwait,Al-Arabi de Kuwait City,2,2,,,,,,,RSSSF,kuw00,,
-199900-0027,1999/00,Primeira fase,,4,2000-01-11,,Al-Shabab de Ahmadi,Al-Fahaheel,3,4,,,,,,,RSSSF,kuw00,,
-199900-0028,1999/00,Primeira fase,,4,2000-01-11,,Al-Sulaibikhat,Al-Sahel de Abu Halifa,1,1,,,,,,,RSSSF,kuw00,,
-199900-0029,1999/00,Primeira fase,,5,2000-02-27,,Al-Sahel de Abu Halifa,Kazma,0,3,,,,,,,RSSSF,kuw00,,
-199900-0030,1999/00,Primeira fase,,5,2000-02-27,,Al-Arabi de Kuwait City,Al-Tadamon de Farwaniya,2,2,,,,,,,RSSSF,kuw00,,
-199900-0031,1999/00,Primeira fase,,5,2000-02-27,,Al-Salmiya,Al-Yarmouk de Mishref,1,2,,,,,,,RSSSF,kuw00,,
-199900-0032,1999/00,Primeira fase,,5,2000-02-27,,Al-Nasr de Jleeb Al-Shuyoukh,Al-Jahra,1,1,,,,,,,RSSSF,kuw00,,
-199900-0033,1999/00,Primeira fase,,5,2000-02-27,,Al-Shabab de Ahmadi,Al-Sulaibikhat,2,2,,,,,,,RSSSF,kuw00,,
-199900-0034,1999/00,Primeira fase,,5,2000-02-27,,Al-Fahaheel,Al-Kuwait,1,1,,,,,,,RSSSF,kuw00,,
-199900-0035,1999/00,Primeira fase,,5,2000-02-27,,Al-Qadsia de Kuwait City,Khaitan,1,2,,,,,,,RSSSF,kuw00,,
-199900-0036,1999/00,Primeira fase,,6,2000-02-29,,Kazma,Al-Shabab de Ahmadi,0,1,,,,,,,RSSSF,kuw00,,
-199900-0037,1999/00,Primeira fase,,6,2000-02-29,,Khaitan,Al-Arabi de Kuwait City,2,1,,,,,,,RSSSF,kuw00,,
-199900-0038,1999/00,Primeira fase,,6,2000-02-29,,Al-Kuwait,Al-Sulaibikhat,1,2,,,,,,,RSSSF,kuw00,,
-199900-0039,1999/00,Primeira fase,,6,2000-02-29,,Al-Yarmouk de Mishref,Al-Qadsia de Kuwait City,1,2,,,,,,,RSSSF,kuw00,,
-199900-0040,1999/00,Primeira fase,,6,2000-02-29,,Al-Sahel de Abu Halifa,Al-Nasr de Jleeb Al-Shuyoukh,1,2,,,,,,,RSSSF,kuw00,,
-199900-0041,1999/00,Primeira fase,,6,2000-02-29,,Al-Jahra,Al-Salmiya,1,3,,,,,,,RSSSF,kuw00,,
-199900-0042,1999/00,Primeira fase,,6,2000-02-29,,Al-Tadamon de Farwaniya,Al-Fahaheel,1,3,,,,,,,RSSSF,kuw00,,
-199900-0043,1999/00,Primeira fase,,7,2000-03-09,,Al-Qadsia de Kuwait City,Al-Salmiya,1,1,,,,,,,RSSSF,kuw00,,
-199900-0044,1999/00,Primeira fase,,7,2000-03-09,,Al-Sahel de Abu Halifa,Al-Jahra,0,0,,,,,,,RSSSF,kuw00,,
-199900-0045,1999/00,Primeira fase,,7,2000-03-09,,Al-Arabi de Kuwait City,Al-Yarmouk de Mishref,0,0,,,,,,,RSSSF,kuw00,,
-199900-0046,1999/00,Primeira fase,,7,2000-03-09,,Al-Shabab de Ahmadi,Al-Nasr de Jleeb Al-Shuyoukh,1,2,,,,,,,RSSSF,kuw00,,
-199900-0047,1999/00,Primeira fase,,7,2000-03-09,,Al-Fahaheel,Khaitan,1,0,,,,,,,RSSSF,kuw00,,
-199900-0048,1999/00,Primeira fase,,7,2000-03-09,,Al-Sulaibikhat,Al-Tadamon de Farwaniya,0,2,,,,,,,RSSSF,kuw00,,
-199900-0049,1999/00,Primeira fase,,7,2000-03-09,,Al-Kuwait,Kazma,3,0,,,,,,,RSSSF,kuw00,,
-199900-0050,1999/00,Primeira fase,,8,2000-03-13,,Al-Qadsia de Kuwait City,Al-Arabi de Kuwait City,1,1,,,,,,,RSSSF,kuw00,,
-199900-0051,1999/00,Primeira fase,,8,2000-03-13,,Al-Salmiya,Al-Sahel de Abu Halifa,1,0,,,,,,,RSSSF,kuw00,,
-199900-0052,1999/00,Primeira fase,,8,2000-03-13,,Al-Jahra,Al-Shabab de Ahmadi,1,2,,,,,,,RSSSF,kuw00,,
-199900-0053,1999/00,Primeira fase,,8,2000-03-13,,Al-Nasr de Jleeb Al-Shuyoukh,Al-Kuwait,0,2,,,,,,,RSSSF,kuw00,,
-199900-0054,1999/00,Primeira fase,,8,2000-03-13,,Al-Yarmouk de Mishref,Al-Fahaheel,1,1,,,,,,,RSSSF,kuw00,,
-199900-0055,1999/00,Primeira fase,,8,2000-03-13,,Khaitan,Al-Sulaibikhat,0,0,,,,,,,RSSSF,kuw00,,
-199900-0056,1999/00,Primeira fase,,8,2000-03-13,,Al-Tadamon de Farwaniya,Kazma,1,1,,,,,,,RSSSF,kuw00,,
-199900-0057,1999/00,Primeira fase,,9,2000-03-21,,Al-Fahaheel,Al-Qadsia de Kuwait City,1,3,,,,,,,RSSSF,kuw00,,
-199900-0058,1999/00,Primeira fase,,9,2000-03-21,,Al-Arabi de Kuwait City,Al-Salmiya,2,0,,,,,,,RSSSF,kuw00,,
-199900-0059,1999/00,Primeira fase,,9,2000-03-21,,Al-Sahel de Abu Halifa,Al-Shabab de Ahmadi,2,0,,,,,,,RSSSF,kuw00,,
-199900-0060,1999/00,Primeira fase,,9,2000-03-21,,Al-Tadamon de Farwaniya,Al-Nasr de Jleeb Al-Shuyoukh,3,1,,,,,,,RSSSF,kuw00,,
-199900-0061,1999/00,Primeira fase,,9,2000-03-21,,Kazma,Khaitan,0,0,,,,,,,RSSSF,kuw00,,
-199900-0062,1999/00,Primeira fase,,9,2000-03-21,,Al-Sulaibikhat,Al-Yarmouk de Mishref,0,2,,,,,,,RSSSF,kuw00,,
-199900-0063,1999/00,Primeira fase,,9,2000-03-21,,Al-Kuwait,Al-Jahra,3,2,,,,,,,RSSSF,kuw00,,
-199900-0064,1999/00,Primeira fase,,10,2000-03-25,,Al-Sahel de Abu Halifa,Al-Kuwait,1,2,,,,,,,RSSSF,kuw00,,
-199900-0065,1999/00,Primeira fase,,10,2000-03-25,,Al-Salmiya,Al-Shabab de Ahmadi,4,0,,,,,,,RSSSF,kuw00,,
-199900-0066,1999/00,Primeira fase,,10,2000-03-25,,Al-Fahaheel,Al-Arabi de Kuwait City,2,2,,,,,,,RSSSF,kuw00,,
-199900-0067,1999/00,Primeira fase,,10,2000-03-25,,Al-Jahra,Al-Tadamon de Farwaniya,1,0,,,,,,,RSSSF,kuw00,,
-199900-0068,1999/00,Primeira fase,,10,2000-03-25,,Al-Yarmouk de Mishref,Kazma,0,0,,,,,,,RSSSF,kuw00,,
-199900-0069,1999/00,Primeira fase,,10,2000-03-25,,Al-Qadsia de Kuwait City,Al-Sulaibikhat,1,0,,,,,,,RSSSF,kuw00,,
-199900-0070,1999/00,Primeira fase,,10,2000-03-25,,Al-Nasr de Jleeb Al-Shuyoukh,Khaitan,3,2,,,,,,,RSSSF,kuw00,,
-199900-0071,1999/00,Primeira fase,,11,2000-03-30,,Al-Tadamon de Farwaniya,Al-Sahel de Abu Halifa,2,0,,,,,,,RSSSF,kuw00,,
-199900-0072,1999/00,Primeira fase,,11,2000-03-30,,Al-Shabab de Ahmadi,Al-Kuwait,1,1,,,,,,,RSSSF,kuw00,,
-199900-0073,1999/00,Primeira fase,,11,2000-03-30,,Kazma,Al-Qadsia de Kuwait City,2,1,,,,,,,RSSSF,kuw00,,
-199900-0074,1999/00,Primeira fase,,11,2000-03-30,,Al-Nasr de Jleeb Al-Shuyoukh,Al-Yarmouk de Mishref,1,1,,,,,,,RSSSF,kuw00,,
-199900-0075,1999/00,Primeira fase,,11,2000-03-30,,Khaitan,Al-Jahra,0,1,,,,,,,RSSSF,kuw00,,
-199900-0076,1999/00,Primeira fase,,11,2000-03-30,,Al-Arabi de Kuwait City,Al-Sulaibikhat,4,0,,,,,,,RSSSF,kuw00,,
-199900-0077,1999/00,Primeira fase,,11,2000-03-30,,Al-Salmiya,Al-Fahaheel,1,1,,,,,,,RSSSF,kuw00,,
+199900-0001,1999/00,Primeira fase,,1,,,Kazma,Al-Sulaibikhat,4,0,,,,,,,RSSSF,kuw00,,data entre 28 e 29/12 (a página dá só o intervalo)
+199900-0002,1999/00,Primeira fase,,1,,,Al-Salmiya,Al-Tadamon de Farwaniya,4,2,,,,,,,RSSSF,kuw00,,data entre 28 e 29/12 (a página dá só o intervalo)
+199900-0003,1999/00,Primeira fase,,1,,,Al-Kuwait,Khaitan,1,1,,,,,,,RSSSF,kuw00,,data entre 28 e 29/12 (a página dá só o intervalo)
+199900-0004,1999/00,Primeira fase,,1,,,Al-Qadsia de Kuwait City,Al-Sahel de Abu Halifa,4,1,,,,,,,RSSSF,kuw00,"Baba Samba (5'), Mejbel A'ajab (57' own goal), Ali Bouswaihi (59'; 65'), Meshel Al-Saeed (76') - Seif Faleh (34')",data entre 28 e 29/12 (a página dá só o intervalo)
+199900-0005,1999/00,Primeira fase,,1,,,Al-Arabi de Kuwait City,Al-Jahra,2,2,,,,,,,RSSSF,kuw00,,data entre 28 e 29/12 (a página dá só o intervalo)
+199900-0006,1999/00,Primeira fase,,1,,,Al-Shabab de Ahmadi,Al-Yarmouk de Mishref,0,2,,,,,,,RSSSF,kuw00,,data entre 28 e 29/12 (a página dá só o intervalo)
+199900-0007,1999/00,Primeira fase,,1,,,Al-Nasr de Jleeb Al-Shuyoukh,Al-Fahaheel,1,1,,,,,,,RSSSF,kuw00,,data entre 28 e 29/12 (a página dá só o intervalo)
+199900-0008,1999/00,Primeira fase,,2,,,Kazma,Al-Salmiya,2,1,,,,,,,RSSSF,kuw00,,data entre 1 e 2/01 (a página dá só o intervalo)
+199900-0009,1999/00,Primeira fase,,2,,,Al-Tadamon de Farwaniya,Khaitan,2,0,,,,,,,RSSSF,kuw00,,data entre 1 e 2/01 (a página dá só o intervalo)
+199900-0010,1999/00,Primeira fase,,2,,,Al-Sulaibikhat,Al-Nasr de Jleeb Al-Shuyoukh,3,5,,,,,,,RSSSF,kuw00,,data entre 1 e 2/01 (a página dá só o intervalo)
+199900-0011,1999/00,Primeira fase,,2,,,Al-Shabab de Ahmadi,Al-Qadsia de Kuwait City,1,2,,,,,,,RSSSF,kuw00,,data entre 1 e 2/01 (a página dá só o intervalo)
+199900-0012,1999/00,Primeira fase,,2,,,Al-Sahel de Abu Halifa,Al-Arabi de Kuwait City,1,2,,,,,,,RSSSF,kuw00,,data entre 1 e 2/01 (a página dá só o intervalo)
+199900-0013,1999/00,Primeira fase,,2,,,Al-Yarmouk de Mishref,Al-Kuwait,0,4,,,,,,,RSSSF,kuw00,,data entre 1 e 2/01 (a página dá só o intervalo)
+199900-0014,1999/00,Primeira fase,,2,,,Al-Fahaheel,Al-Jahra,1,3,,,,,,,RSSSF,kuw00,,data entre 1 e 2/01 (a página dá só o intervalo)
+199900-0015,1999/00,Primeira fase,,3,,,Khaitan,Al-Salmiya,0,2,,,,,,,RSSSF,kuw00,,data entre 4 e 5/01 (a página dá só o intervalo)
+199900-0016,1999/00,Primeira fase,,3,,,Kazma,Al-Nasr de Jleeb Al-Shuyoukh,0,1,,,,,,,RSSSF,kuw00,,data entre 4 e 5/01 (a página dá só o intervalo)
+199900-0017,1999/00,Primeira fase,,3,,,Al-Tadamon de Farwaniya,Al-Yarmouk de Mishref,1,0,,,,,,,RSSSF,kuw00,,data entre 4 e 5/01 (a página dá só o intervalo)
+199900-0018,1999/00,Primeira fase,,3,,,Al-Qadsia de Kuwait City,Al-Kuwait,0,0,,,,,,,RSSSF,kuw00,,data entre 4 e 5/01 (a página dá só o intervalo)
+199900-0019,1999/00,Primeira fase,,3,,,Al-Arabi de Kuwait City,Al-Shabab de Ahmadi,2,0,,,,,,,RSSSF,kuw00,,data entre 4 e 5/01 (a página dá só o intervalo)
+199900-0020,1999/00,Primeira fase,,3,,,Al-Jahra,Al-Sulaibikhat,2,1,,,,,,,RSSSF,kuw00,,data entre 4 e 5/01 (a página dá só o intervalo)
+199900-0021,1999/00,Primeira fase,,3,,,Al-Fahaheel,Al-Sahel de Abu Halifa,1,0,,,,,,,RSSSF,kuw00,,data entre 4 e 5/01 (a página dá só o intervalo)
+199900-0022,1999/00,Primeira fase,,4,,,Al-Jahra,Kazma,0,1,,,,,,,RSSSF,kuw00,,data entre 11 e 12/01 (a página dá só o intervalo)
+199900-0023,1999/00,Primeira fase,,4,,,Al-Nasr de Jleeb Al-Shuyoukh,Al-Salmiya,1,1,,,,,,,RSSSF,kuw00,,data entre 11 e 12/01 (a página dá só o intervalo)
+199900-0024,1999/00,Primeira fase,,4,,,Al-Yarmouk de Mishref,Khaitan,3,2,,,,,,,RSSSF,kuw00,,data entre 11 e 12/01 (a página dá só o intervalo)
+199900-0025,1999/00,Primeira fase,,4,,,Al-Tadamon de Farwaniya,Al-Qadsia de Kuwait City,1,0,,,,,,,RSSSF,kuw00,,data entre 11 e 12/01 (a página dá só o intervalo)
+199900-0026,1999/00,Primeira fase,,4,,,Al-Kuwait,Al-Arabi de Kuwait City,2,2,,,,,,,RSSSF,kuw00,,data entre 11 e 12/01 (a página dá só o intervalo)
+199900-0027,1999/00,Primeira fase,,4,,,Al-Shabab de Ahmadi,Al-Fahaheel,3,4,,,,,,,RSSSF,kuw00,,data entre 11 e 12/01 (a página dá só o intervalo)
+199900-0028,1999/00,Primeira fase,,4,,,Al-Sulaibikhat,Al-Sahel de Abu Halifa,1,1,,,,,,,RSSSF,kuw00,,data entre 11 e 12/01 (a página dá só o intervalo)
+199900-0029,1999/00,Primeira fase,,5,,,Al-Sahel de Abu Halifa,Kazma,0,3,,,,,,,RSSSF,kuw00,,data entre 27 e 29/02 (a página dá só o intervalo)
+199900-0030,1999/00,Primeira fase,,5,,,Al-Arabi de Kuwait City,Al-Tadamon de Farwaniya,2,2,,,,,,,RSSSF,kuw00,,data entre 27 e 29/02 (a página dá só o intervalo)
+199900-0031,1999/00,Primeira fase,,5,,,Al-Salmiya,Al-Yarmouk de Mishref,1,2,,,,,,,RSSSF,kuw00,,data entre 27 e 29/02 (a página dá só o intervalo)
+199900-0032,1999/00,Primeira fase,,5,,,Al-Nasr de Jleeb Al-Shuyoukh,Al-Jahra,1,1,,,,,,,RSSSF,kuw00,,data entre 27 e 29/02 (a página dá só o intervalo)
+199900-0033,1999/00,Primeira fase,,5,,,Al-Shabab de Ahmadi,Al-Sulaibikhat,2,2,,,,,,,RSSSF,kuw00,,data entre 27 e 29/02 (a página dá só o intervalo)
+199900-0034,1999/00,Primeira fase,,5,,,Al-Fahaheel,Al-Kuwait,1,1,,,,,,,RSSSF,kuw00,,data entre 27 e 29/02 (a página dá só o intervalo)
+199900-0035,1999/00,Primeira fase,,5,,,Al-Qadsia de Kuwait City,Khaitan,1,2,,,,,,,RSSSF,kuw00,,data entre 27 e 29/02 (a página dá só o intervalo)
+199900-0036,1999/00,Primeira fase,,6,,,Kazma,Al-Shabab de Ahmadi,0,1,,,,,,,RSSSF,kuw00,,data entre 29/02 e 01/03 (a página dá só o intervalo)
+199900-0037,1999/00,Primeira fase,,6,,,Khaitan,Al-Arabi de Kuwait City,2,1,,,,,,,RSSSF,kuw00,,data entre 29/02 e 01/03 (a página dá só o intervalo)
+199900-0038,1999/00,Primeira fase,,6,,,Al-Kuwait,Al-Sulaibikhat,1,2,,,,,,,RSSSF,kuw00,,data entre 29/02 e 01/03 (a página dá só o intervalo)
+199900-0039,1999/00,Primeira fase,,6,,,Al-Yarmouk de Mishref,Al-Qadsia de Kuwait City,1,2,,,,,,,RSSSF,kuw00,,data entre 29/02 e 01/03 (a página dá só o intervalo)
+199900-0040,1999/00,Primeira fase,,6,,,Al-Sahel de Abu Halifa,Al-Nasr de Jleeb Al-Shuyoukh,1,2,,,,,,,RSSSF,kuw00,,data entre 29/02 e 01/03 (a página dá só o intervalo)
+199900-0041,1999/00,Primeira fase,,6,,,Al-Jahra,Al-Salmiya,1,3,,,,,,,RSSSF,kuw00,,data entre 29/02 e 01/03 (a página dá só o intervalo)
+199900-0042,1999/00,Primeira fase,,6,,,Al-Tadamon de Farwaniya,Al-Fahaheel,1,3,,,,,,,RSSSF,kuw00,,data entre 29/02 e 01/03 (a página dá só o intervalo)
+199900-0043,1999/00,Primeira fase,,7,,,Al-Qadsia de Kuwait City,Al-Salmiya,1,1,,,,,,,RSSSF,kuw00,,data entre 9 e 10/03 (a página dá só o intervalo)
+199900-0044,1999/00,Primeira fase,,7,,,Al-Sahel de Abu Halifa,Al-Jahra,0,0,,,,,,,RSSSF,kuw00,,data entre 9 e 10/03 (a página dá só o intervalo)
+199900-0045,1999/00,Primeira fase,,7,,,Al-Arabi de Kuwait City,Al-Yarmouk de Mishref,0,0,,,,,,,RSSSF,kuw00,,data entre 9 e 10/03 (a página dá só o intervalo)
+199900-0046,1999/00,Primeira fase,,7,,,Al-Shabab de Ahmadi,Al-Nasr de Jleeb Al-Shuyoukh,1,2,,,,,,,RSSSF,kuw00,,data entre 9 e 10/03 (a página dá só o intervalo)
+199900-0047,1999/00,Primeira fase,,7,,,Al-Fahaheel,Khaitan,1,0,,,,,,,RSSSF,kuw00,,data entre 9 e 10/03 (a página dá só o intervalo)
+199900-0048,1999/00,Primeira fase,,7,,,Al-Sulaibikhat,Al-Tadamon de Farwaniya,0,2,,,,,,,RSSSF,kuw00,,data entre 9 e 10/03 (a página dá só o intervalo)
+199900-0049,1999/00,Primeira fase,,7,,,Al-Kuwait,Kazma,3,0,,,,,,,RSSSF,kuw00,,data entre 9 e 10/03 (a página dá só o intervalo)
+199900-0050,1999/00,Primeira fase,,8,,,Al-Qadsia de Kuwait City,Al-Arabi de Kuwait City,1,1,,,,,,,RSSSF,kuw00,,data entre 13 e 14/03 (a página dá só o intervalo)
+199900-0051,1999/00,Primeira fase,,8,,,Al-Salmiya,Al-Sahel de Abu Halifa,1,0,,,,,,,RSSSF,kuw00,,data entre 13 e 14/03 (a página dá só o intervalo)
+199900-0052,1999/00,Primeira fase,,8,,,Al-Jahra,Al-Shabab de Ahmadi,1,2,,,,,,,RSSSF,kuw00,,data entre 13 e 14/03 (a página dá só o intervalo)
+199900-0053,1999/00,Primeira fase,,8,,,Al-Nasr de Jleeb Al-Shuyoukh,Al-Kuwait,0,2,,,,,,,RSSSF,kuw00,,data entre 13 e 14/03 (a página dá só o intervalo)
+199900-0054,1999/00,Primeira fase,,8,,,Al-Yarmouk de Mishref,Al-Fahaheel,1,1,,,,,,,RSSSF,kuw00,,data entre 13 e 14/03 (a página dá só o intervalo)
+199900-0055,1999/00,Primeira fase,,8,,,Khaitan,Al-Sulaibikhat,0,0,,,,,,,RSSSF,kuw00,,data entre 13 e 14/03 (a página dá só o intervalo)
+199900-0056,1999/00,Primeira fase,,8,,,Al-Tadamon de Farwaniya,Kazma,1,1,,,,,,,RSSSF,kuw00,,data entre 13 e 14/03 (a página dá só o intervalo)
+199900-0057,1999/00,Primeira fase,,9,,,Al-Fahaheel,Al-Qadsia de Kuwait City,1,3,,,,,,,RSSSF,kuw00,,data entre 21 e 22/03 (a página dá só o intervalo)
+199900-0058,1999/00,Primeira fase,,9,,,Al-Arabi de Kuwait City,Al-Salmiya,2,0,,,,,,,RSSSF,kuw00,,data entre 21 e 22/03 (a página dá só o intervalo)
+199900-0059,1999/00,Primeira fase,,9,,,Al-Sahel de Abu Halifa,Al-Shabab de Ahmadi,2,0,,,,,,,RSSSF,kuw00,,data entre 21 e 22/03 (a página dá só o intervalo)
+199900-0060,1999/00,Primeira fase,,9,,,Al-Tadamon de Farwaniya,Al-Nasr de Jleeb Al-Shuyoukh,3,1,,,,,,,RSSSF,kuw00,,data entre 21 e 22/03 (a página dá só o intervalo)
+199900-0061,1999/00,Primeira fase,,9,,,Kazma,Khaitan,0,0,,,,,,,RSSSF,kuw00,,data entre 21 e 22/03 (a página dá só o intervalo)
+199900-0062,1999/00,Primeira fase,,9,,,Al-Sulaibikhat,Al-Yarmouk de Mishref,0,2,,,,,,,RSSSF,kuw00,,data entre 21 e 22/03 (a página dá só o intervalo)
+199900-0063,1999/00,Primeira fase,,9,,,Al-Kuwait,Al-Jahra,3,2,,,,,,,RSSSF,kuw00,,data entre 21 e 22/03 (a página dá só o intervalo)
+199900-0064,1999/00,Primeira fase,,10,,,Al-Sahel de Abu Halifa,Al-Kuwait,1,2,,,,,,,RSSSF,kuw00,,data entre 25 e 26/03 (a página dá só o intervalo)
+199900-0065,1999/00,Primeira fase,,10,,,Al-Salmiya,Al-Shabab de Ahmadi,4,0,,,,,,,RSSSF,kuw00,,data entre 25 e 26/03 (a página dá só o intervalo)
+199900-0066,1999/00,Primeira fase,,10,,,Al-Fahaheel,Al-Arabi de Kuwait City,2,2,,,,,,,RSSSF,kuw00,,data entre 25 e 26/03 (a página dá só o intervalo)
+199900-0067,1999/00,Primeira fase,,10,,,Al-Jahra,Al-Tadamon de Farwaniya,1,0,,,,,,,RSSSF,kuw00,,data entre 25 e 26/03 (a página dá só o intervalo)
+199900-0068,1999/00,Primeira fase,,10,,,Al-Yarmouk de Mishref,Kazma,0,0,,,,,,,RSSSF,kuw00,,data entre 25 e 26/03 (a página dá só o intervalo)
+199900-0069,1999/00,Primeira fase,,10,,,Al-Qadsia de Kuwait City,Al-Sulaibikhat,1,0,,,,,,,RSSSF,kuw00,,data entre 25 e 26/03 (a página dá só o intervalo)
+199900-0070,1999/00,Primeira fase,,10,,,Al-Nasr de Jleeb Al-Shuyoukh,Khaitan,3,2,,,,,,,RSSSF,kuw00,,data entre 25 e 26/03 (a página dá só o intervalo)
+199900-0071,1999/00,Primeira fase,,11,,,Al-Tadamon de Farwaniya,Al-Sahel de Abu Halifa,2,0,,,,,,,RSSSF,kuw00,,data entre 30 e 31/03 (a página dá só o intervalo)
+199900-0072,1999/00,Primeira fase,,11,,,Al-Shabab de Ahmadi,Al-Kuwait,1,1,,,,,,,RSSSF,kuw00,,data entre 30 e 31/03 (a página dá só o intervalo)
+199900-0073,1999/00,Primeira fase,,11,,,Kazma,Al-Qadsia de Kuwait City,2,1,,,,,,,RSSSF,kuw00,,data entre 30 e 31/03 (a página dá só o intervalo)
+199900-0074,1999/00,Primeira fase,,11,,,Al-Nasr de Jleeb Al-Shuyoukh,Al-Yarmouk de Mishref,1,1,,,,,,,RSSSF,kuw00,,data entre 30 e 31/03 (a página dá só o intervalo)
+199900-0075,1999/00,Primeira fase,,11,,,Khaitan,Al-Jahra,0,1,,,,,,,RSSSF,kuw00,,data entre 30 e 31/03 (a página dá só o intervalo)
+199900-0076,1999/00,Primeira fase,,11,,,Al-Arabi de Kuwait City,Al-Sulaibikhat,4,0,,,,,,,RSSSF,kuw00,,data entre 30 e 31/03 (a página dá só o intervalo)
+199900-0077,1999/00,Primeira fase,,11,,,Al-Salmiya,Al-Fahaheel,1,1,,,,,,,RSSSF,kuw00,,data entre 30 e 31/03 (a página dá só o intervalo)
 199900-0078,1999/00,Primeira fase,,12,2000-04-03,,Al-Tadamon de Farwaniya,Al-Shabab de Ahmadi,1,2,,,,,,,RSSSF,kuw00,,
 199900-0079,1999/00,Primeira fase,,12,2000-04-03,,Al-Kuwait,Al-Salmiya,1,1,,,,,,,RSSSF,kuw00,,
 199900-0080,1999/00,Primeira fase,,12,2000-04-03,,Al-Jahra,Al-Yarmouk de Mishref,5,0,,,,,,,RSSSF,kuw00,,
@@ -1011,9 +1011,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 199900-0172,1999/00,Segunda fase,Grupo do título,9,2000-06-13,,Al-Salmiya,Al-Jahra,2,0,,,,,,,RSSSF,kuw00,,
 199900-0173,1999/00,Segunda fase,Grupo do título,9,2000-06-13,,Al-Kuwait,Al-Qadsia de Kuwait City,1,1,,,,,,,RSSSF,kuw00,,
 199900-0174,1999/00,Segunda fase,Grupo do título,9,2000-06-13,,Al-Tadamon de Farwaniya,Kazma,0,7,,,,,,,RSSSF,kuw00,,
-199900-0175,1999/00,Segunda fase,Grupo do título,10,2000-06-16,,Al-Qadsia de Kuwait City,Al-Salmiya,0,2,,,,,,,RSSSF,kuw00,,
-199900-0176,1999/00,Segunda fase,Grupo do título,10,2000-06-16,,Kazma,Al-Kuwait,3,0,,,,,,,RSSSF,kuw00,,
-199900-0177,1999/00,Segunda fase,Grupo do título,10,2000-06-16,,Al-Tadamon de Farwaniya,Al-Jahra,6,2,,,,,,,RSSSF,kuw00,,
+199900-0175,1999/00,Segunda fase,Grupo do título,10,,,Al-Qadsia de Kuwait City,Al-Salmiya,0,2,,,,,,,RSSSF,kuw00,,data entre 16 e 17/06 (a página dá só o intervalo)
+199900-0176,1999/00,Segunda fase,Grupo do título,10,,,Kazma,Al-Kuwait,3,0,,,,,,,RSSSF,kuw00,,data entre 16 e 17/06 (a página dá só o intervalo)
+199900-0177,1999/00,Segunda fase,Grupo do título,10,,,Al-Tadamon de Farwaniya,Al-Jahra,6,2,,,,,,,RSSSF,kuw00,,data entre 16 e 17/06 (a página dá só o intervalo)
 200001-0001,2000/01,Liga,,1,2001-03-11,,Al-Jahra,Al-Salmiya,0,1,,,,,,,RSSSF,kuw01,,
 200001-0002,2000/01,Liga,,1,2001-03-11,,Al-Kuwait,Al-Arabi de Kuwait City,0,0,,,,,,,RSSSF,kuw01,,
 200001-0003,2000/01,Liga,,1,2001-03-11,,Kazma,Al-Tadamon de Farwaniya,2,2,,,,,,,RSSSF,kuw01,,
@@ -1154,32 +1154,32 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200203-0026,2002/03,Liga,,7,2003-03-16,,Al-Sahel de Abu Halifa,Al-Shabab de Ahmadi,1,1,,,,,,,RSSSF,kuw03,,
 200203-0027,2002/03,Liga,,7,2003-03-16,,Al-Nasr de Jleeb Al-Shuyoukh,Al-Qadsia de Kuwait City,1,0,,,,,,,RSSSF,kuw03,,
 200203-0028,2002/03,Liga,,4,2003-10-11,,Al-Kuwait,Al-Arabi de Kuwait City,1,0,,,,,,,RSSSF,kuw03,,
-200203-0029,2002/03,Liga,,11,2003-10-11,,Kazma,Al-Qadsia de Kuwait City,1,2,,,,,,,RSSSF,kuw03,,
-200203-0030,2002/03,Liga,,8,2003-10-14,,Al-Sahel de Abu Halifa,Al-Qadsia de Kuwait City,1,2,,,,,,,RSSSF,kuw03,,
+200203-0029,2002/03,Liga,,11,2003-10-11,,Kazma,Al-Qadsia de Kuwait City,1,2,,,,,,,RSSSF,kuw03,,autores dos gols do goalzz (calendário arquivado no Web Archive; a RSSSF não tem os autores)
+200203-0030,2002/03,Liga,,8,2003-10-14,,Al-Sahel de Abu Halifa,Al-Qadsia de Kuwait City,1,2,,,,,,,RSSSF,kuw03,,autores dos gols do goalzz (calendário arquivado no Web Archive; a RSSSF não tem os autores)
 200203-0031,2002/03,Liga,,8,2003-10-14,,Al-Nasr de Jleeb Al-Shuyoukh,Al-Salmiya,2,3,,,,,,,RSSSF,kuw03,,
 200203-0032,2002/03,Liga,,8,2003-10-14,,Al-Arabi de Kuwait City,Al-Shabab de Ahmadi,1,1,,,,,,,RSSSF,kuw03,,
-200203-0033,2002/03,Liga,,8,2003-10-14,,Al-Kuwait,Kazma,0,1,,,,,,,RSSSF,kuw03,,
-200203-0034,2002/03,Liga,,9,2003-10-17,,Al-Salmiya,Al-Qadsia de Kuwait City,1,2,,,,,,,RSSSF,kuw03,,
+200203-0033,2002/03,Liga,,8,2003-10-14,,Al-Kuwait,Kazma,0,1,,,,,,,RSSSF,kuw03,,autores dos gols do goalzz (calendário arquivado no Web Archive; a RSSSF não tem os autores)
+200203-0034,2002/03,Liga,,9,2003-10-17,,Al-Salmiya,Al-Qadsia de Kuwait City,1,2,,,,,,,RSSSF,kuw03,,autores dos gols do goalzz (calendário arquivado no Web Archive; a RSSSF não tem os autores)
 200203-0035,2002/03,Liga,,9,2003-10-17,,Al-Kuwait,Al-Shabab de Ahmadi,3,0,,,,,,,RSSSF,kuw03,,
 200203-0036,2002/03,Liga,,9,2003-10-17,,Al-Nasr de Jleeb Al-Shuyoukh,Kazma,0,1,,,,,,,RSSSF,kuw03,,
 200203-0037,2002/03,Liga,,9,2003-10-17,,Al-Sahel de Abu Halifa,Al-Arabi de Kuwait City,0,3,,,,,,,RSSSF,kuw03,,
 200203-0038,2002/03,Liga,,11,2003-10-20,,Al-Sahel de Abu Halifa,Al-Nasr de Jleeb Al-Shuyoukh,2,4,,,,,,,RSSSF,kuw03,,
 200203-0039,2002/03,Liga,,11,2003-10-20,,Al-Arabi de Kuwait City,Al-Kuwait,3,2,,,,,,,RSSSF,kuw03,,
 200203-0040,2002/03,Liga,,13,2003-10-20,,Al-Shabab de Ahmadi,Al-Qadsia de Kuwait City,0,4,,,,,,,RSSSF,kuw03,,
-200203-0041,2002/03,Liga,,10,2003-10-23,,Al-Qadsia de Kuwait City,Al-Arabi de Kuwait City,0,2,,,,,,,RSSSF,kuw03,,
+200203-0041,2002/03,Liga,,10,2003-10-23,,Al-Qadsia de Kuwait City,Al-Arabi de Kuwait City,0,2,,,,,,,RSSSF,kuw03,,autores dos gols do goalzz (calendário arquivado no Web Archive; a RSSSF não tem os autores)
 200203-0042,2002/03,Liga,,10,2003-10-23,,Al-Kuwait,Al-Sahel de Abu Halifa,5,2,,,,,,,RSSSF,kuw03,,
 200203-0043,2002/03,Liga,,10,2003-10-23,,Kazma,Al-Salmiya,4,1,,,,,,,RSSSF,kuw03,,
 200203-0044,2002/03,Liga,,10,2003-10-23,,Al-Shabab de Ahmadi,Al-Nasr de Jleeb Al-Shuyoukh,2,1,,,,,,,RSSSF,kuw03,,
 200203-0045,2002/03,Liga,,13,2003-10-26,,Kazma,Al-Sahel de Abu Halifa,2,0,,,,,,,RSSSF,kuw03,,
 200203-0046,2002/03,Liga,,13,2003-10-26,,Al-Kuwait,Al-Nasr de Jleeb Al-Shuyoukh,5,0,,,,,,,RSSSF,kuw03,,
-200203-0047,2002/03,Liga,,13,2003-10-26,,Al-Salmiya,Al-Arabi de Kuwait City,0,2,,,,,,,RSSSF,kuw03,,
+200203-0047,2002/03,Liga,,13,2003-10-26,,Al-Salmiya,Al-Arabi de Kuwait City,0,2,,,,,,,RSSSF,kuw03,,autores dos gols do goalzz (calendário arquivado no Web Archive; a RSSSF não tem os autores)
 200203-0048,2002/03,Liga,,12,2003-10-31,,Kazma,Al-Shabab de Ahmadi,1,0,,,,,,,RSSSF,kuw03,,
 200203-0049,2002/03,Liga,,12,2003-10-31,,Al-Nasr de Jleeb Al-Shuyoukh,Al-Arabi de Kuwait City,1,1,,,,,,,RSSSF,kuw03,,
 200203-0050,2002/03,Liga,,12,2003-10-31,,Al-Sahel de Abu Halifa,Al-Salmiya,2,5,,,,,,,RSSSF,kuw03,,
 200203-0051,2002/03,Liga,,11,2003-11-08,,Al-Salmiya,Al-Shabab de Ahmadi,2,1,,,,,,,RSSSF,kuw03,,
-200203-0052,2002/03,Liga,,12,2003-11-08,,Al-Qadsia de Kuwait City,Al-Kuwait,1,0,,,,,,,RSSSF,kuw03,,
-200203-0053,2002/03,Liga,,14,2003-11-11,,Al-Arabi de Kuwait City,Kazma,1,0,,,,,,,RSSSF,kuw03,,
-200203-0054,2002/03,Liga,,14,2003-11-11,,Al-Qadsia de Kuwait City,Al-Nasr de Jleeb Al-Shuyoukh,1,1,,,,,,,RSSSF,kuw03,,
+200203-0052,2002/03,Liga,,12,2003-11-08,,Al-Qadsia de Kuwait City,Al-Kuwait,1,0,,,,,,,RSSSF,kuw03,,autores dos gols do goalzz (calendário arquivado no Web Archive; a RSSSF não tem os autores)
+200203-0053,2002/03,Liga,,14,2003-11-11,,Al-Arabi de Kuwait City,Kazma,1,0,,,,,,,RSSSF,kuw03,,autores dos gols do goalzz (calendário arquivado no Web Archive; a RSSSF não tem os autores)
+200203-0054,2002/03,Liga,,14,2003-11-11,,Al-Qadsia de Kuwait City,Al-Nasr de Jleeb Al-Shuyoukh,1,1,,,,,,,RSSSF,kuw03,,autores dos gols do goalzz (calendário arquivado no Web Archive; a RSSSF não tem os autores)
 200203-0055,2002/03,Liga,,14,2003-11-11,,Al-Shabab de Ahmadi,Al-Sahel de Abu Halifa,3,0,,,,,,,RSSSF,kuw03,,
 200203-0056,2002/03,Liga,,14,2003-11-11,,Al-Salmiya,Al-Kuwait,1,1,,,,,,,RSSSF,kuw03,,
 200304-0001,2003/04,Primeira fase,,1,2004-02-07,,Al-Qadsia de Kuwait City,Al-Fahaheel,1,0,,,,,,,RSSSF,kuw04,,
@@ -1278,13 +1278,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200304-0094,2003/04,Semifinais do 5º ao 8º lugar,,,2004-05-19,,Al-Jahra,Kazma,2,1,,,,,,,RSSSF,kuw04,,
 200304-0095,2003/04,Semifinais do 5º ao 8º lugar,,,2004-05-19,,Al-Shabab de Ahmadi,Al-Tadamon de Farwaniya,3,0,,,awd,,,,RSSSF,kuw04,,"decidido fora de campo: placar dado (RSSSF: awarded 3-0; abandoned at 2-1 and awarded to Al-Shabab, presumably by 3-0)"
 200304-0096,2003/04,Disputa do 7º lugar,,,2004-05-22,,Al-Jahra,Al-Tadamon de Farwaniya,0,1,,,,,,,RSSSF,kuw04,,"decidido na prorrogação com gol de ouro (RSSSF: ""asdet""); com prorrogação"
-200304-0097,2003/04,Disputa do 5º lugar,,,2004-05-22,,Al-Shabab de Ahmadi,Kazma,1,2,,,,,,,RSSSF,kuw04,,
+200304-0097,2003/04,Disputa do 5º lugar,,,2004-05-22,,Al-Shabab de Ahmadi,Kazma,1,2,,,,,,,RSSSF,kuw04,,autores dos gols do goalzz (calendário arquivado no Web Archive; a RSSSF não tem os autores)
 200304-0098,2003/04,Semifinais,,,2004-05-01,,Al-Qadsia de Kuwait City,Al-Kuwait,3,0,,,,,,,RSSSF,kuw04,,
 200304-0099,2003/04,Semifinais,,,2004-05-20,,Al-Kuwait,Al-Qadsia de Kuwait City,1,0,,,,,,,RSSSF,kuw04,,
-200304-0100,2003/04,Semifinais,,,2004-05-31,,Al-Arabi de Kuwait City,Al-Salmiya,1,2,,,,,,,RSSSF,kuw04,,
-200304-0101,2003/04,Semifinais,,,2004-06-12,,Al-Salmiya,Al-Arabi de Kuwait City,0,1,,,,,,,RSSSF,kuw04,,
-200304-0102,2003/04,Disputa do 3º lugar,,,2004-06-25,,Al-Kuwait,Al-Arabi de Kuwait City,1,3,,,,,,,RSSSF,kuw04,,
-200304-0103,2003/04,Final,,,2004-06-25,,Al-Qadsia de Kuwait City,Al-Salmiya,2,1,,,,,,,RSSSF,kuw04,,
+200304-0100,2003/04,Semifinais,,,2004-05-31,,Al-Arabi de Kuwait City,Al-Salmiya,1,2,,,,,,,RSSSF,kuw04,,autores dos gols do goalzz (calendário arquivado no Web Archive; a RSSSF não tem os autores)
+200304-0101,2003/04,Semifinais,,,2004-06-12,,Al-Salmiya,Al-Arabi de Kuwait City,0,1,,,,,,,RSSSF,kuw04,,autores dos gols do goalzz (calendário arquivado no Web Archive; a RSSSF não tem os autores)
+200304-0102,2003/04,Disputa do 3º lugar,,,2004-06-25,,Al-Kuwait,Al-Arabi de Kuwait City,1,3,,,,,,,RSSSF,kuw04,,autores dos gols do goalzz (calendário arquivado no Web Archive; a RSSSF não tem os autores)
+200304-0103,2003/04,Final,,,2004-06-25,,Al-Qadsia de Kuwait City,Al-Salmiya,2,1,,,,,,,RSSSF,kuw04,,autores dos gols do goalzz (calendário arquivado no Web Archive; a RSSSF não tem os autores)
 200405-0001,2004/05,Primeira fase,,1,2005-01-28,,Al-Qadsia de Kuwait City,Al-Nasr de Jleeb Al-Shuyoukh,4,0,,,,,,,RSSSF,kuw05,,
 200405-0002,2004/05,Primeira fase,,1,2005-01-28,,Al-Kuwait,Al-Salmiya,4,3,,,,,,,RSSSF,kuw05,,
 200405-0003,2004/05,Primeira fase,,1,2005-01-28,,Al-Sulaibikhat,Al-Yarmouk de Mishref,2,2,,,,,,,RSSSF,kuw05,,
@@ -2302,7 +2302,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 201314-0181,2013/14,Liga,,26,2014-04-26,,Al-Yarmouk de Mishref,Al-Sulaibikhat,2,2,,,,,,,RSSSF,kuw2014,,
 201314-0182,2013/14,Liga,,26,2014-04-26,,Al-Jahra,Kazma,1,1,,,,,,,RSSSF,kuw2014,,
 201415-0001,2014/15,Liga,,1,2014-08-22,,Al-Kuwait,Al-Salmiya,2,0,,,,,,,RSSSF,kuw2015,,
-201415-0002,2014/15,Liga,,1,2014-08-22,,Al-Qadsia de Kuwait City,Al-Fahaheel,3,0,,,,,,,RSSSF,kuw2015,,
+201415-0002,2014/15,Liga,,1,2014-08-22,,Al-Qadsia de Kuwait City,Al-Fahaheel,3,0,,,,,,,RSSSF,kuw2015,,os dois jogos do par com o Al-Qadsia de Kuwait City em casa também no Soccerway e no ogol: o mando fica como na lista da RSSSF
 201415-0003,2014/15,Liga,,1,2014-08-22,,Al-Jahra,Al-Tadamon de Farwaniya,3,2,,,,,,,RSSSF,kuw2015,,
 201415-0004,2014/15,Liga,,1,2014-08-23,,Al-Nasr de Jleeb Al-Shuyoukh,Al-Shabab de Ahmadi,0,0,,,,,,,RSSSF,kuw2015,,
 201415-0005,2014/15,Liga,,1,2014-08-23,,Al-Yarmouk de Mishref,Al-Sahel de Abu Halifa,2,2,,,,,,,RSSSF,kuw2015,,
@@ -2333,7 +2333,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 201415-0030,2014/15,Liga,,5,2014-09-25,,Al-Kuwait,Khaitan,1,0,,,,,,,RSSSF,kuw2015,,
 201415-0031,2014/15,Liga,,5,2014-09-26,,Al-Arabi de Kuwait City,Al-Salmiya,2,3,,,,,,,RSSSF,kuw2015,,
 201415-0032,2014/15,Liga,,5,2014-09-26,,Al-Nasr de Jleeb Al-Shuyoukh,Al-Fahaheel,1,0,,,,,,,RSSSF,kuw2015,,
-201415-0033,2014/15,Liga,,5,2014-09-26,,Al-Shabab de Ahmadi,Al-Sahel de Abu Halifa,1,1,,,,,,,RSSSF,kuw2015,,
+201415-0033,2014/15,Liga,,5,2014-09-26,,Al-Shabab de Ahmadi,Al-Sahel de Abu Halifa,1,1,,,,,,,RSSSF,kuw2015,,os dois jogos do par com o Al-Shabab de Ahmadi em casa também no Soccerway e no ogol: o mando fica como na lista da RSSSF
 201415-0034,2014/15,Liga,,5,2014-09-27,,Al-Yarmouk de Mishref,Al-Tadamon de Farwaniya,1,1,,,,,,,RSSSF,kuw2015,,
 201415-0035,2014/15,Liga,,5,2014-09-27,,Al-Jahra,Kazma,3,3,,,,,,,RSSSF,kuw2015,,
 201415-0036,2014/15,Liga,,6,2014-10-01,,Al-Arabi de Kuwait City,Al-Nasr de Jleeb Al-Shuyoukh,4,1,,,,,,,RSSSF,kuw2015,,
@@ -2348,7 +2348,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 201415-0045,2014/15,Liga,,7,2014-10-16,,Al-Yarmouk de Mishref,Al-Arabi de Kuwait City,2,4,,,,,,,RSSSF,kuw2015,,
 201415-0046,2014/15,Liga,,7,2014-10-17,,Al-Nasr de Jleeb Al-Shuyoukh,Al-Kuwait,0,3,,,awd,,,,RSSSF,kuw2015,,"decidido fora de campo: placar dado; 0-2 em campo (RSSSF: awarded 0-3, originally 0-2)"
 201415-0047,2014/15,Liga,,7,2014-10-17,,Al-Sahel de Abu Halifa,Al-Sulaibikhat,0,2,,,,,,,RSSSF,kuw2015,,
-201415-0048,2014/15,Liga,,7,2014-10-17,,Al-Tadamon de Farwaniya,Al-Fahaheel,3,1,,,,,,,RSSSF,kuw2015,,
+201415-0048,2014/15,Liga,,7,2014-10-17,,Al-Tadamon de Farwaniya,Al-Fahaheel,3,1,,,,,,,RSSSF,kuw2015,,os dois jogos do par com o Al-Tadamon de Farwaniya em casa também no Soccerway e no ogol: o mando fica como na lista da RSSSF
 201415-0049,2014/15,Liga,,7,2014-10-21,,Khaitan,Al-Qadsia de Kuwait City,1,3,,,,,,,RSSSF,kuw2015,,
 201415-0050,2014/15,Liga,,8,2014-10-23,,Al-Arabi de Kuwait City,Al-Sahel de Abu Halifa,4,1,,,,,,,RSSSF,kuw2015,,
 201415-0051,2014/15,Liga,,8,2014-10-23,,Al-Sulaibikhat,Al-Salmiya,1,1,,,,,,,RSSSF,kuw2015,,
@@ -2394,7 +2394,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 201415-0091,2014/15,Liga,,13,2015-01-31,,Al-Tadamon de Farwaniya,Al-Arabi de Kuwait City,0,2,,,,,,,RSSSF,kuw2015,,
 201415-0092,2014/15,Liga,,14,2015-02-06,,Al-Salmiya,Al-Kuwait,1,1,,,,,,,RSSSF,kuw2015,,
 201415-0093,2014/15,Liga,,14,2015-02-06,,Al-Shabab de Ahmadi,Al-Nasr de Jleeb Al-Shuyoukh,0,3,,,awd,,,,RSSSF,kuw2015,,"decidido fora de campo: placar dado; 3-1 em campo (RSSSF: awarded 0-3, originally 3-1, Shabab used ineligible player)"
-201415-0094,2014/15,Liga,,14,2015-02-06,,Al-Qadsia de Kuwait City,Al-Fahaheel,6,0,,,,,,,RSSSF,kuw2015,,
+201415-0094,2014/15,Liga,,14,2015-02-06,,Al-Qadsia de Kuwait City,Al-Fahaheel,6,0,,,,,,,RSSSF,kuw2015,,os dois jogos do par com o Al-Qadsia de Kuwait City em casa também no Soccerway e no ogol: o mando fica como na lista da RSSSF
 201415-0095,2014/15,Liga,,14,2015-02-07,,Al-Sulaibikhat,Khaitan,1,1,,,,,,,RSSSF,kuw2015,,
 201415-0096,2014/15,Liga,,14,2015-02-07,,Al-Sahel de Abu Halifa,Al-Yarmouk de Mishref,0,2,,,,,,,RSSSF,kuw2015,,
 201415-0097,2014/15,Liga,,14,2015-02-07,,Al-Arabi de Kuwait City,Kazma,2,1,,,,,,,RSSSF,kuw2015,,
@@ -2420,7 +2420,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 201415-0117,2014/15,Liga,,17,2015-02-28,,Al-Sulaibikhat,Kazma,2,3,,,,,,,RSSSF,kuw2015,,
 201415-0118,2014/15,Liga,,17,2015-02-28,,Al-Kuwait,Al-Tadamon de Farwaniya,9,0,,,,,,,RSSSF,kuw2015,,
 201415-0119,2014/15,Liga,,17,2015-02-28,,Al-Nasr de Jleeb Al-Shuyoukh,Al-Qadsia de Kuwait City,1,2,,,,,,,RSSSF,kuw2015,,
-201415-0120,2014/15,Liga,,18,2015-03-06,,Al-Shabab de Ahmadi,Al-Sahel de Abu Halifa,1,1,,,,,,,RSSSF,kuw2015,,
+201415-0120,2014/15,Liga,,18,2015-03-06,,Al-Shabab de Ahmadi,Al-Sahel de Abu Halifa,1,1,,,,,,,RSSSF,kuw2015,,os dois jogos do par com o Al-Shabab de Ahmadi em casa também no Soccerway e no ogol: o mando fica como na lista da RSSSF
 201415-0121,2014/15,Liga,,18,2015-03-06,,Al-Fahaheel,Al-Nasr de Jleeb Al-Shuyoukh,1,0,,,,,,,RSSSF,kuw2015,,
 201415-0122,2014/15,Liga,,18,2015-03-06,,Al-Tadamon de Farwaniya,Al-Yarmouk de Mishref,0,2,,,,,,,RSSSF,kuw2015,,
 201415-0123,2014/15,Liga,,18,2015-03-06,,Kazma,Al-Jahra,0,2,,,,,,,RSSSF,kuw2015,,
@@ -2436,7 +2436,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 201415-0133,2014/15,Liga,,19,2015-03-14,,Al-Sahel de Abu Halifa,Kazma,1,4,,,,,,,RSSSF,kuw2015,,
 201415-0134,2014/15,Liga,,20,2015-03-20,,Al-Sulaibikhat,Al-Sahel de Abu Halifa,2,0,,,,,,,RSSSF,kuw2015,,
 201415-0135,2014/15,Liga,,20,2015-03-20,,Kazma,Al-Shabab de Ahmadi,3,0,,,,,,,RSSSF,kuw2015,,
-201415-0136,2014/15,Liga,,20,2015-03-20,,Al-Tadamon de Farwaniya,Al-Fahaheel,1,5,,,,,,,RSSSF,kuw2015,,
+201415-0136,2014/15,Liga,,20,2015-03-20,,Al-Tadamon de Farwaniya,Al-Fahaheel,1,5,,,,,,,RSSSF,kuw2015,,os dois jogos do par com o Al-Tadamon de Farwaniya em casa também no Soccerway e no ogol: o mando fica como na lista da RSSSF
 201415-0137,2014/15,Liga,,20,2015-03-21,,Al-Arabi de Kuwait City,Al-Yarmouk de Mishref,2,0,,,,,,,RSSSF,kuw2015,,
 201415-0138,2014/15,Liga,,20,2015-03-22,,Al-Kuwait,Al-Nasr de Jleeb Al-Shuyoukh,2,0,,,,,,,RSSSF,kuw2015,,
 201415-0139,2014/15,Liga,,20,2015-03-22,,Al-Qadsia de Kuwait City,Khaitan,5,1,,,,,,,RSSSF,kuw2015,,
@@ -2555,7 +2555,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 201516-0070,2015/16,Liga,,12,2016-01-08,,Al-Yarmouk de Mishref,Al-Fahaheel,1,2,,,,,,,RSSSF,kuw2016,,
 201516-0071,2015/16,Liga,,12,2016-01-09,,Khaitan,Al-Jahra,2,1,,,,,,,RSSSF,kuw2016,,
 201516-0072,2015/16,Liga,,12,2016-01-09,,Al-Nasr de Jleeb Al-Shuyoukh,Kazma,1,4,,,,,,,RSSSF,kuw2016,,
-201516-0073,2015/16,Liga,,13,2016-01-15,,Al-Arabi de Kuwait City,Al-Sulaibikhat,4,1,,,,,,,RSSSF,kuw2016,,
+201516-0073,2015/16,Liga,,13,2016-01-15,,Al-Arabi de Kuwait City,Al-Sulaibikhat,4,1,,,,,,,RSSSF,kuw2016,,os dois jogos do par com o Al-Arabi de Kuwait City em casa também no Soccerway e no ogol: o mando fica como na lista da RSSSF
 201516-0074,2015/16,Liga,,13,2016-01-15,,Al-Jahra,Al-Qadsia de Kuwait City,0,10,,,,,,,RSSSF,kuw2016,,
 201516-0075,2015/16,Liga,,13,2016-01-16,,Al-Salmiya,Al-Nasr de Jleeb Al-Shuyoukh,3,0,,,,,,,RSSSF,kuw2016,,
 201516-0076,2015/16,Liga,,13,2016-01-16,,Al-Shabab de Ahmadi,Al-Sahel de Abu Halifa,0,0,,,,,,,RSSSF,kuw2016,,
@@ -2635,7 +2635,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 201516-0150,2015/16,Liga,,25,2016-04-23,,Al-Kuwait,Al-Sulaibikhat,4,1,,,,,,,RSSSF,kuw2016,,
 201516-0151,2015/16,Liga,,26,2016-04-28,,Al-Sahel de Abu Halifa,Al-Shabab de Ahmadi,1,2,,,,,,,RSSSF,kuw2016,,
 201516-0152,2015/16,Liga,,26,2016-04-28,,Kazma,Al-Fahaheel,5,1,,,,,,,RSSSF,kuw2016,,
-201516-0153,2015/16,Liga,,26,2016-04-28,,Al-Arabi de Kuwait City,Al-Sulaibikhat,1,2,,,,,,,RSSSF,kuw2016,,
+201516-0153,2015/16,Liga,,26,2016-04-28,,Al-Arabi de Kuwait City,Al-Sulaibikhat,1,2,,,,,,,RSSSF,kuw2016,,os dois jogos do par com o Al-Arabi de Kuwait City em casa também no Soccerway e no ogol: o mando fica como na lista da RSSSF
 201516-0154,2015/16,Liga,,26,2016-04-28,,Al-Nasr de Jleeb Al-Shuyoukh,Al-Salmiya,0,1,,,,,,,RSSSF,kuw2016,,
 201516-0155,2015/16,Liga,,26,2016-04-28,,Khaitan,Al-Kuwait,0,6,,,,,,,RSSSF,kuw2016,,
 201516-0156,2015/16,Liga,,26,2016-04-29,,Al-Qadsia de Kuwait City,Al-Jahra,1,2,,,,,,,RSSSF,kuw2016,,
@@ -2965,7 +2965,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 201819-0030,2018/19,Liga,,6,2018-10-21,,Al-Arabi de Kuwait City,Al-Jahra,1,0,,,,,,,RSSSF,kuw2019,,
 201819-0031,2018/19,Liga,,7,2018-10-25,,Al-Fahaheel,Al-Salmiya,1,5,,,,,,,RSSSF,kuw2019,,
 201819-0032,2018/19,Liga,,7,2018-10-25,,Al-Nasr de Jleeb Al-Shuyoukh,Al-Jahra,1,0,,,,,,,RSSSF,kuw2019,,
-201819-0033,2018/19,Liga,,7,2018-10-25,,Al-Kuwait,Al-Qadsia de Kuwait City,1,0,,,,,,,RSSSF,kuw2019,,
+201819-0033,2018/19,Liga,,7,2018-10-25,,Al-Kuwait,Al-Qadsia de Kuwait City,1,0,,,,,,,RSSSF,kuw2019,,os dois jogos do par com o Al-Kuwait em casa também no Soccerway e no ogol: o mando fica como na lista da RSSSF
 201819-0034,2018/19,Liga,,7,2018-10-26,,Al-Shabab de Ahmadi,Kazma,0,4,,,,,,,RSSSF,kuw2019,,
 201819-0035,2018/19,Liga,,7,2018-10-26,,Al-Tadamon de Farwaniya,Al-Arabi de Kuwait City,0,1,,,,,,,RSSSF,kuw2019,,
 201819-0036,2018/19,Liga,,8,2018-11-01,,Al-Nasr de Jleeb Al-Shuyoukh,Al-Tadamon de Farwaniya,0,1,,,,,,,RSSSF,kuw2019,,
@@ -3009,7 +3009,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 201819-0074,2018/19,Liga,,16,2019-03-05,,Al-Salmiya,Al-Fahaheel,3,2,,,,,,,RSSSF,kuw2019,,
 201819-0075,2018/19,Liga,,16,2019-03-06,,Al-Arabi de Kuwait City,Al-Tadamon de Farwaniya,2,2,,,,,,,RSSSF,kuw2019,,
 201819-0076,2018/19,Liga,,16,2019-03-06,,Al-Jahra,Al-Nasr de Jleeb Al-Shuyoukh,0,0,,,,,,,RSSSF,kuw2019,,
-201819-0077,2018/19,Liga,,16,2019-03-06,,Al-Kuwait,Al-Qadsia de Kuwait City,1,2,,,,,,,RSSSF,kuw2019,,
+201819-0077,2018/19,Liga,,16,2019-03-06,,Al-Kuwait,Al-Qadsia de Kuwait City,1,2,,,,,,,RSSSF,kuw2019,,os dois jogos do par com o Al-Kuwait em casa também no Soccerway e no ogol: o mando fica como na lista da RSSSF
 201819-0078,2018/19,Liga,,15,2019-03-16,,Al-Qadsia de Kuwait City,Al-Fahaheel,4,0,,,,,,,RSSSF,kuw2019,,
 201819-0079,2018/19,Liga,,15,2019-03-17,,Al-Nasr de Jleeb Al-Shuyoukh,Al-Kuwait,0,4,,,,,,,RSSSF,kuw2019,,
 201819-0080,2018/19,Liga,,12,2019-04-18,,Al-Kuwait,Kazma,2,1,,,,,,,RSSSF,kuw2019,,
@@ -3317,7 +3317,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 202122-0007,2021/22,Liga,,2,2021-11-26,,Al-Yarmouk de Mishref,Kazma,1,3,,,,,,,RSSSF,kuw2022,,
 202122-0008,2021/22,Liga,,2,2021-11-26,,Al-Tadamon de Farwaniya,Al-Kuwait,0,1,,,,,,,RSSSF,kuw2022,,
 202122-0009,2021/22,Liga,,2,2021-11-27,,Al-Salmiya,Al-Shabab de Ahmadi,2,0,,,,,,,RSSSF,kuw2022,,
-202122-0010,2021/22,Liga,,2,2021-11-27,,Al-Qadsia de Kuwait City,Al-Arabi de Kuwait City,1,0,,,,,,,RSSSF,kuw2022,,
+202122-0010,2021/22,Liga,,2,2021-11-27,,Al-Qadsia de Kuwait City,Al-Arabi de Kuwait City,1,0,,,,,,,RSSSF,kuw2022,,os dois jogos do par com o Al-Qadsia de Kuwait City em casa também no Soccerway e no ogol: o mando fica como na lista da RSSSF
 202122-0011,2021/22,Liga,,3,2021-12-02,,Al-Shabab de Ahmadi,Al-Fahaheel,1,1,,,,,,,RSSSF,kuw2022,,
 202122-0012,2021/22,Liga,,3,2021-12-02,,Al-Nasr de Jleeb Al-Shuyoukh,Kazma,1,1,,,,,,,RSSSF,kuw2022,,
 202122-0013,2021/22,Liga,,3,2021-12-03,,Al-Tadamon de Farwaniya,Al-Yarmouk de Mishref,2,1,,,,,,,RSSSF,kuw2022,,
@@ -3325,7 +3325,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 202122-0015,2021/22,Liga,,3,2021-12-04,,Al-Kuwait,Al-Qadsia de Kuwait City,3,0,,,,,,,RSSSF,kuw2022,,
 202122-0016,2021/22,Liga,,4,2021-12-08,,Kazma,Al-Shabab de Ahmadi,1,0,,,,,,,RSSSF,kuw2022,,
 202122-0017,2021/22,Liga,,4,2021-12-08,,Al-Fahaheel,Al-Arabi de Kuwait City,1,2,,,,,,,RSSSF,kuw2022,,
-202122-0018,2021/22,Liga,,4,2021-12-09,,Al-Yarmouk de Mishref,Al-Nasr de Jleeb Al-Shuyoukh,0,1,,,,,,,RSSSF,kuw2022,,
+202122-0018,2021/22,Liga,,4,2021-12-09,,Al-Yarmouk de Mishref,Al-Nasr de Jleeb Al-Shuyoukh,0,1,,,,,,,RSSSF,kuw2022,,os dois jogos do par com o Al-Yarmouk de Mishref em casa também no Soccerway e no ogol: o mando fica como na lista da RSSSF
 202122-0019,2021/22,Liga,,4,2021-12-10,,Al-Qadsia de Kuwait City,Al-Tadamon de Farwaniya,3,2,,,,,,,RSSSF,kuw2022,,
 202122-0020,2021/22,Liga,,4,2021-12-10,,Al-Salmiya,Al-Kuwait,1,0,,,,,,,RSSSF,kuw2022,,
 202122-0021,2021/22,Liga,,5,2021-12-15,,Al-Kuwait,Al-Fahaheel,2,0,,,,,,,RSSSF,kuw2022,,
@@ -3362,7 +3362,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 202122-0052,2021/22,Liga,,11,2022-02-16,,Al-Nasr de Jleeb Al-Shuyoukh,Al-Fahaheel,4,0,,,,,,,RSSSF,kuw2022,,
 202122-0053,2021/22,Liga,,11,2022-02-17,,Kazma,Al-Yarmouk de Mishref,0,0,,,,,,,RSSSF,kuw2022,,
 202122-0054,2021/22,Liga,,11,2022-02-18,,Al-Kuwait,Al-Tadamon de Farwaniya,5,1,,,,,,,RSSSF,kuw2022,,
-202122-0055,2021/22,Liga,,11,2022-02-18,,Al-Qadsia de Kuwait City,Al-Arabi de Kuwait City,0,1,,,,,,,RSSSF,kuw2022,,
+202122-0055,2021/22,Liga,,11,2022-02-18,,Al-Qadsia de Kuwait City,Al-Arabi de Kuwait City,0,1,,,,,,,RSSSF,kuw2022,,os dois jogos do par com o Al-Qadsia de Kuwait City em casa também no Soccerway e no ogol: o mando fica como na lista da RSSSF
 202122-0056,2021/22,Liga,,12,2022-03-03,,Al-Yarmouk de Mishref,Al-Tadamon de Farwaniya,3,3,,,,,,,RSSSF,kuw2022,,
 202122-0057,2021/22,Liga,,12,2022-03-04,,Al-Fahaheel,Al-Shabab de Ahmadi,2,2,,,,,,,RSSSF,kuw2022,,
 202122-0058,2021/22,Liga,,12,2022-03-04,,Al-Qadsia de Kuwait City,Al-Kuwait,0,3,,,,,,,RSSSF,kuw2022,,
@@ -3370,7 +3370,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 202122-0060,2021/22,Liga,,12,2022-03-05,,Al-Salmiya,Al-Arabi de Kuwait City,3,2,,,,,,,RSSSF,kuw2022,,
 202122-0061,2021/22,Liga,,13,2022-03-08,,Al-Tadamon de Farwaniya,Al-Qadsia de Kuwait City,1,3,,,,,,,RSSSF,kuw2022,,
 202122-0062,2021/22,Liga,,13,2022-03-09,,Al-Shabab de Ahmadi,Kazma,0,1,,,,,,,RSSSF,kuw2022,,
-202122-0063,2021/22,Liga,,13,2022-03-09,,Al-Yarmouk de Mishref,Al-Nasr de Jleeb Al-Shuyoukh,0,4,,,,,,,RSSSF,kuw2022,,
+202122-0063,2021/22,Liga,,13,2022-03-09,,Al-Yarmouk de Mishref,Al-Nasr de Jleeb Al-Shuyoukh,0,4,,,,,,,RSSSF,kuw2022,,os dois jogos do par com o Al-Yarmouk de Mishref em casa também no Soccerway e no ogol: o mando fica como na lista da RSSSF
 202122-0064,2021/22,Liga,,13,2022-03-10,,Al-Arabi de Kuwait City,Al-Fahaheel,2,1,,,,,,,RSSSF,kuw2022,,
 202122-0065,2021/22,Liga,,13,2022-03-10,,Al-Kuwait,Al-Salmiya,1,1,,,,,,,RSSSF,kuw2022,,
 202122-0066,2021/22,Liga,,14,2022-03-17,,Al-Nasr de Jleeb Al-Shuyoukh,Al-Shabab de Ahmadi,2,0,,,,,,,RSSSF,kuw2022,,
@@ -3489,7 +3489,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 202223-0089,2022/23,Primeira fase,,18,2023-03-10,,Kazma,Al-Sahel de Abu Halifa,2,2,,,,,,,RSSSF,kuw2023,,
 202223-0090,2022/23,Primeira fase,,18,2023-03-11,,Al-Tadamon de Farwaniya,Al-Nasr de Jleeb Al-Shuyoukh,3,6,,,,,,,RSSSF,kuw2023,,
 202223-0091,2022/23,Segunda fase,Grupo do rebaixamento,19,2023-03-31,,Al-Sahel de Abu Halifa,Al-Jahra,1,2,,,,,,,RSSSF,kuw2023,,
-202223-0092,2022/23,Segunda fase,Grupo do rebaixamento,19,2023-03-31,,Al-Tadamon de Farwaniya,Al-Nasr de Jleeb Al-Shuyoukh,0,2,,,,,,,RSSSF,kuw2023,,
+202223-0092,2022/23,Segunda fase,Grupo do rebaixamento,19,2023-03-31,,Al-Nasr de Jleeb Al-Shuyoukh,Al-Tadamon de Farwaniya,2,0,,,,,,,RSSSF,kuw2023,,"mando trocado: a lista da RSSSF dá Al-Tadamon de Farwaniya 0-2 Al-Nasr de Jleeb Al-Shuyoukh, com o mesmo mando do outro jogo do par; o Soccerway dá Al-Nasr de Jleeb Al-Shuyoukh 2-0 Al-Tadamon de Farwaniya em 2023-03-31"
 202223-0093,2022/23,Segunda fase,Grupo do rebaixamento,20,2023-04-05,,Al-Nasr de Jleeb Al-Shuyoukh,Al-Sahel de Abu Halifa,1,0,,,,,,,RSSSF,kuw2023,,
 202223-0094,2022/23,Segunda fase,Grupo do rebaixamento,20,2023-04-05,,Al-Jahra,Al-Tadamon de Farwaniya,3,2,,,,,,,RSSSF,kuw2023,,
 202223-0095,2022/23,Segunda fase,Grupo do rebaixamento,21,2023-04-10,,Al-Jahra,Al-Nasr de Jleeb Al-Shuyoukh,1,2,,,,,,,RSSSF,kuw2023,,

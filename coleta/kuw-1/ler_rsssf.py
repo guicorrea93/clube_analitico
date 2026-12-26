@@ -30,7 +30,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "comum-asia"))
-from datas_rsssf import ano_na_temporada, mes_dia  # noqa: E402
+from datas_rsssf import DATA, MES_RX, MESES, ano_na_temporada, mes_dia  # noqa: E402
 from explicacoes import CONSERTA_TEXTO  # noqa: E402
 
 AQUI = Path(__file__).resolve().parent
@@ -119,6 +119,44 @@ def _data(s: str, tp: str, virou: bool) -> str | None:
     return datetime.date(ano, mes, dia).isoformat()
 
 
+_OUTRO_DIA = re.compile(r"\s*(?:,|-|&|/)\s*(?:" + MES_RX + r"\.?\s+)?(\d{1,2})(?!\d)", re.I)
+
+
+def _intervalo(s: str, tp: str, virou: bool) -> tuple[str, str] | None:
+    """O 1º e o último dia de "[Jan 30,31]", "[Feb 27-29]" ou "[Feb 29, Mar 1]" (D-228, 25/12/2026: o jogo fica sem data
+    no pacote, com a nota "data entre ..."; cópia adaptada do coleta/qat-1/ler_rsssf.py); None quando o colchete tem um
+    dia só. A data do 1º dia continua em "data" (só por dentro: a ordem dos jogos e os ids não mudam)."""
+    m = DATA.search(s or "")
+    if not m:
+        return None
+    resto, pos, outros = m.group(3), 0, []
+    while (o := _OUTRO_DIA.match(resto, pos)) and o.end() > pos:
+        outros.append(o)
+        pos = o.end()
+    if not outros or resto[pos:].strip():
+        return None
+    mes1, dia1 = MESES[m.group(1).lower()[:3]], int(m.group(2))
+    mes2 = next((MESES[o.group(1).lower()[:3]] for o in reversed(outros) if o.group(1)), mes1)
+    dia2 = int(outros[-1].group(2))
+    ini, fim = anos(tp)
+
+    def ano(mes: int, dia: int, v: bool) -> int:
+        return ANO_FIXO.get(tp) or (ini if ini == fim else ano_na_temporada(mes, dia, fim, v))
+
+    try:
+        d1 = datetime.date(ano(mes1, dia1, virou), mes1, dia1)
+        d2 = datetime.date(ano(mes2, dia2, virou or mes2 <= 6), mes2, dia2)
+    except ValueError:
+        return None
+    return (d1.isoformat(), d2.isoformat()) if d2 > d1 else None
+
+
+def entre(d1: str, d2: str) -> str:
+    """Texto da nota D-228: "data entre 30 e 31/01 (a página dá só o intervalo)"; "29/02 e 01/03" se o mês muda."""
+    dias = f"{int(d1[8:])} e {int(d2[8:])}/{d2[5:7]}" if d1[5:7] == d2[5:7] else f"{d1[8:]}/{d1[5:7]} e {d2[8:]}/{d2[5:7]}"
+    return f"data entre {dias} (a página dá só o intervalo)"
+
+
 def autores(texto_: str, gm: int, gv: int) -> tuple[list, list] | None:
     """"[Faraj Laheeb 40]", "[Boubacar Ali 46, 89; Abdullah Wabran 28, Nasser Al-Souhi 60]" -> ([(nome, minuto, tipo)...]
     do mandante, [...] do visitante); None quando não dá para separar os lados. Os lados vêm separados por ";" ou " - "
@@ -165,6 +203,7 @@ def pagina(tp: str, trecho: list[str] | None = None) -> dict:
     linhas = texto(tp).split("\n") if trecho is None else trecho
     tabelas, jogos = [], []
     secao, data, fora, viu_liga, bloco = "", None, False, False, ""
+    entre_ = None   # o 1º e o último dia quando o cabeçalho da rodada dá um intervalo (D-228)
     virou = False   # a página já passou por uma data de janeiro a junho
     i = 0
 
@@ -206,7 +245,9 @@ def pagina(tp: str, trecho: list[str] | None = None) -> dict:
             dado = re.search(r"awarded (\d+)\s*[-:]\s*(\d+)", txt)
             if dado:
                 campo = re.search(r"originally (\d+)-(\d+)", txt)
-                jogos.append({"secao": secao, "bloco": bloco, "fora": fora, "data": ler_data(txt) or data,
+                d_linha = ler_data(txt)
+                jogos.append({"secao": secao, "bloco": bloco, "fora": fora, "data": d_linha or data,
+                              "entre": _intervalo(txt, tp, virou) if d_linha else entre_,
                               "mandante": a.group(1).strip(), "visitante": a.group(2).strip(), "obs": txt.strip(" []"),
                               "linha": s, "autores": "", "gm": int(dado.group(1)), "gv": int(dado.group(2)), "awd": True,
                               "campo": (int(campo.group(1)), int(campo.group(2))) if campo else None,
@@ -232,7 +273,9 @@ def pagina(tp: str, trecho: list[str] | None = None) -> dict:
                      or (n[:1].islower() and not n.startswith("al")) for n in (j.group(1), j.group(4))):
             j = None
         if j and not re.match(r"^\s*\d+\.", linha):
-            d = ler_data(j.group(5)) or data
+            d_linha = ler_data(j.group(5))
+            d = d_linha or data
+            e_ = _intervalo(j.group(5), tp, virou) if d_linha else entre_
             aut, k = "", i
             while k < len(linhas) and not linhas[k].strip():
                 k += 1
@@ -253,12 +296,13 @@ def pagina(tp: str, trecho: list[str] | None = None) -> dict:
                 campo, gm, gv = (gm, gv), int(dado.group(1)), int(dado.group(2))
             jogos.append({"secao": secao, "bloco": bloco, "fora": fora, "data": d, "mandante": j.group(1).strip(),
                           "visitante": j.group(4).strip(), "obs": obs, "linha": s, "autores": "" if awd else aut,
-                          "gm": gm, "gv": gv, "awd": awd, "campo": campo})
+                          "gm": gm, "gv": gv, "awd": awd, "campo": campo, "entre": e_})
             viu_liga = viu_liga or not fora
             continue
         d = ler_data(s)
         if d:
             data = d
+            entre_ = _intervalo(s, tp, virou)
             cab = re.sub(r"\[[^\]]*\]", "", s).strip()
             if cab and not cab.startswith("["):
                 secao = cab
@@ -270,7 +314,7 @@ def pagina(tp: str, trecho: list[str] | None = None) -> dict:
                     fora = True
             continue
         if SEM_DATA.match(s):
-            data = None
+            data = entre_ = None
             continue
         if s.startswith("["):
             continue
@@ -281,7 +325,7 @@ def pagina(tp: str, trecho: list[str] | None = None) -> dict:
             secao = s
             if re.match(r"(?i)^(round|roiund|roudn|rodun|week|matchday|semi|quarter|final\b|first leg|second leg|playoff|"
                         r"third place|championship)", s):
-                data = None
+                data = entre_ = None
             if not re.match(r"(?i)^(round|week|first legs?|second legs?|final table|tables?|halfway|table at|table:)", s):
                 bloco = s
             if FORA_DA_LIGA.search(s) and viu_liga and trecho is None:

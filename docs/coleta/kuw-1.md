@@ -20,7 +20,15 @@ oficial de 1953 a 1961.
 2011/12, 2025/26 e as primeiras fases de 1991/92, 1993/94, 1995/96 e 1996/97; os autores dos gols de 1999/2000 a 2005/06);
 ogol (competição "liga-do-kuwait", jogos de 2004/05 em diante, `data/coleta/kuw-1/ogol/` e `data/cache/ogol-kuw-1/`);
 Wikipédia em inglês (artigos das temporadas, com a tabela de 1961/62 a 1973/74 e de 1983/84 em diante e a matriz de
-resultados em 2012/13, 2024/25 e 2025/26; os artigos dos clubes, em `data/coleta/kuw-1/wikipedia/`).
+resultados em 2012/13, 2024/25 e 2025/26; os artigos dos clubes, em `data/coleta/kuw-1/wikipedia/`). Pendências de
+fonte (26/12/2026): Soccerway (`coleta/kuw-1/soccerway.py`, `data/coleta/kuw-1/soccerway/`: os resultados de 2014/15,
+2015/16, 2018/19, 2021/22 e 2022/23, segunda fonte do mando nos pares com os dois jogos com o mesmo mando na RSSSF) e
+os calendários antigos do goalzz e do kooora pelo Web Archive (`coleta/kuw-1/kooora.py` e `baixar_kooora.py`,
+`data/cache/goalzz-kuw-1/`: os autores dos gols de 14 jogos de 2002/03 e 2003/04 que a RSSSF não tem; a tabela
+de 2001/02). O transfermarkt não tem a liga do Kuwait (só a Copa da AFC); as fichas do ogol vêm sem os gols; a
+Wikipédia em árabe não tem os jogos; o site da federação (kfa.org.kw) não guarda resultados. Do goalzz e do kooora o
+Web Archive só guardou a tabela final das temporadas de 1961/62 a 2001/02 (sem os jogos); os calendários do kooora de
+2006/07 a 2009/10 têm os autores, mas com os nomes em árabe (não entram).
 
 **Clubes:** 19, todos do Kuwait. Nome na grafia da Wikipédia em inglês, com a cidade quando o nome árabe é comum
 (Al-Arabi de Kuwait City, Al-Qadsia de Kuwait City, Al-Nasr de Jleeb Al-Shuyoukh, Al-Shabab de Ahmadi, Al-Yarmouk de
@@ -38,13 +46,19 @@ mata-mata e depois cada fase, pela posição no grupo (os números somam as fase
 do título e do rebaixamento (2022/23 a 2025/26). Pontos por vitória tirados da tabela (2 até 1982/83, 3 depois).
 Rebaixado: o marcado na tabela ou na página. Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor.
 Hora (só em 2025/26): a do Kuwait (o ogol dá a de Brasília; conferida com o Soccerway, 102 de 102 iguais em UTC).
+Datas (D-228, 25/12/2026): o jogo da rodada de vários dias da RSSSF ("Round 1 [Jan 30,31]") fica sem data, com "data
+entre ... (a página dá só o intervalo)" na observação: 147 jogos de 1998/99 e 1999/00 (nenhuma outra fonte tem
+esses anos). Mando: o par com os dois jogos com o mesmo mando na RSSSF fica com o mando do ogol, do Soccerway ou da
+matriz da Wikipédia quando uma delas dá o jogo invertido; quando o ogol e o Soccerway também dão os dois jogos com o
+mesmo mando, fica como na lista, com a nota.
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; os placares
 da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 
 **Edições sem jogos:** 22 (1961/62, 1962/63, 1964/65, 1965/66, 1966/67, 1967/68, 1968/69, 1969/70, 1970/71, 1972/73, 1973/74, 1974/75, 1975/76, 1976/77, 1977/78, 1978/79, 1979/80, 1981/82, 1982/83, 1992/93, 1994/95, 1997/98).
 
-**Resumo:** 3885 jogos, 1570 gols com autor; sem cartões (nenhuma fonte acessível os tem).
+**Resumo:** 3885 jogos, 1602 gols com autor; sem cartões (só o calendário arquivado do kooora de 2009/10 os tem, com
+os nomes em árabe).
 
 | Temporada | Clubes | Jogos | Gols | c/ autor | Fonte dos jogos | Campeão | Vice |
 |---|---|---|---|---|---|---|---|
@@ -88,8 +102,8 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 | 1999/00 | 14 | 177 | 521 | 298 | RSSSF | Al-Salmiya | Al-Qadsia de Kuwait City |
 | 2000/01 | 8 | 56 | 131 | 131 | RSSSF | Al-Kuwait | Al-Salmiya |
 | 2001/02 | 8 | 56 | 161 | 156 | RSSSF | Al-Arabi de Kuwait City | Al-Qadsia de Kuwait City |
-| 2002/03 | 8 | 56 | 156 | 4 | RSSSF | Al-Qadsia de Kuwait City | Al-Arabi de Kuwait City |
-| 2003/04 | 14 | 103 | 272 | 234 | RSSSF | Al-Qadsia de Kuwait City | Al-Salmiya |
+| 2002/03 | 8 | 56 | 156 | 22 | RSSSF | Al-Qadsia de Kuwait City | Al-Arabi de Kuwait City |
+| 2003/04 | 14 | 103 | 272 | 248 | RSSSF | Al-Qadsia de Kuwait City | Al-Salmiya |
 | 2004/05 | 14 | 103 | 312 | 292 | RSSSF | Al-Qadsia de Kuwait City | Al-Kuwait |
 | 2005/06 | 14 | 182 | 518 | 423 | RSSSF | Al-Kuwait | Al-Qadsia de Kuwait City |
 | 2006/07 | 8 | 57 | 157 | 2 | RSSSF | Al-Kuwait | Kazma |
@@ -331,6 +345,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - Al-Jahra: +1 ponto(s) nas tabelas da RSSSF (pontos de bônus da primeira fase ou punição).
 - Al-Fahaheel: -1 ponto(s) nas tabelas da RSSSF (pontos de bônus da primeira fase ou punição).
 - classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, os eliminados nas quartas, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata).
+- 67 jogo(s) da rodada de vários dias da RSSSF ficam sem data, com o intervalo na observação (a página não dá o dia do jogo; D-228).
 
 ### 1999/00
 
@@ -339,6 +354,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - os 6 primeiros da primeira fase jogaram o título ("Premier League") e os 8 últimos, duas vagas na 1ª divisão de 2000/01 ("First Division", numerada de 7 a 14 na RSSSF): a classificação junta os dois grupos.
 - a 14ª rodada do grupo do rebaixamento ("First Division") repete a 7ª na RSSSF: os mesmos quatro jogos, com o mesmo mando e o mesmo placar (o returno teria o mando trocado); a tabela final da RSSSF fecha com eles, então ficam como na página, com esta nota.
 - classificação: cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata).
+- 80 jogo(s) da rodada de vários dias da RSSSF ficam sem data, com o intervalo na observação (a página não dá o dia do jogo; D-228).
 
 ### 2000/01
 
@@ -350,7 +366,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 
 - Formato: pontos corridos, 8 clubes.
 - Jogos: RSSSF.
-- os jogos dão ao Al-Sahel 14 gols pró e a tabela da RSSSF (e a da Wikipédia, que cita a RSSSF), 15; sem outra fonte (o ogol só tem os jogos de 2004/05 em diante), ficam os jogos e a tabela publicada.
+- os jogos dão ao Al-Sahel 14 gols pró e a tabela da RSSSF (e a da Wikipédia, que cita a RSSSF), 15; a tabela do goalzz e do kooora (Web Archive, temporada c=1588) também dá 15 ao Al-Sahel e dá 14 gols contra ao Al-Qadsia (a da RSSSF dá 13 e não soma: 162 gols pró e 161 contra): o gol que falta é do Al-Sahel num dos dois jogos com o Al-Qadsia (Al-Sahel 0-2 Al-Qadsia, 29/10, e Al-Qadsia 4-0 Al-Sahel, 19/12, os dois com os autores da RSSSF), sem fonte que diga qual (o calendário do goalzz dessa temporada não foi guardado); ficam os jogos e a tabela publicada.
 - Diferenças: tabela, Al-Sahel de Abu Halifa: RSSSF {'jogos': 14, 'vitorias': 3, 'empates': 5, 'derrotas': 6, 'gols_pro': 15, 'gols_contra': 25}, jogos {'jogos': 14, 'vitorias': 3, 'empates': 5, 'derrotas': 6, 'gols_pro': 14, 'gols_contra': 25}.
 - Artilheiro: Malek John (Kazma), 10.
 
@@ -359,6 +375,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - Formato: pontos corridos, 8 clubes.
 - Jogos: RSSSF.
 - a temporada parou em março de 2003 pela guerra do Iraque e voltou em outubro (RSSSF: "season suspended due to attack on Iraq and resumed in October"): jogada toda em 2003.
+- autores dos gols de 9 jogo(s) pelo goalzz (calendário arquivado; a RSSSF não os tem).
 
 ### 2003/04
 
@@ -366,6 +383,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - Jogos: RSSSF.
 - a volta da semifinal do 5º ao 8º lugar (Al-Shabab x Al-Tadamon) foi abandonada com 2-1 e dada ao Al-Shabab; o placar dado, 3-0, é o que a RSSSF presume ("presumably by 3-0").
 - classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, 5º a 8º pelas disputas do 5º e do 7º lugar, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata).
+- autores dos gols de 5 jogo(s) pelo goalzz (calendário arquivado; a RSSSF não os tem).
 
 ### 2004/05
 
@@ -458,7 +476,10 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - Jogos: RSSSF.
 - a tabela do artigo da Wikipédia tem outros números em 13 dos 14 clubes (sem fonte); a da RSSSF fecha com os jogos dela.
 - jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
+- Al-Qadsia de Kuwait City x Al-Fahaheel: os dois jogos com o Al-Qadsia de Kuwait City em casa na RSSSF e no Soccerway e no ogol (fica).
 - Al-Sahel de Abu Halifa x Al-Salmiya (2014-08-28): mando trocado (o ogol dá Al-Sahel de Abu Halifa 1-6 Al-Salmiya em 2014-08-28; a RSSSF dá os dois jogos com o Al-Salmiya em casa).
+- Al-Shabab de Ahmadi x Al-Sahel de Abu Halifa: os dois jogos com o Al-Shabab de Ahmadi em casa na RSSSF e no Soccerway e no ogol (fica).
+- Al-Tadamon de Farwaniya x Al-Fahaheel: os dois jogos com o Al-Tadamon de Farwaniya em casa na RSSSF e no Soccerway e no ogol (fica).
 - ogol: 169 placares iguais, 3 diferentes.
 - Diferenças: 2014-09-19 Al-Fahaheel 1-3 Al-Arabi de Kuwait City (ogol 0-1); 2015-02-28 Al-Arabi de Kuwait City 1-0 Al-Fahaheel (ogol 3-1); 2015-05-09 Al-Fahaheel 1-4 Khaitan (ogol 0-3); tabela RSSSF x Wikipédia, Al-Kuwait: 26 20-6-0 70-12 x 26 20-6-0 78-12; tabela RSSSF x Wikipédia, Al-Arabi de Kuwait City: 26 21-3-2 66-12 x 26 21-3-2 74-12; tabela RSSSF x Wikipédia, Al-Jahra: 26 17-6-3 57-23 x 26 18-4-4 46-35; tabela RSSSF x Wikipédia, Al-Qadsia de Kuwait City: 26 17-5-4 61-21 x 26 17-5-4 60-20; tabela RSSSF x Wikipédia, Al-Salmiya: 26 16-6-4 70-25 x 26 16-7-3 69-24; tabela RSSSF x Wikipédia, Kazma: 26 16-5-5 60-30 x 26 15-6-5 54-47; tabela RSSSF x Wikipédia, Al-Sulaibikhat: 26 9-6-11 26-34 x 26 11-3-12 45-47; tabela RSSSF x Wikipédia, Khaitan: 26 8-6-12 32-40 x 26 8-4-14 23-44; tabela RSSSF x Wikipédia, Al-Nasr de Jleeb Al-Shuyoukh: 26 6-5-15 25-41 x 26 9-6-11 40-42; tabela RSSSF x Wikipédia, Al-Shabab de Ahmadi: 26 4-7-15 21-58 x 26 4-6-16 19-48; tabela RSSSF x Wikipédia, Al-Yarmouk de Mishref: 26 3-8-15 26-50 x 26 7-6-13 21-41; tabela RSSSF x Wikipédia, Al-Sahel de Abu Halifa: 26 3-5-18 25-73 x 26 5-3-18 28-51; tabela RSSSF x Wikipédia, Al-Fahaheel: 26 3-4-19 24-70 x 26 3-4-19 21-58; tabela RSSSF x Wikipédia, Al-Tadamon de Farwaniya: 26 2-2-22 15-89 x 26 4-7-15 27-51.
 
@@ -470,6 +491,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
 - Al-Sulaibikhat x Khaitan (2016-01-23): mando trocado (o ogol dá Al-Sulaibikhat 1-1 Khaitan em 2016-01-23; a RSSSF dá os dois jogos com o Khaitan em casa).
 - Al-Qadsia de Kuwait City x Al-Nasr de Jleeb Al-Shuyoukh (2016-03-12): mando trocado (o ogol dá Al-Qadsia de Kuwait City 4-0 Al-Nasr de Jleeb Al-Shuyoukh em 2016-03-12; a RSSSF dá os dois jogos com o Al-Nasr de Jleeb Al-Shuyoukh em casa).
+- Al-Arabi de Kuwait City x Al-Sulaibikhat: os dois jogos com o Al-Arabi de Kuwait City em casa na RSSSF e no Soccerway e no ogol (fica).
 - Al-Fahaheel x Kazma (2016-01-16): mando trocado (o ogol dá Al-Fahaheel 2-2 Kazma em 2016-01-16; a RSSSF dá os dois jogos com o Kazma em casa).
 - a tabela do artigo da Wikipédia difere da da RSSSF em 3 clube(s) (quase sempre 1 ou 2 gols); a da RSSSF fecha com os jogos (RSSSF) e fica.
 - ogol: 144 placares iguais, 0 diferentes.
@@ -498,6 +520,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - Formato: pontos corridos, 10 clubes.
 - Jogos: RSSSF.
 - jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
+- Al-Kuwait x Al-Qadsia de Kuwait City: os dois jogos com o Al-Kuwait em casa na RSSSF e no Soccerway e no ogol (fica).
 - ogol: 43 placares iguais, 0 diferentes.
 
 ### 2019/20
@@ -521,6 +544,8 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - Formato: pontos corridos, 10 clubes.
 - Jogos: RSSSF.
 - jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
+- Al-Qadsia de Kuwait City x Al-Arabi de Kuwait City: os dois jogos com o Al-Qadsia de Kuwait City em casa na RSSSF e no Soccerway e no ogol (fica).
+- Al-Yarmouk de Mishref x Al-Nasr de Jleeb Al-Shuyoukh: os dois jogos com o Al-Yarmouk de Mishref em casa na RSSSF e no Soccerway e no ogol (fica).
 - ogol: 90 placares iguais, 0 diferentes.
 
 ### 2022/23
@@ -528,6 +553,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - Formato: primeira fase em turno e returno (10 clubes), segunda fase em dois grupos (título, 6 clubes; rebaixamento, 4) em turno e returno, com os pontos da primeira.
 - Jogos: RSSSF.
 - Al-Kuwait x Al-Qadsia de Kuwait City (2022-10-15): mando trocado (o ogol dá Al-Kuwait 1-1 Al-Qadsia de Kuwait City em 2022-10-15; a RSSSF dá os dois jogos com o Al-Qadsia de Kuwait City em casa).
+- Al-Nasr de Jleeb Al-Shuyoukh x Al-Tadamon de Farwaniya (2023-03-31): mando trocado (o Soccerway dá Al-Nasr de Jleeb Al-Shuyoukh 2-0 Al-Tadamon de Farwaniya em 2023-03-31; a RSSSF dá os dois jogos com o Al-Tadamon de Farwaniya em casa).
 - classificação: o grupo do título (1º ao 6º) e o do rebaixamento (7º ao 10º), pelas tabelas finais da RSSSF, que somam os jogos da fase regular e os do grupo.
 - ogol: 88 placares iguais, 1 diferentes.
 - Diferenças: 2023-03-04 Al-Salmiya 3-1 Al-Jahra (ogol 0-0).

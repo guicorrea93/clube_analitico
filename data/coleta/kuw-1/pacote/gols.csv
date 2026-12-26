@@ -618,6 +618,24 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200203-0009,Al-Qadsia de Kuwait City,Ahmed Al-Bulooshi,70,,normal,RSSSF
 200203-0009,Al-Qadsia de Kuwait City,Badr Al-Mutawa,87,,normal,RSSSF
 200203-0009,Al-Qadsia de Kuwait City,Saleh Al-Sheikh,89,,normal,RSSSF
+200203-0029,Kazma,Fawwaz Bkhit,9,,normal,goalzz
+200203-0029,Al-Qadsia de Kuwait City,Glaucio,21,,normal,goalzz
+200203-0029,Al-Qadsia de Kuwait City,Mubarak Al-Furaij,84,,normal,goalzz
+200203-0030,Al-Sahel de Abu Halifa,Crispo,45,,normal,goalzz
+200203-0030,Al-Qadsia de Kuwait City,Badr Al-Motawah,19,,normal,goalzz
+200203-0030,Al-Qadsia de Kuwait City,Glaucio,28,,normal,goalzz
+200203-0033,Kazma,Marcio,,,normal,goalzz
+200203-0034,Al-Salmiya,Ali Abdulridha,87,,normal,goalzz
+200203-0034,Al-Qadsia de Kuwait City,Mohammed Fahhad,15,,normal,goalzz
+200203-0034,Al-Qadsia de Kuwait City,Badr Al-Motawah,32,,normal,goalzz
+200203-0041,Al-Arabi de Kuwait City,Firas Al-Khatib,,,normal,goalzz
+200203-0041,Al-Arabi de Kuwait City,Ahmed Moussa,,,normal,goalzz
+200203-0047,Al-Arabi de Kuwait City,Firas Al-Khatib,,,normal,goalzz
+200203-0047,Al-Arabi de Kuwait City,Firas Al-Khatib,,,normal,goalzz
+200203-0052,Al-Qadsia de Kuwait City,Saqr Khodair,30,,normal,goalzz
+200203-0053,Al-Arabi de Kuwait City,Firas Al-Khatib,,,normal,goalzz
+200203-0054,Al-Qadsia de Kuwait City,Badr Al-Motawah,,,normal,goalzz
+200203-0054,Al-Nasr de Jleeb Al-Shuyoukh,Falah Ali,,,normal,goalzz
 200304-0001,Al-Qadsia de Kuwait City,Glaucio,31,,normal,RSSSF
 200304-0003,Al-Arabi de Kuwait City,Charles Dago,21,,normal,RSSSF
 200304-0003,Al-Arabi de Kuwait City,Mohamed Ashkenani,74,,normal,RSSSF
@@ -848,10 +866,24 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200304-0091,Al-Sulaibikhat,Makram Ben-Mohamed,57,,normal,RSSSF
 200304-0091,Al-Sulaibikhat,Mohamed Hayatou,77,,normal,RSSSF
 200304-0091,Al-Sulaibikhat,Meshal Ziab,86,,normal,RSSSF
+200304-0097,Al-Shabab de Ahmadi,Luis Carlos,45,,normal,goalzz
+200304-0097,Kazma,Nawwaf Al-Hamidan,13,,normal,goalzz
+200304-0097,Kazma,Abdullah Al-Duwaysan,80,,normal,goalzz
 200304-0098,Al-Qadsia de Kuwait City,Mossaed Nadda,41,,normal,RSSSF
 200304-0098,Al-Qadsia de Kuwait City,Mossaed Nadda,86,,normal,RSSSF
 200304-0098,Al-Qadsia de Kuwait City,Mossaed Nadda,90,,normal,RSSSF
 200304-0099,Al-Kuwait,Afas Al-Harshani,72,,normal,RSSSF
+200304-0100,Al-Arabi de Kuwait City,Firas Al-Khatib,,,normal,goalzz
+200304-0100,Al-Salmiya,Saeed Kharazi,,,normal,goalzz
+200304-0100,Al-Salmiya,Ali Abdulridha,,,normal,goalzz
+200304-0101,Al-Arabi de Kuwait City,Charles Dago,84,,normal,goalzz
+200304-0102,Al-Kuwait,Adel Aqla,,,normal,goalzz
+200304-0102,Al-Arabi de Kuwait City,Mohamed Jarragh,,,normal,goalzz
+200304-0102,Al-Arabi de Kuwait City,Mohamed Jarragh,,,normal,goalzz
+200304-0102,Al-Arabi de Kuwait City,Khaled Khalaf,,,normal,goalzz
+200304-0103,Al-Qadsia de Kuwait City,Khalaf Al-Salama,,,normal,goalzz
+200304-0103,Al-Qadsia de Kuwait City,Khalaf Al-Salama,,,normal,goalzz
+200304-0103,Al-Salmiya,Saeed Kharazi,,,normal,goalzz
 200405-0001,Al-Qadsia de Kuwait City,Sido Traoré,11,,normal,RSSSF
 200405-0001,Al-Qadsia de Kuwait City,Khalaf Al-Salama,51,,normal,RSSSF
 200405-0001,Al-Qadsia de Kuwait City,Idiel Olveira,68,,normal,RSSSF

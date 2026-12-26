@@ -57,8 +57,12 @@ VICE: dict = {}
 TABELA_RSSSF: dict = {
     "1998/99": "segunda fase, grupo 3: o Al-Fahaheel tem 4 pontos na tabela da RSSSF, e os jogos e a linha dele dão 1 "
                "vitória e 2 empates (5 pontos): fica o ajuste de -1 (punição sem nota ou erro da tabela)",
-    "2001/02": "os jogos dão ao Al-Sahel 14 gols pró e a tabela da RSSSF (e a da Wikipédia, que cita a RSSSF), 15; sem outra "
-               "fonte (o ogol só tem os jogos de 2004/05 em diante), ficam os jogos e a tabela publicada",
+    "2001/02": "os jogos dão ao Al-Sahel 14 gols pró e a tabela da RSSSF (e a da Wikipédia, que cita a RSSSF), 15; a tabela "
+               "do goalzz e do kooora (Web Archive, temporada c=1588) também dá 15 ao Al-Sahel e dá 14 gols contra ao "
+               "Al-Qadsia (a da RSSSF dá 13 e não soma: 162 gols pró e 161 contra): o gol que falta é do Al-Sahel num dos "
+               "dois jogos com o Al-Qadsia (Al-Sahel 0-2 Al-Qadsia, 29/10, e Al-Qadsia 4-0 Al-Sahel, 19/12, os dois com os "
+               "autores da RSSSF), sem fonte que diga qual (o calendário do goalzz dessa temporada não foi guardado); "
+               "ficam os jogos e a tabela publicada",
     "2014/15": "a tabela do artigo da Wikipédia tem outros números em 13 dos 14 clubes (sem fonte); a da RSSSF fecha com os "
                "jogos dela",
 }

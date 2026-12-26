@@ -331,7 +331,8 @@
 "Kazma: +3 ponto(s) nas tabelas da RSSSF (pontos de bônus da primeira fase ou punição)",
 "Al-Jahra: +1 ponto(s) nas tabelas da RSSSF (pontos de bônus da primeira fase ou punição)",
 "Al-Fahaheel: -1 ponto(s) nas tabelas da RSSSF (pontos de bônus da primeira fase ou punição)",
-"classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, os eliminados nas quartas, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)"
+"classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, os eliminados nas quartas, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)",
+"67 jogo(s) da rodada de vários dias da RSSSF ficam sem data, com o intervalo na observação (a página não dá o dia do jogo; D-228)"
 ],
 "conf": {},
 "fonte_jogos": "RSSSF",
@@ -343,7 +344,8 @@
 "obs": [
 "os 6 primeiros da primeira fase jogaram o título (\"Premier League\") e os 8 últimos, duas vagas na 1ª divisão de 2000/01 (\"First Division\", numerada de 7 a 14 na RSSSF): a classificação junta os dois grupos",
 "a 14ª rodada do grupo do rebaixamento (\"First Division\") repete a 7ª na RSSSF: os mesmos quatro jogos, com o mesmo mando e o mesmo placar (o returno teria o mando trocado); a tabela final da RSSSF fecha com eles, então ficam como na página, com esta nota",
-"classificação: cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)"
+"classificação: cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)",
+"80 jogo(s) da rodada de vários dias da RSSSF ficam sem data, com o intervalo na observação (a página não dá o dia do jogo; D-228)"
 ],
 "conf": {},
 "fonte_jogos": "RSSSF",
@@ -363,7 +365,7 @@
 "tabela, Al-Sahel de Abu Halifa: RSSSF {'jogos': 14, 'vitorias': 3, 'empates': 5, 'derrotas': 6, 'gols_pro': 15, 'gols_contra': 25}, jogos {'jogos': 14, 'vitorias': 3, 'empates': 5, 'derrotas': 6, 'gols_pro': 14, 'gols_contra': 25}"
 ],
 "obs": [
-"os jogos dão ao Al-Sahel 14 gols pró e a tabela da RSSSF (e a da Wikipédia, que cita a RSSSF), 15; sem outra fonte (o ogol só tem os jogos de 2004/05 em diante), ficam os jogos e a tabela publicada"
+"os jogos dão ao Al-Sahel 14 gols pró e a tabela da RSSSF (e a da Wikipédia, que cita a RSSSF), 15; a tabela do goalzz e do kooora (Web Archive, temporada c=1588) também dá 15 ao Al-Sahel e dá 14 gols contra ao Al-Qadsia (a da RSSSF dá 13 e não soma: 162 gols pró e 161 contra): o gol que falta é do Al-Sahel num dos dois jogos com o Al-Qadsia (Al-Sahel 0-2 Al-Qadsia, 29/10, e Al-Qadsia 4-0 Al-Sahel, 19/12, os dois com os autores da RSSSF), sem fonte que diga qual (o calendário do goalzz dessa temporada não foi guardado); ficam os jogos e a tabela publicada"
 ],
 "conf": {},
 "fonte_jogos": "RSSSF",
@@ -373,7 +375,8 @@
 "temporada": "2002/03",
 "difs": [],
 "obs": [
-"a temporada parou em março de 2003 pela guerra do Iraque e voltou em outubro (RSSSF: \"season suspended due to attack on Iraq and resumed in October\"): jogada toda em 2003"
+"a temporada parou em março de 2003 pela guerra do Iraque e voltou em outubro (RSSSF: \"season suspended due to attack on Iraq and resumed in October\"): jogada toda em 2003",
+"autores dos gols de 9 jogo(s) pelo goalzz (calendário arquivado; a RSSSF não os tem)"
 ],
 "conf": {},
 "fonte_jogos": "RSSSF",
@@ -384,7 +387,8 @@
 "difs": [],
 "obs": [
 "a volta da semifinal do 5º ao 8º lugar (Al-Shabab x Al-Tadamon) foi abandonada com 2-1 e dada ao Al-Shabab; o placar dado, 3-0, é o que a RSSSF presume (\"presumably by 3-0\")",
-"classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, 5º a 8º pelas disputas do 5º e do 7º lugar, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)"
+"classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, 5º a 8º pelas disputas do 5º e do 7º lugar, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)",
+"autores dos gols de 5 jogo(s) pelo goalzz (calendário arquivado; a RSSSF não os tem)"
 ],
 "conf": {},
 "fonte_jogos": "RSSSF",
@@ -580,7 +584,10 @@
 "obs": [
 "a tabela do artigo da Wikipédia tem outros números em 13 dos 14 clubes (sem fonte); a da RSSSF fecha com os jogos dela",
 "jogos pela RSSSF (fecha a tabela final); o ogol confere os placares",
-"Al-Sahel de Abu Halifa x Al-Salmiya (2014-08-28): mando trocado (o ogol dá Al-Sahel de Abu Halifa 1-6 Al-Salmiya em 2014-08-28; a RSSSF dá os dois jogos com o Al-Salmiya em casa)"
+"Al-Qadsia de Kuwait City x Al-Fahaheel: os dois jogos com o Al-Qadsia de Kuwait City em casa na RSSSF e no Soccerway e no ogol (fica)",
+"Al-Sahel de Abu Halifa x Al-Salmiya (2014-08-28): mando trocado (o ogol dá Al-Sahel de Abu Halifa 1-6 Al-Salmiya em 2014-08-28; a RSSSF dá os dois jogos com o Al-Salmiya em casa)",
+"Al-Shabab de Ahmadi x Al-Sahel de Abu Halifa: os dois jogos com o Al-Shabab de Ahmadi em casa na RSSSF e no Soccerway e no ogol (fica)",
+"Al-Tadamon de Farwaniya x Al-Fahaheel: os dois jogos com o Al-Tadamon de Farwaniya em casa na RSSSF e no Soccerway e no ogol (fica)"
 ],
 "conf": {
 "ogol": [
@@ -603,6 +610,7 @@
 "jogos pela RSSSF (fecha a tabela final); o ogol confere os placares",
 "Al-Sulaibikhat x Khaitan (2016-01-23): mando trocado (o ogol dá Al-Sulaibikhat 1-1 Khaitan em 2016-01-23; a RSSSF dá os dois jogos com o Khaitan em casa)",
 "Al-Qadsia de Kuwait City x Al-Nasr de Jleeb Al-Shuyoukh (2016-03-12): mando trocado (o ogol dá Al-Qadsia de Kuwait City 4-0 Al-Nasr de Jleeb Al-Shuyoukh em 2016-03-12; a RSSSF dá os dois jogos com o Al-Nasr de Jleeb Al-Shuyoukh em casa)",
+"Al-Arabi de Kuwait City x Al-Sulaibikhat: os dois jogos com o Al-Arabi de Kuwait City em casa na RSSSF e no Soccerway e no ogol (fica)",
 "Al-Fahaheel x Kazma (2016-01-16): mando trocado (o ogol dá Al-Fahaheel 2-2 Kazma em 2016-01-16; a RSSSF dá os dois jogos com o Kazma em casa)",
 "a tabela do artigo da Wikipédia difere da da RSSSF em 3 clube(s) (quase sempre 1 ou 2 gols); a da RSSSF fecha com os jogos (RSSSF) e fica"
 ],
@@ -658,7 +666,8 @@
 "temporada": "2018/19",
 "difs": [],
 "obs": [
-"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares"
+"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares",
+"Al-Kuwait x Al-Qadsia de Kuwait City: os dois jogos com o Al-Kuwait em casa na RSSSF e no Soccerway e no ogol (fica)"
 ],
 "conf": {
 "ogol": [
@@ -705,7 +714,9 @@
 "temporada": "2021/22",
 "difs": [],
 "obs": [
-"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares"
+"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares",
+"Al-Qadsia de Kuwait City x Al-Arabi de Kuwait City: os dois jogos com o Al-Qadsia de Kuwait City em casa na RSSSF e no Soccerway e no ogol (fica)",
+"Al-Yarmouk de Mishref x Al-Nasr de Jleeb Al-Shuyoukh: os dois jogos com o Al-Yarmouk de Mishref em casa na RSSSF e no Soccerway e no ogol (fica)"
 ],
 "conf": {
 "ogol": [
@@ -723,6 +734,7 @@
 ],
 "obs": [
 "Al-Kuwait x Al-Qadsia de Kuwait City (2022-10-15): mando trocado (o ogol dá Al-Kuwait 1-1 Al-Qadsia de Kuwait City em 2022-10-15; a RSSSF dá os dois jogos com o Al-Qadsia de Kuwait City em casa)",
+"Al-Nasr de Jleeb Al-Shuyoukh x Al-Tadamon de Farwaniya (2023-03-31): mando trocado (o Soccerway dá Al-Nasr de Jleeb Al-Shuyoukh 2-0 Al-Tadamon de Farwaniya em 2023-03-31; a RSSSF dá os dois jogos com o Al-Tadamon de Farwaniya em casa)",
 "classificação: o grupo do título (1º ao 6º) e o do rebaixamento (7º ao 10º), pelas tabelas finais da RSSSF, que somam os jogos da fase regular e os do grupo"
 ],
 "conf": {

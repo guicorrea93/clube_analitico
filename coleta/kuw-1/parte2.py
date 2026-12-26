@@ -287,7 +287,7 @@ def edicao(of: dict, I) -> dict:
             grupos_fase.append((f, tabs))
     r["esperados"], r["n_conf"] = esperados, n_conf
     og = _ogol_lista(tp)   # o ogol tem os jogos de 2004/05 e 2020/21
-    I.mando_repetido(r["jogos"], og, F.wiki_resultados(tp), r)
+    I.mando_repetido(r["jogos"], og + F.soccerway(tp), F.wiki_resultados(tp), r)
     _conf_ogol(r, og, I)
     r["esperados_total"] = esperados + sum(1 for j in r["jogos"] if j["fase"] not in {f["fase"] for f, _ in grupos_fase})
     for j in r["jogos"]:
@@ -560,7 +560,7 @@ def edicao_acumulada(of: dict, I) -> dict:
     # o mando repetido na lista (o par com os dois jogos com o mesmo mando): pelo ogol ou pela matriz da Wikipédia
     og = _ogol_lista(tp) if tp not in SEM_JOGOS_RSSSF else []
     wr = F.wiki_resultados(tp)
-    I.mando_repetido(r["jogos"], og, wr, r)
+    I.mando_repetido(r["jogos"], og + F.soccerway(tp), wr, r)
     # placares RSSSF x ogol (todas as fases do calendário do ogol); com os jogos do ogol, a matriz da Wikipédia confere
     _conf_ogol(r, og, I)
     if wr:

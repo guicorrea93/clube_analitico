@@ -9,7 +9,10 @@ a da lista de campeões da RSSSF ("1961/62", "1999/00").
   season" têm menos), com as notas entre colchetes (a cidade, "[C]", o confronto direto) tiradas da observação;
 - ogol(tp): jogos do calendário do ogol (de 2004/05 em diante; só a liga; sem os sem placar), com a hora passada
   para a do Kuwait (_hora);
-- wiki_tabela(tp), wiki_resultados(tp): a tabela e a matriz de resultados do artigo da temporada na Wikipédia (wiki.py).
+- wiki_tabela(tp), wiki_resultados(tp): a tabela e a matriz de resultados do artigo da temporada na Wikipédia (wiki.py);
+- soccerway(tp): os resultados do Soccerway (soccerway.py; pendências de fonte, 26/12/2026), segunda fonte do mando.
+Na rodada de vários dias da RSSSF ("Round 1 [Jan 30,31]"), rsssf_jogos leva em "entre" o 1º e o último dia (D-228:
+o importar.py tira a data do pacote; ler_rsssf._intervalo).
 """
 from __future__ import annotations
 
@@ -100,7 +103,7 @@ def rsssf_jogos(tp: str, p: dict | None = None, todos: bool = False) -> list[dic
         saida.append(_novo(m, v, j["gm"], j["gv"], j["data"], "RSSSF", fid, publico=publico,
                            rodada=int(rod.group(1)) if rod else None, autores=autores, obs_fonte=j["obs"],
                            secao=j["secao"], bloco=j["bloco"], awd=j.get("awd", False), campo=j.get("campo"),
-                           ambos=j.get("ambos", False),
+                           ambos=j.get("ambos", False), entre=j.get("entre"),
                            perna=j.get("perna"), fase="Desempate do título" if desempate else "Liga",
                            pm=int(pen.group(1)) if pen else None, pv=int(pen.group(2)) if pen else None,
                            prorrogacao=bool(pen) or bool(re.search(r"(?i)\baet\b", j["obs"]))))
@@ -233,6 +236,17 @@ def ogol_sem_placar(tp: str) -> list[dict]:
     """Jogos do calendário do ogol sem placar (ADI adiado, DA decisão administrativa, SUSP suspenso, ANU anulado)."""
     return [dict(o, mandante=_c(o["mandante"], tp), visitante=_c(o["visitante"], tp)) for o in _ogol_bruto(tp)
             if FASE_OGOL.match(o.get("fase") or "") and o.get("gols_mandante") is None]
+
+
+def soccerway(tp: str) -> list[dict]:
+    """Os jogos com placar da página de resultados do Soccerway da temporada (soccerway.py; de 2014/15, 2015/16, 2018/19,
+    2021/22 e 2022/23, os ~104 últimos jogos de cada uma): segunda fonte do mando no importar.mando_repetido."""
+    ini = int(tp[:4])
+    arq = DADOS / "soccerway" / f"{ini}-{ini + 1}.json"
+    if not arq.exists():
+        return []
+    return [_novo(_c(x["mandante"], tp), _c(x["visitante"], tp), x["gm"], x["gv"], x["data"], "Soccerway", f"soccerway:{x['id']}")
+            for x in json.loads(arq.read_text(encoding="utf-8")) if x["gm"] is not None]
 
 
 def wiki_tabela(tp: str) -> list[dict]:
