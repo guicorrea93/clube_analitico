@@ -640,6 +640,8 @@ def main() -> None:
     escrever("conferencia", ["temporada", "jogos", "jogos_esperados", "tabelas_conferidas", "tabelas_divergentes", "gols",
                              "gols_com_autor", "observacao"], co_l)
     print(f"{len(ed_l)} edições, {len(pa_l)} jogos, {len(go_l)} gols com autor, {len(cl_l)} clubes")
+    for k in AF.mj_sem_gol():
+        print("AVISO: autores_fichas._MJ sem gol:", k)
     for r in res:
         print(r["of"]["temporada"], "|", r["fonte_jogos"], "| jogos", len(r["jogos"]), "esp", r["esperados"], "| pv", r["pv"],
               "| conf", r["conf"], "| difs", len(r["difs"]), r["difs"][:2], "|", "; ".join(r["obs"])[:90])

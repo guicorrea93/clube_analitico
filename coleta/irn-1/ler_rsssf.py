@@ -97,6 +97,8 @@ def autores(texto_: str, gm: int, gv: int) -> tuple[list, list] | None:
         s = s[1:]
     s = s.rsplit("]", 1)[0]
     s = re.sub(r"\(([^()]*)\)", lambda m: "(" + m.group(1).replace(";", ",") + ")", s)   # "(20'; 40')": mesmo jogador
+    s = re.sub(r"\s*\[pen\.?\]\s*(\d+)", r" \1pen", s)   # "Reza Sahebi [pen] 6" (iran00, RC5-326): pênalti aos 6'
+    s = re.sub(r"\s*\(pen\.?\)\s*(\d+)", r" \1pen", s)   # "Reza Ostovari (pen) 71" (iran00): pênalti aos 71'
     if not s.strip():
         return None
     if ";" in s:

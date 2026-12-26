@@ -33,9 +33,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0126,Sanat Naft,Mohannad-Mehdi Al-Naddavi,17,,normal,RSSSF
 2000-0126,Sanat Naft,Hamidreza Khedmatkari,38,,normal,RSSSF
 2000-0126,Irsotter Noshahr,Bahman Tahmasebi,68,,normal,RSSSF
-2000-0127,Zob Ahan,Reza Sahebi [pen],6,,normal,RSSSF
+2000-0127,Zob Ahan,Reza Sahebi,6,,penalti,RSSSF
 2000-0127,Zob Ahan,Saeed Ramezani,33,,normal,RSSSF
-2000-0127,Bahman,Alimirza Ostovari [pen],85,,normal,RSSSF
+2000-0127,Bahman,Alimirza Ostovari,85,,penalti,RSSSF
 2000-0129,Fajr Sepasi,Ali Samereh,11,,normal,RSSSF
 2000-0129,Persepolis,Behnam Seraj,89,,normal,RSSSF
 2000-0130,Pas Tehran,Leys Naseri,45,,normal,RSSSF
@@ -55,7 +55,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0138,Pas Tehran,Aref Mohammadvand,73,,normal,RSSSF
 2000-0139,Sanat Naft,Abbas Hashempour,23,,normal,RSSSF
 2000-0139,Zob Ahan,Reza Sahebi,86,,normal,RSSSF
-2000-0140,Persepolis,Mehdi Hashemi-Nasab,,,normal,RSSSF
+2000-0140,Persepolis,Mehdi Hashemi-Nasab,89,,penalti,RSSSF
 2000-0140,Aboomoslem,Hadi Abdollahzadeh,90,,normal,RSSSF
 2000-0141,Irsotter Noshahr,Omidreza Ramezani,71,,normal,RSSSF
 2000-0141,Esteghlal,Arastoo Mohammadi,74,,normal,RSSSF
@@ -63,7 +63,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0143,Persepolis,Edmond Bezik,47,,normal,RSSSF
 2000-0143,Persepolis,Ali Karimi,63,,normal,RSSSF
 2000-0143,Persepolis,Behnam Seraj,77,,normal,RSSSF
-2000-0143,Persepolis,Mehdi Hashemi-Nasab,,,normal,RSSSF
+2000-0143,Persepolis,Mehdi Hashemi-Nasab,80,,penalti,RSSSF
 2000-0143,Tractor,Assadollah Tavakkoli,8,,normal,RSSSF
 2000-0143,Tractor,Davud Rostami,45,,normal,RSSSF
 2000-0144,Aboomoslem,Hadi Abdollahzadeh,67,,normal,RSSSF
@@ -82,7 +82,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0152,Esteghlal,Ali Akbarpoor,56,,normal,RSSSF
 2000-0152,Esteghlal,Dariyoush Yazdani,70,,normal,RSSSF
 2000-0152,Esteghlal,Mohammad Navazi,79,,normal,RSSSF
-2000-0153,Pas Tehran,Vahid Mazaheri [pen.],15,,normal,RSSSF
+2000-0153,Pas Tehran,Vahid Mazaheri,15,,penalti,RSSSF
 2000-0153,Pas Tehran,Leys Naseri,89,,normal,RSSSF
 2000-0153,Chooka Talesh,Saber Taghizadeh,50,,normal,RSSSF
 2000-0154,Persepolis,Behnam Seraj,31,,normal,RSSSF
@@ -97,20 +97,20 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0161,Esteghlal,Ali Latifi,14,,normal,RSSSF
 2000-0161,Esteghlal,Behzad Dadashzadeh,28,,normal,RSSSF
 2000-0161,Esteghlal,Mahmood Fekri,55,,normal,RSSSF
-2000-0162,Sepahan,Majid Basirat,,,normal,RSSSF
+2000-0162,Sepahan,Majid Basirat,21,,penalti,RSSSF
 2000-0162,Sepahan,Mahmood Karimi,44,,normal,RSSSF
-2000-0162,Foolad,Naim Sa'davi,,,normal,RSSSF
+2000-0162,Foolad,Naim Sa'davi,27,,penalti,RSSSF
 2000-0163,Aboomoslem,Ramin Mohtashami,30,,normal,RSSSF
 2000-0163,Aboomoslem,Ramin Mohtashami,45,,normal,RSSSF
-2000-0163,Aboomoslem,Hamid Ebrahimi,,,normal,RSSSF
+2000-0163,Aboomoslem,Hamid Ebrahimi,59,,penalti,RSSSF
 2000-0163,Sanat Naft,Mohannad-Mehdi Al-Nadavi,55,,normal,RSSSF
 2000-0164,Fajr Sepasi,Bahram Esmaili,28,,normal,RSSSF
 2000-0164,Fajr Sepasi,Ali Samereh,54,,normal,RSSSF
-2000-0164,Fajr Sepasi,Amir Vaziri,,,normal,RSSSF
+2000-0164,Fajr Sepasi,Amir Vaziri,70,,penalti,RSSSF
 2000-0164,Zob Ahan,Soheyl Karami,60,,normal,RSSSF
-2000-0164,Zob Ahan,Reza Ostovari,,,normal,RSSSF
+2000-0164,Zob Ahan,Reza Ostovari,71,,penalti,RSSSF
 2000-0165,Chooka Talesh,Saber Taghizadeh,74,,normal,RSSSF
-2000-0165,Persepolis,Mehdi Hashemi-Nasab,,,normal,RSSSF
+2000-0165,Persepolis,Mehdi Hashemi-Nasab,44,,penalti,RSSSF
 2000-0165,Persepolis,Esmail Helali,76,,normal,RSSSF
 2000-0168,Sepahan,Leon Stepanian,75,,normal,RSSSF
 2000-0169,Zob Ahan,Soheyl Karami,4,,normal,RSSSF
@@ -8223,7 +8223,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0206,Esteghlal,Gholamreza Enayati,15,,normal,ogol
 2015-0206,Malavan,Hossein Kanaani,46,,normal,ogol
 2015-0207,Shahr Khodro,Igor Prahic,8,,penalti,transfermarkt
-2015-0207,Gostaresh Foolad,Magno Batista,16,,normal,transfermarkt
+2015-0207,Gostaresh Foolad,Magno,16,,normal,transfermarkt
 2015-0207,Shahr Khodro,Mehdi Nazari,18,,normal,transfermarkt
 2015-0209,Sepahan,Chimba,31,,normal,ogol
 2015-0209,Sepahan,Mehdi Sharifi,60,,normal,ogol
@@ -8593,7 +8593,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0152,Esteghlal,Omid Ebrahimi,28,,normal,ogol
 2016-0152,Esteghlal Ahvaz,Hamzeh Khaziravi,58,,penalti,ogol
 2016-0153,Esteghlal Khuzestan,Ashouri Ali,15,,penalti,ogol
-2016-0153,Tractor,Iranpuorian Mohammad,83,,penalti,ogol
+2016-0153,Tractor,Mohamad Iranpourian,83,,penalti,ogol
 2016-0154,Saipa,Milad Meydavoudi,60,,normal,ogol
 2016-0154,Saipa,Ali Zeinali,79,,normal,ogol
 2016-0154,Sepahan,Luciano Pereira Mendes,90,,normal,ogol
@@ -8629,16 +8629,16 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0173,Gostaresh Foolad,Hamidi Mohsen,15,,normal,ogol
 2016-0173,Gostaresh Foolad,Pimenta Leonardo,42,,normal,ogol
 2016-0173,Gostaresh Foolad,Pimenta Leonardo,50,,penalti,ogol
-2016-0173,Gostaresh Foolad,Jahan S.n.,79,,normal,ogol
+2016-0173,Gostaresh Foolad,Nariman Jahan,79,,normal,ogol
 2016-0174,Zob Ahan,Ahmad Amir Kadar,38,,normal,ogol
 2016-0175,Sepahan,Hossein Fazeli,6,,normal,ogol
 2016-0175,Sepahan,Luciano Pereira Mendes,8,,normal,ogol
 2016-0175,Saba Qom,Bagheri Farshid,11,,normal,ogol
 2016-0175,Saba Qom,Farid Karimi,59,,normal,ogol
 2016-0176,Persepolis,Ramin Rezaeian,13,,normal,ogol
-2016-0176,Tractor,Iranpuorian Mohammad,39,,normal,ogol
+2016-0176,Tractor,Mohamad Iranpourian,39,,normal,ogol
 2016-0177,Tractor,Kalantari Ayoub,8,,normal,ogol
-2016-0177,Tractor,Iranpuorian Mohammad,63,,penalti,ogol
+2016-0177,Tractor,Mohamad Iranpourian,63,,penalti,ogol
 2016-0177,Foolad,Sasan Ansari,66,,penalti,ogol
 2016-0177,Tractor,Al Shafie Khaled,90,,normal,ogol
 2016-0177,Foolad,Sasan Ansari,90,,penalti,ogol
@@ -8840,10 +8840,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0022,Esteghlal Khuzestan,Rahim Mehdi Zahivi,85,,penalti,ogol
 2017-0023,Naft Tehran,Iman Mobali,5,,normal,ogol
 2017-0023,Naft Tehran,Iman Mobali,22,,normal,ogol
-2017-0023,Naft Tehran,Ghazi Najafabadi,66,,normal,ogol
+2017-0023,Naft Tehran,Mohammad Ghazi,66,,normal,ogol
 2017-0024,Tractor,Edinho,23,,normal,ogol
 2017-0024,Tractor,Mohammad Ebrahimi,26,,normal,ogol
-2017-0024,Paykan,Amir Hossein Sadeghi,28,,normal,ogol
+2017-0024,Paykan,Amir Hossein Sadeghi,28,,normal,ogol
 2017-0024,Tractor,Karrar Jassim,51,,normal,ogol
 2017-0025,Tractor,Mohamad Iranpourian,29,,penalti,ogol
 2017-0025,Tractor,Mohamad Iranpourian,90,2,normal,ogol
@@ -8857,13 +8857,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0030,Naft Tehran,Iman Mobali,22,,normal,ogol
 2017-0030,Esteghlal Khuzestan,Ali Aashouri,36,,normal,ogol
 2017-0030,Esteghlal Khuzestan,Hassan Beit Saeed,75,,normal,ogol
-2017-0030,Naft Tehran,Ghazi Najafabadi,81,,normal,ogol
+2017-0030,Naft Tehran,Mohammad Ghazi,81,,normal,ogol
 2017-0031,Persepolis,Mehdi Taremi,42,,normal,ogol
 2017-0032,Siah Jamegan,Payam Malekian,14,,normal,ogol
 2017-0032,Foolad,Ayoub Vali,90,,penalti,ogol
 2017-0033,Siah Jamegan,Rohollah Seifollahi,90,,normal,ogol
 2017-0034,Naft Tehran,Igor Prahic,11,,normal,ogol
-2017-0034,Sanat Naft,Nassari Hakim,18,,normal,ogol
+2017-0034,Sanat Naft,Hakim Nasari,18,,normal,ogol
 2017-0034,Naft Tehran,Mohammad Ghazi,64,,normal,ogol
 2017-0037,Zob Ahan,Morteza Tabrizi,45,,normal,ogol
 2017-0037,Saba Qom,Ahmad Hasanzadeh,77,,normal,ogol
@@ -8876,7 +8876,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0040,Esteghlal,Kaveh Rezaei,7,,normal,transfermarkt
 2017-0040,Machine Sazi,Nariman Jahan,52,,normal,transfermarkt
 2017-0041,Siah Jamegan,Payam Malekian,44,,normal,ogol
-2017-0041,Saba Qom,Hassanzadeh Ahmad,57,,normal,ogol
+2017-0041,Saba Qom,Ahmad Hasanzadeh,57,,normal,ogol
 2017-0041,Saba Qom,Karim Eslami,86,,normal,ogol
 2017-0041,Siah Jamegan,Khanzadeh Mohammadreza,90,,normal,ogol
 2017-0042,Tractor,Mohamad Iranpourian,40,,penalti,ogol
@@ -8891,16 +8891,16 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0049,Tractor,Mohamad Iranpourian,3,,penalti,ogol
 2017-0049,Tractor,Farzad Hatami,58,,normal,ogol
 2017-0049,Tractor,Mehdi Kiani,90,,normal,ogol
-2017-0050,Saba Qom,Enayati Reza,44,,normal,ogol
+2017-0050,Saba Qom,Gholamreza Enayati,44,,normal,ogol
 2017-0051,Paykan,Godwin Mensha,75,,normal,ogol
 2017-0051,Paykan,Godwin Mensha,80,,normal,ogol
 2017-0051,Esteghlal Khuzestan,Hassan Beit Saeed,86,,normal,ogol
 2017-0051,Esteghlal Khuzestan,Hayrapetyan Levon,90,,contra,ogol
-2017-0051,Paykan,Amir Hossein Sadeghi,90,,normal,ogol
+2017-0051,Paykan,Amir Hossein Sadeghi,90,,normal,ogol
 2017-0052,Esteghlal,Omid Ebrahimi,43,,penalti,ogol
 2017-0052,Esteghlal,Ali Ghorbani,50,,normal,ogol
 2017-0052,Zob Ahan,Morteza Tabrizi,66,,normal,ogol
-2017-0054,Naft Tehran,Arsalan Motahari,15,,normal,transfermarkt
+2017-0054,Naft Tehran,Amir Motahari,15,,normal,transfermarkt
 2017-0054,Naft Tehran,Mohammad Ghazi,66,,normal,transfermarkt
 2017-0054,Machine Sazi,Payam Sadeghian,88,,penalti,transfermarkt
 2017-0055,Sanat Naft,Mohammad Shadkam,6,,normal,transfermarkt
@@ -8910,7 +8910,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0055,Shahr Khodro,Reza Nasehi,90,,normal,transfermarkt
 2017-0055,Shahr Khodro,Mohammad Alimardani,90,4,normal,transfermarkt
 2017-0056,Persepolis,Alishah Omid,15,,normal,ogol
-2017-0056,Sepahan,Hajsafi Ehsan,22,,normal,ogol
+2017-0056,Sepahan,Ehsan Haji Safi,22,,normal,ogol
 2017-0056,Persepolis,Mehdi Taremi,61,,normal,ogol
 2017-0056,Persepolis,Mehdi Taremi,74,,normal,ogol
 2017-0057,Paykan,Morteza Aghakhan,59,,normal,ogol
@@ -8922,7 +8922,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0058,Foolad,Sasan Ansari,42,,normal,ogol
 2017-0059,Esteghlal,Kaveh Rezaei,26,,normal,ogol
 2017-0060,Machine Sazi,Mehrdad Bayrami,30,,normal,transfermarkt
-2017-0060,Esteghlal Khuzestan,Aliasghar Ashouri,38,,normal,transfermarkt
+2017-0060,Esteghlal Khuzestan,Ali Aashouri,38,,normal,transfermarkt
 2017-0060,Esteghlal Khuzestan,Manu Fernández,56,,contra,transfermarkt
 2017-0060,Esteghlal Khuzestan,Salman Bahrani,76,,normal,transfermarkt
 2017-0062,Zob Ahan,Morteza Tabrizi,48,,normal,ogol
@@ -8940,8 +8940,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0066,Esteghlal Khuzestan,Rahim Mehdi Zahivi,35,,normal,ogol
 2017-0066,Persepolis,Farshad Ahmadzadeh,82,,normal,ogol
 2017-0067,Zob Ahan,Morteza Tabrizi,20,,normal,ogol
-2017-0067,Naft Tehran,Ghazi Najafabadi,88,,penalti,ogol
-2017-0067,Naft Tehran,Ghazi Najafabadi,90,,normal,ogol
+2017-0067,Naft Tehran,Mohammad Ghazi,88,,penalti,ogol
+2017-0067,Naft Tehran,Mohammad Ghazi,90,,normal,ogol
 2017-0069,Sepahan,Ehsan Haji Safi,10,,normal,ogol
 2017-0069,Sepahan,Jalaledin Alimohammadi,49,,normal,ogol
 2017-0069,Siah Jamegan,Abbas Asgari,73,,normal,ogol
@@ -8950,8 +8950,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0072,Sanat Naft,Hossein Baghlani,54,,penalti,transfermarkt
 2017-0072,Sanat Naft,Hakim Nasari,74,,normal,transfermarkt
 2017-0072,Sanat Naft,Mohammad Nosrati,89,,contra,transfermarkt
-2017-0073,Tractor,Edinho Luciano,41,,normal,ogol
-2017-0073,Tractor,Edinho Luciano,46,,normal,ogol
+2017-0073,Tractor,Edinho,41,,normal,ogol
+2017-0073,Tractor,Edinho,46,,normal,ogol
 2017-0074,Sepahan,Moussa Coulibaly,26,,normal,ogol
 2017-0074,Saipa,Hamed Shiri,90,,normal,ogol
 2017-0075,Shahr Khodro,Mohsen Yousefi,18,,normal,transfermarkt
@@ -8975,7 +8975,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0080,Zob Ahan,Ehsan Pahlevan,90,,normal,ogol
 2017-0081,Foolad,Sasan Ansari,19,,penalti,ogol
 2017-0081,Sepahan,Moussa Coulibaly,34,,normal,ogol
-2017-0082,Naft Tehran,Ghazi Najafabadi,25,,penalti,ogol
+2017-0082,Naft Tehran,Mohammad Ghazi,25,,penalti,ogol
 2017-0082,Naft Tehran,Arash Rezavand,45,,normal,ogol
 2017-0085,Shahr Khodro,Moein Abbasian,20,,normal,transfermarkt
 2017-0086,Tractor,Mohammad Ebrahimi,55,,normal,ogol
@@ -9003,7 +9003,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0092,Naft Tehran,Abbas Bouazar,90,,normal,ogol
 2017-0093,Tractor,Farzad Hatami,38,,normal,transfermarkt
 2017-0093,Shahr Khodro,Mohsen Yousefi,62,,normal,transfermarkt
-2017-0094,Sanat Naft,Jabirah Reza,45,,normal,ogol
+2017-0094,Sanat Naft,Reza Jabireh,45,,normal,ogol
 2017-0095,Zob Ahan,Morteza Tabrizi,24,,normal,ogol
 2017-0095,Zob Ahan,Morteza Tabrizi,60,,normal,ogol
 2017-0095,Zob Ahan,Morteza Tabrizi,84,,normal,ogol
@@ -9078,7 +9078,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0129,Sanat Naft,Ali Abdollahzadeh,86,,normal,transfermarkt
 2017-0130,Saba Qom,Omid Jahanbakhsh,82,,normal,transfermarkt
 2017-0131,Esteghlal Khuzestan,Hassan Beit Saeed,68,,normal,transfermarkt
-2017-0131,Esteghlal Khuzestan,Aliasghar Ashouri,83,,normal,transfermarkt
+2017-0131,Esteghlal Khuzestan,Ali Aashouri,83,,normal,transfermarkt
 2017-0131,Esteghlal,Kaveh Rezaei,87,,normal,transfermarkt
 2017-0132,Naft Tehran,Tohid Gholami,28,,normal,transfermarkt
 2017-0132,Sepahan,Masoud Hassanzadeh,64,,normal,transfermarkt
@@ -9136,7 +9136,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0163,Siah Jamegan,Mohsen Azarbad,63,,normal,transfermarkt
 2017-0163,Saba Qom,Mehrdad Bayrami,82,,normal,transfermarkt
 2017-0164,Esteghlal Khuzestan,Mohammad Tayebi,4,,normal,transfermarkt
-2017-0165,Naft Tehran,Arsalan Motahari,25,,normal,transfermarkt
+2017-0165,Naft Tehran,Amir Motahari,25,,normal,transfermarkt
 2017-0165,Naft Tehran,Igor Prahic,57,,normal,transfermarkt
 2017-0165,Paykan,Sadegh Barani,79,,normal,transfermarkt
 2017-0166,Machine Sazi,Hossein Ebrahimi,37,,normal,transfermarkt
@@ -9251,7 +9251,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0216,Esteghlal,Omid Ebrahimi,18,,penalti,transfermarkt
 2017-0216,Saba Qom,Keyvan Amraei,28,,normal,transfermarkt
 2017-0216,Esteghlal,Omid Ebrahimi,87,,normal,transfermarkt
-2017-0217,Persepolis,Kamal Kamyabinia,51,,normal,transfermarkt
+2017-0217,Persepolis,Kamaleddin Kamyabinia,51,,normal,transfermarkt
 2017-0217,Persepolis,Ali Alipour,68,,normal,transfermarkt
 2017-0217,Persepolis,Mehdi Taremi,70,,normal,transfermarkt
 2017-0217,Persepolis,Farshad Ahmadzadeh,89,,normal,transfermarkt
@@ -9296,8 +9296,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0235,Paykan,Mehdi Shiri,90,3,penalti,transfermarkt
 2017-0236,Gostaresh Foolad,Chimba,38,,normal,transfermarkt
 2017-0237,Saba Qom,Meysam Majidi,37,,penalti,transfermarkt
-2017-0237,Esteghlal Khuzestan,Aliasghar Ashouri,45,1,normal,transfermarkt
-2017-0237,Esteghlal Khuzestan,Aliasghar Ashouri,88,,normal,transfermarkt
+2017-0237,Esteghlal Khuzestan,Ali Aashouri,45,1,normal,transfermarkt
+2017-0237,Esteghlal Khuzestan,Ali Aashouri,88,,normal,transfermarkt
 2017-0238,Saipa,Jafari Reza,90,4,normal,transfermarkt
 2017-0239,Tractor,Edinho,90,3,normal,transfermarkt
 2017-0240,Zob Ahan,Mehdi Rajabzadeh,10,,penalti,transfermarkt
@@ -9521,7 +9521,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0099,Sepidrood,Hossein Ebrahimi,40,,penalti,ogol
 2018-0100,Persepolis,Shayan Mosleh,90,6,normal,ogol
 2018-0101,Saipa,Mohammad Abbaszadeh,5,,normal,ogol
-2018-0102,Foolad,Aliasghar Ashouri,85,,normal,transfermarkt
+2018-0102,Foolad,Ali Aashouri,85,,normal,transfermarkt
 2018-0103,Esteghlal,Farshid Esmaeili,63,,normal,ogol
 2018-0103,Esteghlal,Farshid Esmaeili,86,,normal,ogol
 2018-0104,Gostaresh Foolad,Nariman Jahan,10,,normal,ogol
@@ -9819,7 +9819,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0001,Saipa,Arash Rezavand,90,4,normal,ogol
 2019-0002,Zob Ahan,Hernandez Eddie,16,,normal,ogol
 2019-0003,Persepolis,Ali Alipour,9,,penalti,ogol
-2019-0004,Foolad,Hassan Beyt Saeed,5,,normal,transfermarkt
+2019-0004,Foolad,Hasan Beytsaeid,5,,normal,transfermarkt
 2019-0004,Pars Jonoubi Jam,Majid Aliyari,21,,normal,transfermarkt
 2019-0004,Foolad,Mojtaba Lotfi,86,,contra,transfermarkt
 2019-0005,Machine Sazi,Mohsen Yousefi,12,,normal,transfermarkt
@@ -9830,9 +9830,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0010,Paykan,Omid Khaledi,63,,contra,transfermarkt
 2019-0010,Paykan,Mahan Rahmani,90,2,normal,transfermarkt
 2019-0011,Zob Ahan,Habibzadeh Reza,24,,normal,ogol
-2019-0011,Esteghlal,Ghafouri Vouria,43,,normal,ogol
+2019-0011,Esteghlal,Voria Ghafouri,43,,normal,ogol
 2019-0011,Zob Ahan,Hernandez Gabriel,45,,normal,ogol
-2019-0011,Esteghlal,Ghafouri Vouria,55,,normal,ogol
+2019-0011,Esteghlal,Voria Ghafouri,55,,normal,ogol
 2019-0012,Esteghlal Khuzestan,Vahid Kheshtan,24,,normal,transfermarkt
 2019-0012,Shahr Khodro,Amin Ghaseminejad,90,2,normal,transfermarkt
 2019-0012,Shahr Khodro,Younes Shakeri,90,4,normal,transfermarkt
@@ -9861,7 +9861,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0025,Shahr Khodro,Hossein Mehraban,31,,normal,transfermarkt
 2019-0025,Shahr Khodro,Younes Shakeri,77,,normal,transfermarkt
 2019-0026,Machine Sazi,Peyman Babaei,36,,normal,transfermarkt
-2019-0026,Paykan,Issa Alkasir,79,,normal,transfermarkt
+2019-0026,Paykan,Isa Al Khatir,79,,normal,transfermarkt
 2019-0027,Pars Jonoubi Jam,Armin Sohrabian,13,,normal,ogol
 2019-0028,Nassaji Mazandaran,Abbaszadeh Mohammad,10,,normal,ogol
 2019-0028,Foolad,Hamed Lak,69,,normal,ogol
@@ -9943,7 +9943,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0065,Shahr Khodro,Mohammadreza Khalatbari,79,,normal,transfermarkt
 2019-0066,Saipa,Ali Dashti,7,,normal,transfermarkt
 2019-0066,Esteghlal,Mohammad Daneshgar,23,,normal,transfermarkt
-2019-0066,Esteghlal,Ghafouri Vouria,81,,penalti,transfermarkt
+2019-0066,Esteghlal,Voria Ghafouri,81,,penalti,transfermarkt
 2019-0067,Naft Masjed Soleyman,Farshad Janfaza,43,,normal,transfermarkt
 2019-0067,Machine Sazi,Reza Khaleghifar,90,,normal,transfermarkt
 2019-0069,Nassaji Mazandaran,Sajjad Ashouri,10,,normal,transfermarkt
@@ -9967,7 +9967,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0077,Sanat Naft,Akbar Imani,28,,normal,transfermarkt
 2019-0077,Pars Jonoubi Jam,Mohsen Bengar,33,,normal,transfermarkt
 2019-0077,Sanat Naft,Reza Jabireh,79,,normal,transfermarkt
-2019-0079,Persepolis,Kamal Kamyabinia,15,,normal,transfermarkt
+2019-0079,Persepolis,Kamaleddin Kamyabinia,15,,normal,transfermarkt
 2019-0079,Saipa,Mohammadreza Soleimani,87,,normal,transfermarkt
 2019-0080,Naft Masjed Soleyman,Hossein Doustdar,47,,normal,transfermarkt
 2019-0080,Esteghlal Khuzestan,Vahid Kheshtan,74,,normal,transfermarkt
@@ -10064,11 +10064,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0128,Esteghlal,Morteza Tabrizi,16,,normal,transfermarkt
 2019-0128,Esteghlal,Milad Zakipour,58,,normal,transfermarkt
 2019-0128,Esteghlal,Esmael Goncalves,83,,normal,transfermarkt
-2019-0128,Esteghlal,Ghafouri Vouria,90,2,normal,transfermarkt
+2019-0128,Esteghlal,Voria Ghafouri,90,2,normal,transfermarkt
 2019-0129,Machine Sazi,Ahmadreza Zendehrouh,46,,normal,transfermarkt
 2019-0130,Foolad,Mehdi Zobeidi,25,,normal,transfermarkt
 2019-0130,Foolad,Luciano Pereira,45,,penalti,transfermarkt
-2019-0130,Persepolis,Kamal Kamyabinia,85,,normal,transfermarkt
+2019-0130,Persepolis,Kamaleddin Kamyabinia,85,,normal,transfermarkt
 2019-0131,Shahr Khodro,Mohammadmehdi Mehdikhani,19,,normal,transfermarkt
 2019-0132,Tractor,Giorgi Gvelesiani,17,,contra,transfermarkt
 2019-0132,Nassaji Mazandaran,Rahman Jafari,73,,normal,transfermarkt
@@ -10128,7 +10128,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0166,Tractor,Anthony Stokes,21,,normal,transfermarkt
 2019-0167,Saipa,Amirhossein Hosseinzadeh,87,,normal,ogol
 2019-0168,Sepahan,Kiros,69,,penalti,ogol
-2019-0168,Foolad,Hassan Beyt Saeed,81,,normal,ogol
+2019-0168,Foolad,Hasan Beytsaeid,81,,normal,ogol
 2019-0169,Machine Sazi,Farshad Salarvand,64,,normal,ogol
 2019-0170,Persepolis,Ali Alipour,10,,normal,ogol
 2019-0170,Persepolis,Ahmed Nourollahi,31,,normal,ogol
@@ -10219,7 +10219,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0211,Sepidrood,Mohammad Bolboli,75,,normal,ogol
 2019-0212,Zob Ahan,Vahid Mohammadzadeh,17,,penalti,ogol
 2019-0212,Zob Ahan,Mehran Derakhshan,90,,normal,ogol
-2019-0214,Sanat Naft,Taleb Reykani,21,,normal,ogol
+2019-0214,Sanat Naft,Taleb Rikani,21,,normal,ogol
 2019-0214,Naft Masjed Soleyman,Hakim Nasari,54,,penalti,ogol
 2019-0214,Sanat Naft,Mohammad Ghoreishi,89,,normal,ogol
 2019-0214,Sanat Naft,Reza Jabireh,90,,normal,ogol
@@ -10417,7 +10417,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0061,Foolad,Ahmad Abdollahzadeh,87,,normal,transfermarkt
 2020-0062,Sanat Naft,Issa Alekasir,20,,normal,transfermarkt
 2020-0062,Sanat Naft,Mohammad Ghoreishi,53,,normal,transfermarkt
-2020-0062,Tractor,Mohammadreza Azadi,82,,normal,transfermarkt
+2020-0062,Tractor,Reza Azadi,82,,normal,transfermarkt
 2020-0063,Esteghlal,Ali Karimi,28,,normal,ogol
 2020-0063,Esteghlal,Mehdi Ghaedi,45,,normal,ogol
 2020-0068,Sepahan,Reza Mirzaei,38,,normal,ogol
@@ -10482,7 +10482,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0100,Machine Sazi,Ahmad Zendehrooh,53,,normal,ogol
 2020-0101,Foolad,Ayub Vali,12,,normal,ogol
 2020-0102,Zob Ahan,Mohammadreza Khalatbari,42,,normal,transfermarkt
-2020-0102,Zob Ahan,Arsalan Motahari,62,,normal,transfermarkt
+2020-0102,Zob Ahan,Amir Motahari,62,,normal,transfermarkt
 2020-0103,Esteghlal,Mehdi Ghaedi,9,,normal,transfermarkt
 2020-0103,Paykan,Faraz Emamali,33,,normal,transfermarkt
 2020-0103,Esteghlal,Voria Ghafouri,59,,normal,transfermarkt
@@ -10618,7 +10618,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0157,Shahr Khodro,Mohammad Moradmand,90,2,normal,ogol
 2020-0158,Esteghlal,Mohammad Daneshgar,29,,normal,ogol
 2020-0158,Zob Ahan,Darko Bjedov,49,,normal,ogol
-2020-0158,Esteghlal,Vouria Ghafoori,52,,penalti,ogol
+2020-0158,Esteghlal,Voria Ghafouri,52,,penalti,ogol
 2020-0160,Nassaji Mazandaran,Mehdi Nazari,37,,normal,ogol
 2020-0160,Nassaji Mazandaran,Mohammad Miri,49,,normal,ogol
 2020-0160,Nassaji Mazandaran,Ali Shojaei,71,,normal,ogol
@@ -11043,7 +11043,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0128,Foolad,Ayanda Patosi,15,,normal,ogol
 2021-0131,Shahr Khodro,Mehrdad Bayrami,8,,normal,ogol
 2021-0131,Shahr Khodro,Ahmad Aljabouri,85,,normal,ogol
-2021-0133,Nassaji Mazandaran,Mahmoud Ghaed Rahmati,12,,normal,transfermarkt
+2021-0133,Nassaji Mazandaran,Mahmoud G. Rahmati,12,,normal,transfermarkt
 2021-0133,Tractor,Mohammad Abbaszadeh,22,,normal,transfermarkt
 2021-0133,Tractor,Meysam Teymouri,45,,normal,transfermarkt
 2021-0134,Sepahan,Mohammad Mohebi,15,,normal,ogol
@@ -11618,7 +11618,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0209,Havadar,Mohammad Mohammadi,48,,normal,ogol
 2022-0210,Paykan,Ebrahim Salehi,76,,normal,ogol
 2022-0210,Shahr Khodro,Abolfazl Akashe,88,,normal,ogol
-2022-0211,Nassaji Mazandaran,Abdolkarim Eslami,39,,normal,transfermarkt
+2022-0211,Nassaji Mazandaran,Karim Eslami,39,,normal,transfermarkt
 2022-0211,Naft Masjed Soleyman,Amin Assadi,90,1,normal,transfermarkt
 2022-0212,Gol Gohar,Amin Pourali,57,,normal,ogol
 2022-0212,Gol Gohar,Farshid Bagheri,74,,normal,ogol
@@ -11853,7 +11853,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0095,Tractor,Mohammadreza Abbasi,45,1,normal,ogol
 2023-0096,Persepolis,Giorgi Gvelesiani,16,,normal,transfermarkt
 2023-0096,Esteghlal,Roozbeh Cheshmi,30,,normal,transfermarkt
-2023-0096,Esteghlal,Arsalan Motahari,50,,normal,transfermarkt
+2023-0096,Esteghlal,Amir Motahari,50,,normal,transfermarkt
 2023-0096,Persepolis,Giorgi Gvelesiani,89,,normal,transfermarkt
 2023-0097,Havadar,Saeb Mohebi,8,,normal,transfermarkt
 2023-0097,Nassaji Mazandaran,Hamed Shiri,67,,normal,transfermarkt
@@ -11937,7 +11937,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0143,Esteghlal,Mehdi Ghaedi,73,,normal,ogol
 2023-0143,Mes Kerman,Aref Rostami,90,7,normal,ogol
 2023-0144,Havadar,Ezzatollah Pourghaz,62,,normal,ogol
-2023-0145,Aluminium Arak,Mohammad Azadi,22,,normal,ogol
+2023-0145,Aluminium Arak,Reza Azadi,22,,normal,ogol
 2023-0145,Aluminium Arak,Hansel Zapata,51,,normal,ogol
 2023-0145,Mes Rafsanjan,Godwin Mensah,60,,normal,ogol
 2023-0146,Nassaji Mazandaran,Hamed Shiri,49,,penalti,ogol
@@ -12178,7 +12178,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0012,Havadar,Babak Moradi,57,,normal,ogol
 2024-0012,Havadar,Amin Ghaseminejad,72,,normal,ogol
 2024-0012,Shams Azar,Rahman Jafari,87,,normal,ogol
-2024-0013,Nassaji Mazandaran,Mohammad Azadi,36,,normal,ogol
+2024-0013,Nassaji Mazandaran,Reza Azadi,36,,normal,ogol
 2024-0013,Mes Rafsanjan,Abolhassan Jafari,48,,normal,ogol
 2024-0014,Sepahan,Reza Asadi,52,,penalti,ogol
 2024-0014,Sepahan,Shahriar Moghanlou,65,,normal,ogol
@@ -12277,7 +12277,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0056,Mes Rafsanjan,Chimba,59,,normal,ogol
 2024-0057,Esteghlal Khuzestan,Javad Aghaeipour,45,1,normal,ogol
 2024-0057,Sanat Naft,Ahmad Shariatzadeh,86,,normal,ogol
-2024-0058,Nassaji Mazandaran,Mohammad Azadi,49,,normal,ogol
+2024-0058,Nassaji Mazandaran,Reza Azadi,49,,normal,ogol
 2024-0058,Sepahan,Mohammad Daneshgar,66,,normal,ogol
 2024-0060,Aluminium Arak,Mehran Mousavi,66,,normal,ogol
 2024-0060,Zob Ahan,Mehrdad Rezaei,90,,normal,ogol
@@ -12353,7 +12353,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0093,Foolad,Adel Arghand,30,,normal,ogol
 2024-0093,Sepahan,Kaveh Rezaei,67,,normal,ogol
 2024-0094,Shams Azar,Amirmasoud Sarabadani,11,,normal,ogol
-2024-0094,Nassaji Mazandaran,Mohammad Azadi,49,,normal,ogol
+2024-0094,Nassaji Mazandaran,Reza Azadi,49,,normal,ogol
 2024-0094,Shams Azar,Rahman Jafari,63,,normal,ogol
 2024-0095,Malavan,Pedram Ghazipour,35,,normal,transfermarkt
 2024-0095,Malavan,Pedram Ghazipour,41,,normal,transfermarkt
@@ -12571,7 +12571,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0193,Shams Azar,Hossein Goudarzi,90,1,normal,ogol
 2024-0194,Sanat Naft,Taleb Rikani,20,,penalti,transfermarkt
 2024-0194,Havadar,Daryoush Shojaeian,25,,normal,transfermarkt
-2024-0194,Havadar,Abdolkarim Eslami,28,,normal,transfermarkt
+2024-0194,Havadar,Karim Eslami,28,,normal,transfermarkt
 2024-0196,Gol Gohar,Saeid Saharkhizan,28,,normal,transfermarkt
 2024-0196,Mes Rafsanjan,Farshid Bagheri,61,,normal,transfermarkt
 2024-0197,Nassaji Mazandaran,Mansour Bagheri,4,,normal,ogol
@@ -12848,7 +12848,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0091,Foolad,Mohammad Mohammadi,46,,normal,ogol
 2025-0092,Mes Rafsanjan,Jalaledin Alimohammadi,55,,normal,transfermarkt
 2025-0092,Havadar,Mohammadhossein Zavari,90,4,normal,transfermarkt
-2025-0094,Sepahan,Mohammadamin Hazbavi,16,,normal,transfermarkt
+2025-0094,Sepahan,Amin Hazbavi,16,,normal,transfermarkt
 2025-0094,Persepolis,Mohammad Khodabandelou,25,,normal,transfermarkt
 2025-0094,Sepahan,Mehdi Limouchi,71,,normal,transfermarkt
 2025-0095,Tractor,Amirhossein Hosseinzadeh,37,,normal,ogol

@@ -126,6 +126,7 @@ def gols(fim: int, jogos: list[dict]) -> dict[int, list[dict]]:
         if g is not None:
             saida[id(j)] = g
     unificar(saida)
+    mesmo_jogador(fim, saida)
     return saida
 
 
@@ -153,12 +154,72 @@ def _mesmo(a: str, b: str) -> bool:
 APELIDO = {("Foolad", "Chimba"): "Luciano Pereira"}
 
 
+# RC5-326 (revisão de 26/12/2026): o mesmo jogador com 2 nomes no mesmo clube e temporada, que a junção automática
+# (unificar) não pega: (fim da temporada, clube, nome depois do unificar) -> nome do ogol. Só os casos claros: o mesmo id
+# de jogador no ogol (Azadi 618046, Ghazi 114233, Kamyabinia 110471/505622, Ghafouri 121601, Nasari 307708, Ashouri
+# 525281, Rahmati 618018, Eslami 319645, Hazbavi 950752), o cabeçalho do ogol com o outro nome no mesmo gol do
+# transfermarkt (Magno, Beytsaeid, Al Khatir, Reza Azadi 2019/20, Karim Eslami 2023/24) ou o nome do cabeçalho do ogol
+# sem página de jogador e na ordem trocada ("Nassari Hakim"), que passa ao nome da página do ogol ou, sem ela, ao do
+# transfermarkt ("Ghafouri Vouria" de 2018/19, já junto pelo unificar, passa a Voria Ghafouri, id 121601). "Jahan S.n."
+# (cabeçalho do ogol, 2016-0173) é o Nariman Jahan da escalação da mesma ficha (79').
+_MJ = {
+    2015: {"Gostaresh Foolad": {"Magno Batista": "Magno"}},
+    2016: {"Tractor": {"Iranpuorian Mohammad": "Mohamad Iranpourian"},
+           "Gostaresh Foolad": {"Jahan S.n.": "Nariman Jahan"}},
+    2017: {"Naft Tehran": {"Ghazi Najafabadi": "Mohammad Ghazi", "Arsalan Motahari": "Amir Motahari"},
+           "Persepolis": {"Kamal Kamyabinia": "Kamaleddin Kamyabinia"},
+           "Saba Qom": {"Enayati Reza": "Gholamreza Enayati", "Hassanzadeh Ahmad": "Ahmad Hasanzadeh"},
+           "Sanat Naft": {"Nassari Hakim": "Hakim Nasari", "Jabirah Reza": "Reza Jabireh"},
+           "Sepahan": {"Hajsafi Ehsan": "Ehsan Haji Safi"},
+           "Tractor": {"Edinho Luciano": "Edinho"},
+           "Esteghlal Khuzestan": {"Aliasghar Ashouri": "Ali Aashouri"}},
+    2018: {"Foolad": {"Aliasghar Ashouri": "Ali Aashouri"}},
+    2019: {"Persepolis": {"Kamal Kamyabinia": "Kamaleddin Kamyabinia"},
+           "Sanat Naft": {"Taleb Reykani": "Taleb Rikani"},
+           "Foolad": {"Hassan Beyt Saeed": "Hasan Beytsaeid"},
+           "Paykan": {"Issa Alkasir": "Isa Al Khatir"},
+           "Esteghlal": {"Ghafouri Vouria": "Voria Ghafouri"}},
+    2020: {"Tractor": {"Mohammadreza Azadi": "Reza Azadi"},
+           "Zob Ahan": {"Arsalan Motahari": "Amir Motahari"},
+           "Esteghlal": {"Vouria Ghafoori": "Voria Ghafouri"}},
+    2021: {"Nassaji Mazandaran": {"Mahmoud Ghaed Rahmati": "Mahmoud G. Rahmati"}},
+    2022: {"Nassaji Mazandaran": {"Abdolkarim Eslami": "Karim Eslami"}},
+    2023: {"Esteghlal": {"Arsalan Motahari": "Amir Motahari"},
+           "Aluminium Arak": {"Mohammad Azadi": "Reza Azadi"}},
+    2024: {"Havadar": {"Abdolkarim Eslami": "Karim Eslami"},
+           "Nassaji Mazandaran": {"Mohammad Azadi": "Reza Azadi"}},
+    2025: {"Sepahan": {"Mohammadamin Hazbavi": "Amin Hazbavi"}},
+}
+USADOS_MJ: set = set()
+
+
+def mesmo_jogador(fim: int, saida: dict[int, list[dict]]) -> int:
+    """Aplica _MJ (RC5-326) depois do unificar; devolve quantos gols mudaram de nome."""
+    troca = _MJ.get(fim, {})
+    mudou = 0
+    for g in saida.values():
+        for x in g:
+            novo = troca.get(x["clube"], {}).get(x["jogador"])
+            if novo:
+                USADOS_MJ.add((fim, x["clube"], x["jogador"]))
+                x["jogador"] = novo
+                mudou += 1
+    return mudou
+
+
+def mj_sem_gol() -> list[tuple]:
+    """Entradas de _MJ que não acharam gol (para o aviso do importar.py)."""
+    return sorted({(f, c, n) for f, cs in _MJ.items() for c, ns in cs.items() for n in ns} - USADOS_MJ)
+
+
 def unificar(saida: dict[int, list[dict]]) -> int:
     """Na mesma temporada e no mesmo clube, a grafia menos usada de um jogador passa à mais usada (o ogol e o
     transfermarkt escrevem os nomes de jeitos diferentes; sem isso a soma do artilheiro se parte). Devolve quantos gols
     mudaram de grafia."""
     for g in saida.values():
         for x in g:
+            # espaço não separável no cabeçalho do ogol ("Amir&nbsp;Hossein Sadeghi", 2016/17, fichas 5063972 e 5063998)
+            x["jogador"] = x["jogador"].replace(chr(160), " ")
             x["jogador"] = APELIDO.get((x["clube"], x["jogador"]), x["jogador"])
     conta = collections.Counter((x["clube"], x["jogador"]) for g in saida.values() for x in g)
     por_clube = collections.defaultdict(list)
