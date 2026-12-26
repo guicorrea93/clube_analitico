@@ -1529,8 +1529,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-0070,1997,2º Turno,Grupo A,3,1997-05-11,,Comercial-AL,CSA,1,1,,,,,,,RSSSF Brasil,ogol:9605200,,
 1997-0071,1997,2º Turno,Grupo A,3,1997-05-11,,Miguelense,Dínamo EC-AL,0,0,,,,,,,RSSSF Brasil,ogol:9605201,,
 1997-0072,1997,2º Turno,Grupo A,4,1997-05-18,,Zumbi,Dínamo EC-AL,7,1,,,,,,,RSSSF Brasil,ogol:9605205,,
-1997-0073,1997,2º Turno,Grupo A,,1997-05-18,,CSA,Miguelense,3,3,,,,,,,RSSSF Brasil,ogol:9605208,,Round 4
-1997-0074,1997,2º Turno,Grupo A,,1997-05-18,,Dínamo EC-AL,Comercial-AL,1,0,,,,,,,RSSSF Brasil,ogol:9605209,,Round 5
+1997-0073,1997,2º Turno,Grupo A,,1997-05-21,,CSA,Miguelense,3,3,,,,,,,RSSSF Brasil,ogol:9605208,,Round 4
+1997-0074,1997,2º Turno,Grupo A,,1997-05-21,,Dínamo EC-AL,Comercial-AL,1,0,,,,,,,RSSSF Brasil,ogol:9605209,,Round 5
 1997-0075,1997,2º Turno,Grupo A,5,1997-05-25,,Zumbi,Miguelense,2,2,,,,,,,RSSSF Brasil,ogol:9605210,,
 1997-0076,1997,2º Turno,Grupo A,4,1997-08-14,,Miguelense,Zumbi,3,3,,,,,,,RSSSF Brasil,ogol:9605677,,
 1997-0077,1997,2º Turno,Grupo A,1,1997-08-17,,CSA,Dínamo EC-AL,2,0,,,,,,,RSSSF Brasil,ogol:9605667,,
@@ -1543,7 +1543,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-0084,1997,2º Turno,Grupo B,1,1997-04-27,,Capela,São Domingos,0,1,,,,,,,RSSSF Brasil,ogol:9605196,,
 1997-0085,1997,2º Turno,Grupo B,2,1997-05-04,,São Domingos,CRB,1,4,,,,,,,RSSSF Brasil,ogol:9605199,,
 1997-0086,1997,2º Turno,Grupo B,3,1997-05-11,,CRB,Capela,1,2,,,,,,,RSSSF Brasil,ogol:9605202,,
-1997-0087,1997,2º Turno,Grupo B,,1997-05-11,,ASA,Capela,3,1,,,,,,,RSSSF Brasil,ogol:9605204,,
+1997-0087,1997,2º Turno,Grupo B,,1997-05-14,,ASA,Capela,3,1,,,,,,,RSSSF Brasil,ogol:9605204,,
 1997-0088,1997,2º Turno,Grupo B,4,1997-05-18,,ASA,CRB,3,2,,,,,,,RSSSF Brasil,ogol:9605206,,
 1997-0089,1997,2º Turno,Grupo B,5,1997-05-25,,São Domingos,ASA,1,1,,,,,,,RSSSF Brasil,ogol:9605211,,
 1997-0090,1997,2º Turno,Grupo B,1,1997-08-14,,São Domingos,Capela,1,0,,,,,,,RSSSF Brasil,ogol:9605666,,

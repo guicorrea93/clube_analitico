@@ -1327,6 +1327,8 @@ OBS_EDICAO: dict[str, list[str]] = {
              "entre ABC e América)"],
     "1926": ["título dividido entre América e ABC (D-180, D-07): Campeões do Futebol e Wikipédia en (\"tie for champion\"); "
              "a lista da RSSSF e o Futebol Nacional dão o América campeão e o ABC vice"],
+    "1956": ["vice: o ABC, 2º na tabela da página e na lista da RSSSF; o Futebol Nacional dá o vice dividido entre ABC e "
+             "Riachuelo, e a Bola n@ Área e o Campeões do Futebol dão o Riachuelo (BRRN1-012)"],
     "1998": ["vice: o América, 2º da fase decisiva (o ABC ganhou os dois turnos; D-181, D-56c); a lista da RSSSF e o "
              "Futebol Nacional dão o Baraúnas"],
     "2000": ["vice: o São Gonçalo, 2º do quadrangular final do 2º turno (o ABC ganhou os dois turnos; D-181, D-56c); a "

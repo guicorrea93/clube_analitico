@@ -23,6 +23,14 @@ from rsssf_to1 import rsssf
 # temporada -> fonte
 CONTAGEM_CONFERIDA: dict[str, str] = {}
 
+def _ano_fim(ano, ps) -> int:
+    """Ano do último jogo da edição, até o ano seguinte (o campeonato que termina em janeiro: Maranhense 1978, com
+    jogos até maio de 1979; BRMA1-012); sem jogos com data, o ano da temporada."""
+    a0 = int(str(ano)[:4])
+    anos = [int(p.data[:4]) for p in ps if (p.data or "")[:4].isdigit()]
+    return max([a for a in anos if a0 <= a <= a0 + 1] or [a0])
+
+
 def _csv(arquivo: str, cabecalho: list[str], linhas: list[list]) -> None:
     PACOTE.mkdir(parents=True, exist_ok=True)
     with open(PACOTE / arquivo, "w", encoding="utf-8", newline="") as f:
@@ -217,7 +225,7 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
         # título dividido (D-07): o outro campeão na coluna co_campeao (formato do agente 1, 23/11); depois do pódio das
         # edições sem jogos (1938)
         co_campeao = " / ".join(n for n in CAMPEOES_DIVIDIDOS.get(str(ano), []) if n != nome_campeao)
-        linhas_e.append([str(ano), int(str(ano)[:4]), int(str(ano)[:4]), NOME_OFICIAL.get(ano, NOME_PADRAO), num_clubes, pontos_vitoria(ano),
+        linhas_e.append([str(ano), int(str(ano)[:4]), _ano_fim(ano, ps), NOME_OFICIAL.get(ano, NOME_PADRAO), num_clubes, pontos_vitoria(ano),
                          formato(desenho) if ps else "", nome_campeao, vice, co_campeao, fontes, "; ".join(obs),
                          "não" if str(ano) in NAO_OFICIAIS else ""])
         ng = sum((p.gm or 0) + (p.gv or 0) for p in ps)

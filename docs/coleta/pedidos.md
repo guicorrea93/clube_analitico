@@ -3780,4 +3780,77 @@ própria, pelos achados da revisão:
 
 Se algum deve voltar, é só dizer.
 
+**26/12: o Guilherme confirmou os 7 vices** (ficam como estão). O recado dos 17 altos já foi à revisão.
+
 **Agente 1:** recarregar AC, DF, PI e RN (depois da reconferência). **Revisão:** os 17 ids acima ficam para reconferir.
+
+
+## Parecer da revisão de 23/12 (13 estaduais): médios e baixos, lote 1 (RN, PB e MA) — 26/12/2026
+
+Ordem do Guilherme de 25/12, 2º item: os médios e baixos do recado de 23/12, em lotes por estado. Lote 1: Potiguar,
+Paraibano e Maranhense, com as decisões D-182 a D-185. Nenhuma mudança de campeão ou vice sem decisão D-.
+
+**Potiguar (`bra-rn-1`)**
+
+| id | situação | como está no pacote |
+|---|---|---|
+| BRRN1-001 a 003 | altos (`dfd9b513`) | |
+| BRRN1-004 | feito (parte 4) | conferido: 2006 com as datas da RSSSF (rodadas 2 e 3 em 01 e 05/02); 2007 quartas de ida em 28/03 |
+| BRRN1-005 | feito | 2012 sem a semifinal repetida, e com o mando e o placar do ogol e da Bola (ABC 1-2 América; a página troca os clubes); 2001 sem o jogo repetido; as finais de cada turno na fase delas ("1º Turno - Final") |
+| BRRN1-006 | feito (parte 4) | 2001 sem datas de 2002 |
+| BRRN1-007 | feito | 1993 e 1999 com as finais dos turnos ("Stage finals", "First Stage / Final") à parte da final do campeonato; o mesmo em 2001, 2003, 2008, 2010, 2011 e 2012 (os 2º turnos de 2010 e 2011 estavam dentro da final do 1º) e a final do campeonato à parte em 1991, 1994 e 1996 ("LEAGUE FINALS") |
+| BRRN1-008 | feito | 1997: o jogo adiado é de 01/07 (leitor comum: a data no título "Postponed Match Round 2 [Jul 1]"; mudou também AL 1997, 3 jogos, e MT 1997, 1) |
+| BRRN1-009 | em parte | duas fontes de fora contra a página, com nota: 2002 São Gonçalo 1-1 Coríntians (05/06), 2008 Potyguar Seridoense 2-1 Alecrim e 2012 (BRRN1-005). Ficam como a página: 2004 América 5-0 Coríntians e 2006 São Gonçalo 3-0 Macau e Baraúnas 4-1 Alecrim (a página traz os autores de todos os gols); 2005 ASSU 4-1 Potiguar e 2010 Potiguar 2-2 América (fontes empatadas: o Futebol Nacional dá 4-1 e o ogol 2-2, como a página); 2012 América 4-1 Alecrim (só a Bola contra; o ogol dá 4-1); 2014 ABC 4-1 Coríntians (só o ogol contra; Bola e Futebol Nacional dão 4-1); 1999 Pauferrense 6-2 América (só o Futebol Nacional contra); 2005 Coríntians 5-1 Pauferrense (ogol e Bola dão 5-1) |
+| BRRN1-010 | feito | sem artilheiro em 1943, 1952, 1955, 1978, 1995 e 2013 (D-75), com o que a RSSSF e o Futebol Nacional dão na observação |
+| BRRN1-011 | D-182 A | Santa Cruz e Força e Luz antigos separados dos de hoje (como estava) |
+| BRRN1-012 | não é erro (a revisão) | 1956 com a nota do vice dividido no Futebol Nacional |
+| BRRN1-013 | feito | as entradas de clubes de fora saíram de `clubes_<uf>1.py` nos 13 estaduais novos (no ES ficam os dois Linhares) |
+| BRRN1-014 | feito (parte 1) | conferido: 1943 Atlético Potiguar, 1951 Riachuelo e 1981 Baraúnas vencem o W.O. |
+
+Fica também: 2002, os dois jogos só do ogol (17/04 São Gonçalo 0-0 Coríntians e 21/04 Coríntians 2-2 São Gonçalo,
+um na "Primeira fase", o outro na "Fase final"). A Bola também os traz (como "Classificação"), mas a página não, e a
+tabela da 1ª fase da página não os conta; a fase deles fica para uma 3ª fonte.
+
+**Paraibano (`bra-pb-1`)**
+
+| id | situação | como está no pacote |
+|---|---|---|
+| BRPB1-001, 011 | altos | |
+| BRPB1-002 | feito (parte 1) | os 61 jogos com resultado sem placar entram (1932: 37 jogos) |
+| BRPB1-003 | D-183 C | vices 1976 Desportiva Borborema, 1989 Nacional de Patos e 2001 Atlético de Cajazeiras (`VICES_MANUAIS`; o 2001 saiu de `SEM_VICE` e o 1989 de `VICE_PELA_WIKI`); 1936, 1937, 1943, 1944, 1950, 1953 e 1958 mantidos, com a nota do que a Bola e o Campeões do Futebol dão |
+| BRPB1-004 | feito (parte 4) | |
+| BRPB1-005 | em parte | duas fontes contra a página, com nota: 2002 Vila Branca 2-1 Sousa, 2008 Esporte de Patos 3-2 Atlético e Atlético 1-3 Sousa. Fica: 2003 Atlético 1-1 Sousa (a página traz os dois autores); os outros cinco têm só uma fonte contra |
+| BRPB1-006 | não é erro do leitor | 1929: o Futebol Nacional tem quatro registros de 21/07 (Vasco x Palmeiras 2-2, um W.O. para cada lado, e um W.O. contra o Cabo Branco), cada um com o seu código; sem a tabela, ficam como estão, com nota |
+| BRPB1-007 | não feito | 1986: sem Futebol Nacional, ogol ou Bola nesse ano; fica para a Hemeroteca |
+| BRPB1-008 | feito | sem artilheiro em 1938, 1965 e 2003 (D-75), com nota |
+| BRPB1-009 | não é erro | o jogo 9017687 está no calendário do ogol de 2002, com o ano 2022 trocado (fase QF); a Bola dá o mesmo jogo, 01/05/2002 Vila Branca 2x1 Sousa, e o 05/05 Sousa 6x2 Vila Branca. O link fica (e o placar 2-1, BRPB1-005) |
+| BRPB1-010 | não é erro (a revisão) | |
+| BRPB1-012 | feito (parte 8) | |
+
+**Maranhense (`bra-ma-1`)**
+
+| id | situação | como está no pacote |
+|---|---|---|
+| BRMA1-001 | alto | |
+| BRMA1-002 | feito (parte 6) | |
+| BRMA1-003 | feito (parte 1) | |
+| BRMA1-004 | feito | 1975: o triangular final (Sampaio 1-0 Ferroviário, Ferroviário 1-0 Moto, Sampaio 1-0 Moto) do Futebol Nacional, como no Capixaba (`JOGOS_DO_FN`; arquivo baixado pela revisão, copiado para `data/coleta/bra-ma-1/futebolnacional/1975.json`). Campeão e vice iguais |
+| BRMA1-005 | em parte | 2005-05-08 Santa Inês 3-2 Moto Club (os dois gols do outro lado são de jogadores do Moto; ogol, Futebol Nacional e Bola dão o Moto); 1982 "[Nov 23, 1981]" vira 23/11/1982. Já estavam certos (partes 4 e 5): 2005 Imperatriz x Sampaio em 05/05, 2008 rodada 8 em 28/09, a fase final de 2008. Ficam: 2005 Maranhão x Moto em 15 e 18/04 e 2008 os jogos de 29/06 (a página e o ogol de um lado, Futebol Nacional e Bola do outro), 2008 Chapadinha x Nacional (o Futebol Nacional dá 06/09 e a Bola 04/09) |
+| BRMA1-006 | feito | 1999 com as fases da página: 1º turno (grupos A a D, 2ª fase com o grupo E e a decisão, repescagem com os grupos F e G), 2º turno (1ª fase, 2ª fase, fase final) e a final. Pela D-02, o Pindaré (32 pontos) passa de 12º a 5º. As tabelas que fecham passam de 3 a 7 |
+| BRMA1-007 | feito (parte 6) | |
+| BRMA1-008 | D-184 A | vices 1941 Sampaio Corrêa, 1944 Sampaio Corrêa, 1946 Maranhão e 1955 Sampaio Corrêa, com a nota |
+| BRMA1-009 | D-185 A | Sírio e Syrio Brasileiro num cadastro ("Sírio-MA", com os jogos de 1933-1935) |
+| BRMA1-010 | feito | os três "awarded 1-0" ficam W.O. sem gols, com o placar dado na nota (D-59); a nota de 1996 sem o "Round 2" da outra coluna. Em 1996 as tabelas da página contam os gols do W.O. (duas passam a não fechar nos gols) |
+| BRMA1-011 | em parte | 1953 não é erro: o Futebol Nacional dá Henrique Santos, 13, como a RSSSF (a nota "Quarentinha, 13; Juvenal, 16" era do Baiano, copiada por engano em oito `pacote.py`: saiu de todos). 1967, 2017 e 2020 com a nota do Futebol Nacional (o mesmo jogador, outra contagem). 1990, 2025 e 2026 ficam sem artilheiro (só o Futebol Nacional dá) |
+| BRMA1-012 | feito | `ano_fim` pelo último jogo (até o ano seguinte), nos 27 estaduais: 335 edições mudam (MA 1935, 1947, 1962, 1978 e 1990) |
+| BRMA1-013 | feito (parte 8) | |
+| BRMA1-014 | não feito | só o Futebol Nacional (que diz "com pendências") contra a página; fica para o ogol ou a imprensa |
+| BRMA1-015 | feito (parte 4) | conferido: a final de 1997 em 07, 10 e 14/12 |
+| BRMA1-016 | para o agente 1 | o Moto Club de Cobija (9636, bol-2) tem "Moto Club" como nome de época: conferir no painel depois da carga do Maranhense |
+| BRMA1-017 | não é erro (a revisão) | |
+
+**Mudam:** os 27 estaduais (o `ano_fim`, em 335 edições), com mais mudanças no RN, PB e MA (acima) e as datas dos jogos
+adiados de AL 1997 (3) e MT 1997 (1). Séries C e D, Copa do Brasil e A2 rodadas de novo, iguais. Teste de carga:
+OK nas 27 (o `testar_carga.py` de cada uma, com a cópia do banco apagada depois).
+
+**Agente 1:** recarregar os 27 estaduais (depois da reconferência); conferir o BRMA1-016 na tela.

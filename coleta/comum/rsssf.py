@@ -682,6 +682,10 @@ def ler(ano: int, arquivo: str | None = None) -> tuple[list[Jogo], list[Tabela]]
             continue
         if re.match(r"^(moved|postponed|rescheduled) match", s, re.I) or re.match(r"^jogos? adiados?", s, re.I):
             rodada, ultimo = None, None   # jogos adiados: são de rodadas anteriores (o importador descobre qual)
+            # a data no título ("Postponed Match Round 2 [Jul 1]", "Moved Matches [May 30]") vale para os jogos de baixo; antes
+            # eles ficavam com a data da rodada de cima (Potiguar 1997, BRRN1-008)
+            if (dr := re.search(r"\[[^\]]+\]", s)) and (INTERVALO.match(dr[0]) or not re.search(r"\d-\d", dr[0])):
+                ler_data(dr[0])
             continue
         r = RODADA.match(s)
         if r and len(s) <= 60:   # "Round 3 [Aug 12-17]": o período tem cara de placar

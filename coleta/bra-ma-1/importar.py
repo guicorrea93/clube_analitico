@@ -169,6 +169,9 @@ NOME_CODIGO: dict[str, str] = {
     **_nomes("3182", "Caxiense"), **_nomes("3194", "Chapadinha"), **_nomes("50293", "Cordino"), **_nomes("239230", "Coroatá"),
     **_nomes("45471", "Juventude", "Juventude-MA"), **_nomes("38523", "Luminense"), **_nomes("3447", "Santa Inês"),
     **_nomes("3496", "Tocantins", "Tocantins-MA"), **_nomes("264165", "Tuntum"), **_nomes("3530", "Viana"),
+    # o Sírio (campeão de 1930, lista da RSSSF) e o "Syrio Brasileiro" dos jogos de 1933-1935 do Futebol Nacional são o
+    # mesmo clube: o resumo do Futebol Nacional chama o campeão de 1930 de "Sírio Brasileiro" (D-185 A, BRMA1-009)
+    **_nomes("rs:Sírio", "Syrio Brasileiro", "Sírio Brasileiro", "Sirio Brasileiro"),
     # o FAC (Football Athletic Club, campeão de 1920) aparece como "Athletic" na Wikipédia e "FAC" no Futebol Nacional
     **_nomes("rs:Football Athletic Club", "FAC", "Athletic", "Football Athletic"),
     **_nomes("rs:Luso Brasileiro", "Luso Brasileiro", "Luso", "Luso-Brasileiro"),
@@ -214,6 +217,16 @@ OGOL_IGNORAR: dict[str, str] = {}
 RSSSF_FORA: dict[tuple[str, str], str] = {}
 # jogos da RSSSF anulados: (ano, mandante, visitante, gols, gols) como na página -> motivo
 JOGOS_ANULADOS: dict[tuple, str] = {}
+# jogos que a página da RSSSF não traz e o Futebol Nacional tem (como o Capixaba, escopo de 22/12/2026; arquivo do
+# Futebol Nacional baixado pela revisão, revisao/BRMA1/fn_jogos.json): temporada -> {(data, mandante, visitante) como no
+# Futebol Nacional: (fase, motivo)}
+JOGOS_DO_FN: dict[str, dict[tuple[str, str, str], tuple[str, str]]] = {
+    # 1975: o "FINAL STAGE:" da página está vazio; o triangular final (Sampaio Corrêa, Ferroviário e Moto Club) é do
+    # Futebol Nacional (BRMA1-004)
+    "1975": {("1975-08-07", "Sampaio Corrêa", "Ferroviário"): ("Fase final", "triangular final: a página não o traz"),
+             ("1975-08-10", "Ferroviário", "Moto Club"): ("Fase final", "triangular final: a página não o traz"),
+             ("1975-08-13", "Sampaio Corrêa", "Moto Club"): ("Fase final", "triangular final: a página não o traz")},
+}
 
 
 def mapear_nomes(ano: int, rs: list, og: list[dict], log: list[str]) -> dict:
@@ -342,7 +355,8 @@ def ler_rsssf(ano: int, mapa: dict[str, str], rs: list) -> list[Partida]:
         if not (m and v):
             continue
         p = Partida(ano, j.fase, j.grupo, j.rodada, j.data, m, v, j.gm, j.gv, hora=j.hora or None, especial=j.especial,
-                    estadio=j.estadio or None, publico=j.publico, fonte=fonte_rsssf(ano), gols_texto=j.gols, obs=j.nota, linha=j.linha)
+                    estadio=j.estadio or None, publico=j.publico, fonte=futebol_nacional.url(PASTA_DADOS, str(ano)) if getattr(j, "do_fn", False) else fonte_rsssf(ano),
+                    gols_texto=j.gols, obs=j.nota, linha=j.linha)
         p.pen_m, p.pen_v = penaltis(f"{j.nota} {j.gols}")
         if j.gm is None and j.especial == "emp":   # "[Tie]": empate de placar desconhecido (revisão de 23/12, item 1)
             p.obs = "; ".join(x for x in ["placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols)",
@@ -360,6 +374,14 @@ def ler_rsssf(ano: int, mapa: dict[str, str], rs: list) -> list[Partida]:
                     p.obs = "; ".join([f"placar desconhecido: vitória do {venc} (a página diz só quem venceu; conta como "
                                        f"vitória sem gols, como o W.O.)" if "score unknown" in j.nota else f"W.O.: vitória do {venc}",
                                        *resto])
+        if j.gm is not None and j.gm != j.gv and j.especial in ("awd", "dns"):
+            # "A awd B [awarded 1-0 ...]" (W.O. ou pontos dados no tribunal): vitória sem gols, como os outros W.O. do pacote,
+            # com o placar dado na nota (D-59; BRMA1-010: 1996 Caxiense x Expressinho e Coroatá x Bacabal, 2001 Viana x
+            # Sampaio Corrêa). O "Round 2" no meio da nota de 1996 é o título da rodada ao lado, na página em duas colunas
+            venc = nome(m if j.gm > j.gv else v)
+            nota = re.sub(r"\s+Round \d+\s+", " ", j.nota or "").strip(" ;")
+            p.obs = "; ".join(x for x in [f"W.O.: vitória do {venc} (placar dado {j.gm}-{j.gv})", nota] if x)
+            p.especial, p.gm, p.gv = ("wo-m" if j.gm > j.gv else "wo-v"), None, None
         txt = re.sub(r"\[pen \d+-\d+\]", "", j.gols or "").strip()   # pênaltis que vieram junto dos autores (2015)
         p.gols_texto = txt
         if txt:
@@ -1218,7 +1240,7 @@ ORDEM = {"Fase única": 1, "Primeira fase": 1, "Segunda fase": 2, "Terceira fase
          "Turnos - Fase final": 4.85, "Turnos - Final": 4.9}
 # 1975-1996: as fases de dentro de cada turno (rsssf_ma1._turno_nos_titulos; 1977 tem 5)
 for _n in range(1, 6):
-    for _suf, _d in (("", 0), (" - Segunda fase", 0.1), (" - Desempate", 0.15), (" - Quartas de final", 0.2),
+    for _suf, _d in (("", 0), (" - Segunda fase", 0.1), (" - Repescagem", 0.12), (" - Desempate", 0.15), (" - Quartas de final", 0.2),
                      (" - Semifinal", 0.3), (" - Fase final", 0.5), (" - Final", 0.6)):
         ORDEM.setdefault(f"{_n}º Turno{_suf}", _n + _d)
 # fases que não são avanço na classificação: quem as joga fica com a fase anterior (o torneio de rebaixamento)
@@ -1264,10 +1286,10 @@ PODIO_SEM_JOGOS: dict[str, tuple[str, str]] = {
     "1918": ("rs:Luso Brasileiro", "rs:Fênix"), "1922": ("rs:Luso Brasileiro", "rs:Anilense"),
     "1923": ("rs:Luso Brasileiro", "rs:Football Athletic Club"), "1926": ("rs:Luso Brasileiro", "3444"), "1927": ("rs:Luso Brasileiro", "3444"), "1928": ("rs:Vasco da Gama", "rs:Luso Brasileiro"),
     "1930": ("rs:Sírio", ""), "1932": ("rs:Tupan", "rs:América"), "1937": ("3337", "rs:Tupan"), "1938": ("rs:Tupan", ""),
-    "1940": ("3444", ""), "1941": ("3337", ""), "1942": ("3444", "rs:Football Athletic Club"), "1943": ("3337", "3444"),
-    "1944": ("3353", ""), "1945": ("3353", "3337"), "1946": ("3353", ""), "1949": ("3353", "3337"), "1950": ("3353", "3444"),
+    "1940": ("3444", ""), "1941": ("3337", "3444"), "1942": ("3444", "rs:Football Athletic Club"), "1943": ("3337", "3444"),
+    "1944": ("3353", "3444"), "1945": ("3353", "3337"), "1946": ("3353", "3337"), "1949": ("3353", "3337"), "1950": ("3353", "3444"),
     "1951": ("3337", "3444"), "1952": ("rs:Vitória do Mar", "3337"), "1953": ("3444", ""), "1954": ("3444", "3353"),
-    "1955": ("3353", ""), "1956": ("3444", "3353"), "1957": ("39360", "rs:Vitória do Mar"),
+    "1955": ("3353", "3444"), "1956": ("3444", "3353"), "1957": ("39360", "rs:Vitória do Mar"),
     "1958": ("39360", "3444"), "1959": ("3353", ""), "1960": ("3353", "3444"), "1961": ("3444", "3353"),
     "1963": ("3337", "3353"), "1965": ("3444", "3353"), "1966": ("3353", "3444"), "1968": ("3353", "3444"),
     "1969": ("3337", "39360"), "1970": ("3337", "3444"), "1971": ("39360", "3444"),
@@ -1319,11 +1341,11 @@ OBS_EDICAO: dict[str, list[str]] = {
     "1930": ["vice indefinido: a Wikipédia dá o Anilense e o Futebol Nacional o Sampaio Corrêa"],
     "1938": ["vice indefinido: a Wikipédia dá o Sampaio Corrêa e o Futebol Nacional o Maranhão"],
     "1940": ["vice indefinido: a Wikipédia dá o Maranhão e o Futebol Nacional o FAC"],
-    "1941": ["vice indefinido: a Wikipédia dá o Moto Club e o Futebol Nacional o Sampaio Corrêa"],
-    "1944": ["vice indefinido: a Wikipédia dá o Botafogo e o Futebol Nacional o Sampaio Corrêa"],
-    "1946": ["vice indefinido: a Wikipédia dá o Sampaio Corrêa e o Futebol Nacional o Maranhão"],
+    "1941": ["vice: o Sampaio Corrêa pelo Futebol Nacional e pelo Campeões do Futebol (D-184 A); a Wikipédia dá o Moto Club"],
+    "1944": ["vice: o Sampaio Corrêa pelo Futebol Nacional e pelo Campeões do Futebol (D-184 A); a Wikipédia dá o Botafogo"],
+    "1946": ["vice: o Maranhão pelo Futebol Nacional e pelo Campeões do Futebol (D-184 A); a Wikipédia dá o Sampaio Corrêa"],
     "1953": ["vice indefinido: a Wikipédia dá o Moto Club e o Futebol Nacional o vice dividido entre Maranhão e Moto Club"],
-    "1955": ["vice indefinido: a Wikipédia dá o Sampaio Corrêa e o Futebol Nacional o Vitória do Mar"],
+    "1955": ["vice: o Sampaio Corrêa pela Wikipédia e pelo Campeões do Futebol (D-184 A); o Futebol Nacional dá o Vitória do Mar"],
     "1959": ["vice indefinido: a Wikipédia dá o Vitória do Mar e o Futebol Nacional o Sampaio Corrêa"],
     **{a: ["jogos do Futebol Nacional (D-60): a RSSSF Brasil não tem a página"] for a in ("1920", "1935", "1967")},
     "1933": ["jogos do Futebol Nacional (D-60): a RSSSF Brasil não tem a página; só 8 jogos (completude de 55%), com o ok do "
@@ -1412,6 +1434,7 @@ def montar_edicao(ano: int, log: list[str], rs_campeoes: dict, wk_campeoes: dict
             log.append(f"{ano}: jogo cancelado ou anulado fica de fora (Futebol Nacional): {x}")
     else:
         rs, tabelas = rsssf_ma1.ler(ano) if rsssf_ma1.tem_pagina(ano) else ([], [])
+        rs = rs + jogos_do_fn(str(ano), log)   # os que a página não traz (JOGOS_DO_FN)
     fora_total = []   # tirados aqui também saem do ogol (mesmo_jogo_tirado)
     for (a, n), motivo in RSSSF_FORA.items():
         if a == ano:
@@ -1551,6 +1574,25 @@ def montar_edicao(ano: int, log: list[str], rs_campeoes: dict, wk_campeoes: dict
                             for l in log[inicio_log:]]
     return {"partidas": partidas, "tabelas": tabelas, "tabs": tabs, "final": final, "conf": conf, "rs": rs, "og": og,
             "mapa": mapa, "campeao": campeao, "ajustes": ajustes}
+
+
+def jogos_do_fn(temporada: str, log: list[str]) -> list:
+    """Os jogos de JOGOS_DO_FN (os que a página da RSSSF não traz), lidos do Futebol Nacional no formato da RSSSF, na fase
+    dada à mão; a fonte de cada um é a página do Futebol Nacional (ler_rsssf)."""
+    pedidos = JOGOS_DO_FN.get(temporada)
+    if not pedidos:
+        return []
+    todos = {(j.data, j.mandante, j.visitante): j for j in futebol_nacional.jogos(PASTA_DADOS, temporada)}
+    saida = []
+    for k, (fase, motivo) in pedidos.items():
+        j = todos[k]
+        j.fase, j.grupo, j.linha = fase, "", 100000 + j.linha
+        j.do_fn = True
+        j.nota = "; ".join(x for x in (j.nota, "jogo que a página da RSSSF não traz: Futebol Nacional") if x)
+        saida.append(j)
+        log.append(f"{temporada}: jogo do Futebol Nacional incluído ({fase}): {j.mandante} {j.gm}-{j.gv} {j.visitante} "
+                   f"({j.data}) — {motivo}")
+    return saida
 
 
 def repescagem_fora(ano, rs: list, log: list[str]) -> list:

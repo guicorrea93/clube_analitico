@@ -384,19 +384,8 @@ Registradas nos módulos de `coleta/bra-pi-1/`; cada uma também aparece no rela
 - **2018:** Taça Estado do Piauí → 1º Turno; Taça Cidade de Teresina → 2º Turno
 - **2005:** Semi-finals → 2º Turno - Semifinal; Finals → 2º Turno - Final
 
-### Clube do ogol casado à mão com o nome do banco (`clubes_pi1.MANUAL_DB`)
-
-- **3333:** [J.Malucelli] o ogol escreve 'JMalucelli'; é o J. Malucelli do banco (Série A 2000)
-- **24836:** [Novorizontino] Grêmio Novorizontino (2010-); o banco separou o GE Novorizontino (1973-1999) em 20/11/2026
-
 ### Nome de exibição de clube novo, dado à mão (`clubes_pi1.MANUAL_NOVO`)
 
-- **68358:** [Corinthians Prudente] EC Corinthians de Presidente Prudente (1996): não é o Corinthians paulistano do banco
-- **45210:** [Maringá] Maringá FC fundado em 2010 (Copa do Brasil 2025): não é o GE Maringá do banco
-- **241210:** [Maringá FC 1995] Maringá FC fundado em 1995 (Copa do Brasil 1997): outro clube, nome como no ogol
-- **60858:** [GE Novorizontino] Grêmio Esportivo Novorizontino (1973-1999, campeão de 1994): outro clube; o 'Novorizontino' do banco fica com o Grêmio Novorizontino, fundado em 2010 (decisão do Guilherme, 20/11/2026)
-- **20122:** [Linhares EC] dois clubes de Linhares-ES: o EC (anos 1990) e o FC (anos 2000); o sufixo já distingue
-- **9783:** [Linhares FC] dois clubes de Linhares-ES: o EC (anos 1990) e o FC (anos 2000); o sufixo já distingue
 - **62016:** [Paysandu-PI] Paysandu Esporte Clube, de Parnaíba (1928): o nome curto do ogol, "Paysandu EC", ganhava "-PI" por causa do Paysandu do Pará ("Paysandu EC-PI")
 
 ### Edições sem vice (`importar.SEM_VICE`)

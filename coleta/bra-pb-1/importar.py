@@ -1292,8 +1292,6 @@ VICE_PELA_WIKI: dict[str, str] = {
     "1935": "Wikipédia e Futebol Nacional (Botafogo); o 2º da tabela é o Sol Levante",
     "1936": "Wikipédia e Futebol Nacional (Palmeiras); o 2º da tabela é o Pitaguares",
     "1949": "Wikipédia e Futebol Nacional (Auto Esporte); o 2º da tabela é o AFA",
-    "1989": "Wikipédia e a tabela da fase final da página (Botafogo, 2º); a classificação geral da página e o 2º da tabela "
-            "calculada dão o Nacional de Patos; o Futebol Nacional não dá vice",
     "1994": "Wikipédia e a classificação final da página (Atlético, \"Final stage runners-up\"); o 2º da tabela é o Botafogo",
     "1995": "Wikipédia e Futebol Nacional (Sousa); o 2º da tabela é o Botafogo",
     "1996": "Wikipédia e a tabela da fase final da página, com o ponto de bônus (Botafogo); o 2º da tabela é o Sousa",
@@ -1316,6 +1314,12 @@ VICES_MANUAIS: dict[str, tuple[str, str]] = {
     "2005": ("Nacional-PB", "Wikipédia e Futebol Nacional (Nacional de Patos); o 2º da tabela é o Botafogo"),
     "1991": ("Nacional-PB", "Wikipédia e a tabela da fase final da página (Nacional de Patos, 2º com o ponto de bônus); o "
                             "2º da tabela calculada é o Auto Esporte"),
+    # D-183 C (Guilherme, 23/12; BRPB1-003): 1976 e 2001, o finalista que perdeu para o campeão na fase decisiva (D-56c);
+    # 1989, a classificação geral da página, a Bola n@ Área e o Campeões do Futebol
+    "1976": ("Desportiva Borborema (Campina Grande)", "D-183 C: perdeu a final do 2º turno para o Botafogo, que ganhou os "
+                                                      "dois turnos (D-56c)"),
+    "1989": ("Nacional-PB", "D-183 C: 2º da classificação geral da página; Bola n@ Área e Campeões do Futebol"),
+    "2001": ("Atlético-PB", "D-183 C: perdeu a final do 2º turno para o Treze, que ganhou os dois turnos (D-56c)"),
 }
 # clube que vai para o fim da classificação (jogos anulados pela federação depois do campeonato): temporada -> {nome:
 # motivo}
@@ -1323,17 +1327,30 @@ NO_FIM: dict[str, dict[str, str]] = {}
 # edição sem vice (vazio em edicoes.csv): temporada -> motivo
 SEM_VICE: dict[str, str] = {
     "1975": "título dividido entre Treze, Campinense e Botafogo: sem vice (o Futebol Nacional não dá; a Wikipédia: \"não houve\")",
-    "2001": "vice indefinido: o Treze ganhou os dois turnos (sem fase final); o Botafogo perdeu a final do 1º e o Atlético a "
-            "do 2º; a Wikipédia dá o Botafogo, o 2º da tabela é o Atlético e o Futebol Nacional não dá vice",
 }
 # observação de cada edição (coluna "observacao" de edicoes.csv)
 OBS_EDICAO: dict[str, list[str]] = {
     "1920": ["vice indefinido: só a Wikipédia dá (São Paulo Football Club)"],
     "1921": ["vice indefinido: só a Wikipédia dá (Cabo Branco)"],
     "1925": ["vice indefinido: só a Wikipédia dá (Cabo Branco)"],
-    "1929": ["jogos do Futebol Nacional (D-60): a RSSSF Brasil não tem a página"],
+    "1929": ["jogos do Futebol Nacional (D-60): a RSSSF Brasil não tem a página",
+             "21/07: três registros de Vasco x Palmeiras (um 2-2 e um W.O. para cada lado) e um W.O. contra o Cabo Branco, "
+             "cada um com o seu código no Futebol Nacional; sem a tabela, ficam como o Futebol Nacional dá (BRPB1-006)"],
+    "1936": ["vice: o Palmeiras pela tabela da página (D-183 C); a Bola n@ Área e o Campeões do Futebol dão o Sol Levante"],
+    "1937": ["vice: o Felipeia pela tabela da página (D-183 C); a Bola n@ Área e o Campeões do Futebol dão o Sol Levante"],
+    "1943": ["vice: o Felipeia pela tabela da página (D-183 C); a Bola n@ Área e o Campeões do Futebol dão o Cabo Branco"],
+    "1944": ["vice: o Treze pela tabela da página (D-183 C); a Bola n@ Área e o Campeões do Futebol dão o Dolaport"],
+    "1950": ["vice: o Auto Esporte pela tabela da página (D-183 C); a Bola n@ Área e o Campeões do Futebol dão o Botafogo"],
+    "1953": ["vice: o Treze pela tabela da página (D-183 C); a Bola n@ Área e o Campeões do Futebol dão o Auto Esporte"],
+    "1958": ["vice: o Estrela do Mar pela tabela da página (D-183 C); a Bola n@ Área e o Campeões do Futebol dão o Íbis"],
     "1975": ["título dividido entre Treze, Campinense e Botafogo (RSSSF e Futebol Nacional; a página da RSSSF conta a "
              "decisão do STJD; a Wikipédia dá só Botafogo e Treze)"],
+    "1976": ["vice: a Desportiva Borborema, que perdeu a final do 2º turno para o Botafogo, campeão dos dois turnos (D-183 C, "
+             "D-56c); a classificação final da página dá o Treze em 2º"],
+    "1989": ["vice: o Nacional de Patos, 2º da classificação geral da página, com a Bola n@ Área e o Campeões do Futebol "
+             "(D-183 C); a Wikipédia e a tabela da fase final dão o Botafogo"],
+    "2001": ["vice: o Atlético de Cajazeiras, que perdeu a final do 2º turno para o Treze, campeão dos dois turnos (D-183 C, "
+             "D-56c); a Wikipédia dá o Botafogo, que perdeu a final do 1º turno"],
 }
 
 def _sem_cidade(n: str) -> str:

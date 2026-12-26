@@ -411,17 +411,8 @@ Registradas nos módulos de `coleta/bra-es-1/`; cada uma também aparece no rela
 - **2017:** First Phase → Primeira fase; Second Phase - Semifinal → Semifinal; Third Phase - Final → Final
 - **2022:** Quartas de Final/IDA → Quartas de final; Quartas de Final (volta) → Quartas de final; Semifinais/IDA → Semifinal; Semifinal (volta) → Semifinal
 
-### Clube do ogol casado à mão com o nome do banco (`clubes_es1.MANUAL_DB`)
-
-- **3333:** [J.Malucelli] o ogol escreve 'JMalucelli'; é o J. Malucelli do banco (Série A 2000)
-- **24836:** [Novorizontino] Grêmio Novorizontino (2010-); o banco separou o GE Novorizontino (1973-1999) em 20/11/2026
-
 ### Nome de exibição de clube novo, dado à mão (`clubes_es1.MANUAL_NOVO`)
 
-- **68358:** [Corinthians Prudente] EC Corinthians de Presidente Prudente (1996): não é o Corinthians paulistano do banco
-- **45210:** [Maringá] Maringá FC fundado em 2010 (Copa do Brasil 2025): não é o GE Maringá do banco
-- **241210:** [Maringá FC 1995] Maringá FC fundado em 1995 (Copa do Brasil 1997): outro clube, nome como no ogol
-- **60858:** [GE Novorizontino] Grêmio Esportivo Novorizontino (1973-1999, campeão de 1994): outro clube; o 'Novorizontino' do banco fica com o Grêmio Novorizontino, fundado em 2010 (decisão do Guilherme, 20/11/2026)
 - **20122:** [Linhares EC] dois clubes de Linhares-ES: o EC (anos 1990) e o FC (anos 2000); o sufixo já distingue
 - **9783:** [Linhares FC] dois clubes de Linhares-ES: o EC (anos 1990) e o FC (anos 2000); o sufixo já distingue
 - **3503:** [Tupy-ES] Esporte Clube Tupy, de Vila Velha (o ogol escreve "EC Tupy"): como o Tupy (RS) e o Tupy-SC do cadastro

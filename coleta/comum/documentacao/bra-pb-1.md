@@ -5,8 +5,8 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 104, de 1919 a 2026; sem nenhum jogo: 1920, 1921, 1924, 1925, 1926, 1927.
-- **Jogos:** 7844; **gols:** 22155; **gols com autor:** 2599 (12%); **cartões:** 0.
-- **Clubes:** 76; **artilheiros:** 60 temporadas com artilheiro (61 linhas, com empates).
+- **Jogos:** 7844; **gols:** 22159; **gols com autor:** 2599 (12%); **cartões:** 0.
+- **Clubes:** 76; **artilheiros:** 57 temporadas com artilheiro (58 linhas, com empates).
 - **Classificação final:** 98 temporadas; **rodada a rodada:** 44 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 2278 linhas.
 - **No banco (`db/futebol.db`):** sim (104 edições, 7779 jogos).
@@ -198,8 +198,21 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1925: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia; vice indefinido: só a Wikipédia dá (Cabo Branco)
 - 1926: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
 - 1927: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
-- 1929: jogos do Futebol Nacional (D-60): a RSSSF Brasil não tem a página
+- 1929: jogos do Futebol Nacional (D-60): a RSSSF Brasil não tem a página; 21/07: três registros de Vasco x Palmeiras (um 2-2 e um W.O. para cada lado) e um W.O. contra o Cabo Branco, cada um com o seu código no Futebol Nacional; sem a tabela, ficam como o Futebol Nacional dá (BRPB1-006)
+- 1936: vice: o Palmeiras pela tabela da página (D-183 C); a Bola n@ Área e o Campeões do Futebol dão o Sol Levante
+- 1937: vice: o Felipeia pela tabela da página (D-183 C); a Bola n@ Área e o Campeões do Futebol dão o Sol Levante
+- 1938: sem artilheiro: a lista da RSSSF dá Alírio (União), 8 gols; o Futebol Nacional dá Ronal (Botafogo), 11 (D-75, sem 3ª fonte)
+- 1943: vice: o Felipeia pela tabela da página (D-183 C); a Bola n@ Área e o Campeões do Futebol dão o Cabo Branco
+- 1944: vice: o Treze pela tabela da página (D-183 C); a Bola n@ Área e o Campeões do Futebol dão o Dolaport
+- 1950: vice: o Auto Esporte pela tabela da página (D-183 C); a Bola n@ Área e o Campeões do Futebol dão o Botafogo
+- 1953: vice: o Treze pela tabela da página (D-183 C); a Bola n@ Área e o Campeões do Futebol dão o Auto Esporte
+- 1958: vice: o Estrela do Mar pela tabela da página (D-183 C); a Bola n@ Área e o Campeões do Futebol dão o Íbis
+- 1965: sem artilheiro: a lista da RSSSF dá Ireno (Campinense), 17 gols; o Futebol Nacional dá Icário (Guarabira), 22 (D-75, sem 3ª fonte)
 - 1975: título dividido entre Treze, Campinense e Botafogo (RSSSF e Futebol Nacional; a página da RSSSF conta a decisão do STJD; a Wikipédia dá só Botafogo e Treze)
+- 1976: vice: a Desportiva Borborema, que perdeu a final do 2º turno para o Botafogo, campeão dos dois turnos (D-183 C, D-56c); a classificação final da página dá o Treze em 2º
+- 1989: vice: o Nacional de Patos, 2º da classificação geral da página, com a Bola n@ Área e o Campeões do Futebol (D-183 C); a Wikipédia e a tabela da fase final dão o Botafogo
+- 2001: vice: o Atlético de Cajazeiras, que perdeu a final do 2º turno para o Treze, campeão dos dois turnos (D-183 C, D-56c); a Wikipédia dá o Botafogo, que perdeu a final do 1º turno
+- 2003: sem artilheiro: a lista da RSSSF dá Sueldes (América), 12 gols; o Futebol Nacional dá Paulinho (Atlético de Cajazeiras), 17 (D-75, sem 3ª fonte)
 
 ## 6. Campeões, acessos, rebaixados e punições
 
@@ -247,8 +260,18 @@ Registradas nos módulos de `coleta/bra-pb-1/`; cada uma também aparece no rela
 - **1920:** vice indefinido: só a Wikipédia dá (São Paulo Football Club)
 - **1921:** vice indefinido: só a Wikipédia dá (Cabo Branco)
 - **1925:** vice indefinido: só a Wikipédia dá (Cabo Branco)
-- **1929:** jogos do Futebol Nacional (D-60): a RSSSF Brasil não tem a página
+- **1929:** jogos do Futebol Nacional (D-60): a RSSSF Brasil não tem a página / 21/07: três registros de Vasco x Palmeiras (um 2-2 e um W.O. para cada lado) e um W.O. contra o Cabo Branco, cada um com o seu código no Futebol Nacional; sem a tabela, ficam como o Futebol Nacional dá (BRPB1-006)
+- **1936:** vice: o Palmeiras pela tabela da página (D-183 C); a Bola n@ Área e o Campeões do Futebol dão o Sol Levante
+- **1937:** vice: o Felipeia pela tabela da página (D-183 C); a Bola n@ Área e o Campeões do Futebol dão o Sol Levante
+- **1943:** vice: o Felipeia pela tabela da página (D-183 C); a Bola n@ Área e o Campeões do Futebol dão o Cabo Branco
+- **1944:** vice: o Treze pela tabela da página (D-183 C); a Bola n@ Área e o Campeões do Futebol dão o Dolaport
+- **1950:** vice: o Auto Esporte pela tabela da página (D-183 C); a Bola n@ Área e o Campeões do Futebol dão o Botafogo
+- **1953:** vice: o Treze pela tabela da página (D-183 C); a Bola n@ Área e o Campeões do Futebol dão o Auto Esporte
+- **1958:** vice: o Estrela do Mar pela tabela da página (D-183 C); a Bola n@ Área e o Campeões do Futebol dão o Íbis
 - **1975:** título dividido entre Treze, Campinense e Botafogo (RSSSF e Futebol Nacional; a página da RSSSF conta a decisão do STJD; a Wikipédia dá só Botafogo e Treze)
+- **1976:** vice: a Desportiva Borborema, que perdeu a final do 2º turno para o Botafogo, campeão dos dois turnos (D-183 C, D-56c); a classificação final da página dá o Treze em 2º
+- **1989:** vice: o Nacional de Patos, 2º da classificação geral da página, com a Bola n@ Área e o Campeões do Futebol (D-183 C); a Wikipédia e a tabela da fase final dão o Botafogo
+- **2001:** vice: o Atlético de Cajazeiras, que perdeu a final do 2º turno para o Treze, campeão dos dois turnos (D-183 C, D-56c); a Wikipédia dá o Botafogo, que perdeu a final do 1º turno
 
 ### Jogos do ogol ignorados (`importar.OGOL_IGNORAR`)
 
@@ -262,24 +285,9 @@ Registradas nos módulos de `coleta/bra-pb-1/`; cada uma também aparece no rela
 - **2003:** First Stage - First Phase → 1º Turno; First Stage - Semifinals → 1º Turno - Semifinal; First Stage - Finals → 1º Turno - Final; Second Stage - First Phase → 2º Turno; Second Stage - Semifinals → 2º Turno - Semifinal; Second Stage - Finals → 2º Turno - Final; Championship Finals (between stage winners) → Final
 - **2006:** First Phase → 1º Turno; Second Phase → 1º Turno - Semifinal; Stage Final → 1º Turno - Final
 
-### Clube do ogol casado à mão com o nome do banco (`clubes_pb1.MANUAL_DB`)
-
-- **3333:** [J.Malucelli] o ogol escreve 'JMalucelli'; é o J. Malucelli do banco (Série A 2000)
-- **24836:** [Novorizontino] Grêmio Novorizontino (2010-); o banco separou o GE Novorizontino (1973-1999) em 20/11/2026
-
-### Nome de exibição de clube novo, dado à mão (`clubes_pb1.MANUAL_NOVO`)
-
-- **68358:** [Corinthians Prudente] EC Corinthians de Presidente Prudente (1996): não é o Corinthians paulistano do banco
-- **45210:** [Maringá] Maringá FC fundado em 2010 (Copa do Brasil 2025): não é o GE Maringá do banco
-- **241210:** [Maringá FC 1995] Maringá FC fundado em 1995 (Copa do Brasil 1997): outro clube, nome como no ogol
-- **60858:** [GE Novorizontino] Grêmio Esportivo Novorizontino (1973-1999, campeão de 1994): outro clube; o 'Novorizontino' do banco fica com o Grêmio Novorizontino, fundado em 2010 (decisão do Guilherme, 20/11/2026)
-- **20122:** [Linhares EC] dois clubes de Linhares-ES: o EC (anos 1990) e o FC (anos 2000); o sufixo já distingue
-- **9783:** [Linhares FC] dois clubes de Linhares-ES: o EC (anos 1990) e o FC (anos 2000); o sufixo já distingue
-
 ### Edições sem vice (`importar.SEM_VICE`)
 
 - **1975:** título dividido entre Treze, Campinense e Botafogo: sem vice (o Futebol Nacional não dá; a Wikipédia: "não houve")
-- **2001:** vice indefinido: o Treze ganhou os dois turnos (sem fase final); o Botafogo perdeu a final do 1º e o Atlético a do 2º; a Wikipédia dá o Botafogo, o 2º da tabela é o Atlético e o Futebol Nacional não dá vice
 
 ### Nomes da página casados à mão com o clube (todas as temporadas) (`importar.NOME_CODIGO`)
 

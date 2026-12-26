@@ -9,7 +9,8 @@ Para o agente de coleta Brasil (agente 2) que for continuar este trabalho. Leia 
 
 Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 25/12/2026 (revisão de 23/12, item 2: rebaixados pelo texto da página; item 3: punições e bônus
+Última atualização: 26/12/2026 (médios e baixos da revisão de 23/12, lote 1: RN, PB e MA; seção 6, "Médios e baixos,
+lote 1"). Antes: 25/12/2026 (revisão de 23/12, item 2: rebaixados pelo texto da página; item 3: punições e bônus
 pelas tabelas publicadas; item 5: datas; item 6: junção com o ogol; item 7: fases e classificação; item 8: vice; item 9: outros; D-228; os 17 altos; seção 6, "Rebaixados pelo texto da página",
 "Punições e bônus pelas tabelas publicadas", "Datas", "Junção com o ogol", "Fases e classificação", "Vice e linhas que o
 leitor engolia" e "Outros"). Antes: 23/12/2026 (Potiguar, `bra-rn-1`; RC5-100; D-67; CL4-022 e amistosos do Catarinense; RC5-009; Paraibano, `bra-pb-1`; Maranhense, `bra-ma-1`; Sergipano, `bra-se-1`; Sul-Mato-Grossense, `bra-ms-1`; Brasiliense, `bra-df-1`; Roraimense, `bra-rr-1`; Rondoniense, `bra-ro-1`; Acreano, `bra-ac-1`; Piauiense, `bra-pi-1`; Tocantinense, `bra-to-1`; Amapaense, `bra-ap-1`; Capixaba, `bra-es-1`; páginas do Internet Archive conferidas com o site; revisão de 23/12, itens 1 e 4 (linhas não lidas, pênaltis e
@@ -1206,6 +1207,34 @@ paralelo, um lê o arquivo no meio da gravação do outro (JSONDecodeError).
   dividido com vice dado por decisão fica (BA 1938 Galícia, BA 1999 Conquista, SP 1973 Palmeiras).
 - **Regra de 25/12:** o que mudar campeão, vice ou títulos sem decisão já dada volta ao Guilherme antes, com as opções e a
   prova.
+
+**Médios e baixos, lote 1: RN, PB e MA (26/12)**
+- **Placar de duas fontes:** onde duas fontes de fora (ogol, Bola n@ Área, Futebol Nacional) concordam entre si e
+  nenhuma fica com a página, vale o placar delas, em `data/coleta/<slug>/placares_corrigidos.csv`, com a nota. Não vale
+  quando a página traz os autores de todos os gols do placar dela (a página fecha sozinha: RN 2004 e 2006, PB 2003), nem
+  com as fontes empatadas (duas com a página, duas contra).
+- **Turnos com semifinal e final próprias depois de 1996 (RN):** `rsssf_rn1.ANOS_TURNOS` também nos anos de "First
+  Stage" / "Second Stage" (1999, 2001, 2003, 2008, 2010-2012, 2021); "Stage finals:" e "Stage semifinals:" dentro do turno
+  viram a final e a semifinal dele (`FINAL_DO_TURNO`); "LEAGUE FINALS" e "Championship Finals" fecham os turnos
+  (`FIM_TURNOS`). O título com o turno na frente conta só o resto para a regra de "frase tomada por título" (2010: "2.
+  Turno - Copa Rio Grande do Norte" tem 8 palavras).
+- **Jogo adiado com data no título (leitor comum):** "Postponed Match Round 2 [Jul 1]" e "Moved Matches [May 30]": a data
+  vale para os jogos de baixo (antes ficavam com a da rodada de cima).
+- **Artilheiro sem confirmação (D-75):** `ARTILHEIRO_SEM_CONFIRMACAO` no `pacote.py` (RN 6 anos, PB 3): a lista da RSSSF e
+  o Futebol Nacional dão outro jogador, sem 3ª fonte; a edição fica sem artilheiro, com as duas na observação.
+- **`NOTA_ARTILHEIRO` do Baiano copiada:** as notas de 1928 e 1953 do Baiano ("Quarentinha, 13; Juvenal, 16") estavam em
+  oito `pacote.py` (DF, MA, MS, PB, RN, RO, RR, SE) e apareciam no MA e no RN. Agora cada estadual tem as suas (o MA:
+  1967, 2017 e 2020).
+- **Entradas de clubes de fora em `clubes_<uf>1.py`:** J. Malucelli, Novorizontino, Corinthians Prudente, Maringá e
+  Linhares vieram do Baiano para os 13 estaduais novos (BRRN1-013); saíram (no ES ficam os dois Linhares).
+- **`ano_fim` pelo último jogo (27 estaduais):** `_ano_fim` no `pacote.py`: o ano do último jogo da edição, até o ano
+  seguinte (MA 1978 vai até maio de 1979; BRMA1-012). Antes era sempre o ano da temporada.
+- **Jogos que a página não traz, pelo Futebol Nacional (MA):** `JOGOS_DO_FN` como no Capixaba, com a chave (data,
+  mandante, visitante) do Futebol Nacional (o arquivo da revisão não tem o código do jogo). MA 1975: o triangular final.
+- **W.O. com placar dado ("A awd B [awarded 1-0]", MA):** vitória sem gols, com o placar dado na nota (D-59, BRMA1-010).
+- **Decisões aplicadas:** D-182 A (RN: Santa Cruz e Força e Luz antigos separados, como estava); D-183 C (PB vices 1976
+  Desportiva Borborema, 1989 Nacional de Patos e 2001 Atlético de Cajazeiras; 1936-1958 mantidos, com nota); D-184 A (MA
+  vices 1941, 1944, 1946 e 1955 pelo Campeões do Futebol como 2ª fonte); D-185 A (MA: Sírio e Syrio Brasileiro, um clube).
 
 ## 7. Decisões do Guilherme já tomadas
 

@@ -21,6 +21,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1967-0018,Maranhão,Dario,80,,normal,RSSSF
 1967-0018,Vitória do Mar,Diomar,82,,normal,RSSSF
 1967-0018,Vitória do Mar,Diomar,89,,normal,RSSSF
+1975-0043,Sampaio Corrêa,Acir,89,,normal,RSSSF
+1975-0044,Ferroviário-MA,Gojobinha,55,,normal,RSSSF
+1975-0045,Sampaio Corrêa,Acir,73,,normal,RSSSF
 1980-0087,Maranhão,Soeiro,90,,normal,RSSSF
 1980-0088,Sampaio Corrêa,Maia,44,,normal,RSSSF
 1980-0089,Moto Club,Celso Alonso,32,,normal,RSSSF
@@ -1085,8 +1088,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0038,Santa Inês,Zezinho,18,,normal,RSSSF
 2005-0038,Santa Inês,Gabriel,44,,normal,RSSSF
 2005-0038,Santa Inês,Kelson,53,,penalti,RSSSF
-2005-0038,Sampaio Corrêa,Samu,73,,normal,RSSSF
-2005-0038,Sampaio Corrêa,Róbson,83,,normal,RSSSF
+2005-0038,Moto Club,Samu,73,,normal,RSSSF
+2005-0038,Moto Club,Róbson,83,,normal,RSSSF
 2005-0039,Maranhão,Diones,28,,normal,RSSSF
 2005-0039,Maranhão,Pedro Recife,85,,normal,RSSSF
 2005-0039,Santa Inês,Firmino,20,,normal,RSSSF

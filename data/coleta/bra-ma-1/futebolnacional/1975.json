@@ -1,0 +1,366 @@
+{
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=790ECF524F7EA7315E7CA8B7DBF8D31D&lang=pt-br",
+ "fonte_do_arquivo": "revisao/BRMA1/fn_jogos.json (baixado pela revisão em 23/12/2026)",
+ "jogos": [
+  {
+   "fase": "1º Turno",
+   "data": "1975-05-18",
+   "mandante": "Maranhão",
+   "placar": "1-0",
+   "visitante": "Sampaio Corrêa",
+   "nota": "[Valter 75 (contra)]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1975-05-18",
+   "mandante": "Bacabal",
+   "placar": "2-1",
+   "visitante": "EC São José",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1975-05-21",
+   "mandante": "Moto Club",
+   "placar": "5-1",
+   "visitante": "EC São José",
+   "nota": "[Paraíba (3) 16, 47, 75, Serginho 29, Coelho 50 | Silva 69]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1975-05-21",
+   "mandante": "Ferroviário",
+   "placar": "2-0",
+   "visitante": "Vitória do Mar",
+   "nota": "[Carlos Alberto 10, Saneguinha 20]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1975-05-25",
+   "mandante": "Bacabal",
+   "placar": "0-0",
+   "visitante": "Sampaio Corrêa",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1975-05-25",
+   "mandante": "EC São José",
+   "placar": "1-0",
+   "visitante": "Vitória do Mar",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1975-05-25",
+   "mandante": "Maranhão",
+   "placar": "1-1",
+   "visitante": "Moto Club",
+   "nota": "[Cabecinha 54 | Luís Augusto 60]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1975-06-01",
+   "mandante": "Bacabal",
+   "placar": "1-1",
+   "visitante": "Vitória do Mar",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1975-06-02",
+   "mandante": "Sampaio Corrêa",
+   "placar": "0-0",
+   "visitante": "EC São José",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1975-06-04",
+   "mandante": "EC São José",
+   "placar": "0-1",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1975-06-04",
+   "mandante": "Maranhão",
+   "placar": "0-0",
+   "visitante": "Vitória do Mar",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1975-06-08",
+   "mandante": "Maranhão",
+   "placar": "0-1",
+   "visitante": "Ferroviário",
+   "nota": "[Marco Aurélio 52]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1975-06-08",
+   "mandante": "Bacabal",
+   "placar": "0-0",
+   "visitante": "Moto Club",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1975-06-11",
+   "mandante": "EC São José",
+   "placar": "0-1",
+   "visitante": "Maranhão",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1975-06-11",
+   "mandante": "Vitória do Mar",
+   "placar": "0-2",
+   "visitante": "Moto Club",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1975-06-15",
+   "mandante": "Bacabal",
+   "placar": "0-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1975-06-15",
+   "mandante": "Moto Club",
+   "placar": "1-1",
+   "visitante": "Sampaio Corrêa",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1975-06-18",
+   "mandante": "Vitória do Mar",
+   "placar": "2-2",
+   "visitante": "Sampaio Corrêa",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1975-06-22",
+   "mandante": "Ferroviário",
+   "placar": "0-0",
+   "visitante": "Moto Club",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1975-06-22",
+   "mandante": "Bacabal",
+   "placar": "1-1",
+   "visitante": "Maranhão",
+   "nota": "[unknown date]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1975-06-22",
+   "mandante": "Ferroviário",
+   "placar": "2-1",
+   "visitante": "Sampaio Corrêa",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1975-06-25",
+   "mandante": "Ferroviário",
+   "placar": "2-1",
+   "visitante": "EC São José",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1975-06-25",
+   "mandante": "Moto Club",
+   "placar": "3-0",
+   "visitante": "Vitória do Mar",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1975-06-29",
+   "mandante": "Maranhão",
+   "placar": "0-0",
+   "visitante": "Bacabal",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1975-06-29",
+   "mandante": "Moto Club",
+   "placar": "1-0",
+   "visitante": "EC São José",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1975-07-03",
+   "mandante": "Maranhão",
+   "placar": "2-1",
+   "visitante": "Vitória do Mar",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1975-07-03",
+   "mandante": "Sampaio Corrêa",
+   "placar": "2-0",
+   "visitante": "Bacabal",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1975-07-06",
+   "mandante": "Vitória do Mar",
+   "placar": "3-0",
+   "visitante": "EC São José",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1975-07-06",
+   "mandante": "Sampaio Corrêa",
+   "placar": "0-2",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1975-07-09",
+   "mandante": "Maranhão",
+   "placar": "5-1",
+   "visitante": "EC São José",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1975-07-09",
+   "mandante": "Sampaio Corrêa",
+   "placar": "3-1",
+   "visitante": "Vitória do Mar",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1975-07-13",
+   "mandante": "Bacabal",
+   "placar": "2-1",
+   "visitante": "Vitória do Mar",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1975-07-15",
+   "mandante": "Maranhão",
+   "placar": "0-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1975-07-20",
+   "mandante": "Moto Club",
+   "placar": "3-2",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1975-07-23",
+   "mandante": "Moto Club",
+   "placar": "2-0",
+   "visitante": "Maranhão",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1975-07-23",
+   "mandante": "Ferroviário",
+   "placar": "3-0",
+   "visitante": "Bacabal",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1975-07-23",
+   "mandante": "Sampaio Corrêa",
+   "placar": "3-0",
+   "visitante": "EC São José",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1975-07-27",
+   "mandante": "Moto Club",
+   "placar": "1-1",
+   "visitante": "Sampaio Corrêa",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1975-07-27",
+   "mandante": "Bacabal",
+   "placar": "4-0",
+   "visitante": "EC São José",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1975-07-30",
+   "mandante": "Ferroviário",
+   "placar": "1-0",
+   "visitante": "Vitória do Mar",
+   "nota": "[Icinho 23]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1975-07-30",
+   "mandante": "Moto Club",
+   "placar": "1-0",
+   "visitante": "Bacabal",
+   "nota": "[Serginho 26]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1975-08-03",
+   "mandante": "Sampaio Corrêa",
+   "placar": "1-1",
+   "visitante": "Maranhão",
+   "nota": "[Marcos 10 | Cabecinha 31]"
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1975-08-07",
+   "mandante": "Sampaio Corrêa",
+   "placar": "1-0",
+   "visitante": "Ferroviário",
+   "nota": "[Acir 89]"
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1975-08-10",
+   "mandante": "Ferroviário",
+   "placar": "1-0",
+   "visitante": "Moto Club",
+   "nota": "[Gojobinha 55]"
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1975-08-13",
+   "mandante": "Sampaio Corrêa",
+   "placar": "1-0",
+   "visitante": "Moto Club",
+   "nota": "[Acir 73]"
+  }
+ ]
+}

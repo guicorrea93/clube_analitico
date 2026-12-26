@@ -327,6 +327,11 @@ _POR_PAGINA: list[tuple[str, list]] = [
     ("rn2002.htm", [(r"(?m)^Coríntians[ \t]+2-1\*[ \t]+1-0[ \t]+São Gonçalo[ \t]*$",
                      "[Jun 2]\nCoríntians  2-1  São Gonçalo  [abandoned at 87', when São Gonçalo only had 6 players in the field]\n"
                      "[Jun 5]\nSão Gonçalo  0-1  Coríntians", "série com a nota do 1º jogo no placar")]),
+    # 2012: a semifinal do 2º turno vem com os clubes trocados ("América 1-2 ABC"), mas quem foi à final do turno foi o
+    # América; o ogol e a Bola n@ Área dão ABC 1-2 América (BRRN1-005, BRRN1-009)
+    ("rn2012.htm", [(r"(?m)^América([ \t]+)1-2([ \t]+)ABC[ \t]*$",
+                     r"ABC\g<1>1-2\g<2>América  [mando e placar do ogol e da Bola n@ Área; a página dá América 1-2 ABC]",
+                     "semifinal do 2º turno com os clubes trocados")]),
     # 1929: dois jogos sem data ("  /   - ABC 1-0 Santa Cruz"); o "/" virava nome de clube
     ("rn1929.htm", [(r"(?m)^[ \t]*/[ \t]*-[ \t]*", "", "jogo sem data (\"/ -\"): fica sem data"),
                     (r"(?m)^(\[[^\]\n]+\])[ \t]*Sport[ \t]+wo[ \t]+Alecrim[ \t]*\(3\)", r"\1\nSport  WO-0  Alecrim",
@@ -474,16 +479,20 @@ INTER_SM = re.compile(r"$^")   # (no Gaúcho: o Internacional de Santa Maria esc
 # 1975-1996: turnos com fases dentro ("Primeiro Turno:" e, embaixo, "Primeira Fase:", "Semifinal:", "Quadrangular"); o
 # leitor fica só com o título de baixo e junta os turnos. O turno vai na frente do título ("1. Turno - Semifinal") até o
 # título do campeonato (FIM_DOS_TURNOS).
-ANOS_TURNOS = range(1975, 1997)
+# 1999-2021: "First Stage" e "Second Stage" com semifinal e final próprias (BRRN1-005, BRRN1-007)
+ANOS_TURNOS = set(range(1975, 1997)) | {1999, 2001, 2003, 2008, 2010, 2011, 2012, 2021}
 _N_TURNO = {"primeiro": 1, "first": 1, "1": 1, "segundo": 2, "second": 2, "2": 2, "terceiro": 3, "third": 3, "3": 3,
             "quarto": 4, "fourth": 4, "4": 4}
 TURNO_TITULO = re.compile(r"(?i)^(?:(primeiro|segundo|terceiro|quarto|[1-4])\s*\.?\s*[ºo°]?\s*turno\b|"
                           r"(first|second|third|fourth)\s+stage\b|([1-4])\.\s*round\b)\s*[:\-–\ufffd]*\s*(.*)$")
-FIM_TURNOS = re.compile(r"(?i)campeonato|^total of points|^final standings|^superturno|^tabela - classifica[çc][ãa]o final:")
+FIM_TURNOS = re.compile(r"(?i)campeonato|^(league|championship) finals?\b|^total of points|^final standings|^superturno|^tabela - classifica[çc][ãa]o final:")
 # o turno no fim do título ("Quadrangular Final do Primeiro Turno", "Fase Final - Segunda Fase do 1º Turno")
 TURNO_NO_FIM = re.compile(r"(?i)^(.*?)[\s\-–]*\bdo\s+(primeiro|segundo|terceiro|quarto|[1-4])\s*[ºo°]?\s*turno\s*:?$")
 # títulos do campeonato sem a palavra "campeonato", por temporada
-FIM_DOS_TURNOS: dict[str, str] = {}
+FIM_DOS_TURNOS: dict[str, str] = {"1993": "FINALS:", "1999": "Championship Final", "2001": "Championship Finals",
+                                  "2003": "Finals", "2008": "FINALS:"}
+# "Stage finals:" e "Stage semifinals:" dentro de um turno (1993, 2008): a final e a semifinal do turno
+FINAL_DO_TURNO = re.compile(r"(?i)^stage\s+(semi-?finals?|finals?)\s*:?$")
 
 
 def _titulo(s: str) -> bool:
@@ -502,6 +511,8 @@ def _turno_nos_titulos(t: str, temporada: str) -> str:
             n = 0
             if m and FIM_TURNOS.search(m[4] or ""):   # "Terceiro Turno - Final do Campeonato" (1979)
                 linha = m[4]
+        elif n and (f := FINAL_DO_TURNO.match(s)):
+            linha = f"{n}. Turno - {f[1]}"
         elif (f := TURNO_NO_FIM.match(s)) and f[1] and len(s) <= 60:
             linha = f"{_N_TURNO[f[2].lower()]}. Turno - {f[1]}"
         elif m:
@@ -733,7 +744,9 @@ def ler(temporada: str):
         bool(re.search(r"(?i)\b(sera|será|sendo|nessa)\b|^combined table", f))
     for k, j in enumerate(jogos):
         f = j.fase.strip(" :")
-        if k and (DESEMPATE_SERIE.match(f) or frase(f)):
+        # com o turno na frente (_turno_nos_titulos) conta só o resto: "2. Turno - Copa Rio Grande do Norte" (2010)
+        t = re.match(r"[1-4]\. Turno - (.*)", f)
+        if k and (DESEMPATE_SERIE.match(f) or (len(t[1].split()) > 7 if t else frase(f))):
             j.fase, j.grupo = jogos[k - 1].fase, jogos[k - 1].grupo
     jogos = sem_sumulas(jogos)
     _grupos_pelas_tabelas(jogos, tabelas)

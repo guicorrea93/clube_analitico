@@ -387,10 +387,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1991-0070,ABC,Dadinho,,,normal,RSSSF
 1991-0071,América-RN,Baíca,,,normal,RSSSF
 1991-0072,América-RN,Magno,,,normal,RSSSF
-1993-0091,ABC,Café,,,normal,RSSSF
-1993-0091,América-RN,Bebeto,,,normal,RSSSF
-1993-0092,América-RN,Bebeto,,,normal,RSSSF
-1993-0092,América-RN,Paloma,,,normal,RSSSF
+1993-0035,ABC,Café,,,normal,RSSSF
+1993-0035,América-RN,Bebeto,,,normal,RSSSF
+1993-0036,América-RN,Bebeto,,,normal,RSSSF
+1993-0036,América-RN,Paloma,,,normal,RSSSF
 1994-0001,Potiguar,Silva,,,normal,RSSSF
 1994-0001,América-RN,Baíca,,,normal,RSSSF
 1994-0002,Caicó,Roni,,,normal,RSSSF
@@ -558,116 +558,116 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1994-0065,América-RN,Erivonaldo,,,normal,RSSSF
 1994-0066,América-RN,William,,,normal,RSSSF
 1994-0066,ABC,Renílson,,,normal,RSSSF
-1994-0068,Currais Novos,Daniel,,,normal,RSSSF
-1994-0068,Alecrim,Júnior,,,normal,RSSSF
-1994-0072,ABC,Quirino,,,normal,RSSSF
-1994-0072,ABC,Silvério,,,normal,RSSSF
-1994-0073,América-RN,Josué,,,normal,RSSSF
-1994-0074,Areia Branca,Marquinhos,,,normal,RSSSF
-1994-0074,Areia Branca,Lizandro,,,normal,RSSSF
-1994-0074,Areia Branca,Renato,,,normal,RSSSF
-1994-0074,Areia Branca,Nezinho,,,normal,RSSSF
-1994-0074,Coríntians-RN,Toinho,,,normal,RSSSF
-1994-0076,Potiguar,Bacurau,,,normal,RSSSF
-1994-0076,Potiguar,Neto,,,normal,RSSSF
-1994-0076,Potiguar,Gato,,,normal,RSSSF
-1994-0076,Desportiva Vale do Açu,Erandi,,,normal,RSSSF
-1994-0077,Alecrim,Josimar,,,normal,RSSSF
-1994-0077,Alecrim,Erivandro,,,normal,RSSSF
-1994-0079,ABC,Silvério,,,normal,RSSSF
-1994-0079,ABC,Silvério,,,normal,RSSSF
-1994-0079,ABC,Barata,,,normal,RSSSF
-1994-0079,ABC,Oliveira,,,normal,RSSSF
-1994-0081,Coríntians-RN,Toinho,,,normal,RSSSF
-1994-0081,ABC,Emerson,,,normal,RSSSF
+1994-0067,ABC,Renílson,,,normal,RSSSF
+1994-0067,América-RN,Gito,,,normal,RSSSF
+1994-0067,América-RN,Lico,,,normal,RSSSF
+1994-0068,América-RN,Carioca,,,normal,RSSSF
+1994-0068,América-RN,Alcino,,,normal,RSSSF
+1994-0068,América-RN,Tie,,,normal,RSSSF
+1994-0070,Currais Novos,Daniel,,,normal,RSSSF
+1994-0070,Alecrim,Júnior,,,normal,RSSSF
+1994-0074,ABC,Quirino,,,normal,RSSSF
+1994-0074,ABC,Silvério,,,normal,RSSSF
+1994-0075,América-RN,Josué,,,normal,RSSSF
+1994-0076,Areia Branca,Marquinhos,,,normal,RSSSF
+1994-0076,Areia Branca,Lizandro,,,normal,RSSSF
+1994-0076,Areia Branca,Renato,,,normal,RSSSF
+1994-0076,Areia Branca,Nezinho,,,normal,RSSSF
+1994-0076,Coríntians-RN,Toinho,,,normal,RSSSF
+1994-0078,Potiguar,Bacurau,,,normal,RSSSF
+1994-0078,Potiguar,Neto,,,normal,RSSSF
+1994-0078,Potiguar,Gato,,,normal,RSSSF
+1994-0078,Desportiva Vale do Açu,Erandi,,,normal,RSSSF
+1994-0079,Alecrim,Josimar,,,normal,RSSSF
+1994-0079,Alecrim,Erivandro,,,normal,RSSSF
+1994-0081,ABC,Silvério,,,normal,RSSSF
+1994-0081,ABC,Silvério,,,normal,RSSSF
 1994-0081,ABC,Barata,,,normal,RSSSF
-1994-0082,Potiguar,Bacurau,,,normal,RSSSF
-1994-0082,Potiguar,Geraldo,,,normal,RSSSF
-1994-0083,Desportiva Vale do Açu,Zé Ivaldo,,,normal,RSSSF
-1994-0083,Desportiva Vale do Açu,Zé Ivaldo,,,normal,RSSSF
-1994-0087,Potiguar,Bacurau,,,normal,RSSSF
-1994-0089,Vênus-RN,Adalberto,,,normal,RSSSF
-1994-0089,Vênus-RN,Adalberto,,,normal,RSSSF
-1994-0089,Currais Novos,Daniel,,,normal,RSSSF
-1994-0089,Currais Novos,,,,normal,RSSSF
-1994-0090,América-RN,Matias,,,normal,RSSSF
-1994-0091,Alecrim,André Marrom,,,normal,RSSSF
-1994-0091,Alecrim,Marquinhos,,,normal,RSSSF
-1994-0093,América-RN,Carioca,,,normal,RSSSF
-1994-0094,ABC,Renílson,,,normal,RSSSF
-1994-0094,ABC,Renílson,,,normal,RSSSF
-1994-0094,ABC,Wininton,,,normal,RSSSF
-1994-0097,América-RN,Lico,,,normal,RSSSF
-1994-0097,América-RN,Gito,,,normal,RSSSF
-1994-0097,América-RN,Alcino,,,normal,RSSSF
-1994-0097,América-RN,Matias,,,normal,RSSSF
-1994-0099,Alecrim,China,,,normal,RSSSF
-1994-0099,Alecrim,Everton,,,normal,RSSSF
-1994-0099,Currais Novos,Assis,,,normal,RSSSF
-1994-0099,Currais Novos,Daniel,,,normal,RSSSF
-1994-0099,Currais Novos,Junior Né,,,normal,RSSSF
-1994-0100,América-RN,Bebeto,,,normal,RSSSF
-1994-0100,América-RN,Alcino,,,normal,RSSSF
-1994-0101,Potiguar,Toinho,,,normal,RSSSF
-1994-0101,Potiguar,,,,normal,RSSSF
-1994-0101,ABC,Renílson,,,normal,RSSSF
-1994-0101,ABC,Marinaldo,,,normal,RSSSF
-1994-0104,Desportiva Vale do Açu,Zé Ivaldo,,,normal,RSSSF
-1994-0104,Desportiva Vale do Açu,Jorge,,,normal,RSSSF
-1994-0104,Desportiva Vale do Açu,,,,normal,RSSSF
-1994-0104,Vênus-RN,Adalberto,,,normal,RSSSF
-1994-0105,América-RN,Bebeto,,,normal,RSSSF
-1994-0105,América-RN,Bebeto,,,normal,RSSSF
-1994-0105,América-RN,Bebeto,,,normal,RSSSF
-1994-0105,América-RN,Alcino,,,normal,RSSSF
-1994-0105,América-RN,Marquinhos og,,,normal,RSSSF
-1994-0107,Areia Branca,Netinho,,,normal,RSSSF
-1994-0108,ABC,Zezito,,,normal,RSSSF
-1994-0112,Vênus-RN,Roberto,,,normal,RSSSF
-1994-0113,América-RN,Ragne,,,normal,RSSSF
-1994-0113,América-RN,Baíca,,,normal,RSSSF
-1994-0114,Caicó,Joãozinho,,,normal,RSSSF
-1994-0117,ABC,Joãozinho,,,normal,RSSSF
-1994-0117,América-RN,Alcino,,,normal,RSSSF
-1994-0118,América-RN,Gito,,,normal,RSSSF
-1994-0118,América-RN,Romildo,,,contra,RSSSF
-1994-0118,ABC,Renílson,,,normal,RSSSF
-1994-0123,ABC,Wininton,,,normal,RSSSF
-1994-0123,ABC,Gilmar,,,normal,RSSSF
-1994-0123,Desportiva Vale do Açu,Marconi,,,normal,RSSSF
-1994-0123,Desportiva Vale do Açu,Zé Ivaldo,,,normal,RSSSF
-1994-0127,América-RN,Alcino,,,normal,RSSSF
-1994-0127,América-RN,Alcino,,,normal,RSSSF
-1994-0127,Potiguar,Toinho,,,normal,RSSSF
-1994-0128,Potiguar,Henrique,,,normal,RSSSF
-1994-0128,América-RN,Bebeto,,,normal,RSSSF
-1994-0128,América-RN,Erivandro,,,normal,RSSSF
-1994-0128,América-RN,Lico,,,normal,RSSSF
-1994-0129,Caicó,Joãozinho,,,normal,RSSSF
-1994-0129,Caicó,Joãozinho,,,normal,RSSSF
-1994-0130,ABC,Renílson,,,normal,RSSSF
-1994-0130,ABC,Renílson,,,normal,RSSSF
-1994-0130,ABC,Barata,,,normal,RSSSF
-1994-0131,América-RN,Gito,,,normal,RSSSF
-1994-0131,América-RN,Alcino,,,normal,RSSSF
-1994-0131,América-RN,Baíca,,,normal,RSSSF
-1994-0131,ABC,Renílson,,,normal,RSSSF
-1994-0132,ABC,Odilon,,,normal,RSSSF
-1994-0132,ABC,Jaílson,,,normal,RSSSF
+1994-0081,ABC,Oliveira,,,normal,RSSSF
+1994-0083,Coríntians-RN,Toinho,,,normal,RSSSF
+1994-0083,ABC,Emerson,,,normal,RSSSF
+1994-0083,ABC,Barata,,,normal,RSSSF
+1994-0084,Potiguar,Bacurau,,,normal,RSSSF
+1994-0084,Potiguar,Geraldo,,,normal,RSSSF
+1994-0085,Desportiva Vale do Açu,Zé Ivaldo,,,normal,RSSSF
+1994-0085,Desportiva Vale do Açu,Zé Ivaldo,,,normal,RSSSF
+1994-0089,Potiguar,Bacurau,,,normal,RSSSF
+1994-0091,Vênus-RN,Adalberto,,,normal,RSSSF
+1994-0091,Vênus-RN,Adalberto,,,normal,RSSSF
+1994-0091,Currais Novos,Daniel,,,normal,RSSSF
+1994-0091,Currais Novos,,,,normal,RSSSF
+1994-0092,América-RN,Matias,,,normal,RSSSF
+1994-0093,Alecrim,André Marrom,,,normal,RSSSF
+1994-0093,Alecrim,Marquinhos,,,normal,RSSSF
+1994-0095,América-RN,Carioca,,,normal,RSSSF
+1994-0096,ABC,Renílson,,,normal,RSSSF
+1994-0096,ABC,Renílson,,,normal,RSSSF
+1994-0096,ABC,Wininton,,,normal,RSSSF
+1994-0099,América-RN,Lico,,,normal,RSSSF
+1994-0099,América-RN,Gito,,,normal,RSSSF
+1994-0099,América-RN,Alcino,,,normal,RSSSF
+1994-0099,América-RN,Matias,,,normal,RSSSF
+1994-0101,Alecrim,China,,,normal,RSSSF
+1994-0101,Alecrim,Everton,,,normal,RSSSF
+1994-0101,Currais Novos,Assis,,,normal,RSSSF
+1994-0101,Currais Novos,Daniel,,,normal,RSSSF
+1994-0101,Currais Novos,Junior Né,,,normal,RSSSF
+1994-0102,América-RN,Bebeto,,,normal,RSSSF
+1994-0102,América-RN,Alcino,,,normal,RSSSF
+1994-0103,Potiguar,Toinho,,,normal,RSSSF
+1994-0103,Potiguar,,,,normal,RSSSF
+1994-0103,ABC,Renílson,,,normal,RSSSF
+1994-0103,ABC,Marinaldo,,,normal,RSSSF
+1994-0106,Desportiva Vale do Açu,Zé Ivaldo,,,normal,RSSSF
+1994-0106,Desportiva Vale do Açu,Jorge,,,normal,RSSSF
+1994-0106,Desportiva Vale do Açu,,,,normal,RSSSF
+1994-0106,Vênus-RN,Adalberto,,,normal,RSSSF
+1994-0107,América-RN,Bebeto,,,normal,RSSSF
+1994-0107,América-RN,Bebeto,,,normal,RSSSF
+1994-0107,América-RN,Bebeto,,,normal,RSSSF
+1994-0107,América-RN,Alcino,,,normal,RSSSF
+1994-0107,América-RN,Marquinhos og,,,normal,RSSSF
+1994-0109,Areia Branca,Netinho,,,normal,RSSSF
+1994-0110,ABC,Zezito,,,normal,RSSSF
+1994-0114,Vênus-RN,Roberto,,,normal,RSSSF
+1994-0115,América-RN,Ragne,,,normal,RSSSF
+1994-0115,América-RN,Baíca,,,normal,RSSSF
+1994-0116,Caicó,Joãozinho,,,normal,RSSSF
+1994-0119,ABC,Joãozinho,,,normal,RSSSF
+1994-0119,América-RN,Alcino,,,normal,RSSSF
+1994-0120,América-RN,Gito,,,normal,RSSSF
+1994-0120,América-RN,Romildo,,,contra,RSSSF
+1994-0120,ABC,Renílson,,,normal,RSSSF
+1994-0125,ABC,Wininton,,,normal,RSSSF
+1994-0125,ABC,Gilmar,,,normal,RSSSF
+1994-0125,Desportiva Vale do Açu,Marconi,,,normal,RSSSF
+1994-0125,Desportiva Vale do Açu,Zé Ivaldo,,,normal,RSSSF
+1994-0129,América-RN,Alcino,,,normal,RSSSF
+1994-0129,América-RN,Alcino,,,normal,RSSSF
+1994-0129,Potiguar,Toinho,,,normal,RSSSF
+1994-0130,Potiguar,Henrique,,,normal,RSSSF
+1994-0130,América-RN,Bebeto,,,normal,RSSSF
+1994-0130,América-RN,Erivandro,,,normal,RSSSF
+1994-0130,América-RN,Lico,,,normal,RSSSF
+1994-0131,Caicó,Joãozinho,,,normal,RSSSF
+1994-0131,Caicó,Joãozinho,,,normal,RSSSF
+1994-0132,ABC,Renílson,,,normal,RSSSF
+1994-0132,ABC,Renílson,,,normal,RSSSF
 1994-0132,ABC,Barata,,,normal,RSSSF
-1994-0133,América-RN,Bebeto,,,normal,RSSSF
-1994-0133,ABC,Odilon,,,normal,RSSSF
-1994-0134,ABC,Renílson,,,normal,RSSSF
-1994-0134,ABC,Oliveira,,,normal,RSSSF
+1994-0133,América-RN,Gito,,,normal,RSSSF
+1994-0133,América-RN,Alcino,,,normal,RSSSF
+1994-0133,América-RN,Baíca,,,normal,RSSSF
+1994-0133,ABC,Renílson,,,normal,RSSSF
+1994-0134,ABC,Odilon,,,normal,RSSSF
+1994-0134,ABC,Jaílson,,,normal,RSSSF
 1994-0134,ABC,Barata,,,normal,RSSSF
-1994-0134,América-RN,Baíca,,,normal,RSSSF
-1994-0135,ABC,Renílson,,,normal,RSSSF
-1994-0135,América-RN,Gito,,,normal,RSSSF
-1994-0135,América-RN,Lico,,,normal,RSSSF
-1994-0136,América-RN,Carioca,,,normal,RSSSF
-1994-0136,América-RN,Alcino,,,normal,RSSSF
-1994-0136,América-RN,Tie,,,normal,RSSSF
-1994-0137,ABC,Joãozinho,,,normal,RSSSF
+1994-0135,ABC,Joãozinho,,,normal,RSSSF
+1994-0137,América-RN,Bebeto,,,normal,RSSSF
+1994-0137,ABC,Odilon,,,normal,RSSSF
+1994-0138,ABC,Renílson,,,normal,RSSSF
+1994-0138,ABC,Oliveira,,,normal,RSSSF
+1994-0138,ABC,Barata,,,normal,RSSSF
+1994-0138,América-RN,Baíca,,,normal,RSSSF
 2004-0002,ABC,Adilson,20,,normal,RSSSF
 2004-0002,ABC,Adilson,39,,normal,RSSSF
 2004-0002,ABC,Leandro,24,,normal,RSSSF
@@ -1804,8 +1804,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0089,Potyguar Seridoense,Leandro Mineiro,,,contra,RSSSF
 2009-0089,Potyguar Seridoense,Lano,,,contra,RSSSF
 2009-0089,ASSU,Luciano Paraíba,,,normal,RSSSF
-2012-0095,ABC,Alison,36,,normal,RSSSF
-2012-0096,ABC,Washington,25,,normal,RSSSF
+2012-0048,ABC,Alison,36,,normal,RSSSF
+2012-0049,ABC,Washington,25,,normal,RSSSF
 2013-0087,Coríntians-RN,Delani,66,,normal,RSSSF
 2013-0087,América-RN,Alysson,19,,normal,RSSSF
 2013-0087,América-RN,Gláucio,39,,normal,RSSSF

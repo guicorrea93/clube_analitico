@@ -22,6 +22,24 @@ from rsssf_rn1 import rsssf
 # artilheiro pela contagem dos gols numa edição sem o calendário do ogol: só quando outra fonte o confere (D-75):
 # temporada -> fonte
 CONTAGEM_CONFERIDA: dict[str, str] = {}
+# artilheiro da lista da RSSSF (rntops.htm) que o Futebol Nacional não confirma, sem 3ª fonte: a edição fica sem artilheiro,
+# com o que cada fonte dá na observação (D-75; BRRN1-010): temporada -> texto
+ARTILHEIRO_SEM_CONFIRMACAO: dict[str, str] = {
+    "1943": "a lista da RSSSF dá Piolho (Santa Cruz), 8 gols; o Futebol Nacional dá Wilson (Atlético), 18",
+    "1952": "a lista da RSSSF dá Gilvandro (América), 13 gols; o Futebol Nacional dá Gilvan (América), 8",
+    "1955": "a lista da RSSSF dá Macau (ABC), 12 gols; o Futebol Nacional dá Saquinho (América), 14",
+    "1978": "a lista da RSSSF dá Oliveira (ABC), 16 gols; o Futebol Nacional dá Aluisio (América), 19",
+    "1995": "a lista da RSSSF dá Oliveira (ABC), 12 gols; o Futebol Nacional dá Cícero Ramalho (Potiguar), 15",
+    "2013": "a lista da RSSSF dá Cascata (América), 6 gols; o Futebol Nacional dá Alvinho (Santa Cruz), 9",
+}
+
+def _ano_fim(ano, ps) -> int:
+    """Ano do último jogo da edição, até o ano seguinte (o campeonato que termina em janeiro: Maranhense 1978, com
+    jogos até maio de 1979; BRMA1-012); sem jogos com data, o ano da temporada."""
+    a0 = int(str(ano)[:4])
+    anos = [int(p.data[:4]) for p in ps if (p.data or "")[:4].isdigit()]
+    return max([a for a in anos if a0 <= a <= a0 + 1] or [a0])
+
 
 def _csv(arquivo: str, cabecalho: list[str], linhas: list[list]) -> None:
     PACOTE.mkdir(parents=True, exist_ok=True)
@@ -165,7 +183,11 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
                                   r["gp"], r["gc"], r["pts"], fonte_rsssf(ano)])
         # artilheiros
         lista = artilheiros_rsssf.get(ano)
-        if lista:
+        if str(ano) in ARTILHEIRO_SEM_CONFIRMACAO:
+            nota = f"sem artilheiro: {ARTILHEIRO_SEM_CONFIRMACAO[str(ano)]} (D-75, sem 3ª fonte)"
+            if nota not in OBS_EDICAO.get(str(ano), []):
+                OBS_EDICAO.setdefault(str(ano), []).append(nota)
+        elif lista:
             for jog, clube_txt, n in lista:
                 linhas_art.append([str(ano), jog, casar_clube_texto(clube_txt, ps, e["mapa"]), n, "RSSSF (rntops.htm)"])
         elif ib["artilheiros"]:
@@ -183,9 +205,9 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
                 for (jog, c), n in cont.items():
                     if n == topo:
                         linhas_art.append([str(ano), jog, nome(c), n, "contagem dos gols com autor"])
-        # artilheiro diferente no Futebol Nacional: fica a RSSSF, que a lista da Wikipédia confirma (BRABA1-005)
-        NOTA_ARTILHEIRO = {"1928": "a lista da Wikipédia também dá 9; o Futebol Nacional dá 16",
-                           "1953": "a lista da Wikipédia também dá Quarentinha, 13; o Futebol Nacional dá Juvenal, 16"}
+        # artilheiro com nota de outra fonte: temporada -> nota (até 25/12 aqui estavam as notas do Baiano de 1928 e
+        # 1953, copiadas por engano)
+        NOTA_ARTILHEIRO: dict[str, str] = {}
         for r in linhas_art:
             if r[0] == str(ano) and str(ano) in NOTA_ARTILHEIRO and NOTA_ARTILHEIRO[str(ano)] not in r[4]:
                 r[4] += "; " + NOTA_ARTILHEIRO[str(ano)]
@@ -216,7 +238,7 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
         # título dividido (D-07): o outro campeão na coluna co_campeao (formato do agente 1, 23/11); depois do pódio das
         # edições sem jogos (1938)
         co_campeao = " / ".join(n for n in CAMPEOES_DIVIDIDOS.get(str(ano), []) if n != nome_campeao)
-        linhas_e.append([str(ano), int(str(ano)[:4]), int(str(ano)[:4]), NOME_OFICIAL.get(ano, NOME_PADRAO), num_clubes, pontos_vitoria(ano),
+        linhas_e.append([str(ano), int(str(ano)[:4]), _ano_fim(ano, ps), NOME_OFICIAL.get(ano, NOME_PADRAO), num_clubes, pontos_vitoria(ano),
                          formato(desenho) if ps else "", nome_campeao, vice, co_campeao, fontes, "; ".join(obs),
                          "não" if str(ano) in NAO_OFICIAIS else ""])
         ng = sum((p.gm or 0) + (p.gv or 0) for p in ps)

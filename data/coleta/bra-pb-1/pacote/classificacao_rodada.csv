@@ -4042,23 +4042,23 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2007,2º Turno,9,Perilima,10,1,9,0,1,8,6,42,rebaixamento
 2008,1º Turno,1,Sousa,1,3,1,1,0,0,3,1,meio
 2008,1º Turno,1,Nacional-PB,2,3,1,1,0,0,2,0,meio
-2008,1º Turno,1,Botafogo-PB,3,3,1,1,0,0,1,0,meio
-2008,1º Turno,1,Esporte de Patos,4,3,1,1,0,0,1,0,meio
+2008,1º Turno,1,Esporte de Patos,3,3,1,1,0,0,3,2,meio
+2008,1º Turno,1,Botafogo-PB,4,3,1,1,0,0,1,0,meio
 2008,1º Turno,1,Queimadense,5,3,1,1,0,0,1,0,meio
-2008,1º Turno,1,Atlético-PB,6,0,1,0,0,1,0,1,meio
+2008,1º Turno,1,Atlético-PB,6,0,1,0,0,1,2,3,meio
 2008,1º Turno,1,Campinense,7,0,1,0,0,1,0,1,meio
 2008,1º Turno,1,Desportiva Guarabira,8,0,1,0,0,1,0,1,rebaixamento
 2008,1º Turno,1,Treze,9,0,1,0,0,1,1,3,rebaixamento
 2008,1º Turno,1,Cruzeiro-PB,10,0,1,0,0,1,0,2,rebaixamento
 2008,1º Turno,2,Sousa,1,6,2,2,0,0,5,1,meio
 2008,1º Turno,2,Nacional-PB,2,6,2,2,0,0,3,0,meio
-2008,1º Turno,2,Esporte de Patos,3,4,2,1,1,0,2,1,meio
+2008,1º Turno,2,Esporte de Patos,3,4,2,1,1,0,4,3,meio
 2008,1º Turno,2,Queimadense,4,4,2,1,1,0,2,1,meio
 2008,1º Turno,2,Treze,5,3,2,1,0,1,2,3,meio
 2008,1º Turno,2,Botafogo-PB,6,3,2,1,0,1,1,2,meio
 2008,1º Turno,2,Campinense,7,1,2,0,1,1,2,3,meio
 2008,1º Turno,2,Cruzeiro-PB,8,1,2,0,1,1,2,4,rebaixamento
-2008,1º Turno,2,Atlético-PB,9,0,2,0,0,2,0,2,rebaixamento
+2008,1º Turno,2,Atlético-PB,9,0,2,0,0,2,2,4,rebaixamento
 2008,1º Turno,2,Desportiva Guarabira,10,0,2,0,0,2,0,2,rebaixamento
 2008,1º Turno,3,Queimadense,1,7,3,2,1,0,6,2,meio
 2008,1º Turno,3,Sousa,2,7,3,2,1,0,6,2,meio
@@ -4066,70 +4066,70 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2008,1º Turno,3,Nacional-PB,4,6,3,2,0,1,3,2,meio
 2008,1º Turno,3,Treze,5,6,3,2,0,1,3,3,meio
 2008,1º Turno,3,Campinense,6,4,3,1,1,1,4,4,meio
-2008,1º Turno,3,Esporte de Patos,7,4,3,1,1,1,2,2,meio
+2008,1º Turno,3,Esporte de Patos,7,4,3,1,1,1,4,4,meio
 2008,1º Turno,3,Desportiva Guarabira,8,1,3,0,1,2,1,3,rebaixamento
 2008,1º Turno,3,Cruzeiro-PB,9,1,3,0,1,2,3,8,rebaixamento
-2008,1º Turno,3,Atlético-PB,10,0,3,0,0,3,1,4,rebaixamento
+2008,1º Turno,3,Atlético-PB,10,0,3,0,0,3,3,6,rebaixamento
 2008,1º Turno,4,Botafogo-PB,1,9,4,3,0,1,4,2,meio
 2008,1º Turno,4,Treze,2,9,4,3,0,1,5,4,meio
 2008,1º Turno,4,Sousa,3,8,4,2,2,0,6,2,meio
 2008,1º Turno,4,Queimadense,4,7,4,2,1,1,6,4,meio
 2008,1º Turno,4,Nacional-PB,5,7,4,2,1,1,4,3,meio
 2008,1º Turno,4,Campinense,6,5,4,1,2,1,5,5,meio
-2008,1º Turno,4,Esporte de Patos,7,5,4,1,2,1,2,2,meio
+2008,1º Turno,4,Esporte de Patos,7,5,4,1,2,1,4,4,meio
 2008,1º Turno,4,Desportiva Guarabira,8,4,4,1,1,2,3,3,rebaixamento
 2008,1º Turno,4,Cruzeiro-PB,9,1,4,0,1,3,4,10,rebaixamento
-2008,1º Turno,4,Atlético-PB,10,0,4,0,0,4,1,5,rebaixamento
+2008,1º Turno,4,Atlético-PB,10,0,4,0,0,4,3,7,rebaixamento
 2008,1º Turno,5,Treze,1,12,5,4,0,1,9,5,meio
 2008,1º Turno,5,Sousa,2,11,5,3,2,0,9,3,meio
 2008,1º Turno,5,Botafogo-PB,3,9,5,3,0,2,4,3,meio
 2008,1º Turno,5,Campinense,4,8,5,2,2,1,8,7,meio
-2008,1º Turno,5,Esporte de Patos,5,8,5,2,2,1,3,2,meio
+2008,1º Turno,5,Esporte de Patos,5,8,5,2,2,1,5,4,meio
 2008,1º Turno,5,Queimadense,6,7,5,2,1,2,7,8,meio
 2008,1º Turno,5,Nacional-PB,7,7,5,2,1,2,5,6,meio
 2008,1º Turno,5,Desportiva Guarabira,8,4,5,1,1,3,5,6,rebaixamento
 2008,1º Turno,5,Cruzeiro-PB,9,4,5,1,1,3,6,11,rebaixamento
-2008,1º Turno,5,Atlético-PB,10,0,5,0,0,5,2,7,rebaixamento
-2008,1º Turno,6,Sousa,1,14,6,4,2,0,11,4,meio
+2008,1º Turno,5,Atlético-PB,10,0,5,0,0,5,4,9,rebaixamento
+2008,1º Turno,6,Sousa,1,14,6,4,2,0,12,4,meio
 2008,1º Turno,6,Treze,2,12,6,4,0,2,9,7,meio
 2008,1º Turno,6,Campinense,3,11,6,3,2,1,10,7,meio
 2008,1º Turno,6,Nacional-PB,4,10,6,3,1,2,8,7,meio
 2008,1º Turno,6,Botafogo-PB,5,10,6,3,1,2,7,6,meio
 2008,1º Turno,6,Queimadense,6,8,6,2,2,2,10,11,meio
-2008,1º Turno,6,Esporte de Patos,7,8,6,2,2,2,4,5,meio
+2008,1º Turno,6,Esporte de Patos,7,8,6,2,2,2,6,7,meio
 2008,1º Turno,6,Desportiva Guarabira,8,7,6,2,1,3,9,7,rebaixamento
 2008,1º Turno,6,Cruzeiro-PB,9,4,6,1,1,4,7,15,rebaixamento
-2008,1º Turno,6,Atlético-PB,10,0,6,0,0,6,3,9,rebaixamento
-2008,1º Turno,7,Sousa,1,17,7,5,2,0,15,6,meio
+2008,1º Turno,6,Atlético-PB,10,0,6,0,0,6,5,12,rebaixamento
+2008,1º Turno,7,Sousa,1,17,7,5,2,0,16,6,meio
 2008,1º Turno,7,Treze,2,13,7,4,1,2,11,9,meio
 2008,1º Turno,7,Queimadense,3,11,7,3,2,2,13,12,meio
 2008,1º Turno,7,Campinense,4,11,7,3,2,2,12,11,meio
 2008,1º Turno,7,Nacional-PB,5,11,7,3,2,2,10,9,meio
 2008,1º Turno,7,Botafogo-PB,6,11,7,3,2,2,9,8,meio
-2008,1º Turno,7,Esporte de Patos,7,9,7,2,3,2,5,6,meio
+2008,1º Turno,7,Esporte de Patos,7,9,7,2,3,2,7,8,meio
 2008,1º Turno,7,Desportiva Guarabira,8,8,7,2,2,3,10,8,rebaixamento
 2008,1º Turno,7,Cruzeiro-PB,9,5,7,1,2,4,9,17,rebaixamento
-2008,1º Turno,7,Atlético-PB,10,0,7,0,0,7,4,12,rebaixamento
-2008,1º Turno,8,Sousa,1,18,8,5,3,0,17,8,meio
+2008,1º Turno,7,Atlético-PB,10,0,7,0,0,7,6,15,rebaixamento
+2008,1º Turno,8,Sousa,1,18,8,5,3,0,18,8,meio
 2008,1º Turno,8,Treze,2,16,8,5,1,2,14,11,meio
 2008,1º Turno,8,Nacional-PB,3,14,8,4,2,2,12,9,meio
 2008,1º Turno,8,Campinense,4,14,8,4,2,2,14,12,meio
 2008,1º Turno,8,Queimadense,5,12,8,3,3,2,15,14,meio
 2008,1º Turno,8,Botafogo-PB,6,11,8,3,2,3,10,10,meio
-2008,1º Turno,8,Esporte de Patos,7,9,8,2,3,3,6,8,meio
+2008,1º Turno,8,Esporte de Patos,7,9,8,2,3,3,8,10,meio
 2008,1º Turno,8,Desportiva Guarabira,8,8,8,2,2,4,12,11,rebaixamento
 2008,1º Turno,8,Cruzeiro-PB,9,8,8,2,2,4,11,18,rebaixamento
-2008,1º Turno,8,Atlético-PB,10,0,8,0,0,8,4,14,rebaixamento
-2008,1º Turno,9,Sousa,1,21,9,6,3,0,20,9,meio
+2008,1º Turno,8,Atlético-PB,10,0,8,0,0,8,6,17,rebaixamento
+2008,1º Turno,9,Sousa,1,21,9,6,3,0,21,9,meio
 2008,1º Turno,9,Campinense,2,17,9,5,2,2,16,12,meio
 2008,1º Turno,9,Treze,3,16,9,5,1,3,16,14,meio
 2008,1º Turno,9,Queimadense,4,15,9,4,3,2,17,14,meio
 2008,1º Turno,9,Botafogo-PB,5,14,9,4,2,3,13,12,meio
 2008,1º Turno,9,Nacional-PB,6,14,9,4,2,3,12,11,meio
 2008,1º Turno,9,Desportiva Guarabira,7,9,9,2,3,4,13,12,meio
-2008,1º Turno,9,Esporte de Patos,8,9,9,2,3,4,6,10,rebaixamento
+2008,1º Turno,9,Esporte de Patos,8,9,9,2,3,4,8,12,rebaixamento
 2008,1º Turno,9,Cruzeiro-PB,9,8,9,2,2,5,12,21,rebaixamento
-2008,1º Turno,9,Atlético-PB,10,1,9,0,1,8,5,15,rebaixamento
+2008,1º Turno,9,Atlético-PB,10,1,9,0,1,8,7,18,rebaixamento
 2008,2º Turno,1,Nacional-PB,1,3,1,1,0,0,5,0,meio
 2008,2º Turno,1,Sousa,2,3,1,1,0,0,4,2,meio
 2008,2º Turno,1,Desportiva Guarabira,3,3,1,1,0,0,3,1,meio

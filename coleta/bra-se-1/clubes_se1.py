@@ -31,20 +31,11 @@ GENERICOS = r"(?:ec|fc|sc|ac|aa|ad|cs|ca|se|ge|cr|ae|aec|ser|sad|saf|esporte clu
 
 # código do ogol -> nome de exibição no futebol.db (quando o nome do ogol não basta para achar), com o motivo
 MANUAL_DB: dict[str, tuple[str, str]] = {
-    "3333": ("J.Malucelli", "o ogol escreve 'JMalucelli'; é o J. Malucelli do banco (Série A 2000)"),
-    "24836": ("Novorizontino", "Grêmio Novorizontino (2010-); o banco separou o GE Novorizontino (1973-1999) em 20/11/2026"),
     "rs-se1-santa-cruz-estancia": ("Santa Cruz-SE", "o EC Santa Cruz de Estância, o mesmo clube da Taça Brasil de 1960 e 1961 "
                                                     "no banco (BRSE1-001, revisão de 23/12, item 9)"),
 }
 # código do ogol -> nome de exibição de clube novo (quando o nome curto do ogol não serve ou confunde), com o motivo
 MANUAL_NOVO: dict[str, tuple[str, str]] = {
-    "68358": ("Corinthians Prudente", "EC Corinthians de Presidente Prudente (1996): não é o Corinthians paulistano do banco"),
-    "45210": ("Maringá", "Maringá FC fundado em 2010 (Copa do Brasil 2025): não é o GE Maringá do banco"),
-    "241210": ("Maringá FC 1995", "Maringá FC fundado em 1995 (Copa do Brasil 1997): outro clube, nome como no ogol"),
-    "60858": ("GE Novorizontino", "Grêmio Esportivo Novorizontino (1973-1999, campeão de 1994): outro clube; o 'Novorizontino' "
-                                  "do banco fica com o Grêmio Novorizontino, fundado em 2010 (decisão do Guilherme, 20/11/2026)"),
-    "20122": ("Linhares EC", "dois clubes de Linhares-ES: o EC (anos 1990) e o FC (anos 2000); o sufixo já distingue"),
-    "9783": ("Linhares FC", "dois clubes de Linhares-ES: o EC (anos 1990) e o FC (anos 2000); o sufixo já distingue"),
 }
 # grafias do mesmo clube (chave -> chave), como em serie_b/clubes.py
 ALIAS = {

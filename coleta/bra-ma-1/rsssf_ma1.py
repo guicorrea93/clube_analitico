@@ -311,6 +311,21 @@ def _finais_1949(t: str) -> str:
 
 _NOTA_ASTERISCO = (r"(?m)^[ \t]*(\*[^\n]*?)[ \t]*$", r"(\1)", "linha com \"*\" (\"* classificados para final\") é nota, não fase")
 _POR_PAGINA: list[tuple[str, list]] = [
+    # 2005: o Santa Inês 3-2 de 08/05 foi contra o Moto Club, não o Sampaio Corrêa: os dois gols do outro lado são de Samu
+    # e Róbson, do Moto (Samu marcou pelo Moto em 15/04), e o ogol, o Futebol Nacional e a Bola n@ Área dão Moto Club
+    # (BRMA1-005)
+    ("ma2005.htm", [(r"(?m)^(Santa Inês[ \t]+3-2[ \t]+)Sampaio Corrêa[ \t]*$",
+                     r"\g<1>Moto Clube  [adversário do ogol, do Futebol Nacional e da Bola n@ Área; a página dá Sampaio Corrêa]",
+                     "adversário trocado")]),
+    # 1999: as decisões dos grupos ("Decisão Group E") eram lidas como grupo, e os jogos de volta do grupo G, depois da
+    # decisão do grupo F, ficavam nela; os títulos viram fase (FASE_ANO) e o grupo G volta à repescagem (BRMA1-006)
+    ("ma1999.htm", [(r"(?m)^Decisão Group E[ \t]*$", "Decisão do 1º Turno", "decisão do grupo E (1º turno) como fase"),
+                    (r"(?ms)^Decisão Group F[ \t]*$(.*?)^Group G[ \t]*$", "Decisão da Repescagem F\\1Repescagem\nGroup G",
+                     "decisão do grupo F como fase; o grupo G volta à repescagem"),
+                    (r"(?m)^Decisão Group G[ \t]*$", "Decisão da Repescagem G", "decisão do grupo G como fase"),
+                    (r"(?m)^Decisão Group A[ \t]*$", "Decisão da Segunda Fase do 2º Turno", "decisão do grupo A como fase")]),
+    # 1982: "[Nov 23, 1981]" entre 21/11/1982 e 24/11/1982 (o ano errado na página; BRMA1-005)
+    ("ma1982.htm", [(r"(?m)^\[Nov 23, 1981\][ \t]*$", "[Nov 23, 1982]", "ano errado na data")]),
     # 1977: o desempate do grupo A do 2º turno ("Group A Tiebreaker") ficava dentro do grupo, como jogo do turno
     # (BRMA1-002, revisão de 23/12, item 7)
     # e a fase final ficava no 4º turno, com a "Fifth Stage" (a nota do bônus embaixo do título tomava o lugar dele)
@@ -448,6 +463,16 @@ FASE_ANO: dict[str, dict[str, str]] = {
              "Playoff for Extra Point": "Desempate", "Final Phase": "Fase final"},
     # 1981: a Taça Cidade de São Luís antes do 1º turno (dá pontos de bônus para ele)
     "1981": {"TAÇA CIDADE DE SÃO LUÍS": "Fase preliminar"},
+    # 1999: dois turnos ("First Round", "Second Round"); no 1º, o grupo E e a repescagem (grupos F e G) em paralelo, cada
+    # um com a sua decisão; no 2º, a decisão do grupo A da 2ª fase e a fase final (BRMA1-006). Antes a repescagem vinha
+    # depois da 2ª fase, e o Pindaré, com 32 pontos, ficava em último, atrás de quem jogou as mesmas fases com menos pontos
+    "1999": {"First Round - First Phase": "1º Turno", "First Round - Second Phase": "1º Turno - Segunda fase",
+             "Decisão do 1º Turno": "1º Turno - Final", "Repescagem": "1º Turno - Repescagem",
+             "Decisão da Repescagem F": "1º Turno - Repescagem|Decisão do Grupo F",
+             "Decisão da Repescagem G": "1º Turno - Repescagem|Decisão do Grupo G",
+             "Second Round - First Phase": "2º Turno", "Second Round - Second Phase": "2º Turno - Segunda fase",
+             "Decisão da Segunda Fase do 2º Turno": "2º Turno - Segunda fase|Decisão do Grupo A",
+             "Second Round - Final Phase": "2º Turno - Fase final", "Championship Final": "Final"},
     # 2003: o jogo extra de cada turno ("Playoff") antes das quartas
     "2003": {"1. Turno - Playoff": "1º Turno - Desempate", "2. Turno - Playoff": "2º Turno - Desempate"},
     "2026": {"Decisão do Descenso": "Torneio de rebaixamento"},

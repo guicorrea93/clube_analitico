@@ -87,7 +87,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1986 | RSSSF | 10 | 106 (0) | 270 | 0 | 1 / 2 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1987 | RSSSF | 10 | 136 (0) | 342 | 0 | 1 / 2 | Auto Esporte | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1988 | RSSSF | 10 | 115 (0) | 280 | 0 | 4 / 4 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1989 | RSSSF | 10 | 216 (0) | 524 | 0 | 6 / 0 | Treze | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1989 | RSSSF | 10 | 216 (0) | 524 | 0 | 6 / 0 | Treze | RSSSF (classificação geral publicada) |
 | 1990 | RSSSF | 10 | 102 (0) | 238 | 0 | 5 / 0 | Auto Esporte | RSSSF (classificação geral publicada) |
 | 1991 | RSSSF | 10 | 144 (0) | 317 | 0 | 4 / 0 | Campinense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1992 | RSSSF | 12 | 269 (0) | 721 | 0 | 3 / 2 | Auto Esporte | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -100,13 +100,13 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1999 | RSSSF | 16 | 232 (0) | 664 | 0 | 2 / 2 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2000 | RSSSF | 10 | 102 (0) | 273 | 0 | 1 / 1 | Treze | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2001 | RSSSF + ogol | 10 | 102 (102) | 296 | 0 | 0 / 3 | Treze | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2002 | RSSSF + ogol | 15 | 88 (88) | 278 | 0 | 3 / 1 | Atlético-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2002 | RSSSF + ogol | 15 | 88 (88) | 277 | 0 | 3 / 1 | Atlético-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2003 | RSSSF + ogol | 10 | 104 (104) | 340 | 171 | 2 / 0 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2004 | RSSSF + ogol | 9 | 86 (86) | 260 | 144 | 2 / 1 | Campinense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2005 | RSSSF + ogol | 8 | 68 (68) | 230 | 230 | 2 / 1 | Treze | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2006 | RSSSF + ogol | 9 | 86 (86) | 246 | 0 | 1 / 2 | Treze | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2007 | RSSSF + ogol | 10 | 104 (104) | 356 | 0 | 1 / 2 | Nacional-PB | RSSSF (classificação geral publicada) |
-| 2008 | RSSSF + ogol | 10 | 104 (104) | 317 | 0 | 1 / 2 | Campinense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2008 | RSSSF + ogol | 10 | 104 (104) | 322 | 0 | 1 / 2 | Campinense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2009 | RSSSF + ogol | 8 | 70 (70) | 188 | 0 | 3 / 0 | Sousa | RSSSF (classificação geral publicada) |
 | 2010 | RSSSF + ogol | 10 | 102 (102) | 294 | 0 | 3 / 0 | Treze | RSSSF (classificação geral publicada) |
 | 2011 | RSSSF + ogol | 10 | 96 (96) | 302 | 292 | 1 / 1 | Treze | RSSSF (classificação geral publicada) |
@@ -916,7 +916,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Santos
 - Santos — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santos-PB)
-- vice pela Wikipédia: Botafogo-PB (Wikipédia e a tabela da fase final da página (Botafogo, 2º); a classificação geral da página e o 2º da tabela calculada dão o Nacional de Patos; o Futebol Nacional não dá vice)
 
 ### 1990
 
@@ -1168,6 +1167,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - placar diferente no ogol — Vila Branca x Sousa (2002-05-02): RSSSF 2-2, ogol 2-1; fica o da RSSSF
 - só na RSSSF (não achado no ogol): Santa Cruz-PB None-None Auto Esporte (2002-03-31)
 - W.O. do ogol sem vencedor que a tabela publicada decida, fica de fora: Atlético-PB x Campinense (2002-05-30)
+- 1 placares corrigidos (placares_corrigidos.csv, ogol e Bola n@ Área (os dois dão 2-1; BRPB1-005))
 
 ### 2003
 
@@ -1207,13 +1207,18 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2008
 
+- tabela publicada x jogos — 1º Turno / -: Sousa tabela [9, 6, 3, 0, 20, 9] jogos [9, 6, 3, 0, 21, 9] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — 1º Turno / -: Campinense tabela [9, 5, 2, 2, 15, 12] jogos [9, 5, 2, 2, 16, 12] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — 1º Turno / -: Atlético-PB tabela [9, 0, 1, 8, 5, 13] jogos [9, 0, 1, 8, 5, 15] — placar diverge entre RSSSF e ogol em Esporte de Patos x Atlético-PB (1-0 x 3-2) e nenhuma das versões fecha com a tabela; fica a RSSSF
+- tabela publicada x jogos — 1º Turno / -: Esporte de Patos tabela [9, 2, 3, 4, 6, 10] jogos [9, 2, 3, 4, 8, 12] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — 1º Turno / -: Atlético-PB tabela [9, 0, 1, 8, 5, 13] jogos [9, 0, 1, 8, 7, 18] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase final / -: Treze tabela [23, 10, 4, 9, 40, 40] jogos [24, 10, 4, 10, 40, 43] — a tabela conta 23 jogos e as fontes trazem 24
-- tabela publicada x jogos — Fase final / -: Atlético-PB tabela [18, 2, 3, 13, 16, 29] jogos [18, 2, 3, 13, 16, 31] — placar diverge entre RSSSF e ogol em Esporte de Patos x Atlético-PB (1-0 x 3-2) e nenhuma das versões fecha com a tabela; fica a RSSSF
+- tabela publicada x jogos — Fase final / -: Sousa tabela [26, 15, 6, 5, 50, 24] jogos [26, 15, 6, 5, 51, 24] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Fase final / -: Esporte de Patos tabela [18, 4, 9, 5, 20, 23] jogos [18, 4, 9, 5, 22, 25] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Fase final / -: Atlético-PB tabela [18, 2, 3, 13, 16, 29] jogos [18, 2, 3, 13, 18, 34] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - mando invertido no ogol — RSSSF Nacional-PB 2-0 Cruzeiro-PB, ogol Cruzeiro-PB 0-2 Nacional-PB (2008-01-20); fica a RSSSF
 - placar diferente no ogol — Esporte de Patos x Atlético-PB (2008-01-20): RSSSF 1-0, ogol 3-2; fica o da RSSSF
 - placar diferente no ogol — Atlético-PB x Sousa (2008-02-10): RSSSF 1-2, ogol 1-3; fica o da RSSSF
+- 2 placares corrigidos (placares_corrigidos.csv, ogol e Bola n@ Área (os dois dão 3-2; o Futebol Nacional dá 3-1; BRPB1-005))
 
 ### 2009
 
