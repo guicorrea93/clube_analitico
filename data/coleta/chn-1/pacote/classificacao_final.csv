@@ -1,20 +1,20 @@
 temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pontos,ajuste_pontos,situacao,fonte,observacao
-1951,1,North East China,7,6,1,0,31,0,13,,campeao,RSSSF (chinahist: North West),
-1951,2,East China,7,6,0,1,23,6,12,,,RSSSF (chinahist: North West),
-1951,3,Bayi,7,4,1,2,22,10,9,,,RSSSF (chinahist: North West),
-1951,4,North China,7,4,1,2,21,13,9,,,RSSSF (chinahist: North West),
-1951,5,South Central China,7,3,0,4,12,21,6,,,RSSSF (chinahist: North West),
-1951,6,Locomotive,7,2,1,4,15,9,5,,,RSSSF (chinahist: North West),
-1951,7,North West China,7,1,0,6,5,43,2,,,RSSSF (chinahist: North West),
-1951,8,South West China,7,0,0,7,7,34,0,,,RSSSF (chinahist: North West),
+1951,1,North East China,7,6,1,0,31,0,13,,campeao,RSSSF (chinahist: Championship),
+1951,2,East China,7,6,0,1,23,6,12,,,RSSSF (chinahist: Championship),
+1951,3,Bayi,7,4,1,2,22,10,9,,,RSSSF (chinahist: Championship),
+1951,4,North China,7,4,1,2,21,13,9,,,RSSSF (chinahist: Championship),
+1951,5,South Central China,7,3,0,4,12,21,6,,,RSSSF (chinahist: Championship),
+1951,6,Locomotive,7,2,1,4,15,9,5,,,RSSSF (chinahist: Championship),
+1951,7,North West China,7,1,0,6,5,43,2,,,RSSSF (chinahist: Championship),
+1951,8,South West China,7,0,0,7,7,34,0,,,RSSSF (chinahist: Championship),
 1953,1,Bayi,,,,,,,,,campeao,"Wikipédia (lista de campeões: campeão, vice e 3º)",
-1953,2,North East China,,,,,,,,,,"Wikipédia (lista de campeões: campeão, vice e 3º)",
-1953,3,East China,,,,,,,,,,"Wikipédia (lista de campeões: campeão, vice e 3º)",
-1954,1,North East China,4,4,0,0,15,3,8,,campeao,"RSSSF (chinahist: Held in Beijing, October 19-26.)",
-1954,2,South Central China,4,1,2,1,5,12,4,,,"RSSSF (chinahist: Held in Beijing, October 19-26.)",
-1954,3,East China,4,1,2,1,8,6,4,,,"RSSSF (chinahist: Held in Beijing, October 19-26.)",
-1954,4,Locomotive,4,1,1,2,8,5,3,,,"RSSSF (chinahist: Held in Beijing, October 19-26.)",
-1954,5,South West China,4,0,1,3,3,13,1,,,"RSSSF (chinahist: Held in Beijing, October 19-26.)",
+1953,2,East China,,,,,,,,,,"zuqiuziliao 1953a (""华东队获亚军，东北队列第三"") e Wikipédia zh 上海足球队; decisão D-249",
+1953,3,North East China,,,,,,,,,,"zuqiuziliao 1953a (""华东队获亚军，东北队列第三"") e Wikipédia zh 上海足球队; decisão D-249",
+1954,1,North East China,4,4,0,0,15,3,8,,campeao,RSSSF (chinahist: Championship),
+1954,2,South Central China,4,1,2,1,5,12,4,,,RSSSF (chinahist: Championship),
+1954,3,East China,4,1,2,1,8,6,4,,,RSSSF (chinahist: Championship),
+1954,4,Locomotive,4,1,1,2,8,5,3,,,RSSSF (chinahist: Championship),
+1954,5,South West China,4,0,1,3,3,13,1,,,RSSSF (chinahist: Championship),
 1955,1,Central Sports Institute,10,8,1,1,33,8,17,,campeao,RSSSF (chinahist: Wuhan),
 1955,2,Dalian Shipyards,10,8,1,1,40,7,17,,,RSSSF (chinahist: Wuhan),
 1955,3,Locomotive,10,6,3,1,22,8,15,,,RSSSF (chinahist: Wuhan),
@@ -36,18 +36,18 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1956,8,Nanjing Army Unit,,,,,,,,,,RSSSF (chinahist: Final Placings),
 1956,9,Locomotive,,,,,,,,,,RSSSF (chinahist: Final Placings),
 1956,10,Wuhan Sports Institute,,,,,,,,,,RSSSF (chinahist: Final Placings),
-1957,1,Beijing Guoan,11,8,3,0,28,10,30,,campeao,RSSSF (chinahist: August 1st are the main army team. The v),
-1957,2,Tianjin Jinmen Tiger,20,15,3,2,48,18,53,,,RSSSF (chinahist: August 1st are the main army team. The v),
-1957,3,Bayi,11,7,3,1,23,5,28,,,RSSSF (chinahist: August 1st are the main army team. The v),
-1957,4,1st Ministry Machine Building,20,10,6,4,36,17,46,,,RSSSF (chinahist: August 1st are the main army team. The v),
-1957,5,Red Flag,20,9,5,6,38,28,43,,,RSSSF (chinahist: August 1st are the main army team. The v),
-1957,6,Shenyang Army Unit,20,7,6,7,33,39,40,,,RSSSF (chinahist: August 1st are the main army team. The v),
-1957,7,Yanbian Funde,20,8,3,9,31,41,39,,,RSSSF (chinahist: August 1st are the main army team. The v),
-1957,8,Shanghai Sports Institute,20,6,4,10,20,26,36,,,RSSSF (chinahist: August 1st are the main army team. The v),
-1957,9,Locomotive,20,5,5,10,25,31,35,,,RSSSF (chinahist: August 1st are the main army team. The v),
-1957,10,Shenyang Sports Institute,20,5,3,12,26,41,33,,,RSSSF (chinahist: August 1st are the main army team. The v),
-1957,11,Wuhan Sports Institute,20,5,2,13,17,40,32,,,RSSSF (chinahist: August 1st are the main army team. The v),
-1957,12,Nanjing Army Unit,20,2,5,13,15,44,29,,,RSSSF (chinahist: August 1st are the main army team. The v),
+1957,1,Beijing Guoan,11,8,3,0,28,10,30,,campeao,RSSSF (chinahist: Championship),
+1957,2,Tianjin Jinmen Tiger,20,15,3,2,48,18,53,,,RSSSF (chinahist: Championship),
+1957,3,Bayi,11,7,3,1,23,5,28,,,RSSSF (chinahist: Championship),
+1957,4,1st Ministry Machine Building,20,10,6,4,36,17,46,,,RSSSF (chinahist: Championship),
+1957,5,Red Flag,20,9,5,6,38,28,43,,,RSSSF (chinahist: Championship),
+1957,6,Shenyang Army Unit,20,7,6,7,33,39,40,,,RSSSF (chinahist: Championship),
+1957,7,Yanbian Funde,20,8,3,9,31,41,39,,,RSSSF (chinahist: Championship),
+1957,8,Shanghai Sports Institute,20,6,4,10,20,26,36,,,RSSSF (chinahist: Championship),
+1957,9,Locomotive,20,5,5,10,25,31,35,,,RSSSF (chinahist: Championship),
+1957,10,Shenyang Sports Institute,20,5,3,12,26,41,33,,,RSSSF (chinahist: Championship),
+1957,11,Wuhan Sports Institute,20,5,2,13,17,40,32,,rebaixado,RSSSF (chinahist: Championship),"rebaixado (RSSSF chinahist: ""Wuhan Sports Institute relegated.""; não está na 1ª divisão de 1958)"
+1957,12,Nanjing Army Unit,20,2,5,13,15,44,29,,,RSSSF (chinahist: Championship),
 1958,1,Beijing Guoan,21,17,3,1,54,13,58,,campeao,RSSSF (chinahist: Championship),
 1958,2,Shenyang,21,12,2,7,39,30,47,,,RSSSF (chinahist: Championship),
 1958,3,Tianjin Jinmen Tiger,21,8,7,6,34,20,44,,,RSSSF (chinahist: Championship),
@@ -61,7 +61,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1958,11,Chengdu,21,3,5,13,13,50,32,,,RSSSF (chinahist: Championship),
 1960,1,Tianjin Jinmen Tiger,6,4,1,1,11,5,9,,campeao,RSSSF (chinahist: Final Group),
 1960,2,Liaoning Whowin,6,4,0,2,8,3,8,,,RSSSF (chinahist: Final Group),
-1960,3,Shanghai A,6,2,1,3,7,9,5,,,RSSSF (chinahist: Final Group),
+1960,3,Shanghai Shenhua,6,2,1,3,7,9,5,,,RSSSF (chinahist: Final Group),
 1960,4,Yanbian Funde,6,1,2,3,6,15,4,,,RSSSF (chinahist: Final Group),
 1960,5,Guangdong Hongyuan,6,1,1,4,7,16,3,,,RSSSF (chinahist: Final Group),
 1960,6,Shenyang Army Unit,6,0,1,5,4,15,1,,,RSSSF (chinahist: Final Group),
@@ -112,7 +112,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1962,19,Jiangsu FC,8,2,0,6,6,18,4,,,RSSSF (chinahist: Positions 12-20),
 1962,20,Heilongjiang,8,1,2,5,5,13,4,,,RSSSF (chinahist: Positions 12-20),
 1962,21,Bayi Youth,7,5,1,1,12,3,11,,,RSSSF (chinahist: Positions 21-28),
-1962,22,Beijing Sports Team,7,4,1,2,10,5,9,,,RSSSF (chinahist: Positions 21-28),T.=Teachers
+1962,22,Beijing Sports Teachers,7,4,1,2,10,5,9,,,RSSSF (chinahist: Positions 21-28),T.=Teachers
 1962,23,Sichuan Youth,7,2,3,2,5,6,7,,,RSSSF (chinahist: Positions 21-28),
 1962,24,Beijing Workers,7,2,3,2,4,3,7,,,RSSSF (chinahist: Positions 21-28),
 1962,25,Guangzhou Qianwei,7,1,4,2,4,5,6,,,RSSSF (chinahist: Positions 21-28),
@@ -128,7 +128,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1963,7,Liaoning Workers,5,2,1,2,8,7,5,,,RSSSF (chinahist: Positions 5-10),
 1963,8,Liaoning Youth,5,2,1,2,9,8,5,,,RSSSF (chinahist: Positions 5-10),
 1963,9,Shanghai Youth,5,1,2,2,4,5,4,,,RSSSF (chinahist: Positions 5-10),
-1963,10,Beijing Sports Team,5,1,1,3,5,11,3,,,RSSSF (chinahist: Positions 5-10),T.=Teachers
+1963,10,Beijing Sports Teachers,5,1,1,3,5,11,3,,,RSSSF (chinahist: Positions 5-10),T.=Teachers
 1963,11,Shanghai Shenhua,,,,,,,,,,RSSSF (chinahist) e zuqiuziliao (Web Archive),"11º ou 12º, sem ordem entre os dois (RSSSF chinahist: ""Shanghai and August 1st considered to have finished 11th and 12th""; zuqiuziliao 1963a: ""上海队、八一队名次均保留在前12名以内""); não jogou a segunda fase (compromisso internacional)"
 1963,12,Bayi,,,,,,,,,,RSSSF (chinahist) e zuqiuziliao (Web Archive),"11º ou 12º, sem ordem entre os dois (RSSSF chinahist: ""Shanghai and August 1st considered to have finished 11th and 12th""; zuqiuziliao 1963a: ""上海队、八一队名次均保留在前12名以内""); jogou a fase final sem concorrer à colocação"
 1963,13,Nanjing Army Unit,8,8,0,0,14,1,16,,,RSSSF (chinahist: Positions 13-21),
@@ -214,29 +214,29 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1973,37,Ji'nan Army Unit,6,2,0,4,6,15,4,,,RSSSF (chinahist: Positions 33-39),
 1973,38,Air Force de Beijing,6,2,0,4,8,12,4,,,RSSSF (chinahist: Positions 33-39),
 1973,39,Guiyang,6,1,0,5,2,15,2,,,RSSSF (chinahist: Positions 33-39),
-1974,1,Bayi,9,7,1,1,18,3,15,,campeao,RSSSF (chinahist: Liaoning Youth and Tianjin Youth qualifi),
-1974,2,Tianjin Jinmen Tiger,9,7,1,1,17,6,15,,,RSSSF (chinahist: Liaoning Youth and Tianjin Youth qualifi),
-1974,3,Beijing Guoan,9,6,2,1,17,5,14,,,RSSSF (chinahist: Liaoning Youth and Tianjin Youth qualifi),
-1974,4,Liaoning Whowin,9,6,0,3,16,8,12,,,RSSSF (chinahist: Liaoning Youth and Tianjin Youth qualifi),
-1974,5,Hebei,9,5,0,4,14,8,10,,,RSSSF (chinahist: Liaoning Youth and Tianjin Youth qualifi),
-1974,6,Liaoning Youth,9,3,2,4,4,12,8,,,RSSSF (chinahist: Liaoning Youth and Tianjin Youth qualifi),
-1974,7,Beijing Army Unit,9,3,0,6,5,8,6,,,RSSSF (chinahist: Liaoning Youth and Tianjin Youth qualifi),
-1974,8,Yanbian Funde,9,2,1,6,5,14,5,,,RSSSF (chinahist: Liaoning Youth and Tianjin Youth qualifi),
-1974,9,Sichuan First City,9,2,0,7,6,13,4,,,RSSSF (chinahist: Liaoning Youth and Tianjin Youth qualifi),
-1974,10,Tianjin Youth,9,0,1,8,3,28,1,,,RSSSF (chinahist: Liaoning Youth and Tianjin Youth qualifi),
-1974,11,Shenyang Army Unit,12,9,3,0,24,6,21,,,RSSSF (chinahist: Shanghai Youth and Gaungdong Youth quali),
-1974,12,Guangdong Hongyuan,12,9,1,2,41,12,19,,,RSSSF (chinahist: Shanghai Youth and Gaungdong Youth quali),
-1974,13,Guangzhou Army Unit,12,8,1,3,24,12,17,,,RSSSF (chinahist: Shanghai Youth and Gaungdong Youth quali),
-1974,14,Shaanxi,12,7,3,2,15,6,17,,,RSSSF (chinahist: Shanghai Youth and Gaungdong Youth quali),
-1974,15,Fujian,12,7,2,3,22,12,16,,,RSSSF (chinahist: Shanghai Youth and Gaungdong Youth quali),
-1974,16,Guangxi,12,4,5,3,25,22,13,,,RSSSF (chinahist: Shanghai Youth and Gaungdong Youth quali),
-1974,17,Yunnan,12,5,1,6,17,17,11,,,RSSSF (chinahist: Shanghai Youth and Gaungdong Youth quali),
-1974,18,Hunan,12,3,3,6,15,22,9,,,RSSSF (chinahist: Shanghai Youth and Gaungdong Youth quali),
-1974,19,Shanghai Youth,12,4,1,7,15,23,9,,,RSSSF (chinahist: Shanghai Youth and Gaungdong Youth quali),
-1974,20,Guangdong Youth,12,4,1,7,13,23,9,,,RSSSF (chinahist: Shanghai Youth and Gaungdong Youth quali),
-1974,21,Jiangsu FC,12,4,1,7,18,22,9,,,RSSSF (chinahist: Shanghai Youth and Gaungdong Youth quali),
-1974,22,Guizhou,12,1,3,8,7,30,5,,,RSSSF (chinahist: Shanghai Youth and Gaungdong Youth quali),
-1974,23,Kunming Army Unit,12,0,1,11,7,36,1,,,RSSSF (chinahist: Shanghai Youth and Gaungdong Youth quali),
+1974,1,Bayi,9,7,1,1,18,3,15,,campeao,RSSSF (chinahist: Championship Group),
+1974,2,Tianjin Jinmen Tiger,9,7,1,1,17,6,15,,,RSSSF (chinahist: Championship Group),
+1974,3,Beijing Guoan,9,6,2,1,17,5,14,,,RSSSF (chinahist: Championship Group),
+1974,4,Liaoning Whowin,9,6,0,3,16,8,12,,,RSSSF (chinahist: Championship Group),
+1974,5,Hebei,9,5,0,4,14,8,10,,,RSSSF (chinahist: Championship Group),
+1974,6,Liaoning Youth,9,3,2,4,4,12,8,,,RSSSF (chinahist: Championship Group),
+1974,7,Beijing Army Unit,9,3,0,6,5,8,6,,,RSSSF (chinahist: Championship Group),
+1974,8,Yanbian Funde,9,2,1,6,5,14,5,,,RSSSF (chinahist: Championship Group),
+1974,9,Sichuan First City,9,2,0,7,6,13,4,,,RSSSF (chinahist: Championship Group),
+1974,10,Tianjin Youth,9,0,1,8,3,28,1,,,RSSSF (chinahist: Championship Group),
+1974,11,Shenyang Army Unit,12,9,3,0,24,6,21,,,RSSSF (chinahist: Positions 11-23),
+1974,12,Guangdong Hongyuan,12,9,1,2,41,12,19,,,RSSSF (chinahist: Positions 11-23),
+1974,13,Guangzhou Army Unit,12,8,1,3,24,12,17,,,RSSSF (chinahist: Positions 11-23),
+1974,14,Shaanxi,12,7,3,2,15,6,17,,,RSSSF (chinahist: Positions 11-23),
+1974,15,Fujian,12,7,2,3,22,12,16,,,RSSSF (chinahist: Positions 11-23),
+1974,16,Guangxi,12,4,5,3,25,22,13,,,RSSSF (chinahist: Positions 11-23),
+1974,17,Yunnan,12,5,1,6,17,17,11,,,RSSSF (chinahist: Positions 11-23),
+1974,18,Hunan,12,3,3,6,15,22,9,,,RSSSF (chinahist: Positions 11-23),
+1974,19,Shanghai Youth,12,4,1,7,15,23,9,,,RSSSF (chinahist: Positions 11-23),
+1974,20,Guangdong Youth,12,4,1,7,13,23,9,,,RSSSF (chinahist: Positions 11-23),
+1974,21,Jiangsu FC,12,4,1,7,18,22,9,,,RSSSF (chinahist: Positions 11-23),
+1974,22,Guizhou,12,1,3,8,7,30,5,,,RSSSF (chinahist: Positions 11-23),
+1974,23,Kunming Army Unit,12,0,1,11,7,36,1,,,RSSSF (chinahist: Positions 11-23),
 1974,25,Wuhan Optics Valley,3,2,1,0,3,1,5,,,RSSSF (chinahist: Positions 25-28),
 1974,26,Air Force de Beijing,3,2,1,0,3,0,5,,,RSSSF (chinahist: Positions 25-28),
 1974,27,Shandong Taishan,3,1,0,2,7,4,2,,,RSSSF (chinahist: Positions 25-28),
@@ -306,10 +306,10 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1978,10,Shanghai Shenhua,30,9,11,10,35,34,29,,,RSSSF (chinahist: Championship),
 1978,11,Wuhan Optics Valley,30,6,13,11,26,32,25,,,RSSSF (chinahist: Championship),
 1978,12,Beijing Army Unit,30,8,9,13,23,35,25,,,RSSSF (chinahist: Championship),
-1978,13,Fujian,30,8,8,14,25,38,24,,,RSSSF (chinahist: Championship),
-1978,14,Jiangsu FC,30,3,12,15,18,50,18,,,RSSSF (chinahist: Championship),
-1978,15,Shaanxi,30,3,8,19,20,51,14,,,RSSSF (chinahist: Championship),
-1978,16,Yunnan,30,1,12,17,19,51,14,,,RSSSF (chinahist: Championship),
+1978,13,Fujian,30,8,8,14,25,38,24,,rebaixado,RSSSF (chinahist: Championship),rebaixado (RSSSF chinahist: abaixo da linha tracejada da tabela final; não está na 1ª divisão de 1979)
+1978,14,Jiangsu FC,30,3,12,15,18,50,18,,rebaixado,RSSSF (chinahist: Championship),rebaixado (RSSSF chinahist: abaixo da linha tracejada da tabela final; não está na 1ª divisão de 1979)
+1978,15,Shaanxi,30,3,8,19,20,51,14,,rebaixado,RSSSF (chinahist: Championship),rebaixado (RSSSF chinahist: abaixo da linha tracejada da tabela final; não está na 1ª divisão de 1979)
+1978,16,Yunnan,30,1,12,17,19,51,14,,rebaixado,RSSSF (chinahist: Championship),rebaixado (RSSSF chinahist: abaixo da linha tracejada da tabela final; não está na 1ª divisão de 1979)
 1979,1,Guangdong Hongyuan,30,15,11,4,37,14,41,,campeao,RSSSF (chinahist: Championship),
 1979,2,Liaoning Whowin,30,14,11,5,32,16,39,,,RSSSF (chinahist: Championship),
 1979,3,Bayi,30,12,13,5,35,20,37,,,RSSSF (chinahist: Championship),
@@ -322,10 +322,10 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1979,10,Beijing Guoan,30,9,11,10,24,27,29,,,RSSSF (chinahist: Championship),
 1979,11,Guangzhou Army Unit,30,9,11,10,21,24,29,,,RSSSF (chinahist: Championship),
 1979,12,Shandong Taishan,30,11,6,13,37,37,28,,,RSSSF (chinahist: Championship),
-1979,13,Air Force de Beijing,30,5,14,11,10,26,24,,,RSSSF (chinahist: Championship),
-1979,14,Sichuan First City,30,4,12,14,23,36,20,,,RSSSF (chinahist: Championship),
-1979,15,Yanbian Funde,30,5,10,15,16,39,20,,,RSSSF (chinahist: Championship),
-1979,16,Wuhan Optics Valley,30,3,11,16,21,45,17,,,RSSSF (chinahist: Championship),
+1979,13,Air Force de Beijing,30,5,14,11,10,26,24,,rebaixado,RSSSF (chinahist: Championship),rebaixado (RSSSF chinahist: abaixo da linha tracejada da tabela final; não está na 1ª divisão de 1980)
+1979,14,Sichuan First City,30,4,12,14,23,36,20,,rebaixado,RSSSF (chinahist: Championship),rebaixado (RSSSF chinahist: abaixo da linha tracejada da tabela final; não está na 1ª divisão de 1980)
+1979,15,Yanbian Funde,30,5,10,15,16,39,20,,rebaixado,RSSSF (chinahist: Championship),rebaixado (RSSSF chinahist: abaixo da linha tracejada da tabela final; não está na 1ª divisão de 1980)
+1979,16,Wuhan Optics Valley,30,3,11,16,21,45,17,,rebaixado,RSSSF (chinahist: Championship),rebaixado (RSSSF chinahist: abaixo da linha tracejada da tabela final; não está na 1ª divisão de 1980)
 1980,1,Tianjin Jinmen Tiger,29,16,9,4,34,14,41,,campeao,RSSSF (chinahist: Championship),
 1980,2,Liaoning Whowin,30,13,12,5,35,23,38,,,RSSSF (chinahist: Championship),
 1980,3,Beijing Army Unit,30,13,11,6,39,26,37,,,RSSSF (chinahist: Championship),
@@ -338,10 +338,10 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1980,10,Nanjing Army Unit,30,9,10,11,22,30,28,,,RSSSF (chinahist: Championship),
 1980,11,Kunming Army Unit,29,6,15,8,20,20,27,,,RSSSF (chinahist: Championship),
 1980,12,Guangdong Hongyuan,23,13,7,3,39,19,,,,RSSSF (chinahist: Championship),-
-1980,13,Shanghai Shenhua,29,7,12,10,23,21,26,,,RSSSF (chinahist: Championship),
-1980,14,Qinghai,30,7,11,12,18,36,24,,,RSSSF (chinahist: Championship),*
-1980,15,Fujian,29,5,5,19,21,52,15,,,RSSSF (chinahist: Championship),
-1980,16,Shaanxi,29,3,4,22,22,61,10,,,RSSSF (chinahist: Championship),
+1980,13,Shanghai Shenhua,29,7,12,10,23,21,26,,rebaixado,RSSSF (chinahist: Championship),rebaixado (RSSSF chinahist: abaixo da linha tracejada da tabela final; não está na 1ª divisão de 1981)
+1980,14,Qinghai,30,7,11,12,18,36,24,,rebaixado,RSSSF (chinahist: Championship),*; rebaixado (RSSSF chinahist: abaixo da linha tracejada da tabela final; não está na 1ª divisão de 1981)
+1980,15,Fujian,29,5,5,19,21,52,15,,rebaixado,RSSSF (chinahist: Championship),rebaixado (RSSSF chinahist: abaixo da linha tracejada da tabela final; não está na 1ª divisão de 1981)
+1980,16,Shaanxi,29,3,4,22,22,61,10,,rebaixado,RSSSF (chinahist: Championship),rebaixado (RSSSF chinahist: abaixo da linha tracejada da tabela final; não está na 1ª divisão de 1981)
 1981,1,Bayi,30,25,0,5,,,50,,campeao,RSSSF (chinahist: Championship),
 1981,2,Shandong Taishan,30,20,0,10,,,40,,,RSSSF (chinahist: Championship),
 1981,3,Beijing Guoan,30,20,0,10,,,40,,,RSSSF (chinahist: Championship),
@@ -354,26 +354,26 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1981,10,Sichuan First City,30,14,0,16,,,28,,,RSSSF (chinahist: Championship),
 1981,11,Air Force de Beijing,30,14,0,16,,,28,,,RSSSF (chinahist: Championship),
 1981,12,Shenyang Army Unit,30,13,0,17,,,26,,,RSSSF (chinahist: Championship),
-1981,13,Wuhan Optics Valley,30,11,0,19,,,22,,,RSSSF (chinahist: Championship),
-1981,14,Nanjing Army Unit,30,9,0,21,,,18,,,RSSSF (chinahist: Championship),
-1981,15,Guangxi,30,9,0,21,,,18,,,RSSSF (chinahist: Championship),
-1981,16,Hebei,30,6,0,24,,,12,,,RSSSF (chinahist: Championship),
-1982,1,Beijing Guoan,30,22,0,8,37,18,44,,campeao,RSSSF (chinahist: Goals for and against only for 90 minute),
-1982,2,Shandong Taishan,30,20,0,10,56,26,40,,,RSSSF (chinahist: Goals for and against only for 90 minute),
-1982,3,Tianjin Jinmen Tiger,30,19,0,11,47,27,38,,,RSSSF (chinahist: Goals for and against only for 90 minute),
-1982,4,Shanghai Shenhua,30,19,0,11,41,21,38,,,RSSSF (chinahist: Goals for and against only for 90 minute),
-1982,5,Bayi,30,18,0,12,46,21,36,,,RSSSF (chinahist: Goals for and against only for 90 minute),
-1982,6,Liaoning Whowin,30,18,0,12,30,27,36,,,RSSSF (chinahist: Goals for and against only for 90 minute),
-1982,7,Beijing Army Unit,30,17,0,13,40,30,34,,,RSSSF (chinahist: Goals for and against only for 90 minute),
-1982,8,Tianjin B,30,17,0,13,34,33,34,,,RSSSF (chinahist: Goals for and against only for 90 minute),
-1982,9,Guangdong Hongyuan,30,15,0,15,33,23,30,,,RSSSF (chinahist: Goals for and against only for 90 minute),
-1982,10,Sichuan First City,30,14,0,16,34,39,28,,,RSSSF (chinahist: Goals for and against only for 90 minute),
-1982,11,Yanbian Funde,30,13,0,17,36,64,26,,,RSSSF (chinahist: Goals for and against only for 90 minute),
-1982,12,Shenyang Army Unit,30,13,0,17,24,41,26,,,RSSSF (chinahist: Goals for and against only for 90 minute),
-1982,13,Kunming Army Unit,30,12,0,18,34,36,24,,,RSSSF (chinahist: Goals for and against only for 90 minute),
-1982,14,Air Force de Beijing,30,9,0,21,30,51,18,,,RSSSF (chinahist: Goals for and against only for 90 minute),
-1982,15,Guangzhou FC,30,9,0,21,23,53,18,,,RSSSF (chinahist: Goals for and against only for 90 minute),
-1982,16,Guangzhou Army Unit,30,5,0,25,26,61,10,,,RSSSF (chinahist: Goals for and against only for 90 minute),
+1981,13,Wuhan Optics Valley,30,11,0,19,,,22,,rebaixado,RSSSF (chinahist: Championship),rebaixado (RSSSF chinahist: abaixo da linha tracejada da tabela final; não está na 1ª divisão de 1982)
+1981,14,Nanjing Army Unit,30,9,0,21,,,18,,rebaixado,RSSSF (chinahist: Championship),rebaixado (RSSSF chinahist: abaixo da linha tracejada da tabela final; não está na 1ª divisão de 1982)
+1981,15,Guangxi,30,9,0,21,,,18,,rebaixado,RSSSF (chinahist: Championship),rebaixado (RSSSF chinahist: abaixo da linha tracejada da tabela final; não está na 1ª divisão de 1982)
+1981,16,Hebei,30,6,0,24,,,12,,rebaixado,RSSSF (chinahist: Championship),rebaixado (RSSSF chinahist: abaixo da linha tracejada da tabela final; não está na 1ª divisão de 1982)
+1982,1,Beijing Guoan,30,22,0,8,37,18,44,,campeao,RSSSF (chinahist: Championship),
+1982,2,Shandong Taishan,30,20,0,10,56,26,40,,,RSSSF (chinahist: Championship),
+1982,3,Tianjin Jinmen Tiger,30,19,0,11,47,27,38,,,RSSSF (chinahist: Championship),
+1982,4,Shanghai Shenhua,30,19,0,11,41,21,38,,,RSSSF (chinahist: Championship),
+1982,5,Bayi,30,18,0,12,46,21,36,,,RSSSF (chinahist: Championship),
+1982,6,Liaoning Whowin,30,18,0,12,30,27,36,,,RSSSF (chinahist: Championship),
+1982,7,Beijing Army Unit,30,17,0,13,40,30,34,,,RSSSF (chinahist: Championship),
+1982,8,Tianjin B,30,17,0,13,34,33,34,,,RSSSF (chinahist: Championship),
+1982,9,Guangdong Hongyuan,30,15,0,15,33,23,30,,,RSSSF (chinahist: Championship),
+1982,10,Sichuan First City,30,14,0,16,34,39,28,,,RSSSF (chinahist: Championship),
+1982,11,Yanbian Funde,30,13,0,17,36,64,26,,,RSSSF (chinahist: Championship),
+1982,12,Shenyang Army Unit,30,13,0,17,24,41,26,,,RSSSF (chinahist: Championship),
+1982,13,Kunming Army Unit,30,12,0,18,34,36,24,,,RSSSF (chinahist: Championship),
+1982,14,Air Force de Beijing,30,9,0,21,30,51,18,,rebaixado,RSSSF (chinahist: Championship),rebaixado (RSSSF chinahist: abaixo da linha tracejada da tabela final; não está na 1ª divisão de 1984 (1983 sem campeonato nacional))
+1982,15,Guangzhou FC,30,9,0,21,23,53,18,,rebaixado,RSSSF (chinahist: Championship),rebaixado (RSSSF chinahist: abaixo da linha tracejada da tabela final; não está na 1ª divisão de 1984 (1983 sem campeonato nacional))
+1982,16,Guangzhou Army Unit,30,5,0,25,26,61,10,,rebaixado,RSSSF (chinahist: Championship),rebaixado (RSSSF chinahist: abaixo da linha tracejada da tabela final; não está na 1ª divisão de 1984 (1983 sem campeonato nacional))
 1984,1,Beijing Guoan,30,23,0,7,47,30,46,,campeao,RSSSF (chinahist: Championship),
 1984,2,Tianjin Jinmen Tiger,30,21,0,9,47,28,42,,,RSSSF (chinahist: Championship),
 1984,3,Liaoning Whowin,30,20,0,10,45,26,40,,,RSSSF (chinahist: Championship),
@@ -402,10 +402,10 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1985,10,Beijing Guoan,15,7,0,8,,,16,,,RSSSF (chinahist: Championship),2 bonus points
 1985,11,Wuhan Optics Valley,15,8,0,7,,,16,,,RSSSF (chinahist: Championship),
 1985,12,Shandong Taishan,15,6,0,9,,,13,,,RSSSF (chinahist: Championship),1 bonus point
-1985,13,Beijing Army Unit,15,6,0,9,,,13,,,RSSSF (chinahist: Championship),1 bonus point
-1985,14,Hebei,15,4,0,11,,,8,,,RSSSF (chinahist: Championship),
-1985,15,Nanjing Army Unit,15,3,0,12,,,6,,,RSSSF (chinahist: Championship),
-1985,16,Yanbian Funde,15,1,0,14,,,2,,,RSSSF (chinahist: Championship),
+1985,13,Beijing Army Unit,15,6,0,9,,,13,,rebaixado,RSSSF (chinahist: Championship),1 bonus point; rebaixado (RSSSF chinahist: abaixo da linha tracejada da tabela final; não está na 1ª divisão de 1986)
+1985,14,Hebei,15,4,0,11,,,8,,rebaixado,RSSSF (chinahist: Championship),rebaixado (RSSSF chinahist: abaixo da linha tracejada da tabela final; não está na 1ª divisão de 1986)
+1985,15,Nanjing Army Unit,15,3,0,12,,,6,,rebaixado,RSSSF (chinahist: Championship),rebaixado (RSSSF chinahist: abaixo da linha tracejada da tabela final; não está na 1ª divisão de 1986)
+1985,16,Yanbian Funde,15,1,0,14,,,2,,rebaixado,RSSSF (chinahist: Championship),rebaixado (RSSSF chinahist: abaixo da linha tracejada da tabela final; não está na 1ª divisão de 1986)
 1986,1,Bayi,14,8,5,1,25,8,21,,campeao,RSSSF (chinahist: Championship),
 1986,2,Wuhan Optics Valley,14,7,7,0,19,7,21,,,RSSSF (chinahist: Championship),
 1986,3,Beijing Guoan,14,8,4,2,20,12,20,,,RSSSF (chinahist: Championship),
@@ -437,51 +437,51 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1988,6,Shanghai Shenhua,25,12,4,9,45,29,43,,,RSSSF (chinahist: Final),3   bonus points
 1988,7,Guangzhou FC,25,10,10,5,32,19,43,,,RSSSF (chinahist: Final),"3   bonus points ""Baiyun"""
 1988,8,Bayi,25,9,10,6,26,23,,,,RSSSF (chinahist: Final),"4.5 bonus points Beijing; pontos na tabela: 41,5 (com o bônus de meio ponto)"
-1988,9,Beijing Guoan,25,12,3,10,25,27,,,,RSSSF (chinahist: Final),"1.5 bonus points; pontos na tabela: 40,5 (com o bônus de meio ponto)"
-1988,10,Dalian Shide,25,9,8,8,36,30,,,,RSSSF (chinahist: Final),"4.5 bonus points; pontos na tabela: 39,5 (com o bônus de meio ponto)"
-1988,11,Tianjin B,25,10,10,5,20,17,37,,,RSSSF (chinahist: Final),"-3 ""Dongya""=""East Asia"""
-1988,12,Henan FC,25,7,9,9,21,24,33,,,RSSSF (chinahist: Final),3   bonus points Zhengzhou
-1988,13,Shenyang Army Unit,,,,,,,,,,RSSSF (chinahist: Places 13-21),
-1988,14,Jiangsu FC,,,,,,,,,,RSSSF (chinahist: Places 13-21),
-1988,15,Wuhan Optics Valley,,,,,,,,,,RSSSF (chinahist: Places 13-21),
-1988,16,Guangzhou City,,,,,,,,,,RSSSF (chinahist: Places 13-21),
-1988,17,Beijing Army Unit,,,,,,,,,,RSSSF (chinahist: Places 13-21),
-1988,18,Hunan,,,,,,,,,,RSSSF (chinahist: Places 13-21),
-1988,19,Sichuan First City,,,,,,,,,,RSSSF (chinahist: Places 13-21),
-1988,20,Yanbian Funde,,,,,,,,,,RSSSF (chinahist: Places 13-21),
-1988,21,Shaanxi,,,,,,,,,,RSSSF (chinahist: Places 13-21),
+1988,9,Beijing Guoan,25,12,3,10,25,27,,,rebaixado,RSSSF (chinahist: Final),"1.5 bonus points; pontos na tabela: 40,5 (com o bônus de meio ponto); rebaixado: a Jia A de 1989 ficou com os 8 primeiros (RSSSF chinahist: linha tracejada depois do 8º da classificação agregada; Wikipédia zh 中国足球甲级A组联赛: ""获得1988年最后一届甲级联赛前八名的球队参加"")"
+1988,10,Dalian Shide,25,9,8,8,36,30,,,rebaixado,RSSSF (chinahist: Final),"4.5 bonus points; pontos na tabela: 39,5 (com o bônus de meio ponto); rebaixado: a Jia A de 1989 ficou com os 8 primeiros (RSSSF chinahist: linha tracejada depois do 8º da classificação agregada; Wikipédia zh 中国足球甲级A组联赛: ""获得1988年最后一届甲级联赛前八名的球队参加"")"
+1988,11,Tianjin B,25,10,10,5,20,17,37,,rebaixado,RSSSF (chinahist: Final),"-3 ""Dongya""=""East Asia""; rebaixado: a Jia A de 1989 ficou com os 8 primeiros (RSSSF chinahist: linha tracejada depois do 8º da classificação agregada; Wikipédia zh 中国足球甲级A组联赛: ""获得1988年最后一届甲级联赛前八名的球队参加"")"
+1988,12,Henan FC,25,7,9,9,21,24,33,,rebaixado,RSSSF (chinahist: Final),"3   bonus points Zhengzhou; rebaixado: a Jia A de 1989 ficou com os 8 primeiros (RSSSF chinahist: linha tracejada depois do 8º da classificação agregada; Wikipédia zh 中国足球甲级A组联赛: ""获得1988年最后一届甲级联赛前八名的球队参加"")"
+1988,13,Shenyang Army Unit,,,,,,,,,rebaixado,RSSSF (chinahist: Places 13-21),"rebaixado: a Jia A de 1989 ficou com os 8 primeiros (RSSSF chinahist: linha tracejada depois do 8º da classificação agregada; Wikipédia zh 中国足球甲级A组联赛: ""获得1988年最后一届甲级联赛前八名的球队参加"")"
+1988,14,Jiangsu FC,,,,,,,,,rebaixado,RSSSF (chinahist: Places 13-21),"rebaixado: a Jia A de 1989 ficou com os 8 primeiros (RSSSF chinahist: linha tracejada depois do 8º da classificação agregada; Wikipédia zh 中国足球甲级A组联赛: ""获得1988年最后一届甲级联赛前八名的球队参加"")"
+1988,15,Wuhan Optics Valley,,,,,,,,,rebaixado,RSSSF (chinahist: Places 13-21),"rebaixado: a Jia A de 1989 ficou com os 8 primeiros (RSSSF chinahist: linha tracejada depois do 8º da classificação agregada; Wikipédia zh 中国足球甲级A组联赛: ""获得1988年最后一届甲级联赛前八名的球队参加"")"
+1988,16,Guangzhou City,,,,,,,,,rebaixado,RSSSF (chinahist: Places 13-21),"rebaixado: a Jia A de 1989 ficou com os 8 primeiros (RSSSF chinahist: linha tracejada depois do 8º da classificação agregada; Wikipédia zh 中国足球甲级A组联赛: ""获得1988年最后一届甲级联赛前八名的球队参加"")"
+1988,17,Beijing Army Unit,,,,,,,,,rebaixado,RSSSF (chinahist: Places 13-21),"rebaixado: a Jia A de 1989 ficou com os 8 primeiros (RSSSF chinahist: linha tracejada depois do 8º da classificação agregada; Wikipédia zh 中国足球甲级A组联赛: ""获得1988年最后一届甲级联赛前八名的球队参加"")"
+1988,18,Hunan,,,,,,,,,rebaixado,RSSSF (chinahist: Places 13-21),"rebaixado: a Jia A de 1989 ficou com os 8 primeiros (RSSSF chinahist: linha tracejada depois do 8º da classificação agregada; Wikipédia zh 中国足球甲级A组联赛: ""获得1988年最后一届甲级联赛前八名的球队参加"")"
+1988,19,Sichuan First City,,,,,,,,,rebaixado,RSSSF (chinahist: Places 13-21),"rebaixado: a Jia A de 1989 ficou com os 8 primeiros (RSSSF chinahist: linha tracejada depois do 8º da classificação agregada; Wikipédia zh 中国足球甲级A组联赛: ""获得1988年最后一届甲级联赛前八名的球队参加""; e abaixo da 2ª linha tracejada da RSSSF, depois do 18º)"
+1988,20,Yanbian Funde,,,,,,,,,rebaixado,RSSSF (chinahist: Places 13-21),"rebaixado: a Jia A de 1989 ficou com os 8 primeiros (RSSSF chinahist: linha tracejada depois do 8º da classificação agregada; Wikipédia zh 中国足球甲级A组联赛: ""获得1988年最后一届甲级联赛前八名的球队参加""; e abaixo da 2ª linha tracejada da RSSSF, depois do 18º)"
+1988,21,Shaanxi,,,,,,,,,rebaixado,RSSSF (chinahist: Places 13-21),"rebaixado: a Jia A de 1989 ficou com os 8 primeiros (RSSSF chinahist: linha tracejada depois do 8º da classificação agregada; Wikipédia zh 中国足球甲级A组联赛: ""获得1988年最后一届甲级联赛前八名的球队参加""; e abaixo da 2ª linha tracejada da RSSSF, depois do 18º)"
 1989,1,China B,14,9,4,1,29,9,31,,campeao,RSSSF (chinahist: Division 1A),0   bonus points
 1989,2,Liaoning Whowin,14,7,3,4,16,12,28,,,RSSSF (chinahist: Division 1A),4   bonus points
 1989,3,Shanghai Shenhua,14,7,2,5,17,13,25,,,RSSSF (chinahist: Division 1A),2   bonus points
 1989,4,Bayi,14,4,6,4,10,12,20,,,RSSSF (chinahist: Division 1A),2   bonus points
 1989,5,Tianjin Jinmen Tiger,14,5,3,6,13,13,19,,,RSSSF (chinahist: Division 1A),1   bonus point
 1989,6,Guangdong Hongyuan,14,4,3,7,8,18,19,,,RSSSF (chinahist: Division 1A),4   bonus points
-1989,7,Shandong Taishan,14,2,8,4,8,10,14,,,RSSSF (chinahist: Division 1A), no bonus points
-1989,8,Guangzhou FC,14,1,5,8,8,22,10,,,RSSSF (chinahist: Division 1A),2   bonus points
+1989,7,Shandong Taishan,14,2,8,4,8,10,14,,rebaixado,RSSSF (chinahist: Division 1A)," no bonus points; rebaixado para a Jia B (Wikipédia zh 中国足球甲级A组联赛, 1989: ""最后两名降入B组""; RSSSF chinahist: abaixo da linha tracejada; não está na Jia A de 1990)"
+1989,8,Guangzhou FC,14,1,5,8,8,22,10,,rebaixado,RSSSF (chinahist: Division 1A),"2   bonus points; rebaixado para a Jia B (Wikipédia zh 中国足球甲级A组联赛, 1989: ""最后两名降入B组""; RSSSF chinahist: abaixo da linha tracejada; não está na Jia A de 1990)"
 1990,1,Liaoning Whowin,14,7,3,4,17,11,31,,campeao,RSSSF (china90: Jia A), 7
 1990,2,Bayi,14,5,7,2,14,8,27,,,RSSSF (china90: Jia A), 5
 1990,3,Dalian Shide,14,8,2,4,17,10,26,,,RSSSF (china90: Jia A), -
 1990,4,Shanghai Shenhua,14,6,4,4,15,16,26,,,RSSSF (china90: Jia A), 4
 1990,5,Tianjin Jinmen Tiger,14,5,6,3,17,11,22,,,RSSSF (china90: Jia A), 1
 1990,6,China Olympic XI,14,5,5,4,18,13,20,,,RSSSF (china90: Jia A), -
-1990,7,Guangdong Hongyuan,14,3,6,5,11,17,17,,,RSSSF (china90: Jia A), -
-1990,8,Henan FC,14,0,1,13,5,28,1,,,RSSSF (china90: Jia A), -
+1990,7,Guangdong Hongyuan,14,3,6,5,11,17,17,,rebaixado,RSSSF (china90: Jia A)," -; rebaixado para a Jia B (RSSSF china90: ""Relegated""; não está na Jia A de 1991)"
+1990,8,Henan FC,14,0,1,13,5,28,1,,rebaixado,RSSSF (china90: Jia A)," -; rebaixado para a Jia B (RSSSF china90: ""Relegated""; não está na Jia A de 1991)"
 1991,1,Liaoning Whowin,14,7,4,3,27,18,20,,campeao,RSSSF (china91: Jia A), 2
 1991,2,Shanghai Shenhua,14,6,4,4,21,20,16,,,RSSSF (china91: Jia A), -
 1991,3,Beijing Guoan,14,5,5,4,22,21,16,,,RSSSF (china91: Jia A), 1
 1991,4,Guangzhou FC,14,4,7,3,16,13,16,,,RSSSF (china91: Jia A), 1
 1991,5,Bayi,14,5,4,5,15,15,15,,,RSSSF (china91: Jia A), 1
 1991,6,Dalian Shide,14,5,4,5,17,17,15,,,RSSSF (china91: Jia A), 1
-1991,7,China Olympic XI,14,4,6,4,12,12,14,,,RSSSF (china91: Jia A), -
-1991,8,Tianjin Jinmen Tiger,14,2,2,10,8,22,6,,,RSSSF (china91: Jia A), -
+1991,7,China Olympic XI,14,4,6,4,12,12,14,,,RSSSF (china91: Jia A)," -; saiu da liga sem ser pelo rebaixamento: a seleção olímpica não jogou a Jia A de 1992 (RSSSF china91: ""China Olympic XI and Tianjin did not participate in 1992"")"
+1991,8,Tianjin Jinmen Tiger,14,2,2,10,8,22,6,,rebaixado,RSSSF (china91: Jia A)," -; rebaixado para a Jia B: último (Wikipédia zh 中国足球甲级A组联赛, 1990: ""赛制同前一年"", a queda dos dois últimos de 1989; RSSSF china91: ""China Olympic XI and Tianjin did not participate in 1992"")"
 1992,1,Liaoning Whowin,14,8,3,3,25,14,19,,campeao,RSSSF (china92: Jia A),
 1992,2,Guangzhou FC,14,8,2,4,19,15,18,,,RSSSF (china92: Jia A),
 1992,3,Dalian Shide,14,7,3,4,25,15,17,,,RSSSF (china92: Jia A),
 1992,4,Bayi,14,6,3,5,22,17,15,,,RSSSF (china92: Jia A),
 1992,5,Shanghai Shenhua,14,6,2,6,18,15,14,,,RSSSF (china92: Jia A),
 1992,6,Beijing Guoan,14,5,3,6,21,20,13,,,RSSSF (china92: Jia A),
-1992,7,Guangdong Hongyuan,14,4,5,5,18,24,13,,,RSSSF (china92: Jia A),
-1992,8,Guangzhou City,14,1,1,12,8,36,3,,,RSSSF (china92: Jia A),
+1992,7,Guangdong Hongyuan,14,4,5,5,18,24,13,,,RSSSF (china92: Jia A),"7º, em tese rebaixado (Wikipédia zh 中国足球甲级A组联赛, 1993: ""理论上已经降组的92年甲A第七名广东队""), ficou: jogou o campeonato experimental de 1993, em Guangdong, e a Jia A de 1994 (D-18 d)"
+1992,8,Guangzhou City,14,1,1,12,8,36,3,,rebaixado,RSSSF (china92: Jia A),"rebaixado para a Jia B: último (Wikipédia zh 中国足球甲级A组联赛, 1993: ""92年的甲A第八名降组的沈阳...则参加了甲B联赛"")"
 1993,1,Liaoning Whowin,6,2,2,2,9,8,8,,campeao,RSSSF (china93: Final Table),2 1 0 1 4-3 2
 1993,2,Guangdong Hongyuan,6,2,2,2,9,9,8,,,RSSSF (china93: Final Table),2 1 0 1 3-4 2
 1993,3,Beijing Guoan,6,2,2,2,7,7,6,,,RSSSF (china93: Final Table),

@@ -14,7 +14,7 @@
 "temporada": "1953",
 "difs": [],
 "obs": [
-"dois grupos de 4 em Xangai e a final (Exército 2-0 Nordeste); sem tabela de colocação: o pódio é o da lista de campeões da Wikipédia",
+"dois grupos de 4 em Xangai e a final (Exército 2-0 Nordeste); sem tabela de colocação: o campeão é o da lista de campeões da Wikipédia e o vice (East China) e o 3º (North East China) os do zuqiuziliao 1953a, pela decisão D-249 (a RSSSF e a lista en dão o North East China vice)",
 "12 jogos dos quadros de resultados do zuqiuziliao (Web Archive), que fecham time a time com 2 tabela(s) da RSSSF; torneio em sede, sem mando nem data"
 ],
 "conf": {},
@@ -55,7 +55,9 @@
 {
 "temporada": "1957",
 "difs": [],
-"obs": [],
+"obs": [
+"pontos 3-2-1: vitória 3, empate 2, derrota 1 (RSSSF chinahist: \"NB: 3-2-1 points system\"); a ordem é pela média de pontos por jogo (RSSSF: \"Beijing and August 1st only played second round. Positions decided on points average\")"
+],
 "conf": {},
 "fonte_jogos": "nenhuma",
 "formato": "pontos corridos, 12 clubes (só a tabela)"
@@ -64,6 +66,7 @@
 "temporada": "1958",
 "difs": [],
 "obs": [
+"pontos 3-2-1: vitória 3, empate 2, derrota 1 (RSSSF chinahist: \"NB: 3-2-1 points system\")",
 "Bayi (\"August 1st\") jogou sem concorrer à colocação e fica fora da classificação"
 ],
 "conf": {},
@@ -75,11 +78,11 @@
 "difs": [],
 "obs": [
 "Beijing Sports Institute (\"Beijing Sports I.\") jogou sem concorrer à colocação e fica fora da classificação",
-"161 jogos dos quadros de resultados do zuqiuziliao (Web Archive), que fecham time a time com 6 tabela(s) da RSSSF; torneio em sede, sem mando nem data"
+"162 jogos dos quadros de resultados do zuqiuziliao (Web Archive), que fecham time a time com 6 tabela(s) da RSSSF; torneio em sede, sem mando nem data"
 ],
 "conf": {},
 "fonte_jogos": "zuqiuziliao",
-"formato": "torneio em fases, 25 clubes (jogos em parte)"
+"formato": "torneio em fases, 24 clubes (jogos em parte)"
 },
 {
 "temporada": "1961",
@@ -97,7 +100,7 @@
 "difs": [],
 "obs": [
 "Beijing Sports Institute (\"Beijing Sports Inst.\") jogou sem concorrer à colocação e fica fora da classificação",
-"177 jogos dos quadros de resultados do zuqiuziliao (Web Archive), que fecham time a time com 5 tabela(s) da RSSSF; torneio em sede, sem mando nem data"
+"174 jogos dos quadros de resultados do zuqiuziliao (Web Archive), que fecham time a time com 5 tabela(s) da RSSSF; torneio em sede, sem mando nem data"
 ],
 "conf": {},
 "fonte_jogos": "zuqiuziliao",
@@ -108,7 +111,7 @@
 "difs": [],
 "obs": [
 "Beijing Sports Institute (\"Beijing Sports Inst.\") jogou sem concorrer à colocação e fica fora da classificação",
-"246 jogos dos quadros de resultados do zuqiuziliao (Web Archive), que fecham time a time com 11 tabela(s) da RSSSF; torneio em sede, sem mando nem data"
+"247 jogos dos quadros de resultados do zuqiuziliao (Web Archive), que fecham time a time com 11 tabela(s) da RSSSF; torneio em sede, sem mando nem data"
 ],
 "conf": {},
 "fonte_jogos": "zuqiuziliao",
@@ -182,7 +185,7 @@
 "temporada": "1977",
 "difs": [],
 "obs": [
-"211 jogos dos quadros de resultados do zuqiuziliao (Web Archive), que fecham time a time com 11 tabela(s) da RSSSF; torneio em sede, sem mando nem data"
+"215 jogos dos quadros de resultados do zuqiuziliao (Web Archive), que fecham time a time com 11 tabela(s) da RSSSF; torneio em sede, sem mando nem data"
 ],
 "conf": {},
 "fonte_jogos": "zuqiuziliao",
@@ -223,7 +226,9 @@
 {
 "temporada": "1982",
 "difs": [],
-"obs": [],
+"obs": [
+"todos os jogos decididos na prorrogação ou nos pênaltis; os gols pró e contra da tabela são só os dos 90 minutos (RSSSF chinahist: \"All matches decided after extra time or penalties\", \"Goals for and against only for 90 minutes\")"
+],
 "conf": {},
 "fonte_jogos": "nenhuma",
 "formato": "pontos corridos, 16 clubes (só a tabela)"
@@ -322,7 +327,7 @@
 "temporada": "1993",
 "difs": [],
 "obs": [
-"campeonato profissional experimental na província de Guangdong (dezembro de 1992 a março de 1993): dois grupos de 4 e a segunda fase com o grupo do título e o de consolação; o empate era decidido nos pênaltis"
+"campeonato profissional experimental na província de Guangdong (de 31/12/1992 a 28/02/1993; RSSSF china93): dois grupos de 4 e a segunda fase com o grupo do título e o de consolação; o empate era decidido nos pênaltis"
 ],
 "conf": {},
 "fonte_jogos": "RSSSF",

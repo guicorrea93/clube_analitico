@@ -676,6 +676,8 @@ def main() -> None:
         ini, fim = anos(tp)
         if tp == "2021":   # terminou em janeiro de 2022
             fim = 2022
+        if r.get("ano_inicio"):   # 1993: começou em 31/12/1992 (historico.ANO_INICIO; RC5-311)
+            ini = r["ano_inicio"]
         ed_l.append({"temporada": tp, "ano_inicio": ini, "ano_fim": fim, "nome_oficial": nome_oficial(tp, titulos),
                      "num_clubes": r["n"] or "", "pontos_vitoria": r["pv"] or "", "formato": r["formato"],
                      "campeao": of["campeao"] or "",
@@ -690,7 +692,12 @@ def main() -> None:
         gols_ed = autores_ed = 0
         ordem_f = {f[0]: k for k, f in enumerate(r["fases"])}
         jogos = sorted(r["jogos"], key=lambda j: (ordem_f.get(j["fase"], 99), j["data"] or "", j.get("rodada") or 0))
-        for k, j in enumerate(jogos, 1):
+        # ids estáveis (revisão de 26/12/2026): o jogo que entrou depois ("fim") fica no fim da temporada, e o número de um
+        # jogo que saiu fica vago (historico.IDS_VAGOS), sem empurrar os ids dos outros
+        jogos = [j for j in jogos if not j.get("fim")] + [j for j in jogos if j.get("fim")]
+        vagos = set(r.get("ids_vagos") or [])
+        numeros = [k for k in range(1, len(jogos) + len(vagos) + 1) if k not in vagos][:len(jogos)]
+        for k, j in zip(numeros, jogos):
             pid = f"{tp.replace('/', '')}-{k:04d}"
             obs = list(j["obs"])
             if j["prorrogacao"]:
@@ -725,7 +732,8 @@ def main() -> None:
         for p in r["pub"]:
             pu_l.append(dict(p, temporada=tp))
             usados.add(p["clube"])
-            nomes_fonte[p["clube"]]["rsssf" if r["fonte_tabela"] == "RSSSF" else "wikipedia"].add((p["nome_fonte"], ini))
+            nomes_fonte[p["clube"]]["rsssf" if r["fonte_tabela"] == "RSSSF" else "wikipedia"].add((p["nome_fonte"],
+                                                                                                    anos(tp)[0]))
         if tp in ARTILHEIROS:   # a lista publicada, com duas fontes que se conferem (D-75 A; revisão de 16/12/2026, CHN1-012)
             lista_, fonte_ = ARTILHEIROS[tp]
             for p_, c_, n_ in lista_:

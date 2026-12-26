@@ -30,7 +30,9 @@ from datas_rsssf import mes_dia  # noqa: E402
 
 AQUI = Path(__file__).resolve().parent
 PASTA = AQUI.parent.parent / "data" / "coleta" / "chn-1" / "rsssf"
-NOME = r"[A-Za-z'][\w'.,&()/ -]*?[\w.)']"
+# o nome pode começar com um ordinal ("1st Min. Machine Building", 1956; revisão de 26/12/2026): sem isso o jogo some
+NOME = r"(?:\d+(?:st|nd|rd|th) |[A-Za-z'])[\w'.,&()/ -]*?[\w.)']"
+NUMERAL = re.compile(r"^\d+(?:st|nd|rd|th) ")
 JOGO = re.compile(rf"^\s*({NOME})\s+(\d+)\s*-\s*(\d+)\s+({NOME})(?:\s{{2,}}|\s*\[|\s*\(|\s*$)(.*)$")
 # o nome pode ter número com letra ("August 1st", "1st Ministry Machine Building"): para no primeiro número seguido de espaço
 LINHA_TABELA = re.compile(r"^\s*(\d+|-)\.\s*([A-Za-z0-9'][A-Za-z0-9'.&() /-]*?)\s+((?:\d+(?:\.\d+)?\s|\+|-\s*\d|did not).*)$")
@@ -132,16 +134,40 @@ def _data(s: str, tp: str) -> str | None:
     return datetime.date(ano, mes, dia).isoformat()
 
 
+# linha de nota com cara de título (revisão de 26/12/2026, RC5-307): "Shenyang Sports Institute play for second place,
+# Jilin for fourth" (1956), "Liaoning Youth and Tianjin Youth qualified as winners and runners-up" (1974), "All matches
+# decided after extra time or penalties" e "Goals for and against only for 90 minutes" (1982)
+NOTA = re.compile(r"(?i)\b(qualified|play for|considered|did not|decided|only for)\b")
+# jogo dado (1993: "Guangdong Hongyuan awd Dalian Hualu [awarded 2-0, Dalian forfeited]"; revisão de 26/12/2026, RC5-304)
+AWD = re.compile(rf"^\s*({NOME})\s+awd\s+({NOME})\s*\[awarded (\d+)-(\d+)[^\]]*\]")
+
+
+def _grupo(titulo: str) -> str:
+    return re.sub(r"\s*\(.*$", "", titulo).strip(" :")
+
+
 def secao(tp: str) -> dict:
+    """As tabelas e os jogos do campeonato do ano. Em cada um, "titulo" é o último título (o da leitura de sempre, que liga
+    os quadros do zuqiuziliao às tabelas) e "grupo" o nome do grupo para o pacote: o último título que não é uma linha de
+    nota, sem o que vem entre parênteses e, quando o mesmo nome se repete em torneios de cidades diferentes do ano ("Group
+    1" e "Group 2" de 1961 e 1977), com a cidade ("Group 2 (Changchun)"; revisão de 26/12/2026, RC5-307)."""
     tabelas, jogos = [], []
-    titulo, etapa, data = "", "", None
-    for l in texto(tp).split("\n"):
+    titulo, etapa, data, limpo, cidade = "", "", None, "", ""
+    ls = texto(tp).split("\n")
+    for i, l in enumerate(ls):
         s = l.strip()
         if not s:
             continue
         t = linha_tabela(l)
         if t:
-            tabelas.append(dict(t, titulo=titulo, etapa=etapa))
+            tabelas.append(dict(t, titulo=titulo, etapa=etapa, grupo=_grupo(limpo), cidade=cidade))
+            continue
+        w = AWD.match(l)
+        if w:
+            jogos.append({"titulo": titulo, "etapa": etapa, "data": data, "mandante": w.group(1).strip(),
+                          "visitante": w.group(2).strip(), "gm": int(w.group(3)), "gv": int(w.group(4)),
+                          "obs": l[w.end(2):].strip(" []"), "linha": s, "awd": True, "grupo": _grupo(limpo),
+                          "cidade": cidade})
             continue
         j = JOGO.match(l)
         # frase com datas ("Held April 4-28 because of National Games.", "Played in Zhengzhou. Includes ...") não é jogo
@@ -150,12 +176,18 @@ def secao(tp: str) -> dict:
         if j and not re.match(r"^\s*\d+\.", l):
             jogos.append({"titulo": titulo, "etapa": etapa, "data": _data(j.group(5), tp) or data,
                           "mandante": j.group(1).strip(), "visitante": j.group(4).strip(), "gm": int(j.group(2)),
-                          "gv": int(j.group(3)), "obs": j.group(5).strip(), "linha": s})
+                          "gv": int(j.group(3)), "obs": j.group(5).strip(), "linha": s, "grupo": _grupo(limpo),
+                          "cidade": cidade,
+                          # o jogo que a leitura antiga perdia (nome com ordinal no começo): entra no fim (ids)
+                          "numeral": bool(NUMERAL.match(j.group(1)) or NUMERAL.match(j.group(4)))})
             continue
         d = _data(s, tp) if s.startswith("[") else None
         if d:
             data = d
             continue
+        c = re.match(r"^Played in ([A-Z][a-z']+)", s)
+        if c:
+            cidade = c.group(1)
         if not l[:1].isspace() and len(s) < 70 and not s.startswith(("[", "NB", "(", "*", "-")) and \
                 not re.search(r"[a-z]{3}[.;:]$", s) and s[:1].isupper():
             titulo = s
@@ -164,6 +196,23 @@ def secao(tp: str) -> dict:
                         r"final stage|minor positions|championship playoff)", s):
                 etapa = s
             data = None
+            # a frase do texto (termina com ponto ou vírgula, continua na linha seguinte ou vem de uma linha que
+            # termina com vírgula) não é o nome do grupo
+            seguinte = next((x.strip() for x in ls[i + 1:] if x.strip()), "")
+            anterior = ls[i - 1].strip() if i else ""
+            if not s.endswith((".", ",")) and not anterior.endswith(",") and not NOTA.search(s) and \
+                    not seguinte[:1].islower():
+                limpo = s
+                c = re.match(r"^([A-Z][a-z']+) Tournament$", s) or re.search(r"\((?:in )?([A-Z][a-z']+)", s)
+                if c:
+                    cidade = c.group(1)
+    # o mesmo nome de grupo em torneios de cidades diferentes: com a cidade
+    cidades: dict[str, set] = {}
+    for x in tabelas + jogos:
+        cidades.setdefault(x["grupo"], set()).add(x["cidade"])
+    for x in tabelas + jogos:
+        if len(cidades[x["grupo"]]) > 1 and x["cidade"]:
+            x["grupo"] = f"{x['grupo']} ({x['cidade']})"
     return {"tabelas": tabelas, "jogos": jogos}
 
 
@@ -171,7 +220,7 @@ if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     p = secao(sys.argv[1])
     for x in p["tabelas"]:
-        print("T", x["titulo"][:30], "|", x["pos"], x["nome"], x.get("jogos"), x.get("v"), x.get("e"), x.get("d"), x.get("gp"),
+        print("T", x["grupo"][:30], "|", x["pos"], x["nome"], x.get("jogos"), x.get("v"), x.get("e"), x.get("d"), x.get("gp"),
               x.get("gc"), x.get("pontos"), "|", x["obs"][:30])
     for x in p["jogos"]:
-        print("J", x["titulo"][:30], "|", x["data"], x["mandante"], x["gm"], x["gv"], x["visitante"], "|", x["obs"][:30])
+        print("J", x["grupo"][:30], "|", x["data"], x["mandante"], x["gm"], x["gv"], x["visitante"], "|", x["obs"][:30])

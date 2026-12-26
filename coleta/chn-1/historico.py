@@ -15,7 +15,10 @@
   (INTERVALO; nos do zuqiuziliao, o intervalo do título da página).
 - 1963: o 11º e o 12º (Shanghai e Bayi, sem ordem entre os dois) entram sem os números (COLOCADOS).
 - Tabelas publicadas: todas as do campeonato (grupos das cidades-sede, grupos finais e de colocação), com o título.
-- Pontos: os da tabela (vitória valendo 2 até 1993; de 1981 a 1985 os empates eram decididos na prorrogação ou nos
+- Revisão de 26/12/2026 (parecer 2): rebaixados (REBAIXADO, RC5-301; NOTA_LINHA), pódio e 2 placares de 1953 (PODIO e
+  JOGO_CORRIGE, D-249), o jogo dado de 1993 (RC5-304), 1993 começando em 1992 (ANO_INICIO), pontos 3-2-1 em 1957 e
+  1958 (PONTOS_321), os ids vagos dos 3 jogos repetidos de 1962 (IDS_VAGOS) e os jogos novos no fim da temporada ("fim").
+- Pontos: os da tabela (vitória valendo 2 até 1993, menos 1957 e 1958, 3-2-1; de 1981 a 1985 os empates eram decididos na prorrogação ou nos
   pênaltis, sem empate na tabela; bônus por jogador na seleção e, em 1973 e 1985, por gol de cabeça; meio ponto em 1988).
 """
 from __future__ import annotations
@@ -64,8 +67,9 @@ COLOCADOS = {
 TEXTO = {
     "1951": "times de região e de indústria (Nordeste, Leste, Norte, Centro-Sul, Noroeste, Sudoeste, Exército e "
             "Ferrovias), em Tianjin, num turno só",
-    "1953": "dois grupos de 4 em Xangai e a final (Exército 2-0 Nordeste); sem tabela de colocação: o pódio é o da lista "
-            "de campeões da Wikipédia",
+    "1953": "dois grupos de 4 em Xangai e a final (Exército 2-0 Nordeste); sem tabela de colocação: o campeão é o da lista "
+            "de campeões da Wikipédia e o vice (East China) e o 3º (North East China) os do zuqiuziliao 1953a, pela "
+            "decisão D-249 (a RSSSF e a lista en dão o North East China vice)",
     "1955": "o Central Sports Institute e o Dalian Shipyards terminaram empatados e decidiram o título em jogo extra "
             "(1-1 e, na repetição, 2-0)",
     "1956": "dois grupos de 5 em Xi'an e jogos de colocação; a classificação é a \"Final Placings\" da RSSSF (só a ordem)",
@@ -74,13 +78,87 @@ TEXTO = {
     "1966": "campeonato parado na primeira fase pela Revolução Cultural: a classificação é a tabela no momento da "
             "suspensão",
     "1976": "campeonato não terminado: só a primeira fase (quatro grupos), sem classificação",
+    "1982": "todos os jogos decididos na prorrogação ou nos pênaltis; os gols pró e contra da tabela são só os dos 90 "
+            "minutos (RSSSF chinahist: \"All matches decided after extra time or penalties\", \"Goals for and against "
+            "only for 90 minutes\")",
     "1983": "sem campeão nacional (Jogos Nacionais): grupo norte (Tianjin) e grupo sul (Guangdong), sem classificação",
     "1987": "a 1ª divisão dividida em Jia A e Jia B: o pacote tem a Jia A (o campeão sai dela)",
     "1988": "primeira fase com os 20 times da Jia A e da Jia B de 1987 e a China B; os 12 primeiros em dois grupos de 6; a "
             "classificação é a agregada da RSSSF (12 primeiros) e a ordem do 13º ao 21º",
     "1989": "a 1ª divisão dividida em Jia A e Jia B: o pacote tem a Jia A (a China B, a seleção B, campeã)",
-    "1993": "campeonato profissional experimental na província de Guangdong (dezembro de 1992 a março de 1993): dois "
-            "grupos de 4 e a segunda fase com o grupo do título e o de consolação; o empate era decidido nos pênaltis",
+    "1993": "campeonato profissional experimental na província de Guangdong (de 31/12/1992 a 28/02/1993; RSSSF china93): "
+            "dois grupos de 4 e a segunda fase com o grupo do título e o de consolação; o empate era decidido nos pênaltis",
+}
+# 1993 começou em 31/12/1992 (RSSSF china93, 1ª rodada "[Dec 31]"; revisão de 26/12/2026, RC5-311)
+ANO_INICIO = {"1993": 1992}
+# pontos 3-2-1 (vitória 3, empate 2, derrota 1) em 1957 e 1958 (RSSSF chinahist: "NB: 3-2-1 points system"; Beijing 1957:
+# 8-3-0 = 30; revisão de 26/12/2026, RC5-309)
+PONTOS_321 = {
+    "1957": "pontos 3-2-1: vitória 3, empate 2, derrota 1 (RSSSF chinahist: \"NB: 3-2-1 points system\"); a ordem é pela "
+            "média de pontos por jogo (RSSSF: \"Beijing and August 1st only played second round. Positions decided on "
+            "points average\")",
+    "1958": "pontos 3-2-1: vitória 3, empate 2, derrota 1 (RSSSF chinahist: \"NB: 3-2-1 points system\")",
+}
+# D-249 (decisão do Guilherme; revisão de 26/12/2026, RC5-305): 1953, East China vice e North East China 3º, pelo
+# zuqiuziliao 1953a (fonte K. Dalglish) e pela Wikipédia zh 上海足球队 (o time do Leste "之后参加全国比赛，两届均获得亚军",
+# vice em 1951 e 1953, citando o livro 上海足球运动半世纪 1949-1999); a RSSSF chinahist e a lista en dão o North East vice
+PODIO = {"1953": ("East China", "North East China",
+                  "zuqiuziliao 1953a (\"华东队获亚军，东北队列第三\") e Wikipédia zh 上海足球队; decisão D-249")}
+# (temporada, mandante e visitante da RSSSF, placar da RSSSF) -> o jogo certo (D-249)
+JOGO_CORRIGE = {
+    ("1953", "North East China", "East China", 1, 0): {
+        "mandante": "East China", "visitante": "North East China", "gm": 1, "gv": 0,
+        "motivo": "vencedor do zuqiuziliao 1953a (\"华东 - 东北 1:0（林耀清）（华东队获亚军，东北队列第三）\"), pela decisão "
+                  "D-249; a RSSSF chinahist dá North East China 1-0 East China"},
+    ("1953", "East China", "Locomotive", 2, 0): {
+        "gm": 2, "gv": 1,
+        "motivo": "placar do zuqiuziliao 1953a (\"华东 - 铁路 2:1\"), pela decisão D-249; a RSSSF chinahist dá 2-0"},
+}
+# 1962: os 3 jogos que saíram (repetidos: o resultado levado de um quadro do zuqiuziliao contado duas vezes, pelo nome do
+# time que muda entre os quadros; revisão de 26/12/2026, RC5-303); os números ficam vagos, e os outros jogos ficam com o
+# mesmo id
+IDS_VAGOS = {"1962": [135, 149, 162]}
+
+# Revisão de 26/12/2026 (parecer 2), RC5-301: os rebaixados de 1951 a 1993. A RSSSF chinahist marca a zona de queda com a
+# linha tracejada da tabela final, e a temporada seguinte confirma (nenhum dos de baixo está na 1ª divisão do ano
+# seguinte); 1957 pela frase da RSSSF; 1988 a 1992 pela RSSSF e pela Wikipédia zh 中国足球甲级A组联赛. Sem queda: 1986 (RSSSF:
+# "No relegation from 1st to 2nd level"), 1987 (zh: "没有降级制度") e 1993 (zh: "成绩对之后毫无影响").
+_LINHA = "rebaixado (RSSSF chinahist: abaixo da linha tracejada da tabela final; não está na 1ª divisão de {})"
+_1988 = ("rebaixado: a Jia A de 1989 ficou com os 8 primeiros (RSSSF chinahist: linha tracejada depois do 8º da "
+         "classificação agregada; Wikipédia zh 中国足球甲级A组联赛: \"获得1988年最后一届甲级联赛前八名的球队参加\")")
+_1988_B = _1988[:-1] + "; e abaixo da 2ª linha tracejada da RSSSF, depois do 18º)"
+REBAIXADO = {
+    "1957": {"Wuhan Sports Institute": "rebaixado (RSSSF chinahist: \"Wuhan Sports Institute relegated.\"; não está na "
+                                       "1ª divisão de 1958)"},
+    "1978": dict.fromkeys(["Fujian", "Jiangsu FC", "Shaanxi", "Yunnan"], _LINHA.format(1979)),
+    "1979": dict.fromkeys(["Air Force de Beijing", "Sichuan First City", "Yanbian Funde", "Wuhan Optics Valley"],
+                          _LINHA.format(1980)),
+    "1980": dict.fromkeys(["Shanghai Shenhua", "Qinghai", "Fujian", "Shaanxi"], _LINHA.format(1981)),
+    "1981": dict.fromkeys(["Wuhan Optics Valley", "Nanjing Army Unit", "Guangxi", "Hebei"], _LINHA.format(1982)),
+    "1982": dict.fromkeys(["Air Force de Beijing", "Guangzhou FC", "Guangzhou Army Unit"],
+                          _LINHA.format("1984 (1983 sem campeonato nacional)")),
+    "1985": dict.fromkeys(["Beijing Army Unit", "Hebei", "Nanjing Army Unit", "Yanbian Funde"], _LINHA.format(1986)),
+    "1988": {**dict.fromkeys(["Beijing Guoan", "Dalian Shide", "Tianjin B", "Henan FC", "Shenyang Army Unit",
+                              "Jiangsu FC", "Wuhan Optics Valley", "Guangzhou City", "Beijing Army Unit", "Hunan"], _1988),
+             **dict.fromkeys(["Sichuan First City", "Yanbian Funde", "Shaanxi"], _1988_B)},
+    "1989": dict.fromkeys(["Shandong Taishan", "Guangzhou FC"],
+                          "rebaixado para a Jia B (Wikipédia zh 中国足球甲级A组联赛, 1989: \"最后两名降入B组\"; RSSSF "
+                          "chinahist: abaixo da linha tracejada; não está na Jia A de 1990)"),
+    "1990": dict.fromkeys(["Guangdong Hongyuan", "Henan FC"],
+                          "rebaixado para a Jia B (RSSSF china90: \"Relegated\"; não está na Jia A de 1991)"),
+    "1991": {"Tianjin Jinmen Tiger": "rebaixado para a Jia B: último (Wikipédia zh 中国足球甲级A组联赛, 1990: \"赛制同前一年\", "
+                                     "a queda dos dois últimos de 1989; RSSSF china91: \"China Olympic XI and Tianjin did not "
+                                     "participate in 1992\")"},
+    "1992": {"Guangzhou City": "rebaixado para a Jia B: último (Wikipédia zh 中国足球甲级A组联赛, 1993: \"92年的甲A第八名降组的沈阳"
+                               "...则参加了甲B联赛\")"},
+}
+# caiu em campo e ficou na liga: sem a marca de rebaixado, com a nota (D-18 d); saiu sem ser pelo rebaixamento: com a nota
+NOTA_LINHA = {
+    ("1992", "Guangdong Hongyuan"): "7º, em tese rebaixado (Wikipédia zh 中国足球甲级A组联赛, 1993: \"理论上已经降组的92年甲A第七名"
+                                    "广东队\"), ficou: jogou o campeonato experimental de 1993, em Guangdong, e a Jia A de "
+                                    "1994 (D-18 d)",
+    ("1991", "China Olympic XI"): "saiu da liga sem ser pelo rebaixamento: a seleção olímpica não jogou a Jia A de 1992 "
+                                  "(RSSSF china91: \"China Olympic XI and Tianjin did not participate in 1992\")",
 }
 
 
@@ -116,12 +194,18 @@ def _limpo(titulo: str) -> str:
 def edicao_hist(of: dict) -> dict:
     tp = of["temporada"]
     a = int(tp)
+    if tp in PODIO:   # D-249: o vice e o 3º
+        of = dict(of, vice=PODIO[tp][0], terceiro=PODIO[tp][1])
     fonte_id = "chinahist" if a < 1990 else f"china{a % 100:02d}"
     r = {"of": of, "tp": tp, "jogos": [], "clf": [], "pub": [], "fases": [], "difs": [], "obs": [], "conf": {},
          "fonte_jogos": "nenhuma", "fonte_tabela": "RSSSF", "pv": 2, "esperados": None, "esperados_total": None,
-         "formato": "", "n": 0, "fl": "Campeonato"}
+         "formato": "", "n": 0, "fl": "Campeonato", "ano_inicio": ANO_INICIO.get(tp),
+         "ids_vagos": IDS_VAGOS.get(tp, [])}
     if tp in TEXTO:
         r["obs"].append(TEXTO[tp])
+    if tp in PONTOS_321:   # RC5-309
+        r["pv"] = 3
+        r["obs"].append(PONTOS_321[tp])
     if of.get("sem_campeao"):
         r["obs"].append("sem campeão: " + of["sem_campeao"])
     p = ler_hist.secao(tp)
@@ -152,15 +236,17 @@ def edicao_hist(of: dict) -> dict:
     escolhidas = [x for x in escolhidas if x["pos"] is not None]
     camp = of["campeao"]
     for i, x in enumerate(escolhidas, 1):
-        caiu = re.search(r"(?i)relegat", x.get("obs") or "")
+        cai = REBAIXADO.get(tp, {}).get(x["clube"], "")   # RC5-301
+        caiu = re.search(r"(?i)relegat", x.get("obs") or "") or cai
         pts, nota = _pontos(x)
         r["clf"].append({"posicao": x["pos"], "clube": x["clube"], "jogos": x["jogos"], "vitorias": x["v"],
                          "empates": x["e"], "derrotas": x["d"], "gols_pro": x["gp"], "gols_contra": x["gc"],
                          "pontos": pts, "ajuste_pontos": "",
                          "situacao": "campeao" if camp and x["clube"] == camp else "rebaixado" if caiu else "",
-                         "fonte": f"RSSSF ({fonte_id}: {_limpo(x['titulo'])[:40]})",
+                         "fonte": f"RSSSF ({fonte_id}: {x['grupo'][:40]})",
                          "observacao": "; ".join(o for o in (x.get("obs") or "", nota,
-                                                            "desistiu" if x.get("desistiu") else "") if o)})
+                                                            "desistiu" if x.get("desistiu") else "", cai,
+                                                            NOTA_LINHA.get((tp, x["clube"]), "")) if o)})
     for pos, nome, nota in COLOCADOS.get(tp, []):   # colocação sem tabela (1963: o 11º e o 12º)
         r["clf"].append({"posicao": pos, "clube": _c(nome, tp), "situacao": "", "ajuste_pontos": "",
                          "fonte": f"RSSSF ({fonte_id}) e zuqiuziliao (Web Archive)", "observacao": nota})
@@ -169,22 +255,31 @@ def edicao_hist(of: dict) -> dict:
         for pos, c in enumerate((of["campeao"], of.get("vice"), of.get("terceiro")), 1):
             if c:
                 r["clf"].append({"posicao": pos, "clube": c, "situacao": "campeao" if pos == 1 else "",
-                                 "fonte": "Wikipédia (lista de campeões: campeão, vice e 3º)", "observacao": ""})
+                                 "fonte": "Wikipédia (lista de campeões: campeão, vice e 3º)" if tp not in PODIO or
+                                 pos == 1 else PODIO[tp][2], "observacao": ""})
         r["fonte_tabela"] = "Wikipédia"
     if r["clf"] and camp and r["clf"][0]["clube"] != camp:
         r["obs"].append(f"o 1º da classificação ({r['clf'][0]['clube']}) não é o campeão da lista ({camp})")
     r["n"] = len({x["clube"] for x in tabs}) or len(r["clf"])
     # tabelas publicadas: todas as do campeonato
-    r["pub"] = [{"fase": fase, "grupo": "" if unica else _limpo(x["titulo"])[:60], "posicao": x["pos"],
+    r["pub"] = [{"fase": fase, "grupo": "" if unica else x["grupo"][:60], "posicao": x["pos"],
                  "nome_fonte": x["nome"], "clube": x["clube"], "jogos": x["jogos"], "vitorias": x["v"],
                  "empates": x["e"], "derrotas": x["d"], "gols_pro": x["gp"], "gols_contra": x["gc"],
-                 "pontos": _pontos(x)[0], "fonte": f"RSSSF ({fonte_id}: {_limpo(x['titulo'])[:40]})"}
+                 "pontos": _pontos(x)[0], "fonte": f"RSSSF ({fonte_id}: {x['grupo'][:40]})"}
                 for x in tabs if x["pos"] is not None and x["jogos"] is not None]
     # jogos
     for j in p["jogos"]:
         m, v = _c(j["mandante"], tp), _c(j["visitante"], tp)
         pen = re.search(r"(\d+)\s*-\s*(\d+)\s*(?:pen|p\b)", j["obs"])
-        r["jogos"].append(_novo(m, v, j["gm"], j["gv"], j["data"], fase=fase, grupo="" if unica else _limpo(j["titulo"])[:60],
+        gm, gv, obs = j["gm"], j["gv"], []
+        k = JOGO_CORRIGE.get((tp, m, v, gm, gv))
+        if k:   # D-249
+            m, v, gm, gv = k.get("mandante", m), k.get("visitante", v), k["gm"], k["gv"]
+            obs.append(k["motivo"])
+        if j.get("awd"):   # RC5-304: jogo dado ("awd"), no fim da temporada (os ids dos outros não mudam)
+            obs.append(f"W.O.: o {v} não se apresentou")
+        r["jogos"].append(_novo(m, v, gm, gv, j["data"], fase=fase, grupo="" if unica else j["grupo"][:60], obs=obs,
+                                awd=bool(j.get("awd")), fim=bool(j.get("awd") or j.get("numeral")),
                                 fonte_id=fonte_id, obs_fonte=j["obs"],
                                 pm=int(pen.group(1)) if pen else None, pv=int(pen.group(2)) if pen else None,
                                 prorrogacao=bool(re.search(r"(?i)\baet\b|extra time", j["obs"]))))
@@ -200,17 +295,18 @@ def edicao_hist(of: dict) -> dict:
         novos = 0
         for x in zq["jogos"]:
             m, v = _c(x["mandante"], tp), _c(x["visitante"], tp)
-            g = "" if unica else _limpo(x["titulo"])[:60]
+            g = "" if unica else x["grupo"][:60]
             if (g, frozenset((m, v))) in ja:
                 continue
             obs = ["quadro de resultados do zuqiuziliao (Web Archive, " + f"{a}a.htm), que fecha com a tabela da RSSSF; "
                    "torneio em sede, sem mando: o primeiro time é o da linha do quadro"]
-            if x.get("levado"):   # o par já tinha jogado na fase anterior (quadro que não entrou): o resultado foi levado
+            if x.get("levado"):   # o par já tinha jogado na fase de onde o quadro leva os resultados (quadro que não entrou)
                 obs.append("resultado da fase anterior, levado para esta tabela (o par não jogou de novo)")
             if zq["intervalo"]:
                 obs.append(zq["intervalo"] + " (a página dá só o intervalo)")   # D-228
+            # o jogo que a regra antiga pulava como levado (RC5-302) entra no fim da temporada: os ids dos outros não mudam
             r["jogos"].append(_novo(m, v, x["gm"], x["gv"], None, fase=fase, grupo=g, fonte="zuqiuziliao",
-                                    fonte_id=f"zuqiuziliao:{a}a", obs=obs))
+                                    fonte_id=f"zuqiuziliao:{a}a", obs=obs, fim=bool(x.get("placar_repetido"))))
             novos += 1
         if novos:
             r["fonte_jogos"] = "RSSSF e zuqiuziliao" if r["fonte_jogos"] == "RSSSF" else "zuqiuziliao"

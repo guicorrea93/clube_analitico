@@ -26,11 +26,11 @@ dos gols de 3592 jogos de 1994 a 2026 (só onde o placar parcial sobe um gol por
 (`nomes_tm.py`); os placares conferem com os do pacote em todos os jogos casados, menos 2 (1999, Tianjin 4-1 Yanbian, e
 2001, Guangzhou City 2-0 Bayi: fica o placar da RSSSF, que fecha a tabela);
 zuqiuziliao.cn (中文足球资料大全, pelo Web Archive; `baixar_zuqiuziliao.py`, `ler_zuqiuziliao.py`,
-`data/cache/zuqiuziliao-chn-1/`): os 1148 jogos de 1951 a 1988 dos quadros de resultados que fecham time a time com
+`data/cache/zuqiuziliao-chn-1/`): os 1151 jogos de 1951 a 1988 dos quadros de resultados que fecham time a time com
 uma tabela da RSSSF (turno único em sede: sem mando nem data; os resultados levados de uma fase para a outra entram uma
 vez só).
 
-**Clubes:** 134, todos da China. Nome atual (ou o último), na grafia da Wikipédia em inglês; de 1951 a 1993, os times
+**Clubes:** 133, todos da China. Nome atual (ou o último), na grafia da Wikipédia em inglês; de 1951 a 1993, os times
 sem clube herdeiro com o nome da RSSSF (as seleções de província, as unidades do exército, os institutos, os times B e
 de juventude). O time de antes de 1994 só é o clube de hoje quando o artigo dele tem o nome naquela época (Liaoning,
 Tianjin, Shandong, Hubei, Jilin, Sichuan, Guangdong, Guangzhou, Dalian, Jiangsu, Shanghai, Beijing, Henan, August
@@ -71,32 +71,32 @@ ficam fora. 1963: o 11º e o 12º (Shanghai e Bayi, sem ordem entre os dois) ent
 
 **D-228 (25/12/2026):** jogo com intervalo de datas na página fica sem data, com "data entre X e Y (a página dá só o
 intervalo)" na observação. Nas páginas da RSSSF de 1990 a 2025, nenhum jogo da liga tem cabeçalho de vários dias (os que
-há são da copa e da 2ª divisão, fora do pacote), e o ogol e o transfermarkt dão o dia de cada jogo; a nota vai nos 1162
+há são da copa e da 2ª divisão, fora do pacote), e o ogol e o transfermarkt dão o dia de cada jogo; a nota vai nos 1167
 jogos sem data dos torneios em sede de 1951 a 1988 (RSSSF e zuqiuziliao: "Held in Shanghai, February 25-March 5").
 
-**Resumo:** 8093 jogos, 15957 gols com autor; sem cartões (nenhuma fonte acessível os tem; o transfermarkt só mostra os
+**Resumo:** 8099 jogos, 15957 gols com autor; sem cartões (nenhuma fonte acessível os tem; o transfermarkt só mostra os
 vermelhos).
 
 | Temporada | Clubes | Jogos | Gols | c/ autor | Fonte dos jogos | Campeão | Vice |
 |---|---|---|---|---|---|---|---|
 | 1951 | 8 | 28 | 136 | 0 | zuqiuziliao | North East China | East China |
-| 1953 | 8 | 15 | 61 | 0 | RSSSF e zuqiuziliao | Bayi | North East China |
+| 1953 | 8 | 15 | 62 | 0 | RSSSF e zuqiuziliao | Bayi | East China |
 | 1954 | 5 | 10 | 39 | 0 | zuqiuziliao | North East China | South Central China |
 | 1955 | 11 | 4 | 7 | 0 | RSSSF | Central Sports Institute | Dalian Shipyards |
-| 1956 | 10 | 27 | 71 | 0 | RSSSF e zuqiuziliao | Beijing Youth B | Shanghai Sports Institute |
+| 1956 | 10 | 29 | 79 | 0 | RSSSF e zuqiuziliao | Beijing Youth B | Shanghai Sports Institute |
 | 1957 | 12 | 0 | 0 | 0 | nenhuma | Beijing Guoan | Tianjin Jinmen Tiger |
 | 1958 | 12 | 0 | 0 | 0 | nenhuma | Beijing Guoan | Shenyang |
-| 1960 | 25 | 161 | 422 | 0 | zuqiuziliao | Tianjin Jinmen Tiger | Liaoning Whowin |
+| 1960 | 24 | 162 | 423 | 0 | zuqiuziliao | Tianjin Jinmen Tiger | Liaoning Whowin |
 | 1961 | 32 | 45 | 116 | 0 | zuqiuziliao | Shanghai Shenhua | Bayi |
-| 1962 | 29 | 177 | 436 | 0 | zuqiuziliao | Shanghai Shenhua | Bayi |
-| 1963 | 42 | 246 | 537 | 0 | zuqiuziliao | Beijing Youth | Liaoning Whowin |
+| 1962 | 29 | 174 | 425 | 0 | zuqiuziliao | Shanghai Shenhua | Bayi |
+| 1963 | 42 | 247 | 537 | 0 | zuqiuziliao | Beijing Youth | Liaoning Whowin |
 | 1964 | 12 | 0 | 0 | 0 | nenhuma | Beijing Sports Institute | Shanghai Shenhua |
 | 1965 | 12 | 0 | 0 | 0 | nenhuma | Yanbian Funde | Bayi |
 | 1966 | 10 | 0 | 0 | 0 | nenhuma | — | — |
 | 1973 | 41 | 21 | 60 | 0 | zuqiuziliao | Beijing Guoan | Shanghai Shenhua |
 | 1974 | 45 | 78 | 243 | 0 | zuqiuziliao | Bayi | Tianjin Jinmen Tiger |
 | 1976 | 36 | 109 | 277 | 0 | zuqiuziliao | — | — |
-| 1977 | 40 | 211 | 524 | 0 | zuqiuziliao | Bayi | Beijing Guoan |
+| 1977 | 40 | 215 | 531 | 0 | zuqiuziliao | Bayi | Beijing Guoan |
 | 1978 | 16 | 0 | 0 | 0 | nenhuma | Liaoning Whowin | Bayi |
 | 1979 | 16 | 0 | 0 | 0 | nenhuma | Guangdong Hongyuan | Liaoning Whowin |
 | 1980 | 16 | 0 | 0 | 0 | nenhuma | Tianjin Jinmen Tiger | Liaoning Whowin |
@@ -112,7 +112,7 @@ vermelhos).
 | 1990 | 8 | 0 | 0 | 0 | nenhuma | Liaoning Whowin | Bayi |
 | 1991 | 8 | 0 | 0 | 0 | nenhuma | Liaoning Whowin | Shanghai Shenhua |
 | 1992 | 8 | 0 | 0 | 0 | nenhuma | Liaoning Whowin | Guangzhou FC |
-| 1993 | 8 | 39 | 102 | 0 | RSSSF | Liaoning Whowin | Guangdong Hongyuan |
+| 1993 | 8 | 40 | 104 | 0 | RSSSF | Liaoning Whowin | Guangdong Hongyuan |
 | 1994 | 12 | 132 | 354 | 87 | ogol | Dalian Shide | Guangzhou FC |
 | 1995 | 12 | 132 | 337 | 51 | ogol | Shanghai Shenhua | Beijing Guoan |
 | 1996 | 12 | 132 | 292 | 52 | ogol | Dalian Shide | Shanghai Shenhua |
@@ -160,7 +160,7 @@ vermelhos).
 
 - Formato: torneio em fases, 8 clubes (jogos em parte).
 - Jogos: RSSSF e zuqiuziliao.
-- dois grupos de 4 em Xangai e a final (Exército 2-0 Nordeste); sem tabela de colocação: o pódio é o da lista de campeões da Wikipédia.
+- dois grupos de 4 em Xangai e a final (Exército 2-0 Nordeste); sem tabela de colocação: o campeão é o da lista de campeões da Wikipédia e o vice (East China) e o 3º (North East China) os do zuqiuziliao 1953a, pela decisão D-249 (a RSSSF e a lista en dão o North East China vice).
 - 12 jogos dos quadros de resultados do zuqiuziliao (Web Archive), que fecham time a time com 2 tabela(s) da RSSSF; torneio em sede, sem mando nem data.
 
 ### 1954
@@ -186,19 +186,21 @@ vermelhos).
 
 - Formato: pontos corridos, 12 clubes (só a tabela).
 - Jogos: nenhuma.
+- pontos 3-2-1: vitória 3, empate 2, derrota 1 (RSSSF chinahist: "NB: 3-2-1 points system"); a ordem é pela média de pontos por jogo (RSSSF: "Beijing and August 1st only played second round. Positions decided on points average").
 
 ### 1958
 
 - Formato: pontos corridos, 12 clubes (só a tabela).
 - Jogos: nenhuma.
+- pontos 3-2-1: vitória 3, empate 2, derrota 1 (RSSSF chinahist: "NB: 3-2-1 points system").
 - Bayi ("August 1st") jogou sem concorrer à colocação e fica fora da classificação.
 
 ### 1960
 
-- Formato: torneio em fases, 25 clubes (jogos em parte).
+- Formato: torneio em fases, 24 clubes (jogos em parte).
 - Jogos: zuqiuziliao.
 - Beijing Sports Institute ("Beijing Sports I.") jogou sem concorrer à colocação e fica fora da classificação.
-- 161 jogos dos quadros de resultados do zuqiuziliao (Web Archive), que fecham time a time com 6 tabela(s) da RSSSF; torneio em sede, sem mando nem data.
+- 162 jogos dos quadros de resultados do zuqiuziliao (Web Archive), que fecham time a time com 6 tabela(s) da RSSSF; torneio em sede, sem mando nem data.
 
 ### 1961
 
@@ -212,14 +214,14 @@ vermelhos).
 - Formato: torneio em fases, 29 clubes (jogos em parte).
 - Jogos: zuqiuziliao.
 - Beijing Sports Institute ("Beijing Sports Inst.") jogou sem concorrer à colocação e fica fora da classificação.
-- 177 jogos dos quadros de resultados do zuqiuziliao (Web Archive), que fecham time a time com 5 tabela(s) da RSSSF; torneio em sede, sem mando nem data.
+- 174 jogos dos quadros de resultados do zuqiuziliao (Web Archive), que fecham time a time com 5 tabela(s) da RSSSF; torneio em sede, sem mando nem data.
 
 ### 1963
 
 - Formato: torneio em fases, 42 clubes (jogos em parte).
 - Jogos: zuqiuziliao.
 - Beijing Sports Institute ("Beijing Sports Inst.") jogou sem concorrer à colocação e fica fora da classificação.
-- 246 jogos dos quadros de resultados do zuqiuziliao (Web Archive), que fecham time a time com 11 tabela(s) da RSSSF; torneio em sede, sem mando nem data.
+- 247 jogos dos quadros de resultados do zuqiuziliao (Web Archive), que fecham time a time com 11 tabela(s) da RSSSF; torneio em sede, sem mando nem data.
 
 ### 1964
 
@@ -266,7 +268,7 @@ vermelhos).
 
 - Formato: torneio em fases, 40 clubes (jogos em parte).
 - Jogos: zuqiuziliao.
-- 211 jogos dos quadros de resultados do zuqiuziliao (Web Archive), que fecham time a time com 11 tabela(s) da RSSSF; torneio em sede, sem mando nem data.
+- 215 jogos dos quadros de resultados do zuqiuziliao (Web Archive), que fecham time a time com 11 tabela(s) da RSSSF; torneio em sede, sem mando nem data.
 
 ### 1978
 
@@ -292,6 +294,7 @@ vermelhos).
 
 - Formato: pontos corridos, 16 clubes (só a tabela).
 - Jogos: nenhuma.
+- todos os jogos decididos na prorrogação ou nos pênaltis; os gols pró e contra da tabela são só os dos 90 minutos (RSSSF chinahist: "All matches decided after extra time or penalties", "Goals for and against only for 90 minutes").
 
 ### 1983
 
@@ -353,7 +356,7 @@ vermelhos).
 
 - Formato: torneio em fases, 8 clubes (jogos em parte).
 - Jogos: RSSSF.
-- campeonato profissional experimental na província de Guangdong (dezembro de 1992 a março de 1993): dois grupos de 4 e a segunda fase com o grupo do título e o de consolação; o empate era decidido nos pênaltis.
+- campeonato profissional experimental na província de Guangdong (de 31/12/1992 a 28/02/1993; RSSSF china93): dois grupos de 4 e a segunda fase com o grupo do título e o de consolação; o empate era decidido nos pênaltis.
 
 ### 1994
 

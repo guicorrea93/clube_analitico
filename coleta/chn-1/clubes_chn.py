@@ -102,9 +102,9 @@ CLUBES: dict[str, tuple[str, str, str]] = {
     "Beijing Army Unit": ("Beijing", "Beijing", "CHN"),
     "Beijing Sports Institute": ("Beijing", "Beijing", "CHN"),
     "Beijing Sports Institute B": ("Beijing", "Beijing", "CHN"),
-    "Beijing Sports Team": ("Beijing", "Beijing", "CHN"),
-    "Beijing Sports Team B": ("Beijing", "Beijing", "CHN"),
-    "Beijing Sports Team C": ("Beijing", "Beijing", "CHN"),
+    "Beijing Sports Teachers": ("Beijing", "Beijing", "CHN"),
+    "Beijing Sports Teachers B": ("Beijing", "Beijing", "CHN"),
+    "Beijing Sports Teachers C": ("Beijing", "Beijing", "CHN"),
     "Beijing Workers": ("Beijing", "Beijing", "CHN"),
     "Beijing Youth": ("Beijing", "Beijing", "CHN"),
     "Beijing Youth B": ("Beijing", "Beijing", "CHN"),
@@ -157,7 +157,6 @@ CLUBES: dict[str, tuple[str, str, str]] = {
     "Qinghai": ("Xining", "Qinghai", "CHN"),
     "Red Flag": ("Beijing", "Beijing", "CHN"),
     "Shaanxi": ("Xi'an", "Shaanxi", "CHN"),
-    "Shanghai A": ("Shanghai", "Shanghai", "CHN"),
     "Shanghai C": ("Shanghai", "Shanghai", "CHN"),
     "Shanghai D": ("Shanghai", "Shanghai", "CHN"),
     "Shanghai Red Team": ("Shanghai", "Shanghai", "CHN"),
@@ -254,9 +253,9 @@ NOMES_ANTIGOS = {
     "Beijing Army Unit",
     "Beijing Sports Institute",
     "Beijing Sports Institute B",
-    "Beijing Sports Team",
-    "Beijing Sports Team B",
-    "Beijing Sports Team C",
+    "Beijing Sports Teachers",
+    "Beijing Sports Teachers B",
+    "Beijing Sports Teachers C",
     "Beijing Workers",
     "Beijing Youth",
     "Beijing Youth B",
@@ -309,7 +308,6 @@ NOMES_ANTIGOS = {
     "Qinghai",
     "Red Flag",
     "Shaanxi",
-    "Shanghai A",
     "Shanghai C",
     "Shanghai D",
     "Shanghai Red Team",
@@ -377,12 +375,12 @@ ANTIGAS: list[tuple[str, str]] = [
     (r"^henan$", "Henan FC"),   # a seleção da província (decisão do Guilherme de 24/12/2026)
     (r"^shanghai( agfa)?$", "Shanghai Shenhua"),
     (r"^(locomotive( railways)?|railways|beijing railways)$", "Locomotive"),
-    (r"^1st ministry (m bdg|machine building)$", "1st Ministry Machine Building"),
+    (r"^1st (ministry|min) (m bdg|machine building)$", "1st Ministry Machine Building"),   # "1st Min." (1956)
     (r"^beijing (sports i|sports inst|sports institute)$", "Beijing Sports Institute"),
     (r"^beijing sp inst b$", "Beijing Sports Institute B"),
-    (r"^beijing sports t$", "Beijing Sports Team"),
-    (r"^beijing sports t b$", "Beijing Sports Team B"),
-    (r"^beijing sports t c$", "Beijing Sports Team C"),
+    (r"^beijing sports t$", "Beijing Sports Teachers"),
+    (r"^beijing sports t b$", "Beijing Sports Teachers B"),
+    (r"^beijing sports t c$", "Beijing Sports Teachers C"),
     (r"^national team$", "China national team"),
     (r"^air force$", "Air Force de Beijing"),   # homônimos de clubes da Nova Zelândia e da Tailândia
     (r"^navy$", "Navy de Beijing"),
@@ -409,6 +407,11 @@ def clube(nome: str, tp: str | None = None) -> str | None:
             return "1st Ministry Machine Building"
         if a == 1962 and k == "liaoning b":
             return "Chemicals"
+        # D-250 (revisão de 26/12/2026, RC5-306): o "Shanghai A" (3º de 1960, o "Shanghai" do grupo de Guangzhou) é o
+        # Shanghai Shenhua: a lista en de campeões dá "[[Shanghai Greenland Shenhua|Shanghai]]" em 1960, e a Wikipédia zh
+        # 上海足球队 o chama de "上海一队或上海队"; o "Shanghai Sports Institute" de 1956 e 1957 fica à parte
+        if a == 1960 and k == "shanghai a":
+            return "Shanghai Shenhua"
         for rx, c in ANTIGAS:
             if re.search(rx, k):
                 return c

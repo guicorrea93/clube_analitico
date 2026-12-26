@@ -10,8 +10,12 @@ tabelas).
   empates, derrotas, gols pró e contra) e o quadro inteiro fecha com essa tabela, time a time; o nome do time do pacote
   sai da RSSSF. Placar de uma célula que não é o espelho da célula do outro lado: o quadro fica fora.
 - Resultado levado de uma fase para a outra (o par que já se enfrentou não joga de novo; 1961: "在第一阶段已相遇的队不再比赛"):
-  o mesmo par com o mesmo placar num quadro anterior da página não é outro jogo; se aquele quadro entrou,
-  fica só lá; se não entrou, entra com o grupo do quadro novo e a marca "levado".
+  o mesmo par com o mesmo placar num quadro anterior de onde o quadro leva os resultados não é outro jogo; se aquele
+  quadro entrou, fica só lá; se não entrou, entra com o grupo do quadro novo e a marca "levado". O quadro leva de um
+  quadro anterior quando todos os pares em comum têm o mesmo placar (2 ou mais pares, ou todos os pares do quadro que
+  já se enfrentaram com o mesmo placar); senão o par com o placar igual jogou de novo (revisão de 26/12/2026, RC5-302
+  e RC5-308). Os pares se comparam pelo nome do pacote (o da RSSSF), não pelo do zuqiuziliao, que muda entre os
+  quadros (RC5-303).
 - O intervalo do torneio (para a nota da D-228) é o do título da página ("（1961年9月3日-11月8日）").
 
 Uso como biblioteca: quadros(ano, tabelas_rsssf) -> {"jogos": [...], "intervalo": "data entre ...", "relato": [...]};
@@ -26,6 +30,9 @@ from collections import Counter
 from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
+sys.path.insert(0, str(AQUI))
+from clubes_chn import clube  # noqa: E402
+
 CACHE = AQUI.parent.parent / "data" / "cache" / "zuqiuziliao-chn-1"
 DIAGONAL = {"x", "X", "-", "--", "×", "—", "－"}
 PLACAR = re.compile(r"^(\d{1,2})\s*[:：]\s*(\d{1,2})$")
@@ -104,18 +111,13 @@ def quadros(ano: int, tabelas: list[dict]) -> dict:
     for x in tabelas:
         if x.get("jogos") is not None and x.get("v") is not None and x.get("gp") is not None:
             por_titulo.setdefault((x.get("etapa") or "", x["titulo"]), []).append(x)   # o mesmo título em duas etapas
-    jogos, relato, usadas = [], [], set()
-    vistos: dict[tuple, bool] = {}   # (time, time, placar) dos quadros anteriores -> o quadro entrou no pacote
-    for b in blocos(linhas(ano)):
+    relato, usadas = [], set()
+    # 1ª passada: os quadros que fecham com uma tabela da RSSSF e o nome da RSSSF de cada linha
+    bs = blocos(linhas(ano))
+    for b in bs:
         nomes, cel = b["nomes"], b["celulas"]
         n = len(nomes)
-        antes = dict(vistos)
-        for k in range(n):
-            for c in range(k + 1, n):
-                if len(cel[k][c]) == 1:
-                    (x, y), = cel[k][c]
-                    vistos.setdefault((nomes[k], nomes[c], x, y), False)
-                    vistos.setdefault((nomes[c], nomes[k], y, x), False)
+        b["dono"] = None
         so_um = all(len(cel[k][c]) == 1 for k in range(n) for c in range(n) if c != k)
         espelho = all(cel[k][c] == [(y, x) for x, y in cel[c][k]] for k in range(n) for c in range(n) if c != k)
         somas = [_soma(cel, k) for k in range(n)]
@@ -128,11 +130,11 @@ def quadros(ano: int, tabelas: list[dict]) -> dict:
                 achou = titulo
                 break
         if not achou:
-            relato.append(f"{ano}: quadro de {n} ({', '.join(nomes[:3])}...) sem tabela da RSSSF que feche")
+            b["msg"] = f"{ano}: quadro de {n} ({', '.join(nomes[:3])}...) sem tabela da RSSSF que feche"
             continue
         if not so_um or not espelho:
-            relato.append(f"{ano}: quadro de {n} fecha com \"{achou[1]}\", mas " +
-                          ("tem mais de um jogo por célula (sem o mando)" if not so_um else "uma célula não é o espelho da outra"))
+            b["msg"] = (f"{ano}: quadro de {n} fecha com \"{achou[1]}\", mas " +
+                        ("tem mais de um jogo por célula (sem o mando)" if not so_um else "uma célula não é o espelho da outra"))
             continue
         t = por_titulo[achou]
         # o nome da RSSSF de cada linha: pela linha da tabela; duas linhas iguais (mesmos números) não se separam
@@ -144,24 +146,83 @@ def quadros(ano: int, tabelas: list[dict]) -> dict:
                 break
             dono[k] = iguais[0]["nome"]
         if dono is None:
-            relato.append(f"{ano}: quadro de {n} fecha com \"{achou[1]}\", mas dois times têm os mesmos números")
+            b["msg"] = f"{ano}: quadro de {n} fecha com \"{achou[1]}\", mas dois times têm os mesmos números"
             continue
         usadas.add(achou)
-        levados = 0
+        b["dono"], b["achou"], b["grupo"] = dono, achou, t[0].get("grupo") or achou[1]
+    # o nome de cada time para comparar os pares entre os quadros: o da RSSSF (o do pacote) quando algum quadro que fecha
+    # liga o nome do zuqiuziliao a ele; o zuqiuziliao muda o nome entre os quadros (1962: "化工" e "辽宁二队（化工）", "一机" e
+    # "辽宁工人（一机）"; revisão de 26/12/2026, RC5-303)
+    def pacote(nm: str) -> str:
+        return clube(nm, str(ano)) or nm
+
+    mapa: dict[str, str] = {}
+    for b in bs:
+        if b["dono"]:
+            for k, nm in b["dono"].items():
+                mapa.setdefault(b["nomes"][k], pacote(nm))
+
+    def nome(b: dict, k: int) -> str:
+        return pacote(b["dono"][k]) if b["dono"] else mapa.get(b["nomes"][k], b["nomes"][k])
+
+    # 2ª passada: resultado levado de uma fase para a outra (o par que já se enfrentou não joga de novo; 1961: "在第一阶段
+    # 已相遇的队不再比赛"). Um quadro anterior é a fase de onde o quadro leva os resultados quando todos os pares em comum
+    # com ele têm o mesmo placar e são 2 ou mais, ou quando todo par do quadro que já se enfrentou tem o mesmo placar (1961,
+    # 1962; as Positions 5-10 de 1963 levam dos dois grupos da fase do título e jogam de novo os pares dos grupos das
+    # cidades); o par que só se enfrentou num quadro de que este não leva (outro placar em algum par em comum, ou um par só
+    # em comum com outros pares do quadro que jogaram de novo) jogou de novo, mesmo com o placar igual (revisão de
+    # 26/12/2026, RC5-302: 1960, 1963 e 1977; RC5-308: as notas falsas de 1974 e 1988)
+    jogos = []
+    # par (em ordem) -> [(gols, gols (na ordem do par), nº do quadro, o jogo)]; o jogo ({"entrou": está no pacote}) é o
+    # mesmo nos quadros que levam o resultado um do outro (1961: grupo, grupo do título do torneio e grupo final)
+    vistos: dict[tuple, list[tuple]] = {}
+
+    def chave(b: dict, k: int, c: int) -> tuple[tuple, bool]:
+        x, y = nome(b, k), nome(b, c)
+        return ((x, y), False) if x <= y else ((y, x), True)
+
+    for i, b in enumerate(bs):
+        cel, n = b["celulas"], len(b["nomes"])
+        pares = []
         for k in range(n):
             for c in range(k + 1, n):
-                (a, bb), = cel[k][c]
-                # o mesmo par com o mesmo placar num quadro anterior: o resultado levado da fase anterior (1961: "在第一
-                # 阶段已相遇的队不再比赛"); se aquele quadro entrou, o jogo já está lá
-                levado = antes.get((nomes[k], nomes[c], a, bb))
-                if levado:
-                    levados += 1
-                    continue
-                vistos[(nomes[k], nomes[c], a, bb)] = vistos[(nomes[c], nomes[k], bb, a)] = True
-                jogos.append({"titulo": achou[1], "mandante": dono[k], "visitante": dono[c], "gm": a, "gv": bb,
-                              "zq": (nomes[k], nomes[c]), "levado": levado is False})
-        relato.append(f"{ano}: quadro de {n} fecha com \"{achou[1]}\": {n * (n - 1) // 2 - levados} jogos"
-                      + (f" ({levados} levados de um quadro anterior)" if levados else ""))
+                if len(cel[k][c]) == 1:
+                    (a, bb), = cel[k][c]
+                    ch, inv = chave(b, k, c)
+                    pares.append((k, c, a, bb, ch, (bb, a) if inv else (a, bb)))
+        comum: dict[int, list[bool]] = {}
+        for *_, ch, g in pares:
+            for q in {v[2] for v in vistos.get(ch, [])}:
+                comum.setdefault(q, []).append(any(v[:2] == g for v in vistos[ch] if v[2] == q))
+        tudo_igual = all(all(l) for l in comum.values())   # todo par que já se enfrentou, com o mesmo placar
+        fontes = {q for q, l in comum.items() if all(l) and (len(l) >= 2 or tudo_igual)}
+        levados = repetidos = 0
+        registro = []
+        for k, c, a, bb, ch, g in pares:
+            iguais = [v for v in vistos.get(ch, []) if v[:2] == g]
+            leva = [v for v in iguais if v[2] in fontes]
+            jogo = leva[-1][3] if leva else {"entrou": False}
+            registro.append((ch, g, jogo))
+            if not b["dono"]:
+                continue
+            if jogo["entrou"]:   # o jogo já está no pacote, no quadro de onde este leva o resultado
+                levados += 1
+                continue
+            jogo["entrou"] = True
+            repetidos += bool(iguais) and not leva
+            jogos.append({"titulo": b["achou"][1], "grupo": b["grupo"], "mandante": b["dono"][k],
+                          "visitante": b["dono"][c], "gm": a, "gv": bb, "zq": (b["nomes"][k], b["nomes"][c]),
+                          "levado": bool(leva),
+                          # a regra antiga (até 26/12/2026) o pulava como levado: entra no fim da temporada (ids)
+                          "placar_repetido": not leva and any(v[3]["entrou"] for v in iguais)})
+        if b["dono"]:
+            b["msg"] = (f"{ano}: quadro de {n} fecha com \"{b['achou'][1]}\": {len(pares) - levados} jogos"
+                        + (f" ({levados} levados de um quadro anterior)" if levados else "")
+                        + (f" ({repetidos} com o placar de um quadro de que este não leva os resultados: jogados de novo)"
+                           if repetidos else ""))
+        relato.append(b["msg"])
+        for ch, g, jogo in registro:   # os pares deste quadro, para os próximos
+            vistos.setdefault(ch, []).append((g[0], g[1], i, jogo))
     return {"jogos": jogos, "intervalo": intervalo(ano), "relato": relato}
 
 
