@@ -41,6 +41,11 @@ AWD = {
                   "Wikipédia (Qatar SC 9-5-8, 34-32; Al-Wakrah 7-6-9, 32-36) só fecham com 3-0 para o Qatar SC"},
 }
 
+# D-246 (26/12/2026): jogos da RSSSF com o dia marcado "?" na página ("[Jan 2?]"): fica o dia, com a nota. Chave (fim,
+# data lida, mandante, visitante); nenhuma outra fonte tem 2000/01 (o ogol e o qsl.qa começam depois)
+DATA_INCERTA = {
+    (2001, "2001-01-02", "Al-Ahli de Doha", "Al-Rayyan"),
+}
 JOGO_CORRIGE = {
     (2010, "2009-09-25", "Al-Kharaitiyat", "Al-Sadd"): {
         "mandante": "Al-Sadd", "visitante": "Al-Kharaitiyat",

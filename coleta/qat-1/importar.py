@@ -32,7 +32,8 @@ sys.path.insert(0, str(AQUI))
 import fontes as F  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_qat import CLUBES, clube  # noqa: E402
-from explicacoes import ARTILHEIRO_DIFERENTE, ARTILHEIRO_PUBLICADO, AWD, DATA_QSL, JOGO_CORRIGE, TABELA_RSSSF  # noqa: E402
+from explicacoes import (ARTILHEIRO_DIFERENTE, ARTILHEIRO_PUBLICADO, AWD, DATA_INCERTA, DATA_QSL, JOGO_CORRIGE,  # noqa: E402
+                         TABELA_RSSSF)
 
 RAIZ = AQUI.parent.parent
 DADOS = RAIZ / "data" / "coleta" / "qat-1"
@@ -133,6 +134,8 @@ def edicao(of: dict) -> dict:
                             + d["motivo"])
     # correções com prova (explicacoes.py)
     for j in liga:
+        if j["fonte"] == "RSSSF" and (fim, j["data"], j["mandante"], j["visitante"]) in DATA_INCERTA:   # D-246
+            j["obs"].append(f"data incerta (a página: {j['data'][8:]}/{j['data'][5:7]}?)")
         if j["fonte"] != "ogol":
             continue
         c = JOGO_CORRIGE.get((fim, j["data"], j["mandante"], j["visitante"]))
