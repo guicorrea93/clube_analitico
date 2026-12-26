@@ -42,8 +42,8 @@ import tm_rodadas  # noqa: E402
 from baixar_wikipedia import temporadas as titulos_wiki  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_tha import CLUBES, cidade_da_epoca, clube  # noqa: E402
-from explicacoes import (ARTILHEIROS, ARTILHEIROS_SEM_EN, AWD, JOGO_CORRIGE, JOGO_NOVO, PUNICOES, REBAIXADOS,  # noqa: E402
-                         SAIDAS, TABELA_CORRIGE, TABELA_RSSSF, TABELA_WIKI)
+from explicacoes import (ARTILHEIROS, ARTILHEIROS_SEM_EN, AWD, JOGO_CORRIGE, JOGO_NOVO, PUBLICO_CORRIGE,  # noqa: E402
+                         PUNICOES, REBAIXADOS, SAIDAS, TABELA_CORRIGE, TABELA_RSSSF, TABELA_WIKI)
 from ler_rsssf import anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -51,6 +51,7 @@ DADOS = RAIZ / "data" / "coleta" / "tha-1"
 PACOTE = DADOS / "pacote"
 ORDEM_FASE = {"Liga": 0, "Semifinais": 1, "Final": 2}
 USADAS: set = set()   # chaves do JOGO_CORRIGE que acharam o jogo (as outras são avisadas no fim)
+USADAS_PUB: set = set()   # chaves do PUBLICO_CORRIGE que acharam o jogo
 TEXTO_TEMPORADA = {
     "1996/97": "primeira edição da liga, 18 clubes em turno e returno; os 4 primeiros jogaram a fase final (semifinais e "
                "final em jogo único) e o Bangkok Bank foi campeão; a RSSSF só tem 43 jogos da fase de liga (\"known "
@@ -450,6 +451,12 @@ def extras(tp: str, liga: list[dict], r: dict) -> None:
         r["conf"]["site oficial"] = (ok, dif)
         r["obs"].append(f"estádio de {est} jogos e público de {pub} pelo site oficial da Thai League (vale sobre o do "
                         f"transfermarkt, diferente em {pub_dif}); a hora do pacote é a do site em {hora_ok} de {hora_n}")
+    for j in liga:   # RC5-322: público com erro de digitação na fonte (explicacoes.PUBLICO_CORRIGE)
+        c = PUBLICO_CORRIGE.get((tp, j["data"], j["mandante"], j["visitante"]))
+        if c:
+            USADAS_PUB.add((tp, j["data"], j["mandante"], j["visitante"]))
+            j["publico"] = c[0]
+            j["obs"].append(c[1])
 
 
 def autores(j: dict) -> tuple[list[dict], str]:
@@ -702,6 +709,8 @@ def main() -> None:
     if not so:
         for k in sorted(set(JOGO_CORRIGE) - USADAS):
             print("AVISO: correção do explicacoes.JOGO_CORRIGE sem jogo:", k)
+        for k in sorted(set(PUBLICO_CORRIGE) - USADAS_PUB):
+            print("AVISO: correção do explicacoes.PUBLICO_CORRIGE sem jogo:", k)
         assert all(k[0] in {e["temporada"] for e in ed_l} for k in SAIDAS)
     for r in res:
         print(r["tp"], "|", r["fonte_jogos"], "| jogos", len(r["jogos"]), "esp", r["esperados"], "| pv", r["pv"],

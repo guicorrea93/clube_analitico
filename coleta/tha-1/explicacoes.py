@@ -209,6 +209,14 @@ TABELA_RSSSF = {
                "falta (Police Tero 1-0 Bangkok Bank, 23/06/2001, rodada 1) entra pelo Soccerway (JOGO_NOVO): 132 jogos",
 }
 
+# RC5-322 (revisão de 26/12/2026): público com erro de digitação na fonte; (temporada, data, mandante, visitante) ->
+# (público, nota). A Wikipédia en (2021–22 Thai League 1, "Attendances by home match played") dá 1,088 neste jogo e o total
+# do Port 18.263, que fecha com os outros jogos do Port em casa; o site oficial (id 18902) dá 10888
+PUBLICO_CORRIGE = {
+    ("2021/22", "2021-11-11", "Port", "Ratchaburi Mitr Phol"): (
+        1088, "público da Wikipédia en; o site oficial dá 10888"),
+}
+
 # Pendências de fonte (25/12/2026): jogos que faltam na fonte da temporada
 JOGO_NOVO = {
     "2001/02": [{
